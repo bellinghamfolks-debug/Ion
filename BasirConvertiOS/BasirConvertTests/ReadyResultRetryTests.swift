@@ -96,6 +96,53 @@ final class ReadyResultRetryTests: XCTestCase {
         XCTAssertNotEqual(BackgroundTransferCoordinator.partialKey(for: direct), BackgroundTransferCoordinator.partialKey(for: other))
     }
 
+    func testTrimmedReportKeepsWholeLinesFromStartAndEnd() throws {
+        var text = "SESSION START first line\n"
+        let filler = String(repeating: "x", count: 200)
+        var index = 0
+        while text.utf8.count <= DiagnosticLogger.maximumFileBytes + 1024 {
+            text += "line \(index) مرحبا \(filler)\n"
+            index += 1
+        }
+        text += "LAST LINE\n"
+        let trimmed = DiagnosticLogger.trimmed(Data(text.utf8))
+        XCTAssertLessThanOrEqual(trimmed.count, DiagnosticLogger.maximumFileBytes)
+        let output = try XCTUnwrap(String(data: trimmed, encoding: .utf8))
+        XCTAssertTrue(output.hasPrefix("SESSION START first line\n"))
+        XCTAssertTrue(output.hasSuffix("LAST LINE\n"))
+        XCTAssertTrue(output.contains("bytes of older lines omitted"))
+        for line in output.split(separator: "\n") where line.hasPrefix("line ") {
+            XCTAssertTrue(line.hasSuffix(filler), "a line was cut in the middle")
+        }
+    }
+
+    func testGiantLineIsCappedAndErrorsAreDescribed() {
+        let long = String(repeating: "٤", count: DiagnosticLogger.maximumLineCharacters + 500)
+        let capped = DiagnosticLogger.capped(long)
+        XCTAssertTrue(capped.contains("500 characters omitted"))
+        let described = DiagnosticLogger.describe(URLError(.networkConnectionLost))
+        XCTAssertTrue(described.contains("urlCode=-1005"))
+        let wrapped = DiagnosticLogger.describe(ReadyResultDownloadError(jobID: "abc", cause: BasirError.checksumMismatch))
+        XCTAssertTrue(wrapped.contains("cause={"))
+    }
+
+    func testAttachingALogNeverErasesEarlierLines() throws {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("basir-log-\(UUID().uuidString).log")
+        defer { try? FileManager.default.removeItem(at: url) }
+        try Data("2026-01-01T00:00:00Z EARLIER SESSION\n".utf8).write(to: url)
+        let options = ConversionOptions(operation: .convert, outputMode: .full, targetLanguage: nil, embedVisuals: true,
+                                        includeMath: false, interfaceLanguage: .arabic)
+        let logger = DiagnosticLogger(sourceName: "book.pdf", options: options)
+        logger.record("NEW EVENT")
+        try logger.write(to: url)
+        try logger.write(to: url)
+        logger.record("AFTER ATTACH")
+        let text = try String(contentsOf: url, encoding: .utf8)
+        XCTAssertTrue(text.hasPrefix("2026-01-01T00:00:00Z EARLIER SESSION\n"))
+        XCTAssertEqual(text.components(separatedBy: "NEW EVENT").count, 2)
+        XCTAssertTrue(text.contains("AFTER ATTACH"))
+    }
+
     func testBackoffRespectsRetryAfterAndRemainsBounded() {
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 0, retryAfter: nil), 2)
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 2, retryAfter: nil), 8)

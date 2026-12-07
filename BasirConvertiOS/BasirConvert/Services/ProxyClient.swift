@@ -799,14 +799,20 @@ actor ProxyClient {
                 let cached = BackgroundResultInbox.shared.readyResult(for: request)
                 try Task.checkCancellation()
                 let (temporary, received): (URL, HTTPURLResponse)
+                logger.record("RESULT_DOWNLOAD_START apiJob=\(jobID) attempt=\(attempt + 1) source=\(cached == nil ? "network" : "background_receipt")")
                 if let cached { (temporary, received) = cached }
-                else { (temporary, received) = try await BackgroundTransferCoordinator.shared.download(request: request, progress: reportBytes) }
+                else {
+                    (temporary, received) = try await BackgroundTransferCoordinator.shared.download(
+                        request: request, progress: reportBytes,
+                        note: { [logger] in logger.record("RESULT_TRANSFER apiJob=\(jobID) \($0)") })
+                }
                 defer { if !Task.isCancelled { try? FileManager.default.removeItem(at: temporary) } }
                 response = received
                 try Task.checkCancellation()
                 try validateDownloadedHTTP(received, temporary: temporary)
                 try validateResultResponse(received)
                 let size = try temporary.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
+                logger.record("RESULT_DOWNLOAD_RECEIVED apiJob=\(jobID) http=\(received.statusCode) bytes=\(size) expected=\(ReadyResultRetry.expectedFileBytes(received).map { String($0) } ?? "unknown") contentRange=\(received.value(forHTTPHeaderField: "Content-Range") ?? "none")")
                 guard size > 0 else { throw BasirError.checksumMismatch }
                 // A resumed (206) or chunked answer carries no whole-file
                 // Content-Length; the server's artifact size is authoritative.
@@ -819,11 +825,14 @@ actor ProxyClient {
                                          expectedPages: expectedPages, expectedTables: expectedTables,
                                          expectedImages: expectedImages)
                 if let url = request.url { BackgroundResultInbox.shared.cancel(resultURL: url) }
+                logger.record("RESULT_DOWNLOAD_VERIFIED apiJob=\(jobID) bytes=\(size) packageVerified=\(verified)")
                 return verified
             } catch {
                 try Task.checkCancellation()
                 if let url = request.url { BackgroundResultInbox.shared.cancel(resultURL: url) }
-                guard attempt < attempts - 1, ReadyResultRetry.shouldRetry(error, status: response?.statusCode) else { throw error }
+                let retrying = attempt < attempts - 1 && ReadyResultRetry.shouldRetry(error, status: response?.statusCode)
+                logger.record("RESULT_DOWNLOAD_ERROR apiJob=\(jobID) attempt=\(attempt + 1)/\(attempts) http=\(response.map { String($0.statusCode) } ?? "none") willRetry=\(retrying) \(DiagnosticLogger.describe(error))")
+                guard retrying else { throw error }
                 let delay = ReadyResultRetry.delay(attempt: attempt, retryAfter: response.flatMap(Self.retryAfter))
                 logger.record("RESULT_DOWNLOAD_RETRY apiJob=\(jobID) attempt=\(attempt + 2) delay=\(delay)")
                 progress(.init(current: 0, total: 0, stage: .downloading,

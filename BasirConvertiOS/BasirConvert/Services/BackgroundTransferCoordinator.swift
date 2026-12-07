@@ -79,6 +79,119 @@ final class BackgroundTransferCoordinator: NSObject, @unchecked Sendable {
         lock.lock(); resumeData.removeValue(forKey: BackgroundResultInbox.transferKey(resultURL)); lock.unlock()
     }
 
+    private lazy var session: URLSession = {
+        let configuration = URLSessionConfiguration.background(
+            withIdentifier: Self.sessionIdentifier
+        )
+        configuration.sessionSendsLaunchEvents = true
+        configuration.isDiscretionary = false
+        configuration.waitsForConnectivity = true
+        configuration.timeoutIntervalForRequest = 90
+        configuration.timeoutIntervalForResource = 24 * 60 * 60
+        configuration.httpMaximumConnectionsPerHost = 2
+        return URLSession(configuration: configuration, delegate: self, delegateQueue: nil)
+    }()
+
+    /// Result downloads normally use the background session so iOS can continue
+    /// them while the app is suspended. If iOS itself cannot create the background
+    /// session's temporary download file, retry once through an independent
+    /// foreground session. The server result is already complete at this point, so
+    /// this recovery never re-runs the conversion job.
+    private lazy var foregroundSession: URLSession = {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.waitsForConnectivity = false
+        configuration.timeoutIntervalForRequest = 90
+        configuration.timeoutIntervalForResource = 15 * 60
+        configuration.requestCachePolicy = .reloadIgnoringLocalCacheData
+        configuration.urlCache = nil
+        configuration.httpCookieStorage = nil
+        configuration.httpShouldSetCookies = false
+        return URLSession(configuration: configuration)
+    }()
+
+    static func expectedResultBytes(response: HTTPURLResponse?, fallback: Int64) -> Int64 {
+        if let raw = response?.value(forHTTPHeaderField: "X-Basir-Result-Bytes"),
+           let size = Int64(raw), size > 0 { return size }
+        return max(0, fallback)
+    }
+
+    static func isLocalFileFailure(_ error: URLError) -> Bool {
+        switch error.code {
+        case .cannotCreateFile, .cannotOpenFile, .fileDoesNotExist, .noPermissionsToReadFile:
+            return true
+        default:
+            return false
+        }
+    }
+
+    func upload(
+        request: URLRequest,
+        fromFile fileURL: URL,
+        progress: @escaping @Sendable (Int64, Int64) -> Void
+    ) async throws -> (Data, HTTPURLResponse) {
+        let result: (URL?, Data, HTTPURLResponse) = try await withCheckedThrowingContinuation { continuation in
+            let task = session.uploadTask(with: request, fromFile: fileURL)
+            lock.lock()
+            states[task.taskIdentifier] = State(
+                continuation: continuation,
+                progress: progress
+            )
+            lock.unlock()
+            task.resume()
+        }
+        return (result.1, result.2)
+    }
+
+    func download(
+        request: URLRequest,
+        progress: @escaping @Sendable (Int64, Int64) -> Void,
+        note: @escaping @Sendable (String) -> Void = { _ in }
+    ) async throws -> (URL, HTTPURLResponse) {
+        // With Basir open, fetch the result directly: it starts at once and
+        // runs at full speed. iOS schedules background-session transfers in a
+        // separate process, which can leave a small file crawling for minutes.
+        let isActive = await MainActor.run { UIApplication.shared.applicationState == .active }
+        if isActive {
+            do {
+                note("path=direct partialBytes=\(storedPartialBytes(for: request))")
+                return try await activeDownload(request: request, progress: progress)
+            } catch is CancellationError {
+                throw CancellationError()
+            } catch {
+                let stillActive = await MainActor.run { UIApplication.shared.applicationState == .active }
+                note("direct_failed appActive=\(stillActive) partialBytes=\(storedPartialBytes(for: request)) \(DiagnosticLogger.describe(error))")
+                if stillActive { throw error }
+                // When suspended, hand recovery to the background session.
+            }
+        }
+        do {
+            note("path=background partialBytes=\(storedPartialBytes(for: request))")
+            return try await resumingBackgroundDownload(request: request, progress: progress)
+        } catch let staging as DownloadStagingError {
+            note("background_staging_failed \(DiagnosticLogger.describe(staging.underlying))")
+            return try await foregroundDownload(
+                request: request,
+                progress: progress,
+                firstFailure: staging.underlying
+            )
+        } catch let urlError as URLError where Self.isLocalFileFailure(urlError) {
+            note("background_file_failed \(DiagnosticLogger.describe(urlError))")
+            return try await foregroundDownload(
+                request: request,
+                progress: progress,
+                firstFailure: urlError
+            )
+        } catch {
+            note("background_failed \(DiagnosticLogger.describe(error))")
+            throw error
+        }
+    }
+
+    private func storedPartialBytes(for request: URLRequest) -> Int64 {
+        guard let files = partialFiles(for: request) else { return 0 }
+        return Int64((try? files.data.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? 0)
+    }
+
     /// Streams the result to a staging file, reporting real byte progress.
     /// Continues a stored partial with a Range request when possible.
     private func activeDownload(

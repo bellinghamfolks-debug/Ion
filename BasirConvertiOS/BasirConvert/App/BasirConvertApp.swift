@@ -12,7 +12,29 @@ final class BasirAppDelegate: NSObject, UIApplicationDelegate, UNUserNotificatio
         // their answers reach Basir even after it was closed.
         JobWatcher.shared.resume()
         BackgroundResultInbox.shared.reconnect()
+        observeLifecycleForDiagnostics()
         return true
+    }
+
+    /// Locking the phone, leaving the app and memory pressure explain most
+    /// interrupted transfers: each running task's report records them.
+    private func observeLifecycleForDiagnostics() {
+        let events: [(Notification.Name, String)] = [
+            (UIApplication.didEnterBackgroundNotification, "background"),
+            (UIApplication.willEnterForegroundNotification, "foreground"),
+            (UIApplication.didBecomeActiveNotification, "active"),
+            (UIApplication.willResignActiveNotification, "inactive"),
+            (UIApplication.protectedDataWillBecomeUnavailableNotification, "device_locked"),
+            (UIApplication.protectedDataDidBecomeAvailableNotification, "device_unlocked"),
+            (UIApplication.didReceiveMemoryWarningNotification, "memory_warning"),
+            (UIApplication.willTerminateNotification, "terminating"),
+        ]
+        for (name, label) in events {
+            NotificationCenter.default.addObserver(forName: name, object: nil, queue: nil) { _ in
+                DiagnosticLogger.broadcast("APP state=\(label)")
+            }
+        }
+        DiagnosticLogger.recordGlobal("APP launched")
     }
 
     func userNotificationCenter(
@@ -56,6 +78,7 @@ final class BasirAppDelegate: NSObject, UIApplicationDelegate, UNUserNotificatio
         handleEventsForBackgroundURLSession identifier: String,
         completionHandler: @escaping () -> Void
     ) {
+        DiagnosticLogger.broadcast("APP woken_for_background_transfer session=\(identifier)")
         if identifier == BackgroundResultInbox.sessionIdentifier {
             BackgroundResultInbox.shared.reconnect(completionHandler: completionHandler)
             return

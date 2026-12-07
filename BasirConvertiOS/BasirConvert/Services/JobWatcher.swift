@@ -1,7 +1,22 @@
 import Foundation
 import UIKit
+import UserNotifications
 
 /// Follows tasks on the server while iOS has Basir suspended, without push.
+///
+/// Version 2 (build 52). iOS allows a sideloaded app only a few background
+/// wake-ups and spaces them out further after each one; asking for a wake at
+/// every quarter used them up, so later updates stalled and the Lock Screen
+/// kept an old percentage. Now:
+///
+/// * exactly ONE background request per task, answered when it ends, so the
+///   wake-up that matters (finished / failed) is never rationed away;
+/// * every confirmed figure is shown with the time it was confirmed and the
+///   server's expected finish time, and the Lock Screen bar moves on its own
+///   toward that time, so nothing looks frozen or claims to be current;
+/// * a quick status read refreshes everything whenever Basir runs (opened,
+///   leaving, background refresh), and a reminder at the expected finish
+///   time tells the person to check if no completion notice came.
 ///
 /// iOS stops an app a few minutes after the person leaves it, so the app
 /// itself cannot keep checking. Instead, as soon as the server has a task,
@@ -22,7 +37,10 @@ final class JobWatcher: NSObject, @unchecked Sendable {
 
     enum Mode: String, Sendable {
         case done
+        /// Retired: kept only to recognise and cancel requests from older builds.
         case step
+        /// A status read while Basir runs (never a background request).
+        case refresh
     }
 
     struct Entry: Codable, Equatable, Sendable {
@@ -37,13 +55,47 @@ final class JobWatcher: NSObject, @unchecked Sendable {
         var finished: Bool
         /// The conversion's task in the app, opened when the notification is tapped.
         var appJobID: UUID?
+        /// When the server expects the task to end, and when the last
+        /// figure was confirmed by the server (absent in older entries).
+        var estimatedEnd: Date?
+        var confirmedAt: Date?
     }
 
-    struct Answer: Decodable, Equatable, Sendable {
+    struct Answer: Codable, Equatable, Sendable {
         let outcome: String
         let status: String?
         let percent: Int?
         let error: String?
+        var estimatedFinishAt: Int? = nil
+
+        enum CodingKeys: String, CodingKey {
+            case outcome, status, percent, error
+            case estimatedFinishAt = "estimated_finish_at"
+        }
+    }
+
+    /// GET /api/jobs/{id}: the fields the watcher needs.
+    struct ServerStatus: Decodable, Equatable, Sendable {
+        let status: String
+        let percent: Int?
+        let error: String?
+        let estimatedFinishAt: Int?
+
+        enum CodingKeys: String, CodingKey {
+            case status, percent, error
+            case estimatedFinishAt = "estimated_finish_at"
+        }
+
+        var isFinished: Bool {
+            ["completed", "partial", "failed", "cancelled", "canceled"].contains(status)
+        }
+
+        /// The same answer the long request would have given.
+        var answer: Answer {
+            Answer(outcome: isFinished ? "finished" : "progress",
+                   status: status == "canceled" ? "cancelled" : status,
+                   percent: percent, error: error, estimatedFinishAt: estimatedFinishAt)
+        }
     }
 
     /// What a wake-up means, decided without side effects (tested).
@@ -140,6 +192,8 @@ final class JobWatcher: NSObject, @unchecked Sendable {
 
     /// The app finished the task itself (saved, failed or cancelled).
     func stop(id: String) {
+        UNUserNotificationCenter.current().removePendingNotificationRequests(
+            withIdentifiers: [JobNotifier.checkIdentifier(id)])
         var removed = false
         mutate { entries in
             removed = entries.contains(where: { $0.id == id })
@@ -182,10 +236,17 @@ final class JobWatcher: NSObject, @unchecked Sendable {
         }
         for entry in entries where !entry.finished {
             JobNotifier.show(JobNotifier.working(task: entry.work, title: entry.title, percent: entry.percent,
-                                                 uploading: entry.uploading, arabic: entry.arabic),
+                                                 uploading: entry.uploading, arabic: entry.arabic,
+                                                 estimatedEnd: entry.estimatedEnd),
                              id: entry.id, openJob: entry.appJobID)
         }
         resume()
+        // One fresh reading on the way out, so the Lock Screen starts current,
+        // and a request for background refresh windows while it runs.
+        if entries.contains(where: { !$0.finished }) {
+            Task { await self.refreshAll(reason: "leaving") }
+            BackgroundExecution.shared.scheduleRefresh(earliest: Date(timeIntervalSinceNow: 10 * 60))
+        }
     }
 
     /// On launch and on return: re-arm anything iOS dropped, forget old tasks.
@@ -198,6 +259,73 @@ final class JobWatcher: NSObject, @unchecked Sendable {
         }
         expired.forEach { cancelTasks(for: $0.id, then: nil) }
         entries.forEach(arm)
+    }
+
+    // MARK: Refreshing while Basir runs
+
+    private lazy var statusSession: URLSession = {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.timeoutIntervalForRequest = 20
+        configuration.timeoutIntervalForResource = 30
+        configuration.waitsForConnectivity = false
+        configuration.urlCache = nil
+        return URLSession(configuration: configuration)
+    }()
+
+    /// Reads every followed task's status now and updates its notification
+    /// and Lock Screen activity. Called whenever Basir gets to run: opened,
+    /// about to leave, or a background refresh. Returns how many were read.
+    @discardableResult
+    func refreshAll(reason: String) async -> Int {
+        let pending = load().filter { !$0.finished }
+        guard !pending.isEmpty else { return 0 }
+        let configuration = BundledServerConfiguration.current()
+        var read = 0
+        for entry in pending {
+            guard let request = try? ProxyClient(configuration: configuration)
+                .statusRequest(serverJobID: entry.serverJobID) else { continue }
+            do {
+                let (data, response) = try await statusSession.data(for: request)
+                let http = (response as? HTTPURLResponse)?.statusCode ?? 0
+                let status = try? JSONDecoder().decode(ServerStatus.self, from: data)
+                if http == 200, status == nil { continue }
+                read += 1
+                DiagnosticLogger.recordGlobal("WATCH refresh id=\(entry.id) reason=\(reason) http=\(http) status=\(status?.status ?? "none") percent=\(status?.percent ?? -1)")
+                handle(id: entry.id, mode: .refresh, httpStatus: http, data: try? JSONEncoder().encode(status?.answer),
+                       error: nil)
+            } catch {
+                DiagnosticLogger.recordGlobal("WATCH refresh failed id=\(entry.id) reason=\(reason) \(DiagnosticLogger.describe(error))")
+            }
+        }
+        return read
+    }
+
+    /// Shows the entry's latest confirmed state: notification (only while
+    /// Basir is away) and Lock Screen activity, with the expected finish.
+    @MainActor
+    private func present(_ entry: Entry) {
+        guard isStillActive?(entry) ?? true else { return }
+        let away = UIApplication.shared.applicationState != .active
+        if away {
+            JobNotifier.show(JobNotifier.progress(task: entry.work, title: entry.title, percent: entry.percent,
+                                                  at: entry.confirmedAt ?? Date(), arabic: entry.arabic,
+                                                  estimatedEnd: entry.estimatedEnd),
+                             id: entry.id, openJob: entry.appJobID)
+        }
+        JobNotifier.scheduleCheck(id: entry.id, task: entry.work, title: entry.title,
+                                  estimatedEnd: entry.estimatedEnd, arabic: entry.arabic, openJob: entry.appJobID)
+        if away {
+            JobLiveActivityController.serverUpdate(title: entry.title, percent: entry.percent, finished: false,
+                                                   succeeded: false, arabic: entry.arabic,
+                                                   startedAt: entry.startedAt, estimatedEnd: entry.estimatedEnd,
+                                                   confirmedAt: entry.confirmedAt)
+        }
+    }
+
+    /// The latest estimate for an app task, for its own Lock Screen activity.
+    func estimate(appJobID: UUID) -> (end: Date?, confirmedAt: Date?)? {
+        guard let entry = load().first(where: { $0.appJobID == appJobID && !$0.finished }) else { return nil }
+        return (entry.estimatedEnd, entry.confirmedAt)
     }
 
     // MARK: Background session plumbing
@@ -215,13 +343,18 @@ final class JobWatcher: NSObject, @unchecked Sendable {
         guard !entry.finished else { return }
         session.getAllTasks { [weak self] tasks in
             guard let self else { return }
-            let modes = Set(tasks.compactMap { task -> Mode? in
+            var hasDone = false
+            for task in tasks {
                 guard task.state == .running || task.state == .suspended,
-                      let parsed = Self.parse(task.taskDescription), parsed.id == entry.id else { return nil }
-                return parsed.mode
-            })
-            if !modes.contains(.done) { self.schedule(entry, mode: .done) }
-            if !modes.contains(.step), entry.percent < 75 { self.schedule(entry, mode: .step) }
+                      let parsed = Self.parse(task.taskDescription), parsed.id == entry.id else { continue }
+                if parsed.mode == .step {
+                    // Quarter wake-ups used up iOS's background budget: retired.
+                    task.cancel()
+                } else {
+                    hasDone = true
+                }
+            }
+            if !hasDone { self.schedule(entry, mode: .done) }
         }
     }
 
@@ -279,25 +412,21 @@ final class JobWatcher: NSObject, @unchecked Sendable {
             Task { @MainActor in JobNotifier.remove(id) }
         case .retryLater:
             // No signal or a passing server error: ask again shortly. iOS
-            // starts it when the connection is back.
-            guard let entry = update({ _ in }) else { return }
-            schedule(entry, mode: mode, delay: 30)
-        case .askAgain(let percent):
-            guard let entry = update({ $0.percent = percent }) else { return }
-            if mode == .done || percent < 75 { schedule(entry, mode: mode) }
-        case .progressed(let percent):
-            guard let entry = update({ $0.percent = percent; $0.uploading = false }) else { return }
-            if percent < 75 { schedule(entry, mode: .step) }
-            Task { @MainActor in
-                guard UIApplication.shared.applicationState != .active,
-                      self.isStillActive?(entry) ?? true else { return }
-                JobNotifier.show(JobNotifier.progress(task: entry.work, title: entry.title, percent: percent,
-                                                      at: Date(), arabic: entry.arabic),
-                                 id: entry.id, openJob: entry.appJobID)
-                JobLiveActivityController.serverUpdate(title: entry.title, percent: percent, finished: false,
-                                                       succeeded: false, arabic: entry.arabic,
-                                                       startedAt: entry.startedAt)
-            }
+            // starts it when the connection is back. A status read while
+            // Basir runs simply waits for the next one.
+            guard mode == .done, let entry = update({ _ in }) else { return }
+            schedule(entry, mode: .done, delay: 30)
+        case .askAgain(let percent), .progressed(let percent):
+            let eta = answer?.estimatedFinishAt.map { Date(timeIntervalSince1970: TimeInterval($0)) }
+            guard let entry = update({
+                $0.percent = percent
+                $0.confirmedAt = Date()
+                if let eta { $0.estimatedEnd = eta }
+                if percent > 10 { $0.uploading = false }
+            }) else { return }
+            // Only the end is waited for in the background.
+            if mode == .done { schedule(entry, mode: .done) }
+            Task { @MainActor in self.present(entry) }
         case .finished(let status, let percent, let reason):
             guard let entry = update({ $0.percent = percent; $0.finished = true }) else { return }
             cancelTasks(for: id, then: nil)

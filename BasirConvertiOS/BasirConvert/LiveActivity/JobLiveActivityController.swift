@@ -127,11 +127,13 @@ final class JobLiveActivityController {
             // The server is still working (and updates this activity by push);
             // never show it as paused.
             let text = job.serverContinuationText(l10n)
+            let estimate = JobWatcher.shared.estimate(appJobID: job.id)
             return .init(stepIndex: step?.rawValue ?? 5,
                          stepTitle: step?.activeTitle(l10n) ?? text,
                          statusText: text,
                          percent: JobStep.overallPercent(for: job.progress),
-                         isPaused: false, isFinished: false, succeeded: false, startedAt: job.startedAt)
+                         isPaused: false, isFinished: false, succeeded: false, startedAt: job.startedAt,
+                         estimatedEnd: estimate?.end, confirmedAt: estimate?.confirmedAt)
         }
         switch job.status {
         case .running:
@@ -166,7 +168,7 @@ final class JobLiveActivityController {
     /// Updates the Lock Screen activity for a task the server is working on
     /// while Basir is suspended (from JobWatcher's wake-ups).
     static func serverUpdate(title: String, percent: Int, finished: Bool, succeeded: Bool, arabic: Bool,
-                             startedAt: Date?) {
+                             startedAt: Date?, estimatedEnd: Date? = nil, confirmedAt: Date? = nil) {
         guard #available(iOS 16.2, *) else { return }
         let text: String
         if finished {
@@ -174,13 +176,20 @@ final class JobLiveActivityController {
                 ? (arabic ? "جاهز. افتح بصير ليحفظه" : "Ready. Open Basir to save it")
                 : (arabic ? "لم تكتمل المهمة" : "Task did not complete")
         } else {
-            text = arabic ? "يعمل الخادم: \(percent) بالمئة" : "The server is working: \(percent) percent"
+            let confirmed = confirmedAt.map { JobNotifier.clock($0, arabic: arabic) }
+            text = arabic
+                ? "يعمل الخادم: \(percent) بالمئة" + (confirmed.map { " (مؤكد الساعة \($0))" } ?? "")
+                : "The server is working: \(percent) percent" + (confirmed.map { " (confirmed at \($0))" } ?? "")
         }
         let state = BasirJobActivityAttributes.ContentState(
             stepIndex: finished ? 5 : 1, stepTitle: text, statusText: text, percent: percent,
-            isPaused: false, isFinished: finished, succeeded: succeeded, startedAt: startedAt)
+            isPaused: false, isFinished: finished, succeeded: succeeded, startedAt: startedAt,
+            estimatedEnd: finished ? nil : estimatedEnd, confirmedAt: confirmedAt)
+        // Past the expected end with no news, iOS marks the activity stale
+        // and the Lock Screen says to open Basir instead of showing old data.
+        let stale = finished ? nil : estimatedEnd.map { $0.addingTimeInterval(10 * 60) }
         for activity in Activity<BasirJobActivityAttributes>.activities where activity.attributes.fileName == title {
-            let content = ActivityContent(state: state, staleDate: nil)
+            let content = ActivityContent(state: state, staleDate: stale)
             Task {
                 if finished {
                     await activity.end(content, dismissalPolicy: .after(Date().addingTimeInterval(30 * 60)))

@@ -67,7 +67,7 @@ final class BackgroundResultInbox: NSObject, @unchecked Sendable {
         guard let entry, expected == nil || expected == entry.generation else { return }
         var request = original
         guard var parts = URLComponents(url: original.url!, resolvingAgainstBaseURL: false) else { return }
-        parts.queryItems = [URLQueryItem(name: "wait", value: "3300")]
+        parts.queryItems = (parts.queryItems ?? []).filter { $0.name != "wait" } + [URLQueryItem(name: "wait", value: "3300")]
         request.url = parts.url; request.timeoutInterval = 3600
         let task = session.downloadTask(with: request)
         task.taskDescription = entry.generation

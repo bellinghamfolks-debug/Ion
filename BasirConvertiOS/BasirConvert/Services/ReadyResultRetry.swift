@@ -11,6 +11,8 @@ enum ReadyResultRetry {
     /// Downloads resume from the bytes already received, so extra attempts
     /// cost only the missing part of the file.
     static let maximumAttempts = 10
+    /// Waits for the smaller copy (15 s each): about seven minutes at most.
+    static let maximumCompactWaits = 28
 
     /// Whole-file size the downloaded result must have, if the response says.
     static func expectedFileBytes(_ response: HTTPURLResponse) -> Int64? {

@@ -31,11 +31,37 @@ final class NotificationTests: XCTestCase {
         let progress = JobNotifier.progress(task: .summary, title: "ملخص", percent: 50,
                                             at: Date(timeIntervalSince1970: 0), arabic: false)
         XCTAssertTrue(progress.body.hasPrefix("Summary: 50%"))
-        XCTAssertTrue(progress.body.contains("Last updated:"))
+        XCTAssertTrue(progress.body.contains("as last confirmed by the server at"))
         XCTAssertEqual(JobNotifier.failed(title: "x", reason: "  ", arabic: true).body,
                        "لم تكتمل المهمة. افتح بصير لإعادة المحاولة.")
         XCTAssertTrue(JobNotifier.finished(task: .conversion, title: "x", partial: true, arabic: false)
             .body.contains("try reading them again"))
+    }
+
+    func testEveryFigureSaysWhenItWasConfirmedAndWhenTheEndIsExpected() {
+        let now = Date()
+        let end = now.addingTimeInterval(20 * 60)
+        let progress = JobNotifier.progress(task: .conversion, title: "كتاب", percent: 45, at: now, arabic: true,
+                                            estimatedEnd: end)
+        XCTAssertTrue(progress.body.contains("45٪ حسب آخر تأكيد من الخادم"))
+        XCTAssertTrue(progress.body.contains("يُتوقع الانتهاء نحو الساعة \(JobNotifier.clock(end, arabic: true))"))
+        XCTAssertEqual(JobNotifier.expectation(now.addingTimeInterval(-3600), arabic: true, now: now), "")
+        let check = JobNotifier.check(task: .conversion, title: "كتاب", estimatedEnd: end, arabic: true)
+        XCTAssertTrue(check.body.contains("افتح بصير لمعرفة الحالة الآن"))
+        XCTAssertNotEqual(JobNotifier.checkIdentifier("A"), JobNotifier.identifier("A"))
+    }
+
+    func testStatusReadGivesTheSameAnswerAsTheLongRequest() throws {
+        let running = try JSONDecoder().decode(JobWatcher.ServerStatus.self, from: Data(
+            #"{"status":"processing","percent":44,"estimated_finish_at":1800000000,"current":3}"#.utf8))
+        XCTAssertEqual(running.answer.outcome, "progress")
+        XCTAssertEqual(running.answer.estimatedFinishAt, 1_800_000_000)
+        let done = try JSONDecoder().decode(JobWatcher.ServerStatus.self, from: Data(#"{"status":"partial","percent":100}"#.utf8))
+        XCTAssertEqual(done.answer.outcome, "finished")
+        let roundTrip = try JSONDecoder().decode(JobWatcher.Answer.self, from: JSONEncoder().encode(running.answer))
+        XCTAssertEqual(roundTrip, running.answer)
+        XCTAssertEqual(JobWatcher.decide(entry: entry(percent: 30), httpStatus: 200, answer: running.answer,
+                                         cancelled: false, now: Date()), .progressed(percent: 44))
     }
 
     func testOneIdentifierPerTaskMatchesTheServersPush() {

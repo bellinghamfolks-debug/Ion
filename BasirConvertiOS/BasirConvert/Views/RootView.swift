@@ -68,6 +68,9 @@ struct RootView: View {
         .onChange(of: scenePhase) { phase in
             AppActivity.record(screen: "application", action: phase == .active ? "foreground" : "background")
             guard phase == .active else { return }
+            // Replace anything the Lock Screen or a notification still shows
+            // from earlier with the server's current status.
+            if !isUnitTestHost { Task { await JobWatcher.shared.refreshAll(reason: "opened") } }
             applyTheme()
             if let link = SharedLinks.takeLatestVideo() { sharedVideoLink = SharedVideoLink(url: link) }
             // Carry on quietly; the video screen, if open, shows the progress. It is opened

@@ -515,6 +515,27 @@ struct DocumentMetadata: Codable, Hashable, Sendable {
 
 /// The server quality manifest and the app's own Word-package check,
 /// reduced to the facts a person needs to trust the result.
+struct ReviewPage: Codable, Equatable, Hashable, Sendable {
+    var page: Int
+    var reasons: [String]
+    var more: Int = 0
+
+    /// One sentence for a screen reader: the page number, then its reasons.
+    func spoken(arabic: Bool) -> String {
+        let head = arabic ? "الصفحة \(page)" : "Page \(page)"
+        // Reasons usually repeat the page number; say it once.
+        let cleaned = reasons.map { reason -> String in
+            for prefix in ["الصفحة \(page)، ", "Page \(page), ", "Source page \(page), "] where reason.hasPrefix(prefix) {
+                return String(reason.dropFirst(prefix.count))
+            }
+            return reason
+        }
+        var text = head + (arabic ? ": " : ": ") + cleaned.joined(separator: arabic ? "؛ " : "; ")
+        if more > 0 { text += arabic ? " (و\(more) ملاحظات أخرى)" : " (and \(more) more notes)" }
+        return text
+    }
+}
+
 struct QualityReport: Codable, Equatable, Hashable, Sendable {
     var score: Double?
     var warnings: [String]
@@ -547,6 +568,9 @@ struct QualityReport: Codable, Equatable, Hashable, Sendable {
     var artifactBytes: Int? = nil
     var numbersRequiringReview: Int? = nil
     var glossaryTermsRequiringReview: Int? = nil
+    /// Each page that needs a look, with its reasons in plain words (server
+    /// quality_metrics.review_pages). Nil from older servers.
+    var reviewPages: [ReviewPage]? = nil
 
     /// Score on a 0–100 scale whether the server reports 0–1 or 0–100.
     var percentScore: Int? {

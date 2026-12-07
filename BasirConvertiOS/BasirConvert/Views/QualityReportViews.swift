@@ -129,6 +129,21 @@ struct QualityReportCard: View {
                 }
                 .accessibilityElement(children: .combine)
             }
+            if let review = report.reviewPages, !review.isEmpty {
+                Divider()
+                Text(l10n.t("صفحات تحتاج مراجعة: \(review.count)", "Pages to review: \(review.count)"))
+                    .font(.headline).accessibilityAddTraits(.isHeader)
+                Text(l10n.t("كل سطر صفحة واحدة. قارنها بالأصل الورقي أو اطلب من مبصر التحقق منها.",
+                            "One page per line. Compare it with the printed original or ask a sighted helper to check it."))
+                    .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
+                ForEach(review, id: \.self) { item in
+                    Text(item.spoken(arabic: l10n.isArabic))
+                        .font(.subheadline)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .textSelection(.enabled)
+                        .accessibilityElement(children: .combine)
+                }
+            }
             Divider()
             Text(l10n.t("تفاصيل الصفحات والتحقق", "Page details and verification"))
                 .font(.headline).accessibilityAddTraits(.isHeader)
@@ -175,7 +190,8 @@ struct QualityReportCard: View {
     }
 
     private var exportedReport: String {
-        ([l10n.t("بصير — تقرير جودة المستند", "Basir — Document quality report"), headline] + lines.map(\.text) + pageDetails).joined(separator: "\n\n")
+        ([l10n.t("بصير — تقرير جودة المستند", "Basir — Document quality report"), headline] + lines.map(\.text)
+         + (report.reviewPages ?? []).map { $0.spoken(arabic: l10n.isArabic) } + pageDetails).joined(separator: "\n\n")
     }
 
     private var headline: String {

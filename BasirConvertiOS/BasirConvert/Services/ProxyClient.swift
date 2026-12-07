@@ -111,8 +111,10 @@ actor ProxyClient {
         var summaryIncluded: Bool? = nil
         var hybridTextPages: Int? = nil
         var hybridStatus: String? = nil
+        var reviewPages: [ReviewPage]? = nil
 
         enum CodingKeys: String, CodingKey {
+            case reviewPages = "review_pages"
             case retainedPageNumbers = "retained_page_numbers"
             case skippedBlankPageNumbers = "skipped_blank_page_numbers"
             case fallbackPageNumbers = "fallback_page_numbers"
@@ -359,7 +361,7 @@ actor ProxyClient {
         // Pre-arm while the app is active, after upload/commit. iOS receives
         // the actual result on this one request even when Basir is suspended.
         try Task.checkCancellation()
-        var readyTransfer = URLRequest(url: base.appendingPathComponent("/api/jobs/\(created.jobID)/result"))
+        var readyTransfer = URLRequest(url: Self.resultURL(base: base, jobID: created.jobID))
         applyServerHeaders(to: &readyTransfer, requestID: stableRequestID)
         readyTransfer.allowsCellularAccess = !UserDefaults.standard.bool(forKey: "network_wifi_only")
         readyTransfer.allowsConstrainedNetworkAccess = UserDefaults.standard.bool(forKey: "network_allow_low_data")
@@ -451,7 +453,8 @@ actor ProxyClient {
                     simplifiedPageNumbers: relaxedNumbers,
                     pageAccountingVerified: accountingExact,
                     pageNumberingVerified: numberingExact,
-                    artifactBytes: qualityMetrics.artifactBytes
+                    artifactBytes: qualityMetrics.artifactBytes,
+                    reviewPages: qualityMetrics.reviewPages
                 )
                 outcome = ConversionOutcome(
                     succeededItems: succeeded,
@@ -480,7 +483,7 @@ actor ProxyClient {
         if let resultPath, let absolute = URL(string: resultPath), absolute.scheme == "https" {
             resultURL = absolute
         } else {
-            resultURL = base.appendingPathComponent("/api/jobs/\(created.jobID)/result")
+            resultURL = Self.resultURL(base: base, jobID: created.jobID)
         }
         var download = URLRequest(url: resultURL)
         download.httpMethod = "GET"
@@ -642,6 +645,17 @@ actor ProxyClient {
     /// Asks the server to stop the task created with this request ID. The
     /// server identifies the task from the same key the app used to create
     /// it, so this works even if the app never learned the server job id.
+    /// A quick status read for JobWatcher (GET /api/jobs/{id}).
+    nonisolated func statusRequest(serverJobID: String) throws -> URLRequest {
+        let base = try secureBaseURL()
+        var request = URLRequest(url: base.appendingPathComponent("/api/jobs/\(serverJobID)"))
+        request.httpMethod = "GET"
+        request.setValue("application/json", forHTTPHeaderField: "Accept")
+        request.timeoutInterval = 20
+        applyServerHeaders(to: &request, requestID: UUID().uuidString)
+        return request
+    }
+
     /// The long request iOS holds open for JobWatcher: the server answers
     /// when the task ends, or (until=step) at its next quarter.
     nonisolated func waitRequest(serverJobID: String, after: Int, until: String, maxSeconds: Int) throws -> URLRequest {
@@ -777,6 +791,20 @@ actor ProxyClient {
         request.setValue(configuration.clientToken, forHTTPHeaderField: "X-Basir-Client-Token")
     }
 
+    /// Settings › "Download a smaller copy": on unless turned off.
+    static var prefersCompactResult: Bool {
+        UserDefaults.standard.object(forKey: "prefer_compact_result") as? Bool ?? true
+    }
+
+    /// The result's address; asks for the smaller copy when preferred (the
+    /// server answers with the original when there is none).
+    static func resultURL(base: URL, jobID: String, compact: Bool = prefersCompactResult) -> URL {
+        let url = base.appendingPathComponent("/api/jobs/\(jobID)/result")
+        guard compact, var parts = URLComponents(url: url, resolvingAgainstBaseURL: false) else { return url }
+        parts.queryItems = [URLQueryItem(name: "variant", value: "compact")]
+        return parts.url ?? url
+    }
+
     private func downloadReadyResult(
         request: URLRequest, jobID: String, outputURL: URL,
         expectedPages: Int, expectedTables: Int, expectedImages: Int,
@@ -788,7 +816,10 @@ actor ProxyClient {
             BackgroundResultInbox.shared.cancel(resultURL: url)
         }
         let attempts = ReadyResultRetry.maximumAttempts
-        for attempt in 0..<attempts {
+        var attempt = 0
+        var compactWaits = 0
+        while attempt < attempts {
+            defer { attempt += 1 }
             try Task.checkCancellation()
             var response: HTTPURLResponse?
             do {
@@ -809,6 +840,20 @@ actor ProxyClient {
                 defer { if !Task.isCancelled { try? FileManager.default.removeItem(at: temporary) } }
                 response = received
                 try Task.checkCancellation()
+                if received.statusCode == 202 {
+                    // The smaller copy is still being made (a few minutes at
+                    // most); waiting does not use up a download attempt.
+                    compactWaits += 1
+                    let delay = Self.retryAfter(received) ?? 15
+                    logger.record("RESULT_COMPACT_PENDING apiJob=\(jobID) wait=\(compactWaits) delay=\(delay)")
+                    if compactWaits <= ReadyResultRetry.maximumCompactWaits {
+                        progress(.init(current: 0, total: 0, stage: .downloading, detail: "compact_preparing"))
+                        try await Task.sleep(nanoseconds: UInt64(min(60, max(5, delay)) * 1_000_000_000))
+                        attempt -= 1
+                        continue
+                    }
+                    throw BasirError.checksumMismatch
+                }
                 try validateDownloadedHTTP(received, temporary: temporary)
                 try validateResultResponse(received)
                 let size = try temporary.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0

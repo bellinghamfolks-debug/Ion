@@ -249,3 +249,64 @@ final class DiagnosticLogger: @unchecked Sendable {
     }
 }
 
+
+/// One file with everything needed to understand a task: the app and device,
+/// the task, its status on the server right now, its own log, and the end of
+/// the app-wide log (background wake-ups, transfers, notifications).
+enum DiagnosticBundle {
+    static let globalTailLines = 3_000
+
+    static func make(job: BasirJob, arabic: Bool) async -> URL? {
+        var sections: [String] = []
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
+        let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?"
+        let stamp = ISO8601DateFormatter().string(from: Date())
+        sections.append("""
+        === Basir diagnostic report ===
+        created=\(stamp) app=\(version) build=\(build) os=\(ProcessInfo.processInfo.operatingSystemVersionString)
+        task=\(job.sourceName) appJob=\(job.id.uuidString) serverJob=\(job.remoteJobID ?? "none") request=\(job.requestID)
+        status=\(job.status.rawValue) stage=\(job.progress.stage.rawValue) current=\(job.progress.current) total=\(job.progress.total) transferred=\(job.progress.transferredBytes) totalBytes=\(job.progress.totalBytes)
+        created=\(ISO8601DateFormatter().string(from: job.createdAt)) updated=\(ISO8601DateFormatter().string(from: job.updatedAt)) failedPages=\(job.failedItems)
+        """)
+        sections.append("=== Server status now ===\n" + (await serverStatus(job) ?? "unavailable (no connection or no server task)"))
+        if let url = job.diagnosticURL, let text = try? String(contentsOf: url, encoding: .utf8) {
+            sections.append("=== Task log ===\n" + text)
+        } else {
+            sections.append("=== Task log ===\nnot found")
+        }
+        if let url = DiagnosticLogger.globalLogURL(), let text = try? String(contentsOf: url, encoding: .utf8) {
+            let lines = text.split(separator: "\n", omittingEmptySubsequences: false)
+            sections.append("=== App-wide log (last \(globalTailLines) lines) ===\n"
+                            + lines.suffix(globalTailLines).joined(separator: "\n"))
+        }
+        let name = job.sourceName.replacingOccurrences(of: "/", with: "-")
+        let file = FileManager.default.temporaryDirectory
+            .appendingPathComponent(arabic ? "تقرير بصير - \(name).txt" : "Basir report - \(name).txt")
+        do {
+            try Data(sections.joined(separator: "\n\n").utf8).write(to: file, options: .atomic)
+            return file
+        } catch {
+            return job.diagnosticURL
+        }
+    }
+
+    private static func serverStatus(_ job: BasirJob) async -> String? {
+        guard let remote = job.remoteJobID,
+              let request = try? ProxyClient(configuration: BundledServerConfiguration.current())
+                .statusRequest(serverJobID: remote) else { return nil }
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.timeoutIntervalForRequest = 10
+        configuration.timeoutIntervalForResource = 15
+        guard let fetched = try? await URLSession(configuration: configuration).data(for: request) else {
+            return nil
+        }
+        let (data, response) = fetched
+        let http = (response as? HTTPURLResponse)?.statusCode ?? 0
+        var body = String(decoding: data.prefix(200_000), as: UTF8.self)
+        if let object = try? JSONSerialization.jsonObject(with: data),
+           let pretty = try? JSONSerialization.data(withJSONObject: object, options: [.prettyPrinted, .sortedKeys]) {
+            body = String(decoding: pretty.prefix(200_000), as: UTF8.self)
+        }
+        return "http=\(http)\n" + body
+    }
+}

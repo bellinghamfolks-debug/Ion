@@ -373,6 +373,7 @@ final class AppViewModel: ObservableObject {
         let removed = jobs.remove(at: index)
         if let remote = removed.remoteJobID, let base = serverConfiguration?.secureBaseURL {
             BackgroundResultInbox.shared.cancel(resultURL: base.appendingPathComponent("/api/jobs/\(remote)/result"))
+            BackgroundTransferCoordinator.shared.discardPartial(resultURL: base.appendingPathComponent("/api/jobs/\(remote)/result"))
         }
         // Removing a task that may still be converting on the server (paused,
         // queued, waiting, or with an unconfirmed cancellation) stops it there.

@@ -782,7 +782,13 @@ actor ProxyClient {
         expectedPages: Int, expectedTables: Int, expectedImages: Int,
         progress: @escaping @Sendable (ConversionProgress) -> Void, logger: DiagnosticLogger
     ) async throws -> Bool {
-        for attempt in 0..<4 {
+        // The conversion is finished: never compete with a second copy of the
+        // same large result. A completed receipt is still used below.
+        if BackgroundResultInbox.shared.readyResult(for: request) == nil, let url = request.url {
+            BackgroundResultInbox.shared.cancel(resultURL: url)
+        }
+        let attempts = ReadyResultRetry.maximumAttempts
+        for attempt in 0..<attempts {
             try Task.checkCancellation()
             var response: HTTPURLResponse?
             do {
@@ -802,8 +808,9 @@ actor ProxyClient {
                 try validateResultResponse(received)
                 let size = try temporary.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
                 guard size > 0 else { throw BasirError.checksumMismatch }
-                if let raw = received.value(forHTTPHeaderField: "Content-Length"),
-                   let expected = Int64(raw), expected != Int64(size) {
+                // A resumed (206) or chunked answer carries no whole-file
+                // Content-Length; the server's artifact size is authoritative.
+                if let expected = ReadyResultRetry.expectedFileBytes(received), expected != Int64(size) {
                     throw BasirError.checksumMismatch
                 }
                 progress(.init(current: 0, total: 0, stage: .downloading, detail: "result_verifying",
@@ -816,7 +823,7 @@ actor ProxyClient {
             } catch {
                 try Task.checkCancellation()
                 if let url = request.url { BackgroundResultInbox.shared.cancel(resultURL: url) }
-                guard attempt < 3, ReadyResultRetry.shouldRetry(error, status: response?.statusCode) else { throw error }
+                guard attempt < attempts - 1, ReadyResultRetry.shouldRetry(error, status: response?.statusCode) else { throw error }
                 let delay = ReadyResultRetry.delay(attempt: attempt, retryAfter: response.flatMap(Self.retryAfter))
                 logger.record("RESULT_DOWNLOAD_RETRY apiJob=\(jobID) attempt=\(attempt + 2) delay=\(delay)")
                 progress(.init(current: 0, total: 0, stage: .downloading,

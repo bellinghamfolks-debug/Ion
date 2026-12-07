@@ -8,6 +8,20 @@ struct ReadyResultDownloadError: LocalizedError {
 }
 
 enum ReadyResultRetry {
+    /// Downloads resume from the bytes already received, so extra attempts
+    /// cost only the missing part of the file.
+    static let maximumAttempts = 10
+
+    /// Whole-file size the downloaded result must have, if the response says.
+    static func expectedFileBytes(_ response: HTTPURLResponse) -> Int64? {
+        if let raw = response.value(forHTTPHeaderField: "X-Basir-Result-Bytes"),
+           let size = Int64(raw), size > 0 { return size }
+        guard response.statusCode == 200,
+              let raw = response.value(forHTTPHeaderField: "Content-Length"),
+              let size = Int64(raw), size > 0 else { return nil }
+        return size
+    }
+
     static func shouldRetry(_ error: Error, status: Int?) -> Bool {
         if error is CancellationError { return false }
         if let status, !(200..<300).contains(status) {
@@ -16,7 +30,8 @@ enum ReadyResultRetry {
         if let url = error as? URLError {
             return [.timedOut, .networkConnectionLost, .notConnectedToInternet,
                     .cannotConnectToHost, .cannotFindHost, .dnsLookupFailed,
-                    .cannotDecodeContentData].contains(url.code)
+                    .cannotDecodeContentData, .backgroundSessionWasDisconnected,
+                    .secureConnectionFailed, .cannotLoadFromNetwork].contains(url.code)
         }
         if let basir = error as? BasirError {
             switch basir {

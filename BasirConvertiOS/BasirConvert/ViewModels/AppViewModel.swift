@@ -38,6 +38,8 @@ final class AppViewModel: ObservableObject {
     private var lastAnnouncedStep: JobStep?
     private let liveActivity = JobLiveActivityController()
     private var lastAnnouncedProgress: [UUID: (current: Int, total: Int)] = [:]
+    /// Last tenth of the result download read aloud, per task.
+    private var lastAnnouncedDownloadTenth: [UUID: Int] = [:]
     var pauseRequested = false
     /// One-time notices, so iOS waking and stopping the app repeatedly in
     /// the background never repeats them.
@@ -117,6 +119,9 @@ final class AppViewModel: ObservableObject {
                 Task { @MainActor in self?.networkDidChange(snapshot) }
             }
         backgroundExecution.processingHandler = { [weak self] in
+            // Each background window first brings the followed tasks' status
+            // up to date (notification and Lock Screen), then resumes work.
+            await JobWatcher.shared.refreshAll(reason: "background_refresh")
             await self?.resumeQueueFromBackground()
         }
         backgroundExecution.expirationHandler = { [weak self] in
@@ -373,6 +378,7 @@ final class AppViewModel: ObservableObject {
         let removed = jobs.remove(at: index)
         if let remote = removed.remoteJobID, let base = serverConfiguration?.secureBaseURL {
             BackgroundResultInbox.shared.cancel(resultURL: base.appendingPathComponent("/api/jobs/\(remote)/result"))
+            BackgroundTransferCoordinator.shared.discardPartial(resultURL: base.appendingPathComponent("/api/jobs/\(remote)/result"))
         }
         // Removing a task that may still be converting on the server (paused,
         // queued, waiting, or with an unconfirmed cancellation) stops it there.
@@ -599,6 +605,8 @@ final class AppViewModel: ObservableObject {
     private func apply(_ update: ConversionProgress, to jobID: UUID) {
         guard let index = jobs.firstIndex(where: { $0.id == jobID }), jobs[index].status == .running else { return }
         if update.stage == .downloading { jobs[index].resultDownloadPending = true }
+        announceDownload(update, jobID: jobID)
+        keepScreenAwake(update.stage == .downloading)
         jobs[index].progress = JobQueuePolicy.merged(previous: jobs[index].progress, update: update)
         activeLogger?.recordProgress(update)
         let now = Date()
@@ -635,7 +643,34 @@ final class AppViewModel: ObservableObject {
         }
     }
 
+    /// Settings › "Read the download percentage aloud": every tenth of the
+    /// result file, for VoiceOver users, never repeated after a resume.
+    private func announceDownload(_ update: ConversionProgress, jobID: UUID) {
+        guard update.stage == .downloading, update.totalBytes > 0, update.transferredBytes > 0 else { return }
+        let tenth = Int(min(10, update.transferredBytes * 10 / update.totalBytes))
+        let previous = lastAnnouncedDownloadTenth[jobID] ?? 0
+        guard tenth > previous else { return }
+        lastAnnouncedDownloadTenth[jobID] = tenth
+        let enabled = UserDefaults.standard.object(forKey: "announce_download_progress") as? Bool ?? true
+        guard enabled, tenth < 10, UIAccessibility.isVoiceOverRunning, let l10n else { return }
+        UIAccessibility.post(notification: .announcement,
+                             argument: l10n.t("تم تنزيل \(tenth * 10) بالمئة من الملف",
+                                              "Downloaded \(tenth * 10) percent of the file"))
+    }
+
+    /// Settings › "Keep the screen on while the result downloads": locking
+    /// the phone is what interrupts a large download most often.
+    private func keepScreenAwake(_ downloading: Bool) {
+        let enabled = UserDefaults.standard.object(forKey: "keep_screen_awake_download") as? Bool ?? true
+        let wanted = downloading && enabled
+        if UIApplication.shared.isIdleTimerDisabled != wanted {
+            UIApplication.shared.isIdleTimerDisabled = wanted
+            activeLogger?.record("SCREEN keepAwake=\(wanted)")
+        }
+    }
+
     func handleCancellation(jobID: UUID, logger: DiagnosticLogger) {
+        keepScreenAwake(false)
         logger.record(networkPauseRequested ? "WAITING_NETWORK" : (pauseRequested ? "PAUSED" : "CANCELLED"))
         if let index = jobs.firstIndex(where: { $0.id == jobID }) {
             if networkPauseRequested {
@@ -720,6 +755,7 @@ final class AppViewModel: ObservableObject {
     }
 
     func completeCurrentTaskAndContinue(allowNext: Bool = true) {
+        keepScreenAwake(false)
         backgroundExecution.end()
         if let selectedJobID { lastAnnouncedProgress.removeValue(forKey: selectedJobID) }
         jobTask = nil

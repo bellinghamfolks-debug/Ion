@@ -19,6 +19,11 @@ struct BasirJobActivityAttributes: ActivityAttributes {
         /// here, so a task that is still working never looks frozen between
         /// updates. Absent in pushes from older servers.
         var startedAt: Date? = nil
+        /// When the server expects the work to end: the Lock Screen bar
+        /// moves toward it on its own between the rare background updates.
+        var estimatedEnd: Date? = nil
+        /// When the shown percentage was last confirmed by the server.
+        var confirmedAt: Date? = nil
     }
 
     var fileName: String

@@ -46,6 +46,103 @@ final class ReadyResultRetryTests: XCTestCase {
         XCTAssertFalse(ReadyResultRetry.shouldRetry(URLError(.cancelled), status: nil))
     }
 
+    func testInterruptedResultResumesFromReceivedBytesOnly() throws {
+        let meta = BackgroundTransferCoordinator.PartialMeta(etag: "\"abc\"", total: 53_043_395)
+        let resume = try XCTUnwrap(BackgroundTransferCoordinator.resumeRange(meta: meta, partialBytes: 42_467_328))
+        XCTAssertEqual(resume.range, "bytes=42467328-")
+        XCTAssertEqual(resume.ifRange, "\"abc\"")
+        XCTAssertNil(BackgroundTransferCoordinator.resumeRange(meta: meta, partialBytes: 0))
+        XCTAssertNil(BackgroundTransferCoordinator.resumeRange(meta: meta, partialBytes: 53_043_395))
+        XCTAssertNil(BackgroundTransferCoordinator.resumeRange(meta: nil, partialBytes: 10))
+        XCTAssertNil(BackgroundTransferCoordinator.resumeRange(
+            meta: .init(etag: "", total: 100), partialBytes: 10))
+    }
+
+    func testOnlyAnExactContinuationIsAppendedToThePartial() throws {
+        let url = try XCTUnwrap(URL(string: "https://server.test/api/jobs/abc/result"))
+        let meta = BackgroundTransferCoordinator.PartialMeta(etag: "\"e1\"", total: 1000)
+        func response(_ status: Int, _ headers: [String: String]) throws -> HTTPURLResponse {
+            try XCTUnwrap(HTTPURLResponse(url: url, statusCode: status, httpVersion: nil, headerFields: headers))
+        }
+        let exact = try response(206, ["ETag": "\"e1\"", "Content-Range": "bytes 400-999/1000"])
+        XCTAssertTrue(BackgroundTransferCoordinator.continuesPartial(exact, from: 400, meta: meta))
+        XCTAssertFalse(BackgroundTransferCoordinator.continuesPartial(exact, from: 300, meta: meta))
+        let changed = try response(206, ["ETag": "\"e2\"", "Content-Range": "bytes 400-999/1000"])
+        XCTAssertFalse(BackgroundTransferCoordinator.continuesPartial(changed, from: 400, meta: meta))
+        let whole = try response(200, ["ETag": "\"e1\""])
+        XCTAssertFalse(BackgroundTransferCoordinator.continuesPartial(whole, from: 400, meta: meta))
+    }
+
+    func testResumedAnswerIsCheckedAgainstTheWholeResultSize() throws {
+        let url = try XCTUnwrap(URL(string: "https://server.test/api/jobs/abc/result"))
+        let resumed = try XCTUnwrap(HTTPURLResponse(url: url, statusCode: 206, httpVersion: nil,
+            headerFields: ["Content-Length": "600", "X-Basir-Result-Bytes": "1000"]))
+        XCTAssertEqual(ReadyResultRetry.expectedFileBytes(resumed), 1000)
+        let ranged = try XCTUnwrap(HTTPURLResponse(url: url, statusCode: 206, httpVersion: nil,
+            headerFields: ["Content-Length": "600"]))
+        XCTAssertNil(ReadyResultRetry.expectedFileBytes(ranged))
+        let plain = try XCTUnwrap(HTTPURLResponse(url: url, statusCode: 200, httpVersion: nil,
+            headerFields: ["Content-Length": "1000"]))
+        XCTAssertEqual(ReadyResultRetry.expectedFileBytes(plain), 1000)
+        XCTAssertGreaterThanOrEqual(ReadyResultRetry.maximumAttempts, 8)
+        XCTAssertTrue(ReadyResultRetry.shouldRetry(URLError(.backgroundSessionWasDisconnected), status: nil))
+    }
+
+    func testPartialIdentityIgnoresWaitQuery() throws {
+        let waiting = try XCTUnwrap(URL(string: "https://server.test/api/jobs/abc/result?wait=3300"))
+        let direct = try XCTUnwrap(URL(string: "https://server.test/api/jobs/abc/result"))
+        let other = try XCTUnwrap(URL(string: "https://server.test/api/jobs/xyz/result"))
+        XCTAssertEqual(BackgroundTransferCoordinator.partialKey(for: waiting), BackgroundTransferCoordinator.partialKey(for: direct))
+        XCTAssertNotEqual(BackgroundTransferCoordinator.partialKey(for: direct), BackgroundTransferCoordinator.partialKey(for: other))
+    }
+
+    func testTrimmedReportKeepsWholeLinesFromStartAndEnd() throws {
+        var text = "SESSION START first line\n"
+        let filler = String(repeating: "x", count: 200)
+        var index = 0
+        while text.utf8.count <= DiagnosticLogger.maximumFileBytes + 1024 {
+            text += "line \(index) مرحبا \(filler)\n"
+            index += 1
+        }
+        text += "LAST LINE\n"
+        let trimmed = DiagnosticLogger.trimmed(Data(text.utf8))
+        XCTAssertLessThanOrEqual(trimmed.count, DiagnosticLogger.maximumFileBytes)
+        let output = try XCTUnwrap(String(data: trimmed, encoding: .utf8))
+        XCTAssertTrue(output.hasPrefix("SESSION START first line\n"))
+        XCTAssertTrue(output.hasSuffix("LAST LINE\n"))
+        XCTAssertTrue(output.contains("bytes of older lines omitted"))
+        for line in output.split(separator: "\n") where line.hasPrefix("line ") {
+            XCTAssertTrue(line.hasSuffix(filler), "a line was cut in the middle")
+        }
+    }
+
+    func testGiantLineIsCappedAndErrorsAreDescribed() {
+        let long = String(repeating: "٤", count: DiagnosticLogger.maximumLineCharacters + 500)
+        let capped = DiagnosticLogger.capped(long)
+        XCTAssertTrue(capped.contains("500 characters omitted"))
+        let described = DiagnosticLogger.describe(URLError(.networkConnectionLost))
+        XCTAssertTrue(described.contains("urlCode=-1005"))
+        let wrapped = DiagnosticLogger.describe(ReadyResultDownloadError(jobID: "abc", cause: BasirError.checksumMismatch))
+        XCTAssertTrue(wrapped.contains("cause={"))
+    }
+
+    func testAttachingALogNeverErasesEarlierLines() throws {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("basir-log-\(UUID().uuidString).log")
+        defer { try? FileManager.default.removeItem(at: url) }
+        try Data("2026-01-01T00:00:00Z EARLIER SESSION\n".utf8).write(to: url)
+        let options = ConversionOptions(operation: .convert, outputMode: .full, targetLanguage: nil, embedVisuals: true,
+                                        includeMath: false, interfaceLanguage: .arabic)
+        let logger = DiagnosticLogger(sourceName: "book.pdf", options: options)
+        logger.record("NEW EVENT")
+        try logger.write(to: url)
+        try logger.write(to: url)
+        logger.record("AFTER ATTACH")
+        let text = try String(contentsOf: url, encoding: .utf8)
+        XCTAssertTrue(text.hasPrefix("2026-01-01T00:00:00Z EARLIER SESSION\n"))
+        XCTAssertEqual(text.components(separatedBy: "NEW EVENT").count, 2)
+        XCTAssertTrue(text.contains("AFTER ATTACH"))
+    }
+
     func testBackoffRespectsRetryAfterAndRemainsBounded() {
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 0, retryAfter: nil), 2)
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 2, retryAfter: nil), 8)

@@ -19,7 +19,8 @@ struct BasirJobLiveActivity: Widget {
 
     var body: some WidgetConfiguration {
         ActivityConfiguration(for: BasirJobActivityAttributes.self) { context in
-            LockScreenJobView(attributes: context.attributes, state: context.state, accent: accent)
+            LockScreenJobView(attributes: context.attributes, state: context.state, accent: accent,
+                              isStale: context.isStale)
                 .environment(\.layoutDirection, context.attributes.isArabic ? .rightToLeft : .leftToRight)
                 .activityBackgroundTint(Color.black.opacity(0.82))
                 .activitySystemActionForegroundColor(accent)
@@ -88,6 +89,24 @@ private struct LockScreenJobView: View {
     let attributes: BasirJobActivityAttributes
     let state: BasirJobActivityAttributes.ContentState
     let accent: Color
+    var isStale: Bool = false
+
+    private var arabic: Bool { attributes.isArabic }
+
+    /// The bar moves on its own toward the server's expected finish.
+    private var estimatedRange: ClosedRange<Date>? {
+        guard !state.isFinished, !state.isPaused, let start = state.startedAt, let end = state.estimatedEnd,
+              end > start else { return nil }
+        return start...end
+    }
+
+    private func clock(_ date: Date) -> String {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: arabic ? "ar" : "en")
+        formatter.dateStyle = .none
+        formatter.timeStyle = .short
+        return formatter.string(from: date)
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -105,7 +124,28 @@ private struct LockScreenJobView: View {
                     .font(.headline.monospacedDigit())
                     .foregroundStyle(.white)
             }
-            ProgressView(value: Double(state.percent), total: 100).tint(accent)
+            if let range = estimatedRange, !isStale {
+                ProgressView(timerInterval: range, countsDown: false) {
+                    EmptyView()
+                } currentValueLabel: {
+                    EmptyView()
+                }
+                .tint(accent)
+                .accessibilityHidden(true)
+                Text(arabic ? "تقدير: يُتوقع الانتهاء نحو الساعة \(clock(range.upperBound))"
+                            : "Estimate: expected to finish around \(clock(range.upperBound))")
+                    .font(.caption)
+                    .foregroundStyle(.white.opacity(0.8))
+            } else {
+                ProgressView(value: Double(state.percent), total: 100).tint(accent)
+                    .accessibilityHidden(true)
+            }
+            if isStale && !state.isFinished {
+                Text(arabic ? "قد تكون هذه المعلومات قديمة. افتح بصير لمعرفة الحالة الآن."
+                            : "This may be out of date. Open Basir to see the current status.")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(accent)
+            }
             HStack(spacing: 6) {
                 ForEach(Array(attributes.stepNames.enumerated()), id: \.offset) { index, name in
                     Text(name)

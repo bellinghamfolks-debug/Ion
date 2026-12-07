@@ -8,16 +8,48 @@ final class DiagnosticLogger: @unchecked Sendable {
     private var lastNetworkSignature = ""
     private let formatter = ISO8601DateFormatter()
     private static let maximumMemoryLines = 4_000
+    /// One line never exceeds this many characters: a giant line (a page
+    /// list, a server error body) must not crowd out everything else.
+    static let maximumLineCharacters = 6_000
+    /// Every write to every log file goes through this one lock, so lines
+    /// from different threads never overwrite each other.
+    private static let fileLock = NSLock()
+    /// A task's own log keeps its beginning and its end: the start says what
+    /// was asked, the end says how it finished.
+    static let maximumFileBytes = 8 * 1024 * 1024
+    static let keptHeadBytes = 512 * 1024
+    static let keptTailBytes = 6 * 1024 * 1024
+
+    /// Loggers of tasks in progress, so app-wide events (locking the phone,
+    /// going to the background) appear in each running task's own report.
+    private static let liveLock = NSLock()
+    private static let live = NSHashTable<DiagnosticLogger>.weakObjects()
+
+    /// Record an app-wide event in every running task's log and the live log.
+    static func broadcast(_ event: String) {
+        liveLock.lock()
+        let loggers = live.allObjects
+        liveLock.unlock()
+        recordGlobal(event)
+        loggers.forEach { $0.record(event, global: false) }
+    }
 
     init(sourceName: String, options: ConversionOptions, destinationURL: URL? = nil) {
         self.destinationURL = destinationURL
+        Self.liveLock.lock()
+        Self.live.add(self)
+        Self.liveLock.unlock()
         let sourceType = URL(fileURLWithPath: sourceName).pathExtension.lowercased()
         record("SESSION START sourceType=\(sourceType.isEmpty ? "unknown" : sourceType) operation=\(options.operation.rawValue) mode=\(options.encodedMode)")
         record(Self.environmentSummary())
     }
 
     func record(_ event: String) {
-        let line = "\(formatter.string(from: Date())) \(Self.redact(event))"
+        record(event, global: true)
+    }
+
+    private func record(_ event: String, global includeGlobal: Bool) {
+        let line = "\(formatter.string(from: Date())) \(Self.capped(Self.redact(event)))"
         lock.lock()
         lines.append(line)
         if lines.count > Self.maximumMemoryLines {
@@ -27,7 +59,7 @@ final class DiagnosticLogger: @unchecked Sendable {
         lock.unlock()
 
         if let destination { Self.append(line: line, to: destination) }
-        if let global = Self.globalLogURL(), global != destination {
+        if includeGlobal, let global = Self.globalLogURL(), global != destination {
             Self.append(line: line, to: global)
         }
     }
@@ -58,6 +90,24 @@ final class DiagnosticLogger: @unchecked Sendable {
         record("NETWORK reason=\(reason) connected=\(snapshot.isConnected) wifi=\(snapshot.usesWiFi) expensive=\(snapshot.isExpensive) constrained=\(snapshot.isConstrained)")
     }
 
+    /// One-line description of any error: its type, domain/code and message,
+    /// and the underlying error when there is one.
+    static func describe(_ error: Error) -> String {
+        let ns = error as NSError
+        var text = "type=\(String(reflecting: type(of: error))) domain=\(ns.domain) code=\(ns.code) message=\(error.localizedDescription)"
+        if let url = error as? URLError {
+            text += " urlCode=\(url.code.rawValue)"
+            if url.userInfo[NSURLSessionDownloadTaskResumeData] != nil { text += " resumable=true" }
+        }
+        if let underlying = ns.userInfo[NSUnderlyingErrorKey] as? NSError {
+            text += " underlying=\(underlying.domain)#\(underlying.code)"
+        }
+        if let ready = error as? ReadyResultDownloadError {
+            text += " cause={\(describe(ready.cause))}"
+        }
+        return text
+    }
+
     func recordError(_ error: Error, context: String) {
         let typeName = String(reflecting: type(of: error))
         if let urlError = error as? URLError {
@@ -67,19 +117,31 @@ final class DiagnosticLogger: @unchecked Sendable {
         }
     }
 
+    /// Attach this task's log file. Lines already in the file (from an
+    /// earlier launch or session of the same task) are kept: only lines the
+    /// file does not have yet are added.
     func write(to url: URL) throws {
         lock.lock()
+        let previous = destinationURL
         destinationURL = url
-        let snapshot = lines.joined(separator: "\n") + "\n"
+        let snapshot = lines
         lock.unlock()
+        // Lines recorded while attached to this file are already in it.
+        guard previous != url else { return }
         try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
-        try Data(snapshot.utf8).write(to: url, options: .atomic)
+        Self.fileLock.lock()
+        defer { Self.fileLock.unlock() }
+        let existing = (try? String(contentsOf: url, encoding: .utf8)) ?? ""
+        let present = Set(existing.split(separator: "\n", omittingEmptySubsequences: true).map(String.init))
+        let missing = snapshot.filter { !present.contains($0) }
+        guard !missing.isEmpty else { return }
+        Self.appendLocked(Data((missing.joined(separator: "\n") + "\n").utf8), to: url)
     }
 
     static func recordGlobal(_ event: String) {
         guard let url = globalLogURL() else { return }
         let stamp = ISO8601DateFormatter().string(from: Date())
-        append(line: "\(stamp) \(redact(event))", to: url)
+        append(line: "\(stamp) \(capped(redact(event)))", to: url)
     }
 
     static func globalLogURL() -> URL? {
@@ -96,7 +158,6 @@ final class DiagnosticLogger: @unchecked Sendable {
             if !FileManager.default.fileExists(atPath: url.path) {
                 FileManager.default.createFile(atPath: url.path, contents: Data())
             }
-            trimIfNeeded(url)
             return url
         } catch {
             return nil
@@ -117,28 +178,57 @@ final class DiagnosticLogger: @unchecked Sendable {
     }
 
     private static func append(line: String, to url: URL) {
+        fileLock.lock()
+        defer { fileLock.unlock() }
+        appendLocked(Data((line + "\n").utf8), to: url)
+    }
+
+    /// Caller holds fileLock.
+    private static func appendLocked(_ data: Data, to url: URL) {
         do {
             try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
             if !FileManager.default.fileExists(atPath: url.path) {
                 FileManager.default.createFile(atPath: url.path, contents: Data())
             }
             let handle = try FileHandle(forWritingTo: url)
-            try handle.seekToEnd()
-            try handle.write(contentsOf: Data((line + "\n").utf8))
-            try handle.close()
-            trimIfNeeded(url)
+            defer { try? handle.close() }
+            let size = try handle.seekToEnd()
+            try handle.write(contentsOf: data)
+            if size + UInt64(data.count) > UInt64(maximumFileBytes) {
+                try? handle.close()
+                trim(url)
+            }
         } catch {
             // Diagnostics must never be able to break a conversion.
         }
     }
 
-    private static func trimIfNeeded(_ url: URL) {
-        guard let attributes = try? FileManager.default.attributesOfItem(atPath: url.path),
-              let size = attributes[.size] as? NSNumber,
-              size.int64Value > 2 * 1024 * 1024,
-              let data = try? Data(contentsOf: url), data.count > 1024 * 1024 else { return }
-        let tail = data.suffix(1024 * 1024)
-        try? Data(tail).write(to: url, options: .atomic)
+    static func capped(_ text: String) -> String {
+        guard text.count > maximumLineCharacters else { return text }
+        let omitted = text.count - maximumLineCharacters
+        return String(text.prefix(maximumLineCharacters)) + " …[\(omitted) characters omitted]"
+    }
+
+    /// Keep the head and the tail, cut only between whole lines, and say
+    /// how much was left out, so the file stays valid UTF-8 and readable.
+    static func trimmed(_ data: Data) -> Data {
+        guard data.count > maximumFileBytes else { return data }
+        let newline = UInt8(ascii: "\n")
+        var headEnd = min(keptHeadBytes, data.count)
+        while headEnd > 0, data[data.startIndex + headEnd - 1] != newline { headEnd -= 1 }
+        var tailStart = max(headEnd, data.count - keptTailBytes)
+        while tailStart < data.count, data[data.startIndex + tailStart - 1] != newline { tailStart += 1 }
+        let omitted = tailStart - headEnd
+        let marker = "… [\(omitted) bytes of older lines omitted to keep this report small] …\n"
+        var output = Data(data[data.startIndex..<(data.startIndex + headEnd)])
+        output.append(Data(marker.utf8))
+        output.append(data[(data.startIndex + tailStart)...])
+        return output
+    }
+
+    private static func trim(_ url: URL) {
+        guard let data = try? Data(contentsOf: url), data.count > maximumFileBytes else { return }
+        try? trimmed(data).write(to: url, options: .atomic)
     }
 
     private static func redact(_ text: String) -> String {
@@ -159,3 +249,64 @@ final class DiagnosticLogger: @unchecked Sendable {
     }
 }
 
+
+/// One file with everything needed to understand a task: the app and device,
+/// the task, its status on the server right now, its own log, and the end of
+/// the app-wide log (background wake-ups, transfers, notifications).
+enum DiagnosticBundle {
+    static let globalTailLines = 3_000
+
+    static func make(job: BasirJob, arabic: Bool) async -> URL? {
+        var sections: [String] = []
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
+        let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?"
+        let stamp = ISO8601DateFormatter().string(from: Date())
+        sections.append("""
+        === Basir diagnostic report ===
+        created=\(stamp) app=\(version) build=\(build) os=\(ProcessInfo.processInfo.operatingSystemVersionString)
+        task=\(job.sourceName) appJob=\(job.id.uuidString) serverJob=\(job.remoteJobID ?? "none") request=\(job.requestID)
+        status=\(job.status.rawValue) stage=\(job.progress.stage.rawValue) current=\(job.progress.current) total=\(job.progress.total) transferred=\(job.progress.transferredBytes) totalBytes=\(job.progress.totalBytes)
+        created=\(ISO8601DateFormatter().string(from: job.createdAt)) updated=\(ISO8601DateFormatter().string(from: job.updatedAt)) failedPages=\(job.failedItems)
+        """)
+        sections.append("=== Server status now ===\n" + (await serverStatus(job) ?? "unavailable (no connection or no server task)"))
+        if let url = job.diagnosticURL, let text = try? String(contentsOf: url, encoding: .utf8) {
+            sections.append("=== Task log ===\n" + text)
+        } else {
+            sections.append("=== Task log ===\nnot found")
+        }
+        if let url = DiagnosticLogger.globalLogURL(), let text = try? String(contentsOf: url, encoding: .utf8) {
+            let lines = text.split(separator: "\n", omittingEmptySubsequences: false)
+            sections.append("=== App-wide log (last \(globalTailLines) lines) ===\n"
+                            + lines.suffix(globalTailLines).joined(separator: "\n"))
+        }
+        let name = job.sourceName.replacingOccurrences(of: "/", with: "-")
+        let file = FileManager.default.temporaryDirectory
+            .appendingPathComponent(arabic ? "تقرير بصير - \(name).txt" : "Basir report - \(name).txt")
+        do {
+            try Data(sections.joined(separator: "\n\n").utf8).write(to: file, options: .atomic)
+            return file
+        } catch {
+            return job.diagnosticURL
+        }
+    }
+
+    private static func serverStatus(_ job: BasirJob) async -> String? {
+        guard let remote = job.remoteJobID,
+              let request = try? ProxyClient(configuration: BundledServerConfiguration.current())
+                .statusRequest(serverJobID: remote) else { return nil }
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.timeoutIntervalForRequest = 10
+        configuration.timeoutIntervalForResource = 15
+        guard let fetched = try? await URLSession(configuration: configuration).data(for: request) else {
+            return nil
+        }
+        let (data, response) = fetched
+        let http = (response as? HTTPURLResponse)?.statusCode ?? 0
+        var body = String(decoding: data.prefix(200_000), as: UTF8.self)
+        if let object = try? JSONSerialization.jsonObject(with: data),
+           let pretty = try? JSONSerialization.data(withJSONObject: object, options: [.prettyPrinted, .sortedKeys]) {
+            body = String(decoding: pretty.prefix(200_000), as: UTF8.self)
+        }
+        return "http=\(http)\n" + body
+    }
+}

@@ -57,7 +57,8 @@ enum JobNotifier {
 
     // MARK: Texts (pure, tested)
 
-    static func working(task: Work, title: String, percent: Int, uploading: Bool, arabic: Bool) -> Message {
+    static func working(task: Work, title: String, percent: Int, uploading: Bool, arabic: Bool,
+                        estimatedEnd: Date? = nil) -> Message {
         if uploading {
             return Message(
                 title: title,
@@ -76,12 +77,20 @@ enum JobNotifier {
         return Message(
             title: title,
             body: arabic
-                ? "\(what)\(progress). يمكنك استخدام تطبيق آخر أثناء الانتظار. قد تتأخر تحديثات التقدم في الخلفية."
-                : "\(what)\(progress). You can use another app while you wait. Background progress updates may be delayed.",
+                ? "\(what)\(progress).\(expectation(estimatedEnd, arabic: true)) يمكنك استخدام تطبيق آخر، وسيصلك إشعار عند الاكتمال."
+                : "\(what)\(progress).\(expectation(estimatedEnd, arabic: false)) You can use another app; you will be notified when it is done.",
             phase: .working)
     }
 
-    static func progress(task: Work, title: String, percent: Int, at date: Date, arabic: Bool) -> Message {
+    /// " Expected to finish around 4:35." when the server gave an estimate.
+    static func expectation(_ end: Date?, arabic: Bool, now: Date = Date()) -> String {
+        guard let end, end > now.addingTimeInterval(-60) else { return "" }
+        let time = clock(end, arabic: arabic)
+        return arabic ? " يُتوقع الانتهاء نحو الساعة \(time)." : " Expected to finish around \(time)."
+    }
+
+    static func progress(task: Work, title: String, percent: Int, at date: Date, arabic: Bool,
+                         estimatedEnd: Date? = nil) -> Message {
         let time = clock(date, arabic: arabic)
         let what: String
         switch task {
@@ -92,9 +101,45 @@ enum JobNotifier {
         return Message(
             title: title,
             body: arabic
-                ? "\(what): \(percent)٪. العمل مستمر. آخر تحديث: \(time)."
-                : "\(what): \(percent)%. Still in progress. Last updated: \(time).",
+                ? "\(what): \(percent)٪ حسب آخر تأكيد من الخادم الساعة \(time).\(expectation(estimatedEnd, arabic: true)) سيصلك إشعار عند الاكتمال."
+                : "\(what): \(percent)% as last confirmed by the server at \(time).\(expectation(estimatedEnd, arabic: false)) You will be notified when it is done.",
             phase: .progress)
+    }
+
+    /// The reminder shown at the expected finish (plus a margin) if no
+    /// completion notice replaced it: the background wake-up may be late.
+    static func check(task: Work, title: String, estimatedEnd: Date, arabic: Bool) -> Message {
+        let time = clock(estimatedEnd, arabic: arabic)
+        return Message(
+            title: title,
+            body: arabic
+                ? "كان متوقعًا أن ينتهي العمل نحو الساعة \(time). إن لم يصلك إشعار الاكتمال، افتح بصير لمعرفة الحالة الآن."
+                : "The work was expected to finish around \(time). If no completion notice arrived, open Basir to see the current status.",
+            phase: .progress)
+    }
+
+    static func checkIdentifier(_ id: String) -> String { "basir-\(id)-check" }
+
+    /// Schedules (or moves) the reminder for the expected finish time.
+    static func scheduleCheck(id: String, task: Work, title: String, estimatedEnd: Date?, arabic: Bool,
+                              openJob: UUID? = nil) {
+        let center = UNUserNotificationCenter.current()
+        guard isEnabled, let estimatedEnd else { return }
+        let at = estimatedEnd.addingTimeInterval(10 * 60)
+        let delay = at.timeIntervalSinceNow
+        guard delay > 30 else { return }
+        let message = check(task: task, title: title, estimatedEnd: estimatedEnd, arabic: arabic)
+        let content = UNMutableNotificationContent()
+        content.title = message.title
+        content.body = message.body
+        content.threadIdentifier = "basir-job-\(id)"
+        var info: [String: String] = ["basir_kind": "check"]
+        if let openJob { info["job_id"] = openJob.uuidString }
+        content.userInfo = info
+        content.interruptionLevel = .active
+        content.sound = .default
+        let trigger = UNTimeIntervalNotificationTrigger(timeInterval: delay, repeats: false)
+        center.add(UNNotificationRequest(identifier: checkIdentifier(id), content: content, trigger: trigger))
     }
 
     static func uploadNeedsApp(title: String, percent: Int, arabic: Bool) -> Message {
@@ -194,6 +239,10 @@ enum JobNotifier {
             content.sound = .default
         }
         content.relevanceScore = Double(message.phase.rawValue + 1) / 6
+        if message.phase.rawValue >= Phase.ready.rawValue {
+            // The outcome is known: no reminder to check.
+            UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [checkIdentifier(id)])
+        }
         let request = UNNotificationRequest(identifier: identifier(id), content: content, trigger: nil)
         UNUserNotificationCenter.current().add(request) { error in
             if let error {
@@ -216,8 +265,8 @@ enum JobNotifier {
     /// Removes the task's notification (after a cancellation).
     static func remove(_ id: String) {
         let center = UNUserNotificationCenter.current()
-        center.removeDeliveredNotifications(withIdentifiers: [identifier(id)])
-        center.removePendingNotificationRequests(withIdentifiers: [identifier(id)])
+        center.removeDeliveredNotifications(withIdentifiers: [identifier(id), checkIdentifier(id)])
+        center.removePendingNotificationRequests(withIdentifiers: [identifier(id), checkIdentifier(id)])
         reset(id)
     }
 

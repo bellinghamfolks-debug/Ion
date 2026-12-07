@@ -266,6 +266,9 @@ struct SettingsView: View {
 struct AdvancedSettingsView: View {
     @EnvironmentObject private var l10n: L10n
     @EnvironmentObject private var settings: SettingsStore
+    @AppStorage("prefer_compact_result") private var preferCompactResult = true
+    @AppStorage("keep_screen_awake_download") private var keepScreenAwake = true
+    @AppStorage("announce_download_progress") private var announceDownload = true
 
     var body: some View {
         ZStack {
@@ -374,6 +377,19 @@ struct AdvancedSettingsView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             Toggle(l10n.t("تخطي الصفحات الفارغة", "Skip blank pages"), isOn: $settings.skipBlankPages)
+            Text(l10n.t("عند إيقافه تبقى كل صفحة فارغة في الملف بعبارة «صفحة فارغة»، فتطابق أرقام الصفحات الكتاب الورقي.",
+                        "When off, each blank page stays in the file as “Blank page”, so page numbers match the printed book."))
+                .font(.footnote)
+                .foregroundStyle(BasirPalette.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
+            Toggle(l10n.t("تنزيل نسخة أصغر من ملف Word", "Download a smaller copy of the Word file"), isOn: $preferCompactResult)
+            Text(l10n.t("النص والعناوين والجداول والأوصاف كما هي تمامًا؛ تُحفظ صور الصفحات بحجم أصغر فيصبح التنزيل أسرع. قد ينتظر بصير بضع دقائق حتى تجهز النسخة الأصغر.",
+                        "Text, headings, tables and descriptions stay exactly the same; page pictures are stored smaller so the download is faster. Basir may wait a few minutes for the smaller copy."))
+                .font(.footnote)
+                .foregroundStyle(BasirPalette.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
+            Toggle(l10n.t("إبقاء الشاشة مضاءة أثناء تنزيل النتيجة", "Keep the screen on while the result downloads"), isOn: $keepScreenAwake)
+            Toggle(l10n.t("قراءة نسبة التنزيل بصوت VoiceOver", "Read the download percentage with VoiceOver"), isOn: $announceDownload)
             Toggle(l10n.t("استخدام النص الأصلي في PDF متى كان موثوقًا", "Use the PDF’s original text when reliable"), isOn: $settings.preferPDFText)
             VStack(alignment: .leading, spacing: 7) {
                 Text(l10n.t("صفحات PDF المطلوبة", "PDF pages"))

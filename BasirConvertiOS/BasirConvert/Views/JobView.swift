@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Task details, shown as an expandable sheet from the compact task bar or
 /// the Tasks tab. It no longer covers the whole app while a task runs.
@@ -9,6 +10,7 @@ struct JobView: View {
     @EnvironmentObject private var library: OutputLibraryStore
     @State private var previewURL: URL?
     @State private var shareURL: URL?
+    @State private var preparingReport = false
     @State private var exportURL: URL?
     @State private var readerURL: URL?
     @State private var showCancelConfirmation = false
@@ -273,12 +275,42 @@ struct JobView: View {
     }
 
     @ViewBuilder private var helpLink: some View {
-        if let diagnostic = viewModel.diagnosticURL {
-            ShareLink(item: diagnostic) {
-                Label(l10n.t("مشاركة تقرير المشكلة", "Share diagnostic report"), systemImage: "lifepreserver")
+        if let job = viewModel.selectedJob {
+            if let remote = job.remoteJobID {
+                HStack(spacing: BasirSpacing.s) {
+                    Text(l10n.t("رقم المهمة على الخادم: ", "Server task number: ") + remote)
+                        .font(.footnote.monospaced())
+                        .foregroundStyle(BasirPalette.secondaryText)
+                        .textSelection(.enabled)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Button {
+                        UIPasteboard.general.string = remote
+                        UIAccessibility.post(notification: .announcement,
+                                             argument: l10n.t("نُسخ رقم المهمة", "Task number copied"))
+                    } label: {
+                        Image(systemName: "doc.on.doc")
+                            .frame(minWidth: 44, minHeight: 44)
+                    }
+                    .accessibilityLabel(l10n.t("نسخ رقم المهمة على الخادم", "Copy server task number"))
+                }
+            }
+            Button {
+                guard !preparingReport else { return }
+                preparingReport = true
+                Task {
+                    let file = await DiagnosticBundle.make(job: job, arabic: l10n.isArabic)
+                    preparingReport = false
+                    if let file { shareURL = file }
+                }
+            } label: {
+                Label(preparingReport ? l10n.t("جارٍ تجهيز التقرير…", "Preparing the report…")
+                                      : l10n.t("إرسال تقرير تشخيصي كامل", "Send a complete diagnostic report"),
+                      systemImage: "lifepreserver")
                     .frame(minHeight: 44)
             }
             .tint(BasirPalette.accent)
+            .accessibilityHint(l10n.t("يجمع سجل المهمة وسجل التطبيق وحالة المهمة على الخادم في ملف واحد للمشاركة.",
+                                      "Gathers the task log, the app log and the task's server status into one file to share."))
         }
     }
 
@@ -408,7 +440,13 @@ struct JobView: View {
         }
         if detail.hasPrefix("download_retry:") {
             let attempt = detail.dropFirst("download_retry:".count)
-            return l10n.t("إعادة تنزيل النتيجة، المحاولة \(attempt)", "Downloading result again, attempt \(attempt)")
+            let total = ReadyResultRetry.maximumAttempts
+            return l10n.t("انقطع التنزيل. يكمل بصير تلقائيًا من حيث توقف دون إعادة ما نُزّل (المحاولة \(attempt) من \(total)).",
+                          "The download was interrupted. Basir continues automatically from where it stopped, without downloading again what it already has (attempt \(attempt) of \(total)).")
+        }
+        if detail == "compact_preparing" {
+            return l10n.t("الخادم يجهّز نسخة أصغر من الملف بالنص نفسه، وسيبدأ التنزيل خلال دقائق.",
+                          "The server is preparing a smaller copy with the same text; the download starts within minutes.")
         }
         if detail == "Preparing PDF without reducing image quality" {
             return l10n.t("تصغير PDF دون تقليل جودة الصور وفحص الصفحات", "Reducing PDF size without lowering image quality and checking pages")

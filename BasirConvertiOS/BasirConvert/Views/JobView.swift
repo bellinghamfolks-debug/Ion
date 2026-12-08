@@ -11,6 +11,7 @@ struct JobView: View {
     @State private var previewURL: URL?
     @State private var shareURL: URL?
     @State private var preparingReport = false
+    @AppStorage("progress_announcements") private var progressAnnouncements = true
     @State private var exportURL: URL?
     @State private var readerURL: URL?
     @State private var showCancelConfirmation = false
@@ -125,6 +126,16 @@ struct JobView: View {
             .accessibilityValue(JobStep.spokenStatus(for: viewModel.progress, l10n: l10n))
             .accessibilityAddTraits(.updatesFrequently)
 
+            PrimaryActionButton(title: l10n.t("أين وصلت المهمة؟", "Where is the task now?"),
+                                systemImage: "speaker.wave.2.fill") {
+                UIAccessibility.post(notification: .announcement,
+                                     argument: viewModel.currentStatusSentence(l10n: l10n))
+            }
+            .accessibilityHint(l10n.t("يقرأ الحالة كاملة في جملة واحدة دون تحريك التركيز.",
+                                      "Reads the full status in one sentence without moving focus."))
+            Toggle(l10n.t("إيقاف إعلانات التقدم (يبقى إعلان الانتهاء)", "Mute progress announcements (the finish is still announced)"),
+                   isOn: $progressAnnouncements.inverted)
+                .tint(BasirPalette.accent)
             if viewModel.selectedJob?.remoteJobID != nil {
                 CardActionButton(title: l10n.t("قراءة الصفحات المتاحة الآن", "Read available pages now"), systemImage: "doc.text.magnifyingglass") { showReadingPreview = true }
             }
@@ -249,7 +260,7 @@ struct JobView: View {
                         .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
                 }
                 if let report = job.qualityReport {
-                    QualityReportCard(report: report)
+                    QualityReportCard(report: report, resultURL: viewModel.resultURL, sourceURL: job.sourceURL)
                 }
                 completionAccounting(job)
                 Text(modelSummary(job))
@@ -472,5 +483,13 @@ struct JobView: View {
             get: { source.wrappedValue.map { StablePreviewItem(url: $0) } },
             set: { source.wrappedValue = $0?.url }
         )
+    }
+}
+
+
+extension Binding where Value == Bool {
+    /// The opposite of a Boolean setting, for a switch worded the other way.
+    var inverted: Binding<Bool> {
+        Binding(get: { !wrappedValue }, set: { wrappedValue = !$0 })
     }
 }

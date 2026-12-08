@@ -22,6 +22,7 @@ private enum LibrarySort: String, CaseIterable, Identifiable {
 struct ResultLibraryView: View {
     @EnvironmentObject private var l10n: L10n
     @EnvironmentObject private var library: OutputLibraryStore
+    @EnvironmentObject private var viewModel: AppViewModel
     @State private var previewItem: OutputRecord?
     @State private var shareItem: OutputRecord?
     @State private var exportItem: OutputRecord?
@@ -87,6 +88,7 @@ struct ResultLibraryView: View {
                         .font(.system(.largeTitle, design: .rounded, weight: .bold))
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityAddTraits(.isHeader)
+                    activeTasks
                     if library.items.isEmpty {
                         InfoCard(
                             title: l10n.t("لا توجد ملفات محفوظة", "No saved files"),
@@ -140,7 +142,7 @@ struct ResultLibraryView: View {
                             .fixedSize(horizontal: false, vertical: true)
                             .accessibilityAddTraits(.isHeader)
                         if let report = item.quality {
-                            QualityReportCard(report: report)
+                            QualityReportCard(report: report, resultURL: item.url)
                         }
                     }
                     .appScreenContent()
@@ -195,6 +197,47 @@ struct ResultLibraryView: View {
                 .frame(minHeight: 44)
         }
         .tint(BasirPalette.accent)
+    }
+
+    /// Tasks still in flight, first, so My files shows everything in one
+    /// list: what is being made and what is ready.
+    @ViewBuilder private var activeTasks: some View {
+        let active = viewModel.activeJobs
+        if !active.isEmpty {
+            SectionHeading(title: l10n.t("قيد العمل: \(active.count)", "In progress: \(active.count)"))
+            ForEach(active) { job in
+                Button { viewModel.selectJob(job.id) } label: {
+                    VStack(alignment: .leading, spacing: BasirSpacing.xs) {
+                        Label(job.sourceName, systemImage: "hourglass")
+                            .font(.headline)
+                            .lineLimit(2)
+                        Text(activeStatus(job))
+                            .font(.footnote)
+                            .foregroundStyle(BasirPalette.secondaryText)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .glassSurface()
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(job.sourceName)
+                .accessibilityValue(activeStatus(job))
+                .accessibilityHint(l10n.t("اضغط مرتين لفتح المهمة", "Double-tap to open the task"))
+            }
+        }
+    }
+
+    private func activeStatus(_ job: BasirJob) -> String {
+        if job.isContinuingOnServer { return job.serverContinuationText(l10n) }
+        switch job.status {
+        case .running: return JobStep.spokenStatus(for: job.progress, l10n: l10n)
+        case .queued: return l10n.t("بانتظار دورها", "Waiting its turn")
+        case .paused: return l10n.t("متوقفة مؤقتًا", "Paused")
+        case .waitingForNetwork: return l10n.t("بانتظار الاتصال", "Waiting for a connection")
+        default: return ""
+        }
     }
 
     private func resultCard(_ item: OutputRecord) -> some View {

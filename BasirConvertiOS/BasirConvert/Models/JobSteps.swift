@@ -98,6 +98,25 @@ enum JobStep: Int, CaseIterable, Identifiable, Codable, Hashable, Sendable {
 
     /// One sentence for VoiceOver and the Live Activity, for example
     /// "Reading the content, page 3 of 10, 31 percent".
+    /// "about 15 minutes left" / "less than a minute left".
+    @MainActor
+    static func spokenRemaining(_ seconds: TimeInterval, l10n: L10n) -> String {
+        let minutes = Int((seconds / 60).rounded())
+        if minutes < 1 { return l10n.t("أقل من دقيقة متبقية", "less than a minute left") }
+        if minutes < 90 { return l10n.t("حوالي \(minutes) دقيقة متبقية", "about \(minutes) minutes left") }
+        let hours = (Double(minutes) / 60 * 2).rounded() / 2
+        let text = hours == hours.rounded() ? String(Int(hours)) : String(format: "%.1f", hours)
+        return l10n.t("حوالي \(text) ساعة متبقية", "about \(text) hours left")
+    }
+
+    /// One sentence: step, page, percent and, when known, the time left.
+    @MainActor
+    static func spokenStatus(for progress: ConversionProgress, l10n: L10n, remaining: TimeInterval?) -> String {
+        let base = spokenStatus(for: progress, l10n: l10n)
+        guard let remaining, remaining > 0, current(for: progress) != nil else { return base }
+        return base + (l10n.isArabic ? "، " : ", ") + spokenRemaining(remaining, l10n: l10n)
+    }
+
     @MainActor
     static func spokenStatus(for progress: ConversionProgress, l10n: L10n) -> String {
         guard let step = current(for: progress) else {

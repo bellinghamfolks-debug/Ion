@@ -161,6 +161,50 @@ final class SettingsStore: ObservableObject {
     var configuration: ServerConfiguration { bundledConfiguration }
     var isConfigured: Bool { bundledConfiguration.isConfigured }
 
+    /// Settings switches kept outside this store, with their recommended values.
+    static let recommendedAppSwitches: [String: Bool] = [
+        "prefer_compact_result": true,
+        "keep_screen_awake_download": true,
+        "announce_download_progress": true,
+        "progress_announcements": true,
+        "share_starts_conversion": true,
+    ]
+
+    /// "Reset to recommended settings": conversion, network, sound and
+    /// notification choices go back to Basir's defaults. Language, look,
+    /// app lock, privacy and translation choices are kept.
+    func resetToRecommended() {
+        let suite = "basir.recommended.\(UUID().uuidString)"
+        guard let empty = UserDefaults(suiteName: suite) else { return }
+        defer { empty.removePersistentDomain(forName: suite) }
+        let recommended = SettingsStore(defaults: empty, configuration: bundledConfiguration)
+        outputMode = recommended.outputMode
+        embedVisuals = recommended.embedVisuals
+        includeMath = recommended.includeMath
+        preserveSymbols = recommended.preserveSymbols
+        optimizePDF = recommended.optimizePDF
+        pdfQuality = recommended.pdfQuality
+        pageSelection = recommended.pageSelection
+        includeSpeakerNotes = recommended.includeSpeakerNotes
+        includeHiddenSlides = recommended.includeHiddenSlides
+        preserveLinks = recommended.preserveLinks
+        wifiOnly = recommended.wifiOnly
+        allowLowData = recommended.allowLowData
+        automaticResume = recommended.automaticResume
+        soundTheme = recommended.soundTheme
+        notificationsEnabled = recommended.notificationsEnabled
+        skipBlankPages = recommended.skipBlankPages
+        preferPDFText = recommended.preferPDFText
+        concurrentPages = recommended.concurrentPages
+        rotationCorrection = recommended.rotationCorrection
+        preferredModel = recommended.preferredModel
+        includeSummary = recommended.includeSummary
+        pdfReading = recommended.pdfReading
+        for (key, value) in Self.recommendedAppSwitches { defaults.set(value, forKey: key) }
+        defaults.set(0, forKey: "task_history_days")
+        save(defaults: defaults)
+    }
+
     func save(defaults: UserDefaults = .standard) {
         defaults.set(outputMode.rawValue, forKey: Key.outputMode)
         defaults.set(embedVisuals, forKey: Key.embedVisuals)

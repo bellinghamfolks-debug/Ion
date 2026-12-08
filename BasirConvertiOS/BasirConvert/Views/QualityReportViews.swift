@@ -1,3 +1,4 @@
+import PDFKit
 import SwiftUI
 
 /// Five named steps with clear done / current / waiting states.
@@ -97,62 +98,153 @@ struct QualityBadge: View {
 struct QualityReportCard: View {
     @EnvironmentObject private var l10n: L10n
     let report: QualityReport
+    /// The Word result, to open a page to review in Basir's reader.
+    var resultURL: URL? = nil
+    /// The original PDF, to share the pages to review with a helper.
+    var sourceURL: URL? = nil
+    @State private var showDetails = false
+    @State private var readerPage: ReaderTarget?
+    @State private var helperFile: ReaderTarget?
+    @State private var preparingHelper = false
+
+    struct ReaderTarget: Identifiable {
+        let id = UUID()
+        let url: URL
+        let page: Int?
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: BasirSpacing.m) {
             GlassSectionTitle(title: l10n.t("تقرير الجودة", "Quality report"),
                               systemImage: report.hasConcerns ? "checkmark.shield" : "checkmark.shield.fill")
-            Text(headline)
+            Text(summarySentence)
                 .font(.body.weight(.semibold))
                 .foregroundStyle(report.hasConcerns ? BasirPalette.warning : BasirPalette.success)
                 .fixedSize(horizontal: false, vertical: true)
-            Text(l10n.t("يعرض هذا التقرير نتائج الفحص المتاحة، ولا تمثّل الدرجة ضمانًا لدقة كل كلمة أو ترجمة.", "This report presents available checks. A score does not guarantee every word or translation is accurate."))
-                .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
-            AdaptiveStack {
-                metric(l10n.t("الصفحات المحفوظة", "Included pages"), report.retainedPages)
-                metric(l10n.t("تحتاج مراجعة", "Need review"), report.fallbackPages)
-                metric(l10n.t("أوصاف صور مفقودة", "Missing descriptions"), report.imagesMissingDescription)
-            }
-            ShareLink(item: exportedReport) {
-                Label(l10n.t("مشاركة تقرير الجودة", "Share quality report"), systemImage: "square.and.arrow.up")
-            }
-            ForEach(lines, id: \.self) { line in
-                HStack(alignment: .top, spacing: BasirSpacing.s) {
-                    Image(systemName: line.icon)
-                        .foregroundStyle(line.isConcern ? BasirPalette.warning : BasirPalette.accent)
-                        .frame(width: 22)
-                        .accessibilityHidden(true)
-                    Text(line.text)
-                        .font(.subheadline)
-                        .foregroundStyle(BasirPalette.primaryText)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .accessibilityElement(children: .combine)
-            }
             if let review = report.reviewPages, !review.isEmpty {
-                Divider()
-                Text(l10n.t("صفحات تحتاج مراجعة: \(review.count)", "Pages to review: \(review.count)"))
-                    .font(.headline).accessibilityAddTraits(.isHeader)
-                Text(l10n.t("كل سطر صفحة واحدة. قارنها بالأصل الورقي أو اطلب من مبصر التحقق منها.",
-                            "One page per line. Compare it with the printed original or ask a sighted helper to check it."))
-                    .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
-                ForEach(review, id: \.self) { item in
+                reviewList(review)
+            }
+            DisclosureGroup(isExpanded: $showDetails) {
+                VStack(alignment: .leading, spacing: BasirSpacing.m) {
+                    Text(headline)
+                        .font(.subheadline.weight(.semibold))
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(l10n.t("يعرض هذا التقرير نتائج الفحص المتاحة، ولا تمثّل الدرجة ضمانًا لدقة كل كلمة أو ترجمة.", "This report presents available checks. A score does not guarantee every word or translation is accurate."))
+                        .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
+                    AdaptiveStack {
+                        metric(l10n.t("الصفحات المحفوظة", "Included pages"), report.retainedPages)
+                        metric(l10n.t("تعذرت قراءتها", "Could not be read"), report.fallbackPages)
+                        metric(l10n.t("أوصاف صور مفقودة", "Missing descriptions"), report.imagesMissingDescription)
+                    }
+                    ShareLink(item: exportedReport) {
+                        Label(l10n.t("مشاركة تقرير الجودة", "Share quality report"), systemImage: "square.and.arrow.up")
+                    }
+                    ForEach(lines, id: \.self) { line in
+                        HStack(alignment: .top, spacing: BasirSpacing.s) {
+                            Image(systemName: line.icon)
+                                .foregroundStyle(line.isConcern ? BasirPalette.warning : BasirPalette.accent)
+                                .frame(width: 22)
+                                .accessibilityHidden(true)
+                            Text(line.text)
+                                .font(.subheadline)
+                                .foregroundStyle(BasirPalette.primaryText)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .accessibilityElement(children: .combine)
+                    }
+                    Divider()
+                    Text(l10n.t("تفاصيل الصفحات والتحقق", "Page details and verification"))
+                        .font(.headline).accessibilityAddTraits(.isHeader)
+                    ForEach(pageDetails, id: \.self) { detail in
+                        Text(detail).font(.subheadline).fixedSize(horizontal: false, vertical: true)
+                            .textSelection(.enabled)
+                    }
+                }
+                .padding(.top, BasirSpacing.s)
+            } label: {
+                Text(showDetails ? l10n.t("إخفاء التفاصيل", "Hide details") : l10n.t("عرض التفاصيل", "Show details"))
+                    .font(.subheadline.weight(.semibold))
+            }
+            .tint(BasirPalette.accent)
+        }
+        .glassSurface(accent: report.hasConcerns ? BasirPalette.warning : BasirPalette.success)
+        .fullScreenCover(item: $readerPage) { target in DocumentReaderView(url: target.url, startAtPage: target.page) }
+        .sheet(item: $helperFile) { target in ActivityShareView(urls: [target.url]) }
+    }
+
+    /// The whole report in one sentence, said first.
+    private var summarySentence: String {
+        let total = report.sourcePages ?? (report.retainedPages + report.fallbackPages + report.skippedBlankPages)
+        let readable = max(0, total - report.skippedBlankPages)
+        var text: String
+        if report.fallbackPages == 0 {
+            text = l10n.t("قُرئت كل الصفحات (\(report.retainedPages) من \(readable))",
+                          "Every page was read (\(report.retainedPages) of \(readable))")
+        } else {
+            text = l10n.t("قُرئت \(report.retainedPages) من \(readable) صفحة، وتعذّرت قراءة \(report.fallbackPages)",
+                          "\(report.retainedPages) of \(readable) pages were read; \(report.fallbackPages) could not be read")
+        }
+        if report.skippedBlankPages > 0 {
+            text += l10n.t("، وتُخطيت \(report.skippedBlankPages) صفحة فارغة", ", \(report.skippedBlankPages) blank pages skipped")
+        }
+        let review = report.reviewPages?.count ?? 0
+        text += review > 0
+            ? l10n.t("، و\(review) صفحة قد تحتاج مراجعة سريعة.", ", and \(review) pages may need a quick review.")
+            : l10n.t(".", ".")
+        return text
+    }
+
+    @ViewBuilder
+    private func reviewList(_ review: [ReviewPage]) -> some View {
+        Text(l10n.t("صفحات للمراجعة: \(review.count)", "Pages to review: \(review.count)"))
+            .font(.headline).accessibilityAddTraits(.isHeader)
+        Text(resultURL != nil
+             ? l10n.t("كل سطر صفحة واحدة. انقر مرتين لفتحها في قارئ بصير.",
+                      "One page per line. Double-tap to open it in Basir's reader.")
+             : l10n.t("كل سطر صفحة واحدة.", "One page per line."))
+            .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
+        if let sourceURL, sourceURL.pathExtension.lowercased() == "pdf",
+           FileManager.default.fileExists(atPath: sourceURL.path) {
+            SecondaryActionButton(title: preparingHelper
+                                    ? l10n.t("جارٍ تجهيز الصفحات…", "Preparing the pages…")
+                                    : l10n.t("مشاركة هذه الصفحات مع مساعد مبصر", "Share these pages with a sighted helper"),
+                                  systemImage: "person.2.fill") {
+                guard !preparingHelper else { return }
+                preparingHelper = true
+                let pages = review.map(\.page)
+                let title = sourceURL.deletingPathExtension().lastPathComponent
+                let arabic = l10n.isArabic
+                Task {
+                    let file = await Task.detached(priority: .userInitiated) {
+                        ReviewPagesExport.pdf(from: sourceURL, pages: pages, title: title, arabic: arabic)
+                    }.value
+                    preparingHelper = false
+                    if let file { helperFile = ReaderTarget(url: file, page: nil) }
+                }
+            }
+            .accessibilityHint(l10n.t("ينشئ ملف PDF بصور صفحات المراجعة فقط من الكتاب الأصلي لترسله لمن يساعدك.",
+                                      "Creates a PDF with only the pages to review, from the original, to send to someone who can help."))
+        }
+        ForEach(review, id: \.self) { item in
+            if let resultURL {
+                Button {
+                    readerPage = ReaderTarget(url: resultURL, page: item.page)
+                } label: {
                     Text(item.spoken(arabic: l10n.isArabic))
                         .font(.subheadline)
+                        .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
-                        .textSelection(.enabled)
-                        .accessibilityElement(children: .combine)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
-            }
-            Divider()
-            Text(l10n.t("تفاصيل الصفحات والتحقق", "Page details and verification"))
-                .font(.headline).accessibilityAddTraits(.isHeader)
-            ForEach(pageDetails, id: \.self) { detail in
-                Text(detail).font(.subheadline).fixedSize(horizontal: false, vertical: true)
+                .buttonStyle(.plain)
+                .accessibilityHint(l10n.t("يفتح هذه الصفحة في القارئ", "Opens this page in the reader"))
+            } else {
+                Text(item.spoken(arabic: l10n.isArabic))
+                    .font(.subheadline)
+                    .fixedSize(horizontal: false, vertical: true)
                     .textSelection(.enabled)
             }
         }
-        .glassSurface(accent: report.hasConcerns ? BasirPalette.warning : BasirPalette.success)
     }
 
     private func metric(_ title: String, _ count: Int) -> some View {
@@ -319,5 +411,25 @@ struct QualityReportCard: View {
         if let match = known[key] { return l10n.t(match.0, match.1) }
         let readable = code.replacingOccurrences(of: "_", with: " ")
         return l10n.t("ملاحظة في تقرير الجودة: \(readable)", "Quality report note: \(readable)")
+    }
+}
+
+
+/// The pages to review, copied from the original PDF into a small PDF to
+/// send to a sighted helper. Pages that are not in the file are skipped.
+enum ReviewPagesExport {
+    static func pdf(from source: URL, pages: [Int], title: String, arabic: Bool) -> URL? {
+        guard let original = PDFDocument(url: source) else { return nil }
+        let output = PDFDocument()
+        for number in Set(pages).sorted() where number >= 1 && number <= original.pageCount {
+            if let page = original.page(at: number - 1)?.copy() as? PDFPage {
+                output.insert(page, at: output.pageCount)
+            }
+        }
+        guard output.pageCount > 0 else { return nil }
+        let name = (arabic ? "صفحات للمراجعة - " : "Pages to review - ") + title
+        let file = FileManager.default.temporaryDirectory.appendingPathComponent(name).appendingPathExtension("pdf")
+        try? FileManager.default.removeItem(at: file)
+        return output.write(to: file) ? file : nil
     }
 }

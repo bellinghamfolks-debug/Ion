@@ -101,6 +101,7 @@ final class AppViewModel: ObservableObject {
             resendPendingCancellations()
             selectedJobID = JobQueuePolicy.initialSelection(in: restored)
             syncFacade()
+            self.removeOldFinishedTasks()
             if self.settings?.automaticResume == true { self.resumeInterruptedJobsIfNeeded() }
         }
     }
@@ -373,6 +374,30 @@ final class AppViewModel: ObservableObject {
         processNextIfPossible()
     }
 
+    /// Settings › "Keep task history": finished task records older than
+    /// this many days are removed. Their Word files stay in My files.
+    static var taskHistoryDays: Int {
+        UserDefaults.standard.integer(forKey: "task_history_days")
+    }
+
+    /// Removes finished task records older than the chosen period (0 = keep).
+    @discardableResult
+    func removeOldFinishedTasks(now: Date = Date()) -> Int {
+        let days = Self.taskHistoryDays
+        guard days > 0 else { return 0 }
+        let cutoff = now.addingTimeInterval(-Double(days) * 24 * 60 * 60)
+        let finished: Set<JobStatus> = [.completed, .partial, .failed, .cancelled]
+        let old = jobs.filter { finished.contains($0.status) && $0.updatedAt < cutoff && $0.id != selectedJobID }
+        old.forEach { removeJob($0.id, deleteResult: false) }
+        if !old.isEmpty { DiagnosticLogger.recordGlobal("TASKS removed \(old.count) finished records older than \(days) days") }
+        return old.count
+    }
+
+    /// Tasks still in flight, for the top of My files.
+    var activeJobs: [BasirJob] {
+        jobs.filter { [.running, .queued, .paused, .waitingForNetwork].contains($0.status) || $0.isContinuingOnServer }
+    }
+
     func removeJob(_ id: UUID, deleteResult: Bool = false) {
         guard let index = jobs.firstIndex(where: { $0.id == id }), jobs[index].status != .running else { return }
         let removed = jobs.remove(at: index)
@@ -616,21 +641,27 @@ final class AppViewModel: ObservableObject {
         persist()
         if selectedJobID == jobID { syncFacade() }
         let step = JobStep.current(for: effective)
+        let remaining = rateEstimator.remaining(jobID: jobID, current: effective.current, total: effective.total)
         if lastAnnouncedStep != step {
+            if let previous = lastAnnouncedStep, let step, step.rawValue > previous.rawValue {
+                // A distinct short sound when a stage ends (upload, reading…).
+                OperationFeedback.stageFinished(previous, theme: settings?.soundTheme ?? .off)
+            }
             lastAnnouncedStep = step
             lastAnnouncedStage = update.stage
-            if let l10n {
+            if let l10n, Self.progressAnnouncementsEnabled {
                 UIAccessibility.post(notification: .announcement,
-                                     argument: JobStep.spokenStatus(for: effective, l10n: l10n))
+                                     argument: JobStep.spokenStatus(for: effective, l10n: l10n, remaining: remaining))
             }
         } else if update.total > 0 {
             let previous = lastAnnouncedProgress[jobID]
             let changed = previous?.current != update.current || previous?.total != update.total
             if changed {
                 lastAnnouncedProgress[jobID] = (update.current, update.total)
-                if JobQueuePolicy.shouldAnnounce(current: update.current, total: update.total), let l10n {
+                if JobQueuePolicy.shouldAnnounce(current: update.current, total: update.total), let l10n,
+                   Self.progressAnnouncementsEnabled {
                     UIAccessibility.post(notification: .announcement,
-                                         argument: JobStep.spokenStatus(for: effective, l10n: l10n))
+                                         argument: JobStep.spokenStatus(for: effective, l10n: l10n, remaining: remaining))
                 }
             }
         }
@@ -643,6 +674,17 @@ final class AppViewModel: ObservableObject {
         }
     }
 
+    /// The task screen's "Mute progress announcements": the finish is still
+    /// announced, only the running updates are silent.
+    static var progressAnnouncementsEnabled: Bool {
+        UserDefaults.standard.object(forKey: "progress_announcements") as? Bool ?? true
+    }
+
+    /// The full status in one sentence, for the "Status now" button.
+    func currentStatusSentence(l10n: L10n) -> String {
+        JobStep.spokenStatus(for: progress, l10n: l10n, remaining: estimatedRemaining)
+    }
+
     /// Settings › "Read the download percentage aloud": every tenth of the
     /// result file, for VoiceOver users, never repeated after a resume.
     private func announceDownload(_ update: ConversionProgress, jobID: UUID) {
@@ -652,7 +694,8 @@ final class AppViewModel: ObservableObject {
         guard tenth > previous else { return }
         lastAnnouncedDownloadTenth[jobID] = tenth
         let enabled = UserDefaults.standard.object(forKey: "announce_download_progress") as? Bool ?? true
-        guard enabled, tenth < 10, UIAccessibility.isVoiceOverRunning, let l10n else { return }
+        guard enabled, Self.progressAnnouncementsEnabled, tenth < 10, UIAccessibility.isVoiceOverRunning,
+              let l10n else { return }
         UIAccessibility.post(notification: .announcement,
                              argument: l10n.t("تم تنزيل \(tenth * 10) بالمئة من الملف",
                                               "Downloaded \(tenth * 10) percent of the file"))
@@ -751,7 +794,28 @@ final class AppViewModel: ObservableObject {
             }
         }
         PushRegistrar.shared.jobFinished(jobID)
+        scheduleServerRetryIfNeeded(jobID: jobID, error: error)
         completeCurrentTaskAndContinue(allowNext: false)
+    }
+
+    /// Automatic retries after a temporary server fault, per task.
+    private var serverRetries: [UUID: Int] = [:]
+    static let serverRetryDelay: UInt64 = 5 * 60
+    static let maximumServerRetries = 3
+
+    /// A task stopped by a temporary server fault is retried by itself after
+    /// five minutes (up to three times), from its last saved progress.
+    private func scheduleServerRetryIfNeeded(jobID: UUID, error: Error) {
+        guard ErrorLocalizer.isServerUnavailable(error) else { return }
+        let count = serverRetries[jobID, default: 0]
+        guard count < Self.maximumServerRetries else { return }
+        serverRetries[jobID] = count + 1
+        DiagnosticLogger.recordGlobal("JOB server_unavailable appJob=\(jobID.uuidString) autoRetry=\(count + 1)/\(Self.maximumServerRetries)")
+        Task { [weak self] in
+            try? await Task.sleep(nanoseconds: Self.serverRetryDelay * 1_000_000_000)
+            guard let self, let job = self.jobs.first(where: { $0.id == jobID }), job.status == .failed else { return }
+            self.resume(jobID: jobID)
+        }
     }
 
     func completeCurrentTaskAndContinue(allowNext: Bool = true) {

@@ -1,5 +1,5 @@
 import Foundation
-
+import UserNotifications
 final class DiagnosticLogger: @unchecked Sendable {
     private let lock = NSLock()
     private var lines: [String] = []
@@ -308,5 +308,101 @@ enum DiagnosticBundle {
             body = String(decoding: pretty.prefix(200_000), as: UTF8.self)
         }
         return "http=\(http)\n" + body
+    }
+}
+
+/// A short summary of the last seven days from the app-wide log: how many
+/// errors, interrupted downloads, failed background wake-ups and memory
+/// warnings, followed by the error lines themselves. Made on request, or
+/// reminded weekly when the person turns that on.
+enum WeeklyDiagnostics {
+    static let reminderIdentifier = "basir-weekly-diagnostics"
+
+    struct Summary: Equatable {
+        var lines = 0
+        var errors = 0
+        var downloadRetries = 0
+        var downloadErrors = 0
+        var refreshFailures = 0
+        var memoryWarnings = 0
+        var appLaunches = 0
+        var errorLines: [String] = []
+    }
+
+    static func summarize(_ text: String, now: Date = Date()) -> Summary {
+        let cutoff = now.addingTimeInterval(-7 * 24 * 60 * 60)
+        let parser = ISO8601DateFormatter()
+        var summary = Summary()
+        for raw in text.split(separator: "\n") {
+            let line = String(raw)
+            guard let space = line.firstIndex(of: " "),
+                  let date = parser.date(from: String(line[..<space])), date >= cutoff else { continue }
+            summary.lines += 1
+            let isError = line.contains(" ERROR ") || line.contains("_ERROR ") || line.contains(" failed")
+            if isError {
+                summary.errors += 1
+                summary.errorLines.append(line)
+            }
+            if line.contains("RESULT_DOWNLOAD_RETRY") { summary.downloadRetries += 1 }
+            if line.contains("RESULT_DOWNLOAD_ERROR") { summary.downloadErrors += 1 }
+            if line.contains("WATCH refresh failed") { summary.refreshFailures += 1 }
+            if line.contains("APP state=memory_warning") { summary.memoryWarnings += 1 }
+            if line.contains("APP launched") { summary.appLaunches += 1 }
+        }
+        summary.errorLines = Array(summary.errorLines.suffix(200))
+        return summary
+    }
+
+    static func makeFile(arabic: Bool) -> URL? {
+        let text = DiagnosticLogger.globalLogURL().flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? ""
+        let s = summarize(text)
+        let header = arabic
+            ? """
+            ملخص تشخيص بصير لآخر 7 أيام
+            مرات فتح التطبيق: \(s.appLaunches)
+            الأخطاء المسجلة: \(s.errors)
+            انقطاعات التنزيل التي استؤنفت: \(s.downloadRetries)
+            أخطاء التنزيل: \(s.downloadErrors)
+            تحديثات الحالة التي تعذرت: \(s.refreshFailures)
+            تحذيرات امتلاء الذاكرة: \(s.memoryWarnings)
+            """
+            : """
+            Basir diagnostic summary, last 7 days
+            App launches: \(s.appLaunches)
+            Errors recorded: \(s.errors)
+            Interrupted downloads resumed: \(s.downloadRetries)
+            Download errors: \(s.downloadErrors)
+            Status refreshes that failed: \(s.refreshFailures)
+            Memory warnings: \(s.memoryWarnings)
+            """
+        let body = header + "\n\n=== " + (arabic ? "سطور الأخطاء" : "Error lines") + " ===\n"
+            + (s.errorLines.isEmpty ? (arabic ? "لا توجد" : "None") : s.errorLines.joined(separator: "\n"))
+        let file = FileManager.default.temporaryDirectory
+            .appendingPathComponent(arabic ? "ملخص تشخيص بصير الأسبوعي.txt" : "Basir weekly diagnostics.txt")
+        do {
+            try Data(body.utf8).write(to: file, options: .atomic)
+            return file
+        } catch {
+            return nil
+        }
+    }
+
+    /// Sunday at 10:30, every week, while the setting is on.
+    static func scheduleReminder(enabled: Bool, arabic: Bool) {
+        let center = UNUserNotificationCenter.current()
+        center.removePendingNotificationRequests(withIdentifiers: [reminderIdentifier])
+        guard enabled else { return }
+        let content = UNMutableNotificationContent()
+        content.title = arabic ? "بصير" : "Basir"
+        content.body = arabic
+            ? "ملخص التشخيص الأسبوعي جاهز: افتح الإعدادات ثم «ملخص التشخيص لآخر 7 أيام» لمشاركته."
+            : "Your weekly diagnostic summary is ready: open Settings, then “Diagnostic summary for the last 7 days” to share it."
+        content.userInfo = ["basir_kind": "weekly_diagnostics"]
+        var when = DateComponents()
+        when.weekday = 1
+        when.hour = 10
+        when.minute = 30
+        let trigger = UNCalendarNotificationTrigger(dateMatching: when, repeats: true)
+        center.add(UNNotificationRequest(identifier: reminderIdentifier, content: content, trigger: trigger))
     }
 }

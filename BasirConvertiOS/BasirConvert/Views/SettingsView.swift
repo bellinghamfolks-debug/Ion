@@ -1,3 +1,4 @@
+import AVFoundation
 import SwiftUI
 import Foundation
 
@@ -10,6 +11,15 @@ struct SettingsView: View {
     @EnvironmentObject private var network: NetworkMonitor
     @State private var changingLock = false
     @AppStorage("basir_pronunciation_rules") private var pronunciationRules = ""
+    @AppStorage("prefer_compact_result") private var preferCompactResult = true
+    @AppStorage("progress_announcements") private var progressAnnouncements = true
+    @AppStorage("task_history_days") private var taskHistoryDays = 0
+    @AppStorage("weekly_diagnostic_reminder") private var weeklyReminder = false
+    @AppStorage("share_starts_conversion") private var shareStartsConversion = true
+    @State private var showMoreSettings = false
+    @State private var confirmReset = false
+    @State private var showTour = false
+    @State private var weeklySummary: SharedFile?
 
     var body: some View {
         NavigationStack {
@@ -20,18 +30,29 @@ struct SettingsView: View {
                         Text(l10n.t("الإعدادات", "Settings"))
                             .font(.system(.largeTitle, design: .rounded, weight: .bold))
                             .accessibilityAddTraits(.isHeader)
+                        essentialsCard
                         languageCard
-                        appearanceCard
-                        VStack(alignment: .leading, spacing: 12) {
-                            SectionHeading(title: l10n.t("قاموس النطق", "Pronunciation dictionary"))
-                            Text(l10n.t("اكتب الاسم أو الاختصار ثم = ثم طريقة نطقه، كل قاعدة في سطر. يتغير الصوت فقط، ويبقى نص المستند كما هو.", "Enter a name or abbreviation, then = and its spoken form, one rule per line. Only speech changes; document text stays intact."))
-                                .font(.subheadline)
-                            TextField(l10n.t("مثل: STC=إس تي سي", "Example: STC=ess tee see"), text: $pronunciationRules, axis: .vertical)
-                                .lineLimit(3...8).textFieldStyle(.roundedBorder)
-                        }.glassSurface()
                         feedbackCard
-                        networkCard
-                        privacyCard
+                        DisclosureGroup(isExpanded: $showMoreSettings) {
+                            VStack(alignment: .leading, spacing: BasirSpacing.l) {
+                                appearanceCard
+                                VStack(alignment: .leading, spacing: 12) {
+                                    SectionHeading(title: l10n.t("قاموس النطق", "Pronunciation dictionary"))
+                                    Text(l10n.t("اكتب الاسم أو الاختصار ثم = ثم طريقة نطقه، كل قاعدة في سطر. يتغير الصوت فقط، ويبقى نص المستند كما هو.", "Enter a name or abbreviation, then = and its spoken form, one rule per line. Only speech changes; document text stays intact."))
+                                        .font(.subheadline)
+                                    TextField(l10n.t("مثل: STC=إس تي سي", "Example: STC=ess tee see"), text: $pronunciationRules, axis: .vertical)
+                                        .lineLimit(3...8).textFieldStyle(.roundedBorder)
+                                }.glassSurface()
+                                networkCard
+                                privacyCard
+                            }
+                            .padding(.top, BasirSpacing.s)
+                        } label: {
+                            Text(l10n.t("إعدادات إضافية: المظهر والنطق والشبكة والخصوصية",
+                                        "More settings: appearance, pronunciation, network and privacy"))
+                                .font(.headline)
+                        }
+                        .tint(BasirPalette.accent)
                         SectionHeading(title: l10n.t("المزيد", "More"))
                         VStack(spacing: 0) {
                             settingsLink(l10n.t("مساحة ملفات التصدير", "Export storage"), detail: l10n.t("مراجعة الأحجام وحذف النسخ المؤقتة باختيارك", "Review sizes and delete temporary copies selectively"), systemImage: "externaldrive") { ExportStorageView() }
@@ -78,6 +99,66 @@ struct SettingsView: View {
             settings.save()
             dismiss()
         }
+    }
+
+    /// The few choices most people need, first.
+    private var essentialsCard: some View {
+        VStack(alignment: .leading, spacing: BasirSpacing.m) {
+            GlassSectionTitle(title: l10n.t("الأساسيات", "Essentials"), systemImage: "star.circle")
+            Toggle(l10n.t("تنزيل نسخة أصغر من ملف Word (النص كما هو)", "Download a smaller copy of the Word file (same text)"),
+                   isOn: $preferCompactResult)
+            Text(l10n.t("النص والعناوين والجداول والأوصاف كما هي تمامًا؛ تُحفظ صور الصفحات بحجم أصغر فيصبح التنزيل أسرع. قد ينتظر بصير بضع دقائق حتى تجهز النسخة الأصغر.",
+                        "Text, headings, tables and descriptions stay exactly the same; page pictures are stored smaller so the download is faster. Basir may wait a few minutes for the smaller copy."))
+                .font(.footnote)
+                .foregroundStyle(BasirPalette.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
+            Toggle(l10n.t("تخطي الصفحات الفارغة", "Skip blank pages"), isOn: $settings.skipBlankPages)
+                .onChange(of: settings.skipBlankPages) { _ in settings.save() }
+            Toggle(l10n.t("إعلانات التقدم بصوت VoiceOver", "Progress announcements with VoiceOver"), isOn: $progressAnnouncements)
+            Toggle(l10n.t("بدء التحويل مباشرة للملفات المرسلة إلى بصير من «مشاركة»", "Start converting files shared to Basir right away"),
+                   isOn: $shareStartsConversion)
+            Picker(l10n.t("حذف سجل المهام المنتهية تلقائيًا", "Remove finished task records automatically"),
+                   selection: $taskHistoryDays) {
+                Text(l10n.t("أبدًا", "Never")).tag(0)
+                Text(l10n.t("بعد 7 أيام", "After 7 days")).tag(7)
+                Text(l10n.t("بعد 30 يومًا", "After 30 days")).tag(30)
+                Text(l10n.t("بعد 90 يومًا", "After 90 days")).tag(90)
+            }
+            .pickerStyle(.menu)
+            Text(l10n.t("يُحذف سجل المهمة فقط؛ تبقى ملفات Word في «ملفاتي».",
+                        "Only the task record is removed; Word files stay in My files."))
+                .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
+            SecondaryActionButton(title: l10n.t("جولة صوتية سريعة في بصير", "A quick spoken tour of Basir"),
+                                  systemImage: "figure.walk.circle") { showTour = true }
+            SecondaryActionButton(title: l10n.t("ملخص التشخيص لآخر 7 أيام", "Diagnostic summary for the last 7 days"),
+                                  systemImage: "waveform.path.ecg") {
+                weeklySummary = WeeklyDiagnostics.makeFile(arabic: l10n.isArabic).map { SharedFile(url: $0) }
+            }
+            Toggle(l10n.t("تذكير أسبوعي بملخص التشخيص", "Weekly reminder for the diagnostic summary"), isOn: $weeklyReminder)
+                .onChange(of: weeklyReminder) { enabled in WeeklyDiagnostics.scheduleReminder(enabled: enabled, arabic: l10n.isArabic) }
+            Button(role: .destructive) { confirmReset = true } label: {
+                Label(l10n.t("إعادة الإعدادات الموصى بها", "Reset to recommended settings"), systemImage: "arrow.counterclockwise")
+                    .frame(minHeight: 44)
+            }
+        }
+        .tint(BasirPalette.accent)
+        .glassSurface()
+        .confirmationDialog(l10n.t("إعادة الإعدادات الموصى بها؟", "Reset to recommended settings?"),
+                            isPresented: $confirmReset, titleVisibility: .visible) {
+            Button(l10n.t("إعادة الضبط", "Reset"), role: .destructive) {
+                settings.resetToRecommended()
+                preferCompactResult = true
+                progressAnnouncements = true
+                taskHistoryDays = 0
+                UIAccessibility.post(notification: .announcement,
+                                     argument: l10n.t("أُعيدت الإعدادات الموصى بها", "Recommended settings restored"))
+            }
+        } message: {
+            Text(l10n.t("تعود خيارات التحويل والشبكة والأصوات والإشعارات إلى قيمها الموصى بها. تبقى اللغة والمظهر وقفل التطبيق والخصوصية والترجمة كما هي.",
+                        "Conversion, network, sound and notification choices return to their recommended values. Language, appearance, app lock, privacy and translation stay as they are."))
+        }
+        .sheet(isPresented: $showTour) { AppTourView() }
+        .sheet(item: $weeklySummary) { ActivityShareView(urls: [$0.url]) }
     }
 
     private func settingsLink<Destination: View>(
@@ -266,7 +347,6 @@ struct SettingsView: View {
 struct AdvancedSettingsView: View {
     @EnvironmentObject private var l10n: L10n
     @EnvironmentObject private var settings: SettingsStore
-    @AppStorage("prefer_compact_result") private var preferCompactResult = true
     @AppStorage("keep_screen_awake_download") private var keepScreenAwake = true
     @AppStorage("announce_download_progress") private var announceDownload = true
 
@@ -379,12 +459,6 @@ struct AdvancedSettingsView: View {
             Toggle(l10n.t("تخطي الصفحات الفارغة", "Skip blank pages"), isOn: $settings.skipBlankPages)
             Text(l10n.t("عند إيقافه تبقى كل صفحة فارغة في الملف بعبارة «صفحة فارغة»، فتطابق أرقام الصفحات الكتاب الورقي.",
                         "When off, each blank page stays in the file as “Blank page”, so page numbers match the printed book."))
-                .font(.footnote)
-                .foregroundStyle(BasirPalette.secondaryText)
-                .fixedSize(horizontal: false, vertical: true)
-            Toggle(l10n.t("تنزيل نسخة أصغر من ملف Word", "Download a smaller copy of the Word file"), isOn: $preferCompactResult)
-            Text(l10n.t("النص والعناوين والجداول والأوصاف كما هي تمامًا؛ تُحفظ صور الصفحات بحجم أصغر فيصبح التنزيل أسرع. قد ينتظر بصير بضع دقائق حتى تجهز النسخة الأصغر.",
-                        "Text, headings, tables and descriptions stay exactly the same; page pictures are stored smaller so the download is faster. Basir may wait a few minutes for the smaller copy."))
                 .font(.footnote)
                 .foregroundStyle(BasirPalette.secondaryText)
                 .fixedSize(horizontal: false, vertical: true)
@@ -592,3 +666,70 @@ struct AboutBasirView: View {
 // basirPublicURL("/contact")
 // basirPublicURL("/about")
 // R21_LEGACY_CI_MARKERS_END
+
+
+struct SharedFile: Identifiable {
+    let id = UUID()
+    let url: URL
+}
+
+/// A one-minute spoken tour: the three tabs and the main buttons. Each
+/// paragraph is its own VoiceOver stop; "Listen" reads it all aloud.
+struct AppTourView: View {
+    @EnvironmentObject private var l10n: L10n
+    @Environment(\.dismiss) private var dismiss
+    @State private var speaker = AVSpeechSynthesizer()
+
+    private var paragraphs: [String] {
+        [
+            l10n.t("مرحبًا بك في بصير. في أسفل الشاشة ثلاثة تبويبات: «جديد» و«ملفاتي» و«المهام».",
+                   "Welcome to Basir. At the bottom of the screen are three tabs: New, My files and Tasks."),
+            l10n.t("في «جديد» تختار ملفًا أو تصوّر صفحة، ثم تختار التحويل أو الترجمة أو التلخيص. يخبرك بصير بعدد الصفحات والوقت المتوقع قبل البدء.",
+                   "In New you choose a file or photograph a page, then convert, translate or summarize. Basir tells you the pages and the expected time before starting."),
+            l10n.t("أثناء العمل، زر «أين وصلت المهمة؟» يقرأ الحالة كاملة في جملة واحدة. يمكنك ترك بصير واستخدام تطبيق آخر؛ يصلك إشعار عند الاكتمال.",
+                   "While it works, the “Where is the task now?” button reads the full status in one sentence. You can leave Basir and use another app; you are notified when it is done."),
+            l10n.t("في «ملفاتي» تجد المهام قيد العمل أولًا ثم ملفاتك الجاهزة. على كل ملف اسحب لأعلى أو لأسفل لاختيار: قراءة أو مشاركة أو حذف أو غيرها.",
+                   "In My files, tasks in progress come first, then your ready files. On each file swipe up or down to choose read, share, delete and more."),
+            l10n.t("في تقرير الجودة جملة واحدة تلخص النتيجة، ثم قائمة الصفحات التي قد تحتاج مراجعة؛ انقر مرتين على صفحة لفتحها في القارئ.",
+                   "The quality report starts with one sentence, then the pages that may need a review; double-tap a page to open it in the reader."),
+            l10n.t("إن واجهتك مشكلة، افتح المهمة واضغط «إرسال تقرير تشخيصي كامل».",
+                   "If something goes wrong, open the task and press “Send a complete diagnostic report”."),
+        ]
+    }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: BasirSpacing.l) {
+                    PrimaryActionButton(title: l10n.t("استمع إلى الجولة", "Listen to the tour"), systemImage: "play.fill") {
+                        speak()
+                    }
+                    ForEach(paragraphs, id: \.self) { text in
+                        Text(text).font(.body).fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .appScreenContent()
+            }
+            .navigationTitle(l10n.t("جولة سريعة", "Quick tour"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(l10n.t("تم", "Done")) { speaker.stopSpeaking(at: .immediate); dismiss() }
+                }
+            }
+        }
+        .onDisappear { speaker.stopSpeaking(at: .immediate) }
+    }
+
+    private func speak() {
+        speaker.stopSpeaking(at: .immediate)
+        let utterance = AVSpeechUtterance(string: paragraphs.joined(separator: " "))
+        utterance.voice = AVSpeechSynthesisVoice(language: l10n.isArabic ? "ar-SA" : "en-US")
+        if UIAccessibility.isVoiceOverRunning {
+            // Let VoiceOver finish announcing the button first.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { speaker.speak(utterance) }
+        } else {
+            speaker.speak(utterance)
+        }
+    }
+}

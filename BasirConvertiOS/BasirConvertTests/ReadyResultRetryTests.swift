@@ -143,6 +143,44 @@ final class ReadyResultRetryTests: XCTestCase {
         XCTAssertTrue(text.contains("AFTER ATTACH"))
     }
 
+    func testWeeklySummaryCountsOnlyTheLastSevenDays() {
+        let now = Date()
+        let f = ISO8601DateFormatter()
+        let recent = f.string(from: now.addingTimeInterval(-3600))
+        let old = f.string(from: now.addingTimeInterval(-10 * 24 * 3600))
+        let log = """
+        \(old) RESULT_DOWNLOAD_ERROR apiJob=a attempt=1/10
+        \(recent) APP launched
+        \(recent) RESULT_DOWNLOAD_RETRY apiJob=a attempt=2 delay=2.0
+        \(recent) RESULT_DOWNLOAD_ERROR apiJob=a attempt=2/10 http=none willRetry=true
+        \(recent) APP state=memory_warning
+        \(recent) WATCH refresh failed id=x reason=opened
+        not a log line
+        """
+        let summary = WeeklyDiagnostics.summarize(log, now: now)
+        XCTAssertEqual(summary.appLaunches, 1)
+        XCTAssertEqual(summary.downloadRetries, 1)
+        XCTAssertEqual(summary.downloadErrors, 1)
+        XCTAssertEqual(summary.memoryWarnings, 1)
+        XCTAssertEqual(summary.refreshFailures, 1)
+        XCTAssertEqual(summary.errors, 2)
+    }
+
+    func testServerFaultsAreRecognisedForAutomaticRetry() {
+        XCTAssertTrue(ErrorLocalizer.isServerUnavailable(BasirError.conversionFailed("Server HTTP 503: busy")))
+        XCTAssertTrue(ErrorLocalizer.isServerUnavailable(BasirError.rateLimited(nil)))
+        XCTAssertFalse(ErrorLocalizer.isServerUnavailable(BasirError.conversionFailed("Server HTTP 401: no")))
+        XCTAssertFalse(ErrorLocalizer.isServerUnavailable(URLError(.notConnectedToInternet)))
+    }
+
+    func testReviewPageIsSpokenOncePerPage() {
+        let page = ReviewPage(page: 8, reasons: ["الصفحة 8، حقل 2: اختلفت القراءة.", "سبب آخر"], more: 1)
+        let spoken = page.spoken(arabic: true)
+        XCTAssertTrue(spoken.hasPrefix("الصفحة 8: حقل 2"))
+        XCTAssertEqual(spoken.components(separatedBy: "الصفحة 8").count, 2)
+        XCTAssertTrue(spoken.contains("1 ملاحظات أخرى"))
+    }
+
     func testBackoffRespectsRetryAfterAndRemainsBounded() {
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 0, retryAfter: nil), 2)
         XCTAssertEqual(ReadyResultRetry.delay(attempt: 2, retryAfter: nil), 8)

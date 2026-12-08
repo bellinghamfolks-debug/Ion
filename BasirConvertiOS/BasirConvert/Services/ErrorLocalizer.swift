@@ -16,6 +16,21 @@ enum ErrorLocalizer {
         }
     }
 
+    /// The server itself is failing for a while (5xx, overload): not the
+    /// person's connection or file. Basir retries such tasks by itself.
+    nonisolated static func isServerUnavailable(_ error: Error) -> Bool {
+        guard let basir = error as? BasirError else { return false }
+        switch basir {
+        case .rateLimited:
+            return true
+        case .conversionFailed(let message):
+            return ["Server HTTP 500", "Server HTTP 502", "Server HTTP 503", "Server HTTP 504"]
+                .contains(where: { message.contains($0) })
+        default:
+            return false
+        }
+    }
+
     /// The message a person reads or hears for an error.
     static func message(for error: Error, l10n: L10n) -> String {
         if let ready = error as? ReadyResultDownloadError {
@@ -98,6 +113,10 @@ enum ErrorLocalizer {
         case .invalidResponse:
             return l10n.t("تعذر التحقق من النتيجة التي أرسلتها الخدمة. حاول مرة أخرى.", "Could not verify the result returned by the service. Try again.")
         case .conversionFailed(let message):
+            if isServerUnavailable(basir) {
+                return l10n.t("خدمة بصير لا تستجيب الآن بسبب عطل مؤقت في الخادم. سيعيد بصير المحاولة تلقائيًا بعد 5 دقائق من آخر تقدم محفوظ، ولا حاجة لفعل شيء.",
+                              "The Basir service is not responding because of a temporary server fault. Basir will retry automatically in 5 minutes from the last saved progress; you don't need to do anything.")
+            }
             if message.contains("401") || message.contains("403") {
                 return l10n.t("تعذر التحقق من صلاحية الوصول إلى الخدمة. تواصل مع فريق بصير إذا استمرت المشكلة.", "Could not verify access to the service. Contact the Basir team if the issue continues.")
             }

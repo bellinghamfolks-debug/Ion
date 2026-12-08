@@ -21,6 +21,27 @@ enum OperationFeedback {
         }
     }
 
+    /// A short sound, distinct for each stage, when that stage is done:
+    /// upload, reading, checking, writing. The finish keeps its own sound.
+    static func stageFinished(_ step: JobStep, theme: SoundTheme) {
+        switch theme {
+        case .off:
+            return
+        case .clear:
+            let sounds: [JobStep: SystemSoundID] = [.upload: 1057, .read: 1054, .verify: 1052, .writeWord: 1103, .download: 1025]
+            AudioServicesPlaySystemSound(sounds[step] ?? 1104)
+        case .gentle, .tactile:
+            // Haptics: one tap per finished stage number (1 to 4 taps).
+            let generator = UIImpactFeedbackGenerator(style: .medium)
+            generator.prepare()
+            for index in 0...min(3, step.rawValue) {
+                DispatchQueue.main.asyncAfter(deadline: .now() + Double(index) * 0.18) {
+                    generator.impactOccurred()
+                }
+            }
+        }
+    }
+
     static func selectionChanged() {
         let generator = UISelectionFeedbackGenerator()
         generator.prepare()

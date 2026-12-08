@@ -51,6 +51,9 @@ struct TaskComposerView: View {
             ? [.pdf, .basirDOCX, .basirDOC, .basirPPTX, .basirPPT, .image]
             : [.pdf, .basirPPTX, .basirPPT, .image, .audio, .movie]
     }
+    /// Settings › "Files shared to Basir start converting at once".
+    @AppStorage("share_starts_conversion") private var shareStartsConversion = true
+
     private var options: ConversionOptions {
         ConversionOptions(
             operation: operation,
@@ -653,7 +656,7 @@ struct TaskComposerView: View {
 
     // MARK: - Intake
 
-    private func handleSelected(_ urls: [URL]) {
+    private func handleSelected(_ urls: [URL], autoStart: Bool = false) {
         guard !urls.isEmpty else { return }
         pickerError = nil
         let valid = urls.filter { supportedExtensions.contains($0.pathExtension.lowercased()) }
@@ -678,6 +681,14 @@ struct TaskComposerView: View {
                 for url in normalized where !pendingURLs.contains(where: { $0.standardizedFileURL == url.standardizedFileURL }) {
                     pendingURLs.append(url)
                     inspect(url)
+                }
+                if autoStart, !pendingURLs.isEmpty {
+                    // Shared to Basir: convert at once with the usual settings.
+                    enqueuePending()
+                    UIAccessibility.post(notification: .announcement,
+                                         argument: l10n.t("بدأ التحويل مباشرة بإعداداتك المعتادة. الملفات: \(normalized.count).",
+                                                          "Conversion started right away with your usual settings. Files: \(normalized.count)."))
+                    return
                 }
                 UIAccessibility.post(notification: .announcement,
                                      argument: l10n.t("الملفات المضافة: \(normalized.count). راجع الخيارات ثم ابدأ المهمة.",
@@ -753,11 +764,11 @@ struct TaskComposerView: View {
         if let batch = viewModel.routedExternalBatch {
             viewModel.consumeRoutedExternalBatch(id: batch.id)
             operation = batch.operation
-            handleSelected(batch.urls)
+            handleSelected(batch.urls, autoStart: shareStartsConversion && batch.operation == .convert)
         } else if let document = viewModel.routedExternalDocument {
             viewModel.consumeRoutedExternalDocument(id: document.id)
             operation = document.operation
-            handleSelected([document.url])
+            handleSelected([document.url], autoStart: shareStartsConversion && document.operation == .convert)
         }
     }
 

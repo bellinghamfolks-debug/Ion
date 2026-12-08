@@ -409,7 +409,8 @@ actor ProxyClient {
                 let terminalQuality = qualityStatus ?? "unavailable"
                 var advisoryWarnings = qualityWarnings
                 if qualityStatus == nil { advisoryWarnings.append("quality_report_unavailable") }
-                if terminalQuality != "passed" { advisoryWarnings.append("quality_review_required") }
+                // Findings for review are listed in the report itself (one
+                // line per page); a general "needs review" line only repeated them.
                 let retainedNumbers = qualityMetrics.retainedPageNumbers ?? []
                 let skippedNumbers = qualityMetrics.skippedBlankPageNumbers ?? skippedItems
                 let fallbackNumbers = qualityMetrics.fallbackPageNumbers ?? failedItems

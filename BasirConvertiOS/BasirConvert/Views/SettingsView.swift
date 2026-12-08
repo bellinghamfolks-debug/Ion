@@ -107,6 +107,11 @@ struct SettingsView: View {
             GlassSectionTitle(title: l10n.t("الأساسيات", "Essentials"), systemImage: "star.circle")
             Toggle(l10n.t("تنزيل نسخة أصغر من ملف Word (النص كما هو)", "Download a smaller copy of the Word file (same text)"),
                    isOn: $preferCompactResult)
+            Text(l10n.t("النص والعناوين والجداول والأوصاف كما هي تمامًا؛ تُحفظ صور الصفحات بحجم أصغر فيصبح التنزيل أسرع. قد ينتظر بصير بضع دقائق حتى تجهز النسخة الأصغر.",
+                        "Text, headings, tables and descriptions stay exactly the same; page pictures are stored smaller so the download is faster. Basir may wait a few minutes for the smaller copy."))
+                .font(.footnote)
+                .foregroundStyle(BasirPalette.secondaryText)
+                .fixedSize(horizontal: false, vertical: true)
             Toggle(l10n.t("تخطي الصفحات الفارغة", "Skip blank pages"), isOn: $settings.skipBlankPages)
                 .onChange(of: settings.skipBlankPages) { _ in settings.save() }
             Toggle(l10n.t("إعلانات التقدم بصوت VoiceOver", "Progress announcements with VoiceOver"), isOn: $progressAnnouncements)
@@ -342,7 +347,6 @@ struct SettingsView: View {
 struct AdvancedSettingsView: View {
     @EnvironmentObject private var l10n: L10n
     @EnvironmentObject private var settings: SettingsStore
-    @AppStorage("prefer_compact_result") private var preferCompactResult = true
     @AppStorage("keep_screen_awake_download") private var keepScreenAwake = true
     @AppStorage("announce_download_progress") private var announceDownload = true
 
@@ -455,12 +459,6 @@ struct AdvancedSettingsView: View {
             Toggle(l10n.t("تخطي الصفحات الفارغة", "Skip blank pages"), isOn: $settings.skipBlankPages)
             Text(l10n.t("عند إيقافه تبقى كل صفحة فارغة في الملف بعبارة «صفحة فارغة»، فتطابق أرقام الصفحات الكتاب الورقي.",
                         "When off, each blank page stays in the file as “Blank page”, so page numbers match the printed book."))
-                .font(.footnote)
-                .foregroundStyle(BasirPalette.secondaryText)
-                .fixedSize(horizontal: false, vertical: true)
-            Toggle(l10n.t("تنزيل نسخة أصغر من ملف Word", "Download a smaller copy of the Word file"), isOn: $preferCompactResult)
-            Text(l10n.t("النص والعناوين والجداول والأوصاف كما هي تمامًا؛ تُحفظ صور الصفحات بحجم أصغر فيصبح التنزيل أسرع. قد ينتظر بصير بضع دقائق حتى تجهز النسخة الأصغر.",
-                        "Text, headings, tables and descriptions stay exactly the same; page pictures are stored smaller so the download is faster. Basir may wait a few minutes for the smaller copy."))
                 .font(.footnote)
                 .foregroundStyle(BasirPalette.secondaryText)
                 .fixedSize(horizontal: false, vertical: true)

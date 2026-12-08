@@ -290,7 +290,9 @@ struct QualityReportCard: View {
         if let count = report.glossaryTermsRequiringReview {
             result.append(Line(icon: "character.book.closed", text: l10n.t("مصطلحات القاموس التي تحتاج مراجعة: \(count). يُقارن اللفظ المعتمد حرفيًا، ولا يُحكم على صحة الأسماء من التخمين.", "Glossary terms requiring review: \(count). Checks use approved literal terms and do not infer names."), isConcern: count > 0))
         }
-        for warning in report.warnings {
+        // Codes the lines above already state in plain words.
+        let redundant: Set<String> = ["quality_review_required", "partial_source_pages_failed", "fallback_pages"]
+        for warning in report.warnings where !redundant.contains(warning.lowercased()) {
             result.append(Line(icon: "exclamationmark.triangle", text: Self.describe(warning, l10n: l10n), isConcern: true))
         }
         return result

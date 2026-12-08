@@ -579,7 +579,9 @@ struct QualityReport: Codable, Equatable, Hashable, Sendable {
     }
 
     var hasConcerns: Bool {
-        fallbackPages > 0 || imagesMissingDescription > 0 || !warnings.isEmpty || (numbersRequiringReview ?? 0) > 0 || (glossaryTermsRequiringReview ?? 0) > 0
+        fallbackPages > 0 || imagesMissingDescription > 0
+            || warnings.contains(where: { !["quality_review_required", "partial_source_pages_failed", "fallback_pages"].contains($0.lowercased()) })
+            || !(reviewPages ?? []).isEmpty || (numbersRequiringReview ?? 0) > 0 || (glossaryTermsRequiringReview ?? 0) > 0
     }
 }
 

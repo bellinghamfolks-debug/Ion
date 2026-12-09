@@ -56,6 +56,11 @@ struct SettingsView: View {
                         .tint(BasirPalette.accent)
                         SectionHeading(title: l10n.t("المزيد", "More"))
                         VStack(spacing: 0) {
+                            settingsLink(l10n.t("العمليات والتكلفة", "Operations and costs"),
+                                         detail: l10n.t("سجل تفصيلي للمهام والاستهلاك وفق إعدادات الاحتفاظ",
+                                                        "A detailed record of tasks and usage under your retention settings"),
+                                         systemImage: "chart.bar.doc.horizontal") { OperationsLedgerView() }
+                            Divider().padding(.leading, 44)
                             settingsLink(l10n.t("مساحة ملفات التصدير", "Export storage"), detail: l10n.t("مراجعة الأحجام وحذف النسخ المؤقتة باختيارك", "Review sizes and delete temporary copies selectively"), systemImage: "externaldrive") { ExportStorageView() }
                             Divider().padding(.leading, 44)
                             settingsLink(l10n.t("الترجمة", "Translation"),

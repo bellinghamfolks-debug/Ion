@@ -15,16 +15,49 @@ struct BasirToolsSection: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var tool: BasirTool?
     @State private var search = ""
+    /// Folded by default so the New screen opens on converting a file.
+    @AppStorage("new_screen_tools_expanded") private var expanded = false
+    // The operations and cost ledger is the owner's record, not a way to
+    // start a task: it lives in Settings › More.
     private var groups: [(String, [BasirTool])] {
         [(l10n.t("الكاميرا والمشاهدة", "Camera and viewing"), [.sceneConversation, .findObject, .imageQuestion, .currency, .video]),
-         (l10n.t("إعداد المستندات وحمايتها", "Document preparation and privacy"), [.instantRead, .imagesToPDF, .privacyReview, .compare]),
-         (l10n.t("السجل والاستهلاك", "History and usage"), [.operationsLedger])]
+         (l10n.t("إعداد المستندات وحمايتها", "Document preparation and privacy"), [.instantRead, .imagesToPDF, .privacyReview, .compare])]
     }
+    private var toolCount: Int { groups.reduce(0) { $0 + $1.1.count } }
     var body: some View {
+        DisclosureGroup(isExpanded: $expanded) {
+            tools.padding(.top, BasirSpacing.m)
+        } label: {
+            Text(l10n.t("أدوات أخرى (\(toolCount))", "More tools (\(toolCount))"))
+                .font(.headline)
+                .accessibilityAddTraits(.isHeader)
+        }
+        .tint(BasirPalette.accent)
+        .fullScreenCover(item: $tool) { selected in
+            switch selected {
+            case .operationsLedger: OperationsLedgerView()
+            case .sceneConversation: ImageQuestionView(conversation: true)
+            case .findObject: ImageQuestionView(findingObject: true)
+            case .privacyReview: PrivacyReviewView()
+            case .video: VideoDescribeView()
+            case .currency: CurrencyReaderView()
+            case .imagesToPDF: ImagesToPDFView()
+            case .instantRead: InstantReadView()
+            case .imageQuestion: ImageQuestionView()
+            case .compare: CompareVersionsView()
+            }
+        }
+    }
+
+    private var tools: some View {
         let columns = dynamicTypeSize.isAccessibilitySize ? [GridItem(.flexible())] : [GridItem(.flexible()), GridItem(.flexible())]
-        VStack(alignment: .leading, spacing: 24) {
+        return VStack(alignment: .leading, spacing: 24) {
             TextField(l10n.t("البحث في الأدوات", "Search tools"), text: $search)
-                .textFieldStyle(.roundedBorder).submitLabel(.search)
+                .submitLabel(.search)
+                .padding(.horizontal, BasirSpacing.m)
+                .frame(minHeight: 48)
+                .background(BasirPalette.subtleFill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(BasirPalette.accent.opacity(0.45), lineWidth: 1))
                 .accessibilityHint(l10n.t("تصفية الأدوات حسب الاسم أو الوصف", "Filter tools by name or description"))
             ForEach(groups.indices, id: \.self) { index in
                 let group = groups[index]
@@ -43,19 +76,6 @@ struct BasirToolsSection: View {
                         }
                     }
                 }
-            }
-        }.fullScreenCover(item: $tool) { selected in
-            switch selected {
-            case .operationsLedger: OperationsLedgerView()
-            case .sceneConversation: ImageQuestionView(conversation: true)
-            case .findObject: ImageQuestionView(findingObject: true)
-            case .privacyReview: PrivacyReviewView()
-            case .video: VideoDescribeView()
-            case .currency: CurrencyReaderView()
-            case .imagesToPDF: ImagesToPDFView()
-            case .instantRead: InstantReadView()
-            case .imageQuestion: ImageQuestionView()
-            case .compare: CompareVersionsView()
             }
         }
     }

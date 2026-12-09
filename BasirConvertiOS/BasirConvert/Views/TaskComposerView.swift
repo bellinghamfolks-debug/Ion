@@ -88,11 +88,11 @@ struct TaskComposerView: View {
             AuroraBackground()
             ScrollView {
                 VStack(alignment: .leading, spacing: BasirSpacing.l) {
-                    Text(l10n.t("مهمة جديدة", "New task"))
-                        .font(.system(.largeTitle, design: .rounded, weight: .bold))
-                        .foregroundStyle(BasirPalette.primaryText)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .accessibilityAddTraits(.isHeader)
+                    // The latest result first: after a task it is what you want.
+                    if pendingURLs.isEmpty, let last = library.items.first {
+                        SectionHeading(title: l10n.t("آخر نتيجة", "Latest result"))
+                        lastResultCard(last)
+                    }
 
                     operationPicker
 
@@ -132,10 +132,6 @@ struct TaskComposerView: View {
                         }
                     }
 
-                    if pendingURLs.isEmpty, let last = library.items.first {
-                        SectionHeading(title: l10n.t("آخر نتيجة", "Latest result"))
-                        lastResultCard(last)
-                    }
                 }
                 .appScreenContent(bottomPadding: 28)
             }
@@ -641,8 +637,13 @@ struct TaskComposerView: View {
             if let quality = item.quality {
                 QualityBadge(report: quality)
             }
+            if item.isReadable {
+                PrimaryActionButton(title: l10n.t("قراءة في بصير", "Read in Basir"), systemImage: "text.book.closed.fill") {
+                    readerItem = PreviewItem(url: item.url)
+                }
+            }
             AdaptiveStack {
-                CardActionButton(title: l10n.t("معاينة", "Preview"), systemImage: "eye.fill", prominent: true) {
+                CardActionButton(title: l10n.t("معاينة", "Preview"), systemImage: "eye.fill", prominent: !item.isReadable) {
                     previewItem = PreviewItem(url: item.url)
                 }
                 CardActionButton(title: l10n.t("مشاركة", "Share"), systemImage: "square.and.arrow.up") {

@@ -34,8 +34,8 @@ struct NotificationStatusView: View {
                 .accessibilityElement(children: .combine)
                 .accessibilityLabel((check.ok ? l10n.t("جيد: ", "OK: ") : l10n.t("تنبيه: ", "Attention: ")) + check.text)
             }
-            Text(l10n.t("بعد رفع الملف، تستمر معالجته حتى لو انتقلت إلى تطبيق آخر. يحدّث بصير الإشعار عند بلوغ 25 و50 و75 بالمئة، ثم عند الاكتمال. قد يؤخر iPhone التحديثات في الخلفية. تجنّب إغلاق بصير من مبدّل التطبيقات أثناء المهمة حتى يتمكن من متابعة تقدمها.",
-                        "Once the file has uploaded, processing continues even when you switch apps. Basir updates the notification at 25, 50, and 75 percent, then on completion. Your iPhone may delay background updates. Avoid closing Basir from the app switcher during a task so it can keep checking progress."))
+            Text(l10n.t("بعد رفع الملف، تستمر معالجته حتى لو انتقلت إلى تطبيق آخر. يبيّن الإشعار آخر نسبة أكّدها الخادم ووقتها والوقت المتوقع للانتهاء، ويصلك إشعار عند الاكتمال، وتذكير إن تأخر. تجنّب إغلاق بصير من مبدّل التطبيقات أثناء المهمة حتى يتمكن من متابعتها.",
+                        "Once the file has uploaded, processing continues even when you switch apps. The notification shows the last percentage the server confirmed, when, and the expected finish time; you are notified on completion, with a reminder if it is late. Avoid closing Basir from the app switcher during a task so it can keep following it."))
                 .font(.footnote)
                 .foregroundStyle(BasirPalette.secondaryText)
                 .fixedSize(horizontal: false, vertical: true)

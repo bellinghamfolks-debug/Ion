@@ -33,6 +33,7 @@ struct SettingsView: View {
                         essentialsCard
                         languageCard
                         feedbackCard
+                        helpCard
                         DisclosureGroup(isExpanded: $showMoreSettings) {
                             VStack(alignment: .leading, spacing: BasirSpacing.l) {
                                 appearanceCard
@@ -117,17 +118,30 @@ struct SettingsView: View {
             Toggle(l10n.t("إعلانات التقدم بصوت VoiceOver", "Progress announcements with VoiceOver"), isOn: $progressAnnouncements)
             Toggle(l10n.t("بدء التحويل مباشرة للملفات المرسلة إلى بصير من «مشاركة»", "Start converting files shared to Basir right away"),
                    isOn: $shareStartsConversion)
-            Picker(l10n.t("حذف سجل المهام المنتهية تلقائيًا", "Remove finished task records automatically"),
-                   selection: $taskHistoryDays) {
-                Text(l10n.t("أبدًا", "Never")).tag(0)
-                Text(l10n.t("بعد 7 أيام", "After 7 days")).tag(7)
-                Text(l10n.t("بعد 30 يومًا", "After 30 days")).tag(30)
-                Text(l10n.t("بعد 90 يومًا", "After 90 days")).tag(90)
+            LabeledContent(l10n.t("حذف سجل المهام المنتهية", "Remove finished task records")) {
+                Picker(l10n.t("حذف سجل المهام المنتهية", "Remove finished task records"), selection: $taskHistoryDays) {
+                    Text(l10n.t("أبدًا", "Never")).tag(0)
+                    Text(l10n.t("بعد 7 أيام", "After 7 days")).tag(7)
+                    Text(l10n.t("بعد 30 يومًا", "After 30 days")).tag(30)
+                    Text(l10n.t("بعد 90 يومًا", "After 90 days")).tag(90)
+                }
+                .pickerStyle(.menu)
+                .labelsHidden()
             }
-            .pickerStyle(.menu)
             Text(l10n.t("يُحذف سجل المهمة فقط؛ تبقى ملفات Word في «ملفاتي».",
                         "Only the task record is removed; Word files stay in My files."))
                 .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
+        }
+        .tint(BasirPalette.accent)
+        .glassSurface()
+        .sheet(isPresented: $showTour) { AppTourView() }
+        .sheet(item: $weeklySummary) { ActivityShareView(urls: [$0.url]) }
+    }
+
+    /// Help, diagnostics and reset: useful, but not everyday choices.
+    private var helpCard: some View {
+        VStack(alignment: .leading, spacing: BasirSpacing.m) {
+            GlassSectionTitle(title: l10n.t("المساعدة والتشخيص", "Help and diagnostics"), systemImage: "questionmark.circle")
             SecondaryActionButton(title: l10n.t("جولة صوتية سريعة في بصير", "A quick spoken tour of Basir"),
                                   systemImage: "figure.walk.circle") { showTour = true }
             SecondaryActionButton(title: l10n.t("ملخص التشخيص لآخر 7 أيام", "Diagnostic summary for the last 7 days"),
@@ -157,8 +171,6 @@ struct SettingsView: View {
             Text(l10n.t("تعود خيارات التحويل والشبكة والأصوات والإشعارات إلى قيمها الموصى بها. تبقى اللغة والمظهر وقفل التطبيق والخصوصية والترجمة كما هي.",
                         "Conversion, network, sound and notification choices return to their recommended values. Language, appearance, app lock, privacy and translation stay as they are."))
         }
-        .sheet(isPresented: $showTour) { AppTourView() }
-        .sheet(item: $weeklySummary) { ActivityShareView(urls: [$0.url]) }
     }
 
     private func settingsLink<Destination: View>(
@@ -304,14 +316,17 @@ struct SettingsView: View {
     private var feedbackCard: some View {
         VStack(alignment: .leading, spacing: BasirSpacing.m) {
             GlassSectionTitle(title: l10n.t("الأصوات والإشعارات", "Sounds and notifications"), systemImage: "speaker.wave.2.fill")
-            Picker(l10n.t("الصوت والاهتزاز أثناء المهام", "Task sounds and vibrations"), selection: $settings.soundTheme) {
-                Text(l10n.t("بلا صوت أو اهتزاز", "No sound or haptics")).tag(SoundTheme.off)
-                Text(l10n.t("هادئ", "Gentle")).tag(SoundTheme.gentle)
-                Text(l10n.t("واضح", "Clear")).tag(SoundTheme.clear)
-                Text(l10n.t("اهتزاز فقط", "Haptics only")).tag(SoundTheme.tactile)
+            LabeledContent(l10n.t("الصوت والاهتزاز أثناء المهام", "Task sounds and vibrations")) {
+                Picker(l10n.t("الصوت والاهتزاز أثناء المهام", "Task sounds and vibrations"), selection: $settings.soundTheme) {
+                    Text(l10n.t("بلا صوت أو اهتزاز", "No sound or haptics")).tag(SoundTheme.off)
+                    Text(l10n.t("هادئ", "Gentle")).tag(SoundTheme.gentle)
+                    Text(l10n.t("واضح", "Clear")).tag(SoundTheme.clear)
+                    Text(l10n.t("اهتزاز فقط", "Haptics only")).tag(SoundTheme.tactile)
+                }
+                .pickerStyle(.menu)
+                .labelsHidden()
+                .tint(BasirPalette.accent)
             }
-            .pickerStyle(.menu)
-            .tint(BasirPalette.accent)
             Toggle(l10n.t("إشعار عند اكتمال المهمة", "Notify when a task completes"), isOn: $settings.notificationsEnabled)
                 .onChange(of: settings.notificationsEnabled) { enabled in
                     settings.save()

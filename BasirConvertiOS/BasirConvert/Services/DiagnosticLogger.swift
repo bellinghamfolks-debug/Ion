@@ -131,7 +131,7 @@ final class DiagnosticLogger: @unchecked Sendable {
         try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
         Self.fileLock.lock()
         defer { Self.fileLock.unlock() }
-        let existing = (try? String(contentsOf: url, encoding: .utf8)) ?? ""
+        let existing = (try? Data(contentsOf: url)).map { String(decoding: $0, as: UTF8.self) } ?? ""
         let present = Set(existing.split(separator: "\n", omittingEmptySubsequences: true).map(String.init))
         let missing = snapshot.filter { !present.contains($0) }
         guard !missing.isEmpty else { return }
@@ -203,6 +203,20 @@ final class DiagnosticLogger: @unchecked Sendable {
         }
     }
 
+    /// A log file's text, tolerating damage: logs trimmed by older builds
+    /// can start in the middle of a character, and a strict UTF-8 read then
+    /// returns nothing at all (every count in a report read as zero).
+    /// Broken bytes become U+FFFD; the file is repaired once, in place.
+    static func readText(_ url: URL) -> (text: String, bytes: Int, repaired: Bool)? {
+        fileLock.lock()
+        defer { fileLock.unlock() }
+        guard let data = try? Data(contentsOf: url) else { return nil }
+        if let strict = String(data: data, encoding: .utf8) { return (strict, data.count, false) }
+        let lossy = String(decoding: data, as: UTF8.self)
+        try? Data(lossy.utf8).write(to: url, options: .atomic)
+        return (lossy, data.count, true)
+    }
+
     static func capped(_ text: String) -> String {
         guard text.count > maximumLineCharacters else { return text }
         let omitted = text.count - maximumLineCharacters
@@ -269,12 +283,12 @@ enum DiagnosticBundle {
         created=\(ISO8601DateFormatter().string(from: job.createdAt)) updated=\(ISO8601DateFormatter().string(from: job.updatedAt)) failedPages=\(job.failedItems)
         """)
         sections.append("=== Server status now ===\n" + (await serverStatus(job) ?? "unavailable (no connection or no server task)"))
-        if let url = job.diagnosticURL, let text = try? String(contentsOf: url, encoding: .utf8) {
+        if let url = job.diagnosticURL, let text = DiagnosticLogger.readText(url)?.text {
             sections.append("=== Task log ===\n" + text)
         } else {
             sections.append("=== Task log ===\nnot found")
         }
-        if let url = DiagnosticLogger.globalLogURL(), let text = try? String(contentsOf: url, encoding: .utf8) {
+        if let url = DiagnosticLogger.globalLogURL(), let text = DiagnosticLogger.readText(url)?.text {
             let lines = text.split(separator: "\n", omittingEmptySubsequences: false)
             sections.append("=== App-wide log (last \(globalTailLines) lines) ===\n"
                             + lines.suffix(globalTailLines).joined(separator: "\n"))
@@ -326,6 +340,7 @@ enum WeeklyDiagnostics {
         var refreshFailures = 0
         var memoryWarnings = 0
         var appLaunches = 0
+        var appReturns = 0
         var errorLines: [String] = []
     }
 
@@ -348,18 +363,31 @@ enum WeeklyDiagnostics {
             if line.contains("WATCH refresh failed") { summary.refreshFailures += 1 }
             if line.contains("APP state=memory_warning") { summary.memoryWarnings += 1 }
             if line.contains("APP launched") { summary.appLaunches += 1 }
+            if line.contains("APP state=foreground") { summary.appReturns += 1 }
         }
         summary.errorLines = Array(summary.errorLines.suffix(200))
         return summary
     }
 
     static func makeFile(arabic: Bool) -> URL? {
-        let text = DiagnosticLogger.globalLogURL().flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? ""
-        let s = summarize(text)
+        let read = DiagnosticLogger.globalLogURL().flatMap(DiagnosticLogger.readText)
+        let s = summarize(read?.text ?? "")
+        // Say what was read, so an empty log is never mistaken for "no errors".
+        let source: String
+        if let read {
+            let size = ByteCountFormatter.string(fromByteCount: Int64(read.bytes), countStyle: .file)
+            source = arabic
+                ? "السجل المقروء: \(size)، وفيه \(s.lines) سطرًا خلال الأيام السبعة." + (read.repaired ? " أُصلح ترميز تالف في بداية السجل من نسخة سابقة." : "")
+                : "Log read: \(size), with \(s.lines) lines in the last seven days." + (read.repaired ? " Damaged characters at the start of the log, from an earlier build, were repaired." : "")
+        } else {
+            source = arabic ? "تعذرت قراءة السجل العام؛ لا تعني الأصفار عدم وجود أخطاء." : "The app-wide log could not be read; zeros do not mean there were no errors."
+        }
         let header = arabic
             ? """
             ملخص تشخيص بصير لآخر 7 أيام
-            مرات فتح التطبيق: \(s.appLaunches)
+            \(source)
+            مرات تشغيل التطبيق من جديد: \(s.appLaunches)
+            مرات العودة إلى التطبيق: \(s.appReturns)
             الأخطاء المسجلة: \(s.errors)
             انقطاعات التنزيل التي استؤنفت: \(s.downloadRetries)
             أخطاء التنزيل: \(s.downloadErrors)
@@ -368,7 +396,9 @@ enum WeeklyDiagnostics {
             """
             : """
             Basir diagnostic summary, last 7 days
-            App launches: \(s.appLaunches)
+            \(source)
+            Fresh app launches: \(s.appLaunches)
+            Returns to the app: \(s.appReturns)
             Errors recorded: \(s.errors)
             Interrupted downloads resumed: \(s.downloadRetries)
             Download errors: \(s.downloadErrors)

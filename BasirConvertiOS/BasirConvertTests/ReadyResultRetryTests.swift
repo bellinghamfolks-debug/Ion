@@ -166,6 +166,20 @@ final class ReadyResultRetryTests: XCTestCase {
         XCTAssertEqual(summary.errors, 2)
     }
 
+    func testALogCutInsideACharacterIsStillReadAndRepaired() throws {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("basir-cut-\(UUID().uuidString).log")
+        defer { try? FileManager.default.removeItem(at: url) }
+        let stamp = ISO8601DateFormatter().string(from: Date())
+        var data = Data("ى".utf8).suffix(1)   // the second byte of a two-byte Arabic letter
+        data.append(Data(" في الصفحات\n\(stamp) APP launched\n".utf8))
+        try data.write(to: url)
+        XCTAssertNil(String(data: try Data(contentsOf: url), encoding: .utf8))
+        let read = try XCTUnwrap(DiagnosticLogger.readText(url))
+        XCTAssertTrue(read.repaired)
+        XCTAssertEqual(WeeklyDiagnostics.summarize(read.text).appLaunches, 1)
+        XCTAssertNotNil(String(data: try Data(contentsOf: url), encoding: .utf8))
+    }
+
     func testServerFaultsAreRecognisedForAutomaticRetry() {
         XCTAssertTrue(ErrorLocalizer.isServerUnavailable(BasirError.conversionFailed("Server HTTP 503: busy")))
         XCTAssertTrue(ErrorLocalizer.isServerUnavailable(BasirError.rateLimited(nil)))

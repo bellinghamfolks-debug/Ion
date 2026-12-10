@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keepclassmembers class com.basir.android.** { *** Companion; }
+-keepclasseswithmembers class com.basir.android.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn org.slf4j.**

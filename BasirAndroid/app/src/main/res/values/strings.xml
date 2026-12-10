@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">بصير</string>
+    <string name="share_to_basir">تحويل في بصير</string>
+    <string name="open_with_basir">فتح في بصير</string>
+    <string name="channel_progress">تقدم المهام</string>
+    <string name="channel_results">النتائج الجاهزة</string>
+</resources>

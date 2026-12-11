@@ -23,7 +23,9 @@ jobs:
       - name: Strings are generated from the TSV files
         run: python3 ios/Scripts/generate_strings.py ios && git diff --exit-code ios/Mihrab/Resources
       - run: python3 ios/Scripts/check_localization.py ios
-      - run: python3 ios/Packages/PrayerKit/Verification/verify_prayer_algorithm.py
+      - name: Every reciter's audio answers (primary and fallback hosts)
+        run: python3 content/check_reciters.py ios/Mihrab/Resources/Content/reciters.json
+      - run: pip install astral && python3 ios/Packages/PrayerKit/Verification/verify_prayer_algorithm.py
 
   backend:
     runs-on: ubuntu-latest
@@ -55,6 +57,8 @@ jobs:
 
       - name: Build Quran content (Tanzil text, verified)
         if: steps.content-cache.outputs.cache-hit != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 content/build_content.py --hadith-limit 400
 
       - name: Content summary

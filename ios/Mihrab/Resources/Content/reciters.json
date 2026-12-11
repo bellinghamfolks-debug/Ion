@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "reciters": [
   {
    "id": "alafasy",
@@ -7,6 +7,9 @@
    "name_en": "Mishary Rashid Alafasy",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Alafasy_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Alafasy_128kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   },
   {
@@ -15,6 +18,20 @@
    "name_en": "Mahmoud Khalil Al-Husary",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Husary_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Husary_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "husary_muallim",
+   "name_ar": "محمود خليل الحصري (المصحف المعلّم)",
+   "name_en": "Al-Husary (teaching)",
+   "style": "muallim",
+   "urlTemplate": "https://everyayah.com/data/Husary_Muallim_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Husary_Muallim_128kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   },
   {
@@ -23,6 +40,20 @@
    "name_en": "Abdul Basit Abdus Samad",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Abdul_Basit_Murattal_192kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "abdulbasit_mujawwad",
+   "name_ar": "عبد الباسط عبد الصمد (مجوّد)",
+   "name_en": "Abdul Basit (mujawwad)",
+   "style": "mujawwad",
+   "urlTemplate": "https://everyayah.com/data/Abdul_Basit_Mujawwad_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Abdul_Basit_Mujawwad_128kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   },
   {
@@ -31,6 +62,20 @@
    "name_en": "Mohamed Siddiq El-Minshawi",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Minshawy_Murattal_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Minshawy_Murattal_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "minshawi_mujawwad",
+   "name_ar": "محمد صديق المنشاوي (مجوّد)",
+   "name_en": "El-Minshawi (mujawwad)",
+   "style": "mujawwad",
+   "urlTemplate": "https://everyayah.com/data/Minshawy_Mujawwad_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Minshawy_Mujawwad_192kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   },
   {
@@ -39,6 +84,42 @@
    "name_en": "Abdul Rahman Al-Sudais",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Abdurrahmaan_As-Sudais_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Abdurrahmaan_As-Sudais_192kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "shuraim",
+   "name_ar": "سعود الشريم",
+   "name_en": "Saud Al-Shuraim",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Saood_ash-Shuraym_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "maher",
+   "name_ar": "ماهر المعيقلي",
+   "name_en": "Maher Al-Muaiqly",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/MaherAlMuaiqly128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/MaherAlMuaiqly128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "dossari",
+   "name_ar": "ياسر الدوسري",
+   "name_en": "Yasser Al-Dosari",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Yasser_Ad-Dussary_128kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   },
   {
@@ -47,6 +128,141 @@
    "name_en": "Saad Al-Ghamdi",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Ghamadi_40kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Ghamadi_40kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "ajamy",
+   "name_ar": "أحمد بن علي العجمي",
+   "name_en": "Ahmed Al-Ajamy",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "shatri",
+   "name_ar": "أبو بكر الشاطري",
+   "name_en": "Abu Bakr Al-Shatri",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Abu_Bakr_Ash-Shaatree_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "hudhaify",
+   "name_ar": "علي بن عبد الرحمن الحذيفي",
+   "name_en": "Ali Al-Hudhaify",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Hudhaify_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Hudhaify_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "basfar",
+   "name_ar": "عبد الله بصفر",
+   "name_en": "Abdullah Basfar",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Abdullah_Basfar_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Abdullah_Basfar_192kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "ayyoub",
+   "name_ar": "محمد أيوب",
+   "name_en": "Muhammad Ayyoub",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Muhammad_Ayyoub_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "qatami",
+   "name_ar": "ناصر القطامي",
+   "name_en": "Nasser Al-Qatami",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Nasser_Alqatami_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Nasser_Alqatami_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "rifai",
+   "name_ar": "هاني الرفاعي",
+   "name_en": "Hani Ar-Rifai",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Hani_Rifai_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Hani_Rifai_192kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "tablaway",
+   "name_ar": "محمد محمود الطبلاوي",
+   "name_en": "Mohammad Al-Tablaway",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Mohammad_al_Tablaway_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "jibreel",
+   "name_ar": "محمد جبريل",
+   "name_en": "Muhammad Jibreel",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Muhammad_Jibreel_128kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Muhammad_Jibreel_128kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "akhdar",
+   "name_ar": "إبراهيم الأخضر",
+   "name_en": "Ibrahim Al-Akhdar",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Ibrahim_Akhdar_32kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Ibrahim_Akhdar_32kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "fares",
+   "name_ar": "فارس عباد",
+   "name_en": "Fares Abbad",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Fares_Abbad_64kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Fares_Abbad_64kbps/{surah3}{ayah3}.mp3"
+   ],
+   "licenseStatus": "verify"
+  },
+  {
+   "id": "qahtani",
+   "name_ar": "خالد القحطاني",
+   "name_en": "Khalid Al-Qahtani",
+   "style": "murattal",
+   "urlTemplate": "https://everyayah.com/data/Khalid_Abdullah_al-Qahtaanee_192kbps/{surah3}{ayah3}.mp3",
+   "fallbackTemplates": [
+    "https://mirrors.quranicaudio.com/everyayah/Khalid_Abdullah_al-Qahtaanee_192kbps/{surah3}{ayah3}.mp3"
+   ],
    "licenseStatus": "verify"
   }
  ]

@@ -83,7 +83,12 @@ def fetch(url: str, *, attempts: int = 3, accept: str = "*/*") -> bytes:
     last: Exception | None = None
     for i in range(attempts):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
+            headers = {"User-Agent": USER_AGENT, "Accept": accept}
+            # CI runners share IPs, so the anonymous GitHub API limit runs out; use the job's token there.
+            token = os.environ.get("GITHUB_TOKEN", "").strip()
+            if token and url.startswith("https://api.github.com/"):
+                headers["Authorization"] = f"Bearer {token}"
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001 - report the last error after retries

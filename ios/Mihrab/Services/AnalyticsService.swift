@@ -107,14 +107,14 @@ final class AnalyticsService {
     }
 
     /// e.g. "iPhone15,2" (the hardware identifier, not the user-chosen device name).
-    static var deviceModel: String {
+    nonisolated static var deviceModel: String {
         var info = utsname()
         uname(&info)
         let mirror = Mirror(reflecting: info.machine)
         let id = mirror.children.reduce(into: "") { s, e in
             if let v = e.value as? Int8, v != 0 { s.append(Character(UnicodeScalar(UInt8(v)))) }
         }
-        return id.isEmpty ? UIDevice.current.model : id
+        return id.isEmpty ? "unknown" : id
     }
 }
 

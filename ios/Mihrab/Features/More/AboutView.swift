@@ -2,6 +2,7 @@ import SwiftUI
 import UIKit
 
 /// How people reach the developer.
+@MainActor
 enum Support {
     static let email = "ubdallahalrashdee@gmail.com"
 

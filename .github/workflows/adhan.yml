@@ -9,15 +9,19 @@ jobs:
       - name: Search Wikimedia Commons (audio files, licence and duration)
         run: |
           python3 - <<'PY'
-          import json, urllib.error, urllib.parse, urllib.request
+          import json, time, urllib.error, urllib.parse, urllib.request
           UA = {"User-Agent": "MihrabAssetCheck/1.0 (open-source prayer app; contact via GitHub)"}
           def get(params):
               data = urllib.parse.urlencode(params).encode()
               req = urllib.request.Request("https://commons.wikimedia.org/w/api.php", data=data, headers=UA)
-              try:
-                  return json.load(urllib.request.urlopen(req, timeout=60))
-              except urllib.error.HTTPError as e:
-                  print("HTTP", e.code, e.read()[:300]); raise
+              for attempt in range(6):
+                  try:
+                      time.sleep(2)
+                      return json.load(urllib.request.urlopen(req, timeout=60))
+                  except urllib.error.HTTPError as e:
+                      if e.code != 429 or attempt == 5:
+                          print("HTTP", e.code, e.read()[:300]); raise
+                      time.sleep(15 * (attempt + 1))
           titles = set()
           for q in ["adhan", "azan", "athan", "adhan audio", "call to prayer", "أذان", "اذان", "ezan", "azan mp3", "adhan ogg"]:
               r = get({"action": "query", "list": "search", "srsearch": q + " filetype:audio", "srnamespace": 6, "srlimit": 50, "format": "json"})

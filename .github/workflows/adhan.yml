@@ -5,7 +5,7 @@ on:
 jobs:
   listen:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { ref: mihrab-assets, path: assets }
@@ -19,17 +19,22 @@ jobs:
           import subprocess
           import numpy as np
           from faster_whisper import WhisperModel
-          model = WhisperModel("medium", device="cpu", compute_type="int8")
-          HINT = "الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن محمدا رسول الله حي على الصلاة حي على الفلاح"
-          for name in ["beautiful", "azeez", "andrewler"]:
+          model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+          for name in ["beautiful", "andrewler"]:
               path = f"assets/adhan_{name}_full.m4a"
               raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                                    capture_output=True, check=True).stdout
               audio = np.frombuffer(raw, dtype=np.float32)
-              for label, prompt in [("no hint", None), ("with hint", HINT)]:
-                  segments, info = model.transcribe(audio, language="ar", beam_size=5, vad_filter=True,
-                                                    condition_on_previous_text=False, initial_prompt=prompt)
-                  print(f"===== {name} [{label}] ({len(audio)/16000:.0f}s)")
-                  for s in segments:
-                      print(f"[{s.start:6.1f}-{s.end:6.1f}] ({s.avg_logprob:.2f}) {s.text.strip()}")
+              print(f"===== {name} ({len(audio)/16000:.0f}s) — 8-second windows, no hint, no VAD")
+              win, hop = 8 * 16000, 6 * 16000
+              for start in range(0, len(audio), hop):
+                  chunk = audio[start:start + win]
+                  if len(chunk) < 16000:
+                      break
+                  segs, _ = model.transcribe(chunk, language="ar", beam_size=5, vad_filter=False, temperature=0.0,
+                                             condition_on_previous_text=False, without_timestamps=True)
+                  text = " ".join(s.text.strip() for s in segs)
+                  print(f"[{start/16000:6.1f}s] {text}")
           PY
+          echo "===== silences in andrewler (to cut the closing dua)"
+          ffmpeg -v info -i assets/adhan_andrewler_full.m4a -af silencedetect=noise=-38dB:d=0.6 -f null - 2>&1 | grep -E "silence_(start|end)" | tail -20

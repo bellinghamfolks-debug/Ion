@@ -50,7 +50,7 @@ struct MoreView: View {
             }
             Section {
                 NavigationLink { AboutView() } label: { MihrabListLabel("about.title", systemImage: "info.circle") }
-                    .accessibilityIdentifier("more.about")
+                    .accessibilityIdentifier("more.about") // l10n-ignore (UI test identifier)
                 ContactDeveloperButton()
             } footer: {
                 Text(L10n.t("about.version", Bundle.main.versionString))

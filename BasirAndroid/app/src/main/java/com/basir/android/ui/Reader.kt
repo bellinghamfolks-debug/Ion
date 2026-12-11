@@ -29,6 +29,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -56,6 +59,29 @@ fun ReaderScreen(nav: NavHostController, path: String, page: Int?) {
     val list = rememberLazyListState()
     var speakingFrom by remember { mutableIntStateOf(-1) }
     var askPage by remember { mutableStateOf(false) }
+    var bookProgress by remember { mutableStateOf<String?>(null) }
+    var helper by remember { mutableStateOf<String?>(null) }
+
+    fun explainTable(rows: List<List<String>>) {
+        helper = "جارٍ شرح الجدول…"
+        scope.launch {
+            helper = runCatching { com.basir.android.net.Assist(api(context)).table(rows, File(path).nameWithoutExtension) }
+                .fold({ t -> buildString {
+                    appendLine(t.overview)
+                    if (t.columns.isNotEmpty()) { appendLine("الأعمدة:"); t.columns.forEach { appendLine("• $it") } }
+                    if (t.highlights.isNotEmpty()) { appendLine("أبرز ما فيه:"); t.highlights.forEach { appendLine("• $it") } }
+                    if (t.totals.isNotEmpty()) { appendLine("المجاميع:"); t.totals.forEach { appendLine("• $it") } }
+                } }, { friendly(it) })
+        }
+    }
+    fun translate(text: String) {
+        val arabic = text.count { it in '\u0600'..'\u06FF' } > text.length / 3
+        helper = "جارٍ الترجمة…"
+        scope.launch {
+            helper = runCatching { com.basir.android.net.Assist(api(context)).translate(listOf(text), if (arabic) "en" else "ar").firstOrNull().orEmpty() }
+                .fold({ it.ifBlank { "تعذّرت الترجمة." } }, { friendly(it) })
+        }
+    }
 
     LaunchedEffect(path) {
         val read = withContext(Dispatchers.IO) { runCatching { DocxReader.read(File(path)) } }
@@ -116,6 +142,26 @@ fun ReaderScreen(nav: NavHostController, path: String, page: Int?) {
             TextButton(onClick = { jumpHeading(true) }) { Text("العنوان التالي") }
             if (pages.isNotEmpty()) TextButton(onClick = { askPage = true }) { Text("انتقل إلى صفحة") }
         }
+        Row(Modifier.fillMaxWidth().background(Surface).padding(horizontal = 8.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            TextButton(onClick = { nav.navigate("assist?path=${android.net.Uri.encode(path)}") }) { Text("اسأل عن المستند") }
+            TextButton(onClick = {
+                val all = blocks ?: return@TextButton
+                if (bookProgress != null) return@TextButton
+                bookProgress = "جارٍ إنشاء الملف الصوتي…"
+                scope.launch {
+                    val out = File(File(context.cacheDir, "shared").apply { mkdirs() }, "${File(path).nameWithoutExtension}.wav")
+                    val result = runCatching {
+                        com.basir.android.media.Speech.audioBook(context, all.map { it.text }, out) { done, total ->
+                            bookProgress = "الملف الصوتي: $done من $total"
+                        }
+                    }
+                    bookProgress = null
+                    result.onSuccess { Actions.shareFile(context, out, "audio/wav") }
+                        .onFailure { view.announceForAccessibility(friendly(it)) }
+                }
+            }) { Text(bookProgress ?: "حفظه ملفًا صوتيًا") }
+        }
+        bookProgress?.let { Announced(it, size = 15) }
         when {
             failed -> BodyText("تعذّر فتح الملف في القارئ. جرّب «فتح بتطبيق آخر».")
             blocks == null -> BodyText("جارٍ فتح الملف…")
@@ -124,21 +170,34 @@ fun ReaderScreen(nav: NavHostController, path: String, page: Int?) {
                 item { ScreenTitle(File(path).nameWithoutExtension) }
                 itemsIndexed(blocks!!) { index, block ->
                     val highlight = if (index == speakingFrom) Modifier.background(Surface) else Modifier
+                    val actions = androidx.compose.ui.Modifier.semantics {
+                        customActions = listOfNotNull(
+                            androidx.compose.ui.semantics.CustomAccessibilityAction("اقرأ بصوت من هنا") { speak(index); true },
+                            if (block is Block.Table) androidx.compose.ui.semantics.CustomAccessibilityAction("اشرح الجدول") { explainTable(block.rows); true } else null,
+                            if (block is Block.Paragraph) androidx.compose.ui.semantics.CustomAccessibilityAction("ترجم هذه الفقرة") { translate(block.text); true } else null,
+                        )
+                    }
                     when (block) {
                         is Block.Heading -> Text(block.text, fontSize = (26 - block.level * 2).coerceAtLeast(18).sp,
                             fontWeight = FontWeight.Bold, color = Accent,
-                            modifier = highlight.fillMaxWidth().semantics { heading() })
-                        is Block.Paragraph -> Text(block.text, fontSize = 18.sp, modifier = highlight.fillMaxWidth())
-                        is Block.Table -> BasirCard(highlight) {
+                            modifier = highlight.then(actions).fillMaxWidth().semantics { heading() })
+                        is Block.Paragraph -> Text(block.text, fontSize = 18.sp, modifier = highlight.then(actions).fillMaxWidth())
+                        is Block.Table -> BasirCard(highlight.then(actions)) {
                             Text("جدول من ${block.rows.size} صفوف", color = Muted)
                             block.rows.forEach { row -> Text(row.joinToString("  |  "), fontSize = 17.sp) }
                         }
                         is Block.Image -> Text("صورة: ${block.description}", fontSize = 17.sp, color = Muted,
-                            modifier = highlight.fillMaxWidth())
+                            modifier = highlight.then(actions).fillMaxWidth())
                     }
                 }
             }
         }
+    }
+    helper?.let { text ->
+        AlertDialog(onDismissRequest = { helper = null }, title = { Text("بصير") },
+            text = { Column(Modifier.verticalScroll(rememberScrollState())) { Announced(text) } },
+            confirmButton = { TextButton(onClick = { helper = null }) { Text("إغلاق") } },
+            dismissButton = { TextButton(onClick = { com.basir.android.media.Speech.say(context, text) }) { Text("اقرأ بصوت") } })
     }
     if (askPage) {
         var text by remember { mutableStateOf("") }

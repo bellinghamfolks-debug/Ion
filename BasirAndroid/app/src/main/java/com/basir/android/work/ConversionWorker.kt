@@ -70,7 +70,15 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
             if (!final.hasResult) {
                 return fail(final.error ?: "لم تكتمل المهمة على الخادم.")
             }
-            download(api, serverJob, final)
+            when (job.options.operation) {
+                com.basir.android.data.Operation.SUMMARIZE -> finishSummary(api, serverJob, final)
+                com.basir.android.data.Operation.DESCRIBE_VIDEO -> finishVideo(api, serverJob, final)
+                else -> {
+                    download(api, serverJob, final)
+                    if (job.options.wantsSummary) runCatching { saveSummaryOf(api, serverJob) }
+                }
+            }
+            JobStore.get(jobId)?.let { if (settings.notificationsEnabled) Notifier.finished(applicationContext, it) }
             Result.success()
         } catch (e: CancellationException) {
             log("WORK stopped by the system or the person")
@@ -79,6 +87,7 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
             log("ERROR server code=${e.code} ${e.message}")
             when {
                 e.code == 401 || e.code == 403 -> fail("رُفض مفتاح الوصول. تحقق منه في الإعدادات.")
+                e.code == 413 -> fail("الملف أكبر من الحد المسموح. للفيديو: حتى ساعة واحدة.")
                 e.isServerUnavailable && runAttemptCount < 6 -> waitAndRetry("خدمة بصير لا تستجيب الآن بسبب عطل مؤقت. سيعيد بصير المحاولة تلقائيًا.")
                 else -> fail("تعذّر إكمال المهمة: خطأ من الخادم ${e.code}.")
             }
@@ -102,8 +111,25 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
     }
 
     private suspend fun uploadAndCommit(api: BasirApi, job: BasirJob): String {
-        val file = File(job.sourcePath)
+        var file = File(job.sourcePath)
         if (!file.exists()) throw ServerException(400, "source missing")
+        if (job.options.operation == com.basir.android.data.Operation.DESCRIBE_VIDEO && file.extension != "json" &&
+            !file.name.startsWith("small-")) {
+            publish { it.copy(status = JobStatus.UPLOADING, percent = 0, detail = "video_compressing") }
+            val small = File(file.parentFile, "small-${file.nameWithoutExtension}.mp4")
+            val made = runCatching { com.basir.android.media.VideoCompressor.compress(applicationContext, file, small) }
+            if (made.isSuccess && small.length() > 0) {
+                log("VIDEO compressed ${file.length()} -> ${small.length()}")
+                file.delete(); file = small
+                JobStore.update(jobId) { it.copy(sourcePath = small.absolutePath, sourceBytes = small.length()) }
+            } else {
+                log("VIDEO compression failed ${made.exceptionOrNull()?.message}; sending the original")
+                small.delete()
+            }
+            if (file.length() > 390L * 1024 * 1024) {
+                throw ServerException(413, "video too large")
+            }
+        }
         publish { it.copy(status = JobStatus.UPLOADING, percent = 0, detail = null, error = null) }
         if (!api.health()) throw ServerException(426, "server contract")
         val sha = Hashing.sha256(file)
@@ -183,7 +209,47 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
                 quality = quality, detail = null, error = null)
         }
         log("RESULT saved bytes=${output.length()} path=${output.name}")
-        JobStore.get(jobId)?.let { if (settings.notificationsEnabled) Notifier.finished(applicationContext, it) }
+    }
+
+    private fun dataFile(name: String) = File(applicationContext.filesDir, "data").apply { mkdirs() }.let { File(it, name) }
+
+    private suspend fun saveSummaryOf(api: BasirApi, serverJob: String) {
+        val job = JobStore.get(jobId)!!
+        val bytes = api.jobSummary(job.requestId, serverJob)
+        val file = dataFile("summary-$jobId.json").apply { writeBytes(bytes) }
+        JobStore.update(jobId) { it.copy(dataPath = file.absolutePath) }
+    }
+
+    /** A summary task: keep the summary, and its accessible Word file. */
+    private suspend fun finishSummary(api: BasirApi, serverJob: String, answer: com.basir.android.net.JobStatusAnswer) {
+        publish { it.copy(status = JobStatus.DOWNLOADING, percent = 50, detail = null) }
+        saveSummaryOf(api, serverJob)
+        val job = JobStore.get(jobId)!!
+        val summary = File(job.dataPath!!).readText()
+        val title = job.options.outputName ?: job.sourceName.substringBeforeLast('.')
+        val body = "{\"summary\":$summary,\"title\":${kotlinx.serialization.json.JsonPrimitive(title)}}"
+        val docx = api.postJson("/api/summaries/document", body, 60,
+            "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+        val dir = File(applicationContext.filesDir, "results").apply { mkdirs() }
+        var output = File(dir, "$title (ملخص).docx".replace(Regex("[\\\\/:*?\"<>|]"), " "))
+        var n = 2
+        while (output.exists()) output = File(dir, "$title (ملخص) ${n++}.docx".replace(Regex("[\\\\/:*?\"<>|]"), " "))
+        output.writeBytes(docx)
+        JobStore.update(jobId) {
+            it.copy(status = JobStatus.COMPLETED, percent = 100, resultPath = output.absolutePath, detail = null, error = null)
+        }
+        log("SUMMARY saved ${output.name} partial=${answer.status}")
+    }
+
+    /** A video task: keep the description (scenes, chapters, dialogue). */
+    private suspend fun finishVideo(api: BasirApi, serverJob: String, answer: com.basir.android.net.JobStatusAnswer) {
+        publish { it.copy(status = JobStatus.DOWNLOADING, percent = 50, detail = null) }
+        saveSummaryOf(api, serverJob)
+        JobStore.update(jobId) {
+            it.copy(status = if (answer.status == "partial") JobStatus.PARTIAL else JobStatus.COMPLETED,
+                percent = 100, resultPath = it.dataPath, detail = null, error = null)
+        }
+        log("VIDEO description saved")
     }
 
     private fun uniqueOutput(dir: File, job: BasirJob): File {
@@ -210,6 +276,13 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
             "mp3" -> "audio/mpeg"
             "m4a" -> "audio/mp4"
             "wav" -> "audio/wav"
+            "aac" -> "audio/aac"
+            "ogg", "opus" -> "audio/ogg"
+            "mp4" -> "video/mp4"
+            "mov" -> "video/quicktime"
+            "3gp" -> "video/3gpp"
+            "webm" -> "video/webm"
+            "json" -> "application/json"
             else -> "application/octet-stream"
         }
 

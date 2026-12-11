@@ -130,15 +130,42 @@ fun NewTaskScreen(nav: NavHostController, incoming: MutableState<List<Uri>>) {
     var language by remember { mutableStateOf(settings.targetLanguage) }
     var mode by remember { mutableStateOf(settings.outputMode) }
     var error by remember { mutableStateOf<String?>(null) }
+    var advanced by remember { mutableStateOf(false) }
+    var pages by remember { mutableStateOf("") }
+    var outputName by remember { mutableStateOf("") }
+    var wantsSummary by remember { mutableStateOf(false) }
+    var math by remember { mutableStateOf(false) }
+    var notes by remember { mutableStateOf(false) }
+    var hidden by remember { mutableStateOf(false) }
+    var rotation by remember { mutableStateOf(0) }
+    var quality by remember { mutableStateOf("balanced") }
+    var model by remember { mutableStateOf(com.basir.android.data.ModelChoice.AUTO) }
+
+    fun normalizedPages() = pages.map { c ->
+        when (c) {
+            in '\u0660'..'\u0669' -> '0' + (c - '\u0660'); in '\u06F0'..'\u06F9' -> '0' + (c - '\u06F0')
+            '،', '؛', ';' -> ','; '–', '—', '−', '‐', '‑' -> '-'; else -> c
+        }
+    }.joinToString("").trim()
 
     fun options() = TaskOptions(operation = operation, outputMode = mode, targetLanguage = language,
-        skipBlankPages = settings.skipBlankPages)
+        skipBlankPages = settings.skipBlankPages, pageSelection = normalizedPages(),
+        outputName = outputName.trim().take(110).ifEmpty { null }, wantsSummary = wantsSummary, includeMath = math,
+        speakerNotes = notes, hiddenSlides = hidden, rotation = rotation, pdfQuality = quality, model = model)
 
     fun startAll(uris: List<Uri>) {
         scope.launch {
             var last: String? = null
             for (uri in uris) {
-                Actions.start(context, uri, options()).onSuccess { last = it }.onFailure { error = it.message }
+                val mime = context.contentResolver.getType(uri).orEmpty()
+                val name = Actions.displayName(context.contentResolver, uri)
+                if (mime.startsWith("video/") || name.substringAfterLast('.').lowercase() in Actions.videos) {
+                    Actions.start(context, uri, TaskOptions(operation = Operation.DESCRIBE_VIDEO,
+                        rawMode = com.basir.android.data.VideoScope.DESCRIBE.wire, outputName = name.substringBeforeLast('.').take(110)))
+                        .onSuccess { last = it }.onFailure { error = friendly(it) }
+                } else {
+                    Actions.start(context, uri, options()).onSuccess { last = it }.onFailure { error = friendly(it) }
+                }
             }
             last?.let { nav.navigate("job/$it") }
         }
@@ -159,15 +186,21 @@ fun NewTaskScreen(nav: NavHostController, incoming: MutableState<List<Uri>>) {
             BasirCard {
                 Text(latest.sourceName, fontSize = 18.sp)
                 latest.quality?.let { BodyText(it.summarySentence(), muted = true) }
-                PrimaryButton("قراءة في بصير", Icons.Filled.MenuBook) { nav.openReader(latest.resultPath!!) }
-                SecondaryButton("مشاركة", Icons.Filled.Share) { Actions.shareFile(context, File(latest.resultPath!!)) }
+                if (latest.options.operation == Operation.DESCRIBE_VIDEO) {
+                    PrimaryButton("افتح وصف الفيديو", Icons.Filled.MenuBook) { nav.navigate("video/${latest.id}") }
+                } else {
+                    PrimaryButton("قراءة في بصير", Icons.Filled.MenuBook) { nav.openReader(latest.resultPath!!) }
+                    SecondaryButton("اسأل عن المستند") { nav.navigate("assist?path=${Uri.encode(latest.resultPath!!)}") }
+                    SecondaryButton("مشاركة", Icons.Filled.Share) { Actions.shareFile(context, File(latest.resultPath!!)) }
+                }
             }
         }
         SectionTitle("ماذا تريد أن تفعل؟")
         SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-            Operation.entries.forEachIndexed { index, op ->
+            val ops = listOf(Operation.CONVERT, Operation.TRANSLATE)
+            ops.forEachIndexed { index, op ->
                 SegmentedButton(selected = operation == op, onClick = { operation = op },
-                    shape = SegmentedButtonDefaults.itemShape(index, Operation.entries.size)) { Text(op.arabic) }
+                    shape = SegmentedButtonDefaults.itemShape(index, ops.size)) { Text(op.arabic) }
             }
         }
         if (operation == Operation.TRANSLATE) {
@@ -177,19 +210,36 @@ fun NewTaskScreen(nav: NavHostController, incoming: MutableState<List<Uri>>) {
         } else {
             Choice("شكل النتيجة", OutputMode.entries.map { it to it.arabic }, mode) { mode = it; settings.outputMode = it }
         }
+        SettingSwitch("خيارات متقدمة", advanced, "الصفحات، اسم الملف، الملخص، المعادلات، الملاحظات، الدقة.") { advanced = it }
+        if (advanced) {
+            BasirCard {
+                OutlinedTextField(value = pages, onValueChange = { pages = it }, label = { Text("الصفحات، مثل: 1-5، 9 (فارغ = الكل)") },
+                    singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(value = outputName, onValueChange = { outputName = it }, label = { Text("اسم ملف النتيجة (اختياري)") },
+                    singleLine = true, modifier = Modifier.fillMaxWidth())
+                SettingSwitch("ملخص مع التحويل", wantsSummary, "ملخص موثّق بالصفحات يُحفظ مع ملف Word.") { wantsSummary = it }
+                SettingSwitch("المعادلات الرياضية", math, "تُكتب المعادلات بصيغة يقرؤها قارئ الشاشة.") { math = it }
+                SettingSwitch("ملاحظات المتحدث في العروض", notes) { notes = it }
+                SettingSwitch("الشرائح المخفية", hidden) { hidden = it }
+                Choice("تدوير الصفحات", listOf(0 to "بلا تدوير", 90 to "90 درجة", 180 to "180 درجة", 270 to "270 درجة"), rotation) { rotation = it }
+                Choice("جودة قراءة الصفحات المصوّرة", listOf("fast" to "سريعة", "balanced" to "متوازنة (موصى بها)", "accurate" to "أعلى دقة"), quality) { quality = it }
+                Choice("نموذج القراءة", com.basir.android.data.ModelChoice.entries.map { it to it.arabic }, model) { model = it }
+            }
+        }
         PrimaryButton("اختر ملفًا", Icons.Filled.Description) {
             picker.launch(arrayOf("application/pdf", "image/*",
                 "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-                "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "audio/*"))
+                "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "audio/*", "video/*"))
         }
-        BodyText("حوّل ملفات PDF والعروض التقديمية والصور والتسجيلات الصوتية إلى Word، أو ترجمها. يمكنك أيضًا مشاركة أي ملف إلى بصير من التطبيقات الأخرى.", muted = true)
+        BodyText("حوّل ملفات PDF والعروض التقديمية والصور والتسجيلات الصوتية إلى Word، أو ترجمها. والفيديو يُوصف مشهدًا مشهدًا. يمكنك أيضًا مشاركة أي ملف إلى بصير من التطبيقات الأخرى.", muted = true)
+        SecondaryButton("صوّر مستندًا ورقيًا", Icons.Filled.Description) { nav.navigate("tool/capture") }
         error?.let { Text(it, color = Danger, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Assertive }) }
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun <T> Choice(label: String, options: List<Pair<T, String>>, selected: T, onSelect: (T) -> Unit) {
+internal fun <T> Choice(label: String, options: List<Pair<T, String>>, selected: T, onSelect: (T) -> Unit) {
     var open by remember { mutableStateOf(false) }
     ExposedDropdownMenuBox(expanded = open, onExpandedChange = { open = it }) {
         OutlinedTextField(
@@ -248,14 +298,34 @@ fun JobScreen(nav: NavHostController, id: String) {
                     view.announceForAccessibility(Notifier.statusSentence(job))
                 }
                 job.detail?.takeIf { job.status == JobStatus.WAITING_NETWORK }?.let { BodyText(it, muted = true) }
+                if (job.status == JobStatus.PROCESSING && job.options.operation.makesWord && job.serverJobId != null) {
+                    SecondaryButton("اقرأ ما جهز حتى الآن", Icons.Filled.MenuBook) {
+                        scope.launch {
+                            runCatching { api(context).readingPreview(job.requestId, job.serverJobId) }
+                                .onSuccess { pages ->
+                                    if (pages.isEmpty()) view.announceForAccessibility("لم تجهز صفحات بعد. حاول بعد قليل.")
+                                    else {
+                                        val f = File(File(context.filesDir, "made").apply { mkdirs() }, "${job.sourceName.substringBeforeLast('.')} (قراءة أولية).txt")
+                                        f.writeText(pages.joinToString("\n\n") { (n, t) -> "الصفحة $n\n$t" })
+                                        nav.openReader(f.absolutePath)
+                                    }
+                                }.onFailure { view.announceForAccessibility(friendly(it)) }
+                        }
+                    }
+                }
                 SecondaryButton("إلغاء المهمة", Icons.Filled.Stop) { confirmCancel = true }
             }
             job.error?.let { Text(it, color = Danger) }
             if (job.status == JobStatus.FAILED || job.status == JobStatus.CANCELLED) {
                 PrimaryButton("إعادة المحاولة", Icons.Filled.Refresh) { Actions.retry(context, job) }
             }
-            job.resultPath?.let { path ->
+            if (job.options.operation == Operation.DESCRIBE_VIDEO && job.dataPath != null) {
+                PrimaryButton("افتح وصف الفيديو", Icons.Filled.MenuBook) { nav.navigate("video/${job.id}") }
+            } else job.resultPath?.let { path ->
+                if (job.dataPath != null) PrimaryButton("اعرض الملخص", Icons.Filled.MenuBook) { nav.navigate("summary/view/${job.id}") }
                 PrimaryButton("قراءة في بصير", Icons.Filled.MenuBook) { nav.openReader(path) }
+                SecondaryButton("اسأل عن المستند") { nav.navigate("assist?path=${Uri.encode(path)}") }
+                if (job.options.operation.makesWord) SecondaryButton("لخّص المستند") { nav.navigate("summary/new?path=${Uri.encode(path)}") }
                 SecondaryButton("مشاركة", Icons.Filled.Share) { Actions.shareFile(context, File(path)) }
                 SecondaryButton("حفظ في الملفات", Icons.Filled.Save) { export.launch(File(path).name) }
                 SecondaryButton("فتح بتطبيق آخر", Icons.Filled.Description) { Actions.openWith(context, File(path)) }
@@ -324,18 +394,23 @@ fun FilesScreen(nav: NavHostController) {
         if (ready.isEmpty()) item { BodyText("لا توجد ملفات محفوظة بعد. ابدأ من تبويب «جديد».", muted = true) }
         items(ready, key = { it.id }) { job ->
             val path = job.resultPath!!
+            val open: () -> Unit = when {
+                job.options.operation == Operation.DESCRIBE_VIDEO -> { { nav.navigate("video/${job.id}") } }
+                else -> { { nav.openReader(path) } }
+            }
             BasirCard(Modifier
                 .semantics(mergeDescendants = true) {
                     // One stop per file; swipe up or down for the other actions.
-                    onClick(label = "قراءة في بصير") { nav.openReader(path); true }
+                    onClick(label = "فتح") { open(); true }
                     customActions = listOf(
-                        CustomAccessibilityAction("مشاركة") { Actions.shareFile(context, File(path)); true },
+                        CustomAccessibilityAction("مشاركة") { Actions.shareFile(context, File(path), if (path.endsWith(".json")) "application/json" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"); true },
+                        CustomAccessibilityAction("اسأل عن المستند") { nav.navigate("assist?path=${Uri.encode(path)}"); true },
                         CustomAccessibilityAction("تفاصيل المهمة وتقرير الجودة") { nav.navigate("job/${job.id}"); true },
                         CustomAccessibilityAction("حذف") { confirmDelete = job; true },
                     )
                 }
-                .clickable { nav.openReader(path) }) {
-                Text(File(path).nameWithoutExtension, fontSize = 18.sp)
+                .clickable { open() }) {
+                Text(if (job.options.operation == Operation.DESCRIBE_VIDEO) "وصف: " + job.sourceName.substringBeforeLast('.') else File(path).nameWithoutExtension, fontSize = 18.sp)
                 job.quality?.let { BodyText(it.summarySentence(), muted = true) }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     TextButton(onClick = { Actions.shareFile(context, File(path)) }) { Text("مشاركة") }
@@ -374,7 +449,7 @@ fun TasksScreen(nav: NavHostController) {
 // ---------------------------------------------------------------- Settings
 
 @Composable
-fun SettingsScreen() {
+fun SettingsScreen(onContact: () -> Unit = {}, onTour: () -> Unit = {}) {
     val context = LocalContext.current
     val settings = remember { Settings(context) }
     var compact by remember { mutableStateOf(settings.preferCompactResult) }
@@ -395,13 +470,39 @@ fun SettingsScreen() {
             SettingSwitch("إشعار عند اكتمال المهمة", notify) { notify = it; settings.notificationsEnabled = it }
             SettingSwitch("استخدام Wi-Fi فقط", wifi) { wifi = it; settings.wifiOnly = it }
         }
+        SectionTitle("القراءة بصوت")
+        BasirCard {
+            var rate by remember { mutableStateOf(settings.readerSpeechRate) }
+            Text("سرعة الصوت: ${"%.1f".format(rate)}", fontSize = 17.sp)
+            androidx.compose.material3.Slider(value = rate, onValueChange = { rate = (it * 10).toInt() / 10f },
+                onValueChangeFinished = { settings.readerSpeechRate = rate; com.basir.android.media.Speech.setRate(rate)
+                    com.basir.android.media.Speech.say(context, "هذه هي السرعة الجديدة") },
+                valueRange = 0.5f..2.5f, steps = 19, modifier = Modifier.semantics { contentDescription = "سرعة الصوت" })
+        }
+        SectionTitle("الخصوصية والتخزين")
+        BasirCard {
+            var lock by remember { mutableStateOf(settings.appLock) }
+            SettingSwitch("قفل بصير ببصمة الإصبع أو الوجه أو رمز الهاتف", lock, "يُطلب عند فتح التطبيق.") { lock = it; settings.appLock = it }
+            var keep by remember { mutableStateOf(settings.keepDays) }
+            Choice("حذف النتائج القديمة تلقائيًا", listOf(0 to "لا تحذف", 7 to "بعد أسبوع", 30 to "بعد شهر", 90 to "بعد 3 أشهر"), keep) {
+                keep = it; settings.keepDays = it
+            }
+            var used by remember { mutableStateOf(storageUsed(context)) }
+            BodyText("يستخدم بصير ${used} على هاتفك.", muted = true)
+            SecondaryButton("تنظيف الملفات المؤقتة") {
+                context.cacheDir.listFiles()?.forEach { it.deleteRecursively() }
+                used = storageUsed(context)
+            }
+        }
         SectionTitle("الحساب والمساعدة")
         BasirCard {
             SecondaryButton("تغيير مفتاح الوصول") { changeKey = true }
             SecondaryButton("إعادة الإعدادات الموصى بها") { confirmReset = true }
             SecondaryButton("الشروط والأحكام") { openUrl(context, "$LEGAL_BASE/legal/terms") }
             SecondaryButton("سياسة الخصوصية") { openUrl(context, "$LEGAL_BASE/legal/privacy") }
-            SecondaryButton("تواصل معنا") { openUrl(context, "$LEGAL_BASE/contact") }
+            SecondaryButton("تواصل معنا") { onContact() }
+            SecondaryButton("جولة تعريفية بالتطبيق") { onTour() }
+            SecondaryButton("الأسئلة الشائعة") { openUrl(context, "$LEGAL_BASE/help/faq") }
             BodyText("بصير لأندرويد، الإصدار ${com.basir.android.BuildConfig.VERSION_NAME}", muted = true)
         }
     }
@@ -419,4 +520,9 @@ fun SettingsScreen() {
 private fun openUrl(context: android.content.Context, url: String) {
     context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, Uri.parse("$url?lang=ar"))
         .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+}
+
+private fun storageUsed(context: android.content.Context): String {
+    val bytes = listOf(context.filesDir, context.cacheDir).sumOf { dir -> dir.walkTopDown().filter { it.isFile }.sumOf { it.length() } }
+    return if (bytes > 1_000_000_000) "%.1f جيجابايت".format(bytes / 1e9) else "%.0f ميجابايت".format(bytes / 1e6)
 }

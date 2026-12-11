@@ -6,6 +6,24 @@ import kotlinx.serialization.Serializable
 enum class Operation(val wire: String, val arabic: String) {
     CONVERT("convert", "تحويل إلى Word"),
     TRANSLATE("translate", "ترجمة"),
+    SUMMARIZE("summarize", "تلخيص"),
+    DESCRIBE_VIDEO("describe_video", "وصف فيديو"),
+    ;
+
+    val makesWord get() = this == CONVERT || this == TRANSLATE
+}
+
+/** What the person asks of a video; the server makes only that. */
+@Serializable
+enum class VideoScope(val wire: String, val arabic: String) {
+    DESCRIBE("video", "وصف المشاهد"),
+    BOTH("video_dialogue", "الوصف وترجمة الكلام"),
+    TRANSLATE("video_translate", "ترجمة الكلام فقط"),
+}
+
+@Serializable
+enum class ModelChoice(val wire: String, val arabic: String) {
+    AUTO("auto", "تلقائي (موصى به)"), FAST("fast", "سريع"), ACCURATE("accurate", "دقيق"),
 }
 
 @Serializable
@@ -50,10 +68,20 @@ data class TaskOptions(
     val pdfQuality: String = "balanced",
     val pageSelection: String = "",
     val outputName: String? = null,
+    val wantsSummary: Boolean = false,
+    val includeMath: Boolean = false,
+    val speakerNotes: Boolean = false,
+    val hiddenSlides: Boolean = false,
+    val rotation: Int = 0,
+    val model: ModelChoice = ModelChoice.AUTO,
+    /** Summary and video tasks: the server mode as is. */
+    val rawMode: String? = null,
+    val mediaSeconds: Int? = null,
+    val youtubeUrl: String? = null,
 ) {
     /** The mode string the server reads (same grammar as the iPhone app). */
     val encodedMode: String
-        get() = buildString {
+        get() = rawMode ?: buildString {
             append(if (operation == Operation.TRANSLATE) "translate:$targetLanguage" else outputMode.wire)
             if (embedVisuals) append("|visuals")
             append("|pdf:").append(pdfQuality)
@@ -61,6 +89,11 @@ data class TaskOptions(
             if (skipBlankPages) append("|skip_blank")
             if (preferPdfText) append("|pdf_text")
             append("|parallel:3")
+            if (includeMath) append("|math")
+            if (speakerNotes) append("|speaker_notes")
+            if (hiddenSlides) append("|hidden_slides")
+            if (rotation != 0) append("|rotate:$rotation")
+            if (wantsSummary) append("|summary")
         }
 }
 
@@ -112,6 +145,8 @@ data class BasirJob(
     val detail: String? = null,
     val estimatedFinishAt: Long? = null,
     val resultPath: String? = null,
+    /** Summary JSON (summary tasks or a conversion that asked for one) or the video description. */
+    val dataPath: String? = null,
     val error: String? = null,
     val failedPages: List<Int> = emptyList(),
     val quality: QualityReport? = null,

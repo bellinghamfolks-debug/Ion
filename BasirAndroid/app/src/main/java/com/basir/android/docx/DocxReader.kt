@@ -23,7 +23,24 @@ data class ReaderPage(val number: Int?, val startBlock: Int)
  * paragraphs, tables (rows of cells) and image descriptions.
  */
 object DocxReader {
-    fun read(file: File): List<Block> = ZipFile(file).use { zip ->
+    /** Plain text (from Basir's quick reading) or a Word file. */
+    fun read(file: File): List<Block> = if (file.extension.lowercase() == "txt") readText(file.readText()) else readDocx(file)
+
+    fun readText(text: String): List<Block> = text.split(Regex("\\n\\s*\\n")).flatMap { part ->
+        val trimmed = part.trim()
+        val first = trimmed.lineSequence().firstOrNull().orEmpty()
+        when {
+            trimmed.isEmpty() -> emptyList()
+            pageHeading.matches(first) -> listOfNotNull(Block.Heading(2, first),
+                trimmed.substringAfter('\n', "").trim().takeIf { it.isNotEmpty() }?.let { Block.Paragraph(it) })
+            else -> listOf(Block.Paragraph(trimmed))
+        }
+    }
+
+    /** All the text, for questions, summaries and comparisons. */
+    fun plainText(blocks: List<Block>): String = blocks.joinToString("\n\n") { it.text }
+
+    private fun readDocx(file: File): List<Block> = ZipFile(file).use { zip ->
         val entry = zip.getEntry("word/document.xml") ?: return emptyList()
         val styles = zip.getEntry("word/styles.xml")?.let { headingStyles(zip.getInputStream(it).readBytes()) } ?: emptyMap()
         parse(zip.getInputStream(entry).readBytes(), styles)

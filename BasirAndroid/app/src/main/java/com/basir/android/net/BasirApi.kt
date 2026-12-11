@@ -112,7 +112,7 @@ class BasirApi(private val token: String, private val baseUrl: String = BuildCon
     suspend fun createJob(requestId: String, file: File, mimeType: String, sha256: String, options: TaskOptions): CreatedJob =
         retrying {
             val body = buildJsonObject {
-                put("filename", file.name)
+                put("filename", if (options.operation == Operation.DESCRIBE_VIDEO && file.extension == "json") "video.json" else file.name)
                 put("content_type", mimeType)
                 put("content_length", file.length())
                 put("source_sha256", sha256)
@@ -122,7 +122,8 @@ class BasirApi(private val token: String, private val baseUrl: String = BuildCon
                 put("interface_language", "ar")
                 put("page_selection", options.pageSelection)
                 options.outputName?.let { put("output_name", it) }
-                put("preferred_model", "auto")
+                put("preferred_model", options.model.wire)
+                options.mediaSeconds?.let { put("media_seconds", it) }
             }.toString()
             val request = Request.Builder().url("$baseUrl/api/jobs").basir(requestId)
                 .post(body.toRequestBody("application/json".toMediaType())).build()
@@ -281,5 +282,43 @@ class BasirApi(private val token: String, private val baseUrl: String = BuildCon
     suspend fun deleteServerCopy(requestId: String, jobId: String) = retrying(2) {
         val request = Request.Builder().url("$baseUrl/api/jobs/$jobId").basir(requestId).delete().build()
         client.newCall(request).execute().use { if (it.code != 404) check(it) }
+    }
+
+    // ------------------------------------------------------------- JSON services
+
+    private val jsonType = "application/json".toMediaType()
+
+    private fun longClient(seconds: Long) = client.newBuilder().readTimeout(seconds, TimeUnit.SECONDS).build()
+
+    /** POST JSON with retries; returns the body text. 413 and 4xx are not retried. */
+    suspend fun postJson(path: String, body: String, timeoutSeconds: Long = 150, accept: String = "application/json"): ByteArray =
+        retrying {
+            val request = Request.Builder().url("$baseUrl$path").basir(UUID.randomUUID().toString())
+                .header("Accept", accept).post(body.toRequestBody(jsonType)).build()
+            longClient(timeoutSeconds).newCall(request).execute().use { check(it).body!!.bytes() }
+        }
+
+    suspend fun getBytes(path: String, requestId: String = UUID.randomUUID().toString()): ByteArray = retrying {
+        val request = Request.Builder().url("$baseUrl$path").basir(requestId).build()
+        client.newCall(request).execute().use { check(it).body!!.bytes() }
+    }
+
+    /** The structured summary of a summary job, or the description of a video job. */
+    suspend fun jobSummary(requestId: String, jobId: String): ByteArray = getBytes("/api/jobs/$jobId/summary", requestId)
+
+    /** Pages already read while a long conversion is still running. */
+    suspend fun readingPreview(requestId: String, jobId: String): List<Pair<Int, String>> {
+        val o = json.parseToJsonElement(getBytes("/api/jobs/$jobId/reading-preview", requestId).decodeToString()).jsonObject
+        return (o["pages"] as? JsonArray)?.mapNotNull { element ->
+            val page = element as? JsonObject ?: return@mapNotNull null
+            val number = page["number"]?.jsonPrimitive?.intOrNull ?: return@mapNotNull null
+            number to (page["text"]?.jsonPrimitive?.contentOrNull ?: "")
+        } ?: emptyList()
+    }
+
+    /** The contact form. Needs no access key, but sending it does no harm. */
+    suspend fun contact(body: String): String {
+        val o = json.parseToJsonElement(postJson("/api/public/contact", body, 30).decodeToString()).jsonObject
+        return o["reference"]?.jsonPrimitive?.contentOrNull ?: ""
     }
 }

@@ -10,6 +10,12 @@ class BasirApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         JobStore.init(this)
+        var lastWidget = ""
+        JobStore.onChange = {
+            // Only when what the widget says changes (not on every byte of a download).
+            val text = com.basir.android.widget.StatusWidget.text()
+            if (text != lastWidget) { lastWidget = text; com.basir.android.widget.StatusWidget.refresh(this) }
+        }
         DiagnosticLog.init(this)
         DiagnosticLog.global("APP launched")
         val manager = getSystemService(NotificationManager::class.java)

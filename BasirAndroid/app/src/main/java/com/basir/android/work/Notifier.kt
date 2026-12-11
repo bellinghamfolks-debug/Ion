@@ -34,10 +34,15 @@ object Notifier {
     /** One sentence: stage, page, percent, and the expected finish when known. */
     fun statusSentence(job: BasirJob): String = buildString {
         when (job.status) {
-            JobStatus.UPLOADING -> append("جارٍ رفع الملف، ${job.percent} بالمئة")
+            JobStatus.UPLOADING -> if (job.detail == "video_compressing") append("جارٍ تصغير الفيديو قبل إرساله")
+                else append("جارٍ رفع الملف، ${job.percent} بالمئة")
             JobStatus.PROCESSING -> {
-                append("جارٍ القراءة")
-                if (job.total > 0) append("، الصفحة ${job.current} من ${job.total}")
+                append(when (job.options.operation) {
+                    com.basir.android.data.Operation.DESCRIBE_VIDEO -> "جارٍ مشاهدة الفيديو ووصفه"
+                    com.basir.android.data.Operation.SUMMARIZE -> "جارٍ التلخيص"
+                    else -> "جارٍ القراءة"
+                })
+                if (job.total > 0) append(if (job.options.operation.makesWord) "، الصفحة ${job.current} من ${job.total}" else "، الجزء ${job.current} من ${job.total}")
                 append("، ${job.percent} بالمئة")
                 job.estimatedFinishAt?.let { append("، يُتوقع الانتهاء نحو الساعة ${clock(it * 1000)}") }
             }
@@ -66,7 +71,11 @@ object Notifier {
 
     fun finished(context: Context, job: BasirJob) {
         val text = when (job.status) {
-            JobStatus.COMPLETED -> "ملف Word جاهز في «ملفاتي». ${job.quality?.summarySentence() ?: ""}"
+            JobStatus.COMPLETED -> when (job.options.operation) {
+                com.basir.android.data.Operation.SUMMARIZE -> "الملخص جاهز في «ملفاتي»."
+                com.basir.android.data.Operation.DESCRIBE_VIDEO -> "وصف الفيديو جاهز. افتحه للاستماع أو للمشاهدة مع الوصف."
+                else -> "ملف Word جاهز في «ملفاتي». ${job.quality?.summarySentence() ?: ""}"
+            }
             JobStatus.PARTIAL -> "الملف جاهز، وتعذّرت قراءة بعض الصفحات. افتح بصير لإعادة محاولتها."
             JobStatus.FAILED -> (job.error ?: "لم تكتمل المهمة.") + " افتح بصير لإعادة المحاولة."
             else -> return

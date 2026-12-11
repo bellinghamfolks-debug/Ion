@@ -15,6 +15,8 @@ object JobStore {
     private lateinit var file: File
     private val state = MutableStateFlow<List<BasirJob>>(emptyList())
     val jobs: StateFlow<List<BasirJob>> = state.asStateFlow()
+    /** Told after every change (the home-screen widget listens). */
+    @Volatile var onChange: (() -> Unit)? = null
 
     fun init(context: Context) {
         file = File(context.filesDir, "jobs.json")
@@ -51,5 +53,6 @@ object JobStore {
         val temp = File(file.parentFile, "jobs.json.tmp")
         temp.writeText(json.encodeToString(ListSerializer(BasirJob.serializer()), state.value))
         temp.renameTo(file)
+        runCatching { onChange?.invoke() }
     }
 }

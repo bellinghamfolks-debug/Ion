@@ -21,7 +21,8 @@ import java.util.UUID
 
 /** What the screens can do: start, cancel, retry, delete, share and export. */
 object Actions {
-    private val supported = setOf("pdf", "jpg", "jpeg", "png", "heic", "webp", "pptx", "docx", "mp3", "m4a", "wav")
+    private val documents = setOf("pdf", "jpg", "jpeg", "png", "heic", "webp", "pptx", "docx", "mp3", "m4a", "wav", "aac", "ogg", "opus")
+    val videos = setOf("mp4", "mov", "3gp", "webm", "mkv", "m4v")
 
     fun displayName(resolver: ContentResolver, uri: Uri): String =
         resolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
@@ -33,19 +34,45 @@ object Actions {
         runCatching {
             val name = displayName(context.contentResolver, uri)
             val ext = name.substringAfterLast('.', "").lowercase()
-            require(ext in supported) { "هذا النوع من الملفات غير مدعوم. اختر PDF أو صورة أو عرضًا تقديميًا." }
+            val video = options.operation == com.basir.android.data.Operation.DESCRIBE_VIDEO
+            if (video) require(ext in videos) { "اختر ملف فيديو، مثل MP4." }
+            else require(ext in documents) { "هذا النوع من الملفات غير مدعوم. اختر PDF أو صورة أو عرضًا تقديميًا أو تسجيلًا صوتيًا." }
             val id = UUID.randomUUID().toString().uppercase()
             val dir = File(context.filesDir, "sources").apply { mkdirs() }
             val copy = File(dir, "$id.$ext")
             context.contentResolver.openInputStream(uri)!!.use { input -> copy.outputStream().use { input.copyTo(it) } }
             require(copy.length() > 0) { "الملف فارغ." }
-            require(copy.length() <= 400L * 1024 * 1024) { "حجم الملف أكبر من 400 ميجابايت." }
-            JobStore.add(BasirJob(id = id, sourcePath = copy.absolutePath, sourceName = name,
-                sourceBytes = copy.length(), options = options))
-            DiagnosticLog.job(id, "SESSION START name=$name bytes=${copy.length()} mode=${options.encodedMode}")
-            ConversionWorker.enqueue(context, id, Settings(context).wifiOnly)
-            id
+            if (video) {
+                if (copy.length() > 4L * 1024 * 1024 * 1024) { copy.delete(); error("الفيديو أكبر من 4 جيجابايت.") }
+            } else if (copy.length() > 400L * 1024 * 1024) { copy.delete(); error("حجم الملف أكبر من 400 ميجابايت.") }
+            var opts = options
+            if (video) {
+                val seconds = com.basir.android.media.VideoCompressor.durationSeconds(copy)
+                if (seconds != null && seconds > 3600 + 90) { copy.delete(); error("الفيديو أطول من ساعة. اختر فيديو حتى ساعة واحدة.") }
+                opts = opts.copy(mediaSeconds = seconds?.coerceIn(1, 5400))
+            }
+            register(context, id, copy, name, opts)
         }
+    }
+
+    /** Starts a task on a file Basir made itself (a PDF from photos, a summary request, a YouTube link). */
+    suspend fun startFile(context: Context, file: File, name: String, options: TaskOptions): Result<String> =
+        withContext(Dispatchers.IO) {
+            runCatching {
+                val id = UUID.randomUUID().toString().uppercase()
+                val dir = File(context.filesDir, "sources").apply { mkdirs() }
+                val copy = File(dir, "$id.${file.extension}")
+                if (file.parentFile == dir) file.renameTo(copy) else file.copyTo(copy, overwrite = true)
+                register(context, id, copy, name, options)
+            }
+        }
+
+    private fun register(context: Context, id: String, copy: File, name: String, options: TaskOptions): String {
+        JobStore.add(BasirJob(id = id, sourcePath = copy.absolutePath, sourceName = name,
+            sourceBytes = copy.length(), options = options))
+        DiagnosticLog.job(id, "SESSION START name=$name bytes=${copy.length()} op=${options.operation.wire} mode=${options.encodedMode}")
+        ConversionWorker.enqueue(context, id, Settings(context).wifiOnly)
+        return id
     }
 
     fun retry(context: Context, job: BasirJob) {
@@ -62,8 +89,20 @@ object Actions {
 
     fun delete(context: Context, job: BasirJob, deleteResult: Boolean) {
         ConversionWorker.cancel(context, job.id)
-        if (deleteResult) job.resultPath?.let { File(it).delete() }
+        if (deleteResult) {
+            job.resultPath?.let { File(it).delete() }
+            job.dataPath?.let { File(it).delete() }
+            File(job.sourcePath).delete()
+        }
         JobStore.remove(job.id)
+    }
+
+    /** Deletes finished results older than the person chose to keep. */
+    fun purgeOld(context: Context) {
+        val days = Settings(context).keepDays
+        if (days <= 0) return
+        val cutoff = System.currentTimeMillis() - days * 86_400_000L
+        JobStore.jobs.value.filter { it.status.isFinished && it.updatedAt < cutoff }.forEach { delete(context, it, true) }
     }
 
     /** Starts any task left queued (after a restart or a lost connection). */

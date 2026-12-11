@@ -53,6 +53,17 @@ class Settings(context: Context) {
         get() = runCatching { OutputMode.valueOf(prefs.getString("output_mode", "FULL")!!) }.getOrDefault(OutputMode.FULL)
         set(v) = prefs.edit().putString("output_mode", v.name).apply()
 
+    var appLock: Boolean
+        get() = prefs.getBoolean("app_lock", false)
+        set(v) = prefs.edit().putBoolean("app_lock", v).apply()
+    var tourSeen: Boolean
+        get() = prefs.getBoolean("tour_seen", false)
+        set(v) = prefs.edit().putBoolean("tour_seen", v).apply()
+    /** Delete finished results after this many days (0 = keep). */
+    var keepDays: Int
+        get() = prefs.getInt("keep_days", 0)
+        set(v) = prefs.edit().putInt("keep_days", v).apply()
+
     fun resetToRecommended() {
         prefs.edit().apply {
             listOf("prefer_compact_result", "skip_blank_pages", "progress_announcements", "notifications",

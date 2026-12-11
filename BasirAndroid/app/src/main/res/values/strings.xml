@@ -4,4 +4,9 @@
     <string name="open_with_basir">فتح في بصير</string>
     <string name="channel_progress">تقدم المهام</string>
     <string name="channel_results">النتائج الجاهزة</string>
+    <string name="widget_description">حالة مهمة بصير الحالية، وزر لوصف ما أمامك</string>
+    <string name="sc_describe">صِف ما أمامي</string>
+    <string name="sc_currency">قارئ العملة</string>
+    <string name="sc_capture">تصوير مستند</string>
+    <string name="sc_files">ملفاتي</string>
 </resources>

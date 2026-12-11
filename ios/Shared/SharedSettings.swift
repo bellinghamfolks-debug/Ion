@@ -108,5 +108,4 @@ public enum SharedKeys {
     public static let prayersLoggedDay = "widget.prayersLoggedDay"
     public static let dailyAyahText = "widget.dailyAyahText"
     public static let dailyAyahRef = "widget.dailyAyahRef"
-    public static let tasbeehCount = "widget.tasbeehCount"
 }

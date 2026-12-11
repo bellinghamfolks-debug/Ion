@@ -144,18 +144,75 @@ final class WatchHeading: NSObject, CLLocationManagerDelegate {
     }
 }
 
+/// The misbaha on the wrist: the same adhkar as the phone, counted by tap or by the Digital Crown.
+/// Every count is sent to the iPhone so there is one history, not two.
 struct WatchTasbeehView: View {
-    @AppStorage("watch.tasbeeh") private var count = 0
+    @State private var presetID = TasbeehStore.shared.selectedID
+    @State private var count = TasbeehStore.shared.count(TasbeehStore.shared.selectedID)
+    @State private var crown: Double = 0
+    @State private var lastCrownStep = 0
+
+    private var preset: DhikrPreset { TasbeehStore.shared.preset(presetID) ?? DhikrPreset.all[0] }
+
     var body: some View {
-        VStack {
-            Text(verbatim: "\(count)").font(.system(size: 48, weight: .bold, design: .rounded).monospacedDigit())
-            Button {
-                count += 1
-                WKInterfaceDevice.current().play(count % 33 == 0 ? .success : .click)
-            } label: { Text("tasbeeh.tap").frame(maxWidth: .infinity) }
-            .accessibilityLabel(Text(L10n.t("tasbeeh.a11yCountShort", count)))
-            Button("common.reset", role: .destructive) { count = 0 }.font(.caption)
+        let target = max(1, preset.target)
+        VStack(spacing: 6) {
+            Text(preset.arabic)
+                .font(.system(.headline, design: .serif))
+                .multilineTextAlignment(.center)
+                .lineLimit(2).minimumScaleFactor(0.6)
+                .foregroundStyle(MihrabPalette.goldLight)
+            ZStack {
+                Circle().stroke(MihrabPalette.gold.opacity(0.2), lineWidth: 6)
+                Circle()
+                    .trim(from: 0, to: Double(count % target == 0 && count > 0 ? target : count % target) / Double(target))
+                    .stroke(MihrabPalette.goldLeaf, style: StrokeStyle(lineWidth: 6, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                    .animation(.spring(response: 0.3, dampingFraction: 0.8), value: count)
+                Text(verbatim: "\(count)")
+                    .font(.system(size: 40, weight: .medium, design: .serif).monospacedDigit())
+                    .contentTransition(.numericText(value: Double(count)))
+            }
+            .frame(width: 112, height: 112)
+            .contentShape(Circle())
+            .onTapGesture { add() }
+            .focusable()
+            .digitalCrownRotation($crown, from: -10_000, through: 10_000, by: 1, sensitivity: .low, isContinuous: true, isHapticFeedbackEnabled: false)
+            .onChange(of: crown) { _, v in
+                let step = Int(v.rounded())
+                if step > lastCrownStep { add() }
+                lastCrownStep = step
+            }
+            .accessibilityElement()
+            .accessibilityLabel(Text(preset.arabic))
+            .accessibilityValue(Text(L10n.t("misbaha.a11yValue", count, target)))
+            .accessibilityAdjustableAction { if $0 == .increment { add() } }
         }
         .navigationTitle("tasbeeh.title")
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                NavigationLink {
+                    List(TasbeehStore.shared.allPresets) { p in
+                        Button { presetID = p.id; TasbeehStore.shared.selectedID = p.id; count = TasbeehStore.shared.count(p.id) } label: {
+                            Text(p.arabic).font(.system(.body, design: .serif))
+                        }
+                    }
+                    .navigationTitle("misbaha.choose")
+                } label: { Image(systemName: "list.bullet") }
+                .accessibilityLabel(Text("misbaha.choose"))
+            }
+            ToolbarItem(placement: .bottomBar) {
+                Button("common.reset", role: .destructive) { TasbeehStore.shared.setCount(0, for: presetID); count = 0 }
+                    .font(.caption)
+            }
+        }
+    }
+
+    private func add() {
+        count = TasbeehStore.shared.add(1, to: presetID)
+        WKInterfaceDevice.current().play(count % max(1, preset.target) == 0 ? .success : .click)
+        if WCSession.isSupported(), WCSession.default.activationState == .activated {
+            WCSession.default.transferUserInfo(["tasbeeh": presetID, "delta": 1])
+        }
     }
 }

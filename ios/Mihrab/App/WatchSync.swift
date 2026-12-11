@@ -21,6 +21,12 @@ final class WatchSync: NSObject, WCSessionDelegate, @unchecked Sendable {
     func session(_ session: WCSession, activationDidCompleteWith state: WCSessionActivationState, error: Error?) {
         if state == .activated { send(SharedStore.shared.settings) }
     }
+    /// Counts made on the watch join the phone's totals (one store, one history).
+    func session(_ session: WCSession, didReceiveUserInfo userInfo: [String: Any] = [:]) {
+        guard let id = userInfo["tasbeeh"] as? String, let delta = userInfo["delta"] as? Int else { return }
+        TasbeehStore.shared.add(delta, to: id)
+    }
+
     func sessionDidBecomeInactive(_ session: WCSession) {}
     func sessionDidDeactivate(_ session: WCSession) { WCSession.default.activate() }
 }

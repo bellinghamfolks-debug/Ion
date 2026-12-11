@@ -76,7 +76,8 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
             c.title = item.prayer == .sunrise ? L10n.t("notif.sunrise.title") : L10n.t("notif.adhan.title", name)
             c.body = item.prayer == .sunrise ? L10n.t("notif.sunrise.body") : L10n.t("notif.adhan.body", name, place)
             c.categoryIdentifier = item.prayer?.isObligatory == true ? Self.categoryPrayer : ""
-            c.userInfo = ["prayer": item.prayer?.rawValue ?? "", "date": item.fireDate.timeIntervalSince1970]
+            c.userInfo = ["prayer": item.prayer?.rawValue ?? "", "date": item.fireDate.timeIntervalSince1970,
+                          "sound": item.soundID ?? "default", "kind": "adhan"]
         case .preReminder:
             c.title = L10n.t("notif.pre.title", item.prayer?.localizedName ?? "")
             c.body = L10n.t("notif.pre.body", item.minutes ?? 0)
@@ -117,7 +118,14 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
 
     nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification) async
         -> UNNotificationPresentationOptions {
-        [.banner, .sound, .list]
+        // With the app open, the whole adhan plays in the app instead of the 29-second clip.
+        let info = notification.request.content.userInfo
+        if info["kind"] as? String == "adhan", let sound = info["sound"] as? String, sound.hasPrefix("adhan_") {
+            let name = (info["prayer"] as? String).flatMap(Prayer.init(rawValue:))?.localizedName
+            await MainActor.run { FullAdhanPlayer.shared.play(soundID: sound, prayerName: name) }
+            return [.banner, .list]
+        }
+        return [.banner, .sound, .list]
     }
 
     nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse) async {
@@ -129,6 +137,11 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
                 AppRouter.shared.pendingPrayerLog = (prayer, Date(timeIntervalSince1970: ts))
             } else if let open = info["open"] as? String {
                 AppRouter.shared.open(deepLink: open)
+            } else if action == UNNotificationDefaultActionIdentifier, info["kind"] as? String == "adhan",
+                      let sound = info["sound"] as? String {
+                // Opening an adhan notification continues with the whole adhan.
+                let name = (info["prayer"] as? String).flatMap(Prayer.init(rawValue:))?.localizedName
+                FullAdhanPlayer.shared.play(soundID: sound, prayerName: name)
             }
         }
     }

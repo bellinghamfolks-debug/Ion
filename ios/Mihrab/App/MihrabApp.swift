@@ -48,6 +48,7 @@ struct MihrabApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .overlay(alignment: .top) { AdhanNowPlayingBanner() }
                 .overlay {
                     if showLaunch { LaunchSequence { showLaunch = false }.transition(.identity) }
                 }
@@ -173,6 +174,61 @@ extension View {
             case .khatma: KhatmaView()
             case .trackers: TrackersView()
             case .stats: StatsView()
+            }
+        }
+    }
+}
+
+
+/// While the full adhan plays: the prayer's name, moving sound bars and a stop button.
+struct AdhanNowPlayingBanner: View {
+    @State private var player = FullAdhanPlayer.shared
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        if player.isPlaying {
+            HStack(spacing: 12) {
+                ZStack {
+                    StarPolygon(points: 8, innerRatio: 0.84).fill(MihrabPalette.goldLeaf)
+                    GlyphView(.adhan, size: 20, weight: 1.2).foregroundStyle(MihrabPalette.ink)
+                }
+                .frame(width: 40, height: 40)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("adhan.nowPlaying").font(.caption.weight(.semibold)).foregroundStyle(MihrabPalette.goldLight)
+                    Text(player.prayerName.map { L10n.t("adhan.forPrayer", $0) } ?? L10n.t("adhan.title"))
+                        .font(Theme.headline).foregroundStyle(.white)
+                }
+                Spacer(minLength: 8)
+                SoundBars(animating: !reduceMotion).frame(width: 26, height: 18).accessibilityHidden(true)
+                Button { player.stop() } label: {
+                    Image(systemName: "stop.fill").font(.headline).foregroundStyle(MihrabPalette.ink)
+                        .frame(width: 44, height: 44)
+                        .background(Circle().fill(MihrabPalette.goldLeaf))
+                }
+                .accessibilityLabel(Text("adhan.stop"))
+            }
+            .padding(.horizontal, 14).padding(.vertical, 10)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(MihrabPalette.night.opacity(0.92)))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.6), lineWidth: 0.8))
+            .shadow(color: .black.opacity(0.3), radius: 16, y: 6)
+            .padding(.horizontal, 12)
+            .padding(.top, 6)
+            .transition(.move(edge: .top).combined(with: .opacity))
+            .accessibilityElement(children: .contain)
+        }
+    }
+}
+
+private struct SoundBars: View {
+    let animating: Bool
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1.0 / 20, paused: !animating)) { tl in
+            let t = tl.date.timeIntervalSinceReferenceDate
+            HStack(alignment: .bottom, spacing: 3) {
+                ForEach(0..<4, id: \.self) { i in
+                    Capsule().fill(MihrabPalette.goldLight)
+                        .frame(width: 3.5, height: 5 + 13 * abs(sin(t * (2.2 + Double(i) * 0.7) + Double(i))))
+                }
             }
         }
     }

@@ -65,6 +65,7 @@ final class AudioPlayerService {
 
     /// Plays several ranges in order, e.g. a mushaf page that ends one surah and starts the next.
     func play(segments: [(surah: Int, from: Int, to: Int)], reciter: Reciter, repeatEach: Int? = nil) {
+        FullAdhanPlayer.shared.stop()
         self.reciter = reciter
         var tracks: [Track] = []
         for segment in segments {

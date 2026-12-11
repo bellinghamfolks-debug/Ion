@@ -19,7 +19,7 @@ notifications.minutes	%ld دقيقة	%ld min
 notifications.pendingCount	التنبيهات المجدولة حاليًا: %ld	Currently scheduled: %ld
 notifications.enabled	مفعّل	On
 notifications.sound	الصوت	Sound
-notifications.soundFooter	لا نضمّن تسجيلات أذان لم نتحقق من ترخيصها. يمكن إضافة أصوات مرخّصة لاحقًا من الخادم.	Adhan recordings without a verified license aren't included. Licensed sounds can be added later from the server.
+notifications.soundFooter	يُشغَّل في الإشعار أول ٢٩ ثانية من الأذان (حدّ من iOS)، ويُكمل الأذان كاملًا عند فتح الإشعار. التسجيلات حرة الترخيص من ويكيميديا كومنز.	The notification plays the first 29 seconds of the adhan (an iOS limit); opening it plays the whole adhan. The recordings are freely licensed, from Wikimedia Commons.
 notifications.preReminder	تذكير قبل الوقت	Reminder before
 notif.adhan.title	حان وقت صلاة %@	It's time for %@
 notif.adhan.body	%@ · %@	%@ · %@

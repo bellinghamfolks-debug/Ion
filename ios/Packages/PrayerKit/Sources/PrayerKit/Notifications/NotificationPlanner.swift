@@ -33,12 +33,14 @@ public struct PrayerAlertPreference: Codable, Sendable, Equatable {
 
 /// Everything the user chose about reminders. Nil intervals mean "off".
 public struct ReminderPreferences: Codable, Sendable, Equatable {
-    public var fajr = PrayerAlertPreference()
+    /// New installs hear the bundled adhan for the five prayers (sunrise keeps the plain sound).
+    public static let defaultAdhanSound = "adhan_beautiful"
+    public var fajr = PrayerAlertPreference(soundID: ReminderPreferences.defaultAdhanSound)
     public var sunrise = PrayerAlertPreference(enabled: false)
-    public var dhuhr = PrayerAlertPreference()
-    public var asr = PrayerAlertPreference()
-    public var maghrib = PrayerAlertPreference()
-    public var isha = PrayerAlertPreference()
+    public var dhuhr = PrayerAlertPreference(soundID: ReminderPreferences.defaultAdhanSound)
+    public var asr = PrayerAlertPreference(soundID: ReminderPreferences.defaultAdhanSound)
+    public var maghrib = PrayerAlertPreference(soundID: ReminderPreferences.defaultAdhanSound)
+    public var isha = PrayerAlertPreference(soundID: ReminderPreferences.defaultAdhanSound)
 
     public var jumuahMinutesBeforeDhuhr: Int? = 60
     public var kahfOnFriday: Bool = true

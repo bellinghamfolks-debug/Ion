@@ -206,6 +206,7 @@ struct SourcesView: View {
                 SourceRow(name: "sources.translations.name", detail: "sources.translations.detail", url: "https://quranenc.com")
                 SourceRow(name: "sources.hadith.name", detail: "sources.hadith.detail", url: "https://hadeethenc.com")
                 SourceRow(name: "sources.recitations.name", detail: "sources.recitations.detail")
+                SourceRow(name: "sources.adhan.name", detail: "sources.adhan.detail", url: "https://commons.wikimedia.org/wiki/Category:Adhan")
                 SourceRow(name: "sources.font.name", detail: "sources.font.detail")
                 SourceRow(name: "sources.prayer.name", detail: "sources.prayer.detail")
                 SourceRow(name: "sources.cities.name", detail: "sources.cities.detail")

@@ -60,3 +60,8 @@ reader.theme.manuscript	مخطوط	Manuscript
 reader.ayahs	آياتها	ayahs
 reader.surahHeader	سورة %@، %ld آية	Surah %@, %ld ayahs
 reader.juz	الجزء %@	Juz %@
+intent.tasbeehCount.title	تسبيحة	Count one dhikr
+widget.tasbeeh.name	المسبحة	Misbaha
+widget.tasbeeh.description	سبّح بلمسة من الشاشة الرئيسية.	Count dhikr with a tap from your Home Screen.
+widget.tasbeeh.tap	اضغط للتسبيح	Tap to count
+more.tagline	مواقيتك وقرآنك وأذكارك، على جهازك وبلا تتبّع	Your prayer times, Quran and adhkar, on your device and untracked

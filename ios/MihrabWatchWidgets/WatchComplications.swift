@@ -51,21 +51,29 @@ struct WatchComplicationView: View {
                 Text(verbatim: "\(m.next.localizedName) \(time)")
             case .accessoryRectangular:
                 VStack(alignment: .leading) {
-                    Label(m.next.localizedName, systemImage: m.next.symbolName).font(.headline).widgetAccentable()
+                    HStack(spacing: 4) {
+                        GlyphView(m.next.glyph, size: 15)
+                        Text(m.next.localizedName).font(.system(.headline, design: .serif))
+                    }
+                    .widgetAccentable()
                     Text(time)
                     Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit()
                 }
             case .accessoryCorner:
-                Image(systemName: m.next.symbolName)
+                GlyphView(m.next.glyph, size: 20)
+                    .widgetAccentable()
                     .widgetLabel { Text(verbatim: "\(m.next.localizedName) \(time)") }
             default:
-                Gauge(value: m.progress(at: entry.date)) { Image(systemName: m.next.symbolName) } currentValueLabel: {
-                    Text(m.nextTime, style: .timer).font(.system(size: 9)).monospacedDigit()
+                Gauge(value: m.progress(at: entry.date)) { GlyphView(m.next.glyph, size: 10) } currentValueLabel: {
+                    VStack(spacing: 0) {
+                        GlyphView(m.next.glyph, size: 11)
+                        Text(m.nextTime, style: .timer).font(.system(size: 9)).monospacedDigit()
+                    }
                 }
                 .gaugeStyle(.accessoryCircularCapacity)
             }
         } else {
-            Image(systemName: "location.slash")
+            GlyphView(.location, size: 18)
         }
     }
 }

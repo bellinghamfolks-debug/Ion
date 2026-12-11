@@ -50,6 +50,7 @@ struct TrackersView: View {
             }
         }
         .id(refresh)
+        .mihrabScreen(.worship)
         .navigationTitle("trackers.title")
     }
 }
@@ -156,6 +157,7 @@ struct StatsView: View {
                 ShareLink(item: report(points: points)) { Label("stats.exportReport", systemImage: "square.and.arrow.up") }
             } footer: { Text("stats.privacy") }
         }
+        .mihrabScreen(.worship)
         .navigationTitle("stats.title")
     }
 

@@ -146,6 +146,7 @@ struct TranslationsView: View {
             } header: { Text("quran.available") }
             footer: { Text("quran.quranEncTerms") }
         }
+        .mihrabScreen(.quran)
         .navigationTitle("quran.translations")
         .task(id: language) { await loadList() }
         .onAppear(perform: refreshInstalled)
@@ -227,6 +228,7 @@ struct ReciterDownloadsView: View {
                 }
             }
         }
+        .mihrabScreen(.quran)
         .navigationTitle("quran.downloads")
         .onAppear { used = model.downloads.usedBytes() }
         .onChange(of: model.downloads.progress.count) { _, _ in used = model.downloads.usedBytes() }
@@ -253,6 +255,7 @@ struct KhatmaView: View {
             }
             .onDelete { idx in idx.map { plans[$0] }.forEach(context.delete) }
         }
+        .mihrabScreen(.quran)
         .navigationTitle("khatma.title")
         .toolbar { Button { showNew = true } label: { Image(systemName: "plus") }.accessibilityLabel(Text("khatma.new")) }
         .sheet(isPresented: $showNew) { NewKhatmaSheet() }
@@ -315,6 +318,7 @@ struct NewKhatmaSheet: View {
                     Text(L10n.t("khatma.preview.prayers", Int((Double(perDay) / 5).rounded(.up)))).foregroundStyle(.secondary)
                 }
             }
+            .mihrabScreen(.quran)
             .navigationTitle("khatma.new")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } }

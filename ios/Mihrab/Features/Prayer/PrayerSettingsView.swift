@@ -88,6 +88,7 @@ struct PrayerSettingsView: View {
                 }
             }
         }
+        .mihrabScreen(.prayer)
         .navigationTitle("prayer.settings")
         .sheet(isPresented: $showingPicker) {
             LocationPickerView { place in model.settings.location = place }
@@ -179,6 +180,7 @@ struct NotificationSettingsView: View {
                 Text(L10n.t("notifications.pendingCount", pending)).font(.footnote).foregroundStyle(.secondary)
             }
         }
+        .mihrabScreen(.prayer)
         .navigationTitle("notifications.title")
         .task { await refresh() }
     }
@@ -237,6 +239,7 @@ struct PrayerAlertDetail: View {
                 }
             } footer: { Text("notifications.soundFooter") }
         }
+        .mihrabScreen(.prayer)
         .navigationTitle(prayer.localizedName)
         .onDisappear { AdhanLibrary.shared.stopPreview() }
     }

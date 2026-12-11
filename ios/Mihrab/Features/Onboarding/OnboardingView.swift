@@ -9,21 +9,36 @@ struct OnboardingView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 24) {
-                Spacer(minLength: 12)
-                Group {
-                    switch step {
-                    case 0: welcome
-                    case 1: locationStep
-                    case 2: methodStep
-                    default: notificationsStep
+            ZStack {
+                SkyEnvironmentView(sky: SkyModel.representative(stepSky))
+                    .ignoresSafeArea()
+                    .animation(.easeInOut(duration: 1.0), value: step)
+                LinearGradient(colors: [.black.opacity(0.05), .black.opacity(0.45)], startPoint: .top, endPoint: .bottom)
+                    .ignoresSafeArea()
+                VStack(spacing: 24) {
+                    Spacer(minLength: 12)
+                    Group {
+                        switch step {
+                        case 0: welcome
+                        case 1: locationStep
+                        case 2: methodStep
+                        default: notificationsStep
+                        }
                     }
+                    .padding(22)
+                    .frame(maxWidth: 520)
+                    .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).strokeBorder(MihrabPalette.goldLight.opacity(0.35), lineWidth: 0.8))
+                    .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
+                                            removal: .move(edge: .leading).combined(with: .opacity)))
+                    .id(step)
+                    Spacer()
+                    pager
                 }
-                .frame(maxWidth: 520)
-                Spacer()
-                pager
+                .padding()
             }
-            .padding()
+            .environment(\.colorScheme, .dark)
+            .tint(MihrabPalette.goldLight)
             .sheet(isPresented: $showingPicker) {
                 LocationPickerView { place in
                     var s = model.settings
@@ -36,11 +51,21 @@ struct OnboardingView: View {
         }
     }
 
+    /// The sky behind each step: night, dawn, noon, sunset.
+    private var stepSky: Prayer {
+        switch step { case 0: return .isha; case 1: return .fajr; case 2: return .dhuhr; default: return .maghrib }
+    }
+
     private var welcome: some View {
         VStack(spacing: 16) {
-            Image(systemName: "moon.stars.fill").font(.system(size: 64)).foregroundStyle(Theme.accent)
-                .accessibilityHidden(true)
-            Text("onboarding.welcome.title").font(.largeTitle.bold()).multilineTextAlignment(.center)
+            ZStack {
+                MihrabArch().stroke(MihrabPalette.goldLeaf, lineWidth: 3)
+                StarPolygon(points: 8, innerRatio: 0.765).fill(MihrabPalette.goldLeaf).frame(width: 38, height: 38).offset(y: 14)
+            }
+            .frame(width: 86, height: 110)
+            .accessibilityHidden(true)
+            Text("app.name").font(FontRegistry.calligraphy(size: 40)).foregroundStyle(MihrabPalette.goldLight)
+            Text("onboarding.welcome.title").font(Theme.display(28)).multilineTextAlignment(.center)
             Text("onboarding.welcome.body").font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center)
             Label("onboarding.privacy", systemImage: "lock.shield").font(.footnote).foregroundStyle(.secondary)
         }
@@ -48,18 +73,17 @@ struct OnboardingView: View {
 
     private var locationStep: some View {
         VStack(spacing: 16) {
-            Image(systemName: "location.circle.fill").font(.system(size: 56)).foregroundStyle(Theme.accent)
-                .accessibilityHidden(true)
-            Text("onboarding.location.title").font(.title.bold()).multilineTextAlignment(.center)
+            Medallion(systemName: "location.fill", tint: MihrabPalette.goldLight, size: 76)
+            Text("onboarding.location.title").font(Theme.display(26)).multilineTextAlignment(.center)
             Text("onboarding.location.body").foregroundStyle(.secondary).multilineTextAlignment(.center)
             Button {
                 Task { await useCurrentLocation() }
             } label: {
                 if locating { ProgressView() } else { Label("onboarding.location.auto", systemImage: "location.fill") }
             }
-            .buttonStyle(.borderedProminent).controlSize(.large)
+            .buttonStyle(GoldButtonStyle())
             Button("onboarding.location.manual") { showingPicker = true }
-                .buttonStyle(.bordered).controlSize(.large)
+                .buttonStyle(PillButtonStyle())
             if let place = model.settings.location {
                 Label(place.name, systemImage: "mappin.and.ellipse").font(.headline)
             }
@@ -69,7 +93,7 @@ struct OnboardingView: View {
     private var methodStep: some View {
         @Bindable var model = model
         return VStack(alignment: .leading, spacing: 16) {
-            Text("onboarding.method.title").font(.title.bold())
+            Text("onboarding.method.title").font(Theme.display(26))
             Text("onboarding.method.body").foregroundStyle(.secondary)
             Picker("settings.method", selection: $model.settings.calculation.method) {
                 ForEach(CalculationMethod.allCases) { Text(LocalizedStringKey("method.\($0.rawValue)")).tag($0) }
@@ -83,7 +107,8 @@ struct OnboardingView: View {
                 Card {
                     VStack(alignment: .leading, spacing: 6) {
                         ForEach(Prayer.allCases) { prayer in
-                            HStack {
+                            HStack(spacing: 10) {
+                                GlyphView(prayer.glyph, size: 18).foregroundStyle(Theme.accent)
                                 Text(prayer.localizedName)
                                 Spacer()
                                 Text(TimeText.time(m.today.time(for: prayer), zone: m.timeZone, settings: model.settings)).monospacedDigit()
@@ -97,9 +122,8 @@ struct OnboardingView: View {
 
     private var notificationsStep: some View {
         VStack(spacing: 16) {
-            Image(systemName: "bell.badge.fill").font(.system(size: 56)).foregroundStyle(Theme.accent)
-                .accessibilityHidden(true)
-            Text("onboarding.notifications.title").font(.title.bold()).multilineTextAlignment(.center)
+            Medallion(systemName: "bell", tint: MihrabPalette.goldLight, size: 76)
+            Text("onboarding.notifications.title").font(Theme.display(26)).multilineTextAlignment(.center)
             Text("onboarding.notifications.body").foregroundStyle(.secondary).multilineTextAlignment(.center)
             Button("onboarding.notifications.allow") {
                 Task {
@@ -107,7 +131,7 @@ struct OnboardingView: View {
                     finish()
                 }
             }
-            .buttonStyle(.borderedProminent).controlSize(.large)
+            .buttonStyle(GoldButtonStyle())
             Button("onboarding.notifications.later") { finish() }
         }
     }
@@ -118,15 +142,23 @@ struct OnboardingView: View {
                 Button("common.back") { withAnimation { step -= 1 } }
             }
             Spacer()
-            Text(verbatim: "\(step + 1) / 4").font(.footnote).foregroundStyle(.secondary)
-                .accessibilityLabel(Text(L10n.t("onboarding.stepOf", step + 1, 4)))
+            HStack(spacing: 6) {
+                ForEach(0..<4, id: \.self) { i in
+                    Capsule().fill(i == step ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(Color.white.opacity(0.3)))
+                        .frame(width: i == step ? 22 : 8, height: 8)
+                }
+            }
+            .animation(.spring(response: 0.4, dampingFraction: 0.8), value: step)
+            .accessibilityElement()
+            .accessibilityLabel(Text(L10n.t("onboarding.stepOf", step + 1, 4)))
             Spacer()
             if step < 3 {
                 Button("common.next") { withAnimation { step += 1 } }
                     .disabled(step == 1 && model.settings.location == nil)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GoldButtonStyle())
             }
         }
+        .foregroundStyle(.white)
     }
 
     private func useCurrentLocation() async {
@@ -210,6 +242,7 @@ struct LocationPickerView: View {
             }
             .searchable(text: $query, prompt: Text("location.searchPrompt"))
             .onSubmit(of: .search) { Task { online = await model.location.search(query) } }
+            .mihrabScreen(.home)
             .navigationTitle("location.title")
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } } }
         }

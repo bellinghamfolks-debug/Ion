@@ -55,6 +55,7 @@ struct HijriCalendarView: View {
             }
             .padding()
         }
+        .mihrabScreen(.more)
         .navigationTitle("calendar.title")
         .onAppear {
             if year == 0 { let h = model.hijriToday; year = h.year; month = h.month }

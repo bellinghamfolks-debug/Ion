@@ -59,6 +59,7 @@ struct ZakatCalculatorView: View {
                 Button("common.reset", role: .destructive) { input = ZakatInput() }
             }
         }
+        .mihrabScreen(.worship)
         .navigationTitle("zakat.title")
         .scrollDismissesKeyboard(.interactively)
     }
@@ -111,6 +112,7 @@ struct ZakatAlFitrView: View {
             Section { Text("zakat.fitr.timing") ; Text("zakat.fitr.note").foregroundStyle(.secondary) }
                 .font(.footnote)
         }
+        .mihrabScreen(.worship)
         .navigationTitle("zakat.fitr.title")
     }
 }

@@ -15,6 +15,11 @@ struct RamadanHubView: View {
         let ramadanStart = cal.civilDate(for: HijriDate(year: ramadanYear, month: 9, day: 1))
         let eid = cal.civilDate(for: HijriDate(year: ramadanYear, month: 10, day: 1))
         List {
+            Section {
+                RamadanHeader(dayOfRamadan: h.isRamadan ? h.day : nil)
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+            }
             if h.isRamadan, let today = ScheduleEngine.times(for: model.today, settings: model.settings) {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
@@ -79,11 +84,11 @@ struct RamadanHubView: View {
                 }
             }
             Section("ramadan.tools") {
-                NavigationLink(value: Route.khatma) { Label("ramadan.khatma", systemImage: "book") }
-                NavigationLink(value: Route.duas("fasting")) { Label("ramadan.duas", systemImage: "hands.sparkles") }
-                NavigationLink { LaylatAlQadrView() } label: { Label("ramadan.lastTen", systemImage: "moon.stars") }
-                NavigationLink { ZakatAlFitrView() } label: { Label("zakat.fitr.title", systemImage: "basket") }
-                NavigationLink(value: Route.zakat) { Label("zakat.title", systemImage: "banknote") }
+                NavigationLink(value: Route.khatma) { MihrabListLabel("ramadan.khatma", systemImage: "book") }
+                NavigationLink(value: Route.duas("fasting")) { MihrabListLabel("ramadan.duas", systemImage: "hands.sparkles") }
+                NavigationLink { LaylatAlQadrView() } label: { MihrabListLabel("ramadan.lastTen", systemImage: "moon.stars") }
+                NavigationLink { ZakatAlFitrView() } label: { MihrabListLabel("zakat.fitr.title", systemImage: "basket") }
+                NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
             }
             if let eid {
                 Section("ramadan.eid") {
@@ -94,6 +99,7 @@ struct RamadanHubView: View {
                 }
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("ramadan.title")
     }
 
@@ -139,6 +145,65 @@ struct LaylatAlQadrView: View {
                 NavigationLink(value: Route.duas("fasting")) { Text("ramadan.qadrDua") }
             } footer: { Text("ramadan.qadrSource") }
         }
+        .mihrabScreen(.more)
         .navigationTitle("ramadan.lastTen")
+    }
+}
+
+
+/// Ramadan's night: the crescent over the skyline and fanous lanterns swaying on their chains.
+struct RamadanHeader: View {
+    let dayOfRamadan: Int?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var sway = false
+
+    var body: some View {
+        ZStack(alignment: .bottom) {
+            SkyCanvas(sky: {
+                var sky = SkyModel.representative(.isha)
+                sky.moonVisible = false
+                return sky
+            }(), showsSkyline: true)
+            // Lanterns on chains of different lengths.
+            HStack(alignment: .top, spacing: 26) {
+                ForEach(Array([52, 86, 40, 70].enumerated()), id: \.offset) { i, length in
+                    VStack(spacing: 0) {
+                        Rectangle().fill(MihrabPalette.goldLight.opacity(0.7)).frame(width: 1, height: CGFloat(length))
+                        ZStack {
+                            Circle().fill(RadialGradient(colors: [MihrabPalette.goldLight.opacity(0.55), .clear], center: .center, startRadius: 0, endRadius: 26))
+                                .frame(width: 52, height: 52)
+                            GlyphView(.ramadan, size: 30, weight: 1.1).foregroundStyle(MihrabPalette.goldLight)
+                        }
+                        .offset(y: -6)
+                    }
+                    .rotationEffect(.degrees(sway ? (i.isMultiple(of: 2) ? 3 : -3) : (i.isMultiple(of: 2) ? -3 : 3)), anchor: .top)
+                }
+            }
+            .frame(maxHeight: .infinity, alignment: .top)
+            Crescent(thickness: 0.4)
+                .fill(LinearGradient(colors: [Color(rgb: 0xFFF6DA), MihrabPalette.goldLight], startPoint: .top, endPoint: .bottom))
+                .frame(width: 58, height: 58)
+                .rotationEffect(.degrees(-20))
+                .shadow(color: MihrabPalette.goldLight.opacity(0.7), radius: 14)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
+                .padding(22)
+            VStack(spacing: 2) {
+                Text(verbatim: "رمضان").font(FontRegistry.calligraphy(size: 40)).foregroundStyle(MihrabPalette.goldLight)
+                if let d = dayOfRamadan {
+                    Text(L10n.t("ramadan.day", d)).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                }
+            }
+            .padding(.bottom, 18)
+            .shadow(color: .black.opacity(0.5), radius: 4)
+        }
+        .frame(height: 230)
+        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(dayOfRamadan.map { L10n.t("ramadan.day", $0) } ?? L10n.t("ramadan.title")))
+        .onAppear {
+            guard !reduceMotion else { return }
+            withAnimation(.easeInOut(duration: 3.2).repeatForever(autoreverses: true)) { sway = true }
+        }
     }
 }

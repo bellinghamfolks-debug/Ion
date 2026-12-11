@@ -8,32 +8,49 @@ struct MoreView: View {
     var body: some View {
         List {
             Section {
-                NavigationLink(value: Route.qibla) { Label("qibla.title", systemImage: "location.north.line") }
-                NavigationLink(value: Route.hijriCalendar) { Label("calendar.title", systemImage: "calendar") }
-                NavigationLink(value: Route.ramadan) { Label("ramadan.title", systemImage: "moon.stars") }
-                NavigationLink(value: Route.zakat) { Label("zakat.title", systemImage: "banknote") }
+                HStack(spacing: 16) {
+                    ZStack {
+                        MihrabArch().fill(LinearGradient(colors: [Color(rgb: 0x14235C), MihrabPalette.night], startPoint: .top, endPoint: .bottom))
+                        MihrabArch().stroke(MihrabPalette.goldLeaf, lineWidth: 1.6)
+                        StarPolygon(points: 8, innerRatio: 0.765).fill(MihrabPalette.goldLeaf).frame(width: 20, height: 20).offset(y: 8)
+                    }
+                    .frame(width: 50, height: 66)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text("app.name").font(FontRegistry.calligraphy(size: 28)).foregroundStyle(MihrabPalette.goldAdaptive)
+                        Text("more.tagline").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
+                    }
+                }
+                .padding(.vertical, 6)
+                .accessibilityElement(children: .combine)
+            }
+            Section {
+                NavigationLink(value: Route.qibla) { MihrabListLabel("qibla.title", systemImage: "location.north.line") }
+                NavigationLink(value: Route.hijriCalendar) { MihrabListLabel("calendar.title", systemImage: "calendar") }
+                NavigationLink(value: Route.ramadan) { MihrabListLabel("ramadan.title", systemImage: "moon.stars") }
+                NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
                 if model.remote.isEnabled("assistant") {
-                    NavigationLink(value: Route.assistant) { Label("assistant.title", systemImage: "sparkles") }
+                    NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkles") }
                 }
             }
             Section {
-                NavigationLink(value: Route.settings) { Label("settings.title", systemImage: "gearshape") }
-                NavigationLink(value: Route.notificationSettings) { Label("settings.notifications", systemImage: "bell") }
-                NavigationLink(value: Route.prayerSettings) { Label("settings.prayerCalculation", systemImage: "slider.horizontal.3") }
+                NavigationLink(value: Route.settings) { MihrabListLabel("settings.title", systemImage: "gearshape") }
+                NavigationLink(value: Route.notificationSettings) { MihrabListLabel("settings.notifications", systemImage: "bell") }
+                NavigationLink(value: Route.prayerSettings) { MihrabListLabel("settings.prayerCalculation", systemImage: "slider.horizontal.3") }
             }
             Section {
                 NavigationLink(value: Route.announcements) {
-                    Label("announcements.title", systemImage: "megaphone")
+                    MihrabListLabel("announcements.title", systemImage: "megaphone")
                         .badge(model.remote.announcements.count)
                 }
-                NavigationLink(value: Route.sources) { Label("sources.title", systemImage: "books.vertical") }
-                NavigationLink { PrivacyView() } label: { Label("privacy.title", systemImage: "hand.raised") }
-                NavigationLink { HelpView() } label: { Label("help.title", systemImage: "questionmark.circle") }
+                NavigationLink(value: Route.sources) { MihrabListLabel("sources.title", systemImage: "books.vertical") }
+                NavigationLink { PrivacyView() } label: { MihrabListLabel("privacy.title", systemImage: "hand.raised") }
+                NavigationLink { HelpView() } label: { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
             }
             Section {
                 LabeledContent("more.version", value: Bundle.main.versionString)
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("tab.more")
     }
 }
@@ -111,6 +128,7 @@ struct SettingsView: View {
                 Button(role: .destructive) { confirmErase = true } label: { Label("settings.erase", systemImage: "trash") }
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("settings.title")
         .confirmationDialog("settings.erase.confirm", isPresented: $confirmErase, titleVisibility: .visible) {
             Button("settings.erase.action", role: .destructive) {
@@ -197,6 +215,7 @@ struct SourcesView: View {
                 Text("sources.reportError").font(.caption)
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("sources.title")
     }
 }
@@ -229,6 +248,7 @@ struct AnnouncementsView: View {
                 }
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("announcements.title")
         .refreshable { await model.remote.refresh() }
     }
@@ -241,6 +261,7 @@ struct PrivacyView: View {
                 Text(LocalizedStringKey(key))
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("privacy.title")
     }
 }
@@ -252,6 +273,7 @@ struct HelpView: View {
                 DisclosureGroup(LocalizedStringKey(key)) { Text(LocalizedStringKey(key + ".a")).font(.callout) }
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("help.title")
     }
 }

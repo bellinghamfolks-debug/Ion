@@ -163,6 +163,7 @@
 "intent.surahNumber" = "Surah number";
 "intent.tasbeeh.short" = "Tasbeeh";
 "intent.tasbeeh.title" = "Open tasbeeh";
+"intent.tasbeehCount.title" = "Count one dhikr";
 "intent.todayTimes.description" = "Reads today's prayer times.";
 "intent.todayTimes.short" = "Today's times";
 "intent.todayTimes.title" = "Today's prayer times";
@@ -243,6 +244,7 @@
 "misbaha.today" = "Today";
 "misbaha.undo" = "Undo";
 "misbaha.widgetHint" = "Add the misbaha widget to your Home Screen to count without opening the app.";
+"more.tagline" = "Your prayer times, Quran and adhkar, on your device and untracked";
 "more.version" = "Version";
 "notif.adhan.body" = "%@ · %@";
 "notif.adhan.title" = "It's time for %@";
@@ -638,6 +640,9 @@
 "widget.progress.description" = "The prayers you've logged today.";
 "widget.progress.label" = "Today";
 "widget.progress.name" = "Today's prayers";
+"widget.tasbeeh.description" = "Count dhikr with a tap from your Home Screen.";
+"widget.tasbeeh.name" = "Misbaha";
+"widget.tasbeeh.tap" = "Tap to count";
 "widget.today.description" = "All of today's times with the next one highlighted.";
 "widget.today.name" = "Today's times";
 "worship.adhkar" = "Adhkar";

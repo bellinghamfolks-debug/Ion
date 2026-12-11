@@ -1,0 +1,99 @@
+import XCTest
+
+/// Captures every main screen so the design can be reviewed from CI (run once in light and once
+/// in dark appearance). Screenshots are attached to the result bundle and exported by the workflow.
+final class MihrabScreenshotTests: XCTestCase {
+    private var app: XCUIApplication!
+
+    override func setUp() {
+        continueAfterFailure = true
+        app = XCUIApplication()
+    }
+
+    private func launch(_ extra: [String] = [], skipLaunch: Bool = true, onboarding: Bool = false) {
+        app.launchArguments = ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"] + extra
+        if !onboarding { app.launchArguments.append("-uitest.skipOnboarding") }
+        if skipLaunch { app.launchArguments.append("-uitest.skipLaunch") }
+        app.launch()
+    }
+
+    private func shot(_ name: String) {
+        let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    private func tab(_ index: Int) {
+        let tabs = app.tabBars.firstMatch
+        XCTAssertTrue(tabs.waitForExistence(timeout: 15))
+        tabs.buttons.element(boundBy: index).tap()
+        sleep(2)
+    }
+
+    private func tapButton(containing text: String) -> Bool {
+        let button = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+        guard button.waitForExistence(timeout: 6) else { return false }
+        button.tap()
+        sleep(2)
+        return true
+    }
+
+    func test01_Launch() {
+        launch(skipLaunch: false)
+        usleep(700_000)
+        shot("01-launch")
+        sleep(3)
+        shot("02-home")
+        app.swipeUp()
+        sleep(1)
+        shot("03-home-scrolled")
+        app.swipeUp()
+        sleep(1)
+        shot("04-home-scrolled-2")
+    }
+
+    func test02_Tabs() {
+        launch()
+        tab(1); shot("10-prayer")
+        app.swipeUp(); sleep(1); shot("11-prayer-scrolled")
+        tab(2); shot("20-quran")
+        tab(3); shot("30-worship")
+        app.swipeUp(); sleep(1); shot("31-worship-scrolled")
+        tab(4); shot("40-more")
+    }
+
+    func test03_Reader() {
+        launch()
+        tab(2)
+        if tapButton(containing: "البقرة") {
+            sleep(2)
+            shot("21-reader-surah")
+            app.swipeUp(); sleep(1); shot("22-reader-scrolled")
+        }
+    }
+
+    func test04_Misbaha() {
+        launch()
+        tab(3)
+        if tapButton(containing: "المسبحة") {
+            shot("32-misbaha")
+            let window = app.windows.firstMatch
+            for _ in 0..<7 { window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.62)).tap(); usleep(250_000) }
+            sleep(1)
+            shot("33-misbaha-counted")
+        }
+    }
+
+    func test05_Qibla() {
+        launch()
+        tab(1)
+        if tapButton(containing: "القبلة") { shot("12-qibla") }
+    }
+
+    func test06_Onboarding() {
+        launch(onboarding: true)
+        sleep(3)
+        shot("50-onboarding")
+    }
+}

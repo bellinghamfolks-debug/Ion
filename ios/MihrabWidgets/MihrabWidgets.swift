@@ -1,5 +1,7 @@
 import WidgetKit
 import SwiftUI
+import CoreText
+import AppIntents
 import PrayerKit
 
 @main
@@ -9,8 +11,40 @@ struct MihrabWidgetBundle: WidgetBundle {
         TodayScheduleWidget()
         PrayerProgressWidget()
         DailyAyahWidget()
+        TasbeehWidget()
         PrayerLiveActivity()
         if #available(iOS 18.0, *) { QiblaControlWidget() }
+    }
+}
+
+// MARK: - Shared look
+
+/// The Quran font ships in the app bundle; the extension registers it from there.
+enum WidgetFonts {
+    static let registered: Bool = {
+        let appBundle = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
+        let urls = (Bundle(url: appBundle)?.urls(forResourcesWithExtension: "ttf", subdirectory: nil) ?? [])
+        for url in urls { CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil) }
+        return UIFont(name: "Amiri Quran", size: 12) != nil
+    }()
+
+    static func quran(_ size: CGFloat) -> Font {
+        registered ? .custom("Amiri Quran", size: size) : .system(size: size, weight: .regular, design: .serif)
+    }
+}
+
+/// The sky for the entry's moment; clear in tinted and vibrant modes (Lock Screen, StandBy at night).
+struct WidgetSky: View {
+    let entry: PrayerEntry
+    var skyline = true
+    @Environment(\.widgetRenderingMode) private var mode
+
+    var body: some View {
+        if mode == .fullColor {
+            SkyCanvas(sky: entry.sky, showsSkyline: skyline)
+        } else {
+            Color.clear
+        }
     }
 }
 
@@ -20,10 +54,15 @@ struct PrayerEntry: TimelineEntry {
     let date: Date
     let moment: PrayerMoment?
     let settings: SharedSettings
+
+    var sky: SkyState {
+        guard let m = moment else { return SkyModel.representative(nil) }
+        return SkyModel.state(at: date, times: m.today, hijriDay: m.hijri.day, period: m.current)
+    }
 }
 
-/// One entry at each prayer boundary for the next day, so the widget is always correct
-/// without waking the app. Countdowns use Text(timerInterval:) which updates on its own.
+/// An entry at every prayer boundary and every 30 minutes, so the sky moves through the day
+/// and the times are always right without waking the app. Countdowns update on their own.
 struct PrayerTimelineProvider: TimelineProvider {
     func placeholder(in context: Context) -> PrayerEntry {
         PrayerEntry(date: Date(), moment: nil, settings: SharedSettings())
@@ -37,23 +76,25 @@ struct PrayerTimelineProvider: TimelineProvider {
     func getTimeline(in context: Context, completion: @escaping (Timeline<PrayerEntry>) -> Void) {
         let settings = SharedStore.shared.settings
         let now = Date()
-        var dates = [now]
-        dates += ScheduleEngine.upcomingInstants(from: now, days: 2, settings: settings).map { $0.1 }
-        let entries = dates.map { d in
+        var dates = Set([now])
+        dates.formUnion(ScheduleEngine.upcomingInstants(from: now, days: 1, settings: settings).map { $0.1 })
+        for k in 1...48 { dates.insert(now.addingTimeInterval(Double(k) * 1800)) }
+        let sorted = dates.sorted().filter { $0 <= now.addingTimeInterval(24 * 3600) }
+        let entries = sorted.map { d in
             PrayerEntry(date: d, moment: ScheduleEngine.moment(at: d.addingTimeInterval(1), settings: settings), settings: settings)
         }
-        let refresh = dates.last ?? now.addingTimeInterval(6 * 3600)
-        completion(Timeline(entries: entries, policy: .after(refresh)))
+        completion(Timeline(entries: entries, policy: .after(sorted.last ?? now.addingTimeInterval(6 * 3600))))
     }
 }
 
-// MARK: - Next prayer (home, lock screen, StandBy)
+// MARK: - Next prayer (Home Screen, Lock Screen, StandBy)
 
 struct NextPrayerWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "NextPrayerWidget", provider: PrayerTimelineProvider()) { entry in
             NextPrayerWidgetView(entry: entry)
-                .containerBackground(for: .widget) { WidgetBackground(prayer: entry.moment?.current) }
+                .containerBackground(for: .widget) { WidgetSky(entry: entry) }
+                .widgetURL(URL(string: "mihrab://prayer"))
         }
         .configurationDisplayName("widget.next.name")
         .description("widget.next.description")
@@ -61,102 +102,100 @@ struct NextPrayerWidget: Widget {
     }
 }
 
-struct WidgetBackground: View {
-    let prayer: Prayer?
-    @Environment(\.widgetRenderingMode) private var mode
-    var body: some View {
-        if mode == .fullColor {
-            LinearGradient(colors: WidgetTheme.colors(for: prayer), startPoint: .top, endPoint: .bottom)
-        } else {
-            Color.clear
-        }
-    }
-}
-
-enum WidgetTheme {
-    static func colors(for prayer: Prayer?) -> [Color] {
-        switch prayer {
-        case .fajr: return [Color(red: 0.16, green: 0.22, blue: 0.42), Color(red: 0.45, green: 0.36, blue: 0.55)]
-        case .sunrise, .dhuhr: return [Color(red: 0.10, green: 0.45, blue: 0.55), Color(red: 0.22, green: 0.60, blue: 0.62)]
-        case .asr: return [Color(red: 0.62, green: 0.45, blue: 0.20), Color(red: 0.78, green: 0.58, blue: 0.30)]
-        case .maghrib: return [Color(red: 0.55, green: 0.25, blue: 0.30), Color(red: 0.80, green: 0.45, blue: 0.32)]
-        default: return [Color(red: 0.05, green: 0.10, blue: 0.22), Color(red: 0.10, green: 0.18, blue: 0.34)]
-        }
-    }
-}
-
 struct NextPrayerWidgetView: View {
     @Environment(\.widgetFamily) private var family
+    @Environment(\.widgetRenderingMode) private var mode
     let entry: PrayerEntry
 
     var body: some View {
         if let m = entry.moment, let zone = entry.settings.location?.timeZone {
             let time = TimeText.time(m.nextTime, zone: zone, settings: entry.settings)
+            let fg = mode == .fullColor ? entry.sky.foreground : Color.primary
             switch family {
             case .accessoryInline:
                 Text(verbatim: "\(m.next.localizedName) \(time)")
             case .accessoryCircular:
                 Gauge(value: m.progress(at: entry.date)) {
-                    Image(systemName: m.next.symbolName)
+                    GlyphView(m.next.glyph, size: 14)
                 } currentValueLabel: {
-                    Text(m.nextTime, style: .timer).font(.system(size: 10)).monospacedDigit()
+                    VStack(spacing: 0) {
+                        GlyphView(m.next.glyph, size: 13)
+                        Text(m.nextTime, style: .timer).font(.system(size: 10, weight: .semibold)).monospacedDigit()
+                            .multilineTextAlignment(.center)
+                    }
                 }
                 .gaugeStyle(.accessoryCircularCapacity)
                 .widgetAccentable()
             case .accessoryRectangular:
-                VStack(alignment: .leading) {
-                    Label(m.next.localizedName, systemImage: m.next.symbolName).font(.headline).widgetAccentable()
-                    Text(time)
-                    Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit()
-                }
-            case .systemMedium:
-                HStack {
-                    hero(m, time: time)
-                    Spacer()
-                    VStack(alignment: .trailing, spacing: 3) {
-                        ForEach(Prayer.allCases) { p in
-                            HStack {
-                                Text(p.localizedName)
-                                Text(TimeText.time(m.today.time(for: p), zone: zone, settings: entry.settings)).monospacedDigit()
-                            }
-                            .font(.caption)
-                            .fontWeight(p == m.next ? .bold : .regular)
-                            .opacity(m.today.time(for: p) < entry.date && p != m.next ? 0.6 : 1)
-                        }
+                HStack(spacing: 8) {
+                    GlyphView(m.next.glyph, size: 24).widgetAccentable()
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(m.next.localizedName).font(.system(.headline, design: .serif)).widgetAccentable()
+                        Text(time).font(.caption)
+                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).font(.caption).monospacedDigit()
                     }
                 }
-                .foregroundStyle(.white)
+            case .systemMedium:
+                HStack(alignment: .top) {
+                    hero(m, time: time)
+                    Spacer(minLength: 8)
+                    VStack(alignment: .trailing, spacing: 4) {
+                        ForEach(Prayer.allCases) { p in
+                            let next = p == m.next
+                            HStack(spacing: 6) {
+                                GlyphView(p.glyph, size: 12)
+                                Text(p.localizedName)
+                                Spacer(minLength: 4)
+                                Text(TimeText.time(m.today.time(for: p), zone: zone, settings: entry.settings)).monospacedDigit()
+                            }
+                            .font(.caption.weight(next ? .bold : .regular))
+                            .foregroundStyle(next ? MihrabPalette.ink : fg)
+                            .padding(.horizontal, 6).padding(.vertical, 1.5)
+                            .background { if next { Capsule().fill(MihrabPalette.goldLeaf) } }
+                            .opacity(m.today.time(for: p) < entry.date && !next ? 0.6 : 1)
+                        }
+                    }
+                    .frame(width: 140)
+                }
+                .foregroundStyle(fg)
             default:
-                hero(m, time: time).foregroundStyle(.white)
+                hero(m, time: time).foregroundStyle(fg)
             }
         } else {
-            VStack {
-                Image(systemName: "location.slash")
+            VStack(spacing: 6) {
+                GlyphView(.location, size: 26)
                 Text("widget.noLocation").font(.caption).multilineTextAlignment(.center)
             }
+            .foregroundStyle(.white)
         }
     }
 
     private func hero(_ m: PrayerMoment, time: String) -> some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Label("widget.next", systemImage: m.next.symbolName).font(.caption).opacity(0.85)
-            Text(m.next.localizedName).font(.title2.bold())
-            Text(time).font(.headline)
+        VStack(alignment: .leading, spacing: 3) {
+            HStack(spacing: 5) {
+                GlyphView(m.next.glyph, size: 14)
+                Text("widget.next").font(.caption2.weight(.semibold)).textCase(.uppercase)
+            }
+            .opacity(0.85)
+            Text(m.next.localizedName).font(.system(size: 26, weight: .semibold, design: .serif)).minimumScaleFactor(0.7)
+            Text(time).font(.system(.headline, design: .serif).monospacedDigit())
             Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
-                .font(.caption.monospacedDigit()).opacity(0.85)
-            Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption2).opacity(0.75)
+                .font(.caption.monospacedDigit().weight(.medium)).opacity(0.9)
+            Spacer(minLength: 0)
+            Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption2).opacity(0.8).lineLimit(1).minimumScaleFactor(0.7)
         }
         .accessibilityElement(children: .combine)
     }
 }
 
-// MARK: - Today's schedule (large)
+// MARK: - Today's schedule (large, StandBy)
 
 struct TodayScheduleWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "TodayScheduleWidget", provider: PrayerTimelineProvider()) { entry in
             TodayScheduleView(entry: entry)
-                .containerBackground(for: .widget) { WidgetBackground(prayer: entry.moment?.current) }
+                .containerBackground(for: .widget) { WidgetSky(entry: entry) }
+                .widgetURL(URL(string: "mihrab://prayer"))
         }
         .configurationDisplayName("widget.today.name")
         .description("widget.today.description")
@@ -166,33 +205,47 @@ struct TodayScheduleWidget: Widget {
 
 struct TodayScheduleView: View {
     let entry: PrayerEntry
+    @Environment(\.widgetRenderingMode) private var mode
+
     var body: some View {
         if let m = entry.moment, let loc = entry.settings.location {
+            let fg = mode == .fullColor ? entry.sky.foreground : Color.primary
             VStack(alignment: .leading, spacing: 10) {
-                HStack {
-                    VStack(alignment: .leading) {
-                        Text(loc.name).font(.headline)
-                        Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption)
+                HStack(alignment: .top) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(loc.name).font(.system(.headline, design: .serif))
+                        Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption).opacity(0.85)
                     }
                     Spacer()
-                    Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
-                        .font(.title3.bold().monospacedDigit()).multilineTextAlignment(.trailing)
-                }
-                Divider().overlay(.white.opacity(0.4))
-                ForEach(Prayer.allCases) { p in
-                    HStack {
-                        Image(systemName: p.symbolName).frame(width: 24)
-                        Text(p.localizedName)
-                        Spacer()
-                        Text(TimeText.time(m.today.time(for: p), zone: loc.timeZone, settings: entry.settings)).monospacedDigit()
+                    VStack(alignment: .trailing, spacing: 2) {
+                        Text(m.next.localizedName).font(.caption.weight(.semibold))
+                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
+                            .font(.system(.title3, design: .serif).bold().monospacedDigit()).multilineTextAlignment(.trailing)
                     }
-                    .font(p == m.next ? .headline : .body)
-                    .padding(.vertical, 4)
-                    .padding(.horizontal, 8)
-                    .background(p == m.next ? Color.white.opacity(0.18) : .clear, in: RoundedRectangle(cornerRadius: 8))
                 }
+                .foregroundStyle(fg)
+                Spacer(minLength: 0)
+                VStack(spacing: 2) {
+                    ForEach(Prayer.allCases) { p in
+                        let next = p == m.next
+                        HStack(spacing: 10) {
+                            GlyphView(p.glyph, size: 18)
+                            Text(p.localizedName).font(.system(.body, design: .serif))
+                            Spacer()
+                            Text(TimeText.time(m.today.time(for: p), zone: loc.timeZone, settings: entry.settings)).monospacedDigit()
+                        }
+                        .font(next ? .headline : .body)
+                        .foregroundStyle(next ? MihrabPalette.ink : .white)
+                        .padding(.vertical, 5)
+                        .padding(.horizontal, 10)
+                        .background { if next { RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.goldLeaf) } }
+                        .opacity(m.today.time(for: p) < entry.date && !next ? 0.6 : 1)
+                    }
+                }
+                .padding(6)
+                .background(MihrabPalette.night.opacity(mode == .fullColor ? 0.55 : 0), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.6))
             }
-            .foregroundStyle(.white)
         } else {
             Text("widget.noLocation")
         }
@@ -225,15 +278,8 @@ struct ProgressProvider: TimelineProvider {
 struct PrayerProgressWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "PrayerProgressWidget", provider: ProgressProvider()) { entry in
-            Gauge(value: Double(entry.done), in: 0...5) {
-                Text("widget.progress.label")
-            } currentValueLabel: {
-                Text(verbatim: "\(entry.done)/5")
-            }
-            .gaugeStyle(.accessoryCircular)
-            .widgetAccentable()
-            .accessibilityLabel(Text(String(format: NSLocalizedString("widget.progress.a11y", comment: ""), entry.done)))
-            .containerBackground(for: .widget) { Color.clear }
+            PrayerProgressView(entry: entry)
+                .containerBackground(for: .widget) { ProgressBackground() }
         }
         .configurationDisplayName("widget.progress.name")
         .description("widget.progress.description")
@@ -241,7 +287,58 @@ struct PrayerProgressWidget: Widget {
     }
 }
 
-// MARK: - Daily ayah
+struct ProgressBackground: View {
+    @Environment(\.widgetRenderingMode) private var mode
+    var body: some View {
+        if mode == .fullColor {
+            ZStack {
+                LinearGradient(colors: [MihrabPalette.emerald, Color(rgb: 0x062A22)], startPoint: .top, endPoint: .bottom)
+                GeometricPattern(cell: 30, lineWidth: 0.5, color: MihrabPalette.goldLight, opacity: 0.14)
+            }
+        } else { Color.clear }
+    }
+}
+
+struct PrayerProgressView: View {
+    let entry: ProgressEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        Group {
+            if family == .accessoryCircular {
+                Gauge(value: Double(entry.done), in: 0...5) {
+                    GlyphView(.prayer, size: 12)
+                } currentValueLabel: {
+                    Text(verbatim: "\(entry.done)/5").font(.system(size: 12, weight: .semibold, design: .serif))
+                }
+                .gaugeStyle(.accessoryCircular)
+                .widgetAccentable()
+            } else {
+                VStack(spacing: 10) {
+                    // Five medallions, lit in gold for each prayer prayed today.
+                    ZStack {
+                        ForEach(0..<5, id: \.self) { i in
+                            let lit = i < entry.done
+                            StarPolygon(points: 8, innerRatio: 0.78)
+                                .fill(lit ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(Color.white.opacity(0.14)))
+                                .overlay(StarPolygon(points: 8, innerRatio: 0.78).stroke(MihrabPalette.goldLight.opacity(0.7), lineWidth: 0.6))
+                                .frame(width: 24, height: 24)
+                                .offset(y: -40)
+                                .rotationEffect(.degrees(Double(i) * 72))
+                        }
+                        Text(verbatim: "\(entry.done)/5").font(.system(size: 24, weight: .semibold, design: .serif)).foregroundStyle(.white)
+                    }
+                    .frame(width: 110, height: 110)
+                    Text("widget.progress.label").font(.caption2.weight(.semibold)).foregroundStyle(MihrabPalette.goldLight)
+                }
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(String(format: NSLocalizedString("widget.progress.a11y", comment: ""), entry.done)))
+    }
+}
+
+// MARK: - Daily ayah: a manuscript page
 
 struct AyahEntry: TimelineEntry { let date: Date; let text: String?; let reference: String? }
 
@@ -260,20 +357,150 @@ struct AyahProvider: TimelineProvider {
 struct DailyAyahWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "DailyAyahWidget", provider: AyahProvider()) { entry in
-            VStack(alignment: .trailing, spacing: 8) {
-                if let text = entry.text {
-                    Text(text).font(.system(.body, design: .serif)).multilineTextAlignment(.trailing).minimumScaleFactor(0.6)
-                    if let ref = entry.reference { Text(ref).font(.caption).foregroundStyle(.secondary) }
-                } else {
-                    Text("widget.ayah.openApp").font(.caption)
-                }
-            }
-            .environment(\.layoutDirection, .rightToLeft)
-            .widgetURL(entry.reference.flatMap { URL(string: "mihrab://quran/\($0.replacingOccurrences(of: ":", with: "/"))") })
-            .containerBackground(for: .widget) { Color(.systemBackground) }
+            DailyAyahView(entry: entry)
+                .widgetURL(entry.reference.flatMap { URL(string: "mihrab://quran/\($0.replacingOccurrences(of: ":", with: "/"))") })
+                .containerBackground(for: .widget) { ManuscriptBackground() }
         }
         .configurationDisplayName("widget.ayah.name")
         .description("widget.ayah.description")
         .supportedFamilies([.systemMedium, .systemLarge])
+    }
+}
+
+struct ManuscriptBackground: View {
+    @Environment(\.widgetRenderingMode) private var mode
+    var body: some View {
+        if mode == .fullColor {
+            ZStack {
+                LinearGradient(colors: [Color(rgb: 0xF5EAD0), Color(rgb: 0xE9D9B4)], startPoint: .top, endPoint: .bottom)
+                RadialGradient(colors: [.clear, Color(rgb: 0x8E6B2E).opacity(0.18)], center: .center, startRadius: 80, endRadius: 260)
+                RoundedRectangle(cornerRadius: 12).strokeBorder(MihrabPalette.goldDeep.opacity(0.7), lineWidth: 1.4).padding(7)
+                RoundedRectangle(cornerRadius: 10).strokeBorder(MihrabPalette.goldDeep.opacity(0.4), lineWidth: 0.6).padding(11)
+            }
+        } else { Color.clear }
+    }
+}
+
+struct DailyAyahView: View {
+    let entry: AyahEntry
+    @Environment(\.widgetRenderingMode) private var mode
+
+    var body: some View {
+        VStack(spacing: 8) {
+            HStack(spacing: 6) {
+                StarPolygon(points: 8, innerRatio: 0.6).fill(MihrabPalette.goldDeep).frame(width: 9, height: 9)
+                Text("widget.ayah.name").font(.caption2.weight(.semibold)).foregroundStyle(MihrabPalette.goldDeep)
+                StarPolygon(points: 8, innerRatio: 0.6).fill(MihrabPalette.goldDeep).frame(width: 9, height: 9)
+            }
+            if let text = entry.text {
+                Text(text)
+                    .font(WidgetFonts.quran(20))
+                    .foregroundStyle(mode == .fullColor ? Color(rgb: 0x2B1D0E) : .primary)
+                    .multilineTextAlignment(.center)
+                    .lineSpacing(6)
+                    .minimumScaleFactor(0.45)
+                    .environment(\.layoutDirection, .rightToLeft)
+                if let ref = entry.reference {
+                    Text(verbatim: ref).font(.caption2.weight(.semibold)).foregroundStyle(Color(rgb: 0x9A3B1E))
+                }
+            } else {
+                Text("widget.ayah.openApp").font(.caption)
+            }
+        }
+        .padding(.horizontal, 8)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+}
+
+// MARK: - Misbaha (interactive)
+
+struct TasbeehEntry: TimelineEntry {
+    let date: Date
+    let preset: DhikrPreset
+    let count: Int
+    let today: Int
+}
+
+struct TasbeehProvider: TimelineProvider {
+    func placeholder(in context: Context) -> TasbeehEntry { TasbeehEntry(date: Date(), preset: DhikrPreset.all[0], count: 12, today: 120) }
+    func getSnapshot(in context: Context, completion: @escaping (TasbeehEntry) -> Void) { completion(current()) }
+    func getTimeline(in context: Context, completion: @escaping (Timeline<TasbeehEntry>) -> Void) {
+        completion(Timeline(entries: [current()], policy: .never))
+    }
+    private func current() -> TasbeehEntry {
+        let store = TasbeehStore.shared
+        let preset = store.preset(store.selectedID) ?? DhikrPreset.all[0]
+        return TasbeehEntry(date: Date(), preset: preset, count: store.count(preset.id), today: store.today())
+    }
+}
+
+struct TasbeehWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "MihrabTasbeehWidget", provider: TasbeehProvider()) { entry in
+            TasbeehWidgetView(entry: entry)
+                .containerBackground(for: .widget) { TasbeehBackground() }
+        }
+        .configurationDisplayName("widget.tasbeeh.name")
+        .description("widget.tasbeeh.description")
+        .supportedFamilies([.systemSmall, .accessoryCircular])
+    }
+}
+
+struct TasbeehBackground: View {
+    @Environment(\.widgetRenderingMode) private var mode
+    var body: some View {
+        if mode == .fullColor {
+            ZStack {
+                LinearGradient(colors: [Color(rgb: 0x0B1433), MihrabPalette.night], startPoint: .top, endPoint: .bottom)
+                RadialGradient(colors: [MihrabPalette.lapis.opacity(0.6), .clear], center: .center, startRadius: 0, endRadius: 120)
+                GeometricPattern(cell: 30, lineWidth: 0.5, color: MihrabPalette.gold, opacity: 0.1)
+            }
+        } else { Color.clear }
+    }
+}
+
+struct TasbeehWidgetView: View {
+    let entry: TasbeehEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        let target = max(1, entry.preset.target)
+        let inRound = entry.count % target == 0 && entry.count > 0 ? target : entry.count % target
+        Button(intent: IncrementTasbeehIntent()) {
+            if family == .accessoryCircular {
+                Gauge(value: Double(inRound), in: 0...Double(target)) {
+                    GlyphView(.tasbeeh, size: 12)
+                } currentValueLabel: {
+                    Text(verbatim: "\(entry.count)").font(.system(size: 14, weight: .semibold, design: .serif)).monospacedDigit()
+                }
+                .gaugeStyle(.accessoryCircularCapacity)
+                .widgetAccentable()
+            } else {
+                VStack(spacing: 6) {
+                    Text(entry.preset.arabic)
+                        .font(WidgetFonts.quran(15))
+                        .lineLimit(1).minimumScaleFactor(0.5)
+                        .foregroundStyle(MihrabPalette.goldLight)
+                    ZStack {
+                        Circle().stroke(MihrabPalette.gold.opacity(0.2), lineWidth: 6)
+                        Circle()
+                            .trim(from: 0, to: Double(inRound) / Double(target))
+                            .stroke(MihrabPalette.goldLeaf, style: StrokeStyle(lineWidth: 6, lineCap: .round))
+                            .rotationEffect(.degrees(-90))
+                        VStack(spacing: 0) {
+                            Text(verbatim: "\(entry.count)").font(.system(size: 30, weight: .medium, design: .serif)).monospacedDigit()
+                                .contentTransition(.numericText(value: Double(entry.count)))
+                            Text(verbatim: "/ \(target)").font(.caption2).opacity(0.7)
+                        }
+                        .foregroundStyle(.white)
+                    }
+                    .frame(width: 92, height: 92)
+                    Text("widget.tasbeeh.tap").font(.caption2.weight(.semibold)).foregroundStyle(MihrabPalette.goldLight.opacity(0.85))
+                }
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(Text(entry.preset.arabic))
+        .accessibilityValue(Text(verbatim: "\(entry.count)"))
     }
 }

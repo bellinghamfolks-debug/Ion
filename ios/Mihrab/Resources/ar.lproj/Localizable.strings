@@ -163,6 +163,7 @@
 "intent.surahNumber" = "رقم السورة";
 "intent.tasbeeh.short" = "المسبحة";
 "intent.tasbeeh.title" = "فتح المسبحة";
+"intent.tasbeehCount.title" = "تسبيحة";
 "intent.todayTimes.description" = "يقرأ مواقيت صلاة اليوم.";
 "intent.todayTimes.short" = "مواقيت اليوم";
 "intent.todayTimes.title" = "مواقيت اليوم";
@@ -243,6 +244,7 @@
 "misbaha.today" = "اليوم";
 "misbaha.undo" = "تراجع";
 "misbaha.widgetHint" = "أضف ودجت المسبحة إلى الشاشة الرئيسية لتسبّح دون فتح التطبيق.";
+"more.tagline" = "مواقيتك وقرآنك وأذكارك، على جهازك وبلا تتبّع";
 "more.version" = "الإصدار";
 "notif.adhan.body" = "%@ · %@";
 "notif.adhan.title" = "حان وقت صلاة %@";
@@ -638,6 +640,9 @@
 "widget.progress.description" = "ما سجّلته من صلوات اليوم.";
 "widget.progress.label" = "صلوات اليوم";
 "widget.progress.name" = "صلوات اليوم";
+"widget.tasbeeh.description" = "سبّح بلمسة من الشاشة الرئيسية.";
+"widget.tasbeeh.name" = "المسبحة";
+"widget.tasbeeh.tap" = "اضغط للتسبيح";
 "widget.today.description" = "كل مواقيت اليوم مع إبراز القادمة.";
 "widget.today.name" = "مواقيت اليوم";
 "worship.adhkar" = "الأذكار";

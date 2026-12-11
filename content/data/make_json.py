@@ -12,8 +12,20 @@ import json, pathlib
 OUT = pathlib.Path(__file__).resolve().parents[2] / "ios" / "Mihrab" / "Resources" / "Content"
 OUT.mkdir(parents=True, exist_ok=True)
 
+SURAH_NAMES = {2: "البقرة", 3: "آل عمران", 7: "الأعراف", 14: "إبراهيم", 18: "الكهف", 20: "طه", 21: "الأنبياء",
+               25: "الفرقان", 28: "القصص", 43: "الزخرف", 59: "الحشر"}
+
+
+def _ar(n):
+    return "".join("٠١٢٣٤٥٦٧٨٩"[int(c)] for c in str(n))
+
+
 def q(id, surah, frm, to=None, repeat=1, source="", en=""):
-    return {"id": id, "type": "quran", "quran": {"surah": surah, "from": frm, "to": to or frm},
+    to = to or frm
+    if not source and surah in SURAH_NAMES:
+        # Quranic items cite their place in the mushaf.
+        source = f"سورة {SURAH_NAMES[surah]} {_ar(frm)}" + ("" if frm == to else f"–{_ar(to)}")
+    return {"id": id, "type": "quran", "quran": {"surah": surah, "from": frm, "to": to},
             "repeat": repeat, "source": source, "meaning_en": en}
 
 def h(id, text, repeat=1, source="", en=""):

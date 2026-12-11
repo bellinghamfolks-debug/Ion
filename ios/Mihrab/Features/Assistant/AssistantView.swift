@@ -48,6 +48,7 @@ struct AssistantView: View {
                 .background(.bar)
             }
         }
+        .mihrabScreen(.more)
         .navigationTitle("assistant.title")
         .toolbar {
             if !assistant.messages.isEmpty {

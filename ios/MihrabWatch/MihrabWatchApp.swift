@@ -65,26 +65,44 @@ struct WatchHomeView: View {
         List {
             if let m = store.moment, let loc = store.settings.location {
                 Section {
-                    VStack(alignment: .leading, spacing: 4) {
-                        Label(m.next.localizedName, systemImage: m.next.symbolName).font(.headline)
-                        Text(TimeText.time(m.nextTime, zone: loc.timeZone, settings: store.settings)).font(.title3.bold())
-                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit().foregroundStyle(.secondary)
+                    let sky = SkyModel.state(at: Date(), times: m.today, hijriDay: m.hijri.day, period: m.current)
+                    VStack(alignment: .leading, spacing: 2) {
+                        HStack(spacing: 5) {
+                            GlyphView(m.next.glyph, size: 16)
+                            Text(m.next.localizedName).font(.system(.headline, design: .serif))
+                        }
+                        Text(TimeText.time(m.nextTime, zone: loc.timeZone, settings: store.settings))
+                            .font(.system(.title2, design: .serif).weight(.semibold).monospacedDigit())
+                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit().font(.footnote).opacity(0.85)
                     }
+                    .foregroundStyle(sky.foreground)
+                    .frame(maxWidth: .infinity, minHeight: 96, alignment: .leading)
+                    .padding(10)
+                    .background(SkyCanvas(sky: sky, showsSkyline: true), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .listRowBackground(Color.clear)
+                    .listRowInsets(EdgeInsets())
                     .accessibilityElement(children: .combine)
                 }
                 Section {
                     ForEach(Prayer.allCases) { p in
-                        HStack {
+                        HStack(spacing: 8) {
+                            GlyphView(p.glyph, size: 15).foregroundStyle(p == m.next ? MihrabPalette.goldLight : .secondary)
                             Text(p.localizedName)
                             Spacer()
                             Text(TimeText.time(m.today.time(for: p), zone: loc.timeZone, settings: store.settings)).monospacedDigit()
                         }
                         .fontWeight(p == m.next ? .bold : .regular)
+                        .foregroundStyle(p == m.next ? MihrabPalette.goldLight : .primary)
+                        .accessibilityElement(children: .combine)
                     }
                 } header: { Text(TimeText.hijri(m.hijri, settings: store.settings)) }
                 Section {
-                    NavigationLink { WatchQiblaView(location: loc) } label: { Label("qibla.title", systemImage: "location.north.line") }
-                    NavigationLink { WatchTasbeehView() } label: { Label("tasbeeh.title", systemImage: "circle.grid.cross") }
+                    NavigationLink { WatchQiblaView(location: loc) } label: {
+                        HStack(spacing: 8) { GlyphView(.qibla, size: 18).foregroundStyle(MihrabPalette.goldLight); Text("qibla.title") }
+                    }
+                    NavigationLink { WatchTasbeehView() } label: {
+                        HStack(spacing: 8) { GlyphView(.tasbeeh, size: 18).foregroundStyle(MihrabPalette.goldLight); Text("tasbeeh.title") }
+                    }
                 }
             } else {
                 Text("watch.openPhone").multilineTextAlignment(.center)
@@ -105,10 +123,17 @@ struct WatchQiblaView: View {
         VStack(spacing: 6) {
             if let h = heading.heading {
                 let turn = Qibla.turnAngle(heading: h, target: bearing)
-                Image(systemName: "location.north.fill")
-                    .font(.system(size: 54))
-                    .rotationEffect(.degrees(turn))
-                    .foregroundStyle(abs(turn) < 5 ? .green : .primary)
+                let aligned = abs(turn) < 5
+                ZStack {
+                    Circle().strokeBorder(MihrabPalette.goldLeaf, lineWidth: aligned ? 5 : 3)
+                    Circle().fill(RadialGradient(colors: [Color(rgb: 0x23408F), MihrabPalette.night], center: .center, startRadius: 0, endRadius: 50)).padding(5)
+                    GlyphView(.kaaba, size: 16).foregroundStyle(MihrabPalette.goldLight).offset(y: -34).rotationEffect(.degrees(turn))
+                    Capsule().fill(MihrabPalette.goldLeaf).frame(width: 4, height: 44).offset(y: -12).rotationEffect(.degrees(turn))
+                    StarPolygon(points: 8, innerRatio: 0.7).fill(MihrabPalette.goldLight).frame(width: 14, height: 14)
+                }
+                .frame(width: 100, height: 100)
+                .shadow(color: aligned ? MihrabPalette.goldLight.opacity(0.8) : .clear, radius: 8)
+                .animation(.interpolatingSpring(stiffness: 70, damping: 14), value: turn)
                 Text(abs(turn) < 5 ? L10n.t("qibla.aligned") : L10n.t("qibla.turnDegrees", Int(abs(turn).rounded())))
                     .font(.caption)
             } else {

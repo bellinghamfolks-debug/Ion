@@ -1,4 +1,5 @@
 import SwiftUI
+import PrayerKit
 
 /// Mihrab's own icon set: drawn on a 24-unit grid with one stroke weight, round caps and the
 /// same proportions, so every icon reads as part of one family. Vector paths stay sharp at any
@@ -263,3 +264,17 @@ public extension MihrabGlyph {
     }
 }
 #endif
+
+public extension Prayer {
+    /// The glyph that shows this prayer's sky.
+    var glyph: MihrabGlyph {
+        switch self {
+        case .fajr: return .fajr
+        case .sunrise: return .sunrise
+        case .dhuhr: return .dhuhr
+        case .asr: return .asr
+        case .maghrib: return .maghrib
+        case .isha: return .isha
+        }
+    }
+}

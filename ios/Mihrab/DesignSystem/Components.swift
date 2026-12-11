@@ -63,19 +63,6 @@ extension MihrabGlyph {
     }
 }
 
-extension Prayer {
-    var glyph: MihrabGlyph {
-        switch self {
-        case .fajr: return .fajr
-        case .sunrise: return .sunrise
-        case .dhuhr: return .dhuhr
-        case .asr: return .asr
-        case .maghrib: return .maghrib
-        case .isha: return .isha
-        }
-    }
-}
-
 // MARK: - Surfaces
 
 /// The app background: warm ivory by day, ink-blue by night, with a faint girih in the section's colour.
@@ -467,5 +454,24 @@ struct SourceLine: View {
         .foregroundStyle(MihrabPalette.textSecondary)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(L10n.t("source.prefix") + " " + text))
+    }
+}
+
+
+/// A list row label with Mihrab's glyph in a small medallion.
+struct MihrabListLabel: View {
+    let key: LocalizedStringKey
+    let systemImage: String
+    @Environment(\.colorSchemeContrast) private var contrast
+
+    init(_ key: LocalizedStringKey, systemImage: String) { self.key = key; self.systemImage = systemImage }
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Medallion(systemName: systemImage, size: 32)
+            Text(key).foregroundStyle(MihrabPalette.textPrimary)
+        }
+        .padding(.vertical, 2)
+        .accessibilityElement(children: .combine)
     }
 }

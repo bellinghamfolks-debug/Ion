@@ -26,10 +26,10 @@ struct QuranHomeView: View {
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Menu {
-                    NavigationLink { TranslationsView() } label: { Label("quran.translations", systemImage: "globe") }
-                    NavigationLink { ReciterDownloadsView() } label: { Label("quran.downloads", systemImage: "arrow.down.circle") }
-                    NavigationLink { QuranSettingsView() } label: { Label("quran.settings", systemImage: "textformat.size") }
-                    NavigationLink(value: Route.khatma) { Label("khatma.title", systemImage: "flag.checkered") }
+                    NavigationLink { TranslationsView() } label: { MihrabListLabel("quran.translations", systemImage: "globe") }
+                    NavigationLink { ReciterDownloadsView() } label: { MihrabListLabel("quran.downloads", systemImage: "arrow.down.circle") }
+                    NavigationLink { QuranSettingsView() } label: { MihrabListLabel("quran.settings", systemImage: "textformat.size") }
+                    NavigationLink(value: Route.khatma) { MihrabListLabel("khatma.title", systemImage: "flag.checkered") }
                 } label: { GlyphView(.more, size: 22) }
                 .accessibilityLabel(Text("common.more"))
             }

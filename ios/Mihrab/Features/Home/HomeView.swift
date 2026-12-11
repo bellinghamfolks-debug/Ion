@@ -127,6 +127,10 @@ struct NextPrayerHero: View {
                             .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
                         Text(L10n.t("home.nextPrayer", moment.next.localizedName))
                             .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
+                            .multilineTextAlignment(.center)
+                            // The Quran font's tall letters reach past the line box; give them room.
+                            .padding(.vertical, 10)
+                            .fixedSize(horizontal: false, vertical: true)
                             .contentTransition(.opacity)
                         CountdownText(target: moment.nextTime)
                         HStack(spacing: 8) {

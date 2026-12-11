@@ -61,14 +61,14 @@ enum LegalDocument: String, Identifiable {
             "إيقاف الإحصاءات: المزيد ← الإعدادات ← الخصوصية.",
             "حذف كل بياناتك من الجهاز وإعادة تعيين المعرّف العشوائي: المزيد ← الإعدادات ← «حذف كل البيانات».",
             "تصدير بياناتك: المزيد ← الإعدادات ← «تصدير بياناتي».",
-            "طلب حذف تقرير تشخيص أرسلته: أرسل تقريرًا جديدًا واذكر في الملاحظة رقم التقرير المراد حذفه.",
+            "طلب حذف تقرير تشخيص أرسلته: راسل المطور بالبريد واذكر رقم التقرير، أو أرسل تقريرًا جديدًا واذكره في الملاحظة.",
             "إلغاء أذونات الموقع أو الإشعارات في أي وقت من إعدادات iOS.",
         ]),
         Section(title: "الأطفال والأمان والتغييرات", body: [
             "التطبيق مناسب لجميع الأعمار ولا يطلب أي بيانات شخصية من أي مستخدم.",
             "نحمي البيانات بالتشفير أثناء النقل، والتحقق من توقيع المحتوى، وحفظ الرموز في سلسلة مفاتيح الجهاز.",
             "إذا تغيّرت هذه السياسة نحدّث هذه الصفحة وتاريخها، ونعلن عن التغييرات المهمة داخل التطبيق.",
-            "للتواصل أو الاستفسار: صفحة «التشخيص والدعم» داخل التطبيق.",
+            "للتواصل أو الاستفسار أو طلب حذف بيانات: راسل المطور على ubdallahalrashdee@gmail.com، أو أرسل تقريرًا من صفحة «التشخيص والدعم» داخل التطبيق.",
         ]),
     ]
 
@@ -116,14 +116,14 @@ enum LegalDocument: String, Identifiable {
             "Turn statistics off: More › Settings › Privacy.",
             "Erase all your data on the device and reset the random ID: More › Settings › Erase all data.",
             "Export your data: More › Settings › Export my data.",
-            "Ask to delete a diagnostic report you sent: send a new report and quote the reference in the note.",
+            "Ask to delete a diagnostic report you sent: email the developer with its reference, or send a new report and quote it in the note.",
             "Withdraw location or notification permission at any time in iOS Settings.",
         ]),
         Section(title: "Children, security and changes", body: [
             "The app is suitable for all ages and asks no one for personal data.",
             "Data is protected with encryption in transit, signed content checks and tokens kept in the device Keychain.",
             "If this policy changes we update this page and its date, and announce important changes in the app.",
-            "Contact: the Diagnostics & Support page in the app.",
+            "Contact, questions or deletion requests: email the developer at ubdallahalrashdee@gmail.com, or send a report from the Diagnostics & Support page in the app.",
         ]),
     ]
 
@@ -160,7 +160,7 @@ enum LegalDocument: String, Identifiable {
         ]),
         Section(title: "التغييرات والتواصل", body: [
             "قد نحدّث هذه الشروط، ونعلن التغييرات المهمة داخل التطبيق. استمرارك في الاستخدام بعد التحديث موافقة عليه.",
-            "للتواصل: صفحة «التشخيص والدعم» داخل التطبيق.",
+            "للتواصل: ubdallahalrashdee@gmail.com، أو صفحة «التشخيص والدعم» داخل التطبيق.",
         ]),
     ]
 
@@ -197,7 +197,7 @@ enum LegalDocument: String, Identifiable {
         ]),
         Section(title: "Changes and contact", body: [
             "We may update these terms and will announce important changes in the app. Continuing to use the app after an update means you accept it.",
-            "Contact: the Diagnostics & Support page in the app.",
+            "Contact: ubdallahalrashdee@gmail.com, or the Diagnostics & Support page in the app.",
         ]),
     ]
 }

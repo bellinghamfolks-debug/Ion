@@ -1,0 +1,34 @@
+about.title	ایپ کے بارے میں
+about.version	ورژن %@
+about.body	محراب نماز کے لیے آپ کا روزانہ ساتھی ہے: درست اوقات اور اذان، قبلہ کی سمت، تلاوت اور تراجم کے ساتھ قرآن، اذکار اور تسبیح، ایک ہی ایپ میں جو بغیر انٹرنیٹ کام کرتی ہے اور آپ کی رازداری کا احترام کرتی ہے۔ اس کا ہر دینی متن کسی معروف اور مذکور ماخذ سے ہے۔
+about.features	اس میں کیا ہے
+about.feature.times	تسلیم شدہ طریقوں سے نماز کے اوقات، مکمل اذان اور نماز سے پہلے یاد دہانی
+about.feature.qibla	درست قطب نما اور سہ جہتی کعبہ کے ساتھ قبلہ کی سمت
+about.feature.quran	عثمانی رسم الخط میں قرآن، معروف قراء کی تلاوتیں، اور مستند تراجم و تفاسیر
+about.feature.adhkar	صبح و شام کے اذکار، دعائیں اور جیتی جاگتی تسبیح
+about.feature.calendar	ہجری کیلنڈر، مواقع اور رمضان ڈیش بورڈ
+about.feature.zakat	زکوٰۃ اور صدقۂ فطر کیلکولیٹر
+about.feature.assistant	ایک معاون جو وضاحت کرتا ہے اور آپ کے آلے میں محفوظ مصحف سے آیات پیش کرتا ہے
+about.feature.widgets	ہوم اسکرین اور لاک اسکرین ویجیٹس اور Apple Watch
+about.feature.languages	سات زبانیں: عربی، انگریزی، اردو، انڈونیشیائی، ترکی، بنگالی اور فارسی
+about.principles	ہمارے اصول
+about.principle.free	مکمل طور پر مفت
+about.principle.noAds	نہ اشتہار، نہ اکاؤنٹ
+about.principle.privacy	آپ کا مقام اور عبادات آپ کے آلے پر رہتی ہیں
+about.principle.offline	بغیر انٹرنیٹ کام کرتی ہے
+about.principle.sources	مستند مآخذ سے دینی متون، بغیر تبدیلی کے
+about.principle.accessible	سب کے لیے بنائی گئی، VoiceOver اور بڑے متن کی سہولت کے ساتھ
+about.dua	اللہ ہم سے اور آپ سے قبول فرمائے
+contact.section	ڈویلپر سے رابطہ
+contact.title	ڈویلپر کو ای میل کریں
+contact.subject	سوال
+contact.suggest	کوئی فیچر تجویز کریں
+contact.contentError	مواد کی غلطی کی اطلاع دیں
+contact.reportProblem	تکنیکی مسئلے کی اطلاع دیں
+contact.email	ای میل
+contact.footer	ہر پیغام پڑھا جاتا ہے۔ تکنیکی مسائل کے لیے تشخیصی رپورٹ بھیجیں تاکہ ڈویلپر جلد وجہ تک پہنچ سکے۔
+contact.copyEmail	ای میل کاپی کریں
+contact.copied	ای میل ایڈریس کاپی ہو گیا
+contact.appInfo	ایپ کی معلومات (جواب میں مدد کے لیے):
+diag.emailAbout	اس رپورٹ کے بارے میں ڈویلپر کو ای میل کریں
+diag.reference	رپورٹ نمبر: %@

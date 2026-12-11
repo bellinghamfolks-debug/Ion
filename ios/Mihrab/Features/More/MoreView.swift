@@ -49,7 +49,10 @@ struct MoreView: View {
                 NavigationLink { HelpView() } label: { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
             }
             Section {
-                LabeledContent("more.version", value: Bundle.main.versionString)
+                NavigationLink { AboutView() } label: { MihrabListLabel("about.title", systemImage: "info.circle") }
+                ContactDeveloperButton()
+            } footer: {
+                Text(L10n.t("about.version", Bundle.main.versionString))
             }
         }
         .mihrabScreen(.more)
@@ -218,7 +221,7 @@ struct SourcesView: View {
             }
             Section {
                 Text(L10n.t("sources.contentVersion", model.content.quran?.metadata("content_version") ?? "-")).font(.caption)
-                Text("sources.reportError").font(.caption)
+                ContactDeveloperButton(titleKey: "sources.reportError", systemImage: "exclamationmark.bubble", subjectKey: "contact.contentError")
             }
         }
         .mihrabScreen(.more)

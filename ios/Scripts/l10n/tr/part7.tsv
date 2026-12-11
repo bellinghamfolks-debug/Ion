@@ -1,0 +1,34 @@
+about.title	Mihrab hakkında
+about.version	Sürüm %@
+about.body	Mihrab, namaz için günlük yol arkadaşınızdır: doğru vakitler ve ezan, kıble, tilavet ve meallerle Kur'an, zikirler ve tesbih; internetsiz çalışan ve gizliliğinize saygı duyan tek bir uygulamada. İçindeki her dinî metin bilinen ve belirtilen bir kaynaktan gelir.
+about.features	Neler sunar
+about.feature.times	Tanınmış yöntemlerle namaz vakitleri, ezanın tamamı ve namaz öncesi hatırlatmalar
+about.feature.qibla	Hassas pusula ve 3B Kâbe ile kıble yönü
+about.feature.quran	Osmanî hatla Kur'an, tanınmış kariler, doğrulanmış mealler ve tefsirler
+about.feature.adhkar	Sabah ve akşam zikirleri, dualar ve canlı bir tesbih
+about.feature.calendar	Hicri takvim, önemli günler ve Ramazan paneli
+about.feature.zakat	Zekât ve fitre hesaplayıcı
+about.feature.assistant	Cihazınızdaki mushaftan ayetlerle açıklayan bir asistan
+about.feature.widgets	Ana Ekran ve Kilit Ekranı widget'ları ile Apple Watch
+about.feature.languages	Yedi dil: Arapça, İngilizce, Urduca, Endonezce, Türkçe, Bengalce ve Farsça
+about.principles	İlkelerimiz
+about.principle.free	Tamamen ücretsiz
+about.principle.noAds	Reklam yok, hesap yok
+about.principle.privacy	Konumunuz ve ibadetleriniz cihazınızda kalır
+about.principle.offline	İnternet bağlantısı olmadan çalışır
+about.principle.sources	Doğrulanmış kaynaklardan, değiştirilmemiş dinî metinler
+about.principle.accessible	Herkes için tasarlandı; VoiceOver ve büyük metin desteğiyle
+about.dua	Allah bizden ve sizden kabul etsin
+contact.section	Geliştiriciyle iletişim
+contact.title	Geliştiriciye e-posta gönder
+contact.subject	Soru
+contact.suggest	Özellik öner
+contact.contentError	İçerik hatası bildir
+contact.reportProblem	Teknik sorun bildir
+contact.email	E-posta
+contact.footer	Her mesaj okunur. Teknik sorunlarda, geliştiricinin nedeni daha hızlı bulması için tanılama raporu gönderin.
+contact.copyEmail	E-posta adresini kopyala
+contact.copied	E-posta adresi kopyalandı
+contact.appInfo	Uygulama bilgisi (yanıtlamamıza yardımcı olur):
+diag.emailAbout	Bu rapor hakkında geliştiriciye e-posta gönder
+diag.reference	Rapor numarası: %@

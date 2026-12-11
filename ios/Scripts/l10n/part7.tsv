@@ -1,0 +1,34 @@
+about.title	عن التطبيق	About Mihrab
+about.version	الإصدار %@	Version %@
+about.body	محراب رفيقك اليومي للصلاة: مواقيت دقيقة وأذان، واتجاه القبلة، والمصحف بالتلاوة والترجمات، والأذكار والمسبحة، في تطبيق واحد يعمل دون اتصال ويحترم خصوصيتك. كل نص ديني فيه مأخوذ من مصدر معروف ومذكور.	Mihrab is your daily companion for prayer: accurate times and the adhan, the Qibla, the Quran with recitations and translations, adhkar and the misbaha, in one app that works offline and respects your privacy. Every religious text in it comes from a known, cited source.
+about.features	ما يقدّمه	What it offers
+about.feature.times	مواقيت الصلاة بطرق الحساب المعتمدة، والأذان كاملًا، وتنبيهات قبل الصلاة	Prayer times by recognised methods, the full adhan and reminders before each prayer
+about.feature.qibla	اتجاه القبلة ببوصلة دقيقة وكعبة ثلاثية الأبعاد	The Qibla with a precise compass and a 3D Kaaba
+about.feature.quran	المصحف بخط عثماني، وتلاوات أشهر القرّاء، وترجمات وتفاسير موثّقة	The Quran in Uthmani script, renowned reciters, and verified translations and tafsir
+about.feature.adhkar	أذكار الصباح والمساء والأدعية، ومسبحة بتصميم حيّ	Morning and evening adhkar, duas and a lifelike misbaha
+about.feature.calendar	التقويم الهجري والمناسبات ولوحة رمضان	The Hijri calendar, occasions and a Ramadan dashboard
+about.feature.zakat	حاسبة الزكاة وزكاة الفطر	A zakat and zakat al-fitr calculator
+about.feature.assistant	مساعد يشرح ويستشهد بالآيات من المصحف المحفوظ في جهازك	An assistant that explains and cites verses from the mushaf on your device
+about.feature.widgets	أدوات الشاشة الرئيسية وشاشة القفل وApple Watch	Home Screen and Lock Screen widgets and Apple Watch
+about.feature.languages	سبع لغات: العربية والإنجليزية والأردية والإندونيسية والتركية والبنغالية والفارسية	Seven languages: Arabic, English, Urdu, Indonesian, Turkish, Bengali and Persian
+about.principles	مبادئنا	Our principles
+about.principle.free	مجاني بالكامل	Completely free
+about.principle.noAds	بلا إعلانات ولا حسابات	No ads and no accounts
+about.principle.privacy	موقعك وعباداتك تبقى على جهازك	Your location and worship stay on your device
+about.principle.offline	يعمل دون اتصال بالإنترنت	Works without an internet connection
+about.principle.sources	نصوص دينية من مصادر موثّقة دون تعديل	Religious texts from verified sources, unaltered
+about.principle.accessible	مصمّم ليناسب الجميع، مع دعم VoiceOver والخط الكبير	Designed for everyone, with VoiceOver and large text support
+about.dua	نسأل الله أن يتقبّل منّا ومنكم	May Allah accept from us and from you
+contact.section	تواصل مع المطور	Contact the developer
+contact.title	راسل المطور	Email the developer
+contact.subject	استفسار	Question
+contact.suggest	اقترح ميزة	Suggest a feature
+contact.contentError	الإبلاغ عن خطأ في المحتوى	Report a content error
+contact.reportProblem	الإبلاغ عن مشكلة تقنية	Report a technical problem
+contact.email	البريد	Email
+contact.footer	نقرأ كل رسالة. للمشكلات التقنية أرسل تقرير التشخيص ليصل المطور إلى السبب أسرع.	Every message is read. For technical problems, send a diagnostic report so the developer can find the cause faster.
+contact.copyEmail	نسخ البريد	Copy email address
+contact.copied	نُسخ عنوان البريد	Email address copied
+contact.appInfo	معلومات التطبيق (تساعد على الرد):	App information (helps us reply):
+diag.emailAbout	راسل المطور بخصوص هذا التقرير	Email the developer about this report
+diag.reference	رقم التقرير: %@	Report reference: %@

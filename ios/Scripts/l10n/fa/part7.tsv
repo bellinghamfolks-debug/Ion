@@ -1,0 +1,34 @@
+about.title	دربارهٔ محراب
+about.version	نسخهٔ %@
+about.body	محراب همراه روزانهٔ شما برای نماز است: اوقات دقیق و اذان، جهت قبله، قرآن با تلاوت و ترجمه، اذکار و تسبیح، در یک برنامه که بدون اینترنت کار می‌کند و به حریم خصوصی شما احترام می‌گذارد. هر متن دینی آن از منبعی شناخته‌شده و ذکرشده است.
+about.features	آنچه ارائه می‌دهد
+about.feature.times	اوقات نماز با روش‌های معتبر، اذان کامل و یادآوری پیش از نماز
+about.feature.qibla	جهت قبله با قطب‌نمای دقیق و کعبهٔ سه‌بعدی
+about.feature.quran	قرآن با رسم‌الخط عثمانی، تلاوت قاریان نامدار و ترجمه‌ها و تفسیرهای معتبر
+about.feature.adhkar	اذکار صبح و شام، دعاها و تسبیحی زنده
+about.feature.calendar	تقویم هجری قمری، مناسبت‌ها و داشبورد رمضان
+about.feature.zakat	محاسبه‌گر زکات و زکات فطره
+about.feature.assistant	دستیاری که توضیح می‌دهد و از مصحف روی دستگاه شما آیه می‌آورد
+about.feature.widgets	ویجت‌های صفحهٔ اصلی و صفحهٔ قفل و Apple Watch
+about.feature.languages	هفت زبان: عربی، انگلیسی، اردو، اندونزیایی، ترکی، بنگالی و فارسی
+about.principles	اصول ما
+about.principle.free	کاملاً رایگان
+about.principle.noAds	بدون تبلیغ و بدون حساب کاربری
+about.principle.privacy	موقعیت و عبادات شما روی دستگاهتان می‌ماند
+about.principle.offline	بدون اتصال به اینترنت کار می‌کند
+about.principle.sources	متون دینی از منابع معتبر و بدون تغییر
+about.principle.accessible	برای همه طراحی شده، با پشتیبانی از VoiceOver و متن بزرگ
+about.dua	خداوند از ما و شما بپذیرد
+contact.section	تماس با توسعه‌دهنده
+contact.title	ایمیل به توسعه‌دهنده
+contact.subject	پرسش
+contact.suggest	پیشنهاد یک امکان
+contact.contentError	گزارش خطای محتوا
+contact.reportProblem	گزارش مشکل فنی
+contact.email	ایمیل
+contact.footer	همهٔ پیام‌ها خوانده می‌شوند. برای مشکلات فنی، گزارش عیب‌یابی بفرستید تا توسعه‌دهنده سریع‌تر به علت برسد.
+contact.copyEmail	رونوشت نشانی ایمیل
+contact.copied	نشانی ایمیل رونوشت شد
+contact.appInfo	اطلاعات برنامه (برای پاسخ‌گویی کمک می‌کند):
+diag.emailAbout	ایمیل به توسعه‌دهنده دربارهٔ این گزارش
+diag.reference	شمارهٔ گزارش: %@

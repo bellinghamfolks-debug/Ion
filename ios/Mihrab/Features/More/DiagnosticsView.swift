@@ -75,6 +75,8 @@ struct DiagnosticsView: View {
                         Text("diag.sentBody").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                     }
                     .padding(.vertical, 4)
+                    ContactDeveloperButton(titleKey: "diag.emailAbout", systemImage: "envelope", subjectKey: "diag.title",
+                                           extra: L10n.t("diag.reference", id))
                 }
                 if let error = center.sendError { Text(error).font(.caption).foregroundStyle(MihrabPalette.terracotta) }
                 Button { fileURL = center.exportFile(note: note) } label: { Label("diag.export", systemImage: "doc.badge.arrow.up") }

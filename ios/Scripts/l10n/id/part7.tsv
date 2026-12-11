@@ -1,0 +1,34 @@
+about.title	Tentang Mihrab
+about.version	Versi %@
+about.body	Mihrab adalah teman harian Anda untuk salat: waktu yang akurat dan azan, arah kiblat, Al-Qur'an dengan murotal dan terjemahan, zikir dan tasbih, dalam satu aplikasi yang berfungsi tanpa internet dan menghormati privasi Anda. Setiap teks keagamaannya berasal dari sumber yang dikenal dan disebutkan.
+about.features	Yang ditawarkan
+about.feature.times	Waktu salat dengan metode yang diakui, azan lengkap, dan pengingat sebelum salat
+about.feature.qibla	Arah kiblat dengan kompas presisi dan Ka'bah 3D
+about.feature.quran	Al-Qur'an dengan rasm Usmani, qari ternama, serta terjemahan dan tafsir terverifikasi
+about.feature.adhkar	Zikir pagi dan petang, doa, dan tasbih yang hidup
+about.feature.calendar	Kalender Hijriah, hari-hari penting, dan dasbor Ramadan
+about.feature.zakat	Kalkulator zakat dan zakat fitrah
+about.feature.assistant	Asisten yang menjelaskan dan mengutip ayat dari mushaf di perangkat Anda
+about.feature.widgets	Widget Layar Utama dan Layar Terkunci serta Apple Watch
+about.feature.languages	Tujuh bahasa: Arab, Inggris, Urdu, Indonesia, Turki, Bengali, dan Persia
+about.principles	Prinsip kami
+about.principle.free	Sepenuhnya gratis
+about.principle.noAds	Tanpa iklan dan tanpa akun
+about.principle.privacy	Lokasi dan ibadah Anda tetap di perangkat Anda
+about.principle.offline	Berfungsi tanpa koneksi internet
+about.principle.sources	Teks keagamaan dari sumber terverifikasi, tanpa diubah
+about.principle.accessible	Dirancang untuk semua, dengan dukungan VoiceOver dan teks besar
+about.dua	Semoga Allah menerima amal kami dan amal Anda
+contact.section	Hubungi pengembang
+contact.title	Kirim email ke pengembang
+contact.subject	Pertanyaan
+contact.suggest	Usulkan fitur
+contact.contentError	Laporkan kesalahan konten
+contact.reportProblem	Laporkan masalah teknis
+contact.email	Email
+contact.footer	Setiap pesan dibaca. Untuk masalah teknis, kirim laporan diagnostik agar pengembang lebih cepat menemukan penyebabnya.
+contact.copyEmail	Salin alamat email
+contact.copied	Alamat email disalin
+contact.appInfo	Informasi aplikasi (membantu kami membalas):
+diag.emailAbout	Kirim email ke pengembang tentang laporan ini
+diag.reference	Nomor laporan: %@

@@ -40,7 +40,7 @@ targets:
       properties:
         CFBundleDisplayName: محراب
         CFBundleDevelopmentRegion: ar
-        CFBundleLocalizations: [ar, en]
+        CFBundleLocalizations: [ar, en, ur, id, tr, bn, fa]
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
@@ -94,6 +94,16 @@ targets:
         buildPhase: resources
       - path: Mihrab/Resources/ar.lproj
         buildPhase: resources
+      - path: Mihrab/Resources/ur.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/id.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/tr.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/bn.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/fa.lproj
+        buildPhase: resources
     dependencies:
       - package: PrayerKit
       - sdk: WidgetKit.framework
@@ -125,6 +135,16 @@ targets:
       - path: Mihrab/Resources/en.lproj
         buildPhase: resources
       - path: Mihrab/Resources/ar.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/ur.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/id.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/tr.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/bn.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/fa.lproj
         buildPhase: resources
     dependencies:
       - package: PrayerKit
@@ -158,6 +178,16 @@ targets:
       - path: Mihrab/Resources/en.lproj
         buildPhase: resources
       - path: Mihrab/Resources/ar.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/ur.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/id.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/tr.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/bn.lproj
+        buildPhase: resources
+      - path: Mihrab/Resources/fa.lproj
         buildPhase: resources
     dependencies:
       - package: PrayerKit

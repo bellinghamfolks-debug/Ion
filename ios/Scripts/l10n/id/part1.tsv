@@ -1,0 +1,111 @@
+tab.home	Beranda
+tab.prayer	Waktu Salat
+tab.quran	Al-Qur'an
+tab.worship	Ibadah
+tab.more	Lainnya
+common.back	Kembali
+common.cancel	Batal
+common.copy	Salin
+common.delete	Hapus
+common.dismiss	Tutup
+common.done	Selesai
+common.inDays	Dalam %ld hari
+common.less	Lebih sedikit
+common.more	Selengkapnya
+common.next	Berikutnya
+common.nextDay	Hari berikutnya
+common.none	Tidak ada
+common.notFound	Tidak ditemukan
+common.notFoundBody	Konten ini tidak ditemukan. Mungkin sudah diperbarui atau dihapus.
+common.notSet	Belum diatur
+common.off	Mati
+common.open	Buka
+common.previousDay	Hari sebelumnya
+common.reset	Atur ulang
+common.save	Simpan
+common.share	Bagikan
+common.today	Hari ini
+error.network	Tidak dapat terhubung. Silakan coba lagi.
+content.downloadFailed	Teks Al-Qur'an tidak dapat disiapkan.
+content.missing	Teks Al-Qur'an belum terpasang. Sambungkan ke internet untuk mengunduhnya dari sumber terverifikasi.
+content.retry	Coba lagi
+update.required	Pembaruan aplikasi yang wajib tersedia
+prayer.fajr	Subuh
+prayer.sunrise	Terbit
+prayer.dhuhr	Zuhur
+prayer.asr	Asar
+prayer.maghrib	Magrib
+prayer.isha	Isya
+prayer.imsak	Imsak
+prayer.midnight	Tengah malam
+prayer.lastThird	Sepertiga malam terakhir
+prayer.tahajjud	Tahajud
+prayer.next	Berikutnya
+prayer.monthly	Jadwal bulanan
+prayer.exportCSV	Ekspor jadwal
+prayer.section.times	Waktu hari ini
+prayer.section.night	Malam
+prayer.settings	Pengaturan perhitungan
+prayer.methodFooter	Metode: %@ · Asar: %@
+status.onTime	Tepat waktu
+status.late	Terlambat
+status.missed	Terlewat
+status.madeUp	Diqada
+status.none	Belum dicatat
+status.clear	Hapus
+tracker.logPrayer	Catat %@
+method.ummAlQura	Umm al-Qura
+method.muslimWorldLeague	Liga Muslim Dunia
+method.isna	ISNA (Amerika Utara)
+method.egyptian	Otoritas Umum Mesir
+method.karachi	Universitas Ilmu Islam, Karachi
+method.dubai	Dubai
+method.kuwait	Kuwait
+method.qatar	Qatar
+method.singapore	Singapura
+method.turkey	Turki (Diyanet)
+method.tehran	Teheran
+method.france	Prancis (12°)
+method.custom	Kustom
+method.desc.fajr	Subuh %.1f°
+method.desc.ishaAngle	Isya %.1f°
+method.desc.ishaMinutes	Isya %ld menit setelah Magrib
+method.desc.ishaMinutesRamadan	Isya %ld menit setelah Magrib (%ld saat Ramadan)
+asr.standard	Standar (Syafi'i, Maliki, Hanbali)
+asr.hanafi	Hanafi
+highLat.none	Tidak ada
+highLat.middleOfNight	Tengah malam
+highLat.seventhOfNight	Sepertujuh malam
+highLat.twilightAngle	Sudut senja
+numerals.automatic	Otomatis
+numerals.western	123
+numerals.arabicIndic	١٢٣
+theme.system	Sistem
+theme.light	Terang
+theme.dark	Gelap
+compass.N	U
+compass.E	T
+compass.S	S
+compass.W	B
+occasion.islamicNewYear	Tahun Baru Islam
+occasion.tasua	Tasu'a
+occasion.ashura	Asyura
+occasion.ramadanStart	Awal Ramadan
+occasion.lastTenNights	Sepuluh malam terakhir
+occasion.eidAlFitr	Idulfitri
+occasion.shawwalFasting	Enam hari Syawal
+occasion.firstTenDhulHijjah	Sepuluh hari pertama Zulhijah
+occasion.dayOfTarwiyah	Hari Tarwiyah
+occasion.dayOfArafah	Hari Arafah
+occasion.eidAlAdha	Iduladha
+occasion.daysOfTashreeq	Hari Tasyrik
+occasion.whiteDays	Ayyamul Bidh
+voluntary.rawatib	Salat sunah rawatib
+voluntary.duha	Duha
+voluntary.witr	Witir
+voluntary.tahajjud	Salat malam
+voluntary.taraweeh	Tarawih
+fast.ramadan	Puasa Ramadan
+fast.voluntary	Puasa sunah
+fast.makeUp	Puasa qada
+fast.vow	Puasa nazar

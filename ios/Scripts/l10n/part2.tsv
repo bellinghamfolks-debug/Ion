@@ -37,7 +37,7 @@ quick.assistant	المساعد	Assistant
 source.prefix	المصدر:	Source:
 onboarding.welcome.title	أهلًا بك في محراب	Welcome to Mihrab
 onboarding.welcome.body	مواقيت الصلاة والقبلة والقرآن والأذكار في مكان واحد، تعمل دون اتصال.	Prayer times, Qibla, Quran and adhkar in one place, working offline.
-onboarding.privacy	لا حساب ولا إعلانات ولا تتبع. بياناتك على جهازك.	No account, no ads, no tracking. Your data stays on your device.
+onboarding.privacy	لا حساب ولا إعلانات. بياناتك على جهازك، ونشارك فقط إحصاءات استخدام مجهولة يمكنك إيقافها من الإعدادات.	No account, no ads. Your data stays on your device; only anonymous usage statistics are shared, and you can turn them off in Settings.
 onboarding.location.title	أين تصلي؟	Where do you pray?
 onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة فقط، ولا نرسله لأي خادم.	Your location is used only to calculate times and the Qibla, and is never sent to a server.
 onboarding.location.auto	استخدام موقعي الحالي	Use my current location

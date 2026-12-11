@@ -184,6 +184,7 @@ struct MisbahaView: View {
             if abs(v.translation.width) > 30 && abs(v.translation.width) > abs(v.translation.height) { count() }
         })
         .navigationTitle("tasbeeh.title")
+        .trackScreen("misbaha")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)
@@ -342,6 +343,7 @@ struct MisbahaView: View {
 
     private func count() {
         let event = misbaha.increment(context: context, tracking: model.worshipTrackingEnabled, zone: model.timeZone)
+        AnalyticsService.shared.count("misbaha_count")
         withAnimation(reduceMotion ? nil : .spring(response: 0.32, dampingFraction: 0.72)) {
             beadOffset += 1
         }

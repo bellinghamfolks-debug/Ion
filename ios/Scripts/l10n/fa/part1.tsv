@@ -1,0 +1,111 @@
+tab.home	خانه
+tab.prayer	اوقات نماز
+tab.quran	قرآن
+tab.worship	عبادت
+tab.more	بیشتر
+common.back	بازگشت
+common.cancel	لغو
+common.copy	رونوشت
+common.delete	حذف
+common.dismiss	بستن
+common.done	تمام
+common.inDays	تا %ld روز دیگر
+common.less	کمتر
+common.more	بیشتر
+common.next	بعدی
+common.nextDay	روز بعد
+common.none	هیچ
+common.notFound	یافت نشد
+common.notFoundBody	این محتوا یافت نشد. شاید به‌روز یا حذف شده باشد.
+common.notSet	تنظیم نشده
+common.off	خاموش
+common.open	باز کردن
+common.previousDay	روز قبل
+common.reset	بازنشانی
+common.save	ذخیره
+common.share	اشتراک‌گذاری
+common.today	امروز
+error.network	اتصال برقرار نشد. لطفاً دوباره تلاش کنید.
+content.downloadFailed	متن قرآن آماده نشد.
+content.missing	متن قرآن هنوز نصب نشده است. برای دریافت آن از منبع تأییدشده به اینترنت وصل شوید.
+content.retry	تلاش دوباره
+update.required	یک به‌روزرسانی ضروری برنامه موجود است
+prayer.fajr	صبح
+prayer.sunrise	طلوع آفتاب
+prayer.dhuhr	ظهر
+prayer.asr	عصر
+prayer.maghrib	مغرب
+prayer.isha	عشا
+prayer.imsak	امساک
+prayer.midnight	نیمه‌شب
+prayer.lastThird	یک‌سوم پایانی شب
+prayer.tahajjud	تهجد
+prayer.next	بعدی
+prayer.monthly	جدول ماهانه
+prayer.exportCSV	خروجی جدول اوقات
+prayer.section.times	اوقات امروز
+prayer.section.night	شب
+prayer.settings	تنظیمات محاسبه
+prayer.methodFooter	روش: %@ · عصر: %@
+status.onTime	به‌موقع
+status.late	با تأخیر
+status.missed	فوت شد
+status.madeUp	قضا شد
+status.none	ثبت نشده
+status.clear	پاک کردن
+tracker.logPrayer	ثبت %@
+method.ummAlQura	ام‌القری
+method.muslimWorldLeague	رابطهٔ جهان اسلام
+method.isna	ISNA (آمریکای شمالی)
+method.egyptian	سازمان عمومی مصر
+method.karachi	دانشگاه علوم اسلامی کراچی
+method.dubai	دبی
+method.kuwait	کویت
+method.qatar	قطر
+method.singapore	سنگاپور
+method.turkey	ترکیه (دیانت)
+method.tehran	تهران
+method.france	فرانسه (12°)
+method.custom	سفارشی
+method.desc.fajr	صبح %.1f°
+method.desc.ishaAngle	عشا %.1f°
+method.desc.ishaMinutes	عشا %ld دقیقه پس از مغرب
+method.desc.ishaMinutesRamadan	عشا %ld دقیقه پس از مغرب (در رمضان %ld)
+asr.standard	جمهور (شافعی، مالکی، حنبلی)
+asr.hanafi	حنفی
+highLat.none	هیچ
+highLat.middleOfNight	نیمه‌شب
+highLat.seventhOfNight	یک‌هفتم شب
+highLat.twilightAngle	زاویهٔ شفق
+numerals.automatic	خودکار
+numerals.western	123
+numerals.arabicIndic	١٢٣
+theme.system	سیستم
+theme.light	روشن
+theme.dark	تیره
+compass.N	ش
+compass.E	ق
+compass.S	ج
+compass.W	غ
+occasion.islamicNewYear	سال نو هجری
+occasion.tasua	تاسوعا
+occasion.ashura	عاشورا
+occasion.ramadanStart	آغاز رمضان
+occasion.lastTenNights	ده شب پایانی
+occasion.eidAlFitr	عید فطر
+occasion.shawwalFasting	شش روز شوال
+occasion.firstTenDhulHijjah	دههٔ نخست ذی‌الحجه
+occasion.dayOfTarwiyah	روز ترویه
+occasion.dayOfArafah	روز عرفه
+occasion.eidAlAdha	عید قربان
+occasion.daysOfTashreeq	ایام تشریق
+occasion.whiteDays	ایام البیض
+voluntary.rawatib	نوافل راتبه
+voluntary.duha	ضحی
+voluntary.witr	وتر
+voluntary.tahajjud	نماز شب
+voluntary.taraweeh	تراویح
+fast.ramadan	روزهٔ رمضان
+fast.voluntary	روزهٔ مستحب
+fast.makeUp	روزهٔ قضا
+fast.vow	روزهٔ نذر

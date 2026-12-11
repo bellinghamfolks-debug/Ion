@@ -89,11 +89,8 @@ final class AppModel {
     }
 
     var layoutDirection: LayoutDirection {
-        switch language {
-        case .arabic: return .rightToLeft
-        case .english: return .leftToRight
-        case .system: return L10n.isArabic ? .rightToLeft : .leftToRight
-        }
+        if language == .system { return L10n.isRightToLeft ? .rightToLeft : .leftToRight }
+        return language.isRightToLeft ? .rightToLeft : .leftToRight
     }
 
     var hijriToday: HijriDate { settings.hijriCalendar.hijriDate(for: today) }
@@ -113,9 +110,14 @@ final class AppModel {
         WidgetBridge.reload()
         scheduleBackgroundRefresh()
         Task { await remote.refresh(); await content.checkForUpdates() }
+        AnalyticsService.shared.count("app_open")
+        DiagnosticLog.shared.record("app", "launch \(AppConfig.appVersion); content \(String(describing: content.state))")
+        Task { await AnalyticsService.shared.sendIfDue(settings: settings) }
     }
 
     func becameActive() async {
+        AnalyticsService.shared.count("app_active")
+        Task { await AnalyticsService.shared.sendIfDue(settings: settings) }
         now = Date()
         recompute()
         await updateLocationIfTraveling()
@@ -210,6 +212,8 @@ final class AppModel {
         try? FileManager.default.removeItem(at: TranslationStore.url)
         try? FileManager.default.removeItem(at: ContentRepository.overridesDirectory)
         KeychainStore.remove("assistant.token")
+        AnalyticsService.shared.resetIdentity()
+        DiagnosticLog.shared.clear()
         LiveActivityService.shared.endAll()
         UNUserNotificationCenterBridge.removeAll()
         settings = SharedSettings()

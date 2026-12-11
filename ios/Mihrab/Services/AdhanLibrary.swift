@@ -120,6 +120,7 @@ final class FullAdhanPlayer: NSObject, AVAudioPlayerDelegate {
             p.delegate = self
             p.play()
             player = p
+            AnalyticsService.shared.count("adhan_full_play")
             isPlaying = true
             self.prayerName = prayerName
         } catch { isPlaying = false }

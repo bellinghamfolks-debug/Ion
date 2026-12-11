@@ -66,6 +66,7 @@ final class AudioPlayerService {
     /// Plays several ranges in order, e.g. a mushaf page that ends one surah and starts the next.
     func play(segments: [(surah: Int, from: Int, to: Int)], reciter: Reciter, repeatEach: Int? = nil) {
         FullAdhanPlayer.shared.stop()
+        AnalyticsService.shared.count("recitation_play")
         self.reciter = reciter
         var tracks: [Track] = []
         for segment in segments {
@@ -183,6 +184,8 @@ final class AudioPlayerService {
     private func trackFailed() {
         consecutiveFailures += 1
         let failed = current
+        DiagnosticLog.shared.record("audio", "all sources failed for \(failed.map { "\($0.surah):\($0.ayah)" } ?? "-") (\(reciter?.id ?? "-"))")
+        AnalyticsService.shared.count("recitation_error")
         if consecutiveFailures >= 3 || index + 1 >= queue.count {
             errorMessage = L10n.t("audio.error")
             player?.pause()

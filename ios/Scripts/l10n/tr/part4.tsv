@@ -1,0 +1,155 @@
+quran.continue	Okumaya devam et
+quran.positionDetail	%@ · Ayet %ld · Sayfa %ld
+quran.browse	Göz at
+quran.surahs	Sureler
+quran.juz	Cüzler
+quran.pages	Sayfalar
+quran.bookmarks	Yer imleri
+quran.juzNumber	%ld. cüz
+quran.pageNumber	Sayfa %ld
+quran.noBookmarks	Henüz yer imi yok. Eklemek için bir ayete dokunun.
+quran.searchPrompt	Kur'an'da ara
+quran.noResults	Sonuç yok
+quran.resultsCount	%ld sonuç
+quran.surahDetail	%@ · %ld ayet
+quran.meccan	Mekki
+quran.medinan	Medeni
+quran.translations	Mealler ve tefsirler
+quran.downloads	Çevrimdışı tilavetler
+quran.settings	Okuma ayarları
+quran.listen	Dinle
+quran.ayahActions	Ayet %@
+quran.ayahActionsShort	Ayet seçenekleri
+quran.ayahHint	Ayet seçenekleri için iki kez dokunun
+quran.ayahNumber	Ayet %ld
+quran.playFromHere	Buradan çal
+quran.repeatAyah	Ezber için ayeti tekrarla
+quran.addBookmark	Yer imi ekle
+quran.tafsirAndTranslation	Tefsir ve meal
+quran.basmala	Rahmân ve Rahîm olan Allah'ın adıyla
+quran.previousSurah	Önceki sure
+quran.nextSurah	Sonraki sure
+quran.previousPage	Önceki sayfa
+quran.nextPage	Sonraki sayfa
+quran.sajda	Secde
+quran.noTranslations	İndirilmiş meal ya da tefsir yok.
+quran.getTranslations	Meal ya da tefsir indir
+quran.quranEncCredit	Kaynak: QuranEnc.com · sürüm %@
+quran.text	Metin
+quran.script	Yazı
+quran.script.uthmani	Osmanî
+quran.script.simple	Sade
+quran.fontSize	Yazı boyutu
+quran.nightMode	Gece modu
+quran.translationUnderAyah	Her ayetin altında meal
+quran.translation	Meal
+quran.recitation	Tilavet
+quran.reciter	Kari
+quran.dailyGoal	Günlük hedef
+quran.pagesPerDay	Günde %ld sayfa
+quran.quranEncAbout	Mealler ve tefsirler QuranEnc.com'dan gelir ve değiştirilmeden indirilir.
+quran.quranEncTerms	QuranEnc koşullarına göre: yayıncı, kaynak ve sürüm belirtilir, metin değiştirilmez ve yeni sürüm çıktığında güncellenir.
+quran.installed	Yüklü
+quran.available	Mevcut
+quran.language	Dil
+quran.versionLabel	Sürüm %@
+quran.update	Güncelle
+quran.downloadNamed	%@ indir
+quran.downloadFailed	%@ tam olarak indirilemedi; yarım kopya tutulmadı.
+quran.storageUsed	Kullanılan alan
+quran.reciterLicenseNote	Tilavetler Kaynaklar sayfasında belirtilen kaynaktan çalınır. Ticari yayından önce yayın iznini doğrulayın.
+quran.downloaded	İndirildi
+quran.deleteReciterDownloads	Bu karinin indirmelerini sil
+audio.previous	Önceki ayet
+audio.next	Sonraki ayet
+audio.play	Çal
+audio.pause	Duraklat
+audio.stop	Durdur
+audio.speed	Hız
+audio.verseRepeat	Her ayeti tekrarla
+audio.rangeRepeat	Aralığı tekrarla
+audio.sleepTimer	Uyku zamanlayıcısı
+audio.off	Kapalı
+audio.minutes	%ld dakika
+audio.options	Çalma seçenekleri
+audio.error	Tilavet çalınamadı. Bağlantınızı kontrol edin ya da sureyi indirin.
+khatma.title	Hatim
+khatma.new	Yeni hatim
+khatma.emptyTitle	Hatme başla
+khatma.emptyBody	Gün sayısını seçin; sayfalar günlere bölünür ve sizin için takip edilir.
+khatma.completed	Tamamlandı
+khatma.status	Sayfa %ld / %ld · günde %ld sayfa
+khatma.onTrack	Plana uygun gidiyorsunuz
+khatma.behind	Planın %ld sayfa gerisindesiniz. Sorun değil, kendi hızınızda devam edin.
+khatma.continue	Devam et
+khatma.adjustPage	Mevcut sayfa
+khatma.name	Ad (isteğe bağlı)
+khatma.days	%ld günde
+khatma.startPage	%ld. sayfadan başla
+khatma.ramadanPlan	Ramazan hatmi
+khatma.preview	Günde %ld sayfa
+khatma.preview.prayers	Her namazdan sonra yaklaşık %ld sayfa
+adhkar.morning	Sabah zikirleri
+adhkar.evening	Akşam zikirleri
+adhkar.sleep	Uyumadan önce
+adhkar.afterPrayer	Namazdan sonra
+adhkar.progress	%ld / %ld tamamlandı
+adhkar.counterA11y	Sayı %ld / %ld
+adhkar.counterHint	Saymak için iki kez dokunun
+adhkar.quranUnavailable	Ayet metni henüz yüklenmedi (sure %ld, ayet %ld).
+worship.adhkar	Zikirler
+worship.duas	Dualar
+worship.tools	Araçlar
+worship.tracking	Takip
+worship.trackingPrivacy	Takip isteğe bağlı ve özeldir. Hiç kimseyle paylaşılmaz ya da karşılaştırılmaz.
+worship.reviewNotice	Zikir metinleri her birinin altında gösterilen kaynaklardan alınmıştır ve yayından önce ilmî incelemededir.
+tasbeeh.title	Tesbih
+tasbeeh.phrase	Zikir
+tasbeeh.target	Hedef
+tasbeeh.noTarget	Hedef yok
+tasbeeh.rounds	%ld tur × %ld
+tasbeeh.a11yCount	%@, sayı %ld
+tasbeeh.a11yCountShort	Sayı %ld
+tasbeeh.a11yHint	Saymak için iki kez dokunun
+tasbeeh.tap	Say
+tasbeeh.addGoal	Günlük hedef
+tasbeeh.goals	Hedeflerim
+tasbeeh.dailyTarget	Günlük hedef: %ld
+tasbeeh.goalLine	%@: %ld / %ld
+trackers.title	İbadet takibi
+trackers.enable	Takibi aç
+trackers.day	Gün
+trackers.prayers	Namazlar
+trackers.voluntary	Nafile namazlar
+trackers.fasting	Oruç
+trackers.fast	Oruçlu
+trackers.notFasting	Oruçsuz
+trackers.quran	Kur'an
+trackers.pagesRead	Okunan sayfalar
+trackers.addPage	Sayfa ekle
+trackers.notLogged	Kaydedilmedi
+trackers.clear	Temizle
+trackers.rakahs	%ld rekât
+stats.title	İstatistikler
+stats.range	Aralık
+stats.week	Hafta
+stats.month	Ay
+stats.quarter	3 ay
+stats.streak	Ardışık gün
+stats.prayersLogged	Kaydedilen namazlar
+stats.pagesRead	Okunan sayfalar
+stats.prayersChart	Günlük namazlar
+stats.quranChart	Günlük okuma
+stats.day	Gün
+stats.prayers	Namazlar
+stats.pages	Sayfalar
+stats.chartSummary	%ld / %ld namaz kaydedildi
+stats.pagesSummary	Toplam %ld sayfa
+stats.insight	Değerlendirme
+stats.insight.all	Her gün tam, maşallah.
+stats.insight.start	Henüz kayıt yok. Bugün bir namazla başlayın.
+stats.insight.some	%ld / %ld gün tam. Her adım değerli.
+stats.exportReport	Raporu dışa aktar
+stats.privacy	Bu sayılar cihazınızda kalır.
+audio.skipped	%ld. ayet çalınamadı, çalma devam etti.
+audio.basmala	Besmele

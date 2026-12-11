@@ -71,6 +71,7 @@ struct WorshipView: View {
         }
         .mihrabScreen(.worship)
         .navigationTitle("tab.worship")
+        .trackScreen("worship")
     }
 
     private func tool(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {

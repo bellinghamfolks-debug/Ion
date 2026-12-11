@@ -23,6 +23,7 @@ struct QuranHomeView: View {
         }
         .mihrabScreen(.quran)
         .navigationTitle("tab.quran")
+        .trackScreen("quran")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Menu {

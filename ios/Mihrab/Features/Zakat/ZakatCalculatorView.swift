@@ -61,6 +61,7 @@ struct ZakatCalculatorView: View {
         }
         .mihrabScreen(.worship)
         .navigationTitle("zakat.title")
+        .trackScreen("zakat")
         .scrollDismissesKeyboard(.interactively)
     }
 

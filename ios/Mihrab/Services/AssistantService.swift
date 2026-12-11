@@ -40,6 +40,7 @@ final class AssistantService {
         let trimmed = question.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty, let api = APIClient() else { return }
         messages.append(AssistantMessage(role: .user, text: trimmed, answer: nil))
+        AnalyticsService.shared.count("assistant_ask")
         isLoading = true
         defer { isLoading = false }
         struct Body: Encodable { let question: String; let language: String }

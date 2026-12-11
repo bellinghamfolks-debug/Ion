@@ -22,8 +22,24 @@ public struct SavedLocation: Codable, Sendable, Equatable, Hashable {
 }
 
 public enum AppLanguage: String, Codable, Sendable, CaseIterable, Identifiable {
-    case system, arabic = "ar", english = "en"
+    case system, arabic = "ar", english = "en", urdu = "ur", indonesian = "id", turkish = "tr", bengali = "bn", persian = "fa"
     public var id: String { rawValue }
+
+    /// The language's name in that language.
+    public var endonym: String {
+        switch self {
+        case .system: return ""
+        case .arabic: return "العربية"
+        case .english: return "English"
+        case .urdu: return "اردو"
+        case .indonesian: return "Bahasa Indonesia"
+        case .turkish: return "Türkçe"
+        case .bengali: return "বাংলা"
+        case .persian: return "فارسی"
+        }
+    }
+
+    public var isRightToLeft: Bool { [.arabic, .urdu, .persian].contains(self) }
 }
 
 public enum ThemePreference: String, Codable, Sendable, CaseIterable, Identifiable {

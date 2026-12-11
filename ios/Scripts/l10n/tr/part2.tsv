@@ -1,0 +1,114 @@
+home.nextPrayer	Sıradaki namaz: %@
+home.currentPrayer	Şu an: %@
+home.periodProgress	Geçerli vaktin ilerleyişi
+home.speakCountdown	Kalan süreyi seslendir
+home.spoken	%@, %@ sonra
+home.sunPosition	Güneşin konumu
+home.sunPosition.day	Gündüz
+home.sunPosition.night	Gece
+home.todaySchedule	Bugünün programı
+home.todayProgress	Bugünün ilerleyişi
+home.prayersCount	%ld / %ld namaz
+home.pagesCount	%ld / %ld sayfa
+home.logPrayers	Namazları kaydet
+home.adhkarHint	Bu vaktin zikirleri hazır
+home.dailyAyah	Günün ayeti
+home.openInReader	Mushafta aç
+home.dailyHadith	Günün hadisi
+home.explanation	Açıklama
+home.insights	Özet
+home.noLocation.title	Konumunuzu belirleyin
+home.noLocation.body	Namaz vakitleri ve kıble için konumunuz gerekir. Konum cihazınızda kalır.
+home.noLocation.action	Konum belirle
+home.polar.title	Bugün vakitler astronomik olarak belirlenemiyor
+home.polar.body	Bulunduğunuz yerde bugün güneş batmıyor ya da doğmuyor. Tahmini vakitler için bir yüksek enlem kuralı seçin.
+home.polar.action	Kural seç
+home.highLatitudeNote	Bazı vakitler yüksek enlem kuralıyla tahmin edilmiştir.
+insights.week	Bu hafta %ld / %ld namaz kaydettiniz
+insights.streak	Art arda %ld gün beş vakit tam
+insights.gentle	Bu sayılar yalnızca sizin içindir ve cihazınızda kalır.
+quick.qibla	Kıble
+quick.tasbeeh	Tesbih
+quick.duas	Dualar
+quick.calendar	Takvim
+quick.khatma	Hatim
+quick.zakat	Zekât
+quick.assistant	Asistan
+source.prefix	Kaynak:
+onboarding.welcome.title	Mihrab'a hoş geldiniz
+onboarding.welcome.body	Namaz vakitleri, kıble, Kur'an ve zikirler tek yerde, internetsiz.
+onboarding.privacy	Hesap yok, reklam yok. Verileriniz cihazınızda kalır; yalnızca anonim kullanım istatistikleri paylaşılır ve Ayarlar'dan kapatabilirsiniz.
+onboarding.location.title	Nerede namaz kılıyorsunuz?
+onboarding.location.body	Konumunuz yalnızca vakitleri ve kıbleyi hesaplamak için kullanılır, asla sunucuya gönderilmez.
+onboarding.location.auto	Mevcut konumumu kullan
+onboarding.location.manual	Şehri elle seç
+onboarding.method.title	Hesaplama yöntemi
+onboarding.method.body	Ülkenizde kullanılan yöntemi seçtik. İstediğiniz zaman değiştirebilirsiniz.
+onboarding.notifications.title	Namaz bildirimleri
+onboarding.notifications.body	Her namaz vakti girdiğinde bildirim alın. Hangi bildirimleri istediğinizi siz seçersiniz.
+onboarding.notifications.allow	Bildirimlere izin ver
+onboarding.notifications.later	Sonra
+onboarding.stepOf	Adım %ld / %ld
+location.title	Konum
+location.searchPrompt	Şehir ara
+location.searchResults	Arama sonuçları
+location.cities	Şehirler (çevrimdışı)
+location.coordinates	Elle koordinat
+location.latitude	Enlem
+location.longitude	Boylam
+location.useCoordinates	Koordinatları kullan
+settings.title	Ayarlar
+settings.general	Genel
+settings.language	Dil
+settings.language.system	Cihaz dili
+settings.language.restart	Dil, uygulama yeniden açıldığında uygulanır.
+settings.theme	Görünüm
+settings.numerals	Rakamlar
+settings.clock	Saat
+settings.clock.system	Cihaz ayarı
+settings.clock.12	12 saat
+settings.clock.24	24 saat
+settings.location	Konum
+settings.currentLocation	Mevcut konum
+settings.changeLocation	Konumu değiştir
+settings.noLocation	Konum belirlenmedi
+settings.useCurrentLocation	Mevcut konumumu kullan
+settings.travelMode	Seyahat modu
+settings.travelMode.footer	Başka bir şehre ya da saat dilimine geçtiğinizde vakitleri otomatik günceller.
+settings.display	Ekran
+settings.showImsak	İmsakı göster
+settings.showNight	Gece yarısını ve son üçte biri göster
+settings.liveActivity	Kilit Ekranında geri sayım
+settings.accessibility	Erişilebilirlik
+settings.haptics	Dokunsal geri bildirim
+settings.spokenCountdown	Sesli geri sayım
+settings.accessibility.footer	Uygulama VoiceOver, büyük metin, Hareketi Azalt ve Kontrastı Artır özelliklerini destekler.
+settings.data	Veriler
+settings.worshipTracking	İbadet takibi
+settings.iCloudSync	iCloud eşzamanlama
+settings.iCloudSync.footer	İsteğe bağlı. Kayıtlarınızı kendi iCloud hesabınız üzerinden cihazlarınız arasında eşzamanlar; biz asla görmeyiz. Uygulama yeniden açıldığında uygulanır.
+settings.diagnostics	Çökme raporlarını paylaş
+settings.diagnostics.footer	İsteğe bağlı. Uygulamayı iyileştirmek için Apple'ın anonim çökme raporlarını gönderir; konumunuz ve kayıtlarınız olmadan.
+settings.yourData	Verileriniz
+settings.export	Verilerimi dışa aktar
+settings.shareExport	Dışa aktarma dosyasını paylaş
+settings.erase	Tüm verilerimi sil
+settings.erase.confirm	Tüm veriler silinsin mi?
+settings.erase.message	Uygulamanın bu cihazda sakladığı her şey ve eşzamanlama açıksa kopyaları silinecek. Bu işlem geri alınamaz.
+settings.erase.action	Kalıcı olarak sil
+settings.notifications	Bildirimler
+settings.prayerCalculation	Namaz hesaplaması
+settings.calculation	Hesaplama
+settings.calculation.footer	Yöntemler arasında birkaç dakika fark olur. Caminizin ya da ülkenizin kullandığını izleyin.
+settings.method	Yöntem
+settings.fajrAngle	Sabah açısı %.1f°
+settings.ishaAngle	Yatsı açısı %.1f°
+settings.asr	İkindi
+settings.highLatitude	Yüksek enlemler
+settings.adjustments	Elle düzeltmeler (dakika)
+settings.adjustments.footer	Caminizle eşleştirmek için. Pozitif değerler vakti geciktirir.
+settings.minutesSigned	%+ld dk
+settings.imsakMinutes	İmsak, sabahtan %ld dk önce
+settings.hijri	Hicri tarih
+settings.hijriAdjustment	Hicri düzeltme: %+ld gün
+settings.hijri.footer	Takvim Ümmü'l-Kura'yı izler. Ülkenizde ilan edilen hilal gözlemine göre düzeltin.

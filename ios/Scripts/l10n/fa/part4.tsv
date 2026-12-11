@@ -1,0 +1,155 @@
+quran.continue	ادامهٔ خواندن
+quran.positionDetail	%@ · آیهٔ %ld · صفحهٔ %ld
+quran.browse	فهرست
+quran.surahs	سوره‌ها
+quran.juz	جزءها
+quran.pages	صفحه‌ها
+quran.bookmarks	نشانک‌ها
+quran.juzNumber	جزء %ld
+quran.pageNumber	صفحهٔ %ld
+quran.noBookmarks	هنوز نشانکی نیست. برای افزودن روی هر آیه بزنید.
+quran.searchPrompt	جست‌وجو در قرآن
+quran.noResults	نتیجه‌ای نیست
+quran.resultsCount	%ld نتیجه
+quran.surahDetail	%@ · %ld آیه
+quran.meccan	مکی
+quran.medinan	مدنی
+quran.translations	ترجمه‌ها و تفسیرها
+quran.downloads	تلاوت‌های آفلاین
+quran.settings	تنظیمات خواندن
+quran.listen	گوش دادن
+quran.ayahActions	آیهٔ %@
+quran.ayahActionsShort	گزینه‌های آیه
+quran.ayahHint	برای گزینه‌های آیه دو بار بزنید
+quran.ayahNumber	آیهٔ %ld
+quran.playFromHere	پخش از اینجا
+quran.repeatAyah	تکرار آیه برای حفظ
+quran.addBookmark	افزودن نشانک
+quran.tafsirAndTranslation	تفسیر و ترجمه
+quran.basmala	به نام خداوند بخشندهٔ مهربان
+quran.previousSurah	سورهٔ قبل
+quran.nextSurah	سورهٔ بعد
+quran.previousPage	صفحهٔ قبل
+quran.nextPage	صفحهٔ بعد
+quran.sajda	سجده
+quran.noTranslations	هیچ ترجمه یا تفسیری دریافت نشده است.
+quran.getTranslations	دریافت ترجمه یا تفسیر
+quran.quranEncCredit	منبع: QuranEnc.com · نسخهٔ %@
+quran.text	متن
+quran.script	رسم‌الخط
+quran.script.uthmani	عثمانی
+quran.script.simple	ساده
+quran.fontSize	اندازهٔ قلم
+quran.nightMode	حالت شب
+quran.translationUnderAyah	ترجمه زیر هر آیه
+quran.translation	ترجمه
+quran.recitation	تلاوت
+quran.reciter	قاری
+quran.dailyGoal	هدف روزانه
+quran.pagesPerDay	روزی %ld صفحه
+quran.quranEncAbout	ترجمه‌ها و تفسیرها از QuranEnc.com هستند و بی‌تغییر دریافت می‌شوند.
+quran.quranEncTerms	طبق شرایط QuranEnc: ناشر، منبع و نسخه ذکر می‌شود، متن تغییر نمی‌کند و با انتشار نسخهٔ تازه به‌روز می‌شود.
+quran.installed	نصب‌شده
+quran.available	موجود
+quran.language	زبان
+quran.versionLabel	نسخهٔ %@
+quran.update	به‌روزرسانی
+quran.downloadNamed	دریافت %@
+quran.downloadFailed	%@ به‌طور کامل دریافت نشد؛ هیچ نسخهٔ ناقصی نگه داشته نشد.
+quran.storageUsed	فضای استفاده‌شده
+quran.reciterLicenseNote	تلاوت‌ها از منبع ذکرشده در صفحهٔ منابع پخش می‌شوند. پیش از انتشار تجاری، اجازهٔ نشر را بررسی کنید.
+quran.downloaded	دریافت‌شده
+quran.deleteReciterDownloads	حذف دریافت‌های این قاری
+audio.previous	آیهٔ قبل
+audio.next	آیهٔ بعد
+audio.play	پخش
+audio.pause	مکث
+audio.stop	توقف
+audio.speed	سرعت
+audio.verseRepeat	تکرار هر آیه
+audio.rangeRepeat	تکرار بازه
+audio.sleepTimer	زمان‌سنج خواب
+audio.off	خاموش
+audio.minutes	%ld دقیقه
+audio.options	گزینه‌های پخش
+audio.error	تلاوت پخش نشد. اتصال را بررسی کنید یا سوره را دریافت کنید.
+khatma.title	ختم قرآن
+khatma.new	ختم تازه
+khatma.emptyTitle	آغاز ختم
+khatma.emptyBody	تعداد روزها را انتخاب کنید؛ صفحه‌ها میان آن‌ها تقسیم و برایتان پیگیری می‌شود.
+khatma.completed	کامل شد
+khatma.status	صفحهٔ %ld از %ld · روزی %ld صفحه
+khatma.onTrack	طبق برنامه پیش می‌روید
+khatma.behind	%ld صفحه از برنامه عقب هستید. اشکالی ندارد، با سرعت خودتان ادامه دهید.
+khatma.continue	ادامه
+khatma.adjustPage	صفحهٔ کنونی
+khatma.name	نام (اختیاری)
+khatma.days	در %ld روز
+khatma.startPage	آغاز از صفحهٔ %ld
+khatma.ramadanPlan	ختم رمضان
+khatma.preview	روزی %ld صفحه
+khatma.preview.prayers	حدود %ld صفحه پس از هر نماز
+adhkar.morning	اذکار صبح
+adhkar.evening	اذکار شام
+adhkar.sleep	پیش از خواب
+adhkar.afterPrayer	پس از نماز
+adhkar.progress	%ld از %ld انجام شد
+adhkar.counterA11y	شمارش %ld از %ld
+adhkar.counterHint	برای شمردن دو بار بزنید
+adhkar.quranUnavailable	متن آیه هنوز نصب نشده (سورهٔ %ld، آیهٔ %ld).
+worship.adhkar	اذکار
+worship.duas	دعاها
+worship.tools	ابزارها
+worship.tracking	ثبت
+worship.trackingPrivacy	ثبت اختیاری و خصوصی است. هرگز با کسی به اشتراک گذاشته یا مقایسه نمی‌شود.
+worship.reviewNotice	متن اذکار از منابعی که زیر هر کدام آمده گرفته شده و پیش از انتشار در حال بازبینی علمی است.
+tasbeeh.title	تسبیح
+tasbeeh.phrase	ذکر
+tasbeeh.target	هدف
+tasbeeh.noTarget	بدون هدف
+tasbeeh.rounds	%ld دور × %ld
+tasbeeh.a11yCount	%@، شمارش %ld
+tasbeeh.a11yCountShort	شمارش %ld
+tasbeeh.a11yHint	برای شمردن دو بار بزنید
+tasbeeh.tap	شمردن
+tasbeeh.addGoal	هدف روزانه
+tasbeeh.goals	هدف‌های من
+tasbeeh.dailyTarget	هدف روزانه: %ld
+tasbeeh.goalLine	%@: %ld از %ld
+trackers.title	ثبت عبادات
+trackers.enable	روشن کردن ثبت
+trackers.day	روز
+trackers.prayers	نمازها
+trackers.voluntary	نمازهای مستحب
+trackers.fasting	روزه
+trackers.fast	روزه‌دار
+trackers.notFasting	بدون روزه
+trackers.quran	قرآن
+trackers.pagesRead	صفحه‌های خوانده‌شده
+trackers.addPage	افزودن صفحه
+trackers.notLogged	ثبت نشده
+trackers.clear	پاک کردن
+trackers.rakahs	%ld رکعت
+stats.title	آمار
+stats.range	بازه
+stats.week	هفته
+stats.month	ماه
+stats.quarter	۳ ماه
+stats.streak	روزهای پیاپی
+stats.prayersLogged	نمازهای ثبت‌شده
+stats.pagesRead	صفحه‌های خوانده‌شده
+stats.prayersChart	نمازهای روزانه
+stats.quranChart	خواندن روزانه
+stats.day	روز
+stats.prayers	نمازها
+stats.pages	صفحه‌ها
+stats.chartSummary	%ld از %ld نماز ثبت شده
+stats.pagesSummary	در مجموع %ld صفحه
+stats.insight	نگاه کلی
+stats.insight.all	هر روز کامل، ماشاءالله.
+stats.insight.start	هنوز ثبتی نیست. امروز با یک نماز آغاز کنید.
+stats.insight.some	%ld از %ld روز کامل. هر گام ارزشمند است.
+stats.exportReport	خروجی گزارش
+stats.privacy	این اعداد روی دستگاه شما می‌ماند.
+audio.skipped	آیهٔ %ld پخش نشد، پس پخش ادامه یافت.
+audio.basmala	بسمله

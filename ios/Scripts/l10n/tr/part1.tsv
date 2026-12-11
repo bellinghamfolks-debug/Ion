@@ -1,0 +1,111 @@
+tab.home	Ana Sayfa
+tab.prayer	Namaz Vakitleri
+tab.quran	Kur'an
+tab.worship	İbadet
+tab.more	Daha Fazla
+common.back	Geri
+common.cancel	Vazgeç
+common.copy	Kopyala
+common.delete	Sil
+common.dismiss	Kapat
+common.done	Bitti
+common.inDays	%ld gün içinde
+common.less	Daha az
+common.more	Daha fazla
+common.next	Sonraki
+common.nextDay	Sonraki gün
+common.none	Yok
+common.notFound	Bulunamadı
+common.notFoundBody	Bu içerik bulunamadı. Güncellenmiş ya da kaldırılmış olabilir.
+common.notSet	Ayarlanmadı
+common.off	Kapalı
+common.open	Aç
+common.previousDay	Önceki gün
+common.reset	Sıfırla
+common.save	Kaydet
+common.share	Paylaş
+common.today	Bugün
+error.network	Bağlanılamadı. Lütfen tekrar deneyin.
+content.downloadFailed	Kur'an metni hazırlanamadı.
+content.missing	Kur'an metni henüz yüklenmedi. Doğrulanmış kaynaktan indirmek için internete bağlanın.
+content.retry	Tekrar dene
+update.required	Zorunlu bir uygulama güncellemesi var
+prayer.fajr	İmsak (Sabah)
+prayer.sunrise	Güneş
+prayer.dhuhr	Öğle
+prayer.asr	İkindi
+prayer.maghrib	Akşam
+prayer.isha	Yatsı
+prayer.imsak	İmsak
+prayer.midnight	Gece yarısı
+prayer.lastThird	Gecenin son üçte biri
+prayer.tahajjud	Teheccüd
+prayer.next	Sıradaki
+prayer.monthly	Aylık imsakiye
+prayer.exportCSV	İmsakiyeyi dışa aktar
+prayer.section.times	Bugünün vakitleri
+prayer.section.night	Gece
+prayer.settings	Hesaplama ayarları
+prayer.methodFooter	Yöntem: %@ · İkindi: %@
+status.onTime	Vaktinde
+status.late	Geç
+status.missed	Kaçırıldı
+status.madeUp	Kaza edildi
+status.none	Kaydedilmedi
+status.clear	Temizle
+tracker.logPrayer	%@ kaydet
+method.ummAlQura	Ümmü'l-Kura
+method.muslimWorldLeague	Dünya Müslüman Birliği
+method.isna	ISNA (Kuzey Amerika)
+method.egyptian	Mısır Genel Otoritesi
+method.karachi	İslami İlimler Üniversitesi, Karaçi
+method.dubai	Dubai
+method.kuwait	Kuveyt
+method.qatar	Katar
+method.singapore	Singapur
+method.turkey	Türkiye (Diyanet)
+method.tehran	Tahran
+method.france	Fransa (12°)
+method.custom	Özel
+method.desc.fajr	Sabah %.1f°
+method.desc.ishaAngle	Yatsı %.1f°
+method.desc.ishaMinutes	Yatsı akşamdan %ld dk sonra
+method.desc.ishaMinutesRamadan	Yatsı akşamdan %ld dk sonra (Ramazan'da %ld)
+asr.standard	Standart (Şafii, Maliki, Hanbeli)
+asr.hanafi	Hanefi
+highLat.none	Yok
+highLat.middleOfNight	Gece yarısı
+highLat.seventhOfNight	Gecenin yedide biri
+highLat.twilightAngle	Alacakaranlık açısı
+numerals.automatic	Otomatik
+numerals.western	123
+numerals.arabicIndic	١٢٣
+theme.system	Sistem
+theme.light	Açık
+theme.dark	Koyu
+compass.N	K
+compass.E	D
+compass.S	G
+compass.W	B
+occasion.islamicNewYear	Hicri Yılbaşı
+occasion.tasua	Tasua
+occasion.ashura	Aşure
+occasion.ramadanStart	Ramazan başlangıcı
+occasion.lastTenNights	Son on gece
+occasion.eidAlFitr	Ramazan Bayramı
+occasion.shawwalFasting	Şevval'in altı günü
+occasion.firstTenDhulHijjah	Zilhicce'nin ilk on günü
+occasion.dayOfTarwiyah	Terviye günü
+occasion.dayOfArafah	Arefe günü
+occasion.eidAlAdha	Kurban Bayramı
+occasion.daysOfTashreeq	Teşrik günleri
+occasion.whiteDays	Eyyam-ı Biyz
+voluntary.rawatib	Revatib sünnetler
+voluntary.duha	Kuşluk
+voluntary.witr	Vitir
+voluntary.tahajjud	Gece namazı
+voluntary.taraweeh	Teravih
+fast.ramadan	Ramazan orucu
+fast.voluntary	Nafile oruç
+fast.makeUp	Kaza orucu
+fast.vow	Adak orucu

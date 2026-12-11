@@ -43,7 +43,9 @@ struct MoreView: View {
                         .badge(model.remote.announcements.count)
                 }
                 NavigationLink(value: Route.sources) { MihrabListLabel("sources.title", systemImage: "books.vertical") }
-                NavigationLink { PrivacyView() } label: { MihrabListLabel("privacy.title", systemImage: "hand.raised") }
+                NavigationLink { LegalDocumentView(document: .privacy) } label: { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
+                NavigationLink { LegalDocumentView(document: .terms) } label: { MihrabListLabel("legal.terms.title", systemImage: "doc") }
+                NavigationLink { DiagnosticsView() } label: { MihrabListLabel("diag.title", systemImage: "checklist") }
                 NavigationLink { HelpView() } label: { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
             }
             Section {
@@ -52,6 +54,7 @@ struct MoreView: View {
         }
         .mihrabScreen(.more)
         .navigationTitle("tab.more")
+        .trackScreen("more")
     }
 }
 
@@ -67,7 +70,7 @@ struct SettingsView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.modelContext) private var context
     @AppStorage(WorshipSchema.syncPreferenceKey) private var iCloudSync = false
-    @State private var diagnostics = DiagnosticsService.shared.isOptedIn
+    @State private var analytics = AnalyticsService.shared.isEnabled
     @State private var confirmErase = false
     @State private var exportURL: URL?
     @State private var restartNotice = false
@@ -78,8 +81,9 @@ struct SettingsView: View {
             Section("settings.general") {
                 Picker("settings.language", selection: $model.language) {
                     Text("settings.language.system").tag(AppLanguage.system)
-                    Text(verbatim: "العربية").tag(AppLanguage.arabic)
-                    Text(verbatim: "English").tag(AppLanguage.english)
+                    ForEach(AppLanguage.allCases.filter { $0 != .system }) { lang in
+                        Text(verbatim: lang.endonym).tag(lang)
+                    }
                 }
                 .onChange(of: model.language) { _, _ in restartNotice = true }
                 if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(.secondary) }
@@ -117,9 +121,10 @@ struct SettingsView: View {
                     .onChange(of: iCloudSync) { _, _ in restartNotice = true }
             } header: { Text("settings.data") } footer: { Text("settings.iCloudSync.footer") }
             Section {
-                Toggle("settings.diagnostics", isOn: $diagnostics)
-                    .onChange(of: diagnostics) { _, v in DiagnosticsService.shared.isOptedIn = v }
-            } footer: { Text("settings.diagnostics.footer") }
+                Toggle("settings.analytics", isOn: $analytics)
+                    .onChange(of: analytics) { _, v in AnalyticsService.shared.isEnabled = v }
+                NavigationLink { LegalDocumentView(document: .privacy) } label: { Text("legal.privacy.title") }
+            } header: { Text("settings.privacy") } footer: { Text("settings.analytics.footer") }
             Section("settings.yourData") {
                 Button { exportURL = DataExporter(context: context).export() } label: { Label("settings.export", systemImage: "square.and.arrow.up") }
                 if let exportURL {
@@ -252,18 +257,6 @@ struct AnnouncementsView: View {
         .mihrabScreen(.more)
         .navigationTitle("announcements.title")
         .refreshable { await model.remote.refresh() }
-    }
-}
-
-struct PrivacyView: View {
-    var body: some View {
-        List {
-            ForEach(["privacy.p1", "privacy.p2", "privacy.p3", "privacy.p4", "privacy.p5", "privacy.p6"], id: \.self) { key in
-                Text(LocalizedStringKey(key))
-            }
-        }
-        .mihrabScreen(.more)
-        .navigationTitle("privacy.title")
     }
 }
 

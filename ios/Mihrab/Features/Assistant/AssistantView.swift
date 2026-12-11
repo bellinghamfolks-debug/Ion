@@ -57,6 +57,7 @@ struct AssistantView: View {
         }
         .mihrabScreen(.more)
         .navigationTitle("assistant.title")
+        .trackScreen("assistant")
         .toolbar {
             if !assistant.messages.isEmpty {
                 Button("assistant.clear") { assistant.clear() }

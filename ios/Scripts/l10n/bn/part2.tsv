@@ -1,0 +1,114 @@
+home.nextPrayer	পরবর্তী নামাজ: %@
+home.currentPrayer	বর্তমান: %@
+home.periodProgress	বর্তমান ওয়াক্তের অগ্রগতি
+home.speakCountdown	বাকি সময় শুনুন
+home.spoken	%@ %@ পরে
+home.sunPosition	সূর্যের অবস্থান
+home.sunPosition.day	দিন
+home.sunPosition.night	রাত
+home.todaySchedule	আজকের সূচি
+home.todayProgress	আজকের অগ্রগতি
+home.prayersCount	%ld/%ld নামাজ
+home.pagesCount	%ld/%ld পৃষ্ঠা
+home.logPrayers	নামাজ লিপিবদ্ধ করুন
+home.adhkarHint	এই সময়ের জিকির প্রস্তুত
+home.dailyAyah	আজকের আয়াত
+home.openInReader	মুসহাফে খুলুন
+home.dailyHadith	আজকের হাদিস
+home.explanation	ব্যাখ্যা
+home.insights	সারসংক্ষেপ
+home.noLocation.title	আপনার অবস্থান নির্ধারণ করুন
+home.noLocation.body	নামাজের সময় ও কিবলা নির্ণয়ে আপনার অবস্থান প্রয়োজন। এটি আপনার ডিভাইসেই থাকে।
+home.noLocation.action	অবস্থান নির্ধারণ
+home.polar.title	আজ সময় জ্যোতির্বিজ্ঞানগতভাবে নির্ধারিত নয়
+home.polar.body	আপনার অবস্থানে আজ সূর্য অস্ত বা উদয় হয় না। আনুমানিক সময় দেখাতে উচ্চ অক্ষাংশের নিয়ম বেছে নিন।
+home.polar.action	নিয়ম বেছে নিন
+home.highLatitudeNote	কিছু সময় উচ্চ অক্ষাংশের নিয়মে আনুমানিক।
+insights.week	এ সপ্তাহে আপনি %ld/%ld নামাজ লিপিবদ্ধ করেছেন
+insights.streak	টানা %ld দিন পাঁচ ওয়াক্ত পূর্ণ
+insights.gentle	এই সংখ্যাগুলো শুধু আপনার জন্য এবং আপনার ডিভাইসেই থাকে।
+quick.qibla	কিবলা
+quick.tasbeeh	তাসবিহ
+quick.duas	দোয়া
+quick.calendar	ক্যালেন্ডার
+quick.khatma	খতম
+quick.zakat	যাকাত
+quick.assistant	সহকারী
+source.prefix	উৎস:
+onboarding.welcome.title	মিহরাবে স্বাগতম
+onboarding.welcome.body	নামাজের সময়, কিবলা, কুরআন ও জিকির এক জায়গায়, ইন্টারনেট ছাড়াই।
+onboarding.privacy	কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই। আপনার তথ্য আপনার ডিভাইসেই থাকে; শুধু বেনামি ব্যবহার-পরিসংখ্যান শেয়ার হয়, যা সেটিংসে বন্ধ করতে পারেন।
+onboarding.location.title	আপনি কোথায় নামাজ পড়েন?
+onboarding.location.body	আপনার অবস্থান শুধু সময় ও কিবলা হিসাবের জন্য ব্যবহৃত হয় এবং কখনো সার্ভারে পাঠানো হয় না।
+onboarding.location.auto	আমার বর্তমান অবস্থান ব্যবহার করুন
+onboarding.location.manual	নিজে শহর বেছে নিন
+onboarding.method.title	হিসাবের পদ্ধতি
+onboarding.method.body	আপনার দেশে প্রচলিত পদ্ধতি বেছে নিয়েছি। যেকোনো সময় বদলাতে পারেন।
+onboarding.notifications.title	নামাজের বিজ্ঞপ্তি
+onboarding.notifications.body	প্রতি ওয়াক্ত শুরু হলে বিজ্ঞপ্তি পান। কোন বিজ্ঞপ্তি চান তা আপনিই বেছে নেবেন।
+onboarding.notifications.allow	বিজ্ঞপ্তির অনুমতি দিন
+onboarding.notifications.later	পরে
+onboarding.stepOf	ধাপ %ld/%ld
+location.title	অবস্থান
+location.searchPrompt	শহর খুঁজুন
+location.searchResults	অনুসন্ধানের ফল
+location.cities	শহর (অফলাইন)
+location.coordinates	হাতে দেওয়া স্থানাঙ্ক
+location.latitude	অক্ষাংশ
+location.longitude	দ্রাঘিমাংশ
+location.useCoordinates	স্থানাঙ্ক ব্যবহার করুন
+settings.title	সেটিংস
+settings.general	সাধারণ
+settings.language	ভাষা
+settings.language.system	ডিভাইসের ভাষা
+settings.language.restart	অ্যাপ আবার খুললে ভাষা প্রযোজ্য হবে।
+settings.theme	চেহারা
+settings.numerals	সংখ্যা
+settings.clock	ঘড়ি
+settings.clock.system	ডিভাইসের সেটিং
+settings.clock.12	১২ ঘণ্টা
+settings.clock.24	২৪ ঘণ্টা
+settings.location	অবস্থান
+settings.currentLocation	বর্তমান অবস্থান
+settings.changeLocation	অবস্থান বদলান
+settings.noLocation	কোনো অবস্থান নির্ধারিত নয়
+settings.useCurrentLocation	আমার বর্তমান অবস্থান ব্যবহার করুন
+settings.travelMode	ভ্রমণ মোড
+settings.travelMode.footer	অন্য শহর বা সময় অঞ্চলে গেলে সময় স্বয়ংক্রিয়ভাবে হালনাগাদ হয়।
+settings.display	প্রদর্শন
+settings.showImsak	ইমসাক দেখান
+settings.showNight	মধ্যরাত ও শেষ তৃতীয়াংশ দেখান
+settings.liveActivity	লক স্ক্রিনে কাউন্টডাউন
+settings.accessibility	প্রবেশযোগ্যতা
+settings.haptics	হ্যাপটিক
+settings.spokenCountdown	কথ্য কাউন্টডাউন
+settings.accessibility.footer	অ্যাপটি VoiceOver, বড় লেখা, কম গতি ও বাড়তি কনট্রাস্ট সমর্থন করে।
+settings.data	তথ্য
+settings.worshipTracking	ইবাদতের হিসাব
+settings.iCloudSync	iCloud সিঙ্ক
+settings.iCloudSync.footer	ঐচ্ছিক। আপনার নিজের iCloud অ্যাকাউন্টের মাধ্যমে আপনার ডিভাইসগুলোতে রেকর্ড সিঙ্ক করে; আমরা কখনো দেখি না। অ্যাপ আবার খুললে প্রযোজ্য।
+settings.diagnostics	ক্র্যাশ রিপোর্ট শেয়ার করুন
+settings.diagnostics.footer	ঐচ্ছিক। অ্যাপ উন্নত করতে Apple-এর বেনামি ক্র্যাশ রিপোর্ট পাঠায়, আপনার অবস্থান বা রেকর্ড ছাড়াই।
+settings.yourData	আপনার তথ্য
+settings.export	আমার তথ্য রপ্তানি
+settings.shareExport	রপ্তানি ফাইল শেয়ার
+settings.erase	আমার সব তথ্য মুছুন
+settings.erase.confirm	সব তথ্য মুছবেন?
+settings.erase.message	এই ডিভাইসে অ্যাপের সংরক্ষিত সবকিছু এবং সিঙ্ক চালু থাকলে তার কপিও মুছে যাবে। এটি ফেরানো যাবে না।
+settings.erase.action	স্থায়ীভাবে মুছুন
+settings.notifications	বিজ্ঞপ্তি
+settings.prayerCalculation	নামাজের হিসাব
+settings.calculation	হিসাব
+settings.calculation.footer	পদ্ধতিগুলোর মধ্যে কয়েক মিনিটের পার্থক্য থাকে। আপনার মসজিদ বা দেশের পদ্ধতি অনুসরণ করুন।
+settings.method	পদ্ধতি
+settings.fajrAngle	ফজরের কোণ %.1f°
+settings.ishaAngle	ইশার কোণ %.1f°
+settings.asr	আসর
+settings.highLatitude	উচ্চ অক্ষাংশ
+settings.adjustments	হাতে সমন্বয় (মিনিট)
+settings.adjustments.footer	আপনার মসজিদের সঙ্গে মেলাতে। ধনাত্মক মান সময় পিছিয়ে দেয়।
+settings.minutesSigned	%+ld মিনিট
+settings.imsakMinutes	ফজরের %ld মিনিট আগে ইমসাক
+settings.hijri	হিজরি তারিখ
+settings.hijriAdjustment	হিজরি সমন্বয়: %+ld দিন
+settings.hijri.footer	ক্যালেন্ডার উম্মুল কুরা অনুসরণ করে। আপনার দেশে ঘোষিত চাঁদ দেখার সঙ্গে মিলিয়ে নিন।

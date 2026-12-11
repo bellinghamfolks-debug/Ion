@@ -1,0 +1,114 @@
+home.nextPrayer	اگلی نماز: %@
+home.currentPrayer	موجودہ: %@
+home.periodProgress	موجودہ وقت میں پیش رفت
+home.speakCountdown	باقی وقت سنائیں
+home.spoken	%@ میں %@
+home.sunPosition	سورج کی پوزیشن
+home.sunPosition.day	دن
+home.sunPosition.night	رات
+home.todaySchedule	آج کا شیڈول
+home.todayProgress	آج کی پیش رفت
+home.prayersCount	%ld میں سے %ld نمازیں
+home.pagesCount	%ld میں سے %ld صفحات
+home.logPrayers	نمازیں درج کریں
+home.adhkarHint	اس وقت کے اذکار تیار ہیں
+home.dailyAyah	آج کی آیت
+home.openInReader	مصحف میں کھولیں
+home.dailyHadith	آج کی حدیث
+home.explanation	وضاحت
+home.insights	جائزہ
+home.noLocation.title	اپنا مقام مقرر کریں
+home.noLocation.body	نماز کے اوقات اور قبلہ معلوم کرنے کے لیے آپ کا مقام درکار ہے۔ یہ آپ کے آلے پر ہی رہتا ہے۔
+home.noLocation.action	مقام مقرر کریں
+home.polar.title	آج اوقات فلکیاتی طور پر متعین نہیں
+home.polar.body	آپ کے مقام پر آج سورج غروب یا طلوع نہیں ہوتا۔ تخمینی اوقات دکھانے کے لیے بلند عرض بلد کا اصول منتخب کریں۔
+home.polar.action	اصول منتخب کریں
+home.highLatitudeNote	کچھ اوقات بلند عرض بلد کے اصول سے تخمینی ہیں۔
+insights.week	اس ہفتے آپ نے %ld میں سے %ld نمازیں درج کیں
+insights.streak	لگاتار %ld دن پانچوں نمازیں
+insights.gentle	یہ اعداد صرف آپ کے لیے ہیں اور آپ کے آلے پر رہتے ہیں۔
+quick.qibla	قبلہ
+quick.tasbeeh	تسبیح
+quick.duas	دعائیں
+quick.calendar	کیلنڈر
+quick.khatma	ختمِ قرآن
+quick.zakat	زکوٰۃ
+quick.assistant	معاون
+source.prefix	ماخذ:
+onboarding.welcome.title	محراب میں خوش آمدید
+onboarding.welcome.body	نماز کے اوقات، قبلہ، قرآن اور اذکار ایک جگہ، بغیر انٹرنیٹ کے۔
+onboarding.privacy	نہ اکاؤنٹ، نہ اشتہار۔ آپ کا ڈیٹا آپ کے آلے پر رہتا ہے؛ صرف گمنام استعمال کے اعداد و شمار شیئر ہوتے ہیں، جنہیں آپ ترتیبات میں بند کر سکتے ہیں۔
+onboarding.location.title	آپ کہاں نماز پڑھتے ہیں؟
+onboarding.location.body	آپ کا مقام صرف اوقات اور قبلہ کے حساب کے لیے استعمال ہوتا ہے اور کبھی سرور کو نہیں بھیجا جاتا۔
+onboarding.location.auto	میرا موجودہ مقام استعمال کریں
+onboarding.location.manual	شہر خود منتخب کریں
+onboarding.method.title	حساب کا طریقہ
+onboarding.method.body	ہم نے آپ کے ملک میں رائج طریقہ منتخب کیا ہے۔ آپ اسے کبھی بھی بدل سکتے ہیں۔
+onboarding.notifications.title	نماز کی اطلاعات
+onboarding.notifications.body	ہر نماز کا وقت شروع ہونے پر اطلاع پائیں۔ کون سی اطلاعات چاہییں، یہ آپ طے کریں۔
+onboarding.notifications.allow	اطلاعات کی اجازت دیں
+onboarding.notifications.later	بعد میں
+onboarding.stepOf	مرحلہ %ld از %ld
+location.title	مقام
+location.searchPrompt	شہر تلاش کریں
+location.searchResults	تلاش کے نتائج
+location.cities	شہر (آف لائن)
+location.coordinates	دستی نقاط
+location.latitude	عرض بلد
+location.longitude	طول بلد
+location.useCoordinates	نقاط استعمال کریں
+settings.title	ترتیبات
+settings.general	عمومی
+settings.language	زبان
+settings.language.system	آلے کی زبان
+settings.language.restart	زبان ایپ دوبارہ کھولنے کے بعد لاگو ہوگی۔
+settings.theme	ظاہری شکل
+settings.numerals	ہندسے
+settings.clock	گھڑی
+settings.clock.system	آلے کی ترتیب
+settings.clock.12	12 گھنٹے
+settings.clock.24	24 گھنٹے
+settings.location	مقام
+settings.currentLocation	موجودہ مقام
+settings.changeLocation	مقام تبدیل کریں
+settings.noLocation	کوئی مقام مقرر نہیں
+settings.useCurrentLocation	میرا موجودہ مقام استعمال کریں
+settings.travelMode	سفر موڈ
+settings.travelMode.footer	دوسرے شہر یا ٹائم زون میں جانے پر اوقات خود بخود اپ ڈیٹ ہوتے ہیں۔
+settings.display	ڈسپلے
+settings.showImsak	امساک دکھائیں
+settings.showNight	نصف شب اور آخری تہائی دکھائیں
+settings.liveActivity	لاک اسکرین پر الٹی گنتی
+settings.accessibility	رسائی
+settings.haptics	لمسی ردعمل
+settings.spokenCountdown	بولی جانے والی الٹی گنتی
+settings.accessibility.footer	ایپ VoiceOver، بڑے متن، کم حرکت اور زیادہ کنٹراسٹ کی حمایت کرتی ہے۔
+settings.data	ڈیٹا
+settings.worshipTracking	عبادات کا ریکارڈ
+settings.iCloudSync	iCloud ہم آہنگی
+settings.iCloudSync.footer	اختیاری۔ آپ کے اپنے iCloud اکاؤنٹ کے ذریعے آپ کے ریکارڈ آپ کے آلات میں ہم آہنگ ہوتے ہیں؛ ہم انہیں کبھی نہیں دیکھتے۔ ایپ دوبارہ کھولنے کے بعد لاگو ہوگا۔
+settings.diagnostics	کریش رپورٹس شیئر کریں
+settings.diagnostics.footer	اختیاری۔ ایپ بہتر بنانے کے لیے Apple کی گمنام کریش رپورٹس بھیجتا ہے، آپ کے مقام یا ریکارڈ کے بغیر۔
+settings.yourData	آپ کا ڈیٹا
+settings.export	میرا ڈیٹا برآمد کریں
+settings.shareExport	برآمد شدہ فائل شیئر کریں
+settings.erase	میرا تمام ڈیٹا حذف کریں
+settings.erase.confirm	تمام ڈیٹا حذف کریں؟
+settings.erase.message	ایپ نے اس آلے پر جو کچھ محفوظ کیا ہے، اور ہم آہنگی آن ہو تو اس کی نقول بھی، حذف ہو جائیں گی۔ یہ عمل واپس نہیں ہو سکتا۔
+settings.erase.action	مستقل طور پر حذف کریں
+settings.notifications	اطلاعات
+settings.prayerCalculation	نماز کا حساب
+settings.calculation	حساب
+settings.calculation.footer	طریقوں میں چند منٹ کا فرق ہوتا ہے۔ وہی اپنائیں جو آپ کی مسجد یا ملک میں رائج ہے۔
+settings.method	طریقہ
+settings.fajrAngle	فجر کا زاویہ %.1f°
+settings.ishaAngle	عشاء کا زاویہ %.1f°
+settings.asr	عصر
+settings.highLatitude	بلند عرض بلد
+settings.adjustments	دستی تبدیلیاں (منٹ)
+settings.adjustments.footer	اپنی مسجد سے مطابقت کے لیے۔ مثبت قدر وقت کو مؤخر کرتی ہے۔
+settings.minutesSigned	%+ld منٹ
+settings.imsakMinutes	فجر سے %ld منٹ پہلے امساک
+settings.hijri	ہجری تاریخ
+settings.hijriAdjustment	ہجری تبدیلی: %+ld دن
+settings.hijri.footer	کیلنڈر ام القریٰ کے مطابق ہے۔ اپنے ملک میں اعلان کردہ رؤیتِ ہلال کے مطابق اسے درست کریں۔

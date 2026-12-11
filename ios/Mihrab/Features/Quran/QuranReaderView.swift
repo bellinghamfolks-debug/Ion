@@ -38,6 +38,7 @@ struct QuranReaderView: View {
             }
         }
         .navigationTitle(title)
+        .trackScreen("reader")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {

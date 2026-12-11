@@ -1,0 +1,155 @@
+quran.continue	Lanjutkan membaca
+quran.positionDetail	%@ · Ayat %ld · Halaman %ld
+quran.browse	Jelajahi
+quran.surahs	Surah
+quran.juz	Juz
+quran.pages	Halaman
+quran.bookmarks	Penanda
+quran.juzNumber	Juz %ld
+quran.pageNumber	Halaman %ld
+quran.noBookmarks	Belum ada penanda. Ketuk ayat mana pun untuk menambahkannya.
+quran.searchPrompt	Cari di Al-Qur'an
+quran.noResults	Tidak ada hasil
+quran.resultsCount	%ld hasil
+quran.surahDetail	%@ · %ld ayat
+quran.meccan	Makkiyah
+quran.medinan	Madaniyah
+quran.translations	Terjemahan dan tafsir
+quran.downloads	Murotal luring
+quran.settings	Pengaturan membaca
+quran.listen	Dengarkan
+quran.ayahActions	Ayat %@
+quran.ayahActionsShort	Opsi ayat
+quran.ayahHint	Ketuk dua kali untuk opsi ayat
+quran.ayahNumber	Ayat %ld
+quran.playFromHere	Putar dari sini
+quran.repeatAyah	Ulangi ayat untuk menghafal
+quran.addBookmark	Tambah penanda
+quran.tafsirAndTranslation	Tafsir dan terjemahan
+quran.basmala	Dengan nama Allah Yang Maha Pengasih, Maha Penyayang
+quran.previousSurah	Surah sebelumnya
+quran.nextSurah	Surah berikutnya
+quran.previousPage	Halaman sebelumnya
+quran.nextPage	Halaman berikutnya
+quran.sajda	Sajdah
+quran.noTranslations	Belum ada terjemahan atau tafsir yang diunduh.
+quran.getTranslations	Unduh terjemahan atau tafsir
+quran.quranEncCredit	Sumber: QuranEnc.com · versi %@
+quran.text	Teks
+quran.script	Rasm
+quran.script.uthmani	Usmani
+quran.script.simple	Sederhana
+quran.fontSize	Ukuran huruf
+quran.nightMode	Mode malam
+quran.translationUnderAyah	Terjemahan di bawah setiap ayat
+quran.translation	Terjemahan
+quran.recitation	Murotal
+quran.reciter	Qari
+quran.dailyGoal	Target harian
+quran.pagesPerDay	%ld halaman sehari
+quran.quranEncAbout	Terjemahan dan tafsir berasal dari QuranEnc.com dan diunduh tanpa perubahan.
+quran.quranEncTerms	Sesuai ketentuan QuranEnc: penerbit, sumber, dan versi disebutkan, teks tidak diubah, dan diperbarui saat versi baru dirilis.
+quran.installed	Terpasang
+quran.available	Tersedia
+quran.language	Bahasa
+quran.versionLabel	Versi %@
+quran.update	Perbarui
+quran.downloadNamed	Unduh %@
+quran.downloadFailed	%@ tidak dapat diunduh sepenuhnya; tidak ada salinan setengah jadi yang disimpan.
+quran.storageUsed	Penyimpanan terpakai
+quran.reciterLicenseNote	Murotal diputar dari sumber yang tercantum di halaman Sumber. Pastikan izin publikasi sebelum rilis komersial.
+quran.downloaded	Diunduh
+quran.deleteReciterDownloads	Hapus unduhan qari ini
+audio.previous	Ayat sebelumnya
+audio.next	Ayat berikutnya
+audio.play	Putar
+audio.pause	Jeda
+audio.stop	Hentikan
+audio.speed	Kecepatan
+audio.verseRepeat	Ulangi setiap ayat
+audio.rangeRepeat	Ulangi rentang
+audio.sleepTimer	Pengatur waktu tidur
+audio.off	Mati
+audio.minutes	%ld menit
+audio.options	Opsi pemutaran
+audio.error	Murotal tidak dapat diputar. Periksa koneksi atau unduh surahnya.
+khatma.title	Khatam
+khatma.new	Khatam baru
+khatma.emptyTitle	Mulai khatam
+khatma.emptyBody	Pilih jumlah hari; halaman dibagi ke hari-hari tersebut dan dicatat untuk Anda.
+khatma.completed	Selesai
+khatma.status	Halaman %ld dari %ld · %ld halaman sehari
+khatma.onTrack	Anda sesuai rencana
+khatma.behind	Tertinggal %ld halaman dari rencana. Tidak apa-apa, lanjutkan sesuai kemampuan.
+khatma.continue	Lanjutkan
+khatma.adjustPage	Halaman saat ini
+khatma.name	Nama (opsional)
+khatma.days	Dalam %ld hari
+khatma.startPage	Mulai dari halaman %ld
+khatma.ramadanPlan	Khatam Ramadan
+khatma.preview	%ld halaman sehari
+khatma.preview.prayers	Sekitar %ld halaman setiap selesai salat
+adhkar.morning	Zikir pagi
+adhkar.evening	Zikir petang
+adhkar.sleep	Sebelum tidur
+adhkar.afterPrayer	Setelah salat
+adhkar.progress	%ld dari %ld selesai
+adhkar.counterA11y	Hitungan %ld dari %ld
+adhkar.counterHint	Ketuk dua kali untuk menghitung
+adhkar.quranUnavailable	Teks ayat belum terpasang (surah %ld, ayat %ld).
+worship.adhkar	Zikir
+worship.duas	Doa
+worship.tools	Alat
+worship.tracking	Catatan
+worship.trackingPrivacy	Pencatatan bersifat opsional dan pribadi. Tidak pernah dibagikan atau dibandingkan dengan siapa pun.
+worship.reviewNotice	Teks zikir diambil dari sumber yang tercantum di bawah masing-masing dan sedang ditinjau ulama sebelum rilis.
+tasbeeh.title	Tasbih
+tasbeeh.phrase	Bacaan
+tasbeeh.target	Target
+tasbeeh.noTarget	Tanpa target
+tasbeeh.rounds	%ld putaran × %ld
+tasbeeh.a11yCount	%@, hitungan %ld
+tasbeeh.a11yCountShort	Hitungan %ld
+tasbeeh.a11yHint	Ketuk dua kali untuk menghitung
+tasbeeh.tap	Hitung
+tasbeeh.addGoal	Target harian
+tasbeeh.goals	Target saya
+tasbeeh.dailyTarget	Target harian: %ld
+tasbeeh.goalLine	%@: %ld dari %ld
+trackers.title	Catatan ibadah
+trackers.enable	Aktifkan pencatatan
+trackers.day	Hari
+trackers.prayers	Salat
+trackers.voluntary	Salat sunah
+trackers.fasting	Puasa
+trackers.fast	Berpuasa
+trackers.notFasting	Tidak berpuasa
+trackers.quran	Al-Qur'an
+trackers.pagesRead	Halaman dibaca
+trackers.addPage	Tambah halaman
+trackers.notLogged	Belum dicatat
+trackers.clear	Hapus
+trackers.rakahs	%ld rakaat
+stats.title	Statistik
+stats.range	Rentang
+stats.week	Minggu
+stats.month	Bulan
+stats.quarter	3 bulan
+stats.streak	Hari berturut-turut
+stats.prayersLogged	Salat tercatat
+stats.pagesRead	Halaman dibaca
+stats.prayersChart	Salat harian
+stats.quranChart	Bacaan harian
+stats.day	Hari
+stats.prayers	Salat
+stats.pages	Halaman
+stats.chartSummary	%ld dari %ld salat tercatat
+stats.pagesSummary	Total %ld halaman
+stats.insight	Ringkasan
+stats.insight.all	Setiap hari lengkap, masyaallah.
+stats.insight.start	Belum ada catatan. Mulailah dengan satu salat hari ini.
+stats.insight.some	%ld dari %ld hari lengkap. Setiap langkah berarti.
+stats.exportReport	Ekspor laporan
+stats.privacy	Angka-angka ini tetap di perangkat Anda.
+audio.skipped	Ayat %ld tidak dapat diputar, jadi pemutaran berlanjut.
+audio.basmala	Basmalah

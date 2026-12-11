@@ -1,0 +1,129 @@
+app.name	মিহরাব
+dhikr.subhan	সুবহানাল্লাহ
+dhikr.hamd	আলহামদুলিল্লাহ
+dhikr.takbir	আল্লাহু আকবার
+dhikr.tahlil	লা ইলাহা ইল্লাল্লাহ
+dhikr.istighfar	আস্তাগফিরুল্লাহ
+dhikr.istighfarTawbah	আস্তাগফিরুল্লাহ ওয়া আতুবু ইলাইহি
+dhikr.subhanBihamdihi	সুবহানাল্লাহি ওয়া বিহামদিহি
+dhikr.subhanAzim	সুবহানাল্লাহি ওয়া বিহামদিহি, সুবহানাল্লাহিল আজিম
+dhikr.tahlilFull	আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরিক নেই
+dhikr.hawqala	লা হাওলা ওয়া লা কুওয়াতা ইল্লা বিল্লাহ
+dhikr.salawat	নবী ﷺ-এর ওপর দরুদ
+dhikr.seq.afterPrayer	নামাজের পরের তাসবিহ
+dhikr.seq.beforeSleep	ঘুমের আগের তাসবিহ
+misbaha.material.amber	অ্যাম্বার
+misbaha.material.onyx	অনিক্স
+misbaha.material.turquoise	ফিরোজা
+misbaha.material.pearl	মুক্তা
+misbaha.material.olive	জলপাই কাঠ
+misbaha.material.lapis	লাপিস
+misbaha.stats	তাসবিহের পরিসংখ্যান
+misbaha.settings	তাসবিহের সেটিংস
+misbaha.resetConfirm	এই জিকিরের গণনা শূন্য করবেন?
+misbaha.step	ধাপ %ld/%ld
+misbaha.changeHint	অন্য জিকির বেছে নিতে দুবার ট্যাপ করুন
+misbaha.ofTarget	/%ld
+misbaha.a11yValue	%ld/%ld
+misbaha.a11yHint	গুনতে ওপরে, ফেরাতে নিচে সোয়াইপ করুন, বা যেকোনো জায়গায় ট্যাপ করুন
+misbaha.undo	ফেরান
+misbaha.choose	জিকির বেছে নিন
+misbaha.today	আজ
+misbaha.roundDone	সম্পন্ন: %@
+misbaha.sequences	ধারাবাহিক জিকির
+misbaha.adhkar	জিকির
+misbaha.recommended	সংখ্যা: %ld
+misbaha.addCustom	নিজস্ব জিকির
+misbaha.customText	জিকিরের পাঠ
+misbaha.custom	নিজস্ব জিকির
+misbaha.beads	দানা
+misbaha.haptics	প্রতি দানায় হ্যাপটিক
+misbaha.sound	দানার শব্দ
+misbaha.keepAwake	স্ক্রিন চালু রাখুন
+misbaha.showMeaning	অর্থ দেখান
+misbaha.widgetHint	অ্যাপ না খুলেই গুনতে হোম স্ক্রিনে তাসবিহ উইজেট যোগ করুন।
+misbaha.streak	টানা দিন
+misbaha.lifetime	সর্বমোট
+misbaha.last14	শেষ ১৪ দিন
+misbaha.privacy	এই সংখ্যাগুলো আপনার ডিভাইসেই থাকে।
+misbaha.start	শুরু করুন
+misbaha.heroValue	%@, আজ %ld
+worship.itemsCount	%ld জিকির
+qibla.view	দৃশ্য
+qibla.compassView	কম্পাস
+qibla.kaabaView	ত্রিমাত্রিক কাবা
+qibla.alignedHint	আপনি কিবলামুখী
+reader.theme	পড়ার থিম
+reader.theme.ivory	হাতির দাঁত
+reader.theme.night	রাত
+reader.theme.manuscript	পাণ্ডুলিপি
+reader.ayahs	আয়াত
+reader.surahHeader	সূরা %@, %ld আয়াত
+reader.juz	পারা %@
+intent.tasbeehCount.title	একটি জিকির গুনুন
+widget.tasbeeh.name	তাসবিহ
+widget.tasbeeh.description	হোম স্ক্রিন থেকে এক ট্যাপে জিকির গুনুন।
+widget.tasbeeh.tap	গুনতে ট্যাপ করুন
+more.tagline	আপনার নামাজের সময়, কুরআন ও জিকির, আপনার ডিভাইসে ব্যক্তিগত
+adhkar.waking	ঘুম থেকে জেগে
+duas.quranic	কুরআনের দোয়া
+duas.distress	দুশ্চিন্তা ও বিপদে
+duas.guidance	ইস্তিখারা
+duas.mosque	মসজিদে প্রবেশ ও বের হওয়া
+duas.nature	বৃষ্টির সময়
+duas.travel	সফর
+duas.fasting	রোজা
+sound.adhan.beautiful	আজান (মুক্ত রেকর্ডিং ১)
+sound.adhan.azeez	আজান — আকিব আজিজ
+sound.adhan.andrewler	আজান (মুক্ত রেকর্ডিং ২)
+adhan.nowPlaying	আজান বাজছে
+adhan.forPrayer	%@ এর আজান
+adhan.title	আজান
+adhan.stop	আজান থামান
+sources.adhan.name	আজানের রেকর্ডিং
+sources.adhan.detail	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), আকিব আজিজের “The Adhan” (CC0) এবং “Azan” (Andrewler, CC BY-SA 4.0)। ছাঁটা ও শব্দমাত্রা সমান করা; অভিযোজিত Andrewler রেকর্ডিং একই লাইসেন্সে শেয়ার করা।
+settings.privacy	গোপনীয়তা
+settings.analytics	বেনামি পরিসংখ্যান শেয়ার করুন
+settings.analytics.footer	ফিচারের ব্যবহার, সংস্করণ ও ডিভাইস নিয়ে দৈনিক বেনামি সারসংক্ষেপ; আপনার অবস্থান বা আপনি যা পড়েন বা লেখেন তা ছাড়া। এটি ডেভেলপারকে অ্যাপ উন্নত করতে সাহায্য করে এবং ক্র্যাশ রিপোর্ট পাঠায়। যেকোনো সময় বন্ধ করুন।
+legal.privacy.title	গোপনীয়তা নীতি
+legal.terms.title	ব্যবহারের শর্তাবলি
+legal.updated	সর্বশেষ হালনাগাদ: %@
+legal.englishNotice	এই নথি আরবি ও ইংরেজিতে আছে; ইংরেজি পাঠ দেখানো হচ্ছে।
+diag.title	ডায়াগনস্টিক ও সহায়তা
+diag.intro	অ্যাপ নিজেকে পরীক্ষা করে একটি কারিগরি রিপোর্ট তৈরি করে, যা ডেভেলপারকে সমস্যার কারণ খুঁজতে সাহায্য করে। আপনি «পাঠান» না চাপলে কিছুই পাঠানো হয় না।
+diag.health	অবস্থা পরীক্ষা
+diag.running	পরীক্ষা চলছে…
+diag.runAgain	আবার পরীক্ষা করুন
+diag.check.times	নামাজের সময়
+diag.check.notifications	বিজ্ঞপ্তি ও আজান
+diag.check.location	অবস্থান
+diag.check.content	কুরআনের বিষয়বস্তু
+diag.check.server	সার্ভার সংযোগ
+diag.check.storage	স্টোরেজ
+diag.check.crashes	ক্র্যাশ রিপোর্ট
+diag.detail.noLocation	এখনো কোনো শহর বেছে নেওয়া হয়নি
+diag.detail.polar	এই অক্ষাংশে কিছু সময় হিসাব করা যায় না; উচ্চ অক্ষাংশের নিয়ম বেছে নিন
+diag.detail.pending	%d টি বিজ্ঞপ্তি নির্ধারিত
+diag.detail.notifOff	বিজ্ঞপ্তির অনুমতি নেই বা কিছু নির্ধারিত নেই
+diag.detail.verified	পাঠ যাচাইকৃত
+diag.detail.unverified	পাঠ যাচাই করা যায়নি; অ্যাপ আবার ইনস্টল করুন
+diag.detail.latency	সংযুক্ত (%d মি.সে.)
+diag.detail.offline	সার্ভারে পৌঁছানো যাচ্ছে না; অফলাইন ফিচার চলছে
+diag.detail.lowDisk	খালি জায়গা কম; তিলাওয়াত ডাউনলোড ব্যর্থ হতে পারে
+diag.detail.noCrashes	কোনো ক্র্যাশ লিপিবদ্ধ নেই
+diag.detail.crashes	সিস্টেম থেকে %d টি রিপোর্ট
+diag.level.ok	ঠিক আছে
+diag.level.warning	সতর্কতা
+diag.level.problem	সমস্যা
+diag.noteTitle	সমস্যাটি লিখুন (ঐচ্ছিক)
+diag.notePlaceholder	উদাহরণ: আজ ফজরের আজান বাজেনি
+diag.noteFooter	ব্যক্তিগত তথ্য লিখবেন না। সম্ভব হলে সমস্যার ধাপগুলো লিখুন।
+diag.send	ডেভেলপারকে পাঠান
+diag.sentTitle	রিপোর্ট পৌঁছেছে
+diag.sentBody	এই রেফারেন্স নম্বরটি রেখে দিন এবং যোগাযোগের সময় উল্লেখ করুন।
+diag.export	রিপোর্ট ফাইল তৈরি করুন
+diag.shareFile	ফাইল শেয়ার করুন
+diag.privacyFooter	রিপোর্টে হিসাবের সেটিংস, আনুমানিক স্থানাঙ্কসহ শহর, অনুমতির অবস্থা ও কারিগরি লগ থাকে, এবং ৯০ দিন পর সার্ভার থেকে মুছে যায়। বিস্তারিত গোপনীয়তা নীতিতে।
+diag.showReport	রিপোর্টের বিষয়বস্তু দেখান
+diag.sendUnavailable	এখন পাঠানো যাচ্ছে না; এর বদলে ফাইল শেয়ার করুন।
+diag.sendFailed	পাঠানো যায়নি; সংযোগ দেখুন বা ফাইল শেয়ার করুন।

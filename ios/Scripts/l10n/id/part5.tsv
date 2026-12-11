@@ -1,0 +1,126 @@
+announcements.title	Pengumuman
+announcements.empty	Tidak ada pengumuman
+announcements.emptyBody	Berita aplikasi dan pembaruan penting akan muncul di sini.
+assistant.title	Asisten
+assistant.disclaimer	Asisten menjelaskan dan merangkum; asisten tidak memberi fatwa. Ayat dicocokkan dengan mushaf di aplikasi, dan hadis hanya ditampilkan bila ditemukan di sumber terverifikasi. Untuk hukum, tanyakan kepada ulama yang kompeten.
+assistant.placeholder	Tulis pertanyaan Anda
+assistant.send	Kirim
+assistant.clear	Hapus percakapan
+assistant.generatedLabel	Penjelasan buatan AI
+assistant.verifiedSource	Terverifikasi
+assistant.unverifiedSource	Belum terverifikasi, jangan dijadikan pegangan
+assistant.grade	Derajat: %@
+assistant.openInMushaf	Buka di mushaf
+assistant.referToScholar	Pertanyaan ini memerlukan ulama yang kompeten. Sebaiknya tanyakan langsung kepadanya.
+assistant.error	Asisten tidak dapat dihubungi. Coba lagi.
+assistant.rateLimited	Anda mencapai batas pertanyaan untuk saat ini. Coba lagi sebentar lagi.
+assistant.unavailable.title	Asisten sedang tidak tersedia
+assistant.unavailable.body	Bagian lain aplikasi tetap berfungsi penuh tanpanya.
+help.title	Bantuan
+help.q1	Mengapa waktunya berbeda dengan masjid setempat?
+help.q1.a	Lembaga memakai metode serta sudut Subuh dan Isya yang berbeda. Pilih metode setempat di pengaturan salat, dan sesuaikan setiap salat dalam menit bila perlu.
+help.q2	Mengapa azan lengkap tidak diputar?
+help.q2.a	iOS membatasi suara notifikasi hingga 30 detik. Azan lengkap diputar di dalam aplikasi; suara pendek diputar saat aplikasi tertutup.
+help.q3	Mengapa notifikasi berhenti?
+help.q3.a	iOS hanya mengizinkan sejumlah notifikasi terjadwal, jadi notifikasi direncanakan beberapa hari ke depan. Buka aplikasi setiap beberapa hari untuk memperbaruinya.
+help.q4	Kompas tampak salah. Apa yang bisa saya lakukan?
+help.q4.a	Jauhi logam, magnet, dan casing bermagnet, lalu gerakkan ponsel membentuk angka 8 untuk kalibrasi.
+help.q5	Apakah aplikasi berfungsi tanpa internet?
+help.q5.a	Ya. Waktu salat, kiblat, teks Al-Qur'an, dan zikir berfungsi tanpa internet. Murotal dan terjemahan berfungsi luring setelah diunduh.
+help.q6	Di mana data saya disimpan?
+help.q6.a	Hanya di perangkat Anda, dan di iCloud Anda sendiri jika sinkronisasi diaktifkan. Tidak ada yang dijual dan Anda tidak dilacak.
+more.version	Versi
+sources.title	Sumber dan lisensi
+sources.intro	Setiap teks keagamaan di aplikasi berasal dari sumber yang disebutkan, tanpa kami tulis atau ubah.
+sources.database	Basis data konten
+sources.versionRetrieved	Versi %@ · diambil %@
+sources.contentVersion	Versi konten: %@
+sources.other	Sumber lain
+sources.translations.name	Terjemahan dan tafsir: QuranEnc.com
+sources.translations.detail	Ensiklopedia Al-Qur'an Al-Karim, dengan penerbit dan versi tiap terjemahan.
+sources.hadith.name	Hadis: HadeethEnc.com
+sources.hadith.detail	Ensiklopedia Hadis Nabi Terjemahan, dengan derajat dan sumbernya.
+sources.adhkar.name	Zikir dan doa
+sources.adhkar.detail	Dari Hisnul Muslim dan kitab-kitab hadis, dengan rujukan di bawah masing-masing.
+sources.recitations.name	Murotal
+sources.recitations.detail	Audio per ayat dari sumber yang tercantum untuk setiap qari.
+sources.prayer.name	Perhitungan waktu salat
+sources.prayer.detail	Persamaan astronomi standar dengan metode lembaga yang diakui.
+sources.font.name	Huruf
+sources.font.detail	Huruf Amiri Quran di bawah SIL Open Font License.
+sources.cities.name	Kota
+sources.cities.detail	Data GeoNames di bawah CC BY 4.0.
+sources.reportError	Laporkan kesalahan konten
+intent.noLocation	Atur lokasi Anda di Mihrab terlebih dahulu.
+intent.nextPrayer.title	Salat berikutnya
+intent.nextPrayer.description	Memberi tahu salat berikutnya, waktunya, dan sisa waktunya.
+intent.nextPrayer.short	Salat berikutnya
+intent.nextPrayer.answer	Salat berikutnya adalah %@ pukul %@, dalam %@.
+intent.todayTimes.title	Waktu salat hari ini
+intent.todayTimes.description	Membacakan waktu salat hari ini.
+intent.todayTimes.short	Waktu hari ini
+intent.qibla.title	Arah kiblat
+intent.qibla.short	Kiblat
+intent.tasbeeh.title	Buka tasbih
+intent.tasbeeh.short	Tasbih
+intent.adhkar.title	Buka zikir
+intent.adhkar.short	Zikir
+intent.adhkarTime	Waktu zikir
+intent.surah.title	Buka surah
+intent.surahNumber	Nomor surah
+intent.continueReading.title	Lanjutkan membaca
+intent.continueReading.short	Lanjutkan membaca
+widget.next	Berikutnya
+widget.noLocation	Buka aplikasi dan atur lokasi Anda
+widget.next.name	Salat berikutnya
+widget.next.description	Salat berikutnya dan hitung mundurnya.
+widget.today.name	Waktu hari ini
+widget.today.description	Semua waktu hari ini dengan salat berikutnya disorot.
+widget.progress.name	Salat hari ini
+widget.progress.description	Salat yang sudah Anda catat hari ini.
+widget.progress.label	Hari ini
+widget.progress.a11y	%ld dari 5 salat tercatat hari ini
+widget.ayah.name	Ayat hari ini
+widget.ayah.description	Satu ayat Al-Qur'an setiap hari.
+widget.ayah.openApp	Buka aplikasi untuk memasang Al-Qur'an
+watch.openPhone	Buka Mihrab di iPhone untuk menyinkronkan lokasi Anda.
+watch.noCompass	Jam ini tidak memiliki kompas; arah dihitung dari utara sejati.
+zakat.title	Kalkulator zakat
+zakat.intro	Masukkan harta yang Anda miliki sekarang. Harga Anda masukkan sendiri; tidak ada yang diambil otomatis.
+zakat.currency	Mata uang
+zakat.prices	Harga
+zakat.goldPrice	Harga 1 g emas (24k)
+zakat.silverPrice	Harga 1 g perak
+zakat.gramUnit	per gram
+zakat.pricesNote	Gunakan harga hari ini dari toko emas atau sumber tepercaya.
+zakat.nisabBasis	Dasar nisab
+zakat.nisab.gold	Emas (85 g)
+zakat.nisab.silver	Perak (595 g)
+zakat.assets	Harta
+zakat.cash	Uang tunai
+zakat.bank	Saldo bank
+zakat.goldGrams	Emas (gram)
+zakat.silverGrams	Perak (gram)
+zakat.trade	Barang dagangan
+zakat.receivables	Piutang yang diharapkan tertagih
+zakat.liabilities	Kewajiban
+zakat.debts	Utang jatuh tempo
+zakat.hawl	Nisab telah mencapai satu tahun hijriah
+zakat.noHawl	Zakat belum wajib sampai nisab mencapai satu tahun hijriah.
+zakat.result	Hasil
+zakat.total	Harta bersih
+zakat.nisab	Nisab
+zakat.enterPrice	Masukkan harga
+zakat.needPrice	Masukkan harga emas atau perak untuk menghitung nisab.
+zakat.due	Zakat wajib (2,5 persen)
+zakat.belowNisab	Harta Anda di bawah nisab, jadi tidak wajib zakat.
+zakat.disclaimer	Perkiraan untuk kasus umum. Untuk harta yang rumit seperti saham, properti, atau usaha, tanyakan kepada ulama.
+zakat.fitr.title	Zakat Fitrah
+zakat.fitr.intro	Satu sha' makanan pokok setempat per orang, diperkirakan sekitar 3 kg beras.
+zakat.fitr.people	Jumlah orang: %ld
+zakat.fitr.amount	Jumlah
+zakat.fitr.kg	%.1f kg
+zakat.fitr.price	Harga per kg
+zakat.fitr.cost	Perkiraan biaya
+zakat.fitr.timing	Tunaikan sebelum salat Id; satu atau dua hari sebelumnya juga boleh.
+zakat.fitr.note	Ukuran dan pembayaran dengan uang berbeda antarmazhab; ikuti kebiasaan setempat.

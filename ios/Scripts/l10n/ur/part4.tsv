@@ -1,0 +1,155 @@
+quran.continue	پڑھنا جاری رکھیں
+quran.positionDetail	%@ · آیت %ld · صفحہ %ld
+quran.browse	فہرست
+quran.surahs	سورتیں
+quran.juz	پارے
+quran.pages	صفحات
+quran.bookmarks	نشانیاں
+quran.juzNumber	پارہ %ld
+quran.pageNumber	صفحہ %ld
+quran.noBookmarks	ابھی کوئی نشانی نہیں۔ نشانی لگانے کے لیے کسی آیت پر ٹیپ کریں۔
+quran.searchPrompt	قرآن میں تلاش کریں
+quran.noResults	کوئی نتیجہ نہیں
+quran.resultsCount	%ld نتائج
+quran.surahDetail	%@ · %ld آیات
+quran.meccan	مکی
+quran.medinan	مدنی
+quran.translations	تراجم اور تفاسیر
+quran.downloads	آف لائن تلاوتیں
+quran.settings	پڑھنے کی ترتیبات
+quran.listen	سنیں
+quran.ayahActions	آیت %@
+quran.ayahActionsShort	آیت کے اختیارات
+quran.ayahHint	آیت کے اختیارات کے لیے دو بار ٹیپ کریں
+quran.ayahNumber	آیت %ld
+quran.playFromHere	یہاں سے چلائیں
+quran.repeatAyah	حفظ کے لیے آیت دہرائیں
+quran.addBookmark	نشانی لگائیں
+quran.tafsirAndTranslation	تفسیر اور ترجمہ
+quran.basmala	اللہ کے نام سے جو بڑا مہربان، نہایت رحم والا ہے
+quran.previousSurah	پچھلی سورت
+quran.nextSurah	اگلی سورت
+quran.previousPage	پچھلا صفحہ
+quran.nextPage	اگلا صفحہ
+quran.sajda	سجدہ
+quran.noTranslations	کوئی ترجمہ یا تفسیر ڈاؤن لوڈ نہیں ہوئی۔
+quran.getTranslations	ترجمہ یا تفسیر ڈاؤن لوڈ کریں
+quran.quranEncCredit	ماخذ: QuranEnc.com · ورژن %@
+quran.text	متن
+quran.script	رسم الخط
+quran.script.uthmani	عثمانی
+quran.script.simple	سادہ
+quran.fontSize	فونٹ کا سائز
+quran.nightMode	رات کا موڈ
+quran.translationUnderAyah	ہر آیت کے نیچے ترجمہ
+quran.translation	ترجمہ
+quran.recitation	تلاوت
+quran.reciter	قاری
+quran.dailyGoal	روزانہ ہدف
+quran.pagesPerDay	روزانہ %ld صفحات
+quran.quranEncAbout	تراجم اور تفاسیر QuranEnc.com سے ہیں اور بغیر تبدیلی کے ڈاؤن لوڈ ہوتی ہیں۔
+quran.quranEncTerms	QuranEnc کی شرائط کے مطابق: ناشر، ماخذ اور ورژن کا ذکر کیا جاتا ہے، متن میں تبدیلی نہیں کی جاتی، اور نیا ورژن آنے پر اپ ڈیٹ ہوتا ہے۔
+quran.installed	انسٹال شدہ
+quran.available	دستیاب
+quran.language	زبان
+quran.versionLabel	ورژن %@
+quran.update	اپ ڈیٹ
+quran.downloadNamed	%@ ڈاؤن لوڈ کریں
+quran.downloadFailed	%@ مکمل ڈاؤن لوڈ نہیں ہو سکا؛ کوئی ادھوری نقل نہیں رکھی گئی۔
+quran.storageUsed	استعمال شدہ جگہ
+quran.reciterLicenseNote	تلاوتیں ماخذ کے صفحے پر درج ماخذ سے چلتی ہیں۔ تجارتی اجرا سے پہلے اشاعت کی اجازت کی تصدیق کریں۔
+quran.downloaded	ڈاؤن لوڈ شدہ
+quran.deleteReciterDownloads	اس قاری کے ڈاؤن لوڈ حذف کریں
+audio.previous	پچھلی آیت
+audio.next	اگلی آیت
+audio.play	چلائیں
+audio.pause	روکیں
+audio.stop	بند کریں
+audio.speed	رفتار
+audio.verseRepeat	ہر آیت دہرائیں
+audio.rangeRepeat	حصہ دہرائیں
+audio.sleepTimer	نیند کا ٹائمر
+audio.off	بند
+audio.minutes	%ld منٹ
+audio.options	چلانے کے اختیارات
+audio.error	تلاوت نہیں چل سکی۔ رابطہ چیک کریں یا سورت ڈاؤن لوڈ کریں۔
+khatma.title	ختمِ قرآن
+khatma.new	نیا ختم
+khatma.emptyTitle	ختم شروع کریں
+khatma.emptyBody	دنوں کی تعداد منتخب کریں؛ صفحات ان میں تقسیم ہو کر آپ کے لیے درج ہوتے رہیں گے۔
+khatma.completed	مکمل
+khatma.status	صفحہ %ld از %ld · روزانہ %ld صفحات
+khatma.onTrack	آپ منصوبے کے مطابق ہیں
+khatma.behind	منصوبے سے %ld صفحات پیچھے۔ کوئی بات نہیں، اپنی رفتار سے جاری رکھیں۔
+khatma.continue	جاری رکھیں
+khatma.adjustPage	موجودہ صفحہ
+khatma.name	نام (اختیاری)
+khatma.days	%ld دنوں میں
+khatma.startPage	صفحہ %ld سے آغاز
+khatma.ramadanPlan	رمضان کا ختم
+khatma.preview	روزانہ %ld صفحات
+khatma.preview.prayers	ہر نماز کے بعد تقریباً %ld صفحات
+adhkar.morning	صبح کے اذکار
+adhkar.evening	شام کے اذکار
+adhkar.sleep	سونے سے پہلے
+adhkar.afterPrayer	نماز کے بعد
+adhkar.progress	%ld از %ld مکمل
+adhkar.counterA11y	شمار %ld از %ld
+adhkar.counterHint	شمار کے لیے دو بار ٹیپ کریں
+adhkar.quranUnavailable	آیت کا متن ابھی انسٹال نہیں (سورت %ld، آیت %ld)۔
+worship.adhkar	اذکار
+worship.duas	دعائیں
+worship.tools	اوزار
+worship.tracking	ریکارڈ
+worship.trackingPrivacy	ریکارڈ رکھنا اختیاری اور نجی ہے۔ یہ کبھی کسی سے شیئر یا موازنہ نہیں ہوتا۔
+worship.reviewNotice	اذکار کے متون ہر ایک کے نیچے درج مآخذ سے لیے گئے ہیں اور اجرا سے پہلے علمی نظرثانی میں ہیں۔
+tasbeeh.title	تسبیح
+tasbeeh.phrase	ذکر
+tasbeeh.target	ہدف
+tasbeeh.noTarget	کوئی ہدف نہیں
+tasbeeh.rounds	%ld چکر، ہر چکر %ld
+tasbeeh.a11yCount	%@، شمار %ld
+tasbeeh.a11yCountShort	شمار %ld
+tasbeeh.a11yHint	شمار کے لیے دو بار ٹیپ کریں
+tasbeeh.tap	شمار
+tasbeeh.addGoal	روزانہ ہدف
+tasbeeh.goals	میرے اہداف
+tasbeeh.dailyTarget	روزانہ ہدف: %ld
+tasbeeh.goalLine	%@: %ld از %ld
+trackers.title	عبادات کا ریکارڈ
+trackers.enable	ریکارڈ آن کریں
+trackers.day	دن
+trackers.prayers	نمازیں
+trackers.voluntary	نفل نمازیں
+trackers.fasting	روزہ
+trackers.fast	روزہ دار
+trackers.notFasting	روزہ نہیں
+trackers.quran	قرآن
+trackers.pagesRead	پڑھے گئے صفحات
+trackers.addPage	صفحہ شامل کریں
+trackers.notLogged	درج نہیں
+trackers.clear	صاف کریں
+trackers.rakahs	%ld رکعات
+stats.title	اعداد و شمار
+stats.range	مدت
+stats.week	ہفتہ
+stats.month	مہینہ
+stats.quarter	3 ماہ
+stats.streak	لگاتار دن
+stats.prayersLogged	درج شدہ نمازیں
+stats.pagesRead	پڑھے گئے صفحات
+stats.prayersChart	روزانہ نمازیں
+stats.quranChart	روزانہ تلاوت
+stats.day	دن
+stats.prayers	نمازیں
+stats.pages	صفحات
+stats.chartSummary	%ld از %ld نمازیں درج
+stats.pagesSummary	کل %ld صفحات
+stats.insight	جائزہ
+stats.insight.all	ہر دن مکمل، ماشاءاللہ۔
+stats.insight.start	ابھی کوئی ریکارڈ نہیں۔ آج ایک نماز سے شروع کریں۔
+stats.insight.some	%ld از %ld دن مکمل۔ ہر قدم اہم ہے۔
+stats.exportReport	رپورٹ برآمد کریں
+stats.privacy	یہ اعداد آپ کے آلے پر رہتے ہیں۔
+audio.skipped	آیت %ld نہیں چل سکی، اس لیے تلاوت آگے بڑھ گئی۔
+audio.basmala	بسملہ

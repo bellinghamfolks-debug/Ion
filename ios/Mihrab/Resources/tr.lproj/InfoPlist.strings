@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Mihrab";
+"NSLocationWhenInUseUsageDescription" = "Mihrab, namaz vakitlerini ve kıble yönünü yalnızca cihazınızda hesaplamak için konumunuzu kullanır. Konumunuz hiçbir zaman bir sunucuya gönderilmez.";
+"NSMotionUsageDescription" = "Mihrab, kıble ekranında pusulayı sabitlemek ve manyetik paraziti algılamak için hareket sensörlerini kullanır.";

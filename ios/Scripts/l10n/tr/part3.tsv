@@ -1,0 +1,111 @@
+notifications.title	Bildirimler
+notifications.denied	Bu uygulamanın bildirimleri Ayarlar'da kapalı.
+notifications.openSettings	Ayarlar'ı aç
+notifications.prayers	Namazlar
+notifications.iosLimit	iOS en fazla 64 zamanlanmış bildirime izin verir; bu yüzden önümüzdeki günler zamanlanır ve uygulamayı her açtığınızda yenilenir. Bildirim sesleri 30 saniyeyle sınırlıdır.
+notifications.worship	İbadet
+notifications.jumuah	Cuma hatırlatması
+notifications.kahf	Cuma günü Kehf suresi
+notifications.morningAdhkar	Sabah zikirleri
+notifications.eveningAdhkar	Akşam zikirleri
+notifications.lastThird	Gecenin son üçte biri
+notifications.recommendedFasts	Müstehap oruç günleri
+notifications.mondayThursday	Pazartesi ve perşembe oruçları
+notifications.ramadan	Ramazan
+notifications.suhoor	Sahur
+notifications.taraweeh	Teravih
+notifications.qadr	Son on gecenin tek geceleri
+notifications.minutes	%ld dk
+notifications.pendingCount	Şu an zamanlanmış: %ld
+notifications.enabled	Açık
+notifications.sound	Ses
+notifications.soundFooter	Bildirim ezanın ilk 29 saniyesini çalar (iOS sınırı); açtığınızda ezanın tamamı çalar. Kayıtlar Wikimedia Commons'tan, özgür lisanslıdır.
+notifications.preReminder	Önceden hatırlat
+notif.adhan.title	%@ vakti girdi
+notif.adhan.body	%@ · %@
+notif.sunrise.title	Güneş
+notif.sunrise.body	Sabah namazının vakti çıktı.
+notif.pre.title	%@ yaklaşıyor
+notif.pre.body	%ld dakika sonra
+notif.jumuah.title	Cuma
+notif.jumuah.body	Cuma namazı hatırlatması.
+notif.kahf.title	Kehf suresi
+notif.kahf.body	Bugün Kehf suresini okuma hatırlatması.
+notif.morning.title	Sabah zikirleri
+notif.morning.body	Sabah zikirleriniz hazır.
+notif.evening.title	Akşam zikirleri
+notif.evening.body	Akşam zikirleriniz hazır.
+notif.suhoor.title	Sahur
+notif.suhoor.body	Sahur %ld dakika sonra bitiyor.
+notif.taraweeh.title	Teravih
+notif.taraweeh.body	Teravih hatırlatması.
+notif.lastThird.title	Gecenin son üçte biri
+notif.lastThird.body	Gecenin son üçte biri başladı.
+notif.fast.title	Yarın oruç
+notif.fast.body	Yarın %@.
+notif.fast.mondayThursday	Yarın müstehap bir oruç günü.
+notif.qadr.title	Tek gece
+notif.qadr.body	Bu gece son on gecenin tek gecelerinden biri.
+notif.refresh.title	Bildirimleri yenilemek için Mihrab'ı açın
+notif.refresh.body	Zamanlanmış bildirimler bitti. Önümüzdeki günleri zamanlamak için uygulamayı açın.
+sound.system	Sistem sesi
+sound.chime	Mihrab zili
+sound.silent	Sessiz
+qibla.title	Kıble
+qibla.compass	Kıble pusulası
+qibla.aligned	Kıbleye dönüksünüz
+qibla.turnRight	%ld derece sağa dönün
+qibla.turnLeft	%ld derece sola dönün
+qibla.turnDegrees	%ld derece dönün
+qibla.bearing	Kuzeyden açı
+qibla.bearingFromNorth	Kıble kuzeyden %ld° açıda
+qibla.degrees	%.1f°
+qibla.distance	Kâbe'ye uzaklık
+qibla.north	Kuzey
+qibla.trueNorth	Coğrafi kuzey
+qibla.magneticNorth	Manyetik kuzey
+qibla.audioGuidance	Sesli yönlendirme
+qibla.tips	Cihazı düz tutun; metal, mıknatıs ve elektronik cihazlardan uzak durun.
+qibla.interference	Yakında manyetik parazit var; ölçüm hatalı olabilir.
+qibla.calibrate	Pusulayı ayarlamak için cihazı 8 çizer gibi hareket ettirin.
+qibla.noCompass.title	Pusula yok
+qibla.noCompass.body	Bu cihazda pusula yok. Kıble yönü kuzeyden derece olarak gösterilir.
+calendar.title	Hicri takvim
+calendar.previousMonth	Önceki ay
+calendar.nextMonth	Sonraki ay
+calendar.occasions	Önemli günler
+calendar.today	bugün
+calendar.adjustmentNote	Tarihler Ümmü'l-Kura takvimini izler ve ülkenizin duyurusundan bir gün farklı olabilir.
+calendar.adjust	Hicri tarihi düzelt
+calendar.type	Tarih türü
+calendar.gregorian	Miladi
+calendar.hijri	Hicri
+ramadan.title	Ramazan
+ramadan.day	Ramazan'ın %ld. günü
+ramadan.dayOf	Gün %ld / %ld
+ramadan.iftarAt	İftar %@
+ramadan.imsakAt	İmsak %@
+ramadan.open	Ramazan paneli
+ramadan.suhoorEnds	Sahur bitişi
+ramadan.iftar	İftar
+ramadan.untilSuhoorEnds	Sahurun bitmesine
+ramadan.untilIftar	İftara
+ramadan.today	Bugün
+ramadan.fastingToday	Bugün oruçlu
+ramadan.oddNightTonight	Bu gece tek gece
+ramadan.countdownTitle	Gelecek Ramazan
+ramadan.daysUntil	%ld gün sonra
+ramadan.dateNote	Tarih Ümmü'l-Kura'ya göre tahminidir; resmî hilal gözlemi belirleyicidir.
+ramadan.timetable	Ramazan imsakiyesi
+ramadan.rowA11y	Gün %ld: İmsak %@, Sabah %@, Akşam %@
+ramadan.tools	Ramazan araçları
+ramadan.khatma	Ramazan hatmi
+ramadan.duas	Oruç duaları
+ramadan.lastTen	Son on gece
+ramadan.lastTen.body	Kadir Gecesi Ramazan'ın son on gecesindedir, büyük ihtimalle tek gecelerden biridir. Her gece bir önceki günün gün batımıyla başlar.
+ramadan.oddNights	Tek geceler
+ramadan.nightNumber	%ld. gece
+ramadan.qadrDua	Kadir Gecesi duası
+ramadan.qadrSource	"Allah'ım, sen affedicisin, affetmeyi seversin; beni affet." Tirmizî ve İbn Mâce rivayet etmiştir.
+ramadan.eid	Bayram
+ramadan.eidNote	Bayram tarihi tahminidir; Şevval hilalinin gözlemi belirleyicidir.

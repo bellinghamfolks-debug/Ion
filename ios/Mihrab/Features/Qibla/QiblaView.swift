@@ -25,6 +25,7 @@ struct QiblaView: View {
         }
         .background(QiblaBackground())
         .navigationTitle("qibla.title")
+        .trackScreen("qibla")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)

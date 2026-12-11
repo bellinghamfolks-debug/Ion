@@ -1,0 +1,126 @@
+announcements.title	اطلاعیه‌ها
+announcements.empty	اطلاعیه‌ای نیست
+announcements.emptyBody	خبرهای برنامه و به‌روزرسانی‌های مهم اینجا نمایش داده می‌شود.
+assistant.title	دستیار
+assistant.disclaimer	دستیار توضیح می‌دهد و خلاصه می‌کند؛ فتوا نمی‌دهد. آیات با مصحف برنامه سنجیده می‌شوند و احادیث فقط وقتی نمایش داده می‌شوند که در منبعی معتبر یافت شوند. برای احکام از عالمی صاحب‌صلاحیت بپرسید.
+assistant.placeholder	پرسش خود را بنویسید
+assistant.send	ارسال
+assistant.clear	پاک کردن گفت‌وگو
+assistant.generatedLabel	توضیح تولیدشده با هوش مصنوعی
+assistant.verifiedSource	تأییدشده
+assistant.unverifiedSource	تأیید نشده، به آن تکیه نکنید
+assistant.grade	درجه: %@
+assistant.openInMushaf	باز کردن در مصحف
+assistant.referToScholar	این پرسش به عالمی صاحب‌صلاحیت نیاز دارد. بهتر است مستقیم از او بپرسید.
+assistant.error	دسترسی به دستیار ممکن نشد. دوباره تلاش کنید.
+assistant.rateLimited	فعلاً به سقف پرسش‌ها رسیده‌اید. کمی بعد دوباره تلاش کنید.
+assistant.unavailable.title	دستیار اکنون در دسترس نیست
+assistant.unavailable.body	بقیهٔ برنامه بدون آن به‌طور کامل کار می‌کند.
+help.title	راهنما
+help.q1	چرا اوقات با مسجد محل من فرق دارد؟
+help.q1.a	نهادها روش‌ها و زاویه‌های متفاوتی برای صبح و عشا به کار می‌برند. در تنظیمات نماز روش محلی خود را انتخاب کنید و در صورت نیاز هر نماز را به دقیقه تنظیم کنید.
+help.q2	چرا اذان کامل پخش نمی‌شود؟
+help.q2.a	iOS صدای اعلان را به ۳۰ ثانیه محدود می‌کند. اذان کامل درون برنامه پخش می‌شود؛ وقتی برنامه بسته است صدای کوتاهی پخش می‌شود.
+help.q3	چرا اعلان‌ها متوقف شدند؟
+help.q3.a	iOS تعداد محدودی اعلان زمان‌بندی‌شده را مجاز می‌داند، پس برای چند روز آینده برنامه‌ریزی می‌شوند. برای تازه کردن، هر چند روز برنامه را باز کنید.
+help.q4	قطب‌نما نادرست به نظر می‌رسد. چه کنم؟
+help.q4.a	از فلز، آهن‌ربا و قاب‌های مغناطیسی دور شوید، سپس گوشی را به شکل عدد ۸ حرکت دهید تا تنظیم شود.
+help.q5	آیا برنامه بدون اینترنت کار می‌کند؟
+help.q5.a	بله. اوقات نماز، قبله، متن قرآن و اذکار بدون اینترنت کار می‌کنند. تلاوت‌ها و ترجمه‌ها پس از دریافت، آفلاین کار می‌کنند.
+help.q6	داده‌های من کجا ذخیره می‌شود؟
+help.q6.a	فقط روی دستگاه شما، و اگر همگام‌سازی را روشن کنید در iCloud خودتان. چیزی فروخته نمی‌شود و ردیابی نمی‌شوید.
+more.version	نسخه
+sources.title	منابع و مجوزها
+sources.intro	هر متن دینی در برنامه از منبعی نام‌برده آمده است، بی‌آنکه ما آن را نوشته یا تغییر داده باشیم.
+sources.database	پایگاه دادهٔ محتوا
+sources.versionRetrieved	نسخهٔ %@ · دریافت‌شده در %@
+sources.contentVersion	نسخهٔ محتوا: %@
+sources.other	منابع دیگر
+sources.translations.name	ترجمه‌ها و تفسیرها: QuranEnc.com
+sources.translations.detail	دانشنامهٔ قرآن کریم، با ناشر و نسخهٔ هر ترجمه.
+sources.hadith.name	احادیث: HadeethEnc.com
+sources.hadith.detail	دانشنامهٔ احادیث نبوی ترجمه‌شده، با درجه و منبع.
+sources.adhkar.name	اذکار و دعاها
+sources.adhkar.detail	از حصن المسلم و کتاب‌های حدیث، با ارجاع زیر هر کدام.
+sources.recitations.name	تلاوت‌ها
+sources.recitations.detail	صدای آیه‌به‌آیه از منبعی که برای هر قاری ذکر شده است.
+sources.prayer.name	محاسبهٔ اوقات نماز
+sources.prayer.detail	معادلات استاندارد نجومی با روش‌های نهادهای شناخته‌شده.
+sources.font.name	قلم‌ها
+sources.font.detail	قلم Amiri Quran با مجوز SIL Open Font License.
+sources.cities.name	شهرها
+sources.cities.detail	داده‌های GeoNames با مجوز CC BY 4.0.
+sources.reportError	گزارش خطای محتوا
+intent.noLocation	ابتدا موقعیت خود را در محراب تعیین کنید.
+intent.nextPrayer.title	نماز بعدی
+intent.nextPrayer.description	نماز بعدی، وقت آن و زمان باقی‌مانده را می‌گوید.
+intent.nextPrayer.short	نماز بعدی
+intent.nextPrayer.answer	نماز بعدی %@ است، ساعت %@، تا %@ دیگر.
+intent.todayTimes.title	اوقات نماز امروز
+intent.todayTimes.description	اوقات نماز امروز را می‌خواند.
+intent.todayTimes.short	اوقات امروز
+intent.qibla.title	جهت قبله
+intent.qibla.short	قبله
+intent.tasbeeh.title	باز کردن تسبیح
+intent.tasbeeh.short	تسبیح
+intent.adhkar.title	باز کردن اذکار
+intent.adhkar.short	اذکار
+intent.adhkarTime	وقت اذکار
+intent.surah.title	باز کردن سوره
+intent.surahNumber	شمارهٔ سوره
+intent.continueReading.title	ادامهٔ خواندن
+intent.continueReading.short	ادامهٔ خواندن
+widget.next	بعدی
+widget.noLocation	برنامه را باز کنید و موقعیت خود را تعیین کنید
+widget.next.name	نماز بعدی
+widget.next.description	نماز بعدی و شمارش معکوس آن.
+widget.today.name	اوقات امروز
+widget.today.description	همهٔ اوقات امروز با برجسته شدن وقت بعدی.
+widget.progress.name	نمازهای امروز
+widget.progress.description	نمازهایی که امروز ثبت کرده‌اید.
+widget.progress.label	امروز
+widget.progress.a11y	امروز %ld از ۵ نماز ثبت شده
+widget.ayah.name	آیهٔ روز
+widget.ayah.description	هر روز یک آیه از قرآن.
+widget.ayah.openApp	برای نصب قرآن برنامه را باز کنید
+watch.openPhone	برای همگام‌سازی موقعیت، محراب را در iPhone باز کنید.
+watch.noCompass	این ساعت قطب‌نما ندارد؛ جهت نسبت به شمال حقیقی است.
+zakat.title	محاسبه‌گر زکات
+zakat.intro	آنچه اکنون دارید را وارد کنید. قیمت‌ها را خودتان وارد می‌کنید؛ چیزی خودکار دریافت نمی‌شود.
+zakat.currency	واحد پول
+zakat.prices	قیمت‌ها
+zakat.goldPrice	قیمت ۱ گرم طلا (۲۴ عیار)
+zakat.silverPrice	قیمت ۱ گرم نقره
+zakat.gramUnit	هر گرم
+zakat.pricesNote	قیمت امروز را از طلافروش یا منبعی مطمئن بگیرید.
+zakat.nisabBasis	مبنای نصاب
+zakat.nisab.gold	طلا (۸۵ گرم)
+zakat.nisab.silver	نقره (۵۹۵ گرم)
+zakat.assets	دارایی‌ها
+zakat.cash	پول نقد
+zakat.bank	موجودی بانکی
+zakat.goldGrams	طلا (گرم)
+zakat.silverGrams	نقره (گرم)
+zakat.trade	کالای تجاری
+zakat.receivables	طلب‌هایی که انتظار وصولشان را دارید
+zakat.liabilities	بدهی‌ها
+zakat.debts	بدهی‌های سررسیده
+zakat.hawl	یک سال قمری بر نصاب گذشته است
+zakat.noHawl	تا یک سال قمری بر نصاب نگذرد، زکات واجب نیست.
+zakat.result	نتیجه
+zakat.total	دارایی خالص
+zakat.nisab	نصاب
+zakat.enterPrice	قیمت را وارد کنید
+zakat.needPrice	برای محاسبهٔ نصاب، قیمت طلا یا نقره را وارد کنید.
+zakat.due	زکات واجب (۲٫۵ درصد)
+zakat.belowNisab	دارایی شما کمتر از نصاب است، پس زکات واجب نیست.
+zakat.disclaimer	برآوردی برای موارد رایج. برای دارایی‌های پیچیده مانند سهام، ملک یا کسب‌وکار با عالمی مشورت کنید.
+zakat.fitr.title	زکات فطره
+zakat.fitr.intro	یک صاع از خوراک اصلی محل برای هر نفر، حدود ۳ کیلوگرم برنج.
+zakat.fitr.people	تعداد افراد: %ld
+zakat.fitr.amount	مقدار
+zakat.fitr.kg	%.1f کیلوگرم
+zakat.fitr.price	قیمت هر کیلوگرم
+zakat.fitr.cost	هزینهٔ تقریبی
+zakat.fitr.timing	پیش از نماز عید بپردازید؛ یکی دو روز زودتر هم رواست.
+zakat.fitr.note	مقدار و پرداخت نقدی میان مذاهب متفاوت است؛ از عرف محل پیروی کنید.

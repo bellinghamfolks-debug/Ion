@@ -89,28 +89,3 @@ final class LiveActivityService {
         #endif
     }
 }
-
-/// Opt-in diagnostics: MetricKit crash and hang reports, sent without any personal data.
-final class DiagnosticsService: NSObject, MXMetricManagerSubscriber, @unchecked Sendable {
-    static let shared = DiagnosticsService()
-    static let optInKey = "diagnostics.optIn"
-
-    var isOptedIn: Bool {
-        get { UserDefaults.standard.bool(forKey: Self.optInKey) }
-        set { UserDefaults.standard.set(newValue, forKey: Self.optInKey) }
-    }
-
-    func start() { MXMetricManager.shared.add(self) }
-
-    func didReceive(_ payloads: [MXDiagnosticPayload]) {
-        guard isOptedIn, let api = APIClient() else { return }
-        for payload in payloads {
-            struct Body: Encodable { let appVersion: String; let os: String; let kind: String; let report: String }
-            struct OK: Decodable { let ok: Bool }
-            let json = String(data: payload.jsonRepresentation(), encoding: .utf8) ?? ""
-            let body = Body(appVersion: AppConfig.appVersion, os: ProcessInfo.processInfo.operatingSystemVersionString,
-                            kind: "metrickit-diagnostic", report: String(json.prefix(200_000)))
-            Task { _ = try? await api.post("v1/diagnostics", body: body, as: OK.self) }
-        }
-    }
-}

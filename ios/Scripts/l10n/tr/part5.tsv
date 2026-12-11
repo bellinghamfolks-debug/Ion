@@ -1,0 +1,126 @@
+announcements.title	Duyurular
+announcements.empty	Duyuru yok
+announcements.emptyBody	Uygulama haberleri ve önemli güncellemeler burada görünecek.
+assistant.title	Asistan
+assistant.disclaimer	Asistan açıklar ve özetler; fetva vermez. Ayetler uygulamadaki mushafla karşılaştırılır, hadisler yalnızca doğrulanmış bir kaynakta bulunursa gösterilir. Hükümler için ehil bir âlime danışın.
+assistant.placeholder	Sorunuzu yazın
+assistant.send	Gönder
+assistant.clear	Sohbeti temizle
+assistant.generatedLabel	Yapay zekâ ile üretilmiş açıklama
+assistant.verifiedSource	Doğrulandı
+assistant.unverifiedSource	Doğrulanmadı, buna dayanmayın
+assistant.grade	Derece: %@
+assistant.openInMushaf	Mushafta aç
+assistant.referToScholar	Bu soru ehil bir âlim gerektiriyor. Doğrudan bir âlime sormanız en iyisi.
+assistant.error	Asistana ulaşılamadı. Tekrar deneyin.
+assistant.rateLimited	Şimdilik soru sınırına ulaştınız. Biraz sonra tekrar deneyin.
+assistant.unavailable.title	Asistan şu an kullanılamıyor
+assistant.unavailable.body	Uygulamanın geri kalanı onsuz da tam çalışır.
+help.title	Yardım
+help.q1	Vakitler neden mahallemdeki camiden farklı?
+help.q1.a	Kurumlar farklı yöntemler ve farklı sabah/yatsı açıları kullanır. Namaz ayarlarından yerel yönteminizi seçin, gerekirse her vakti dakika olarak düzeltin.
+help.q2	Ezanın tamamı neden çalmıyor?
+help.q2.a	iOS bildirim seslerini 30 saniyeyle sınırlar. Ezanın tamamı uygulama içinde çalar; uygulama kapalıyken kısa bir ses çalar.
+help.q3	Bildirimler neden durdu?
+help.q3.a	iOS sınırlı sayıda zamanlanmış bildirime izin verir, bu yüzden birkaç gün önceden planlanır. Yenilemek için uygulamayı birkaç günde bir açın.
+help.q4	Pusula yanlış görünüyor. Ne yapabilirim?
+help.q4.a	Metalden, mıknatıslardan ve mıknatıslı kılıflardan uzaklaşın, sonra telefonu 8 çizer gibi hareket ettirerek ayarlayın.
+help.q5	Uygulama internetsiz çalışır mı?
+help.q5.a	Evet. Namaz vakitleri, kıble, Kur'an metni ve zikirler internetsiz çalışır. Tilavetler ve mealler indirildikten sonra çevrimdışı çalışır.
+help.q6	Verilerim nerede saklanıyor?
+help.q6.a	Yalnızca cihazınızda ve eşzamanlamayı açarsanız kendi iCloud hesabınızda. Hiçbir şey satılmaz ve takip edilmezsiniz.
+more.version	Sürüm
+sources.title	Kaynaklar ve lisanslar
+sources.intro	Uygulamadaki her dinî metin, adı verilen bir kaynaktan gelir; tarafımızdan yazılmamış ya da değiştirilmemiştir.
+sources.database	İçerik veritabanı
+sources.versionRetrieved	Sürüm %@ · alındı %@
+sources.contentVersion	İçerik sürümü: %@
+sources.other	Diğer kaynaklar
+sources.translations.name	Mealler ve tefsirler: QuranEnc.com
+sources.translations.detail	Kur'an-ı Kerim Ansiklopedisi; her mealin yayıncısı ve sürümüyle.
+sources.hadith.name	Hadisler: HadeethEnc.com
+sources.hadith.detail	Tercüme Edilmiş Nebevi Hadisler Ansiklopedisi; derece ve kaynağıyla.
+sources.adhkar.name	Zikirler ve dualar
+sources.adhkar.detail	Hısnü'l-Müslim ve hadis kitaplarından, her birinin altında kaynağıyla.
+sources.recitations.name	Tilavetler
+sources.recitations.detail	Her kari için belirtilen kaynaktan ayet ayet ses.
+sources.prayer.name	Namaz vakti hesaplaması
+sources.prayer.detail	Tanınmış kurumların yöntemleriyle standart astronomik denklemler.
+sources.font.name	Yazı tipleri
+sources.font.detail	SIL Open Font License kapsamında Amiri Quran yazı tipi.
+sources.cities.name	Şehirler
+sources.cities.detail	CC BY 4.0 kapsamında GeoNames verileri.
+sources.reportError	İçerik hatası bildir
+intent.noLocation	Önce Mihrab'da konumunuzu belirleyin.
+intent.nextPrayer.title	Sıradaki namaz
+intent.nextPrayer.description	Sıradaki namazı, vaktini ve kalan süreyi söyler.
+intent.nextPrayer.short	Sıradaki namaz
+intent.nextPrayer.answer	Sıradaki namaz %@, saat %@, %@ sonra.
+intent.todayTimes.title	Bugünün namaz vakitleri
+intent.todayTimes.description	Bugünün namaz vakitlerini okur.
+intent.todayTimes.short	Bugünün vakitleri
+intent.qibla.title	Kıble yönü
+intent.qibla.short	Kıble
+intent.tasbeeh.title	Tesbihi aç
+intent.tasbeeh.short	Tesbih
+intent.adhkar.title	Zikirleri aç
+intent.adhkar.short	Zikirler
+intent.adhkarTime	Zikir vakti
+intent.surah.title	Sure aç
+intent.surahNumber	Sure numarası
+intent.continueReading.title	Okumaya devam et
+intent.continueReading.short	Okumaya devam et
+widget.next	Sıradaki
+widget.noLocation	Uygulamayı açıp konumunuzu belirleyin
+widget.next.name	Sıradaki namaz
+widget.next.description	Sıradaki namaz ve geri sayımı.
+widget.today.name	Bugünün vakitleri
+widget.today.description	Bugünün tüm vakitleri, sıradaki vurgulu.
+widget.progress.name	Bugünün namazları
+widget.progress.description	Bugün kaydettiğiniz namazlar.
+widget.progress.label	Bugün
+widget.progress.a11y	Bugün 5 namazdan %ld kaydedildi
+widget.ayah.name	Günün ayeti
+widget.ayah.description	Kur'an'dan her gün bir ayet.
+widget.ayah.openApp	Kur'an'ı yüklemek için uygulamayı açın
+watch.openPhone	Konumunuzu eşzamanlamak için iPhone'da Mihrab'ı açın.
+watch.noCompass	Bu saatte pusula yok; yön coğrafi kuzeye göredir.
+zakat.title	Zekât hesaplayıcı
+zakat.intro	Şu an sahip olduklarınızı girin. Fiyatları siz girersiniz; hiçbir şey otomatik çekilmez.
+zakat.currency	Para birimi
+zakat.prices	Fiyatlar
+zakat.goldPrice	1 g altın fiyatı (24 ayar)
+zakat.silverPrice	1 g gümüş fiyatı
+zakat.gramUnit	gram başına
+zakat.pricesNote	Bugünkü fiyatı bir kuyumcudan ya da güvendiğiniz bir kaynaktan alın.
+zakat.nisabBasis	Nisap esası
+zakat.nisab.gold	Altın (85 g)
+zakat.nisab.silver	Gümüş (595 g)
+zakat.assets	Varlıklar
+zakat.cash	Nakit
+zakat.bank	Banka bakiyeleri
+zakat.goldGrams	Altın (gram)
+zakat.silverGrams	Gümüş (gram)
+zakat.trade	Ticari mallar
+zakat.receivables	Tahsil etmeyi beklediğiniz alacaklar
+zakat.liabilities	Borçlar
+zakat.debts	Vadesi gelmiş borçlar
+zakat.hawl	Nisap üzerinden kameri yıl geçti
+zakat.noHawl	Nisap üzerinden kameri yıl geçmeden zekât gerekmez.
+zakat.result	Sonuç
+zakat.total	Net servet
+zakat.nisab	Nisap
+zakat.enterPrice	Fiyatı girin
+zakat.needPrice	Nisabı hesaplamak için altın ya da gümüş fiyatını girin.
+zakat.due	Verilecek zekât (yüzde 2,5)
+zakat.belowNisab	Servetiniz nisabın altında, zekât gerekmez.
+zakat.disclaimer	Yaygın durumlar için bir tahmindir. Hisse, gayrimenkul ya da işletme gibi karmaşık varlıklar için bir âlime danışın.
+zakat.fitr.title	Fitre
+zakat.fitr.intro	Kişi başına yöredeki temel gıdadan bir sa', yaklaşık 3 kg pirinç olarak tahmin edilir.
+zakat.fitr.people	Kişi sayısı: %ld
+zakat.fitr.amount	Miktar
+zakat.fitr.kg	%.1f kg
+zakat.fitr.price	Kilogram fiyatı
+zakat.fitr.cost	Yaklaşık tutar
+zakat.fitr.timing	Bayram namazından önce verin; bir iki gün önce vermek de caizdir.
+zakat.fitr.note	Miktar ve nakit ödeme mezheplere göre değişir; yerel uygulamaya uyun.

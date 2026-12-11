@@ -1,0 +1,126 @@
+announcements.title	ঘোষণা
+announcements.empty	কোনো ঘোষণা নেই
+announcements.emptyBody	অ্যাপের খবর ও গুরুত্বপূর্ণ হালনাগাদ এখানে দেখা যাবে।
+assistant.title	সহকারী
+assistant.disclaimer	সহকারী ব্যাখ্যা ও সারসংক্ষেপ দেয়; ফতোয়া দেয় না। আয়াত অ্যাপের মুসহাফের সঙ্গে মিলিয়ে দেখা হয়, আর হাদিস কেবল যাচাইকৃত উৎসে পাওয়া গেলেই দেখানো হয়। বিধানের জন্য যোগ্য আলেমকে জিজ্ঞেস করুন।
+assistant.placeholder	আপনার প্রশ্ন লিখুন
+assistant.send	পাঠান
+assistant.clear	কথোপকথন মুছুন
+assistant.generatedLabel	কৃত্রিম বুদ্ধিমত্তায় তৈরি ব্যাখ্যা
+assistant.verifiedSource	যাচাইকৃত
+assistant.unverifiedSource	যাচাই হয়নি, এর ওপর নির্ভর করবেন না
+assistant.grade	মান: %@
+assistant.openInMushaf	মুসহাফে খুলুন
+assistant.referToScholar	এই প্রশ্নের জন্য যোগ্য আলেম প্রয়োজন। সরাসরি তাঁকে জিজ্ঞেস করাই ভালো।
+assistant.error	সহকারীর সঙ্গে সংযোগ হয়নি। আবার চেষ্টা করুন।
+assistant.rateLimited	আপনি আপাতত প্রশ্নের সীমায় পৌঁছেছেন। একটু পরে আবার চেষ্টা করুন।
+assistant.unavailable.title	সহকারী এখন উপলব্ধ নয়
+assistant.unavailable.body	অ্যাপের বাকি অংশ এটি ছাড়াই পুরোপুরি কাজ করে।
+help.title	সাহায্য
+help.q1	সময় কেন আমার স্থানীয় মসজিদের সঙ্গে মেলে না?
+help.q1.a	বিভিন্ন কর্তৃপক্ষ ভিন্ন পদ্ধতি এবং ফজর ও ইশার ভিন্ন কোণ ব্যবহার করে। নামাজের সেটিংসে স্থানীয় পদ্ধতি বেছে নিন, প্রয়োজনে প্রতিটি নামাজ মিনিটে সমন্বয় করুন।
+help.q2	পুরো আজান কেন বাজে না?
+help.q2.a	iOS বিজ্ঞপ্তির শব্দ ৩০ সেকেন্ডে সীমিত রাখে। পুরো আজান অ্যাপের ভেতরে বাজে; অ্যাপ বন্ধ থাকলে ছোট শব্দ বাজে।
+help.q3	বিজ্ঞপ্তি কেন বন্ধ হয়ে গেল?
+help.q3.a	iOS নির্দিষ্ট সংখ্যক নির্ধারিত বিজ্ঞপ্তি অনুমোদন করে, তাই কয়েক দিন আগে থেকে পরিকল্পনা করা হয়। নবায়নের জন্য কয়েক দিন পরপর অ্যাপ খুলুন।
+help.q4	কম্পাস ভুল মনে হচ্ছে। কী করব?
+help.q4.a	ধাতু, চুম্বক ও চৌম্বক কভার থেকে দূরে যান, তারপর ফোনটি ৮ আকারে ঘুরিয়ে ঠিক করুন।
+help.q5	অ্যাপ কি ইন্টারনেট ছাড়া চলে?
+help.q5.a	হ্যাঁ। নামাজের সময়, কিবলা, কুরআনের পাঠ ও জিকির ইন্টারনেট ছাড়াই চলে। তিলাওয়াত ও অনুবাদ ডাউনলোডের পর অফলাইনে চলে।
+help.q6	আমার তথ্য কোথায় সংরক্ষিত?
+help.q6.a	শুধু আপনার ডিভাইসে, আর সিঙ্ক চালু করলে আপনার নিজের iCloud-এ। কিছুই বিক্রি হয় না এবং আপনাকে ট্র্যাক করা হয় না।
+more.version	সংস্করণ
+sources.title	উৎস ও লাইসেন্স
+sources.intro	অ্যাপের প্রতিটি ধর্মীয় পাঠ একটি নির্দিষ্ট উৎস থেকে নেওয়া; আমরা লিখিনি বা পরিবর্তন করিনি।
+sources.database	বিষয়বস্তুর ডেটাবেস
+sources.versionRetrieved	সংস্করণ %@ · সংগৃহীত %@
+sources.contentVersion	বিষয়বস্তুর সংস্করণ: %@
+sources.other	অন্যান্য উৎস
+sources.translations.name	অনুবাদ ও তাফসির: QuranEnc.com
+sources.translations.detail	আল-কুরআনুল কারিম বিশ্বকোষ, প্রতিটি অনুবাদের প্রকাশক ও সংস্করণসহ।
+sources.hadith.name	হাদিস: HadeethEnc.com
+sources.hadith.detail	অনূদিত নবাবি হাদিস বিশ্বকোষ, মান ও উৎসসহ।
+sources.adhkar.name	জিকির ও দোয়া
+sources.adhkar.detail	হিসনুল মুসলিম ও হাদিসগ্রন্থ থেকে, প্রতিটির নিচে সূত্রসহ।
+sources.recitations.name	তিলাওয়াত
+sources.recitations.detail	প্রতিটি কারীর জন্য উল্লিখিত উৎস থেকে আয়াতভিত্তিক অডিও।
+sources.prayer.name	নামাজের সময় হিসাব
+sources.prayer.detail	স্বীকৃত কর্তৃপক্ষের পদ্ধতিসহ প্রমিত জ্যোতির্বৈজ্ঞানিক সমীকরণ।
+sources.font.name	ফন্ট
+sources.font.detail	SIL Open Font License-এর অধীনে Amiri Quran ফন্ট।
+sources.cities.name	শহর
+sources.cities.detail	CC BY 4.0-এর অধীনে GeoNames-এর তথ্য।
+sources.reportError	বিষয়বস্তুর ভুল জানান
+intent.noLocation	আগে মিহরাবে আপনার অবস্থান নির্ধারণ করুন।
+intent.nextPrayer.title	পরবর্তী নামাজ
+intent.nextPrayer.description	পরবর্তী নামাজ, তার সময় ও বাকি সময় জানায়।
+intent.nextPrayer.short	পরবর্তী নামাজ
+intent.nextPrayer.answer	পরবর্তী নামাজ %@, %@ সময়ে, %@ পরে।
+intent.todayTimes.title	আজকের নামাজের সময়
+intent.todayTimes.description	আজকের নামাজের সময় পড়ে শোনায়।
+intent.todayTimes.short	আজকের সময়
+intent.qibla.title	কিবলার দিক
+intent.qibla.short	কিবলা
+intent.tasbeeh.title	তাসবিহ খুলুন
+intent.tasbeeh.short	তাসবিহ
+intent.adhkar.title	জিকির খুলুন
+intent.adhkar.short	জিকির
+intent.adhkarTime	জিকিরের সময়
+intent.surah.title	সূরা খুলুন
+intent.surahNumber	সূরা নম্বর
+intent.continueReading.title	পড়া চালিয়ে যান
+intent.continueReading.short	পড়া চালিয়ে যান
+widget.next	পরবর্তী
+widget.noLocation	অ্যাপ খুলে অবস্থান নির্ধারণ করুন
+widget.next.name	পরবর্তী নামাজ
+widget.next.description	পরবর্তী নামাজ ও তার কাউন্টডাউন।
+widget.today.name	আজকের সময়
+widget.today.description	আজকের সব সময়, পরবর্তীটি চিহ্নিত।
+widget.progress.name	আজকের নামাজ
+widget.progress.description	আজ যে নামাজগুলো লিপিবদ্ধ করেছেন।
+widget.progress.label	আজ
+widget.progress.a11y	আজ ৫টির মধ্যে %ld নামাজ লিপিবদ্ধ
+widget.ayah.name	আজকের আয়াত
+widget.ayah.description	কুরআন থেকে প্রতিদিন একটি আয়াত।
+widget.ayah.openApp	কুরআন ইনস্টল করতে অ্যাপ খুলুন
+watch.openPhone	অবস্থান সিঙ্ক করতে iPhone-এ মিহরাব খুলুন।
+watch.noCompass	এই ঘড়িতে কম্পাস নেই; দিক প্রকৃত উত্তর থেকে।
+zakat.title	যাকাত হিসাবকারী
+zakat.intro	এখন আপনার যা আছে তা লিখুন। দাম আপনি নিজে দেবেন; কিছুই স্বয়ংক্রিয়ভাবে আনা হয় না।
+zakat.currency	মুদ্রা
+zakat.prices	দাম
+zakat.goldPrice	১ গ্রাম সোনার দাম (২৪ ক্যারেট)
+zakat.silverPrice	১ গ্রাম রুপার দাম
+zakat.gramUnit	প্রতি গ্রাম
+zakat.pricesNote	স্বর্ণকার বা বিশ্বস্ত উৎস থেকে আজকের দাম নিন।
+zakat.nisabBasis	নিসাবের ভিত্তি
+zakat.nisab.gold	সোনা (৮৫ গ্রাম)
+zakat.nisab.silver	রুপা (৫৯৫ গ্রাম)
+zakat.assets	সম্পদ
+zakat.cash	নগদ
+zakat.bank	ব্যাংক স্থিতি
+zakat.goldGrams	সোনা (গ্রাম)
+zakat.silverGrams	রুপা (গ্রাম)
+zakat.trade	ব্যবসার পণ্য
+zakat.receivables	আদায়যোগ্য পাওনা
+zakat.liabilities	দায়
+zakat.debts	এখন পরিশোধযোগ্য ঋণ
+zakat.hawl	নিসাবের ওপর এক চান্দ্রবর্ষ পূর্ণ হয়েছে
+zakat.noHawl	নিসাবের ওপর এক চান্দ্রবর্ষ পূর্ণ না হওয়া পর্যন্ত যাকাত ফরজ নয়।
+zakat.result	ফলাফল
+zakat.total	নিট সম্পদ
+zakat.nisab	নিসাব
+zakat.enterPrice	দাম লিখুন
+zakat.needPrice	নিসাব নির্ণয়ে সোনা বা রুপার দাম লিখুন।
+zakat.due	প্রদেয় যাকাত (২.৫ শতাংশ)
+zakat.belowNisab	আপনার সম্পদ নিসাবের নিচে, তাই যাকাত ফরজ নয়।
+zakat.disclaimer	সাধারণ ক্ষেত্রের জন্য একটি আনুমানিক হিসাব। শেয়ার, সম্পত্তি বা ব্যবসার মতো জটিল সম্পদের জন্য আলেমের পরামর্শ নিন।
+zakat.fitr.title	যাকাতুল ফিতর
+zakat.fitr.intro	মাথাপিছু স্থানীয় প্রধান খাদ্যের এক সা', আনুমানিক ৩ কেজি চাল।
+zakat.fitr.people	মানুষ: %ld
+zakat.fitr.amount	পরিমাণ
+zakat.fitr.kg	%.1f কেজি
+zakat.fitr.price	প্রতি কেজির দাম
+zakat.fitr.cost	আনুমানিক খরচ
+zakat.fitr.timing	ঈদের নামাজের আগে আদায় করুন; এক-দুই দিন আগেও জায়েজ।
+zakat.fitr.note	পরিমাণ ও নগদ আদায় নিয়ে মাজহাবগুলোর মতভেদ আছে; স্থানীয় প্রচলন অনুসরণ করুন।

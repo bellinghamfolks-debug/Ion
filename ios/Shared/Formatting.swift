@@ -11,10 +11,13 @@ public enum L10n {
         String(format: NSLocalizedString(key, bundle: .main, comment: ""), locale: Locale.current, arguments: args)
     }
 
-    public static var isArabic: Bool {
-        (Locale.preferredLanguages.first ?? "ar").hasPrefix("ar") ||
-        Bundle.main.preferredLocalizations.first == "ar"
-    }
+    public static var isArabic: Bool { languageCode == "ar" }
+
+    /// The language the interface is shown in (one of the app's localizations).
+    public static var languageCode: String { Bundle.main.preferredLocalizations.first ?? "ar" }
+
+    /// Arabic, Urdu and Persian read right to left.
+    public static var isRightToLeft: Bool { ["ar", "ur", "fa"].contains(languageCode) }
 }
 
 public extension Prayer {
@@ -84,11 +87,23 @@ public enum TimeText {
     }
 
     public static func locale(for settings: SharedSettings) -> Locale {
-        let base = L10n.isArabic ? "ar" : "en"
+        let code = L10n.languageCode
+        // Each interface language formats dates and numbers its own way (Urdu and Persian
+        // digits, Bengali digits); "western" and "Arabic-Indic" override the digits only.
+        let base: String
+        switch code {
+        case "ar": base = "ar_SA"
+        case "ur": base = "ur_PK"
+        case "fa": base = "fa_IR"
+        case "id": base = "id_ID"
+        case "tr": base = "tr_TR"
+        case "bn": base = "bn_BD"
+        default: base = "en_US_POSIX"
+        }
         switch settings.numerals {
-        case .automatic: return Locale(identifier: base == "ar" ? "ar_SA" : "en_US_POSIX")
-        case .western: return Locale(identifier: base == "ar" ? "ar_SA@numbers=latn" : "en_US_POSIX")
-        case .arabicIndic: return Locale(identifier: base == "ar" ? "ar_SA@numbers=arab" : "en_US@numbers=arab")
+        case .automatic: return Locale(identifier: base)
+        case .western: return Locale(identifier: base + "@numbers=latn")
+        case .arabicIndic: return Locale(identifier: (base == "en_US_POSIX" ? "en_US" : base) + "@numbers=arab")
         }
     }
 }

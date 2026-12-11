@@ -45,6 +45,7 @@ final class ContentUpdater {
         guard FileManager.default.fileExists(atPath: QuranStore.installedURL.path),
               let store = try? QuranStore(url: QuranStore.installedURL),
               (try? store.verify()) == true else {
+            DiagnosticLog.shared.record("content", "Quran database missing or failed verification")
             quran = nil
             state = .missingContent
             return
@@ -68,6 +69,7 @@ final class ContentUpdater {
             if quran == nil { openInstalled() }
         } catch {
             log.error("update failed: \(String(describing: error))")
+            DiagnosticLog.shared.record("content", "update failed: \(String(describing: error))")
             if quran == nil { state = .failed(L10n.t("content.downloadFailed")) }
         }
     }

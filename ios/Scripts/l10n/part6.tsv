@@ -64,7 +64,7 @@ intent.tasbeehCount.title	تسبيحة	Count one dhikr
 widget.tasbeeh.name	المسبحة	Misbaha
 widget.tasbeeh.description	سبّح بلمسة من الشاشة الرئيسية.	Count dhikr with a tap from your Home Screen.
 widget.tasbeeh.tap	اضغط للتسبيح	Tap to count
-more.tagline	مواقيتك وقرآنك وأذكارك، على جهازك وبلا تتبّع	Your prayer times, Quran and adhkar, on your device and untracked
+more.tagline	مواقيتك وقرآنك وأذكارك، بخصوصية على جهازك	Your prayer times, Quran and adhkar, kept private on your device
 adhkar.waking	أذكار الاستيقاظ	Upon waking
 duas.quranic	أدعية من القرآن	Duas from the Quran
 duas.distress	دعاء الكرب والهم	In distress and worry
@@ -82,3 +82,48 @@ adhan.title	الأذان	Adhan
 adhan.stop	إيقاف الأذان	Stop the adhan
 sources.adhan.name	تسجيلات الأذان	Adhan recordings
 sources.adhan.detail	ويكيميديا كومنز: «Beautiful adhan» (Adam-synagda، CC0)، و«The Adhan» بصوت عاقب عزيز (CC0)، و«Azan» (Andrewler، CC BY-SA 4.0). قُصّت ووُحّد مستوى صوتها؛ ونسخة Andrewler المعدّلة متاحة بنفس الترخيص.	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), “The Adhan” by Aaqib Azeez (CC0) and “Azan” (Andrewler, CC BY-SA 4.0). Trimmed and loudness-normalised; the adapted Andrewler recording is shared under the same licence.
+settings.privacy	الخصوصية	Privacy
+settings.analytics	مشاركة إحصاءات مجهولة	Share anonymous statistics
+settings.analytics.footer	ملخص يومي مجهول عن استخدام الميزات والإصدار والجهاز، دون موقعك أو ما تقرؤه أو تكتبه. يساعد المطور على التحسين، ويرسل تقارير الأعطال. يمكنك إيقافه متى شئت.	A daily anonymous summary of feature use, version and device, without your location or anything you read or type. It helps the developer improve the app and sends crash reports. Turn it off at any time.
+legal.privacy.title	سياسة الخصوصية	Privacy Policy
+legal.terms.title	الشروط والأحكام	Terms of Use
+legal.updated	آخر تحديث: %@	Last updated: %@
+legal.englishNotice	هذا النص متاح بالعربية والإنجليزية؛ يُعرض النص الإنجليزي.	This document is available in Arabic and English; the English text is shown.
+diag.title	التشخيص والدعم	Diagnostics & Support
+diag.intro	يفحص التطبيق نفسه ويجهّز تقريرًا تقنيًا يساعد المطور على معرفة سبب أي مشكلة. لا يُرسل شيء إلا إذا ضغطت «إرسال».	The app checks itself and prepares a technical report that helps the developer find the cause of a problem. Nothing is sent unless you tap Send.
+diag.health	فحص الحالة	Health check
+diag.running	جارٍ الفحص…	Checking…
+diag.runAgain	إعادة الفحص	Check again
+diag.check.times	مواقيت الصلاة	Prayer times
+diag.check.notifications	الإشعارات والأذان	Notifications and adhan
+diag.check.location	الموقع	Location
+diag.check.content	محتوى القرآن	Quran content
+diag.check.server	الاتصال بالخادم	Server connection
+diag.check.storage	مساحة التخزين	Storage
+diag.check.crashes	تقارير الأعطال	Crash reports
+diag.detail.noLocation	لم تُحدَّد مدينة بعد	No city chosen yet
+diag.detail.polar	تعذّر حساب بعض المواقيت في هذا الخط العرضي؛ اختر قاعدة خطوط العرض العليا	Some times cannot be calculated at this latitude; choose a high-latitude rule
+diag.detail.pending	%d تنبيهًا مجدولًا	%d alerts scheduled
+diag.detail.notifOff	الإشعارات غير مسموح بها أو لا تنبيهات مجدولة	Notifications are not allowed or none are scheduled
+diag.detail.verified	النص سليم ومتحقَّق منه	Text verified
+diag.detail.unverified	تعذّر التحقق من النص؛ أعد تثبيت التطبيق	The text could not be verified; reinstall the app
+diag.detail.latency	متصل (%d ملّي ثانية)	Connected (%d ms)
+diag.detail.offline	تعذّر الوصول إلى الخادم؛ الميزات دون اتصال تعمل	Server unreachable; offline features still work
+diag.detail.lowDisk	المساحة المتاحة قليلة؛ قد يتعذّر تنزيل التلاوات	Low free space; recitations may fail to download
+diag.detail.noCrashes	لا أعطال مسجّلة	No crashes recorded
+diag.detail.crashes	%d تقارير من النظام	%d reports from the system
+diag.level.ok	سليم	OK
+diag.level.warning	تنبيه	Warning
+diag.level.problem	مشكلة	Problem
+diag.noteTitle	صف المشكلة (اختياري)	Describe the problem (optional)
+diag.notePlaceholder	مثال: لم يعمل أذان الفجر اليوم	For example: the Fajr adhan did not play today
+diag.noteFooter	لا تكتب معلومات شخصية. أرفق خطوات حدوث المشكلة إن أمكن.	Do not include personal details. Add the steps that lead to the problem if you can.
+diag.send	إرسال إلى المطور	Send to developer
+diag.sentTitle	وصل التقرير	Report received
+diag.sentBody	احتفظ بهذا الرقم المرجعي واذكره عند التواصل.	Keep this reference and quote it when you get in touch.
+diag.export	إنشاء ملف التقرير	Create report file
+diag.shareFile	مشاركة الملف	Share file
+diag.privacyFooter	يتضمن التقرير إعدادات الحساب والمدينة بإحداثيات مقرّبة وحالة الأذونات وسجلًا تقنيًا، ويُحذف من الخادم بعد ٩٠ يومًا. تفاصيله في سياسة الخصوصية.	The report includes calculation settings, the city with rounded coordinates, permission states and a technical log, and is deleted from the server after 90 days. See the privacy policy for details.
+diag.showReport	عرض محتوى التقرير	Show report contents
+diag.sendUnavailable	الإرسال غير متاح الآن؛ شارك الملف بدلًا من ذلك.	Sending is not available right now; share the file instead.
+diag.sendFailed	تعذّر الإرسال؛ تحقّق من الاتصال أو شارك الملف.	Could not send; check your connection or share the file.

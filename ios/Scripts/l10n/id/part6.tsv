@@ -1,0 +1,129 @@
+app.name	Mihrab
+dhikr.subhan	Subhanallah
+dhikr.hamd	Alhamdulillah
+dhikr.takbir	Allahu akbar
+dhikr.tahlil	La ilaha illallah
+dhikr.istighfar	Astaghfirullah
+dhikr.istighfarTawbah	Astaghfirullah wa atubu ilaih
+dhikr.subhanBihamdihi	Subhanallah wa bihamdihi
+dhikr.subhanAzim	Subhanallah wa bihamdihi, subhanallahil 'azhim
+dhikr.tahlilFull	Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya
+dhikr.hawqala	La hawla wa la quwwata illa billah
+dhikr.salawat	Selawat kepada Nabi ﷺ
+dhikr.seq.afterPrayer	Tasbih setelah salat
+dhikr.seq.beforeSleep	Tasbih sebelum tidur
+misbaha.material.amber	Amber
+misbaha.material.onyx	Onyx
+misbaha.material.turquoise	Pirus
+misbaha.material.pearl	Mutiara
+misbaha.material.olive	Kayu zaitun
+misbaha.material.lapis	Lapis lazuli
+misbaha.stats	Statistik tasbih
+misbaha.settings	Pengaturan tasbih
+misbaha.resetConfirm	Atur ulang hitungan zikir ini?
+misbaha.step	Langkah %ld dari %ld
+misbaha.changeHint	Ketuk dua kali untuk memilih zikir lain
+misbaha.ofTarget	dari %ld
+misbaha.a11yValue	%ld dari %ld
+misbaha.a11yHint	Usap ke atas untuk menghitung, ke bawah untuk membatalkan, atau ketuk di mana saja
+misbaha.undo	Batalkan
+misbaha.choose	Pilih zikir
+misbaha.today	Hari ini
+misbaha.roundDone	Selesai: %@
+misbaha.sequences	Rangkaian
+misbaha.adhkar	Zikir
+misbaha.recommended	Jumlah: %ld
+misbaha.addCustom	Zikir kustom
+misbaha.customText	Teks zikir
+misbaha.custom	Zikir kustom
+misbaha.beads	Butir
+misbaha.haptics	Getar setiap butir
+misbaha.sound	Suara butir
+misbaha.keepAwake	Biarkan layar menyala
+misbaha.showMeaning	Tampilkan arti
+misbaha.widgetHint	Tambahkan widget tasbih ke Layar Utama untuk menghitung tanpa membuka aplikasi.
+misbaha.streak	Hari berturut-turut
+misbaha.lifetime	Sepanjang waktu
+misbaha.last14	14 hari terakhir
+misbaha.privacy	Angka-angka ini tetap di perangkat Anda.
+misbaha.start	Mulai
+misbaha.heroValue	%@, %ld hari ini
+worship.itemsCount	%ld zikir
+qibla.view	Tampilan
+qibla.compassView	Kompas
+qibla.kaabaView	Ka'bah 3D
+qibla.alignedHint	Anda menghadap kiblat
+reader.theme	Tema membaca
+reader.theme.ivory	Gading
+reader.theme.night	Malam
+reader.theme.manuscript	Manuskrip
+reader.ayahs	ayat
+reader.surahHeader	Surah %@, %ld ayat
+reader.juz	Juz %@
+intent.tasbeehCount.title	Hitung satu zikir
+widget.tasbeeh.name	Tasbih
+widget.tasbeeh.description	Hitung zikir dengan satu ketukan dari Layar Utama.
+widget.tasbeeh.tap	Ketuk untuk menghitung
+more.tagline	Waktu salat, Al-Qur'an, dan zikir Anda, tetap pribadi di perangkat Anda
+adhkar.waking	Saat bangun tidur
+duas.quranic	Doa dari Al-Qur'an
+duas.distress	Saat sedih dan cemas
+duas.guidance	Istikharah
+duas.mosque	Masuk dan keluar masjid
+duas.nature	Saat hujan
+duas.travel	Bepergian
+duas.fasting	Puasa
+sound.adhan.beautiful	Azan (rekaman bebas 1)
+sound.adhan.azeez	Azan — Aaqib Azeez
+sound.adhan.andrewler	Azan (rekaman bebas 2)
+adhan.nowPlaying	Azan sedang diputar
+adhan.forPrayer	Azan %@
+adhan.title	Azan
+adhan.stop	Hentikan azan
+sources.adhan.name	Rekaman azan
+sources.adhan.detail	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), “The Adhan” oleh Aaqib Azeez (CC0), dan “Azan” (Andrewler, CC BY-SA 4.0). Dipotong dan dinormalkan kenyaringannya; rekaman Andrewler yang diadaptasi dibagikan dengan lisensi yang sama.
+settings.privacy	Privasi
+settings.analytics	Bagikan statistik anonim
+settings.analytics.footer	Ringkasan harian anonim tentang penggunaan fitur, versi, dan perangkat, tanpa lokasi Anda atau apa pun yang Anda baca atau ketik. Membantu pengembang memperbaiki aplikasi dan mengirim laporan crash. Matikan kapan saja.
+legal.privacy.title	Kebijakan Privasi
+legal.terms.title	Ketentuan Penggunaan
+legal.updated	Terakhir diperbarui: %@
+legal.englishNotice	Dokumen ini tersedia dalam bahasa Arab dan Inggris; teks bahasa Inggris ditampilkan.
+diag.title	Diagnostik & Dukungan
+diag.intro	Aplikasi memeriksa dirinya dan menyiapkan laporan teknis yang membantu pengembang menemukan penyebab masalah. Tidak ada yang dikirim kecuali Anda mengetuk Kirim.
+diag.health	Pemeriksaan
+diag.running	Memeriksa…
+diag.runAgain	Periksa lagi
+diag.check.times	Waktu salat
+diag.check.notifications	Notifikasi dan azan
+diag.check.location	Lokasi
+diag.check.content	Konten Al-Qur'an
+diag.check.server	Koneksi server
+diag.check.storage	Penyimpanan
+diag.check.crashes	Laporan crash
+diag.detail.noLocation	Belum ada kota yang dipilih
+diag.detail.polar	Beberapa waktu tidak dapat dihitung di lintang ini; pilih aturan lintang tinggi
+diag.detail.pending	%d pengingat terjadwal
+diag.detail.notifOff	Notifikasi tidak diizinkan atau tidak ada yang terjadwal
+diag.detail.verified	Teks terverifikasi
+diag.detail.unverified	Teks tidak dapat diverifikasi; pasang ulang aplikasi
+diag.detail.latency	Terhubung (%d md)
+diag.detail.offline	Server tidak terjangkau; fitur luring tetap berfungsi
+diag.detail.lowDisk	Ruang kosong sedikit; murotal mungkin gagal diunduh
+diag.detail.noCrashes	Tidak ada crash tercatat
+diag.detail.crashes	%d laporan dari sistem
+diag.level.ok	Baik
+diag.level.warning	Peringatan
+diag.level.problem	Masalah
+diag.noteTitle	Jelaskan masalahnya (opsional)
+diag.notePlaceholder	Contoh: azan Subuh tidak berbunyi hari ini
+diag.noteFooter	Jangan sertakan data pribadi. Tambahkan langkah yang menyebabkan masalah jika bisa.
+diag.send	Kirim ke pengembang
+diag.sentTitle	Laporan diterima
+diag.sentBody	Simpan nomor referensi ini dan sebutkan saat menghubungi kami.
+diag.export	Buat file laporan
+diag.shareFile	Bagikan file
+diag.privacyFooter	Laporan berisi pengaturan perhitungan, kota dengan koordinat yang dibulatkan, status izin, dan log teknis, dan dihapus dari server setelah 90 hari. Rinciannya ada di kebijakan privasi.
+diag.showReport	Tampilkan isi laporan
+diag.sendUnavailable	Pengiriman tidak tersedia saat ini; bagikan file sebagai gantinya.
+diag.sendFailed	Gagal mengirim; periksa koneksi atau bagikan file.

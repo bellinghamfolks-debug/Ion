@@ -1,0 +1,129 @@
+app.name	محراب
+dhikr.subhan	سبحان‌الله
+dhikr.hamd	الحمدلله
+dhikr.takbir	الله اکبر
+dhikr.tahlil	لا اله الا الله
+dhikr.istighfar	استغفرالله
+dhikr.istighfarTawbah	استغفرالله و اتوب الیه
+dhikr.subhanBihamdihi	سبحان‌الله و بحمده
+dhikr.subhanAzim	سبحان‌الله و بحمده، سبحان‌الله العظیم
+dhikr.tahlilFull	معبودی جز خدای یگانه نیست، شریکی ندارد
+dhikr.hawqala	لا حول و لا قوة الا بالله
+dhikr.salawat	صلوات بر پیامبر ﷺ
+dhikr.seq.afterPrayer	تسبیح پس از نماز
+dhikr.seq.beforeSleep	تسبیح پیش از خواب
+misbaha.material.amber	کهربا
+misbaha.material.onyx	عقیق سیاه
+misbaha.material.turquoise	فیروزه
+misbaha.material.pearl	مروارید
+misbaha.material.olive	چوب زیتون
+misbaha.material.lapis	لاجورد
+misbaha.stats	آمار تسبیح
+misbaha.settings	تنظیمات تسبیح
+misbaha.resetConfirm	شمارندهٔ این ذکر صفر شود؟
+misbaha.step	مرحلهٔ %ld از %ld
+misbaha.changeHint	برای انتخاب ذکری دیگر دو بار بزنید
+misbaha.ofTarget	از %ld
+misbaha.a11yValue	%ld از %ld
+misbaha.a11yHint	برای شمردن به بالا، برای بازگرداندن به پایین بکشید، یا هر جا بزنید
+misbaha.undo	بازگرداندن
+misbaha.choose	انتخاب ذکر
+misbaha.today	امروز
+misbaha.roundDone	کامل شد: %@
+misbaha.sequences	اذکار پیاپی
+misbaha.adhkar	اذکار
+misbaha.recommended	تعداد: %ld
+misbaha.addCustom	ذکر دلخواه
+misbaha.customText	متن ذکر
+misbaha.custom	ذکر دلخواه
+misbaha.beads	دانه‌ها
+misbaha.haptics	لرزش برای هر دانه
+misbaha.sound	صدای دانه
+misbaha.keepAwake	صفحه روشن بماند
+misbaha.showMeaning	نمایش معنا
+misbaha.widgetHint	ویجت تسبیح را به صفحهٔ اصلی بیفزایید تا بدون باز کردن برنامه بشمارید.
+misbaha.streak	روزهای پیاپی
+misbaha.lifetime	از آغاز
+misbaha.last14	۱۴ روز گذشته
+misbaha.privacy	این اعداد روی دستگاه شما می‌ماند.
+misbaha.start	شروع
+misbaha.heroValue	%@، امروز %ld
+worship.itemsCount	%ld ذکر
+qibla.view	نما
+qibla.compassView	قطب‌نما
+qibla.kaabaView	کعبهٔ سه‌بعدی
+qibla.alignedHint	رو به قبله هستید
+reader.theme	پوستهٔ خواندن
+reader.theme.ivory	عاج
+reader.theme.night	شب
+reader.theme.manuscript	نسخهٔ خطی
+reader.ayahs	آیه
+reader.surahHeader	سورهٔ %@، %ld آیه
+reader.juz	جزء %@
+intent.tasbeehCount.title	شمردن یک ذکر
+widget.tasbeeh.name	تسبیح
+widget.tasbeeh.description	با یک ضربه از صفحهٔ اصلی ذکر بشمارید.
+widget.tasbeeh.tap	برای شمردن بزنید
+more.tagline	اوقات نماز، قرآن و اذکار شما، خصوصی روی دستگاهتان
+adhkar.waking	هنگام بیدار شدن
+duas.quranic	دعاهای قرآنی
+duas.distress	در اندوه و نگرانی
+duas.guidance	استخاره
+duas.mosque	ورود به مسجد و خروج از آن
+duas.nature	هنگام باران
+duas.travel	سفر
+duas.fasting	روزه
+sound.adhan.beautiful	اذان (ضبط آزاد ۱)
+sound.adhan.azeez	اذان — عاقب عزیز
+sound.adhan.andrewler	اذان (ضبط آزاد ۲)
+adhan.nowPlaying	اذان در حال پخش
+adhan.forPrayer	اذان %@
+adhan.title	اذان
+adhan.stop	توقف اذان
+sources.adhan.name	ضبط‌های اذان
+sources.adhan.detail	Wikimedia Commons: «Beautiful adhan» (Adam-synagda، CC0)، «The Adhan» از عاقب عزیز (CC0) و «Azan» (Andrewler، CC BY-SA 4.0). کوتاه و هم‌بلند شده‌اند؛ ضبط اقتباس‌شدهٔ Andrewler با همان مجوز منتشر می‌شود.
+settings.privacy	حریم خصوصی
+settings.analytics	اشتراک آمار ناشناس
+settings.analytics.footer	خلاصه‌ای ناشناس و روزانه از استفاده از امکانات، نسخه و دستگاه؛ بدون موقعیت شما یا هر آنچه می‌خوانید یا می‌نویسید. به توسعه‌دهنده در بهبود برنامه کمک می‌کند و گزارش‌های خرابی را می‌فرستد. هر زمان خواستید خاموشش کنید.
+legal.privacy.title	سیاست حریم خصوصی
+legal.terms.title	شرایط استفاده
+legal.updated	آخرین به‌روزرسانی: %@
+legal.englishNotice	این سند به عربی و انگلیسی موجود است؛ متن انگلیسی نمایش داده می‌شود.
+diag.title	عیب‌یابی و پشتیبانی
+diag.intro	برنامه خودش را بررسی می‌کند و گزارشی فنی آماده می‌کند که به توسعه‌دهنده در یافتن علت مشکل کمک می‌کند. تا «ارسال» را نزنید چیزی فرستاده نمی‌شود.
+diag.health	بررسی وضعیت
+diag.running	در حال بررسی…
+diag.runAgain	بررسی دوباره
+diag.check.times	اوقات نماز
+diag.check.notifications	اعلان‌ها و اذان
+diag.check.location	موقعیت
+diag.check.content	محتوای قرآن
+diag.check.server	اتصال به سرور
+diag.check.storage	فضای ذخیره‌سازی
+diag.check.crashes	گزارش‌های خرابی
+diag.detail.noLocation	هنوز شهری انتخاب نشده
+diag.detail.polar	در این عرض جغرافیایی برخی اوقات قابل محاسبه نیست؛ قاعدهٔ عرض‌های بالا را انتخاب کنید
+diag.detail.pending	%d اعلان زمان‌بندی شده
+diag.detail.notifOff	اعلان‌ها مجاز نیستند یا چیزی زمان‌بندی نشده
+diag.detail.verified	متن تأیید شد
+diag.detail.unverified	متن تأیید نشد؛ برنامه را دوباره نصب کنید
+diag.detail.latency	متصل (%d میلی‌ثانیه)
+diag.detail.offline	سرور در دسترس نیست؛ امکانات آفلاین کار می‌کنند
+diag.detail.lowDisk	فضای خالی کم است؛ ممکن است تلاوت‌ها دریافت نشوند
+diag.detail.noCrashes	خرابی‌ای ثبت نشده
+diag.detail.crashes	%d گزارش از سیستم
+diag.level.ok	سالم
+diag.level.warning	هشدار
+diag.level.problem	مشکل
+diag.noteTitle	مشکل را شرح دهید (اختیاری)
+diag.notePlaceholder	مثال: اذان صبح امروز پخش نشد
+diag.noteFooter	اطلاعات شخصی ننویسید. اگر می‌توانید مراحل بروز مشکل را بنویسید.
+diag.send	ارسال به توسعه‌دهنده
+diag.sentTitle	گزارش دریافت شد
+diag.sentBody	این شمارهٔ پیگیری را نگه دارید و هنگام تماس ذکر کنید.
+diag.export	ساخت فایل گزارش
+diag.shareFile	اشتراک فایل
+diag.privacyFooter	گزارش شامل تنظیمات محاسبه، شهر با مختصات گردشده، وضعیت مجوزها و یک گزارش فنی است و پس از ۹۰ روز از سرور حذف می‌شود. جزئیات در سیاست حریم خصوصی آمده است.
+diag.showReport	نمایش محتوای گزارش
+diag.sendUnavailable	اکنون ارسال ممکن نیست؛ به‌جای آن فایل را به اشتراک بگذارید.
+diag.sendFailed	ارسال نشد؛ اتصال را بررسی کنید یا فایل را به اشتراک بگذارید.

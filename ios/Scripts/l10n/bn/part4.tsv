@@ -1,0 +1,155 @@
+quran.continue	পড়া চালিয়ে যান
+quran.positionDetail	%@ · আয়াত %ld · পৃষ্ঠা %ld
+quran.browse	তালিকা
+quran.surahs	সূরা
+quran.juz	পারা
+quran.pages	পৃষ্ঠা
+quran.bookmarks	বুকমার্ক
+quran.juzNumber	পারা %ld
+quran.pageNumber	পৃষ্ঠা %ld
+quran.noBookmarks	এখনো কোনো বুকমার্ক নেই। যোগ করতে যেকোনো আয়াতে ট্যাপ করুন।
+quran.searchPrompt	কুরআনে খুঁজুন
+quran.noResults	কোনো ফল নেই
+quran.resultsCount	%ld টি ফল
+quran.surahDetail	%@ · %ld আয়াত
+quran.meccan	মাক্কি
+quran.medinan	মাদানি
+quran.translations	অনুবাদ ও তাফসির
+quran.downloads	অফলাইন তিলাওয়াত
+quran.settings	পড়ার সেটিংস
+quran.listen	শুনুন
+quran.ayahActions	আয়াত %@
+quran.ayahActionsShort	আয়াতের বিকল্প
+quran.ayahHint	আয়াতের বিকল্পের জন্য দুবার ট্যাপ করুন
+quran.ayahNumber	আয়াত %ld
+quran.playFromHere	এখান থেকে বাজান
+quran.repeatAyah	মুখস্থের জন্য আয়াত পুনরাবৃত্তি
+quran.addBookmark	বুকমার্ক যোগ করুন
+quran.tafsirAndTranslation	তাফসির ও অনুবাদ
+quran.basmala	পরম করুণাময়, অতি দয়ালু আল্লাহর নামে
+quran.previousSurah	আগের সূরা
+quran.nextSurah	পরের সূরা
+quran.previousPage	আগের পৃষ্ঠা
+quran.nextPage	পরের পৃষ্ঠা
+quran.sajda	সিজদা
+quran.noTranslations	কোনো অনুবাদ বা তাফসির ডাউনলোড হয়নি।
+quran.getTranslations	অনুবাদ বা তাফসির ডাউনলোড করুন
+quran.quranEncCredit	উৎস: QuranEnc.com · সংস্করণ %@
+quran.text	পাঠ
+quran.script	লিপি
+quran.script.uthmani	উসমানি
+quran.script.simple	সরল
+quran.fontSize	অক্ষরের আকার
+quran.nightMode	রাত্রি মোড
+quran.translationUnderAyah	প্রতিটি আয়াতের নিচে অনুবাদ
+quran.translation	অনুবাদ
+quran.recitation	তিলাওয়াত
+quran.reciter	কারী
+quran.dailyGoal	দৈনিক লক্ষ্য
+quran.pagesPerDay	দিনে %ld পৃষ্ঠা
+quran.quranEncAbout	অনুবাদ ও তাফসির QuranEnc.com থেকে নেওয়া এবং কোনো পরিবর্তন ছাড়াই ডাউনলোড হয়।
+quran.quranEncTerms	QuranEnc-এর শর্ত অনুযায়ী: প্রকাশক, উৎস ও সংস্করণ উল্লেখ করা হয়, পাঠ পরিবর্তন করা হয় না, এবং নতুন সংস্করণ এলে হালনাগাদ হয়।
+quran.installed	ইনস্টল করা
+quran.available	উপলব্ধ
+quran.language	ভাষা
+quran.versionLabel	সংস্করণ %@
+quran.update	হালনাগাদ
+quran.downloadNamed	%@ ডাউনলোড করুন
+quran.downloadFailed	%@ সম্পূর্ণ ডাউনলোড হয়নি; কোনো আংশিক কপি রাখা হয়নি।
+quran.storageUsed	ব্যবহৃত জায়গা
+quran.reciterLicenseNote	তিলাওয়াত উৎস পৃষ্ঠায় উল্লিখিত উৎস থেকে বাজে। বাণিজ্যিক প্রকাশের আগে অনুমতি নিশ্চিত করুন।
+quran.downloaded	ডাউনলোড করা
+quran.deleteReciterDownloads	এই কারীর ডাউনলোড মুছুন
+audio.previous	আগের আয়াত
+audio.next	পরের আয়াত
+audio.play	বাজান
+audio.pause	বিরতি
+audio.stop	থামান
+audio.speed	গতি
+audio.verseRepeat	প্রতিটি আয়াত পুনরাবৃত্তি
+audio.rangeRepeat	অংশ পুনরাবৃত্তি
+audio.sleepTimer	ঘুমের টাইমার
+audio.off	বন্ধ
+audio.minutes	%ld মিনিট
+audio.options	বাজানোর বিকল্প
+audio.error	তিলাওয়াত বাজানো যায়নি। সংযোগ দেখুন বা সূরাটি ডাউনলোড করুন।
+khatma.title	খতম
+khatma.new	নতুন খতম
+khatma.emptyTitle	খতম শুরু করুন
+khatma.emptyBody	দিনের সংখ্যা বেছে নিন; পৃষ্ঠাগুলো ভাগ করে আপনার জন্য হিসাব রাখা হবে।
+khatma.completed	সম্পন্ন
+khatma.status	পৃষ্ঠা %ld/%ld · দিনে %ld পৃষ্ঠা
+khatma.onTrack	আপনি পরিকল্পনা অনুযায়ী আছেন
+khatma.behind	পরিকল্পনা থেকে %ld পৃষ্ঠা পিছিয়ে। সমস্যা নেই, নিজের গতিতে চালিয়ে যান।
+khatma.continue	চালিয়ে যান
+khatma.adjustPage	বর্তমান পৃষ্ঠা
+khatma.name	নাম (ঐচ্ছিক)
+khatma.days	%ld দিনে
+khatma.startPage	পৃষ্ঠা %ld থেকে শুরু
+khatma.ramadanPlan	রমজানের খতম
+khatma.preview	দিনে %ld পৃষ্ঠা
+khatma.preview.prayers	প্রতি নামাজের পর প্রায় %ld পৃষ্ঠা
+adhkar.morning	সকালের জিকির
+adhkar.evening	সন্ধ্যার জিকির
+adhkar.sleep	ঘুমানোর আগে
+adhkar.afterPrayer	নামাজের পর
+adhkar.progress	%ld/%ld সম্পন্ন
+adhkar.counterA11y	গণনা %ld/%ld
+adhkar.counterHint	গণনার জন্য দুবার ট্যাপ করুন
+adhkar.quranUnavailable	আয়াতের পাঠ এখনো ইনস্টল হয়নি (সূরা %ld, আয়াত %ld)।
+worship.adhkar	জিকির
+worship.duas	দোয়া
+worship.tools	সরঞ্জাম
+worship.tracking	হিসাব
+worship.trackingPrivacy	হিসাব রাখা ঐচ্ছিক ও ব্যক্তিগত। এটি কখনো কারও সঙ্গে শেয়ার বা তুলনা করা হয় না।
+worship.reviewNotice	জিকিরের পাঠগুলো প্রত্যেকটির নিচে দেখানো উৎস থেকে নেওয়া এবং প্রকাশের আগে আলেমদের পর্যালোচনায় আছে।
+tasbeeh.title	তাসবিহ
+tasbeeh.phrase	জিকির
+tasbeeh.target	লক্ষ্য
+tasbeeh.noTarget	লক্ষ্য নেই
+tasbeeh.rounds	%ld বার × %ld
+tasbeeh.a11yCount	%@, গণনা %ld
+tasbeeh.a11yCountShort	গণনা %ld
+tasbeeh.a11yHint	গণনার জন্য দুবার ট্যাপ করুন
+tasbeeh.tap	গণনা
+tasbeeh.addGoal	দৈনিক লক্ষ্য
+tasbeeh.goals	আমার লক্ষ্য
+tasbeeh.dailyTarget	দৈনিক লক্ষ্য: %ld
+tasbeeh.goalLine	%@: %ld/%ld
+trackers.title	ইবাদতের হিসাব
+trackers.enable	হিসাব চালু করুন
+trackers.day	দিন
+trackers.prayers	নামাজ
+trackers.voluntary	নফল নামাজ
+trackers.fasting	রোজা
+trackers.fast	রোজাদার
+trackers.notFasting	রোজা নেই
+trackers.quran	কুরআন
+trackers.pagesRead	পঠিত পৃষ্ঠা
+trackers.addPage	পৃষ্ঠা যোগ করুন
+trackers.notLogged	লিপিবদ্ধ নয়
+trackers.clear	মুছুন
+trackers.rakahs	%ld রাকাত
+stats.title	পরিসংখ্যান
+stats.range	সময়কাল
+stats.week	সপ্তাহ
+stats.month	মাস
+stats.quarter	৩ মাস
+stats.streak	টানা দিন
+stats.prayersLogged	লিপিবদ্ধ নামাজ
+stats.pagesRead	পঠিত পৃষ্ঠা
+stats.prayersChart	দৈনিক নামাজ
+stats.quranChart	দৈনিক পাঠ
+stats.day	দিন
+stats.prayers	নামাজ
+stats.pages	পৃষ্ঠা
+stats.chartSummary	%ld/%ld নামাজ লিপিবদ্ধ
+stats.pagesSummary	মোট %ld পৃষ্ঠা
+stats.insight	পর্যালোচনা
+stats.insight.all	প্রতিদিন পূর্ণ, মাশাআল্লাহ।
+stats.insight.start	এখনো কোনো রেকর্ড নেই। আজ একটি নামাজ দিয়ে শুরু করুন।
+stats.insight.some	%ld/%ld দিন পূর্ণ। প্রতিটি পদক্ষেপ মূল্যবান।
+stats.exportReport	রিপোর্ট রপ্তানি
+stats.privacy	এই সংখ্যাগুলো আপনার ডিভাইসেই থাকে।
+audio.skipped	আয়াত %ld বাজানো যায়নি, তাই তিলাওয়াত এগিয়ে গেছে।
+audio.basmala	বিসমিল্লাহ

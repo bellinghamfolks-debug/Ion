@@ -101,6 +101,7 @@ struct RamadanHubView: View {
         }
         .mihrabScreen(.more)
         .navigationTitle("ramadan.title")
+        .trackScreen("ramadan")
     }
 
     private func timeTile(_ title: LocalizedStringKey, _ date: Date, systemImage: String) -> some View {

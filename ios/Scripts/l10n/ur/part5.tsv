@@ -1,0 +1,126 @@
+announcements.title	اعلانات
+announcements.empty	کوئی اعلان نہیں
+announcements.emptyBody	ایپ کی خبریں اور اہم اپ ڈیٹس یہاں ظاہر ہوں گی۔
+assistant.title	معاون
+assistant.disclaimer	معاون وضاحت اور خلاصہ کرتا ہے؛ فتویٰ نہیں دیتا۔ آیات کو ایپ کے مصحف سے جانچا جاتا ہے، اور احادیث صرف اسی وقت دکھائی جاتی ہیں جب کسی مستند ماخذ میں ملیں۔ احکام کے لیے کسی مستند عالم سے پوچھیں۔
+assistant.placeholder	اپنا سوال لکھیں
+assistant.send	بھیجیں
+assistant.clear	گفتگو صاف کریں
+assistant.generatedLabel	مصنوعی ذہانت سے تیار کردہ وضاحت
+assistant.verifiedSource	تصدیق شدہ
+assistant.unverifiedSource	غیر تصدیق شدہ، اس پر انحصار نہ کریں
+assistant.grade	درجہ: %@
+assistant.openInMushaf	مصحف میں کھولیں
+assistant.referToScholar	اس سوال کے لیے کسی مستند عالم کی ضرورت ہے۔ بہتر ہے براہِ راست ان سے پوچھیں۔
+assistant.error	معاون تک رسائی نہیں ہو سکی۔ دوبارہ کوشش کریں۔
+assistant.rateLimited	آپ فی الحال سوالات کی حد تک پہنچ گئے ہیں۔ تھوڑی دیر بعد کوشش کریں۔
+assistant.unavailable.title	معاون اس وقت دستیاب نہیں
+assistant.unavailable.body	باقی ایپ اس کے بغیر پوری طرح کام کرتی ہے۔
+help.title	مدد
+help.q1	اوقات میری مقامی مسجد سے مختلف کیوں ہیں؟
+help.q1.a	ادارے مختلف طریقے اور فجر و عشاء کے مختلف زاویے استعمال کرتے ہیں۔ نماز کی ترتیبات میں اپنا مقامی طریقہ منتخب کریں، اور ضرورت ہو تو ہر نماز کو منٹوں میں درست کریں۔
+help.q2	پوری اذان کیوں نہیں چلتی؟
+help.q2.a	iOS اطلاع کی آواز کو 30 سیکنڈ تک محدود رکھتا ہے۔ پوری اذان ایپ کے اندر چلتی ہے؛ ایپ بند ہو تو مختصر آواز چلتی ہے۔
+help.q3	اطلاعات کیوں رک گئیں؟
+help.q3.a	iOS محدود تعداد میں شیڈول شدہ اطلاعات کی اجازت دیتا ہے، اس لیے چند دن آگے کی منصوبہ بندی ہوتی ہے۔ انہیں تازہ رکھنے کے لیے ہر چند دن ایپ کھولیں۔
+help.q4	قطب نما غلط لگتا ہے۔ کیا کروں؟
+help.q4.a	دھات، مقناطیس اور مقناطیسی کور سے دور ہو جائیں، پھر فون کو 8 کی شکل میں گھما کر درست کریں۔
+help.q5	کیا ایپ بغیر انٹرنیٹ کام کرتی ہے؟
+help.q5.a	جی ہاں۔ نماز کے اوقات، قبلہ، قرآن کا متن اور اذکار بغیر انٹرنیٹ کام کرتے ہیں۔ تلاوتیں اور تراجم ڈاؤن لوڈ کے بعد آف لائن کام کرتے ہیں۔
+help.q6	میرا ڈیٹا کہاں محفوظ ہے؟
+help.q6.a	صرف آپ کے آلے پر، اور ہم آہنگی آن ہو تو آپ کے اپنے iCloud میں۔ کچھ فروخت نہیں ہوتا اور آپ کو ٹریک نہیں کیا جاتا۔
+more.version	ورژن
+sources.title	مآخذ اور لائسنس
+sources.intro	ایپ کا ہر دینی متن کسی نامزد ماخذ سے ہے، ہم نے نہ اسے لکھا ہے نہ بدلا ہے۔
+sources.database	مواد کا ڈیٹا بیس
+sources.versionRetrieved	ورژن %@ · حاصل کردہ %@
+sources.contentVersion	مواد کا ورژن: %@
+sources.other	دیگر مآخذ
+sources.translations.name	تراجم اور تفاسیر: QuranEnc.com
+sources.translations.detail	قرآن کریم انسائیکلوپیڈیا، ہر ترجمے کے ناشر اور ورژن کے ساتھ۔
+sources.hadith.name	احادیث: HadeethEnc.com
+sources.hadith.detail	ترجمہ شدہ احادیث نبویہ کا انسائیکلوپیڈیا، درجہ اور ماخذ کے ساتھ۔
+sources.adhkar.name	اذکار اور دعائیں
+sources.adhkar.detail	حصن المسلم اور کتبِ حدیث سے، ہر ایک کے نیچے حوالے کے ساتھ۔
+sources.recitations.name	تلاوتیں
+sources.recitations.detail	ہر قاری کے لیے درج ماخذ سے آیت وار آڈیو۔
+sources.prayer.name	نماز کے اوقات کا حساب
+sources.prayer.detail	تسلیم شدہ اداروں کے طریقوں کے ساتھ معیاری فلکیاتی مساوات۔
+sources.font.name	فونٹس
+sources.font.detail	Amiri Quran فونٹ، SIL Open Font License کے تحت۔
+sources.cities.name	شہر
+sources.cities.detail	GeoNames کا ڈیٹا، CC BY 4.0 کے تحت۔
+sources.reportError	مواد کی غلطی کی اطلاع دیں
+intent.noLocation	پہلے محراب میں اپنا مقام مقرر کریں۔
+intent.nextPrayer.title	اگلی نماز
+intent.nextPrayer.description	اگلی نماز، اس کا وقت اور باقی وقت بتاتا ہے۔
+intent.nextPrayer.short	اگلی نماز
+intent.nextPrayer.answer	اگلی نماز %@ ہے، %@ بجے، %@ میں۔
+intent.todayTimes.title	آج کے نماز کے اوقات
+intent.todayTimes.description	آج کے نماز کے اوقات پڑھ کر سناتا ہے۔
+intent.todayTimes.short	آج کے اوقات
+intent.qibla.title	قبلہ کی سمت
+intent.qibla.short	قبلہ
+intent.tasbeeh.title	تسبیح کھولیں
+intent.tasbeeh.short	تسبیح
+intent.adhkar.title	اذکار کھولیں
+intent.adhkar.short	اذکار
+intent.adhkarTime	اذکار کا وقت
+intent.surah.title	سورت کھولیں
+intent.surahNumber	سورت نمبر
+intent.continueReading.title	پڑھنا جاری رکھیں
+intent.continueReading.short	پڑھنا جاری رکھیں
+widget.next	اگلی
+widget.noLocation	ایپ کھولیں اور اپنا مقام مقرر کریں
+widget.next.name	اگلی نماز
+widget.next.description	اگلی نماز اور اس کی الٹی گنتی۔
+widget.today.name	آج کے اوقات
+widget.today.description	آج کے تمام اوقات، اگلی نماز نمایاں۔
+widget.progress.name	آج کی نمازیں
+widget.progress.description	آج درج کی گئی نمازیں۔
+widget.progress.label	آج
+widget.progress.a11y	آج 5 میں سے %ld نمازیں درج
+widget.ayah.name	آج کی آیت
+widget.ayah.description	قرآن سے روزانہ ایک آیت۔
+widget.ayah.openApp	قرآن انسٹال کرنے کے لیے ایپ کھولیں
+watch.openPhone	اپنا مقام ہم آہنگ کرنے کے لیے iPhone پر محراب کھولیں۔
+watch.noCompass	اس گھڑی میں قطب نما نہیں؛ سمت حقیقی شمال سے ہے۔
+zakat.title	زکوٰۃ کیلکولیٹر
+zakat.intro	جو کچھ آپ کے پاس اس وقت ہے درج کریں۔ قیمتیں آپ خود درج کرتے ہیں؛ کچھ خودکار طور پر حاصل نہیں ہوتا۔
+zakat.currency	کرنسی
+zakat.prices	قیمتیں
+zakat.goldPrice	1 گرام سونے کی قیمت (24 قیراط)
+zakat.silverPrice	1 گرام چاندی کی قیمت
+zakat.gramUnit	فی گرام
+zakat.pricesNote	کسی سنار یا قابلِ اعتماد ماخذ سے آج کی قیمت لیں۔
+zakat.nisabBasis	نصاب کی بنیاد
+zakat.nisab.gold	سونا (85 گرام)
+zakat.nisab.silver	چاندی (595 گرام)
+zakat.assets	اثاثے
+zakat.cash	نقد
+zakat.bank	بینک بیلنس
+zakat.goldGrams	سونا (گرام)
+zakat.silverGrams	چاندی (گرام)
+zakat.trade	تجارتی سامان
+zakat.receivables	قابلِ وصول رقوم جن کی وصولی متوقع ہے
+zakat.liabilities	واجبات
+zakat.debts	فوری واجب الادا قرض
+zakat.hawl	نصاب پر قمری سال گزر چکا ہے
+zakat.noHawl	نصاب پر قمری سال گزرنے تک زکوٰۃ واجب نہیں۔
+zakat.result	نتیجہ
+zakat.total	خالص مال
+zakat.nisab	نصاب
+zakat.enterPrice	قیمت درج کریں
+zakat.needPrice	نصاب معلوم کرنے کے لیے سونے یا چاندی کی قیمت درج کریں۔
+zakat.due	واجب زکوٰۃ (2.5 فیصد)
+zakat.belowNisab	آپ کا مال نصاب سے کم ہے، اس لیے زکوٰۃ واجب نہیں۔
+zakat.disclaimer	عام صورتوں کے لیے تخمینہ۔ حصص، جائیداد یا کاروبار جیسے پیچیدہ مال کے لیے کسی عالم سے رجوع کریں۔
+zakat.fitr.title	صدقۂ فطر
+zakat.fitr.intro	فی کس مقامی غذائی جنس کا ایک صاع، تقریباً 3 کلو چاول کے برابر۔
+zakat.fitr.people	افراد: %ld
+zakat.fitr.amount	مقدار
+zakat.fitr.kg	%.1f کلو
+zakat.fitr.price	فی کلو قیمت
+zakat.fitr.cost	تقریبی لاگت
+zakat.fitr.timing	عید کی نماز سے پہلے ادا کریں؛ ایک دو دن پہلے بھی جائز ہے۔
+zakat.fitr.note	مقدار اور نقد ادائیگی میں مذاہب کا اختلاف ہے؛ اپنے مقامی عمل کی پیروی کریں۔

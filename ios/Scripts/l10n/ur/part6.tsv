@@ -1,0 +1,129 @@
+app.name	محراب
+dhikr.subhan	سبحان اللہ
+dhikr.hamd	الحمد للہ
+dhikr.takbir	اللہ اکبر
+dhikr.tahlil	لا الٰہ الا اللہ
+dhikr.istighfar	استغفر اللہ
+dhikr.istighfarTawbah	استغفر اللہ و اتوب الیہ
+dhikr.subhanBihamdihi	سبحان اللہ و بحمدہ
+dhikr.subhanAzim	سبحان اللہ و بحمدہ، سبحان اللہ العظیم
+dhikr.tahlilFull	اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں
+dhikr.hawqala	لا حول و لا قوۃ الا باللہ
+dhikr.salawat	نبی ﷺ پر درود
+dhikr.seq.afterPrayer	نماز کے بعد کی تسبیح
+dhikr.seq.beforeSleep	سونے سے پہلے کی تسبیح
+misbaha.material.amber	کہربا
+misbaha.material.onyx	سنگِ سلیمانی
+misbaha.material.turquoise	فیروزہ
+misbaha.material.pearl	موتی
+misbaha.material.olive	زیتون کی لکڑی
+misbaha.material.lapis	لاجورد
+misbaha.stats	تسبیح کے اعداد و شمار
+misbaha.settings	تسبیح کی ترتیبات
+misbaha.resetConfirm	اس ذکر کا شمار صفر کریں؟
+misbaha.step	مرحلہ %ld از %ld
+misbaha.changeHint	دوسرا ذکر منتخب کرنے کے لیے دو بار ٹیپ کریں
+misbaha.ofTarget	از %ld
+misbaha.a11yValue	%ld از %ld
+misbaha.a11yHint	شمار کے لیے اوپر سوائپ کریں، واپس لینے کے لیے نیچے، یا کہیں بھی ٹیپ کریں
+misbaha.undo	واپس لیں
+misbaha.choose	ذکر منتخب کریں
+misbaha.today	آج
+misbaha.roundDone	مکمل: %@
+misbaha.sequences	ترتیب وار اذکار
+misbaha.adhkar	اذکار
+misbaha.recommended	تعداد: %ld
+misbaha.addCustom	اپنا ذکر
+misbaha.customText	ذکر کا متن
+misbaha.custom	اپنا ذکر
+misbaha.beads	دانے
+misbaha.haptics	ہر دانے پر لمسی ردعمل
+misbaha.sound	دانے کی آواز
+misbaha.keepAwake	اسکرین آن رکھیں
+misbaha.showMeaning	معنی دکھائیں
+misbaha.widgetHint	ایپ کھولے بغیر گننے کے لیے تسبیح کا ویجیٹ ہوم اسکرین پر شامل کریں۔
+misbaha.streak	لگاتار دن
+misbaha.lifetime	اب تک
+misbaha.last14	پچھلے 14 دن
+misbaha.privacy	یہ اعداد آپ کے آلے پر رہتے ہیں۔
+misbaha.start	شروع کریں
+misbaha.heroValue	%@، آج %ld
+worship.itemsCount	%ld اذکار
+qibla.view	منظر
+qibla.compassView	قطب نما
+qibla.kaabaView	سہ جہتی کعبہ
+qibla.alignedHint	آپ کا رخ قبلہ کی طرف ہے
+reader.theme	پڑھنے کا انداز
+reader.theme.ivory	ہاتھی دانت
+reader.theme.night	رات
+reader.theme.manuscript	مخطوطہ
+reader.ayahs	آیات
+reader.surahHeader	سورۃ %@، %ld آیات
+reader.juz	پارہ %@
+intent.tasbeehCount.title	ایک ذکر گنیں
+widget.tasbeeh.name	تسبیح
+widget.tasbeeh.description	ہوم اسکرین سے ایک ٹیپ میں ذکر گنیں۔
+widget.tasbeeh.tap	گننے کے لیے ٹیپ کریں
+more.tagline	آپ کے نماز کے اوقات، قرآن اور اذکار، آپ کے آلے پر نجی
+adhkar.waking	جاگنے پر
+duas.quranic	قرآنی دعائیں
+duas.distress	پریشانی اور غم میں
+duas.guidance	استخارہ
+duas.mosque	مسجد میں داخل ہونا اور نکلنا
+duas.nature	بارش کے وقت
+duas.travel	سفر
+duas.fasting	روزہ
+sound.adhan.beautiful	اذان (آزاد ریکارڈنگ 1)
+sound.adhan.azeez	اذان — عاقب عزیز
+sound.adhan.andrewler	اذان (آزاد ریکارڈنگ 2)
+adhan.nowPlaying	اذان چل رہی ہے
+adhan.forPrayer	%@ کی اذان
+adhan.title	اذان
+adhan.stop	اذان بند کریں
+sources.adhan.name	اذان کی ریکارڈنگز
+sources.adhan.detail	Wikimedia Commons: «Beautiful adhan» (Adam-synagda، CC0)، عاقب عزیز کی «The Adhan» (CC0) اور «Azan» (Andrewler، CC BY-SA 4.0)۔ تراشی گئیں اور آواز برابر کی گئی؛ Andrewler کی ترمیم شدہ ریکارڈنگ اسی لائسنس کے تحت دستیاب ہے۔
+settings.privacy	رازداری
+settings.analytics	گمنام اعداد و شمار شیئر کریں
+settings.analytics.footer	فیچرز کے استعمال، ورژن اور آلے کا روزانہ گمنام خلاصہ، آپ کے مقام یا آپ کے پڑھے اور لکھے بغیر۔ یہ ڈویلپر کو ایپ بہتر بنانے میں مدد دیتا ہے اور کریش رپورٹس بھیجتا ہے۔ آپ اسے کبھی بھی بند کر سکتے ہیں۔
+legal.privacy.title	رازداری کی پالیسی
+legal.terms.title	شرائطِ استعمال
+legal.updated	آخری تازہ کاری: %@
+legal.englishNotice	یہ دستاویز عربی اور انگریزی میں دستیاب ہے؛ انگریزی متن دکھایا جا رہا ہے۔
+diag.title	تشخیص اور مدد
+diag.intro	ایپ خود کو جانچتی ہے اور ایک تکنیکی رپورٹ تیار کرتی ہے جو ڈویلپر کو مسئلے کی وجہ جاننے میں مدد دیتی ہے۔ جب تک آپ «بھیجیں» نہ دبائیں کچھ نہیں بھیجا جاتا۔
+diag.health	حالت کی جانچ
+diag.running	جانچ جاری ہے…
+diag.runAgain	دوبارہ جانچیں
+diag.check.times	نماز کے اوقات
+diag.check.notifications	اطلاعات اور اذان
+diag.check.location	مقام
+diag.check.content	قرآن کا مواد
+diag.check.server	سرور سے رابطہ
+diag.check.storage	اسٹوریج
+diag.check.crashes	کریش رپورٹس
+diag.detail.noLocation	ابھی کوئی شہر منتخب نہیں
+diag.detail.polar	اس عرض بلد پر کچھ اوقات کا حساب ممکن نہیں؛ بلند عرض بلد کا اصول منتخب کریں
+diag.detail.pending	%d اطلاعات شیڈول ہیں
+diag.detail.notifOff	اطلاعات کی اجازت نہیں یا کوئی شیڈول نہیں
+diag.detail.verified	متن کی تصدیق ہو گئی
+diag.detail.unverified	متن کی تصدیق نہیں ہو سکی؛ ایپ دوبارہ انسٹال کریں
+diag.detail.latency	منسلک (%d ملی سیکنڈ)
+diag.detail.offline	سرور تک رسائی نہیں؛ آف لائن فیچرز کام کرتے ہیں
+diag.detail.lowDisk	خالی جگہ کم ہے؛ تلاوتیں ڈاؤن لوڈ نہ ہو سکیں
+diag.detail.noCrashes	کوئی کریش درج نہیں
+diag.detail.crashes	سسٹم کی %d رپورٹس
+diag.level.ok	ٹھیک
+diag.level.warning	انتباہ
+diag.level.problem	مسئلہ
+diag.noteTitle	مسئلہ بیان کریں (اختیاری)
+diag.notePlaceholder	مثال: آج فجر کی اذان نہیں چلی
+diag.noteFooter	ذاتی معلومات نہ لکھیں۔ ہو سکے تو مسئلے تک پہنچنے کے مراحل لکھیں۔
+diag.send	ڈویلپر کو بھیجیں
+diag.sentTitle	رپورٹ موصول ہو گئی
+diag.sentBody	یہ حوالہ نمبر محفوظ رکھیں اور رابطے کے وقت بتائیں۔
+diag.export	رپورٹ فائل بنائیں
+diag.shareFile	فائل شیئر کریں
+diag.privacyFooter	رپورٹ میں حساب کی ترتیبات، تقریبی نقاط کے ساتھ شہر، اجازتوں کی حالت اور تکنیکی لاگ شامل ہیں، اور یہ 90 دن بعد سرور سے حذف ہو جاتی ہے۔ تفصیل رازداری کی پالیسی میں ہے۔
+diag.showReport	رپورٹ کا مواد دکھائیں
+diag.sendUnavailable	اس وقت بھیجنا ممکن نہیں؛ اس کے بجائے فائل شیئر کریں۔
+diag.sendFailed	بھیجا نہیں جا سکا؛ رابطہ چیک کریں یا فائل شیئر کریں۔

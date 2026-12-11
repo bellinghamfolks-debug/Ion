@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Mihrab";
+"NSLocationWhenInUseUsageDescription" = "Mihrab menggunakan lokasi Anda untuk menghitung waktu salat dan arah kiblat hanya di perangkat Anda. Lokasi tidak pernah dikirim ke server.";
+"NSMotionUsageDescription" = "Mihrab menggunakan sensor gerak untuk menstabilkan kompas dan mendeteksi gangguan magnet di layar kiblat.";

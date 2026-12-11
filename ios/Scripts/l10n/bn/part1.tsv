@@ -1,0 +1,111 @@
+tab.home	হোম
+tab.prayer	নামাজের সময়
+tab.quran	কুরআন
+tab.worship	ইবাদত
+tab.more	আরও
+common.back	পেছনে
+common.cancel	বাতিল
+common.copy	কপি
+common.delete	মুছুন
+common.dismiss	বন্ধ করুন
+common.done	সম্পন্ন
+common.inDays	%ld দিনের মধ্যে
+common.less	কম
+common.more	আরও
+common.next	পরবর্তী
+common.nextDay	পরের দিন
+common.none	কোনোটি নয়
+common.notFound	পাওয়া যায়নি
+common.notFoundBody	এই বিষয়বস্তু পাওয়া যায়নি। এটি হালনাগাদ বা সরানো হয়ে থাকতে পারে।
+common.notSet	নির্ধারিত নয়
+common.off	বন্ধ
+common.open	খুলুন
+common.previousDay	আগের দিন
+common.reset	রিসেট
+common.save	সংরক্ষণ
+common.share	শেয়ার
+common.today	আজ
+error.network	সংযোগ করা যায়নি। আবার চেষ্টা করুন।
+content.downloadFailed	কুরআনের পাঠ প্রস্তুত করা যায়নি।
+content.missing	কুরআনের পাঠ এখনো ইনস্টল হয়নি। যাচাইকৃত উৎস থেকে ডাউনলোড করতে ইন্টারনেটে সংযুক্ত হোন।
+content.retry	আবার চেষ্টা করুন
+update.required	অ্যাপের একটি আবশ্যক আপডেট আছে
+prayer.fajr	ফজর
+prayer.sunrise	সূর্যোদয়
+prayer.dhuhr	যোহর
+prayer.asr	আসর
+prayer.maghrib	মাগরিব
+prayer.isha	ইশা
+prayer.imsak	ইমসাক
+prayer.midnight	মধ্যরাত
+prayer.lastThird	রাতের শেষ তৃতীয়াংশ
+prayer.tahajjud	তাহাজ্জুদ
+prayer.next	পরবর্তী
+prayer.monthly	মাসিক সময়সূচি
+prayer.exportCSV	সময়সূচি রপ্তানি
+prayer.section.times	আজকের সময়
+prayer.section.night	রাত
+prayer.settings	হিসাবের সেটিংস
+prayer.methodFooter	পদ্ধতি: %@ · আসর: %@
+status.onTime	সময়মতো
+status.late	দেরিতে
+status.missed	ছুটে গেছে
+status.madeUp	কাজা আদায়
+status.none	লিপিবদ্ধ নয়
+status.clear	মুছুন
+tracker.logPrayer	%@ লিপিবদ্ধ করুন
+method.ummAlQura	উম্মুল কুরা
+method.muslimWorldLeague	মুসলিম ওয়ার্ল্ড লীগ
+method.isna	ISNA (উত্তর আমেরিকা)
+method.egyptian	মিশরীয় সাধারণ কর্তৃপক্ষ
+method.karachi	ইসলামি বিজ্ঞান বিশ্ববিদ্যালয়, করাচি
+method.dubai	দুবাই
+method.kuwait	কুয়েত
+method.qatar	কাতার
+method.singapore	সিঙ্গাপুর
+method.turkey	তুরস্ক (দিয়ানেত)
+method.tehran	তেহরান
+method.france	ফ্রান্স (12°)
+method.custom	কাস্টম
+method.desc.fajr	ফজর %.1f°
+method.desc.ishaAngle	ইশা %.1f°
+method.desc.ishaMinutes	মাগরিবের %ld মিনিট পর ইশা
+method.desc.ishaMinutesRamadan	মাগরিবের %ld মিনিট পর ইশা (রমজানে %ld)
+asr.standard	সাধারণ (শাফেয়ি, মালেকি, হাম্বলি)
+asr.hanafi	হানাফি
+highLat.none	কোনোটি নয়
+highLat.middleOfNight	মধ্যরাত
+highLat.seventhOfNight	রাতের এক-সপ্তমাংশ
+highLat.twilightAngle	গোধূলির কোণ
+numerals.automatic	স্বয়ংক্রিয়
+numerals.western	123
+numerals.arabicIndic	١٢٣
+theme.system	সিস্টেম
+theme.light	উজ্জ্বল
+theme.dark	গাঢ়
+compass.N	উ
+compass.E	পূ
+compass.S	দ
+compass.W	প
+occasion.islamicNewYear	হিজরি নববর্ষ
+occasion.tasua	তাসুআ
+occasion.ashura	আশুরা
+occasion.ramadanStart	রমজানের শুরু
+occasion.lastTenNights	শেষ দশ রাত
+occasion.eidAlFitr	ঈদুল ফিতর
+occasion.shawwalFasting	শাওয়ালের ছয় রোজা
+occasion.firstTenDhulHijjah	জিলহজের প্রথম দশ দিন
+occasion.dayOfTarwiyah	তারবিয়ার দিন
+occasion.dayOfArafah	আরাফার দিন
+occasion.eidAlAdha	ঈদুল আযহা
+occasion.daysOfTashreeq	আইয়ামে তাশরিক
+occasion.whiteDays	আইয়ামে বীয
+voluntary.rawatib	সুন্নাতে রাতিবা
+voluntary.duha	চাশত (দুহা)
+voluntary.witr	বিতর
+voluntary.tahajjud	রাতের নামাজ
+voluntary.taraweeh	তারাবিহ
+fast.ramadan	রমজানের রোজা
+fast.voluntary	নফল রোজা
+fast.makeUp	কাজা রোজা
+fast.vow	মানতের রোজা

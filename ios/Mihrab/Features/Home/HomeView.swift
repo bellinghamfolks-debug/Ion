@@ -54,6 +54,7 @@ struct HomeView: View {
         .ignoresSafeArea(edges: .top)
         .background(OrnateBackground(section: .home))
         .navigationTitle("tab.home")
+        .trackScreen("home")
         .toolbarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbar {

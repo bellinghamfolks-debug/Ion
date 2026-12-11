@@ -69,6 +69,7 @@ struct PrayerTimesView: View {
         }
         .mihrabScreen(.prayer)
         .navigationTitle("tab.prayer")
+        .trackScreen("prayer")
     }
 
     /// The chosen day over its sky: today's sky as it is now, other days at the hour of their next prayer.

@@ -1,0 +1,114 @@
+home.nextPrayer	Salat berikutnya: %@
+home.currentPrayer	Saat ini: %@
+home.periodProgress	Kemajuan waktu saat ini
+home.speakCountdown	Ucapkan sisa waktu
+home.spoken	%@ dalam %@
+home.sunPosition	Posisi matahari
+home.sunPosition.day	Siang
+home.sunPosition.night	Malam
+home.todaySchedule	Jadwal hari ini
+home.todayProgress	Kemajuan hari ini
+home.prayersCount	%ld dari %ld salat
+home.pagesCount	%ld dari %ld halaman
+home.logPrayers	Catat salat
+home.adhkarHint	Zikir untuk waktu ini sudah siap
+home.dailyAyah	Ayat hari ini
+home.openInReader	Buka di mushaf
+home.dailyHadith	Hadis hari ini
+home.explanation	Penjelasan
+home.insights	Ringkasan
+home.noLocation.title	Atur lokasi Anda
+home.noLocation.body	Lokasi diperlukan untuk menghitung waktu salat dan kiblat. Lokasi tetap di perangkat Anda.
+home.noLocation.action	Atur lokasi
+home.polar.title	Waktu hari ini tidak terdefinisi secara astronomis
+home.polar.body	Di lokasi Anda matahari tidak terbenam atau terbit hari ini. Pilih aturan lintang tinggi untuk menampilkan waktu perkiraan.
+home.polar.action	Pilih aturan
+home.highLatitudeNote	Beberapa waktu diperkirakan dengan aturan lintang tinggi.
+insights.week	Anda mencatat %ld dari %ld salat minggu ini
+insights.streak	%ld hari berturut-turut dengan lima salat lengkap
+insights.gentle	Angka ini hanya untuk Anda dan tetap di perangkat Anda.
+quick.qibla	Kiblat
+quick.tasbeeh	Tasbih
+quick.duas	Doa
+quick.calendar	Kalender
+quick.khatma	Khatam
+quick.zakat	Zakat
+quick.assistant	Asisten
+source.prefix	Sumber:
+onboarding.welcome.title	Selamat datang di Mihrab
+onboarding.welcome.body	Waktu salat, kiblat, Al-Qur'an, dan zikir dalam satu tempat, tanpa internet.
+onboarding.privacy	Tanpa akun, tanpa iklan. Data Anda tetap di perangkat; hanya statistik penggunaan anonim yang dibagikan, dan Anda bisa mematikannya di Pengaturan.
+onboarding.location.title	Di mana Anda salat?
+onboarding.location.body	Lokasi Anda hanya dipakai untuk menghitung waktu dan kiblat, dan tidak pernah dikirim ke server.
+onboarding.location.auto	Gunakan lokasi saya saat ini
+onboarding.location.manual	Pilih kota secara manual
+onboarding.method.title	Metode perhitungan
+onboarding.method.body	Kami memilih metode yang dipakai di negara Anda. Anda bisa mengubahnya kapan saja.
+onboarding.notifications.title	Pengingat salat
+onboarding.notifications.body	Dapatkan pemberitahuan saat waktu salat masuk. Anda yang memilih pengingat mana.
+onboarding.notifications.allow	Izinkan notifikasi
+onboarding.notifications.later	Nanti
+onboarding.stepOf	Langkah %ld dari %ld
+location.title	Lokasi
+location.searchPrompt	Cari kota
+location.searchResults	Hasil pencarian
+location.cities	Kota (luring)
+location.coordinates	Koordinat manual
+location.latitude	Lintang
+location.longitude	Bujur
+location.useCoordinates	Gunakan koordinat
+settings.title	Pengaturan
+settings.general	Umum
+settings.language	Bahasa
+settings.language.system	Bahasa perangkat
+settings.language.restart	Bahasa berlaku setelah aplikasi dibuka ulang.
+settings.theme	Tampilan
+settings.numerals	Angka
+settings.clock	Jam
+settings.clock.system	Pengaturan perangkat
+settings.clock.12	12 jam
+settings.clock.24	24 jam
+settings.location	Lokasi
+settings.currentLocation	Lokasi saat ini
+settings.changeLocation	Ubah lokasi
+settings.noLocation	Lokasi belum diatur
+settings.useCurrentLocation	Gunakan lokasi saya saat ini
+settings.travelMode	Mode perjalanan
+settings.travelMode.footer	Memperbarui waktu otomatis saat Anda pindah kota atau zona waktu.
+settings.display	Tampilan
+settings.showImsak	Tampilkan Imsak
+settings.showNight	Tampilkan tengah malam dan sepertiga akhir
+settings.liveActivity	Hitung mundur di Layar Terkunci
+settings.accessibility	Aksesibilitas
+settings.haptics	Getaran
+settings.spokenCountdown	Hitung mundur bersuara
+settings.accessibility.footer	Aplikasi mendukung VoiceOver, teks lebih besar, Kurangi Gerakan, dan Tingkatkan Kontras.
+settings.data	Data
+settings.worshipTracking	Catatan ibadah
+settings.iCloudSync	Sinkronisasi iCloud
+settings.iCloudSync.footer	Opsional. Menyinkronkan catatan Anda antarperangkat melalui akun iCloud Anda sendiri; kami tidak pernah melihatnya. Berlaku setelah aplikasi dibuka ulang.
+settings.diagnostics	Bagikan laporan crash
+settings.diagnostics.footer	Opsional. Mengirim laporan crash anonim dari Apple untuk memperbaiki aplikasi, tanpa lokasi atau catatan Anda.
+settings.yourData	Data Anda
+settings.export	Ekspor data saya
+settings.shareExport	Bagikan file ekspor
+settings.erase	Hapus semua data saya
+settings.erase.confirm	Hapus semua data?
+settings.erase.message	Semua yang disimpan aplikasi di perangkat ini, dan salinan sinkronnya jika sinkronisasi aktif, akan dihapus. Tindakan ini tidak dapat dibatalkan.
+settings.erase.action	Hapus permanen
+settings.notifications	Notifikasi
+settings.prayerCalculation	Perhitungan salat
+settings.calculation	Perhitungan
+settings.calculation.footer	Metode berbeda beberapa menit. Ikuti yang dipakai masjid atau negara Anda.
+settings.method	Metode
+settings.fajrAngle	Sudut Subuh %.1f°
+settings.ishaAngle	Sudut Isya %.1f°
+settings.asr	Asar
+settings.highLatitude	Lintang tinggi
+settings.adjustments	Penyesuaian manual (menit)
+settings.adjustments.footer	Untuk menyamakan dengan masjid Anda. Nilai positif membuat waktu lebih lambat.
+settings.minutesSigned	%+ld mnt
+settings.imsakMinutes	Imsak %ld mnt sebelum Subuh
+settings.hijri	Tanggal Hijriah
+settings.hijriAdjustment	Penyesuaian Hijriah: %+ld hari
+settings.hijri.footer	Kalender mengikuti Umm al-Qura. Sesuaikan dengan hasil rukyat yang diumumkan di negara Anda.

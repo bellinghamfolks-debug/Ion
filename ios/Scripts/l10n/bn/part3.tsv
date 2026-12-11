@@ -1,0 +1,111 @@
+notifications.title	বিজ্ঞপ্তি
+notifications.denied	সেটিংসে এই অ্যাপের বিজ্ঞপ্তি বন্ধ আছে।
+notifications.openSettings	সেটিংস খুলুন
+notifications.prayers	নামাজ
+notifications.iosLimit	iOS সর্বোচ্চ ৬৪টি নির্ধারিত বিজ্ঞপ্তি অনুমোদন করে, তাই সামনের দিনগুলো নির্ধারিত হয় এবং অ্যাপ খুললেই হালনাগাদ হয়। বিজ্ঞপ্তির শব্দ ৩০ সেকেন্ডে সীমিত।
+notifications.worship	ইবাদত
+notifications.jumuah	জুমার স্মরণিকা
+notifications.kahf	জুমার দিনে সূরা কাহফ
+notifications.morningAdhkar	সকালের জিকির
+notifications.eveningAdhkar	সন্ধ্যার জিকির
+notifications.lastThird	রাতের শেষ তৃতীয়াংশ
+notifications.recommendedFasts	মুস্তাহাব রোজার দিন
+notifications.mondayThursday	সোম ও বৃহস্পতিবারের রোজা
+notifications.ramadan	রমজান
+notifications.suhoor	সেহরি
+notifications.taraweeh	তারাবিহ
+notifications.qadr	শেষ দশকের বিজোড় রাত
+notifications.minutes	%ld মিনিট
+notifications.pendingCount	এখন নির্ধারিত: %ld
+notifications.enabled	চালু
+notifications.sound	শব্দ
+notifications.soundFooter	বিজ্ঞপ্তিতে আজানের প্রথম ২৯ সেকেন্ড বাজে (iOS-এর সীমা); খুললে পুরো আজান বাজে। রেকর্ডিংগুলো Wikimedia Commons থেকে, মুক্ত লাইসেন্সে।
+notifications.preReminder	আগাম স্মরণিকা
+notif.adhan.title	%@ এর সময় হয়েছে
+notif.adhan.body	%@ · %@
+notif.sunrise.title	সূর্যোদয়
+notif.sunrise.body	ফজরের সময় শেষ হয়েছে।
+notif.pre.title	%@ শীঘ্রই
+notif.pre.body	%ld মিনিট পর
+notif.jumuah.title	জুমা
+notif.jumuah.body	জুমার নামাজের স্মরণিকা।
+notif.kahf.title	সূরা কাহফ
+notif.kahf.body	আজ সূরা কাহফ পড়ার স্মরণিকা।
+notif.morning.title	সকালের জিকির
+notif.morning.body	আপনার সকালের জিকির প্রস্তুত।
+notif.evening.title	সন্ধ্যার জিকির
+notif.evening.body	আপনার সন্ধ্যার জিকির প্রস্তুত।
+notif.suhoor.title	সেহরি
+notif.suhoor.body	%ld মিনিট পর সেহরি শেষ।
+notif.taraweeh.title	তারাবিহ
+notif.taraweeh.body	তারাবিহর স্মরণিকা।
+notif.lastThird.title	রাতের শেষ তৃতীয়াংশ
+notif.lastThird.body	রাতের শেষ তৃতীয়াংশ শুরু হয়েছে।
+notif.fast.title	আগামীকাল রোজা
+notif.fast.body	আগামীকাল %@।
+notif.fast.mondayThursday	আগামীকাল মুস্তাহাব রোজার দিন।
+notif.qadr.title	বিজোড় রাত
+notif.qadr.body	আজ রাত শেষ দশকের একটি বিজোড় রাত।
+notif.refresh.title	বিজ্ঞপ্তি হালনাগাদে মিহরাব খুলুন
+notif.refresh.body	নির্ধারিত বিজ্ঞপ্তি শেষ হয়ে গেছে। সামনের দিনগুলোর জন্য অ্যাপ খুলুন।
+sound.system	সিস্টেম শব্দ
+sound.chime	মিহরাব ঘণ্টাধ্বনি
+sound.silent	নীরব
+qibla.title	কিবলা
+qibla.compass	কিবলা কম্পাস
+qibla.aligned	আপনি কিবলামুখী
+qibla.turnRight	ডানে %ld ডিগ্রি ঘুরুন
+qibla.turnLeft	বামে %ld ডিগ্রি ঘুরুন
+qibla.turnDegrees	%ld ডিগ্রি ঘুরুন
+qibla.bearing	উত্তর থেকে কোণ
+qibla.bearingFromNorth	কিবলা উত্তর থেকে %ld°
+qibla.degrees	%.1f°
+qibla.distance	কাবার দূরত্ব
+qibla.north	উত্তর
+qibla.trueNorth	প্রকৃত উত্তর
+qibla.magneticNorth	চৌম্বক উত্তর
+qibla.audioGuidance	শব্দ নির্দেশনা
+qibla.tips	ডিভাইস সমতলে ধরুন, ধাতু, চুম্বক ও ইলেকট্রনিক্স থেকে দূরে।
+qibla.interference	কাছে চৌম্বকীয় বিঘ্ন আছে; পাঠ ভুল হতে পারে।
+qibla.calibrate	কম্পাস ঠিক করতে ডিভাইসটি ৮ আকারে ঘোরান।
+qibla.noCompass.title	কম্পাস নেই
+qibla.noCompass.body	এই ডিভাইসে কম্পাস নেই। কিবলার দিক উত্তর থেকে ডিগ্রিতে দেখানো হয়েছে।
+calendar.title	হিজরি ক্যালেন্ডার
+calendar.previousMonth	আগের মাস
+calendar.nextMonth	পরের মাস
+calendar.occasions	বিশেষ দিন
+calendar.today	আজ
+calendar.adjustmentNote	তারিখগুলো উম্মুল কুরা অনুসারে এবং আপনার দেশের ঘোষণার চেয়ে এক দিন আলাদা হতে পারে।
+calendar.adjust	হিজরি তারিখ সমন্বয়
+calendar.type	তারিখের ধরন
+calendar.gregorian	খ্রিস্টীয়
+calendar.hijri	হিজরি
+ramadan.title	রমজান
+ramadan.day	রমজানের %ld তম দিন
+ramadan.dayOf	দিন %ld/%ld
+ramadan.iftarAt	ইফতার %@
+ramadan.imsakAt	ইমসাক %@
+ramadan.open	রমজান ড্যাশবোর্ড
+ramadan.suhoorEnds	সেহরির শেষ
+ramadan.iftar	ইফতার
+ramadan.untilSuhoorEnds	সেহরি শেষ হতে
+ramadan.untilIftar	ইফতার পর্যন্ত
+ramadan.today	আজ
+ramadan.fastingToday	আজ রোজা
+ramadan.oddNightTonight	আজ রাত বিজোড় রাত
+ramadan.countdownTitle	পরবর্তী রমজান
+ramadan.daysUntil	%ld দিন পর
+ramadan.dateNote	তারিখ উম্মুল কুরা থেকে আনুমানিক; সরকারি চাঁদ দেখাই চূড়ান্ত।
+ramadan.timetable	রমজানের সময়সূচি
+ramadan.rowA11y	দিন %ld: ইমসাক %@, ফজর %@, মাগরিব %@
+ramadan.tools	রমজানের সরঞ্জাম
+ramadan.khatma	রমজানের খতম
+ramadan.duas	রোজার দোয়া
+ramadan.lastTen	শেষ দশ রাত
+ramadan.lastTen.body	লাইলাতুল কদর রমজানের শেষ দশ রাতে, সম্ভবত বিজোড় রাতে। প্রতিটি রাত আগের দিনের সূর্যাস্তে শুরু হয়।
+ramadan.oddNights	বিজোড় রাত
+ramadan.nightNumber	রাত %ld
+ramadan.qadrDua	লাইলাতুল কদরের দোয়া
+ramadan.qadrSource	«হে আল্লাহ, আপনি ক্ষমাশীল, ক্ষমা করতে ভালোবাসেন, তাই আমাকে ক্ষমা করুন।» তিরমিজি ও ইবনে মাজাহ বর্ণনা করেছেন।
+ramadan.eid	ঈদ
+ramadan.eidNote	ঈদের তারিখ আনুমানিক; শাওয়ালের চাঁদ দেখাই চূড়ান্ত।

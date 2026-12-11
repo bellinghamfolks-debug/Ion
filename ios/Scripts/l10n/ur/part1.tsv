@@ -1,0 +1,111 @@
+tab.home	ہوم
+tab.prayer	نماز کے اوقات
+tab.quran	قرآن
+tab.worship	عبادت
+tab.more	مزید
+common.back	واپس
+common.cancel	منسوخ
+common.copy	کاپی
+common.delete	حذف کریں
+common.dismiss	بند کریں
+common.done	ہو گیا
+common.inDays	%ld دن میں
+common.less	کم
+common.more	مزید
+common.next	اگلا
+common.nextDay	اگلا دن
+common.none	کوئی نہیں
+common.notFound	نہیں ملا
+common.notFoundBody	یہ مواد نہیں مل سکا۔ ہو سکتا ہے اسے اپ ڈیٹ یا ہٹا دیا گیا ہو۔
+common.notSet	مقرر نہیں
+common.off	بند
+common.open	کھولیں
+common.previousDay	پچھلا دن
+common.reset	دوبارہ ترتیب دیں
+common.save	محفوظ کریں
+common.share	شیئر کریں
+common.today	آج
+error.network	رابطہ نہیں ہو سکا۔ دوبارہ کوشش کریں۔
+content.downloadFailed	قرآن کا متن تیار نہیں ہو سکا۔
+content.missing	قرآن کا متن ابھی انسٹال نہیں ہوا۔ تصدیق شدہ ماخذ سے ڈاؤن لوڈ کرنے کے لیے انٹرنیٹ سے جڑیں۔
+content.retry	دوبارہ کوشش کریں
+update.required	ایپ کی ایک ضروری اپ ڈیٹ دستیاب ہے
+prayer.fajr	فجر
+prayer.sunrise	طلوعِ آفتاب
+prayer.dhuhr	ظہر
+prayer.asr	عصر
+prayer.maghrib	مغرب
+prayer.isha	عشاء
+prayer.imsak	امساک
+prayer.midnight	نصف شب
+prayer.lastThird	رات کا آخری تہائی
+prayer.tahajjud	تہجد
+prayer.next	اگلی
+prayer.monthly	ماہانہ نظام الاوقات
+prayer.exportCSV	نظام الاوقات برآمد کریں
+prayer.section.times	آج کے اوقات
+prayer.section.night	رات
+prayer.settings	حساب کی ترتیبات
+prayer.methodFooter	طریقہ: %@ · عصر: %@
+status.onTime	بروقت
+status.late	تاخیر سے
+status.missed	چھوٹ گئی
+status.madeUp	قضا ادا کی
+status.none	درج نہیں
+status.clear	صاف کریں
+tracker.logPrayer	%@ درج کریں
+method.ummAlQura	ام القریٰ
+method.muslimWorldLeague	رابطہ عالم اسلامی
+method.isna	ISNA (شمالی امریکہ)
+method.egyptian	مصری جنرل اتھارٹی
+method.karachi	جامعہ علوم اسلامیہ، کراچی
+method.dubai	دبئی
+method.kuwait	کویت
+method.qatar	قطر
+method.singapore	سنگاپور
+method.turkey	ترکی (دیانت)
+method.tehran	تہران
+method.france	فرانس (12°)
+method.custom	حسبِ منشا
+method.desc.fajr	فجر %.1f°
+method.desc.ishaAngle	عشاء %.1f°
+method.desc.ishaMinutes	عشاء مغرب کے %ld منٹ بعد
+method.desc.ishaMinutesRamadan	عشاء مغرب کے %ld منٹ بعد (رمضان میں %ld)
+asr.standard	جمہور (شافعی، مالکی، حنبلی)
+asr.hanafi	حنفی
+highLat.none	کوئی نہیں
+highLat.middleOfNight	نصف شب
+highLat.seventhOfNight	رات کا ساتواں حصہ
+highLat.twilightAngle	شفق کا زاویہ
+numerals.automatic	خودکار
+numerals.western	123
+numerals.arabicIndic	١٢٣
+theme.system	سسٹم
+theme.light	روشن
+theme.dark	تاریک
+compass.N	ش
+compass.E	ق
+compass.S	ج
+compass.W	غ
+occasion.islamicNewYear	اسلامی نیا سال
+occasion.tasua	تاسوعاء
+occasion.ashura	عاشوراء
+occasion.ramadanStart	آغازِ رمضان
+occasion.lastTenNights	آخری دس راتیں
+occasion.eidAlFitr	عید الفطر
+occasion.shawwalFasting	شوال کے چھ روزے
+occasion.firstTenDhulHijjah	ذوالحجہ کے پہلے دس دن
+occasion.dayOfTarwiyah	یوم الترویہ
+occasion.dayOfArafah	یوم عرفہ
+occasion.eidAlAdha	عید الاضحیٰ
+occasion.daysOfTashreeq	ایامِ تشریق
+occasion.whiteDays	ایامِ بیض
+voluntary.rawatib	سنن مؤکدہ (رواتب)
+voluntary.duha	چاشت
+voluntary.witr	وتر
+voluntary.tahajjud	قیام اللیل
+voluntary.taraweeh	تراویح
+fast.ramadan	رمضان کا روزہ
+fast.voluntary	نفلی روزہ
+fast.makeUp	قضا روزہ
+fast.vow	نذر کا روزہ

@@ -1,0 +1,111 @@
+notifications.title	Notifikasi
+notifications.denied	Notifikasi untuk aplikasi ini dimatikan di Pengaturan.
+notifications.openSettings	Buka Pengaturan
+notifications.prayers	Salat
+notifications.iosLimit	iOS mengizinkan paling banyak 64 notifikasi terjadwal, jadi hari-hari mendatang dijadwalkan dan diperbarui setiap kali Anda membuka aplikasi. Suara pengingat dibatasi 30 detik.
+notifications.worship	Ibadah
+notifications.jumuah	Pengingat Jumat
+notifications.kahf	Surah Al-Kahf pada hari Jumat
+notifications.morningAdhkar	Zikir pagi
+notifications.eveningAdhkar	Zikir petang
+notifications.lastThird	Sepertiga malam terakhir
+notifications.recommendedFasts	Hari puasa sunah
+notifications.mondayThursday	Puasa Senin dan Kamis
+notifications.ramadan	Ramadan
+notifications.suhoor	Sahur
+notifications.taraweeh	Tarawih
+notifications.qadr	Malam ganjil sepuluh terakhir
+notifications.minutes	%ld mnt
+notifications.pendingCount	Terjadwal saat ini: %ld
+notifications.enabled	Aktif
+notifications.sound	Suara
+notifications.soundFooter	Notifikasi memutar 29 detik pertama azan (batas iOS); membukanya memutar azan lengkap. Rekamannya berlisensi bebas dari Wikimedia Commons.
+notifications.preReminder	Pengingat sebelumnya
+notif.adhan.title	Waktunya %@
+notif.adhan.body	%@ · %@
+notif.sunrise.title	Terbit
+notif.sunrise.body	Waktu Subuh telah berakhir.
+notif.pre.title	%@ segera tiba
+notif.pre.body	Dalam %ld menit
+notif.jumuah.title	Jumat
+notif.jumuah.body	Pengingat salat Jumat.
+notif.kahf.title	Surah Al-Kahf
+notif.kahf.body	Pengingat membaca Surah Al-Kahf hari ini.
+notif.morning.title	Zikir pagi
+notif.morning.body	Zikir pagi Anda sudah siap.
+notif.evening.title	Zikir petang
+notif.evening.body	Zikir petang Anda sudah siap.
+notif.suhoor.title	Sahur
+notif.suhoor.body	Sahur berakhir dalam %ld menit.
+notif.taraweeh.title	Tarawih
+notif.taraweeh.body	Pengingat salat Tarawih.
+notif.lastThird.title	Sepertiga malam terakhir
+notif.lastThird.body	Sepertiga malam terakhir telah dimulai.
+notif.fast.title	Puasa besok
+notif.fast.body	Besok adalah %@.
+notif.fast.mondayThursday	Besok adalah hari puasa sunah.
+notif.qadr.title	Malam ganjil
+notif.qadr.body	Malam ini salah satu malam ganjil sepuluh terakhir.
+notif.refresh.title	Buka Mihrab untuk memperbarui pengingat
+notif.refresh.body	Pengingat terjadwal sudah habis. Buka aplikasi untuk menjadwalkan hari-hari berikutnya.
+sound.system	Suara sistem
+sound.chime	Lonceng Mihrab
+sound.silent	Senyap
+qibla.title	Kiblat
+qibla.compass	Kompas kiblat
+qibla.aligned	Anda menghadap kiblat
+qibla.turnRight	Putar ke kanan %ld derajat
+qibla.turnLeft	Putar ke kiri %ld derajat
+qibla.turnDegrees	Putar %ld derajat
+qibla.bearing	Arah dari utara
+qibla.bearingFromNorth	Kiblat berada %ld° dari utara
+qibla.degrees	%.1f°
+qibla.distance	Jarak ke Ka'bah
+qibla.north	Utara
+qibla.trueNorth	Utara sejati
+qibla.magneticNorth	Utara magnetik
+qibla.audioGuidance	Panduan suara
+qibla.tips	Pegang perangkat mendatar, jauh dari logam, magnet, dan barang elektronik.
+qibla.interference	Ada gangguan magnet di dekat Anda; hasil mungkin tidak akurat.
+qibla.calibrate	Gerakkan perangkat membentuk angka 8 untuk mengkalibrasi kompas.
+qibla.noCompass.title	Tidak ada kompas
+qibla.noCompass.body	Perangkat ini tidak memiliki kompas. Arah kiblat ditampilkan dalam derajat dari utara.
+calendar.title	Kalender Hijriah
+calendar.previousMonth	Bulan sebelumnya
+calendar.nextMonth	Bulan berikutnya
+calendar.occasions	Hari penting
+calendar.today	hari ini
+calendar.adjustmentNote	Tanggal mengikuti kalender Umm al-Qura dan bisa berbeda sehari dari pengumuman negara Anda.
+calendar.adjust	Sesuaikan tanggal Hijriah
+calendar.type	Jenis tanggal
+calendar.gregorian	Masehi
+calendar.hijri	Hijriah
+ramadan.title	Ramadan
+ramadan.day	Hari ke-%ld Ramadan
+ramadan.dayOf	Hari %ld dari %ld
+ramadan.iftarAt	Berbuka %@
+ramadan.imsakAt	Imsak %@
+ramadan.open	Dasbor Ramadan
+ramadan.suhoorEnds	Akhir sahur
+ramadan.iftar	Berbuka
+ramadan.untilSuhoorEnds	Hingga sahur berakhir
+ramadan.untilIftar	Hingga berbuka
+ramadan.today	Hari ini
+ramadan.fastingToday	Berpuasa hari ini
+ramadan.oddNightTonight	Malam ini malam ganjil
+ramadan.countdownTitle	Ramadan berikutnya
+ramadan.daysUntil	Dalam %ld hari
+ramadan.dateNote	Tanggal diperkirakan dari Umm al-Qura; rukyat resmi yang menentukan.
+ramadan.timetable	Jadwal Ramadan
+ramadan.rowA11y	Hari %ld: Imsak %@, Subuh %@, Magrib %@
+ramadan.tools	Alat Ramadan
+ramadan.khatma	Khatam Ramadan
+ramadan.duas	Doa puasa
+ramadan.lastTen	Sepuluh malam terakhir
+ramadan.lastTen.body	Lailatulqadar ada di sepuluh malam terakhir Ramadan, kemungkinan besar malam ganjil. Setiap malam dimulai saat matahari terbenam pada hari sebelumnya.
+ramadan.oddNights	Malam ganjil
+ramadan.nightNumber	Malam ke-%ld
+ramadan.qadrDua	Doa Lailatulqadar
+ramadan.qadrSource	"Ya Allah, Engkau Maha Pemaaf dan menyukai maaf, maka maafkanlah aku." Diriwayatkan oleh at-Tirmidzi dan Ibnu Majah.
+ramadan.eid	Id
+ramadan.eidNote	Tanggal Id diperkirakan; rukyat hilal Syawal yang menentukan.

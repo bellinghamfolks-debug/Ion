@@ -65,6 +65,7 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
             catch { log.error("add failed \(item.id): \(error.localizedDescription)") }
         }
         log.info("scheduled \(plan.count) notifications")
+        DiagnosticLog.shared.record("notifications", "scheduled \(plan.count)")
     }
 
     private func makeContent(_ item: PlannedNotification, settings: SharedSettings, zone: TimeZone) -> UNMutableNotificationContent {

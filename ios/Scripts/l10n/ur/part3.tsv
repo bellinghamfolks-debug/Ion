@@ -1,0 +1,111 @@
+notifications.title	اطلاعات
+notifications.denied	ترتیبات میں اس ایپ کی اطلاعات بند ہیں۔
+notifications.openSettings	ترتیبات کھولیں
+notifications.prayers	نمازیں
+notifications.iosLimit	iOS زیادہ سے زیادہ 64 شیڈول شدہ اطلاعات کی اجازت دیتا ہے، اس لیے آنے والے دن شیڈول ہوتے ہیں اور ہر بار ایپ کھولنے پر تازہ ہوتے ہیں۔ اطلاع کی آواز 30 سیکنڈ تک محدود ہے۔
+notifications.worship	عبادت
+notifications.jumuah	جمعہ کی یاد دہانی
+notifications.kahf	جمعہ کو سورۃ الکہف
+notifications.morningAdhkar	صبح کے اذکار
+notifications.eveningAdhkar	شام کے اذکار
+notifications.lastThird	رات کا آخری تہائی
+notifications.recommendedFasts	مستحب روزوں کے دن
+notifications.mondayThursday	پیر اور جمعرات کے روزے
+notifications.ramadan	رمضان
+notifications.suhoor	سحری
+notifications.taraweeh	تراویح
+notifications.qadr	آخری عشرے کی طاق راتیں
+notifications.minutes	%ld منٹ
+notifications.pendingCount	اس وقت شیڈول: %ld
+notifications.enabled	آن
+notifications.sound	آواز
+notifications.soundFooter	اطلاع اذان کے پہلے 29 سیکنڈ چلاتی ہے (iOS کی حد)؛ اسے کھولنے پر پوری اذان چلتی ہے۔ ریکارڈنگز آزاد لائسنس کے تحت Wikimedia Commons سے ہیں۔
+notifications.preReminder	پہلے سے یاد دہانی
+notif.adhan.title	%@ کا وقت ہو گیا
+notif.adhan.body	%@ · %@
+notif.sunrise.title	طلوعِ آفتاب
+notif.sunrise.body	فجر کا وقت ختم ہو گیا۔
+notif.pre.title	%@ قریب ہے
+notif.pre.body	%ld منٹ میں
+notif.jumuah.title	جمعہ
+notif.jumuah.body	نمازِ جمعہ کی یاد دہانی۔
+notif.kahf.title	سورۃ الکہف
+notif.kahf.body	آج سورۃ الکہف پڑھنے کی یاد دہانی۔
+notif.morning.title	صبح کے اذکار
+notif.morning.body	آپ کے صبح کے اذکار تیار ہیں۔
+notif.evening.title	شام کے اذکار
+notif.evening.body	آپ کے شام کے اذکار تیار ہیں۔
+notif.suhoor.title	سحری
+notif.suhoor.body	سحری %ld منٹ میں ختم ہوگی۔
+notif.taraweeh.title	تراویح
+notif.taraweeh.body	تراویح کی یاد دہانی۔
+notif.lastThird.title	رات کا آخری تہائی
+notif.lastThird.body	رات کا آخری تہائی شروع ہو گیا ہے۔
+notif.fast.title	کل روزہ
+notif.fast.body	کل %@ ہے۔
+notif.fast.mondayThursday	کل مستحب روزے کا دن ہے۔
+notif.qadr.title	طاق رات
+notif.qadr.body	آج رات آخری عشرے کی طاق راتوں میں سے ہے۔
+notif.refresh.title	اطلاعات تازہ کرنے کے لیے محراب کھولیں
+notif.refresh.body	شیڈول شدہ اطلاعات ختم ہو گئی ہیں۔ آنے والے دنوں کے لیے ایپ کھولیں۔
+sound.system	سسٹم کی آواز
+sound.chime	محراب کی گھنٹی
+sound.silent	خاموش
+qibla.title	قبلہ
+qibla.compass	قبلہ نما
+qibla.aligned	آپ کا رخ قبلہ کی طرف ہے
+qibla.turnRight	%ld درجے دائیں مڑیں
+qibla.turnLeft	%ld درجے بائیں مڑیں
+qibla.turnDegrees	%ld درجے مڑیں
+qibla.bearing	شمال سے زاویہ
+qibla.bearingFromNorth	قبلہ شمال سے %ld° پر ہے
+qibla.degrees	%.1f°
+qibla.distance	کعبہ تک فاصلہ
+qibla.north	شمال
+qibla.trueNorth	حقیقی شمال
+qibla.magneticNorth	مقناطیسی شمال
+qibla.audioGuidance	صوتی رہنمائی
+qibla.tips	آلے کو سیدھا رکھیں، دھات، مقناطیس اور برقی آلات سے دور۔
+qibla.interference	قریب مقناطیسی مداخلت ہے؛ ریڈنگ غلط ہو سکتی ہے۔
+qibla.calibrate	قطب نما کی درستی کے لیے آلے کو 8 کی شکل میں گھمائیں۔
+qibla.noCompass.title	قطب نما نہیں
+qibla.noCompass.body	اس آلے میں قطب نما نہیں ہے۔ قبلہ کی سمت شمال سے درجوں میں دکھائی گئی ہے۔
+calendar.title	ہجری کیلنڈر
+calendar.previousMonth	پچھلا مہینہ
+calendar.nextMonth	اگلا مہینہ
+calendar.occasions	مواقع
+calendar.today	آج
+calendar.adjustmentNote	تاریخیں ام القریٰ کیلنڈر کے مطابق ہیں اور آپ کے ملک کے اعلان سے ایک دن مختلف ہو سکتی ہیں۔
+calendar.adjust	ہجری تاریخ درست کریں
+calendar.type	تاریخ کی قسم
+calendar.gregorian	عیسوی
+calendar.hijri	ہجری
+ramadan.title	رمضان
+ramadan.day	رمضان کا %ld واں دن
+ramadan.dayOf	دن %ld از %ld
+ramadan.iftarAt	افطار %@
+ramadan.imsakAt	امساک %@
+ramadan.open	رمضان ڈیش بورڈ
+ramadan.suhoorEnds	سحری کا اختتام
+ramadan.iftar	افطار
+ramadan.untilSuhoorEnds	سحری ختم ہونے تک
+ramadan.untilIftar	افطار تک
+ramadan.today	آج
+ramadan.fastingToday	آج روزہ
+ramadan.oddNightTonight	آج طاق رات ہے
+ramadan.countdownTitle	اگلا رمضان
+ramadan.daysUntil	%ld دن میں
+ramadan.dateNote	تاریخ ام القریٰ سے تخمینی ہے؛ فیصلہ سرکاری رؤیتِ ہلال کا ہے۔
+ramadan.timetable	رمضان کا نظام الاوقات
+ramadan.rowA11y	دن %ld: امساک %@، فجر %@، مغرب %@
+ramadan.tools	رمضان کے اوزار
+ramadan.khatma	رمضان کا ختم
+ramadan.duas	روزے کی دعائیں
+ramadan.lastTen	آخری دس راتیں
+ramadan.lastTen.body	لیلۃ القدر رمضان کی آخری دس راتوں میں ہے، زیادہ امکان طاق رات کا ہے۔ ہر رات پچھلے دن کے غروبِ آفتاب سے شروع ہوتی ہے۔
+ramadan.oddNights	طاق راتیں
+ramadan.nightNumber	رات %ld
+ramadan.qadrDua	لیلۃ القدر کی دعا
+ramadan.qadrSource	«اے اللہ! تو معاف کرنے والا ہے، معافی کو پسند کرتا ہے، پس مجھے معاف فرما۔» ترمذی اور ابن ماجہ نے روایت کی۔
+ramadan.eid	عید
+ramadan.eidNote	عید کی تاریخ تخمینی ہے؛ فیصلہ شوال کی رؤیتِ ہلال کا ہے۔

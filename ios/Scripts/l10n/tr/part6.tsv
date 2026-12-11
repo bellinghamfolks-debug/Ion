@@ -1,0 +1,129 @@
+app.name	Mihrab
+dhikr.subhan	Sübhânallah
+dhikr.hamd	Elhamdülillah
+dhikr.takbir	Allâhu ekber
+dhikr.tahlil	Lâ ilâhe illallah
+dhikr.istighfar	Estağfirullah
+dhikr.istighfarTawbah	Estağfirullah ve etûbü ileyh
+dhikr.subhanBihamdihi	Sübhânallahi ve bihamdihî
+dhikr.subhanAzim	Sübhânallahi ve bihamdihî, sübhânallahil azîm
+dhikr.tahlilFull	Allah'tan başka ilah yoktur, O tektir, ortağı yoktur
+dhikr.hawqala	Lâ havle ve lâ kuvvete illâ billâh
+dhikr.salawat	Peygamber'e ﷺ salavat
+dhikr.seq.afterPrayer	Namaz sonrası tesbihat
+dhikr.seq.beforeSleep	Uyumadan önce tesbihat
+misbaha.material.amber	Kehribar
+misbaha.material.onyx	Oniks
+misbaha.material.turquoise	Turkuaz
+misbaha.material.pearl	İnci
+misbaha.material.olive	Zeytin ağacı
+misbaha.material.lapis	Lacivert taşı
+misbaha.stats	Tesbih istatistikleri
+misbaha.settings	Tesbih ayarları
+misbaha.resetConfirm	Bu zikrin sayacı sıfırlansın mı?
+misbaha.step	Adım %ld / %ld
+misbaha.changeHint	Başka bir zikir seçmek için iki kez dokunun
+misbaha.ofTarget	/ %ld
+misbaha.a11yValue	%ld / %ld
+misbaha.a11yHint	Saymak için yukarı, geri almak için aşağı kaydırın ya da herhangi bir yere dokunun
+misbaha.undo	Geri al
+misbaha.choose	Zikir seç
+misbaha.today	Bugün
+misbaha.roundDone	Tamamlandı: %@
+misbaha.sequences	Sıralı zikirler
+misbaha.adhkar	Zikirler
+misbaha.recommended	Sayı: %ld
+misbaha.addCustom	Özel zikir
+misbaha.customText	Zikir metni
+misbaha.custom	Özel zikir
+misbaha.beads	Taneler
+misbaha.haptics	Her tanede titreşim
+misbaha.sound	Tane sesi
+misbaha.keepAwake	Ekranı açık tut
+misbaha.showMeaning	Anlamını göster
+misbaha.widgetHint	Uygulamayı açmadan saymak için tesbih widget'ını Ana Ekrana ekleyin.
+misbaha.streak	Ardışık gün
+misbaha.lifetime	Tüm zamanlar
+misbaha.last14	Son 14 gün
+misbaha.privacy	Bu sayılar cihazınızda kalır.
+misbaha.start	Başla
+misbaha.heroValue	%@, bugün %ld
+worship.itemsCount	%ld zikir
+qibla.view	Görünüm
+qibla.compassView	Pusula
+qibla.kaabaView	3B Kâbe
+qibla.alignedHint	Kıbleye dönüksünüz
+reader.theme	Okuma teması
+reader.theme.ivory	Fildişi
+reader.theme.night	Gece
+reader.theme.manuscript	Yazma
+reader.ayahs	ayet
+reader.surahHeader	%@ suresi, %ld ayet
+reader.juz	%@. cüz
+intent.tasbeehCount.title	Bir zikir say
+widget.tasbeeh.name	Tesbih
+widget.tasbeeh.description	Ana Ekrandan tek dokunuşla zikir sayın.
+widget.tasbeeh.tap	Saymak için dokunun
+more.tagline	Namaz vakitleriniz, Kur'an ve zikirleriniz, cihazınızda gizli kalır
+adhkar.waking	Uyanınca
+duas.quranic	Kur'an'dan dualar
+duas.distress	Sıkıntı ve keder anında
+duas.guidance	İstihare
+duas.mosque	Camiye giriş ve çıkış
+duas.nature	Yağmur yağarken
+duas.travel	Yolculuk
+duas.fasting	Oruç
+sound.adhan.beautiful	Ezan (özgür kayıt 1)
+sound.adhan.azeez	Ezan — Aaqib Azeez
+sound.adhan.andrewler	Ezan (özgür kayıt 2)
+adhan.nowPlaying	Ezan okunuyor
+adhan.forPrayer	%@ ezanı
+adhan.title	Ezan
+adhan.stop	Ezanı durdur
+sources.adhan.name	Ezan kayıtları
+sources.adhan.detail	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), Aaqib Azeez'in “The Adhan” kaydı (CC0) ve “Azan” (Andrewler, CC BY-SA 4.0). Kırpıldı ve ses seviyesi eşitlendi; uyarlanmış Andrewler kaydı aynı lisansla paylaşılır.
+settings.privacy	Gizlilik
+settings.analytics	Anonim istatistik paylaş
+settings.analytics.footer	Özellik kullanımı, sürüm ve cihaz hakkında günlük anonim bir özet; konumunuz ya da okuduğunuz veya yazdığınız hiçbir şey olmadan. Geliştiricinin uygulamayı iyileştirmesine yardım eder ve çökme raporlarını gönderir. İstediğiniz zaman kapatın.
+legal.privacy.title	Gizlilik Politikası
+legal.terms.title	Kullanım Koşulları
+legal.updated	Son güncelleme: %@
+legal.englishNotice	Bu belge Arapça ve İngilizce mevcuttur; İngilizce metin gösteriliyor.
+diag.title	Tanılama ve Destek
+diag.intro	Uygulama kendini denetler ve geliştiricinin sorunun nedenini bulmasına yardım eden teknik bir rapor hazırlar. Gönder'e dokunmadıkça hiçbir şey gönderilmez.
+diag.health	Durum denetimi
+diag.running	Denetleniyor…
+diag.runAgain	Yeniden denetle
+diag.check.times	Namaz vakitleri
+diag.check.notifications	Bildirimler ve ezan
+diag.check.location	Konum
+diag.check.content	Kur'an içeriği
+diag.check.server	Sunucu bağlantısı
+diag.check.storage	Depolama
+diag.check.crashes	Çökme raporları
+diag.detail.noLocation	Henüz şehir seçilmedi
+diag.detail.polar	Bu enlemde bazı vakitler hesaplanamıyor; bir yüksek enlem kuralı seçin
+diag.detail.pending	%d bildirim zamanlandı
+diag.detail.notifOff	Bildirimlere izin verilmemiş ya da zamanlanmış bildirim yok
+diag.detail.verified	Metin doğrulandı
+diag.detail.unverified	Metin doğrulanamadı; uygulamayı yeniden yükleyin
+diag.detail.latency	Bağlı (%d ms)
+diag.detail.offline	Sunucuya ulaşılamıyor; çevrimdışı özellikler çalışıyor
+diag.detail.lowDisk	Boş alan az; tilavetler indirilemeyebilir
+diag.detail.noCrashes	Kayıtlı çökme yok
+diag.detail.crashes	Sistemden %d rapor
+diag.level.ok	Sorun yok
+diag.level.warning	Uyarı
+diag.level.problem	Sorun
+diag.noteTitle	Sorunu anlatın (isteğe bağlı)
+diag.notePlaceholder	Örnek: bugün sabah ezanı okunmadı
+diag.noteFooter	Kişisel bilgi yazmayın. Yapabiliyorsanız soruna yol açan adımları ekleyin.
+diag.send	Geliştiriciye gönder
+diag.sentTitle	Rapor alındı
+diag.sentBody	Bu referans numarasını saklayın ve iletişimde belirtin.
+diag.export	Rapor dosyası oluştur
+diag.shareFile	Dosyayı paylaş
+diag.privacyFooter	Rapor hesaplama ayarlarını, yuvarlanmış koordinatlarla şehri, izin durumlarını ve teknik bir günlüğü içerir; 90 gün sonra sunucudan silinir. Ayrıntılar gizlilik politikasındadır.
+diag.showReport	Rapor içeriğini göster
+diag.sendUnavailable	Gönderim şu an kullanılamıyor; bunun yerine dosyayı paylaşın.
+diag.sendFailed	Gönderilemedi; bağlantınızı kontrol edin ya da dosyayı paylaşın.

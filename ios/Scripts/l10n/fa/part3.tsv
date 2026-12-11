@@ -1,0 +1,111 @@
+notifications.title	اعلان‌ها
+notifications.denied	اعلان‌های این برنامه در تنظیمات خاموش است.
+notifications.openSettings	باز کردن تنظیمات
+notifications.prayers	نمازها
+notifications.iosLimit	iOS حداکثر ۶۴ اعلان زمان‌بندی‌شده را مجاز می‌داند؛ از این رو روزهای پیش رو زمان‌بندی و با هر بار باز کردن برنامه تازه می‌شوند. صدای اعلان به ۳۰ ثانیه محدود است.
+notifications.worship	عبادت
+notifications.jumuah	یادآوری جمعه
+notifications.kahf	سورهٔ کهف در روز جمعه
+notifications.morningAdhkar	اذکار صبح
+notifications.eveningAdhkar	اذکار شام
+notifications.lastThird	یک‌سوم پایانی شب
+notifications.recommendedFasts	روزهای روزهٔ مستحب
+notifications.mondayThursday	روزهٔ دوشنبه و پنجشنبه
+notifications.ramadan	رمضان
+notifications.suhoor	سحر
+notifications.taraweeh	تراویح
+notifications.qadr	شب‌های فرد دههٔ آخر
+notifications.minutes	%ld دقیقه
+notifications.pendingCount	زمان‌بندی‌شده اکنون: %ld
+notifications.enabled	روشن
+notifications.sound	صدا
+notifications.soundFooter	اعلان ۲۹ ثانیهٔ نخست اذان را پخش می‌کند (محدودیت iOS)؛ با باز کردن آن اذان کامل پخش می‌شود. ضبط‌ها با مجوز آزاد از Wikimedia Commons هستند.
+notifications.preReminder	یادآوری پیشاپیش
+notif.adhan.title	وقت %@ رسید
+notif.adhan.body	%@ · %@
+notif.sunrise.title	طلوع آفتاب
+notif.sunrise.body	وقت نماز صبح به پایان رسید.
+notif.pre.title	%@ نزدیک است
+notif.pre.body	تا %ld دقیقهٔ دیگر
+notif.jumuah.title	جمعه
+notif.jumuah.body	یادآوری نماز جمعه.
+notif.kahf.title	سورهٔ کهف
+notif.kahf.body	یادآوری خواندن سورهٔ کهف در امروز.
+notif.morning.title	اذکار صبح
+notif.morning.body	اذکار صبح شما آماده است.
+notif.evening.title	اذکار شام
+notif.evening.body	اذکار شام شما آماده است.
+notif.suhoor.title	سحر
+notif.suhoor.body	سحر تا %ld دقیقهٔ دیگر پایان می‌یابد.
+notif.taraweeh.title	تراویح
+notif.taraweeh.body	یادآوری نماز تراویح.
+notif.lastThird.title	یک‌سوم پایانی شب
+notif.lastThird.body	یک‌سوم پایانی شب آغاز شده است.
+notif.fast.title	روزهٔ فردا
+notif.fast.body	فردا %@ است.
+notif.fast.mondayThursday	فردا روز روزهٔ مستحب است.
+notif.qadr.title	شب فرد
+notif.qadr.body	امشب یکی از شب‌های فرد دههٔ آخر است.
+notif.refresh.title	برای تازه کردن اعلان‌ها محراب را باز کنید
+notif.refresh.body	اعلان‌های زمان‌بندی‌شده تمام شده‌اند. برای زمان‌بندی روزهای بعد برنامه را باز کنید.
+sound.system	صدای سیستم
+sound.chime	زنگ محراب
+sound.silent	بی‌صدا
+qibla.title	قبله
+qibla.compass	قبله‌نما
+qibla.aligned	رو به قبله هستید
+qibla.turnRight	%ld درجه به راست بچرخید
+qibla.turnLeft	%ld درجه به چپ بچرخید
+qibla.turnDegrees	%ld درجه بچرخید
+qibla.bearing	زاویه از شمال
+qibla.bearingFromNorth	قبله در %ld° از شمال است
+qibla.degrees	%.1f°
+qibla.distance	فاصله تا کعبه
+qibla.north	شمال
+qibla.trueNorth	شمال حقیقی
+qibla.magneticNorth	شمال مغناطیسی
+qibla.audioGuidance	راهنمای صوتی
+qibla.tips	دستگاه را صاف نگه دارید، دور از فلز، آهن‌ربا و وسایل الکترونیکی.
+qibla.interference	تداخل مغناطیسی در نزدیکی است؛ ممکن است خوانش نادرست باشد.
+qibla.calibrate	برای تنظیم قطب‌نما دستگاه را به شکل عدد ۸ حرکت دهید.
+qibla.noCompass.title	قطب‌نما ندارد
+qibla.noCompass.body	این دستگاه قطب‌نما ندارد. جهت قبله به درجه از شمال نشان داده شده است.
+calendar.title	تقویم هجری قمری
+calendar.previousMonth	ماه قبل
+calendar.nextMonth	ماه بعد
+calendar.occasions	مناسبت‌ها
+calendar.today	امروز
+calendar.adjustmentNote	تاریخ‌ها بر پایهٔ تقویم ام‌القری است و ممکن است یک روز با اعلام کشور شما فرق کند.
+calendar.adjust	تنظیم تاریخ هجری
+calendar.type	نوع تاریخ
+calendar.gregorian	میلادی
+calendar.hijri	هجری قمری
+ramadan.title	رمضان
+ramadan.day	روز %ld رمضان
+ramadan.dayOf	روز %ld از %ld
+ramadan.iftarAt	افطار %@
+ramadan.imsakAt	امساک %@
+ramadan.open	داشبورد رمضان
+ramadan.suhoorEnds	پایان سحر
+ramadan.iftar	افطار
+ramadan.untilSuhoorEnds	تا پایان سحر
+ramadan.untilIftar	تا افطار
+ramadan.today	امروز
+ramadan.fastingToday	امروز روزه‌دار
+ramadan.oddNightTonight	امشب شب فرد است
+ramadan.countdownTitle	رمضان بعدی
+ramadan.daysUntil	تا %ld روز دیگر
+ramadan.dateNote	تاریخ از ام‌القری تخمین زده شده است؛ رؤیت رسمی هلال ملاک است.
+ramadan.timetable	جدول اوقات رمضان
+ramadan.rowA11y	روز %ld: امساک %@، صبح %@، مغرب %@
+ramadan.tools	ابزارهای رمضان
+ramadan.khatma	ختم رمضان
+ramadan.duas	دعاهای روزه
+ramadan.lastTen	ده شب پایانی
+ramadan.lastTen.body	شب قدر در ده شب پایانی رمضان است و به احتمال زیاد شبی فرد. هر شب از غروب روز پیش آغاز می‌شود.
+ramadan.oddNights	شب‌های فرد
+ramadan.nightNumber	شب %ld
+ramadan.qadrDua	دعای شب قدر
+ramadan.qadrSource	«خدایا، تو بخشنده‌ای و بخشش را دوست داری، پس مرا ببخش.» به روایت ترمذی و ابن ماجه.
+ramadan.eid	عید
+ramadan.eidNote	تاریخ عید تخمینی است؛ رؤیت هلال شوال ملاک است.

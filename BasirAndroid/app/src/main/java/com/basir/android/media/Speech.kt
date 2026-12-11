@@ -20,6 +20,7 @@ object Speech {
 
     fun init(context: Context) {
         if (engine != null) return
+        loadRules(Settings(context).pronunciation)
         ready = CompletableDeferred()
         engine = TextToSpeech(context.applicationContext) { status ->
             val ok = status == TextToSpeech.SUCCESS
@@ -32,6 +33,17 @@ object Speech {
     }
 
     fun setRate(rate: Float) { engine?.setSpeechRate(rate) }
+
+    /** The pronunciation dictionary: "name = how to say it", one per line. Only speech changes. */
+    @Volatile private var rules: List<Pair<Regex, String>> = emptyList()
+    fun loadRules(text: String) {
+        rules = text.lines().mapNotNull { line ->
+            val parts = line.split("=", limit = 2).map { it.trim() }
+            if (parts.size == 2 && parts[0].isNotEmpty() && parts[1].isNotEmpty())
+                Regex("(?<![\\p{L}\\p{N}])" + Regex.escape(parts[0]) + "(?![\\p{L}\\p{N}])") to parts[1] else null
+        }
+    }
+    fun pronounce(text: String): String = rules.fold(text) { acc, (pattern, spoken) -> pattern.replace(acc, Regex.escapeReplacement(spoken)) }
 
     fun setLanguage(code: String) { engine?.language = Locale(code) }
 
@@ -47,7 +59,7 @@ object Speech {
                 @Deprecated("Deprecated in Java") override fun onError(utteranceId: String) { if (utteranceId == id) onDone() }
             })
         }
-        tts.speak(text, if (flush) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD, null, id)
+        tts.speak(pronounce(text), if (flush) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD, null, id)
     }
 
     fun stop() { engine?.stop() }
@@ -82,7 +94,7 @@ object Speech {
                         override fun onDone(utteranceId: String) { if (utteranceId == id) done.complete(true) }
                         @Deprecated("Deprecated in Java") override fun onError(utteranceId: String) { if (utteranceId == id) done.complete(false) }
                     })
-                    tts.synthesizeToFile(text, Bundle(), piece, id)
+                    tts.synthesizeToFile(pronounce(text), Bundle(), piece, id)
                     if (done.await() && piece.length() > 44) pieces += piece
                     progress(index + 1, chunks.size)
                 }

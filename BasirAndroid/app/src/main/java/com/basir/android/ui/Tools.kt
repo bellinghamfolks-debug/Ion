@@ -51,46 +51,6 @@ import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import java.io.File
 
-private data class Tool(val route: String, val title: String, val detail: String)
-
-private val toolGroups = listOf(
-    "الكاميرا" to listOf(
-        Tool("tool/image", "صِف ما أمامي", "صوّر أي شيء واسأل عنه: ما هذا؟ ماذا مكتوب؟ ما لون هذا؟"),
-        Tool("tool/find", "ابحث عن شيء", "صوّر المكان، فيخبرك بصير أين الشيء الذي تبحث عنه في الصورة، مع اهتزاز يدل على الاتجاه."),
-        Tool("tool/currency", "قارئ العملة", "وجّه الكاميرا نحو الريال فيقول بصير قيمته فورًا، دون إنترنت. ويجمع عدة أوراق."),
-        Tool("tool/currency-other", "عملات أخرى", "صوّر ورقة نقدية من أي دولة فيخبرك بصير بقيمتها، عبر الإنترنت."),
-        Tool("tool/capture", "تصوير مستند", "صوّر صفحات مستند ورقي بإرشاد صوتي، ثم حوّله إلى Word أو احفظه PDF."),
-    ),
-    "القراءة والفهم" to listOf(
-        Tool("tool/instant", "قراءة سريعة", "اقرأ ملف PDF أو صورة في ثوانٍ دون انتظار تحويل كامل."),
-        Tool("summary/new", "تلخيص مستند", "ملخص موثّق بالصفحات، ونقاط رئيسية، وبطاقات مراجعة واختبار."),
-        Tool("tool/compare", "مقارنة نسختين", "ما الذي أُضيف أو حُذف أو تغيّر بين نسختين من مستند."),
-        Tool("video/new", "وصف فيديو", "وصف المشاهد كأنك تراها، وترجمة الكلام، ومشاهدة الفيديو مع الوصف الصوتي."),
-    ),
-    "الخصوصية والملفات" to listOf(
-        Tool("tool/redact", "حجب المعلومات الخاصة", "يخفي أرقام الهواتف والبريد والحسابات البنكية من ملف PDF على هاتفك دون إرساله."),
-        Tool("tool/images-pdf", "صور إلى PDF", "اجمع عدة صور في ملف PDF واحد."),
-        Tool("contact", "تواصل معنا", "أرسل سؤالًا أو مشكلة أو اقتراحًا لفريق بصير."),
-    ),
-)
-
-@Composable
-fun ToolsScreen(nav: NavHostController) {
-    Page {
-        ScreenTitle("الأدوات")
-        toolGroups.forEach { (group, tools) ->
-            SectionTitle(group)
-            tools.forEach { tool ->
-                BasirCard(Modifier.clickable(onClickLabel = "فتح") { nav.navigate(tool.route) }
-                    .semantics(mergeDescendants = true) { role = Role.Button }) {
-                    Text(tool.title, fontSize = 19.sp)
-                    BodyText(tool.detail, muted = true)
-                }
-            }
-        }
-    }
-}
-
 // ------------------------------------------------------------ Photo questions
 
 /** Takes or picks a photo, then asks the server about it. Shared by the camera tools. */
@@ -161,9 +121,10 @@ private fun PhotoAsk(
 }
 
 @Composable
-fun ImageQuestionScreen() {
+fun ImageQuestionScreen(conversation: Boolean = false) {
     Page {
-        ScreenTitle("صِف ما أمامي")
+        if (conversation) ScreenTitle("مساعد الكاميرا", "التقط مشهدًا ثم اسأل عنه أسئلة متتالية.", Icons.Filled.CameraAlt)
+        else ScreenTitle("الاستفسار عن صورة", "وصف الصورة وقراءة نصوصها والإجابة عنها", Icons.Filled.Image)
         PhotoAsk(
             "التقط صورة لما أمامك، وسيصفه بصير ويقرأ ما فيه من كتابة. يُقرأ الجواب بصوت تلقائيًا.",
             listOf("صف ما في الصورة بالتفصيل", "اقرأ كل النص المكتوب في الصورة كما هو", "ما هذا المنتج؟ وما تاريخ انتهائه إن ظهر؟",
@@ -195,7 +156,7 @@ fun FindObjectScreen() {
     val context = LocalContext.current
     var target by remember { mutableStateOf("") }
     Page {
-        ScreenTitle("ابحث عن شيء")
+        ScreenTitle("العثور على غرض", "موضع الغرض داخل الصورة مع إشارات اهتزازية", Icons.Filled.CameraAlt)
         OutlinedTextField(value = target, onValueChange = { target = it }, label = { Text("ما الذي تبحث عنه؟ مثل: المفاتيح") },
             modifier = Modifier.fillMaxWidth())
         BodyText("الاهتزاز: نبضة واحدة في المنتصف، نبضتان إلى اليسار، ثلاث إلى اليمين. الاتجاه في الصورة، فحرّك الهاتف ببطء وأعد التصوير.", muted = true)
@@ -264,7 +225,7 @@ fun InstantReadScreen(nav: NavHostController) {
         }
     }
     Page {
-        ScreenTitle("قراءة سريعة")
+        ScreenTitle("القراءة السريعة", "اقرأ ملف PDF أو صورة في ثوانٍ", Icons.Filled.MenuBook)
         BodyText("تقرأ الملف في ثوانٍ: نص ملف PDF يُقرأ على هاتفك مباشرة، والصفحات المصوّرة والصور تُقرأ عبر بصير. " +
             "للحصول على ملف Word كامل بالجداول ووصف الصور استخدم «جديد».", muted = true)
         PrimaryButton("اختر ملف PDF أو صورة", Icons.Filled.MenuBook) { picker.launch(arrayOf("application/pdf", "image/*")) }

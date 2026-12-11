@@ -1,5 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The iPhone app's icon (BasirIcon.svg), drawn inside the adaptive icon's safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#5CDCFF"
-        android:pathData="M54,34C40,34 29,44 24,54C29,64 40,74 54,74C68,74 79,64 84,54C79,44 68,34 54,34ZM54,66C47.4,66 42,60.6 42,54C42,47.4 47.4,42 54,42C60.6,42 66,47.4 66,54C66,60.6 60.6,66 54,66ZM54,48C50.7,48 48,50.7 48,54C48,57.3 50.7,60 54,60C57.3,60 60,57.3 60,54C60,50.7 57.3,48 54,48Z" />
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="1024" android:viewportHeight="1024">
+    <group android:scaleX="0.78" android:scaleY="0.78" android:pivotX="512" android:pivotY="512">
+        <path android:fillColor="#7CB5FF" android:pathData="M95,512C199,313 341,209 512,209s313,104 417,303C825,711 683,815 512,815S199,711 95,512z" />
+        <path android:fillColor="#151F32" android:pathData="M237,512c76,-123 161,-180 275,-180s199,57 275,180c-76,123 -161,180 -275,180s-199,-57 -275,-180z" />
+        <path android:fillColor="#FFD166" android:pathData="M512,512m-114,0a114,114 0,1 1,228 0a114,114 0,1 1,-228 0" />
+        <path android:fillColor="#0B1120" android:pathData="M512,512m-57,0a57,57 0,1 1,114 0a57,57 0,1 1,-114 0" />
+    </group>
 </vector>

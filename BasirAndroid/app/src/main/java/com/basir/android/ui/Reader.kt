@@ -117,7 +117,7 @@ fun ReaderScreen(nav: NavHostController, path: String, page: Int?) {
             @Deprecated("Deprecated in Java") override fun onError(id: String) { speakingFrom = -1 }
         })
         all.drop(from).forEachIndexed { offset, block ->
-            if (block.text.isNotBlank()) engine.speak(block.text, TextToSpeech.QUEUE_ADD, null, (from + offset).toString())
+            if (block.text.isNotBlank()) engine.speak(com.basir.android.media.Speech.pronounce(block.text), TextToSpeech.QUEUE_ADD, null, (from + offset).toString())
         }
     }
     fun stop() { tts.value?.stop(); speakingFrom = -1 }

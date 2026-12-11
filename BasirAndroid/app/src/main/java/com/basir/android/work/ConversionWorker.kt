@@ -79,6 +79,10 @@ class ConversionWorker(context: Context, params: WorkerParameters) : CoroutineWo
                 }
             }
             JobStore.get(jobId)?.let { if (settings.notificationsEnabled) Notifier.finished(applicationContext, it) }
+            // Video jobs keep their server copy: questions may watch part of the video again.
+            if (settings.deleteServerCopy && job.options.operation != com.basir.android.data.Operation.DESCRIBE_VIDEO) {
+                runCatching { api.deleteServerCopy(job.requestId, serverJob) }
+            }
             Result.success()
         } catch (e: CancellationException) {
             log("WORK stopped by the system or the person")

@@ -16,14 +16,20 @@ jobs:
       - name: Transcribe in Arabic (word timestamps)
         run: |
           python3 - <<'PY'
+          import subprocess
+          import numpy as np
           from faster_whisper import WhisperModel
           model = WhisperModel("medium", device="cpu", compute_type="int8")
+          HINT = "الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن محمدا رسول الله حي على الصلاة حي على الفلاح"
           for name in ["beautiful", "azeez", "andrewler"]:
               path = f"assets/adhan_{name}_full.m4a"
-              # No prompt: the model is not told what to expect, so it cannot just echo the adhan.
-              segments, info = model.transcribe(path, language="ar", beam_size=5, vad_filter=True,
-                                                condition_on_previous_text=False)
-              print(f"===== {name} ({info.duration:.0f}s)")
-              for s in segments:
-                  print(f"[{s.start:6.1f}-{s.end:6.1f}] ({s.avg_logprob:.2f}) {s.text.strip()}")
+              raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                                   capture_output=True, check=True).stdout
+              audio = np.frombuffer(raw, dtype=np.float32)
+              for label, prompt in [("no hint", None), ("with hint", HINT)]:
+                  segments, info = model.transcribe(audio, language="ar", beam_size=5, vad_filter=True,
+                                                    condition_on_previous_text=False, initial_prompt=prompt)
+                  print(f"===== {name} [{label}] ({len(audio)/16000:.0f}s)")
+                  for s in segments:
+                      print(f"[{s.start:6.1f}-{s.end:6.1f}] ({s.avg_logprob:.2f}) {s.text.strip()}")
           PY

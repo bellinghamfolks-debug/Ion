@@ -69,6 +69,12 @@ final class MihrabScreenshotTests: XCTestCase {
         tab(3); shot("30-worship")
         app.swipeUp(); sleep(1); shot("31-worship-scrolled")
         tab(4); shot("40-more")
+        app.swipeUp(); sleep(1)
+        let about = app.buttons["more.about"]
+        if about.waitForExistence(timeout: 5) {
+            about.tap(); sleep(2); shot("41-about")
+            app.swipeUp(); sleep(1); shot("42-about-contact")
+        }
     }
 
     func test03_Reader() {

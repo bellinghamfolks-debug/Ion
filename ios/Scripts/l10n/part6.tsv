@@ -1,0 +1,51 @@
+app.name	محراب	Mihrab
+dhikr.subhan	التسبيح	Glory be to Allah
+dhikr.hamd	التحميد	All praise is for Allah
+dhikr.takbir	التكبير	Allah is the Greatest
+dhikr.tahlil	التهليل	There is no god but Allah
+dhikr.istighfar	الاستغفار	I seek Allah's forgiveness
+dhikr.istighfarTawbah	الاستغفار والتوبة	I seek Allah's forgiveness and repent to Him
+dhikr.subhanBihamdihi	سبحان الله وبحمده	Glory and praise be to Allah
+dhikr.subhanAzim	الكلمتان الخفيفتان	Glory and praise be to Allah, glory be to Allah the Magnificent
+dhikr.tahlilFull	التهليل الكامل	None has the right to be worshipped but Allah alone, without partner
+dhikr.hawqala	الحوقلة	There is no power nor might except by Allah
+dhikr.salawat	الصلاة على النبي ﷺ	Blessings upon the Prophet ﷺ
+dhikr.seq.afterPrayer	تسبيح ما بعد الصلاة	Tasbih after prayer
+dhikr.seq.beforeSleep	تسبيح ما قبل النوم	Tasbih before sleep
+misbaha.material.amber	كهرمان	Amber
+misbaha.material.onyx	عقيق أسود	Onyx
+misbaha.material.turquoise	فيروز	Turquoise
+misbaha.material.pearl	لؤلؤ	Pearl
+misbaha.material.olive	خشب الزيتون	Olive wood
+misbaha.material.lapis	لازورد	Lapis
+misbaha.stats	إحصاءات التسبيح	Tasbih statistics
+misbaha.settings	إعدادات المسبحة	Misbaha settings
+misbaha.resetConfirm	تصفير عدّاد هذا الذكر؟	Reset this dhikr's counter?
+misbaha.step	الخطوة %ld من %ld	Step %ld of %ld
+misbaha.changeHint	اضغط مرتين لاختيار ذكر آخر	Double-tap to choose another dhikr
+misbaha.ofTarget	من %ld	of %ld
+misbaha.a11yValue	%ld من %ld	%ld of %ld
+misbaha.a11yHint	اسحب للأعلى للعد، وللأسفل للتراجع، أو اضغط في أي مكان	Swipe up to count, down to undo, or tap anywhere
+misbaha.undo	تراجع	Undo
+misbaha.choose	اختر الذكر	Choose dhikr
+misbaha.today	اليوم	Today
+misbaha.roundDone	أتممت: %@	Completed: %@
+misbaha.sequences	أذكار مرتّبة	Sequences
+misbaha.adhkar	الأذكار	Adhkar
+misbaha.recommended	العدد: %ld	Count: %ld
+misbaha.addCustom	ذكر خاص	Custom dhikr
+misbaha.customText	نص الذكر	Dhikr text
+misbaha.custom	ذكر خاص	Custom dhikr
+misbaha.beads	الخرز	Beads
+misbaha.haptics	اهتزاز مع كل حبة	Haptic for each bead
+misbaha.sound	صوت الخرز	Bead sound
+misbaha.keepAwake	إبقاء الشاشة مضاءة	Keep the screen on
+misbaha.showMeaning	إظهار المعنى	Show meaning
+misbaha.widgetHint	أضف ودجت المسبحة إلى الشاشة الرئيسية لتسبّح دون فتح التطبيق.	Add the misbaha widget to your Home Screen to count without opening the app.
+misbaha.streak	أيام متتالية	Day streak
+misbaha.lifetime	المجموع	All time
+misbaha.last14	آخر ١٤ يومًا	Last 14 days
+misbaha.privacy	تبقى هذه الأرقام على جهازك فقط.	These numbers stay on your device.
+misbaha.start	ابدأ التسبيح	Start
+misbaha.heroValue	%@، اليوم %ld	%@, %ld today
+worship.itemsCount	%ld أذكار	%ld adhkar

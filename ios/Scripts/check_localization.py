@@ -22,7 +22,7 @@ NAMESPACES = {"adhkar", "announcements", "asr", "assistant", "audio", "calendar"
               "error", "fast", "help", "highLat", "home", "insights", "intent", "khatma", "location", "method", "more",
               "notif", "notifications", "numerals", "occasion", "onboarding", "prayer", "privacy", "qibla", "quick",
               "quran", "ramadan", "settings", "sound", "source", "sources", "stats", "status", "tab", "tasbeeh",
-              "theme", "tracker", "trackers", "update", "voluntary", "watch", "widget", "worship", "zakat"}
+              "theme", "tracker", "trackers", "update", "voluntary", "watch", "widget", "worship", "zakat", "app", "dhikr", "misbaha", "kaaba", "reader", "qiblax"}
 FILE_LIKE = re.compile(r'\.(json|sqlite|wav|caf|mp3|ttf|otf|plist|png|txt|csv|strings)$')
 
 DYNAMIC = {
@@ -62,7 +62,7 @@ def used_keys(root):
                 path = os.path.join(dirpath, name)
                 with open(path, encoding="utf-8") as f:
                     for n, line in enumerate(f, 1):
-                        if any(h in line for h in STORAGE_HINTS):
+                        if "l10n-ignore" in line or any(h in line for h in STORAGE_HINTS):
                             continue
                         for m in KEY.finditer(line):
                             k = m.group(1)

@@ -6,105 +6,221 @@ struct HomeView: View {
     @Environment(AppModel.self) private var model
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
-    @Environment(\.colorScheme) private var scheme
 
     var body: some View {
         ScrollView {
-            VStack(spacing: Theme.spacing) {
-                if model.remote.needsUpdate { UpdateBanner() }
-                if let a = model.remote.announcements.first { AnnouncementBanner(announcement: a) }
-                if model.settings.location == nil {
-                    MessageStateView(systemImage: "location.slash", title: "home.noLocation.title",
-                                     message: "home.noLocation.body", actionTitle: "home.noLocation.action") {
-                        router.go(.settings)
-                    }
-                } else if let moment = model.moment {
+            VStack(spacing: 0) {
+                if let moment = model.moment {
                     NextPrayerHero(moment: moment)
-                    if moment.hijri.isRamadan { RamadanDashboardCard(moment: moment) }
-                    TodayScheduleCard(moment: moment)
-                    WorshipProgressCard()
-                    AdhkarReminderCard(moment: moment)
-                    DailyAyahCard()
-                    DailyHadithCard()
-                    InsightsCard()
-                    UpcomingOccasionCard()
-                    QuickAccessGrid()
-                } else if model.polarNotice {
-                    MessageStateView(systemImage: "sun.max.trianglebadge.exclamationmark", title: "home.polar.title",
-                                     message: "home.polar.body", actionTitle: "home.polar.action") {
-                        router.go(.prayerSettings)
+                    PrayerStrip(moment: moment)
+                        .padding(.horizontal)
+                        .offset(y: -44)
+                        .padding(.bottom, -44)
+                } else {
+                    StaticSkyHeader()
+                }
+                VStack(spacing: Theme.spacing) {
+                    if model.remote.needsUpdate { UpdateBanner() }
+                    if let a = model.remote.announcements.first { AnnouncementBanner(announcement: a) }
+                    if model.settings.location == nil {
+                        Card {
+                            MessageStateView(systemImage: "location.slash", title: "home.noLocation.title",
+                                             message: "home.noLocation.body", actionTitle: "home.noLocation.action") {
+                                router.go(.settings)
+                            }
+                        }
+                    } else if let moment = model.moment {
+                        if moment.hijri.isRamadan { RamadanDashboardCard(moment: moment) }
+                        QuickAccessGrid()
+                        WorshipProgressCard()
+                        AdhkarReminderCard(moment: moment)
+                        DailyAyahCard()
+                        DailyHadithCard()
+                        InsightsCard()
+                        UpcomingOccasionCard()
+                        TodayScheduleCard(moment: moment)
+                    } else if model.polarNotice {
+                        Card {
+                            MessageStateView(systemImage: "sun.max.trianglebadge.exclamationmark", title: "home.polar.title",
+                                             message: "home.polar.body", actionTitle: "home.polar.action") {
+                                router.go(.prayerSettings)
+                            }
+                        }
                     }
                 }
+                .padding()
             }
-            .padding()
         }
-        .background(Color(.systemGroupedBackground))
+        .ignoresSafeArea(edges: .top)
+        .background(OrnateBackground(section: .home))
         .navigationTitle("tab.home")
-        .navigationBarTitleDisplayMode(.inline)
+        .toolbarTitleDisplayMode(.inline)
+        .toolbarBackground(.hidden, for: .navigationBar)
         .toolbar {
+            ToolbarItem(placement: .principal) { Text("") }
             ToolbarItem(placement: .topBarTrailing) {
-                Button { router.go(.settings) } label: { Image(systemName: "gearshape") }
+                Button { router.go(.settings) } label: { GlyphView(.settings, size: 22) }
+                    .foregroundStyle(model.currentSky.foreground)
                     .accessibilityLabel(Text("settings.title"))
             }
         }
     }
 }
 
+/// The sky with the skyline when there is no location yet (still, representative of the hour).
+struct StaticSkyHeader: View {
+    var body: some View {
+        let hour = Calendar.current.component(.hour, from: Date())
+        let prayer: Prayer = hour < 5 ? .isha : hour < 7 ? .fajr : hour < 12 ? .sunrise : hour < 15 ? .dhuhr : hour < 18 ? .asr : hour < 20 ? .maghrib : .isha
+        SkyEnvironmentView(sky: SkyModel.representative(prayer))
+            .frame(height: 300)
+            .overlay(alignment: .bottom) {
+                Text("app.name").font(FontRegistry.calligraphy(size: 44)).foregroundStyle(.white).padding(.bottom, 70)
+                    .accessibilityAddTraits(.isHeader)
+            }
+    }
+}
+
+/// The prayer environment: the live sky over a mosque skyline, with the next prayer and its countdown.
 struct NextPrayerHero: View {
     let moment: PrayerMoment
     @Environment(AppModel.self) private var model
-    @Environment(\.colorScheme) private var scheme
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        let fg = Theme.onGradient(moment.current, scheme: scheme)
-        VStack(alignment: .leading, spacing: 12) {
-            HStack {
-                Label(model.settings.location?.name ?? "", systemImage: "mappin.and.ellipse")
-                    .font(.subheadline.weight(.medium))
-                Spacer()
-                VStack(alignment: .trailing, spacing: 2) {
-                    Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.semibold))
-                    Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
-                        .font(.caption)
-                }
-            }
-            .accessibilityElement(children: .combine)
+        let sky = model.currentSky
+        let fg = sky.foreground
+        GeometryReader { geo in
+            let pull = max(0, geo.frame(in: .scrollView).minY)
+            ZStack(alignment: .top) {
+                SkyEnvironmentView(sky: sky)
+                    .frame(height: geo.size.height + pull)
+                    .offset(y: -pull)
+                // A soft scrim keeps the text legible on bright skies without hiding them.
+                LinearGradient(colors: [.black.opacity(sky.prefersLightContent ? 0.28 : 0.0), .clear],
+                               startPoint: .top, endPoint: .center)
+                    .frame(height: geo.size.height * 0.6)
+                    .offset(y: -pull)
+                    .accessibilityHidden(true)
 
-            VStack(alignment: .leading, spacing: 4) {
-                if let current = moment.current {
-                    Text(L10n.t("home.currentPrayer", current.localizedName)).font(.callout).opacity(0.85)
-                }
-                Text(L10n.t("home.nextPrayer", moment.next.localizedName)).font(.title2.bold())
-                HStack(alignment: .firstTextBaseline) {
-                    CountdownText(target: moment.nextTime)
-                    Spacer()
-                    Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
-                        .font(.title3.monospacedDigit())
-                }
-            }
-            .accessibilityElement(children: .combine)
+                VStack(spacing: 6) {
+                    HStack(alignment: .top) {
+                        HStack(spacing: 6) {
+                            GlyphView(.location, size: 15)
+                            Text(model.settings.location?.name ?? "").font(.subheadline.weight(.medium))
+                        }
+                        Spacer()
+                        VStack(alignment: .trailing, spacing: 2) {
+                            Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.semibold))
+                            Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
+                                .font(.caption).opacity(0.85)
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                    .padding(.top, geo.safeAreaInsets.top + 52)
 
-            ProgressView(value: moment.progress(at: model.now))
-                .tint(Theme.gold)
-                .accessibilityLabel(Text("home.periodProgress"))
+                    Spacer(minLength: 8)
 
-            SunArcView(times: moment.today, now: model.now, foreground: fg)
+                    VStack(spacing: 4) {
+                        Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
+                            .font(.footnote.weight(.medium)).textCase(.uppercase).tracking(1.2).opacity(0.85)
+                        Text(L10n.t("home.nextPrayer", moment.next.localizedName))
+                            .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
+                            .contentTransition(.opacity)
+                        CountdownText(target: moment.nextTime)
+                        HStack(spacing: 8) {
+                            GlyphView(moment.next.glyph, size: 18)
+                            Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
+                                .font(.headline.monospacedDigit())
+                        }
+                        .padding(.horizontal, 14).padding(.vertical, 6)
+                        .background(.ultraThinMaterial.opacity(0.7), in: Capsule())
+                        .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.6))
+                    }
+                    .accessibilityElement(children: .combine)
 
-            if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
-                Button {
-                    SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
-                                                    TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
-                } label: {
-                    Label("home.speakCountdown", systemImage: "speaker.wave.2")
+                    SunArcView(times: moment.today, now: model.now, foreground: fg)
+                        .padding(.horizontal, 28)
+                        .padding(.top, 6)
+                    GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
+                        .padding(.horizontal, 60)
+                        .accessibilityLabel(Text("home.periodProgress"))
+
+                    if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
+                        Button {
+                            SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
+                                                            TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
+                        } label: {
+                            Label("home.speakCountdown", systemImage: "speaker.wave.2")
+                        }
+                        .buttonStyle(PillButtonStyle())
+                    }
+                    Spacer(minLength: 64)
                 }
-                .buttonStyle(.bordered).tint(fg)
+                .foregroundStyle(fg)
+                .padding(.horizontal, 20)
             }
         }
-        .foregroundStyle(fg)
-        .padding(20)
-        .background(Theme.periodGradient(for: moment.current, scheme: scheme),
-                    in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .frame(height: 500)
         .accessibilityElement(children: .contain)
+        .animation(reduceMotion ? nil : .easeInOut(duration: 1.2), value: moment.next)
+    }
+}
+
+/// Today's six times as medallions in a raised strip; the next prayer is set in gold.
+struct PrayerStrip: View {
+    let moment: PrayerMoment
+    @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    var body: some View {
+        let isNext: (Prayer) -> Bool = { $0 == moment.next && moment.nextTime == moment.today.time(for: $0) }
+        Group {
+            if typeSize.isAccessibilitySize {
+                VStack(spacing: 10) {
+                    ForEach(Prayer.allCases) { prayer in
+                        HStack {
+                            GlyphView(prayer.glyph, size: 22)
+                            Text(prayer.localizedName).font(.headline)
+                            Spacer()
+                            Text(TimeText.time(moment.today.time(for: prayer), zone: moment.timeZone, settings: model.settings)).monospacedDigit()
+                        }
+                        .foregroundStyle(isNext(prayer) ? Theme.accent : MihrabPalette.textPrimary)
+                        .accessibilityElement(children: .combine)
+                    }
+                }
+            } else {
+                HStack(spacing: 0) {
+                    ForEach(Prayer.allCases) { prayer in
+                        let next = isNext(prayer)
+                        VStack(spacing: 6) {
+                            GlyphView(prayer.glyph, size: 22, weight: next ? 1.25 : 1)
+                            Text(prayer.localizedName).font(.caption2.weight(next ? .bold : .medium)).lineLimit(1).minimumScaleFactor(0.7)
+                            Text(TimeText.time(moment.today.time(for: prayer), zone: moment.timeZone, settings: model.settings))
+                                .font(.caption.monospacedDigit().weight(next ? .bold : .regular)).lineLimit(1).minimumScaleFactor(0.7)
+                        }
+                        .foregroundStyle(next ? MihrabPalette.ink : MihrabPalette.textPrimary)
+                        .padding(.vertical, 10)
+                        .frame(maxWidth: .infinity)
+                        .background {
+                            if next {
+                                RoundedRectangle(cornerRadius: 14, style: .continuous).fill(MihrabPalette.goldLeaf)
+                                    .shadow(color: MihrabPalette.gold.opacity(0.5), radius: 6, y: 2)
+                            }
+                        }
+                        .accessibilityElement(children: .combine)
+                        .accessibilityAddTraits(next ? .isSelected : [])
+                    }
+                }
+            }
+        }
+        .padding(8)
+        .background {
+            RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
+                .fill(MihrabPalette.surfaceRaised)
+                .shadow(color: .black.opacity(0.14), radius: 18, y: 8)
+        }
+        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
     }
 }
 
@@ -113,41 +229,34 @@ struct TodayScheduleCard: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        Card {
-            VStack(alignment: .leading, spacing: 10) {
-                SectionTitle(key: "home.todaySchedule", systemImage: "clock")
-                if model.settings.showImsak && moment.hijri.isRamadan {
-                    row(name: L10n.t("prayer.imsak"), time: moment.today.imsak, highlighted: false, symbol: "moon.haze")
-                }
-                ForEach(Prayer.allCases) { prayer in
-                    row(name: prayer.localizedName, time: moment.today.time(for: prayer),
-                        highlighted: prayer == moment.next && moment.nextTime == moment.today.time(for: prayer),
-                        symbol: prayer.symbolName)
-                }
-                if model.settings.showMidnightAndLastThird {
-                    Divider()
-                    row(name: L10n.t("prayer.midnight"), time: moment.today.midnight, highlighted: false, symbol: "moon")
-                    row(name: L10n.t("prayer.lastThird"), time: moment.today.lastThird, highlighted: false, symbol: "sparkles")
-                }
-                if moment.today.usedHighLatitudeEstimate {
-                    Label("home.highLatitudeNote", systemImage: "info.circle").font(.caption).foregroundStyle(.secondary)
+        if (model.settings.showImsak && moment.hijri.isRamadan) || model.settings.showMidnightAndLastThird || moment.today.usedHighLatitudeEstimate {
+            Card {
+                VStack(alignment: .leading, spacing: 10) {
+                    SectionTitle(key: "home.todaySchedule", systemImage: "clock")
+                    if model.settings.showImsak && moment.hijri.isRamadan {
+                        row(name: L10n.t("prayer.imsak"), time: moment.today.imsak, glyph: .imsak)
+                    }
+                    if model.settings.showMidnightAndLastThird {
+                        row(name: L10n.t("prayer.midnight"), time: moment.today.midnight, glyph: .midnight)
+                        row(name: L10n.t("prayer.lastThird"), time: moment.today.lastThird, glyph: .lastThird)
+                    }
+                    if moment.today.usedHighLatitudeEstimate {
+                        Label("home.highLatitudeNote", systemImage: "info.circle").font(.caption).foregroundStyle(.secondary)
+                    }
                 }
             }
         }
     }
 
-    private func row(name: String, time: Date, highlighted: Bool, symbol: String) -> some View {
+    private func row(name: String, time: Date, glyph: MihrabGlyph) -> some View {
         HStack {
-            Image(systemName: symbol).frame(width: 24).foregroundStyle(highlighted ? Theme.accent : .secondary)
-                .accessibilityHidden(true)
-            Text(name).fontWeight(highlighted ? .bold : .regular)
+            GlyphView(glyph, size: 20).foregroundStyle(Theme.accent)
+            Text(name)
             Spacer()
-            Text(TimeText.time(time, zone: moment.timeZone, settings: model.settings))
-                .monospacedDigit().fontWeight(highlighted ? .bold : .regular)
+            Text(TimeText.time(time, zone: moment.timeZone, settings: model.settings)).monospacedDigit()
         }
         .padding(.vertical, 2)
         .accessibilityElement(children: .combine)
-        .accessibilityAddTraits(highlighted ? .isSelected : [])
     }
 }
 
@@ -232,8 +341,7 @@ struct AdhkarReminderCard: View {
         let isMorning = model.now >= moment.today.fajr && model.now < moment.today.asr
         Card {
             HStack {
-                Image(systemName: isMorning ? "sunrise.fill" : "sunset.fill").font(.title2).foregroundStyle(Theme.gold)
-                    .accessibilityHidden(true)
+                Medallion(systemName: isMorning ? "sunrise" : "sunset", tint: MihrabPalette.goldAdaptive, size: 46)
                 VStack(alignment: .leading) {
                     Text(isMorning ? "adhkar.morning" : "adhkar.evening").font(.headline)
                     Text("home.adhkarHint").font(.caption).foregroundStyle(.secondary)
@@ -360,7 +468,7 @@ struct UpcomingOccasionCard: View {
             let days = daysBetween(model.today, next.civil)
             Card {
                 HStack {
-                    Image(systemName: "calendar.badge.clock").font(.title2).foregroundStyle(Theme.accent).accessibilityHidden(true)
+                    Medallion(systemName: "calendar", size: 46)
                     VStack(alignment: .leading) {
                         Text(LocalizedStringKey("occasion.\(next.kind.rawValue)")).font(.headline)
                         Text(TimeText.hijri(next.hijri, settings: model.settings)).font(.caption).foregroundStyle(.secondary)
@@ -397,17 +505,17 @@ struct QuickAccessGrid: View {
         if model.assistant.isAvailable && model.remote.isEnabled("assistant", default: true) {
             items.append(Item(id: "quick.assistant", symbol: "sparkle.magnifyingglass", route: .assistant))
         }
-        return LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 12)], spacing: 12) {
+        return LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], spacing: 12) {
             ForEach(items) { item in
-                Button { router.go(item.route) } label: {
+                Button { Haptics.tap(); router.go(item.route) } label: {
                     VStack(spacing: 8) {
-                        Image(systemName: item.symbol).font(.title2)
-                        Text(LocalizedStringKey(item.id)).font(.footnote).multilineTextAlignment(.center)
+                        Medallion(systemName: item.symbol, size: 42)
+                        Text(LocalizedStringKey(item.id)).font(.footnote.weight(.medium)).multilineTextAlignment(.center)
+                            .foregroundStyle(MihrabPalette.textPrimary)
                     }
-                    .frame(maxWidth: .infinity, minHeight: 84)
-                    .background(.background.secondary, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .padding(.vertical, 8)
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(TileButtonStyle())
             }
         }
     }
@@ -421,7 +529,7 @@ struct AnnouncementBanner: View {
         if !dismissed.split(separator: ",").contains(Substring(announcement.id)) {
             Card {
                 HStack(alignment: .top) {
-                    Image(systemName: "megaphone").foregroundStyle(Theme.accent).accessibilityHidden(true)
+                    Medallion(systemName: "megaphone", size: 38)
                     VStack(alignment: .leading, spacing: 4) {
                         Text(announcement.title).font(.headline)
                         Text(announcement.body).font(.callout)
@@ -438,7 +546,10 @@ struct AnnouncementBanner: View {
 struct UpdateBanner: View {
     var body: some View {
         Card {
-            Label("update.required", systemImage: "arrow.down.app").font(.callout)
+            HStack(spacing: 12) {
+                Medallion(systemName: "arrow.down.app", size: 38)
+                Text("update.required").font(.callout)
+            }
         }
     }
 }

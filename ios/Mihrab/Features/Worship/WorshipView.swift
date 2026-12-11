@@ -2,41 +2,172 @@ import SwiftUI
 import SwiftData
 import PrayerKit
 
-/// Worship center: adhkar, duas, tasbeeh and the optional private trackers.
+/// Worship centre: the misbaha first, then adhkar by time of day, duas, tools and private trackers.
 struct WorshipView: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.modelContext) private var context
+    @Environment(AppRouter.self) private var router
 
     var body: some View {
-        List {
-            Section("worship.adhkar") {
-                ForEach(model.repository.adhkar.categories) { c in
-                    NavigationLink(value: Route.adhkar(c.id)) { Label(L10n.t(c.titleKey), systemImage: c.symbol) }
+        ScrollView {
+            VStack(spacing: 18) {
+                MisbahaHeroCard()
+
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle(key: "worship.adhkar", systemImage: "hands.sparkles")
+                    LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                        ForEach(model.repository.adhkar.categories) { c in
+                            Button { router.go(.adhkar(c.id)) } label: { AdhkarTile(category: c) }
+                                .buttonStyle(TileButtonStyle())
+                        }
+                    }
+                }
+
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle(key: "worship.duas", systemImage: "hand.raised")
+                    VStack(spacing: 0) {
+                        ForEach(Array(model.repository.duas.categories.enumerated()), id: \.element.id) { i, c in
+                            Button { router.go(.duas(c.id)) } label: {
+                                HStack {
+                                    MihrabRowLabel(title: L10n.t(c.titleKey), systemImage: c.symbol, tint: MihrabPalette.turquoise)
+                                    Spacer()
+                                    Image(systemName: "chevron.forward").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
+                                        .flipsForRightToLeftLayoutDirection(true)
+                                }
+                                .padding(.horizontal, 14).padding(.vertical, 8)
+                                .contentShape(Rectangle())
+                            }
+                            .buttonStyle(.plain)
+                            if i < model.repository.duas.categories.count - 1 { Divider().padding(.leading, 64) }
+                        }
+                    }
+                    .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+                }
+
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle(key: "worship.tools", systemImage: "slider.horizontal.3")
+                    HStack(spacing: 12) {
+                        tool("khatma.title", symbol: "flag.checkered", route: .khatma)
+                        tool("zakat.title", symbol: "banknote", route: .zakat)
+                        if model.worshipTrackingEnabled {
+                            tool("trackers.title", symbol: "checklist", route: .trackers)
+                            tool("stats.title", symbol: "chart.bar", route: .stats)
+                        }
+                    }
+                }
+
+                Card {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Toggle("trackers.enable", isOn: Binding(get: { model.worshipTrackingEnabled }, set: { model.worshipTrackingEnabled = $0 }))
+                        Text("worship.trackingPrivacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+                    }
+                }
+                if model.repository.adhkar.reviewStatus != "approved" {
+                    Text("worship.reviewNotice").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
-            Section("worship.duas") {
-                ForEach(model.repository.duas.categories) { c in
-                    NavigationLink(value: Route.duas(c.id)) { Label(L10n.t(c.titleKey), systemImage: c.symbol) }
-                }
-            }
-            Section("worship.tools") {
-                NavigationLink(value: Route.tasbeeh) { Label("tasbeeh.title", systemImage: "circle.grid.cross") }
-                NavigationLink(value: Route.khatma) { Label("khatma.title", systemImage: "flag.checkered") }
-                NavigationLink(value: Route.zakat) { Label("zakat.title", systemImage: "banknote") }
-            }
-            Section {
-                if model.worshipTrackingEnabled {
-                    NavigationLink(value: Route.trackers) { Label("trackers.title", systemImage: "checklist") }
-                    NavigationLink(value: Route.stats) { Label("stats.title", systemImage: "chart.bar") }
-                } else {
-                    Toggle("trackers.enable", isOn: Binding(get: { model.worshipTrackingEnabled }, set: { model.worshipTrackingEnabled = $0 }))
-                }
-            } header: { Text("worship.tracking") } footer: { Text("worship.trackingPrivacy") }
-            if model.repository.adhkar.reviewStatus != "approved" {
-                Section { Text("worship.reviewNotice").font(.footnote).foregroundStyle(.secondary) }
-            }
+            .padding()
         }
+        .mihrabScreen(.worship)
         .navigationTitle("tab.worship")
+    }
+
+    private func tool(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {
+        Button { Haptics.tap(); router.go(route) } label: {
+            VStack(spacing: 8) {
+                Medallion(systemName: symbol, tint: MihrabPalette.turquoise, size: 40)
+                Text(key).font(.caption.weight(.medium)).multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.8)
+                    .foregroundStyle(MihrabPalette.textPrimary)
+            }
+            .padding(.vertical, 6)
+        }
+        .buttonStyle(TileButtonStyle())
+    }
+}
+
+/// The misbaha's door: a dark card with beads on their string, today's count and the current dhikr.
+struct MisbahaHeroCard: View {
+    @Environment(AppModel.self) private var model
+    @Environment(AppRouter.self) private var router
+    @AppStorage("misbaha.material") private var material: BeadMaterial = .amber
+    @State private var drift: Double = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        let store = TasbeehStore.shared
+        let preset = store.preset(store.selectedID) ?? DhikrPreset.all[0]
+        Button { router.go(.tasbeeh) } label: {
+            ZStack(alignment: .bottom) {
+                SanctuaryBackground()
+                MisbahaString(offset: drift, material: material)
+                    .frame(height: 120)
+                    .offset(y: 18)
+                VStack(spacing: 10) {
+                    HStack {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("tasbeeh.title").font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.2)
+                                .foregroundStyle(MihrabPalette.goldLight)
+                            Text(preset.arabic).font(FontRegistry.calligraphy(size: 26)).lineLimit(1).minimumScaleFactor(0.6)
+                        }
+                        Spacer()
+                        VStack(alignment: .trailing, spacing: 2) {
+                            Text(TimeText.number(store.today(), settings: model.settings)).font(Theme.display(30)).monospacedDigit()
+                            Text("misbaha.today").font(.caption2).opacity(0.7)
+                        }
+                    }
+                    Spacer()
+                    HStack {
+                        Text("misbaha.start").font(.subheadline.weight(.semibold))
+                        Image(systemName: "chevron.forward").font(.caption.weight(.bold)).flipsForRightToLeftLayoutDirection(true)
+                    }
+                    .padding(.horizontal, 16).padding(.vertical, 8)
+                    .background(MihrabPalette.goldLeaf, in: Capsule())
+                    .foregroundStyle(MihrabPalette.ink)
+                    .padding(.bottom, 4)
+                }
+                .padding(18)
+                .foregroundStyle(MihrabPalette.ivory)
+            }
+            .frame(height: 240)
+            .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
+            .shadow(color: MihrabPalette.night.opacity(0.35), radius: 16, y: 8)
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text("tasbeeh.title"))
+        .accessibilityValue(Text(L10n.t("misbaha.heroValue", preset.arabic, store.today())))
+        .accessibilityAddTraits(.isButton)
+        .onAppear {
+            guard !reduceMotion else { return }
+            withAnimation(.easeInOut(duration: 6).repeatForever(autoreverses: true)) { drift = 1.5 }
+        }
+    }
+}
+
+/// An adhkar category as a tile; morning and evening show their sky.
+struct AdhkarTile: View {
+    let category: DhikrCategory
+
+    var body: some View {
+        let prayer: Prayer? = category.id == "morning" ? .sunrise : category.id == "evening" ? .maghrib : category.id == "sleep" ? .isha : nil
+        VStack(alignment: .leading, spacing: 8) {
+            if let prayer {
+                SkyCanvas(sky: SkyModel.representative(prayer), showsSkyline: true)
+                    .frame(height: 58)
+                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            } else {
+                Medallion(systemName: category.symbol, tint: MihrabPalette.turquoise, size: 40)
+                    .frame(height: 58)
+            }
+            Text(L10n.t(category.titleKey)).font(.subheadline.weight(.semibold)).foregroundStyle(MihrabPalette.textPrimary)
+                .lineLimit(2).minimumScaleFactor(0.85)
+            Text(L10n.t("worship.itemsCount", category.items.count)).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
+        }
+        .padding(10)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -53,21 +184,26 @@ struct DhikrListView: View {
             if let category {
                 let done = category.items.filter { (counts[$0.id] ?? 0) >= $0.repeatCount }.count
                 Section {
-                    ProgressView(value: Double(done), total: Double(max(1, category.items.count))) {
-                        Text(L10n.t("adhkar.progress", done, category.items.count)).font(.subheadline)
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(L10n.t("adhkar.progress", done, category.items.count)).font(.subheadline.weight(.medium))
+                        GoldProgressBar(value: Double(done) / Double(max(1, category.items.count)))
                     }
+                    .padding(.vertical, 6)
+                    .listRowBackground(Color.clear)
                 }
                 ForEach(category.items) { item in
                     DhikrCard(item: item, count: counts[item.id] ?? 0) { increment(item) } reset: {
                         counts[item.id] = 0
                     }
                     .listRowSeparator(.hidden)
+                    .listRowBackground(Color.clear)
                 }
             } else {
                 MessageStateView(systemImage: "exclamationmark.triangle", title: "common.notFound", message: "common.notFoundBody")
             }
         }
         .listStyle(.plain)
+        .mihrabScreen(.worship)
         .navigationTitle(category.map { L10n.t($0.titleKey) } ?? "")
         .onAppear(perform: loadCounts)
     }
@@ -110,10 +246,19 @@ struct DhikrCard: View {
                 Text(item.source).font(.caption).foregroundStyle(.secondary)
                 Spacer()
                 Button(action: tap) {
-                    Text(verbatim: "\(TimeText.number(count, settings: model.settings)) / \(TimeText.number(item.repeatCount, settings: model.settings))")
-                        .font(.headline.monospacedDigit())
-                        .padding(.horizontal, 14).padding(.vertical, 8)
-                        .background(finished ? Color.green.opacity(0.2) : Theme.accent.opacity(0.15), in: Capsule())
+                    HStack(spacing: 8) {
+                        if finished { GlyphView(.trackers, size: 16) }
+                        Text(verbatim: "\(TimeText.number(count, settings: model.settings)) / \(TimeText.number(item.repeatCount, settings: model.settings))")
+                            .font(.headline.monospacedDigit())
+                            .contentTransition(.numericText(value: Double(count)))
+                    }
+                    .padding(.horizontal, 16).padding(.vertical, 9)
+                    .foregroundStyle(finished ? MihrabPalette.ink : MihrabPalette.turquoise)
+                    .background {
+                        Capsule().fill(finished ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.turquoise.opacity(0.12)))
+                    }
+                    .overlay(Capsule().strokeBorder(finished ? MihrabPalette.goldLight : MihrabPalette.turquoise.opacity(0.4), lineWidth: 0.8))
+                    .animation(.spring(response: 0.35, dampingFraction: 0.7), value: finished)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(Text(L10n.t("adhkar.counterA11y", count, item.repeatCount)))
@@ -121,8 +266,13 @@ struct DhikrCard: View {
             }
         }
         .padding()
-        .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 16))
-        .opacity(finished ? 0.6 : 1)
+        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
+            .strokeBorder(finished ? MihrabPalette.gold.opacity(0.7) : MihrabPalette.hairline, lineWidth: finished ? 1.2 : 0.75))
+        .overlay(alignment: .topLeading) {
+            RubElHizb().stroke(MihrabPalette.gold.opacity(0.3), lineWidth: 0.8).frame(width: 16, height: 16).padding(10).accessibilityHidden(true)
+        }
+        .opacity(finished ? 0.72 : 1)
         .contentShape(Rectangle())
         .onTapGesture(perform: tap)
         .contextMenu {
@@ -145,86 +295,7 @@ struct DhikrCard: View {
     }
 }
 
-// MARK: - Tasbeeh
-
-struct TasbeehView: View {
-    @Environment(AppModel.self) private var model
-    @Environment(\.modelContext) private var context
-    @Query(filter: #Predicate<DhikrGoal> { $0.isActive }, sort: \DhikrGoal.createdAt) private var goals: [DhikrGoal]
-    @AppStorage("tasbeeh.phrase") private var phrase = "سُبْحَانَ ٱللَّهِ"
-    @AppStorage("tasbeeh.target") private var target = 33
-    @AppStorage("tasbeeh.count") private var count = 0
-    @State private var showGoal = false
-
-    private let phrases = ["سُبْحَانَ ٱللَّهِ", "ٱلْحَمْدُ لِلَّهِ", "ٱللَّهُ أَكْبَرُ", "لَا إِلَٰهَ إِلَّا ٱللَّهُ",
-                           "أَسْتَغْفِرُ ٱللَّهَ", "سُبْحَانَ ٱللَّهِ وَبِحَمْدِهِ", "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّهِ",
-                           "ٱللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ"]
-
-    var body: some View {
-        VStack(spacing: 24) {
-            Picker("tasbeeh.phrase", selection: $phrase) {
-                ForEach(phrases, id: \.self) { Text($0).tag($0) }
-            }
-            .pickerStyle(.menu)
-            Text(phrase).font(.title.bold()).multilineTextAlignment(.center)
-            Button(action: increment) {
-                ZStack {
-                    ProgressRing(progress: target > 0 ? Double(count % max(1, target)) / Double(target) : 0, lineWidth: 14)
-                    VStack {
-                        Text(TimeText.number(count, settings: model.settings)).font(.system(size: 64, weight: .bold, design: .rounded).monospacedDigit())
-                        if target > 0 {
-                            Text(L10n.t("tasbeeh.rounds", count / max(1, target), target)).font(.caption).foregroundStyle(.secondary)
-                        }
-                    }
-                }
-                .frame(width: 260, height: 260)
-                .contentShape(Circle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel(Text(L10n.t("tasbeeh.a11yCount", phrase, count)))
-            .accessibilityHint(Text("tasbeeh.a11yHint"))
-            .accessibilityAddTraits(.allowsDirectInteraction)
-
-            HStack {
-                Picker("tasbeeh.target", selection: $target) {
-                    ForEach([0, 33, 34, 99, 100, 1000], id: \.self) { t in
-                        Text(t == 0 ? L10n.t("tasbeeh.noTarget") : TimeText.number(t, settings: model.settings)).tag(t)
-                    }
-                }
-                Button("common.reset", role: .destructive) { count = 0 }.buttonStyle(.bordered)
-            }
-            if model.worshipTrackingEnabled, !goals.isEmpty {
-                VStack(alignment: .leading) {
-                    ForEach(goals) { goal in
-                        let today = PrayerTracker(context: context, zone: model.timeZone)
-                            .dhikrCount(dayKey: DayKey.key(Date(), zone: model.timeZone), id: "tasbeeh:\(goal.phrase)")
-                        ProgressView(value: Double(min(today, goal.dailyTarget)), total: Double(goal.dailyTarget)) {
-                            Text(L10n.t("tasbeeh.goalLine", goal.phrase, today, goal.dailyTarget)).font(.caption)
-                        }
-                    }
-                }
-                .padding(.horizontal)
-            }
-            Spacer()
-        }
-        .padding()
-        .navigationTitle("tasbeeh.title")
-        .toolbar {
-            if model.worshipTrackingEnabled {
-                Button { showGoal = true } label: { Image(systemName: "target") }.accessibilityLabel(Text("tasbeeh.addGoal"))
-            }
-        }
-        .sheet(isPresented: $showGoal) { DhikrGoalSheet(phrases: phrases) }
-    }
-
-    private func increment() {
-        count += 1
-        if model.worshipTrackingEnabled {
-            PrayerTracker(context: context, zone: model.timeZone).addDhikr(id: "tasbeeh:\(phrase)", count: 1)
-        }
-        if target > 0, count % target == 0 { Haptics.success() } else { Haptics.tap() }
-    }
-}
+// MARK: - Daily dhikr goals
 
 struct DhikrGoalSheet: View {
     @Environment(\.modelContext) private var context

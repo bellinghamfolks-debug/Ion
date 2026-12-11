@@ -9,8 +9,11 @@ struct MihrabApp: App {
     @Environment(\.scenePhase) private var scenePhase
     private let container = WorshipSchema.makeContainer()
 
+    @State private var showLaunch = !ProcessInfo.processInfo.arguments.contains("-uitest.skipLaunch")
+
     init() {
         FontRegistry.registerBundledFonts()
+        Self.configureAppearance()
         WatchSync.shared.activate()
         BGTaskScheduler.shared.register(forTaskWithIdentifier: AppModel.refreshTaskID, using: nil) { task in
             Task { @MainActor in
@@ -22,9 +25,32 @@ struct MihrabApp: App {
         }
     }
 
+    /// Serif navigation titles in ink and gold, matching the rest of the type.
+    private static func configureAppearance() {
+        func serif(_ style: UIFont.TextStyle, weight: UIFont.Weight) -> UIFont {
+            let base = UIFont.preferredFont(forTextStyle: style)
+            let descriptor = UIFont.systemFont(ofSize: base.pointSize, weight: weight).fontDescriptor.withDesign(.serif)
+                ?? base.fontDescriptor
+            return UIFont(descriptor: descriptor, size: base.pointSize)
+        }
+        let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.95, green: 0.93, blue: 0.89, alpha: 1) : UIColor(red: 0.1, green: 0.1, blue: 0.13, alpha: 1) }
+        let nav = UINavigationBar.appearance()
+        nav.largeTitleTextAttributes = [.font: serif(.largeTitle, weight: .bold), .foregroundColor: ink]
+        nav.titleTextAttributes = [.font: serif(.headline, weight: .semibold), .foregroundColor: ink]
+        let tab = UITabBarAppearance()
+        tab.configureWithDefaultBackground()
+        tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.04, green: 0.055, blue: 0.1, alpha: 0.92) : UIColor(red: 0.98, green: 0.96, blue: 0.92, alpha: 0.92) }
+        tab.shadowColor = UIColor(red: 0.79, green: 0.64, blue: 0.36, alpha: 0.35)
+        UITabBar.appearance().standardAppearance = tab
+        UITabBar.appearance().scrollEdgeAppearance = tab
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
+                .overlay {
+                    if showLaunch { LaunchSequence { showLaunch = false }.transition(.identity) }
+                }
                 .environment(model)
                 .environment(router)
                 .environment(\.layoutDirection, model.layoutDirection)
@@ -63,38 +89,62 @@ struct RootTabView: View {
             NavigationStack(path: $router.homePath) {
                 HomeView().routeDestinations()
             }
-            .tabItem { Label("tab.home", systemImage: "house") }
+            .tabItem { Label { Text("tab.home") } icon: { Image(uiImage: TabIcons.shared.home) } }
             .tag(AppTab.home)
 
             NavigationStack(path: $router.prayerPath) {
                 PrayerTimesView().routeDestinations()
             }
-            .tabItem { Label("tab.prayer", systemImage: "clock") }
+            .tabItem { Label { Text("tab.prayer") } icon: { Image(uiImage: TabIcons.shared.prayer) } }
             .tag(AppTab.prayer)
 
             NavigationStack(path: $router.quranPath) {
                 QuranHomeView().routeDestinations()
             }
-            .tabItem { Label("tab.quran", systemImage: "book") }
+            .tabItem { Label { Text("tab.quran") } icon: { Image(uiImage: TabIcons.shared.quran) } }
             .tag(AppTab.quran)
 
             NavigationStack(path: $router.worshipPath) {
                 WorshipView().routeDestinations()
             }
-            .tabItem { Label("tab.worship", systemImage: "hands.sparkles") }
+            .tabItem { Label { Text("tab.worship") } icon: { Image(uiImage: TabIcons.shared.worship) } }
             .tag(AppTab.worship)
 
             NavigationStack(path: $router.morePath) {
                 MoreView().routeDestinations()
             }
-            .tabItem { Label("tab.more", systemImage: "ellipsis.circle") }
+            .tabItem { Label { Text("tab.more") } icon: { Image(uiImage: TabIcons.shared.more) } }
             .tag(AppTab.more)
         }
-        .tint(Theme.accent)
+        .tint(router.tab.section.tint)
+        .sensoryFeedback(.selection, trigger: router.tab)
         .onChange(of: router.pendingPrayerLog != nil) { _, has in
             guard has, let pending = router.pendingPrayerLog else { return }
             PrayerTracker(context: context, zone: model.timeZone).set(pending.0, on: pending.1, status: .onTime)
             router.pendingPrayerLog = nil
+        }
+    }
+}
+
+/// Tab icons from Mihrab's glyph set, rendered once.
+@MainActor
+final class TabIcons {
+    static let shared = TabIcons()
+    let home = MihrabGlyph.home.templateImage()
+    let prayer = MihrabGlyph.prayer.templateImage()
+    let quran = MihrabGlyph.quran.templateImage()
+    let worship = MihrabGlyph.worship.templateImage()
+    let more = MihrabGlyph.more.templateImage()
+}
+
+extension AppTab {
+    var section: MihrabPalette.Section {
+        switch self {
+        case .home: return .home
+        case .prayer: return .prayer
+        case .quran: return .quran
+        case .worship: return .worship
+        case .more: return .more
         }
     }
 }
@@ -108,7 +158,7 @@ extension View {
             case .page(let p): QuranReaderView(start: .page(p))
             case .adhkar(let id): DhikrListView(categoryID: id)
             case .duas(let id): DhikrListView(categoryID: id)
-            case .tasbeeh: TasbeehView()
+            case .tasbeeh: MisbahaView()
             case .qibla: QiblaView()
             case .hijriCalendar: HijriCalendarView()
             case .monthlyTimes: MonthlyTimesView()

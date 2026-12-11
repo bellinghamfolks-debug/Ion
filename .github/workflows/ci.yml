@@ -139,6 +139,12 @@ jobs:
             tail -5 "shots-$mode.log"
           done
           xcrun simctl ui "$UDID" appearance light
+          # One extra language with its own script and direction (Urdu, right to left).
+          TEST_RUNNER_SHOT_LANG=ur xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
+            -only-testing:MihrabUITests/MihrabScreenshotTests -resultBundlePath "shots-ur.xcresult" \
+            CODE_SIGNING_ALLOWED=NO > "shots-ur.log" 2>&1 || true
+          xcrun xcresulttool export attachments --path "shots-ur.xcresult" --output-path "screenshots/ur" || true
+          tail -5 "shots-ur.log"
           xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
             -only-testing:MihrabUITests/MihrabUITests CODE_SIGNING_ALLOWED=NO 2>&1 \
             | grep -E "Test Case|error|issue|audit|AUDIT|Executed" | tail -80 || true

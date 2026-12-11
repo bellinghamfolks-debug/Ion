@@ -11,7 +11,10 @@ final class MihrabScreenshotTests: XCTestCase {
     }
 
     private func launch(_ extra: [String] = [], skipLaunch: Bool = true, onboarding: Bool = false) {
-        app.launchArguments = ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"] + extra
+        // SHOT_LANG (set as TEST_RUNNER_SHOT_LANG by the workflow) captures another interface language.
+        let lang = ProcessInfo.processInfo.environment["SHOT_LANG"] ?? "ar"
+        let locales = ["ar": "ar_SA", "en": "en_US", "ur": "ur_PK", "id": "id_ID", "tr": "tr_TR", "bn": "bn_BD", "fa": "fa_IR"]
+        app.launchArguments = ["-AppleLanguages", "(\(lang))", "-AppleLocale", locales[lang] ?? "ar_SA"] + extra
         if onboarding {
             // Argument-domain defaults win over what earlier runs saved.
             app.launchArguments += ["-onboarding.done", "NO"]

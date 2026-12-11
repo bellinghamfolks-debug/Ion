@@ -143,7 +143,6 @@ struct NextPrayerHero: View {
                     // The sky itself shows the sun's place; the bar shows the time between the two prayers.
                     GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
                         .padding(.horizontal, 60)
-                        .padding(.top, 10)
                         .accessibilityLabel(Text("home.periodProgress"))
 
                     if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {

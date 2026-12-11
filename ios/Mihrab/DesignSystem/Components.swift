@@ -287,6 +287,9 @@ struct GoldProgressBar: View {
         }
         .frame(height: height)
         .flipsForRightToLeftLayoutDirection(true)
+        // VoiceOver's focus area stays at least 44 points tall even though the bar is thin.
+        .padding(.vertical, max(0, (44 - height) / 2))
+        .contentShape(Rectangle())
         .accessibilityElement()
         .accessibilityValue(Text(value, format: .percent.precision(.fractionLength(0))))
     }

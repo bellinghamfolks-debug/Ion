@@ -85,11 +85,12 @@ struct PrayerTimesView: View {
                     Image(systemName: "chevron.backward").font(.headline).frame(width: 44, height: 44)
                 }
                 .accessibilityLabel(Text("common.previousDay"))
-                Spacer()
+                Spacer(minLength: 0)
                 VStack(spacing: 4) {
                     Text(TimeText.gregorianDate(date.startDate(in: model.timeZone).addingTimeInterval(43_200),
                                                 zone: model.timeZone, settings: model.settings, style: .full))
                         .font(Theme.headline)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text(TimeText.hijri(model.settings.hijriCalendar.hijriDate(for: date), settings: model.settings))
                         .font(.subheadline).opacity(0.85)
                     if dayOffset != 0 {
@@ -100,8 +101,9 @@ struct PrayerTimesView: View {
                     }
                 }
                 .multilineTextAlignment(.center)
+                .layoutPriority(1)
                 .accessibilityElement(children: .contain)
-                Spacer()
+                Spacer(minLength: 0)
                 Button { withAnimation(.snappy) { dayOffset += 1 } } label: {
                     Image(systemName: "chevron.forward").font(.headline).frame(width: 44, height: 44)
                 }
@@ -111,7 +113,7 @@ struct PrayerTimesView: View {
             .padding(.bottom, 34)
             .foregroundStyle(sky.foreground)
         }
-        .frame(height: 170)
+        .frame(minHeight: 170)
         .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.4), lineWidth: 0.75))
         .contentTransition(.opacity)

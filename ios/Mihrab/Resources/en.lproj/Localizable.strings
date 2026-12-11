@@ -8,6 +8,7 @@
 "adhkar.progress" = "%ld of %ld done";
 "adhkar.quranUnavailable" = "Verse text not installed yet (surah %ld, ayah %ld).";
 "adhkar.sleep" = "Before sleep";
+"adhkar.waking" = "Upon waking";
 "announcements.empty" = "No announcements";
 "announcements.emptyBody" = "App news and important updates will appear here.";
 "announcements.title" = "Announcements";
@@ -96,6 +97,13 @@
 "dhikr.tahlil" = "There is no god but Allah";
 "dhikr.tahlilFull" = "None has the right to be worshipped but Allah alone, without partner";
 "dhikr.takbir" = "Allah is the Greatest";
+"duas.distress" = "In distress and worry";
+"duas.fasting" = "Fasting";
+"duas.guidance" = "Istikhara";
+"duas.mosque" = "Entering and leaving the mosque";
+"duas.nature" = "When it rains";
+"duas.quranic" = "Duas from the Quran";
+"duas.travel" = "Travel";
 "error.network" = "Couldn't connect. Please try again.";
 "fast.makeUp" = "Make-up fast";
 "fast.ramadan" = "Ramadan fast";

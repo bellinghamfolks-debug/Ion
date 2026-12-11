@@ -48,6 +48,10 @@ public enum TimeText {
 
     public static func gregorianDate(_ date: Date, zone: TimeZone, settings: SharedSettings, style: DateFormatter.Style = .long) -> String {
         let f = DateFormatter()
+        // The Saudi Arabic locale defaults to the Hijri calendar; this line is the Gregorian date.
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = zone
+        f.calendar = calendar
         f.timeZone = zone
         f.locale = locale(for: settings)
         f.dateStyle = style

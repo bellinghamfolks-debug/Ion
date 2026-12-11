@@ -217,7 +217,7 @@ struct PrayerRow: View {
             if prayer.isObligatory && model.worshipTrackingEnabled && time <= Date() {
                 Menu {
                     ForEach(PrayerStatus.allCases) { s in
-                        Button(LocalizedStringKey("status.\(s.rawValue)")) { set(s) }
+                        Button(L10n.t("status.\(s.rawValue)")) { set(s) }
                     }
                     Button("status.clear", role: .destructive) { set(nil) }
                 } label: {

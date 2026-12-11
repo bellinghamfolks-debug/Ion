@@ -31,7 +31,7 @@ struct PrayerSettingsView: View {
                 Picker("settings.method", selection: $model.settings.calculation.method) {
                     ForEach(CalculationMethod.allCases) { m in
                         VStack(alignment: .leading) {
-                            Text(LocalizedStringKey("method.\(m.rawValue)"))
+                            Text(L10n.t("method.\(m.rawValue)"))
                             Text(describe(m.parameters)).font(.caption).foregroundStyle(.secondary)
                         }
                         .tag(m)
@@ -47,10 +47,10 @@ struct PrayerSettingsView: View {
                     }
                 }
                 Picker("settings.asr", selection: $model.settings.calculation.asr) {
-                    ForEach(AsrJuristic.allCases) { Text(LocalizedStringKey("asr.\($0.rawValue)")).tag($0) }
+                    ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
                 }
                 Picker("settings.highLatitude", selection: $model.settings.calculation.highLatitudeRule) {
-                    ForEach(HighLatitudeRule.allCases) { Text(LocalizedStringKey("highLat.\($0.rawValue)")).tag($0) }
+                    ForEach(HighLatitudeRule.allCases) { Text(L10n.t("highLat.\($0.rawValue)")).tag($0) }
                 }
             } header: { Text("settings.calculation") } footer: { Text("settings.calculation.footer") }
 
@@ -84,7 +84,7 @@ struct PrayerSettingsView: View {
                     Text("settings.clock.24").tag(24)
                 }
                 Picker("settings.numerals", selection: $model.settings.numerals) {
-                    ForEach(NumeralStyle.allCases) { Text(LocalizedStringKey("numerals.\($0.rawValue)")).tag($0) }
+                    ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
             }
         }

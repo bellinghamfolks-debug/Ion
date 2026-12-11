@@ -157,20 +157,26 @@ struct MisbahaView: View {
     var body: some View {
         ZStack {
             SanctuaryBackground()
-            VStack(spacing: 0) {
-                header
-                    .padding(.horizontal)
-                Spacer(minLength: 8)
-                counter
-                Spacer(minLength: 8)
-                MisbahaString(offset: beadOffset, material: material, round: max(1, min(misbaha.target == 0 ? 33 : misbaha.target, 100)))
-                    .frame(height: 150)
-                    .padding(.horizontal, -10)
-                controls
-                    .padding(.horizontal)
-                    .padding(.bottom, 8)
+            GeometryReader { geo in
+                // Sized from the screen so the phrase, ring, beads and controls all fit on small phones.
+                let ring = min(290, geo.size.width - 64, geo.size.height * 0.44)
+                VStack(spacing: 0) {
+                    header
+                        .padding(.horizontal)
+                        .layoutPriority(1)
+                    Spacer(minLength: 4)
+                    counter(size: ring)
+                    Spacer(minLength: 4)
+                    MisbahaString(offset: beadOffset, material: material, round: max(1, min(misbaha.target == 0 ? 33 : misbaha.target, 100)))
+                        .frame(height: min(150, geo.size.height * 0.2))
+                        .padding(.horizontal, -10)
+                    controls
+                        .padding(.horizontal)
+                        .padding(.bottom, 8)
+                }
             }
         }
+        .toolbar(.hidden, for: .tabBar)
         .contentShape(Rectangle())
         .onTapGesture { count() }
         .gesture(DragGesture(minimumDistance: 24).onEnded { v in
@@ -263,7 +269,7 @@ struct MisbahaView: View {
 
     // MARK: Counter
 
-    private var counter: some View {
+    private func counter(size: CGFloat) -> some View {
         let target = misbaha.target
         let inRound = target > 0 ? Double(misbaha.count % target == 0 && misbaha.count > 0 && misbaha.sequence == nil ? target : misbaha.count % target) : Double(misbaha.count % 100)
         return ZStack {
@@ -271,10 +277,10 @@ struct MisbahaView: View {
                 .animation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.8), value: inRound)
             Circle()
                 .fill(RadialGradient(colors: [MihrabPalette.lapis.opacity(0.55), MihrabPalette.night.opacity(0.2)], center: .center, startRadius: 0, endRadius: 120))
-                .padding(34)
+                .padding(size * 0.12)
             VStack(spacing: 2) {
                 Text(TimeText.number(misbaha.count, settings: model.settings))
-                    .font(.system(size: 76, weight: .medium, design: .serif).monospacedDigit())
+                    .font(.system(size: size * 0.26, weight: .medium, design: .serif).monospacedDigit())
                     .contentTransition(.numericText(value: Double(misbaha.count)))
                     .foregroundStyle(LinearGradient(colors: [.white, MihrabPalette.goldLight], startPoint: .top, endPoint: .bottom))
                     .scaleEffect(pulse ? 1.06 : 1)
@@ -289,7 +295,7 @@ struct MisbahaView: View {
             }
             CompletionBurst(trigger: misbaha.completions)
         }
-        .frame(width: 290, height: 290)
+        .frame(width: size, height: size)
         .accessibilityElement()
         .accessibilityLabel(Text(misbaha.preset.arabic))
         .accessibilityValue(Text(target > 0 ? L10n.t("misbaha.a11yValue", misbaha.count, target) : L10n.t("tasbeeh.a11yCountShort", misbaha.count)))

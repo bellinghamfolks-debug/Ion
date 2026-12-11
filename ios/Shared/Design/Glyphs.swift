@@ -84,10 +84,10 @@ public enum MihrabGlyph: String, CaseIterable, Sendable {
             crescent(pt(9.5, 13), 6.5)
             star(pt(17, 5), 1.8); star(pt(20, 10), 1.4); star(pt(17.5, 15), 1.8)
         case .home:
-            arch(CGRect(x: 5, y: 2.5, width: 14, height: 19))
+            // A mihrab niche with the eight-pointed star inside.
+            arch(CGRect(x: 4.5, y: 2.5, width: 15, height: 19))
             line(pt(3, 21.5), pt(21, 21.5))
-            line(pt(12, 8), pt(12, 11)) // lamp chain
-            f.addPath(StarPolygon(points: 4, innerRatio: 0.5).path(in: CGRect(x: 10.2, y: 11, width: 3.6, height: 4.6)))
+            f.addPath(StarPolygon(points: 8, innerRatio: 0.62).path(in: CGRect(x: 8.6, y: 11.2, width: 6.8, height: 6.8)))
         case .prayer:
             // A minaret with two balconies and a crescent finial.
             s.addRoundedRect(in: CGRect(x: 10, y: 8, width: 4, height: 13.5), cornerSize: CGSize(width: 0.6, height: 0.6))
@@ -102,7 +102,13 @@ public enum MihrabGlyph: String, CaseIterable, Sendable {
             s.move(to: pt(12, 7)); s.addQuadCurve(to: pt(21, 6), control: pt(17, 4.5)); s.addLine(to: pt(21, 14))
             s.addQuadCurve(to: pt(12, 15), control: pt(17, 12.5)); s.closeSubpath()
             line(pt(7, 21.5), pt(17, 15.5)); line(pt(17, 21.5), pt(7, 15.5))
-        case .worship, .tasbeeh:
+        case .worship:
+            // A prayer rug: border, the niche at its head and the fringe at its foot.
+            s.addRoundedRect(in: CGRect(x: 5, y: 2.5, width: 14, height: 17), cornerSize: CGSize(width: 1.2, height: 1.2))
+            s.addPath(MihrabArch(crown: 0.8).path(in: CGRect(x: 8, y: 5, width: 8, height: 10)))
+            line(pt(8, 15), pt(16, 15))
+            for x in stride(from: 6.5, through: 17.5, by: 2.2) { line(pt(CGFloat(x), 19.5), pt(CGFloat(x), 22)) }
+        case .tasbeeh:
             // Prayer beads in a ring with a tassel.
             for i in 0..<11 {
                 let a = Double(i) / 11 * 2 * .pi - .pi / 2 + 0.3

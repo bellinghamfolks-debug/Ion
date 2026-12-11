@@ -96,11 +96,11 @@ struct OnboardingView: View {
             Text("onboarding.method.title").font(Theme.display(26))
             Text("onboarding.method.body").foregroundStyle(.secondary)
             Picker("settings.method", selection: $model.settings.calculation.method) {
-                ForEach(CalculationMethod.allCases) { Text(LocalizedStringKey("method.\($0.rawValue)")).tag($0) }
+                ForEach(CalculationMethod.allCases) { Text(L10n.t("method.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.navigationLink)
             Picker("settings.asr", selection: $model.settings.calculation.asr) {
-                ForEach(AsrJuristic.allCases) { Text(LocalizedStringKey("asr.\($0.rawValue)")).tag($0) }
+                ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.segmented)
             if let m = model.moment {

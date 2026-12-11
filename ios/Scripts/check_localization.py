@@ -77,9 +77,25 @@ def used_keys(root):
     return found
 
 
+def json_title_keys(root):
+    """titleKey values in the bundled content JSON (shown with L10n.t)."""
+    import json
+    keys = set()
+    content = os.path.join(root, "Mihrab", "Resources", "Content")
+    for name in ("adhkar.json", "duas.json"):
+        path = os.path.join(content, name)
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                for c in json.load(f).get("categories", []):
+                    keys.add(c.get("titleKey", ""))
+    return {k for k in keys if k}
+
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     used = used_keys(root)
+    for k in json_title_keys(root):
+        used.setdefault(k, "Mihrab/Resources/Content (titleKey)")
     if "--list" in sys.argv:
         for k in sorted(used):
             print(k)

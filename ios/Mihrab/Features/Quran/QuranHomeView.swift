@@ -113,13 +113,17 @@ struct SurahRow: View {
         HStack(spacing: 14) {
             AyahRosette(number: surah.id, size: 38, tint: MihrabPalette.emeraldAdaptive, arabicDigits: L10n.isArabic)
             VStack(alignment: .leading, spacing: 3) {
-                Text(surah.localizedName).font(Theme.headline).foregroundStyle(MihrabPalette.textPrimary)
+                // In Arabic the name is set once, in calligraphy; in English the Arabic name sits opposite.
+                Text(surah.localizedName)
+                    .font(L10n.isArabic ? FontRegistry.calligraphy(size: 22) : Theme.headline)
+                    .foregroundStyle(L10n.isArabic ? MihrabPalette.emeraldAdaptive : MihrabPalette.textPrimary)
                 Text(L10n.t("quran.surahDetail", L10n.t(surah.isMeccan ? "quran.meccan" : "quran.medinan"), surah.ayahCount))
                     .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             Spacer()
-            Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 22)).foregroundStyle(MihrabPalette.emeraldAdaptive)
-                .accessibilityHidden(L10n.isArabic)
+            if !L10n.isArabic {
+                Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 22)).foregroundStyle(MihrabPalette.emeraldAdaptive)
+            }
         }
         .padding(.vertical, 4)
         .accessibilityElement(children: .combine)
@@ -144,7 +148,7 @@ struct ContinueReadingPanel: View {
                 }
                 .frame(width: 64, height: 84)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("quran.continue").font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.1)
+                    Text("quran.continue").font(.caption.weight(.semibold)).textCase(.uppercase).latinTracking(1.1)
                         .foregroundStyle(MihrabPalette.goldLight)
                     Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 30)).foregroundStyle(MihrabPalette.ivory)
                     Text(L10n.t("quran.positionDetail", surah.localizedName, ayah, page))

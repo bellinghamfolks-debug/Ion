@@ -87,8 +87,14 @@ final class MihrabScreenshotTests: XCTestCase {
 
     func test05_Qibla() {
         launch()
-        tab(1)
-        if tapButton(containing: "القبلة") { shot("12-qibla") }
+        tab(4)
+        if tapButton(containing: "القبلة") { sleep(2); shot("12-qibla") }
+    }
+
+    func test07_Calendar() {
+        launch()
+        tab(4)
+        if tapButton(containing: "التقويم") { shot("41-calendar") }
     }
 
     func test06_Onboarding() {

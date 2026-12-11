@@ -117,13 +117,13 @@ struct NextPrayerHero: View {
                         }
                     }
                     .accessibilityElement(children: .combine)
-                    .padding(.top, geo.safeAreaInsets.top + 52)
+                    .padding(.top, 108) // clear of the status bar and the floating settings button
 
                     Spacer(minLength: 8)
 
                     VStack(spacing: 4) {
                         Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
-                            .font(.footnote.weight(.medium)).textCase(.uppercase).tracking(1.2).opacity(0.85)
+                            .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
                         Text(L10n.t("home.nextPrayer", moment.next.localizedName))
                             .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
                             .contentTransition(.opacity)
@@ -139,11 +139,10 @@ struct NextPrayerHero: View {
                     }
                     .accessibilityElement(children: .combine)
 
-                    SunArcView(times: moment.today, now: model.now, foreground: fg)
-                        .padding(.horizontal, 28)
-                        .padding(.top, 6)
+                    // The sky itself shows the sun's place; the bar shows the time between the two prayers.
                     GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
                         .padding(.horizontal, 60)
+                        .padding(.top, 10)
                         .accessibilityLabel(Text("home.periodProgress"))
 
                     if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
@@ -470,7 +469,7 @@ struct UpcomingOccasionCard: View {
                 HStack {
                     Medallion(systemName: "calendar", size: 46)
                     VStack(alignment: .leading) {
-                        Text(LocalizedStringKey("occasion.\(next.kind.rawValue)")).font(.headline)
+                        Text(L10n.t("occasion.\(next.kind.rawValue)")).font(.headline)
                         Text(TimeText.hijri(next.hijri, settings: model.settings)).font(.caption).foregroundStyle(.secondary)
                     }
                     Spacer()

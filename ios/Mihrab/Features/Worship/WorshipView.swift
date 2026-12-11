@@ -106,7 +106,7 @@ struct MisbahaHeroCard: View {
                 VStack(spacing: 10) {
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("tasbeeh.title").font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.2)
+                            Text("tasbeeh.title").font(.caption.weight(.semibold)).textCase(.uppercase).latinTracking(1.2)
                                 .foregroundStyle(MihrabPalette.goldLight)
                             Text(preset.arabic).font(FontRegistry.calligraphy(size: 26)).lineLimit(1).minimumScaleFactor(0.6)
                         }

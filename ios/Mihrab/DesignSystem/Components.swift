@@ -475,3 +475,11 @@ struct MihrabListLabel: View {
         .accessibilityElement(children: .combine)
     }
 }
+
+
+extension View {
+    /// Letter spacing for Latin small caps only: spacing Arabic letters breaks their joins.
+    func latinTracking(_ value: CGFloat) -> some View {
+        tracking(L10n.isArabic ? 0 : value)
+    }
+}

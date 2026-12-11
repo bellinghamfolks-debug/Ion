@@ -8,6 +8,7 @@
 "adhkar.progress" = "أنهيت %ld من %ld";
 "adhkar.quranUnavailable" = "نص الآية غير مثبت بعد (سورة %ld، آية %ld).";
 "adhkar.sleep" = "أذكار النوم";
+"adhkar.waking" = "أذكار الاستيقاظ";
 "announcements.empty" = "لا توجد إعلانات";
 "announcements.emptyBody" = "ستظهر هنا أخبار التطبيق والتحديثات المهمة.";
 "announcements.title" = "الإعلانات";
@@ -96,6 +97,13 @@
 "dhikr.tahlil" = "التهليل";
 "dhikr.tahlilFull" = "التهليل الكامل";
 "dhikr.takbir" = "التكبير";
+"duas.distress" = "دعاء الكرب والهم";
+"duas.fasting" = "أدعية الصيام";
+"duas.guidance" = "دعاء الاستخارة";
+"duas.mosque" = "دخول المسجد والخروج منه";
+"duas.nature" = "دعاء المطر";
+"duas.quranic" = "أدعية من القرآن";
+"duas.travel" = "دعاء السفر";
 "error.network" = "تعذّر الاتصال بالإنترنت. حاول مرة أخرى.";
 "fast.makeUp" = "قضاء";
 "fast.ramadan" = "صيام رمضان";

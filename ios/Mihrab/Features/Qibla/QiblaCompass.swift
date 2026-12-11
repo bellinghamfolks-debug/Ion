@@ -94,7 +94,7 @@ struct QiblaCompass: View {
             }
             // Cardinal points.
             ForEach(Array(["N", "E", "S", "W"].enumerated()), id: \.offset) { idx, letter in
-                Text(LocalizedStringKey("compass.\(letter)"))
+                Text(L10n.t("compass.\(letter)"))
                     .font(.system(size: face * 0.075, weight: .bold, design: .serif))
                     .foregroundStyle(idx == 0 ? MihrabPalette.iznikRed.blended(with: .white, by: 0.25) : MihrabPalette.ivory)
                     .offset(y: -face * 0.355)

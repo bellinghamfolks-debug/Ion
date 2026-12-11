@@ -133,7 +133,7 @@ final class TabIcons {
     let home = MihrabGlyph.home.templateImage()
     let prayer = MihrabGlyph.prayer.templateImage()
     let quran = MihrabGlyph.quran.templateImage()
-    let worship = MihrabGlyph.duas.templateImage()
+    let worship = MihrabGlyph.worship.templateImage()
     let more = MihrabGlyph.more.templateImage()
 }
 

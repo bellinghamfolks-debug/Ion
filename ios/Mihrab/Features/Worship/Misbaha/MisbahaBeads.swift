@@ -6,7 +6,7 @@ enum BeadMaterial: String, CaseIterable, Identifiable {
     case amber, onyx, turquoise, pearl, olive, lapis
     var id: String { rawValue }
 
-    var titleKey: LocalizedStringKey { LocalizedStringKey("misbaha.material.\(rawValue)") }
+    var titleKey: String { L10n.t("misbaha.material.\(rawValue)") }
 
     var light: Color {
         switch self {

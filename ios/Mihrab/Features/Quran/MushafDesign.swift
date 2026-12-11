@@ -6,7 +6,7 @@ import PrayerKit
 enum QuranTheme: String, CaseIterable, Identifiable {
     case ivory, night, manuscript
     var id: String { rawValue }
-    var titleKey: LocalizedStringKey { LocalizedStringKey("reader.theme.\(rawValue)") }
+    var titleKey: String { L10n.t("reader.theme.\(rawValue)") }
 
     var paper: Color {
         switch self {

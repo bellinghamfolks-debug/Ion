@@ -20,7 +20,12 @@ struct QuranReaderView: View {
     @State private var showSettings = false
     @AppStorage("quran.theme") private var themeRaw = ""
 
-    private var theme: QuranTheme { QuranTheme(rawValue: themeRaw) ?? (model.quranNightMode ? .night : .ivory) }
+    @Environment(\.colorScheme) private var systemScheme
+
+    /// The chosen reading theme, or by default night in dark mode and ivory in light mode.
+    private var theme: QuranTheme {
+        QuranTheme(rawValue: themeRaw) ?? (model.quranNightMode || systemScheme == .dark ? .night : .ivory)
+    }
 
     init(start: Start) { _start = State(initialValue: start) }
 
@@ -60,7 +65,7 @@ struct QuranReaderView: View {
             Button("quran.tafsirAndTranslation") { tafsirAyah = ayah }
             Button("common.copy") { UIPasteboard.general.string = shareText(ayah) }
         }
-        .preferredColorScheme(theme.scheme)
+        .preferredColorScheme(themeRaw.isEmpty ? nil : theme.scheme)
         .toolbarBackground(theme.paper.opacity(0.94), for: .navigationBar)
         .onAppear { openedAt = Date() }
         .onDisappear(perform: recordSession)

@@ -49,8 +49,12 @@ enum KaabaScene {
         scene.rootNode.addChildNode(pivot)
 
         // Mataf: white marble disc with faint rings.
-        let floor = SCNCylinder(radius: 30, height: 0.2)
-        floor.firstMaterial = pbr(diffuse: matafTexture(), roughness: 0.35, metalness: 0)
+        let floor = SCNCylinder(radius: 26, height: 0.05)
+        let marble = pbr(diffuse: matafTexture(), roughness: 0.45, metalness: 0)
+        marble.transparencyMode = .aOne
+        marble.blendMode = .alpha
+        marble.writesToDepthBuffer = true
+        floor.firstMaterial = marble
         let floorNode = SCNNode(geometry: floor)
         floorNode.position.y = -0.1
         pivot.addChildNode(floorNode)
@@ -222,13 +226,23 @@ enum KaabaScene {
         }
     }
 
+    /// White marble with faint rings, fading to transparent at the edge so the floor melts into the night.
     private static func matafTexture() -> UIImage {
         let size = CGSize(width: 1024, height: 1024)
-        return UIGraphicsImageRenderer(size: size).image { ctx in
-            UIColor(red: 0.95, green: 0.94, blue: 0.91, alpha: 1).setFill()
-            ctx.fill(CGRect(origin: .zero, size: size))
-            UIColor(red: 0.86, green: 0.85, blue: 0.82, alpha: 1).setStroke()
-            for r in stride(from: 60, to: 520, by: 46) {
+        let format = UIGraphicsImageRendererFormat()
+        format.opaque = false
+        return UIGraphicsImageRenderer(size: size, format: format).image { ctx in
+            let cg = ctx.cgContext
+            let colors = [UIColor(red: 0.9, green: 0.89, blue: 0.86, alpha: 1).cgColor,
+                          UIColor(red: 0.8, green: 0.79, blue: 0.76, alpha: 0.85).cgColor,
+                          UIColor(red: 0.6, green: 0.6, blue: 0.62, alpha: 0).cgColor] as CFArray
+            if let g = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: colors, locations: [0, 0.55, 1]) {
+                cg.drawRadialGradient(g, startCenter: CGPoint(x: 512, y: 512), startRadius: 0,
+                                      endCenter: CGPoint(x: 512, y: 512), endRadius: 512, options: [])
+            }
+            for r in stride(from: 60, to: 420, by: 46) {
+                let alpha = 0.35 * (1 - CGFloat(r) / 480)
+                UIColor(red: 0.7, green: 0.69, blue: 0.66, alpha: alpha).setStroke()
                 let p = UIBezierPath(ovalIn: CGRect(x: 512 - CGFloat(r), y: 512 - CGFloat(r), width: CGFloat(r) * 2, height: CGFloat(r) * 2))
                 p.lineWidth = 2
                 p.stroke()

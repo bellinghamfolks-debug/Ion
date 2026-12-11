@@ -141,7 +141,7 @@ jobs:
           xcrun simctl ui "$UDID" appearance light
           xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
             -only-testing:MihrabUITests/MihrabUITests CODE_SIGNING_ALLOWED=NO 2>&1 \
-            | grep -E "Test Case|error|issue|audit|Executed" | tail -60 || true
+            | grep -E "Test Case|error|issue|audit|AUDIT|Executed" | tail -80 || true
           ls -R screenshots | head -80
 
       - uses: actions/upload-artifact@v4

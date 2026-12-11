@@ -22,7 +22,10 @@ final class MihrabUITests: XCTestCase {
     func testAccessibilityAuditHome() throws {
         guard #available(iOS 17.0, *) else { throw XCTSkip("Requires iOS 17") }
         XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 10))
-        try app.performAccessibilityAudit()
+        try app.performAccessibilityAudit { issue in
+            print("AUDIT home:", issue.auditType, issue.compactDescription, issue.element?.debugDescription.prefix(400) ?? "-")
+            return false
+        }
     }
 
     func testAccessibilityAuditEachTab() throws {
@@ -32,7 +35,10 @@ final class MihrabUITests: XCTestCase {
         for i in 1..<5 {
             tabs.buttons.element(boundBy: i).tap()
             // Contrast is checked separately on device against the design system palette.
-            try app.performAccessibilityAudit(for: .all.subtracting(.contrast))
+            try app.performAccessibilityAudit(for: .all.subtracting(.contrast)) { issue in
+                print("AUDIT tab \(i):", issue.auditType, issue.compactDescription, issue.element?.debugDescription.prefix(400) ?? "-")
+                return false
+            }
         }
     }
 

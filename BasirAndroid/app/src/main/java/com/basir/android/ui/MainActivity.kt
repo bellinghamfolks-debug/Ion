@@ -154,13 +154,15 @@ fun BasirRoot(incoming: androidx.compose.runtime.MutableState<List<Uri>>, openJo
             composable("tools") { ToolsScreen(nav) }
             composable("tool/image") { ImageQuestionScreen() }
             composable("tool/find") { FindObjectScreen() }
-            composable("tool/currency") { CurrencyScreen() }
+            composable("tool/currency") { CurrencyScreen { nav.popBackStack() } }
+            composable("tool/currency-other") { ForeignCurrencyScreen() }
             composable("tool/capture") { CaptureScreen(nav, guided = true) }
             composable("tool/images-pdf") { CaptureScreen(nav, guided = false) }
             composable("tool/instant") { InstantReadScreen(nav) }
             composable("tool/compare") { CompareScreen() }
             composable("tool/redact") { RedactScreen() }
             composable("contact") { ContactScreen() }
+            composable("translation-settings") { TranslationSettingsScreen() }
             composable("summary/new?path={path}") { entry ->
                 SummaryNewScreen(nav, entry.arguments?.getString("path")?.takeIf { it.isNotEmpty() }?.let(Uri::decode))
             }

@@ -57,7 +57,8 @@ private val toolGroups = listOf(
     "الكاميرا" to listOf(
         Tool("tool/image", "صِف ما أمامي", "صوّر أي شيء واسأل عنه: ما هذا؟ ماذا مكتوب؟ ما لون هذا؟"),
         Tool("tool/find", "ابحث عن شيء", "صوّر المكان، فيخبرك بصير أين الشيء الذي تبحث عنه في الصورة، مع اهتزاز يدل على الاتجاه."),
-        Tool("tool/currency", "قارئ العملة", "صوّر الورقة النقدية فيخبرك بصير بقيمتها وعملتها."),
+        Tool("tool/currency", "قارئ العملة", "وجّه الكاميرا نحو الريال فيقول بصير قيمته فورًا، دون إنترنت. ويجمع عدة أوراق."),
+        Tool("tool/currency-other", "عملات أخرى", "صوّر ورقة نقدية من أي دولة فيخبرك بصير بقيمتها، عبر الإنترنت."),
         Tool("tool/capture", "تصوير مستند", "صوّر صفحات مستند ورقي بإرشاد صوتي، ثم حوّله إلى Word أو احفظه PDF."),
     ),
     "القراءة والفهم" to listOf(
@@ -172,11 +173,15 @@ fun ImageQuestionScreen() {
 }
 
 @Composable
-fun CurrencyScreen() {
+fun CurrencyScreen(onClose: () -> Unit) = com.basir.android.currency.CurrencyReaderScreen(onClose)
+
+/** For notes of other countries: a photo, read by Basir online. */
+@Composable
+fun ForeignCurrencyScreen() {
     Page {
-        ScreenTitle("قارئ العملة")
+        ScreenTitle("عملات أخرى")
         PhotoAsk(
-            "ضع الورقة النقدية على سطح مستوٍ في ضوء جيد، وصوّرها من ارتفاع نحو 30 سنتيمترًا. يحتاج هذا إلى اتصال بالإنترنت.",
+            "للعملات غير السعودية: صوّر الورقة في ضوء جيد ويخبرك بصير بقيمتها. يحتاج هذا إلى اتصال بالإنترنت.",
             listOf(CURRENCY_QUESTION), allowCustom = false,
         ) { assist, bytes, q -> assist.image(bytes, q).first }
     }

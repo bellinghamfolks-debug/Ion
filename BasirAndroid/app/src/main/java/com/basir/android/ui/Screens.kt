@@ -151,7 +151,8 @@ fun NewTaskScreen(nav: NavHostController, incoming: MutableState<List<Uri>>) {
     fun options() = TaskOptions(operation = operation, outputMode = mode, targetLanguage = language,
         skipBlankPages = settings.skipBlankPages, pageSelection = normalizedPages(),
         outputName = outputName.trim().take(110).ifEmpty { null }, wantsSummary = wantsSummary, includeMath = math,
-        speakerNotes = notes, hiddenSlides = hidden, rotation = rotation, pdfQuality = quality, model = model)
+        speakerNotes = notes, hiddenSlides = hidden, rotation = rotation, pdfQuality = quality, model = model,
+        translation = if (operation == Operation.TRANSLATE) settings.translation else null)
 
     fun startAll(uris: List<Uri>) {
         scope.launch {
@@ -204,9 +205,10 @@ fun NewTaskScreen(nav: NavHostController, incoming: MutableState<List<Uri>>) {
             }
         }
         if (operation == Operation.TRANSLATE) {
-            Choice("لغة الترجمة", LANGUAGES.filterKeys { it != "ar" }.toList(), language) {
+            Choice("لغة الترجمة", LANGUAGES.toList(), language) {
                 language = it; settings.targetLanguage = it
             }
+            SecondaryButton("تفضيلات الترجمة") { nav.navigate("translation-settings") }
         } else {
             Choice("شكل النتيجة", OutputMode.entries.map { it to it.arabic }, mode) { mode = it; settings.outputMode = it }
         }
@@ -470,6 +472,19 @@ fun SettingsScreen(onContact: () -> Unit = {}, onTour: () -> Unit = {}) {
             SettingSwitch("إشعار عند اكتمال المهمة", notify) { notify = it; settings.notificationsEnabled = it }
             SettingSwitch("استخدام Wi-Fi فقط", wifi) { wifi = it; settings.wifiOnly = it }
         }
+        SectionTitle("الإشعارات")
+        BasirCard {
+            val enabled = androidx.core.app.NotificationManagerCompat.from(context).areNotificationsEnabled()
+            BodyText(if (enabled) "إشعارات بصير مسموحة على هذا الهاتف. بعد رفع الملف تستمر المعالجة حتى لو أغلقت التطبيق، ويصلك إشعار عند الاكتمال."
+                else "إشعارات بصير متوقفة، فلن تعرف بانتهاء المهام. فعّلها من إعدادات الهاتف.")
+            SecondaryButton("إعدادات إشعارات بصير") {
+                context.startActivity(android.content.Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                    .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+            }
+            SecondaryButton("إرسال إشعار تجريبي") {
+                com.basir.android.work.Notifier.test(context)
+            }
+        }
         SectionTitle("القراءة بصوت")
         BasirCard {
             var rate by remember { mutableStateOf(settings.readerSpeechRate) }
@@ -503,6 +518,7 @@ fun SettingsScreen(onContact: () -> Unit = {}, onTour: () -> Unit = {}) {
             SecondaryButton("تواصل معنا") { onContact() }
             SecondaryButton("جولة تعريفية بالتطبيق") { onTour() }
             SecondaryButton("الأسئلة الشائعة") { openUrl(context, "$LEGAL_BASE/help/faq") }
+            SecondaryButton("سجل العمليات والتكلفة (لمالك الخدمة)") { openUrl(context, "$LEGAL_BASE/operations") }
             BodyText("بصير لأندرويد، الإصدار ${com.basir.android.BuildConfig.VERSION_NAME}", muted = true)
         }
     }
@@ -525,4 +541,33 @@ private fun openUrl(context: android.content.Context, url: String) {
 private fun storageUsed(context: android.content.Context): String {
     val bytes = listOf(context.filesDir, context.cacheDir).sumOf { dir -> dir.walkTopDown().filter { it.isFile }.sumOf { it.length() } }
     return if (bytes > 1_000_000_000) "%.1f جيجابايت".format(bytes / 1e9) else "%.0f ميجابايت".format(bytes / 1e6)
+}
+
+@Composable
+fun TranslationSettingsScreen() {
+    val context = LocalContext.current
+    val settings = remember { Settings(context) }
+    var p by remember { mutableStateOf(settings.translation) }
+    var glossary by remember { mutableStateOf(p.glossary.joinToString("\n") { "${it.first} = ${it.second}" }) }
+    fun save(next: com.basir.android.data.TranslationPrefs) { p = next; settings.translation = next }
+    ScreenColumn {
+        ScreenTitle("تفضيلات الترجمة")
+        BodyText("تُرسل مع كل ترجمة وتغيّر النتيجة نفسها.", muted = true)
+        Choice("لغة المستند الأصلية", listOf("" to "اكتشاف تلقائي") + LANGUAGES.toList(), p.sourceLanguage) { save(p.copy(sourceLanguage = it)) }
+        Choice("أسلوب الترجمة", listOf("faithful" to "أمينة للأصل", "natural" to "طبيعية سلسة", "plain" to "لغة بسيطة"), p.style) { save(p.copy(style = it)) }
+        Choice("الرسمية", listOf("formal" to "رسمية", "neutral" to "محايدة"), p.formality) { save(p.copy(formality = it)) }
+        Choice("أسماء الأشخاص والأماكن", listOf("keep" to "كما هي", "target_script" to "بحروف لغة الترجمة"), p.names) { save(p.copy(names = it)) }
+        Choice("المصطلحات المتخصصة", listOf("translate" to "تُترجم", "translate_with_original" to "تُترجم مع الأصل بين قوسين", "keep" to "تبقى بلغتها"), p.terms) { save(p.copy(terms = it)) }
+        Choice("الاقتباسات والنصوص الدينية", listOf("keep" to "تبقى كما هي", "keep_with_meaning" to "تبقى مع معناها", "translate" to "تُترجم"), p.quotations) { save(p.copy(quotations = it)) }
+        Choice("الأرقام", listOf("source" to "كما في الأصل", "western" to "123", "eastern" to "١٢٣"), p.numerals) { save(p.copy(numerals = it)) }
+        Choice("النص داخل الصور", listOf("translate" to "يُترجم", "keep" to "يبقى بلغته"), p.imageText) { save(p.copy(imageText = it)) }
+        SettingSwitch("ملاحظات المترجم", p.notes, "شرح قصير لما لا يُترجم حرفيًا.") { save(p.copy(notes = it)) }
+        SectionTitle("قاموسك")
+        BodyText("كل سطر: الكلمة = ترجمتها. مثل: Board = مجلس الإدارة. حتى 60 مصطلحًا.", muted = true)
+        OutlinedTextField(value = glossary, onValueChange = { text ->
+            glossary = text
+            save(p.copy(glossary = text.lines().mapNotNull { line -> line.split("=", limit = 2).takeIf { it.size == 2 }?.let { it[0] to it[1] } }))
+        }, minLines = 4, modifier = Modifier.fillMaxWidth())
+        SecondaryButton("إعادة التفضيلات الافتراضية") { glossary = ""; save(com.basir.android.data.TranslationPrefs()) }
+    }
 }

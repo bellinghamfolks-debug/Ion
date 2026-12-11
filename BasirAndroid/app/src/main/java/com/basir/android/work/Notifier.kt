@@ -91,4 +91,14 @@ object Notifier {
             .build()
         runCatching { NotificationManagerCompat.from(context).notify(resultId(job), notification) }
     }
+
+    fun test(context: Context) {
+        val notification = NotificationCompat.Builder(context, BasirApplication.CHANNEL_RESULTS)
+            .setSmallIcon(R.drawable.ic_launcher_foreground)
+            .setContentTitle("بصير")
+            .setContentText("هذا إشعار تجريبي. ستصلك إشعارات المهام بهذا الشكل.")
+            .setAutoCancel(true)
+            .build()
+        runCatching { NotificationManagerCompat.from(context).notify(42, notification) }
+    }
 }

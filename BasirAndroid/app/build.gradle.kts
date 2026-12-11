@@ -24,8 +24,8 @@ android {
         // Phones only: the x86 copies of the text-recognition library are for emulators.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.2.0"
         // The server address is public; the access key is never built in.
         buildConfigField("String", "BASIR_SERVER_URL",
             "\"https://basir-convert-api-1045442243599.europe-west4.run.app\"")
@@ -60,6 +60,7 @@ android {
         compose = true
         buildConfig = true
     }
+    androidResources { noCompress += "tflite" }
     packaging {
         resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
         // Post-quantum tables pdfbox never uses.
@@ -88,6 +89,10 @@ dependencies {
     implementation("androidx.exifinterface:exifinterface:1.3.7")
     implementation("com.google.mlkit:text-recognition:16.0.1")
     implementation("com.tom-roush:pdfbox-android:2.0.27.0")
+    implementation("androidx.camera:camera-camera2:1.4.2")
+    implementation("androidx.camera:camera-lifecycle:1.4.2")
+    implementation("androidx.camera:camera-view:1.4.2")
+    implementation("org.tensorflow:tensorflow-lite:2.16.1")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
     testImplementation("junit:junit:4.13.2")

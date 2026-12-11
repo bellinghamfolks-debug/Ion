@@ -56,6 +56,25 @@ val LANGUAGES = linkedMapOf(
     "ja" to "اليابانية", "ko" to "الكورية", "hi" to "الهندية", "ur" to "الأردية", "fa" to "الفارسية",
 )
 
+/** The reader's translation preferences, sent with every translation (same as the iPhone app). */
+@Serializable
+data class TranslationPrefs(
+    val sourceLanguage: String = "",
+    val style: String = "faithful",
+    val formality: String = "formal",
+    val names: String = "keep",
+    val terms: String = "translate",
+    val quotations: String = "keep",
+    val numerals: String = "source",
+    val notes: Boolean = false,
+    val imageText: String = "translate",
+    /** "source = target" pairs. */
+    val glossary: List<Pair<String, String>> = emptyList(),
+) {
+    val usableGlossary get() = glossary.map { (a, b) -> a.trim().take(80) to b.trim().take(80) }
+        .filter { (a, b) -> a.isNotEmpty() && b.isNotEmpty() && a != b }.take(60)
+}
+
 @Serializable
 data class TaskOptions(
     val operation: Operation = Operation.CONVERT,
@@ -78,6 +97,7 @@ data class TaskOptions(
     val rawMode: String? = null,
     val mediaSeconds: Int? = null,
     val youtubeUrl: String? = null,
+    val translation: TranslationPrefs? = null,
 ) {
     /** The mode string the server reads (same grammar as the iPhone app). */
     val encodedMode: String

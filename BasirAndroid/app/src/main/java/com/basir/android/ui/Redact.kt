@@ -22,6 +22,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.sp
 import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
@@ -57,7 +58,8 @@ object Redactor {
     }
 
     suspend fun redact(context: android.content.Context, uri: Uri, phrases: List<String>, output: File,
-                       progress: (Int, Int, Int) -> Unit): Int = withContext(Dispatchers.Default) {
+                       progress: (Int, Int, Int) -> Unit): List<Pair<Int, String>> = withContext(Dispatchers.Default) {
+        val found = mutableListOf<Pair<Int, String>>()
         var hidden = 0
         val document = PdfDocument()
         try {
@@ -76,7 +78,7 @@ object Redactor {
                         val text = recognize(bitmap)
                         for (block in text.textBlocks) for (line in block.lines) {
                             if (isSensitive(line.text, phrases)) {
-                                line.boundingBox?.let { box -> canvas.drawRect(Rect(box.left - 6, box.top - 6, box.right + 6, box.bottom + 6), black); hidden++ }
+                                line.boundingBox?.let { box -> canvas.drawRect(Rect(box.left - 6, box.top - 6, box.right + 6, box.bottom + 6), black); hidden++; found += (index + 1) to line.text }
                             }
                         }
                         val info = PdfDocument.PageInfo.Builder(bitmap.width, bitmap.height, index + 1).create()
@@ -90,7 +92,7 @@ object Redactor {
             }
             output.outputStream().use { document.writeTo(it) }
         } finally { document.close() }
-        hidden
+        found
     }
 }
 
@@ -101,6 +103,8 @@ fun RedactScreen() {
     var phrases by remember { mutableStateOf("") }
     var status by remember { mutableStateOf("") }
     var busy by remember { mutableStateOf(false) }
+    var findings by remember { mutableStateOf<List<Pair<Int, String>>>(emptyList()) }
+    var output by remember { mutableStateOf<File?>(null) }
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         uri ?: return@rememberLauncherForActivityResult
         val name = Actions.displayName(context.contentResolver, uri).substringBeforeLast('.')
@@ -110,9 +114,9 @@ fun RedactScreen() {
             val list = phrases.split('\n', '،', ',').map { it.trim() }.filter { it.isNotEmpty() }
             val result = runCatching { Redactor.redact(context, uri, list, out) { done, total, _ -> status = "فُحصت $done من $total صفحات" } }
             busy = false
-            result.onSuccess { count ->
-                status = if (count == 0) "لم يُعثر على معلومات خاصة. حُفظت نسخة على أي حال." else "حُجب $count سطرًا. الملف جاهز للمشاركة."
-                Actions.shareFile(context, out, "application/pdf")
+            result.onSuccess { list ->
+                findings = list; output = out
+                status = if (list.isEmpty()) "لم يُعثر على معلومات خاصة. راجع الملف قبل مشاركته." else "حُجب ${list.size} سطرًا. راجع القائمة ثم شارك الملف."
             }.onFailure { status = friendly(it) }
         }
     }
@@ -124,5 +128,12 @@ fun RedactScreen() {
             modifier = Modifier.fillMaxWidth())
         PrimaryButton(if (busy) "جارٍ العمل…" else "اختر ملف PDF", Icons.Filled.PictureAsPdf) { if (!busy) picker.launch(arrayOf("application/pdf")) }
         if (status.isNotBlank()) Announced(status)
+        if (findings.isNotEmpty()) {
+            SectionTitle("ما حُجب")
+            findings.forEach { (page, text) -> Text("الصفحة $page: $text", fontSize = 16.sp) }
+        }
+        output?.let { file ->
+            PrimaryButton("مشاركة الملف المحجوب", Icons.Filled.PictureAsPdf) { Actions.shareFile(context, file, "application/pdf") }
+        }
     }
 }

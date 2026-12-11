@@ -124,6 +124,14 @@ class BasirApi(private val token: String, private val baseUrl: String = BuildCon
                 options.outputName?.let { put("output_name", it) }
                 put("preferred_model", options.model.wire)
                 options.mediaSeconds?.let { put("media_seconds", it) }
+                if (options.operation == Operation.TRANSLATE) options.translation?.let { t ->
+                    put("translation", buildJsonObject {
+                        put("source_language", t.sourceLanguage); put("style", t.style); put("formality", t.formality)
+                        put("names", t.names); put("terms", t.terms); put("quotations", t.quotations)
+                        put("numerals", t.numerals); put("notes", t.notes); put("image_text", t.imageText)
+                        put("glossary", JsonArray(t.usableGlossary.map { (a, b) -> buildJsonObject { put("source", a); put("target", b) } }))
+                    })
+                }
             }.toString()
             val request = Request.Builder().url("$baseUrl/api/jobs").basir(requestId)
                 .post(body.toRequestBody("application/json".toMediaType())).build()

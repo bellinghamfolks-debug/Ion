@@ -64,6 +64,11 @@ class Settings(context: Context) {
         get() = prefs.getInt("keep_days", 0)
         set(v) = prefs.edit().putInt("keep_days", v).apply()
 
+    var translation: TranslationPrefs
+        get() = runCatching { kotlinx.serialization.json.Json.decodeFromString(TranslationPrefs.serializer(), prefs.getString("translation", "")!!) }
+            .getOrDefault(TranslationPrefs())
+        set(v) = prefs.edit().putString("translation", kotlinx.serialization.json.Json.encodeToString(TranslationPrefs.serializer(), v)).apply()
+
     fun resetToRecommended() {
         prefs.edit().apply {
             listOf("prefer_compact_result", "skip_blank_pages", "progress_announcements", "notifications",

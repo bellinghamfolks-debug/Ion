@@ -40,12 +40,19 @@ struct AssistantView: View {
                         .focused($focused)
                         .submitLabel(.send)
                         .onSubmit(send)
-                    Button(action: send) { Image(systemName: "arrow.up.circle.fill").font(.title) }
+                    Button(action: send) {
+                        ZStack {
+                            StarPolygon(points: 8, innerRatio: 0.86).fill(MihrabPalette.goldLeaf)
+                            Image(systemName: "arrow.up").font(.headline.weight(.bold)).foregroundStyle(MihrabPalette.ink)
+                        }
+                        .frame(width: 40, height: 40)
+                    }
                         .disabled(question.trimmingCharacters(in: .whitespaces).isEmpty || assistant.isLoading)
                         .accessibilityLabel(Text("assistant.send"))
                 }
                 .padding()
                 .background(.bar)
+                .overlay(alignment: .top) { Rectangle().fill(MihrabPalette.gold.opacity(0.35)).frame(height: 0.5) }
             }
         }
         .mihrabScreen(.more)
@@ -83,7 +90,11 @@ private struct MessageBubble: View {
                     Label("assistant.referToScholar", systemImage: "person.fill.questionmark").font(.headline)
                 }
                 VStack(alignment: .leading, spacing: 6) {
-                    Label("assistant.generatedLabel", systemImage: "sparkles").font(.caption.bold()).foregroundStyle(.secondary)
+                    HStack(spacing: 5) {
+                        GlyphView(.assistant, size: 14)
+                        Text("assistant.generatedLabel")
+                    }
+                    .font(.caption.bold()).foregroundStyle(MihrabPalette.textSecondary)
                     Text(message.text)
                 }
                 .accessibilityElement(children: .combine)
@@ -91,7 +102,8 @@ private struct MessageBubble: View {
                 if let notice = message.answer?.notice { Text(notice).font(.caption).foregroundStyle(.secondary) }
             }
             .padding(12)
-            .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 14))
+            .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
         }
     }
 }

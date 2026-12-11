@@ -79,12 +79,26 @@ struct HijriCalendarView: View {
                 let isToday = d.civil == today
                 let marked = occasions.contains { $0.civil == d.civil }
                 VStack(spacing: 2) {
-                    Text(TimeText.number(d.hijri.day, settings: model.settings)).font(.body.bold())
-                    Text(TimeText.number(d.civil.day, settings: model.settings)).font(.caption2).foregroundStyle(.secondary)
+                    // The moon as it is on this night of the month.
+                    MoonPhase(day: d.hijri.day).frame(width: 10, height: 10)
+                    Text(TimeText.number(d.hijri.day, settings: model.settings))
+                        .font(.system(.body, design: .serif).weight(.semibold))
+                        .foregroundStyle(isToday ? MihrabPalette.ink : MihrabPalette.textPrimary)
+                    Text(TimeText.number(d.civil.day, settings: model.settings)).font(.caption2)
+                        .foregroundStyle(isToday ? MihrabPalette.ink.opacity(0.7) : MihrabPalette.textSecondary)
                 }
-                .frame(maxWidth: .infinity, minHeight: 44)
-                .background(isToday ? Theme.accent.opacity(0.25) : marked ? Theme.gold.opacity(0.18) : Color.clear,
-                            in: RoundedRectangle(cornerRadius: 8))
+                .frame(maxWidth: .infinity, minHeight: 58)
+                .background {
+                    if isToday {
+                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.goldLeaf)
+                            .shadow(color: MihrabPalette.gold.opacity(0.45), radius: 5, y: 2)
+                    } else if marked {
+                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.gold.opacity(0.14))
+                            .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.7))
+                    } else {
+                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.surface)
+                    }
+                }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text(verbatim: "\(TimeText.hijri(d.hijri, settings: model.settings)), \(gregorian(d.civil, style: .full))"
                                          + (isToday ? ", " + L10n.t("calendar.today") : "")))
@@ -110,5 +124,23 @@ struct HijriCalendarView: View {
 
     private func gregorian(_ c: CivilDate, style: DateFormatter.Style) -> String {
         TimeText.gregorianDate(c.startDate(in: .gmt), zone: .gmt, settings: model.settings, style: style)
+    }
+}
+
+
+/// A tiny moon in its phase for a day of the Hijri month (waxing lit on the right).
+struct MoonPhase: View {
+    let day: Int
+    var body: some View {
+        let illumination = (1 - cos(2 * Double.pi * Double(day) / 29.53)) / 2
+        Canvas { ctx, size in
+            let r = CGRect(origin: .zero, size: size)
+            ctx.fill(Path(ellipseIn: r), with: .color(MihrabPalette.gold.opacity(0.18)))
+            let waxing = day <= 15
+            let shift = size.width * CGFloat(illumination) * 2
+            let lit = Path(ellipseIn: r).subtracting(Path(ellipseIn: r.offsetBy(dx: waxing ? -shift : shift, dy: 0)))
+            ctx.fill(illumination > 0.97 ? Path(ellipseIn: r) : lit, with: .color(MihrabPalette.goldAdaptive))
+        }
+        .accessibilityHidden(true)
     }
 }

@@ -2,12 +2,6 @@ import XCTest
 @testable import PrayerKit
 
 final class ArabicNormalizerTests: XCTestCase {
-    func testDaggerAlefReadsAsAlefExceptOverYaOrWaw() {
-        XCTAssertEqual(ArabicNormalizer.normalize("ٱلْعَٰلَمِينَ"), "العالمين")
-        XCTAssertEqual(ArabicNormalizer.normalize("مُوسَىٰ"), "موسي")
-        XCTAssertEqual(ArabicNormalizer.normalize("ٱلصَّلَوٰةَ"), "الصلوه")
-    }
-
     func testRemovesDiacriticsAndUnifiesLetters() {
         XCTAssertEqual(ArabicNormalizer.normalize("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"), "بسم الله الرحمن الرحيم")
         XCTAssertEqual(ArabicNormalizer.normalize("إِنَّ"), "ان")

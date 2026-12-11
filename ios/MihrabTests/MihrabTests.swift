@@ -90,10 +90,13 @@ final class QuranStoreTests: XCTestCase {
             INSERT INTO juz VALUES(1, 1, 1);
             INSERT INTO meta VALUES('content_version', 'test');
             """)
-        let verses = ["بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"]
+        // Uthmani text for display; the search column comes from the standard (imla'i) spelling,
+        // exactly as content/build_content.py builds it from Tanzil's simple text.
+        let verses = [("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"),
+                      ("ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ")]
         for (i, v) in verses.enumerated() {
             try db.run("INSERT INTO ayah VALUES(?, 1, ?, ?, ?, ?, 1, 1, 1, 0)",
-                       [.i(i + 1), .i(i + 1), .s(v), .s(v), .s(ArabicNormalizer.normalize(v))])
+                       [.i(i + 1), .i(i + 1), .s(v.0), .s(v.1), .s(ArabicNormalizer.normalize(v.1))])
         }
         try db.execute("INSERT INTO ayah_fts(ayah_fts) VALUES('rebuild')")
     }

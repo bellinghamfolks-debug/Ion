@@ -60,7 +60,7 @@ AMIRI_RELEASE = "https://api.github.com/repos/aliftype/amiri/releases/latest"
 # Arabic normalization. Mirrors PrayerKit/ArabicNormalizer.swift exactly, so a
 # query typed in the app matches the search column built here.
 # ---------------------------------------------------------------------------
-_DROP = set(range(0x0610, 0x061B)) | set(range(0x064B, 0x0660)) \
+_DROP = set(range(0x0610, 0x061B)) | set(range(0x064B, 0x0660)) | {0x0670} \
     | set(range(0x06D6, 0x06EE)) | {0x0640} | set(range(0x08D3, 0x0900)) | {0x0621}
 _MAP = {0x0622: 0x0627, 0x0623: 0x0627, 0x0625: 0x0627, 0x0671: 0x0627, 0x0672: 0x0627, 0x0673: 0x0627,
         0x0649: 0x064A, 0x0629: 0x0647, 0x0624: 0x0648, 0x0626: 0x064A, 0x06CC: 0x064A, 0x06A9: 0x0643}
@@ -68,19 +68,11 @@ _MAP = {0x0622: 0x0627, 0x0623: 0x0627, 0x0625: 0x0627, 0x0671: 0x0627, 0x0672: 
 
 def normalize(text: str) -> str:
     out = []
-    last = 0  # last letter kept, before mapping
     for ch in text:
         v = ord(ch)
-        if v == 0x0670:
-            # A dagger alef is read as alef (ٱلْعَٰلَمِينَ = العالمين), except over ى, و or ي (مُوسَىٰ).
-            if last not in (0x0649, 0x0648, 0x064A):
-                out.append("\u0627")
-                last = 0x0627
-            continue
         if v in _DROP:
             continue
         out.append(chr(_MAP.get(v, v)))
-        last = v
     return " ".join("".join(out).split())
 
 

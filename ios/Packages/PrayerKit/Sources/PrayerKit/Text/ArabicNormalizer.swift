@@ -10,22 +10,12 @@ public enum ArabicNormalizer {
     /// Removes harakat, Quranic annotation marks and tatweel, and unifies letter variants.
     public static func normalize(_ text: String) -> String {
         var out = String.UnicodeScalarView()
-        var last: UInt32 = 0 // last letter kept, before mapping
         for scalar in text.unicodeScalars {
             let v = scalar.value
-            if v == 0x0670 {
-                // A dagger alef is read as alef (ٱلْعَٰلَمِينَ = العالمين), except over ى, و or ي (مُوسَىٰ).
-                if ![0x0649, 0x0648, 0x064A].contains(last) {
-                    out.append(Unicode.Scalar(0x0627)!)
-                    last = 0x0627
-                }
-                continue
-            }
-            let before = out.count
-            defer { if out.count > before { last = v } } // only letters that were kept
             switch v {
             case 0x0610...0x061A, // Quranic honorifics and small marks
                  0x064B...0x065F, // harakat, shadda, sukun, etc.
+                 0x0670,          // superscript (dagger) alef
                  0x06D6...0x06ED, // Quranic annotation signs and small letters
                  0x0640,          // tatweel
                  0x08D3...0x08FF: // extended Arabic marks

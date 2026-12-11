@@ -1,47 +1,29 @@
-name: Prepare freely licensed adhan recordings
+name: Transcribe the adhan recordings
 on:
   push:
     branches: [mihrab-server-check]
-permissions:
-  contents: write
 jobs:
-  prepare:
+  listen:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - name: Install ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-      - name: Download, normalise and cut
+      - uses: actions/checkout@v4
+        with: { ref: mihrab-assets, path: assets }
+      - name: Install ffmpeg and Whisper
         run: |
-          set -euo pipefail
-          mkdir -p out && cd out
-          UA="MihrabAssetCheck/1.0 (open-source prayer app)"
-          get() { for i in 1 2 3 4 5; do curl -fsSL -A "$UA" -o "$2" "$1" && return 0; sleep $((i*15)); done; return 1; }
-          get "https://upload.wikimedia.org/wikipedia/commons/b/b0/Beautiful_adhan.ogg" src_beautiful.ogg
-          sleep 5
-          get "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3" src_azeez.mp3
-          sleep 5
-          get "https://upload.wikimedia.org/wikipedia/commons/8/86/Azan.ogg" src_andrewler.ogg
-          for pair in "beautiful:src_beautiful.ogg" "azeez:src_azeez.mp3" "andrewler:src_andrewler.ogg"; do
-            id=${pair%%:*}; src=${pair#*:}
-            echo "== $id"
-            ffprobe -v error -show_entries format=duration:stream=codec_name,sample_rate,channels -of compact "$src"
-            # Trim silence at the start, normalise loudness (EBU R128, -16 LUFS), mono.
-            ffmpeg -v error -y -i "$src" -af "silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-16:TP=-1.5:LRA=11" -ac 1 -ar 44100 "norm_$id.wav"
-            # Full version for the app.
-            ffmpeg -v error -y -i "norm_$id.wav" -c:a aac -b:a 96k "adhan_${id}_full.m4a"
-            # Notification clip: 29 s with a 2.5 s fade-out (iOS plays at most 30 s).
-            ffmpeg -v error -y -i "norm_$id.wav" -t 29 -af "afade=t=out:st=26.5:d=2.5" -ar 22050 -ac 1 -c:a pcm_s16le -f caf "adhan_${id}.caf"
-            ffprobe -v error -show_entries format=duration -of csv=p=0 "adhan_${id}.caf"
-            ffprobe -v error -show_entries format=duration -of csv=p=0 "adhan_${id}_full.m4a"
-            ffmpeg -v error -i "norm_$id.wav" -af silencedetect=noise=-40dB:d=1.5 -f null - 2>&1 | grep -c silence_start || true
-            ffmpeg -v error -y -i "norm_$id.wav" -lavfi "showspectrumpic=s=1200x300:legend=0" "spectrum_${id}.png"
-          done
-          rm -f norm_*.wav src_*
-          ls -la
-      - name: Publish to the mihrab-assets branch
-        working-directory: out
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper==1.1.1
+      - name: Transcribe in Arabic (word timestamps)
         run: |
-          git init -q -b mihrab-assets
-          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git add -A && git commit -qm "Adhan recordings prepared from Wikimedia Commons"
-          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-assets
+          python3 - <<'PY'
+          from faster_whisper import WhisperModel
+          model = WhisperModel("medium", device="cpu", compute_type="int8")
+          for name in ["beautiful", "azeez", "andrewler"]:
+              path = f"assets/adhan_{name}_full.m4a"
+              segments, info = model.transcribe(path, language="ar", beam_size=5, vad_filter=True,
+                                                condition_on_previous_text=False,
+                                                initial_prompt="الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن محمدا رسول الله حي على الصلاة حي على الفلاح")
+              print(f"===== {name} ({info.duration:.0f}s)")
+              for s in segments:
+                  print(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}")
+          PY

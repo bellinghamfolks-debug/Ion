@@ -127,3 +127,16 @@ diag.privacyFooter	Rapor hesaplama ayarlarını, yuvarlanmış koordinatlarla ş
 diag.showReport	Rapor içeriğini göster
 diag.sendUnavailable	Gönderim şu an kullanılamıyor; bunun yerine dosyayı paylaşın.
 diag.sendFailed	Gönderilemedi; bağlantınızı kontrol edin ya da dosyayı paylaşın.
+hijri.format	%1$@ %2$@ %3$@ H.
+hijri.month.1	Muharrem
+hijri.month.2	Safer
+hijri.month.3	Rebiülevvel
+hijri.month.4	Rebiülahir
+hijri.month.5	Cemaziyelevvel
+hijri.month.6	Cemaziyelahir
+hijri.month.7	Recep
+hijri.month.8	Şaban
+hijri.month.9	Ramazan
+hijri.month.10	Şevval
+hijri.month.11	Zilkade
+hijri.month.12	Zilhicce

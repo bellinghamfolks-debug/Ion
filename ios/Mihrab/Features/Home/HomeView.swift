@@ -126,6 +126,7 @@ struct NextPrayerHero: View {
                     VStack(spacing: 4) {
                         Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
                             .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
+                            .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
                         Text(L10n.t("home.nextPrayer", moment.next.localizedName))
                             .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
                             .multilineTextAlignment(.center)
@@ -541,8 +542,9 @@ struct AnnouncementBanner: View {
                 HStack(alignment: .top) {
                     Medallion(systemName: "megaphone", size: 38)
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(announcement.title).font(.headline)
-                        Text(announcement.body).font(.callout)
+                        Text(announcement.title).font(.headline).foregroundStyle(MihrabPalette.textPrimary)
+                        Text(announcement.body).font(.callout).foregroundStyle(MihrabPalette.textSecondary)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                     Spacer()
                     Button { dismissed += (dismissed.isEmpty ? "" : ",") + announcement.id } label: {

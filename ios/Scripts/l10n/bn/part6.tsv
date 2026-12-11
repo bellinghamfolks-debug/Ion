@@ -127,3 +127,16 @@ diag.privacyFooter	রিপোর্টে হিসাবের সেটি�
 diag.showReport	রিপোর্টের বিষয়বস্তু দেখান
 diag.sendUnavailable	এখন পাঠানো যাচ্ছে না; এর বদলে ফাইল শেয়ার করুন।
 diag.sendFailed	পাঠানো যায়নি; সংযোগ দেখুন বা ফাইল শেয়ার করুন।
+hijri.format	%1$@ %2$@ %3$@ হিজরি
+hijri.month.1	মহররম
+hijri.month.2	সফর
+hijri.month.3	রবিউল আউয়াল
+hijri.month.4	রবিউস সানি
+hijri.month.5	জমাদিউল আউয়াল
+hijri.month.6	জমাদিউস সানি
+hijri.month.7	রজব
+hijri.month.8	শাবান
+hijri.month.9	রমজান
+hijri.month.10	শাওয়াল
+hijri.month.11	জিলকদ
+hijri.month.12	জিলহজ

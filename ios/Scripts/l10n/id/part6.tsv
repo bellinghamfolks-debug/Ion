@@ -127,3 +127,16 @@ diag.privacyFooter	Laporan berisi pengaturan perhitungan, kota dengan koordinat 
 diag.showReport	Tampilkan isi laporan
 diag.sendUnavailable	Pengiriman tidak tersedia saat ini; bagikan file sebagai gantinya.
 diag.sendFailed	Gagal mengirim; periksa koneksi atau bagikan file.
+hijri.format	%1$@ %2$@ %3$@ H
+hijri.month.1	Muharam
+hijri.month.2	Safar
+hijri.month.3	Rabiulawal
+hijri.month.4	Rabiulakhir
+hijri.month.5	Jumadilawal
+hijri.month.6	Jumadilakhir
+hijri.month.7	Rajab
+hijri.month.8	Syakban
+hijri.month.9	Ramadan
+hijri.month.10	Syawal
+hijri.month.11	Zulkaidah
+hijri.month.12	Zulhijah

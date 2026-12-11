@@ -130,7 +130,7 @@ struct MisbahaHeroCard: View {
                 .padding(18)
                 .foregroundStyle(MihrabPalette.ivory)
             }
-            .frame(height: 240)
+            .frame(minHeight: 240) // grows with larger text
             .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
             .shadow(color: MihrabPalette.night.opacity(0.35), radius: 16, y: 8)

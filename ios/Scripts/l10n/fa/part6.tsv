@@ -127,3 +127,16 @@ diag.privacyFooter	گزارش شامل تنظیمات محاسبه، شهر با
 diag.showReport	نمایش محتوای گزارش
 diag.sendUnavailable	اکنون ارسال ممکن نیست؛ به‌جای آن فایل را به اشتراک بگذارید.
 diag.sendFailed	ارسال نشد؛ اتصال را بررسی کنید یا فایل را به اشتراک بگذارید.
+hijri.format	%1$@ %2$@ %3$@ ق
+hijri.month.1	محرم
+hijri.month.2	صفر
+hijri.month.3	ربیع‌الاول
+hijri.month.4	ربیع‌الثانی
+hijri.month.5	جمادی‌الاول
+hijri.month.6	جمادی‌الثانی
+hijri.month.7	رجب
+hijri.month.8	شعبان
+hijri.month.9	رمضان
+hijri.month.10	شوال
+hijri.month.11	ذی‌القعده
+hijri.month.12	ذی‌الحجه

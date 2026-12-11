@@ -63,11 +63,16 @@ public enum TimeText {
     }
 
     public static func hijri(_ h: HijriDate, settings: SharedSettings) -> String {
-        let arabic = L10n.isArabic
         let day = number(h.day, settings: settings)
         let year = number(h.year, settings: settings)
-        let month = HijriCalendar.monthName(h.month, arabic: arabic)
-        return arabic ? "\(day) \(month) \(year) هـ" : "\(day) \(month) \(year) AH"
+        return L10n.t("hijri.format", day, hijriMonth(h.month), year)
+    }
+
+    /// The Hijri month's name in the interface language.
+    public static func hijriMonth(_ month: Int) -> String {
+        let key = "hijri.month.\(month)"
+        let name = L10n.t(key)
+        return name == key ? HijriCalendar.monthName(month, arabic: L10n.isArabic) : name
     }
 
     public static func number(_ n: Int, settings: SharedSettings) -> String {

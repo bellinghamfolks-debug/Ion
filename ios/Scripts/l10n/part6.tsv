@@ -127,3 +127,16 @@ diag.privacyFooter	يتضمن التقرير إعدادات الحساب وال�
 diag.showReport	عرض محتوى التقرير	Show report contents
 diag.sendUnavailable	الإرسال غير متاح الآن؛ شارك الملف بدلًا من ذلك.	Sending is not available right now; share the file instead.
 diag.sendFailed	تعذّر الإرسال؛ تحقّق من الاتصال أو شارك الملف.	Could not send; check your connection or share the file.
+hijri.format	%1$@ %2$@ %3$@ هـ	%1$@ %2$@ %3$@ AH
+hijri.month.1	محرم	Muharram
+hijri.month.2	صفر	Safar
+hijri.month.3	ربيع الأول	Rabi al-Awwal
+hijri.month.4	ربيع الآخر	Rabi al-Thani
+hijri.month.5	جمادى الأولى	Jumada al-Ula
+hijri.month.6	جمادى الآخرة	Jumada al-Akhirah
+hijri.month.7	رجب	Rajab
+hijri.month.8	شعبان	Shaban
+hijri.month.9	رمضان	Ramadan
+hijri.month.10	شوال	Shawwal
+hijri.month.11	ذو القعدة	Dhu al-Qadah
+hijri.month.12	ذو الحجة	Dhu al-Hijjah

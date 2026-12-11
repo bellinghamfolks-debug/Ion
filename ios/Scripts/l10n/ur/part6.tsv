@@ -127,3 +127,16 @@ diag.privacyFooter	رپورٹ میں حساب کی ترتیبات، تقریبی
 diag.showReport	رپورٹ کا مواد دکھائیں
 diag.sendUnavailable	اس وقت بھیجنا ممکن نہیں؛ اس کے بجائے فائل شیئر کریں۔
 diag.sendFailed	بھیجا نہیں جا سکا؛ رابطہ چیک کریں یا فائل شیئر کریں۔
+hijri.format	%1$@ %2$@ %3$@ ھ
+hijri.month.1	محرم
+hijri.month.2	صفر
+hijri.month.3	ربیع الاول
+hijri.month.4	ربیع الثانی
+hijri.month.5	جمادی الاول
+hijri.month.6	جمادی الثانی
+hijri.month.7	رجب
+hijri.month.8	شعبان
+hijri.month.9	رمضان
+hijri.month.10	شوال
+hijri.month.11	ذوالقعدہ
+hijri.month.12	ذوالحجہ

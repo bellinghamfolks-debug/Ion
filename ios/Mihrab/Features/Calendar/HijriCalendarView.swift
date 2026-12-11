@@ -18,7 +18,7 @@ struct HijriCalendarView: View {
                         .accessibilityLabel(Text("calendar.previousMonth"))
                     Spacer()
                     VStack {
-                        Text(verbatim: "\(HijriCalendar.monthName(month, arabic: L10n.isArabic)) \(TimeText.number(year, settings: model.settings))")
+                        Text(verbatim: "\(TimeText.hijriMonth(month)) \(TimeText.number(year, settings: model.settings))")
                             .font(.title2.bold())
                         if let f = days.first?.civil, let l = days.last?.civil {
                             Text(verbatim: "\(gregorian(f, style: .medium)) – \(gregorian(l, style: .medium))")

@@ -133,7 +133,6 @@ final class DiagnosticsCenter {
             "timeZone": TimeZone.current.identifier,
             "lowPower": ProcessInfo.processInfo.isLowPowerModeEnabled,
             "thermal": ProcessInfo.processInfo.thermalState.rawValue,
-            "uptimeHours": Int(ProcessInfo.processInfo.systemUptime / 3600),
         ]
 
         // Settings (coordinates rounded)

@@ -346,11 +346,13 @@ struct SunArcView: View {
 /// Live countdown that updates every second without re-rendering the whole screen.
 struct CountdownText: View {
     let target: Date
-    var font: Font = .system(size: 46, weight: .semibold, design: .serif).monospacedDigit()
+    var font: Font?
+    /// The hero size grows with Dynamic Type.
+    @ScaledMetric(relativeTo: .largeTitle) private var heroSize: CGFloat = 46
 
     var body: some View {
         Text(timerInterval: Date()...max(Date(), target), countsDown: true)
-            .font(font)
+            .font(font ?? .system(size: heroSize, weight: .semibold, design: .serif).monospacedDigit())
             .contentTransition(.numericText(countsDown: true))
             .accessibilityLabel(Text(TimeText.spokenDuration(target.timeIntervalSinceNow)))
     }

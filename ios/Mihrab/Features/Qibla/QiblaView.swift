@@ -40,7 +40,9 @@ struct QiblaView: View {
         ScrollView {
             VStack(spacing: 22) {
                 if !heading.isAvailable {
-                    Card { MessageStateView(systemImage: "location.north.line.fill", title: "qibla.noCompass.title", message: "qibla.noCompass.body") }
+                    MessageStateView(systemImage: "location.north.line.fill", title: "qibla.noCompass.title", message: "qibla.noCompass.body")
+                        .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+                        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
                     info(target: target, distance: distance)
                 } else {
                     let current = heading.heading ?? 0

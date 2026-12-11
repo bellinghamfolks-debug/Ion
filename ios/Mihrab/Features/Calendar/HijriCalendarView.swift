@@ -68,14 +68,15 @@ struct HijriCalendarView: View {
         let blanks = (firstWeekday - Calendar.current.firstWeekday + 7) % 7
         let today = model.today
         return LazyVGrid(columns: columns, spacing: 6) {
-            ForEach(0..<7, id: \.self) { i in
+            ForEach((0..<7).map { "w\($0)" }, id: \.self) { key in
+                let i = Int(key.dropFirst())!
                 Text(weekdaySymbol((Calendar.current.firstWeekday - 1 + i) % 7))
                     .font(.caption.bold()).foregroundStyle(.secondary)
                     .accessibilityHidden(true)
             }
-            ForEach(0..<blanks, id: \.self) { _ in Color.clear.frame(height: 44).accessibilityHidden(true) }
-            ForEach(days.indices, id: \.self) { i in
-                let d = days[i]
+            ForEach((0..<blanks).map { "b\($0)" }, id: \.self) { _ in Color.clear.frame(height: 44).accessibilityHidden(true) }
+            ForEach(days.indices.map { "d\($0)" }, id: \.self) { key in
+                let d = days[Int(key.dropFirst())!]
                 let isToday = d.civil == today
                 let marked = occasions.contains { $0.civil == d.civil }
                 VStack(spacing: 2) {

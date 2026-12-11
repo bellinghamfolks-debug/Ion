@@ -277,6 +277,8 @@ public struct AyahRosette: View {
     public var tint: Color = MihrabPalette.goldDeep
     public var arabicDigits = true
 
+    @ScaledMetric(relativeTo: .body) private var scale: CGFloat = 1
+
     public init(number: Int, size: CGFloat = 30, tint: Color = MihrabPalette.goldDeep, arabicDigits: Bool = true) {
         self.number = number; self.size = size; self.tint = tint; self.arabicDigits = arabicDigits
     }
@@ -289,7 +291,8 @@ public struct AyahRosette: View {
     }
 
     public var body: some View {
-        ZStack {
+        let size = self.size * min(max(scale, 1), 1.8)
+        return ZStack {
             StarPolygon(points: 8, innerRatio: 0.78).fill(tint.opacity(0.12))
             StarPolygon(points: 8, innerRatio: 0.78).stroke(tint, lineWidth: max(0.8, size * 0.035))
             Circle().stroke(tint.opacity(0.8), lineWidth: max(0.6, size * 0.025)).padding(size * 0.17)

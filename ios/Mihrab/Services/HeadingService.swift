@@ -30,6 +30,15 @@ final class HeadingService: NSObject, CLLocationManagerDelegate {
     }
 
     func start() {
+        #if DEBUG
+        // Screenshot tests show the compass on the simulator, which has no magnetometer.
+        if let i = ProcessInfo.processInfo.arguments.firstIndex(of: "-uitest.heading"),
+           i + 1 < ProcessInfo.processInfo.arguments.count, let value = Double(ProcessInfo.processInfo.arguments[i + 1]) {
+            isAvailable = true
+            heading = value
+            return
+        }
+        #endif
         guard isAvailable else { return }
         manager.startUpdatingHeading()
         manager.startUpdatingLocation() // needed for true north

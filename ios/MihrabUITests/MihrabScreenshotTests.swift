@@ -91,9 +91,12 @@ final class MihrabScreenshotTests: XCTestCase {
     }
 
     func test05_Qibla() {
-        launch()
+        launch(["-uitest.heading", "236"])
         tab(4)
-        if tapButton(containing: "القبلة") { sleep(2); shot("12-qibla") }
+        if tapButton(containing: "القبلة") {
+            sleep(2); shot("12-qibla")
+            if tapButton(containing: "ثلاثية") { sleep(3); shot("13-kaaba") }
+        }
     }
 
     func test07_Calendar() {

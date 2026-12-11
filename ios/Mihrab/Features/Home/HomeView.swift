@@ -85,6 +85,7 @@ struct StaticSkyHeader: View {
 struct NextPrayerHero: View {
     let moment: PrayerMoment
     @Environment(AppModel.self) private var model
+    @ScaledMetric(relativeTo: .body) private var heroHeight: CGFloat = 500
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
@@ -160,7 +161,7 @@ struct NextPrayerHero: View {
                 .padding(.horizontal, 20)
             }
         }
-        .frame(height: 500)
+        .frame(height: min(heroHeight, 1100))
         .accessibilityElement(children: .contain)
         .animation(reduceMotion ? nil : .easeInOut(duration: 1.2), value: moment.next)
     }
@@ -378,10 +379,14 @@ struct DailyAyahCard: View {
                         Text(verbatim: "\(store.surahs.first { $0.id == ref.surah }?.localizedName ?? "") \(ref.surah):\(ref.ayah)")
                             .font(.caption).foregroundStyle(.secondary)
                         Spacer()
-                        ShareLink(item: "\(ayah.text)\n— \(ref.surah):\(ref.ayah)") { Image(systemName: "square.and.arrow.up") }
-                            .accessibilityLabel(Text("common.share"))
-                        Button { router.go(.surah(ref.surah, ayah: ref.ayah)) } label: { Image(systemName: "arrow.up.forward.app") }
-                            .accessibilityLabel(Text("home.openInReader"))
+                        ShareLink(item: "\(ayah.text)\n— \(ref.surah):\(ref.ayah)") {
+                            Image(systemName: "square.and.arrow.up").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
+                        }
+                        .accessibilityLabel(Text("common.share"))
+                        Button { router.go(.surah(ref.surah, ayah: ref.ayah)) } label: {
+                            Image(systemName: "arrow.up.forward.app").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
+                        }
+                        .accessibilityLabel(Text("home.openInReader"))
                     }
                     .onAppear {
                         SharedStore.shared.set(ayah.text, for: SharedKeys.dailyAyahText)
@@ -424,6 +429,8 @@ struct DailyHadithCard: View {
                                 if !h.explanation.isEmpty {
                                     Button(expanded ? "common.less" : "home.explanation") { withAnimation { expanded.toggle() } }
                                         .font(.caption)
+                                        .frame(minHeight: 44)
+                                        .contentShape(Rectangle())
                                 }
                             }
                         }
@@ -534,7 +541,9 @@ struct AnnouncementBanner: View {
                         Text(announcement.body).font(.callout)
                     }
                     Spacer()
-                    Button { dismissed += (dismissed.isEmpty ? "" : ",") + announcement.id } label: { Image(systemName: "xmark") }
+                    Button { dismissed += (dismissed.isEmpty ? "" : ",") + announcement.id } label: {
+                        Image(systemName: "xmark").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
+                    }
                         .accessibilityLabel(Text("common.dismiss"))
                 }
             }

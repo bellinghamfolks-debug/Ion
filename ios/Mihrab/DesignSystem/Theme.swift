@@ -27,8 +27,17 @@ enum Theme {
 
     // MARK: Type
     /// Display type: a serif with the weight of engraved lettering, for titles and numbers.
+    /// Follows Dynamic Type: the size picks the nearest text style, which the system then scales.
     static func display(_ size: CGFloat, weight: Font.Weight = .semibold, relativeTo style: Font.TextStyle = .largeTitle) -> Font {
-        .system(size: size, weight: weight, design: .serif).leading(.tight)
+        let textStyle: Font.TextStyle
+        switch size {
+        case 32...: textStyle = .largeTitle
+        case 26..<32: textStyle = .title
+        case 21..<26: textStyle = .title2
+        case 19..<21: textStyle = .title3
+        default: textStyle = .headline
+        }
+        return .system(textStyle, design: .serif).weight(weight).leading(.tight)
     }
 
     static let title = Font.system(.title2, design: .serif).weight(.semibold)
@@ -62,6 +71,6 @@ enum FontRegistry {
     /// Calligraphic Arabic for titles (surah names, dhikr phrases): the Quran font when present.
     static func calligraphy(size: CGFloat, relativeTo style: Font.TextStyle = .title) -> Font {
         if hasQuranFont { return .custom(quranFontName, size: size, relativeTo: style) }
-        return .system(size: size, weight: .medium, design: .serif)
+        return .system(style, design: .serif).weight(.medium)
     }
 }

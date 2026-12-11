@@ -1,0 +1,150 @@
+{
+ "threshold": 0.85,
+ "extractor": "MobileNetV3Large ImageNet (frozen)",
+ "labels": [
+  "1",
+  "10",
+  "100",
+  "20",
+  "200",
+  "5",
+  "50",
+  "500",
+  "none"
+ ],
+ "test_scans": {
+  "1": {
+   "total": 60,
+   "top1_correct": 0.9833,
+   "confident_correct": 0.9167,
+   "confident_wrong": 0.0,
+   "silent": 0.0833
+  },
+  "10": {
+   "total": 180,
+   "top1_correct": 0.8889,
+   "confident_correct": 0.7,
+   "confident_wrong": 0.0056,
+   "silent": 0.2944
+  },
+  "100": {
+   "total": 120,
+   "top1_correct": 0.9417,
+   "confident_correct": 0.6333,
+   "confident_wrong": 0.0,
+   "silent": 0.3667
+  },
+  "20": {
+   "total": 120,
+   "top1_correct": 0.9417,
+   "confident_correct": 0.7667,
+   "confident_wrong": 0.0083,
+   "silent": 0.225
+  },
+  "5": {
+   "total": 240,
+   "top1_correct": 0.975,
+   "confident_correct": 0.875,
+   "confident_wrong": 0.0,
+   "silent": 0.125
+  },
+  "50": {
+   "total": 120,
+   "top1_correct": 0.925,
+   "confident_correct": 0.725,
+   "confident_wrong": 0.0,
+   "silent": 0.275
+  },
+  "500": {
+   "total": 60,
+   "top1_correct": 0.9,
+   "confident_correct": 0.8167,
+   "confident_wrong": 0.0333,
+   "silent": 0.15
+  },
+  "none": {
+   "total": 150,
+   "top1_correct": 1.0,
+   "confident_correct": 0.9933,
+   "confident_wrong": 0.0,
+   "silent": 0.0067
+  },
+  "all": {
+   "total": 1050,
+   "top1_correct": 0.9467,
+   "confident_wrong": 0.0038,
+   "silent": 0.1924
+  }
+ },
+ "test_photos_field": {
+  "1": {
+   "total": 14,
+   "top1_correct": 0.7143,
+   "confident_correct": 0.5714,
+   "confident_wrong": 0.0714,
+   "silent": 0.3571
+  },
+  "10": {
+   "total": 13,
+   "top1_correct": 0.5385,
+   "confident_correct": 0.4615,
+   "confident_wrong": 0.0,
+   "silent": 0.5385
+  },
+  "100": {
+   "total": 13,
+   "top1_correct": 0.6154,
+   "confident_correct": 0.4615,
+   "confident_wrong": 0.2308,
+   "silent": 0.3077
+  },
+  "20": {
+   "total": 15,
+   "top1_correct": 0.6,
+   "confident_correct": 0.2,
+   "confident_wrong": 0.1333,
+   "silent": 0.6667
+  },
+  "200": {
+   "total": 18,
+   "top1_correct": 0.2778,
+   "confident_correct": 0.1111,
+   "confident_wrong": 0.1111,
+   "silent": 0.7778
+  },
+  "5": {
+   "total": 16,
+   "top1_correct": 0.75,
+   "confident_correct": 0.5625,
+   "confident_wrong": 0.0,
+   "silent": 0.4375
+  },
+  "50": {
+   "total": 16,
+   "top1_correct": 0.75,
+   "confident_correct": 0.3125,
+   "confident_wrong": 0.0625,
+   "silent": 0.625
+  },
+  "500": {
+   "total": 16,
+   "top1_correct": 0.75,
+   "confident_correct": 0.4375,
+   "confident_wrong": 0.0,
+   "silent": 0.5625
+  },
+  "none": {
+   "total": 150,
+   "top1_correct": 1.0,
+   "confident_correct": 1.0,
+   "confident_wrong": 0.0,
+   "silent": 0.0
+  },
+  "all": {
+   "total": 271,
+   "top1_correct": 0.8303,
+   "confident_wrong": 0.0332,
+   "silent": 0.2435
+  }
+ }
+}

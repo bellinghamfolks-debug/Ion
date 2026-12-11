@@ -106,9 +106,7 @@
    "name_en": "Maher Al-Muaiqly",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/MaherAlMuaiqly128kbps/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/MaherAlMuaiqly128kbps/{surah3}{ayah3}.mp3"
-   ],
+   "fallbackTemplates": [],
    "licenseStatus": "verify"
   },
   {
@@ -139,9 +137,7 @@
    "name_en": "Ahmed Al-Ajamy",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net/{surah3}{ayah3}.mp3"
-   ],
+   "fallbackTemplates": [],
    "licenseStatus": "verify"
   },
   {
@@ -194,9 +190,7 @@
    "name_en": "Nasser Al-Qatami",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Nasser_Alqatami_128kbps/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/Nasser_Alqatami_128kbps/{surah3}{ayah3}.mp3"
-   ],
+   "fallbackTemplates": [],
    "licenseStatus": "verify"
   },
   {
@@ -238,9 +232,7 @@
    "name_en": "Ibrahim Al-Akhdar",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Ibrahim_Akhdar_32kbps/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/Ibrahim_Akhdar_32kbps/{surah3}{ayah3}.mp3"
-   ],
+   "fallbackTemplates": [],
    "licenseStatus": "verify"
   },
   {
@@ -249,20 +241,7 @@
    "name_en": "Fares Abbad",
    "style": "murattal",
    "urlTemplate": "https://everyayah.com/data/Fares_Abbad_64kbps/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/Fares_Abbad_64kbps/{surah3}{ayah3}.mp3"
-   ],
-   "licenseStatus": "verify"
-  },
-  {
-   "id": "qahtani",
-   "name_ar": "خالد القحطاني",
-   "name_en": "Khalid Al-Qahtani",
-   "style": "murattal",
-   "urlTemplate": "https://everyayah.com/data/Khalid_Abdullah_al-Qahtaanee_192kbps/{surah3}{ayah3}.mp3",
-   "fallbackTemplates": [
-    "https://mirrors.quranicaudio.com/everyayah/Khalid_Abdullah_al-Qahtaanee_192kbps/{surah3}{ayah3}.mp3"
-   ],
+   "fallbackTemplates": [],
    "licenseStatus": "verify"
   }
  ]

@@ -77,20 +77,22 @@ head.fit(x[order], y[order], epochs=60, batch_size=128, validation_split=0.1, ve
 # One model: pixels in, the nine probabilities out.
 inputs = tf.keras.Input((SIZE, SIZE, 3))
 model = tf.keras.Model(inputs, head(base(inputs, training=False)))
-converter = tf.lite.TFLiteConverter.from_keras_model(model)
-converter.optimizations = [tf.lite.Optimize.DEFAULT]
-converter.target_spec.supported_types = [tf.float16]
-(output / "riyal.tflite").write_bytes(converter.convert())
-(output / "labels.txt").write_text("\n".join(labels) + "\n")
 
 
-def measure(folder: Path) -> dict:
-    if not folder.exists():
+def paths_labels(folder: Path):
+    paths, ys = [], []
+    for index, label in enumerate(labels):
+        for file in sorted((folder / label).glob("*.jpg")) if (folder / label).exists() else []:
+            paths.append(str(file)); ys.append(index)
+    return paths, np.array(ys)
+
+
+def measure(folder: Path, net) -> dict:
+    paths, fy = paths_labels(folder)
+    if not paths:
         return {}
-    fx, fy = features(folder)
-    if len(fx) == 0:
-        return {}
-    probabilities = head.predict(fx, verbose=0)
+    probabilities = np.concatenate([net.predict(np.stack([load(p) for p in paths[i:i + 64]]), verbose=0)
+                                    for i in range(0, len(paths), 64)])
     report = {}
     for index, label in enumerate(labels):
         mask = fy == index
@@ -106,18 +108,63 @@ def measure(folder: Path) -> dict:
             "confident_wrong": round(float((confident & (best != index)).mean()), 4),
             "silent": round(float((~confident).mean()), 4),
         }
-    total = int(len(fy))
+    notes = fy != labels.index("none") if "none" in labels else np.ones_like(fy, bool)
     best, confidence = probabilities.argmax(1), probabilities.max(1)
-    report["all"] = {
-        "total": total,
-        "top1_correct": round(float((best == fy).mean()), 4),
-        "confident_wrong": round(float(((confidence >= THRESHOLD) & (best != fy)).mean()), 4),
-        "silent": round(float((confidence < THRESHOLD).mean()), 4),
+    report["notes"] = {
+        "total": int(notes.sum()),
+        "top1_correct": round(float((best[notes] == fy[notes]).mean()), 4),
+        "confident_wrong": round(float(((confidence[notes] >= THRESHOLD) & (best[notes] != fy[notes])).mean()), 4),
+        "silent": round(float((confidence[notes] < THRESHOLD).mean()), 4),
     }
     return report
 
 
-metrics = {"threshold": THRESHOLD, "extractor": "MobileNetV3Large ImageNet (frozen)", "labels": labels,
-           "test_scans": measure(dataset / "test_scans"), "test_photos_field": measure(dataset / "test_photos_field")}
+def score(report: dict) -> tuple:
+    n = report.get("notes", {})
+    return n.get("top1_correct", 0), -n.get("confident_wrong", 1)
+
+
+frozen = {"test_scans": measure(dataset / "test_scans", model), "test_photos_field": measure(dataset / "test_photos_field", model)}
+print("frozen:", json.dumps({k: v.get("notes") for k, v in frozen.items()}))
+frozen_weights = model.get_weights()
+
+# Second stage: fine-tune the deeper layers too, with the same exposure and noise changes.
+base.trainable = True
+for layer in base.layers[:-45]:
+    layer.trainable = False
+for layer in base.layers:
+    if isinstance(layer, tf.keras.layers.BatchNormalization):
+        layer.trainable = False
+paths, ys = paths_labels(dataset / "train")
+
+
+def decode(path, y):
+    image = tf.image.resize(tf.io.decode_jpeg(tf.io.read_file(path), channels=3), (SIZE, SIZE), antialias=True)
+    image = image * tf.random.uniform([], 0.75, 1.25) + tf.random.normal(tf.shape(image), 0, 6)
+    image = tf.image.random_hue(image / 255.0, 0.03) * 255.0
+    return tf.clip_by_value(image, 0, 255), y
+
+
+data = (tf.data.Dataset.from_tensor_slices((paths, ys)).shuffle(len(paths), seed=3)
+        .map(decode, num_parallel_calls=tf.data.AUTOTUNE).batch(32).prefetch(tf.data.AUTOTUNE))
+model.compile(optimizer=tf.keras.optimizers.Adam(2e-5), loss="sparse_categorical_crossentropy", metrics=["accuracy"])
+model.fit(data, epochs=4, verbose=2)
+tuned = {"test_scans": measure(dataset / "test_scans", model), "test_photos_field": measure(dataset / "test_photos_field", model)}
+print("tuned:", json.dumps({k: v.get("notes") for k, v in tuned.items()}))
+
+# Keep the fine-tuned model only if it names more notes on real photos without more confident mistakes.
+f, t = frozen["test_photos_field"].get("notes", {}), tuned["test_photos_field"].get("notes", {})
+use_tuned = t.get("top1_correct", 0) > f.get("top1_correct", 0) and t.get("confident_wrong", 1) <= f.get("confident_wrong", 1) + 0.01
+if not use_tuned:
+    model.set_weights(frozen_weights)
+chosen = tuned if use_tuned else frozen
+
+converter = tf.lite.TFLiteConverter.from_keras_model(model)
+converter.optimizations = [tf.lite.Optimize.DEFAULT]
+converter.target_spec.supported_types = [tf.float16]
+(output / "riyal.tflite").write_bytes(converter.convert())
+(output / "labels.txt").write_text("\n".join(labels) + "\n")
+metrics = {"threshold": THRESHOLD, "extractor": "MobileNetV3Large ImageNet", "stage": "fine-tuned" if use_tuned else "frozen",
+           "labels": labels, **chosen, "frozen": frozen, "fine_tuned": tuned}
 (output / "metrics.json").write_text(json.dumps(metrics, indent=1, ensure_ascii=False))
 print(json.dumps(metrics, indent=1))

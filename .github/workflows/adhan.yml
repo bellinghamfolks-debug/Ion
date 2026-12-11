@@ -1,11 +1,13 @@
-name: Transcribe the adhan recordings
+name: Trim the closing dua from the Andrewler adhan
 on:
   push:
     branches: [mihrab-server-check]
+permissions:
+  contents: write
 jobs:
-  listen:
+  trim:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with: { ref: mihrab-assets, path: assets }
@@ -13,28 +15,46 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q faster-whisper==1.1.1
-      - name: Transcribe in Arabic (word timestamps)
+      - name: Find where the dua begins and cut just before it
         run: |
           python3 - <<'PY'
-          import subprocess
-          import numpy as np
+          import subprocess, numpy as np
           from faster_whisper import WhisperModel
+          SR = 16000
+          src = "assets/adhan_andrewler_full.m4a"
+          raw = subprocess.run(["ffmpeg","-v","error","-i",src,"-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout
+          audio = np.frombuffer(raw, dtype=np.float32)
           model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-          for name in ["beautiful", "andrewler"]:
-              path = f"assets/adhan_{name}_full.m4a"
-              raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
-                                   capture_output=True, check=True).stdout
-              audio = np.frombuffer(raw, dtype=np.float32)
-              print(f"===== {name} ({len(audio)/16000:.0f}s) — 8-second windows, no hint, no VAD")
-              win, hop = 8 * 16000, 6 * 16000
-              for start in range(0, len(audio), hop):
-                  chunk = audio[start:start + win]
-                  if len(chunk) < 16000:
-                      break
-                  segs, _ = model.transcribe(chunk, language="ar", beam_size=5, vad_filter=False, temperature=0.0,
-                                             condition_on_previous_text=False, without_timestamps=True)
-                  text = " ".join(s.text.strip() for s in segs)
-                  print(f"[{start/16000:6.1f}s] {text}")
+          off = 140.0
+          segs, _ = model.transcribe(audio[int(off*SR):int(170*SR)], language="ar", beam_size=5, vad_filter=False,
+                                     temperature=0.0, condition_on_previous_text=False, word_timestamps=True)
+          words = [(off+w.start, off+w.end, w.word.strip()) for s in segs for w in s.words]
+          for w in words: print(f"{w[0]:7.2f}-{w[1]:7.2f} {w[2]}")
+          dua = next((w for w in words if "اللهم" in w[2] or w[2].startswith("رب")), None)
+          # quietest 250 ms frame in the window before the dua
+          hi = dua[0] if dua else 158.0
+          lo = max(146.0, hi - 6.0)
+          frame = int(0.25*SR)
+          best, cut = 1e9, hi - 0.4
+          for t in np.arange(lo, hi - 0.25, 0.05):
+              seg = audio[int(t*SR):int(t*SR)+frame]
+              e = float(np.sqrt(np.mean(seg**2)))
+              if e < best: best, cut = e, t + 0.125
+          print(f"dua starts at {dua[0] if dua else 'not found'}; cutting at {cut:.2f}s (rms {best:.4f})")
+          fade = 1.2
+          subprocess.run(["ffmpeg","-v","error","-y","-i",src,"-t",f"{cut:.2f}","-af",f"afade=t=out:st={cut-fade:.2f}:d={fade}",
+                          "-c:a","aac","-b:a","128k","-movflags","+faststart","assets/adhan_andrewler_full.trimmed.m4a"],check=True)
+          raw = subprocess.run(["ffmpeg","-v","error","-i","assets/adhan_andrewler_full.trimmed.m4a","-ac","1","-ar",str(SR),"-f","f32le","-"],capture_output=True,check=True).stdout
+          tail = np.frombuffer(raw, dtype=np.float32)
+          print(f"trimmed length {len(tail)/SR:.1f}s; last 14 s say:")
+          segs, _ = model.transcribe(tail[-14*SR:], language="ar", beam_size=5, vad_filter=False, temperature=0.0, condition_on_previous_text=False)
+          print(" ".join(s.text.strip() for s in segs))
           PY
-          echo "===== silences in andrewler (to cut the closing dua)"
-          ffmpeg -v info -i assets/adhan_andrewler_full.m4a -af silencedetect=noise=-38dB:d=0.6 -f null - 2>&1 | grep -E "silence_(start|end)" | tail -20
+      - name: Publish the trimmed recording
+        run: |
+          cd assets
+          mv adhan_andrewler_full.trimmed.m4a adhan_andrewler_full.m4a
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add adhan_andrewler_full.m4a
+          git commit -m "Andrewler full adhan: end at the final tahlil, without the dua after it"
+          git push origin HEAD:mihrab-assets

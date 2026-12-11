@@ -56,7 +56,7 @@ jobs:
 
   ios:
     runs-on: macos-15-intel # arm64 macOS runners are queued out; the Intel pool has capacity
-    timeout-minutes: 100
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -168,6 +168,44 @@ jobs:
           git commit -qm "Screenshots for ${GITHUB_SHA}"
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-screenshots
 
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-logs
+          path: ios/*.log
+
+  ipa:
+    # Separate job so the installable package never waits on simulator tests and screenshots.
+    runs-on: macos-15-intel # arm64 macOS runners are queued out; the Intel pool has capacity
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+
+      - name: Cache Quran content
+        id: content-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ios/Mihrab/Resources/Content/quran.sqlite
+            ios/Mihrab/Resources/Fonts
+          key: quran-content-v1-${{ hashFiles('content/build_content.py') }}
+
+      - name: Build Quran content (Tanzil text, verified)
+        if: steps.content-cache.outputs.cache-hit != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 content/build_content.py --hadith-limit 400
+
+      - name: Generate project
+        working-directory: ios
+        run: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+
       - name: Build unsigned iPhone IPA
         working-directory: ios
         run: |
@@ -197,5 +235,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: build-logs
-          path: ios/*.log
+          name: ipa-build-log
+          path: ios/build-release.log

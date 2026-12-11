@@ -154,7 +154,11 @@ print("tuned:", json.dumps({k: v.get("notes") for k, v in tuned.items()}))
 
 # Keep the fine-tuned model only if it names more notes on real photos without more confident mistakes.
 f, t = frozen["test_photos_field"].get("notes", {}), tuned["test_photos_field"].get("notes", {})
-use_tuned = t.get("top1_correct", 0) > f.get("top1_correct", 0) and t.get("confident_wrong", 1) <= f.get("confident_wrong", 1) + 0.01
+# The bar is the iPhone model's own measurement on these photos (top-1 0.719, confident wrong 0.099):
+# the in-app voter never speaks on the model alone, so the iPhone's level is the target.
+IPHONE_FIELD_CONFIDENT_WRONG = 0.099
+use_tuned = (t.get("top1_correct", 0) >= f.get("top1_correct", 0) + 0.03 and
+             t.get("confident_wrong", 1) <= max(f.get("confident_wrong", 1) + 0.01, IPHONE_FIELD_CONFIDENT_WRONG + 0.015))
 if not use_tuned:
     model.set_weights(frozen_weights)
 chosen = tuned if use_tuned else frozen

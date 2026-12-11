@@ -10,9 +10,11 @@ jobs:
         run: |
           B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
           probe() { code=$(curl -s -o /tmp/body -w '%{http_code}' "$@"); echo "$code  $*"; head -c 300 /tmp/body | tr '\n' ' '; echo; echo; }
-          probe "$B/health"
-          probe "$B/v1/config"
-          probe "$B/admin"; curl -s "$B/admin" | grep -o "id=\"ref\"\|id=\"d\"" | sort -u
-          probe "$B/admin/stats?days=7"
-          probe -X POST -H 'Content-Type: application/json' -d '{}' "$B/v1/analytics"
-          probe -X POST -H 'Content-Type: application/json' -d 'not json' "$B/v1/diagnostics"
+          probe -X POST -H 'Content-Type: application/json' -d '{"install":"6F1C2D3E-4A5B-4C6D-8E9F-0A1B2C3D4E5F","appVersion":"1.0.0","os":"iOS 26.4","device":"iPhone16,2","language":"ar","region":"SA","events":{"screen_more":2,"launch":1},"voiceOver":true}' "$B/v1/analytics"
+          probe "$B/v1/content/manifest"
+          echo "--- metal price sources ---"
+          probe "https://api.gold-api.com/price/XAU"
+          probe "https://api.gold-api.com/price/XAG"
+          probe "https://open.er-api.com/v6/latest/USD"
+          probe "https://data-asg.goldprice.org/dbXRates/SAR"
+          probe "https://api.frankfurter.app/latest?from=USD"

@@ -181,8 +181,10 @@ fun BasirRoot(incoming: androidx.compose.runtime.MutableState<List<Uri>>, openJo
               openRoute: androidx.compose.runtime.MutableState<String?>) {
     val context = androidx.compose.ui.platform.LocalContext.current
     var configured by remember { mutableStateOf(Settings(context).isConfigured) }
+    var manualKey by remember { mutableStateOf(false) }
     if (!configured) {
-        KeySetupScreen { configured = true }
+        if (manualKey) KeySetupScreen { configured = true }
+        else DeviceSetupScreen(onDone = { configured = true }, onManual = { manualKey = true })
         return
     }
     var tour by remember { mutableStateOf(!Settings(context).tourSeen) }
@@ -394,6 +396,44 @@ fun TourScreen(onDone: () -> Unit) {
                 PrimaryButton("التالي", Icons.Filled.ChevronLeft) { index++ }
                 SecondaryButton("تخطّي") { onDone() }
             } else PrimaryButton("ابدأ", Icons.Filled.Check) { onDone() }
+        }
+    }
+}
+
+/** First launch: Basir gets this phone's own key from the server, with nothing to type. */
+@Composable
+private fun DeviceSetupScreen(onDone: () -> Unit, onManual: () -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val p = LocalPalette.current
+    var status by remember { mutableStateOf("جارٍ تجهيز بصير على هذا الهاتف…") }
+    var failed by remember { mutableStateOf(false) }
+    var attempt by remember { mutableStateOf(0) }
+    LaunchedEffect(attempt) {
+        failed = false; status = "جارٍ تجهيز بصير على هذا الهاتف…"
+        val result = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+            runCatching { com.basir.android.net.BasirApi.registerDevice() }
+        }
+        result.onSuccess { Settings(context).clientToken = it; onDone() }.onFailure { e ->
+            failed = true
+            status = when ((e as? com.basir.android.net.ServerException)?.code) {
+                503 -> "لم يُفعَّل التسجيل التلقائي على الخادم بعد. يمكنك إدخال مفتاح الوصول يدويًا."
+                429 -> "طلبات كثيرة من هذه الشبكة. حاول بعد قليل."
+                null -> "تعذّر الاتصال بالإنترنت. تحقق من الاتصال ثم أعد المحاولة."
+                else -> "تعذّر التجهيز (${(e as com.basir.android.net.ServerException).code}). أعد المحاولة."
+            }
+        }
+    }
+    androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().background(p.background)
+        .padding(androidx.compose.foundation.layout.WindowInsets.systemBars.asPaddingValues())) {
+        Page {
+            androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 40.dp))
+            ScreenTitle("مرحبًا بك في بصير", null, Icons.Filled.RemoveRedEye)
+            Announced(status, if (failed) p.warning else null)
+            if (!failed) androidx.compose.material3.LinearProgressIndicator(Modifier.fillMaxWidth(), color = p.cyan, trackColor = p.subtleFill)
+            if (failed) {
+                PrimaryButton("أعد المحاولة", Icons.Filled.Refresh) { attempt++ }
+                SecondaryButton("إدخال مفتاح الوصول يدويًا", Icons.Filled.Key) { onManual() }
+            }
         }
     }
 }

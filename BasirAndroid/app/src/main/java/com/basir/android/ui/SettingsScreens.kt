@@ -135,7 +135,7 @@ fun SettingsScreen(nav: NavHostController, onTour: () -> Unit) {
             SecondaryButton("الشروط والأحكام", Icons.Filled.Description) { openUrl(context, "$SITE/legal/terms") }
             SecondaryButton("سياسة الخصوصية", Icons.Filled.PrivacyTip) { openUrl(context, "$SITE/legal/privacy") }
             SecondaryButton("العمليات والتكلفة", Icons.Filled.BarChart) { openUrl(context, "$SITE/operations") }
-            SecondaryButton("تغيير مفتاح الوصول", Icons.Filled.Key) { changeKey = true }
+            SecondaryButton("إدخال مفتاح وصول يدويًا", Icons.Filled.Key) { changeKey = true }
             Text("بصير لأندرويد، الإصدار ${com.basir.android.BuildConfig.VERSION_NAME}", style = TextStyles.footnote, color = p.secondaryText)
         }
     }

@@ -24,8 +24,8 @@ android {
         // Phones only: the x86 copies of the text-recognition library are for emulators.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 4
+        versionName = "1.3.0"
         // The server address is public; the access key is never built in.
         buildConfigField("String", "BASIR_SERVER_URL",
             "\"https://basir-convert-api-1045442243599.europe-west4.run.app\"")

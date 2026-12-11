@@ -292,6 +292,28 @@ class BasirApi(private val token: String, private val baseUrl: String = BuildCon
         client.newCall(request).execute().use { if (it.code != 404) check(it) }
     }
 
+    companion object {
+        /**
+         * A new install asks the server once for its own key (no shared secret).
+         * Returns the key, or throws a ServerException (503 when the server has
+         * not turned this on yet).
+         */
+        fun registerDevice(baseUrl: String = BuildConfig.BASIR_SERVER_URL): String {
+            val body = buildJsonObject { put("platform", "android"); put("app_version", BuildConfig.VERSION_NAME) }.toString()
+            val request = Request.Builder().url("$baseUrl/api/devices/register")
+                .header("User-Agent", "Basir-Android/${BuildConfig.VERSION_NAME}")
+                .post(body.toRequestBody("application/json".toMediaType())).build()
+            OkHttpClient.Builder().connectTimeout(20, TimeUnit.SECONDS).readTimeout(30, TimeUnit.SECONDS).build()
+                .newCall(request).execute().use { response ->
+                    if (!response.isSuccessful) throw ServerException(response.code, "register ${response.code}")
+                    val key = Json { ignoreUnknownKeys = true }.parseToJsonElement(response.body!!.string())
+                        .jsonObject["device_key"]?.jsonPrimitive?.contentOrNull
+                    require(key != null && key.startsWith("bd1_")) { "bad device key" }
+                    return key
+                }
+        }
+    }
+
     // ------------------------------------------------------------- JSON services
 
     private val jsonType = "application/json".toMediaType()

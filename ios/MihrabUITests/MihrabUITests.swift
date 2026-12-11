@@ -12,6 +12,9 @@ final class MihrabUITests: XCTestCase {
         if element.elementType == .searchField && issue.auditType == .textClipped { return true }
         let bar = app.tabBars.firstMatch
         if issue.auditType == .contrast, bar.exists, element.frame.intersects(bar.frame) { return true }
+        // Text covered by another view (e.g. scrolled under the floating prayer strip) can't be
+        // measured for contrast; it is checked when it scrolls into view.
+        if issue.auditType == .contrast, !element.isHittable { return true }
         return false
     }
 

@@ -112,10 +112,12 @@ struct MisbahaHeroCard: View {
                             Text(preset.arabic).font(FontRegistry.calligraphy(size: 26)).lineLimit(1).minimumScaleFactor(0.6)
                         }
                         Spacer()
-                        VStack(alignment: .trailing, spacing: 2) {
-                            Text(TimeText.number(store.today(), settings: model.settings)).font(Theme.display(30)).monospacedDigit()
-                            Text("misbaha.today").font(.caption2).opacity(0.7)
-                        }
+                        // One text so the count and its caption scale together with Dynamic Type.
+                        (Text(verbatim: TimeText.number(store.today(), settings: model.settings)).font(Theme.display(30)).monospacedDigit()
+                         + Text(verbatim: "\n")
+                         + Text("misbaha.today").font(.caption2).foregroundColor(MihrabPalette.ivory.opacity(0.7)))
+                            .multilineTextAlignment(.trailing)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                     Spacer()
                     HStack {

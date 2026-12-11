@@ -12,7 +12,12 @@ final class MihrabScreenshotTests: XCTestCase {
 
     private func launch(_ extra: [String] = [], skipLaunch: Bool = true, onboarding: Bool = false) {
         app.launchArguments = ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"] + extra
-        if !onboarding { app.launchArguments.append("-uitest.skipOnboarding") }
+        if onboarding {
+            // Argument-domain defaults win over what earlier runs saved.
+            app.launchArguments += ["-onboarding.done", "NO"]
+        } else {
+            app.launchArguments.append("-uitest.skipOnboarding")
+        }
         if skipLaunch { app.launchArguments.append("-uitest.skipLaunch") }
         app.launch()
     }

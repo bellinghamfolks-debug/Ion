@@ -55,8 +55,8 @@ jobs:
       - run: npm test
 
   ios:
-    runs-on: macos-15
-    timeout-minutes: 60
+    runs-on: macos-15-intel # arm64 macOS runners are queued out; the Intel pool has capacity
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 

@@ -21,6 +21,7 @@ struct QuranHomeView: View {
                 if let store = model.content.quran { list(store) }
             }
         }
+        .mihrabScreen(.quran)
         .navigationTitle("tab.quran")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -29,7 +30,7 @@ struct QuranHomeView: View {
                     NavigationLink { ReciterDownloadsView() } label: { Label("quran.downloads", systemImage: "arrow.down.circle") }
                     NavigationLink { QuranSettingsView() } label: { Label("quran.settings", systemImage: "textformat.size") }
                     NavigationLink(value: Route.khatma) { Label("khatma.title", systemImage: "flag.checkered") }
-                } label: { Image(systemName: "ellipsis.circle") }
+                } label: { GlyphView(.more, size: 22) }
                 .accessibilityLabel(Text("common.more"))
             }
         }
@@ -42,14 +43,10 @@ struct QuranHomeView: View {
                 if let last = history.first, let surah = store.surahs.first(where: { $0.id == last.surah }) {
                     Section {
                         NavigationLink(value: Route.surah(last.surah, ayah: last.ayah)) {
-                            Label {
-                                VStack(alignment: .leading) {
-                                    Text("quran.continue").font(.headline)
-                                    Text(L10n.t("quran.positionDetail", surah.localizedName, last.ayah, last.page))
-                                        .font(.caption).foregroundStyle(.secondary)
-                                }
-                            } icon: { Image(systemName: "bookmark.fill").foregroundStyle(Theme.accent) }
+                            ContinueReadingPanel(surah: surah, ayah: last.ayah, page: last.page)
                         }
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
                     }
                 }
                 Section {
@@ -66,12 +63,14 @@ struct QuranHomeView: View {
                 case 0:
                     ForEach(store.surahs) { surah in
                         NavigationLink(value: Route.surah(surah.id, ayah: nil)) { SurahRow(surah: surah) }
+                            .mihrabRow()
                     }
                 case 1:
                     ForEach(store.juzStarts()) { juz in
                         NavigationLink(value: Route.surah(juz.surah, ayah: juz.ayah)) {
-                            HStack {
-                                Text(L10n.t("quran.juzNumber", juz.id)).font(.headline)
+                            HStack(spacing: 12) {
+                                AyahRosette(number: juz.id, size: 34, tint: MihrabPalette.emeraldAdaptive, arabicDigits: L10n.isArabic)
+                                Text(L10n.t("quran.juzNumber", juz.id)).font(Theme.headline)
                                 Spacer()
                                 Text(verbatim: "\(store.surahs.first { $0.id == juz.surah }?.localizedName ?? "") \(juz.ayah)")
                                     .foregroundStyle(.secondary)
@@ -80,7 +79,12 @@ struct QuranHomeView: View {
                     }
                 case 2:
                     ForEach(1...store.pageCount, id: \.self) { page in
-                        NavigationLink(value: Route.page(page)) { Text(L10n.t("quran.pageNumber", page)) }
+                        NavigationLink(value: Route.page(page)) {
+                            HStack(spacing: 12) {
+                                GlyphView(.quran, size: 18).foregroundStyle(MihrabPalette.emeraldAdaptive)
+                                Text(L10n.t("quran.pageNumber", page))
+                            }
+                        }
                     }
                 default:
                     if bookmarks.isEmpty {
@@ -106,19 +110,53 @@ struct QuranHomeView: View {
 struct SurahRow: View {
     let surah: Surah
     var body: some View {
-        HStack(spacing: 12) {
-            Text(verbatim: "\(surah.id)")
-                .font(.footnote.monospacedDigit().bold())
-                .frame(width: 34, height: 34)
-                .background(Theme.accent.opacity(0.12), in: Circle())
-            VStack(alignment: .leading, spacing: 2) {
-                Text(surah.localizedName).font(.headline)
+        HStack(spacing: 14) {
+            AyahRosette(number: surah.id, size: 38, tint: MihrabPalette.emeraldAdaptive, arabicDigits: L10n.isArabic)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(surah.localizedName).font(Theme.headline).foregroundStyle(MihrabPalette.textPrimary)
                 Text(L10n.t("quran.surahDetail", L10n.t(surah.isMeccan ? "quran.meccan" : "quran.medinan"), surah.ayahCount))
-                    .font(.caption).foregroundStyle(.secondary)
+                    .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             Spacer()
-            Text(surah.nameArabic).font(FontRegistry.quran(scale: 0.8)).accessibilityHidden(L10n.isArabic)
+            Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 22)).foregroundStyle(MihrabPalette.emeraldAdaptive)
+                .accessibilityHidden(L10n.isArabic)
         }
+        .padding(.vertical, 4)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// Where the reader left off, as an illuminated panel: emerald ground, girih, a mihrab arch and the surah in calligraphy.
+struct ContinueReadingPanel: View {
+    let surah: Surah
+    let ayah: Int
+    let page: Int
+
+    var body: some View {
+        ZStack {
+            LinearGradient(colors: [MihrabPalette.emerald, Color(rgb: 0x0A3B30)], startPoint: .topLeading, endPoint: .bottomTrailing)
+            GeometricPattern(cell: 34, lineWidth: 0.6, color: MihrabPalette.goldLight, opacity: 0.16)
+            HStack(spacing: 16) {
+                ZStack {
+                    MihrabArch().fill(MihrabPalette.night.opacity(0.35))
+                    MihrabArch().stroke(MihrabPalette.goldLeaf, lineWidth: 1.6)
+                    GlyphView(.quran, size: 30).foregroundStyle(MihrabPalette.goldLight).offset(y: 8)
+                }
+                .frame(width: 64, height: 84)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("quran.continue").font(.caption.weight(.semibold)).textCase(.uppercase).tracking(1.1)
+                        .foregroundStyle(MihrabPalette.goldLight)
+                    Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 30)).foregroundStyle(MihrabPalette.ivory)
+                    Text(L10n.t("quran.positionDetail", surah.localizedName, ayah, page))
+                        .font(.caption).foregroundStyle(MihrabPalette.ivory.opacity(0.8))
+                }
+                Spacer()
+            }
+            .padding(16)
+        }
+        .frame(height: 128)
+        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.6), lineWidth: 0.8))
         .accessibilityElement(children: .combine)
     }
 }

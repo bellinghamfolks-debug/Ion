@@ -49,3 +49,14 @@ misbaha.privacy	تبقى هذه الأرقام على جهازك فقط.	These n
 misbaha.start	ابدأ التسبيح	Start
 misbaha.heroValue	%@، اليوم %ld	%@, %ld today
 worship.itemsCount	%ld أذكار	%ld adhkar
+qibla.view	طريقة العرض	View
+qibla.compassView	البوصلة	Compass
+qibla.kaabaView	الكعبة ثلاثية الأبعاد	3D Kaaba
+qibla.alignedHint	أنت متجه إلى القبلة	You are facing the Qibla
+reader.theme	مظهر القراءة	Reading theme
+reader.theme.ivory	عاجي	Ivory
+reader.theme.night	ليلي	Night
+reader.theme.manuscript	مخطوط	Manuscript
+reader.ayahs	آياتها	ayahs
+reader.surahHeader	سورة %@، %ld آية	Surah %@, %ld ayahs
+reader.juz	الجزء %@	Juz %@

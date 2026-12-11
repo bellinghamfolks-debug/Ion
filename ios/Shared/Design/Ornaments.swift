@@ -23,7 +23,7 @@ public struct StarPolygon: Shape {
         for i in 0..<n {
             let a = Double(i) / Double(n) * 2 * .pi - .pi / 2 + rotation.radians
             let rr = i.isMultiple(of: 2) ? r : r * innerRatio
-            let p = CGPoint(x: c.x + rr * cos(a), y: c.y + rr * sin(a))
+            let p = CGPoint(x: c.x + rr * CGFloat(cos(a)), y: c.y + rr * CGFloat(sin(a)))
             if i == 0 { path.move(to: p) } else { path.addLine(to: p) }
         }
         path.closeSubpath()
@@ -42,7 +42,7 @@ public struct RubElHizb: Shape {
             let base = Double(k) * .pi / 4
             for i in 0..<4 {
                 let a = base + Double(i) * .pi / 2 - .pi / 4
-                let p = CGPoint(x: c.x + s * sqrt(2) * cos(a), y: c.y + s * sqrt(2) * sin(a))
+                let p = CGPoint(x: c.x + s * sqrt(2) * CGFloat(cos(a)), y: c.y + s * sqrt(2) * CGFloat(sin(a)))
                 if i == 0 { path.move(to: p) } else { path.addLine(to: p) }
             }
             path.closeSubpath()

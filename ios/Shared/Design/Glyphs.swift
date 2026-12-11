@@ -30,7 +30,7 @@ public enum MihrabGlyph: String, CaseIterable, Sendable {
         func rays(_ c: CGPoint, inner: CGFloat, outer: CGFloat, from a0: Double, to a1: Double, count: Int) {
             for i in 0..<count {
                 let a = (a0 + (a1 - a0) * Double(i) / Double(max(1, count - 1))) * .pi / 180
-                line(pt(c.x + inner * cos(a), c.y + inner * sin(a)), pt(c.x + outer * cos(a), c.y + outer * sin(a)))
+                line(pt(c.x + inner * CGFloat(cos(a)), c.y + inner * CGFloat(sin(a))), pt(c.x + outer * CGFloat(cos(a)), c.y + outer * CGFloat(sin(a))))
             }
         }
         func star(_ c: CGPoint, _ r: CGFloat) {
@@ -105,7 +105,7 @@ public enum MihrabGlyph: String, CaseIterable, Sendable {
             // Prayer beads in a ring with a tassel.
             for i in 0..<11 {
                 let a = Double(i) / 11 * 2 * .pi - .pi / 2 + 0.3
-                circle(pt(12 + 6.5 * cos(a), 10 + 6.5 * sin(a)), 1.25, fill: true)
+                circle(pt(12 + 6.5 * CGFloat(cos(a)), 10 + 6.5 * CGFloat(sin(a))), 1.25, fill: true)
             }
             line(pt(12, 16.5), pt(12, 19))
             f.addPath(StarPolygon(points: 4, innerRatio: 0.45).path(in: CGRect(x: 10.4, y: 18.6, width: 3.2, height: 3.8)))

@@ -184,7 +184,7 @@ struct CounterRing: View, Animatable {
             let litCount = lit
             for i in 0..<n {
                 let a = Double(i) / Double(n) * 2 * .pi - .pi / 2
-                let p = CGPoint(x: c.x + r * cos(a), y: c.y + r * sin(a))
+                let p = CGPoint(x: c.x + r * CGFloat(cos(a)), y: c.y + r * CGFloat(sin(a)))
                 let amount = min(1, max(0, litCount - Double(i)))
                 let rect = CGRect(x: p.x - dot / 2, y: p.y - dot / 2, width: dot, height: dot)
                 ctx.fill(Path(ellipseIn: rect), with: .color(MihrabPalette.gold.opacity(0.16)))

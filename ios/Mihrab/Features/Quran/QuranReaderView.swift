@@ -18,6 +18,9 @@ struct QuranReaderView: View {
     @State private var openedAt = Date()
     @State private var pagesSeen = Set<Int>()
     @State private var showSettings = false
+    @AppStorage("quran.theme") private var themeRaw = ""
+
+    private var theme: QuranTheme { QuranTheme(rawValue: themeRaw) ?? (model.quranNightMode ? .night : .ivory) }
 
     init(start: Start) { _start = State(initialValue: start) }
 
@@ -41,7 +44,10 @@ struct QuranReaderView: View {
             }
         }
         .safeAreaInset(edge: .bottom) {
-            if model.audio.current != nil { AudioMiniPlayer().padding(.horizontal).padding(.bottom, 6) }
+            if model.audio.current != nil {
+                AudioMiniPlayer().padding(.horizontal).padding(.bottom, 6)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
         }
         .sheet(item: $tafsirAyah) { ayah in TafsirSheet(ayah: ayah) }
         .sheet(isPresented: $showSettings) { NavigationStack { QuranSettingsView() }.presentationDetents([.medium, .large]) }
@@ -54,7 +60,8 @@ struct QuranReaderView: View {
             Button("quran.tafsirAndTranslation") { tafsirAyah = ayah }
             Button("common.copy") { UIPasteboard.general.string = shareText(ayah) }
         }
-        .preferredColorScheme(model.quranNightMode ? .dark : nil)
+        .preferredColorScheme(theme.scheme)
+        .toolbarBackground(theme.paper.opacity(0.94), for: .navigationBar)
         .onAppear { openedAt = Date() }
         .onDisappear(perform: recordSession)
         .onChange(of: model.quranTextStyle) { _, _ in load() }
@@ -71,40 +78,51 @@ struct QuranReaderView: View {
 
     @ViewBuilder
     private func reader(_ store: QuranStore) -> some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                LazyVStack(alignment: .leading, spacing: 0) {
-                    if case .surah(let s, _) = start, s != 1, s != 9 { basmala }
-                    ForEach(ayahs) { ayah in
-                        if case .page = start, ayah.number == 1 {
-                            SurahHeader(surah: store.surahs.first { $0.id == ayah.surah })
-                            if ayah.surah != 1, ayah.surah != 9 { basmala }
+        if case .page(let p) = start {
+            MushafPager(page: Binding(get: { p }, set: { start = .page($0) }), pageCount: store.pageCount) { page in
+                AnyView(MushafPageContent(page: page, theme: theme,
+                                          onSelect: { selected = $0 },
+                                          onVisible: { markVisible($0) })
+                    .environment(model)
+                    .environment(\.modelContext, context))
+            }
+            .background(MushafPaper(theme: theme))
+            .task(id: start) { load() }
+        } else {
+            ScrollViewReader { proxy in
+                ScrollView {
+                    LazyVStack(alignment: .leading, spacing: 0) {
+                        if case .surah(let s, _) = start, let surah = store.surahs.first(where: { $0.id == s }) {
+                            IlluminatedSurahHeader(surah: surah, theme: theme)
+                            if s != 1, s != 9 { BasmalaOrnament(theme: theme, scale: model.quranFontScale) }
                         }
-                        AyahRow(ayah: ayah,
-                                translation: translations[ayah.id]?.text,
-                                isPlaying: model.audio.current == .init(surah: ayah.surah, ayah: ayah.number))
-                            .id(ayah.id)
-                            .contentShape(Rectangle())
-                            .onTapGesture { selected = ayah }
-                            .accessibilityAction(named: Text("quran.ayahActionsShort")) { selected = ayah }
-                            .onAppear { markVisible(ayah) }
-                        Divider().padding(.horizontal)
+                        ForEach(ayahs) { ayah in
+                            AyahRow(ayah: ayah,
+                                    translation: translations[ayah.id]?.text,
+                                    isPlaying: model.audio.current == .init(surah: ayah.surah, ayah: ayah.number),
+                                    theme: theme)
+                                .id(ayah.id)
+                                .contentShape(Rectangle())
+                                .onTapGesture { selected = ayah }
+                                .accessibilityAction(named: Text("quran.ayahActionsShort")) { selected = ayah }
+                                .onAppear { markVisible(ayah) }
+                        }
+                        pager(store)
                     }
-                    pager(store)
+                    .padding(.vertical)
                 }
-                .padding(.vertical)
-            }
-            .background(model.quranNightMode ? Color.black : Color(.systemBackground))
-            .task(id: start) {
-                load()
-                if case .surah(_, let a?) = start, let target = ayahs.first(where: { $0.number == a }) {
-                    try? await Task.sleep(for: .milliseconds(150))
-                    proxy.scrollTo(target.id, anchor: .top)
+                .background(MushafPaper(theme: theme))
+                .task(id: start) {
+                    load()
+                    if case .surah(_, let a?) = start, let target = ayahs.first(where: { $0.number == a }) {
+                        try? await Task.sleep(for: .milliseconds(150))
+                        proxy.scrollTo(target.id, anchor: .top)
+                    }
                 }
-            }
-            .onChange(of: model.audio.current) { _, track in
-                guard let track, let a = ayahs.first(where: { $0.surah == track.surah && $0.number == track.ayah }) else { return }
-                withAnimation { proxy.scrollTo(a.id, anchor: .center) }
+                .onChange(of: model.audio.current) { _, track in
+                    guard let track, let a = ayahs.first(where: { $0.surah == track.surah && $0.number == track.ayah }) else { return }
+                    withAnimation(.easeInOut(duration: 0.5)) { proxy.scrollTo(a.id, anchor: .center) }
+                }
             }
         }
     }
@@ -131,7 +149,7 @@ struct QuranReaderView: View {
                 if p < store.pageCount { Button { start = .page(p + 1) } label: { Label("quran.nextPage", systemImage: "chevron.forward") } }
             }
         }
-        .buttonStyle(.bordered)
+        .buttonStyle(PillButtonStyle())
         .padding()
     }
 
@@ -244,31 +262,51 @@ struct SurahHeader: View {
 
 struct AyahRow: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let ayah: Ayah
     let translation: String?
     let isPlaying: Bool
+    var theme: QuranTheme = .ivory
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(verbatim: "\(ayah.text) \(Self.marker(ayah.number))")
+            (Text(verbatim: ayah.text) + Text(verbatim: " " + Self.marker(ayah.number)).foregroundColor(theme.marker))
                 .font(FontRegistry.quran(scale: model.quranFontScale))
-                .lineSpacing(12)
+                .foregroundStyle(theme.ink)
+                .lineSpacing(14)
                 .multilineTextAlignment(.trailing)
                 .frame(maxWidth: .infinity, alignment: .trailing)
                 .environment(\.layoutDirection, .rightToLeft)
                 .textSelection(.enabled)
             if let translation {
                 Text(translation)
-                    .font(.body)
-                    .foregroundStyle(.secondary)
+                    .font(.system(.body, design: .serif))
+                    .foregroundStyle(theme.secondaryInk)
+                    .lineSpacing(4)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             if ayah.sajda > 0 {
-                Label("quran.sajda", systemImage: "arrow.down.to.line").font(.caption).foregroundStyle(Theme.gold)
+                HStack(spacing: 6) {
+                    StarPolygon(points: 8, innerRatio: 0.6).fill(theme.marker).frame(width: 12, height: 12)
+                    Text("quran.sajda").font(.caption.weight(.semibold))
+                }
+                .foregroundStyle(theme.marker)
             }
         }
-        .padding()
-        .background(isPlaying ? Theme.accent.opacity(0.12) : .clear)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 12)
+        .background {
+            if isPlaying {
+                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .fill(theme.marker.opacity(theme == .night ? 0.16 : 0.10))
+                    .overlay(alignment: .trailing) {
+                        Capsule().fill(theme.marker).frame(width: 3).padding(.vertical, 10)
+                    }
+                    .padding(.horizontal, 8)
+                    .transition(.opacity)
+            }
+        }
+        .animation(reduceMotion ? nil : .easeInOut(duration: 0.35), value: isPlaying)
         .accessibilityElement(children: .combine)
         .accessibilityLabel(Text(verbatim: "\(L10n.t("quran.ayahNumber", ayah.number)). \(ayah.text)" + (translation.map { ". \($0)" } ?? "")))
         .accessibilityHint(Text("quran.ayahHint"))
@@ -323,7 +361,9 @@ struct AudioMiniPlayer: View {
             .accessibilityLabel(Text("audio.options"))
         }
         .padding(12)
-        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 16))
+        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.45), lineWidth: 0.8))
+        .shadow(color: .black.opacity(0.15), radius: 12, y: 4)
     }
 }
 
@@ -374,6 +414,68 @@ struct TafsirSheet: View {
                     ShareLink(item: "\(ayah.text)\n— \(ayah.reference)") { Image(systemName: "square.and.arrow.up") }
                         .accessibilityLabel(Text("common.share"))
                 }
+            }
+        }
+    }
+}
+
+
+/// One mushaf page, used inside the page-curl pager.
+struct MushafPageContent: View {
+    let page: Int
+    let theme: QuranTheme
+    var onSelect: (Ayah) -> Void
+    var onVisible: (Ayah) -> Void
+
+    @Environment(AppModel.self) private var model
+    @State private var ayahs: [Ayah] = []
+    @State private var translations: [Int: String] = [:]
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 0) {
+                if let first = ayahs.first {
+                    HStack {
+                        Text(L10n.t("reader.juz", TimeText.arabicDigits(first.juz))).font(.caption2.weight(.semibold))
+                        Spacer()
+                        Text(model.content.quran?.surahs.first { $0.id == first.surah }?.localizedName ?? "").font(.caption2.weight(.semibold))
+                    }
+                    .foregroundStyle(theme.secondaryInk)
+                    .padding(.horizontal, 24).padding(.top, 14)
+                }
+                ForEach(ayahs) { ayah in
+                    if ayah.number == 1, let surah = model.content.quran?.surahs.first(where: { $0.id == ayah.surah }) {
+                        IlluminatedSurahHeader(surah: surah, theme: theme)
+                        if ayah.surah != 1, ayah.surah != 9 { BasmalaOrnament(theme: theme, scale: model.quranFontScale) }
+                    }
+                    AyahRow(ayah: ayah, translation: translations[ayah.id],
+                            isPlaying: model.audio.current == .init(surah: ayah.surah, ayah: ayah.number), theme: theme)
+                        .contentShape(Rectangle())
+                        .onTapGesture { onSelect(ayah) }
+                        .accessibilityAction(named: Text("quran.ayahActionsShort")) { onSelect(ayah) }
+                        .onAppear { onVisible(ayah) }
+                }
+                ZStack {
+                    StarPolygon(points: 8, innerRatio: 0.78).stroke(theme.marker, lineWidth: 1)
+                    Text(verbatim: TimeText.arabicDigits(page)).font(.system(size: 12, weight: .semibold, design: .serif)).foregroundStyle(theme.marker)
+                }
+                .frame(width: 36, height: 36)
+                .padding(.vertical, 18)
+                .accessibilityLabel(Text(L10n.t("quran.pageNumber", page)))
+            }
+            .padding(.vertical, 8)
+        }
+        .background(MushafPaper(theme: theme))
+        .task(id: page) {
+            guard let store = model.content.quran else { return }
+            ayahs = store.ayahs(page: page, style: model.quranTextStyle)
+            if let key = model.translationKey, let t = model.translations {
+                var out: [Int: String] = [:]
+                for s in Set(ayahs.map(\.surah)) {
+                    let byAyah = t.texts(key: key, surah: s)
+                    for a in ayahs where a.surah == s { if let v = byAyah[a.number] { out[a.id] = v.text } }
+                }
+                translations = out
             }
         }
     }

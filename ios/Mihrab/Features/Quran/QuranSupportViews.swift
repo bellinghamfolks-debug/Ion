@@ -6,6 +6,7 @@ import PrayerKit
 
 struct QuranSettingsView: View {
     @Environment(AppModel.self) private var model
+    @AppStorage("quran.theme") private var themeRaw = ""
 
     var body: some View {
         @Bindable var model = model
@@ -23,7 +24,33 @@ struct QuranSettingsView: View {
                         .frame(maxWidth: .infinity, alignment: .trailing)
                         .accessibilityHidden(true)
                 }
-                Toggle("quran.nightMode", isOn: $model.quranNightMode)
+            }
+            Section("reader.theme") {
+                HStack(spacing: 12) {
+                    ForEach(QuranTheme.allCases) { t in
+                        let selected = (QuranTheme(rawValue: themeRaw) ?? (model.quranNightMode ? .night : .ivory)) == t
+                        Button {
+                            themeRaw = t.rawValue
+                            model.quranNightMode = t == .night
+                            Haptics.tap()
+                        } label: {
+                            VStack(spacing: 6) {
+                                ZStack {
+                                    MushafPaper(theme: t)
+                                    Text(verbatim: "ٱلْحَمْدُ لِلَّهِ").font(FontRegistry.quran(scale: 0.55)).foregroundStyle(t.ink)
+                                }
+                                .frame(height: 64)
+                                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                                .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous)
+                                    .strokeBorder(selected ? MihrabPalette.gold : MihrabPalette.hairline, lineWidth: selected ? 2 : 0.75))
+                                Text(t.titleKey).font(.caption)
+                            }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(selected ? .isSelected : [])
+                    }
+                }
+                .padding(.vertical, 4)
             }
             Section("quran.translationUnderAyah") {
                 let installed = model.translations?.installed() ?? []
@@ -45,6 +72,7 @@ struct QuranSettingsView: View {
                 }
             }
         }
+        .mihrabScreen(.quran)
         .navigationTitle("quran.settings")
     }
 }

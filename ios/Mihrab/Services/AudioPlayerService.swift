@@ -9,7 +9,13 @@ import OSLog
 @MainActor
 @Observable
 final class AudioPlayerService {
-    struct Track: Equatable { let surah: Int; let ayah: Int }
+    /// One file to play. `basmala` is the opening basmala recited before a surah (from 1:1),
+    /// shown as the surah's start but not highlighted as an ayah.
+    struct Track: Equatable {
+        let surah: Int
+        let ayah: Int
+        var basmala = false
+    }
 
     private(set) var current: Track?
     private(set) var isPlaying = false
@@ -19,7 +25,7 @@ final class AudioPlayerService {
 
     var rate: Float = 1.0 { didSet { if isPlaying { player?.rate = rate } } }
     /// Times each ayah is repeated (memorization).
-    var verseRepeat = 1
+    var verseRepeat = 1 { didSet { oneOffRepeat = nil } }
     /// Times the whole range is repeated.
     var rangeRepeat = 1
     /// Stop playback after this many minutes (sleep timer), or nil.
@@ -29,35 +35,72 @@ final class AudioPlayerService {
     private var index = 0
     private var verseCount = 0
     private var rangeCount = 0
+    /// Candidate URLs for the current track (local file, primary host, fallback hosts) and which one is playing.
+    private var candidates: [URL] = []
+    private var candidateIndex = 0
+    private var consecutiveFailures = 0
     private var endObserver: NSObjectProtocol?
+    private var failObserver: NSObjectProtocol?
+    private var statusObservation: NSKeyValueObservation?
+    private var interruptionObserver: NSObjectProtocol?
+    private var stallTask: Task<Void, Never>?
     private var sleepTask: Task<Void, Never>?
+    private var wasPlayingBeforeInterruption = false
     private let log = Logger(subsystem: "Mihrab", category: "audio")
     var surahNameProvider: (Int) -> String = { "\($0)" }
 
-    init() { setupRemoteCommands() }
+    init() {
+        setupRemoteCommands()
+        observeInterruptions()
+    }
 
-    func play(surah: Int, from ayah: Int, to last: Int, reciter: Reciter) {
+    /// Plays `ayah...last` of a surah. Starting from the first ayah of any surah except
+    /// Al-Fatiha (whose first ayah is the basmala) and At-Tawbah (which has none),
+    /// the basmala is recited first, as in a complete recitation.
+    /// `repeatEach` repeats every ayah of this playback only (the "repeat ayah" action),
+    /// leaving the listener's own repeat setting as it was.
+    func play(surah: Int, from ayah: Int, to last: Int, reciter: Reciter, repeatEach: Int? = nil) {
+        play(segments: [(surah, ayah, last)], reciter: reciter, repeatEach: repeatEach)
+    }
+
+    /// Plays several ranges in order, e.g. a mushaf page that ends one surah and starts the next.
+    func play(segments: [(surah: Int, from: Int, to: Int)], reciter: Reciter, repeatEach: Int? = nil) {
         self.reciter = reciter
-        queue = (ayah...max(ayah, last)).map { Track(surah: surah, ayah: $0) }
-        index = 0; verseCount = 0; rangeCount = 0
+        var tracks: [Track] = []
+        for segment in segments {
+            if segment.from == 1, segment.surah != 1, segment.surah != 9 {
+                tracks.append(Track(surah: segment.surah, ayah: 1, basmala: true))
+            }
+            tracks += (segment.from...max(segment.from, segment.to)).map { Track(surah: segment.surah, ayah: $0) }
+        }
+        guard !tracks.isEmpty else { return }
+        queue = tracks
+        oneOffRepeat = repeatEach
+        index = 0; verseCount = 0; rangeCount = 0; consecutiveFailures = 0
         errorMessage = nil
         activateSession()
         playCurrent()
     }
 
+    private var oneOffRepeat: Int?
+    private var effectiveVerseRepeat: Int { max(1, oneOffRepeat ?? verseRepeat) }
+
     func togglePause() {
         guard let player else { return }
-        if isPlaying { player.pause(); isPlaying = false } else { player.playImmediately(atRate: rate); isPlaying = true }
+        if isPlaying { player.pause(); isPlaying = false } else { activateSession(); player.playImmediately(atRate: rate); isPlaying = true }
         updateNowPlaying()
     }
 
     func stop() {
         player?.pause()
+        player?.replaceCurrentItem(with: nil)
         player = nil
         isPlaying = false
         current = nil
         queue = []
+        clearItemObservers()
         MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
     }
 
     func next() { guard !queue.isEmpty else { return }; index = min(index + 1, queue.count - 1); verseCount = 0; playCurrent() }
@@ -70,36 +113,136 @@ final class AudioPlayerService {
         } catch { log.error("session: \(error.localizedDescription)") }
     }
 
+    /// The local file when downloaded, then every host the catalogue lists.
+    private func sources(for track: Track, reciter: Reciter) -> [URL] {
+        let surah = track.basmala ? 1 : track.surah
+        let ayah = track.basmala ? 1 : track.ayah
+        var list: [URL] = []
+        if let local = DownloadService.localFile(reciterID: reciter.id, surah: surah, ayah: ayah),
+           FileManager.default.fileExists(atPath: local.path) {
+            list.append(local)
+        }
+        list.append(contentsOf: reciter.urls(surah: surah, ayah: ayah))
+        return list
+    }
+
     private func playCurrent() {
         guard index < queue.count, let reciter else { return }
         let track = queue[index]
         current = track
-        let url = DownloadService.localFile(reciterID: reciter.id, surah: track.surah, ayah: track.ayah)
-            .flatMap { FileManager.default.fileExists(atPath: $0.path) ? $0 : nil }
-            ?? reciter.url(surah: track.surah, ayah: track.ayah)
-        guard let url else { errorMessage = L10n.t("audio.error"); return }
-        let item = AVPlayerItem(url: url)
+        candidates = sources(for: track, reciter: reciter)
+        candidateIndex = 0
+        playCandidate()
+    }
+
+    private func playCandidate() {
+        guard candidateIndex < candidates.count else { trackFailed(); return }
+        let item = AVPlayerItem(url: candidates[candidateIndex])
         item.audioTimePitchAlgorithm = .timeDomain
-        if let endObserver { NotificationCenter.default.removeObserver(endObserver) }
+        clearItemObservers()
         endObserver = NotificationCenter.default.addObserver(forName: .AVPlayerItemDidPlayToEndTime, object: item, queue: .main) { [weak self] _ in
             Task { @MainActor in self?.itemFinished() }
+        }
+        failObserver = NotificationCenter.default.addObserver(forName: .AVPlayerItemFailedToPlayToEndTime, object: item, queue: .main) { [weak self] _ in
+            Task { @MainActor in self?.candidateFailed() }
+        }
+        statusObservation = item.observe(\.status, options: [.new]) { [weak self] item, _ in
+            let status = item.status
+            Task { @MainActor in
+                guard let self else { return }
+                if status == .failed { self.candidateFailed() }
+                if status == .readyToPlay { self.consecutiveFailures = 0; self.stallTask?.cancel() }
+            }
         }
         if player == nil { player = AVPlayer() }
         player?.replaceCurrentItem(with: item)
         player?.playImmediately(atRate: rate)
         isPlaying = true
         updateNowPlaying()
+        // A host that never answers would leave playback silent; move on after a while.
+        stallTask?.cancel()
+        let expected = item
+        stallTask = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(20))
+            guard !Task.isCancelled, let self, self.player?.currentItem === expected,
+                  expected.status != .readyToPlay else { return }
+            self.candidateFailed()
+        }
+    }
+
+    private func candidateFailed() {
+        guard player?.currentItem != nil else { return }
+        stallTask?.cancel()
+        log.info("audio source failed: \(self.candidates[safe: self.candidateIndex]?.host() ?? "local", privacy: .public)")
+        candidateIndex += 1
+        playCandidate()
+    }
+
+    /// Every source failed: skip the ayah, and stop after three ayahs in a row fail (no connection).
+    private func trackFailed() {
+        consecutiveFailures += 1
+        let failed = current
+        if consecutiveFailures >= 3 || index + 1 >= queue.count {
+            errorMessage = L10n.t("audio.error")
+            player?.pause()
+            isPlaying = false
+            updateNowPlaying()
+            return
+        }
+        if let failed, !failed.basmala { errorMessage = L10n.t("audio.skipped", failed.ayah) }
+        index += 1
+        verseCount = 0
+        playCurrent()
+    }
+
+    private func clearItemObservers() {
+        if let endObserver { NotificationCenter.default.removeObserver(endObserver) }
+        if let failObserver { NotificationCenter.default.removeObserver(failObserver) }
+        endObserver = nil; failObserver = nil
+        statusObservation?.invalidate(); statusObservation = nil
+        stallTask?.cancel()
     }
 
     private func itemFinished() {
-        verseCount += 1
-        if verseCount < max(1, verseRepeat) { player?.seek(to: .zero); player?.playImmediately(atRate: rate); return }
+        consecutiveFailures = 0
+        if errorMessage != nil, current?.basmala == false { errorMessage = nil }
+        let isBasmala = current?.basmala ?? false
+        if !isBasmala {
+            verseCount += 1
+            if verseCount < effectiveVerseRepeat { player?.seek(to: .zero); player?.playImmediately(atRate: rate); return }
+        }
         verseCount = 0
         if index + 1 < queue.count { index += 1; playCurrent(); return }
         rangeCount += 1
         if rangeCount < max(1, rangeRepeat) { index = 0; playCurrent(); return }
         isPlaying = false
         updateNowPlaying()
+    }
+
+    private func observeInterruptions() {
+        interruptionObserver = NotificationCenter.default.addObserver(
+            forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] note in
+            let raw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt
+            let optionsRaw = note.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0
+            Task { @MainActor in
+                guard let self, let raw, let type = AVAudioSession.InterruptionType(rawValue: raw) else { return }
+                switch type {
+                case .began:
+                    self.wasPlayingBeforeInterruption = self.isPlaying
+                    self.isPlaying = false
+                    self.updateNowPlaying()
+                case .ended:
+                    let options = AVAudioSession.InterruptionOptions(rawValue: optionsRaw)
+                    if self.wasPlayingBeforeInterruption, options.contains(.shouldResume) {
+                        self.activateSession()
+                        self.player?.playImmediately(atRate: self.rate)
+                        self.isPlaying = true
+                        self.updateNowPlaying()
+                    }
+                @unknown default: break
+                }
+            }
+        }
     }
 
     private func scheduleSleepTimer() {
@@ -114,8 +257,11 @@ final class AudioPlayerService {
 
     private func updateNowPlaying() {
         guard let current else { return }
+        let title = current.basmala
+            ? "\(surahNameProvider(current.surah)) • \(L10n.t("audio.basmala"))"
+            : "\(surahNameProvider(current.surah)) • \(current.ayah)"
         MPNowPlayingInfoCenter.default().nowPlayingInfo = [
-            MPMediaItemPropertyTitle: "\(surahNameProvider(current.surah)) • \(current.ayah)",
+            MPMediaItemPropertyTitle: title,
             MPMediaItemPropertyArtist: reciter?.localizedName ?? "",
             MPNowPlayingInfoPropertyPlaybackRate: isPlaying ? Double(rate) : 0,
         ]
@@ -123,11 +269,16 @@ final class AudioPlayerService {
 
     private func setupRemoteCommands() {
         let center = MPRemoteCommandCenter.shared()
-        center.playCommand.addTarget { [weak self] _ in Task { @MainActor in self?.togglePause() }; return .success }
-        center.pauseCommand.addTarget { [weak self] _ in Task { @MainActor in self?.togglePause() }; return .success }
+        center.playCommand.addTarget { [weak self] _ in Task { @MainActor in if self?.isPlaying == false { self?.togglePause() } }; return .success }
+        center.pauseCommand.addTarget { [weak self] _ in Task { @MainActor in if self?.isPlaying == true { self?.togglePause() } }; return .success }
+        center.togglePlayPauseCommand.addTarget { [weak self] _ in Task { @MainActor in self?.togglePause() }; return .success }
         center.nextTrackCommand.addTarget { [weak self] _ in Task { @MainActor in self?.next() }; return .success }
         center.previousTrackCommand.addTarget { [weak self] _ in Task { @MainActor in self?.previous() }; return .success }
     }
+}
+
+extension Array {
+    subscript(safe index: Int) -> Element? { indices.contains(index) ? self[index] : nil }
 }
 
 /// Downloads recitations for offline listening, one surah at a time.
@@ -164,16 +315,21 @@ final class DownloadService {
         tasks[key] = Task {
             let dir = Self.root.appendingPathComponent(reciter.id, isDirectory: true)
             try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-            for a in 1...ayahCount {
+            // The basmala recited before the surah is Al-Fatiha's first ayah.
+            var files = (1...ayahCount).map { (surah, $0) }
+            if surah != 1, surah != 9 { files.insert((1, 1), at: 0) }
+            var done = 0
+            for (s, a) in files {
                 if Task.isCancelled { break }
-                guard let remote = reciter.url(surah: surah, ayah: a),
-                      let target = Self.localFile(reciterID: reciter.id, surah: surah, ayah: a) else { continue }
-                if FileManager.default.fileExists(atPath: target.path) { progress[key] = Double(a) / Double(ayahCount); continue }
-                if let result = try? await URLSession.shared.download(from: remote),
-                   (result.1 as? HTTPURLResponse)?.statusCode == 200 {
-                    try? FileManager.default.moveItem(at: result.0, to: target)
+                defer { done += 1; progress[key] = Double(done) / Double(files.count) }
+                guard let target = Self.localFile(reciterID: reciter.id, surah: s, ayah: a) else { continue }
+                if FileManager.default.fileExists(atPath: target.path) { continue }
+                for remote in reciter.urls(surah: s, ayah: a) {
+                    guard let result = try? await URLSession.shared.download(from: remote),
+                          (result.1 as? HTTPURLResponse)?.statusCode == 200 else { continue }
+                    try? FileManager.default.removeItem(at: target)
+                    if (try? FileManager.default.moveItem(at: result.0, to: target)) != nil { break }
                 }
-                progress[key] = Double(a) / Double(ayahCount)
             }
             tasks[key] = nil
             progress[key] = nil

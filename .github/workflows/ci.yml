@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: mihrab-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   content-and-strings:
@@ -26,6 +26,22 @@ jobs:
       - name: Every reciter's audio answers (primary and fallback hosts)
         run: python3 content/check_reciters.py ios/Mihrab/Resources/Content/reciters.json
       - run: pip install astral && python3 ios/Packages/PrayerKit/Verification/verify_prayer_algorithm.py
+
+  basir-server:
+    # The app's live API (Mihrab inside the Basir server): the documents the app decodes.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Live Mihrab API answers with the shapes the app decodes
+        run: |
+          set -euo pipefail
+          BASE="https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab"
+          curl -fsS "$BASE/health"; echo
+          curl -fsS "$BASE/v1/config" | python3 -c "import json,sys; d=json.load(sys.stdin); assert {'configVersion','flags','values','minSupportedVersion'} <= set(d); print('config', d['flags'])"
+          curl -fsS "$BASE/v1/announcements" | python3 -c "import json,sys,re; d=json.load(sys.stdin); assert all(re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', a['publishedAt']) for a in d); print('announcements', len(d))"
+          curl -fsS "$BASE/v1/reciters" | python3 -c "import json,sys; d=json.load(sys.stdin); print('reciters', d['version'], len(d['reciters']))"
+          T=$(curl -fsS -X POST "$BASE/v1/assistant/token" | python3 -c "import json,sys; print(json.load(sys.stdin)['token'])")
+          curl -sS -X POST "$BASE/v1/assistant/ask" -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
+            -d '{"question":"ما فضل آية الكرسي؟","language":"ar"}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(json.dumps(d, ensure_ascii=False)[:1500]); assert 'explanation' in d"
 
   backend:
     runs-on: ubuntu-latest

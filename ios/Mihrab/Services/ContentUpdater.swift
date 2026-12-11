@@ -149,5 +149,8 @@ final class RemoteConfigService {
             let now = Date()
             announcements = list.filter { ($0.expiresAt ?? .distantFuture) > now }
         }
+        if let data = try? await api.data("v1/reciters") {
+            ContentRepository.shared.applyRemoteReciters(data)
+        }
     }
 }

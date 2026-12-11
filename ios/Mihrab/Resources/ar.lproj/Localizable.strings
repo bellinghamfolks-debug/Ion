@@ -28,6 +28,7 @@
 "assistant.unavailable.title" = "المساعد غير متاح الآن";
 "assistant.unverifiedSource" = "لم يُتحقَّق منه، فلا يُعتمد عليه";
 "assistant.verifiedSource" = "مُتحقَّق منه";
+"audio.basmala" = "البسملة";
 "audio.error" = "تعذّر تشغيل التلاوة. تحقق من الاتصال أو نزّل السورة.";
 "audio.minutes" = "%ld دقيقة";
 "audio.next" = "الآية التالية";
@@ -37,6 +38,7 @@
 "audio.play" = "تشغيل";
 "audio.previous" = "الآية السابقة";
 "audio.rangeRepeat" = "تكرار المقطع";
+"audio.skipped" = "تعذّر تشغيل الآية %ld فانتقلتُ إلى التالية.";
 "audio.sleepTimer" = "مؤقت الإيقاف";
 "audio.speed" = "السرعة";
 "audio.stop" = "إيقاف";

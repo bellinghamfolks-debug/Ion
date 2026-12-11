@@ -45,6 +45,33 @@ final class ContentRepositoryTests: XCTestCase {
                         urlTemplate: "https://example.org/audio/{surah3}{ayah3}.mp3", licenseStatus: "verify")
         XCTAssertEqual(r.url(surah: 2, ayah: 255)?.absoluteString, "https://example.org/audio/002255.mp3")
     }
+
+    func testReciterFallbacksAreTriedInOrderAndOnlyOverHTTPS() {
+        let r = Reciter(id: "x", nameAr: "س", nameEn: "X", style: "murattal",
+                        urlTemplate: "https://a.example/{surah3}{ayah3}.mp3",
+                        fallbackTemplates: ["http://insecure.example/{surah3}{ayah3}.mp3", "https://b.example/{surah3}{ayah3}.mp3"],
+                        licenseStatus: "verify")
+        XCTAssertEqual(r.urls(surah: 1, ayah: 1).map(\.absoluteString),
+                       ["https://a.example/001001.mp3", "https://b.example/001001.mp3"])
+    }
+
+    func testBundledRecitersAreUsableAndUnique() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        XCTAssertGreaterThanOrEqual(repo.reciters.count, 20)
+        XCTAssertEqual(Set(repo.reciters.map(\.id)).count, repo.reciters.count)
+        XCTAssertTrue(repo.reciters.contains { $0.id == "alafasy" }, "the default reciter must exist")
+        XCTAssertTrue(repo.reciters.allSatisfy(\.isUsable))
+    }
+
+    func testServerCatalogueMustBeNewerAndValid() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        let current = ContentRepository.installedRecitersVersion(bundle: Bundle(for: AppModel.self))
+        let insecure = #"{"version": \#(current + 100), "reciters": [{"id": "x", "name_ar": "س", "name_en": "X", "style": "murattal", "urlTemplate": "http://x.example/{surah3}{ayah3}.mp3", "licenseStatus": "verify"}]}"#
+        XCTAssertFalse(repo.applyRemoteReciters(Data(insecure.utf8)))
+        let old = #"{"version": 0, "reciters": [{"id": "x", "name_ar": "س", "name_en": "X", "style": "murattal", "urlTemplate": "https://x.example/{surah3}{ayah3}.mp3", "licenseStatus": "verify"}]}"#
+        XCTAssertFalse(repo.applyRemoteReciters(Data(old.utf8)))
+        XCTAssertFalse(repo.applyRemoteReciters(Data("not json".utf8)))
+    }
 }
 
 final class QuranStoreTests: XCTestCase {

@@ -49,7 +49,7 @@ struct QuranReaderView: View {
                             isPresented: Binding(get: { selected != nil }, set: { if !$0 { selected = nil } }),
                             presenting: selected) { ayah in
             Button("quran.playFromHere") { play(from: ayah) }
-            Button("quran.repeatAyah") { model.audio.verseRepeat = 3; play(from: ayah, single: true) }
+            Button("quran.repeatAyah") { play(from: ayah, single: true, repeatEach: 3) }
             Button("quran.addBookmark") { bookmark(ayah) }
             Button("quran.tafsirAndTranslation") { tafsirAyah = ayah }
             Button("common.copy") { UIPasteboard.general.string = shareText(ayah) }
@@ -199,14 +199,28 @@ struct QuranReaderView: View {
         play(from: first)
     }
 
-    private func play(from ayah: Ayah, single: Bool = false) {
+    private func play(from ayah: Ayah, single: Bool = false, repeatEach: Int? = nil) {
         guard let reciter = model.reciter, let store = model.content.quran,
               let surah = store.surahs.first(where: { $0.id == ayah.surah }) else { return }
-        let last: Int
-        if single { last = ayah.number }
-        else if case .page = start { last = ayahs.filter { $0.surah == ayah.surah }.map(\.number).max() ?? surah.ayahCount }
-        else { last = surah.ayahCount }
-        model.audio.play(surah: ayah.surah, from: ayah.number, to: last, reciter: reciter)
+        if single {
+            model.audio.play(surah: ayah.surah, from: ayah.number, to: ayah.number, reciter: reciter, repeatEach: repeatEach)
+            return
+        }
+        if case .page = start {
+            // The rest of the page, across surahs when the page holds more than one.
+            let rest = ayahs.filter { ($0.surah, $0.number) >= (ayah.surah, ayah.number) }
+            var segments: [(surah: Int, from: Int, to: Int)] = []
+            for a in rest {
+                if let lastSegment = segments.last, lastSegment.surah == a.surah {
+                    segments[segments.count - 1].to = a.number
+                } else {
+                    segments.append((a.surah, a.number, a.number))
+                }
+            }
+            model.audio.play(segments: segments, reciter: reciter)
+            return
+        }
+        model.audio.play(surah: ayah.surah, from: ayah.number, to: surah.ayahCount, reciter: reciter)
     }
 }
 

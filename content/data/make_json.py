@@ -181,27 +181,10 @@ daily_ayat = {
              "112:1", "2:201", "4:28", "2:45"],
 }
 
-# Verse-by-verse audio. URL template variables: {surah3} {ayah3}. These folders are the
-# commonly used per-ayah recitation sets on everyayah.com. Their licence terms could not
-# be read from the build environment; confirm permission before release (see CONTENT_SOURCES.md).
-reciters = {
-    "version": 1,
-    "reciters": [
-        {"id": "alafasy", "name_ar": "مشاري راشد العفاسي", "name_en": "Mishary Rashid Alafasy",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Alafasy_128kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-        {"id": "husary", "name_ar": "محمود خليل الحصري", "name_en": "Mahmoud Khalil Al-Husary",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Husary_128kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-        {"id": "abdulbasit", "name_ar": "عبد الباسط عبد الصمد", "name_en": "Abdul Basit Abdus Samad",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-        {"id": "minshawi", "name_ar": "محمد صديق المنشاوي", "name_en": "Mohamed Siddiq El-Minshawi",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Minshawy_Murattal_128kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-        {"id": "sudais", "name_ar": "عبد الرحمن السديس", "name_en": "Abdul Rahman Al-Sudais",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Abdurrahmaan_As-Sudais_192kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-        {"id": "ghamdi", "name_ar": "سعد الغامدي", "name_en": "Saad Al-Ghamdi",
-         "style": "murattal", "urlTemplate": "https://everyayah.com/data/Ghamadi_40kbps/{surah3}{ayah3}.mp3", "licenseStatus": "verify"},
-    ],
-}
+# The reciter catalogue (reciters.json) is no longer generated here. It is the same file the
+# Basir server publishes at /mihrab/v1/reciters (basir/data/mihrab/reciters.json there), and every
+# host in it is checked by content/check_reciters.py in CI. Edit it there and copy it here.
 
-for name, obj in [("adhkar.json", adhkar), ("duas.json", duas), ("daily_ayat.json", daily_ayat), ("reciters.json", reciters)]:
+for name, obj in [("adhkar.json", adhkar), ("duas.json", duas), ("daily_ayat.json", daily_ayat)]:
     (OUT / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
     print("wrote", OUT / name)

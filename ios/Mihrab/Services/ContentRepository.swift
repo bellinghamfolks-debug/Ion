@@ -1,4 +1,5 @@
 import Foundation
+import Observation
 
 struct QuranRef: Codable, Hashable, Sendable {
     let surah: Int
@@ -47,20 +48,40 @@ struct Reciter: Codable, Identifiable, Hashable, Sendable {
     let nameEn: String
     let style: String
     let urlTemplate: String
+    /// Other hosts serving the same files, tried in order when the primary fails.
+    let fallbackTemplates: [String]?
     let licenseStatus: String
 
     enum CodingKeys: String, CodingKey {
-        case id, style, urlTemplate, licenseStatus
+        case id, style, urlTemplate, fallbackTemplates, licenseStatus
         case nameAr = "name_ar"
         case nameEn = "name_en"
     }
 
+    init(id: String, nameAr: String, nameEn: String, style: String, urlTemplate: String,
+         fallbackTemplates: [String]? = nil, licenseStatus: String) {
+        self.id = id; self.nameAr = nameAr; self.nameEn = nameEn; self.style = style
+        self.urlTemplate = urlTemplate; self.fallbackTemplates = fallbackTemplates; self.licenseStatus = licenseStatus
+    }
+
     var localizedName: String { L10n.isArabic ? nameAr : nameEn }
 
-    func url(surah: Int, ayah: Int) -> URL? {
+    func url(surah: Int, ayah: Int) -> URL? { urls(surah: surah, ayah: ayah).first }
+
+    /// The primary URL first, then each fallback host. Only HTTPS is accepted.
+    func urls(surah: Int, ayah: Int) -> [URL] {
         let s = String(format: "%03d", surah)
         let a = String(format: "%03d", ayah)
-        return URL(string: urlTemplate.replacingOccurrences(of: "{surah3}", with: s).replacingOccurrences(of: "{ayah3}", with: a))
+        return ([urlTemplate] + (fallbackTemplates ?? [])).compactMap { template in
+            guard template.hasPrefix("https://") else { return nil }
+            return URL(string: template.replacingOccurrences(of: "{surah3}", with: s).replacingOccurrences(of: "{ayah3}", with: a))
+        }
+    }
+
+    /// Valid when it has an id, names and an HTTPS template with both placeholders.
+    var isUsable: Bool {
+        !id.isEmpty && !nameAr.isEmpty && urlTemplate.hasPrefix("https://")
+            && urlTemplate.contains("{surah3}") && urlTemplate.contains("{ayah3}")
     }
 }
 
@@ -71,6 +92,7 @@ struct ReciterList: Codable, Sendable {
 
 /// Loads curated JSON content. A newer copy published from the admin dashboard (signed,
 /// verified by `ContentUpdater`) overrides the bundled copy when its version is higher.
+@Observable
 final class ContentRepository: @unchecked Sendable {
     static let shared = ContentRepository()
 
@@ -90,7 +112,32 @@ final class ContentRepository: @unchecked Sendable {
         adhkar = Self.load("adhkar.json", bundle: bundle) ?? DhikrCollection(version: 0, reviewStatus: "missing", categories: [])
         duas = Self.load("duas.json", bundle: bundle) ?? DhikrCollection(version: 0, reviewStatus: "missing", categories: [])
         dailyAyat = Self.load("daily_ayat.json", bundle: bundle) ?? DailyAyatList(version: 0, refs: ["2:255"])
-        reciters = (Self.load("reciters.json", bundle: bundle) as ReciterList?)?.reciters ?? []
+        reciters = ((Self.load("reciters.json", bundle: bundle) as ReciterList?)?.reciters ?? []).filter(\.isUsable)
+    }
+
+    /// The reciter catalogue from the server (version, hosts and fallbacks change without an app update).
+    /// Saved only when it decodes, every reciter is usable and its version is newer than what the app has.
+    @discardableResult
+    func applyRemoteReciters(_ data: Data) -> Bool {
+        guard let list = try? JSONDecoder().decode(ReciterList.self, from: data),
+              !list.reciters.isEmpty, list.reciters.allSatisfy(\.isUsable),
+              list.version > Self.installedRecitersVersion() else { return false }
+        do {
+            try data.write(to: Self.overridesDirectory.appendingPathComponent("reciters.json"), options: .atomic)
+        } catch { return false }
+        reciters = list.reciters
+        return true
+    }
+
+    static func installedRecitersVersion(bundle: Bundle = .main) -> Int {
+        var best = 0
+        if let url = bundle.url(forResource: "reciters", withExtension: "json"), let data = try? Data(contentsOf: url) {
+            best = max(best, version(of: data))
+        }
+        if let data = try? Data(contentsOf: overridesDirectory.appendingPathComponent("reciters.json")) {
+            best = max(best, version(of: data))
+        }
+        return best
     }
 
     func reload() {

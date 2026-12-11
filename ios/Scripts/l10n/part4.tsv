@@ -151,3 +151,5 @@ stats.insight.start	لا توجد سجلات بعد. ابدأ بصلاة واح�
 stats.insight.some	%ld من %ld أيام مكتملة. كل خطوة تُحسب.	%ld of %ld days complete. Every step counts.
 stats.exportReport	تصدير التقرير	Export report
 stats.privacy	هذه الأرقام على جهازك فقط.	These numbers stay on your device.
+audio.skipped	تعذّر تشغيل الآية %ld فانتقلتُ إلى التالية.	Couldn't play ayah %ld, so playback moved on.
+audio.basmala	البسملة	Basmala

@@ -163,6 +163,14 @@ struct APIClient: Sendable {
         do { return try Self.decoder.decode(T.self, from: data) } catch { throw APIError.decoding }
     }
 
+    /// Raw JSON, for documents the caller validates itself.
+    func data(_ path: String) async throws -> Data {
+        let (data, response) = try await session.data(for: request(path))
+        guard let http = response as? HTTPURLResponse else { throw APIError.decoding }
+        guard (200..<300).contains(http.statusCode) else { throw APIError.badStatus(http.statusCode) }
+        return data
+    }
+
     func post<B: Encodable, T: Decodable>(_ path: String, body: B, token: String? = nil, as type: T.Type) async throws -> T {
         let data = try Self.encoder.encode(body)
         let (resp, response) = try await session.data(for: request(path, method: "POST", body: data, token: token))

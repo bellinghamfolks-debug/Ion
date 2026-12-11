@@ -100,7 +100,7 @@ private struct CitationView: View {
     let citation: AssistantCitation
 
     var body: some View {
-        let local = localQuranText
+        let local = openingMatches ? localQuranText : nil
         let verified = citation.kind == "quran" ? local != nil : citation.verified
         VStack(alignment: .leading, spacing: 6) {
             HStack {
@@ -134,6 +134,25 @@ private struct CitationView: View {
         let range = parts[1].split(separator: "-").compactMap { Int($0) }
         guard let a = range.first else { return nil }
         return (s, a, range.count > 1 ? range[1] : a)
+    }
+
+    /// The server sends the opening words the model gave for the reference. A reference whose
+    /// verse does not start with those words is a wrong number, so its verse is not shown.
+    private var openingMatches: Bool {
+        guard citation.kind == "quran", let opening = citation.text, !opening.isEmpty else { return true }
+        guard let ref = parsedRef, let ayah = model.content.quran?.ayah(surah: ref.surah, number: ref.from, style: .simple) else { return false }
+        let words = ArabicNormalizer.normalize(opening).split(separator: " ").prefix(3)
+        guard !words.isEmpty else { return true }
+        let verse = ArabicNormalizer.normalize(ayah.text).split(separator: " ")
+        // Uthmani spelling differs slightly from common spelling, so most (not all) words must match in order.
+        let matched = zip(words, verse).filter { Self.close(String($0), String($1)) }.count
+        return matched >= max(1, words.count - 1)
+    }
+
+    private static func close(_ a: String, _ b: String) -> Bool {
+        if a == b { return true }
+        let x = a.replacingOccurrences(of: "ا", with: ""), y = b.replacingOccurrences(of: "ا", with: "")
+        return x == y || x.hasPrefix(y) || y.hasPrefix(x)
     }
 
     /// The Quran text comes from the local verified database, not from the server.

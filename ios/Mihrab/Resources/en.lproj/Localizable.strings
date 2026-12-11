@@ -28,6 +28,7 @@
 "assistant.unavailable.title" = "The assistant isn't available right now";
 "assistant.unverifiedSource" = "Not verified, don't rely on it";
 "assistant.verifiedSource" = "Verified";
+"audio.basmala" = "Basmala";
 "audio.error" = "Couldn't play the recitation. Check your connection or download the surah.";
 "audio.minutes" = "%ld minutes";
 "audio.next" = "Next ayah";
@@ -37,6 +38,7 @@
 "audio.play" = "Play";
 "audio.previous" = "Previous ayah";
 "audio.rangeRepeat" = "Repeat the range";
+"audio.skipped" = "Couldn't play ayah %ld, so playback moved on.";
 "audio.sleepTimer" = "Sleep timer";
 "audio.speed" = "Speed";
 "audio.stop" = "Stop";

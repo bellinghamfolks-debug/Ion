@@ -78,7 +78,7 @@ struct WatchHomeView: View {
                     .foregroundStyle(sky.foreground)
                     .frame(maxWidth: .infinity, minHeight: 96, alignment: .leading)
                     .padding(10)
-                    .background(SkyCanvas(sky: sky, showsSkyline: true), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .background { SkyCanvas(sky: sky, showsSkyline: true).clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous)) }
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
                     .accessibilityElement(children: .combine)

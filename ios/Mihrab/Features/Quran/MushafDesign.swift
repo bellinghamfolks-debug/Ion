@@ -215,6 +215,7 @@ struct MushafPager: UIViewControllerRepresentable {
         var page = 1
     }
 
+    @MainActor
     final class Coordinator: NSObject, UIPageViewControllerDataSource, UIPageViewControllerDelegate {
         var parent: MushafPager
         init(_ parent: MushafPager) { self.parent = parent }

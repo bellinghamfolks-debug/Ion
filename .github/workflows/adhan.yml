@@ -20,10 +20,10 @@ jobs:
           model = WhisperModel("medium", device="cpu", compute_type="int8")
           for name in ["beautiful", "azeez", "andrewler"]:
               path = f"assets/adhan_{name}_full.m4a"
+              # No prompt: the model is not told what to expect, so it cannot just echo the adhan.
               segments, info = model.transcribe(path, language="ar", beam_size=5, vad_filter=True,
-                                                condition_on_previous_text=False,
-                                                initial_prompt="الله أكبر الله أكبر أشهد أن لا إله إلا الله أشهد أن محمدا رسول الله حي على الصلاة حي على الفلاح")
+                                                condition_on_previous_text=False)
               print(f"===== {name} ({info.duration:.0f}s)")
               for s in segments:
-                  print(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}")
+                  print(f"[{s.start:6.1f}-{s.end:6.1f}] ({s.avg_logprob:.2f}) {s.text.strip()}")
           PY

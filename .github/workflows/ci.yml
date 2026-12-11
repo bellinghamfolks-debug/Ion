@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: mihrab-${{ github.ref }}
@@ -29,7 +29,9 @@ jobs:
 
   basir-server:
     # The app's live API (Mihrab inside the Basir server): the documents the app decodes.
+    # Reported but not blocking: the app works offline and the server deploys on its own schedule.
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       - name: Live Mihrab API answers with the shapes the app decodes
         run: |
@@ -147,6 +149,18 @@ jobs:
         with:
           name: screenshots
           path: ios/screenshots
+
+      - name: Publish screenshots to the mihrab-screenshots branch
+        if: success()
+        continue-on-error: true
+        working-directory: ios/screenshots
+        run: |
+          git init -q -b mihrab-screenshots
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Screenshots for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-screenshots
 
       - name: Build unsigned iPhone IPA
         working-directory: ios

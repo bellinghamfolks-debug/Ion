@@ -1,0 +1,114 @@
+home.nextPrayer	الصلاة القادمة: %@	Next prayer: %@
+home.currentPrayer	الوقت الحالي: %@	Current: %@
+home.periodProgress	المضي في الوقت الحالي	Progress through the current time
+home.speakCountdown	انطق الوقت المتبقي	Speak time remaining
+home.spoken	صلاة %@ بعد %@	%@ in %@
+home.sunPosition	موضع الشمس	Sun position
+home.sunPosition.day	نهار	Daytime
+home.sunPosition.night	ليل	Night
+home.todaySchedule	مواقيت اليوم	Today's schedule
+home.todayProgress	تقدّم اليوم	Today's progress
+home.prayersCount	%ld من %ld صلوات	%ld of %ld prayers
+home.pagesCount	%ld من %ld صفحات	%ld of %ld pages
+home.logPrayers	سجّل الصلوات	Log prayers
+home.adhkarHint	أذكار هذا الوقت جاهزة لك	The adhkar for this time are ready
+home.dailyAyah	آية اليوم	Verse of the day
+home.openInReader	افتح في المصحف	Open in the reader
+home.dailyHadith	حديث اليوم	Hadith of the day
+home.explanation	الشرح	Explanation
+home.insights	لمحات	Insights
+home.noLocation.title	حدّد موقعك	Set your location
+home.noLocation.body	نحتاج موقعك لحساب مواقيت الصلاة واتجاه القبلة. يبقى الموقع على جهازك.	Your location is needed to calculate prayer times and the Qibla. It stays on your device.
+home.noLocation.action	تحديد الموقع	Set location
+home.polar.title	المواقيت غير محددة فلكيًا اليوم	Times aren't astronomically defined today
+home.polar.body	في موقعك لا تغيب الشمس أو لا تشرق اليوم. اختر طريقة تقدير لخطوط العرض العليا لعرض المواقيت.	At your location the sun doesn't set or rise today. Choose a high-latitude rule to show estimated times.
+home.polar.action	اختيار طريقة التقدير	Choose a rule
+home.highLatitudeNote	بعض المواقيت مقدّرة بطريقة خطوط العرض العليا.	Some times are estimated using the high-latitude rule.
+insights.week	سجّلت %ld من %ld صلاة هذا الأسبوع	You logged %ld of %ld prayers this week
+insights.streak	%ld أيام متتالية بالصلوات الخمس	%ld days in a row with all five prayers
+insights.gentle	هذه أرقام لك وحدك، تبقى على جهازك.	These numbers are just for you and stay on your device.
+quick.qibla	القبلة	Qibla
+quick.tasbeeh	المسبحة	Tasbeeh
+quick.duas	الأدعية	Duas
+quick.calendar	التقويم	Calendar
+quick.khatma	الختمة	Khatma
+quick.zakat	الزكاة	Zakat
+quick.assistant	المساعد	Assistant
+source.prefix	المصدر:	Source:
+onboarding.welcome.title	أهلًا بك في محراب	Welcome to Mihrab
+onboarding.welcome.body	مواقيت الصلاة والقبلة والقرآن والأذكار في مكان واحد، تعمل دون اتصال.	Prayer times, Qibla, Quran and adhkar in one place, working offline.
+onboarding.privacy	لا حساب ولا إعلانات ولا تتبع. بياناتك على جهازك.	No account, no ads, no tracking. Your data stays on your device.
+onboarding.location.title	أين تصلي؟	Where do you pray?
+onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة فقط، ولا نرسله لأي خادم.	Your location is used only to calculate times and the Qibla, and is never sent to a server.
+onboarding.location.auto	استخدام موقعي الحالي	Use my current location
+onboarding.location.manual	اختيار مدينة يدويًا	Choose a city manually
+onboarding.method.title	طريقة الحساب	Calculation method
+onboarding.method.body	اخترنا الطريقة المعتمدة في بلدك، ويمكنك تغييرها في أي وقت.	We picked the method used in your country. You can change it anytime.
+onboarding.notifications.title	تنبيهات الصلاة	Prayer alerts
+onboarding.notifications.body	نذكّرك بدخول وقت كل صلاة، وتختار أنت ما تريد من التنبيهات.	Get an alert when each prayer time begins. You choose which alerts you want.
+onboarding.notifications.allow	السماح بالتنبيهات	Allow notifications
+onboarding.notifications.later	لاحقًا	Later
+onboarding.stepOf	الخطوة %ld من %ld	Step %ld of %ld
+location.title	الموقع	Location
+location.searchPrompt	ابحث عن مدينة	Search for a city
+location.searchResults	نتائج البحث	Search results
+location.cities	مدن (تعمل دون اتصال)	Cities (offline)
+location.coordinates	إحداثيات يدوية	Manual coordinates
+location.latitude	خط العرض	Latitude
+location.longitude	خط الطول	Longitude
+location.useCoordinates	استخدام الإحداثيات	Use coordinates
+settings.title	الإعدادات	Settings
+settings.general	عام	General
+settings.language	اللغة	Language
+settings.language.system	لغة الجهاز	Device language
+settings.language.restart	تُطبَّق اللغة بعد إعادة فتح التطبيق.	The language applies after reopening the app.
+settings.theme	المظهر	Appearance
+settings.numerals	الأرقام	Numerals
+settings.clock	نظام الساعة	Clock
+settings.clock.system	حسب الجهاز	Device setting
+settings.clock.12	12 ساعة	12-hour
+settings.clock.24	24 ساعة	24-hour
+settings.location	الموقع	Location
+settings.currentLocation	الموقع الحالي	Current location
+settings.changeLocation	تغيير الموقع	Change location
+settings.noLocation	لم يُحدَّد موقع	No location set
+settings.useCurrentLocation	استخدام موقعي الحالي	Use my current location
+settings.travelMode	وضع السفر	Travel mode
+settings.travelMode.footer	يحدّث المواقيت تلقائيًا عند الانتقال لمدينة أخرى أو منطقة زمنية أخرى.	Updates times automatically when you move to another city or time zone.
+settings.display	العرض	Display
+settings.showImsak	إظهار وقت الإمساك	Show Imsak
+settings.showNight	إظهار منتصف الليل والثلث الأخير	Show midnight and last third
+settings.liveActivity	العد التنازلي على شاشة القفل	Countdown on the Lock Screen
+settings.accessibility	تسهيل الاستخدام	Accessibility
+settings.haptics	الاهتزاز	Haptics
+settings.spokenCountdown	نطق الوقت المتبقي	Spoken countdown
+settings.accessibility.footer	التطبيق يدعم VoiceOver وتكبير الخط وتقليل الحركة والتباين العالي.	The app supports VoiceOver, larger text, Reduce Motion and Increase Contrast.
+settings.data	البيانات	Data
+settings.worshipTracking	متابعة العبادات	Worship tracking
+settings.iCloudSync	المزامنة عبر iCloud	iCloud sync
+settings.iCloudSync.footer	اختيارية. تُزامن سجلاتك بين أجهزتك عبر حسابك في iCloud، ولا نراها نحن. تُطبَّق بعد إعادة فتح التطبيق.	Optional. Syncs your logs across your devices through your own iCloud account; we never see them. Applies after reopening the app.
+settings.diagnostics	مشاركة تقارير الأعطال	Share crash reports
+settings.diagnostics.footer	اختيارية. ترسل تقارير أعطال مجهولة من Apple لتحسين التطبيق، دون موقعك أو سجلاتك.	Optional. Sends anonymous crash reports from Apple to improve the app, without your location or logs.
+settings.yourData	بياناتك	Your data
+settings.export	تصدير بياناتي	Export my data
+settings.shareExport	مشاركة ملف التصدير	Share export file
+settings.erase	حذف كل بياناتي	Delete all my data
+settings.erase.confirm	حذف كل البيانات؟	Delete all data?
+settings.erase.message	سيُحذف كل ما حفظه التطبيق على هذا الجهاز، والنسخ المتزامنة إن كانت المزامنة مفعّلة. لا يمكن التراجع.	Everything the app stored on this device, and synced copies if sync is on, will be deleted. This can't be undone.
+settings.erase.action	حذف نهائي	Delete permanently
+settings.notifications	التنبيهات	Notifications
+settings.prayerCalculation	حساب المواقيت	Prayer calculation
+settings.calculation	الحساب	Calculation
+settings.calculation.footer	تختلف المواقيت بين الطرق بدقائق. اتبع ما يعتمده مسجدك أو بلدك.	Methods differ by a few minutes. Follow what your mosque or country uses.
+settings.method	الطريقة	Method
+settings.fajrAngle	زاوية الفجر %.1f°	Fajr angle %.1f°
+settings.ishaAngle	زاوية العشاء %.1f°	Isha angle %.1f°
+settings.asr	العصر	Asr
+settings.highLatitude	خطوط العرض العليا	High latitudes
+settings.adjustments	تعديل يدوي بالدقائق	Manual adjustments (minutes)
+settings.adjustments.footer	لمطابقة توقيت مسجدك. الموجب يؤخر الوقت.	To match your mosque. Positive values make the time later.
+settings.minutesSigned	%+ld د	%+ld min
+settings.imsakMinutes	الإمساك قبل الفجر بـ %ld دقيقة	Imsak %ld min before Fajr
+settings.hijri	التاريخ الهجري	Hijri date
+settings.hijriAdjustment	تعديل الهجري: %+ld يوم	Hijri adjustment: %+ld days
+settings.hijri.footer	التقويم مبني على أم القرى. عدّله ليطابق رؤية الهلال المعلنة في بلدك.	The calendar follows Umm al-Qura. Adjust it to match the moon sighting announced in your country.

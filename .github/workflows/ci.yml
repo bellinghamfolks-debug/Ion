@@ -1,0 +1,132 @@
+name: Mihrab
+
+on:
+  push:
+    branches: [mihrab-ios]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mihrab-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  content-and-strings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 -m unittest discover -s content/tests -v
+      - name: Strings are generated from the TSV files
+        run: python3 ios/Scripts/generate_strings.py ios && git diff --exit-code ios/Mihrab/Resources
+      - run: python3 ios/Scripts/check_localization.py ios
+      - run: python3 ios/Packages/PrayerKit/Verification/verify_prayer_algorithm.py
+
+  backend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm test
+
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+
+      - name: Cache Quran content
+        id: content-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ios/Mihrab/Resources/Content/quran.sqlite
+            ios/Mihrab/Resources/Fonts
+          key: quran-content-v1-${{ hashFiles('content/build_content.py') }}
+
+      - name: Build Quran content (Tanzil text, verified)
+        if: steps.content-cache.outputs.cache-hit != 'true'
+        run: python3 content/build_content.py --hadith-limit 400
+
+      - name: Content summary
+        run: |
+          ls -la ios/Mihrab/Resources/Content ios/Mihrab/Resources/Fonts || true
+          sqlite3 ios/Mihrab/Resources/Content/quran.sqlite "select count(*) from ayah;" || true
+
+      - name: PrayerKit tests
+        working-directory: ios/Packages/PrayerKit
+        run: swift test
+
+      - name: Generate project
+        working-directory: ios
+        run: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available --json | python3 -c "
+          import json, sys
+          d = json.load(sys.stdin)['devices']
+          ios = [(k, x) for k, v in d.items() if 'iOS' in k for x in v if 'iPhone' in x['name']]
+          ios.sort(key=lambda t: t[0])
+          print(ios[-1][1]['udid'])
+          ")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Build and test (simulator)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -skip-testing:MihrabUITests \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build-test.log | grep -E 'error:|warning: .*(deprecated|never)|Test Suite|Executed|\*\* ' || true
+          test ${PIPESTATUS[0]} -eq 0
+
+      - name: Compile errors
+        if: failure()
+        working-directory: ios
+        run: grep -E 'error:' build-test.log | sort -u | head -150 || true
+
+      - name: Build unsigned iPhone IPA
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild build -project Mihrab.xcodeproj -scheme Mihrab -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build/DD \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" 2>&1 \
+            | tee build-release.log | grep -E 'error:|\*\* ' || true
+          test ${PIPESTATUS[0]} -eq 0
+          APP=build/DD/Build/Products/Release-iphoneos/Mihrab.app
+          test -f "$APP/Content/quran.sqlite" -o -f "$APP/quran.sqlite"
+          rm -rf dist && mkdir -p dist/Payload
+          cp -R "$APP" dist/Payload/
+          # iPhone-only package: sideloading tools often reject an embedded watch app.
+          rm -rf dist/Payload/Mihrab.app/Watch
+          (cd dist && zip -qry Mihrab_unsigned.ipa Payload && shasum -a 256 Mihrab_unsigned.ipa > Mihrab_unsigned.ipa.sha256)
+          ls -la dist "$APP" "$APP/PlugIns" || true
+
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Mihrab-unsigned-ipa
+          path: |
+            ios/dist/Mihrab_unsigned.ipa
+            ios/dist/Mihrab_unsigned.ipa.sha256
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-logs
+          path: ios/*.log

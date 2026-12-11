@@ -1,0 +1,153 @@
+quran.continue	متابعة القراءة	Continue reading
+quran.positionDetail	%@ · الآية %ld · الصفحة %ld	%@ · Ayah %ld · Page %ld
+quran.browse	تصفّح	Browse
+quran.surahs	السور	Surahs
+quran.juz	الأجزاء	Juz
+quran.pages	الصفحات	Pages
+quran.bookmarks	العلامات	Bookmarks
+quran.juzNumber	الجزء %ld	Juz %ld
+quran.pageNumber	الصفحة %ld	Page %ld
+quran.noBookmarks	لا توجد علامات بعد. اضغط على أي آية لإضافة علامة.	No bookmarks yet. Tap any ayah to add one.
+quran.searchPrompt	ابحث في القرآن	Search the Quran
+quran.noResults	لا توجد نتائج	No results
+quran.resultsCount	%ld نتيجة	%ld results
+quran.surahDetail	%@ · %ld آية	%@ · %ld ayahs
+quran.meccan	مكية	Meccan
+quran.medinan	مدنية	Medinan
+quran.translations	التراجم والتفاسير	Translations and tafsir
+quran.downloads	التلاوات دون اتصال	Offline recitations
+quran.settings	إعدادات القراءة	Reading settings
+quran.listen	استماع	Listen
+quran.ayahActions	الآية %@	Ayah %@
+quran.ayahActionsShort	خيارات الآية	Ayah options
+quran.ayahHint	اضغط مرتين لخيارات الآية	Double-tap for ayah options
+quran.ayahNumber	الآية %ld	Ayah %ld
+quran.playFromHere	الاستماع من هنا	Play from here
+quran.repeatAyah	تكرار الآية للحفظ	Repeat ayah to memorize
+quran.addBookmark	إضافة علامة	Add bookmark
+quran.tafsirAndTranslation	التفسير والترجمة	Tafsir and translation
+quran.basmala	بسم الله الرحمن الرحيم	In the name of Allah, the Most Gracious, the Most Merciful
+quran.previousSurah	السورة السابقة	Previous surah
+quran.nextSurah	السورة التالية	Next surah
+quran.previousPage	الصفحة السابقة	Previous page
+quran.nextPage	الصفحة التالية	Next page
+quran.sajda	موضع سجدة	Prostration
+quran.noTranslations	لا توجد ترجمات أو تفاسير منزّلة.	No translations or tafsir downloaded.
+quran.getTranslations	تنزيل ترجمة أو تفسير	Download a translation or tafsir
+quran.quranEncCredit	المصدر: موسوعة القرآن الكريم QuranEnc.com · الإصدار %@	Source: QuranEnc.com · version %@
+quran.text	النص	Text
+quran.script	الرسم	Script
+quran.script.uthmani	الرسم العثماني	Uthmani
+quran.script.simple	الإملائي	Simple
+quran.fontSize	حجم الخط	Font size
+quran.nightMode	الوضع الليلي	Night mode
+quran.translationUnderAyah	الترجمة تحت الآية	Translation under each ayah
+quran.translation	الترجمة	Translation
+quran.recitation	التلاوة	Recitation
+quran.reciter	القارئ	Reciter
+quran.dailyGoal	الورد اليومي	Daily goal
+quran.pagesPerDay	%ld صفحات يوميًا	%ld pages a day
+quran.quranEncAbout	التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com) وتُنزَّل كما هي دون تعديل.	Translations and tafsir come from QuranEnc.com and are downloaded unmodified.
+quran.quranEncTerms	بحسب شروط QuranEnc: يُذكر الناشر والمصدر والإصدار، ولا يُعدَّل النص، ويُحدَّث عند صدور إصدار جديد.	Per QuranEnc's terms: the publisher, source and version are credited, the text isn't modified, and it's updated when a new version is released.
+quran.installed	المنزّلة	Installed
+quran.available	المتاحة	Available
+quran.language	اللغة	Language
+quran.versionLabel	الإصدار %@	Version %@
+quran.update	تحديث	Update
+quran.downloadNamed	تنزيل %@	Download %@
+quran.downloadFailed	تعذّر تنزيل %@ كاملًا، ولم يُحفظ جزء ناقص.	%@ couldn't be downloaded completely; no partial copy was kept.
+quran.storageUsed	المساحة المستخدمة	Storage used
+quran.reciterLicenseNote	تُشغَّل التلاوة من المصدر المذكور في صفحة المصادر. تأكد من إذن النشر قبل الإطلاق التجاري.	Recitations play from the source listed on the Sources page. Confirm publishing permission before a commercial release.
+quran.downloaded	منزّلة	Downloaded
+quran.deleteReciterDownloads	حذف تنزيلات هذا القارئ	Delete this reciter's downloads
+audio.previous	الآية السابقة	Previous ayah
+audio.next	الآية التالية	Next ayah
+audio.play	تشغيل	Play
+audio.pause	إيقاف مؤقت	Pause
+audio.stop	إيقاف	Stop
+audio.speed	السرعة	Speed
+audio.verseRepeat	تكرار كل آية	Repeat each ayah
+audio.rangeRepeat	تكرار المقطع	Repeat the range
+audio.sleepTimer	مؤقت الإيقاف	Sleep timer
+audio.off	متوقف	Off
+audio.minutes	%ld دقيقة	%ld minutes
+audio.options	خيارات التشغيل	Playback options
+audio.error	تعذّر تشغيل التلاوة. تحقق من الاتصال أو نزّل السورة.	Couldn't play the recitation. Check your connection or download the surah.
+khatma.title	الختمة	Khatma
+khatma.new	ختمة جديدة	New khatma
+khatma.emptyTitle	ابدأ ختمة	Start a khatma
+khatma.emptyBody	حدّد عدد الأيام، ونقسّم الصفحات عليها ونتابع معك.	Choose the number of days; the pages are split across them and tracked for you.
+khatma.completed	مكتملة	Completed
+khatma.status	الصفحة %ld من %ld · %ld صفحات يوميًا	Page %ld of %ld · %ld pages a day
+khatma.onTrack	أنت على الخطة	You're on track
+khatma.behind	متأخر %ld صفحة عن الخطة، ولا بأس، أكمل بهدوء.	%ld pages behind plan. That's fine, keep going at your pace.
+khatma.continue	متابعة	Continue
+khatma.adjustPage	الصفحة الحالية	Current page
+khatma.name	اسم الختمة (اختياري)	Name (optional)
+khatma.days	خلال %ld يوم	Over %ld days
+khatma.startPage	من الصفحة %ld	Starting at page %ld
+khatma.ramadanPlan	ختمة رمضان	Ramadan khatma
+khatma.preview	%ld صفحات يوميًا	%ld pages a day
+khatma.preview.prayers	نحو %ld صفحات بعد كل صلاة	About %ld pages after each prayer
+adhkar.morning	أذكار الصباح	Morning adhkar
+adhkar.evening	أذكار المساء	Evening adhkar
+adhkar.sleep	أذكار النوم	Before sleep
+adhkar.afterPrayer	أذكار بعد الصلاة	After prayer
+adhkar.progress	أنهيت %ld من %ld	%ld of %ld done
+adhkar.counterA11y	العدد %ld من %ld	Count %ld of %ld
+adhkar.counterHint	اضغط مرتين للعد	Double-tap to count
+adhkar.quranUnavailable	نص الآية غير مثبت بعد (سورة %ld، آية %ld).	Verse text not installed yet (surah %ld, ayah %ld).
+worship.adhkar	الأذكار	Adhkar
+worship.duas	الأدعية	Duas
+worship.tools	أدوات	Tools
+worship.tracking	المتابعة	Tracking
+worship.trackingPrivacy	المتابعة اختيارية وخاصة بك، ولا تُشارك ولا تُقارن بأحد.	Tracking is optional and private. It's never shared or compared with anyone.
+worship.reviewNotice	نصوص الأذكار منقولة من مصادرها المذكورة تحت كل ذكر، وتخضع لمراجعة شرعية قبل الإطلاق.	The adhkar texts are taken from the sources shown under each one and are under scholarly review before release.
+tasbeeh.title	المسبحة	Tasbeeh
+tasbeeh.phrase	الذكر	Phrase
+tasbeeh.target	الهدف	Target
+tasbeeh.noTarget	بلا هدف	No target
+tasbeeh.rounds	%ld دورات من %ld	%ld rounds of %ld
+tasbeeh.a11yCount	%@، العدد %ld	%@, count %ld
+tasbeeh.a11yCountShort	العدد %ld	Count %ld
+tasbeeh.a11yHint	اضغط مرتين للعد	Double-tap to count
+tasbeeh.tap	سبّح	Count
+tasbeeh.addGoal	هدف يومي	Daily goal
+tasbeeh.goals	أهدافي	My goals
+tasbeeh.dailyTarget	الهدف اليومي: %ld	Daily target: %ld
+tasbeeh.goalLine	%@: %ld من %ld	%@: %ld of %ld
+trackers.title	متابعة العبادات	Worship tracker
+trackers.enable	تفعيل المتابعة	Turn on tracking
+trackers.day	اليوم	Day
+trackers.prayers	الصلوات	Prayers
+trackers.voluntary	النوافل	Voluntary prayers
+trackers.fasting	الصيام	Fasting
+trackers.fast	الصيام	Fast
+trackers.notFasting	غير صائم	Not fasting
+trackers.quran	القرآن	Quran
+trackers.pagesRead	الصفحات المقروءة	Pages read
+trackers.addPage	إضافة صفحة	Add a page
+trackers.notLogged	لم تُسجَّل	Not logged
+trackers.clear	مسح	Clear
+trackers.rakahs	%ld ركعة	%ld rak'ahs
+stats.title	الإحصاءات	Statistics
+stats.range	المدة	Range
+stats.week	أسبوع	Week
+stats.month	شهر	Month
+stats.quarter	3 أشهر	3 months
+stats.streak	أيام متتالية	Day streak
+stats.prayersLogged	صلوات مسجّلة	Prayers logged
+stats.pagesRead	صفحات مقروءة	Pages read
+stats.prayersChart	الصلوات اليومية	Daily prayers
+stats.quranChart	القراءة اليومية	Daily reading
+stats.day	اليوم	Day
+stats.prayers	الصلوات	Prayers
+stats.pages	الصفحات	Pages
+stats.chartSummary	%ld من %ld صلاة مسجّلة	%ld of %ld prayers logged
+stats.pagesSummary	%ld صفحة في المجموع	%ld pages in total
+stats.insight	ملاحظة	Insight
+stats.insight.all	ما شاء الله، كل الأيام مكتملة.	Every day complete, masha'Allah.
+stats.insight.start	لا توجد سجلات بعد. ابدأ بصلاة واحدة اليوم.	No logs yet. Start with one prayer today.
+stats.insight.some	%ld من %ld أيام مكتملة. كل خطوة تُحسب.	%ld of %ld days complete. Every step counts.
+stats.exportReport	تصدير التقرير	Export report
+stats.privacy	هذه الأرقام على جهازك فقط.	These numbers stay on your device.

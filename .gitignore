@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Xcode
+ios/Mihrab.xcodeproj/
+ios/**/xcuserdata/
+ios/**/.build/
+DerivedData/
+# Generated content (rebuild with content/build_content.py)
+content/dist/
+content/.cache/
+ios/Mihrab/Resources/Content/quran.sqlite
+ios/Mihrab/Resources/Fonts/
+# Backend
+backend/node_modules/
+backend/.wrangler/
+backend/dist/
+backend/.dev.vars
+ios/build/
+ios/dist/
+ios/*.log

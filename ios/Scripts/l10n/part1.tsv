@@ -1,0 +1,111 @@
+tab.home	الرئيسية	Home
+tab.prayer	المواقيت	Prayer Times
+tab.quran	القرآن	Quran
+tab.worship	العبادات	Worship
+tab.more	المزيد	More
+common.back	رجوع	Back
+common.cancel	إلغاء	Cancel
+common.copy	نسخ	Copy
+common.delete	حذف	Delete
+common.dismiss	إخفاء	Dismiss
+common.done	تم	Done
+common.inDays	بعد %ld يوم	In %ld days
+common.less	أقل	Less
+common.more	المزيد	More
+common.next	التالي	Next
+common.nextDay	اليوم التالي	Next day
+common.none	بدون	None
+common.notFound	غير موجود	Not found
+common.notFoundBody	لم نجد هذا المحتوى. ربما حُدِّث أو أزيل.	We couldn't find this content. It may have been updated or removed.
+common.notSet	غير محدد	Not set
+common.off	متوقف	Off
+common.open	فتح	Open
+common.previousDay	اليوم السابق	Previous day
+common.reset	تصفير	Reset
+common.save	حفظ	Save
+common.share	مشاركة	Share
+common.today	اليوم	Today
+error.network	تعذّر الاتصال بالإنترنت. حاول مرة أخرى.	Couldn't connect. Please try again.
+content.downloadFailed	تعذّر تجهيز نص القرآن.	The Quran text couldn't be prepared.
+content.missing	نص القرآن غير مثبت بعد. اتصل بالإنترنت ليُنزَّل من المصدر الموثّق.	The Quran text isn't installed yet. Connect to the internet to download it from the verified source.
+content.retry	إعادة المحاولة	Try again
+update.required	يتوفر تحديث مطلوب للتطبيق	A required app update is available
+prayer.fajr	الفجر	Fajr
+prayer.sunrise	الشروق	Sunrise
+prayer.dhuhr	الظهر	Dhuhr
+prayer.asr	العصر	Asr
+prayer.maghrib	المغرب	Maghrib
+prayer.isha	العشاء	Isha
+prayer.imsak	الإمساك	Imsak
+prayer.midnight	منتصف الليل	Midnight
+prayer.lastThird	الثلث الأخير	Last third of the night
+prayer.tahajjud	وقت التهجد	Tahajjud
+prayer.next	القادمة	Next
+prayer.monthly	جدول الشهر	Monthly timetable
+prayer.exportCSV	تصدير الجدول	Export timetable
+prayer.section.times	مواقيت اليوم	Today's times
+prayer.section.night	الليل	Night
+prayer.settings	إعدادات الحساب	Calculation settings
+prayer.methodFooter	طريقة الحساب: %@ · العصر: %@	Method: %@ · Asr: %@
+status.onTime	في وقتها	On time
+status.late	متأخرة	Late
+status.missed	فاتت	Missed
+status.madeUp	قضاء	Made up
+status.none	غير مسجّلة	Not logged
+status.clear	مسح	Clear
+tracker.logPrayer	سجّل صلاة %@	Log %@
+method.ummAlQura	أم القرى	Umm al-Qura
+method.muslimWorldLeague	رابطة العالم الإسلامي	Muslim World League
+method.isna	الجمعية الإسلامية لأمريكا الشمالية	ISNA (North America)
+method.egyptian	الهيئة المصرية العامة للمساحة	Egyptian General Authority
+method.karachi	جامعة العلوم الإسلامية بكراتشي	University of Islamic Sciences, Karachi
+method.dubai	دبي	Dubai
+method.kuwait	الكويت	Kuwait
+method.qatar	قطر	Qatar
+method.singapore	سنغافورة	Singapore
+method.turkey	رئاسة الشؤون الدينية التركية	Turkey (Diyanet)
+method.tehran	معهد الجيوفيزياء بطهران	Tehran
+method.france	فرنسا (12 درجة)	France (12°)
+method.custom	مخصصة	Custom
+method.desc.fajr	الفجر %.1f°	Fajr %.1f°
+method.desc.ishaAngle	العشاء %.1f°	Isha %.1f°
+method.desc.ishaMinutes	العشاء بعد المغرب بـ %ld دقيقة	Isha %ld min after Maghrib
+method.desc.ishaMinutesRamadan	العشاء بعد المغرب بـ %ld دقيقة (%ld في رمضان)	Isha %ld min after Maghrib (%ld in Ramadan)
+asr.standard	الجمهور (ظل المثل)	Standard (Shafi'i, Maliki, Hanbali)
+asr.hanafi	الحنفي (ظل المثلين)	Hanafi
+highLat.none	بدون تعديل	None
+highLat.middleOfNight	منتصف الليل	Middle of the night
+highLat.seventhOfNight	سُبع الليل	One-seventh of the night
+highLat.twilightAngle	بحسب زاوية الشفق	Twilight angle
+numerals.automatic	تلقائي	Automatic
+numerals.western	123	123
+numerals.arabicIndic	١٢٣	١٢٣
+theme.system	حسب النظام	System
+theme.light	فاتح	Light
+theme.dark	داكن	Dark
+compass.N	ش	N
+compass.E	ق	E
+compass.S	ج	S
+compass.W	غ	W
+occasion.islamicNewYear	رأس السنة الهجرية	Islamic New Year
+occasion.tasua	تاسوعاء	Tasu'a
+occasion.ashura	عاشوراء	Ashura
+occasion.ramadanStart	بداية رمضان	Start of Ramadan
+occasion.lastTenNights	العشر الأواخر	Last ten nights
+occasion.eidAlFitr	عيد الفطر	Eid al-Fitr
+occasion.shawwalFasting	صيام ست من شوال	Six days of Shawwal
+occasion.firstTenDhulHijjah	العشر الأوائل من ذي الحجة	First ten days of Dhul Hijjah
+occasion.dayOfTarwiyah	يوم التروية	Day of Tarwiyah
+occasion.dayOfArafah	يوم عرفة	Day of Arafah
+occasion.eidAlAdha	عيد الأضحى	Eid al-Adha
+occasion.daysOfTashreeq	أيام التشريق	Days of Tashreeq
+occasion.whiteDays	الأيام البيض	The White Days
+voluntary.rawatib	السنن الرواتب	Sunnah prayers (rawatib)
+voluntary.duha	الضحى	Duha
+voluntary.witr	الوتر	Witr
+voluntary.tahajjud	قيام الليل	Night prayer
+voluntary.taraweeh	التراويح	Taraweeh
+fast.ramadan	صيام رمضان	Ramadan fast
+fast.voluntary	صيام تطوع	Voluntary fast
+fast.makeUp	قضاء	Make-up fast
+fast.vow	نذر	Vowed fast

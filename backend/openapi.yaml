@@ -1,0 +1,273 @@
+openapi: 3.1.0
+info:
+  title: Mihrab API
+  version: "1.0.0"
+  description: |
+    Public endpoints used by the Mihrab iOS app, and the admin API used by the dashboard.
+    Dates are ISO 8601 in UTC without fractional seconds (2026-12-11T12:00:00Z).
+    Errors are JSON: {"error": "code", "message": "optional detail"}.
+servers:
+  - url: https://api.example.com
+tags:
+  - name: public
+  - name: assistant
+  - name: admin
+paths:
+  /health:
+    get:
+      tags: [public]
+      responses: { "200": { description: OK, content: { application/json: { schema: { type: object, properties: { ok: { type: boolean } } } } } } }
+  /v1/config:
+    get:
+      tags: [public]
+      summary: Remote configuration (cached 5 minutes)
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { $ref: "#/components/schemas/RemoteConfig" } } } }
+  /v1/announcements:
+    get:
+      tags: [public]
+      summary: Published, unexpired announcements
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { type: array, items: { $ref: "#/components/schemas/Announcement" } } } } }
+  /v1/content/manifest:
+    get:
+      tags: [public]
+      summary: Latest signed content manifest
+      description: The app verifies `signature` over the bytes of `payload` with its Ed25519 public key before trusting any item.
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { $ref: "#/components/schemas/SignedEnvelope" } } } }
+        "404": { description: Nothing published yet }
+  /v1/content/files/{key}:
+    get:
+      tags: [public]
+      summary: Download a published content file (path from the manifest)
+      parameters: [{ name: key, in: path, required: true, schema: { type: string } }]
+      responses:
+        "200": { description: File bytes; the app checks size and SHA-256 against the manifest }
+        "404": { description: Unknown, draft or unpublished file }
+  /v1/diagnostics:
+    post:
+      tags: [public]
+      summary: Opt-in crash or performance report (30 per hour per network)
+      requestBody:
+        required: true
+        content: { application/json: { schema: { $ref: "#/components/schemas/Diagnostic" } } }
+      responses:
+        "200": { description: Stored, content: { application/json: { schema: { type: object, properties: { ok: { type: boolean } } } } } }
+        "400": { description: Invalid body }
+        "429": { description: Rate limited }
+  /v1/assistant/token:
+    post:
+      tags: [assistant]
+      summary: Anonymous token used only for rate limiting (10 per day per network)
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { type: object, required: [token], properties: { token: { type: string, pattern: "^[0-9a-f]{64}$" } } } } } }
+        "429": { description: Rate limited }
+  /v1/assistant/ask:
+    post:
+      tags: [assistant]
+      summary: Ask the assistant (needs the `assistant` flag and a configured AI provider)
+      description: |
+        Limits: 20 per hour and 60 per day per token, 150 per day per network.
+        Every citation is looked up in the server's reference tables and replaced with the stored text;
+        citations that can't be found are removed.
+      security: [{ assistantToken: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [question]
+              properties:
+                question: { type: string, maxLength: 800 }
+                language: { type: string, enum: [ar, en] }
+      responses:
+        "200": { description: OK, content: { application/json: { schema: { $ref: "#/components/schemas/AssistantAnswer" } } } }
+        "401": { description: Missing or invalid token }
+        "429": { description: Rate limited }
+        "502": { description: The model returned an unusable answer }
+        "503": { description: "assistant_disabled or assistant_unavailable" }
+
+  /admin/api/me:
+    get: { tags: [admin], security: [{ access: [] }], summary: Signed-in admin and their permissions, responses: { "200": { description: OK }, "401": { description: Not signed in }, "403": { description: Not an admin } } }
+  /admin/api/items:
+    get: { tags: [admin], security: [{ access: [] }], summary: Content items with published version and pending reviews, responses: { "200": { description: OK } } }
+    post:
+      tags: [admin]
+      security: [{ access: [] }]
+      summary: Create a content item (content.write)
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [key, kind, title]
+              properties:
+                key: { type: string, pattern: "^[a-z0-9][a-z0-9._/-]{0,120}$" }
+                kind: { type: string, enum: [json, database, sound] }
+                title: { type: string }
+                license: { type: string }
+                sourceUrl: { type: string }
+      responses: { "201": { description: Created }, "409": { description: duplicate_key } }
+  /admin/api/items/{id}/versions:
+    parameters: [{ name: id, in: path, required: true, schema: { type: string } }]
+    get: { tags: [admin], security: [{ access: [] }], summary: Versions of an item, responses: { "200": { description: OK } } }
+    put:
+      tags: [admin]
+      security: [{ access: [] }]
+      summary: Upload a new draft version (raw bytes, up to 95 MB; content.write)
+      parameters:
+        - { name: X-Version, in: header, schema: { type: integer }, description: "Optional; must be greater than the latest version" }
+        - { name: X-Notes, in: header, schema: { type: string }, description: "Optional, percent-encoded" }
+      requestBody: { content: { application/octet-stream: { schema: { type: string, format: binary } } } }
+      responses: { "201": { description: Draft created }, "400": { description: "invalid_json_file, not_a_sqlite_file, invalid_version" } }
+  /admin/api/versions/{id}/submit:
+    post: { tags: [admin], security: [{ access: [] }], summary: Send a draft or rejected version to review (content.write), responses: { "200": { description: OK }, "409": { description: invalid_state } } }
+  /admin/api/versions/{id}/approve:
+    post: { tags: [admin], security: [{ access: [] }], summary: "Approve (content.review; not the uploader or submitter). Body {note?}", responses: { "200": { description: OK }, "403": { description: self_review }, "409": { description: invalid_state } } }
+  /admin/api/versions/{id}/reject:
+    post: { tags: [admin], security: [{ access: [] }], summary: "Reject with a required note (content.review). Body {note}", responses: { "200": { description: OK } } }
+  /admin/api/versions/{id}/publish:
+    post: { tags: [admin], security: [{ access: [] }], summary: Publish an approved version and sign a new manifest (content.publish), responses: { "200": { description: "{ok, manifestVersion}" } } }
+  /admin/api/manifest/rebuild:
+    post: { tags: [admin], security: [{ access: [] }], summary: Re-sign the manifest from published versions (content.publish), responses: { "200": { description: OK } } }
+  /admin/api/manifests:
+    get: { tags: [admin], security: [{ access: [] }], summary: Last 20 signed manifests, responses: { "200": { description: OK } } }
+  /admin/api/config:
+    get: { tags: [admin], security: [{ access: [] }], summary: Live config plus flag and value rows, responses: { "200": { description: OK } } }
+  /admin/api/flags/{key}:
+    parameters: [{ name: key, in: path, required: true, schema: { type: string, pattern: "^[a-zA-Z0-9_.-]{1,64}$" } }]
+    put:
+      tags: [admin]
+      security: [{ access: [] }]
+      summary: Create or update a flag (config.write); bumps the config version
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                enabled: { type: boolean }
+                rolloutPercent: { type: integer, minimum: 0, maximum: 100 }
+                minAppVersion: { type: string }
+                description: { type: string }
+      responses: { "200": { description: OK } }
+    delete: { tags: [admin], security: [{ access: [] }], responses: { "200": { description: OK } } }
+  /admin/api/values/{key}:
+    parameters: [{ name: key, in: path, required: true, schema: { type: string } }]
+    put: { tags: [admin], security: [{ access: [] }], summary: "Body {value}", responses: { "200": { description: OK } } }
+    delete: { tags: [admin], security: [{ access: [] }], responses: { "200": { description: OK } } }
+  /admin/api/min-version:
+    put: { tags: [admin], security: [{ access: [] }], summary: "Body {minSupportedVersion} (empty clears it)", responses: { "200": { description: OK } } }
+  /admin/api/announcements:
+    get: { tags: [admin], security: [{ access: [] }], responses: { "200": { description: OK } } }
+    post: { tags: [admin], security: [{ access: [] }], summary: "Create a draft {titleAr, titleEn, bodyAr, bodyEn, expiresAt?} (announcements.write)", responses: { "201": { description: Created } } }
+  /admin/api/announcements/{id}:
+    put: { tags: [admin], security: [{ access: [] }], summary: Edit a draft, responses: { "200": { description: OK }, "409": { description: not_editable } } }
+  /admin/api/announcements/{id}/publish:
+    post: { tags: [admin], security: [{ access: [] }], summary: Publish a draft (announcements.publish), responses: { "200": { description: OK } } }
+  /admin/api/announcements/{id}/archive:
+    post: { tags: [admin], security: [{ access: [] }], summary: Archive (announcements.publish), responses: { "200": { description: OK } } }
+  /admin/api/users:
+    get: { tags: [admin], security: [{ access: [] }], responses: { "200": { description: OK } } }
+  /admin/api/users/{email}:
+    put: { tags: [admin], security: [{ access: [] }], summary: "Set role {role, displayName?, disabled?} (owner only; keeps at least one owner)", responses: { "200": { description: OK }, "409": { description: "cannot_demote_self, last_owner" } } }
+  /admin/api/audit:
+    get:
+      tags: [admin]
+      security: [{ access: [] }]
+      summary: Audit log, newest first (audit.read)
+      parameters:
+        - { name: limit, in: query, schema: { type: integer, maximum: 200 } }
+        - { name: before, in: query, schema: { type: integer }, description: Return entries with id below this }
+      responses: { "200": { description: OK } }
+  /admin/api/diagnostics:
+    get: { tags: [admin], security: [{ access: [] }], summary: Last 100 reports (diagnostics.read), responses: { "200": { description: OK } } }
+  /admin/api/usage:
+    get: { tags: [admin], security: [{ access: [] }], summary: Daily anonymous counters for 30 days, responses: { "200": { description: OK } } }
+
+components:
+  securitySchemes:
+    assistantToken: { type: http, scheme: bearer }
+    access:
+      type: apiKey
+      in: header
+      name: Cf-Access-Jwt-Assertion
+      description: Set by Cloudflare Access in front of /admin. The Worker verifies its signature, audience and expiry.
+  schemas:
+    RemoteConfig:
+      type: object
+      required: [configVersion, flags, values]
+      properties:
+        configVersion: { type: integer }
+        flags:
+          type: object
+          additionalProperties:
+            type: object
+            properties:
+              enabled: { type: boolean }
+              rolloutPercent: { type: integer }
+              minAppVersion: { type: [string, "null"] }
+        values: { type: object, additionalProperties: { type: string } }
+        minSupportedVersion: { type: [string, "null"] }
+    Announcement:
+      type: object
+      properties:
+        id: { type: string }
+        titleAr: { type: string }
+        titleEn: { type: string }
+        bodyAr: { type: string }
+        bodyEn: { type: string }
+        publishedAt: { type: string, format: date-time }
+        expiresAt: { type: [string, "null"], format: date-time }
+    SignedEnvelope:
+      type: object
+      required: [payload, signature, keyID]
+      properties:
+        payload: { type: string, contentEncoding: base64, description: "UTF-8 JSON of ContentManifest" }
+        signature: { type: string, contentEncoding: base64, description: Ed25519 signature over the payload bytes }
+        keyID: { type: string }
+    ContentManifest:
+      type: object
+      properties:
+        manifestVersion: { type: integer }
+        generatedAt: { type: string, format: date-time }
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              key: { type: string }
+              version: { type: integer }
+              url: { type: string }
+              sha256: { type: string }
+              bytes: { type: integer }
+              kind: { type: string, enum: [json, database, sound] }
+              title: { type: string }
+              license: { type: string }
+    Diagnostic:
+      type: object
+      required: [appVersion, os, kind, report]
+      properties:
+        appVersion: { type: string, maxLength: 32 }
+        os: { type: string, maxLength: 128 }
+        kind: { type: string, maxLength: 64 }
+        report: { type: string, maxLength: 200000 }
+    AssistantAnswer:
+      type: object
+      properties:
+        explanation: { type: string }
+        refused: { type: boolean }
+        notice: { type: string, description: Reminder that the explanation is generated and is not a fatwa }
+        citations:
+          type: array
+          items:
+            type: object
+            properties:
+              kind: { type: string, enum: [quran, hadith] }
+              reference: { type: string, examples: ["2:255", "1:1-7", "42"] }
+              source: { type: string }
+              text: { type: string, description: Stored text, never model output }
+              grade: { type: [string, "null"] }
+              verified: { type: boolean }

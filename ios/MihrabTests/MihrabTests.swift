@@ -1,0 +1,165 @@
+import XCTest
+import SwiftData
+import PrayerKit
+@testable import Mihrab
+
+final class ContentRepositoryTests: XCTestCase {
+    func testBundledAdhkarLoadAndHaveSources() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        XCTAssertFalse(repo.adhkar.categories.isEmpty)
+        XCTAssertFalse(repo.duas.categories.isEmpty)
+        for category in repo.adhkar.categories + repo.duas.categories {
+            XCTAssertFalse(category.items.isEmpty, category.id)
+            for item in category.items {
+                XCTAssertFalse(item.source.isEmpty, "\(item.id) has no source")
+                XCTAssertGreaterThan(item.repeatCount, 0, item.id)
+                switch item.type {
+                case .quran:
+                    let ref = try? XCTUnwrap(item.quran)
+                    XCTAssertNotNil(ref, item.id)
+                    if let ref { XCTAssertTrue((1...114).contains(ref.surah)); XCTAssertLessThanOrEqual(ref.from, ref.to) }
+                case .hadith:
+                    XCTAssertFalse((item.text ?? "").isEmpty, item.id)
+                }
+            }
+        }
+    }
+
+    func testMorningAndEveningPresent() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        XCTAssertNotNil(repo.category("morning"))
+        XCTAssertNotNil(repo.category("evening"))
+        XCTAssertNil(repo.category("does-not-exist"))
+    }
+
+    func testDailyAyahRefIsStableAndValid() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        let a = repo.dailyAyahRef(dayIndex: 20_000)
+        XCTAssertEqual(a.surah, repo.dailyAyahRef(dayIndex: 20_000).surah)
+        XCTAssertTrue((1...114).contains(a.surah))
+        XCTAssertGreaterThan(a.ayah, 0)
+    }
+
+    func testReciterURLTemplate() {
+        let r = Reciter(id: "x", nameAr: "س", nameEn: "X", style: "murattal",
+                        urlTemplate: "https://example.org/audio/{surah3}{ayah3}.mp3", licenseStatus: "verify")
+        XCTAssertEqual(r.url(surah: 2, ayah: 255)?.absoluteString, "https://example.org/audio/002255.mp3")
+    }
+}
+
+final class QuranStoreTests: XCTestCase {
+    private var url: URL!
+
+    override func setUpWithError() throws {
+        url = FileManager.default.temporaryDirectory.appendingPathComponent("fixture-\(UUID().uuidString).sqlite")
+        let db = try SQLiteDatabase(url: url, readOnly: false)
+        try db.execute("""
+            CREATE TABLE surah(id INTEGER PRIMARY KEY, name_ar TEXT, name_en TEXT, name_translation TEXT, ayah_count INTEGER, revelation TEXT, first_page INTEGER);
+            CREATE TABLE ayah(id INTEGER PRIMARY KEY, surah INTEGER, number INTEGER, text_uthmani TEXT, text_simple TEXT, text_normalized TEXT, juz INTEGER, page INTEGER, hizb_quarter INTEGER, sajda INTEGER);
+            CREATE VIRTUAL TABLE ayah_fts USING fts5(text_normalized, content='ayah', content_rowid='id');
+            CREATE TABLE juz(id INTEGER PRIMARY KEY, surah INTEGER, ayah INTEGER);
+            CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT);
+            INSERT INTO surah VALUES(1, 'الفاتحة', 'Al-Fatihah', 'The Opening', 7, 'Meccan', 1);
+            INSERT INTO juz VALUES(1, 1, 1);
+            INSERT INTO meta VALUES('content_version', 'test');
+            """)
+        let verses = ["بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"]
+        for (i, v) in verses.enumerated() {
+            try db.run("INSERT INTO ayah VALUES(?, 1, ?, ?, ?, ?, 1, 1, 1, 0)",
+                       [.i(i + 1), .i(i + 1), .s(v), .s(v), .s(ArabicNormalizer.normalize(v))])
+        }
+        try db.execute("INSERT INTO ayah_fts(ayah_fts) VALUES('rebuild')")
+    }
+
+    override func tearDownWithError() throws { try? FileManager.default.removeItem(at: url) }
+
+    func testIncompleteDatabaseFailsVerification() throws {
+        let store = try QuranStore(url: url)
+        XCTAssertFalse(try store.verify(), "A database without 6236 ayahs must never be trusted")
+    }
+
+    func testReadsSurahAndAyah() throws {
+        let store = try QuranStore(url: url)
+        XCTAssertEqual(store.surahs.first?.nameArabic, "الفاتحة")
+        XCTAssertTrue(store.surahs.first?.isMeccan == true)
+        XCTAssertEqual(store.ayahs(surah: 1).count, 2)
+        XCTAssertEqual(store.ayah(surah: 1, number: 2)?.reference, "1:2")
+        XCTAssertEqual(store.metadata("content_version"), "test")
+        XCTAssertEqual(store.juzStarts().count, 1)
+    }
+
+    func testSearchIgnoresDiacriticsAndIsPrefix() throws {
+        let store = try QuranStore(url: url)
+        XCTAssertEqual(store.search("الحمد").first?.ayah.number, 2)
+        XCTAssertEqual(store.search("العالم").first?.ayah.number, 2, "prefix match")
+        XCTAssertTrue(store.search("\"").isEmpty, "FTS syntax characters are inert")
+        XCTAssertTrue(store.search("").isEmpty)
+    }
+}
+
+@MainActor
+final class PrayerTrackerTests: XCTestCase {
+    private func makeContext() throws -> ModelContext {
+        let config = ModelConfiguration(isStoredInMemoryOnly: true)
+        let container = try ModelContainer(for: Schema(WorshipSchema.models), configurations: config)
+        return ModelContext(container)
+    }
+
+    func testSetAndReplaceStatus() throws {
+        let ctx = try makeContext()
+        let zone = TimeZone(identifier: "Asia/Riyadh")!
+        let tracker = PrayerTracker(context: ctx, zone: zone)
+        let day = Date()
+        tracker.set(.fajr, on: day, status: .late)
+        tracker.set(.fajr, on: day, status: .onTime)
+        let key = DayKey.key(day, zone: zone)
+        XCTAssertEqual(tracker.logs(dayKey: key).count, 1)
+        XCTAssertEqual(tracker.status(.fajr, dayKey: key), .onTime)
+        tracker.set(.fajr, on: day, status: nil)
+        XCTAssertNil(tracker.status(.fajr, dayKey: key))
+    }
+
+    func testMissedDoesNotCount() throws {
+        let ctx = try makeContext()
+        let tracker = PrayerTracker(context: ctx, zone: .gmt)
+        tracker.set(.dhuhr, on: Date(), status: .missed)
+        tracker.set(.asr, on: Date(), status: .madeUp)
+        XCTAssertEqual(tracker.completedCount(dayKey: DayKey.key(Date(), zone: .gmt)), 1)
+    }
+
+    func testStreak() throws {
+        let ctx = try makeContext()
+        let tracker = PrayerTracker(context: ctx, zone: .gmt)
+        let today = Date()
+        for back in 1...3 {
+            let d = today.addingTimeInterval(Double(-back) * 86_400)
+            for p in Prayer.obligatory { tracker.set(p, on: d, status: .onTime) }
+        }
+        XCTAssertEqual(tracker.streak(endingAt: today), 3, "today not finished yet, so counting starts yesterday")
+        for p in Prayer.obligatory { tracker.set(p, on: today, status: .onTime) }
+        XCTAssertEqual(tracker.streak(endingAt: today), 4)
+    }
+
+    func testDhikrAccumulates() throws {
+        let ctx = try makeContext()
+        let tracker = PrayerTracker(context: ctx, zone: .gmt)
+        tracker.addDhikr(id: "m-kursi", count: 1)
+        tracker.addDhikr(id: "m-kursi", count: 2)
+        XCTAssertEqual(tracker.dhikrCount(dayKey: DayKey.key(Date(), zone: .gmt), id: "m-kursi"), 3)
+    }
+}
+
+final class RouterTests: XCTestCase {
+    @MainActor
+    func testDeepLinks() {
+        let r = AppRouter()
+        r.open(url: URL(string: "mihrab://quran/18/10")!)
+        XCTAssertEqual(r.tab, .quran)
+        XCTAssertEqual(r.quranPath, [.surah(18, ayah: 10)])
+        r.open(url: URL(string: "mihrab://adhkar/evening")!)
+        XCTAssertEqual(r.tab, .worship)
+        XCTAssertEqual(r.worshipPath, [.adhkar("evening")])
+        r.open(url: URL(string: "mihrab://qibla")!)
+        XCTAssertEqual(r.prayerPath, [.qibla])
+    }
+}

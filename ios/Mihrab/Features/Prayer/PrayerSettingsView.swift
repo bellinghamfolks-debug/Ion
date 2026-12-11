@@ -1,0 +1,243 @@
+import SwiftUI
+import UserNotifications
+import UIKit
+import PrayerKit
+
+struct PrayerSettingsView: View {
+    @Environment(AppModel.self) private var model
+    @State private var showingPicker = false
+
+    var body: some View {
+        @Bindable var model = model
+        Form {
+            Section("settings.location") {
+                HStack {
+                    Label(model.settings.location?.name ?? L10n.t("settings.noLocation"), systemImage: "mappin.and.ellipse")
+                    Spacer()
+                    Text(model.settings.location?.timeZoneID ?? "").font(.caption).foregroundStyle(.secondary)
+                }
+                Button("settings.changeLocation") { showingPicker = true }
+                Button("settings.useCurrentLocation") {
+                    Task {
+                        model.location.requestPermission()
+                        if let place = await model.location.currentPlace() { model.settings.location = place }
+                    }
+                }
+                Toggle("settings.travelMode", isOn: $model.settings.travelMode)
+                Text("settings.travelMode.footer").font(.footnote).foregroundStyle(.secondary)
+            }
+
+            Section {
+                Picker("settings.method", selection: $model.settings.calculation.method) {
+                    ForEach(CalculationMethod.allCases) { m in
+                        VStack(alignment: .leading) {
+                            Text(LocalizedStringKey("method.\(m.rawValue)"))
+                            Text(describe(m.parameters)).font(.caption).foregroundStyle(.secondary)
+                        }
+                        .tag(m)
+                    }
+                }
+                .pickerStyle(.navigationLink)
+                if model.settings.calculation.method == .custom {
+                    Stepper(value: $model.settings.calculation.customParameters.fajrAngle, in: 10...22, step: 0.5) {
+                        Text(L10n.t("settings.fajrAngle", model.settings.calculation.customParameters.fajrAngle))
+                    }
+                    Stepper(value: customIshaAngle, in: 10...22, step: 0.5) {
+                        Text(L10n.t("settings.ishaAngle", customIshaAngle.wrappedValue))
+                    }
+                }
+                Picker("settings.asr", selection: $model.settings.calculation.asr) {
+                    ForEach(AsrJuristic.allCases) { Text(LocalizedStringKey("asr.\($0.rawValue)")).tag($0) }
+                }
+                Picker("settings.highLatitude", selection: $model.settings.calculation.highLatitudeRule) {
+                    ForEach(HighLatitudeRule.allCases) { Text(LocalizedStringKey("highLat.\($0.rawValue)")).tag($0) }
+                }
+            } header: { Text("settings.calculation") } footer: { Text("settings.calculation.footer") }
+
+            Section {
+                ForEach(Prayer.allCases) { prayer in
+                    Stepper(value: adjustment(prayer), in: -30...30) {
+                        HStack {
+                            Text(prayer.localizedName)
+                            Spacer()
+                            Text(L10n.t("settings.minutesSigned", adjustment(prayer).wrappedValue)).monospacedDigit()
+                        }
+                    }
+                }
+                Stepper(value: $model.settings.calculation.imsakMinutesBeforeFajr, in: 0...30) {
+                    Text(L10n.t("settings.imsakMinutes", model.settings.calculation.imsakMinutesBeforeFajr))
+                }
+            } header: { Text("settings.adjustments") } footer: { Text("settings.adjustments.footer") }
+
+            Section {
+                Stepper(value: $model.settings.hijriAdjustment, in: -2...2) {
+                    Text(L10n.t("settings.hijriAdjustment", model.settings.hijriAdjustment))
+                }
+            } header: { Text("settings.hijri") } footer: { Text("settings.hijri.footer") }
+
+            Section("settings.display") {
+                Toggle("settings.showImsak", isOn: $model.settings.showImsak)
+                Toggle("settings.showNight", isOn: $model.settings.showMidnightAndLastThird)
+                Picker("settings.clock", selection: clock) {
+                    Text("settings.clock.system").tag(0)
+                    Text("settings.clock.12").tag(12)
+                    Text("settings.clock.24").tag(24)
+                }
+                Picker("settings.numerals", selection: $model.settings.numerals) {
+                    ForEach(NumeralStyle.allCases) { Text(LocalizedStringKey("numerals.\($0.rawValue)")).tag($0) }
+                }
+            }
+        }
+        .navigationTitle("prayer.settings")
+        .sheet(isPresented: $showingPicker) {
+            LocationPickerView { place in model.settings.location = place }
+        }
+    }
+
+    private var customIshaAngle: Binding<Double> {
+        Binding {
+            if case .angle(let a) = model.settings.calculation.customParameters.isha { return a }
+            return 17
+        } set: { model.settings.calculation.customParameters.isha = .angle($0) }
+    }
+
+    private var clock: Binding<Int> {
+        Binding {
+            switch model.settings.use24HourClock { case nil: return 0; case true?: return 24; case false?: return 12 }
+        } set: { v in
+            model.settings.use24HourClock = v == 0 ? nil : (v == 24)
+        }
+    }
+
+    private func adjustment(_ p: Prayer) -> Binding<Int> {
+        Binding { model.settings.calculation.adjustments[p] } set: { model.settings.calculation.adjustments[p] = $0 }
+    }
+
+    private func describe(_ p: MethodParameters) -> String {
+        let isha: String
+        switch p.isha {
+        case .angle(let a): isha = L10n.t("method.desc.ishaAngle", a)
+        case .minutesAfterMaghrib(let m, let r): isha = r.map { L10n.t("method.desc.ishaMinutesRamadan", m, $0) } ?? L10n.t("method.desc.ishaMinutes", m)
+        }
+        return L10n.t("method.desc.fajr", p.fajrAngle) + " • " + isha
+    }
+}
+
+struct NotificationSettingsView: View {
+    @Environment(AppModel.self) private var model
+    @State private var status: UNAuthorizationStatus = .notDetermined
+    @State private var pending = 0
+
+    var body: some View {
+        @Bindable var model = model
+        Form {
+            if status == .denied {
+                Section {
+                    Label("notifications.denied", systemImage: "bell.slash").foregroundStyle(.orange)
+                    Button("notifications.openSettings") {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    }
+                }
+            } else if status == .notDetermined {
+                Section { Button("onboarding.notifications.allow") { Task { await NotificationService.shared.requestAuthorization(); await refresh() } } }
+            }
+
+            Section {
+                ForEach(Prayer.allCases) { prayer in
+                    NavigationLink {
+                        PrayerAlertDetail(prayer: prayer)
+                    } label: {
+                        HStack {
+                            Label(prayer.localizedName, systemImage: prayer.symbolName)
+                            Spacer()
+                            Text(model.settings.reminders[prayer].enabled
+                                 ? (AdhanLibrary.shared.sound(id: model.settings.reminders[prayer].soundID)?.displayName ?? "")
+                                 : L10n.t("common.off"))
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            } header: { Text("notifications.prayers") } footer: { Text("notifications.iosLimit") }
+
+            Section("notifications.worship") {
+                optionalMinutes("notifications.jumuah", $model.settings.reminders.jumuahMinutesBeforeDhuhr, default: 60)
+                Toggle("notifications.kahf", isOn: $model.settings.reminders.kahfOnFriday)
+                optionalMinutes("notifications.morningAdhkar", $model.settings.reminders.morningAdhkarMinutesAfterFajr, default: 30)
+                optionalMinutes("notifications.eveningAdhkar", $model.settings.reminders.eveningAdhkarMinutesAfterAsr, default: 30)
+                Toggle("notifications.lastThird", isOn: $model.settings.reminders.lastThirdReminder)
+                Toggle("notifications.recommendedFasts", isOn: $model.settings.reminders.recommendedFastReminders)
+                Toggle("notifications.mondayThursday", isOn: $model.settings.reminders.mondayThursdayReminders)
+            }
+
+            Section("notifications.ramadan") {
+                optionalMinutes("notifications.suhoor", $model.settings.reminders.suhoorMinutesBeforeFajr, default: 45)
+                optionalMinutes("notifications.taraweeh", $model.settings.reminders.taraweehMinutesAfterIsha, default: 15)
+                Toggle("notifications.qadr", isOn: $model.settings.reminders.laylatAlQadrReminders)
+            }
+
+            Section {
+                Text(L10n.t("notifications.pendingCount", pending)).font(.footnote).foregroundStyle(.secondary)
+            }
+        }
+        .navigationTitle("notifications.title")
+        .task { await refresh() }
+    }
+
+    private func refresh() async {
+        status = await NotificationService.shared.authorizationStatus()
+        pending = await UNUserNotificationCenter.current().pendingNotificationRequests().count
+    }
+
+    private func optionalMinutes(_ key: LocalizedStringKey, _ value: Binding<Int?>, default d: Int) -> some View {
+        VStack(alignment: .leading) {
+            Toggle(key, isOn: Binding(get: { value.wrappedValue != nil }, set: { value.wrappedValue = $0 ? d : nil }))
+            if let v = value.wrappedValue {
+                Stepper(value: Binding(get: { v }, set: { value.wrappedValue = $0 }), in: 5...180, step: 5) {
+                    Text(L10n.t("notifications.minutes", v)).font(.footnote)
+                }
+            }
+        }
+    }
+}
+
+struct PrayerAlertDetail: View {
+    let prayer: Prayer
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        @Bindable var model = model
+        let binding = Binding<PrayerAlertPreference>(get: { model.settings.reminders[prayer] },
+                                                     set: { model.settings.reminders[prayer] = $0 })
+        Form {
+            Toggle("notifications.enabled", isOn: binding.enabled)
+            Section("notifications.sound") {
+                ForEach(AdhanLibrary.shared.all) { sound in
+                    Button {
+                        binding.wrappedValue.soundID = sound.id
+                        AdhanLibrary.shared.preview(sound)
+                    } label: {
+                        HStack {
+                            VStack(alignment: .leading) {
+                                Text(sound.displayName)
+                                if let license = sound.license { Text(license).font(.caption2).foregroundStyle(.secondary) }
+                            }
+                            Spacer()
+                            if binding.wrappedValue.soundID == sound.id { Image(systemName: "checkmark").foregroundStyle(Theme.accent) }
+                        }
+                    }
+                    .foregroundStyle(.primary)
+                    .accessibilityAddTraits(binding.wrappedValue.soundID == sound.id ? .isSelected : [])
+                }
+            }
+            Section {
+                Picker("notifications.preReminder", selection: Binding(get: { binding.wrappedValue.preReminderMinutes ?? 0 },
+                                                                       set: { binding.wrappedValue.preReminderMinutes = $0 == 0 ? nil : $0 })) {
+                    Text("common.off").tag(0)
+                    ForEach([5, 10, 15, 20, 30, 45, 60], id: \.self) { Text(L10n.t("notifications.minutes", $0)).tag($0) }
+                }
+            } footer: { Text("notifications.soundFooter") }
+        }
+        .navigationTitle(prayer.localizedName)
+        .onDisappear { AdhanLibrary.shared.stopPreview() }
+    }
+}

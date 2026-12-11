@@ -1,0 +1,25 @@
+{
+  "name": "mihrab-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mihrab content, config and assistant API on Cloudflare Workers, D1, R2 and KV.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrate:local": "wrangler d1 migrations apply mihrab --local",
+    "migrate:remote": "wrangler d1 migrations apply mihrab --remote",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-sqlite --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "keys": "node tools/generate_signing_key.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261201.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.0.0"
+  },
+  "engines": { "node": ">=22.5" }
+}

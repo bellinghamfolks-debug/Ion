@@ -1,0 +1,257 @@
+import SwiftUI
+import SwiftData
+import PrayerKit
+
+struct MoreView: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        List {
+            Section {
+                NavigationLink(value: Route.qibla) { Label("qibla.title", systemImage: "location.north.line") }
+                NavigationLink(value: Route.hijriCalendar) { Label("calendar.title", systemImage: "calendar") }
+                NavigationLink(value: Route.ramadan) { Label("ramadan.title", systemImage: "moon.stars") }
+                NavigationLink(value: Route.zakat) { Label("zakat.title", systemImage: "banknote") }
+                if model.remote.isEnabled("assistant") {
+                    NavigationLink(value: Route.assistant) { Label("assistant.title", systemImage: "sparkles") }
+                }
+            }
+            Section {
+                NavigationLink(value: Route.settings) { Label("settings.title", systemImage: "gearshape") }
+                NavigationLink(value: Route.notificationSettings) { Label("settings.notifications", systemImage: "bell") }
+                NavigationLink(value: Route.prayerSettings) { Label("settings.prayerCalculation", systemImage: "slider.horizontal.3") }
+            }
+            Section {
+                NavigationLink(value: Route.announcements) {
+                    Label("announcements.title", systemImage: "megaphone")
+                        .badge(model.remote.announcements.count)
+                }
+                NavigationLink(value: Route.sources) { Label("sources.title", systemImage: "books.vertical") }
+                NavigationLink { PrivacyView() } label: { Label("privacy.title", systemImage: "hand.raised") }
+                NavigationLink { HelpView() } label: { Label("help.title", systemImage: "questionmark.circle") }
+            }
+            Section {
+                LabeledContent("more.version", value: Bundle.main.versionString)
+            }
+        }
+        .navigationTitle("tab.more")
+    }
+}
+
+extension Bundle {
+    var versionString: String {
+        let v = infoDictionary?["CFBundleShortVersionString"] as? String ?? "-"
+        let b = infoDictionary?["CFBundleVersion"] as? String ?? "-"
+        return "\(v) (\(b))"
+    }
+}
+
+struct SettingsView: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.modelContext) private var context
+    @AppStorage(WorshipSchema.syncPreferenceKey) private var iCloudSync = false
+    @State private var diagnostics = DiagnosticsService.shared.isOptedIn
+    @State private var confirmErase = false
+    @State private var exportURL: URL?
+    @State private var restartNotice = false
+
+    var body: some View {
+        @Bindable var model = model
+        Form {
+            Section("settings.general") {
+                Picker("settings.language", selection: $model.language) {
+                    Text("settings.language.system").tag(AppLanguage.system)
+                    Text(verbatim: "العربية").tag(AppLanguage.arabic)
+                    Text(verbatim: "English").tag(AppLanguage.english)
+                }
+                .onChange(of: model.language) { _, _ in restartNotice = true }
+                if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(.secondary) }
+                Picker("settings.theme", selection: $model.theme) {
+                    ForEach(ThemePreference.allCases) { Text(L10n.t("theme.\($0.rawValue)")).tag($0) }
+                }
+                Picker("settings.numerals", selection: $model.settings.numerals) {
+                    ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
+                }
+                Picker("settings.clock", selection: $model.settings.use24HourClock) {
+                    Text("settings.clock.system").tag(Bool?.none)
+                    Text("settings.clock.12").tag(Bool?.some(false))
+                    Text("settings.clock.24").tag(Bool?.some(true))
+                }
+            }
+            Section("settings.location") {
+                LabeledContent("settings.currentLocation", value: model.settings.location?.name ?? L10n.t("common.notSet"))
+                NavigationLink { LocationPickerView { model.settings.location = $0 } } label: { Text("settings.changeLocation") }
+                Toggle("settings.travelMode", isOn: $model.settings.travelMode)
+                Text("settings.travelMode.footer").font(.caption).foregroundStyle(.secondary)
+            }
+            Section("settings.display") {
+                Toggle("settings.showImsak", isOn: $model.settings.showImsak)
+                Toggle("settings.showNight", isOn: $model.settings.showMidnightAndLastThird)
+                Toggle("settings.liveActivity", isOn: $model.liveActivityEnabled)
+            }
+            Section("settings.accessibility") {
+                Toggle("settings.haptics", isOn: $model.hapticsEnabled)
+                Toggle("settings.spokenCountdown", isOn: $model.spokenCountdown)
+                Text("settings.accessibility.footer").font(.caption).foregroundStyle(.secondary)
+            }
+            Section {
+                Toggle("settings.worshipTracking", isOn: $model.worshipTrackingEnabled)
+                Toggle("settings.iCloudSync", isOn: $iCloudSync)
+                    .onChange(of: iCloudSync) { _, _ in restartNotice = true }
+            } header: { Text("settings.data") } footer: { Text("settings.iCloudSync.footer") }
+            Section {
+                Toggle("settings.diagnostics", isOn: $diagnostics)
+                    .onChange(of: diagnostics) { _, v in DiagnosticsService.shared.isOptedIn = v }
+            } footer: { Text("settings.diagnostics.footer") }
+            Section("settings.yourData") {
+                Button { exportURL = DataExporter(context: context).export() } label: { Label("settings.export", systemImage: "square.and.arrow.up") }
+                if let exportURL {
+                    ShareLink(item: exportURL) { Label("settings.shareExport", systemImage: "doc") }
+                }
+                Button(role: .destructive) { confirmErase = true } label: { Label("settings.erase", systemImage: "trash") }
+            }
+        }
+        .navigationTitle("settings.title")
+        .confirmationDialog("settings.erase.confirm", isPresented: $confirmErase, titleVisibility: .visible) {
+            Button("settings.erase.action", role: .destructive) {
+                model.eraseAllData(modelContext: ModelContextProvider(context: context))
+            }
+        } message: { Text("settings.erase.message") }
+    }
+}
+
+/// Exports the user's private logs as JSON (data portability).
+struct DataExporter {
+    let context: ModelContext
+
+    func export() -> URL? {
+        struct Dump: Encodable {
+            var prayers: [[String: String]] = []
+            var voluntary: [[String: String]] = []
+            var fasts: [[String: String]] = []
+            var quranSessions: [[String: String]] = []
+            var bookmarks: [[String: String]] = []
+            var khatmas: [[String: String]] = []
+            var dhikr: [[String: String]] = []
+            var exportedAt = ISO8601DateFormatter().string(from: Date())
+        }
+        var d = Dump()
+        let iso = ISO8601DateFormatter()
+        d.prayers = ((try? context.fetch(FetchDescriptor<PrayerLog>())) ?? []).map {
+            ["day": $0.dayKey, "prayer": $0.prayer, "status": $0.statusRaw, "congregation": "\($0.inCongregation)"]
+        }
+        d.voluntary = ((try? context.fetch(FetchDescriptor<VoluntaryLog>())) ?? []).map {
+            ["day": $0.dayKey, "kind": $0.kindRaw, "rakahs": "\($0.rakahs)"]
+        }
+        d.fasts = ((try? context.fetch(FetchDescriptor<FastLog>())) ?? []).map {
+            ["day": $0.dayKey, "kind": $0.kindRaw, "completed": "\($0.completed)"]
+        }
+        d.quranSessions = ((try? context.fetch(FetchDescriptor<QuranSession>())) ?? []).map {
+            ["day": $0.dayKey, "pages": "\($0.pagesRead)", "seconds": "\($0.seconds)"]
+        }
+        d.bookmarks = ((try? context.fetch(FetchDescriptor<QuranBookmark>())) ?? []).map {
+            ["surah": "\($0.surah)", "ayah": "\($0.ayah)", "note": $0.note, "created": iso.string(from: $0.createdAt)]
+        }
+        d.khatmas = ((try? context.fetch(FetchDescriptor<KhatmaPlan>())) ?? []).map {
+            ["title": $0.title, "start": iso.string(from: $0.startDate), "days": "\($0.targetDays)", "currentPage": "\($0.currentPage)"]
+        }
+        d.dhikr = ((try? context.fetch(FetchDescriptor<DhikrLog>())) ?? []).map {
+            ["day": $0.dayKey, "id": $0.dhikrID, "count": "\($0.count)"]
+        }
+        let encoder = JSONEncoder(); encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+        guard let data = try? encoder.encode(d) else { return nil }
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("mihrab-export.json")
+        do { try data.write(to: url, options: .atomic); return url } catch { return nil }
+    }
+}
+
+struct SourcesView: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        List {
+            Section { Text("sources.intro").font(.footnote) }
+            if let sources = model.content.quran?.sources(), !sources.isEmpty {
+                Section("sources.database") {
+                    ForEach(sources) { s in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(s.name).font(.headline)
+                            Text(L10n.t("sources.versionRetrieved", s.version, s.retrievedAt)).font(.caption).foregroundStyle(.secondary)
+                            Text(s.license).font(.caption)
+                            if let url = URL(string: s.url) { Link(s.url, destination: url).font(.caption) }
+                        }
+                    }
+                }
+            }
+            Section("sources.other") {
+                SourceRow(name: "sources.adhkar.name", detail: "sources.adhkar.detail")
+                SourceRow(name: "sources.translations.name", detail: "sources.translations.detail", url: "https://quranenc.com")
+                SourceRow(name: "sources.hadith.name", detail: "sources.hadith.detail", url: "https://hadeethenc.com")
+                SourceRow(name: "sources.recitations.name", detail: "sources.recitations.detail")
+                SourceRow(name: "sources.font.name", detail: "sources.font.detail")
+                SourceRow(name: "sources.prayer.name", detail: "sources.prayer.detail")
+                SourceRow(name: "sources.cities.name", detail: "sources.cities.detail")
+            }
+            Section {
+                Text(L10n.t("sources.contentVersion", model.content.quran?.metadata("content_version") ?? "-")).font(.caption)
+                Text("sources.reportError").font(.caption)
+            }
+        }
+        .navigationTitle("sources.title")
+    }
+}
+
+private struct SourceRow: View {
+    let name: LocalizedStringKey
+    let detail: LocalizedStringKey
+    var url: String?
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(name).font(.headline)
+            Text(detail).font(.caption).foregroundStyle(.secondary)
+            if let url, let u = URL(string: url) { Link(url, destination: u).font(.caption) }
+        }
+    }
+}
+
+struct AnnouncementsView: View {
+    @Environment(AppModel.self) private var model
+    var body: some View {
+        List {
+            if model.remote.announcements.isEmpty {
+                MessageStateView(systemImage: "megaphone", title: "announcements.empty", message: "announcements.emptyBody")
+            }
+            ForEach(model.remote.announcements) { a in
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(a.title).font(.headline)
+                    Text(a.body)
+                    Text(a.publishedAt, style: .date).font(.caption).foregroundStyle(.secondary)
+                }
+            }
+        }
+        .navigationTitle("announcements.title")
+        .refreshable { await model.remote.refresh() }
+    }
+}
+
+struct PrivacyView: View {
+    var body: some View {
+        List {
+            ForEach(["privacy.p1", "privacy.p2", "privacy.p3", "privacy.p4", "privacy.p5", "privacy.p6"], id: \.self) { key in
+                Text(LocalizedStringKey(key))
+            }
+        }
+        .navigationTitle("privacy.title")
+    }
+}
+
+struct HelpView: View {
+    var body: some View {
+        List {
+            ForEach(["help.q1", "help.q2", "help.q3", "help.q4", "help.q5", "help.q6"], id: \.self) { key in
+                DisclosureGroup(LocalizedStringKey(key)) { Text(LocalizedStringKey(key + ".a")).font(.callout) }
+            }
+        }
+        .navigationTitle("help.title")
+    }
+}

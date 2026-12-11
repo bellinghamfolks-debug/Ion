@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>لوحة إدارة محراب</title>
+  <link rel="stylesheet" href="/admin/style.css">
+  <script src="/admin/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <h1>لوحة إدارة محراب</h1>
+    <div id="who" class="who" aria-live="polite">جارٍ التحقق من الدخول…</div>
+  </header>
+  <nav class="tabs" role="tablist" aria-label="أقسام اللوحة">
+    <button role="tab" data-tab="content" aria-selected="true">المحتوى</button>
+    <button role="tab" data-tab="config">الإعدادات والميزات</button>
+    <button role="tab" data-tab="announcements">الإعلانات</button>
+    <button role="tab" data-tab="users">المشرفون</button>
+    <button role="tab" data-tab="audit">سجل التدقيق</button>
+    <button role="tab" data-tab="diagnostics">التشخيص</button>
+    <button role="tab" data-tab="usage">الاستخدام</button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <main>
+    <section id="tab-content" class="panel">
+      <h2>عناصر المحتوى</h2>
+      <p class="hint">كل نسخة تمر بالمراحل: مسودة ← مراجعة ← معتمدة ← منشورة. يراجعها شخص غير الذي رفعها، وعند النشر يُوقَّع بيان المحتوى الذي يتحقق منه التطبيق.</p>
+      <table class="grid"><thead><tr><th>المفتاح</th><th>العنوان</th><th>النوع</th><th>المنشور</th><th>بانتظار المراجعة</th><th></th></tr></thead><tbody id="items"></tbody></table>
+      <details class="card" data-needs="content.write">
+        <summary>إضافة عنصر محتوى</summary>
+        <form id="item-form" class="form">
+          <label>المفتاح (مثل adhkar.json أو quran.sqlite)<input name="key" required pattern="[a-z0-9][a-z0-9._/-]{0,120}" dir="ltr"></label>
+          <label>النوع<select name="kind"><option value="json">JSON</option><option value="database">قاعدة بيانات SQLite</option><option value="sound">صوت</option></select></label>
+          <label>العنوان<input name="title" required maxlength="200"></label>
+          <label>الترخيص والمصدر<input name="license" maxlength="500"></label>
+          <label>رابط المصدر<input name="sourceUrl" type="url" maxlength="500" dir="ltr"></label>
+          <button type="submit">إضافة</button>
+        </form>
+      </details>
+      <div id="versions" class="card" hidden>
+        <h3 id="versions-title"></h3>
+        <form id="upload-form" class="form inline" data-needs="content.write">
+          <label>الملف<input type="file" name="file" required></label>
+          <label>رقم النسخة (اختياري)<input name="version" inputmode="numeric" pattern="\d+" dir="ltr"></label>
+          <label>ملاحظات<input name="notes" maxlength="500"></label>
+          <button type="submit">رفع كمسودة</button>
+        </form>
+        <table class="grid"><thead><tr><th>النسخة</th><th>الحالة</th><th>الحجم</th><th>SHA-256</th><th>رفعها</th><th>المراجعة</th><th>الإجراءات</th></tr></thead><tbody id="version-rows"></tbody></table>
+      </div>
+      <h3>بيانات المحتوى الموقّعة</h3>
+      <div class="row"><button id="rebuild" data-needs="content.publish" class="secondary">إعادة توقيع البيان</button></div>
+      <table class="grid"><thead><tr><th>نسخة البيان</th><th>المفتاح</th><th>بواسطة</th><th>التاريخ</th></tr></thead><tbody id="manifests"></tbody></table>
+    </section>
+
+    <section id="tab-config" class="panel" hidden>
+      <h2>الميزات والإعدادات البعيدة</h2>
+      <p class="hint">يقرأ التطبيق هذه القيم من ‎/v1/config‎ ويخزنها مؤقتًا. ميزة المساعد اسمها <code>assistant</code>.</p>
+      <div class="row"><span>نسخة الإعدادات الحالية: <strong id="config-version">–</strong></span></div>
+      <h3>الميزات</h3>
+      <table class="grid"><thead><tr><th>المفتاح</th><th>مفعّلة</th><th>نسبة الإطلاق</th><th>أقل نسخة</th><th>الوصف</th><th></th></tr></thead><tbody id="flags"></tbody></table>
+      <form id="flag-form" class="form inline" data-needs="config.write">
+        <label>المفتاح<input name="key" required pattern="[a-zA-Z0-9_.\-]{1,64}" dir="ltr"></label>
+        <label class="check"><input type="checkbox" name="enabled"> مفعّلة</label>
+        <label>النسبة %<input name="rolloutPercent" type="number" min="0" max="100" value="100"></label>
+        <label>أقل نسخة للتطبيق<input name="minAppVersion" pattern="\d+(\.\d+){0,3}" dir="ltr"></label>
+        <label>الوصف<input name="description" maxlength="500"></label>
+        <button type="submit">حفظ الميزة</button>
+      </form>
+      <h3>القيم</h3>
+      <table class="grid"><thead><tr><th>المفتاح</th><th>القيمة</th><th>آخر تعديل</th><th></th></tr></thead><tbody id="values"></tbody></table>
+      <form id="value-form" class="form inline" data-needs="config.write">
+        <label>المفتاح<input name="key" required pattern="[a-zA-Z0-9_.\-]{1,64}" dir="ltr"></label>
+        <label>القيمة<input name="value" maxlength="4000"></label>
+        <button type="submit">حفظ القيمة</button>
+      </form>
+      <h3>أقل نسخة مدعومة</h3>
+      <form id="minversion-form" class="form inline" data-needs="config.write">
+        <label>النسخة (اتركها فارغة لإلغائها)<input name="minSupportedVersion" pattern="\d+(\.\d+){0,3}" dir="ltr"></label>
+        <button type="submit">حفظ</button>
+      </form>
+    </section>
+
+    <section id="tab-announcements" class="panel" hidden>
+      <h2>الإعلانات</h2>
+      <table class="grid"><thead><tr><th>العنوان</th><th>الحالة</th><th>نُشر</th><th>ينتهي</th><th></th></tr></thead><tbody id="announcements"></tbody></table>
+      <details class="card" data-needs="announcements.write">
+        <summary id="ann-summary">إعلان جديد</summary>
+        <form id="ann-form" class="form">
+          <input type="hidden" name="id">
+          <label>العنوان بالعربية<input name="titleAr" required maxlength="200"></label>
+          <label>العنوان بالإنجليزية<input name="titleEn" required maxlength="200" dir="ltr"></label>
+          <label>النص بالعربية<textarea name="bodyAr" required maxlength="4000" rows="4"></textarea></label>
+          <label>النص بالإنجليزية<textarea name="bodyEn" required maxlength="4000" rows="4" dir="ltr"></textarea></label>
+          <label>ينتهي في (اختياري)<input name="expiresAt" type="datetime-local"></label>
+          <button type="submit">حفظ كمسودة</button>
+        </form>
+      </details>
+    </section>
+
+    <section id="tab-users" class="panel" hidden>
+      <h2>المشرفون والصلاحيات</h2>
+      <p class="hint">المالك: كل شيء. المحرر: رفع المحتوى وكتابة الإعلانات. المراجع: مراجعة المحتوى ونشره ونشر الإعلانات وقراءة السجل. المطّلع: قراءة فقط.</p>
+      <table class="grid"><thead><tr><th>البريد</th><th>الاسم</th><th>الدور</th><th>الحالة</th><th>أضافه</th></tr></thead><tbody id="users"></tbody></table>
+      <form id="user-form" class="form inline" data-needs="users.write">
+        <label>البريد<input name="email" type="email" required dir="ltr"></label>
+        <label>الاسم<input name="displayName" maxlength="120"></label>
+        <label>الدور<select name="role"><option value="viewer">مطّلع</option><option value="editor">محرر</option><option value="reviewer">مراجع</option><option value="owner">مالك</option></select></label>
+        <label class="check"><input type="checkbox" name="disabled"> موقوف</label>
+        <button type="submit">حفظ</button>
+      </form>
+    </section>
+
+    <section id="tab-audit" class="panel" hidden>
+      <h2>سجل التدقيق</h2>
+      <table class="grid"><thead><tr><th>الوقت</th><th>المشرف</th><th>الدور</th><th>الإجراء</th><th>الهدف</th><th>التفاصيل</th></tr></thead><tbody id="audit"></tbody></table>
+      <div class="row"><button id="audit-more" class="secondary">الأقدم</button></div>
+    </section>
+
+    <section id="tab-diagnostics" class="panel" hidden>
+      <h2>تقارير التشخيص</h2>
+      <p class="hint">تقارير أعطال وأداء يرسلها التطبيق فقط لمن فعّل المشاركة، بلا أي معرّف شخصي، وتُحذف بعد 90 يومًا.</p>
+      <table class="grid"><thead><tr><th>الوقت</th><th>النسخة</th><th>النظام</th><th>النوع</th><th>التقرير</th></tr></thead><tbody id="diagnostics"></tbody></table>
+    </section>
+
+    <section id="tab-usage" class="panel" hidden>
+      <h2>الاستخدام خلال 30 يومًا</h2>
+      <p class="hint">عدّادات يومية مجمّعة بلا معرّفات مستخدمين.</p>
+      <table class="grid"><thead><tr><th>اليوم</th><th>المقياس</th><th>العدد</th></tr></thead><tbody id="usage"></tbody></table>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Mihrab";
+"NSLocationWhenInUseUsageDescription" = "Mihrab uses your location to calculate prayer times and the Qibla direction on your device only. It is never sent to a server.";
+"NSMotionUsageDescription" = "Mihrab uses motion sensors to steady the compass and detect magnetic interference on the Qibla screen.";

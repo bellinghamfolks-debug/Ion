@@ -1,0 +1,111 @@
+notifications.title	التنبيهات	Notifications
+notifications.denied	التنبيهات متوقفة لهذا التطبيق في إعدادات الجهاز.	Notifications are turned off for this app in Settings.
+notifications.openSettings	فتح الإعدادات	Open Settings
+notifications.prayers	الصلوات	Prayers
+notifications.iosLimit	يسمح iOS بـ 64 تنبيهًا مجدولًا كحد أقصى، لذلك نجدول الأيام القادمة ونحدّثها كلما فتحت التطبيق. صوت التنبيه لا يتجاوز 30 ثانية.	iOS allows at most 64 scheduled notifications, so the coming days are scheduled and refreshed whenever you open the app. Alert sounds are limited to 30 seconds.
+notifications.worship	العبادات	Worship
+notifications.jumuah	تذكير الجمعة	Friday reminder
+notifications.kahf	قراءة سورة الكهف يوم الجمعة	Surat al-Kahf on Friday
+notifications.morningAdhkar	أذكار الصباح	Morning adhkar
+notifications.eveningAdhkar	أذكار المساء	Evening adhkar
+notifications.lastThird	الثلث الأخير من الليل	Last third of the night
+notifications.recommendedFasts	الأيام المستحب صيامها	Recommended fasting days
+notifications.mondayThursday	صيام الاثنين والخميس	Monday and Thursday fasts
+notifications.ramadan	رمضان	Ramadan
+notifications.suhoor	السحور	Suhoor
+notifications.taraweeh	التراويح	Taraweeh
+notifications.qadr	ليالي الوتر في العشر الأواخر	Odd nights of the last ten
+notifications.minutes	%ld دقيقة	%ld min
+notifications.pendingCount	التنبيهات المجدولة حاليًا: %ld	Currently scheduled: %ld
+notifications.enabled	مفعّل	On
+notifications.sound	الصوت	Sound
+notifications.soundFooter	لا نضمّن تسجيلات أذان لم نتحقق من ترخيصها. يمكن إضافة أصوات مرخّصة لاحقًا من الخادم.	Adhan recordings without a verified license aren't included. Licensed sounds can be added later from the server.
+notifications.preReminder	تذكير قبل الوقت	Reminder before
+notif.adhan.title	حان وقت صلاة %@	It's time for %@
+notif.adhan.body	%@ · %@	%@ · %@
+notif.sunrise.title	الشروق	Sunrise
+notif.sunrise.body	انتهى وقت الفجر.	The time for Fajr has ended.
+notif.pre.title	%@ قريبًا	%@ soon
+notif.pre.body	بعد %ld دقيقة	In %ld minutes
+notif.jumuah.title	يوم الجمعة	Friday
+notif.jumuah.body	تذكير بصلاة الجمعة والتبكير إليها.	A reminder for Jumu'ah prayer.
+notif.kahf.title	سورة الكهف	Surat al-Kahf
+notif.kahf.body	تذكير بقراءة سورة الكهف يوم الجمعة.	A reminder to read Surat al-Kahf today.
+notif.morning.title	أذكار الصباح	Morning adhkar
+notif.morning.body	أذكار الصباح جاهزة لك.	Your morning adhkar are ready.
+notif.evening.title	أذكار المساء	Evening adhkar
+notif.evening.body	أذكار المساء جاهزة لك.	Your evening adhkar are ready.
+notif.suhoor.title	السحور	Suhoor
+notif.suhoor.body	ينتهي وقت السحور بعد %ld دقيقة.	Suhoor ends in %ld minutes.
+notif.taraweeh.title	التراويح	Taraweeh
+notif.taraweeh.body	تذكير بصلاة التراويح.	A reminder for Taraweeh.
+notif.lastThird.title	الثلث الأخير	Last third of the night
+notif.lastThird.body	بدأ الثلث الأخير من الليل.	The last third of the night has begun.
+notif.fast.title	صيام الغد	Fasting tomorrow
+notif.fast.body	غدًا %@.	Tomorrow is %@.
+notif.fast.mondayThursday	غدًا يوم يُستحب صيامه.	Tomorrow is a recommended fasting day.
+notif.qadr.title	ليلة وتر	An odd night
+notif.qadr.body	الليلة من ليالي الوتر في العشر الأواخر.	Tonight is one of the odd nights of the last ten.
+notif.refresh.title	افتح محراب لتحديث التنبيهات	Open Mihrab to refresh alerts
+notif.refresh.body	انتهت التنبيهات المجدولة. افتح التطبيق لجدولة الأيام القادمة.	Scheduled alerts have run out. Open the app to schedule the coming days.
+sound.system	نغمة النظام	System sound
+sound.chime	نغمة محراب	Mihrab chime
+sound.silent	بدون صوت	Silent
+qibla.title	القبلة	Qibla
+qibla.compass	بوصلة القبلة	Qibla compass
+qibla.aligned	أنت متجه إلى القبلة	You're facing the Qibla
+qibla.turnRight	استدر يمينًا %ld درجة	Turn right %ld degrees
+qibla.turnLeft	استدر يسارًا %ld درجة	Turn left %ld degrees
+qibla.turnDegrees	استدر %ld درجة	Turn %ld degrees
+qibla.bearing	الاتجاه من الشمال	Bearing from north
+qibla.bearingFromNorth	القبلة على %ld° من الشمال	The Qibla is %ld° from north
+qibla.degrees	%.1f°	%.1f°
+qibla.distance	المسافة إلى الكعبة	Distance to the Kaaba
+qibla.north	الشمال	North
+qibla.trueNorth	الشمال الجغرافي	True north
+qibla.magneticNorth	الشمال المغناطيسي	Magnetic north
+qibla.audioGuidance	إرشاد صوتي	Audio guidance
+qibla.tips	أمسك الجهاز مستويًا وابتعد عن المعادن والمغناطيس والأجهزة الكهربائية.	Hold the device flat, away from metal, magnets and electronics.
+qibla.interference	يوجد تشويش مغناطيسي قريب، فقد تكون القراءة غير دقيقة.	Magnetic interference nearby; the reading may be inaccurate.
+qibla.calibrate	حرّك الجهاز على شكل الرقم 8 لمعايرة البوصلة.	Move the device in a figure 8 to calibrate the compass.
+qibla.noCompass.title	لا توجد بوصلة	No compass
+qibla.noCompass.body	هذا الجهاز لا يدعم البوصلة. اتجاه القبلة موضح بالدرجات من الشمال.	This device has no compass. The Qibla bearing is shown in degrees from north.
+calendar.title	التقويم الهجري	Hijri calendar
+calendar.previousMonth	الشهر السابق	Previous month
+calendar.nextMonth	الشهر التالي	Next month
+calendar.occasions	المناسبات	Occasions
+calendar.today	اليوم	today
+calendar.adjustmentNote	التواريخ محسوبة بتقويم أم القرى، وقد تختلف يومًا عن الإعلان الرسمي في بلدك.	Dates follow the Umm al-Qura calendar and may differ by a day from your country's announcement.
+calendar.adjust	تعديل التاريخ الهجري	Adjust the Hijri date
+calendar.type	نوع التاريخ	Date type
+calendar.gregorian	ميلادي	Gregorian
+calendar.hijri	هجري	Hijri
+ramadan.title	رمضان	Ramadan
+ramadan.day	اليوم %ld من رمضان	Day %ld of Ramadan
+ramadan.dayOf	اليوم %ld من %ld	Day %ld of %ld
+ramadan.iftarAt	الإفطار %@	Iftar %@
+ramadan.imsakAt	الإمساك %@	Imsak %@
+ramadan.open	لوحة رمضان	Ramadan dashboard
+ramadan.suhoorEnds	نهاية السحور	Suhoor ends
+ramadan.iftar	الإفطار	Iftar
+ramadan.untilSuhoorEnds	حتى نهاية السحور	Until suhoor ends
+ramadan.untilIftar	حتى الإفطار	Until iftar
+ramadan.today	اليوم	Today
+ramadan.fastingToday	صائم اليوم	Fasting today
+ramadan.oddNightTonight	الليلة من ليالي الوتر	Tonight is an odd night
+ramadan.countdownTitle	رمضان القادم	Next Ramadan
+ramadan.daysUntil	بعد %ld يوم	In %ld days
+ramadan.dateNote	التاريخ تقديري حسب أم القرى، والمعتمد إعلان رؤية الهلال.	The date is estimated from Umm al-Qura; the official moon sighting decides.
+ramadan.timetable	إمساكية رمضان	Ramadan timetable
+ramadan.rowA11y	اليوم %ld: الإمساك %@، الفجر %@، المغرب %@	Day %ld: Imsak %@, Fajr %@, Maghrib %@
+ramadan.tools	أدوات رمضان	Ramadan tools
+ramadan.khatma	ختمة رمضان	Ramadan khatma
+ramadan.duas	أدعية الصيام	Fasting duas
+ramadan.lastTen	العشر الأواخر	The last ten nights
+ramadan.lastTen.body	ليلة القدر في العشر الأواخر من رمضان، وأرجاها ليالي الوتر. يبدأ كل ليل من غروب الشمس في اليوم السابق.	Laylat al-Qadr is in the last ten nights of Ramadan, most likely an odd night. Each night begins at sunset on the previous day.
+ramadan.oddNights	ليالي الوتر	Odd nights
+ramadan.nightNumber	ليلة %ld	Night %ld
+ramadan.qadrDua	دعاء ليلة القدر	Dua for Laylat al-Qadr
+ramadan.qadrSource	«اللهم إنك عفو تحب العفو فاعف عني» رواه الترمذي وابن ماجه.	"O Allah, You are pardoning and love to pardon, so pardon me." Reported by al-Tirmidhi and Ibn Majah.
+ramadan.eid	العيد	Eid
+ramadan.eidNote	موعد العيد تقديري، والمعتمد إعلان رؤية هلال شوال.	The Eid date is estimated; the Shawwal moon sighting decides.

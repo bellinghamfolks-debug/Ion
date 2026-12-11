@@ -1,0 +1,113 @@
+import SwiftUI
+import PrayerKit
+
+/// Hijri month grid with the matching Gregorian dates and the month's occasions.
+struct HijriCalendarView: View {
+    @Environment(AppModel.self) private var model
+    @State private var year = 0
+    @State private var month = 0
+
+    var body: some View {
+        let cal = model.settings.hijriCalendar
+        let days = year > 0 ? cal.days(ofHijriYear: year, month: month) : []
+        let occasions = year > 0 ? IslamicOccasions.occasions(inHijriYear: year, calendar: cal).filter { $0.hijri.month == month } : []
+        ScrollView {
+            VStack(spacing: Theme.spacing) {
+                HStack {
+                    Button { step(-1) } label: { Image(systemName: "chevron.backward") }
+                        .accessibilityLabel(Text("calendar.previousMonth"))
+                    Spacer()
+                    VStack {
+                        Text(verbatim: "\(HijriCalendar.monthName(month, arabic: L10n.isArabic)) \(TimeText.number(year, settings: model.settings))")
+                            .font(.title2.bold())
+                        if let f = days.first?.civil, let l = days.last?.civil {
+                            Text(verbatim: "\(gregorian(f, style: .medium)) – \(gregorian(l, style: .medium))")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                    }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityAddTraits(.isHeader)
+                    Spacer()
+                    Button { step(1) } label: { Image(systemName: "chevron.forward") }
+                        .accessibilityLabel(Text("calendar.nextMonth"))
+                }
+                .font(.title3)
+
+                grid(days: days, occasions: occasions)
+
+                if !occasions.isEmpty {
+                    Card {
+                        SectionTitle(key: "calendar.occasions", systemImage: "star")
+                        ForEach(occasions) { o in
+                            HStack {
+                                Text(L10n.t("occasion.\(o.kind.rawValue)"))
+                                Spacer()
+                                Text(gregorian(o.civil, style: .medium)).foregroundStyle(.secondary)
+                            }
+                            .accessibilityElement(children: .combine)
+                        }
+                    }
+                }
+                Card {
+                    Text("calendar.adjustmentNote").font(.footnote).foregroundStyle(.secondary)
+                    NavigationLink(value: Route.prayerSettings) { Text("calendar.adjust") }
+                }
+            }
+            .padding()
+        }
+        .navigationTitle("calendar.title")
+        .onAppear {
+            if year == 0 { let h = model.hijriToday; year = h.year; month = h.month }
+        }
+    }
+
+    private func grid(days: [(hijri: HijriDate, civil: CivilDate)], occasions: [IslamicOccasion]) -> some View {
+        let columns = Array(repeating: GridItem(.flexible(), spacing: 4), count: 7)
+        let firstWeekday = days.first.map { weekday($0.civil) } ?? 1
+        let blanks = (firstWeekday - Calendar.current.firstWeekday + 7) % 7
+        let today = model.today
+        return LazyVGrid(columns: columns, spacing: 6) {
+            ForEach(0..<7, id: \.self) { i in
+                Text(weekdaySymbol((Calendar.current.firstWeekday - 1 + i) % 7))
+                    .font(.caption.bold()).foregroundStyle(.secondary)
+                    .accessibilityHidden(true)
+            }
+            ForEach(0..<blanks, id: \.self) { _ in Color.clear.frame(height: 44).accessibilityHidden(true) }
+            ForEach(days.indices, id: \.self) { i in
+                let d = days[i]
+                let isToday = d.civil == today
+                let marked = occasions.contains { $0.civil == d.civil }
+                VStack(spacing: 2) {
+                    Text(TimeText.number(d.hijri.day, settings: model.settings)).font(.body.bold())
+                    Text(TimeText.number(d.civil.day, settings: model.settings)).font(.caption2).foregroundStyle(.secondary)
+                }
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .background(isToday ? Theme.accent.opacity(0.25) : marked ? Theme.gold.opacity(0.18) : Color.clear,
+                            in: RoundedRectangle(cornerRadius: 8))
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(Text(verbatim: "\(TimeText.hijri(d.hijri, settings: model.settings)), \(gregorian(d.civil, style: .full))"
+                                         + (isToday ? ", " + L10n.t("calendar.today") : "")))
+            }
+        }
+    }
+
+    private func step(_ delta: Int) {
+        month += delta
+        if month < 1 { month = 12; year -= 1 }
+        if month > 12 { month = 1; year += 1 }
+    }
+
+    private func weekday(_ c: CivilDate) -> Int {
+        var cal = Calendar(identifier: .gregorian); cal.timeZone = .gmt
+        return cal.component(.weekday, from: c.startDate(in: .gmt))
+    }
+
+    private func weekdaySymbol(_ index0: Int) -> String {
+        let f = DateFormatter(); f.locale = TimeText.locale(for: model.settings)
+        return f.veryShortWeekdaySymbols[index0]
+    }
+
+    private func gregorian(_ c: CivilDate, style: DateFormatter.Style) -> String {
+        TimeText.gregorianDate(c.startDate(in: .gmt), zone: .gmt, settings: model.settings, style: style)
+    }
+}

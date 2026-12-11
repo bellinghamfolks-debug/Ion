@@ -1,0 +1,133 @@
+announcements.title	الإعلانات	Announcements
+announcements.empty	لا توجد إعلانات	No announcements
+announcements.emptyBody	ستظهر هنا أخبار التطبيق والتحديثات المهمة.	App news and important updates will appear here.
+assistant.title	المساعد	Assistant
+assistant.disclaimer	المساعد يشرح ويقرّب المعنى، وليس مفتيًا. الآيات تُتحقَّق من مصحف التطبيق، والأحاديث تُعرض فقط إن وُجدت في مصدر موثّق. للفتوى راجع أهل العلم.	The assistant explains and summarizes; it doesn't issue fatwas. Verses are checked against the app's Mushaf, and hadith are shown only when found in a verified source. For rulings, ask a qualified scholar.
+assistant.placeholder	اكتب سؤالك	Type your question
+assistant.send	إرسال	Send
+assistant.clear	مسح المحادثة	Clear conversation
+assistant.generatedLabel	شرح مولَّد آليًا	AI-generated explanation
+assistant.verifiedSource	مُتحقَّق منه	Verified
+assistant.unverifiedSource	لم يُتحقَّق منه، فلا يُعتمد عليه	Not verified, don't rely on it
+assistant.grade	الدرجة: %@	Grade: %@
+assistant.openInMushaf	فتح في المصحف	Open in the Mushaf
+assistant.referToScholar	هذا السؤال يحتاج إلى عالم مختص. يُستحسن سؤال أهل العلم مباشرة.	This question needs a qualified scholar. It's best to ask one directly.
+assistant.error	تعذّر الوصول إلى المساعد. حاول مرة أخرى.	Couldn't reach the assistant. Try again.
+assistant.rateLimited	وصلت إلى حد الأسئلة مؤقتًا. حاول بعد قليل.	You've reached the question limit for now. Try again shortly.
+assistant.unavailable.title	المساعد غير متاح الآن	The assistant isn't available right now
+assistant.unavailable.body	بقية التطبيق يعمل بالكامل دون المساعد.	The rest of the app works fully without it.
+help.title	المساعدة	Help
+help.q1	لماذا يختلف وقت الصلاة عن مسجد حيّي؟	Why do the times differ from my local mosque?
+help.q1.a	تختلف طرق الحساب وزوايا الفجر والعشاء بين الجهات. اختر طريقة جهتك من إعدادات المواقيت، ويمكنك تعديل كل صلاة بالدقائق.	Authorities use different methods and Fajr and Isha angles. Pick your local method in prayer settings, and adjust each prayer by minutes if needed.
+help.q2	لماذا لا يُشغَّل الأذان كاملًا؟	Why doesn't the full adhan play?
+help.q2.a	يسمح نظام iOS بصوت تنبيه لا يتجاوز 30 ثانية. يعمل الأذان الكامل عند فتح التطبيق، والتنبيه القصير عند إغلاقه.	iOS limits notification sounds to 30 seconds. The full adhan plays inside the app; a short sound plays when it's closed.
+help.q3	لماذا توقفت التنبيهات؟	Why did notifications stop?
+help.q3.a	يسمح iOS بعدد محدود من التنبيهات المجدولة، لذلك نجدولها لأيام قادمة فقط. افتح التطبيق مرة كل بضعة أيام لتتجدد.	iOS allows a limited number of scheduled notifications, so they're planned a few days ahead. Open the app every few days to renew them.
+help.q4	البوصلة غير دقيقة، ماذا أفعل؟	The compass seems wrong. What can I do?
+help.q4.a	ابتعد عن المعادن والمغناطيس وغطاء الجوال المغناطيسي، ثم حرّك الجوال على شكل رقم 8 للمعايرة.	Move away from metal, magnets and magnetic cases, then move the phone in a figure 8 to calibrate.
+help.q5	هل يعمل التطبيق دون إنترنت؟	Does the app work offline?
+help.q5.a	نعم. المواقيت والقبلة والمصحف والأذكار تعمل دون اتصال. التلاوات والتراجم تعمل دون اتصال بعد تنزيلها.	Yes. Prayer times, Qibla, the Quran text and adhkar work offline. Recitations and translations work offline after you download them.
+help.q6	أين تُحفظ بياناتي؟	Where is my data stored?
+help.q6.a	على جهازك فقط، ومع iCloud الخاص بك إن فعّلت المزامنة. لا نبيع البيانات ولا نتتبعك.	Only on your device, and in your own iCloud if you turn on sync. Nothing is sold and you aren't tracked.
+privacy.title	الخصوصية	Privacy
+privacy.p1	موقعك يُستخدم على جهازك لحساب المواقيت والقبلة ولا يُرسل إلى خوادمنا.	Your location is used on your device to compute prayer times and Qibla and isn't sent to our servers.
+privacy.p2	متابعة العبادات اختيارية، وتبقى على جهازك وفي iCloud الخاص بك فقط.	Worship tracking is optional and stays on your device and in your own iCloud.
+privacy.p3	لا إعلانات ولا متتبعات ولا بيع للبيانات.	No ads, no trackers, no selling of data.
+privacy.p4	تقارير الأعطال اختيارية ولا تحوي بيانات شخصية.	Crash reports are optional and contain no personal data.
+privacy.p5	أسئلة المساعد تُرسل لمعالجتها دون اسمك أو موقعك، ولا تُحفظ مرتبطة بك.	Assistant questions are sent for processing without your name or location and aren't stored against you.
+privacy.p6	يمكنك تصدير بياناتك أو حذفها كلها من الإعدادات في أي وقت.	You can export or erase all your data from Settings at any time.
+more.version	الإصدار	Version
+sources.title	المصادر والتراخيص	Sources and licenses
+sources.intro	كل نص ديني في التطبيق منقول من مصدر معلن، دون تأليف أو تعديل.	Every religious text in the app comes from a named source, without being written or altered by us.
+sources.database	قاعدة المحتوى	Content database
+sources.versionRetrieved	الإصدار %@ · جُلب في %@	Version %@ · retrieved %@
+sources.contentVersion	إصدار المحتوى: %@	Content version: %@
+sources.other	مصادر أخرى	Other sources
+sources.translations.name	التراجم والتفاسير: QuranEnc.com	Translations and tafsir: QuranEnc.com
+sources.translations.detail	موسوعة القرآن الكريم، مع ذكر الناشر والإصدار لكل ترجمة.	The Noble Quran Encyclopedia, with the publisher and version of each translation.
+sources.hadith.name	الأحاديث: HadeethEnc.com	Hadith: HadeethEnc.com
+sources.hadith.detail	موسوعة الأحاديث النبوية المترجمة، مع الدرجة والمصدر.	The Encyclopedia of Translated Prophetic Hadiths, with grading and source.
+sources.adhkar.name	الأذكار والأدعية	Adhkar and duas
+sources.adhkar.detail	من حصن المسلم وكتب السنة، مع ذكر المرجع تحت كل ذكر.	From Hisn al-Muslim and the hadith collections, with the reference under each one.
+sources.recitations.name	التلاوات	Recitations
+sources.recitations.detail	ملفات صوتية لكل آية من مصدرها المذكور لكل قارئ.	Per-ayah audio from the source listed for each reciter.
+sources.prayer.name	حساب المواقيت	Prayer time calculation
+sources.prayer.detail	معادلات فلكية مفتوحة المعيار، مع طرق الهيئات المعتمدة.	Standard astronomical equations with the methods of recognized authorities.
+sources.font.name	الخطوط	Fonts
+sources.font.detail	خط Amiri Quran برخصة SIL Open Font License.	Amiri Quran font under the SIL Open Font License.
+sources.cities.name	المدن	Cities
+sources.cities.detail	بيانات GeoNames برخصة CC BY 4.0.	GeoNames data under CC BY 4.0.
+sources.reportError	الإبلاغ عن خطأ في المحتوى	Report a content error
+intent.noLocation	حدّد موقعك في تطبيق محراب أولًا.	Set your location in Mihrab first.
+intent.nextPrayer.title	الصلاة القادمة	Next prayer
+intent.nextPrayer.description	يخبرك بالصلاة القادمة ووقتها والمتبقي عليها.	Tells you the next prayer, its time and how long is left.
+intent.nextPrayer.short	الصلاة القادمة	Next prayer
+intent.nextPrayer.answer	الصلاة القادمة %@ الساعة %@، بعد %@.	The next prayer is %@ at %@, in %@.
+intent.todayTimes.title	مواقيت اليوم	Today's prayer times
+intent.todayTimes.description	يقرأ مواقيت صلاة اليوم.	Reads today's prayer times.
+intent.todayTimes.short	مواقيت اليوم	Today's times
+intent.qibla.title	اتجاه القبلة	Qibla direction
+intent.qibla.short	القبلة	Qibla
+intent.tasbeeh.title	فتح المسبحة	Open tasbeeh
+intent.tasbeeh.short	المسبحة	Tasbeeh
+intent.adhkar.title	فتح الأذكار	Open adhkar
+intent.adhkar.short	الأذكار	Adhkar
+intent.adhkarTime	وقت الأذكار	Adhkar time
+intent.surah.title	فتح سورة	Open a surah
+intent.surahNumber	رقم السورة	Surah number
+intent.continueReading.title	متابعة القراءة	Continue reading
+intent.continueReading.short	متابعة القراءة	Continue reading
+widget.next	القادمة	Next
+widget.noLocation	افتح التطبيق وحدّد موقعك	Open the app and set your location
+widget.next.name	الصلاة القادمة	Next prayer
+widget.next.description	الصلاة القادمة والعدّ التنازلي لها.	The next prayer and a countdown to it.
+widget.today.name	مواقيت اليوم	Today's times
+widget.today.description	كل مواقيت اليوم مع إبراز القادمة.	All of today's times with the next one highlighted.
+widget.progress.name	صلوات اليوم	Today's prayers
+widget.progress.description	ما سجّلته من صلوات اليوم.	The prayers you've logged today.
+widget.progress.label	صلوات اليوم	Today
+widget.progress.a11y	سجّلت %ld من 5 صلوات اليوم	%ld of 5 prayers logged today
+widget.ayah.name	آية اليوم	Ayah of the day
+widget.ayah.description	آية يومية من المصحف.	A daily ayah from the Quran.
+widget.ayah.openApp	افتح التطبيق لتنزيل المصحف	Open the app to install the Quran
+watch.openPhone	افتح محراب على الآيفون لمزامنة الموقع.	Open Mihrab on your iPhone to sync your location.
+watch.noCompass	لا توجد بوصلة في هذه الساعة؛ الاتجاه محسوب من الشمال.	This watch has no compass; the bearing is from true north.
+zakat.title	حاسبة الزكاة	Zakat calculator
+zakat.intro	أدخل ما تملكه الآن. الأسعار تدخلها أنت، فلا نجلبها تلقائيًا.	Enter what you own now. You enter the prices; nothing is fetched automatically.
+zakat.currency	العملة	Currency
+zakat.prices	الأسعار	Prices
+zakat.goldPrice	سعر غرام الذهب (عيار 24)	Price of 1 g gold (24k)
+zakat.silverPrice	سعر غرام الفضة	Price of 1 g silver
+zakat.gramUnit	لكل غرام	per gram
+zakat.pricesNote	خذ السعر من محل ذهب أو مصدر تثق به اليوم.	Use today's price from a jeweller or a source you trust.
+zakat.nisabBasis	أساس النصاب	Nisab basis
+zakat.nisab.gold	الذهب (85 غرامًا)	Gold (85 g)
+zakat.nisab.silver	الفضة (595 غرامًا)	Silver (595 g)
+zakat.assets	الأموال	Assets
+zakat.cash	النقد	Cash
+zakat.bank	أرصدة البنوك	Bank balances
+zakat.goldGrams	الذهب (غرام)	Gold (grams)
+zakat.silverGrams	الفضة (غرام)	Silver (grams)
+zakat.trade	عروض التجارة	Trade goods
+zakat.receivables	ديون مرجوّة لك	Receivables you expect to collect
+zakat.liabilities	الالتزامات	Liabilities
+zakat.debts	ديون حالّة عليك	Debts due now
+zakat.hawl	حال الحول على النصاب	A lunar year has passed on the nisab
+zakat.noHawl	لا تجب الزكاة قبل مرور حول قمري على النصاب.	Zakat isn't due until a lunar year has passed on the nisab.
+zakat.result	النتيجة	Result
+zakat.total	صافي المال	Net wealth
+zakat.nisab	النصاب	Nisab
+zakat.enterPrice	أدخل السعر	Enter the price
+zakat.needPrice	أدخل سعر الذهب أو الفضة لمعرفة النصاب.	Enter the gold or silver price to work out the nisab.
+zakat.due	الزكاة الواجبة (ربع العشر)	Zakat due (2.5 percent)
+zakat.belowNisab	المال دون النصاب، فلا زكاة فيه.	Your wealth is below the nisab, so no zakat is due.
+zakat.disclaimer	حساب تقريبي للحالات الشائعة. للأموال المعقّدة كالأسهم والعقار والشركات استشر أهل العلم.	An estimate for common cases. For complex wealth such as shares, property or businesses, consult a scholar.
+zakat.fitr.title	زكاة الفطر	Zakat al-Fitr
+zakat.fitr.intro	صاع من غالب قوت البلد عن كل فرد، ويقدَّر بنحو 3 كغ من الأرز.	One sa' of the local staple food per person, estimated at about 3 kg of rice.
+zakat.fitr.people	عدد الأفراد: %ld	People: %ld
+zakat.fitr.amount	الكمية	Amount
+zakat.fitr.kg	%.1f كغ	%.1f kg
+zakat.fitr.price	سعر الكيلو	Price per kg
+zakat.fitr.cost	التكلفة التقريبية	Approximate cost
+zakat.fitr.timing	تُخرج قبل صلاة العيد، ويجوز قبله بيوم أو يومين.	Give it before the Eid prayer; a day or two earlier is also allowed.
+zakat.fitr.note	تختلف المقادير والإخراج نقدًا بين المذاهب، فاتبع ما عليه أهل بلدك.	Amounts and paying in cash differ between schools; follow your local practice.

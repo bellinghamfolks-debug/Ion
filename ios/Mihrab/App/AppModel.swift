@@ -1,0 +1,245 @@
+import Foundation
+import Observation
+import SwiftUI
+import PrayerKit
+import BackgroundTasks
+import OSLog
+
+/// App-wide state: settings, the current prayer moment and the shared services.
+@MainActor
+@Observable
+final class AppModel {
+    var settings: SharedSettings {
+        didSet {
+            guard settings != oldValue else { return }
+            SharedStore.shared.settings = settings
+            settingsChanged(old: oldValue)
+        }
+    }
+    private(set) var moment: PrayerMoment?
+    private(set) var now = Date()
+    private(set) var polarNotice = false
+
+    // Preferences that only the phone app uses.
+    var hasCompletedOnboarding: Bool { didSet { defaults.set(hasCompletedOnboarding, forKey: "onboarding.done") } }
+    var language: AppLanguage { didSet { applyLanguage() } }
+    var theme: ThemePreference { didSet { defaults.set(theme.rawValue, forKey: "ui.theme") } }
+    var quranFontScale: Double { didSet { defaults.set(quranFontScale, forKey: "quran.fontScale") } }
+    var quranTextStyle: QuranTextStyle { didSet { defaults.set(quranTextStyle.rawValue, forKey: "quran.textStyle") } }
+    var quranNightMode: Bool { didSet { defaults.set(quranNightMode, forKey: "quran.night") } }
+    var translationKey: String? { didSet { defaults.set(translationKey, forKey: "quran.translation") } }
+    var tafsirKey: String? { didSet { defaults.set(tafsirKey, forKey: "quran.tafsir") } }
+    var reciterID: String { didSet { defaults.set(reciterID, forKey: "quran.reciter") } }
+    var dailyQuranGoalPages: Int { didSet { defaults.set(dailyQuranGoalPages, forKey: "quran.dailyGoal") } }
+    var hapticsEnabled: Bool { didSet { defaults.set(hapticsEnabled, forKey: "ui.haptics"); Haptics.enabled = hapticsEnabled } }
+    var liveActivityEnabled: Bool { didSet { defaults.set(liveActivityEnabled, forKey: "ui.liveActivity"); refreshLiveActivity() } }
+    var spokenCountdown: Bool { didSet { defaults.set(spokenCountdown, forKey: "a11y.spokenCountdown") } }
+    var worshipTrackingEnabled: Bool { didSet { defaults.set(worshipTrackingEnabled, forKey: "worship.enabled") } }
+
+    let content = ContentUpdater()
+    let remote = RemoteConfigService()
+    let location = LocationService()
+    let audio = AudioPlayerService()
+    let downloads = DownloadService()
+    let assistant = AssistantService()
+    let repository = ContentRepository.shared
+    let translations = try? TranslationStore()
+
+    private let defaults = UserDefaults.standard
+    private let log = Logger(subsystem: "Mihrab", category: "app")
+    private var tickTask: Task<Void, Never>?
+
+    static let refreshTaskID: String = (Bundle.main.bundleIdentifier ?? "mihrab") + ".refresh"
+
+    init() {
+        settings = SharedStore.shared.settings
+        hasCompletedOnboarding = defaults.bool(forKey: "onboarding.done")
+        language = AppLanguage(rawValue: defaults.string(forKey: "ui.language") ?? "") ?? .system
+        theme = ThemePreference(rawValue: defaults.string(forKey: "ui.theme") ?? "") ?? .system
+        quranFontScale = defaults.object(forKey: "quran.fontScale") as? Double ?? 1.0
+        quranTextStyle = QuranTextStyle(rawValue: defaults.string(forKey: "quran.textStyle") ?? "") ?? .uthmani
+        quranNightMode = defaults.bool(forKey: "quran.night")
+        translationKey = defaults.string(forKey: "quran.translation")
+        tafsirKey = defaults.string(forKey: "quran.tafsir")
+        reciterID = defaults.string(forKey: "quran.reciter") ?? "alafasy"
+        dailyQuranGoalPages = defaults.object(forKey: "quran.dailyGoal") as? Int ?? 4
+        hapticsEnabled = defaults.object(forKey: "ui.haptics") as? Bool ?? true
+        liveActivityEnabled = defaults.object(forKey: "ui.liveActivity") as? Bool ?? false
+        spokenCountdown = defaults.bool(forKey: "a11y.spokenCountdown")
+        worshipTrackingEnabled = defaults.object(forKey: "worship.enabled") as? Bool ?? true
+        Haptics.enabled = hapticsEnabled
+        #if DEBUG
+        // UI tests start from a known place without the welcome flow.
+        if ProcessInfo.processInfo.arguments.contains("-uitest.skipOnboarding") {
+            settings.location = SavedLocation(name: "Riyadh", coordinates: Coordinates(latitude: 24.7136, longitude: 46.6753),
+                                              timeZoneID: "Asia/Riyadh", countryCode: "SA", isAutomatic: false)
+            hasCompletedOnboarding = true
+        }
+        #endif
+        audio.surahNameProvider = { [weak self] id in
+            self?.content.quran?.surahs.first { $0.id == id }?.localizedName ?? "\(id)"
+        }
+        recompute()
+    }
+
+    var reciter: Reciter? { repository.reciters.first { $0.id == reciterID } ?? repository.reciters.first }
+
+    var colorScheme: ColorScheme? {
+        switch theme { case .system: return nil; case .light: return .light; case .dark: return .dark }
+    }
+
+    var layoutDirection: LayoutDirection {
+        switch language {
+        case .arabic: return .rightToLeft
+        case .english: return .leftToRight
+        case .system: return L10n.isArabic ? .rightToLeft : .leftToRight
+        }
+    }
+
+    var hijriToday: HijriDate { settings.hijriCalendar.hijriDate(for: today) }
+    var timeZone: TimeZone { settings.location?.timeZone ?? .current }
+    var today: CivilDate { CivilDate(now, in: timeZone) }
+
+    // MARK: Lifecycle
+
+    func start() async {
+        NotificationService.shared.configure()
+        DiagnosticsService.shared.start()
+        startTicking()
+        await content.prepare()
+        await updateLocationIfTraveling()
+        await NotificationService.shared.reschedule(settings: settings)
+        refreshLiveActivity()
+        WidgetBridge.reload()
+        scheduleBackgroundRefresh()
+        Task { await remote.refresh(); await content.checkForUpdates() }
+    }
+
+    func becameActive() async {
+        now = Date()
+        recompute()
+        await updateLocationIfTraveling()
+        await NotificationService.shared.reschedule(settings: settings)
+        refreshLiveActivity()
+    }
+
+    private func startTicking() {
+        tickTask?.cancel()
+        tickTask = Task { [weak self] in
+            while !Task.isCancelled {
+                try? await Task.sleep(for: .seconds(1))
+                guard let self else { return }
+                let previousNext = self.moment?.nextTime
+                self.now = Date()
+                if let previousNext, self.now >= previousNext {
+                    self.recompute()
+                    self.refreshLiveActivity()
+                    WidgetBridge.reload()
+                }
+            }
+        }
+    }
+
+    func recompute() {
+        moment = ScheduleEngine.moment(at: now, settings: settings)
+        polarNotice = settings.location != nil && moment == nil
+    }
+
+    private func settingsChanged(old: SharedSettings) {
+        recompute()
+        WidgetBridge.reload()
+        WatchSync.shared.send(settings)
+        Task { await NotificationService.shared.reschedule(settings: settings) }
+        refreshLiveActivity()
+    }
+
+    private func applyLanguage() {
+        defaults.set(language.rawValue, forKey: "ui.language")
+        // iOS applies an app's language at launch; this sets the per-app preference.
+        if language == .system { defaults.removeObject(forKey: "AppleLanguages") }
+        else { defaults.set([language.rawValue], forKey: "AppleLanguages") }
+    }
+
+    func updateLocationIfTraveling() async {
+        guard settings.travelMode, location.isAuthorized,
+              settings.location?.isAutomatic ?? true,
+              let place = await location.currentPlace() else { return }
+        if LocationService.hasMovedSignificantly(from: settings.location, to: place) {
+            var s = settings
+            if settings.location == nil {
+                s.calculation.method = CalculationMethod.suggested(forCountryCode: place.countryCode)
+            }
+            s.location = place
+            settings = s
+        }
+    }
+
+    func refreshLiveActivity() {
+        guard liveActivityEnabled, let moment else { LiveActivityService.shared.endAll(); return }
+        LiveActivityService.shared.update(moment: moment, placeName: settings.location?.name ?? "")
+    }
+
+    // MARK: Background refresh
+
+    func scheduleBackgroundRefresh() {
+        let request = BGAppRefreshTaskRequest(identifier: Self.refreshTaskID)
+        // Shortly after the next local midnight so the 64-notification window rolls forward.
+        let next = today.adding(days: 1).startDate(in: timeZone).addingTimeInterval(30 * 60)
+        request.earliestBeginDate = next
+        do { try BGTaskScheduler.shared.submit(request) } catch { log.info("BG submit: \(error.localizedDescription)") }
+    }
+
+    func handleBackgroundRefresh() async {
+        scheduleBackgroundRefresh()
+        settings = SharedStore.shared.settings
+        now = Date()
+        recompute()
+        await NotificationService.shared.reschedule(settings: settings)
+        WidgetBridge.reload()
+        await content.checkForUpdates()
+    }
+
+    // MARK: Data management
+
+    /// Deletes everything this app stored on the device (and, when sync is on, the synced copies).
+    func eraseAllData(modelContext: ModelContextProvider) {
+        modelContext.deleteAll()
+        for key in defaults.dictionaryRepresentation().keys { defaults.removeObject(forKey: key) }
+        SharedStore.shared.settings = SharedSettings()
+        try? FileManager.default.removeItem(at: DownloadService.root)
+        try? FileManager.default.removeItem(at: TranslationStore.url)
+        try? FileManager.default.removeItem(at: ContentRepository.overridesDirectory)
+        KeychainStore.remove("assistant.token")
+        LiveActivityService.shared.endAll()
+        UNUserNotificationCenterBridge.removeAll()
+        settings = SharedSettings()
+        hasCompletedOnboarding = false
+    }
+}
+
+import SwiftData
+import UserNotifications
+
+/// Wraps model deletion so `AppModel` doesn't hold a ModelContext.
+struct ModelContextProvider {
+    let context: ModelContext
+    func deleteAll() {
+        try? context.delete(model: PrayerLog.self)
+        try? context.delete(model: VoluntaryLog.self)
+        try? context.delete(model: FastLog.self)
+        try? context.delete(model: QuranSession.self)
+        try? context.delete(model: QuranBookmark.self)
+        try? context.delete(model: ReadingHistory.self)
+        try? context.delete(model: KhatmaPlan.self)
+        try? context.delete(model: DhikrLog.self)
+        try? context.delete(model: DhikrGoal.self)
+        try? context.save()
+    }
+}
+
+enum UNUserNotificationCenterBridge {
+    static func removeAll() {
+        UNUserNotificationCenter.current().removeAllPendingNotificationRequests()
+        UNUserNotificationCenter.current().removeAllDeliveredNotifications()
+    }
+}

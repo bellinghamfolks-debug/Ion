@@ -12,7 +12,7 @@ jobs:
           probe() { code=$(curl -s -o /tmp/body -w '%{http_code}' "$@"); echo "$code  $*"; head -c 300 /tmp/body | tr '\n' ' '; echo; echo; }
           probe "$B/health"
           probe "$B/v1/config"
-          probe "$B/admin"
+          probe "$B/admin"; curl -s "$B/admin" | grep -o "id=\"ref\"\|id=\"d\"" | sort -u
           probe "$B/admin/stats?days=7"
           probe -X POST -H 'Content-Type: application/json' -d '{}' "$B/v1/analytics"
           probe -X POST -H 'Content-Type: application/json' -d 'not json' "$B/v1/diagnostics"

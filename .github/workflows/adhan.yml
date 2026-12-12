@@ -9,7 +9,7 @@ jobs:
       - name: Probe
         run: |
           B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
-          for i in $(seq 1 40); do l=$(curl -s "$B/v1/hadith/daily?lang=ur" | python3 -c "import json,sys;print(json.load(sys.stdin).get('language'))" 2>/dev/null); [ "$l" = ur ] && break; echo "waiting for deploy ($l)"; sleep 30; done
-          for lang in ar en ur id tr bn fa; do curl -s "$B/v1/hadith/daily?lang=$lang" | python3 -c "import json,sys;d=json.load(sys.stdin);print('HADITH',d.get('language'),d.get('id'),d.get('grade'),d.get('text','')[:80])"; done
+          curl -s -X POST -H 'Content-Type: application/json' -d '{"install":"6F1C2D3E-4A5B-4C6D-8E9F-0A1B2C3D4E5F","device":"arm64"}' "$B/v1/analytics"; echo " <- simulator probe"
+          for lang in ar en ur id tr bn fa; do curl -s "$B/v1/hadith/daily?lang=$lang" | python3 -c "import json,sys;d=json.load(sys.stdin);print('HADITH',d.get('language'),d.get('id'),d.get('text','')[:70])"; done
+          curl -s "https://hadeethenc.com/api/v1/hadeeths/one/?language=en&id=65176" | head -c 200; echo
           time curl -s "$B/v1/reciters" | python3 -c "import json,sys;d=json.load(sys.stdin);r=d['reciters'];print('RECITERS',len(r),'with status:',sum('available' in x for x in r),'unavailable:',[x['id'] for x in r if x.get('available') is False])"
-          curl -s "$B/v1/reciters" | python3 -c "import json,sys;d=json.load(sys.stdin);[print('HOST',x['id'],x['urlTemplate'].split('/')[2],x.get('available')) for x in d['reciters']]"

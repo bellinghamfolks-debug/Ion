@@ -1,4 +1,4 @@
-name: Probe HadeethEnc item
+name: Probe hadith languages
 on:
   push:
     branches: [mihrab-server-check]
@@ -8,12 +8,6 @@ jobs:
     steps:
       - name: Probe
         run: |
-          for l in en ur; do curl -sS -m 30 -o /tmp/b -w "CODE %{http_code}\n" "https://hadeethenc.com/api/v1/hadeeths/one/?language=$l&id=65176"; python3 -c "import json;d=json.load(open('/tmp/b'));print('ONE',type(d).__name__, list(d)[:12] if isinstance(d,dict) else d, str(d.get('hadeeth',''))[:120] if isinstance(d,dict) else '')" || head -c 300 /tmp/b; echo; done
-          curl -s "https://hadeethenc.com/api/v1/categories/roots/?language=ar" | python3 -c "import json,sys;print([ (c['id'],c['hadeeths_count']) for c in json.load(sys.stdin)])"
-          python3 - <<'PY'
-          import json,urllib.request
-          for cat,page in [(5,1),(1,1),(3,1)]:
-              d=json.load(urllib.request.urlopen(f"https://hadeethenc.com/api/v1/hadeeths/list/?language=ar&category_id={cat}&page={page}&per_page=20"))
-              ids=[i['id'] for i in d['data']]
-              print('LIST',cat,len(ids),'65176' in ids, ids[:5], d['data'][0].get('translations',[])[:8])
-          PY
+          B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
+          for i in $(seq 1 40); do l=$(curl -s "$B/v1/hadith/daily?lang=en" | python3 -c "import json,sys;print(json.load(sys.stdin).get('language'))" 2>/dev/null); [ "$l" = en ] && break; echo "waiting ($l)"; sleep 30; done
+          for lang in ar en ur id tr bn fa; do curl -s "$B/v1/hadith/daily?lang=$lang" | python3 -c "import json,sys;d=json.load(sys.stdin);print('HADITH',d.get('language'),d.get('id'),d.get('grade'),'|',d.get('text','')[:70])"; done

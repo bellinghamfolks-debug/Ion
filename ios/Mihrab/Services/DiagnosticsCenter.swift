@@ -255,17 +255,22 @@ final class DiagnosticsCenter {
         checks.append(HealthCheck(id: "crash", level: crashes.isEmpty ? .ok : .warning, titleKey: "diag.check.crashes",
                                   detail: crashes.isEmpty ? L10n.t("diag.detail.noCrashes") : L10n.t("diag.detail.crashes", crashes.count)))
         r["events"] = DiagnosticLog.shared.entries()
-        r["log"] = Self.systemLog()
+        // Reading the system log can take seconds; doing it on the main thread froze the screen
+        // and VoiceOver. It runs in the background now.
+        r["log"] = await Task.detached(priority: .utility) { Self.systemLog() }.value
 
         self.report = r
         self.checks = checks
+        let issues = checks.filter { $0.level != .ok }.count
+        UIAccessibility.post(notification: .announcement,
+                             argument: issues == 0 ? L10n.t("diag.announce.ok") : L10n.t("diag.announce.issues", issues))
         DiagnosticLog.shared.record("diagnostics", "report built: \(checks.filter { $0.level != .ok }.count) items to look at")
     }
 
     /// This run's entries from the system log for the app's own subsystem.
-    static func systemLog() -> [String] {
+    nonisolated static func systemLog() -> [String] {
         guard let store = try? OSLogStore(scope: .currentProcessIdentifier) else { return [] }
-        let since = store.position(date: Date().addingTimeInterval(-6 * 3600))
+        let since = store.position(date: Date().addingTimeInterval(-2 * 3600))
         let entries = (try? store.getEntries(at: since, matching: NSPredicate(format: "subsystem == %@", "Mihrab"))) ?? AnySequence([])
         let f = ISO8601DateFormatter()
         return entries.compactMap { $0 as? OSLogEntryLog }.suffix(300).map { "\(f.string(from: $0.date)) [\($0.category)] \($0.composedMessage)" }

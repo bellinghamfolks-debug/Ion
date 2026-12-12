@@ -1,0 +1,32 @@
+location.useCurrent	Gunakan lokasi saya saat ini
+location.currentFailed	Lokasi Anda tidak dapat ditemukan. Izinkan aplikasi menggunakan lokasi di Pengaturan, atau pilih kota Anda dari daftar.
+diag.announce.ok	Pemeriksaan selesai. Semuanya baik.
+diag.announce.issues	Pemeriksaan selesai. %d hal perlu perhatian Anda.
+zakat.goldKarat	Kadar emas Anda
+zakat.karat	%d karat
+zakat.loadingPrices	Mengambil harga hari ini…
+zakat.pricesUpdated	Harga pasar, diperbarui %@
+zakat.refreshPrices	Perbarui harga
+zakat.pricesOffline	Tidak ada koneksi untuk mengambil harga. Masukkan sendiri atau coba lagi nanti.
+zakat.intro	Masukkan apa yang Anda miliki sekarang. Harga emas dan perak diisi otomatis dengan harga pasar hari ini, dan Anda dapat mengubahnya.
+zakat.needPrice	Harga tidak dapat diambil saat ini. Masukkan harga emas atau perak untuk menghitung nisab.
+adhan.play	Putar azan saat waktu salat
+adhan.voice	Suara azan
+adhan.fullInApp	Azan lengkap saat aplikasi terbuka
+adhan.listen	Dengarkan azan
+adhan.footer	Azan terdengar pada pemberitahuan setiap salat lima waktu. iOS mengizinkan sekitar 30 detik dalam pemberitahuan; saat Anda membuka pemberitahuan atau aplikasi sedang terbuka, aplikasi memutar azan lengkap. Pastikan ponsel tidak dalam mode senyap.
+settings.sounds	Suara aplikasi (zikir, kiblat, mencatat salat)
+misbaha.soundHint	Suara mengikuti sakelar senyap ponsel; jika tidak terdengar, matikan mode senyap.
+duas.home	Rumah dan pakaian
+duas.purity	Kamar kecil dan wudu
+duas.prayer	Di dalam salat
+duas.witr	Witir dan qunut
+duas.debt	Utang dan rezeki
+duas.repentance	Istigfar dan tobat
+duas.sick	Sakit dan menjenguk
+duas.funeral	Jenazah dan takziah
+duas.food	Makan dan minum
+duas.family	Pernikahan dan anak
+duas.social	Adab dan muamalah
+duas.protection	Perlindungan
+duas.hajj	Haji dan umrah

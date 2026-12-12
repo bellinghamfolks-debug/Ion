@@ -16,7 +16,7 @@ struct WorshipView: View {
                     SectionTitle(key: "worship.adhkar", systemImage: "hands.sparkles")
                     LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                         ForEach(model.repository.adhkar.categories) { c in
-                            Button { router.go(.adhkar(c.id)) } label: { AdhkarTile(category: c) }
+                            Button { router.push(.adhkar(c.id)) } label: { AdhkarTile(category: c) }
                                 .buttonStyle(TileButtonStyle())
                         }
                     }
@@ -26,7 +26,7 @@ struct WorshipView: View {
                     SectionTitle(key: "worship.duas", systemImage: "hand.raised")
                     VStack(spacing: 0) {
                         ForEach(Array(model.repository.duas.categories.enumerated()), id: \.element.id) { i, c in
-                            Button { router.go(.duas(c.id)) } label: {
+                            Button { router.push(.duas(c.id)) } label: {
                                 HStack {
                                     MihrabRowLabel(title: L10n.t(c.titleKey), systemImage: c.symbol, tint: MihrabPalette.turquoise)
                                     Spacer()
@@ -75,7 +75,7 @@ struct WorshipView: View {
     }
 
     private func tool(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {
-        Button { Haptics.tap(); router.go(route) } label: {
+        Button { Haptics.tap(); router.push(route) } label: {
             VStack(spacing: 8) {
                 Medallion(systemName: symbol, tint: MihrabPalette.turquoise, size: 40)
                 Text(key).font(.caption.weight(.medium)).multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.8)
@@ -98,7 +98,7 @@ struct MisbahaHeroCard: View {
     var body: some View {
         let store = TasbeehStore.shared
         let preset = store.preset(store.selectedID) ?? DhikrPreset.all[0]
-        Button { router.go(.tasbeeh) } label: {
+        Button { router.push(.tasbeeh) } label: {
             ZStack(alignment: .bottom) {
                 SanctuaryBackground()
                 MisbahaString(offset: drift, material: material)
@@ -224,7 +224,7 @@ struct DhikrListView: View {
         guard current < item.repeatCount else { return }
         counts[item.id] = current + 1
         if model.worshipTrackingEnabled { tracker.addDhikr(id: item.id, count: 1) }
-        if current + 1 == item.repeatCount { Haptics.success() } else { Haptics.tap() }
+        if current + 1 == item.repeatCount { MisbahaFeedback.shared.done() } else { MisbahaFeedback.shared.tick() }
     }
 }
 

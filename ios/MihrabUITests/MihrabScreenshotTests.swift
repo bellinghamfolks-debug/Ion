@@ -77,6 +77,23 @@ final class MihrabScreenshotTests: XCTestCase {
         }
     }
 
+    func test02b_ZakatAndAdhan() {
+        launch()
+        tab(4)
+        let zakat = app.buttons["more.zakat"]
+        if zakat.waitForExistence(timeout: 5) {
+            zakat.tap(); sleep(6); shot("43-zakat")
+            app.navigationBars.buttons.element(boundBy: 0).tap(); sleep(1)
+        }
+        let alerts = app.buttons["more.notifications"]
+        if alerts.waitForExistence(timeout: 5) {
+            alerts.tap(); sleep(2); shot("44-adhan")
+        }
+        tab(3); sleep(1)
+        app.swipeUp(); sleep(1); shot("45-duas")
+        app.swipeUp(); sleep(1); shot("46-duas-more")
+    }
+
     func test03_Reader() {
         launch()
         tab(2)

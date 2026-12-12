@@ -94,9 +94,16 @@ final class AnalyticsService {
         request.httpBody = data
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(AppConfig.appVersion, forHTTPHeaderField: "X-App-Version")
-        guard let (_, response) = try? await api.session.data(for: request),
-              let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            DiagnosticLog.shared.record("analytics", "upload failed; will retry")
+        let status: Int
+        do {
+            let (_, response) = try await api.session.data(for: request)
+            status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        } catch {
+            DiagnosticLog.shared.record("analytics", "upload failed (\((error as NSError).domain) \((error as NSError).code)); will retry")
+            return
+        }
+        guard (200..<300).contains(status) else {
+            DiagnosticLog.shared.record("analytics", "upload failed (HTTP \(status)); will retry")
             return
         }
         // Counts that arrived while uploading are kept for the next report.

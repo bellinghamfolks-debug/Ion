@@ -86,13 +86,12 @@ widget.ayah.openApp	افتح التطبيق لتنزيل المصحف	Open the a
 watch.openPhone	افتح محراب على الآيفون لمزامنة الموقع.	Open Mihrab on your iPhone to sync your location.
 watch.noCompass	لا توجد بوصلة في هذه الساعة؛ الاتجاه محسوب من الشمال.	This watch has no compass; the bearing is from true north.
 zakat.title	حاسبة الزكاة	Zakat calculator
-zakat.intro	أدخل ما تملكه الآن. الأسعار تدخلها أنت، فلا نجلبها تلقائيًا.	Enter what you own now. You enter the prices; nothing is fetched automatically.
+zakat.intro	أدخل ما تملكه الآن. أسعار الذهب والفضة تُملأ تلقائيًا بسعر السوق اليوم، ويمكنك تعديلها.	Enter what you own now. Gold and silver prices are filled in with today's market price, and you can change them.
 zakat.currency	العملة	Currency
 zakat.prices	الأسعار	Prices
 zakat.goldPrice	سعر غرام الذهب (عيار 24)	Price of 1 g gold (24k)
 zakat.silverPrice	سعر غرام الفضة	Price of 1 g silver
 zakat.gramUnit	لكل غرام	per gram
-zakat.pricesNote	خذ السعر من محل ذهب أو مصدر تثق به اليوم.	Use today's price from a jeweller or a source you trust.
 zakat.nisabBasis	أساس النصاب	Nisab basis
 zakat.nisab.gold	الذهب (85 غرامًا)	Gold (85 g)
 zakat.nisab.silver	الفضة (595 غرامًا)	Silver (595 g)
@@ -111,7 +110,7 @@ zakat.result	النتيجة	Result
 zakat.total	صافي المال	Net wealth
 zakat.nisab	النصاب	Nisab
 zakat.enterPrice	أدخل السعر	Enter the price
-zakat.needPrice	أدخل سعر الذهب أو الفضة لمعرفة النصاب.	Enter the gold or silver price to work out the nisab.
+zakat.needPrice	تعذّر جلب الأسعار الآن. أدخل سعر الذهب أو الفضة لمعرفة النصاب.	Prices could not be fetched right now. Enter the gold or silver price to work out the nisab.
 zakat.due	الزكاة الواجبة (ربع العشر)	Zakat due (2.5 percent)
 zakat.belowNisab	المال دون النصاب، فلا زكاة فيه.	Your wealth is below the nisab, so no zakat is due.
 zakat.disclaimer	حساب تقريبي للحالات الشائعة. للأموال المعقّدة كالأسهم والعقار والشركات استشر أهل العلم.	An estimate for common cases. For complex wealth such as shares, property or businesses, consult a scholar.

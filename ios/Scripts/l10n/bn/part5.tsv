@@ -86,13 +86,11 @@ widget.ayah.openApp	কুরআন ইনস্টল করতে অ্যা
 watch.openPhone	অবস্থান সিঙ্ক করতে iPhone-এ মিহরাব খুলুন।
 watch.noCompass	এই ঘড়িতে কম্পাস নেই; দিক প্রকৃত উত্তর থেকে।
 zakat.title	যাকাত হিসাবকারী
-zakat.intro	এখন আপনার যা আছে তা লিখুন। দাম আপনি নিজে দেবেন; কিছুই স্বয়ংক্রিয়ভাবে আনা হয় না।
 zakat.currency	মুদ্রা
 zakat.prices	দাম
 zakat.goldPrice	১ গ্রাম সোনার দাম (২৪ ক্যারেট)
 zakat.silverPrice	১ গ্রাম রুপার দাম
 zakat.gramUnit	প্রতি গ্রাম
-zakat.pricesNote	স্বর্ণকার বা বিশ্বস্ত উৎস থেকে আজকের দাম নিন।
 zakat.nisabBasis	নিসাবের ভিত্তি
 zakat.nisab.gold	সোনা (৮৫ গ্রাম)
 zakat.nisab.silver	রুপা (৫৯৫ গ্রাম)
@@ -111,7 +109,6 @@ zakat.result	ফলাফল
 zakat.total	নিট সম্পদ
 zakat.nisab	নিসাব
 zakat.enterPrice	দাম লিখুন
-zakat.needPrice	নিসাব নির্ণয়ে সোনা বা রুপার দাম লিখুন।
 zakat.due	প্রদেয় যাকাত (২.৫ শতাংশ)
 zakat.belowNisab	আপনার সম্পদ নিসাবের নিচে, তাই যাকাত ফরজ নয়।
 zakat.disclaimer	সাধারণ ক্ষেত্রের জন্য একটি আনুমানিক হিসাব। শেয়ার, সম্পত্তি বা ব্যবসার মতো জটিল সম্পদের জন্য আলেমের পরামর্শ নিন।

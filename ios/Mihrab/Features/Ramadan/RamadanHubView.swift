@@ -86,8 +86,8 @@ struct RamadanHubView: View {
             Section("ramadan.tools") {
                 NavigationLink(value: Route.khatma) { MihrabListLabel("ramadan.khatma", systemImage: "book") }
                 NavigationLink(value: Route.duas("fasting")) { MihrabListLabel("ramadan.duas", systemImage: "hands.sparkles") }
-                NavigationLink { LaylatAlQadrView() } label: { MihrabListLabel("ramadan.lastTen", systemImage: "moon.stars") }
-                NavigationLink { ZakatAlFitrView() } label: { MihrabListLabel("zakat.fitr.title", systemImage: "basket") }
+                NavigationLink(value: Route.laylatAlQadr) { MihrabListLabel("ramadan.lastTen", systemImage: "moon.stars") }
+                NavigationLink(value: Route.zakatFitr) { MihrabListLabel("zakat.fitr.title", systemImage: "basket") }
                 NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
             }
             if let eid {

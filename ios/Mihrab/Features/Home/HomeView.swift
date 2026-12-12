@@ -26,7 +26,7 @@ struct HomeView: View {
                         Card {
                             MessageStateView(systemImage: "location.slash", title: "home.noLocation.title",
                                              message: "home.noLocation.body", actionTitle: "home.noLocation.action") {
-                                router.go(.settings)
+                                router.push(.settings)
                             }
                         }
                     } else if let moment = model.moment {
@@ -43,7 +43,7 @@ struct HomeView: View {
                         Card {
                             MessageStateView(systemImage: "sun.max.trianglebadge.exclamationmark", title: "home.polar.title",
                                              message: "home.polar.body", actionTitle: "home.polar.action") {
-                                router.go(.prayerSettings)
+                                router.push(.prayerSettings)
                             }
                         }
                     }
@@ -60,7 +60,7 @@ struct HomeView: View {
         .toolbar {
             ToolbarItem(placement: .principal) { Text("") }
             ToolbarItem(placement: .topBarTrailing) {
-                Button { router.go(.settings) } label: { GlyphView(.settings, size: 22) }
+                Button { router.push(.settings) } label: { GlyphView(.settings, size: 22) }
                     .foregroundStyle(model.currentSky.foreground)
                     .accessibilityLabel(Text("settings.title"))
             }
@@ -295,7 +295,7 @@ struct RamadanDashboardCard: View {
                 if IslamicOccasions.isOddNightOfLastTen(hijri: model.settings.hijriCalendar.hijriDate(for: model.today.adding(days: 1))) {
                     Label("ramadan.oddNightTonight", systemImage: "sparkles").font(.callout).foregroundStyle(Theme.gold)
                 }
-                Button("ramadan.open") { router.go(.ramadan) }.buttonStyle(PillButtonStyle())
+                Button("ramadan.open") { router.push(.ramadan) }.buttonStyle(PillButtonStyle())
             }
         }
     }
@@ -321,7 +321,7 @@ struct WorshipProgressCard: View {
                         ring(value: Double(pages) / Double(max(1, model.dailyQuranGoalPages)),
                              label: L10n.t("home.pagesCount", pages, model.dailyQuranGoalPages))
                         Spacer()
-                        Button("home.logPrayers") { router.go(.trackers) }.buttonStyle(PillButtonStyle())
+                        Button("home.logPrayers") { router.push(.trackers) }.buttonStyle(PillButtonStyle())
                     }
                 }
             }
@@ -352,7 +352,7 @@ struct AdhkarReminderCard: View {
                     Text("home.adhkarHint").font(.caption).foregroundStyle(.secondary)
                 }
                 Spacer()
-                Button("common.open") { router.go(.adhkar(isMorning ? "morning" : "evening")) }
+                Button("common.open") { router.push(.adhkar(isMorning ? "morning" : "evening")) }
                     .buttonStyle(PillButtonStyle())
             }
         }
@@ -388,7 +388,7 @@ struct DailyAyahCard: View {
                             Image(systemName: "square.and.arrow.up").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
                         }
                         .accessibilityLabel(Text("common.share"))
-                        Button { router.go(.surah(ref.surah, ayah: ref.ayah)) } label: {
+                        Button { router.push(.surah(ref.surah, ayah: ref.ayah)) } label: {
                             Image(systemName: "arrow.up.forward.app").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
                         }
                         .accessibilityLabel(Text("home.openInReader"))
@@ -518,7 +518,7 @@ struct QuickAccessGrid: View {
         }
         return LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], spacing: 12) {
             ForEach(items) { item in
-                Button { Haptics.tap(); router.go(item.route) } label: {
+                Button { Haptics.tap(); router.push(item.route) } label: {
                     VStack(spacing: 8) {
                         Medallion(systemName: item.symbol, size: 42)
                         Text(LocalizedStringKey(item.id)).font(.footnote.weight(.medium)).multilineTextAlignment(.center)

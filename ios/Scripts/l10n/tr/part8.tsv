@@ -1,0 +1,32 @@
+location.useCurrent	Mevcut konumumu kullan
+location.currentFailed	Konumunuz bulunamadı. Ayarlar'da uygulamanın konuma erişmesine izin verin veya şehrinizi listeden seçin.
+diag.announce.ok	Kontrol bitti. Her şey yolunda.
+diag.announce.issues	Kontrol bitti. %d öğe ilginizi bekliyor.
+zakat.goldKarat	Altınınızın ayarı
+zakat.karat	%d ayar
+zakat.loadingPrices	Bugünün fiyatları alınıyor…
+zakat.pricesUpdated	Piyasa fiyatı, güncellendi: %@
+zakat.refreshPrices	Fiyatları yenile
+zakat.pricesOffline	Fiyatları almak için bağlantı yok. Kendiniz girin veya daha sonra tekrar deneyin.
+zakat.intro	Şu an sahip olduklarınızı girin. Altın ve gümüş fiyatları bugünün piyasa fiyatıyla doldurulur; dilerseniz değiştirebilirsiniz.
+zakat.needPrice	Fiyatlar şu an alınamadı. Nisabı hesaplamak için altın veya gümüş fiyatını girin.
+adhan.play	Namaz vaktinde ezanı çal
+adhan.voice	Ezan sesi
+adhan.fullInApp	Uygulama açıkken ezanın tamamı
+adhan.listen	Ezanı dinle
+adhan.footer	Beş vakit namazın her birinin bildiriminde ezan okunur. iOS bildirimde yaklaşık 30 saniyeye izin verir; bildirimi açtığınızda veya uygulama açıkken ezanın tamamı çalınır. Telefonun sessizde olmadığından emin olun.
+settings.sounds	Uygulama sesleri (zikirler, kıble, namaz kaydı)
+misbaha.soundHint	Sesler telefonun sessiz anahtarına uyar; duyamıyorsanız sessiz modu kapatın.
+duas.home	Ev ve giyim
+duas.purity	Tuvalet ve abdest
+duas.prayer	Namaz içinde
+duas.witr	Vitir ve kunut
+duas.debt	Borç ve rızık
+duas.repentance	İstiğfar ve tövbe
+duas.sick	Hastalık ve ziyaret
+duas.funeral	Cenaze ve taziye
+duas.food	Yeme ve içme
+duas.family	Evlilik ve çocuklar
+duas.social	Adap ve muamelat
+duas.protection	Korunma
+duas.hajj	Hac ve umre

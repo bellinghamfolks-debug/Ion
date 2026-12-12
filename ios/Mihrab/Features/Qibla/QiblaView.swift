@@ -183,7 +183,7 @@ struct QiblaView: View {
 
     private func handle(_ g: Qibla.Guidance) {
         let aligned = g == .aligned
-        if aligned && !wasAligned { MisbahaFeedback.shared.roundComplete() }
+        if aligned && !wasAligned { MisbahaFeedback.shared.aligned() }
         wasAligned = aligned
         guard audioGuidance, Date().timeIntervalSince(lastSpoken) > (aligned ? 1 : 2.5) else { return }
         lastSpoken = Date()

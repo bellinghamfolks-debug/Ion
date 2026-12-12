@@ -86,13 +86,11 @@ widget.ayah.openApp	قرآن انسٹال کرنے کے لیے ایپ کھولی
 watch.openPhone	اپنا مقام ہم آہنگ کرنے کے لیے iPhone پر محراب کھولیں۔
 watch.noCompass	اس گھڑی میں قطب نما نہیں؛ سمت حقیقی شمال سے ہے۔
 zakat.title	زکوٰۃ کیلکولیٹر
-zakat.intro	جو کچھ آپ کے پاس اس وقت ہے درج کریں۔ قیمتیں آپ خود درج کرتے ہیں؛ کچھ خودکار طور پر حاصل نہیں ہوتا۔
 zakat.currency	کرنسی
 zakat.prices	قیمتیں
 zakat.goldPrice	1 گرام سونے کی قیمت (24 قیراط)
 zakat.silverPrice	1 گرام چاندی کی قیمت
 zakat.gramUnit	فی گرام
-zakat.pricesNote	کسی سنار یا قابلِ اعتماد ماخذ سے آج کی قیمت لیں۔
 zakat.nisabBasis	نصاب کی بنیاد
 zakat.nisab.gold	سونا (85 گرام)
 zakat.nisab.silver	چاندی (595 گرام)
@@ -111,7 +109,6 @@ zakat.result	نتیجہ
 zakat.total	خالص مال
 zakat.nisab	نصاب
 zakat.enterPrice	قیمت درج کریں
-zakat.needPrice	نصاب معلوم کرنے کے لیے سونے یا چاندی کی قیمت درج کریں۔
 zakat.due	واجب زکوٰۃ (2.5 فیصد)
 zakat.belowNisab	آپ کا مال نصاب سے کم ہے، اس لیے زکوٰۃ واجب نہیں۔
 zakat.disclaimer	عام صورتوں کے لیے تخمینہ۔ حصص، جائیداد یا کاروبار جیسے پیچیدہ مال کے لیے کسی عالم سے رجوع کریں۔

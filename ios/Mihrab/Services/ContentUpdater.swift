@@ -67,6 +67,9 @@ final class ContentUpdater {
                 try await install(item, api: api)
             }
             if quran == nil { openInstalled() }
+        } catch APIError.badStatus(404) {
+            // No signed content update is published: the verified mushaf in the app stays in use.
+            if quran == nil { openInstalled() }
         } catch {
             log.error("update failed: \(String(describing: error))")
             DiagnosticLog.shared.record("content", "update failed: \(String(describing: error))")

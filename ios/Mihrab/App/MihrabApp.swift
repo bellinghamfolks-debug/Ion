@@ -174,6 +174,17 @@ extension View {
             case .khatma: KhatmaView()
             case .trackers: TrackersView()
             case .stats: StatsView()
+            case .privacy: LegalDocumentView(document: .privacy)
+            case .terms: LegalDocumentView(document: .terms)
+            case .diagnostics: DiagnosticsView()
+            case .help: HelpView()
+            case .about: AboutView()
+            case .zakatFitr: ZakatAlFitrView()
+            case .laylatAlQadr: LaylatAlQadrView()
+            case .translations: TranslationsView()
+            case .reciterDownloads: ReciterDownloadsView()
+            case .quranSettings: QuranSettingsView()
+            case .prayerAlert(let p): PrayerAlertDetail(prayer: p)
             }
         }
     }

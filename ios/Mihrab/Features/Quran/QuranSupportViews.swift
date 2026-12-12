@@ -58,13 +58,13 @@ struct QuranSettingsView: View {
                     Text("common.none").tag(String?.none)
                     ForEach(installed) { Text($0.title ?? $0.key).tag(String?.some($0.key)) }
                 }
-                NavigationLink { TranslationsView() } label: { Text("quran.translations") }
+                NavigationLink(value: Route.translations) { Text("quran.translations") }
             }
             Section("quran.recitation") {
                 Picker("quran.reciter", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { Text($0.localizedName).tag($0.id) }
                 }
-                NavigationLink { ReciterDownloadsView() } label: { Text("quran.downloads") }
+                NavigationLink(value: Route.reciterDownloads) { Text("quran.downloads") }
             }
             Section("quran.dailyGoal") {
                 Stepper(value: $model.dailyQuranGoalPages, in: 0...60) {
@@ -168,7 +168,7 @@ struct TranslationsView: View {
         Task {
             do {
                 try await store.download(info, kind: kind) { p in Task { @MainActor in progress[info.key] = p } }
-                Haptics.success()
+                MisbahaFeedback.shared.done()
             } catch {
                 self.error = L10n.t("quran.downloadFailed", info.title ?? info.key)
             }

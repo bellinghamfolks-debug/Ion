@@ -48,7 +48,7 @@ struct PrayerTimesView: View {
                     Card {
                         MessageStateView(systemImage: "location.slash", title: "home.noLocation.title",
                                          message: "home.noLocation.body", actionTitle: "home.noLocation.action") {
-                            router.go(.settings)
+                            router.push(.settings)
                         }
                     }
                 }
@@ -131,7 +131,7 @@ struct PrayerTimesView: View {
     }
 
     private func tile(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {
-        Button { Haptics.tap(); router.go(route) } label: {
+        Button { Haptics.tap(); router.push(route) } label: {
             HStack(spacing: 10) {
                 Medallion(systemName: symbol, tint: MihrabPalette.lapisAdaptive, size: 38)
                 Text(key).font(.subheadline.weight(.medium)).foregroundStyle(MihrabPalette.textPrimary)
@@ -244,7 +244,7 @@ struct PrayerRow: View {
     private func set(_ s: PrayerStatus?) {
         PrayerTracker(context: context, zone: model.timeZone)
             .set(prayer, on: date.startDate(in: model.timeZone).addingTimeInterval(43_200), status: s)
-        Haptics.success()
+        MisbahaFeedback.shared.done()
     }
 }
 

@@ -61,6 +61,29 @@ morning = [
     h("m-tahlil", "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ", 10, "النسائي في عمل اليوم والليلة",
       "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He has power over all things."),
     h("m-istighfar", "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ", 100, "صحيح البخاري وصحيح مسلم", "I seek Allah's forgiveness and turn to Him in repentance."),
+    # From Hisn al-Muslim (chapter: morning and evening adhkar), with the references it gives.
+    h("m-ashhaduk", "اللهم إني أصبحت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك", 4,
+      "أبو داود 4/317، والبخاري في الأدب المفرد 1201، والنسائي في عمل اليوم والليلة 9",
+      "O Allah, this morning I call You, the bearers of Your Throne, Your angels and all Your creation to witness that You are Allah, none has the right to be worshipped but You alone, and that Muhammad is Your servant and Messenger."),
+    h("m-nima", "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر", 1,
+      "أبو داود 4/318، والنسائي في عمل اليوم والليلة 7، وابن حبان",
+      "O Allah, whatever blessing I or any of Your creation have this morning is from You alone, without partner; Yours is the praise and the thanks."),
+    h("m-afini", "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت", 3,
+      "أبو داود 4/324، وأحمد 5/42، والنسائي في عمل اليوم والليلة 22",
+      "O Allah, grant me well-being in my body, my hearing and my sight. I seek refuge in You from disbelief, poverty and the punishment of the grave."),
+    h("m-hasbi", "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم", 7, "ابن السني 71، وأبو داود 4/321",
+      "Allah is sufficient for me; none has the right to be worshipped but Him. In Him I trust, and He is Lord of the mighty Throne."),
+    h("m-fathahu", "أصبحنا وأصبح الملك لله رب العالمين، اللهم إني أسألك خير هذا اليوم: فتحه، ونصره، ونوره، وبركته، وهداه، وأعوذ بك من شر ما فيه وشر ما بعده", 1,
+      "أبو داود 4/322",
+      "We have entered the morning and the dominion belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day: its opening, victory, light, blessing and guidance."),
+    h("m-tahlil100", "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير", 100, "البخاري 4/95، ومسلم 4/2071",
+      "One hundred times in the day: none has the right to be worshipped but Allah alone, without partner."),
+    h("m-adada", "سبحان الله وبحمده عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته", 3, "مسلم 4/2090",
+      "Glory and praise be to Allah, as many as His creation, as much as pleases Him, as weighty as His Throne and as abundant as His words."),
+    h("m-ilman", "اللهم إني أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً", 1, "ابن ماجه 925، وابن السني 54",
+      "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds."),
+    h("m-salat", "اللهم صل وسلم على نبينا محمد", 10, "الطبراني بإسنادين أحدهما جيد (صحيح الترغيب والترهيب 1/273)",
+      "O Allah, send blessings and peace upon our Prophet Muhammad."),
 ]
 
 evening = [
@@ -82,6 +105,22 @@ evening = [
     h("e-kalimat", "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ", 3, "صحيح مسلم",
       "I seek refuge in the perfect words of Allah from the evil of what He has created."),
     h("e-subhan", "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ", 100, "صحيح مسلم", "Glory be to Allah and praise be to Him."),
+    h("e-ashhaduk", "اللهم إني أمسيت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك", 4,
+      "أبو داود 4/317، والبخاري في الأدب المفرد 1201، والنسائي في عمل اليوم والليلة 9", "The evening form of the testimony, four times."),
+    h("e-nima", "اللهم ما أمسى بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر", 1,
+      "أبو داود 4/318، والنسائي في عمل اليوم والليلة 7، وابن حبان", "Whatever blessing I or any of Your creation have this evening is from You alone."),
+    h("e-afini", "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت", 3,
+      "أبو داود 4/324، وأحمد 5/42، والنسائي في عمل اليوم والليلة 22", "Well-being in body, hearing and sight; refuge from disbelief, poverty and the punishment of the grave."),
+    h("e-hasbi", "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم", 7, "ابن السني 71، وأبو داود 4/321",
+      "Allah is sufficient for me; in Him I trust, and He is Lord of the mighty Throne."),
+    h("e-fathaha", "أمسينا وأمسى الملك لله رب العالمين، اللهم إني أسألك خير هذه الليلة: فتحها، ونصرها، ونورها، وبركتها، وهداها، وأعوذ بك من شر ما فيها وشر ما بعدها", 1,
+      "أبو داود 4/322", "The good of this night: its opening, victory, light, blessing and guidance."),
+    h("e-fitra", "أمسينا على فطرة الإسلام، وعلى كلمة الإخلاص، وعلى دين نبينا محمد صلى الله عليه وسلم، وعلى ملة أبينا إبراهيم، حنيفاً مسلماً، وما كان من المشركين", 1,
+      "أحمد 3/406، وابن السني 34", "We have entered the evening upon the natural way of Islam and the religion of our Prophet Muhammad."),
+    h("e-tahlil", "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير", 10, "النسائي في عمل اليوم والليلة 24",
+      "None has the right to be worshipped but Allah alone, without partner, ten times."),
+    h("e-salat", "اللهم صل وسلم على نبينا محمد", 10, "الطبراني بإسنادين أحدهما جيد (صحيح الترغيب والترهيب 1/273)",
+      "O Allah, send blessings and peace upon our Prophet Muhammad."),
 ]
 
 after_prayer = [
@@ -117,11 +156,27 @@ sleep = [
     h("s-subhanallah", "سُبْحَانَ اللَّهِ", 33, "صحيح البخاري وصحيح مسلم", "Glory be to Allah."),
     h("s-alhamdulillah", "الْحَمْدُ لِلَّهِ", 33, "صحيح البخاري وصحيح مسلم", "Praise be to Allah."),
     h("s-allahuakbar", "اللَّهُ أَكْبَرُ", 34, "صحيح البخاري وصحيح مسلم", "Allah is the Greatest."),
+    h("s-khalaqta", "اللهم خلقت نفسي وأنت توفاها، لك مماتها ومحياها، إن أحييتها فاحفظها، وإن أمتها فاغفر لها، اللهم إني أسألك العافية", 1,
+      "مسلم 4/2083، وأحمد 2/79", "O Allah, You created my soul and You take it; its death and life are Yours. If You keep it alive, protect it; if You take it, forgive it."),
+    h("s-rabbas", "اللهم رب السموات السبع ورب العرش العظيم، ربنا ورب كل شيء، فالق الحب والنوى، ومنزل التوراة والإنجيل والفرقان، أعوذ بك من شر كل شيء أنت آخذ بناصيته، اللهم أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء، اقض عنا الدين وأغننا من الفقر", 1,
+      "مسلم 4/2084", "Lord of the seven heavens and the mighty Throne, You are the First and the Last; settle our debts and free us from poverty."),
+    h("s-atamana", "الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانا، فكم ممن لا كافي له ولا مؤوي", 1, "مسلم 4/2085",
+      "Praise be to Allah who fed us, gave us drink, sufficed us and sheltered us; how many have none to suffice or shelter them."),
+    h("s-alim", "اللهم عالم الغيب والشهادة، فاطر السموات والأرض، رب كل شيء ومليكه، أشهد أن لا إله إلا أنت، أعوذ بك من شر نفسي ومن شر الشيطان وشركه، وأن أقترف على نفسي سوءاً أو أجره إلى مسلم", 1,
+      "أبو داود 4/317", "Knower of the unseen and the seen, I seek refuge in You from the evil of my soul and of Satan."),
+    q("s-sajdah", 32, 1, 30, 1, "الترمذي والنسائي (صحيح الجامع 4/255)", "Surat as-Sajdah before sleeping."),
+    q("s-mulk", 67, 1, 30, 1, "الترمذي والنسائي (صحيح الجامع 4/255)", "Surat al-Mulk before sleeping."),
+    h("s-aslamtu", "اللهم أسلمت نفسي إليك، وفوضت أمري إليك، ووجهت وجهي إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجا منك إلا إليك، آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت", 1,
+      "البخاري 11/113، ومسلم 4/2081", "The last words before sleep: I submit myself to You and entrust my affairs to You; I believe in Your Book and Your Prophet."),
 ]
 
 waking = [
     h("w-ahyana", "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ", 1, "صحيح البخاري",
       "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection."),
+    h("w-afani", "الحمد لله الذي عافاني في جسدي، ورد علي روحي، وأذن لي بذكره", 1, "الترمذي 5/473",
+      "Praise be to Allah who gave me well-being in my body, returned my soul to me and allowed me to remember Him."),
+    h("w-taar", "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله العلي العظيم، رب اغفر لي", 1,
+      "البخاري مع الفتح 3/144، واللفظ لابن ماجه (صحيح ابن ماجه 2/335)", "For one who wakes in the night: then he asks forgiveness, and his supplication is answered."),
 ]
 
 adhkar = {
@@ -182,6 +237,21 @@ duas = {
         ]},
     ],
 }
+
+# Duas from Hisn al-Muslim (Sa'id ibn Ali ibn Wahf al-Qahtani), chosen and checked by hand from the
+# book's text with the references it gives (content/data/hisn_selected.json). Entries quoting the
+# Quran in their text are left out: the app shows Quranic text only from the verified mushaf.
+HISN = json.loads((pathlib.Path(__file__).parent / "hisn_selected.json").read_text(encoding="utf-8"))
+_by_id = {c["id"]: c for c in duas["categories"]}
+for cid, cat in HISN.items():
+    items = [{k: v for k, v in h(it["id"], it["text"], it["repeat"], it["source"]).items() if k != "meaning_en"}
+             for it in cat["items"]]
+    if cid in _by_id:
+        _by_id[cid]["items"].extend(items)
+    else:
+        duas["categories"].append({"id": cid, "titleKey": f"duas.{cid}", "symbol": cat["symbol"], "items": items})
+duas["version"] = 2
+adhkar["version"] = 2
 
 daily_ayat = {
     "version": 1,

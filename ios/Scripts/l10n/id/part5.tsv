@@ -86,13 +86,11 @@ widget.ayah.openApp	Buka aplikasi untuk memasang Al-Qur'an
 watch.openPhone	Buka Mihrab di iPhone untuk menyinkronkan lokasi Anda.
 watch.noCompass	Jam ini tidak memiliki kompas; arah dihitung dari utara sejati.
 zakat.title	Kalkulator zakat
-zakat.intro	Masukkan harta yang Anda miliki sekarang. Harga Anda masukkan sendiri; tidak ada yang diambil otomatis.
 zakat.currency	Mata uang
 zakat.prices	Harga
 zakat.goldPrice	Harga 1 g emas (24k)
 zakat.silverPrice	Harga 1 g perak
 zakat.gramUnit	per gram
-zakat.pricesNote	Gunakan harga hari ini dari toko emas atau sumber tepercaya.
 zakat.nisabBasis	Dasar nisab
 zakat.nisab.gold	Emas (85 g)
 zakat.nisab.silver	Perak (595 g)
@@ -111,7 +109,6 @@ zakat.result	Hasil
 zakat.total	Harta bersih
 zakat.nisab	Nisab
 zakat.enterPrice	Masukkan harga
-zakat.needPrice	Masukkan harga emas atau perak untuk menghitung nisab.
 zakat.due	Zakat wajib (2,5 persen)
 zakat.belowNisab	Harta Anda di bawah nisab, jadi tidak wajib zakat.
 zakat.disclaimer	Perkiraan untuk kasus umum. Untuk harta yang rumit seperti saham, properti, atau usaha, tanyakan kepada ulama.

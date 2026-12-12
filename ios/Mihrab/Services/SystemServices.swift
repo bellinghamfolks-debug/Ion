@@ -1,3 +1,4 @@
+import SwiftUI
 import Foundation
 import UIKit
 import AVFoundation
@@ -29,12 +30,19 @@ final class SpeechService {
 
     func say(_ text: String) {
         if UIAccessibility.isVoiceOverRunning {
-            UIAccessibility.post(notification: .announcement, argument: text)
+            // Right after a double-tap VoiceOver is still speaking the button, and an ordinary
+            // announcement posted then is dropped. A high-priority announcement a moment later
+            // is always spoken, in the app's language.
+            var message = AttributedString(text)
+            message.accessibilitySpeechAnnouncementPriority = .high
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                AccessibilityNotification.Announcement(message).post()
+            }
             return
         }
         synth.stopSpeaking(at: .word)
         let u = AVSpeechUtterance(string: text)
-        u.voice = AVSpeechSynthesisVoice(language: L10n.isArabic ? "ar-SA" : "en-US")
+        u.voice = AVSpeechSynthesisVoice(language: L10n.speechLanguage)
         synth.speak(u)
     }
 

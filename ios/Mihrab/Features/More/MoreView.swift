@@ -26,15 +26,19 @@ struct MoreView: View {
             Section {
                 NavigationLink(value: Route.qibla) { MihrabListLabel("qibla.title", systemImage: "location.north.line") }
                 NavigationLink(value: Route.hijriCalendar) { MihrabListLabel("calendar.title", systemImage: "calendar") }
+                    .accessibilityIdentifier("more.calendar") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.ramadan) { MihrabListLabel("ramadan.title", systemImage: "moon.stars") }
                 NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
+                    .accessibilityIdentifier("more.zakat") // l10n-ignore (UI test identifier)
                 if model.remote.isEnabled("assistant") {
                     NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkles") }
                 }
             }
             Section {
                 NavigationLink(value: Route.settings) { MihrabListLabel("settings.title", systemImage: "gearshape") }
+                    .accessibilityIdentifier("more.settings") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.notificationSettings) { MihrabListLabel("settings.notifications", systemImage: "bell") }
+                    .accessibilityIdentifier("more.notifications") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.prayerSettings) { MihrabListLabel("settings.prayerCalculation", systemImage: "slider.horizontal.3") }
             }
             Section {
@@ -43,13 +47,13 @@ struct MoreView: View {
                         .badge(model.remote.announcements.count)
                 }
                 NavigationLink(value: Route.sources) { MihrabListLabel("sources.title", systemImage: "books.vertical") }
-                NavigationLink { LegalDocumentView(document: .privacy) } label: { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
-                NavigationLink { LegalDocumentView(document: .terms) } label: { MihrabListLabel("legal.terms.title", systemImage: "doc") }
-                NavigationLink { DiagnosticsView() } label: { MihrabListLabel("diag.title", systemImage: "checklist") }
-                NavigationLink { HelpView() } label: { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
+                NavigationLink(value: Route.privacy) { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
+                NavigationLink(value: Route.terms) { MihrabListLabel("legal.terms.title", systemImage: "doc") }
+                NavigationLink(value: Route.diagnostics) { MihrabListLabel("diag.title", systemImage: "checklist") }
+                NavigationLink(value: Route.help) { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
             }
             Section {
-                NavigationLink { AboutView() } label: { MihrabListLabel("about.title", systemImage: "info.circle") }
+                NavigationLink(value: Route.about) { MihrabListLabel("about.title", systemImage: "info.circle") }
                     .accessibilityIdentifier("more.about") // l10n-ignore (UI test identifier)
                 ContactDeveloperButton()
             } footer: {
@@ -78,6 +82,8 @@ struct SettingsView: View {
     @State private var confirmErase = false
     @State private var exportURL: URL?
     @State private var restartNotice = false
+    @State private var showPicker = false
+    @AppStorage("sounds.enabled") private var appSounds = true
 
     var body: some View {
         @Bindable var model = model
@@ -105,7 +111,8 @@ struct SettingsView: View {
             }
             Section("settings.location") {
                 LabeledContent("settings.currentLocation", value: model.settings.location?.name ?? L10n.t("common.notSet"))
-                NavigationLink { LocationPickerView { model.settings.location = $0 } } label: { Text("settings.changeLocation") }
+                Button { showPicker = true } label: { Text("settings.changeLocation") }
+                    .accessibilityIdentifier("settings.changeLocation") // l10n-ignore (UI test identifier)
                 Toggle("settings.travelMode", isOn: $model.settings.travelMode)
                 Text("settings.travelMode.footer").font(.caption).foregroundStyle(.secondary)
             }
@@ -116,6 +123,7 @@ struct SettingsView: View {
             }
             Section("settings.accessibility") {
                 Toggle("settings.haptics", isOn: $model.hapticsEnabled)
+                Toggle("settings.sounds", isOn: $appSounds)
                 Toggle("settings.spokenCountdown", isOn: $model.spokenCountdown)
                 Text("settings.accessibility.footer").font(.caption).foregroundStyle(.secondary)
             }
@@ -127,7 +135,7 @@ struct SettingsView: View {
             Section {
                 Toggle("settings.analytics", isOn: $analytics)
                     .onChange(of: analytics) { _, v in AnalyticsService.shared.isEnabled = v }
-                NavigationLink { LegalDocumentView(document: .privacy) } label: { Text("legal.privacy.title") }
+                NavigationLink(value: Route.privacy) { Text("legal.privacy.title") }
             } header: { Text("settings.privacy") } footer: { Text("settings.analytics.footer") }
             Section("settings.yourData") {
                 Button { exportURL = DataExporter(context: context).export() } label: { Label("settings.export", systemImage: "square.and.arrow.up") }
@@ -139,10 +147,14 @@ struct SettingsView: View {
         }
         .mihrabScreen(.more)
         .navigationTitle("settings.title")
-        .confirmationDialog("settings.erase.confirm", isPresented: $confirmErase, titleVisibility: .visible) {
+        .sheet(isPresented: $showPicker) {
+            LocationPickerView { model.settings.location = $0 }
+        }
+        .alert("settings.erase.confirm", isPresented: $confirmErase) {
             Button("settings.erase.action", role: .destructive) {
                 model.eraseAllData(modelContext: ModelContextProvider(context: context))
             }
+            Button("common.cancel", role: .cancel) {}
         } message: { Text("settings.erase.message") }
     }
 }

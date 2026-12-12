@@ -1,0 +1,30 @@
+location.useCurrent	استخدم موقعي الحالي	Use my current location
+location.currentFailed	تعذّر تحديد موقعك. تأكّد من السماح للتطبيق بالوصول إلى الموقع من الإعدادات، أو اختر مدينتك من القائمة.	Could not find your location. Make sure the app is allowed to use location in Settings, or pick your city from the list.
+diag.announce.ok	اكتمل الفحص، كل شيء سليم.	Check finished. Everything looks fine.
+diag.announce.issues	اكتمل الفحص، %d عناصر تحتاج انتباهك.	Check finished. %d items need your attention.
+zakat.goldKarat	عيار ذهبك	Your gold's karat
+zakat.karat	عيار %d	%dk
+zakat.loadingPrices	جارٍ جلب أسعار اليوم…	Getting today's prices…
+zakat.pricesUpdated	سعر السوق، آخر تحديث %@	Market price, updated %@
+zakat.refreshPrices	تحديث الأسعار	Refresh prices
+zakat.pricesOffline	لا يوجد اتصال لجلب الأسعار. أدخلها يدويًا أو حاول لاحقًا.	No connection to get prices. Enter them yourself or try again later.
+adhan.play	تشغيل الأذان عند دخول الوقت	Play the adhan at prayer time
+adhan.voice	صوت الأذان	Adhan voice
+adhan.fullInApp	الأذان كاملًا إذا كان التطبيق مفتوحًا	Full adhan when the app is open
+adhan.listen	استمع إلى الأذان	Listen to the adhan
+adhan.footer	يُرفع الأذان في تنبيه كل صلاة من الصلوات الخمس. يسمح iOS بنحو ٣٠ ثانية في التنبيه، فإذا فتحت التنبيه أو كان التطبيق مفتوحًا أكمل التطبيق الأذان كاملًا. تأكّد من أن الجرس غير صامت.	The adhan sounds in the alert for each of the five prayers. iOS allows about 30 seconds in an alert; when you open the alert or the app is open, the app plays the whole adhan. Make sure the ringer is not silenced.
+settings.sounds	أصوات التطبيق (الأذكار والقبلة وتسجيل الصلاة)	App sounds (adhkar, Qibla, logging a prayer)
+misbaha.soundHint	الأصوات تتبع زر الصامت في جهازك؛ إذا لم تسمعها فتأكّد أن الجهاز ليس على الوضع الصامت.	Sounds follow your phone's silent switch; if you cannot hear them, make sure silent mode is off.
+duas.home	البيت واللباس	Home and clothing
+duas.purity	الخلاء والوضوء	Restroom and wudu
+duas.prayer	أدعية في الصلاة	In the prayer
+duas.witr	الوتر والقنوت	Witr and qunut
+duas.debt	الدَّين والرزق	Debt and provision
+duas.repentance	الاستغفار والتوبة	Seeking forgiveness
+duas.sick	المرض والعيادة	Illness and visiting the sick
+duas.funeral	الجنائز والتعزية	Funerals and condolence
+duas.food	الطعام والشراب	Food and drink
+duas.family	الزواج والأولاد	Marriage and children
+duas.social	آداب ومعاملات	Manners and dealings
+duas.protection	التحصين	Protection
+duas.hajj	الحج والعمرة	Hajj and umrah

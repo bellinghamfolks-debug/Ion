@@ -146,7 +146,13 @@ struct APIClient: Sendable {
     }()
 
     private func request(_ path: String, method: String = "GET", body: Data? = nil, token: String? = nil) -> URLRequest {
-        var r = URLRequest(url: base.appendingPathComponent(path))
+        var url = base.appendingPathComponent(path)
+        if let q = path.firstIndex(of: "?"),
+           var c = URLComponents(url: base.appendingPathComponent(String(path[..<q])), resolvingAgainstBaseURL: false) {
+            c.percentEncodedQuery = String(path[path.index(after: q)...])
+            url = c.url ?? url
+        }
+        var r = URLRequest(url: url)
         r.httpMethod = method
         r.setValue("application/json", forHTTPHeaderField: "Accept")
         r.setValue(AppConfig.appVersion, forHTTPHeaderField: "X-App-Version")

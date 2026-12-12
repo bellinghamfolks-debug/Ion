@@ -143,11 +143,11 @@ struct NotificationSettingsView: View {
                 Section { Button("onboarding.notifications.allow") { Task { await NotificationService.shared.requestAuthorization(); await refresh() } } }
             }
 
+            AdhanSection()
+
             Section {
                 ForEach(Prayer.allCases) { prayer in
-                    NavigationLink {
-                        PrayerAlertDetail(prayer: prayer)
-                    } label: {
+                    NavigationLink(value: Route.prayerAlert(prayer)) {
                         HStack {
                             Label(prayer.localizedName, systemImage: prayer.symbolName)
                             Spacer()
@@ -199,6 +199,62 @@ struct NotificationSettingsView: View {
                 }
             }
         }
+    }
+}
+
+/// The adhan in one place: on or off for all five prayers, whose voice, and a button to hear it.
+struct AdhanSection: View {
+    @Environment(AppModel.self) private var model
+    @AppStorage("adhan.lastVoice") private var lastVoice = ReminderPreferences.defaultAdhanSound
+    @AppStorage("adhan.fullInApp") private var fullInApp = true
+    @State private var player = FullAdhanPlayer.shared
+
+    private var voices: [AdhanSound] { AdhanLibrary.shared.all.filter { $0.id.hasPrefix("adhan_") } }
+    private let five = Prayer.allCases.filter(\.isObligatory)
+
+    private var adhanOn: Bool { five.contains { model.settings.reminders[$0].enabled && model.settings.reminders[$0].soundID.hasPrefix("adhan_") } }
+
+    private var currentVoice: String {
+        five.lazy.map { model.settings.reminders[$0].soundID }.first { $0.hasPrefix("adhan_") } ?? lastVoice
+    }
+
+    var body: some View {
+        Section {
+            Toggle(isOn: Binding(get: { adhanOn }, set: setAdhan)) {
+                Label("adhan.play", systemImage: "speaker.wave.3")
+            }
+            if adhanOn {
+                Picker("adhan.voice", selection: Binding(get: { currentVoice }, set: setVoice)) {
+                    ForEach(voices) { Text($0.displayName).tag($0.id) }
+                }
+                Toggle("adhan.fullInApp", isOn: $fullInApp)
+            }
+            Button {
+                if player.isPlaying { player.stop() }
+                else { player.play(soundID: currentVoice, prayerName: nil) }
+            } label: {
+                Label(LocalizedStringKey(player.isPlaying ? "adhan.stop" : "adhan.listen"),
+                      systemImage: player.isPlaying ? "stop.circle" : "play.circle")
+            }
+        } header: { Text("adhan.title") } footer: { Text("adhan.footer") }
+    }
+
+    private func setAdhan(_ on: Bool) {
+        var r = model.settings.reminders
+        for p in five {
+            r[p].enabled = true
+            r[p].soundID = on ? currentVoice : "default"
+        }
+        model.settings.reminders = r
+    }
+
+    private func setVoice(_ id: String) {
+        lastVoice = id
+        var r = model.settings.reminders
+        for p in five where r[p].soundID.hasPrefix("adhan_") { r[p].soundID = id }
+        model.settings.reminders = r
+        AdhanLibrary.shared.stopPreview()
+        if let sound = AdhanLibrary.shared.sound(id: id) { AdhanLibrary.shared.preview(sound) }
     }
 }
 

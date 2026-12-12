@@ -26,6 +26,17 @@ enum Route: Hashable {
     case khatma
     case trackers
     case stats
+    case privacy
+    case terms
+    case diagnostics
+    case help
+    case about
+    case zakatFitr
+    case laylatAlQadr
+    case translations
+    case reciterDownloads
+    case quranSettings
+    case prayerAlert(Prayer)
 }
 
 /// Central navigation state, so notifications, widgets, Siri and deep links can open any screen.
@@ -53,6 +64,18 @@ final class AppRouter {
             tab = .prayer; prayerPath = [route]
         default:
             tab = .more; morePath = [route]
+        }
+    }
+
+    /// Opens a screen inside the tab the user is already on, so Back returns to where they were.
+    /// (`go` is for deep links, widgets and Siri, which choose the tab themselves.)
+    func push(_ route: Route) {
+        switch tab {
+        case .home: homePath.append(route)
+        case .prayer: prayerPath.append(route)
+        case .quran: quranPath.append(route)
+        case .worship: worshipPath.append(route)
+        case .more: morePath.append(route)
         }
     }
 

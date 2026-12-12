@@ -56,7 +56,7 @@ struct QuranReaderView: View {
             }
         }
         .sheet(item: $tafsirAyah) { ayah in TafsirSheet(ayah: ayah) }
-        .sheet(isPresented: $showSettings) { NavigationStack { QuranSettingsView() }.presentationDetents([.medium, .large]) }
+        .sheet(isPresented: $showSettings) { NavigationStack { QuranSettingsView().routeDestinations() }.presentationDetents([.large]) }
         .confirmationDialog(Text(selected.map { L10n.t("quran.ayahActions", $0.reference) } ?? ""),
                             isPresented: Binding(get: { selected != nil }, set: { if !$0 { selected = nil } }),
                             presenting: selected) { ayah in
@@ -210,7 +210,7 @@ struct QuranReaderView: View {
 
     private func bookmark(_ ayah: Ayah) {
         context.insert(QuranBookmark(surah: ayah.surah, ayah: ayah.number))
-        Haptics.success()
+        MisbahaFeedback.shared.done()
     }
 
     private func shareText(_ ayah: Ayah) -> String {

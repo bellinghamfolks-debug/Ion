@@ -86,13 +86,11 @@ widget.ayah.openApp	Kur'an'ı yüklemek için uygulamayı açın
 watch.openPhone	Konumunuzu eşzamanlamak için iPhone'da Mihrab'ı açın.
 watch.noCompass	Bu saatte pusula yok; yön coğrafi kuzeye göredir.
 zakat.title	Zekât hesaplayıcı
-zakat.intro	Şu an sahip olduklarınızı girin. Fiyatları siz girersiniz; hiçbir şey otomatik çekilmez.
 zakat.currency	Para birimi
 zakat.prices	Fiyatlar
 zakat.goldPrice	1 g altın fiyatı (24 ayar)
 zakat.silverPrice	1 g gümüş fiyatı
 zakat.gramUnit	gram başına
-zakat.pricesNote	Bugünkü fiyatı bir kuyumcudan ya da güvendiğiniz bir kaynaktan alın.
 zakat.nisabBasis	Nisap esası
 zakat.nisab.gold	Altın (85 g)
 zakat.nisab.silver	Gümüş (595 g)
@@ -111,7 +109,6 @@ zakat.result	Sonuç
 zakat.total	Net servet
 zakat.nisab	Nisap
 zakat.enterPrice	Fiyatı girin
-zakat.needPrice	Nisabı hesaplamak için altın ya da gümüş fiyatını girin.
 zakat.due	Verilecek zekât (yüzde 2,5)
 zakat.belowNisab	Servetiniz nisabın altında, zekât gerekmez.
 zakat.disclaimer	Yaygın durumlar için bir tahmindir. Hisse, gayrimenkul ya da işletme gibi karmaşık varlıklar için bir âlime danışın.

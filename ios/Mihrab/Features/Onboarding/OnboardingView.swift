@@ -196,6 +196,8 @@ struct LocationPickerView: View {
     @State private var online: [SavedLocation] = []
     @State private var lat = ""
     @State private var lon = ""
+    @State private var locating = false
+    @State private var locateFailed = false
 
     private var filtered: [CityEntry] {
         guard !query.isEmpty else { return CityEntry.all }
@@ -208,6 +210,33 @@ struct LocationPickerView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    Button {
+                        Task {
+                            locating = true
+                            if !model.location.isAuthorized {
+                                model.location.requestPermission()
+                                // Wait for the answer to the permission prompt.
+                                for _ in 0..<40 where !model.location.isAuthorized {
+                                    try? await Task.sleep(for: .milliseconds(500))
+                                }
+                            }
+                            let place = await model.location.currentPlace()
+                            locating = false
+                            if let place { pick(place) } else { locateFailed = true }
+                        }
+                    } label: {
+                        HStack {
+                            Label("location.useCurrent", systemImage: "location.fill")
+                            Spacer()
+                            if locating { ProgressView().accessibilityHidden(true) }
+                        }
+                    }
+                    .disabled(locating)
+                    if locateFailed {
+                        Text("location.currentFailed").font(.footnote).foregroundStyle(.secondary)
+                    }
+                }
                 if !online.isEmpty {
                     Section("location.searchResults") {
                         ForEach(online, id: \.self) { place in
@@ -244,7 +273,12 @@ struct LocationPickerView: View {
             .onSubmit(of: .search) { Task { online = await model.location.search(query) } }
             .mihrabScreen(.home)
             .navigationTitle("location.title")
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } } }
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("common.cancel") { dismiss() }
+                        .accessibilityIdentifier("location.cancel") // l10n-ignore (UI test identifier)
+                }
+            }
         }
     }
 

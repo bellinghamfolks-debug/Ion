@@ -18,6 +18,10 @@ public enum L10n {
 
     /// Arabic, Urdu and Persian read right to left.
     public static var isRightToLeft: Bool { ["ar", "ur", "fa"].contains(languageCode) }
+    /// A speech voice for the interface language.
+    public static var speechLanguage: String {
+        ["ar": "ar-SA", "ur": "ur-PK", "fa": "fa-IR", "id": "id-ID", "tr": "tr-TR", "bn": "bn-IN"][languageCode] ?? "en-US"
+    }
 }
 
 public extension Prayer {
@@ -87,7 +91,11 @@ public enum TimeText {
         let f = DateComponentsFormatter()
         f.allowedUnits = interval >= 3600 ? [.hour, .minute] : [.minute]
         f.unitsStyle = .full
-        f.calendar?.locale = Locale.current
+        // The formatter has no calendar of its own; give it one in the app's language so the
+        // spoken words match the interface (and VoiceOver's voice) rather than the system's.
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.locale = Locale(identifier: L10n.languageCode)
+        f.calendar = calendar
         return f.string(from: max(60, interval)) ?? ""
     }
 

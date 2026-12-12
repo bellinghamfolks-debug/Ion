@@ -128,15 +128,15 @@ struct AboutView: View {
                 ContactDeveloperButton()
                 ContactDeveloperButton(titleKey: "contact.suggest", systemImage: "lightbulb", subjectKey: "contact.suggest")
                 ContactDeveloperButton(titleKey: "contact.contentError", systemImage: "exclamationmark.bubble", subjectKey: "contact.contentError")
-                NavigationLink { DiagnosticsView() } label: { MihrabListLabel("contact.reportProblem", systemImage: "stethoscope") }
+                NavigationLink(value: Route.diagnostics) { MihrabListLabel("contact.reportProblem", systemImage: "stethoscope") }
                 LabeledContent {
                     Text(verbatim: Support.email).font(.footnote).textSelection(.enabled)
                 } label: { Text("contact.email") }
             } header: { Text("contact.section") } footer: { Text("contact.footer") }
 
             Section {
-                NavigationLink { LegalDocumentView(document: .privacy) } label: { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
-                NavigationLink { LegalDocumentView(document: .terms) } label: { MihrabListLabel("legal.terms.title", systemImage: "doc") }
+                NavigationLink(value: Route.privacy) { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
+                NavigationLink(value: Route.terms) { MihrabListLabel("legal.terms.title", systemImage: "doc") }
                 NavigationLink(value: Route.sources) { MihrabListLabel("sources.title", systemImage: "books.vertical") }
             }
 

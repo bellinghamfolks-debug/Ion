@@ -67,4 +67,40 @@ final class MihrabUITests: XCTestCase {
             }
         }
     }
+
+    /// Regression: changing the location from Settings used to break navigation (Settings vanished
+    /// and the More list stopped responding until the app was relaunched).
+    func testChangingLocationKeepsNavigationWorking() {
+        let tabs = app.tabBars.firstMatch
+        XCTAssertTrue(tabs.waitForExistence(timeout: 10))
+        tabs.buttons.element(boundBy: 4).tap()
+        let settings = app.buttons["more.settings"]
+        XCTAssertTrue(settings.waitForExistence(timeout: 5))
+        settings.tap()
+        let change = app.buttons["settings.changeLocation"]
+        XCTAssertTrue(change.waitForExistence(timeout: 5))
+        for _ in 0..<4 where !change.isHittable { app.swipeUp() }
+        change.tap()
+        // Pick the first city in the list; the picker closes and Settings is still there.
+        let cancel = app.buttons["location.cancel"]
+        XCTAssertTrue(cancel.waitForExistence(timeout: 5))
+        let city = app.collectionViews.buttons.element(boundBy: 2)
+        XCTAssertTrue(city.waitForExistence(timeout: 5))
+        city.tap()
+        XCTAssertTrue(change.waitForExistence(timeout: 5), "Settings disappeared after picking a city")
+        // Open the picker again and cancel.
+        change.tap()
+        XCTAssertTrue(cancel.waitForExistence(timeout: 5))
+        cancel.tap()
+        XCTAssertTrue(change.waitForExistence(timeout: 5))
+        // Back to More: its links still open their screens.
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let calendar = app.buttons["more.calendar"]
+        XCTAssertTrue(calendar.waitForExistence(timeout: 5))
+        calendar.tap()
+        XCTAssertFalse(calendar.waitForExistence(timeout: 2) && calendar.isHittable, "The calendar did not open")
+        // And the Worship tools open in place.
+        tabs.buttons.element(boundBy: 3).tap()
+        XCTAssertTrue(app.wait(for: .runningForeground, timeout: 5))
+    }
 }

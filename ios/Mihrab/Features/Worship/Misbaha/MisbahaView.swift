@@ -149,7 +149,7 @@ struct MisbahaView: View {
     @State private var showPicker = false
     @State private var confirmReset = false
     @AppStorage("misbaha.material") private var material: BeadMaterial = .amber
-    @AppStorage("misbaha.sound") private var soundOn = false
+    @AppStorage("misbaha.sound") private var soundOn = true
     @AppStorage("misbaha.haptics") private var hapticsOn = true
     @AppStorage("misbaha.keepAwake") private var keepAwake = true
     @AppStorage("misbaha.showMeaning") private var showMeaning = true
@@ -201,8 +201,9 @@ struct MisbahaView: View {
         .sheet(isPresented: $showSettings) { MisbahaSettingsSheet(misbaha: misbaha) }
         .sheet(isPresented: $showStats) { MisbahaStatsSheet(misbaha: misbaha) }
         .sheet(isPresented: $showPicker) { DhikrPickerSheet(misbaha: misbaha) { beadOffset = Double(misbaha.count) } }
-        .confirmationDialog(Text("misbaha.resetConfirm"), isPresented: $confirmReset, titleVisibility: .visible) {
-            Button("common.reset", role: .destructive) { misbaha.reset(); withAnimation { beadOffset = Double(misbaha.count) } }
+        .alert(Text("misbaha.resetConfirm"), isPresented: $confirmReset) {
+            Button("common.reset", role: .destructive) { misbaha.reset(); MisbahaFeedback.shared.resetDone(); withAnimation { beadOffset = Double(misbaha.count) } }
+            Button("common.cancel", role: .cancel) {}
         }
         .onAppear {
             beadOffset = Double(misbaha.count)
@@ -486,7 +487,7 @@ struct MisbahaSettingsSheet: View {
     let misbaha: MisbahaModel
     @Environment(\.dismiss) private var dismiss
     @AppStorage("misbaha.material") private var material: BeadMaterial = .amber
-    @AppStorage("misbaha.sound") private var soundOn = false
+    @AppStorage("misbaha.sound") private var soundOn = true
     @AppStorage("misbaha.haptics") private var hapticsOn = true
     @AppStorage("misbaha.keepAwake") private var keepAwake = true
     @AppStorage("misbaha.showMeaning") private var showMeaning = true
@@ -529,13 +530,18 @@ struct MisbahaSettingsSheet: View {
                     Toggle("misbaha.sound", isOn: $soundOn)
                     Toggle("misbaha.keepAwake", isOn: $keepAwake)
                     Toggle("misbaha.showMeaning", isOn: $showMeaning)
-                } footer: { Text("misbaha.widgetHint") }
+                } footer: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("misbaha.soundHint")
+                        Text("misbaha.widgetHint")
+                    }
+                }
             }
             .navigationTitle("misbaha.settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } } }
         }
-        .presentationDetents([.medium, .large])
+        .presentationDetents([.large])
     }
 }
 

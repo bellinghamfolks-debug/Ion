@@ -121,7 +121,8 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
         -> UNNotificationPresentationOptions {
         // With the app open, the whole adhan plays in the app instead of the 29-second clip.
         let info = notification.request.content.userInfo
-        if info["kind"] as? String == "adhan", let sound = info["sound"] as? String, sound.hasPrefix("adhan_") {
+        let fullInApp = UserDefaults.standard.object(forKey: "adhan.fullInApp") as? Bool ?? true
+        if fullInApp, info["kind"] as? String == "adhan", let sound = info["sound"] as? String, sound.hasPrefix("adhan_") {
             let name = (info["prayer"] as? String).flatMap(Prayer.init(rawValue:))?.localizedName
             await MainActor.run { FullAdhanPlayer.shared.play(soundID: sound, prayerName: name) }
             return [.banner, .list]

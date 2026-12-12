@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "reviewStatus": "pending",
  "categories": [
   {
@@ -150,6 +150,78 @@
      "repeat": 100,
      "source": "صحيح البخاري وصحيح مسلم",
      "meaning_en": "I seek Allah's forgiveness and turn to Him in repentance."
+    },
+    {
+     "id": "m-ashhaduk",
+     "type": "hadith",
+     "text": "اللهم إني أصبحت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك",
+     "repeat": 4,
+     "source": "أبو داود 4/317، والبخاري في الأدب المفرد 1201، والنسائي في عمل اليوم والليلة 9",
+     "meaning_en": "O Allah, this morning I call You, the bearers of Your Throne, Your angels and all Your creation to witness that You are Allah, none has the right to be worshipped but You alone, and that Muhammad is Your servant and Messenger."
+    },
+    {
+     "id": "m-nima",
+     "type": "hadith",
+     "text": "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر",
+     "repeat": 1,
+     "source": "أبو داود 4/318، والنسائي في عمل اليوم والليلة 7، وابن حبان",
+     "meaning_en": "O Allah, whatever blessing I or any of Your creation have this morning is from You alone, without partner; Yours is the praise and the thanks."
+    },
+    {
+     "id": "m-afini",
+     "type": "hadith",
+     "text": "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت",
+     "repeat": 3,
+     "source": "أبو داود 4/324، وأحمد 5/42، والنسائي في عمل اليوم والليلة 22",
+     "meaning_en": "O Allah, grant me well-being in my body, my hearing and my sight. I seek refuge in You from disbelief, poverty and the punishment of the grave."
+    },
+    {
+     "id": "m-hasbi",
+     "type": "hadith",
+     "text": "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم",
+     "repeat": 7,
+     "source": "ابن السني 71، وأبو داود 4/321",
+     "meaning_en": "Allah is sufficient for me; none has the right to be worshipped but Him. In Him I trust, and He is Lord of the mighty Throne."
+    },
+    {
+     "id": "m-fathahu",
+     "type": "hadith",
+     "text": "أصبحنا وأصبح الملك لله رب العالمين، اللهم إني أسألك خير هذا اليوم: فتحه، ونصره، ونوره، وبركته، وهداه، وأعوذ بك من شر ما فيه وشر ما بعده",
+     "repeat": 1,
+     "source": "أبو داود 4/322",
+     "meaning_en": "We have entered the morning and the dominion belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day: its opening, victory, light, blessing and guidance."
+    },
+    {
+     "id": "m-tahlil100",
+     "type": "hadith",
+     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير",
+     "repeat": 100,
+     "source": "البخاري 4/95، ومسلم 4/2071",
+     "meaning_en": "One hundred times in the day: none has the right to be worshipped but Allah alone, without partner."
+    },
+    {
+     "id": "m-adada",
+     "type": "hadith",
+     "text": "سبحان الله وبحمده عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته",
+     "repeat": 3,
+     "source": "مسلم 4/2090",
+     "meaning_en": "Glory and praise be to Allah, as many as His creation, as much as pleases Him, as weighty as His Throne and as abundant as His words."
+    },
+    {
+     "id": "m-ilman",
+     "type": "hadith",
+     "text": "اللهم إني أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً",
+     "repeat": 1,
+     "source": "ابن ماجه 925، وابن السني 54",
+     "meaning_en": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds."
+    },
+    {
+     "id": "m-salat",
+     "type": "hadith",
+     "text": "اللهم صل وسلم على نبينا محمد",
+     "repeat": 10,
+     "source": "الطبراني بإسنادين أحدهما جيد (صحيح الترغيب والترهيب 1/273)",
+     "meaning_en": "O Allah, send blessings and peace upon our Prophet Muhammad."
     }
    ]
   },
@@ -297,6 +369,70 @@
      "repeat": 100,
      "source": "صحيح مسلم",
      "meaning_en": "Glory be to Allah and praise be to Him."
+    },
+    {
+     "id": "e-ashhaduk",
+     "type": "hadith",
+     "text": "اللهم إني أمسيت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك",
+     "repeat": 4,
+     "source": "أبو داود 4/317، والبخاري في الأدب المفرد 1201، والنسائي في عمل اليوم والليلة 9",
+     "meaning_en": "The evening form of the testimony, four times."
+    },
+    {
+     "id": "e-nima",
+     "type": "hadith",
+     "text": "اللهم ما أمسى بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر",
+     "repeat": 1,
+     "source": "أبو داود 4/318، والنسائي في عمل اليوم والليلة 7، وابن حبان",
+     "meaning_en": "Whatever blessing I or any of Your creation have this evening is from You alone."
+    },
+    {
+     "id": "e-afini",
+     "type": "hadith",
+     "text": "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت",
+     "repeat": 3,
+     "source": "أبو داود 4/324، وأحمد 5/42، والنسائي في عمل اليوم والليلة 22",
+     "meaning_en": "Well-being in body, hearing and sight; refuge from disbelief, poverty and the punishment of the grave."
+    },
+    {
+     "id": "e-hasbi",
+     "type": "hadith",
+     "text": "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم",
+     "repeat": 7,
+     "source": "ابن السني 71، وأبو داود 4/321",
+     "meaning_en": "Allah is sufficient for me; in Him I trust, and He is Lord of the mighty Throne."
+    },
+    {
+     "id": "e-fathaha",
+     "type": "hadith",
+     "text": "أمسينا وأمسى الملك لله رب العالمين، اللهم إني أسألك خير هذه الليلة: فتحها، ونصرها، ونورها، وبركتها، وهداها، وأعوذ بك من شر ما فيها وشر ما بعدها",
+     "repeat": 1,
+     "source": "أبو داود 4/322",
+     "meaning_en": "The good of this night: its opening, victory, light, blessing and guidance."
+    },
+    {
+     "id": "e-fitra",
+     "type": "hadith",
+     "text": "أمسينا على فطرة الإسلام، وعلى كلمة الإخلاص، وعلى دين نبينا محمد صلى الله عليه وسلم، وعلى ملة أبينا إبراهيم، حنيفاً مسلماً، وما كان من المشركين",
+     "repeat": 1,
+     "source": "أحمد 3/406، وابن السني 34",
+     "meaning_en": "We have entered the evening upon the natural way of Islam and the religion of our Prophet Muhammad."
+    },
+    {
+     "id": "e-tahlil",
+     "type": "hadith",
+     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير",
+     "repeat": 10,
+     "source": "النسائي في عمل اليوم والليلة 24",
+     "meaning_en": "None has the right to be worshipped but Allah alone, without partner, ten times."
+    },
+    {
+     "id": "e-salat",
+     "type": "hadith",
+     "text": "اللهم صل وسلم على نبينا محمد",
+     "repeat": 10,
+     "source": "الطبراني بإسنادين أحدهما جيد (صحيح الترغيب والترهيب 1/273)",
+     "meaning_en": "O Allah, send blessings and peace upon our Prophet Muhammad."
     }
    ]
   },
@@ -531,6 +667,70 @@
      "repeat": 34,
      "source": "صحيح البخاري وصحيح مسلم",
      "meaning_en": "Allah is the Greatest."
+    },
+    {
+     "id": "s-khalaqta",
+     "type": "hadith",
+     "text": "اللهم خلقت نفسي وأنت توفاها، لك مماتها ومحياها، إن أحييتها فاحفظها، وإن أمتها فاغفر لها، اللهم إني أسألك العافية",
+     "repeat": 1,
+     "source": "مسلم 4/2083، وأحمد 2/79",
+     "meaning_en": "O Allah, You created my soul and You take it; its death and life are Yours. If You keep it alive, protect it; if You take it, forgive it."
+    },
+    {
+     "id": "s-rabbas",
+     "type": "hadith",
+     "text": "اللهم رب السموات السبع ورب العرش العظيم، ربنا ورب كل شيء، فالق الحب والنوى، ومنزل التوراة والإنجيل والفرقان، أعوذ بك من شر كل شيء أنت آخذ بناصيته، اللهم أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء، اقض عنا الدين وأغننا من الفقر",
+     "repeat": 1,
+     "source": "مسلم 4/2084",
+     "meaning_en": "Lord of the seven heavens and the mighty Throne, You are the First and the Last; settle our debts and free us from poverty."
+    },
+    {
+     "id": "s-atamana",
+     "type": "hadith",
+     "text": "الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانا، فكم ممن لا كافي له ولا مؤوي",
+     "repeat": 1,
+     "source": "مسلم 4/2085",
+     "meaning_en": "Praise be to Allah who fed us, gave us drink, sufficed us and sheltered us; how many have none to suffice or shelter them."
+    },
+    {
+     "id": "s-alim",
+     "type": "hadith",
+     "text": "اللهم عالم الغيب والشهادة، فاطر السموات والأرض، رب كل شيء ومليكه، أشهد أن لا إله إلا أنت، أعوذ بك من شر نفسي ومن شر الشيطان وشركه، وأن أقترف على نفسي سوءاً أو أجره إلى مسلم",
+     "repeat": 1,
+     "source": "أبو داود 4/317",
+     "meaning_en": "Knower of the unseen and the seen, I seek refuge in You from the evil of my soul and of Satan."
+    },
+    {
+     "id": "s-sajdah",
+     "type": "quran",
+     "quran": {
+      "surah": 32,
+      "from": 1,
+      "to": 30
+     },
+     "repeat": 1,
+     "source": "الترمذي والنسائي (صحيح الجامع 4/255)",
+     "meaning_en": "Surat as-Sajdah before sleeping."
+    },
+    {
+     "id": "s-mulk",
+     "type": "quran",
+     "quran": {
+      "surah": 67,
+      "from": 1,
+      "to": 30
+     },
+     "repeat": 1,
+     "source": "الترمذي والنسائي (صحيح الجامع 4/255)",
+     "meaning_en": "Surat al-Mulk before sleeping."
+    },
+    {
+     "id": "s-aslamtu",
+     "type": "hadith",
+     "text": "اللهم أسلمت نفسي إليك، وفوضت أمري إليك، ووجهت وجهي إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجا منك إلا إليك، آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت",
+     "repeat": 1,
+     "source": "البخاري 11/113، ومسلم 4/2081",
+     "meaning_en": "The last words before sleep: I submit myself to You and entrust my affairs to You; I believe in Your Book and Your Prophet."
     }
    ]
   },
@@ -546,6 +746,22 @@
      "repeat": 1,
      "source": "صحيح البخاري",
      "meaning_en": "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection."
+    },
+    {
+     "id": "w-afani",
+     "type": "hadith",
+     "text": "الحمد لله الذي عافاني في جسدي، ورد علي روحي، وأذن لي بذكره",
+     "repeat": 1,
+     "source": "الترمذي 5/473",
+     "meaning_en": "Praise be to Allah who gave me well-being in my body, returned my soul to me and allowed me to remember Him."
+    },
+    {
+     "id": "w-taar",
+     "type": "hadith",
+     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله العلي العظيم، رب اغفر لي",
+     "repeat": 1,
+     "source": "البخاري مع الفتح 3/144، واللفظ لابن ماجه (صحيح ابن ماجه 2/335)",
+     "meaning_en": "For one who wakes in the night: then he asks forgiveness, and his supplication is answered."
     }
    ]
   }

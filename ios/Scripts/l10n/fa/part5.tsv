@@ -86,13 +86,11 @@ widget.ayah.openApp	برای نصب قرآن برنامه را باز کنید
 watch.openPhone	برای همگام‌سازی موقعیت، محراب را در iPhone باز کنید.
 watch.noCompass	این ساعت قطب‌نما ندارد؛ جهت نسبت به شمال حقیقی است.
 zakat.title	محاسبه‌گر زکات
-zakat.intro	آنچه اکنون دارید را وارد کنید. قیمت‌ها را خودتان وارد می‌کنید؛ چیزی خودکار دریافت نمی‌شود.
 zakat.currency	واحد پول
 zakat.prices	قیمت‌ها
 zakat.goldPrice	قیمت ۱ گرم طلا (۲۴ عیار)
 zakat.silverPrice	قیمت ۱ گرم نقره
 zakat.gramUnit	هر گرم
-zakat.pricesNote	قیمت امروز را از طلافروش یا منبعی مطمئن بگیرید.
 zakat.nisabBasis	مبنای نصاب
 zakat.nisab.gold	طلا (۸۵ گرم)
 zakat.nisab.silver	نقره (۵۹۵ گرم)
@@ -111,7 +109,6 @@ zakat.result	نتیجه
 zakat.total	دارایی خالص
 zakat.nisab	نصاب
 zakat.enterPrice	قیمت را وارد کنید
-zakat.needPrice	برای محاسبهٔ نصاب، قیمت طلا یا نقره را وارد کنید.
 zakat.due	زکات واجب (۲٫۵ درصد)
 zakat.belowNisab	دارایی شما کمتر از نصاب است، پس زکات واجب نیست.
 zakat.disclaimer	برآوردی برای موارد رایج. برای دارایی‌های پیچیده مانند سهام، ملک یا کسب‌وکار با عالمی مشورت کنید.

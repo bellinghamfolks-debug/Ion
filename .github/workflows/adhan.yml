@@ -8,11 +8,9 @@ jobs:
     steps:
       - name: Probe
         run: |
-          curl -sSL -m 60 "https://quranenc.com/api/v1/translations/list" | python3 -c "
-          import json,sys,collections
-          t=json.load(sys.stdin)['translations']
-          print('TOTAL',len(t))
-          c=collections.Counter(x.get('language_iso_code') for x in t); print('CODES',dict(c))
-          for x in t:
-            if 'arab' in x['key'] or x.get('language_iso_code') in ('ar','ur','fa','tr','id','bn'): print('ITEM',x['key'],x.get('language_iso_code'),x.get('version'),x.get('title'))
-          "
+          curl -sSL -m 60 https://quranenc.com/openapi.json | python3 -c "import json,sys;d=json.load(sys.stdin);[print('PATH',p,list(v)) for p,v in d.get('paths',{}).items()]" || true
+          for k in arabic_moyassar arabic_mokhtasar; do
+            for u in "https://quranenc.com/api/v1/translations/info/$k" "https://quranenc.com/api/v1/translation/info/$k" "https://quranenc.com/api/v1/translation/aya/$k/2/255"; do
+              code=$(curl -sSL -m 40 -o /tmp/b -w '%{http_code}' "$u"); echo "GOT $code $u"; python3 -c "import json;d=json.load(open('/tmp/b'));print('BODY',json.dumps(d,ensure_ascii=False)[:500])" 2>/dev/null || head -c 200 /tmp/b; echo
+            done
+          done

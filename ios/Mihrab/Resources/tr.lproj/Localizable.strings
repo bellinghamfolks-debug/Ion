@@ -93,6 +93,7 @@
 "common.done" = "Bitti";
 "common.inDays" = "%ld gün içinde";
 "common.less" = "Daha az";
+"common.loading" = "Yükleniyor";
 "common.more" = "Daha fazla";
 "common.next" = "Sonraki";
 "common.nextDay" = "Sonraki gün";
@@ -528,6 +529,8 @@
 "quran.noBookmarks" = "Henüz yer imi yok. Eklemek için bir ayete dokunun.";
 "quran.noResults" = "Sonuç yok";
 "quran.noTranslations" = "İndirilmiş meal ya da tefsir yok.";
+"quran.noneForLanguage" = "Şu an bu dilde meal yok. Başka bir dil seçin.";
+"quran.onlineCredit" = "QuranEnc.com kaynağından, çevrimiçi gösterilir. Çevrimdışı kullanmak için indirin.";
 "quran.pageNumber" = "Sayfa %ld";
 "quran.pages" = "Sayfalar";
 "quran.pagesPerDay" = "Günde %ld sayfa";
@@ -553,6 +556,7 @@
 "quran.surahDetail" = "%@ · %ld ayet";
 "quran.surahs" = "Sureler";
 "quran.tafsirAndTranslation" = "Tefsir ve meal";
+"quran.tafsirOffline" = "Tefsir şu an alınamadı. Bağlantınızı kontrol edin veya çevrimdışı kullanmak için bir tefsir indirin.";
 "quran.text" = "Metin";
 "quran.translation" = "Meal";
 "quran.translationUnderAyah" = "Her ayetin altında meal";

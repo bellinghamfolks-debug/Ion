@@ -93,6 +93,7 @@
 "common.done" = "Selesai";
 "common.inDays" = "Dalam %ld hari";
 "common.less" = "Lebih sedikit";
+"common.loading" = "Memuat";
 "common.more" = "Selengkapnya";
 "common.next" = "Berikutnya";
 "common.nextDay" = "Hari berikutnya";
@@ -528,6 +529,8 @@
 "quran.noBookmarks" = "Belum ada penanda. Ketuk ayat mana pun untuk menambahkannya.";
 "quran.noResults" = "Tidak ada hasil";
 "quran.noTranslations" = "Belum ada terjemahan atau tafsir yang diunduh.";
+"quran.noneForLanguage" = "Belum ada terjemahan dalam bahasa ini. Pilih bahasa lain.";
+"quran.onlineCredit" = "Dari QuranEnc.com, ditampilkan daring. Unduh untuk dipakai tanpa internet.";
 "quran.pageNumber" = "Halaman %ld";
 "quran.pages" = "Halaman";
 "quran.pagesPerDay" = "%ld halaman sehari";
@@ -553,6 +556,7 @@
 "quran.surahDetail" = "%@ · %ld ayat";
 "quran.surahs" = "Surah";
 "quran.tafsirAndTranslation" = "Tafsir dan terjemahan";
+"quran.tafsirOffline" = "Tafsir tidak dapat diambil. Periksa koneksi, atau unduh tafsir untuk dipakai tanpa internet.";
 "quran.text" = "Teks";
 "quran.translation" = "Terjemahan";
 "quran.translationUnderAyah" = "Terjemahan di bawah setiap ayat";

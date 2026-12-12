@@ -93,6 +93,7 @@
 "common.done" = "Done";
 "common.inDays" = "In %ld days";
 "common.less" = "Less";
+"common.loading" = "Loading";
 "common.more" = "More";
 "common.next" = "Next";
 "common.nextDay" = "Next day";
@@ -528,6 +529,8 @@
 "quran.noBookmarks" = "No bookmarks yet. Tap any ayah to add one.";
 "quran.noResults" = "No results";
 "quran.noTranslations" = "No translations or tafsir downloaded.";
+"quran.noneForLanguage" = "No translations in this language right now. Choose another language.";
+"quran.onlineCredit" = "From QuranEnc.com, shown online. Download it to use offline.";
 "quran.pageNumber" = "Page %ld";
 "quran.pages" = "Pages";
 "quran.pagesPerDay" = "%ld pages a day";
@@ -553,6 +556,7 @@
 "quran.surahDetail" = "%@ · %ld ayahs";
 "quran.surahs" = "Surahs";
 "quran.tafsirAndTranslation" = "Tafsir and translation";
+"quran.tafsirOffline" = "The tafsir could not be fetched. Check your connection, or download a tafsir to use offline.";
 "quran.text" = "Text";
 "quran.translation" = "Translation";
 "quran.translationUnderAyah" = "Translation under each ayah";

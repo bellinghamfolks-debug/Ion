@@ -81,14 +81,15 @@ struct QuranSettingsView: View {
 
 struct TranslationsView: View {
     @Environment(AppModel.self) private var model
-    @State private var language = L10n.isArabic ? "ar" : "en"
+    @State private var language = ["ar", "ur", "fa", "tr", "id", "bn"].contains(L10n.languageCode) ? L10n.languageCode : "en"
     @State private var available: [TranslationInfo] = []
     @State private var loading = false
     @State private var error: String?
     @State private var progress: [String: Double] = [:]
     @State private var installed: [TranslationInfo] = []
 
-    private let languages = ["ar", "en", "ur", "fr", "id", "tr", "bn", "es", "de", "ru", "fa", "ms", "sw", "zh", "hi"]
+    private let languages = ["ar", "en", "ur", "fa", "id", "tr", "bn", "fr", "es", "de", "pt", "zh", "hi", "ta", "sw",
+                             "ha", "am", "so", "uz", "ku", "ps", "bs", "sq", "ja", "vi", "th", "tl"]
 
     var body: some View {
         List {
@@ -122,11 +123,14 @@ struct TranslationsView: View {
             Section {
                 Picker("quran.language", selection: $language) {
                     ForEach(languages, id: \.self) { code in
-                        Text(Locale.current.localizedString(forLanguageCode: code) ?? code).tag(code)
+                        Text(verbatim: TimeText.locale(for: model.settings).localizedString(forLanguageCode: code) ?? code).tag(code)
                     }
                 }
-                if loading { ProgressView() }
+                if loading { ProgressView().accessibilityLabel(Text("common.loading")) }
                 if let error { Text(error).foregroundStyle(.red).font(.footnote) }
+                if !loading, error == nil, available.isEmpty {
+                    Text("quran.noneForLanguage").font(.footnote).foregroundStyle(.secondary)
+                }
                 ForEach(available.filter { info in !installed.contains { $0.key == info.key } }) { info in
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {

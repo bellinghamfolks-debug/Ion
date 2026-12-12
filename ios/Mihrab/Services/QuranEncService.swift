@@ -55,12 +55,39 @@ struct QuranEncService: Sendable {
 
     init(session: URLSession = .shared) { self.session = session }
 
+    /// The Arabic tafsirs QuranEnc serves verse by verse but leaves out of its published list.
+    static let arabicTafsirs: [TranslationInfo] = [
+        TranslationInfo(key: "arabic_moyassar", direction: "rtl", languageISOCode: "ar", version: nil, lastUpdate: nil,
+                        title: "التفسير الميسر", description: "مجمع الملك فهد لطباعة المصحف الشريف"),
+        TranslationInfo(key: "arabic_mokhtasar", direction: "rtl", languageISOCode: "ar", version: nil, lastUpdate: nil,
+                        title: "المختصر في تفسير القرآن الكريم", description: "مركز تفسير للدراسات القرآنية"),
+    ]
+
+    /// One edition per interface language, shown online when nothing is downloaded yet.
+    static func defaultKey(for language: String) -> String {
+        ["ar": "arabic_moyassar", "ur": "urdu_junagarhi", "fa": "persian_ih", "tr": "turkish_rwwad",
+         "id": "indonesian_affairs", "bn": "bengali_rwwad"][language] ?? "english_saheeh"
+    }
+
     func list(language: String) async throws -> [TranslationInfo] {
         struct Response: Decodable { let translations: [TranslationInfo] }
         let url = Self.base.appendingPathComponent("translations/list/\(language)")
         let (data, response) = try await session.data(from: url)
         try Self.check(response)
-        return try JSONDecoder().decode(Response.self, from: data).translations
+        var list = try JSONDecoder().decode(Response.self, from: data).translations
+        if language == "ar" {
+            list = Self.arabicTafsirs.filter { t in !list.contains { $0.key == t.key } } + list
+        }
+        return list
+    }
+
+    /// One ayah's translation or tafsir, fetched online.
+    func aya(key: String, sura: Int, aya: Int) async throws -> TranslatedAyah {
+        struct Response: Decodable { let result: TranslatedAyah }
+        let url = Self.base.appendingPathComponent("translation/aya/\(key)/\(sura)/\(aya)")
+        let (data, response) = try await session.data(from: url)
+        try Self.check(response)
+        return try JSONDecoder().decode(Response.self, from: data).result
     }
 
     func sura(key: String, sura: Int) async throws -> [TranslatedAyah] {

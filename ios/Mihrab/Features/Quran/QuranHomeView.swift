@@ -26,11 +26,13 @@ struct QuranHomeView: View {
         .trackScreen("quran")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
+                // Plain buttons: navigation links inside a menu are not read or activated
+                // reliably by VoiceOver.
                 Menu {
-                    NavigationLink(value: Route.translations) { MihrabListLabel("quran.translations", systemImage: "globe") }
-                    NavigationLink(value: Route.reciterDownloads) { MihrabListLabel("quran.downloads", systemImage: "arrow.down.circle") }
-                    NavigationLink(value: Route.quranSettings) { MihrabListLabel("quran.settings", systemImage: "textformat.size") }
-                    NavigationLink(value: Route.khatma) { MihrabListLabel("khatma.title", systemImage: "flag.checkered") }
+                    Button { router.push(.translations) } label: { Label("quran.translations", systemImage: "globe") }
+                    Button { router.push(.reciterDownloads) } label: { Label("quran.downloads", systemImage: "arrow.down.circle") }
+                    Button { router.push(.quranSettings) } label: { Label("quran.settings", systemImage: "textformat.size") }
+                    Button { router.push(.khatma) } label: { Label("khatma.title", systemImage: "flag.checkered") }
                 } label: { GlyphView(.more, size: 22) }
                 .accessibilityLabel(Text("common.more"))
             }

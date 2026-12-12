@@ -93,6 +93,7 @@
 "common.done" = "ہو گیا";
 "common.inDays" = "%ld دن میں";
 "common.less" = "کم";
+"common.loading" = "لوڈ ہو رہا ہے";
 "common.more" = "مزید";
 "common.next" = "اگلا";
 "common.nextDay" = "اگلا دن";
@@ -528,6 +529,8 @@
 "quran.noBookmarks" = "ابھی کوئی نشانی نہیں۔ نشانی لگانے کے لیے کسی آیت پر ٹیپ کریں۔";
 "quran.noResults" = "کوئی نتیجہ نہیں";
 "quran.noTranslations" = "کوئی ترجمہ یا تفسیر ڈاؤن لوڈ نہیں ہوئی۔";
+"quran.noneForLanguage" = "اس زبان میں فی الحال کوئی ترجمہ نہیں۔ کوئی اور زبان منتخب کریں۔";
+"quran.onlineCredit" = "QuranEnc.com سے، آن لائن دکھایا گیا۔ آف لائن کے لیے ڈاؤن لوڈ کریں۔";
 "quran.pageNumber" = "صفحہ %ld";
 "quran.pages" = "صفحات";
 "quran.pagesPerDay" = "روزانہ %ld صفحات";
@@ -553,6 +556,7 @@
 "quran.surahDetail" = "%@ · %ld آیات";
 "quran.surahs" = "سورتیں";
 "quran.tafsirAndTranslation" = "تفسیر اور ترجمہ";
+"quran.tafsirOffline" = "تفسیر ابھی نہیں مل سکی۔ کنکشن چیک کریں، یا آف لائن استعمال کے لیے تفسیر ڈاؤن لوڈ کریں۔";
 "quran.text" = "متن";
 "quran.translation" = "ترجمہ";
 "quran.translationUnderAyah" = "ہر آیت کے نیچے ترجمہ";

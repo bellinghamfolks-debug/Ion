@@ -379,6 +379,13 @@ struct TafsirSheet: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     let ayah: Ayah
+    @State private var online: TranslatedAyah?
+    @State private var onlineFailed = false
+
+    private var onlineKey: String { QuranEncService.defaultKey(for: L10n.languageCode) }
+    private var onlineTitle: String {
+        QuranEncService.arabicTafsirs.first { $0.key == onlineKey }?.title ?? onlineKey
+    }
 
     var body: some View {
         NavigationStack {
@@ -389,10 +396,23 @@ struct TafsirSheet: View {
                         .environment(\.layoutDirection, .rightToLeft)
                 }
                 let installed = model.translations?.installed() ?? []
-                if installed.isEmpty {
+                if !installed.contains(where: { $0.key == onlineKey }) {
+                    // Shown online, so the meaning is there before anything is downloaded.
                     Section {
-                        Text("quran.noTranslations").foregroundStyle(.secondary)
+                        if let online {
+                            Text(online.translation)
+                                .frame(maxWidth: .infinity, alignment: L10n.isRightToLeft ? .trailing : .leading)
+                            if let f = online.footnotes, !f.isEmpty { Text(f).font(.footnote).foregroundStyle(.secondary) }
+                        } else if onlineFailed {
+                            Text("quran.tafsirOffline").foregroundStyle(.secondary)
+                        } else {
+                            ProgressView().accessibilityLabel(Text("common.loading"))
+                        }
                         NavigationLink { TranslationsView() } label: { Text("quran.getTranslations") }
+                    } header: {
+                        Text(verbatim: onlineTitle)
+                    } footer: {
+                        Text("quran.onlineCredit")
                     }
                 }
                 ForEach(installed) { info in
@@ -414,6 +434,11 @@ struct TafsirSheet: View {
             }
             .navigationTitle(Text(verbatim: ayah.reference))
             .navigationBarTitleDisplayMode(.inline)
+            .task {
+                guard !(model.translations?.isInstalled(onlineKey) ?? false) else { return }
+                do { online = try await QuranEncService().aya(key: onlineKey, sura: ayah.surah, aya: ayah.number) }
+                catch { onlineFailed = true }
+            }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } }
                 ToolbarItem(placement: .topBarLeading) {

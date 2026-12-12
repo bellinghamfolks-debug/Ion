@@ -93,6 +93,7 @@
 "common.done" = "تم";
 "common.inDays" = "بعد %ld يوم";
 "common.less" = "أقل";
+"common.loading" = "جارٍ التحميل";
 "common.more" = "المزيد";
 "common.next" = "التالي";
 "common.nextDay" = "اليوم التالي";
@@ -528,6 +529,8 @@
 "quran.noBookmarks" = "لا توجد علامات بعد. اضغط على أي آية لإضافة علامة.";
 "quran.noResults" = "لا توجد نتائج";
 "quran.noTranslations" = "لا توجد ترجمات أو تفاسير منزّلة.";
+"quran.noneForLanguage" = "لا توجد تراجم بهذه اللغة حاليًا. اختر لغة أخرى.";
+"quran.onlineCredit" = "من موسوعة القرآن الكريم QuranEnc.com، يُعرض عبر الإنترنت. نزّله ليعمل دون اتصال.";
 "quran.pageNumber" = "الصفحة %ld";
 "quran.pages" = "الصفحات";
 "quran.pagesPerDay" = "%ld صفحات يوميًا";
@@ -553,6 +556,7 @@
 "quran.surahDetail" = "%@ · %ld آية";
 "quran.surahs" = "السور";
 "quran.tafsirAndTranslation" = "التفسير والترجمة";
+"quran.tafsirOffline" = "تعذّر جلب التفسير الآن. تحقّق من الاتصال، أو نزّل تفسيرًا ليعمل دون اتصال.";
 "quran.text" = "النص";
 "quran.translation" = "الترجمة";
 "quran.translationUnderAyah" = "الترجمة تحت الآية";

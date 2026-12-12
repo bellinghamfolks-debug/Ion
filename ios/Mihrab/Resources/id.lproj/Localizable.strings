@@ -76,7 +76,7 @@
 "audio.stop" = "Hentikan";
 "audio.verseRepeat" = "Ulangi setiap ayat";
 "calendar.adjust" = "Sesuaikan tanggal Hijriah";
-"calendar.adjustmentNote" = "Tanggal mengikuti kalender Umm al-Qura dan bisa berbeda sehari dari pengumuman negara Anda.";
+"calendar.adjustmentNote" = "Tanggal mengikuti kalender Ummul Qura dan pengumuman rukyat di negara Anda.";
 "calendar.gregorian" = "Masehi";
 "calendar.hijri" = "Hijriah";
 "calendar.nextMonth" = "Bulan berikutnya";
@@ -616,7 +616,7 @@
 "settings.haptics" = "Getaran";
 "settings.highLatitude" = "Lintang tinggi";
 "settings.hijri" = "Tanggal Hijriah";
-"settings.hijri.footer" = "Kalender mengikuti Umm al-Qura. Sesuaikan dengan hasil rukyat yang diumumkan di negara Anda.";
+"settings.hijri.footer" = "Tanggal mengikuti pengumuman rukyatul hilal di negara Anda secara otomatis. Sesuaikan jika berbeda di tempat Anda.";
 "settings.hijriAdjustment" = "Penyesuaian Hijriah: %+ld hari";
 "settings.iCloudSync" = "Sinkronisasi iCloud";
 "settings.iCloudSync.footer" = "Catatan Anda diselaraskan antarperangkat melalui iCloud. Berlaku setelah aplikasi dibuka ulang.";

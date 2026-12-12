@@ -69,12 +69,25 @@ struct QuranEncService: Sendable {
          "id": "indonesian_affairs", "bn": "bengali_rwwad"][language] ?? "english_saheeh"
     }
 
+    /// The app's server first (cached copy, list fixes), QuranEnc directly if the server is unreachable.
+    private func get<T: Decodable>(server path: String, direct: String, as type: T.Type) async throws -> T {
+        var urls: [URL] = []
+        if let base = AppConfig.apiBaseURL { urls.append(base.appendingPathComponent("v1/translations/" + path)) }
+        urls.append(Self.base.appendingPathComponent(direct))
+        var lastError: Error = URLError(.badServerResponse)
+        for url in urls {
+            do {
+                let (data, response) = try await session.data(from: url)
+                try Self.check(response)
+                return try JSONDecoder().decode(T.self, from: data)
+            } catch { lastError = error }
+        }
+        throw lastError
+    }
+
     func list(language: String) async throws -> [TranslationInfo] {
         struct Response: Decodable { let translations: [TranslationInfo] }
-        let url = Self.base.appendingPathComponent("translations/list/\(language)")
-        let (data, response) = try await session.data(from: url)
-        try Self.check(response)
-        var list = try JSONDecoder().decode(Response.self, from: data).translations
+        var list = try await get(server: "list/\(language)", direct: "translations/list/\(language)", as: Response.self).translations
         if language == "ar" {
             list = Self.arabicTafsirs.filter { t in !list.contains { $0.key == t.key } } + list
         }
@@ -84,18 +97,12 @@ struct QuranEncService: Sendable {
     /// One ayah's translation or tafsir, fetched online.
     func aya(key: String, sura: Int, aya: Int) async throws -> TranslatedAyah {
         struct Response: Decodable { let result: TranslatedAyah }
-        let url = Self.base.appendingPathComponent("translation/aya/\(key)/\(sura)/\(aya)")
-        let (data, response) = try await session.data(from: url)
-        try Self.check(response)
-        return try JSONDecoder().decode(Response.self, from: data).result
+        return try await get(server: "aya/\(key)/\(sura)/\(aya)", direct: "translation/aya/\(key)/\(sura)/\(aya)", as: Response.self).result
     }
 
     func sura(key: String, sura: Int) async throws -> [TranslatedAyah] {
         struct Response: Decodable { let result: [TranslatedAyah] }
-        let url = Self.base.appendingPathComponent("translation/sura/\(key)/\(sura)")
-        let (data, response) = try await session.data(from: url)
-        try Self.check(response)
-        return try JSONDecoder().decode(Response.self, from: data).result
+        return try await get(server: "sura/\(key)/\(sura)", direct: "translation/sura/\(key)/\(sura)", as: Response.self).result
     }
 
     private static func check(_ response: URLResponse) throws {

@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld منٹ
 settings.imsakMinutes	فجر سے %ld منٹ پہلے امساک
 settings.hijri	ہجری تاریخ
 settings.hijriAdjustment	ہجری تبدیلی: %+ld دن
-settings.hijri.footer	کیلنڈر ام القریٰ کے مطابق ہے۔ اپنے ملک میں اعلان کردہ رؤیتِ ہلال کے مطابق اسے درست کریں۔
+settings.hijri.footer	تاریخ آپ کے ملک میں رؤیتِ ہلال کے اعلان کے مطابق خود بخود درست ہوتی ہے۔ اگر آپ کے ہاں مختلف ہو تو دستی طور پر بدلیں۔

@@ -76,7 +76,7 @@
 "audio.stop" = "Durdur";
 "audio.verseRepeat" = "Her ayeti tekrarla";
 "calendar.adjust" = "Hicri tarihi düzelt";
-"calendar.adjustmentNote" = "Tarihler Ümmü'l-Kura takvimini izler ve ülkenizin duyurusundan bir gün farklı olabilir.";
+"calendar.adjustmentNote" = "Tarihler Ümmü'l-Kurâ takvimine ve ülkenizdeki hilal duyurusuna göredir.";
 "calendar.gregorian" = "Miladi";
 "calendar.hijri" = "Hicri";
 "calendar.nextMonth" = "Sonraki ay";
@@ -616,7 +616,7 @@
 "settings.haptics" = "Dokunsal geri bildirim";
 "settings.highLatitude" = "Yüksek enlemler";
 "settings.hijri" = "Hicri tarih";
-"settings.hijri.footer" = "Takvim Ümmü'l-Kura'yı izler. Ülkenizde ilan edilen hilal gözlemine göre düzeltin.";
+"settings.hijri.footer" = "Tarih, ülkenizdeki hilal gözlemi duyurusuna göre otomatik ayarlanır. Bulunduğunuz yerde farklıysa elle düzeltin.";
 "settings.hijriAdjustment" = "Hicri düzeltme: %+ld gün";
 "settings.iCloudSync" = "iCloud eşzamanlama";
 "settings.iCloudSync.footer" = "Kayıtlarınız iCloud ile cihazlarınız arasında eşitlenir. Uygulamayı yeniden açınca geçerli olur.";

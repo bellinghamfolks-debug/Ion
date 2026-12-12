@@ -76,7 +76,7 @@
 "audio.stop" = "إيقاف";
 "audio.verseRepeat" = "تكرار كل آية";
 "calendar.adjust" = "تعديل التاريخ الهجري";
-"calendar.adjustmentNote" = "التواريخ محسوبة بتقويم أم القرى، وقد تختلف يومًا عن الإعلان الرسمي في بلدك.";
+"calendar.adjustmentNote" = "التواريخ وفق تقويم أم القرى وإعلان رؤية الهلال في بلدك.";
 "calendar.gregorian" = "ميلادي";
 "calendar.hijri" = "هجري";
 "calendar.nextMonth" = "الشهر التالي";
@@ -616,7 +616,7 @@
 "settings.haptics" = "الاهتزاز";
 "settings.highLatitude" = "خطوط العرض العليا";
 "settings.hijri" = "التاريخ الهجري";
-"settings.hijri.footer" = "التقويم مبني على أم القرى. عدّله ليطابق رؤية الهلال المعلنة في بلدك.";
+"settings.hijri.footer" = "يُضبط التاريخ تلقائيًا وفق إعلان رؤية الهلال في بلدك. عدّله يدويًا إن اختلف عندك.";
 "settings.hijriAdjustment" = "تعديل الهجري: %+ld يوم";
 "settings.iCloudSync" = "المزامنة عبر iCloud";
 "settings.iCloudSync.footer" = "تُزامن سجلاتك بين أجهزتك عبر iCloud. تُطبَّق بعد إعادة فتح التطبيق.";

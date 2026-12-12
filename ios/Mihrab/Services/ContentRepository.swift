@@ -121,7 +121,8 @@ final class ContentRepository: @unchecked Sendable {
     func applyRemoteReciters(_ data: Data) -> Bool {
         guard let list = try? JSONDecoder().decode(ReciterList.self, from: data),
               !list.reciters.isEmpty, list.reciters.allSatisfy(\.isUsable),
-              list.version > Self.installedRecitersVersion() else { return false }
+              list.version >= Self.installedRecitersVersion(),
+              list.reciters != reciters else { return false }
         do {
             try data.write(to: Self.overridesDirectory.appendingPathComponent("reciters.json"), options: .atomic)
         } catch { return false }

@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld mnt
 settings.imsakMinutes	Imsak %ld mnt sebelum Subuh
 settings.hijri	Tanggal Hijriah
 settings.hijriAdjustment	Penyesuaian Hijriah: %+ld hari
-settings.hijri.footer	Kalender mengikuti Umm al-Qura. Sesuaikan dengan hasil rukyat yang diumumkan di negara Anda.
+settings.hijri.footer	Tanggal mengikuti pengumuman rukyatul hilal di negara Anda secara otomatis. Sesuaikan jika berbeda di tempat Anda.

@@ -4,6 +4,7 @@ import BackgroundTasks
 
 @main
 struct MihrabApp: App {
+    @UIApplicationDelegateAdaptor(MihrabAppDelegate.self) private var appDelegate
     @State private var model = AppModel()
     @State private var router = AppRouter.shared
     @Environment(\.scenePhase) private var scenePhase

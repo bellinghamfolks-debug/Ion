@@ -15,4 +15,4 @@ CURRENT_PROJECT_VERSION = 1
 // The double slash is escaped because xcconfig treats // as a comment.
 API_BASE_URL = https:/$()/basir-convert-api-1045442243599.europe-west4.run.app/mihrab
 // Ed25519 public key (base64, 32 bytes) used to verify signed content manifests.
-CONTENT_PUBLIC_KEY =
+CONTENT_PUBLIC_KEY = l8+p7oOi4MmR34k24kMmh6+NFnlMFf4SYs0WAeFiw8g=

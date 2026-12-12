@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld دقیقه
 settings.imsakMinutes	امساک %ld دقیقه پیش از صبح
 settings.hijri	تاریخ هجری
 settings.hijriAdjustment	تنظیم هجری: %+ld روز
-settings.hijri.footer	تقویم بر پایهٔ ام‌القری است. آن را با رؤیت هلال اعلام‌شده در کشورتان هماهنگ کنید.
+settings.hijri.footer	تاریخ به‌طور خودکار با اعلام رؤیت هلال در کشور شما هماهنگ می‌شود. اگر نزد شما متفاوت است، دستی تنظیمش کنید.

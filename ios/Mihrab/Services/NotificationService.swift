@@ -26,7 +26,9 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
 
     @discardableResult
     func requestAuthorization() async -> Bool {
-        (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
+        let granted = (try? await center.requestAuthorization(options: [.alert, .sound, .badge])) ?? false
+        if granted { await MainActor.run { PushRegistration.requestIfAllowed() } }
+        return granted
     }
 
     /// Rebuilds the whole schedule. Called on launch, on foreground, after settings or

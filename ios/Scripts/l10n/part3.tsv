@@ -72,7 +72,7 @@ calendar.previousMonth	الشهر السابق	Previous month
 calendar.nextMonth	الشهر التالي	Next month
 calendar.occasions	المناسبات	Occasions
 calendar.today	اليوم	today
-calendar.adjustmentNote	التواريخ محسوبة بتقويم أم القرى، وقد تختلف يومًا عن الإعلان الرسمي في بلدك.	Dates follow the Umm al-Qura calendar and may differ by a day from your country's announcement.
+calendar.adjustmentNote	التواريخ وفق تقويم أم القرى وإعلان رؤية الهلال في بلدك.	Dates follow the Umm al-Qura calendar and your country's moon-sighting announcement.
 calendar.adjust	تعديل التاريخ الهجري	Adjust the Hijri date
 calendar.type	نوع التاريخ	Date type
 calendar.gregorian	ميلادي	Gregorian

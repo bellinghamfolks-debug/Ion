@@ -76,7 +76,7 @@
 "audio.stop" = "Stop";
 "audio.verseRepeat" = "Repeat each ayah";
 "calendar.adjust" = "Adjust the Hijri date";
-"calendar.adjustmentNote" = "Dates follow the Umm al-Qura calendar and may differ by a day from your country's announcement.";
+"calendar.adjustmentNote" = "Dates follow the Umm al-Qura calendar and your country's moon-sighting announcement.";
 "calendar.gregorian" = "Gregorian";
 "calendar.hijri" = "Hijri";
 "calendar.nextMonth" = "Next month";
@@ -616,7 +616,7 @@
 "settings.haptics" = "Haptics";
 "settings.highLatitude" = "High latitudes";
 "settings.hijri" = "Hijri date";
-"settings.hijri.footer" = "The calendar follows Umm al-Qura. Adjust it to match the moon sighting announced in your country.";
+"settings.hijri.footer" = "The date follows your country's moon-sighting announcement automatically. Adjust it if it differs where you are.";
 "settings.hijriAdjustment" = "Hijri adjustment: %+ld days";
 "settings.iCloudSync" = "iCloud sync";
 "settings.iCloudSync.footer" = "Keeps your logs in step across your devices through iCloud. Applies after reopening the app.";

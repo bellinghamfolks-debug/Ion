@@ -408,39 +408,58 @@ struct DailyAyahCard: View {
 struct DailyHadithCard: View {
     @Environment(AppModel.self) private var model
     @State private var expanded = false
+    @State private var service = DailyHadithService.shared
+
+    private struct Shown { let text: String; let grade: String; let attribution: String; let explanation: String; let hints: [String] }
+
+    /// Today's hadith from the server in the app's language; the bundled ones offline.
+    private var shown: Shown? {
+        if let h = service.today {
+            return Shown(text: h.text, grade: h.grade, attribution: h.attribution, explanation: h.explanation, hints: h.hints ?? [])
+        }
+        let lang = L10n.isArabic ? "ar" : "en"
+        guard let store = model.content.quran else { return nil }
+        let ids = store.hadithIDs(language: lang)
+        guard !ids.isEmpty else { return nil }
+        let dayIndex = Int(model.today.startDate(in: TimeZone(identifier: "UTC")!).timeIntervalSince1970 / 86_400)
+        let id = ids[((dayIndex % ids.count) + ids.count) % ids.count]
+        guard let h = store.hadith(id: id, language: lang) else { return nil }
+        return Shown(text: h.text, grade: h.grade, attribution: h.attribution, explanation: h.explanation, hints: [])
+    }
 
     var body: some View {
-        let lang = L10n.isArabic ? "ar" : "en"
-        if let store = model.content.quran {
-            let ids = store.hadithIDs(language: lang)
-            if !ids.isEmpty {
-                let dayIndex = Int(model.today.startDate(in: TimeZone(identifier: "UTC")!).timeIntervalSince1970 / 86_400)
-                let id = ids[((dayIndex % ids.count) + ids.count) % ids.count]
-                if let h = store.hadith(id: id, language: lang) {
-                    Card {
-                        VStack(alignment: .leading, spacing: 10) {
-                            SectionTitle(key: "home.dailyHadith", systemImage: "text.quote")
-                            Text(h.text).font(.body).lineSpacing(6).textSelection(.enabled)
-                            if !h.grade.isEmpty || !h.attribution.isEmpty {
-                                Text([h.grade, h.attribution].filter { !$0.isEmpty }.joined(separator: " — "))
-                                    .font(.caption.weight(.semibold))
+        if let h = shown {
+            Card {
+                VStack(alignment: .leading, spacing: 10) {
+                    SectionTitle(key: "home.dailyHadith", systemImage: "text.quote")
+                    Text(h.text).font(.body).lineSpacing(6).textSelection(.enabled)
+                    if !h.grade.isEmpty || !h.attribution.isEmpty {
+                        Text([h.grade, h.attribution].filter { !$0.isEmpty }.joined(separator: " — "))
+                            .font(.caption.weight(.semibold))
+                    }
+                    if expanded {
+                        if !h.explanation.isEmpty {
+                            Text(h.explanation).font(.callout).foregroundStyle(.secondary)
+                        }
+                        ForEach(h.hints, id: \.self) { hint in
+                            Label { Text(hint).font(.callout) } icon: { Image(systemName: "sparkle").font(.caption2) }
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                    if !h.explanation.isEmpty || !h.hints.isEmpty {
+                        HStack {
+                            Spacer()
+                            Button(LocalizedStringKey(expanded ? "common.less" : "home.explanation")) {
+                                withAnimation { expanded.toggle() }
                             }
-                            if expanded && !h.explanation.isEmpty {
-                                Text(h.explanation).font(.callout).foregroundStyle(.secondary)
-                            }
-                            HStack {
-                                Spacer()
-                                if !h.explanation.isEmpty {
-                                    Button(expanded ? "common.less" : "home.explanation") { withAnimation { expanded.toggle() } }
-                                        .font(.caption)
-                                        .frame(minHeight: 44)
-                                        .contentShape(Rectangle())
-                                }
-                            }
+                            .font(.caption)
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
                         }
                     }
                 }
             }
+            .task { await service.load() }
         }
     }
 }

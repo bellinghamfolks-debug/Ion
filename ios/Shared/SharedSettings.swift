@@ -69,7 +69,11 @@ public struct SharedSettings: Codable, Sendable, Equatable {
 
     public init() {}
 
-    public var hijriCalendar: HijriCalendar { HijriCalendar(adjustmentDays: hijriAdjustment) }
+    /// The official date in the user's country (moon-sighting announcement, from the server)
+    /// plus the user's own adjustment.
+    public var hijriCalendar: HijriCalendar {
+        HijriCalendar(adjustmentDays: SharedStore.shared.officialHijriOffset(country: location?.countryCode) + hijriAdjustment)
+    }
 }
 
 /// Reads and writes `SharedSettings` in the App Group container.
@@ -82,6 +86,25 @@ public final class SharedStore: @unchecked Sendable {
 
     private let defaults: UserDefaults
     private let settingsKey = "shared.settings.v1"
+    private let officialHijriKey = "hijri.official.v1"
+
+    /// Official Hijri offset for a country, as announced (moon sighting) and published by the server.
+    public func officialHijriOffset(country: String?) -> Int {
+        guard let table = defaults.dictionary(forKey: officialHijriKey) else { return 0 }
+        if let country, let value = (table["countries"] as? [String: Int])?[country.uppercased()] { return value }
+        return table["default"] as? Int ?? 0
+    }
+
+    /// Saves the server's table; returns true when it changed.
+    @discardableResult
+    public func setOfficialHijri(default value: Int, countries: [String: Int]) -> Bool {
+        let table: [String: Any] = ["default": max(-2, min(2, value)), "countries": countries.mapValues { max(-2, min(2, $0)) }]
+        let old = defaults.dictionary(forKey: officialHijriKey)
+        if let old, (old["default"] as? Int) == (table["default"] as? Int),
+           (old["countries"] as? [String: Int]) == (table["countries"] as? [String: Int]) { return false }
+        defaults.set(table, forKey: officialHijriKey)
+        return true
+    }
     private let lock = NSLock()
 
     public init(defaults: UserDefaults? = nil) {

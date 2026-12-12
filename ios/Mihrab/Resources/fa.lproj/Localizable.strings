@@ -76,7 +76,7 @@
 "audio.stop" = "توقف";
 "audio.verseRepeat" = "تکرار هر آیه";
 "calendar.adjust" = "تنظیم تاریخ هجری";
-"calendar.adjustmentNote" = "تاریخ‌ها بر پایهٔ تقویم ام‌القری است و ممکن است یک روز با اعلام کشور شما فرق کند.";
+"calendar.adjustmentNote" = "تاریخ‌ها بر پایهٔ تقویم ام‌القری و اعلام رؤیت هلال در کشور شماست.";
 "calendar.gregorian" = "میلادی";
 "calendar.hijri" = "هجری قمری";
 "calendar.nextMonth" = "ماه بعد";
@@ -616,7 +616,7 @@
 "settings.haptics" = "لرزش لمسی";
 "settings.highLatitude" = "عرض‌های بالا";
 "settings.hijri" = "تاریخ هجری";
-"settings.hijri.footer" = "تقویم بر پایهٔ ام‌القری است. آن را با رؤیت هلال اعلام‌شده در کشورتان هماهنگ کنید.";
+"settings.hijri.footer" = "تاریخ به‌طور خودکار با اعلام رؤیت هلال در کشور شما هماهنگ می‌شود. اگر نزد شما متفاوت است، دستی تنظیمش کنید.";
 "settings.hijriAdjustment" = "تنظیم هجری: %+ld روز";
 "settings.iCloudSync" = "همگام‌سازی iCloud";
 "settings.iCloudSync.footer" = "سوابق شما از طریق iCloud بین دستگاه‌هایتان همگام می‌شود. پس از باز کردن دوبارهٔ برنامه اعمال می‌شود.";

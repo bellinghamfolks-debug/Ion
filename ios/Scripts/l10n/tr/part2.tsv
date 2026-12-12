@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld dk
 settings.imsakMinutes	İmsak, sabahtan %ld dk önce
 settings.hijri	Hicri tarih
 settings.hijriAdjustment	Hicri düzeltme: %+ld gün
-settings.hijri.footer	Takvim Ümmü'l-Kura'yı izler. Ülkenizde ilan edilen hilal gözlemine göre düzeltin.
+settings.hijri.footer	Tarih, ülkenizdeki hilal gözlemi duyurusuna göre otomatik ayarlanır. Bulunduğunuz yerde farklıysa elle düzeltin.

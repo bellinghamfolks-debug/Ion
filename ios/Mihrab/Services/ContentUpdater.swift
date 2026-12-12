@@ -113,6 +113,9 @@ final class ContentUpdater {
 final class RemoteConfigService {
     private(set) var config: RemoteConfig = .empty
     private(set) var announcements: [Announcement] = []
+    /// Set by the last refresh when the official Hijri date changed.
+    private(set) var hijriChanged = false
+    private(set) var lastRefresh: Date?
     private let cacheKey = "remoteConfig.cache"
     private let bucketKey = "remoteConfig.bucket"
 
@@ -146,14 +149,18 @@ final class RemoteConfigService {
 
     func refresh() async {
         guard let api = APIClient() else { return }
+        lastRefresh = Date()
         if let fresh = try? await api.get("v1/config", as: RemoteConfig.self) {
             config = fresh
             if let data = try? JSONEncoder().encode(fresh) { UserDefaults.standard.set(data, forKey: cacheKey) }
         }
-        if let list = try? await api.get("v1/announcements", as: [Announcement].self) {
+        let country = SharedStore.shared.settings.location?.countryCode ?? ""
+        if let list = try? await api.get("v1/announcements?country=\(country)", as: [Announcement].self) {
             let now = Date()
             announcements = list.filter { ($0.expiresAt ?? .distantFuture) > now }
+            await ServerSync.notifyUrgent(announcements)
         }
+        hijriChanged = await ServerSync.refreshHijri(api: api)
         if let data = try? await api.data("v1/reciters") {
             ContentRepository.shared.applyRemoteReciters(data)
         }

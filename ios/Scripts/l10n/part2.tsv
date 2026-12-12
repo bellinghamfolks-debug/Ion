@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld د	%+ld min
 settings.imsakMinutes	الإمساك قبل الفجر بـ %ld دقيقة	Imsak %ld min before Fajr
 settings.hijri	التاريخ الهجري	Hijri date
 settings.hijriAdjustment	تعديل الهجري: %+ld يوم	Hijri adjustment: %+ld days
-settings.hijri.footer	التقويم مبني على أم القرى. عدّله ليطابق رؤية الهلال المعلنة في بلدك.	The calendar follows Umm al-Qura. Adjust it to match the moon sighting announced in your country.
+settings.hijri.footer	يُضبط التاريخ تلقائيًا وفق إعلان رؤية الهلال في بلدك. عدّله يدويًا إن اختلف عندك.	The date follows your country's moon-sighting announcement automatically. Adjust it if it differs where you are.

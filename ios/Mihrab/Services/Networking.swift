@@ -83,6 +83,9 @@ struct Announcement: Codable, Identifiable, Sendable, Hashable {
     let bodyEn: String
     let publishedAt: Date
     let expiresAt: Date?
+    /// Urgent announcements also appear once as an alert on the device.
+    let urgent: Bool?
+    let country: String?
 
     var title: String { L10n.isArabic ? titleAr : titleEn }
     var body: String { L10n.isArabic ? bodyAr : bodyEn }

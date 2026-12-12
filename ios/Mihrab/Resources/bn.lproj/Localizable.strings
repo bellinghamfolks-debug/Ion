@@ -76,7 +76,7 @@
 "audio.stop" = "থামান";
 "audio.verseRepeat" = "প্রতিটি আয়াত পুনরাবৃত্তি";
 "calendar.adjust" = "হিজরি তারিখ সমন্বয়";
-"calendar.adjustmentNote" = "তারিখগুলো উম্মুল কুরা অনুসারে এবং আপনার দেশের ঘোষণার চেয়ে এক দিন আলাদা হতে পারে।";
+"calendar.adjustmentNote" = "তারিখগুলো উম্মুল কুরা ক্যালেন্ডার ও আপনার দেশের চাঁদ দেখার ঘোষণা অনুযায়ী।";
 "calendar.gregorian" = "খ্রিস্টীয়";
 "calendar.hijri" = "হিজরি";
 "calendar.nextMonth" = "পরের মাস";
@@ -616,7 +616,7 @@
 "settings.haptics" = "হ্যাপটিক";
 "settings.highLatitude" = "উচ্চ অক্ষাংশ";
 "settings.hijri" = "হিজরি তারিখ";
-"settings.hijri.footer" = "ক্যালেন্ডার উম্মুল কুরা অনুসরণ করে। আপনার দেশে ঘোষিত চাঁদ দেখার সঙ্গে মিলিয়ে নিন।";
+"settings.hijri.footer" = "তারিখ আপনার দেশের চাঁদ দেখার ঘোষণা অনুযায়ী নিজে থেকেই মিলে যায়। আপনার এলাকায় ভিন্ন হলে নিজে ঠিক করুন।";
 "settings.hijriAdjustment" = "হিজরি সমন্বয়: %+ld দিন";
 "settings.iCloudSync" = "iCloud সিঙ্ক";
 "settings.iCloudSync.footer" = "আপনার রেকর্ড iCloud-এর মাধ্যমে আপনার ডিভাইসগুলোতে মিলিয়ে রাখা হয়। অ্যাপ আবার খুললে কার্যকর হবে।";

@@ -109,7 +109,8 @@ final class AppModel {
         refreshLiveActivity()
         WidgetBridge.reload()
         scheduleBackgroundRefresh()
-        Task { await remote.refresh(); await content.checkForUpdates() }
+        Task { await refreshFromServer(); await content.checkForUpdates() }
+        PushRegistration.requestIfAllowed()
         AnalyticsService.shared.count("app_open")
         DiagnosticLog.shared.record("app", "launch \(AppConfig.appVersion); content \(String(describing: content.state))")
         Task { await AnalyticsService.shared.sendIfDue(settings: settings) }
@@ -123,6 +124,20 @@ final class AppModel {
         await updateLocationIfTraveling()
         await NotificationService.shared.reschedule(settings: settings)
         refreshLiveActivity()
+        if Date().timeIntervalSince(remote.lastRefresh ?? .distantPast) > 30 * 60 {
+            Task { await refreshFromServer(); await content.checkForUpdates() }
+        }
+    }
+
+    /// Settings, announcements, reciters, the official Hijri date and the hadith of the day.
+    func refreshFromServer() async {
+        await remote.refresh()
+        if remote.hijriChanged {
+            recompute()
+            WidgetBridge.reload()
+            await NotificationService.shared.reschedule(settings: settings)
+        }
+        await DailyHadithService.shared.load()
     }
 
     private func startTicking() {
@@ -195,6 +210,7 @@ final class AppModel {
         scheduleBackgroundRefresh()
         settings = SharedStore.shared.settings
         now = Date()
+        await refreshFromServer()
         recompute()
         await NotificationService.shared.reschedule(settings: settings)
         WidgetBridge.reload()

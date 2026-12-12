@@ -192,4 +192,33 @@ final class RouterTests: XCTestCase {
         r.open(url: URL(string: "mihrab://qibla")!)
         XCTAssertEqual(r.prayerPath, [.qibla])
     }
+
+    // MARK: Server features
+
+    func testOfficialHijriOffsetFollowsCountry() {
+        let suite = "test.hijri.\(UUID().uuidString)"
+        let store = SharedStore(defaults: UserDefaults(suiteName: suite))
+        XCTAssertEqual(store.officialHijriOffset(country: "SA"), 0)
+        XCTAssertTrue(store.setOfficialHijri(default: 0, countries: ["SA": 1, "EG": 9]))
+        XCTAssertFalse(store.setOfficialHijri(default: 0, countries: ["SA": 1, "EG": 9]), "unchanged table is not rewritten")
+        XCTAssertEqual(store.officialHijriOffset(country: "sa"), 1)
+        XCTAssertEqual(store.officialHijriOffset(country: "EG"), 2, "offsets are clamped to two days")
+        XCTAssertEqual(store.officialHijriOffset(country: "TR"), 0)
+        UserDefaults().removePersistentDomain(forName: suite)
+    }
+
+    func testContentPublicKeyIsConfigured() {
+        XCTAssertNotNil(AppConfig.contentPublicKey, "signed content updates need the public key in the build")
+    }
+
+    func testAnnouncementDecodesWithAndWithoutUrgency() throws {
+        let decoder = JSONDecoder(); decoder.dateDecodingStrategy = .iso8601
+        let json = """
+        [{"id":"a","titleAr":"ع","titleEn":"t","bodyAr":"ن","bodyEn":"b","publishedAt":"2026-12-01T00:00:00Z","expiresAt":null},
+         {"id":"d-1","titleAr":"ع","titleEn":"t","bodyAr":"ن","bodyEn":"b","publishedAt":"2026-12-01T00:00:00Z","expiresAt":null,"urgent":true,"country":"SA"}]
+        """
+        let list = try decoder.decode([Announcement].self, from: Data(json.utf8))
+        XCTAssertNil(list[0].urgent)
+        XCTAssertEqual(list[1].urgent, true)
+    }
 }

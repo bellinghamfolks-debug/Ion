@@ -108,4 +108,4 @@ settings.minutesSigned	%+ld মিনিট
 settings.imsakMinutes	ফজরের %ld মিনিট আগে ইমসাক
 settings.hijri	হিজরি তারিখ
 settings.hijriAdjustment	হিজরি সমন্বয়: %+ld দিন
-settings.hijri.footer	ক্যালেন্ডার উম্মুল কুরা অনুসরণ করে। আপনার দেশে ঘোষিত চাঁদ দেখার সঙ্গে মিলিয়ে নিন।
+settings.hijri.footer	তারিখ আপনার দেশের চাঁদ দেখার ঘোষণা অনুযায়ী নিজে থেকেই মিলে যায়। আপনার এলাকায় ভিন্ন হলে নিজে ঠিক করুন।

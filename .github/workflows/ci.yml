@@ -139,6 +139,13 @@ jobs:
             CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1 && echo "NAVIGATION TEST PASSED" || {
               echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
               python3 Scripts/print_crash_reports.py
+              echo "=== other system reports ==="; ls -t ~/Library/Logs/DiagnosticReports | head -15
+              echo "=== simulator log: why Mihrab ended ==="
+              xcrun simctl spawn "$UDID" log show --last 20m --style compact \
+                --predicate 'eventMessage CONTAINS[c] "mihrab" AND (process == "runningboardd" OR process == "SpringBoard" OR process == "FrontBoard" OR process == "launchd" OR process == "testmanagerd")' \
+                2>/dev/null | grep -iE "terminat|exit|kill|crash|watchdog|jetsam|reason|signal" | tail -60
+              echo "=== simulator log: Mihrab's own faults and errors ==="
+              xcrun simctl spawn "$UDID" log show --last 20m --style compact --predicate 'process == "Mihrab" AND (messageType == fault OR messageType == error)' 2>/dev/null | tail -60
               exit 1; }
 
       - name: Screenshots (light and dark)

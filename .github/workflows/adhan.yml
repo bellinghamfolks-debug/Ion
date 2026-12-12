@@ -1,4 +1,4 @@
-name: Probe hadith languages
+name: Probe announcements
 on:
   push:
     branches: [mihrab-server-check]
@@ -9,5 +9,5 @@ jobs:
       - name: Probe
         run: |
           B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
-          for i in $(seq 1 40); do l=$(curl -s "$B/v1/hadith/daily?lang=en" | python3 -c "import json,sys;print(json.load(sys.stdin).get('language'))" 2>/dev/null); [ "$l" = en ] && break; echo "waiting ($l)"; sleep 30; done
-          for lang in ar en ur id tr bn fa; do curl -s "$B/v1/hadith/daily?lang=$lang" | python3 -c "import json,sys;d=json.load(sys.stdin);print('HADITH',d.get('language'),d.get('id'),d.get('grade'),'|',d.get('text','')[:70])"; done
+          for c in "" SA EG; do echo "== country=$c"; curl -s "$B/v1/announcements?country=$c" | python3 -c "import json,sys
+          for a in json.load(sys.stdin): print('ANN', a.get('id'), a.get('urgent'), a.get('country'), a.get('publishedAt'), a.get('expiresAt'), '|', a.get('titleAr'), '|', a.get('bodyAr','')[:80])"; done

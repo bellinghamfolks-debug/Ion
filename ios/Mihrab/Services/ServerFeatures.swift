@@ -36,7 +36,7 @@ enum ServerSync {
             content.threadIdentifier = "announcement"
             try? await center.add(UNNotificationRequest(identifier: "announcement-\(a.id)", content: content, trigger: nil))
         }
-        UserDefaults.standard.set(Array(seen).suffix(200), forKey: key)
+        UserDefaults.standard.set(Array(Array(seen).suffix(200)), forKey: key)
     }
 }
 

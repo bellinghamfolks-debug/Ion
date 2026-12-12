@@ -1,4 +1,4 @@
-name: Check the live Mihrab endpoints
+name: Probe QuranEnc API
 on:
   push:
     branches: [mihrab-server-check]
@@ -8,14 +8,8 @@ jobs:
     steps:
       - name: Probe
         run: |
-          B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
-          probe() { code=$(curl -s -o /tmp/body -w '%{http_code}' "$@"); echo "$code  ${@: -1}"; head -c 400 /tmp/body | tr '\n' ' '; echo; echo; }
-          for i in $(seq 1 30); do
-            code=$(curl -s -o /tmp/m -w '%{http_code}' "$B/v1/metals?currency=SAR")
-            [ "$code" = 200 ] && break
-            echo "metals not deployed yet ($code), waiting"; sleep 30
+          for u in "https://quranenc.com/api/v1/translations/list/ar" "https://quranenc.com/api/v1/translations/list/en" "https://quranenc.com/api/v1/translations/list" "https://quranenc.com/api/v1/translation/sura/arabic_moyassar/1" "https://quranenc.com/api/v1/translation/sura/english_saheeh/1"; do
+            code=$(curl -sSL -m 40 -A "Mihrab/1.0 (iOS)" -o /tmp/b -w '%{http_code} %{content_type}' "$u"); echo "== $code $u"; head -c 700 /tmp/b; echo; echo
           done
-          probe "$B/v1/metals?currency=SAR"
-          probe "$B/v1/metals?currency=PKR"
-          probe -X POST -H 'Content-Type: application/json' -d '{"install":"6F1C2D3E-4A5B-4C6D-8E9F-0A1B2C3D4E5F","appVersion":"1.0.0","os":"iOS 26.4","device":"iPhone16,2","language":"ar","region":"SA","events":{"probe":1},"voiceOver":true}' "$B/v1/analytics"
-          probe -X POST -H 'Content-Type: application/json' -d '{"kind":"user-report","note":"server probe","summary":"server probe","appVersion":"1.0.0","os":"iOS","device":"probe"}' "$B/v1/diagnostics"
+          curl -sSL -m 40 "https://quranenc.com/api/v1/translations/list/ar" | python3 -c "import json,sys;d=json.load(sys.stdin);print(type(d), list(d)[:5] if isinstance(d,dict) else len(d)); t=d.get('translations',d) if isinstance(d,dict) else d; print(len(t)); print(json.dumps(t[:3],ensure_ascii=False)[:900])" || true
+          curl -sSI -m 40 "https://quranenc.com/api/v1/translations/list/ar" | head -20

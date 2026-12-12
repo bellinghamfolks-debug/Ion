@@ -1,4 +1,4 @@
-name: Probe QuranEnc API
+name: Probe HadeethEnc API
 on:
   push:
     branches: [mihrab-server-check]
@@ -8,9 +8,8 @@ jobs:
     steps:
       - name: Probe
         run: |
-          curl -sSL -m 60 https://quranenc.com/openapi.json | python3 -c "import json,sys;d=json.load(sys.stdin);[print('PATH',p,list(v)) for p,v in d.get('paths',{}).items()]" || true
-          for k in arabic_moyassar arabic_mokhtasar; do
-            for u in "https://quranenc.com/api/v1/translations/info/$k" "https://quranenc.com/api/v1/translation/info/$k" "https://quranenc.com/api/v1/translation/aya/$k/2/255"; do
-              code=$(curl -sSL -m 40 -o /tmp/b -w '%{http_code}' "$u"); echo "GOT $code $u"; python3 -c "import json;d=json.load(open('/tmp/b'));print('BODY',json.dumps(d,ensure_ascii=False)[:500])" 2>/dev/null || head -c 200 /tmp/b; echo
-            done
+          for u in "https://hadeethenc.com/api/v1/languages" "https://hadeethenc.com/api/v1/categories/roots/?language=ar" "https://hadeethenc.com/api/v1/hadeeths/list/?language=ar&category_id=1&page=1&per_page=5" "https://hadeethenc.com/api/v1/hadeeths/one/?language=ar&id=2962" "https://hadeethenc.com/api/v1/hadeeths/one/?language=en&id=2962" "https://hadeethenc.com/api/v1/hadeeths/one/?language=ur&id=2962"; do
+            code=$(curl -sSL -m 40 -o /tmp/b -w '%{http_code}' "$u"); echo "GOT $code $u"; python3 -c "import json;d=json.load(open('/tmp/b'));print('BODY',json.dumps(d,ensure_ascii=False)[:900])" 2>/dev/null || head -c 300 /tmp/b; echo
           done
+          curl -sSL -m 40 "https://hadeethenc.com/api/v1/categories/roots/?language=ar" | python3 -c "import json,sys;d=json.load(sys.stdin);[print('CAT',c.get('id'),c.get('title'),c.get('hadeeths_count')) for c in d]"
+          curl -sSL -m 40 "https://hadeethenc.com/api/v1/hadeeths/list/?language=ar&category_id=1&page=1&per_page=5" | python3 -c "import json,sys;d=json.load(sys.stdin);print('META',d.get('meta'))"

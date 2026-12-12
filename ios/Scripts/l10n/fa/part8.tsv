@@ -51,6 +51,9 @@ sources.hisn.detail	مرجع هر ذکر زیر آن آمده است
 prayer.adjusted	برخی اوقات دستی تنظیم شده‌اند: %@
 prayer.adjusted.reset	بازگرداندن اوقات محاسبه‌شده
 prayer.adjusted.done	اوقات محاسبه‌شده بازگردانده شد
-settings.adjustments.edit	تنظیم دستی اوقات
-settings.adjustments.none	بدون تنظیم
-settings.adjustments.reset	صفر کردن همهٔ تنظیم‌ها
+settings.restoreDefaults	بازگرداندن تنظیمات پیش‌فرض
+settings.restoreDefaults.footer	همهٔ تنظیمات مانند زمان نصب برنامه می‌شود، از جمله تنظیم اوقات، اعلان‌ها، اذان، ظاهر، قرآن و تسبیح. مکان، سوابق و بارگیری‌های شما می‌ماند.
+settings.restoreDefaults.confirm	تنظیمات پیش‌فرض بازگردانده شود؟
+settings.restoreDefaults.message	همهٔ تنظیمات به حالت اول برمی‌گردد. داده‌ها و مکان شما می‌ماند.
+settings.restoreDefaults.action	بازگرداندن
+settings.restoreDefaults.done	تنظیمات پیش‌فرض بازگردانده شد

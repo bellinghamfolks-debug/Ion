@@ -595,10 +595,7 @@
 "reader.theme.night" = "Gece";
 "settings.accessibility" = "Erişilebilirlik";
 "settings.adjustments" = "Elle düzeltmeler (dakika)";
-"settings.adjustments.edit" = "Vakitleri elle düzelt";
 "settings.adjustments.footer" = "Caminizle eşleştirmek için. Pozitif değerler vakti geciktirir.";
-"settings.adjustments.none" = "Yok";
-"settings.adjustments.reset" = "Tüm düzeltmeleri sıfırla";
 "settings.analytics" = "Anonim istatistik paylaş";
 "settings.analytics.footer" = "Uygulamayı geliştirmemize yardım eden anonim günlük özet; konumunuz, okudukları ve yazdıklarınız olmadan. İstediğiniz zaman kapatabilirsiniz.";
 "settings.asr" = "İkindi";
@@ -640,6 +637,12 @@
 "settings.numerals" = "Rakamlar";
 "settings.prayerCalculation" = "Namaz hesaplaması";
 "settings.privacy" = "Gizlilik";
+"settings.restoreDefaults" = "Varsayılan ayarlara dön";
+"settings.restoreDefaults.action" = "Geri yükle";
+"settings.restoreDefaults.confirm" = "Varsayılan ayarlara dönülsün mü?";
+"settings.restoreDefaults.done" = "Varsayılan ayarlara dönüldü";
+"settings.restoreDefaults.footer" = "Vakit düzeltmeleri, bildirimler, ezan, görünüm, Kuran okuyucu ve tesbih dahil tüm ayarlar uygulama yüklendiğindeki hâline döner. Konumunuz, kayıtlarınız ve indirmeleriniz kalır.";
+"settings.restoreDefaults.message" = "Tüm ayarlar ilk hâline döner. Verileriniz ve konumunuz kalır.";
 "settings.shareExport" = "Dışa aktarma dosyasını paylaş";
 "settings.showImsak" = "İmsakı göster";
 "settings.showNight" = "Gece yarısını ve son üçte biri göster";

@@ -595,10 +595,7 @@
 "reader.theme.night" = "রাত";
 "settings.accessibility" = "প্রবেশযোগ্যতা";
 "settings.adjustments" = "হাতে সমন্বয় (মিনিট)";
-"settings.adjustments.edit" = "হাতে সময় বদলান";
 "settings.adjustments.footer" = "আপনার মসজিদের সঙ্গে মেলাতে। ধনাত্মক মান সময় পিছিয়ে দেয়।";
-"settings.adjustments.none" = "কোনো পরিবর্তন নেই";
-"settings.adjustments.reset" = "সব সমন্বয় শূন্য করুন";
 "settings.analytics" = "বেনামি পরিসংখ্যান শেয়ার করুন";
 "settings.analytics.footer" = "অ্যাপ উন্নত করতে সাহায্যকারী বেনামি দৈনিক সারাংশ, আপনার অবস্থান বা যা পড়েন-লেখেন তা ছাড়া। যেকোনো সময় বন্ধ করতে পারেন।";
 "settings.asr" = "আসর";
@@ -640,6 +637,12 @@
 "settings.numerals" = "সংখ্যা";
 "settings.prayerCalculation" = "নামাজের হিসাব";
 "settings.privacy" = "গোপনীয়তা";
+"settings.restoreDefaults" = "ডিফল্ট সেটিংস ফিরিয়ে আনুন";
+"settings.restoreDefaults.action" = "ফিরিয়ে আনুন";
+"settings.restoreDefaults.confirm" = "ডিফল্ট সেটিংস ফিরিয়ে আনবেন?";
+"settings.restoreDefaults.done" = "ডিফল্ট সেটিংস ফিরিয়ে আনা হয়েছে";
+"settings.restoreDefaults.footer" = "সময় সমন্বয়, বিজ্ঞপ্তি, আজান, চেহারা, কুরআন পাঠক ও তাসবিহসহ সব সেটিং অ্যাপ ইনস্টলের সময়ের মতো হয়ে যাবে। আপনার অবস্থান, রেকর্ড ও ডাউনলোড থাকবে।";
+"settings.restoreDefaults.message" = "সব সেটিং প্রথম অবস্থায় ফিরবে। আপনার ডেটা ও অবস্থান থাকবে।";
 "settings.shareExport" = "রপ্তানি ফাইল শেয়ার";
 "settings.showImsak" = "ইমসাক দেখান";
 "settings.showNight" = "মধ্যরাত ও শেষ তৃতীয়াংশ দেখান";

@@ -595,10 +595,7 @@
 "reader.theme.night" = "Malam";
 "settings.accessibility" = "Aksesibilitas";
 "settings.adjustments" = "Penyesuaian manual (menit)";
-"settings.adjustments.edit" = "Sesuaikan waktu secara manual";
 "settings.adjustments.footer" = "Untuk menyamakan dengan masjid Anda. Nilai positif membuat waktu lebih lambat.";
-"settings.adjustments.none" = "Tidak ada";
-"settings.adjustments.reset" = "Atur ulang semua penyesuaian";
 "settings.analytics" = "Bagikan statistik anonim";
 "settings.analytics.footer" = "Ringkasan harian anonim untuk membantu kami memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Anda dapat mematikannya kapan saja.";
 "settings.asr" = "Asar";
@@ -640,6 +637,12 @@
 "settings.numerals" = "Angka";
 "settings.prayerCalculation" = "Perhitungan salat";
 "settings.privacy" = "Privasi";
+"settings.restoreDefaults" = "Pulihkan pengaturan bawaan";
+"settings.restoreDefaults.action" = "Pulihkan";
+"settings.restoreDefaults.confirm" = "Pulihkan pengaturan bawaan?";
+"settings.restoreDefaults.done" = "Pengaturan bawaan dipulihkan";
+"settings.restoreDefaults.footer" = "Semua pengaturan kembali seperti saat aplikasi dipasang, termasuk penyesuaian waktu, notifikasi, azan, tampilan, pembaca Al-Qur'an, dan tasbih. Lokasi, catatan, dan unduhan Anda tetap.";
+"settings.restoreDefaults.message" = "Semua pengaturan kembali seperti semula. Data dan lokasi Anda tetap.";
 "settings.shareExport" = "Bagikan file ekspor";
 "settings.showImsak" = "Tampilkan Imsak";
 "settings.showNight" = "Tampilkan tengah malam dan sepertiga akhir";

@@ -51,6 +51,9 @@ sources.hisn.detail	Rujukan setiap zikir tertera di bawahnya
 prayer.adjusted	Beberapa waktu disesuaikan manual: %@
 prayer.adjusted.reset	Kembalikan waktu hasil hitungan
 prayer.adjusted.done	Waktu hasil hitungan dikembalikan
-settings.adjustments.edit	Sesuaikan waktu secara manual
-settings.adjustments.none	Tidak ada
-settings.adjustments.reset	Atur ulang semua penyesuaian
+settings.restoreDefaults	Pulihkan pengaturan bawaan
+settings.restoreDefaults.footer	Semua pengaturan kembali seperti saat aplikasi dipasang, termasuk penyesuaian waktu, notifikasi, azan, tampilan, pembaca Al-Qur'an, dan tasbih. Lokasi, catatan, dan unduhan Anda tetap.
+settings.restoreDefaults.confirm	Pulihkan pengaturan bawaan?
+settings.restoreDefaults.message	Semua pengaturan kembali seperti semula. Data dan lokasi Anda tetap.
+settings.restoreDefaults.action	Pulihkan
+settings.restoreDefaults.done	Pengaturan bawaan dipulihkan

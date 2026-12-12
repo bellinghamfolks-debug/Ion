@@ -136,6 +136,7 @@ struct SettingsView: View {
                     .onChange(of: analytics) { _, v in AnalyticsService.shared.isEnabled = v }
                 NavigationLink(value: Route.privacy) { Text("legal.privacy.title") }
             } header: { Text("settings.privacy") } footer: { Text("settings.analytics.footer") }
+            RestoreDefaultsSection()
             Section("settings.yourData") {
                 Button { exportURL = DataExporter(context: context).export() } label: { Label("settings.export", systemImage: "square.and.arrow.up") }
                 if let exportURL {
@@ -155,6 +156,26 @@ struct SettingsView: View {
             }
             Button("common.cancel", role: .cancel) {}
         } message: { Text("settings.erase.message") }
+    }
+}
+
+/// Puts every setting back to how the app first came; the location and the user's records stay.
+struct RestoreDefaultsSection: View {
+    @Environment(AppModel.self) private var model
+    @State private var confirming = false
+
+    var body: some View {
+        Section {
+            Button { confirming = true } label: { Label("settings.restoreDefaults", systemImage: "arrow.counterclockwise") }
+                .accessibilityIdentifier("settings.restoreDefaults") // l10n-ignore (UI test identifier)
+        } footer: { Text("settings.restoreDefaults.footer") }
+        .alert("settings.restoreDefaults.confirm", isPresented: $confirming) {
+            Button("settings.restoreDefaults.action", role: .destructive) {
+                model.restoreDefaultSettings()
+                if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(L10n.t("settings.restoreDefaults.done")) }
+            }
+            Button("common.cancel", role: .cancel) {}
+        } message: { Text("settings.restoreDefaults.message") }
     }
 }
 

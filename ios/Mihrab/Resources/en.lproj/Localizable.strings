@@ -595,10 +595,7 @@
 "reader.theme.night" = "Night";
 "settings.accessibility" = "Accessibility";
 "settings.adjustments" = "Manual adjustments (minutes)";
-"settings.adjustments.edit" = "Adjust times by hand";
 "settings.adjustments.footer" = "To match your mosque. Positive values make the time later.";
-"settings.adjustments.none" = "None";
-"settings.adjustments.reset" = "Reset all adjustments";
 "settings.analytics" = "Share anonymous statistics";
 "settings.analytics.footer" = "An anonymous daily summary that helps us improve the app, without your location or anything you read or write. You can turn it off at any time.";
 "settings.asr" = "Asr";
@@ -640,6 +637,12 @@
 "settings.numerals" = "Numerals";
 "settings.prayerCalculation" = "Prayer calculation";
 "settings.privacy" = "Privacy";
+"settings.restoreDefaults" = "Restore default settings";
+"settings.restoreDefaults.action" = "Restore";
+"settings.restoreDefaults.confirm" = "Restore default settings?";
+"settings.restoreDefaults.done" = "Default settings restored";
+"settings.restoreDefaults.footer" = "Puts every setting back as it was when the app was installed, including time adjustments, alerts, adhan, appearance, the Quran reader and the misbaha. Your location, records and downloads stay.";
+"settings.restoreDefaults.message" = "All settings go back to how they first were. Your data and location stay.";
 "settings.shareExport" = "Share export file";
 "settings.showImsak" = "Show Imsak";
 "settings.showNight" = "Show midnight and last third";

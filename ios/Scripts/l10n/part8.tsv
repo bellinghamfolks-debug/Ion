@@ -49,6 +49,9 @@ sources.hisn.detail	ومرجع كل ذكر مذكور تحته	Each dhikr shows 
 prayer.adjusted	بعض الأوقات معدّلة يدويًا: %@	Some times are adjusted by hand: %@
 prayer.adjusted.reset	إرجاع الأوقات المحسوبة	Restore the calculated times
 prayer.adjusted.done	أُعيدت الأوقات المحسوبة	Calculated times restored
-settings.adjustments.edit	تعديل الأوقات يدويًا	Adjust times by hand
-settings.adjustments.none	بلا تعديل	None
-settings.adjustments.reset	تصفير كل التعديلات	Reset all adjustments
+settings.restoreDefaults	استعادة الإعدادات الافتراضية	Restore default settings
+settings.restoreDefaults.footer	تُعيد كل الإعدادات كما كانت عند تثبيت التطبيق، ومنها تعديل الأوقات والتنبيهات والأذان والمظهر والمصحف والسبحة. يبقى موقعك وسجلّاتك وتنزيلاتك كما هي.	Puts every setting back as it was when the app was installed, including time adjustments, alerts, adhan, appearance, the Quran reader and the misbaha. Your location, records and downloads stay.
+settings.restoreDefaults.confirm	استعادة الإعدادات الافتراضية؟	Restore default settings?
+settings.restoreDefaults.message	ستعود كل الإعدادات إلى وضعها الأول، وتبقى بياناتك وموقعك.	All settings go back to how they first were. Your data and location stay.
+settings.restoreDefaults.action	استعادة	Restore
+settings.restoreDefaults.done	استُعيدت الإعدادات الافتراضية	Default settings restored

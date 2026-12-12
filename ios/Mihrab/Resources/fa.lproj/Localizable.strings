@@ -595,10 +595,7 @@
 "reader.theme.night" = "شب";
 "settings.accessibility" = "دسترس‌پذیری";
 "settings.adjustments" = "تنظیم دستی (دقیقه)";
-"settings.adjustments.edit" = "تنظیم دستی اوقات";
 "settings.adjustments.footer" = "برای هماهنگی با مسجد شما. مقدار مثبت وقت را دیرتر می‌کند.";
-"settings.adjustments.none" = "بدون تنظیم";
-"settings.adjustments.reset" = "صفر کردن همهٔ تنظیم‌ها";
 "settings.analytics" = "اشتراک آمار ناشناس";
 "settings.analytics.footer" = "خلاصهٔ روزانهٔ ناشناس که به بهبود برنامه کمک می‌کند، بدون موقعیت شما یا آنچه می‌خوانید و می‌نویسید. هر وقت بخواهید می‌توانید خاموشش کنید.";
 "settings.asr" = "عصر";
@@ -640,6 +637,12 @@
 "settings.numerals" = "ارقام";
 "settings.prayerCalculation" = "محاسبهٔ نماز";
 "settings.privacy" = "حریم خصوصی";
+"settings.restoreDefaults" = "بازگرداندن تنظیمات پیش‌فرض";
+"settings.restoreDefaults.action" = "بازگرداندن";
+"settings.restoreDefaults.confirm" = "تنظیمات پیش‌فرض بازگردانده شود؟";
+"settings.restoreDefaults.done" = "تنظیمات پیش‌فرض بازگردانده شد";
+"settings.restoreDefaults.footer" = "همهٔ تنظیمات مانند زمان نصب برنامه می‌شود، از جمله تنظیم اوقات، اعلان‌ها، اذان، ظاهر، قرآن و تسبیح. مکان، سوابق و بارگیری‌های شما می‌ماند.";
+"settings.restoreDefaults.message" = "همهٔ تنظیمات به حالت اول برمی‌گردد. داده‌ها و مکان شما می‌ماند.";
 "settings.shareExport" = "اشتراک فایل خروجی";
 "settings.showImsak" = "نمایش امساک";
 "settings.showNight" = "نمایش نیمه‌شب و یک‌سوم پایانی";

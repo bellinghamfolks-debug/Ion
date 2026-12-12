@@ -51,6 +51,9 @@ sources.hisn.detail	প্রতিটি জিকিরের সূত্র 
 prayer.adjusted	কিছু সময় হাতে বদলানো হয়েছে: %@
 prayer.adjusted.reset	হিসাব করা সময় ফিরিয়ে আনুন
 prayer.adjusted.done	হিসাব করা সময় ফিরিয়ে আনা হয়েছে
-settings.adjustments.edit	হাতে সময় বদলান
-settings.adjustments.none	কোনো পরিবর্তন নেই
-settings.adjustments.reset	সব সমন্বয় শূন্য করুন
+settings.restoreDefaults	ডিফল্ট সেটিংস ফিরিয়ে আনুন
+settings.restoreDefaults.footer	সময় সমন্বয়, বিজ্ঞপ্তি, আজান, চেহারা, কুরআন পাঠক ও তাসবিহসহ সব সেটিং অ্যাপ ইনস্টলের সময়ের মতো হয়ে যাবে। আপনার অবস্থান, রেকর্ড ও ডাউনলোড থাকবে।
+settings.restoreDefaults.confirm	ডিফল্ট সেটিংস ফিরিয়ে আনবেন?
+settings.restoreDefaults.message	সব সেটিং প্রথম অবস্থায় ফিরবে। আপনার ডেটা ও অবস্থান থাকবে।
+settings.restoreDefaults.action	ফিরিয়ে আনুন
+settings.restoreDefaults.done	ডিফল্ট সেটিংস ফিরিয়ে আনা হয়েছে

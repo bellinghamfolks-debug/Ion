@@ -51,6 +51,9 @@ sources.hisn.detail	ہر ذکر کا حوالہ اس کے نیچے درج ہے
 prayer.adjusted	کچھ اوقات ہاتھ سے بدلے گئے ہیں: %@
 prayer.adjusted.reset	حساب شدہ اوقات واپس لائیں
 prayer.adjusted.done	حساب شدہ اوقات واپس آ گئے
-settings.adjustments.edit	اوقات ہاتھ سے بدلیں
-settings.adjustments.none	کوئی تبدیلی نہیں
-settings.adjustments.reset	تمام تبدیلیاں صفر کریں
+settings.restoreDefaults	ڈیفالٹ ترتیبات بحال کریں
+settings.restoreDefaults.footer	تمام ترتیبات ایپ انسٹال ہونے کے وقت جیسی ہو جائیں گی، بشمول اوقات کی تبدیلیاں، اطلاعات، اذان، ظاہری شکل، قرآن ریڈر اور تسبیح۔ آپ کا مقام، ریکارڈ اور ڈاؤن لوڈز برقرار رہیں گے۔
+settings.restoreDefaults.confirm	ڈیفالٹ ترتیبات بحال کریں؟
+settings.restoreDefaults.message	تمام ترتیبات پہلی حالت میں آ جائیں گی۔ آپ کا ڈیٹا اور مقام برقرار رہے گا۔
+settings.restoreDefaults.action	بحال کریں
+settings.restoreDefaults.done	ڈیفالٹ ترتیبات بحال ہو گئیں

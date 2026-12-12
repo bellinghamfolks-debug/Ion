@@ -51,6 +51,9 @@ sources.hisn.detail	Her zikrin kaynağı altında yazılıdır
 prayer.adjusted	Bazı vakitler elle düzeltildi: %@
 prayer.adjusted.reset	Hesaplanan vakitlere dön
 prayer.adjusted.done	Hesaplanan vakitlere dönüldü
-settings.adjustments.edit	Vakitleri elle düzelt
-settings.adjustments.none	Yok
-settings.adjustments.reset	Tüm düzeltmeleri sıfırla
+settings.restoreDefaults	Varsayılan ayarlara dön
+settings.restoreDefaults.footer	Vakit düzeltmeleri, bildirimler, ezan, görünüm, Kuran okuyucu ve tesbih dahil tüm ayarlar uygulama yüklendiğindeki hâline döner. Konumunuz, kayıtlarınız ve indirmeleriniz kalır.
+settings.restoreDefaults.confirm	Varsayılan ayarlara dönülsün mü?
+settings.restoreDefaults.message	Tüm ayarlar ilk hâline döner. Verileriniz ve konumunuz kalır.
+settings.restoreDefaults.action	Geri yükle
+settings.restoreDefaults.done	Varsayılan ayarlara dönüldü

@@ -595,10 +595,7 @@
 "reader.theme.night" = "رات";
 "settings.accessibility" = "رسائی";
 "settings.adjustments" = "دستی تبدیلیاں (منٹ)";
-"settings.adjustments.edit" = "اوقات ہاتھ سے بدلیں";
 "settings.adjustments.footer" = "اپنی مسجد سے مطابقت کے لیے۔ مثبت قدر وقت کو مؤخر کرتی ہے۔";
-"settings.adjustments.none" = "کوئی تبدیلی نہیں";
-"settings.adjustments.reset" = "تمام تبدیلیاں صفر کریں";
 "settings.analytics" = "گمنام اعداد و شمار شیئر کریں";
 "settings.analytics.footer" = "ایک گمنام روزانہ خلاصہ جو ایپ بہتر بنانے میں مدد دیتا ہے، آپ کے مقام یا آپ کی پڑھی لکھی چیزوں کے بغیر۔ آپ اسے کسی بھی وقت بند کر سکتے ہیں۔";
 "settings.asr" = "عصر";
@@ -640,6 +637,12 @@
 "settings.numerals" = "ہندسے";
 "settings.prayerCalculation" = "نماز کا حساب";
 "settings.privacy" = "رازداری";
+"settings.restoreDefaults" = "ڈیفالٹ ترتیبات بحال کریں";
+"settings.restoreDefaults.action" = "بحال کریں";
+"settings.restoreDefaults.confirm" = "ڈیفالٹ ترتیبات بحال کریں؟";
+"settings.restoreDefaults.done" = "ڈیفالٹ ترتیبات بحال ہو گئیں";
+"settings.restoreDefaults.footer" = "تمام ترتیبات ایپ انسٹال ہونے کے وقت جیسی ہو جائیں گی، بشمول اوقات کی تبدیلیاں، اطلاعات، اذان، ظاہری شکل، قرآن ریڈر اور تسبیح۔ آپ کا مقام، ریکارڈ اور ڈاؤن لوڈز برقرار رہیں گے۔";
+"settings.restoreDefaults.message" = "تمام ترتیبات پہلی حالت میں آ جائیں گی۔ آپ کا ڈیٹا اور مقام برقرار رہے گا۔";
 "settings.shareExport" = "برآمد شدہ فائل شیئر کریں";
 "settings.showImsak" = "امساک دکھائیں";
 "settings.showNight" = "نصف شب اور آخری تہائی دکھائیں";

@@ -231,6 +231,40 @@ final class AppModel {
 
     // MARK: Data management
 
+    /// Preferences kept outside `SharedSettings` and the properties above (screens store them).
+    /// Progress (misbaha sequences, the last ayah read) and privacy choices are not preferences.
+    private static let screenPreferenceKeys = [
+        "misbaha.sound", "misbaha.haptics", "misbaha.keepAwake", "misbaha.showMeaning", "misbaha.material", // l10n-ignore (UserDefaults keys)
+        "misbaha.mode", "misbaha.target", "sounds.enabled", "adhan.lastVoice", "adhan.fullInApp", // l10n-ignore (UserDefaults keys)
+        "quran.theme", "qibla.show3D", "zakat.goldKarat", "zakat.currency", // l10n-ignore (UserDefaults keys)
+    ]
+
+    /// Every setting back to how the app first came, keeping the location, the user's records
+    /// (prayers, Quran, dhikr, bookmarks), downloads and privacy choices.
+    func restoreDefaultSettings() {
+        var fresh = SharedSettings()
+        if let place = settings.location {
+            fresh.location = place
+            fresh.calculation.method = CalculationMethod.suggested(forCountryCode: place.countryCode)
+        }
+        settings = fresh
+        language = .system
+        theme = .system
+        quranFontScale = 1.0
+        quranTextStyle = .uthmani
+        quranNightMode = false
+        translationKey = nil
+        tafsirKey = nil
+        reciterID = "alafasy"
+        dailyQuranGoalPages = 4
+        hapticsEnabled = true
+        liveActivityEnabled = false
+        spokenCountdown = false
+        worshipTrackingEnabled = true
+        for key in Self.screenPreferenceKeys { defaults.removeObject(forKey: key) }
+        DiagnosticLog.shared.record("settings", "restored default settings")
+    }
+
     /// Deletes everything this app stored on the device (and, when sync is on, the synced copies).
     func eraseAllData(modelContext: ModelContextProvider) {
         modelContext.deleteAll()

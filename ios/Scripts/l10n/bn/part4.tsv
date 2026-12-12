@@ -33,7 +33,6 @@ quran.previousPage	আগের পৃষ্ঠা
 quran.nextPage	পরের পৃষ্ঠা
 quran.sajda	সিজদা
 quran.getTranslations	অনুবাদ বা তাফসির ডাউনলোড করুন
-quran.quranEncCredit	উৎস: QuranEnc.com · সংস্করণ %@
 quran.text	পাঠ
 quran.script	লিপি
 quran.script.uthmani	উসমানি
@@ -46,14 +45,13 @@ quran.recitation	তিলাওয়াত
 quran.reciter	কারী
 quran.dailyGoal	দৈনিক লক্ষ্য
 quran.pagesPerDay	দিনে %ld পৃষ্ঠা
-quran.quranEncAbout	অনুবাদ ও তাফসির কুরআন কারিম বিশ্বকোষ (QuranEnc.com) থেকে।
 quran.installed	ইনস্টল করা
 quran.available	উপলব্ধ
 quran.language	ভাষা
 quran.versionLabel	সংস্করণ %@
 quran.update	হালনাগাদ
 quran.downloadNamed	%@ ডাউনলোড করুন
-quran.downloadFailed	%@ সম্পূর্ণ ডাউনলোড হয়নি; কোনো আংশিক কপি রাখা হয়নি।
+quran.downloadFailed	%@ ডাউনলোড করা যায়নি। আবার চেষ্টা করুন।
 quran.storageUsed	ব্যবহৃত জায়গা
 quran.downloaded	ডাউনলোড করা
 quran.deleteReciterDownloads	এই কারীর ডাউনলোড মুছুন

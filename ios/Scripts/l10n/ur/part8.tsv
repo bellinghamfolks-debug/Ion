@@ -33,4 +33,18 @@ duas.hajj	حج و عمرہ
 common.loading	لوڈ ہو رہا ہے
 quran.noneForLanguage	اس زبان میں فی الحال کوئی ترجمہ نہیں۔ کوئی اور زبان منتخب کریں۔
 quran.tafsirOffline	تفسیر ابھی نہیں مل سکی۔ کنکشن چیک کریں، یا آف لائن استعمال کے لیے تفسیر ڈاؤن لوڈ کریں۔
-quran.onlineCredit	QuranEnc.com سے، آن لائن دکھایا گیا۔ آف لائن کے لیے ڈاؤن لوڈ کریں۔
+sources.recitations.mirror	انہی تلاوتوں کا متبادل سرور
+sources.prices.name	سونے اور چاندی کی قیمتیں
+sources.section.quran	قرآن
+sources.section.translations	تراجم و تفاسیر
+sources.section.hadith	حدیث
+sources.section.adhkar	اذکار و دعائیں
+sources.section.recitations	تلاوتیں
+sources.section.adhan	اذان
+sources.section.data	اوقات اور ڈیٹا
+sources.quranEnc	قرآن کریم انسائیکلوپیڈیا (QuranEnc.com)
+sources.quranEnc.detail	تراجم اور تفاسیر بغیر کسی تبدیلی کے، ہر ایک کے ورژن کے ساتھ
+sources.hadeethEnc	احادیثِ نبویہ انسائیکلوپیڈیا (HadeethEnc.com)
+sources.hadeethEnc.detail	آج کی حدیث، درجے اور شرح کے ساتھ
+sources.hisn	حصن المسلم — سعید بن علی بن وہف القحطانی
+sources.hisn.detail	ہر ذکر کا حوالہ اس کے نیچے درج ہے

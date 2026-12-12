@@ -429,7 +429,6 @@ struct DailyHadithCard: View {
                                 Text(h.explanation).font(.callout).foregroundStyle(.secondary)
                             }
                             HStack {
-                                SourceLine(text: "HadeethEnc.com")
                                 Spacer()
                                 if !h.explanation.isEmpty {
                                     Button(expanded ? "common.less" : "home.explanation") { withAnimation { expanded.toggle() } }

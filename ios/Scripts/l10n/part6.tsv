@@ -80,11 +80,9 @@ adhan.nowPlaying	يُرفع الأذان الآن	Adhan playing
 adhan.forPrayer	أذان %@	%@ adhan
 adhan.title	الأذان	Adhan
 adhan.stop	إيقاف الأذان	Stop the adhan
-sources.adhan.name	تسجيلات الأذان	Adhan recordings
-sources.adhan.detail	تسجيلات أذان حرّة من ويكيميديا كومنز: Adam-synagda، وعاقب عزيز، وAndrewler.	Free adhan recordings from Wikimedia Commons: Adam-synagda, Aaqib Azeez and Andrewler.
 settings.privacy	الخصوصية	Privacy
 settings.analytics	مشاركة إحصاءات مجهولة	Share anonymous statistics
-settings.analytics.footer	ملخص يومي مجهول عن استخدام الميزات والإصدار والجهاز، دون موقعك أو ما تقرؤه أو تكتبه. يساعد المطور على التحسين، ويرسل تقارير الأعطال. يمكنك إيقافه متى شئت.	A daily anonymous summary of feature use, version and device, without your location or anything you read or type. It helps the developer improve the app and sends crash reports. Turn it off at any time.
+settings.analytics.footer	ملخص يومي مجهول يساعدنا على تحسين التطبيق، دون موقعك أو ما تقرؤه أو تكتبه. يمكنك إيقافه متى شئت.	An anonymous daily summary that helps us improve the app, without your location or anything you read or write. You can turn it off at any time.
 legal.privacy.title	سياسة الخصوصية	Privacy Policy
 legal.terms.title	الشروط والأحكام	Terms of Use
 legal.updated	آخر تحديث: %@	Last updated: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d تنبيهًا مجدولًا	%d alerts scheduled
 diag.detail.notifOff	الإشعارات غير مسموح بها أو لا تنبيهات مجدولة	Notifications are not allowed or none are scheduled
 diag.detail.verified	النص سليم ومتحقَّق منه	Text verified
 diag.detail.unverified	تعذّر التحقق من النص؛ أعد تثبيت التطبيق	The text could not be verified; reinstall the app
-diag.detail.latency	متصل (%d ملّي ثانية)	Connected (%d ms)
+diag.detail.latency	متصل	Connected
 diag.detail.offline	تعذّر الوصول إلى الخادم؛ الميزات دون اتصال تعمل	Server unreachable; offline features still work
 diag.detail.lowDisk	المساحة المتاحة قليلة؛ قد يتعذّر تنزيل التلاوات	Low free space; recitations may fail to download
 diag.detail.noCrashes	لا أعطال مسجّلة	No crashes recorded

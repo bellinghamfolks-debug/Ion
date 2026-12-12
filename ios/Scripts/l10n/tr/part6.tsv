@@ -80,11 +80,9 @@ adhan.nowPlaying	Ezan okunuyor
 adhan.forPrayer	%@ ezanı
 adhan.title	Ezan
 adhan.stop	Ezanı durdur
-sources.adhan.name	Ezan kayıtları
-sources.adhan.detail	Wikimedia Commons'tan serbest ezan kayıtları: Adam-synagda, Aaqib Azeez ve Andrewler.
 settings.privacy	Gizlilik
 settings.analytics	Anonim istatistik paylaş
-settings.analytics.footer	Özellik kullanımı, sürüm ve cihaz hakkında günlük anonim bir özet; konumunuz ya da okuduğunuz veya yazdığınız hiçbir şey olmadan. Geliştiricinin uygulamayı iyileştirmesine yardım eder ve çökme raporlarını gönderir. İstediğiniz zaman kapatın.
+settings.analytics.footer	Uygulamayı geliştirmemize yardım eden anonim günlük özet; konumunuz, okudukları ve yazdıklarınız olmadan. İstediğiniz zaman kapatabilirsiniz.
 legal.privacy.title	Gizlilik Politikası
 legal.terms.title	Kullanım Koşulları
 legal.updated	Son güncelleme: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d bildirim zamanlandı
 diag.detail.notifOff	Bildirimlere izin verilmemiş ya da zamanlanmış bildirim yok
 diag.detail.verified	Metin doğrulandı
 diag.detail.unverified	Metin doğrulanamadı; uygulamayı yeniden yükleyin
-diag.detail.latency	Bağlı (%d ms)
+diag.detail.latency	Bağlı
 diag.detail.offline	Sunucuya ulaşılamıyor; çevrimdışı özellikler çalışıyor
 diag.detail.lowDisk	Boş alan az; tilavetler indirilemeyebilir
 diag.detail.noCrashes	Kayıtlı çökme yok

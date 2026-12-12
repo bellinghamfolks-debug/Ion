@@ -33,7 +33,6 @@ quran.previousPage	Önceki sayfa
 quran.nextPage	Sonraki sayfa
 quran.sajda	Secde
 quran.getTranslations	Meal ya da tefsir indir
-quran.quranEncCredit	Kaynak: QuranEnc.com · sürüm %@
 quran.text	Metin
 quran.script	Yazı
 quran.script.uthmani	Osmanî
@@ -46,14 +45,13 @@ quran.recitation	Tilavet
 quran.reciter	Kari
 quran.dailyGoal	Günlük hedef
 quran.pagesPerDay	Günde %ld sayfa
-quran.quranEncAbout	Mealler ve tefsirler Kur'an-ı Kerim Ansiklopedisi'nden (QuranEnc.com).
 quran.installed	Yüklü
 quran.available	Mevcut
 quran.language	Dil
 quran.versionLabel	Sürüm %@
 quran.update	Güncelle
 quran.downloadNamed	%@ indir
-quran.downloadFailed	%@ tam olarak indirilemedi; yarım kopya tutulmadı.
+quran.downloadFailed	%@ indirilemedi. Lütfen tekrar deneyin.
 quran.storageUsed	Kullanılan alan
 quran.downloaded	İndirildi
 quran.deleteReciterDownloads	Bu karinin indirmelerini sil

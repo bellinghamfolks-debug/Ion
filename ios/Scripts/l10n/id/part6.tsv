@@ -80,11 +80,9 @@ adhan.nowPlaying	Azan sedang diputar
 adhan.forPrayer	Azan %@
 adhan.title	Azan
 adhan.stop	Hentikan azan
-sources.adhan.name	Rekaman azan
-sources.adhan.detail	Rekaman azan bebas dari Wikimedia Commons: Adam-synagda, Aaqib Azeez, dan Andrewler.
 settings.privacy	Privasi
 settings.analytics	Bagikan statistik anonim
-settings.analytics.footer	Ringkasan harian anonim tentang penggunaan fitur, versi, dan perangkat, tanpa lokasi Anda atau apa pun yang Anda baca atau ketik. Membantu pengembang memperbaiki aplikasi dan mengirim laporan crash. Matikan kapan saja.
+settings.analytics.footer	Ringkasan harian anonim untuk membantu kami memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Anda dapat mematikannya kapan saja.
 legal.privacy.title	Kebijakan Privasi
 legal.terms.title	Ketentuan Penggunaan
 legal.updated	Terakhir diperbarui: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d pengingat terjadwal
 diag.detail.notifOff	Notifikasi tidak diizinkan atau tidak ada yang terjadwal
 diag.detail.verified	Teks terverifikasi
 diag.detail.unverified	Teks tidak dapat diverifikasi; pasang ulang aplikasi
-diag.detail.latency	Terhubung (%d md)
+diag.detail.latency	Terhubung
 diag.detail.offline	Server tidak terjangkau; fitur luring tetap berfungsi
 diag.detail.lowDisk	Ruang kosong sedikit; murotal mungkin gagal diunduh
 diag.detail.noCrashes	Tidak ada crash tercatat

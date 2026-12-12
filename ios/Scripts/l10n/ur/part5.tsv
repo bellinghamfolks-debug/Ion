@@ -2,7 +2,7 @@ announcements.title	اعلانات
 announcements.empty	کوئی اعلان نہیں
 announcements.emptyBody	ایپ کی خبریں اور اہم اپ ڈیٹس یہاں ظاہر ہوں گی۔
 assistant.title	معاون
-assistant.disclaimer	معاون وضاحت اور خلاصہ کرتا ہے؛ فتویٰ نہیں دیتا۔ آیات کو ایپ کے مصحف سے جانچا جاتا ہے، اور احادیث صرف اسی وقت دکھائی جاتی ہیں جب کسی مستند ماخذ میں ملیں۔ احکام کے لیے کسی مستند عالم سے پوچھیں۔
+assistant.disclaimer	معاون معنی سمجھاتا ہے، مفتی نہیں۔ فتویٰ کے لیے اہلِ علم سے رجوع کریں۔
 assistant.placeholder	اپنا سوال لکھیں
 assistant.send	بھیجیں
 assistant.clear	گفتگو صاف کریں
@@ -19,10 +19,10 @@ assistant.unavailable.body	باقی ایپ اس کے بغیر پوری طرح ک
 help.title	مدد
 help.q1	اوقات میری مقامی مسجد سے مختلف کیوں ہیں؟
 help.q1.a	ادارے مختلف طریقے اور فجر و عشاء کے مختلف زاویے استعمال کرتے ہیں۔ نماز کی ترتیبات میں اپنا مقامی طریقہ منتخب کریں، اور ضرورت ہو تو ہر نماز کو منٹوں میں درست کریں۔
-help.q2	پوری اذان کیوں نہیں چلتی؟
-help.q2.a	iOS اطلاع کی آواز کو 30 سیکنڈ تک محدود رکھتا ہے۔ پوری اذان ایپ کے اندر چلتی ہے؛ ایپ بند ہو تو مختصر آواز چلتی ہے۔
+help.q2	اطلاع میں اذان مختصر کیوں ہوتی ہے؟
+help.q2.a	آئی فون اطلاع میں مختصر آواز کی اجازت دیتا ہے۔ مکمل اذان کے لیے اطلاع کھولیں یا ایپ کھلی رکھیں۔
 help.q3	اطلاعات کیوں رک گئیں؟
-help.q3.a	iOS محدود تعداد میں شیڈول شدہ اطلاعات کی اجازت دیتا ہے، اس لیے چند دن آگے کی منصوبہ بندی ہوتی ہے۔ انہیں تازہ رکھنے کے لیے ہر چند دن ایپ کھولیں۔
+help.q3.a	اطلاعات آنے والے دنوں کے لیے تیار کی جاتی ہیں۔ انہیں جاری رکھنے کے لیے ہر چند دن میں ایپ کھولیں۔
 help.q4	قطب نما غلط لگتا ہے۔ کیا کروں؟
 help.q4.a	دھات، مقناطیس اور مقناطیسی کور سے دور ہو جائیں، پھر فون کو 8 کی شکل میں گھما کر درست کریں۔
 help.q5	کیا ایپ بغیر انٹرنیٹ کام کرتی ہے؟
@@ -31,25 +31,11 @@ help.q6	میرا ڈیٹا کہاں محفوظ ہے؟
 help.q6.a	صرف آپ کے آلے پر، اور ہم آہنگی آن ہو تو آپ کے اپنے iCloud میں۔ کچھ فروخت نہیں ہوتا اور آپ کو ٹریک نہیں کیا جاتا۔
 more.version	ورژن
 sources.title	ماخذ
-sources.intro	ایپ کا ہر دینی متن کسی نامزد ماخذ سے ہے، ہم نے نہ اسے لکھا ہے نہ بدلا ہے۔
-sources.database	مواد کا ڈیٹا بیس
-sources.versionRetrieved	ورژن %@ · حاصل کردہ %@
-sources.contentVersion	مواد کا ورژن: %@
-sources.other	دیگر مآخذ
-sources.translations.name	تراجم اور تفاسیر: QuranEnc.com
-sources.translations.detail	قرآن کریم انسائیکلوپیڈیا، ہر ترجمے کے ناشر اور ورژن کے ساتھ۔
-sources.hadith.name	احادیث: HadeethEnc.com
-sources.hadith.detail	ترجمہ شدہ احادیث نبویہ کا انسائیکلوپیڈیا، درجہ اور ماخذ کے ساتھ۔
-sources.adhkar.name	اذکار اور دعائیں
-sources.adhkar.detail	حصن المسلم اور کتبِ حدیث سے، ہر ایک کے نیچے حوالے کے ساتھ۔
-sources.recitations.name	تلاوتیں
-sources.recitations.detail	ہر قاری کے لیے درج ماخذ سے آیت وار آڈیو۔
-sources.prayer.name	نماز کے اوقات کا حساب
-sources.prayer.detail	تسلیم شدہ اداروں کے طریقوں کے ساتھ معیاری فلکیاتی مساوات۔
-sources.font.name	فونٹس
-sources.font.detail	Amiri Quran فونٹ، SIL Open Font License کے تحت۔
+sources.intro	ایپ کے متون، تلاوتوں اور ڈیٹا کے ماخذ اور ان کے لائسنس۔
+sources.recitations.detail	ہر آیت کی تلاوت کی فائلیں
+sources.prayer.name	اوقاتِ نماز
+sources.prayer.detail	تسلیم شدہ اداروں کے طریقوں سے فلکیاتی حساب؛ ہجری کیلنڈر ام القریٰ کے مطابق
 sources.cities.name	شہر
-sources.cities.detail	GeoNames کا ڈیٹا، CC BY 4.0 کے تحت۔
 sources.reportError	مواد کی غلطی کی اطلاع دیں
 intent.noLocation	پہلے محراب میں اپنا مقام مقرر کریں۔
 intent.nextPrayer.title	اگلی نماز

@@ -33,4 +33,18 @@ duas.hajj	Haji dan umrah
 common.loading	Memuat
 quran.noneForLanguage	Belum ada terjemahan dalam bahasa ini. Pilih bahasa lain.
 quran.tafsirOffline	Tafsir tidak dapat diambil. Periksa koneksi, atau unduh tafsir untuk dipakai tanpa internet.
-quran.onlineCredit	Dari QuranEnc.com, ditampilkan daring. Unduh untuk dipakai tanpa internet.
+sources.recitations.mirror	Server cadangan untuk tilawah yang sama
+sources.prices.name	Harga emas dan perak
+sources.section.quran	Al-Quran
+sources.section.translations	Terjemahan dan tafsir
+sources.section.hadith	Hadis
+sources.section.adhkar	Zikir dan doa
+sources.section.recitations	Tilawah
+sources.section.adhan	Azan
+sources.section.data	Waktu dan data
+sources.quranEnc	Ensiklopedia Al-Quran (QuranEnc.com)
+sources.quranEnc.detail	Terjemahan dan tafsir ditampilkan tanpa perubahan, dengan versi masing-masing
+sources.hadeethEnc	Ensiklopedia Hadis (HadeethEnc.com)
+sources.hadeethEnc.detail	Hadis hari ini dengan derajat dan penjelasannya
+sources.hisn	Hisnul Muslim — Sa'id bin Ali bin Wahf al-Qahthani
+sources.hisn.detail	Rujukan setiap zikir tertera di bawahnya

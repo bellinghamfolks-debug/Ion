@@ -2,7 +2,7 @@ announcements.title	Duyurular
 announcements.empty	Duyuru yok
 announcements.emptyBody	Uygulama haberleri ve önemli güncellemeler burada görünecek.
 assistant.title	Asistan
-assistant.disclaimer	Asistan açıklar ve özetler; fetva vermez. Ayetler uygulamadaki mushafla karşılaştırılır, hadisler yalnızca doğrulanmış bir kaynakta bulunursa gösterilir. Hükümler için ehil bir âlime danışın.
+assistant.disclaimer	Asistan anlamı açıklar, müftü değildir. Fetva için bir âlime danışın.
 assistant.placeholder	Sorunuzu yazın
 assistant.send	Gönder
 assistant.clear	Sohbeti temizle
@@ -19,10 +19,10 @@ assistant.unavailable.body	Uygulamanın geri kalanı onsuz da tam çalışır.
 help.title	Yardım
 help.q1	Vakitler neden mahallemdeki camiden farklı?
 help.q1.a	Kurumlar farklı yöntemler ve farklı sabah/yatsı açıları kullanır. Namaz ayarlarından yerel yönteminizi seçin, gerekirse her vakti dakika olarak düzeltin.
-help.q2	Ezanın tamamı neden çalmıyor?
-help.q2.a	iOS bildirim seslerini 30 saniyeyle sınırlar. Ezanın tamamı uygulama içinde çalar; uygulama kapalıyken kısa bir ses çalar.
+help.q2	Bildirimde ezan neden kısa?
+help.q2.a	iPhone bildirimlerde yalnızca kısa sese izin verir. Ezanın tamamı için bildirimi açın veya uygulamayı açık tutun.
 help.q3	Bildirimler neden durdu?
-help.q3.a	iOS sınırlı sayıda zamanlanmış bildirime izin verir, bu yüzden birkaç gün önceden planlanır. Yenilemek için uygulamayı birkaç günde bir açın.
+help.q3.a	Bildirimler önümüzdeki günler için hazırlanır. Devam etmeleri için uygulamayı birkaç günde bir açın.
 help.q4	Pusula yanlış görünüyor. Ne yapabilirim?
 help.q4.a	Metalden, mıknatıslardan ve mıknatıslı kılıflardan uzaklaşın, sonra telefonu 8 çizer gibi hareket ettirerek ayarlayın.
 help.q5	Uygulama internetsiz çalışır mı?
@@ -31,25 +31,11 @@ help.q6	Verilerim nerede saklanıyor?
 help.q6.a	Yalnızca cihazınızda ve eşzamanlamayı açarsanız kendi iCloud hesabınızda. Hiçbir şey satılmaz ve takip edilmezsiniz.
 more.version	Sürüm
 sources.title	Kaynaklar
-sources.intro	Uygulamadaki her dinî metin, adı verilen bir kaynaktan gelir; tarafımızdan yazılmamış ya da değiştirilmemiştir.
-sources.database	İçerik veritabanı
-sources.versionRetrieved	Sürüm %@ · alındı %@
-sources.contentVersion	İçerik sürümü: %@
-sources.other	Diğer kaynaklar
-sources.translations.name	Mealler ve tefsirler: QuranEnc.com
-sources.translations.detail	Kur'an-ı Kerim Ansiklopedisi; her mealin yayıncısı ve sürümüyle.
-sources.hadith.name	Hadisler: HadeethEnc.com
-sources.hadith.detail	Tercüme Edilmiş Nebevi Hadisler Ansiklopedisi; derece ve kaynağıyla.
-sources.adhkar.name	Zikirler ve dualar
-sources.adhkar.detail	Hısnü'l-Müslim ve hadis kitaplarından, her birinin altında kaynağıyla.
-sources.recitations.name	Tilavetler
-sources.recitations.detail	Her kari için belirtilen kaynaktan ayet ayet ses.
-sources.prayer.name	Namaz vakti hesaplaması
-sources.prayer.detail	Tanınmış kurumların yöntemleriyle standart astronomik denklemler.
-sources.font.name	Yazı tipleri
-sources.font.detail	SIL Open Font License kapsamında Amiri Quran yazı tipi.
+sources.intro	Uygulamanın metin, tilavet ve verilerinin kaynakları ve lisansları.
+sources.recitations.detail	Ayet ayet tilavet dosyaları
+sources.prayer.name	Namaz vakitleri
+sources.prayer.detail	Tanınmış kurumların yöntemleriyle astronomik hesap; Hicri takvim Ümmü'l-Kurâ'ya göre
 sources.cities.name	Şehirler
-sources.cities.detail	CC BY 4.0 kapsamında GeoNames verileri.
 sources.reportError	İçerik hatası bildir
 intent.noLocation	Önce Mihrab'da konumunuzu belirleyin.
 intent.nextPrayer.title	Sıradaki namaz

@@ -39,7 +39,7 @@ onboarding.welcome.title	محراب میں خوش آمدید
 onboarding.welcome.body	نماز کے اوقات، قبلہ، قرآن اور اذکار ایک جگہ، بغیر انٹرنیٹ کے۔
 onboarding.privacy	نہ اکاؤنٹ، نہ اشتہار۔ آپ کا ڈیٹا آپ کے آلے پر رہتا ہے؛ صرف گمنام استعمال کے اعداد و شمار شیئر ہوتے ہیں، جنہیں آپ ترتیبات میں بند کر سکتے ہیں۔
 onboarding.location.title	آپ کہاں نماز پڑھتے ہیں؟
-onboarding.location.body	آپ کا مقام صرف اوقات اور قبلہ کے حساب کے لیے استعمال ہوتا ہے اور کبھی سرور کو نہیں بھیجا جاتا۔
+onboarding.location.body	ہم آپ کا مقام اوقات اور قبلہ معلوم کرنے کے لیے استعمال کرتے ہیں، اور یہ آپ کے آلے پر رہتا ہے۔
 onboarding.location.auto	میرا موجودہ مقام استعمال کریں
 onboarding.location.manual	شہر خود منتخب کریں
 onboarding.method.title	حساب کا طریقہ
@@ -52,7 +52,7 @@ onboarding.stepOf	مرحلہ %ld از %ld
 location.title	مقام
 location.searchPrompt	شہر تلاش کریں
 location.searchResults	تلاش کے نتائج
-location.cities	شہر (آف لائن)
+location.cities	شہر
 location.coordinates	دستی نقاط
 location.latitude	عرض بلد
 location.longitude	طول بلد
@@ -82,11 +82,10 @@ settings.liveActivity	لاک اسکرین پر الٹی گنتی
 settings.accessibility	رسائی
 settings.haptics	لمسی ردعمل
 settings.spokenCountdown	بولی جانے والی الٹی گنتی
-settings.accessibility.footer	ایپ VoiceOver، بڑے متن، کم حرکت اور زیادہ کنٹراسٹ کی حمایت کرتی ہے۔
 settings.data	ڈیٹا
 settings.worshipTracking	عبادات کا ریکارڈ
 settings.iCloudSync	iCloud ہم آہنگی
-settings.iCloudSync.footer	اختیاری۔ آپ کے اپنے iCloud اکاؤنٹ کے ذریعے آپ کے ریکارڈ آپ کے آلات میں ہم آہنگ ہوتے ہیں؛ ہم انہیں کبھی نہیں دیکھتے۔ ایپ دوبارہ کھولنے کے بعد لاگو ہوگا۔
+settings.iCloudSync.footer	آپ کے ریکارڈ iCloud کے ذریعے آپ کے آلات میں ہم آہنگ رہتے ہیں۔ ایپ دوبارہ کھولنے کے بعد لاگو ہوگا۔
 settings.yourData	آپ کا ڈیٹا
 settings.export	میرا ڈیٹا برآمد کریں
 settings.shareExport	برآمد شدہ فائل شیئر کریں

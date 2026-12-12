@@ -27,7 +27,7 @@ common.share	مشاركة	Share
 common.today	اليوم	Today
 error.network	تعذّر الاتصال بالإنترنت. حاول مرة أخرى.	Couldn't connect. Please try again.
 content.downloadFailed	تعذّر تجهيز نص القرآن.	The Quran text couldn't be prepared.
-content.missing	نص القرآن غير مثبت بعد. اتصل بالإنترنت ليُنزَّل من المصدر الموثّق.	The Quran text isn't installed yet. Connect to the internet to download it from the verified source.
+content.missing	نص القرآن لم يُجهَّز بعد. اتصل بالإنترنت وحاول مرة أخرى.	The Quran text isn't ready yet. Connect to the internet and try again.
 content.retry	إعادة المحاولة	Try again
 update.required	يتوفر تحديث مطلوب للتطبيق	A required app update is available
 prayer.fajr	الفجر	Fajr

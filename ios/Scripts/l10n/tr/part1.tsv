@@ -27,7 +27,7 @@ common.share	Paylaş
 common.today	Bugün
 error.network	Bağlanılamadı. Lütfen tekrar deneyin.
 content.downloadFailed	Kur'an metni hazırlanamadı.
-content.missing	Kur'an metni henüz yüklenmedi. Doğrulanmış kaynaktan indirmek için internete bağlanın.
+content.missing	Kur'an metni henüz hazır değil. İnternete bağlanıp tekrar deneyin.
 content.retry	Tekrar dene
 update.required	Zorunlu bir uygulama güncellemesi var
 prayer.fajr	İmsak (Sabah)

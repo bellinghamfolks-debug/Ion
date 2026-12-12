@@ -93,17 +93,11 @@ struct TranslationsView: View {
 
     var body: some View {
         List {
-            Section {
-                Text("quran.quranEncAbout").font(.footnote).foregroundStyle(.secondary)
-            }
             if !installed.isEmpty {
                 Section("quran.installed") {
                     ForEach(installed) { info in
                         HStack {
-                            VStack(alignment: .leading) {
-                                Text(info.title ?? info.key)
-                                Text(L10n.t("quran.versionLabel", info.version ?? "-")).font(.caption).foregroundStyle(.secondary)
-                            }
+                            Text(info.title ?? info.key)
                             Spacer()
                             if let remote = available.first(where: { $0.key == info.key }),
                                model.translations?.needsUpdate(installed: info, remote: remote) == true {

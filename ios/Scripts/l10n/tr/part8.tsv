@@ -33,4 +33,18 @@ duas.hajj	Hac ve umre
 common.loading	Yükleniyor
 quran.noneForLanguage	Şu an bu dilde meal yok. Başka bir dil seçin.
 quran.tafsirOffline	Tefsir şu an alınamadı. Bağlantınızı kontrol edin veya çevrimdışı kullanmak için bir tefsir indirin.
-quran.onlineCredit	QuranEnc.com kaynağından, çevrimiçi gösterilir. Çevrimdışı kullanmak için indirin.
+sources.recitations.mirror	Aynı tilavetler için ikinci sunucu
+sources.prices.name	Altın ve gümüş fiyatları
+sources.section.quran	Kur'an
+sources.section.translations	Mealler ve tefsirler
+sources.section.hadith	Hadis
+sources.section.adhkar	Zikirler ve dualar
+sources.section.recitations	Tilavetler
+sources.section.adhan	Ezan
+sources.section.data	Vakitler ve veriler
+sources.quranEnc	Kur'an-ı Kerim Ansiklopedisi (QuranEnc.com)
+sources.quranEnc.detail	Mealler ve tefsirler değiştirilmeden, her birinin sürümüyle
+sources.hadeethEnc	Hadis Ansiklopedisi (HadeethEnc.com)
+sources.hadeethEnc.detail	Günün hadisi, derecesi ve şerhiyle
+sources.hisn	Hısnü'l-Müslim — Saîd b. Ali b. Vehf el-Kahtânî
+sources.hisn.detail	Her zikrin kaynağı altında yazılıdır

@@ -39,7 +39,7 @@ onboarding.welcome.title	মিহরাবে স্বাগতম
 onboarding.welcome.body	নামাজের সময়, কিবলা, কুরআন ও জিকির এক জায়গায়, ইন্টারনেট ছাড়াই।
 onboarding.privacy	কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই। আপনার তথ্য আপনার ডিভাইসেই থাকে; শুধু বেনামি ব্যবহার-পরিসংখ্যান শেয়ার হয়, যা সেটিংসে বন্ধ করতে পারেন।
 onboarding.location.title	আপনি কোথায় নামাজ পড়েন?
-onboarding.location.body	আপনার অবস্থান শুধু সময় ও কিবলা হিসাবের জন্য ব্যবহৃত হয় এবং কখনো সার্ভারে পাঠানো হয় না।
+onboarding.location.body	আপনার অবস্থান নামাজের সময় ও কিবলা হিসাবের জন্য ব্যবহৃত হয় এবং আপনার ডিভাইসেই থাকে।
 onboarding.location.auto	আমার বর্তমান অবস্থান ব্যবহার করুন
 onboarding.location.manual	নিজে শহর বেছে নিন
 onboarding.method.title	হিসাবের পদ্ধতি
@@ -52,7 +52,7 @@ onboarding.stepOf	ধাপ %ld/%ld
 location.title	অবস্থান
 location.searchPrompt	শহর খুঁজুন
 location.searchResults	অনুসন্ধানের ফল
-location.cities	শহর (অফলাইন)
+location.cities	শহর
 location.coordinates	হাতে দেওয়া স্থানাঙ্ক
 location.latitude	অক্ষাংশ
 location.longitude	দ্রাঘিমাংশ
@@ -82,11 +82,10 @@ settings.liveActivity	লক স্ক্রিনে কাউন্টডা�
 settings.accessibility	প্রবেশযোগ্যতা
 settings.haptics	হ্যাপটিক
 settings.spokenCountdown	কথ্য কাউন্টডাউন
-settings.accessibility.footer	অ্যাপটি VoiceOver, বড় লেখা, কম গতি ও বাড়তি কনট্রাস্ট সমর্থন করে।
 settings.data	তথ্য
 settings.worshipTracking	ইবাদতের হিসাব
 settings.iCloudSync	iCloud সিঙ্ক
-settings.iCloudSync.footer	ঐচ্ছিক। আপনার নিজের iCloud অ্যাকাউন্টের মাধ্যমে আপনার ডিভাইসগুলোতে রেকর্ড সিঙ্ক করে; আমরা কখনো দেখি না। অ্যাপ আবার খুললে প্রযোজ্য।
+settings.iCloudSync.footer	আপনার রেকর্ড iCloud-এর মাধ্যমে আপনার ডিভাইসগুলোতে মিলিয়ে রাখা হয়। অ্যাপ আবার খুললে কার্যকর হবে।
 settings.yourData	আপনার তথ্য
 settings.export	আমার তথ্য রপ্তানি
 settings.shareExport	রপ্তানি ফাইল শেয়ার

@@ -33,7 +33,6 @@ quran.previousPage	الصفحة السابقة	Previous page
 quran.nextPage	الصفحة التالية	Next page
 quran.sajda	موضع سجدة	Prostration
 quran.getTranslations	تنزيل ترجمة أو تفسير	Download a translation or tafsir
-quran.quranEncCredit	المصدر: موسوعة القرآن الكريم QuranEnc.com · الإصدار %@	Source: QuranEnc.com · version %@
 quran.text	النص	Text
 quran.script	الرسم	Script
 quran.script.uthmani	الرسم العثماني	Uthmani
@@ -46,14 +45,13 @@ quran.recitation	التلاوة	Recitation
 quran.reciter	القارئ	Reciter
 quran.dailyGoal	الورد اليومي	Daily goal
 quran.pagesPerDay	%ld صفحات يوميًا	%ld pages a day
-quran.quranEncAbout	التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com).	Translations and tafsir from the Noble Quran Encyclopedia (QuranEnc.com).
 quran.installed	المنزّلة	Installed
 quran.available	المتاحة	Available
 quran.language	اللغة	Language
 quran.versionLabel	الإصدار %@	Version %@
 quran.update	تحديث	Update
 quran.downloadNamed	تنزيل %@	Download %@
-quran.downloadFailed	تعذّر تنزيل %@ كاملًا، ولم يُحفظ جزء ناقص.	%@ couldn't be downloaded completely; no partial copy was kept.
+quran.downloadFailed	تعذّر تنزيل %@. حاول مرة أخرى.	Could not download %@. Please try again.
 quran.storageUsed	المساحة المستخدمة	Storage used
 quran.downloaded	منزّلة	Downloaded
 quran.deleteReciterDownloads	حذف تنزيلات هذا القارئ	Delete this reciter's downloads

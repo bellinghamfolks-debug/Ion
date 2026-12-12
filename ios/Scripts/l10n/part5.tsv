@@ -2,7 +2,7 @@ announcements.title	الإعلانات	Announcements
 announcements.empty	لا توجد إعلانات	No announcements
 announcements.emptyBody	ستظهر هنا أخبار التطبيق والتحديثات المهمة.	App news and important updates will appear here.
 assistant.title	المساعد	Assistant
-assistant.disclaimer	المساعد يشرح ويقرّب المعنى، وليس مفتيًا. الآيات تُتحقَّق من مصحف التطبيق، والأحاديث تُعرض فقط إن وُجدت في مصدر موثّق. للفتوى راجع أهل العلم.	The assistant explains and summarizes; it doesn't issue fatwas. Verses are checked against the app's Mushaf, and hadith are shown only when found in a verified source. For rulings, ask a qualified scholar.
+assistant.disclaimer	المساعد يقرّب المعنى وليس مفتيًا. للفتوى راجع أهل العلم.	The assistant helps explain meanings; it is not a mufti. For rulings, ask a scholar.
 assistant.placeholder	اكتب سؤالك	Type your question
 assistant.send	إرسال	Send
 assistant.clear	مسح المحادثة	Clear conversation
@@ -19,10 +19,10 @@ assistant.unavailable.body	بقية التطبيق يعمل بالكامل دو�
 help.title	المساعدة	Help
 help.q1	لماذا يختلف وقت الصلاة عن مسجد حيّي؟	Why do the times differ from my local mosque?
 help.q1.a	تختلف طرق الحساب وزوايا الفجر والعشاء بين الجهات. اختر طريقة جهتك من إعدادات المواقيت، ويمكنك تعديل كل صلاة بالدقائق.	Authorities use different methods and Fajr and Isha angles. Pick your local method in prayer settings, and adjust each prayer by minutes if needed.
-help.q2	لماذا لا يُشغَّل الأذان كاملًا؟	Why doesn't the full adhan play?
-help.q2.a	يسمح نظام iOS بصوت تنبيه لا يتجاوز 30 ثانية. يعمل الأذان الكامل عند فتح التطبيق، والتنبيه القصير عند إغلاقه.	iOS limits notification sounds to 30 seconds. The full adhan plays inside the app; a short sound plays when it's closed.
+help.q2	لماذا يكون الأذان في التنبيه قصيرًا؟	Why is the adhan short in the alert?
+help.q2.a	يسمح الآيفون بصوت قصير في التنبيه. افتح التنبيه، أو أبقِ التطبيق مفتوحًا، ليُرفع الأذان كاملًا.	iPhone allows only a short sound in alerts. Open the alert, or keep the app open, to hear the whole adhan.
 help.q3	لماذا توقفت التنبيهات؟	Why did notifications stop?
-help.q3.a	يسمح iOS بعدد محدود من التنبيهات المجدولة، لذلك نجدولها لأيام قادمة فقط. افتح التطبيق مرة كل بضعة أيام لتتجدد.	iOS allows a limited number of scheduled notifications, so they're planned a few days ahead. Open the app every few days to renew them.
+help.q3.a	تُجهَّز التنبيهات للأيام القادمة. افتح التطبيق مرة كل بضعة أيام لتستمر دون انقطاع.	Alerts are prepared for the coming days. Open the app every few days to keep them going.
 help.q4	البوصلة غير دقيقة، ماذا أفعل؟	The compass seems wrong. What can I do?
 help.q4.a	ابتعد عن المعادن والمغناطيس وغطاء الجوال المغناطيسي، ثم حرّك الجوال على شكل رقم 8 للمعايرة.	Move away from metal, magnets and magnetic cases, then move the phone in a figure 8 to calibrate.
 help.q5	هل يعمل التطبيق دون إنترنت؟	Does the app work offline?
@@ -31,25 +31,11 @@ help.q6	أين تُحفظ بياناتي؟	Where is my data stored?
 help.q6.a	على جهازك فقط، ومع iCloud الخاص بك إن فعّلت المزامنة. لا نبيع البيانات ولا نتتبعك.	Only on your device, and in your own iCloud if you turn on sync. Nothing is sold and you aren't tracked.
 more.version	الإصدار	Version
 sources.title	المصادر	Sources
-sources.intro	كل نص ديني في التطبيق منقول من مصدر معلن، دون تأليف أو تعديل.	Every religious text in the app comes from a named source, without being written or altered by us.
-sources.database	قاعدة المحتوى	Content database
-sources.versionRetrieved	الإصدار %@ · جُلب في %@	Version %@ · retrieved %@
-sources.contentVersion	إصدار المحتوى: %@	Content version: %@
-sources.other	مصادر أخرى	Other sources
-sources.translations.name	التراجم والتفاسير: QuranEnc.com	Translations and tafsir: QuranEnc.com
-sources.translations.detail	موسوعة القرآن الكريم، مع ذكر الناشر والإصدار لكل ترجمة.	The Noble Quran Encyclopedia, with the publisher and version of each translation.
-sources.hadith.name	الأحاديث: HadeethEnc.com	Hadith: HadeethEnc.com
-sources.hadith.detail	موسوعة الأحاديث النبوية المترجمة، مع الدرجة والمصدر.	The Encyclopedia of Translated Prophetic Hadiths, with grading and source.
-sources.adhkar.name	الأذكار والأدعية	Adhkar and duas
-sources.adhkar.detail	من حصن المسلم وكتب السنة، مع ذكر المرجع تحت كل ذكر.	From Hisn al-Muslim and the hadith collections, with the reference under each one.
-sources.recitations.name	التلاوات	Recitations
-sources.recitations.detail	ملفات صوتية لكل آية من مصدرها المذكور لكل قارئ.	Per-ayah audio from the source listed for each reciter.
-sources.prayer.name	حساب المواقيت	Prayer time calculation
-sources.prayer.detail	معادلات فلكية مفتوحة المعيار، مع طرق الهيئات المعتمدة.	Standard astronomical equations with the methods of recognized authorities.
-sources.font.name	الخطوط	Fonts
-sources.font.detail	خط Amiri Quran برخصة SIL Open Font License.	Amiri Quran font under the SIL Open Font License.
+sources.intro	مصادر نصوص التطبيق وتلاواته وبياناته، مع تراخيصها.	Where the app's texts, recitations and data come from, with their licences.
+sources.recitations.detail	ملفات التلاوة لكل آية	Verse-by-verse recitation files
+sources.prayer.name	حساب المواقيت	Prayer times
+sources.prayer.detail	حساب فلكي بطرق الهيئات المعتمدة، والتقويم الهجري على أم القرى	Astronomical calculation with the recognised authorities' methods; Hijri calendar by Umm al-Qura
 sources.cities.name	المدن	Cities
-sources.cities.detail	بيانات GeoNames برخصة CC BY 4.0.	GeoNames data under CC BY 4.0.
 sources.reportError	الإبلاغ عن خطأ في المحتوى	Report a content error
 intent.noLocation	حدّد موقعك في تطبيق محراب أولًا.	Set your location in Mihrab first.
 intent.nextPrayer.title	الصلاة القادمة	Next prayer

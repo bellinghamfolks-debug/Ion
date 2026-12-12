@@ -80,11 +80,9 @@ adhan.nowPlaying	اذان چل رہی ہے
 adhan.forPrayer	%@ کی اذان
 adhan.title	اذان
 adhan.stop	اذان بند کریں
-sources.adhan.name	اذان کی ریکارڈنگز
-sources.adhan.detail	ویکی میڈیا کامنز سے آزاد اذان ریکارڈنگز: Adam-synagda، عاقب عزیز اور Andrewler۔
 settings.privacy	رازداری
 settings.analytics	گمنام اعداد و شمار شیئر کریں
-settings.analytics.footer	فیچرز کے استعمال، ورژن اور آلے کا روزانہ گمنام خلاصہ، آپ کے مقام یا آپ کے پڑھے اور لکھے بغیر۔ یہ ڈویلپر کو ایپ بہتر بنانے میں مدد دیتا ہے اور کریش رپورٹس بھیجتا ہے۔ آپ اسے کبھی بھی بند کر سکتے ہیں۔
+settings.analytics.footer	ایک گمنام روزانہ خلاصہ جو ایپ بہتر بنانے میں مدد دیتا ہے، آپ کے مقام یا آپ کی پڑھی لکھی چیزوں کے بغیر۔ آپ اسے کسی بھی وقت بند کر سکتے ہیں۔
 legal.privacy.title	رازداری کی پالیسی
 legal.terms.title	شرائطِ استعمال
 legal.updated	آخری تازہ کاری: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d اطلاعات شیڈول ہیں
 diag.detail.notifOff	اطلاعات کی اجازت نہیں یا کوئی شیڈول نہیں
 diag.detail.verified	متن کی تصدیق ہو گئی
 diag.detail.unverified	متن کی تصدیق نہیں ہو سکی؛ ایپ دوبارہ انسٹال کریں
-diag.detail.latency	منسلک (%d ملی سیکنڈ)
+diag.detail.latency	منسلک
 diag.detail.offline	سرور تک رسائی نہیں؛ آف لائن فیچرز کام کرتے ہیں
 diag.detail.lowDisk	خالی جگہ کم ہے؛ تلاوتیں ڈاؤن لوڈ نہ ہو سکیں
 diag.detail.noCrashes	کوئی کریش درج نہیں

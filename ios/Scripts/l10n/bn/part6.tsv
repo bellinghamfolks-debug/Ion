@@ -80,11 +80,9 @@ adhan.nowPlaying	আজান বাজছে
 adhan.forPrayer	%@ এর আজান
 adhan.title	আজান
 adhan.stop	আজান থামান
-sources.adhan.name	আজানের রেকর্ডিং
-sources.adhan.detail	উইকিমিডিয়া কমন্স থেকে মুক্ত আজান রেকর্ডিং: Adam-synagda, আকিব আজিজ ও Andrewler।
 settings.privacy	গোপনীয়তা
 settings.analytics	বেনামি পরিসংখ্যান শেয়ার করুন
-settings.analytics.footer	ফিচারের ব্যবহার, সংস্করণ ও ডিভাইস নিয়ে দৈনিক বেনামি সারসংক্ষেপ; আপনার অবস্থান বা আপনি যা পড়েন বা লেখেন তা ছাড়া। এটি ডেভেলপারকে অ্যাপ উন্নত করতে সাহায্য করে এবং ক্র্যাশ রিপোর্ট পাঠায়। যেকোনো সময় বন্ধ করুন।
+settings.analytics.footer	অ্যাপ উন্নত করতে সাহায্যকারী বেনামি দৈনিক সারাংশ, আপনার অবস্থান বা যা পড়েন-লেখেন তা ছাড়া। যেকোনো সময় বন্ধ করতে পারেন।
 legal.privacy.title	গোপনীয়তা নীতি
 legal.terms.title	ব্যবহারের শর্তাবলি
 legal.updated	সর্বশেষ হালনাগাদ: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d টি বিজ্ঞপ্তি নির্ধার�
 diag.detail.notifOff	বিজ্ঞপ্তির অনুমতি নেই বা কিছু নির্ধারিত নেই
 diag.detail.verified	পাঠ যাচাইকৃত
 diag.detail.unverified	পাঠ যাচাই করা যায়নি; অ্যাপ আবার ইনস্টল করুন
-diag.detail.latency	সংযুক্ত (%d মি.সে.)
+diag.detail.latency	সংযুক্ত
 diag.detail.offline	সার্ভারে পৌঁছানো যাচ্ছে না; অফলাইন ফিচার চলছে
 diag.detail.lowDisk	খালি জায়গা কম; তিলাওয়াত ডাউনলোড ব্যর্থ হতে পারে
 diag.detail.noCrashes	কোনো ক্র্যাশ লিপিবদ্ধ নেই

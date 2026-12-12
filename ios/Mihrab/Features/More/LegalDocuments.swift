@@ -138,7 +138,7 @@ enum LegalDocument: String, Identifiable {
             "قد نضيف ميزات أو نعدّلها أو نوقفها، وقد تتوقف الخدمات المعتمدة على الخادم مؤقتًا للصيانة.",
         ]),
         Section(title: "دقة المحتوى الديني والحسابات", body: [
-            "نص القرآن مأخوذ من مشروع تنزيل ويُتحقق منه آيةً آية قبل الاستخدام. الأذكار والأدعية مأخوذة من مصادرها المذكورة تحت كل ذكر، وهي في طور المراجعة الشرعية المتخصصة.",
+            "نص القرآن يُتحقق منه آيةً آية، والأذكار والأدعية منقولة من مصادرها المذكورة تحت كل ذكر.",
             "مواقيت الصلاة حسابات فلكية وفق الطريقة التي تختارها، وقد تختلف دقائق عن تقويم مسجدك أو الجهة الرسمية في بلدك، فارجع إليهم عند الاختلاف. التاريخ الهجري تقديري وقد يختلف عن الرؤية الرسمية، ويمكنك تعديله يومًا أو يومين.",
             "اتجاه القبلة يعتمد على حساسات جهازك، وقد يتأثر بالمعادن والمغناطيس القريب. استخدم التنبيه بالتشويش ومعايرة البوصلة، وتحقّق في المساجد عند الإمكان.",
         ]),
@@ -146,14 +146,13 @@ enum LegalDocument: String, Identifiable {
             "شرح المساعد مولَّد آليًا وقد يخطئ، وليس فتوى ولا بديلًا عن أهل العلم. الآيات تُعرض من المصحف المحفوظ في جهازك، ولا يُعرض منها إلا ما طابق رقمه ولفظه. في المسائل الشخصية والخلافية ارجع إلى عالم أو جهة إفتاء موثوقة.",
         ]),
         Section(title: "التلاوات والمحتوى الخارجي", body: [
-            "التلاوات تُشغَّل من مواقع خارجية، وحقوقها لأصحابها، ولا نضمن توفرها الدائم. الترجمات والتفاسير من QuranEnc.com بحقوق ناشريها، وتُعرض كما هي مع ذكر مصدرها.",
-            "تسجيلات الأذان المضمّنة تسجيلات حرّة الترخيص من ويكيميديا كومنز، ومصادرها في صفحة المصادر.",
+            "التلاوات والترجمات والتفاسير تأتي من مواقع خارجية وحقوقها لأصحابها، ولا نضمن توفرها الدائم.",
         ]),
         Section(title: "الاستخدام المقبول", body: [
             "لا تستخدم التطبيق أو خادمه بطريقة تضر بالخدمة أو بغيرك: لا إرسال آلي مكثف، ولا محاولة اختراق، ولا استخدام المساعد لإنتاج محتوى مسيء أو مضلل.",
         ]),
         Section(title: "الملكية الفكرية والتراخيص", body: [
-            "تصميم التطبيق وشيفرته ورسومه ملك لمطوّره. المحتوى الديني ملك لأصحابه وفق تراخيصهم: نص تنزيل (CC BY 3.0)، وخط أميري قرآن (SIL OFL 1.1)، وموسوعة الأحاديث HadeethEnc، وQuranEnc، وتسجيلات الأذان (CC0 وCC BY-SA 4.0). التفاصيل في صفحة المصادر.",
+            "تصميم التطبيق وشيفرته ورسومه ملك لمطوّره، والمحتوى الديني والتلاوات والتسجيلات ملك لأصحابها وفق تراخيصهم المذكورة في صفحة المصادر.",
         ]),
         Section(title: "إخلاء المسؤولية", body: [
             "يُقدَّم التطبيق «كما هو». نبذل جهدنا في الدقة، لكن لا نضمن خلوه من الأخطاء أو استمراره دون انقطاع. في حدود ما يسمح به النظام، لا يتحمل المطور مسؤولية أي ضرر ناتج عن الاعتماد على المواقيت أو الاتجاه أو المحتوى دون التحقق.",
@@ -175,7 +174,7 @@ enum LegalDocument: String, Identifiable {
             "We may add, change or stop features, and server-based services may pause for maintenance.",
         ]),
         Section(title: "Accuracy of religious content and calculations", body: [
-            "The Quran text comes from the Tanzil project and is verified ayah by ayah before use. Adhkar and duas come from the sources cited under each one and are under specialist religious review.",
+            "The Quran text is verified ayah by ayah, and adhkar and duas are taken from the sources cited under each one.",
             "Prayer times are astronomical calculations by the method you choose and may differ by minutes from your mosque or official timetable; follow them when they differ. The Hijri date is an estimate and may differ from official sighting; you can adjust it by a day or two.",
             "The Qibla direction depends on your device's sensors and can be affected by nearby metal or magnets. Use the interference warning and calibration, and check in mosques where you can.",
         ]),
@@ -183,14 +182,13 @@ enum LegalDocument: String, Identifiable {
             "The assistant's explanation is generated and can be wrong; it is not a fatwa or a substitute for scholars. Verses are shown from the mushaf on your device, and only when their number and words match. For personal or disputed matters, ask a scholar or a trusted fatwa body.",
         ]),
         Section(title: "Recitations and outside content", body: [
-            "Recitations play from outside sites; their rights belong to their owners and we cannot guarantee they remain available. Translations and tafsir come from QuranEnc.com under their publishers' rights and are shown unchanged with their source.",
-            "The bundled adhan recordings are freely licensed recordings from Wikimedia Commons; their sources are on the Sources page.",
+            "Recitations, translations and tafsir come from outside sites; their rights belong to their owners and we cannot guarantee they remain available.",
         ]),
         Section(title: "Acceptable use", body: [
             "Do not use the app or its server in ways that harm the service or others: no heavy automated requests, no attempts to break in, and no use of the assistant to produce offensive or misleading content.",
         ]),
         Section(title: "Intellectual property and licences", body: [
-            "The app's design, code and artwork belong to its developer. Religious content belongs to its owners under their licences: the Tanzil text (CC BY 3.0), the Amiri Quran font (SIL OFL 1.1), HadeethEnc, QuranEnc and the adhan recordings (CC0 and CC BY-SA 4.0). Details are on the Sources page.",
+            "The app's design, code and artwork belong to its developer. Religious content, recitations and recordings belong to their owners under the licences listed on the Sources page.",
         ]),
         Section(title: "Disclaimer", body: [
             "The app is provided as is. We work for accuracy but do not guarantee it is free of errors or uninterrupted. To the extent the law allows, the developer is not liable for harm from relying on times, direction or content without checking.",

@@ -39,7 +39,7 @@ onboarding.welcome.title	أهلًا بك في محراب	Welcome to Mihrab
 onboarding.welcome.body	مواقيت الصلاة والقبلة والقرآن والأذكار في مكان واحد، تعمل دون اتصال.	Prayer times, Qibla, Quran and adhkar in one place, working offline.
 onboarding.privacy	لا حساب ولا إعلانات. بياناتك على جهازك، ونشارك فقط إحصاءات استخدام مجهولة يمكنك إيقافها من الإعدادات.	No account, no ads. Your data stays on your device; only anonymous usage statistics are shared, and you can turn them off in Settings.
 onboarding.location.title	أين تصلي؟	Where do you pray?
-onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة فقط، ولا نرسله لأي خادم.	Your location is used only to calculate times and the Qibla, and is never sent to a server.
+onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة، ويبقى على جهازك.	We use your location to work out prayer times and the Qibla. It stays on your device.
 onboarding.location.auto	استخدام موقعي الحالي	Use my current location
 onboarding.location.manual	اختيار مدينة يدويًا	Choose a city manually
 onboarding.method.title	طريقة الحساب	Calculation method
@@ -52,7 +52,7 @@ onboarding.stepOf	الخطوة %ld من %ld	Step %ld of %ld
 location.title	الموقع	Location
 location.searchPrompt	ابحث عن مدينة	Search for a city
 location.searchResults	نتائج البحث	Search results
-location.cities	مدن (تعمل دون اتصال)	Cities (offline)
+location.cities	المدن	Cities
 location.coordinates	إحداثيات يدوية	Manual coordinates
 location.latitude	خط العرض	Latitude
 location.longitude	خط الطول	Longitude
@@ -82,11 +82,10 @@ settings.liveActivity	العد التنازلي على شاشة القفل	Count
 settings.accessibility	تسهيل الاستخدام	Accessibility
 settings.haptics	الاهتزاز	Haptics
 settings.spokenCountdown	نطق الوقت المتبقي	Spoken countdown
-settings.accessibility.footer	التطبيق يدعم VoiceOver وتكبير الخط وتقليل الحركة والتباين العالي.	The app supports VoiceOver, larger text, Reduce Motion and Increase Contrast.
 settings.data	البيانات	Data
 settings.worshipTracking	متابعة العبادات	Worship tracking
 settings.iCloudSync	المزامنة عبر iCloud	iCloud sync
-settings.iCloudSync.footer	اختيارية. تُزامن سجلاتك بين أجهزتك عبر حسابك في iCloud، ولا نراها نحن. تُطبَّق بعد إعادة فتح التطبيق.	Optional. Syncs your logs across your devices through your own iCloud account; we never see them. Applies after reopening the app.
+settings.iCloudSync.footer	تُزامن سجلاتك بين أجهزتك عبر iCloud. تُطبَّق بعد إعادة فتح التطبيق.	Keeps your logs in step across your devices through iCloud. Applies after reopening the app.
 settings.yourData	بياناتك	Your data
 settings.export	تصدير بياناتي	Export my data
 settings.shareExport	مشاركة ملف التصدير	Share export file

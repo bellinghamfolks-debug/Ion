@@ -39,7 +39,7 @@ onboarding.welcome.title	به محراب خوش آمدید
 onboarding.welcome.body	اوقات نماز، قبله، قرآن و اذکار در یک‌جا، بدون اینترنت.
 onboarding.privacy	بدون حساب، بدون تبلیغ. داده‌های شما روی دستگاهتان می‌ماند؛ فقط آمار ناشناس استفاده به اشتراک گذاشته می‌شود که می‌توانید در تنظیمات خاموشش کنید.
 onboarding.location.title	کجا نماز می‌خوانید؟
-onboarding.location.body	موقعیت شما فقط برای محاسبهٔ اوقات و قبله استفاده می‌شود و هرگز به سرور فرستاده نمی‌شود.
+onboarding.location.body	موقعیت شما فقط برای محاسبهٔ اوقات و قبله به کار می‌رود و روی دستگاهتان می‌ماند.
 onboarding.location.auto	استفاده از موقعیت کنونی من
 onboarding.location.manual	انتخاب دستی شهر
 onboarding.method.title	روش محاسبه
@@ -52,7 +52,7 @@ onboarding.stepOf	مرحلهٔ %ld از %ld
 location.title	موقعیت
 location.searchPrompt	جست‌وجوی شهر
 location.searchResults	نتایج جست‌وجو
-location.cities	شهرها (آفلاین)
+location.cities	شهرها
 location.coordinates	مختصات دستی
 location.latitude	عرض جغرافیایی
 location.longitude	طول جغرافیایی
@@ -82,11 +82,10 @@ settings.liveActivity	شمارش معکوس در صفحهٔ قفل
 settings.accessibility	دسترس‌پذیری
 settings.haptics	لرزش لمسی
 settings.spokenCountdown	شمارش معکوس گفتاری
-settings.accessibility.footer	برنامه از VoiceOver، متن بزرگ‌تر، کاهش حرکت و افزایش کنتراست پشتیبانی می‌کند.
 settings.data	داده‌ها
 settings.worshipTracking	ثبت عبادات
 settings.iCloudSync	همگام‌سازی iCloud
-settings.iCloudSync.footer	اختیاری. سوابق شما را از طریق حساب iCloud خودتان میان دستگاه‌هایتان همگام می‌کند؛ ما هرگز آن‌ها را نمی‌بینیم. پس از باز کردن دوبارهٔ برنامه اعمال می‌شود.
+settings.iCloudSync.footer	سوابق شما از طریق iCloud بین دستگاه‌هایتان همگام می‌شود. پس از باز کردن دوبارهٔ برنامه اعمال می‌شود.
 settings.yourData	داده‌های شما
 settings.export	خروجی گرفتن از داده‌هایم
 settings.shareExport	اشتراک فایل خروجی

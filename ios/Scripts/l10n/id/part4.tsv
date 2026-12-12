@@ -33,7 +33,6 @@ quran.previousPage	Halaman sebelumnya
 quran.nextPage	Halaman berikutnya
 quran.sajda	Sajdah
 quran.getTranslations	Unduh terjemahan atau tafsir
-quran.quranEncCredit	Sumber: QuranEnc.com · versi %@
 quran.text	Teks
 quran.script	Rasm
 quran.script.uthmani	Usmani
@@ -46,14 +45,13 @@ quran.recitation	Murotal
 quran.reciter	Qari
 quran.dailyGoal	Target harian
 quran.pagesPerDay	%ld halaman sehari
-quran.quranEncAbout	Terjemahan dan tafsir dari Ensiklopedia Al-Quran (QuranEnc.com).
 quran.installed	Terpasang
 quran.available	Tersedia
 quran.language	Bahasa
 quran.versionLabel	Versi %@
 quran.update	Perbarui
 quran.downloadNamed	Unduh %@
-quran.downloadFailed	%@ tidak dapat diunduh sepenuhnya; tidak ada salinan setengah jadi yang disimpan.
+quran.downloadFailed	Gagal mengunduh %@. Silakan coba lagi.
 quran.storageUsed	Penyimpanan terpakai
 quran.downloaded	Diunduh
 quran.deleteReciterDownloads	Hapus unduhan qari ini

@@ -31,4 +31,18 @@ duas.hajj	الحج والعمرة	Hajj and umrah
 common.loading	جارٍ التحميل	Loading
 quran.noneForLanguage	لا توجد تراجم بهذه اللغة حاليًا. اختر لغة أخرى.	No translations in this language right now. Choose another language.
 quran.tafsirOffline	تعذّر جلب التفسير الآن. تحقّق من الاتصال، أو نزّل تفسيرًا ليعمل دون اتصال.	The tafsir could not be fetched. Check your connection, or download a tafsir to use offline.
-quran.onlineCredit	من موسوعة القرآن الكريم QuranEnc.com، يُعرض عبر الإنترنت. نزّله ليعمل دون اتصال.	From QuranEnc.com, shown online. Download it to use offline.
+sources.recitations.mirror	خادم احتياطي للتلاوات نفسها	A second host for the same recitations
+sources.prices.name	أسعار الذهب والفضة	Gold and silver prices
+sources.section.quran	المصحف	The Quran
+sources.section.translations	التراجم والتفاسير	Translations and tafsir
+sources.section.hadith	الحديث	Hadith
+sources.section.adhkar	الأذكار والأدعية	Adhkar and duas
+sources.section.recitations	التلاوات	Recitations
+sources.section.adhan	الأذان	Adhan
+sources.section.data	المواقيت والبيانات	Times and data
+sources.quranEnc	موسوعة القرآن الكريم (QuranEnc.com)	The Noble Quran Encyclopedia (QuranEnc.com)
+sources.quranEnc.detail	تُعرض التراجم والتفاسير كما نُشرت دون تعديل، مع إصدار كل منها	Translations and tafsir are shown as published, unchanged, with each one's version
+sources.hadeethEnc	موسوعة الأحاديث النبوية (HadeethEnc.com)	The Encyclopedia of Translated Prophetic Hadiths (HadeethEnc.com)
+sources.hadeethEnc.detail	حديث اليوم مع درجته وشرحه	The hadith of the day with its grading and explanation
+sources.hisn	حصن المسلم — سعيد بن علي بن وهف القحطاني	Hisn al-Muslim — Sa'id ibn Ali ibn Wahf al-Qahtani
+sources.hisn.detail	ومرجع كل ذكر مذكور تحته	Each dhikr shows its reference beneath it

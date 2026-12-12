@@ -238,18 +238,66 @@ duas = {
     ],
 }
 
+
+# Short references: the collections only, in a fixed order (the book's page numbers, grading
+# notes, commentary and the secondary "Sahih ..." checks are left out).
+_ORDER = ["البخاري", "مسلم", "أبو داود", "الترمذي", "النسائي", "ابن ماجه", "أحمد", "مالك", "الدارمي",
+          "ابن حبان", "الحاكم", "ابن السني", "البيهقي", "الدارقطني", "الطبراني", "البغوي", "عبد الرزاق",
+          "ابن أبي شيبة", "ابن أبي عاصم"]
+_ALIASES = {"أبي داود": "أبو داود", "ابن ماجة": "ابن ماجه", "الموطأ": "مالك", "الدار قطني": "الدارقطني",
+            "ابن أبي شيبه": "ابن أبي شيبة"}
+_SUNAN = {"أبو داود", "الترمذي", "النسائي", "ابن ماجه"}
+
+
+def short_ref(src: str) -> str:
+    import re as _re
+    s = src
+    # Secondary references (al-Albani's checks and indexes) are not the narrators.
+    s = _re.sub(r"صحيح\s*(سنن\s*)?(الترمذي|ابن ماجه|ابن ماجة|أبي داود|أبو داود|النسائي|الجامع|الترغيب والترهيب|الأدب المفرد|الأذكار)", " ", s)
+    s = _re.sub(r"(إرواء الغليل|الإرواء|تحفة الأخيار|زاد المعاد|مجمع الزوائد|جامع الأصول|فتح الباري|الفتح|شرح الأذكار|تخريج الأذكار|تخريجه|الأحاديث الصحيحة)", " ", s)
+    if "الأدب المفرد" in s:
+        return "البخاري في الأدب المفرد"
+    if "الأذكار للنووي" in src or "تخريج الأذكار" in src and not _re.search("|".join(_ORDER), s):
+        return "الأذكار للنووي"
+    if "المغني لابن قدامة" in src:
+        return "المغني لابن قدامة"
+    for a, b in _ALIASES.items():
+        s = s.replace(a, b)
+    found = [name for name in _ORDER if (_re.search(r"(^|[\s،,و(.:])" + name, s) if name == "مسلم" else name in s)]
+    if "مسلم" in found and "البخاري" not in found and "صحيح مسلم" in src:
+        pass
+    if _re.search("أصحاب السنن|أهل السنن", s):
+        found = [f for f in found if f not in _SUNAN]
+        found.insert(min(len(found), 2 if found[:2] == ["البخاري", "مسلم"] else 0), "أصحاب السنن")
+    if not found:
+        return src if len(src) <= 60 else src[:60].rsplit(" ", 1)[0] + "…"
+    shown = found[:3]
+    text = "رواه " + (shown[0] if len(shown) == 1 else "، ".join(shown[:-1]) + " و" + shown[-1])
+    if len(found) > 3:
+        text += " وغيرهم"
+    if "موقوف" in src:
+        text += " (موقوف)"
+    return text
+
+
 # Duas from Hisn al-Muslim (Sa'id ibn Ali ibn Wahf al-Qahtani), chosen and checked by hand from the
 # book's text with the references it gives (content/data/hisn_selected.json). Entries quoting the
 # Quran in their text are left out: the app shows Quranic text only from the verified mushaf.
 HISN = json.loads((pathlib.Path(__file__).parent / "hisn_selected.json").read_text(encoding="utf-8"))
 _by_id = {c["id"]: c for c in duas["categories"]}
 for cid, cat in HISN.items():
-    items = [{k: v for k, v in h(it["id"], it["text"], it["repeat"], it["source"]).items() if k != "meaning_en"}
+    items = [{k: v for k, v in h(it["id"], it["text"], it["repeat"], short_ref(it["source"])).items() if k != "meaning_en"}
              for it in cat["items"]]
     if cid in _by_id:
         _by_id[cid]["items"].extend(items)
     else:
         duas["categories"].append({"id": cid, "titleKey": f"duas.{cid}", "symbol": cat["symbol"], "items": items})
+# Any reference still carrying page numbers is shortened the same way.
+for _col in (adhkar, duas):
+    for _cat in _col["categories"]:
+        for _it in _cat["items"]:
+            if any(ch.isdigit() for ch in _it.get("source", "")):
+                _it["source"] = short_ref(_it["source"])
 duas["version"] = 2
 adhkar["version"] = 2
 

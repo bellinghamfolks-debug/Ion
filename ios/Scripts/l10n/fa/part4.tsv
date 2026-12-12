@@ -33,7 +33,6 @@ quran.previousPage	صفحهٔ قبل
 quran.nextPage	صفحهٔ بعد
 quran.sajda	سجده
 quran.getTranslations	دریافت ترجمه یا تفسیر
-quran.quranEncCredit	منبع: QuranEnc.com · نسخهٔ %@
 quran.text	متن
 quran.script	رسم‌الخط
 quran.script.uthmani	عثمانی
@@ -46,14 +45,13 @@ quran.recitation	تلاوت
 quran.reciter	قاری
 quran.dailyGoal	هدف روزانه
 quran.pagesPerDay	روزی %ld صفحه
-quran.quranEncAbout	ترجمه‌ها و تفسیرها از دانشنامهٔ قرآن کریم (QuranEnc.com).
 quran.installed	نصب‌شده
 quran.available	موجود
 quran.language	زبان
 quran.versionLabel	نسخهٔ %@
 quran.update	به‌روزرسانی
 quran.downloadNamed	دریافت %@
-quran.downloadFailed	%@ به‌طور کامل دریافت نشد؛ هیچ نسخهٔ ناقصی نگه داشته نشد.
+quran.downloadFailed	بارگیری %@ انجام نشد. دوباره امتحان کنید.
 quran.storageUsed	فضای استفاده‌شده
 quran.downloaded	دریافت‌شده
 quran.deleteReciterDownloads	حذف دریافت‌های این قاری

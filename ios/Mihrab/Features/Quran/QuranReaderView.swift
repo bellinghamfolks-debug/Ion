@@ -373,8 +373,8 @@ struct AudioMiniPlayer: View {
     }
 }
 
-/// Translation and tafsir for one ayah from downloaded QuranEnc editions, with the
-/// publisher credit QuranEnc's terms require.
+/// Translation and tafsir for one ayah from downloaded QuranEnc editions (credited on the
+/// Sources page), or fetched online until one is downloaded.
 struct TafsirSheet: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
@@ -384,7 +384,7 @@ struct TafsirSheet: View {
 
     private var onlineKey: String { QuranEncService.defaultKey(for: L10n.languageCode) }
     private var onlineTitle: String {
-        QuranEncService.arabicTafsirs.first { $0.key == onlineKey }?.title ?? onlineKey
+        QuranEncService.arabicTafsirs.first { $0.key == onlineKey }?.title ?? L10n.t("quran.translation")
     }
 
     var body: some View {
@@ -411,8 +411,6 @@ struct TafsirSheet: View {
                         NavigationLink { TranslationsView() } label: { Text("quran.getTranslations") }
                     } header: {
                         Text(verbatim: onlineTitle)
-                    } footer: {
-                        Text("quran.onlineCredit")
                     }
                 }
                 ForEach(installed) { info in
@@ -426,8 +424,6 @@ struct TafsirSheet: View {
                             }
                         } header: {
                             Text(info.title ?? info.key)
-                        } footer: {
-                            Text(L10n.t("quran.quranEncCredit", info.version ?? "-"))
                         }
                     }
                 }

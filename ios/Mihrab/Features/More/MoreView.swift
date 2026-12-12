@@ -125,7 +125,6 @@ struct SettingsView: View {
                 Toggle("settings.haptics", isOn: $model.hapticsEnabled)
                 Toggle("settings.sounds", isOn: $appSounds)
                 Toggle("settings.spokenCountdown", isOn: $model.spokenCountdown)
-                Text("settings.accessibility.footer").font(.caption).foregroundStyle(.secondary)
             }
             Section {
                 Toggle("settings.worshipTracking", isOn: $model.worshipTrackingEnabled)
@@ -204,36 +203,61 @@ struct DataExporter {
     }
 }
 
+/// The one place that names every source and licence in the app. Everywhere else the app
+/// shows content without credit lines; the religious references under each dhikr stay.
 struct SourcesView: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
+        let installed = model.translations?.installed() ?? []
         List {
             Section { Text("sources.intro").font(.footnote) }
-            if let sources = model.content.quran?.sources(), !sources.isEmpty {
-                Section("sources.database") {
-                    ForEach(sources) { s in
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(s.name).font(.headline)
-                            Text(L10n.t("sources.versionRetrieved", s.version, s.retrievedAt)).font(.caption).foregroundStyle(.secondary)
-                            Text(s.license).font(.caption)
-                            if let url = URL(string: s.url) { Link(s.url, destination: url).font(.caption) }
-                        }
-                    }
+
+            Section("sources.section.quran") {
+                ForEach(model.content.quran?.sources() ?? []) { s in
+                    SourceRow(title: s.name, lines: [s.license, L10n.t("quran.versionLabel", s.version)], url: s.url)
+                }
+                SourceRow(title: "Amiri Quran — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/amiri")
+            }
+
+            Section("sources.section.translations") {
+                SourceRow(title: L10n.t("sources.quranEnc"), lines: [L10n.t("sources.quranEnc.detail")], url: "https://quranenc.com")
+                ForEach(installed) { info in
+                    SourceRow(title: info.title ?? info.key, lines: [L10n.t("quran.versionLabel", info.version ?? "-")], url: nil)
                 }
             }
-            Section("sources.other") {
-                SourceRow(name: "sources.adhkar.name", detail: "sources.adhkar.detail")
-                SourceRow(name: "sources.translations.name", detail: "sources.translations.detail", url: "https://quranenc.com")
-                SourceRow(name: "sources.hadith.name", detail: "sources.hadith.detail", url: "https://hadeethenc.com")
-                SourceRow(name: "sources.recitations.name", detail: "sources.recitations.detail")
-                SourceRow(name: "sources.adhan.name", detail: "sources.adhan.detail", url: "https://commons.wikimedia.org/wiki/Category:Adhan")
-                SourceRow(name: "sources.font.name", detail: "sources.font.detail")
-                SourceRow(name: "sources.prayer.name", detail: "sources.prayer.detail")
-                SourceRow(name: "sources.cities.name", detail: "sources.cities.detail")
+
+            Section("sources.section.hadith") {
+                SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail")], url: "https://hadeethenc.com")
             }
+
+            Section("sources.section.adhkar") {
+                SourceRow(title: L10n.t("sources.hisn"), lines: [L10n.t("sources.hisn.detail")], url: nil)
+            }
+
+            Section("sources.section.recitations") {
+                SourceRow(title: "EveryAyah.com", lines: [L10n.t("sources.recitations.detail")], url: "https://everyayah.com")
+                SourceRow(title: "QuranicAudio.com", lines: [L10n.t("sources.recitations.mirror")], url: "https://quranicaudio.com")
+                Text(model.repository.reciters.map(\.localizedName).joined(separator: "، "))
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+
+            Section("sources.section.adhan") {
+                SourceRow(title: L10n.t("sound.adhan.beautiful"), lines: ["Adam-synagda — CC0"],
+                          url: "https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg")
+                SourceRow(title: L10n.t("sound.adhan.azeez"), lines: ["Aaqib Azeez — CC0"],
+                          url: "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3")
+                SourceRow(title: L10n.t("sound.adhan.andrewler"), lines: ["Andrewler — CC BY-SA 4.0"],
+                          url: "https://commons.wikimedia.org/wiki/File:Azan.ogg")
+            }
+
+            Section("sources.section.data") {
+                SourceRow(title: L10n.t("sources.prayer.name"), lines: [L10n.t("sources.prayer.detail")], url: nil)
+                SourceRow(title: L10n.t("sources.cities.name"), lines: ["GeoNames — CC BY 4.0"], url: "https://www.geonames.org")
+                SourceRow(title: L10n.t("sources.prices.name"), lines: ["gold-api.com · exchangerate-api.com"], url: "https://gold-api.com")
+            }
+
             Section {
-                Text(L10n.t("sources.contentVersion", model.content.quran?.metadata("content_version") ?? "-")).font(.caption)
                 ContactDeveloperButton(titleKey: "sources.reportError", systemImage: "exclamationmark.bubble", subjectKey: "contact.contentError")
             }
         }
@@ -243,15 +267,18 @@ struct SourcesView: View {
 }
 
 private struct SourceRow: View {
-    let name: LocalizedStringKey
-    let detail: LocalizedStringKey
-    var url: String?
+    let title: String
+    let lines: [String]
+    let url: String?
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Text(name).font(.headline)
-            Text(detail).font(.caption).foregroundStyle(.secondary)
-            if let url, let u = URL(string: url) { Link(url, destination: u).font(.caption) }
+            Text(verbatim: title).font(.headline)
+            ForEach(lines.filter { !$0.isEmpty }, id: \.self) { Text(verbatim: $0).font(.caption).foregroundStyle(.secondary) }
+            if let url, let u = URL(string: url) {
+                Link(destination: u) { Text(verbatim: u.host() ?? url).font(.caption) }
+            }
         }
+        .accessibilityElement(children: .combine)
     }
 }
 

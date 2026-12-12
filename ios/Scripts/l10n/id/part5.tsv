@@ -2,7 +2,7 @@ announcements.title	Pengumuman
 announcements.empty	Tidak ada pengumuman
 announcements.emptyBody	Berita aplikasi dan pembaruan penting akan muncul di sini.
 assistant.title	Asisten
-assistant.disclaimer	Asisten menjelaskan dan merangkum; asisten tidak memberi fatwa. Ayat dicocokkan dengan mushaf di aplikasi, dan hadis hanya ditampilkan bila ditemukan di sumber terverifikasi. Untuk hukum, tanyakan kepada ulama yang kompeten.
+assistant.disclaimer	Asisten membantu menjelaskan makna, bukan mufti. Untuk fatwa, tanyakan kepada ulama.
 assistant.placeholder	Tulis pertanyaan Anda
 assistant.send	Kirim
 assistant.clear	Hapus percakapan
@@ -19,10 +19,10 @@ assistant.unavailable.body	Bagian lain aplikasi tetap berfungsi penuh tanpanya.
 help.title	Bantuan
 help.q1	Mengapa waktunya berbeda dengan masjid setempat?
 help.q1.a	Lembaga memakai metode serta sudut Subuh dan Isya yang berbeda. Pilih metode setempat di pengaturan salat, dan sesuaikan setiap salat dalam menit bila perlu.
-help.q2	Mengapa azan lengkap tidak diputar?
-help.q2.a	iOS membatasi suara notifikasi hingga 30 detik. Azan lengkap diputar di dalam aplikasi; suara pendek diputar saat aplikasi tertutup.
+help.q2	Mengapa azan di pemberitahuan pendek?
+help.q2.a	iPhone hanya mengizinkan suara pendek di pemberitahuan. Buka pemberitahuan atau biarkan aplikasi terbuka untuk mendengar azan lengkap.
 help.q3	Mengapa notifikasi berhenti?
-help.q3.a	iOS hanya mengizinkan sejumlah notifikasi terjadwal, jadi notifikasi direncanakan beberapa hari ke depan. Buka aplikasi setiap beberapa hari untuk memperbaruinya.
+help.q3.a	Pemberitahuan disiapkan untuk beberapa hari ke depan. Buka aplikasi setiap beberapa hari agar tetap berjalan.
 help.q4	Kompas tampak salah. Apa yang bisa saya lakukan?
 help.q4.a	Jauhi logam, magnet, dan casing bermagnet, lalu gerakkan ponsel membentuk angka 8 untuk kalibrasi.
 help.q5	Apakah aplikasi berfungsi tanpa internet?
@@ -31,25 +31,11 @@ help.q6	Di mana data saya disimpan?
 help.q6.a	Hanya di perangkat Anda, dan di iCloud Anda sendiri jika sinkronisasi diaktifkan. Tidak ada yang dijual dan Anda tidak dilacak.
 more.version	Versi
 sources.title	Sumber
-sources.intro	Setiap teks keagamaan di aplikasi berasal dari sumber yang disebutkan, tanpa kami tulis atau ubah.
-sources.database	Basis data konten
-sources.versionRetrieved	Versi %@ · diambil %@
-sources.contentVersion	Versi konten: %@
-sources.other	Sumber lain
-sources.translations.name	Terjemahan dan tafsir: QuranEnc.com
-sources.translations.detail	Ensiklopedia Al-Qur'an Al-Karim, dengan penerbit dan versi tiap terjemahan.
-sources.hadith.name	Hadis: HadeethEnc.com
-sources.hadith.detail	Ensiklopedia Hadis Nabi Terjemahan, dengan derajat dan sumbernya.
-sources.adhkar.name	Zikir dan doa
-sources.adhkar.detail	Dari Hisnul Muslim dan kitab-kitab hadis, dengan rujukan di bawah masing-masing.
-sources.recitations.name	Murotal
-sources.recitations.detail	Audio per ayat dari sumber yang tercantum untuk setiap qari.
-sources.prayer.name	Perhitungan waktu salat
-sources.prayer.detail	Persamaan astronomi standar dengan metode lembaga yang diakui.
-sources.font.name	Huruf
-sources.font.detail	Huruf Amiri Quran di bawah SIL Open Font License.
+sources.intro	Sumber teks, tilawah, dan data aplikasi beserta lisensinya.
+sources.recitations.detail	Berkas tilawah per ayat
+sources.prayer.name	Waktu salat
+sources.prayer.detail	Perhitungan astronomis dengan metode lembaga yang diakui; kalender Hijriah Ummul Qura
 sources.cities.name	Kota
-sources.cities.detail	Data GeoNames di bawah CC BY 4.0.
 sources.reportError	Laporkan kesalahan konten
 intent.noLocation	Atur lokasi Anda di Mihrab terlebih dahulu.
 intent.nextPrayer.title	Salat berikutnya

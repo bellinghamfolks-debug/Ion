@@ -27,7 +27,7 @@ common.share	শেয়ার
 common.today	আজ
 error.network	সংযোগ করা যায়নি। আবার চেষ্টা করুন।
 content.downloadFailed	কুরআনের পাঠ প্রস্তুত করা যায়নি।
-content.missing	কুরআনের পাঠ এখনো ইনস্টল হয়নি। যাচাইকৃত উৎস থেকে ডাউনলোড করতে ইন্টারনেটে সংযুক্ত হোন।
+content.missing	কুরআনের পাঠ এখনো প্রস্তুত নয়। ইন্টারনেটে যুক্ত হয়ে আবার চেষ্টা করুন।
 content.retry	আবার চেষ্টা করুন
 update.required	অ্যাপের একটি আবশ্যক আপডেট আছে
 prayer.fajr	ফজর

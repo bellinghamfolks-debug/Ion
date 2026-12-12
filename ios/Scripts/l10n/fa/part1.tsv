@@ -27,7 +27,7 @@ common.share	اشتراک‌گذاری
 common.today	امروز
 error.network	اتصال برقرار نشد. لطفاً دوباره تلاش کنید.
 content.downloadFailed	متن قرآن آماده نشد.
-content.missing	متن قرآن هنوز نصب نشده است. برای دریافت آن از منبع تأییدشده به اینترنت وصل شوید.
+content.missing	متن قرآن هنوز آماده نیست. به اینترنت وصل شوید و دوباره امتحان کنید.
 content.retry	تلاش دوباره
 update.required	یک به‌روزرسانی ضروری برنامه موجود است
 prayer.fajr	صبح

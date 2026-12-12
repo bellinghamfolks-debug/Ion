@@ -80,11 +80,9 @@ adhan.nowPlaying	اذان در حال پخش
 adhan.forPrayer	اذان %@
 adhan.title	اذان
 adhan.stop	توقف اذان
-sources.adhan.name	ضبط‌های اذان
-sources.adhan.detail	ضبط‌های آزاد اذان از ویکی‌مدیا کامانز: Adam-synagda، عاقب عزیز و Andrewler.
 settings.privacy	حریم خصوصی
 settings.analytics	اشتراک آمار ناشناس
-settings.analytics.footer	خلاصه‌ای ناشناس و روزانه از استفاده از امکانات، نسخه و دستگاه؛ بدون موقعیت شما یا هر آنچه می‌خوانید یا می‌نویسید. به توسعه‌دهنده در بهبود برنامه کمک می‌کند و گزارش‌های خرابی را می‌فرستد. هر زمان خواستید خاموشش کنید.
+settings.analytics.footer	خلاصهٔ روزانهٔ ناشناس که به بهبود برنامه کمک می‌کند، بدون موقعیت شما یا آنچه می‌خوانید و می‌نویسید. هر وقت بخواهید می‌توانید خاموشش کنید.
 legal.privacy.title	سیاست حریم خصوصی
 legal.terms.title	شرایط استفاده
 legal.updated	آخرین به‌روزرسانی: %@
@@ -107,7 +105,7 @@ diag.detail.pending	%d اعلان زمان‌بندی شده
 diag.detail.notifOff	اعلان‌ها مجاز نیستند یا چیزی زمان‌بندی نشده
 diag.detail.verified	متن تأیید شد
 diag.detail.unverified	متن تأیید نشد؛ برنامه را دوباره نصب کنید
-diag.detail.latency	متصل (%d میلی‌ثانیه)
+diag.detail.latency	متصل
 diag.detail.offline	سرور در دسترس نیست؛ امکانات آفلاین کار می‌کنند
 diag.detail.lowDisk	فضای خالی کم است؛ ممکن است تلاوت‌ها دریافت نشوند
 diag.detail.noCrashes	خرابی‌ای ثبت نشده

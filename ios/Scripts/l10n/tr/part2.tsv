@@ -39,7 +39,7 @@ onboarding.welcome.title	Mihrab'a hoş geldiniz
 onboarding.welcome.body	Namaz vakitleri, kıble, Kur'an ve zikirler tek yerde, internetsiz.
 onboarding.privacy	Hesap yok, reklam yok. Verileriniz cihazınızda kalır; yalnızca anonim kullanım istatistikleri paylaşılır ve Ayarlar'dan kapatabilirsiniz.
 onboarding.location.title	Nerede namaz kılıyorsunuz?
-onboarding.location.body	Konumunuz yalnızca vakitleri ve kıbleyi hesaplamak için kullanılır, asla sunucuya gönderilmez.
+onboarding.location.body	Konumunuz vakitleri ve kıbleyi hesaplamak için kullanılır ve cihazınızda kalır.
 onboarding.location.auto	Mevcut konumumu kullan
 onboarding.location.manual	Şehri elle seç
 onboarding.method.title	Hesaplama yöntemi
@@ -52,7 +52,7 @@ onboarding.stepOf	Adım %ld / %ld
 location.title	Konum
 location.searchPrompt	Şehir ara
 location.searchResults	Arama sonuçları
-location.cities	Şehirler (çevrimdışı)
+location.cities	Şehirler
 location.coordinates	Elle koordinat
 location.latitude	Enlem
 location.longitude	Boylam
@@ -82,11 +82,10 @@ settings.liveActivity	Kilit Ekranında geri sayım
 settings.accessibility	Erişilebilirlik
 settings.haptics	Dokunsal geri bildirim
 settings.spokenCountdown	Sesli geri sayım
-settings.accessibility.footer	Uygulama VoiceOver, büyük metin, Hareketi Azalt ve Kontrastı Artır özelliklerini destekler.
 settings.data	Veriler
 settings.worshipTracking	İbadet takibi
 settings.iCloudSync	iCloud eşzamanlama
-settings.iCloudSync.footer	İsteğe bağlı. Kayıtlarınızı kendi iCloud hesabınız üzerinden cihazlarınız arasında eşzamanlar; biz asla görmeyiz. Uygulama yeniden açıldığında uygulanır.
+settings.iCloudSync.footer	Kayıtlarınız iCloud ile cihazlarınız arasında eşitlenir. Uygulamayı yeniden açınca geçerli olur.
 settings.yourData	Verileriniz
 settings.export	Verilerimi dışa aktar
 settings.shareExport	Dışa aktarma dosyasını paylaş

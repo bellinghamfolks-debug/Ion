@@ -39,7 +39,7 @@ onboarding.welcome.title	Selamat datang di Mihrab
 onboarding.welcome.body	Waktu salat, kiblat, Al-Qur'an, dan zikir dalam satu tempat, tanpa internet.
 onboarding.privacy	Tanpa akun, tanpa iklan. Data Anda tetap di perangkat; hanya statistik penggunaan anonim yang dibagikan, dan Anda bisa mematikannya di Pengaturan.
 onboarding.location.title	Di mana Anda salat?
-onboarding.location.body	Lokasi Anda hanya dipakai untuk menghitung waktu dan kiblat, dan tidak pernah dikirim ke server.
+onboarding.location.body	Lokasi Anda dipakai untuk menghitung waktu salat dan kiblat, dan tetap di perangkat Anda.
 onboarding.location.auto	Gunakan lokasi saya saat ini
 onboarding.location.manual	Pilih kota secara manual
 onboarding.method.title	Metode perhitungan
@@ -52,7 +52,7 @@ onboarding.stepOf	Langkah %ld dari %ld
 location.title	Lokasi
 location.searchPrompt	Cari kota
 location.searchResults	Hasil pencarian
-location.cities	Kota (luring)
+location.cities	Kota
 location.coordinates	Koordinat manual
 location.latitude	Lintang
 location.longitude	Bujur
@@ -82,11 +82,10 @@ settings.liveActivity	Hitung mundur di Layar Terkunci
 settings.accessibility	Aksesibilitas
 settings.haptics	Getaran
 settings.spokenCountdown	Hitung mundur bersuara
-settings.accessibility.footer	Aplikasi mendukung VoiceOver, teks lebih besar, Kurangi Gerakan, dan Tingkatkan Kontras.
 settings.data	Data
 settings.worshipTracking	Catatan ibadah
 settings.iCloudSync	Sinkronisasi iCloud
-settings.iCloudSync.footer	Opsional. Menyinkronkan catatan Anda antarperangkat melalui akun iCloud Anda sendiri; kami tidak pernah melihatnya. Berlaku setelah aplikasi dibuka ulang.
+settings.iCloudSync.footer	Catatan Anda diselaraskan antarperangkat melalui iCloud. Berlaku setelah aplikasi dibuka ulang.
 settings.yourData	Data Anda
 settings.export	Ekspor data saya
 settings.shareExport	Bagikan file ekspor

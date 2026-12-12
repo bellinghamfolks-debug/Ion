@@ -33,7 +33,6 @@ quran.previousPage	پچھلا صفحہ
 quran.nextPage	اگلا صفحہ
 quran.sajda	سجدہ
 quran.getTranslations	ترجمہ یا تفسیر ڈاؤن لوڈ کریں
-quran.quranEncCredit	ماخذ: QuranEnc.com · ورژن %@
 quran.text	متن
 quran.script	رسم الخط
 quran.script.uthmani	عثمانی
@@ -46,14 +45,13 @@ quran.recitation	تلاوت
 quran.reciter	قاری
 quran.dailyGoal	روزانہ ہدف
 quran.pagesPerDay	روزانہ %ld صفحات
-quran.quranEncAbout	تراجم اور تفاسیر قرآن کریم انسائیکلوپیڈیا (QuranEnc.com) سے۔
 quran.installed	انسٹال شدہ
 quran.available	دستیاب
 quran.language	زبان
 quran.versionLabel	ورژن %@
 quran.update	اپ ڈیٹ
 quran.downloadNamed	%@ ڈاؤن لوڈ کریں
-quran.downloadFailed	%@ مکمل ڈاؤن لوڈ نہیں ہو سکا؛ کوئی ادھوری نقل نہیں رکھی گئی۔
+quran.downloadFailed	%@ ڈاؤن لوڈ نہیں ہو سکا۔ دوبارہ کوشش کریں۔
 quran.storageUsed	استعمال شدہ جگہ
 quran.downloaded	ڈاؤن لوڈ شدہ
 quran.deleteReciterDownloads	اس قاری کے ڈاؤن لوڈ حذف کریں

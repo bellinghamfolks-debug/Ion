@@ -100,6 +100,7 @@ final class AppModel {
     // MARK: Lifecycle
 
     func start() async {
+        DiagnosticLog.shared.startSession()
         NotificationService.shared.configure()
         DiagnosticsService.shared.start()
         startTicking()

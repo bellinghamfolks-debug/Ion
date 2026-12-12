@@ -9,26 +9,78 @@ import PrayerKit
 
 /// A small log that survives relaunches (the system log only covers the current run):
 /// the last 400 notable events — content checks, scheduling, audio and network failures.
+/// Where diagnostic records live: Application Support (kept by iOS, unlike Caches), moved
+/// once from the old Caches location.
+enum DiagnosticsStorage {
+    static let root: URL = {
+        let fm = FileManager.default
+        let dir = fm.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("Diagnostics", isDirectory: true)
+        let old = fm.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("Diagnostics", isDirectory: true)
+        if !fm.fileExists(atPath: dir.path), fm.fileExists(atPath: old.path) {
+            try? fm.createDirectory(at: dir.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? fm.moveItem(at: old, to: dir)
+        }
+        try? fm.createDirectory(at: dir, withIntermediateDirectories: true)
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        var mutable = dir
+        try? mutable.setResourceValues(values)
+        return dir
+    }()
+}
+
 final class DiagnosticLog: @unchecked Sendable {
     static let shared = DiagnosticLog()
     private let lock = NSLock()
-    private let limit = 400
+    private let limit = 1000
 
-    private var url: URL {
-        let dir = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("Diagnostics", isDirectory: true)
-        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-        return dir.appendingPathComponent("events.jsonl")
-    }
+    private var url: URL { DiagnosticsStorage.root.appendingPathComponent("events.jsonl") }
 
     func record(_ category: String, _ message: String) {
-        let line: [String: String] = ["t": ISO8601DateFormatter().string(from: Date()), "c": category, "m": String(message.prefix(500))]
+        let line: [String: String] = ["t": ISO8601DateFormatter().string(from: Date()), "c": category,
+                                      "m": String(message.prefix(500)), "b": AppConfig.buildID]
         guard let data = try? JSONSerialization.data(withJSONObject: line) else { return }
         lock.lock(); defer { lock.unlock() }
         var lines = (try? String(contentsOf: url, encoding: .utf8))?.split(separator: "\n").map(String.init) ?? []
         lines.append(String(decoding: data, as: UTF8.self))
-        if lines.count > limit { lines.removeFirst(lines.count - limit) }
+        // Nothing is deleted: when the current file is full, its older half moves to a monthly
+        // archive next to it, which stays on the device.
+        if lines.count > limit {
+            let moved = lines.prefix(lines.count - limit / 2)
+            let archive = url.deletingLastPathComponent().appendingPathComponent("events-\(Self.month()).jsonl")
+            if let handle = try? FileHandle(forWritingTo: archive) {
+                handle.seekToEndOfFile()
+                handle.write(Data((moved.joined(separator: "\n") + "\n").utf8))
+                try? handle.close()
+            } else {
+                try? (moved.joined(separator: "\n") + "\n").write(to: archive, atomically: true, encoding: .utf8)
+            }
+            lines.removeFirst(moved.count)
+        }
         try? lines.joined(separator: "\n").write(to: url, atomically: true, encoding: .utf8)
+    }
+
+    private static func month() -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.calendar = Calendar(identifier: .gregorian)
+        f.dateFormat = "yyyy-MM"
+        return f.string(from: Date())
+    }
+
+    /// Every archived entry (oldest first), for the report.
+    func archivedEntries(limit: Int = 2000) -> [[String: String]] {
+        lock.lock(); defer { lock.unlock() }
+        let dir = url.deletingLastPathComponent()
+        let files = ((try? FileManager.default.contentsOfDirectory(atPath: dir.path)) ?? [])
+            .filter { $0.hasPrefix("events-") && $0.hasSuffix(".jsonl") }.sorted()
+        var out: [[String: String]] = []
+        for name in files {
+            let text = (try? String(contentsOf: dir.appendingPathComponent(name), encoding: .utf8)) ?? ""
+            out += text.split(separator: "\n").compactMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: String] }
+        }
+        return Array(out.suffix(limit))
     }
 
     func entries() -> [[String: String]] {
@@ -37,7 +89,22 @@ final class DiagnosticLog: @unchecked Sendable {
         return text.split(separator: "\n").compactMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: String] }
     }
 
-    func clear() { lock.lock(); try? FileManager.default.removeItem(at: url); lock.unlock() }
+    /// Only for "Erase all my data", which the user asks for explicitly.
+    func clear() {
+        lock.lock(); defer { lock.unlock() }
+        try? FileManager.default.removeItem(at: url.deletingLastPathComponent())
+    }
+
+    /// Marks where a new build begins. Nothing is ever removed from the log; every entry also
+    /// carries the build it was recorded in, so older problems are told apart from new ones.
+    func startSession() {
+        let key = "diagnostics.logBuild" // l10n-ignore (UserDefaults key)
+        let build = AppConfig.buildID
+        if UserDefaults.standard.string(forKey: key) != build {
+            UserDefaults.standard.set(build, forKey: key)
+            record("app", "———— new build \(AppConfig.appVersion) (\(build)) ————")
+        }
+    }
 }
 
 /// Crash, hang and resource reports from the system (MetricKit). They are kept on the device for
@@ -46,8 +113,7 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber, @unchecked 
     static let shared = DiagnosticsService()
 
     private var dir: URL {
-        let d = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("Diagnostics/MetricKit", isDirectory: true)
+        let d = DiagnosticsStorage.root.appendingPathComponent("MetricKit", isDirectory: true)
         try? FileManager.default.createDirectory(at: d, withIntermediateDirectories: true)
         return d
     }
@@ -72,10 +138,9 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber, @unchecked 
                 _ = try? await api.session.data(for: request)
             }
         }
-        trim()
     }
 
-    /// The last ten system reports, newest first.
+    /// The last ten system reports, newest first (all of them stay on the device).
     func storedReports() -> [Any] {
         let files = ((try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)) ?? [])
             .sorted { $0.lastPathComponent > $1.lastPathComponent }
@@ -84,11 +149,6 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber, @unchecked 
 
     var storedCount: Int { ((try? FileManager.default.contentsOfDirectory(atPath: dir.path)) ?? []).count }
 
-    private func trim() {
-        let files = ((try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)) ?? [])
-            .sorted { $0.lastPathComponent > $1.lastPathComponent }
-        for old in files.dropFirst(10) { try? FileManager.default.removeItem(at: old) }
-    }
 }
 
 /// One check shown on the diagnostics screen.
@@ -123,7 +183,7 @@ final class DiagnosticsCenter {
         r["meta"] = [
             "created": ISO8601DateFormatter().string(from: now),
             "appVersion": AppConfig.appVersion,
-            "build": Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "-",
+            "build": AppConfig.buildID,
             "bundle": Bundle.main.bundleIdentifier ?? "-",
             "os": "iOS \(UIDevice.current.systemVersion)",
             "device": AnalyticsService.deviceModel,
@@ -255,6 +315,7 @@ final class DiagnosticsCenter {
         checks.append(HealthCheck(id: "crash", level: crashes.isEmpty ? .ok : .warning, titleKey: "diag.check.crashes",
                                   detail: crashes.isEmpty ? L10n.t("diag.detail.noCrashes") : L10n.t("diag.detail.crashes", crashes.count)))
         r["events"] = DiagnosticLog.shared.entries()
+        r["archivedEvents"] = DiagnosticLog.shared.archivedEntries()
         // Reading the system log can take seconds; doing it on the main thread froze the screen
         // and VoiceOver. It runs in the background now.
         r["log"] = await Task.detached(priority: .utility) { Self.systemLog() }.value

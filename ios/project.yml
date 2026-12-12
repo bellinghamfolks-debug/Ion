@@ -62,6 +62,7 @@ targets:
         MihrabICloudContainer: $(ICLOUD_CONTAINER_ID)
         MihrabAPIBaseURL: $(API_BASE_URL)
         MihrabContentPublicKey: $(CONTENT_PUBLIC_KEY)
+        MihrabBuildID: $(MIHRAB_BUILD_ID)
     entitlements:
       path: Mihrab/Mihrab.entitlements
       properties:

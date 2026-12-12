@@ -16,3 +16,6 @@ CURRENT_PROJECT_VERSION = 1
 API_BASE_URL = https:/$()/basir-convert-api-1045442243599.europe-west4.run.app/mihrab
 // Ed25519 public key (base64, 32 bytes) used to verify signed content manifests.
 CONTENT_PUBLIC_KEY = l8+p7oOi4MmR34k24kMmh6+NFnlMFf4SYs0WAeFiw8g=
+
+// The commit a build comes from; CI sets it (shown in diagnostic reports).
+MIHRAB_BUILD_ID = dev

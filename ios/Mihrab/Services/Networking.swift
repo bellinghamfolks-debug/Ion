@@ -15,6 +15,12 @@ enum AppConfig {
         return try? Curve25519.Signing.PublicKey(rawRepresentation: data)
     }
 
+    /// The commit the build came from (set by CI), to tell builds apart in reports.
+    static var buildID: String {
+        let raw = (Bundle.main.object(forInfoDictionaryKey: "MihrabBuildID") as? String) ?? ""
+        return raw.isEmpty ? (Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "-") : raw
+    }
+
     static var appVersion: String {
         (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "0"
     }

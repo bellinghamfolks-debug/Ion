@@ -227,6 +227,7 @@ jobs:
           status=0
           xcodebuild build -project Mihrab.xcodeproj -scheme Mihrab -configuration Release \
             -destination 'generic/platform=iOS' -derivedDataPath build/DD \
+            MIHRAB_BUILD_ID="${GITHUB_SHA::7}" \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > build-release.log 2>&1 || status=$?
           grep -E 'error:|\*\* ' build-release.log | tail -40 || true
           test $status -eq 0

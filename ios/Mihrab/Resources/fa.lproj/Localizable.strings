@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "مرحلهٔ %ld از %ld";
 "onboarding.welcome.body" = "اوقات نماز، قبله، قرآن و اذکار در یک‌جا، بدون اینترنت.";
 "onboarding.welcome.title" = "به محراب خوش آمدید";
+"prayer.adjusted" = "برخی اوقات دستی تنظیم شده‌اند: %@";
+"prayer.adjusted.done" = "اوقات محاسبه‌شده بازگردانده شد";
+"prayer.adjusted.reset" = "بازگرداندن اوقات محاسبه‌شده";
 "prayer.asr" = "عصر";
 "prayer.dhuhr" = "ظهر";
 "prayer.exportCSV" = "خروجی جدول اوقات";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "شب";
 "settings.accessibility" = "دسترس‌پذیری";
 "settings.adjustments" = "تنظیم دستی (دقیقه)";
+"settings.adjustments.edit" = "تنظیم دستی اوقات";
 "settings.adjustments.footer" = "برای هماهنگی با مسجد شما. مقدار مثبت وقت را دیرتر می‌کند.";
+"settings.adjustments.none" = "بدون تنظیم";
+"settings.adjustments.reset" = "صفر کردن همهٔ تنظیم‌ها";
 "settings.analytics" = "اشتراک آمار ناشناس";
 "settings.analytics.footer" = "خلاصهٔ روزانهٔ ناشناس که به بهبود برنامه کمک می‌کند، بدون موقعیت شما یا آنچه می‌خوانید و می‌نویسید. هر وقت بخواهید می‌توانید خاموشش کنید.";
 "settings.asr" = "عصر";

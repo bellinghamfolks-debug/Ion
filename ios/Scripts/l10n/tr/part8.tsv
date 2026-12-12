@@ -48,3 +48,9 @@ sources.hadeethEnc	Hadis Ansiklopedisi (HadeethEnc.com)
 sources.hadeethEnc.detail	Günün hadisi, derecesi ve şerhiyle
 sources.hisn	Hısnü'l-Müslim — Saîd b. Ali b. Vehf el-Kahtânî
 sources.hisn.detail	Her zikrin kaynağı altında yazılıdır
+prayer.adjusted	Bazı vakitler elle düzeltildi: %@
+prayer.adjusted.reset	Hesaplanan vakitlere dön
+prayer.adjusted.done	Hesaplanan vakitlere dönüldü
+settings.adjustments.edit	Vakitleri elle düzelt
+settings.adjustments.none	Yok
+settings.adjustments.reset	Tüm düzeltmeleri sıfırla

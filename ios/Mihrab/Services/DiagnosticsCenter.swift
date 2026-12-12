@@ -207,6 +207,8 @@ final class DiagnosticsCenter {
             "quranTextStyle": model.quranTextStyle.rawValue, "reciter": model.reciterID,
             "worshipTracking": model.worshipTrackingEnabled, "liveActivity": model.liveActivityEnabled,
             "analytics": AnalyticsService.shared.isEnabled,
+            "adjustments": Dictionary(uniqueKeysWithValues: Prayer.allCases.map { ($0.rawValue, s.calculation.adjustments[$0]) }),
+            "imsakMinutes": s.calculation.imsakMinutesBeforeFajr,
         ]
         if let loc = s.location {
             settings["location"] = ["name": loc.name, "country": loc.countryCode ?? "-", "timeZone": loc.timeZoneID,

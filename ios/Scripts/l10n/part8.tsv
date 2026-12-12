@@ -46,3 +46,9 @@ sources.hadeethEnc	موسوعة الأحاديث النبوية (HadeethEnc.com)
 sources.hadeethEnc.detail	حديث اليوم مع درجته وشرحه	The hadith of the day with its grading and explanation
 sources.hisn	حصن المسلم — سعيد بن علي بن وهف القحطاني	Hisn al-Muslim — Sa'id ibn Ali ibn Wahf al-Qahtani
 sources.hisn.detail	ومرجع كل ذكر مذكور تحته	Each dhikr shows its reference beneath it
+prayer.adjusted	بعض الأوقات معدّلة يدويًا: %@	Some times are adjusted by hand: %@
+prayer.adjusted.reset	إرجاع الأوقات المحسوبة	Restore the calculated times
+prayer.adjusted.done	أُعيدت الأوقات المحسوبة	Calculated times restored
+settings.adjustments.edit	تعديل الأوقات يدويًا	Adjust times by hand
+settings.adjustments.none	بلا تعديل	None
+settings.adjustments.reset	تصفير كل التعديلات	Reset all adjustments

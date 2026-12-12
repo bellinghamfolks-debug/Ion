@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "Step %ld of %ld";
 "onboarding.welcome.body" = "Prayer times, Qibla, Quran and adhkar in one place, working offline.";
 "onboarding.welcome.title" = "Welcome to Mihrab";
+"prayer.adjusted" = "Some times are adjusted by hand: %@";
+"prayer.adjusted.done" = "Calculated times restored";
+"prayer.adjusted.reset" = "Restore the calculated times";
 "prayer.asr" = "Asr";
 "prayer.dhuhr" = "Dhuhr";
 "prayer.exportCSV" = "Export timetable";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "Night";
 "settings.accessibility" = "Accessibility";
 "settings.adjustments" = "Manual adjustments (minutes)";
+"settings.adjustments.edit" = "Adjust times by hand";
 "settings.adjustments.footer" = "To match your mosque. Positive values make the time later.";
+"settings.adjustments.none" = "None";
+"settings.adjustments.reset" = "Reset all adjustments";
 "settings.analytics" = "Share anonymous statistics";
 "settings.analytics.footer" = "An anonymous daily summary that helps us improve the app, without your location or anything you read or write. You can turn it off at any time.";
 "settings.asr" = "Asr";

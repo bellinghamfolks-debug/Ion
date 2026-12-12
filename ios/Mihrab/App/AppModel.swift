@@ -164,6 +164,17 @@ final class AppModel {
     }
 
     private func settingsChanged(old: SharedSettings) {
+        // What changes the times is kept in the diagnostics log, so a "wrong time" report shows why.
+        let c = settings.calculation, o = old.calculation
+        if c.adjustments != o.adjustments {
+            DiagnosticLog.shared.record("settings", "adjustments: " + Prayer.allCases.map { "\($0.rawValue) \(c.adjustments[$0])" }.joined(separator: ", "))
+        }
+        if c.method != o.method { DiagnosticLog.shared.record("settings", "method \(o.method.rawValue) → \(c.method.rawValue)") }
+        if c.asr != o.asr { DiagnosticLog.shared.record("settings", "asr \(c.asr.rawValue)") }
+        if settings.location != old.location, let loc = settings.location {
+            DiagnosticLog.shared.record("settings", String(format: "location %.2f, %.2f %@ (%@)", loc.coordinates.latitude,
+                                                            loc.coordinates.longitude, loc.timeZoneID, loc.isAutomatic ? "automatic" : "chosen"))
+        }
         recompute()
         WidgetBridge.reload()
         WatchSync.shared.send(settings)

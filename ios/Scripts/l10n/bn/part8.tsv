@@ -48,3 +48,9 @@ sources.hadeethEnc	হাদিস বিশ্বকোষ (HadeethEnc.com)
 sources.hadeethEnc.detail	আজকের হাদিস, মান ও ব্যাখ্যাসহ
 sources.hisn	হিসনুল মুসলিম — সাঈদ ইবনে আলি ইবনে ওয়াহফ আল-কাহতানি
 sources.hisn.detail	প্রতিটি জিকিরের সূত্র তার নিচে দেওয়া আছে
+prayer.adjusted	কিছু সময় হাতে বদলানো হয়েছে: %@
+prayer.adjusted.reset	হিসাব করা সময় ফিরিয়ে আনুন
+prayer.adjusted.done	হিসাব করা সময় ফিরিয়ে আনা হয়েছে
+settings.adjustments.edit	হাতে সময় বদলান
+settings.adjustments.none	কোনো পরিবর্তন নেই
+settings.adjustments.reset	সব সমন্বয় শূন্য করুন

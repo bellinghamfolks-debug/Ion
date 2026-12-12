@@ -6,6 +6,9 @@ import PrayerKit
 struct PrayerSettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var showingPicker = false
+    @State private var showingAdjustments = false
+
+    private var adjustments: PrayerAdjustments { model.settings.calculation.adjustments }
 
     var body: some View {
         @Bindable var model = model
@@ -55,13 +58,29 @@ struct PrayerSettingsView: View {
             } header: { Text("settings.calculation") } footer: { Text("settings.calculation.footer") }
 
             Section {
-                ForEach(Prayer.allCases) { prayer in
-                    Stepper(value: adjustment(prayer), in: -30...30) {
-                        HStack {
-                            Text(prayer.localizedName)
-                            Spacer()
-                            Text(L10n.t("settings.minutesSigned", adjustment(prayer).wrappedValue)).monospacedDigit()
+                // Folded by default: with VoiceOver, a swipe up or down on a stepper changes it,
+                // which moved prayer times by accident while reading the screen.
+                DisclosureGroup(isExpanded: $showingAdjustments) {
+                    ForEach(Prayer.allCases) { prayer in
+                        Stepper(value: adjustment(prayer), in: -30...30) {
+                            HStack {
+                                Text(prayer.localizedName)
+                                Spacer()
+                                Text(L10n.t("settings.minutesSigned", adjustment(prayer).wrappedValue)).monospacedDigit()
+                            }
                         }
+                    }
+                } label: {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("settings.adjustments.edit")
+                        Text(adjustments.isZero ? L10n.t("settings.adjustments.none") : adjustments.summary)
+                            .font(.footnote).foregroundStyle(.secondary)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+                if !adjustments.isZero {
+                    Button("settings.adjustments.reset", role: .destructive) {
+                        model.settings.calculation.adjustments = PrayerAdjustments()
                     }
                 }
                 Stepper(value: $model.settings.calculation.imsakMinutesBeforeFajr, in: 0...30) {

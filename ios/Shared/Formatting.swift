@@ -24,6 +24,17 @@ public enum L10n {
     }
 }
 
+public extension PrayerAdjustments {
+    var isZero: Bool { Prayer.allCases.allSatisfy { self[$0] == 0 } }
+
+    /// "Maghrib +5 min, Fajr +3 min" in the interface language; empty when nothing is adjusted.
+    var summary: String {
+        let parts = Prayer.allCases.filter { self[$0] != 0 }
+            .map { "\($0.localizedName) \(L10n.t("settings.minutesSigned", self[$0]))" }
+        return parts.joined(separator: L10n.isRightToLeft ? "، " : ", ")
+    }
+}
+
 public extension Prayer {
     var localizedName: String { L10n.t("prayer.\(rawValue)") }
     var symbolName: String {

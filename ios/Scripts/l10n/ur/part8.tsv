@@ -48,3 +48,9 @@ sources.hadeethEnc	احادیثِ نبویہ انسائیکلوپیڈیا (Hadee
 sources.hadeethEnc.detail	آج کی حدیث، درجے اور شرح کے ساتھ
 sources.hisn	حصن المسلم — سعید بن علی بن وہف القحطانی
 sources.hisn.detail	ہر ذکر کا حوالہ اس کے نیچے درج ہے
+prayer.adjusted	کچھ اوقات ہاتھ سے بدلے گئے ہیں: %@
+prayer.adjusted.reset	حساب شدہ اوقات واپس لائیں
+prayer.adjusted.done	حساب شدہ اوقات واپس آ گئے
+settings.adjustments.edit	اوقات ہاتھ سے بدلیں
+settings.adjustments.none	کوئی تبدیلی نہیں
+settings.adjustments.reset	تمام تبدیلیاں صفر کریں

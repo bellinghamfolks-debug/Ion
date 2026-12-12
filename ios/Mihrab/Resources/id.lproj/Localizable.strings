@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "Langkah %ld dari %ld";
 "onboarding.welcome.body" = "Waktu salat, kiblat, Al-Qur'an, dan zikir dalam satu tempat, tanpa internet.";
 "onboarding.welcome.title" = "Selamat datang di Mihrab";
+"prayer.adjusted" = "Beberapa waktu disesuaikan manual: %@";
+"prayer.adjusted.done" = "Waktu hasil hitungan dikembalikan";
+"prayer.adjusted.reset" = "Kembalikan waktu hasil hitungan";
 "prayer.asr" = "Asar";
 "prayer.dhuhr" = "Zuhur";
 "prayer.exportCSV" = "Ekspor jadwal";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "Malam";
 "settings.accessibility" = "Aksesibilitas";
 "settings.adjustments" = "Penyesuaian manual (menit)";
+"settings.adjustments.edit" = "Sesuaikan waktu secara manual";
 "settings.adjustments.footer" = "Untuk menyamakan dengan masjid Anda. Nilai positif membuat waktu lebih lambat.";
+"settings.adjustments.none" = "Tidak ada";
+"settings.adjustments.reset" = "Atur ulang semua penyesuaian";
 "settings.analytics" = "Bagikan statistik anonim";
 "settings.analytics.footer" = "Ringkasan harian anonim untuk membantu kami memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Anda dapat mematikannya kapan saja.";
 "settings.asr" = "Asar";

@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "مرحلہ %ld از %ld";
 "onboarding.welcome.body" = "نماز کے اوقات، قبلہ، قرآن اور اذکار ایک جگہ، بغیر انٹرنیٹ کے۔";
 "onboarding.welcome.title" = "محراب میں خوش آمدید";
+"prayer.adjusted" = "کچھ اوقات ہاتھ سے بدلے گئے ہیں: %@";
+"prayer.adjusted.done" = "حساب شدہ اوقات واپس آ گئے";
+"prayer.adjusted.reset" = "حساب شدہ اوقات واپس لائیں";
 "prayer.asr" = "عصر";
 "prayer.dhuhr" = "ظہر";
 "prayer.exportCSV" = "نظام الاوقات برآمد کریں";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "رات";
 "settings.accessibility" = "رسائی";
 "settings.adjustments" = "دستی تبدیلیاں (منٹ)";
+"settings.adjustments.edit" = "اوقات ہاتھ سے بدلیں";
 "settings.adjustments.footer" = "اپنی مسجد سے مطابقت کے لیے۔ مثبت قدر وقت کو مؤخر کرتی ہے۔";
+"settings.adjustments.none" = "کوئی تبدیلی نہیں";
+"settings.adjustments.reset" = "تمام تبدیلیاں صفر کریں";
 "settings.analytics" = "گمنام اعداد و شمار شیئر کریں";
 "settings.analytics.footer" = "ایک گمنام روزانہ خلاصہ جو ایپ بہتر بنانے میں مدد دیتا ہے، آپ کے مقام یا آپ کی پڑھی لکھی چیزوں کے بغیر۔ آپ اسے کسی بھی وقت بند کر سکتے ہیں۔";
 "settings.asr" = "عصر";

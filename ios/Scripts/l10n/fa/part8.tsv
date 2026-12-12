@@ -48,3 +48,9 @@ sources.hadeethEnc	دانشنامهٔ احادیث نبوی (HadeethEnc.com)
 sources.hadeethEnc.detail	حدیث روز با درجه و شرح آن
 sources.hisn	حصن المسلم — سعید بن علی بن وهف القحطانی
 sources.hisn.detail	مرجع هر ذکر زیر آن آمده است
+prayer.adjusted	برخی اوقات دستی تنظیم شده‌اند: %@
+prayer.adjusted.reset	بازگرداندن اوقات محاسبه‌شده
+prayer.adjusted.done	اوقات محاسبه‌شده بازگردانده شد
+settings.adjustments.edit	تنظیم دستی اوقات
+settings.adjustments.none	بدون تنظیم
+settings.adjustments.reset	صفر کردن همهٔ تنظیم‌ها

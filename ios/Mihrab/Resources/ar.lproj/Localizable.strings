@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "الخطوة %ld من %ld";
 "onboarding.welcome.body" = "مواقيت الصلاة والقبلة والقرآن والأذكار في مكان واحد، تعمل دون اتصال.";
 "onboarding.welcome.title" = "أهلًا بك في محراب";
+"prayer.adjusted" = "بعض الأوقات معدّلة يدويًا: %@";
+"prayer.adjusted.done" = "أُعيدت الأوقات المحسوبة";
+"prayer.adjusted.reset" = "إرجاع الأوقات المحسوبة";
 "prayer.asr" = "العصر";
 "prayer.dhuhr" = "الظهر";
 "prayer.exportCSV" = "تصدير الجدول";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "ليلي";
 "settings.accessibility" = "تسهيل الاستخدام";
 "settings.adjustments" = "تعديل يدوي بالدقائق";
+"settings.adjustments.edit" = "تعديل الأوقات يدويًا";
 "settings.adjustments.footer" = "لمطابقة توقيت مسجدك. الموجب يؤخر الوقت.";
+"settings.adjustments.none" = "بلا تعديل";
+"settings.adjustments.reset" = "تصفير كل التعديلات";
 "settings.analytics" = "مشاركة إحصاءات مجهولة";
 "settings.analytics.footer" = "ملخص يومي مجهول يساعدنا على تحسين التطبيق، دون موقعك أو ما تقرؤه أو تكتبه. يمكنك إيقافه متى شئت.";
 "settings.asr" = "العصر";

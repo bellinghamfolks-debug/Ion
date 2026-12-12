@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "Adım %ld / %ld";
 "onboarding.welcome.body" = "Namaz vakitleri, kıble, Kur'an ve zikirler tek yerde, internetsiz.";
 "onboarding.welcome.title" = "Mihrab'a hoş geldiniz";
+"prayer.adjusted" = "Bazı vakitler elle düzeltildi: %@";
+"prayer.adjusted.done" = "Hesaplanan vakitlere dönüldü";
+"prayer.adjusted.reset" = "Hesaplanan vakitlere dön";
 "prayer.asr" = "İkindi";
 "prayer.dhuhr" = "Öğle";
 "prayer.exportCSV" = "İmsakiyeyi dışa aktar";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "Gece";
 "settings.accessibility" = "Erişilebilirlik";
 "settings.adjustments" = "Elle düzeltmeler (dakika)";
+"settings.adjustments.edit" = "Vakitleri elle düzelt";
 "settings.adjustments.footer" = "Caminizle eşleştirmek için. Pozitif değerler vakti geciktirir.";
+"settings.adjustments.none" = "Yok";
+"settings.adjustments.reset" = "Tüm düzeltmeleri sıfırla";
 "settings.analytics" = "Anonim istatistik paylaş";
 "settings.analytics.footer" = "Uygulamayı geliştirmemize yardım eden anonim günlük özet; konumunuz, okudukları ve yazdıklarınız olmadan. İstediğiniz zaman kapatabilirsiniz.";
 "settings.asr" = "İkindi";

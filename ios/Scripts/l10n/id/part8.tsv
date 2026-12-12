@@ -48,3 +48,9 @@ sources.hadeethEnc	Ensiklopedia Hadis (HadeethEnc.com)
 sources.hadeethEnc.detail	Hadis hari ini dengan derajat dan penjelasannya
 sources.hisn	Hisnul Muslim — Sa'id bin Ali bin Wahf al-Qahthani
 sources.hisn.detail	Rujukan setiap zikir tertera di bawahnya
+prayer.adjusted	Beberapa waktu disesuaikan manual: %@
+prayer.adjusted.reset	Kembalikan waktu hasil hitungan
+prayer.adjusted.done	Waktu hasil hitungan dikembalikan
+settings.adjustments.edit	Sesuaikan waktu secara manual
+settings.adjustments.none	Tidak ada
+settings.adjustments.reset	Atur ulang semua penyesuaian

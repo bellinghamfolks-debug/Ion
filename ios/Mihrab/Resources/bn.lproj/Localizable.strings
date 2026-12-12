@@ -448,6 +448,9 @@
 "onboarding.stepOf" = "ধাপ %ld/%ld";
 "onboarding.welcome.body" = "নামাজের সময়, কিবলা, কুরআন ও জিকির এক জায়গায়, ইন্টারনেট ছাড়াই।";
 "onboarding.welcome.title" = "মিহরাবে স্বাগতম";
+"prayer.adjusted" = "কিছু সময় হাতে বদলানো হয়েছে: %@";
+"prayer.adjusted.done" = "হিসাব করা সময় ফিরিয়ে আনা হয়েছে";
+"prayer.adjusted.reset" = "হিসাব করা সময় ফিরিয়ে আনুন";
 "prayer.asr" = "আসর";
 "prayer.dhuhr" = "যোহর";
 "prayer.exportCSV" = "সময়সূচি রপ্তানি";
@@ -592,7 +595,10 @@
 "reader.theme.night" = "রাত";
 "settings.accessibility" = "প্রবেশযোগ্যতা";
 "settings.adjustments" = "হাতে সমন্বয় (মিনিট)";
+"settings.adjustments.edit" = "হাতে সময় বদলান";
 "settings.adjustments.footer" = "আপনার মসজিদের সঙ্গে মেলাতে। ধনাত্মক মান সময় পিছিয়ে দেয়।";
+"settings.adjustments.none" = "কোনো পরিবর্তন নেই";
+"settings.adjustments.reset" = "সব সমন্বয় শূন্য করুন";
 "settings.analytics" = "বেনামি পরিসংখ্যান শেয়ার করুন";
 "settings.analytics.footer" = "অ্যাপ উন্নত করতে সাহায্যকারী বেনামি দৈনিক সারাংশ, আপনার অবস্থান বা যা পড়েন-লেখেন তা ছাড়া। যেকোনো সময় বন্ধ করতে পারেন।";
 "settings.asr" = "আসর";

@@ -44,6 +44,22 @@ struct PrayerTimesView: View {
                     if times.usedHighLatitudeEstimate {
                         Label("home.highLatitudeNote", systemImage: "info.circle").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     }
+                    let adjustments = model.settings.calculation.adjustments
+                    if !adjustments.isZero {
+                        Card {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Label(L10n.t("prayer.adjusted", adjustments.summary), systemImage: "slider.horizontal.3")
+                                    .font(.callout)
+                                Button("prayer.adjusted.reset") {
+                                    model.settings.calculation.adjustments = PrayerAdjustments()
+                                    if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(L10n.t("prayer.adjusted.done")) }
+                                }
+                                .font(.callout.weight(.semibold))
+                                .frame(minHeight: 44)
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                    }
                 } else {
                     Card {
                         MessageStateView(systemImage: "location.slash", title: "home.noLocation.title",

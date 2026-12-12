@@ -122,6 +122,11 @@ jobs:
         working-directory: ios
         run: grep -E 'error:' build-test.log | sort -u | head -150 || true
 
+      - name: Crash reports
+        if: failure()
+        working-directory: ios
+        run: python3 Scripts/print_crash_reports.py
+
       - name: Navigation regression (change location, then More links)
         if: success()
         timeout-minutes: 25
@@ -133,30 +138,7 @@ jobs:
             -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
             CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1 && echo "NAVIGATION TEST PASSED" || {
               echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
-              echo "=== crash reports ==="
-              for f in $(ls -t ~/Library/Logs/DiagnosticReports/Mihrab*.ips 2>/dev/null | head -2); do
-                echo "--- $f"
-                python3 - "$f" <<'PY'
-          import json, sys
-          text = open(sys.argv[1]).read()
-          head, _, body = text.partition("\n")
-          try:
-              report = json.loads(body)
-          except ValueError:
-              print(text[:6000]); sys.exit()
-          ex = report.get("exception", {}); term = report.get("termination", {})
-          print("EXCEPTION", ex.get("type"), ex.get("signal"), ex.get("subtype"), "|", term.get("indicator"), term.get("reasons"))
-          print("ASI", json.dumps(report.get("asi", {}))[:1500])
-          images = report.get("usedImages", [])
-          for t in report.get("threads", []):
-              if not t.get("triggered"):
-                  continue
-              print("THREAD", t.get("name"), t.get("queue"))
-              for fr in t.get("frames", [])[:40]:
-                  img = images[fr.get("imageIndex", 0)].get("name", "?") if images else "?"
-                  print("  ", img, fr.get("symbol", "?"), fr.get("sourceFile", ""), fr.get("sourceLine", ""))
-          PY
-              done
+              python3 Scripts/print_crash_reports.py
               exit 1; }
 
       - name: Screenshots (light and dark)

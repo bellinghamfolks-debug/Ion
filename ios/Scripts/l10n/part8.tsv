@@ -55,3 +55,13 @@ settings.restoreDefaults.confirm	استعادة الإعدادات الافتر�
 settings.restoreDefaults.message	ستعود كل الإعدادات إلى وضعها الأول، وتبقى بياناتك وموقعك.	All settings go back to how they first were. Your data and location stay.
 settings.restoreDefaults.action	استعادة	Restore
 settings.restoreDefaults.done	استُعيدت الإعدادات الافتراضية	Default settings restored
+method.morocco	المغرب (وزارة الأوقاف)	Morocco (Ministry of Habous)
+method.algeria	الجزائر (وزارة الشؤون الدينية)	Algeria (Ministry of Religious Affairs)
+method.tunisia	تونس	Tunisia
+method.jordan	الأردن (وزارة الأوقاف)	Jordan (Ministry of Awqaf)
+method.gulf	منطقة الخليج	Gulf region
+method.malaysia	ماليزيا (جاكيم)	Malaysia (JAKIM)
+method.indonesia	إندونيسيا (وزارة الشؤون الدينية)	Indonesia (Kemenag)
+method.russia	الإدارة الدينية لمسلمي روسيا	Russia (Spiritual Administration of Muslims)
+method.portugal	البرتغال (الجالية الإسلامية في لشبونة)	Portugal (Islamic Community of Lisbon)
+method.jafari	الجعفري (معهد ليفا، قم)	Shia Ithna Ashari (Leva Institute, Qum)

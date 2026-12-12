@@ -57,3 +57,13 @@ settings.restoreDefaults.confirm	ڈیفالٹ ترتیبات بحال کریں؟
 settings.restoreDefaults.message	تمام ترتیبات پہلی حالت میں آ جائیں گی۔ آپ کا ڈیٹا اور مقام برقرار رہے گا۔
 settings.restoreDefaults.action	بحال کریں
 settings.restoreDefaults.done	ڈیفالٹ ترتیبات بحال ہو گئیں
+method.morocco	مراکش (وزارتِ اوقاف)
+method.algeria	الجزائر (وزارتِ مذہبی امور)
+method.tunisia	تیونس
+method.jordan	اردن (وزارتِ اوقاف)
+method.gulf	خلیجی خطہ
+method.malaysia	ملائیشیا (JAKIM)
+method.indonesia	انڈونیشیا (وزارتِ مذہبی امور)
+method.russia	روس (مسلمانوں کی روحانی انتظامیہ)
+method.portugal	پرتگال (لزبن کی اسلامی کمیونٹی)
+method.jafari	جعفری (لیوا انسٹی ٹیوٹ، قم)

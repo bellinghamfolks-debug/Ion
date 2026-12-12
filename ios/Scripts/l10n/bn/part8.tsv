@@ -57,3 +57,13 @@ settings.restoreDefaults.confirm	ডিফল্ট সেটিংস ফির
 settings.restoreDefaults.message	সব সেটিং প্রথম অবস্থায় ফিরবে। আপনার ডেটা ও অবস্থান থাকবে।
 settings.restoreDefaults.action	ফিরিয়ে আনুন
 settings.restoreDefaults.done	ডিফল্ট সেটিংস ফিরিয়ে আনা হয়েছে
+method.morocco	মরক্কো (ওয়াকফ মন্ত্রণালয়)
+method.algeria	আলজেরিয়া (ধর্ম মন্ত্রণালয়)
+method.tunisia	তিউনিসিয়া
+method.jordan	জর্ডান (ওয়াকফ মন্ত্রণালয়)
+method.gulf	উপসাগরীয় অঞ্চল
+method.malaysia	মালয়েশিয়া (JAKIM)
+method.indonesia	ইন্দোনেশিয়া (ধর্ম মন্ত্রণালয়)
+method.russia	রাশিয়া (মুসলিমদের আধ্যাত্মিক প্রশাসন)
+method.portugal	পর্তুগাল (লিসবনের ইসলামি সম্প্রদায়)
+method.jafari	জাফরি (লেভা ইনস্টিটিউট, কোম)

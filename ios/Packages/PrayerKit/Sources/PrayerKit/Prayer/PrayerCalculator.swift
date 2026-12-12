@@ -247,10 +247,19 @@ public enum PrayerCalculator {
                 maghrib = sunset + mPortion
             }
         }
+        // The authority's own minutes (Diyanet, Dubai, Morocco, Jordan…), before Isha is
+        // counted from Maghrib (Portugal: Maghrib = sunset + 3, Isha 77 minutes after it).
+        let o = p.offsets ?? PrayerAdjustments()
+        fajr += Double(o.fajr) / 60
+        sunrise += Double(o.sunrise) / 60
+        dhuhr += Double(o.dhuhr) / 60
+        asr += Double(o.asr) / 60
+        maghrib += Double(o.maghrib) / 60
         if case .minutesAfterMaghrib(let minutes, let ramadanMinutes) = p.isha {
             let m = isRamadan ? (ramadanMinutes ?? minutes) : minutes
             isha = maghrib + Double(m) / 60
         }
+        isha += Double(o.isha) / 60
 
         // Convert local solar hours to absolute instants (UT), which avoids any
         // daylight-saving ambiguity: the display layer formats in the place's time zone.

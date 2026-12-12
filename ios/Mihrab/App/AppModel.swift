@@ -99,8 +99,27 @@ final class AppModel {
 
     // MARK: Lifecycle
 
+    /// Countries whose suggested method was corrected (December 2026): when the saved method is
+    /// still the old suggestion, it moves to the country's own authority once. A method the user
+    /// picked themselves is left alone.
+    private func moveToCorrectedNationalMethod() {
+        let key = "methods.national.v2" // l10n-ignore (UserDefaults key)
+        guard !defaults.bool(forKey: key) else { return }
+        defaults.set(true, forKey: key)
+        guard let country = settings.location?.countryCode?.uppercased() else { return }
+        let old: [String: CalculationMethod] = [
+            "DZ": .egyptian, "TN": .egyptian, "MA": .egyptian, "JO": .egyptian, "MY": .egyptian,
+            "ID": .singapore, "RU": .muslimWorldLeague, "PT": .muslimWorldLeague,
+        ]
+        guard let previous = old[country], settings.calculation.method == previous else { return }
+        let corrected = CalculationMethod.suggested(forCountryCode: country)
+        settings.calculation.method = corrected
+        DiagnosticLog.shared.record("settings", "method for \(country) corrected to \(corrected.rawValue)")
+    }
+
     func start() async {
         DiagnosticLog.shared.startSession()
+        moveToCorrectedNationalMethod()
         NotificationService.shared.configure()
         DiagnosticsService.shared.start()
         startTicking()

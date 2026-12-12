@@ -57,3 +57,13 @@ settings.restoreDefaults.confirm	Varsayılan ayarlara dönülsün mü?
 settings.restoreDefaults.message	Tüm ayarlar ilk hâline döner. Verileriniz ve konumunuz kalır.
 settings.restoreDefaults.action	Geri yükle
 settings.restoreDefaults.done	Varsayılan ayarlara dönüldü
+method.morocco	Fas (Vakıflar Bakanlığı)
+method.algeria	Cezayir (Din İşleri Bakanlığı)
+method.tunisia	Tunus
+method.jordan	Ürdün (Vakıflar Bakanlığı)
+method.gulf	Körfez bölgesi
+method.malaysia	Malezya (JAKIM)
+method.indonesia	Endonezya (Kemenag)
+method.russia	Rusya (Müslümanlar Dini İdaresi)
+method.portugal	Portekiz (Lizbon İslam Cemaati)
+method.jafari	Caferî (Leva Enstitüsü, Kum)

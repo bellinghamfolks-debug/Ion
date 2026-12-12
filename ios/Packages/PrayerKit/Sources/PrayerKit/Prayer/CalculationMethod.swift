@@ -33,12 +33,18 @@ public struct MethodParameters: Codable, Sendable, Equatable {
     public var maghrib: MaghribRule
     /// Minutes added to the astronomical midday by the method itself (0 for most methods).
     public var dhuhrMinutes: Int
+    /// Minutes the authority itself adds to the astronomical times (precaution, "ihtiyat"),
+    /// e.g. Diyanet: sunrise −7, Dhuhr +5, Asr +4, Maghrib +7. Applied before Isha is counted
+    /// from Maghrib. Separate from the user's own adjustments. Optional so saved settings decode.
+    public var offsets: PrayerAdjustments?
 
-    public init(fajrAngle: Double, isha: IshaRule, maghrib: MaghribRule = .sunset, dhuhrMinutes: Int = 0) {
+    public init(fajrAngle: Double, isha: IshaRule, maghrib: MaghribRule = .sunset, dhuhrMinutes: Int = 0,
+                offsets: PrayerAdjustments? = nil) {
         self.fajrAngle = fajrAngle
         self.isha = isha
         self.maghrib = maghrib
         self.dhuhrMinutes = dhuhrMinutes
+        self.offsets = offsets
     }
 }
 
@@ -59,6 +65,16 @@ public enum CalculationMethod: String, CaseIterable, Codable, Sendable, Identifi
     case turkey
     case tehran
     case france
+    case morocco
+    case algeria
+    case tunisia
+    case jordan
+    case gulf
+    case malaysia
+    case indonesia
+    case russia
+    case portugal
+    case jafari
     case custom
 
     public var id: String { rawValue }
@@ -70,13 +86,27 @@ public enum CalculationMethod: String, CaseIterable, Codable, Sendable, Identifi
         case .isna:              return MethodParameters(fajrAngle: 15, isha: .angle(15))
         case .egyptian:          return MethodParameters(fajrAngle: 19.5, isha: .angle(17.5))
         case .karachi:           return MethodParameters(fajrAngle: 18, isha: .angle(18))
-        case .dubai:             return MethodParameters(fajrAngle: 18.2, isha: .angle(18.2))
+        case .dubai:             return MethodParameters(fajrAngle: 18.2, isha: .angle(18.2),
+                                                         offsets: PrayerAdjustments(dhuhr: 3, maghrib: 3))
         case .kuwait:            return MethodParameters(fajrAngle: 18, isha: .angle(17.5))
         case .qatar:             return MethodParameters(fajrAngle: 18, isha: .minutesAfterMaghrib(90, ramadan: nil))
         case .singapore:         return MethodParameters(fajrAngle: 20, isha: .angle(18))
-        case .turkey:            return MethodParameters(fajrAngle: 18, isha: .angle(17))
+        case .turkey:            return MethodParameters(fajrAngle: 18, isha: .angle(17),
+                                                         offsets: PrayerAdjustments(sunrise: -7, dhuhr: 5, asr: 4, maghrib: 7))
         case .tehran:            return MethodParameters(fajrAngle: 17.7, isha: .angle(14), maghrib: .angle(4.5))
         case .france:            return MethodParameters(fajrAngle: 12, isha: .angle(12))
+        case .morocco:           return MethodParameters(fajrAngle: 19, isha: .angle(17),
+                                                         offsets: PrayerAdjustments(dhuhr: 5, maghrib: 5))
+        case .algeria:           return MethodParameters(fajrAngle: 18, isha: .angle(17))
+        case .tunisia:           return MethodParameters(fajrAngle: 18, isha: .angle(18))
+        case .jordan:            return MethodParameters(fajrAngle: 18, isha: .angle(18), offsets: PrayerAdjustments(maghrib: 5))
+        case .gulf:              return MethodParameters(fajrAngle: 19.5, isha: .minutesAfterMaghrib(90, ramadan: nil))
+        case .malaysia:          return MethodParameters(fajrAngle: 20, isha: .angle(18))
+        case .indonesia:         return MethodParameters(fajrAngle: 20, isha: .angle(18))
+        case .russia:            return MethodParameters(fajrAngle: 16, isha: .angle(15))
+        case .portugal:          return MethodParameters(fajrAngle: 18, isha: .minutesAfterMaghrib(77, ramadan: nil),
+                                                         offsets: PrayerAdjustments(dhuhr: 5, maghrib: 3))
+        case .jafari:            return MethodParameters(fajrAngle: 16, isha: .angle(14), maghrib: .angle(4))
         case .custom:            return MethodParameters(fajrAngle: 18, isha: .angle(17))
         }
     }
@@ -89,13 +119,21 @@ public enum CalculationMethod: String, CaseIterable, Codable, Sendable, Identifi
         case "AE": return .dubai
         case "KW": return .kuwait
         case "QA": return .qatar
-        case "EG", "SD", "LY", "SY", "LB", "IQ", "JO", "PS", "DZ", "MA", "TN", "MY": return .egyptian
+        case "EG", "SD", "LY", "SY", "LB", "IQ", "PS": return .egyptian
+        case "JO": return .jordan
+        case "DZ": return .algeria
+        case "TN": return .tunisia
+        case "MA": return .morocco
         case "PK", "IN", "BD", "AF": return .karachi
         case "US", "CA": return .isna
-        case "SG", "ID", "BN": return .singapore
+        case "SG", "BN": return .singapore
+        case "MY": return .malaysia
+        case "ID": return .indonesia
         case "TR": return .turkey
         case "IR": return .tehran
         case "FR": return .france
+        case "RU": return .russia
+        case "PT": return .portugal
         default: return .muslimWorldLeague
         }
     }

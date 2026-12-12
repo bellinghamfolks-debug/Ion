@@ -57,3 +57,13 @@ settings.restoreDefaults.confirm	تنظیمات پیش‌فرض بازگردان
 settings.restoreDefaults.message	همهٔ تنظیمات به حالت اول برمی‌گردد. داده‌ها و مکان شما می‌ماند.
 settings.restoreDefaults.action	بازگرداندن
 settings.restoreDefaults.done	تنظیمات پیش‌فرض بازگردانده شد
+method.morocco	مراکش (وزارت اوقاف)
+method.algeria	الجزایر (وزارت امور دینی)
+method.tunisia	تونس
+method.jordan	اردن (وزارت اوقاف)
+method.gulf	منطقهٔ خلیج
+method.malaysia	مالزی (JAKIM)
+method.indonesia	اندونزی (وزارت امور دینی)
+method.russia	روسیه (ادارهٔ دینی مسلمانان)
+method.portugal	پرتغال (جامعهٔ اسلامی لیسبون)
+method.jafari	جعفری (مؤسسهٔ لوا، قم)

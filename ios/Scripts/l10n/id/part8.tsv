@@ -57,3 +57,13 @@ settings.restoreDefaults.confirm	Pulihkan pengaturan bawaan?
 settings.restoreDefaults.message	Semua pengaturan kembali seperti semula. Data dan lokasi Anda tetap.
 settings.restoreDefaults.action	Pulihkan
 settings.restoreDefaults.done	Pengaturan bawaan dipulihkan
+method.morocco	Maroko (Kementerian Wakaf)
+method.algeria	Aljazair (Kementerian Agama)
+method.tunisia	Tunisia
+method.jordan	Yordania (Kementerian Wakaf)
+method.gulf	Kawasan Teluk
+method.malaysia	Malaysia (JAKIM)
+method.indonesia	Indonesia (Kemenag)
+method.russia	Rusia (Dewan Spiritual Muslim)
+method.portugal	Portugal (Komunitas Islam Lisboa)
+method.jafari	Syiah Itsna Asyariyah (Institut Leva, Qom)

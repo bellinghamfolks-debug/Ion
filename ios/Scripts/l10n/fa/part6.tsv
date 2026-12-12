@@ -25,7 +25,7 @@ misbaha.step	مرحلهٔ %ld از %ld
 misbaha.changeHint	برای انتخاب ذکری دیگر دو بار بزنید
 misbaha.ofTarget	از %ld
 misbaha.a11yValue	%ld از %ld
-misbaha.a11yHint	برای شمردن به بالا، برای بازگرداندن به پایین بکشید، یا هر جا بزنید
+misbaha.a11yHint	برای شمردن دو بار ضربه بزنید، یا برای شمردن به بالا و برای برگشت به پایین بکشید. ضربهٔ دوبارهٔ دوانگشتی از هر جا می‌شمارد.
 misbaha.undo	بازگرداندن
 misbaha.choose	انتخاب ذکر
 misbaha.today	امروز

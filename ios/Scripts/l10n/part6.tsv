@@ -25,7 +25,7 @@ misbaha.step	الخطوة %ld من %ld	Step %ld of %ld
 misbaha.changeHint	اضغط مرتين لاختيار ذكر آخر	Double-tap to choose another dhikr
 misbaha.ofTarget	من %ld	of %ld
 misbaha.a11yValue	%ld من %ld	%ld of %ld
-misbaha.a11yHint	اسحب للأعلى للعد، وللأسفل للتراجع، أو اضغط في أي مكان	Swipe up to count, down to undo, or tap anywhere
+misbaha.a11yHint	اضغط مرتين للعد، أو اسحب للأعلى للعد وللأسفل للتراجع. اضغط مرتين بإصبعين للعد من أي مكان.	Double-tap to count, or swipe up to count and down to undo. Two-finger double-tap counts from anywhere.
 misbaha.undo	تراجع	Undo
 misbaha.choose	اختر الذكر	Choose dhikr
 misbaha.today	اليوم	Today

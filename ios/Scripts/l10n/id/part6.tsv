@@ -25,7 +25,7 @@ misbaha.step	Langkah %ld dari %ld
 misbaha.changeHint	Ketuk dua kali untuk memilih zikir lain
 misbaha.ofTarget	dari %ld
 misbaha.a11yValue	%ld dari %ld
-misbaha.a11yHint	Usap ke atas untuk menghitung, ke bawah untuk membatalkan, atau ketuk di mana saja
+misbaha.a11yHint	Ketuk dua kali untuk menghitung, atau usap ke atas untuk menghitung dan ke bawah untuk membatalkan. Ketuk dua kali dengan dua jari untuk menghitung dari mana saja.
 misbaha.undo	Batalkan
 misbaha.choose	Pilih zikir
 misbaha.today	Hari ini

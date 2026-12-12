@@ -331,7 +331,7 @@
 "method.tehran" = "Tehran";
 "method.turkey" = "Turkey (Diyanet)";
 "method.ummAlQura" = "Umm al-Qura";
-"misbaha.a11yHint" = "Swipe up to count, down to undo, or tap anywhere";
+"misbaha.a11yHint" = "Double-tap to count, or swipe up to count and down to undo. Two-finger double-tap counts from anywhere.";
 "misbaha.a11yValue" = "%ld of %ld";
 "misbaha.addCustom" = "Custom dhikr";
 "misbaha.adhkar" = "Adhkar";

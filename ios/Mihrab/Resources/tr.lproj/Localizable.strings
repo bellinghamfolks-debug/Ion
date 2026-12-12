@@ -331,7 +331,7 @@
 "method.tehran" = "Tahran";
 "method.turkey" = "Türkiye (Diyanet)";
 "method.ummAlQura" = "Ümmü'l-Kura";
-"misbaha.a11yHint" = "Saymak için yukarı, geri almak için aşağı kaydırın ya da herhangi bir yere dokunun";
+"misbaha.a11yHint" = "Saymak için iki kez dokunun ya da saymak için yukarı, geri almak için aşağı kaydırın. İki parmakla iki kez dokunmak her yerden sayar.";
 "misbaha.a11yValue" = "%ld / %ld";
 "misbaha.addCustom" = "Özel zikir";
 "misbaha.adhkar" = "Zikirler";

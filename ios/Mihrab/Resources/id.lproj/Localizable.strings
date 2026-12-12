@@ -331,7 +331,7 @@
 "method.tehran" = "Teheran";
 "method.turkey" = "Turki (Diyanet)";
 "method.ummAlQura" = "Umm al-Qura";
-"misbaha.a11yHint" = "Usap ke atas untuk menghitung, ke bawah untuk membatalkan, atau ketuk di mana saja";
+"misbaha.a11yHint" = "Ketuk dua kali untuk menghitung, atau usap ke atas untuk menghitung dan ke bawah untuk membatalkan. Ketuk dua kali dengan dua jari untuk menghitung dari mana saja.";
 "misbaha.a11yValue" = "%ld dari %ld";
 "misbaha.addCustom" = "Zikir kustom";
 "misbaha.adhkar" = "Zikir";

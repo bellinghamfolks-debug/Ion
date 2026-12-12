@@ -25,7 +25,7 @@ misbaha.step	ধাপ %ld/%ld
 misbaha.changeHint	অন্য জিকির বেছে নিতে দুবার ট্যাপ করুন
 misbaha.ofTarget	/%ld
 misbaha.a11yValue	%ld/%ld
-misbaha.a11yHint	গুনতে ওপরে, ফেরাতে নিচে সোয়াইপ করুন, বা যেকোনো জায়গায় ট্যাপ করুন
+misbaha.a11yHint	গুনতে দুবার ট্যাপ করুন, অথবা গুনতে উপরে ও ফেরাতে নিচে সোয়াইপ করুন। দুই আঙুলে দুবার ট্যাপ করলে যেকোনো জায়গা থেকে গোনা হয়।
 misbaha.undo	ফেরান
 misbaha.choose	জিকির বেছে নিন
 misbaha.today	আজ

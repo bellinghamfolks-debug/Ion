@@ -25,7 +25,7 @@ misbaha.step	Adım %ld / %ld
 misbaha.changeHint	Başka bir zikir seçmek için iki kez dokunun
 misbaha.ofTarget	/ %ld
 misbaha.a11yValue	%ld / %ld
-misbaha.a11yHint	Saymak için yukarı, geri almak için aşağı kaydırın ya da herhangi bir yere dokunun
+misbaha.a11yHint	Saymak için iki kez dokunun ya da saymak için yukarı, geri almak için aşağı kaydırın. İki parmakla iki kez dokunmak her yerden sayar.
 misbaha.undo	Geri al
 misbaha.choose	Zikir seç
 misbaha.today	Bugün

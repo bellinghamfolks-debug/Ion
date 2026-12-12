@@ -148,6 +148,8 @@ struct MisbahaView: View {
     @State private var showStats = false
     @State private var showPicker = false
     @State private var confirmReset = false
+    @AccessibilityFocusState private var counterFocused: Bool
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
     @AppStorage("misbaha.material") private var material: BeadMaterial = .amber
     @AppStorage("misbaha.sound") private var soundOn = true
     @AppStorage("misbaha.haptics") private var hapticsOn = true
@@ -178,11 +180,16 @@ struct MisbahaView: View {
         }
         .toolbar(.hidden, for: .tabBar)
         .contentShape(Rectangle())
-        .onTapGesture { count() }
+        // Tapping anywhere counts. With VoiceOver the counter itself is the button (one
+        // double-tap, one count), so these gestures are off to avoid counting twice.
+        .onTapGesture { if !voiceOver { count() } }
         .gesture(DragGesture(minimumDistance: 24).onEnded { v in
             // Pulling a bead along the string counts too.
+            guard !voiceOver else { return }
             if abs(v.translation.width) > 30 && abs(v.translation.width) > abs(v.translation.height) { count() }
         })
+        // VoiceOver's two-finger double-tap counts from anywhere on the screen.
+        .accessibilityAction(.magicTap) { count() }
         .navigationTitle("tasbeeh.title")
         .trackScreen("misbaha")
         .navigationBarTitleDisplayMode(.inline)
@@ -302,10 +309,12 @@ struct MisbahaView: View {
         .accessibilityLabel(Text(misbaha.preset.arabic))
         .accessibilityValue(Text(target > 0 ? L10n.t("misbaha.a11yValue", misbaha.count, target) : L10n.t("tasbeeh.a11yCountShort", misbaha.count)))
         .accessibilityHint(Text("misbaha.a11yHint"))
-        .accessibilityAddTraits(.allowsDirectInteraction)
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction { count() }
         .accessibilityAdjustableAction { direction in
             if direction == .increment { count() } else if misbaha.canUndo { undo() }
         }
+        .accessibilityFocused($counterFocused)
         .accessibilityAction(named: Text("misbaha.undo")) { undo() }
         .accessibilityAction(named: Text("misbaha.choose")) { showPicker = true }
     }
@@ -357,14 +366,24 @@ struct MisbahaView: View {
         case .round, .stepDone: MisbahaFeedback.shared.roundComplete()
         case .goal: MisbahaFeedback.shared.goalComplete()
         }
-        if UIAccessibility.isVoiceOverRunning, event != .bead {
-            UIAccessibility.post(notification: .announcement, argument: L10n.t("misbaha.roundDone", misbaha.preset.arabic))
+        if voiceOver {
+            // Keep VoiceOver on the counter and say the new number (or that a round is complete).
+            counterFocused = true
+            let text = event == .bead ? TimeText.number(misbaha.count, settings: model.settings)
+                                      : L10n.t("misbaha.roundDone", misbaha.preset.arabic)
+            var message = AttributedString(text)
+            message.accessibilitySpeechAnnouncementPriority = event == .bead ? .default : .high
+            AccessibilityNotification.Announcement(message).post()
         }
     }
 
     private func undo() {
         misbaha.undo()
         MisbahaFeedback.shared.undo()
+        if voiceOver {
+            counterFocused = true
+            AccessibilityNotification.Announcement(AttributedString(TimeText.number(misbaha.count, settings: model.settings))).post()
+        }
         withAnimation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.8)) { beadOffset = Double(misbaha.count) }
     }
 }

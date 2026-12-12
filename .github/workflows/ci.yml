@@ -122,9 +122,21 @@ jobs:
         working-directory: ios
         run: grep -E 'error:' build-test.log | sort -u | head -150 || true
 
-      - name: Screenshots (light and dark) and accessibility audits
+      - name: Navigation regression (change location, then More links)
         if: success()
+        timeout-minutes: 25
+        working-directory: ios
+        run: |
+          UDID="${{ steps.sim.outputs.udid }}"
+          xcrun simctl boot "$UDID" || true
+          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
+            -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
+            CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1 && echo "NAVIGATION TEST PASSED" || { echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20; exit 1; }
+
+      - name: Screenshots (light and dark)
+        if: success() || failure()
         continue-on-error: true
+        timeout-minutes: 60
         working-directory: ios
         run: |
           UDID="${{ steps.sim.outputs.udid }}"
@@ -136,19 +148,22 @@ jobs:
               -only-testing:MihrabUITests/MihrabScreenshotTests -resultBundlePath "shots-$mode.xcresult" \
               CODE_SIGNING_ALLOWED=NO > "shots-$mode.log" 2>&1 || true
             xcrun xcresulttool export attachments --path "shots-$mode.xcresult" --output-path "screenshots/$mode" || true
-            tail -5 "shots-$mode.log"
+            grep -E "error:|failed" "shots-$mode.log" | head -10 || true
           done
           xcrun simctl ui "$UDID" appearance light
-          # One extra language with its own script and direction (Urdu, right to left).
-          TEST_RUNNER_SHOT_LANG=ur xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
-            -only-testing:MihrabUITests/MihrabScreenshotTests -resultBundlePath "shots-ur.xcresult" \
-            CODE_SIGNING_ALLOWED=NO > "shots-ur.log" 2>&1 || true
-          xcrun xcresulttool export attachments --path "shots-ur.xcresult" --output-path "screenshots/ur" || true
-          tail -5 "shots-ur.log"
-          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
-            -only-testing:MihrabUITests/MihrabUITests CODE_SIGNING_ALLOWED=NO 2>&1 \
-            | grep -E "Test Case|error|issue|audit|AUDIT|Executed" | tail -80 || true
           ls -R screenshots | head -80
+
+      - name: Accessibility audits
+        if: success() || failure()
+        continue-on-error: true
+        timeout-minutes: 25
+        working-directory: ios
+        run: |
+          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=${{ steps.sim.outputs.udid }}" \
+            -only-testing:MihrabUITests/MihrabUITests/testAccessibilityAuditHome \
+            -only-testing:MihrabUITests/MihrabUITests/testAccessibilityAuditEachTab \
+            -only-testing:MihrabUITests/MihrabUITests/testLargestDynamicTypeDoesNotTruncateHome \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E "Test Case|error|AUDIT|Executed" | tail -60 || true
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -157,7 +172,7 @@ jobs:
           path: ios/screenshots
 
       - name: Publish screenshots to the mihrab-screenshots branch
-        if: success()
+        if: always()
         continue-on-error: true
         working-directory: ios/screenshots
         run: |
@@ -223,6 +238,17 @@ jobs:
           rm -rf dist/Payload/Mihrab.app/Watch
           (cd dist && zip -qry Mihrab_unsigned.ipa Payload && shasum -a 256 Mihrab_unsigned.ipa > Mihrab_unsigned.ipa.sha256)
           ls -la dist "$APP" "$APP/PlugIns" || true
+
+      - name: Publish the IPA to the mihrab-ipa branch
+        if: success()
+        continue-on-error: true
+        working-directory: ios/dist
+        run: |
+          mkdir -p pub && cp Mihrab_unsigned.ipa Mihrab_unsigned.ipa.sha256 pub/ && cd pub
+          git init -q -b mihrab-ipa
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "Unsigned IPA for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-ipa
 
       - uses: actions/upload-artifact@v4
         if: success()

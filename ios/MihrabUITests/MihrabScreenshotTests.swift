@@ -83,7 +83,7 @@ final class MihrabScreenshotTests: XCTestCase {
         let zakat = app.buttons["more.zakat"]
         if zakat.waitForExistence(timeout: 5) {
             zakat.tap(); sleep(6); shot("43-zakat")
-            app.navigationBars.buttons.element(boundBy: 0).tap(); sleep(1)
+            tab(4); tab(4) // tapping the current tab again returns to the More list
         }
         let alerts = app.buttons["more.notifications"]
         if alerts.waitForExistence(timeout: 5) {

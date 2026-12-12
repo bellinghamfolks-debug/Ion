@@ -101,7 +101,7 @@ enum PushRegistration {
 
     static func didRegister(token: Data) {
         let hex = token.map { String(format: "%02x", $0) }.joined()
-        guard let api = APIClient() else { return }
+        guard !AnalyticsService.isTestRun, let api = APIClient() else { return }
         let body: [String: Any] = [
             "install": AnalyticsService.shared.installID,
             "token": hex,

@@ -33,12 +33,29 @@ final class AnalyticsService {
         }
     }
 
-    /// Random, made on this device, reset with "Erase all data".
+    /// One random ID per device, made on the device. It lives in the Keychain, so it stays the
+    /// same when the app is deleted and installed again or a new build replaces it; statistics
+    /// and diagnostic reports from this device carry the same ID. Reset with "Erase all data".
     var installID: String {
-        if let id = defaults.string(forKey: K.install) { return id }
-        let id = UUID().uuidString.lowercased()
+        if let id = KeychainStore.get(K.install), !id.isEmpty {
+            if defaults.string(forKey: K.install) != id { defaults.set(id, forKey: K.install) }
+            return id
+        }
+        let id = defaults.string(forKey: K.install) ?? UUID().uuidString.lowercased()
+        KeychainStore.set(id, for: K.install)
         defaults.set(id, forKey: K.install)
         return id
+    }
+
+    /// Simulators and automated test runs never send anything, so they are not counted as devices.
+    nonisolated static var isTestRun: Bool {
+        #if targetEnvironment(simulator)
+        return true
+        #else
+        let info = ProcessInfo.processInfo
+        return info.environment["XCTestConfigurationFilePath"] != nil
+            || info.arguments.contains { $0.hasPrefix("-uitest") }
+        #endif
     }
 
     /// Counts one use of a feature (names are fixed identifiers, never user text).
@@ -50,6 +67,7 @@ final class AnalyticsService {
     }
 
     func resetIdentity() {
+        KeychainStore.remove(K.install)
         defaults.removeObject(forKey: K.install)
         defaults.removeObject(forKey: K.counts)
         defaults.removeObject(forKey: K.lastSent)
@@ -57,7 +75,7 @@ final class AnalyticsService {
 
     /// Sends the counts gathered since the last report, once per day.
     func sendIfDue(settings: SharedSettings, extra: [String: Any] = [:]) async {
-        guard isEnabled, let api = APIClient() else { return }
+        guard isEnabled, !Self.isTestRun, let api = APIClient() else { return }
         let today = TasbeehStore.dayKey()
         guard defaults.string(forKey: K.lastSent) != today else { return }
         let counts = (defaults.dictionary(forKey: K.counts) as? [String: Int]) ?? [:]
@@ -67,6 +85,7 @@ final class AnalyticsService {
         var body: [String: Any] = [
             "install": installID,
             "appVersion": AppConfig.appVersion,
+            "build": AppConfig.buildID,
             "os": "iOS \(UIDevice.current.systemVersion)",
             "device": Self.deviceModel,
             "language": Bundle.main.preferredLocalizations.first ?? "unknown",

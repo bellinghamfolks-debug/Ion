@@ -127,11 +127,12 @@ final class DiagnosticsService: NSObject, MXMetricManagerSubscriber, @unchecked 
             try? data.write(to: dir.appendingPathComponent(name))
             DiagnosticLog.shared.record("metrickit", "received a system diagnostic (\(data.count) bytes)")
             Task { @MainActor in
-                guard AnalyticsService.shared.isEnabled, let api = APIClient() else { return }
+                guard AnalyticsService.shared.isEnabled, !AnalyticsService.isTestRun, let api = APIClient() else { return }
                 var request = URLRequest(url: api.base.appendingPathComponent("v1/diagnostics"))
                 request.httpMethod = "POST"
                 request.setValue("application/json", forHTTPHeaderField: "Content-Type")
                 let body: [String: Any] = ["kind": "metrickit", "appVersion": AppConfig.appVersion,
+                                           "install": AnalyticsService.shared.installID, "build": AppConfig.buildID,
                                            "os": "iOS \(UIDevice.current.systemVersion)", "device": AnalyticsService.deviceModel,
                                            "payload": (try? JSONSerialization.jsonObject(with: data)) ?? [:]]
                 request.httpBody = try? JSONSerialization.data(withJSONObject: body)
@@ -184,6 +185,7 @@ final class DiagnosticsCenter {
             "created": ISO8601DateFormatter().string(from: now),
             "appVersion": AppConfig.appVersion,
             "build": AppConfig.buildID,
+            "deviceRef": String(AnalyticsService.shared.installID.prefix(8)),
             "bundle": Bundle.main.bundleIdentifier ?? "-",
             "os": "iOS \(UIDevice.current.systemVersion)",
             "device": AnalyticsService.deviceModel,
@@ -350,9 +352,11 @@ final class DiagnosticsCenter {
     /// Sends the report to the developer; returns the reference to quote.
     func send(note: String) async {
         sendError = nil
-        guard let api = APIClient() else { sendError = L10n.t("diag.sendUnavailable"); return }
+        guard !AnalyticsService.isTestRun, let api = APIClient() else { sendError = L10n.t("diag.sendUnavailable"); return }
         var body = report
         body["kind"] = "user-report"
+        body["install"] = AnalyticsService.shared.installID
+        body["build"] = AppConfig.buildID
         body["note"] = note
         body["summary"] = String(note.prefix(280))
         body["appVersion"] = AppConfig.appVersion

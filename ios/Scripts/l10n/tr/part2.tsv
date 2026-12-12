@@ -87,8 +87,6 @@ settings.data	Veriler
 settings.worshipTracking	İbadet takibi
 settings.iCloudSync	iCloud eşzamanlama
 settings.iCloudSync.footer	İsteğe bağlı. Kayıtlarınızı kendi iCloud hesabınız üzerinden cihazlarınız arasında eşzamanlar; biz asla görmeyiz. Uygulama yeniden açıldığında uygulanır.
-settings.diagnostics	Çökme raporlarını paylaş
-settings.diagnostics.footer	İsteğe bağlı. Uygulamayı iyileştirmek için Apple'ın anonim çökme raporlarını gönderir; konumunuz ve kayıtlarınız olmadan.
 settings.yourData	Verileriniz
 settings.export	Verilerimi dışa aktar
 settings.shareExport	Dışa aktarma dosyasını paylaş

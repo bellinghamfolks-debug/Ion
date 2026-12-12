@@ -32,7 +32,6 @@ quran.nextSurah	السورة التالية	Next surah
 quran.previousPage	الصفحة السابقة	Previous page
 quran.nextPage	الصفحة التالية	Next page
 quran.sajda	موضع سجدة	Prostration
-quran.noTranslations	لا توجد ترجمات أو تفاسير منزّلة.	No translations or tafsir downloaded.
 quran.getTranslations	تنزيل ترجمة أو تفسير	Download a translation or tafsir
 quran.quranEncCredit	المصدر: موسوعة القرآن الكريم QuranEnc.com · الإصدار %@	Source: QuranEnc.com · version %@
 quran.text	النص	Text
@@ -47,8 +46,7 @@ quran.recitation	التلاوة	Recitation
 quran.reciter	القارئ	Reciter
 quran.dailyGoal	الورد اليومي	Daily goal
 quran.pagesPerDay	%ld صفحات يوميًا	%ld pages a day
-quran.quranEncAbout	التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com) وتُنزَّل كما هي دون تعديل.	Translations and tafsir come from QuranEnc.com and are downloaded unmodified.
-quran.quranEncTerms	بحسب شروط QuranEnc: يُذكر الناشر والمصدر والإصدار، ولا يُعدَّل النص، ويُحدَّث عند صدور إصدار جديد.	Per QuranEnc's terms: the publisher, source and version are credited, the text isn't modified, and it's updated when a new version is released.
+quran.quranEncAbout	التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com).	Translations and tafsir from the Noble Quran Encyclopedia (QuranEnc.com).
 quran.installed	المنزّلة	Installed
 quran.available	المتاحة	Available
 quran.language	اللغة	Language
@@ -57,7 +55,6 @@ quran.update	تحديث	Update
 quran.downloadNamed	تنزيل %@	Download %@
 quran.downloadFailed	تعذّر تنزيل %@ كاملًا، ولم يُحفظ جزء ناقص.	%@ couldn't be downloaded completely; no partial copy was kept.
 quran.storageUsed	المساحة المستخدمة	Storage used
-quran.reciterLicenseNote	تُشغَّل التلاوة من المصدر المذكور في صفحة المصادر. تأكد من إذن النشر قبل الإطلاق التجاري.	Recitations play from the source listed on the Sources page. Confirm publishing permission before a commercial release.
 quran.downloaded	منزّلة	Downloaded
 quran.deleteReciterDownloads	حذف تنزيلات هذا القارئ	Delete this reciter's downloads
 audio.previous	الآية السابقة	Previous ayah
@@ -102,7 +99,6 @@ worship.duas	الأدعية	Duas
 worship.tools	أدوات	Tools
 worship.tracking	المتابعة	Tracking
 worship.trackingPrivacy	المتابعة اختيارية وخاصة بك، ولا تُشارك ولا تُقارن بأحد.	Tracking is optional and private. It's never shared or compared with anyone.
-worship.reviewNotice	نصوص الأذكار منقولة من مصادرها المذكورة تحت كل ذكر، وتخضع لمراجعة شرعية قبل الإطلاق.	The adhkar texts are taken from the sources shown under each one and are under scholarly review before release.
 tasbeeh.title	المسبحة	Tasbeeh
 tasbeeh.phrase	الذكر	Phrase
 tasbeeh.target	الهدف	Target

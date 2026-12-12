@@ -87,8 +87,6 @@ settings.data	Data
 settings.worshipTracking	Catatan ibadah
 settings.iCloudSync	Sinkronisasi iCloud
 settings.iCloudSync.footer	Opsional. Menyinkronkan catatan Anda antarperangkat melalui akun iCloud Anda sendiri; kami tidak pernah melihatnya. Berlaku setelah aplikasi dibuka ulang.
-settings.diagnostics	Bagikan laporan crash
-settings.diagnostics.footer	Opsional. Mengirim laporan crash anonim dari Apple untuk memperbaiki aplikasi, tanpa lokasi atau catatan Anda.
 settings.yourData	Data Anda
 settings.export	Ekspor data saya
 settings.shareExport	Bagikan file ekspor

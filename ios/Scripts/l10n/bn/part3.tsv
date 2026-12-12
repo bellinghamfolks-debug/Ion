@@ -2,7 +2,6 @@ notifications.title	বিজ্ঞপ্তি
 notifications.denied	সেটিংসে এই অ্যাপের বিজ্ঞপ্তি বন্ধ আছে।
 notifications.openSettings	সেটিংস খুলুন
 notifications.prayers	নামাজ
-notifications.iosLimit	iOS সর্বোচ্চ ৬৪টি নির্ধারিত বিজ্ঞপ্তি অনুমোদন করে, তাই সামনের দিনগুলো নির্ধারিত হয় এবং অ্যাপ খুললেই হালনাগাদ হয়। বিজ্ঞপ্তির শব্দ ৩০ সেকেন্ডে সীমিত।
 notifications.worship	ইবাদত
 notifications.jumuah	জুমার স্মরণিকা
 notifications.kahf	জুমার দিনে সূরা কাহফ
@@ -16,10 +15,8 @@ notifications.suhoor	সেহরি
 notifications.taraweeh	তারাবিহ
 notifications.qadr	শেষ দশকের বিজোড় রাত
 notifications.minutes	%ld মিনিট
-notifications.pendingCount	এখন নির্ধারিত: %ld
 notifications.enabled	চালু
 notifications.sound	শব্দ
-notifications.soundFooter	বিজ্ঞপ্তিতে আজানের প্রথম ২৯ সেকেন্ড বাজে (iOS-এর সীমা); খুললে পুরো আজান বাজে। রেকর্ডিংগুলো Wikimedia Commons থেকে, মুক্ত লাইসেন্সে।
 notifications.preReminder	আগাম স্মরণিকা
 notif.adhan.title	%@ এর সময় হয়েছে
 notif.adhan.body	%@ · %@

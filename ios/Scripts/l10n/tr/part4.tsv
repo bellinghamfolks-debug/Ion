@@ -32,7 +32,6 @@ quran.nextSurah	Sonraki sure
 quran.previousPage	Önceki sayfa
 quran.nextPage	Sonraki sayfa
 quran.sajda	Secde
-quran.noTranslations	İndirilmiş meal ya da tefsir yok.
 quran.getTranslations	Meal ya da tefsir indir
 quran.quranEncCredit	Kaynak: QuranEnc.com · sürüm %@
 quran.text	Metin
@@ -47,8 +46,7 @@ quran.recitation	Tilavet
 quran.reciter	Kari
 quran.dailyGoal	Günlük hedef
 quran.pagesPerDay	Günde %ld sayfa
-quran.quranEncAbout	Mealler ve tefsirler QuranEnc.com'dan gelir ve değiştirilmeden indirilir.
-quran.quranEncTerms	QuranEnc koşullarına göre: yayıncı, kaynak ve sürüm belirtilir, metin değiştirilmez ve yeni sürüm çıktığında güncellenir.
+quran.quranEncAbout	Mealler ve tefsirler Kur'an-ı Kerim Ansiklopedisi'nden (QuranEnc.com).
 quran.installed	Yüklü
 quran.available	Mevcut
 quran.language	Dil
@@ -57,7 +55,6 @@ quran.update	Güncelle
 quran.downloadNamed	%@ indir
 quran.downloadFailed	%@ tam olarak indirilemedi; yarım kopya tutulmadı.
 quran.storageUsed	Kullanılan alan
-quran.reciterLicenseNote	Tilavetler Kaynaklar sayfasında belirtilen kaynaktan çalınır. Ticari yayından önce yayın iznini doğrulayın.
 quran.downloaded	İndirildi
 quran.deleteReciterDownloads	Bu karinin indirmelerini sil
 audio.previous	Önceki ayet
@@ -102,7 +99,6 @@ worship.duas	Dualar
 worship.tools	Araçlar
 worship.tracking	Takip
 worship.trackingPrivacy	Takip isteğe bağlı ve özeldir. Hiç kimseyle paylaşılmaz ya da karşılaştırılmaz.
-worship.reviewNotice	Zikir metinleri her birinin altında gösterilen kaynaklardan alınmıştır ve yayından önce ilmî incelemededir.
 tasbeeh.title	Tesbih
 tasbeeh.phrase	Zikir
 tasbeeh.target	Hedef

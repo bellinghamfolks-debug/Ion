@@ -87,8 +87,6 @@ settings.data	البيانات	Data
 settings.worshipTracking	متابعة العبادات	Worship tracking
 settings.iCloudSync	المزامنة عبر iCloud	iCloud sync
 settings.iCloudSync.footer	اختيارية. تُزامن سجلاتك بين أجهزتك عبر حسابك في iCloud، ولا نراها نحن. تُطبَّق بعد إعادة فتح التطبيق.	Optional. Syncs your logs across your devices through your own iCloud account; we never see them. Applies after reopening the app.
-settings.diagnostics	مشاركة تقارير الأعطال	Share crash reports
-settings.diagnostics.footer	اختيارية. ترسل تقارير أعطال مجهولة من Apple لتحسين التطبيق، دون موقعك أو سجلاتك.	Optional. Sends anonymous crash reports from Apple to improve the app, without your location or logs.
 settings.yourData	بياناتك	Your data
 settings.export	تصدير بياناتي	Export my data
 settings.shareExport	مشاركة ملف التصدير	Share export file

@@ -14,7 +14,7 @@ adhan.play	Namaz vaktinde ezanı çal
 adhan.voice	Ezan sesi
 adhan.fullInApp	Uygulama açıkken ezanın tamamı
 adhan.listen	Ezanı dinle
-adhan.footer	Beş vakit namazın her birinin bildiriminde ezan okunur. iOS bildirimde yaklaşık 30 saniyeye izin verir; bildirimi açtığınızda veya uygulama açıkken ezanın tamamı çalınır. Telefonun sessizde olmadığından emin olun.
+adhan.footer	Her namaz vakti girdiğinde ezan okunur; bildirimi açtığınızda veya uygulama açıkken ezanın tamamı çalınır. Telefonun sessizde olmadığından emin olun.
 settings.sounds	Uygulama sesleri (zikirler, kıble, namaz kaydı)
 misbaha.soundHint	Sesler telefonun sessiz anahtarına uyar; duyamıyorsanız sessiz modu kapatın.
 duas.home	Ev ve giyim

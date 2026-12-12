@@ -2,7 +2,6 @@ notifications.title	التنبيهات	Notifications
 notifications.denied	التنبيهات متوقفة لهذا التطبيق في إعدادات الجهاز.	Notifications are turned off for this app in Settings.
 notifications.openSettings	فتح الإعدادات	Open Settings
 notifications.prayers	الصلوات	Prayers
-notifications.iosLimit	يسمح iOS بـ 64 تنبيهًا مجدولًا كحد أقصى، لذلك نجدول الأيام القادمة ونحدّثها كلما فتحت التطبيق. صوت التنبيه لا يتجاوز 30 ثانية.	iOS allows at most 64 scheduled notifications, so the coming days are scheduled and refreshed whenever you open the app. Alert sounds are limited to 30 seconds.
 notifications.worship	العبادات	Worship
 notifications.jumuah	تذكير الجمعة	Friday reminder
 notifications.kahf	قراءة سورة الكهف يوم الجمعة	Surat al-Kahf on Friday
@@ -16,10 +15,8 @@ notifications.suhoor	السحور	Suhoor
 notifications.taraweeh	التراويح	Taraweeh
 notifications.qadr	ليالي الوتر في العشر الأواخر	Odd nights of the last ten
 notifications.minutes	%ld دقيقة	%ld min
-notifications.pendingCount	التنبيهات المجدولة حاليًا: %ld	Currently scheduled: %ld
 notifications.enabled	مفعّل	On
 notifications.sound	الصوت	Sound
-notifications.soundFooter	يُشغَّل في الإشعار أول ٢٩ ثانية من الأذان (حدّ من iOS)، ويُكمل الأذان كاملًا عند فتح الإشعار. التسجيلات حرة الترخيص من ويكيميديا كومنز.	The notification plays the first 29 seconds of the adhan (an iOS limit); opening it plays the whole adhan. The recordings are freely licensed, from Wikimedia Commons.
 notifications.preReminder	تذكير قبل الوقت	Reminder before
 notif.adhan.title	حان وقت صلاة %@	It's time for %@
 notif.adhan.body	%@ · %@	%@ · %@

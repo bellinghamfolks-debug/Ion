@@ -21,7 +21,7 @@
 "about.principles" = "مبادئنا";
 "about.title" = "عن التطبيق";
 "about.version" = "الإصدار %@";
-"adhan.footer" = "يُرفع الأذان في تنبيه كل صلاة من الصلوات الخمس. يسمح iOS بنحو ٣٠ ثانية في التنبيه، فإذا فتحت التنبيه أو كان التطبيق مفتوحًا أكمل التطبيق الأذان كاملًا. تأكّد من أن الجرس غير صامت.";
+"adhan.footer" = "يُرفع الأذان عند دخول وقت كل صلاة، ويُكمَل كاملًا إذا فتحت التنبيه أو كان التطبيق مفتوحًا. تأكّد أن الجهاز ليس على الوضع الصامت.";
 "adhan.forPrayer" = "أذان %@";
 "adhan.fullInApp" = "الأذان كاملًا إذا كان التطبيق مفتوحًا";
 "adhan.listen" = "استمع إلى الأذان";
@@ -401,7 +401,6 @@
 "notifications.denied" = "التنبيهات متوقفة لهذا التطبيق في إعدادات الجهاز.";
 "notifications.enabled" = "مفعّل";
 "notifications.eveningAdhkar" = "أذكار المساء";
-"notifications.iosLimit" = "يسمح iOS بـ 64 تنبيهًا مجدولًا كحد أقصى، لذلك نجدول الأيام القادمة ونحدّثها كلما فتحت التطبيق. صوت التنبيه لا يتجاوز 30 ثانية.";
 "notifications.jumuah" = "تذكير الجمعة";
 "notifications.kahf" = "قراءة سورة الكهف يوم الجمعة";
 "notifications.lastThird" = "الثلث الأخير من الليل";
@@ -409,14 +408,12 @@
 "notifications.mondayThursday" = "صيام الاثنين والخميس";
 "notifications.morningAdhkar" = "أذكار الصباح";
 "notifications.openSettings" = "فتح الإعدادات";
-"notifications.pendingCount" = "التنبيهات المجدولة حاليًا: %ld";
 "notifications.prayers" = "الصلوات";
 "notifications.preReminder" = "تذكير قبل الوقت";
 "notifications.qadr" = "ليالي الوتر في العشر الأواخر";
 "notifications.ramadan" = "رمضان";
 "notifications.recommendedFasts" = "الأيام المستحب صيامها";
 "notifications.sound" = "الصوت";
-"notifications.soundFooter" = "يُشغَّل في الإشعار أول ٢٩ ثانية من الأذان (حدّ من iOS)، ويُكمل الأذان كاملًا عند فتح الإشعار. التسجيلات حرة الترخيص من ويكيميديا كومنز.";
 "notifications.suhoor" = "السحور";
 "notifications.taraweeh" = "التراويح";
 "notifications.title" = "التنبيهات";
@@ -528,7 +525,6 @@
 "quran.nightMode" = "الوضع الليلي";
 "quran.noBookmarks" = "لا توجد علامات بعد. اضغط على أي آية لإضافة علامة.";
 "quran.noResults" = "لا توجد نتائج";
-"quran.noTranslations" = "لا توجد ترجمات أو تفاسير منزّلة.";
 "quran.noneForLanguage" = "لا توجد تراجم بهذه اللغة حاليًا. اختر لغة أخرى.";
 "quran.onlineCredit" = "من موسوعة القرآن الكريم QuranEnc.com، يُعرض عبر الإنترنت. نزّله ليعمل دون اتصال.";
 "quran.pageNumber" = "الصفحة %ld";
@@ -538,12 +534,10 @@
 "quran.positionDetail" = "%@ · الآية %ld · الصفحة %ld";
 "quran.previousPage" = "الصفحة السابقة";
 "quran.previousSurah" = "السورة السابقة";
-"quran.quranEncAbout" = "التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com) وتُنزَّل كما هي دون تعديل.";
+"quran.quranEncAbout" = "التراجم والتفاسير من موسوعة القرآن الكريم (QuranEnc.com).";
 "quran.quranEncCredit" = "المصدر: موسوعة القرآن الكريم QuranEnc.com · الإصدار %@";
-"quran.quranEncTerms" = "بحسب شروط QuranEnc: يُذكر الناشر والمصدر والإصدار، ولا يُعدَّل النص، ويُحدَّث عند صدور إصدار جديد.";
 "quran.recitation" = "التلاوة";
 "quran.reciter" = "القارئ";
-"quran.reciterLicenseNote" = "تُشغَّل التلاوة من المصدر المذكور في صفحة المصادر. تأكد من إذن النشر قبل الإطلاق التجاري.";
 "quran.repeatAyah" = "تكرار الآية للحفظ";
 "quran.resultsCount" = "%ld نتيجة";
 "quran.sajda" = "موضع سجدة";
@@ -615,8 +609,6 @@
 "settings.clock.system" = "حسب الجهاز";
 "settings.currentLocation" = "الموقع الحالي";
 "settings.data" = "البيانات";
-"settings.diagnostics" = "مشاركة تقارير الأعطال";
-"settings.diagnostics.footer" = "اختيارية. ترسل تقارير أعطال مجهولة من Apple لتحسين التطبيق، دون موقعك أو سجلاتك.";
 "settings.display" = "العرض";
 "settings.erase" = "حذف كل بياناتي";
 "settings.erase.action" = "حذف نهائي";
@@ -658,14 +650,14 @@
 "settings.useCurrentLocation" = "استخدام موقعي الحالي";
 "settings.worshipTracking" = "متابعة العبادات";
 "settings.yourData" = "بياناتك";
-"sound.adhan.andrewler" = "أذان (تسجيل حر ٢)";
+"sound.adhan.andrewler" = "أذان (٢)";
 "sound.adhan.azeez" = "أذان — عاقب عزيز";
-"sound.adhan.beautiful" = "أذان (تسجيل حر ١)";
+"sound.adhan.beautiful" = "أذان (١)";
 "sound.chime" = "نغمة محراب";
 "sound.silent" = "بدون صوت";
 "sound.system" = "نغمة النظام";
 "source.prefix" = "المصدر:";
-"sources.adhan.detail" = "ويكيميديا كومنز: «Beautiful adhan» (Adam-synagda، CC0)، و«The Adhan» بصوت عاقب عزيز (CC0)، و«Azan» (Andrewler، CC BY-SA 4.0). قُصّت ووُحّد مستوى صوتها؛ ونسخة Andrewler المعدّلة متاحة بنفس الترخيص.";
+"sources.adhan.detail" = "تسجيلات أذان حرّة من ويكيميديا كومنز: Adam-synagda، وعاقب عزيز، وAndrewler.";
 "sources.adhan.name" = "تسجيلات الأذان";
 "sources.adhkar.detail" = "من حصن المسلم وكتب السنة، مع ذكر المرجع تحت كل ذكر.";
 "sources.adhkar.name" = "الأذكار والأدعية";
@@ -684,7 +676,7 @@
 "sources.recitations.detail" = "ملفات صوتية لكل آية من مصدرها المذكور لكل قارئ.";
 "sources.recitations.name" = "التلاوات";
 "sources.reportError" = "الإبلاغ عن خطأ في المحتوى";
-"sources.title" = "المصادر والتراخيص";
+"sources.title" = "المصادر";
 "sources.translations.detail" = "موسوعة القرآن الكريم، مع ذكر الناشر والإصدار لكل ترجمة.";
 "sources.translations.name" = "التراجم والتفاسير: QuranEnc.com";
 "sources.versionRetrieved" = "الإصدار %@ · جُلب في %@";
@@ -778,7 +770,6 @@
 "worship.adhkar" = "الأذكار";
 "worship.duas" = "الأدعية";
 "worship.itemsCount" = "%ld أذكار";
-"worship.reviewNotice" = "نصوص الأذكار منقولة من مصادرها المذكورة تحت كل ذكر، وتخضع لمراجعة شرعية قبل الإطلاق.";
 "worship.tools" = "أدوات";
 "worship.tracking" = "المتابعة";
 "worship.trackingPrivacy" = "المتابعة اختيارية وخاصة بك، ولا تُشارك ولا تُقارن بأحد.";

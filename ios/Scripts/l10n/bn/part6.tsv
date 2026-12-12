@@ -73,15 +73,15 @@ duas.mosque	মসজিদে প্রবেশ ও বের হওয়া
 duas.nature	বৃষ্টির সময়
 duas.travel	সফর
 duas.fasting	রোজা
-sound.adhan.beautiful	আজান (মুক্ত রেকর্ডিং ১)
+sound.adhan.beautiful	আজান (১)
 sound.adhan.azeez	আজান — আকিব আজিজ
-sound.adhan.andrewler	আজান (মুক্ত রেকর্ডিং ২)
+sound.adhan.andrewler	আজান (২)
 adhan.nowPlaying	আজান বাজছে
 adhan.forPrayer	%@ এর আজান
 adhan.title	আজান
 adhan.stop	আজান থামান
 sources.adhan.name	আজানের রেকর্ডিং
-sources.adhan.detail	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), আকিব আজিজের “The Adhan” (CC0) এবং “Azan” (Andrewler, CC BY-SA 4.0)। ছাঁটা ও শব্দমাত্রা সমান করা; অভিযোজিত Andrewler রেকর্ডিং একই লাইসেন্সে শেয়ার করা।
+sources.adhan.detail	উইকিমিডিয়া কমন্স থেকে মুক্ত আজান রেকর্ডিং: Adam-synagda, আকিব আজিজ ও Andrewler।
 settings.privacy	গোপনীয়তা
 settings.analytics	বেনামি পরিসংখ্যান শেয়ার করুন
 settings.analytics.footer	ফিচারের ব্যবহার, সংস্করণ ও ডিভাইস নিয়ে দৈনিক বেনামি সারসংক্ষেপ; আপনার অবস্থান বা আপনি যা পড়েন বা লেখেন তা ছাড়া। এটি ডেভেলপারকে অ্যাপ উন্নত করতে সাহায্য করে এবং ক্র্যাশ রিপোর্ট পাঠায়। যেকোনো সময় বন্ধ করুন।

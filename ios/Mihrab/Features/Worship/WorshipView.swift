@@ -62,10 +62,6 @@ struct WorshipView: View {
                         Text("worship.trackingPrivacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     }
                 }
-                if model.repository.adhkar.reviewStatus != "approved" {
-                    Text("worship.reviewNotice").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                }
             }
             .padding()
         }

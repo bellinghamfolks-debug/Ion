@@ -32,7 +32,6 @@ quran.nextSurah	سورهٔ بعد
 quran.previousPage	صفحهٔ قبل
 quran.nextPage	صفحهٔ بعد
 quran.sajda	سجده
-quran.noTranslations	هیچ ترجمه یا تفسیری دریافت نشده است.
 quran.getTranslations	دریافت ترجمه یا تفسیر
 quran.quranEncCredit	منبع: QuranEnc.com · نسخهٔ %@
 quran.text	متن
@@ -47,8 +46,7 @@ quran.recitation	تلاوت
 quran.reciter	قاری
 quran.dailyGoal	هدف روزانه
 quran.pagesPerDay	روزی %ld صفحه
-quran.quranEncAbout	ترجمه‌ها و تفسیرها از QuranEnc.com هستند و بی‌تغییر دریافت می‌شوند.
-quran.quranEncTerms	طبق شرایط QuranEnc: ناشر، منبع و نسخه ذکر می‌شود، متن تغییر نمی‌کند و با انتشار نسخهٔ تازه به‌روز می‌شود.
+quran.quranEncAbout	ترجمه‌ها و تفسیرها از دانشنامهٔ قرآن کریم (QuranEnc.com).
 quran.installed	نصب‌شده
 quran.available	موجود
 quran.language	زبان
@@ -57,7 +55,6 @@ quran.update	به‌روزرسانی
 quran.downloadNamed	دریافت %@
 quran.downloadFailed	%@ به‌طور کامل دریافت نشد؛ هیچ نسخهٔ ناقصی نگه داشته نشد.
 quran.storageUsed	فضای استفاده‌شده
-quran.reciterLicenseNote	تلاوت‌ها از منبع ذکرشده در صفحهٔ منابع پخش می‌شوند. پیش از انتشار تجاری، اجازهٔ نشر را بررسی کنید.
 quran.downloaded	دریافت‌شده
 quran.deleteReciterDownloads	حذف دریافت‌های این قاری
 audio.previous	آیهٔ قبل
@@ -102,7 +99,6 @@ worship.duas	دعاها
 worship.tools	ابزارها
 worship.tracking	ثبت
 worship.trackingPrivacy	ثبت اختیاری و خصوصی است. هرگز با کسی به اشتراک گذاشته یا مقایسه نمی‌شود.
-worship.reviewNotice	متن اذکار از منابعی که زیر هر کدام آمده گرفته شده و پیش از انتشار در حال بازبینی علمی است.
 tasbeeh.title	تسبیح
 tasbeeh.phrase	ذکر
 tasbeeh.target	هدف

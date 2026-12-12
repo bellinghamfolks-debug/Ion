@@ -21,7 +21,7 @@
 "about.principles" = "Prinsip kami";
 "about.title" = "Tentang Mihrab";
 "about.version" = "Versi %@";
-"adhan.footer" = "Azan terdengar pada pemberitahuan setiap salat lima waktu. iOS mengizinkan sekitar 30 detik dalam pemberitahuan; saat Anda membuka pemberitahuan atau aplikasi sedang terbuka, aplikasi memutar azan lengkap. Pastikan ponsel tidak dalam mode senyap.";
+"adhan.footer" = "Azan terdengar saat waktu setiap salat masuk, dan diputar lengkap saat Anda membuka pemberitahuan atau aplikasi sedang terbuka. Pastikan ponsel tidak dalam mode senyap.";
 "adhan.forPrayer" = "Azan %@";
 "adhan.fullInApp" = "Azan lengkap saat aplikasi terbuka";
 "adhan.listen" = "Dengarkan azan";
@@ -401,7 +401,6 @@
 "notifications.denied" = "Notifikasi untuk aplikasi ini dimatikan di Pengaturan.";
 "notifications.enabled" = "Aktif";
 "notifications.eveningAdhkar" = "Zikir petang";
-"notifications.iosLimit" = "iOS mengizinkan paling banyak 64 notifikasi terjadwal, jadi hari-hari mendatang dijadwalkan dan diperbarui setiap kali Anda membuka aplikasi. Suara pengingat dibatasi 30 detik.";
 "notifications.jumuah" = "Pengingat Jumat";
 "notifications.kahf" = "Surah Al-Kahf pada hari Jumat";
 "notifications.lastThird" = "Sepertiga malam terakhir";
@@ -409,14 +408,12 @@
 "notifications.mondayThursday" = "Puasa Senin dan Kamis";
 "notifications.morningAdhkar" = "Zikir pagi";
 "notifications.openSettings" = "Buka Pengaturan";
-"notifications.pendingCount" = "Terjadwal saat ini: %ld";
 "notifications.prayers" = "Salat";
 "notifications.preReminder" = "Pengingat sebelumnya";
 "notifications.qadr" = "Malam ganjil sepuluh terakhir";
 "notifications.ramadan" = "Ramadan";
 "notifications.recommendedFasts" = "Hari puasa sunah";
 "notifications.sound" = "Suara";
-"notifications.soundFooter" = "Notifikasi memutar 29 detik pertama azan (batas iOS); membukanya memutar azan lengkap. Rekamannya berlisensi bebas dari Wikimedia Commons.";
 "notifications.suhoor" = "Sahur";
 "notifications.taraweeh" = "Tarawih";
 "notifications.title" = "Notifikasi";
@@ -528,7 +525,6 @@
 "quran.nightMode" = "Mode malam";
 "quran.noBookmarks" = "Belum ada penanda. Ketuk ayat mana pun untuk menambahkannya.";
 "quran.noResults" = "Tidak ada hasil";
-"quran.noTranslations" = "Belum ada terjemahan atau tafsir yang diunduh.";
 "quran.noneForLanguage" = "Belum ada terjemahan dalam bahasa ini. Pilih bahasa lain.";
 "quran.onlineCredit" = "Dari QuranEnc.com, ditampilkan daring. Unduh untuk dipakai tanpa internet.";
 "quran.pageNumber" = "Halaman %ld";
@@ -538,12 +534,10 @@
 "quran.positionDetail" = "%@ · Ayat %ld · Halaman %ld";
 "quran.previousPage" = "Halaman sebelumnya";
 "quran.previousSurah" = "Surah sebelumnya";
-"quran.quranEncAbout" = "Terjemahan dan tafsir berasal dari QuranEnc.com dan diunduh tanpa perubahan.";
+"quran.quranEncAbout" = "Terjemahan dan tafsir dari Ensiklopedia Al-Quran (QuranEnc.com).";
 "quran.quranEncCredit" = "Sumber: QuranEnc.com · versi %@";
-"quran.quranEncTerms" = "Sesuai ketentuan QuranEnc: penerbit, sumber, dan versi disebutkan, teks tidak diubah, dan diperbarui saat versi baru dirilis.";
 "quran.recitation" = "Murotal";
 "quran.reciter" = "Qari";
-"quran.reciterLicenseNote" = "Murotal diputar dari sumber yang tercantum di halaman Sumber. Pastikan izin publikasi sebelum rilis komersial.";
 "quran.repeatAyah" = "Ulangi ayat untuk menghafal";
 "quran.resultsCount" = "%ld hasil";
 "quran.sajda" = "Sajdah";
@@ -615,8 +609,6 @@
 "settings.clock.system" = "Pengaturan perangkat";
 "settings.currentLocation" = "Lokasi saat ini";
 "settings.data" = "Data";
-"settings.diagnostics" = "Bagikan laporan crash";
-"settings.diagnostics.footer" = "Opsional. Mengirim laporan crash anonim dari Apple untuk memperbaiki aplikasi, tanpa lokasi atau catatan Anda.";
 "settings.display" = "Tampilan";
 "settings.erase" = "Hapus semua data saya";
 "settings.erase.action" = "Hapus permanen";
@@ -658,14 +650,14 @@
 "settings.useCurrentLocation" = "Gunakan lokasi saya saat ini";
 "settings.worshipTracking" = "Catatan ibadah";
 "settings.yourData" = "Data Anda";
-"sound.adhan.andrewler" = "Azan (rekaman bebas 2)";
+"sound.adhan.andrewler" = "Azan (2)";
 "sound.adhan.azeez" = "Azan — Aaqib Azeez";
-"sound.adhan.beautiful" = "Azan (rekaman bebas 1)";
+"sound.adhan.beautiful" = "Azan (1)";
 "sound.chime" = "Lonceng Mihrab";
 "sound.silent" = "Senyap";
 "sound.system" = "Suara sistem";
 "source.prefix" = "Sumber:";
-"sources.adhan.detail" = "Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), “The Adhan” oleh Aaqib Azeez (CC0), dan “Azan” (Andrewler, CC BY-SA 4.0). Dipotong dan dinormalkan kenyaringannya; rekaman Andrewler yang diadaptasi dibagikan dengan lisensi yang sama.";
+"sources.adhan.detail" = "Rekaman azan bebas dari Wikimedia Commons: Adam-synagda, Aaqib Azeez, dan Andrewler.";
 "sources.adhan.name" = "Rekaman azan";
 "sources.adhkar.detail" = "Dari Hisnul Muslim dan kitab-kitab hadis, dengan rujukan di bawah masing-masing.";
 "sources.adhkar.name" = "Zikir dan doa";
@@ -684,7 +676,7 @@
 "sources.recitations.detail" = "Audio per ayat dari sumber yang tercantum untuk setiap qari.";
 "sources.recitations.name" = "Murotal";
 "sources.reportError" = "Laporkan kesalahan konten";
-"sources.title" = "Sumber dan lisensi";
+"sources.title" = "Sumber";
 "sources.translations.detail" = "Ensiklopedia Al-Qur'an Al-Karim, dengan penerbit dan versi tiap terjemahan.";
 "sources.translations.name" = "Terjemahan dan tafsir: QuranEnc.com";
 "sources.versionRetrieved" = "Versi %@ · diambil %@";
@@ -778,7 +770,6 @@
 "worship.adhkar" = "Zikir";
 "worship.duas" = "Doa";
 "worship.itemsCount" = "%ld zikir";
-"worship.reviewNotice" = "Teks zikir diambil dari sumber yang tercantum di bawah masing-masing dan sedang ditinjau ulama sebelum rilis.";
 "worship.tools" = "Alat";
 "worship.tracking" = "Catatan";
 "worship.trackingPrivacy" = "Pencatatan bersifat opsional dan pribadi. Tidak pernah dibagikan atau dibandingkan dengan siapa pun.";

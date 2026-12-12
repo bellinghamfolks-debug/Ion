@@ -87,8 +87,6 @@ settings.data	ڈیٹا
 settings.worshipTracking	عبادات کا ریکارڈ
 settings.iCloudSync	iCloud ہم آہنگی
 settings.iCloudSync.footer	اختیاری۔ آپ کے اپنے iCloud اکاؤنٹ کے ذریعے آپ کے ریکارڈ آپ کے آلات میں ہم آہنگ ہوتے ہیں؛ ہم انہیں کبھی نہیں دیکھتے۔ ایپ دوبارہ کھولنے کے بعد لاگو ہوگا۔
-settings.diagnostics	کریش رپورٹس شیئر کریں
-settings.diagnostics.footer	اختیاری۔ ایپ بہتر بنانے کے لیے Apple کی گمنام کریش رپورٹس بھیجتا ہے، آپ کے مقام یا ریکارڈ کے بغیر۔
 settings.yourData	آپ کا ڈیٹا
 settings.export	میرا ڈیٹا برآمد کریں
 settings.shareExport	برآمد شدہ فائل شیئر کریں

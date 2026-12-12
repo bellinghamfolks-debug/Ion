@@ -73,15 +73,15 @@ duas.mosque	Camiye giriş ve çıkış
 duas.nature	Yağmur yağarken
 duas.travel	Yolculuk
 duas.fasting	Oruç
-sound.adhan.beautiful	Ezan (özgür kayıt 1)
+sound.adhan.beautiful	Ezan (1)
 sound.adhan.azeez	Ezan — Aaqib Azeez
-sound.adhan.andrewler	Ezan (özgür kayıt 2)
+sound.adhan.andrewler	Ezan (2)
 adhan.nowPlaying	Ezan okunuyor
 adhan.forPrayer	%@ ezanı
 adhan.title	Ezan
 adhan.stop	Ezanı durdur
 sources.adhan.name	Ezan kayıtları
-sources.adhan.detail	Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), Aaqib Azeez'in “The Adhan” kaydı (CC0) ve “Azan” (Andrewler, CC BY-SA 4.0). Kırpıldı ve ses seviyesi eşitlendi; uyarlanmış Andrewler kaydı aynı lisansla paylaşılır.
+sources.adhan.detail	Wikimedia Commons'tan serbest ezan kayıtları: Adam-synagda, Aaqib Azeez ve Andrewler.
 settings.privacy	Gizlilik
 settings.analytics	Anonim istatistik paylaş
 settings.analytics.footer	Özellik kullanımı, sürüm ve cihaz hakkında günlük anonim bir özet; konumunuz ya da okuduğunuz veya yazdığınız hiçbir şey olmadan. Geliştiricinin uygulamayı iyileştirmesine yardım eder ve çökme raporlarını gönderir. İstediğiniz zaman kapatın.

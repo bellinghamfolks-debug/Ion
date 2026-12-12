@@ -30,7 +30,7 @@ help.q5.a	نعم. المواقيت والقبلة والمصحف والأذكا�
 help.q6	أين تُحفظ بياناتي؟	Where is my data stored?
 help.q6.a	على جهازك فقط، ومع iCloud الخاص بك إن فعّلت المزامنة. لا نبيع البيانات ولا نتتبعك.	Only on your device, and in your own iCloud if you turn on sync. Nothing is sold and you aren't tracked.
 more.version	الإصدار	Version
-sources.title	المصادر والتراخيص	Sources and licenses
+sources.title	المصادر	Sources
 sources.intro	كل نص ديني في التطبيق منقول من مصدر معلن، دون تأليف أو تعديل.	Every religious text in the app comes from a named source, without being written or altered by us.
 sources.database	قاعدة المحتوى	Content database
 sources.versionRetrieved	الإصدار %@ · جُلب في %@	Version %@ · retrieved %@

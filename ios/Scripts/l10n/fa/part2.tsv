@@ -87,8 +87,6 @@ settings.data	داده‌ها
 settings.worshipTracking	ثبت عبادات
 settings.iCloudSync	همگام‌سازی iCloud
 settings.iCloudSync.footer	اختیاری. سوابق شما را از طریق حساب iCloud خودتان میان دستگاه‌هایتان همگام می‌کند؛ ما هرگز آن‌ها را نمی‌بینیم. پس از باز کردن دوبارهٔ برنامه اعمال می‌شود.
-settings.diagnostics	اشتراک گزارش‌های خرابی
-settings.diagnostics.footer	اختیاری. گزارش‌های ناشناس خرابی از Apple را برای بهبود برنامه می‌فرستد، بدون موقعیت یا سوابق شما.
 settings.yourData	داده‌های شما
 settings.export	خروجی گرفتن از داده‌هایم
 settings.shareExport	اشتراک فایل خروجی

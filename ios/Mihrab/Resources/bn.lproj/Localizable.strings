@@ -21,7 +21,7 @@
 "about.principles" = "আমাদের নীতি";
 "about.title" = "মিহরাব সম্পর্কে";
 "about.version" = "সংস্করণ %@";
-"adhan.footer" = "পাঁচ ওয়াক্ত নামাজের প্রতিটির বিজ্ঞপ্তিতে আজান বাজে। iOS বিজ্ঞপ্তিতে প্রায় ৩০ সেকেন্ড অনুমতি দেয়; বিজ্ঞপ্তি খুললে বা অ্যাপ খোলা থাকলে অ্যাপ পূর্ণ আজান বাজায়। ফোন যেন নীরব না থাকে তা নিশ্চিত করুন।";
+"adhan.footer" = "প্রতিটি নামাজের সময় শুরু হলে আজান বাজে, আর বিজ্ঞপ্তি খুললে বা অ্যাপ খোলা থাকলে পূর্ণ আজান বাজে। ফোন যেন নীরব না থাকে তা নিশ্চিত করুন।";
 "adhan.forPrayer" = "%@ এর আজান";
 "adhan.fullInApp" = "অ্যাপ খোলা থাকলে পূর্ণ আজান";
 "adhan.listen" = "আজান শুনুন";
@@ -401,7 +401,6 @@
 "notifications.denied" = "সেটিংসে এই অ্যাপের বিজ্ঞপ্তি বন্ধ আছে।";
 "notifications.enabled" = "চালু";
 "notifications.eveningAdhkar" = "সন্ধ্যার জিকির";
-"notifications.iosLimit" = "iOS সর্বোচ্চ ৬৪টি নির্ধারিত বিজ্ঞপ্তি অনুমোদন করে, তাই সামনের দিনগুলো নির্ধারিত হয় এবং অ্যাপ খুললেই হালনাগাদ হয়। বিজ্ঞপ্তির শব্দ ৩০ সেকেন্ডে সীমিত।";
 "notifications.jumuah" = "জুমার স্মরণিকা";
 "notifications.kahf" = "জুমার দিনে সূরা কাহফ";
 "notifications.lastThird" = "রাতের শেষ তৃতীয়াংশ";
@@ -409,14 +408,12 @@
 "notifications.mondayThursday" = "সোম ও বৃহস্পতিবারের রোজা";
 "notifications.morningAdhkar" = "সকালের জিকির";
 "notifications.openSettings" = "সেটিংস খুলুন";
-"notifications.pendingCount" = "এখন নির্ধারিত: %ld";
 "notifications.prayers" = "নামাজ";
 "notifications.preReminder" = "আগাম স্মরণিকা";
 "notifications.qadr" = "শেষ দশকের বিজোড় রাত";
 "notifications.ramadan" = "রমজান";
 "notifications.recommendedFasts" = "মুস্তাহাব রোজার দিন";
 "notifications.sound" = "শব্দ";
-"notifications.soundFooter" = "বিজ্ঞপ্তিতে আজানের প্রথম ২৯ সেকেন্ড বাজে (iOS-এর সীমা); খুললে পুরো আজান বাজে। রেকর্ডিংগুলো Wikimedia Commons থেকে, মুক্ত লাইসেন্সে।";
 "notifications.suhoor" = "সেহরি";
 "notifications.taraweeh" = "তারাবিহ";
 "notifications.title" = "বিজ্ঞপ্তি";
@@ -528,7 +525,6 @@
 "quran.nightMode" = "রাত্রি মোড";
 "quran.noBookmarks" = "এখনো কোনো বুকমার্ক নেই। যোগ করতে যেকোনো আয়াতে ট্যাপ করুন।";
 "quran.noResults" = "কোনো ফল নেই";
-"quran.noTranslations" = "কোনো অনুবাদ বা তাফসির ডাউনলোড হয়নি।";
 "quran.noneForLanguage" = "এই ভাষায় এখন কোনো অনুবাদ নেই। অন্য ভাষা বেছে নিন।";
 "quran.onlineCredit" = "QuranEnc.com থেকে, অনলাইনে দেখানো হচ্ছে। অফলাইনে ব্যবহারের জন্য ডাউনলোড করুন।";
 "quran.pageNumber" = "পৃষ্ঠা %ld";
@@ -538,12 +534,10 @@
 "quran.positionDetail" = "%@ · আয়াত %ld · পৃষ্ঠা %ld";
 "quran.previousPage" = "আগের পৃষ্ঠা";
 "quran.previousSurah" = "আগের সূরা";
-"quran.quranEncAbout" = "অনুবাদ ও তাফসির QuranEnc.com থেকে নেওয়া এবং কোনো পরিবর্তন ছাড়াই ডাউনলোড হয়।";
+"quran.quranEncAbout" = "অনুবাদ ও তাফসির কুরআন কারিম বিশ্বকোষ (QuranEnc.com) থেকে।";
 "quran.quranEncCredit" = "উৎস: QuranEnc.com · সংস্করণ %@";
-"quran.quranEncTerms" = "QuranEnc-এর শর্ত অনুযায়ী: প্রকাশক, উৎস ও সংস্করণ উল্লেখ করা হয়, পাঠ পরিবর্তন করা হয় না, এবং নতুন সংস্করণ এলে হালনাগাদ হয়।";
 "quran.recitation" = "তিলাওয়াত";
 "quran.reciter" = "কারী";
-"quran.reciterLicenseNote" = "তিলাওয়াত উৎস পৃষ্ঠায় উল্লিখিত উৎস থেকে বাজে। বাণিজ্যিক প্রকাশের আগে অনুমতি নিশ্চিত করুন।";
 "quran.repeatAyah" = "মুখস্থের জন্য আয়াত পুনরাবৃত্তি";
 "quran.resultsCount" = "%ld টি ফল";
 "quran.sajda" = "সিজদা";
@@ -615,8 +609,6 @@
 "settings.clock.system" = "ডিভাইসের সেটিং";
 "settings.currentLocation" = "বর্তমান অবস্থান";
 "settings.data" = "তথ্য";
-"settings.diagnostics" = "ক্র্যাশ রিপোর্ট শেয়ার করুন";
-"settings.diagnostics.footer" = "ঐচ্ছিক। অ্যাপ উন্নত করতে Apple-এর বেনামি ক্র্যাশ রিপোর্ট পাঠায়, আপনার অবস্থান বা রেকর্ড ছাড়াই।";
 "settings.display" = "প্রদর্শন";
 "settings.erase" = "আমার সব তথ্য মুছুন";
 "settings.erase.action" = "স্থায়ীভাবে মুছুন";
@@ -658,14 +650,14 @@
 "settings.useCurrentLocation" = "আমার বর্তমান অবস্থান ব্যবহার করুন";
 "settings.worshipTracking" = "ইবাদতের হিসাব";
 "settings.yourData" = "আপনার তথ্য";
-"sound.adhan.andrewler" = "আজান (মুক্ত রেকর্ডিং ২)";
+"sound.adhan.andrewler" = "আজান (২)";
 "sound.adhan.azeez" = "আজান — আকিব আজিজ";
-"sound.adhan.beautiful" = "আজান (মুক্ত রেকর্ডিং ১)";
+"sound.adhan.beautiful" = "আজান (১)";
 "sound.chime" = "মিহরাব ঘণ্টাধ্বনি";
 "sound.silent" = "নীরব";
 "sound.system" = "সিস্টেম শব্দ";
 "source.prefix" = "উৎস:";
-"sources.adhan.detail" = "Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), আকিব আজিজের “The Adhan” (CC0) এবং “Azan” (Andrewler, CC BY-SA 4.0)। ছাঁটা ও শব্দমাত্রা সমান করা; অভিযোজিত Andrewler রেকর্ডিং একই লাইসেন্সে শেয়ার করা।";
+"sources.adhan.detail" = "উইকিমিডিয়া কমন্স থেকে মুক্ত আজান রেকর্ডিং: Adam-synagda, আকিব আজিজ ও Andrewler।";
 "sources.adhan.name" = "আজানের রেকর্ডিং";
 "sources.adhkar.detail" = "হিসনুল মুসলিম ও হাদিসগ্রন্থ থেকে, প্রতিটির নিচে সূত্রসহ।";
 "sources.adhkar.name" = "জিকির ও দোয়া";
@@ -684,7 +676,7 @@
 "sources.recitations.detail" = "প্রতিটি কারীর জন্য উল্লিখিত উৎস থেকে আয়াতভিত্তিক অডিও।";
 "sources.recitations.name" = "তিলাওয়াত";
 "sources.reportError" = "বিষয়বস্তুর ভুল জানান";
-"sources.title" = "উৎস ও লাইসেন্স";
+"sources.title" = "সূত্র";
 "sources.translations.detail" = "আল-কুরআনুল কারিম বিশ্বকোষ, প্রতিটি অনুবাদের প্রকাশক ও সংস্করণসহ।";
 "sources.translations.name" = "অনুবাদ ও তাফসির: QuranEnc.com";
 "sources.versionRetrieved" = "সংস্করণ %@ · সংগৃহীত %@";
@@ -778,7 +770,6 @@
 "worship.adhkar" = "জিকির";
 "worship.duas" = "দোয়া";
 "worship.itemsCount" = "%ld জিকির";
-"worship.reviewNotice" = "জিকিরের পাঠগুলো প্রত্যেকটির নিচে দেখানো উৎস থেকে নেওয়া এবং প্রকাশের আগে আলেমদের পর্যালোচনায় আছে।";
 "worship.tools" = "সরঞ্জাম";
 "worship.tracking" = "হিসাব";
 "worship.trackingPrivacy" = "হিসাব রাখা ঐচ্ছিক ও ব্যক্তিগত। এটি কখনো কারও সঙ্গে শেয়ার বা তুলনা করা হয় না।";

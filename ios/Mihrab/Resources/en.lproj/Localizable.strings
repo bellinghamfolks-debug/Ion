@@ -21,7 +21,7 @@
 "about.principles" = "Our principles";
 "about.title" = "About Mihrab";
 "about.version" = "Version %@";
-"adhan.footer" = "The adhan sounds in the alert for each of the five prayers. iOS allows about 30 seconds in an alert; when you open the alert or the app is open, the app plays the whole adhan. Make sure the ringer is not silenced.";
+"adhan.footer" = "The adhan sounds when each prayer time begins, and plays in full when you open the alert or the app is open. Make sure silent mode is off.";
 "adhan.forPrayer" = "%@ adhan";
 "adhan.fullInApp" = "Full adhan when the app is open";
 "adhan.listen" = "Listen to the adhan";
@@ -401,7 +401,6 @@
 "notifications.denied" = "Notifications are turned off for this app in Settings.";
 "notifications.enabled" = "On";
 "notifications.eveningAdhkar" = "Evening adhkar";
-"notifications.iosLimit" = "iOS allows at most 64 scheduled notifications, so the coming days are scheduled and refreshed whenever you open the app. Alert sounds are limited to 30 seconds.";
 "notifications.jumuah" = "Friday reminder";
 "notifications.kahf" = "Surat al-Kahf on Friday";
 "notifications.lastThird" = "Last third of the night";
@@ -409,14 +408,12 @@
 "notifications.mondayThursday" = "Monday and Thursday fasts";
 "notifications.morningAdhkar" = "Morning adhkar";
 "notifications.openSettings" = "Open Settings";
-"notifications.pendingCount" = "Currently scheduled: %ld";
 "notifications.prayers" = "Prayers";
 "notifications.preReminder" = "Reminder before";
 "notifications.qadr" = "Odd nights of the last ten";
 "notifications.ramadan" = "Ramadan";
 "notifications.recommendedFasts" = "Recommended fasting days";
 "notifications.sound" = "Sound";
-"notifications.soundFooter" = "The notification plays the first 29 seconds of the adhan (an iOS limit); opening it plays the whole adhan. The recordings are freely licensed, from Wikimedia Commons.";
 "notifications.suhoor" = "Suhoor";
 "notifications.taraweeh" = "Taraweeh";
 "notifications.title" = "Notifications";
@@ -528,7 +525,6 @@
 "quran.nightMode" = "Night mode";
 "quran.noBookmarks" = "No bookmarks yet. Tap any ayah to add one.";
 "quran.noResults" = "No results";
-"quran.noTranslations" = "No translations or tafsir downloaded.";
 "quran.noneForLanguage" = "No translations in this language right now. Choose another language.";
 "quran.onlineCredit" = "From QuranEnc.com, shown online. Download it to use offline.";
 "quran.pageNumber" = "Page %ld";
@@ -538,12 +534,10 @@
 "quran.positionDetail" = "%@ · Ayah %ld · Page %ld";
 "quran.previousPage" = "Previous page";
 "quran.previousSurah" = "Previous surah";
-"quran.quranEncAbout" = "Translations and tafsir come from QuranEnc.com and are downloaded unmodified.";
+"quran.quranEncAbout" = "Translations and tafsir from the Noble Quran Encyclopedia (QuranEnc.com).";
 "quran.quranEncCredit" = "Source: QuranEnc.com · version %@";
-"quran.quranEncTerms" = "Per QuranEnc's terms: the publisher, source and version are credited, the text isn't modified, and it's updated when a new version is released.";
 "quran.recitation" = "Recitation";
 "quran.reciter" = "Reciter";
-"quran.reciterLicenseNote" = "Recitations play from the source listed on the Sources page. Confirm publishing permission before a commercial release.";
 "quran.repeatAyah" = "Repeat ayah to memorize";
 "quran.resultsCount" = "%ld results";
 "quran.sajda" = "Prostration";
@@ -615,8 +609,6 @@
 "settings.clock.system" = "Device setting";
 "settings.currentLocation" = "Current location";
 "settings.data" = "Data";
-"settings.diagnostics" = "Share crash reports";
-"settings.diagnostics.footer" = "Optional. Sends anonymous crash reports from Apple to improve the app, without your location or logs.";
 "settings.display" = "Display";
 "settings.erase" = "Delete all my data";
 "settings.erase.action" = "Delete permanently";
@@ -658,14 +650,14 @@
 "settings.useCurrentLocation" = "Use my current location";
 "settings.worshipTracking" = "Worship tracking";
 "settings.yourData" = "Your data";
-"sound.adhan.andrewler" = "Adhan (free recording 2)";
+"sound.adhan.andrewler" = "Adhan (2)";
 "sound.adhan.azeez" = "Adhan — Aaqib Azeez";
-"sound.adhan.beautiful" = "Adhan (free recording 1)";
+"sound.adhan.beautiful" = "Adhan (1)";
 "sound.chime" = "Mihrab chime";
 "sound.silent" = "Silent";
 "sound.system" = "System sound";
 "source.prefix" = "Source:";
-"sources.adhan.detail" = "Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), “The Adhan” by Aaqib Azeez (CC0) and “Azan” (Andrewler, CC BY-SA 4.0). Trimmed and loudness-normalised; the adapted Andrewler recording is shared under the same licence.";
+"sources.adhan.detail" = "Free adhan recordings from Wikimedia Commons: Adam-synagda, Aaqib Azeez and Andrewler.";
 "sources.adhan.name" = "Adhan recordings";
 "sources.adhkar.detail" = "From Hisn al-Muslim and the hadith collections, with the reference under each one.";
 "sources.adhkar.name" = "Adhkar and duas";
@@ -684,7 +676,7 @@
 "sources.recitations.detail" = "Per-ayah audio from the source listed for each reciter.";
 "sources.recitations.name" = "Recitations";
 "sources.reportError" = "Report a content error";
-"sources.title" = "Sources and licenses";
+"sources.title" = "Sources";
 "sources.translations.detail" = "The Noble Quran Encyclopedia, with the publisher and version of each translation.";
 "sources.translations.name" = "Translations and tafsir: QuranEnc.com";
 "sources.versionRetrieved" = "Version %@ · retrieved %@";
@@ -778,7 +770,6 @@
 "worship.adhkar" = "Adhkar";
 "worship.duas" = "Duas";
 "worship.itemsCount" = "%ld adhkar";
-"worship.reviewNotice" = "The adhkar texts are taken from the sources shown under each one and are under scholarly review before release.";
 "worship.tools" = "Tools";
 "worship.tracking" = "Tracking";
 "worship.trackingPrivacy" = "Tracking is optional and private. It's never shared or compared with anyone.";

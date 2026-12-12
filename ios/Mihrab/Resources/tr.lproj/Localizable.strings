@@ -21,7 +21,7 @@
 "about.principles" = "İlkelerimiz";
 "about.title" = "Mihrab hakkında";
 "about.version" = "Sürüm %@";
-"adhan.footer" = "Beş vakit namazın her birinin bildiriminde ezan okunur. iOS bildirimde yaklaşık 30 saniyeye izin verir; bildirimi açtığınızda veya uygulama açıkken ezanın tamamı çalınır. Telefonun sessizde olmadığından emin olun.";
+"adhan.footer" = "Her namaz vakti girdiğinde ezan okunur; bildirimi açtığınızda veya uygulama açıkken ezanın tamamı çalınır. Telefonun sessizde olmadığından emin olun.";
 "adhan.forPrayer" = "%@ ezanı";
 "adhan.fullInApp" = "Uygulama açıkken ezanın tamamı";
 "adhan.listen" = "Ezanı dinle";
@@ -401,7 +401,6 @@
 "notifications.denied" = "Bu uygulamanın bildirimleri Ayarlar'da kapalı.";
 "notifications.enabled" = "Açık";
 "notifications.eveningAdhkar" = "Akşam zikirleri";
-"notifications.iosLimit" = "iOS en fazla 64 zamanlanmış bildirime izin verir; bu yüzden önümüzdeki günler zamanlanır ve uygulamayı her açtığınızda yenilenir. Bildirim sesleri 30 saniyeyle sınırlıdır.";
 "notifications.jumuah" = "Cuma hatırlatması";
 "notifications.kahf" = "Cuma günü Kehf suresi";
 "notifications.lastThird" = "Gecenin son üçte biri";
@@ -409,14 +408,12 @@
 "notifications.mondayThursday" = "Pazartesi ve perşembe oruçları";
 "notifications.morningAdhkar" = "Sabah zikirleri";
 "notifications.openSettings" = "Ayarlar'ı aç";
-"notifications.pendingCount" = "Şu an zamanlanmış: %ld";
 "notifications.prayers" = "Namazlar";
 "notifications.preReminder" = "Önceden hatırlat";
 "notifications.qadr" = "Son on gecenin tek geceleri";
 "notifications.ramadan" = "Ramazan";
 "notifications.recommendedFasts" = "Müstehap oruç günleri";
 "notifications.sound" = "Ses";
-"notifications.soundFooter" = "Bildirim ezanın ilk 29 saniyesini çalar (iOS sınırı); açtığınızda ezanın tamamı çalar. Kayıtlar Wikimedia Commons'tan, özgür lisanslıdır.";
 "notifications.suhoor" = "Sahur";
 "notifications.taraweeh" = "Teravih";
 "notifications.title" = "Bildirimler";
@@ -528,7 +525,6 @@
 "quran.nightMode" = "Gece modu";
 "quran.noBookmarks" = "Henüz yer imi yok. Eklemek için bir ayete dokunun.";
 "quran.noResults" = "Sonuç yok";
-"quran.noTranslations" = "İndirilmiş meal ya da tefsir yok.";
 "quran.noneForLanguage" = "Şu an bu dilde meal yok. Başka bir dil seçin.";
 "quran.onlineCredit" = "QuranEnc.com kaynağından, çevrimiçi gösterilir. Çevrimdışı kullanmak için indirin.";
 "quran.pageNumber" = "Sayfa %ld";
@@ -538,12 +534,10 @@
 "quran.positionDetail" = "%@ · Ayet %ld · Sayfa %ld";
 "quran.previousPage" = "Önceki sayfa";
 "quran.previousSurah" = "Önceki sure";
-"quran.quranEncAbout" = "Mealler ve tefsirler QuranEnc.com'dan gelir ve değiştirilmeden indirilir.";
+"quran.quranEncAbout" = "Mealler ve tefsirler Kur'an-ı Kerim Ansiklopedisi'nden (QuranEnc.com).";
 "quran.quranEncCredit" = "Kaynak: QuranEnc.com · sürüm %@";
-"quran.quranEncTerms" = "QuranEnc koşullarına göre: yayıncı, kaynak ve sürüm belirtilir, metin değiştirilmez ve yeni sürüm çıktığında güncellenir.";
 "quran.recitation" = "Tilavet";
 "quran.reciter" = "Kari";
-"quran.reciterLicenseNote" = "Tilavetler Kaynaklar sayfasında belirtilen kaynaktan çalınır. Ticari yayından önce yayın iznini doğrulayın.";
 "quran.repeatAyah" = "Ezber için ayeti tekrarla";
 "quran.resultsCount" = "%ld sonuç";
 "quran.sajda" = "Secde";
@@ -615,8 +609,6 @@
 "settings.clock.system" = "Cihaz ayarı";
 "settings.currentLocation" = "Mevcut konum";
 "settings.data" = "Veriler";
-"settings.diagnostics" = "Çökme raporlarını paylaş";
-"settings.diagnostics.footer" = "İsteğe bağlı. Uygulamayı iyileştirmek için Apple'ın anonim çökme raporlarını gönderir; konumunuz ve kayıtlarınız olmadan.";
 "settings.display" = "Ekran";
 "settings.erase" = "Tüm verilerimi sil";
 "settings.erase.action" = "Kalıcı olarak sil";
@@ -658,14 +650,14 @@
 "settings.useCurrentLocation" = "Mevcut konumumu kullan";
 "settings.worshipTracking" = "İbadet takibi";
 "settings.yourData" = "Verileriniz";
-"sound.adhan.andrewler" = "Ezan (özgür kayıt 2)";
+"sound.adhan.andrewler" = "Ezan (2)";
 "sound.adhan.azeez" = "Ezan — Aaqib Azeez";
-"sound.adhan.beautiful" = "Ezan (özgür kayıt 1)";
+"sound.adhan.beautiful" = "Ezan (1)";
 "sound.chime" = "Mihrab zili";
 "sound.silent" = "Sessiz";
 "sound.system" = "Sistem sesi";
 "source.prefix" = "Kaynak:";
-"sources.adhan.detail" = "Wikimedia Commons: “Beautiful adhan” (Adam-synagda, CC0), Aaqib Azeez'in “The Adhan” kaydı (CC0) ve “Azan” (Andrewler, CC BY-SA 4.0). Kırpıldı ve ses seviyesi eşitlendi; uyarlanmış Andrewler kaydı aynı lisansla paylaşılır.";
+"sources.adhan.detail" = "Wikimedia Commons'tan serbest ezan kayıtları: Adam-synagda, Aaqib Azeez ve Andrewler.";
 "sources.adhan.name" = "Ezan kayıtları";
 "sources.adhkar.detail" = "Hısnü'l-Müslim ve hadis kitaplarından, her birinin altında kaynağıyla.";
 "sources.adhkar.name" = "Zikirler ve dualar";
@@ -684,7 +676,7 @@
 "sources.recitations.detail" = "Her kari için belirtilen kaynaktan ayet ayet ses.";
 "sources.recitations.name" = "Tilavetler";
 "sources.reportError" = "İçerik hatası bildir";
-"sources.title" = "Kaynaklar ve lisanslar";
+"sources.title" = "Kaynaklar";
 "sources.translations.detail" = "Kur'an-ı Kerim Ansiklopedisi; her mealin yayıncısı ve sürümüyle.";
 "sources.translations.name" = "Mealler ve tefsirler: QuranEnc.com";
 "sources.versionRetrieved" = "Sürüm %@ · alındı %@";
@@ -778,7 +770,6 @@
 "worship.adhkar" = "Zikirler";
 "worship.duas" = "Dualar";
 "worship.itemsCount" = "%ld zikir";
-"worship.reviewNotice" = "Zikir metinleri her birinin altında gösterilen kaynaklardan alınmıştır ve yayından önce ilmî incelemededir.";
 "worship.tools" = "Araçlar";
 "worship.tracking" = "Takip";
 "worship.trackingPrivacy" = "Takip isteğe bağlı ve özeldir. Hiç kimseyle paylaşılmaz ya da karşılaştırılmaz.";

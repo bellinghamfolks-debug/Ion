@@ -148,7 +148,6 @@ struct TranslationsView: View {
                     }
                 }
             } header: { Text("quran.available") }
-            footer: { Text("quran.quranEncTerms") }
         }
         .mihrabScreen(.quran)
         .navigationTitle("quran.translations")
@@ -198,9 +197,6 @@ struct ReciterDownloadsView: View {
                     }
                 }
                 LabeledContent("quran.storageUsed", value: ByteCountFormatter.string(fromByteCount: used, countStyle: .file))
-                if let r = model.reciter, r.licenseStatus != "granted" {
-                    Text("quran.reciterLicenseNote").font(.footnote).foregroundStyle(.secondary)
-                }
             }
             if let reciter = model.reciter, let store = model.content.quran {
                 Section("quran.surahs") {

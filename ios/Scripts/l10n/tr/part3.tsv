@@ -2,7 +2,6 @@ notifications.title	Bildirimler
 notifications.denied	Bu uygulamanın bildirimleri Ayarlar'da kapalı.
 notifications.openSettings	Ayarlar'ı aç
 notifications.prayers	Namazlar
-notifications.iosLimit	iOS en fazla 64 zamanlanmış bildirime izin verir; bu yüzden önümüzdeki günler zamanlanır ve uygulamayı her açtığınızda yenilenir. Bildirim sesleri 30 saniyeyle sınırlıdır.
 notifications.worship	İbadet
 notifications.jumuah	Cuma hatırlatması
 notifications.kahf	Cuma günü Kehf suresi
@@ -16,10 +15,8 @@ notifications.suhoor	Sahur
 notifications.taraweeh	Teravih
 notifications.qadr	Son on gecenin tek geceleri
 notifications.minutes	%ld dk
-notifications.pendingCount	Şu an zamanlanmış: %ld
 notifications.enabled	Açık
 notifications.sound	Ses
-notifications.soundFooter	Bildirim ezanın ilk 29 saniyesini çalar (iOS sınırı); açtığınızda ezanın tamamı çalar. Kayıtlar Wikimedia Commons'tan, özgür lisanslıdır.
 notifications.preReminder	Önceden hatırlat
 notif.adhan.title	%@ vakti girdi
 notif.adhan.body	%@ · %@

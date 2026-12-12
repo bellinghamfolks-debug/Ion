@@ -2,7 +2,6 @@ notifications.title	Notifikasi
 notifications.denied	Notifikasi untuk aplikasi ini dimatikan di Pengaturan.
 notifications.openSettings	Buka Pengaturan
 notifications.prayers	Salat
-notifications.iosLimit	iOS mengizinkan paling banyak 64 notifikasi terjadwal, jadi hari-hari mendatang dijadwalkan dan diperbarui setiap kali Anda membuka aplikasi. Suara pengingat dibatasi 30 detik.
 notifications.worship	Ibadah
 notifications.jumuah	Pengingat Jumat
 notifications.kahf	Surah Al-Kahf pada hari Jumat
@@ -16,10 +15,8 @@ notifications.suhoor	Sahur
 notifications.taraweeh	Tarawih
 notifications.qadr	Malam ganjil sepuluh terakhir
 notifications.minutes	%ld mnt
-notifications.pendingCount	Terjadwal saat ini: %ld
 notifications.enabled	Aktif
 notifications.sound	Suara
-notifications.soundFooter	Notifikasi memutar 29 detik pertama azan (batas iOS); membukanya memutar azan lengkap. Rekamannya berlisensi bebas dari Wikimedia Commons.
 notifications.preReminder	Pengingat sebelumnya
 notif.adhan.title	Waktunya %@
 notif.adhan.body	%@ · %@

@@ -127,7 +127,6 @@ struct PrayerSettingsView: View {
 struct NotificationSettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var status: UNAuthorizationStatus = .notDetermined
-    @State private var pending = 0
 
     var body: some View {
         @Bindable var model = model
@@ -158,7 +157,7 @@ struct NotificationSettingsView: View {
                         }
                     }
                 }
-            } header: { Text("notifications.prayers") } footer: { Text("notifications.iosLimit") }
+            } header: { Text("notifications.prayers") }
 
             Section("notifications.worship") {
                 optionalMinutes("notifications.jumuah", $model.settings.reminders.jumuahMinutesBeforeDhuhr, default: 60)
@@ -175,10 +174,6 @@ struct NotificationSettingsView: View {
                 optionalMinutes("notifications.taraweeh", $model.settings.reminders.taraweehMinutesAfterIsha, default: 15)
                 Toggle("notifications.qadr", isOn: $model.settings.reminders.laylatAlQadrReminders)
             }
-
-            Section {
-                Text(L10n.t("notifications.pendingCount", pending)).font(.footnote).foregroundStyle(.secondary)
-            }
         }
         .mihrabScreen(.prayer)
         .navigationTitle("notifications.title")
@@ -187,7 +182,6 @@ struct NotificationSettingsView: View {
 
     private func refresh() async {
         status = await NotificationService.shared.authorizationStatus()
-        pending = await UNUserNotificationCenter.current().pendingNotificationRequests().count
     }
 
     private func optionalMinutes(_ key: LocalizedStringKey, _ value: Binding<Int?>, default d: Int) -> some View {
@@ -277,7 +271,6 @@ struct PrayerAlertDetail: View {
                         HStack {
                             VStack(alignment: .leading) {
                                 Text(sound.displayName)
-                                if let license = sound.license { Text(license).font(.caption2).foregroundStyle(.secondary) }
                             }
                             Spacer()
                             if binding.wrappedValue.soundID == sound.id { Image(systemName: "checkmark").foregroundStyle(Theme.accent) }
@@ -293,7 +286,7 @@ struct PrayerAlertDetail: View {
                     Text("common.off").tag(0)
                     ForEach([5, 10, 15, 20, 30, 45, 60], id: \.self) { Text(L10n.t("notifications.minutes", $0)).tag($0) }
                 }
-            } footer: { Text("notifications.soundFooter") }
+            }
         }
         .mihrabScreen(.prayer)
         .navigationTitle(prayer.localizedName)

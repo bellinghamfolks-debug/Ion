@@ -30,7 +30,7 @@ help.q5.a	Ya. Waktu salat, kiblat, teks Al-Qur'an, dan zikir berfungsi tanpa int
 help.q6	Di mana data saya disimpan?
 help.q6.a	Hanya di perangkat Anda, dan di iCloud Anda sendiri jika sinkronisasi diaktifkan. Tidak ada yang dijual dan Anda tidak dilacak.
 more.version	Versi
-sources.title	Sumber dan lisensi
+sources.title	Sumber
 sources.intro	Setiap teks keagamaan di aplikasi berasal dari sumber yang disebutkan, tanpa kami tulis atau ubah.
 sources.database	Basis data konten
 sources.versionRetrieved	Versi %@ · diambil %@

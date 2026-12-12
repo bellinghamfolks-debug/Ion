@@ -32,7 +32,6 @@ quran.nextSurah	পরের সূরা
 quran.previousPage	আগের পৃষ্ঠা
 quran.nextPage	পরের পৃষ্ঠা
 quran.sajda	সিজদা
-quran.noTranslations	কোনো অনুবাদ বা তাফসির ডাউনলোড হয়নি।
 quran.getTranslations	অনুবাদ বা তাফসির ডাউনলোড করুন
 quran.quranEncCredit	উৎস: QuranEnc.com · সংস্করণ %@
 quran.text	পাঠ
@@ -47,8 +46,7 @@ quran.recitation	তিলাওয়াত
 quran.reciter	কারী
 quran.dailyGoal	দৈনিক লক্ষ্য
 quran.pagesPerDay	দিনে %ld পৃষ্ঠা
-quran.quranEncAbout	অনুবাদ ও তাফসির QuranEnc.com থেকে নেওয়া এবং কোনো পরিবর্তন ছাড়াই ডাউনলোড হয়।
-quran.quranEncTerms	QuranEnc-এর শর্ত অনুযায়ী: প্রকাশক, উৎস ও সংস্করণ উল্লেখ করা হয়, পাঠ পরিবর্তন করা হয় না, এবং নতুন সংস্করণ এলে হালনাগাদ হয়।
+quran.quranEncAbout	অনুবাদ ও তাফসির কুরআন কারিম বিশ্বকোষ (QuranEnc.com) থেকে।
 quran.installed	ইনস্টল করা
 quran.available	উপলব্ধ
 quran.language	ভাষা
@@ -57,7 +55,6 @@ quran.update	হালনাগাদ
 quran.downloadNamed	%@ ডাউনলোড করুন
 quran.downloadFailed	%@ সম্পূর্ণ ডাউনলোড হয়নি; কোনো আংশিক কপি রাখা হয়নি।
 quran.storageUsed	ব্যবহৃত জায়গা
-quran.reciterLicenseNote	তিলাওয়াত উৎস পৃষ্ঠায় উল্লিখিত উৎস থেকে বাজে। বাণিজ্যিক প্রকাশের আগে অনুমতি নিশ্চিত করুন।
 quran.downloaded	ডাউনলোড করা
 quran.deleteReciterDownloads	এই কারীর ডাউনলোড মুছুন
 audio.previous	আগের আয়াত
@@ -102,7 +99,6 @@ worship.duas	দোয়া
 worship.tools	সরঞ্জাম
 worship.tracking	হিসাব
 worship.trackingPrivacy	হিসাব রাখা ঐচ্ছিক ও ব্যক্তিগত। এটি কখনো কারও সঙ্গে শেয়ার বা তুলনা করা হয় না।
-worship.reviewNotice	জিকিরের পাঠগুলো প্রত্যেকটির নিচে দেখানো উৎস থেকে নেওয়া এবং প্রকাশের আগে আলেমদের পর্যালোচনায় আছে।
 tasbeeh.title	তাসবিহ
 tasbeeh.phrase	জিকির
 tasbeeh.target	লক্ষ্য

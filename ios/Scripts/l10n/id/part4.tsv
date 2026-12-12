@@ -32,7 +32,6 @@ quran.nextSurah	Surah berikutnya
 quran.previousPage	Halaman sebelumnya
 quran.nextPage	Halaman berikutnya
 quran.sajda	Sajdah
-quran.noTranslations	Belum ada terjemahan atau tafsir yang diunduh.
 quran.getTranslations	Unduh terjemahan atau tafsir
 quran.quranEncCredit	Sumber: QuranEnc.com · versi %@
 quran.text	Teks
@@ -47,8 +46,7 @@ quran.recitation	Murotal
 quran.reciter	Qari
 quran.dailyGoal	Target harian
 quran.pagesPerDay	%ld halaman sehari
-quran.quranEncAbout	Terjemahan dan tafsir berasal dari QuranEnc.com dan diunduh tanpa perubahan.
-quran.quranEncTerms	Sesuai ketentuan QuranEnc: penerbit, sumber, dan versi disebutkan, teks tidak diubah, dan diperbarui saat versi baru dirilis.
+quran.quranEncAbout	Terjemahan dan tafsir dari Ensiklopedia Al-Quran (QuranEnc.com).
 quran.installed	Terpasang
 quran.available	Tersedia
 quran.language	Bahasa
@@ -57,7 +55,6 @@ quran.update	Perbarui
 quran.downloadNamed	Unduh %@
 quran.downloadFailed	%@ tidak dapat diunduh sepenuhnya; tidak ada salinan setengah jadi yang disimpan.
 quran.storageUsed	Penyimpanan terpakai
-quran.reciterLicenseNote	Murotal diputar dari sumber yang tercantum di halaman Sumber. Pastikan izin publikasi sebelum rilis komersial.
 quran.downloaded	Diunduh
 quran.deleteReciterDownloads	Hapus unduhan qari ini
 audio.previous	Ayat sebelumnya
@@ -102,7 +99,6 @@ worship.duas	Doa
 worship.tools	Alat
 worship.tracking	Catatan
 worship.trackingPrivacy	Pencatatan bersifat opsional dan pribadi. Tidak pernah dibagikan atau dibandingkan dengan siapa pun.
-worship.reviewNotice	Teks zikir diambil dari sumber yang tercantum di bawah masing-masing dan sedang ditinjau ulama sebelum rilis.
 tasbeeh.title	Tasbih
 tasbeeh.phrase	Bacaan
 tasbeeh.target	Target

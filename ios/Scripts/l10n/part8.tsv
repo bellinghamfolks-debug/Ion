@@ -12,7 +12,7 @@ adhan.play	تشغيل الأذان عند دخول الوقت	Play the adhan at 
 adhan.voice	صوت الأذان	Adhan voice
 adhan.fullInApp	الأذان كاملًا إذا كان التطبيق مفتوحًا	Full adhan when the app is open
 adhan.listen	استمع إلى الأذان	Listen to the adhan
-adhan.footer	يُرفع الأذان في تنبيه كل صلاة من الصلوات الخمس. يسمح iOS بنحو ٣٠ ثانية في التنبيه، فإذا فتحت التنبيه أو كان التطبيق مفتوحًا أكمل التطبيق الأذان كاملًا. تأكّد من أن الجرس غير صامت.	The adhan sounds in the alert for each of the five prayers. iOS allows about 30 seconds in an alert; when you open the alert or the app is open, the app plays the whole adhan. Make sure the ringer is not silenced.
+adhan.footer	يُرفع الأذان عند دخول وقت كل صلاة، ويُكمَل كاملًا إذا فتحت التنبيه أو كان التطبيق مفتوحًا. تأكّد أن الجهاز ليس على الوضع الصامت.	The adhan sounds when each prayer time begins, and plays in full when you open the alert or the app is open. Make sure silent mode is off.
 settings.sounds	أصوات التطبيق (الأذكار والقبلة وتسجيل الصلاة)	App sounds (adhkar, Qibla, logging a prayer)
 misbaha.soundHint	الأصوات تتبع زر الصامت في جهازك؛ إذا لم تسمعها فتأكّد أن الجهاز ليس على الوضع الصامت.	Sounds follow your phone's silent switch; if you cannot hear them, make sure silent mode is off.
 duas.home	البيت واللباس	Home and clothing

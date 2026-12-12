@@ -32,7 +32,6 @@ quran.nextSurah	اگلی سورت
 quran.previousPage	پچھلا صفحہ
 quran.nextPage	اگلا صفحہ
 quran.sajda	سجدہ
-quran.noTranslations	کوئی ترجمہ یا تفسیر ڈاؤن لوڈ نہیں ہوئی۔
 quran.getTranslations	ترجمہ یا تفسیر ڈاؤن لوڈ کریں
 quran.quranEncCredit	ماخذ: QuranEnc.com · ورژن %@
 quran.text	متن
@@ -47,8 +46,7 @@ quran.recitation	تلاوت
 quran.reciter	قاری
 quran.dailyGoal	روزانہ ہدف
 quran.pagesPerDay	روزانہ %ld صفحات
-quran.quranEncAbout	تراجم اور تفاسیر QuranEnc.com سے ہیں اور بغیر تبدیلی کے ڈاؤن لوڈ ہوتی ہیں۔
-quran.quranEncTerms	QuranEnc کی شرائط کے مطابق: ناشر، ماخذ اور ورژن کا ذکر کیا جاتا ہے، متن میں تبدیلی نہیں کی جاتی، اور نیا ورژن آنے پر اپ ڈیٹ ہوتا ہے۔
+quran.quranEncAbout	تراجم اور تفاسیر قرآن کریم انسائیکلوپیڈیا (QuranEnc.com) سے۔
 quran.installed	انسٹال شدہ
 quran.available	دستیاب
 quran.language	زبان
@@ -57,7 +55,6 @@ quran.update	اپ ڈیٹ
 quran.downloadNamed	%@ ڈاؤن لوڈ کریں
 quran.downloadFailed	%@ مکمل ڈاؤن لوڈ نہیں ہو سکا؛ کوئی ادھوری نقل نہیں رکھی گئی۔
 quran.storageUsed	استعمال شدہ جگہ
-quran.reciterLicenseNote	تلاوتیں ماخذ کے صفحے پر درج ماخذ سے چلتی ہیں۔ تجارتی اجرا سے پہلے اشاعت کی اجازت کی تصدیق کریں۔
 quran.downloaded	ڈاؤن لوڈ شدہ
 quran.deleteReciterDownloads	اس قاری کے ڈاؤن لوڈ حذف کریں
 audio.previous	پچھلی آیت
@@ -102,7 +99,6 @@ worship.duas	دعائیں
 worship.tools	اوزار
 worship.tracking	ریکارڈ
 worship.trackingPrivacy	ریکارڈ رکھنا اختیاری اور نجی ہے۔ یہ کبھی کسی سے شیئر یا موازنہ نہیں ہوتا۔
-worship.reviewNotice	اذکار کے متون ہر ایک کے نیچے درج مآخذ سے لیے گئے ہیں اور اجرا سے پہلے علمی نظرثانی میں ہیں۔
 tasbeeh.title	تسبیح
 tasbeeh.phrase	ذکر
 tasbeeh.target	ہدف

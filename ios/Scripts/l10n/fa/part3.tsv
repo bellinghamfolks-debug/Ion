@@ -2,7 +2,6 @@ notifications.title	اعلان‌ها
 notifications.denied	اعلان‌های این برنامه در تنظیمات خاموش است.
 notifications.openSettings	باز کردن تنظیمات
 notifications.prayers	نمازها
-notifications.iosLimit	iOS حداکثر ۶۴ اعلان زمان‌بندی‌شده را مجاز می‌داند؛ از این رو روزهای پیش رو زمان‌بندی و با هر بار باز کردن برنامه تازه می‌شوند. صدای اعلان به ۳۰ ثانیه محدود است.
 notifications.worship	عبادت
 notifications.jumuah	یادآوری جمعه
 notifications.kahf	سورهٔ کهف در روز جمعه
@@ -16,10 +15,8 @@ notifications.suhoor	سحر
 notifications.taraweeh	تراویح
 notifications.qadr	شب‌های فرد دههٔ آخر
 notifications.minutes	%ld دقیقه
-notifications.pendingCount	زمان‌بندی‌شده اکنون: %ld
 notifications.enabled	روشن
 notifications.sound	صدا
-notifications.soundFooter	اعلان ۲۹ ثانیهٔ نخست اذان را پخش می‌کند (محدودیت iOS)؛ با باز کردن آن اذان کامل پخش می‌شود. ضبط‌ها با مجوز آزاد از Wikimedia Commons هستند.
 notifications.preReminder	یادآوری پیشاپیش
 notif.adhan.title	وقت %@ رسید
 notif.adhan.body	%@ · %@

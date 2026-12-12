@@ -38,6 +38,21 @@ final class PrayerCalculatorTests: XCTestCase {
         XCTAssertEqual(t.isha.timeIntervalSince(t.maghrib), 90 * 60, accuracy: 1)
     }
 
+    /// GPS altitude must not move sunrise or Maghrib (it did by ~4.5 minutes in Riyadh at 600 m).
+    func testAltitudeDoesNotMoveSunriseOrMaghrib() throws {
+        let date = CivilDate(year: 2026, month: 12, day: 12)
+        let settings = CalculationSettings(method: .ummAlQura)
+        let ground = try PrayerCalculator.calculate(date: date, coordinates: Coordinates(latitude: 24.58, longitude: 46.77),
+                                                    settings: settings)
+        let high = try PrayerCalculator.calculate(date: date, coordinates: Coordinates(latitude: 24.58, longitude: 46.77, elevation: 612),
+                                                  settings: settings)
+        XCTAssertEqual(high.sunrise, ground.sunrise)
+        XCTAssertEqual(high.maghrib, ground.maghrib)
+        XCTAssertEqual(high.isha, ground.isha)
+        assertTime(ground.sunrise, "03:28")   // 06:28 in Riyadh (astronomical sunrise 06:27:33)
+        assertTime(ground.maghrib, "14:06")   // 17:06 in Riyadh (astronomical sunset 17:05:30)
+    }
+
     func testUmmAlQuraRamadanIshaIs120Minutes() throws {
         let t = try PrayerCalculator.calculate(
             date: CivilDate(year: 2027, month: 2, day: 20),

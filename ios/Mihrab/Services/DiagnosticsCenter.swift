@@ -214,7 +214,7 @@ final class DiagnosticsCenter {
             settings["location"] = ["name": loc.name, "country": loc.countryCode ?? "-", "timeZone": loc.timeZoneID,
                                     "lat": (loc.coordinates.latitude * 100).rounded() / 100,
                                     "lon": (loc.coordinates.longitude * 100).rounded() / 100,
-                                    "automatic": loc.isAutomatic]
+                                    "elevationM": Int(loc.coordinates.elevation.rounded()), "automatic": loc.isAutomatic]
         }
         r["settings"] = settings
 

@@ -1,6 +1,6 @@
 import Foundation
 
-/// A point on Earth. Elevation (metres) slightly advances sunrise and delays sunset.
+/// A point on Earth. Elevation (metres) is kept for reference; prayer times use the standard horizon.
 public struct Coordinates: Codable, Sendable, Equatable, Hashable {
     public var latitude: Double
     public var longitude: Double
@@ -167,7 +167,12 @@ public enum PrayerCalculator {
         let lat = coordinates.latitude
         let lng = coordinates.longitude
         let jdate = SolarMath.julianDate(year: date.year, month: date.month, day: date.day) - lng / (15 * 24)
-        let riseSetAngle = 0.833 + 0.0347 * sqrt(max(coordinates.elevation, 0))
+        // Sunrise and sunset at the standard 0.833° (refraction and the sun's radius), whatever the
+        // altitude. The dip of the horizon only applies to an observer above the land around them
+        // (a tower, a mountain top); a city on a plateau (Riyadh, ~600 m) sees a horizon at its own
+        // height. Applying it from GPS altitude moved sunrise ~4.5 minutes earlier and Maghrib
+        // ~4.5 minutes later than the official Umm al-Qura times.
+        let riseSetAngle = 0.833
 
         func midDay(_ t: Double) -> Double {
             let eqt = SolarMath.sunPosition(julianDate: jdate + t).equation

@@ -1,32 +1,21 @@
-name: Fetch open adhkar datasets for review
+name: Check the live Mihrab endpoints
 on:
   push:
     branches: [mihrab-server-check]
-permissions:
-  contents: write
 jobs:
-  fetch:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Fetch
+      - name: Probe
         run: |
-          mkdir -p datasets && cd datasets
-          get() { echo "== $2"; curl -sSL -m 60 -o "$1" -w '%{http_code} %{size_download}\n' "$2" || true; }
-          get azkarapi_azkar.json https://raw.githubusercontent.com/nawafalqari/azkar-api/main/azkar.json
-          get azkarapi_LICENSE https://raw.githubusercontent.com/nawafalqari/azkar-api/main/LICENSE
-          get azkarapi_README.md https://raw.githubusercontent.com/nawafalqari/azkar-api/main/README.md
-          get hisn_rn0x_README.md https://raw.githubusercontent.com/rn0x/hisn_almuslim_json/main/README.md
-          get hisn_rn0x_LICENSE https://raw.githubusercontent.com/rn0x/hisn_almuslim_json/main/LICENSE
-          get hisn_rn0x.json https://raw.githubusercontent.com/rn0x/hisn_almuslim_json/main/hisn_almuslim.json
-          get hisnmuslim_api_ar.json http://www.hisnmuslim.com/api/ar/husn_ar.json
-          get hisnmuslim_api_en.json http://www.hisnmuslim.com/api/en/husn_en.json
-          for r in nawafalqari/azkar-api rn0x/hisn_almuslim_json osamayy/azkar-db fitrahive/dua-dhikr; do
-            curl -s https://api.github.com/repos/$r | python3 -c "import json,sys;d=json.load(sys.stdin);print('$r',(d.get('license') or {}).get('spdx_id'),d.get('default_branch'),d.get('stargazers_count'))" || true
-            curl -s "https://api.github.com/repos/$r/git/trees/HEAD?recursive=1" | python3 -c "import json,sys;d=json.load(sys.stdin);print([t['path'] for t in d.get('tree',[])][:60])" || true
-          done > repos.txt
-          ls -la; cat repos.txt
-      - name: Commit
-        run: |
-          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
-          git add datasets; git commit -qm "Fetched datasets for review" && git push -q
+          B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
+          probe() { code=$(curl -s -o /tmp/body -w '%{http_code}' "$@"); echo "$code  ${@: -1}"; head -c 400 /tmp/body | tr '\n' ' '; echo; echo; }
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /tmp/m -w '%{http_code}' "$B/v1/metals?currency=SAR")
+            [ "$code" = 200 ] && break
+            echo "metals not deployed yet ($code), waiting"; sleep 30
+          done
+          probe "$B/v1/metals?currency=SAR"
+          probe "$B/v1/metals?currency=PKR"
+          probe -X POST -H 'Content-Type: application/json' -d '{"install":"6F1C2D3E-4A5B-4C6D-8E9F-0A1B2C3D4E5F","appVersion":"1.0.0","os":"iOS 26.4","device":"iPhone16,2","language":"ar","region":"SA","events":{"probe":1},"voiceOver":true}' "$B/v1/analytics"
+          probe -X POST -H 'Content-Type: application/json' -d '{"kind":"user-report","note":"server probe","summary":"server probe","appVersion":"1.0.0","os":"iOS","device":"probe"}' "$B/v1/diagnostics"

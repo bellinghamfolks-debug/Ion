@@ -1,8 +1,0 @@
-nawafalqari/azkar-api None None None
-[]
-rn0x/hisn_almuslim_json None main 46
-['.github', '.github/FUNDING.yml', 'Github', 'Github/book.jpg', 'Github/code.png', 'README.md', 'hisn_almuslim.json']
-osamayy/azkar-db None master 199
-['README.md', 'azkar-db', 'azkar-db.png', 'azkar.csv', 'azkar.json', 'azkar_obj.json']
-fitrahive/dua-dhikr MIT main 72
-['.editorconfig', '.gitignore', '.nvmrc', 'LICENSE', 'README.id.md', 'README.md', 'app', 'app/controllers', 'app/controllers/categories.ts', 'app/controllers/home.ts', 'app/controllers/languages.ts', 'app/helpers', 'app/helpers/data.ts', 'app/helpers/spec.ts', 'bin', 'bin/app.ts', 'data', 'data/core', 'data/core/categories.json', 'data/core/languages.json', 'data/dua-dhikr', 'data/dua-dhikr/daily-dua', 'data/dua-dhikr/daily-dua/en.json', 'data/dua-dhikr/daily-dua/id.json', 'data/dua-dhikr/dhikr-after-salah', 'data/dua-dhikr/dhikr-after-salah/en.json', 'data/dua-dhikr/dhikr-after-salah/id.json', 'data/dua-dhikr/evening-dhikr', 'data/dua-dhikr/evening-dhikr/en.json', 'data/dua-dhikr/evening-dhikr/id.json', 'data/dua-dhikr/morning-dhikr', 'data/dua-dhikr/morning-dhikr/en.json', 'data/dua-dhikr/morning-dhikr/id.json', 'data/dua-dhikr/selected-dua', 'data/dua-dhikr/selected-dua/en.json', 'data/dua-dhikr/selected-dua/id.json', 'package-lock.json', 'package.json', 'start', 'start/core.ts', 'start/routes.ts', 'tsconfig.json', 'types', 'types/fastify', 'types/fastify/index.d.ts', 'types/index.ts', 'vercel.json']

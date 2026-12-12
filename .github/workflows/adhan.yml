@@ -1,4 +1,4 @@
-name: Probe HadeethEnc API
+name: Probe live Mihrab server features
 on:
   push:
     branches: [mihrab-server-check]
@@ -8,8 +8,26 @@ jobs:
     steps:
       - name: Probe
         run: |
-          for u in "https://hadeethenc.com/api/v1/languages" "https://hadeethenc.com/api/v1/categories/roots/?language=ar" "https://hadeethenc.com/api/v1/hadeeths/list/?language=ar&category_id=1&page=1&per_page=5" "https://hadeethenc.com/api/v1/hadeeths/one/?language=ar&id=2962" "https://hadeethenc.com/api/v1/hadeeths/one/?language=en&id=2962" "https://hadeethenc.com/api/v1/hadeeths/one/?language=ur&id=2962"; do
-            code=$(curl -sSL -m 40 -o /tmp/b -w '%{http_code}' "$u"); echo "GOT $code $u"; python3 -c "import json;d=json.load(open('/tmp/b'));print('BODY',json.dumps(d,ensure_ascii=False)[:900])" 2>/dev/null || head -c 300 /tmp/b; echo
-          done
-          curl -sSL -m 40 "https://hadeethenc.com/api/v1/categories/roots/?language=ar" | python3 -c "import json,sys;d=json.load(sys.stdin);[print('CAT',c.get('id'),c.get('title'),c.get('hadeeths_count')) for c in d]"
-          curl -sSL -m 40 "https://hadeethenc.com/api/v1/hadeeths/list/?language=ar&category_id=1&page=1&per_page=5" | python3 -c "import json,sys;d=json.load(sys.stdin);print('META',d.get('meta'))"
+          B=https://basir-convert-api-1045442243599.europe-west4.run.app/mihrab
+          for i in $(seq 1 40); do c=$(curl -s -o /dev/null -w '%{http_code}' "$B/v1/hijri"); [ "$c" = 200 ] && break; echo "waiting for deploy ($c)"; sleep 30; done
+          p() { code=$(curl -s -o /tmp/b -w '%{http_code}' "$@"); echo "== $code ${@: -1}"; python3 -c "import json;d=json.load(open('/tmp/b'));print(json.dumps(d,ensure_ascii=False)[:500])" 2>/dev/null || head -c 300 /tmp/b; echo; }
+          p "$B/v1/hijri"
+          p "$B/v1/hadith/daily?lang=ar"
+          p "$B/v1/hadith/daily?lang=ur"
+          p "$B/v1/translations/list/ar"
+          p "$B/v1/translations/aya/arabic_moyassar/2/255"
+          p "$B/v1/announcements?country=SA"
+          p "$B/v1/reciters"; sleep 60; p "$B/v1/reciters"
+          p "$B/admin/hijri"
+          curl -s "$B/v1/content/manifest" > /tmp/m.json
+          pip -q install cryptography >/dev/null 2>&1
+          python3 - <<'PY'
+          import json,base64,hashlib,urllib.request
+          from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+          e=json.load(open('/tmp/m.json')); payload=base64.b64decode(e['payload'])
+          Ed25519PublicKey.from_public_bytes(base64.b64decode("l8+p7oOi4MmR34k24kMmh6+NFnlMFf4SYs0WAeFiw8g=")).verify(base64.b64decode(e['signature']),payload)
+          m=json.loads(payload); print("SIGNATURE OK, manifest", m['manifestVersion'])
+          for it in m['items']:
+              body=urllib.request.urlopen(it['url']).read()
+              print("FILE", it['key'], "sha ok" if hashlib.sha256(body).hexdigest()==it['sha256'] else "SHA MISMATCH")
+          PY

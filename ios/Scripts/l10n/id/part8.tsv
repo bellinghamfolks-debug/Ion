@@ -87,3 +87,22 @@ offline.citySearch	Mencari kota memerlukan koneksi. Lokasi saat ini dan kota ter
 diag.detail.lastCrash	%1$ld kali di versi ini; terakhir: %2$@
 diag.check.hangs	Layar tidak merespons
 diag.detail.hangs	Layar berhenti merespons dua detik atau lebih sebanyak %ld kali
+assistant.stopped	Anda menghentikan jawaban.
+assistant.timeout	Jawaban terlalu lama. Silakan coba lagi.
+assistant.clear.confirm	Hapus percakapan?
+assistant.welcome.title	Tanyakan tentang Al-Qur’an dan ibadah
+assistant.welcome.body	Asisten menjawab singkat dan menampilkan ayat dari mushaf di perangkat Anda setelah diperiksa. Ia memahami pertanyaan lanjutan dalam konteks percakapan. Ia bukan mufti; untuk fatwa, tanyakan kepada ulama.
+assistant.try	Coba tanyakan
+assistant.starter.1	Apa keutamaan Ayat Kursi?
+assistant.starter.2	Bagaimana cara salat Istikharah?
+assistant.starter.3	Zikir apa yang diajarkan sebelum tidur?
+assistant.starter.4	Apa makna Surah Al-Ikhlas secara singkat?
+assistant.askHint	Mengirim pertanyaan ini ke asisten
+assistant.yourQuestion	Pertanyaan Anda: %@
+assistant.retry	Coba lagi
+assistant.sources	Sumber
+assistant.listen	Dengarkan jawaban
+assistant.copied	Jawaban disalin
+assistant.followUps	Pertanyaan yang disarankan
+assistant.thinking	Memeriksa sumber dan menulis jawaban…
+assistant.stop	Hentikan

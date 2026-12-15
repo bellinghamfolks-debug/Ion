@@ -87,3 +87,22 @@ offline.citySearch	جست‌وجوی شهرها به اتصال نیاز دار�
 diag.detail.lastCrash	%1$ld بار در این نسخه، آخرین: %2$@
 diag.check.hangs	توقف پاسخ‌گویی
 diag.detail.hangs	صفحه %ld بار دو ثانیه یا بیشتر پاسخ نداد
+assistant.stopped	پاسخ را متوقف کردید.
+assistant.timeout	پاسخ بیش از حد طول کشید. دوباره تلاش کنید.
+assistant.clear.confirm	گفت‌وگو پاک شود؟
+assistant.welcome.title	دربارهٔ قرآن و عبادات بپرسید
+assistant.welcome.body	دستیار کوتاه پاسخ می‌دهد و آیات را پس از بررسی از مصحف دستگاه شما نشان می‌دهد. پرسش‌های بعدی را در بافت گفت‌وگو می‌فهمد. مفتی نیست؛ برای فتوا از اهل علم بپرسید.
+assistant.try	این را بپرسید
+assistant.starter.1	فضیلت آیة‌الکرسی چیست؟
+assistant.starter.2	نماز استخاره را چگونه بخوانم؟
+assistant.starter.3	اذکار مأثور پیش از خواب کدام‌اند؟
+assistant.starter.4	معنای سورهٔ اخلاص به‌اختصار چیست؟
+assistant.askHint	این پرسش را برای دستیار می‌فرستد
+assistant.yourQuestion	پرسش شما: %@
+assistant.retry	تلاش دوباره
+assistant.sources	منابع
+assistant.listen	شنیدن پاسخ
+assistant.copied	پاسخ کپی شد
+assistant.followUps	پرسش‌های پیشنهادی
+assistant.thinking	منابع را بررسی می‌کند و پاسخ را می‌نویسد…
+assistant.stop	توقف

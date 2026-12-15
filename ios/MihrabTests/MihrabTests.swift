@@ -242,3 +242,22 @@ final class ConnectivityTests: XCTestCase {
         XCTAssertNil(CityEntry.nearest(to: CLLocation(latitude: -60, longitude: -140)))
     }
 }
+
+@MainActor
+final class AssistantTests: XCTestCase {
+    func testReferencesAreCheckedAndCitationsAreNotRepeated() {
+        XCTAssertNil(AssistantService.parse("115:1"))
+        XCTAssertNil(AssistantService.parse("2"))
+        XCTAssertEqual(AssistantService.parse("2:255-257")?.to, 257)
+        let c = AssistantCitation(kind: "quran", reference: "2:255", source: "Tanzil", text: nil, grade: nil, verified: false)
+        let prepared = AssistantService.prepare([c, c], quran: nil)
+        XCTAssertEqual(prepared.count, 1)
+        XCTAssertFalse(prepared[0].verified, "Without the local mushaf nothing is shown as verified")
+    }
+
+    func testSavedConversationsDecode() throws {
+        let m = AssistantMessage(role: .assistant, text: "t", followUps: ["q"])
+        let back = try JSONDecoder().decode([AssistantMessage].self, from: JSONEncoder().encode([m]))
+        XCTAssertEqual(back.first?.followUps, ["q"])
+    }
+}

@@ -87,3 +87,22 @@ offline.citySearch	শহর খুঁজতে সংযোগ লাগে। 
 diag.detail.lastCrash	এই সংস্করণে %1$ld বার; সর্বশেষ: %2$@
 diag.check.hangs	স্ক্রিন সাড়া দেয়নি
 diag.detail.hangs	স্ক্রিন %ld বার দুই সেকেন্ড বা বেশি সাড়া দেয়নি
+assistant.stopped	আপনি উত্তর থামিয়েছেন।
+assistant.timeout	উত্তরে অনেক সময় লেগেছে। আবার চেষ্টা করুন।
+assistant.clear.confirm	কথোপকথন মুছবেন?
+assistant.welcome.title	কুরআন ও ইবাদত সম্পর্কে জিজ্ঞাসা করুন
+assistant.welcome.body	সহকারী সংক্ষেপে উত্তর দেয় এবং যাচাইয়ের পর আপনার ডিভাইসের মুসহাফ থেকে আয়াত দেখায়। পরের প্রশ্নগুলো কথোপকথনের প্রসঙ্গে বোঝে। এটি মুফতি নয়; ফতোয়ার জন্য আলেমদের জিজ্ঞাসা করুন।
+assistant.try	এটি জিজ্ঞাসা করে দেখুন
+assistant.starter.1	আয়াতুল কুরসির ফজিলত কী?
+assistant.starter.2	ইস্তিখারার নামাজ কীভাবে পড়ব?
+assistant.starter.3	ঘুমের আগে কোন জিকিরগুলো বর্ণিত?
+assistant.starter.4	সূরা ইখলাসের সংক্ষিপ্ত অর্থ কী?
+assistant.askHint	এই প্রশ্নটি সহকারীকে পাঠায়
+assistant.yourQuestion	আপনার প্রশ্ন: %@
+assistant.retry	আবার চেষ্টা করুন
+assistant.sources	সূত্র
+assistant.listen	উত্তর শুনুন
+assistant.copied	উত্তর কপি হয়েছে
+assistant.followUps	প্রস্তাবিত প্রশ্ন
+assistant.thinking	সূত্র দেখে উত্তর লিখছে…
+assistant.stop	থামান

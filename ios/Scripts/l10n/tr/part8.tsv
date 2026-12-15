@@ -87,3 +87,22 @@ offline.citySearch	Şehir aramak bağlantı gerektirir. Mevcut konum ve kayıtl�
 diag.detail.lastCrash	Bu sürümde %1$ld kez; sonuncusu: %2$@
 diag.check.hangs	Yanıt vermeyen ekran
 diag.detail.hangs	Ekran %ld kez iki saniye veya daha uzun yanıt vermedi
+assistant.stopped	Cevabı durdurdunuz.
+assistant.timeout	Cevap çok uzun sürdü. Lütfen tekrar deneyin.
+assistant.clear.confirm	Sohbet silinsin mi?
+assistant.welcome.title	Kur’an ve ibadetler hakkında sorun
+assistant.welcome.body	Asistan kısa cevap verir ve ayetleri kontrol ettikten sonra cihazınızdaki mushaftan gösterir. Sonraki soruları sohbetin bağlamında anlar. Müftü değildir; fetva için âlimlere danışın.
+assistant.try	Şunu sorun
+assistant.starter.1	Âyetü’l-Kürsî’nin fazileti nedir?
+assistant.starter.2	İstihare namazı nasıl kılınır?
+assistant.starter.3	Uykudan önce okunan sünnet zikirler nelerdir?
+assistant.starter.4	İhlâs suresinin kısaca anlamı nedir?
+assistant.askHint	Bu soruyu asistana gönderir
+assistant.yourQuestion	Sorunuz: %@
+assistant.retry	Tekrar dene
+assistant.sources	Kaynaklar
+assistant.listen	Cevabı dinle
+assistant.copied	Cevap kopyalandı
+assistant.followUps	Önerilen sorular
+assistant.thinking	Kaynaklara bakıp cevabı yazıyor…
+assistant.stop	Durdur

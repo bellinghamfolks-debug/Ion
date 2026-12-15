@@ -314,6 +314,7 @@ final class AppModel {
         try? FileManager.default.removeItem(at: TranslationStore.url)
         try? FileManager.default.removeItem(at: ContentRepository.overridesDirectory)
         KeychainStore.remove("assistant.token")
+        assistant.clear()
         AnalyticsService.shared.resetIdentity()
         DiagnosticLog.shared.clear()
         LiveActivityService.shared.endAll()

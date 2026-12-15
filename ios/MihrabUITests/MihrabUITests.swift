@@ -103,4 +103,34 @@ final class MihrabUITests: XCTestCase {
         tabs.buttons.element(boundBy: 3).tap()
         XCTAssertTrue(app.wait(for: .runningForeground, timeout: 5))
     }
+
+    /// The assistant used to freeze at the second question. Three questions in a row (long
+    /// answers, a duplicated verse reference) must each get an answer, and the app must still respond.
+    func testAssistantAnswersSeveralQuestionsInARow() {
+        app.terminate()
+        app.launchArguments.append("-uitest.assistantStub")
+        app.launch()
+        let tabs = app.tabBars.firstMatch
+        XCTAssertTrue(tabs.waitForExistence(timeout: 10))
+        tabs.buttons.element(boundBy: 4).tap()
+        let link = app.buttons["more.assistant"]
+        XCTAssertTrue(link.waitForExistence(timeout: 5))
+        link.tap()
+        let field = app.descendants(matching: .any).matching(identifier: "assistant.input").firstMatch
+        let send = app.buttons["assistant.sendButton"]
+        let answers = app.descendants(matching: .any).matching(identifier: "assistant.answer")
+        for n in 1...3 {
+            XCTAssertTrue(field.waitForExistence(timeout: 5))
+            field.tap()
+            field.typeText("سؤال \(n)")
+            XCTAssertTrue(send.waitForExistence(timeout: 5))
+            send.tap()
+            let answer = answers.element(boundBy: n - 1)
+            XCTAssertTrue(answer.waitForExistence(timeout: 15), "No answer to question \(n)")
+        }
+        // Still responsive: back to More and into Settings.
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let settings = app.buttons["more.settings"]
+        XCTAssertTrue(settings.waitForExistence(timeout: 5), "The app stopped responding after the assistant")
+    }
 }

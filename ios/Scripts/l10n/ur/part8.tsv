@@ -87,3 +87,22 @@ offline.citySearch	شہر تلاش کرنے کے لیے کنکشن درکار ہ
 diag.detail.lastCrash	اس ورژن میں %1$ld بار، آخری: %2$@
 diag.check.hangs	اسکرین کا رکنا
 diag.detail.hangs	اسکرین %ld بار دو سیکنڈ یا زیادہ کے لیے رکی
+assistant.stopped	آپ نے جواب روک دیا۔
+assistant.timeout	جواب میں بہت وقت لگا۔ دوبارہ کوشش کریں۔
+assistant.clear.confirm	گفتگو مٹا دیں؟
+assistant.welcome.title	قرآن اور عبادات کے بارے میں پوچھیں
+assistant.welcome.body	معاون مختصر جواب دیتا ہے اور آیات آپ کے آلے کے مصحف سے تصدیق کے بعد دکھاتا ہے۔ اگلے سوالات گفتگو کے سیاق میں سمجھتا ہے۔ یہ مفتی نہیں؛ فتویٰ کے لیے اہلِ علم سے رجوع کریں۔
+assistant.try	یہ پوچھ کر دیکھیں
+assistant.starter.1	آیت الکرسی کی فضیلت کیا ہے؟
+assistant.starter.2	نمازِ استخارہ کیسے پڑھوں؟
+assistant.starter.3	سونے سے پہلے کے مسنون اذکار کیا ہیں؟
+assistant.starter.4	سورۃ الاخلاص کا مختصر مطلب کیا ہے؟
+assistant.askHint	یہ سوال معاون کو بھیجتا ہے
+assistant.yourQuestion	آپ کا سوال: %@
+assistant.retry	دوبارہ کوشش کریں
+assistant.sources	حوالہ جات
+assistant.listen	جواب سنیں
+assistant.copied	جواب کاپی ہو گیا
+assistant.followUps	تجویز کردہ سوالات
+assistant.thinking	حوالہ جات دیکھ کر جواب لکھ رہا ہے…
+assistant.stop	روکیں

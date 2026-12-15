@@ -32,6 +32,7 @@ struct MoreView: View {
                     .accessibilityIdentifier("more.zakat") // l10n-ignore (UI test identifier)
                 if model.remote.isEnabled("assistant") {
                     NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkles") }
+                        .accessibilityIdentifier("more.assistant") // l10n-ignore (UI test identifier)
                 }
             }
             Section {

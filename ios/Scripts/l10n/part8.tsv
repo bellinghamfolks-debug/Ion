@@ -85,3 +85,22 @@ offline.citySearch	البحث عن المدن يحتاج اتصالًا. الم�
 diag.detail.lastCrash	%1$ld مرة في هذا الإصدار، آخرها: %2$@	%1$ld times in this version; the last: %2$@
 diag.check.hangs	توقف الاستجابة	Unresponsive screen
 diag.detail.hangs	توقفت الشاشة عن الاستجابة ثانيتين أو أكثر %ld مرة	The screen stopped responding for two seconds or more %ld times
+assistant.stopped	أوقفتَ الإجابة.	You stopped the answer.
+assistant.timeout	استغرق الجواب وقتًا طويلًا. حاول مرة أخرى.	The answer took too long. Please try again.
+assistant.clear.confirm	مسح المحادثة؟	Clear the conversation?
+assistant.welcome.title	اسأل عن القرآن والعبادات	Ask about the Quran and worship
+assistant.welcome.body	يجيب المساعد بإيجاز، ويعرض الآيات من المصحف المحفوظ في جهازك بعد التحقق منها. يفهم أسئلتك التالية في سياق المحادثة. ليس مفتيًا، وللفتوى راجع أهل العلم.	The assistant answers briefly and shows verses from the mushaf on your device after checking them. It understands follow-up questions in the context of the conversation. It is not a mufti; for a fatwa, ask scholars.
+assistant.try	جرّب أن تسأل	Try asking
+assistant.starter.1	ما فضل آية الكرسي؟	What is the virtue of Ayat al-Kursi?
+assistant.starter.2	كيف أصلي صلاة الاستخارة؟	How do I pray Salat al-Istikhara?
+assistant.starter.3	ما الأذكار المأثورة قبل النوم؟	Which remembrances are reported before sleep?
+assistant.starter.4	ما معنى سورة الإخلاص باختصار؟	What does Surat al-Ikhlas mean, briefly?
+assistant.askHint	يرسل هذا السؤال إلى المساعد	Sends this question to the assistant
+assistant.yourQuestion	سؤالك: %@	Your question: %@
+assistant.retry	إعادة المحاولة	Try again
+assistant.sources	المصادر	Sources
+assistant.listen	استمع إلى الجواب	Listen to the answer
+assistant.copied	نُسخ الجواب	Answer copied
+assistant.followUps	أسئلة مقترحة	Suggested questions
+assistant.thinking	يبحث في المصادر ويكتب الجواب…	Looking at the sources and writing the answer…
+assistant.stop	إيقاف	Stop

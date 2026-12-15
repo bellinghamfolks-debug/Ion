@@ -134,9 +134,14 @@ jobs:
         run: |
           UDID="${{ steps.sim.outputs.udid }}"
           xcrun simctl boot "$UDID" || true
-          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
-            -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
-            CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1 && echo "NAVIGATION TEST PASSED" || {
+          # One retry: the simulator's test runner sometimes fails to start ("AX loaded notification").
+          run_nav() {
+            xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
+              -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
+              -only-testing:MihrabUITests/MihrabUITests/testAssistantAnswersSeveralQuestionsInARow \
+              CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1
+          }
+          { run_nav || { echo "first attempt failed:"; grep -E "error:|failed" nav-test.log | head -5; run_nav; }; } && echo "NAVIGATION TEST PASSED" || {
               echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
               python3 Scripts/print_crash_reports.py
               echo "=== other system reports ==="; ls -t ~/Library/Logs/DiagnosticReports | head -15

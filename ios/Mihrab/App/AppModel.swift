@@ -4,6 +4,7 @@ import SwiftUI
 import PrayerKit
 import BackgroundTasks
 import OSLog
+import CoreLocation
 
 /// App-wide state: settings, the current prayer moment and the shared services.
 @MainActor
@@ -119,6 +120,7 @@ final class AppModel {
 
     func start() async {
         DiagnosticLog.shared.startSession()
+        _ = Connectivity.shared
         moveToCorrectedNationalMethod()
         NotificationService.shared.configure()
         DiagnosticsService.shared.start()
@@ -144,9 +146,28 @@ final class AppModel {
         await updateLocationIfTraveling()
         await NotificationService.shared.reschedule(settings: settings)
         refreshLiveActivity()
+        await nameOfflinePlace()
         if Date().timeIntervalSince(remote.lastRefresh ?? .distantPast) > 30 * 60 {
             Task { await refreshFromServer(); await content.checkForUpdates() }
         }
+    }
+
+    /// An automatic place found without a connection has a provisional name and country; once
+    /// online they are looked up. When the method was only the suggestion for the provisional
+    /// country, it follows the real one.
+    func nameOfflinePlace() async {
+        guard defaults.bool(forKey: LocationService.offlineNameKey), Connectivity.shared.isOnline,
+              let current = settings.location, current.isAutomatic else { return }
+        let c = current.coordinates
+        let named = await location.place(for: CLLocation(latitude: c.latitude, longitude: c.longitude), automatic: true)
+        guard !defaults.bool(forKey: LocationService.offlineNameKey), settings.location == current else { return }
+        var s = settings
+        s.location = SavedLocation(name: named.name, coordinates: current.coordinates, timeZoneID: named.timeZoneID,
+                                   countryCode: named.countryCode, isAutomatic: true)
+        if s.calculation.method == CalculationMethod.suggested(forCountryCode: current.countryCode) {
+            s.calculation.method = CalculationMethod.suggested(forCountryCode: named.countryCode)
+        }
+        settings = s
     }
 
     /// Settings, announcements, reciters, the official Hijri date and the hadith of the day.

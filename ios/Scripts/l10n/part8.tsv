@@ -7,7 +7,7 @@ zakat.karat	عيار %d	%dk
 zakat.loadingPrices	جارٍ جلب أسعار اليوم…	Getting today's prices…
 zakat.pricesUpdated	سعر السوق، آخر تحديث %@	Market price, updated %@
 zakat.refreshPrices	تحديث الأسعار	Refresh prices
-zakat.pricesOffline	لا يوجد اتصال لجلب الأسعار. أدخلها يدويًا أو حاول لاحقًا.	No connection to get prices. Enter them yourself or try again later.
+zakat.pricesOffline	لا يوجد اتصال لجلب الأسعار. ستُجلب تلقائيًا عند عودة الاتصال.	No connection to get prices. They will be fetched by themselves when the connection is back.
 adhan.play	تشغيل الأذان عند دخول الوقت	Play the adhan at prayer time
 adhan.voice	صوت الأذان	Adhan voice
 adhan.fullInApp	الأذان كاملًا إذا كان التطبيق مفتوحًا	Full adhan when the app is open
@@ -65,3 +65,20 @@ method.indonesia	إندونيسيا (وزارة الشؤون الدينية)	Ind
 method.russia	الإدارة الدينية لمسلمي روسيا	Russia (Spiritual Administration of Muslims)
 method.portugal	البرتغال (الجالية الإسلامية في لشبونة)	Portugal (Islamic Community of Lisbon)
 method.jafari	الجعفري (معهد ليفا، قم)	Shia Ithna Ashari (Leva Institute, Qum)
+offline.title	غير متصل بالإنترنت	You're offline
+offline.error	لا يوجد اتصال بالإنترنت. تحقّق من الاتصال ثم حاول مرة أخرى.	No internet connection. Check your connection and try again.
+offline.weak	الاتصال ضعيف أو الخدمة لا تستجيب الآن. حاول بعد قليل.	The connection is weak or the service isn't responding. Try again shortly.
+offline.restored	عاد الاتصال بالإنترنت	Back online
+offline.translations	تنزيل الترجمات والتفاسير يحتاج اتصالًا. المنزّل منها يعمل دون إنترنت.	Downloading translations and tafsir needs a connection. Downloaded ones work offline.
+offline.downloads	تنزيل التلاوات يحتاج اتصالًا. السور المنزّلة تعمل دون إنترنت.	Downloading recitations needs a connection. Downloaded surahs work offline.
+offline.recitation	الاستماع يحتاج اتصالًا إلا للسور المنزّلة. القراءة تعمل دون إنترنت.	Listening needs a connection except for downloaded surahs. Reading works offline.
+offline.recitationError	توقفت التلاوة لعدم وجود اتصال. نزّل السورة لتسمعها دون إنترنت.	The recitation stopped: no connection. Download the surah to listen offline.
+offline.downloadNeedsConnection	لا يوجد اتصال بالإنترنت لبدء التنزيل.	No internet connection to start the download.
+offline.downloadStopped	توقف التنزيل لانقطاع الاتصال. اضغط التنزيل مرة أخرى ليكمل من حيث توقف.	The download stopped because the connection dropped. Tap download again to continue where it stopped.
+quran.downloadIncomplete	لم تكتمل بعض الملفات. اضغط التنزيل مرة أخرى ليكمل الناقص.	Some files did not finish. Tap download again to complete them.
+offline.tafsir	التفسير يُعرض من الإنترنت، وسيظهر تلقائيًا عند عودة الاتصال. نزّل تفسيرًا ليعمل دون إنترنت.	The tafsir is shown from the internet and will appear by itself when the connection is back. Download a tafsir to use it offline.
+offline.assistant	المساعد يحتاج اتصالًا بالإنترنت.	The assistant needs an internet connection.
+offline.pricesNone	أسعار الذهب والفضة تحتاج اتصالًا، وستُجلب تلقائيًا عند عودته.	Gold and silver prices need a connection; they will be fetched by themselves when it is back.
+offline.pricesSaved	تُعرض آخر أسعار محفوظة، وتُحدَّث تلقائيًا عند عودة الاتصال.	Showing the last saved prices; they update by themselves when the connection is back.
+offline.diagnostics	إرسال التقرير يحتاج اتصالًا. يمكنك مشاركته كملف بدلًا من ذلك.	Sending the report needs a connection. You can share it as a file instead.
+offline.citySearch	البحث عن المدن يحتاج اتصالًا. الموقع الحالي والمدن المحفوظة تعمل دون إنترنت.	Searching for cities needs a connection. Current location and the saved cities work offline.

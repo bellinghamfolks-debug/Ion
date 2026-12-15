@@ -3,6 +3,7 @@ import AVFoundation
 import MediaPlayer
 import Observation
 import OSLog
+import UIKit
 
 /// Verse-by-verse recitation with repeat, range and speed controls, background playback
 /// (UIBackgroundModes audio) and Now Playing / remote control support.
@@ -186,8 +187,9 @@ final class AudioPlayerService {
         let failed = current
         DiagnosticLog.shared.record("audio", "all sources failed for \(failed.map { "\($0.surah):\($0.ayah)" } ?? "-") (\(reciter?.id ?? "-"))")
         AnalyticsService.shared.count("recitation_error")
-        if consecutiveFailures >= 3 || index + 1 >= queue.count {
-            errorMessage = L10n.t("audio.error")
+        if !Connectivity.shared.isOnline || consecutiveFailures >= 3 || index + 1 >= queue.count {
+            errorMessage = Connectivity.shared.isOnline ? L10n.t("audio.error") : L10n.t("offline.recitationError")
+            if UIAccessibility.isVoiceOverRunning, let errorMessage { SpeechService.shared.say(errorMessage) }
             player?.pause()
             isPlaying = false
             updateNowPlaying()
@@ -290,6 +292,8 @@ extension Array {
 @Observable
 final class DownloadService {
     private(set) var progress: [String: Double] = [:]
+    /// Why the last download stopped short (no connection, or files the hosts did not serve).
+    var lastFailure: String?
     private var tasks: [String: Task<Void, Never>] = [:]
 
     nonisolated static var root: URL {
@@ -315,6 +319,8 @@ final class DownloadService {
     func download(_ reciter: Reciter, surah: Int, ayahCount: Int) {
         let key = Self.key(reciter, surah)
         guard tasks[key] == nil else { return }
+        lastFailure = nil
+        guard Connectivity.shared.isOnline else { report(L10n.t("offline.downloadNeedsConnection")); return }
         progress[key] = 0
         tasks[key] = Task {
             let dir = Self.root.appendingPathComponent(reciter.id, isDirectory: true)
@@ -323,21 +329,38 @@ final class DownloadService {
             var files = (1...ayahCount).map { (surah, $0) }
             if surah != 1, surah != 9 { files.insert((1, 1), at: 0) }
             var done = 0
+            var missing = 0
             for (s, a) in files {
                 if Task.isCancelled { break }
                 defer { done += 1; progress[key] = Double(done) / Double(files.count) }
                 guard let target = Self.localFile(reciterID: reciter.id, surah: s, ayah: a) else { continue }
                 if FileManager.default.fileExists(atPath: target.path) { continue }
+                var saved = false
                 for remote in reciter.urls(surah: s, ayah: a) {
                     guard let result = try? await URLSession.shared.download(from: remote),
                           (result.1 as? HTTPURLResponse)?.statusCode == 200 else { continue }
                     try? FileManager.default.removeItem(at: target)
-                    if (try? FileManager.default.moveItem(at: result.0, to: target)) != nil { break }
+                    if (try? FileManager.default.moveItem(at: result.0, to: target)) != nil { saved = true; break }
+                }
+                if !saved {
+                    missing += 1
+                    // No connection: stop instead of trying every remaining ayah.
+                    if !Connectivity.shared.isOnline { break }
                 }
             }
+            let cancelled = Task.isCancelled
             tasks[key] = nil
             progress[key] = nil
+            if !cancelled && missing > 0 {
+                DiagnosticLog.shared.record("downloads", "\(reciter.id) surah \(surah): \(missing) files missing")
+                report(Connectivity.shared.isOnline ? L10n.t("quran.downloadIncomplete") : L10n.t("offline.downloadStopped"))
+            }
         }
+    }
+
+    private func report(_ message: String) {
+        lastFailure = message
+        if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(message) }
     }
 
     func cancel(_ reciter: Reciter, surah: Int) {

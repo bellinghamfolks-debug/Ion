@@ -52,7 +52,7 @@ final class AssistantService {
         } catch APIError.badStatus(429) {
             messages.append(AssistantMessage(role: .error, text: L10n.t("assistant.rateLimited"), answer: nil))
         } catch {
-            messages.append(AssistantMessage(role: .error, text: L10n.t("assistant.error"), answer: nil))
+            messages.append(AssistantMessage(role: .error, text: Connectivity.message(for: error, otherwise: "assistant.error"), answer: nil))
         }
     }
 

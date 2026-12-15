@@ -47,7 +47,8 @@ struct AssistantView: View {
                         }
                         .frame(width: 40, height: 40)
                     }
-                        .disabled(question.trimmingCharacters(in: .whitespaces).isEmpty || assistant.isLoading)
+                        .disabled(question.trimmingCharacters(in: .whitespaces).isEmpty || assistant.isLoading
+                                  || !Connectivity.shared.isOnline)
                         .accessibilityLabel(Text("assistant.send"))
                 }
                 .padding()
@@ -56,6 +57,7 @@ struct AssistantView: View {
             }
         }
         .mihrabScreen(.more)
+        .offlineNotice("offline.assistant")
         .navigationTitle("assistant.title")
         .trackScreen("assistant")
         .toolbar {

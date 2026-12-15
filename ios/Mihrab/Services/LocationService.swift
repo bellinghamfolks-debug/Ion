@@ -40,16 +40,25 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
         return await place(for: location, automatic: true)
     }
 
+    /// Set while the saved automatic place was named without a connection; the name and country
+    /// are looked up again once online.
+    static let offlineNameKey = "location.namedOffline" // l10n-ignore (UserDefaults key)
+
     func place(for location: CLLocation, automatic: Bool) async -> SavedLocation {
         let placemark = try? await geocoder.reverseGeocodeLocation(location).first
+        // Offline the system cannot name the place: the nearest bundled city (within 150 km)
+        // gives its name and, above all, the country, which picks the calculation method.
+        let near = placemark == nil ? CityEntry.nearest(to: location) : nil
         let name = placemark?.locality ?? placemark?.administrativeArea ?? placemark?.name
+            ?? near.map { L10n.isArabic ? $0.nameAr : $0.nameEn }
             ?? String(format: "%.3f, %.3f", location.coordinate.latitude, location.coordinate.longitude)
         let zone = placemark?.timeZone?.identifier ?? TimeZone.current.identifier
+        if automatic { UserDefaults.standard.set(placemark == nil, forKey: Self.offlineNameKey) }
         return SavedLocation(name: name,
                              coordinates: Coordinates(latitude: location.coordinate.latitude,
                                                       longitude: location.coordinate.longitude,
                                                       elevation: max(0, location.altitude)),
-                             timeZoneID: zone, countryCode: placemark?.isoCountryCode, isAutomatic: automatic)
+                             timeZoneID: zone, countryCode: placemark?.isoCountryCode ?? near?.country, isAutomatic: automatic)
     }
 
     /// Online search for a city by name (used when the user picks a place manually).
@@ -112,6 +121,13 @@ struct CityEntry: Codable, Identifiable, Hashable {
         SavedLocation(name: L10n.isArabic ? nameAr : nameEn,
                       coordinates: Coordinates(latitude: lat, longitude: lon),
                       timeZoneID: tz, countryCode: country, isAutomatic: false)
+    }
+
+    /// The closest bundled city within `km`, or nil.
+    static func nearest(to location: CLLocation, within km: Double = 150) -> CityEntry? {
+        all.map { ($0, location.distance(from: CLLocation(latitude: $0.lat, longitude: $0.lon))) }
+            .filter { $0.1 <= km * 1000 }
+            .min { $0.1 < $1.1 }?.0
     }
 
     static let all: [CityEntry] = {

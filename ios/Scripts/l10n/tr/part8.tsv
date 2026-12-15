@@ -7,7 +7,7 @@ zakat.karat	%d ayar
 zakat.loadingPrices	Bugünün fiyatları alınıyor…
 zakat.pricesUpdated	Piyasa fiyatı, güncellendi: %@
 zakat.refreshPrices	Fiyatları yenile
-zakat.pricesOffline	Fiyatları almak için bağlantı yok. Kendiniz girin veya daha sonra tekrar deneyin.
+zakat.pricesOffline	Fiyatları almak için bağlantı yok. Bağlantı gelince kendiliğinden alınır.
 zakat.intro	Şu an sahip olduklarınızı girin. Altın ve gümüş fiyatları bugünün piyasa fiyatıyla doldurulur; dilerseniz değiştirebilirsiniz.
 zakat.needPrice	Fiyatlar şu an alınamadı. Nisabı hesaplamak için altın veya gümüş fiyatını girin.
 adhan.play	Namaz vaktinde ezanı çal
@@ -67,3 +67,20 @@ method.indonesia	Endonezya (Kemenag)
 method.russia	Rusya (Müslümanlar Dini İdaresi)
 method.portugal	Portekiz (Lizbon İslam Cemaati)
 method.jafari	Caferî (Leva Enstitüsü, Kum)
+offline.title	Çevrimdışısınız
+offline.error	İnternet bağlantısı yok. Bağlantınızı kontrol edip tekrar deneyin.
+offline.weak	Bağlantı zayıf veya hizmet şu an yanıt vermiyor. Biraz sonra deneyin.
+offline.restored	Bağlantı geri geldi
+offline.translations	Meal ve tefsir indirmek bağlantı gerektirir. İndirilenler çevrimdışı çalışır.
+offline.downloads	Tilavet indirmek bağlantı gerektirir. İndirilen sureler çevrimdışı çalışır.
+offline.recitation	Dinlemek, indirilen sureler dışında bağlantı gerektirir. Okuma çevrimdışı çalışır.
+offline.recitationError	Bağlantı olmadığı için tilavet durdu. Çevrimdışı dinlemek için sureyi indirin.
+offline.downloadNeedsConnection	İndirmeyi başlatmak için internet bağlantısı yok.
+offline.downloadStopped	Bağlantı kesildiği için indirme durdu. Kaldığı yerden devam etmek için tekrar indir’e dokunun.
+quran.downloadIncomplete	Bazı dosyalar tamamlanmadı. Tamamlamak için tekrar indir’e dokunun.
+offline.tafsir	Tefsir internetten gösterilir ve bağlantı gelince kendiliğinden görünür. Çevrimdışı kullanmak için bir tefsir indirin.
+offline.assistant	Asistan internet bağlantısı gerektirir.
+offline.pricesNone	Altın ve gümüş fiyatları bağlantı gerektirir; bağlantı gelince kendiliğinden alınır.
+offline.pricesSaved	Son kaydedilen fiyatlar gösteriliyor; bağlantı gelince kendiliğinden güncellenir.
+offline.diagnostics	Raporu göndermek bağlantı gerektirir. Bunun yerine dosya olarak paylaşabilirsiniz.
+offline.citySearch	Şehir aramak bağlantı gerektirir. Mevcut konum ve kayıtlı şehirler çevrimdışı çalışır.

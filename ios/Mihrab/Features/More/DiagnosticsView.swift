@@ -93,6 +93,7 @@ struct DiagnosticsView: View {
             }
         }
         .mihrabScreen(.more)
+        .offlineNotice("offline.diagnostics")
         .navigationTitle("diag.title")
         .task { if center.report.isEmpty { await center.run(model: model, context: context) } }
         .trackScreen("diagnostics")

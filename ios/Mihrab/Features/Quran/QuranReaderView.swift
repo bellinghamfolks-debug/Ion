@@ -37,6 +37,7 @@ struct QuranReaderView: View {
                 ScrollView { ContentMissingNotice().padding() }
             }
         }
+        .offlineNotice("offline.recitation")
         .navigationTitle(title)
         .trackScreen("reader")
         .navigationBarTitleDisplayMode(.inline)
@@ -377,6 +378,7 @@ struct AudioMiniPlayer: View {
 /// Sources page), or fetched online until one is downloaded.
 struct TafsirSheet: View {
     @Environment(AppModel.self) private var model
+    @State private var connectivity = Connectivity.shared
     @Environment(\.dismiss) private var dismiss
     let ayah: Ayah
     @State private var online: TranslatedAyah?
@@ -428,10 +430,13 @@ struct TafsirSheet: View {
                     }
                 }
             }
+            .offlineNotice("offline.tafsir", active: !(model.translations?.isInstalled(onlineKey) ?? false))
             .navigationTitle(Text(verbatim: ayah.reference))
             .navigationBarTitleDisplayMode(.inline)
-            .task {
-                guard !(model.translations?.isInstalled(onlineKey) ?? false) else { return }
+            .task(id: connectivity.isOnline) {
+                // Tried again by itself when the connection comes back.
+                guard online == nil, !(model.translations?.isInstalled(onlineKey) ?? false) else { return }
+                onlineFailed = false
                 do { online = try await QuranEncService().aya(key: onlineKey, sura: ayah.surah, aya: ayah.number) }
                 catch { onlineFailed = true }
             }

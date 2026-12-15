@@ -272,6 +272,7 @@ struct LocationPickerView: View {
             .searchable(text: $query, prompt: Text("location.searchPrompt"))
             .onSubmit(of: .search) { Task { online = await model.location.search(query) } }
             .mihrabScreen(.home)
+            .offlineNotice("offline.citySearch")
             .navigationTitle("location.title")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

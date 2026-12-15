@@ -144,8 +144,10 @@ struct TranslationsView: View {
             } header: { Text("quran.available") }
         }
         .mihrabScreen(.quran)
+        .offlineNotice("offline.translations")
         .navigationTitle("quran.translations")
-        .task(id: language) { await loadList() }
+        // Loaded again by itself when the connection comes back.
+        .task(id: [language, Connectivity.shared.isOnline ? "1" : "0"]) { await loadList() } // l10n-ignore (task id)
         .onAppear(perform: refreshInstalled)
     }
 
@@ -154,7 +156,7 @@ struct TranslationsView: View {
     private func loadList() async {
         loading = true; error = nil
         do { available = try await QuranEncService().list(language: language) }
-        catch { self.error = L10n.t("error.network") }
+        catch { self.error = Connectivity.message(for: error, otherwise: "error.network") }
         loading = false
     }
 
@@ -167,7 +169,9 @@ struct TranslationsView: View {
                 try await store.download(info, kind: kind) { p in Task { @MainActor in progress[info.key] = p } }
                 MisbahaFeedback.shared.done()
             } catch {
-                self.error = L10n.t("quran.downloadFailed", info.title ?? info.key)
+                self.error = Connectivity.isOffline(error) || !Connectivity.shared.isOnline
+                    ? L10n.t("offline.error") : L10n.t("quran.downloadFailed", info.title ?? info.key)
+                if UIAccessibility.isVoiceOverRunning, let message = self.error { SpeechService.shared.say(message) }
             }
             progress[info.key] = nil
             refreshInstalled()
@@ -215,6 +219,11 @@ struct ReciterDownloadsView: View {
                         }
                     }
                 }
+                if let failure = model.downloads.lastFailure {
+                    Section {
+                        Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.terracotta)
+                    }
+                }
                 Section {
                     Button("quran.deleteReciterDownloads", role: .destructive) {
                         model.downloads.delete(reciter); used = model.downloads.usedBytes()
@@ -223,6 +232,7 @@ struct ReciterDownloadsView: View {
             }
         }
         .mihrabScreen(.quran)
+        .offlineNotice("offline.downloads")
         .navigationTitle("quran.downloads")
         .onAppear { used = model.downloads.usedBytes() }
         .onChange(of: model.downloads.progress.count) { _, _ in used = model.downloads.usedBytes() }

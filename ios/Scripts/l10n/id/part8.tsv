@@ -7,7 +7,7 @@ zakat.karat	%d karat
 zakat.loadingPrices	Mengambil harga hari ini…
 zakat.pricesUpdated	Harga pasar, diperbarui %@
 zakat.refreshPrices	Perbarui harga
-zakat.pricesOffline	Tidak ada koneksi untuk mengambil harga. Masukkan sendiri atau coba lagi nanti.
+zakat.pricesOffline	Tidak ada koneksi untuk mengambil harga. Harga akan diambil sendiri saat koneksi kembali.
 zakat.intro	Masukkan apa yang Anda miliki sekarang. Harga emas dan perak diisi otomatis dengan harga pasar hari ini, dan Anda dapat mengubahnya.
 zakat.needPrice	Harga tidak dapat diambil saat ini. Masukkan harga emas atau perak untuk menghitung nisab.
 adhan.play	Putar azan saat waktu salat
@@ -67,3 +67,20 @@ method.indonesia	Indonesia (Kemenag)
 method.russia	Rusia (Dewan Spiritual Muslim)
 method.portugal	Portugal (Komunitas Islam Lisboa)
 method.jafari	Syiah Itsna Asyariyah (Institut Leva, Qom)
+offline.title	Anda sedang offline
+offline.error	Tidak ada koneksi internet. Periksa koneksi lalu coba lagi.
+offline.weak	Koneksi lemah atau layanan tidak merespons. Coba sebentar lagi.
+offline.restored	Koneksi internet kembali
+offline.translations	Mengunduh terjemahan dan tafsir memerlukan koneksi. Yang sudah diunduh berfungsi offline.
+offline.downloads	Mengunduh tilawah memerlukan koneksi. Surah yang sudah diunduh berfungsi offline.
+offline.recitation	Mendengarkan memerlukan koneksi kecuali surah yang sudah diunduh. Membaca berfungsi offline.
+offline.recitationError	Tilawah berhenti karena tidak ada koneksi. Unduh surah untuk mendengarkannya offline.
+offline.downloadNeedsConnection	Tidak ada koneksi internet untuk memulai unduhan.
+offline.downloadStopped	Unduhan berhenti karena koneksi terputus. Ketuk unduh lagi untuk melanjutkan dari titik terakhir.
+quran.downloadIncomplete	Beberapa file belum selesai. Ketuk unduh lagi untuk melengkapinya.
+offline.tafsir	Tafsir ditampilkan dari internet dan akan muncul sendiri saat koneksi kembali. Unduh tafsir untuk memakainya offline.
+offline.assistant	Asisten memerlukan koneksi internet.
+offline.pricesNone	Harga emas dan perak memerlukan koneksi; akan diambil sendiri saat koneksi kembali.
+offline.pricesSaved	Menampilkan harga terakhir yang tersimpan; diperbarui sendiri saat koneksi kembali.
+offline.diagnostics	Mengirim laporan memerlukan koneksi. Anda bisa membagikannya sebagai file.
+offline.citySearch	Mencari kota memerlukan koneksi. Lokasi saat ini dan kota tersimpan berfungsi offline.

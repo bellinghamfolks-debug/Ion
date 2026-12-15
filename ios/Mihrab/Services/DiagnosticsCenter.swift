@@ -380,7 +380,7 @@ final class DiagnosticsCenter {
             lastSentID = id
             DiagnosticLog.shared.record("diagnostics", "report sent as \(id)")
         } catch {
-            sendError = L10n.t("diag.sendFailed")
+            sendError = Connectivity.message(for: error, otherwise: "diag.sendFailed")
         }
     }
 }

@@ -1,6 +1,7 @@
 import XCTest
 import SwiftData
 import PrayerKit
+import CoreLocation
 @testable import Mihrab
 
 final class ContentRepositoryTests: XCTestCase {
@@ -220,5 +221,24 @@ final class RouterTests: XCTestCase {
         let list = try decoder.decode([Announcement].self, from: Data(json.utf8))
         XCTAssertNil(list[0].urgent)
         XCTAssertEqual(list[1].urgent, true)
+    }
+
+}
+
+@MainActor
+final class ConnectivityTests: XCTestCase {
+    func testNoConnectionAndWeakConnectionAreToldApart() {
+        XCTAssertTrue(Connectivity.isOffline(URLError(.notConnectedToInternet)))
+        XCTAssertTrue(Connectivity.isOffline(URLError(.networkConnectionLost)))
+        XCTAssertFalse(Connectivity.isOffline(URLError(.timedOut)))
+        XCTAssertTrue(Connectivity.isWeak(URLError(.timedOut)))
+        XCTAssertFalse(Connectivity.isOffline(URLError(.badServerResponse)))
+        XCTAssertFalse(Connectivity.isWeak(URLError(.badServerResponse)))
+    }
+
+    func testNearestBundledCityGivesTheCountryOffline() {
+        let riyadhOutskirts = CLLocation(latitude: 24.58, longitude: 46.77)
+        XCTAssertEqual(CityEntry.nearest(to: riyadhOutskirts)?.country, "SA")
+        XCTAssertNil(CityEntry.nearest(to: CLLocation(latitude: -60, longitude: -140)))
     }
 }

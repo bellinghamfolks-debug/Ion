@@ -74,12 +74,18 @@ struct ZakatCalculatorView: View {
             }
         }
         .mihrabScreen(.worship)
+        .offlineNotice(prices.quote(for: currency) == nil ? "offline.pricesNone" : "offline.pricesSaved")
         .navigationTitle("zakat.title")
         .trackScreen("zakat")
         .scrollDismissesKeyboard(.interactively)
         .task(id: currency) {
             await prices.load(currency: currency)
             applyPrices()
+        }
+        .onChange(of: Connectivity.shared.isOnline) { _, online in
+            // Prices come by themselves when the connection is back.
+            guard online, prices.quote(for: currency) == nil else { return }
+            Task { await prices.load(currency: currency, force: true); applyPrices(overwrite: true) }
         }
     }
 

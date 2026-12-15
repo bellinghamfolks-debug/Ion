@@ -2,6 +2,7 @@ import Foundation
 import Darwin
 import MachO
 import UIKit
+import OSLog
 
 /// The app's own record of a crash, read on the next launch: the reason (for an Objective-C
 /// exception, e.g. "Attempt to insert non-property list object…") and the call stack as
@@ -172,6 +173,8 @@ enum CrashCapture {
         }
     }
 
+    static func describe(_ address: UInt) -> [String: Any] { frame(address) }
+
     private static func frame(_ address: UInt) -> [String: Any] {
         var info = Dl_info()
         guard let pointer = UnsafeRawPointer(bitPattern: address), dladdr(pointer, &info) != 0, let base = info.dli_fbase else {
@@ -185,11 +188,11 @@ enum CrashCapture {
     }
 
     @MainActor
-    private static func send(_ crash: [String: Any]) {
+    static func send(_ crash: [String: Any], kind: String = "crash") {
         guard AnalyticsService.shared.isEnabled, !AnalyticsService.isTestRun, let api = APIClient() else { return }
         let reason = crash["reason"] as? String ?? ""
         let body: [String: Any] = [
-            "kind": "crash", "crash": crash, "appVersion": AppConfig.appVersion, "build": AppConfig.buildID,
+            "kind": kind, "crash": crash, "appVersion": AppConfig.appVersion, "build": AppConfig.buildID,
             "install": AnalyticsService.shared.installID, "os": "iOS \(UIDevice.current.systemVersion)",
             "device": AnalyticsService.deviceModel,
             "summary": "\(crash["name"] as? String ?? "crash"): \(reason)".prefix(280).description,
@@ -201,7 +204,7 @@ enum CrashCapture {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         Task {
             let ok = ((try? await api.session.data(for: request))?.1 as? HTTPURLResponse).map { (200..<300).contains($0.statusCode) } ?? false
-            DiagnosticLog.shared.record("crash", ok ? "crash report sent" : "crash report kept on the device")
+            DiagnosticLog.shared.record(kind, ok ? "report sent" : "report kept on the device")
         }
     }
 
@@ -250,7 +253,10 @@ enum CrashCapture {
 }
 
 /// Notes when the screen stops responding for two seconds or more (the main thread is busy),
-/// with how long and on which screen. Time while the app is in the background is not counted.
+/// with how long, on which screen and where the main thread was: its call stack is sampled at
+/// two and at eight seconds, so even a freeze that never ends is recorded (in the log, the
+/// system log and, with statistics on, a report the server turns into function names).
+/// Time in the background is not counted.
 final class HangWatchdog: @unchecked Sendable {
     static let shared = HangWatchdog()
     private let lock = NSLock()
@@ -258,11 +264,17 @@ final class HangWatchdog: @unchecked Sendable {
     private var active = true
     private var generation = 0
     private var started = false
+    private var mainThread: thread_act_t = 0
+    private let log = Logger(subsystem: "Mihrab", category: "hang") // l10n-ignore (log names)
+    // Filled while the main thread is suspended, so nothing is allocated meanwhile.
+    private let buffer = UnsafeMutablePointer<UInt>.allocate(capacity: 96)
 
+    /// Called on the main thread at launch.
     func start() {
         lock.lock(); defer { lock.unlock() }
         guard !started else { return }
         started = true
+        mainThread = mach_thread_self()
         let center = NotificationCenter.default
         center.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: nil) { [weak self] _ in self?.setActive(true) }
         center.addObserver(forName: UIApplication.willResignActiveNotification, object: nil, queue: nil) { [weak self] _ in self?.setActive(false) }
@@ -292,14 +304,89 @@ final class HangWatchdog: @unchecked Sendable {
             }
             Thread.sleep(forTimeInterval: 2)
             if isAnswered() { continue }
-            while !isAnswered(), ProcessInfo.processInfo.systemUptime - sent < 120 { Thread.sleep(forTimeInterval: 0.2) }
-            let seconds = ProcessInfo.processInfo.systemUptime - sent
-            lock.lock(); let sameRun = generation == gen && active; lock.unlock()
-            guard sameRun else { continue } // the app went to the background meanwhile
+            guard isSameRun(gen) else { continue }
             let screen = UserDefaults.standard.string(forKey: "diagnostics.lastScreen") ?? "" // l10n-ignore (UserDefaults key)
+            var stacks = [sampleMain()]
+            report(stacks: stacks, seconds: nil, screen: screen)
+            var sampledAgain = false
+            while !isAnswered(), ProcessInfo.processInfo.systemUptime - sent < 120 {
+                Thread.sleep(forTimeInterval: 0.2)
+                if !sampledAgain, ProcessInfo.processInfo.systemUptime - sent >= 8, !isAnswered() {
+                    sampledAgain = true
+                    stacks.append(sampleMain())
+                    report(stacks: [stacks[1]], seconds: nil, screen: screen)
+                }
+            }
+            let seconds = ProcessInfo.processInfo.systemUptime - sent
+            guard isSameRun(gen) else { continue } // the app went to the background meanwhile
             DiagnosticLog.shared.record("hang", String(format: "the screen stopped responding for %.1f s", seconds) + (screen.isEmpty ? "" : " [\(screen)]"))
+            if seconds >= 4 { send(stacks: stacks, seconds: seconds, screen: screen) }
         }
     }
 
     private func isAnswered() -> Bool { lock.lock(); defer { lock.unlock() }; return answered }
+    private func isSameRun(_ gen: Int) -> Bool { lock.lock(); defer { lock.unlock() }; return generation == gen && active }
+
+    /// The top of the main thread's stack while it is busy: program counter, then the return
+    /// addresses found by following the frame pointers.
+    private func sampleMain() -> [[String: Any]] {
+        guard mainThread != 0, thread_suspend(mainThread) == KERN_SUCCESS else { return [] }
+        var count = 0
+        #if arch(arm64)
+        var state = arm_thread_state64_t()
+        var size = mach_msg_type_number_t(MemoryLayout<arm_thread_state64_t>.size / MemoryLayout<natural_t>.size)
+        let kr = withUnsafeMutablePointer(to: &state) {
+            $0.withMemoryRebound(to: natural_t.self, capacity: Int(size)) { thread_get_state(mainThread, ARM_THREAD_STATE64, $0, &size) }
+        }
+        if kr == KERN_SUCCESS {
+            buffer[0] = UInt(state.__pc); buffer[1] = UInt(state.__lr); count = 2
+            count = walk(fp: UInt(state.__fp), from: count)
+        }
+        #elseif arch(x86_64)
+        var state = x86_thread_state64_t()
+        var size = mach_msg_type_number_t(MemoryLayout<x86_thread_state64_t>.size / MemoryLayout<natural_t>.size)
+        let kr = withUnsafeMutablePointer(to: &state) {
+            $0.withMemoryRebound(to: natural_t.self, capacity: Int(size)) { thread_get_state(mainThread, x86_THREAD_STATE64, $0, &size) }
+        }
+        if kr == KERN_SUCCESS {
+            buffer[0] = UInt(state.__rip); count = 1
+            count = walk(fp: UInt(state.__rbp), from: count)
+        }
+        #endif
+        thread_resume(mainThread)
+        return (0..<count).map { CrashCapture.describe(buffer[$0] & 0x0000_000F_FFFF_FFFF) }
+    }
+
+    /// Each frame record holds the caller's frame pointer and the return address.
+    private func walk(fp start: UInt, from first: Int) -> Int {
+        var fp = start, count = first
+        var pair: (UInt, UInt) = (0, 0)
+        while count < 96, fp != 0, fp % 8 == 0 {
+            var read: vm_size_t = 0
+            let ok = withUnsafeMutableBytes(of: &pair) { bytes in
+                vm_read_overwrite(mach_task_self_, vm_address_t(fp), vm_size_t(16),
+                                  vm_address_t(UInt(bitPattern: bytes.baseAddress)), &read) == KERN_SUCCESS
+            }
+            guard ok, read == 16, pair.1 != 0, pair.0 > fp else { break }
+            buffer[count] = pair.1
+            count += 1
+            fp = pair.0
+        }
+        return count
+    }
+
+    private func report(stacks: [[[String: Any]]], seconds: Double?, screen: String) {
+        guard let stack = stacks.last else { return }
+        let lines = stack.prefix(40).map { f in "\(f["image"] ?? "?") \(f["symbol"] ?? "+\(f["offset"] ?? "?")")" }
+        log.fault("MIHRAB-HANG screen=\(screen, privacy: .public) stack:\n\(lines.joined(separator: "\n"), privacy: .public)")
+    }
+
+    private func send(stacks: [[[String: Any]]], seconds: Double, screen: String) {
+        let record: [String: Any] = [
+            "name": "hang", "reason": String(format: "main thread busy for %.1f s", seconds), "screen": screen,
+            "frames": stacks.last ?? [], "firstFrames": stacks.first ?? [],
+            "build": AppConfig.buildID, "uuid": CrashCapture.mainImage()?.uuid ?? "",
+        ]
+        Task { @MainActor in CrashCapture.send(record, kind: "hang") }
+    }
 }

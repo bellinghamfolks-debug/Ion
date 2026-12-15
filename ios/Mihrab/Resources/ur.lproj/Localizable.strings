@@ -143,12 +143,15 @@
 "diag.announce.ok" = "جانچ مکمل، سب کچھ ٹھیک ہے۔";
 "diag.check.content" = "قرآن کا مواد";
 "diag.check.crashes" = "کریش رپورٹس";
+"diag.check.hangs" = "اسکرین کا رکنا";
 "diag.check.location" = "مقام";
 "diag.check.notifications" = "اطلاعات اور اذان";
 "diag.check.server" = "سرور سے رابطہ";
 "diag.check.storage" = "اسٹوریج";
 "diag.check.times" = "نماز کے اوقات";
 "diag.detail.crashes" = "سسٹم کی %d رپورٹس";
+"diag.detail.hangs" = "اسکرین %ld بار دو سیکنڈ یا زیادہ کے لیے رکی";
+"diag.detail.lastCrash" = "اس ورژن میں %1$ld بار، آخری: %2$@";
 "diag.detail.latency" = "منسلک";
 "diag.detail.lowDisk" = "خالی جگہ کم ہے؛ تلاوتیں ڈاؤن لوڈ نہ ہو سکیں";
 "diag.detail.noCrashes" = "کوئی کریش درج نہیں";

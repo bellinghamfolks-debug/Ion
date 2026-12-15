@@ -84,3 +84,6 @@ offline.pricesNone	Altın ve gümüş fiyatları bağlantı gerektirir; bağlant
 offline.pricesSaved	Son kaydedilen fiyatlar gösteriliyor; bağlantı gelince kendiliğinden güncellenir.
 offline.diagnostics	Raporu göndermek bağlantı gerektirir. Bunun yerine dosya olarak paylaşabilirsiniz.
 offline.citySearch	Şehir aramak bağlantı gerektirir. Mevcut konum ve kayıtlı şehirler çevrimdışı çalışır.
+diag.detail.lastCrash	Bu sürümde %1$ld kez; sonuncusu: %2$@
+diag.check.hangs	Yanıt vermeyen ekran
+diag.detail.hangs	Ekran %ld kez iki saniye veya daha uzun yanıt vermedi

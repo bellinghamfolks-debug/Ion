@@ -143,12 +143,15 @@
 "diag.announce.ok" = "পরীক্ষা শেষ, সবকিছু ঠিক আছে।";
 "diag.check.content" = "কুরআনের বিষয়বস্তু";
 "diag.check.crashes" = "ক্র্যাশ রিপোর্ট";
+"diag.check.hangs" = "স্ক্রিন সাড়া দেয়নি";
 "diag.check.location" = "অবস্থান";
 "diag.check.notifications" = "বিজ্ঞপ্তি ও আজান";
 "diag.check.server" = "সার্ভার সংযোগ";
 "diag.check.storage" = "স্টোরেজ";
 "diag.check.times" = "নামাজের সময়";
 "diag.detail.crashes" = "সিস্টেম থেকে %d টি রিপোর্ট";
+"diag.detail.hangs" = "স্ক্রিন %ld বার দুই সেকেন্ড বা বেশি সাড়া দেয়নি";
+"diag.detail.lastCrash" = "এই সংস্করণে %1$ld বার; সর্বশেষ: %2$@";
 "diag.detail.latency" = "সংযুক্ত";
 "diag.detail.lowDisk" = "খালি জায়গা কম; তিলাওয়াত ডাউনলোড ব্যর্থ হতে পারে";
 "diag.detail.noCrashes" = "কোনো ক্র্যাশ লিপিবদ্ধ নেই";

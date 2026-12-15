@@ -143,12 +143,15 @@
 "diag.announce.ok" = "Check finished. Everything looks fine.";
 "diag.check.content" = "Quran content";
 "diag.check.crashes" = "Crash reports";
+"diag.check.hangs" = "Unresponsive screen";
 "diag.check.location" = "Location";
 "diag.check.notifications" = "Notifications and adhan";
 "diag.check.server" = "Server connection";
 "diag.check.storage" = "Storage";
 "diag.check.times" = "Prayer times";
 "diag.detail.crashes" = "%d reports from the system";
+"diag.detail.hangs" = "The screen stopped responding for two seconds or more %ld times";
+"diag.detail.lastCrash" = "%1$ld times in this version; the last: %2$@";
 "diag.detail.latency" = "Connected";
 "diag.detail.lowDisk" = "Low free space; recitations may fail to download";
 "diag.detail.noCrashes" = "No crashes recorded";

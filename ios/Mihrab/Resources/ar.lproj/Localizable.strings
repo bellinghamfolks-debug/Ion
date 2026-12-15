@@ -143,12 +143,15 @@
 "diag.announce.ok" = "اكتمل الفحص، كل شيء سليم.";
 "diag.check.content" = "محتوى القرآن";
 "diag.check.crashes" = "تقارير الأعطال";
+"diag.check.hangs" = "توقف الاستجابة";
 "diag.check.location" = "الموقع";
 "diag.check.notifications" = "الإشعارات والأذان";
 "diag.check.server" = "الاتصال بالخادم";
 "diag.check.storage" = "مساحة التخزين";
 "diag.check.times" = "مواقيت الصلاة";
 "diag.detail.crashes" = "%d تقارير من النظام";
+"diag.detail.hangs" = "توقفت الشاشة عن الاستجابة ثانيتين أو أكثر %ld مرة";
+"diag.detail.lastCrash" = "%1$ld مرة في هذا الإصدار، آخرها: %2$@";
 "diag.detail.latency" = "متصل";
 "diag.detail.lowDisk" = "المساحة المتاحة قليلة؛ قد يتعذّر تنزيل التلاوات";
 "diag.detail.noCrashes" = "لا أعطال مسجّلة";

@@ -84,3 +84,6 @@ offline.pricesNone	Harga emas dan perak memerlukan koneksi; akan diambil sendiri
 offline.pricesSaved	Menampilkan harga terakhir yang tersimpan; diperbarui sendiri saat koneksi kembali.
 offline.diagnostics	Mengirim laporan memerlukan koneksi. Anda bisa membagikannya sebagai file.
 offline.citySearch	Mencari kota memerlukan koneksi. Lokasi saat ini dan kota tersimpan berfungsi offline.
+diag.detail.lastCrash	%1$ld kali di versi ini; terakhir: %2$@
+diag.check.hangs	Layar tidak merespons
+diag.detail.hangs	Layar berhenti merespons dua detik atau lebih sebanyak %ld kali

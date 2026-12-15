@@ -82,3 +82,6 @@ offline.pricesNone	أسعار الذهب والفضة تحتاج اتصالًا�
 offline.pricesSaved	تُعرض آخر أسعار محفوظة، وتُحدَّث تلقائيًا عند عودة الاتصال.	Showing the last saved prices; they update by themselves when the connection is back.
 offline.diagnostics	إرسال التقرير يحتاج اتصالًا. يمكنك مشاركته كملف بدلًا من ذلك.	Sending the report needs a connection. You can share it as a file instead.
 offline.citySearch	البحث عن المدن يحتاج اتصالًا. الموقع الحالي والمدن المحفوظة تعمل دون إنترنت.	Searching for cities needs a connection. Current location and the saved cities work offline.
+diag.detail.lastCrash	%1$ld مرة في هذا الإصدار، آخرها: %2$@	%1$ld times in this version; the last: %2$@
+diag.check.hangs	توقف الاستجابة	Unresponsive screen
+diag.detail.hangs	توقفت الشاشة عن الاستجابة ثانيتين أو أكثر %ld مرة	The screen stopped responding for two seconds or more %ld times

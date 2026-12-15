@@ -143,12 +143,15 @@
 "diag.announce.ok" = "بررسی تمام شد، همه چیز درست است.";
 "diag.check.content" = "محتوای قرآن";
 "diag.check.crashes" = "گزارش‌های خرابی";
+"diag.check.hangs" = "توقف پاسخ‌گویی";
 "diag.check.location" = "موقعیت";
 "diag.check.notifications" = "اعلان‌ها و اذان";
 "diag.check.server" = "اتصال به سرور";
 "diag.check.storage" = "فضای ذخیره‌سازی";
 "diag.check.times" = "اوقات نماز";
 "diag.detail.crashes" = "%d گزارش از سیستم";
+"diag.detail.hangs" = "صفحه %ld بار دو ثانیه یا بیشتر پاسخ نداد";
+"diag.detail.lastCrash" = "%1$ld بار در این نسخه، آخرین: %2$@";
 "diag.detail.latency" = "متصل";
 "diag.detail.lowDisk" = "فضای خالی کم است؛ ممکن است تلاوت‌ها دریافت نشوند";
 "diag.detail.noCrashes" = "خرابی‌ای ثبت نشده";

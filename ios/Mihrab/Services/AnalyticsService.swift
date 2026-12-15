@@ -147,7 +147,10 @@ final class AnalyticsService {
 extension View {
     /// Counts a visit to a screen in the anonymous statistics.
     func trackScreen(_ name: String) -> some View {
-        onAppear { AnalyticsService.shared.count("screen_\(name)") }
+        onAppear {
+            AnalyticsService.shared.count("screen_\(name)")
+            CrashCapture.noteScreen(name)
+        }
     }
 }
 

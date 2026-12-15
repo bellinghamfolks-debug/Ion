@@ -143,12 +143,15 @@
 "diag.announce.ok" = "Kontrol bitti. Her şey yolunda.";
 "diag.check.content" = "Kur'an içeriği";
 "diag.check.crashes" = "Çökme raporları";
+"diag.check.hangs" = "Yanıt vermeyen ekran";
 "diag.check.location" = "Konum";
 "diag.check.notifications" = "Bildirimler ve ezan";
 "diag.check.server" = "Sunucu bağlantısı";
 "diag.check.storage" = "Depolama";
 "diag.check.times" = "Namaz vakitleri";
 "diag.detail.crashes" = "Sistemden %d rapor";
+"diag.detail.hangs" = "Ekran %ld kez iki saniye veya daha uzun yanıt vermedi";
+"diag.detail.lastCrash" = "Bu sürümde %1$ld kez; sonuncusu: %2$@";
 "diag.detail.latency" = "Bağlı";
 "diag.detail.lowDisk" = "Boş alan az; tilavetler indirilemeyebilir";
 "diag.detail.noCrashes" = "Kayıtlı çökme yok";

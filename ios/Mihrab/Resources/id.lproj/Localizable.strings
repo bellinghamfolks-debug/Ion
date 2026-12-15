@@ -143,12 +143,15 @@
 "diag.announce.ok" = "Pemeriksaan selesai. Semuanya baik.";
 "diag.check.content" = "Konten Al-Qur'an";
 "diag.check.crashes" = "Laporan crash";
+"diag.check.hangs" = "Layar tidak merespons";
 "diag.check.location" = "Lokasi";
 "diag.check.notifications" = "Notifikasi dan azan";
 "diag.check.server" = "Koneksi server";
 "diag.check.storage" = "Penyimpanan";
 "diag.check.times" = "Waktu salat";
 "diag.detail.crashes" = "%d laporan dari sistem";
+"diag.detail.hangs" = "Layar berhenti merespons dua detik atau lebih sebanyak %ld kali";
+"diag.detail.lastCrash" = "%1$ld kali di versi ini; terakhir: %2$@";
 "diag.detail.latency" = "Terhubung";
 "diag.detail.lowDisk" = "Ruang kosong sedikit; murotal mungkin gagal diunduh";
 "diag.detail.noCrashes" = "Tidak ada crash tercatat";

@@ -266,6 +266,33 @@ jobs:
           git add -A && git commit -qm "Unsigned IPA for ${GITHUB_SHA}"
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-ipa
 
+      - name: Publish the symbol map to the mihrab-symbols branch
+        # Function start addresses and names from the build's debug symbols, so crash reports from
+        # this build read as function names on the server. Kept for every build (devices run older ones).
+        if: success()
+        continue-on-error: true
+        working-directory: ios
+        run: |
+          BUILD="${GITHUB_SHA::7}"
+          PRODUCTS=build/DD/Build/Products/Release-iphoneos
+          DWARF="$PRODUCTS/Mihrab.app.dSYM/Contents/Resources/DWARF/Mihrab"
+          [ -f "$DWARF" ] || DWARF="$PRODUCTS/Mihrab.app/Mihrab"
+          UUID=$(dwarfdump --uuid "$DWARF" | awk '/arm64/ {print $2; exit}')
+          echo "symbols from $DWARF uuid $UUID"
+          { echo "# build $BUILD uuid $UUID"
+            nm -n --defined-only "$DWARF" | awk '$2 ~ /^[tT]$/ {print $1, $3}' | xcrun swift-demangle --simplified
+          } > "symbols-$BUILD.txt"
+          wc -l "symbols-$BUILD.txt"; head -3 "symbols-$BUILD.txt"
+          test "$(wc -l < "symbols-$BUILD.txt")" -gt 100
+          REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf sym && mkdir sym && cd sym
+          git init -q
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          if git fetch -q --depth 1 "$REMOTE" mihrab-symbols; then git checkout -q -b mihrab-symbols FETCH_HEAD; else git checkout -q --orphan mihrab-symbols; fi
+          gzip -9 -c "../symbols-$BUILD.txt" > "$BUILD.txt.gz"
+          git add "$BUILD.txt.gz" && git commit -qm "Symbol map for ${GITHUB_SHA}"
+          for i in 1 2 3; do git push -q "$REMOTE" mihrab-symbols && break; git fetch -q --depth 1 "$REMOTE" mihrab-symbols && git rebase -q FETCH_HEAD; done
+
       - uses: actions/upload-artifact@v4
         if: success()
         with:

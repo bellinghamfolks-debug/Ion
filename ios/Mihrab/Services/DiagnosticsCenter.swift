@@ -43,6 +43,19 @@ final class DiagnosticLog: @unchecked Sendable {
         guard let data = try? JSONSerialization.data(withJSONObject: line) else { return }
         lock.lock(); defer { lock.unlock() }
         var lines = (try? String(contentsOf: url, encoding: .utf8))?.split(separator: "\n").map(String.init) ?? []
+        // The same event again (e.g. "scheduled 60" on every opening) updates the last line with
+        // a count and the first time instead of adding a line.
+        if let last = lines.last, var previous = try? JSONSerialization.jsonObject(with: Data(last.utf8)) as? [String: String],
+           previous["c"] == line["c"], previous["m"] == line["m"], previous["b"] == line["b"] {
+            previous["t0"] = previous["t0"] ?? previous["t"]
+            previous["t"] = line["t"]
+            previous["n"] = String((Int(previous["n"] ?? "1") ?? 1) + 1)
+            if let repeated = try? JSONSerialization.data(withJSONObject: previous) {
+                lines[lines.count - 1] = String(decoding: repeated, as: UTF8.self)
+                try? lines.joined(separator: "\n").write(to: url, atomically: true, encoding: .utf8)
+                return
+            }
+        }
         lines.append(String(decoding: data, as: UTF8.self))
         // Nothing is deleted: when the current file is full, its older half moves to a monthly
         // archive next to it, which stays on the device.
@@ -316,8 +329,23 @@ final class DiagnosticsCenter {
         // Crashes and logs
         let crashes = DiagnosticsService.shared.storedReports()
         r["systemReports"] = crashes
-        checks.append(HealthCheck(id: "crash", level: crashes.isEmpty ? .ok : .warning, titleKey: "diag.check.crashes",
-                                  detail: crashes.isEmpty ? L10n.t("diag.detail.noCrashes") : L10n.t("diag.detail.crashes", crashes.count)))
+        let own = CrashCapture.storedCrashes()
+        r["crashes"] = own
+        // Crashes of this build count; earlier builds' crashes stay in the report but are not a warning.
+        let thisBuild = own.filter { ($0["build"] as? String) == AppConfig.buildID }
+        if let last = thisBuild.first {
+            let what = (last["reason"] as? String).flatMap { $0.isEmpty ? nil : $0 } ?? (last["name"] as? String ?? "")
+            checks.append(HealthCheck(id: "crash", level: .warning, titleKey: "diag.check.crashes",
+                                      detail: L10n.t("diag.detail.lastCrash", thisBuild.count, String(what.prefix(160)))))
+        } else {
+            checks.append(HealthCheck(id: "crash", level: crashes.isEmpty ? .ok : .warning, titleKey: "diag.check.crashes",
+                                      detail: crashes.isEmpty ? L10n.t("diag.detail.noCrashes") : L10n.t("diag.detail.crashes", crashes.count)))
+        }
+        let hangs = DiagnosticLog.shared.entries().filter { $0["c"] == "hang" && $0["b"] == AppConfig.buildID }
+        if !hangs.isEmpty {
+            checks.append(HealthCheck(id: "hang", level: .warning, titleKey: "diag.check.hangs",
+                                      detail: L10n.t("diag.detail.hangs", hangs.reduce(0) { $0 + (Int($1["n"] ?? "1") ?? 1) })))
+        }
         r["events"] = DiagnosticLog.shared.entries()
         r["archivedEvents"] = DiagnosticLog.shared.archivedEntries()
         // Reading the system log can take seconds; doing it on the main thread froze the screen

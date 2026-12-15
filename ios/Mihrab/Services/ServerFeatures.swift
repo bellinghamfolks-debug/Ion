@@ -134,6 +134,16 @@ enum PushRegistration {
 }
 
 final class MihrabAppDelegate: NSObject, UIApplicationDelegate {
+    func application(_ application: UIApplication,
+                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        // Unit tests run inside the app; their own crash handling stays in charge there.
+        if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil { // l10n-ignore (environment key)
+            CrashCapture.install()
+            HangWatchdog.shared.start()
+        }
+        return true
+    }
+
     func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
         Task { @MainActor in PushRegistration.didRegister(token: deviceToken) }
     }

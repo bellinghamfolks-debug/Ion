@@ -37,9 +37,19 @@ final class DiagnosticLog: @unchecked Sendable {
 
     private var url: URL { DiagnosticsStorage.root.appendingPathComponent("events.jsonl") }
 
+    /// Writes happen on this queue so that logging never does file work on the main thread.
+    private let queue = DispatchQueue(label: "mihrab.diagnostics.log", qos: .utility) // l10n-ignore (queue label)
+
     func record(_ category: String, _ message: String) {
         let line: [String: String] = ["t": ISO8601DateFormatter().string(from: Date()), "c": category,
                                       "m": String(message.prefix(500)), "b": AppConfig.buildID]
+        queue.async { [self] in append(line) }
+    }
+
+    /// Waits for pending writes (for the report and tests).
+    func flush() { queue.sync {} }
+
+    private func append(_ line: [String: String]) {
         guard let data = try? JSONSerialization.data(withJSONObject: line) else { return }
         lock.lock(); defer { lock.unlock() }
         var lines = (try? String(contentsOf: url, encoding: .utf8))?.split(separator: "\n").map(String.init) ?? []
@@ -84,6 +94,7 @@ final class DiagnosticLog: @unchecked Sendable {
 
     /// Every archived entry (oldest first), for the report.
     func archivedEntries(limit: Int = 2000) -> [[String: String]] {
+        flush()
         lock.lock(); defer { lock.unlock() }
         let dir = url.deletingLastPathComponent()
         let files = ((try? FileManager.default.contentsOfDirectory(atPath: dir.path)) ?? [])
@@ -97,6 +108,7 @@ final class DiagnosticLog: @unchecked Sendable {
     }
 
     func entries() -> [[String: String]] {
+        flush()
         lock.lock(); defer { lock.unlock() }
         let text = (try? String(contentsOf: url, encoding: .utf8)) ?? ""
         return text.split(separator: "\n").compactMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: String] }
@@ -104,6 +116,7 @@ final class DiagnosticLog: @unchecked Sendable {
 
     /// Only for "Erase all my data", which the user asks for explicitly.
     func clear() {
+        flush()
         lock.lock(); defer { lock.unlock() }
         try? FileManager.default.removeItem(at: url.deletingLastPathComponent())
     }

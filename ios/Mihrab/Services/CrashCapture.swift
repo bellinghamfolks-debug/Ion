@@ -354,7 +354,12 @@ final class HangWatchdog: @unchecked Sendable {
         }
         #endif
         thread_resume(mainThread)
-        return (0..<count).map { CrashCapture.describe(buffer[$0] & 0x0000_000F_FFFF_FFFF) }
+        #if arch(arm64)
+        let mask: UInt = 0x0000_000F_FFFF_FFFF // strips pointer-authentication bits
+        #else
+        let mask: UInt = .max
+        #endif
+        return (0..<count).map { CrashCapture.describe(buffer[$0] & mask) }
     }
 
     /// Each frame record holds the caller's frame pointer and the return address.

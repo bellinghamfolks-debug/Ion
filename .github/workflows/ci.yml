@@ -134,6 +134,8 @@ jobs:
         run: |
           UDID="${{ steps.sim.outputs.udid }}"
           xcrun simctl boot "$UDID" || true
+          # A fully booted simulator avoids "Timed out waiting for AX loaded notification".
+          xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1 || true
           # One retry: the simulator's test runner sometimes fails to start ("AX loaded notification").
           run_nav() {
             xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
@@ -153,7 +155,15 @@ jobs:
             fi
             grep -E "error:" nav-test.log | head -3 | while read -r l; do echo "::warning title=UI test::${l:0:400}"; done
           }
-          { run_nav || { echo "first attempt failed:"; grep -E "error:|failed" nav-test.log | head -5; hang_report; run_nav; }; } && { echo "NAVIGATION TEST PASSED"; hang_report; } || {
+          attempt_summary() {
+            grep -E "Test Case .*(passed|failed)|error:|Testing failed|encountered an error" nav-test.log | cut -c1-300 | head -20
+            echo "--- end of the attempt's log ---"; tail -15 nav-test.log | cut -c1-300
+          }
+          { run_nav || { echo "first attempt failed:"; attempt_summary; hang_report
+                         xcrun simctl shutdown "$UDID" || true; xcrun simctl boot "$UDID" || true
+                         xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1 || true; run_nav; }; } \
+            && { echo "NAVIGATION TEST PASSED"; attempt_summary; hang_report; } || {
+              attempt_summary
               hang_report
               echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
               python3 Scripts/print_crash_reports.py

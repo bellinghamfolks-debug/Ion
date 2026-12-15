@@ -239,6 +239,8 @@ jobs:
       - name: Build unsigned iPhone IPA
         working-directory: ios
         run: |
+          # Newer Xcode images ship without the Metal toolchain that the shaders need for devices.
+          xcodebuild -downloadComponent MetalToolchain > /dev/null 2>&1 || xcodebuild -downloadComponent MetalToolchain || true
           status=0
           xcodebuild build -project Mihrab.xcodeproj -scheme Mihrab -configuration Release \
             -destination 'generic/platform=iOS' -derivedDataPath build/DD \

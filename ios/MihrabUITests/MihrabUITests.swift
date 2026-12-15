@@ -104,7 +104,7 @@ final class MihrabUITests: XCTestCase {
         XCTAssertTrue(app.wait(for: .runningForeground, timeout: 5))
     }
 
-    /// The assistant used to freeze at the second question. Three questions in a row (long
+    /// The assistant used to freeze at the second question. Five questions in a row (long
     /// answers, a duplicated verse reference) must each get an answer, and the app must still respond.
     func testAssistantAnswersSeveralQuestionsInARow() {
         app.terminate()
@@ -119,10 +119,10 @@ final class MihrabUITests: XCTestCase {
         let field = app.descendants(matching: .any).matching(identifier: "assistant.input").firstMatch
         let send = app.buttons["assistant.sendButton"]
         let answers = app.descendants(matching: .any).matching(identifier: "assistant.answer")
-        for n in 1...3 {
+        for n in 1...5 {
             XCTAssertTrue(field.waitForExistence(timeout: 5))
             field.tap()
-            field.typeText("سؤال \(n)")
+            field.typeText("ما معنى هذا السؤال رقم \(n) وما دليله من القرآن؟")
             XCTAssertTrue(send.waitForExistence(timeout: 5))
             send.tap()
             let answer = answers.element(boundBy: n - 1)

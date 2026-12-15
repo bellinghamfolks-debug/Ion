@@ -10,10 +10,7 @@ import PrayerKit
 /// app at the second question.
 struct AssistantView: View {
     @Environment(AppModel.self) private var model
-    @State private var question = ""
-    @State private var scrolledID: UUID?
     @State private var confirmClear = false
-    @FocusState private var typing: Bool
     @AccessibilityFocusState private var focusedMessage: UUID?
 
     var body: some View {
@@ -23,6 +20,7 @@ struct AssistantView: View {
                 MessageStateView(systemImage: "bubble.left.and.exclamationmark.bubble.right", title: "assistant.unavailable.title",
                                  message: "assistant.unavailable.body")
             } else {
+                ScrollViewReader { proxy in
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
                         if assistant.messages.isEmpty {
@@ -41,14 +39,18 @@ struct AssistantView: View {
                     }
                     .padding(.horizontal)
                     .padding(.vertical, 12)
-                    .scrollTargetLayout()
                 }
                 .defaultScrollAnchor(.bottom)
-                .scrollPosition(id: $scrolledID, anchor: .bottom)
                 .scrollDismissesKeyboard(.interactively)
                 .safeAreaInset(edge: .bottom, spacing: 0) {
-                    InputBar(question: $question, typing: $typing, isLoading: assistant.isLoading,
-                             send: { ask(question) }, stop: { assistant.stop() })
+                    // The text being typed lives in the bar: typing never redraws the conversation.
+                    InputBar(isLoading: assistant.isLoading, send: ask, stop: { assistant.stop() })
+                }
+                .onChange(of: assistant.messages.last?.id) { _, id in
+                    guard let id else { return }
+                    // One jump, no animation, only when a message is added.
+                    DispatchQueue.main.async { proxy.scrollTo(id, anchor: .bottom) }
+                }
                 }
             }
         }
@@ -71,9 +73,7 @@ struct AssistantView: View {
             Button("common.cancel", role: .cancel) {}
         }
         .onChange(of: assistant.messages.last?.id) { _, id in
-            guard let id else { return }
-            scrolledID = id
-            guard let last = assistant.messages.last, last.role != .user else { return }
+            guard let id, let last = assistant.messages.last, last.role != .user else { return }
             if last.role == .assistant { MisbahaFeedback.shared.aligned() }
             // VoiceOver moves to the answer and reads it.
             if UIAccessibility.isVoiceOverRunning {
@@ -88,7 +88,6 @@ struct AssistantView: View {
     private func ask(_ text: String) {
         let q = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !q.isEmpty, !model.assistant.isLoading else { return }
-        question = ""
         model.assistant.send(q, quran: model.content.quran)
     }
 }
@@ -162,7 +161,6 @@ private struct MessageRow: View {
             HStack {
                 Spacer(minLength: 40)
                 Text(message.text)
-                    .textSelection(.enabled)
                     .padding(.horizontal, 14).padding(.vertical, 10)
                     .background(Theme.accent.opacity(0.16), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
             }
@@ -203,7 +201,6 @@ private struct AnswerCard: View {
                     Label("assistant.referToScholar", systemImage: "person.fill.questionmark").font(.subheadline.weight(.semibold))
                 }
                 Text(message.text)
-                    .textSelection(.enabled)
                     .lineSpacing(4)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -301,35 +298,34 @@ private struct ThinkingRow: View {
 }
 
 private struct InputBar: View {
-    @Binding var question: String
-    var typing: FocusState<Bool>.Binding
     let isLoading: Bool
-    let send: () -> Void
+    let send: (String) -> Void
     let stop: () -> Void
+    @State private var question = ""
     @State private var connectivity = Connectivity.shared
 
     private var canSend: Bool {
         !question.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && !isLoading && connectivity.isOnline
     }
 
+    private func submit() {
+        guard canSend else { return }
+        let q = question
+        question = ""
+        send(q)
+    }
+
     var body: some View {
-        HStack(alignment: .bottom, spacing: 10) {
-            TextField("assistant.placeholder", text: $question, axis: .vertical)
-                .lineLimit(1...5)
-                .padding(.horizontal, 12).padding(.vertical, 9)
-                .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 20, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
-                .focused(typing)
+        HStack(spacing: 10) {
+            // One line: a field that grows as you type changed the height of the whole screen
+            // on every key while the conversation laid itself out again.
+            TextField("assistant.placeholder", text: $question)
+                .padding(.horizontal, 14).frame(minHeight: 44)
+                .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
                 .submitLabel(.send)
+                .onSubmit(submit)
                 .accessibilityIdentifier("assistant.input") // l10n-ignore (UI test identifier)
-                .onSubmit { if canSend { send() } }
-                .onChange(of: question) { _, value in
-                    // Return on the keyboard sends instead of adding a line.
-                    if value.hasSuffix("\n") {
-                        question = String(value.dropLast())
-                        if canSend { send() }
-                    }
-                }
             if isLoading {
                 Button(action: stop) {
                     Image(systemName: "stop.fill").font(.headline)
@@ -338,7 +334,7 @@ private struct InputBar: View {
                 }
                 .accessibilityLabel(Text("assistant.stop"))
             } else {
-                Button(action: send) {
+                Button(action: submit) {
                     ZStack {
                         StarPolygon(points: 8, innerRatio: 0.86).fill(MihrabPalette.goldLeaf)
                         Image(systemName: "arrow.up").font(.headline.weight(.bold)).foregroundStyle(MihrabPalette.ink)

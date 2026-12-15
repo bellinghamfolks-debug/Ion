@@ -153,7 +153,7 @@ jobs:
             fi
             grep -E "error:" nav-test.log | head -3 | while read -r l; do echo "::warning title=UI test::${l:0:400}"; done
           }
-          { run_nav || { echo "first attempt failed:"; grep -E "error:|failed" nav-test.log | head -5; hang_report; run_nav; }; } && echo "NAVIGATION TEST PASSED" || {
+          { run_nav || { echo "first attempt failed:"; grep -E "error:|failed" nav-test.log | head -5; hang_report; run_nav; }; } && { echo "NAVIGATION TEST PASSED"; hang_report; } || {
               hang_report
               echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
               python3 Scripts/print_crash_reports.py

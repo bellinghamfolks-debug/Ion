@@ -87,6 +87,8 @@ class HadithSpellingTests(unittest.TestCase):
         self.assertEqual(fix("مع القرآن فى صحيفة"), "مع القرآن في صحيفة")
         self.assertEqual(fix("الجريد الذى هو سقف"), "الجريد الذي هو سقف")
         self.assertEqual(fix("الروح من أمر ربى، وما"), "الروح من أمر ربي، وما")
+        self.assertEqual(fix("اكتبوا لأبى شاه"), "اكتبوا لأبي شاه")
+        self.assertEqual(fix("\u064a\u064f\u0628\u064e\u0651\u0650\u0646\u064f النبي"), "يُبَيِّنُ النبي")
         # Words that really end in alif maqsura stay: Mina, "built", "meant", "on".
         for kept in ("إلى منى", "من بنى لله مسجدا", "وإياهما عنى الله", "على الصلاة", "فىء"):
             self.assertEqual(fix(kept), kept)

@@ -145,14 +145,26 @@ final class MihrabUITests: XCTestCase {
         zakat.tap()
         for id in ["cash", "bank", "goldGrams", "silverGrams", "trade", "receivables", "debts"] {
             let field = app.textFields["zakat.\(id)"]
-            XCTAssertTrue(field.waitForExistence(timeout: 5), "No field \(id)")
-            for _ in 0..<6 where !field.isHittable { app.swipeUp() }
+            reveal(field)
+            XCTAssertTrue(field.exists && field.isHittable, "No field \(id)")
             field.tap()
             field.typeText("125")
             let done = app.buttons["keyboard.done"]
             XCTAssertTrue(done.waitForExistence(timeout: 3), "No Done button for \(id)")
             done.tap()
             XCTAssertEqual(field.value as? String, "125", "The field \(id) did not take the number")
+        }
+    }
+
+    /// Scrolls a little at a time until the element is on screen (a full swipe can pass it).
+    private func reveal(_ element: XCUIElement) {
+        let window = app.windows.firstMatch
+        for _ in 0..<12 {
+            if element.exists && element.isHittable { return }
+            let from = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.68))
+            let to = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: element.exists ? 0.5 : 0.82))
+            // Not in the list yet: further down. In the list but covered: a little up.
+            if element.exists { from.press(forDuration: 0.05, thenDragTo: to) } else { from.press(forDuration: 0.05, thenDragTo: window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42))) }
         }
     }
 }

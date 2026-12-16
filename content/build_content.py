@@ -193,8 +193,10 @@ def fetch_hadith(limit: int, languages: list[str]) -> list[dict]:
 # Typos found in the source's texts by the content review (whole words only): a final yaa
 # written as alif maqsura where the word is unambiguous, and doubled vowel marks.
 HADITH_FIXES = [
-    ("فى", "في"), ("الذى", "الذي"), ("التى", "التي"), ("أمر ربى", "أمر ربي"),
-    ("يُبَِّنُ", "يُبَيِّنُ"), ("لَهَيِِّنٌ", "لَهَيِّنٌ"),
+    ("فى", "في"), ("الذى", "الذي"), ("التى", "التي"), ("أمر ربى", "أمر ربي"), ("لأبى", "لأبي"),
+    # Doubled or misplaced vowel marks, as the source writes them (shadda before kasra).
+    ("\u064a\u064f\u0628\u064e\u0651\u0650\u0646\u064f", "يُبَيِّنُ"),
+    ("\u0644\u064e\u0647\u064e\u064a\u0651\u0650\u0650\u0646\u064c", "لَهَيِّنٌ"),
 ]
 _AR = "\u0621-\u064A\u064B-\u0652\u0670"
 

@@ -1,48 +1,21 @@
-name: Reference prayer methods
+name: AlarmKit interface
 on:
   push:
     branches: [mihrab-server-check]
 jobs:
-  check:
-    runs-on: ubuntu-latest
+  sdk:
+    runs-on: macos-15-intel
     steps:
-      - name: Methods
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - name: Dump AlarmKit
         run: |
-          curl -s https://api.aladhan.com/v1/methods | python3 -c "import json,sys
-          d=json.load(sys.stdin)['data']
-          for k,v in d.items(): print('METHOD', k, json.dumps(v, ensure_ascii=False))"
-      - name: Timings
-        run: |
-          while read name lat lon m; do
-            sleep 1
-            curl -s "https://api.aladhan.com/v1/timings/12-12-2026?latitude=$lat&longitude=$lon&method=$m" | python3 -c "import json,sys
-          d=json.load(sys.stdin)['data']; t=d['timings']; me=d['meta']
-          print('TIME', '$name', '$lat', '$lon', '$m', me.get('timezone'), t['Fajr'], t['Sunrise'], t['Dhuhr'], t['Asr'], t['Maghrib'], t['Isha'], json.dumps(me.get('offset')), json.dumps(me.get('method',{}).get('params')))"
-          done <<'LIST'
-          Riyadh 24.7136 46.6753 4
-          Makkah 21.4225 39.8262 4
-          Dubai 25.2048 55.2708 16
-          Kuwait 29.3759 47.9774 9
-          Doha 25.2854 51.5310 10
-          Cairo 30.0444 31.2357 5
-          Istanbul 41.0082 28.9784 13
-          Ankara 39.9334 32.8597 13
-          Tehran 35.6892 51.3890 7
-          Karachi 24.8607 67.0011 1
-          Dhaka 23.8103 90.4125 1
-          Jakarta -6.2088 106.8456 20
-          KualaLumpur 3.1390 101.6869 17
-          Singapore 1.3521 103.8198 11
-          Casablanca 33.5731 -7.5898 21
-          Algiers 36.7538 3.0588 19
-          Tunis 36.8065 10.1815 18
-          Amman 31.9454 35.9284 23
-          Paris 48.8566 2.3522 12
-          London 51.5074 -0.1278 15
-          NewYork 40.7128 -74.0060 2
-          Moscow 55.7558 37.6173 14
-          Lisbon 38.7223 -9.1393 22
-          Oslo 59.9139 10.7522 3
-          Sydney -33.8688 151.2093 3
-          Johannesburg -26.2041 28.0473 3
-          LIST
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path); echo "SDK $SDK"; xcodebuild -version
+          F="$SDK/System/Library/Frameworks/AlarmKit.framework"
+          ls -R "$F" | head -40
+          I=$(find "$F" -name "arm64e-apple-ios.swiftinterface" -o -name "arm64-apple-ios.swiftinterface" | head -1)
+          echo "INTERFACE $I"
+          sed 's/^/AK| /' "$I"
+          echo "=== ActivityKit AlertSound ==="
+          A=$(find "$SDK/System/Library/Frameworks/ActivityKit.framework" -name "arm64e-apple-ios.swiftinterface" | head -1)
+          grep -n "AlertSound\|struct AlertConfiguration\|func named\|case named\|static var \`default\`" "$A" | sed 's/^/AC| /' | head -40

@@ -36,18 +36,18 @@ struct ZakatCalculatorView: View {
                 pricesStatus
             } header: { Text("zakat.prices") }
             Section("zakat.assets") {
-                DecimalField(title: "zakat.cash", value: $input.cash)
-                DecimalField(title: "zakat.bank", value: $input.bankBalances)
-                DecimalField(title: "zakat.goldGrams", value: $input.goldGrams, unit: "zakat.gramUnit")
+                DecimalField(title: "zakat.cash", value: $input.cash, id: "zakat.cash")
+                DecimalField(title: "zakat.bank", value: $input.bankBalances, id: "zakat.bank")
+                DecimalField(title: "zakat.goldGrams", value: $input.goldGrams, unit: "zakat.gramUnit", id: "zakat.goldGrams")
                 Picker("zakat.goldKarat", selection: $goldKarat) {
                     ForEach([24, 22, 21, 18], id: \.self) { k in Text(L10n.t("zakat.karat", k)).tag(k) }
                 }
-                DecimalField(title: "zakat.silverGrams", value: $input.silverGrams, unit: "zakat.gramUnit")
-                DecimalField(title: "zakat.trade", value: $input.tradeGoodsValue)
-                DecimalField(title: "zakat.receivables", value: $input.receivables)
+                DecimalField(title: "zakat.silverGrams", value: $input.silverGrams, unit: "zakat.gramUnit", id: "zakat.silverGrams")
+                DecimalField(title: "zakat.trade", value: $input.tradeGoodsValue, id: "zakat.trade")
+                DecimalField(title: "zakat.receivables", value: $input.receivables, id: "zakat.receivables")
             }
             Section("zakat.liabilities") {
-                DecimalField(title: "zakat.debts", value: $input.debtsDueNow)
+                DecimalField(title: "zakat.debts", value: $input.debtsDueNow, id: "zakat.debts")
                 Toggle("zakat.hawl", isOn: $input.hawlCompleted)
             }
             Section("zakat.result") {
@@ -144,22 +144,46 @@ struct DecimalField: View {
     let title: LocalizedStringKey
     @Binding var value: Decimal
     var unit: LocalizedStringKey?
+    /// For UI tests.
+    var id: String = ""
     @State private var text = ""
     @FocusState private var focused: Bool
 
+    /// The field itself is the one VoiceOver element of the row (its name, unit and value), so a
+    /// double-tap always starts editing; the visible label is for sight only. Tapping anywhere on
+    /// the row edits too, and "Done" above the number pad closes it.
     var body: some View {
-        LabeledContent(title) {
+        HStack(alignment: .center, spacing: 10) {
+            Text(title)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .accessibilityHidden(true)
             HStack(spacing: 6) {
-                TextField(title, text: $text, prompt: Text(verbatim: "0"))
+                TextField(text: $text, prompt: Text(verbatim: "0")) { Text(title) }
                     .keyboardType(.decimalPad)
                     .multilineTextAlignment(.trailing)
                     .focused($focused)
+                    .accessibilityLabel(unit.map { Text(title) + Text(verbatim: "، ") + Text($0) } ?? Text(title))
+                    .accessibilityHint(Text("zakat.field.hint"))
+                    .accessibilityIdentifier(id)
                     .onChange(of: text) { _, t in
                         if let d = Self.parse(t) { if d != value { value = d } } else if t.isEmpty { value = 0 }
                     }
-                if let unit { Text(unit).foregroundStyle(.secondary) }
+                if let unit { Text(unit).foregroundStyle(.secondary).accessibilityHidden(true) }
             }
-            .frame(maxWidth: 170)
+            .frame(width: 140)
+        }
+        .frame(minHeight: 44)
+        .contentShape(Rectangle())
+        .onTapGesture { focused = true }
+        .toolbar {
+            if focused {
+                ToolbarItemGroup(placement: .keyboard) {
+                    Spacer()
+                    Button("common.done") { focused = false }
+                        .accessibilityIdentifier("keyboard.done") // l10n-ignore (UI test identifier)
+                }
+            }
         }
         .onAppear { text = Self.display(value) }
         .onChange(of: value) { _, v in

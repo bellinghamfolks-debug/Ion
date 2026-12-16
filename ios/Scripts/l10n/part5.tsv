@@ -77,7 +77,7 @@ zakat.currency	العملة	Currency
 zakat.prices	الأسعار	Prices
 zakat.goldPrice	سعر غرام الذهب (عيار 24)	Price of 1 g gold (24k)
 zakat.silverPrice	سعر غرام الفضة	Price of 1 g silver
-zakat.gramUnit	لكل غرام	per gram
+zakat.gramUnit	غرام	g
 zakat.nisabBasis	أساس النصاب	Nisab basis
 zakat.nisab.gold	الذهب (85 غرامًا)	Gold (85 g)
 zakat.nisab.silver	الفضة (595 غرامًا)	Silver (595 g)

@@ -835,6 +835,7 @@
 "zakat.disclaimer" = "An estimate for common cases. For complex wealth such as shares, property or businesses, consult a scholar.";
 "zakat.due" = "Zakat due (2.5 percent)";
 "zakat.enterPrice" = "Enter the price";
+"zakat.field.hint" = "Double-tap and type the number, then choose Done above the number pad.";
 "zakat.fitr.amount" = "Amount";
 "zakat.fitr.cost" = "Approximate cost";
 "zakat.fitr.intro" = "One sa' of the local staple food per person, estimated at about 3 kg of rice.";
@@ -847,7 +848,7 @@
 "zakat.goldGrams" = "Gold (grams)";
 "zakat.goldKarat" = "Your gold's karat";
 "zakat.goldPrice" = "Price of 1 g gold (24k)";
-"zakat.gramUnit" = "per gram";
+"zakat.gramUnit" = "g";
 "zakat.hawl" = "A lunar year has passed on the nisab";
 "zakat.intro" = "Enter what you own now. Gold and silver prices are filled in with today's market price, and you can change them.";
 "zakat.karat" = "%dk";

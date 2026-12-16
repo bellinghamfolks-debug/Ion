@@ -835,6 +835,7 @@
 "zakat.disclaimer" = "Perkiraan untuk kasus umum. Untuk harta yang rumit seperti saham, properti, atau usaha, tanyakan kepada ulama.";
 "zakat.due" = "Zakat wajib (2,5 persen)";
 "zakat.enterPrice" = "Masukkan harga";
+"zakat.field.hint" = "Ketuk dua kali dan ketik angkanya, lalu pilih Selesai di atas papan angka.";
 "zakat.fitr.amount" = "Jumlah";
 "zakat.fitr.cost" = "Perkiraan biaya";
 "zakat.fitr.intro" = "Satu sha' makanan pokok setempat per orang, diperkirakan sekitar 3 kg beras.";
@@ -847,7 +848,7 @@
 "zakat.goldGrams" = "Emas (gram)";
 "zakat.goldKarat" = "Kadar emas Anda";
 "zakat.goldPrice" = "Harga 1 g emas (24k)";
-"zakat.gramUnit" = "per gram";
+"zakat.gramUnit" = "gram";
 "zakat.hawl" = "Nisab telah mencapai satu tahun hijriah";
 "zakat.intro" = "Masukkan apa yang Anda miliki sekarang. Harga emas dan perak diisi otomatis dengan harga pasar hari ini, dan Anda dapat mengubahnya.";
 "zakat.karat" = "%d karat";

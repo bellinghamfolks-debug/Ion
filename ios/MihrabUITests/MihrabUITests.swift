@@ -133,4 +133,26 @@ final class MihrabUITests: XCTestCase {
         let settings = app.buttons["more.settings"]
         XCTAssertTrue(settings.waitForExistence(timeout: 5), "The app stopped responding after the assistant")
     }
+
+    /// Every amount in the zakat calculator takes a number (with VoiceOver some did not), and
+    /// "Done" above the number pad closes it.
+    func testZakatFieldsTakeNumbers() {
+        let tabs = app.tabBars.firstMatch
+        XCTAssertTrue(tabs.waitForExistence(timeout: 10))
+        tabs.buttons.element(boundBy: 4).tap()
+        let zakat = app.buttons["more.zakat"]
+        XCTAssertTrue(zakat.waitForExistence(timeout: 5))
+        zakat.tap()
+        for id in ["cash", "bank", "goldGrams", "silverGrams", "trade", "receivables", "debts"] {
+            let field = app.textFields["zakat.\(id)"]
+            XCTAssertTrue(field.waitForExistence(timeout: 5), "No field \(id)")
+            for _ in 0..<6 where !field.isHittable { app.swipeUp() }
+            field.tap()
+            field.typeText("125")
+            let done = app.buttons["keyboard.done"]
+            XCTAssertTrue(done.waitForExistence(timeout: 3), "No Done button for \(id)")
+            done.tap()
+            XCTAssertEqual(field.value as? String, "125", "The field \(id) did not take the number")
+        }
+    }
 }

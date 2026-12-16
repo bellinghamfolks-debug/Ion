@@ -835,6 +835,7 @@
 "zakat.disclaimer" = "Yaygın durumlar için bir tahmindir. Hisse, gayrimenkul ya da işletme gibi karmaşık varlıklar için bir âlime danışın.";
 "zakat.due" = "Verilecek zekât (yüzde 2,5)";
 "zakat.enterPrice" = "Fiyatı girin";
+"zakat.field.hint" = "İki kez dokunup sayıyı yazın, sonra tuş takımının üstündeki Bitti’yi seçin.";
 "zakat.fitr.amount" = "Miktar";
 "zakat.fitr.cost" = "Yaklaşık tutar";
 "zakat.fitr.intro" = "Kişi başına yöredeki temel gıdadan bir sa', yaklaşık 3 kg pirinç olarak tahmin edilir.";
@@ -847,7 +848,7 @@
 "zakat.goldGrams" = "Altın (gram)";
 "zakat.goldKarat" = "Altınınızın ayarı";
 "zakat.goldPrice" = "1 g altın fiyatı (24 ayar)";
-"zakat.gramUnit" = "gram başına";
+"zakat.gramUnit" = "gram";
 "zakat.hawl" = "Nisap üzerinden kameri yıl geçti";
 "zakat.intro" = "Şu an sahip olduklarınızı girin. Altın ve gümüş fiyatları bugünün piyasa fiyatıyla doldurulur; dilerseniz değiştirebilirsiniz.";
 "zakat.karat" = "%d ayar";

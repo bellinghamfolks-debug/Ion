@@ -4,6 +4,7 @@ import SwiftUI
 import UIKit
 import PrayerKit
 #if canImport(AlarmKit)
+import ActivityKit
 import AlarmKit
 #endif
 

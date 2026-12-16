@@ -14,6 +14,9 @@ struct MihrabWidgetBundle: WidgetBundle {
         TasbeehWidget()
         PrayerLiveActivity()
         if #available(iOS 18.0, *) { QiblaControlWidget() }
+        #if canImport(AlarmKit)
+        if #available(iOS 26.1, *) { PrayerAlarmActivity() }
+        #endif
     }
 }
 

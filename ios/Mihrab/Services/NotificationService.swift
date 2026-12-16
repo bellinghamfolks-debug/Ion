@@ -57,7 +57,11 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
                                    hijriTomorrow: hijri.hijriDate(for: next)))
         }
 
-        let plan = NotificationPlanner.build(days: days, preferences: settings.reminders, now: now)
+        // A prayer whose alarm rings at its time gets no adhan notification as well.
+        var preferences = settings.reminders
+        let replaced = await MainActor.run { Prayer.allCases.filter { PrayerAlarmCenter.shared.replacesNotification(for: $0) } }
+        for prayer in replaced { preferences[prayer].enabled = false }
+        let plan = NotificationPlanner.build(days: days, preferences: preferences, now: now)
         center.removeAllPendingNotificationRequests()
         for item in plan {
             let content = makeContent(item, settings: settings, zone: zone)

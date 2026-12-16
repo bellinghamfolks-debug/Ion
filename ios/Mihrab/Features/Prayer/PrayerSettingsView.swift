@@ -144,6 +144,8 @@ struct NotificationSettingsView: View {
                 Section { Button("onboarding.notifications.allow") { Task { await NotificationService.shared.requestAuthorization(); await refresh() } } }
             }
 
+            PrayerAlarmSection()
+
             AdhanSection()
 
             Section {
@@ -295,3 +297,89 @@ struct PrayerAlertDetail: View {
         .onDisappear { AdhanLibrary.shared.stopPreview() }
     }
 }
+
+/// Prayer alarms: off until switched on here, and off again with the same switch. They ring like
+/// the Clock app's alarms, for the prayers chosen, at the time or a few minutes before.
+struct PrayerAlarmSection: View {
+    @Environment(AppModel.self) private var model
+    @State private var center = PrayerAlarmCenter.shared
+    @State private var asking = false
+
+    private let before = [5, 10, 15, 20, 30, 45, 60]
+
+    var body: some View {
+        Section {
+            if center.access == .unsupported {
+                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
+            } else {
+                Toggle(isOn: enabled) { Label("alarms.enable", systemImage: "alarm") }
+                    .disabled(asking)
+                    .accessibilityIdentifier("alarms.enable") // l10n-ignore (UI test identifier)
+                if center.preferences.enabled && center.access == .denied {
+                    Label("alarms.denied", systemImage: "exclamationmark.triangle").foregroundStyle(.orange)
+                    Button("notifications.openSettings") {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    }
+                }
+                if center.preferences.enabled && center.access == .allowed {
+                    ForEach(Prayer.allCases) { prayer in
+                        Toggle(isOn: Binding(
+                            get: { center.preferences.includes(prayer) },
+                            set: { on in
+                                if on { center.preferences.prayers.insert(prayer.rawValue) } else { center.preferences.prayers.remove(prayer.rawValue) }
+                            })) {
+                            Label(prayer.localizedName, systemImage: prayer.symbolName)
+                        }
+                    }
+                    Picker("alarms.when", selection: $center.preferences.minutesBefore) {
+                        Text("alarms.atTime").tag(0)
+                        ForEach(before, id: \.self) { Text(L10n.t("alarms.minutesBefore", $0)).tag($0) }
+                    }
+                    Toggle("alarms.adhanSound", isOn: $center.preferences.adhanSound)
+                    Picker("alarms.snooze", selection: Binding(
+                        get: { center.preferences.snoozeMinutes ?? 0 },
+                        set: { center.preferences.snoozeMinutes = $0 == 0 ? nil : $0 })) {
+                        Text("common.off").tag(0)
+                        ForEach([5, 10, 15], id: \.self) { Text(L10n.t("alarms.snoozeMinutes", $0)).tag($0) }
+                    }
+                    if let next = center.next {
+                        LabeledContent("alarms.next") {
+                            Text(verbatim: "\(next.prayer.localizedName) \(TimeText.time(next.date, zone: model.timeZone, settings: model.settings))")
+                        }
+                    } else if center.preferences.prayers.isEmpty || center.scheduled == 0 {
+                        Text("alarms.none").foregroundStyle(.secondary)
+                    }
+                    if center.limitReached {
+                        Text("alarms.limit").font(.footnote).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        } header: { Text("alarms.section") } footer: { Text("alarms.footer") }
+        .onAppear { center.refreshAccess() }
+        .onChange(of: center.preferences) { _, _ in model.prayerAlarmsChanged() }
+    }
+
+    private var enabled: Binding<Bool> {
+        Binding {
+            center.preferences.enabled
+        } set: { on in
+            guard on else {
+                center.preferences.enabled = false
+                announce(L10n.t("alarms.turnedOff"))
+                return
+            }
+            Task {
+                asking = true
+                let allowed = center.access == .allowed ? true : await center.requestAccess()
+                asking = false
+                center.preferences.enabled = allowed
+                announce(L10n.t(allowed ? "alarms.turnedOn" : "alarms.denied"))
+            }
+        }
+    }
+
+    private func announce(_ text: String) {
+        if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(text) }
+    }
+}
+

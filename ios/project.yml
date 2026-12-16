@@ -58,6 +58,7 @@ targets:
         NSSupportsLiveActivitiesFrequentUpdates: false
         NSLocationWhenInUseUsageDescription: "يستخدم محراب موقعك لحساب مواقيت الصلاة واتجاه القبلة على جهازك فقط، ولا يُرسل إلى أي خادم."
         NSMotionUsageDescription: "يستخدم محراب مستشعرات الحركة لتثبيت البوصلة وكشف التشويش المغناطيسي في شاشة القبلة."
+        NSAlarmKitUsageDescription: "يستخدم محراب المنبّهات لتنبيهك بأوقات الصلاة التي تختارها، حتى في الوضع الصامت."
         MihrabAppGroup: $(APP_GROUP_ID)
         MihrabICloudContainer: $(ICLOUD_CONTAINER_ID)
         MihrabAPIBaseURL: $(API_BASE_URL)
@@ -78,6 +79,7 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         TARGETED_DEVICE_FAMILY: "1,2"
         SUPPORTS_MACCATALYST: NO
+        OTHER_LDFLAGS: ["$(inherited)", "-weak_framework", "AlarmKit"]
     preBuildScripts:
       - name: Check localization keys
         script: python3 "$SRCROOT/Scripts/check_localization.py" "$SRCROOT"
@@ -125,6 +127,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).widgets
+        OTHER_LDFLAGS: ["$(inherited)", "-weak_framework", "AlarmKit"]
         SKIP_INSTALL: YES
 
   MihrabWatch:

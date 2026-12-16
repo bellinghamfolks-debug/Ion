@@ -123,6 +123,7 @@ final class AppModel {
         _ = Connectivity.shared
         moveToCorrectedNationalMethod()
         NotificationService.shared.configure()
+        Task { await PrayerAlarmCenter.shared.sync(settings: settings) }
         DiagnosticsService.shared.start()
         startTicking()
         await content.prepare()
@@ -145,6 +146,7 @@ final class AppModel {
         recompute()
         await updateLocationIfTraveling()
         await NotificationService.shared.reschedule(settings: settings)
+        await PrayerAlarmCenter.shared.sync(settings: settings)
         refreshLiveActivity()
         await nameOfflinePlace()
         if Date().timeIntervalSince(remote.lastRefresh ?? .distantPast) > 30 * 60 {
@@ -218,8 +220,19 @@ final class AppModel {
         recompute()
         WidgetBridge.reload()
         WatchSync.shared.send(settings)
-        Task { await NotificationService.shared.reschedule(settings: settings) }
+        Task {
+            await NotificationService.shared.reschedule(settings: settings)
+            await PrayerAlarmCenter.shared.sync(settings: settings)
+        }
         refreshLiveActivity()
+    }
+
+    /// After a change to the prayer alarm choices: alarms, and the adhan notifications they replace.
+    func prayerAlarmsChanged() {
+        Task {
+            await PrayerAlarmCenter.shared.sync(settings: settings)
+            await NotificationService.shared.reschedule(settings: settings)
+        }
     }
 
     private func applyLanguage() {
@@ -265,6 +278,7 @@ final class AppModel {
         await refreshFromServer()
         recompute()
         await NotificationService.shared.reschedule(settings: settings)
+        await PrayerAlarmCenter.shared.sync(settings: settings)
         WidgetBridge.reload()
         await content.checkForUpdates()
     }
@@ -302,6 +316,8 @@ final class AppModel {
         spokenCountdown = false
         worshipTrackingEnabled = true
         for key in Self.screenPreferenceKeys { defaults.removeObject(forKey: key) }
+        PrayerAlarmCenter.shared.preferences = PrayerAlarmPreferences()
+        prayerAlarmsChanged()
         DiagnosticLog.shared.record("settings", "restored default settings")
     }
 
@@ -315,6 +331,8 @@ final class AppModel {
         try? FileManager.default.removeItem(at: ContentRepository.overridesDirectory)
         KeychainStore.remove("assistant.token")
         assistant.clear()
+        PrayerAlarmCenter.shared.cancelAll()
+        PrayerAlarmCenter.shared.preferences = PrayerAlarmPreferences()
         AnalyticsService.shared.resetIdentity()
         DiagnosticLog.shared.clear()
         LiveActivityService.shared.endAll()

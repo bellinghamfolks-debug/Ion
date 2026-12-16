@@ -106,3 +106,24 @@ assistant.thinking	يبحث في المصادر ويكتب الجواب…	Looki
 assistant.stop	إيقاف	Stop
 zakat.field.hint	اضغط مرتين واكتب الرقم، ثم اختر «تم» فوق لوحة الأرقام.	Double-tap and type the number, then choose Done above the number pad.
 quran.script.footer	الإملائي يكتب الياء والألف المقصورة كما تُنطقان. في الرسم العثماني تُكتب الياء في آخر الكلمة بلا نقطتين، مثل «فِى». التعليق الصوتي يقرأ النص الإملائي دائمًا.	The simple script writes yaa and alif maqsura as they are pronounced. In the Uthmani script a final yaa is written without dots, as in «فِى». VoiceOver always reads the simple script.
+alarms.section	منبّهات الصلاة	Prayer alarms
+alarms.enable	تفعيل منبّهات الصلاة	Prayer alarms
+alarms.footer	ترنّ مثل منبّه الساعة، حتى في الوضع الصامت وأوضاع التركيز، وتُوقَف من شاشة القفل. تُحدَّث تلقائيًا مع تغيّر الأوقات والموقع. الصلاة التي لها منبّه عند وقتها لا يصلها إشعار الأذان أيضًا.	They ring like the Clock app’s alarms, even in silent mode and Focus, and are stopped from the Lock Screen. They follow changes to the times and your location by themselves. A prayer whose alarm rings at its time gets no adhan notification as well.
+alarms.unsupported	منبّهات الصلاة تحتاج iOS 26.1 أو أحدث.	Prayer alarms need iOS 26.1 or later.
+alarms.denied	المنبّهات غير مسموحة لمحراب. اسمح بها من الإعدادات.	Alarms are not allowed for Mihrab. Allow them in Settings.
+alarms.when	وقت المنبّه	When
+alarms.atTime	عند دخول الوقت	At the prayer time
+alarms.minutesBefore	قبل الوقت بـ %ld دقيقة	%ld minutes before
+alarms.adhanSound	بصوت الأذان	With the adhan
+alarms.snooze	الغفوة	Snooze
+alarms.snoozeMinutes	%ld دقائق	%ld minutes
+alarms.next	المنبّه القادم	Next alarm
+alarms.none	لا منبّهات مجدولة	No alarms scheduled
+alarms.limit	بلغ عدد المنبّهات الحد الذي يسمح به النظام؛ تُجدول البقية تلقائيًا لاحقًا.	The system’s limit on alarms is reached; the rest are scheduled later by themselves.
+alarms.turnedOn	فُعّلت منبّهات الصلاة	Prayer alarms are on
+alarms.turnedOff	أُوقفت منبّهات الصلاة	Prayer alarms are off
+alarms.title.at	حان وقت صلاة %@	Time for %@
+alarms.title.sunrise	حان وقت الشروق	Sunrise
+alarms.title.before	%1$@ بعد %2$ld دقيقة	%1$@ in %2$ld minutes
+alarms.snoozeButton	غفوة	Snooze
+alarms.snoozing	تنبيه %@ مرة أخرى بعد قليل	%@ again shortly

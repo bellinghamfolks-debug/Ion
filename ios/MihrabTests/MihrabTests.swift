@@ -261,3 +261,18 @@ final class AssistantTests: XCTestCase {
         XCTAssertEqual(back.first?.followUps, ["q"])
     }
 }
+
+final class PrayerAlarmPreferencesTests: XCTestCase {
+    func testAlarmsStartOffForTheFivePrayersAndRoundTrip() throws {
+        let prefs = PrayerAlarmPreferences()
+        XCTAssertFalse(prefs.enabled, "Alarms are only on once switched on in Settings")
+        XCTAssertTrue(prefs.includes(.fajr) && prefs.includes(.isha))
+        XCTAssertFalse(prefs.includes(.sunrise))
+        var changed = prefs
+        changed.minutesBefore = 10
+        changed.snoozeMinutes = nil
+        XCTAssertNotEqual(prefs.signature, changed.signature, "Other choices replace the scheduled alarms")
+        let back = try JSONDecoder().decode(PrayerAlarmPreferences.self, from: JSONEncoder().encode(changed))
+        XCTAssertEqual(back, changed)
+    }
+}

@@ -108,3 +108,24 @@ assistant.thinking	Kaynaklara bakıp cevabı yazıyor…
 assistant.stop	Durdur
 zakat.field.hint	İki kez dokunup sayıyı yazın, sonra tuş takımının üstündeki Bitti’yi seçin.
 quran.script.footer	Basit yazım, ye ve elif maksureyi okunduğu gibi yazar. Osmanî hatta kelime sonundaki ye noktasız yazılır, «فِى» gibi. VoiceOver her zaman basit yazımı okur.
+alarms.section	Namaz alarmları
+alarms.enable	Namaz alarmlarını aç
+alarms.footer	Saat uygulamasının alarmları gibi çalar; sessiz modda ve Odak’ta bile. Kilit ekranından durdurulur. Vakitler ve konum değişince kendiliğinden güncellenir. Alarmı vaktinde çalan namaz için ayrıca ezan bildirimi gelmez.
+alarms.unsupported	Namaz alarmları iOS 26.1 veya sonrasını gerektirir.
+alarms.denied	Mihrab için alarmlara izin verilmemiş. Ayarlar’dan izin verin.
+alarms.when	Ne zaman
+alarms.atTime	Vakit girince
+alarms.minutesBefore	Vakitten %ld dakika önce
+alarms.adhanSound	Ezan sesiyle
+alarms.snooze	Ertele
+alarms.snoozeMinutes	%ld dakika
+alarms.next	Sonraki alarm
+alarms.none	Planlanmış alarm yok
+alarms.limit	Sistemin alarm sınırına ulaşıldı; kalanlar sonra kendiliğinden planlanır.
+alarms.turnedOn	Namaz alarmları açıldı
+alarms.turnedOff	Namaz alarmları kapatıldı
+alarms.title.at	%@ vakti
+alarms.title.sunrise	Güneş
+alarms.title.before	%1$@ %2$ld dakika sonra
+alarms.snoozeButton	Ertele
+alarms.snoozing	%@ birazdan tekrar

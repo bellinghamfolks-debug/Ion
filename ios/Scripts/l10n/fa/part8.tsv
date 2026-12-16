@@ -108,3 +108,24 @@ assistant.thinking	منابع را بررسی می‌کند و پاسخ را م�
 assistant.stop	توقف
 zakat.field.hint	دو بار ضربه بزنید و عدد را بنویسید، سپس «تمام» را بالای صفحه‌کلید انتخاب کنید.
 quran.script.footer	رسم املایی «ی» و الف مقصوره را همان‌گونه که خوانده می‌شوند می‌نویسد. در رسم عثمانی یاء پایان واژه بی‌نقطه نوشته می‌شود، مانند «فِى». وویس‌اوور همیشه متن املایی را می‌خواند.
+alarms.section	زنگ‌های نماز
+alarms.enable	فعال کردن زنگ‌های نماز
+alarms.footer	مانند زنگ ساعت به صدا درمی‌آیند، حتی در حالت بی‌صدا و تمرکز، و از صفحهٔ قفل خاموش می‌شوند. با تغییر اوقات و مکان خودکار به‌روز می‌شوند. نمازی که زنگش سر وقت است اعلان اذان جداگانه ندارد.
+alarms.unsupported	زنگ‌های نماز به iOS 26.1 یا جدیدتر نیاز دارند.
+alarms.denied	زنگ برای محراب مجاز نیست. از تنظیمات اجازه دهید.
+alarms.when	زمان زنگ
+alarms.atTime	سر وقت نماز
+alarms.minutesBefore	%ld دقیقه پیش از وقت
+alarms.adhanSound	با صدای اذان
+alarms.snooze	چرت
+alarms.snoozeMinutes	%ld دقیقه
+alarms.next	زنگ بعدی
+alarms.none	زنگی زمان‌بندی نشده
+alarms.limit	به سقف زنگ‌های سیستم رسیده‌اید؛ بقیه بعداً خودکار زمان‌بندی می‌شوند.
+alarms.turnedOn	زنگ‌های نماز روشن شد
+alarms.turnedOff	زنگ‌های نماز خاموش شد
+alarms.title.at	وقت نماز %@
+alarms.title.sunrise	طلوع آفتاب
+alarms.title.before	%1$@ تا %2$ld دقیقهٔ دیگر
+alarms.snoozeButton	چرت
+alarms.snoozing	%@ کمی بعد دوباره

@@ -108,3 +108,24 @@ assistant.thinking	حوالہ جات دیکھ کر جواب لکھ رہا ہے�
 assistant.stop	روکیں
 zakat.field.hint	دو بار تھپتھپائیں اور عدد لکھیں، پھر نمبر پیڈ کے اوپر «ہو گیا» منتخب کریں۔
 quran.script.footer	املائی رسم میں ی اور الف مقصورہ تلفظ کے مطابق لکھے جاتے ہیں۔ عثمانی رسم میں لفظ کے آخر کی ی بغیر نقطوں کے لکھی جاتی ہے، جیسے «فِى»۔ وائس اوور ہمیشہ املائی متن پڑھتا ہے۔
+alarms.section	نماز کے الارم
+alarms.enable	نماز کے الارم چالو کریں
+alarms.footer	یہ گھڑی کے الارم کی طرح بجتے ہیں، خاموش اور فوکس موڈ میں بھی، اور لاک اسکرین سے بند ہوتے ہیں۔ اوقات اور مقام بدلنے پر خود اپ ڈیٹ ہوتے ہیں۔ جس نماز کا الارم اس کے وقت پر بجے اس کی اذان کی اطلاع الگ سے نہیں آتی۔
+alarms.unsupported	نماز کے الارم کے لیے iOS 26.1 یا بعد کا ورژن درکار ہے۔
+alarms.denied	محراب کو الارم کی اجازت نہیں۔ ترتیبات سے اجازت دیں۔
+alarms.when	الارم کا وقت
+alarms.atTime	نماز کے وقت پر
+alarms.minutesBefore	وقت سے %ld منٹ پہلے
+alarms.adhanSound	اذان کی آواز کے ساتھ
+alarms.snooze	اسنوز
+alarms.snoozeMinutes	%ld منٹ
+alarms.next	اگلا الارم
+alarms.none	کوئی الارم طے نہیں
+alarms.limit	نظام کی الارم کی حد پوری ہو گئی؛ باقی بعد میں خود طے ہو جائیں گے۔
+alarms.turnedOn	نماز کے الارم چالو ہو گئے
+alarms.turnedOff	نماز کے الارم بند ہو گئے
+alarms.title.at	%@ کی نماز کا وقت
+alarms.title.sunrise	طلوعِ آفتاب
+alarms.title.before	%1$@ %2$ld منٹ میں
+alarms.snoozeButton	اسنوز
+alarms.snoozing	%@ تھوڑی دیر بعد دوبارہ

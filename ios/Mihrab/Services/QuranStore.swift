@@ -19,6 +19,10 @@ struct Ayah: Identifiable, Hashable, Sendable {
     let surah: Int
     let number: Int
     let text: String
+    /// What VoiceOver reads: the source's imla'i text without waqf and small marks. The Uthmani
+    /// digital text writes every final yaa without dots (فى، ٱلَّذِى، ٱلْحَىُّ), which speech
+    /// reads as an alif maqsura; the imla'i text writes ي and ى as they are pronounced.
+    var spoken: String = ""
     let juz: Int
     let page: Int
     let hizbQuarter: Int
@@ -111,34 +115,43 @@ final class QuranStore: @unchecked Sendable {
     }
 
     private func mapAyah(_ r: SQLiteDatabase.Row) -> Ayah {
-        Ayah(id: r.int(0), surah: r.int(1), number: r.int(2), text: r.string(3), juz: r.int(4),
-             page: r.int(5), hizbQuarter: r.int(6), sajda: r.int(7))
+        var a = Ayah(id: r.int(0), surah: r.int(1), number: r.int(2), text: r.string(3), juz: r.int(4),
+                     page: r.int(5), hizbQuarter: r.int(6), sajda: r.int(7))
+        a.spoken = Self.speakable(r.string(8))
+        return a
+    }
+
+    /// Waqf signs, small high letters and tatweel removed; letters and vowel marks kept.
+    static func speakable(_ text: String) -> String {
+        String(String.UnicodeScalarView(text.unicodeScalars.filter {
+            !(0x06D6...0x06ED).contains($0.value) && $0.value != 0x0640
+        })).split(separator: " ", omittingEmptySubsequences: true).joined(separator: " ")
     }
 
     func ayahs(surah: Int, style: QuranTextStyle = .uthmani) -> [Ayah] {
         (try? db.query("""
-            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda
+            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda, text_simple
             FROM ayah WHERE surah = ? ORDER BY number
             """, [.i(surah)], map: mapAyah)) ?? []
     }
 
     func ayahs(page: Int, style: QuranTextStyle = .uthmani) -> [Ayah] {
         (try? db.query("""
-            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda
+            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda, text_simple
             FROM ayah WHERE page = ? ORDER BY id
             """, [.i(page)], map: mapAyah)) ?? []
     }
 
     func ayah(surah: Int, number: Int, style: QuranTextStyle = .uthmani) -> Ayah? {
         (try? db.query("""
-            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda
+            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda, text_simple
             FROM ayah WHERE surah = ? AND number = ?
             """, [.i(surah), .i(number)], map: mapAyah))?.first
     }
 
     func ayah(globalIndex: Int, style: QuranTextStyle = .uthmani) -> Ayah? {
         (try? db.query("""
-            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda
+            SELECT id, surah, number, \(column(for: style)), juz, page, hizb_quarter, sajda, text_simple
             FROM ayah WHERE id = ?
             """, [.i(globalIndex)], map: mapAyah))?.first
     }
@@ -163,7 +176,7 @@ final class QuranStore: @unchecked Sendable {
             .joined(separator: " ")
         let names = Dictionary(uniqueKeysWithValues: surahs.map { ($0.id, $0.localizedName) })
         let rows = (try? db.query("""
-            SELECT a.id, a.surah, a.number, a.text_uthmani, a.juz, a.page, a.hizb_quarter, a.sajda
+            SELECT a.id, a.surah, a.number, a.text_uthmani, a.juz, a.page, a.hizb_quarter, a.sajda, a.text_simple
             FROM ayah_fts f JOIN ayah a ON a.id = f.rowid
             WHERE ayah_fts MATCH ? ORDER BY a.id LIMIT ?
             """, [.s(terms), .i(limit)], map: mapAyah)) ?? []

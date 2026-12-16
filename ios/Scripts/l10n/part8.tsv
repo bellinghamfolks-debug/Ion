@@ -105,3 +105,4 @@ assistant.followUps	أسئلة مقترحة	Suggested questions
 assistant.thinking	يبحث في المصادر ويكتب الجواب…	Looking at the sources and writing the answer…
 assistant.stop	إيقاف	Stop
 zakat.field.hint	اضغط مرتين واكتب الرقم، ثم اختر «تم» فوق لوحة الأرقام.	Double-tap and type the number, then choose Done above the number pad.
+quran.script.footer	الإملائي يكتب الياء والألف المقصورة كما تُنطقان. في الرسم العثماني تُكتب الياء في آخر الكلمة بلا نقطتين، مثل «فِى». التعليق الصوتي يقرأ النص الإملائي دائمًا.	The simple script writes yaa and alif maqsura as they are pronounced. In the Uthmani script a final yaa is written without dots, as in «فِى». VoiceOver always reads the simple script.

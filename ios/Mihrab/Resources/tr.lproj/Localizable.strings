@@ -591,6 +591,7 @@
 "quran.resultsCount" = "%ld sonuç";
 "quran.sajda" = "Secde";
 "quran.script" = "Yazı";
+"quran.script.footer" = "Basit yazım, ye ve elif maksureyi okunduğu gibi yazar. Osmanî hatta kelime sonundaki ye noktasız yazılır, «فِى» gibi. VoiceOver her zaman basit yazımı okur.";
 "quran.script.simple" = "Sade";
 "quran.script.uthmani" = "Osmanî";
 "quran.searchPrompt" = "Kur'an'da ara";

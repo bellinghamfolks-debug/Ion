@@ -11,10 +11,10 @@ struct QuranSettingsView: View {
     var body: some View {
         @Bindable var model = model
         Form {
-            Section("quran.text") {
+            Section {
                 Picker("quran.script", selection: $model.quranTextStyle) {
-                    Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                     Text("quran.script.simple").tag(QuranTextStyle.simple)
+                    Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                 }
                 VStack(alignment: .leading) {
                     Text("quran.fontSize")
@@ -24,7 +24,7 @@ struct QuranSettingsView: View {
                         .frame(maxWidth: .infinity, alignment: .trailing)
                         .accessibilityHidden(true)
                 }
-            }
+            } header: { Text("quran.text") } footer: { Text("quran.script.footer") }
             Section("reader.theme") {
                 HStack(spacing: 12) {
                     ForEach(QuranTheme.allCases) { t in

@@ -591,6 +591,7 @@
 "quran.resultsCount" = "%ld results";
 "quran.sajda" = "Prostration";
 "quran.script" = "Script";
+"quran.script.footer" = "The simple script writes yaa and alif maqsura as they are pronounced. In the Uthmani script a final yaa is written without dots, as in «فِى». VoiceOver always reads the simple script.";
 "quran.script.simple" = "Simple";
 "quran.script.uthmani" = "Uthmani";
 "quran.searchPrompt" = "Search the Quran";

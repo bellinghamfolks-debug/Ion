@@ -371,6 +371,7 @@ struct DailyAyahCard: View {
                 SectionTitle(key: "home.dailyAyah", systemImage: "book")
                 if let store = model.content.quran, let ayah = store.ayah(surah: ref.surah, number: ref.ayah, style: model.quranTextStyle) {
                     Text(ayah.text)
+                        .accessibilityLabel(Text(verbatim: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
                         .font(FontRegistry.quran(scale: 0.9))
                         .multilineTextAlignment(.trailing)
                         .frame(maxWidth: .infinity, alignment: .trailing)

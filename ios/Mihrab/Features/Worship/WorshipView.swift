@@ -235,6 +235,7 @@ struct DhikrCard: View {
         let finished = count >= item.repeatCount
         VStack(alignment: .leading, spacing: 10) {
             Text(arabicText)
+                .accessibilityLabel(Text(verbatim: spokenText))
                 .font(item.type == .quran ? FontRegistry.quran(scale: 0.85) : .title3)
                 .lineSpacing(8)
                 .multilineTextAlignment(.trailing)
@@ -291,5 +292,14 @@ struct DhikrCard: View {
             return L10n.t("adhkar.quranUnavailable", ref.surah, ref.from)
         }
         return item.text ?? ""
+    }
+
+    /// For VoiceOver: Quranic adhkar from the imla'i text (see `Ayah.spoken`).
+    private var spokenText: String {
+        if item.type == .quran, let ref = item.quran, let store = model.content.quran {
+            let verses = (ref.from...ref.to).compactMap { store.ayah(surah: ref.surah, number: $0, style: model.quranTextStyle) }
+            if verses.count == ref.to - ref.from + 1 { return verses.map(\.spoken).joined(separator: " ") }
+        }
+        return arabicText
     }
 }

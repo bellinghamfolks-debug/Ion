@@ -591,6 +591,7 @@
 "quran.resultsCount" = "%ld نتائج";
 "quran.sajda" = "سجدہ";
 "quran.script" = "رسم الخط";
+"quran.script.footer" = "املائی رسم میں ی اور الف مقصورہ تلفظ کے مطابق لکھے جاتے ہیں۔ عثمانی رسم میں لفظ کے آخر کی ی بغیر نقطوں کے لکھی جاتی ہے، جیسے «فِى»۔ وائس اوور ہمیشہ املائی متن پڑھتا ہے۔";
 "quran.script.simple" = "سادہ";
 "quran.script.uthmani" = "عثمانی";
 "quran.searchPrompt" = "قرآن میں تلاش کریں";

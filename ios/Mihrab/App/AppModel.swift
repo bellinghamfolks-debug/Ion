@@ -58,7 +58,7 @@ final class AppModel {
         language = AppLanguage(rawValue: defaults.string(forKey: "ui.language") ?? "") ?? .system
         theme = ThemePreference(rawValue: defaults.string(forKey: "ui.theme") ?? "") ?? .system
         quranFontScale = defaults.object(forKey: "quran.fontScale") as? Double ?? 1.0
-        quranTextStyle = QuranTextStyle(rawValue: defaults.string(forKey: "quran.textStyle") ?? "") ?? .uthmani
+        quranTextStyle = QuranTextStyle(rawValue: defaults.string(forKey: "quran.textStyle") ?? "") ?? .simple
         quranNightMode = defaults.bool(forKey: "quran.night")
         translationKey = defaults.string(forKey: "quran.translation")
         tafsirKey = defaults.string(forKey: "quran.tafsir")
@@ -291,7 +291,7 @@ final class AppModel {
         language = .system
         theme = .system
         quranFontScale = 1.0
-        quranTextStyle = .uthmani
+        quranTextStyle = .simple
         quranNightMode = false
         translationKey = nil
         tafsirKey = nil

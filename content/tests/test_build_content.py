@@ -79,3 +79,15 @@ class BuildTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HadithSpellingTests(unittest.TestCase):
+    def test_final_yaa_typos_are_fixed_and_real_words_kept(self):
+        fix = bc.fix_hadith_spelling
+        self.assertEqual(fix("مع القرآن فى صحيفة"), "مع القرآن في صحيفة")
+        self.assertEqual(fix("الجريد الذى هو سقف"), "الجريد الذي هو سقف")
+        self.assertEqual(fix("الروح من أمر ربى، وما"), "الروح من أمر ربي، وما")
+        # Words that really end in alif maqsura stay: Mina, "built", "meant", "on".
+        for kept in ("إلى منى", "من بنى لله مسجدا", "وإياهما عنى الله", "على الصلاة", "فىء"):
+            self.assertEqual(fix(kept), kept)
+

@@ -591,6 +591,7 @@
 "quran.resultsCount" = "%ld hasil";
 "quran.sajda" = "Sajdah";
 "quran.script" = "Rasm";
+"quran.script.footer" = "Tulisan imla’i menulis ya dan alif maqsurah sesuai pengucapannya. Dalam rasm Utsmani, ya di akhir kata ditulis tanpa titik, seperti «فِى». VoiceOver selalu membaca tulisan imla’i.";
 "quran.script.simple" = "Sederhana";
 "quran.script.uthmani" = "Usmani";
 "quran.searchPrompt" = "Cari di Al-Qur'an";

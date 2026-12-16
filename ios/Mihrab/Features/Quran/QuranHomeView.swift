@@ -183,6 +183,7 @@ struct QuranSearchResults: View {
                         NavigationLink(value: Route.surah(hit.ayah.surah, ayah: hit.ayah.number)) {
                             VStack(alignment: .trailing, spacing: 6) {
                                 Text(hit.ayah.text).font(FontRegistry.quran(scale: 0.75)).multilineTextAlignment(.trailing)
+                                    .accessibilityLabel(Text(verbatim: hit.ayah.spoken.isEmpty ? hit.ayah.text : hit.ayah.spoken))
                                     .environment(\.layoutDirection, .rightToLeft)
                                 Text(verbatim: "\(hit.surahName) \(hit.ayah.reference)").font(.caption).foregroundStyle(.secondary)
                             }

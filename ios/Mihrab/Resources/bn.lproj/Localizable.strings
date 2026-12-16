@@ -591,6 +591,7 @@
 "quran.resultsCount" = "%ld টি ফল";
 "quran.sajda" = "সিজদা";
 "quran.script" = "লিপি";
+"quran.script.footer" = "সাধারণ লিপিতে ইয়া ও আলিফ মাকসুরা উচ্চারণ অনুযায়ী লেখা হয়। উসমানি লিপিতে শব্দের শেষের ইয়া বিন্দু ছাড়া লেখা হয়, যেমন «فِى»। ভয়েসওভার সবসময় সাধারণ লিপি পড়ে।";
 "quran.script.simple" = "সরল";
 "quran.script.uthmani" = "উসমানি";
 "quran.searchPrompt" = "কুরআনে খুঁজুন";

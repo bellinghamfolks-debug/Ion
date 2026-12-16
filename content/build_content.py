@@ -183,10 +183,26 @@ def fetch_hadith(limit: int, languages: list[str]) -> list[dict]:
                 continue  # not translated into this language
             if not d or not d.get("hadeeth"):
                 continue
-            rows.append({"id": hid, "language": lang, "title": d.get("title", ""), "text": d["hadeeth"],
+            fix = fix_hadith_spelling if lang == "ar" else (lambda t: t)
+            rows.append({"id": hid, "language": lang, "title": fix(d.get("title", "")), "text": fix(d["hadeeth"]),
                          "attribution": d.get("attribution", ""), "grade": d.get("grade", ""),
-                         "explanation": d.get("explanation", "")})
+                         "explanation": fix(d.get("explanation", ""))})
     return rows
+
+
+# Typos found in the source's texts by the content review (whole words only): a final yaa
+# written as alif maqsura where the word is unambiguous, and doubled vowel marks.
+HADITH_FIXES = [
+    ("فى", "في"), ("الذى", "الذي"), ("التى", "التي"), ("أمر ربى", "أمر ربي"),
+    ("يُبَِّنُ", "يُبَيِّنُ"), ("لَهَيِِّنٌ", "لَهَيِّنٌ"),
+]
+_AR = "\u0621-\u064A\u064B-\u0652\u0670"
+
+
+def fix_hadith_spelling(text: str) -> str:
+    for wrong, right in HADITH_FIXES:
+        text = re.sub(f"(?<![{_AR}]){re.escape(wrong)}(?![{_AR}])", right, text)
+    return text
 
 
 # ---------------------------------------------------------------------------

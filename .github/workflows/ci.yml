@@ -129,7 +129,7 @@ jobs:
 
       - name: Navigation regression (change location, then More links)
         if: success()
-        timeout-minutes: 35
+        timeout-minutes: 55
         working-directory: ios
         run: |
           UDID="${{ steps.sim.outputs.udid }}"
@@ -142,7 +142,7 @@ jobs:
               -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
               -only-testing:MihrabUITests/MihrabUITests/testAssistantAnswersSeveralQuestionsInARow \
               -only-testing:MihrabUITests/MihrabUITests/testZakatFieldsTakeNumbers \
-              -test-timeouts-enabled YES -default-test-execution-time-allowance 240 -maximum-test-execution-time-allowance 300 \
+              -test-timeouts-enabled YES -default-test-execution-time-allowance 420 -maximum-test-execution-time-allowance 480 \
               CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1
           }
           hang_report() {

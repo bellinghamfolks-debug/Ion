@@ -161,8 +161,8 @@ final class VideoTests: XCTestCase {
     // MARK: Summaries
 
     private let summaryJSON = """
-    {"language": "ar", "source": "youtube", "title": "درس الادخار", "one_line": "كيف تدّخر 20٪ من دخلك.",
-     "summary": "", "duration_seconds": 1500, "chapters": [{"start": 0, "title": "البداية", "description": ""}],
+    {"language": "ar", "source": "youtube", "title": "درس الادخار", "kind": "محاضرة", "one_line": "كيف تدّخر 20٪ من دخلك.",
+     "summary": "", "duration_seconds": 1500, "setting": "", "people": [], "spoken_language": "العربية", "has_speech": true, "chapters": [{"start": 0, "title": "البداية", "description": ""}],
      "scenes": [], "on_screen_text": [{"time": 5, "text": "قاعدة 50/30/20"}], "speech": [], "dialogue": [],
      "key_points": [{"time": 30, "text": "ادّخر أولًا ثم أنفق.", "kind": "idea"}],
      "quotes": [{"time": 40, "speaker": "المحاضر", "text": "ادفع لنفسك أولًا."}],

@@ -1,4 +1,3 @@
-import Accessibility
 import SwiftUI
 import UIKit
 
@@ -293,8 +292,8 @@ struct VideoSummaryPanel: View {
 
     // MARK: Speech
 
-    /// Text in the summary's language, so VoiceOver reads an English summary
-    /// with an English voice inside the Arabic app, and the other way round.
+    /// Text marked with the summary's language (an English summary inside the
+    /// Arabic app, or the other way round), for VoiceOver's language detection.
     private func spoken(_ text: String) -> Text {
         Text(attributed(text))
     }
@@ -307,7 +306,7 @@ struct VideoSummaryPanel: View {
         var value = AttributedString(text)
         let appLanguage = l10n.isArabic ? "ar" : "en"
         if summaryLanguage != appLanguage {
-            value.accessibilitySpeechLanguage = summaryLanguage == "en" ? "en-US" : "ar-SA"
+            value.languageIdentifier = summaryLanguage == "en" ? "en" : "ar"
         }
         return value
     }

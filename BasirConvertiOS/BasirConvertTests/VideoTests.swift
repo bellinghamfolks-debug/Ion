@@ -168,7 +168,7 @@ final class VideoTests: XCTestCase {
      "quotes": [{"time": 40, "speaker": "المحاضر", "text": "ادفع لنفسك أولًا."}],
      "digest": {"options": {"length": "short", "format": "points", "focus": "steps", "custom": "", "language": "ar",
                             "quotes": true, "simple": false},
-                "headline": "خطة ادخار بسيطة.", "overview": "فكرة أولى.\n\nفكرة ثانية.",
+                "headline": "خطة ادخار بسيطة.", "overview": "فكرة أولى.\\n\\nفكرة ثانية.",
                 "points": [{"time": 30, "title": "", "text": "افتح حسابًا للادخار."},
                            {"time": null, "title": "", "text": "راجع خطتك كل شهر."}],
                 "needs": ["حساب بنكي"], "takeaways": ["الادخار عادة."],

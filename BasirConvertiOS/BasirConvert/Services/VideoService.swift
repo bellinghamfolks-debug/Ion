@@ -18,10 +18,10 @@ enum VideoInput: Equatable, Sendable {
 }
 
 /// Makes an album video small enough to send quickly: the description needs
-/// to see scenes and read on-screen text, not every pixel. An hour becomes
-/// about 200–300 MB instead of several gigabytes.
+/// to see scenes and read on-screen text, not every pixel. Up to three hours
+/// fit under the server's limit instead of several gigabytes.
 enum VideoCompressor {
-    static let maximumSeconds = 3600
+    static let maximumSeconds = 3 * 3600
     /// Lengths are rounded and credits run long: a minute and a half over is accepted.
     static let toleranceSeconds = 90
     static let maximumBytes: Int64 = 390 * 1024 * 1024
@@ -46,10 +46,11 @@ enum VideoCompressor {
         guard let seconds = await duration(of: source) else { throw Failure.unreadable }
         guard isAllowed(seconds: seconds) else { throw Failure.tooLong(seconds: seconds) }
         let asset = AVURLAsset(url: source)
-        // Smaller for long videos, so an hour stays well under the server's limit.
-        let presets = seconds > 1200 ? [AVAssetExportPreset640x480, AVAssetExportPresetLowQuality]
-                                     : [AVAssetExportPreset960x540, AVAssetExportPreset640x480, AVAssetExportPresetLowQuality]
-        for preset in presets {
+        // The sharpest size that fits under the server's limit: a long video
+        // gets a smaller picture, never a cut. The model watches at a low
+        // resolution anyway, so text on screen is still read.
+        let presets = presets(for: seconds)
+        for (index, preset) in presets.enumerated() {
             try Task.checkCancellation()
             guard let session = AVAssetExportSession(asset: asset, presetName: preset) else { continue }
             let output = FileManager.default.temporaryDirectory
@@ -57,6 +58,12 @@ enum VideoCompressor {
             session.outputURL = output
             session.outputFileType = .mp4
             session.shouldOptimizeForNetworkUse = true
+            // Skip a size that will clearly not fit, instead of spending
+            // minutes making it first (the last one is always tried).
+            if index < presets.count - 1, let estimate = try? await session.estimateOutputFileLength(),
+               !fits(estimatedBytes: estimate) {
+                continue
+            }
             let ticker = Task {
                 while !Task.isCancelled {
                     progress(Double(session.progress))
@@ -78,6 +85,19 @@ enum VideoCompressor {
             }
         }
         throw Failure.tooLarge
+    }
+
+    /// The sizes to try, sharpest first.
+    static func presets(for seconds: Int) -> [String] {
+        if seconds <= 1200 {
+            return [AVAssetExportPreset960x540, AVAssetExportPreset640x480, AVAssetExportPresetLowQuality]
+        }
+        return [AVAssetExportPreset640x480, AVAssetExportPresetMediumQuality, AVAssetExportPresetLowQuality]
+    }
+
+    /// Whether an estimated size fits, with a margin: estimates run low.
+    static func fits(estimatedBytes: Int64) -> Bool {
+        estimatedBytes > 0 && Double(estimatedBytes) * 1.15 <= Double(maximumBytes)
     }
 }
 
@@ -549,16 +569,20 @@ final class VideoRunner: ObservableObject {
     static func message(for error: Error, l10n: L10n) -> String {
         switch error {
         case VideoCompressor.Failure.tooLong:
-            return l10n.t("الفيديو أطول من ساعة. اختر فيديو مدته ساعة أو أقل.",
-                          "The video is longer than an hour. Choose one that is an hour or shorter.")
+            return l10n.t("الفيديو أطول من ثلاث ساعات. اختر فيديو مدته ثلاث ساعات أو أقل.",
+                          "The video is longer than three hours. Choose one that is three hours or shorter.")
         case VideoCompressor.Failure.unreadable:
             return l10n.t("تعذّر فتح هذا الفيديو. جرّب فيديو آخر.", "This video could not be opened. Try another one.")
         case VideoCompressor.Failure.tooLarge:
             return l10n.t("تعذّر تصغير الفيديو بما يكفي لإرساله. جرّب فيديو أقصر.",
                           "The video could not be made small enough to send. Try a shorter one.")
         case BasirError.conversionFailed(let reason) where reason.lowercased().contains("longer than one hour"):
+            // Said by a server from before three hours were allowed.
             return l10n.t("الفيديو أطول من ساعة. اختر فيديو مدته ساعة أو أقل.",
                           "The video is longer than an hour. Choose one that is an hour or shorter.")
+        case BasirError.conversionFailed(let reason) where reason.lowercased().contains("longer than three hours"):
+            return l10n.t("الفيديو أطول من ثلاث ساعات. اختر فيديو مدته ثلاث ساعات أو أقل.",
+                          "The video is longer than three hours. Choose one that is three hours or shorter.")
         case BasirError.conversionFailed(let reason) where reason.lowercased().contains("public"):
             return l10n.t("تعذّر فتح الفيديو. إذا كان رابط YouTube، تأكد أن الفيديو عام وليس خاصًا أو مقيّدًا.",
                           "The video could not be opened. If it's a YouTube link, check that the video is public, not private or restricted.")

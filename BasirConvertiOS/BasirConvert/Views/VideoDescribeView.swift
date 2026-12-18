@@ -97,8 +97,8 @@ struct VideoDescribeView: View {
 
     private var choices: some View {
         VStack(alignment: .leading, spacing: BasirSpacing.l) {
-            Text(l10n.t("اختر فيديو من ألبومك أو الصق رابط YouTube، مدته حتى ساعة. يشاهده بصير ثم يصفه لك، أو يترجم كلامه، أو يلخّصه كما تريد. ثم اسأله ما تريد عن الفيديو.",
-                        "Choose a video from your album or paste a YouTube link, up to an hour long. Basir watches it, then describes it, translates what is said, or summarises it the way you want. Then ask it anything about the video."))
+            Text(l10n.t("اختر فيديو من ألبومك أو الصق رابط YouTube، مدته حتى ثلاث ساعات. يشاهده بصير ثم يصفه لك، أو يترجم كلامه، أو يلخّصه كما تريد. ثم اسأله ما تريد عن الفيديو.",
+                        "Choose a video from your album or paste a YouTube link, up to three hours long. Basir watches it, then describes it, translates what is said, or summarises it the way you want. Then ask it anything about the video."))
                 .fixedSize(horizontal: false, vertical: true)
             VStack(alignment: .leading, spacing: BasirSpacing.s) {
                 Text(l10n.t("ماذا تريد من الفيديو؟", "What do you want from the video?"))

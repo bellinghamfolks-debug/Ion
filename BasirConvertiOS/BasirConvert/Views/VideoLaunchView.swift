@@ -25,8 +25,8 @@ struct VideoLaunchView: View {
                     Text(l10n.t("الآن يشاهد بصير الفيديو معك ويصفه لك.", "Now Basir watches videos with you and describes them."))
                         .font(.title3)
                         .fixedSize(horizontal: false, vertical: true)
-                    feature("film.stack", l10n.t("فيديو من ألبومك أو رابط YouTube، مدته حتى ساعة.",
-                                                 "A video from your album or a YouTube link, up to an hour long."))
+                    feature("film.stack", l10n.t("فيديو من ألبومك أو رابط YouTube، مدته حتى ثلاث ساعات.",
+                                                 "A video from your album or a YouTube link, up to three hours long."))
                     feature("list.bullet.rectangle", l10n.t("فصول بأوقاتها، وما يظهر في كل مشهد، والنصوص على الشاشة، ومن يتكلم.",
                                                             "Chapters with their times, what appears in each scene, the text on screen, and who speaks."))
                     feature("play.rectangle", l10n.t("شاهد مع الوصف: يشغّل بصير الفيديو وينطق ما يحدث على الشاشة في وقته، مثل الوصف الصوتي في الأفلام.",

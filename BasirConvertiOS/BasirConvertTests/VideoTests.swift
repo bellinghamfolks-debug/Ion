@@ -1,3 +1,4 @@
+import AVFoundation
 import XCTest
 @testable import BasirConvert
 
@@ -58,9 +59,18 @@ final class VideoTests: XCTestCase {
         XCTAssertTrue(blocks.contains { $0.text == "0:20: «كبسة لحم»" })
     }
 
-    func testAnHourAndAMinuteIsAcceptedButNotTwo() {
-        XCTAssertTrue(VideoCompressor.isAllowed(seconds: 3600 + 60))
-        XCTAssertFalse(VideoCompressor.isAllowed(seconds: 7200))
+    func testThreeHoursAndAMinuteAreAcceptedButNotFour() {
+        XCTAssertTrue(VideoCompressor.isAllowed(seconds: 3 * 3600 + 60))
+        XCTAssertTrue(VideoCompressor.isAllowed(seconds: 7200))
+        XCTAssertFalse(VideoCompressor.isAllowed(seconds: 4 * 3600))
+    }
+
+    func testALongVideoGetsASmallerPictureThatFits() {
+        XCTAssertEqual(VideoCompressor.presets(for: 600).first, AVAssetExportPreset960x540)
+        XCTAssertEqual(VideoCompressor.presets(for: 3 * 3600).last, AVAssetExportPresetLowQuality)
+        XCTAssertTrue(VideoCompressor.fits(estimatedBytes: 200 * 1024 * 1024))
+        XCTAssertFalse(VideoCompressor.fits(estimatedBytes: 380 * 1024 * 1024), "estimates run low: a margin is kept")
+        XCTAssertFalse(VideoCompressor.fits(estimatedBytes: 0), "no estimate is not a fit")
     }
 
     func testNotificationsSpeakOfTheVideo() {

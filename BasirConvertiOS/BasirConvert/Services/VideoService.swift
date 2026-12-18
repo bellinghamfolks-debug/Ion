@@ -60,7 +60,7 @@ enum VideoCompressor {
             session.shouldOptimizeForNetworkUse = true
             // Skip a size that will clearly not fit, instead of spending
             // minutes making it first (the last one is always tried).
-            if index < presets.count - 1, let estimate = try? await session.estimateOutputFileLength(),
+            if index < presets.count - 1, let estimate = await estimatedLength(of: session),
                !fits(estimatedBytes: estimate) {
                 continue
             }
@@ -85,6 +85,15 @@ enum VideoCompressor {
             }
         }
         throw Failure.tooLarge
+    }
+
+    /// The size iOS expects the made video to have, or nil when it cannot tell.
+    private static func estimatedLength(of session: AVAssetExportSession) async -> Int64? {
+        await withCheckedContinuation { continuation in
+            session.estimateOutputFileLength { length, error in
+                continuation.resume(returning: error == nil && length > 0 ? length : nil)
+            }
+        }
     }
 
     /// The sizes to try, sharpest first.

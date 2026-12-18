@@ -150,11 +150,101 @@ final class VideoTests: XCTestCase {
     }
 
     func testEachChoiceAsksTheServerForOnlyThat() {
-        XCTAssertEqual(VideoScope.allCases.map(\.serverMode), ["video", "video_dialogue", "video_translate"])
-        XCTAssertEqual(Set(VideoScope.allCases.map(\.keySuffix)).count, 3, "each choice is its own job")
+        XCTAssertEqual(VideoScope.allCases.map(\.serverMode), ["video", "video_dialogue", "video_translate", "video_summary"])
+        XCTAssertEqual(Set(VideoScope.allCases.map(\.keySuffix)).count, 4, "each choice is its own job")
         XCTAssertEqual(VideoScope.describe.keySuffix, "", "descriptions made before the choice are found again")
-        XCTAssertEqual(VideoScope.allCases.map(\.describes), [true, true, false])
-        XCTAssertEqual(VideoScope.allCases.map(\.translates), [false, true, true])
+        XCTAssertEqual(VideoScope.allCases.map(\.describes), [true, true, false, false])
+        XCTAssertEqual(VideoScope.allCases.map(\.translates), [false, true, true, false])
+        XCTAssertEqual(VideoScope.allCases.map(\.summarizes), [false, false, false, true])
+    }
+
+    // MARK: Summaries
+
+    private let summaryJSON = """
+    {"language": "ar", "source": "youtube", "title": "درس الادخار", "one_line": "كيف تدّخر 20٪ من دخلك.",
+     "summary": "", "duration_seconds": 1500, "chapters": [{"start": 0, "title": "البداية", "description": ""}],
+     "scenes": [], "on_screen_text": [{"time": 5, "text": "قاعدة 50/30/20"}], "speech": [], "dialogue": [],
+     "key_points": [{"time": 30, "text": "ادّخر أولًا ثم أنفق.", "kind": "idea"}],
+     "quotes": [{"time": 40, "speaker": "المحاضر", "text": "ادفع لنفسك أولًا."}],
+     "digest": {"options": {"length": "short", "format": "points", "focus": "steps", "custom": "", "language": "ar",
+                            "quotes": true, "simple": false},
+                "headline": "خطة ادخار بسيطة.", "overview": "فكرة أولى.\n\nفكرة ثانية.",
+                "points": [{"time": 30, "title": "", "text": "افتح حسابًا للادخار."},
+                           {"time": null, "title": "", "text": "راجع خطتك كل شهر."}],
+                "needs": ["حساب بنكي"], "takeaways": ["الادخار عادة."],
+                "quotes": [{"time": 40, "speaker": "المحاضر", "text": "ادفع لنفسك أولًا."}], "word_count": 260},
+     "segments_described": 3, "segments_total": 3, "notes": []}
+    """
+
+    func testASummaryIsReadWithItsNotesAndIsNotADescription() throws {
+        let video = try VideoDescription.decode(Data(summaryJSON.utf8))
+        XCTAssertTrue(video.isSummary)
+        XCTAssertFalse(video.hasDescription, "text on screen alone does not make a summary a description")
+        XCTAssertFalse(video.hasDialogue)
+        XCTAssertEqual(video.keyPoints?.count, 1)
+        let digest = try XCTUnwrap(video.digest)
+        XCTAssertEqual(digest.options.focus, .steps)
+        XCTAssertTrue(digest.options.showTimes, "times are shown unless the person hid them")
+        XCTAssertEqual(digest.points.map(\.time), [30, nil])
+        XCTAssertEqual(digest.paragraphs, ["فكرة أولى.", "فكرة ثانية."])
+        XCTAssertEqual(digest.listeningMinutes, 2)
+        // Kept on the phone and opened again unchanged.
+        XCTAssertEqual(try VideoDescription.decode(video.encoded()), video)
+        // Descriptions made before summaries existed open as before.
+        XCTAssertFalse(try VideoDescription.decode(Data(serverJSON.utf8)).isSummary)
+    }
+
+    func testTheSummaryReadsTheSameOnScreenInTheReaderAndWhenShared() throws {
+        var video = try VideoDescription.decode(Data(summaryJSON.utf8))
+        let sections = VideoSummaryContent.sections(video, arabic: true)
+        XCTAssertEqual(sections.map(\.title), ["الملخص", "ما تحتاجه", "الخطوات", "الخلاصة", "اقتباسات", "الفصول"])
+        XCTAssertTrue(sections[2].numbered, "steps are numbered")
+        let text = VideoSummaryContent.plainText(video, title: "درس الادخار", arabic: true)
+        XCTAssertTrue(text.contains("1. 0:30 افتح حسابًا للادخار."))
+        XCTAssertTrue(text.contains("2. راجع خطتك كل شهر."), "a point without a time has none")
+        XCTAssertTrue(text.contains("• 0:40 المحاضر: «ادفع لنفسك أولًا.»"))
+        let blocks = VideoSummaryContent.readerBlocks(video, title: "درس الادخار", arabic: true)
+        XCTAssertEqual(blocks.first?.text, "درس الادخار")
+        XCTAssertEqual(blocks.filter(\.isHeading).count, 7)
+        // Times hidden: none written, and VoiceOver says the point before its time when shown.
+        video.digest?.options.showTimes = false
+        XCTAssertTrue(VideoSummaryContent.plainText(video, title: "t", arabic: true).contains("1. افتح حسابًا للادخار."))
+        let line = VideoSummaryContent.Line(time: 65, text: "نقطة")
+        XCTAssertEqual(VideoSummaryContent.spoken(line, times: true, arabic: true), "نقطة، الدقيقة 1 والثانية 5")
+        XCTAssertEqual(VideoSummaryContent.spoken(line, times: false, arabic: true), "نقطة")
+    }
+
+    func testSummaryOptionsAreKeptAndSentTidy() throws {
+        var options = VideoSummaryOptions()
+        options.length = .long
+        options.custom = "  فقط\n النصائح  " + String(repeating: "س", count: 400)
+        let sent = options.request(appLanguage: "en")
+        XCTAssertEqual(sent.language, "en", "the app's language unless another is chosen")
+        XCTAssertTrue(sent.custom.hasPrefix("فقط النصائح "))
+        XCTAssertEqual(sent.custom.count, 300)
+        // Options saved by an earlier build, with fields missing, still open.
+        let old = try JSONDecoder().decode(VideoSummaryOptions.self, from: Data(#"{"length": "short"}"#.utf8))
+        XCTAssertEqual(old.length, .short)
+        XCTAssertEqual(old.format, .points)
+        // Showing or hiding times never asks the server to write it again.
+        var shown = sent
+        shown.showTimes = false
+        XCTAssertTrue(VideoRunner.sameSummaryRequest(sent, shown))
+        shown.format = .timeline
+        XCTAssertFalse(VideoRunner.sameSummaryRequest(sent, shown))
+    }
+
+    func testASummaryUnderWayKeepsItsOptionsAcrossARestart() {
+        VideoPending.clear()
+        var pending = VideoPending(key: "video-abc-summary", title: "درس")
+        pending.scope = .summarize
+        var options = VideoSummaryOptions()
+        options.format = .timeline
+        pending.summaryOptions = options
+        pending.save()
+        XCTAssertEqual(VideoPending.load()?.summaryOptions?.format, .timeline)
+        XCTAssertEqual(VideoPending.load()?.wanted, .summarize)
+        VideoPending.clear()
     }
 
     func testATranslationOnlyResultHasNothingToDescribe() throws {

@@ -25,6 +25,8 @@ actor ProxyClient {
         let translation: TranslationPreferences.Payload?
         /// Only for video jobs: the length the iPhone measured.
         var mediaSeconds: Int? = nil
+        /// Only for video summaries: how long, in what form, about what.
+        var summaryOptions: VideoSummaryOptions? = nil
 
         enum CodingKeys: String, CodingKey {
             case filename
@@ -39,6 +41,7 @@ actor ProxyClient {
             case preferredModel = "preferred_model"
             case translation
             case mediaSeconds = "media_seconds"
+            case summaryOptions = "summary_options"
         }
     }
 
@@ -1175,7 +1178,7 @@ extension ProxyClient {
     /// `source` is the video made small on the iPhone, or the small JSON
     /// request naming a YouTube video. Returns the server job identifier.
     func startVideoJob(source: URL, contentType: String, seconds: Int?, requestID: String, title: String,
-                       language: String, mode: String = "video",
+                       language: String, mode: String = "video", summaryOptions: VideoSummaryOptions? = nil,
                        uploadProgress: @escaping @Sendable (Double) -> Void) async throws -> String {
         let base = try secureBaseURL()
         let size = Int64((try FileManager.default.attributesOfItem(atPath: source.path)[.size] as? NSNumber)?.int64Value ?? 0)
@@ -1196,7 +1199,8 @@ extension ProxyClient {
             outputName: name.isEmpty ? nil : name,
             preferredModel: "auto",
             translation: nil,
-            mediaSeconds: seconds
+            mediaSeconds: seconds,
+            summaryOptions: summaryOptions
         )
         var create = URLRequest(url: base.appendingPathComponent("/api/jobs"))
         create.httpMethod = "POST"
@@ -1226,6 +1230,32 @@ extension ProxyClient {
         let (commitData, commitResponse) = try await retryingData(request: commit)
         try Self.validateHTTP(commitResponse, data: commitData)
         return created.jobID
+    }
+
+    /// Writes a video's summary again in another form, from the notes kept
+    /// on the phone: nothing is watched again, so it takes seconds.
+    func summarizeVideo(description: VideoDescription, options: VideoSummaryOptions) async throws -> VideoSummary {
+        let base = try secureBaseURL()
+        var request = URLRequest(url: base.appendingPathComponent("/api/videos/summarize"))
+        request.httpMethod = "POST"
+        request.timeoutInterval = 120
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.setValue("application/json", forHTTPHeaderField: "Accept")
+        let body: [String: Any] = [
+            "description": try JSONSerialization.jsonObject(with: description.encoded()),
+            "options": try JSONSerialization.jsonObject(with: JSONEncoder().encode(options)),
+        ]
+        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+        applyServerHeaders(to: &request, requestID: UUID().uuidString)
+        let (data, response) = try await retryingData(request: request)
+        try Self.validateHTTP(response, data: data)
+        struct Reply: Decodable { let digest: VideoSummary }
+        let decoder = JSONDecoder()
+        decoder.keyDecodingStrategy = .convertFromSnakeCase
+        guard let reply = try? decoder.decode(Reply.self, from: data) else {
+            throw BasirError.invalidResponse("The summary could not be read.")
+        }
+        return reply.digest
     }
 
     struct VideoAnswer: Decodable, Sendable {

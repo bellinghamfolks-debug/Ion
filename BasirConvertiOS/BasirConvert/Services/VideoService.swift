@@ -167,6 +167,8 @@ struct VideoPending: Codable, Equatable {
     /// the choice existed; `translate` is the earlier on/off of build 36).
     var scope: VideoScope? = nil
     var translate: Bool? = nil
+    /// For a summary: how the person wants it.
+    var summaryOptions: VideoSummaryOptions? = nil
     var wanted: VideoScope { scope ?? (translate == true ? .both : .describe) }
 
     private static let storageKey = "video_pending_v1"
@@ -249,7 +251,8 @@ final class VideoRunner: ObservableObject {
         phase = .idle
     }
 
-    func start(_ input: VideoInput, scope: VideoScope = .describe, configuration: ServerConfiguration, l10n: L10n) {
+    func start(_ input: VideoInput, scope: VideoScope = .describe, summary: VideoSummaryOptions? = nil,
+               configuration: ServerConfiguration, l10n: L10n) {
         cancel()
         guard configuration.isConfigured else {
             phase = .failed(DocumentAssistant.message(for: BasirError.notConfigured, l10n: l10n))
@@ -272,6 +275,9 @@ final class VideoRunner: ObservableObject {
                                        youtubeURL: link)
             }
             pending.scope = scope
+            if scope.summarizes {
+                pending.summaryOptions = (summary ?? VideoSummaryOptions.saved()).request(appLanguage: l10n.isArabic ? "ar" : "en")
+            }
             pending.save()
             run(pending, configuration: configuration, l10n: l10n)
         } catch {
@@ -351,7 +357,10 @@ final class VideoRunner: ObservableObject {
                     pending.jobID = try await client.startVideoJob(
                         source: source, contentType: contentType, seconds: pending.seconds, requestID: pending.key,
                         title: pending.title, language: l10n.isArabic ? "ar" : "en",
-                        mode: pending.wanted.serverMode) { value in
+                        mode: pending.wanted.serverMode,
+                        summaryOptions: pending.wanted.summarizes
+                            ? (pending.summaryOptions ?? VideoSummaryOptions().request(appLanguage: l10n.isArabic ? "ar" : "en"))
+                            : nil) { value in
                         Task { @MainActor [weak self] in
                             if case .uploading = self?.phase { self?.phase = .uploading(value) }
                         }
@@ -363,7 +372,10 @@ final class VideoRunner: ObservableObject {
                 let notificationID = Self.notificationID(pending.key)
                 if let jobID = pending.jobID {
                     JobWatcher.shared.watch(id: notificationID, serverJobID: jobID, work: .video,
-                                            title: l10n.t("وصف: \(shownTitle)", "Description: \(shownTitle)"), arabic: l10n.isArabic)
+                                            title: pending.wanted.summarizes
+                                                ? l10n.t("تلخيص: \(shownTitle)", "Summary: \(shownTitle)")
+                                                : l10n.t("وصف: \(shownTitle)", "Description: \(shownTitle)"),
+                                            arabic: l10n.isArabic)
                     if let clientJobID = UUID(uuidString: notificationID) {
                         PushRegistrar.shared.serverJobCreated(clientJobID: clientJobID, serverJobID: jobID,
                                                               configuration: configuration, language: l10n.isArabic ? "ar" : "en")
@@ -375,7 +387,22 @@ final class VideoRunner: ObservableObject {
             guard let jobID = pending.jobID else { throw BasirError.invalidResponse("") }
             // 3. Follow the server's job, also after Basir was closed and opened again.
             phase = .working(detail: l10n.t("بصير يشاهد الفيديو", "Basir is watching the video"), done: 0, total: 0)
-            let description = try await follow(jobID: jobID, requestKey: pending.key, client: client, l10n: l10n)
+            let summarizing = pending.wanted.summarizes
+            var description = try await follow(jobID: jobID, requestKey: pending.key, summarizing: summarizing,
+                                               client: client, l10n: l10n)
+            // The same video summarised before with other options: the server
+            // returned that summary; write it as asked now, from its notes.
+            if summarizing, let wanted = pending.summaryOptions, let digest = description.digest,
+               !Self.sameSummaryRequest(digest.options, wanted) {
+                if let rewritten = try? await client.summarizeVideo(description: description, options: wanted) {
+                    description.digest = rewritten
+                }
+            }
+            if summarizing, var digest = description.digest, let wanted = pending.summaryOptions {
+                // How it is shown is the phone's choice, not the server's.
+                digest.options.showTimes = wanted.showTimes
+                description.digest = digest
+            }
             var entry = VideoLibrary.Entry(id: pending.key, title: description.title.isEmpty ? shownTitle : description.title,
                                            youtubeURL: pending.youtubeURL, serverJobID: jobID, createdAt: Date(),
                                            durationSeconds: description.durationSeconds, scope: pending.wanted)
@@ -402,7 +429,8 @@ final class VideoRunner: ObservableObject {
             }
             phase = .finished(entry.id)
             UINotificationFeedbackGenerator().notificationOccurred(.success)
-            announce(l10n.t("وصف الفيديو جاهز.", "The video description is ready."))
+            announce(summarizing ? l10n.t("ملخص الفيديو جاهز.", "The video summary is ready.")
+                                 : l10n.t("وصف الفيديو جاهز.", "The video description is ready."))
         } catch is CancellationError {
             phase = .idle
         } catch is Interrupted {
@@ -420,7 +448,16 @@ final class VideoRunner: ObservableObject {
         }
     }
 
-    private func follow(jobID: String, requestKey: String, client: ProxyClient, l10n: L10n) async throws -> VideoDescription {
+    /// Whether a summary already answers what is asked now (how it is shown aside).
+    nonisolated static func sameSummaryRequest(_ made: VideoSummaryOptions, _ wanted: VideoSummaryOptions) -> Bool {
+        var a = made, b = wanted
+        a.showTimes = true
+        b.showTimes = true
+        return a == b
+    }
+
+    private func follow(jobID: String, requestKey: String, summarizing: Bool = false, client: ProxyClient,
+                        l10n: L10n) async throws -> VideoDescription {
         var misses = 0
         var lastAnnounced = -1
         while true {
@@ -447,6 +484,11 @@ final class VideoRunner: ObservableObject {
             let detail: String
             if progress.current < 1 {
                 detail = l10n.t("بصير يشاهد الفيديو كاملًا", "Basir is watching the whole video")
+            } else if summarizing && progress.current <= parts {
+                detail = l10n.t("جارٍ تدوين أهم ما في الفيديو، الجزء \(progress.current) من \(parts)",
+                                "Taking notes on the video, part \(progress.current) of \(parts)")
+            } else if summarizing {
+                detail = l10n.t("جارٍ كتابة الملخص", "Writing the summary")
             } else if progress.current <= parts {
                 detail = l10n.t("جارٍ وصف المشاهد، الجزء \(progress.current) من \(parts)",
                                 "Describing the scenes, part \(progress.current) of \(parts)")
@@ -457,7 +499,8 @@ final class VideoRunner: ObservableObject {
             let percent = progress.total > 0 ? progress.current * 100 / progress.total : 0
             if percent / 25 != lastAnnounced, progress.total > 2 {
                 lastAnnounced = percent / 25
-                announce(l10n.t("وصف الفيديو: \(percent) بالمئة", "Video description: \(percent) percent"))
+                announce(summarizing ? l10n.t("ملخص الفيديو: \(percent) بالمئة", "Video summary: \(percent) percent")
+                                     : l10n.t("وصف الفيديو: \(percent) بالمئة", "Video description: \(percent) percent"))
             }
             try await Task.sleep(nanoseconds: 4_000_000_000)
         }

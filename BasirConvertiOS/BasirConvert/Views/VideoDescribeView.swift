@@ -20,6 +20,8 @@ struct VideoDescribeView: View {
     /// What the person wants from the video; the server makes only that.
     @AppStorage("video_scope") private var scopeValue = VideoScope.describe.rawValue
     private var scope: VideoScope { VideoScope(rawValue: scopeValue) ?? .describe }
+    /// How a summary should come out; kept between uses.
+    @State private var summaryOptions = VideoSummaryOptions.saved()
     /// A YouTube link shared into Basir from another app.
     var initialLink: String? = nil
     /// Describe `initialLink` at once: the person shared it to have it described.
@@ -64,7 +66,7 @@ struct VideoDescribeView: View {
             // Closed through SwiftUI's dismiss (see ImportControllers.swift).
             VideoLibraryPicker { url, title in
                 importing = false
-                if let url { runner.start(.file(url, title: title), scope: scope,
+                if let url { runner.start(.file(url, title: title), scope: scope, summary: summaryOptions,
                                           configuration: settings.configuration, l10n: l10n) }
             } onLoading: {
                 importing = true
@@ -82,6 +84,7 @@ struct VideoDescribeView: View {
             }
         }
         .onDisappear { VideoCenter.shared.screenVisible = false }
+        .onChange(of: summaryOptions) { $0.save() }
         .onChange(of: runner.phase) { phase in
             if case .finished(let id) = phase {
                 entries = VideoLibrary.entries()
@@ -94,8 +97,8 @@ struct VideoDescribeView: View {
 
     private var choices: some View {
         VStack(alignment: .leading, spacing: BasirSpacing.l) {
-            Text(l10n.t("اختر فيديو من ألبومك أو الصق رابط YouTube، مدته حتى ساعة. يشاهده بصير ويصفه لك: عمّ يتحدث، وفصوله بأوقاتها، وما يظهر في كل مشهد، والنصوص على الشاشة، ومن يتكلم. ثم اسأله ما تريد عن الفيديو.",
-                        "Choose a video from your album or paste a YouTube link, up to an hour long. Basir watches it and describes it for you: what it's about, its chapters with their times, what appears in each scene, the text on screen, and who speaks. Then ask it anything about the video."))
+            Text(l10n.t("اختر فيديو من ألبومك أو الصق رابط YouTube، مدته حتى ساعة. يشاهده بصير ثم يصفه لك، أو يترجم كلامه، أو يلخّصه كما تريد. ثم اسأله ما تريد عن الفيديو.",
+                        "Choose a video from your album or paste a YouTube link, up to an hour long. Basir watches it, then describes it, translates what is said, or summarises it the way you want. Then ask it anything about the video."))
                 .fixedSize(horizontal: false, vertical: true)
             VStack(alignment: .leading, spacing: BasirSpacing.s) {
                 Text(l10n.t("ماذا تريد من الفيديو؟", "What do you want from the video?"))
@@ -105,6 +108,7 @@ struct VideoDescribeView: View {
                     Text(l10n.t("الوصف", "Description")).tag(VideoScope.describe.rawValue)
                     Text(l10n.t("الترجمة", "Translation")).tag(VideoScope.translate.rawValue)
                     Text(l10n.t("الاثنان", "Both")).tag(VideoScope.both.rawValue)
+                    Text(l10n.t("التلخيص", "Summary")).tag(VideoScope.summarize.rawValue)
                 }
                 .pickerStyle(.segmented)
                 Text(scopeNote)
@@ -113,6 +117,15 @@ struct VideoDescribeView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             .glassSurface()
+            if scope.summarizes {
+                VStack(alignment: .leading, spacing: BasirSpacing.s) {
+                    Text(l10n.t("كيف تريد الملخص؟", "How do you want the summary?"))
+                        .font(.headline)
+                        .accessibilityAddTraits(.isHeader)
+                    VideoSummaryOptionsForm(options: $summaryOptions)
+                }
+                .glassSurface()
+            }
             PrimaryActionButton(title: l10n.t("اختر فيديو من الألبوم", "Choose a video from the album"),
                                 systemImage: "film.stack") { showAlbum = true }
             if importing {
@@ -139,7 +152,8 @@ struct VideoDescribeView: View {
                     .labelStyle(.titleAndIcon)
                     .frame(maxWidth: .infinity, minHeight: 52)
                     CardActionButton(title: scope == .translate ? l10n.t("ترجم الفيديو", "Translate the video")
-                                                                : l10n.t("صِف الفيديو", "Describe the video"),
+                                     : scope == .summarize ? l10n.t("لخّص الفيديو", "Summarise the video")
+                                     : l10n.t("صِف الفيديو", "Describe the video"),
                                      systemImage: "play.rectangle",
                                      prominent: true) { describeLink() }
                 }
@@ -163,6 +177,9 @@ struct VideoDescribeView: View {
         case .both:
             return l10n.t("الوصف والترجمة معًا: تُقال الترجمة لحظة الكلام، ويُقال الوصف في الفواصل بين الجمل.",
                           "Description and translation together: each translation is said as the line is spoken, and descriptions in the pauses between lines.")
+        case .summarize:
+            return l10n.t("يستمع بصير إلى كل ما يُقال ويقرأ ما يُعرض، بأي لغة، ثم يكتب لك ملخصًا بالطول والشكل والتركيز الذي تختاره، مع أوقات النقاط في الفيديو. مناسب للدروس والمحاضرات والمقابلات والأخبار والشروحات.",
+                          "Basir listens to everything said and reads what is shown, in any language, then writes a summary in the length, form and focus you choose, with the times of the points in the video. Good for lessons, lectures, interviews, news and how-tos.")
         }
     }
 
@@ -174,7 +191,7 @@ struct VideoDescribeView: View {
             return
         }
         linkError = nil
-        runner.start(.youtube(url), scope: scope, configuration: settings.configuration, l10n: l10n)
+        runner.start(.youtube(url), scope: scope, summary: summaryOptions, configuration: settings.configuration, l10n: l10n)
     }
 
     // MARK: Progress
@@ -212,7 +229,9 @@ struct VideoDescribeView: View {
     }
 
     private func finishedCard(_ entry: VideoLibrary.Entry) -> some View {
-        CardActionButton(title: l10n.t("افتح وصف «\(entry.title)»", "Open the description of “\(entry.title)”"),
+        CardActionButton(title: entry.scope == .summarize
+                            ? l10n.t("افتح ملخص «\(entry.title)»", "Open the summary of “\(entry.title)”")
+                            : l10n.t("افتح وصف «\(entry.title)»", "Open the description of “\(entry.title)”"),
                          systemImage: "text.below.photo", prominent: true) { openEntry = entry }
     }
 
@@ -220,13 +239,13 @@ struct VideoDescribeView: View {
 
     private var library: some View {
         VStack(alignment: .leading, spacing: BasirSpacing.s) {
-            SectionHeading(title: l10n.t("فيديوهات وصفها بصير", "Videos Basir described"))
+            SectionHeading(title: l10n.t("فيديوهاتك في بصير", "Your videos in Basir"))
             ForEach(entries) { entry in
                 Button { openEntry = entry } label: {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(entry.title).font(.headline)
-                        Text(l10n.t("المدة \(VideoDescription.clock(entry.durationSeconds))",
-                                    "Length \(VideoDescription.clock(entry.durationSeconds))"))
+                        Text(kindName(entry) + " · " + l10n.t("المدة \(VideoDescription.clock(entry.durationSeconds))",
+                                                              "Length \(VideoDescription.clock(entry.durationSeconds))"))
                             .font(.footnote)
                             .foregroundStyle(BasirPalette.secondaryText)
                     }
@@ -241,6 +260,15 @@ struct VideoDescribeView: View {
                     entries = VideoLibrary.entries()
                 }
             }
+        }
+    }
+
+    private func kindName(_ entry: VideoLibrary.Entry) -> String {
+        switch entry.scope ?? .describe {
+        case .describe: return l10n.t("وصف", "Description")
+        case .translate: return l10n.t("ترجمة", "Translation")
+        case .both: return l10n.t("وصف وترجمة", "Description and translation")
+        case .summarize: return l10n.t("ملخص", "Summary")
         }
     }
 }
@@ -262,7 +290,12 @@ struct VideoResultView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: BasirSpacing.l) {
-                if let video {
+                if video?.isSummary == true {
+                    VideoSummaryPanel(entry: entry, video: Binding(get: { video ?? VideoDescription() },
+                                                                   set: { video = $0 }),
+                                      reading: $reading)
+                    if let video { ask(video) }
+                } else if let video {
                     header(video)
                     ask(video)
                     if video.hasDescription {
@@ -297,7 +330,10 @@ struct VideoResultView: View {
         }
         .fullScreenCover(isPresented: $reading) {
             if let video {
-                DocumentReaderView(title: entry.title, blocks: VideoReaderBlocks.blocks(video, arabic: l10n.isArabic))
+                DocumentReaderView(title: entry.title,
+                                   blocks: video.isSummary
+                                       ? VideoSummaryContent.readerBlocks(video, title: entry.title, arabic: l10n.isArabic)
+                                       : VideoReaderBlocks.blocks(video, arabic: l10n.isArabic))
                     .environmentObject(l10n)
                     .environmentObject(settings)
             }

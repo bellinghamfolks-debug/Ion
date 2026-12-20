@@ -27,8 +27,7 @@ enum PreviewReloadPolicy {
 // SwiftUI's dismiss action, never UIKit's dismiss(animated:). A UIKit dismiss
 // leaves SwiftUI believing the cover is still up; when the caller later sets
 // its binding to false (after the photos are imported), SwiftUI dismisses
-// again and closes the screen underneath, such as the Ask about a picture or
-// Instant read tool.
+// again and closes the screen underneath, such as the Offline reading tool.
 struct PhotoLibraryPicker: UIViewControllerRepresentable {
     @Environment(\.dismiss) private var dismiss
     let onPick: ([URL]) -> Void

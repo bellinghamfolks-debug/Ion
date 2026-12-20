@@ -96,9 +96,12 @@ enum VideoSoundMode: String, CaseIterable, Identifiable {
 ///
 /// Translated lines are said as they are spoken, over the video turned down
 /// (or at full volume, or with the video paused, as the person chooses), in a
-/// voice of their own, or by VoiceOver. Descriptions are fitted into the quiet
-/// between lines, so the dialogue is never lost behind a description. Play and
-/// Pause follow the person: nothing restarts a video they paused.
+/// voice of their own, or by VoiceOver, a little faster when a line is short so
+/// it ends with the line. Descriptions are fitted into the quiet: the whole
+/// description between people's words, the scene in a few words when the gap
+/// is short, and never over a translated line. The video's sound glides down
+/// and back up instead of jumping. Play and Pause follow the person: nothing
+/// restarts a video they paused.
 @MainActor
 final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
     @Published private(set) var current: String = ""
@@ -128,13 +131,15 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
     }
 
     @Published var originalVolume: Double = UserDefaults.standard.object(forKey: "video_original_volume") as? Double ?? 1 {
-        didSet { UserDefaults.standard.set(originalVolume, forKey: "video_original_volume"); player.setVolume(Float(originalVolume)) }
+        didSet { UserDefaults.standard.set(originalVolume, forKey: "video_original_volume"); setVolume(Float(originalVolume)) }
     }
     @Published var narrationVolume: Double = UserDefaults.standard.object(forKey: "video_narration_volume") as? Double ?? 1 {
         didSet { UserDefaults.standard.set(narrationVolume, forKey: "video_narration_volume") }
     }
     let cues: [DescriptionCue]
     let lines: [DialogueCue]
+    /// When people speak (from newer descriptions): descriptions keep out of it.
+    let spans: [SpeechSpan]
     let player: DescribedPlayer
     private let arabic: Bool
     private let speech = AVSpeechSynthesizer()
@@ -154,13 +159,17 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
     private var utteranceID: ObjectIdentifier?
     /// When Basir last started speaking over the playing video.
     private var spokeAt: Date?
+    /// The video's sound as last set, and the glide toward a new level.
+    private var volume: Float = 1
+    private var glide: Task<Void, Never>?
 
     var hasDescription: Bool { !cues.isEmpty }
     var hasDialogue: Bool { !lines.isEmpty }
 
-    init(cues: [DescriptionCue], lines: [DialogueCue], player: DescribedPlayer, arabic: Bool) {
+    init(cues: [DescriptionCue], lines: [DialogueCue], spans: [SpeechSpan] = [], player: DescribedPlayer, arabic: Bool) {
         self.cues = cues
         self.lines = lines
+        self.spans = spans
         self.player = player
         self.arabic = arabic
         // Two different voices, so a translated line is never mistaken for a description.
@@ -209,7 +218,7 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
             // While something holds the video, it plays when that ends.
             if !(holding && isBusy) {
                 holding = false
-                player.setVolume(isBusy ? volumeWhileSpeaking() : Float(originalVolume))
+                setVolume(isBusy ? volumeWhileSpeaking() : Float(originalVolume))
                 player.play()
             }
         }
@@ -264,7 +273,7 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
         stopSpeaking()
         holding = false
         player.seek(to: seconds)
-        player.setVolume(Float(originalVolume))
+        setVolume(Float(originalVolume))
         if playing { player.play() }
         lastTime = seconds
         nextCue = AudioDescription.nextIndex(at: seconds, in: cues)
@@ -304,22 +313,53 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
             let line = lines[nextLine]
             nextLine += 1
             subtitle = line.text
-            say(line.text, kind: .dialogue)
+            say(line.text, kind: .dialogue,
+                rate: AudioDescription.rateFactor(line.text, start: max(now, line.start), end: line.end))
             return
         }
         guard describing, cues.indices.contains(nextCue), Double(cues[nextCue].time) <= now + 0.2 else { return }
         // Only the latest scene is worth describing when several came due while waiting.
         while cues.indices.contains(nextCue + 1), Double(cues[nextCue + 1].time) <= now { nextCue += 1 }
         let cue = cues[nextCue]
-        let upcoming = translating && lines.indices.contains(nextLine) ? lines[nextLine].start : nil
-        // Said only in the quiet between translated lines, never over one (or at
-        // once when the video pauses for it); a later scene replaces it meanwhile.
-        if descriptionMode != .pause, !AudioDescription.fitsBefore(cue.text, now: now, nextLineStart: upcoming) {
-            return
+        let text: String
+        if descriptionMode == .pause {
+            // The video waits for the whole description.
+            text = cue.text
+        } else {
+            let upcoming = translating && lines.indices.contains(nextLine) ? lines[nextLine].start : nil
+            let beforeLine = upcoming.map { $0 > now - 0.1 ? $0 - now : Double.infinity } ?? .infinity
+            let quiet = AudioDescription.quiet(at: now, spans: spans)
+            // Nil: people are talking or a line is near; wait (a later scene replaces this one).
+            guard let fitted = AudioDescription.fitted(cue, quiet: quiet, beforeLine: beforeLine,
+                                                       waited: now - Double(cue.time)) else { return }
+            text = fitted
         }
         nextCue += 1
-        current = cue.text
-        say(cue.text, kind: .description, nearSpeech: cue.nearSpeech)
+        current = text
+        let underSpeech = cue.nearSpeech || AudioDescription.quiet(at: now, spans: spans) < AudioDescription.speakingTime(text)
+        say(text, kind: .description, nearSpeech: underSpeech)
+    }
+
+    /// The video's sound glides to `target`: quickly down before Basir speaks,
+    /// gently back up after, so nothing jumps.
+    private func setVolume(_ target: Float, seconds: Double = 0) {
+        glide?.cancel()
+        guard seconds > 0, abs(target - volume) > 0.02 else {
+            volume = target
+            player.setVolume(target)
+            return
+        }
+        let from = volume
+        let steps = 6
+        glide = Task { @MainActor [weak self] in
+            for step in 1...steps {
+                guard let self, !Task.isCancelled else { return }
+                let value = from + (target - from) * Float(step) / Float(steps)
+                self.volume = value
+                self.player.setVolume(value)
+                try? await Task.sleep(nanoseconds: UInt64(seconds / Double(steps) * 1_000_000_000))
+            }
+        }
     }
 
     private func volumeWhileSpeaking(nearSpeech: Bool = false) -> Float {
@@ -329,7 +369,7 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
         }
     }
 
-    private func say(_ text: String, kind: Kind, nearSpeech: Bool = false) {
+    private func say(_ text: String, kind: Kind, nearSpeech: Bool = false, rate: Double = 1) {
         stopSpeaking()
         speakingKind = kind
         lastSaid = (text, kind)
@@ -338,7 +378,7 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
             holding = true
             player.pause()
         } else {
-            player.setVolume(volumeWhileSpeaking(nearSpeech: nearSpeech))
+            setVolume(volumeWhileSpeaking(nearSpeech: nearSpeech), seconds: 0.15)
             spokeAt = Date()
         }
         if useScreenReader && UIAccessibility.isVoiceOverRunning {
@@ -354,7 +394,8 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
         if kind == .dialogue, dialogueVoice?.identifier == descriptionVoice?.identifier {
             utterance.pitchMultiplier = 1.2   // one voice only: still told apart
         }
-        utterance.rate = AVSpeechUtteranceDefaultSpeechRate * (kind == .dialogue ? 1.12 : 1.05)
+        utterance.rate = min(AVSpeechUtteranceMaximumSpeechRate,
+                             AVSpeechUtteranceDefaultSpeechRate * (kind == .dialogue ? 1.12 : 1.05) * Float(rate))
         utteranceID = ObjectIdentifier(utterance)
         speech.speak(utterance)
     }
@@ -394,7 +435,7 @@ final class DescribedWatchController: NSObject, ObservableObject, AVSpeechSynthe
 
     private func finishedSpeaking() {
         speakingKind = nil
-        player.setVolume(Float(originalVolume))
+        setVolume(Float(originalVolume), seconds: 0.45)
         if holding {
             holding = false
             if playing { player.play() }
@@ -424,8 +465,8 @@ struct VideoWatchView: View {
             let cues = video.hasDescription ? AudioDescription.cues(video, arabic: arabic) : []
             let player: DescribedPlayer = localURL.map { LocalVideoPlayer(url: $0) }
                 ?? YouTubeVideoPlayer(pageURL: youtubePage ?? URL(string: "about:blank")!)
-            return DescribedWatchController(cues: cues, lines: AudioDescription.dialogueCues(video), player: player,
-                                            arabic: arabic)
+            return DescribedWatchController(cues: cues, lines: AudioDescription.dialogueCues(video),
+                                            spans: AudioDescription.speechSpans(video), player: player, arabic: arabic)
         }())
     }
 

@@ -36,7 +36,7 @@ final class ScreenshotTour: XCTestCase {
         shotScrolling("جديد - ترجمة")
         tap(button: "تحويل إلى Word")
 
-        for tool in ["صور إلى PDF", "قراءة فورية", "اسأل عن صورة", "قارن نسختين"] {
+        for tool in ["إنشاء PDF من الصور", "القراءة دون اتصال", "مقارنة المستندات"] {
             scrollTo(tool)
             if tap(button: tool) {
                 shotScrolling("أداة - \(tool)")

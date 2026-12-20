@@ -4,14 +4,6 @@ import UIKit
 @testable import BasirConvert
 
 final class DocumentTrustTests: XCTestCase {
-    func testObjectDirectionsRejectUnknownAndInvalidResponses() {
-        XCTAssertNil(ObjectLocation.parse("not JSON"))
-        XCTAssertNil(ObjectLocation.parse(#"{"found":true,"horizontal":"unknown","vertical":"upper","landmark":""}"#))
-        let absent = ObjectLocation.parse(#"{"found":false,"horizontal":"unknown","vertical":"unknown","landmark":""}"#)
-        XCTAssertEqual(absent?.pulseCount, 0)
-        let located = ObjectLocation.parse(#"{"found":true,"horizontal":"right","vertical":"upper","landmark":"table"}"#)
-        XCTAssertEqual(located?.pulseCount, 3)
-    }
     func testPronunciationOnlyReplacesCompleteTerms() {
         XCTAssertEqual(SpeechPronunciation.apply("STC and STCloud", rules: "STC=ess tee see"), "ess tee see and STCloud")
         XCTAssertEqual(SpeechPronunciation.apply("العقد", rules: "=invalid"), "العقد")

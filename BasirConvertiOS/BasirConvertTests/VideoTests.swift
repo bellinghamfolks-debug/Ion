@@ -159,6 +159,48 @@ final class VideoTests: XCTestCase {
         XCTAssertTrue(AudioDescription.fitsBefore(long, now: 10, nextLineStart: 9))
     }
 
+    func testAShortQuietGetsTheFewWordsAndALineIsNeverTalkedOver() {
+        let long = String(repeating: "رجل يمشي في شارع مزدحم ويحمل حقيبة. ", count: 3)
+        let cue = DescriptionCue(time: 10, text: long, nearSpeech: false, brief: "رجل يمشي بحقيبة.")
+        // Plenty of quiet: the whole description.
+        XCTAssertEqual(AudioDescription.fitted(cue, quiet: 60, beforeLine: .infinity, waited: 0), long)
+        // People speak in three seconds: the few words.
+        XCTAssertEqual(AudioDescription.fitted(cue, quiet: 3, beforeLine: .infinity, waited: 0), "رجل يمشي بحقيبة.")
+        // People are talking: wait, then the few words under them.
+        XCTAssertNil(AudioDescription.fitted(cue, quiet: 0, beforeLine: .infinity, waited: 2))
+        XCTAssertEqual(AudioDescription.fitted(cue, quiet: 0, beforeLine: .infinity, waited: 7), "رجل يمشي بحقيبة.")
+        // A translated line is about to start: never over it, however long the wait.
+        XCTAssertNil(AudioDescription.fitted(cue, quiet: 0, beforeLine: 0.5, waited: 30))
+    }
+
+    func testSpeechTurnsWithAnEndMarkTheQuiet() throws {
+        var video = try VideoDescription.decode(Data(serverJSON.utf8))
+        XCTAssertTrue(AudioDescription.speechSpans(video).isEmpty, "a turn without its end assumes nothing")
+        video.speech = [.init(time: 30, end: 40, speaker: "الطاهي", summary: "يشرح.")]
+        let spans = AudioDescription.speechSpans(video)
+        XCTAssertEqual(AudioDescription.quiet(at: 25, spans: spans), 5)
+        XCTAssertEqual(AudioDescription.quiet(at: 35, spans: spans), 0)
+        XCTAssertEqual(AudioDescription.quiet(at: 45, spans: spans), .infinity)
+    }
+
+    func testEachSceneHasItsFewWords() throws {
+        let json = serverJSON.replacingOccurrences(of: #"{"start":10,"end":60,"description":"أرز في وعاء"}"#,
+                                                   with: #"{"start":10,"end":60,"description":"أرز أبيض في وعاء زجاجي كبير.","brief":"أرز في وعاء"}"#)
+        let cues = AudioDescription.cues(try VideoDescription.decode(Data(json.utf8)), arabic: true)
+        XCTAssertEqual(cues[0].brief, "الفصل: المكونات. أرز في وعاء.")
+        // Without a brief from the server: the description's first sentence.
+        let older = AudioDescription.cues(try VideoDescription.decode(Data(serverJSON.utf8)), arabic: true)
+        XCTAssertEqual(older[2].brief, "الفصل: الطبخ. لحم في قدر.")
+    }
+
+    func testAShortLineIsSaidALittleFasterButNeverRushed() {
+        XCTAssertEqual(AudioDescription.rateFactor("نعم.", start: 10, end: 12), 1)
+        let long = String(repeating: "كلمة ", count: 20)
+        let factor = AudioDescription.rateFactor(long, start: 10, end: 12)
+        XCTAssertGreaterThan(factor, 1)
+        XCTAssertLessThanOrEqual(factor, 1.33)
+    }
+
     func testEachChoiceAsksTheServerForOnlyThat() {
         XCTAssertEqual(VideoScope.allCases.map(\.serverMode), ["video", "video_dialogue", "video_translate", "video_summary"])
         XCTAssertEqual(Set(VideoScope.allCases.map(\.keySuffix)).count, 4, "each choice is its own job")

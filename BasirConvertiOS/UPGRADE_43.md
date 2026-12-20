@@ -1,11 +1,9 @@
 # Basir iOS build 43 — approved scope
 
-Approved: improvements T1–T20, features M1/M2/M15/M19, major interface and terminology update, expanded quality report. Human Style remains removed.
+Approved: improvements T1–T20, features M15/M19, major interface and terminology update, expanded quality report. Human Style remains removed.
 
 ## Implemented surfaces
 
-- M1: still-scene conversation with bounded prior-turn context, reset on new photo, explicit paid request, VoiceOver answer focus.
-- M2: structured image-relative object localization, reject invalid/unknown locations, left/center/right haptics. This analyzes captured frames; it does not offer live navigation.
 - M15: local PDF/image OCR privacy review, custom sensitive phrases, selectable full-line redactions, orientation-normalized raster PDF export. Original text is not embedded in the redacted PDF. Users must review detection; names and missed OCR are not inferred.
 - M19: local-video MP4 export with on-device speech. Short freeze intervals allow complete narration without losing original dialogue. YouTube streams are not downloaded/exported.
 

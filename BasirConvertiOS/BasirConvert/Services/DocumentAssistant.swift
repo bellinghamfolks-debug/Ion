@@ -5,7 +5,7 @@ import EventKit
 /// document's own text (POST /api/assist). The text comes from the Word
 /// result already on the phone; the server keeps nothing.
 enum AssistTask: String, Codable, Sendable {
-    case ask, brief, dates, table, image, compare, translate
+    case ask, brief, dates, table, compare, translate
 }
 
 struct AssistRequestBody: Encodable, Sendable {
@@ -15,8 +15,6 @@ struct AssistRequestBody: Encodable, Sendable {
     var question: String = ""
     var table: [[String]] = []
     var otherText: String = ""
-    var imageBase64: String = ""
-    var imageMime: String = "image/jpeg"
     var title: String = ""
     var today: String = ""
     var segments: [String] = []
@@ -85,11 +83,6 @@ struct TableExplanation: Codable, Equatable, Sendable {
     var columns: [Column]
     var highlights: [String]
     var totals: [String]
-}
-
-struct ImageAnswer: Codable, Equatable, Sendable {
-    var answer: String
-    var visibleText: String
 }
 
 struct DocumentComparison: Codable, Equatable, Sendable {

@@ -151,6 +151,8 @@ struct VideoDescription: Codable, Equatable, Sendable {
         var start: Int
         var end: Int
         var description: String
+        /// The scene in a few words, said when the quiet is short (newer servers).
+        var brief: String?
         var id: String { "\(start)|\(description.prefix(24))" }
     }
 
@@ -162,6 +164,8 @@ struct VideoDescription: Codable, Equatable, Sendable {
 
     struct Speech: Codable, Equatable, Identifiable, Sendable {
         var time: Int
+        /// When the turn ends (newer servers): descriptions keep out of it.
+        var end: Int?
         var speaker: String = ""
         var summary: String
         var id: String { "\(time)|\(summary.prefix(24))" }

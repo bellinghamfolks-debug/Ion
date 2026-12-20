@@ -129,7 +129,7 @@ struct QualityReportCard: View {
                     Text(headline)
                         .font(.subheadline.weight(.semibold))
                         .fixedSize(horizontal: false, vertical: true)
-                    Text(l10n.t("يعرض هذا التقرير نتائج الفحص المتاحة، ولا تمثّل الدرجة ضمانًا لدقة كل كلمة أو ترجمة.", "This report presents available checks. A score does not guarantee every word or translation is accurate."))
+                    Text(l10n.t("يجمع التقرير ما فحصه بصير آليًا؛ وهو يساعدك على المراجعة ولا يضمن صحة كل كلمة.", "The report gathers what Basir checked automatically; it helps you review and does not guarantee every word."))
                         .font(.footnote).foregroundStyle(BasirPalette.secondaryText)
                     AdaptiveStack {
                         metric(l10n.t("الصفحات المحفوظة", "Included pages"), report.retainedPages)
@@ -261,23 +261,22 @@ struct QualityReportCard: View {
         return Set(numbers).sorted().map { String($0) }.joined(separator: l10n.t("، ", ", "))
     }
 
+    /// Only the pages that call for something, and what to do about them.
     private var pageDetails: [String] {
-        var rows = [
-            l10n.t("أرقام الصفحات المحفوظة: ", "Included page numbers: ") + pages(report.retainedPageNumbers),
-            l10n.t("الصفحات المحفوظة كصور لتعذر قراءة نصها: ", "Pages preserved as images because text extraction failed: ") + pages(report.fallbackPageNumbers),
-            l10n.t("الصفحات الفارغة المتجاوزة: ", "Skipped blank pages: ") + pages(report.skippedPageNumbers),
-            l10n.t("الصفحات ذات التخطيط المبسّط: ", "Pages with simplified layout: ") + pages(report.simplifiedPageNumbers)
-        ]
-        for (label, value) in [(l10n.t("مطابقة عدد الصفحات", "Page accounting"), report.pageAccountingVerified),
-                               (l10n.t("مطابقة ترقيم الصفحات", "Page numbering"), report.pageNumberingVerified)] {
-            rows.append(label + ": " + (value.map { $0 ? l10n.t("تم التحقق", "Verified") : l10n.t("تحتاج مراجعة", "Needs review") } ?? l10n.t("لم يقدّم الخادم نتيجة", "Not reported by the server")))
+        var rows: [String] = []
+        if let numbers = report.fallbackPageNumbers, !numbers.isEmpty {
+            rows.append(l10n.t("صفحات حُفظت صورًا لتعذر قراءة نصها: ", "Pages kept as pictures because their text could not be read: ") + pages(numbers))
+            rows.append(l10n.t("ما تفعله: أعد تحويل هذه الصفحات وحدها من «نطاق الصفحات».", "What to do: convert only these pages again using the page range."))
         }
-        rows.append(l10n.t("سلامة ملف Word على الجهاز: ", "On-device Word integrity: ") + (report.wordPackageVerified ? l10n.t("اجتاز الفحص", "Passed") : l10n.t("لم يُسجّل تحقق محلي", "No local verification recorded")))
-        rows.append(l10n.t("الأحرف المستخرجة: ", "Extracted characters: ") + report.textCharacters.formatted())
-        if let bytes = report.artifactBytes { rows.append(l10n.t("حجم النتيجة: ", "Result size: ") + ByteCountFormatter.string(fromByteCount: Int64(bytes), countStyle: .file)) }
-        if report.fallbackPages > 0 { rows.append(l10n.t("الإجراء المقترح: راجع الصفحات المحددة في المصدر، ثم أعد معالجة هذه الصفحات وحدها من خيارات نطاق الصفحات.", "Suggested action: inspect the listed source pages, then process only those page numbers using the page-range setting.")) }
-        if report.imagesMissingDescription > 0 { rows.append(l10n.t("الإجراء المقترح: اطلب وصف الصور الناقصة قبل الاعتماد على المعلومات المرئية.", "Suggested action: request descriptions for missing images before relying on visual information.")) }
-        if report.retainedPageNumbers == nil { rows.append(l10n.t("هذا سجل سابق لا يتضمن تفاصيل الصفحات؛ لا يمكن استنتاجها من الدرجة الإجمالية.", "This older record has no page-level evidence; it cannot be inferred from the overall score.")) }
+        if let numbers = report.simplifiedPageNumbers, !numbers.isEmpty {
+            rows.append(l10n.t("صفحات بُسّط ترتيبها حفاظًا على نصها: ", "Pages whose layout was simplified to keep their text: ") + pages(numbers))
+        }
+        if let numbers = report.skippedPageNumbers, !numbers.isEmpty {
+            rows.append(l10n.t("صفحات فارغة تُخطيت: ", "Blank pages skipped: ") + pages(numbers))
+        }
+        if report.imagesMissingDescription > 0 {
+            rows.append(l10n.t("ما تفعله: اطلب وصف الصور الناقصة قبل الاعتماد على ما فيها.", "What to do: ask for the missing picture descriptions before relying on them."))
+        }
         return rows
     }
 
@@ -286,15 +285,9 @@ struct QualityReportCard: View {
          + (report.reviewPages ?? []).map { $0.spoken(arabic: l10n.isArabic) } + pageDetails).joined(separator: "\n\n")
     }
 
+    // No score: a number out of 100 said nothing a reader could act on.
     private var headline: String {
-        if let score = report.percentScore {
-            return report.hasConcerns
-                ? l10n.t("تقييم الفحص الآلي: \(score) من 100. توجد ملاحظات للمراجعة.",
-                         "Automated check score: \(score) out of 100. Review the notes below.")
-                : l10n.t("تقييم الفحص الآلي: \(score) من 100.",
-                         "Automated check score: \(score) out of 100.")
-        }
-        return report.hasConcerns
+        report.hasConcerns
             ? l10n.t("اكتمل فحص الملف. راجع الملاحظات التالية.", "The file check is complete. Review the notes below.")
             : l10n.t("اكتمل فحص الملف دون ملاحظات.", "The file check is complete with no issues reported.")
     }
@@ -343,38 +336,9 @@ struct QualityReportCard: View {
                                    isConcern: true))
             }
         }
-        if report.textCharacters > 0 {
-            let words = max(1, report.textCharacters / 6)
-            result.append(Line(icon: "text.alignleft",
-                               text: l10n.t("عدد الكلمات التقريبي: \(words).", "Approximate word count: \(words).")))
-        }
-        if let deep = report.deepReadPages, deep > 0 {
-            result.append(Line(icon: "sparkle.magnifyingglass",
-                               text: l10n.t("عدد الصفحات التي عولجت بالتفصيل: \(deep).",
-                                            "Pages read using detailed processing: \(deep).")))
-        }
-        if let escalated = report.escalatedPages, escalated > 0 {
-            result.append(Line(icon: "arrow.triangle.2.circlepath",
-                               text: l10n.t("عدد الصفحات التي أعاد بصير قراءتها بمعالجة مفصّلة بعد الفحص الأول: \(escalated).",
-                                            "Pages reread using detailed processing after the first check: \(escalated).")))
-        }
-        if let hybrid = report.hybridTextPages, hybrid > 0 {
-            result.append(Line(icon: "bolt.horizontal",
-                               text: l10n.t("عدد الصفحات التي استُخرج نصها مباشرة من الملف بعد فحصه: \(hybrid). استُخدم الذكاء الاصطناعي لقراءة بقية الصفحات.",
-                                            "Pages read directly from the file’s text after checking it: \(hybrid). AI was used to read the remaining pages.")))
-        } else if report.hybridStatus == "untrusted" {
-            result.append(Line(icon: "bolt.horizontal",
-                               text: l10n.t("لم يطابق النص المخزّن في الملف محتوى الصفحات. استخدم بصير الذكاء الاصطناعي لقراءة جميع الصفحات.",
-                                            "The stored text did not match the pages. Basir used AI to read every page.")))
-        }
         if report.summaryIncluded == true {
             result.append(Line(icon: "text.badge.star",
                                text: l10n.t("يبدأ الملف بملخص للمستند.", "The file opens with a summary of the document.")))
-        }
-        if report.wordPackageVerified {
-            result.append(Line(icon: "checkmark.seal",
-                               text: l10n.t("اجتاز ملف Word فحص السلامة على جهازك قبل حفظه.",
-                                            "The Word file passed an integrity check on your device before it was saved.")))
         }
         if let count = report.numbersRequiringReview {
             result.append(Line(icon: "number", text: l10n.t("مقارنة الأرقام بالنص القابل للاستخراج: \(count) قيمة لم تُطابق حرفيًا. قد يفسّر التنسيق أو طريقة كتابة الأرقام بعض الاختلافات؛ راجع المصدر قبل اعتماد المبالغ والتواريخ.", "Numeric comparison against extractable source text: \(count) values did not match literally. Formatting may explain differences; verify amounts and dates against the source."), isConcern: count > 0))
@@ -405,12 +369,16 @@ struct QualityReportCard: View {
             "relaxed_layout": ("بُسّط تخطيط بعض الصفحات للحفاظ على النص.", "Some page layouts were simplified to preserve the text."),
             "summary_unavailable": ("تم حفظ المستند كاملًا، لكن تعذر إعداد ملخصه. افتح الملف في القارئ لإعادة طلب الملخص.", "The full document was saved, but its summary could not be prepared. Open the document in the reader to request the summary again."),
             "partial_source_pages_failed": ("تعذرت قراءة بعض الصفحات فحُفظت صورها.", "Some pages could not be read and were kept as images."),
-            "translation_quality_degraded_retained": ("قد تكون بعض الأجزاء غير مترجمة بالكامل. راجعها في الملف.", "A few parts may not be fully translated. Please review them.")
+            "translation_quality_degraded_retained": ("قد تكون بعض الأجزاء غير مترجمة بالكامل. راجعها في الملف.", "A few parts may not be fully translated. Please review them."),
+            "video_part_missing": ("تعذر قراءة جزء من الفيديو؛ يذكر الملف الدقائق الناقصة.", "Part of the video could not be read; the file names the missing minutes."),
+            "summary_chapters_missing": ("قد يغيب عن الملخص فصل مهم؛ راجع الفصول في المستند.", "An important chapter may be missing from the summary; check the chapters in the document."),
+            "summary_points_unconfirmed": ("بعض نقاط الملخص لم يُعثر على نصها في المستند؛ راجعها قبل الاعتماد عليها.", "Some summary points were not found word for word in the document; check them before relying on them."),
+            "summary_numbers_unconfirmed": ("في الملخص أرقام لم تُوجد في المستند؛ راجعها في الأصل.", "The summary has numbers not found in the document; check them in the original.")
         ]
         let key = code.lowercased()
         if let match = known[key] { return l10n.t(match.0, match.1) }
         let readable = code.replacingOccurrences(of: "_", with: " ")
-        return l10n.t("ملاحظة في تقرير الجودة: \(readable)", "Quality report note: \(readable)")
+        return l10n.t("توجد ملاحظة إضافية تستحق المراجعة.", "Note to review: \(readable)")
     }
 }
 

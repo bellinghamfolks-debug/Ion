@@ -52,7 +52,7 @@ final class DocumentAssistantTests: XCTestCase {
         let object = try JSONSerialization.jsonObject(with: encoder.encode(body)) as! [String: Any]
         XCTAssertEqual(object["task"] as? String, "compare")
         XCTAssertEqual(object["other_text"] as? String, "a")
-        XCTAssertNotNil(object["image_base64"])
+        XCTAssertNil(object["image_base64"], "no picture is ever sent with a document request")
     }
 }
 

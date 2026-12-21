@@ -38,8 +38,8 @@ enum LearningPlanner {
                 id: "lesson-\(nextLesson.id)",
                 kind: .lesson,
                 titleAr: nextLesson.titleAr,
-                subtitleAr: "\(nextLesson.estimatedMinutes) دقائق، \(nextLesson.vocabulary.count) كلمات جديدة",
-                estimatedMinutes: min(nextLesson.estimatedMinutes, effectiveTarget),
+                subtitleAr: "\(LessonDuration.minutes(for: nextLesson)) دقائق، \(nextLesson.vocabulary.count) كلمات جديدة",
+                estimatedMinutes: min(LessonDuration.minutes(for: nextLesson), effectiveTarget),
                 referenceID: nextLesson.id,
                 isCompleted: progress.lessons[nextLesson.id]?.completedAt != nil
             ))

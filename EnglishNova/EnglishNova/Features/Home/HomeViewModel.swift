@@ -97,7 +97,7 @@ final class HomeViewModel: ObservableObject {
         let next = nextLesson(for: level)
         return DailySessionEngine.makeSession(DailySessionInput(
             hasNextLesson: next != nil,
-            lessonMinutes: next?.estimatedMinutes ?? 8,
+            lessonMinutes: next.map { LessonDuration.minutes(for: $0) } ?? 8,
             lessonCompletedToday: lessonCompletedToday,
             dueReviewCount: dueCount + dueLessonReviewCount,
             openMistakeCount: remedialCount,

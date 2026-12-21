@@ -84,7 +84,7 @@ private struct UnitCard: View {
                                 .accessibilityHidden(true)
                             VStack(alignment: .leading, spacing: 3) {
                                 Text(L(lesson.titleAr)).font(.headline)
-                                Text(Lf("%@ دقائق • %@ نقطة", "\(lesson.estimatedMinutes)", "\(lesson.points)"))
+                                Text(Lf("%@ دقائق • %@ نقطة", "\(LessonDuration.minutes(for: lesson))", "\(lesson.points)"))
                                     .font(.caption)
                                     .foregroundStyle(.secondary)
                             }
@@ -96,7 +96,7 @@ private struct UnitCard: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(
-                        Lf("%@، %@ دقائق", "\(lesson.titleAr)", "\(lesson.estimatedMinutes)")
+                        Lf("%@، %@ دقائق", "\(lesson.titleAr)", "\(LessonDuration.minutes(for: lesson))")
                     )
                     .accessibilityValue(isCompleted(lesson) ? L("مكتمل") : L("لم يكتمل بعد"))
                 }

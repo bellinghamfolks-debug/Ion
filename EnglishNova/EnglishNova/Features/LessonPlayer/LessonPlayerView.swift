@@ -94,6 +94,11 @@ struct LessonPlayerView: View {
                 Task { await memory.recordMistake(mistake) }
             }
         }
+        .onChange(of: model.phase) { _, phase in
+            if phase == .result {
+                LessonDuration.record(lesson: model.lesson, seconds: Date().timeIntervalSince(model.startedAt))
+            }
+        }
         .task(id: model.currentIndex) {
             if model.phase == .lesson, model.isFirstRetryStep {
                 AccessibilityNotification.Announcement(LE("جولة التصحيح: أعد الأسئلة التي أخطأت فيها.", "Correction round: try the items you missed again.")).post()

@@ -591,7 +591,8 @@ def expand_lesson(lesson, unit_eng_pool, unit_ar_pool, extra_examples=None, poli
             ex["id"] = f"{lid}-e{index}"
 
     lesson["exercises"] = new_ex
-    lesson["estimatedMinutes"] = max(10, round(len(new_ex) * 0.8))
+    from lesson_duration import lesson_minutes  # realistic minutes from the content
+    lesson["estimatedMinutes"] = lesson_minutes(lesson)
     lesson["points"] = max(int(lesson.get("points", 0)), len(new_ex) * 8)
     return lesson
 

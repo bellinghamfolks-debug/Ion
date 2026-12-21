@@ -143,7 +143,7 @@ struct PathView: View {
                     .font(state == .next ? .headline : .body.weight(.semibold))
                     .foregroundStyle(state == .ahead ? .secondary : .primary)
                 HStack(spacing: 10) {
-                    Label(LfE("%@ د", "%@ min", "\(lesson.estimatedMinutes)"), systemImage: "clock")
+                    Label(LfE("%@ د", "%@ min", "\(LessonDuration.minutes(for: lesson))"), systemImage: "clock")
                     if let best = model.progress.lessons[lesson.id], best.completedAt != nil {
                         Label("\(Int((best.bestScore * 100).rounded()))%", systemImage: "checkmark.seal")
                     }
@@ -176,7 +176,7 @@ struct PathView: View {
             let best = Int(((model.progress.lessons[lesson.id]?.bestScore ?? 0) * 100).rounded())
             return LfE("%@، مكتمل، أفضل نتيجة %@٪", "%@, done, best score %@%", title, "\(best)")
         case .next:
-            return LfE("%@، الدرس التالي، %@ دقائق", "%@, up next, %@ minutes", title, "\(lesson.estimatedMinutes)")
+            return LfE("%@، الدرس التالي، %@ دقائق", "%@, up next, %@ minutes", title, "\(LessonDuration.minutes(for: lesson))")
         case .ahead:
             return LfE("%@، لم يبدأ بعد", "%@, not started", title)
         }

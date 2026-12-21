@@ -121,7 +121,8 @@ struct AccountView: View {
                 Button(L("حذف الحساب"), role: .destructive) { Task { await account.deleteAccount() } }
                 Button(L("إلغاء"), role: .cancel) {}
             } message: {
-                Text(L("سيُحذف الحساب والتقدّم المتزامن من خادم EnglishNova. هذا الإجراء لا يحذف تلقائيًا البيانات المحلية الموجودة على جهازك."))
+                Text(LE("سيُحذف من خادم EnglishNova: الحساب، والتقدّم المتزامن، وذاكرة المدرّس، وتحليل المدرّب، وإعدادات الخصوصية. لا يُحذف تلقائيًا ما هو محفوظ على جهازك.",
+                        "This deletes from the EnglishNova server: your account, synced progress, tutor memory, the coach's analysis and privacy settings. What is stored on your device is not deleted automatically."))
             }
         }
     }

@@ -358,8 +358,13 @@ final class EnglishNovaFeatureTests: XCTestCase {
         tap("حسابي", contains: true, timeout: 8)
         let delete = btn("حذف الحساب")
         if scrollTo(delete) { delete.tap() }
-        let confirm = app.buttons.matching(NSPredicate(format: "label == 'حذف الحساب'")).allElementsBoundByIndex.last
-        confirm?.tap()
+        // The confirmation sheet's button, not the one underneath it.
+        let sheetButton = app.sheets.buttons.matching(NSPredicate(format: "label == %@", "حذف الحساب")).firstMatch
+        if sheetButton.waitForExistence(timeout: 6) {
+            sheetButton.tap()
+        } else if let hittable = app.buttons.matching(NSPredicate(format: "label == %@", "حذف الحساب")).allElementsBoundByIndex.last(where: { $0.isHittable }) {
+            hittable.tap()
+        }
         check(text("تسجيل الدخول").waitForExistence(timeout: 20) || btn("تسجيل الدخول").exists,
               "test account deleted")
         shot("account-deleted")

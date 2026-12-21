@@ -86,6 +86,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
                 record("STUCK in lesson at round \(round)")
                 attachTree("lesson-stuck")
                 shot("lesson-stuck")
+                printTree("lesson-stuck")
+                exitLesson()
                 return
             }
         }
@@ -144,7 +146,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func createAccount() {
         openTab("أنا")
-        tap("تسجيل الدخول", timeout: 8)
+        tap("تسجيل الدخول", contains: true, timeout: 8)
         let segment = app.segmentedControls.buttons.matching(NSPredicate(format: "label == %@", "إنشاء حساب")).firstMatch
         if segment.waitForExistence(timeout: 8) { segment.tap() }
         type(into: app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.name", "account.name")).firstMatch, "UI Test")
@@ -324,12 +326,17 @@ final class EnglishNovaFeatureTests: XCTestCase {
         } else {
             record("FAIL could not find \(label)")
             attachTree("missing-\(label)")
+            printTree("missing-\(label)")
             shot("missing-\(label)")
         }
     }
 
     private func type(into field: XCUIElement, _ text: String) {
-        guard field.waitForExistence(timeout: 8) else { record("FAIL missing field \(field.identifier)"); return }
+        guard field.waitForExistence(timeout: 8) else {
+            record("FAIL missing text field")
+            printTree("missing-field")
+            return
+        }
         field.tap()
         field.typeText(text)
     }
@@ -379,6 +386,24 @@ final class EnglishNovaFeatureTests: XCTestCase {
         attachment.name = name
         attachment.lifetime = .keepAlways
         add(attachment)
+    }
+
+    /// Prints the visible screen's elements to the log (readable without the attachments).
+    private func printTree(_ name: String) {
+        let lines = app.debugDescription.split(separator: "\n").prefix(160)
+        print("[feature-tree] ===== \(name) =====")
+        lines.forEach { print("[feature-tree] \($0)") }
+    }
+
+    private func exitLesson() {
+        let exit = app.buttons.matching(NSPredicate(format: "label == %@", "الخروج من الدرس")).firstMatch
+        if exit.exists {
+            exit.tap()
+            let confirm = app.alerts.buttons.matching(NSPredicate(format: "label == %@", "خروج")).firstMatch
+            if confirm.waitForExistence(timeout: 4) { confirm.tap() }
+        }
+        sleep(1)
+        backToRoot()
     }
 
     private func attachTree(_ name: String) {

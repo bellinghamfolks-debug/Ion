@@ -63,7 +63,7 @@ jobs:
             -derivedDataPath build-ui \
             -resultBundlePath ui.xcresult \
             CODE_SIGNING_ALLOWED=NO \
-            COMPILER_INDEX_STORE_ENABLE=NO 2>&1 | tee ui-test.log | grep -E "feature-test|error:|Test Case|passed|failed" || true
+            COMPILER_INDEX_STORE_ENABLE=NO 2>&1 | tee ui-test.log | grep -E "feature-test|feature-tree|error:|Test Case|passed|failed" || true
           grep -q "Test Suite 'All tests' passed" ui-test.log
       - name: Export screenshots and report
         if: always()
@@ -89,7 +89,7 @@ jobs:
               for a in test.get("attachments", []):
                   f = src / a.get("exportedFileName", "")
                   name = a.get("suggestedHumanReadableName", f.name)
-                  if not f.exists():
+                  if not f.exists() or f.suffix.lower() in {".mp4", ".mov"}:
                       continue
                   n += 1
                   if f.suffix.lower() in {".png", ".jpg", ".jpeg"}:
@@ -101,6 +101,7 @@ jobs:
           PY
           cp EnglishNova/ui-attachments/steps.txt "$OUT/" 2>/dev/null || true
           grep -E "error:|Test Case" EnglishNova/ui-test.log > "$OUT/errors.txt" 2>/dev/null || true
+          grep "feature-tree" EnglishNova/ui-test.log > "$OUT/trees.txt" 2>/dev/null || true
           cd "$OUT"
           git init -q
           git config user.name "ui-results"; git config user.email "ui-results@users.noreply.github.com"

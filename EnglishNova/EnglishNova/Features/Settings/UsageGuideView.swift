@@ -335,8 +335,8 @@ struct UsageGuideView: View {
                    "Reminders are planned on your device from your progress and stop automatically after two quiet weeks. See the Privacy Policy for what is sent and what stays on your device."),
                 LE("«الإعدادات ثم الخصوصية» تتحكم فيها بذاكرة المدرّس والتخصيص وملخّصات المكالمات، وتحذف ما حُفظ عنك.",
                    "Settings › Privacy lets you control tutor memory, personalisation and call summaries, and delete what was kept."),
-                LE("إذا واجهت مشكلة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل التقرير»، وأرسل رقم التقرير للدعم على X ‎@x1_Abdulla.",
-                   "If something goes wrong: Settings › Diagnostics and support › Send report, then send the report number to support on X @x1_Abdulla.")
+                LE("إذا واجهت مشكلة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل رمز التقرير للدعم على X ‎@x1_Abdulla.",
+                   "If something goes wrong: Settings › Diagnostics and support › Send the diagnostics report, then send the report code to support on X @x1_Abdulla.")
             ]
         )
     ] }

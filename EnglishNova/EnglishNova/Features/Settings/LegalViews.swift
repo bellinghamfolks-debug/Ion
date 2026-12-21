@@ -116,7 +116,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "التشخيص", paragraphs: [
                 "يسجّل التطبيق على جهازك سجلًا فنيًا للأعطال: الشاشات التي فتحتها، مدة تحميلها، أخطاء الشبكة والصوت، والتعليق والتوقف المفاجئ. لا يتضمن السجل إجاباتك ولا كلامك ولا كلمة مرورك، ويُحذف منه البريد والرموز تلقائيًا.",
-                "لا يُرسل هذا السجل إلا إذا ضغطت «أرسل التقرير» في «الإعدادات ثم التشخيص والدعم»، أو فعّلت «إرسال التشخيص تلقائيًا عند حدوث مشكلة». يُحفظ التقرير المرسل 30 يومًا ويُعطى رقمًا تشاركه مع الدعم. يمكنك إيقاف التسجيل كليًا أو مسح السجل من الشاشة نفسها."
+                "لا يُرسل هذا السجل إلا إذا ضغطت «أرسل تقرير التشخيص» في «الإعدادات ثم التشخيص والدعم»، أو فعّلت «إرسال التشخيص تلقائيًا عند حدوث مشكلة». يُحفظ التقرير المرسل 30 يومًا ويُعطى رمزًا تشاركه مع الدعم. يمكنك إيقاف التسجيل كليًا أو مسح السجل من الشاشة نفسها."
             ]),
             .init(title: "ما يمكنك التحكم فيه وما لا يمكن", paragraphs: [
                 "من «الإعدادات ثم الخصوصية» تتحكم في: ذاكرة المدرّس، والتخصيص من تقدّمك، وملخّصات المكالمات، وإرسال التشخيص تلقائيًا، وتحذف ذاكرة المدرّس وتحليل المدرّب متى شئت.",
@@ -197,7 +197,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "Diagnostics", paragraphs: [
                 "The app keeps a technical log on your device to find faults: screens opened, how long they took to load, network and audio errors, hangs and crashes. It never contains your answers, what you say or your password, and emails and tokens are removed automatically.",
-                "The log is sent only when you tap Send report in Settings › Diagnostics and support, or turn on Send diagnostics automatically when a problem happens. A sent report is kept for 30 days and gets a number you can share with support. You can turn recording off entirely or clear the log on the same screen."
+                "The log is sent only when you tap Send the diagnostics report in Settings › Diagnostics and support, or turn on Send diagnostics automatically when a problem happens. A sent report is kept for 30 days and gets a code you can share with support. You can turn recording off entirely or clear the log on the same screen."
             ]),
             .init(title: "What you can and cannot control", paragraphs: [
                 "In Settings › Privacy you control tutor memory, personalisation from your progress, call summaries and automatic diagnostics, and you can delete the tutor's memory and the coach's analysis at any time.",
@@ -405,8 +405,8 @@ struct AccessibilityStatementView: View {
             .init(title: LE("أبلغنا", "Tell us"), paragraphs: [
                 LE("إذا وجدت عنصرًا يصعب استخدامه، راسلنا على ubdallahalrashdee@gmail.com أو @x1_Abdulla على X، واذكر الشاشة وما كنت تحاول فعله والتقنية المساعدة التي تستخدمها.",
                    "If something is hard to use, email ubdallahalrashdee@gmail.com or message @x1_Abdulla on X, telling us the screen, what you were trying to do and the assistive technology you use."),
-                LE("أسرع طريقة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل التقرير»، وأرسل لنا رقم التقرير. يصلنا ما حدث تقنيًا دون إجاباتك أو كلامك.",
-                   "Fastest: Settings › Diagnostics and support › Send report, then send us the report number. It tells us what happened technically, never your answers or speech.")
+                LE("أسرع طريقة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل لنا رمز التقرير. يصلنا ما حدث تقنيًا دون إجاباتك أو كلامك.",
+                   "Fastest: Settings › Diagnostics and support › Send the diagnostics report, then send us the report code. It tells us what happened technically, never your answers or speech.")
             ])
         ]
     }

@@ -116,9 +116,18 @@ enum GameFactory {
 
     static func rounds(for kind: GameKind, words: [VocabularyWord], seed: UInt64) -> [GameRound] {
         var rng = SeededRandom(seed: seed)
-        let pool = words.filter { !$0.english.isEmpty && !$0.arabic.isEmpty }.shuffled(using: &rng)
+        // The same word can appear in several lessons: keep one of each, otherwise a
+        // round can show two identical choices (and the memory chain can't be finished).
+        var seenWords = Set<String>()
+        let unique = words.filter { word in
+            let key = word.english.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+            guard !key.isEmpty, !word.arabic.isEmpty else { return false }
+            return seenWords.insert(key).inserted
+        }
+        let pool = unique.sorted { $0.english < $1.english }.shuffled(using: &rng)
         func others(_ word: VocabularyWord, _ key: KeyPath<VocabularyWord, String>, _ n: Int) -> [String] {
-            Array(Set(pool.filter { $0[keyPath: key] != word[keyPath: key] }.map { $0[keyPath: key] })).shuffled(using: &rng).prefix(n).map { $0 }
+            // Sorted before shuffling so the daily challenge is the same for everyone each day.
+            Array(Set(pool.filter { $0[keyPath: key] != word[keyPath: key] }.map { $0[keyPath: key] })).sorted().shuffled(using: &rng).prefix(n).map { $0 }
         }
         switch kind {
         case .catcher:

@@ -312,21 +312,52 @@ final class EnglishNovaFeatureTests: XCTestCase {
         openTab("أنا")
         tap("الإعدادات", contains: true)
         let arabic = app.switches.matching(NSPredicate(format: "identifier == %@ OR label == %@", "التعليمات بالعربية دائمًا", "التعليمات بالعربية دائمًا")).firstMatch
-        if arabic.waitForExistence(timeout: 8) { arabic.tap(); arabic.tap() }
-        check(arabic.exists, "Arabic instructions option exists")
-        let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS 'الصوت'")).firstMatch
-        if voices.exists { voices.tap() }
+        if check(scrollTo(arabic), "Arabic instructions option exists") { arabic.tap(); arabic.tap() }
+        let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "الأصوات الطبيعية")).firstMatch
+        if scrollTo(voices) { voices.tap() }
         let sample = btn("استمع إلى عيّنة")
-        if check(sample.waitForExistence(timeout: 8), "natural voice settings shown") { sample.tap() }
+        if check(scrollTo(sample), "natural voice settings shown") { sample.tap() }
         sleep(4)
         shot("voice-settings")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
+        let privacy = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "التحكم في الخصوصية")).firstMatch
+        if check(scrollTo(privacy), "privacy controls link exists") {
+            privacy.tap()
+            let memory = app.switches.matching(NSPredicate(format: "label CONTAINS %@", "المدرّس يتذكّر")).firstMatch
+            check(memory.waitForExistence(timeout: 20), "privacy settings loaded from the server")
+            shot("privacy")
+            let report = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "التشخيص والدعم")).firstMatch
+            if check(scrollTo(report), "diagnostics link exists") {
+                report.tap()
+                let send = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "أرسل تقرير التشخيص")).firstMatch
+                if check(scrollTo(send), "send report button exists") {
+                    send.tap()
+                    check(waitUntil(timeout: 30) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "رمز التقرير")).firstMatch.exists },
+                          "diagnostic report sent and numbered")
+                    shot("diagnostics-sent")
+                }
+            }
+        }
         backToRoot()
+    }
+
+    /// Scrolls the current list until the element is on screen and tappable.
+    @discardableResult
+    private func scrollTo(_ element: XCUIElement, maxSwipes: Int = 12) -> Bool {
+        if element.waitForExistence(timeout: 4), element.isHittable { return true }
+        for _ in 0..<maxSwipes {
+            app.swipeUp()
+            if element.exists && element.isHittable { return true }
+        }
+        return element.exists && element.isHittable
     }
 
     private func deleteAccount() {
         openTab("أنا")
         tap("حسابي", contains: true, timeout: 8)
-        tap("حذف الحساب", timeout: 8)
+        let delete = btn("حذف الحساب")
+        if scrollTo(delete) { delete.tap() }
         let confirm = app.buttons.matching(NSPredicate(format: "label == 'حذف الحساب'")).allElementsBoundByIndex.last
         confirm?.tap()
         check(text("تسجيل الدخول").waitForExistence(timeout: 20) || btn("تسجيل الدخول").exists,

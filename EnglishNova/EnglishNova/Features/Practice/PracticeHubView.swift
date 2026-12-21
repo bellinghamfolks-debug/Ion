@@ -323,6 +323,7 @@ struct ListeningLabView: View {
     @State private var sentence = "The meeting starts at nine in the morning."
     @State private var answer = ""
     @State private var didRecord = false
+    @State private var checked = false
 
     var body: some View {
         Form {
@@ -339,28 +340,32 @@ struct ListeningLabView: View {
                 }
                 TextField(L("اكتب ما سمعت"), text: $answer, axis: .vertical)
                     .environment(\.layoutDirection, .leftToRight)
+                    .onChange(of: answer) { _, _ in checked = false }
+                Button(LE("تحقق من إجابتي", "Check my answer")) { check() }
+                    .disabled(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }
 
-            if !answer.isEmpty {
+            if checked {
                 Section(L("النتيجة")) {
-                    let score = StringSimilarity.score(sentence, answer)
-                    AccessibleProgressView(title: L("التطابق"), value: score)
-                    Button(L("حفظ النتيجة")) {
-                        guard !didRecord else { return }
-                        didRecord = true
-                        Task {
-                            await container.progressRepository.recordSkill(
-                                .listening,
-                                correct: score >= 0.82,
-                                at: .now
-                            )
-                        }
-                    }
-                    .disabled(didRecord)
+                    AccessibleProgressView(title: L("التطابق"), value: StringSimilarity.score(sentence, answer))
+                    Label(LE("حُفظت النتيجة تلقائيًا", "Saved automatically"), systemImage: "checkmark.icloud.fill")
+                        .font(.footnote).foregroundStyle(.secondary)
                 }
             }
         }
         .navigationTitle(L("تدريب الاستماع"))
+    }
+
+    /// Checking records the attempt straight away (once), so nothing depends on a save button.
+    private func check() {
+        checked = true
+        let score = StringSimilarity.score(sentence, answer)
+        AccessibilityNotification.Announcement(LfE("التطابق %@٪", "Match %@%", "\(Int((score * 100).rounded()))")).post()
+        guard !didRecord else { return }
+        didRecord = true
+        Task {
+            await container.progressRepository.recordSkill(.listening, correct: score >= 0.82, at: .now)
+        }
     }
 }
 

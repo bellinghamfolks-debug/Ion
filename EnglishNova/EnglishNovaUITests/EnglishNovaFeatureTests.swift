@@ -78,7 +78,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         var stalls = 0
         var last = ""
         for round in 0..<120 {
-            if btn("حفظ النتيجة وإنهاء الدرس").exists || btn("حفظ المحاولة وإنهاء الدرس").exists { break }
+            if btn("إنهاء الدرس").exists { break }
             answerCurrentItem()
             if btn("تحقق").exists && btn("تحقق").isEnabled { btn("تحقق").tap() }
             if btn("التالي").waitForExistence(timeout: 2) { btn("التالي").tap() }
@@ -96,8 +96,9 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         shot("lesson-result")
         check(text("درجة الإتقان").exists || app.otherElements.matching(NSPredicate(format: "label CONTAINS %@", "درجة الإتقان")).firstMatch.exists ||
-              btn("حفظ النتيجة وإنهاء الدرس").exists || btn("حفظ المحاولة وإنهاء الدرس").exists,
+              btn("إنهاء الدرس").exists,
               "lesson reached its result")
+        check(text("حُفظت نتيجتك تلقائيًا").waitForExistence(timeout: 5), "result saved automatically")
         let coach = text("رسالة من مدرّبك")
         check(coach.waitForExistence(timeout: 10), "coach card shown")
         if expectCoach {
@@ -106,10 +107,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
             check(waited, "coach tip arrived")
             shot("lesson-coach-tip")
         }
-        for title in ["حفظ النتيجة وإنهاء الدرس", "حفظ المحاولة وإنهاء الدرس"] where app.buttons[title].exists {
-            app.buttons[title].tap()
-            break
-        }
+        if app.buttons["إنهاء الدرس"].exists { app.buttons["إنهاء الدرس"].tap() }
         sleep(2)
         backToRoot()
     }

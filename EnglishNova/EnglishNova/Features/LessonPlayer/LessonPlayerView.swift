@@ -256,6 +256,7 @@ struct LessonPlayerView: View {
             minutes: model.elapsedMinutes
         )
         await session.award(points: earned)
+        AccessibilityNotification.Announcement(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically")).post()
         if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
     }
 
@@ -324,7 +325,10 @@ struct LessonPlayerView: View {
                     ForEach(recommendations, id: \.self) { tip in Label(tip, systemImage: "checkmark.circle").font(.subheadline) }
                 }
 
-                PrimaryButton(title: assessment.passed ? L("حفظ النتيجة وإنهاء الدرس") : LE("حفظ المحاولة وإنهاء الدرس", "Save attempt and finish"),
+                Label(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically"), systemImage: "checkmark.icloud.fill")
+                    .font(.subheadline).foregroundStyle(.secondary)
+
+                PrimaryButton(title: LE("إنهاء الدرس", "Finish lesson"),
                               systemImage: assessment.passed ? "checkmark.circle.fill" : "arrow.clockwise.circle.fill") {
                     Task {
                         await saveResult()

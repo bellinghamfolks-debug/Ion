@@ -119,6 +119,7 @@ struct LessonReviewSessionView: View {
     @StateObject private var model: LessonReviewSessionViewModel
     @State private var showExitConfirm = false
     @State private var isSaving = false
+    @State private var reviewSaved = false
 
     init(candidate: LessonReviewCandidate) {
         _model = StateObject(wrappedValue: LessonReviewSessionViewModel(candidate: candidate))
@@ -155,6 +156,7 @@ struct LessonReviewSessionView: View {
                 actionButton(exercise)
             } else {
                 resultView
+                    .task { await persistReview() }
             }
         }
         .screenBackground()
@@ -295,12 +297,19 @@ struct LessonReviewSessionView: View {
                     ))
                 }
 
+                Label(reviewSaved ? LE("حُفظت مراجعتك تلقائيًا", "Your review was saved automatically") : LE("جارٍ الحفظ…", "Saving…"),
+                      systemImage: reviewSaved ? "checkmark.icloud.fill" : "icloud.and.arrow.up")
+                    .font(.subheadline).foregroundStyle(.secondary)
+
                 PrimaryButton(
-                    title: isSaving ? LE("جارٍ الحفظ", "Saving") : LE("حفظ المراجعة", "Save review"),
+                    title: LE("إنهاء المراجعة", "Finish review"),
                     systemImage: "checkmark.circle.fill",
-                    isDisabled: isSaving || model.exercises.isEmpty
+                    isDisabled: model.exercises.isEmpty
                 ) {
-                    saveReview()
+                    Task {
+                        await persistReview()
+                        dismiss()
+                    }
                 }
             }
             .padding(AppTheme.screenPadding)
@@ -326,23 +335,24 @@ struct LessonReviewSessionView: View {
         return LfE("بعد %@ أيام", "In %@ days", "\(days)")
     }
 
-    private func saveReview() {
-        guard !isSaving else { return }
+    /// Saved as soon as the result appears, so leaving the screen any way never loses the work.
+    private func persistReview() async {
+        guard !isSaving, !reviewSaved else { return }
         isSaving = true
-        Task {
-            let earned = max(2, Int((model.score * 10).rounded()))
-            _ = await container.progressRepository.recordLessonReview(
-                lessonID: model.candidate.lesson.id,
-                score: model.score,
-                minutes: model.elapsedMinutes,
-                points: earned,
-                at: .now
-            )
-            await session.award(points: earned)
-            if container.accountService.isAuthenticated {
-                _ = await container.progressSyncService.push(showFeedback: false)
-            }
-            dismiss()
+        let earned = max(2, Int((model.score * 10).rounded()))
+        _ = await container.progressRepository.recordLessonReview(
+            lessonID: model.candidate.lesson.id,
+            score: model.score,
+            minutes: model.elapsedMinutes,
+            points: earned,
+            at: .now
+        )
+        await session.award(points: earned)
+        reviewSaved = true
+        isSaving = false
+        AccessibilityNotification.Announcement(LE("حُفظت مراجعتك تلقائيًا", "Your review was saved automatically")).post()
+        if container.accountService.isAuthenticated {
+            _ = await container.progressSyncService.push(showFeedback: false)
         }
     }
 

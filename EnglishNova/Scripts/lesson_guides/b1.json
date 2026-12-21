@@ -441,7 +441,7 @@
     }
   },
   "b1-x-u4-l1": {
-    "focusAr": "tradition ممارسة موروثة أو مستمرة عبر الزمن، وcustom عادة اجتماعية شائعة؛ وقد تتداخل الكلمتان. heritage أوسع ويشمل عناصر من التراث الثقافي. تعني pass down نقل شيء إلى الجيل التالي. صف عائلتك أو مجتمعك المحدد، واستخدم many أوsome عند الحاجة بدل نسبة العادة إلى جميع أفراد بلد.",
+    "focusAr": "tradition ممارسة موروثة أو مستمرة عبر الزمن، وcustom عادة اجتماعية شائعة؛ وقد تتداخل الكلمتان. heritage أوسع ويشمل عناصر من التراث الثقافي. تعني pass down نقل شيء إلى الجيل التالي. صف عائلتك أو مجتمعك المحدد، واستخدم many أو some عند الحاجة بدل نسبة العادة إلى جميع أفراد بلد.",
     "focusEn": "A tradition is a practice continued or inherited over time, while a custom is a common social practice; the words can overlap. Heritage is broader and includes elements of cultural inheritance. Pass down means transmit something to the next generation. Describe your own family or specific community, using many or some when needed rather than applying a practice to everyone in a country.",
     "taskAr": "صف تقليدًا عائليًا، ومن نقله إليكم، ومتى تمارسونه، دون تعميمه على كل الأسر.",
     "taskEn": "Describe a family tradition, who passed it down, and when you practise it, without generalizing to all families.",
@@ -555,7 +555,7 @@
     }
   },
   "b1-x-u5-l2": {
-    "focusAr": "venue المكان الذي تُقام فيه الفعالية، وaudience من يتابعون العرض، بينما crowd أي حشد وقد ينتظر خارج المكان. sold out تعني نفاد التذاكر المتاحة، ولا تعني إلغاء العرض. استخدم taste in music للذوق الموسيقي، وsing along with a singer أوsing along to a song لوصف الغناء المصاحب.",
+    "focusAr": "venue المكان الذي تُقام فيه الفعالية، وaudience من يتابعون العرض، بينما crowd أي حشد وقد ينتظر خارج المكان. sold out تعني نفاد التذاكر المتاحة، ولا تعني إلغاء العرض. استخدم taste in music للذوق الموسيقي، وsing along with a singer أو sing along to a song لوصف الغناء المصاحب.",
     "focusEn": "A venue is the event location; an audience watches or listens to a performance, while a crowd can simply be a group waiting outside. Sold out means all available tickets have been sold, not that the show was cancelled. Use taste in music for musical preferences, and sing along with a singer or to a song for joining in.",
     "taskAr": "صف حفلًا تخيليًا بذكر المكان والأجواء وتفاعل الجمهور، ثم وضّح هل كانت هناك تذاكر متبقية.",
     "taskEn": "Describe an imagined concert, naming the venue, atmosphere, and audience reaction, then say whether tickets were still available.",
@@ -612,7 +612,7 @@
     }
   },
   "b1-x-u6-l1": {
-    "focusAr": "قارن السكن وفق حاجتك المحددة: الموقع والتكلفة والمرافق وشروط الحجز. self-catering يعني توفر إمكانية إعداد الطعام، وليس شمول الوجبات. good value for money تعني أن ما تحصل عليه مناسب للسعر، لا أنه الأرخص دائمًا. لا تستنتج الخدمات من اسم hostel أوguesthouse وحده؛ اسأل عنها صراحة.",
+    "focusAr": "قارن السكن وفق حاجتك المحددة: الموقع والتكلفة والمرافق وشروط الحجز. self-catering يعني توفر إمكانية إعداد الطعام، وليس شمول الوجبات. good value for money تعني أن ما تحصل عليه مناسب للسعر، لا أنه الأرخص دائمًا. لا تستنتج الخدمات من اسم hostel أو guesthouse وحده؛ اسأل عنها صراحة.",
     "focusEn": "Compare accommodation against your needs: location, cost, facilities, and booking conditions. Self-catering means you can prepare your own meals, not that meals are included. Good value for money means the benefits justify the price, not always that it is cheapest. Do not infer every service from hostel or guesthouse alone; ask directly.",
     "taskAr": "قارن شقة بمطبخ وفندقًا أغلى قرب المحطة، ثم اختر ما يناسب رحلة عائلية تريد خلالها إعداد الطعام.",
     "taskEn": "Compare an apartment with a kitchen and a more expensive hotel near the station, then choose for a family trip where you want to cook.",
@@ -683,12 +683,12 @@
         "Visitors should avoid leave litter."
       ],
       "answer": "Visitors should avoid leaving litter.",
-      "explanationAr": "يتبع avoid الفعل بصيغة ing، لذا نستخدم leaving. لا نستخدم to leave أوleave مباشرة في هذا التركيب.",
+      "explanationAr": "يتبع avoid الفعل بصيغة ing، لذا نستخدم leaving. لا نستخدم to leave أو leave مباشرة في هذا التركيب.",
       "explanationEn": "Avoid takes an -ing form, so leaving fits. Neither to leave nor the bare verb leave follows avoid in this structure."
     }
   },
   "b1-x-u7-l1": {
-    "focusAr": "income المال الداخل، وexpenses النفقات، وbudget خطة لتوزيع المال وليست المبلغ المصروف نفسه. afford تصف القدرة على تحمل تكلفة شيء؛ نقول afford a ticket أوafford to travel. run out of تعني نفاد الشيء تمامًا. عند شرح ميزانية تدريبية، اربط الإنفاق بسبب أو قيد محدد.",
+    "focusAr": "income المال الداخل، وexpenses النفقات، وbudget خطة لتوزيع المال وليست المبلغ المصروف نفسه. afford تصف القدرة على تحمل تكلفة شيء؛ نقول afford a ticket أو afford to travel. run out of تعني نفاد الشيء تمامًا. عند شرح ميزانية تدريبية، اربط الإنفاق بسبب أو قيد محدد.",
     "focusEn": "Income is money coming in, expenses are costs, and a budget is a plan for using money rather than the amount already spent. Afford describes ability to pay: say afford a ticket or afford to travel. Run out of means have none left. When explaining a practice budget, connect spending with a particular reason or limit.",
     "taskAr": "في موقف تدريبي، اشرح لماذا تؤجل شراء جهاز حتى الشهر القادم، مستخدمًا income وexpenses وafford.",
     "taskEn": "In a practice situation, explain why you are delaying a device purchase until next month, using income, expenses, and afford.",

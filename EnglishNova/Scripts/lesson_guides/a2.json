@@ -19,7 +19,7 @@
     }
   },
   "a2-extra-2": {
-    "focusAr": "اربط فعل الماضي بوقت واضح: visited مع last week أوtwo weeks ago. لا تستخدم will عندما تصف حدثًا انتهى. ضع ago بعد المدة، بينما last تأتي قبل الوحدة الزمنية: last month.",
+    "focusAr": "اربط فعل الماضي بوقت واضح: visited مع last week أو two weeks ago. لا تستخدم will عندما تصف حدثًا انتهى. ضع ago بعد المدة، بينما last تأتي قبل الوحدة الزمنية: last month.",
     "focusEn": "Link a past verb to a clear time: visited with last week or two weeks ago. Do not use will to describe a completed event. Ago follows the time period, whereas last comes before the time unit: last month.",
     "taskAr": "اذكر زيارة لجدتك حدثت منذ أسبوعين.",
     "taskEn": "Describe a visit to your grandmother two weeks ago.",
@@ -84,7 +84,7 @@
     }
   },
   "a2-extra-5": {
-    "focusAr": "استخدم have مع أسماء الأعراض: a headache أوa cough، وfeel مع صفة مثل unwell. sore throat يصف ألم الحلق ولا يحدد سببه. لوصف أكثر من عرض، اربط جملتين بـ and دون أن تحوّل الوصف إلى تشخيص.",
+    "focusAr": "استخدم have مع أسماء الأعراض: a headache أو a cough، وfeel مع صفة مثل unwell. sore throat يصف ألم الحلق ولا يحدد سببه. لوصف أكثر من عرض، اربط جملتين بـ and دون أن تحوّل الوصف إلى تشخيص.",
     "focusEn": "Use have with symptom nouns such as a headache or a cough, and feel with an adjective such as unwell. Sore throat describes discomfort without identifying its cause. Join symptoms with and when reporting how you feel.",
     "taskAr": "صف ألمًا في الحلق مع شعور بالتوعك.",
     "taskEn": "Describe a sore throat and feeling unwell.",
@@ -182,7 +182,7 @@
         "do a shower"
       ],
       "answer": "take a shower",
-      "explanationAr": "التركيب المعتاد هو take a shower أوhave a shower. shower اسم معدود هنا، لذلك تأتي معها a.",
+      "explanationAr": "التركيب المعتاد هو take a shower أو have a shower. shower اسم معدود هنا، لذلك تأتي معها a.",
       "explanationEn": "The usual expressions are take a shower and have a shower. Shower is countable here, so it takes a."
     }
   },
@@ -232,7 +232,7 @@
     "exampleEn": "I like fresh vegetables, but I don't like spicy food.",
     "exampleAr": "أحب الخضروات الطازجة، لكنني لا أحب الطعام الحار المذاق.",
     "check": {
-      "promptEn": "This soup is too spicy for me means what?",
+      "promptEn": "What does “This soup is too spicy for me” mean?",
       "choices": [
         "It is spicier than I want.",
         "It is exactly as spicy as I want.",
@@ -251,7 +251,7 @@
     "exampleEn": "First, cut the onions. Then cook them in a pan.",
     "exampleAr": "أولًا، قطّع البصل. ثم اطبخه في مقلاة.",
     "check": {
-      "promptEn": "In Cut the onions, then cook them, what does them refer to?",
+      "promptEn": "In “Cut the onions, then cook them”, what does “them” refer to?",
       "choices": [
         "the onions",
         "the recipe",
@@ -339,7 +339,7 @@
     }
   },
   "a2-x-u2-l5": {
-    "focusAr": "sunny صفة فتأتي بعد is. rain قد تكون اسمًا في The rain stopped، أو فعلًا في It will rain. لا تقل It is rain عند وصف حدوث المطر؛ استخدم It is raining أوIt is rainy بحسب المعنى.",
+    "focusAr": "sunny صفة فتأتي بعد is. rain قد تكون اسمًا في The rain stopped، أو فعلًا في It will rain. لا تقل It is rain عند وصف حدوث المطر؛ استخدم It is raining أو It is rainy بحسب المعنى.",
     "focusEn": "Sunny is an adjective after is. Rain can be a noun in The rain stopped or a verb in It will rain. Do not say It is rain to describe wet weather; use It is raining or It is rainy depending on the meaning.",
     "taskAr": "قارن جو اليوم المشمس بتوقع المطر غدًا.",
     "taskEn": "Contrast today's sunshine with expected rain tomorrow.",
@@ -358,7 +358,7 @@
     }
   },
   "a2-x-u3-l1": {
-    "focusAr": "parents تعني الوالدين، ولا تشمل الأجداد. cousin تشمل ابن العم أو الخال وأبناء العمات والخالات، وكذلك الإناث. لتحديد العمر النسبي استخدم older than أوyounger than، ولذكر أفراد البيت استخدم live with.",
+    "focusAr": "parents تعني الوالدين، ولا تشمل الأجداد. cousin تشمل ابن العم أو الخال وأبناء العمات والخالات، وكذلك الإناث. لتحديد العمر النسبي استخدم older than أو younger than، ولذكر أفراد البيت استخدم live with.",
     "focusEn": "Parents means mother and father, not grandparents. Cousin includes male and female children of your parents' siblings. Use older than or younger than to compare ages, and live with to describe who shares your home.",
     "taskAr": "صف عائلة من أربعة أفراد تعيش معهم.",
     "taskEn": "Describe a family of four whose members live together.",
@@ -415,7 +415,7 @@
     }
   },
   "a2-x-u3-l4": {
-    "focusAr": "بعد enjoy يأتي الفعل بصيغة ing: enjoy reading. وبعد interested نستخدم in ثم الاسم أوing. painting هنا الرسم بالألوان، بينما reading نشاط القراءة. قل practise the guitar أوpractise playing the guitar.",
+    "focusAr": "بعد enjoy يأتي الفعل بصيغة ing: enjoy reading. وبعد interested نستخدم in ثم الاسم أو ing. painting هنا الرسم بالألوان، بينما reading نشاط القراءة. قل practise the guitar أو practise playing the guitar.",
     "focusEn": "Enjoy takes an ing form: enjoy reading. Interested takes in followed by a noun or ing form. Painting refers to working with paint, and reading names a different activity. Both practise the guitar and practise playing the guitar are useful patterns.",
     "taskAr": "اذكر اهتمامك بالتصوير واستمتاعك بالرسم بالألوان.",
     "taskEn": "Say that you are interested in photography and enjoy painting.",
@@ -491,7 +491,7 @@
     }
   },
   "a2-x-u4-l3": {
-    "focusAr": "استخدم is مع صفة مثل tall، وhas مع اسم مثل hair أوbeard. hair بمعنى شعر الرأس عامة غير معدود: short black hair دون a. لتفصيل الوصف اذكر الطول ثم اللون قبل hair.",
+    "focusAr": "استخدم is مع صفة مثل tall، وhas مع اسم مثل hair أو beard. hair بمعنى شعر الرأس عامة غير معدود: short black hair دون a. لتفصيل الوصف اذكر الطول ثم اللون قبل hair.",
     "focusEn": "Use is with an adjective such as tall and has with a noun such as hair or beard. Hair as a whole is uncountable: short black hair without a. Put length and then colour before hair to make the description specific.",
     "taskAr": "صف أخاك بأنه طويل القامة وله شعر بني قصير.",
     "taskEn": "Describe your brother as tall with short brown hair.",
@@ -510,7 +510,7 @@
     }
   },
   "a2-x-u4-l4": {
-    "focusAr": "book أوmake an appointment لإنشاء الموعد، وconfirm لتأكيده، وcancel لإلغائه. available مع شخص تسأل عن تفرغه في الوقت المحدد. اقترح يومًا ثم تأكد من الساعة بدل اعتبار اليوم وحده تأكيدًا كاملًا.",
+    "focusAr": "book أو make an appointment لإنشاء الموعد، وconfirm لتأكيده، وcancel لإلغائه. available مع شخص تسأل عن تفرغه في الوقت المحدد. اقترح يومًا ثم تأكد من الساعة بدل اعتبار اليوم وحده تأكيدًا كاملًا.",
     "focusEn": "Book or make an appointment sets it up; confirm verifies it and cancel removes it. Available asks whether a person is free at a particular time. Suggest a day and then confirm the hour rather than treating the day alone as complete confirmation.",
     "taskAr": "اطلب موعدًا يوم الاثنين واسأل عن الساعة الثالثة.",
     "taskEn": "Ask for a Monday appointment and ask whether three o'clock is available.",
@@ -562,12 +562,12 @@
         "The bedrooms are on upstairs."
       ],
       "answer": "The bedrooms are upstairs.",
-      "explanationAr": "upstairs تؤدي وظيفة ظرف المكان وحدها هنا، فلا نضيف in أوon.",
+      "explanationAr": "upstairs تؤدي وظيفة ظرف المكان وحدها هنا، فلا نضيف in أو on.",
       "explanationEn": "Upstairs functions as a place adverb on its own here, so do not add in or on."
     }
   },
   "a2-x-u5-l2": {
-    "focusAr": "احفظ الفعل مع المهمة: do the washing-up، وmake the bed، وtake out the rubbish. tidy فعل ترتيب هنا، وقد تكون صفة في a tidy room. لتقسيم المهام بين شخصين استخدم I ثم he أوshe مع صيغة الفعل المناسبة.",
+    "focusAr": "احفظ الفعل مع المهمة: do the washing-up، وmake the bed، وtake out the rubbish. tidy فعل ترتيب هنا، وقد تكون صفة في a tidy room. لتقسيم المهام بين شخصين استخدم I ثم he أو she مع صيغة الفعل المناسبة.",
     "focusEn": "Learn the verb with each chore: do the washing-up, make the bed and take out the rubbish. Tidy is a verb here but can be an adjective in a tidy room. When assigning tasks, match each verb to I, he or she.",
     "taskAr": "اذكر أنك تغسل الصحون وأن أخاك يمسح الأرضية.",
     "taskEn": "Say that you do the washing-up and your brother mops the floor.",
@@ -707,7 +707,7 @@
     "exampleEn": "Is a twin room available for two nights, and is breakfast included?",
     "exampleAr": "هل تتوفر غرفة بسريرين منفصلين لليلتين، وهل الإفطار مشمول؟",
     "check": {
-      "promptEn": "A room is 80 per night. What is the room charge for two nights, before any extras?",
+      "promptEn": "A room costs $80 per night. What is the room charge for two nights, before any extras?",
       "choices": [
         "160",
         "80",
@@ -752,7 +752,7 @@
         "packed"
       ],
       "answer": "to pack",
-      "explanationAr": "في التذكير بمهمة لاحقة نستخدم forget to ثم الفعل الأساسي. pack أوpacked لا تناسبان هذا التركيب.",
+      "explanationAr": "في التذكير بمهمة لاحقة نستخدم forget to ثم الفعل الأساسي. pack أو packed لا تناسبان هذا التركيب.",
       "explanationEn": "To remind someone about a task, use forget to followed by the base verb. Pack or packed alone does not fit this pattern."
     }
   },
@@ -852,7 +852,7 @@
     }
   },
   "a2-x-u9-l1": {
-    "focusAr": "استخدم a أوan مع اسم المهنة المفرد: a nurse وan engineer. لذكر مكان العمل استخدم works in a factory أوworks at a hotel. shift فترة العمل المحددة، وليست المهنة نفسها.",
+    "focusAr": "استخدم a أو an مع اسم المهنة المفرد: a nurse وan engineer. لذكر مكان العمل استخدم works in a factory أو works at a hotel. كلمة shift تعني فترة العمل المحددة، وليست المهنة نفسها.",
     "focusEn": "Use a or an with a singular job title: a nurse, an engineer. Name the workplace with works in a factory or works at a hotel. A shift is a scheduled period of work, not the person's occupation.",
     "taskAr": "صف موظف استقبال يعمل في فندق.",
     "taskEn": "Describe a receptionist who works at a hotel.",
@@ -1042,7 +1042,7 @@
     }
   },
   "a2-x-u11-l3": {
-    "focusAr": "recommend يتبعها اسم أوفعل ing: recommend a walk أوrecommend visiting. لا تقل recommend to visit في هذا النمط. old town تشير إلى الجزء التاريخي من المدينة، وقد تكون جزءًا من city centre وليست مدينة منفصلة.",
+    "focusAr": "recommend يتبعها اسم أو فعل بصيغة ing: مثل recommend a walk أو recommend visiting. لا تقل recommend to visit في هذا النمط. old town تشير إلى الجزء التاريخي من المدينة، وقد تكون جزءًا من city centre وليست مدينة منفصلة.",
     "focusEn": "Recommend takes a noun or an ing form: recommend a walk or recommend visiting. Do not say recommend to visit in this pattern. The old town is the historic part and may be within the city centre rather than a separate town.",
     "taskAr": "قدّم توصية بزيارة البلدة القديمة مساءً.",
     "taskEn": "Recommend visiting the old town in the evening.",

@@ -8,10 +8,10 @@
   "recoveryVerified": false,
   "recoveryFingerprint": {
     "bundleIdentifier": "com.englishnova.app",
-    "curriculumSHA256": "d4cc9aa13fcbacec771063678ac665b09b2d2ef430abc5b437afe9b53d2ac406",
-    "translationsSHA256": "1f6871ac5aad1df885ef03139d4db756c222d250ca4d70ae8846f2764cf9504d"
+    "curriculumSHA256": "874c2d01673f1ac41fa3f153acc3cfc356910e2819718d27b5e7190916e9bdbb",
+    "translationsSHA256": "8e0c40197446d854afc4ec3f734213e492482bc2d2ac78bc96895fa6f7adc8fb"
   },
-  "swiftSourceFiles": 130,
+  "swiftSourceFiles": 133,
   "testFiles": 25,
   "levels": 6,
   "lessons": 360,

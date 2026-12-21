@@ -285,7 +285,7 @@
     }
   },
   "a1-u3-l4": {
-    "focusAr": "نضيف ed إلى أفعال منتظمة مثل watch وplay لتكوين الماضي. لا يتغير watched مع I أوwe أوshe. استخدم on قبل اسم اليوم، لكن last week تأتي دون on.",
+    "focusAr": "نضيف ed إلى أفعال منتظمة مثل watch وplay لتكوين الماضي. لا يتغير watched مع I أو we أو she. استخدم on قبل اسم اليوم، لكن last week تأتي دون on.",
     "focusEn": "Add ed to regular verbs such as watch and play to form the past. Watched does not change with I, we or she. Use on before a day name, but use last week without on.",
     "taskAr": "قل إنك شاهدت فيلمًا الأسبوع الماضي.",
     "taskEn": "Say that you watched a movie last week.",
@@ -365,7 +365,7 @@
     }
   },
   "a1-u4-l2": {
-    "focusAr": "لخطة قررتها مسبقًا استخدم am أوis أوare ثم going to ثم الفعل الأساسي. لا تحذف فعل be: I am going to visit. لا تعني going to هنا بالضرورة الانتقال إلى مكان.",
+    "focusAr": "لخطة قررتها مسبقًا استخدم am أو is أو are ثم going to ثم الفعل الأساسي. لا تحذف فعل be: I am going to visit. لا تعني going to هنا بالضرورة الانتقال إلى مكان.",
     "focusEn": "For a plan made earlier, use am, is or are followed by going to and a base verb. Keep be: I am going to visit. Going to in this pattern does not necessarily mean travelling to a place.",
     "taskAr": "اذكر خطة لزيارة عائلتك الأسبوع القادم.",
     "taskEn": "Describe a plan to visit your family next week.",
@@ -699,7 +699,7 @@
     }
   },
   "a1-u7-l1": {
-    "focusAr": "استخدم have مع اسم العرض: a headache أوa fever، واستخدم feel مع صفة: tired أوsick. لا تقل I am a headache؛ فهذا يجعل الصداع وصفًا لهويتك بدل التعبير عما تشعر به.",
+    "focusAr": "استخدم have مع اسم العرض: a headache أو a fever، واستخدم feel مع صفة: tired أو sick. لا تقل I am a headache؛ فهذا يجعل الصداع وصفًا لهويتك بدل التعبير عما تشعر به.",
     "focusEn": "Use have with a symptom noun: a headache or a fever, and feel with an adjective: tired or sick. Do not say I am a headache; that identifies you as a headache rather than describing how you feel.",
     "taskAr": "اذكر أن لديك صداعًا وأنك تشعر بالتعب.",
     "taskEn": "Say that you have a headache and feel tired.",
@@ -960,7 +960,7 @@
     }
   },
   "a1-u9-l2": {
-    "focusAr": "I would love to أوI'd love to قبول متحمس، لكن إضافة but I am busy تحولها إلى اعتذار مهذب عن الحضور. اقرأ الجملة كاملة قبل تحديد إن كان الشخص قد وافق؛ but تقدم معلومة تعارض التوقع الأول.",
+    "focusAr": "I would love to أو I'd love to قبول متحمس، لكن إضافة but I am busy تحولها إلى اعتذار مهذب عن الحضور. اقرأ الجملة كاملة قبل تحديد إن كان الشخص قد وافق؛ but تقدم معلومة تعارض التوقع الأول.",
     "focusEn": "I would love to or I'd love to shows enthusiasm, but adding but I am busy makes it a polite refusal. Read the whole sentence before deciding whether the person accepted; but introduces information that changes the initial expectation.",
     "taskAr": "ارفض دعوة الليلة بأدب لأنك مشغول.",
     "taskEn": "Politely decline an invitation tonight because you are busy.",
@@ -1089,7 +1089,7 @@
     "exampleEn": "Please leave the package at the door.",
     "exampleAr": "من فضلك، اترك الطرد عند الباب.",
     "check": {
-      "promptEn": "In Leave the order at the door, what does leave mean?",
+      "promptEn": "In \"Leave the order at the door\", what does \"leave\" mean?",
       "choices": [
         "put it there and let it remain",
         "cancel the order",
@@ -1139,7 +1139,7 @@
     }
   },
   "a1-u10-l5": {
-    "focusAr": "must تعني أن الفعل مطلوب، وmust not أوmustn't تعني أنه ممنوع. بعدهما يأتي الفعل الأساسي دون to. لا تخلط must not مع don't have to؛ فالأخيرة تعني أن الفعل غير مطلوب، لا أنه ممنوع.",
+    "focusAr": "must تعني أن الفعل مطلوب، وmust not أو mustn't تعني أنه ممنوع. بعدهما يأتي الفعل الأساسي دون to. لا تخلط must not مع don't have to؛ فالأخيرة تعني أن الفعل غير مطلوب، لا أنه ممنوع.",
     "focusEn": "Must makes an action necessary; must not or mustn't prohibits it. Both take a base verb without to. Do not confuse must not with don't have to, which removes necessity rather than forbidding the action.",
     "taskAr": "انقل قاعدة مكتوبة تقول إن إظهار التذكرة مطلوب.",
     "taskEn": "Report a written rule requiring passengers to show a ticket.",
@@ -1152,7 +1152,7 @@
         "Smoking is optional here.",
         "Smoking is required here."
       ],
-      "answer": "Smoking is prohibited here.",
+      "answer": "Smoking is not allowed here.",
       "explanationAr": "must not تعبر عن المنع، لا عن حرية الاختيار ولا عن الإلزام بالفعل.",
       "explanationEn": "Must not expresses prohibition, not a choice or a requirement to do the action."
     }

@@ -31,6 +31,9 @@ struct PracticeHubView: View {
                       systemImage: "wand.and.stars", tint: AppTheme.brandSecondary) { AnyView(AIExerciseView()) }
             ]),
             PracticeGroup(id: "speak", title: LE("تحدّث واستمع", "Speak and listen"), entries: [
+                Entry(id: "live-call", title: LE("اتصل بمدرّسك", "Call your tutor"),
+                      detail: LE("مكالمة صوتية مباشرة كأنها حقيقية، يعرف فيها المدرّس تقدّمك ويتذكّرك", "A live voice call that feels real; your tutor knows your progress and remembers you"),
+                      systemImage: "phone.bubble.fill", tint: AppTheme.brand) { AnyView(LiveTutorCallView()) },
                 Entry(id: "voice", title: L("تدريب المحادثة بالصوت"),
                       detail: LE("محادثة صوتية مع المدرّب", "A spoken conversation with the tutor"),
                       systemImage: "waveform.badge.mic", tint: AppTheme.brand) { AnyView(VoiceCoachView()) },

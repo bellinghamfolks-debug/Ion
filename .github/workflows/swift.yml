@@ -44,6 +44,8 @@ jobs:
         run: python3 Scripts/audit_arabic_ui.py
       - name: Validate current project and localization coverage
         run: python3 Scripts/validate_project.py
+      - name: Full curriculum audit (every lesson, exercise and word)
+        run: python3 Scripts/full_curriculum_audit.py --report /tmp/full_audit.json
       - name: Verify current release integrity
         run: python3 Scripts/verify_release_recovery.py
       - name: Validate curriculum semantics

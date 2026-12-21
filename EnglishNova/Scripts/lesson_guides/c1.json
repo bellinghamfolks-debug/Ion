@@ -102,7 +102,7 @@
     "exampleEn": "The extension depends on written approval. It does not, by this wording, remove the existing payment obligations. To interpret the clause's full legal effect, it would need to be read with the rest of the agreement and the applicable law.",
     "exampleAr": "يتوقف التمديد على موافقة مكتوبة. ووفق هذه الصياغة، لا يلغي التزامات الدفع القائمة. أما تفسير أثر البند القانوني الكامل فيحتاج قراءته مع بقية الاتفاق والقانون المنطبق.",
     "check": {
-      "promptEn": "In the quoted practice clause, what does 'subject to written approval' do?",
+      "promptEn": "In the clause \"The extension is subject to written approval\", what does \"subject to written approval\" do?",
       "choices": [
         "It makes the extension conditional on written approval.",
         "It states that approval has already been granted.",
@@ -482,7 +482,7 @@
     "exampleEn": "The station announcement dissolved into static just as I heard my destination. Then every conversation around me stopped. I unfolded the note in my pocket, wondering whether its last instruction would finally make sense.",
     "exampleAr": "تحول إعلان المحطة إلى تشويش في اللحظة التي سمعت فيها وجهتي. ثم سكتت كل الأحاديث حولي. فتحت الورقة في جيبي متسائلًا هل سيتضح أخيرًا معنى تعليماتها الأخيرة.",
     "check": {
-      "promptEn": "What creates the cliffhanger in the opening?",
+      "promptEn": "\"The station announcement dissolved into static just as I heard my destination. Then every conversation around me stopped. I unfolded the note in my pocket, wondering whether its last instruction would finally make sense.\"\n\nWhat creates the cliffhanger in the opening?",
       "choices": [
         "The significance of the note's final instruction remains unresolved.",
         "Every outcome is explained immediately.",

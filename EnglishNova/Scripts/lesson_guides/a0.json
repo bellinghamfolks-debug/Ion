@@ -673,7 +673,7 @@
     "exampleEn": "I don't like coffee.",
     "exampleAr": "لا أحب القهوة.",
     "check": {
-      "promptEn": "Choose the negative preference.",
+      "promptEn": "like / don't like",
       "choices": [
         "I don't like coffee.",
         "I am coffee.",
@@ -692,7 +692,7 @@
     "exampleEn": "The bill, please.",
     "exampleAr": "الفاتورة، من فضلك.",
     "check": {
-      "promptEn": "You have finished eating and want to pay. Ask for the _____.",
+      "promptEn": "The _____, please.",
       "choices": [
         "bill",
         "menu",
@@ -791,13 +791,13 @@
     "exampleEn": "My shirt is light blue.",
     "exampleAr": "قميصي أزرق فاتح.",
     "check": {
-      "promptEn": "In dark blue, what does dark describe?",
+      "promptEn": "dark blue",
       "choices": [
         "the shade of blue",
         "the number of shirts",
         "the time of day"
       ],
-      "answer": "the shade of blue",
+      "answer": "درجة اللون الأزرق",
       "explanationAr": "dark هنا تصف درجة اللون، لا عدد الأشياء ولا وقتًا من اليوم.",
       "explanationEn": "Here dark describes the shade of the colour, not the number of objects or a time of day."
     }
@@ -1027,7 +1027,7 @@
     "exampleEn": "Close the box, please.",
     "exampleAr": "أغلق الصندوق، من فضلك.",
     "check": {
-      "promptEn": "Which sentence describes an action by the speaker?",
+      "promptEn": "the door",
       "choices": [
         "I open the door.",
         "The door is open.",
@@ -1160,7 +1160,7 @@
     "exampleEn": "Hello. I need help, please. Where is the hospital?",
     "exampleAr": "مرحبًا. أحتاج مساعدة، من فضلك. أين المستشفى؟",
     "check": {
-      "promptEn": "Someone has told you the way. Choose a polite response.",
+      "promptEn": "Go straight on.",
       "choices": [
         "Thank you.",
         "What is your name?",

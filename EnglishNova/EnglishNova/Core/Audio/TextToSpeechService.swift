@@ -2,9 +2,15 @@ import AVFoundation
 import Combine
 
 @MainActor
-final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
+final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
     @Published private(set) var isSpeaking = false
+    /// True while the current sentence is played by a natural server voice.
+    @Published private(set) var isNaturalVoice = false
     private let synthesizer = AVSpeechSynthesizer()
+    private var player: AVAudioPlayer?
+    private var request = UUID()
+    /// How long to wait for a natural clip that is not on the device yet.
+    private let naturalWait: UInt64 = 2_500_000_000
 
     override init() {
         super.init()
@@ -21,6 +27,64 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
 
     private func speakInternal(_ text: String, language: String, rate: Float) {
         stop()
+        let current = UUID()
+        request = current
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard NaturalVoicePreferences.isEnabled, language.lowercased().hasPrefix("en"), !trimmed.isEmpty,
+              trimmed.count <= 600 else {
+            speakWithSystemVoice(text, language: language, rate: rate)
+            return
+        }
+        let voice = NaturalVoicePreferences.voice(for: language)
+        let style = NaturalVoicePreferences.style(for: trimmed, rate: rate)
+        isSpeaking = true
+        Task { [weak self] in
+            guard let self else { return }
+            let store = NaturalVoiceStore.shared
+            var file = await store.localFile(text: trimmed, voice: voice, style: style)
+            if file == nil {
+                let download = Task { await store.clip(text: trimmed, voice: voice, style: style) }
+                let timeout = Task { try? await Task.sleep(nanoseconds: self.naturalWait) }
+                file = await withTaskGroup(of: URL?.self) { group in
+                    group.addTask { await download.value }
+                    group.addTask { await timeout.value; return nil }
+                    let first = await group.next() ?? nil
+                    group.cancelAll()
+                    return first
+                }
+            }
+            guard self.request == current else { return }
+            if let file, self.playNatural(file) { return }
+            self.speakWithSystemVoice(text, language: language, rate: rate)
+        }
+    }
+
+    private func playNatural(_ file: URL) -> Bool {
+        let session = AVAudioSession.sharedInstance()
+        try? session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        try? session.setActive(true, options: [])
+        guard let player = try? AVAudioPlayer(contentsOf: file) else { return false }
+        player.delegate = self
+        player.prepareToPlay()
+        guard player.play() else { return false }
+        self.player = player
+        isNaturalVoice = true
+        isSpeaking = true
+        return true
+    }
+
+    /// Downloads the natural voice for these sentences ahead of time.
+    func prefetch(_ texts: [String], language: String = "en-US") {
+        guard NaturalVoicePreferences.isEnabled else { return }
+        let voice = NaturalVoicePreferences.voice(for: language)
+        let items = texts.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty && $0.count <= 600 }
+            .map { (text: $0, style: NaturalVoicePreferences.style(for: $0, rate: 0.45)) }
+        Task.detached(priority: .utility) { await NaturalVoiceStore.shared.prefetch(items, voice: voice) }
+    }
+
+    private func speakWithSystemVoice(_ text: String, language: String, rate: Float) {
+        isNaturalVoice = false
         // Re-establish a playback-capable session before every utterance. The
         // mic flow (SpeechService) reconfigures the shared AVAudioSession for
         // recording and then deactivates it; without restoring a playback
@@ -97,8 +161,21 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
     }
 
     func stop() {
+        request = UUID()
         if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
+        player?.stop()
+        player = nil
+        isNaturalVoice = false
         isSpeaking = false
+    }
+
+    nonisolated func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+        Task { @MainActor in
+            if self.player === player {
+                self.isSpeaking = false
+                self.isNaturalVoice = false
+            }
+        }
     }
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didStart utterance: AVSpeechUtterance) {

@@ -17,6 +17,7 @@ struct LearningHomeView: View {
                         .frame(maxWidth: .infinity, minHeight: 120)
                 } else {
                     sessionHero
+                    newExperiences
                     stepsList
                     wordOfTheDay
                 }
@@ -365,6 +366,62 @@ struct LearningHomeView: View {
 }
 
 /// Compact pill showing one number (streak, points, level).
+extension LearningHomeView {
+    /// The new experiences, one tap from home.
+    var newExperiences: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(LE("جرّب اليوم", "Try today")).font(.title3.bold()).accessibilityAddTraits(.isHeader)
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 14) {
+                    NavigationLink { LiveTutorCallView() } label: {
+                        ExperienceTile(title: LE("اتصل بمدرّسك", "Call your tutor"), systemImage: "phone.bubble.fill",
+                                       colors: [AppTheme.brand, AppTheme.brandSecondary])
+                    }
+                    NavigationLink { DailyEpisodeView() } label: {
+                        ExperienceTile(title: LE("حلقتك اليومية", "Daily episode"), systemImage: "headphones",
+                                       colors: [AppTheme.brandSecondary, AppTheme.accentTeal])
+                    }
+                    NavigationLink { AudioGameView(kind: .daily) } label: {
+                        ExperienceTile(title: LE("تحدّي اليوم", "Daily challenge"), systemImage: "gift.fill",
+                                       colors: [AppTheme.gold, AppTheme.streak])
+                    }
+                    NavigationLink { StoryAdventureView() } label: {
+                        ExperienceTile(title: LE("قصة تفاعلية", "Interactive story"), systemImage: "theatermasks.fill",
+                                       colors: [AppTheme.accentTeal, AppTheme.brand])
+                    }
+                    NavigationLink { AudioGamesView() } label: {
+                        ExperienceTile(title: LE("ألعاب صوتية", "Audio games"), systemImage: "gamecontroller.fill",
+                                       colors: [AppTheme.streak, AppTheme.brandSecondary])
+                    }
+                }
+                .padding(.vertical, 6)
+            }
+        }
+    }
+}
+
+/// A square, colourful shortcut on the home screen.
+struct ExperienceTile: View {
+    let title: String
+    let systemImage: String
+    let colors: [Color]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Image(systemName: systemImage).font(.system(size: 28, weight: .semibold)).accessibilityHidden(true)
+            Spacer(minLength: 0)
+            Text(title).font(.headline).multilineTextAlignment(.leading)
+        }
+        .foregroundStyle(.white)
+        .padding(16)
+        .frame(width: 150, height: 130, alignment: .topLeading)
+        .background(AppTheme.gradient(colors), in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+        .shadow(color: (colors.first ?? .clear).opacity(0.35), radius: 10, x: 0, y: 6)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+    }
+}
+
 struct StatChip: View {
     let systemImage: String
     let tint: Color

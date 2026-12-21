@@ -21,9 +21,11 @@ struct InfoCard<Content: View>: View {
             HStack(spacing: 10) {
                 Image(systemName: systemImage)
                     .font(.subheadline.weight(.bold))
-                    .foregroundStyle(tint)
-                    .frame(width: 32, height: 32)
-                    .background(tint.opacity(0.13), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                    .foregroundStyle(.white)
+                    .frame(width: 34, height: 34)
+                    .background(AppTheme.gradient([tint, tint.opacity(0.7)]),
+                                in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+                    .shadow(color: tint.opacity(0.35), radius: 6, x: 0, y: 3)
                     .accessibilityHidden(true)
                 Text(L(title))
                     .font(.headline)
@@ -33,13 +35,7 @@ struct InfoCard<Content: View>: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(18)
-        .background(AppTheme.cardSurface,
-                    in: RoundedRectangle(cornerRadius: AppTheme.cornerRadius, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: AppTheme.cornerRadius, style: .continuous)
-                .strokeBorder(Color.primary.opacity(0.09), lineWidth: 1)
-        )
-        .shadow(color: Color.black.opacity(0.055), radius: 8, x: 0, y: 3)
+        .glassCard()
         .accessibilityElement(children: .contain)
     }
 }

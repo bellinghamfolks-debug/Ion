@@ -37,7 +37,7 @@ struct RootView: View {
 }
 
 struct MainTabView: View {
-    enum Tab: Hashable { case today, path, practice, me }
+    enum Tab: Hashable { case today, path, tutor, practice, me }
     @EnvironmentObject private var container: AppContainer
     @Environment(\.scenePhase) private var scenePhase
     @State private var selection: Tab = .today
@@ -50,6 +50,9 @@ struct MainTabView: View {
             NavigationStack { PathView() }
                 .tabItem { Label(LE("المسار", "Path"), systemImage: "map.fill") }
                 .tag(Tab.path)
+            NavigationStack { TutorHubView() }
+                .tabItem { Label(LE("المدرّس", "Tutor"), systemImage: "phone.bubble.fill") }
+                .tag(Tab.tutor)
             NavigationStack { PracticeHubView() }
                 .tabItem { Label(L("التدريب"), systemImage: "waveform.badge.mic") }
                 .tag(Tab.practice)

@@ -20,7 +20,7 @@ struct PrimaryButton: View {
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity)
             .frame(minHeight: AppTheme.minimumTapHeight)
-            .background(AppTheme.brandGradient,
+            .background(AppTheme.heroGradient,
                         in: RoundedRectangle(cornerRadius: 16, style: .continuous))
             .opacity(isDisabled ? 0.5 : 1)
             .shadow(color: AppTheme.brand.opacity(isDisabled ? 0 : 0.35), radius: 10, x: 0, y: 5)

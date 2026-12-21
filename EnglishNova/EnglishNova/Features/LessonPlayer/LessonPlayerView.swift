@@ -55,6 +55,7 @@ struct LessonPlayerView: View {
             }
         }
         .screenBackground()
+        .diagnosticsScreen("Lesson")
         .navigationTitle(LE(model.lesson.titleAr, model.lesson.titleEn))
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(model.phase == .lesson)

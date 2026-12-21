@@ -26,6 +26,7 @@ struct LiveTutorCallView: View {
             }
         }
         .screenBackground()
+        .diagnosticsScreen("Call")
         .navigationTitle(LE("اتصل بمدرّسك", "Call your tutor"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { if lesson != nil { mode = .lesson } }

@@ -329,8 +329,11 @@ struct AudioGameView: View {
     // MARK: Flow
 
     private func prepare(again: Bool = false) async {
+        let started = Date()
+        defer { DiagnosticsCenter.shared.measure("nav", "تجهيز لعبة", started: started, ["game": kind.rawValue]) }
         var words = await container.vocabularyRepository.allCards().map(\.word)
-        if words.count < 8, let catalog = try? BundledContentLoader().loadCatalog() {
+        // The course is already loaded (and cached off the main thread) by the repository.
+        if words.count < 8, let catalog = try? await container.courseRepository.catalog() {
             let lessons = catalog.levels.first(where: { $0.level == session.selectedLevel })?.units.flatMap(\.lessons) ?? []
             words += lessons.prefix(6).flatMap(\.vocabulary)
         }

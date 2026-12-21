@@ -31,6 +31,7 @@ struct CoachAnalysisView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Coach")
         .navigationTitle(LE("مدرّبك الشخصي", "Your coach"))
         .task { await load(refresh: false) }
         .refreshable { await load(refresh: true) }

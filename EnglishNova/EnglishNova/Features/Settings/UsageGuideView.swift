@@ -105,8 +105,8 @@ struct UsageGuideView: View {
                    "On first launch you choose your goal, level and daily minutes, and can turn on a daily reminder."),
                 LE("إذا لم تكن متأكدًا من مستواك، اختر الأقرب ثم أجرِ «اختبار تحديد المستوى» من تبويب التدريب.",
                    "If you're unsure of your level, pick the closest one, then take the placement test from the Practice tab."),
-                LE("التطبيق أربعة تبويبات: «اليوم» لجلستك اليومية، و«المسار» لكل الدروس، و«التدريب» للمهارات والاختبارات، و«أنا» لمراجعتك وتقدّمك وإعداداتك.",
-                   "The app has four tabs: Today for your daily session, Path for every lesson, Practice for skills and tests, and Me for your review, progress and settings.")
+                LE("التطبيق خمسة تبويبات: «اليوم» لجلستك اليومية، و«المسار» لكل الدروس، و«المدرّس» للمكالمة والمدرّب والقصص، و«التدريب» للمهارات والألعاب والاختبارات، و«أنا» لمراجعتك وتقدّمك وإعداداتك.",
+                   "The app has five tabs: Today for your daily session, Path for every lesson, Tutor for calls, the coach and stories, Practice for skills, games and tests, and Me for your review, progress and settings.")
             ]
         ),
         .init(
@@ -236,12 +236,67 @@ struct UsageGuideView: View {
                 .init(icon: "moon.stars.fill", title: LE("يتجدد ليلًا", "Renews nightly"))
             ],
             points: [
-                LE("ميزات الذكاء الاصطناعي (المدرّب، الكتابة، الشرح، التمارين المخصصة) تحتاج تسجيل الدخول والإنترنت.",
-                   "AI features (tutor, writing, explanations, custom exercises) need sign-in and an internet connection."),
+                LE("ميزات الذكاء الاصطناعي (المدرّس المباشر، المدرّب، الكتابة، الشرح، القصص، حلقة اليوم) تحتاج تسجيل الدخول والإنترنت.",
+                   "AI features (live tutor, coach, writing, explanations, stories, daily episode) need sign-in and an internet connection."),
                 LE("لكل متعلّم رصيد يومي يظهر أعلى تبويب «التدريب»، ويتجدد عند منتصف الليل بتوقيت الرياض. الإجابات المحفوظة مسبقًا والطلبات الفاشلة لا تُحسب.",
                    "Each learner has a daily allowance shown at the top of Practice; it renews at midnight Riyadh time. Cached answers and failed requests don't count."),
                 LE("الدروس والمراجعة ومدرّب النطق والاختبار التجريبي تعمل دون إنترنت ولا تستهلك الرصيد.",
-                   "Lessons, review, the pronunciation coach and the mock test work offline and don't use the allowance.")
+                   "Lessons, review, the pronunciation coach and the mock test work offline and don't use the allowance."),
+                LE("للمكالمة المباشرة رصيد يومي من الدقائق، وتنتهي المكالمة الواحدة بعد مدة محددة.",
+                   "Live calls have a daily allowance of minutes, and each call ends after a set time.")
+            ]
+        ),
+        .init(
+            title: LE("المدرّس المباشر", "Live tutor"),
+            icon: "phone.fill",
+            tint: AppTheme.brand,
+            steps: [
+                .init(icon: "phone.arrow.up.right.fill", title: LE("اتصل", "Call")),
+                .init(icon: "waveform", title: LE("تحدّث", "Talk")),
+                .init(icon: "doc.text.fill", title: LE("الملخّص", "Summary"))
+            ],
+            points: [
+                LE("من تبويب «المدرّس» اختر «اتصل بمدرّسك الآن». يسمعك المدرّس ويرد بصوت طبيعي، ويعرف مستواك وتقدّمك ودروسك.",
+                   "In the Tutor tab choose Call your tutor now. The tutor hears you, answers in a natural voice and knows your level, progress and lessons."),
+                LE("زر «كتم» يوقف الميكروفون مؤقتًا، والنقر المزدوج بإصبعين يكتم أو يلغي الكتم. يمكنك أيضًا كتابة رسالة أثناء المكالمة.",
+                   "Mute pauses the microphone, and a two-finger double-tap mutes or unmutes. You can also type a message during the call."),
+                LE("بعد المكالمة يظهر ملخّص بما تعلّمته وأخطائك. يتذكّر المدرّس مكالماتك السابقة إن سمحت بذلك من «الإعدادات ثم الخصوصية».",
+                   "After the call you get a summary of what you learned and your mistakes. The tutor remembers past calls if you allow it in Settings › Privacy.")
+            ]
+        ),
+        .init(
+            title: LE("المدرّب الفوري", "Instant coach"),
+            icon: "chart.line.uptrend.xyaxis",
+            tint: AppTheme.accentTeal,
+            steps: [
+                .init(icon: "lightbulb.fill", title: LE("نصيحة بعد الدرس", "Tip after a lesson")),
+                .init(icon: "chart.bar.doc.horizontal.fill", title: LE("تحليل تقدّمك", "Progress analysis"))
+            ],
+            points: [
+                LE("بعد كل درس يكتب لك المدرّب نصيحة قصيرة مبنية على إجاباتك في هذا الدرس، ليست جملًا جاهزة.",
+                   "After each lesson the coach writes a short tip based on your answers in that lesson, not canned text."),
+                LE("«تحليل مدرّبك وخطة أسبوعك» في تبويب «المدرّس» يقرأ تقدّمك كله ويخبرك بنقاط قوتك وضعفك وما تفعله هذا الأسبوع.",
+                   "Your coach's analysis and weekly plan in the Tutor tab reads all your progress and tells you your strengths, weaknesses and what to do this week.")
+            ]
+        ),
+        .init(
+            title: LE("قصص وحلقات وألعاب", "Stories, episodes and games"),
+            icon: "gamecontroller.fill",
+            tint: AppTheme.warning,
+            steps: [
+                .init(icon: "book.fill", title: LE("قصة تفاعلية", "Interactive story")),
+                .init(icon: "tv.fill", title: LE("حلقتك اليومية", "Daily episode")),
+                .init(icon: "gamecontroller.fill", title: LE("ألعاب صوتية", "Audio games"))
+            ],
+            points: [
+                LE("«القصة التفاعلية» تكتب لك قصة من مستواك، وتختار أنت ما يحدث بعد كل مشهد.",
+                   "Interactive story writes a story at your level, and you choose what happens after each scene."),
+                LE("«حلقتك اليومية» حلقة صوتية قصيرة جديدة كل يوم مع أسئلة فهم.",
+                   "Your daily episode is a new short audio episode every day with comprehension questions."),
+                LE("الألعاب الصوتية تختبر الاستماع والمفردات بجولات سريعة من كلمات مستواك. إذا تكررت نفس الأنشطة يقترح عليك التطبيق شيئًا مختلفًا.",
+                   "Audio games test listening and vocabulary in quick rounds from your level's words. If you keep repeating the same activities, the app suggests something different."),
+                LE("يمكنك جعل التعليمات بالعربية دائمًا من «الإعدادات».",
+                   "You can switch instructions to Arabic in Settings.")
             ]
         ),
         .init(
@@ -277,7 +332,11 @@ struct UsageGuideView: View {
                 LE("عند تسجيل الدخول بـ Google يتحقق خادم EnglishNova من الرمز قبل إنشاء الجلسة، ويُربط بحسابك الموجود إن كان البريد نفسه.",
                    "With Google sign-in, the EnglishNova server verifies the token before creating a session and links it to your existing account if the email matches."),
                 LE("التذكيرات تُخطط على جهازك بحسب تقدّمك، وتتوقف تلقائيًا بعد أسبوعين بلا دراسة. راجع سياسة الخصوصية لمعرفة ما يُرسل وما يبقى على جهازك.",
-                   "Reminders are planned on your device from your progress and stop automatically after two quiet weeks. See the Privacy Policy for what is sent and what stays on your device.")
+                   "Reminders are planned on your device from your progress and stop automatically after two quiet weeks. See the Privacy Policy for what is sent and what stays on your device."),
+                LE("«الإعدادات ثم الخصوصية» تتحكم فيها بذاكرة المدرّس والتخصيص وملخّصات المكالمات، وتحذف ما حُفظ عنك.",
+                   "Settings › Privacy lets you control tutor memory, personalisation and call summaries, and delete what was kept."),
+                LE("إذا واجهت مشكلة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل التقرير»، وأرسل رقم التقرير للدعم على X ‎@x1_Abdulla.",
+                   "If something goes wrong: Settings › Diagnostics and support › Send report, then send the report number to support on X @x1_Abdulla.")
             ]
         )
     ] }

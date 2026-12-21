@@ -347,6 +347,7 @@ final class LiveTutorCall: ObservableObject {
         payload["voiceProcessing"] = voiceProcessing ? 1 : 0
         payload["route"] = AVAudioSession.sharedInstance().currentRoute.outputs.first?.portType.rawValue ?? ""
         send(["type": "stats", "stats": payload])
+        DiagnosticsCenter.shared.log("call", "حالة صوت المكالمة", payload.mapValues { "\($0)" })
     }
 
     private func stopAudio() {

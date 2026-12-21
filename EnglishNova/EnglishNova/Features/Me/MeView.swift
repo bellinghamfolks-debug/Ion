@@ -79,6 +79,7 @@ struct MeView: View {
                 }
             }
         }
+        .diagnosticsScreen("Me")
         .navigationTitle(LE("أنا", "Me"))
         .task { await load() }
         .refreshable { await load() }

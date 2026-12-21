@@ -27,6 +27,7 @@ struct AccountView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Account")
         .navigationTitle(L("الحساب"))
         .navigationBarTitleDisplayMode(.inline)
         .photosPicker(isPresented: $showPhotoPicker, selection: $photoItem, matching: .images)

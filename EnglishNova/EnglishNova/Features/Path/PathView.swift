@@ -35,6 +35,7 @@ struct PathView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Path")
         .navigationTitle(LE("المسار", "Path"))
         .toolbar {
             NavigationLink { CourseSearchView() } label: {

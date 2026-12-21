@@ -72,7 +72,16 @@ actor NaturalVoiceStore {
     }
 
     private static func download(text: String, voice: String, style: String) async -> Data? {
-        guard let base = ServerEndpoint.currentURL else { return nil }
+        let started = Date()
+        let result = await fetch(text: text, voice: voice, style: style)
+        DiagnosticsCenter.shared.measure("voice", result.data == nil ? "تعذر تحميل الصوت الطبيعي" : "تحميل صوت طبيعي",
+                                         started: started, ["source": result.source, "voice": voice, "style": style,
+                                                            "chars": String(text.count)])
+        return result.data
+    }
+
+    private static func fetch(text: String, voice: String, style: String) async -> (data: Data?, source: String) {
+        guard let base = ServerEndpoint.currentURL else { return (nil, "no-server") }
         // 1. A clip prepared on the server (no account needed).
         var components = URLComponents(url: base.appendingPathComponent("voice/clip"), resolvingAgainstBaseURL: false)
         components?.queryItems = [.init(name: "text", value: text), .init(name: "voice", value: voice),
@@ -82,19 +91,20 @@ actor NaturalVoiceStore {
             request.cachePolicy = .returnCacheDataElseLoad
             if let (data, response) = try? await URLSession.shared.data(for: request),
                (response as? HTTPURLResponse)?.statusCode == 200, !data.isEmpty {
-                return data
+                return (data, "prepared")
             }
         }
         // 2. Ask the server to generate it (signed-in learners).
-        guard let token = KeychainStore().string(for: "server.authToken"), !token.isEmpty else { return nil }
+        guard let token = KeychainStore().string(for: "server.authToken"), !token.isEmpty else { return (nil, "signed-out") }
         var request = URLRequest(url: base.appendingPathComponent("voice/speak"), timeoutInterval: 40)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
         request.httpBody = try? JSONSerialization.data(withJSONObject: ["text": text, "voice": voice, "style": style])
-        guard let (data, response) = try? await URLSession.shared.data(for: request),
-              (response as? HTTPURLResponse)?.statusCode == 200, !data.isEmpty else { return nil }
-        return data
+        guard let (data, response) = try? await URLSession.shared.data(for: request) else { return (nil, "network-error") }
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        guard status == 200, !data.isEmpty else { return (nil, "server-\(status)") }
+        return (data, "generated")
     }
 }
 

@@ -31,6 +31,7 @@ struct StoryAdventureView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Story")
         .navigationTitle(LE("قصة تفاعلية", "Interactive story"))
         .onDisappear { narrator.stop() }
     }

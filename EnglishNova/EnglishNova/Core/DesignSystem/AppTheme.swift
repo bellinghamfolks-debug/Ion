@@ -86,41 +86,27 @@ struct ScreenBackground: ViewModifier {
 
 struct AuroraBackground: View {
     @Environment(\.colorScheme) private var scheme
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.colorSchemeContrast) private var contrast
-    @State private var drift = false
 
+    // Static radial gradients, not blurred shapes: the same soft look at almost
+    // no cost. (The earlier blurred, animated circles were re-rendered on every
+    // frame under every glass card and made the whole app stutter.)
     var body: some View {
-        GeometryReader { proxy in
-            let size = proxy.size
-            let strength = contrast == .increased ? 0.45 : 1.0
-            ZStack {
-                AppTheme.canvas
-                Circle()
-                    .fill(AppTheme.brand.opacity((scheme == .dark ? 0.34 : 0.20) * strength))
-                    .frame(width: size.width * 1.1)
-                    .blur(radius: 90)
-                    .offset(x: -size.width * (drift ? 0.30 : 0.38), y: -size.height * (drift ? 0.36 : 0.42))
-                Circle()
-                    .fill(AppTheme.accentTeal.opacity((scheme == .dark ? 0.24 : 0.16) * strength))
-                    .frame(width: size.width * 0.9)
-                    .blur(radius: 90)
-                    .offset(x: size.width * (drift ? 0.42 : 0.34), y: -size.height * 0.05)
-                Circle()
-                    .fill(AppTheme.brandSecondary.opacity((scheme == .dark ? 0.26 : 0.14) * strength))
-                    .frame(width: size.width)
-                    .blur(radius: 100)
-                    .offset(x: -size.width * 0.1, y: size.height * (drift ? 0.42 : 0.48))
-                if scheme == .dark { Starfield().opacity(0.55 * strength) }
-            }
-            .frame(width: size.width, height: size.height)
+        let strength = contrast == .increased ? 0.45 : 1.0
+        let dark = scheme == .dark
+        ZStack {
+            AppTheme.canvas
+            RadialGradient(colors: [AppTheme.brand.opacity((dark ? 0.34 : 0.20) * strength), .clear],
+                           center: UnitPoint(x: 0.1, y: 0.02), startRadius: 0, endRadius: 520)
+            RadialGradient(colors: [AppTheme.accentTeal.opacity((dark ? 0.22 : 0.15) * strength), .clear],
+                           center: UnitPoint(x: 0.95, y: 0.42), startRadius: 0, endRadius: 420)
+            RadialGradient(colors: [AppTheme.brandSecondary.opacity((dark ? 0.26 : 0.14) * strength), .clear],
+                           center: UnitPoint(x: 0.35, y: 1.0), startRadius: 0, endRadius: 520)
+            if dark { Starfield().opacity(0.55 * strength) }
         }
+        .drawingGroup()  // flattened once into a single image
         .accessibilityHidden(true)
         .allowsHitTesting(false)
-        .onAppear {
-            guard !reduceMotion else { return }
-            withAnimation(.easeInOut(duration: 14).repeatForever(autoreverses: true)) { drift = true }
-        }
     }
 }
 
@@ -155,7 +141,7 @@ struct GlassCard: ViewModifier {
                 if reduceTransparency {
                     RoundedRectangle(cornerRadius: cornerRadius, style: .continuous).fill(AppTheme.cardSurface)
                 } else {
-                    RoundedRectangle(cornerRadius: cornerRadius, style: .continuous).fill(.regularMaterial)
+                    RoundedRectangle(cornerRadius: cornerRadius, style: .continuous).fill(.thinMaterial)
                 }
             }
             .overlay(

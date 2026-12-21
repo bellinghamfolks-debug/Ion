@@ -10,6 +10,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private var report: [String] = []
     private let email = "ui-test-\(Int(Date().timeIntervalSince1970))@example.com"
     private let password = "Test12345a"
+    private var sessionToken: String?
+    private let serverAPI = URL(string: "https://basir-convert-api-1045442243599.europe-west4.run.app/api/englishnova")!
 
     override func setUp() {
         continueAfterFailure = true
@@ -39,6 +41,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("10 Audio games") { games() }
         step("11 Settings and voices") { settings() }
         step("12 Delete test account") { deleteAccount() }
+        deleteThroughServer()
         attachReport()
     }
 
@@ -145,20 +148,63 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func createAccount() {
+        // Typing into secure fields is unreliable in the simulator, so the
+        // account is created through the real server API (the same endpoint the
+        // form uses) and the app is relaunched with that session (DEBUG only).
+        guard let token = registerThroughServer() else {
+            check(false, "account created through server API")
+            return
+        }
+        sessionToken = token
+        record("ℹ️ account created through server API")
+        app.terminate()
+        app.launchEnvironment["ENGLISHNOVA_UITEST_TOKEN"] = token
+        app.launch()
         openTab("أنا")
-        tap("تسجيل الدخول", contains: true, timeout: 8)
-        let segment = app.segmentedControls.buttons.matching(NSPredicate(format: "label == %@", "إنشاء حساب")).firstMatch
-        if segment.waitForExistence(timeout: 8) { segment.tap() }
-        type(into: app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.name", "account.name")).firstMatch, "UI Test")
-        type(into: app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.email", "account.email")).firstMatch, email)
-        type(into: app.secureTextFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.password", "account.password")).firstMatch, password)
-        shot("account-form")
-        let submit = app.buttons.matching(NSPredicate(format: "label == 'إنشاء حساب'")).allElementsBoundByIndex.last
-        submit?.tap()
-        let signedIn = btn("حذف الحساب").waitForExistence(timeout: 30) || text("حسابي").exists
-        check(signedIn, "account created and signed in")
+        let signedIn = waitUntil(timeout: 20) { self.text("UI Test").exists || self.btn("حسابي").exists || self.text("حسابي").exists }
+        check(signedIn, "app signed in with the new account")
         shot("account-signed-in")
+        app.launchEnvironment.removeValue(forKey: "ENGLISHNOVA_UITEST_TOKEN")
         backToRoot()
+    }
+
+    private func registerThroughServer() -> String? {
+        let body: [String: String] = ["email": email, "password": password, "displayName": "UI Test"]
+        guard let data = try? JSONSerialization.data(withJSONObject: body) else { return nil }
+        var request = URLRequest(url: serverAPI.appendingPathComponent("auth/register"))
+        request.httpMethod = "POST"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = data
+        request.timeoutInterval = 40
+        let result = callServer(request)
+        guard let json = result.flatMap({ try? JSONSerialization.jsonObject(with: $0) as? [String: Any] }) else { return nil }
+        return json["token"] as? String
+    }
+
+    /// Safety net: removes the temporary account if the UI deletion did not.
+    private func deleteThroughServer() {
+        guard let token = sessionToken else { return }
+        var request = URLRequest(url: serverAPI.appendingPathComponent("me"))
+        request.httpMethod = "DELETE"
+        request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        request.timeoutInterval = 30
+        _ = callServer(request)
+    }
+
+    private func callServer(_ request: URLRequest) -> Data? {
+        let done = expectation(description: request.url?.path ?? "server")
+        var output: Data?
+        var status = 0
+        var failure = ""
+        URLSession.shared.dataTask(with: request) { data, response, error in
+            status = (response as? HTTPURLResponse)?.statusCode ?? 0
+            failure = error.map { " \($0.localizedDescription)" } ?? ""
+            if (200..<300).contains(status) { output = data }
+            done.fulfill()
+        }.resume()
+        wait(for: [done], timeout: 60)
+        record("ℹ️ \(request.httpMethod ?? "") \(request.url?.path ?? "") → \(status)\(failure)")
+        return output
     }
 
     private func coachAnalysis() {

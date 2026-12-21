@@ -27,6 +27,7 @@ struct LearningHomeView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Home")
         .navigationTitle(LE("اليوم", "Today"))
         .refreshable { await model.load(container: container) }
         .onAppear {

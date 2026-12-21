@@ -106,6 +106,7 @@ struct VoiceSettingsView: View {
                 }
             }
         }
+        .diagnosticsScreen("VoiceSettings")
         .navigationTitle(LE("الأصوات", "Voices"))
     }
 

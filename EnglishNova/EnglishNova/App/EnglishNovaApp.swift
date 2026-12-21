@@ -4,6 +4,10 @@ import SwiftUI
 struct EnglishNovaApp: App {
     @StateObject private var container = AppContainer.live()
 
+    init() {
+        DiagnosticsCenter.shared.start()
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()

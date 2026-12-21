@@ -154,6 +154,7 @@ struct PracticeHubView: View {
             }
         }
         .searchable(text: $searchText, prompt: LE("ابحث عن تدريب", "Search practice"))
+        .diagnosticsScreen("Practice")
         .navigationTitle(L("التدريب"))
         .task(id: account.isAuthenticated) {
             quota = account.isAuthenticated ? try? await AIStudioService().quota() : nil

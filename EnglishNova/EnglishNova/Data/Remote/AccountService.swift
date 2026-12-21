@@ -8,6 +8,7 @@ final class AccountService: ObservableObject {
     @Published var lastError: String? {
         didSet {
             guard let message = lastError?.trimmingCharacters(in: .whitespacesAndNewlines), !message.isEmpty else { return }
+            DiagnosticsCenter.shared.log("error", "خطأ في الحساب", ["message": message])
             ToastCenter.shared.show(message, style: .error)
         }
     }
@@ -20,6 +21,17 @@ final class AccountService: ObservableObject {
          keychain: KeychainStore = KeychainStore()) {
         self.api = api
         self.keychain = keychain
+        #if DEBUG
+        // Simulator UI tests only: the test runner creates a temporary account
+        // through the server and hands its session here (typing into secure
+        // fields is unreliable in the simulator). Never compiled into release.
+        let env = ProcessInfo.processInfo.environment
+        if let injected = env["ENGLISHNOVA_UITEST_TOKEN"], !injected.isEmpty {
+            try? keychain.setString(injected, for: tokenAccount)
+        } else if env["ENGLISHNOVA_UITEST_SIGNOUT"] == "1" {
+            _ = keychain.delete(tokenAccount)
+        }
+        #endif
         if let token = keychain.string(for: tokenAccount), !token.isEmpty {
             isAuthenticated = true
             Task { await refreshMe() }

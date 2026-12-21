@@ -91,11 +91,22 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
     }
 
     private func speak(_ line: Line) async {
-        let file: URL?
+        var file: URL?
         if NaturalVoicePreferences.isEnabled {
-            file = await NaturalVoiceStore.shared.clip(text: line.text, voice: line.voice, style: line.style)
-        } else {
-            file = nil
+            let store = NaturalVoiceStore.shared
+            file = await store.localFile(text: line.text, voice: line.voice, style: line.style)
+            if file == nil {
+                // Wait at most two seconds for a natural clip; otherwise speak with the
+                // device voice now and let the clip finish downloading for next time.
+                let download = Task { await store.clip(text: line.text, voice: line.voice, style: line.style) }
+                file = await withTaskGroup(of: URL?.self) { group in
+                    group.addTask { await download.value }
+                    group.addTask { try? await Task.sleep(nanoseconds: 2_000_000_000); return nil }
+                    let first = await group.next() ?? nil
+                    group.cancelAll()
+                    return first
+                }
+            }
         }
         await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
             finishLine = continuation

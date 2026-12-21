@@ -33,6 +33,7 @@ struct DailyEpisodeView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("Episode")
         .navigationTitle(LE("حلقتك اليومية", "Daily episode"))
         .onDisappear { narrator.stop() }
     }

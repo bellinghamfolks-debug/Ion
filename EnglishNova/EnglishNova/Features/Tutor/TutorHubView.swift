@@ -42,6 +42,7 @@ struct TutorHubView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
+        .diagnosticsScreen("TutorHub")
         .navigationTitle(LE("المدرّس", "Tutor"))
         .navigationBarTitleDisplayMode(.inline)
     }

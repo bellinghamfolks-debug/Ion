@@ -79,7 +79,19 @@ final class APIClient {
         if let bearerToken { request.setValue("Bearer \(bearerToken)", forHTTPHeaderField: "Authorization") }
         if let body { request.httpBody = try encoder.encode(body) }
 
-        let (data, urlResponse) = try await session.data(for: request)
+        let requestStarted = Date()
+        let data: Data
+        let urlResponse: URLResponse
+        do {
+            (data, urlResponse) = try await session.data(for: request)
+        } catch {
+            DiagnosticsCenter.shared.measure("network", "تعذر الوصول للخادم", started: requestStarted,
+                                             ["path": path, "error": (error as NSError).localizedDescription])
+            throw error
+        }
+        let status = (urlResponse as? HTTPURLResponse)?.statusCode ?? 0
+        DiagnosticsCenter.shared.measure("network", "\(method) \(path)", started: requestStarted,
+                                         ["status": String(status), "bytes": String(data.count)])
         guard data.count <= 10 * 1_024 * 1_024 else { throw APIError.responseTooLarge }
         guard let http = urlResponse as? HTTPURLResponse else { throw APIError.invalidResponse }
         guard (200..<300).contains(http.statusCode) else {

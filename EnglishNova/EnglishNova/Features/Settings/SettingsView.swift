@@ -26,6 +26,7 @@ struct SettingsView: View {
             helpSection
             aboutSection
         }
+        .diagnosticsScreen("Settings")
         .navigationTitle(L("الإعدادات"))
         .task {
             reminderTime = Calendar.current.date(
@@ -281,6 +282,8 @@ struct SettingsView: View {
 
     private var privacySection: some View {
         Section(L("الخصوصية والمعلومات")) {
+            NavigationLink(LE("التحكم في الخصوصية", "Privacy controls")) { PrivacyControlsView() }
+            NavigationLink(LE("التشخيص والدعم", "Diagnostics and support")) { DiagnosticsView() }
             NavigationLink(L("سياسة الخصوصية")) { PrivacyView() }
             NavigationLink(L("شروط الاستخدام")) { TermsOfUseView() }
             NavigationLink(L("بيان الوصولية")) { AccessibilityStatementView() }
@@ -290,7 +293,7 @@ struct SettingsView: View {
 
     private var helpSection: some View {
         Section(L("المساعدة والتواصل")) {
-            Link(destination: URL(string: "https://x.com/abdullahuksu")!) {
+            Link(destination: URL(string: "https://x.com/x1_Abdulla")!) {
                 Label(L("التواصل عبر X"), systemImage: "bubble.left.fill")
             }
             Link(destination: URL(string: "mailto:ubdallahalrashdee@gmail.com")!) {

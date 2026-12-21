@@ -287,7 +287,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     /// The first button with exactly this label (SwiftUI can expose several elements per control).
     private func btn(_ label: String) -> XCUIElement {
-        app.buttons.matching(NSPredicate(format: "label == %@", label)).firstMatch
+        app.buttons.matching(NSPredicate(format: "identifier == %@ OR label == %@", label, label)).firstMatch
     }
 
     private func text(_ label: String) -> XCUIElement {
@@ -320,8 +320,15 @@ final class EnglishNovaFeatureTests: XCTestCase {
         let element = app.descendants(matching: .any).matching(predicate).matching(NSPredicate(format: "elementType IN %@",
             [XCUIElement.ElementType.button.rawValue, XCUIElement.ElementType.cell.rawValue, XCUIElement.ElementType.link.rawValue,
              XCUIElement.ElementType.other.rawValue])).firstMatch
-        if element.waitForExistence(timeout: timeout) {
-            if !element.isHittable { app.swipeUp() }
+        var found = element.waitForExistence(timeout: timeout)
+        // Long lists load lazily: scroll down to look further before giving up.
+        var swipes = 0
+        while (!found || !element.isHittable) && swipes < 6 {
+            app.swipeUp()
+            swipes += 1
+            found = element.waitForExistence(timeout: 1.5)
+        }
+        if found {
             element.tap()
         } else {
             record("FAIL could not find \(label)")

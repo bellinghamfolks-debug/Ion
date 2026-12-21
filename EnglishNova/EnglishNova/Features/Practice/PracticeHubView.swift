@@ -22,6 +22,17 @@ struct PracticeHubView: View {
 
     private var groups: [PracticeGroup] {
         [
+            PracticeGroup(id: "fun", title: LE("تعلّم بمتعة", "Learn for fun"), entries: [
+                Entry(id: "games", title: LE("ألعاب صوتية", "Audio games"),
+                      detail: LE("ست ألعاب سريعة وتحدٍّ يومي بمكافأة", "Six quick games and a daily challenge with a reward"),
+                      systemImage: "gamecontroller.fill", tint: AppTheme.brand) { AnyView(AudioGamesView()) },
+                Entry(id: "story-adventure", title: LE("قصة تفاعلية", "Interactive story"),
+                      detail: LE("أنت تختار ماذا يحدث، بأصوات طبيعية لكل شخصية", "You choose what happens, with a natural voice for every character"),
+                      systemImage: "theatermasks.fill", tint: AppTheme.accentTeal) { AnyView(StoryAdventureView()) },
+                Entry(id: "daily-episode", title: LE("حلقتك اليومية", "Your daily episode"),
+                      detail: LE("بودكاست قصير من كلماتك وأخطائك كل يوم", "A short daily podcast from your words and mistakes"),
+                      systemImage: "headphones", tint: AppTheme.brandSecondary) { AnyView(DailyEpisodeView()) },
+            ]),
             PracticeGroup(id: "mistakes", title: LE("ابدأ من نقاط ضعفك", "Start with your weak spots"), entries: [
                 Entry(id: "remedial", title: LE("تدرّب على أخطائك", "Practise your mistakes"),
                       detail: LE("أسئلة أخطأت فيها تعود إليك حتى تتقنها", "Items you missed come back until you master them"),

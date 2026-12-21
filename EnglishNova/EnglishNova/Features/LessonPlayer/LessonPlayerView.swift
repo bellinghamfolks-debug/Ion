@@ -33,6 +33,7 @@ struct LessonPlayerView: View {
 
                 ScrollView {
                     VStack(alignment: .leading, spacing: 20) {
+                        if model.suggestsBreak { breakBanner }
                         if model.isRetry { retryBanner }
                         Text(model.current.displayPrompt)
                             .font(.title2.bold())
@@ -99,6 +100,10 @@ struct LessonPlayerView: View {
                 LessonDuration.record(lesson: model.lesson, seconds: Date().timeIntervalSince(model.startedAt))
             }
         }
+        .task(id: "stall-\(model.currentIndex)") {
+            try? await Task.sleep(nanoseconds: 150_000_000_000)
+            if !Task.isCancelled, model.phase == .lesson { model.noteStall() }
+        }
         .task(id: model.currentIndex) {
             if model.phase == .lesson, model.isFirstRetryStep {
                 AccessibilityNotification.Announcement(LE("جولة التصحيح: أعد الأسئلة التي أخطأت فيها.", "Correction round: try the items you missed again.")).post()
@@ -107,6 +112,23 @@ struct LessonPlayerView: View {
             if let speech = model.current.speechText ?? model.current.promptEn, !speech.isEmpty {
                 container.textToSpeech.speak(speech)
             }
+        }
+    }
+
+    private var breakBanner: some View {
+        InfoCard(title: LE("وقت لتغيير الإيقاع؟", "Time for a change of pace?"), systemImage: "cup.and.saucer.fill",
+                 tint: AppTheme.accentTeal) {
+            Text(LE("يبدو أنك متعب أو تحتاج شيئًا مختلفًا. العب لعبة سريعة لدقيقتين ثم عد إلى الدرس من حيث توقفت.",
+                    "You might be tired or need something different. Play a two-minute game, then come back to the lesson where you left off."))
+            NavigationLink {
+                AudioGameView(kind: .catcher)
+            } label: {
+                Label(LE("لعبة سريعة", "A quick game"), systemImage: "gamecontroller.fill")
+            }
+            Button(LE("أكمل الدرس", "Keep going")) { model.suggestsBreak = false }
+        }
+        .onAppear {
+            AccessibilityNotification.Announcement(LE("اقتراح: خذ استراحة قصيرة بلعبة", "Suggestion: take a short game break")).post()
         }
     }
 

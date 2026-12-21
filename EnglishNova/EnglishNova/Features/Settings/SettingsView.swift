@@ -2,6 +2,7 @@ import SwiftUI
 
 struct SettingsView: View {
     @EnvironmentObject private var settings: AppSettings
+    @AppStorage(ArabicInstructionCopy.preferenceKey) private var arabicInstructions = false
     @EnvironmentObject private var session: UserSession
     @EnvironmentObject private var reminderService: StudyReminderService
     @EnvironmentObject private var account: AccountService
@@ -178,6 +179,9 @@ struct SettingsView: View {
             }
 
             Toggle(L("شغّل نموذج الدرس تلقائيًا"), isOn: $settings.autoPlayLessonAudio)
+            Toggle(LE("التعليمات بالعربية دائمًا", "Always show instructions in Arabic"), isOn: $arabicInstructions)
+                .accessibilityHint(LE("من المستوى A2 تصبح تعليمات الدروس بالإنجليزية تدريجيًا. فعّل هذا لتبقى بالعربية.",
+                                      "From A2, lesson instructions gradually move to English. Turn this on to keep them in Arabic."))
             Toggle(L("اقرأ سؤال المحادثة تلقائيًا"), isOn: $settings.autoSpeakCoachPrompts)
             Toggle(L("أظهر شرح المحادثة بالعربية"), isOn: $settings.showArabicCoachHints)
             Toggle(L("أظهر نص الاستماع بعد الإجابة"), isOn: $settings.revealListeningTranscriptAfterAnswer)

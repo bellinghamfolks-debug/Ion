@@ -15,7 +15,12 @@ final class LessonPlayerViewModel: ObservableObject {
 
     let lesson: Lesson
     @Published private(set) var steps: [Step]
-    @Published var currentIndex = 0
+    @Published var currentIndex = 0 { didSet { shownAt = Date() } }
+    /// Boredom or fatigue detected: answers became quick and wrong, or the learner stalled.
+    @Published var suggestsBreak = false
+    private var shownAt = Date()
+    private var quickWrongStreak = 0
+    private var breakOffered = false
     @Published var selectedAnswer = ""
     @Published var arrangedTokens: [String] = []
     @Published var correctCount = 0
@@ -73,6 +78,7 @@ final class LessonPlayerViewModel: ObservableObject {
         let value = response ?? selectedAnswer
         if current.type.isGraded {
             lastWasCorrect = current.isCorrect(value)
+            noteAnswerPace(correct: lastWasCorrect)
             if isRetry {
                 if lastWasCorrect { recoveredIDs.insert(current.id) }
             } else {
@@ -97,6 +103,24 @@ final class LessonPlayerViewModel: ObservableObject {
             lastWasCorrect = true
         }
         answered = true
+    }
+
+    /// Three quick wrong answers in a row usually mean guessing out of boredom or tiredness.
+    private func noteAnswerPace(correct: Bool) {
+        let seconds = Date().timeIntervalSince(shownAt)
+        quickWrongStreak = (!correct && seconds < 2.5) ? quickWrongStreak + 1 : 0
+        if quickWrongStreak >= 3 { offerBreak() }
+    }
+
+    /// Called when the learner has stayed on one item for a long time.
+    func noteStall() {
+        if !answered { offerBreak() }
+    }
+
+    private func offerBreak() {
+        guard !breakOffered else { return }
+        breakOffered = true
+        suggestsBreak = true
     }
 
     func submitArranged() { submit(response: arrangedTokens.joined(separator: " ")) }

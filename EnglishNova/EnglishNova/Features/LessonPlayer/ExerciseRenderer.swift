@@ -37,7 +37,7 @@ struct ExerciseRenderer: View {
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
-                .accessibilityHint(L(exercise.accessibilityHint))
+                .accessibilityHint(exercise.displayHint)
 
         case .arrangeWords:
             ArrangeWordsView(tokens: exercise.tokens ?? [], arranged: $arrangedTokens)
@@ -81,7 +81,7 @@ struct ExerciseRenderer: View {
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
-                .accessibilityHint(exercise.accessibilityHint)
+                .accessibilityHint(exercise.displayHint)
             }
 
         case .trueFalse:
@@ -299,10 +299,14 @@ private struct SpeakExerciseView: View {
 extension Exercise {
     /// Curriculum copy goes through `L()`; synthesized copy is already localized.
     func display(_ text: String) -> String {
-        isSynthesized ? text : L(text)
+        if isSynthesized { return text }
+        if ArabicInstructionCopy.isEnabled, let arabic = ArabicInstructionCopy.arabic(for: text) { return arabic }
+        return L(text)
     }
 
     var displayPrompt: String { display(promptAr) }
+
+    var displayHint: String { display(accessibilityHint) }
 
     /// The correct answer as a learner should read it.
     var displayAnswer: String {

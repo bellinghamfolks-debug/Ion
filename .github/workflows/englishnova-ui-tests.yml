@@ -10,6 +10,9 @@ on:
       - "EnglishNova/**"
       - ".github/workflows/englishnova-ui-tests.yml"
 
+permissions:
+  contents: write
+
 concurrency:
   group: englishnova-ui-${{ github.ref }}
   cancel-in-progress: true
@@ -69,6 +72,40 @@ jobs:
           xcrun xcresulttool export attachments --path ui.xcresult --output-path ui-attachments || true
           grep "\[feature-test\]" ui-test.log > ui-attachments/steps.txt || true
           ls ui-attachments | head -100
+      - name: Publish small screenshots to the results branch
+        if: always()
+        working-directory: .
+        run: |
+          set -e
+          OUT="$RUNNER_TEMP/results"; mkdir -p "$OUT"
+          python3 - "$OUT" <<'PY'
+          import json, shutil, subprocess, sys
+          from pathlib import Path
+          out = Path(sys.argv[1]); src = Path("EnglishNova/ui-attachments")
+          manifest = src / "manifest.json"
+          entries = json.loads(manifest.read_text()) if manifest.exists() else []
+          n = 0
+          for test in entries:
+              for a in test.get("attachments", []):
+                  f = src / a.get("exportedFileName", "")
+                  name = a.get("suggestedHumanReadableName", f.name)
+                  if not f.exists():
+                      continue
+                  n += 1
+                  if f.suffix.lower() in {".png", ".jpg", ".jpeg"}:
+                      target = out / f"{n:03d}-{Path(name).stem}.jpg"
+                      subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "45", "-Z", "900", str(f), "--out", str(target)], check=False, capture_output=True)
+                  else:
+                      shutil.copy(f, out / f"{n:03d}-{Path(name).name}")
+          print("attachments", n)
+          PY
+          cp EnglishNova/ui-attachments/steps.txt "$OUT/" 2>/dev/null || true
+          grep -E "error:|Test Case" EnglishNova/ui-test.log > "$OUT/errors.txt" 2>/dev/null || true
+          cd "$OUT"
+          git init -q
+          git config user.name "ui-results"; git config user.email "ui-results@users.noreply.github.com"
+          git add -A && git commit -qm "EnglishNova feature walk-through results ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/ui-results/englishnova
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4

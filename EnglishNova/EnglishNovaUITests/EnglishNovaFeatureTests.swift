@@ -16,7 +16,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
         addUIInterruptionMonitor(withDescription: "System alerts") { alert in
             for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
-                if alert.buttons[title].exists { alert.buttons[title].tap(); return true }
+                if alert.buttons[title].firstMatch.exists { alert.buttons[title].firstMatch.tap(); return true }
             }
             alert.buttons.element(boundBy: alert.buttons.count - 1).tap()
             return true
@@ -52,14 +52,14 @@ final class EnglishNovaFeatureTests: XCTestCase {
         dismissSystemAlerts()
         sleep(2)
         // The first lesson may open straight away: leave it for the lesson step.
-        if app.buttons["إغلاق"].exists { app.buttons["إغلاق"].tap() }
+        if btn("إغلاق").exists { btn("إغلاق").tap() }
         backToRoot()
         shot("after-onboarding")
     }
 
     private func visitTabs() {
         for tab in ["اليوم", "المسار", "المدرّس", "التدريب", "أنا"] {
-            let button = app.tabBars.buttons[tab]
+            let button = app.tabBars.buttons.matching(NSPredicate(format: "label == %@", tab)).firstMatch
             check(button.waitForExistence(timeout: 10), "tab \(tab) exists")
             button.tap()
             sleep(1)
@@ -75,10 +75,10 @@ final class EnglishNovaFeatureTests: XCTestCase {
         var stalls = 0
         var last = ""
         for round in 0..<120 {
-            if app.buttons["حفظ النتيجة وإنهاء الدرس"].exists || app.buttons["حفظ المحاولة وإنهاء الدرس"].exists { break }
+            if btn("حفظ النتيجة وإنهاء الدرس").exists || btn("حفظ المحاولة وإنهاء الدرس").exists { break }
             answerCurrentItem()
-            if app.buttons["تحقق"].exists && app.buttons["تحقق"].isEnabled { app.buttons["تحقق"].tap() }
-            if app.buttons["التالي"].waitForExistence(timeout: 2) { app.buttons["التالي"].tap() }
+            if btn("تحقق").exists && btn("تحقق").isEnabled { btn("تحقق").tap() }
+            if btn("التالي").waitForExistence(timeout: 2) { btn("التالي").tap() }
             let now = app.staticTexts.allElementsBoundByIndex.prefix(4).map(\.label).joined(separator: "|")
             stalls = now == last ? stalls + 1 : 0
             last = now
@@ -90,14 +90,14 @@ final class EnglishNovaFeatureTests: XCTestCase {
             }
         }
         shot("lesson-result")
-        check(app.staticTexts["درجة الإتقان"].exists || app.otherElements["درجة الإتقان"].exists ||
-              app.buttons["حفظ النتيجة وإنهاء الدرس"].exists || app.buttons["حفظ المحاولة وإنهاء الدرس"].exists,
+        check(text("درجة الإتقان").exists || app.otherElements.matching(NSPredicate(format: "label CONTAINS %@", "درجة الإتقان")).firstMatch.exists ||
+              btn("حفظ النتيجة وإنهاء الدرس").exists || btn("حفظ المحاولة وإنهاء الدرس").exists,
               "lesson reached its result")
-        let coach = app.staticTexts["رسالة من مدرّبك"]
+        let coach = text("رسالة من مدرّبك")
         check(coach.waitForExistence(timeout: 10), "coach card shown")
         if expectCoach {
             // The tip is written by the server: wait for it.
-            let waited = waitUntil(timeout: 60) { !self.app.staticTexts["مدرّبك يكتب لك ملاحظة عن هذا الدرس…"].exists }
+            let waited = waitUntil(timeout: 60) { !self.text("مدرّبك يكتب لك ملاحظة عن هذا الدرس…").exists }
             check(waited, "coach tip arrived")
             shot("lesson-coach-tip")
         }
@@ -110,24 +110,24 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func answerCurrentItem() {
-        if app.buttons["lesson.speakType"].exists { app.buttons["lesson.speakType"].tap() }
-        let field = app.textFields["lesson.answer"].exists ? app.textFields["lesson.answer"] : app.textViews["lesson.answer"]
+        if btn("lesson.speakType").exists { btn("lesson.speakType").tap() }
+        let field = app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "lesson.answer", "lesson.answer")).firstMatch.exists ? app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "lesson.answer", "lesson.answer")).firstMatch : app.textViews.matching(NSPredicate(format: "identifier == %@ OR label == %@", "lesson.answer", "lesson.answer")).firstMatch
         if field.exists && (field.value as? String ?? "").isEmpty || field.exists && (field.value as? String) == field.placeholderValue {
             field.tap()
             field.typeText("hello")
-            if app.keyboards.buttons["Return"].exists { app.keyboards.buttons["Return"].tap() }
+            if app.keyboards.buttons.matching(NSPredicate(format: "label IN %@", ["Return", "return", "رجوع", "إدخال"])).firstMatch.exists { app.keyboards.buttons.matching(NSPredicate(format: "label IN %@", ["Return", "return", "رجوع", "إدخال"])).firstMatch.tap() }
         }
         let choice = app.buttons.matching(identifier: "lesson.choice").firstMatch
-        if choice.exists && !(app.buttons["تحقق"].exists && app.buttons["تحقق"].isEnabled) { choice.tap() }
+        if choice.exists && !(btn("تحقق").exists && btn("تحقق").isEnabled) { choice.tap() }
         let tokens = app.buttons.matching(identifier: "lesson.token")
-        if tokens.count > 0 && !(app.buttons["تحقق"].isEnabled) {
+        if tokens.count > 0 && !(btn("تحقق").isEnabled) {
             for index in 0..<tokens.count {
                 let token = tokens.element(boundBy: index)
                 if token.isEnabled { token.tap() }
             }
         }
         let menus = app.buttons.matching(identifier: "lesson.pairMenu")
-        if menus.count > 0 && !(app.buttons["تحقق"].isEnabled) {
+        if menus.count > 0 && !(btn("تحقق").isEnabled) {
             for index in 0..<menus.count {
                 menus.element(boundBy: index).tap()
                 sleep(1)
@@ -136,7 +136,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
                 sleep(1)
             }
         }
-        for title in ["صح", "خطأ"] where app.buttons[title].exists && !(app.buttons["تحقق"].isEnabled) {
+        for title in ["صح", "خطأ"] where app.buttons[title].exists && !(btn("تحقق").isEnabled) {
             app.buttons[title].tap()
             break
         }
@@ -145,15 +145,15 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private func createAccount() {
         openTab("أنا")
         tap("تسجيل الدخول", timeout: 8)
-        let segment = app.segmentedControls.buttons["إنشاء حساب"]
+        let segment = app.segmentedControls.buttons.matching(NSPredicate(format: "label == %@", "إنشاء حساب")).firstMatch
         if segment.waitForExistence(timeout: 8) { segment.tap() }
-        type(into: app.textFields["account.name"], "UI Test")
-        type(into: app.textFields["account.email"], email)
-        type(into: app.secureTextFields["account.password"], password)
+        type(into: app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.name", "account.name")).firstMatch, "UI Test")
+        type(into: app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.email", "account.email")).firstMatch, email)
+        type(into: app.secureTextFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "account.password", "account.password")).firstMatch, password)
         shot("account-form")
         let submit = app.buttons.matching(NSPredicate(format: "label == 'إنشاء حساب'")).allElementsBoundByIndex.last
         submit?.tap()
-        let signedIn = app.buttons["حذف الحساب"].waitForExistence(timeout: 30) || app.staticTexts["حسابي"].exists
+        let signedIn = btn("حذف الحساب").waitForExistence(timeout: 30) || text("حسابي").exists
         check(signedIn, "account created and signed in")
         shot("account-signed-in")
         backToRoot()
@@ -163,9 +163,9 @@ final class EnglishNovaFeatureTests: XCTestCase {
         openTab("المدرّس")
         tap("تحليل مدرّبك وخطة أسبوعك", contains: true)
         let done = waitUntil(timeout: 90) {
-            self.app.staticTexts["أين أنت الآن"].exists || self.app.staticTexts["تعذّر التحليل الآن"].exists
+            self.text("أين أنت الآن").exists || self.text("تعذّر التحليل الآن").exists
         }
-        check(done && app.staticTexts["أين أنت الآن"].exists, "coach analysis written")
+        check(done && text("أين أنت الآن").exists, "coach analysis written")
         shot("coach-analysis")
         backToRoot()
     }
@@ -179,12 +179,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
         check(tutorSpoke.waitForExistence(timeout: 60), "tutor greeted (transcript arrived)")
         var heardSpeaking = false
         _ = waitUntil(timeout: 25) {
-            if self.app.staticTexts["المدرّس يتحدث"].exists { heardSpeaking = true }
+            if self.text("المدرّس يتحدث").exists { heardSpeaking = true }
             return heardSpeaking
         }
         check(heardSpeaking, "tutor's voice played (state became speaking)")
         shot("call-live")
-        let field = app.textFields["اكتب رسالة للمدرّس"]
+        let field = app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "اكتب رسالة للمدرّس", "اكتب رسالة للمدرّس")).firstMatch
         if field.waitForExistence(timeout: 5) {
             field.tap()
             field.typeText("Hello! Yesterday I go to the market.")
@@ -196,8 +196,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         shot("call-after-message")
         tap("إنهاء المكالمة")
-        check(app.staticTexts["انتهت المكالمة"].waitForExistence(timeout: 40), "call ended cleanly")
-        _ = app.staticTexts["ملخّص المكالمة"].waitForExistence(timeout: 30)
+        check(text("انتهت المكالمة").waitForExistence(timeout: 40), "call ended cleanly")
+        _ = text("ملخّص المكالمة").waitForExistence(timeout: 30)
         shot("call-summary")
         backToRoot()
     }
@@ -206,7 +206,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         openTab("التدريب")
         tap("حلقتك اليومية", contains: true)
         tap("حضّر حلقة اليوم", timeout: 8)
-        let quiz = app.staticTexts["اختبار سريع"]
+        let quiz = text("اختبار سريع")
         check(quiz.waitForExistence(timeout: 120), "episode written with a quiz")
         shot("episode")
         let choice = app.buttons.matching(identifier: "episode.choice").firstMatch
@@ -222,7 +222,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         check(choice.waitForExistence(timeout: 90), "first scene with choices")
         shot("story-scene-1")
         choice.tap()
-        check(app.staticTexts["المشهد 2"].waitForExistence(timeout: 90), "second scene after a choice")
+        check(text("المشهد 2").waitForExistence(timeout: 90), "second scene after a choice")
         shot("story-scene-2")
         backToRoot()
     }
@@ -242,11 +242,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
                     for index in 0..<choices.count {
                         let choice = choices.element(boundBy: index)
                         if choice.exists && choice.isEnabled { choice.tap() }
-                        if app.buttons["الجولة التالية"].exists || app.buttons["النتيجة"].exists { break }
+                        if btn("الجولة التالية").exists || btn("النتيجة").exists { break }
                     }
                 }
-                if app.buttons["الجولة التالية"].waitForExistence(timeout: 12) { app.buttons["الجولة التالية"].tap() }
-                else if app.buttons["النتيجة"].exists { app.buttons["النتيجة"].tap() }
+                if btn("الجولة التالية").waitForExistence(timeout: 12) { btn("الجولة التالية").tap() }
+                else if btn("النتيجة").exists { btn("النتيجة").tap() }
             }
             check(finished, "game \(title) played to the end")
             shot("game-\(title)")
@@ -257,12 +257,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private func settings() {
         openTab("أنا")
         tap("الإعدادات", contains: true)
-        let arabic = app.switches["التعليمات بالعربية دائمًا"]
+        let arabic = app.switches.matching(NSPredicate(format: "identifier == %@ OR label == %@", "التعليمات بالعربية دائمًا", "التعليمات بالعربية دائمًا")).firstMatch
         if arabic.waitForExistence(timeout: 8) { arabic.tap(); arabic.tap() }
         check(arabic.exists, "Arabic instructions option exists")
         let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS 'الصوت'")).firstMatch
         if voices.exists { voices.tap() }
-        let sample = app.buttons["استمع إلى عيّنة"]
+        let sample = btn("استمع إلى عيّنة")
         check(sample.waitForExistence(timeout: 8), "natural voice settings shown")
         sample.tap()
         sleep(4)
@@ -276,12 +276,21 @@ final class EnglishNovaFeatureTests: XCTestCase {
         tap("حذف الحساب", timeout: 8)
         let confirm = app.buttons.matching(NSPredicate(format: "label == 'حذف الحساب'")).allElementsBoundByIndex.last
         confirm?.tap()
-        check(app.staticTexts["تسجيل الدخول"].waitForExistence(timeout: 20) || app.buttons["تسجيل الدخول"].exists,
+        check(text("تسجيل الدخول").waitForExistence(timeout: 20) || btn("تسجيل الدخول").exists,
               "test account deleted")
         shot("account-deleted")
     }
 
     // MARK: - Helpers
+
+    /// The first button with exactly this label (SwiftUI can expose several elements per control).
+    private func btn(_ label: String) -> XCUIElement {
+        app.buttons.matching(NSPredicate(format: "label == %@", label)).firstMatch
+    }
+
+    private func text(_ label: String) -> XCUIElement {
+        app.staticTexts.matching(NSPredicate(format: "label == %@", label)).firstMatch
+    }
 
     private func step(_ name: String, _ body: () -> Void) {
         XCTContext.runActivity(named: name) { _ in
@@ -327,7 +336,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func openTab(_ title: String) {
         backToRoot()
-        let tab = app.tabBars.buttons[title]
+        let tab = app.tabBars.buttons.matching(NSPredicate(format: "label == %@", title)).firstMatch
         if tab.waitForExistence(timeout: 8) { tab.tap() }
         // Tap twice to pop to the root of that tab.
         tab.tap()
@@ -348,8 +357,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
         for _ in 0..<3 {
             let alert = springboard.alerts.firstMatch
             guard alert.waitForExistence(timeout: 3) else { break }
-            for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK"] where alert.buttons[title].exists {
-                alert.buttons[title].tap()
+            for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK"] where alert.buttons[title].firstMatch.exists {
+                alert.buttons[title].firstMatch.tap()
                 break
             }
             if alert.exists { alert.buttons.element(boundBy: alert.buttons.count - 1).tap() }

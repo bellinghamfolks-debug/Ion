@@ -351,6 +351,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func backToRoot() {
+        // Close any sheet or alert first (explanations, confirmations).
+        for title in ["إغلاق", "أكمل الدرس", "إلغاء"] {
+            let button = app.buttons.matching(NSPredicate(format: "label == %@", title)).firstMatch
+            if button.exists && button.isHittable { button.tap(); sleep(1) }
+        }
         for _ in 0..<6 {
             let back = app.navigationBars.buttons.element(boundBy: 0)
             guard back.exists, back.isHittable, !back.label.isEmpty else { break }

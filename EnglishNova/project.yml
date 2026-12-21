@@ -40,6 +40,9 @@ targets:
       - path: EnglishNova/Resources/LocalizationData
         type: folder
         buildPhase: resources
+      - path: EnglishNova/Resources/Sounds
+        type: folder
+        buildPhase: resources
       - path: EnglishNova/Localization
         buildPhase: resources
     settings:

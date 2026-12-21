@@ -192,8 +192,16 @@ final class FeedbackSoundEngine {
         return makePlayer(for: cue)?.play() ?? false
     }
 
+    /// The designed tones shipped with the app (Scripts/make_feedback_tones.py); the
+    /// synthesized ones below remain only as a fallback.
+    private func bundledURL(for cue: Cue) -> URL? {
+        Bundle.main.url(forResource: cue.rawValue, withExtension: "wav", subdirectory: "Sounds")
+            ?? Bundle.main.url(forResource: cue.rawValue, withExtension: "wav")
+    }
+
     private func makePlayer(for cue: Cue) -> AVAudioPlayer? {
-        guard let url = try? soundURL(for: cue), let player = try? AVAudioPlayer(contentsOf: url) else { return nil }
+        guard let url = bundledURL(for: cue) ?? (try? soundURL(for: cue)),
+              let player = try? AVAudioPlayer(contentsOf: url) else { return nil }
         player.volume = 1
         player.prepareToPlay()
         players[cue] = player
@@ -220,7 +228,7 @@ final class FeedbackSoundEngine {
         if let existing = soundIDs[cue] { return existing }
 
         do {
-            let url = try soundURL(for: cue)
+            let url = try bundledURL(for: cue) ?? soundURL(for: cue)
             var soundID: SystemSoundID = 0
             guard AudioServicesCreateSystemSoundID(url as CFURL, &soundID) == kAudioServicesNoError else {
                 return nil

@@ -7,6 +7,8 @@ struct LessonPlayerView: View {
     @Environment(\.dismiss) private var dismiss
     @StateObject private var model: LessonPlayerViewModel
     @State private var showExitConfirm = false
+    /// The lesson is saved as soon as its result appears, so leaving with Back never loses it.
+    @State private var resultSaved = false
     @State private var explainConcept: ExplainConcept?
 
     private struct ExplainConcept: Identifiable {
@@ -49,6 +51,7 @@ struct LessonPlayerView: View {
                 actionButton
             } else {
                 result
+                    .task { await saveResult() }
             }
         }
         .screenBackground()
@@ -239,6 +242,22 @@ struct LessonPlayerView: View {
     private var assessment: LessonAssessment { model.assessment }
     private var scorePercent: Int { assessment.percent }
 
+    private func saveResult() async {
+        guard !resultSaved else { return }
+        resultSaved = true
+        let multiplier = assessment.passed ? 1.0 : 0.25
+        let earned = Int(Double(model.lesson.points) * model.score * multiplier)
+        await container.progressRepository.recordLesson(
+            lessonID: model.lesson.id,
+            score: model.score,
+            passed: assessment.passed,
+            points: earned,
+            minutes: model.elapsedMinutes
+        )
+        await session.award(points: earned)
+        if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+    }
+
     private var result: some View {
         ScrollView {
             VStack(spacing: 20) {
@@ -307,17 +326,7 @@ struct LessonPlayerView: View {
                 PrimaryButton(title: assessment.passed ? L("حفظ النتيجة وإنهاء الدرس") : LE("حفظ المحاولة وإنهاء الدرس", "Save attempt and finish"),
                               systemImage: assessment.passed ? "checkmark.circle.fill" : "arrow.clockwise.circle.fill") {
                     Task {
-                        let multiplier = assessment.passed ? 1.0 : 0.25
-                        let earned = Int(Double(model.lesson.points) * model.score * multiplier)
-                        await container.progressRepository.recordLesson(
-                            lessonID: model.lesson.id,
-                            score: model.score,
-                            passed: assessment.passed,
-                            points: earned,
-                            minutes: model.elapsedMinutes
-                        )
-                        await session.award(points: earned)
-                        if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+                        await saveResult()
                         dismiss()
                     }
                 }

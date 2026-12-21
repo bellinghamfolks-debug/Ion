@@ -35,8 +35,8 @@ final class LiveTutorCall: ObservableObject {
     @Published var muted = false
 
     private var socket: URLSessionWebSocketTask?
-    private let engine = AVAudioEngine()
-    private let player = AVAudioPlayerNode()
+    private var engine = AVAudioEngine()
+    private var player = AVAudioPlayerNode()
     private var converter: AVAudioConverter?
     private let micFormat = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: 16_000, channels: 1, interleaved: true)!
     private let tutorFormat = AVAudioFormat(commonFormat: .pcmFormatFloat32, sampleRate: 24_000, channels: 1, interleaved: false)!
@@ -150,6 +150,7 @@ final class LiveTutorCall: ObservableObject {
                 send(["type": "end"])
             }
         case "audio":
+            stats["audioChunks", default: 0] += 1
             if let base64 = message["data"] as? String, let pcm = Data(base64Encoded: base64) { play(pcm) }
         case "transcript":
             let fromTutor = (message["role"] as? String) == "tutor"
@@ -213,6 +214,16 @@ final class LiveTutorCall: ObservableObject {
 
     private var holdsAudio = false
     private var interruptionToken: UUID?
+    private var configObserver: NSObjectProtocol?
+    private var watchdog: Timer?
+    private var voiceProcessing = true
+    private var heldPlayback: [Data] = []
+    private var lastMicBuffer = Date()
+    private var restarting = false
+    private var silentRestarts = 0
+    /// What really happened during the call, sent to the server for diagnosis.
+    private var stats: [String: Int] = ["micBuffers": 0, "sentBytes": 0, "audioChunks": 0, "playedChunks": 0,
+                                        "restarts": 0, "startFailures": 0, "noVoiceProcessing": 0]
 
     private func startAudio() throws {
         guard AudioCenter.shared.begin(.call) else { throw CocoaError(.featureUnsupported) }
@@ -226,27 +237,114 @@ final class LiveTutorCall: ObservableObject {
                 self.hangUp()
             }
         }
+        do {
+            try buildAndStartEngine(voiceProcessing: true)
+        } catch {
+            // Some routes refuse echo cancellation: carry on without it rather than fail the call.
+            stats["noVoiceProcessing", default: 0] += 1
+            try buildAndStartEngine(voiceProcessing: false)
+        }
+        lastMicBuffer = Date()
+        watchdog?.invalidate()
+        watchdog = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
+            Task { @MainActor in self?.checkAudio() }
+        }
+    }
 
+    /// A fresh engine with the microphone tap and the tutor's player, started.
+    private func buildAndStartEngine(voiceProcessing: Bool) throws {
+        tearDownEngine()
+        engine = AVAudioEngine()
+        player = AVAudioPlayerNode()
+        self.voiceProcessing = voiceProcessing
         let input = engine.inputNode
-        // Echo cancellation, so the tutor does not hear itself through the speaker.
-        try? input.setVoiceProcessingEnabled(true)
+        if voiceProcessing {
+            // Echo cancellation, so the tutor does not hear itself through the speaker.
+            try input.setVoiceProcessingEnabled(true)
+        }
         let inputFormat = input.outputFormat(forBus: 0)
+        guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw CocoaError(.featureUnsupported) }
         converter = AVAudioConverter(from: inputFormat, to: micFormat)
-
-        if player.engine == nil { engine.attach(player) }
+        engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: tutorFormat)
         input.installTap(onBus: 0, bufferSize: 2048, format: inputFormat) { [weak self] buffer, _ in
             Task { @MainActor in self?.capture(buffer) }
         }
+        configObserver = NotificationCenter.default.addObserver(
+            forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main
+        ) { [weak self] _ in
+            // The route or format changed (speaker, headphones, echo cancellation): iOS stopped the engine.
+            Task { @MainActor in self?.restartEngine() }
+        }
         engine.prepare()
-        try engine.start()
+        do {
+            try engine.start()
+        } catch {
+            stats["startFailures", default: 0] += 1
+            tearDownEngine()
+            throw error
+        }
         player.play()
+        let held = heldPlayback
+        heldPlayback.removeAll()
+        held.forEach(play)
     }
 
-    private func stopAudio() {
+    private func tearDownEngine() {
+        if let configObserver { NotificationCenter.default.removeObserver(configObserver) }
+        configObserver = nil
         engine.inputNode.removeTap(onBus: 0)
         player.stop()
         if engine.isRunning { engine.stop() }
+    }
+
+    private func restartEngine() {
+        guard phase == .live, !restarting else { return }
+        restarting = true
+        defer { restarting = false }
+        stats["restarts", default: 0] += 1
+        _ = AudioCenter.shared.begin(.call)
+        AudioCenter.shared.end()  // keep the hold count balanced; the call still holds its own
+        do {
+            try buildAndStartEngine(voiceProcessing: voiceProcessing)
+        } catch {
+            try? buildAndStartEngine(voiceProcessing: false)
+        }
+        lastMicBuffer = Date()
+    }
+
+    /// Every second: the engine must be running and the microphone delivering sound.
+    private func checkAudio() {
+        guard phase == .live else { return }
+        if !engine.isRunning {
+            restartEngine()
+        } else if !muted && Date().timeIntervalSince(lastMicBuffer) > 3 {
+            silentRestarts += 1
+            restartEngine()
+            if silentRestarts >= 2 {
+                status = LE("لا يصل صوت الميكروفون. تأكد أن الميكروفون غير مغطى، أو جرّب السماعات.",
+                            "The microphone isn't picking up sound. Check it isn't covered, or try earphones.")
+            }
+        } else if Date().timeIntervalSince(lastMicBuffer) < 1 {
+            silentRestarts = 0
+        }
+        if seconds % 5 == 0 { sendStats() }
+    }
+
+    private func sendStats() {
+        var payload: [String: Any] = stats
+        payload["engineRunning"] = engine.isRunning ? 1 : 0
+        payload["voiceProcessing"] = voiceProcessing ? 1 : 0
+        payload["route"] = AVAudioSession.sharedInstance().currentRoute.outputs.first?.portType.rawValue ?? ""
+        send(["type": "stats", "stats": payload])
+    }
+
+    private func stopAudio() {
+        if phase == .live || phase == .ending { sendStats() }
+        watchdog?.invalidate()
+        watchdog = nil
+        tearDownEngine()
+        heldPlayback.removeAll()
         tutorSpeaking = false
         if holdsAudio {
             holdsAudio = false
@@ -255,6 +353,8 @@ final class LiveTutorCall: ObservableObject {
     }
 
     private func capture(_ buffer: AVAudioPCMBuffer) {
+        lastMicBuffer = Date()
+        stats["micBuffers", default: 0] += 1
         guard phase == .live, !muted, let converter else { return }
         let ratio = micFormat.sampleRate / buffer.format.sampleRate
         let capacity = AVAudioFrameCount(Double(buffer.frameLength) * ratio) + 32
@@ -271,6 +371,7 @@ final class LiveTutorCall: ObservableObject {
         pendingAudio.append(Data(bytes: samples[0], count: Int(output.frameLength) * 2))
         // About 100 ms per message.
         if pendingAudio.count >= 3_200 {
+            stats["sentBytes", default: 0] += pendingAudio.count
             send(["type": "audio", "data": pendingAudio.base64EncodedString()])
             pendingAudio.removeAll(keepingCapacity: true)
         }
@@ -278,8 +379,14 @@ final class LiveTutorCall: ObservableObject {
 
     private func play(_ pcm: Data) {
         let frames = pcm.count / 2
-        guard frames > 0, engine.isRunning,
-              let buffer = AVAudioPCMBuffer(pcmFormat: tutorFormat, frameCapacity: AVAudioFrameCount(frames)) else { return }
+        guard frames > 0 else { return }
+        guard engine.isRunning else {
+            // The engine is restarting: keep the tutor's words and play them as soon as it is back.
+            heldPlayback.append(pcm)
+            restartEngine()
+            return
+        }
+        guard let buffer = AVAudioPCMBuffer(pcmFormat: tutorFormat, frameCapacity: AVAudioFrameCount(frames)) else { return }
         buffer.frameLength = AVAudioFrameCount(frames)
         pcm.withUnsafeBytes { raw in
             let source = raw.bindMemory(to: Int16.self)
@@ -287,7 +394,9 @@ final class LiveTutorCall: ObservableObject {
             for index in 0..<frames { target[index] = Float(Int16(littleEndian: source[index])) / 32_768 }
         }
         scheduledBuffers += 1
+        stats["playedChunks", default: 0] += 1
         tutorSpeaking = true
+        if !player.isPlaying { player.play() }
         player.scheduleBuffer(buffer) { [weak self] in
             Task { @MainActor in
                 guard let self else { return }

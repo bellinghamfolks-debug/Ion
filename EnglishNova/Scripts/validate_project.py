@@ -158,15 +158,18 @@ require(not missing_literal_keys,
         "Missing English translations for literal UI keys: " + " | ".join(sorted(missing_literal_keys)[:100]))
 notes.append(f"Bundled English string entries: {len(en_strings)}")
 
-# Google iOS wiring. Actual IDs remain environment values, never source secrets.
-for token in ("GoogleSignIn-iOS", "GoogleSignInSwift", "GoogleSignIn"):
-    require(token in project_yml, f"Google dependency/configuration missing from project.yml: {token}")
-for token in ("$(GOOGLE_IOS_CLIENT_ID)", "$(GOOGLE_SERVER_CLIENT_ID)", "$(GOOGLE_REVERSED_CLIENT_ID)"):
-    require(token in info, f"Google build placeholder missing from Info.plist: {token}")
-app_entry = (APP / "App" / "EnglishNovaApp.swift").read_text(encoding="utf-8")
+# Google sign-in runs through the server: the app carries no Google identifiers
+# and no Google SDK, so nothing has to be injected at build time.
+for token in ("GoogleSignIn", "GOOGLE_IOS_CLIENT_ID", "GOOGLE_SERVER_CLIENT_ID", "GOOGLE_REVERSED_CLIENT_ID"):
+    require(token not in project_yml, f"project.yml still carries Google build wiring: {token}")
+for token in ("GIDClientID", "GIDServerClientID", "GOOGLE_"):
+    require(token not in info, f"Info.plist still carries Google build wiring: {token}")
 account_view = (APP / "Features" / "Account" / "AccountView.swift").read_text(encoding="utf-8")
-require("GIDSignIn.sharedInstance.handle(url)" in app_entry, "Google redirect handling is missing")
-require("idToken" in account_view and "GIDServerClientID" in account_view, "Google ID-token server flow is incomplete")
+web_sign_in = (APP / "Core" / "Networking" / "GoogleWebSignIn.swift").read_text(encoding="utf-8")
+require("GIDSignIn" not in account_view and "googleSignIn.signIn(startURL:" in account_view,
+        "Account screen is not using the server Google sign-in")
+require("ASWebAuthenticationSession" in web_sign_in and "auth/google/start" in web_sign_in,
+        "Server Google sign-in flow is incomplete")
 
 # Production server authentication must fail closed.
 server_auth = (REPO / "server" / "src" / "auth.js").read_text(encoding="utf-8")
@@ -179,11 +182,10 @@ require("GOOGLE_SERVER_CLIENT_ID" in server_config and "JWT_SECRET" in server_co
 
 workflow = (REPO / ".github" / "workflows" / "swift.yml").read_text(encoding="utf-8")
 codemagic = (REPO / "codemagic.yaml").read_text(encoding="utf-8")
-for name in ("GOOGLE_IOS_CLIENT_ID", "GOOGLE_SERVER_CLIENT_ID", "GOOGLE_REVERSED_CLIENT_ID"):
-    require(name in workflow, f"GitHub Actions does not wire {name}")
-    require(name in codemagic, f"Codemagic does not wire {name}")
+for name in ("GOOGLE_IOS_CLIENT_ID", "GOOGLE_REVERSED_CLIENT_ID", "validate_google_config.sh"):
+    require(name not in workflow, f"GitHub Actions still injects Google build values: {name}")
+    require(name not in codemagic, f"Codemagic still injects Google build values: {name}")
 require("validate_project.py" in workflow, "GitHub Actions is not running current project validation")
-require("validate_google_config.sh" in workflow, "Unsigned IPA job is not enforcing Google OAuth configuration")
 require("EnglishNova-source-latest" in workflow, "CI does not publish a source snapshot artifact")
 
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -209,4 +211,4 @@ print(f"- Base curriculum: {len(lessons)} lessons / {len(exercises)} exercises /
 for note in notes:
     print(f"- {note}")
 print(f"- Literal localization keys checked across {len(app_files)} Swift files")
-print("- Google client/server wiring and production auth fail-closed checks present")
+print("- Server Google sign-in (no build-time identifiers) and production auth fail-closed checks present")

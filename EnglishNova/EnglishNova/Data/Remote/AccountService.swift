@@ -44,11 +44,28 @@ final class AccountService: ObservableObject {
         }
     }
 
-    func signInWithGoogle(idToken: String, displayName: String) async -> Bool {
+    /// Google sign-in through the server: the server already verified the
+    /// Google identity and opened a session; fetch the account it belongs to.
+    func signInWithGoogleSession(token: String) async -> Bool {
         await run {
-            let body = GoogleSignInBody(idToken: idToken, displayName: displayName)
-            let response = try await self.api.send(path: "auth/google", method: "POST", body: body, response: AuthResponse.self)
-            try self.persist(response)
+            let response = try await self.api.get(path: "me", response: MeResponse.self, bearerToken: token)
+            try self.persist(AuthResponse(token: token, user: response.user))
+        }
+    }
+
+    /// Turns the server's error code from the Google callback into a message.
+    func reportGoogleFailure(_ code: String) {
+        switch code {
+        case "identity_conflict":
+            lastError = LE("هذا البريد مرتبط بحساب Google آخر.", "This email is linked to a different Google account.")
+        case "expired":
+            lastError = LE("انتهت مهلة تسجيل الدخول. حاول مرة أخرى.", "The sign-in took too long. Please try again.")
+        case "google_not_configured":
+            lastError = LE("تسجيل Google غير مهيأ على الخادم بعد.", "Google Sign-In is not configured on the server yet.")
+        case "database_unavailable":
+            lastError = L("الخدمة غير متاحة الآن. حاول مرة أخرى بعد قليل.")
+        default:
+            lastError = LE("تعذر التحقق من حساب Google. حاول مرة أخرى.", "Google sign-in could not be verified. Please try again.")
         }
     }
 

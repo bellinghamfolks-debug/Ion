@@ -1,13 +1,12 @@
 import SwiftUI
 import PhotosUI
-import GoogleSignIn
-import GoogleSignInSwift
 import UIKit
 
 struct AccountView: View {
     @EnvironmentObject private var account: AccountService
     @EnvironmentObject private var sync: ProgressSyncService
     @StateObject private var avatar = AvatarStore.shared
+    @State private var googleSignIn = GoogleWebSignIn()
 
     @State private var showSignOutConfirm = false
     @State private var showDeleteConfirm = false
@@ -106,7 +105,6 @@ struct AccountView: View {
             .buttonStyle(.bordered)
             .confirmationDialog(L("تسجيل الخروج؟"), isPresented: $showSignOutConfirm, titleVisibility: .visible) {
                 Button(L("تسجيل الخروج"), role: .destructive) {
-                    GIDSignIn.sharedInstance.signOut()
                     account.logout()
                 }
                 Button(L("إلغاء"), role: .cancel) {}
@@ -136,15 +134,20 @@ struct AccountView: View {
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
 
-            GoogleSignInButton {
+            Button {
                 Task { await signInWithGoogle() }
+            } label: {
+                Label(LE("تسجيل الدخول باستخدام Google", "Sign in with Google"), systemImage: "person.badge.key.fill")
+                    .font(.headline)
+                    .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
             }
-            .frame(minHeight: AppTheme.minimumTapHeight)
-            .accessibilityLabel(LE("تسجيل الدخول باستخدام Google", "Sign in with Google"))
+            .buttonStyle(.bordered)
+            .disabled(isWorking)
+            .accessibilityHint(LE("يفتح صفحة Google الرسمية لاختيار حسابك.", "Opens Google's own page to choose your account."))
 
             Text(LE(
-                "يتم التحقق من رمز هوية Google على خادم EnglishNova ثم تُنشأ جلسة التطبيق. لا يعتمد الخادم على معرّف مستخدم غير موثّق من الهاتف.",
-                "Your Google ID token is verified by the EnglishNova server before an app session is created."
+                "تُفتح صفحة Google الرسمية، ثم يتحقق خادم EnglishNova من حسابك وينشئ جلسة التطبيق. لا يرى التطبيق كلمة مرور Google.",
+                "Google's own page opens, then the EnglishNova server verifies your account and opens the app session. The app never sees your Google password."
             ))
             .font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
 
@@ -223,52 +226,19 @@ struct AccountView: View {
 
     @MainActor private func signInWithGoogle() async {
         account.lastError = nil
-        guard let clientID = configuredValue("GIDClientID"), let serverClientID = configuredValue("GIDServerClientID") else {
-            account.lastError = LE(
-                "تسجيل Google مدمج، لكن معرّفات OAuth الخاصة بمشروع EnglishNova لم تُضبط في البناء بعد.",
-                "Google Sign-In is integrated, but this build is missing the EnglishNova OAuth client IDs."
-            )
-            return
-        }
-        guard let presenter = presentingViewController() else {
-            account.lastError = LE("تعذر فتح نافذة Google الآن.", "Google Sign-In could not be presented.")
+        guard let baseURL = ServerEndpoint.currentURL else {
+            account.lastError = LE("تعذر الوصول إلى خادم EnglishNova.", "The EnglishNova server could not be reached.")
             return
         }
         isWorking = true
         defer { isWorking = false }
-        do {
-            GIDSignIn.sharedInstance.configuration = GIDConfiguration(clientID: clientID, serverClientID: serverClientID)
-            let result = try await googleSignIn(presenting: presenter)
-            guard let idToken = result.user.idToken?.tokenString, !idToken.isEmpty else {
-                account.lastError = LE("لم يعُد Google برمز هوية صالح.", "Google did not return a valid ID token.")
-                return
-            }
-            let name = result.user.profile?.name ?? ""
-            if await account.signInWithGoogle(idToken: idToken, displayName: name) { await sync.pull() }
-        } catch {
-            account.lastError = LE("لم يكتمل تسجيل الدخول باستخدام Google.", "Google Sign-In did not complete.")
-        }
-    }
-
-    private func configuredValue(_ key: String) -> String? {
-        guard let value = Bundle.main.object(forInfoDictionaryKey: key) as? String else { return nil }
-        let trimmed = value.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !trimmed.isEmpty, !trimmed.contains("$(") else { return nil }
-        return trimmed
-    }
-
-    private func presentingViewController() -> UIViewController? {
-        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
-        return scenes.flatMap(\.windows).first(where: \.isKeyWindow)?.rootViewController
-    }
-
-    private func googleSignIn(presenting presenter: UIViewController) async throws -> GIDSignInResult {
-        try await withCheckedThrowingContinuation { continuation in
-            GIDSignIn.sharedInstance.signIn(withPresenting: presenter) { result, error in
-                if let error { continuation.resume(throwing: error) }
-                else if let result { continuation.resume(returning: result) }
-                else { continuation.resume(throwing: CancellationError()) }
-            }
+        switch await googleSignIn.signIn(startURL: GoogleWebSignInOutcome.startURL(baseURL: baseURL)) {
+        case .token(let token):
+            if await account.signInWithGoogleSession(token: token) { await sync.pull() }
+        case .cancelled:
+            break
+        case .failed(let code):
+            account.reportGoogleFailure(code)
         }
     }
 

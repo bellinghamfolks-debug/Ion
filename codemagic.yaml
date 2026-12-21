@@ -1,7 +1,6 @@
 # Codemagic CI/CD for EnglishNova 2.0.
 # ENGLISHNOVA_SERVER_URL points the iOS app at the standalone Google Cloud Run backend.
-# Google OAuth is required for the unsigned device build and is imported from
-# the Codemagic application variable group named englishnova_google.
+# Google sign-in runs through the server, so the build needs no Google values.
 
 workflows:
   ios-simulator-build:
@@ -89,8 +88,6 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 30
     environment:
-      groups:
-        - englishnova_google
       xcode: latest
       vars:
         XCODE_PROJECT_DIR: "EnglishNova"
@@ -114,7 +111,7 @@ workflows:
       - name: Install XcodeGen
         script: brew install xcodegen
 
-      - name: Validate cloud and Google configuration
+      - name: Validate cloud configuration
         script: |
           if [[ -n "${ENGLISHNOVA_SERVER_URL:-}" ]]; then
             if [[ "$ENGLISHNOVA_SERVER_URL" != https://* ]]; then
@@ -126,8 +123,6 @@ workflows:
             echo "ENGLISHNOVA_SERVER_URL is not set; the app will use its built-in production fallback."
           fi
 
-          cd "$XCODE_PROJECT_DIR"
-          Scripts/validate_google_config.sh
 
       - name: Audit and validate source
         script: |
@@ -146,11 +141,7 @@ workflows:
           cd "$XCODE_PROJECT_DIR"
           set -o pipefail
 
-          EXTRA_SETTINGS=(
-            "GOOGLE_IOS_CLIENT_ID=$GOOGLE_IOS_CLIENT_ID"
-            "GOOGLE_SERVER_CLIENT_ID=$GOOGLE_SERVER_CLIENT_ID"
-            "GOOGLE_REVERSED_CLIENT_ID=$GOOGLE_REVERSED_CLIENT_ID"
-          )
+          EXTRA_SETTINGS=()
           if [[ -n "${ENGLISHNOVA_SERVER_URL:-}" ]]; then
             EXTRA_SETTINGS+=("ENGLISHNOVA_SERVER_URL=$ENGLISHNOVA_SERVER_URL")
           fi
@@ -178,19 +169,17 @@ workflows:
           python3 "$CM_BUILD_DIR/$XCODE_PROJECT_DIR/Scripts/verify_release_recovery.py" --app "$APP_PATH"
 
           BACKEND=$(/usr/libexec/PlistBuddy -c 'Print :EnglishNovaServerURL' "$APP_PATH/Info.plist" 2>/dev/null || true)
-          CLIENT=$(/usr/libexec/PlistBuddy -c 'Print :GIDClientID' "$APP_PATH/Info.plist" 2>/dev/null || true)
-          SERVER=$(/usr/libexec/PlistBuddy -c 'Print :GIDServerClientID' "$APP_PATH/Info.plist" 2>/dev/null || true)
-          SCHEME=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleURLTypes:0:CFBundleURLSchemes:0' "$APP_PATH/Info.plist" 2>/dev/null || true)
 
           if [[ -n "${ENGLISHNOVA_SERVER_URL:-}" ]]; then
             test "$BACKEND" = "$ENGLISHNOVA_SERVER_URL"
             echo "EnglishNova Cloud backend substitution: PASS"
           fi
 
-          test "$CLIENT" = "$GOOGLE_IOS_CLIENT_ID"
-          test "$SERVER" = "$GOOGLE_SERVER_CLIENT_ID"
-          test "$SCHEME" = "$GOOGLE_REVERSED_CLIENT_ID"
-          echo "Google OAuth substitution: PASS"
+          if /usr/libexec/PlistBuddy -c 'Print :GIDClientID' "$APP_PATH/Info.plist" >/dev/null 2>&1; then
+            echo "Unexpected Google identifier in the app; sign-in must run through the server."
+            exit 1
+          fi
+          echo "Google sign-in through the server: PASS"
 
           rm -rf Payload
           mkdir -p Payload

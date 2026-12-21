@@ -20,22 +20,5 @@
 	<!-- Standalone EnglishNova Google Cloud backend. Injected by Codemagic/Xcode. -->
 	<key>EnglishNovaServerURL</key>
 	<string>$(ENGLISHNOVA_SERVER_URL)</string>
-
-	<!-- Google Sign-In identifiers from the same Google Cloud project. -->
-	<key>GIDClientID</key>
-	<string>$(GOOGLE_IOS_CLIENT_ID)</string>
-	<key>GIDServerClientID</key>
-	<string>$(GOOGLE_SERVER_CLIENT_ID)</string>
-	<key>CFBundleURLTypes</key>
-	<array>
-		<dict>
-			<key>CFBundleTypeRole</key>
-			<string>Editor</string>
-			<key>CFBundleURLSchemes</key>
-			<array>
-				<string>$(GOOGLE_REVERSED_CLIENT_ID)</string>
-			</array>
-		</dict>
-	</array>
 </dict>
 </plist>

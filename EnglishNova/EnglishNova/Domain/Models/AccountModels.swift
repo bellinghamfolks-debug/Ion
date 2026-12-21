@@ -26,11 +26,6 @@ struct LoginBody: Encodable {
     let password: String
 }
 
-struct GoogleSignInBody: Encodable {
-    let idToken: String
-    let displayName: String
-}
-
 struct MeResponse: Decodable {
     let user: AuthUser
 }

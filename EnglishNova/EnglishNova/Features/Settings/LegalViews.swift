@@ -62,7 +62,7 @@ struct PrivacyView: View {
         [
             .init(title: "الحساب", paragraphs: [
                 "إذا أنشأت حسابًا، يحفظ خادم EnglishNova بريدك الإلكتروني واسم العرض ومعرّف الحساب. كلمة المرور لا تُحفظ كنص قابل للقراءة؛ تُخزّن بصيغة تجزئة آمنة باستخدام scrypt مع ملح عشوائي لكل حساب.",
-                "عند تسجيل الدخول باستخدام Google، يرسل التطبيق رمز هوية صادرًا من Google إلى خادم EnglishNova للتحقق من صحة تسجيل الدخول وربطه بحسابك. لا يحفظ EnglishNova كلمة مرور حساب Google، ولا يطلب صلاحيات Google إضافية خارج بيانات الهوية اللازمة لتسجيل الدخول."
+                "عند تسجيل الدخول باستخدام Google، تُفتح صفحة Google الرسمية في نافذة آمنة، ثم يُرسَل رمز هوية صادرًا من Google إلى خادم EnglishNova مباشرة للتحقق من صحة تسجيل الدخول وربطه بحسابك. لا يحفظ EnglishNova كلمة مرور حساب Google، ولا يطلب صلاحيات Google إضافية خارج بيانات الهوية اللازمة لتسجيل الدخول."
             ]),
             .init(title: "تقدّمك في التعلّم", paragraphs: [
                 "عند استخدام المزامنة، يرفع التطبيق نسخة من بيانات تعلّمك إلى حسابك. قد تشمل الدروس والنتائج والنقاط والمراجعات والمفردات والإعدادات وسجل التدريب والأخطاء التعليمية وتقارير النطق المبنية على النص الذي تعرّف إليه النظام.",
@@ -127,7 +127,7 @@ struct PrivacyView: View {
         [
             .init(title: "Account", paragraphs: [
                 "If you create an account, the EnglishNova server stores your email address, display name, and account identifier. Passwords are not stored as readable text; they are hashed using scrypt with a random salt per account.",
-                "When you sign in with Google, the app sends a Google ID token to the EnglishNova server so the server can verify the sign-in and connect it to your account. EnglishNova does not store your Google password or request additional Google permissions beyond the identity data needed for sign-in."
+                "When you sign in with Google, Google's own page opens in a secure window and a Google ID token is sent directly to the EnglishNova server so the server can verify the sign-in and connect it to your account. EnglishNova does not store your Google password or request additional Google permissions beyond the identity data needed for sign-in."
             ]),
             .init(title: "Learning progress", paragraphs: [
                 "When sync is used, the app uploads a copy of your learning data to your account. This can include lessons, scores, points, reviews, vocabulary, settings, practice history, learning mistakes, and text-based pronunciation reports.",

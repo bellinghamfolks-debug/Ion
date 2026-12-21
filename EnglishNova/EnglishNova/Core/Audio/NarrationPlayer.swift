@@ -21,38 +21,13 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
 
     private var lines: [Line] = []
     private var player: AVAudioPlayer?
-    private var synthesizer = AVSpeechSynthesizer()
-    private var holdsAudio = false
+    private let synthesizer = AVSpeechSynthesizer()
     private var finishLine: CheckedContinuation<Void, Never>?
     private var run = UUID()
 
     override init() {
         super.init()
         synthesizer.delegate = self
-        AudioCenter.shared.onInterruption { [weak self] in
-            guard let self, self.isPlaying else { return }
-            self.holdsAudio = false
-            self.pause()
-        }
-        AudioCenter.shared.onReset { [weak self] in
-            guard let self else { return }
-            self.holdsAudio = false
-            self.synthesizer.delegate = nil
-            self.synthesizer = AVSpeechSynthesizer()
-            self.synthesizer.delegate = self
-            self.resumeLine()
-        }
-    }
-
-    private func holdAudio() -> Bool {
-        if !holdsAudio { holdsAudio = AudioCenter.shared.begin(.playback) }
-        return holdsAudio
-    }
-
-    private func releaseAudio() {
-        guard holdsAudio else { return }
-        holdsAudio = false
-        AudioCenter.shared.end()
     }
 
     /// Plays all lines from `start`; returns when finished or stopped.
@@ -62,6 +37,9 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         run = token
         self.lines = lines
         isPlaying = true
+        let session = AVAudioSession.sharedInstance()
+        try? session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        try? session.setActive(true)
         for index in lines.indices where index >= start {
             guard run == token else { return }
             current = index
@@ -79,14 +57,12 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         if run == token {
             isPlaying = false
             current = nil
-            releaseAudio()
         }
     }
 
     /// Plays one line and waits for it to end.
     func say(_ text: String, voice: String = "us-female", style: String = "normal") async {
         await speak(Line(speaker: "", voice: voice, style: style, text: text))
-        if !isPlaying { releaseAudio() }
     }
 
     func pause() {
@@ -94,13 +70,11 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         isPaused = true
         player?.pause()
         synthesizer.pauseSpeaking(at: .word)
-        releaseAudio()  // the learner's own audio may play while paused
     }
 
     func resume() {
         guard isPaused else { return }
         isPaused = false
-        _ = holdAudio()
         player?.play()
         synthesizer.continueSpeaking()
     }
@@ -114,7 +88,6 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         isPlaying = false
         current = nil
         resumeLine()
-        releaseAudio()
     }
 
     private func speak(_ line: Line) async {
@@ -124,7 +97,6 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         } else {
             file = nil
         }
-        guard holdAudio() else { return }
         await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
             finishLine = continuation
             if let file, let audio = try? AVAudioPlayer(contentsOf: file) {

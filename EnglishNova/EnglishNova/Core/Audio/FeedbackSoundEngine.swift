@@ -1,3 +1,4 @@
+import AVFoundation
 import AudioToolbox
 import Foundation
 import UIKit
@@ -129,11 +130,27 @@ final class FeedbackSoundEngine {
     }
 
     private var soundIDs: [Cue: SystemSoundID] = [:]
+    /// Tones are played by the app's own players, not System Sound Services:
+    /// system sounds went silent after another app (e.g. music) took the audio
+    /// and stayed silent until the app was relaunched.
+    private var players: [Cue: AVAudioPlayer] = [:]
     private var lastPlayedAt: [Cue: TimeInterval] = [:]
     private var soundEffectsEnabled = true
     private var hapticsEnabled = true
 
-    private init() {}
+    private init() {
+        let center = NotificationCenter.default
+        // After an interruption or an audio-system reset, prepare the tones afresh.
+        center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { _ in
+            Task { @MainActor in FeedbackSoundEngine.shared.players.removeAll() }
+        }
+        center.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { _ in
+            Task { @MainActor in
+                FeedbackSoundEngine.shared.players.removeAll()
+                FeedbackSoundEngine.shared.soundIDs.removeAll()
+            }
+        }
+    }
 
     func configure(soundEffectsEnabled: Bool, hapticsEnabled: Bool) {
         self.soundEffectsEnabled = soundEffectsEnabled
@@ -143,8 +160,8 @@ final class FeedbackSoundEngine {
 
     func prewarm() {
         guard soundEffectsEnabled else { return }
-        for cue in Cue.allCases {
-            _ = systemSoundID(for: cue)
+        for cue in Cue.allCases where players[cue] == nil {
+            _ = makePlayer(for: cue)
         }
     }
 
@@ -153,12 +170,50 @@ final class FeedbackSoundEngine {
         if let last = lastPlayedAt[cue], now - last < cue.minimumInterval { return }
         lastPlayedAt[cue] = now
 
-        if soundEffectsEnabled, let soundID = systemSoundID(for: cue) {
+        if soundEffectsEnabled && !playTone(cue), let soundID = systemSoundID(for: cue) {
+            // Last resort: the old system-sound path.
             AudioServicesPlaySystemSound(soundID)
         }
         if hapticsEnabled {
             playHaptic(for: cue)
         }
+    }
+
+    /// Plays a tone with the app's own player; true when it started.
+    private func playTone(_ cue: Cue) -> Bool {
+        prepareSession()
+        if let player = players[cue] ?? makePlayer(for: cue) {
+            player.currentTime = 0
+            if player.play() { return true }
+        }
+        // The player went stale (audio was taken by another app): rebuild once and retry.
+        players[cue] = nil
+        prepareSession(force: true)
+        return makePlayer(for: cue)?.play() ?? false
+    }
+
+    private func makePlayer(for cue: Cue) -> AVAudioPlayer? {
+        guard let url = try? soundURL(for: cue), let player = try? AVAudioPlayer(contentsOf: url) else { return nil }
+        player.volume = 1
+        player.prepareToPlay()
+        players[cue] = player
+        return player
+    }
+
+    /// Makes sure the app may play. Speech, the microphone and calls set their
+    /// own session; it is only re-activated. Otherwise the tones use an ambient
+    /// session that mixes with the learner's music (never stops it) and, like
+    /// UI sounds, respects the silent switch.
+    private func prepareSession(force: Bool = false) {
+        let session = AVAudioSession.sharedInstance()
+        if session.category == .playback || session.category == .playAndRecord {
+            try? session.setActive(true)
+            return
+        }
+        if force || session.category != .ambient {
+            try? session.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
+        }
+        try? session.setActive(true)
     }
 
     private func systemSoundID(for cue: Cue) -> SystemSoundID? {

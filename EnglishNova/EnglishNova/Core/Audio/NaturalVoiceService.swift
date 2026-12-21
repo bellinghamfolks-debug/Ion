@@ -17,17 +17,12 @@ actor NaturalVoiceStore {
     init() {
         let caches = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
         folder = caches.appendingPathComponent("NaturalVoice", isDirectory: true)
-        // Voices were renewed (v2): drop clips saved by the earlier version once.
-        if UserDefaults.standard.string(forKey: "naturalVoice.cacheVersion") != "v2" {
-            try? FileManager.default.removeItem(at: folder)
-            UserDefaults.standard.set("v2", forKey: "naturalVoice.cacheVersion")
-        }
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
     }
 
     nonisolated static func key(text: String, voice: String, style: String) -> String {
         let normalized = text.split(whereSeparator: \.isWhitespace).joined(separator: " ")
-        let digest = SHA256.hash(data: Data("v2|\(voice)|\(style)|\(normalized)".utf8))
+        let digest = SHA256.hash(data: Data("v1|\(voice)|\(style)|\(normalized)".utf8))
         return digest.map { String(format: "%02x", $0) }.joined()
     }
 

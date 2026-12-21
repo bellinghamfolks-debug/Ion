@@ -20,16 +20,6 @@ final class SpeechService: ObservableObject {
 
     private var recognizer: SFSpeechRecognizer?
     private let engine = AVAudioEngine()
-    private var holdsAudio = false
-
-    init() {
-        // A song, a call or Siri took the audio: stop listening cleanly.
-        AudioCenter.shared.onInterruption { [weak self] in
-            guard let self, self.holdsAudio else { return }
-            self.holdsAudio = false
-            self.stop()
-        }
-    }
     private var request: SFSpeechAudioBufferRecognitionRequest?
     private var task: SFSpeechRecognitionTask?
     private var startedAt: Date?
@@ -61,10 +51,16 @@ final class SpeechService: ObservableObject {
             return
         }
 
+        let audioSession = AVAudioSession.sharedInstance()
         do {
-            // The shared audio manager owns the session (see AudioCenter).
-            guard AudioCenter.shared.begin(.recording) else { throw CocoaError(.featureUnsupported) }
-            holdsAudio = true
+            // .playAndRecord (not .record) keeps the output path alive so the
+            // tutor's TTS can still be heard while the mic is capturing. .record
+            // tears playback down entirely, which is why the speaker went silent
+            // the moment the mic turned on — even through headphones.
+            try audioSession.setCategory(.playAndRecord,
+                                         mode: .default,
+                                         options: [.duckOthers, .defaultToSpeaker, .allowBluetooth, .allowBluetoothA2DP])
+            try audioSession.setActive(true, options: .notifyOthersOnDeactivation)
             let request = SFSpeechAudioBufferRecognitionRequest()
             request.shouldReportPartialResults = true
             if #available(iOS 16.0, *) {
@@ -113,10 +109,6 @@ final class SpeechService: ObservableObject {
                 }
             }
         } catch {
-            if holdsAudio {
-                holdsAudio = false
-                AudioCenter.shared.end()
-            }
             state = .failed(error.localizedDescription)
             FeedbackSoundEngine.shared.play(.failure)
         }
@@ -144,10 +136,7 @@ final class SpeechService: ObservableObject {
         task?.cancel()
         request = nil
         task = nil
-        if holdsAudio {
-            holdsAudio = false
-            AudioCenter.shared.end()
-        }
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
         if case .failed = state {} else { state = .idle }
         if playFeedback && wasListening {
             FeedbackSoundEngine.shared.play(.recordingStop)

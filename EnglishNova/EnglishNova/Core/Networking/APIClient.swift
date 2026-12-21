@@ -51,16 +51,27 @@ final class APIClient {
                        response: response, bearerToken: bearerToken)
     }
 
+    func get<Response: Decodable>(path: String, query: [String: String], response: Response.Type,
+                                  bearerToken: String? = nil) async throws -> Response {
+        try await send(path: path, method: "GET", body: Optional<EmptyBody>.none,
+                       response: response, bearerToken: bearerToken, query: query)
+    }
+
     func send<Response: Decodable, Body: Encodable>(
         path: String,
         method: String = "GET",
         body: Body? = nil,
         response: Response.Type,
-        bearerToken: String? = nil
+        bearerToken: String? = nil,
+        query: [String: String] = [:]
     ) async throws -> Response {
         guard let baseURL = ServerEndpoint.currentURL ?? configuration.baseURL else { throw APIError.missingBaseURL }
         guard baseURL.scheme?.lowercased() == "https", baseURL.host != nil else { throw APIError.insecureBaseURL }
-        let url = baseURL.appendingPathComponent(path)
+        var url = baseURL.appendingPathComponent(path)
+        if !query.isEmpty, var components = URLComponents(url: url, resolvingAgainstBaseURL: false) {
+            components.queryItems = query.sorted { $0.key < $1.key }.map { URLQueryItem(name: $0.key, value: $0.value) }
+            url = components.url ?? url
+        }
         var request = URLRequest(url: url)
         request.httpMethod = method
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")

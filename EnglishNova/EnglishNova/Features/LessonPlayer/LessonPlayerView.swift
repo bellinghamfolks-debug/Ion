@@ -239,6 +239,20 @@ struct LessonPlayerView: View {
 
                 lessonSummary
 
+                CoachTipCard(lesson: model.lesson, level: container.session.selectedLevel.rawValue, score: model.score,
+                             correct: model.correctCount, total: model.evidence.count,
+                             seconds: Int(Date().timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
+
+                NavigationLink {
+                    LiveTutorCallView(lesson: model.lesson)
+                } label: {
+                    Label(LE("اتصل بمدرّسك وتدرّب على هذا الدرس بالكلام", "Call your tutor and practise this lesson by speaking"),
+                          systemImage: "phone.bubble.fill")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+                }
+                .buttonStyle(.bordered)
+
                 InfoCard(title: L("كيف حُسبت الدرجة؟"), systemImage: "checkmark.seal.fill", tint: AppTheme.brand) {
                     Text(LE(
                         "لا تتساوى كل الأسئلة. الاختيار والاستماع دليل استقبالي، والفراغ والترتيب دليل مضبوط، أما الترجمة والتحدث فلهما وزن أكبر في المستويات المتقدمة.",

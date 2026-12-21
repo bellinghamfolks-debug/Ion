@@ -33,6 +33,14 @@ struct MeView: View {
             }
 
             Section(LE("تقدّمي", "My progress")) {
+                NavigationLink { CoachAnalysisView() } label: {
+                    row(LE("مدرّبك الشخصي", "Your personal coach"), detail: LE("تحليل مكتوب لتقدّمك وخطة أسبوعك", "A written analysis of your progress and your week's plan"),
+                        systemImage: "sparkles", tint: AppTheme.brand)
+                }
+                NavigationLink { LiveTutorCallView() } label: {
+                    row(LE("اتصل بمدرّسك", "Call your tutor"), detail: LE("مكالمة صوتية مباشرة", "A live voice call"),
+                        systemImage: "phone.bubble.fill", tint: AppTheme.accentTeal)
+                }
                 NavigationLink { SkillsDashboardView() } label: {
                     row(LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"),
                         systemImage: "hexagon.fill", tint: AppTheme.brand)

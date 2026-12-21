@@ -26,6 +26,8 @@ final class LessonPlayerViewModel: ObservableObject {
     @Published private(set) var evidence: [LessonExerciseEvidence] = []
     /// Graded items answered wrongly on the first attempt.
     @Published private(set) var missed: [Exercise] = []
+    /// The learner's real wrong answers, for the coach's tip after the lesson.
+    private(set) var coachMistakes: [CoachLessonMistake] = []
     /// Missed items the learner got right in the retry round.
     @Published private(set) var recoveredIDs: Set<String> = []
     @Published private(set) var retryRoundStarted = false
@@ -83,6 +85,11 @@ final class LessonPlayerViewModel: ObservableObject {
                 if !lastWasCorrect {
                     missed.append(current)
                     onMistake?(current, value)
+                    coachMistakes.append(CoachLessonMistake(
+                        type: current.type.rawValue,
+                        prompt: [current.promptAr, current.promptEn ?? ""].filter { !$0.isEmpty }.joined(separator: " | "),
+                        learnerAnswer: value,
+                        correct: current.answer))
                 }
             }
             FeedbackSoundEngine.shared.play(lastWasCorrect ? .correct : .incorrect)

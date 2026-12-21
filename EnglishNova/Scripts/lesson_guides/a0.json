@@ -793,9 +793,9 @@
     "check": {
       "promptEn": "dark blue",
       "choices": [
-        "the shade of blue",
-        "the number of shirts",
-        "the time of day"
+        "وقت اليوم",
+        "درجة اللون الأزرق",
+        "عدد القمصان"
       ],
       "answer": "درجة اللون الأزرق",
       "explanationAr": "dark هنا تصف درجة اللون، لا عدد الأشياء ولا وقتًا من اليوم.",

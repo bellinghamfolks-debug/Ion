@@ -29,6 +29,16 @@ struct LearningInsightsView: View {
                     Text(L("هذه الأرقام تخص تعلّمك على هذا الجهاز، ولا تقارنك بمستخدمين آخرين."))
                         .foregroundStyle(.secondary)
 
+                    NavigationLink {
+                        CoachAnalysisView()
+                    } label: {
+                        Label(LE("اقرأ تحليل مدرّبك الشخصي وخطتك للأسبوع", "Read your coach's analysis and your plan for the week"),
+                              systemImage: "sparkles")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight, alignment: .leading)
+                    }
+                    .buttonStyle(.bordered)
+
                     ForEach(insights.insights) { insight in
                         InfoCard(title: L(insight.titleAr), systemImage: insight.systemImage) {
                             Text(L(insight.valueAr)).font(.title.bold())

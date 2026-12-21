@@ -1148,9 +1148,9 @@
     "check": {
       "promptEn": "A sign says You must not smoke here. What does it mean?",
       "choices": [
-        "Smoking is prohibited here.",
-        "Smoking is optional here.",
-        "Smoking is required here."
+        "Smoking is allowed here.",
+        "You must smoke here.",
+        "Smoking is not allowed here."
       ],
       "answer": "Smoking is not allowed here.",
       "explanationAr": "must not تعبر عن المنع، لا عن حرية الاختيار ولا عن الإلزام بالفعل.",

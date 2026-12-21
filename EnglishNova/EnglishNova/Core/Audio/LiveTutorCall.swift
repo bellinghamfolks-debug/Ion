@@ -211,11 +211,21 @@ final class LiveTutorCall: ObservableObject {
         }
     }
 
+    private var holdsAudio = false
+    private var interruptionToken: UUID?
+
     private func startAudio() throws {
-        let session = AVAudioSession.sharedInstance()
-        try session.setCategory(.playAndRecord, mode: .voiceChat,
-                                options: [.defaultToSpeaker, .allowBluetooth, .allowBluetoothA2DP])
-        try session.setActive(true)
+        guard AudioCenter.shared.begin(.call) else { throw CocoaError(.featureUnsupported) }
+        holdsAudio = true
+        if interruptionToken == nil {
+            // A phone call or another app took the audio: end this call cleanly.
+            interruptionToken = AudioCenter.shared.onInterruption { [weak self] in
+                guard let self, self.phase == .live else { return }
+                self.holdsAudio = false
+                self.status = LE("قُطعت المكالمة لأن تطبيقًا آخر استخدم الصوت.", "The call stopped because another app used the audio.")
+                self.hangUp()
+            }
+        }
 
         let input = engine.inputNode
         // Echo cancellation, so the tutor does not hear itself through the speaker.
@@ -238,7 +248,10 @@ final class LiveTutorCall: ObservableObject {
         player.stop()
         if engine.isRunning { engine.stop() }
         tutorSpeaking = false
-        try? AVAudioSession.sharedInstance().setActive(false, options: [.notifyOthersOnDeactivation])
+        if holdsAudio {
+            holdsAudio = false
+            AudioCenter.shared.end()
+        }
     }
 
     private func capture(_ buffer: AVAudioPCMBuffer) {

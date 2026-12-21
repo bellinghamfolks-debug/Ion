@@ -12,7 +12,7 @@ struct LiveTutorCallView: View {
     @StateObject private var call = LiveTutorCall()
     @State private var mode: CallMode = .free
     @State private var scenario: Scenario = .cafe
-    @State private var tutorVoice: TutorVoice = .kore
+    @State private var tutorVoice: TutorVoice = .laomedeia
     @State private var typed = ""
     @AccessibilityFocusState private var focusStatus: Bool
 
@@ -315,14 +315,15 @@ struct LiveTutorCallView: View {
     }
 
     enum TutorVoice: String, CaseIterable, Identifiable {
-        case kore = "Kore", charon = "Charon", aoede = "Aoede", puck = "Puck"
+        case laomedeia = "Laomedeia", puck = "Puck", autonoe = "Autonoe", fenrir = "Fenrir", kore = "Kore"
         var id: String { rawValue }
         var title: String {
             switch self {
+            case .laomedeia: return LE("نسائي حماسي", "Upbeat female")
+            case .puck: return LE("رجالي حماسي", "Upbeat male")
+            case .autonoe: return LE("نسائي مشرق", "Bright female")
+            case .fenrir: return LE("رجالي متحمس جدًا", "Very excited male")
             case .kore: return LE("نسائي هادئ", "Calm female")
-            case .charon: return LE("رجالي واضح", "Clear male")
-            case .aoede: return LE("نسائي مرح", "Cheerful female")
-            case .puck: return LE("رجالي حيوي", "Lively male")
             }
         }
     }

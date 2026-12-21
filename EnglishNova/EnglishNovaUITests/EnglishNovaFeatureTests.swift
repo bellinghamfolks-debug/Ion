@@ -26,6 +26,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
     }
 
+    override func tearDown() {
+        // Always remove the temporary account, even if a step stopped the run.
+        deleteThroughServer()
+        super.tearDown()
+    }
+
     // MARK: - The whole journey
 
     func testEveryFeature() throws {
@@ -42,7 +48,6 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("10 Audio games") { games() }
         step("11 Settings and voices") { settings() }
         step("12 Delete test account") { deleteAccount() }
-        deleteThroughServer()
         attachReport()
     }
 
@@ -266,11 +271,13 @@ final class EnglishNovaFeatureTests: XCTestCase {
         tap("قصة تفاعلية", contains: true)
         tap("ابدأ القصة", timeout: 8)
         let choice = app.buttons.matching(identifier: "story.choice").firstMatch
-        check(choice.waitForExistence(timeout: 90), "first scene with choices")
+        let ready = check(choice.waitForExistence(timeout: 90), "first scene with choices")
         shot("story-scene-1")
-        choice.tap()
-        check(text("المشهد 2").waitForExistence(timeout: 90), "second scene after a choice")
-        shot("story-scene-2")
+        if ready {
+            choice.tap()
+            check(text("المشهد 2").waitForExistence(timeout: 90), "second scene after a choice")
+            shot("story-scene-2")
+        }
         backToRoot()
     }
 
@@ -310,8 +317,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS 'الصوت'")).firstMatch
         if voices.exists { voices.tap() }
         let sample = btn("استمع إلى عيّنة")
-        check(sample.waitForExistence(timeout: 8), "natural voice settings shown")
-        sample.tap()
+        if check(sample.waitForExistence(timeout: 8), "natural voice settings shown") { sample.tap() }
         sleep(4)
         shot("voice-settings")
         backToRoot()

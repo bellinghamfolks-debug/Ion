@@ -98,7 +98,7 @@ struct LiveTutorCallView: View {
                     .foregroundStyle(AppTheme.brand)
                     .symbolEffect(.variableColor.iterative, isActive: call.tutorSpeaking)
                     .accessibilityHidden(true)
-                Text(stateTitle).font(.title2.bold())
+                Text(stateTitle).font(.title2.bold()).accessibilityIdentifier("call.state")
                 Text(timeText).font(.headline.monospacedDigit()).foregroundStyle(.secondary)
                     .accessibilityLabel(LfE("مدة المكالمة %@", "Call time %@", spokenTime))
                 if let status = call.status {
@@ -117,6 +117,7 @@ struct LiveTutorCallView: View {
                         Text(line.text)
                     }
                     .accessibilityElement(children: .combine)
+                    .accessibilityIdentifier(line.fromTutor ? "call.tutorLine" : "call.learnerLine")
                     .id(line.id)
                 }
                 .listStyle(.plain)

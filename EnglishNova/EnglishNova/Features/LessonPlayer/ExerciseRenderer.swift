@@ -38,6 +38,7 @@ struct ExerciseRenderer: View {
                 .autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
                 .accessibilityHint(exercise.displayHint)
+                .accessibilityIdentifier("lesson.answer")
 
         case .arrangeWords:
             ArrangeWordsView(tokens: exercise.tokens ?? [], arranged: $arrangedTokens)
@@ -82,6 +83,7 @@ struct ExerciseRenderer: View {
                 .autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
                 .accessibilityHint(exercise.displayHint)
+                .accessibilityIdentifier("lesson.answer")
             }
 
         case .trueFalse:
@@ -164,6 +166,7 @@ private struct MatchPairsView: View {
                         .background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 12))
                     }
                     .accessibilityLabel(word)
+                    .accessibilityIdentifier("lesson.pairMenu")
                     .accessibilityValue(pairs[word] ?? LE("لم يُختر معنى بعد", "No meaning chosen yet"))
                     .accessibilityHint(LE("يفتح قائمة المعاني", "Opens the list of meanings"))
                 }
@@ -204,6 +207,7 @@ private struct ChoiceButton: View {
         }
         .buttonStyle(.plain)
         .accessibilityValue(selected ? L("محدد") : L("غير محدد"))
+        .accessibilityIdentifier("lesson.choice")
     }
 }
 
@@ -232,6 +236,7 @@ private struct ArrangeWordsView: View {
                     arranged.append(token)
                 }
                 .buttonStyle(.bordered)
+                .accessibilityIdentifier("lesson.token")
                 .disabled(usedCount(token) >= tokenCount(token))
             }
 
@@ -256,6 +261,8 @@ private struct SpeakExerciseView: View {
     @EnvironmentObject private var speechService: SpeechService
     let exercise: Exercise
     @Binding var selectedAnswer: String
+    /// When the microphone or speech recognition is unavailable, the learner can type the sentence instead.
+    @State private var typing = false
 
     var body: some View {
         VStack(spacing: 14) {
@@ -292,6 +299,23 @@ private struct SpeakExerciseView: View {
                 .onChange(of: speechService.transcript) { _, newValue in
                     selectedAnswer = newValue
                 }
+
+            if typing {
+                TextField(LE("اكتب الجملة", "Type the sentence"), text: $selectedAnswer, axis: .vertical)
+                    .textFieldStyle(.roundedBorder)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .environment(\.layoutDirection, .leftToRight)
+                    .accessibilityIdentifier("lesson.answer")
+            } else {
+                Button {
+                    if speechService.state == .listening { speechService.stop() }
+                    typing = true
+                } label: {
+                    Label(LE("لا أستطيع التحدث الآن: سأكتب الجملة", "I can't speak right now: I'll type it"), systemImage: "keyboard")
+                }
+                .accessibilityIdentifier("lesson.speakType")
+            }
         }
     }
 }

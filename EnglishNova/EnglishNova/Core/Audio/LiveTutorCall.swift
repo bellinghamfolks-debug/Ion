@@ -83,11 +83,8 @@ final class LiveTutorCall: ObservableObject {
     // MARK: - Connection
 
     private func connect(token: String, language: String, voice: String, context: [String: Any]) async {
-        guard await Self.microphoneAllowed() else {
-            phase = .failed(LE("اسمح للتطبيق باستخدام الميكروفون من الإعدادات لتتحدث مع المدرّس.",
-                               "Allow microphone access in Settings to talk with your tutor."))
-            return
-        }
+        // Without microphone permission the call still works: the learner hears the tutor and types.
+        microphoneDenied = !(await Self.microphoneAllowed())
         guard let base = ServerEndpoint.currentURL,
               var components = URLComponents(url: base.appendingPathComponent("live"), resolvingAgainstBaseURL: false) else {
             phase = .failed(LE("تعذر الوصول إلى الخادم.", "The server could not be reached."))
@@ -221,6 +218,8 @@ final class LiveTutorCall: ObservableObject {
     private var lastMicBuffer = Date()
     private var restarting = false
     private var silentRestarts = 0
+    private var listenOnly = false
+    private var microphoneDenied = false
     /// What really happened during the call, sent to the server for diagnosis.
     private var stats: [String: Int] = ["micBuffers": 0, "sentBytes": 0, "audioChunks": 0, "playedChunks": 0,
                                         "restarts": 0, "startFailures": 0, "noVoiceProcessing": 0]
@@ -258,17 +257,27 @@ final class LiveTutorCall: ObservableObject {
         player = AVAudioPlayerNode()
         self.voiceProcessing = voiceProcessing
         let input = engine.inputNode
-        if voiceProcessing {
+        let hasMicrophone = !microphoneDenied && input.inputFormat(forBus: 0).sampleRate > 0
+            && input.inputFormat(forBus: 0).channelCount > 0
+        listenOnly = !hasMicrophone
+        if voiceProcessing && hasMicrophone {
             // Echo cancellation, so the tutor does not hear itself through the speaker.
             try input.setVoiceProcessingEnabled(true)
         }
-        let inputFormat = input.outputFormat(forBus: 0)
-        guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw CocoaError(.featureUnsupported) }
-        converter = AVAudioConverter(from: inputFormat, to: micFormat)
         engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: tutorFormat)
-        input.installTap(onBus: 0, bufferSize: 2048, format: inputFormat) { [weak self] buffer, _ in
-            Task { @MainActor in self?.capture(buffer) }
+        if hasMicrophone {
+            let inputFormat = input.outputFormat(forBus: 0)
+            guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw CocoaError(.featureUnsupported) }
+            converter = AVAudioConverter(from: inputFormat, to: micFormat)
+            input.installTap(onBus: 0, bufferSize: 2048, format: inputFormat) { [weak self] buffer, _ in
+                Task { @MainActor in self?.capture(buffer) }
+            }
+        } else {
+            status = microphoneDenied
+                ? LE("الميكروفون غير مسموح للتطبيق: تسمع المدرّس وتكتب له. يمكنك السماح به من الإعدادات.",
+                     "Microphone access is off: you can hear your tutor and type. You can allow it in Settings.")
+                : LE("لا يتوفر ميكروفون: تسمع المدرّس وتكتب له.", "No microphone available: you can hear your tutor and type to them.")
         }
         configObserver = NotificationCenter.default.addObserver(
             forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main
@@ -318,7 +327,7 @@ final class LiveTutorCall: ObservableObject {
         guard phase == .live else { return }
         if !engine.isRunning {
             restartEngine()
-        } else if !muted && Date().timeIntervalSince(lastMicBuffer) > 3 {
+        } else if !muted && !listenOnly && Date().timeIntervalSince(lastMicBuffer) > 3 {
             silentRestarts += 1
             restartEngine()
             if silentRestarts >= 2 {
@@ -333,6 +342,7 @@ final class LiveTutorCall: ObservableObject {
 
     private func sendStats() {
         var payload: [String: Any] = stats
+        payload["listenOnly"] = listenOnly ? 1 : 0
         payload["engineRunning"] = engine.isRunning ? 1 : 0
         payload["voiceProcessing"] = voiceProcessing ? 1 : 0
         payload["route"] = AVAudioSession.sharedInstance().currentRoute.outputs.first?.portType.rawValue ?? ""

@@ -49,6 +49,17 @@ targets:
     scheme:
       testTargets:
         - EnglishNovaTests
+  EnglishNovaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: EnglishNovaUITests
+    dependencies:
+      - target: EnglishNova
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.uitests
+        TEST_TARGET_NAME: EnglishNova
   EnglishNovaTests:
     type: bundle.unit-test
     platform: iOS
@@ -59,3 +70,13 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.tests
+schemes:
+  EnglishNovaUITests:
+    build:
+      targets:
+        EnglishNova: all
+        EnglishNovaUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - EnglishNovaUITests

@@ -290,6 +290,7 @@ struct AudioGameView: View {
                 }
                 .buttonStyle(.bordered)
                 .disabled(answered || (round.ordered && picked.contains(choice)))
+                .accessibilityIdentifier("game.choice")
             }
 
             if kind == .quizShow && !lifelineUsed && !answered {

@@ -157,7 +157,7 @@ struct AccountView: View {
                 Rectangle().fill(.secondary.opacity(0.3)).frame(height: 1)
             }
 
-            Picker("", selection: $mode) {
+            Picker(LE("تسجيل الدخول أو إنشاء حساب", "Sign in or create an account"), selection: $mode) {
                 ForEach(Mode.allCases, id: \.self) { option in Text(option.title).tag(option) }
             }
             .pickerStyle(.segmented)
@@ -184,6 +184,7 @@ struct AccountView: View {
             Image(systemName: systemImage).foregroundStyle(.secondary).frame(width: 22)
             TextField(title, text: text).keyboardType(keyboard).textInputAutocapitalization(.never).autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
+                .accessibilityIdentifier(keyboard == .emailAddress ? "account.email" : "account.name")
         }
         .padding(12).background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 12))
     }
@@ -193,6 +194,7 @@ struct AccountView: View {
             Image(systemName: "lock").foregroundStyle(.secondary).frame(width: 22)
             SecureField(title, text: text).textInputAutocapitalization(.never).autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight)
+                .accessibilityIdentifier("account.password")
         }
         .padding(12).background(Color.primary.opacity(0.05), in: RoundedRectangle(cornerRadius: 12))
     }

@@ -134,6 +134,7 @@ struct StoryAdventureView: View {
                 }
                 .buttonStyle(.bordered)
                 .disabled(loading)
+                .accessibilityIdentifier("story.choice")
             }
         }
     }

@@ -115,6 +115,7 @@ struct DailyEpisodeView: View {
                         }
                         .buttonStyle(.bordered)
                         .disabled(answers[item.id] != nil)
+                        .accessibilityIdentifier("episode.choice")
                     }
                 }
             }

@@ -1,0 +1,388 @@
+import XCTest
+
+/// Walks through every feature of EnglishNova on a simulator, against the real
+/// server, the way a learner would. Each step is recorded (screenshot + result)
+/// and the run continues after a failure so one run shows everything broken.
+/// A temporary account is created for the account-based features and deleted
+/// at the end.
+final class EnglishNovaFeatureTests: XCTestCase {
+    private let app = XCUIApplication()
+    private var report: [String] = []
+    private let email = "ui-test-\(Int(Date().timeIntervalSince1970))@example.com"
+    private let password = "Test12345a"
+
+    override func setUp() {
+        continueAfterFailure = true
+        app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
+        addUIInterruptionMonitor(withDescription: "System alerts") { alert in
+            for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
+                if alert.buttons[title].exists { alert.buttons[title].tap(); return true }
+            }
+            alert.buttons.element(boundBy: alert.buttons.count - 1).tap()
+            return true
+        }
+    }
+
+    // MARK: - The whole journey
+
+    func testEveryFeature() throws {
+        app.launch()
+        step("1 Onboarding") { onboarding() }
+        step("2 Tabs") { visitTabs() }
+        step("3 Lesson (signed out)") { playFirstLesson(expectCoach: false) }
+        step("4 Create account") { createAccount() }
+        step("5 Lesson with coach tip") { playFirstLesson(expectCoach: true) }
+        step("6 Coach analysis") { coachAnalysis() }
+        step("7 Live tutor call") { liveCall() }
+        step("8 Daily episode") { dailyEpisode() }
+        step("9 Interactive story") { story() }
+        step("10 Audio games") { games() }
+        step("11 Settings and voices") { settings() }
+        step("12 Delete test account") { deleteAccount() }
+        attachReport()
+    }
+
+    // MARK: - Steps
+
+    private func onboarding() {
+        tap("لنبدأ", timeout: 15)
+        for _ in 0..<3 { tap("متابعة") }
+        shot("onboarding-last")
+        tap("ابدأ أول درس")
+        dismissSystemAlerts()
+        sleep(2)
+        // The first lesson may open straight away: leave it for the lesson step.
+        if app.buttons["إغلاق"].exists { app.buttons["إغلاق"].tap() }
+        backToRoot()
+        shot("after-onboarding")
+    }
+
+    private func visitTabs() {
+        for tab in ["اليوم", "المسار", "المدرّس", "التدريب", "أنا"] {
+            let button = app.tabBars.buttons[tab]
+            check(button.waitForExistence(timeout: 10), "tab \(tab) exists")
+            button.tap()
+            sleep(1)
+            shot("tab-\(tab)")
+        }
+    }
+
+    private func playFirstLesson(expectCoach: Bool) {
+        openTab("المسار")
+        let lesson = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'path.lesson.'")).firstMatch
+        guard check(lesson.waitForExistence(timeout: 15), "a lesson is listed in the path") else { return }
+        lesson.tap()
+        var stalls = 0
+        var last = ""
+        for round in 0..<120 {
+            if app.buttons["حفظ النتيجة وإنهاء الدرس"].exists || app.buttons["حفظ المحاولة وإنهاء الدرس"].exists { break }
+            answerCurrentItem()
+            if app.buttons["تحقق"].exists && app.buttons["تحقق"].isEnabled { app.buttons["تحقق"].tap() }
+            if app.buttons["التالي"].waitForExistence(timeout: 2) { app.buttons["التالي"].tap() }
+            let now = app.staticTexts.allElementsBoundByIndex.prefix(4).map(\.label).joined(separator: "|")
+            stalls = now == last ? stalls + 1 : 0
+            last = now
+            if stalls >= 4 {
+                record("STUCK in lesson at round \(round)")
+                attachTree("lesson-stuck")
+                shot("lesson-stuck")
+                return
+            }
+        }
+        shot("lesson-result")
+        check(app.staticTexts["درجة الإتقان"].exists || app.otherElements["درجة الإتقان"].exists ||
+              app.buttons["حفظ النتيجة وإنهاء الدرس"].exists || app.buttons["حفظ المحاولة وإنهاء الدرس"].exists,
+              "lesson reached its result")
+        let coach = app.staticTexts["رسالة من مدرّبك"]
+        check(coach.waitForExistence(timeout: 10), "coach card shown")
+        if expectCoach {
+            // The tip is written by the server: wait for it.
+            let waited = waitUntil(timeout: 60) { !self.app.staticTexts["مدرّبك يكتب لك ملاحظة عن هذا الدرس…"].exists }
+            check(waited, "coach tip arrived")
+            shot("lesson-coach-tip")
+        }
+        for title in ["حفظ النتيجة وإنهاء الدرس", "حفظ المحاولة وإنهاء الدرس"] where app.buttons[title].exists {
+            app.buttons[title].tap()
+            break
+        }
+        sleep(2)
+        backToRoot()
+    }
+
+    private func answerCurrentItem() {
+        if app.buttons["lesson.speakType"].exists { app.buttons["lesson.speakType"].tap() }
+        let field = app.textFields["lesson.answer"].exists ? app.textFields["lesson.answer"] : app.textViews["lesson.answer"]
+        if field.exists && (field.value as? String ?? "").isEmpty || field.exists && (field.value as? String) == field.placeholderValue {
+            field.tap()
+            field.typeText("hello")
+            if app.keyboards.buttons["Return"].exists { app.keyboards.buttons["Return"].tap() }
+        }
+        let choice = app.buttons.matching(identifier: "lesson.choice").firstMatch
+        if choice.exists && !(app.buttons["تحقق"].exists && app.buttons["تحقق"].isEnabled) { choice.tap() }
+        let tokens = app.buttons.matching(identifier: "lesson.token")
+        if tokens.count > 0 && !(app.buttons["تحقق"].isEnabled) {
+            for index in 0..<tokens.count {
+                let token = tokens.element(boundBy: index)
+                if token.isEnabled { token.tap() }
+            }
+        }
+        let menus = app.buttons.matching(identifier: "lesson.pairMenu")
+        if menus.count > 0 && !(app.buttons["تحقق"].isEnabled) {
+            for index in 0..<menus.count {
+                menus.element(boundBy: index).tap()
+                sleep(1)
+                let item = app.collectionViews.buttons.element(boundBy: index)
+                if item.exists { item.tap() } else { app.buttons.element(boundBy: app.buttons.count - 1).tap() }
+                sleep(1)
+            }
+        }
+        for title in ["صح", "خطأ"] where app.buttons[title].exists && !(app.buttons["تحقق"].isEnabled) {
+            app.buttons[title].tap()
+            break
+        }
+    }
+
+    private func createAccount() {
+        openTab("أنا")
+        tap("تسجيل الدخول", timeout: 8)
+        let segment = app.segmentedControls.buttons["إنشاء حساب"]
+        if segment.waitForExistence(timeout: 8) { segment.tap() }
+        type(into: app.textFields["account.name"], "UI Test")
+        type(into: app.textFields["account.email"], email)
+        type(into: app.secureTextFields["account.password"], password)
+        shot("account-form")
+        let submit = app.buttons.matching(NSPredicate(format: "label == 'إنشاء حساب'")).allElementsBoundByIndex.last
+        submit?.tap()
+        let signedIn = app.buttons["حذف الحساب"].waitForExistence(timeout: 30) || app.staticTexts["حسابي"].exists
+        check(signedIn, "account created and signed in")
+        shot("account-signed-in")
+        backToRoot()
+    }
+
+    private func coachAnalysis() {
+        openTab("المدرّس")
+        tap("تحليل مدرّبك وخطة أسبوعك", contains: true)
+        let done = waitUntil(timeout: 90) {
+            self.app.staticTexts["أين أنت الآن"].exists || self.app.staticTexts["تعذّر التحليل الآن"].exists
+        }
+        check(done && app.staticTexts["أين أنت الآن"].exists, "coach analysis written")
+        shot("coach-analysis")
+        backToRoot()
+    }
+
+    private func liveCall() {
+        openTab("المدرّس")
+        tap("اتصل بمدرّسك الآن", contains: true)
+        tap("ابدأ المكالمة", timeout: 10)
+        dismissSystemAlerts()
+        let tutorSpoke = app.descendants(matching: .any).matching(identifier: "call.tutorLine").firstMatch
+        check(tutorSpoke.waitForExistence(timeout: 60), "tutor greeted (transcript arrived)")
+        var heardSpeaking = false
+        _ = waitUntil(timeout: 25) {
+            if self.app.staticTexts["المدرّس يتحدث"].exists { heardSpeaking = true }
+            return heardSpeaking
+        }
+        check(heardSpeaking, "tutor's voice played (state became speaking)")
+        shot("call-live")
+        let field = app.textFields["اكتب رسالة للمدرّس"]
+        if field.waitForExistence(timeout: 5) {
+            field.tap()
+            field.typeText("Hello! Yesterday I go to the market.")
+            tap("إرسال")
+            let lines = app.descendants(matching: .any).matching(identifier: "call.tutorLine")
+            let before = lines.count
+            check(waitUntil(timeout: 45) { lines.count > before || self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'went'")).count > 0 },
+                  "tutor answered the typed message")
+        }
+        shot("call-after-message")
+        tap("إنهاء المكالمة")
+        check(app.staticTexts["انتهت المكالمة"].waitForExistence(timeout: 40), "call ended cleanly")
+        _ = app.staticTexts["ملخّص المكالمة"].waitForExistence(timeout: 30)
+        shot("call-summary")
+        backToRoot()
+    }
+
+    private func dailyEpisode() {
+        openTab("التدريب")
+        tap("حلقتك اليومية", contains: true)
+        tap("حضّر حلقة اليوم", timeout: 8)
+        let quiz = app.staticTexts["اختبار سريع"]
+        check(quiz.waitForExistence(timeout: 120), "episode written with a quiz")
+        shot("episode")
+        let choice = app.buttons.matching(identifier: "episode.choice").firstMatch
+        if choice.waitForExistence(timeout: 5) { choice.tap() }
+        backToRoot()
+    }
+
+    private func story() {
+        openTab("التدريب")
+        tap("قصة تفاعلية", contains: true)
+        tap("ابدأ القصة", timeout: 8)
+        let choice = app.buttons.matching(identifier: "story.choice").firstMatch
+        check(choice.waitForExistence(timeout: 90), "first scene with choices")
+        shot("story-scene-1")
+        choice.tap()
+        check(app.staticTexts["المشهد 2"].waitForExistence(timeout: 90), "second scene after a choice")
+        shot("story-scene-2")
+        backToRoot()
+    }
+
+    private func games() {
+        let titles = ["تحدّي اليوم", "التقط الكلمة", "قنبلة المعاني", "خمّن اللهجة", "الأصوات المتشابهة", "ذاكرة الأصوات", "المسابقة الكبرى"]
+        for title in titles {
+            openTab("التدريب")
+            tap("ألعاب صوتية", contains: true)
+            tap(title, contains: true, timeout: 8)
+            var finished = false
+            for _ in 0..<40 {
+                if app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'حصلت على'")).count > 0 { finished = true; break }
+                let choices = app.buttons.matching(identifier: "game.choice")
+                if choices.firstMatch.waitForExistence(timeout: 12) {
+                    // Memory rounds need every choice in order; tapping all enabled ones completes the round.
+                    for index in 0..<choices.count {
+                        let choice = choices.element(boundBy: index)
+                        if choice.exists && choice.isEnabled { choice.tap() }
+                        if app.buttons["الجولة التالية"].exists || app.buttons["النتيجة"].exists { break }
+                    }
+                }
+                if app.buttons["الجولة التالية"].waitForExistence(timeout: 12) { app.buttons["الجولة التالية"].tap() }
+                else if app.buttons["النتيجة"].exists { app.buttons["النتيجة"].tap() }
+            }
+            check(finished, "game \(title) played to the end")
+            shot("game-\(title)")
+            backToRoot()
+        }
+    }
+
+    private func settings() {
+        openTab("أنا")
+        tap("الإعدادات", contains: true)
+        let arabic = app.switches["التعليمات بالعربية دائمًا"]
+        if arabic.waitForExistence(timeout: 8) { arabic.tap(); arabic.tap() }
+        check(arabic.exists, "Arabic instructions option exists")
+        let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS 'الصوت'")).firstMatch
+        if voices.exists { voices.tap() }
+        let sample = app.buttons["استمع إلى عيّنة"]
+        check(sample.waitForExistence(timeout: 8), "natural voice settings shown")
+        sample.tap()
+        sleep(4)
+        shot("voice-settings")
+        backToRoot()
+    }
+
+    private func deleteAccount() {
+        openTab("أنا")
+        tap("حسابي", contains: true, timeout: 8)
+        tap("حذف الحساب", timeout: 8)
+        let confirm = app.buttons.matching(NSPredicate(format: "label == 'حذف الحساب'")).allElementsBoundByIndex.last
+        confirm?.tap()
+        check(app.staticTexts["تسجيل الدخول"].waitForExistence(timeout: 20) || app.buttons["تسجيل الدخول"].exists,
+              "test account deleted")
+        shot("account-deleted")
+    }
+
+    // MARK: - Helpers
+
+    private func step(_ name: String, _ body: () -> Void) {
+        XCTContext.runActivity(named: name) { _ in
+            let failuresBefore = report.filter { $0.hasPrefix("FAIL") || $0.hasPrefix("STUCK") }.count
+            body()
+            let failuresAfter = report.filter { $0.hasPrefix("FAIL") || $0.hasPrefix("STUCK") }.count
+            record(failuresAfter == failuresBefore ? "STEP OK   \(name)" : "STEP FAIL \(name)")
+        }
+    }
+
+    @discardableResult
+    private func check(_ condition: Bool, _ what: String) -> Bool {
+        record(condition ? "ok   \(what)" : "FAIL \(what)")
+        if !condition { XCTFail(what); shot("fail-\(what)") }
+        return condition
+    }
+
+    private func record(_ line: String) {
+        report.append(line)
+        print("[feature-test] \(line)")
+    }
+
+    private func tap(_ label: String, contains: Bool = false, timeout: TimeInterval = 6) {
+        let predicate = contains ? NSPredicate(format: "label CONTAINS %@", label) : NSPredicate(format: "label == %@", label)
+        let element = app.descendants(matching: .any).matching(predicate).matching(NSPredicate(format: "elementType IN %@",
+            [XCUIElement.ElementType.button.rawValue, XCUIElement.ElementType.cell.rawValue, XCUIElement.ElementType.link.rawValue,
+             XCUIElement.ElementType.other.rawValue])).firstMatch
+        if element.waitForExistence(timeout: timeout) {
+            if !element.isHittable { app.swipeUp() }
+            element.tap()
+        } else {
+            record("FAIL could not find \(label)")
+            attachTree("missing-\(label)")
+            shot("missing-\(label)")
+        }
+    }
+
+    private func type(into field: XCUIElement, _ text: String) {
+        guard field.waitForExistence(timeout: 8) else { record("FAIL missing field \(field.identifier)"); return }
+        field.tap()
+        field.typeText(text)
+    }
+
+    private func openTab(_ title: String) {
+        backToRoot()
+        let tab = app.tabBars.buttons[title]
+        if tab.waitForExistence(timeout: 8) { tab.tap() }
+        // Tap twice to pop to the root of that tab.
+        tab.tap()
+        sleep(1)
+    }
+
+    private func backToRoot() {
+        for _ in 0..<6 {
+            let back = app.navigationBars.buttons.element(boundBy: 0)
+            guard back.exists, back.isHittable, !back.label.isEmpty else { break }
+            back.tap()
+            sleep(1)
+        }
+    }
+
+    private func dismissSystemAlerts() {
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        for _ in 0..<3 {
+            let alert = springboard.alerts.firstMatch
+            guard alert.waitForExistence(timeout: 3) else { break }
+            for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK"] where alert.buttons[title].exists {
+                alert.buttons[title].tap()
+                break
+            }
+            if alert.exists { alert.buttons.element(boundBy: alert.buttons.count - 1).tap() }
+        }
+    }
+
+    private func waitUntil(timeout: TimeInterval, _ condition: @escaping () -> Bool) -> Bool {
+        let end = Date().addingTimeInterval(timeout)
+        while Date() < end {
+            if condition() { return true }
+            RunLoop.current.run(until: Date().addingTimeInterval(0.5))
+        }
+        return condition()
+    }
+
+    private func shot(_ name: String) {
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    private func attachTree(_ name: String) {
+        let attachment = XCTAttachment(string: app.debugDescription)
+        attachment.name = "tree-\(name)"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    private func attachReport() {
+        let attachment = XCTAttachment(string: report.joined(separator: "\n"))
+        attachment.name = "feature-report"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+}

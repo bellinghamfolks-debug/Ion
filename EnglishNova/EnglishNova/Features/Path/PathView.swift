@@ -111,6 +111,7 @@ struct PathView: View {
                     lessonNode(lesson, state: state(for: lesson, in: course), isLast: index == unit.lessons.count - 1)
                 }
                 .buttonStyle(.plain)
+                .accessibilityIdentifier("path.lesson.\(lesson.id)")
             }
         }
         .padding(16)

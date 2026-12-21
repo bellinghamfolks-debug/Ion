@@ -16,6 +16,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     override func setUp() {
         continueAfterFailure = true
         app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
+        app.launchEnvironment["ENGLISHNOVA_UITEST"] = "1"
         addUIInterruptionMonitor(withDescription: "System alerts") { alert in
             for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
                 if alert.buttons[title].firstMatch.exists { alert.buttons[title].firstMatch.tap(); return true }
@@ -159,7 +160,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         app.launchEnvironment["ENGLISHNOVA_UITEST_TOKEN"] = token
         app.launch()
         openTab("أنا")
-        let signedIn = waitUntil(timeout: 20) { self.text("UI Test").exists || self.btn("حسابي").exists || self.text("حسابي").exists }
+        let signedIn = waitUntil(timeout: 20) { self.text("UI Test").exists || self.text("المزامنة والملف الشخصي").exists || self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "المزامنة والملف الشخصي")).firstMatch.exists }
         check(signedIn, "app signed in with the new account")
         shot("account-signed-in")
         app.launchEnvironment.removeValue(forKey: "ENGLISHNOVA_UITEST_TOKEN")

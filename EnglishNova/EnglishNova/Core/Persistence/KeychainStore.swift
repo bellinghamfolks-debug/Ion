@@ -25,6 +25,15 @@ struct KeychainStore {
         self.service = service
     }
 
+    #if DEBUG
+    /// Simulator UI tests run an unsigned build, which has no Keychain access.
+    /// Only in DEBUG builds launched by the test runner, secrets live in a
+    /// test-only defaults suite instead. Never compiled into release builds.
+    private static let testStore: UserDefaults? = ProcessInfo.processInfo.environment["ENGLISHNOVA_UITEST"] == "1"
+        ? UserDefaults(suiteName: "EnglishNova.uitest.secrets") : nil
+    private func testKey(_ account: String) -> String { "\(service).\(account)" }
+    #endif
+
     private func baseQuery(account: String) -> [String: Any] {
         [
             kSecClass as String: kSecClassGenericPassword,
@@ -39,6 +48,9 @@ struct KeychainStore {
     }
 
     func setData(_ data: Data, for account: String) throws {
+        #if DEBUG
+        if let store = Self.testStore { store.set(data, forKey: testKey(account)); return }
+        #endif
         var query = baseQuery(account: account)
         SecItemDelete(query as CFDictionary)
         query[kSecValueData as String] = data
@@ -53,6 +65,9 @@ struct KeychainStore {
     }
 
     func data(for account: String) -> Data? {
+        #if DEBUG
+        if let store = Self.testStore { return store.data(forKey: testKey(account)) }
+        #endif
         var query = baseQuery(account: account)
         query[kSecReturnData as String] = true
         query[kSecMatchLimit as String] = kSecMatchLimitOne
@@ -63,6 +78,9 @@ struct KeychainStore {
     }
 
     func exists(_ account: String) -> Bool {
+        #if DEBUG
+        if let store = Self.testStore { return store.data(forKey: testKey(account)) != nil }
+        #endif
         var query = baseQuery(account: account)
         query[kSecMatchLimit as String] = kSecMatchLimitOne
         return SecItemCopyMatching(query as CFDictionary, nil) == errSecSuccess
@@ -70,6 +88,9 @@ struct KeychainStore {
 
     @discardableResult
     func delete(_ account: String) -> Bool {
+        #if DEBUG
+        if let store = Self.testStore { store.removeObject(forKey: testKey(account)); return true }
+        #endif
         let status = SecItemDelete(baseQuery(account: account) as CFDictionary)
         return status == errSecSuccess || status == errSecItemNotFound
     }

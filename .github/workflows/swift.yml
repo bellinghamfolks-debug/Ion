@@ -33,7 +33,7 @@ jobs:
 
   build:
     name: Build & test (iOS Simulator)
-    runs-on: macos-14
+    runs-on: macos-15
     defaults:
       run:
         working-directory: EnglishNova
@@ -104,7 +104,7 @@ jobs:
 
   unsigned-ipa:
     name: Unsigned IPA (EnglishNova current)
-    runs-on: macos-14
+    runs-on: macos-15
     defaults:
       run:
         working-directory: EnglishNova

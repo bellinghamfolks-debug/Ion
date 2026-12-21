@@ -6,7 +6,7 @@ struct StoryAdventureView: View {
     @EnvironmentObject private var session: UserSession
     @StateObject private var narrator = NarrationPlayer()
     @State private var theme: Theme = .mystery
-    @State private var scenes: [StoryScene] = []
+    @State private var scenes: [LiveStoryScene] = []
     @State private var history: [(scene: String, choice: String)] = []
     @State private var loading = false
     @State private var problem: String?
@@ -52,7 +52,7 @@ struct StoryAdventureView: View {
     }
 
     @ViewBuilder
-    private func sceneView(_ scene: StoryScene) -> some View {
+    private func sceneView(_ scene: LiveStoryScene) -> some View {
         if !scene.title.isEmpty {
             Text(scene.title).font(.title.bold()).accessibilityAddTraits(.isHeader)
         }

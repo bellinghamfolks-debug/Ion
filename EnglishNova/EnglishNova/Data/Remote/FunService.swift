@@ -10,7 +10,7 @@ struct FunLine: Decodable, Equatable {
     var narration: NarrationPlayer.Line { .init(speaker: speaker, voice: voice, style: style, text: text) }
 }
 
-struct StoryScene: Decodable, Equatable {
+struct LiveStoryScene: Decodable, Equatable {
     struct Choice: Decodable, Equatable, Identifiable {
         let id: String
         let textEn: String
@@ -72,13 +72,13 @@ final class FunService {
     }
 
     func storyScene(theme: String, level: String, history: [(scene: String, choice: String)],
-                    words: [String]) async -> Result<StoryScene, CoachError> {
+                    words: [String]) async -> Result<LiveStoryScene, CoachError> {
         guard let token = keychain.string(for: "server.authToken") else { return .failure(.signedOut) }
         let body = StoryBody(theme: theme, level: level, history: history.map { .init(scene: $0.scene, choice: $0.choice) },
                              words: words, language: language)
         do {
             return .success(try await api.send(path: "fun/story", method: "POST", body: body,
-                                               response: StoryScene.self, bearerToken: token))
+                                               response: LiveStoryScene.self, bearerToken: token))
         } catch {
             return .failure(Self.map(error))
         }

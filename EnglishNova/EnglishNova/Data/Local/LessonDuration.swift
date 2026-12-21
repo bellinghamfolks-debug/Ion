@@ -42,10 +42,16 @@ enum LessonDuration {
         lock.lock()
         if let cached = cache[lesson.id] { lock.unlock(); return cached }
         lock.unlock()
-        let sequence = ExerciseSynthesizer.sequence(for: lesson)
-        var total = sequence.reduce(0) { $0 + seconds(for: $1) }
+        var total = lesson.exercises.reduce(0) { $0 + seconds(for: $1) }
+        var graded = Double(lesson.exercises.filter { $0.type.isGraded }.count)
+        // Practice items the player adds (matching, true/false, listen-and-type,
+        // dictation) when the lesson has enough words; kept in step with
+        // Scripts/lesson_duration.py.
+        if lesson.vocabulary.count >= 3 {
+            total += 32 + 8 + 16 + 38
+            graded += 4
+        }
         // A short correction round for the items a learner usually misses.
-        let graded = Double(sequence.filter { $0.type.isGraded }.count)
         total += graded * 0.12 * 12
         lock.lock()
         cache[lesson.id] = total

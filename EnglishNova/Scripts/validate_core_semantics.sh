@@ -199,6 +199,7 @@ swiftc -parse-as-library -o "$TMP/validate" \
   EnglishNova/Data/Repositories/ProgressRepository.swift \
   EnglishNova/Data/Local/PlacementQuestionBank.swift \
   EnglishNova/Data/Local/AdaptivePlacementEngine.swift \
+  EnglishNova/Data/Local/LessonDuration.swift \
   EnglishNova/Data/Local/LearningPlanner.swift \
   EnglishNova/Data/Local/ConversationLibrary.swift \
   EnglishNova/Data/Local/InteractiveStoryLibrary.swift \

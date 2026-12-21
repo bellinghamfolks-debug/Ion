@@ -80976,7 +80976,7 @@
                 },
                 {
                   "type": "multipleChoice",
-                  "promptAr": "اختر الكلمة الصحيحة لإكمال الجملة.",
+                  "promptAr": "اقرأ الموقف ثم اختر الإجابة المناسبة.",
                   "promptEn": "Complete: Physics _____ my favourite subject.",
                   "answer": "is",
                   "choices": [

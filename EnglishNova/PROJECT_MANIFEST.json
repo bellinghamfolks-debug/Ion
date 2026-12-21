@@ -8,7 +8,7 @@
   "recoveryVerified": false,
   "recoveryFingerprint": {
     "bundleIdentifier": "com.englishnova.app",
-    "curriculumSHA256": "1154d2cf103e8586c5a447f951d966fb05019f7ceb29f23c9365e5044c359d1e",
+    "curriculumSHA256": "43c24193b2ccb39bc2dfe05864182e26eae410beb7fc1b666bac3c81e59f43f4",
     "translationsSHA256": "8e0c40197446d854afc4ec3f734213e492482bc2d2ac78bc96895fa6f7adc8fb"
   },
   "swiftSourceFiles": 144,

@@ -321,6 +321,19 @@ final class EnglishNovaFeatureTests: XCTestCase {
         shot("voice-settings")
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
+        let updates = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "تحديث محتوى المنهج")).firstMatch
+        if check(scrollTo(updates), "curriculum update link exists") {
+            updates.tap()
+            let checkButton = btn("التحقق من وجود تحديث")
+            if check(checkButton.waitForExistence(timeout: 6) && checkButton.isEnabled, "curriculum update button is enabled") {
+                checkButton.tap()
+                check(waitUntil(timeout: 30) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "منهجك هو الأحدث")).firstMatch.exists },
+                      "curriculum update check answered")
+                shot("curriculum-update")
+            }
+            app.navigationBars.buttons.element(boundBy: 0).tap()
+        }
+
         let privacy = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "التحكم في الخصوصية")).firstMatch
         if check(scrollTo(privacy), "privacy controls link exists") {
             privacy.tap()

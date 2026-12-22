@@ -14,6 +14,7 @@ protocol ProgressRepositoryProtocol {
     func recordSkill(_ skill: LanguageSkill, correct: Bool, at date: Date) async
     func recordStory(storyID: String, score: Double, endingID: String) async
     func savePlacementResult(_ result: PlacementResult) async
+    func setTestedOutLevels(_ levels: [CEFRLevel]) async
     func recordPracticeSession(_ session: PracticeSessionRecord) async
     func recordKnowledge(itemID: String, score: Double, at date: Date) async
     func replace(with snapshot: UserProgressSnapshot) async

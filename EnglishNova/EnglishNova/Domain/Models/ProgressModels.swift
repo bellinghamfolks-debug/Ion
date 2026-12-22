@@ -39,10 +39,14 @@ struct UserProgressSnapshot: Codable {
     var lastPlacementResult: PlacementResult?
     var practiceSessions: [PracticeSessionRecord] = []
     var knowledgeStates: [String: KnowledgeState] = [:]
+    /// Every placement test taken, newest last (for the progress chart).
+    var placementHistory: [PlacementHistoryEntry] = []
+    /// Levels the learner proved in a placement test; their lessons count as passed in the path.
+    var testedOutLevels: [CEFRLevel] = []
 
     enum CodingKeys: String, CodingKey {
         case lessons, lessonReviews, activity, skills, stories, lastPlacementResult
-        case practiceSessions, knowledgeStates
+        case practiceSessions, knowledgeStates, placementHistory, testedOutLevels
     }
 
     init(
@@ -75,6 +79,30 @@ struct UserProgressSnapshot: Codable {
         lastPlacementResult = try container.decodeIfPresent(PlacementResult.self, forKey: .lastPlacementResult)
         practiceSessions = try container.decodeIfPresent([PracticeSessionRecord].self, forKey: .practiceSessions) ?? []
         knowledgeStates = try container.decodeIfPresent([String: KnowledgeState].self, forKey: .knowledgeStates) ?? [:]
+        placementHistory = try container.decodeIfPresent([PlacementHistoryEntry].self, forKey: .placementHistory) ?? []
+        testedOutLevels = try container.decodeIfPresent([CEFRLevel].self, forKey: .testedOutLevels) ?? []
+    }
+}
+
+/// One placement test in the learner's history.
+struct PlacementHistoryEntry: Codable, Hashable, Identifiable {
+    var id: Date { date }
+    let date: Date
+    let level: CEFRLevel
+    let ability: Double
+    let confidence: Double
+    let skills: [String: String]
+
+    init(result: PlacementResult) {
+        date = result.completedAt
+        level = result.recommendedLevel
+        ability = result.ability
+        confidence = result.confidence
+        var skills: [String: String] = [:]
+        for row in result.skills { if let level = row.level { skills[row.skill.rawValue] = level.rawValue } }
+        if let speaking = result.speaking { skills["speaking"] = speaking.level.rawValue }
+        if let writing = result.writing { skills["writing"] = writing.level.rawValue }
+        self.skills = skills
     }
 }
 

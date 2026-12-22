@@ -213,11 +213,16 @@ struct UsageGuideView: View {
             icon: "stopwatch.fill",
             tint: AppTheme.streak,
             steps: [
+                .init(icon: "chart.bar.doc.horizontal", title: LE("تحديد المستوى", "Placement")),
                 .init(icon: "timer", title: LE("محاكاة", "Mock test")),
                 .init(icon: "number", title: LE("Band تقريبي", "Approx. band")),
                 .init(icon: "hexagon.fill", title: LE("مهاراتي", "My skills"))
             ],
             points: [
+                LE("«اختبار تحديد المستوى» في «التدريب» يتكيّف مع إجاباتك ويحدد مستواك ومستوى كل مهارة في 10 إلى 15 دقيقة. اختر «لا أعرف» بدل التخمين لنتيجة أدق، ويمكنك إضافة قسمي التحدّث والكتابة. بعده تختار أن تبدأ من مستواك، فتُعلَّم المستويات الأقل في المسار على أنك تجاوزتها، ويكتب لك المدرّب تقريرًا وخطة لأسبوعين.",
+                   "The placement test in Practice adapts to your answers and finds your level and each skill's level in 10 to 15 minutes. Choose “I don't know” instead of guessing for a more accurate result, and add the speaking and writing parts if you like. Afterwards you can start at your level, the lower levels are marked as passed in your path, and your coach writes a report and a two-week plan."),
+                LE("أعد الاختبار كل شهر تقريبًا لترى تقدّمك في رسم يقارن نتائجك.",
+                   "Retake it about once a month to see your progress on a chart of your results."),
                 LE("«اختبار تجريبي كامل» يقدّم IELTS Listening أو Reading بأربعين سؤالًا ووقت حقيقي، بلا تصحيح حتى التسليم، مع خيار وقت إضافي 25٪.",
                    "The full mock test gives IELTS Listening or Reading with 40 questions and real timing, no marking until you submit, and an optional 25% extra time."),
                 LE("في «أنا ثم مهاراتي ومستواي» ترى ست مهارات ومستواك التقريبي في CEFR واقتراحًا لما تركّز عليه. هذه تقديرات تعليمية وليست شهادات.",

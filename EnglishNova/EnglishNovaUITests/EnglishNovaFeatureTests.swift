@@ -46,6 +46,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("8 Daily episode") { dailyEpisode() }
         step("9 Interactive story") { story() }
         step("10 Audio games") { games() }
+        step("10b Placement test") { placement() }
         step("11 Settings and voices") { settings() }
         step("12 Delete test account") { deleteAccount() }
         attachReport()
@@ -307,6 +308,57 @@ final class EnglishNovaFeatureTests: XCTestCase {
             backToRoot()
         }
     }
+
+    private func placement() {
+        openTab("التدريب")
+        tap("اختبار تحديد المستوى", contains: true, timeout: 8)
+        // The simulator has no microphone input: run the multiple-choice and writing parts.
+        let speaking = app.switches.matching(NSPredicate(format: "label CONTAINS %@", "قسم التحدّث")).firstMatch
+        if speaking.waitForExistence(timeout: 6), (speaking.value as? String) == "1" { speaking.tap() }
+        let writing = app.switches.matching(NSPredicate(format: "label CONTAINS %@", "قسم الكتابة")).firstMatch
+        let writes = writing.exists && writing.isEnabled
+        tap("ابدأ الاختبار", timeout: 8)
+        var answered = 0
+        let choice = app.buttons.matching(identifier: "placement.choice").firstMatch
+        let dontKnow = app.buttons.matching(identifier: "placement.dontKnow").firstMatch
+        while answered < 30, dontKnow.waitForExistence(timeout: 8) {
+            let play = app.buttons.matching(identifier: "placement.play").firstMatch
+            if play.exists, play.isEnabled { play.tap(); sleep(1) }
+            // Alternate a first-choice answer and "I don't know" to exercise both.
+            if answered % 2 == 0, choice.exists, choice.isEnabled {
+                choice.tap()
+                tap("التالي", timeout: 3)
+            } else {
+                dontKnow.tap()
+            }
+            answered += 1
+        }
+        check(answered >= 12 && answered <= 25, "adaptive test asked between 12 and 25 questions (\(answered))")
+        if writes {
+            let editor = app.textViews.firstMatch
+            if check(editor.waitForExistence(timeout: 8), "writing part shown") {
+                editor.tap()
+                editor.typeText("My name is Sam. I live in Riyadh and I like reading books and playing football with my friends.")
+                tap("سلّم الكتابة", timeout: 4)
+            }
+        }
+        let result = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "مستواك المقترح")).firstMatch
+        check(result.waitForExistence(timeout: 60), "placement result shown")
+        check(text("حُفظت النتيجة تلقائيًا").waitForExistence(timeout: 10), "placement result saved automatically")
+        shot("placement-result")
+        let report = app.staticTexts.matching(NSPredicate(format: "label == %@", "تقرير مدرّبك")).firstMatch
+        if account.isEmpty == false {
+            check(waitUntil(timeout: 60) { report.exists && !self.text("مدرّبك يكتب تقريرك…").exists }, "coach's placement report written")
+            shot("placement-report")
+        }
+        let apply = app.buttons.matching(identifier: "placement.apply").firstMatch
+        if scrollTo(apply) { apply.tap() }
+        check(waitUntil(timeout: 10) { self.app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "طُبّق المستوى")).firstMatch.exists },
+              "placement level applied")
+        backToRoot()
+    }
+
+    private var account: String { sessionToken ?? "" }
 
     private func settings() {
         openTab("أنا")

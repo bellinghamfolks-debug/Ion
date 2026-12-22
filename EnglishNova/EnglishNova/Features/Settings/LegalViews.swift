@@ -79,6 +79,10 @@ struct PrivacyView: View {
                 "قد يُحفظ بعد المكالمة: ملاحظات قصيرة وأخطاء لتذكّرها في المكالمة التالية (إذا فعّلت «المدرّس يتذكّر مكالماتي»)، وملخّص قصير للمكالمة (إذا فعّلت «حفظ ملخّصات المكالمات»)، وإحصاءات فنية مثل مدة المكالمة وكمية الصوت المرسل والمستقبَل لمعرفة الأعطال. يمكنك إيقاف الذاكرة والملخّصات أو حذفهما من «الإعدادات ثم الخصوصية».",
                 "للمكالمة حد زمني ورصيد يومي لحماية الخدمة."
             ]),
+            .init(title: "اختبار تحديد المستوى", paragraphs: [
+                "أسئلة الاختيار من متعدد تُصحَّح على جهازك. إذا كنت مسجلًا وأجبت عن قسمي التحدّث أو الكتابة، يُرسل نص إجابتك المكتوبة أو النص الذي تعرّف إليه الجهاز من كلامك إلى الخادم ومنه إلى خدمة الذكاء الاصطناعي لتقييمه، ولا يُحفظ هذا النص على الخادم. التسجيل الصوتي نفسه لا يُرسل.",
+                "تُحفظ نتيجة الاختبار (المستوى ومستوى كل مهارة والثقة وعدد الأسئلة والمدة) في سجلك لتتابع تقدّمك، ويُحفظ تقرير المدرّب مع ملاحظاته. لا تُحفظ إجاباتك على الخادم."
+            ]),
             .init(title: "الأصوات الطبيعية", paragraphs: [
                 "تُنشأ الأصوات الطبيعية للجمل التعليمية على الخادم وتُحفظ مؤقتًا على جهازك وعلى الخادم لتسريع تشغيلها لاحقًا. لا يُرسل في هذه العملية شيء من كلامك أو بياناتك الشخصية، بل نص الجملة التعليمية فقط."
             ]),
@@ -160,6 +164,10 @@ struct PrivacyView: View {
                 "During a call your voice is streamed live to the EnglishNova server and from there to the AI service so the tutor can understand you and reply by voice. The call's audio recording is not stored on the server.",
                 "After a call the server may keep: short notes and mistakes to remember next time (if My tutor remembers my calls is on), a short call summary (if Keep call summaries is on), and technical statistics such as call length and how much audio was sent and received, to find faults. You can turn memory and summaries off or delete them in Settings › Privacy.",
                 "Calls have a time limit and a daily allowance to protect the service."
+            ]),
+            .init(title: "Placement test", paragraphs: [
+                "Multiple-choice questions are marked on your device. If you are signed in and answer the speaking or writing parts, your written text, or the text your device recognised from your speech, is sent to the server and on to the AI service to be rated; that text is not kept on the server. The audio recording itself is not sent.",
+                "The test outcome (level, the level of each skill, confidence, number of questions and time) is kept in your history so you can follow your progress, and the coach's report is kept with its notes. Your answers are not kept on the server."
             ]),
             .init(title: "Natural voices", paragraphs: [
                 "Natural voices for learning sentences are generated on the server and cached on your device and the server so they play faster later. Only the learning sentence's text is sent, never your speech or personal data."

@@ -198,6 +198,14 @@ require("Sign in with Apple" not in legal_copy and "تسجيل الدخول با
 require("Google ID token" in legal_copy and "رمز هوية صادرًا من Google" in legal_copy,
         "Privacy copy does not accurately document Google sign-in")
 
+import subprocess as _subprocess
+_bank = _subprocess.run([sys.executable, str(ROOT / "Scripts" / "build_placement_bank.py"), "--check"],
+                        capture_output=True, text=True)
+require(_bank.returncode == 0, "Placement question bank is invalid or out of date:\n" + _bank.stdout[-1500:])
+_bank_items = json.loads((APP / "Resources" / "Placement" / "placement_bank.json").read_text(encoding="utf-8"))["items"]
+require(len(_bank_items) == manifest.get("placementQuestions"),
+        f"PROJECT_MANIFEST placementQuestions={manifest.get('placementQuestions')} but the bank has {len(_bank_items)}")
+
 if errors:
     print("EnglishNova release validation: FAILED\n")
     for item in errors:

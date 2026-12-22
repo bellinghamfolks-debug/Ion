@@ -19,7 +19,8 @@ struct SemanticValidation {
         let lessons = catalog.levels.flatMap(\.units).flatMap(\.lessons)
         precondition(catalog.levels.count == 6)
         precondition(lessons.count == 360)
-        precondition(PlacementQuestionBank.all.count == 48)
+        precondition(PlacementQuestionBank.all.count >= 390)
+        precondition(PlacementQuestionBank.all.allSatisfy { $0.choices.count == 4 && $0.choices.contains($0.answer) })
         precondition(ConversationLibrary.scenarios.count == 12)
         precondition(InteractiveStoryLibrary.stories.count == 12)
         precondition(AdvancedPracticeLibrary.ieltsSpeakingQuestions.count == 12)
@@ -48,7 +49,7 @@ struct SemanticValidation {
             precondition(story.scenes.flatMap(\.choices).allSatisfy { sceneIDs.contains($0.nextSceneID) })
         }
 
-        var engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all)
+        var engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all, seed: 7)
         while !engine.shouldFinish, let question = engine.nextQuestion() {
             engine.submit(question: question, selectedAnswer: question.answer)
         }

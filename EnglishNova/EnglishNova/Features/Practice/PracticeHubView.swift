@@ -2,8 +2,21 @@ import SwiftUI
 
 struct PracticeHubView: View {
     @EnvironmentObject private var account: AccountService
+    @EnvironmentObject private var container: AppContainer
+    @EnvironmentObject private var session: UserSession
     @State private var searchText = ""
     @State private var quota: AIQuota?
+    @State private var lastPlacement: Date?
+
+    /// "Find your level", or a reminder to measure progress when the last test is over a month old.
+    private var placementDetail: String {
+        guard let lastPlacement else { return LE("اعرف مستواك الحالي في 10 إلى 15 دقيقة", "Find your current level in 10 to 15 minutes") }
+        let days = Calendar.current.dateComponents([.day], from: lastPlacement, to: .now).day ?? 0
+        if days >= 30 {
+            return LfE("مرّ %@ يومًا على آخر اختبار: أعده لتقيس تقدّمك", "%@ days since your last test: retake it to measure your progress", "\(days)")
+        }
+        return LfE("آخر اختبار قبل %@ يومًا", "Last taken %@ days ago", "\(days)")
+    }
 
     private struct Entry: Identifiable {
         let id: String
@@ -103,8 +116,8 @@ struct PracticeHubView: View {
                       detail: LE("أسئلة تدريبية واختبارات ومقابلات", "Practice questions, tests and interviews"),
                       systemImage: "doc.text.magnifyingglass", tint: AppTheme.brand) { AnyView(AdvancedPreparationHubView()) },
                 Entry(id: "placement", title: L("اختبار تحديد المستوى"),
-                      detail: LE("اعرف مستواك الحالي", "Find your current level"),
-                      systemImage: "chart.bar.doc.horizontal", tint: AppTheme.accentTeal) { AnyView(PlacementTestView()) },
+                      detail: placementDetail,
+                      systemImage: "chart.bar.doc.horizontal", tint: AppTheme.accentTeal) { AnyView(PlacementTestView(startingLevel: session.selectedLevel)) },
                 Entry(id: "pathways", title: L("مسارات التعلّم"),
                       detail: LE("سفر، عمل، دراسة، وغيرها", "Travel, work, study and more"),
                       systemImage: "point.topleft.down.to.point.bottomright.curvepath", tint: AppTheme.accentTeal) { AnyView(LearningPathwaysView()) }
@@ -156,6 +169,10 @@ struct PracticeHubView: View {
         .searchable(text: $searchText, prompt: LE("ابحث عن تدريب", "Search practice"))
         .diagnosticsScreen("Practice")
         .navigationTitle(L("التدريب"))
+        .task {
+            let progress = await container.progressRepository.snapshot()
+            lastPlacement = progress.placementHistory.last?.date ?? progress.lastPlacementResult?.completedAt
+        }
         .task(id: account.isAuthenticated) {
             quota = account.isAuthenticated ? try? await AIStudioService().quota() : nil
         }

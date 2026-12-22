@@ -9,7 +9,7 @@ struct PathView: View {
     @StateObject private var model = CurriculumViewModel()
     @State private var didLoad = false
 
-    enum LessonState { case done, next, ahead }
+    enum LessonState { case done, next, ahead, testedOut }
 
     var body: some View {
         ScrollView {
@@ -75,6 +75,13 @@ struct PathView: View {
                 .accessibilityAddTraits(.isHeader)
             Text(L(course.descriptionAr))
                 .foregroundStyle(.secondary)
+            if model.progress.testedOutLevels.contains(course.level) {
+                Label(LE("تجاوزت هذا المستوى في اختبار تحديد المستوى. دروسه مفتوحة للمراجعة متى شئت.",
+                         "You passed this level in your placement test. Its lessons stay open for review."),
+                      systemImage: "checkmark.seal.fill")
+                    .font(.subheadline)
+                    .foregroundStyle(AppTheme.success)
+            }
             AccessibleProgressView(
                 title: LfE("%@ من %@ دروس مكتملة", "%@ of %@ lessons done", "\(done)", "\(lessons.count)"),
                 value: lessons.isEmpty ? 0 : Double(done) / Double(lessons.count)
@@ -181,11 +188,14 @@ struct PathView: View {
             return LfE("%@، الدرس التالي، %@ دقائق", "%@, up next, %@ minutes", title, "\(LessonDuration.minutes(for: lesson))")
         case .ahead:
             return LfE("%@، لم يبدأ بعد", "%@, not started", title)
+        case .testedOut:
+            return LfE("%@، تجاوزته باختبار تحديد المستوى، ويمكنك مراجعته", "%@, passed by your placement test, open to review", title)
         }
     }
 
     private func state(for lesson: Lesson, in course: CourseLevel) -> LessonState {
         if model.progress.lessons[lesson.id]?.completedAt != nil { return .done }
+        if model.progress.testedOutLevels.contains(course.level) { return .testedOut }
         let firstOpen = course.units.flatMap(\.lessons).first { model.progress.lessons[$0.id]?.completedAt == nil }
         return firstOpen?.id == lesson.id ? .next : .ahead
     }
@@ -195,6 +205,7 @@ struct PathView: View {
         case .done: return AnyShapeStyle(AppTheme.success)
         case .next: return AnyShapeStyle(AppTheme.brandGradient)
         case .ahead: return AnyShapeStyle(Color.secondary.opacity(0.15))
+        case .testedOut: return AnyShapeStyle(AppTheme.success.opacity(0.45))
         }
     }
 
@@ -203,6 +214,7 @@ struct PathView: View {
         case .done: return "checkmark"
         case .next: return "play.fill"
         case .ahead: return "circle.fill"
+        case .testedOut: return "checkmark.seal"
         }
     }
 }

@@ -52,6 +52,9 @@ final class LiveTutorCall: ObservableObject {
         summary = nil
         seconds = 0
         status = nil
+        recentRestarts = []
+        gaveUpRestarting = false
+        silentRestarts = 0
         phase = .connecting
         Task { await connect(token: token, language: language, voice: voice, context: context) }
     }
@@ -218,6 +221,11 @@ final class LiveTutorCall: ObservableObject {
     private var lastMicBuffer = Date()
     private var restarting = false
     private var silentRestarts = 0
+    /// When the current engine was built: turning echo cancellation on makes iOS post one
+    /// configuration change right after start, which must not trigger another rebuild.
+    private var lastBuild = Date.distantPast
+    private var recentRestarts: [Date] = []
+    private var gaveUpRestarting = false
     private var listenOnly = false
     private var microphoneDenied = false
     /// What really happened during the call, sent to the server for diagnosis.
@@ -282,8 +290,11 @@ final class LiveTutorCall: ObservableObject {
         configObserver = NotificationCenter.default.addObserver(
             forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main
         ) { [weak self] _ in
-            // The route or format changed (speaker, headphones, echo cancellation): iOS stopped the engine.
-            Task { @MainActor in self?.restartEngine() }
+            // The route or format changed (speaker, headphones): iOS stopped the engine.
+            Task { @MainActor in
+                guard let self, Date().timeIntervalSince(self.lastBuild) > 1.5 else { return }
+                self.restartEngine()
+            }
         }
         engine.prepare()
         do {
@@ -294,6 +305,7 @@ final class LiveTutorCall: ObservableObject {
             throw error
         }
         player.play()
+        lastBuild = Date()
         let held = heldPlayback
         heldPlayback.removeAll()
         held.forEach(play)
@@ -307,17 +319,49 @@ final class LiveTutorCall: ObservableObject {
         if engine.isRunning { engine.stop() }
     }
 
+    /// Brings the audio back after iOS stopped it. Cheap first (start the same engine
+    /// again), rebuilding only when that fails, and never more than once every two seconds:
+    /// rebuilding on every notification made the engine restart itself in a loop and froze
+    /// the screen. If restarts keep coming, echo cancellation is turned off, and after that
+    /// the call stops trying and tells the learner.
     private func restartEngine() {
-        guard phase == .live, !restarting else { return }
+        guard phase == .live, !restarting, !gaveUpRestarting else { return }
+        let now = Date()
+        recentRestarts = recentRestarts.filter { now.timeIntervalSince($0) < 30 }
+        if let last = recentRestarts.last, now.timeIntervalSince(last) < 2 { return }
         restarting = true
         defer { restarting = false }
+        recentRestarts.append(now)
         stats["restarts", default: 0] += 1
-        _ = AudioCenter.shared.begin(.call)
-        AudioCenter.shared.end()  // keep the hold count balanced; the call still holds its own
-        do {
-            try buildAndStartEngine(voiceProcessing: voiceProcessing)
-        } catch {
+        if recentRestarts.count >= 5 && voiceProcessing {
+            // Echo cancellation is what keeps reconfiguring on this route: carry on without it.
+            stats["noVoiceProcessing", default: 0] += 1
+            recentRestarts.removeAll()
             try? buildAndStartEngine(voiceProcessing: false)
+            lastMicBuffer = Date()
+            return
+        }
+        if recentRestarts.count >= 8 {
+            gaveUpRestarting = true
+            status = LE("الصوت في جهازك يتغيّر باستمرار. جرّب السماعات أو أعد الاتصال.",
+                        "The audio on your device keeps changing. Try earphones or call again.")
+            return
+        }
+        do {
+            if !engine.isRunning {
+                engine.prepare()
+                try engine.start()
+            }
+            if !player.isPlaying { player.play() }
+            let held = heldPlayback
+            heldPlayback.removeAll()
+            held.forEach(play)
+        } catch {
+            do {
+                try buildAndStartEngine(voiceProcessing: voiceProcessing)
+            } catch {
+                try? buildAndStartEngine(voiceProcessing: false)
+            }
         }
         lastMicBuffer = Date()
     }
@@ -392,9 +436,9 @@ final class LiveTutorCall: ObservableObject {
         let frames = pcm.count / 2
         guard frames > 0 else { return }
         guard engine.isRunning else {
-            // The engine is restarting: keep the tutor's words and play them as soon as it is back.
+            // The engine is restarting: keep the tutor's words and play them as soon as it is back
+            // (the once-a-second check brings the engine back; restarting here per chunk caused a loop).
             heldPlayback.append(pcm)
-            restartEngine()
             return
         }
         guard let buffer = AVAudioPCMBuffer(pcmFormat: tutorFormat, frameCapacity: AVAudioFrameCount(frames)) else { return }

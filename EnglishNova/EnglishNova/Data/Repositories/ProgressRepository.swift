@@ -101,6 +101,14 @@ actor ProgressRepository: ProgressRepositoryProtocol {
     func savePlacementResult(_ result: PlacementResult) async {
         var value = await snapshot()
         value.lastPlacementResult = result
+        value.placementHistory = Array((value.placementHistory.filter { $0.date != result.completedAt }
+                                        + [PlacementHistoryEntry(result: result)]).suffix(24))
+        await persist(value)
+    }
+
+    func setTestedOutLevels(_ levels: [CEFRLevel]) async {
+        var value = await snapshot()
+        value.testedOutLevels = levels
         await persist(value)
     }
 

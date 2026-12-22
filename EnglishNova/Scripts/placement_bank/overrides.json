@@ -1,0 +1,153 @@
+{
+ "a0-g6": {
+  "choices": [
+   "an",
+   "a",
+   "two",
+   "these"
+  ]
+ },
+ "a0-r12": {
+  "level": "A1"
+ },
+ "a0-p1": {
+  "choices": [
+   "I need help, please.",
+   "I am help, please.",
+   "Help is me.",
+   "You help need, please."
+  ]
+ },
+ "a1-v1": {
+  "level": "A2"
+ },
+ "a1-p2": {
+  "prompt": "Your delivery is not correct. What do you tell customer service?",
+  "promptAr": "طلبك غير صحيح. ماذا تقول لخدمة العملاء؟",
+  "choices": [
+   "I received the wrong item.",
+   "I am the wrong item.",
+   "I received item wrong.",
+   "The item received me."
+  ]
+ },
+ "a2-v5": {
+  "level": "B2"
+ },
+ "a2-g8": {
+  "level": "B2",
+  "explanationAr": "القاعدة: be used to + -ing للتعبير عن الاعتياد على شيء."
+ },
+ "a2-g9": {
+  "level": "B1"
+ },
+ "a2-p11": {
+  "choices": [
+   "Just to confirm, the appointment is at ten, right?",
+   "Just to confirm, the appointment is on ten, right?",
+   "Just for confirm, the appointment is at ten, right?",
+   "Just to confirm, is the appointment at ten, isn't it?"
+  ]
+ },
+ "b1-v1": {
+  "choices": [
+   "able to be trusted and depended on",
+   "costing a large amount of money",
+   "lasting for only a short time",
+   "mysterious and hard to understand"
+  ],
+  "explanationAr": "reliable تعني موثوقًا أو يمكن الاعتماد عليه (can be trusted and depended on)."
+ },
+ "b1-g12": {
+  "choices": [
+   "will be built",
+   "will build",
+   "is built",
+   "has built"
+  ],
+  "promptAr": "اختر الصيغة الصحيحة لإكمال الجملة."
+ },
+ "b1-r5": {
+  "level": "A2"
+ },
+ "b1-l1": {
+  "level": "A2"
+ },
+ "b1-l4": {
+  "level": "A2"
+ },
+ "b1-p8": {
+  "choices": [
+   "Thanks for your help. Have a nice day.",
+   "I have to hang up now because I'm busy.",
+   "Thank for your help. Have nice day.",
+   "Thanks for your help. Have a nice day to you."
+  ],
+  "level": "A2"
+ },
+ "b2-g2": {
+  "choices": [
+   "would have found",
+   "would find",
+   "will find",
+   "had found"
+  ]
+ },
+ "b2-g6": {
+  "level": "B1"
+ },
+ "b2-r3": {
+  "level": "B1"
+ },
+ "b2-p7": {
+  "choices": [
+   "That's a good question. Let me check and get back to you today.",
+   "That's a good question, but it isn't my job to know the answer.",
+   "That's a good question, so I'll guess the answer for you now.",
+   "That's a good question. Let me check and get back on you today."
+  ]
+ },
+ "b2-r8": {
+  "level": "B1"
+ },
+ "b2-l1": {
+  "choices": [
+   "The schedule might be too ambitious.",
+   "The budget has already been approved.",
+   "The team is too large.",
+   "The proposal has no benefit."
+  ]
+ },
+ "c1-g12": {
+  "level": "B2"
+ },
+ "c1-g13": {
+  "choices": [
+   "sign",
+   "signed",
+   "to sign",
+   "will sign"
+  ]
+ },
+ "c1-r7": {
+  "level": "B2"
+ },
+ "c1-l5": {
+  "level": "B2",
+  "explanationAr": "قال المتحدث بنبرة تهكمية: Oh, brilliant عندما أُلغي القطار."
+ },
+ "c1-l9": {
+  "level": "B1"
+ },
+ "c1-l11": {
+  "level": "B2"
+ },
+ "c1-l12": {
+  "choices": [
+   "The action was both insufficient and overdue.",
+   "The action was taken much too early.",
+   "The action resolved the problem completely.",
+   "No action was taken at all."
+  ]
+ }
+}

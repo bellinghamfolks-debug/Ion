@@ -54,6 +54,34 @@ actor NaturalVoiceStore {
         return result
     }
 
+    /// The clip for a line about to be played. A new clip takes the server four to seven seconds, so this
+    /// waits up to `NaturalVoicePreferences.maxWait` before the caller uses the phone's voice (only when
+    /// the clip really can't be had: offline, signed out or a server error, which return at once).
+    func clipForPlayback(text: String, voice: String, style: String) async -> URL? {
+        if let local = localFile(text: text, voice: voice, style: style) { return local }
+        let started = Date()
+        let wait = NaturalVoicePreferences.maxWait
+        let download = Task { await self.clip(text: text, voice: voice, style: style) }
+        // A real race: whichever finishes first decides. (A task group would still wait for the download
+        // after the timer fired, which left silence and then the phone's voice anyway.)
+        let file: URL? = await withCheckedContinuation { continuation in
+            let once = ResumeOnce(continuation)
+            Task.detached { once.resume(await download.value) }
+            Task.detached {
+                try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000))
+                once.resume(nil)
+            }
+        }
+        if file == nil {
+            let seconds = Date().timeIntervalSince(started)
+            DiagnosticsCenter.shared.log("voice", "صوت الجوال بدل الصوت الطبيعي",
+                                         ["reason": seconds >= wait - 0.1 ? "timeout" : "unavailable",
+                                          "ms": String(Int(seconds * 1000)), "voice": voice, "style": style,
+                                          "chars": String(text.count)])
+        }
+        return file
+    }
+
     /// Downloads ahead of time (e.g. the words and sentences of a lesson).
     func prefetch(_ items: [(text: String, style: String)], voice: String) async {
         for item in items where localFile(text: item.text, voice: voice, style: item.style) == nil {
@@ -108,10 +136,28 @@ actor NaturalVoiceStore {
     }
 }
 
+/// Resumes a continuation exactly once, from whichever side gets there first.
+private final class ResumeOnce: @unchecked Sendable {
+    private let lock = NSLock()
+    private var continuation: CheckedContinuation<URL?, Never>?
+
+    init(_ continuation: CheckedContinuation<URL?, Never>) { self.continuation = continuation }
+
+    func resume(_ value: URL?) {
+        lock.lock()
+        let pending = continuation
+        continuation = nil
+        lock.unlock()
+        pending?.resume(returning: value)
+    }
+}
+
 /// The learner's natural-voice preferences.
 enum NaturalVoicePreferences {
     static let enabledKey = "naturalVoice.enabled"
     static let genderKey = "naturalVoice.gender"   // "female" | "male"
+    /// Longest wait for a natural clip that is not on the device yet (a new one takes 4–7 s to make).
+    static let maxWait: Double = 9
 
     static var isEnabled: Bool {
         UserDefaults.standard.object(forKey: enabledKey) as? Bool ?? true

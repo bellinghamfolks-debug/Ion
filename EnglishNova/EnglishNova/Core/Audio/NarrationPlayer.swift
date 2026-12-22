@@ -43,11 +43,13 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
         for index in lines.indices where index >= start {
             guard run == token else { return }
             current = index
-            // Fetch the next line while this one plays.
-            if index + 1 < lines.count {
-                let next = lines[index + 1]
+            // Fetch the next few lines while this one plays (each takes seconds to make the first time).
+            if NaturalVoicePreferences.isEnabled {
+                let upcoming = Array(lines[(index + 1)..<min(index + 4, lines.count)])
                 Task.detached(priority: .utility) {
-                    _ = await NaturalVoiceStore.shared.clip(text: next.text, voice: next.voice, style: next.style)
+                    for next in upcoming {
+                        _ = await NaturalVoiceStore.shared.clip(text: next.text, voice: next.voice, style: next.style)
+                    }
                 }
             }
             await speak(lines[index])
@@ -93,20 +95,8 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
     private func speak(_ line: Line) async {
         var file: URL?
         if NaturalVoicePreferences.isEnabled {
-            let store = NaturalVoiceStore.shared
-            file = await store.localFile(text: line.text, voice: line.voice, style: line.style)
-            if file == nil {
-                // Wait at most two seconds for a natural clip; otherwise speak with the
-                // device voice now and let the clip finish downloading for next time.
-                let download = Task { await store.clip(text: line.text, voice: line.voice, style: line.style) }
-                file = await withTaskGroup(of: URL?.self) { group in
-                    group.addTask { await download.value }
-                    group.addTask { try? await Task.sleep(nanoseconds: 2_000_000_000); return nil }
-                    let first = await group.next() ?? nil
-                    group.cancelAll()
-                    return first
-                }
-            }
+            // Waits long enough for a new clip to be made; the phone's voice is only a last resort.
+            file = await NaturalVoiceStore.shared.clipForPlayback(text: line.text, voice: line.voice, style: line.style)
         }
         await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
             finishLine = continuation

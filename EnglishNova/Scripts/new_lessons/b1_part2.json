@@ -12,9 +12,9 @@
           "id": "b1-x-u3-l1",
           "titleAr": "بناء عادات صحية",
           "titleEn": "Building Healthy Habits",
-          "objectiveAr": "أن تتعلم التحدث عن العادات اليومية وأسلوب الحياة الصحي باستخدام مفردات مناسبة للمستوى المتوسط.",
-          "modelSentence": "I am trying to build healthier habits by going for a walk every morning before work.",
-          "modelSentenceArabic": "أحاول بناء عادات أكثر صحة من خلال الذهاب في نزهة كل صباح قبل العمل.",
+          "objectiveAr": "وصف عادة يومية وتغيير تدريجي فيها مع ذكر السبب والتكرار.",
+          "modelSentence": "I am trying to stay active by going for a walk before work.",
+          "modelSentenceArabic": "أحاول الحفاظ على نشاطي بالذهاب في نزهة قبل العمل.",
           "vocabulary": [
             {
               "english": "healthy lifestyle",
@@ -50,29 +50,30 @@
             },
             {
               "english": "get into shape",
-              "arabic": "يستعيد لياقته البدنية",
+              "arabic": "يحسّن لياقته البدنية",
               "example": "I joined a gym last month to get into shape for summer.",
-              "exampleArabic": "انضممت إلى نادٍ رياضي الشهر الماضي لأستعيد لياقتي البدنية استعدادًا للصيف.",
+              "exampleArabic": "انضممت إلى نادٍ رياضي الشهر الماضي لأحسّن لياقتي البدنية استعدادًا للصيف.",
               "partOfSpeech": "idiom",
               "phonetic": "/ɡɛt ˈɪntə ʃeɪp/"
             },
             {
               "english": "routine",
-              "arabic": "روتين",
+              "arabic": "نظام معتاد، روتين",
               "example": "A morning routine helps me feel organized and calm.",
               "exampleArabic": "يساعدني روتين الصباح على الشعور بالتنظيم والهدوء.",
               "partOfSpeech": "noun",
               "phonetic": "/ruːˈtiːn/"
             }
-          ]
+          ],
+          "objectiveEn": "Describe a daily habit and a gradual change, giving a reason and frequency."
         },
         {
           "id": "b1-x-u3-l2",
           "titleAr": "إدارة التوتر والراحة",
           "titleEn": "Managing Stress and Rest",
-          "objectiveAr": "أن تكتسب مفردات للحديث عن التوتر والاسترخاء والصحة النفسية في الحياة اليومية.",
-          "modelSentence": "Whenever I feel stressed, I take a short break to clear my mind and relax.",
-          "modelSentenceArabic": "كلما شعرت بالتوتر، آخذ استراحة قصيرة لأصفّي ذهني وأسترخي.",
+          "objectiveAr": "وصف سبب التوتر وطريقة شخصية للاسترخاء وطلب مساعدة محددة.",
+          "modelSentence": "When I feel stressed out, I take a break to unwind.",
+          "modelSentenceArabic": "عندما أشعر بتوتر شديد، آخذ استراحة لأسترخي.",
           "vocabulary": [
             {
               "english": "stressed out",
@@ -122,15 +123,16 @@
               "partOfSpeech": "adjective",
               "phonetic": "/ˌoʊvərˈwɛlmd/"
             }
-          ]
+          ],
+          "objectiveEn": "Describe a cause of stress, a personal way to unwind, and a specific request for help."
         },
         {
           "id": "b1-x-u3-l3",
           "titleAr": "التكنولوجيا في حياتنا اليومية",
           "titleEn": "Technology in Our Daily Lives",
-          "objectiveAr": "أن تتعلم التحدث عن استخدام الأجهزة والتطبيقات في المهام اليومية بطريقة طبيعية.",
-          "modelSentence": "These days I use my phone to do almost everything, from paying bills to ordering food.",
-          "modelSentenceArabic": "في هذه الأيام أستخدم هاتفي لإنجاز كل شيء تقريبًا، من دفع الفواتير إلى طلب الطعام.",
+          "objectiveAr": "شرح استخدام تطبيق وربط وظيفة محددة بفائدتها اليومية.",
+          "modelSentence": "This app helps me save time when I plan my journey.",
+          "modelSentenceArabic": "يساعدني هذا التطبيق على توفير الوقت عندما أخطط لرحلتي.",
           "vocabulary": [
             {
               "english": "device",
@@ -167,8 +169,8 @@
             {
               "english": "wireless",
               "arabic": "لاسلكي",
-              "example": "Most modern headphones are wireless now.",
-              "exampleArabic": "معظم سماعات الرأس الحديثة لاسلكية الآن.",
+              "example": "These headphones are wireless, so I do not need a cable.",
+              "exampleArabic": "هذه السماعات لاسلكية، لذا لا أحتاج إلى كابل.",
               "partOfSpeech": "adjective",
               "phonetic": "/ˈwaɪərləs/"
             },
@@ -180,13 +182,14 @@
               "partOfSpeech": "verb phrase",
               "phonetic": "/seɪv taɪm/"
             }
-          ]
+          ],
+          "objectiveEn": "Explain how to use an app and link a specific function to its everyday benefit."
         },
         {
           "id": "b1-x-u3-l4",
           "titleAr": "البقاء آمنًا على الإنترنت",
           "titleEn": "Staying Safe Online",
-          "objectiveAr": "أن تكتسب مفردات للحديث عن الأمان الرقمي وحماية المعلومات الشخصية على الإنترنت.",
+          "objectiveAr": "وصف رسالة مريبة وسبب الشك فيها والإجراء المتخذ للتحقق.",
           "modelSentence": "You should never share your password, even with people you trust online.",
           "modelSentenceArabic": "يجب ألا تشارك كلمة المرور الخاصة بك أبدًا، حتى مع من تثق بهم عبر الإنترنت.",
           "vocabulary": [
@@ -217,8 +220,8 @@
             {
               "english": "log out",
               "arabic": "يسجّل الخروج",
-              "example": "Always log out when you use a public computer.",
-              "exampleArabic": "سجّل الخروج دائمًا عندما تستخدم حاسوبًا عامًا.",
+              "example": "Remember to log out of your account before leaving the public computer.",
+              "exampleArabic": "تذكر تسجيل الخروج من حسابك قبل مغادرة الحاسوب العام.",
               "partOfSpeech": "phrasal verb",
               "phonetic": "/lɒɡ aʊt/"
             },
@@ -238,15 +241,16 @@
               "partOfSpeech": "phrasal verb",
               "phonetic": "/bæk ʌp/"
             }
-          ]
+          ],
+          "objectiveEn": "Describe a suspicious message, explain the concern, and state an action taken to check it."
         },
         {
           "id": "b1-x-u3-l5",
           "titleAr": "العناية بالبيئة",
           "titleEn": "Caring for the Environment",
-          "objectiveAr": "أن تتعلم مفردات أساسية للحديث عن البيئة والعادات اليومية الصديقة للبيئة.",
-          "modelSentence": "Small actions, like recycling and saving water, can really help the environment.",
-          "modelSentenceArabic": "الأفعال الصغيرة، مثل إعادة التدوير وتوفير الماء، يمكن أن تساعد البيئة حقًا.",
+          "objectiveAr": "اقتراح إجراءين يوميين لتقليل النفايات وتوفير الطاقة مع تفسير الغرض.",
+          "modelSentence": "We recycle paper and turn off unused lights to save energy.",
+          "modelSentenceArabic": "نعيد تدوير الورق ونطفئ الأضواء غير المستخدمة لتوفير الطاقة.",
           "vocabulary": [
             {
               "english": "recycle",
@@ -296,7 +300,8 @@
               "partOfSpeech": "noun phrase",
               "phonetic": "/ˈklaɪmət tʃeɪndʒ/"
             }
-          ]
+          ],
+          "objectiveEn": "Suggest two everyday actions to reduce waste and save energy, explaining their purpose."
         }
       ]
     },
@@ -311,7 +316,7 @@
           "id": "b1-x-u4-l1",
           "titleAr": "العادات والتقاليد",
           "titleEn": "Customs and Traditions",
-          "objectiveAr": "أن تتعلم التحدث عن العادات والتقاليد في ثقافات مختلفة باستخدام مفردات مناسبة.",
+          "objectiveAr": "وصف تقليد عائلي وكيف انتقل بين الأجيال.",
           "modelSentence": "In my country, it is a tradition to visit relatives during the holidays.",
           "modelSentenceArabic": "في بلدي، من التقاليد أن نزور الأقارب خلال أيام العطلات.",
           "vocabulary": [
@@ -363,13 +368,14 @@
               "partOfSpeech": "noun",
               "phonetic": "/ˈfɛstɪvl/"
             }
-          ]
+          ],
+          "objectiveEn": "Describe a family tradition and how it passed between generations."
         },
         {
           "id": "b1-x-u4-l2",
           "titleAr": "احترام الاختلافات الثقافية",
           "titleEn": "Respecting Cultural Differences",
-          "objectiveAr": "أن تكتسب مفردات للحديث عن التنوع الثقافي واحترام عادات الآخرين.",
+          "objectiveAr": "السؤال عن عادة اجتماعية والتعبير عن اختلاف باحترام دون تعميم.",
           "modelSentence": "When you travel abroad, it is polite to respect local customs and beliefs.",
           "modelSentenceArabic": "عندما تسافر إلى الخارج، من المهذّب أن تحترم العادات والمعتقدات المحلية.",
           "vocabulary": [
@@ -421,15 +427,16 @@
               "partOfSpeech": "phrasal verb",
               "phonetic": "/fɪt ɪn/"
             }
-          ]
+          ],
+          "objectiveEn": "Ask about a social custom and express a difference respectfully without generalizing."
         },
         {
           "id": "b1-x-u4-l3",
           "titleAr": "الاستعداد لمقابلة العمل",
           "titleEn": "Preparing for a Job Interview",
-          "objectiveAr": "أن تتعلم مفردات للاستعداد لمقابلة العمل والتحدث عن نقاط قوتك.",
-          "modelSentence": "Before the interview, I researched the company and prepared answers to common questions.",
-          "modelSentenceArabic": "قبل المقابلة، بحثت عن الشركة وجهّزت إجابات للأسئلة الشائعة.",
+          "objectiveAr": "عرض نقطة قوة في مقابلة وربطها بمثال عملي ونتيجة.",
+          "modelSentence": "Before my job interview, I prepared examples of my main strengths.",
+          "modelSentenceArabic": "قبل مقابلة العمل، جهزت أمثلة على أبرز نقاط قوتي.",
           "vocabulary": [
             {
               "english": "job interview",
@@ -479,13 +486,14 @@
               "partOfSpeech": "noun phrase",
               "phonetic": "/fɜːrst ɪmˈprɛʃn/"
             }
-          ]
+          ],
+          "objectiveEn": "Present a strength in an interview and support it with an action and result."
         },
         {
           "id": "b1-x-u4-l4",
           "titleAr": "الإجابة على أسئلة المقابلة",
           "titleEn": "Answering Interview Questions",
-          "objectiveAr": "أن تكتسب مفردات وعبارات للإجابة بثقة على أسئلة المقابلة الشائعة.",
+          "objectiveAr": "صياغة إجابة مقابلة توضح مسؤولية شخصية وفعلًا ونتيجة.",
           "modelSentence": "In my previous job, I gained a lot of experience in teamwork and customer service.",
           "modelSentenceArabic": "في وظيفتي السابقة، اكتسبت الكثير من الخبرة في العمل الجماعي وخدمة العملاء.",
           "vocabulary": [
@@ -537,23 +545,24 @@
               "partOfSpeech": "verb",
               "phonetic": "/əˈtʃiːv/"
             }
-          ]
+          ],
+          "objectiveEn": "Give an interview answer identifying a personal responsibility, action, and result."
         },
         {
           "id": "b1-x-u4-l5",
           "titleAr": "بعد المقابلة",
           "titleEn": "After the Interview",
-          "objectiveAr": "أن تتعلم مفردات للحديث عمّا يحدث بعد مقابلة العمل والمتابعة بشكل احترافي.",
-          "modelSentence": "After the interview, I sent a short message to thank them for their time.",
-          "modelSentenceArabic": "بعد المقابلة، أرسلت رسالة قصيرة لأشكرهم على وقتهم.",
+          "objectiveAr": "كتابة متابعة مهذبة بعد مقابلة عمل تطلب تحديثًا محددًا.",
+          "modelSentence": "After the interview, I asked for feedback on my answers.",
+          "modelSentenceArabic": "بعد المقابلة، طلبت ملاحظات تقييمية على إجاباتي.",
           "vocabulary": [
             {
-              "english": "follow up",
-              "arabic": "يتابع",
-              "example": "It is a good idea to follow up a few days later.",
-              "exampleArabic": "من الجيد أن تتابع بعد بضعة أيام.",
+              "english": "check in with",
+              "arabic": "يتواصل مع شخص للاطمئنان أو المتابعة",
+              "example": "I checked in with the recruiter a few days after the interview.",
+              "exampleArabic": "تواصلت مع مسؤول التوظيف بعد بضعة أيام من المقابلة.",
               "partOfSpeech": "phrasal verb",
-              "phonetic": "/ˈfɒloʊ ʌp/"
+              "phonetic": null
             },
             {
               "english": "job offer",
@@ -582,8 +591,8 @@
             {
               "english": "negotiate",
               "arabic": "يتفاوض",
-              "example": "You can usually negotiate your start date.",
-              "exampleArabic": "يمكنك عادةً أن تتفاوض على تاريخ بدء العمل.",
+              "example": "I asked whether we could negotiate the start date.",
+              "exampleArabic": "سألت عما إذا كان بإمكاننا التفاوض على تاريخ بدء العمل.",
               "partOfSpeech": "verb",
               "phonetic": "/nɪˈɡoʊʃieɪt/"
             },
@@ -595,7 +604,8 @@
               "partOfSpeech": "noun",
               "phonetic": "/ˈfiːdbæk/"
             }
-          ]
+          ],
+          "objectiveEn": "Write a polite follow-up after a job interview requesting a specific update."
         }
       ]
     }

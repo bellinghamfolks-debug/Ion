@@ -10,16 +10,16 @@ settings:
     SWIFT_VERSION: 5.10
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
-    CURRENT_PROJECT_VERSION: 4
-    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 61
+    MARKETING_VERSION: 2.0.0
     INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
     INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
     INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
     INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
     INFOPLIST_KEY_NSMicrophoneUsageDescription: نستخدم الميكروفون لتحليل نطقك أثناء تمارين المحادثة.
     INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: نستخدم التعرف على الكلام لتحويل نطقك إلى نص وتقديم ملاحظات تعليمية.
-    INFOPLIST_KEY_NSCameraUsageDescription: نستخدم الكاميرا لالتقاط صورة ملفك الشخصي.
-    INFOPLIST_KEY_NSPhotoLibraryUsageDescription: نستخدم مكتبة الصور لاختيار صورة ملفك الشخصي.
+    INFOPLIST_KEY_NSCameraUsageDescription: نستخدم الكاميرا لتصوير نص إنجليزي تريد شرحه أو لالتقاط صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
+    INFOPLIST_KEY_NSPhotoLibraryUsageDescription: نستخدم مكتبة الصور لاختيار صورة نص تريد شرحه أو صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
     GENERATE_INFOPLIST_FILE: YES
     ENABLE_USER_SCRIPT_SANDBOXING: YES
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
@@ -32,27 +32,40 @@ targets:
       - path: EnglishNova
         excludes:
           - Resources
+          - Localization
           - Info.plist
-      # Folder reference so the bundle contains Curriculum/curriculum.json,
-      # matching BundledContentLoader's subdirectory: "Curriculum" lookup.
-      # (A top-level `resources:` key is not part of the XcodeGen spec.)
       - path: EnglishNova/Resources/Curriculum
         type: folder
         buildPhase: resources
-      # Runtime localization data (ar->en map). Folder reference so the bundle
-      # contains LocalizationData/translations.json, loaded by Localizer.
       - path: EnglishNova/Resources/LocalizationData
         type: folder
+        buildPhase: resources
+      - path: EnglishNova/Resources/Sounds
+        type: folder
+        buildPhase: resources
+      - path: EnglishNova/Resources/Placement
+        type: folder
+        buildPhase: resources
+      - path: EnglishNova/Localization
         buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.app
-        # Base Info.plist providing the launch-screen background color; Xcode
-        # merges the generated INFOPLIST_KEY_* values on top of it.
         INFOPLIST_FILE: EnglishNova/Info.plist
     scheme:
       testTargets:
         - EnglishNovaTests
+  EnglishNovaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: EnglishNovaUITests
+    dependencies:
+      - target: EnglishNova
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.uitests
+        TEST_TARGET_NAME: EnglishNova
   EnglishNovaTests:
     type: bundle.unit-test
     platform: iOS
@@ -63,3 +76,13 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.tests
+schemes:
+  EnglishNovaUITests:
+    build:
+      targets:
+        EnglishNova: all
+        EnglishNovaUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - EnglishNovaUITests

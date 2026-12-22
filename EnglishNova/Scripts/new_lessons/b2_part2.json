@@ -43,8 +43,8 @@
             {
               "english": "self-directed",
               "arabic": "ذاتي التوجيه",
-              "example": "Online courses suit self-directed learners best.",
-              "exampleArabic": "تناسب الدورات الإلكترونية المتعلمين ذاتيي التوجيه أكثر من غيرهم.",
+              "example": "This course lets self-directed learners choose their own project.",
+              "exampleArabic": "تتيح هذه الدورة للمتعلمين ذاتيي التوجيه اختيار مشروعهم.",
               "partOfSpeech": "adjective",
               "phonetic": "/ˌself dɪˈrektɪd/"
             },
@@ -84,17 +84,17 @@
             },
             {
               "english": "rote memorization",
-              "arabic": "الحفظ عن ظهر قلب",
-              "example": "Critics say rote memorization stifles genuine understanding.",
-              "exampleArabic": "يقول النقاد إن الحفظ عن ظهر قلب يخنق الفهم الحقيقي.",
+              "arabic": "الحفظ الآلي بالتكرار",
+              "example": "The teacher combined rote memorization of key terms with discussion of their meaning.",
+              "exampleArabic": "جمع المعلم بين حفظ المصطلحات الأساسية بالتكرار ومناقشة معانيها.",
               "partOfSpeech": "noun phrase",
               "phonetic": "/rəʊt ˌmeməraɪˈzeɪʃən/"
             },
             {
               "english": "critical thinking",
               "arabic": "التفكير النقدي",
-              "example": "Employers increasingly value critical thinking over factual recall.",
-              "exampleArabic": "يقدّر أصحاب العمل بشكل متزايد التفكير النقدي أكثر من استرجاع المعلومات.",
+              "example": "The task encourages critical thinking by asking students to compare explanations.",
+              "exampleArabic": "تشجع المهمة التفكير النقدي بطلب مقارنة التفسيرات من الطلاب.",
               "partOfSpeech": "noun phrase",
               "phonetic": "/ˈkrɪtɪkəl ˈθɪŋkɪŋ/"
             },
@@ -129,14 +129,14 @@
           "titleAr": "عدم المساواة الاجتماعية",
           "titleEn": "Social Inequality",
           "objectiveAr": "أن تتحدث عن الفوارق الاجتماعية والاقتصادية بمفردات دقيقة وموضوعية.",
-          "modelSentence": "The widening gap between rich and poor has fuelled growing resentment across many societies.",
-          "modelSentenceArabic": "أجّجت الفجوة المتسعة بين الأغنياء والفقراء استياءً متناميًا في كثير من المجتمعات.",
+          "modelSentence": "The report examines the wealth gap and barriers to social mobility.",
+          "modelSentenceArabic": "يفحص التقرير فجوة الثروة والعوائق التي تحد من الحراك الاجتماعي.",
           "vocabulary": [
             {
               "english": "wealth gap",
               "arabic": "فجوة الثروة",
-              "example": "Economists warn that the wealth gap is reaching dangerous levels.",
-              "exampleArabic": "يحذّر الاقتصاديون من أن فجوة الثروة تبلغ مستويات خطيرة.",
+              "example": "The article examines the wealth gap between different groups.",
+              "exampleArabic": "يفحص المقال فجوة الثروة بين مجموعات مختلفة.",
               "partOfSpeech": "noun phrase",
               "phonetic": "/welθ ɡæp/"
             },
@@ -158,7 +158,7 @@
             },
             {
               "english": "underprivileged",
-              "arabic": "محروم",
+              "arabic": "محروم من فرص أو موارد كافية",
               "example": "Scholarships give underprivileged students a fair chance.",
               "exampleArabic": "تمنح المنح الدراسية الطلاب المحرومين فرصة عادلة.",
               "partOfSpeech": "adjective",
@@ -193,8 +193,8 @@
             {
               "english": "artificial intelligence",
               "arabic": "الذكاء الاصطناعي",
-              "example": "Artificial intelligence is transforming the healthcare sector.",
-              "exampleArabic": "يُحدِث الذكاء الاصطناعي تحولًا في قطاع الرعاية الصحية.",
+              "example": "The course examines possible uses of artificial intelligence in education.",
+              "exampleArabic": "تتناول الدورة استخدامات محتملة للذكاء الاصطناعي في التعليم.",
               "partOfSpeech": "noun phrase",
               "phonetic": "/ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/"
             },
@@ -217,8 +217,8 @@
             {
               "english": "data privacy",
               "arabic": "خصوصية البيانات",
-              "example": "New laws aim to protect users' data privacy.",
-              "exampleArabic": "تهدف القوانين الجديدة إلى حماية خصوصية بيانات المستخدمين.",
+              "example": "The team discussed users' data privacy before testing the system.",
+              "exampleArabic": "ناقش الفريق خصوصية بيانات المستخدمين قبل تجربة النظام.",
               "partOfSpeech": "noun phrase",
               "phonetic": "/ˈdeɪtə ˈprɪvəsi/"
             },
@@ -245,8 +245,8 @@
           "titleAr": "العلم في الحياة اليومية",
           "titleEn": "Science in Everyday Life",
           "objectiveAr": "أن تشرح المفاهيم العلمية وتقيّم الأدلة باستخدام لغة الاستقصاء العلمي.",
-          "modelSentence": "A well-designed experiment can confirm whether a hypothesis holds up under careful scrutiny.",
-          "modelSentenceArabic": "يمكن لتجربة مصممة جيدًا أن تؤكد ما إذا كانت الفرضية تصمد أمام التدقيق الدقيق.",
+          "modelSentence": "A well-designed experiment can test a hypothesis, but its results still need careful interpretation.",
+          "modelSentenceArabic": "يمكن لتجربة مصممة جيدًا أن تختبر فرضية، لكن نتائجها لا تزال بحاجة إلى تفسير دقيق.",
           "vocabulary": [
             {
               "english": "hypothesis",
@@ -267,14 +267,14 @@
             {
               "english": "evidence-based",
               "arabic": "قائم على الأدلة",
-              "example": "Doctors increasingly rely on evidence-based treatments.",
-              "exampleArabic": "يعتمد الأطباء بشكل متزايد على علاجات قائمة على الأدلة.",
+              "example": "The team wants an evidence-based explanation rather than a guess.",
+              "exampleArabic": "يريد الفريق تفسيرًا قائمًا على الأدلة بدل التخمين.",
               "partOfSpeech": "adjective",
               "phonetic": "/ˈevɪdəns beɪst/"
             },
             {
               "english": "breakthrough",
-              "arabic": "اختراق علمي",
+              "arabic": "إنجاز علمي فارق",
               "example": "The vaccine represented a major breakthrough in medicine.",
               "exampleArabic": "مثّل اللقاح اختراقًا علميًا كبيرًا في الطب.",
               "partOfSpeech": "noun",
@@ -289,12 +289,12 @@
               "phonetic": "/ˈpɪə rɪˈvjuː/"
             },
             {
-              "english": "draw a conclusion",
-              "arabic": "يستخلص استنتاجًا",
-              "example": "It is too early to draw a conclusion from these results.",
-              "exampleArabic": "من المبكر جدًا استخلاص استنتاج من هذه النتائج.",
-              "partOfSpeech": "verb phrase",
-              "phonetic": "/drɔː ə kənˈkluːʒən/"
+              "english": "deduce",
+              "arabic": "يستنتج",
+              "example": "From the two recorded times, we can deduce that the journey took thirty minutes.",
+              "exampleArabic": "يمكننا أن نستنتج من الوقتين المسجلين أن الرحلة استغرقت ثلاثين دقيقة.",
+              "partOfSpeech": "verb",
+              "phonetic": null
             }
           ]
         }
@@ -407,9 +407,9 @@
             },
             {
               "english": "trade-off",
-              "arabic": "مقايضة",
-              "example": "There's always a trade-off between speed and quality.",
-              "exampleArabic": "هناك دائمًا مقايضة بين السرعة والجودة.",
+              "arabic": "مفاضلة بين مكسب وتضحية",
+              "example": "In this plan, there is a trade-off between faster delivery and lower cost.",
+              "exampleArabic": "في هذه الخطة، توجد مفاضلة بين التسليم الأسرع والتكلفة الأقل.",
               "partOfSpeech": "noun",
               "phonetic": "/ˈtreɪd ɒf/"
             },
@@ -441,9 +441,9 @@
             },
             {
               "english": "brainstorm",
-              "arabic": "يعصف ذهنيًا",
+              "arabic": "يولّد أفكارًا في جلسة عصف ذهني",
               "example": "Let's brainstorm a few ideas before lunch.",
-              "exampleArabic": "لنعصف ذهنيًا ببعض الأفكار قبل الغداء.",
+              "exampleArabic": "لنطرح عدة أفكار في جلسة عصف ذهني قبل الغداء.",
               "partOfSpeech": "verb",
               "phonetic": "/ˈbreɪnstɔːm/"
             },
@@ -486,8 +486,8 @@
           "titleAr": "أساليب الإقناع",
           "titleEn": "Persuasion Techniques",
           "objectiveAr": "أن تستخدم أساليب الإقناع المختلفة للتأثير في جمهورك بفاعلية.",
-          "modelSentence": "By appealing to their emotions and backing it with solid data, she managed to win them over.",
-          "modelSentenceArabic": "من خلال مخاطبة عواطفهم ودعم ذلك ببيانات قوية، تمكنت من كسب تأييدهم.",
+          "modelSentence": "A compelling example can attract attention, but the argument also needs reliable evidence.",
+          "modelSentenceArabic": "قد يجذب مثال مقنع الانتباه، لكن الحجة تحتاج أيضًا إلى أدلة موثوقة.",
           "vocabulary": [
             {
               "english": "win someone over",
@@ -531,9 +531,9 @@
             },
             {
               "english": "sway opinion",
-              "arabic": "يميل الرأي",
+              "arabic": "يؤثر في الرأي ويغيّره",
               "example": "A single speech can sway public opinion overnight.",
-              "exampleArabic": "يمكن لخطاب واحد أن يميل الرأي العام بين عشية وضحاها.",
+              "exampleArabic": "يمكن لخطاب واحد أن يغيّر الرأي العام سريعًا.",
               "partOfSpeech": "verb phrase",
               "phonetic": "/sweɪ əˈpɪnjən/"
             }
@@ -544,8 +544,8 @@
           "titleAr": "التعامل مع الاعتراضات",
           "titleEn": "Handling Objections",
           "objectiveAr": "أن تتعامل مع الاعتراضات والمخاوف بثقة وأسلوب دبلوماسي مقنع.",
-          "modelSentence": "I understand your concern, but let me address it by highlighting the long-term benefits.",
-          "modelSentenceArabic": "أتفهّم قلقك، لكن دعني أعالجه بتسليط الضوء على الفوائد طويلة الأمد.",
+          "modelSentence": "We found common ground by acknowledging the concern and proposing a smaller trial.",
+          "modelSentenceArabic": "وجدنا أرضية مشتركة بالاعتراف بالمخاوف واقتراح تجربة أصغر.",
           "vocabulary": [
             {
               "english": "raise an objection",

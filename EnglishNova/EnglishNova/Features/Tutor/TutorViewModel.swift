@@ -6,7 +6,7 @@ final class TutorViewModel: ObservableObject {
     private static var greeting: TutorMessage {
         TutorMessage(
             role: .assistant,
-            text: L("مرحبًا. اكتب جملة إنجليزية أو اسأل عن قاعدة، وسأشرحها بالعربية خطوة بخطوة.")
+            text: L("اكتب جملة أو سؤالًا. أستطيع تصحيح الإنجليزية، شرح القاعدة بالعربية، أو متابعة محادثة معك.")
         )
     }
 
@@ -16,7 +16,6 @@ final class TutorViewModel: ObservableObject {
     @Published var errorMessage: String?
     @Published private(set) var savedConversations: [TutorConversation] = []
 
-    /// The conversation currently on screen. Persisted once the learner writes.
     private var conversation = TutorConversation(messages: [TutorViewModel.greeting])
 
     var sessionID: String { conversation.id.uuidString }
@@ -24,43 +23,64 @@ final class TutorViewModel: ObservableObject {
     func send(container: AppContainer, level: CEFRLevel) async {
         let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !text.isEmpty, !isSending else { return }
+
         let userMessage = TutorMessage(role: .user, text: text)
         messages.append(userMessage)
+        FeedbackSoundEngine.shared.play(.sent)
         draft = ""
         isSending = true
         defer { isSending = false }
+
         do {
+            let recent = messages
+                .suffix(10)
+                .map { message in
+                    let speaker = message.role == .user ? "Learner" : "Tutor"
+                    return "\(speaker): \(message.text)"
+                }
+                .joined(separator: "\n")
+
+            let context = """
+            Current EnglishNova tutor conversation. Continue naturally and do not restart the interaction.
+            The learner's current explicitly selected CEFR level is \(level.rawValue). Treat this current value as authoritative if older synced profile data differs.
+            Recent turns:
+            \(recent)
+            """
+
             let reply = try await container.tutorRepository.reply(
                 to: text,
                 sessionID: sessionID,
                 level: level,
                 locale: container.settings.interfaceLanguage.rawValue,
-                context: "general English tutoring"
+                context: context
             )
             messages.append(reply)
+            FeedbackSoundEngine.shared.play(.received)
             await persist(container: container)
+
             if container.settings.autoSpeakTutorReplies {
                 speak(reply, container: container)
             }
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = (error as? LocalizedError)?.errorDescription ?? L("تعذر الحصول على رد من المدرّب.")
+            FeedbackSoundEngine.shared.play(.failure)
             await persist(container: container)
         }
     }
 
-    /// Reads an assistant message aloud (the English reply) so a screen-reader
-    /// user or anyone can hear what the tutor said.
     func speak(_ message: TutorMessage, container: AppContainer) {
         let spoken = message.text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !spoken.isEmpty else { return }
-        container.textToSpeech.speak(spoken, accent: container.settings.accentVariant, rate: Float(container.settings.speechRate))
+        container.textToSpeech.speak(
+            spoken,
+            accent: container.settings.accentVariant,
+            rate: Float(container.settings.speechRate)
+        )
     }
 
     func stopSpeaking(container: AppContainer) {
         container.textToSpeech.stop()
     }
-
-    // MARK: - Conversation history
 
     func loadHistory(container: AppContainer) async {
         savedConversations = await container.conversationRepository.all()
@@ -68,7 +88,10 @@ final class TutorViewModel: ObservableObject {
 
     func startNewConversation(container: AppContainer) {
         container.textToSpeech.stop()
-        conversation = TutorConversation(provider: container.settings.tutorProvider, messages: [Self.greeting])
+        conversation = TutorConversation(
+            provider: container.settings.tutorProvider,
+            messages: [Self.greeting]
+        )
         messages = conversation.messages
         draft = ""
         errorMessage = nil
@@ -85,7 +108,9 @@ final class TutorViewModel: ObservableObject {
     func delete(_ saved: TutorConversation, container: AppContainer) async {
         await container.conversationRepository.delete(id: saved.id)
         await loadHistory(container: container)
-        if saved.id == conversation.id { startNewConversation(container: container) }
+        if saved.id == conversation.id {
+            startNewConversation(container: container)
+        }
     }
 
     private func persist(container: AppContainer) async {

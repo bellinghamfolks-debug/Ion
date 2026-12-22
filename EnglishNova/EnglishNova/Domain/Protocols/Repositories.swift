@@ -8,11 +8,13 @@ protocol CourseRepositoryProtocol {
 
 protocol ProgressRepositoryProtocol {
     func snapshot() async -> UserProgressSnapshot
-    func recordLesson(lessonID: String, score: Double, points: Int, minutes: Int) async
+    func recordLesson(lessonID: String, score: Double, passed: Bool, points: Int, minutes: Int) async
     func progress(for lessonID: String) async -> LessonProgress?
+    func recordLessonReview(lessonID: String, score: Double, minutes: Int, points: Int, at date: Date) async -> LessonReviewState
     func recordSkill(_ skill: LanguageSkill, correct: Bool, at date: Date) async
     func recordStory(storyID: String, score: Double, endingID: String) async
     func savePlacementResult(_ result: PlacementResult) async
+    func setTestedOutLevels(_ levels: [CEFRLevel]) async
     func recordPracticeSession(_ session: PracticeSessionRecord) async
     func recordKnowledge(itemID: String, score: Double, at date: Date) async
     func replace(with snapshot: UserProgressSnapshot) async

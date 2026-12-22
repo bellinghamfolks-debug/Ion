@@ -38,13 +38,21 @@ final class BackupService {
         self.learningMemoryRepository = learningMemoryRepository
     }
 
+    /// The installed version and build, e.g. "2.0.0 (61)".
+    static var appVersion: String {
+        let info = Bundle.main.infoDictionary ?? [:]
+        let version = info["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info["CFBundleVersion"] as? String ?? "?"
+        return "\(version) (\(build))"
+    }
+
     func makeBackupData() async throws -> Data {
         async let progress = progressRepository.snapshot()
         async let vocabulary = vocabularyRepository.allCards()
         async let memory = learningMemoryRepository.snapshot()
         let backup = EnglishNovaBackup(
             schemaVersion: 4,
-            appVersion: "1.0.0",
+            appVersion: Self.appVersion,
             exportedAt: .now,
             session: session.exportSnapshot(),
             settings: settings.exportSnapshot(),

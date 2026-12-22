@@ -4,6 +4,10 @@ import SwiftUI
 struct EnglishNovaApp: App {
     @StateObject private var container = AppContainer.live()
 
+    init() {
+        DiagnosticsCenter.shared.start()
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
@@ -17,9 +21,6 @@ struct EnglishNovaApp: App {
                 .environmentObject(container.accountService)
                 .environmentObject(container.progressSyncService)
                 .environment(\.layoutDirection, container.settings.interfaceLanguage == .arabic ? .rightToLeft : .leftToRight)
-                // Force the interface locale so system-rendered strings (weekday
-                // names, Stepper's Increment/Decrement, date formats…) follow the
-                // chosen language instead of leaking English.
                 .environment(\.locale, Locale(identifier: container.settings.interfaceLanguage == .arabic ? "ar" : "en"))
         }
     }

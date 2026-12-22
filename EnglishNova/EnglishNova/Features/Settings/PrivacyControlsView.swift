@@ -1,0 +1,152 @@
+import SwiftUI
+
+/// What the AI features may keep or use, chosen by the learner and enforced by the server.
+struct PrivacyControlsView: View {
+    @EnvironmentObject private var account: AccountService
+    @AppStorage(DiagnosticsCenter.enabledKey) private var diagnosticsOn = true
+    @State private var settings: [String: Bool] = [:]
+    @State private var required: [String] = []
+    @State private var loading = true
+    @State private var problem: String?
+    @State private var confirm: Deletion?
+
+    enum Deletion: String, Identifiable {
+        case tutorMemory = "tutor-memory", coach
+        var id: String { rawValue }
+    }
+
+    var body: some View {
+        List {
+            if !account.isAuthenticated {
+                Section {
+                    Text(LE("بدون حساب لا يُحفظ عنك شيء على الخادم. تعلّمك كله على جهازك.",
+                            "Without an account nothing about you is kept on the server; all your learning stays on your device."))
+                }
+            } else if loading {
+                ProgressView(LE("جارٍ التحميل…", "Loading…"))
+            } else {
+                Section {
+                    toggle("tutorMemory", LE("المدرّس يتذكّر مكالماتي", "My tutor remembers my calls"),
+                           LE("يحفظ ملاحظات قصيرة وأخطاءك ليكمل معك من حيث توقفتما. إيقافه يحذف ما حُفظ.",
+                              "Keeps short notes and your mistakes to pick up where you left off. Turning it off deletes what was kept."))
+                    toggle("personalization", LE("التخصيص من تقدّمي", "Personalise from my progress"),
+                           LE("يقرأ المدرّب والمدرّس تقدّمك المتزامن ليكتبا نصائح وتحليلًا خاصًا بك. عند إيقافه لا يُستخدم تقدّمك ولا يعمل تحليل المدرّب.",
+                              "The coach and tutor read your synced progress to write tips and an analysis for you. Off: your progress is not used and the coach's analysis is unavailable."))
+                    toggle("callSummaries", LE("حفظ ملخّصات المكالمات", "Keep call summaries"),
+                           LE("يحفظ ملخّصًا قصيرًا لكل مكالمة.", "Keeps a short summary of each call."))
+                } header: {
+                    Text(LE("ما يحفظه ويستخدمه الذكاء الاصطناعي", "What the AI keeps and uses"))
+                }
+
+                Section(LE("احذف ما حُفظ", "Delete what was kept")) {
+                    Button(role: .destructive) { confirm = .tutorMemory } label: {
+                        Text(LE("احذف ذاكرة المدرّس عنّي", "Delete my tutor's memory"))
+                    }
+                    Button(role: .destructive) { confirm = .coach } label: {
+                        Text(LE("احذف تحليل المدرّب ونصائحه", "Delete my coach's analysis and tips"))
+                    }
+                }
+            }
+
+            Section {
+                Toggle(LE("تسجيل التشخيص على جهازي", "Record diagnostics on my device"), isOn: $diagnosticsOn)
+                if account.isAuthenticated && !loading {
+                    toggle("diagnosticsAutoSend", LE("إرسال التشخيص تلقائيًا عند حدوث مشكلة", "Send diagnostics automatically when a problem happens"),
+                           LE("بيانات وصفية فقط، بدون إجاباتك أو كلامك.", "Metadata only, never your answers or what you say."))
+                }
+                NavigationLink(LE("التشخيص والدعم", "Diagnostics and support")) { DiagnosticsView() }
+            } header: {
+                Text(LE("التشخيص", "Diagnostics"))
+            }
+
+            if !required.isEmpty {
+                Section {
+                    ForEach(required, id: \.self) { Label($0, systemImage: "lock.fill") }
+                } header: {
+                    Text(LE("ما نحتاجه دائمًا لتشغيل الخدمة", "What we always need to run the service"))
+                } footer: {
+                    Text(LE("يمكنك حذف حسابك وكل ما يخصه من صفحة الحساب في أي وقت.",
+                            "You can delete your account and everything in it from the Account page at any time."))
+                }
+            }
+
+            Section {
+                NavigationLink(L("سياسة الخصوصية")) { PrivacyView() }
+            }
+
+            if let problem {
+                Text(problem).foregroundStyle(.red)
+            }
+        }
+        .navigationTitle(LE("الخصوصية", "Privacy"))
+        .diagnosticsScreen("Privacy")
+        .task { await load() }
+        .confirmationDialog(LE("تأكيد الحذف", "Confirm deletion"), isPresented: Binding(get: { confirm != nil }, set: { if !$0 { confirm = nil } }),
+                            titleVisibility: .visible) {
+            Button(LE("احذف", "Delete"), role: .destructive) {
+                if let confirm { Task { await delete(confirm) } }
+            }
+            Button(L("إلغاء"), role: .cancel) {}
+        }
+    }
+
+    private func toggle(_ key: String, _ title: String, _ detail: String) -> some View {
+        Toggle(isOn: Binding(get: { settings[key] ?? true }, set: { value in
+            settings[key] = value
+            Task { await save() }
+        })) {
+            VStack(alignment: .leading, spacing: 3) {
+                Text(title)
+                Text(detail).font(.footnote).foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    // MARK: Server
+
+    private struct PrivacyResponse: Decodable {
+        let settings: [String: Bool]
+        let required: [String]
+    }
+
+    private let api = APIClient(configuration: APIConfiguration(baseURL: nil))
+
+    private func load() async {
+        guard let token = account.token else { loading = false; return }
+        do {
+            let response = try await api.get(path: "privacy", response: PrivacyResponse.self, bearerToken: token)
+            settings = response.settings
+            required = response.required
+            UserDefaults.standard.set(response.settings["diagnosticsAutoSend"] ?? false, forKey: DiagnosticsCenter.autoSendKey)
+        } catch {
+            problem = LE("تعذر تحميل إعدادات الخصوصية.", "Privacy settings could not be loaded.")
+        }
+        loading = false
+    }
+
+    private func save() async {
+        guard let token = account.token else { return }
+        do {
+            let response = try await api.send(path: "privacy", method: "PUT", body: settings,
+                                              response: PrivacyResponse.self, bearerToken: token)
+            settings = response.settings
+            UserDefaults.standard.set(response.settings["diagnosticsAutoSend"] ?? false, forKey: DiagnosticsCenter.autoSendKey)
+            AccessibilityNotification.Announcement(LE("حُفظ", "Saved")).post()
+        } catch {
+            problem = LE("تعذر حفظ الإعداد. حاول مرة أخرى.", "The setting could not be saved. Try again.")
+        }
+    }
+
+    private func delete(_ what: Deletion) async {
+        guard let token = account.token else { return }
+        struct Deleted: Decodable { let deleted: Bool }
+        do {
+            _ = try await api.send(path: "privacy/\(what.rawValue)", method: "DELETE", body: Optional<EmptyBody>.none,
+                                   response: Deleted.self, bearerToken: token)
+            AccessibilityNotification.Announcement(LE("حُذف", "Deleted")).post()
+        } catch {
+            problem = LE("تعذر الحذف الآن.", "Could not delete right now.")
+        }
+        confirm = nil
+    }
+}

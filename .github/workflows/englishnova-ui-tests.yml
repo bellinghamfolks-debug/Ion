@@ -1,0 +1,118 @@
+# Walks through every EnglishNova feature on an iPhone simulator against the
+# real server, and keeps the screenshots, the step report and the UI tree.
+name: EnglishNova feature tests (simulator)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/englishnova-google-server-signin"]
+    paths:
+      - "EnglishNova/**"
+      - ".github/workflows/englishnova-ui-tests.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: englishnova-ui-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  features:
+    name: Every feature on the simulator
+    runs-on: macos-15
+    timeout-minutes: 75
+    defaults:
+      run:
+        working-directory: EnglishNova
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Select latest stable Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode project
+        run: xcodegen generate
+      - name: Pick and boot an iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available --json | python3 -c "
+          import json, sys
+          data = json.load(sys.stdin)
+          devices = [d for devs in data['devices'].values() for d in devs
+                     if d.get('isAvailable') and 'iPhone' in d['name'] and 'Pro' in d['name']]
+          devices = devices or [d for devs in data['devices'].values() for d in devs if d.get('isAvailable') and 'iPhone' in d['name']]
+          print(devices[-1]['udid'])
+          ")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          # Microphone and notifications allowed up front, as a learner would.
+          xcrun simctl privacy "$UDID" grant microphone com.englishnova.app || true
+          xcrun simctl privacy "$UDID" grant speech-recognition com.englishnova.app || true
+      - name: Run the feature walk-through
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project EnglishNova.xcodeproj \
+            -scheme EnglishNovaUITests \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -derivedDataPath build-ui \
+            -resultBundlePath ui.xcresult \
+            CODE_SIGNING_ALLOWED=NO \
+            COMPILER_INDEX_STORE_ENABLE=NO 2>&1 | tee ui-test.log | grep -E "feature-test|feature-tree|error:|Test Case|passed|failed" || true
+          grep -q "Test Suite 'All tests' passed" ui-test.log
+      - name: Export screenshots and report
+        if: always()
+        run: |
+          mkdir -p ui-attachments
+          xcrun xcresulttool export attachments --path ui.xcresult --output-path ui-attachments || true
+          grep "\[feature-test\]" ui-test.log > ui-attachments/steps.txt || true
+          ls ui-attachments | head -100
+      - name: Publish small screenshots to the results branch
+        if: always()
+        working-directory: .
+        run: |
+          set -e
+          OUT="$RUNNER_TEMP/results"; mkdir -p "$OUT"
+          python3 - "$OUT" <<'PY'
+          import json, shutil, subprocess, sys
+          from pathlib import Path
+          out = Path(sys.argv[1]); src = Path("EnglishNova/ui-attachments")
+          manifest = src / "manifest.json"
+          entries = json.loads(manifest.read_text()) if manifest.exists() else []
+          n = 0
+          for test in entries:
+              for a in test.get("attachments", []):
+                  f = src / a.get("exportedFileName", "")
+                  name = a.get("suggestedHumanReadableName", f.name)
+                  if not f.exists() or f.suffix.lower() in {".mp4", ".mov"}:
+                      continue
+                  n += 1
+                  if f.suffix.lower() in {".png", ".jpg", ".jpeg"}:
+                      target = out / f"{n:03d}-{Path(name).stem}.jpg"
+                      subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "45", "-Z", "900", str(f), "--out", str(target)], check=False, capture_output=True)
+                  else:
+                      shutil.copy(f, out / f"{n:03d}-{Path(name).name}")
+          print("attachments", n)
+          PY
+          cp EnglishNova/ui-attachments/steps.txt "$OUT/" 2>/dev/null || true
+          grep -E "error:|Test Case" EnglishNova/ui-test.log > "$OUT/errors.txt" 2>/dev/null || true
+          grep "feature-tree" EnglishNova/ui-test.log > "$OUT/trees.txt" 2>/dev/null || true
+          cd "$OUT"
+          git init -q
+          git config user.name "ui-results"; git config user.email "ui-results@users.noreply.github.com"
+          git add -A && git commit -qm "EnglishNova feature walk-through results ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/ui-results/englishnova
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: englishnova-feature-results
+          path: |
+            EnglishNova/ui-attachments
+            EnglishNova/ui-test.log
+          retention-days: 14

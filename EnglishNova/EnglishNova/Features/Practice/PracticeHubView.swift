@@ -1,46 +1,198 @@
 import SwiftUI
 
 struct PracticeHubView: View {
+    @EnvironmentObject private var account: AccountService
+    @EnvironmentObject private var container: AppContainer
+    @EnvironmentObject private var session: UserSession
+    @State private var searchText = ""
+    @State private var quota: AIQuota?
+    @State private var lastPlacement: Date?
+
+    /// "Find your level", or a reminder to measure progress when the last test is over a month old.
+    private var placementDetail: String {
+        guard let lastPlacement else { return LE("اعرف مستواك الحالي في 10 إلى 15 دقيقة", "Find your current level in 10 to 15 minutes") }
+        let days = Calendar.current.dateComponents([.day], from: lastPlacement, to: .now).day ?? 0
+        if days >= 30 {
+            return LfE("مرّ %@ يومًا على آخر اختبار: أعده لتقيس تقدّمك", "%@ days since your last test: retake it to measure your progress", "\(days)")
+        }
+        return LfE("آخر اختبار قبل %@ يومًا", "Last taken %@ days ago", "\(days)")
+    }
+
+    private struct Entry: Identifiable {
+        let id: String
+        let title: String
+        let detail: String
+        let systemImage: String
+        let tint: Color
+        let destination: () -> AnyView
+    }
+
+    private struct PracticeGroup: Identifiable {
+        let id: String
+        let title: String
+        let entries: [Entry]
+    }
+
+    private var groups: [PracticeGroup] {
+        [
+            PracticeGroup(id: "fun", title: LE("تعلّم بمتعة", "Learn for fun"), entries: [
+                Entry(id: "games", title: LE("ألعاب صوتية", "Audio games"),
+                      detail: LE("ست ألعاب سريعة وتحدٍّ يومي بمكافأة", "Six quick games and a daily challenge with a reward"),
+                      systemImage: "gamecontroller.fill", tint: AppTheme.brand) { AnyView(AudioGamesView()) },
+                Entry(id: "story-adventure", title: LE("قصة تفاعلية", "Interactive story"),
+                      detail: LE("أنت تختار ماذا يحدث، بأصوات طبيعية لكل شخصية", "You choose what happens, with a natural voice for every character"),
+                      systemImage: "theatermasks.fill", tint: AppTheme.accentTeal) { AnyView(StoryAdventureView()) },
+                Entry(id: "daily-episode", title: LE("حلقتك اليومية", "Your daily episode"),
+                      detail: LE("بودكاست قصير من كلماتك وأخطائك كل يوم", "A short daily podcast from your words and mistakes"),
+                      systemImage: "headphones", tint: AppTheme.brandSecondary) { AnyView(DailyEpisodeView()) },
+            ]),
+            PracticeGroup(id: "mistakes", title: LE("ابدأ من نقاط ضعفك", "Start with your weak spots"), entries: [
+                Entry(id: "remedial", title: LE("تدرّب على أخطائك", "Practise your mistakes"),
+                      detail: LE("أسئلة أخطأت فيها تعود إليك حتى تتقنها", "Items you missed come back until you master them"),
+                      systemImage: "arrow.uturn.backward.circle.fill", tint: AppTheme.streak) { AnyView(RemedialPracticeView()) },
+                Entry(id: "custom", title: L("تمارين مخصصة"),
+                      detail: LE("تمارين جديدة بحسب مستواك وأخطائك", "Fresh exercises for your level and mistakes"),
+                      systemImage: "wand.and.stars", tint: AppTheme.brandSecondary) { AnyView(AIExerciseView()) }
+            ]),
+            PracticeGroup(id: "speak", title: LE("تحدّث واستمع", "Speak and listen"), entries: [
+                Entry(id: "live-call", title: LE("اتصل بمدرّسك", "Call your tutor"),
+                      detail: LE("مكالمة صوتية مباشرة كأنها حقيقية، يعرف فيها المدرّس تقدّمك ويتذكّرك", "A live voice call that feels real; your tutor knows your progress and remembers you"),
+                      systemImage: "phone.bubble.fill", tint: AppTheme.brand) { AnyView(LiveTutorCallView()) },
+                Entry(id: "voice", title: L("تدريب المحادثة بالصوت"),
+                      detail: LE("محادثة صوتية مع المدرّب", "A spoken conversation with the tutor"),
+                      systemImage: "waveform.badge.mic", tint: AppTheme.brand) { AnyView(VoiceCoachView()) },
+                Entry(id: "tutor", title: L("المدرّب النصي"),
+                      detail: LE("اكتب واسأل واحصل على تصحيح فوري", "Write, ask and get instant corrections"),
+                      systemImage: "bubble.left.and.bubble.right.fill", tint: AppTheme.brand) { AnyView(TutorView()) },
+                Entry(id: "shadowing", title: LE("مدرّب النطق", "Pronunciation coach"),
+                      detail: LE("استمع وقلّد جملًا من دروسك واعرف الكلمات التي تحتاج تدريبًا", "Shadow sentences from your lessons and find words to work on"),
+                      systemImage: "person.wave.2.fill", tint: AppTheme.accentTeal) { AnyView(ShadowingCoachView()) },
+                Entry(id: "pronunciation", title: L("تدريب النطق"),
+                      detail: LE("قل جملة واعرف الكلمات التي تحتاج تدريبًا", "Say a sentence and see which words need work"),
+                      systemImage: "waveform.and.mic", tint: AppTheme.accentTeal) { AnyView(PronunciationLabView()) },
+                Entry(id: "listening", title: L("تدريب الاستماع"),
+                      detail: LE("استمع واكتب ما سمعت", "Listen and type what you hear"),
+                      systemImage: "headphones", tint: AppTheme.accentTeal) { AnyView(ListeningLabView()) },
+                Entry(id: "scenarios", title: L("مواقف محادثة"),
+                      detail: LE("مطعم، مطار، عمل، وغيرها", "Restaurant, airport, work and more"),
+                      systemImage: "person.2.wave.2.fill", tint: AppTheme.brandSecondary) { AnyView(ConversationStudioView()) }
+            ]),
+            PracticeGroup(id: "write", title: LE("اكتب واقرأ", "Write and read"), entries: [
+                Entry(id: "writing", title: L("تدريب الكتابة"),
+                      detail: LE("اكتب فقرة واحصل على تقييم وتصحيح", "Write a paragraph and get feedback"),
+                      systemImage: "pencil.and.scribble", tint: AppTheme.brand) { AnyView(WritingCoachView()) },
+                Entry(id: "skills", title: L("القراءة والكتابة والاستماع"),
+                      detail: LE("أنشطة مهارات متدرجة لكل مستوى", "Graded skill activities for every level"),
+                      systemImage: "books.vertical.fill", tint: AppTheme.accentTeal) { AnyView(AdvancedSkillsHubView()) },
+                Entry(id: "stories", title: L("قصص متدرجة"),
+                      detail: LE("قصص تفاعلية تختار فيها النهاية", "Interactive stories where you choose the ending"),
+                      systemImage: "book.pages.fill", tint: AppTheme.brandSecondary) { AnyView(StoryLibraryView()) },
+                Entry(id: "sentences", title: L("بناء الجمل"),
+                      detail: LE("ركّب جملة من أجزائها", "Build a sentence from its parts"),
+                      systemImage: "text.word.spacing", tint: AppTheme.warning) { AnyView(SentenceBuilderView()) },
+                Entry(id: "explain-text", title: LE("اشرح أي نص", "Explain any text"),
+                      detail: LE("صوّر لافتة أو صفحة أو الصق نصًا واحصل على ترجمة وشرح", "Photograph a sign or page, or paste text, for a translation and explanation"),
+                      systemImage: "text.viewfinder", tint: AppTheme.brand) { AnyView(ExplainTextView()) },
+                Entry(id: "explain", title: L("شرح كلمة أو قاعدة"),
+                      detail: LE("اسأل عن أي كلمة أو قاعدة", "Ask about any word or rule"),
+                      systemImage: "sparkles", tint: AppTheme.warning) { AnyView(ExplainView()) }
+            ]),
+            PracticeGroup(id: "quick", title: LE("تحديات قصيرة", "Quick challenges"), entries: [
+                Entry(id: "five", title: L("خمس دقائق"),
+                      detail: LE("جولة سريعة من أسئلة متنوعة", "A quick round of mixed questions"),
+                      systemImage: "timer", tint: AppTheme.streak) { AnyView(FiveMinuteChallengeView()) },
+                Entry(id: "dictation", title: L("إملاء"),
+                      detail: LE("استمع إلى جمل واكتبها", "Listen to sentences and write them"),
+                      systemImage: "pencil.and.outline", tint: AppTheme.streak) { AnyView(DictationChallengeView()) }
+            ]),
+            PracticeGroup(id: "exams", title: L("اختبارات وأهداف"), entries: [
+                Entry(id: "mock", title: LE("اختبار تجريبي كامل", "Full mock test"),
+                      detail: LE("Listening أو Reading بتوقيت حقيقي وBand تقريبي", "Timed Listening or Reading with an approximate band"),
+                      systemImage: "stopwatch.fill", tint: AppTheme.streak) { AnyView(MockExamHubView()) },
+                Entry(id: "ielts6", title: L("منهج IELTS 6.0 المكثف"),
+                      detail: LE("خطة مكثفة للوصول إلى 6.0", "An intensive plan to reach band 6.0"),
+                      systemImage: "scope", tint: AppTheme.brand) { AnyView(IELTSBandSixView()) },
+                Entry(id: "prep", title: L("IELTS وSTEP والمقابلات"),
+                      detail: LE("أسئلة تدريبية واختبارات ومقابلات", "Practice questions, tests and interviews"),
+                      systemImage: "doc.text.magnifyingglass", tint: AppTheme.brand) { AnyView(AdvancedPreparationHubView()) },
+                Entry(id: "placement", title: L("اختبار تحديد المستوى"),
+                      detail: placementDetail,
+                      systemImage: "chart.bar.doc.horizontal", tint: AppTheme.accentTeal) { AnyView(PlacementTestView(startingLevel: session.selectedLevel)) },
+                Entry(id: "pathways", title: L("مسارات التعلّم"),
+                      detail: LE("سفر، عمل، دراسة، وغيرها", "Travel, work, study and more"),
+                      systemImage: "point.topleft.down.to.point.bottomright.curvepath", tint: AppTheme.accentTeal) { AnyView(LearningPathwaysView()) }
+            ]),
+            PracticeGroup(id: "reference", title: LE("مراجع", "Reference"), entries: [
+                Entry(id: "grammar", title: L("مرجع القواعد"),
+                      detail: LE("قواعد مشروحة بأمثلة", "Grammar explained with examples"),
+                      systemImage: "function", tint: AppTheme.brandSecondary) { AnyView(GrammarLibraryView()) }
+            ])
+        ]
+    }
+
+    private var filteredGroups: [PracticeGroup] {
+        let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !query.isEmpty else { return groups }
+        return groups.compactMap { group in
+            let entries = group.entries.filter {
+                $0.title.localizedCaseInsensitiveContains(query) || $0.detail.localizedCaseInsensitiveContains(query)
+            }
+            return entries.isEmpty ? nil : PracticeGroup(id: group.id, title: group.title, entries: entries)
+        }
+    }
+
     var body: some View {
         List {
-            Section(L("المدرب الذكي")) {
-                NavigationLink { TutorView() } label: { Label(L("المدرّس النصي"), systemImage: "bubble.left.and.bubble.right.fill") }
-                NavigationLink { VoiceCoachView() } label: { Label(L("محادثة صوتية ذكية"), systemImage: "waveform.badge.mic") }
-                NavigationLink { AdvancedPreparationHubView() } label: { Label(L("IELTS وSTEP والمقابلات"), systemImage: "doc.text.magnifyingglass") }
-                NavigationLink { MistakeNotebookView() } label: { Label(L("دفتر الأخطاء"), systemImage: "exclamationmark.bubble.fill") }
+            if let quota, searchText.isEmpty {
+                Section {
+                    AccessibleProgressView(
+                        title: LfE("رصيد المساعد الذكي اليوم: %@ من %@", "Today's AI allowance: %@ of %@ left",
+                                   "\(quota.remainingUnits)", "\(quota.dailyUnits)"),
+                        value: Double(quota.remainingUnits) / Double(max(quota.dailyUnits, 1))
+                    )
+                } footer: {
+                    Text(LE("يتجدد عند منتصف الليل بتوقيت الرياض. الدروس والمراجعة والتدريب المحلي لا تستهلك الرصيد.",
+                            "Renews at midnight Riyadh time. Lessons, review and offline practice don't use it."))
+                }
             }
-            Section(L("ذكاء الخادم")) {
-                NavigationLink { ExplainView() } label: { Label(L("اشرح لي"), systemImage: "sparkles") }
-                NavigationLink { WritingCoachView() } label: { Label(L("مصحّح الكتابة"), systemImage: "pencil.and.scribble") }
-                NavigationLink { AIExerciseView() } label: { Label(L("مولّد التمارين"), systemImage: "wand.and.stars") }
-                NavigationLink { LeaderboardView() } label: { Label(L("لوحة الصدارة"), systemImage: "trophy.fill") }
+            if filteredGroups.isEmpty {
+                ContentUnavailableView.search(text: searchText)
             }
-            Section(L("مختبرات المستوى المتقدم")) {
-                NavigationLink { AdvancedSkillsHubView() } label: { Label(L("القراءة والاستماع والكتابة"), systemImage: "books.vertical.fill") }
-                NavigationLink { LearningPathwaysView() } label: { Label(L("مسارات الهدف"), systemImage: "point.topleft.down.to.point.bottomright.curvepath") }
-                NavigationLink { WeeklyProgressReportView() } label: { Label(L("التقرير الأسبوعي"), systemImage: "doc.text.image.fill") }
-            }
-            Section(L("تدريب تفاعلي")) {
-                NavigationLink { ConversationStudioView() } label: { Label(L("استوديو المحادثة"), systemImage: "person.2.wave.2.fill") }
-                NavigationLink { DictationChallengeView() } label: { Label(L("تحدي الإملاء"), systemImage: "pencil.and.outline") }
-                NavigationLink { FiveMinuteChallengeView() } label: { Label(L("تحدي خمس دقائق"), systemImage: "timer") }
-            }
-            Section(L("مهارات اللغة")) {
-                NavigationLink { PronunciationLabView() } label: { Label(L("مختبر النطق"), systemImage: "waveform.and.mic") }
-                NavigationLink { ListeningLabView() } label: { Label(L("مختبر الاستماع"), systemImage: "headphones") }
-                NavigationLink { SentenceBuilderView() } label: { Label(L("مصنع الجمل"), systemImage: "text.word.spacing") }
-            }
-            Section(L("مكتبة التعلّم")) {
-                NavigationLink { PlacementTestView() } label: { Label(L("اختبار تحديد المستوى التكيفي"), systemImage: "scope") }
-                NavigationLink { GrammarLibraryView() } label: { Label(L("مكتبة القواعد"), systemImage: "function") }
-                NavigationLink { StoryLibraryView() } label: { Label(L("القصص المتدرجة والتفاعلية"), systemImage: "book.pages.fill") }
-                NavigationLink { WordbookView() } label: { Label(L("قاموسي الشخصي"), systemImage: "character.book.closed.fill") }
-                NavigationLink { DailyPlanView() } label: { Label(L("خطتي الذكية"), systemImage: "wand.and.stars") }
-                NavigationLink { LearningInsightsView() } label: { Label(L("تحليلات التقدم"), systemImage: "chart.xyaxis.line") }
-                NavigationLink { AchievementsView() } label: { Label(L("الإنجازات"), systemImage: "trophy.fill") }
+            ForEach(filteredGroups) { group in
+                Section(group.title) {
+                    ForEach(group.entries) { entry in
+                        NavigationLink { entry.destination() } label: { row(entry) }
+                    }
+                }
             }
         }
-        .navigationTitle(L("مركز التدريب"))
+        .searchable(text: $searchText, prompt: LE("ابحث عن تدريب", "Search practice"))
+        .diagnosticsScreen("Practice")
+        .navigationTitle(L("التدريب"))
+        .task {
+            let progress = await container.progressRepository.snapshot()
+            lastPlacement = progress.placementHistory.last?.date ?? progress.lastPlacementResult?.completedAt
+        }
+        .task(id: account.isAuthenticated) {
+            quota = account.isAuthenticated ? try? await AIStudioService().quota() : nil
+        }
+    }
+
+    private func row(_ entry: Entry) -> some View {
+        HStack(spacing: 14) {
+            Image(systemName: entry.systemImage)
+                .font(.headline)
+                .foregroundStyle(entry.tint)
+                .frame(width: 38, height: 38)
+                .background(entry.tint.opacity(0.13), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(entry.title).font(.body.weight(.semibold))
+                Text(entry.detail).font(.caption).foregroundStyle(.secondary)
+            }
+        }
+        .padding(.vertical, 4)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -49,25 +201,37 @@ struct PronunciationLabView: View {
     @EnvironmentObject private var settings: AppSettings
     @EnvironmentObject private var speechService: SpeechService
     @EnvironmentObject private var textToSpeech: TextToSpeechService
-    @State private var target = "I would like a cup of coffee, please."
+    @State private var target: String
     @State private var report: PronunciationReport?
     @State private var didRecord = false
+    private let onComplete: (() -> Void)?
+
+    init(initialTarget: String = "I would like a cup of coffee, please.", onComplete: (() -> Void)? = nil) {
+        _target = State(initialValue: initialTarget)
+        self.onComplete = onComplete
+    }
 
     var body: some View {
         Form {
-            Section(L("الجملة المستهدفة")) {
-                TextField(L("الجملة"), text: $target, axis: .vertical).environment(\.layoutDirection, .leftToRight)
+            Section(L("النص الذي ستقوله")) {
+                TextField(L("الجملة"), text: $target, axis: .vertical)
+                    .environment(\.layoutDirection, .leftToRight)
                 Picker(L("اللكنة"), selection: $settings.accentVariant) {
                     ForEach(AccentVariant.allCases) { accent in
-                        Text(L(accent.titleAr)).tag(accent)
+                        Text(accent.titleAr).tag(accent)
                     }
                 }
-                Button(L("استمع للنموذج")) {
-                    textToSpeech.speak(target, accent: settings.accentVariant, rate: Float(settings.speechRate))
+                Button(L("سماع النموذج")) {
+                    textToSpeech.speak(
+                        target,
+                        accent: settings.accentVariant,
+                        rate: Float(settings.speechRate)
+                    )
                 }
             }
+
             Section(L("تسجيلك")) {
-                Button(speechService.state == .listening ? L("إيقاف") : L("ابدأ النطق")) {
+                Button(speechService.state == .listening ? L("إيقاف التسجيل") : L("ابدأ التسجيل")) {
                     Task {
                         if speechService.state == .listening {
                             speechService.stop()
@@ -79,46 +243,55 @@ struct PronunciationLabView: View {
                         }
                     }
                 }
-                Text(speechService.transcript.isEmpty ? L("لا يوجد تفريغ بعد") : speechService.transcript)
+
+                Text(speechService.transcript.isEmpty ? L("لم يلتقط التطبيق كلامًا بعد.") : speechService.transcript)
                     .environment(\.layoutDirection, .leftToRight)
+
                 if !speechService.transcript.isEmpty && speechService.state != .listening {
-                    Button(L("تحليل النطق")) { analyze() }
+                    Button(L("عرض التقييم")) { analyze() }
                         .buttonStyle(.borderedProminent)
                 }
             }
 
             if let report {
-                Section(L("التقرير")) {
-                    AccessibleProgressView(title: L("النتيجة الكلية"), value: report.overall)
+                Section(L("النتيجة")) {
+                    AccessibleProgressView(title: L("النتيجة العامة"), value: report.overall)
                     LabeledContent(L("دقة الكلمات"), value: "\(Int(report.accuracy * 100))٪")
                     LabeledContent(L("اكتمال الجملة"), value: "\(Int(report.completeness * 100))٪")
                     LabeledContent(L("الطلاقة"), value: "\(Int(report.fluency * 100))٪")
                     LabeledContent(L("السرعة"), value: Lf("%@ كلمة في الدقيقة", "\(Int(report.wordsPerMinute))"))
-                    Text(L("هذا التحليل يعتمد على تفريغ الكلام والتوقيت وثقة نظام التعرف، وليس قياسًا صوتيًا مخبريًا لمخارج الحروف."))
-                        .font(.caption).foregroundStyle(.secondary)
+                    Text(L("هذه نتيجة تدريبية تقريبية تعتمد على النص الذي تعرّف إليه النظام والتوقيت. لا تقيس مخارج الحروف قياسًا مخبريًا."))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
                 }
+
                 if !report.needsPractice.isEmpty {
-                    Section(L("كلمات تحتاج تدريبًا")) {
+                    Section(L("كلمات تستحق إعادة المحاولة")) {
                         ForEach(report.needsPractice) { word in
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(word.expected.isEmpty ? word.recognized ?? "" : word.expected)
                                     .font(.headline)
                                     .environment(\.layoutDirection, .leftToRight)
-                                Text(L(word.issue.titleAr)).font(.caption.bold())
-                                if let tip = word.tipAr { Text(tip).font(.caption).foregroundStyle(.secondary) }
+                                Text(word.issue.titleAr).font(.caption.bold())
+                                if let tip = word.tipAr {
+                                    Text(tip).font(.caption).foregroundStyle(.secondary)
+                                }
                             }
                             .accessibilityElement(children: .combine)
                         }
                     }
                 }
-                Section(L("نصائح")) {
-                    ForEach(report.tipsAr, id: \.self) { tip in
-                        Label(tip, systemImage: "lightbulb.fill")
+
+                if !report.tipsAr.isEmpty {
+                    Section(L("ملاحظات")) {
+                        ForEach(report.tipsAr, id: \.self) { tip in
+                            Label(tip, systemImage: "lightbulb.fill")
+                        }
                     }
                 }
             }
         }
-        .navigationTitle(L("مختبر النطق"))
+        .navigationTitle(L("تدريب النطق"))
         .onDisappear { speechService.stop() }
     }
 
@@ -133,18 +306,24 @@ struct PronunciationLabView: View {
         report = value
         guard !didRecord else { return }
         didRecord = true
+        onComplete?()
+
         Task {
             await container.learningMemoryRepository.recordPronunciation(value)
-            await container.progressRepository.recordSkill(.practicalCommunication, correct: value.overall >= 0.72, at: .now)
+            await container.progressRepository.recordSkill(
+                .practicalCommunication,
+                correct: value.overall >= 0.72,
+                at: .now
+            )
             for word in value.needsPractice.prefix(3) where !word.expected.isEmpty {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
                     category: L("النطق"),
-                    source: L("مختبر النطق"),
+                    source: L("تدريب النطق"),
                     prompt: word.expected,
                     learnerAnswer: word.recognized ?? L("لم تُلتقط"),
                     correction: word.expected,
-                    explanationAr: word.tipAr ?? L("أعد الكلمة منفردة ثم داخل الجملة."),
+                    explanationAr: word.tipAr ?? L("قل الكلمة وحدها أولًا، ثم ضعها داخل الجملة."),
                     createdAt: .now,
                     reviewCount: 0,
                     resolved: false
@@ -161,25 +340,49 @@ struct ListeningLabView: View {
     @State private var sentence = "The meeting starts at nine in the morning."
     @State private var answer = ""
     @State private var didRecord = false
+    @State private var checked = false
 
     var body: some View {
         Form {
-            Button(L("تشغيل المقطع")) {
-                textToSpeech.speak(sentence, accent: settings.accentVariant, rate: Float(settings.speechRate))
-            }
-            TextField(L("اكتب ما سمعت"), text: $answer, axis: .vertical).environment(\.layoutDirection, .leftToRight)
-            if !answer.isEmpty {
-                let score = StringSimilarity.score(sentence, answer)
-                AccessibleProgressView(title: L("الدقة"), value: score)
-                Button(L("تسجيل النتيجة")) {
-                    guard !didRecord else { return }
-                    didRecord = true
-                    Task { await container.progressRepository.recordSkill(.listening, correct: score >= 0.82, at: .now) }
+            Section {
+                Text(L("استمع إلى الجملة، ثم اكتب ما سمعته بالإنجليزية."))
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                Button(L("تشغيل الجملة")) {
+                    textToSpeech.speak(
+                        sentence,
+                        accent: settings.accentVariant,
+                        rate: Float(settings.speechRate)
+                    )
                 }
-                .disabled(didRecord)
+                TextField(L("اكتب ما سمعت"), text: $answer, axis: .vertical)
+                    .environment(\.layoutDirection, .leftToRight)
+                    .onChange(of: answer) { _, _ in checked = false }
+                Button(LE("تحقق من إجابتي", "Check my answer")) { check() }
+                    .disabled(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+            }
+
+            if checked {
+                Section(L("النتيجة")) {
+                    AccessibleProgressView(title: L("التطابق"), value: StringSimilarity.score(sentence, answer))
+                    Label(LE("حُفظت النتيجة تلقائيًا", "Saved automatically"), systemImage: "checkmark.icloud.fill")
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
             }
         }
-        .navigationTitle(L("مختبر الاستماع"))
+        .navigationTitle(L("تدريب الاستماع"))
+    }
+
+    /// Checking records the attempt straight away (once), so nothing depends on a save button.
+    private func check() {
+        checked = true
+        let score = StringSimilarity.score(sentence, answer)
+        AccessibilityNotification.Announcement(LfE("التطابق %@٪", "Match %@%", "\(Int((score * 100).rounded()))")).post()
+        guard !didRecord else { return }
+        didRecord = true
+        Task {
+            await container.progressRepository.recordSkill(.listening, correct: score >= 0.82, at: .now)
+        }
     }
 }
 
@@ -190,16 +393,17 @@ struct SentenceBuilderView: View {
 
     var body: some View {
         Form {
-            Section(L("ابنِ الجملة")) {
+            Section(L("اكتب أجزاء الجملة")) {
                 TextField(L("الفاعل"), text: $subject)
                 TextField(L("الفعل"), text: $verb)
-                TextField(L("التكملة"), text: $complement)
+                TextField(L("بقية الجملة"), text: $complement)
             }
-            Section(L("النتيجة")) {
+            Section(L("الجملة")) {
                 Text("\(subject) \(verb) \(complement).")
-                    .font(.title2.bold()).environment(\.layoutDirection, .leftToRight)
+                    .font(.title2.bold())
+                    .environment(\.layoutDirection, .leftToRight)
             }
         }
-        .navigationTitle(L("مصنع الجمل"))
+        .navigationTitle(L("بناء الجمل"))
     }
 }

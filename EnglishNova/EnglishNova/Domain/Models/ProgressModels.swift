@@ -9,6 +9,19 @@ struct LessonProgress: Codable, Identifiable, Hashable {
     var earnedPoints: Int
 }
 
+struct LessonReviewState: Codable, Identifiable, Hashable {
+    var id: String { lessonID }
+    var lessonID: String
+    var repetitions: Int = 0
+    var intervalDays: Int = 1
+    var dueDate: Date = .now
+    var lastReviewedAt: Date?
+    var lastScore: Double = 0
+    var bestScore: Double = 0
+    var lapses: Int = 0
+    var successfulStreak: Int = 0
+}
+
 struct DailyActivity: Codable, Identifiable, Hashable {
     var id: Date { date.startOfDay }
     var date: Date
@@ -19,20 +32,26 @@ struct DailyActivity: Codable, Identifiable, Hashable {
 
 struct UserProgressSnapshot: Codable {
     var lessons: [String: LessonProgress] = [:]
+    var lessonReviews: [String: LessonReviewState] = [:]
     var activity: [DailyActivity] = []
     var skills: [LanguageSkill: SkillProgress] = [:]
     var stories: [String: StoryProgress] = [:]
     var lastPlacementResult: PlacementResult?
     var practiceSessions: [PracticeSessionRecord] = []
     var knowledgeStates: [String: KnowledgeState] = [:]
+    /// Every placement test taken, newest last (for the progress chart).
+    var placementHistory: [PlacementHistoryEntry] = []
+    /// Levels the learner proved in a placement test; their lessons count as passed in the path.
+    var testedOutLevels: [CEFRLevel] = []
 
     enum CodingKeys: String, CodingKey {
-        case lessons, activity, skills, stories, lastPlacementResult
-        case practiceSessions, knowledgeStates
+        case lessons, lessonReviews, activity, skills, stories, lastPlacementResult
+        case practiceSessions, knowledgeStates, placementHistory, testedOutLevels
     }
 
     init(
         lessons: [String: LessonProgress] = [:],
+        lessonReviews: [String: LessonReviewState] = [:],
         activity: [DailyActivity] = [],
         skills: [LanguageSkill: SkillProgress] = [:],
         stories: [String: StoryProgress] = [:],
@@ -41,6 +60,7 @@ struct UserProgressSnapshot: Codable {
         knowledgeStates: [String: KnowledgeState] = [:]
     ) {
         self.lessons = lessons
+        self.lessonReviews = lessonReviews
         self.activity = activity
         self.skills = skills
         self.stories = stories
@@ -52,12 +72,37 @@ struct UserProgressSnapshot: Codable {
     init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         lessons = try container.decodeIfPresent([String: LessonProgress].self, forKey: .lessons) ?? [:]
+        lessonReviews = try container.decodeIfPresent([String: LessonReviewState].self, forKey: .lessonReviews) ?? [:]
         activity = try container.decodeIfPresent([DailyActivity].self, forKey: .activity) ?? []
         skills = try container.decodeIfPresent([LanguageSkill: SkillProgress].self, forKey: .skills) ?? [:]
         stories = try container.decodeIfPresent([String: StoryProgress].self, forKey: .stories) ?? [:]
         lastPlacementResult = try container.decodeIfPresent(PlacementResult.self, forKey: .lastPlacementResult)
         practiceSessions = try container.decodeIfPresent([PracticeSessionRecord].self, forKey: .practiceSessions) ?? []
         knowledgeStates = try container.decodeIfPresent([String: KnowledgeState].self, forKey: .knowledgeStates) ?? [:]
+        placementHistory = try container.decodeIfPresent([PlacementHistoryEntry].self, forKey: .placementHistory) ?? []
+        testedOutLevels = try container.decodeIfPresent([CEFRLevel].self, forKey: .testedOutLevels) ?? []
+    }
+}
+
+/// One placement test in the learner's history.
+struct PlacementHistoryEntry: Codable, Hashable, Identifiable {
+    var id: Date { date }
+    let date: Date
+    let level: CEFRLevel
+    let ability: Double
+    let confidence: Double
+    let skills: [String: String]
+
+    init(result: PlacementResult) {
+        date = result.completedAt
+        level = result.recommendedLevel
+        ability = result.ability
+        confidence = result.confidence
+        var skills: [String: String] = [:]
+        for row in result.skills { if let level = row.level { skills[row.skill.rawValue] = level.rawValue } }
+        if let speaking = result.speaking { skills["speaking"] = speaking.level.rawValue }
+        if let writing = result.writing { skills["writing"] = writing.level.rawValue }
+        self.skills = skills
     }
 }
 

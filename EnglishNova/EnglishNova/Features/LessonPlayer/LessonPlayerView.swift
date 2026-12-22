@@ -7,21 +7,39 @@ struct LessonPlayerView: View {
     @Environment(\.dismiss) private var dismiss
     @StateObject private var model: LessonPlayerViewModel
     @State private var showExitConfirm = false
+    /// The lesson is saved as soon as its result appears, so leaving with Back never loses it.
+    @State private var resultSaved = false
     @State private var explainConcept: ExplainConcept?
 
-    /// Wraps the concept string so `.sheet(item:)` (needs Identifiable) can drive
-    /// the "اشرح لي" explanation sheet.
-    private struct ExplainConcept: Identifiable { let id = UUID(); let text: String }
+    private struct ExplainConcept: Identifiable {
+        let id = UUID()
+        let text: String
+    }
 
-    init(lesson: Lesson) { _model = StateObject(wrappedValue: LessonPlayerViewModel(lesson: lesson)) }
+    init(lesson: Lesson) {
+        _model = StateObject(wrappedValue: LessonPlayerViewModel(lesson: lesson))
+    }
 
     var body: some View {
         VStack(spacing: 16) {
-            AccessibleProgressView(title: L("تقدم الدرس"), value: model.progress).padding(.horizontal)
             if model.phase == .lesson {
+                AccessibleProgressView(title: L("تقدّم الدرس"), value: model.progress)
+                    .padding(.horizontal)
+                if let position = stepLabel {
+                    Text(position)
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal)
+                }
+
                 ScrollView {
                     VStack(alignment: .leading, spacing: 20) {
-                        Text(L(model.current.promptAr)).font(.title2.bold())
+                        if model.suggestsBreak { breakBanner }
+                        if model.isRetry { retryBanner }
+                        Text(model.current.displayPrompt)
+                            .font(.title2.bold())
+                            .accessibilityAddTraits(.isHeader)
                         if let prompt = model.current.promptEn, !prompt.isEmpty {
                             Text(prompt).font(.title3).environment(\.layoutDirection, .leftToRight)
                         }
@@ -33,40 +51,67 @@ struct LessonPlayerView: View {
                 actionButton
             } else {
                 result
+                    .task { await saveResult() }
             }
         }
         .screenBackground()
-        .navigationTitle(L(model.lesson.titleAr))
+        .diagnosticsScreen("Lesson")
+        .navigationTitle(LE(model.lesson.titleAr, model.lesson.titleEn))
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(model.phase == .lesson)
         .toolbar {
             if model.phase == .lesson {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button { showExitConfirm = true } label: {
-                        Label(L("إنهاء"), systemImage: "xmark")
-                    }
-                    .accessibilityLabel(L("إنهاء الدرس"))
+                    Button { showExitConfirm = true } label: { Label(L("خروج"), systemImage: "xmark") }
+                        .accessibilityLabel(L("الخروج من الدرس"))
                 }
             }
         }
-        .alert(L("إنهاء الدرس؟"), isPresented: $showExitConfirm) {
-            Button(L("متابعة الدرس"), role: .cancel) {}
-            Button(L("إنهاء وخروج"), role: .destructive) { dismiss() }
+        .alert(L("الخروج من الدرس؟"), isPresented: $showExitConfirm) {
+            Button(L("أكمل الدرس"), role: .cancel) {}
+            Button(L("خروج"), role: .destructive) { dismiss() }
         } message: {
-            Text(L("إذا خرجت الآن فلن يُحتسب تقدّمك في هذا الدرس. هل تريد الخروج؟"))
+            Text(L("لن يُسجَّل الدرس كمكتمل إذا خرجت قبل شاشة النتيجة."))
         }
         .sheet(item: $explainConcept) { concept in
             NavigationStack {
                 ExplainView(initialConcept: concept.text)
                     .toolbar {
-                        ToolbarItem(placement: .topBarLeading) {
-                            Button(L("تم")) { explainConcept = nil }
-                        }
+                        ToolbarItem(placement: .topBarLeading) { Button(L("إغلاق")) { explainConcept = nil } }
                     }
             }
         }
-        .onAppear { Task { await container.vocabularyRepository.add(words: model.lesson.vocabulary) } }
+        .accessibilityAction(.magicTap) { replayAudio() }
+        .accessibilityAction(.escape) {
+            if model.phase == .lesson { showExitConfirm = true } else { dismiss() }
+        }
+        .onAppear {
+            Task { await container.vocabularyRepository.add(words: model.lesson.vocabulary) }
+            // Natural voice: fetch this lesson's sentences and words ahead of time.
+            let spoken = model.lesson.exercises.compactMap { $0.speechText ?? $0.promptEn }
+                + model.lesson.vocabulary.flatMap { [$0.english, $0.example] }
+            container.textToSpeech.prefetch(Array(NSOrderedSet(array: spoken)) as? [String] ?? spoken)
+            let lessonID = model.lesson.id
+            let source = LE(model.lesson.titleAr, model.lesson.titleEn)
+            let memory = container.learningMemoryRepository
+            model.onMistake = { exercise, response in
+                let mistake = LessonMistakeFactory.make(lessonID: lessonID, source: source, exercise: exercise, response: response)
+                Task { await memory.recordMistake(mistake) }
+            }
+        }
+        .onChange(of: model.phase) { _, phase in
+            if phase == .result {
+                LessonDuration.record(lesson: model.lesson, seconds: Date().timeIntervalSince(model.startedAt))
+            }
+        }
+        .task(id: "stall-\(model.currentIndex)") {
+            try? await Task.sleep(nanoseconds: 150_000_000_000)
+            if !Task.isCancelled, model.phase == .lesson { model.noteStall() }
+        }
         .task(id: model.currentIndex) {
+            if model.phase == .lesson, model.isFirstRetryStep {
+                AccessibilityNotification.Announcement(LE("جولة التصحيح: أعد الأسئلة التي أخطأت فيها.", "Correction round: try the items you missed again.")).post()
+            }
             guard model.phase == .lesson, settings.autoPlayLessonAudio else { return }
             if let speech = model.current.speechText ?? model.current.promptEn, !speech.isEmpty {
                 container.textToSpeech.speak(speech)
@@ -74,114 +119,219 @@ struct LessonPlayerView: View {
         }
     }
 
-    /// Explanations and flashcards are informational — they shouldn't ask the
-    /// learner to "check an answer" or show correct/incorrect feedback.
-    private var isInformational: Bool {
-        model.current.type == .explanation || model.current.type == .flashcard
+    private var breakBanner: some View {
+        InfoCard(title: LE("وقت لتغيير الإيقاع؟", "Time for a change of pace?"), systemImage: "cup.and.saucer.fill",
+                 tint: AppTheme.accentTeal) {
+            Text(LE("يبدو أنك متعب أو تحتاج شيئًا مختلفًا. العب لعبة سريعة لدقيقتين ثم عد إلى الدرس من حيث توقفت.",
+                    "You might be tired or need something different. Play a two-minute game, then come back to the lesson where you left off."))
+            NavigationLink {
+                AudioGameView(kind: .catcher)
+            } label: {
+                Label(LE("لعبة سريعة", "A quick game"), systemImage: "gamecontroller.fill")
+            }
+            Button(LE("أكمل الدرس", "Keep going")) { model.suggestsBreak = false }
+        }
+        .onAppear {
+            AccessibilityNotification.Announcement(LE("اقتراح: خذ استراحة قصيرة بلعبة", "Suggestion: take a short game break")).post()
+        }
     }
 
-    @ViewBuilder private var actionButton: some View {
+    private var stepLabel: String? {
+        if let retry = model.retryPosition {
+            return LfE("جولة التصحيح %@ من %@", "Correction %@ of %@", "\(retry.index)", "\(retry.total)")
+        }
+        if let question = model.questionPosition {
+            return LfE("السؤال %@ من %@", "Question %@ of %@", "\(question.index)", "\(question.total)")
+        }
+        return nil
+    }
+
+    private var retryBanner: some View {
+        Label(LE("جولة التصحيح — لا تؤثر في درجتك، لكنها تثبّت ما أخطأت فيه.", "Correction round — it does not change your score, but it fixes what you missed."),
+              systemImage: "arrow.uturn.backward.circle.fill")
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(AppTheme.streak)
+            .padding(12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(AppTheme.streak.opacity(0.12), in: RoundedRectangle(cornerRadius: AppTheme.compactCornerRadius))
+    }
+
+    private func replayAudio() {
+        guard model.phase == .lesson else { return }
+        let text = model.current.speechText ?? model.current.promptEn ?? (model.current.type == .flashcard ? model.current.answer : nil)
+        if let text, !text.isEmpty { container.textToSpeech.speak(text) }
+    }
+
+    private var isInformational: Bool {
+        !model.current.type.isGraded
+    }
+
+    @ViewBuilder
+    private var actionButton: some View {
         if isInformational {
             PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") {
                 if !model.answered { model.submit() }
                 model.continueNext()
-            }
-            .padding()
+            }.padding()
         } else if model.answered {
-            PrimaryButton(title: L("متابعة"), systemImage: "arrow.forward") { model.continueNext() }.padding()
+            PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") { model.continueNext() }.padding()
         } else {
-            PrimaryButton(title: L("تحقق من الإجابة"), systemImage: "checkmark", isDisabled: !canSubmit) {
+            PrimaryButton(title: L("تحقق"), systemImage: "checkmark", isDisabled: !canSubmit) {
                 let exercise = model.current
+                let wasRetry = model.isRetry
                 if exercise.type == .arrangeWords { model.submitArranged() } else { model.submit() }
-                Task { await container.progressRepository.recordSkill(skill(for: exercise), correct: model.lastWasCorrect, at: .now) }
-            }
-            .padding()
+                AccessibilityNotification.Announcement(feedbackAccessibilityLabel).post()
+                guard !wasRetry else { return }
+                Task {
+                    await container.progressRepository.recordSkill(skill(for: exercise), correct: model.lastWasCorrect, at: .now)
+                }
+            }.padding()
         }
     }
 
     private var canSubmit: Bool {
-        switch model.current.type {
-        case .explanation, .flashcard: return true
-        case .arrangeWords: return !model.arrangedTokens.isEmpty
-        default: return !model.selectedAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-        }
+        ExerciseRenderer.canSubmit(model.current, selectedAnswer: model.selectedAnswer, arrangedTokens: model.arrangedTokens)
     }
 
     private var feedback: some View {
-        InfoCard(title: model.lastWasCorrect ? L("إجابة صحيحة") : L("لنصححها معًا"), systemImage: model.lastWasCorrect ? "checkmark.seal.fill" : "lightbulb.fill") {
-            if !model.lastWasCorrect { Text(Lf("الإجابة: %@", "\(model.current.answer)")).font(.headline) }
-            Text(model.current.explanationAr)
+        InfoCard(title: model.lastWasCorrect ? L("صحيح") : L("راجع الإجابة"),
+                 systemImage: model.lastWasCorrect ? "checkmark.seal.fill" : "lightbulb.fill") {
+            if !model.lastWasCorrect {
+                Text(L("الإجابة الصحيحة")).font(.caption.bold()).foregroundStyle(.secondary)
+                Text(model.current.displayAnswer).font(.headline).environment(\.layoutDirection, .leftToRight)
+            }
+            if !model.current.explanationAr.isEmpty && !(model.current.isSynthesized && !model.lastWasCorrect && model.current.type == .matchPairs) {
+                Text(model.current.display(model.current.explanationAr))
+            }
             if !explainSeed.isEmpty {
-                Button {
-                    explainConcept = ExplainConcept(text: explainSeed)
-                } label: {
-                    Label(L("اشرح لي أكثر"), systemImage: "sparkles")
-                        .font(.subheadline.weight(.semibold))
+                Button { explainConcept = ExplainConcept(text: explainSeed) } label: {
+                    Label(L("اشرح أكثر"), systemImage: "sparkles").font(.subheadline.weight(.semibold))
                 }
-                .buttonStyle(.bordered)
-                .tint(AppTheme.accentTeal)
-                .accessibilityHint(L("شرح إضافي من المدرّب الذكي"))
+                .buttonStyle(.bordered).tint(AppTheme.accentTeal)
+                .accessibilityHint(L("يفتح شرحًا إضافيًا من المدرّب"))
             }
         }
-        .accessibilityLabel(model.lastWasCorrect ? L("إجابة صحيحة") : Lf("إجابة غير صحيحة. الصحيح %@. %@", "\(model.current.answer)", "\(model.current.explanationAr)"))
+        .accessibilityLabel(feedbackAccessibilityLabel)
     }
 
-    /// The English text we ask the AI to explain — prefer the correct answer,
-    /// fall back to the English prompt. Trimmed; empty hides the button.
+    private var feedbackAccessibilityLabel: String {
+        let explanation = model.current.display(model.current.explanationAr)
+        if model.lastWasCorrect {
+            return model.current.explanationAr.isEmpty
+                ? L("الإجابة صحيحة")
+                : Lf("الإجابة صحيحة. %@", explanation)
+        }
+        return Lf(
+            "الإجابة غير صحيحة. الإجابة الصحيحة %@. %@",
+            model.current.displayAnswer,
+            model.current.type == .matchPairs ? "" : explanation
+        )
+    }
+
     private var explainSeed: String {
+        guard model.current.type != .matchPairs, model.current.type != .trueFalse else {
+            return (model.current.speechText ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        }
         let answer = model.current.answer.trimmingCharacters(in: .whitespacesAndNewlines)
-        if !answer.isEmpty { return answer }
-        return (model.current.promptEn ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        return !answer.isEmpty ? answer : (model.current.promptEn ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     private func skill(for exercise: Exercise) -> LanguageSkill {
-        switch exercise.type {
-        case .listenAndChoose: return .listening
-        case .speak: return .practicalCommunication
-        case .translation, .arrangeWords, .fillBlank: return .grammar
-        case .multipleChoice, .flashcard: return .vocabulary
-        case .explanation: return .reading
-        }
+        exercise.type.practicedSkill
     }
 
-    private var scorePercent: Int { Int((model.score * 100).rounded()) }
+    private var assessment: LessonAssessment { model.assessment }
+    private var scorePercent: Int { assessment.percent }
+
+    private func saveResult() async {
+        guard !resultSaved else { return }
+        resultSaved = true
+        let multiplier = assessment.passed ? 1.0 : 0.25
+        let earned = Int(Double(model.lesson.points) * model.score * multiplier)
+        await container.progressRepository.recordLesson(
+            lessonID: model.lesson.id,
+            score: model.score,
+            passed: assessment.passed,
+            points: earned,
+            minutes: model.elapsedMinutes
+        )
+        await session.award(points: earned)
+        AccessibilityNotification.Announcement(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically")).post()
+        if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+    }
 
     private var result: some View {
         ScrollView {
             VStack(spacing: 20) {
+                if assessment.passed {
+                    CelebrationView(systemImage: "checkmark.seal.fill", tint: AppTheme.success, size: 96)
+                }
                 ZStack {
                     Circle().stroke(.quaternary, lineWidth: 14)
-                    Circle().trim(from: 0, to: model.score)
+                    Circle()
+                        .trim(from: 0, to: model.score)
                         .stroke(AppTheme.gradient(scoreColors), style: StrokeStyle(lineWidth: 14, lineCap: .round))
                         .rotationEffect(.degrees(-90))
                         .animation(.easeInOut(duration: 0.7), value: model.score)
                     VStack(spacing: 0) {
-                        Text("\(scorePercent)٪").font(.system(size: 38, weight: .bold, design: .rounded))
-                        Text(L("تقييمك")).font(.caption).foregroundStyle(.secondary)
+                        Text("\(scorePercent)%").font(.system(size: 38, weight: .bold, design: .rounded))
+                        Text(L("درجة الإتقان")).font(.caption).foregroundStyle(.secondary)
                     }
                 }
-                .frame(width: 150, height: 150)
-                .padding(.top, 10)
+                .frame(width: 150, height: 150).padding(.top, 10)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(LfE("درجة الإتقان %@٪", "Mastery score %@%", "\(scorePercent)"))
 
                 Text(headline).font(.title2.bold()).multilineTextAlignment(.center)
+                    .accessibilityAddTraits(.isHeader)
 
-                InfoCard(title: L("توصياتنا لك"), systemImage: "sparkles", tint: AppTheme.accentTeal) {
-                    ForEach(recommendations, id: \.self) { tip in
-                        Label(tip, systemImage: "checkmark.circle.fill")
-                            .font(.subheadline)
-                            .foregroundStyle(.primary)
+                lessonSummary
+
+                CoachTipCard(lesson: model.lesson, level: container.session.selectedLevel.rawValue, score: model.score,
+                             correct: model.correctCount, total: model.evidence.count,
+                             seconds: Int(Date().timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
+
+                NavigationLink {
+                    LiveTutorCallView(lesson: model.lesson)
+                } label: {
+                    Label(LE("اتصل بمدرّسك وتدرّب على هذا الدرس بالكلام", "Call your tutor and practise this lesson by speaking"),
+                          systemImage: "phone.bubble.fill")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+                }
+                .buttonStyle(.bordered)
+
+                InfoCard(title: L("كيف حُسبت الدرجة؟"), systemImage: "checkmark.seal.fill", tint: AppTheme.brand) {
+                    Text(LE(
+                        "لا تتساوى كل الأسئلة. الاختيار والاستماع دليل استقبالي، والفراغ والترتيب دليل مضبوط، أما الترجمة والتحدث فلهما وزن أكبر في المستويات المتقدمة.",
+                        "Not every item has the same weight. Recognition tasks provide receptive evidence, controlled tasks test form, and translation/speaking carry more weight at higher levels."
+                    )).font(.footnote).foregroundStyle(.secondary)
+                    if let value = assessment.receptiveScore {
+                        LabeledContent(LE("الفهم والاستقبال", "Receptive evidence"), value: "\(Int((value * 100).rounded()))%")
+                    }
+                    if let value = assessment.controlledScore {
+                        LabeledContent(LE("الاستخدام المضبوط", "Controlled use"), value: "\(Int((value * 100).rounded()))%")
+                    }
+                    if let value = assessment.productiveScore {
+                        LabeledContent(LE("الإنتاج اللغوي", "Productive use"), value: "\(Int((value * 100).rounded()))%")
+                    }
+                    LabeledContent(LE("حد اجتياز هذا المستوى", "Pass threshold for this level"), value: "\(Int(assessment.passThreshold * 100))%")
+                    if let floor = assessment.productiveFloor {
+                        LabeledContent(LE("الحد الأدنى للإنتاج", "Minimum productive score"), value: "\(Int(floor * 100))%")
                     }
                 }
 
-                PrimaryButton(title: L("إنهاء الدرس"), systemImage: "checkmark.circle.fill") {
+                InfoCard(title: L("الخطوة التالية"), systemImage: "arrow.forward.circle.fill", tint: AppTheme.accentTeal) {
+                    ForEach(recommendations, id: \.self) { tip in Label(tip, systemImage: "checkmark.circle").font(.subheadline) }
+                }
+
+                Label(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically"), systemImage: "checkmark.icloud.fill")
+                    .font(.subheadline).foregroundStyle(.secondary)
+
+                PrimaryButton(title: LE("إنهاء الدرس", "Finish lesson"),
+                              systemImage: assessment.passed ? "checkmark.circle.fill" : "arrow.clockwise.circle.fill") {
                     Task {
-                        let earned = Int(Double(model.lesson.points) * model.score)
-                        await container.progressRepository.recordLesson(lessonID: model.lesson.id, score: model.score, points: earned, minutes: model.elapsedMinutes)
-                        await session.award(points: earned)
-                        // Auto-save to the account so progress is never lost.
-                        if container.accountService.isAuthenticated {
-                            await container.progressSyncService.push()
-                        }
+                        await saveResult()
                         dismiss()
                     }
                 }
@@ -190,39 +340,57 @@ struct LessonPlayerView: View {
         }
     }
 
-    private var scoreColors: [Color] {
-        switch scorePercent {
-        case 85...: return [AppTheme.success, AppTheme.accentTeal]
-        case 60..<85: return [AppTheme.warning, AppTheme.streak]
-        default: return [AppTheme.streak, .red]
+    private var lessonSummary: some View {
+        InfoCard(title: LE("ملخص الدرس", "Lesson summary"), systemImage: "list.bullet.clipboard.fill", tint: AppTheme.brandSecondary) {
+            LabeledContent(LE("إجابات صحيحة من أول مرة", "Right first time"),
+                           value: "\(model.correctCount) / \(assessment.gradedCount)")
+            if !model.missed.isEmpty {
+                LabeledContent(LE("صُحّحت في جولة التصحيح", "Fixed in the correction round"),
+                               value: "\(model.recoveredIDs.count) / \(model.missed.count)")
+                Text(LE("حُفظت الأسئلة التي أخطأت فيها لتعود إليك في «تدرّب على أخطائك».",
+                        "Items you missed are saved and will come back in “Practise your mistakes”."))
+                    .font(.footnote).foregroundStyle(.secondary)
+            }
+            if !model.lesson.vocabulary.isEmpty {
+                Divider()
+                Text(LE("كلمات هذا الدرس", "Words from this lesson")).font(.subheadline.bold())
+                ForEach(model.lesson.vocabulary) { word in
+                    HStack {
+                        Text(word.english).font(.body.weight(.semibold)).environment(\.layoutDirection, .leftToRight)
+                        Spacer()
+                        Text(word.arabic).foregroundStyle(.secondary)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            }
         }
+    }
+
+    private var scoreColors: [Color] {
+        assessment.passed ? [AppTheme.success, AppTheme.accentTeal] : [AppTheme.streak, .red]
     }
 
     private var headline: String {
-        switch scorePercent {
-        case 90...: return L("أداء ممتاز! 🎉")
-        case 70..<90: return L("أداء جيد جدًا 👏")
-        case 50..<70: return L("أداء جيد، وتستطيع أفضل")
-        default: return L("بداية جيدة، لنقوّها معًا")
+        if assessment.passed {
+            return scorePercent >= 90 ? LE("أظهرت إتقانًا قويًا لأهداف الدرس.", "You showed strong mastery of this lesson's goals.")
+                                      : LE("اجتزت الدرس، وما زالت هناك نقاط تستحق التثبيت.", "You passed the lesson, with a few areas still worth reinforcing.")
         }
+        if assessment.productiveFloor != nil && (assessment.productiveScore ?? 0) < (assessment.productiveFloor ?? 0) {
+            return LE("لم يثبت الاستخدام العملي للغة بما يكفي بعد.", "Productive language use is not strong enough yet.")
+        }
+        return LE("هذه المحاولة لم تصل إلى حد الإتقان المطلوب لهذا المستوى.", "This attempt did not reach the mastery threshold for this level.")
     }
 
     private var recommendations: [String] {
-        switch scorePercent {
-        case 90...:
-            return [L("أتقنت هذا الدرس — انتقل إلى الدرس التالي بثقة."),
-                    L("جرّب استخدام كلمات الدرس في جملة من عندك.")]
-        case 70..<90:
-            return [L("راجع الكلمات التي ترددت فيها من دفتر المفردات."),
-                    L("أعد تمرين النطق مرة إضافية لتثبيت الإيقاع.")]
-        case 50..<70:
-            return [L("أعد الدرس بعد قليل — التكرار يثبّت المعلومة."),
-                    L("ركّز على تمارين الاستماع وملء الفراغ."),
-                    L("استخدم المدرّب الصوتي للتدرّب على الجمل.")]
-        default:
-            return [L("لا بأس، أعد الدرس بهدوء وركّز على الشرح أولًا."),
-                    L("استمع للنموذج وكرّره بصوتٍ واضح قبل الإجابة."),
-                    L("خفّض الهدف اليومي مؤقتًا وتقدّم خطوة بخطوة.")]
+        if assessment.passed {
+            return [LE("انتقل إلى الدرس التالي.", "Continue to the next lesson."),
+                    LE("استخدم فكرتين من الدرس في كلام أو كتابة من عندك.", "Use two ideas from the lesson in your own speaking or writing.")]
         }
+        var tips = [LE("راجع الأسئلة التي أخطأت فيها قبل إعادة المحاولة.", "Review the items you missed before trying again.")]
+        if (assessment.productiveScore ?? 1) < (assessment.productiveFloor ?? 0) {
+            tips.append(LE("ركّز على الترجمة والتحدث بدل إعادة أسئلة الاختيار فقط.", "Focus on translation and speaking instead of repeating recognition questions only."))
+        }
+        tips.append(LE("اطلب شرحًا إضافيًا لأي قاعدة أو عبارة لم تكن واضحة.", "Ask the tutor for an explanation of any unclear rule or phrase."))
+        return tips
     }
 }

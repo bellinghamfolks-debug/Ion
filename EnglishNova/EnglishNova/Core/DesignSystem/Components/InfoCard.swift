@@ -1,5 +1,7 @@
 import SwiftUI
 
+/// Calm, high-contrast content card. The title is exposed as a VoiceOver header
+/// and the icon is decorative so it never adds noise to the reading order.
 struct InfoCard<Content: View>: View {
     let title: String
     let systemImage: String
@@ -20,23 +22,20 @@ struct InfoCard<Content: View>: View {
                 Image(systemName: systemImage)
                     .font(.subheadline.weight(.bold))
                     .foregroundStyle(.white)
-                    .frame(width: 30, height: 30)
+                    .frame(width: 34, height: 34)
                     .background(AppTheme.gradient([tint, tint.opacity(0.7)]),
-                                in: RoundedRectangle(cornerRadius: 9, style: .continuous))
+                                in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+                    .shadow(color: tint.opacity(0.35), radius: 6, x: 0, y: 3)
                     .accessibilityHidden(true)
-                Text(L(title)).font(.headline)
+                Text(L(title))
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
             }
             content
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(18)
-        .background(AppTheme.cardSurface,
-                    in: RoundedRectangle(cornerRadius: AppTheme.cornerRadius, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: AppTheme.cornerRadius, style: .continuous)
-                .strokeBorder(Color.primary.opacity(0.05), lineWidth: 1)
-        )
-        .cardShadow()
+        .glassCard()
         .accessibilityElement(children: .contain)
     }
 }

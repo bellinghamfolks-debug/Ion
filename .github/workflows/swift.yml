@@ -1,49 +1,81 @@
-# EnglishNova iOS — GitHub Actions build + test check.
-#
-# Generates the Xcode project with XcodeGen, builds for the iOS
-# Simulator, runs the unit tests (which decode the bundled
-# curriculum.json with the real Swift models), and verifies the
-# curriculum resource is inside the built .app bundle. The device IPA
-# + signing live in Codemagic (see codemagic.yaml).
-#
-# Basir's code is preserved on its own branch; this workflow builds the
-# repo's active project, EnglishNova.
-
+# EnglishNova iOS + integrated server release checks.
 name: Swift
 
 on:
   push:
-    branches: [main, master, develop, "claude/**"]
+    branches: [main, master, develop, "claude/**", "codex/**", "englishnova-build50"]
   pull_request:
 
 concurrency:
-  group: swift-${{ github.ref }}
+  group: englishnova-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Build & test (iOS Simulator)
-    runs-on: macos-14
-
-    defaults:
-      run:
-        working-directory: EnglishNova
-
+  source-snapshot:
+    name: Source snapshot
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Create latest source archive
+        run: |
+          set -euo pipefail
+          git archive --format=zip --output=EnglishNova-source-latest.zip HEAD \
+            EnglishNova server codemagic.yaml .github/workflows/swift.yml
+          unzip -t EnglishNova-source-latest.zip >/dev/null
+      - name: Upload latest source
+        uses: actions/upload-artifact@v4
+        with:
+          name: EnglishNova-source-latest
+          path: EnglishNova-source-latest.zip
+          if-no-files-found: error
+          retention-days: 14
 
+  build:
+    name: Build & test (iOS Simulator)
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: EnglishNova
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Audit Arabic interface copy
+        run: python3 Scripts/audit_arabic_ui.py
+      - name: Validate current project and localization coverage
+        run: python3 Scripts/validate_project.py
+      - name: Full curriculum audit (every lesson, exercise and word)
+        run: python3 Scripts/full_curriculum_audit.py --report /tmp/full_audit.json
+      - name: Verify current release integrity
+        run: python3 Scripts/verify_release_recovery.py
+      - name: Validate curriculum semantics
+        run: |
+          python3 Scripts/audit_curriculum_quality.py
+          python3 Scripts/audit_lesson_guides.py
+          python3 Scripts/test_curriculum_review.py
+          python3 Scripts/validate_content.py EnglishNova/Resources/Curriculum/curriculum.json
+          Scripts/validate_core_semantics.sh
+      - name: Validate all integrated server JavaScript syntax
+        working-directory: .
+        run: |
+          set -euo pipefail
+          find server/src -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Verify production server configuration guard
+        working-directory: .
+        run: |
+          NODE_ENV=production \
+          DATABASE_URL='postgres://user:pass@localhost:5432/englishnova' \
+          JWT_SECRET='ci-only-secret-012345678901234567890123456789' \
+          GOOGLE_SERVER_CLIENT_ID='123456789-ci.apps.googleusercontent.com' \
+          node --input-type=module -e "import('./server/src/config.js').then(m => m.assertRuntimeConfig())"
       - name: Select latest stable Xcode
         uses: maxim-lobanov/setup-xcode@v1
         with:
           xcode-version: latest-stable
-
       - name: Install XcodeGen
         run: brew install xcodegen
-
       - name: Generate Xcode project
         run: xcodegen generate
-
       - name: Pick an available iPhone simulator
         id: sim
         run: |
@@ -55,9 +87,7 @@ jobs:
           print(devices[-1]['udid'])
           ")
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
-          xcrun simctl list devices available | grep iPhone
-
-      - name: Build and run unit tests (decodes bundled curriculum)
+      - name: Build and run unit tests
         run: |
           set -o pipefail
           xcodebuild test \
@@ -68,14 +98,61 @@ jobs:
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             COMPILER_INDEX_STORE_ENABLE=NO
-
-      - name: Verify curriculum.json is inside the app bundle
+      - name: Verify built app release integrity
         run: |
           APP="build/Build/Products/Debug-iphonesimulator/EnglishNova.app"
-          echo "--- bundle contents ---"
-          ls -R "$APP" | head -40
-          if [ ! -f "$APP/Curriculum/curriculum.json" ]; then
-            echo "❌ Curriculum/curriculum.json missing from app bundle"
-            exit 1
-          fi
-          echo "✅ Curriculum/curriculum.json bundled correctly"
+          test -f "$APP/Curriculum/curriculum.json"
+          python3 Scripts/verify_release_recovery.py --app "$APP"
+
+  unsigned-ipa:
+    name: Unsigned IPA (EnglishNova current)
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: EnglishNova
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Select latest stable Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Verify current release integrity
+        run: python3 Scripts/verify_release_recovery.py
+      - name: Generate Xcode project
+        run: xcodegen generate
+      - name: Build unsigned iPhone app
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project EnglishNova.xcodeproj \
+            -scheme EnglishNova \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build-unsigned \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            COMPILER_INDEX_STORE_ENABLE=NO
+      - name: Verify release integrity and create unsigned IPA
+        run: |
+          set -euo pipefail
+          APP="build-unsigned/Build/Products/Release-iphoneos/EnglishNova.app"
+          test -d "$APP"
+          test -f "$APP/Curriculum/curriculum.json"
+          python3 Scripts/verify_release_recovery.py --app "$APP"
+          rm -rf Payload EnglishNova-latest-unsigned.ipa
+          mkdir -p Payload
+          cp -R "$APP" Payload/EnglishNova.app
+          zip -qry EnglishNova-latest-unsigned.ipa Payload
+          unzip -l EnglishNova-latest-unsigned.ipa | grep 'Payload/EnglishNova.app/Curriculum/curriculum.json'
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: EnglishNova-latest-unsigned
+          path: EnglishNova/EnglishNova-latest-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14

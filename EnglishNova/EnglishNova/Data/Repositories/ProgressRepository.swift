@@ -18,7 +18,7 @@ actor ProgressRepository: ProgressRepositoryProtocol {
         await snapshot().lessons[lessonID]
     }
 
-    func recordLesson(lessonID: String, score: Double, points: Int, minutes: Int) async {
+    func recordLesson(lessonID: String, score: Double, passed: Bool, points: Int, minutes: Int) async {
         var value = await snapshot()
         var lesson = value.lessons[lessonID] ?? LessonProgress(
             lessonID: lessonID,
@@ -30,10 +30,51 @@ actor ProgressRepository: ProgressRepositoryProtocol {
         lesson.attempts += 1
         lesson.bestScore = max(lesson.bestScore, score)
         lesson.earnedPoints = max(lesson.earnedPoints, points)
-        if score >= 0.7 { lesson.completedAt = .now }
+        if passed && lesson.completedAt == nil {
+            lesson.completedAt = .now
+        }
         value.lessons[lessonID] = lesson
+
+        if passed,
+           value.lessonReviews[lessonID] == nil,
+           let completedAt = lesson.completedAt {
+            value.lessonReviews[lessonID] = LessonReviewState(
+                lessonID: lessonID,
+                dueDate: LessonReviewEngine.initialDueDate(completedAt: completedAt)
+            )
+        }
+
         recordActivity(in: &value, minutes: minutes, exercises: 1, points: points)
         await persist(value)
+    }
+
+    func recordLessonReview(
+        lessonID: String,
+        score: Double,
+        minutes: Int,
+        points: Int,
+        at date: Date = .now
+    ) async -> LessonReviewState {
+        var value = await snapshot()
+        let updated = LessonReviewEngine.updatedState(
+            lessonID: lessonID,
+            current: value.lessonReviews[lessonID],
+            score: score,
+            now: date
+        )
+        value.lessonReviews[lessonID] = updated
+
+        let knowledgeID = "lesson-review:\(lessonID)"
+        value.knowledgeStates[knowledgeID] = MasteryEngine.updatedState(
+            current: value.knowledgeStates[knowledgeID],
+            itemID: knowledgeID,
+            score: score,
+            now: date
+        )
+        trimKnowledgeStates(&value.knowledgeStates)
+        recordActivity(in: &value, minutes: minutes, exercises: 1, points: points, at: date)
+        await persist(value)
+        return updated
     }
 
     func recordSkill(_ skill: LanguageSkill, correct: Bool, at date: Date = .now) async {
@@ -60,27 +101,53 @@ actor ProgressRepository: ProgressRepositoryProtocol {
     func savePlacementResult(_ result: PlacementResult) async {
         var value = await snapshot()
         value.lastPlacementResult = result
+        value.placementHistory = Array((value.placementHistory.filter { $0.date != result.completedAt }
+                                        + [PlacementHistoryEntry(result: result)]).suffix(24))
+        await persist(value)
+    }
+
+    func setTestedOutLevels(_ levels: [CEFRLevel]) async {
+        var value = await snapshot()
+        value.testedOutLevels = levels
         await persist(value)
     }
 
     func recordPracticeSession(_ session: PracticeSessionRecord) async {
         var value = await snapshot()
+        // Stable IDs are used by full IELTS mocks and sync retries. Replacing an
+        // existing record prevents a retry or a reopened result screen from
+        // inflating evidence, minutes, and readiness.
+        let replacedExisting = value.practiceSessions.first(where: { $0.id == session.id })
+        if let existing = replacedExisting {
+            value.practiceSessions.removeAll { $0.id == session.id }
+            subtractActivity(for: existing, from: &value)
+        }
         value.practiceSessions.insert(session, at: 0)
         value.practiceSessions = Array(value.practiceSessions.prefix(1_000))
-        var metric = value.skills[session.domain.languageSkill] ?? SkillProgress(skill: session.domain.languageSkill)
-        metric.attempts += 1
-        if session.score >= 0.70 { metric.correct += 1 }
-        metric.lastPracticedAt = session.createdAt
-        value.skills[session.domain.languageSkill] = metric
-        value.knowledgeStates[session.sourceID] = MasteryEngine.updatedState(
-            current: value.knowledgeStates[session.sourceID],
-            itemID: session.sourceID,
-            score: session.score,
-            now: session.createdAt
-        )
+        if replacedExisting == nil {
+            var metric = value.skills[session.domain.languageSkill] ?? SkillProgress(skill: session.domain.languageSkill)
+            metric.attempts += 1
+            if session.score >= 0.70 { metric.correct += 1 }
+            metric.lastPracticedAt = session.createdAt
+            value.skills[session.domain.languageSkill] = metric
+            value.knowledgeStates[session.sourceID] = MasteryEngine.updatedState(
+                current: value.knowledgeStates[session.sourceID],
+                itemID: session.sourceID,
+                score: session.score,
+                now: session.createdAt
+            )
+        }
         trimKnowledgeStates(&value.knowledgeStates)
         recordActivity(in: &value, minutes: session.minutes, exercises: 1, points: Int(session.score * 30), at: session.createdAt)
         await persist(value)
+    }
+
+    private func subtractActivity(for session: PracticeSessionRecord, from value: inout UserProgressSnapshot) {
+        let day = session.createdAt.startOfDay
+        guard let index = value.activity.firstIndex(where: { $0.date.startOfDay == day }) else { return }
+        value.activity[index].minutes = max(0, value.activity[index].minutes - max(0, session.minutes))
+        value.activity[index].exercises = max(0, value.activity[index].exercises - 1)
+        value.activity[index].points = max(0, value.activity[index].points - Int(session.score * 30))
     }
 
     func recordKnowledge(itemID: String, score: Double, at date: Date = .now) async {
@@ -147,9 +214,7 @@ actor LearningMemoryRepository: LearningMemoryRepositoryProtocol {
     private let key = "learning-memory.json"
     private var cached: LearnerMemorySnapshot?
 
-    init(store: FileStore) {
-        self.store = store
-    }
+    init(store: FileStore) { self.store = store }
 
     func snapshot() async -> LearnerMemorySnapshot {
         if let cached { return cached }
@@ -168,9 +233,7 @@ actor LearningMemoryRepository: LearningMemoryRepositoryProtocol {
     func recordMistake(_ mistake: LearningMistake) async {
         var value = await snapshot()
         if let index = value.mistakes.firstIndex(where: {
-            $0.category == mistake.category &&
-            $0.prompt.caseInsensitiveCompare(mistake.prompt) == .orderedSame &&
-            !$0.resolved
+            $0.category == mistake.category && $0.prompt.caseInsensitiveCompare(mistake.prompt) == .orderedSame && !$0.resolved
         }) {
             value.mistakes[index].reviewCount += 1
             value.mistakes[index].resolved = false

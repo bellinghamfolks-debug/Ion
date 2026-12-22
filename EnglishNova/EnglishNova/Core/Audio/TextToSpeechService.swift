@@ -9,8 +9,6 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
     private let synthesizer = AVSpeechSynthesizer()
     private var player: AVAudioPlayer?
     private var request = UUID()
-    /// How long to wait for a natural clip that is not on the device yet.
-    private let naturalWait: UInt64 = 2_500_000_000
 
     override init() {
         super.init()
@@ -40,19 +38,7 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
         isSpeaking = true
         Task { [weak self] in
             guard let self else { return }
-            let store = NaturalVoiceStore.shared
-            var file = await store.localFile(text: trimmed, voice: voice, style: style)
-            if file == nil {
-                let download = Task { await store.clip(text: trimmed, voice: voice, style: style) }
-                let timeout = Task { try? await Task.sleep(nanoseconds: self.naturalWait) }
-                file = await withTaskGroup(of: URL?.self) { group in
-                    group.addTask { await download.value }
-                    group.addTask { await timeout.value; return nil }
-                    let first = await group.next() ?? nil
-                    group.cancelAll()
-                    return first
-                }
-            }
+            let file = await NaturalVoiceStore.shared.clipForPlayback(text: trimmed, voice: voice, style: style)
             guard self.request == current else { return }
             if let file, self.playNatural(file) { return }
             self.speakWithSystemVoice(text, language: language, rate: rate)

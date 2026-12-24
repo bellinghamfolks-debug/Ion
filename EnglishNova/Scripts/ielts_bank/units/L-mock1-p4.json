@@ -1,0 +1,287 @@
+{
+ "title": "The History and Science of Glassmaking",
+ "titleAr": "تاريخ وعلم صناعة الزجاج",
+ "contextAr": "أستاذة جامعية تلقي محاضرة أكاديمية حول الخصائص الكيميائية للزجاج وتطوره التاريخي عبر العصور.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10. بالنسبة لأسئلة إكمال الفراغات، اكتب كلمة واحدة فقط (ONE WORD ONLY) في كل فراغ. بالنسبة لأسئلة الاختيار من متعدد، اختر الإجابة الصحيحة من بين الخيارات المتاحة.",
+ "lines": [
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Good morning, everyone. Today, we delve into the fascinating material that transformed human architecture, medicine, and everyday life: glass. Structurally, physicists classify glass as an amorphous solid, meaning its atoms lack a rigid, ordered crystalline lattice."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "At its heart, the basic recipe has remained remarkably consistent for thousands of years. The primary constituent is silica, which we obtain readily from ordinary sand. However, pure silica has a formidable melting temperature of over seventeen hundred degrees Celsius."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "To bring that threshold down to something manageable for primitive kilns, ancient artisans introduced an alkali flux, usually soda ash. While this reduced the energy demand, it created an unforeseen flaw: the resulting mixture could actually dissolve when exposed to water."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "You might assume harsh acids were the primary hazard, but no, simple moisture would cause it to degrade. To counter this, makers added calcium oxide, known as lime. Lime serves as an indispensable chemical stabiliser, ensuring the finished glass remains insoluble."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Long before humans mastered synthetic melting, prehistoric communities made extensive use of natural glass. While impactite forms during rare meteorite strikes, the most prevalent variety was obsidian. This dark, lustrous glass was produced by intense volcanic activity."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Because obsidian fractures with extraordinarily sharp, razor-thin edges, Stone Age hunter-gatherers prized and collected it across continents to craft spearheads, scrapers, and surgical cutting blades."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The earliest man-made glass emerged around 2500 BCE in Mesopotamia and Egypt. Early experimenters could not achieve the intense heat required for clear, transparent panes. Nor could they create large utilitarian jars or broad bowls for storing grain and liquids."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Instead, early glass was strictly an opaque, elite novelty, heavily restricted to small ornamental trinkets such as beads and decorative amulets, which closely simulated precious stones like lapis lazuli."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "To form hollow containers, craftsmen devised a laborious technique known as core-forming. First, workers sculpted a solid, removable core around a metal rod. Some texts claim this core was purely sand, but laboratory analyses reveal it was bound with clay."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Molten glass threads were then wound around this clay form and smoothed. Once cooled, the internal core was scraped out, leaving a small vessel suitable for costly scented oils and cosmetics."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The decisive revolution in glassmaking occurred during the first century BCE along the Syrian-Palestinian coast with the invention of the hollow metal blowpipe. This simple tube transformed the economics of the entire craft."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Under the Roman Empire, glass vessels were suddenly produced in fractions of the time previously required. What had once been an aristocratic treasure became an affordable household necessity for ordinary citizens across the Mediterranean basin."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Following the collapse of Rome, western glassmaking fragmented, but the craft experienced a dazzling rebirth during the late Middle Ages, centred on Venice. Venetian authorities harboured immense pride in their master glassmakers, granting them noble privileges."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Yet, in twelve ninety-one, the Senate decreed that all workshops be transferred permanently to the nearby island of Murano. While historians often cite the protection of industrial secrets as a motive, the formal legislation was passed to avert the catastrophic risk of fire."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Venice was built primarily of timber at that time, and the raging furnaces posed an intolerable danger to the city. On Murano, artisans perfected cristallo, an extraordinarily clear, decolourised glass achieved by adding manganese dioxide."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "By the seventeenth century, European glassmakers were eager to challenge the Italian monopoly. In England, an innovator named George Ravenscroft sought to eliminate the cloudiness and imperfections common in domestic glass."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "In sixteen seventy-four, he patented a revolutionary formula that incorporated substantial amounts of lead oxide. Some assume his priority was to make the product harder and more resistant to wear, but lead glass is actually relatively soft."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "His genuine objective was to attain unprecedented brilliance. The lead raised the refractive index, mimicking the sparkle of natural rock crystal. Furthermore, because this lead crystal remained softer than soda glass, it proved uniquely suited for deep surface engraving."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Craftsmen could now cut intricate facets into goblets and bowls, reflecting light with dramatic prismatic effects."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Despite these aesthetic achievements, producing large, perfectly flat, uniform sheets of window glass eluded engineers for centuries. Methods such as cylinder casting still resulted in wavy distortions and required laborious manual grinding."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The modern breakthrough finally arrived in the nineteen fifties, conceived by Sir Alastair Pilkington. He reasoned that pouring ribbon glass onto an atomically flat liquid surface would eliminate mechanical contact and surface imperfections."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Engineers initially experimented with molten lead, but discarded it due to dross and toxic fumes, eventually selecting a continuous bath of liquefied tin. Because glass is less dense, it floats effortlessly across the metal, cooling into pristine, uniform sheets."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Today, over ninety percent of global architectural and automotive flat glass is manufactured using this ingenious float method."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Looking to contemporary science, glass formulation continues to advance. By introducing boron oxide into the matrix, chemists created borosilicate glass, known widely by trade names like Pyrex."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Unlike standard soda-lime glass, borosilicate expands minimally when heated. Consequently, laboratory test tubes and domestic cookware can transition from freezing refrigerators directly to roaring flames without any danger of cracking."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "From volcanic blades to heat-resistant cookware and digital fibre optics, glass remains one of our most versatile technological marvels. Next week, we will examine the environmental footprint of modern glass recycling. Thank you."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock1-p4-q1",
+   "type": "gap",
+   "prompt": "Lime is added to raw glass mixtures to prevent the material dissolving in ____.",
+   "choices": null,
+   "answer": "water",
+   "acceptable": [
+    "water"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن إضافة رماد الصودا جعلت الخليط يذوب عند تعرضه للماء (water)، ولذلك أُضيف الجير (lime) كمثبت لمنع ذوبانه، ونفت أن تكون الأحماض (acids) هي السبب."
+  },
+  {
+   "id": "L-mock1-p4-q2",
+   "type": "gap",
+   "prompt": "Prehistoric communities collected obsidian that had been produced by ____ activity.",
+   "choices": null,
+   "answer": "volcanic",
+   "acceptable": [
+    "volcanic"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "توضح المحاضِرة أن أكثر أنواع الزجاج الطبيعي انتشاراً كان حجر السج (obsidian) الذي نتج عن نشاط بركاني (volcanic activity)، بينما ارتبطت النيازك (meteorite) بالنوع النادر المسمى impactite."
+  },
+  {
+   "id": "L-mock1-p4-q3",
+   "type": "mcq",
+   "prompt": "According to the lecturer, synthetic glass made around 2500 BCE was",
+   "choices": [
+    "used predominantly to create large storage vessels.",
+    "confined to decorative items such as beads.",
+    "manufactured to replace everyday ceramic kitchenware."
+   ],
+   "answer": "confined to decorative items such as beads.",
+   "acceptable": null,
+   "wordLimit": null,
+   "explanationAr": "أكدت المحاضِرة أن الزجاج في تلك الفترة لم يكن كافياً لصنع أوانٍ وأوعية تخزين كبيرة (large utilitarian jars)، بل كان حكراً على النخبة لصنع الزينة والخرز (ornamental trinkets such as beads)."
+  },
+  {
+   "id": "L-mock1-p4-q4",
+   "type": "gap",
+   "prompt": "In the core-forming technique, artisans wrapped hot glass around a sand core that was bound with ____.",
+   "choices": null,
+   "answer": "clay",
+   "acceptable": [
+    "clay"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أشارت المحاضِرة إلى أن التحليلات المخبرية أثبتت أن القالب الداخلي كان متماسكاً بمادة الطين (clay)، نافية الادعاء الشائع بأنه كان يتكون من الرمل (sand) فقط."
+  },
+  {
+   "id": "L-mock1-p4-q5",
+   "type": "gap",
+   "prompt": "The invention of the blowpipe transformed glass into an affordable ____ item.",
+   "choices": null,
+   "answer": "household",
+   "acceptable": [
+    "household"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن اختراع أنبوب النفخ حوّل الزجاج من سلعة أرستقراطية فاخرة إلى حاجة منزلية (household necessity) في متناول المواطنين العاديين."
+  },
+  {
+   "id": "L-mock1-p4-q6",
+   "type": "gap",
+   "prompt": "Glassmakers were relocated to Murano primarily because of the danger of ____ in Venice.",
+   "choices": null,
+   "answer": "fire",
+   "acceptable": [
+    "fire"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "بينت المحاضِرة أن السبب القانوني والرسمي لنقل الورش إلى مورانو كان تفادي خطر الحريق (fire) نظراً لبناء البندقية من الخشب، وليس حماية أسرار المهنة فقط."
+  },
+  {
+   "id": "L-mock1-p4-q7",
+   "type": "mcq",
+   "prompt": "Why did George Ravenscroft add lead oxide to his glass formula?",
+   "choices": [
+    "to make the glass significantly harder and scratch-resistant",
+    "to achieve a level of brilliance resembling natural crystal",
+    "to accelerate the speed at which molten glass cooled down"
+   ],
+   "answer": "to achieve a level of brilliance resembling natural crystal",
+   "acceptable": null,
+   "wordLimit": null,
+   "explanationAr": "ذكرت المحاضِرة أن هدفه الحقيقي كان تحقيق بريق ولمعان غير مسبوقين (brilliance) يحاكيان الكريستال الصخري، ونفت الاعتقاد الخاطئ بأنه أراد جعل الزجاج أكثر صلابة، إذ أصبح الزجاج في الواقع أطرى."
+  },
+  {
+   "id": "L-mock1-p4-q8",
+   "type": "gap",
+   "prompt": "Because lead crystal was comparatively soft, it was ideal for deep ____ on its surface.",
+   "choices": null,
+   "answer": "engraving",
+   "acceptable": [
+    "engraving"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوضحت المحاضِرة أن ليونة الزجاج الرصاصي جعلته مناسباً جداً للنقش والحفر العميق (engraving) على سطحه لصنع الأكواب والأوعية الفاخرة."
+  },
+  {
+   "id": "L-mock1-p4-q9",
+   "type": "gap",
+   "prompt": "In Pilkington’s process, the molten glass floats on a layer of liquid ____.",
+   "choices": null,
+   "answer": "tin",
+   "acceptable": [
+    "tin"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن المهندسين جربوا الرصاص المنصهر (lead) أولاً لكنهم استبعدوه، واستقروا في النهاية على حمام مستمر من القصدير (tin) السائل."
+  },
+  {
+   "id": "L-mock1-p4-q10",
+   "type": "gap",
+   "prompt": "Borosilicate glass can endure rapid shifts in temperature without the risk of ____.",
+   "choices": null,
+   "answer": "cracking",
+   "acceptable": [
+    "cracking"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أفادت المحاضِرة بأن زجاج البوروسيليكات يتمدد بأدنى حد عند تسخينه، مما يسمح بنقله من التجميد إلى اللهب مباشرة دون أي خطر للتصدع أو الكسر (cracking)."
+  }
+ ],
+ "id": "L-mock1-p4",
+ "kind": "listening",
+ "set": "mock1",
+ "part": 4,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [
+   "Unnatural English: 'prize-collected' is an awkward and unnatural compound; 'highly prized and collected' would be better."
+  ],
+  "decisions": [
+   {
+    "id": "L-mock1-p4-q4",
+    "verdict": "rewrite",
+    "reason": "Rewritten to eliminate 'sand' as a possible answer by including it in the prompt."
+   }
+  ]
+ }
+}

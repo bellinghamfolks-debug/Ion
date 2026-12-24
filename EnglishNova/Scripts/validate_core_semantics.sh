@@ -32,6 +32,25 @@ struct SemanticValidation {
         precondition(LearningPathwayCatalog.all.count == 6)
         precondition(IELTSObjectiveLibrary.readingModules.flatMap(\.questions).count == 40)
         precondition(IELTSObjectiveLibrary.listeningModules.flatMap(\.questions).count == 40)
+        // The bundled IELTS bank: two complete mock tests per section, never reused in practice.
+        precondition(IELTSObjectiveLibrary.bank.count >= 20)
+        for section in [IELTSSection.listening, .reading] {
+            let practice = Set(IELTSObjectiveLibrary.modules(for: section).flatMap(\.questions).map(\.id))
+            let tests = MockExamSection.allTests(section)
+            precondition(tests.count >= 2)
+            for exam in tests {
+                precondition(exam.questions.count == 40)
+                precondition(practice.isDisjoint(with: exam.questions.map(\.id)))
+                var perfect: [String: String] = [:]
+                for question in exam.questions { perfect[question.id] = question.answer }
+                precondition(MockExamEngine.grade(exam, answers: perfect, minutesUsed: 30).band == 9)
+            }
+        }
+        precondition(IELTSObjectiveLibrary.bank.allSatisfy { module in
+            module.questions.allSatisfy { $0.isTyped ? $0.isCorrect($0.answer) : $0.choices.contains($0.answer) }
+        })
+        precondition(IELTSObjectiveLibrary.speakingSets.count >= 10)
+        precondition(IELTSObjectiveLibrary.writingTasks.count >= 20)
         for level in CEFRLevel.allCases {
             let blocks = IELTSBandSixEngine.dailyBlocks(
                 level: level,
@@ -164,7 +183,7 @@ struct SemanticValidation {
         print("نجح الفحص الدلالي لنواة EnglishNova 1.1.0.")
         print("- فك ترميز 360 درسًا وترحيل بيانات قديمة")
         print("- 24 قراءة و24 استماع و24 كتابة")
-        print("- مسار IELTS 6.0 بثلاث ساعات يوميًا و80 سؤالًا موضوعيًا")
+        print("- مسار IELTS 6.0 بثلاث ساعات يوميًا واختباران تجريبيان كاملان")
         print("- ستة مسارات تعلم وخطة يومية متوافقة")
         print("- مراجعة تكيفية بالصعوبة والثبات والانتكاسات واحتمال التذكر")
         print("- محرك إتقان وتقرير أسبوعي وتقييم كتابة محلي")
@@ -197,6 +216,7 @@ swiftc -parse-as-library -o "$TMP/validate" \
   EnglishNova/Data/Local/AdvancedSkillsLibrary.swift \
   EnglishNova/Data/Local/IELTSBandSixEngine.swift \
   EnglishNova/Data/Local/IELTSObjectiveLibrary.swift \
+  EnglishNova/Data/Local/MockExamEngine.swift \
   EnglishNova/Data/Repositories/ProgressRepository.swift \
   EnglishNova/Data/Local/PlacementQuestionBank.swift \
   EnglishNova/Data/Local/AdaptivePlacementEngine.swift \

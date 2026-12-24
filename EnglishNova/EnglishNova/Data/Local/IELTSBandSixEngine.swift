@@ -96,7 +96,12 @@ enum IELTSBandSixEngine {
         now: Date = .now
     ) -> IELTSReadinessSnapshot {
         let cutoff = Calendar.current.date(byAdding: .day, value: -evidenceWindowDays, to: now) ?? .distantPast
-        let recentSessions = progress.practiceSessions.filter { $0.createdAt >= cutoff && $0.createdAt <= now }
+        let firstAttempts = firstAttemptIDs(progress.practiceSessions)
+        let recentSessions = progress.practiceSessions.filter {
+            $0.createdAt >= cutoff && $0.createdAt <= now
+                // Listening and Reading: a retake of a passage or test already seen measures memory, not skill.
+                && (($0.domain != .listening && $0.domain != .reading) || firstAttempts.contains($0.id))
+        }
         var estimates: [IELTSSectionEstimate] = []
 
         for section in IELTSSection.allCases {
@@ -162,10 +167,11 @@ enum IELTSBandSixEngine {
         let score = min(40, max(0, correct))
         let thresholds: [(Int, Double)]
         switch section {
+        // Widely published conversion tables (they vary slightly between test versions).
         case .listening:
-            thresholds = [(39, 9), (37, 8.5), (35, 8), (32, 7.5), (30, 7), (26, 6.5), (23, 6), (18, 5.5), (16, 5), (13, 4.5), (11, 4), (0, 0)]
+            thresholds = [(39, 9), (37, 8.5), (35, 8), (32, 7.5), (30, 7), (26, 6.5), (23, 6), (18, 5.5), (16, 5), (13, 4.5), (10, 4), (8, 3.5), (6, 3), (4, 2.5), (0, 0)]
         case .reading:
-            thresholds = [(40, 9), (39, 8.5), (35, 8), (33, 7.5), (30, 7), (27, 6.5), (23, 6), (19, 5.5), (15, 5), (13, 4.5), (10, 4), (0, 0)]
+            thresholds = [(39, 9), (37, 8.5), (35, 8), (33, 7.5), (30, 7), (27, 6.5), (23, 6), (19, 5.5), (15, 5), (13, 4.5), (10, 4), (8, 3.5), (6, 3), (4, 2.5), (0, 0)]
         case .writing, .speaking:
             return 0
         }
@@ -434,8 +440,8 @@ enum IELTSBandSixEngine {
 
     private static func mockDayBlocks(date: Date) -> [IELTSStudyBlock] {
         [
-            block("mock-listening", .listening, "محاكاة Listening", "أكمل قسمًا تجريبيًا من 40 سؤالًا دون إيقاف التسجيل.", 40),
-            block("mock-reading", .reading, "محاكاة Academic Reading", "أكمل 40 سؤالًا تحت الوقت وسجل الإجابات قبل المراجعة.", 60),
+            block("mock-listening", .mock, "اختبار Listening تجريبي كامل", "أربعة أجزاء و40 سؤالًا بتوقيت حقيقي، ولا تعِد التسجيل.", 40),
+            block("mock-reading", .mock, "اختبار Academic Reading تجريبي كامل", "ثلاثة نصوص و40 سؤالًا في 60 دقيقة، ثم راجع الدليل لكل خطأ.", 60),
             block("mock-writing", .writing, "محاكاة Writing", "نفذ مهمة محددة تحت الوقت ثم راجعها بالمعايير الأربعة.", 45),
             block("mock-speaking", .speaking, "محاكاة Speaking", "أكمل الأجزاء الثلاثة بتسجيل صوتي واحد.", 20),
             block("mock-review", .correction, "تقرير المحاكاة", "سجل الدرجة وسبب كل خطأ وأولوية الأسبوع القادم.", 15, breakAfter: 0)
@@ -468,6 +474,21 @@ enum IELTSBandSixEngine {
             if !values.isEmpty { output[section] = values.reduce(0, +) / Double(values.count) }
         }
         return output
+    }
+
+    /// Results recorded by hand for a full test taken outside the app are always counted.
+    static let externalSourceIDs: Set<String> = ["ielts-full-listening", "ielts-full-reading"]
+
+    /// The session IDs that are a learner's first attempt at their material (by source).
+    static func firstAttemptIDs(_ sessions: [PracticeSessionRecord]) -> Set<String> {
+        var earliest: [String: PracticeSessionRecord] = [:]
+        var ids = Set<String>()
+        for session in sessions {
+            if externalSourceIDs.contains(session.sourceID) { ids.insert(session.id); continue }
+            if let known = earliest[session.sourceID], known.createdAt <= session.createdAt { continue }
+            earliest[session.sourceID] = session
+        }
+        return ids.union(earliest.values.map(\.id))
     }
 
     private static func conservativeAverage(_ values: [Double]) -> Double? {

@@ -11,7 +11,7 @@
     "curriculumSHA256": "43c24193b2ccb39bc2dfe05864182e26eae410beb7fc1b666bac3c81e59f43f4",
     "translationsSHA256": "6a2079c2d2a5fbab87a4691831bbf29521c2729a5c03ca326febe14982ec93ee"
   },
-  "swiftSourceFiles": 150,
+  "swiftSourceFiles": 153,
   "testFiles": 27,
   "levels": 6,
   "lessons": 360,
@@ -22,6 +22,7 @@
   "interactiveStories": 12,
   "conversationScenarios": 12,
   "placementQuestions": 399,
+  "ieltsBankQuestions": 320,
   "ieltsSpeakingQuestions": 12,
   "ieltsWritingTasks": 12,
   "ieltsReadingQuestions": 40,

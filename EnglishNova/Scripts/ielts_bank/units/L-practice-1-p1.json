@@ -1,0 +1,377 @@
+{
+ "title": "Glenfall Conservation Group Volunteer Registration",
+ "titleAr": "استمارة التسجيل في مجموعة غلينفول للحفاظ على البيئة",
+ "contextAr": "محادثة هاتفية بين منسق مجموعة بيئية محلية وامرأة تستفسر عن الانضمام للعمل التطوعي.",
+ "instructionsAr": "استمع إلى المحادثة وأجب عن الأسئلة من 1 إلى 10. بالنسبة لأسئلة إكمال الفراغات، اكتب كلمة واحدة و/أو رقماً واحداً فقط لكل فراغ.",
+ "lines": [
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Good morning, Glenfall Conservation Volunteers. Martin speaking. How can I help you today?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Hi Martin! I saw your flyer at the library about weekend environmental projects. I'd really love to register as a new volunteer."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "That's wonderful news! We're always keen to welcome new people. I can take your details down right now if you have a couple of minutes."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Yes, absolutely. That would be great."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "First, could I take your full name, please?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "It's Chloe Branton."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "And how do you spell your surname, Chloe? Is it B-R-A-U-N...?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "No, it's B-R-A-N-T-O-N."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Got it, thank you. Now, we run several different schemes throughout the year, such as hedgerow surveys and wetland clearance."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Did you have a particular preference for the kind of outdoor task you'd like to get involved with?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Well, I enjoy practical gardening. I noticed on your website that you have an ongoing project restoring the community orchard."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Ah, yes! We're planting heritage apple and pear trees there at the moment. It's very popular."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "That sounds ideal for me. Could you put that down as my main interest?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Certainly, I've noted that. Now, regarding regular task days: up until last summer, we ran everything on a Saturday."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "However, due to site access restrictions, all general volunteering sessions now happen on a Sunday morning instead."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Sundays actually suit my schedule much better, so that works out brilliantly."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Terrific. Next, I should mention the registration contribution. Some municipal schemes are free of charge, but we are an independent trust."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Right, is there an annual membership fee?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Usually, full membership is twenty-four pounds, but for anyone enrolling for the autumn season, it's reduced to fifteen pounds."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Fifteen pounds seems very reasonable to cover insurance and equipment. I'm happy to pay that online."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Excellent. Now, for your first session, you'll need to know where we assemble. Do you know where the valley nature reserve is?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "I do, yes. Near the main car park, right?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "That's close, but don't wait by the car park or the cafe. We meet outside the pavilion on the south lawn."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "That's where the tool shed is located, so the supervisor can hand out equipment."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Understood—outside the pavilion. What about protective kit? Do I need to buy anything in advance?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Well, we have plenty of gardening gloves in various sizes, and we keep spare waterproof jackets if it rains unexpectedly."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "The one item you must bring yourself is a pair of sturdy boots. Trainers or canvas shoes aren't allowed on site for safety reasons."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "I have some hiking footwear with good grip, so that won't be a problem at all."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Perfect. Could you also give me an emergency contact person?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Sure. I usually give my mother's details, but she's travelling abroad, so put down my brother."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Right, relationship: brother. And what is his name and number?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "His name is Samuel, and his mobile is 07700 900451."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "07700 900451. Got it. Now, how are you planning to get to the reserve on project mornings?"
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "I don't have a car, unfortunately. Can I take the public bus?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "The weekend bus route was discontinued last month, I'm afraid. Cycling along the canal path used to be popular, but that's shut for maintenance."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "What we recommend for people without transport is our car-sharing from the station. Two of our supervisors pick people up at eight thirty."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "That sounds very convenient. I'll take the train to the station and hop in with them."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Great. A quick word about refreshments: we supply hot tea, coffee, and biscuits during the mid-morning break."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "However, we work through until half past one, so you'll definitely need to bring your own lunch."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "Good to know; I'll pack a sandwich and some water."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "And when would my introductory briefing take place?"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "Let me check the calendar. We originally scheduled the next orientation for the 14th of October, but that clash occurred with the harvest fair."
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "So we've moved it to the 18th of October. You'd start at nine o'clock."
+  },
+  {
+   "speaker": "Chloe",
+   "voice": "us-female",
+   "text": "The 18th of October is in my diary. Thanks so much for all the information, Martin!"
+  },
+  {
+   "speaker": "Martin",
+   "voice": "uk-male",
+   "text": "You're very welcome, Chloe. See you then!"
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-1-p1-q1",
+   "type": "gap",
+   "prompt": "Volunteer's surname: ____",
+   "answer": "Branton",
+   "acceptable": [
+    "BRANTON",
+    "branton"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "تهجت المتصلة اسمها العائلي صراحةً: B-R-A-N-T-O-N، بعد أن خمن الموظف تهجئة خاطئة تبدأ بـ Braun."
+  },
+  {
+   "id": "L-practice-1-p1-q2",
+   "type": "gap",
+   "prompt": "Preferred conservation project: the community ____",
+   "answer": "orchard",
+   "acceptable": [
+    "ORCHARD",
+    "orchard"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكرت كلوي أنها مهتمة بالبستنة العملية وترغب في المشاركة بمشروع البستان المجتمعي (orchard)، بينما ذُكرت مشاريع الأراضي الرطبة وتسييج الشجيرات كخيارات عامة فقط."
+  },
+  {
+   "id": "L-practice-1-p1-q3",
+   "type": "gap",
+   "prompt": "Volunteer sessions are currently held every ____",
+   "answer": "Sunday",
+   "acceptable": [
+    "SUNDAY",
+    "sunday"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أوضح مارتن أن الجلسات كانت تُعقد سابقاً يوم السبت (Saturday)، لكن تم تحويلها رسمياً إلى صباح كل أحد (Sunday)."
+  },
+  {
+   "id": "L-practice-1-p1-q4",
+   "type": "mcq",
+   "prompt": "How much will Chloe pay for her initial registration fee?",
+   "choices": [
+    "Free of charge",
+    "£15",
+    "£24"
+   ],
+   "answer": "£15",
+   "explanationAr": "أفاد الموظف بأن الرسوم العادية تبلغ 24 جنيهاً إسترلينياً، ولكنها خُفّضت إلى 15 جنيهاً إسترلينياً للمنضمين في موسم الخريف، بينما مجانية الاشتراك تخص بعض البرامج البلدية الأخرى فقط."
+  },
+  {
+   "id": "L-practice-1-p1-q5",
+   "type": "gap",
+   "prompt": "Meeting place: outside the ____ on the south lawn",
+   "answer": "pavilion",
+   "acceptable": [
+    "PAVILION",
+    "pavilion"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "نبّه مارتن على عدم الانتظار عند موقف السيارات أو المقهى، بل التجمع مباشرة خارج الجناح (pavilion)."
+  },
+  {
+   "id": "L-practice-1-p1-q6",
+   "type": "mcq",
+   "prompt": "Which piece of equipment must volunteers supply themselves?",
+   "choices": [
+    "Gardening gloves",
+    "Waterproof jackets",
+    "Sturdy boots"
+   ],
+   "answer": "Sturdy boots",
+   "explanationAr": "أكد الموظف أن القفازات والسترات المقاومة للماء متوفرة في الموقع، بينما الأحذية القوية (sturdy boots) هي الشيء الوحيد الإلزامي الذي يجب إحضاره شخصياً."
+  },
+  {
+   "id": "L-practice-1-p1-q7",
+   "type": "gap",
+   "prompt": "Relationship of emergency contact: ____",
+   "answer": "brother",
+   "acceptable": [
+    "BROTHER",
+    "brother"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكرت كلوي أنها عادة ما تسجل والدتها، ولكن نظراً لسفرها، اختارت تسجيل أخيها (brother)."
+  },
+  {
+   "id": "L-practice-1-p1-q8",
+   "type": "mcq",
+   "prompt": "What travel option does the group suggest for volunteers who do not drive?",
+   "choices": [
+    "Taking a weekend bus",
+    "Cycling along the canal",
+    "Car-sharing from the station"
+   ],
+   "answer": "Car-sharing from the station",
+   "explanationAr": "أوضح مارتن أن حافلات عطلة نهاية الأسبوع أُلغيت ومسار الدراجات مغلق للصيانة، والحل الموصى به هو مشاركة السيارات انطلاقاً من المحطة."
+  },
+  {
+   "id": "L-practice-1-p1-q9",
+   "type": "gap",
+   "prompt": "Volunteers need to bring their own ____ for the session.",
+   "answer": "lunch",
+   "acceptable": [
+    "LUNCH",
+    "lunch"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "يتم توفير الشاي والقهوة والبسكويت، لكن على المتطوعين إحضار غدائهم الخاص (lunch) لأن العمل يستمر حتى بعد الظهر."
+  },
+  {
+   "id": "L-practice-1-p1-q10",
+   "type": "gap",
+   "prompt": "Date of the next volunteer orientation: ____",
+   "answer": "18 October",
+   "acceptable": [
+    "18th October",
+    "October 18",
+    "October 18th"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "كان الموعد المقترح أولاً هو 14 أكتوبر، لكنه تعارض مع معرض الحصاد، فنُقل إلى 18 أكتوبر (18 October)."
+  }
+ ],
+ "id": "L-practice-1-p1",
+ "kind": "listening",
+ "set": "practice",
+ "part": 1,
+ "review": {
+  "disputed": 1,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-practice-1-p1-q10",
+    "verdict": "rewrite",
+    "reason": "Removed '18th of October' from acceptable answers as it exceeds the word limit. Adapting spoken dates to standard written formats (e.g., 18 October) is standard IELTS practice."
+   }
+  ]
+ }
+}

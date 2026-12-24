@@ -1,0 +1,198 @@
+{
+ "title": "The Fragility of Recollection: Eyewitness Testimony on Trial",
+ "titleAr": "هشاشة الاسترجاع: شهادة شهود العيان في قفص الاتهام",
+ "contextAr": "يتناول هذا النص الأكاديمي موثوقية شهادات شهود العيان والجدل العلمي والقانوني حول دقة الذاكرة البشرية، متبوعاً بأربعة عشر سؤالاً تشمل أسئلة نعم/لا/غير معطى، والاختيار من متعدد، والمطابقة، وإكمال الفراغات.",
+ "passage": "A For well over a century, the formal machinery of criminal justice has rested heavily upon the testimony of those who claim to have observed unlawful deeds firsthand. Juries tend to find little as compelling as an earnest bystander pointing directly at an accused individual in open court, declaring with tearful certainty that this was the perpetrator. Such courtroom drama has long exerted an almost hypnotic influence on verdicts. Yet, experimental psychologists and legal scholars increasingly contend that this intuitive trust is dangerously misplaced. Far from functioning like an indelible digital recording device that archives events with pristine fidelity, human memory is inherently constructive, fluid, and vulnerable to systematic distortion at every stage of retention and recall.\n\nB The foundational critique of eyewitness reliability gained significant momentum during the late twentieth century, spearheaded by cognitive researchers examining how post-event information corrupts recollection. Dr Alistair Vance demonstrated in a sequence of controlled trials that subtle alterations in the phrasing of interrogative prompts could implant fabricated details into subjects' recollections. Observers who watched footage of a staged traffic collision offered dramatically higher speed estimates when asked how fast the vehicles were moving when they 'smashed' into each other, as opposed to when they merely 'contacted' one another. More alarmingly, a substantial fraction of the 'smashed' cohort subsequently recalled seeing shattered glass across the roadway, despite none being present in the original film. Vance coined the term 'misinformation effect' to describe this phenomenon, illustrating that memories are not merely retrieved; they are perpetually rewritten by the very questions designed to unearth them.\n\nC Beyond semantic manipulation, biological constraints during the encoding phase impose sharp limits on what an eyewitness can register. In high-stress encounters, particularly those involving physical violence or the brandishing of weapons, perceptual attention narrows precipitously. Neurobiologist Dr Marcus Thorne observed that under intense autonomic arousal, the human brain prioritises survival cues over environmental minutiae. In experimental simulations, witnesses frequently exhibited 'weapon focus', dedicating their visual fixations almost exclusively to a knife or firearm while failing to encode fundamental physical characteristics of the assailant, such as facial structure, skin tone, or clothing. Thorne argued that the physiological flood of cortisol and adrenaline during an assault undermines the delicate hippocampal mechanisms necessary to bind distinct sensory impressions into a coherent and durable memory trace.\n\nD Systemic vulnerabilities also proliferate long after an incident concludes, particularly during police identification procedures. Traditional simultaneous line-ups, in which a witness inspects several suspects side by side, unintentionally encourage 'relative judgment'. Under this cognitive strategy, the witness does not compare an individual directly against their internal visual trace, but instead selects whichever person in the array most closely resembles their vague impression relative to the other fillers. Procedural reformer Dr Elena Rostova revealed that this comparative bias drops markedly when law enforcement adopts sequential line-ups, presenting photographs one at a time while requiring an independent assessment of each. Rostova also established that double-blind administration—wherein the conducting officer remains unaware of the primary suspect's identity—effectively curtails subconscious postural or verbal hints that routinely sway hesitant witnesses toward an erroneous selection.\n\nE Curiously, confidence remains an exceptionally flawed barometer of factual accuracy, despite its outsized sway over jurists. An eyewitness may exhibit absolute, unshakeable conviction while being entirely mistaken. Cognitive psychologist Dr Julian Sterling documented how positive reinforcement from investigators—such as casually remarking 'good, you picked our man' following an identification—exponentially inflates a witness's subjective certainty retrospectively. By the time that witness testifies before a trial judge months later, they genuinely believe their initial identification was instantaneous and unambiguous, having unconsciously rewritten the hesitant reality of their preliminary assessment. Sterling maintained that certainty is an emergent social construct rather than an intrinsic property of the original memory trace.\n\nF The legal repercussions of these psychological revelations are profound. The advent of post-conviction forensic DNA testing has exonerated hundreds of wrongfully imprisoned individuals across multiple jurisdictions. Statistical analyses conducted by independent legal advocacy bodies indicate that mistaken eyewitness identification featured as a contributing factor in nearly seventy percent of convictions later overturned by genetic evidence. This empirical indictment has prompted several progressive supreme courts to overhaul jury instructions, obliging judges to explicitly warn jurors about memory decay, weapon distraction, and cross-racial identification difficulties. Nonetheless, traditionalists in the legal fraternity resist widespread reform, maintaining that cross-examination by skilled advocates remains an adequate safeguard against fabricated or mistaken witness claims.\n\nG However, that traditional faith in cross-examination rests on a fundamental misunderstanding of cognitive science. Cross-examination was developed to expose deliberate mendacity, inconsistencies, and covert biases; it is spectacularly ill-equipped to dismantle an honest witness who is genuinely, passionately, and catastrophically mistaken. Because the inaccurate witness is not lying, their physiological responses and behavioural demeanor mirror those of a truth-teller perfectly. Until statutory frameworks across all jurisdictions mandate double-blind lineups, electronic recording of all early procedural interactions, and strict limits on suggestive questioning, the legal system will continue to sanction miscarriages of justice under the pious illusion that human memory is a faithful repository of truth.",
+ "questions": [
+  {
+   "id": "R-mock2-p3-q1",
+   "type": "ynng",
+   "prompt": "Juries are generally wise to regard the emotional certainty of a witness as a reliable indicator of truth.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "في الفقرة A، يوضح الكاتب أن ثقة المحلفين في الشاهد المتأثر عاطفياً هي 'ثقة في غير محلها بشكل خطير' (dangerously misplaced)، مما يناقض العبارة مباشرة."
+  },
+  {
+   "id": "R-mock2-p3-q2",
+   "type": "ynng",
+   "prompt": "The legal profession embraced Dr Vance's initial findings on the misinformation effect without hesitation.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تتحدث الفقرة B بالتفصيل عن أبحاث الدكتور فانس وتأثير المعلومات المضللة، ولكنها لا تذكر أي تفاصيل حول رد فعل المهن القانونية أو قبولها المباشر لتلك النتائج."
+  },
+  {
+   "id": "R-mock2-p3-q3",
+   "type": "ynng",
+   "prompt": "Biological reactions during violent crimes hinder the brain's capacity to form comprehensive memories.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Yes",
+   "explanationAr": "تؤكد الفقرة C أن هرمونات التوتر (الكورتيزول والأدرينالين) تضعف الآليات العصبية الحصينية الضرورية لتشكيل أثر ذاكرة مترابط ودائم (undermines the delicate hippocampal mechanisms...)."
+  },
+  {
+   "id": "R-mock2-p3-q4",
+   "type": "ynng",
+   "prompt": "The overturning of convictions through DNA testing has proven the fallibility of traditional eyewitness accounts.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Yes",
+   "explanationAr": "تذكر الفقرة F أن تبرئة مئات المدانين عبر تحليل الحمض النووي، ومساهمة الشهادات الخاطئة في 70% منها، شكل 'إدانة تجريبية' (empirical indictment) تؤكد عدم عصمة الروايات التقليدية."
+  },
+  {
+   "id": "R-mock2-p3-q5",
+   "type": "ynng",
+   "prompt": "Skilled cross-examination in court is capable of uncovering genuine memory errors in honest witnesses.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "يجزم الكاتب في الفقرة G بأن الاستجواب المضاد (cross-examination) 'غير مجهز تماماً' (spectacularly ill-equipped) لكشف الخطأ الصادق لأن الشاهد المخطئ لا يكذب ويتصرف كالصادق تماماً."
+  },
+  {
+   "id": "R-mock2-p3-q6",
+   "type": "mcq",
+   "prompt": "What did Dr Alistair Vance's experiments with automobile collisions reveal?",
+   "choices": [
+    "Visual recordings of incidents are less reliable than personal recollections.",
+    "Specific verbs used in queries can introduce non-existent elements into memory.",
+    "Witnesses routinely exaggerate vehicular speeds to assist investigators.",
+    "Stressful imagery prevents subjects from reporting vehicle interactions accurately."
+   ],
+   "answer": "Specific verbs used in queries can introduce non-existent elements into memory.",
+   "explanationAr": "توضح الفقرة B أن كلمة 'smashed' جعلت المشاركين يتذكرون وجود زجاج مكسور لم يكن موجوداً أصلاً في الفيلم، بينما الخيار المتعلق بتفضيل الذاكرة على التسجيلات يعاكس ما ذكره النص تماماً."
+  },
+  {
+   "id": "R-mock2-p3-q7",
+   "type": "mcq",
+   "prompt": "According to the passage, the phenomenon of 'weapon focus' occurs because",
+   "choices": [
+    "assailants deliberately obscure their facial features during violent altercations.",
+    "fear completely incapacitates an individual's visual sensory apparatus.",
+    "danger triggers neurological mechanisms that restrict attention to immediate threats.",
+    "witnesses possess an innate fascination with lethal mechanical instruments."
+   ],
+   "answer": "danger triggers neurological mechanisms that restrict attention to immediate threats.",
+   "explanationAr": "تشير الفقرة C إلى أن الدماغ في حالات الخطر الشديد يعطي الأولوية لإشارات البقاء (prioritises survival cues) مما يضيق الانتباه البصري ويحصره في السلاح، وليس بسبب شلل كامل في أجهزة الإحساس."
+  },
+  {
+   "id": "R-mock2-p3-q8",
+   "type": "mcq",
+   "prompt": "Why does Dr Elena Rostova advocate for sequential rather than simultaneous line-ups?",
+   "choices": [
+    "They make it easier for law enforcement officers to discern suspect hesitation.",
+    "They prevent witnesses from selecting a suspect simply by comparing candidates with each other.",
+    "They take considerably less time for police departments to administer in complex cases.",
+    "They guarantee that innocent fillers are immediately eliminated from suspicion."
+   ],
+   "answer": "They prevent witnesses from selecting a suspect simply by comparing candidates with each other.",
+   "explanationAr": "توضح الفقرة D أن طوابير التعرف المتتالية تحد من أسلوب 'الحكم النسبي' (relative judgment) حيث يميل الشاهد لمقارنة الصور ببعضها لاختيار الأقرب شبهاً، والخيار المتعلق بتوفير الوقت غير مذكور."
+  },
+  {
+   "id": "R-mock2-p3-q9",
+   "type": "mcq",
+   "prompt": "The writer refers to post-identification remarks by police officers in order to demonstrate that",
+   "choices": [
+    "detectives intentionally falsify interview transcripts to secure guilty verdicts.",
+    "witnesses actively seek approval from authorities before choosing a suspect.",
+    "a witness's feeling of certainty can be artificially manufactured after an event.",
+    "formal judicial warnings have eliminated investigative bias from line-up protocols."
+   ],
+   "answer": "a witness's feeling of certainty can be artificially manufactured after an event.",
+   "explanationAr": "تبين الفقرة E من خلال أبحاث د. ستيرلنغ أن الملاحظات الإيجابية للمحققين تعزز يقين الشاهد بأثر رجعي، مما يثبت أن اليقين بناء اجتماعي مستحدث وليس جزءاً من الذاكرة الأصلية."
+  },
+  {
+   "id": "R-mock2-p3-q10",
+   "type": "match",
+   "prompt": "Which researcher demonstrated that confirmation from police investigators causes witnesses to overstate their original certainty?",
+   "choices": [
+    "Dr Alistair Vance",
+    "Dr Marcus Thorne",
+    "Dr Elena Rostova",
+    "Dr Julian Sterling"
+   ],
+   "answer": "Dr Julian Sterling",
+   "explanationAr": "تنسب الفقرة E هذا الاكتشاف للدكتور جوليان ستيرلنغ (Dr Julian Sterling) الذي وثق أثر التعزيز الإيجابي في تضخيم اليقين الذاتي للشاهد."
+  },
+  {
+   "id": "R-mock2-p3-q11",
+   "type": "match",
+   "prompt": "Which researcher identified that stress-induced hormonal changes disrupt the neurological integration of memories?",
+   "choices": [
+    "Dr Alistair Vance",
+    "Dr Marcus Thorne",
+    "Dr Elena Rostova",
+    "Dr Julian Sterling"
+   ],
+   "answer": "Dr Marcus Thorne",
+   "explanationAr": "تذكر الفقرة C أن عالم الأعصاب الدكتور ماركوس ثورن (Dr Marcus Thorne) درس تأثير الكورتيزول والأدرينالين على آليات الحُصين في دمج الانطباعات الحسية."
+  },
+  {
+   "id": "R-mock2-p3-q12",
+   "type": "match",
+   "prompt": "Which researcher showed that changes in the wording of questions can insert false recollections into an observer's mind?",
+   "choices": [
+    "Dr Alistair Vance",
+    "Dr Marcus Thorne",
+    "Dr Elena Rostova",
+    "Dr Julian Sterling"
+   ],
+   "answer": "Dr Alistair Vance",
+   "explanationAr": "توضح الفقرة B أن الدكتور أليستير فانس (Dr Alistair Vance) صاغ مصطلح 'misinformation effect' بعد تجاربه التي أثبتت زرع تفاصيل كاذبة عبر تغيير صياغة الأسئلة."
+  },
+  {
+   "id": "R-mock2-p3-q13",
+   "type": "gap",
+   "prompt": "During simultaneous identification arrays, observers tend to rely on ____ to choose an individual who resembles their recollection.",
+   "answer": "relative judgment",
+   "acceptable": [
+    "relative judgment",
+    "relative judgement"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة D نصاً أن طوابير العرض المتزامنة تشجع أسلوب الحكم النسبي: 'unintentionally encourage relative judgment'."
+  },
+  {
+   "id": "R-mock2-p3-q14",
+   "type": "gap",
+   "prompt": "The risk of officers inadvertently influencing a witness's choice is mitigated by utilizing ____ administration during identification procedures.",
+   "answer": "double-blind",
+   "acceptable": [
+    "double-blind",
+    "double blind"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "توضح الفقرة D أن استخدام الإجراء مزدوج التعمية: 'Rostova also established that double-blind administration... effectively curtails subconscious postural or verbal hints'."
+  }
+ ],
+ "id": "R-mock2-p3",
+ "kind": "reading",
+ "set": "mock2",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "sets": [
+  {
+   "id": "spk-hometown",
+   "theme": "Hometown and Local Communities",
+   "themeAr": "مسقط الرأس والمجتمعات المحلية",
+   "part1": [
+    "Where is your hometown located, and what kind of place is it?",
+    "What do you appreciate most about living in your local area?",
+    "Has your hometown experienced significant changes over recent years?",
+    "Would you prefer to settle in your hometown permanently or move elsewhere?"
+   ],
+   "cueCard": {
+    "title": "Describe an interesting public space in your hometown that people enjoy visiting.",
+    "points": [
+     "where this public space is situated",
+     "what activities members of the public can pursue there",
+     "how frequently you personally spend time at this location",
+     "and explain why you consider this public space valuable to the local community."
+    ],
+    "titleAr": "صف مكاناً عاماً مميزاً في مسقط رأسك يستمتع الناس بزيارته."
+   },
+   "part3": [
+    "How do urban expansion and modern infrastructure affect historic neighbourhoods?",
+    "In what ways can municipal authorities ensure that rural areas receive adequate public amenities?",
+    "To what extent does rapid tourism development benefit or disrupt local residential communities?",
+    "What challenges are metropolitan cities likely to encounter regarding communal spaces in the future?"
+   ],
+   "tipsAr": [
+    "احرص في الجزء الأول على تقديم إجابات تتجاوز نعم أو لا مع تعليل بسيط وموجز.",
+    "في الجزء الثالث، ركّز على مناقشة المجتمع والتخطيط العمراني بوجه عام وتجنّب حصر الحديث في تجربتك الشخصية."
+   ]
+  },
+  {
+   "id": "spk-work-study",
+   "theme": "Work and Academic Life",
+   "themeAr": "العمل والحياة الأكاديمية",
+   "part1": [
+    "Do you currently work in a professional role, or are you pursuing your studies?",
+    "What specific tasks or academic subjects do you find most intellectually engaging?",
+    "Why did you decide to enter this particular profession or field of study?",
+    "How do you plan to develop your professional abilities over the coming years?"
+   ],
+   "cueCard": {
+    "title": "Describe a demanding assignment or project that you completed successfully.",
+    "points": [
+     "what the nature of the project or assignment was",
+     "what substantial challenges or obstacles you encountered",
+     "who assisted or collaborated with you during the process",
+     "and explain how you felt once you had completed the task."
+    ],
+    "titleAr": "صف مشروعاً أو واجباً دراسياً تطلب مجهوداً كبيراً وأكملته بنجاح."
+   },
+   "part3": [
+    "What measures can employers implement to promote a healthy balance between professional and personal life?",
+    "How significantly has technological automation reshaped traditional career pathways?",
+    "Should higher education curricula prioritise theoretical knowledge or hands-on vocational training?",
+    "What ethical responsibilities do multinational corporations bear towards their junior employees?"
+   ],
+   "tipsAr": [
+    "استخدم أزمنة الماضي بمرونة ودقة عند سرد مراحل المشروع في بطاقة الجزء الثاني.",
+    "وظّف مصطلحات مهنية وأكاديمية متقدمة في الجزء الثالث مثل التوازن الوظيفي والأتمتة التقنية."
+   ]
+  },
+  {
+   "id": "spk-food-cooking",
+   "theme": "Food and Culinary Traditions",
+   "themeAr": "الطعام والتقاليد الغذائية",
+   "part1": [
+    "What type of cuisine do you prefer to eat on a regular basis?",
+    "Do you often prepare meals at home, or do you prefer dining out?",
+    "Did you learn to prepare food when you were a child?",
+    "In what ways have your eating habits altered as you have grown older?"
+   ],
+   "cueCard": {
+    "title": "Describe a memorable meal that you shared with family or friends.",
+    "points": [
+     "where and on what occasion this meal took place",
+     "what specific dishes or beverages were prepared",
+     "who attended the gathering and shared the experience",
+     "and explain why this particular meal made such a lasting impression on you."
+    ],
+    "titleAr": "صف وجبة طعام لا تُنسى تناولتها برفقة العائلة أو الأصدقاء."
+   },
+   "part3": [
+    "How does the globalisation of fast-food chains influence traditional culinary heritage?",
+    "To what extent should national governments regulate the nutritional standards of processed food?",
+    "Why is communal dining considered an essential social ritual in many cultures?",
+    "What agricultural innovations might be required to guarantee sustainable food security in the future?"
+   ],
+   "tipsAr": [
+    "نوّع في الصفات الحسية لوصف النكهات والأطعمة بدلاً من الاكتفاء بالكلمات الشائعة مثل 'delicious'.",
+    "في الجزء الثالث، وسّع إجاباتك لتناقش الآثار الصحية والبيئية للنظم الغذائية العالمية."
+   ]
+  },
+  {
+   "id": "spk-transport",
+   "theme": "Public Transport and Mobility",
+   "themeAr": "المواصلات العامة وحركة التنقل",
+   "part1": [
+    "How do you typically travel around your local town or city?",
+    "Is the public transport network in your region generally dependable?",
+    "Do you prefer journeys by train or long-distance bus travel?",
+    "What improvements would make commuting in your area significantly easier?"
+   ],
+   "cueCard": {
+    "title": "Describe a memorable journey you took that did not go entirely according to plan.",
+    "points": [
+     "where you were travelling to and what transport you utilised",
+     "what unexpected situation or delay occurred during the trip",
+     "how you and your fellow passengers resolved the complication",
+     "and explain what you learned from this travel experience."
+    ],
+    "titleAr": "صف رحلة لا تُنسى قمت بها ولم تسر تماماً وفق الخطة المرسومة."
+   },
+   "part3": [
+    "What policies can municipal governments adopt to encourage motorists to switch to public transit?",
+    "How can transport planners ensure that transit networks remain accessible to individuals with disabilities?",
+    "What are the environmental advantages and practical limitations of high-speed passenger rail?",
+    "In what ways might autonomous vehicles alter the physical layout of future metropolitan cities?"
+   ],
+   "tipsAr": [
+    "تأكد من تغطية جميع النقاط الأربع في بطاقة الجزء الثاني مع ربط الأحداث بتسلسل زمني سلس.",
+    "أظهر وعيك بالقضايا المجتمعية في الجزء الثالث عبر مناقشة سهولة وصول الجميع لوسائل النقل والعدالة البيئية."
+   ]
+  },
+  {
+   "id": "spk-technology",
+   "theme": "Technology and Digital Life",
+   "themeAr": "التكنولوجيا والحياة الرقمية",
+   "part1": [
+    "Which digital device or gadget do you rely on most throughout the day?",
+    "Has modern technology made your daily routine more convenient or more complicated?",
+    "Do you ever feel the need to disconnect from online platforms for a period?",
+    "What technological innovation would you find it exceptionally difficult to live without?"
+   ],
+   "cueCard": {
+    "title": "Describe a useful website or software application that helps you manage your daily affairs.",
+    "points": [
+     "what this website or application is called",
+     "how you initially learned about its existence",
+     "what key features and tools it provides to its users",
+     "and explain how this digital tool has simplified your personal or professional life."
+    ],
+    "titleAr": "صف موقعاً إلكترونياً أو تطبيقاً مفيداً يساعدك في تنظيم شؤونك اليومية."
+   },
+   "part3": [
+    "How does constant exposure to algorithmic social media feeds affect personal attention spans?",
+    "What ethical considerations arise when artificial intelligence is deployed in judicial or financial decisions?",
+    "To what degree has remote communication diminished the depth of interpersonal human connections?",
+    "How can developing nations bridge the digital divide to ensure fair economic opportunities for citizens?"
+   ],
+   "tipsAr": [
+    "استخدم مفردات متخصصة في المجال الرقمي مثل الخوارزميات والذكاء الاصطناعي دون مبالغة مصطنعة.",
+    "في أسئلة الجزء الثالث، اعرض وجهتي النظر الإيجابية والسلبية قبل الوصول إلى استنتاج منطقي متوازن."
+   ]
+  },
+  {
+   "id": "spk-friendship",
+   "theme": "Friendship and Human Relationships",
+   "themeAr": "الصداقة والعلاقات الإنسانية",
+   "part1": [
+    "Do you maintain a wide circle of acquaintances or a small group of intimate friends?",
+    "What qualities or values do you prize most highly in a dependable companion?",
+    "How frequently do you find time to converse or meet with your close friends?",
+    "Have you managed to preserve friendships formed during your primary school years?"
+   ],
+   "cueCard": {
+    "title": "Describe a close friend who has had a positive and constructive influence on your character.",
+    "points": [
+     "who this person is and how your friendship originally began",
+     "what personality traits distinguish them from other people",
+     "what activities or interests you regularly share together",
+     "and explain how this friend has helped you develop as an individual."
+    ],
+    "titleAr": "صف صديقاً مقرباً كان له أثر إيجابي وبنّاء في صقل شخصيتك."
+   },
+   "part3": [
+    "In what ways do social media networks alter people's expectations of genuine friendship?",
+    "How do the dynamics of companionship evolve as individuals transition through adulthood?",
+    "Why do some societies place greater cultural emphasis on familial obligations than on peer friendships?",
+    "What factors contribute to widespread feelings of loneliness in densely populated modern cities?"
+   ],
+   "tipsAr": [
+    "ركّز على توظيف تعابير دقيقة لوصف السمات الشخصية المعنوية مثل الصدق والتعاطف والتفاني.",
+    "تجنّب في الجزء الثالث تقديم إجابات شديدة الاختصار وعلّل أسباب العزلة الاجتماعية في المدن الكبرى بعمق."
+   ]
+  },
+  {
+   "id": "spk-reading",
+   "theme": "Reading and Literature",
+   "themeAr": "القراءة والأدب",
+   "part1": [
+    "Do you regularly devote time to reading books, articles, or literary works?",
+    "What genre of literature or non-fiction do you find most intellectually stimulating?",
+    "Did your parents or teachers encourage you to read frequently during your childhood?",
+    "Do you prefer engaging with physical printed volumes or digital texts and audiobooks?"
+   ],
+   "cueCard": {
+    "title": "Describe a book or written work that significantly altered your viewpoint on a topic.",
+    "points": [
+     "what the title and subject matter of this work were",
+     "when and why you decided to read or listen to it",
+     "what key ideas or perspectives were presented by the author",
+     "and explain why this text had such a profound impact on your worldview."
+    ],
+    "titleAr": "صف كتاباً أو عملاً أدبياً غيّر وجهة نظرك بشكل ملحوظ حول موضوع ما."
+   },
+   "part3": [
+    "What role should state-funded public libraries play in an era dominated by digital information?",
+    "To what extent does literature foster international empathy across diverse cultures?",
+    "Why is cultivating critical reading skills vital for citizens evaluating contemporary news sources?",
+    "Should school curricula prioritise classical literary masterpieces or contemporary regional works?"
+   ],
+   "tipsAr": [
+    "إذا كنت تستعين بالكتب الصوتية أو القارئات الرقمية، وظّف ذلك بطلاقة لإظهار ثراء حصيلتك اللغوية.",
+    "اربط في الجزء الثالث بين القراءة وتنمية التفكير النقدي لدى الأفراد لرفع درجة التقييم المعجمي."
+   ]
+  },
+  {
+   "id": "spk-sport",
+   "theme": "Sport and Physical Exercise",
+   "themeAr": "الرياضة والنشاط البدني",
+   "part1": [
+    "Do you engage in any form of physical exercise or sporting discipline regularly?",
+    "Which athletic pursuit enjoys the greatest public popularity in your country?",
+    "Did you participate enthusiastically in physical education classes during your schooling?",
+    "Do you prefer following competitive sporting matches as a spectator or taking part personally?"
+   ],
+   "cueCard": {
+    "title": "Describe a memorable sporting contest or athletic event that you followed with great enthusiasm.",
+    "points": [
+     "what sporting event took place and where it was held",
+     "which teams or individual athletes were competing",
+     "who you experienced or discussed this competition with",
+     "and explain why this contest proved to be especially dramatic or inspiring."
+    ],
+    "titleAr": "صف حدثاً رياضياً لا يُنسى تابعته بحماس وشغف كبيرين."
+   },
+   "part3": [
+    "How does the commercial sponsorship of professional sports influence athletic integrity?",
+    "What measures can public health authorities introduce to combat sedentary lifestyles among children?",
+    "To what extent can hosting international sporting tournaments generate lasting economic benefits?",
+    "Should professional athletes be regarded as societal role models regarding their personal conduct?"
+   ],
+   "tipsAr": [
+    "استخدم تعابير لغوية رياضية راقية مثل الروح التنافسية والانضباط البدني أثناء حديثك.",
+    "في مناقشات الجزء الثالث، احرص على تحليل الأبعاد الاقتصادية والأخلاقية للرياضة الاحترافية العالمية."
+   ]
+  },
+  {
+   "id": "spk-weather",
+   "theme": "Weather and Climate Patterns",
+   "themeAr": "الطقس والتقلبات المناخية",
+   "part1": [
+    "What atmospheric conditions or seasonal weather do you find most agreeable?",
+    "Does the temperature and climate in your region fluctuate dramatically across the year?",
+    "How does prolonged overcast or rainy weather typically influence your mood?",
+    "Have you ever had to postpone an important arrangement due to extreme heat or rainfall?"
+   ],
+   "cueCard": {
+    "title": "Describe an occasion when severe or unseasonable weather disrupted your planned activities.",
+    "points": [
+     "what the weather conditions were and when this occurred",
+     "what outdoor or travel plans you were forced to abandon",
+     "how you adjusted your schedule or protected yourself from the elements",
+     "and explain how you handled the frustration caused by this disruption."
+    ],
+    "titleAr": "صف مناسبة أدت فيها تقلبات الطقس القاسية إلى تعطيل أنشطتك المخطط لها."
+   },
+   "part3": [
+    "How do recurring climatic anomalies threaten agricultural output and food distribution?",
+    "What urban architectural modifications can assist cities in coping with rising global temperatures?",
+    "To what extent should wealthier industrialised nations assist developing states facing climate disasters?",
+    "How can environmental education best persuade individuals to reduce their carbon footprints?"
+   ],
+   "tipsAr": [
+    "تدرّب على التعبير الدقيق عن المشاعر المرافقة للمواقف غير المتوقعة في الجزء الثاني.",
+    "وظّف مصطلحات بيئية ورسمية مناسبة لموضوع المناخ مثل البصمة الكربونية والتكيف المعماري في الجزء الثالث."
+   ]
+  },
+  {
+   "id": "spk-shopping",
+   "theme": "Shopping and Consumer Habits",
+   "themeAr": "التسوق والعادات الاستهلاكية",
+   "part1": [
+    "Do you enjoy browsing in retail shops, or do you view shopping purely as a necessity?",
+    "How regularly do you purchase consumer items and clothing over the internet?",
+    "Do you spend considerable time comparing prices before purchasing costly equipment?",
+    "What kind of retail stores do you prefer to frequent in your neighbourhood?"
+   ],
+   "cueCard": {
+    "title": "Describe an important item that you purchased after thorough research and deliberation.",
+    "points": [
+     "what the item was and what function it serves",
+     "why you felt it was necessary to acquire this product",
+     "what research or comparisons you conducted prior to purchase",
+     "and explain whether the item has fulfilled your original expectations."
+    ],
+    "titleAr": "صف سلعة مهمة اشتريتها بعد بحث متأنٍ وتفكير طويل."
+   },
+   "part3": [
+    "What psychological strategies do modern marketing firms employ to stimulate impulse buying?",
+    "How does the exponential growth of online shopping affect the survival of local high-street traders?",
+    "In what ways can conscious consumerism encourage commercial corporations to adopt ethical practices?",
+    "Why do many individuals in affluent societies equate material accumulation with personal happiness?"
+   ],
+   "tipsAr": [
+    "استخدم لغة المقارنة والتقييم المنطقي لتوضيح أسباب المفاضلة بين المنتجات في الجزء الثاني.",
+    "ناقش في الجزء الثالث النزعة الاستهلاكية من زاوية علم الاجتماع والتأثير الاقتصادي على صغار التجار."
+   ]
+  },
+  {
+   "id": "spk-celebrations",
+   "theme": "Festivals and Cultural Celebrations",
+   "themeAr": "المهرجانات والاحتفالات الثقافية",
+   "part1": [
+    "Which national or religious festival holds the greatest cultural significance in your country?",
+    "How do extended families in your community customarily celebrate major festive holidays?",
+    "Do you prefer attending grand civic celebrations or observing holidays quietly at home?",
+    "Have the traditional rituals associated with local festivals altered over recent decades?"
+   ],
+   "cueCard": {
+    "title": "Describe a significant cultural festival or family celebration in which you participated.",
+    "points": [
+     "what festive occasion was celebrated and where it took place",
+     "what traditional rituals, meals, or observances were conducted",
+     "who gathered together to commemorate the event",
+     "and explain why this celebration possesses enduring emotional or cultural value for you."
+    ],
+    "titleAr": "صف احتفالاً ثقافياً أو مناسبة عائلية مميزة شاركت فيها."
+   },
+   "part3": [
+    "How does the commercialisation of seasonal festivals threaten their spiritual and communal heritage?",
+    "In what ways can vibrant communal celebrations strengthen social solidarity in diverse populations?",
+    "Should national governments allocate taxpayer revenues to preserve regional folkloric traditions?",
+    "How do diaspora communities maintain their celebratory traditions while adapting to new host nations?"
+   ],
+   "tipsAr": [
+    "احرص على نقل المعنى الثقافي للتقاليد بكلمات واضحة وسلسة دون التوقف للبحث عن مصطلحات نادرة.",
+    "أبرز في الجزء الثالث قدرتك على التجريد من خلال مناقشة الهوية الثقافية والاندماج في المجتمعات المتعددة."
+   ]
+  },
+  {
+   "id": "spk-languages",
+   "theme": "Language Learning and Communication",
+   "themeAr": "تعلم اللغات والتواصل",
+   "part1": [
+    "How many years have you been engaged in studying the English language?",
+    "Which linguistic skill do you find most demanding: spoken fluency, listening, or composition?",
+    "Do you possess competence in any other foreign languages apart from English?",
+    "Do you believe that learning a second language is easier for young children than for mature adults?"
+   ],
+   "cueCard": {
+    "title": "Describe an effective study habit or technique you employed to enhance your language proficiency.",
+    "points": [
+     "what specific language-learning technique you adopted",
+     "how regularly you integrated this practice into your weekly routine",
+     "what learning materials or technological resources assisted you",
+     "and explain why this specific method produced tangible progress in your abilities."
+    ],
+    "titleAr": "صف أسلوباً دراسياً أو وسيلة فعالة استخدمتها لتطوير كفاءتك اللغوية."
+   },
+   "part3": [
+    "How does the global dominance of English influence the vitality of minority and indigenous languages?",
+    "Can automated machine translation completely replace the necessity for human language acquisition?",
+    "To what extent is learning a foreign tongue inseparable from understanding its cultural worldview?",
+    "What economic and cognitive advantages does widespread bilingualism confer upon a nation's workforce?"
+   ],
+   "tipsAr": [
+    "وظّف مفردات لغوية احترافية تتعلق باكتساب اللغات والطلاقة الصوتية في الجزء الثاني.",
+    "في الجزء الثالث، ناقش العلاقة الوثيقة بين حماية اللغات الأم والحفاظ على التنوع الثقافي الإنساني."
+   ]
+  }
+ ]
+}

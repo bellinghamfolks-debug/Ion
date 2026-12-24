@@ -135,7 +135,9 @@ struct DailyPlanView: View {
                 NavigationLink { WritingStudioView() } label: { card }.buttonStyle(.plain)
             }
         case .exam:
-            if item.referenceID == "ielts:speaking" {
+            if item.referenceID == "ielts:mock" {
+                NavigationLink { MockExamHubView() } label: { card }.buttonStyle(.plain)
+            } else if item.referenceID == "ielts:speaking" {
                 NavigationLink { IELTSSpeakingSimulatorView() } label: { card }.buttonStyle(.plain)
             } else if item.referenceID?.hasPrefix("ielts:") == true {
                 NavigationLink { IELTSBandSixView() } label: { card }.buttonStyle(.plain)

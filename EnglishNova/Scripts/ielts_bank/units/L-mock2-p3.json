@@ -1,0 +1,312 @@
+{
+ "title": "Supervision Meeting: Urban Bird Research",
+ "titleAr": "اجتماع إشرافي: بحث حول طيور المدن",
+ "contextAr": "تتحدث طالبة دراسات عليا تُدعى مايا مع مشرفها الأكاديمي الدكتور هندرسون لمناقشة مقترح أطروحتها حول سلوك الطيور في البيئات الحضرية.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بناءً على ما تسمعه. بالنسبة للأسئلة من 1 إلى 3 ومن 9 إلى 10، اختر الإجابة الصحيحة. بالنسبة للسؤالين 4 و5، اكتب ما لا يزيد عن كلمة واحدة أو كلمتين في كل فراغ. بالنسبة للأسئلة من 6 إلى 8، اختر الشخص أو الأشخاص المناسبين من القائمة.",
+ "lines": [
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Come in, Maya. Take a seat. How are things shaping up with your dissertation proposal? You've had a couple of weeks to refine the brief since our initial seminar, and you were looking into urban avian ecology, wasn't that right?"
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Thanks, Dr Henderson. Yes, I've spent quite a bit of time in the library, though I've had to rethink my main focus. Initially, as you know, I wanted to examine how coastal gulls adapt their nesting materials when they move into inner city centres."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "I remember. You mentioned concerns about finding enough literature, though there's actually a wealth of papers on gull ecology."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "I did find plenty of studies, and getting ethical approval wasn't an obstacle either. But when I visited the docklands, extensive redevelopment had completely sealed off access to the colonies."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Ah, that's unfortunate. So that forced a shift in direction?"
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Exactly. I needed a species I could easily monitor in public spaces. I briefly thought about magpies because of their complex social hierarchy, and woodpigeons are everywhere, but they barely react to urban noise."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "In the end, I settled on common blackbirds. Their ability to alter the pitch of their territorial songs to overcome traffic rumble is well documented, but their behavioural trade-offs aren't."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "A very sensible choice. Blackbirds are remarkably adaptable. Now, I looked through the preliminary survey you carried out last month across three municipal parks in the city. A couple of your initial findings really caught my attention."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Most ornithologists expect artificial night lighting to induce earlier singing at dawn, which your data clearly confirmed. But I was genuinely startled to discover that territory sizes were significantly larger near busy roads."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Yes! We usually assume traffic noise forces birds into tighter, fragmented spaces, but here they seem to require larger territories, perhaps because acoustic signals don't travel as far."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Fascinating. Now, regarding your acoustic measurements, have you sorted out the technical side?"
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Mostly. I've secured a directional microphone from the department, but I need advice on calibrating the sound frequency software."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "You should speak to my colleague Dr Calver in the bioacoustics unit. Let me spell that for you: C-A-L-V-E-R. He's an expert on automated frequency analysis and very approachable."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "C-A-L-V-E-R. Great, I'll email him today. And for ambient sound levels, instead of standing around taking manual readings all day, I'm planning to attach a small noise logger to each nesting tree."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "That'll give you continuous decibel readings over twenty-four hours. Just make sure the housing is weatherproof."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Will do. Now, can we discuss the experimental design? I was wondering about observation times. I thought about doing all my fieldwork at dawn, since singing peaks then."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Dawn is when song output is highest, certainly, but traffic levels are atypical at five in the morning. I strongly believe you must sample during the morning rush hour as well to capture peak interference."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "I see your point. If I only record at dawn, I'll miss the real environmental pressure. I'll include both time slots."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "What about using audio playback? Playing pre-recorded intruder calls through a loudspeaker to test territorial aggression?"
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "I actually planned to do that! Playing an unfamiliar male's song for three minutes and measuring how close the resident bird approaches."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Excellent. I've used that playback technique myself in woodland studies; it yields very clean, quantifiable behavioural reactions."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "I was also thinking of setting up video cameras to film their foraging behaviour on the ground, to see if noise makes them look up for predators more often."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Hmm, I wouldn't recommend that, Maya. Video analysis of head-up vigilance sounds simple, but coding hundreds of hours of footage takes months. You simply don't have the time for it in a master's project."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Fair enough. I'll stick to direct visual observations of feeding rates instead of video cameras."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Good call. Now, moving on to your data analysis section. You've outlined a standard linear regression model to link decibel levels with song pitch."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "My main concern is that you're treating traffic volume, pedestrian density, and canopy cover as isolated predictors. In urban habitats, those variables are far too interdependent to separate neatly."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "So I should use a multivariate model that accounts for collinearity?"
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Precisely. Otherwise, your conclusions about noise being the sole driver might be invalid."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Understood. I'll adjust the statistical framework right away."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "So, what's your immediate priority? The ethics committee approval is already granted, and you don't need to worry about the pilot study write-up until mid-term."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Right. My main deadline is submitting the revised methodology chapter by next Friday so you can give it a final review before fieldwork starts."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-male",
+   "text": "Splendid. Get that over to me by Friday afternoon, and we'll meet again the following Tuesday."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock2-p3-q1",
+   "type": "mcq",
+   "prompt": "Why did Maya abandon her original research topic on coastal gulls?",
+   "choices": [
+    "She found insufficient published research on the subject.",
+    "She could not obtain access to the nesting sites.",
+    "Her application for ethical clearance was rejected."
+   ],
+   "answer": "She could not obtain access to the nesting sites.",
+   "explanationAr": "أوضحت مايا أن الأبحاث كانت متوفرة والموافقة الأخلاقية لم تكن عائقاً، لكن مشاريع إعادة التطوير في منطقة الأحواض أغلقت الوصول إلى المستعمرات تماماً."
+  },
+  {
+   "id": "L-mock2-p3-q2",
+   "type": "mcq",
+   "prompt": "Maya decided to study blackbirds instead of other urban birds because",
+   "choices": [
+    "their song pitch adjustments under noisy conditions are already proven.",
+    "they exhibit a more intricate social structure than magpies.",
+    "they are less common in quiet suburban gardens than woodpigeons."
+   ],
+   "answer": "their song pitch adjustments under noisy conditions are already proven.",
+   "explanationAr": "ذكرت مايا أن قدرة الشحارير على تغيير نبرة تغريدها للتغلب على ضوضاء المرور موثقة جيداً (well documented)، مما يجعلها مناسبة لدراسة التبعات السلوكية."
+  },
+  {
+   "id": "L-mock2-p3-q3",
+   "type": "mcq",
+   "prompt": "What aspect of Maya's preliminary survey surprised Dr Henderson?",
+   "choices": [
+    "the extent to which streetlights affected the onset of dawn song",
+    "the increased territory dimensions recorded close to heavy traffic",
+    "the sharp drop in total breeding pairs in municipal parks"
+   ],
+   "answer": "the increased territory dimensions recorded close to heavy traffic",
+   "explanationAr": "قال الدكتور هندرسون إنه كان يتوقع تأثير الإضاءة على التبكير في الغناء، لكن ما أدهشه حقاً هو أن مساحات مناطق نفوذ الطيور كانت أكبر بكثير بالقرب من الطرق المزدحمة."
+  },
+  {
+   "id": "L-mock2-p3-q4",
+   "type": "gap",
+   "prompt": "Maya was advised to contact Dr ____ regarding automated frequency calibration.",
+   "wordLimit": "ONE WORD ONLY",
+   "answer": "Calver",
+   "acceptable": [
+    "Calver",
+    "CALVER",
+    "calver"
+   ],
+   "explanationAr": "تهجى الدكتور هندرسون اسم زميله في وحدة الصوتيات الحيوية حرفاً بحرف: C-A-L-V-E-R."
+  },
+  {
+   "id": "L-mock2-p3-q5",
+   "type": "gap",
+   "prompt": "To measure ambient sound levels continuously, Maya will attach a portable ____ to each tree.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "noise logger",
+   "acceptable": [
+    "noise logger",
+    "noise-logger"
+   ],
+   "explanationAr": "ذكرت مايا أنها تخطط لتثبيت 'noise logger' صغير على كل شجرة تعشيش لتسجيل مستويات الديسيبل على مدار الساعة بدلاً من القراءات اليدوية."
+  },
+  {
+   "id": "L-mock2-p3-q6",
+   "type": "match",
+   "prompt": "Who originally suggests the following: Recording birdsong during the morning rush hour",
+   "choices": [
+    "Dr Henderson only",
+    "Maya only",
+    "Both Dr Henderson and Maya"
+   ],
+   "answer": "Dr Henderson only",
+   "explanationAr": "مايا كانت تريد التسجيل في الفجر فقط، لكن الدكتور هندرسون هو من اقترح وأصرّ على ضرورة أخذ عينات أثناء ذروة الازدحام الصباحي لرصد التأثير الحقيقي للضوضاء."
+  },
+  {
+   "id": "L-mock2-p3-q7",
+   "type": "match",
+   "prompt": "Using pre-recorded calls to test territorial response",
+   "choices": [
+    "Dr Henderson only",
+    "Maya only",
+    "Both Dr Henderson and Maya"
+   ],
+   "answer": "Both Dr Henderson and Maya",
+   "explanationAr": "اقترح الدكتور هندرسون استخدام أسلوب إعادة تشغيل الصوت، فأكدت مايا أنها خططت لذلك بالفعل، وأثنى كلاهما على هذه التقنية وفعاليتها."
+  },
+  {
+   "id": "L-mock2-p3-q8",
+   "type": "match",
+   "prompt": "Analysing foraging vigilance using video footage",
+   "choices": [
+    "Dr Henderson only",
+    "Maya only",
+    "Both Dr Henderson and Maya"
+   ],
+   "answer": "Maya only",
+   "explanationAr": "طرحت مايا فكرة استخدام كاميرات الفيديو لتصوير سلوك البحث عن الطعام، لكن الدكتور هندرسون رفضها ونصح بعدم تطبيقها لأنها تستهلك وقتاً طويلاً."
+  },
+  {
+   "id": "L-mock2-p3-q9",
+   "type": "mcq",
+   "prompt": "Why does Dr Henderson criticise Maya's proposed statistical analysis?",
+   "choices": [
+    "Her environmental variables are too closely connected.",
+    "Her proposed sample size is too small for linear regression.",
+    "Her software package cannot process continuous decibel data."
+   ],
+   "answer": "Her environmental variables are too closely connected.",
+   "explanationAr": "أوضح الدكتور هندرسون أن المتغيرات البيئية مثل كثافة المرور وحركة المشاة والغطاء النباتي مترابطة للغاية (interdependent) ولا يمكن فصلها في نموذج انحدار خطي بسيط."
+  },
+  {
+   "id": "L-mock2-p3-q10",
+   "type": "mcq",
+   "prompt": "What task does Maya need to hand in by next Friday?",
+   "choices": [
+    "a summary of her pilot study data",
+    "an updated draft of her methodology",
+    "a formal submission to the ethics board"
+   ],
+   "answer": "an updated draft of her methodology",
+   "explanationAr": "أكدت مايا أن موعدها النهائي القادم هو تسليم الفصل المراجع لمنهجية البحث (revised methodology chapter) بحلول يوم الجمعة القادم."
+  }
+ ],
+ "id": "L-mock2-p3",
+ "kind": "listening",
+ "set": "mock2",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-mock2-p3-q6",
+    "verdict": "rewrite",
+    "reason": "Added the missing instruction directly into the prompt to clarify that the question asks who originally suggested the idea."
+   }
+  ]
+ }
+}

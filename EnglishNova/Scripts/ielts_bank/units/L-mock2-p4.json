@@ -1,0 +1,298 @@
+{
+ "title": "Bee Navigation and Light: How Honeybees Use Celestial Cues",
+ "titleAr": "ملاحة النحل والضوء: كيف يستخدم نحل العسل الإشارات السماوية",
+ "contextAr": "محاضر جامعي في قسم علم البيئة الحسية يلقي محاضرة حول كيفية استخدام النحل للضوء والشمس في الملاحة وتحديد المواقع.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بناءً على ما تسمعه في المحاضرة. للأسئلة الإكمالية، اكتب كلمة واحدة فقط في كل فراغ. للأسئلة متعددة الخيارات، اختر الإجابة الصحيحة.",
+ "lines": [
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Good morning, everyone. In today's lecture on sensory ecology, we are going to explore the extraordinary visual navigation system of the honeybee."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Now, historically, early naturalists assumed that worker bees tracked down nectar and pollen purely by following their sense of smell."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "While floral odours certainly help at very close range, modern research has proved that long-distance navigation depends fundamentally on vision and celestial light."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "The primary mechanism bees employ is known as the sun compass. To navigate this way, an insect must know two distinct pieces of information:"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "firstly, the sun's position in the sky, and secondly, the current time of day, because the sun moves constantly from east to west at roughly fifteen degrees per hour."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "For many decades, scientists assumed that the biological clock used for this calculation resided in the central brain."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "However, meticulous experiments revealed that this timing mechanism is actually situated inside the antennae, which synchronise directly with solar movement."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Of course, a navigation system based solely on the visible sun would fail completely on cloudy or overcast days."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "You might expect bees to stay trapped in their hive or lose their bearings when thick clouds drift across the sun. But they do neither."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Instead, bees rely on patterns of polarised light scattered across patches of open sky. Even a tiny glimpse of blue sky between clouds provides enough information."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "This ability is made possible by specialised ommatidia—the structural units of the compound eye. These particular detectors are not spread evenly across the eye;"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "rather, they are concentrated exclusively in what entomologists call the dorsal rim area. That is, the very top portion of the bee's eye, pointing upwards."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Another crucial aspect of bee vision is their spectral sensitivity. Humans see colour through red, green, and blue receptors. Bees, by contrast, are completely blind to red."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "In exchange, they possess receptors that are exceptionally sensitive to ultraviolet light. This high sensitivity allows them to detect polarisation patterns readily,"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "even under atmospheric conditions that human eyes would perceive as totally dull and uniform."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Before a young worker bee sets out on her first long foraging trip, she must calibrate her internal compass."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "She does this by taking several short orientation flights. During these preliminary trips, the bee flies in widening arcs, carefully memorising the visual landscape."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "She records prominent landmarks, such as trees, hedges, and ridges, linking their relative positions back to the solar angles."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Once a foraging bee finds a productive patch of blossoms, she returns to the colony to communicate this location to her nestmates."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "She does this using the famous waggle dance. Now, the interior of a beehive is entirely dark, so the dancer cannot point directly toward the sun."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Instead, she performs on a vertical comb surface, transposing the sun's angle into an angle relative to gravity. Straight up represents heading toward the sun,"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "while forty degrees to the right of vertical means flying forty degrees to the right of the solar azimuth."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Direction, however, is only half the equation. The dance must also convey distance. How do bees measure how far they have travelled?"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Early researchers hypothesised that bees measured energy expenditure—the fuel consumed during flight. But that hypothesis was disproved."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "We now know that bees use visual odometry. They gauge distance by monitoring the speed of images moving across their eyes, a process called optical flow."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "If a bee flies through a narrow, textured tunnel, it overestimates the distance travelled because patterns sweep across its visual field much faster."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Unfortunately, bee navigation faces modern anthropogenic challenges. Recent field studies show that urban development creates serious hurdles."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Specifically, intense artificial lighting near commercial centres disorients foragers returning around dusk, overriding their natural celestial cues."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Yet despite these pressures, the bee's navigational memory remains astonishingly robust. Laboratory tests demonstrated that foragers kept in isolation"
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "can retain a memorised solar vector for as long as three weeks without needing any reinforcement whatsoever."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-male",
+   "text": "Next week, we will look at how desert ants apply similar principles. That concludes today's session."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock2-p4-q1",
+   "type": "gap",
+   "prompt": "Early naturalists wrongly believed that bees located flowers primarily by using their sense of ____.",
+   "answer": "smell",
+   "acceptable": [
+    "smell"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكر المحاضر أن علماء الطبيعة القدماء افترضوا أن النحل يتبع الزهور بالاعتماد فقط على 'smell' (الرائحة)، قبل أن يثبت العلم الحديث دور الرؤية."
+  },
+  {
+   "id": "L-mock2-p4-q2",
+   "type": "gap",
+   "prompt": "The biological clock that enables sun-compass navigation is situated in the bees' ____.",
+   "answer": "antennae",
+   "acceptable": [
+    "antennae"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوضح المحاضر أن العلماء ظنوا قديماً أن الساعة البيولوجية في الدماغ، لكن التجارب أثبتت وجودها في 'antennae' (قرون الاستشعار)."
+  },
+  {
+   "id": "L-mock2-p4-q3",
+   "type": "mcq",
+   "prompt": "What strategy do bees use to navigate when clouds cover the sun?",
+   "choices": [
+    "They remain inside the hive until conditions clear.",
+    "They detect polarised light patterns in visible sky patches.",
+    "They follow trails established by older worker bees.",
+    "They switch entirely to measuring magnetic fields."
+   ],
+   "answer": "They detect polarised light patterns in visible sky patches.",
+   "explanationAr": "أكد المحاضر أن النحل لا يعود للخلية بل يعتمد على أنماط الضوء المستقطب (polarised light) الظاهرة في بقع السماء المكشوفة بين الغيوم."
+  },
+  {
+   "id": "L-mock2-p4-q4",
+   "type": "gap",
+   "prompt": "Sensors for polarised light are located in the ____ rim area of the compound eye.",
+   "answer": "dorsal",
+   "acceptable": [
+    "dorsal"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ورد في المحاضرة أن هذه المستقبلات المتخصصة تتركز تحديداً في منطقة الحافة الظهرية 'dorsal' من العين المركبة."
+  },
+  {
+   "id": "L-mock2-p4-q5",
+   "type": "gap",
+   "prompt": "Unlike humans, honeybees have visual receptors that are especially sensitive to ____ light.",
+   "answer": "ultraviolet",
+   "acceptable": [
+    "ultraviolet",
+    "UV"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "بيّن المحاضر أن النحل لا يرى اللون الأحمر، ولكنه يمتلك في المقابل مستقبلات شديدة الحساسية لضوء 'ultraviolet' (فوق البنفسجي)."
+  },
+  {
+   "id": "L-mock2-p4-q6",
+   "type": "gap",
+   "prompt": "Young bees carry out initial orientation flights to map the surrounding ____.",
+   "answer": "landscape",
+   "acceptable": [
+    "landscape"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أشار المحاضر إلى أن النحل الصغير يطير في دوائر متسعة لحفظ معالم 'landscape' (المشهد الطبيعي أو التضاريس المحيطة)."
+  },
+  {
+   "id": "L-mock2-p4-q7",
+   "type": "mcq",
+   "prompt": "During the waggle dance in a dark hive, how do bees represent the direction of the sun?",
+   "choices": [
+    "By varying the vibrational frequency of their wings",
+    "By aligning their body angle relative to gravity",
+    "By emitting chemical cues along the honeycomb",
+    "By tapping their legs against the comb surface"
+   ],
+   "answer": "By aligning their body angle relative to gravity",
+   "explanationAr": "أوضح المحاضر أن النحلة في الظلام تنقل زاوية الشمس بالرقص على سطح عمودي مستخدمةً زاوية حركتها بالنسبة للجاذبية (relative to gravity)."
+  },
+  {
+   "id": "L-mock2-p4-q8",
+   "type": "gap",
+   "prompt": "Bees calculate flight distance by monitoring the ____ of visual patterns passing their eyes.",
+   "answer": "speed",
+   "acceptable": [
+    "speed"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "رفض المحاضر فكرة قياس الطاقة المبذولة، وأوضح أن النحل يقيس المسافة عبر مراقبة 'speed' (سرعة) تدفق الصور البصرية عبر العين."
+  },
+  {
+   "id": "L-mock2-p4-q9",
+   "type": "gap",
+   "prompt": "Bee navigation at dusk is frequently disrupted by artificial ____ in urban settings.",
+   "answer": "lighting",
+   "acceptable": [
+    "lighting",
+    "light"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكر المحاضر أن التطور الحضري يشكل عائقاً، وخاصة الإضاءة الاصطناعية 'lighting' التي تشتت النحل عند الغسق."
+  },
+  {
+   "id": "L-mock2-p4-q10",
+   "type": "gap",
+   "prompt": "Tests showed that isolated worker bees could remember navigational information for three ____.",
+   "answer": "weeks",
+   "acceptable": [
+    "weeks"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أكد المحاضر في ختام حديثه أن النحل المحتجز في عزلة استطاع تذكر متجهات الطيران الشمسية لمدة تصل إلى ثلاثة 'weeks' (أسابيع)."
+  }
+ ],
+ "id": "L-mock2-p4",
+ "kind": "listening",
+ "set": "mock2",
+ "part": 4,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [
+   "'sense of scent' is unnatural English; the standard collocation is 'sense of smell'."
+  ],
+  "decisions": []
+ }
+}

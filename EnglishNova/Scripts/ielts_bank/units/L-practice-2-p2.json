@@ -1,0 +1,272 @@
+{
+ "title": "Trelawny Coastal Walking Festival",
+ "titleAr": "مهرجان تريلوني للمشي الساحلي",
+ "contextAr": "مرشدة ومنسقة فعاليات تتحدث إلى مجموعة من المشاركين حول مهرجان المشي الساحلي السنوي في بلدة تريلوني.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 أثناء الاستماع. بالنسبة لأسئلة الفراغات، اكتب ما لا يزيد عن كلمتين (NO MORE THAN TWO WORDS) لكل إجابة.",
+ "lines": [
+  {
+   "speaker": "Presenter",
+   "voice": "uk-male",
+   "text": "Good morning and welcome to the local events podcast. Today we have Brenda Lewis, coordinator of the Trelawny Coastal Walking Festival."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Thank you, David. Yes, we're thrilled to welcome everyone to our annual festival, which enters its twelfth year next weekend."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "First, a quick note about registration. In past years, we asked participants to gather at the Town Hall, and we did consider using the Marina Pavilion this time."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "However, due to roof repairs there, all walkers must report to the Old Grammar School on Castle Street to collect their packs."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Registration opens at eight, but the official briefing will not start until eight forty-five, giving you plenty of time to grab a coffee."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Now, regarding clothing and gear. While sturdy boots are obvious, please don't rely on plastic rain capes, which tear easily on gorse bushes."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "A windproof jacket is absolutely essential, even if the forecast promises sunshine, because coastal gusts can drop your temperature rapidly."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "As for refreshments, while we used to supply boxed sandwiches, dietary restrictions made that complicated."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "So participants need to bring their own lunch. However, volunteers at check-in will hand out complimentary energy bars, and refill stations for water are free along the route."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "If anyone requires trekking poles, you can hire them from our equipment desk for five pounds for the entire weekend."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Next, let me tell you about three of our key routes on Saturday, as you'll need to sign up for one."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "The first is the Lighthouse Trail. It's six miles long and fairly level, following the clifftop. What makes it special is that a local historian joins the group."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "So if you want to discover the maritime folklore and tales of nineteenth-century shipwrecks, this is definitely the option for you."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Second, we have the Falcon Crag Path. Now, be warned, this trail involves steep climbs over rocky outcrops, so it requires good fitness."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "The reward, however, is exceptional: you'll pass directly beside nesting colonies of rare seabirds, which wildlife photographers will love."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "The third option is the Smugglers Cove Circuit. Unlike the open cliffs, this route winds down through sheltered woodland right onto pebbly beaches."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "It includes hands-on activities like identifying rockpool creatures, making it especially suitable for families with young children."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Finally, transport and safety arrangements. Parking at the harbour car park is severely restricted, so please make use of the shuttle service."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Buses depart from the community college every twenty minutes, and return tickets are completely free of charge if you show your festival wristband."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Our emergency contact number is printed on your route map. In case of minor injuries, a mobile first-aid van will be stationed at Penlee Head."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "That's spelled P-E-N-L-E-E Head. Our medical staff there can treat blisters or sprains."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "At the end of your walk, please ensure you return to the village hall by five o'clock, where tea and homemade scones await."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Most importantly, before leaving, you must check in at the reception desk so our marshals can record your safe arrival on the digital register."
+  },
+  {
+   "speaker": "Brenda",
+   "voice": "uk-female",
+   "text": "Every finisher who signs out will also receive a commemorative badge to mark their achievement. We look forward to seeing you all on Saturday!"
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-2-p2-q1",
+   "type": "mcq",
+   "prompt": "Where will participants register and collect their festival packs this year?",
+   "choices": [
+    "The Town Hall",
+    "The Marina Pavilion",
+    "The Old Grammar School",
+    "The community college"
+   ],
+   "answer": "The Old Grammar School",
+   "explanationAr": "ذكرت المتحدثة أن مبنى Town Hall كان يُستخدم سابقاً، وفكروا في Marina Pavilion لكنه مغلق للإصلاحات، والمكان المعتمد هذا العام هو Old Grammar School."
+  },
+  {
+   "id": "L-practice-2-p2-q2",
+   "type": "mcq",
+   "prompt": "What time will the official safety briefing take place?",
+   "choices": [
+    "8:00",
+    "8:20",
+    "8:45",
+    "9:00"
+   ],
+   "answer": "8:45",
+   "explanationAr": "يفتح التسجيل في الساعة الثامنة (8:00)، لكن الإحاطة الرسمية (briefing) تبدأ في تمام الساعة 8:45."
+  },
+  {
+   "id": "L-practice-2-p2-q3",
+   "type": "mcq",
+   "prompt": "Which item of clothing does Brenda emphasise as strictly essential?",
+   "choices": [
+    "A plastic rain cape",
+    "A windproof jacket",
+    "A woollen hat",
+    "Thermal gloves"
+   ],
+   "answer": "A windproof jacket",
+   "explanationAr": "حذرت من الرداء البلاستيكي (rain cape) لأنه يتمزق، وشددت على أن السترة المقاومة للرياح (windproof jacket) ضرورية للغاية."
+  },
+  {
+   "id": "L-practice-2-p2-q4",
+   "type": "mcq",
+   "prompt": "What will organizers provide free to all participants?",
+   "choices": [
+    "Boxed sandwiches",
+    "Trekking poles",
+    "Energy bars",
+    "Sun protection cream"
+   ],
+   "answer": "Energy bars",
+   "explanationAr": "توقفت إدارة المهرجان عن تقديم الشطائر، واستئجار العصي يكلف 5 جنيهات، بينما تُوزع ألواح الطاقة (energy bars) مجاناً عند التسجيل."
+  },
+  {
+   "id": "L-practice-2-p2-q5",
+   "type": "match",
+   "prompt": "Which walk features stories about local maritime history and shipwrecks?",
+   "choices": [
+    "The Lighthouse Trail",
+    "The Falcon Crag Path",
+    "The Smugglers Cove Circuit"
+   ],
+   "answer": "The Lighthouse Trail",
+   "explanationAr": "ينضم مؤرخ محلي إلى مسار منارة (Lighthouse Trail) ليروي حكايات التراث البحري وحطام السفن."
+  },
+  {
+   "id": "L-practice-2-p2-q6",
+   "type": "match",
+   "prompt": "Which walk offers the best opportunities to observe nesting seabirds?",
+   "choices": [
+    "The Lighthouse Trail",
+    "The Falcon Crag Path",
+    "The Smugglers Cove Circuit"
+   ],
+   "answer": "The Falcon Crag Path",
+   "explanationAr": "يمر مسار Falcon Crag Path بالقرب من مستعمرات تعشيش الطيور البحرية النادرة."
+  },
+  {
+   "id": "L-practice-2-p2-q7",
+   "type": "match",
+   "prompt": "Which walk is recommended as the most suitable for families with children?",
+   "choices": [
+    "The Lighthouse Trail",
+    "The Falcon Crag Path",
+    "The Smugglers Cove Circuit"
+   ],
+   "answer": "The Smugglers Cove Circuit",
+   "explanationAr": "يتضمن مسار Smugglers Cove Circuit أنشطة كاستكشاف الكائنات البحرية الصخرية وهو مناسب جداً للعائلات ذات الأطفال الصغار."
+  },
+  {
+   "id": "L-practice-2-p2-q8",
+   "type": "gap",
+   "prompt": "Shuttle buses will depart from the ____ every twenty minutes.",
+   "answer": "community college",
+   "acceptable": [
+    "community college"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "ذكرت المتحدثة بوضوح أن الحافلات تنطلق من الكلية المجتمعية (community college) كل عشرين دقيقة."
+  },
+  {
+   "id": "L-practice-2-p2-q9",
+   "type": "gap",
+   "prompt": "The mobile first-aid station will be located at ____.",
+   "answer": "Penlee Head",
+   "acceptable": [
+    "Penlee Head"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "قامت المتحدثة بتهجئة اسم الموقع P-E-N-L-E-E متبوعاً بكلمة Head."
+  },
+  {
+   "id": "L-practice-2-p2-q10",
+   "type": "gap",
+   "prompt": "Participants completing their walk will receive a commemorative ____ after checking in.",
+   "answer": "badge",
+   "acceptable": [
+    "badge"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "قالت المتحدثة إن كل من ينهي المشي ويسجل وصوله سيحصل على شارة تذكارية (badge)."
+  }
+ ],
+ "id": "L-practice-2-p2",
+ "kind": "listening",
+ "set": "practice",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-practice-2-p2-q8",
+    "verdict": "rewrite",
+    "reason": "Removed 'Free' and 'to the start' to ensure the prompt accurately reflects the transcript without making assumptions about the outbound fare."
+   }
+  ]
+ }
+}

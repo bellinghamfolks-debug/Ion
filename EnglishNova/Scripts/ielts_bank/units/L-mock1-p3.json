@@ -1,0 +1,355 @@
+{
+ "title": "Planning a Campus Food Waste Survey",
+ "titleAr": "التخطيط لاستبيان حول هدر الطعام في الحرم الجامعي",
+ "contextAr": "طالبان، مايا وليام، يناقشان خطتهما لإجراء بحث استقصائي حول هدر الطعام في مقاصف الجامعة.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بناءً على ما تسمعه. للأسئلة من نوع ملء الفراغات، لا تتجاوز كلمتين لكل إجابة. لأسئلة الاختيار من متعدد والمطابقة، اختر إجابة واحدة صحيحة.",
+ "lines": [
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Hi Liam! Thanks for meeting up. We really need to finalise our proposal for the environmental science project today."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Sure, Maya. I spent yesterday looking through the campus dining facilities to decide where we should base our food waste survey."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Great! Did you consider Central Hall? It has the highest footfall of all the dining spots."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "I did, but half of it is closed for painting on Fridays, which would disrupt our counts. And West Hall is exclusively for faculty staff."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Right. So that leaves the North Canteen. It serves both undergraduates and postgraduates, and the menu changes daily, which gives us varied data."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Exactly, North Canteen it is. Now, our tutor said we can't just walk in with clipboards; we need official clearance from management first."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Didn't Mrs Higgins manage that facility last term?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "She transferred to logistics last month. The current catering supervisor is Mr Kelso. That's spelled K-E-L-S-O."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Got it. I'll make sure to write his name on our formal request form."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Next is our methodology for monitoring plate waste. I originally thought about handing diners an exit card to self-report how much they left."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "The literature warns against that. People usually underestimate their waste because they feel guilty. Self-reporting is notoriously inaccurate."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "True. How about photographing the trays before and after meals? We could run them through an image-analysis app."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "That software licence costs hundreds of pounds! Why not keep it simple and directly weigh the scrapings into designated tubs by category?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Fair enough. Direct weighing gives us objective, quantitative numbers, even if it's slightly messier."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Now, about the accompanying questionnaire for diners. Did you look at the draft I sent you?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Yes. You had twenty questions originally, which is way too long. Diners won't stop for ten minutes after eating."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "I know. Dr Vance suggested keeping all twenty but grouping them into four themed sections."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "I actually think that still looks intimidating on paper. In the end, I reworded it so we only have eight key multiple-choice items."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Eight questions? That's much better. People can finish that in under two minutes while waiting for coffee."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Did you check last year's sustainability audit? It had some interesting findings about what usually gets thrown away."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "I did. I expected pasta and rice to top the list because carb portions tend to be massive."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Surprisingly, students finished almost all their starch. According to the audit, the largest volume of discarded food was steamed vegetables."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "That's tragic, especially given the cost of fresh produce. We should definitely pay close attention to that category in our weigh-ins."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Before doing the main five-day study, we should run a pilot session to check our timing and equipment."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Good idea. What about next Monday lunch?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "The delivery lorries block the service entrance on Monday mornings, so it's chaos back there. Tuesday is our lab day."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Could we do Wednesday? No, wait, campus sports tournaments are on Wednesday afternoon, so footfall drops."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Then Thursday is ideal. Canteen traffic is steady and we both have a three-hour break between lectures."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Thursday it is. Let's divide up the remaining prep tasks so we aren't duplicating work."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Okay. What about the online consent form for participants? Ethical approval requires that to be set up before Thursday."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "I've already created templates for ethics forms in my sociology module, so I'll handle that entirely."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Brilliant. What about the electronic scales from the biology store? Someone needs to check their accuracy against standard weights."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "I'm hopeless with laboratory equipment calibration. Could you take care of that?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "No problem, I'll book them out and calibrate them on Wednesday morning. Now, we also need to interview the kitchen staff about preparation waste."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "I think it's vital that neither of us does that alone. Chefs are busy, and one of us should take notes while the other asks questions."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "I completely agree. A joint interview will make sure we don't miss any nuances or hold them up too long."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "Finally, let's think about our conclusion. What do we want the university executive to actually do with our findings?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Some student reps want cheaper meal prices, but that might actually encourage people to buy more food than they can finish."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "And the university has already committed to installing commercial composting units next term, so recommending that is redundant."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "us-male",
+   "text": "Right. What we really need is flexible portion sizes, like allowing people to choose small, regular, or large scoops at the counter."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "uk-female",
+   "text": "That's a practical recommendation that directly addresses over-serving. Let's make that the central aim of our report."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock1-p3-q1",
+   "type": "mcq",
+   "prompt": "Why do Maya and Liam choose the North Canteen for their research?",
+   "choices": [
+    "It attracts the highest total number of daily visitors.",
+    "It offers diverse customer groups and rotating meal options.",
+    "It is the only facility remaining open on Friday afternoons."
+   ],
+   "answer": "It offers diverse customer groups and rotating meal options.",
+   "explanationAr": "اختار الطالبان مقصف الشمال لأن رواده مزيج من طلاب البكالوريوس والدراسات العليا وقائمته تتغير يومياً. استُبعدت القاعة المركزية بسبب أعمال الصيانة يوم الجمعة، بينما القاعة الغربية مخصصة لأعضاء هيئة التدريس فقط."
+  },
+  {
+   "id": "L-mock1-p3-q2",
+   "type": "gap",
+   "prompt": "The students need to address their formal request to the catering supervisor, Mr ____.",
+   "answer": "Kelso",
+   "acceptable": [
+    "Kelso",
+    "KELSO"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "ذكر ليام صراحة أن المشرف الحالي على خدمات الطعام هو السيد كيلسو، وقام بتهجئة اسمه: K-E-L-S-O."
+  },
+  {
+   "id": "L-mock1-p3-q3",
+   "type": "mcq",
+   "prompt": "How do the students decide to measure the food discarded by diners?",
+   "choices": [
+    "By asking diners to complete an exit survey about their leftovers",
+    "By using digital photography and specialized software",
+    "By placing food scraps directly into buckets to be weighed"
+   ],
+   "answer": "By placing food scraps directly into buckets to be weighed",
+   "explanationAr": "رفضت مايا التقارير الذاتية لعدم دقتها، كما استبعدا التصوير الرقمي لتكلفة البرنامج العالية، واتفقا على الوزن المباشر للفضلات في أوعية مخصصة."
+  },
+  {
+   "id": "L-mock1-p3-q4",
+   "type": "mcq",
+   "prompt": "What modification was made to the draft survey questionnaire?",
+   "choices": [
+    "The number of questions was substantially reduced.",
+    "Questions were rearranged into four separate themes.",
+    "Open-ended questions were replaced with rating scales."
+   ],
+   "answer": "The number of questions was substantially reduced.",
+   "explanationAr": "قلّص ليام المسودة من عشرين سؤالاً إلى ثمانية أسئلة فقط لتسهيل الإجابة عليها في وقت قصير، بينما كان خيار التقسيم إلى أربعة محاور مجرد اقتراح لم يُعتمد."
+  },
+  {
+   "id": "L-mock1-p3-q5",
+   "type": "gap",
+   "prompt": "According to last year's audit, the largest volume of discarded food was ____.",
+   "answer": "steamed vegetables",
+   "acceptable": [
+    "steamed vegetables"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "توقعت مايا أن تكون المعكرونة أو الأرز، لكن ليام أوضح أن التدقيق أظهر أن الخضار المطهوة على البخار (steamed vegetables) شكلت الحجم الأكبر من الطعام المهدور."
+  },
+  {
+   "id": "L-mock1-p3-q6",
+   "type": "mcq",
+   "prompt": "Which day have the students chosen for their pilot study?",
+   "choices": [
+    "Monday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "answer": "Thursday",
+   "explanationAr": "استُبعد الاثنين بسبب شاحنات التوصيل، والأربعاء بسبب انخفاض عدد الرواد نتيجة البطولات الرياضية، واستقرا على يوم الخميس لأن الحركة فيه منتظمة."
+  },
+  {
+   "id": "L-mock1-p3-q7",
+   "type": "match",
+   "prompt": "Who will be responsible for creating the online consent form?",
+   "choices": [
+    "Maya",
+    "Liam",
+    "Both Maya and Liam"
+   ],
+   "answer": "Maya",
+   "explanationAr": "قالت مايا إنها أعدت بالفعل نماذج لأخلاقيات البحث في مادتها السابقة، لذا ستتولى هذه المهمة بالكامل بمفردها."
+  },
+  {
+   "id": "L-mock1-p3-q8",
+   "type": "match",
+   "prompt": "Who will be responsible for checking and calibrating the weighing scales?",
+   "choices": [
+    "Maya",
+    "Liam",
+    "Both Maya and Liam"
+   ],
+   "answer": "Liam",
+   "explanationAr": "اعترفت مايا بأنها لا تجيد معايرة الأجهزة المعملية، فوافق ليام على حجز الموازين ومعايرتها صباح الأربعاء."
+  },
+  {
+   "id": "L-mock1-p3-q9",
+   "type": "match",
+   "prompt": "Who will be responsible for conducting the interview with the kitchen staff?",
+   "choices": [
+    "Maya",
+    "Liam",
+    "Both Maya and Liam"
+   ],
+   "answer": "Both Maya and Liam",
+   "explanationAr": "أكدت مايا على ضرورة ألا يقوم أحدهما بذلك منفرداً حتى يطرح أحدهما الأسئلة ويدوّن الآخر الملاحظات، ووافقها ليام الرأي تماماً."
+  },
+  {
+   "id": "L-mock1-p3-q10",
+   "type": "mcq",
+   "prompt": "What key proposal do the students want their final report to advocate?",
+   "choices": [
+    "Offering students a choice of serving sizes at meal counters",
+    "Lowering overall meal prices to reduce student financial stress",
+    "Introducing an industrial composting system behind the canteens"
+   ],
+   "answer": "Offering students a choice of serving sizes at meal counters",
+   "explanationAr": "استبعدا خفض الأسعار لأنه قد يزيد الهدر، ونظام التسميد العضوي تم إقراره بالفعل، واتفقا على أن التوصية الأساسية هي توفير أحجام حصص مرنة (صغيرة، عادية، كبيرة)."
+  }
+ ],
+ "id": "L-mock1-p3",
+ "kind": "listening",
+ "set": "mock1",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-mock1-p3-q5",
+    "verdict": "rewrite",
+    "reason": "The prompt was updated to match the metric used in the text ('largest volume' instead of 'most frequently')."
+   }
+  ]
+ }
+}

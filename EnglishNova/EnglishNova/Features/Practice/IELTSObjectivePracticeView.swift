@@ -3,7 +3,7 @@ import SwiftUI
 
 /// IELTS-style objective practice built from original offline material.
 /// Reading exposes the complete passage; Listening keeps the transcript hidden
-/// until submission and plays it through the learner's selected iOS voice.
+/// until marking and plays the recording line by line in natural voices.
 struct IELTSObjectivePracticeView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession
@@ -28,7 +28,11 @@ struct IELTSObjectivePracticeView: View {
     }
 
     private var correctCount: Int {
-        module.questions.filter { answers[$0.id] == $0.answer }.count
+        module.questions.filter { $0.isCorrect(answers[$0.id]) }.count
+    }
+
+    private var answeredCount: Int {
+        module.questions.filter { !(answers[$0.id] ?? "").trimmingCharacters(in: .whitespaces).isEmpty }.count
     }
 
     private var score: Double {
@@ -52,6 +56,12 @@ struct IELTSObjectivePracticeView: View {
         .navigationTitle(section == .listening ? "IELTS Listening" : "IELTS Reading")
         .navigationBarTitleDisplayMode(.inline)
         .onDisappear { textToSpeech.stop() }
+        .onChange(of: moduleIndex) { _, _ in
+            answers = [:]
+            submitted = false
+            replayCount = 0
+            startedAt = .now
+        }
     }
 
     private var header: some View {
@@ -65,6 +75,12 @@ struct IELTSObjectivePracticeView: View {
                 systemImage: "timer"
             )
             .font(.subheadline)
+            Picker(LE("اختر الوحدة", "Choose a unit"), selection: $moduleIndex) {
+                ForEach(Array(modules.enumerated()), id: \.element.id) { index, item in
+                    Text(item.title.isEmpty ? L(item.titleAr) : "\(L(item.titleAr)) • Part \(item.part)").tag(index)
+                }
+            }
+            .pickerStyle(.menu)
         }
     }
 
@@ -77,34 +93,20 @@ struct IELTSObjectivePracticeView: View {
                     .lineSpacing(7)
                     .environment(\.layoutDirection, .leftToRight)
                     .textSelection(.enabled)
-                    .accessibilityLabel(Lf("النص الإنجليزي الكامل. %@", "\(module.sourceText)"))
             }
         } else {
-            InfoCard(title: L("المقطع الصوتي"), systemImage: "headphones") {
-                Button {
-                    replayCount += 1
-                    textToSpeech.speak(
-                        module.sourceText,
-                        accent: settings.accentVariant,
-                        rate: Float(settings.speechRate)
-                    )
-                } label: {
-                    Label(
-                        replayCount == 0
-                            ? L("تشغيل المقطع")
-                            : Lf("إعادة المقطع، شُغّل %@ مرة", "\(replayCount)"),
-                        systemImage: textToSpeech.isSpeaking ? "stop.circle.fill" : "play.circle.fill"
-                    )
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .frame(minHeight: 48)
+            InfoCard(title: L("التسجيل الصوتي"), systemImage: "headphones") {
+                if !module.instructionsAr.isEmpty {
+                    Text(L(module.instructionsAr)).font(.subheadline)
                 }
-                .buttonStyle(.borderedProminent)
-                Text(L("استمع مرة واحدة أولًا، ودوّن الكلمات المفتاحية. الصوت الاصطناعي المحلي تدريب فهم، وليس محاكاة كاملة للهجات بشرية."))
+                Text(L("اقرأ الأسئلة أولًا وحدد نوع الكلمة المطلوبة، ثم شغّل التسجيل ودوّن الإجابات أثناء الاستماع."))
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                IELTSListeningPlayer(module: module, playCount: $replayCount)
+                    .id(module.id)
                 if submitted {
                     DisclosureGroup(L("إظهار النص بعد التصحيح")) {
-                        Text(module.sourceText)
+                        Text(module.spokenLines.map { "\($0.speaker): \($0.text)" }.joined(separator: "\n"))
                             .environment(\.layoutDirection, .leftToRight)
                             .textSelection(.enabled)
                     }
@@ -113,34 +115,15 @@ struct IELTSObjectivePracticeView: View {
         }
     }
 
-    private func questionCard(_ question: ComprehensionQuestion, number: Int) -> some View {
-        InfoCard(title: Lf("السؤال %@", "\(number)"), systemImage: "questionmark.circle.fill") {
-            Text(question.prompt)
-                .font(.headline)
-                .environment(\.layoutDirection, .leftToRight)
-            ForEach(question.choices, id: \.self) { choice in
-                Button {
-                    guard !submitted else { return }
-                    answers[question.id] = choice
-                } label: {
-                    HStack {
-                        Image(systemName: choiceIcon(choice, question: question))
-                            .accessibilityHidden(true)
-                        Text(choice).environment(\.layoutDirection, .leftToRight)
-                        Spacer()
-                    }
-                    .frame(minHeight: 44)
-                }
-                .buttonStyle(.bordered)
-                .tint(choiceTint(choice, question: question))
-                .accessibilityLabel(choiceAccessibilityLabel(choice, question: question))
-            }
-            if submitted {
-                Text(answers[question.id] == question.answer ? L("إجابة صحيحة") : Lf("الصحيح: %@", "\(question.answer)"))
-                    .font(.caption.bold())
-                Text(L(question.explanationAr)).font(.caption).foregroundStyle(.secondary)
-            }
-        }
+    private func binding(for question: IELTSQuestion) -> Binding<String> {
+        Binding(get: { answers[question.id] ?? "" }, set: { answers[question.id] = $0 })
+    }
+
+    private func questionCard(_ question: IELTSQuestion, number: Int) -> some View {
+        let index = number - 1
+        let first = index == 0 || module.questions[index - 1].type != question.type
+        return IELTSQuestionCard(question: question, number: number, answer: binding(for: question),
+                                 marked: submitted, showsInstruction: first)
     }
 
     @ViewBuilder
@@ -151,7 +134,7 @@ struct IELTSObjectivePracticeView: View {
                     title: Lf("%@ إجابات صحيحة من %@", "\(correctCount)", "\(module.questions.count)"),
                     value: score
                 )
-                Text(L("تتكون كل وحدة من 10 أسئلة تدريبية. لا تُعامل نتيجتها وحدها كنتيجة نموذج رسمي كامل من 40 سؤالًا."))
+                Text(L("هذه وحدة تدريب واحدة. للقياس الكامل استخدم الاختبار التجريبي من 40 سؤالًا، فأسئلته لا تظهر في التدريب."))
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 PrimaryButton(title: L("الوحدة التالية"), systemImage: "arrow.forward.circle.fill") {
@@ -162,28 +145,9 @@ struct IELTSObjectivePracticeView: View {
             PrimaryButton(title: L("تصحيح الإجابات وتسجيل الوقت"), systemImage: "checkmark.circle.fill") {
                 submit()
             }
-            .disabled(answers.count < module.questions.count || isSaving)
+            .disabled(answeredCount < module.questions.count || isSaving)
             .accessibilityHint(Lf("يجب اختيار إجابة لكل الأسئلة وعددها %@", "\(module.questions.count)"))
         }
-    }
-
-    private func choiceIcon(_ choice: String, question: ComprehensionQuestion) -> String {
-        if submitted && choice == question.answer { return "checkmark.circle.fill" }
-        if submitted && answers[question.id] == choice { return "xmark.circle.fill" }
-        return answers[question.id] == choice ? "largecircle.fill.circle" : "circle"
-    }
-
-    private func choiceTint(_ choice: String, question: ComprehensionQuestion) -> Color? {
-        if submitted && choice == question.answer { return .green }
-        if submitted && answers[question.id] == choice { return .red }
-        return nil
-    }
-
-    private func choiceAccessibilityLabel(_ choice: String, question: ComprehensionQuestion) -> String {
-        if submitted && choice == question.answer { return Lf("%@، الإجابة الصحيحة", "\(choice)") }
-        if submitted && answers[question.id] == choice { return Lf("%@، إجابتك غير صحيحة", "\(choice)") }
-        if answers[question.id] == choice { return Lf("%@، محدد", "\(choice)") }
-        return choice
     }
 
     private func submit() {
@@ -208,10 +172,10 @@ struct IELTSObjectivePracticeView: View {
                 minutes: measuredMinutes,
                 createdAt: .now,
                 details: currentModule.questions.compactMap { question in
-                    currentAnswers[question.id] == question.answer ? nil : "\(question.prompt): \(question.answer)"
+                    question.isCorrect(currentAnswers[question.id]) ? nil : "\(question.prompt): \(question.answer)"
                 }
             ))
-            for question in currentModule.questions where currentAnswers[question.id] != question.answer {
+            for question in currentModule.questions where !question.isCorrect(currentAnswers[question.id]) {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: "\(currentModule.id)-\(question.id)-\(day)",
                     category: section.titleAr,
@@ -233,9 +197,5 @@ struct IELTSObjectivePracticeView: View {
     private func nextModule() {
         textToSpeech.stop()
         moduleIndex = (moduleIndex + 1) % max(1, modules.count)
-        answers = [:]
-        submitted = false
-        replayCount = 0
-        startedAt = .now
     }
 }

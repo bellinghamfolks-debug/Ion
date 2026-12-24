@@ -1,0 +1,307 @@
+{
+ "title": "Lost Property Enquiry at Eldon Station",
+ "titleAr": "استفسار عن المفقودات في محطة إلدون للقطارات",
+ "contextAr": "محادثة بين موظف في مكتب المفقودات بمحطة قطار ومسافرة تبحث عن حقيبة تركتها على متن القطار.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بحسب ما تسمعه في التسجيل. للأسئلة من نوع إكمال الفراغات، اكتب كلمة واحدة و/أو رقماً واحداً فقط لكل فراغ. للأسئلة متعددة الخيارات، اختر الإجابة الصحيحة.",
+ "lines": [
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Good morning, Eldon Central Railway Lost Property Office. How can I help you today?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Hello there. I'm calling because I left my travel bag on a train yesterday evening, and I'm hoping someone handed it in."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Right, I can certainly check our database for you. I'll just need to take down some details first to log an enquiry form. Could I have your name, please?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Yes, it's Megan Falkner."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Is that spelled F-A-U-L-K-N-E-R?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "No, without the 'U'. It's F-A-L-K-N-E-R."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Thank you, Megan. And could you give me a reliable telephone number where we can reach you if it turns up?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Sure, my mobile is 07700 900428. Oh, wait, that was my old work number! My current personal mobile is 07700 900351."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Got it, 07700 900351. Now, let's look at the journey details. You said you travelled yesterday, which was..."
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "That was Tuesday the 14th of November. I originally booked for the 12th, but I had to reschedule my trip."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Understood. The 14th. And which route were you on? Where did you board the train?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "I got on at Dalston station and travelled directly through to Eldon Central. The service departed at quarter past six in the evening."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Lovely. Now, can you describe the lost item for me? What sort of bag was it?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Well, it isn't a suitcase or a backpack. It's a leather satchel with an adjustable shoulder strap."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Right, a satchel. And what colour is it?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Most people think it's black at first glance because it's quite dark, but it's actually navy. The handles are tan leather, though."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Okay, navy leather satchel. Are there any distinctive marks or features on the outside?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Yes, on the front flap, there is a small brass buckle that's slightly scratched, and the main side pocket has a silver padlock attached to the zip puller."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "A padlock on the side pocket, excellent. That makes identification much easier. And what was inside the main compartment?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "My laptop wasn't in there, thankfully, as I had that in my coat pocket. But there was a pair of designer sunglasses in a hard case, some lecture notes, and my electronic diary."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Right, sunglasses and notes. Anything else of value?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "My house keys are also inside an inner zipped pocket."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Do you remember where you were seated and where you left it?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "I was in coach C. I usually place my luggage up on the overhead rack, but it was completely full, so I had to slide the satchel right under the seat in front of me."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "I see. And you simply stood up and forgot to pull it out when arriving at Eldon?"
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Exactly. The train was arriving late and everyone was rushing towards the exit doors, so I completely forgot it."
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Well, good news! Cleaning staff brought in a navy satchel matching that exact description late last night from the coach C inspection."
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Oh, that's wonderful! What a relief!"
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "You can collect it from our counter on Platform 1. We're open from eight in the morning until six in the evening on weekdays."
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Great. Do I need to bring any identification or pay any fee?"
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "Yes, please bring a photographic ID such as a passport or driving licence. There is also a standard administrative storage charge of five pounds, payable by card only."
+  },
+  {
+   "speaker": "Caller",
+   "voice": "us-female",
+   "text": "Perfect, I'll pop in this afternoon around four. Thank you so much for your assistance!"
+  },
+  {
+   "speaker": "Officer",
+   "voice": "uk-male",
+   "text": "You're very welcome. See you later, Megan. Have a nice day."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock2-p1-q1",
+   "type": "gap",
+   "prompt": "Surname: ____",
+   "answer": "Falkner",
+   "acceptable": [
+    "FALKNER",
+    "falkner"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "تهجت المتصلة اسمها بوضوح F-A-L-K-N-E-R بعد أن سألها الموظف عما إذا كان يكتب بوجود حرف 'u'."
+  },
+  {
+   "id": "L-mock2-p1-q2",
+   "type": "gap",
+   "prompt": "Contact number: ____",
+   "answer": "07700 900351",
+   "acceptable": [
+    "07700900351"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكرت المتصلة في البداية رقماً قديماً للعمل (900428)، ثم صححت نفسها وأعطت رقمها الشخصي الحالي وهو 07700 900351."
+  },
+  {
+   "id": "L-mock2-p1-q3",
+   "type": "gap",
+   "prompt": "Date of journey: ____ November",
+   "answer": "14th",
+   "acceptable": [
+    "14",
+    "fourteenth"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أوضحت الراكبة أنها سافرت يوم الثلاثاء 14 نوفمبر، بينما كان الحجز المبدئي ليوم 12 قبل أن تغير موعد الرحلة."
+  },
+  {
+   "id": "L-mock2-p1-q4",
+   "type": "gap",
+   "prompt": "Departure station: ____",
+   "answer": "Dalston",
+   "acceptable": [
+    "DALSTON",
+    "dalston"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "صرحت المسافرة بأنها ركبت القطار من محطة 'Dalston' وتوجهت مباشرة إلى 'Eldon Central'."
+  },
+  {
+   "id": "L-mock2-p1-q5",
+   "type": "gap",
+   "prompt": "Type of bag: leather ____",
+   "answer": "satchel",
+   "acceptable": [
+    "SATCHEL"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أكدت المتصلة أن الحقيبة ليست حقيبة ظهر أو حقيبة سفر، بل هي 'leather satchel'."
+  },
+  {
+   "id": "L-mock2-p1-q6",
+   "type": "mcq",
+   "prompt": "What is the primary colour of the bag?",
+   "choices": [
+    "Black",
+    "Navy",
+    "Tan"
+   ],
+   "answer": "Navy",
+   "explanationAr": "ذكرت الراكبة أن الحقيبة تبدو سوداء للوهلة الأولى، لكن لونها الفعلي كحلي (navy)، ومقابضها جلدية بلون بني فاتح (tan)."
+  },
+  {
+   "id": "L-mock2-p1-q7",
+   "type": "gap",
+   "prompt": "Distinctive feature: a ____ attached to the side pocket",
+   "answer": "padlock",
+   "acceptable": [
+    "PADLOCK",
+    "silver padlock"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أشارت المسافرة إلى وجود قفل صغير (silver padlock) مثبت على سحاب الجيب الجانبي."
+  },
+  {
+   "id": "L-mock2-p1-q8",
+   "type": "gap",
+   "prompt": "Valuable item in bag: designer ____ in a case",
+   "answer": "sunglasses",
+   "acceptable": [
+    "SUNGLASSES"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "قالت المتصلة إن المحفظة احتوت على نظارات شمسية ثمينة (designer sunglasses) داخل حافظة صلبة."
+  },
+  {
+   "id": "L-mock2-p1-q9",
+   "type": "mcq",
+   "prompt": "Where did the caller leave the bag on the train?",
+   "choices": [
+    "Under the seat",
+    "On the overhead rack",
+    "Near the exit doors"
+   ],
+   "answer": "Under the seat",
+   "explanationAr": "قالت المسافرة إن الرف العلوي كان ممتلئاً بالكامل، فاضطرت لدفع الحقيبة تحت المقعد الذي أمامها ونسيتها هناك."
+  },
+  {
+   "id": "L-mock2-p1-q10",
+   "type": "mcq",
+   "prompt": "To collect the bag, the caller must pay a fee of",
+   "choices": [
+    "five pounds by card.",
+    "five pounds in cash.",
+    "ten pounds by card or cash."
+   ],
+   "answer": "five pounds by card.",
+   "explanationAr": "أوضح الموظف أن هناك رسوم حفظ إدارية قدرها خمسة جنيهات تدفع بالبطاقة المصرفية فقط (payable by card only)."
+  }
+ ],
+ "id": "L-mock2-p1",
+ "kind": "listening",
+ "set": "mock2",
+ "part": 1,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Awakening the Past: The Science of Ancient Seed Revival",
+ "titleAr": "إيقاظ الماضي: علم إحياء البذور القديمة",
+ "contextAr": "يتناول هذا النص العلمي أساليب إحياء البذور القديمة في المختبرات وفوائدها الزراعية، ويليه 13 سؤالاً تتنوع بين صواب/خطأ/غير معطى، وإكمال الجمل، واختيار من متعدد.",
+ "passage": "A For centuries, historians and naturalists believed that once a plant seed dried out and was buried beneath the earth for millennia, its spark of life was permanently lost. However, modern scientific developments have challenged this assumption. In recent decades, archaeologists excavating arid desert tombs, waterlogged lake settlements, and sub-zero Arctic permafrost have unearthed botanical specimens that are thousands of years old. Instead of merely classifying these finds as dead artefacts, researchers in the emerging field of resurrection botany are investigating whether these ancient seeds can be brought back to life. Bringing extinct or ancestral flora into the modern era is no longer confined to science fiction; it is now a systematic laboratory pursuit that bridges history, biochemistry, and conservation genetics.\n\nB The natural capacity of seeds to withstand vast expanses of time relies on a biological state known as anhydrobiosis, or life without water. When a mature seed detaches from its parent plant, it typically sheds almost all of its internal moisture, causing its metabolic activity to drop to nearly undetectable levels. During this profound dormancy, specialised protective molecules, notably non-reducing sugars such as sucrose and raffinose, replace water within the plant cells. These sugars solidify into a biological glass, a microscopic matrix that immobilises enzymes and shields delicate cellular structures from decay. Provided that external conditions remain remarkably stable—ideally characterised by dark surroundings, zero oxygen exposure, and constant cold or extreme dryness—the seed's genetic blueprint can remain intact for far longer than early botanists ever predicted.\n\nC Before attempting to revive an ancient seed, scientists must first evaluate its physical condition without causing irreversible damage. Because historical specimens are exceptionally scarce, researchers cannot afford to employ destructive testing methods indiscriminately. Instead, modern laboratories employ micro-computed tomography, commonly known as micro-CT scanning. This non-invasive imaging technique generates detailed three-dimensional representations of the seed's interior, allowing researchers to verify whether the embryo is structurally sound or has collapsed into dust. Concurrently, small fragments of organic debris found immediately adjacent to the seed, such as charcoal or wooden containers, are subjected to radiocarbon dating to establish an accurate historical timeline. Testing surrounding debris rather than the seed itself preserves the precious embryo for subsequent germination trials.\n\nD Once a candidate seed is determined to possess a viable internal architecture, the delicate germination protocol begins. The first obstacle is breaking physical dormancy, which is frequently maintained by an exceptionally tough outer shell. Technicians often perform gentle scarification, a process that involves making microscopic incisions on the seed coat using precision lasers or surgical blades to permit moisture entry. Next, the seed is placed in an antiseptic wash to eradicate surface pathogens, followed by immersion in a liquid medium containing plant hormones, particularly gibberellic acid, which triggers the dormant embryo into resuming cellular division. Finally, the seed is transferred onto a sterile agar gel infused with essential minerals and kept inside an environmental chamber that carefully alternates light, humidity, and temperature to simulate natural seasonal transitions.\n\nE Despite these sophisticated protocols, the revival process is fraught with significant technical barriers, and total failure remains the most frequent outcome. The chief hazard is cumulative genetic degradation. Over centuries, background radiation from surrounding minerals and inevitable oxidative stress steadily fracture the strands of cellular DNA. Even if an embryo successfully absorbs water and swells, its internal repair mechanisms may be unable to mend the fragmented chromosomes, causing growth to halt abruptly after a few cell divisions. Furthermore, persistent bacterial and fungal spores that have survived inside crevices of the seed can rapidly proliferate when moisture is introduced, overpowering the fragile seedling before its primary root can emerge. Consequently, the success rate across most institutional resurrection programmes remains below five percent.\n\nF Notwithstanding the low conversion rate, the successful resurrection of ancient plants yields profound scientific insights. Ancestral crops grown from ancient seeds possess genetic diversity that was largely eliminated from modern cultivars during centuries of intensive selective breeding. By analysing the biochemistry of these living relics, agronomists have identified historical genes associated with superior drought resistance, natural salinity tolerance, and robust immunity against contemporary pests. In an era marked by accelerating climate volatility and food security anxieties, these ancient survivors offer invaluable genetic resources for plant breeders seeking to fortify contemporary staple crops. What began as a modest archaeological curiosity has thus transformed into an essential reservoir of agricultural resilience for the future.",
+ "questions": [
+  {
+   "id": "R-mock1-p1-q1",
+   "type": "tfng",
+   "prompt": "Ancient plant seeds have been recovered from both extremely cold and extremely dry environments.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "تؤكد الفقرة A العثور على عينات نباتية في مقابر صحراوية قاحلة (arid desert tombs) وكذلك في التربة الصقيعية القطبية (sub-zero Arctic permafrost)، مما يطابق العبارة تماماً."
+  },
+  {
+   "id": "R-mock1-p1-q2",
+   "type": "tfng",
+   "prompt": "A mature seed speeds up its metabolic rate after separating from its parent plant.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "تذكر الفقرة B أن انفصال البذرة الناضجة عن النبات الأم يؤدي إلى هبوط نشاطها الأيضي إلى مستويات تكاد لا تُكتشف (drop to nearly undetectable levels)، وليس تسارعه."
+  },
+  {
+   "id": "R-mock1-p1-q3",
+   "type": "tfng",
+   "prompt": "Sucrose is more effective at protecting cellular structures in seeds than raffinose is.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تذكر الفقرة B أن السكروز والرافينوز هما من السكريات غير المختزلة التي تحمي الخلايا، لكن النص لا يعقد أي مقارنة بين مدى فعالية أحدهما مقارنة بالآخر."
+  },
+  {
+   "id": "R-mock1-p1-q4",
+   "type": "tfng",
+   "prompt": "Radiocarbon dating is usually carried out directly on the ancient embryo itself.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "توضح الفقرة C أن التأريخ بالكربون المشع يُجرى على البقايا العضوية المحيطة بالبذرة مثل الفحم أو الأوعية الخشبية لحماية الجنين وتجنب تدميره (Testing surrounding debris rather than the seed itself)."
+  },
+  {
+   "id": "R-mock1-p1-q5",
+   "type": "tfng",
+   "prompt": "Micro-CT scanning was originally developed specifically for plant research.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تشير الفقرة C إلى استخدام تقنية micro-CT scanning لتصوير البذور من الداخل دون إتلافها، لكنها لا تذكر الغرض الأصلي الذي طُوّرت هذه التقنية من أجله لأول مرة."
+  },
+  {
+   "id": "R-mock1-p1-q6",
+   "type": "gap",
+   "prompt": "To inspect the internal structure of rare seeds without harming them, researchers use a technique called ____.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "micro-CT scanning",
+   "acceptable": [
+    "micro-CT scanning",
+    "micro-computed tomography"
+   ],
+   "explanationAr": "توضح الفقرة C أن المختبرات تستخدم التصوير المقطعي المحوسب الدقيق المعروف باسم 'micro-CT scanning' أو 'micro-computed tomography' كطريقة غير مدمرة لفحص البنية الداخلية."
+  },
+  {
+   "id": "R-mock1-p1-q7",
+   "type": "gap",
+   "prompt": "In the process of scarification, scientists make tiny cuts in the ____ to allow water to enter.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "seed coat",
+   "acceptable": [
+    "seed coat",
+    "the seed coat"
+   ],
+   "explanationAr": "تذكر الفقرة D بوضوح أن عملية الخدش (scarification) تتضمن إحداث شقوق مجهرية على غلاف البذرة (seed coat) للسماح بدخول الرطوبة."
+  },
+  {
+   "id": "R-mock1-p1-q8",
+   "type": "gap",
+   "prompt": "Dormant embryos are encouraged to restart cell division through exposure to a hormone known as ____.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "gibberellic acid",
+   "acceptable": [
+    "gibberellic acid"
+   ],
+   "explanationAr": "تذكر الفقرة D أن غمر البذرة في وسط يحتوي على هرمونات نباتية، وبالتحديد 'gibberellic acid'، يحفز الجنين الكامن على استئناف الانقسام الخلوي."
+  },
+  {
+   "id": "R-mock1-p1-q9",
+   "type": "gap",
+   "prompt": "Over long periods of time, exposure to ____ from mineral sources breaks down the genetic material within seeds.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "background radiation",
+   "acceptable": [
+    "background radiation"
+   ],
+   "explanationAr": "تفيد الفقرة E بأن الإشعاع الخلفي (background radiation) المنبعث من المعادن المحيطة يكسر خيوط الحمض النووي الخلوي بمرور القرون."
+  },
+  {
+   "id": "R-mock1-p1-q10",
+   "type": "mcq",
+   "prompt": "What is the main purpose of placing candidate seeds into an environmental chamber?",
+   "choices": [
+    "To expose them to constant levels of artificial sunlight.",
+    "To replicate the changing conditions of natural seasons.",
+    "To prevent chemical hormones from evaporating.",
+    "To protect the young plants from background radiation."
+   ],
+   "answer": "To replicate the changing conditions of natural seasons.",
+   "explanationAr": "توضح الفقرة D أن حجرة البيئة المصطنعة تُناوب بعناية بين الضوء والرطوبة ودرجة الحرارة لمحاكاة تقلبات الفصول الطبيعية (simulate natural seasonal transitions)."
+  },
+  {
+   "id": "R-mock1-p1-q11",
+   "type": "mcq",
+   "prompt": "According to Paragraph E, what often prevents swollen embryos from continuing their growth?",
+   "choices": [
+    "An inability to repair damaged chromosomes.",
+    "A complete absence of moisture in the growing medium.",
+    "Rapid poisoning caused by gibberellic acid.",
+    "Structural collapse of the outer seed coat."
+   ],
+   "answer": "An inability to repair damaged chromosomes.",
+   "explanationAr": "تنص الفقرة E على أنه حتى عندما يمتص الجنين الماء وينتفخ، قد تعجز آليات الإصلاح الداخلية عن معالجة الكروموسومات الممزقة (unable to mend the fragmented chromosomes)، مما يوقف النمو."
+  },
+  {
+   "id": "R-mock1-p1-q12",
+   "type": "mcq",
+   "prompt": "Why do many seedlings fail after moisture is introduced?",
+   "choices": [
+    "The seedlings produce excess sugars that attract insects.",
+    "Destructive microorganisms inside the seed multiply rapidly.",
+    "The artificial agar gel lacks essential minerals for root development.",
+    "Technicians use excessive amounts of laser radiation during scarification."
+   ],
+   "answer": "Destructive microorganisms inside the seed multiply rapidly.",
+   "explanationAr": "تذكر الفقرة E أن الأبواغ البكتيرية والفطرية الكامنة في شقوق البذرة تتكاثر بسرعة عند إضافة الرطوبة وتقضي على البادرة الضعيفة (overpowering the fragile seedling)."
+  },
+  {
+   "id": "R-mock1-p1-q13",
+   "type": "mcq",
+   "prompt": "Modern crop breeders are interested in revived ancient plants because these plants",
+   "choices": [
+    "grow much faster than any existing commercial variety.",
+    "contain genetic traits that help them survive harsh conditions.",
+    "can produce high yields without needing water or sunlight.",
+    "are completely immune to all forms of genetic decay."
+   ],
+   "answer": "contain genetic traits that help them survive harsh conditions.",
+   "explanationAr": "توضح الفقرة F أن المحاصيل القديمة تمتلك جينات قديمة مرتبطة بمقاومة فائقة للجفاف، وتحمل الملوحة، ومناعة ضد الآفات، وهي سمات حيوية للصمود في الظروف القاسية."
+  }
+ ],
+ "id": "R-mock1-p1",
+ "kind": "reading",
+ "set": "mock1",
+ "part": 1,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

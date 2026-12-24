@@ -1,0 +1,320 @@
+{
+ "title": "Comparing Crowdfunding Case Studies",
+ "titleAr": "مقارنة دراسات حالة للتمويل الجماعي",
+ "contextAr": "طالبان، ليام ومايا، يناقشان مع مشرفتهما الأكاديمية الدكتورة هندرسون دراسات حالة لمشاريع صغيرة اعتمدت على التمويل الجماعي.",
+ "instructionsAr": "أجب عن الأسئلة أثناء الاستماع. للأسئلة من نوع ملء الفراغات، اكتب ما لا يزيد عن كلمتين (NO MORE THAN TWO WORDS) في كل فراغ.",
+ "lines": [
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Come in, both of you. Take a seat. Now, you have been investigating three contrasting small-business crowdfunding campaigns for your enterprise module."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Liam, why don't you talk us through your first case study, the artisanal coffee roastery?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "Right, so I looked at Tindale Roasters. I was originally tempted to pick them simply because they are based near my hometown in Yorkshire."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "However, what really decided it was how they designed their pledge tiers. Instead of just offering bags of beans, they gave backers personalised blending workshops and naming rights on machinery."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "That unique reward tier structure caught my attention because most culinary start-ups usually just rely on sample packs or branded mugs."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "And did the campaign run without hitches?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "Well, they smashed their target of twenty thousand pounds, but fulfillment was another story."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "They had budgeted carefully for postal tariffs, so freight rates were fine, but their international parcels got held up in customs for nearly three months."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "Those protracted overseas delivery delays caused severe frustration among their early supporters."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Which portal did they run the campaign on, Liam? Was it one of the major mainstream crowdfunding sites?"
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "No, they avoided the household names and opted for a boutique food platform called Kendle. That's spelt K-E-N-D-L-E."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "It focuses specifically on independent drink and food producers, which helped them connect with serious coffee aficionados."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Good choice. Maya, let us move on to your primary case study: Loom and Leaf, the organic textile workshop."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Yes. Unlike Liam's example, Loom and Leaf went down the equity crowdfunding route rather than offering rewards."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "What surprised me most when reading their backer survey was the investor demographic profile."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "I had assumed most contributors would be seasoned retail investors looking to expand ethical portfolios."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "In reality, over seventy percent were ordinary customers purchasing private equity shares for the very first time."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Fascinating. And did the founders explore traditional institutional finance first?"
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "They actually turned down two formal offers from venture capital funds. The founders were determined to retain complete operational autonomy."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "The venture capitalists insisted on taking two board seats and having veto power over supplier selection, which the founders felt would dilute their ethical charter."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Sensible analysis. Now, what about your joint case study, Kite Mobility? They used peer-to-peer business loans, or debt crowdfunding, to launch their electric cargo bicycles."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "We felt their financial model was pretty robust. They raised one hundred and fifty thousand pounds at a fixed seven percent annual interest rate."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "It looked attractive on paper, certainly. But looking closely at their prospectus, I noticed a significant oversight."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "The campaign documentation left out clear consequences for repayment arrears; the exact penalties for defaulting were extraordinarily vague."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "That placed retail lenders in a precarious position if supply-chain disruptions halted bike assembly."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "That makes sense. When drafting our comparative section, we began debating what actually determines success across all three models."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "I know conventional marketing guides stress slick camera work, but I honestly believe high-end promotional video production is given far too much credit."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "Tindale Roasters filmed on a standard mobile phone and still outstripped targets, whereas lots of glossy cinematic pitches fail completely."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Perhaps, but you cannot downplay the workload after the money arrives. Managing backer dialogue drained an enormous amount of staff time."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Loom and Leaf had to post weekly shareholder bulletins, answer hundreds of private messages, and host webinars, which left the tiny workforce utterly exhausted."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Both valid observations. However, for your written critique, what I want you to scrutinise more deeply is the legal dimension."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "You must examine the strict statutory compliance requirements that govern public equity pitches compared to straightforward donation platforms."
+  },
+  {
+   "speaker": "Liam",
+   "voice": "young-male",
+   "text": "We will definitely expand that chapter."
+  },
+  {
+   "speaker": "Dr Henderson",
+   "voice": "uk-female",
+   "text": "Excellent. Finally, remember that alongside your written report, your submission must contain a comprehensive risk matrix placed in the final appendix."
+  },
+  {
+   "speaker": "Maya",
+   "voice": "young-female",
+   "text": "Understood. We will format that chart before Friday's deadline."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-1-p3-q1",
+   "type": "mcq",
+   "prompt": "What was the main factor that persuaded Liam to study Tindale Roasters?",
+   "choices": [
+    "Its proximity to his family home",
+    "Its innovative pledge reward structure",
+    "Its ambitious financial target"
+   ],
+   "answer": "Its innovative pledge reward structure",
+   "explanationAr": "ذكر ليام أنه كان يميل في البداية لاختيارهم لقربهم من مسقط رأسه، لكن ما حسم قراره فعلياً هو الطريقة التي صمموا بها مستويات المكافآت المبتكرة للمتبرعين."
+  },
+  {
+   "id": "L-practice-1-p3-q2",
+   "type": "mcq",
+   "prompt": "What primary problem did Tindale Roasters encounter during their campaign?",
+   "choices": [
+    "Major delays in delivering orders abroad",
+    "Unexpected rises in international postal rates",
+    "Quality issues with their coffee machinery"
+   ],
+   "answer": "Major delays in delivering orders abroad",
+   "explanationAr": "أوضح ليام أن تكاليف الشحن كانت محسوبة جيداً، ولكن الطرود الدولية احتُجزت في الجمارك لقرابة ثلاثة أشهر مما سبب تأخيراً كبيراً للمشترين بالخارج."
+  },
+  {
+   "id": "L-practice-1-p3-q3",
+   "type": "gap",
+   "prompt": "Tindale Roasters ran their fundraising campaign on a specialist platform named ____.",
+   "answer": "Kendle",
+   "acceptable": [
+    "Kendle",
+    "KENDLE"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "قال ليام إنهم استخدموا منصة متخصصة تُدعى 'Kendle' وهجا حروفها صراحة (K-E-N-D-L-E)."
+  },
+  {
+   "id": "L-practice-1-p3-q4",
+   "type": "mcq",
+   "prompt": "Maya was surprised to discover that most investors in Loom and Leaf",
+   "choices": [
+    "had substantial experience in ethical investments",
+    "were investing in private company shares for the first time",
+    "demanded a direct role in corporate governance"
+   ],
+   "answer": "were investing in private company shares for the first time",
+   "explanationAr": "توقعت مايا أن يكون المستثمرون أصحاب خبرة سابقة، لكنها تفاجأت بأن أكثر من 70% منهم كانوا عملاء عاديين يشترون أسهماً في شركة خاصة لأول مرة."
+  },
+  {
+   "id": "L-practice-1-p3-q5",
+   "type": "mcq",
+   "prompt": "Why did the founders of Loom and Leaf reject funding from venture capitalists?",
+   "choices": [
+    "They refused to compromise their ethical guidelines and independence.",
+    "They considered the legal advisory fees too expensive.",
+    "They were unable to agree on the valuation of their company."
+   ],
+   "answer": "They refused to compromise their ethical guidelines and independence.",
+   "explanationAr": "أوضحت مايا أن المؤسسين رفضوا عروض رأس المال المغامر لأنهم أرادوا الحفاظ على استقلاليتهم التشغيلية الكاملة بعدما اشترط المستثمرون حق النقض واختيار الموردين."
+  },
+  {
+   "id": "L-practice-1-p3-q6",
+   "type": "mcq",
+   "prompt": "What weakness in Kite Mobility's prospectus did Dr Henderson point out?",
+   "choices": [
+    "The loan interest rate was excessively high.",
+    "The terms regarding default penalties lacked clarity.",
+    "The timeline for manufacturing the bicycles was unrealistic."
+   ],
+   "answer": "The terms regarding default penalties lacked clarity.",
+   "explanationAr": "أشارت الدكتورة هندرسون إلى أن الوثائق تركت عواقب التخلف عن السداد غامضة للغاية ولم توضح عقوبات واضحة على التعثر."
+  },
+  {
+   "id": "L-practice-1-p3-q7",
+   "type": "match",
+   "prompt": "Who believes that elaborate promotional videos are given too much importance?",
+   "choices": [
+    "Liam",
+    "Maya",
+    "Dr Henderson"
+   ],
+   "answer": "Liam",
+   "explanationAr": "صرح ليام بأن الأدلة التسويقية تبالغ في أهمية تصوير الفيديو الاحترافي عالي الدقة، مستشهداً بشركة تينديل التي صورت بهاتف عادي ونجحت."
+  },
+  {
+   "id": "L-practice-1-p3-q8",
+   "type": "match",
+   "prompt": "Who highlights that communicating with contributors places a heavy strain on staff?",
+   "choices": [
+    "Liam",
+    "Maya",
+    "Dr Henderson"
+   ],
+   "answer": "Maya",
+   "explanationAr": "أكدت مايا أن إدارة الحوار والتحديثات مع المساهمين استنزفت وقتاً هائلاً وأرهقت الموظفين في شركة لوم آند ليف."
+  },
+  {
+   "id": "L-practice-1-p3-q9",
+   "type": "match",
+   "prompt": "Who recommends investigating the legal and regulatory rules governing equity fundraising?",
+   "choices": [
+    "Liam",
+    "Maya",
+    "Dr Henderson"
+   ],
+   "answer": "Dr Henderson",
+   "explanationAr": "طلبت الدكتورة هندرسون من الطالبين التوسع في فحص الجانب القانوني والامتثال التشريعي الذي ينظم حملات الأسهم العامة."
+  },
+  {
+   "id": "L-practice-1-p3-q10",
+   "type": "gap",
+   "prompt": "The students are required to attach a ____ in the appendix of their project report.",
+   "answer": "risk matrix",
+   "acceptable": [
+    "risk matrix",
+    "a risk matrix"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "ذكّرت الدكتورة هندرسون الطالبين بضرورة إدراج مصفوفة مخاطر شاملة ('risk matrix') في الملحق الأخير للتقرير."
+  }
+ ],
+ "id": "L-practice-1-p3",
+ "kind": "listening",
+ "set": "practice",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

@@ -40,7 +40,7 @@ struct PrivacyView: View {
     var body: some View {
         LegalDocumentView(
             title: L("سياسة الخصوصية"),
-            updated: LE("آخر تحديث: 21 ديسمبر 2026 (الإصدار 2.0)", "Last updated: December 21, 2026 (version 2.0)"),
+            updated: LE("آخر تحديث: 24 ديسمبر 2026 (الإصدار 2.0)", "Last updated: December 24, 2026 (version 2.0)"),
             intro: privacyIntro,
             sections: privacySections
         )
@@ -82,6 +82,10 @@ struct PrivacyView: View {
             .init(title: "اختبار تحديد المستوى", paragraphs: [
                 "أسئلة الاختيار من متعدد تُصحَّح على جهازك. إذا كنت مسجلًا وأجبت عن قسمي التحدّث أو الكتابة، يُرسل نص إجابتك المكتوبة أو النص الذي تعرّف إليه الجهاز من كلامك إلى الخادم ومنه إلى خدمة الذكاء الاصطناعي لتقييمه، ولا يُحفظ هذا النص على الخادم. التسجيل الصوتي نفسه لا يُرسل.",
                 "تُحفظ نتيجة الاختبار (المستوى ومستوى كل مهارة والثقة وعدد الأسئلة والمدة) في سجلك لتتابع تقدّمك، ويُحفظ تقرير المدرّب مع ملاحظاته. لا تُحفظ إجاباتك على الخادم."
+            ]),
+            .init(title: "مسار IELTS", paragraphs: [
+                "أسئلة Listening وReading والاختبارات التجريبية تُصحَّح على جهازك. في Writing وSpeaking، إذا كنت مسجلًا، يُرسل نص إجابتك المكتوبة أو النص الذي تعرّف إليه الجهاز من كلامك مع السؤال إلى الخادم ومنه إلى خدمة الذكاء الاصطناعي ليقيّمه على معايير IELTS الأربعة. لا يُحفظ نص الإجابة على الخادم، ولا يُرسل التسجيل الصوتي.",
+                "يُحفظ في سجلك نوع المهمة والدرجة التقديرية ومدة التدريب لتتابع جاهزيتك. الدرجات تقديرات تدريبية وليست نتائج رسمية."
             ]),
             .init(title: "الأصوات الطبيعية", paragraphs: [
                 "تُنشأ الأصوات الطبيعية للجمل التعليمية على الخادم وتُحفظ مؤقتًا على جهازك وعلى الخادم لتسريع تشغيلها لاحقًا. لا يُرسل في هذه العملية شيء من كلامك أو بياناتك الشخصية، بل نص الجملة التعليمية فقط."
@@ -168,6 +172,10 @@ struct PrivacyView: View {
             .init(title: "Placement test", paragraphs: [
                 "Multiple-choice questions are marked on your device. If you are signed in and answer the speaking or writing parts, your written text, or the text your device recognised from your speech, is sent to the server and on to the AI service to be rated; that text is not kept on the server. The audio recording itself is not sent.",
                 "The test outcome (level, the level of each skill, confidence, number of questions and time) is kept in your history so you can follow your progress, and the coach's report is kept with its notes. Your answers are not kept on the server."
+            ]),
+            .init(title: "IELTS track", paragraphs: [
+                "Listening, Reading and the mock tests are marked on your device. For Writing and Speaking, if you are signed in, your written answer or the text your device recognised from your speech is sent with the question to the server and on to the AI service to be marked on the four IELTS criteria. The answer text is not kept on the server, and no audio is sent.",
+                "Your history keeps the task type, the estimated band and the practice time so you can follow your readiness. Bands are practice estimates, not official results."
             ]),
             .init(title: "Natural voices", paragraphs: [
                 "Natural voices for learning sentences are generated on the server and cached on your device and the server so they play faster later. Only the learning sentence's text is sent, never your speech or personal data."

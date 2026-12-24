@@ -1,0 +1,243 @@
+{
+ "title": "The Economics of Night-time City Services",
+ "titleAr": "اقتصاديات الخدمات الحضرية الليلية",
+ "contextAr": "محاضرة جامعية يلقيها أستاذ في التخطيط الحضري حول التكاليف والفوائد الاقتصادية لتشغيل المدن على مدار 24 ساعة.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 أثناء الاستماع. بالنسبة لأسئلة إكمال الملاحظات، اكتب كلمة واحدة فقط في كل فراغ. بالنسبة لأسئلة الاختيار من متعدد، اختر الإجابة الصحيحة.",
+ "lines": [
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Good morning, everyone. In today's lecture on urban economics, we are going to look closely at what keeps modern metropolitan areas running after dark: the night-time economy and city services."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Now, when people discuss the night economy, they usually focus on bars, clubs, or the hospitality sector generally. In other words, there is a common assumption that night-time activity revolves purely around leisure."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "However, economists view this period as a vital engine for broader municipal operations. In reality, a substantial portion of economic value after eight in the evening comes from critical logistics, healthcare, and infrastructure maintenance."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Let us consider the labour force first. A recent demographic study across three mid-sized cities revealed some unexpected patterns. Analysts initially expected to find that nocturnal workers were predominantly very young people or university students."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "In fact, over sixty percent were experienced adults over thirty-five, many of whom chose nocturnal shifts because of flexible childcare arrangements rather than higher wages. The unsocial hours premium did exist, but it was not their primary motive."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Now, shifting certain economic activities to the night produces notable logistical advantages. Take urban freight and cargo distribution. Heavy goods vehicles entering central business districts during peak daylight hours create immense gridlock."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "By shifting standard retail deliveries to the early hours before dawn, haulage companies found that their fuel consumption dropped significantly, and daytime road congestion fell by nearly twenty-two percent across city centres."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The same principle applies to public works. Routine road resurfacing or heavy track work on tram networks would completely halt daylight commuting. Furthermore, essential subsurface maintenance, specifically fixing fractured pipes, must occur while residential water demand is minimal."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Nevertheless, operating a twenty-four-hour city comes with considerable public expenditure. Local municipalities must upgrade and preserve public realm features. For example, ensuring safe pedestrian routes requires substantial investment in modern lighting, not to mention security patrols."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Turning to private retail, many supermarkets and convenience outlets have experimented with remaining open all night. You might think their biggest headache would be the cost of electricity or inventory losses from shoplifting."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Yet when store managers were surveyed, the predominant financial problem was actually staff turnover. Retaining reliable checkout operators and stock replenishment crews on overnight rotas proved extraordinarily costly due to repeated recruitment cycles."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Environmental management represents another massive expense for local authorities. After commercial venues close and freight deliveries conclude, street cleansing teams take over. Managing street waste accounts for nearly forty percent of all overnight municipal spending."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "To better understand the financial return on these services, let us look at the comprehensive audit conducted last year by Professor Garton. That is spelt G-A-R-T-O-N. His research team evaluated municipal revenue generation across twelve metropolitan councils."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Garton's team found that for every pound sterling invested in after-hours transport and street cleaning, local councils recouped roughly three pounds in increased business taxes and commercial licensing fees. It is clear that public investment drives private yield."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "However, friction between nighttime businesses and urban residents remains an unresolved dilemma. Noise pollution from delivery lorries and refrigeration units provokes intense complaints from inner-city flat owners."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Recent planning reforms show that commercial zones can coexist with housing only when developers install effective acoustic barriers along property boundaries. Green buffer strips were tested initially, but physical acoustic structures proved far more successful."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Finally, how should municipal councils coordinate this multifaceted night-time activity? In the past, responsibilities were divided haphazardly between transport boards, police authorities, and sanitation departments, which caused confusion."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Leading urban planners now strongly advise municipalities to designate a dedicated officer whose sole mandate is to oversee and harmonise nocturnal services. Several major cities have already created this post with remarkable success."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Next week, we will examine specific case studies from Tokyo and Amsterdam, exploring how international transport hubs manage continuous shift patterns. Please ensure you read chapter six before our next seminar."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-1-p4-q1",
+   "type": "gap",
+   "prompt": "Common misconception: the nocturnal economy is exclusively focused on ____.",
+   "answer": "leisure",
+   "acceptable": [
+    "leisure"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن هناك افتراضاً شائعاً بأن النشاط الليلي يدور فقط حول الترفيه ('revolves purely around leisure'). كلمة 'hospitality' خيار خاطئ لأنها ذُكرت كأحد الأمثلة فقط."
+  },
+  {
+   "id": "L-practice-1-p4-q2",
+   "type": "mcq",
+   "prompt": "What did demographic research reveal about nocturnal workers?",
+   "choices": [
+    "The majority were mature adults balancing family responsibilities.",
+    "Most were students trying to finance their university studies.",
+    "They were attracted primarily by higher hourly wage rates.",
+    "A large proportion had previously been unemployed during daytime."
+   ],
+   "answer": "The majority were mature adults balancing family responsibilities.",
+   "explanationAr": "أوضحت المحاضِرة أن أكثر من 60% من العمال الليليين كانوا بالغين تزيد أعمارهم عن 35 عاماً اختاروا هذه النوبات من أجل رعاية الأطفال، بينما استبعدت فكرة أن غالبيتهم طلاب أو أن الأجر المرتفع كان دافعهم الرئيسي."
+  },
+  {
+   "id": "L-practice-1-p4-q3",
+   "type": "gap",
+   "prompt": "Rescheduling freight transport to nocturnal hours produced a notable decrease in daylight ____.",
+   "answer": "congestion",
+   "acceptable": [
+    "congestion"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أفادت المحاضِرة بأن نقل عمليات التوصيل إلى ساعات الفجر أدى إلى انخفاض الازدحام المروري النهاري بنسبة 22% ('daytime road congestion fell')."
+  },
+  {
+   "id": "L-practice-1-p4-q4",
+   "type": "gap",
+   "prompt": "Night-time municipal repairs often involve fixing damaged underground ____.",
+   "answer": "pipes",
+   "acceptable": [
+    "pipes"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضرة أن أعمال الصيانة تحت الأرض الأساسية تشمل إصلاح الأنابيب المتصدعة ('specifically fixing fractured pipes')."
+  },
+  {
+   "id": "L-practice-1-p4-q5",
+   "type": "gap",
+   "prompt": "Councils must allocate significant funds toward pedestrian safety, particularly for modern ____.",
+   "answer": "lighting",
+   "acceptable": [
+    "lighting"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أشارت المحاضرة إلى أن ضمان سلامة المشاة يتطلب استثماراً كبيراً في الإضاءة الحديثة ('investment in modern lighting')."
+  },
+  {
+   "id": "L-practice-1-p4-q6",
+   "type": "mcq",
+   "prompt": "What was identified as the main financial difficulty for 24-hour retail stores?",
+   "choices": [
+    "High electricity charges throughout the night",
+    "Losses resulting from increased shoplifting",
+    "The ongoing costs associated with staff turnover",
+    "Supplying goods to shelves without disrupting customers"
+   ],
+   "answer": "The ongoing costs associated with staff turnover",
+   "explanationAr": "بيّنت المحاضرة أن المشكلة المالية الكبرى لمديري المتاجر كانت دوران الموظفين واستبدالهم باستمرار ('staff turnover')، ونفت أن تكون الكهرباء أو السرقة هي السبب الرئيسي."
+  },
+  {
+   "id": "L-practice-1-p4-q7",
+   "type": "gap",
+   "prompt": "The largest portion of nocturnal municipal expenditure is dedicated to clearing street ____.",
+   "answer": "waste",
+   "acceptable": [
+    "waste"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوضحت المحاضِرة أن التعامل مع نفايات الشوارع ('managing street waste') يستحوذ على حوالي 40% من الإنفاق البلدي الليلي."
+  },
+  {
+   "id": "L-practice-1-p4-q8",
+   "type": "gap",
+   "prompt": "The economic audit of municipal returns was conducted under Professor ____.",
+   "answer": "Garton",
+   "acceptable": [
+    "Garton",
+    "GARTON",
+    "garton"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "قامت المحاضِرة بتهجئة اسم البروفيسور حرفاً بحرف: 'Garton. That is spelt G-A-R-T-O-N'."
+  },
+  {
+   "id": "L-practice-1-p4-q9",
+   "type": "gap",
+   "prompt": "Conflicts with local residents can be minimised by installing acoustic ____.",
+   "answer": "barriers",
+   "acceptable": [
+    "barriers",
+    "structures"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أكدت المحاضرة أن التعايش بين الأنشطة التجارية والسكان يتطلب تركيب حواجز صوتية ('acoustic barriers' أو 'acoustic structures')."
+  },
+  {
+   "id": "L-practice-1-p4-q10",
+   "type": "gap",
+   "prompt": "Experts suggest appointing a single municipal ____ to oversee all night operations.",
+   "answer": "officer",
+   "acceptable": [
+    "officer"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوصت المحاضِرة بتعيين مسؤول مخصص ('designate a dedicated officer') لتنسيق وإدارة الخدمات الليلية."
+  }
+ ],
+ "id": "L-practice-1-p4",
+ "kind": "listening",
+ "set": "practice",
+ "part": 4,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-practice-1-p4-q9",
+    "verdict": "rewrite",
+    "reason": "Added 'structures' to the acceptable answers, as the text mentions both 'acoustic barriers' and 'acoustic structures' as successful solutions."
+   }
+  ]
+ }
+}

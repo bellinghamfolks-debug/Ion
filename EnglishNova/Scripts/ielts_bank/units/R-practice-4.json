@@ -1,0 +1,180 @@
+{
+ "title": "From Silent Sanctuaries to Community Hubs: The Evolution of Public Libraries",
+ "titleAr": "من ملاذات هادئة إلى مراكز مجتمعية: تطور المكتبات العامة",
+ "contextAr": "يتناول هذا النص تاريخ المكتبات العامة وتحولها إلى مساحات اجتماعية، متبوعاً بثلاثة عشر سؤالاً: صح/خطأ/غير معطى، وإكمال الجمل، والاختيار من متعدد.",
+ "passage": "A For much of the eighteenth and early nineteenth centuries, libraries were exclusive institutions designed for private study rather than public interaction. In wealthy towns such as Oakhaven, book collections were generally owned by aristocratic societies or private subscription clubs. To gain entry, an individual had to pay a substantial annual fee, which naturally excluded agricultural labourers, factory workers, and even modest shopkeepers. Within these subscription rooms, strict codes of conduct were enforced to preserve an atmosphere of complete quiet. Readers sat at separate wooden desks, rarely speaking, while staff closely monitored visitors to ensure that no unauthorised discussions occurred. Books were locked behind heavy glass cabinets, and patrons were required to request specific titles from a clerk. Consequently, early libraries functioned primarily as silent vaults for preserving valuable literature, offering little opportunity for community gathering or shared debate.\n\nB A significant transformation began in the mid-nineteenth century with the rise of the municipal public library movement. Urban reformers argued that local councils had a duty to provide free educational resources to all residents, regardless of social class. When the industrial borough of Northfield opened its first free municipal library in 1854, civic leaders promoted it not only as an educational institution but also as an important social alternative to the public house. In crowded industrial cities, working-class men frequently spent their evenings in noisy taverns because their small homes lacked warmth and light. The new free libraries provided heated, brightly illuminated reading rooms where people could read daily newspapers, learn about current affairs, and meet their neighbours in a clean, respectable environment. Although talking was still discouraged in the main study halls, these municipal buildings represented the first time that citizens from various social backgrounds shared a common indoor space without paying an admission charge.\n\nC By the early twentieth century, the physical layout of libraries began to reflect a more welcoming, community-centred philosophy. A major catalyst for this development was the widespread adoption of open-access shelving, pioneered by municipal systems across Britain and North America. Previously, readers stood at a service counter and waited for a librarian to retrieve books from hidden storeys. Open access allowed visitors to walk directly among the bookcases, touch the volumes, and browse titles independently. This simple architectural shift profoundly altered the social dynamics of libraries. Readers began to bump into acquaintances in the aisles, exchange recommendations, and converse with library assistants about literature. Furthermore, newly constructed urban libraries routinely incorporated designated lecture halls in their basements, where evening debates, adult education classes, and historical societies could meet regularly.\n\nD During the decades following the Second World War, public libraries expanded their remit to attract groups that had previously felt overlooked, especially children and young families. In the 1960s and 1970s, many suburban branches introduced dedicated children's corners complete with colourful rugs, low tables, and cushions, replacing the intimidating atmosphere of dark wood and stone. Weekly story hours became standard practice, providing young parents with a regular opportunity to socialise while their children developed early literacy skills. At the same time, mobile library vans carried books, spoken-word recordings, and information leaflets into rural villages and isolated housing estates, ensuring that geography was not an obstacle to civic participation. Librarians increasingly saw themselves as community facilitators rather than mere custodians of printed volumes, intentionally designing programmes that encouraged residents to interact.\n\nE The rapid emergence of the internet in the late 1990s led many commentators to predict the inevitable demise of the physical library. Critics argued that digital search engines and electronic books would render municipal buildings obsolete, as citizens could access information from home computers. However, libraries responded to this technological shift by reinventing their public roles. Rather than emptying out, libraries experienced a surge in visitors seeking computer terminals and internet training. They became crucial lifelines for people who could not afford home broadband, effectively helping to bridge the growing digital divide. Libraries also introduced workshops for jobseekers, language conversation circles for recent immigrants, and creative spaces where people could collaborate on practical projects. The technology did not replace the institution; instead, it reinforced the library's status as an indispensable social centre.\n\nF Today, sociologists frequently refer to the modern public library as an ideal example of a 'third space'—a welcoming environment distinct from both home and work where people gather without financial obligation. Unlike commercial coffee shops or shopping centres, a visitor can sit in a library for hours without buying a beverage or feeling pressured to leave. Contemporary buildings deliberately balance quiet study zones with lively communal areas, often incorporating exhibition galleries and community kitchens. Despite ongoing challenges regarding council budgets and staffing reductions, public libraries continue to adapt to complex societal demands. They remain one of the few surviving civic institutions where people of every generation, ethnicity, and economic background can gather safely and freely.",
+ "questions": [
+  {
+   "id": "R-practice-4-q1",
+   "type": "tfng",
+   "prompt": "Subscription libraries in the eighteenth century were available to people of all income levels.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "تذكر الفقرة A أن الدخول تطلب دفع رسم سنوي كبير، مما أدى بطبيعة الحال إلى استبعاد العمال والحرفيين البسطاء، وبالتالي لم تكن متاحة لجميع مستويات الدخل."
+  },
+  {
+   "id": "R-practice-4-q2",
+   "type": "tfng",
+   "prompt": "Civic leaders in Northfield hoped the new free library would reduce time spent in taverns.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "توضح الفقرة B أن قادة المدينة روّجوا للمكتبة كبديل اجتماعي مهم للحانات (public house/taverns) التي اعتاد العمال قضاء أمسياتهم فيها."
+  },
+  {
+   "id": "R-practice-4-q3",
+   "type": "tfng",
+   "prompt": "The original Northfield library building cost more to maintain than local officials had estimated.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تتحدث الفقرة B عن افتتاح مكتبة نورثفيلد ومرافقها والهدف منها، لكن النص لا يذكر أي تفاصيل حول تكاليف صيانتها أو تقديرات المسؤولين لها."
+  },
+  {
+   "id": "R-practice-4-q4",
+   "type": "tfng",
+   "prompt": "Open-access shelving prevented visitors from interacting with one another.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "تذكر الفقرة C أن نظام الرفوف المفتوحة غيّر ديناميكية التواصل حيث بدأ الزوار يلتقون بالمعارف في الممرات ويتبادلون التوصيات، بدلاً من منع التفاعل."
+  },
+  {
+   "id": "R-practice-4-q5",
+   "type": "tfng",
+   "prompt": "Mobile library services were introduced primarily to transport school teachers to remote villages.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "توضح الفقرة D أن المكتبات المتنقلة أُنشئت لنقل الكتب والتسجيلات إلى القرى المعزولة للتغلب على العائق الجغرافي، وليس لنقل المعلمين."
+  },
+  {
+   "id": "R-practice-4-q6",
+   "type": "gap",
+   "prompt": "Many libraries built during the early twentieth century featured ____ in their lower levels for public gatherings.",
+   "answer": "lecture halls",
+   "acceptable": [
+    "lecture halls"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "جاء في الفقرة C أن المكتبات الحضرية المبنية حديثاً ضمّت بانتظام 'lecture halls' (قاعات محاضرات) في طوابقها السفلية (basements)."
+  },
+  {
+   "id": "R-practice-4-q7",
+   "type": "gap",
+   "prompt": "During the late twentieth century, librarians began to see themselves as ____ rather than simple custodians of print.",
+   "answer": "community facilitators",
+   "acceptable": [
+    "community facilitators"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة D نصاً: 'Librarians increasingly saw themselves as community facilitators rather than mere custodians of printed volumes'."
+  },
+  {
+   "id": "R-practice-4-q8",
+   "type": "gap",
+   "prompt": "Instead of disappearing, libraries provided computer terminals that helped bridge the ____.",
+   "answer": "digital divide",
+   "acceptable": [
+    "digital divide"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تبيّن الفقرة E أن أجهزة الحاسوب والإنترنت في المكتبات ساعدت بفعالية في تقليص 'digital divide' (الفجوة الرقمية)."
+  },
+  {
+   "id": "R-practice-4-q9",
+   "type": "gap",
+   "prompt": "Sociologists frequently describe modern public libraries as a ____ because they offer a neutral meeting place outside home and work.",
+   "answer": "third space",
+   "acceptable": [
+    "third space",
+    "'third space'"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة F في جملتها الأولى أن علماء الاجتماع يصفون المكتبة العامة الحديثة بأنها نموذج مثالي لـ 'third space'."
+  },
+  {
+   "id": "R-practice-4-q10",
+   "type": "mcq",
+   "prompt": "According to Paragraph B, what was a key benefit of municipal libraries for nineteenth-century workers?",
+   "choices": [
+    "They provided comfortable, free spaces away from crowded tenements and pubs.",
+    "They offered formal apprenticeships to help people find better employment.",
+    "They supplied free hot food and drinks to low-income families.",
+    "They allowed citizens to borrow rare historical manuscripts for home study."
+   ],
+   "answer": "They provided comfortable, free spaces away from crowded tenements and pubs.",
+   "explanationAr": "تشير الفقرة B إلى أن المكتبات وفّرت غرف قراءة دافئة ومضاءة جيداً ومجانية كبديل للحانات والمنازل الضيقة؛ ولم تقدم تدريباً مهنياً أو طعاماً أو إعارة لمخطوطات نادرة."
+  },
+  {
+   "id": "R-practice-4-q11",
+   "type": "mcq",
+   "prompt": "The introduction of open-access shelves altered the visitor experience because readers could...",
+   "choices": [
+    "browse books independently.",
+    "take books home without checking them out.",
+    "avoid speaking to any library staff.",
+    "purchase discounted novels."
+   ],
+   "answer": "browse books independently.",
+   "explanationAr": "توضح الفقرة C أن الرفوف المفتوحة أتاحت للزوار التجول بين الخزائن وتصفح العناوين بمفردهم ('browse titles independently') بدلاً من الانتظار عند مكتب الخدمة."
+  },
+  {
+   "id": "R-practice-4-q12",
+   "type": "mcq",
+   "prompt": "How did public libraries respond to the widespread growth of the internet?",
+   "choices": [
+    "By offering specialized technology and public services.",
+    "By closing smaller local branches to save operational costs.",
+    "By shifting their collections entirely to digital formats.",
+    "By charging fees for computer and broadband usage."
+   ],
+   "answer": "By offering specialized technology and public services.",
+   "explanationAr": "توضح الفقرة E أن المكتبات أضافت أجهزة حاسوب وورش عمل للباحثين عن عمل وحلقات لغات بدلاً من الإغلاق أو إلغاء الكتب الورقية تماماً."
+  },
+  {
+   "id": "R-practice-4-q13",
+   "type": "mcq",
+   "prompt": "What is the main message of the final paragraph regarding contemporary libraries?",
+   "choices": [
+    "They continue to serve as essential and inclusive civic spaces.",
+    "Their primary goal should remain silent academic research.",
+    "They are becoming too expensive for local councils to operate.",
+    "They must replace traditional books with commercial cafés."
+   ],
+   "answer": "They continue to serve as essential and inclusive civic spaces.",
+   "explanationAr": "تؤكد الفقرة F على أن المكتبات تظل من المؤسسات المدنية النادرة الشاملة للجميع التي يمكن للناس من شتى الأعمار والخلفيات التجمع فيها بأمان وحرية."
+  }
+ ],
+ "id": "R-practice-4",
+ "kind": "reading",
+ "set": "practice",
+ "part": 1,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

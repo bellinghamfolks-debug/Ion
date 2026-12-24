@@ -206,6 +206,14 @@ _bank_items = json.loads((APP / "Resources" / "Placement" / "placement_bank.json
 require(len(_bank_items) == manifest.get("placementQuestions"),
         f"PROJECT_MANIFEST placementQuestions={manifest.get('placementQuestions')} but the bank has {len(_bank_items)}")
 
+_ielts = _subprocess.run([sys.executable, str(ROOT / "Scripts" / "build_ielts_bank.py"), "--check"],
+                         capture_output=True, text=True)
+require(_ielts.returncode == 0, "IELTS bank is invalid or out of date:\n" + _ielts.stdout[-1500:])
+_ielts_bank = json.loads((APP / "Resources" / "IELTS" / "ielts_bank.json").read_text(encoding="utf-8"))
+_ielts_questions = sum(len(m["questions"]) for m in _ielts_bank["modules"])
+require(_ielts_questions == manifest.get("ieltsBankQuestions"),
+        f"PROJECT_MANIFEST ieltsBankQuestions={manifest.get('ieltsBankQuestions')} but the bank has {_ielts_questions}")
+
 if errors:
     print("EnglishNova release validation: FAILED\n")
     for item in errors:

@@ -1,0 +1,210 @@
+{
+ "title": "Custodians of the Past: The Ethics of Museum Restitution",
+ "titleAr": "حُرّاس الماضي: أخلاقيات استعادة المقتنيات المتحفية",
+ "contextAr": "يتناول هذا النص الأكاديمي النقاش الدائر بين الباحثين حول إعادة القطع الأثرية والممتلكات الثقافية من المتاحف العالمية إلى بلدانها الأصلية، ويليه أربعة عشر سؤالاً تشمل أسئلة نعم/لا/غير معطى، والاختيار من متعدد، ومطابقة آراء الباحثين، وإكمال الفراغات.",
+ "passage": "A Across the grand civic institutions of Europe and North America, millions of cultural artefacts are preserved behind temperature-controlled glass, far removed from the communities that originally fashioned them. During the nineteenth and early twentieth centuries, thousands of religious icons, royal regalia, and ceremonial implements were acquired under circumstances deeply entwined with colonial expansion, military coercion, or unequal trade. In recent decades, the ethical foundations of these collections have faced unprecedented scrutiny. Source nations increasingly demand the unconditional return of their dispossessed treasures, asserting that retention sustains historical injustices. Conversely, established Western repositories often invoke the ideal of the 'universal museum', arguing that encyclopaedic institutions serve humanity as a whole by juxtaposing disparate cultural accomplishments under a single roof. This fierce intellectual deadlock has compelled historians, legal theorists, and curators to reconsider who genuinely possesses the moral right to safeguard humanity's material memory.\n\nB Advocates of comprehensive restitution maintain that the continuous exhibition of illicitly acquired artefacts constitutes ongoing harm rather than benign custodianship. Professor Miriam Al-Khatib, an anthropologist who has extensively documented displaced ancestral relics, insists that viewing historic artefacts solely through an aesthetic lens misrepresents their primary purpose. In many indigenous and post-colonial societies, such objects are not inert artistic masterworks designed for detached appraisal; they embody living spiritual lineage, communal identity, and ritual obligations. According to Al-Khatib, detaining these sacred implements thousands of kilometres away from their sacred landscapes effectively immobilises cultural continuity. She contends that genuine post-colonial reconciliation remains impossible as long as metropolitan institutions treat stolen heritage as permanent intellectual capital, denying indigenous custodians the agency to practice their own traditions.\n\nC The debate is further complicated by intricate legal frameworks that frequently shield major institutions from external claims. Dr Aris Thorne, an international cultural property lawyer, notes that foundational agreements such as the 1970 UNESCO Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property generally lack retroactive force. Consequently, items seized prior to the treaty's ratification fall outside its statutory remit, leaving claimants reliant on non-binding ethical appeals. Furthermore, numerous Western museums operate under national legislative charters that explicitly prohibit trustees from 'deaccessioning' or alienating items from their permanent inventories. Thorne points out that while individual curators may harbour personal sympathy towards foreign delegations, domestic statutes frequently render unilateral repatriation legally impossible without statutory reform by national parliaments.\n\nD In contrast, proponents of retention argue that the dismemberment of major collections would impoverish global scholarship and public education. Dr Julian Vane, a prominent defender of encyclopaedic museums, asserts that cultural heritage transcends modern political borders. In Vane's estimation, displaying artefacts from ancient Mesopotamia, sub-Saharan Africa, and the Mediterranean within a unified physical space facilitates cross-cultural synthesis, fostering universal empathy among millions of international visitors who might never otherwise encounter these traditions. Moreover, defenders of the status quo regularly highlight the exceptional technical expertise, stable funding, and conservation apparatus available in metropolitan hubs, warning that fragile antiquities could face deterioration or looting if relocated to territories afflicted by civil strife or administrative neglect.\n\nE Nevertheless, the paternalistic tone underlying this preservationist argument has attracted sharp rebuke from critics. The assertion that non-Western countries lack the competence or infrastructure to house their own heritage is increasingly contradicted by modern reality. Striking examples, such as the newly constructed regional heritage centres across West Africa and Latin America, demonstrate that state-of-the-art conservation technology is no longer the exclusive preserve of wealthy Western capitals. To suggest that sovereign nations must prove their curatorial fitness to foreign institutions before their rightful property is restored represents an unpalatable continuation of colonial hierarchy. The risk of conflict or administrative failure is real, yet Western museums themselves have hardly been immune to structural mismanagement, theft, or wartime bombardment across the twentieth century.\n\nF Seeking a path beyond intractable confrontation, some theorists champion alternative models based on collaborative custodianship. Dr Elena Rostova, a specialist in collaborative museology, advocates for structured bilateral loans, rotating international exhibitions, and the joint curation of contested collections. Rostova argues that absolute concepts of property ownership are inherently flawed when applied to cultural patrimony, which should instead be understood through frameworks of shared stewardship. By creating reciprocal research programmes and co-authored exhibition narratives, museums and claimant communities can dismantle historical hierarchies without entirely depleting metropolitan institutions. However, radical activists dismiss such compromises as disingenuous delaying tactics designed by entrenched institutions to postpone the inevitable surrender of illicit gains while maintaining de facto control.\n\nG Ultimately, the escalating momentum towards restitution suggests that the era of museum exceptionalism is drawing to an irrevocable close. A blanket policy of immediate, indiscriminate repatriation is both administratively unfeasible and conceptually reductive, given the varied circumstances under which individual collections were accumulated. Yet, the persistent refusal of institutions to acknowledge the tainted provenance of their most celebrated exhibits is increasingly indefensible in an interconnected world. The legitimacy of tomorrow's museums will not be measured by the vastness of their permanent holdings, but by their willingness to cede proprietary dominance in favour of reparative dialogue and equitable partnership.",
+ "questions": [
+  {
+   "id": "R-practice-6-q1",
+   "type": "ynng",
+   "prompt": "Major international treaties provide sufficient legal authority to enforce the return of artefacts seized during the nineteenth century.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "تتعارض العبارة مع الفقرة C التي توضح أن المعاهدات الدولية مثل اتفاقية اليونسكو لعام 1970 تفتقر إلى الأثر الرجعي (lack retroactive force)، وبالتالي فإن القطع التي نُهبت قبل إقرارها لا تخضع لأحكامها القانونية الملزمة."
+  },
+  {
+   "id": "R-practice-6-q2",
+   "type": "ynng",
+   "prompt": "The claim that developing nations cannot safeguard their antiquities is contradicted by contemporary developments.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Yes",
+   "explanationAr": "تتطابق العبارة مع رأي الكاتب في الفقرة E، حيث يؤكد أن الادعاء بأن الدول غير الغربية تفتقر للبنية التحتية لحماية تراثها تدحضه الوقائع المعاصرة بفضل مراكز التراث الإقليمية الحديثة."
+  },
+  {
+   "id": "R-practice-6-q3",
+   "type": "ynng",
+   "prompt": "Western institutions have suffered greater losses from wartime destruction than museums in claimant nations.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "يذكر الكاتب في نهاية الفقرة E أن المتاحف الغربية نفسها لم تسلم من القصف أو السرقة خلال القرن العشرين، لكنه لم يقارن حجم الخسائر بما تكبدته متاحف الدول المطالبة بآثارها."
+  },
+  {
+   "id": "R-practice-6-q4",
+   "type": "ynng",
+   "prompt": "All cultural activists endorse bilateral loan agreements as a satisfactory solution to repatriation disputes.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "تتعارض العبارة مع الفقرة F، التي تذكر أن النشطاء الراديكاليين يرفضون هذه الحلول الوسطية ويعتبرونها أساليب مماطلة غير صادقة تهدف إلى تأخير تسليم المقتنيات."
+  },
+  {
+   "id": "R-practice-6-q5",
+   "type": "ynng",
+   "prompt": "Institutions must immediately repatriate all foreign collections regardless of how they were originally acquired.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "تتعارض العبارة مع رأي الكاتب في الفقرة G، حيث يرى أن سياسة شاملة للإعادة الفورية العشوائية لجميع المقتنيات غير عملية من الناحية الإدارية وتبسيطية نظراً لتباين ظروف جمع القطع."
+  },
+  {
+   "id": "R-practice-6-q6",
+   "type": "mcq",
+   "prompt": "According to Paragraph A, what is the core rationale of the 'universal museum'?",
+   "choices": [
+    "To compensate source communities through financial contributions and joint tourism.",
+    "To return contested religious relics while preserving secular items.",
+    "To enlighten humanity by displaying diverse cultural achievements alongside one another.",
+    "To replicate ancient architectural environments for educational research."
+   ],
+   "answer": "To enlighten humanity by displaying diverse cultural achievements alongside one another.",
+   "explanationAr": "توضح الفقرة A أن المفهوم يرتكز على خدمة البشرية جمعاء من خلال وضع الإنجازات الثقافية المتباينة جنباً إلى جنب تحت سقف واحد (juxtaposing disparate cultural accomplishments under a single roof)، وليس تقديم تعويضات مالية أو استنساخ بيئات معمارية."
+  },
+  {
+   "id": "R-practice-6-q7",
+   "type": "mcq",
+   "prompt": "In Paragraph C, what prevents some museum officials from repatriating artefacts even when they wish to do so?",
+   "choices": [
+    "Binding domestic legislation that restricts the removal of objects from collections.",
+    "A lack of documentary evidence identifying the true descendants of original owners.",
+    "Opposition from foreign delegations refusing to accept shared custody.",
+    "The high logistical expenses associated with transporting fragile antiquities overseas."
+   ],
+   "answer": "Binding domestic legislation that restricts the removal of objects from collections.",
+   "explanationAr": "تشير الفقرة C إلى أن القوانين المحلية تمنع الأمناء صراحةً من التخلي عن المقتنيات أو إخراجها من السجلات الدائمة (prohibit trustees from 'deaccessioning') دون تدخل من البرلمانات الوطنية."
+  },
+  {
+   "id": "R-practice-6-q8",
+   "type": "mcq",
+   "prompt": "What does the writer criticise regarding preservationist arguments in Paragraph E?",
+   "choices": [
+    "The assumption that all historical collections require identical climatic conditions.",
+    "The patronising belief that sovereign nations must prove their technical competence to reclaim their heritage.",
+    "The refusal of contemporary museums to share advanced chemical treatments with foreign scholars.",
+    "The excessive costs incurred by modern institutions when constructing overseas facilities."
+   ],
+   "answer": "The patronising belief that sovereign nations must prove their technical competence to reclaim their heritage.",
+   "explanationAr": "ينتقد الكاتب في الفقرة E النبرة الاستعلائية التي تفترض وجوب إثبات الدول المستقلة كفاءتها المتحفية للمؤسسات الأجنبية قبل استرداد ممتلكاتها المشروعة، واصفاً ذلك بأنه امتداد للفكر الاستعماري."
+  },
+  {
+   "id": "R-practice-6-q9",
+   "type": "mcq",
+   "prompt": "According to the concluding paragraph, how will the standing of future museums be judged?",
+   "choices": [
+    "By the sheer volume and diversity of objects acquired for their permanent collections.",
+    "By their implementation of digital technologies to showcase fragile antiquities.",
+    "By their readiness to abandon unilateral ownership in favour of collaborative relationships.",
+    "By their ability to generate independent revenue through travelling international exhibitions."
+   ],
+   "answer": "By their readiness to abandon unilateral ownership in favour of collaborative relationships.",
+   "explanationAr": "تؤكد الفقرة G أن شرعية متاحف المستقبل لن تُقاس بضخامة مقتنياتها الدائمة، بل باستعدادها للتخلي عن الهيمنة الاحتكارية لصالح الحوار التعويضي والشراكة العادلة (ceding proprietary dominance in favour of reparative dialogue and equitable partnership)."
+  },
+  {
+   "id": "R-practice-6-q10",
+   "type": "match",
+   "prompt": "Displaying diverse artefacts together encourages global understanding among international visitors.",
+   "choices": [
+    "Professor Miriam Al-Khatib",
+    "Dr Aris Thorne",
+    "Dr Julian Vane",
+    "Dr Elena Rostova"
+   ],
+   "answer": "Dr Julian Vane",
+   "explanationAr": "يؤكد الدكتور جوليان فين في الفقرة D أن عرض القطع القادمة من حضارات مختلفة في مساحة موحدة يسهل التفاعل الثقافي ويعزز التعاطف الإنساني العالمي بين ملايين الزوار."
+  },
+  {
+   "id": "R-practice-6-q11",
+   "type": "match",
+   "prompt": "Isolating ritual items in distant galleries disrupts the ongoing cultural life of indigenous groups.",
+   "choices": [
+    "Professor Miriam Al-Khatib",
+    "Dr Aris Thorne",
+    "Dr Julian Vane",
+    "Dr Elena Rostova"
+   ],
+   "answer": "Professor Miriam Al-Khatib",
+   "explanationAr": "توضح البروفيسورة مريم الخطيب في الفقرة B أن احتجاز هذه الأدوات الطقسية بعيداً عن أراضيها الأصلية يعطل استمرارية الممارسات الثقافية والروحية للشعوب الأصلية."
+  },
+  {
+   "id": "R-practice-6-q12",
+   "type": "match",
+   "prompt": "Cultural patrimony should be managed through shared guardianship rather than strict property ownership.",
+   "choices": [
+    "Professor Miriam Al-Khatib",
+    "Dr Aris Thorne",
+    "Dr Julian Vane",
+    "Dr Elena Rostova"
+   ],
+   "answer": "Dr Elena Rostova",
+   "explanationAr": "تدعو الدكتورة إيلينا روستوفا في الفقرة F إلى تجاوز مفاهيم الملكية المطلقة وتبني نموذج الوصاية المشتركة (shared stewardship) والإعارة المتبادلة بين المتاحف والمجتمعات صاحبة الحق."
+  },
+  {
+   "id": "R-practice-6-q13",
+   "type": "gap",
+   "prompt": "According to Dr Aris Thorne, international conventions generally lack ____, meaning they cannot resolve claims regarding older historical acquisitions.",
+   "choices": [],
+   "answer": "retroactive force",
+   "acceptable": [
+    "retroactive force"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "وردت العبارة حرفياً في الفقرة C: 'generally lack retroactive force'، حيث يوضح ثورن أن هذه الاتفاقيات لا تنطبق بأثر رجعي على المقتنيات السابقة لتاريخ توقيعها."
+  },
+  {
+   "id": "R-practice-6-q14",
+   "type": "gap",
+   "prompt": "Some museologists recommend managing disputed cultural assets within an operational system of ____ instead of permanent ownership.",
+   "choices": [],
+   "answer": "shared stewardship",
+   "acceptable": [
+    "shared stewardship",
+    "collaborative custodianship"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة F بوضوح أن التراث الثقافي يجب أن يُفهم ويُدار من خلال أطر 'shared stewardship' (الوصاية المشتركة) أو 'collaborative custodianship' بديلاً عن الملكية المطلقة."
+  }
+ ],
+ "id": "R-practice-6",
+ "kind": "reading",
+ "set": "practice",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 2,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "R-practice-6-q8",
+    "verdict": "rewrite",
+    "reason": "Changed 'retain' to 'reclaim' in the correct choice to accurately reflect the text's mention of property being 'restored'."
+   },
+   {
+    "id": "R-practice-6-q14",
+    "verdict": "rewrite",
+    "reason": "Added 'collaborative custodianship' to the acceptable answers array, as it is also a two-word phrase from the text that perfectly fits the gap."
+   }
+  ]
+ }
+}

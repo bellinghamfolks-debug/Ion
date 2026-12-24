@@ -46,6 +46,9 @@ targets:
       - path: EnglishNova/Resources/Placement
         type: folder
         buildPhase: resources
+      - path: EnglishNova/Resources/IELTS
+        type: folder
+        buildPhase: resources
       - path: EnglishNova/Localization
         buildPhase: resources
     settings:

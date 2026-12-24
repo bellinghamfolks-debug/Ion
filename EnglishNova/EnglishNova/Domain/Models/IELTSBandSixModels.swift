@@ -270,7 +270,7 @@ struct IELTSObjectiveModule: Identifiable, Hashable {
     let questions: [IELTSQuestion]
     /// "practice", or the mock test it belongs to ("mock1", "mock2"). Mock material is never used in practice,
     /// so a mock result is not inflated by questions the learner has already seen.
-    var set: String = "practice"
+    var group: String = "practice"
     /// Part of the test (Listening 1–4, Reading passage 1–3).
     var part: Int = 1
     var title: String = ""
@@ -278,7 +278,7 @@ struct IELTSObjectiveModule: Identifiable, Hashable {
     /// Listening only: the recording as speaker turns, each with its own voice.
     var lines: [IELTSSpokenLine] = []
 
-    var isMock: Bool { set.hasPrefix("mock") }
+    var isMock: Bool { group.hasPrefix("mock") }
 
     /// Spoken lines for playback. Older material stored one transcript: it is split into
     /// "Speaker: text" turns (or sentences for a talk) and given a voice per speaker.

@@ -241,11 +241,11 @@ enum IELTSObjectiveLibrary {
 
     /// The complete mock tests available for a section ("mock1", "mock2", …), in order.
     static func mockTests(for section: IELTSSection) -> [String] {
-        Array(Set(bank.filter { $0.section == section && $0.isMock }.map(\.set))).sorted()
+        Array(Set(bank.filter { $0.section == section && $0.isMock }.map(\.group))).sorted()
     }
 
     static func mockModules(for section: IELTSSection, test: String) -> [IELTSObjectiveModule] {
-        bank.filter { $0.section == section && $0.set == test }.sorted { $0.part < $1.part }
+        bank.filter { $0.section == section && $0.group == test }.sorted { $0.part < $1.part }
     }
 
     // MARK: - Bundled bank
@@ -309,7 +309,7 @@ enum IELTSObjectiveLibrary {
             var module = IELTSObjectiveModule(id: item.id, section: item.section, titleAr: item.titleAr,
                                               contextAr: item.contextAr, sourceText: item.sourceText,
                                               recommendedMinutes: item.recommendedMinutes, questions: item.questions)
-            module.set = item.set
+            module.group = item.set
             module.part = item.part
             module.title = item.title
             module.instructionsAr = item.instructionsAr ?? ""

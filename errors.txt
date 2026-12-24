@@ -1,0 +1,2 @@
+/Users/runner/work/Ion/Ion/EnglishNova/EnglishNova/Domain/Models/IELTSBandSixModels.swift:281:27: error: expected '{' to start setter definition
+/Users/runner/work/Ion/Ion/EnglishNova/EnglishNova/Domain/Models/IELTSBandSixModels.swift:281:27: error: Expected '{' to start setter definition

@@ -1,0 +1,209 @@
+{
+ "title": "The Vertical Harvest: Agriculture Reaches New Heights",
+ "titleAr": "الحصاد الرأسي: الزراعة تبلغ آفاقاً جديدة",
+ "contextAr": "يتناول هذا النص صعود الزراعة الرأسية في المدن المكتظة، وتتبعه 13 سؤالاً تتنوع بين مطابقة العناوين، والاختيار من متعدد، وإكمال ملخص بكلمة واحدة.",
+ "passage": "A By the middle of the twenty-first century, more than two-thirds of humanity is expected to dwell in urban areas. This unprecedented drift towards mega-cities has placed intolerable strains on rural agricultural belts, which are already grappling with degraded topsoil, severe droughts, and erratic weather patterns triggered by climate breakdown. Furthermore, conventional farming relies on elaborate distribution networks, meaning that fresh produce often journeys thousands of kilometres before reaching a consumer's plate. This logistical chain not only generates substantial greenhouse gas emissions but also results in the degradation of vital nutrients during transit. In response to these converging crises, agricultural engineers and urban planners have turned their attention upwards, championing vertical farming—the practice of cultivating crops in vertically stacked layers inside city structures—as a viable model to feed dense populations sustainably.\n\nB Unlike traditional open-field farming, which remains vulnerable to seasonal rhythms and sudden meteorological hazards, vertical farming relies on controlled-environment agriculture (CEA). Inside converted urban warehouses, decommissioned factories, or custom-built towers, every environmental parameter is regulated with scientific precision. Soil is almost entirely absent; instead, growers utilise hydroponic systems, where plant roots are submerged in mineral-rich liquid solutions, or aeroponics, in which roots dangle in the air and are intermittently misted with nutrients. Sunlight is replaced by sophisticated light-emitting diode (LED) arrays tailored to emit specific wavelengths of red and blue light that optimise photosynthesis. Sensors continuously monitor humidity, ambient temperature, and carbon dioxide levels, allowing automated control units to make micro-adjustments that accelerate plant growth rates well beyond what nature normally permits.\n\nC The ecological advantages of this inward-looking methodology are considerable. Traditional agriculture accounts for approximately seventy percent of global freshwater withdrawals, much of which is squandered through evaporation or surface run-off. In contrast, modern vertical farms operate closed-loop recycling mechanisms that capture transpiration from plants, condense the moisture from the air, and recirculate it through the irrigation system. Consequently, these installations use up to ninety-five percent less water than conventional outdoor farms. Moreover, because the crops are housed within biosecure, sealed environments, the threat of agricultural pests is virtually eliminated. This negates any requirement for synthetic chemical pesticides or herbicides, preventing hazardous agricultural runoff from polluting local rivers and aquifers. By producing food within urban centres, the concept of food miles is drastically diminished, removing the heavy carbon footprint linked to long-distance refrigeration and freight haulage.\n\nD Nevertheless, the transition from experimental novelty to mainstream urban infrastructure is hampered by significant financial and practical obstacles. Establishing a commercial vertical farm entails staggering upfront capital expenditure. Purchasing land or leasing commercial real estate in bustling metropolitan centres commands exorbitant prices, while outfitting facilities with industrial-grade sensors, automated racking, and specialised lighting systems requires millions of pounds in early investment. Operational costs pose an equally daunting barrier. Although LED technology has become markedly more efficient, the continuous reliance on artificial illumination and intensive climate-control apparatus consumes colossal quantities of electricity. A study by the urban research group Agravita revealed that energy expenditures could account for more than forty percent of a facility's ongoing operational budget. When electricity grids experience tariff spikes or rely heavily on fossil fuels, both the commercial viability and the green credentials of these enterprises come under severe scrutiny.\n\nE Despite these financial challenges, proponents point to the profound societal and nutritional dividends vertical agriculture can deliver. Because production occurs indoors, harvests remain immune to unseasonal frosts, heatwaves, or torrential downpours, offering municipalities an unprecedented level of food security. Fresh greens harvested at an urban facility can reach neighbourhood markets within hours rather than days, preserving delicate vitamins and volatile flavour compounds that typically spoil during conventional storage. A notable pilot project initiated in the city of New Oakhaven by agricultural scientist Dr Elena Vance demonstrated that converting an abandoned tram depot into a communal vertical farm not only supplied twenty local schools with fresh salads but also revitalised a neglected neighbourhood. The facility provided technical training and skilled employment for local residents, proving that urban farming can serve as an engine of social regeneration alongside its dietary contributions.\n\nF Looking ahead, the ultimate success of vertical farming hinges on technological convergence and diversification. Currently, the vast majority of commercial ventures are restricted to high-margin, fast-growing crops with high water content, particularly leafy greens, culinary herbs, and microgreens. Cultivating calorie-dense staple crops such as wheat, maize, or potatoes remains economically unfeasible under artificial lights due to their prolonged growth cycles and massive biomass. However, emerging collaborations with renewable energy providers are beginning to alleviate operational burdens, as facilities increasingly pair with rooftop photovoltaic panels and district geothermal networks. Simultaneously, advances in artificial intelligence are fine-tuning autonomous harvesting robots and predictive health algorithms. As these technologies mature, vertical farms may soon move beyond salad greens, transforming dense urban landscapes into resilient, self-sufficient food ecosystems.",
+ "questions": [
+  {
+   "id": "R-mock2-p2-q1",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph B.",
+   "choices": [
+    "Resolving issues through collaborative energy and crop innovations",
+    "A controlled technological method for soil-free cultivation",
+    "The impact of extreme weather on traditional farmland",
+    "Substantial environmental and resource-saving benefits",
+    "Economic hurdles and high energy demands",
+    "Nutritional gains and broader community advantages",
+    "The historical decline of rural agricultural labour"
+   ],
+   "answer": "A controlled technological method for soil-free cultivation",
+   "explanationAr": "توضح الفقرة B كيفية عمل الزراعة الرأسية من خلال بيئة محكومة، والزراعة المائية والهوائية بدون تربة واستخدام إضاءة LED والحساسات. الخيار المتعلق بالطقس السيئ يخص خلفية الفقرة A فقط."
+  },
+  {
+   "id": "R-mock2-p2-q2",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph C.",
+   "choices": [
+    "Resolving issues through collaborative energy and crop innovations",
+    "A controlled technological method for soil-free cultivation",
+    "The impact of extreme weather on traditional farmland",
+    "Substantial environmental and resource-saving benefits",
+    "Economic hurdles and high energy demands",
+    "Nutritional gains and broader community advantages",
+    "The historical decline of rural agricultural labour"
+   ],
+   "answer": "Substantial environmental and resource-saving benefits",
+   "explanationAr": "تركز الفقرة C بالكامل على الفوائد البيئية، مثل توفير 95% من المياه، والتخلي عن المبيدات الحشرية، وتقليل الانبعاثات الكربونية الناجمة عن النقل لمسافات طويلة."
+  },
+  {
+   "id": "R-mock2-p2-q3",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph D.",
+   "choices": [
+    "Resolving issues through collaborative energy and crop innovations",
+    "A controlled technological method for soil-free cultivation",
+    "The impact of extreme weather on traditional farmland",
+    "Substantial environmental and resource-saving benefits",
+    "Economic hurdles and high energy demands",
+    "Nutritional gains and broader community advantages",
+    "The historical decline of rural agricultural labour"
+   ],
+   "answer": "Economic hurdles and high energy demands",
+   "explanationAr": "تناقش الفقرة D العقبات المالية كالتكاليف الرأسمالية المرتفعة وتكلفة العقارات، واستهلاك الكهرباء الضخم الذي يمثل أكثر من 40% من الميزانية التشغيلية."
+  },
+  {
+   "id": "R-mock2-p2-q4",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph E.",
+   "choices": [
+    "Resolving issues through collaborative energy and crop innovations",
+    "A controlled technological method for soil-free cultivation",
+    "The impact of extreme weather on traditional farmland",
+    "Substantial environmental and resource-saving benefits",
+    "Economic hurdles and high energy demands",
+    "Nutritional gains and broader community advantages",
+    "The historical decline of rural agricultural labour"
+   ],
+   "answer": "Nutritional gains and broader community advantages",
+   "explanationAr": "تتناول الفقرة E القيمة الغذائية وسرعة وصول الخضار الطازجة، وتستعرض مشروع الدكتورة فانس الذي دعم المدارس ووفر التدريب والوظائف لسكان الحي."
+  },
+  {
+   "id": "R-mock2-p2-q5",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph F.",
+   "choices": [
+    "Resolving issues through collaborative energy and crop innovations",
+    "A controlled technological method for soil-free cultivation",
+    "The impact of extreme weather on traditional farmland",
+    "Substantial environmental and resource-saving benefits",
+    "Economic hurdles and high energy demands",
+    "Nutritional gains and broader community advantages",
+    "The historical decline of rural agricultural labour"
+   ],
+   "answer": "Resolving issues through collaborative energy and crop innovations",
+   "explanationAr": "تبحث الفقرة F في النظرة المستقبلية عبر الشراكة مع الطاقة المتجددة (الألواح الشمسية والطاقة الحرارية) ومحاولات التوسع لزراعة محاصيل جديدة غير الخضار الورقية بمساعدة الذكاء الاصطناعي."
+  },
+  {
+   "id": "R-mock2-p2-q6",
+   "type": "mcq",
+   "prompt": "According to Paragraph A, what is one major reason vertical farming has been advocated?",
+   "choices": [
+    "It resolves the problems associated with transporting produce over long distances.",
+    "It eliminates the need for any logistical distribution within modern cities.",
+    "It encourages city residents to relocate to rural agricultural belts.",
+    "It requires far less capital investment than conventional outdoor farming."
+   ],
+   "answer": "It resolves the problems associated with transporting produce over long distances.",
+   "explanationAr": "تذكر الفقرة A أن الزراعة التقليدية تعتمد على شبكات توزيع تسافر لآلاف الكيلومترات مما يسبب انبعاثات وتلفاً للعناصر الغذائية، وجاءت الزراعة الرأسية كحل لذلك. لم يذكر النص أنها تشجع الناس على الانتقال للريف أو أنها أقل تكلفة مالياً."
+  },
+  {
+   "id": "R-mock2-p2-q7",
+   "type": "mcq",
+   "prompt": "In the aeroponic system described in Paragraph B, how do plants absorb nourishment?",
+   "choices": [
+    "Their roots are permanently submerged in still liquid tanks.",
+    "Their roots hang freely in the air and are periodically sprayed.",
+    "They draw minerals from synthetic, soil-like chemical pads.",
+    "They absorb nutrients directly from specialised LED light beams."
+   ],
+   "answer": "Their roots hang freely in the air and are periodically sprayed.",
+   "explanationAr": "تبين الفقرة B أن نظام الأيروبونيكس (aeroponics) يجعل الجذور تتدلى في الهواء وتُرش برذاذ المغذيات على فترات ('roots dangle in the air and are intermittently misted'). غمر الجذور يخص الهيدروبونيكس وليس الأيروبونيكس."
+  },
+  {
+   "id": "R-mock2-p2-q8",
+   "type": "mcq",
+   "prompt": "Paragraph C states that vertical farms reduce water consumption primarily by:",
+   "choices": [
+    "drawing subterranean water directly from natural aquifers.",
+    "capturing and recycling moisture emitted by the plants.",
+    "relying solely on unfiltered rainwater gathered from rooftops.",
+    "adding chemical solutions that prevent water from evaporating."
+   ],
+   "answer": "capturing and recycling moisture emitted by the plants.",
+   "explanationAr": "توضح الفقرة C أن المزارع الرأسية تستخدم نظام تدوير مغلق يحتجز النتح (transpiration) ويكثف الرطوبة من الهواء ليعيد استخدامها في الري. الخيارات الأخرى غير صحيحة ولم يذكر الاعتماد على مياه الأمطار أو المواد الكيميائية المضادة للتبخر."
+  },
+  {
+   "id": "R-mock2-p2-q9",
+   "type": "mcq",
+   "prompt": "According to the research cited in Paragraph D, a major threat to vertical farms' profitability is:",
+   "choices": [
+    "the public perception that indoor food is artificial and unhealthy.",
+    "the heavy electricity costs required for illumination and climate control.",
+    "strict municipal regulations prohibiting agricultural buildings downtown.",
+    "the rapid mechanical breakdown of automated sensor systems."
+   ],
+   "answer": "the heavy electricity costs required for illumination and climate control.",
+   "explanationAr": "تشير دراسة مؤسسة Agravita في الفقرة D إلى أن نفقات الطاقة تمثل أكثر من 40% من الميزانية التشغيلية المستمرة بسبب الإضاءة والتحكم في المناخ، مما يهدد الجدوى التجارية."
+  },
+  {
+   "id": "R-mock2-p2-q10",
+   "type": "gap",
+   "prompt": "A scheme in New Oakhaven repurposed an unused tram ____ into a community-based growing centre.",
+   "choices": [],
+   "answer": "depot",
+   "acceptable": [
+    "depot"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ورد في الفقرة E: 'converting an abandoned tram depot into a communal vertical farm'."
+  },
+  {
+   "id": "R-mock2-p2-q11",
+   "type": "gap",
+   "prompt": "Alongside fresh food for schools, the project created skilled ____ for people in the surrounding area.",
+   "choices": [],
+   "answer": "employment",
+   "acceptable": [
+    "employment"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "جاء في الفقرة E: 'The facility provided technical training and skilled employment for local residents'."
+  },
+  {
+   "id": "R-mock2-p2-q12",
+   "type": "gap",
+   "prompt": "Most vertical farms currently avoid growing calorie-dense ____ crops because of their extended growth cycles.",
+   "choices": [],
+   "answer": "staple",
+   "acceptable": [
+    "staple"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ورد في الفقرة F: 'Cultivating calorie-dense staple crops such as wheat, maize, or potatoes remains economically unfeasible'."
+  },
+  {
+   "id": "R-mock2-p2-q13",
+   "type": "gap",
+   "prompt": "To decrease power expenses, installations are beginning to combine their operations with rooftop ____ panels.",
+   "choices": [],
+   "answer": "photovoltaic",
+   "acceptable": [
+    "photovoltaic"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "تنص الفقرة F على: 'as facilities increasingly pair with rooftop photovoltaic panels and district geothermal networks'."
+  }
+ ],
+ "id": "R-mock2-p2",
+ "kind": "reading",
+ "set": "mock2",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "R-mock2-p2-q12",
+    "verdict": "rewrite",
+    "reason": "Added 'calorie-dense' to the prompt to eliminate it as a valid alternative answer, ensuring 'staple' is the only correct one-word fit."
+   }
+  ]
+ }
+}

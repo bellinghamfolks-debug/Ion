@@ -1,0 +1,361 @@
+{
+ "title": "Enquiry About Student Accommodation",
+ "titleAr": "استفسار حول سكن طلابي",
+ "contextAr": "محادثة هاتفية بين موظف في وكالة تأجير عقارات وطالبة تبحث عن شقة للإيجار بالقرب من الجامعة.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بناءً على المحادثة التي تستمع إليها. بالنسبة لأسئلة إكمال الفراغات، اكتب كلمة واحدة و/أو رقماً واحداً فقط لكل إجابة.",
+ "lines": [
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Good morning, Meridian Lettings. My name is David. How can I help you today?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Hello David. I'm starting a postgraduate course at the university next term, and I'm looking to rent a one-bedroom flat nearby."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Congratulations on your course! I can certainly help with that. Could I take your full name first, please?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Sure, it's Rachel Harrick."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Could you spell your surname for me, Rachel?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Yes, of course. It's H-A-double R-I-C-K."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Thank you, Rachel. And do you have a phone number where we can reach you?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Yes, it's 07700 900342."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Got that. Now, when are you looking to move in? Term starts in early October, doesn't it?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "That's right. My classes begin on the first of October, but I'll be staying with a friend for the first two weeks."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I originally hoped to move on the twelfth, but my friend's lease ends on the fifteenth, so the fifteenth of October would be perfect."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Fifteenth of October, noted. And what sort of budget do you have in mind for monthly rent?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Well, ideally I'd like to spend around six hundred pounds, but I know rents near campus have risen."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I've reviewed my savings, and my absolute upper limit is six hundred and eighty pounds a month."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "That should give us a few good options. Some luxury apartments go for over seven hundred and twenty, but we have plenty under seven hundred."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Do you have a preferred location around the campus?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Well, my brother suggested looking near the central park because it's quiet, and some friends told me to look near the main train station."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "However, my lab is based at the medical school, so being close to that building is really my top priority."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Understood. Proximity to the hospital and medical faculty is always convenient. Any specific features you need inside the property?"
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I cook a lot, but I don't need a huge kitchen. What I really must have is a separate study, as I'll be writing my thesis from home."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I don't want my desk in the bedroom or the living room if possible."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Right, a dedicated workspace. Let me search our current listings. Ah, here's one: Claremont Court."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "It's a one-bedroom apartment just five minutes from the medical building. It's listed at six hundred and fifty pounds per month."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Oh, that sounds promising! What's included in the rent?"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Water and heating are separate, but it includes high-speed internet, which usually costs about forty pounds a month."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "There's also underground parking available, but that requires an extra fee, and unfortunately there's no gym on-site."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Free internet is brilliant for my research! Do you have any other properties in case I want to compare?"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Yes, we have another flat that just came on the market this morning on Linden Street."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "How do you spell that street name?"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "That's L-I-N-D-E-N. It's slightly larger, with a bright work area, and it's priced at six hundred and seventy pounds."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I'd definitely like to view both of them if possible. What is the procedure if I decide to take one?"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Well, normally the security deposit is five hundred pounds, payable before moving in."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "However, to take the flat off the market after your viewing, you just pay a holding deposit of one hundred and forty pounds."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "That's very reasonable. Could we schedule a viewing for this week? I'm free on Thursday or Friday afternoon."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Let me check my calendar. Thursday is fully booked, unfortunately. On Friday afternoon, I have an internal staff meeting until four."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "I see. And after four?"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Well, the current tenant works night shifts, so she's sleeping then. But Friday morning at ten is completely open for me."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Friday morning at ten works fine! I don't have my seminar until midday."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Splendid. I'll book you in for Friday at ten o'clock at our office, and we'll walk over together."
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "Just remember to bring your passport with you so we can verify your identity before showing you around."
+  },
+  {
+   "speaker": "Rachel",
+   "voice": "us-female",
+   "text": "Will do. Thanks so much for your help, David. See you on Friday!"
+  },
+  {
+   "speaker": "David",
+   "voice": "uk-male",
+   "text": "You're welcome, Rachel. Have a great day!"
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-2-p1-q1",
+   "type": "gap",
+   "prompt": "Customer's surname: ____",
+   "answer": "Harrick",
+   "acceptable": [
+    "Harrick",
+    "HARRICK"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "تهجت المتصلة اسمها بوضوح: H-A-double R-I-C-K."
+  },
+  {
+   "id": "L-practice-2-p1-q2",
+   "type": "gap",
+   "prompt": "Preferred move-in date: ____",
+   "answer": "15th October",
+   "acceptable": [
+    "15th October",
+    "15 October",
+    "October 15",
+    "October 15th"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكرت في البداية أنها كانت تأمل في الانتقال يوم 12، لكنها عدلت ذلك لأن عقد صديقتها ينتهي يوم 15 أكتوبر، وهو التاريخ النهائي المناسب لها."
+  },
+  {
+   "id": "L-practice-2-p1-q3",
+   "type": "gap",
+   "prompt": "Maximum monthly budget: £____",
+   "answer": "680",
+   "acceptable": [
+    "680",
+    "six hundred and eighty"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "قالت الطالبة إنها كانت تفضل إنفاق 600 جنيه، لكن حدها الأقصى الصارم هو 680 جنيهاً (المبلغ 720 ذكره الموظف كأمثلة لشقق فاخرة)."
+  },
+  {
+   "id": "L-practice-2-p1-q4",
+   "type": "mcq",
+   "prompt": "Which area does Rachel consider her top priority?",
+   "choices": [
+    "Near the central park",
+    "Close to the medical school",
+    "Next to the main train station"
+   ],
+   "answer": "Close to the medical school",
+   "explanationAr": "اقترح أخوها حديقة السنترال بارك وأصدقاؤها محطة القطار، لكنها صرحت بوضوح أن قربها من كلية الطب (medical school) هو أولويتها القصوى لوجود مختبرها هناك."
+  },
+  {
+   "id": "L-practice-2-p1-q5",
+   "type": "gap",
+   "prompt": "Essential flat requirement: a separate ____",
+   "answer": "study",
+   "acceptable": [
+    "study"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أوضحت أنها لا تحتاج إلى مطبخ كبير، لكن ما يجب أن تحصل عليه حتماً هو غرفة مكتب منفصلة (separate study) لكتابة أطروحتها."
+  },
+  {
+   "id": "L-practice-2-p1-q6",
+   "type": "mcq",
+   "prompt": "What facility is included in the rent at Claremont Court?",
+   "choices": [
+    "High-speed internet",
+    "Underground parking",
+    "On-site gym access"
+   ],
+   "answer": "High-speed internet",
+   "explanationAr": "أوضح الموظف أن الإنترنت عالي السرعة مشمول في الإيجار، بينما يتطلب موقف السيارات رسوماً إضافية ولا توجد صالة رياضية في المبنى."
+  },
+  {
+   "id": "L-practice-2-p1-q7",
+   "type": "gap",
+   "prompt": "Address of second property: ____ Street",
+   "answer": "Linden",
+   "acceptable": [
+    "Linden",
+    "LINDEN"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "قام الموظف بتهجئة اسم الشارع حرفياً بعد سؤالها: L-I-N-D-E-N."
+  },
+  {
+   "id": "L-practice-2-p1-q8",
+   "type": "gap",
+   "prompt": "Holding deposit required to reserve a flat: £____",
+   "answer": "140",
+   "acceptable": [
+    "140",
+    "one hundred and forty"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "مبلغ التأمين الكامل هو 500 جنيه، لكن مبلغ حجز الشقة وتجميد عرضها في السوق (holding deposit) هو 140 جنيهاً فقط."
+  },
+  {
+   "id": "L-practice-2-p1-q9",
+   "type": "mcq",
+   "prompt": "Why is Friday afternoon unsuitable for viewing the properties?",
+   "choices": [
+    "David has an internal meeting and the tenant is asleep after that",
+    "Rachel has a compulsory university seminar all afternoon",
+    "The letting agency is closed for staff training after midday"
+   ],
+   "answer": "David has an internal meeting and the tenant is asleep after that",
+   "explanationAr": "ذكر ديفيد أن لديه اجتماعاً داخلياً حتى الساعة الرابعة، وبعد الرابعة لا يمكن الدخول لأن المستأجرة الحالية تعمل ليلاً وتكون نائمة حينئذ."
+  },
+  {
+   "id": "L-practice-2-p1-q10",
+   "type": "gap",
+   "prompt": "Identity document to bring to the viewing: a ____",
+   "answer": "passport",
+   "acceptable": [
+    "passport"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "طلب منها الموظف إحضار جواز سفرها (passport) للتحقق من هويتها قبل جولة المعاينة."
+  }
+ ],
+ "id": "L-practice-2-p1",
+ "kind": "listening",
+ "set": "practice",
+ "part": 1,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-practice-2-p1-q9",
+    "verdict": "rewrite",
+    "reason": "Fixed unnatural phrasing 'sleeps later' to 'is asleep after that'."
+   }
+  ]
+ }
+}

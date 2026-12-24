@@ -1,0 +1,285 @@
+{
+ "title": "The Psychology of Habit Formation",
+ "titleAr": "علم نفس تكوّن العادات",
+ "contextAr": "تستمع إلى محاضرة جامعية يلقيها أستاذ في علم النفس حول الآليات السلوكية والعصبية لتكوّن العادات.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10. بالنسبة للأسئلة من نوع إكمال الفراغات، اكتب كلمة واحدة فقط في كل فراغ (ONE WORD ONLY). بالنسبة لأسئلة الاختيار من متعدد، اختر الإجابة الصحيحة.",
+ "lines": [
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Good morning, everyone. In today's lecture, we shall examine the psychology of habit formation, exploring both its neurological roots and its practical implications."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Most people assume our daily actions stem from conscious deliberation, but research indicates that roughly forty-three percent of daily behaviours are entirely habitual."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "To understand this, we must first look at the behavioural pattern known as the habit loop. Many early theorists suggested it consisted of four parts, but modern consensus simplifies it into three."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The cycle begins with an environmental trigger, which psychologists typically term a cue. This signals the brain to initiate an automatic pattern."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Following this prompt comes the actual behaviour or response, which is referred to formally as the routine. Finally, there is the reward, which reinforces the circuit."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Neurologically, habits help the brain conserve energy. When an action is novel, the prefrontal cortex is heavily engaged in decision-making."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "However, as an action repeats, mental activity shifts deeper into an ancient subcortical structure known as the striatum. That is spelled S-T-R-I-A-T-U-M."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "This region automates physical routines, releasing the conscious mind to tackle more complex tasks. At the same time, the neurotransmitter dopamine surges."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Crucially, dopamine does not just surge after we receive a treat; rather, it spikes during anticipation, driving the craving that compels action."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Now, let us address a widespread myth: the notion that establishing any new habit requires exactly twenty-one days."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "This claim originated in the 1960s from plastic surgeon Maxwell Maltz, who observed patients adjusting to facial changes over three weeks. However, empirical science tells a very different story."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "In a landmark 2009 study conducted by Dr Phillippa Lally at University College London, participants attempted to adopt a single healthy habit."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The findings showed that automaticity actually took anywhere from eighteen days to an astonishing two hundred and fifty-four days, depending on task difficulty."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The overall average recorded across all participants was sixty-six days. So, forming a habit is neither instantaneous nor universally uniform."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "So, how can we intentionally construct beneficial habits? The most potent lever is manipulating context, particularly your physical surroundings."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "People often rely entirely on willpower. But willpower is a finite cognitive resource that depletes quickly under stress."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Instead, researchers recommend designing an environment that minimises friction. For instance, if you want to read before bed, place a book directly on your pillow."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Conversely, if you wish to eliminate an unwanted habit, increasing friction is essential. Placing a television remote inside a cupboard creates a physical barrier that disrupts mindless viewing."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Another effective technique is called habit stacking, pioneered by behavioural scientist BJ Fogg."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "This involves tying an unfamiliar ritual to an established anchor habit. Rather than declaring 'I will stretch every day', you say 'After I pour my morning coffee, I will stretch for two minutes'."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "The established event provides a reliable temporal cue that removes the need for active deliberation."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Beyond external triggers, internal motivation plays a pivotal role, specifically through identity transformation."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Studies reveal that individuals who frame their habits around outcome goals—such as 'I want to run a marathon'—are significantly more prone to relapse once the event concludes."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "In contrast, those who ground their habits in self-concept—viewing themselves fundamentally as a runner or a healthy person—maintain their routines over decades."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Every small action is effectively a vote for the type of person you wish to become, gradually shifting internal self-perception."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Finally, we must consider the problem of lapses. Many individuals succumb to what psychologists call the 'what-the-hell' effect, abandoning progress after a single mistake."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "To counter this, practitioners suggest maintaining a visual record, such as a calendar or tracker. This fosters accountability without generating excessive anxiety."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "Moreover, data confirms that missing one opportunity does not materially alter long-term retention, provided consistency is promptly restored."
+  },
+  {
+   "speaker": "Lecturer",
+   "voice": "uk-female",
+   "text": "In our next seminar, we will examine how digital app designers manipulate these very mechanisms to encourage consumer engagement. Thank you."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-2-p4-q1",
+   "type": "gap",
+   "prompt": "An environmental trigger that begins the habit loop is known as a ____.",
+   "answer": "cue",
+   "acceptable": [
+    "cue"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن الدورة تبدأ بمحفز بيئي يُطلق عليه علماء النفس اسم 'cue'."
+  },
+  {
+   "id": "L-practice-2-p4-q2",
+   "type": "gap",
+   "prompt": "The actual behaviour performed in response to the trigger is called the ____.",
+   "answer": "routine",
+   "acceptable": [
+    "routine"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوضحت المحاضِرة أن السلوك الفعلي الذي يتبع الإشارة يُشار إليه رسمياً باسم 'routine'."
+  },
+  {
+   "id": "L-practice-2-p4-q3",
+   "type": "gap",
+   "prompt": "As behaviours become habitual, brain activity shifts towards the ____.",
+   "answer": "striatum",
+   "acceptable": [
+    "striatum"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "بينت المحاضِرة أن النشاط الدماغي ينتقل من القشرة أمام الجبهية إلى بنية عميقة تُدعى 'striatum' وقامت بتهجئة الكلمة."
+  },
+  {
+   "id": "L-practice-2-p4-q4",
+   "type": "gap",
+   "prompt": "The chemical messenger dopamine primarily increases during the stage of ____.",
+   "answer": "anticipation",
+   "acceptable": [
+    "anticipation"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أكدت المحاضِرة أن الدوبامين لا يرتفع فقط بعد المكافأة، بل يبلغ ذروته أثناء الترقب 'anticipation'."
+  },
+  {
+   "id": "L-practice-2-p4-q5",
+   "type": "mcq",
+   "prompt": "According to the 2009 study by Dr Lally, how long did it take on average to form a habit?",
+   "choices": [
+    "18 days",
+    "21 days",
+    "66 days",
+    "254 days"
+   ],
+   "answer": "66 days",
+   "explanationAr": "ذكرت المحاضِرة أن المتوسط العام للمشاركين كان 66 يوماً، بينما 18 و254 كانا الحدين الأدنى والأقصى، و21 يوماً مجرد خرافة قديمة."
+  },
+  {
+   "id": "L-practice-2-p4-q6",
+   "type": "gap",
+   "prompt": "Relying solely on ____ is ineffective because it decreases when under pressure.",
+   "answer": "willpower",
+   "acceptable": [
+    "willpower",
+    "will-power"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ذكرت المحاضِرة أن الناس يعتمدون غالباً على قوة الإرادة 'willpower'، لكنها مورد ينفد سريعاً تحت وطأة التوتر."
+  },
+  {
+   "id": "L-practice-2-p4-q7",
+   "type": "gap",
+   "prompt": "To foster good habits, people should create an environment that reduces ____.",
+   "answer": "friction",
+   "acceptable": [
+    "friction"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أشارت المحاضِرة إلى أن الباحثين يوصون بتصميم بيئة تقلل من الاحتكاك أو العوائق 'friction'."
+  },
+  {
+   "id": "L-practice-2-p4-q8",
+   "type": "gap",
+   "prompt": "In habit stacking, a new behaviour is linked to an existing ____ habit.",
+   "answer": "anchor",
+   "acceptable": [
+    "anchor"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "أوضحت المحاضِرة أن أسلوب مراكمة العادات يعتمد على ربط الطقس الجديد بعادة مثبتة تعمل كمرساة 'anchor'."
+  },
+  {
+   "id": "L-practice-2-p4-q9",
+   "type": "mcq",
+   "prompt": "Why are identity-based habits considered more durable than outcome-based habits?",
+   "choices": [
+    "They connect actions to a person's view of themselves.",
+    "They guarantee the completion of large athletic goals.",
+    "They eliminate the possibility of any psychological relapse.",
+    "They require significantly less repetition to take root."
+   ],
+   "answer": "They connect actions to a person's view of themselves.",
+   "explanationAr": "أوضحت المحاضِرة أن العادات القائمة على الهوية ترتكز على مفهوم الذات وتصوّر الشخص لنفسه، مما يضمن استمراريتها حتى بعد تحقيق الأهداف."
+  },
+  {
+   "id": "L-practice-2-p4-q10",
+   "type": "gap",
+   "prompt": "A single missed day will not undermine progress as long as ____ is quickly regained.",
+   "answer": "consistency",
+   "acceptable": [
+    "consistency"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "ختمت المحاضِرة بالقول إن تفويت يوم واحد لا يضر بالاحتفاظ بالعادات على المدى الطويل طالما استُعيدت الاستمرارية 'consistency'."
+  }
+ ],
+ "id": "L-practice-2-p4",
+ "kind": "listening",
+ "set": "practice",
+ "part": 4,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

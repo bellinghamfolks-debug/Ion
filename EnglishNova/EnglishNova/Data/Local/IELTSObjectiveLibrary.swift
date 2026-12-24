@@ -2,7 +2,12 @@ import Foundation
 
 /// Original, offline practice material modelled on IELTS Academic question
 /// families. It is not copied from, endorsed by, or presented as an official
-/// IELTS paper. Four modules per objective section provide 40 scored items.
+/// IELTS paper.
+///
+/// Two sources: the first four modules per section (written for the app) and
+/// the bundled bank (`Resources/IELTS/ielts_bank.json`): more practice plus two
+/// complete mock tests in the real format (Listening Parts 1–4, Reading
+/// Passages 1–3, 40 questions each). Mock material never appears in practice.
 enum IELTSObjectiveLibrary {
     static let readingModules: [IELTSObjectiveModule] = [
         .init(
@@ -228,16 +233,99 @@ enum IELTSObjectiveLibrary {
         )
     ]
 
+    /// Practice modules for a section: the app's own four, then the bank's practice set.
     static func modules(for section: IELTSSection) -> [IELTSObjectiveModule] {
-        section == .reading ? readingModules : listeningModules
+        (section == .reading ? readingModules : listeningModules)
+            + bank.filter { $0.section == section && !$0.isMock }.sorted { ($0.part, $0.id) < ($1.part, $1.id) }
     }
+
+    /// The complete mock tests available for a section ("mock1", "mock2", …), in order.
+    static func mockTests(for section: IELTSSection) -> [String] {
+        Array(Set(bank.filter { $0.section == section && $0.isMock }.map(\.group))).sorted()
+    }
+
+    static func mockModules(for section: IELTSSection, test: String) -> [IELTSObjectiveModule] {
+        bank.filter { $0.section == section && $0.group == test }.sorted { $0.part < $1.part }
+    }
+
+    // MARK: - Bundled bank
+
+    private struct BankFile: Decodable {
+        let version: Int
+        let modules: [BankModule]
+        let writing: [BankWriting]?
+        let speaking: [IELTSSpeakingSet]?
+    }
+
+    private struct BankWriting: Decodable {
+        let id: String
+        let type: IELTSWritingTaskType
+        let prompt: String
+        let accessibleSourceDescription: String?
+        let focusWords: [String]
+        let checklistAr: [String]
+    }
+
+    private static let file: BankFile? = {
+        var candidates = [Bundle.main.url(forResource: "ielts_bank", withExtension: "json"),
+                          Bundle(for: BundleToken.self).url(forResource: "ielts_bank", withExtension: "json")]
+        // Command-line validation outside the app bundle.
+        if let root = ProcessInfo.processInfo.environment["ENGLISHNOVA_ROOT"] {
+            candidates.append(URL(fileURLWithPath: root + "/EnglishNova/Resources/IELTS/ielts_bank.json"))
+        }
+        guard let url = candidates.compactMap({ $0 }).first, let data = try? Data(contentsOf: url) else { return nil }
+        return try? JSONDecoder().decode(BankFile.self, from: data)
+    }()
+
+    /// Every Writing task: the app's own twelve, then the bank's.
+    static let writingTasks: [IELTSWritingTask] = IELTSBandSixEngine.writingTasks + (file?.writing ?? []).map {
+        IELTSWritingTask(id: $0.id, type: $0.type, prompt: $0.prompt, accessibleSourceDescription: $0.accessibleSourceDescription,
+                         focusWords: $0.focusWords, checklistAr: $0.checklistAr)
+    }
+
+    static let speakingSets: [IELTSSpeakingSet] = {
+        let sets = file?.speaking ?? []
+        return sets.isEmpty ? [.fallback] : sets
+    }()
+
+    private struct BankModule: Decodable {
+        let id: String
+        let section: IELTSSection
+        let set: String
+        let part: Int
+        let title: String
+        let titleAr: String
+        let contextAr: String
+        let instructionsAr: String?
+        let sourceText: String
+        let recommendedMinutes: Int
+        let lines: [IELTSSpokenLine]?
+        let questions: [IELTSQuestion]
+    }
+
+    static let bank: [IELTSObjectiveModule] = {
+        guard let file else { return [] }
+        return file.modules.map { item in
+            var module = IELTSObjectiveModule(id: item.id, section: item.section, titleAr: item.titleAr,
+                                              contextAr: item.contextAr, sourceText: item.sourceText,
+                                              recommendedMinutes: item.recommendedMinutes, questions: item.questions)
+            module.group = item.set
+            module.part = item.part
+            module.title = item.title
+            module.instructionsAr = item.instructionsAr ?? ""
+            module.lines = item.lines ?? []
+            return module
+        }
+    }()
+
+    private final class BundleToken {}
 
     private static func listening(
         _ id: String,
         _ title: String,
         _ context: String,
         _ transcript: String,
-        _ questions: [ComprehensionQuestion]
+        _ questions: [IELTSQuestion]
     ) -> IELTSObjectiveModule {
         IELTSObjectiveModule(
             id: id,
@@ -256,11 +344,11 @@ enum IELTSObjectiveLibrary {
         _ choices: [String],
         _ answer: String,
         _ explanationAr: String
-    ) -> ComprehensionQuestion {
-        ComprehensionQuestion(
+    ) -> IELTSQuestion {
+        IELTSQuestion(
             id: id,
+            type: choices == ["True", "False", "Not Given"] ? .tfng : .mcq,
             prompt: prompt,
-            promptAr: "اختر إجابة واحدة.",
             choices: choices,
             answer: answer,
             explanationAr: explanationAr

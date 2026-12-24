@@ -1,0 +1,284 @@
+{
+ "title": "Renovation and Expansion of the Oakfield Weekend Market",
+ "titleAr": "تجديد وتوسيع سوق أوكفيلد الأسبوعي",
+ "contextAr": "يتحدث مسؤول تنظيم الفعاليات في مجلس بلدة أوكفيلد للمقيمين حول التعديلات والميزات الجديدة لسوق عطلة نهاية الأسبوع.",
+ "instructionsAr": "أجب عن الأسئلة التالية أثناء الاستماع. بالنسبة لأسئلة الفراغات، اكتب ما لا يزيد عن كلمتين (NO MORE THAN TWO WORDS) لكل إجابة.",
+ "lines": [
+  {
+   "speaker": "Presenter",
+   "voice": "uk-female",
+   "text": "You will hear an organiser from Oakfield Town Council talking to local residents about upcoming changes to the weekend market."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Good evening, everyone. Thanks for coming along. As many of you know, our Saturday and Sunday market in St Peter's Square has grown immensely over the last five years."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "However, that popularity has brought overcrowding and parking headaches. So, the council has approved a comprehensive restructuring plan."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "First of all, let's talk about the timeline. We originally planned to begin all work on the fourteenth of October, but vendor deliveries meant pushing it back."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "The contractors were hoping for November, but we finally settled on the twenty-second of October as our official launch date for the revamped site."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Regarding layout, we are not relocating to Market Green, as was rumoured in the local press, nor are we staying exclusively in the square."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Instead, the market will now stretch into High Street, which will be entirely closed to through traffic on weekends."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Now, to deal with the parking crisis, visitors will no longer be permitted to leave vehicles in the council staff bays behind the library."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "A few residents suggested using the leisure centre, but that is too far for elderly shoppers. Therefore, we have arranged free shuttle buses from the station car park."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "You can leave your car there for three pounds all day, and the five-minute bus ride straight to the main gates won't cost you a penny."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Another big update is the division of the market into three dedicated zones, each tailored to different tastes."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "In the North Courtyard, which previously hosted vintage clothing, we are establishing our Artisan Food Pavilion."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Visitors there will find freshly baked goods, farm cheeses, and organic produce, alongside seating where you can enjoy hot snacks."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Then we have the Central Arcade. This space used to hold the vegetable stalls, but now it will showcase handmade crafts and local jewellery."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "It has full glass roofing, making it the ideal spot on rainy afternoons when you still want to browse comfortably."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Finally, the South Terrace will become our Family and Entertainment Quarter."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Rather than commercial vendors, this area will feature free live music performances, storytelling sessions for toddlers, and circus workshops."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Let's turn now to some general regulations for traders and visitors. Waste reduction is a massive priority for the town this year."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "All food sellers have been instructed that plastic packaging is strictly prohibited. Every cup, box, and fork must be made of compostable material."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "In addition, dog owners should take note: while pets were previously barred from the enclosed sections, well-behaved dogs on leads are now welcomed throughout the entire grounds."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "Now, we are also launching a community voucher scheme to support low-income families and encourage regular attendance."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "To claim your monthly discount book, you simply need to visit the information booth and present your council tax bill or a valid student card."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "The information booth itself has moved; it is no longer by the clock tower, but directly beside the fountain at the south entrance."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "If anyone would like to volunteer as a market steward, we would love your help with directing pedestrians and checking badges."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "You can sign up online, or speak directly to our volunteer coordinator. Her surname is Pelton. Let me spell that for you: that's P-E-L-T-O-N."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "uk-male",
+   "text": "She will be waiting at the back of the hall after this meeting. Thank you for listening, and I hope to see you all at the opening!"
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock2-p2-q1",
+   "type": "mcq",
+   "prompt": "When will the renovated market officially open?",
+   "choices": [
+    "14th October",
+    "22nd October",
+    "1st November",
+    "5th November"
+   ],
+   "answer": "22nd October",
+   "explanationAr": "تم ذكر تاريخ 14 أكتوبر كخطة مبدئية وتم استبعاده، كما كان المقاولون يفضلون نوفمبر، لكن التاريخ النهائي المتفق عليه هو 22 أكتوبر."
+  },
+  {
+   "id": "L-mock2-p2-q2",
+   "type": "mcq",
+   "prompt": "How will the location of the market change?",
+   "choices": [
+    "It will move completely to Market Green.",
+    "It will remain only within St Peter's Square.",
+    "It will expand along the pedestrianised High Street.",
+    "It will be divided between the square and the leisure centre."
+   ],
+   "answer": "It will expand along the pedestrianised High Street.",
+   "explanationAr": "أوضح المتحدث أن الانتقال إلى Market Green كان مجرد إشاعة، وأن السوق سيمتد إلى High Street بعد إغلاقه أمام حركة المرور."
+  },
+  {
+   "id": "L-mock2-p2-q3",
+   "type": "mcq",
+   "prompt": "What transport arrangement has been made for market visitors?",
+   "choices": [
+    "Free parking in the council staff bays",
+    "A complimentary shuttle bus from the railway station",
+    "Discounted bus travel from the leisure centre",
+    "Free street parking along High Street"
+   ],
+   "answer": "A complimentary shuttle bus from the railway station",
+   "explanationAr": "مواقف المجلس أصبحت ممنوعة وموقف المركز الترفيهي بعيد، بينما تم توفير حافلات ترددية مجانية (free shuttle buses) تنطلق من مواقف المحطة (station car park)."
+  },
+  {
+   "id": "L-mock2-p2-q4",
+   "type": "mcq",
+   "prompt": "What new rule applies to all food vendors at the market?",
+   "choices": [
+    "They must provide free drinking water to shoppers.",
+    "They must source all ingredients from local farms.",
+    "They are forbidden from using plastic containers and cutlery.",
+    "They must clear away their own rubbish at the end of the day."
+   ],
+   "answer": "They are forbidden from using plastic containers and cutlery.",
+   "explanationAr": "ذكر المتحدث بوضوح أن التغليف البلاستيكي محظور تماماً (plastic packaging is strictly prohibited) ويجب استخدام مواد قابلة للتحلل."
+  },
+  {
+   "id": "L-mock2-p2-q5",
+   "type": "match",
+   "prompt": "Which market zone offers sheltered shopping in wet weather?",
+   "choices": [
+    "North Courtyard",
+    "Central Arcade",
+    "South Terrace"
+   ],
+   "answer": "Central Arcade",
+   "explanationAr": "ذكر المتحدث أن Central Arcade يحتوي على سقف زجاجي كامل (full glass roofing)، مما يجعله مثالياً في الأيام الممطرة."
+  },
+  {
+   "id": "L-mock2-p2-q6",
+   "type": "match",
+   "prompt": "Which market zone features activities such as live music and workshops?",
+   "choices": [
+    "North Courtyard",
+    "Central Arcade",
+    "South Terrace"
+   ],
+   "answer": "South Terrace",
+   "explanationAr": "تم تخصيص South Terrace كمنطقة للترفيه العائلي تضم عروضاً موسيقية حية وورش عمل للسيرك."
+  },
+  {
+   "id": "L-mock2-p2-q7",
+   "type": "match",
+   "prompt": "Which market zone is designated for fresh produce and hot snacks?",
+   "choices": [
+    "North Courtyard",
+    "Central Arcade",
+    "South Terrace"
+   ],
+   "answer": "North Courtyard",
+   "explanationAr": "تم تخصيص North Courtyard ليكون جناح الأطعمة الحرفية والمنتجات العضوية والمخبوزات والوجبات الخفيفة الساخنة."
+  },
+  {
+   "id": "L-mock2-p2-q8",
+   "type": "gap",
+   "prompt": "Dogs are permitted across the entire site as long as they are kept on ____.",
+   "answer": "leads",
+   "acceptable": [
+    "leads",
+    "a lead"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "قال المتحدث: 'well-behaved dogs on leads are now welcomed throughout the entire grounds'، فالكلمة الدقيقة هي 'leads'."
+  },
+  {
+   "id": "L-mock2-p2-q9",
+   "type": "gap",
+   "prompt": "The information booth is currently situated next to the ____ at the southern entrance.",
+   "answer": "fountain",
+   "acceptable": [
+    "fountain",
+    "the fountain"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "أوضح المتحدث أن الكشك لم يعد بجوار برج الساعة بل بجانب النافورة (directly beside the fountain)."
+  },
+  {
+   "id": "L-mock2-p2-q10",
+   "type": "gap",
+   "prompt": "Prospective volunteer stewards should contact the coordinator, ____.",
+   "answer": "Pelton",
+   "acceptable": [
+    "Pelton"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "قام المتحدث بتهجئة اسم العائلة حرفاً بحرف: 'P-E-L-T-O-N'."
+  }
+ ],
+ "id": "L-mock2-p2",
+ "kind": "listening",
+ "set": "mock2",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-mock2-p2-q10",
+    "verdict": "rewrite",
+    "reason": "Removed 'Mrs' from the prompt as the speaker only mentions her surname and does not specify a title."
+   }
+  ]
+ }
+}

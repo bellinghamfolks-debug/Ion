@@ -1,0 +1,181 @@
+{
+ "title": "Desert Breath: The Engineering of Traditional Wind Towers",
+ "titleAr": "نسمات الصحراء: الهندسة التقليدية لأبراج الرياح",
+ "contextAr": "يتناول هذا النص الأكاديمي المبادئ الهندسية لأبراج الرياح التقليدية في العمارة الصحراوية، وتليه ثلاثة عشر سؤالاً مقسمة إلى أسئلة الصواب والخطأ، وإكمال الفراغات، واختيار من متعدد.",
+ "passage": "A For centuries, communities inhabiting the world's most arid regions have had to overcome intense heat and scarce water supplies. In desert environments, daytime temperatures frequently exceed forty degrees Celsius, while nighttime temperatures can drop dramatically. To create comfortable living spaces without modern technology, ancient builders developed sophisticated passive cooling techniques. Among the most remarkable of these architectural achievements is the traditional wind tower, known across different desert cultures by regional names such as the badgir or malqaf. These vertical structures rise above the roofs of residential homes and public buildings, functioning as non-electrical ventilation systems. Instead of relying on mechanical fans or artificial power, wind towers harness fundamental environmental forces, including natural air currents, temperature differences, and air pressure variations, to maintain habitable interior climates throughout the hottest months of the year.\n\nB The external design of a wind tower is carefully engineered to maximise air intake. Ground-level winds in desert landscapes often carry heavy loads of dust and sand, which makes them unsuitable for direct ventilation. By elevating the air intakes several metres above the roofline, the towers capture winds that travel at higher velocities and are substantially cleaner. Towers can be designed with openings facing in a single direction or with multiple apertures oriented toward several points of the compass. In regions where cool breezes blow reliably from a predictable direction, unidirectional towers are preferred. Conversely, in areas with shifting seasonal breezes, multi-directional towers featuring four, six, or eight vertical sides are constructed. Within the hollow column of the tower, builders construct internal masonry partitions that divide the space into separate vertical channels, preventing incoming fresh air from mixing prematurely with rising stale air.\n\nC During the hottest hours of the day, the tower operates primarily through positive wind pressure and evaporative cooling. As passing breezes strike the open vents at the top of the structure, the air is forced downward through the windward shaft into the lower living spaces. However, simply introducing hot outdoor air would not produce adequate comfort. To counteract this problem, traditional builders integrated moisture sources into the airflow pathway. In many grand desert residences, the downward air stream is directed across subterranean water channels known as qanats, or over indoor fountains and porous clay pots filled with water. As the dry desert air passes over these wet surfaces, water molecules evaporate, absorbing heat energy from the surrounding air. This process, termed evaporative cooling, significantly lowers the temperature of the air while simultaneously raising its humidity, creating a refreshing atmosphere inside the home.\n\nD When the wind drops or night falls, the operational mechanism of the wind tower shifts to take advantage of natural buoyancy forces, functioning as a solar or thermal chimney. Throughout the day, the thick masonry structure absorbs solar radiation and atmospheric heat. After sunset, the outdoor ambient temperature drops rapidly, but the internal masonry of the tower retains its warmth. Because warm air is less dense than cool air, the air inside the central vertical shaft begins to rise naturally toward the top openings. As this warm air escapes into the night sky, it generates a low-pressure area at the base of the building. This suction effect pulls cooler evening air inward through ground-level courtyard doors and low windows, circulating it through sleeping chambers and living rooms. Consequently, the tower provides continuous passive ventilation even in the complete absence of external breezes.\n\nE The construction materials employed in traditional wind towers are essential to their thermodynamic efficiency. Master masons historically used locally sourced earthen substances, particularly adobe, sun-dried clay bricks, and lime-based plasters. These materials possess high thermal mass, which means they can absorb substantial quantities of thermal energy without undergoing a rapid increase in surface temperature. This property creates what architectural engineers call thermal lag: heat absorbed by the exterior walls during noon takes up to ten hours to travel completely through the dense brickwork, reaching the interior only when nighttime cooling has already commenced. Additionally, builders frequently embedded horizontal wooden poles, called chub-e chob, through the exterior masonry. While these timbers provided critical seismic resilience against earthquakes, they also fulfilled an important secondary role by serving as permanent scaffolding ladders for maintenance workers who periodically repaired the plaster.\n\nF During the mid-twentieth century, the rapid proliferation of fossil-fuelled electrical air conditioning systems triggered a steep decline in the construction of traditional wind towers. Modern concrete buildings equipped with mechanical cooling units came to symbolise economic progress, leading many urban planners to view passive towers as outdated relics. However, as contemporary society confronts rising energy costs and climate change, architects and mechanical engineers are re-evaluating the ingenious principles behind ancient desert ventilation. Contemporary sustainable projects in various dry regions are now incorporating modernised versions of the wind tower. Fabricated from advanced composite materials and governed by automated intake louvres, these modern installations demonstrate that historical passive engineering can deliver viable, energy-efficient solutions for twenty-first-century urban developments.",
+ "questions": [
+  {
+   "id": "R-practice-1-q1",
+   "type": "tfng",
+   "prompt": "Ground-level desert winds are avoided for ventilation because they contain high amounts of sand and dust.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "تؤكد الفقرة B أن الرياح القريبة من الأرض تحمل كميات كبيرة من الغبار والرمال مما يجعلها غير صالحة للتهوية المباشرة."
+  },
+  {
+   "id": "R-practice-1-q2",
+   "type": "tfng",
+   "prompt": "Multi-directional towers are usually chosen in locations where the wind consistently blows from only one direction.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "توضح الفقرة B أن الأبراج أحادية الاتجاه (unidirectional) هي التي تُفضل عندما تهب الرياح من اتجاه متوقع، بينما تُبنى الأبراج متعددة الاتجاهات في المناطق ذات الرياح الموسمية المتغيرة."
+  },
+  {
+   "id": "R-practice-1-q3",
+   "type": "tfng",
+   "prompt": "Indoor fountains used for evaporative cooling were more effective than porous clay pots.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تذكر الفقرة C استخدام النوافير والأواني الفخارية كأمثلة على مصادر الرطوبة، لكنها لا تقارن إطلاقاً بين مدى فاعلية أي منهما على الآخر."
+  },
+  {
+   "id": "R-practice-1-q4",
+   "type": "tfng",
+   "prompt": "At night, air rises inside the tower because the masonry remains warmer than the air outside.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "تبين الفقرة D أنه بعد الغروب تنخفض حرارة الجو الخارجي بسرعة بينما يحتفظ البناء الحجري بالدفء، مما يجعل الهواء الداخلي يسخن ويرتفع لأعلى."
+  },
+  {
+   "id": "R-practice-1-q5",
+   "type": "tfng",
+   "prompt": "The wooden poles inside the walls were installed solely to help workers repair the exterior plaster.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "False",
+   "explanationAr": "توضح الفقرة E أن وظيفتها الأساسية والحاسمة كانت مقاومة الزلازل (seismic resilience)، بينما كانت مساعدة العمال مجرد دور ثانوي (secondary role)، وبالتالي فإن كلمة solely غير صحيحة."
+  },
+  {
+   "id": "R-practice-1-q6",
+   "type": "gap",
+   "prompt": "Fresh air and stale air are prevented from mixing inside the tower by internal ________.",
+   "answer": "masonry partitions",
+   "acceptable": [
+    "masonry partitions",
+    "partitions"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة B نصاً أن البنائين أقاموا 'internal masonry partitions' لمنع اختلاط الهواء النقي القادم بالهواء الراكد الصاعد."
+  },
+  {
+   "id": "R-practice-1-q7",
+   "type": "gap",
+   "prompt": "During the daytime, passing air over wet surfaces decreases its temperature and increases its ________.",
+   "answer": "humidity",
+   "acceptable": [
+    "humidity"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "توضح الفقرة C أن التبريد التبخيري يخفض درجة حرارة الهواء وفي الوقت ذاته يزيد من رطوبته ('raising its humidity')."
+  },
+  {
+   "id": "R-practice-1-q8",
+   "type": "gap",
+   "prompt": "The exit of warm air at night creates a ________ at the bottom of the structure, which draws in cooler air.",
+   "answer": "low-pressure area",
+   "acceptable": [
+    "low-pressure area",
+    "low pressure area"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة D أن هروب الهواء الدافئ ليلاً يولد منطقة ضغط منخفض ('generates a low-pressure area') عند قاعدة المبنى لسحب الهواء البارد."
+  },
+  {
+   "id": "R-practice-1-q9",
+   "type": "gap",
+   "prompt": "The delay in heat passing through thick walls is an effect known as ________.",
+   "answer": "thermal lag",
+   "acceptable": [
+    "thermal lag"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تشير الفقرة E صراحة إلى أن هذه الخاصية تسمى لدى مهندسي العمارة 'thermal lag'."
+  },
+  {
+   "id": "R-practice-1-q10",
+   "type": "mcq",
+   "prompt": "Why was water integrated into the wind tower system during the day?",
+   "choices": [
+    "To cool and humidify the dry outdoor air",
+    "To filter out fine dust particles from the wind",
+    "To store drinking water for household residents",
+    "To generate electricity for mechanical fans"
+   ],
+   "answer": "To cool and humidify the dry outdoor air",
+   "explanationAr": "توضح الفقرة C أن الهواء الخارجي كان حاراً وجافاً، لذا أُدخلت مصادر الماء لخفض الحرارة وزيادة الرطوبة عبر التبريد التبخيري؛ ولم يكن الهدف فلترة الغبار أو توليد الطاقة."
+  },
+  {
+   "id": "R-practice-1-q11",
+   "type": "mcq",
+   "prompt": "How does the tower maintain ventilation when there is no wind at night?",
+   "choices": [
+    "It acts like a chimney as warm indoor air rises.",
+    "It relies on air pressure from underground chambers.",
+    "It releases stored water vapour into the bedrooms.",
+    "It uses mechanical louvres to trap cold night breezes."
+   ],
+   "answer": "It acts like a chimney as warm indoor air rises.",
+   "explanationAr": "تذكر الفقرة D أن البرج يعمل كمدخنة حرارية (thermal chimney) حيث يرتفع الهواء الدافئ الأقل كثافة تلقائياً إلى الأعلى ساحباً الهواء الليلي البارد من النوافذ السفلية."
+  },
+  {
+   "id": "R-practice-1-q12",
+   "type": "mcq",
+   "prompt": "Why did builders insert horizontal wooden poles into the masonry?",
+   "choices": [
+    "To provide earthquake protection and aid maintenance",
+    "To reduce the total weight of the masonry",
+    "To absorb excess moisture from the desert atmosphere",
+    "To channel cool air deeper into the living spaces"
+   ],
+   "answer": "To provide earthquake protection and aid maintenance",
+   "explanationAr": "تبين الفقرة E أن الأعمدة الخشبية منحت المبنى حماية زلزالية (seismic resilience) وعملت في الوقت نفسه كسقالات دائمة لأعمال الصيانة والتلييس."
+  },
+  {
+   "id": "R-practice-1-q13",
+   "type": "mcq",
+   "prompt": "What does the author conclude about traditional wind towers in the final paragraph?",
+   "choices": [
+    "Their fundamental principles are being adapted for modern green architecture.",
+    "They are too expensive to be replicated with modern construction materials.",
+    "They will completely replace mechanical air conditioning in desert cities.",
+    "They were only effective before cities experienced population growth."
+   ],
+   "answer": "Their fundamental principles are being adapted for modern green architecture.",
+   "explanationAr": "تختتم الفقرة F ببيان أن المشاريع المعاصرة المستدامة تعيد توظيف مبادئ أبراج الرياح باستخدام مواد حديثة كحلول بيئية موفرة للطاقة، ولا يدعي الكاتب أنها ستلغي التكييف الميكانيكي كلياً أو أنها باهظة التكلفة."
+  }
+ ],
+ "id": "R-practice-1",
+ "kind": "reading",
+ "set": "practice",
+ "part": 1,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

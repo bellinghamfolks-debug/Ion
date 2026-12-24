@@ -1,0 +1,184 @@
+{
+ "title": "Words for Winter: Language and the Environment",
+ "titleAr": "كلمات للشتاء: اللغة والبيئة",
+ "contextAr": "يتناول هذا النص الأكاديمي أسباب تباين عدد الكلمات الدالة على الثلج بين لغات العالم، وتليه ثلاثة أنواع من الأسئلة: صح أو خطأ أو لم يذكر، وإكمال الجمل، والاختيار من متعدد.",
+ "passage": "A For more than a century, an intriguing linguistic claim has captured the public imagination: the idea that people living in the Arctic possess dozens, or even hundreds, of distinct words for snow. The concept first entered popular discussions following observations made by early anthropologists studying northern indigenous communities. Over decades of retellings in newspapers, television documentaries, and popular books, the number of supposed snow terms grew dramatically. However, modern researchers such as Dr Ronald Thorne of the Northbridge Linguistic Institute have pointed out that this widespread belief is largely a cultural myth driven by misunderstanding. In reality, the impression that Arctic speakers have an endless catalogue of unique words stems not from an exotic worldview, but from fundamental differences in how diverse languages build their vocabulary.\n\nB To understand why this confusion arose, one must examine the grammatical mechanics of Arctic tongues such as Inuktitut and Central Siberian Yupik. These languages are polysynthetic, meaning that speakers construct complex words by attaching numerous descriptive elements and suffixes to a single base root. For instance, a speaker can take a core root meaning \"snow\" and append several grammatical markers to signify that the snow is falling lightly, resting on trees, or suitable for building shelters. While this composite structure translates into a full sentence in languages like English or Spanish, it appears as a single, lengthy word in print. Consequently, an observer could theoretically count hundreds of variations, but these are grammatical combinations rather than entirely separate dictionary entries. Comparing this structure directly to English nouns creates an entirely false impression of lexical abundance.\n\nC Nevertheless, the connection between a society's vocabulary and its natural environment is genuine and well documented. Linguists refer to this phenomenon as lexical elaboration, which occurs when a language develops a highly detailed set of terms for objects or events that hold significant cultural or practical value. Arctic hunters, for example, depend on precise assessments of sea ice and snow conditions to travel safely and secure food. Misjudging the density of a snowdrift or the stability of an ice sheet can have fatal consequences. Similar patterns of specialised vocabulary appear across the globe in entirely different landscapes. Pastoralist communities in East Africa maintain dozens of precise terms to describe the colour patterns and horn shapes of cattle, whilst traditional desert communities utilize numerous specific expressions for camels and water sources. Vocabulary expands naturally where subtle distinctions are vital for daily survival.\n\nD It is also worth noting that languages spoken in temperate climates are far richer in cold-weather terminology than people often assume. English, for example, possesses an extensive list of independent root nouns for cold precipitation, including \"sleet\", \"slush\", \"hail\", \"blizzard\", \"frost\", and \"powder\". Furthermore, English speakers regularly generate fine distinctions by combining descriptive adjectives with standard nouns, speaking of \"packed snow\", \"crusty snow\", or \"wet snow\". A recent comparative study conducted by Dr Elena Rostova demonstrated that professional subcultures develop their own specialised lexicons regardless of their mother tongue. Winter sport enthusiasts, particularly mountaineers and skiers, use an intricate system of slang and technical terms to categorise surface textures and avalanche risks, mirroring the linguistic precision observed in traditional polar societies.\n\nE In sharp contrast, languages that evolved in tropical or equatorial regions historically contained very few terms for freezing weather, and in many instances, none at all. In parts of the Amazon basin and Central Africa, where temperatures never approach freezing point, indigenous communities had no practical reason to coin terms for frozen water. When European explorers or missionaries introduced books describing winter landscapes, translators frequently struggled to convey these foreign concepts. In many cases, translators were forced to create descriptive compounds, such as \"hard rain\" or \"white sky dust\", to explain snow to local readers. In the modern era, rapid globalization and international media have led many tropical communities to adopt direct loanwords from dominant global tongues, incorporating words like \"ice\" and \"snow\" directly into their everyday speech without inventing native roots.\n\nF Ultimately, these variations shed light on the famous debate concerning linguistic relativity, often known as the Sapir-Whorf hypothesis. This theory considers whether the structure of a language determines or influences how its speakers perceive reality. While early proponents suggested that having many words for snow fundamentally altered a person's visual perception of winter, contemporary cognitive scientists reject this extreme view. Controlled experiments show that people from any culture can distinguish between different types of snow when trained to look for specific physical qualities. Having a dedicated word simply provides an efficient cognitive shortcut, allowing rapid communication between people who share common daily challenges. Human language, therefore, acts as a practical mirror of environmental necessity rather than an inescapable prison for human thought.",
+ "questions": [
+  {
+   "id": "R-mock2-p1-q1",
+   "type": "tfng",
+   "prompt": "Popular media contributed to exaggerating the number of snow words attributed to Arctic peoples.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "تؤكد الفقرة A أن الفكرة انتشرت وبالغت فيها الصحف والبرامج التلفزيونية والكتب عبر عقود (the number of supposed snow terms grew dramatically)."
+  },
+  {
+   "id": "R-mock2-p1-q2",
+   "type": "tfng",
+   "prompt": "In polysynthetic languages, words are formed by adding suffixes to a central root.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "توضح الفقرة B أن هذه اللغات تبني كلمات مركبة عن طريق إضافة عناصر وصفية ولواحق إلى أصل الكلمة (attaching numerous descriptive elements and suffixes to a single base root)."
+  },
+  {
+   "id": "R-mock2-p1-q3",
+   "type": "tfng",
+   "prompt": "Dr Ronald Thorne carried out his field research in Central Siberia.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "ذكرت الفقرة A اسم الدكتور ثورن والمعهد الذي يعمل به، وذكرت الفقرة B لغة سيبيريا الوسطى، لكن النص لم يذكر أين أجرى أبحاثه الميدانية تحديداً."
+  },
+  {
+   "id": "R-mock2-p1-q4",
+   "type": "tfng",
+   "prompt": "East African pastoralists use varied terms for cattle because cattle are important to their survival.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "True",
+   "explanationAr": "تبين الفقرة C أن الرعاة يملكون مصطلحات دقيقة للماشية لأن تمييز هذه الفروق الدقيقة ضروري للبقاء اليومي (vital for daily survival)."
+  },
+  {
+   "id": "R-mock2-p1-q5",
+   "type": "tfng",
+   "prompt": "Traditional desert languages have fewer words for camels than temperate languages have for snow.",
+   "choices": [
+    "True",
+    "False",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تذكر الفقرة C أن مجتمعات الصحراء تملك تعبيرات عديدة للإبل، لكنها لا تقارن عددها بعدد كلمات الثلج في اللغات المعتدلة."
+  },
+  {
+   "id": "R-mock2-p1-q6",
+   "type": "gap",
+   "prompt": "English speakers frequently create detailed descriptions of snow by placing ____ before standard nouns.",
+   "answer": "descriptive adjectives",
+   "acceptable": [
+    "descriptive adjectives",
+    "adjectives"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تذكر الفقرة D أن المتحدثين بالإنجليزية يميزون أنواع الثلج بدمج صفات وصفية مع الأسماء (combining descriptive adjectives with standard nouns)."
+  },
+  {
+   "id": "R-mock2-p1-q7",
+   "type": "gap",
+   "prompt": "According to research, ____ such as mountaineers and skiers use specialized terms to categorise different surface textures.",
+   "answer": "winter sport enthusiasts",
+   "acceptable": [
+    "winter sport enthusiasts"
+   ],
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "explanationAr": "توضح الفقرة D أن عشاق الرياضات الشتوية (winter sport enthusiasts)، ولا سيما متسلقي الجبال والمتزلجين، يستخدمون مصطلحات متخصصة لتصنيف أسطح الثلج ومخاطر الانهيارات."
+  },
+  {
+   "id": "R-mock2-p1-q8",
+   "type": "gap",
+   "prompt": "Because freezing weather was unfamiliar, translators in tropical regions used ____ to explain the concept of snow.",
+   "answer": "descriptive compounds",
+   "acceptable": [
+    "descriptive compounds"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "توضح الفقرة E أن المترجمين اضطروا إلى صياغة مركبات وصفية مثل 'المطر الصلب' لنقل الفكرة (create descriptive compounds)."
+  },
+  {
+   "id": "R-mock2-p1-q9",
+   "type": "gap",
+   "prompt": "Due to modern globalization, some communities in warm climates now use direct ____ from major international languages.",
+   "answer": "loanwords",
+   "acceptable": [
+    "loanwords"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تبين الفقرة E أن العولمة دفعت المجتمعات الاستوائية إلى اقتباس كلمات أجنبية مباشرة (adopt direct loanwords)."
+  },
+  {
+   "id": "R-mock2-p1-q10",
+   "type": "mcq",
+   "prompt": "Why is it inaccurate to claim that Arctic languages have hundreds of distinct snow words?",
+   "choices": [
+    "Early anthropologists deliberately invented false information about northern cultures.",
+    "The language structure allows multiple grammatical endings to be joined to one root.",
+    "Most Arctic languages borrow their winter vocabulary from modern European tongues.",
+    "Indigenous speakers can only identify a small number of real weather conditions."
+   ],
+   "answer": "The language structure allows multiple grammatical endings to be joined to one root.",
+   "explanationAr": "توضح الفقرة B أن هذه اللغات تعتمد على دمج لواحق عديدة مع أصل الكلمة لتكوين تراكيب معقدة تشبه جملاً كاملة وليست كلمات منفصلة في المعجم."
+  },
+  {
+   "id": "R-mock2-p1-q11",
+   "type": "mcq",
+   "prompt": "The author mentions cattle and camels in paragraph C to demonstrate that",
+   "choices": [
+    "animal husbandry is more demanding than hunting on sea ice.",
+    "desert environments produce more complex grammars than polar regions.",
+    "vocabulary richness is closely tied to what a community needs to survive.",
+    "tropical languages originally possessed words for winter conditions."
+   ],
+   "answer": "vocabulary richness is closely tied to what a community needs to survive.",
+   "explanationAr": "توضح الفقرة C مفهوم 'الإثراء المعجمي' وتبين أن الثروة اللغوية تتوسع حيثما تكون التمييزات الدقيقة حيوية للبقاء اليومي."
+  },
+  {
+   "id": "R-mock2-p1-q12",
+   "type": "mcq",
+   "prompt": "What does Dr Elena Rostova's study indicate about specialised vocabulary?",
+   "choices": [
+    "It is restricted to people living in isolated indigenous settlements.",
+    "It develops naturally within specific interest groups such as winter sports enthusiasts.",
+    "It cannot be translated accurately into temperate languages like English.",
+    "It prevents people from communicating with individuals outside their profession."
+   ],
+   "answer": "It develops naturally within specific interest groups such as winter sports enthusiasts.",
+   "explanationAr": "تبين الفقرة D أن الثقافات الفرعية مثل المتزلجين تطور مصطلحاتها الفنية الخاصة بغض النظر عن لغتها الأم (professional subcultures develop their own specialised lexicons)."
+  },
+  {
+   "id": "R-mock2-p1-q13",
+   "type": "mcq",
+   "prompt": "According to the final paragraph, modern cognitive scientists believe that",
+   "choices": [
+    "a person's native language sets fixed boundaries on what their senses can detect.",
+    "speakers of Arctic languages possess superior eyesight in snowy landscapes.",
+    "having specific vocabulary provides practical efficiency rather than altering basic sensory perception.",
+    "the Sapir-Whorf hypothesis has been completely proven by recent visual experiments."
+   ],
+   "answer": "having specific vocabulary provides practical efficiency rather than altering basic sensory perception.",
+   "explanationAr": "تؤكد الفقرة F أن وجود كلمات محددة يوفر اختصاراً ذهنياً فعالاً للتواصل السريع، ولا يغير الإدراك الحسي البصري الأساسي للإنسان."
+  }
+ ],
+ "id": "R-mock2-p1",
+ "kind": "reading",
+ "set": "mock2",
+ "part": 1,
+ "review": {
+  "disputed": 1,
+  "fixed": [
+   "R-mock2-p1-q7"
+  ],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [
+   "The final paragraph is incorrectly labeled 'D' instead of 'F'."
+  ],
+  "decisions": []
+ }
+}

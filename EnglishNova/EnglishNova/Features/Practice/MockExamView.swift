@@ -16,23 +16,31 @@ struct MockExamHubView: View {
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
-            Section(LE("اختر القسم", "Choose a section")) {
-                ForEach([IELTSSection.listening, .reading], id: \.self) { section in
-                    let exam = MockExamSection.ielts(section)
-                    NavigationLink {
-                        MockExamView(exam: exam, extraTime: extraTime)
-                    } label: {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(section == .listening ? "IELTS Listening" : "IELTS Academic Reading")
-                                .font(.headline)
-                            Text(LfE("%@ سؤالًا • %@ دقيقة", "%@ questions • %@ minutes",
-                                     "\(exam.questions.count)", "\(exam.minutes(extraTime: extraTime))"))
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
+            ForEach([IELTSSection.listening, .reading], id: \.self) { section in
+                Section(section == .listening ? "IELTS Listening" : "IELTS Academic Reading") {
+                    ForEach(MockExamSection.allTests(section), id: \.test) { exam in
+                        NavigationLink {
+                            MockExamView(exam: exam, extraTime: extraTime)
+                        } label: {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(exam.testNumber > 0 ? LfE("الاختبار %@", "Test %@", "\(exam.testNumber)")
+                                     : LE("اختبار تدريبي", "Practice test"))
+                                    .font(.headline)
+                                Text(LfE("%@ سؤالًا في %@ أجزاء • %@ دقيقة", "%@ questions in %@ parts • %@ minutes",
+                                         "\(exam.questions.count)", "\(exam.modules.count)", "\(exam.minutes(extraTime: extraTime))"))
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 4)
                         }
-                        .padding(.vertical, 4)
                     }
                 }
+            }
+            Section {
+                Text(LE("أسئلة الاختبارات التجريبية لا تظهر في التدريب، فالنتيجة تقيس مهارتك لا ذاكرتك. أول محاولة لكل اختبار هي التي تُحتسب في مؤشر الجاهزية.",
+                        "Mock questions never appear in practice, so the result measures skill, not memory. Only your first attempt at each test counts towards readiness."))
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
             }
         }
         .navigationTitle(LE("اختبار تجريبي كامل", "Full mock test"))
@@ -75,7 +83,9 @@ struct MockExamView: View {
             }
         }
         .screenBackground()
-        .navigationTitle(exam.section == .listening ? "IELTS Listening" : "IELTS Reading")
+        .navigationTitle(exam.testNumber > 0
+                         ? "\(exam.section == .listening ? "Listening" : "Reading") · Test \(exam.testNumber)"
+                         : (exam.section == .listening ? "IELTS Listening" : "IELTS Reading"))
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(started && result == nil)
         .toolbar {
@@ -147,7 +157,9 @@ struct MockExamView: View {
     // MARK: - Exam
 
     private var module: IELTSObjectiveModule { exam.modules[moduleIndex] }
-    private var answeredCount: Int { exam.questions.filter { !(answers[$0.id] ?? "").isEmpty }.count }
+    private var answeredCount: Int {
+        exam.questions.filter { !(answers[$0.id] ?? "").trimmingCharacters(in: .whitespaces).isEmpty }.count
+    }
 
     private var examView: some View {
         VStack(spacing: 0) {
@@ -163,9 +175,16 @@ struct MockExamView: View {
                     Text(L(module.titleAr))
                         .font(.title2.bold())
                         .accessibilityAddTraits(.isHeader)
+                    if !module.instructionsAr.isEmpty {
+                        Text(L(module.instructionsAr)).font(.subheadline).foregroundStyle(.secondary)
+                    }
                     source
                     ForEach(Array(module.questions.enumerated()), id: \.element.id) { offset, question in
-                        questionCard(question, number: questionNumber(offset))
+                        IELTSQuestionCard(question: question, number: questionNumber(offset),
+                                          answer: Binding(get: { answers[question.id] ?? "" },
+                                                          set: { answers[question.id] = $0 }),
+                                          marked: false,
+                                          showsInstruction: offset == 0 || module.questions[offset - 1].type != question.type)
                     }
                 }
                 .padding(AppTheme.screenPadding)
@@ -184,51 +203,16 @@ struct MockExamView: View {
                     .textSelection(.enabled)
             }
         } else {
-            InfoCard(title: L("المقطع الصوتي"), systemImage: "headphones") {
-                Button {
-                    playCounts[module.id, default: 0] += 1
-                    textToSpeech.speak(module.sourceText, accent: settings.accentVariant, rate: Float(settings.speechRate))
-                } label: {
-                    Label((playCounts[module.id] ?? 0) == 0 ? L("تشغيل المقطع") : LfE("إعادة المقطع (%@)", "Replay (%@)", "\(playCounts[module.id] ?? 0)"),
-                          systemImage: "play.circle.fill")
-                        .frame(maxWidth: .infinity, minHeight: 48, alignment: .leading)
-                }
-                .buttonStyle(.borderedProminent)
+            InfoCard(title: LfE("التسجيل: الجزء %@", "Recording: Part %@", "\(module.part)"), systemImage: "headphones") {
+                IELTSListeningPlayer(module: module, playCount: Binding(get: { playCounts[module.id] ?? 0 },
+                                                                         set: { playCounts[module.id] = $0 }))
+                    .id(module.id)
             }
         }
     }
 
     private func questionNumber(_ offset: Int) -> Int {
         exam.modules.prefix(moduleIndex).reduce(0) { $0 + $1.questions.count } + offset + 1
-    }
-
-    private func questionCard(_ question: ComprehensionQuestion, number: Int) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("\(number). \(question.prompt)")
-                .font(.headline)
-                .environment(\.layoutDirection, .leftToRight)
-            ForEach(question.choices, id: \.self) { choice in
-                let selected = answers[question.id] == choice
-                Button {
-                    answers[question.id] = choice
-                } label: {
-                    HStack {
-                        Image(systemName: selected ? "largecircle.fill.circle" : "circle")
-                            .accessibilityHidden(true)
-                        Text(choice).frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(12)
-                    .frame(minHeight: 48)
-                    .background(selected ? AppTheme.brand.opacity(0.14) : Color(uiColor: .secondarySystemBackground),
-                                in: RoundedRectangle(cornerRadius: 12))
-                }
-                .buttonStyle(.plain)
-                .environment(\.layoutDirection, .leftToRight)
-                .accessibilityAddTraits(selected ? [.isSelected] : [])
-            }
-        }
-        .padding(14)
-        .background(AppTheme.cardSurface, in: RoundedRectangle(cornerRadius: AppTheme.compactCornerRadius))
     }
 
     private var navigationBar: some View {
@@ -296,7 +280,7 @@ struct MockExamView: View {
                 InfoCard(title: LE("راجع إجاباتك", "Review your answers"), systemImage: "checkmark.circle") {
                     ForEach(exam.questions) { question in
                         let mine = answers[question.id] ?? ""
-                        let right = mine == question.answer
+                        let right = question.isCorrect(mine)
                         VStack(alignment: .leading, spacing: 4) {
                             Label(question.prompt, systemImage: right ? "checkmark.circle.fill" : "xmark.circle.fill")
                                 .foregroundStyle(right ? AppTheme.success : AppTheme.streak)
@@ -340,13 +324,13 @@ struct MockExamView: View {
             await container.progressRepository.recordPracticeSession(PracticeSessionRecord(
                 id: graded.sessionID(day: .now),
                 domain: exam.section == .listening ? .listening : .reading,
-                sourceID: exam.section == .listening ? "ielts-full-listening" : "ielts-full-reading",
+                sourceID: graded.sourceID,
                 titleAr: exam.section == .listening ? "IELTS Listening 40" : "IELTS Academic Reading 40",
                 level: .b2,
                 score: graded.score,
                 minutes: graded.minutesUsed,
                 createdAt: .now,
-                details: ["\(graded.correct)/\(graded.total)", "Band \(graded.band)", extraTime ? "extra-time" : "standard-time"]
+                details: ["\(graded.correct)/\(graded.total)", "Band \(graded.band)", extraTime ? "extra-time" : "standard-time", graded.test]
             ))
         }
     }

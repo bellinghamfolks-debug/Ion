@@ -191,6 +191,9 @@ struct ShadowingCoachView: View {
         let progress = await container.progressRepository.snapshot()
         sentences = ShadowingSentencePicker.sentences(catalog: catalog, progress: progress, level: session.selectedLevel)
         isLoading = false
+        // Each sentence is heard at the learner's speed and slowly; prepare both natural recordings now.
+        textToSpeech.prefetch(sentences, accent: settings.accentVariant, rate: Float(settings.speechRate))
+        textToSpeech.prefetch(sentences, accent: settings.accentVariant, rate: 0.32)
     }
 
     private func toggleRecording() {

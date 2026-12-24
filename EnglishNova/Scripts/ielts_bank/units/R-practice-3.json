@@ -1,0 +1,209 @@
+{
+ "title": "The Economics of the Four-Day Working Week: Competing Evidence",
+ "titleAr": "اقتصاديات أسبوع العمل المكون من أربعة أيام: أدلة متنافسة",
+ "contextAr": "يتناول هذا النص الأكاديمي الجدال الاقتصادي والاجتماعي حول تقليص أسبوع العمل إلى أربعة أيام، وتليه أسئلة تحديد آراء الكاتب، والاختيار من متعدد، ومطابقة الباحثين، وإكمال الفراغات.",
+ "passage": "A The standard five-day working week has long been treated as an immutable pillar of modern capitalism, yet its origins are surprisingly industrial and pragmatic. When vehicle magnate Henry Ford curtailed his factory operations from six days to five in 1926, the shift was driven less by humanitarian altruism than by a calculation: well-rested labourers demonstrated higher assembly-line efficiency and, crucially, had more leisure hours in which to purchase consumer goods. Nearly a century later, the global disruption of the COVID-19 pandemic ignited renewed interest in working patterns, transforming what had once been an eccentric corporate experiment into a mainstream economic debate. Central to contemporary discourse is the '100:80:100' model championed by various policy advocacy groups: employees retain 100 percent of their baseline remuneration for working 80 percent of their customary temporal allocation, provided they sustain 100 percent of their benchmark output. According to Dr Alistair Finch, a social historian at the Daneshill Institute, this framework represents the most fundamental reassessment of contractual labour since the post-war expansion of statutory annual leave.\n\nB Advocates of the compressed schedule point to a surge of empirical trials that appear to vindicate the concept. A flagship six-month trial orchestrated across dozens of organisations by the Brampton Institute, under the supervision of organizational psychologist Dr Clara Vance, documented remarkable operational benefits. Participating enterprises reported an average revenue growth of over 30 percent relative to comparable historical trading periods, while rates of employee absenteeism due to sickness plummeted by two-thirds. Furthermore, voluntary staff turnover fell dramatically, sparing companies substantial recruitment and onboarding expenditures. Vance maintains that the apparent paradox of maintaining output while shedding hours is explained by the elimination of workplace inefficiencies—notably excessive administrative communication, redundant meetings, and informal time-wasting. Freed from chronic fatigue, workers reportedly engaged in deeper concentration and more creative problem-solving. For companies operating in competitive professional sectors, such as digital marketing and bespoke software development, the four-day calendar rapidly evolved from a radical perk into an indispensable tool for attracting top-tier talent.\n\nC Despite these glowing preliminary scorecards, dissenting economists urge caution, identifying profound methodological vulnerabilities in the available evidence. Foremost among these criticisms is the issue of self-selection bias. The firms participating in prominent trials almost exclusively comprised forward-thinking enterprises whose leadership was already predisposed to flexible working models and whose commercial operations could readily accommodate non-linear schedules. Conversely, organisations with rigid production constraints or struggling balance sheets instinctively opted out. Professor Marcus Thorne, a specialist in labour economics at Kelling University, argues that the euphoric findings reflect a classic manifestation of the Hawthorne effect, wherein subjects temporarily alter their behaviour merely because they are conscious of being monitored. Thorne contends that initial spikes in enthusiasm inevitably decay over protracted timelines, masking underlying productivity deficits that only emerge once the novelty of the intervention subsides. Furthermore, many participating firms quietly relied on informal after-hours digital communication to sustain their contractual obligations, distorting true working figures.\n\nD A more intractable economic obstacle lies in sectoral incompatibility. While knowledge-work professionals can often condense twenty hours of collaborative deliberation into twelve through asynchronous messaging, capital-intensive or service-dependent industries operate under fundamentally different physical constraints. In healthcare, hospitality, public transit, and continuous-flow manufacturing, productivity is inherently bounded by temporal presence. A hospital cannot nurse patients twenty percent faster to compress a shift, nor can an urban bus network truncate driver schedules without either curtailing services or expanding its payroll. When municipal authorities in the Scandinavian city of Gothenburg piloted a reduced working week in eldercare facilities, quality of care rose, but the municipality was compelled to recruit over a hundred additional carers, generating a severe budgetary shortfall. As Thorne points out, imposing a universal four-day regime would effectively act as a regressive tax on labour-intensive public infrastructure, exacerbating structural deficits in sectors already battling acute workforce shortages.\n\nE Moreover, confusion frequently arises between a genuine reduction in working hours and the adoption of 'compressed hours', whereby employees perform their traditional forty-hour commitment across four ten-hour days. Far from alleviating occupational strain, this compressed configuration often generates acute cognitive and physical weariness. Workplace health specialist Dr Fiona Gallagher observed in a longitudinal study of assembly personnel that error rates escalated markedly during the ninth and tenth hours of prolonged shifts, leading to higher rates of equipment malfunctions and industrial accidents. In high-stakes environments, such as surgical wards or financial trading floors, sustained vigilance is an exhaustible cognitive resource; forcing personnel to endure prolonged spans of intense focus can undermine the very safety standards that regulation seeks to preserve. Gallagher emphasizes that without an authentic reduction in cumulative workload, compressing the schedule merely concentrates stress into tighter, more punishing temporal increments, ultimately negating the purported mental health advantages.\n\nF On a macroeconomic level, the broader consequences of a truncated working week remain deeply ambiguous. Proponents frequently claim that extended weekends stimulate consumer spending, boosting domestic tourism, recreational services, and cultural patronage. Nevertheless, macro-economist Dr Henrik Lindqvist suggests that this demand-side stimulus is accompanied by latent inflationary hazards. If aggregate labour supply contracts while wage levels remain legally pegged to previous thresholds, firms facing increased unit labour costs will inevitably pass those expenses onto consumers through higher retail prices. Environmental assertions are similarly double-edged. While fewer weekly commutes undeniably diminish urban vehicle emissions, empirical analysis indicates that three-day weekends frequently prompt energy-intensive leisure pursuits, including regional flights and elevated residential heating and cooling usage. Lindqvist warns that romanticised projections of carbon reduction overlook the complex and often counterproductive behavioural adaptations of modern affluent consumers.\n\nG Ultimately, the quest for a standardised four-day working week exposes the limits of applying monolithic labour policies to an increasingly fragmented economy. While modern technological tools—from automation to generative algorithms—undoubtedly enhance aggregate productivity, the benefits are distributed unevenly across occupations. Mandating an economy-wide contraction of working hours by legislative decree would almost certainly induce logistical paralysis in vital public services and penalise low-margin enterprises. Conversely, dismissing the movement entirely ignores the tangible dividends that forward-thinking organisations have unlocked through institutional redesign. The future of labour reform lies not in dogmatic conformity, but in sector-specific adjustments that acknowledge economic reality: granting flexibility where efficiency can compensate, while preserving operational durability where temporal presence remains indispensable.",
+ "questions": [
+  {
+   "id": "R-practice-3-q1",
+   "type": "ynng",
+   "prompt": "Henry Ford's introduction of the five-day week was primarily intended to enhance the welfare of his workforce.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "توضح الفقرة A أن قرار فورد لم يكن بدافع إنساني أو خيري ('less by humanitarian altruism') بل كان حساباً دقيقاً لرفع كفاءة العمال ومنحهم وقتاً لشراء السلع، لذا فالإجابة No."
+  },
+  {
+   "id": "R-practice-3-q2",
+   "type": "ynng",
+   "prompt": "Flaws in research methodology mean that initial findings supporting the four-day week may be misleading.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Yes",
+   "explanationAr": "يؤكد الكاتب في الفقرة C وجود ثغرات منهجية عميقة ('profound methodological vulnerabilities') مثل انحياز الاختيار الذاتي وتأثير هاوثورن، مما يجعل النتائج الإيجابية الأولية غير دقيقة."
+  },
+  {
+   "id": "R-practice-3-q3",
+   "type": "ynng",
+   "prompt": "The Gothenburg eldercare experiment succeeded in reducing working hours without causing financial strain.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "No",
+   "explanationAr": "تذكر الفقرة D أن تجربة غوتنبرغ أدت إلى 'عجز حاد في الميزانية' (severe budgetary shortfall) بسبب الحاجة إلى توظيف أكثر من مئة ممرض إضافي، مما يناقض الادعاء."
+  },
+  {
+   "id": "R-practice-3-q4",
+   "type": "ynng",
+   "prompt": "Workers in financial markets cope with ten-hour days better than manual assembly staff.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Not Given",
+   "explanationAr": "تتحدث الفقرة E عن أخطاء عمال التجميع وتشير إلى صالات التداول المالي كبيئات عالية المخاطر تتأثر بالإرهاق، لكن النص لا يقارن إطلاقاً بين قدرة الفئتين على التكيف مع ساعات العمل الطويلة."
+  },
+  {
+   "id": "R-practice-3-q5",
+   "type": "ynng",
+   "prompt": "A legally enforced four-day week across all industries would create severe disruptions.",
+   "choices": [
+    "Yes",
+    "No",
+    "Not Given"
+   ],
+   "answer": "Yes",
+   "explanationAr": "يتفق الكاتب مع هذا الطرح في الفقرة G، حيث يؤكد أن فرض تقليص ساعات العمل بمرسوم تشريعي على مستوى الاقتصاد ككل سيؤدي إلى 'شلل لوجستي' في الخدمات العامة الحيوية."
+  },
+  {
+   "id": "R-practice-3-q6",
+   "type": "mcq",
+   "prompt": "According to the writer, the trial conducted by the Brampton Institute showed that participating businesses:",
+   "choices": [
+    "spent considerably less money on recruiting and training new employees.",
+    "experienced a short-term decline in their overall financial turnover.",
+    "struggled to curtail unnecessary correspondence and formal meetings.",
+    "found that higher staff concentration disrupted innovative problem-solving."
+   ],
+   "answer": "spent considerably less money on recruiting and training new employees.",
+   "explanationAr": "تذكر الفقرة B أن معدل ترك العمل الطوعي انخفض كثيراً مما وفّر على الشركات تكاليف الاستقطاب والتدريب ('sparing companies substantial recruitment and onboarding expenditures')."
+  },
+  {
+   "id": "R-practice-3-q7",
+   "type": "mcq",
+   "prompt": "What limitation regarding the trial participants is highlighted in paragraph C?",
+   "choices": [
+    "They were already inclined to support adaptable working arrangements.",
+    "They suffered from declining profitability prior to taking part.",
+    "They were compelled to enter the trial by government regulations.",
+    "They represented an evenly balanced cross-section of industrial sectors."
+   ],
+   "answer": "They were already inclined to support adaptable working arrangements.",
+   "explanationAr": "تشير الفقرة C إلى انحياز الاختيار الذاتي، حيث كانت الشركات المشاركة تميل مسبقاً بطبيعتها إلى نماذج العمل المرنة ('already predisposed to flexible working models')."
+  },
+  {
+   "id": "R-practice-3-q8",
+   "type": "mcq",
+   "prompt": "The writer discusses sectors such as healthcare and public transit to illustrate that:",
+   "choices": [
+    "shorter hours inevitably require hiring additional workers to maintain operations.",
+    "digital technology can readily replace physical attendance in public services.",
+    "frontline workers tend to handle compressed schedules better than office staff.",
+    "municipal authorities are unwilling to invest in sustainable staffing solutions."
+   ],
+   "answer": "shorter hours inevitably require hiring additional workers to maintain operations.",
+   "explanationAr": "توضح الفقرة D أن الإنتاجية في هذه القطاعات ترتبط بالوجود الزمني، وبالتالي فإن تقليص الساعات يجبر المؤسسات على توظيف عمال إضافيين وزيادة نفقات الأجور ('expanding its payroll')."
+  },
+  {
+   "id": "R-practice-3-q9",
+   "type": "mcq",
+   "prompt": "In paragraph F, the writer suggests that claims of environmental gains from a four-day week:",
+   "choices": [
+    "ignore the extra energy consumed during longer weekend recreational activities.",
+    "fail to account for the increase in daily automobile traffic during the week.",
+    "assume that most citizens will stop using domestic heating systems.",
+    "overestimate the volume of carbon emitted by urban transport networks."
+   ],
+   "answer": "ignore the extra energy consumed during longer weekend recreational activities.",
+   "explanationAr": "تبين الفقرة F أن تقليل التنقل الأسبوعي يقابله قيام المستهلكين بأنشطة ترفيهية تستهلك طاقة مكثفة خلال عطلة نهاية الأسبوع الممتدة لثلاثة أيام ('energy-intensive leisure pursuits')."
+  },
+  {
+   "id": "R-practice-3-q10",
+   "type": "match",
+   "prompt": "Temporary increases in output may simply be caused by staff knowing that their performance is being studied.",
+   "choices": [
+    "Dr Alistair Finch",
+    "Dr Clara Vance",
+    "Professor Marcus Thorne",
+    "Dr Fiona Gallagher",
+    "Dr Henrik Lindqvist"
+   ],
+   "answer": "Professor Marcus Thorne",
+   "explanationAr": "في الفقرة C، يوضح البروفيسور ماركوس ثورن أن النتائج الإيجابية تعود إلى 'أثر هاوثورن'، حيث يعدل الأشخاص سلوكهم مؤقتاً لمجرد علمهم بأنهم يخضعون للمراقبة."
+  },
+  {
+   "id": "R-practice-3-q11",
+   "type": "match",
+   "prompt": "Extending daily shifts over fewer days leads to an increase in workplace errors and equipment damage.",
+   "choices": [
+    "Dr Alistair Finch",
+    "Dr Clara Vance",
+    "Professor Marcus Thorne",
+    "Dr Fiona Gallagher",
+    "Dr Henrik Lindqvist"
+   ],
+   "answer": "Dr Fiona Gallagher",
+   "explanationAr": "في الفقرة E، لاحظت الدكتورة فيونا غالاغر أن معدلات الأخطاء ارتفعت في الساعتين التاسعة والعاشرة، مما تسبب في تعطل المعدات والحوادث الصناعية."
+  },
+  {
+   "id": "R-practice-3-q12",
+   "type": "match",
+   "prompt": "A reduction in overall working hours risks pushing up retail prices for consumers.",
+   "choices": [
+    "Dr Alistair Finch",
+    "Dr Clara Vance",
+    "Professor Marcus Thorne",
+    "Dr Fiona Gallagher",
+    "Dr Henrik Lindqvist"
+   ],
+   "answer": "Dr Henrik Lindqvist",
+   "explanationAr": "في الفقرة F، يحذر الدكتور هنريك ليندكفيست من مخاطر تضخمية، حيث ستضطر الشركات التي ترتفع تكاليف العمالة لديها إلى نقل هذه التكاليف إلى المستهلكين عبر أسعار أعلى."
+  },
+  {
+   "id": "R-practice-3-q13",
+   "type": "gap",
+   "prompt": "Advocates argue that businesses can sustain productivity by targeting and removing ____.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "workplace inefficiencies",
+   "acceptable": [
+    "workplace inefficiencies",
+    "inefficiencies"
+   ],
+   "explanationAr": "تذكر الفقرة B أن الحفاظ على الإنتاجية رغم خفض الساعات يُعزى إلى 'التخلص من أوجه القصور في مكان العمل' (elimination of workplace inefficiencies)."
+  },
+  {
+   "id": "R-practice-3-q14",
+   "type": "gap",
+   "prompt": "In high-pressure professions, safety standards may be compromised if staff are forced to endure long periods of ____.",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "answer": "intense focus",
+   "acceptable": [
+    "intense focus",
+    "focus"
+   ],
+   "explanationAr": "توضح الفقرة E أن إجبار الموظفين في بيئات العمل عالية الضغط على تحمل فترات طويلة من 'التركيز الشديد' (intense focus) يمكن أن يقوض معايير السلامة."
+  }
+ ],
+ "id": "R-practice-3",
+ "kind": "reading",
+ "set": "practice",
+ "part": 3,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [
+   "In paragraph A, the phrase 'calculated calculation' is redundant and unnatural English."
+  ],
+  "decisions": [
+   {
+    "id": "R-practice-3-q14",
+    "verdict": "rewrite",
+    "reason": "Rewritten to remove redundancy and ambiguity, targeting 'intense focus' naturally based on the text 'endure prolonged spans of intense focus'."
+   }
+  ]
+ }
+}

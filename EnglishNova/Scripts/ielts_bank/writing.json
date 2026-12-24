@@ -1,0 +1,204 @@
+{
+ "tasks": [
+  {
+   "id": "ielts-w-renewable-energy-trends",
+   "type": "academicTask1",
+   "prompt": "The data below shows solar power generation in terawatt-hours (TWh) across three European countries between 2010 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "accessibleSourceDescription": "A line graph showing annual solar electricity production in terawatt-hours (TWh) from 2010 to 2022 at four-year intervals for Germany, Spain, and the United Kingdom. \n- Germany: In 2010, production stood at 12 TWh. It increased sharply to 36 TWh in 2014, rose steadily to 46 TWh in 2018, and reached a peak of 60 TWh in 2022.\n- Spain: Production began at 7 TWh in 2010, climbed to 14 TWh in 2014, plateaued slightly at 13 TWh in 2018, before surging to 30 TWh in 2022.\n- United Kingdom: Output was negligible in 2010 at 0.1 TWh, expanded rapidly to 4 TWh in 2014, jumped to 13 TWh in 2018 (matching Spain), and finished at 14 TWh in 2022.",
+   "focusWords": [
+    "upward trend",
+    "negligible",
+    "surged",
+    "plateaued",
+    "steep rise",
+    "output"
+   ],
+   "checklistAr": [
+    "كتابة مقدمة تعيد صياغة السؤال مع ذكر الفترة الزمنية ووحدة القياس (TWh).",
+    "تقديم نظرة عامة (Overview) توضح الاتجاه التصاعدي العام وتفوّق ألمانيا.",
+    "مقارنة الأرقام بدقة مع ذكر أرقام محددة لكل دولة (مثل تعادل إسبانيا وبريطانيا في 2018).",
+    "تجنب إبداء أي رأي شخصي أو تفسير لأسباب الزيادة."
+   ]
+  },
+  {
+   "id": "ielts-w-public-transport-commuters",
+   "type": "academicTask1",
+   "prompt": "The data below shows the number of daily commuters, in thousands, using three modes of public transport in four metropolitan cities in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "accessibleSourceDescription": "A bar chart comparing daily commuter numbers in thousands across three modes of transit (Bus, Underground Metro, and Suburban Rail) in four cities (London, Tokyo, Paris, and Melbourne) during 2023.\n- London: Bus carries 1,800 thousand; Underground Metro carries 3,200 thousand; Suburban Rail carries 1,100 thousand.\n- Tokyo: Bus carries 900 thousand; Underground Metro carries 6,800 thousand; Suburban Rail carries 4,500 thousand.\n- Paris: Bus carries 1,200 thousand; Underground Metro carries 4,100 thousand; Suburban Rail carries 1,400 thousand.\n- Melbourne: Bus carries 400 thousand; Underground Metro carries 600 thousand; Suburban Rail carries 850 thousand.",
+   "focusWords": [
+    "predominant",
+    "commuters",
+    "mode of transport",
+    "outstripped",
+    "respectively",
+    "substantial margin"
+   ],
+   "checklistAr": [
+    "كتابة نظرة عامة تبرز أن طوكيو تسجل أعلى استخدام للمترو بينما ملبورن هي الأقل عموماً.",
+    "توضيح تفوق المترو في ثلاث مدن مقابل تفوق القطار الضواحي في ملبورن.",
+    "استخدام صيغ المقارنة والتفضيل بدقة (مثل highest, lowest, outnumber).",
+    "الالتزام بذكر الأرقام بآلاف الركاب (thousands) دون إغفال وحدات القياس."
+   ]
+  },
+  {
+   "id": "ielts-w-household-expenditure-shift",
+   "type": "academicTask1",
+   "prompt": "The data below shows the proportion of spending by average households across five categories in an Asian country in 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "accessibleSourceDescription": "Two pie charts showing household expenditure breakdown as percentages across five sectors in 1990 and 2020.\n- 1990: Food and drink accounted for 42%; Housing and utilities made up 22%; Clothing represented 14%; Transport accounted for 12%; Leisure and entertainment constituted 10% (Total: 100%).\n- 2020: Housing and utilities became the largest category at 34%; Food and drink halved to 21%; Transport increased to 19%; Leisure and entertainment grew to 19%; Clothing dropped to 7% (Total: 100%).",
+   "focusWords": [
+    "proportion",
+    "expenditure",
+    "constituted",
+    "halved",
+    "allocated",
+    "dominant category"
+   ],
+   "checklistAr": [
+    "صياغة نظرة عامة توضح التحول الجذري من الإنفاق الأكبر على الغذاء إلى السكن والترفيه.",
+    "تجميع الفئات المتراجعة (الغذاء والملابس) والفئات المتصاعدة (السكن والنقل والترفيه) منطقياً.",
+    "استخدام مفردات النسب المئوية مثل (accounted for, made up, comprised).",
+    "التأكد من المقارنة بين العامين بدلاً من سرد كل سنة على حدة."
+   ]
+  },
+  {
+   "id": "ielts-w-recycled-paper-production",
+   "type": "academicTask1",
+   "prompt": "The data below describes the stages involved in manufacturing recycled cardboard packaging from recovered waste paper.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "accessibleSourceDescription": "A linear industrial process flowchart consisting of six sequential stages:\nStage 1 - Collection and Sorting: Waste paper and used cardboard are collected from curbside bins and commercial sites, then sorted at a facility to eliminate plastic, metal, and foreign contaminants.\nStage 2 - Shredding and Pulping: Cleaned paper is mechanically shredded into small strips and mixed with warm water and mild chemicals in a hydropulper to create a thick fibrous slurry (pulp).\nStage 3 - De-inking and Filtering: The pulp passes through rotating mesh centrifuges and air-flotation tanks to strip out printing inks, adhesives, and minute impurities.\nStage 4 - Blending: The purified pulp is mixed with a small proportion (around 10%) of virgin wood fibres to reinforce structural tensile strength.\nStage 5 - Rolling and Drying: The mixture is squeezed between heavy heated steel rollers to extract excess moisture, flattening the fibres into dense cardboard sheets.\nStage 6 - Cutting and Folding: The finished cardboard sheets are cut by automated blades and folded into corrugated packaging cartons ready for distribution.",
+   "focusWords": [
+    "subsequently",
+    "slurry",
+    "impurities",
+    "reinforced",
+    "moisture",
+    "mechanical"
+   ],
+   "checklistAr": [
+    "استخدام صيغة المبني للمجهول (Passive Voice) لأن العملية صناعية غير مقترنة بفاعل محدد.",
+    "استعمال أدوات الربط الزمني والمرحلي (First, subsequently, following this, finally).",
+    "كتابة نظرة عامة تذكر عدد المراحل الكلية ومن أين تبدأ وأين تنتهي العملية.",
+    "تغطية كل مرحلة من المراحل الست دون حذف أي خطوة رئيسية."
+   ]
+  },
+  {
+   "id": "ielts-w-university-international-students",
+   "type": "academicTask1",
+   "prompt": "The data below shows international student enrolments and average annual tuition fees in pounds sterling (£) across four university faculties in a British institution in 2015 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "accessibleSourceDescription": "A comparative table displaying student numbers and average tuition fees (£) for four faculties in 2015 and 2022:\n- Engineering: 2015 enrolments were 1,450 students with an average fee of £18,500; by 2022, enrolments climbed to 2,100 students and fees increased to £25,000.\n- Business Studies: 2015 enrolments were 2,200 students with fees at £16,000; by 2022, enrolments expanded to 3,050 students and fees rose to £22,500.\n- Medicine: 2015 enrolments were 420 students with fees at £28,000; by 2022, enrolments increased marginally to 460 students, while fees jumped to £38,000.\n- Humanities: 2015 enrolments were 890 students with fees at £13,500; by 2022, enrolments dropped to 620 students, whereas fees climbed to £17,000.",
+   "focusWords": [
+    "enrolment",
+    "tuition fees",
+    "substantial increase",
+    "marginal rise",
+    "exception",
+    "costliest"
+   ],
+   "checklistAr": [
+    "ذكر النظرة العامة التي توضح ارتفاع الرسوم في كل الكليات مع انخفاض أعداد طلاب الإنسانيات كاستثناء وحيد.",
+    "تسليط الضوء على أن الطب ظل دائماً الأعلى رسوماً والأقل استيعاباً للطلاب.",
+    "تنظيم الفقرات بمقارنة منطقية (مثلاً الكليات المتوسعة مقابل الكلية المتراجعة).",
+    "توثيق أرقام الرسوم مع رمز العملة (£) وأعداد الطلاب بدقة خالية من الأخطاء النقلية."
+   ]
+  },
+  {
+   "id": "ielts-w-remote-working-productivity",
+   "type": "task2",
+   "prompt": "Some professionals argue that employers should permit all office staff to work from home on a permanent basis. Others believe that mandatory office attendance is vital for commercial success and staff development.\n\nTo what extent do you agree or disagree with the view that employees should be allowed to work remotely permanently?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "accessibleSourceDescription": null,
+   "focusWords": [
+    "productivity",
+    "collaboration",
+    "autonomy",
+    "workplace cohesion",
+    "flexibility",
+    "professional development"
+   ],
+   "checklistAr": [
+    "تحديد موقفك الشخصي بوضوح منذ المقدمة والمحافظة عليه طوال المقال (Clear Position).",
+    "تطوير فقرتين رئيسيتين تدعمان حجتك مع تقديم أمثلة منطقية وشرح كافٍ.",
+    "استخدام لغة أكاديمية رسمية وتجنب التعميم المطلق دون مسوغات.",
+    "إعادة صياغة الموقف والأفكار في الخاتمة دون إضافة أفكار جديدة مفاجئة."
+   ]
+  },
+  {
+   "id": "ielts-w-university-tuition-funding",
+   "type": "task2",
+   "prompt": "Some people believe that tertiary education should be fully funded by the state for all qualifying students. Others, however, argue that students themselves should bear the financial burden of their tuition because higher education primarily yields private personal benefits.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "accessibleSourceDescription": null,
+   "focusWords": [
+    "meritocracy",
+    "subsidise",
+    "financial burden",
+    "socio-economic mobility",
+    "return on investment",
+    "fiscal constraints"
+   ],
+   "checklistAr": [
+    "مناقشة الرأي الأول (التعليم المجاني الممول حكومياً) في فقرة مستقلة متوازنة.",
+    "مناقشة الرأي الثاني (دفع الرسوم من قبل الطالب) في فقرة منفصلة بحجج مقنعة.",
+    "إبداء رأيك بوضوح وتبريره مع ترجيح كفة أحدهما أو تقديم حل توفيقي مدروس.",
+    "الربط المنطقي بين الأفكار باستخدام أدوات التعارض والإضافة المناسبة."
+   ]
+  },
+  {
+   "id": "ielts-w-cashless-society-evaluation",
+   "type": "task2",
+   "prompt": "In an increasing number of countries, electronic transactions and mobile payments are replacing physical notes and coins entirely.\n\nDo the advantages of transitioning to a completely cashless society outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "accessibleSourceDescription": null,
+   "focusWords": [
+    "convenience",
+    "cybersecurity",
+    "financial exclusion",
+    "transparency",
+    "illicit activities",
+    "vulnerability"
+   ],
+   "checklistAr": [
+    "الإجابة بوضوح على سؤال ما إذا كانت الإيجابيات تفوق السلبيات (الترجيح).",
+    "تخصيص فقرة للمزايا (مثل مكافحة الجرائم والسرعة) وفقرة للسلبيات (كاستبعاد كبار السن ومخاطر القرصنة).",
+    "إظهار المقارنة التحليلية التي تبين لماذا ترجح إحدى الكفتين على الأخرى.",
+    "استخدام مفردات متخصصة في الاقتصاد الرقمي والأمن المعلوماتي."
+   ]
+  },
+  {
+   "id": "ielts-w-fast-fashion-waste",
+   "type": "task2",
+   "prompt": "The rapid expansion of the low-cost clothing sector, commonly known as 'fast fashion', has led to unprecedented textile waste and severe environmental degradation worldwide.\n\nWhat are the main causes of this trend, and what effective measures can be implemented to address the problems it creates?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "accessibleSourceDescription": null,
+   "focusWords": [
+    "consumerism",
+    "disposable",
+    "environmental degradation",
+    "regulation",
+    "sustainable",
+    "landfill"
+   ],
+   "checklistAr": [
+    "شرح الأسباب الرئيسية في فقرة (مثل انخفاض الأسعار، الدعاية على وسائل التواصل، ثقافة الاستهلاك السريع).",
+    "اقتراح حلول قابلة للتطبيق في فقرة أخرى (مثل الضرائب البيئية، دعم الملابس المعاد تدويرها، توعية المستهلك).",
+    "التأكد من أن كل حل مقترح يعالج سبباً محدداً ورد في المقال.",
+    "تنسيق المقال في أربع فقرات واضحة: مقدمة، أسباب، حلول، خاتمة."
+   ]
+  },
+  {
+   "id": "ielts-w-heritage-languages-youth",
+   "type": "task2",
+   "prompt": "In many immigrant and minority communities, children and adolescents often choose not to speak or maintain their ancestral mother tongue, favouring the majority national language instead.\n\nWhy does this occur?\nIs it important for minority communities to preserve their heritage languages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "accessibleSourceDescription": null,
+   "focusWords": [
+    "assimilation",
+    "cultural identity",
+    "intergenerational",
+    "linguistic heritage",
+    "peer pressure",
+    "bilingualism"
+   ],
+   "checklistAr": [
+    "الإجابة المباشرة والكاملة على كلا السؤالين المطروحين في نص الموضوع.",
+    "تخصيص فقرة لجذور المشكلة (مثل ضغط الأقران، الرغبة في الاندماج المدرسي والمهني).",
+    "تخصيص فقرة لأهمية حفظ اللغة (مثل تعزيز الهوية، التواصل مع الأجداد، التنوع الثقافي).",
+    "استخدام أدوات الربط المعنوي لضمان سلاسة الانتقال بين أسباب الظاهرة وأهمية الحفاظ عليها."
+   ]
+  }
+ ]
+}

@@ -161,7 +161,7 @@ struct IELTSBandSixView: View {
         case .correction:
             NavigationLink { MistakeNotebookView() } label: { card }.buttonStyle(.plain)
         case .mock:
-            NavigationLink { IELTSObjectiveMockRecorderView() } label: { card }.buttonStyle(.plain)
+            NavigationLink { MockExamHubView() } label: { card }.buttonStyle(.plain)
         }
     }
 
@@ -209,19 +209,24 @@ struct IELTSBandSixView: View {
 
     private var scoreGuide: some View {
         InfoCard(title: L("قياس أقرب إلى الاختبار"), systemImage: "doc.text.magnifyingglass") {
-            Text(L("بعد حل نموذج كامل، سجّل عدد الإجابات الصحيحة من 40. يستهدف Band 6 عادةً قرابة 23 في Listening وAcademic Reading، وقد تختلف الحدود قليلًا بين النماذج."))
+            Text(L("يستهدف Band 6 عادةً قرابة 23 من 40 في Listening وAcademic Reading، وقد تختلف الحدود قليلًا بين النماذج."))
+            NavigationLink { MockExamHubView() } label: {
+                Label(L("اختبار تجريبي كامل بتوقيت حقيقي"), systemImage: "timer")
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .frame(minHeight: 48)
+            }
             NavigationLink { IELTSObjectivePracticeView(section: .listening) } label: {
-                Label(L("تدريب Listening: أربع وحدات و40 سؤالًا"), systemImage: "headphones")
+                Label(L("تدريب Listening بالأجزاء الأربعة"), systemImage: "headphones")
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .frame(minHeight: 48)
             }
             NavigationLink { IELTSObjectivePracticeView(section: .reading) } label: {
-                Label(L("تدريب Academic Reading: أربع وحدات و40 سؤالًا"), systemImage: "book.pages.fill")
+                Label(L("تدريب Academic Reading بالنصوص الثلاثة"), systemImage: "book.pages.fill")
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .frame(minHeight: 48)
             }
             NavigationLink { IELTSObjectiveMockRecorderView() } label: {
-                Label(L("سجل نتيجة محاكاة كاملة"), systemImage: "square.and.pencil")
+                Label(L("سجّل نتيجة اختبار كامل حللته خارج التطبيق"), systemImage: "square.and.pencil")
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .frame(minHeight: 48)
             }
@@ -265,16 +270,21 @@ struct IELTSWritingPracticeView: View {
     @State private var evaluation: IELTSWritingEvaluation?
     @State private var startedAt = Date()
     @State private var savedTaskID: String?
+    @State private var examiner: IELTSExaminerReport?
+    @State private var isMarking = false
+    @State private var examinerNote: String?
 
-    private var task: IELTSWritingTask {
-        IELTSBandSixEngine.writingTasks[taskIndex % IELTSBandSixEngine.writingTasks.count]
-    }
+    private var tasks: [IELTSWritingTask] { IELTSObjectiveLibrary.writingTasks }
+    private var task: IELTSWritingTask { tasks[taskIndex % tasks.count] }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 Text(task.type.titleAr).font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
                 Text(Lf("الوقت المستهدف %@ دقيقة • الحد الأدنى %@ كلمة", "\(task.type.recommendedMinutes)", "\(task.type.minimumWords)"))
+                    .foregroundStyle(.secondary)
+                Text(LfE("المهمة %@ من %@", "Task %@ of %@", "\(taskIndex % tasks.count + 1)", "\(tasks.count)"))
+                    .font(.caption)
                     .foregroundStyle(.secondary)
 
                 InfoCard(title: L("السؤال"), systemImage: "doc.text.fill") {
@@ -313,13 +323,24 @@ struct IELTSWritingPracticeView: View {
                         .foregroundStyle(wordCount >= task.type.minimumWords ? Color.secondary : Color.orange)
                 }
 
-                PrimaryButton(title: L("حلل بالمعايير الأربعة"), systemImage: "text.magnifyingglass") {
+                PrimaryButton(title: L("قيّم إجابتي بالمعايير الأربعة"), systemImage: "text.magnifyingglass") {
                     analyze()
                 }
-                .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || isMarking)
 
-                if let evaluation {
-                    evaluationCard(evaluation)
+                if isMarking {
+                    ProgressView(LE("المصحح يقرأ إجابتك…", "The examiner is reading your answer…"))
+                        .frame(maxWidth: .infinity)
+                }
+                if let examiner {
+                    IELTSExaminerReportCard(report: examiner, isSpeaking: false)
+                } else if let examinerNote {
+                    Label(examinerNote, systemImage: "info.circle").font(.caption).foregroundStyle(.secondary)
+                }
+                if let evaluation, !isMarking {
+                    if examiner == nil {
+                        evaluationCard(evaluation)
+                    }
                     Button(L("المهمة التالية")) { nextTask() }
                         .buttonStyle(.borderedProminent)
                         .frame(minHeight: 48)
@@ -364,25 +385,50 @@ struct IELTSWritingPracticeView: View {
         savedTaskID = task.id
         let elapsed = max(1, Int(Date().timeIntervalSince(startedAt) / 60))
         let measuredMinutes = min(task.type.recommendedMinutes, elapsed)
+        let currentTask = task
+        let text = draft
         Task {
+            // The examiner's marking when the learner is signed in; the device's quick check otherwise.
+            var band = value.estimatedBand
+            var details = value.improvementsAr
+            if IELTSExaminerService.shared.isAvailable {
+                isMarking = true
+                switch await IELTSExaminerService.shared.markWriting(text, task: currentTask) {
+                case .success(let report):
+                    examiner = report
+                    band = report.band
+                    details = report.priorities
+                    AccessibilityNotification.Announcement(LfE("تقدير المصحح Band %@", "Examiner's band %@", String(format: "%.1f", report.band))).post()
+                case .failure(let error):
+                    examinerNote = error == .limit
+                        ? LE("بلغت حد التقييم اليوم؛ هذا تقييم الجهاز السريع.", "Today's marking limit is reached; this is the quick on-device check.")
+                        : LE("تعذر الوصول إلى المصحح؛ هذا تقييم الجهاز السريع.", "The examiner is unavailable; this is the quick on-device check.")
+                }
+                isMarking = false
+            } else {
+                examinerNote = LE("سجّل الدخول ليقيّم المصحح إجابتك بالتفصيل. هذا تقييم الجهاز السريع.",
+                                  "Sign in for the examiner's detailed marking. This is the quick on-device check.")
+            }
             await container.progressRepository.recordPracticeSession(.init(
                 id: UUID().uuidString,
                 domain: .writing,
-                sourceID: task.id,
-                titleAr: task.type.titleAr,
+                sourceID: currentTask.id,
+                titleAr: currentTask.type.titleAr,
                 level: session.selectedLevel,
-                score: IELTSBandSixEngine.practicePerformance(forEstimatedBand: value.estimatedBand),
+                score: IELTSBandSixEngine.practicePerformance(forEstimatedBand: band),
                 minutes: measuredMinutes,
                 createdAt: .now,
-                details: value.improvementsAr
+                details: details
             ))
         }
     }
 
     private func nextTask() {
-        taskIndex = (taskIndex + 1) % IELTSBandSixEngine.writingTasks.count
+        taskIndex = (taskIndex + 1) % tasks.count
         draft = ""
         evaluation = nil
+        examiner = nil
+        examinerNote = nil
         savedTaskID = nil
         startedAt = .now
     }

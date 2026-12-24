@@ -1,0 +1,199 @@
+{
+ "title": "The Mechanisms of Coral Reef Regeneration Following Thermal Stress",
+ "titleAr": "آليات تجدد الشعاب المرجانية بعد الإجهاد الحراري",
+ "contextAr": "يتناول هذا النص الأكاديمي كيفية تعافي الشعاب المرجانية بعد موجات الحر البحرية، ويتضمن أسئلة مطابقة العناوين، والاختيار من متعدد، وإكمال الفراغات في ملخص.",
+ "passage": "A Coral reefs represent some of the most biodiverse marine ecosystems on Earth, housing nearly a quarter of all marine species despite occupying less than one per cent of the ocean floor. However, prolonged surges in sea surface temperatures have increasingly triggered severe thermal stress across tropical waters. Under elevated temperatures, the delicate symbiotic bond between stony coral polyps and their internal photosynthetic partners, microscopic dinoflagellate algae known as zooxanthellae, rapidly destabilises. When heat and intense solar radiation overwhelm the photosynthetic machinery of the algae, they begin producing toxic reactive oxygen molecules. To preserve their own cellular integrity, the host polyps expel these endosymbionts, causing the coral to turn completely white in a phenomenon termed coral bleaching. Although bleached corals are not immediately dead, they are deprived of their primary nutritional source—the sugars produced through algal photosynthesis. Without a swift return to tolerable ambient temperatures, starved colonies succumb to mortality or opportunistic microbial infections within weeks.\n\nB When thermal spikes subside before reaching lethal thresholds, the surviving colonies initiate a complex cellular recovery process. Recovery primarily hinges on repopulating the pale skeletal tissue with viable symbiotic algae. Marine biologists have discovered that corals do not rely on a single uniform algal strain; rather, they host diverse assemblages of symbionts with differing physiological profiles. During and immediately following a thermal anomaly, colonies frequently undergo what researchers term 'symbiont shuffling'. In this internal restructuring, heat-sensitive algae from common genera are gradually replaced by hardier, thermo-tolerant varieties, such as those within the genus Durusdinium. While these resilient microalgae allow the coral host to withstand elevated temperatures and avert immediate starvation, the adaptation involves a notable ecological trade-off. Thermo-tolerant symbionts typically translocate significantly fewer carbon compounds to their host, resulting in substantially slower skeletal calcification and reduced reproductive output during the subsequent breeding cycle.\n\nC Where adult colonies experience high mortality, recovery shifts from internal physiological resilience to external demographic replenishment. This secondary phase relies on larval recruitment, wherein free-swimming coral larvae settle upon degraded reef surfaces to establish new colonies. Mass synchronous spawning events release millions of gametes into the water column, where fertilisation occurs near the surface. The resulting planula larvae are transported across vast distances by oceanic currents, occasionally drifting from resilient offshore atolls or cooler upwelling zones that escaped the worst heat impacts. However, successful settlement is far from automatic. Larvae demonstrate selective behaviour, actively searching for suitable substrates using sensory receptors. They are especially drawn to patches encrusted with crustose coralline algae, a pinkish calcifying organism that exudes specific chemical attractants while preventing sediment build-up. If the seabed is covered instead by fine silt or toxic bacterial mats, the fragile larvae perish before they can anchor and metamorphose into polyps.\n\nD The window of opportunity for newly settled coral recruits is narrow and fiercely contested by fast-growing competitors. In the aftermath of mass bleaching, bare limestone frameworks provide an ideal platform for opportunistic turf algae and sprawling macroalgae, which expand at rates far outstripping slow-growing stony corals. If left unchecked, these dense algal carpets trap sediment, shade young coral recruits, and even release chemical compounds that suppress coral growth. Consequently, the presence of robust herbivore populations is critical to maintaining an open substrate. Grazing reef organisms, most notably parrotfish, surgeonfish, and long-spined sea urchins, continually scrape and crop the burgeoning algal meadows. By maintaining low algal biomass, herbivores inadvertently create bare patches of calcium carbonate where coral planulae can firmly attach. Ecosystem surveys consistently demonstrate that marine reserves enforcing strict bans on herbivorous fish extraction recover their hard coral cover twice as rapidly as unmanaged areas following thermal shocks.\n\nE Recovery dynamics are also profoundly shaped by the physical architecture of the reef itself and adjacent hydrographic features. Deep-water reef habitats, situated in mesophotic zones between thirty and one hundred and fifty metres below the surface, generally experience attenuated thermal stress because warmer water remains stratified near the surface. These cooler depths can act as natural reservoirs, sheltering reproductive colonies that supply larvae to damaged shallow-water habitats above. Furthermore, complex physical topographies produce localised microclimates. Towering coral bommies, vertical drop-offs, and submarine ridges cast shifting shadows throughout the day, providing transient relief from damaging ultraviolet radiation. Similarly, internal tidal waves and coastal upwelling periodically pump deep, nutrient-rich, cooler oceanic water into shallow lagoons, effectively reducing surrounding sea temperatures by several crucial fractions of a degree. These physical buffers mean that coral damage across a single archipelago is rarely homogeneous, leaving scattered pockets of vitality from which broader regeneration can radiate.\n\nF Recognising that natural recovery mechanisms are frequently outpaced by the accelerating frequency of marine heatwaves, conservationists are turning towards active restorative interventions. Techniques such as micro-fragmentation involve cutting healthy, heat-adapted donor corals into tiny pieces, which stimulates an accelerated healing response and causes them to grow up to twenty times faster than normal. These cultured fragments are reared in land-based nurseries before being transplanted onto degraded reefs. Concurrently, researchers are pioneering larval propagation, collecting wild spawn during mass reproductive events, nurturing the developing planulae in floating enclosures, and releasing dense concentrations directly over devastated reefs. However, marine scientists widely caution that such technical restorations cannot succeed in isolation. Active interventions merely buy time; without decisive reductions in greenhouse gas emissions alongside local measures to curtail agricultural runoff and overfishing, even the most innovative restoration efforts risk being wiped out by the next inevitable thermal pulse.",
+ "questions": [
+  {
+   "id": "R-practice-2-q1",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph B.",
+   "choices": [
+    "The influence of structural features and microclimates",
+    "Internal adaptation and its associated penalties",
+    "How human activities prevent any meaningful coral revival",
+    "The arrival and establishment of new organisms",
+    "Artificial assistance and its inherent limitations",
+    "Why algae outcompete herbivores after bleaching",
+    "The vital role of grazers in clearing space"
+   ],
+   "answer": "Internal adaptation and its associated penalties",
+   "explanationAr": "تتناول الفقرة B عملية 'تبديل الكائنات المتعايشة' (symbiont shuffling) داخل أنسجة المرجان، وتوضح المقايضة البيئية المترتبة على ذلك والمتمثلة في بطء النمو وانخفاض التكاثر."
+  },
+  {
+   "id": "R-practice-2-q2",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph C.",
+   "choices": [
+    "The influence of structural features and microclimates",
+    "Internal adaptation and its associated penalties",
+    "How human activities prevent any meaningful coral revival",
+    "The arrival and establishment of new organisms",
+    "Artificial assistance and its inherent limitations",
+    "Why algae outcompete herbivores after bleaching",
+    "The vital role of grazers in clearing space"
+   ],
+   "answer": "The arrival and establishment of new organisms",
+   "explanationAr": "تركز الفقرة C على انتقال يرقات المرجان عبر التيارات البحرية واستقرارها وتثبيتها على الأسطح الصخرية المناسبة لإنشاء مستعمرات جديدة."
+  },
+  {
+   "id": "R-practice-2-q3",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph D.",
+   "choices": [
+    "The influence of structural features and microclimates",
+    "Internal adaptation and its associated penalties",
+    "How human activities prevent any meaningful coral revival",
+    "The arrival and establishment of new organisms",
+    "Artificial assistance and its inherent limitations",
+    "Why algae outcompete herbivores after bleaching",
+    "The vital role of grazers in clearing space"
+   ],
+   "answer": "The vital role of grazers in clearing space",
+   "explanationAr": "توضح الفقرة D دور الأسماك العاشبة وقنافذ البحر في التغذي على الطحالب وتفريغ مساحات خالية على الهيكل الكلسي لتمكين اليرقات من الالتصاق."
+  },
+  {
+   "id": "R-practice-2-q4",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph E.",
+   "choices": [
+    "The influence of structural features and microclimates",
+    "Internal adaptation and its associated penalties",
+    "How human activities prevent any meaningful coral revival",
+    "The arrival and establishment of new organisms",
+    "Artificial assistance and its inherent limitations",
+    "Why algae outcompete herbivores after bleaching",
+    "The vital role of grazers in clearing space"
+   ],
+   "answer": "The influence of structural features and microclimates",
+   "explanationAr": "تشرح الفقرة E كيف تسهم الخصائص الطبوغرافية للمرجان والمناطق العميقة والتيارات المائية الباردة في تشكيل مناخات موضعية دقيقة تحمي المرجان وتدعم تعافيه."
+  },
+  {
+   "id": "R-practice-2-q5",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph F.",
+   "choices": [
+    "The influence of structural features and microclimates",
+    "Internal adaptation and its associated penalties",
+    "How human activities prevent any meaningful coral revival",
+    "The arrival and establishment of new organisms",
+    "Artificial assistance and its inherent limitations",
+    "Why algae outcompete herbivores after bleaching",
+    "The vital role of grazers in clearing space"
+   ],
+   "answer": "Artificial assistance and its inherent limitations",
+   "explanationAr": "تعرض الفقرة F التدخلات البشرية مثل التجزئة الدقيقة وتربية اليرقات، لكنها تحذر من محدوديتها وفشلها المحتمل ما لم يُعالج الاحتباس الحراري والملوثات."
+  },
+  {
+   "id": "R-practice-2-q6",
+   "type": "mcq",
+   "prompt": "According to paragraph A, coral polyps eject their zooxanthellae during marine heatwaves because",
+   "choices": [
+    "the polyps are attempting to ingest alternative sources of nutrition.",
+    "the algae begin generating chemical particles that harm the host.",
+    "the surrounding water becomes saturated with harmful bacteria.",
+    "solar radiation physically detaches the algae from coral skeletons."
+   ],
+   "answer": "the algae begin generating chemical particles that harm the host.",
+   "explanationAr": "تذكر الفقرة A أن ارتفاع الحرارة يجعل الطحالب تنتج جزيئات أكسجين تفاعلية سامة، مما يدفع المرجان لطردها حفاظاً على سلامته الخلوية. أما البكتيريا الانتهازية فتصيب المرجان لاحقاً نتيجة الجوع وليس قبل طرد الطحالب."
+  },
+  {
+   "id": "R-practice-2-q7",
+   "type": "mcq",
+   "prompt": "In paragraph B, what drawback is associated with corals hosting Durusdinium algae?",
+   "choices": [
+    "They make the coral colonies more vulnerable to abrupt cold snaps.",
+    "They attract aggressive competitors to the surrounding limestone.",
+    "They provide the coral with diminished quantities of carbon nutrients.",
+    "They stop the coral colonies from reproducing sexually in future years."
+   ],
+   "answer": "They provide the coral with diminished quantities of carbon nutrients.",
+   "explanationAr": "توضح الفقرة B أن هذه الطحالب المقاومة للحرارة تنقل مركبات كربونية أقل بكثير للعائل، مما يبطئ التكلس. الخيار المتعلق بوقف التكاثر خاطئ لأن النص ذكر انخفاضاً في النتاج التكاثري (reduced) وليس توقفاً تاماً."
+  },
+  {
+   "id": "R-practice-2-q8",
+   "type": "mcq",
+   "prompt": "Paragraph C states that coral larvae are particularly inclined to settle on surfaces that",
+   "choices": [
+    "are covered in thick layers of sediment and fine silt.",
+    "contain crustose coralline algae emitting chemical cues.",
+    "have developed dense mats of protective marine bacteria.",
+    "experience powerful currents that prevent any algal growth."
+   ],
+   "answer": "contain crustose coralline algae emitting chemical cues.",
+   "explanationAr": "تذكر الفقرة C بوضوح أن اليرقات تنجذب خصيصاً للمناطق المغطاة بـ 'crustose coralline algae' التي تفرز مواد كيميائية جاذبة، في حين يؤدي وجود الطمي أو الحصائر البكتيرية إلى موتها."
+  },
+  {
+   "id": "R-practice-2-q9",
+   "type": "mcq",
+   "prompt": "According to paragraph E, deep-water reef habitats help damaged shallow reefs by",
+   "choices": [
+    "casting widespread shadows that shield entire reef flats from sunlight.",
+    "acting as refuges for colonies that can supply larvae to shallow areas.",
+    "absorbing excessive nutrients that flow outward from coastal lagoons.",
+    "preventing deep internal waves from mixing with warm surface waters."
+   ],
+   "answer": "acting as refuges for colonies that can supply larvae to shallow areas.",
+   "explanationAr": "تبين الفقرة E أن المناطق العميقة تعمل كمستودعات طبيعية تحمي المستعمرات المرجانية القادرة على تزويد البيئات الضحلة المتضررة باليرقات، بينما ترتبط الظلال بالتضاريس الموضعية وليس بالعمق نفسه."
+  },
+  {
+   "id": "R-practice-2-q10",
+   "type": "gap",
+   "prompt": "If left uncontrolled, opportunistic turf algae can smother young corals and collect ______, which hinders recovery.",
+   "answer": "sediment",
+   "acceptable": [
+    "sediment"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "جاءت الإجابة في الفقرة D: 'these dense algal carpets trap sediment, shade young coral recruits...'"
+  },
+  {
+   "id": "R-practice-2-q11",
+   "type": "gap",
+   "prompt": "Reef herbivores such as ______, surgeonfish, and sea urchins aid coral survival by clearing dense algal growth.",
+   "answer": "parrotfish",
+   "acceptable": [
+    "parrotfish"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "وردت الكلمة في الفقرة D عند ذكر الكائنات العاشبة: 'most notably parrotfish, surgeonfish, and long-spined sea urchins...'"
+  },
+  {
+   "id": "R-practice-2-q12",
+   "type": "gap",
+   "prompt": "The restorative practice of micro-fragmentation triggers an exceptionally fast ______ response in damaged corals.",
+   "answer": "healing",
+   "acceptable": [
+    "healing"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "توضح الفقرة F أن تقطيع المرجان إلى أجزاء دقيقة يحفز: 'an accelerated healing response'."
+  },
+  {
+   "id": "R-practice-2-q13",
+   "type": "gap",
+   "prompt": "During larval propagation programmes, young planulae are protected inside floating ______ before being released.",
+   "answer": "enclosures",
+   "acceptable": [
+    "enclosures"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "تذكر الفقرة F أن الباحثين يقومون برعاية اليرقات النامية في حواضن عائمة: 'nurturing the developing planulae in floating enclosures'."
+  }
+ ],
+ "id": "R-practice-2",
+ "kind": "reading",
+ "set": "practice",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

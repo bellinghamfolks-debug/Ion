@@ -1,0 +1,283 @@
+{
+ "title": "Induction for Hospital Volunteers",
+ "titleAr": "جلسة تعريفية لمتطوعي المستشفى الجدد",
+ "contextAr": "تتحدث مسؤولة تنسيق العمل التطوعي في مستشفى مجتمعي إلى مجموعة من المتطوعين الجدد حول اللوائح والمهام الموكلة إليهم.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 وفقاً لما تسمعه. للأسئلة من 1 إلى 4، اختر الإجابة الصحيحة. للأسئلة من 5 إلى 7، طابق المهمة بالقسم المناسب. للأسئلة من 8 إلى 10، اكتب ما لا يزيد عن كلمتين في كل فراغ.",
+ "lines": [
+  {
+   "speaker": "Presenter",
+   "voice": "uk-male",
+   "text": "Good morning and welcome to Beechwood Community Hospital. Today, our Volunteer Coordinator, Fiona, will outline what you need to know before starting your placements."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Hello everyone, and thank you so much for offering your time. Beechwood simply couldn't function without the dedication of our voluntary helpers."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "First, let's talk about scheduling. In previous years, we asked recruits for six hours every week, but feedback showed that was too demanding."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Some committee members suggested reducing it right down to two hours, but that hardly gives you time to settle in."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "So, we've agreed on a standard requirement of four hours per week. You can split this into two morning sessions if you prefer."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Regarding your clothing, we have strict hygiene standards. We used to supply white tabards, but those have been phased out."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Instead, all volunteers are issued with a teal polo shirt, which you must wear whenever you are on duty."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "If you get chilly, you may wear a plain navy cardigan over it, though that's completely optional, as long as your identification badge remains visible."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Now, about travel and parking. Please be aware that the multi-storey car park is strictly reserved for permanent medical staff."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "We used to ask volunteers to register their number plates online, but the hospital database kept crashing."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Therefore, you must collect a temporary permit from the main reception desk and display it clearly on your dashboard whenever you park in the visitors' bay."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Inevitably, there will be times when you cannot attend due to illness or personal emergencies. Please do not telephone the ward nurses, as they are far too busy."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Similarly, emails sent to the general volunteer office often sit unread for hours."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Instead, please send a text message directly to my mobile number by eight in the morning, so I can arrange cover."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Next, I'd like to highlight three main zones where you'll be stationed during your first month, each with distinct responsibilities."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "The first is Rowan Ward, which caters mainly to long-stay surgical patients. The priority here is patient comfort during quiet afternoons."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Volunteers in Rowan Ward are responsible for delivering newspapers and audiobooks, as well as chatting with those who have no family visitors."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Then we have Cedar Lounge, which serves as the primary discharge and waiting area near the main entrance."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "It can get very hectic there. Your central duty in Cedar Lounge is sanitising and restocking wheelchairs so patients leaving hospital can be moved promptly."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Finally, Willow Suite is our outpatient clinic. We recently modernised the reception hall, which confused many elderly visitors."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Your task in Willow Suite will be demonstrating how to use touchscreen kiosks for automated appointments. That saves visitors enormous stress."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Before you leave today, there are some essential administrative details to finalise. You all have an information pack containing a confidentiality agreement."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Once you have signed that document, please hand it to our administrator, Mrs Kelso. Let me spell that for you: that's K-E-L-S-O. She is in room twelve."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Next Tuesday, everyone must attend our compulsory practical training session. The health and safety briefing was originally scheduled in the library."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "However, that space is being redecorated, so the fire safety demonstration will take place in the Birch Room instead. Please arrive ten minutes early."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Lastly, on your very first morning, report to the security lodge by the north barrier. They will issue your photo ID."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Along with that, you will receive an electronic swipe card. You must carry this at all times to unlock the staff doors between corridors."
+  },
+  {
+   "speaker": "Fiona",
+   "voice": "uk-female",
+   "text": "Right, are there any questions before we head over for tea?"
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-practice-1-p2-q1",
+   "type": "mcq",
+   "prompt": "How many hours of voluntary work per week are new recruits expected to complete?",
+   "choices": [
+    "two hours",
+    "four hours",
+    "six hours"
+   ],
+   "answer": "four hours",
+   "explanationAr": "ذكرت المتحدثة أنهم طلبوا في السابق ست ساعات واقترح البعض ساعتين، لكنهم اتفقوا على متطلب قياسي قدره أربع ساعات أسبوعياً (four hours)."
+  },
+  {
+   "id": "L-practice-1-p2-q2",
+   "type": "mcq",
+   "prompt": "Which garment must all volunteers wear while on duty?",
+   "choices": [
+    "a white tabard",
+    "a teal polo shirt",
+    "a plain navy cardigan"
+   ],
+   "answer": "a teal polo shirt",
+   "explanationAr": "أوضحت فيونا أن المآزر البيضاء (white tabards) أُلغيت، وأن ارتداء السترة الصوفية (cardigan) اختياري، بينما قميص البولو الأزرق المخضر (teal polo shirt) إلزامي للجميع."
+  },
+  {
+   "id": "L-practice-1-p2-q3",
+   "type": "mcq",
+   "prompt": "What must volunteers do when parking at the hospital?",
+   "choices": [
+    "use the multi-storey car park",
+    "register their vehicle details online",
+    "display a temporary permit on their vehicle"
+   ],
+   "answer": "display a temporary permit on their vehicle",
+   "explanationAr": "الموقف متعدد الطوابق مخصص للأطباء فقط، والتسجيل عبر الإنترنت كان نظاماً قديماً أُلغي؛ والمطلوب حالياً أخذ تصريح مؤقت وعرضه على لوحة القيادة (dashboard)."
+  },
+  {
+   "id": "L-practice-1-p2-q4",
+   "type": "mcq",
+   "prompt": "If volunteers are unable to attend their shift, they should",
+   "choices": [
+    "telephone the ward nurses directly.",
+    "send an email to the volunteer office.",
+    "send a text message to the coordinator's phone."
+   ],
+   "answer": "send a text message to the coordinator's phone.",
+   "explanationAr": "طلبت المتحدثة صراحة عدم الاتصال بممرضات الجناح وعدم إرسال بريد إلكتروني، بل إرسال رسالة نصية (text message) مباشرة إلى هاتفها المحمول قبل الثامنة صباحاً."
+  },
+  {
+   "id": "L-practice-1-p2-q5",
+   "type": "match",
+   "prompt": "Which area requires volunteers to deliver newspapers and audiobooks?",
+   "choices": [
+    "Rowan Ward",
+    "Cedar Lounge",
+    "Willow Suite"
+   ],
+   "answer": "Rowan Ward",
+   "explanationAr": "أوضحت المتحدثة أن متطوعي جناح روان (Rowan Ward) مسؤولون عن توصيل الصحف والكتب الصوتية للمرضى المقيمين."
+  },
+  {
+   "id": "L-practice-1-p2-q6",
+   "type": "match",
+   "prompt": "Which area requires volunteers to clean and replenish wheelchairs?",
+   "choices": [
+    "Rowan Ward",
+    "Cedar Lounge",
+    "Willow Suite"
+   ],
+   "answer": "Cedar Lounge",
+   "explanationAr": "ذكرت المتحدثة أن المهمة الرئيسية في استراحة سيدار (Cedar Lounge) هي تعقيم الكراسي المتحركة وإعادة تعبئتها وتجهيزها (sanitising and restocking wheelchairs)."
+  },
+  {
+   "id": "L-practice-1-p2-q7",
+   "type": "match",
+   "prompt": "Which area requires volunteers to guide visitors on using touchscreen kiosks?",
+   "choices": [
+    "Rowan Ward",
+    "Cedar Lounge",
+    "Willow Suite"
+   ],
+   "answer": "Willow Suite",
+   "explanationAr": "في جناح ويلو (Willow Suite)، تتمثل مهمة المتطوعين في توضيح كيفية استخدام شاشات اللمس الآلية لتسجيل المواعيد."
+  },
+  {
+   "id": "L-practice-1-p2-q8",
+   "type": "gap",
+   "prompt": "Volunteers must give their signed confidentiality form to Mrs ____ in room twelve.",
+   "answer": "Kelso",
+   "acceptable": [
+    "Kelso",
+    "KELSO"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "تهجّت المتحدثة الاسم حرفاً بحرف: K-E-L-S-O."
+  },
+  {
+   "id": "L-practice-1-p2-q9",
+   "type": "gap",
+   "prompt": "The practical training session on fire safety will be held in the ____.",
+   "answer": "Birch Room",
+   "acceptable": [
+    "Birch Room"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "كان التدريب مقرراً أصلاً في المكتبة (library)، لكن نظراً لتجديدها نُقل إلى غرفة بيرتش (Birch Room)."
+  },
+  {
+   "id": "L-practice-1-p2-q10",
+   "type": "gap",
+   "prompt": "In addition to photo ID, volunteers will be given an electronic ____ to enter staff corridors.",
+   "answer": "swipe card",
+   "acceptable": [
+    "swipe card"
+   ],
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "explanationAr": "ذكرت المتحدثة أن مكتب الأمن سيسلم المتطوع بطاقة ممغنطة (swipe card) لفتح أبواب الموظفين بين الممرات."
+  }
+ ],
+ "id": "L-practice-1-p2",
+ "kind": "listening",
+ "set": "practice",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 0,
+  "textProblems": [],
+  "decisions": []
+ }
+}

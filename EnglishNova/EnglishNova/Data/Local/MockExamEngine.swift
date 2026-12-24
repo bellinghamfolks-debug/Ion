@@ -7,8 +7,13 @@ struct MockExamSection: Hashable {
     let section: IELTSSection
     let modules: [IELTSObjectiveModule]
     let standardMinutes: Int
+    /// Which mock test ("mock1", "mock2"), or "practice" for the app's own four modules.
+    var test: String = "practice"
 
-    var questions: [ComprehensionQuestion] { modules.flatMap(\.questions) }
+    var questions: [IELTSQuestion] { modules.flatMap(\.questions) }
+
+    /// "Test 1", "Test 2" for the learner.
+    var testNumber: Int { Int(test.filter(\.isNumber)) ?? 0 }
 
     /// Minutes allowed, with optional 25% extra time (a common access
     /// arrangement for learners with disabilities).
@@ -16,12 +21,23 @@ struct MockExamSection: Hashable {
         extraTime ? Int((Double(standardMinutes) * 1.25).rounded(.up)) : standardMinutes
     }
 
-    static func ielts(_ section: IELTSSection) -> MockExamSection {
-        MockExamSection(
-            section: section,
-            modules: IELTSObjectiveLibrary.modules(for: section),
-            standardMinutes: section == .listening ? 30 : 60
-        )
+    /// A complete mock test. Without a test name: the first bundled mock test, or (if the bank is
+    /// missing) the app's own four modules so the mock always works offline.
+    static func ielts(_ section: IELTSSection, test: String? = nil) -> MockExamSection {
+        let name = test ?? IELTSObjectiveLibrary.mockTests(for: section).first
+        let mock = name.map { IELTSObjectiveLibrary.mockModules(for: section, test: $0) } ?? []
+        let modules = mock.isEmpty
+            ? (section == .reading ? IELTSObjectiveLibrary.readingModules : IELTSObjectiveLibrary.listeningModules)
+            : mock
+        return MockExamSection(section: section, modules: modules,
+                               standardMinutes: section == .listening ? 30 : 60,
+                               test: mock.isEmpty ? "practice" : (name ?? "practice"))
+    }
+
+    /// Every complete mock test of a section.
+    static func allTests(_ section: IELTSSection) -> [MockExamSection] {
+        let names = IELTSObjectiveLibrary.mockTests(for: section)
+        return names.isEmpty ? [ielts(section)] : names.map { ielts(section, test: $0) }
     }
 }
 
@@ -50,6 +66,11 @@ struct MockExamResult: Hashable {
         let key = Int(day.startOfDay.timeIntervalSince1970)
         return "ielts-full-\(section == .listening ? "listening" : "reading")-\(key)"
     }
+
+    /// Which test was taken: readiness counts only the first attempt at each test, because a retake
+    /// of questions already seen measures memory, not the skill.
+    let test: String
+    var sourceID: String { "ielts-mock-\(test)-\(section == .listening ? "listening" : "reading")" }
 }
 
 enum MockExamEngine {
@@ -58,7 +79,7 @@ enum MockExamEngine {
             MockExamModuleResult(
                 moduleID: module.id,
                 titleAr: module.titleAr,
-                correct: module.questions.filter { answers[$0.id] == $0.answer }.count,
+                correct: module.questions.filter { $0.isCorrect(answers[$0.id]) }.count,
                 total: module.questions.count
             )
         }
@@ -73,7 +94,8 @@ enum MockExamEngine {
             answered: exam.questions.filter { !(answers[$0.id] ?? "").isEmpty }.count,
             band: IELTSBandSixEngine.objectiveBand(correct: scaled, section: exam.section),
             modules: modules,
-            minutesUsed: max(1, minutesUsed)
+            minutesUsed: max(1, minutesUsed),
+            test: exam.test
         )
     }
 

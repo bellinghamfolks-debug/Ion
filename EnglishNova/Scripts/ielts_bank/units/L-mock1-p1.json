@@ -1,0 +1,330 @@
+{
+ "title": "Booking a Community Sports Hall",
+ "titleAr": "حجز قاعة رياضية مجتمعية",
+ "contextAr": "محادثة هاتفية بين موظفة في مركز رياضي مجتمعي ومنظم فعالية يرغب في حجز القاعة الرئيسية لحدث خيري.",
+ "instructionsAr": "أجب عن الأسئلة من 1 إلى 10 بناءً على التسجيل الصوتي. بالنسبة للأسئلة من نوع إكمال الفراغات، اكتب كلمة واحدة و/أو رقماً واحداً فقط في كل فراغ. بالنسبة لأسئلة الاختيار من متعدد، اختر الإجابة الصحيحة من بين الخيارات المتاحة.",
+ "lines": [
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Oakmead Sports and Community Centre, Elena speaking. How can I help you today?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Hello there. I'm calling to enquire about hiring your main sports hall for a weekend charity event next month."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Certainly! I can check our schedule and take down your details. Could I start with your full name and address, please?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Sure. My name is Julian Tallis. And my address is 14 Branston Street."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Could you spell Branston for me, please?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Yes, of course. That's B-R-A-N-S-T-O-N."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Thank you. And which date were you hoping to book the hall for?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Well, our committee first suggested Saturday the twelfth of October, but that clashed with another event. Then we considered the nineteenth, but we finally agreed on the twenty-sixth of October."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Let me check our booking system... The twelfth is actually taken by five-a-side football anyway, but the twenty-sixth is completely free."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "That's wonderful news."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "What type of activity will you be holding? Is it an exhibition or a competition?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "It's an amateur badminton tournament. We initially planned for table tennis, but badminton generated much more interest from local clubs."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Lovely. The hall has four marked courts, so that works well. Approximately how many people do you expect to attend?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "We have forty registered players, and we initially estimated eighty spectators, but ticket requests have shot up, so we're now expecting around one hundred and twenty people in total."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Our maximum hall capacity is one hundred and fifty, so one hundred and twenty is comfortably within our safety limit."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "That's reassuring to know."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Regarding equipment, basic net posts are included in the hire, but do you need any extras? We can provide tiered seating, electronic scoreboards, or a public address system with microphones."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "We have manual flip cards for scores, and spectators can use regular chairs. But we really must make announcements and play music between games, so we will definitely hire the public address system."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "I will note down the sound system for you. Now, what time would you need access to the hall?"
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "The matches will start promptly at two o'clock, but our volunteers need half an hour to set up the courts, so could we get in from one thirty?"
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Yes, one thirty is fine. The previous gym group finishes at one, giving our cleaners thirty minutes to prepare the floor."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Brilliant. And what is your policy regarding refreshments? We would like to offer tea, coffee, and light snacks to raise funds."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "You have three choices: buy items directly from our on-site café, hire our commercial kitchen to prepare hot meals, or bring pre-made snacks and drinks from outside at no extra cost."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Since our goal is fundraising, we'll keep it simple and bring pre-made snacks and drinks from outside."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "That's fine. Just make sure everything is cleared away at the end. Now, regarding pricing: the standard commercial charge for five hours is two hundred and forty pounds."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "However, for registered charitable causes, we give a twenty-five percent reduction, which reduces the total fee to one hundred and eighty pounds."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "That's very generous. Do you need the entire payment straight away?"
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "No, we only require a deposit of sixty pounds to secure the date. The remaining balance is payable on the day."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "Sixty pounds is perfectly fine. What paperwork do you need from us?"
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Because members of the public will be on the premises, we must receive a valid copy of your public insurance certificate before we can confirm."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "No problem at all. I have our insurance document ready and can email it over."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Splendid. Some people prefer to pay the deposit over the phone immediately, while others like to visit in person first to view the space."
+  },
+  {
+   "speaker": "Julian",
+   "voice": "us-male",
+   "text": "I'd prefer to come over tomorrow morning and inspect the hall before paying and finalising the paperwork."
+  },
+  {
+   "speaker": "Elena",
+   "voice": "uk-female",
+   "text": "Sounds like a plan. I will hold the slot provisionally and look forward to seeing you tomorrow."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-mock1-p1-q1",
+   "type": "gap",
+   "prompt": "Address: 14 ____ Street",
+   "answer": "Branston",
+   "acceptable": [
+    "Branston",
+    "branston"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "قام المتصل بتهجئة اسم الشارع حرفاً بحرف (B-R-A-N-S-T-O-N)."
+  },
+  {
+   "id": "L-mock1-p1-q2",
+   "type": "gap",
+   "prompt": "Date of event: ____ October",
+   "answer": "26th",
+   "acceptable": [
+    "26th",
+    "26",
+    "twenty-sixth",
+    "twenty sixth"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكر المتصل تاريخي 12 و19 كخيارات سابقة تم التراجع عنها، واستقر في النهاية على تاريخ 26 أكتوبر (twenty-sixth of October)."
+  },
+  {
+   "id": "L-mock1-p1-q3",
+   "type": "gap",
+   "prompt": "Type of event: a charity ____ tournament",
+   "answer": "badminton",
+   "acceptable": [
+    "badminton"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "أوضح المتصل أنهم فكروا في البداية في تنس الطاولة (table tennis)، لكنهم استقروا على بطولة كرة الريشة (badminton)."
+  },
+  {
+   "id": "L-mock1-p1-q4",
+   "type": "gap",
+   "prompt": "Anticipated total attendance: ____ people",
+   "answer": "120",
+   "acceptable": [
+    "120"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "ذكر المتصل أن هناك 40 لاعباً وتوقعوا 80 متفرجاً، ولكن الإجمالي المتوقع الآن هو 120 شخصاً، في حين أن 150 هي السعة القصوى للمكان."
+  },
+  {
+   "id": "L-mock1-p1-q5",
+   "type": "mcq",
+   "prompt": "Which additional facility or equipment does Julian decide to hire?",
+   "choices": [
+    "Tiered spectator seating",
+    "Electronic scoreboards",
+    "A public address system"
+   ],
+   "answer": "A public address system",
+   "explanationAr": "ذكر جوليان أنهم سيستخدمون بطاقات يدوية للنتائج وكراسي عادية، لكنهم بحاجة ماسة للنظام الصوتي (public address system) لإجراء الإعلانات وتشغيل الموسيقى."
+  },
+  {
+   "id": "L-mock1-p1-q6",
+   "type": "gap",
+   "prompt": "Hall access required from: ____",
+   "answer": "1:30",
+   "acceptable": [
+    "1:30",
+    "1.30",
+    "13:30",
+    "1:30 pm",
+    "1.30 pm",
+    "1:30pm",
+    "1.30pm"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "تبدأ المباريات في الساعة 2:00، لكن المتطوعين يحتاجون نصف ساعة للتجهيز، لذلك طلب الدخول بدءاً من الساعة 1:30."
+  },
+  {
+   "id": "L-mock1-p1-q7",
+   "type": "mcq",
+   "prompt": "What arrangement does Julian make regarding food and drink?",
+   "choices": [
+    "Purchasing items directly from the venue's café",
+    "Hiring the commercial kitchen to prepare hot meals",
+    "Bringing pre-made snacks and drinks from outside"
+   ],
+   "answer": "Bringing pre-made snacks and drinks from outside",
+   "explanationAr": "اختار جوليان جلب وجبات خفيفة ومشروبات جاهزة من الخارج لتقليل التكاليف وزيادة أرباح التبرعات الخيريّة."
+  },
+  {
+   "id": "L-mock1-p1-q8",
+   "type": "gap",
+   "prompt": "Deposit required to secure the booking: £____",
+   "answer": "60",
+   "acceptable": [
+    "60",
+    "sixty"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "التكلفة الإجمالية بعد الخصم هي 180 جنيهاً، لكن مبلغ العربون (deposit) المطلوب دفعه مقدماً لتأكيد الحجز هو 60 جنيهاً فقط."
+  },
+  {
+   "id": "L-mock1-p1-q9",
+   "type": "gap",
+   "prompt": "Organisers must provide a copy of their public ____ certificate.",
+   "answer": "insurance",
+   "acceptable": [
+    "insurance"
+   ],
+   "wordLimit": "ONE WORD AND/OR A NUMBER",
+   "explanationAr": "طلبت الموظفة تقديم نسخة سارية من شهادة التأمين العام (public insurance certificate) كشرط إداري قبل تأكيد الحجز."
+  },
+  {
+   "id": "L-mock1-p1-q10",
+   "type": "mcq",
+   "prompt": "What does Julian intend to do next?",
+   "choices": [
+    "Pay the deposit immediately over the telephone",
+    "Visit the centre in person to inspect the hall",
+    "Send the official registration forms by post"
+   ],
+   "answer": "Visit the centre in person to inspect the hall",
+   "explanationAr": "فضّل جوليان الحضور بنفسه في صباح اليوم التالي لمعاينة القاعة قبل دفع العربون وتوقيع الأوراق الرسمية."
+  }
+ ],
+ "id": "L-mock1-p1",
+ "kind": "listening",
+ "set": "mock1",
+ "part": 1,
+ "review": {
+  "disputed": 1,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 2,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "L-mock1-p1-q4",
+    "verdict": "rewrite",
+    "reason": "Removed word forms from the acceptable list to strictly adhere to the ONE WORD limit for automated grading. Converting spoken numbers to digits is a standard IELTS skill."
+   },
+   {
+    "id": "L-mock1-p1-q6",
+    "verdict": "rewrite",
+    "reason": "Changed the main answer to '1:30' to better reflect the audio 'one thirty'. Writing spoken times as digits to fit the word limit is a standard IELTS requirement."
+   }
+  ]
+ }
+}

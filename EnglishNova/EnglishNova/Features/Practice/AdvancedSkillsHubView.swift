@@ -276,6 +276,8 @@ struct ListeningComprehensionLabView: View {
             }
         }
         .navigationTitle(L("فهم الاستماع"))
+        // Passages are long: prepare this level's recordings while the learner reads the questions.
+        .task { textToSpeech.prefetch(items.map(\.transcript), accent: settings.accentVariant, rate: Float(settings.speechRate)) }
         .onDisappear { textToSpeech.stop() }
     }
 

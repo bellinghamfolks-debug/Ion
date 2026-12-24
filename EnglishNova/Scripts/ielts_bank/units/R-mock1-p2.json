@@ -1,0 +1,205 @@
+{
+ "title": "Guiding Beacons: The Evolution of Coastal Warning Systems",
+ "titleAr": "منارات الهداية: تطور أنظمة التحذير الساحلية",
+ "contextAr": "يتناول هذا النص الأكاديمي تاريخ المنارات وتطور تقنياتها المعمارية والبصرية والصوتية، متبوعاً بأسئلة مطابقة العناوين، والاختيار من متعدد، وإكمال الفراغات.",
+ "passage": "A For millennia, seafaring communities faced perilous journeys along rocky coastlines where shifting tides and concealed shoals claimed countless vessels. The earliest coastal warnings were simple wood fires tended by local inhabitants atop prominent headlands. Although these primitive beacons offered some assistance to mariners approaching familiar shores, their operational shortcomings were severe. Open braziers were notoriously vulnerable to heavy rain and coastal gales, which could extinguish the flames precisely when visibility was poorest. Moreover, thick plumes of wood smoke often obscured the very landmarks sailors needed to identify, while the flickering glow possessed an extremely modest luminous range, rarely penetrating more than two or three nautical miles into the gloom. These rudimentary installations also suffered from erratic maintenance, as keepers frequently abandoned their posts during storms or lacked sufficient timber to sustain an all-night blaze. Consequently, as international maritime commerce expanded during classical antiquity, naval authorities realised that dependable navigation demanded permanent elevated structures capable of sheltering illumination from the elements.\n\nB The transition from open bonfires to sheltered masonry towers marked the birth of the recognisable lighthouse, though early fuel sources presented their own technical dilemmas. Early enclosed lanterns relied primarily on tallow candles, pitch, and bituminous coal, contained within glazed chambers at the tower summits. While glass windows protected the fires from wind and precipitation, they created a hostile interior microclimate. Burning coal and animal fats generated dense coatings of soot that accumulated rapidly on the window panes, severely reducing the transmission of light within hours of ignition. Keepers were forced to clean the interior glazing almost continuously throughout their nocturnal watches, often risking carbon monoxide poisoning in poorly ventilated lantern rooms. The introduction of vegetable and spermaceti oils in the late eighteenth century offered cleaner combustion, yet simple cotton wicks still produced a dim, yellow flame that dispersed diffusely in all directions rather than projecting a concentrated beam across the water.\n\nC True navigational breakthroughs arrived when engineers began manipulating the optical properties of light rather than simply burning larger quantities of fuel. Initial attempts involved silvered parabolic reflectors placed behind oil burners, which captured backwards-directed rays and bounced them forward into roughly parallel beams. However, these metal mirrors tarnished quickly in salty maritime air and absorbed a significant fraction of the luminance. The decisive revolution occurred in the 1820s with the development of compound lenses constructed from concentric rings of stepped glass. By assembling thin prism segments around a central lens, designers dramatically reduced the overall weight and thickness of the glass, preventing the severe absorption losses characteristic of conventional solid lenses. This innovative configuration collected nearly all emitted rays, concentrating them into an intense horizontal sheet of light visible beyond twenty nautical miles. Furthermore, mounting these multi-faceted lens assemblies on rotating clockwork mechanisms enabled lighthouses to flash distinct rhythmic patterns, allowing mariners to identify specific headlands with absolute certainty.\n\nD While optical advances transformed light intensity, civil engineers faced equally daunting obstacles erecting stable foundations on treacherous offshore reefs. Constructing a tall tower on a submerged rock shelf exposed to the full fury of ocean rollers required unprecedented structural ingenuity. Pioneers developed systems of dovetailed granite blocks, precisely carved so that each massive stone locked mechanically into its neighbours and into the bedrock itself, creating an indivisible monolith resistant to wave impacts. Mortar mixtures incorporating hydraulic lime were perfected to cure rapidly under seawater before the next high tide engulfed the worksite. Construction seasons were exceptionally brief, frequently limited to calm summer periods of only a few weeks, and labourers worked in constant danger of being swept away by unexpected surges. Despite these staggering hardships, these wave-swept towers proved exceptionally resilient, with several notable nineteenth-century edifices still withstanding violent Atlantic tempests today.\n\nE Even the most radiant optical apparatus proved virtually useless when maritime banks of sea fog settled across coastal approaches, obliterating light beams within yards of the lantern gallery. To safeguard ships blinded by low-lying mists, authorities complemented optical signals with acoustic warning systems. Early auditory measures included massive brass bells struck by mechanical hammers or rocked by wave motion, as well as cannons discharged at regular intervals. Nevertheless, sound transmission through foggy air was unpredictable; temperature inversions created acoustic dead zones where a blast could vanish completely over short distances. By the late Victorian era, compressed-air sirens and steam-driven diaphones replaced explosive charges, emitting low-frequency groans capable of travelling several miles through dense vapour. Operating these acoustic generators required substantial boilers and fuel stores, transforming solitary lighthouse compounds into complex industrial outposts echoing with mechanical clamour.\n\nF The final decades of the twentieth century brought profound operational transformations as electronic automation and satellite navigation reconfigured maritime safety. The arduous occupation of the resident lighthouse keeper was gradually phased out, replaced by solar panels, automated diesel generators, and remote telemetry monitored from central mainland headquarters. Modern navigational aids increasingly deploy radar beacons, known as racons, which trigger specific coded traces on ships' electronic displays, alongside differential satellite positioning networks that track vessel movements with pinpoint precision. Yet, despite the ubiquitous presence of computerised chart-plotters and satellite receivers aboard commercial freighters, physical lighthouses remain far from obsolete. Maritime regulators mandate their continued upkeep as crucial visual fail-safes against onboard electrical blackouts, satellite signal degradation, or cyber disruption, ensuring that these historic coastal sentinels continue guiding mariners safely into harbour.",
+ "questions": [
+  {
+   "id": "R-mock1-p2-q1",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph B.",
+   "choices": [
+    "The operational drawbacks of enclosed combustion sources",
+    "Enhancing beam strength and identification through optical science",
+    "Overcoming structural hazards on exposed rocks",
+    "Combining sound with optics for adverse weather",
+    "The persistent relevance of visual beacons in a digital era",
+    "The challenge of keeping glass lanterns clear",
+    "Early attempts at managing fire hazards in wooden towers"
+   ],
+   "answer": "The operational drawbacks of enclosed combustion sources",
+   "explanationAr": "تتناول الفقرة B المشكلات التشغيلية لمصادر الوقود المغلقة (الشحم والفحم والزيوت) وتراكم السخام وضعف الإضاءة. أما الخيار السادس فهو تفصيل فرعي فقط وليس الفكرة الرئيسية."
+  },
+  {
+   "id": "R-mock1-p2-q2",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph C.",
+   "choices": [
+    "The operational drawbacks of enclosed combustion sources",
+    "Enhancing beam strength and identification through optical science",
+    "Overcoming structural hazards on exposed rocks",
+    "Combining sound with optics for adverse weather",
+    "The persistent relevance of visual beacons in a digital era",
+    "The challenge of keeping glass lanterns clear",
+    "Early attempts at managing fire hazards in wooden towers"
+   ],
+   "answer": "Enhancing beam strength and identification through optical science",
+   "explanationAr": "توضح الفقرة C كيفية استخدام العواكس والعدسات المركبة لتكثيف الضوء لمسافات تتجاوز عشرين ميلاً بحرياً، بالإضافة إلى آليات التدوير لإصدار ومضات تمكّن البحارة من تحديد المواقع."
+  },
+  {
+   "id": "R-mock1-p2-q3",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph D.",
+   "choices": [
+    "The operational drawbacks of enclosed combustion sources",
+    "Enhancing beam strength and identification through optical science",
+    "Overcoming structural hazards on exposed rocks",
+    "Combining sound with optics for adverse weather",
+    "The persistent relevance of visual beacons in a digital era",
+    "The challenge of keeping glass lanterns clear",
+    "Early attempts at managing fire hazards in wooden towers"
+   ],
+   "answer": "Overcoming structural hazards on exposed rocks",
+   "explanationAr": "تركز الفقرة D على التحديات الهندسية والمعمارية لبناء منارات متينة فوق الصخور البحرية الوعرة المعرضة للأمواج العاتية."
+  },
+  {
+   "id": "R-mock1-p2-q4",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph E.",
+   "choices": [
+    "The operational drawbacks of enclosed combustion sources",
+    "Enhancing beam strength and identification through optical science",
+    "Overcoming structural hazards on exposed rocks",
+    "Combining sound with optics for adverse weather",
+    "The persistent relevance of visual beacons in a digital era",
+    "The challenge of keeping glass lanterns clear",
+    "Early attempts at managing fire hazards in wooden towers"
+   ],
+   "answer": "Combining sound with optics for adverse weather",
+   "explanationAr": "تبين الفقرة E كيف استُعين بالإشارات الصوتية (كالأجراس والمدافع والصفارات) إلى جانب الضوء لمواجهة انعدام الرؤية أثناء الضباب الكثيف."
+  },
+  {
+   "id": "R-mock1-p2-q5",
+   "type": "heading",
+   "prompt": "Choose the best heading for paragraph F.",
+   "choices": [
+    "The operational drawbacks of enclosed combustion sources",
+    "Enhancing beam strength and identification through optical science",
+    "Overcoming structural hazards on exposed rocks",
+    "Combining sound with optics for adverse weather",
+    "The persistent relevance of visual beacons in a digital era",
+    "The challenge of keeping glass lanterns clear",
+    "Early attempts at managing fire hazards in wooden towers"
+   ],
+   "answer": "The persistent relevance of visual beacons in a digital era",
+   "explanationAr": "تناقش الفقرة F أتمتة المنارات وظهور الملاحة بالأقمار الصناعية، وتؤكد استمرار الحاجة للمنارات التقليدية كصمام أمان ضد الأعطال الرقمية والكهربائية."
+  },
+  {
+   "id": "R-mock1-p2-q6",
+   "type": "mcq",
+   "prompt": "What was a primary disadvantage of the earliest wood fire beacons described in paragraph A?",
+   "choices": [
+    "They were regularly mistaken for inland domestic fires by passing ships.",
+    "Their performance was compromised by adverse weather and smoke.",
+    "They depended on specialised timbers imported from distant regions.",
+    "They were deliberately targeted and extinguished by hostile navies."
+   ],
+   "answer": "Their performance was compromised by adverse weather and smoke.",
+   "explanationAr": "تذكر الفقرة A أن النيران المكشوفة كانت عرضة للأمطار والرياح التي قد تطفئها، وأن دخانها الكثيف كان يحجب المعالم الساحلية. ولم يُذكر أي شيء عن خلطها بنيران المنازل أو استيراد الأخشاب."
+  },
+  {
+   "id": "R-mock1-p2-q7",
+   "type": "mcq",
+   "prompt": "According to paragraph B, eighteenth-century oil lamps were unsatisfactory because they",
+   "choices": [
+    "tended to explode when enclosed within airtight lantern rooms.",
+    "scattered light rather than focusing it into a powerful beam.",
+    "produced toxic fumes that damaged the surrounding masonry.",
+    "required constant manual refuelling every few minutes."
+   ],
+   "answer": "scattered light rather than focusing it into a powerful beam.",
+   "explanationAr": "توضح نهاية الفقرة B أن مصابيح الزيت ذات الفتائل القطنية أنتجت لهباً باهتاً 'dispersed diffusely in all directions rather than projecting a concentrated beam' (تشتت في كل الاتجاهات بدلاً من إسقاط شعاع مركز)."
+  },
+  {
+   "id": "R-mock1-p2-q8",
+   "type": "mcq",
+   "prompt": "What was the main optical benefit of the stepped compound lenses mentioned in paragraph C?",
+   "choices": [
+    "They were capable of reflecting light backwards toward the mainland.",
+    "They functioned efficiently without requiring regular mechanical rotation.",
+    "They reduced weight and thickness, preventing significant light absorption.",
+    "They resisted salt damage better than any metallic reflector."
+   ],
+   "answer": "They reduced weight and thickness, preventing significant light absorption.",
+   "explanationAr": "تبين الفقرة C أن تجميع حلقات المنشورات قلل بشكل كبير من وزن وسماكة الزجاج، مما منع الفقد الشديد للضوء بالامتصاص مقارنة بالعدسات المصمتة التقليدية."
+  },
+  {
+   "id": "R-mock1-p2-q9",
+   "type": "mcq",
+   "prompt": "Paragraph E explains that early sound-based signals were problematic because",
+   "choices": [
+    "atmospheric effects could prevent the warnings from being heard.",
+    "the noise frequently caused cracks to form in the lantern glass.",
+    "crews on steamships were unable to hear acoustic warnings above their engines.",
+    "explosive charges failed to ignite in humid conditions."
+   ],
+   "answer": "atmospheric effects could prevent the warnings from being heard.",
+   "explanationAr": "تشير الفقرة E إلى أن انتقال الصوت في الضباب كان غير متوقع، حيث تسببت الانقلابات الحرارية في تكوين مناطق صامتة (acoustic dead zones) يختفي فيها الصوت تماماً."
+  },
+  {
+   "id": "R-mock1-p2-q10",
+   "type": "gap",
+   "prompt": "Engineers constructed robust offshore towers using interlocking blocks of ____ to resist wave impacts.",
+   "answer": "granite",
+   "acceptable": [
+    "granite"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "تذكر الفقرة D أن المهندسين طوروا أنظمة من كتل الجرانيت المتداخلة (dovetailed granite blocks) لمقاومة تأثيرات الأمواج (wave impacts)."
+  },
+  {
+   "id": "R-mock1-p2-q11",
+   "type": "gap",
+   "prompt": "Builders mixed a specialised underwater mortar that contained hydraulic ____.",
+   "answer": "lime",
+   "acceptable": [
+    "lime"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "في الفقرة D: 'Mortar mixtures incorporating hydraulic lime were perfected to cure rapidly under seawater...'"
+  },
+  {
+   "id": "R-mock1-p2-q12",
+   "type": "gap",
+   "prompt": "Due to volatile weather, construction ____ often lasted for just a few weeks during the summer.",
+   "answer": "seasons",
+   "acceptable": [
+    "seasons"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "في الفقرة D: 'Construction seasons were exceptionally brief, frequently limited to calm summer periods of only a few weeks...'"
+  },
+  {
+   "id": "R-mock1-p2-q13",
+   "type": "gap",
+   "prompt": "Workmen faced the continuous peril of being carried off the rock shelf by sudden ocean ____.",
+   "answer": "surges",
+   "acceptable": [
+    "surges"
+   ],
+   "wordLimit": "ONE WORD ONLY",
+   "explanationAr": "في الفقرة D: '...and labourers worked in constant danger of being swept away by unexpected surges.'"
+  }
+ ],
+ "id": "R-mock1-p2",
+ "kind": "reading",
+ "set": "mock1",
+ "part": 2,
+ "review": {
+  "disputed": 0,
+  "fixed": [],
+  "dropped": []
+ },
+ "audit": {
+  "model": "gemini-3.1-pro-preview",
+  "flagged": 1,
+  "textProblems": [],
+  "decisions": [
+   {
+    "id": "R-mock1-p2-q10",
+    "verdict": "rewrite",
+    "reason": "Replaced 'ocean currents' with 'wave impacts' to accurately reflect the text and avoid scientific inaccuracy."
+   }
+  ]
+ }
+}

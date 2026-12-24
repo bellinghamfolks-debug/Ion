@@ -19,6 +19,10 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
         speakInternal(text, language: language, rate: rate)
     }
 
+    func prefetch(_ texts: [String], accent: AccentVariant, rate: Float = 0.45) {
+        prefetch(texts, language: accent.localeIdentifier, rate: rate)
+    }
+
     func speak(_ text: String, accent: AccentVariant, rate: Float = 0.45) {
         speakInternal(text, language: accent.localeIdentifier, rate: rate)
     }
@@ -60,12 +64,14 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
     }
 
     /// Downloads the natural voice for these sentences ahead of time.
-    func prefetch(_ texts: [String], language: String = "en-US") {
-        guard NaturalVoicePreferences.isEnabled else { return }
+    /// `rate` must be the rate the sentences will be played at: slow playback uses a different recording.
+    func prefetch(_ texts: [String], language: String = "en-US", rate: Float = 0.45) {
+        guard NaturalVoicePreferences.isEnabled, language.lowercased().hasPrefix("en") else { return }
         let voice = NaturalVoicePreferences.voice(for: language)
+        var seen = Set<String>()
         let items = texts.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
-            .filter { !$0.isEmpty && $0.count <= 600 }
-            .map { (text: $0, style: NaturalVoicePreferences.style(for: $0, rate: 0.45)) }
+            .filter { !$0.isEmpty && $0.count <= 600 && seen.insert($0).inserted }
+            .map { (text: $0, style: NaturalVoicePreferences.style(for: $0, rate: rate)) }
         Task.detached(priority: .utility) { await NaturalVoiceStore.shared.prefetch(items, voice: voice) }
     }
 

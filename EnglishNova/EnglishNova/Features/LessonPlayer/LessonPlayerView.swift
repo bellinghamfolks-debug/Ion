@@ -88,9 +88,12 @@ struct LessonPlayerView: View {
         .onAppear {
             Task { await container.vocabularyRepository.add(words: model.lesson.vocabulary) }
             // Natural voice: fetch this lesson's sentences and words ahead of time.
-            let spoken = model.lesson.exercises.compactMap { $0.speechText ?? $0.promptEn }
+            // Exercises without their own audio text play the answer (English answers only).
+            let answers = model.lesson.exercises.map(\.answer)
+                .filter { $0.range(of: #"[\x{0600}-\x{06FF}]"#, options: .regularExpression) == nil }
+            let spoken = model.lesson.exercises.compactMap { $0.speechText ?? $0.promptEn } + answers
                 + model.lesson.vocabulary.flatMap { [$0.english, $0.example] }
-            container.textToSpeech.prefetch(Array(NSOrderedSet(array: spoken)) as? [String] ?? spoken)
+            container.textToSpeech.prefetch(spoken)
             let lessonID = model.lesson.id
             let source = LE(model.lesson.titleAr, model.lesson.titleEn)
             let memory = container.learningMemoryRepository

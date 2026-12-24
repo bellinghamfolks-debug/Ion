@@ -135,6 +135,11 @@ struct MockExamView: View {
                     Label(LE("يعلن VoiceOver الوقت عند بقاء 10 و5 ودقيقة واحدة", "VoiceOver announces the time at 10, 5 and 1 minutes left"), systemImage: "speaker.wave.2")
                 }
                 PrimaryButton(title: LE("ابدأ الاختبار", "Start the test"), systemImage: "play.fill") {
+                    if exam.section == .listening {
+                        // Long recordings take a while to make the first time: prepare every part now.
+                        textToSpeech.prefetch(exam.modules.map(\.sourceText), accent: settings.accentVariant,
+                                              rate: Float(settings.speechRate))
+                    }
                     startedAt = .now
                     now = .now
                     started = true

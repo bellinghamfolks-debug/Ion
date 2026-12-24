@@ -267,6 +267,7 @@ struct IELTSSpeakingSimulatorView: View {
         }
         .screenBackground()
         .navigationTitle("IELTS Speaking")
+        .task { container.textToSpeech.prefetch(questions.map(\.prompt), accent: settings.accentVariant, rate: Float(settings.speechRate)) }
         .onChange(of: speechService.transcript) { _, value in
             if speechService.state == .listening { answer = value }
         }
@@ -563,6 +564,7 @@ private struct InterviewQuestionView: View {
             .disabled(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && evaluation == nil)
         }
         .navigationTitle(L(question.category.titleAr))
+        .task { container.textToSpeech.prefetch([question.question, question.sampleAnswer], accent: settings.accentVariant, rate: Float(settings.speechRate)) }
         .onChange(of: speechService.transcript) { _, value in
             if speechService.state == .listening { answer = value }
         }

@@ -224,6 +224,7 @@
 "diag.shareFile" = "Share file";
 "diag.showReport" = "Show report contents";
 "diag.title" = "Diagnostics & Support";
+"duas.adhan" = "Answering the call to prayer";
 "duas.debt" = "Debt and provision";
 "duas.distress" = "In distress and worry";
 "duas.family" = "Marriage and children";
@@ -234,7 +235,7 @@
 "duas.hajj" = "Hajj and umrah";
 "duas.home" = "Home and clothing";
 "duas.mosque" = "Entering and leaving the mosque";
-"duas.nature" = "When it rains";
+"duas.nature" = "Wind, thunder, rain and the new moon";
 "duas.prayer" = "In the prayer";
 "duas.protection" = "Protection";
 "duas.purity" = "Restroom and wudu";

@@ -315,6 +315,8 @@ daily_ayat = {
 # Basir server publishes at /mihrab/v1/reciters (basir/data/mihrab/reciters.json there), and every
 # host in it is checked by content/check_reciters.py in CI. Edit it there and copy it here.
 
-for name, obj in [("adhkar.json", adhkar), ("duas.json", duas), ("daily_ayat.json", daily_ayat)]:
+# adhkar.json and duas.json are built by content/data/build_adhkar.py from adhkar_source.py, the reviewed
+# source checked word for word against Hisn al-Muslim. The lists above are kept only as history.
+for name, obj in [("daily_ayat.json", daily_ayat)]:
     (OUT / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
     print("wrote", OUT / name)

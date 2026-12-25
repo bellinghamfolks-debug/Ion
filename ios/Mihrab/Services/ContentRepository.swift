@@ -7,20 +7,40 @@ struct QuranRef: Codable, Hashable, Sendable {
     let to: Int
 }
 
+/// One piece of a dhikr that mixes said words and Quranic verses (e.g. the travel dua):
+/// either a text, or verses shown from the verified Quran database.
+struct DhikrPart: Codable, Hashable, Sendable {
+    let text: String?
+    let quran: QuranRef?
+}
+
 struct DhikrItem: Codable, Identifiable, Hashable, Sendable {
     enum Kind: String, Codable, Sendable { case quran, hadith }
     let id: String
     let type: Kind
     let quran: QuranRef?
+    /// The words to say (never the instructions; those are in `note`).
     let text: String?
+    /// Said words and verses in order, when a dhikr contains Quranic verses.
+    let parts: [DhikrPart]?
     let repeatCount: Int
     let source: String
+    /// When to say it, how often, or how it is done; read before the dhikr.
+    let note: String?
+    let noteEn: String?
     let meaningEn: String?
 
     enum CodingKeys: String, CodingKey {
-        case id, type, quran, text, source
+        case id, type, quran, text, parts, source, note
         case repeatCount = "repeat"
+        case noteEn = "note_en"
         case meaningEn = "meaning_en"
+    }
+
+    /// The note in the interface language.
+    var localizedNote: String? {
+        let value = L10n.isArabic ? note : (noteEn ?? note)
+        return (value ?? "").isEmpty ? nil : value
     }
 }
 

@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "reviewStatus": "pending",
  "categories": [
   {
@@ -159,125 +159,184 @@
    "symbol": "cloud.rain",
    "items": [
     {
-     "id": "d-karb",
+     "id": "h-35-1",
      "type": "hadith",
-     "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+     "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلَاءَ حُزْنِي، وَذَهَابَ هَمِّي",
      "repeat": 1,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "None has the right to be worshipped but Allah, the Mighty, the Forbearing; Lord of the mighty Throne; Lord of the heavens, the earth and the noble Throne."
+     "source": "أحمد",
+     "note": "دعاء الهم والحزن",
+     "note_en": "For worry and grief.",
+     "meaning_en": "O Allah, I am Your slave, son of Your male slave, son of Your female slave. My forelock is in Your Hand. Your judgment upon me is assured, and Your decree concerning me is just. I ask You by every Name that is Yours, which You have named Yourself with, or revealed in Your Book, or taught to any of Your creation, or kept unto Yourself in the knowledge of the unseen that is with You, that You make the Quran the spring of my heart, and the light of my chest, and the banisher of my sadness, and the reliever of my distress."
     },
     {
      "id": "d-hamm",
      "type": "hadith",
      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
      "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "O Allah, I seek refuge in You from worry and grief, helplessness and laziness, miserliness and cowardice, the burden of debt and being overpowered by men."
+     "source": "البخاري",
+     "note": "دعاء الهم والحزن، وكان النبي صلى الله عليه وسلم يكثر منه",
+     "note_en": "For worry and grief.",
+     "meaning_en": "O Allah, I seek refuge in You from anxiety and sorrow, and from weakness and laziness, and from miserliness and cowardice, and from the burden of debt and from being overpowered by men."
     },
     {
-     "id": "h-35-1",
+     "id": "d-karb",
      "type": "hadith",
-     "text": "اللهم إني عبدك ابن عبدك ابن أمتك ناصيتي بيدك، ماضِ في حكمك، عدل في قضاؤك، أسألك بكل اسم هو لك سميت به نفسك أو أنزلته في كتابك، أو علمته أحداً من خلقك أو استأثرت به في علم الغيب عندك أن تجعل القرآن ربيع قلبي، ونور صدري، وجلاء حزني وذهاب همي",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
      "repeat": 1,
-     "source": "رواه أحمد"
+     "source": "البخاري ومسلم",
+     "note": "دعاء الكرب",
+     "note_en": "In distress.",
+     "meaning_en": "None has the right to be worshipped but Allah, the Magnificent, the Forbearing. None has the right to be worshipped but Allah, Lord of the Magnificent Throne. None has the right to be worshipped but Allah, Lord of the heavens and Lord of the earth and Lord of the Noble Throne."
     },
     {
      "id": "h-36-2",
      "type": "hadith",
-     "text": "اللهم رحمتك أرجو فلا تكلني إلى نفسي طرفة عين وأصلح لي شأني كله لا إله إلا أنت",
+     "text": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
      "repeat": 1,
-     "source": "رواه أبو داود وأحمد"
+     "source": "أبو داود وأحمد",
+     "note": "دعاء الكرب",
+     "note_en": "In distress.",
+     "meaning_en": "O Allah, it is Your mercy that I hope for, so do not leave me to myself for the blink of an eye, and rectify for me all of my affairs. None has the right to be worshipped but You."
     },
     {
      "id": "h-36-3",
      "type": "hadith",
-     "text": "لا إله إلا أنت سبحانك إني كنت من الظالمين",
+     "text": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
      "repeat": 1,
-     "source": "رواه الترمذي والحاكم"
+     "source": "الترمذي والحاكم",
+     "note": "دعوة ذي النون عليه السلام في الكرب",
+     "note_en": "The supplication of Yunus in distress.",
+     "meaning_en": "None has the right to be worshipped but You, glory be to You. Indeed, I have been of the wrongdoers."
     },
     {
      "id": "h-36-4",
      "type": "hadith",
-     "text": "الله الله ربي لا أشرك به شيئاً",
+     "text": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا",
      "repeat": 1,
-     "source": "رواه أبو داود"
+     "source": "أبو داود وابن ماجه",
+     "note": "دعاء الكرب",
+     "note_en": "In distress.",
+     "meaning_en": "Allah, Allah is my Lord. I do not associate anything with Him."
     },
     {
-     "id": "h-37-1",
+     "id": "h-54-1",
      "type": "hadith",
-     "text": "اللهم إنا نجعلك في نحورهم ونعوذ بك من شرورهم",
+     "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أُجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
      "repeat": 1,
-     "source": "رواه أبو داود والحاكم"
-    },
-    {
-     "id": "h-37-2",
-     "type": "hadith",
-     "text": "اللهم أنت عضُدي وأنت نصيري، بك أحولُ، وبك أصولُ، وبك أُقاتلُ",
-     "repeat": 1,
-     "source": "رواه أبو داود والترمذي"
-    },
-    {
-     "id": "h-37-3",
-     "type": "hadith",
-     "text": "حسبنا الله ونعم الوكيل",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-38-1",
-     "type": "hadith",
-     "text": "اللهم رب السموات السبع، ورب العرش العظيم، كن لي جاراً من فلان بن فلان، وأحزابه من خلائقك؛ أن يفرط على أحد منهم أو يطغى، عز جارك، وجل ثناؤك، ولا إله إلا أنت",
-     "repeat": 1,
-     "source": "البخاري في الأدب المفرد"
-    },
-    {
-     "id": "h-38-2",
-     "type": "hadith",
-     "text": "الله أكبر، الله أعز من خلقه جميعاً، الله أعز مما أخاف وأحذر، أعوذ بالله الذي لا إله إلا هو، الممسك السموات السبع أن يقعن على الأرض إلا بإذنه، من شر عبدك فلان، وجنوده وأتباعه وأشياعه، من الجن والإنس، اللهم كن لي جاراً من شرهم، جل ثناؤك وعز جارك، وتبارك اسمك، ولا إله غيرك",
-     "repeat": 3,
-     "source": "البخاري في الأدب المفرد"
-    },
-    {
-     "id": "h-40-1",
-     "type": "hadith",
-     "text": "اللهم اكفنيهم بما شئت",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-41-3",
-     "type": "hadith",
-     "text": "يقول آمنت بالله ورسله",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-43-1",
-     "type": "hadith",
-     "text": "أعوذ بالله من الشيطان الرجيم (ويتفل عن يساره ثلاثاً)",
-     "repeat": 3,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-44-1",
-     "type": "hadith",
-     "text": "اللهم لا سهل إلا ما جعلته سهلاً وأنت تجعل الحزن إذا شئت سهلاً",
-     "repeat": 1,
-     "source": "الأذكار للنووي"
+     "source": "مسلم",
+     "note": "لمن أصابته مصيبة",
+     "note_en": "When struck by a calamity.",
+     "meaning_en": "Indeed we belong to Allah, and indeed to Him we will return. O Allah, reward me in my affliction and replace it for me with something better."
     },
     {
      "id": "h-47-1",
      "type": "hadith",
-     "text": "قدر الله وما شاء فعل",
+     "text": "قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "حين يقع ما لا يرضاه",
+     "note_en": "When something displeasing happens.",
+     "meaning_en": "Allah has decreed, and whatever He wills, He does."
     },
     {
      "id": "h-47-2",
      "type": "hadith",
-     "text": "إذا غلبك أمر فقل: حسبي الله ونعم الوكيل",
+     "text": "حَسْبِيَ اللَّهُ وَنِعْمَ الْوَكِيلُ",
      "repeat": 1,
-     "source": "الأذكار للنووي"
+     "source": "أبو داود",
+     "note": "إذا غلب على أمره",
+     "note_en": "When overwhelmed by a matter.",
+     "meaning_en": "Allah is sufficient for me and He is the best disposer of affairs."
+    },
+    {
+     "id": "h-44-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+     "repeat": 1,
+     "source": "ابن حبان وابن السني",
+     "note": "لمن استصعب عليه أمر",
+     "note_en": "When a matter becomes difficult.",
+     "meaning_en": "O Allah, there is no ease except in that which You have made easy, and You make the difficulty, if You wish, easy."
+    },
+    {
+     "id": "h-127-1",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "عند الفزع",
+     "note_en": "When frightened.",
+     "meaning_en": "None has the right to be worshipped but Allah."
+    },
+    {
+     "id": "h-37-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+     "repeat": 1,
+     "source": "أبو داود والحاكم",
+     "note": "عند لقاء العدو أو صاحب سلطان",
+     "note_en": "On facing an enemy or one in authority.",
+     "meaning_en": "O Allah, we place You before them and we take refuge in You from their evils."
+    },
+    {
+     "id": "h-37-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ أَنْتَ عَضُدِي، وَأَنْتَ نَصِيرِي، بِكَ أَحُولُ، وَبِكَ أَصُولُ، وَبِكَ أُقَاتِلُ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "عند لقاء العدو",
+     "note_en": "On facing an enemy.",
+     "meaning_en": "O Allah, You are my supporter and You are my helper; by You I move, and by You I attack, and by You I battle."
+    },
+    {
+     "id": "h-37-3",
+     "type": "hadith",
+     "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "عند لقاء العدو أو الخوف من الناس",
+     "note_en": "On facing an enemy.",
+     "meaning_en": "Allah is sufficient for us and He is the best disposer of affairs."
+    },
+    {
+     "id": "h-38-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، كُنْ لِي جَارًا مِنْ فُلَانِ بْنِ فُلَانٍ، وَأَحْزَابِهِ مِنْ خَلَائِقِكَ، أَنْ يَفْرُطَ عَلَيَّ أَحَدٌ مِنْهُمْ أَوْ يَطْغَى، عَزَّ جَارُكَ، وَجَلَّ ثَنَاؤُكَ، وَلَا إِلَهَ إِلَّا أَنْتَ",
+     "repeat": 1,
+     "source": "البخاري في الأدب المفرد",
+     "note": "لمن خاف ظلم صاحب سلطان، ويسمي من يخافه مكان «فلان بن فلان»",
+     "note_en": "For fear of an oppressive ruler; name the person.",
+     "meaning_en": "O Allah, Lord of the seven heavens, and Lord of the Magnificent Throne, be for me a protector against so-and-so, son of so-and-so, and his helpers from among Your creatures, lest any of them transgress against me or act tyrannically. Strong is Your protection, and glorious is Your praise, and none has the right to be worshipped but You."
+    },
+    {
+     "id": "h-38-2",
+     "type": "hadith",
+     "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَعَزُّ مِنْ خَلْقِهِ جَمِيعًا، اللَّهُ أَعَزُّ مِمَّا أَخَافُ وَأَحْذَرُ، أَعُوذُ بِاللَّهِ الَّذِي لَا إِلَهَ إِلَّا هُوَ، الْمُمْسِكِ السَّمَاوَاتِ السَّبْعِ أَنْ يَقَعْنَ عَلَى الْأَرْضِ إِلَّا بِإِذْنِهِ، مِنْ شَرِّ عَبْدِكَ فُلَانٍ، وَجُنُودِهِ وَأَتْبَاعِهِ وَأَشْيَاعِهِ، مِنَ الْجِنِّ وَالْإِنْسِ، اللَّهُمَّ كُنْ لِي جَارًا مِنْ شَرِّهِمْ، جَلَّ ثَنَاؤُكَ، وَعَزَّ جَارُكَ، وَتَبَارَكَ اسْمُكَ، وَلَا إِلَهَ غَيْرُكَ",
+     "repeat": 3,
+     "source": "البخاري في الأدب المفرد",
+     "note": "ثلاث مرات، لمن خاف ظلم صاحب سلطان",
+     "note_en": "Three times, for fear of oppression.",
+     "meaning_en": "Allah is the Most Great, Allah is mightier than all His creation, Allah is mightier than what I fear and dread. I take refuge in Allah, whom none has the right to be worshipped but He, the One Who holds the seven heavens from falling upon the earth except by His permission, from the evil of Your slave so-and-so, and his armies and followers and supporters, from among the jinn and mankind. O Allah, be for me a protector against their evil. Glorious is Your praise, and strong is Your protection, and blessed is Your name, and none has the right to be worshipped but You."
+    },
+    {
+     "id": "h-39-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ مُنْزِلَ الْكِتَابِ، سَرِيعَ الْحِسَابِ، اهْزِمِ الْأَحْزَابَ، اللَّهُمَّ اهْزِمْهُمْ وَزَلْزِلْهُمْ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "الدعاء على العدو المعتدي",
+     "note_en": "Against an aggressing enemy.",
+     "meaning_en": "O Allah, Revealer of the Book, Swift to account, defeat the groups. O Allah, defeat them and shake them."
+    },
+    {
+     "id": "h-40-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "لمن خاف قومًا",
+     "note_en": "When fearing a group of people.",
+     "meaning_en": "O Allah, suffice me against them however You wish."
     }
    ]
   },
@@ -291,8 +350,57 @@
      "type": "hadith",
      "text": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
      "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "The prayer for seeking guidance (istikhara), said after two voluntary rak'ahs, naming the matter in place of 'this matter'."
+     "source": "البخاري",
+     "note": "يصلي ركعتين من غير الفريضة ثم يقوله، ويسمي حاجته مكان «هذا الأمر»",
+     "note_en": "After two voluntary rak'ahs; name the matter in place of 'this matter'.",
+     "meaning_en": "O Allah, I seek Your guidance by Your knowledge, and I seek ability by Your power, and I ask You from Your immense bounty, for You have power and I do not have power, and You know and I do not know, and You are the Knower of the unseen. O Allah, if You know that this matter is good for me in my religion, my livelihood, and the outcome of my affairs, then ordain it for me and make it easy for me, then bless me in it. And if You know that this matter is bad for me in my religion, my livelihood, and the outcome of my affairs, then turn it away from me and turn me away from it, and ordain for me the good wherever it may be, then make me pleased with it."
+    }
+   ]
+  },
+  {
+   "id": "adhan",
+   "titleKey": "duas.adhan",
+   "symbol": "speaker.wave.2",
+   "items": [
+    {
+     "id": "a-repeat",
+     "type": "hadith",
+     "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "يقول مثل ما يقول المؤذن، إلا عند «حي على الصلاة» و«حي على الفلاح» فيقول هذا",
+     "note_en": "Repeat after the caller, except at 'come to prayer' and 'come to success', where this is said.",
+     "meaning_en": "There is no might and no power except by Allah."
+    },
+    {
+     "id": "a-shahada",
+     "type": "hadith",
+     "text": "وَأَنَا أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "يقوله عقب تشهد المؤذن",
+     "note_en": "After the caller's testimony of faith.",
+     "meaning_en": "And I bear witness that none has the right to be worshipped but Allah alone, with no partner or associate, and that Muhammad is His slave and His Messenger. I am pleased with Allah as a Lord, and with Muhammad as a Messenger, and with Islam as a religion."
+    },
+    {
+     "id": "a-salat",
+     "type": "hadith",
+     "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "يصلي على النبي صلى الله عليه وسلم بعد فراغه من إجابة المؤذن",
+     "note_en": "Prayers on the Prophet after answering the call.",
+     "meaning_en": "O Allah, send prayers upon Muhammad and upon the family of Muhammad, as You sent prayers upon Ibrahim and upon the family of Ibrahim; You are indeed Praiseworthy, Glorious. O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and upon the family of Ibrahim; You are indeed Praiseworthy, Glorious."
+    },
+    {
+     "id": "a-wasila",
+     "type": "hadith",
+     "text": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "بعد الأذان، ومن قاله حلت له شفاعة النبي صلى الله عليه وسلم يوم القيامة. ثم يدعو لنفسه بين الأذان والإقامة بما شاء، فإن الدعاء حينئذ لا يرد",
+     "note_en": "After the call; then supplicate for yourself until the iqamah, when supplication is not rejected.",
+     "meaning_en": "O Allah, Lord of this perfect call and established prayer, grant Muhammad the intercession and favor, and raise him to the praised station that You have promised him."
     }
    ]
   },
@@ -302,55 +410,689 @@
    "symbol": "building.columns",
    "items": [
     {
+     "id": "h-13-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا، وَعَظِّمْ لِي نُورًا، وَاجْعَلْ لِي نُورًا، وَاجْعَلْنِي نُورًا، اللَّهُمَّ أَعْطِنِي نُورًا، وَاجْعَلْ فِي عَصَبِي نُورًا، وَفِي لَحْمِي نُورًا، وَفِي دَمِي نُورًا، وَفِي شَعْرِي نُورًا، وَفِي بَشَرِي نُورًا، اللَّهُمَّ اجْعَلْ لِي نُورًا فِي قَبْرِي، وَنُورًا فِي عِظَامِي، وَزِدْنِي نُورًا، وَزِدْنِي نُورًا، وَزِدْنِي نُورًا، وَهَبْ لِي نُورًا عَلَى نُورٍ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "دعاء الذهاب إلى المسجد، وقد جمعت ألفاظه من رواياته",
+     "note_en": "On the way to the mosque.",
+     "meaning_en": "O Allah, place light in my heart, and light on my tongue, and light in my hearing, and light in my sight, and light above me, and light below me, and light on my right, and light on my left, and light in front of me, and light behind me, and place light in my soul, and make light great for me, and magnify light for me, and make light for me, and make me light. O Allah, give me light, and place light in my nerves, and light in my flesh, and light in my blood, and light in my hair, and light in my skin. O Allah, make light for me in my grave, and light in my bones, and increase me in light, and increase me in light, and increase me in light, and grant me light upon light."
+    },
+    {
      "id": "d-enter",
      "type": "hadith",
-     "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+     "text": "أَعُوذُ بِاللَّهِ الْعَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ، بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "On entering the mosque: O Allah, open for me the gates of Your mercy."
+     "source": "أبو داود ومسلم",
+     "note": "عند دخول المسجد، ويقدم رجله اليمنى",
+     "note_en": "On entering the mosque, right foot first.",
+     "meaning_en": "I take refuge in Allah the Almighty, and in His Noble Face, and in His eternal power, from the accursed devil. In the name of Allah, and peace and blessings be upon the Messenger of Allah. O Allah, open for me the doors of Your mercy."
     },
     {
      "id": "d-leave",
      "type": "hadith",
-     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+     "text": "بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ، اللَّهُمَّ اعْصِمْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "On leaving the mosque: O Allah, I ask You of Your bounty."
+     "source": "مسلم وابن ماجه",
+     "note": "عند الخروج من المسجد، ويقدم رجله اليسرى",
+     "note_en": "On leaving the mosque, left foot first.",
+     "meaning_en": "In the name of Allah, and peace and blessings be upon the Messenger of Allah. O Allah, I ask You from Your bounty. O Allah, protect me from the accursed devil."
+    }
+   ]
+  },
+  {
+   "id": "prayer",
+   "titleKey": "duas.prayer",
+   "symbol": "figure.stand",
+   "items": [
+    {
+     "id": "h-17-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "دعاء الاستفتاح بعد تكبيرة الإحرام",
+     "note_en": "Opening supplication.",
+     "meaning_en": "O Allah, distance me from my sins as You have distanced the East from the West. O Allah, purify me from my sins as a white garment is purified from dirt. O Allah, wash me of my sins with water, snow, and hail."
     },
     {
-     "id": "h-13-1",
+     "id": "h-17-2",
      "type": "hadith",
-     "text": "اللهم اجعل في قلبي نوراً، وفي لساني نوراً، وفي سمعي نوراً، وفي بصري نوراً، ومن فوقي نوراً، ومن تحتي نوراً، وعن يميني نوراً، وعن شمالي نوراً، ومن أمامي نوراً، ومن خلفي نوراً، واجعل في نفسي نوراً، وأعظم لي نوراً، وعظم لي نوراً، واجعل لي نوراً، واجعلني نوراً، اللهم أعطني نوراً، واجعل في عصبي نوراً، وفي لحمي نوراً، وفي دمي نوراً، وفي شعري نوراً، وفي بشري نوراً",
+     "text": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "أبو داود والترمذي والنسائي وابن ماجه",
+     "note": "دعاء الاستفتاح",
+     "note_en": "Opening supplication.",
+     "meaning_en": "Glory is to You, O Allah, and praise. Blessed is Your Name, and exalted is Your Majesty, and there is none worthy of worship but You."
     },
     {
-     "id": "h-13-2",
+     "id": "h-17-3",
      "type": "hadith",
-     "text": "اللهم اجعل لي نوراً في قبري، ونوراً في عظامي",
+     "text": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ، اللَّهُمَّ أَنْتَ الْمَلِكُ لَا إِلَهَ إِلَّا أَنْتَ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي، وَاعْتَرَفْتُ بِذَنْبِي، فَاغْفِرْ لِي ذُنُوبِي جَمِيعًا، إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، وَاهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ، لَبَّيْكَ وَسَعْدَيْكَ، وَالْخَيْرُ كُلُّهُ بِيَدَيْكَ، وَالشَّرُّ لَيْسَ إِلَيْكَ، أَنَا بِكَ وَإِلَيْكَ، تَبَارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "مسلم",
+     "note": "دعاء الاستفتاح",
+     "note_en": "Opening supplication.",
+     "meaning_en": "I have turned my face sincerely towards Him Who created the heavens and the earth, and I am not of the polytheists. Indeed, my prayer, my sacrifice, my living, and my dying are for Allah, Lord of the worlds. He has no partner. With this I have been commanded, and I am of the Muslims. O Allah, You are the King, none has the right to be worshipped but You. You are my Lord and I am Your slave. I have wronged my soul and I have confessed my sin, so forgive all my sins, for none forgives sins except You. Guide me to the best of manners, for none guides to the best of them except You. And turn away from me their evil, for none turns away their evil from me except You. I am here at Your service, and all good is in Your Hands, and evil is not attributed to You. I am by You and to You. You are Blessed and Exalted. I seek Your forgiveness and repent to You."
     },
     {
-     "id": "h-13-3",
+     "id": "h-17-4",
      "type": "hadith",
-     "text": "وزدني نوراً، وزدني نوراً، وزدني نوراً",
+     "text": "اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
      "repeat": 1,
-     "source": "البخاري في الأدب المفرد"
+     "source": "مسلم",
+     "note": "دعاء الاستفتاح في صلاة الليل",
+     "note_en": "Opening supplication of the night prayer.",
+     "meaning_en": "O Allah, Lord of Jibra'il, Mika'il, and Israfil, Creator of the heavens and the earth, Knower of the unseen and the seen. You judge between Your slaves concerning that wherein they differ. Guide me to the truth of that wherein they differed, by Your leave. Indeed, You guide whom You will to a straight path."
     },
     {
-     "id": "h-13-4",
+     "id": "h-17-5",
      "type": "hadith",
-     "text": "وهب لي نوراً على نور",
+     "text": "اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا، أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ مِنْ نَفْخِهِ وَنَفْثِهِ وَهَمْزِهِ",
      "repeat": 1,
-     "source": "رواه ابن أبي عاصم"
+     "source": "أبو داود وابن ماجه وأحمد",
+     "note": "دعاء الاستفتاح",
+     "note_en": "Opening supplication.",
+     "meaning_en": "Allah is the Greatest, very great. Allah is the Greatest, very great. Allah is the Greatest, very great. And much praise is due to Allah. And much praise is due to Allah. And much praise is due to Allah. And glory is to Allah morning and evening. And glory is to Allah morning and evening. And glory is to Allah morning and evening. I seek refuge in Allah from the accursed Satan, from his pride, his poetry, and his madness."
     },
     {
-     "id": "h-15-1",
+     "id": "h-17-6",
      "type": "hadith",
-     "text": "بسم الله والصلاة والسلام على رسول الله، اللهم إني أسألك من فضلك، اللهم اعصمني من الشيطان الرجيم",
+     "text": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ لَكَ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ مَلِكُ السَّمَاوَاتِ وَالْأَرْضِ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَقَوْلُكَ الْحَقُّ، وَلِقَاؤُكَ الْحَقُّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ، وَالسَّاعَةُ حَقٌّ، اللَّهُمَّ لَكَ أَسْلَمْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَبِكَ آمَنْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ، أَنْتَ إِلَهِي لَا إِلَهَ إِلَّا أَنْتَ",
      "repeat": 1,
-     "source": "رواه ابن ماجه"
+     "source": "البخاري ومسلم",
+     "note": "كان النبي صلى الله عليه وسلم يقوله إذا قام من الليل يتهجد",
+     "note_en": "Opening of the night prayer.",
+     "meaning_en": "O Allah, to You is all praise. You are the Light of the heavens and the earth and whatever is in them. And to You is all praise. You are the Sustainer of the heavens and the earth and whatever is in them. And to You is all praise. You are the Lord of the heavens and the earth and whatever is in them. And to You is all praise. To You belongs the dominion of the heavens and the earth and whatever is in them. And to You is all praise. You are the King of the heavens and the earth. And to You is all praise. You are the Truth, Your promise is true, Your word is true, the meeting with You is true, Paradise is true, the Hellfire is true, the Prophets are true, Muhammad (peace and blessings of Allah be upon him) is true, and the Hour is true. O Allah, to You I have submitted, in You I have put my trust, in You I have believed, to You I have turned in repentance, by Your help I have disputed, and to You I have turned for judgement. So forgive me for what I have sent before me and what I have left behind, what I have concealed and what I have declared. You are the One Who brings forward and You are the One Who delays. None has the right to be worshipped but You. You are my God, none has the right to be worshipped but You."
+    },
+    {
+     "id": "h-18-1",
+     "type": "hadith",
+     "text": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+     "repeat": 3,
+     "source": "أبو داود والترمذي والنسائي وابن ماجه وأحمد",
+     "note": "في الركوع، ثلاث مرات",
+     "note_en": "In bowing, three times.",
+     "meaning_en": "Glory is to my Lord, the Most Great."
+    },
+    {
+     "id": "h-18-2",
+     "type": "hadith",
+     "text": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "في الركوع والسجود",
+     "note_en": "In bowing and prostration.",
+     "meaning_en": "Glory is to You, O Allah, our Lord, and praise. O Allah, forgive me."
+    },
+    {
+     "id": "h-18-3",
+     "type": "hadith",
+     "text": "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+     "repeat": 1,
+     "source": "مسلم وأبو داود",
+     "note": "في الركوع والسجود",
+     "note_en": "In bowing and prostration.",
+     "meaning_en": "Perfect, Most Holy, Lord of the angels and the Spirit."
+    },
+    {
+     "id": "h-18-4",
+     "type": "hadith",
+     "text": "اللَّهُمَّ لَكَ رَكَعْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، خَشَعَ لَكَ سَمْعِي، وَبَصَرِي، وَدَمِي، وَلَحْمِي، وَعَظْمِي، وَعَصَبِي، وَمَا اسْتَقَلَّ بِهِ قَدَمِي",
+     "repeat": 1,
+     "source": "مسلم وأبو داود والترمذي والنسائي",
+     "note": "في الركوع",
+     "note_en": "In bowing.",
+     "meaning_en": "O Allah, to You I have bowed, in You I have believed, and to You I have submitted. My hearing, my sight, my blood, my flesh, my bones, my nerves, and whatever my feet carry are humbled before You."
+    },
+    {
+     "id": "h-18-5",
+     "type": "hadith",
+     "text": "سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ",
+     "repeat": 1,
+     "source": "أبو داود والنسائي وأحمد",
+     "note": "في الركوع والسجود",
+     "note_en": "In bowing and prostration.",
+     "meaning_en": "Glory is to the Lord of might, dominion, majesty, and greatness."
+    },
+    {
+     "id": "h-19-1",
+     "type": "hadith",
+     "text": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "عند الرفع من الركوع",
+     "note_en": "On rising from bowing.",
+     "meaning_en": "Allah hears whoever praises Him."
+    },
+    {
+     "id": "h-19-2",
+     "type": "hadith",
+     "text": "رَبَّنَا وَلَكَ الْحَمْدُ، حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "بعد الرفع من الركوع",
+     "note_en": "After rising from bowing.",
+     "meaning_en": "Our Lord, and to You is all praise, an abundant, beautiful, and blessed praise."
+    },
+    {
+     "id": "h-19-3",
+     "type": "hadith",
+     "text": "مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمَا بَيْنَهُمَا، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "بعد الرفع من الركوع، يكمل به «ربنا ولك الحمد»",
+     "note_en": "After rising from bowing.",
+     "meaning_en": "Filling the heavens, filling the earth, and filling what is between them, and filling whatever else You wish. Lord of praise and majesty, the truest thing a slave has said, and we are all slaves to You. O Allah, there is none who can withhold what You give, and none can give what You withhold, and the wealth of the wealthy cannot benefit him against You."
+    },
+    {
+     "id": "h-20-1",
+     "type": "hadith",
+     "text": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+     "repeat": 3,
+     "source": "أبو داود والترمذي والنسائي وابن ماجه وأحمد",
+     "note": "في السجود، ثلاث مرات",
+     "note_en": "In prostration, three times.",
+     "meaning_en": "Glory is to my Lord, the Most High."
+    },
+    {
+     "id": "h-20-4",
+     "type": "hadith",
+     "text": "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "في السجود",
+     "note_en": "In prostration.",
+     "meaning_en": "O Allah, to You I have prostrated, and in You I have believed, and to You I have submitted. My face has prostrated to the One Who created it and formed it, and brought forth its hearing and its sight. Blessed is Allah, the best of creators."
+    },
+    {
+     "id": "h-20-6",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "في السجود",
+     "note_en": "In prostration.",
+     "meaning_en": "O Allah, forgive me all my sins, the small and the great, the first and the last, the open and the secret."
+    },
+    {
+     "id": "h-20-7",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "في السجود",
+     "note_en": "In prostration.",
+     "meaning_en": "O Allah, I seek refuge in Your pleasure from Your anger, and in Your forgiveness from Your punishment. And I seek refuge in You from You. I cannot count the praises upon You; You are as You have praised Yourself."
+    },
+    {
+     "id": "h-21-1",
+     "type": "hadith",
+     "text": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+     "repeat": 1,
+     "source": "أبو داود وابن ماجه",
+     "note": "في الجلسة بين السجدتين",
+     "note_en": "Between the two prostrations.",
+     "meaning_en": "My Lord, forgive me. My Lord, forgive me."
+    },
+    {
+     "id": "h-21-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي، وَارْفَعْنِي",
+     "repeat": 1,
+     "source": "أبو داود والترمذي وابن ماجه",
+     "note": "في الجلسة بين السجدتين",
+     "note_en": "Between the two prostrations.",
+     "meaning_en": "O Allah, forgive me, have mercy on me, guide me, mend me, grant me well-being, provide for me, and elevate me."
+    },
+    {
+     "id": "h-22-1",
+     "type": "hadith",
+     "text": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ، فَتَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+     "repeat": 1,
+     "source": "الترمذي وأحمد والحاكم",
+     "note": "في سجود التلاوة",
+     "note_en": "In the prostration of recitation.",
+     "meaning_en": "My face has prostrated to the One Who created it, and brought forth its hearing and its sight by His might and power. So blessed is Allah, the best of creators."
+    },
+    {
+     "id": "h-22-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اكْتُبْ لِي بِهَا عِنْدَكَ أَجْرًا، وَضَعْ عَنِّي بِهَا وِزْرًا، وَاجْعَلْهَا لِي عِنْدَكَ ذُخْرًا، وَتَقَبَّلْهَا مِنِّي كَمَا تَقَبَّلْتَهَا مِنْ عَبْدِكَ دَاوُدَ",
+     "repeat": 1,
+     "source": "الترمذي والحاكم",
+     "note": "في سجود التلاوة",
+     "note_en": "In the prostration of recitation.",
+     "meaning_en": "O Allah, write for me a reward with You for it, and remove from me a sin by it, and make it a treasure for me with You, and accept it from me as You accepted it from Your slave Dawud."
+    },
+    {
+     "id": "h-23-1",
+     "type": "hadith",
+     "text": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ، وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "التشهد",
+     "note_en": "The testimony in the sitting.",
+     "meaning_en": "All greetings of humility are for Allah, and all prayers and goodness. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous slaves of Allah. I bear witness that none has the right to be worshipped but Allah, and I bear witness that Muhammad is His slave and His Messenger."
+    },
+    {
+     "id": "h-24-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "الصلاة على النبي صلى الله عليه وسلم بعد التشهد",
+     "note_en": "Prayers on the Prophet after the testimony.",
+     "meaning_en": "O Allah, send prayers upon Muhammad and upon the family of Muhammad, as You sent prayers upon Ibrahim and upon the family of Ibrahim; indeed, You are Praiseworthy and Glorious. O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and upon the family of Ibrahim; indeed, You are Praiseworthy and Glorious."
+    },
+    {
+     "id": "h-24-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى أَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى أَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "صيغة أخرى للصلاة على النبي صلى الله عليه وسلم",
+     "note_en": "Another wording.",
+     "meaning_en": "O Allah, send prayers upon Muhammad and upon his wives and his offspring, as You sent prayers upon the family of Ibrahim, and send blessings upon Muhammad and upon his wives and his offspring, as You sent blessings upon the family of Ibrahim; indeed, You are Praiseworthy and Glorious."
+    },
+    {
+     "id": "h-25-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "بعد التشهد الأخير وقبل السلام",
+     "note_en": "After the final testimony, before the salam.",
+     "meaning_en": "O Allah, I seek refuge in You from the punishment of the grave, and from the punishment of Hellfire, and from the trials of life and death, and from the evil of the trial of the False Messiah (Al-Masih Ad-Dajjal)."
+    },
+    {
+     "id": "h-25-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I seek refuge in You from the punishment of the grave, and I seek refuge in You from the trial of the False Messiah (Al-Masih Ad-Dajjal), and I seek refuge in You from the trials of life and death. O Allah, I seek refuge in You from sin and from debt."
+    },
+    {
+     "id": "h-25-3",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I have wronged myself greatly, and none forgives sins but You. So forgive me with a forgiveness from Yourself, and have mercy on me. Indeed, You are the Oft-Forgiving, the Most Merciful."
+    },
+    {
+     "id": "h-25-4",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَسْرَفْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, forgive me for what I have sent before me and what I have left behind, and what I have concealed and what I have declared, and what I have exceeded in, and what You know better than I. You are the One Who brings forward and You are the One Who delays. None has the right to be worshipped but You."
+    },
+    {
+     "id": "h-25-6",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ مِنْ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I seek refuge in You from miserliness, and I seek refuge in You from cowardice, and I seek refuge in You from being returned to the feeblest age, and I seek refuge in You from the trials of the world, and I seek refuge in You from the punishment of the grave."
+    },
+    {
+     "id": "h-25-7",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+     "repeat": 1,
+     "source": "أبو داود",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I ask You for Paradise and I seek refuge in You from the Fire."
+    },
+    {
+     "id": "h-25-8",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بِعِلْمِكَ الْغَيْبَ، وَقُدْرَتِكَ عَلَى الْخَلْقِ، أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لِي، وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لِي، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ، وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ، وَأَسْأَلُكَ الْقَصْدَ فِي الْغِنَى وَالْفَقْرِ، وَأَسْأَلُكَ نَعِيمًا لَا يَنْفَدُ، وَأَسْأَلُكَ قُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَأَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ، وَأَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ، وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ، وَالشَّوْقَ إِلَى لِقَائِكَ، مِنْ غَيْرِ ضَرَّاءَ مُضِرَّةٍ، وَلَا فِتْنَةٍ مُضِلَّةٍ، اللَّهُمَّ زَيِّنَّا بِزِينَةِ الْإِيمَانِ، وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ",
+     "repeat": 1,
+     "source": "النسائي وأحمد",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, by Your knowledge of the unseen and Your power over creation, keep me alive as long as You know life is good for me, and cause me to die when You know death is good for me. O Allah, I ask You for fear of You in secret and in public, and I ask You for the word of truth in pleasure and in anger, and I ask You for moderation in wealth and in poverty, and I ask You for bliss that does not end, and I ask You for the comfort of the eyes that is not cut off, and I ask You for pleasure after the decree, and I ask You for the coolness of life after death, and I ask You for the delight of gazing at Your Face, and the longing to meet You, without harmful adversity or misleading trial. O Allah, adorn us with the adornment of faith, and make us guides who are rightly guided."
+    },
+    {
+     "id": "h-25-9",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ يَا اللَّهُ بِأَنَّكَ الْوَاحِدُ الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ، أَنْ تَغْفِرَ لِي ذُنُوبِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+     "repeat": 1,
+     "source": "النسائي وأحمد",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I ask You, O Allah, by virtue of You being the One, the Unique, the Self-Sufficient Master, Who does not beget nor was begotten, and there is none co-equal or comparable unto Him, that You forgive me my sins. Indeed, You are the Oft-Forgiving, the Most Merciful."
+    },
+    {
+     "id": "h-25-10",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، الْمَنَّانُ، يَا بَدِيعَ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ، إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+     "repeat": 1,
+     "source": "أبو داود والنسائي وابن ماجه",
+     "note": "قبل السلام",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I ask You by virtue of all praise being to You; none has the right to be worshipped but You alone, without partner, the Bestower of favors, O Originator of the heavens and the earth, O Possessor of Majesty and Honor, O Ever-Living, O Sustainer of all existence. I ask You for Paradise and I seek refuge in You from the Fire."
+    },
+    {
+     "id": "h-25-11",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ، الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي وابن ماجه وأحمد",
+     "note": "قبل السلام، وفيه اسم الله الأعظم",
+     "note_en": "Before the salam.",
+     "meaning_en": "O Allah, I ask You by virtue of my bearing witness that You are Allah, none has the right to be worshipped but You, the One, the Self-Sufficient Master, Who does not beget nor was begotten, and there is none co-equal or comparable unto Him."
+    }
+   ]
+  },
+  {
+   "id": "witr",
+   "titleKey": "duas.witr",
+   "symbol": "moon.stars",
+   "items": [
+    {
+     "id": "h-33-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، إِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي والنسائي وابن ماجه",
+     "note": "دعاء القنوت في الوتر",
+     "note_en": "The qunut of witr.",
+     "meaning_en": "O Allah, guide me among those You have guided, and grant me well-being among those You have granted well-being, and take me into Your care among those You have taken into Your care, and bless for me what You have given, and protect me from the evil of what You have decreed. For indeed, You decree and none can decree over You. Indeed, he whom You show allegiance to is not humiliated, and he whom You take as an enemy is not honored. Blessed are You, our Lord, and Exalted."
+    },
+    {
+     "id": "h-33-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَأَعُوذُ بِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي والنسائي وابن ماجه",
+     "note": "في آخر الوتر",
+     "note_en": "At the end of witr.",
+     "meaning_en": "O Allah, I seek refuge in Your pleasure from Your anger, and I seek refuge in Your forgiveness from Your punishment, and I seek refuge in You from You. I cannot count the praises upon You; You are as You have praised Yourself."
+    },
+    {
+     "id": "h-33-3",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَى وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ، وَنَخْشَى عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكَافِرِينَ مُلْحَقٌ، اللَّهُمَّ إِنَّا نَسْتَعِينُكَ، وَنَسْتَغْفِرُكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ، وَلَا نَكْفُرُكَ، وَنُؤْمِنُ بِكَ، وَنَخْضَعُ لَكَ، وَنَخْلَعُ مَنْ يَكْفُرُكَ",
+     "repeat": 1,
+     "source": "البيهقي موقوفًا على عمر بن الخطاب",
+     "note": "من قنوت عمر بن الخطاب رضي الله عنه",
+     "note_en": "From the qunut of Umar.",
+     "meaning_en": "O Allah, You alone we worship, and to You we pray and prostrate, and to You we strive and hasten. We hope for Your mercy and we fear Your punishment; indeed, Your punishment will overtake the disbelievers. O Allah, we seek Your help, and we seek Your forgiveness, and we praise You with all good, and we do not disbelieve in You, and we believe in You, and we submit to You, and we forsake whoever disbelieves in You."
+    },
+    {
+     "id": "h-34-1",
+     "type": "hadith",
+     "text": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ",
+     "repeat": 3,
+     "source": "النسائي والدارقطني",
+     "note": "بعد السلام من الوتر ثلاث مرات، يجهر بالثالثة ويمد بها صوته، ويزيد «رب الملائكة والروح»",
+     "note_en": "After the witr, three times, the third aloud.",
+     "meaning_en": "Glory be to the Sovereign, the Most Holy."
+    }
+   ]
+  },
+  {
+   "id": "purity",
+   "titleKey": "duas.purity",
+   "symbol": "drop",
+   "items": [
+    {
+     "id": "h-7-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم، وزيادة «بسم الله» عند سعيد بن منصور",
+     "note": "عند دخول الخلاء، ويقدم رجله اليسرى",
+     "note_en": "On entering the toilet.",
+     "meaning_en": "In the Name of Allah. O Allah, I seek refuge in You from the male and female evil spirits."
+    },
+    {
+     "id": "h-8-1",
+     "type": "hadith",
+     "text": "غُفْرَانَكَ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي وابن ماجه",
+     "note": "عند الخروج من الخلاء",
+     "note_en": "On leaving the toilet.",
+     "meaning_en": "I ask Your forgiveness."
+    },
+    {
+     "id": "h-9-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ",
+     "repeat": 1,
+     "source": "أبو داود وابن ماجه وأحمد",
+     "note": "قبل الوضوء",
+     "note_en": "Before ablution.",
+     "meaning_en": "In the Name of Allah."
+    },
+    {
+     "id": "h-10-1",
+     "type": "hadith",
+     "text": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "بعد الفراغ من الوضوء",
+     "note_en": "After ablution.",
+     "meaning_en": "I bear witness that none has the right to be worshipped but Allah alone, Who has no partner; and I bear witness that Muhammad is His slave and His Messenger."
+    },
+    {
+     "id": "h-10-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+     "repeat": 1,
+     "source": "الترمذي",
+     "note": "بعد الوضوء، بعد الشهادتين",
+     "note_en": "After ablution.",
+     "meaning_en": "O Allah, make me among those who turn to You in repentance, and make me among those who purify themselves."
+    },
+    {
+     "id": "h-10-3",
+     "type": "hadith",
+     "text": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+     "repeat": 1,
+     "source": "النسائي في عمل اليوم والليلة",
+     "note": "بعد الوضوء",
+     "note_en": "After ablution.",
+     "meaning_en": "Glory is to You, O Allah, and praise. I bear witness that none has the right to be worshipped but You. I seek Your forgiveness and repent to You."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "titleKey": "duas.home",
+   "symbol": "house",
+   "items": [
+    {
+     "id": "h-11-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "عند الخروج من المنزل",
+     "note_en": "On leaving home.",
+     "meaning_en": "In the Name of Allah, I have placed my trust in Allah, and there is no might and no power except with Allah."
+    },
+    {
+     "id": "h-11-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ، أَوْ أَزِلَّ أَوْ أُزَلَّ، أَوْ أَظْلِمَ أَوْ أُظْلَمَ، أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي والنسائي وابن ماجه",
+     "note": "عند الخروج من المنزل",
+     "note_en": "On leaving home.",
+     "meaning_en": "O Allah, I seek refuge in You lest I misguide others, or I am misguided by others, or I cause others to err, or I am caused to err, or I wrong others, or I am wronged, or I behave foolishly, or I am treated foolishly."
+    },
+    {
+     "id": "h-12-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+     "repeat": 1,
+     "source": "أبو داود",
+     "note": "عند دخول المنزل، ثم يسلم على أهله",
+     "note_en": "On entering home, then greet the family.",
+     "meaning_en": "In the Name of Allah we enter, and in the Name of Allah we leave, and upon our Lord we have placed our trust."
+    },
+    {
+     "id": "h-3-1",
+     "type": "hadith",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي وابن ماجه",
+     "note": "عند لبس الثوب",
+     "note_en": "On putting on clothes.",
+     "meaning_en": "Praise is to Allah Who has clothed me with this garment and provided it for me, without any might or power on my part."
+    },
+    {
+     "id": "h-4-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "عند لبس الثوب الجديد",
+     "note_en": "On putting on new clothes.",
+     "meaning_en": "O Allah, to You is all praise. You have clothed me with it. I ask You for its good and the good of what it was made for, and I seek refuge in You from its evil and the evil of what it was made for."
+    },
+    {
+     "id": "h-5-1",
+     "type": "hadith",
+     "text": "الْبَسْ جَدِيدًا، وَعِشْ حَمِيدًا، وَمُتْ شَهِيدًا",
+     "repeat": 1,
+     "source": "ابن ماجه والبغوي",
+     "note": "لمن لبس ثوبًا جديدًا",
+     "note_en": "To someone wearing new clothes.",
+     "meaning_en": "Wear new clothes, live a praiseworthy life, and die as a martyr."
+    },
+    {
+     "id": "h-5-2",
+     "type": "hadith",
+     "text": "تُبْلِي وَيُخْلِفُ اللَّهُ تَعَالَى",
+     "repeat": 1,
+     "source": "أبو داود",
+     "note": "لمن لبس ثوبًا جديدًا",
+     "note_en": "To someone wearing new clothes.",
+     "meaning_en": "May you wear it out and may Allah the Almighty replace it."
+    },
+    {
+     "id": "h-6-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ",
+     "repeat": 1,
+     "source": "الترمذي",
+     "note": "إذا وضع ثوبه: هي ستر ما بين أعين الجن وعورات بني آدم",
+     "note_en": "On taking off clothes.",
+     "meaning_en": "In the Name of Allah."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "titleKey": "duas.food",
+   "symbol": "fork.knife",
+   "items": [
+    {
+     "id": "h-70-1",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "قبل الطعام",
+     "note_en": "Before eating.",
+     "meaning_en": "In the Name of Allah."
+    },
+    {
+     "id": "h-70-1b",
+     "type": "hadith",
+     "text": "بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "إن نسي التسمية في أول الطعام",
+     "note_en": "If one forgot at the start.",
+     "meaning_en": "In the Name of Allah, in its beginning and its end."
+    },
+    {
+     "id": "h-70-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ، وَأَطْعِمْنَا خَيْرًا مِنْهُ",
+     "repeat": 1,
+     "source": "الترمذي",
+     "note": "لمن أطعمه الله طعامًا",
+     "note_en": "After being given food.",
+     "meaning_en": "O Allah, bless it for us and feed us with better than it."
+    },
+    {
+     "id": "h-70-3",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ، وَزِدْنَا مِنْهُ",
+     "repeat": 1,
+     "source": "الترمذي",
+     "note": "لمن سقاه الله لبنًا",
+     "note_en": "After drinking milk.",
+     "meaning_en": "O Allah, bless it for us and give us more of it."
+    },
+    {
+     "id": "h-71-1",
+     "type": "hadith",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ، مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي وابن ماجه",
+     "note": "عند الفراغ من الطعام",
+     "note_en": "After eating.",
+     "meaning_en": "All praise is for Allah Who fed me this and provided it for me without any might nor power from myself."
+    },
+    {
+     "id": "h-71-2",
+     "type": "hadith",
+     "text": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ، وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا",
+     "repeat": 1,
+     "source": "البخاري والترمذي",
+     "note": "عند الفراغ من الطعام",
+     "note_en": "After eating.",
+     "meaning_en": "All praise is for Allah, praise that is abundant, pure, and full of blessings, which is indispensable, which cannot be forsaken, and which is not unneeded, our Lord."
+    },
+    {
+     "id": "h-72-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "دعاء الضيف لصاحب الطعام",
+     "note_en": "The guest for the host.",
+     "meaning_en": "O Allah, bless them in what You have provided for them, and forgive them and have mercy on them."
+    },
+    {
+     "id": "h-73-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَاسْقِ مَنْ سَقَانِي",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "لمن سقاه أو أطعمه",
+     "note_en": "For the one who gave food or drink.",
+     "meaning_en": "O Allah, feed the one who fed me, and give drink to the one who gave me drink."
+    },
+    {
+     "id": "h-77-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا، وَبَارِكْ لَنَا فِي مَدِينَتِنَا، وَبَارِكْ لَنَا فِي صَاعِنَا، وَبَارِكْ لَنَا فِي مُدِّنَا",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "عند رؤية باكورة الثمر",
+     "note_en": "On seeing the first fruits.",
+     "meaning_en": "O Allah, bless us in our fruits, and bless us in our city, and bless us in our Sa' (measure), and bless us in our Mudd (measure)."
     }
    ]
   },
@@ -360,86 +1102,154 @@
    "symbol": "car",
    "items": [
     {
-     "id": "d-travel",
-     "type": "quran",
-     "quran": {
-      "surah": 43,
-      "from": 13,
-      "to": 14
-     },
+     "id": "t-riding",
+     "type": "hadith",
+     "parts": [
+      {
+       "text": "بِسْمِ اللَّهِ، الْحَمْدُ لِلَّهِ"
+      },
+      {
+       "quran": {
+        "surah": 43,
+        "from": 13,
+        "to": 14
+       }
+      },
+      {
+       "text": "الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَكَ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ"
+      }
+     ],
+     "text": "بِسْمِ اللَّهِ، الْحَمْدُ لِلَّهِ … الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَكَ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
      "repeat": 1,
-     "source": "سورة الزخرف ١٣–١٤",
-     "meaning_en": "Glory be to Him who has subjected this to us, and we could not have done it ourselves; to our Lord we will return."
+     "source": "أبو داود والترمذي",
+     "note": "دعاء الركوب، على الدابة أو السيارة",
+     "note_en": "On mounting a ride.",
+     "meaning_en": "In the name of Allah. All praise is for Allah. [Glory be to Him Who has subjected this to us, and we could not have otherwise subdued it. And indeed we, to our Lord, will surely return.] All praise is for Allah, all praise is for Allah, all praise is for Allah. Allah is the Most Great, Allah is the Most Great, Allah is the Most Great. Glory be to You. O Allah, I have wronged my soul, so forgive me, for none forgives sins but You."
+    },
+    {
+     "id": "t-safar",
+     "type": "hadith",
+     "parts": [
+      {
+       "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ"
+      },
+      {
+       "quran": {
+        "surah": 43,
+        "from": 13,
+        "to": 14
+       }
+      },
+      {
+       "text": "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ"
+      }
+     ],
+     "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ … اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "دعاء السفر، إذا استوى على راحلته خارجًا إلى سفر. وإذا رجع قالهن وزاد: آيبون، تائبون، عابدون، لربنا حامدون",
+     "note_en": "On setting out on a journey.",
+     "meaning_en": "Allah is the Most Great, Allah is the Most Great, Allah is the Most Great. [Glory be to Him Who has subjected this to us, and we could not have otherwise subdued it. And indeed we, to our Lord, will surely return.] O Allah, we ask You in this journey of ours for righteousness and piety, and for deeds that please You. O Allah, make this journey of ours easy for us and shorten its distance for us. O Allah, You are the Companion in the journey, and the Successor over the family. O Allah, I take refuge in You from the hardships of travel, and from a gloomy sight, and from a bad return in wealth and family."
     },
     {
      "id": "h-98-1",
      "type": "hadith",
-     "text": "اللهم رب السموات السبع وما أظللن، ورب الأرضين السبع وما أقللن، ورب الشياطين وما أضللن، ورب الرياح وما ذرين. أسألك خير هذه القرية وخير أهلها، وخير ما فيها، وأعوذ بك من شرها، وشر أهلها، وشر ما فيها",
+     "text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَمَا أَظَلَّلْنَ، وَرَبَّ الْأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، أَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ وَخَيْرَ أَهْلِهَا، وَخَيْرَ مَا فِيهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ أَهْلِهَا، وَشَرِّ مَا فِيهَا",
      "repeat": 1,
-     "source": "رواه النسائي، الحاكم وابن السني"
-    },
-    {
-     "id": "h-99-1",
-     "type": "hadith",
-     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، يُحيي ويُميت، وهو حي لا يموت، بيده الخير وهو على كل شيء قدير",
-     "repeat": 1,
-     "source": "رواه الترمذي والحاكم"
+     "source": "الحاكم وابن السني",
+     "note": "عند دخول قرية أو بلدة",
+     "note_en": "On entering a town.",
+     "meaning_en": "O Allah, Lord of the seven heavens and what they overshadow, and Lord of the seven earths and what they carry, and Lord of the devils and what they lead astray, and Lord of the winds and what they scatter. I ask You for the good of this town, and the good of its people, and the good of what is in it, and I take refuge in You from its evil, and the evil of its people, and the evil of what is in it."
     },
     {
      "id": "h-100-1",
      "type": "hadith",
-     "text": "بسم الله",
+     "text": "بِسْمِ اللَّهِ",
      "repeat": 1,
-     "source": "رواه أبو داود"
+     "source": "أبو داود",
+     "note": "إذا تعثرت الدابة أو المركبة",
+     "note_en": "When the ride stumbles.",
+     "meaning_en": "In the name of Allah."
     },
     {
      "id": "h-101-1",
      "type": "hadith",
-     "text": "أستودعُكَ الله الذي لا تضيع ودائعه",
+     "text": "أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
      "repeat": 1,
-     "source": "رواه ابن ماجه وأحمد"
+     "source": "أحمد وابن ماجه",
+     "note": "يقوله المسافر لمن يتركه من أهله",
+     "note_en": "The traveller to those staying behind.",
+     "meaning_en": "I entrust you to Allah, whose trusts are never lost."
     },
     {
      "id": "h-102-1",
      "type": "hadith",
-     "text": "أستودع الله دينك وأمانتك، وخواتيم عملك",
+     "text": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ",
      "repeat": 1,
-     "source": "رواه الترمذي وأحمد"
+     "source": "أحمد والترمذي",
+     "note": "يقوله المقيم للمسافر",
+     "note_en": "To the traveller.",
+     "meaning_en": "I entrust to Allah your religion, your trusts, and your final deeds."
     },
     {
      "id": "h-102-2",
      "type": "hadith",
-     "text": "زوَّدك الله التقوى، وغفر ذنبك ويسَّر لك الخير حيث ما كنت",
+     "text": "زَوَّدَكَ اللَّهُ التَّقْوَى، وَغَفَرَ ذَنْبَكَ، وَيَسَّرَ لَكَ الْخَيْرَ حَيْثُ مَا كُنْتَ",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي",
+     "note": "يقوله المقيم للمسافر",
+     "note_en": "To the traveller.",
+     "meaning_en": "May Allah provide you with piety, forgive your sin, and facilitate good for you wherever you may be."
     },
     {
-     "id": "h-103-1",
+     "id": "t-ascend",
      "type": "hadith",
-     "text": "قال جابر رضي الله عنه: كنا إذا صعدنا كبرنا، وإذا نزلنا سبحنا",
+     "text": "اللَّهُ أَكْبَرُ",
      "repeat": 1,
-     "source": "رواه البخاري"
+     "source": "البخاري",
+     "note": "في سير السفر: يكبر إذا صعد مرتفعًا، ويسبح فيقول «سبحان الله» إذا نزل",
+     "note_en": "On the road: 'Allah is the Greatest' when climbing, 'Glory be to Allah' when descending.",
+     "meaning_en": "Allah is the Most Great."
+    },
+    {
+     "id": "t-descend",
+     "type": "hadith",
+     "text": "سُبْحَانَ اللَّهِ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "في سير السفر إذا نزل منخفضًا",
+     "note_en": "When descending.",
+     "meaning_en": "Glory is to Allah."
     },
     {
      "id": "h-104-1",
      "type": "hadith",
-     "text": "سَمِعَ سَامِعٌ بحمد الله وحُسنِ بلائه علينا، ربنا صاحبنا، وأفضِل علينا عائذا بالله من النار",
+     "text": "سَمَّعَ سَامِعٌ بِحَمْدِ اللَّهِ وَحُسْنِ بَلَائِهِ عَلَيْنَا، رَبَّنَا صَاحِبْنَا، وَأَفْضِلْ عَلَيْنَا، عَائِذًا بِاللَّهِ مِنَ النَّارِ",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "يقوله المسافر إذا دخل وقت السحر",
+     "note_en": "The traveller at the time before dawn.",
+     "meaning_en": "He who listens has heard that we praise Allah for the good things He gives us. Our Lord, be with us and bestow Your favor upon us. I seek refuge in Allah from the Fire."
     },
     {
      "id": "h-105-1",
      "type": "hadith",
-     "text": "أعوذ بكلمات الله التامات من شر ما خلق",
+     "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "إذا نزل منزلًا في سفر أو غيره، لم يضره شيء حتى يرتحل منه",
+     "note_en": "On stopping at a place.",
+     "meaning_en": "I seek refuge in the Perfect Words of Allah from the evil of what He has created."
     },
     {
      "id": "h-106-1",
      "type": "hadith",
-     "text": "يكبر على كل شرف ثلاث تكبيرات ثم يقول: لا إله إلا الله وحده لا شريك لهُ، لهُ الملك، ولهُ الحمدُ وهو على كل شيءٍ قدير، آيبون، تائبون، عابدون، لربنا حامدون، صدق الله وعده، ونصر عبده، وهزم الأحزاب وحده",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "عند الرجوع من السفر: يكبر على كل مرتفع ثلاث تكبيرات ثم يقوله",
+     "note_en": "On returning from a journey, after three takbirs on each rise.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. We return, repent, worship and praise our Lord. Allah fulfilled His promise, helped His slave, and defeated the confederates alone."
     }
    ]
   },
@@ -454,7 +1264,39 @@
      "text": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
      "repeat": 1,
      "source": "أبو داود",
-     "meaning_en": "On breaking the fast: the thirst is gone, the veins are moistened and the reward is assured, if Allah wills."
+     "note": "عند الإفطار",
+     "note_en": "On breaking the fast.",
+     "meaning_en": "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills."
+    },
+    {
+     "id": "h-69-2",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ أَنْ تَغْفِرَ لِي",
+     "repeat": 1,
+     "source": "ابن ماجه",
+     "note": "عند الإفطار، وكان عبد الله بن عمرو رضي الله عنهما يقوله",
+     "note_en": "On breaking the fast.",
+     "meaning_en": "O Allah, I ask You by Your mercy, which encompasses all things, that You forgive me."
+    },
+    {
+     "id": "h-74-1",
+     "type": "hadith",
+     "text": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+     "repeat": 1,
+     "source": "أبو داود وابن ماجه",
+     "note": "إذا أفطر عند أهل بيت",
+     "note_en": "When breaking the fast as someone's guest.",
+     "meaning_en": "May the fasting break their fast with you, and the pious eat your food, and the angels pray for you."
+    },
+    {
+     "id": "h-76-1",
+     "type": "hadith",
+     "text": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "يقوله الصائم إذا سابه أحد أو قاتله",
+     "note_en": "When insulted while fasting.",
+     "meaning_en": "I am fasting, I am fasting."
     },
     {
      "id": "d-qadr",
@@ -462,21 +1304,9 @@
      "text": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
      "repeat": 1,
      "source": "الترمذي وابن ماجه",
-     "meaning_en": "For Laylat al-Qadr: O Allah, You are Pardoning and love to pardon, so pardon me."
-    },
-    {
-     "id": "h-69-2",
-     "type": "hadith",
-     "text": "اللهم إني أسألك برحمتك التي وسعت كل شيءٍ أن تغفر لي",
-     "repeat": 1,
-     "source": "رواه ابن ماجه"
-    },
-    {
-     "id": "h-76-1",
-     "type": "hadith",
-     "text": "إني صائم، إني صائم",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "note": "في ليلة القدر",
+     "note_en": "On Laylat al-Qadr.",
+     "meaning_en": "O Allah, You are forgiving and love forgiveness, so forgive me."
     }
    ]
   },
@@ -486,488 +1316,141 @@
    "symbol": "cloud.sun.rain",
    "items": [
     {
-     "id": "d-rain",
-     "type": "hadith",
-     "text": "اللَّهُمَّ صَيِّبًا نَافِعًا",
-     "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "When it rains: O Allah, let it be a beneficial rain."
-    },
-    {
      "id": "h-62-1",
      "type": "hadith",
-     "text": "اللهم إني أسألك خيرها، وأعوذ بك من شرها",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا",
      "repeat": 1,
-     "source": "رواه أبو داود وابن ماجه"
+     "source": "أبو داود وابن ماجه",
+     "note": "عند هبوب الريح",
+     "note_en": "When the wind blows.",
+     "meaning_en": "O Allah, I ask You for its goodness and I seek refuge in You from its evil."
     },
     {
      "id": "h-62-2",
      "type": "hadith",
-     "text": "اللهم إني أسألك خيرها، وخير ما فيها، وخير ما أُرسلت به، وأعوذ بك من شرها وشر ما فيها وشر ما أرسلت به",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا فِيهَا، وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا فِيهَا، وَشَرِّ مَا أُرْسِلَتْ بِهِ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "مسلم",
+     "note": "عند هبوب الريح",
+     "note_en": "When the wind blows.",
+     "meaning_en": "O Allah, I ask You for its goodness, the goodness within it, and the goodness it was sent with, and I seek refuge in You from its evil, the evil within it, and the evil it was sent with."
     },
     {
      "id": "h-63-1",
      "type": "hadith",
-     "text": "سبحان الذي يُسبح الرعد بحمده والملائكة من خيفته",
+     "text": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
      "repeat": 1,
-     "source": "رواه مالك (موقوف)"
+     "source": "مالك موقوفًا على عبد الله بن الزبير",
+     "note": "عند سماع الرعد، وكان عبد الله بن الزبير رضي الله عنهما يقوله",
+     "note_en": "On hearing thunder.",
+     "meaning_en": "Glory is to Him Whom thunder and angels glorify due to fear of Him."
     },
     {
      "id": "h-64-1",
      "type": "hadith",
-     "text": "اللهم اسقنا غيثاً مغيثاً مريئاً مَريعاً نافعاً غير ضار، عاجلاً غير آجل",
+     "text": "اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا، نَافِعًا غَيْرَ ضَارٍّ، عَاجِلًا غَيْرَ آجِلٍ",
      "repeat": 1,
-     "source": "رواه أبو داود"
+     "source": "أبو داود",
+     "note": "في الاستسقاء",
+     "note_en": "When praying for rain.",
+     "meaning_en": "O Allah, shower upon us abundant rain, relieving, wholesome, productive, beneficial not harmful, swiftly and not delayed."
     },
     {
      "id": "h-64-2",
      "type": "hadith",
-     "text": "اللهم أغثنا، اللهم أغثنا، اللهم أغثنا",
+     "text": "اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "في الاستسقاء",
+     "note_en": "When praying for rain.",
+     "meaning_en": "O Allah, grant us rain. O Allah, grant us rain. O Allah, grant us rain."
     },
     {
      "id": "h-64-3",
      "type": "hadith",
-     "text": "اللهم اسق عبادك وبهائمك، وانشر رحمتك وأحي بلدك الميت",
+     "text": "اللَّهُمَّ اسْقِ عِبَادَكَ وَبَهَائِمَكَ، وَانْشُرْ رَحْمَتَكَ، وَأَحْيِ بَلَدَكَ الْمَيِّتَ",
      "repeat": 1,
-     "source": "رواه أبو داود"
+     "source": "أبو داود",
+     "note": "في الاستسقاء",
+     "note_en": "When praying for rain.",
+     "meaning_en": "O Allah, give water to Your slaves and Your animals, and spread Your mercy, and give life to Your dead land."
+    },
+    {
+     "id": "d-rain",
+     "type": "hadith",
+     "text": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "إذا نزل المطر",
+     "note_en": "When it rains.",
+     "meaning_en": "O Allah, let it be a beneficial rain."
     },
     {
      "id": "h-66-1",
      "type": "hadith",
-     "text": "مُطرنا بفضل الله ورحمته",
+     "text": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "بعد نزول المطر",
+     "note_en": "After the rain.",
+     "meaning_en": "We have been given rain by the grace of Allah and His mercy."
     },
     {
      "id": "h-67-1",
      "type": "hadith",
-     "text": "اللهم حوالينا ولا علينا، اللهم على الآكامِ والظرابِ وبُطون الأودية، ومنابت الشجر",
+     "text": "اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا، اللَّهُمَّ عَلَى الْآكَامِ وَالظِّرَابِ، وَبُطُونِ الْأَوْدِيَةِ، وَمَنَابِتِ الشَّجَرِ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "إذا كثر المطر وخيف الضرر",
+     "note_en": "When rain becomes too much.",
+     "meaning_en": "O Allah, around us and not upon us. O Allah, upon the hills and small mountains, the bottoms of the valleys, and the places where trees grow."
     },
     {
      "id": "h-68-1",
      "type": "hadith",
-     "text": "الله أكبر، اللهم أهلِه علينا بالأمن والإيمان، والسلامة والإسلام، والتوفيق لما تحب ربنا وترضى، ربنا وربك الله",
+     "text": "اللَّهُ أَكْبَرُ، اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، وَالتَّوْفِيقِ لِمَا تُحِبُّ رَبَّنَا وَتَرْضَى، رَبُّنَا وَرَبُّكَ اللَّهُ",
      "repeat": 1,
-     "source": "رواه الترمذي والدارمي"
+     "source": "الترمذي والدارمي",
+     "note": "عند رؤية الهلال",
+     "note_en": "On seeing the new crescent.",
+     "meaning_en": "Allah is the Most Great. O Allah, bring it over us with security and faith, and peace and Islam, and success to what You love, our Lord, and are pleased with. Our Lord and your Lord is Allah."
     }
    ]
   },
   {
-   "id": "home",
-   "titleKey": "duas.home",
-   "symbol": "house",
+   "id": "repentance",
+   "titleKey": "duas.repentance",
+   "symbol": "arrow.uturn.backward.circle",
    "items": [
     {
-     "id": "h-11-1",
+     "id": "h-130-3",
      "type": "hadith",
-     "text": "بسم الله، توكَّلْتُ على الله، ولا حَوْلَ ولا قُوةَ إلا بالله",
+     "text": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ",
      "repeat": 1,
-     "source": "رواه أبو داود والترمذي"
+     "source": "أبو داود والترمذي والحاكم",
+     "note": "من قاله غفر الله له وإن كان فر من الزحف",
+     "note_en": "Forgiveness even for great sins.",
+     "meaning_en": "I seek the forgiveness of Allah the Mighty, Whom there is none who has the right to be worshipped but Him, the Ever-Living, the All-Sustaining, and I repent to Him."
     },
     {
-     "id": "h-11-2",
+     "id": "h-85-1",
      "type": "hadith",
-     "text": "اللهُمَ إني أعُوذُ بِكَ أن أَضِلَّ أوْ أُضَلَّ أَوْ أزِلَّ، أو أُزَلَّ، أوْ أظلِم أوْ أُظْلَم، أوْ أَجْهَلَ أوْ يُجْهَلَ عَلَيَّ",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
+     "text": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الْغَفُورُ",
+     "repeat": 100,
+     "source": "الترمذي",
+     "note": "كان يعد للنبي صلى الله عليه وسلم في المجلس الواحد مائة مرة قبل أن يقوم",
+     "note_en": "One hundred times in a sitting.",
+     "meaning_en": "O my Lord, forgive me and accept my repentance, indeed You are the Oft-Returning, the Oft-Forgiving."
     },
     {
-     "id": "h-12-1",
+     "id": "r-istighfar",
      "type": "hadith",
-     "text": "بسم الله ولجنا، وبسم الله خرجنا، وعلى ربنا توكلنا، ثم ليسلم على أهله",
-     "repeat": 1,
-     "source": "رواه مسلم وأبو داود"
-    },
-    {
-     "id": "h-3-1",
-     "type": "hadith",
-     "text": "مَنْ لَبِسَ ثَوْباً فقال: الحَمْدُ لله الذِي كَساني هذا (الثوب) ورَزَقَنِيه مِنْ غَيْرِ حَوْلٍ مِنّي ولا قُوةٍ",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-4-1",
-     "type": "hadith",
-     "text": "اللَّهُمَّ لَكَ الحَمْدُ أَنْتَ كَسَوتَنِيه، أسْألك مِنْ خَيرِهِ وخَيْرَ ما صُنع لَهُ، وأعُوذُ بِكَ مِنْ شرِّه وشَرَّ ما صُنِعَ لَهُ",
-     "repeat": 1,
-     "source": "رواه أبو داود، الترمذي والبغوي"
-    },
-    {
-     "id": "h-5-1",
-     "type": "hadith",
-     "text": "الْبَسْ جَدِيداً، وعِشْ حميداً، ومُتْ شهيداً",
-     "repeat": 1,
-     "source": "رواه ابن ماجه والبغوي"
-    },
-    {
-     "id": "h-5-2",
-     "type": "hadith",
-     "text": "تُبْلي ويَخْلِفُ الله تعالى",
-     "repeat": 1,
-     "source": "رواه أبو داود"
-    },
-    {
-     "id": "h-6-1",
-     "type": "hadith",
-     "text": "سِتْرُ ما بَيْنَ أعْيُن الجِنِّ وَعَوْرَاتِ بَني آدَمَ إذا وَضَعَ أحدُهُمْ ثَوْبَهُ أنْ يقول: بِسم الله",
-     "repeat": 1,
-     "source": "رواه الترمذي"
-    }
-   ]
-  },
-  {
-   "id": "purity",
-   "titleKey": "duas.purity",
-   "symbol": "drop",
-   "items": [
-    {
-     "id": "h-8-1",
-     "type": "hadith",
-     "text": "غُفْرانَكَ",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-9-1",
-     "type": "hadith",
-     "text": "بسم الله",
-     "repeat": 1,
-     "source": "رواه أبو داود، ابن ماجه وأحمد"
-    },
-    {
-     "id": "h-10-1",
-     "type": "hadith",
-     "text": "أشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمداً عبده ورسوله",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-10-2",
-     "type": "hadith",
-     "text": "اللهم اجعلني من التوابين واجعلني من المتطهرين",
-     "repeat": 1,
-     "source": "رواه الترمذي"
-    },
-    {
-     "id": "h-10-3",
-     "type": "hadith",
-     "text": "سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك",
-     "repeat": 1,
-     "source": "رواه النسائي"
-    }
-   ]
-  },
-  {
-   "id": "prayer",
-   "titleKey": "duas.prayer",
-   "symbol": "figure.stand",
-   "items": [
-    {
-     "id": "h-17-1",
-     "type": "hadith",
-     "text": "اللهم باعد بيني وبين خطاياي كما باعدت بين المشرق والمغرب، اللهم نقني من خطاياي كما ينقى الثوب الأبيض من الدنس اللهم اغسلني من خطاياي بالماء والثلج والبرد",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-17-2",
-     "type": "hadith",
-     "text": "سبحانك اللهم وبحمدك، وتبارك اسمك، وتعالى جدك، ولا إله غيرك",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-17-3",
-     "type": "hadith",
-     "text": "وجهت وجهي للذي فطر السموات والأرض حنيفاً وما أنا من المشركين، إن صلاتي ونُسُكي ومحياي ومماتي لله رب العالمين، لا شريك له وبذلك أمرت وأنا من المسلمين اللهم أنت الملك لا إله إلا أنت، أنت ربي وأنا عبدك، ظلمت نفسي، واعترفت بذنبي، فاغفر لي ذنوبي جميعاً، إنه لا يغفر الذنوب إلا أنت، واهدني لأحسن الأخلاق، لا يهدي لأحسنها إلا أنت، واصرف عني سيئها لا يصرف عني سيئها إلا أنت لبيك وسعديك والخير كله بيديك، والشر ليس إليك، أنا بك وإليك، تباركت وتعاليت أستغفرك وأتوب إليك",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-17-4",
-     "type": "hadith",
-     "text": "اللهم رب جبرائيل وميكائيل وإسرافيل، فاطر السموات والأرض، عالم الغيب والشهادة، أنت تحكم بين عبادك فيما كانوا فيه يختلفون اهدني لما اختلف فيه من الحق بإذنك إنك تهدي من تشاء إلى صراط مستقيم",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-17-5",
-     "type": "hadith",
-     "text": "الله أكبر كبيرا، الله أكبر كبيرا، الله أكبر كبيرا، والحمد لله كثيرا، والحمد لله كثيرا، والحمد لله كثيرا، وسبحان الله بكرةً وأصيلا (ثلاثاً) أعوذ بالله من الشيطان الرجيم: من نفخه، ونفثه، و همزه",
-     "repeat": 1,
-     "source": "رواه مسلم، أبو داود وابن ماجه وغيرهم"
-    },
-    {
-     "id": "h-17-6",
-     "type": "hadith",
-     "text": "كان النبي صلى الله عليه وسلم إذا قام من الليل يتهجد قال: اللهم لك الحمد أنت نور السموات والأرض ومن فيهن، ولك الحمد أنت قيمُ السموات والأرض ومن فيهن [ولك الحمد أنت رب السموات والأرض ومن فيهن]، [ولك الحمد لك ملك السموات والأرض ومن فيهن] [ولك الحمد أنت ملك السموات والأرض] [ولك الحمد] أنت الحق، ووعدك الحق، وقولك الحق، ولقاؤك الحق، والجنة حق، والنار حق، والنبيّون حق ومحمد صلى الله عليه وسلم حق والساعة حق] [اللهم لك أسلمت، وعليك توكلت، وبك آمنت، وإليك أنبت، وبك خاصمت، وإليك حاكمت، فاغفر لي ما قدمت وما أخرت، وأسررت، وما أعلنت] [أنت المقدم، وأنت المؤخر لا إله إلا أنت] [أنت إلهي لا إله إلا أنت]",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-18-1",
-     "type": "hadith",
-     "text": "سبحان ربي العظيم",
-     "repeat": 3,
-     "source": "رواه أصحاب السنن وأحمد"
-    },
-    {
-     "id": "h-18-2",
-     "type": "hadith",
-     "text": "سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-18-3",
-     "type": "hadith",
-     "text": "سبوح قدوس رب الملائكة والروح",
-     "repeat": 1,
-     "source": "رواه مسلم وأبو داود"
-    },
-    {
-     "id": "h-18-4",
-     "type": "hadith",
-     "text": "اللهم لك ركعت وبك آمنت، ولك أسلمت خشع لك سمعي وبصري ودمي ولحمي وعظمي وعصبي، وما استقل به قدمي",
-     "repeat": 1,
-     "source": "رواه مسلم وابن ماجه"
-    },
-    {
-     "id": "h-18-5",
-     "type": "hadith",
-     "text": "سبحان ذي الجبروت والملكوت والكبرياء والعظمة",
-     "repeat": 1,
-     "source": "رواه أبو داود، النسائي وأحمد"
-    },
-    {
-     "id": "h-19-1",
-     "type": "hadith",
-     "text": "سمع الله لمن حمده",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-19-2",
-     "type": "hadith",
-     "text": "ربنا ولك الحمد، حمداً كثيراً طيباً مباركاً فيه",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-19-3",
-     "type": "hadith",
-     "text": "ملء السموات وملء الأرض وما بينهما، وملء ما شئت من شيء بعد. أهل الثناء والمجد، أحق ما قال العبد، وكلنا لك عبد، اللهم لا مانع لما أعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-20-1",
-     "type": "hadith",
-     "text": "سبحان ربي الأعلى",
-     "repeat": 3,
-     "source": "رواه أصحاب السنن وأحمد"
-    },
-    {
-     "id": "h-20-2",
-     "type": "hadith",
-     "text": "سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-20-3",
-     "type": "hadith",
-     "text": "سبوح قدوس رب الملائكة والروح",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-20-4",
-     "type": "hadith",
-     "text": "اللهم لك سجدت وبك آمنت ولك أسلمت، سجد وجهي للذي خلقه وصوره وشق سمعه وبصره تبارك الله أحسن الخالقين",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-20-5",
-     "type": "hadith",
-     "text": "سبحان ذي الجبروت والملكوت، والكبرياء والعظمة",
-     "repeat": 1,
-     "source": "رواه أبو داود، النسائي وأحمد"
-    },
-    {
-     "id": "h-20-6",
-     "type": "hadith",
-     "text": "اللهم اغفر لي ذنبي كله، دقه وجله، وأوله وآخره، وعلانيته وسره",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-20-7",
-     "type": "hadith",
-     "text": "اللهم إني أعوذ برضاك من سخطك وبمعافاتك من عقوبتك، وأعوذ بك منك لا أحصي ثناء عليك أنت كما أثنيت على نفسك",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-21-1",
-     "type": "hadith",
-     "text": "رب اغفر لي، رب اغفر لي",
-     "repeat": 1,
-     "source": "رواه أبو داود"
-    },
-    {
-     "id": "h-21-2",
-     "type": "hadith",
-     "text": "اللهم اغفر لي، وارحمني، واهدني، واجبرني، وعافني، وارزقني، وارفعني",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-22-2",
-     "type": "hadith",
-     "text": "اللهم اكتب لي بها عندك أجراً، وضع عني بها وزراً، واجعلها لي عندك ذخراً، وتقبلها مني كما تقبلتها من عبدك داود",
-     "repeat": 1,
-     "source": "رواه الترمذي والحاكم"
-    },
-    {
-     "id": "h-23-1",
-     "type": "hadith",
-     "text": "التحيات لله، والصلوات، والطيبات، السلام عليك أيها النبي ورحمة الله وبركاته، السلام علينا وعلى عباد الله الصالحين، أشهد أن لا إله إلا الله، وأشهد أن محمداً عبده ورسوله",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-24-1",
-     "type": "hadith",
-     "text": "اللهم صل على محمد وعلى آل محمد، كما صليت على إبراهيم، وعلى آل إبراهيم، إنك حميد مجيد، اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم، وعلى آل إبراهيم إنك حميد مجيد",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-24-2",
-     "type": "hadith",
-     "text": "اللهم صل على محمد وعلى أزواجه وذريته، كما صليت على آل إبراهيم، وبارك على محمد وعلى أزواجه وذريته كما باركت على آل إبراهيم إنك حميد مجيد",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-25-1",
-     "type": "hadith",
-     "text": "اللهم إني أعوذ بك من عذاب القبر، ومن عذاب جهنم، ومن فتنة المحيا والممات، ومن شر فتنة المسيح الدجال",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-25-2",
-     "type": "hadith",
-     "text": "اللهم إني أعوذ بك من عذاب القبر، وأعوذ بك من فتنة المسيح الدجال، وأعوذ بك من فتنة المحيا والممات، اللهم إني أعوذ بك من المأثم والمغرم",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-25-3",
-     "type": "hadith",
-     "text": "اللهم إني ظلمت نفسي ظلماً كثيراً، ولا يغفر الذنوب إلا أنت، فاغفر لي مغفرة من عندك وارحمني إنك أنت الغفور الرحيم",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-25-4",
-     "type": "hadith",
-     "text": "اللهم اغفر لي ما قدمت وما أخرت وما أسررت وما أعلنت وما أسرفت وما أنت أعلم به مني أنت المقدم وأنت المؤخر لا إله إلا أنت",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-25-5",
-     "type": "hadith",
-     "text": "اللهم أعني على ذكرك، وشكرك وحسن عبادتك",
-     "repeat": 1,
-     "source": "رواه أبو داود والنسائي"
-    },
-    {
-     "id": "h-25-6",
-     "type": "hadith",
-     "text": "اللهم إني أعوذ بك من البخل وأعوذ بك من الجبن، وأعوذ بك من أن أرد إلى أرذل العمر، وأعوذ بك من فتنة الدنيا وأعوذ بك من عذاب القبر",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-25-7",
-     "type": "hadith",
-     "text": "اللهم إني أسألك الجنة وأعوذ بك من النار",
-     "repeat": 1,
-     "source": "رواه أبو داود"
-    },
-    {
-     "id": "h-25-8",
-     "type": "hadith",
-     "text": "اللهم بعلمك الغيب وقدرتك على الخلق أحيني ما علمت الحياة خيراً لي وتوفني إذا علمت الوفاة خيراً لي، اللهم إني أسألك خشيتك في الغيب والشهادة، وأسألك كلمة الحق في الرضا والغضب، وأسألك القصد في الغنى والفقر، وأسألك نعيماً لا ينفد، وأسألك قرة عين لا تنقطع، وأسألك الرضا بعد القضاء، وأسألك برد العيش بعد الموت، وأسألك لذة النظر إلى وجهك والشوق إلى لقائك من غير ضرَّاء مضرة ولا فتنة مضلة، اللهم زينا بزينة الإيمان، واجعلنا هداة مهتدين",
-     "repeat": 1,
-     "source": "رواه النسائي وأحمد"
-    },
-    {
-     "id": "h-25-9",
-     "type": "hadith",
-     "text": "اللهم إني أسألك يا الله بأنك الواحد الأحد الصمد الذي لم يلد ولم يولد ولم يكن له كفواً أحد أن تغفر لي ذنوبي إنك أنت الغفور الرحيم",
-     "repeat": 1,
-     "source": "رواه النسائي وأحمد"
-    },
-    {
-     "id": "h-25-10",
-     "type": "hadith",
-     "text": "اللهم إني أسألك بأن لك الحمد، لا إله إلا أنت وحدك لا شريك لك، المنان، يا بديع السموات والأرض يا ذا الجلال والإكرام يا حي يا قيوم إني أسألك الجنة وأعوذ بك من النار",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-25-11",
-     "type": "hadith",
-     "text": "اللهم إني أسألك بأني أشهد أنك أنت الله لا إله إلا أنت، الأحد الصمد الذي لم يلد ولم يولد ولم يكن له كفواً أحد",
-     "repeat": 1,
-     "source": "رواه أبو داود، الترمذي وابن ماجه وغيرهم"
-    }
-   ]
-  },
-  {
-   "id": "witr",
-   "titleKey": "duas.witr",
-   "symbol": "moon.stars",
-   "items": [
-    {
-     "id": "h-33-1",
-     "type": "hadith",
-     "text": "اللهم اهدني فيمن هديت، وعافني فيمن عافيت، وتولني فيمن توليت، وبارك لي فيما أعطيت، وقني شر ما قضيت، فإنك تقضي ولا يقضى عليك، إنه لا يذل من واليت، [ولا يعز من عاديت] تباركت ربنا وتعاليت",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن، أحمد والدارمي وغيرهم"
-    },
-    {
-     "id": "h-33-2",
-     "type": "hadith",
-     "text": "اللهم إني أعوذ برضاك من سخطك وأعوذ بمعافاتك من عقوبتك، وأعوذ بك منك لا أحصي ثناء عليك، أنت كما أثنيت على نفسك",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن وأحمد"
-    },
-    {
-     "id": "h-33-3",
-     "type": "hadith",
-     "text": "اللهم إياك نعبد، ولك نُصلي ونسجد، وإليك نسعى ونحفدُ، نرجُو رحمتك، ونخشى عذابك، إن عذابك بالكافرين ملحق، اللهم إنا نستعينك، ونستغفرك، ونثني عليك الخير، ولا نكفرك، ونؤمن بك ونخضع لك، ونخلع من يكفرك",
-     "repeat": 1,
-     "source": "رواه البيهقي (موقوف)"
-    },
-    {
-     "id": "h-34-1",
-     "type": "hadith",
-     "text": "كان رسول الله صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يقرأ في الوتر: (سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى) و (وَقُلْ يَا أَيُّهَا الْكَافِرُونَ) و (وَقُلْ هُوَ اللَّهُ أَحَدٌ). فإذا سلم قال سبحان الملك القدوس [رب الملائكة والروح] ثلاث مرات والثالثة يجهر بها ويمد بها صوته",
-     "repeat": 1,
-     "source": "رواه النسائي والدارقطني"
+     "text": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+     "repeat": 100,
+     "source": "مسلم",
+     "note": "قال النبي صلى الله عليه وسلم: توبوا إلى الله فإني أتوب في اليوم إليه مائة مرة",
+     "note_en": "One hundred times a day.",
+     "meaning_en": "I seek the forgiveness of Allah and I repent to Him."
     }
    ]
   },
@@ -979,37 +1462,22 @@
     {
      "id": "h-42-1",
      "type": "hadith",
-     "text": "اللهم اكفني بحلالك عن حرامك، وأغنني بفضلك عمن سواك",
+     "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي",
+     "note": "لقضاء الدين",
+     "note_en": "For settling debt.",
+     "meaning_en": "O Allah, suffice me with what You have made lawful so that I may avoid what You have made unlawful, and enrich me by Your bounty so that I may not be dependent on anyone besides You."
     },
     {
      "id": "h-42-2",
      "type": "hadith",
-     "text": "اللهم إني أعوذ بك من الهم والحزن، والعجز والكسل، والبخل والجبن وضلع الدين وغلبة الرجال",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
      "repeat": 1,
-     "source": "رواه البخاري"
-    }
-   ]
-  },
-  {
-   "id": "repentance",
-   "titleKey": "duas.repentance",
-   "symbol": "arrow.uturn.backward.circle",
-   "items": [
-    {
-     "id": "h-45-1",
-     "type": "hadith",
-     "text": "ما من عبدٍ يذنب ذنباً فيحسن الطهور، ثم يقوم فيصلي ركعتين، ثم يستغفر الله إلا غفر الله لهُ",
-     "repeat": 1,
-     "source": "رواه أبو داود والترمذي"
-    },
-    {
-     "id": "h-130-3",
-     "type": "hadith",
-     "text": "وقال صلى الله عليه وسلم: من قال أستغفر الله العظيم الذي لا إله إلا هو الحي القيوم وأتوب إليه، غفر الله لهُ وإن كان فر من الزحف",
-     "repeat": 1,
-     "source": "رواه أبو داود، الترمذي والحاكم"
+     "source": "البخاري",
+     "note": "لقضاء الدين",
+     "note_en": "For settling debt.",
+     "meaning_en": "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debts and from being overpowered by men."
     }
    ]
   },
@@ -1021,58 +1489,72 @@
     {
      "id": "h-50-1",
      "type": "hadith",
-     "text": "لا بأس طهور إن شاء الله",
+     "text": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
      "repeat": 1,
-     "source": "رواه البخاري"
+     "source": "البخاري",
+     "note": "عند عيادة المريض",
+     "note_en": "When visiting the sick.",
+     "meaning_en": "No harm, it is a purification, if Allah wills."
     },
     {
      "id": "h-50-2",
      "type": "hadith",
-     "text": "أسأل الله العظيم رب العرش العظيم أن يشفيك",
+     "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
      "repeat": 7,
-     "source": "رواه مسلم، أبو داود والترمذي"
-    },
-    {
-     "id": "h-52-1",
-     "type": "hadith",
-     "text": "اللهم اغفر لي وارحمني والحقني بالرفيق الأعلى",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
-    },
-    {
-     "id": "h-52-2",
-     "type": "hadith",
-     "text": "جعل النبي صلى الله عليه وسلم يدخل يديه في الماء فيمسح بهما وجههُ ويقول: لا إله إلا الله إن للموت لسكرات",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-52-3",
-     "type": "hadith",
-     "text": "لا إله إلا الله والله أكبر، لا إله إلا الله وحده، لا إله إلا الله وحده لا شريك لهُ، لا إله إلا الله لهُ الملك ولهُ الحمد، لا إله إلا الله ولا حول ولا قوة إلا بالله",
-     "repeat": 1,
-     "source": "رواه الترمذي وابن ماجه"
-    },
-    {
-     "id": "h-54-1",
-     "type": "hadith",
-     "text": "إنا لله وإنا إليه راجعون اللهم أجرني في مصيبتي وأخلف لي خيراً منها",
-     "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "أبو داود والترمذي",
+     "note": "سبع مرات عند المريض، ما لم يحضر أجله إلا عافاه الله",
+     "note_en": "Seven times for the sick.",
+     "meaning_en": "I ask Allah the Mighty, Lord of the Mighty Throne, to cure you."
     },
     {
      "id": "h-125-1",
      "type": "hadith",
-     "text": "ضع يدك على الذي تألم من جسدك وقل: بسم الله، ثلاثاً وقل سبع مرات: أعوذ بالله وقدرته من شر ما أجد وأحاذر",
-     "repeat": 1,
-     "source": "رواه مسلم"
+     "text": "بِسْمِ اللَّهِ",
+     "repeat": 3,
+     "source": "مسلم",
+     "note": "لمن أحس وجعًا في جسده: يضع يده على موضع الألم ويقول ثلاثًا، ثم يقول ما بعده سبع مرات",
+     "note_en": "For pain: hand on the place, three times, then the next one seven times.",
+     "meaning_en": "In the Name of Allah."
     },
     {
-     "id": "h-126-1",
+     "id": "h-125-2",
      "type": "hadith",
-     "text": "إذا رأى أحدكم من أخيه، أو من نفسه، أو من ماله ما يعجبهُ [فليدع لهُ بالبركة] فإن العين حقٌّ",
+     "text": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+     "repeat": 7,
+     "source": "مسلم",
+     "note": "سبع مرات، ويده على موضع الألم",
+     "note_en": "Seven times, the hand on the place of pain.",
+     "meaning_en": "I seek refuge in Allah and His Power from the evil of what I find and I fear."
+    },
+    {
+     "id": "h-52-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى",
      "repeat": 1,
-     "source": "رواه ابن ماجه، أحمد ومالك"
+     "source": "البخاري ومسلم",
+     "note": "دعاء المريض الذي يئس من حياته",
+     "note_en": "For one who has lost hope of recovery.",
+     "meaning_en": "O Allah, forgive me, have mercy on me, and join me with the highest companions."
+    },
+    {
+     "id": "h-52-2",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ لَسَكَرَاتٍ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "كان النبي صلى الله عليه وسلم في مرض موته يدخل يديه في الماء فيمسح بهما وجهه ويقوله",
+     "note_en": "Said by the Prophet in his final illness.",
+     "meaning_en": "None has the right to be worshipped but Allah, indeed death has its agonies."
+    },
+    {
+     "id": "h-52-3",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَا إِلَهَ إِلَّا اللَّهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، لَا إِلَهَ إِلَّا اللَّهُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "repeat": 1,
+     "source": "الترمذي وابن ماجه",
+     "note": "للمريض الذي يئس من حياته",
+     "note_en": "For one who is gravely ill.",
+     "meaning_en": "None has the right to be worshipped but Allah and Allah is the Greatest. None has the right to be worshipped but Allah alone. None has the right to be worshipped but Allah alone, He has no partner. None has the right to be worshipped but Allah, to Him belongs the dominion and to Him belongs all praise. None has the right to be worshipped but Allah, and there is no power and no might except with Allah."
     }
    ]
   },
@@ -1084,170 +1566,142 @@
     {
      "id": "h-53-1",
      "type": "hadith",
-     "text": "من كان آخر كلامه لا إله إلا الله دخل الجنة",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ",
      "repeat": 1,
-     "source": "رواه أبو داود"
+     "source": "أبو داود",
+     "note": "تلقين المحتضر: من كان آخر كلامه لا إله إلا الله دخل الجنة",
+     "note_en": "Prompting the dying: whoever's last words are these enters Paradise.",
+     "meaning_en": "None has the right to be worshipped but Allah."
     },
     {
      "id": "h-55-1",
      "type": "hadith",
-     "text": "اللهم اغفر لفلان (باسمه) وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونور له فيه",
+     "text": "اللَّهُمَّ اغْفِرْ لِفُلَانٍ، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "عند إغماض الميت، ويسميه مكان «فلان»",
+     "note_en": "On closing the eyes of the deceased; say the name.",
+     "meaning_en": "O Allah, forgive so-and-so, and raise his rank among the rightly guided, and be a successor for him among his descendants who remain behind, and forgive us and him, O Lord of the worlds, and make his grave spacious for him, and grant him light in it."
     },
     {
      "id": "h-56-1",
      "type": "hadith",
-     "text": "اللهم اغفر له وارحمه، وعافه، واعف عنه، وأكرم نُزُله، ووسع مُدخلهُ، واغسله بالماء والثلج والبرد، ونقه من الخطايا كما ينقى الثوب الأبيض من الدنس، وأبدله داراً خيراً من داره، وأهلاً خيراً من أهله وزوجاً خيراً من زوجه، وأدخله الجنة، وأعذه من عذاب القبر (ومن عذاب النار)",
+     "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ، وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "في صلاة الجنازة",
+     "note_en": "In the funeral prayer.",
+     "meaning_en": "O Allah, forgive him and have mercy on him, and keep him safe and sound, and pardon him, and honor his reception, and expand his entrance, and wash him with water and snow and hail, and purify him of sins as a white garment is purified of dirt, and replace his home with a better home, and his family with a better family, and his spouse with a better spouse, and admit him into Paradise, and protect him from the punishment of the grave and from the punishment of the Fire."
     },
     {
      "id": "h-56-2",
      "type": "hadith",
-     "text": "اللهم اغفر لحينا وميتنا، وشاهدنا وغائبنا، وصغيرنا وكبيرنا، وذكرنا وأُنثانا، اللهم من أحييته منا فأحيه على الإسلام، ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجره ولا تضلنا بعده",
+     "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ",
      "repeat": 1,
-     "source": "رواه ابن ماجه وأحمد"
+     "source": "ابن ماجه وأحمد",
+     "note": "في صلاة الجنازة",
+     "note_en": "In the funeral prayer.",
+     "meaning_en": "O Allah, forgive our living and our dead, those who are present among us and those who are absent, our young and our old, our males and our females. O Allah, whoever You keep alive from us, keep him alive upon Islam, and whoever You cause to die from us, cause him to die upon faith. O Allah, do not deprive us of his reward, and do not let us go astray after him."
     },
     {
      "id": "h-56-3",
      "type": "hadith",
-     "text": "اللهم إن فلان بن فلان في ذمتك، وحبل جوارك، فقه من فتنة القبر وعذاب النار، وأنت أهل الوفاء والحق. فاغفر له وارحمهُ إنك أنت الغفور الرحيم",
+     "text": "اللَّهُمَّ إِنَّ فُلَانَ بْنَ فُلَانٍ فِي ذِمَّتِكَ، وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ، فَاغْفِرْ لَهُ وَارْحَمْهُ، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
      "repeat": 1,
-     "source": "رواه أبو داود وابن ماجه"
+     "source": "أبو داود وابن ماجه",
+     "note": "في صلاة الجنازة، ويسميه",
+     "note_en": "In the funeral prayer; say the name.",
+     "meaning_en": "O Allah, indeed so-and-so, son of so-and-so, is under Your protection and the rope of Your security, so save him from the trial of the grave and the punishment of the Fire. You are the One of loyalty and truth, so forgive him and have mercy on him, indeed You are the Oft-Forgiving, the Most Merciful."
     },
     {
      "id": "h-56-4",
      "type": "hadith",
-     "text": "اللهم عبدك وابن عبدك وابن أمتك احتاج إلى رحمتك، وأنت غني عن عذابه، إن كان مُحسناً فزده في حسناته، وإن كان مُسيئاً فتجاوز عنه",
+     "text": "اللَّهُمَّ عَبْدُكَ وَابْنُ عَبْدِكَ وَابْنُ أَمَتِكَ احْتَاجَ إِلَى رَحْمَتِكَ، وَأَنْتَ غَنِيٌّ عَنْ عَذَابِهِ، إِنْ كَانَ مُحْسِنًا فَزِدْهُ فِي حَسَنَاتِهِ، وَإِنْ كَانَ مُسِيئًا فَتَجَاوَزْ عَنْهُ",
      "repeat": 1,
-     "source": "رواه الحاكم"
+     "source": "الحاكم",
+     "note": "في صلاة الجنازة",
+     "note_en": "In the funeral prayer.",
+     "meaning_en": "O Allah, Your slave and the son of Your male slave and the son of Your female slave is in need of Your mercy, and You are free of the need to punish him. If he was a doer of good, then increase his good deeds, and if he was an evildoer, then overlook his evil deeds."
     },
     {
      "id": "h-57-1",
      "type": "hadith",
-     "text": "اللهم أعذه من عذاب القبر",
+     "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ",
      "repeat": 1,
-     "source": "رواه مالك، البيهقي وابن أبي شيبة"
+     "source": "مالك والبيهقي",
+     "note": "في الصلاة على الطفل",
+     "note_en": "In the prayer over a child.",
+     "meaning_en": "O Allah, protect him from the punishment of the grave."
     },
     {
      "id": "h-57-2",
      "type": "hadith",
-     "text": "اللهم اجعله فرطاً وذخراً لوالديه، وشفيعاً مجاباً. اللهم ثقل به موازينها وأعظم به أجورهما، وألحقهُ بصالح المؤمنين، واجعلهُ في كفالة إبراهيم، وقه برحمتك عذاب الجحيم، وأبدله داراً خيراً من داره، وأهلاً خيراً من أهله، اللهم اغفر لأسلافنا، وأفراطنا، ومن سبقنا بالإيمان فحسن",
+     "text": "اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، اللَّهُمَّ اغْفِرْ لِأَسْلَافِنَا، وَأَفْرَاطِنَا، وَمَنْ سَبَقَنَا بِالْإِيمَانِ",
      "repeat": 1,
-     "source": "المغني لابن قدامة"
+     "source": "المغني لابن قدامة",
+     "note": "في الصلاة على الطفل، وهو مما استحسنه العلماء",
+     "note_en": "In the prayer over a child (words of the scholars).",
+     "meaning_en": "O Allah, make him a preceding reward and a stored treasure for his parents, and an answered intercessor. O Allah, make their scales heavy through him, and magnify their rewards through him, and join him with the righteous believers, and place him under the care of Abraham, and protect him by Your mercy from the punishment of Hellfire, and replace his home with a better home, and his family with a better family. O Allah, forgive our predecessors, our children who have preceded us, and those who have preceded us in faith."
     },
     {
      "id": "h-57-3",
      "type": "hadith",
-     "text": "اللهم اجعله لنا فرطاً، وسلفاً وأجراً",
+     "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا، وَسَلَفًا، وَأَجْرًا",
      "repeat": 1,
-     "source": "رواه البخاري، البغوي وعبد الرزاق"
+     "source": "البغوي وعبد الرزاق",
+     "note": "في الصلاة على الطفل، وكان الحسن البصري يقوله",
+     "note_en": "In the prayer over a child.",
+     "meaning_en": "O Allah, make him for us a preceding reward, a forerunner, and a reward."
     },
     {
      "id": "h-58-1",
      "type": "hadith",
-     "text": "إن لله ما أخذ وله ما أعطى. وكل شيء عنده بأجل مُسمى... فلتصبر ولتحتسب",
+     "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "في التعزية",
+     "note_en": "Consoling the bereaved.",
+     "meaning_en": "Indeed to Allah belongs what He took, and to Him belongs what He gave, and everything with Him has an appointed time, so be patient and seek reward."
     },
     {
      "id": "h-58-2",
      "type": "hadith",
-     "text": "وإن قال: أعظم الله أجرك، وأحسن عزاءك وغفر لميتك فحسن",
+     "text": "أَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ",
      "repeat": 1,
-     "source": "الأذكار للنووي"
+     "source": "الأذكار للنووي",
+     "note": "في التعزية",
+     "note_en": "Consoling the bereaved.",
+     "meaning_en": "May Allah magnify your reward, make better your consolation, and forgive your deceased."
     },
     {
      "id": "h-59-1",
      "type": "hadith",
-     "text": "بسم الله وعلى سُنة رسول الله",
+     "text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
      "repeat": 1,
-     "source": "رواه أبو داود وأحمد"
+     "source": "أبو داود وأحمد",
+     "note": "عند إدخال الميت القبر",
+     "note_en": "On placing the deceased in the grave.",
+     "meaning_en": "In the Name of Allah and upon the Sunnah of the Messenger of Allah."
     },
     {
      "id": "h-60-1",
      "type": "hadith",
-     "text": "اللهم اغفر له اللهم ثبته",
+     "text": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ",
      "repeat": 1,
-     "source": "رواه أبو داود والحاكم"
+     "source": "أبو داود والحاكم",
+     "note": "بعد دفن الميت: استغفروا لأخيكم وسلوا له التثبيت فإنه الآن يسأل",
+     "note_en": "After the burial.",
+     "meaning_en": "O Allah, forgive him. O Allah, make him firm."
     },
     {
      "id": "h-61-1",
      "type": "hadith",
-     "text": "السلام عليكم أهل الديار، من المؤمنين والمسلمين، وإنا إن شاء الله بكم لاحقون [ويرحم الله المُستقدمين منا والمستأخرين] أسأل الله لنا ولكم العافية",
+     "text": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، وَيَرْحَمُ اللَّهُ الْمُسْتَقْدِمِينَ مِنَّا وَالْمُسْتَأْخِرِينَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
      "repeat": 1,
-     "source": "رواه مسلم وابن ماجه"
-    }
-   ]
-  },
-  {
-   "id": "food",
-   "titleKey": "duas.food",
-   "symbol": "fork.knife",
-   "items": [
-    {
-     "id": "h-70-1",
-     "type": "hadith",
-     "text": "إذا أكل أحدكم الطعام فليقل: بِسم الله، فإن نسي في أوله فليقل: بِسمِ الله في أوله وآخره",
-     "repeat": 1,
-     "source": "رواه أبو داود والترمذي"
-    },
-    {
-     "id": "h-70-2",
-     "type": "hadith",
-     "text": "من أطعمه الله الطعام فليقل: اللهم بارك لنا فيه وأطعمنا خيراً منه. ومن سقاه الله لبناً فليقل: اللهم بارك لنا فيه وزدنا منه",
-     "repeat": 1,
-     "source": "رواه الترمذي"
-    },
-    {
-     "id": "h-71-1",
-     "type": "hadith",
-     "text": "الحمد لله الذي أطعمني هذا، ورزقنيه، من غير حول مني ولا قوة",
-     "repeat": 1,
-     "source": "رواه أصحاب السنن"
-    },
-    {
-     "id": "h-71-2",
-     "type": "hadith",
-     "text": "الحمدُ لله حمداً كثيراً طيباً مباركاً فيهِ، غيْرَ [مَكْفيٍّ ولا] مُوَدَّع، ولا مُستَغنَى عَنْهُ ربّنا",
-     "repeat": 1,
-     "source": "رواه البخاري والترمذي"
-    },
-    {
-     "id": "h-72-1",
-     "type": "hadith",
-     "text": "اللهُمَّ بَارِكْ لَهُم فيما رَزَقْتَهُم، واغْفِر لهم وارحَمْهُم",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-73-1",
-     "type": "hadith",
-     "text": "اللهُمَّ أَطْعِمْ مَنْ أطْعَمَني واسْقِ مَنْ سَقَاني",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-74-1",
-     "type": "hadith",
-     "text": "أَفطَر عِنْدَكُم الصائِمونَ، وأكل طعامَكُمُ الأبْرارُ، وصلت عليكُمُ الملائِكَةُ",
-     "repeat": 1,
-     "source": "رواه أبو داود، النسائي وابن ماجه"
-    },
-    {
-     "id": "h-75-1",
-     "type": "hadith",
-     "text": "إذا دُعي أحدكم فليجب، فإن كان صائماً فليصل وإن كان مفطراً فليطعم ومعنى فليصل أي فليدع",
-     "repeat": 1,
-     "source": "رواه مسلم"
-    },
-    {
-     "id": "h-77-1",
-     "type": "hadith",
-     "text": "اللهم بارك لنا في ثمرنا، وبارك لنا في مدينتنا وبارك لنا في صاعنا، وبارك لنا في مدنا",
-     "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم وابن ماجه",
+     "note": "عند زيارة القبور",
+     "note_en": "On visiting graves.",
+     "meaning_en": "Peace be upon you, inhabitants of the dwellings, of the believers and Muslims, and we, if Allah wills, will join you. May Allah have mercy on those who have gone ahead of us, and those who come later on. I ask Allah for well-being for us and for you."
     }
    ]
   },
@@ -1257,39 +1711,64 @@
    "symbol": "figure.2.and.child.holdinghands",
    "items": [
     {
-     "id": "h-48-1",
-     "type": "hadith",
-     "text": "بارك الله لك في الموهوب لك، وشكرت الواهب، وبلغ أشدهُ، ورزقت برهُ. ويردُ عليه المهنأ فيقول: بارك الله لك وبارك عليك، وجزاك الله خيراً، ورزقك الله مثله، وأجزل ثوابك",
-     "repeat": 1,
-     "source": "الأذكار للنووي"
-    },
-    {
-     "id": "h-49-1",
-     "type": "hadith",
-     "text": "كان رسول الله صلى الله عليه وسلم يعوذ الحسن والحسين أعيذكما بكلمات الله التامة، من كل شيطان وهامة، ومن كل عينِ لامة",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
      "id": "h-80-1",
      "type": "hadith",
-     "text": "بارك الله لك، وبارك عليك، وجمع بينكما في خير",
+     "text": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
      "repeat": 1,
-     "source": "رواه أصحاب السنن"
+     "source": "أبو داود والترمذي وابن ماجه",
+     "note": "الدعاء للمتزوج",
+     "note_en": "For the newly married.",
+     "meaning_en": "May Allah bless you, and send blessings upon you, and bring you both together in goodness."
     },
     {
      "id": "h-81-1",
      "type": "hadith",
-     "text": "إذا تزوج أحدكم امرأة، أو إذا اشترى خادماً فليقل: اللهم إني أسألك خيرها وخير ما جبلتها عليه وأعوذ بك من شرها وشر ما جبلتها عليه، وإذا اشترى بعيراً فليأخذ بذروة سنامه وليقل مثل ذلك",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ",
      "repeat": 1,
-     "source": "رواه أبو داود وابن ماجه"
+     "source": "أبو داود وابن ماجه",
+     "note": "يقوله الرجل إذا تزوج امرأة، ويقال مثله عند شراء الدابة",
+     "note_en": "On marrying, and on buying a riding animal.",
+     "meaning_en": "O Allah, I ask You for her goodness and the goodness of the disposition You have created her with, and I seek refuge in You from her evil and the evil of the disposition You have created her with."
     },
     {
      "id": "h-82-1",
      "type": "hadith",
-     "text": "بسم الله، اللهم جنبنا الشيطان وجنب الشيطان ما رزقتنا",
+     "text": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "قبل إتيان الزوجة",
+     "note_en": "Before intimacy.",
+     "meaning_en": "In the Name of Allah. O Allah, keep the devil away from us, and keep the devil away from what You have provided us."
+    },
+    {
+     "id": "h-48-1",
+     "type": "hadith",
+     "text": "بَارَكَ اللَّهُ لَكَ فِي الْمَوْهُوبِ لَكَ، وَشَكَرْتَ الْوَاهِبَ، وَبَلَغَ أَشُدَّهُ، وَرُزِقْتَ بِرَّهُ",
+     "repeat": 1,
+     "source": "الأذكار للنووي",
+     "note": "تهنئة من رزق مولودًا",
+     "note_en": "Congratulating on a newborn.",
+     "meaning_en": "May Allah bless you in His gift to you, and may you give thanks to the Giver, and may he reach the maturity of years, and may you be granted his righteousness."
+    },
+    {
+     "id": "h-48-2",
+     "type": "hadith",
+     "text": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ، وَجَزَاكَ اللَّهُ خَيْرًا، وَرَزَقَكَ اللَّهُ مِثْلَهُ، وَأَجْزَلَ ثَوَابَكَ",
+     "repeat": 1,
+     "source": "الأذكار للنووي",
+     "note": "يرد به من هُنِّئ بالمولود",
+     "note_en": "The reply of the one congratulated.",
+     "meaning_en": "May Allah bless you, and send blessings upon you, and may Allah reward you with good, and may Allah grant you the like of it, and multiply your reward."
+    },
+    {
+     "id": "h-49-1",
+     "type": "hadith",
+     "text": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "ما يعوذ به الأولاد: كان النبي صلى الله عليه وسلم يعوذ به الحسن والحسين، ويقال للواحد «أعيذك»",
+     "note_en": "Seeking protection for children; to one child say 'u'idhuka'.",
+     "meaning_en": "I seek refuge for you both in the Perfect Words of Allah, from every devil and every poisonous reptile, and from every evil eye."
     }
    ]
   },
@@ -1301,114 +1780,202 @@
     {
      "id": "h-78-1",
      "type": "hadith",
-     "text": "إذا عطس أحدكم فليقل الحمد لله، وليقل له أخوهُ أو صاحبهُ: يرحمك الله، فإذا قال لهُ: يرحمك الله، فليقل: يهديكم الله ويصلح بالكم",
+     "text": "الْحَمْدُ لِلَّهِ",
      "repeat": 1,
-     "source": "رواه البخاري"
+     "source": "البخاري",
+     "note": "إذا عطس",
+     "note_en": "When sneezing.",
+     "meaning_en": "All praise is for Allah."
     },
     {
-     "id": "h-79-1",
+     "id": "h-78-2",
      "type": "hadith",
-     "text": "يهديكم الله ويصلح بالكم",
+     "text": "يَرْحَمُكَ اللَّهُ",
      "repeat": 1,
-     "source": "رواه أبو داود، الترمذي وأحمد"
+     "source": "البخاري",
+     "note": "يقوله لمن عطس فحمد الله",
+     "note_en": "To one who sneezed and praised Allah.",
+     "meaning_en": "May Allah have mercy on you."
+    },
+    {
+     "id": "h-78-3",
+     "type": "hadith",
+     "text": "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+     "repeat": 1,
+     "source": "البخاري، والترمذي وأبو داود",
+     "note": "يرد به العاطس على من قال له «يرحمك الله»، ويقال كذلك لغير المسلم إذا عطس فحمد الله",
+     "note_en": "The sneezer's reply; also said to a non-Muslim who sneezes and praises Allah.",
+     "meaning_en": "May Allah guide you and rectify your condition."
     },
     {
      "id": "h-83-1",
      "type": "hadith",
-     "text": "أعوذ بالله من الشيطان الرجيم",
+     "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "عند الغضب",
+     "note_en": "When angry.",
+     "meaning_en": "I seek refuge in Allah from the accursed devil."
     },
     {
      "id": "h-84-1",
      "type": "hadith",
-     "text": "الحمد لله الذي عافاني مما ابتلاك به، وفضلني على كثير ممن خلق تفضيلاً",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلَاكَ بِهِ، وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلًا",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي",
+     "note": "عند رؤية مبتلى، ويقوله سرًا لا يسمعه",
+     "note_en": "On seeing someone afflicted, said quietly.",
+     "meaning_en": "All praise is for Allah Who saved me from that which He has afflicted you with, and favored me greatly over many of those whom He has created."
     },
     {
-     "id": "h-85-1",
+     "id": "h-99-1",
      "type": "hadith",
-     "text": "عن ابن عمر قال: كان يعد لرسول الله صلى الله عليه وسلم في المجلس الواحد مائة مرة من قبل أن يقوم رب اغفر لي وتب علي إنك أنت التواب الغفور",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي والحاكم",
+     "note": "عند دخول السوق",
+     "note_en": "On entering the market.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise. He brings to life and He causes death, and He is Ever-Living and does not die. In His Hand is all good, and He is Able to do all things."
     },
     {
      "id": "h-86-1",
      "type": "hadith",
-     "text": "سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك",
+     "text": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
      "repeat": 1,
-     "source": "رواه أصحاب السنن وأحمد"
+     "source": "أبو داود والترمذي والنسائي",
+     "note": "كفارة المجلس، يقوله عند القيام من المجلس",
+     "note_en": "On leaving a gathering, as its expiation.",
+     "meaning_en": "Glory be to You, O Allah, and praise. I bear witness that none has the right to be worshipped but You. I seek Your forgiveness and repent to You."
     },
     {
      "id": "h-88-1",
      "type": "hadith",
-     "text": "جَزَاكَ الله خيراً",
+     "text": "جَزَاكَ اللَّهُ خَيْرًا",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي",
+     "note": "لمن صنع إليك معروفًا",
+     "note_en": "To one who did you a kindness.",
+     "meaning_en": "May Allah reward you with good."
+    },
+    {
+     "id": "h-87-1",
+     "type": "hadith",
+     "text": "وَلَكَ",
+     "repeat": 1,
+     "source": "أحمد والنسائي في عمل اليوم والليلة",
+     "note": "يرد به على من قال له «غفر الله لك»",
+     "note_en": "Reply to 'may Allah forgive you'.",
+     "meaning_en": "And to you."
     },
     {
      "id": "h-90-1",
      "type": "hadith",
-     "text": "أحبك الذي أحببتني له",
+     "text": "أَحَبَّكَ الَّذِي أَحْبَبْتَنِي لَهُ",
      "repeat": 1,
-     "source": "رواه أبو داود"
-    },
-    {
-     "id": "h-91-1",
-     "type": "hadith",
-     "text": "بارك الله لك في أهلك ومالك",
-     "repeat": 1,
-     "source": "رواه البخاري"
-    },
-    {
-     "id": "h-92-1",
-     "type": "hadith",
-     "text": "بارك الله لك في أهلك ومالك إنما جزاء السلف الحمد والأداء",
-     "repeat": 1,
-     "source": "رواه النسائي وابن ماجه"
+     "source": "أبو داود",
+     "note": "يرد به على من قال له «إني أحبك في الله»",
+     "note_en": "Reply to 'I love you for the sake of Allah'.",
+     "meaning_en": "May He for Whom you have loved me, love you."
     },
     {
      "id": "h-94-1",
      "type": "hadith",
-     "text": "وفيك بارك الله",
+     "text": "وَفِيكَ بَارَكَ اللَّهُ",
      "repeat": 1,
-     "source": "رواه ابن السني"
+     "source": "ابن السني",
+     "note": "يرد به على من قال له «بارك الله فيك»",
+     "note_en": "Reply to 'may Allah bless you'.",
+     "meaning_en": "And may Allah bless you."
     },
     {
-     "id": "h-95-1",
+     "id": "h-91-1",
      "type": "hadith",
-     "text": "اللهم لا طير إلا طيرك، ولا خير إلا خيرك، ولا إله غيرك",
+     "text": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ",
      "repeat": 1,
-     "source": "رواه أبو داود، أحمد وابن السني"
+     "source": "البخاري",
+     "note": "لمن عرض عليك ماله",
+     "note_en": "To one who offers you his wealth.",
+     "meaning_en": "May Allah bless you in your family and your wealth."
+    },
+    {
+     "id": "h-92-1",
+     "type": "hadith",
+     "text": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، إِنَّمَا جَزَاءُ السَّلَفِ الْحَمْدُ وَالْأَدَاءُ",
+     "repeat": 1,
+     "source": "النسائي في عمل اليوم والليلة وابن ماجه",
+     "note": "لمن أقرضك عند قضاء الدين",
+     "note_en": "To your lender on repaying.",
+     "meaning_en": "May Allah bless you in your family and your wealth. The reward for a loan is nothing but praise and repayment."
     },
     {
      "id": "h-107-1",
      "type": "hadith",
-     "text": "كان صلى الله عليه وسلم إذا أتاه الأمر يسره قال: الحمد لله الذي بنعمته تتم الصالحات وإذا أتاه أمر يكرهه قال: الحمد لله على كل حال",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ",
      "repeat": 1,
-     "source": "رواه الحاكم وابن السني"
+     "source": "ابن السني والحاكم",
+     "note": "إذا أتاه أمر يسره",
+     "note_en": "On good news.",
+     "meaning_en": "Praise is to Allah by Whose grace good deeds are completed."
     },
     {
-     "id": "h-113-1",
+     "id": "h-107-2",
      "type": "hadith",
-     "text": "قال صلى الله عليه وسلم: اللَّهُم فأيما مؤمن سببته فاجعل ذلك له قربة إليك يوم القيامة",
+     "text": "الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "ابن السني والحاكم",
+     "note": "إذا أتاه أمر يكرهه",
+     "note_en": "On unwelcome news.",
+     "meaning_en": "Praise is to Allah in all circumstances."
+    },
+    {
+     "id": "h-123-1",
+     "type": "hadith",
+     "text": "سُبْحَانَ اللَّهِ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "عند التعجب",
+     "note_en": "On amazement.",
+     "meaning_en": "Glory is to Allah."
+    },
+    {
+     "id": "h-123-2",
+     "type": "hadith",
+     "text": "اللَّهُ أَكْبَرُ",
+     "repeat": 1,
+     "source": "البخاري والترمذي",
+     "note": "عند التعجب والأمر السار",
+     "note_en": "On amazement and good news.",
+     "meaning_en": "Allah is the Most Great."
     },
     {
      "id": "h-114-1",
      "type": "hadith",
-     "text": "قال صلى الله عليه وسلم: إذا كان أحدكم مادحاً صاحبه لا محالة فليقل: أحسبُ فلاناً والله حسيبهُ ولا أزكي على الله أحداً، أحسبهُ – إن كان يعلم ذاك – كذا وكذا",
+     "text": "أَحْسِبُ فُلَانًا وَاللَّهُ حَسِيبُهُ، وَلَا أُزَكِّي عَلَى اللَّهِ أَحَدًا",
      "repeat": 1,
-     "source": "رواه مسلم"
+     "source": "مسلم",
+     "note": "إذا مدح أحدًا لا محالة: يقوله، ثم يذكر ما يعلمه عنه",
+     "note_en": "When praising someone.",
+     "meaning_en": "I consider so-and-so (to be good) and Allah is his Reckoner, and I do not praise anyone above Allah."
     },
     {
      "id": "h-115-1",
      "type": "hadith",
-     "text": "اللهم لا تؤاخذني بما يقولون، واغفر لي ما لا يعلمون [واجعلني خيراً مما يظنون]",
+     "text": "اللَّهُمَّ لَا تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لَا يَعْلَمُونَ، وَاجْعَلْنِي خَيْرًا مِمَّا يَظُنُّونَ",
      "repeat": 1,
-     "source": "البخاري في الأدب المفرد"
+     "source": "البخاري في الأدب المفرد، والزيادة للبيهقي في شعب الإيمان",
+     "note": "إذا مدحه أحد",
+     "note_en": "When praised by others.",
+     "meaning_en": "O Allah, do not call me to account for what they say, and forgive me for what they do not know, and make me better than what they think."
+    },
+    {
+     "id": "h-110-1",
+     "type": "hadith",
+     "text": "وَعَلَيْكُمْ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "يرد به على غير المسلم إذا سلم",
+     "note_en": "Reply to a non-Muslim's greeting.",
+     "meaning_en": "And upon you."
     }
    ]
   },
@@ -1420,37 +1987,110 @@
     {
      "id": "h-93-1",
      "type": "hadith",
-     "text": "اللهم إني أعوذ بك أن أشرك بك وأنا أعلم، وأستغفرك لما لا أعلم",
+     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ",
      "repeat": 1,
-     "source": "رواه أحمد"
-    },
-    {
-     "id": "h-127-1",
-     "type": "hadith",
-     "text": "لا إله إلا الله",
-     "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "أحمد",
+     "note": "الخوف من الشرك",
+     "note_en": "Against associating partners with Allah.",
+     "meaning_en": "O Allah, I seek refuge in You from associating anything with You knowingly, and I seek Your forgiveness for what I do not know."
     },
     {
      "id": "h-129-1",
      "type": "hadith",
-     "text": "أعوذ بكلمات الله التامات التي لا يجاوزهن بر ولا فاجر من شر ما خلق، وبرأ وذرأ ومن شر ما ينزل من السماء، ومن شر ما يعرج فيها، ومن شر ما ذرأ في الأرض، ومن شر ما يخرج منها، ومن شر فتن الليل والنهار، ومن شر كل طارق إلا طارقاً يطرق بخير يا رحمن",
+     "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، مِنْ شَرِّ مَا خَلَقَ، وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ",
      "repeat": 1,
-     "source": "رواه أحمد وابن السني"
+     "source": "أحمد وابن السني",
+     "note": "لرد كيد مردة الشياطين",
+     "note_en": "Against the plots of rebellious devils.",
+     "meaning_en": "I seek refuge in the perfect words of Allah, which neither the righteous nor the wicked can overcome, from the evil of what He has created, originated and multiplied, and from the evil of what descends from the sky, and from the evil of what ascends in it, and from the evil of what He has multiplied in the earth, and from the evil of what comes out of it, and from the evil of the trials of the night and the day, and from the evil of every night-visitor, except the night-visitor who comes with good, O Most Merciful."
+    },
+    {
+     "id": "h-41-3",
+     "type": "hadith",
+     "text": "آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "لمن أصابه شك في الإيمان: يستعيذ بالله، وينتهي عما شك فيه، ويقول",
+     "note_en": "For doubts in faith: seek refuge, stop the thought, and say.",
+     "meaning_en": "I have believed in Allah and His Messengers."
+    },
+    {
+     "id": "h-41-4",
+     "type": "quran",
+     "quran": {
+      "surah": 57,
+      "from": 3,
+      "to": 3
+     },
+     "repeat": 1,
+     "source": "أبو داود",
+     "note": "لمن أصابه شك في الإيمان، يقرأ قوله تعالى",
+     "note_en": "Recited for doubts in faith.",
+     "meaning_en": "Recited for doubts in faith."
+    },
+    {
+     "id": "h-43-1",
+     "type": "hadith",
+     "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+     "repeat": 3,
+     "source": "مسلم",
+     "note": "للوسوسة في الصلاة والقراءة: يستعيذ ويتفل عن يساره ثلاثًا",
+     "note_en": "For whispers during prayer: seek refuge and blow lightly to the left three times.",
+     "meaning_en": "I seek refuge in Allah from the outcast devil."
+    },
+    {
+     "id": "h-95-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ لَا طَيْرَ إِلَّا طَيْرُكَ، وَلَا خَيْرَ إِلَّا خَيْرُكَ، وَلَا إِلَهَ غَيْرُكَ",
+     "repeat": 1,
+     "source": "أحمد وابن السني",
+     "note": "كراهية التشاؤم والطيرة",
+     "note_en": "Against superstitious omens.",
+     "meaning_en": "O Allah, there is no omen but Your omen, and there is no good but Your good, and there is none worthy of worship but You."
+    },
+    {
+     "id": "h-126-1",
+     "type": "hadith",
+     "text": "اللَّهُمَّ بَارِكْ عَلَيْهِ",
+     "repeat": 1,
+     "source": "أحمد وابن ماجه ومالك",
+     "note": "لمن خشي أن يصيب شيئًا بعينه: إذا رأى من أخيه أو من نفسه أو ماله ما يعجبه فليدع له بالبركة، فإن العين حق",
+     "note_en": "On admiring something, to avoid the evil eye.",
+     "meaning_en": "O Allah, bless him."
     },
     {
      "id": "h-111-1",
      "type": "hadith",
-     "text": "إذا سمعتم صياح الديكة، فاسألوا الله من فضله فإنها رأت ملكاً وإذا سمعتم نهيق الحمار، فتعوذوا بالله من الشيطان فإنه رأى شيطاناً",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "عند سماع صياح الديك، فإنه رأى ملكًا",
+     "note_en": "On hearing a rooster crow.",
+     "meaning_en": "O Allah, I ask You of Your bounty."
     },
     {
-     "id": "h-112-1",
+     "id": "h-111-2",
      "type": "hadith",
-     "text": "إذا سمعتم نُباح الكلاب ونهيق الحمير بالليل فتعوذوا بالله منهن فإنهن يرين ما لا ترون",
+     "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
      "repeat": 1,
-     "source": "رواه أبو داود وأحمد"
+     "source": "البخاري ومسلم وأبو داود",
+     "note": "عند سماع نهيق الحمار، أو نباح الكلاب بالليل",
+     "note_en": "On hearing a donkey bray or dogs bark at night.",
+     "meaning_en": "I seek refuge in Allah from the outcast devil."
+    },
+    {
+     "id": "h-89-1",
+     "type": "quran",
+     "quran": {
+      "surah": 18,
+      "from": 1,
+      "to": 10
+     },
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "من حفظ عشر آيات من أول سورة الكهف عصم من الدجال",
+     "note_en": "Protection from the False Messiah.",
+     "meaning_en": "The first ten verses of al-Kahf: whoever memorises them is protected from the False Messiah."
     }
    ]
   },
@@ -1462,23 +2102,91 @@
     {
      "id": "h-116-1",
      "type": "hadith",
-     "text": "لبيك اللهم لبيك، لبيك لا شريك لك لبيك، إن الحمد والنعمة لك والملك، لا شريك لك",
+     "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم"
+     "source": "البخاري ومسلم",
+     "note": "التلبية في الحج والعمرة",
+     "note_en": "The talbiyah.",
+     "meaning_en": "Ever at Your service, O Allah, ever at Your service. Ever at Your service, You have no partner, ever at Your service. Verily all praise, blessings, and dominion are Yours. You have no partner."
+    },
+    {
+     "id": "h-117-1",
+     "type": "hadith",
+     "text": "اللَّهُ أَكْبَرُ",
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "في الطواف، كلما أتى الركن الأسود أشار إليه وكبر",
+     "note_en": "In tawaf, at each passing of the Black Stone.",
+     "meaning_en": "Allah is the Most Great."
+    },
+    {
+     "id": "h-118-1",
+     "type": "quran",
+     "quran": {
+      "surah": 2,
+      "from": 201,
+      "to": 201
+     },
+     "repeat": 1,
+     "source": "أبو داود وأحمد",
+     "note": "في الطواف، بين الركن اليماني والحجر الأسود",
+     "note_en": "Between the Yemeni corner and the Black Stone.",
+     "meaning_en": "Between the Yemeni corner and the Black Stone."
+    },
+    {
+     "id": "h-119-1",
+     "type": "hadith",
+     "parts": [
+      {
+       "quran": {
+        "surah": 2,
+        "from": 158,
+        "to": 158
+       }
+      },
+      {
+       "text": "أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ"
+      },
+      {
+       "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
+      }
+     ],
+     "text": "أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ … لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+     "repeat": 1,
+     "source": "مسلم",
+     "note": "على الصفا والمروة: يقرأ الآية عند الدنو من الصفا، ثم يستقبل القبلة ويوحد الله ويكبره، ويقول ذلك ثلاثًا ويدعو بين ذلك، ويفعل على المروة مثله",
+     "note_en": "At Safa and Marwah: three times, supplicating in between.",
+     "meaning_en": "[Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'Umrah - there is no blame upon him for walking between them. And whoever volunteers good - then indeed, Allah is appreciative and Knowing.] I begin with what Allah began with. None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. None has the right to be worshipped but Allah alone. He fulfilled His promise, helped His slave, and defeated the confederates alone."
     },
     {
      "id": "h-120-1",
      "type": "hadith",
-     "text": "خير الدعاء دعاء يوم عرفة، وخيرُ ما قلت أنا والنبيُّون من قبلي: لا إله إلا الله وحدهُ لا شريك لهُ، لهُ الملكُ ولهُ الحمدُ وهو على كل شيء قدير",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "repeat": 1,
-     "source": "رواه الترمذي"
+     "source": "الترمذي",
+     "note": "يوم عرفة: خير الدعاء دعاء يوم عرفة، وخير ما قاله النبي صلى الله عليه وسلم والنبيون من قبله",
+     "note_en": "On the day of Arafah.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things."
+    },
+    {
+     "id": "h-122-1",
+     "type": "hadith",
+     "text": "اللَّهُ أَكْبَرُ",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "عند رمي الجمار مع كل حصاة، ويقف بعد الجمرة الأولى والثانية يدعو مستقبل القبلة",
+     "note_en": "With each pebble at the jamarat.",
+     "meaning_en": "Allah is the Most Great."
     },
     {
      "id": "h-128-1",
      "type": "hadith",
-     "text": "بسم الله والله أكبر [اللهم منك ولك] اللهم تقبل مني",
+     "text": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ، اللَّهُمَّ مِنْكَ وَلَكَ، اللَّهُمَّ تَقَبَّلْ مِنِّي",
      "repeat": 1,
-     "source": "رواه مسلم والبيهقي"
+     "source": "مسلم والبيهقي",
+     "note": "عند الذبح أو النحر",
+     "note_en": "On slaughtering the sacrifice.",
+     "meaning_en": "In the Name of Allah, and Allah is the Most Great. O Allah, (it is) from You and for You. O Allah, accept (it) from me."
     }
    ]
   }

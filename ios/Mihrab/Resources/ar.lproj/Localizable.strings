@@ -224,6 +224,7 @@
 "diag.shareFile" = "مشاركة الملف";
 "diag.showReport" = "عرض محتوى التقرير";
 "diag.title" = "التشخيص والدعم";
+"duas.adhan" = "أذكار الأذان";
 "duas.debt" = "الدَّين والرزق";
 "duas.distress" = "دعاء الكرب والهم";
 "duas.family" = "الزواج والأولاد";
@@ -234,7 +235,7 @@
 "duas.hajj" = "الحج والعمرة";
 "duas.home" = "البيت واللباس";
 "duas.mosque" = "دخول المسجد والخروج منه";
-"duas.nature" = "دعاء المطر";
+"duas.nature" = "الريح والرعد والمطر والهلال";
 "duas.prayer" = "أدعية في الصلاة";
 "duas.protection" = "التحصين";
 "duas.purity" = "الخلاء والوضوء";

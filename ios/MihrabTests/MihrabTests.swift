@@ -26,6 +26,24 @@ final class ContentRepositoryTests: XCTestCase {
         }
     }
 
+    func testNotesAndPartsDecodeAndInstructionsStayOutOfTheText() {
+        let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
+        XCTAssertEqual(repo.adhkar.version, 3)
+        let travel = repo.category("travel")
+        let safar = travel?.items.first { $0.id == "t-safar" }
+        XCTAssertNotNil(safar?.parts)
+        XCTAssertEqual(safar?.parts?.compactMap(\.quran).first?.surah, 43)
+        XCTAssertFalse(safar?.localizedNote?.isEmpty ?? true)
+        // Counts and instructions live in the note, never in the words that are said and counted.
+        for category in repo.adhkar.categories + repo.duas.categories {
+            for item in category.items {
+                let text = item.text ?? ""
+                XCTAssertFalse(text.contains("(ثلاث") || text.contains("(سبع"), item.id)
+            }
+        }
+        XCTAssertNotNil(repo.category("adhan"))
+    }
+
     func testMorningAndEveningPresent() {
         let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
         XCTAssertNotNil(repo.category("morning"))

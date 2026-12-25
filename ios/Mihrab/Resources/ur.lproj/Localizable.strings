@@ -224,6 +224,7 @@
 "diag.shareFile" = "فائل شیئر کریں";
 "diag.showReport" = "رپورٹ کا مواد دکھائیں";
 "diag.title" = "تشخیص اور مدد";
+"duas.adhan" = "اذان کا جواب";
 "duas.debt" = "قرض اور رزق";
 "duas.distress" = "پریشانی اور غم میں";
 "duas.family" = "نکاح اور اولاد";
@@ -234,7 +235,7 @@
 "duas.hajj" = "حج و عمرہ";
 "duas.home" = "گھر اور لباس";
 "duas.mosque" = "مسجد میں داخل ہونا اور نکلنا";
-"duas.nature" = "بارش کے وقت";
+"duas.nature" = "ہوا، گرج، بارش اور نیا چاند";
 "duas.prayer" = "نماز میں دعائیں";
 "duas.protection" = "حفاظت";
 "duas.purity" = "بیت الخلا اور وضو";

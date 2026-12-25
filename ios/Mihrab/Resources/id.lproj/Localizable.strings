@@ -224,6 +224,7 @@
 "diag.shareFile" = "Bagikan file";
 "diag.showReport" = "Tampilkan isi laporan";
 "diag.title" = "Diagnostik & Dukungan";
+"duas.adhan" = "Menjawab azan";
 "duas.debt" = "Utang dan rezeki";
 "duas.distress" = "Saat sedih dan cemas";
 "duas.family" = "Pernikahan dan anak";
@@ -234,7 +235,7 @@
 "duas.hajj" = "Haji dan umrah";
 "duas.home" = "Rumah dan pakaian";
 "duas.mosque" = "Masuk dan keluar masjid";
-"duas.nature" = "Saat hujan";
+"duas.nature" = "Angin, guruh, hujan, dan hilal";
 "duas.prayer" = "Di dalam salat";
 "duas.protection" = "Perlindungan";
 "duas.purity" = "Kamar kecil dan wudu";

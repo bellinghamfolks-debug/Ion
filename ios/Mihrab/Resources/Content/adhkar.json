@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "reviewStatus": "pending",
  "categories": [
   {
@@ -16,8 +16,10 @@
       "to": 255
      },
      "repeat": 1,
-     "source": "النسائي في عمل اليوم والليلة، والحاكم",
-     "meaning_en": "Ayat al-Kursi."
+     "source": "الحاكم والنسائي في عمل اليوم والليلة",
+     "note": "آية الكرسي، تقرأ مرة واحدة",
+     "note_en": "Ayat al-Kursi, once.",
+     "meaning_en": "Ayat al-Kursi: whoever says it in the morning is protected until evening."
     },
     {
      "id": "m-ikhlas",
@@ -29,6 +31,8 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
      "meaning_en": "Surat al-Ikhlas, three times."
     },
     {
@@ -41,6 +45,8 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
      "meaning_en": "Surat al-Falaq, three times."
     },
     {
@@ -53,47 +59,82 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
-     "meaning_en": "Surat an-Nas, three times."
+     "note": "ثلاث مرات، ومن قال المعوذات ثلاثًا صباحًا ومساءً كفته من كل شيء",
+     "note_en": "Three times.",
+     "meaning_en": "Surat an-Nas, three times; the three suffice one against everything."
     },
     {
      "id": "m-asbahna",
      "type": "hadith",
      "text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "We have entered the morning and the dominion belongs to Allah; praise is for Allah. I ask You for the good of this day and what follows it, and seek refuge in You from its evil and what follows it, from laziness, the misery of old age, and the punishment of the Fire and the grave."
+     "source": "مسلم",
+     "meaning_en": "We have entered a new morning and with it all dominion is Allah's. Praise is to Allah. None has the right to be worshipped but Allah alone, who has no partner. To Him belongs the dominion, and to Him is the praise and He is Able to do all things. My Lord, I ask You for the goodness of what is in this day and the goodness of what follows it, and I take refuge in You from the evil of what is in this day and the evil of what follows it. My Lord, I take refuge in You from laziness and helpless old age. My Lord, I take refuge in You from torment in the Fire and torment in the grave."
     },
     {
      "id": "m-bika",
      "type": "hadith",
      "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
      "repeat": 1,
-     "source": "الترمذي وأبو داود",
-     "meaning_en": "O Allah, by You we enter the morning and the evening, by You we live and die, and to You is the resurrection."
+     "source": "الترمذي",
+     "meaning_en": "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the Final Return."
     },
     {
      "id": "m-sayyid",
      "type": "hadith",
-     "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+     "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
      "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "The master supplication for forgiveness: O Allah, You are my Lord; You created me and I am Your servant. I acknowledge Your favour and my sin, so forgive me, for none forgives sins but You."
+     "source": "البخاري",
+     "note": "سيد الاستغفار: من قاله موقنًا به حين يصبح فمات من يومه دخل الجنة",
+     "note_en": "The master of seeking forgiveness.",
+     "meaning_en": "O Allah, You are my Lord, none has the right to be worshipped but You. You created me and I am Your slave, and I abide to Your covenant and promise as best I can. I take refuge in You from the evil of which I have committed. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sins except You."
     },
     {
-     "id": "m-fitra",
+     "id": "m-ashhaduk",
      "type": "hadith",
-     "text": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+     "text": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+     "repeat": 4,
+     "source": "أبو داود والبخاري في الأدب المفرد",
+     "note": "أربع مرات",
+     "note_en": "Four times.",
+     "meaning_en": "O Allah, I have entered a new morning calling You to witness, and calling the bearers of Your Throne to witness, Your angels, and all of Your creation, that You are Allah, none has the right to be worshipped but You alone, You have no partner, and that Muhammad is Your slave and Your Messenger."
+    },
+    {
+     "id": "m-nima",
+     "type": "hadith",
+     "text": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
      "repeat": 1,
-     "source": "مسند أحمد",
-     "meaning_en": "We have entered the morning upon the natural way of Islam, the word of sincerity, the religion of our Prophet Muhammad, and the way of our father Ibrahim."
+     "source": "أبو داود والنسائي في عمل اليوم والليلة",
+     "note": "من قاله حين يصبح فقد أدى شكر يومه",
+     "meaning_en": "O Allah, whatever blessing has been received by me this morning or by any of Your creation is from You alone, You have no partner. All praise is for You and thanks is to You."
+    },
+    {
+     "id": "m-afini",
+     "type": "hadith",
+     "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+     "repeat": 3,
+     "source": "أبو داود وأحمد",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
+     "meaning_en": "O Allah, grant my body health, O Allah, grant my hearing health, O Allah, grant my sight health. None has the right to be worshipped but You. O Allah, I take refuge in You from disbelief and poverty, and I take refuge in You from the punishment of the grave. None has the right to be worshipped but You."
+    },
+    {
+     "id": "m-hasbi",
+     "type": "hadith",
+     "text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+     "repeat": 7,
+     "source": "أبو داود وابن السني",
+     "note": "سبع مرات، كفاه الله ما أهمه من أمر الدنيا والآخرة",
+     "note_en": "Seven times.",
+     "meaning_en": "Allah is sufficient for me. None has the right to be worshipped but Him. I have placed my trust in Him, and He is the Lord of the Mighty Throne."
     },
     {
      "id": "m-afiya",
      "type": "hadith",
-     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
      "repeat": 1,
      "source": "أبو داود وابن ماجه",
-     "meaning_en": "O Allah, I ask You for well-being in this world and the next, for pardon and well-being in my religion, worldly life, family and wealth; conceal my faults, calm my fears, and guard me from every side."
+     "meaning_en": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religious and worldly affairs, and my family and my wealth. O Allah, veil my weaknesses and set at ease my dismay. O Allah, preserve me from the front and from behind and on my right and on my left and from above, and I take refuge with Your greatness lest I be swallowed up from beneath me."
     },
     {
      "id": "m-alim",
@@ -101,7 +142,7 @@
      "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
      "repeat": 1,
      "source": "الترمذي وأبو داود",
-     "meaning_en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, I seek refuge in You from the evil of my soul and of Satan, and from harming myself or another Muslim."
+     "meaning_en": "O Allah, Knower of the unseen and the evident, Maker of the heavens and the earth, Lord of all things and their Sovereign, I bear witness that none has the right to be worshipped but You. I take refuge in You from the evil of my soul and from the evil of Satan and his helpers, and from bringing evil upon my soul or bringing it upon a Muslim."
     },
     {
      "id": "m-bismillah",
@@ -109,31 +150,53 @@
      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
      "repeat": 3,
      "source": "أبو داود والترمذي",
-     "meaning_en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+     "note": "ثلاث مرات، لم يضره شيء",
+     "note_en": "Three times.",
+     "meaning_en": "In the Name of Allah, who with His Name nothing can cause harm in the earth nor in the heavens, and He is the All-Hearing, the All-Knowing."
     },
     {
      "id": "m-radeet",
      "type": "hadith",
      "text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
      "repeat": 3,
-     "source": "أبو داود والترمذي",
-     "meaning_en": "I am pleased with Allah as my Lord, Islam as my religion and Muhammad as my Prophet."
+     "source": "أحمد وأبو داود والترمذي",
+     "note": "ثلاث مرات، كان حقًا على الله أن يرضيه يوم القيامة",
+     "note_en": "Three times.",
+     "meaning_en": "I am pleased with Allah as my Lord, with Islam as my religion and with Muhammad (peace and blessings of Allah be upon him) as my Prophet."
     },
     {
      "id": "m-hayy",
      "type": "hadith",
      "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
      "repeat": 1,
-     "source": "النسائي في عمل اليوم والليلة، والحاكم",
-     "meaning_en": "O Ever-Living, O Sustainer, by Your mercy I seek help: set right all my affairs and do not leave me to myself for the blink of an eye."
+     "source": "الحاكم",
+     "meaning_en": "O Ever Living One, O Sustainer of all, by Your mercy I call on You to set right all my affairs, and do not place me in charge of my soul even for the blinking of an eye."
+    },
+    {
+     "id": "m-fathahu",
+     "type": "hadith",
+     "text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ: فَتْحَهُ، وَنَصْرَهُ، وَنُورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ",
+     "repeat": 1,
+     "source": "أبو داود",
+     "meaning_en": "We have entered a new morning and with it all dominion is Allah's, Lord of the worlds. O Allah, I ask You for the goodness of this day: its victory, its help, its light, its blessings, and its guidance. I take refuge in You from the evil that is in it and the evil that follows it."
+    },
+    {
+     "id": "m-fitra",
+     "type": "hadith",
+     "text": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+     "repeat": 1,
+     "source": "أحمد وابن السني",
+     "meaning_en": "We have entered a new morning upon the natural religion of Islam, the word of pure faith, the religion of our Prophet Muhammad (peace and blessings of Allah be upon him) and the religion of our father Ibrahim, who was a Muslim of true faith and was not of those who associate others with Allah."
     },
     {
      "id": "m-subhan",
      "type": "hadith",
      "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
      "repeat": 100,
-     "source": "صحيح مسلم",
-     "meaning_en": "Glory be to Allah and praise be to Him."
+     "source": "مسلم",
+     "note": "مائة مرة",
+     "note_en": "One hundred times.",
+     "meaning_en": "Glory is to Allah and praise is to Him."
     },
     {
      "id": "m-tahlil",
@@ -141,86 +204,58 @@
      "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "repeat": 10,
      "source": "النسائي في عمل اليوم والليلة",
-     "meaning_en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He has power over all things."
+     "note": "عشر مرات، أو مرة واحدة عند الكسل",
+     "note_en": "Ten times, or once when feeling lazy.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, who has no partner. To Him belongs the dominion, and to Him is the praise and He is Able to do all things."
+    },
+    {
+     "id": "m-tahlil100",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "repeat": 100,
+     "source": "البخاري ومسلم",
+     "note": "مائة مرة إذا أصبح: كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت حرزًا من الشيطان يومه ذلك",
+     "note_en": "One hundred times in the morning.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, who has no partner. To Him belongs the dominion, and to Him is the praise and He is Able to do all things."
+    },
+    {
+     "id": "m-adada",
+     "type": "hadith",
+     "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ: عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+     "repeat": 3,
+     "source": "مسلم",
+     "note": "ثلاث مرات إذا أصبح",
+     "note_en": "Three times in the morning.",
+     "meaning_en": "Glory is to Allah and praise is to Him, by the multitude of His creation, by His Pleasure, by the weight of His Throne, and by the extent of His Words."
+    },
+    {
+     "id": "m-ilman",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+     "repeat": 1,
+     "source": "ابن ماجه وابن السني",
+     "note": "إذا أصبح، بعد السلام من صلاة الفجر",
+     "note_en": "In the morning, after the dawn prayer.",
+     "meaning_en": "O Allah, I ask You for knowledge that is of benefit, a good provision, and deeds that will be accepted."
     },
     {
      "id": "m-istighfar",
      "type": "hadith",
      "text": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
      "repeat": 100,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "I seek Allah's forgiveness and turn to Him in repentance."
-    },
-    {
-     "id": "m-ashhaduk",
-     "type": "hadith",
-     "text": "اللهم إني أصبحت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك",
-     "repeat": 4,
-     "source": "البخاري في الأدب المفرد",
-     "meaning_en": "O Allah, this morning I call You, the bearers of Your Throne, Your angels and all Your creation to witness that You are Allah, none has the right to be worshipped but You alone, and that Muhammad is Your servant and Messenger."
-    },
-    {
-     "id": "m-nima",
-     "type": "hadith",
-     "text": "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر",
-     "repeat": 1,
-     "source": "رواه أبو داود، النسائي وابن حبان",
-     "meaning_en": "O Allah, whatever blessing I or any of Your creation have this morning is from You alone, without partner; Yours is the praise and the thanks."
-    },
-    {
-     "id": "m-afini",
-     "type": "hadith",
-     "text": "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت",
-     "repeat": 3,
-     "source": "رواه أبو داود، النسائي وأحمد",
-     "meaning_en": "O Allah, grant me well-being in my body, my hearing and my sight. I seek refuge in You from disbelief, poverty and the punishment of the grave."
-    },
-    {
-     "id": "m-hasbi",
-     "type": "hadith",
-     "text": "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم",
-     "repeat": 7,
-     "source": "رواه أبو داود وابن السني",
-     "meaning_en": "Allah is sufficient for me; none has the right to be worshipped but Him. In Him I trust, and He is Lord of the mighty Throne."
-    },
-    {
-     "id": "m-fathahu",
-     "type": "hadith",
-     "text": "أصبحنا وأصبح الملك لله رب العالمين، اللهم إني أسألك خير هذا اليوم: فتحه، ونصره، ونوره، وبركته، وهداه، وأعوذ بك من شر ما فيه وشر ما بعده",
-     "repeat": 1,
-     "source": "رواه أبو داود",
-     "meaning_en": "We have entered the morning and the dominion belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day: its opening, victory, light, blessing and guidance."
-    },
-    {
-     "id": "m-tahlil100",
-     "type": "hadith",
-     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير",
-     "repeat": 100,
-     "source": "رواه البخاري ومسلم",
-     "meaning_en": "One hundred times in the day: none has the right to be worshipped but Allah alone, without partner."
-    },
-    {
-     "id": "m-adada",
-     "type": "hadith",
-     "text": "سبحان الله وبحمده عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته",
-     "repeat": 3,
-     "source": "رواه مسلم",
-     "meaning_en": "Glory and praise be to Allah, as many as His creation, as much as pleases Him, as weighty as His Throne and as abundant as His words."
-    },
-    {
-     "id": "m-ilman",
-     "type": "hadith",
-     "text": "اللهم إني أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً",
-     "repeat": 1,
-     "source": "رواه ابن ماجه وابن السني",
-     "meaning_en": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds."
+     "source": "البخاري ومسلم",
+     "note": "مائة مرة في اليوم",
+     "note_en": "One hundred times a day.",
+     "meaning_en": "I seek the forgiveness of Allah and repent to Him."
     },
     {
      "id": "m-salat",
      "type": "hadith",
-     "text": "اللهم صل وسلم على نبينا محمد",
+     "text": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
      "repeat": 10,
-     "source": "رواه الطبراني",
+     "source": "الطبراني",
+     "note": "عشر مرات، أدركته شفاعة النبي صلى الله عليه وسلم يوم القيامة",
+     "note_en": "Ten times.",
      "meaning_en": "O Allah, send blessings and peace upon our Prophet Muhammad."
     }
    ]
@@ -239,20 +274,10 @@
       "to": 255
      },
      "repeat": 1,
-     "source": "النسائي في عمل اليوم والليلة، والحاكم",
-     "meaning_en": "Ayat al-Kursi."
-    },
-    {
-     "id": "e-baqarah-end",
-     "type": "quran",
-     "quran": {
-      "surah": 2,
-      "from": 285,
-      "to": 286
-     },
-     "repeat": 1,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "The last two verses of al-Baqarah, recited at night."
+     "source": "الحاكم والنسائي في عمل اليوم والليلة",
+     "note": "آية الكرسي، تقرأ مرة واحدة",
+     "note_en": "Ayat al-Kursi, once.",
+     "meaning_en": "Ayat al-Kursi: whoever says it in the evening is protected until morning."
     },
     {
      "id": "e-ikhlas",
@@ -264,6 +289,8 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
      "meaning_en": "Surat al-Ikhlas, three times."
     },
     {
@@ -276,6 +303,8 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
      "meaning_en": "Surat al-Falaq, three times."
     },
     {
@@ -288,39 +317,82 @@
      },
      "repeat": 3,
      "source": "أبو داود والترمذي",
-     "meaning_en": "Surat an-Nas, three times."
+     "note": "ثلاث مرات، ومن قال المعوذات ثلاثًا صباحًا ومساءً كفته من كل شيء",
+     "note_en": "Three times.",
+     "meaning_en": "Surat an-Nas, three times; the three suffice one against everything."
     },
     {
      "id": "e-amsayna",
      "type": "hadith",
      "text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "We have entered the evening and the dominion belongs to Allah. I ask You for the good of this night and what follows it, and seek refuge in You from its evil and what follows it."
+     "source": "مسلم",
+     "meaning_en": "We have entered the evening and with it all dominion is Allah's. Praise is to Allah. None has the right to be worshipped but Allah alone, who has no partner. To Him belongs the dominion, and to Him is the praise and He is Able to do all things. My Lord, I ask You for the goodness of what is in this night and the goodness of what follows it, and I take refuge in You from the evil of what is in this night and the evil of what follows it. My Lord, I take refuge in You from laziness and helpless old age. My Lord, I take refuge in You from torment in the Fire and torment in the grave."
     },
     {
      "id": "e-bika",
      "type": "hadith",
      "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
      "repeat": 1,
-     "source": "الترمذي وأبو داود",
-     "meaning_en": "O Allah, by You we enter the evening and the morning, by You we live and die, and to You is the return."
+     "source": "الترمذي",
+     "meaning_en": "O Allah, by You we enter the evening and by You we enter the morning, by You we live and by You we die, and to You is the Final Return."
     },
     {
      "id": "e-sayyid",
      "type": "hadith",
-     "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+     "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
      "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "The master supplication for forgiveness: O Allah, You are my Lord; You created me and I am Your servant. I acknowledge Your favour and my sin, so forgive me, for none forgives sins but You."
+     "source": "البخاري",
+     "note": "سيد الاستغفار: من قاله موقنًا به حين يمسي فمات من ليلته دخل الجنة",
+     "note_en": "The master of seeking forgiveness.",
+     "meaning_en": "O Allah, You are my Lord, none has the right to be worshipped but You. You created me and I am Your slave, and I abide to Your covenant and promise as best I can. I take refuge in You from the evil of which I have committed. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sins except You."
+    },
+    {
+     "id": "e-ashhaduk",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+     "repeat": 4,
+     "source": "أبو داود والبخاري في الأدب المفرد",
+     "note": "أربع مرات",
+     "note_en": "Four times.",
+     "meaning_en": "O Allah, I have entered the evening calling You to witness, and calling the bearers of Your Throne to witness, Your angels, and all of Your creation, that You are Allah, none has the right to be worshipped but You alone, You have no partner, and that Muhammad is Your slave and Your Messenger."
+    },
+    {
+     "id": "e-nima",
+     "type": "hadith",
+     "text": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+     "repeat": 1,
+     "source": "أبو داود والنسائي في عمل اليوم والليلة",
+     "note": "من قاله حين يمسي فقد أدى شكر ليلته",
+     "meaning_en": "O Allah, what blessing I or any of Your creation have passed the evening with, is from You alone, You have no partner, so to You belongs all praise and to You belongs all thanks."
+    },
+    {
+     "id": "e-afini",
+     "type": "hadith",
+     "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+     "repeat": 3,
+     "source": "أبو داود وأحمد",
+     "note": "ثلاث مرات",
+     "note_en": "Three times.",
+     "meaning_en": "O Allah, grant me well-being in my body. O Allah, grant me well-being in my hearing. O Allah, grant me well-being in my sight. None has the right to be worshipped but You. O Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. None has the right to be worshipped but You."
+    },
+    {
+     "id": "e-hasbi",
+     "type": "hadith",
+     "text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+     "repeat": 7,
+     "source": "أبو داود وابن السني",
+     "note": "سبع مرات، كفاه الله ما أهمه من أمر الدنيا والآخرة",
+     "note_en": "Seven times.",
+     "meaning_en": "Allah is sufficient for me. None has the right to be worshipped but Him. In Him I put my trust, and He is the Lord of the Mighty Throne."
     },
     {
      "id": "e-afiya",
      "type": "hadith",
-     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
      "repeat": 1,
      "source": "أبو داود وابن ماجه",
-     "meaning_en": "O Allah, I ask You for well-being in this world and the next, for pardon and well-being in my religion, worldly life, family and wealth; conceal my faults, calm my fears, and guard me from every side."
+     "meaning_en": "O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion and worldly affairs, my family and my wealth. O Allah, conceal my faults and keep me safe from what I fear. O Allah, protect me from in front of me and from behind me, and on my right and on my left, and from above me, and I seek refuge in Your greatness from receiving unexpected harm from below me."
     },
     {
      "id": "e-alim",
@@ -328,7 +400,7 @@
      "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
      "repeat": 1,
      "source": "الترمذي وأبو داود",
-     "meaning_en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, I seek refuge in You from the evil of my soul and of Satan, and from harming myself or another Muslim."
+     "meaning_en": "O Allah, Knower of the unseen and the evident, Creator of the heavens and the earth, Lord of everything and its Sovereign, I bear witness that none has the right to be worshipped but You. I seek refuge in You from the evil of my soul, and from the evil of Satan and his shirk, and from committing wrong against my soul or bringing such upon another Muslim."
     },
     {
      "id": "e-bismillah",
@@ -336,102 +408,82 @@
      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
      "repeat": 3,
      "source": "أبو داود والترمذي",
-     "meaning_en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+     "note": "ثلاث مرات، لم يضره شيء",
+     "note_en": "Three times.",
+     "meaning_en": "In the Name of Allah, with Whose Name nothing is harmed on earth nor in the heaven, and He is the All-Hearing, the All-Knowing."
     },
     {
      "id": "e-radeet",
      "type": "hadith",
      "text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
      "repeat": 3,
-     "source": "أبو داود والترمذي",
-     "meaning_en": "I am pleased with Allah as my Lord, Islam as my religion and Muhammad as my Prophet."
+     "source": "أحمد وأبو داود والترمذي",
+     "note": "ثلاث مرات، كان حقًا على الله أن يرضيه يوم القيامة",
+     "note_en": "Three times.",
+     "meaning_en": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad, peace and blessings of Allah be upon him, as my Prophet."
     },
     {
      "id": "e-hayy",
      "type": "hadith",
      "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
      "repeat": 1,
-     "source": "النسائي في عمل اليوم والليلة، والحاكم",
-     "meaning_en": "O Ever-Living, O Sustainer, by Your mercy I seek help: set right all my affairs and do not leave me to myself for the blink of an eye."
+     "source": "الحاكم",
+     "meaning_en": "O Ever-Living, O Sustainer, in Your mercy I seek relief. Rectify for me all of my affairs, and do not leave me to myself for the blink of an eye."
     },
     {
-     "id": "e-kalimat",
+     "id": "e-fathaha",
      "type": "hadith",
-     "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-     "repeat": 3,
-     "source": "صحيح مسلم",
-     "meaning_en": "I seek refuge in the perfect words of Allah from the evil of what He has created."
+     "text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا",
+     "repeat": 1,
+     "source": "أبو داود",
+     "meaning_en": "We have reached the evening and at this very time unto Allah belongs all sovereignty, Lord of the worlds. O Allah, I ask You for the good of this night: its victory, its triumph, its light, its blessing, and its guidance. And I seek refuge in You from the evil of what is in it and the evil of what follows it."
+    },
+    {
+     "id": "e-fitra",
+     "type": "hadith",
+     "text": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+     "repeat": 1,
+     "source": "أحمد وابن السني",
+     "meaning_en": "We have reached the evening upon the natural religion of Islam, and upon the word of pure faith, and upon the religion of our Prophet Muhammad, peace and blessings of Allah be upon him, and upon the religion of our father Ibrahim, who was a Muslim of true faith and was not of those who associate partners with Allah."
     },
     {
      "id": "e-subhan",
      "type": "hadith",
      "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
      "repeat": 100,
-     "source": "صحيح مسلم",
-     "meaning_en": "Glory be to Allah and praise be to Him."
-    },
-    {
-     "id": "e-ashhaduk",
-     "type": "hadith",
-     "text": "اللهم إني أمسيت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك",
-     "repeat": 4,
-     "source": "البخاري في الأدب المفرد",
-     "meaning_en": "The evening form of the testimony, four times."
-    },
-    {
-     "id": "e-nima",
-     "type": "hadith",
-     "text": "اللهم ما أمسى بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر",
-     "repeat": 1,
-     "source": "رواه أبو داود، النسائي وابن حبان",
-     "meaning_en": "Whatever blessing I or any of Your creation have this evening is from You alone."
-    },
-    {
-     "id": "e-afini",
-     "type": "hadith",
-     "text": "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، اللهم إني أعوذ بك من عذاب القبر، لا إله إلا أنت",
-     "repeat": 3,
-     "source": "رواه أبو داود، النسائي وأحمد",
-     "meaning_en": "Well-being in body, hearing and sight; refuge from disbelief, poverty and the punishment of the grave."
-    },
-    {
-     "id": "e-hasbi",
-     "type": "hadith",
-     "text": "حسبي الله لا إله إلا هو، عليه توكلت، وهو رب العرش العظيم",
-     "repeat": 7,
-     "source": "رواه أبو داود وابن السني",
-     "meaning_en": "Allah is sufficient for me; in Him I trust, and He is Lord of the mighty Throne."
-    },
-    {
-     "id": "e-fathaha",
-     "type": "hadith",
-     "text": "أمسينا وأمسى الملك لله رب العالمين، اللهم إني أسألك خير هذه الليلة: فتحها، ونصرها، ونورها، وبركتها، وهداها، وأعوذ بك من شر ما فيها وشر ما بعدها",
-     "repeat": 1,
-     "source": "رواه أبو داود",
-     "meaning_en": "The good of this night: its opening, victory, light, blessing and guidance."
-    },
-    {
-     "id": "e-fitra",
-     "type": "hadith",
-     "text": "أمسينا على فطرة الإسلام، وعلى كلمة الإخلاص، وعلى دين نبينا محمد صلى الله عليه وسلم، وعلى ملة أبينا إبراهيم، حنيفاً مسلماً، وما كان من المشركين",
-     "repeat": 1,
-     "source": "رواه أحمد وابن السني",
-     "meaning_en": "We have entered the evening upon the natural way of Islam and the religion of our Prophet Muhammad."
+     "source": "مسلم",
+     "note": "مائة مرة",
+     "note_en": "One hundred times.",
+     "meaning_en": "Glory be to Allah and His is the praise."
     },
     {
      "id": "e-tahlil",
      "type": "hadith",
-     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "repeat": 10,
-     "source": "رواه النسائي",
-     "meaning_en": "None has the right to be worshipped but Allah alone, without partner, ten times."
+     "source": "النسائي في عمل اليوم والليلة",
+     "note": "عشر مرات، أو مرة واحدة عند الكسل",
+     "note_en": "Ten times, or once when feeling lazy.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, He has no partner. His is the dominion and His is the praise, and He is Able to do all things."
+    },
+    {
+     "id": "e-kalimat",
+     "type": "hadith",
+     "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+     "repeat": 3,
+     "source": "أحمد والنسائي في عمل اليوم والليلة",
+     "note": "ثلاث مرات إذا أمسى، لم تضره حُمَة تلك الليلة",
+     "note_en": "Three times in the evening.",
+     "meaning_en": "I seek refuge in the Perfect Words of Allah from the evil of what He has created."
     },
     {
      "id": "e-salat",
      "type": "hadith",
-     "text": "اللهم صل وسلم على نبينا محمد",
+     "text": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
      "repeat": 10,
-     "source": "رواه الطبراني",
+     "source": "الطبراني",
+     "note": "عشر مرات، أدركته شفاعة النبي صلى الله عليه وسلم يوم القيامة",
+     "note_en": "Ten times.",
      "meaning_en": "O Allah, send blessings and peace upon our Prophet Muhammad."
     }
    ]
@@ -446,31 +498,43 @@
      "type": "hadith",
      "text": "أَسْتَغْفِرُ اللَّهَ",
      "repeat": 3,
-     "source": "صحيح مسلم",
-     "meaning_en": "I seek Allah's forgiveness."
+     "source": "مسلم",
+     "note": "ثلاث مرات، ثم يقول ما بعده",
+     "note_en": "Three times.",
+     "meaning_en": "I seek the forgiveness of Allah."
     },
     {
      "id": "p-salam",
      "type": "hadith",
-     "text": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+     "text": "اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "O Allah, You are Peace and from You is peace. Blessed are You, Possessor of majesty and honour."
+     "source": "مسلم",
+     "meaning_en": "O Allah, You are Peace and from You comes peace. Blessed are You, O Owner of majesty and honor."
     },
     {
      "id": "p-tahlil",
      "type": "hadith",
      "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
      "repeat": 1,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "None withholds what You give, none gives what You withhold, and the wealth of the wealthy avails nothing against You."
+     "source": "البخاري ومسلم",
+     "meaning_en": "None has the right to be worshipped but Allah alone, He has no partner. His is the dominion and His is the praise, and He is Able to do all things. O Allah, there is none who can withhold what You give, and none may give what You have withheld, and the might of a mighty person cannot benefit him against You."
+    },
+    {
+     "id": "p-tahlil2",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ، وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+     "repeat": 1,
+     "source": "مسلم",
+     "meaning_en": "None has the right to be worshipped but Allah alone, He has no partner. His is the dominion and His is the praise, and He is Able to do all things. There is no power and no might except by Allah. None has the right to be worshipped but Allah, and we do not worship any other besides Him. His is grace, and His is bounty, and to Him belongs goodly praise. None has the right to be worshipped but Allah, making religion sincerely for Him, even if the disbelievers dislike it."
     },
     {
      "id": "p-subhanallah",
      "type": "hadith",
      "text": "سُبْحَانَ اللَّهِ",
      "repeat": 33,
-     "source": "صحيح مسلم",
+     "source": "مسلم",
+     "note": "ثلاثًا وثلاثين",
+     "note_en": "Thirty-three times.",
      "meaning_en": "Glory be to Allah."
     },
     {
@@ -478,36 +542,30 @@
      "type": "hadith",
      "text": "الْحَمْدُ لِلَّهِ",
      "repeat": 33,
-     "source": "صحيح مسلم",
-     "meaning_en": "Praise be to Allah."
+     "source": "مسلم",
+     "note": "ثلاثًا وثلاثين",
+     "note_en": "Thirty-three times.",
+     "meaning_en": "All praise is for Allah."
     },
     {
      "id": "p-allahuakbar",
      "type": "hadith",
      "text": "اللَّهُ أَكْبَرُ",
      "repeat": 33,
-     "source": "صحيح مسلم",
+     "source": "مسلم",
+     "note": "ثلاثًا وثلاثين",
+     "note_en": "Thirty-three times.",
      "meaning_en": "Allah is the Greatest."
     },
     {
      "id": "p-tamam",
      "type": "hadith",
-     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
      "repeat": 1,
-     "source": "صحيح مسلم",
-     "meaning_en": "Completing the hundred: none has the right to be worshipped but Allah alone."
-    },
-    {
-     "id": "p-kursi",
-     "type": "quran",
-     "quran": {
-      "surah": 2,
-      "from": 255,
-      "to": 255
-     },
-     "repeat": 1,
-     "source": "النسائي في عمل اليوم والليلة",
-     "meaning_en": "Ayat al-Kursi after each prayer."
+     "source": "مسلم",
+     "note": "تمام المائة: من قال ذلك دبر كل صلاة غفرت خطاياه وإن كانت مثل زبد البحر",
+     "note_en": "Completing the hundred.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, He has no partner. His is the dominion and His is the praise, and He is Able to do all things."
     },
     {
      "id": "p-ikhlas",
@@ -518,8 +576,10 @@
       "to": 4
      },
      "repeat": 1,
-     "source": "أبو داود والترمذي",
-     "meaning_en": "Surat al-Ikhlas."
+     "source": "أبو داود والنسائي",
+     "note": "بعد كل صلاة مرة، وبعد الفجر والمغرب ثلاث مرات",
+     "note_en": "Once; three times after Fajr and Maghrib.",
+     "meaning_en": "Surat al-Ikhlas: once after each prayer, three times after Fajr and Maghrib."
     },
     {
      "id": "p-falaq",
@@ -530,8 +590,10 @@
       "to": 5
      },
      "repeat": 1,
-     "source": "أبو داود والترمذي",
-     "meaning_en": "Surat al-Falaq."
+     "source": "أبو داود والنسائي",
+     "note": "بعد كل صلاة مرة، وبعد الفجر والمغرب ثلاث مرات",
+     "note_en": "Once; three times after Fajr and Maghrib.",
+     "meaning_en": "Surat al-Falaq: once after each prayer, three times after Fajr and Maghrib."
     },
     {
      "id": "p-nas",
@@ -542,8 +604,44 @@
       "to": 6
      },
      "repeat": 1,
-     "source": "أبو داود والترمذي",
-     "meaning_en": "Surat an-Nas."
+     "source": "أبو داود والنسائي",
+     "note": "بعد كل صلاة مرة، وبعد الفجر والمغرب ثلاث مرات",
+     "note_en": "Once; three times after Fajr and Maghrib.",
+     "meaning_en": "Surat an-Nas: once after each prayer, three times after Fajr and Maghrib."
+    },
+    {
+     "id": "p-kursi",
+     "type": "quran",
+     "quran": {
+      "surah": 2,
+      "from": 255,
+      "to": 255
+     },
+     "repeat": 1,
+     "source": "النسائي في عمل اليوم والليلة وابن السني",
+     "note": "عقب كل صلاة: من قرأها دبر كل صلاة لم يمنعه من دخول الجنة إلا أن يموت",
+     "note_en": "After every prayer.",
+     "meaning_en": "Ayat al-Kursi after every prayer."
+    },
+    {
+     "id": "p-tahlil10",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "repeat": 10,
+     "source": "الترمذي وأحمد",
+     "note": "عشر مرات بعد صلاتي المغرب والصبح",
+     "note_en": "Ten times after Maghrib and Fajr.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, He has no partner. His is the dominion and His is the praise. He gives life and causes death, and He is Able to do all things."
+    },
+    {
+     "id": "p-ilman",
+     "type": "hadith",
+     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+     "repeat": 1,
+     "source": "ابن ماجه",
+     "note": "بعد السلام من صلاة الفجر",
+     "note_en": "After the dawn prayer.",
+     "meaning_en": "O Allah, I ask You for beneficial knowledge, goodly provision, and acceptable deeds."
     },
     {
      "id": "p-aini",
@@ -551,7 +649,9 @@
      "text": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
      "repeat": 1,
      "source": "أبو داود والنسائي",
-     "meaning_en": "O Allah, help me to remember You, thank You and worship You well."
+     "note": "لا تدعها في دبر كل صلاة، كما أوصى النبي صلى الله عليه وسلم معاذًا",
+     "note_en": "At the end of every prayer.",
+     "meaning_en": "O Allah, help me to remember You, to give You thanks, and to perform Your worship in the best manner."
     }
    ]
   },
@@ -561,38 +661,6 @@
    "symbol": "bed.double",
    "items": [
     {
-     "id": "s-bismika",
-     "type": "hadith",
-     "text": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
-     "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "In Your name, O Allah, I die and I live."
-    },
-    {
-     "id": "s-kursi",
-     "type": "quran",
-     "quran": {
-      "surah": 2,
-      "from": 255,
-      "to": 255
-     },
-     "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "Ayat al-Kursi before sleeping."
-    },
-    {
-     "id": "s-baqarah-end",
-     "type": "quran",
-     "quran": {
-      "surah": 2,
-      "from": 285,
-      "to": 286
-     },
-     "repeat": 1,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "The last two verses of al-Baqarah."
-    },
-    {
      "id": "s-ikhlas",
      "type": "quran",
      "quran": {
@@ -601,8 +669,10 @@
       "to": 4
      },
      "repeat": 3,
-     "source": "صحيح البخاري",
-     "meaning_en": "Surat al-Ikhlas into cupped hands, three times."
+     "source": "البخاري ومسلم",
+     "note": "يجمع كفيه ثم ينفث فيهما ويقرأ المعوذات، ثم يمسح بهما ما استطاع من جسده، يبدأ برأسه ووجهه وما أقبل من جسده، ثلاث مرات",
+     "note_en": "With al-Falaq and an-Nas, three times.",
+     "meaning_en": "Gather the palms, blow into them, recite the three surahs and wipe the body; three times."
     },
     {
      "id": "s-falaq",
@@ -613,8 +683,10 @@
       "to": 5
      },
      "repeat": 3,
-     "source": "صحيح البخاري",
-     "meaning_en": "Surat al-Falaq, three times."
+     "source": "البخاري ومسلم",
+     "note": "ثلاث مرات مع الإخلاص والناس",
+     "note_en": "Three times.",
+     "meaning_en": "Surat al-Falaq."
     },
     {
      "id": "s-nas",
@@ -625,16 +697,56 @@
       "to": 6
      },
      "repeat": 3,
-     "source": "صحيح البخاري",
-     "meaning_en": "Surat an-Nas, three times."
+     "source": "البخاري ومسلم",
+     "note": "ثلاث مرات مع الإخلاص والفلق، ثم يمسح بكفيه جسده",
+     "note_en": "Three times.",
+     "meaning_en": "Surat an-Nas."
+    },
+    {
+     "id": "s-kursi",
+     "type": "quran",
+     "quran": {
+      "surah": 2,
+      "from": 255,
+      "to": 255
+     },
+     "repeat": 1,
+     "source": "البخاري",
+     "note": "من قرأها إذا أوى إلى فراشه لم يزل عليه من الله حافظ ولا يقربه شيطان حتى يصبح",
+     "note_en": "On going to bed.",
+     "meaning_en": "Ayat al-Kursi on going to bed."
+    },
+    {
+     "id": "s-baqarah-end",
+     "type": "quran",
+     "quran": {
+      "surah": 2,
+      "from": 285,
+      "to": 286
+     },
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "من قرأهما في ليلة كفتاه",
+     "note_en": "They suffice the one who recites them at night.",
+     "meaning_en": "The last two verses of al-Baqarah."
     },
     {
      "id": "s-janbi",
      "type": "hadith",
-     "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+     "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
      "repeat": 1,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "In Your name, my Lord, I lie down and by You I rise. If You take my soul, have mercy on it; if You release it, protect it as You protect Your righteous servants."
+     "source": "البخاري ومسلم",
+     "note": "إذا قام عن فراشه ثم عاد إليه فلينفضه بطرف إزاره ثلاثًا، وليسم الله، ثم يقول",
+     "note_en": "On returning to bed, shake out the bedding three times, then say.",
+     "meaning_en": "In Your name my Lord, I lie down on my side, and by You I raise it. If You take my soul, then have mercy on it, and if You send it back, then protect it with that which You protect Your righteous slaves."
+    },
+    {
+     "id": "s-khalaqta",
+     "type": "hadith",
+     "text": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+     "repeat": 1,
+     "source": "مسلم وأحمد",
+     "meaning_en": "O Allah, You have created my soul and You take it back. Unto You is its death and its life. If You give it life then protect it, and if You cause it to die then forgive it. O Allah, I ask You for well-being."
     },
     {
      "id": "s-qini",
@@ -642,14 +754,26 @@
      "text": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
      "repeat": 3,
      "source": "أبو داود والترمذي",
-     "meaning_en": "O Allah, protect me from Your punishment on the day You resurrect Your servants."
+     "note": "ثلاث مرات، وكان النبي صلى الله عليه وسلم يضع يده اليمنى تحت خده إذا أراد أن يرقد",
+     "note_en": "Three times, the right hand under the cheek.",
+     "meaning_en": "O Allah, protect me from Your punishment on the Day You resurrect Your slaves."
+    },
+    {
+     "id": "s-bismika",
+     "type": "hadith",
+     "text": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "meaning_en": "In Your name, O Allah, I die and I live."
     },
     {
      "id": "s-subhanallah",
      "type": "hadith",
      "text": "سُبْحَانَ اللَّهِ",
      "repeat": 33,
-     "source": "صحيح البخاري وصحيح مسلم",
+     "source": "البخاري ومسلم",
+     "note": "ثلاثًا وثلاثين، وهي مع التحميد والتكبير خير من خادم",
+     "note_en": "Thirty-three times.",
      "meaning_en": "Glory be to Allah."
     },
     {
@@ -657,48 +781,44 @@
      "type": "hadith",
      "text": "الْحَمْدُ لِلَّهِ",
      "repeat": 33,
-     "source": "صحيح البخاري وصحيح مسلم",
-     "meaning_en": "Praise be to Allah."
+     "source": "البخاري ومسلم",
+     "note": "ثلاثًا وثلاثين",
+     "note_en": "Thirty-three times.",
+     "meaning_en": "All praise is for Allah."
     },
     {
      "id": "s-allahuakbar",
      "type": "hadith",
      "text": "اللَّهُ أَكْبَرُ",
      "repeat": 34,
-     "source": "صحيح البخاري وصحيح مسلم",
+     "source": "البخاري ومسلم",
+     "note": "أربعًا وثلاثين",
+     "note_en": "Thirty-four times.",
      "meaning_en": "Allah is the Greatest."
-    },
-    {
-     "id": "s-khalaqta",
-     "type": "hadith",
-     "text": "اللهم خلقت نفسي وأنت توفاها، لك مماتها ومحياها، إن أحييتها فاحفظها، وإن أمتها فاغفر لها، اللهم إني أسألك العافية",
-     "repeat": 1,
-     "source": "رواه مسلم وأحمد",
-     "meaning_en": "O Allah, You created my soul and You take it; its death and life are Yours. If You keep it alive, protect it; if You take it, forgive it."
     },
     {
      "id": "s-rabbas",
      "type": "hadith",
-     "text": "اللهم رب السموات السبع ورب العرش العظيم، ربنا ورب كل شيء، فالق الحب والنوى، ومنزل التوراة والإنجيل والفرقان، أعوذ بك من شر كل شيء أنت آخذ بناصيته، اللهم أنت الأول فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء، اقض عنا الدين وأغننا من الفقر",
+     "text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ",
      "repeat": 1,
-     "source": "رواه مسلم",
-     "meaning_en": "Lord of the seven heavens and the mighty Throne, You are the First and the Last; settle our debts and free us from poverty."
+     "source": "مسلم",
+     "meaning_en": "O Allah, Lord of the seven heavens and Lord of the Magnificent Throne, our Lord and the Lord of everything, Splitter of the seed and the date stone, and Revealer of the Tawrah, the Injil, and the Furqan. I seek refuge in You from the evil of everything whose forelock You hold. O Allah, You are the First, so there is nothing before You; and You are the Last, so there is nothing after You; and You are the Manifest, so there is nothing above You; and You are the Hidden, so there is nothing below You. Settle our debt for us and enrich us from poverty."
     },
     {
      "id": "s-atamana",
      "type": "hadith",
-     "text": "الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانا، فكم ممن لا كافي له ولا مؤوي",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
      "repeat": 1,
-     "source": "رواه مسلم",
-     "meaning_en": "Praise be to Allah who fed us, gave us drink, sufficed us and sheltered us; how many have none to suffice or shelter them."
+     "source": "مسلم",
+     "meaning_en": "All praise is for Allah, Who fed us and gave us drink, and Who is sufficient for us and has sheltered us, for how many have none to suffice them or shelter them."
     },
     {
      "id": "s-alim",
      "type": "hadith",
-     "text": "اللهم عالم الغيب والشهادة، فاطر السموات والأرض، رب كل شيء ومليكه، أشهد أن لا إله إلا أنت، أعوذ بك من شر نفسي ومن شر الشيطان وشركه، وأن أقترف على نفسي سوءاً أو أجره إلى مسلم",
+     "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
      "repeat": 1,
-     "source": "رواه أبو داود",
-     "meaning_en": "Knower of the unseen and the seen, I seek refuge in You from the evil of my soul and of Satan."
+     "source": "أبو داود والترمذي",
+     "meaning_en": "O Allah, Knower of the unseen and the evident, Creator of the heavens and the earth, Lord of everything and its Sovereign, I bear witness that none has the right to be worshipped but You. I seek refuge in You from the evil of my soul, and from the evil of Satan and his shirk, and from committing wrong against my soul or bringing it upon a Muslim."
     },
     {
      "id": "s-sajdah",
@@ -709,7 +829,9 @@
       "to": 30
      },
      "repeat": 1,
-     "source": "رواه الترمذي والنسائي",
+     "source": "الترمذي والنسائي",
+     "note": "كان النبي صلى الله عليه وسلم لا ينام حتى يقرأ سورة السجدة وسورة الملك",
+     "note_en": "Recited before sleeping.",
      "meaning_en": "Surat as-Sajdah before sleeping."
     },
     {
@@ -721,16 +843,50 @@
       "to": 30
      },
      "repeat": 1,
-     "source": "رواه الترمذي والنسائي",
+     "source": "الترمذي والنسائي",
+     "note": "سورة الملك قبل النوم",
+     "note_en": "Recited before sleeping.",
      "meaning_en": "Surat al-Mulk before sleeping."
     },
     {
      "id": "s-aslamtu",
      "type": "hadith",
-     "text": "اللهم أسلمت نفسي إليك، وفوضت أمري إليك، ووجهت وجهي إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجا منك إلا إليك، آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت",
+     "text": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
      "repeat": 1,
-     "source": "رواه البخاري ومسلم",
-     "meaning_en": "The last words before sleep: I submit myself to You and entrust my affairs to You; I believe in Your Book and Your Prophet."
+     "source": "البخاري ومسلم",
+     "note": "إذا أخذت مضجعك فتوضأ وضوءك للصلاة، ثم اضطجع على شقك الأيمن، وقلها واجعلها آخر ما تقول؛ فإن مت من ليلتك مت على الفطرة",
+     "note_en": "The last words before sleeping, lying on the right side after wudu.",
+     "meaning_en": "O Allah, I submit my soul unto You, and I entrust my affair unto You, and I commit my back unto You, out of hope and fear of You. There is no refuge and no place of safety from You except with You. I believe in Your Book which You have revealed, and in Your Prophet whom You have sent."
+    },
+    {
+     "id": "s-taqallub",
+     "type": "hadith",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ الْوَاحِدُ الْقَهَّارُ، رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الْعَزِيزُ الْغَفَّارُ",
+     "repeat": 1,
+     "source": "الحاكم والنسائي في عمل اليوم والليلة",
+     "note": "إذا تقلب من جنب إلى جنب في الليل",
+     "note_en": "When turning over at night.",
+     "meaning_en": "None has the right to be worshipped but Allah, the One, the Victorious, Lord of the heavens and the earth and whatever is between them, the All-Mighty, the Oft-Forgiving."
+    },
+    {
+     "id": "s-faza",
+     "type": "hadith",
+     "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+     "repeat": 1,
+     "source": "أبو داود والترمذي",
+     "note": "عند القلق والفزع في النوم، ولمن أصابته الوحشة",
+     "note_en": "When frightened or restless in sleep.",
+     "meaning_en": "I seek refuge in the Perfect Words of Allah from His anger and His punishment, and from the evil of His slaves, and from the taunts of the devils and from their presence."
+    },
+    {
+     "id": "s-ruya",
+     "type": "hadith",
+     "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+     "repeat": 3,
+     "source": "مسلم",
+     "note": "إذا رأى رؤيا يكرهها: ينفث عن يساره ثلاثًا، ويستعيذ بالله من الشيطان ومن شر ما رأى ثلاثًا، ولا يحدث بها أحدًا، ويتحول عن جنبه، ويصلي إن شاء",
+     "note_en": "After a bad dream: blow lightly to the left three times, seek refuge, tell no one, turn over, and pray if you wish.",
+     "meaning_en": "I seek refuge in Allah from Satan the outcast."
     }
    ]
   },
@@ -744,24 +900,40 @@
      "type": "hadith",
      "text": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
      "repeat": 1,
-     "source": "صحيح البخاري",
-     "meaning_en": "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection."
+     "source": "البخاري ومسلم",
+     "meaning_en": "All praise is for Allah Who gave us life after having taken it from us and unto Him is the resurrection."
     },
     {
      "id": "w-afani",
      "type": "hadith",
-     "text": "الحمد لله الذي عافاني في جسدي، ورد علي روحي، وأذن لي بذكره",
+     "text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ",
      "repeat": 1,
-     "source": "رواه الترمذي",
-     "meaning_en": "Praise be to Allah who gave me well-being in my body, returned my soul to me and allowed me to remember Him."
+     "source": "الترمذي",
+     "meaning_en": "All praise is for Allah Who granted me well-being in my body, and returned my soul to me, and permitted me to remember Him."
     },
     {
      "id": "w-taar",
      "type": "hadith",
-     "text": "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله العلي العظيم، رب اغفر لي",
+     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، اللَّهُمَّ اغْفِرْ لِي",
      "repeat": 1,
-     "source": "رواه البخاري وابن ماجه",
-     "meaning_en": "For one who wakes in the night: then he asks forgiveness, and his supplication is answered."
+     "source": "البخاري وابن ماجه، واللفظ لابن ماجه",
+     "note": "من استيقظ من الليل فقال ذلك غفر له، فإن دعا استجيب له، فإن توضأ وصلى قبلت صلاته",
+     "note_en": "On waking in the night.",
+     "meaning_en": "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. Glory be to Allah, and all praise is for Allah, and none has the right to be worshipped but Allah, and Allah is the Greatest, and there is no power and no might except with Allah, the Most High, the Supreme. O Allah, forgive me."
+    },
+    {
+     "id": "w-imran",
+     "type": "quran",
+     "quran": {
+      "surah": 3,
+      "from": 190,
+      "to": 200
+     },
+     "repeat": 1,
+     "source": "البخاري ومسلم",
+     "note": "كان النبي صلى الله عليه وسلم يقرؤها إذا استيقظ من الليل",
+     "note_en": "Recited on waking at night.",
+     "meaning_en": "The closing verses of Al Imran (190-200), recited on waking at night."
     }
    ]
   }

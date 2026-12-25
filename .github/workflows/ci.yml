@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python3 -m unittest discover -s content/tests -v
+      - name: Adhkar and duas are built from the reviewed source (diacritics keep every letter)
+        run: python3 content/data/build_adhkar.py --check
       - name: Strings are generated from the TSV files
         run: python3 ios/Scripts/generate_strings.py ios && git diff --exit-code ios/Mihrab/Resources
       - run: python3 ios/Scripts/check_localization.py ios

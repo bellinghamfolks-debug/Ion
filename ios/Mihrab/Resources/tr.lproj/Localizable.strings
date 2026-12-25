@@ -224,6 +224,7 @@
 "diag.shareFile" = "Dosyayı paylaş";
 "diag.showReport" = "Rapor içeriğini göster";
 "diag.title" = "Tanılama ve Destek";
+"duas.adhan" = "Ezana icabet";
 "duas.debt" = "Borç ve rızık";
 "duas.distress" = "Sıkıntı ve keder anında";
 "duas.family" = "Evlilik ve çocuklar";
@@ -234,7 +235,7 @@
 "duas.hajj" = "Hac ve umre";
 "duas.home" = "Ev ve giyim";
 "duas.mosque" = "Camiye giriş ve çıkış";
-"duas.nature" = "Yağmur yağarken";
+"duas.nature" = "Rüzgâr, gök gürültüsü, yağmur ve hilal";
 "duas.prayer" = "Namaz içinde";
 "duas.protection" = "Korunma";
 "duas.purity" = "Tuvalet ve abdest";

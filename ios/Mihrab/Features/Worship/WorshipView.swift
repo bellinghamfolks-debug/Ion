@@ -234,6 +234,14 @@ struct DhikrCard: View {
     var body: some View {
         let finished = count >= item.repeatCount
         VStack(alignment: .leading, spacing: 10) {
+            if let note = item.localizedNote {
+                // When to say it, how often, or how: read first, apart from the words of the dhikr.
+                Text(verbatim: note)
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(MihrabPalette.turquoise)
+                    .multilineTextAlignment(L10n.isArabic ? .trailing : .leading)
+                    .frame(maxWidth: .infinity, alignment: L10n.isArabic ? .trailing : .leading)
+            }
             Text(arabicText)
                 .accessibilityLabel(Text(verbatim: spokenText))
                 .font(item.type == .quran ? FontRegistry.quran(scale: 0.85) : .title3)
@@ -282,8 +290,27 @@ struct DhikrCard: View {
         .accessibilityElement(children: .contain)
     }
 
+    private func verses(_ ref: QuranRef) -> [Ayah]? {
+        guard let store = model.content.quran else { return nil }
+        let found = (ref.from...ref.to).compactMap { store.ayah(surah: ref.surah, number: $0, style: model.quranTextStyle) }
+        return found.count == ref.to - ref.from + 1 ? found : nil
+    }
+
+    /// A dhikr made of said words and verses: the verses come from the verified Quran database.
+    private func composed(_ parts: [DhikrPart], spoken: Bool) -> String {
+        parts.map { part in
+            if let ref = part.quran {
+                guard let found = verses(ref) else { return L10n.t("adhkar.quranUnavailable", ref.surah, ref.from) }
+                return spoken ? found.map(\.spoken).joined(separator: " ")
+                              : "﴿" + found.map { "\($0.text) \(AyahRow.marker($0.number))" }.joined(separator: " ") + "﴾"
+            }
+            return part.text ?? ""
+        }.joined(separator: " ")
+    }
+
     /// Quranic adhkar are read from the verified Quran database, never retyped.
     private var arabicText: String {
+        if let parts = item.parts, !parts.isEmpty { return composed(parts, spoken: false) }
         if item.type == .quran, let ref = item.quran, let store = model.content.quran {
             let verses = (ref.from...ref.to).compactMap { store.ayah(surah: ref.surah, number: $0, style: model.quranTextStyle) }
             if verses.count == ref.to - ref.from + 1 {
@@ -296,6 +323,7 @@ struct DhikrCard: View {
 
     /// For VoiceOver: Quranic adhkar from the imla'i text (see `Ayah.spoken`).
     private var spokenText: String {
+        if let parts = item.parts, !parts.isEmpty { return composed(parts, spoken: true) }
         if item.type == .quran, let ref = item.quran, let store = model.content.quran {
             let verses = (ref.from...ref.to).compactMap { store.ayah(surah: ref.surah, number: $0, style: model.quranTextStyle) }
             if verses.count == ref.to - ref.from + 1 { return verses.map(\.spoken).joined(separator: " ") }

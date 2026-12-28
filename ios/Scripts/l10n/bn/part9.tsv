@@ -1,0 +1,284 @@
+ask.answer	উত্তর
+ask.example1	এই আয়াতের অর্থ কী?
+ask.example2	এটি এখানে কেন উল্লেখ করা হয়েছে?
+ask.example3	আয়াতটি কীসের দিকনির্দেশ দেয়?
+ask.footer	উত্তর কেবল দুটি নির্ভরযোগ্য আরবি তাফসির, আল-মুয়াসসার ও আল-মুখতাসার থেকে, উদ্ধৃতিসহ। বাক্য স্বয়ংক্রিয়ভাবে তৈরি, এটি ফতোয়া নয়।
+ask.notFound	এই দুই তাফসিরে প্রশ্নটির উত্তর পাওয়া যায়নি। নিচে তাফসির পড়ুন, অথবা আলেমকে জিজ্ঞেস করুন।
+ask.prompt	আয়াত সম্পর্কে আপনার প্রশ্ন লিখুন
+ask.reading	তাফসির পড়া হচ্ছে…
+ask.send	জিজ্ঞেস করুন
+ask.title	আয়াত সম্পর্কে জিজ্ঞেস করুন
+audio.untilSurahEnd	সূরা শেষ হওয়া পর্যন্ত
+common.retry	আবার চেষ্টা করুন
+common.undo	পূর্বাবস্থায় ফেরান
+day.allLogged	এ পর্যন্ত সব নামাজ লেখা হয়েছে
+day.fajrAt	ফজর %@
+day.hint	আপনার দিনের সারসংক্ষেপ পড়ে শোনায়
+day.iftarAt	ইফতার %@
+day.khatmaLeft	আজকের খতমের %ld পৃষ্ঠা বাকি
+day.next	%@ %@ পরে
+day.notLogged	এখনও লেখা হয়নি: %@
+day.title	আমার দিনের সারসংক্ষেপ
+day.tomorrow	আগামীকাল %@
+duas.eid	ঈদ
+groups.allJuz	সব পারা
+groups.claimHint	এই পারা আপনার জন্য নেয়
+groups.code	গ্রুপ কোড
+groups.create	তৈরি করুন
+groups.distribute	বাকি পারা (%ld) সদস্যদের মধ্যে ভাগ করুন
+groups.error.general	গ্রুপ হালনাগাদ করা যায়নি। একটু পরে চেষ্টা করুন।
+groups.error.name	লিংক বা ফোন নম্বর ছাড়া ছোট নাম লিখুন।
+groups.error.notFound	এই কোডে কোনো গ্রুপ নেই, অথবা শেষ হয়ে গেছে।
+groups.error.taken	অন্য কেউ আগে এই পারা নিয়েছেন। নিচে টেনে হালনাগাদ করুন।
+groups.family	পরিবার
+groups.familyName	পরিবারের নাম
+groups.free	খালি
+groups.invite	আমন্ত্রণ
+groups.inviteFamily	মিহরাব অ্যাপে আমাদের পারিবারিক গ্রুপ “%@”-এ যোগ দিন। কোড: %@
+groups.inviteKhatma	মিহরাব অ্যাপে আমাদের খতম “%@”-এ যোগ দিন। কোড: %@
+groups.join	কোড দিয়ে যোগ দিন
+groups.joinNow	যোগ দিন
+groups.juzDone	পড়া পারা: %ld
+groups.khatma	সম্মিলিত খতম
+groups.khatmaName	খতমের নাম
+groups.leave	গ্রুপ ছাড়ুন
+groups.leaveConfirm	গ্রুপ ছাড়বেন? আপনার অপঠিত পারা অন্যদের কাছে ফিরে যাবে।
+groups.me	আপনি
+groups.memberCount	সদস্য: %ld
+groups.mine	আমার গ্রুপ
+groups.myJuz	আমার পারা
+groups.newFamily	পারিবারিক গ্রুপ
+groups.newFamily.sub	যৌথ খতম, আর যিনি চান আজকের নামাজের সংখ্যাও জানাবেন
+groups.newKhatma	নতুন সম্মিলিত খতম
+groups.newKhatma.sub	ত্রিশ পারা বন্ধুদের মধ্যে ভাগ
+groups.newRound	নতুন খতম শুরু করুন
+groups.noJuz	নিচ থেকে একটি পারা বেছে নিন
+groups.openCode	গ্রুপ খুলুন
+groups.pagesToday	আজকের পৃষ্ঠা: %ld
+groups.privacy	কোনো অ্যাকাউন্ট নেই। সার্ভারে কেবল আপনার লেখা নাম ও পারা থাকে, কোড যাদের আছে তারা দেখেন। ১২০ দিন নিষ্ক্রিয় থাকলে গ্রুপ শেষ হয়।
+groups.progress	%ld / %ld পারা পড়া হয়েছে
+groups.read	পারা পড়ুন
+groups.release	পারা ফেরত দিন
+groups.remove	সদস্য সরান
+groups.removeConfirm	%@-কে গ্রুপ থেকে সরাবেন?
+groups.round	খতম নম্বর %ld
+groups.shareDay	আজকের নামাজের সংখ্যা পরিবারকে জানান
+groups.shareDay.footer	কেবল সংখ্যা ও কুরআনের পৃষ্ঠা পাঠানো হয়, কোন নামাজ বা কখন তা নয়। বন্ধ করলে সার্ভার থেকে মুছে যায়।
+groups.title	সম্মিলিত খতম ও পরিবার
+groups.yourName	সদস্যরা যে নাম দেখবেন
+guide.done	সম্পন্ন
+guide.notDone	এখনও হয়নি
+guide.progress	%ld / %ld সম্পন্ন
+guide.startOver	আবার শুরু করুন
+guide.startOver.confirm	এই নির্দেশিকার টিক মুছবেন?
+guide.tickHint	টিক দেয় বা সরায়
+hadithCheck.attribution	বর্ণনায়
+hadithCheck.check	যাচাই করুন
+hadithCheck.checking	সংকলনে খোঁজা হচ্ছে…
+hadithCheck.compare	দুটি পাঠ নিজে মিলিয়ে দেখুন; হাদিস কমবেশি হয়ে ছড়াতে পারে।
+hadithCheck.error	এখন যাচাই করা যাচ্ছে না। একটু পরে চেষ্টা করুন।
+hadithCheck.footer	পাঠটি কেবল HadeethEnc.com-এর সঙ্গে মেলানো হয়, কৃত্রিম বুদ্ধিমত্তা ছাড়া। হাদিস আরবিতে লিখুন।
+hadithCheck.grade	মান
+hadithCheck.notFound	বিশ্বকোষের %ld হাদিসের মধ্যে পাওয়া যায়নি।
+hadithCheck.notFoundMeaning	এর অর্থ দুর্বল বা জাল নয়; এই সংকলনে সব হাদিস নেই। আলেমদের জিজ্ঞেস না করে প্রচার করবেন না।
+hadithCheck.openSource	ব্যাখ্যাসহ খুলুন
+hadithCheck.prompt	হাদিসটি এখানে পেস্ট করুন
+hadithCheck.result	ফলাফল
+hadithCheck.same	বিশ্বকোষে পাওয়া গেছে
+hadithCheck.similar	এই হাদিসের কাছাকাছি
+hadithCheck.title	হাদিস যাচাই
+hajj.countHint	প্রতি চক্কর শেষে দুবার চাপুন
+hajj.countSai	সাঈ গণনাকারী
+hajj.countTawaf	তাওয়াফ গণনাকারী
+hajj.daysToArafah	আরাফার বাকি দিন: %ld
+hajj.duas	হজ ও উমরাহর দোয়া
+hajj.guides	মানাসিক
+hajj.marwa	মারওয়া
+hajj.openSaiCounter	সাঈ গণনাকারী খুলুন
+hajj.openTawafCounter	তাওয়াফ গণনাকারী খুলুন
+hajj.resetConfirm	শূন্য থেকে গণনা শুরু করবেন?
+hajj.round	চক্কর %ld, সম্পন্ন %ld
+hajj.safa	সাফা
+hajj.sai	সাঈ
+hajj.saiCounter	সাঈ গণনাকারী
+hajj.saiDone	সাঈ সম্পন্ন: সাত চক্কর
+hajj.season	যিলহজ
+hajj.seasonNow	আল্লাহ হাজিদের কবুল করুন
+hajj.tawaf	তাওয়াফ
+hajj.tawafCounter	তাওয়াফ গণনাকারী
+hajj.tawafDone	তাওয়াফ সম্পন্ন: সাত চক্কর
+hajj.title	হজ ও উমরাহ
+hajj.towardMarwa	সাফা থেকে মারওয়া
+hajj.towardSafa	মারওয়া থেকে সাফা
+hajj.voiceHint	প্রতি চক্কর শেষে “চক্কর” বলুন
+hajj.voiceOff	কণ্ঠে গণনা বন্ধ
+hajj.voiceOn	কণ্ঠে গণনা
+hajj.voiceWords	চক্কর,চক্র
+hifz.addPassage	হিফজের অংশ যোগ করুন
+hifz.due	আজকের পুনরাবৃত্তি (%ld)
+hifz.emptyBody	একটি অংশ যোগ করে শোনান; যেখানে আটকান তা দ্রুত ফিরে আসবে।
+hifz.emptyTitle	হিফজ শুরু করুন
+hifz.grade	নিজে মূল্যায়ন করুন
+hifz.grade.easy	সহজ
+hifz.grade.forgot	ভুলে গেছি
+hifz.grade.good	দৃঢ়
+hifz.grade.hard	আটকে আটকে
+hifz.how	প্রতিবার দৃঢ় হলে ব্যবধান ষাট দিন পর্যন্ত বাড়ে; ভুলে গেলে সেদিনই ফিরে আসে।
+hifz.later	পরে
+hifz.nextReview	পরবর্তী পুনরাবৃত্তি: %@
+hifz.title	হিফজ ও পুনরাবৃত্তি
+hifz.weakAyah	আয়াত %ld-এ প্রায়ই আটকান
+intent.daySummary.description	আজকের তারিখ, পরের নামাজ ও বাকি অংশ পড়ে শোনায়
+intent.logPrayer.description	অ্যাপ না খুলে নামাজ লেখে
+intent.logPrayer.title	নামাজ লিখুন
+intent.prayer	নামাজ
+khatma.continueFrom	পৃষ্ঠা %ld থেকে চালিয়ে যান
+khatma.daysLeft	বাকি দিন: %ld
+khatma.finishIn	%ld দিনে শেষ (দৈনিক %ld পৃষ্ঠা)
+khatma.fromTomorrow	আগামীকাল থেকে দৈনিক %ld পৃষ্ঠা
+khatma.moveDeadline	শেষের তারিখ বদলান
+khatma.nextPage	পরের পৃষ্ঠা: %ld
+khatma.overdue	সময় শেষ, খতম সম্পূর্ণ হয়নি। নতুন করে ভাগ করতে তারিখ বদলান।
+khatma.perPrayer	বাকি প্রতি নামাজের পর প্রায় %ld পৃষ্ঠা (নামাজ: %ld)
+khatma.progress	খতমের অগ্রগতি
+khatma.redistributed	বাদ পড়া %ld পৃষ্ঠা বাকি %ld দিনে ভাগ করা হয়েছে
+khatma.today	আজ বাকি %ld পৃষ্ঠা: %ld থেকে %ld
+khatma.todayDone	আজকের অংশ সম্পন্ন
+khatma.todayTitle	আজকের খতমের অংশ
+kids.heard	শোনা হয়েছে
+kids.listenHint	আয়াত ধরে ধরে শোনো ও বলো
+kids.notHeard	এখনও শোনা হয়নি
+kids.stars	আমার তারা
+kids.starsA11y	তোমার %ld টি তারা আছে
+kids.surahs	শোনো ও বলো
+kids.surahsHint	শিক্ষক আয়াত পড়েন, শিশুরা বলে। তাদের সঙ্গে বলো।
+kids.title	শিশুদের কোণ
+meaning.error	সেবায় পৌঁছানো যায়নি। একটু পরে চেষ্টা করুন।
+meaning.example1	অসুস্থতায় ধৈর্য
+meaning.example2	দুশ্চিন্তায় প্রশান্তি
+meaning.example3	মা-বাবার প্রতি সদাচার
+meaning.example4	আল্লাহর রহমতের প্রশস্ততা
+meaning.examples	চেষ্টা করুন
+meaning.footer	কোনো অর্থ বা আপনার অবস্থা যেকোনো ভাষায় লিখুন। আয়াত আপনার ডিভাইসের মুসহাফ থেকে দেখানো হয়।
+meaning.none	নিশ্চিতভাবে মেলে এমন আয়াত পাওয়া যায়নি। অন্য শব্দ চেষ্টা করুন।
+meaning.order	আয়াতগুলো স্বয়ংক্রিয়ভাবে বাছাই ও সাজানো, এটি তাফসির নয়। প্রসঙ্গ বুঝতে তাফসির দেখুন।
+meaning.prompt	আপনি কী খুঁজছেন?
+meaning.search	অর্থ দিয়ে খুঁজুন
+meaning.searchFor	“%@” সম্পর্কে আয়াত
+meaning.searching	অর্থে খোঁজা হচ্ছে…
+meaning.subtitle	অক্ষরে নয়, অর্থে
+meaning.title	অর্থভিত্তিক অনুসন্ধান
+misbaha.listening	শুনছি… যিকির করুন, গণনা হবে
+misbaha.voiceOff	কণ্ঠে গণনা বন্ধ
+misbaha.voiceOn	কণ্ঠে গণনা
+misbaha.voiceStopped	কণ্ঠে গণনা বন্ধ হয়েছে
+offline.meaning	এই পাতার জন্য ইন্টারনেট দরকার।
+qibla.toneGuidance	সুরে নির্দেশনা
+qibla.toneHint	কাছে এলে স্পন্দন দ্রুত হয়: কিবলা বামে হলে গম্ভীর, ডানে হলে তীক্ষ্ণ, সামনে হলে একটানা সুর।
+quick.hajj	হজ ও উমরাহ
+quick.voice	কণ্ঠ
+ramadan.eidGuide	ঈদের সুন্নত ও তাকবির
+ramadan.evenNight	জোড় রাত
+ramadan.lastThirdStarts	রাতের শেষ তৃতীয়াংশ শুরু
+ramadan.myNights	আমার দশ রাত
+ramadan.oddNight	বিজোড় রাত
+ramadan.tonight	আজ রাত
+ramadanAlarm.beforeFajr	ফজরের %ld মিনিট আগে
+ramadanAlarm.footer	এগুলো সিস্টেম অ্যালার্ম: নীরব ও ফোকাস মোডেও বাজে, কেবল রমজানে।
+ramadanAlarm.iftar	ইফতার
+ramadanAlarm.iftar.title	ইফতারের সময় হয়েছে
+ramadanAlarm.iftarToggle	ইফতারের অ্যালার্ম
+ramadanAlarm.imsak	ইমসাক
+ramadanAlarm.imsak.title	ইমসাকের সময় হয়েছে
+ramadanAlarm.imsakToggle	ইমসাকের অ্যালার্ম
+ramadanAlarm.section	রমজানের অ্যালার্ম
+ramadanAlarm.suhoor	সাহরি
+ramadanAlarm.suhoor.title	সাহরি: ফজর %ld মিনিট পরে
+ramadanAlarm.suhoorBefore	অ্যালার্মের সময়
+ramadanAlarm.suhoorToggle	সাহরির অ্যালার্ম
+recite.a11yHidden	পাঠ লুকানো, আয়াত %ld
+recite.a11yProgress	শব্দ %ld / %ld, দেখার মতো: %ld
+recite.again	আবার শোনান
+recite.fromAyah	আয়াত %ld থেকে
+recite.fromHere	এখান থেকে শোনান
+recite.goodSoFar	যেখানে থেমেছেন সে পর্যন্ত ঠিক (%ld শব্দ)
+recite.heardInstead	আয়াত %ld, এর বদলে শোনা: %@
+recite.hide	যা পড়িনি তা লুকান
+recite.leftOut	আয়াত %ld, এই শব্দ শোনা যায়নি
+recite.limits	কেবল বাদ পড়া বা বদলে যাওয়া শব্দ ধরে। হরকত বা তাজবিদ বিচার করে না, ভুলও শুনতে পারে; শিক্ষকের কাছে যাচাই করুন।
+recite.maybeMisheard	ভুলটি শোনার হতে পারে, আপনার নয়। আবার পড়ুন ও মুসহাফ দেখুন।
+recite.nothingHeard	তিলাওয়াত শোনা যায়নি। ফোন কাছে এনে আবার চেষ্টা করুন।
+recite.passage	%@, আয়াত %ld থেকে %ld
+recite.perfect	চমৎকার, সব শব্দ ঠিক (%ld)
+recite.result	ফলাফল
+recite.start	শোনানো শুরু করুন
+recite.stop	শেষ করেছি
+recite.title	মুখস্থ শোনানো
+recite.toAyah	আয়াত %ld পর্যন্ত
+recite.toReview	দেখার মতো শব্দ: %ld / %ld
+scan.again	অন্য পৃষ্ঠা
+scan.denied	আয়াত খুঁজতে মিহরাবের ক্যামেরা দরকার।
+scan.footer	ছবি আপনার ডিভাইসেই পড়া হয়, রাখা হয় না। ক্যামেরা কেবল স্থান খুঁজে দেয়; পাঠ ও তিলাওয়াত অ্যাপের মুসহাফ থেকে।
+scan.found	%@, আয়াত %ld থেকে %ld
+scan.foundOne	%@, আয়াত %ld
+scan.foundTwo	%@ আয়াত %ld থেকে %@ আয়াত %ld
+scan.fromPhoto	ছবি থেকে
+scan.hint.noText	লেখা দেখা যাচ্ছে না। ফোন পাতা থেকে একটু দূরে নিন।
+scan.hint.photo	এই ছবিতে আয়াত চেনা যায়নি। আরও স্পষ্ট ও কাছের ছবি দিন।
+scan.hint.steady	লেখা আছে কিন্তু চেনা যায়নি। ভালো আলোয় ফোন পাতার ওপর স্থির রাখুন।
+scan.listen	পৃষ্ঠাটি শুনুন
+scan.noCamera	ক্যামেরা নেই। পাতার ছবি বেছে নিন।
+scan.pointAtPage	ফোন মুসহাফের পাতার দিকে ধরুন
+scan.preview	ক্যামেরা
+scan.title	মুসহাফের পাতা চিনুন
+scan.torch	টর্চ
+scan.unsupported	আপনার সিস্টেম সংস্করণে ক্যামেরায় আরবি পড়া যায় না।
+simple.exit	পূর্ণ অ্যাপে ফিরুন
+simple.exitConfirm	সব বিভাগ ফিরে আসবে। চালিয়ে যাবেন?
+simple.footer	বড় বোতাম ও বড় অক্ষরের একটি পাতা, প্রবীণ ও যাঁরা সরলতা চান তাঁদের জন্য।
+simple.logPrayer	%@ নামাজ লিখুন
+simple.prayed	%@ পড়েছি
+simple.toggle	সরল মোড
+smart.limit	এখনকার ব্যবহারের সীমা শেষ। পরে চেষ্টা করুন।
+travel.active	আমি সফরে আছি
+travel.cardActive	কসর ও জমা, সময়সহ
+travel.chooseHome	বসবাসের স্থান বেছে নিন
+travel.combining	জমার সময়
+travel.combiningFooter	বহু আলেমের মতে এশার সময় মধ্যরাত পর্যন্ত।
+travel.early	আগে: %@ থেকে %@
+travel.footer	বাড়ি থেকে প্রায় ৮০ কিমি দূরে গেলে অ্যাপ পরামর্শ দেয়; সিদ্ধান্ত আপনার। দূরত্ব ডিভাইসেই থাকে।
+travel.home	বসবাসের স্থান
+travel.late	পরে: %@ থেকে %@
+travel.pair	%@-এর সঙ্গে %@
+travel.prayers	আজকের নামাজ
+travel.rakahs	রাকাত: %ld
+travel.setHomeHere	%@-কে আমার বসবাসের স্থান করুন
+travel.suggestOff	আপনি ফিরে এসেছেন। সফর মোড শেষ করবেন?
+travel.suggestOn	আপনি বাড়ি থেকে প্রায় %ld কিমি দূরে। সফর মোড শুরু করবেন?
+travel.title	মুসাফিরের নামাজ
+travel.turnOff	সফর শেষ
+travel.turnOn	সফর শুরু
+voice.appleService	আপনার কথা Apple-এর সেবায় লেখায় রূপান্তরিত হয়। মিহরাব শব্দ পায় না, রাখেও না।
+voice.example.adhkar	সন্ধ্যার জিকির খোলো
+voice.example.log	জোহর পড়েছি
+voice.example.qibla	কিবলা কোন দিকে?
+voice.example.summary	সারাংশ
+voice.example.surah	সূরা ১৮ শোনাও
+voice.example.time	আসর কখন?
+voice.examples	আপনি বলতে পারেন
+voice.help	নামাজের সময় জিজ্ঞেস করুন, নামাজ লিখুন, অথবা দিনের সারাংশ, সূরা, কিবলা, জিকির বা তাসবিহ চান।
+voice.logged	%@ লেখা হয়েছে। আল্লাহ কবুল করুন।
+voice.notUnderstood	বুঝতে পারিনি। “সাহায্য” বলুন।
+voice.notYet	%@-এর সময় এখনও হয়নি।
+voice.nothingToLog	আজ এখনও কোনো নামাজের সময় হয়নি।
+voice.onDevice	আপনার কথা এই ডিভাইসেই বোঝা হয়; পাঠানো বা রাখা হয় না।
+voice.problem.failed	শোনা বন্ধ হয়েছে। আবার চেষ্টা করুন।
+voice.problem.microphone	সেটিংসে মিহরাবকে মাইক্রোফোনের অনুমতি দিন।
+voice.problem.speech	সেটিংসে মিহরাবকে বাক্‌শনাক্তির অনুমতি দিন।
+voice.problem.unavailable	এই ভাষায় এখন বাক্‌শনাক্তি নেই। ইন্টারনেট লাগতে পারে।
+voice.siriHint	লক স্ক্রিন থেকে Siri-কে বলুন: “Log my prayer in Mihrab” বা “My day in Mihrab”।
+voice.start	চাপুন ও বলুন
+voice.stop	শোনা বন্ধ করুন
+voice.stopped	তিলাওয়াত থেমেছে
+voice.timePassed	%@ আজ ছিল %@, আগামীকাল %@
+voice.title	মিহরাবের সঙ্গে কথা বলুন

@@ -1,6 +1,7 @@
 import AppIntents
 import Foundation
 import PrayerKit
+import SwiftData
 
 /// Siri, Shortcuts and Spotlight actions. They read the same shared settings as the app and
 /// widgets, so answers match what the user sees on screen.
@@ -105,12 +106,70 @@ struct ContinueReadingIntent: AppIntent {
     }
 }
 
+enum LoggedPrayer: String, AppEnum {
+    case fajr, dhuhr, asr, maghrib, isha
+    static let typeDisplayRepresentation: TypeDisplayRepresentation = "intent.prayer"
+    static let caseDisplayRepresentations: [LoggedPrayer: DisplayRepresentation] = [
+        .fajr: "prayer.fajr", .dhuhr: "prayer.dhuhr", .asr: "prayer.asr", .maghrib: "prayer.maghrib", .isha: "prayer.isha"
+    ]
+}
+
+/// "Log my prayer": the prayer whose time it is, or the one named, without opening the app.
+struct LogPrayerIntent: AppIntent {
+    static let title: LocalizedStringResource = "intent.logPrayer.title"
+    static let description = IntentDescription("intent.logPrayer.description")
+    @Parameter(title: "intent.prayer") var prayer: LoggedPrayer?
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        let settings = SharedStore.shared.settings, now = Date()
+        func say(_ text: String) -> IntentDialog { IntentDialog(stringLiteral: text) }
+        guard let moment = ScheduleEngine.moment(at: now, settings: settings) else { return .result(dialog: say(L10n.t("intent.noLocation"))) }
+        let named = prayer.flatMap { Prayer(rawValue: $0.rawValue) }
+        guard let p = named ?? Prayer.obligatory.last(where: { moment.today.time(for: $0) <= now }) else {
+            return .result(dialog: say(L10n.t("voice.nothingToLog")))
+        }
+        guard moment.today.time(for: p) <= now else { return .result(dialog: say(L10n.t("voice.notYet", p.localizedName))) }
+        PrayerTracker(context: WorshipSchema.shared.mainContext, zone: moment.timeZone).set(p, on: now, status: .onTime)
+        return .result(dialog: say(L10n.t("voice.logged", p.localizedName)))
+    }
+}
+
+struct DaySummaryIntent: AppIntent {
+    static let title: LocalizedStringResource = "day.title"
+    static let description = IntentDescription("intent.daySummary.description")
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        let text = DaySummary.text(settings: SharedStore.shared.settings, now: Date(), context: WorshipSchema.shared.mainContext,
+                                   tracking: UserDefaults.standard.object(forKey: "worship.enabled") as? Bool ?? true)
+        return .result(dialog: IntentDialog(stringLiteral: text))
+    }
+}
+
+struct VoiceCommandIntent: AppIntent {
+    static let title: LocalizedStringResource = "voice.title"
+    static let openAppWhenRun = true
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        AppRouter.shared.go(.voiceCommands)
+        return .result()
+    }
+}
+
 struct MihrabShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: NextPrayerIntent(),
                     phrases: ["متى الصلاة القادمة في \(.applicationName)", "What's the next prayer in \(.applicationName)",
                               "Next prayer \(.applicationName)"],
                     shortTitle: "intent.nextPrayer.short", systemImageName: "clock")
+        AppShortcut(intent: LogPrayerIntent(),
+                    phrases: ["سجّل صلاتي في \(.applicationName)", "صليت في \(.applicationName)", "Log my prayer in \(.applicationName)"],
+                    shortTitle: "intent.logPrayer.title", systemImageName: "checkmark.circle")
+        AppShortcut(intent: DaySummaryIntent(),
+                    phrases: ["ملخص يومي في \(.applicationName)", "My day in \(.applicationName)"],
+                    shortTitle: "day.title", systemImageName: "text.bubble")
         AppShortcut(intent: TodayPrayerTimesIntent(),
                     phrases: ["مواقيت الصلاة اليوم في \(.applicationName)", "Today's prayer times in \(.applicationName)"],
                     shortTitle: "intent.todayTimes.short", systemImageName: "list.bullet")

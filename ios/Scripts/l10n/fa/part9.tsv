@@ -1,0 +1,284 @@
+ask.answer	پاسخ
+ask.example1	معنای این آیه چیست؟
+ask.example2	چرا این در اینجا آمده است؟
+ask.example3	آیه به چه چیزی راهنمایی می‌کند؟
+ask.footer	پاسخ تنها از دو تفسیر معتبر عربی، المیسر و المختصر، همراه نقل عبارت آن‌هاست. جمله‌بندی خودکار است و فتوا نیست.
+ask.notFound	پاسخ این پرسش در این دو تفسیر نیست. متن تفسیر را در پایین بخوانید یا از عالمی بپرسید.
+ask.prompt	پرسش خود درباره آیه را بنویسید
+ask.reading	در حال خواندن تفسیر…
+ask.send	بپرس
+ask.title	پرسش درباره آیه
+audio.untilSurahEnd	تا پایان سوره
+common.retry	تلاش دوباره
+common.undo	بازگرداندن
+day.allLogged	همه نمازهایی که وقتشان رسیده ثبت شده است
+day.fajrAt	فجر ساعت %@
+day.hint	خلاصه روز شما را می‌خواند
+day.iftarAt	افطار ساعت %@
+day.khatmaLeft	%ld صفحه از ختم امروز مانده است
+day.next	%@ تا %@ دیگر
+day.notLogged	هنوز ثبت نشده: %@
+day.title	خلاصه روز من
+day.tomorrow	فردا %@
+duas.eid	عید
+groups.allJuz	همه جزءها
+groups.claimHint	این جزء را برای شما برمی‌دارد
+groups.code	رمز گروه
+groups.create	ساختن
+groups.distribute	تقسیم جزءهای باقی‌مانده (%ld) میان اعضا
+groups.error.general	گروه به‌روز نشد. کمی بعد دوباره تلاش کنید.
+groups.error.name	نامی کوتاه بدون پیوند یا شماره تلفن بنویسید.
+groups.error.notFound	گروهی با این رمز نیست یا پایان یافته است.
+groups.error.taken	عضو دیگری این جزء را برداشته است. برای تازه‌سازی به پایین بکشید.
+groups.family	خانواده
+groups.familyName	نام خانواده
+groups.free	آزاد
+groups.invite	دعوت
+groups.inviteFamily	به گروه خانوادگی ما «%@» در برنامه محراب بپیوندید. رمز: %@
+groups.inviteKhatma	به ختم ما «%@» در برنامه محراب بپیوندید. رمز: %@
+groups.join	پیوستن با رمز
+groups.joinNow	بپیوند
+groups.juzDone	جزءهای خوانده‌شده: %ld
+groups.khatma	ختم گروهی
+groups.khatmaName	نام ختم
+groups.leave	ترک گروه
+groups.leaveConfirm	گروه را ترک می‌کنید؟ جزءهای نخوانده شما به دیگران بازمی‌گردد.
+groups.me	شما
+groups.memberCount	اعضا: %ld
+groups.mine	گروه‌های من
+groups.myJuz	جزءهای من
+groups.newFamily	گروه خانوادگی
+groups.newFamily.sub	ختم مشترک، و هر که خواست تعداد نمازهای امروزش را هم نشان می‌دهد
+groups.newKhatma	ختم گروهی تازه
+groups.newKhatma.sub	سی جزء میان دوستان
+groups.newRound	آغاز ختمی تازه
+groups.noJuz	از فهرست پایین جزئی برگزینید
+groups.openCode	باز کردن گروه
+groups.pagesToday	صفحه‌های امروز: %ld
+groups.privacy	بدون حساب. سرور تنها نامی که می‌نویسید و جزءهای شما را نگه می‌دارد و دارندگان رمز می‌بینند. گروه پس از ۱۲۰ روز بی‌فعالیتی پایان می‌یابد.
+groups.progress	%ld از %ld جزء خوانده شد
+groups.read	خواندن جزء
+groups.release	بازگرداندن جزء
+groups.remove	حذف عضو
+groups.removeConfirm	%@ از گروه حذف شود؟
+groups.round	ختم شماره %ld
+groups.shareDay	نمایش تعداد نمازهای امروزم به خانواده
+groups.shareDay.footer	تنها تعداد و صفحه‌های قرآن فرستاده می‌شود، نه نام و زمان نمازها. هر زمان خاموش کنید از سرور پاک می‌شود.
+groups.title	ختم گروهی و خانواده
+groups.yourName	نام شما برای اعضا
+guide.done	انجام شد
+guide.notDone	هنوز نه
+guide.progress	%ld از %ld انجام شد
+guide.startOver	شروع دوباره
+guide.startOver.confirm	علامت‌های این راهنما پاک شود؟
+guide.tickHint	علامت می‌زند یا برمی‌دارد
+hadithCheck.attribution	راوی
+hadithCheck.check	بررسی
+hadithCheck.checking	جست‌وجو در مجموعه…
+hadithCheck.compare	دو متن را خودتان مقایسه کنید؛ حدیث گاه با کم و زیاد نقل می‌شود.
+hadithCheck.error	اکنون بررسی ممکن نیست. کمی بعد تلاش کنید.
+hadithCheck.footer	متن تنها با HadeethEnc.com و بدون هوش مصنوعی مقایسه می‌شود. حدیث را به عربی بنویسید.
+hadithCheck.grade	درجه
+hadithCheck.notFound	در میان %ld حدیث دانشنامه یافت نشد.
+hadithCheck.notFoundMeaning	این به معنای ضعیف یا جعلی بودن نیست؛ دانشنامه همه احادیث را ندارد. پیش از پرسش از اهل علم منتشر نکنید.
+hadithCheck.openSource	باز کردن همراه شرح
+hadithCheck.prompt	متن حدیث را اینجا بچسبانید
+hadithCheck.result	نتیجه
+hadithCheck.same	در دانشنامه یافت شد
+hadithCheck.similar	شبیه این حدیث
+hadithCheck.title	بررسی حدیث
+hajj.countHint	در پایان هر شوط دو بار ضربه بزنید
+hajj.countSai	شمارنده سعی
+hajj.countTawaf	شمارنده طواف
+hajj.daysToArafah	روزهای مانده تا عرفه: %ld
+hajj.duas	دعاهای حج و عمره
+hajj.guides	مناسک
+hajj.marwa	مروه
+hajj.openSaiCounter	باز کردن شمارنده سعی
+hajj.openTawafCounter	باز کردن شمارنده طواف
+hajj.resetConfirm	شمارش از صفر آغاز شود؟
+hajj.round	شوط %ld، انجام‌شده %ld
+hajj.safa	صفا
+hajj.sai	سعی
+hajj.saiCounter	شمارنده سعی
+hajj.saiDone	سعی کامل شد: هفت شوط
+hajj.season	ذی‌الحجه
+hajj.seasonNow	خدا از حاجیان بپذیرد
+hajj.tawaf	طواف
+hajj.tawafCounter	شمارنده طواف
+hajj.tawafDone	طواف کامل شد: هفت شوط
+hajj.title	حج و عمره
+hajj.towardMarwa	از صفا به مروه
+hajj.towardSafa	از مروه به صفا
+hajj.voiceHint	در پایان هر شوط بگویید «شوط»
+hajj.voiceOff	توقف شمارش صوتی
+hajj.voiceOn	شمارش صوتی
+hajj.voiceWords	شوط,دور
+hifz.addPassage	افزودن بخش برای حفظ
+hifz.due	مرور امروز (%ld)
+hifz.emptyBody	بخشی بیفزایید و بخوانید؛ جایی که گیر کنید زودتر بازمی‌گردد.
+hifz.emptyTitle	حفظ را آغاز کنید
+hifz.grade	خودتان ارزیابی کنید
+hifz.grade.easy	آسان
+hifz.grade.forgot	فراموش کردم
+hifz.grade.good	استوار
+hifz.grade.hard	با لغزش
+hifz.how	با هر بار تسلط فاصله تا شصت روز بیشتر می‌شود؛ اگر فراموش کنید همان روز بازمی‌گردد.
+hifz.later	بعدتر
+hifz.nextReview	مرور بعدی: %@
+hifz.title	حفظ و مرور
+hifz.weakAyah	در آیه %ld بسیار گیر می‌کنید
+intent.daySummary.description	تاریخ امروز، نماز بعدی و باقی‌مانده ورد شما را می‌خواند
+intent.logPrayer.description	بدون باز کردن برنامه نمازتان را ثبت می‌کند
+intent.logPrayer.title	ثبت نماز
+intent.prayer	نماز
+khatma.continueFrom	ادامه از صفحه %ld
+khatma.daysLeft	روزهای مانده: %ld
+khatma.finishIn	ختم در %ld روز (روزی %ld صفحه)
+khatma.fromTomorrow	از فردا: روزی %ld صفحه
+khatma.moveDeadline	تغییر موعد پایان
+khatma.nextPage	صفحه بعدی: %ld
+khatma.overdue	زمان تمام شد و ختم کامل نشد. موعد را تغییر دهید تا باقی‌مانده تقسیم شود.
+khatma.perPrayer	حدود %ld صفحه پس از هر نماز (%ld نماز مانده)
+khatma.progress	پیشرفت ختم
+khatma.redistributed	%ld صفحه عقب‌مانده میان %ld روز باقی‌مانده پخش شد
+khatma.today	امروز %ld صفحه مانده: از %ld تا %ld
+khatma.todayDone	سهم امروز کامل شد
+khatma.todayTitle	سهم امروز ختم
+kids.heard	شنیده شد
+kids.listenHint	سوره را آیه به آیه می‌خواند تا تکرار کنی
+kids.notHeard	هنوز نشنیده‌ای
+kids.stars	ستاره‌های من
+kids.starsA11y	تو %ld ستاره داری
+kids.surahs	بشنو و تکرار کن
+kids.surahsHint	معلم آیه را می‌خواند و کودکان تکرار می‌کنند. با آن‌ها تکرار کن.
+kids.title	گوشه کودکان
+meaning.error	دسترسی به سرویس ممکن نشد. کمی بعد تلاش کنید.
+meaning.example1	شکیبایی در بیماری
+meaning.example2	آرامش هنگام نگرانی
+meaning.example3	نیکی به پدر و مادر
+meaning.example4	گستردگی رحمت خدا
+meaning.examples	امتحان کنید
+meaning.footer	معنایی یا حالی را که دارید به هر زبانی بنویسید. آیات از مصحف دستگاه شما نشان داده می‌شود.
+meaning.none	آیه‌ای که با اطمینان مرتبط باشد یافت نشد. واژه‌های دیگری را امتحان کنید.
+meaning.order	آیات به‌صورت خودکار انتخاب و مرتب شده‌اند و تفسیر نیست. برای فهم آیه در سیاقش به تفسیر رجوع کنید.
+meaning.prompt	دنبال چه هستید؟
+meaning.search	جست‌وجوی معنایی
+meaning.searchFor	آیاتی درباره «%@»
+meaning.searching	جست‌وجو در معانی…
+meaning.subtitle	بر اساس معنا، نه حروف
+meaning.title	جست‌وجوی معنایی
+misbaha.listening	در حال شنیدن… ذکر بگویید تا شمرده شود
+misbaha.voiceOff	توقف شمارش صوتی
+misbaha.voiceOn	شمارش صوتی
+misbaha.voiceStopped	شمارش صوتی متوقف شد
+offline.meaning	این صفحه به اینترنت نیاز دارد.
+qibla.toneGuidance	راهنمایی با آهنگ
+qibla.toneHint	با نزدیک شدن ضربان تندتر می‌شود: بم وقتی قبله سمت چپ است، زیر وقتی سمت راست، و آهنگ پیوسته هنگام روبه‌رو شدن.
+quick.hajj	حج و عمره
+quick.voice	فرمان صوتی
+ramadan.eidGuide	احکام، سنت‌ها و تکبیر عید
+ramadan.evenNight	شب زوج
+ramadan.lastThirdStarts	آغاز ثلث آخر شب
+ramadan.myNights	ده شب من
+ramadan.oddNight	شب فرد
+ramadan.tonight	امشب
+ramadanAlarm.beforeFajr	%ld دقیقه پیش از فجر
+ramadanAlarm.footer	این‌ها زنگ‌های سیستم‌اند: در حالت بی‌صدا و مزاحم نشوید هم زنگ می‌زنند، تنها در روزهای رمضان.
+ramadanAlarm.iftar	افطار
+ramadanAlarm.iftar.title	وقت افطار رسید
+ramadanAlarm.iftarToggle	زنگ افطار
+ramadanAlarm.imsak	امساک
+ramadanAlarm.imsak.title	وقت امساک رسید
+ramadanAlarm.imsakToggle	زنگ امساک
+ramadanAlarm.section	زنگ‌های رمضان
+ramadanAlarm.suhoor	سحری
+ramadanAlarm.suhoor.title	سحری: %ld دقیقه تا فجر
+ramadanAlarm.suhoorBefore	زمان زنگ سحری
+ramadanAlarm.suhoorToggle	زنگ سحری
+recite.a11yHidden	متن پنهان است، %ld آیه
+recite.a11yProgress	واژه %ld از %ld، نیازمند مرور: %ld
+recite.again	دوباره بخوانید
+recite.fromAyah	از آیه %ld
+recite.fromHere	از اینجا بخوانید
+recite.goodSoFar	تا جایی که ایستادید درست بود (%ld واژه)
+recite.heardInstead	آیه %ld، به‌جای آن شنیده شد: %@
+recite.hide	پنهان کردن آنچه نخوانده‌ام
+recite.leftOut	آیه %ld، این واژه شنیده نشد
+recite.limits	تنها واژه‌های جاافتاده یا جابه‌جا را می‌یابد. درباره حرکات و تجوید داوری نمی‌کند و ممکن است اشتباه بشنود؛ نزد استاد بررسی کنید.
+recite.maybeMisheard	شاید خطا از شنیدن باشد نه از شما. آن جا را دوباره بخوانید و با مصحف بسنجید.
+recite.nothingHeard	تلاوتی شنیده نشد. گوشی را نزدیک‌تر کنید و دوباره تلاش کنید.
+recite.passage	%@، آیه %ld تا %ld
+recite.perfect	آفرین، همه واژه‌ها درست بود (%ld)
+recite.result	نتیجه
+recite.start	آغاز خواندن از حفظ
+recite.stop	تمام کردم
+recite.title	خواندن از حفظ
+recite.toAyah	تا آیه %ld
+recite.toReview	واژه‌های نیازمند مرور: %ld از %ld
+scan.again	صفحه‌ای دیگر
+scan.denied	محراب برای یافتن آیات به دوربین نیاز دارد.
+scan.footer	تصویر روی دستگاه شما خوانده و ذخیره نمی‌شود. دوربین تنها جا را می‌یابد؛ متن و تلاوت از مصحف برنامه است.
+scan.found	%@، آیات %ld تا %ld
+scan.foundOne	%@، آیه %ld
+scan.foundTwo	از %@ آیه %ld تا %@ آیه %ld
+scan.fromPhoto	از عکس
+scan.hint.noText	نوشته‌ای دیده نمی‌شود. گوشی را کمی از صفحه دور کنید.
+scan.hint.photo	در این عکس آیه‌ای شناخته نشد. عکسی روشن‌تر و نزدیک‌تر بیاورید.
+scan.hint.steady	نوشته هست اما شناخته نشد. گوشی را در نور کافی بالای صفحه ثابت نگه دارید.
+scan.listen	شنیدن صفحه
+scan.noCamera	دوربینی در دسترس نیست. عکسی از صفحه انتخاب کنید.
+scan.pointAtPage	گوشی را رو به صفحه مصحف بگیرید
+scan.preview	دوربین
+scan.title	شناسایی صفحه مصحف
+scan.torch	چراغ
+scan.unsupported	خواندن عربی با دوربین در نسخه سیستم شما در دسترس نیست.
+simple.exit	بازگشت به حالت کامل
+simple.exitConfirm	همه بخش‌ها بازمی‌گردد. ادامه می‌دهید؟
+simple.footer	یک صفحه با دکمه‌ها و نوشته درشت، برای سالمندان و هر که سادگی می‌خواهد.
+simple.logPrayer	ثبت کن که %@ را خواندم
+simple.prayed	%@ را خواندم
+simple.toggle	حالت ساده
+smart.limit	فعلاً به سقف استفاده رسیده‌اید. بعداً تلاش کنید.
+travel.active	در سفر هستم
+travel.cardActive	قصر و جمع و وقت‌هایشان
+travel.chooseHome	انتخاب محل سکونت
+travel.combining	وقت‌های جمع
+travel.combiningFooter	نزد بسیاری از عالمان وقت عشا تا نیمه شب است.
+travel.early	جمع تقدیم: از %@ تا %@
+travel.footer	برنامه در حدود ۸۰ کیلومتری از محل سکونت پیشنهاد می‌دهد؛ تصمیم با شماست. مسافت روی دستگاه می‌ماند.
+travel.home	محل سکونت
+travel.late	جمع تأخیر: از %@ تا %@
+travel.pair	%@ با %@
+travel.prayers	نمازهای امروز
+travel.rakahs	رکعت: %ld
+travel.setHomeHere	%@ محل سکونت من باشد
+travel.suggestOff	به محل سکونت بازگشتید. حالت سفر پایان یابد؟
+travel.suggestOn	حدود %ld کیلومتر از محل سکونت دورید. حالت سفر آغاز شود؟
+travel.title	نماز مسافر
+travel.turnOff	پایان سفر
+travel.turnOn	آغاز سفر
+voice.appleService	گفتار شما با سرویس تشخیص Apple به متن تبدیل می‌شود. محراب صدا را دریافت یا ذخیره نمی‌کند.
+voice.example.adhkar	اذکار شام را باز کن
+voice.example.log	ظهر را ثبت کن
+voice.example.qibla	قبله کجاست؟
+voice.example.summary	خلاصه روز
+voice.example.surah	سوره الکهف را پخش کن
+voice.example.time	عصر کی است؟
+voice.examples	می‌توانید بگویید
+voice.help	وقت نماز را بپرسید، نماز را ثبت کنید، یا خلاصه روز، سوره، قبله، اذکار یا تسبیح را بخواهید.
+voice.logged	نماز %@ ثبت شد. خدا بپذیرد.
+voice.notUnderstood	متوجه نشدم. بگویید «راهنما».
+voice.notYet	وقت %@ هنوز نرسیده است.
+voice.nothingToLog	امروز هنوز وقت نمازی نرسیده است.
+voice.onDevice	گفتار شما روی همین دستگاه فهمیده می‌شود؛ نه فرستاده و نه ذخیره می‌شود.
+voice.problem.failed	شنیدن متوقف شد. دوباره تلاش کنید.
+voice.problem.microphone	در تنظیمات به محراب اجازه استفاده از میکروفون بدهید.
+voice.problem.speech	در تنظیمات تشخیص گفتار را برای محراب مجاز کنید.
+voice.problem.unavailable	تشخیص گفتار اکنون برای این زبان در دسترس نیست. شاید اینترنت لازم باشد.
+voice.siriHint	از صفحه قفل به Siri بگویید: «Log my prayer in Mihrab» یا «My day in Mihrab».
+voice.start	فشار دهید و صحبت کنید
+voice.stop	توقف شنیدن
+voice.stopped	تلاوت متوقف شد
+voice.timePassed	%@ امروز ساعت %@ بود و فردا ساعت %@ است
+voice.title	با محراب صحبت کنید

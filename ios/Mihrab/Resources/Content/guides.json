@@ -1,0 +1,2318 @@
+{
+ "version": 1,
+ "reviewStatus": "pending",
+ "guides": [
+  {
+   "id": "umrah",
+   "symbol": "building.columns",
+   "checklist": "once",
+   "title": {
+    "ar": "العمرة خطوة بخطوة",
+    "en": "Umrah step by step",
+    "ur": "عمرہ قدم بہ قدم",
+    "id": "Umrah langkah demi langkah",
+    "tr": "Adım adım umre",
+    "bn": "ধাপে ধাপে উমরাহ",
+    "fa": "عمره گام‌به‌گام"
+   },
+   "intro": {
+    "ar": "علّم كل خطوة بعد إتمامها، ويفتح لك العدّاد في الطواف والسعي.",
+    "en": "Tick each step as you finish it; the counter opens for tawaf and sa‘i.",
+    "ur": "ہر مرحلہ مکمل کرکے نشان لگائیں؛ طواف اور سعی کے لیے شمار کنندہ موجود ہے۔",
+    "id": "Centang setiap langkah setelah selesai; penghitung tersedia untuk tawaf dan sa‘i.",
+    "tr": "Her adımı bitirince işaretleyin; tavaf ve sa‘y için sayaç açılır.",
+    "bn": "প্রতিটি ধাপ শেষে টিক দিন; তাওয়াফ ও সাঈর জন্য গণনাকারী আছে।",
+    "fa": "هر مرحله را پس از انجام علامت بزنید؛ برای طواف و سعی شمارنده هست."
+   },
+   "notice": {
+    "ar": "هذا دليل عملي مختصر، وتختلف المذاهب في بعض التفاصيل. اسأل عالمًا أو مرشد الحملة فيما يشكل عليك.",
+    "en": "A short practical guide. The schools differ on some details; ask a scholar or your group’s guide about anything unclear.",
+    "ur": "یہ مختصر عملی رہنما ہے، بعض تفصیلات میں مسالک کا اختلاف ہے۔ جو بات واضح نہ ہو کسی عالم یا گروپ کے رہنما سے پوچھیں۔",
+    "id": "Panduan praktis singkat. Mazhab berbeda dalam sebagian rincian; tanyakan kepada ulama atau pembimbing rombongan bila ada yang belum jelas.",
+    "tr": "Kısa ve pratik bir rehberdir. Mezhepler bazı ayrıntılarda farklıdır; açık olmayan konuları bir âlime veya kafile görevlisine sorun.",
+    "bn": "এটি সংক্ষিপ্ত ব্যবহারিক নির্দেশিকা। কিছু খুঁটিনাটিতে মাযহাবভেদে পার্থক্য আছে; অস্পষ্ট বিষয়ে আলেম বা কাফেলার গাইডকে জিজ্ঞেস করুন।",
+    "fa": "این راهنمایی کوتاه و عملی است و مذاهب در برخی جزئیات اختلاف دارند. درباره آنچه روشن نیست از عالم یا راهنمای کاروان بپرسید."
+   },
+   "sections": [
+    {
+     "id": "ihram",
+     "title": {
+      "ar": "الإحرام",
+      "en": "Ihram",
+      "ur": "احرام",
+      "id": "Ihram",
+      "tr": "İhram",
+      "bn": "ইহরাম",
+      "fa": "احرام"
+     },
+     "items": [
+      {
+       "id": "prepare",
+       "title": {
+        "ar": "الاغتسال والتنظف، ولبس الإحرام",
+        "en": "Wash, and put on the ihram garments",
+        "ur": "غسل اور صفائی، پھر احرام پہننا",
+        "id": "Mandi, bersih-bersih, lalu mengenakan pakaian ihram",
+        "tr": "Gusül, temizlik ve ihram giymek",
+        "bn": "গোসল ও পরিচ্ছন্নতা, তারপর ইহরাম পরা",
+        "fa": "غسل و نظافت و پوشیدن احرام"
+       },
+       "body": {
+        "ar": "للرجل إزار ورداء، وتلبس المرأة ما شاءت من الثياب الساترة.",
+        "en": "Two unstitched sheets for men; women wear any modest clothing.",
+        "ur": "مرد کے لیے دو چادریں، عورت جو باپردہ لباس چاہے پہنے۔",
+        "id": "Dua lembar kain bagi pria; wanita memakai pakaian apa pun yang menutup aurat.",
+        "tr": "Erkek iki parça dikişsiz örtü; kadın istediği örtülü elbiseyi giyer.",
+        "bn": "পুরুষের জন্য দুটি সেলাইবিহীন কাপড়; নারী যেকোনো শালীন পোশাক পরেন।",
+        "fa": "مرد دو پارچه نادوخته، و زن هر لباس پوشیده‌ای که بخواهد."
+       }
+      },
+      {
+       "id": "intention",
+       "title": {
+        "ar": "نية العمرة من الميقات، ثم التلبية",
+        "en": "Intend umrah at the miqat, then say the talbiyah",
+        "ur": "میقات سے عمرہ کی نیت، پھر تلبیہ",
+        "id": "Berniat umrah dari miqat, lalu bertalbiyah",
+        "tr": "Mîkatta umreye niyet, sonra telbiye",
+        "bn": "মিকাত থেকে উমরাহর নিয়ত, তারপর তালবিয়া",
+        "fa": "نیت عمره از میقات و سپس تلبیه"
+       },
+       "body": {
+        "ar": "لا يجوز تجاوز الميقات لمن أراد العمرة بلا إحرام. وفي الطائرة يُحرم عند محاذاته.",
+        "en": "Do not pass the miqat without ihram if you intend umrah. On a plane, enter ihram when level with it.",
+        "ur": "عمرہ کا ارادہ ہو تو احرام کے بغیر میقات سے آگے نہ جائیں۔ جہاز میں اس کے برابر آنے پر احرام باندھیں۔",
+        "id": "Jangan melewati miqat tanpa ihram bila berniat umrah. Di pesawat, berihramlah saat sejajar dengannya.",
+        "tr": "Umreye niyetli kişi mîkatı ihramsız geçmez. Uçakta mîkat hizasında ihrama girilir.",
+        "bn": "উমরাহর ইচ্ছা থাকলে ইহরাম ছাড়া মিকাত অতিক্রম করবেন না। বিমানে মিকাত বরাবর এলে ইহরাম বাঁধুন।",
+        "fa": "کسی که قصد عمره دارد نباید بدون احرام از میقات بگذرد. در هواپیما هنگام محاذات آن احرام ببندید."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "duas": [
+        "h-116-1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tawaf",
+     "title": {
+      "ar": "الطواف",
+      "en": "Tawaf",
+      "ur": "طواف",
+      "id": "Tawaf",
+      "tr": "Tavaf",
+      "bn": "তাওয়াফ",
+      "fa": "طواف"
+     },
+     "items": [
+      {
+       "id": "enter",
+       "title": {
+        "ar": "دخول المسجد الحرام بالرجل اليمنى مع الدعاء",
+        "en": "Enter the Sacred Mosque right foot first, with the dua",
+        "ur": "دایاں پاؤں پہلے رکھ کر دعا کے ساتھ مسجد حرام میں داخل ہونا",
+        "id": "Masuk Masjidil Haram dengan kaki kanan sambil berdoa",
+        "tr": "Mescid-i Harâm’a sağ ayakla ve dua ile girmek",
+        "bn": "ডান পা আগে দিয়ে দোয়াসহ মসজিদুল হারামে প্রবেশ",
+        "fa": "ورود به مسجدالحرام با پای راست و دعا"
+       },
+       "duas": [
+        "d-enter"
+       ]
+      },
+      {
+       "id": "tawaf",
+       "title": {
+        "ar": "سبعة أشواط تبدأ من الحجر الأسود",
+        "en": "Seven rounds, starting at the Black Stone",
+        "ur": "حجر اسود سے شروع کرکے سات چکر",
+        "id": "Tujuh putaran dimulai dari Hajar Aswad",
+        "tr": "Hacerülesved’den başlayarak yedi şavt",
+        "bn": "হাজরে আসওয়াদ থেকে শুরু করে সাত চক্কর",
+        "fa": "هفت شوط از حجرالاسود"
+       },
+       "body": {
+        "ar": "تكون الكعبة عن يسارك، على طهارة. تكبر كلما حاذيت الحجر الأسود، وتدعو بما شئت.",
+        "en": "Keep the Ka‘bah on your left, in a state of purity. Say takbir each time you pass the Black Stone and supplicate as you wish.",
+        "ur": "کعبہ بائیں طرف ہو اور باوضو ہوں۔ ہر بار حجر اسود کے سامنے تکبیر کہیں اور جو چاہیں دعا کریں۔",
+        "id": "Ka‘bah di sebelah kiri, dalam keadaan suci. Bertakbir setiap melewati Hajar Aswad dan berdoa sesuka hati.",
+        "tr": "Kâbe solda, abdestli olarak. Her Hacerülesved hizasında tekbir getirin ve dilediğiniz duayı yapın.",
+        "bn": "কাবা বাম পাশে রেখে, পবিত্র অবস্থায়। প্রতিবার হাজরে আসওয়াদ বরাবর তাকবির বলুন ও ইচ্ছামতো দোয়া করুন।",
+        "fa": "کعبه در سمت چپ و با طهارت. هر بار مقابل حجرالاسود تکبیر بگویید و هر دعایی خواستید بخوانید."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "duas": [
+        "h-117-1",
+        "h-118-1"
+       ],
+       "counter": "tawaf"
+      },
+      {
+       "id": "maqam",
+       "title": {
+        "ar": "ركعتان خلف مقام إبراهيم",
+        "en": "Two rak‘ahs behind Maqam Ibrahim",
+        "ur": "مقام ابراہیم کے پیچھے دو رکعت",
+        "id": "Dua rakaat di belakang Maqam Ibrahim",
+        "tr": "Makām-ı İbrâhim arkasında iki rekât",
+        "bn": "মাকামে ইবরাহিমের পেছনে দুই রাকাত",
+        "fa": "دو رکعت پشت مقام ابراهیم"
+       },
+       "body": {
+        "ar": "إن شق عليك الزحام ففي أي موضع من المسجد.",
+        "en": "If it is crowded, anywhere in the mosque.",
+        "ur": "بھیڑ ہو تو مسجد میں کہیں بھی۔",
+        "id": "Bila ramai, di mana saja di dalam masjid.",
+        "tr": "Kalabalıksa mescidin herhangi bir yerinde.",
+        "bn": "ভিড় হলে মসজিদের যেকোনো স্থানে।",
+        "fa": "اگر شلوغ بود در هر جای مسجد."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       },
+       "quran": {
+        "surah": 2,
+        "from": 125,
+        "to": 125
+       }
+      }
+     ]
+    },
+    {
+     "id": "sai",
+     "title": {
+      "ar": "السعي",
+      "en": "Sa‘i",
+      "ur": "سعی",
+      "id": "Sa‘i",
+      "tr": "Sa‘y",
+      "bn": "সাঈ",
+      "fa": "سعی"
+     },
+     "items": [
+      {
+       "id": "sai",
+       "title": {
+        "ar": "سبعة أشواط تبدأ بالصفا وتنتهي بالمروة",
+        "en": "Seven passes from Safa, ending at Marwah",
+        "ur": "صفا سے شروع اور مروہ پر ختم، سات چکر",
+        "id": "Tujuh kali dari Shafa dan berakhir di Marwah",
+        "tr": "Safâ’dan başlayıp Merve’de biten yedi şavt",
+        "bn": "সাফা থেকে শুরু করে মারওয়ায় শেষ, সাত চক্কর",
+        "fa": "هفت شوط از صفا تا پایان در مروه"
+       },
+       "body": {
+        "ar": "الذهاب شوط والرجوع شوط. ويسرع الرجل بين العلمين الأخضرين.",
+        "en": "Going is one pass and returning another. Men hurry between the two green markers.",
+        "ur": "جانا ایک چکر اور واپسی دوسرا۔ مرد دو سبز نشانوں کے درمیان تیز چلیں۔",
+        "id": "Pergi satu kali dan kembali satu kali. Pria mempercepat langkah di antara dua tanda hijau.",
+        "tr": "Gidiş bir, dönüş bir şavttır. Erkekler iki yeşil işaret arasında hızlanır.",
+        "bn": "যাওয়া এক চক্কর, ফেরা আরেক চক্কর। পুরুষেরা দুই সবুজ চিহ্নের মাঝে দ্রুত হাঁটেন।",
+        "fa": "رفتن یک شوط و برگشتن شوطی دیگر است. مردان میان دو نشانه سبز تندتر می‌روند."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       },
+       "duas": [
+        "h-119-1"
+       ],
+       "counter": "sai"
+      }
+     ]
+    },
+    {
+     "id": "release",
+     "title": {
+      "ar": "التحلل",
+      "en": "Leaving ihram",
+      "ur": "احرام کھولنا",
+      "id": "Tahallul",
+      "tr": "İhramdan çıkış",
+      "bn": "ইহরাম থেকে মুক্তি",
+      "fa": "خروج از احرام"
+     },
+     "items": [
+      {
+       "id": "shave",
+       "title": {
+        "ar": "حلق الرأس أو تقصيره",
+        "en": "Shave the head or shorten the hair",
+        "ur": "سر منڈوانا یا بال کتروانا",
+        "id": "Mencukur atau memendekkan rambut",
+        "tr": "Saçı tıraş etmek veya kısaltmak",
+        "bn": "মাথা মুণ্ডানো বা চুল ছোট করা",
+        "fa": "تراشیدن یا کوتاه کردن مو"
+       },
+       "body": {
+        "ar": "الحلق أفضل للرجل، وتأخذ المرأة من شعرها قدر أنملة. وبه تتم العمرة.",
+        "en": "Shaving is better for men; women trim a fingertip’s length. Umrah is then complete.",
+        "ur": "مرد کے لیے منڈوانا افضل ہے، عورت انگلی کے پور برابر بال کاٹے۔ یوں عمرہ مکمل ہوا۔",
+        "id": "Mencukur lebih utama bagi pria; wanita memotong seujung jari. Umrah pun selesai.",
+        "tr": "Erkek için tıraş daha faziletlidir; kadın parmak ucu kadar keser. Umre böylece tamamlanır.",
+        "bn": "পুরুষের জন্য মুণ্ডানো উত্তম; নারী আঙুলের ডগা পরিমাণ কাটবেন। এতে উমরাহ সম্পন্ন।",
+        "fa": "برای مرد تراشیدن بهتر است و زن به اندازه سر انگشت کوتاه می‌کند. عمره کامل شد."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      }
+     ]
+    },
+    {
+     "id": "prohibitions",
+     "title": {
+      "ar": "محظورات الإحرام",
+      "en": "Not allowed in ihram",
+      "ur": "احرام کی ممنوعات",
+      "id": "Larangan ihram",
+      "tr": "İhram yasakları",
+      "bn": "ইহরামে নিষিদ্ধ",
+      "fa": "محرمات احرام"
+     },
+     "items": [
+      {
+       "id": "hair",
+       "title": {
+        "ar": "قص الشعر والأظافر والطيب",
+        "en": "Cutting hair or nails, and perfume",
+        "ur": "بال یا ناخن کاٹنا اور خوشبو لگانا",
+        "id": "Memotong rambut atau kuku, dan memakai wewangian",
+        "tr": "Saç ve tırnak kesmek, koku sürmek",
+        "bn": "চুল বা নখ কাটা ও সুগন্ধি ব্যবহার",
+        "fa": "کوتاه کردن مو و ناخن و استفاده از عطر"
+       }
+      },
+      {
+       "id": "clothes",
+       "title": {
+        "ar": "للرجل: المخيط وتغطية الرأس. للمرأة: النقاب والقفازان",
+        "en": "Men: fitted clothes and covering the head. Women: the face veil and gloves",
+        "ur": "مرد: سلے ہوئے کپڑے اور سر ڈھانپنا۔ عورت: نقاب اور دستانے",
+        "id": "Pria: pakaian berjahit dan menutup kepala. Wanita: cadar dan sarung tangan",
+        "tr": "Erkek: dikişli elbise ve başı örtmek. Kadın: peçe ve eldiven",
+        "bn": "পুরুষ: সেলাই করা পোশাক ও মাথা ঢাকা। নারী: নিকাব ও দস্তানা",
+        "fa": "مرد: لباس دوخته و پوشاندن سر. زن: نقاب و دستکش"
+       }
+      },
+      {
+       "id": "marriage",
+       "title": {
+        "ar": "عقد النكاح والجماع ومقدماته",
+        "en": "Marriage contracts, intimacy and what leads to it",
+        "ur": "نکاح، ازدواجی تعلق اور اس کے مقدمات",
+        "id": "Akad nikah, hubungan suami istri dan pendahuluannya",
+        "tr": "Nikâh akdi, cinsel ilişki ve ona götürenler",
+        "bn": "বিবাহের আকদ, সহবাস ও তার পূর্ববর্তী কাজ",
+        "fa": "عقد نکاح، نزدیکی و مقدمات آن"
+       }
+      },
+      {
+       "id": "hunting",
+       "title": {
+        "ar": "صيد البر",
+        "en": "Hunting land animals",
+        "ur": "خشکی کا شکار",
+        "id": "Berburu hewan darat",
+        "tr": "Kara avı",
+        "bn": "স্থলচর প্রাণী শিকার",
+        "fa": "شکار حیوان خشکی"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hajj",
+   "symbol": "tent",
+   "checklist": "once",
+   "title": {
+    "ar": "الحج يومًا بيوم",
+    "en": "Hajj day by day",
+    "ur": "حج دن بہ دن",
+    "id": "Haji hari demi hari",
+    "tr": "Gün gün hac",
+    "bn": "দিন ধরে ধরে হজ",
+    "fa": "حج روز به روز"
+   },
+   "intro": {
+    "ar": "على صفة التمتع: عمرة أولًا، ثم الحج. من أفرد أو قرن فليتبع مرشد حملته.",
+    "en": "For hajj at-tamattu‘: umrah first, then hajj. If you do ifrad or qiran, follow your group’s guide.",
+    "ur": "حج تمتع کے مطابق: پہلے عمرہ پھر حج۔ افراد یا قران والے اپنے رہنما کی پیروی کریں۔",
+    "id": "Untuk haji tamattu‘: umrah dahulu, lalu haji. Bila ifrad atau qiran, ikuti pembimbing rombongan.",
+    "tr": "Temettu‘ haccına göre: önce umre, sonra hac. İfrad veya kıran yapan, kafile görevlisine uysun.",
+    "bn": "তামাত্তু হজ অনুযায়ী: আগে উমরাহ, পরে হজ। ইফরাদ বা কিরান হলে কাফেলার গাইডকে অনুসরণ করুন।",
+    "fa": "بر اساس حج تمتع: نخست عمره، سپس حج. در افراد یا قران از راهنمای کاروان پیروی کنید."
+   },
+   "notice": {
+    "ar": "هذا دليل عملي مختصر، وتختلف المذاهب في بعض التفاصيل. اسأل عالمًا أو مرشد الحملة فيما يشكل عليك.",
+    "en": "A short practical guide. The schools differ on some details; ask a scholar or your group’s guide about anything unclear.",
+    "ur": "یہ مختصر عملی رہنما ہے، بعض تفصیلات میں مسالک کا اختلاف ہے۔ جو بات واضح نہ ہو کسی عالم یا گروپ کے رہنما سے پوچھیں۔",
+    "id": "Panduan praktis singkat. Mazhab berbeda dalam sebagian rincian; tanyakan kepada ulama atau pembimbing rombongan bila ada yang belum jelas.",
+    "tr": "Kısa ve pratik bir rehberdir. Mezhepler bazı ayrıntılarda farklıdır; açık olmayan konuları bir âlime veya kafile görevlisine sorun.",
+    "bn": "এটি সংক্ষিপ্ত ব্যবহারিক নির্দেশিকা। কিছু খুঁটিনাটিতে মাযহাবভেদে পার্থক্য আছে; অস্পষ্ট বিষয়ে আলেম বা কাফেলার গাইডকে জিজ্ঞেস করুন।",
+    "fa": "این راهنمایی کوتاه و عملی است و مذاهب در برخی جزئیات اختلاف دارند. درباره آنچه روشن نیست از عالم یا راهنمای کاروان بپرسید."
+   },
+   "sections": [
+    {
+     "id": "day8",
+     "title": {
+      "ar": "الثامن: يوم التروية",
+      "en": "8th: Day of Tarwiyah",
+      "ur": "آٹھ: یوم ترویہ",
+      "id": "Tanggal 8: Hari Tarwiyah",
+      "tr": "8. gün: Terviye",
+      "bn": "৮ তারিখ: তারবিয়ার দিন",
+      "fa": "روز هشتم: ترویه"
+     },
+     "items": [
+      {
+       "id": "ihram",
+       "title": {
+        "ar": "الإحرام بالحج ضحى من مكانك والتلبية",
+        "en": "Enter ihram for hajj where you are staying, with the talbiyah",
+        "ur": "اپنی قیام گاہ سے حج کا احرام اور تلبیہ",
+        "id": "Berihram haji dari tempat tinggal dan bertalbiyah",
+        "tr": "Kaldığınız yerden hac ihramına girmek ve telbiye",
+        "bn": "অবস্থানস্থল থেকে হজের ইহরাম ও তালবিয়া",
+        "fa": "احرام حج از محل اقامت و تلبیه"
+       },
+       "duas": [
+        "h-116-1"
+       ]
+      },
+      {
+       "id": "mina",
+       "title": {
+        "ar": "المبيت بمنى",
+        "en": "Stay the night in Mina",
+        "ur": "منیٰ میں رات گزارنا",
+        "id": "Bermalam di Mina",
+        "tr": "Mina’da gecelemek",
+        "bn": "মিনায় রাত্রিযাপন",
+        "fa": "شب‌مانی در منا"
+       },
+       "body": {
+        "ar": "تصلى الظهر والعصر والعشاء ركعتين، كل صلاة في وقتها بلا جمع.",
+        "en": "Dhuhr, ‘Asr and ‘Isha are two rak‘ahs, each in its own time, not combined.",
+        "ur": "ظہر، عصر اور عشاء دو دو رکعت، ہر نماز اپنے وقت پر، جمع کیے بغیر۔",
+        "id": "Zuhur, Asar dan Isya dua rakaat, masing-masing pada waktunya tanpa dijamak.",
+        "tr": "Öğle, ikindi ve yatsı ikişer rekât, her biri vaktinde, cem edilmeden.",
+        "bn": "যোহর, আসর ও এশা দুই রাকাত করে, প্রত্যেকটি নিজ সময়ে, একত্র না করে।",
+        "fa": "ظهر، عصر و عشا دو رکعت، هر کدام در وقت خود و بدون جمع."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      }
+     ]
+    },
+    {
+     "id": "day9",
+     "title": {
+      "ar": "التاسع: يوم عرفة",
+      "en": "9th: Day of Arafah",
+      "ur": "نو: یوم عرفہ",
+      "id": "Tanggal 9: Hari Arafah",
+      "tr": "9. gün: Arefe",
+      "bn": "৯ তারিখ: আরাফার দিন",
+      "fa": "روز نهم: عرفه"
+     },
+     "items": [
+      {
+       "id": "go",
+       "title": {
+        "ar": "التوجه إلى عرفة بعد طلوع الشمس",
+        "en": "Go to Arafah after sunrise",
+        "ur": "طلوع آفتاب کے بعد عرفات جانا",
+        "id": "Berangkat ke Arafah setelah matahari terbit",
+        "tr": "Güneş doğduktan sonra Arafat’a gitmek",
+        "bn": "সূর্যোদয়ের পর আরাফায় যাওয়া",
+        "fa": "رفتن به عرفه پس از طلوع آفتاب"
+       },
+       "body": {
+        "ar": "تأكد أنك داخل حدود عرفة. تصلى الظهر والعصر جمعًا وقصرًا في وقت الظهر.",
+        "en": "Make sure you are inside its limits. Dhuhr and ‘Asr are shortened and combined at Dhuhr time.",
+        "ur": "یقین کریں کہ آپ حدودِ عرفات کے اندر ہیں۔ ظہر و عصر ظہر کے وقت جمع اور قصر ہوں گی۔",
+        "id": "Pastikan berada di dalam batas Arafah. Zuhur dan Asar dijamak qashar pada waktu Zuhur.",
+        "tr": "Arafat sınırları içinde olduğunuzdan emin olun. Öğle ve ikindi, öğle vaktinde cem ve kasr ile kılınır.",
+        "bn": "আরাফার সীমার ভেতরে আছেন কি না নিশ্চিত হোন। যোহর ও আসর যোহরের সময়ে কসর ও একত্রে পড়া হয়।",
+        "fa": "مطمئن شوید داخل محدوده عرفه هستید. ظهر و عصر در وقت ظهر جمع و قصر خوانده می‌شود."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "dua",
+       "title": {
+        "ar": "الدعاء والذكر إلى غروب الشمس",
+        "en": "Dua and dhikr until sunset",
+        "ur": "غروب آفتاب تک دعا اور ذکر",
+        "id": "Berdoa dan berzikir hingga matahari terbenam",
+        "tr": "Güneş batana kadar dua ve zikir",
+        "bn": "সূর্যাস্ত পর্যন্ত দোয়া ও যিকির",
+        "fa": "دعا و ذکر تا غروب آفتاب"
+       },
+       "body": {
+        "ar": "الوقوف بعرفة ركن الحج الأعظم؛ من فاته فاته الحج.",
+        "en": "Standing at Arafah is the greatest pillar of hajj; whoever misses it has missed hajj.",
+        "ur": "وقوفِ عرفہ حج کا سب سے بڑا رکن ہے؛ جس سے رہ گیا اس کا حج رہ گیا۔",
+        "id": "Wukuf di Arafah adalah rukun haji terbesar; siapa melewatkannya, hajinya tidak sah.",
+        "tr": "Arafat vakfesi haccın en büyük rüknüdür; kaçıran haccı kaçırmış olur.",
+        "bn": "আরাফায় অবস্থান হজের প্রধান রুকন; যে তা হারাল সে হজ হারাল।",
+        "fa": "وقوف در عرفه بزرگ‌ترین رکن حج است؛ هر که از دست دهد حج را از دست داده."
+       },
+       "source": {
+        "ar": "رواه أبو داود والترمذي",
+        "en": "Abu Dawud and at-Tirmidhi",
+        "ur": "ابو داود و ترمذی",
+        "id": "HR. Abu Dawud dan at-Tirmidzi",
+        "tr": "Ebû Dâvûd ve Tirmizî",
+        "bn": "আবু দাউদ ও তিরমিযি",
+        "fa": "ابوداود و ترمذی"
+       },
+       "duas": [
+        "h-120-1"
+       ]
+      },
+      {
+       "id": "muzdalifah",
+       "title": {
+        "ar": "المبيت بمزدلفة",
+        "en": "Stay the night in Muzdalifah",
+        "ur": "مزدلفہ میں رات گزارنا",
+        "id": "Bermalam di Muzdalifah",
+        "tr": "Müzdelife’de gecelemek",
+        "bn": "মুযদালিফায় রাত্রিযাপন",
+        "fa": "شب‌مانی در مزدلفه"
+       },
+       "body": {
+        "ar": "بعد الغروب بسكينة. تصلى المغرب والعشاء جمعًا مع قصر العشاء، ثم الفجر في أول وقتها.",
+        "en": "After sunset, calmly. Maghrib and ‘Isha are combined, ‘Isha shortened; then Fajr at its earliest time.",
+        "ur": "غروب کے بعد سکون سے۔ مغرب و عشاء جمع، عشاء قصر؛ پھر فجر اول وقت میں۔",
+        "id": "Setelah terbenam, dengan tenang. Magrib dan Isya dijamak, Isya diqashar; lalu Subuh di awal waktu.",
+        "tr": "Güneş battıktan sonra sükûnetle. Akşam ve yatsı cem edilir, yatsı kısaltılır; sabah ilk vaktinde kılınır.",
+        "bn": "সূর্যাস্তের পর ধীরস্থিরভাবে। মাগরিব ও এশা একত্রে, এশা কসর; তারপর ফজর প্রথম ওয়াক্তে।",
+        "fa": "پس از غروب با آرامش. مغرب و عشا جمع و عشا قصر؛ سپس فجر در اول وقت."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       },
+       "quran": {
+        "surah": 2,
+        "from": 198,
+        "to": 198
+       }
+      }
+     ]
+    },
+    {
+     "id": "day10",
+     "title": {
+      "ar": "العاشر: يوم النحر",
+      "en": "10th: Day of Sacrifice",
+      "ur": "دس: یوم نحر",
+      "id": "Tanggal 10: Hari Nahar",
+      "tr": "10. gün: Kurban",
+      "bn": "১০ তারিখ: কুরবানির দিন",
+      "fa": "روز دهم: عید قربان"
+     },
+     "items": [
+      {
+       "id": "jamrah",
+       "title": {
+        "ar": "رمي جمرة العقبة بسبع حصيات",
+        "en": "Throw seven pebbles at Jamrat al-‘Aqabah",
+        "ur": "جمرہ عقبہ کو سات کنکریاں",
+        "id": "Melempar Jamrah Aqabah dengan tujuh kerikil",
+        "tr": "Akabe cemresine yedi taş atmak",
+        "bn": "জামরাতুল আকাবায় সাতটি কঙ্কর",
+        "fa": "رمی جمره عقبه با هفت سنگ‌ریزه"
+       },
+       "body": {
+        "ar": "تكبر مع كل حصاة، وتنقطع التلبية عند البدء بالرمي.",
+        "en": "Say takbir with each pebble; the talbiyah ends when you begin.",
+        "ur": "ہر کنکری پر تکبیر؛ رمی شروع ہوتے ہی تلبیہ ختم۔",
+        "id": "Bertakbir pada setiap kerikil; talbiyah berhenti saat mulai melempar.",
+        "tr": "Her taşta tekbir getirilir; taşlamaya başlayınca telbiye biter.",
+        "bn": "প্রতি কঙ্করে তাকবির; নিক্ষেপ শুরু হলে তালবিয়া শেষ।",
+        "fa": "با هر سنگ‌ریزه تکبیر؛ با آغاز رمی، تلبیه پایان می‌یابد."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "duas": [
+        "h-122-1"
+       ]
+      },
+      {
+       "id": "sacrifice",
+       "title": {
+        "ar": "ذبح الهدي",
+        "en": "Offer the sacrifice (hady)",
+        "ur": "ہدی کی قربانی",
+        "id": "Menyembelih hadyu",
+        "tr": "Hedy kurbanı kesmek",
+        "bn": "হাদি কুরবানি",
+        "fa": "ذبح هدی"
+       },
+       "body": {
+        "ar": "واجب على المتمتع والقارن، ومن لم يجد صام ثلاثة أيام في الحج وسبعة إذا رجع.",
+        "en": "Required for tamattu‘ and qiran; one who cannot find it fasts three days during hajj and seven after returning.",
+        "ur": "متمتع اور قارن پر واجب؛ جو نہ پائے تین روزے حج میں اور سات واپسی پر رکھے۔",
+        "id": "Wajib bagi tamattu‘ dan qiran; yang tidak mampu berpuasa tiga hari saat haji dan tujuh hari setelah pulang.",
+        "tr": "Temettu‘ ve kıran yapana vaciptir; bulamayan üç gün hacda, yedi gün dönünce oruç tutar.",
+        "bn": "তামাত্তু ও কিরানকারীর ওপর ওয়াজিব; না পেলে হজে তিন দিন ও ফিরে সাত দিন রোজা।",
+        "fa": "بر متمتع و قارن واجب است؛ هر که نیافت سه روز در حج و هفت روز پس از بازگشت روزه می‌گیرد."
+       },
+       "duas": [
+        "h-128-1"
+       ],
+       "quran": {
+        "surah": 2,
+        "from": 196,
+        "to": 196
+       }
+      },
+      {
+       "id": "shave",
+       "title": {
+        "ar": "الحلق أو التقصير",
+        "en": "Shave or shorten the hair",
+        "ur": "بال منڈوانا یا کتروانا",
+        "id": "Mencukur atau memendekkan rambut",
+        "tr": "Tıraş olmak veya kısaltmak",
+        "bn": "চুল মুণ্ডানো বা ছোট করা",
+        "fa": "تراشیدن یا کوتاه کردن مو"
+       },
+       "body": {
+        "ar": "وبعد الرمي والحلق يحل كل شيء إلا النساء.",
+        "en": "After the pebbles and the shaving everything is allowed except intimacy.",
+        "ur": "رمی اور حلق کے بعد ازدواجی تعلق کے سوا سب حلال۔",
+        "id": "Setelah melempar dan mencukur, semua halal kecuali hubungan suami istri.",
+        "tr": "Taşlama ve tıraştan sonra eşler arası ilişki dışında her şey helal olur.",
+        "bn": "কঙ্কর ও মুণ্ডনের পর সহবাস ছাড়া সব হালাল।",
+        "fa": "پس از رمی و حلق همه‌چیز جز نزدیکی حلال می‌شود."
+       }
+      },
+      {
+       "id": "ifadah",
+       "title": {
+        "ar": "طواف الإفاضة ثم السعي",
+        "en": "Tawaf al-ifadah, then sa‘i",
+        "ur": "طواف افاضہ پھر سعی",
+        "id": "Tawaf ifadhah lalu sa‘i",
+        "tr": "Ziyaret tavafı, sonra sa‘y",
+        "bn": "তাওয়াফে ইফাদা, তারপর সাঈ",
+        "fa": "طواف افاضه و سپس سعی"
+       },
+       "body": {
+        "ar": "ركن لا يتم الحج إلا به، ويجوز تأخيره عن هذا اليوم. وبه يتم التحلل كله.",
+        "en": "A pillar without which hajj is not complete; it may be done after this day. Everything is then allowed.",
+        "ur": "یہ رکن ہے جس کے بغیر حج مکمل نہیں؛ مؤخر کرنا جائز ہے۔ اس کے بعد سب حلال۔",
+        "id": "Rukun yang tanpanya haji tidak sempurna; boleh ditunda setelah hari ini. Setelah itu semua halal.",
+        "tr": "Haccın onsuz tamamlanmadığı rükündür; bu günden sonraya bırakılabilir. Bununla ihram tamamen biter.",
+        "bn": "এটি রুকন, এ ছাড়া হজ পূর্ণ হয় না; এই দিনের পরেও করা যায়। এরপর সবকিছু হালাল।",
+        "fa": "رکنی است که حج بدون آن کامل نیست؛ تأخیر آن جایز است. با آن همه‌چیز حلال می‌شود."
+       },
+       "quran": {
+        "surah": 22,
+        "from": 29,
+        "to": 29
+       },
+       "counter": "tawaf"
+      },
+      {
+       "id": "saiHajj",
+       "title": {
+        "ar": "سعي الحج",
+        "en": "Sa‘i of hajj",
+        "ur": "حج کی سعی",
+        "id": "Sa‘i haji",
+        "tr": "Hac sa‘yi",
+        "bn": "হজের সাঈ",
+        "fa": "سعی حج"
+       },
+       "duas": [
+        "h-119-1"
+       ],
+       "counter": "sai"
+      }
+     ]
+    },
+    {
+     "id": "tashreeq",
+     "title": {
+      "ar": "أيام التشريق",
+      "en": "Days of Tashriq",
+      "ur": "ایام تشریق",
+      "id": "Hari-hari Tasyrik",
+      "tr": "Teşrik günleri",
+      "bn": "আইয়ামে তাশরিক",
+      "fa": "ایام تشریق"
+     },
+     "items": [
+      {
+       "id": "stones11",
+       "title": {
+        "ar": "الحادي عشر: رمي الجمرات الثلاث بعد الزوال",
+        "en": "11th: the three jamarat after noon",
+        "ur": "گیارہ: زوال کے بعد تینوں جمرات",
+        "id": "Tanggal 11: melempar tiga jamrah setelah zawal",
+        "tr": "11. gün: zevalden sonra üç cemre",
+        "bn": "১১ তারিখ: যাওয়ালের পর তিন জামরা",
+        "fa": "روز یازدهم: رمی سه جمره پس از زوال"
+       },
+       "body": {
+        "ar": "الصغرى ثم الوسطى ثم العقبة، كل واحدة بسبع، وتدعو بعد الأولى والثانية. والمبيت بمنى.",
+        "en": "The small, the middle, then al-‘Aqabah, seven pebbles each, with dua after the first two. Nights are spent in Mina.",
+        "ur": "چھوٹا، درمیانہ، پھر عقبہ، ہر ایک کو سات؛ پہلے دو کے بعد دعا۔ رات منیٰ میں۔",
+        "id": "Ula, wustha, lalu aqabah, tujuh kerikil masing-masing, berdoa setelah dua yang pertama. Bermalam di Mina.",
+        "tr": "Küçük, orta, sonra Akabe; her birine yedi taş, ilk ikisinden sonra dua. Geceler Mina’da geçirilir.",
+        "bn": "ছোট, মধ্যম, তারপর আকাবা, প্রতিটিতে সাতটি; প্রথম দুটির পর দোয়া। রাত মিনায়।",
+        "fa": "کوچک، میانی، سپس عقبه، هر کدام هفت؛ پس از دو تای نخست دعا. شب‌ها در منا."
+       },
+       "source": {
+        "ar": "رواه البخاري",
+        "en": "al-Bukhari",
+        "ur": "صحیح بخاری",
+        "id": "HR. al-Bukhari",
+        "tr": "Buhârî",
+        "bn": "বুখারি",
+        "fa": "بخاری"
+       },
+       "duas": [
+        "h-122-1"
+       ]
+      },
+      {
+       "id": "stones12",
+       "title": {
+        "ar": "الثاني عشر: كذلك، ويجوز التعجل",
+        "en": "12th: the same; you may leave early",
+        "ur": "بارہ: اسی طرح، جلدی جانا جائز",
+        "id": "Tanggal 12: sama, boleh nafar awal",
+        "tr": "12. gün: aynı şekilde; erken ayrılmak caizdir",
+        "bn": "১২ তারিখ: একইভাবে; তাড়াতাড়ি চলে যাওয়া জায়েজ",
+        "fa": "روز دوازدهم: همان‌گونه؛ تعجیل جایز است"
+       },
+       "body": {
+        "ar": "من تعجل خرج من منى قبل غروب الشمس.",
+        "en": "Whoever leaves early departs Mina before sunset.",
+        "ur": "جلدی کرنے والا غروب سے پہلے منیٰ سے نکلے۔",
+        "id": "Yang nafar awal meninggalkan Mina sebelum matahari terbenam.",
+        "tr": "Erken ayrılan güneş batmadan Mina’dan çıkar.",
+        "bn": "তাড়াতাড়ি গেলে সূর্যাস্তের আগে মিনা ছাড়তে হবে।",
+        "fa": "هر که تعجیل کند پیش از غروب از منا خارج شود."
+       },
+       "quran": {
+        "surah": 2,
+        "from": 203,
+        "to": 203
+       }
+      },
+      {
+       "id": "stones13",
+       "title": {
+        "ar": "الثالث عشر لمن تأخر",
+        "en": "13th, for those who stay",
+        "ur": "تیرہ: جو ٹھہرے رہیں",
+        "id": "Tanggal 13 bagi yang nafar tsani",
+        "tr": "13. gün: kalanlar için",
+        "bn": "১৩ তারিখ: যারা থেকে যান",
+        "fa": "روز سیزدهم: برای کسی که بماند"
+       }
+      },
+      {
+       "id": "farewell",
+       "title": {
+        "ar": "طواف الوداع آخر شيء قبل السفر",
+        "en": "Farewell tawaf, the last thing before travelling",
+        "ur": "طواف وداع، سفر سے پہلے آخری عمل",
+        "id": "Tawaf wada‘, amalan terakhir sebelum pulang",
+        "tr": "Veda tavafı, yolculuktan önceki son iş",
+        "bn": "বিদায়ী তাওয়াফ, সফরের আগে শেষ কাজ",
+        "fa": "طواف وداع، آخرین کار پیش از سفر"
+       },
+       "body": {
+        "ar": "يسقط عن الحائض والنفساء.",
+        "en": "Women in menses or postnatal bleeding are excused.",
+        "ur": "حائضہ اور نفاس والی سے ساقط ہے۔",
+        "id": "Gugur bagi wanita haid dan nifas.",
+        "tr": "Hayızlı ve nifaslı kadından düşer.",
+        "bn": "হায়েয ও নিফাসগ্রস্ত নারীর জন্য মাফ।",
+        "fa": "از زن حائض و نفساء ساقط است."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "counter": "tawaf"
+      }
+     ]
+    },
+    {
+     "id": "prohibitions",
+     "title": {
+      "ar": "محظورات الإحرام",
+      "en": "Not allowed in ihram",
+      "ur": "احرام کی ممنوعات",
+      "id": "Larangan ihram",
+      "tr": "İhram yasakları",
+      "bn": "ইহরামে নিষিদ্ধ",
+      "fa": "محرمات احرام"
+     },
+     "items": [
+      {
+       "id": "hair",
+       "title": {
+        "ar": "قص الشعر والأظافر والطيب",
+        "en": "Cutting hair or nails, and perfume",
+        "ur": "بال یا ناخن کاٹنا اور خوشبو لگانا",
+        "id": "Memotong rambut atau kuku, dan memakai wewangian",
+        "tr": "Saç ve tırnak kesmek, koku sürmek",
+        "bn": "চুল বা নখ কাটা ও সুগন্ধি ব্যবহার",
+        "fa": "کوتاه کردن مو و ناخن و استفاده از عطر"
+       }
+      },
+      {
+       "id": "clothes",
+       "title": {
+        "ar": "للرجل: المخيط وتغطية الرأس. للمرأة: النقاب والقفازان",
+        "en": "Men: fitted clothes and covering the head. Women: the face veil and gloves",
+        "ur": "مرد: سلے ہوئے کپڑے اور سر ڈھانپنا۔ عورت: نقاب اور دستانے",
+        "id": "Pria: pakaian berjahit dan menutup kepala. Wanita: cadar dan sarung tangan",
+        "tr": "Erkek: dikişli elbise ve başı örtmek. Kadın: peçe ve eldiven",
+        "bn": "পুরুষ: সেলাই করা পোশাক ও মাথা ঢাকা। নারী: নিকাব ও দস্তানা",
+        "fa": "مرد: لباس دوخته و پوشاندن سر. زن: نقاب و دستکش"
+       }
+      },
+      {
+       "id": "marriage",
+       "title": {
+        "ar": "عقد النكاح والجماع ومقدماته",
+        "en": "Marriage contracts, intimacy and what leads to it",
+        "ur": "نکاح، ازدواجی تعلق اور اس کے مقدمات",
+        "id": "Akad nikah, hubungan suami istri dan pendahuluannya",
+        "tr": "Nikâh akdi, cinsel ilişki ve ona götürenler",
+        "bn": "বিবাহের আকদ, সহবাস ও তার পূর্ববর্তী কাজ",
+        "fa": "عقد نکاح، نزدیکی و مقدمات آن"
+       }
+      },
+      {
+       "id": "hunting",
+       "title": {
+        "ar": "صيد البر",
+        "en": "Hunting land animals",
+        "ur": "خشکی کا شکار",
+        "id": "Berburu hewan darat",
+        "tr": "Kara avı",
+        "bn": "স্থলচর প্রাণী শিকার",
+        "fa": "شکار حیوان خشکی"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lastTen",
+   "symbol": "moon.stars",
+   "checklist": "nightly",
+   "title": {
+    "ar": "برنامج الليلة",
+    "en": "Tonight’s programme",
+    "ur": "آج رات کا پروگرام",
+    "id": "Program malam ini",
+    "tr": "Bu gecenin programı",
+    "bn": "আজ রাতের কর্মসূচি",
+    "fa": "برنامه امشب"
+   },
+   "intro": {
+    "ar": "خذ منه ما تطيق، فأحب العمل أدومه وإن قل.",
+    "en": "Take what you can manage; the best deeds are the steady ones, even if small.",
+    "ur": "جتنی استطاعت ہو لیں؛ پسندیدہ عمل وہ ہے جو ہمیشہ ہو چاہے تھوڑا ہو۔",
+    "id": "Ambil yang mampu; amal terbaik adalah yang terus-menerus meski sedikit.",
+    "tr": "Gücünüz yettiği kadarını yapın; amellerin en sevimlisi az da olsa devamlı olanıdır.",
+    "bn": "সাধ্যমতো নিন; নিয়মিত আমলই উত্তম, যদিও কম হয়।",
+    "fa": "به اندازه توان بردارید؛ بهترین عمل پیوسته‌ترین آن است، هرچند کم."
+   },
+   "sections": [
+    {
+     "id": "night",
+     "title": {
+      "ar": "من المغرب إلى الفجر",
+      "en": "From Maghrib to Fajr",
+      "ur": "مغرب سے فجر تک",
+      "id": "Dari Magrib hingga Subuh",
+      "tr": "Akşamdan sabaha",
+      "bn": "মাগরিব থেকে ফজর",
+      "fa": "از مغرب تا فجر"
+     },
+     "items": [
+      {
+       "id": "isha",
+       "title": {
+        "ar": "العشاء والفجر في جماعة",
+        "en": "‘Isha and Fajr in congregation",
+        "ur": "عشاء اور فجر باجماعت",
+        "id": "Isya dan Subuh berjamaah",
+        "tr": "Yatsı ve sabahı cemaatle",
+        "bn": "এশা ও ফজর জামাতে",
+        "fa": "عشا و فجر به جماعت"
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "qiyam",
+       "title": {
+        "ar": "التراويح والقيام",
+        "en": "Tarawih and night prayer",
+        "ur": "تراویح اور قیام اللیل",
+        "id": "Tarawih dan qiyamul lail",
+        "tr": "Teravih ve gece namazı",
+        "bn": "তারাবি ও কিয়ামুল লাইল",
+        "fa": "تراویح و قیام"
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      },
+      {
+       "id": "quran",
+       "title": {
+        "ar": "ورد من القرآن",
+        "en": "A portion of the Qur’an",
+        "ur": "قرآن کا ایک حصہ",
+        "id": "Membaca Al-Qur’an",
+        "tr": "Kur’an’dan bir bölüm",
+        "bn": "কুরআনের কিছু অংশ",
+        "fa": "بخشی از قرآن"
+       },
+       "quran": {
+        "surah": 97,
+        "from": 1,
+        "to": 5
+       }
+      },
+      {
+       "id": "dua",
+       "title": {
+        "ar": "دعاء ليلة القدر والإكثار من الدعاء",
+        "en": "The dua of Laylat al-Qadr, and much supplication",
+        "ur": "شب قدر کی دعا اور کثرت سے دعا",
+        "id": "Doa Lailatul Qadar dan memperbanyak doa",
+        "tr": "Kadir Gecesi duası ve çokça dua",
+        "bn": "লাইলাতুল কদরের দোয়া ও বেশি দোয়া",
+        "fa": "دعای شب قدر و دعای بسیار"
+       },
+       "source": {
+        "ar": "رواه الترمذي",
+        "en": "at-Tirmidhi",
+        "ur": "جامع ترمذی",
+        "id": "HR. at-Tirmidzi",
+        "tr": "Tirmizî",
+        "bn": "তিরমিযি",
+        "fa": "ترمذی"
+       },
+       "duas": [
+        "d-qadr"
+       ]
+      },
+      {
+       "id": "istighfar",
+       "title": {
+        "ar": "الاستغفار في السحر",
+        "en": "Seeking forgiveness before dawn",
+        "ur": "سحر کے وقت استغفار",
+        "id": "Istigfar di waktu sahur",
+        "tr": "Seher vaktinde istiğfar",
+        "bn": "সাহরির সময় ইস্তিগফার",
+        "fa": "استغفار در سحر"
+       },
+       "quran": {
+        "surah": 51,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "id": "sadaqah",
+       "title": {
+        "ar": "صدقة ولو قليلة",
+        "en": "Charity, even a little",
+        "ur": "صدقہ چاہے تھوڑا",
+        "id": "Sedekah meski sedikit",
+        "tr": "Az da olsa sadaka",
+        "bn": "অল্প হলেও সদকা",
+        "fa": "صدقه هرچند اندک"
+       }
+      },
+      {
+       "id": "family",
+       "title": {
+        "ar": "إيقاظ الأهل للصلاة",
+        "en": "Waking the family to pray",
+        "ur": "گھر والوں کو نماز کے لیے جگانا",
+        "id": "Membangunkan keluarga untuk salat",
+        "tr": "Aileyi namaza uyandırmak",
+        "bn": "পরিবারকে নামাজের জন্য জাগানো",
+        "fa": "بیدار کردن خانواده برای نماز"
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      }
+     ]
+    },
+    {
+     "id": "itikaf",
+     "title": {
+      "ar": "الاعتكاف",
+      "en": "I‘tikaf",
+      "ur": "اعتکاف",
+      "id": "I‘tikaf",
+      "tr": "İtikâf",
+      "bn": "ইতিকাফ",
+      "fa": "اعتکاف"
+     },
+     "items": [
+      {
+       "id": "itikaf",
+       "title": {
+        "ar": "ملازمة المسجد للعبادة لمن تيسر له",
+        "en": "Staying in the mosque for worship, for those who can",
+        "ur": "جس کے لیے ممکن ہو مسجد میں عبادت کے لیے ٹھہرنا",
+        "id": "Berdiam di masjid untuk ibadah bagi yang mampu",
+        "tr": "İmkânı olanın ibadet için mescitte kalması",
+        "bn": "সম্ভব হলে ইবাদতের জন্য মসজিদে অবস্থান",
+        "fa": "ماندن در مسجد برای عبادت، برای کسی که می‌تواند"
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenDays",
+   "symbol": "calendar",
+   "checklist": "daily",
+   "title": {
+    "ar": "عشر ذي الحجة",
+    "en": "The ten days of Dhul-Hijjah",
+    "ur": "عشرہ ذوالحجہ",
+    "id": "Sepuluh hari Dzulhijjah",
+    "tr": "Zilhicce’nin on günü",
+    "bn": "যিলহজের দশ দিন",
+    "fa": "ده روز ذی‌الحجه"
+   },
+   "intro": {
+    "ar": "العمل الصالح فيها أحب إلى الله من غيرها من الأيام.",
+    "en": "Good deeds in these days are more beloved to Allah than in any other days.",
+    "ur": "ان دنوں میں نیک عمل اللہ کو باقی دنوں سے زیادہ محبوب ہے۔",
+    "id": "Amal saleh pada hari-hari ini lebih dicintai Allah daripada hari lainnya.",
+    "tr": "Bu günlerdeki salih amel Allah’a diğer günlerdekinden daha sevimlidir.",
+    "bn": "এ দিনগুলোর নেক আমল আল্লাহর কাছে অন্য দিনের চেয়ে প্রিয়।",
+    "fa": "عمل صالح در این روزها نزد خدا از روزهای دیگر محبوب‌تر است."
+   },
+   "sections": [
+    {
+     "id": "today",
+     "title": {
+      "ar": "أعمال اليوم",
+      "en": "Today’s deeds",
+      "ur": "آج کے اعمال",
+      "id": "Amalan hari ini",
+      "tr": "Bugünün amelleri",
+      "bn": "আজকের আমল",
+      "fa": "اعمال امروز"
+     },
+     "items": [
+      {
+       "id": "fast",
+       "title": {
+        "ar": "الصيام، وآكده يوم عرفة لغير الحاج",
+        "en": "Fasting; above all the Day of Arafah for those not on hajj",
+        "ur": "روزہ، خصوصاً غیر حاجی کے لیے یوم عرفہ",
+        "id": "Puasa, terutama Hari Arafah bagi yang tidak berhaji",
+        "tr": "Oruç; özellikle hacda olmayan için Arefe günü",
+        "bn": "রোজা, বিশেষত হাজি নন এমনদের জন্য আরাফার দিন",
+        "fa": "روزه، به‌ویژه روز عرفه برای غیر حاجی"
+       },
+       "body": {
+        "ar": "يحرم صوم يوم العيد وأيام التشريق.",
+        "en": "Fasting on Eid day and the days of Tashriq is forbidden.",
+        "ur": "عید اور ایام تشریق کا روزہ حرام ہے۔",
+        "id": "Haram berpuasa pada hari raya dan hari Tasyrik.",
+        "tr": "Bayram günü ve teşrik günlerinde oruç haramdır.",
+        "bn": "ঈদের দিন ও তাশরিকের দিনে রোজা হারাম।",
+        "fa": "روزه روز عید و ایام تشریق حرام است."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "takbir",
+       "title": {
+        "ar": "التكبير والتهليل والتحميد",
+        "en": "Takbir, tahlil and tahmid",
+        "ur": "تکبیر، تہلیل اور تحمید",
+        "id": "Takbir, tahlil dan tahmid",
+        "tr": "Tekbir, tehlil ve tahmid",
+        "bn": "তাকবির, তাহলিল ও তাহমিদ",
+        "fa": "تکبیر، تهلیل و تحمید"
+       },
+       "source": {
+        "ar": "رواه البخاري",
+        "en": "al-Bukhari",
+        "ur": "صحیح بخاری",
+        "id": "HR. al-Bukhari",
+        "tr": "Buhârî",
+        "bn": "বুখারি",
+        "fa": "بخاری"
+       },
+       "duas": [
+        "eid-takbir"
+       ]
+      },
+      {
+       "id": "quran",
+       "title": {
+        "ar": "قراءة القرآن",
+        "en": "Reading the Qur’an",
+        "ur": "تلاوت قرآن",
+        "id": "Membaca Al-Qur’an",
+        "tr": "Kur’an okumak",
+        "bn": "কুরআন তিলাওয়াত",
+        "fa": "خواندن قرآن"
+       }
+      },
+      {
+       "id": "charity",
+       "title": {
+        "ar": "الصدقة وصلة الرحم",
+        "en": "Charity and keeping family ties",
+        "ur": "صدقہ اور صلہ رحمی",
+        "id": "Sedekah dan silaturahmi",
+        "tr": "Sadaka ve sıla-i rahim",
+        "bn": "সদকা ও আত্মীয়তার সম্পর্ক",
+        "fa": "صدقه و صله رحم"
+       }
+      },
+      {
+       "id": "night",
+       "title": {
+        "ar": "صلاة الليل",
+        "en": "Night prayer",
+        "ur": "نماز شب",
+        "id": "Salat malam",
+        "tr": "Gece namazı",
+        "bn": "রাতের নামাজ",
+        "fa": "نماز شب"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sacrificer",
+     "title": {
+      "ar": "لمن أراد أن يضحي",
+      "en": "If you intend to offer a sacrifice",
+      "ur": "جو قربانی کا ارادہ رکھتا ہو",
+      "id": "Bagi yang hendak berkurban",
+      "tr": "Kurban kesecek olan için",
+      "bn": "যিনি কুরবানি দিতে চান",
+      "fa": "برای کسی که قصد قربانی دارد"
+     },
+     "items": [
+      {
+       "id": "hair",
+       "title": {
+        "ar": "الإمساك عن قص الشعر والأظافر من أول الشهر حتى يضحي",
+        "en": "Leave the hair and nails uncut from the first of the month until the sacrifice",
+        "ur": "یکم سے قربانی تک بال اور ناخن نہ کاٹے",
+        "id": "Tidak memotong rambut dan kuku sejak awal bulan hingga berkurban",
+        "tr": "Ayın başından kurbana kadar saç ve tırnak kesmemek",
+        "bn": "মাসের শুরু থেকে কুরবানি পর্যন্ত চুল-নখ না কাটা",
+        "fa": "کوتاه نکردن مو و ناخن از اول ماه تا قربانی"
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "udhiyah",
+   "symbol": "leaf",
+   "checklist": "once",
+   "title": {
+    "ar": "الأضحية",
+    "en": "The Eid sacrifice (udhiyah)",
+    "ur": "قربانی",
+    "id": "Kurban (udhiyah)",
+    "tr": "Kurban",
+    "bn": "কুরবানি",
+    "fa": "قربانی عید"
+   },
+   "intro": {
+    "ar": "سنة مؤكدة عند جمهور العلماء، وواجبة على القادر عند الحنفية.",
+    "en": "A confirmed sunnah according to most scholars, and obligatory for those able according to the Hanafis.",
+    "ur": "جمہور کے نزدیک سنت مؤکدہ، احناف کے نزدیک صاحبِ استطاعت پر واجب۔",
+    "id": "Sunah muakkadah menurut jumhur ulama, dan wajib bagi yang mampu menurut Hanafiyah.",
+    "tr": "Âlimlerin çoğuna göre müekked sünnet, Hanefîlere göre gücü yetene vaciptir.",
+    "bn": "অধিকাংশ আলেমের মতে সুন্নতে মুয়াক্কাদা, হানাফি মতে সামর্থ্যবানের ওপর ওয়াজিব।",
+    "fa": "نزد جمهور سنت مؤکد و نزد حنفیان بر توانمند واجب است."
+   },
+   "notice": {
+    "ar": "هذا دليل عملي مختصر، وتختلف المذاهب في بعض التفاصيل. اسأل عالمًا أو مرشد الحملة فيما يشكل عليك.",
+    "en": "A short practical guide. The schools differ on some details; ask a scholar or your group’s guide about anything unclear.",
+    "ur": "یہ مختصر عملی رہنما ہے، بعض تفصیلات میں مسالک کا اختلاف ہے۔ جو بات واضح نہ ہو کسی عالم یا گروپ کے رہنما سے پوچھیں۔",
+    "id": "Panduan praktis singkat. Mazhab berbeda dalam sebagian rincian; tanyakan kepada ulama atau pembimbing rombongan bila ada yang belum jelas.",
+    "tr": "Kısa ve pratik bir rehberdir. Mezhepler bazı ayrıntılarda farklıdır; açık olmayan konuları bir âlime veya kafile görevlisine sorun.",
+    "bn": "এটি সংক্ষিপ্ত ব্যবহারিক নির্দেশিকা। কিছু খুঁটিনাটিতে মাযহাবভেদে পার্থক্য আছে; অস্পষ্ট বিষয়ে আলেম বা কাফেলার গাইডকে জিজ্ঞেস করুন।",
+    "fa": "این راهنمایی کوتاه و عملی است و مذاهب در برخی جزئیات اختلاف دارند. درباره آنچه روشن نیست از عالم یا راهنمای کاروان بپرسید."
+   },
+   "sections": [
+    {
+     "id": "choose",
+     "title": {
+      "ar": "الاختيار",
+      "en": "Choosing the animal",
+      "ur": "جانور کا انتخاب",
+      "id": "Memilih hewan",
+      "tr": "Hayvan seçimi",
+      "bn": "পশু নির্বাচন",
+      "fa": "انتخاب حیوان"
+     },
+     "items": [
+      {
+       "id": "age",
+       "title": {
+        "ar": "السن المجزئة",
+        "en": "The minimum age",
+        "ur": "کم از کم عمر",
+        "id": "Usia minimal",
+        "tr": "Asgari yaş",
+        "bn": "ন্যূনতম বয়স",
+        "fa": "کمترین سن"
+       },
+       "body": {
+        "ar": "الضأن ستة أشهر، والمعز سنة، والبقر سنتان، والإبل خمس سنين.",
+        "en": "Sheep six months, goats one year, cattle two years, camels five years.",
+        "ur": "بھیڑ چھ ماہ، بکری ایک سال، گائے دو سال، اونٹ پانچ سال۔",
+        "id": "Domba enam bulan, kambing satu tahun, sapi dua tahun, unta lima tahun.",
+        "tr": "Koyun altı ay, keçi bir yıl, sığır iki yıl, deve beş yıl.",
+        "bn": "ভেড়া ছয় মাস, ছাগল এক বছর, গরু দুই বছর, উট পাঁচ বছর।",
+        "fa": "گوسفند شش ماه، بز یک سال، گاو دو سال، شتر پنج سال."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "defects",
+       "title": {
+        "ar": "السلامة من العيوب البينة",
+        "en": "Free of clear defects",
+        "ur": "واضح عیوب سے پاک",
+        "id": "Bebas dari cacat yang jelas",
+        "tr": "Belirgin kusurlardan uzak",
+        "bn": "স্পষ্ট ত্রুটিমুক্ত",
+        "fa": "سالم از عیب‌های آشکار"
+       },
+       "body": {
+        "ar": "لا تجزئ العوراء البين عورها، ولا المريضة، ولا العرجاء، ولا الهزيلة التي لا مخ فيها.",
+        "en": "Not one plainly blind in an eye, plainly sick, plainly lame, or emaciated.",
+        "ur": "صاف کانا، صاف بیمار، صاف لنگڑا یا انتہائی لاغر جائز نہیں۔",
+        "id": "Tidak sah yang jelas buta sebelah, jelas sakit, jelas pincang, atau sangat kurus.",
+        "tr": "Açıkça tek gözü kör, hasta, topal veya aşırı zayıf olan geçerli değildir.",
+        "bn": "স্পষ্ট একচোখ কানা, অসুস্থ, খোঁড়া বা অতি শীর্ণ পশু চলবে না।",
+        "fa": "حیوانی که آشکارا یک‌چشم، بیمار، لنگ یا بسیار لاغر است کفایت نمی‌کند."
+       },
+       "source": {
+        "ar": "رواه أبو داود والترمذي",
+        "en": "Abu Dawud and at-Tirmidhi",
+        "ur": "ابو داود و ترمذی",
+        "id": "HR. Abu Dawud dan at-Tirmidzi",
+        "tr": "Ebû Dâvûd ve Tirmizî",
+        "bn": "আবু দাউদ ও তিরমিযি",
+        "fa": "ابوداود و ترمذی"
+       }
+      },
+      {
+       "id": "share",
+       "title": {
+        "ar": "شاة عن الرجل وأهل بيته، والبقرة أو البدنة عن سبعة",
+        "en": "One sheep for a person and their household; a cow or camel for seven",
+        "ur": "ایک بکری آدمی اور اس کے گھر والوں کی طرف سے، گائے یا اونٹ سات کی طرف سے",
+        "id": "Satu kambing untuk seseorang dan keluarganya; sapi atau unta untuk tujuh orang",
+        "tr": "Bir koyun kişi ve ailesi için; sığır veya deve yedi kişi için",
+        "bn": "একটি ছাগল ব্যক্তি ও তার পরিবারের পক্ষে; গরু বা উট সাতজনের পক্ষে",
+        "fa": "یک گوسفند برای شخص و خانواده‌اش؛ گاو یا شتر برای هفت نفر"
+       },
+       "source": {
+        "ar": "رواه مسلم والترمذي",
+        "en": "Muslim and at-Tirmidhi",
+        "ur": "مسلم و ترمذی",
+        "id": "HR. Muslim dan at-Tirmidzi",
+        "tr": "Müslim ve Tirmizî",
+        "bn": "মুসলিম ও তিরমিযি",
+        "fa": "مسلم و ترمذی"
+       }
+      }
+     ]
+    },
+    {
+     "id": "do",
+     "title": {
+      "ar": "الذبح",
+      "en": "The sacrifice",
+      "ur": "ذبح",
+      "id": "Penyembelihan",
+      "tr": "Kesim",
+      "bn": "জবাই",
+      "fa": "ذبح"
+     },
+     "items": [
+      {
+       "id": "time",
+       "title": {
+        "ar": "بعد صلاة العيد",
+        "en": "After the Eid prayer",
+        "ur": "نماز عید کے بعد",
+        "id": "Setelah salat Id",
+        "tr": "Bayram namazından sonra",
+        "bn": "ঈদের নামাজের পর",
+        "fa": "پس از نماز عید"
+       },
+       "body": {
+        "ar": "ومن ذبح قبلها فليست أضحية. وآخر وقتها غروب شمس الثاني عشر عند الجمهور، والثالث عشر عند الشافعية وغيرهم.",
+        "en": "Before it, it is not an udhiyah. It ends at sunset on the 12th for the majority, and on the 13th for the Shafi‘is and others.",
+        "ur": "اس سے پہلے ذبح قربانی نہیں۔ آخری وقت جمہور کے نزدیک بارہ کا غروب، شافعیہ وغیرہ کے نزدیک تیرہ کا۔",
+        "id": "Sebelumnya bukan kurban. Berakhir saat matahari terbenam tanggal 12 menurut jumhur, dan tanggal 13 menurut Syafi‘iyah dan lainnya.",
+        "tr": "Öncesinde kesilen kurban sayılmaz. Çoğunluğa göre 12’nci günün, Şâfiîler ve başkalarına göre 13’üncü günün gün batımında biter.",
+        "bn": "এর আগে জবাই করলে কুরবানি নয়। অধিকাংশের মতে ১২ তারিখ সূর্যাস্তে, শাফেয়ি প্রমুখের মতে ১৩ তারিখে শেষ।",
+        "fa": "پیش از آن قربانی محسوب نیست. پایان آن نزد جمهور غروب دوازدهم و نزد شافعیان و دیگران سیزدهم است."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      },
+      {
+       "id": "name",
+       "title": {
+        "ar": "التسمية والتكبير والدعاء",
+        "en": "Name Allah, say takbir and the dua",
+        "ur": "بسم اللہ، تکبیر اور دعا",
+        "id": "Menyebut nama Allah, bertakbir dan berdoa",
+        "tr": "Besmele, tekbir ve dua",
+        "bn": "বিসমিল্লাহ, তাকবির ও দোয়া",
+        "fa": "نام خدا، تکبیر و دعا"
+       },
+       "duas": [
+        "h-128-1"
+       ]
+      },
+      {
+       "id": "divide",
+       "title": {
+        "ar": "الأكل منها والإهداء والصدقة",
+        "en": "Eat of it, give as gifts and in charity",
+        "ur": "خود کھائیں، ہدیہ دیں اور صدقہ کریں",
+        "id": "Memakan sebagian, menghadiahkan dan menyedekahkan",
+        "tr": "Ondan yemek, hediye etmek ve sadaka vermek",
+        "bn": "নিজে খাওয়া, হাদিয়া ও সদকা",
+        "fa": "خوردن، هدیه دادن و صدقه"
+       },
+       "body": {
+        "ar": "ولا يعطى الجزار منها أجرته.",
+        "en": "The butcher’s wage is not paid from it.",
+        "ur": "قصاب کی اجرت اس میں سے نہ دی جائے۔",
+        "id": "Upah tukang jagal tidak diambil darinya.",
+        "tr": "Kasabın ücreti ondan verilmez.",
+        "bn": "কসাইয়ের মজুরি এ থেকে দেওয়া যাবে না।",
+        "fa": "مزد قصاب از آن داده نمی‌شود."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "quran": {
+        "surah": 22,
+        "from": 36,
+        "to": 36
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eidFitr",
+   "symbol": "sparkles",
+   "checklist": "once",
+   "title": {
+    "ar": "عيد الفطر",
+    "en": "Eid al-Fitr",
+    "ur": "عید الفطر",
+    "id": "Idulfitri",
+    "tr": "Ramazan Bayramı",
+    "bn": "ঈদুল ফিতর",
+    "fa": "عید فطر"
+   },
+   "intro": {
+    "ar": "ما يستحب ليلة العيد ويومه.",
+    "en": "What is recommended on the night and day of Eid.",
+    "ur": "عید کی رات اور دن کے مستحبات۔",
+    "id": "Yang dianjurkan pada malam dan hari Id.",
+    "tr": "Bayram gecesi ve gününde müstehap olanlar.",
+    "bn": "ঈদের রাত ও দিনে যা মুস্তাহাব।",
+    "fa": "آنچه در شب و روز عید مستحب است."
+   },
+   "sections": [
+    {
+     "id": "night",
+     "title": {
+      "ar": "ليلة العيد",
+      "en": "The night of Eid",
+      "ur": "چاند رات",
+      "id": "Malam Id",
+      "tr": "Bayram gecesi",
+      "bn": "ঈদের রাত",
+      "fa": "شب عید"
+     },
+     "items": [
+      {
+       "id": "zakat",
+       "title": {
+        "ar": "إخراج زكاة الفطر قبل الصلاة",
+        "en": "Give zakat al-fitr before the prayer",
+        "ur": "نماز سے پہلے صدقہ فطر",
+        "id": "Menunaikan zakat fitrah sebelum salat",
+        "tr": "Fıtır sadakasını namazdan önce vermek",
+        "bn": "নামাজের আগে সদকাতুল ফিতর",
+        "fa": "پرداخت زکات فطر پیش از نماز"
+       },
+       "body": {
+        "ar": "ويجوز قبل العيد بيوم أو يومين. حاسبتها في صفحة رمضان.",
+        "en": "A day or two before Eid is also allowed. Its calculator is on the Ramadan page.",
+        "ur": "عید سے ایک دو دن پہلے بھی جائز ہے۔ حساب رمضان کے صفحے میں ہے۔",
+        "id": "Boleh satu atau dua hari sebelumnya. Kalkulatornya ada di halaman Ramadan.",
+        "tr": "Bir iki gün önce de caizdir. Hesaplayıcısı Ramazan sayfasındadır.",
+        "bn": "এক-দুই দিন আগেও দেওয়া যায়। হিসাব রমজান পাতায়।",
+        "fa": "یک یا دو روز پیش هم جایز است. محاسبه‌گر آن در صفحه رمضان است."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      },
+      {
+       "id": "takbir",
+       "title": {
+        "ar": "التكبير من غروب شمس آخر رمضان حتى صلاة العيد",
+        "en": "Takbir from sunset on the last day of Ramadan until the Eid prayer",
+        "ur": "رمضان کے آخری دن کے غروب سے نماز عید تک تکبیر",
+        "id": "Takbir sejak matahari terbenam akhir Ramadan hingga salat Id",
+        "tr": "Ramazan’ın son günü gün batımından bayram namazına kadar tekbir",
+        "bn": "রমজানের শেষ দিনের সূর্যাস্ত থেকে ঈদের নামাজ পর্যন্ত তাকবির",
+        "fa": "تکبیر از غروب آخرین روز رمضان تا نماز عید"
+       },
+       "duas": [
+        "eid-takbir"
+       ],
+       "quran": {
+        "surah": 2,
+        "from": 185,
+        "to": 185
+       }
+      }
+     ]
+    },
+    {
+     "id": "morning",
+     "title": {
+      "ar": "صباح العيد",
+      "en": "Eid morning",
+      "ur": "عید کی صبح",
+      "id": "Pagi Id",
+      "tr": "Bayram sabahı",
+      "bn": "ঈদের সকাল",
+      "fa": "صبح عید"
+     },
+     "items": [
+      {
+       "id": "wash",
+       "title": {
+        "ar": "الاغتسال ولبس أحسن الثياب",
+        "en": "Wash and wear your best clothes",
+        "ur": "غسل اور بہترین لباس",
+        "id": "Mandi dan memakai pakaian terbaik",
+        "tr": "Gusül ve en güzel elbiseyi giymek",
+        "bn": "গোসল ও উত্তম পোশাক",
+        "fa": "غسل و پوشیدن بهترین لباس"
+       }
+      },
+      {
+       "id": "dates",
+       "title": {
+        "ar": "أكل تمرات وترًا قبل الخروج",
+        "en": "Eat an odd number of dates before leaving",
+        "ur": "نکلنے سے پہلے طاق کھجوریں",
+        "id": "Makan kurma berjumlah ganjil sebelum berangkat",
+        "tr": "Çıkmadan önce tek sayıda hurma yemek",
+        "bn": "বের হওয়ার আগে বিজোড় খেজুর",
+        "fa": "خوردن چند خرما به تعداد فرد پیش از رفتن"
+       },
+       "source": {
+        "ar": "رواه البخاري",
+        "en": "al-Bukhari",
+        "ur": "صحیح بخاری",
+        "id": "HR. al-Bukhari",
+        "tr": "Buhârî",
+        "bn": "বুখারি",
+        "fa": "بخاری"
+       }
+      },
+      {
+       "id": "prayer",
+       "title": {
+        "ar": "صلاة العيد ركعتان مع الجماعة",
+        "en": "The Eid prayer, two rak‘ahs in congregation",
+        "ur": "نماز عید دو رکعت باجماعت",
+        "id": "Salat Id dua rakaat berjamaah",
+        "tr": "Cemaatle iki rekât bayram namazı",
+        "bn": "জামাতে দুই রাকাত ঈদের নামাজ",
+        "fa": "نماز عید دو رکعت به جماعت"
+       },
+       "body": {
+        "ar": "بلا أذان ولا إقامة، والخطبة بعدها.",
+        "en": "Without adhan or iqamah; the sermon comes after it.",
+        "ur": "اذان و اقامت کے بغیر، خطبہ بعد میں۔",
+        "id": "Tanpa azan dan ikamah; khotbah sesudahnya.",
+        "tr": "Ezansız ve kametsiz; hutbe sonradır.",
+        "bn": "আযান ও ইকামত ছাড়া; খুতবা পরে।",
+        "fa": "بدون اذان و اقامه؛ خطبه پس از آن است."
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "route",
+       "title": {
+        "ar": "الذهاب من طريق والعودة من آخر",
+        "en": "Go by one road and return by another",
+        "ur": "ایک راستے سے جانا، دوسرے سے واپسی",
+        "id": "Pergi lewat satu jalan dan pulang lewat jalan lain",
+        "tr": "Bir yoldan gidip başka yoldan dönmek",
+        "bn": "এক পথে যাওয়া, অন্য পথে ফেরা",
+        "fa": "رفتن از یک راه و بازگشت از راهی دیگر"
+       },
+       "source": {
+        "ar": "رواه البخاري",
+        "en": "al-Bukhari",
+        "ur": "صحیح بخاری",
+        "id": "HR. al-Bukhari",
+        "tr": "Buhârî",
+        "bn": "বুখারি",
+        "fa": "بخاری"
+       }
+      },
+      {
+       "id": "greet",
+       "title": {
+        "ar": "التهنئة وصلة الأرحام وإدخال السرور على الأطفال",
+        "en": "Greet people, visit relatives and gladden the children",
+        "ur": "مبارکباد، صلہ رحمی اور بچوں کی خوشی",
+        "id": "Mengucapkan selamat, bersilaturahmi dan menggembirakan anak-anak",
+        "tr": "Bayramlaşmak, akraba ziyareti ve çocukları sevindirmek",
+        "bn": "শুভেচ্ছা, আত্মীয়তা ও শিশুদের আনন্দ দেওয়া",
+        "fa": "تبریک، صله رحم و شاد کردن کودکان"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eidAdha",
+   "symbol": "sparkles",
+   "checklist": "once",
+   "title": {
+    "ar": "عيد الأضحى",
+    "en": "Eid al-Adha",
+    "ur": "عید الاضحیٰ",
+    "id": "Iduladha",
+    "tr": "Kurban Bayramı",
+    "bn": "ঈদুল আযহা",
+    "fa": "عید قربان"
+   },
+   "intro": {
+    "ar": "ما يستحب يوم العيد وأيام التشريق.",
+    "en": "What is recommended on Eid day and the days of Tashriq.",
+    "ur": "عید اور ایام تشریق کے مستحبات۔",
+    "id": "Yang dianjurkan pada hari Id dan hari Tasyrik.",
+    "tr": "Bayram günü ve teşrik günlerinde müstehap olanlar.",
+    "bn": "ঈদের দিন ও তাশরিকের দিনে যা মুস্তাহাব।",
+    "fa": "آنچه در روز عید و ایام تشریق مستحب است."
+   },
+   "sections": [
+    {
+     "id": "takbir",
+     "title": {
+      "ar": "التكبير",
+      "en": "Takbir",
+      "ur": "تکبیر",
+      "id": "Takbir",
+      "tr": "Tekbir",
+      "bn": "তাকবির",
+      "fa": "تکبیر"
+     },
+     "items": [
+      {
+       "id": "takbir",
+       "title": {
+        "ar": "بعد الصلوات المفروضة من فجر عرفة إلى عصر آخر أيام التشريق",
+        "en": "After each obligatory prayer from Fajr of Arafah to ‘Asr of the last day of Tashriq",
+        "ur": "عرفہ کی فجر سے آخری یوم تشریق کی عصر تک ہر فرض نماز کے بعد",
+        "id": "Setelah salat wajib sejak Subuh Arafah hingga Asar hari Tasyrik terakhir",
+        "tr": "Arefe sabahından teşrik günlerinin son ikindisine kadar farz namazlardan sonra",
+        "bn": "আরাফার ফজর থেকে তাশরিকের শেষ দিনের আসর পর্যন্ত প্রতি ফরজ নামাজের পর",
+        "fa": "پس از نمازهای واجب از فجر عرفه تا عصر آخرین روز تشریق"
+       },
+       "duas": [
+        "eid-takbir"
+       ],
+       "quran": {
+        "surah": 2,
+        "from": 203,
+        "to": 203
+       }
+      }
+     ]
+    },
+    {
+     "id": "day",
+     "title": {
+      "ar": "يوم العيد",
+      "en": "Eid day",
+      "ur": "عید کا دن",
+      "id": "Hari Id",
+      "tr": "Bayram günü",
+      "bn": "ঈদের দিন",
+      "fa": "روز عید"
+     },
+     "items": [
+      {
+       "id": "prayer",
+       "title": {
+        "ar": "الاغتسال ثم صلاة العيد",
+        "en": "Wash, then the Eid prayer",
+        "ur": "غسل پھر نماز عید",
+        "id": "Mandi lalu salat Id",
+        "tr": "Gusül, sonra bayram namazı",
+        "bn": "গোসল, তারপর ঈদের নামাজ",
+        "fa": "غسل و سپس نماز عید"
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       }
+      },
+      {
+       "id": "eat",
+       "title": {
+        "ar": "تأخير الأكل حتى يأكل من أضحيته",
+        "en": "Delay eating until you eat from the sacrifice",
+        "ur": "قربانی کا گوشت کھانے تک کھانا مؤخر کرنا",
+        "id": "Menunda makan hingga memakan dari kurbannya",
+        "tr": "Kurban etinden yiyinceye kadar yemeği ertelemek",
+        "bn": "কুরবানির গোশত খাওয়া পর্যন্ত খাওয়া বিলম্ব করা",
+        "fa": "به تأخیر انداختن خوردن تا خوردن از قربانی"
+       },
+       "source": {
+        "ar": "رواه الترمذي",
+        "en": "at-Tirmidhi",
+        "ur": "جامع ترمذی",
+        "id": "HR. at-Tirmidzi",
+        "tr": "Tirmizî",
+        "bn": "তিরমিযি",
+        "fa": "ترمذی"
+       }
+      },
+      {
+       "id": "route",
+       "title": {
+        "ar": "مخالفة الطريق",
+        "en": "Return by a different road",
+        "ur": "واپسی دوسرے راستے سے",
+        "id": "Pulang lewat jalan lain",
+        "tr": "Dönüşte yolu değiştirmek",
+        "bn": "ভিন্ন পথে ফেরা",
+        "fa": "بازگشت از راهی دیگر"
+       },
+       "source": {
+        "ar": "رواه البخاري",
+        "en": "al-Bukhari",
+        "ur": "صحیح بخاری",
+        "id": "HR. al-Bukhari",
+        "tr": "Buhârî",
+        "bn": "বুখারি",
+        "fa": "بخاری"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "symbol": "airplane",
+   "checklist": "none",
+   "title": {
+    "ar": "أحكام صلاة المسافر",
+    "en": "The traveller’s prayer",
+    "ur": "مسافر کی نماز",
+    "id": "Salat musafir",
+    "tr": "Yolcunun namazı",
+    "bn": "মুসাফিরের নামাজ",
+    "fa": "نماز مسافر"
+   },
+   "notice": {
+    "ar": "هذا دليل عملي مختصر، وتختلف المذاهب في بعض التفاصيل. اسأل عالمًا أو مرشد الحملة فيما يشكل عليك.",
+    "en": "A short practical guide. The schools differ on some details; ask a scholar or your group’s guide about anything unclear.",
+    "ur": "یہ مختصر عملی رہنما ہے، بعض تفصیلات میں مسالک کا اختلاف ہے۔ جو بات واضح نہ ہو کسی عالم یا گروپ کے رہنما سے پوچھیں۔",
+    "id": "Panduan praktis singkat. Mazhab berbeda dalam sebagian rincian; tanyakan kepada ulama atau pembimbing rombongan bila ada yang belum jelas.",
+    "tr": "Kısa ve pratik bir rehberdir. Mezhepler bazı ayrıntılarda farklıdır; açık olmayan konuları bir âlime veya kafile görevlisine sorun.",
+    "bn": "এটি সংক্ষিপ্ত ব্যবহারিক নির্দেশিকা। কিছু খুঁটিনাটিতে মাযহাবভেদে পার্থক্য আছে; অস্পষ্ট বিষয়ে আলেম বা কাফেলার গাইডকে জিজ্ঞেস করুন।",
+    "fa": "این راهنمایی کوتاه و عملی است و مذاهب در برخی جزئیات اختلاف دارند. درباره آنچه روشن نیست از عالم یا راهنمای کاروان بپرسید."
+   },
+   "sections": [
+    {
+     "id": "shorten",
+     "title": {
+      "ar": "القصر",
+      "en": "Shortening (qasr)",
+      "ur": "قصر",
+      "id": "Qashar",
+      "tr": "Kısaltma (kasr)",
+      "bn": "কসর",
+      "fa": "قصر"
+     },
+     "items": [
+      {
+       "id": "which",
+       "title": {
+        "ar": "الظهر والعصر والعشاء ركعتان",
+        "en": "Dhuhr, ‘Asr and ‘Isha become two rak‘ahs",
+        "ur": "ظہر، عصر اور عشاء دو رکعت",
+        "id": "Zuhur, Asar dan Isya menjadi dua rakaat",
+        "tr": "Öğle, ikindi ve yatsı iki rekât",
+        "bn": "যোহর, আসর ও এশা দুই রাকাত",
+        "fa": "ظهر، عصر و عشا دو رکعت"
+       },
+       "body": {
+        "ar": "ولا تقصر الفجر ولا المغرب.",
+        "en": "Fajr and Maghrib are not shortened.",
+        "ur": "فجر اور مغرب میں قصر نہیں۔",
+        "id": "Subuh dan Magrib tidak diqashar.",
+        "tr": "Sabah ve akşam kısaltılmaz.",
+        "bn": "ফজর ও মাগরিবে কসর নেই।",
+        "fa": "فجر و مغرب قصر نمی‌شود."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       },
+       "quran": {
+        "surah": 4,
+        "from": 101,
+        "to": 101
+       }
+      },
+      {
+       "id": "distance",
+       "title": {
+        "ar": "المسافة نحو ثمانين كيلومترًا",
+        "en": "A distance of about 80 km",
+        "ur": "تقریباً اسی کلومیٹر کا فاصلہ",
+        "id": "Jarak sekitar 80 km",
+        "tr": "Yaklaşık 80 km mesafe",
+        "bn": "প্রায় ৮০ কিলোমিটার দূরত্ব",
+        "fa": "مسافتی حدود ۸۰ کیلومتر"
+       },
+       "body": {
+        "ar": "على قول الجمهور، ويبدأ القصر بعد مفارقة عمران بلدك. ومن العلماء من يرجعه إلى العرف.",
+        "en": "According to the majority; shortening begins once you leave your town. Some scholars leave it to custom.",
+        "ur": "جمہور کے نزدیک؛ قصر بستی سے نکلنے پر شروع۔ بعض علماء عرف پر چھوڑتے ہیں۔",
+        "id": "Menurut jumhur; qashar dimulai setelah meninggalkan batas kota. Sebagian ulama mengembalikannya pada kebiasaan.",
+        "tr": "Çoğunluğa göre; kısaltma şehirden çıkınca başlar. Bazı âlimler örfe bırakır. Hanefîlerde mesafe yaklaşık 90 km’dir.",
+        "bn": "অধিকাংশের মতে; শহর ছাড়ার পর কসর শুরু। কোনো কোনো আলেম প্রচলনের ওপর ছেড়ে দেন।",
+        "fa": "نزد جمهور؛ قصر پس از خروج از آبادی آغاز می‌شود. برخی عالمان آن را به عرف وا می‌گذارند."
+       }
+      },
+      {
+       "id": "stay",
+       "title": {
+        "ar": "مدة الإقامة",
+        "en": "Length of stay",
+        "ur": "قیام کی مدت",
+        "id": "Lama tinggal",
+        "tr": "Kalış süresi",
+        "bn": "অবস্থানের মেয়াদ",
+        "fa": "مدت اقامت"
+       },
+       "body": {
+        "ar": "من نوى إقامة أكثر من أربعة أيام أتم عند الجمهور، وعند الحنفية خمسة عشر يومًا.",
+        "en": "Whoever intends to stay more than four days prays in full according to the majority; for the Hanafis it is fifteen days.",
+        "ur": "چار دن سے زیادہ قیام کی نیت ہو تو جمہور کے نزدیک پوری نماز؛ احناف کے نزدیک پندرہ دن۔",
+        "id": "Yang berniat tinggal lebih dari empat hari salat sempurna menurut jumhur; menurut Hanafiyah lima belas hari.",
+        "tr": "Dört günden fazla kalmaya niyet eden çoğunluğa göre tam kılar; Hanefîlerde on beş gündür.",
+        "bn": "চার দিনের বেশি থাকার নিয়ত করলে অধিকাংশের মতে পূর্ণ নামাজ; হানাফি মতে পনেরো দিন।",
+        "fa": "هر که قصد اقامت بیش از چهار روز کند نزد جمهور کامل می‌خواند؛ نزد حنفیان پانزده روز."
+       }
+      }
+     ]
+    },
+    {
+     "id": "combine",
+     "title": {
+      "ar": "الجمع",
+      "en": "Combining (jam‘)",
+      "ur": "جمع",
+      "id": "Jamak",
+      "tr": "Birleştirme (cem)",
+      "bn": "একত্রীকরণ",
+      "fa": "جمع"
+     },
+     "items": [
+      {
+       "id": "pairs",
+       "title": {
+        "ar": "الظهر مع العصر، والمغرب مع العشاء",
+        "en": "Dhuhr with ‘Asr, and Maghrib with ‘Isha",
+        "ur": "ظہر عصر کے ساتھ، مغرب عشاء کے ساتھ",
+        "id": "Zuhur dengan Asar, Magrib dengan Isya",
+        "tr": "Öğle ile ikindi, akşam ile yatsı",
+        "bn": "যোহর-আসর, মাগরিব-এশা",
+        "fa": "ظهر با عصر و مغرب با عشا"
+       },
+       "body": {
+        "ar": "تقديمًا في وقت الأولى أو تأخيرًا إلى وقت الثانية عند الجمهور. والحنفية لا يرون الجمع إلا في عرفة ومزدلفة.",
+        "en": "Early in the first’s time or late in the second’s, according to the majority. The Hanafis combine only at Arafah and Muzdalifah.",
+        "ur": "جمہور کے نزدیک پہلی کے وقت تقدیماً یا دوسری کے وقت تاخیراً۔ احناف صرف عرفات و مزدلفہ میں۔",
+        "id": "Taqdim di waktu pertama atau ta’khir di waktu kedua menurut jumhur. Hanafiyah hanya di Arafah dan Muzdalifah.",
+        "tr": "Çoğunluğa göre ilkinin vaktinde (takdim) veya ikincisinin vaktinde (tehir). Hanefîler yalnız Arafat ve Müzdelife’de cem eder.",
+        "bn": "অধিকাংশের মতে প্রথমটির সময়ে বা দ্বিতীয়টির সময়ে। হানাফিরা শুধু আরাফা ও মুযদালিফায়।",
+        "fa": "نزد جمهور جمع تقدیم در وقت اول یا تأخیر در وقت دوم. حنفیان تنها در عرفه و مزدلفه جمع می‌کنند."
+       },
+       "source": {
+        "ar": "متفق عليه",
+        "en": "al-Bukhari and Muslim",
+        "ur": "متفق علیہ",
+        "id": "Muttafaq ‘alaih",
+        "tr": "Buhârî ve Müslim",
+        "bn": "বুখারি ও মুসলিম",
+        "fa": "متفق علیه"
+       }
+      }
+     ]
+    },
+    {
+     "id": "duas",
+     "title": {
+      "ar": "أدعية السفر",
+      "en": "Duas of travel",
+      "ur": "سفر کی دعائیں",
+      "id": "Doa safar",
+      "tr": "Yolculuk duaları",
+      "bn": "সফরের দোয়া",
+      "fa": "دعاهای سفر"
+     },
+     "items": [
+      {
+       "id": "travelDua",
+       "title": {
+        "ar": "دعاء السفر",
+        "en": "The dua of travel",
+        "ur": "دعائے سفر",
+        "id": "Doa bepergian",
+        "tr": "Yolculuk duası",
+        "bn": "সফরের দোয়া",
+        "fa": "دعای سفر"
+       },
+       "source": {
+        "ar": "رواه مسلم",
+        "en": "Muslim",
+        "ur": "صحیح مسلم",
+        "id": "HR. Muslim",
+        "tr": "Müslim",
+        "bn": "মুসলিম",
+        "fa": "مسلم"
+       },
+       "duas": [
+        "t-safar"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kidsWudu",
+   "symbol": "drop",
+   "checklist": "once",
+   "kids": true,
+   "title": {
+    "ar": "أتعلم الوضوء",
+    "en": "I learn wudu",
+    "ur": "میں وضو سیکھتا ہوں",
+    "id": "Aku belajar wudu",
+    "tr": "Abdest öğreniyorum",
+    "bn": "আমি অজু শিখি",
+    "fa": "وضو یاد می‌گیرم"
+   },
+   "intro": {
+    "ar": "نتوضأ قبل الصلاة لنقف بين يدي الله ونحن أنقياء.",
+    "en": "We make wudu before prayer so we stand before Allah clean.",
+    "ur": "نماز سے پہلے وضو کرتے ہیں تاکہ اللہ کے سامنے پاک کھڑے ہوں۔",
+    "id": "Kita berwudu sebelum salat agar menghadap Allah dalam keadaan suci.",
+    "tr": "Allah’ın huzuruna tertemiz çıkmak için namazdan önce abdest alırız.",
+    "bn": "নামাজের আগে অজু করি, যেন আল্লাহর সামনে পবিত্র হয়ে দাঁড়াই।",
+    "fa": "پیش از نماز وضو می‌گیریم تا پاک در برابر خدا بایستیم."
+   },
+   "sections": [
+    {
+     "id": "steps",
+     "title": {
+      "ar": "الخطوات بالترتيب",
+      "en": "The steps in order",
+      "ur": "ترتیب سے مراحل",
+      "id": "Langkah berurutan",
+      "tr": "Sırayla adımlar",
+      "bn": "ধারাবাহিক ধাপ",
+      "fa": "مراحل به ترتیب"
+     },
+     "items": [
+      {
+       "id": "bismillah",
+       "title": {
+        "ar": "أنوي وأقول: بسم الله",
+        "en": "I intend it and say: Bismillah",
+        "ur": "نیت کرتا ہوں اور کہتا ہوں: بسم اللہ",
+        "id": "Aku berniat dan mengucap: Bismillah",
+        "tr": "Niyet eder, “Bismillah” derim",
+        "bn": "নিয়ত করি ও বলি: বিসমিল্লাহ",
+        "fa": "نیت می‌کنم و می‌گویم: بسم الله"
+       }
+      },
+      {
+       "id": "hands",
+       "title": {
+        "ar": "أغسل كفيّ ثلاث مرات",
+        "en": "I wash my hands three times",
+        "ur": "ہاتھ تین بار دھوتا ہوں",
+        "id": "Aku membasuh kedua telapak tangan tiga kali",
+        "tr": "Ellerimi üç kez yıkarım",
+        "bn": "দুই হাতের কবজি তিনবার ধুই",
+        "fa": "دست‌هایم را سه بار می‌شویم"
+       }
+      },
+      {
+       "id": "mouth",
+       "title": {
+        "ar": "أتمضمض وأستنشق ثلاثًا",
+        "en": "I rinse my mouth and nose three times",
+        "ur": "تین بار کلی اور ناک میں پانی",
+        "id": "Aku berkumur dan membersihkan hidung tiga kali",
+        "tr": "Ağzıma ve burnuma üç kez su veririm",
+        "bn": "তিনবার কুলি করি ও নাকে পানি দিই",
+        "fa": "سه بار دهان و بینی را می‌شویم"
+       }
+      },
+      {
+       "id": "face",
+       "title": {
+        "ar": "أغسل وجهي ثلاثًا",
+        "en": "I wash my face three times",
+        "ur": "چہرہ تین بار دھوتا ہوں",
+        "id": "Aku membasuh wajah tiga kali",
+        "tr": "Yüzümü üç kez yıkarım",
+        "bn": "মুখ তিনবার ধুই",
+        "fa": "صورتم را سه بار می‌شویم"
+       }
+      },
+      {
+       "id": "arms",
+       "title": {
+        "ar": "أغسل يديّ إلى المرفقين: اليمنى ثم اليسرى",
+        "en": "I wash my arms to the elbows: right, then left",
+        "ur": "کہنیوں تک ہاتھ: دایاں پھر بایاں",
+        "id": "Aku membasuh tangan sampai siku: kanan lalu kiri",
+        "tr": "Kollarımı dirseklere kadar: önce sağ, sonra sol",
+        "bn": "কনুই পর্যন্ত হাত: ডান, তারপর বাম",
+        "fa": "دست‌ها تا آرنج: راست، سپس چپ"
+       }
+      },
+      {
+       "id": "head",
+       "title": {
+        "ar": "أمسح رأسي وأذنيّ مرة",
+        "en": "I wipe my head and ears once",
+        "ur": "سر اور کانوں کا ایک بار مسح",
+        "id": "Aku mengusap kepala dan telinga sekali",
+        "tr": "Başımı ve kulaklarımı bir kez mesh ederim",
+        "bn": "মাথা ও কান একবার মাসেহ করি",
+        "fa": "سر و گوش‌هایم را یک بار مسح می‌کنم"
+       }
+      },
+      {
+       "id": "feet",
+       "title": {
+        "ar": "أغسل قدميّ إلى الكعبين: اليمنى ثم اليسرى",
+        "en": "I wash my feet to the ankles: right, then left",
+        "ur": "ٹخنوں تک پاؤں: دایاں پھر بایاں",
+        "id": "Aku membasuh kaki sampai mata kaki: kanan lalu kiri",
+        "tr": "Ayaklarımı topuklara kadar: önce sağ, sonra sol",
+        "bn": "গোড়ালি পর্যন্ত পা: ডান, তারপর বাম",
+        "fa": "پاها تا قوزک: راست، سپس چپ"
+       }
+      },
+      {
+       "id": "after",
+       "title": {
+        "ar": "أقول الذكر بعد الوضوء",
+        "en": "I say the dhikr after wudu",
+        "ur": "وضو کے بعد کا ذکر پڑھتا ہوں",
+        "id": "Aku membaca doa setelah wudu",
+        "tr": "Abdest sonrası duayı okurum",
+        "bn": "অজুর পরের দোয়া পড়ি",
+        "fa": "ذکر پس از وضو را می‌گویم"
+       },
+       "duas": [
+        "h-10-1",
+        "h-10-2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kidsPrayer",
+   "symbol": "figure.stand",
+   "checklist": "once",
+   "kids": true,
+   "title": {
+    "ar": "أتعلم الصلاة",
+    "en": "I learn to pray",
+    "ur": "میں نماز سیکھتا ہوں",
+    "id": "Aku belajar salat",
+    "tr": "Namaz öğreniyorum",
+    "bn": "আমি নামাজ শিখি",
+    "fa": "نماز یاد می‌گیرم"
+   },
+   "intro": {
+    "ar": "ركعة واحدة من أولها إلى آخرها. تعلّمها مع والديك أو معلمك.",
+    "en": "One rak‘ah from start to finish. Learn it with your parents or teacher.",
+    "ur": "ایک رکعت شروع سے آخر تک۔ والدین یا استاد کے ساتھ سیکھیں۔",
+    "id": "Satu rakaat dari awal hingga akhir. Pelajari bersama orang tua atau guru.",
+    "tr": "Baştan sona bir rekât. Annen, baban veya öğretmeninle öğren.",
+    "bn": "শুরু থেকে শেষ এক রাকাত। বাবা-মা বা শিক্ষকের সঙ্গে শেখো।",
+    "fa": "یک رکعت از آغاز تا پایان. با پدر و مادر یا معلم یاد بگیر."
+   },
+   "notice": {
+    "ar": "تختلف المذاهب في بعض الهيئات، كموضع اليدين ورفعهما، وكلها ثابتة عن أهل العلم.",
+    "en": "The schools differ on some details, such as where to place and when to raise the hands.",
+    "ur": "ہاتھ باندھنے اور اٹھانے جیسی بعض تفصیلات میں مسالک کا اختلاف ہے۔",
+    "id": "Mazhab berbeda dalam sebagian rincian, seperti letak dan mengangkat tangan.",
+    "tr": "Ellerin yeri ve kaldırılması gibi bazı ayrıntılarda mezhepler farklıdır.",
+    "bn": "হাত রাখা ও তোলার মতো কিছু খুঁটিনাটিতে মাযহাবভেদে পার্থক্য আছে।",
+    "fa": "مذاهب در برخی جزئیات مانند جای دست‌ها و بلند کردن آن اختلاف دارند."
+   },
+   "sections": [
+    {
+     "id": "rakah",
+     "title": {
+      "ar": "الركعة الأولى",
+      "en": "The first rak‘ah",
+      "ur": "پہلی رکعت",
+      "id": "Rakaat pertama",
+      "tr": "Birinci rekât",
+      "bn": "প্রথম রাকাত",
+      "fa": "رکعت اول"
+     },
+     "items": [
+      {
+       "id": "stand",
+       "title": {
+        "ar": "أقف باتجاه القبلة وأنوي",
+        "en": "I stand facing the qiblah and intend the prayer",
+        "ur": "قبلہ رخ کھڑا ہو کر نیت کرتا ہوں",
+        "id": "Aku berdiri menghadap kiblat dan berniat",
+        "tr": "Kıbleye dönüp niyet ederim",
+        "bn": "কিবলামুখী হয়ে দাঁড়াই ও নিয়ত করি",
+        "fa": "رو به قبله می‌ایستم و نیت می‌کنم"
+       }
+      },
+      {
+       "id": "takbir",
+       "title": {
+        "ar": "أرفع يديّ وأقول: الله أكبر",
+        "en": "I raise my hands and say: Allahu akbar",
+        "ur": "ہاتھ اٹھا کر کہتا ہوں: اللہ اکبر",
+        "id": "Aku mengangkat tangan dan mengucap: Allahu akbar",
+        "tr": "Ellerimi kaldırır “Allahu ekber” derim",
+        "bn": "হাত তুলে বলি: আল্লাহু আকবার",
+        "fa": "دست‌ها را بالا می‌برم و می‌گویم: الله اکبر"
+       }
+      },
+      {
+       "id": "fatihah",
+       "title": {
+        "ar": "أقرأ الفاتحة ثم سورة قصيرة",
+        "en": "I recite al-Fatihah, then a short surah",
+        "ur": "سورہ فاتحہ پھر ایک چھوٹی سورت",
+        "id": "Aku membaca al-Fatihah lalu surah pendek",
+        "tr": "Fâtiha’yı, sonra kısa bir sûre okurum",
+        "bn": "সূরা ফাতিহা, তারপর একটি ছোট সূরা",
+        "fa": "فاتحه و سپس سوره‌ای کوتاه می‌خوانم"
+       },
+       "quran": {
+        "surah": 1,
+        "from": 1,
+        "to": 7
+       }
+      },
+      {
+       "id": "ruku",
+       "title": {
+        "ar": "أركع وأقول: سبحان ربي العظيم",
+        "en": "I bow and say: Subhana Rabbiyal-‘Azim",
+        "ur": "رکوع میں کہتا ہوں: سبحان ربی العظیم",
+        "id": "Aku rukuk dan mengucap: Subhana Rabbiyal ‘Azhim",
+        "tr": "Rükûda “Sübhâne Rabbiye’l-azîm” derim",
+        "bn": "রুকুতে বলি: সুবহানা রাব্বিয়াল আযিম",
+        "fa": "رکوع می‌کنم و می‌گویم: سبحان ربی العظیم"
+       },
+       "duas": [
+        "h-18-1"
+       ]
+      },
+      {
+       "id": "rise",
+       "title": {
+        "ar": "أرفع وأقول: سمع الله لمن حمده، ربنا ولك الحمد",
+        "en": "I rise and say: Sami‘a-llahu liman hamidah, Rabbana wa lakal-hamd",
+        "ur": "اٹھ کر کہتا ہوں: سمع اللہ لمن حمدہ، ربنا ولک الحمد",
+        "id": "Aku bangkit: Sami‘allahu liman hamidah, Rabbana wa lakal hamd",
+        "tr": "Doğrulur “Semiallahu limen hamideh, Rabbenâ ve leke’l-hamd” derim",
+        "bn": "উঠে বলি: সামিআল্লাহু লিমান হামিদাহ, রাব্বানা ওয়া লাকাল হামদ",
+        "fa": "برمی‌خیزم و می‌گویم: سمع الله لمن حمده، ربنا ولک الحمد"
+       },
+       "duas": [
+        "h-19-1",
+        "h-19-2"
+       ]
+      },
+      {
+       "id": "sujud",
+       "title": {
+        "ar": "أسجد وأقول: سبحان ربي الأعلى",
+        "en": "I prostrate and say: Subhana Rabbiyal-A‘la",
+        "ur": "سجدے میں کہتا ہوں: سبحان ربی الاعلیٰ",
+        "id": "Aku sujud dan mengucap: Subhana Rabbiyal A‘la",
+        "tr": "Secdede “Sübhâne Rabbiye’l-a‘lâ” derim",
+        "bn": "সিজদায় বলি: সুবহানা রাব্বিয়াল আলা",
+        "fa": "سجده می‌کنم و می‌گویم: سبحان ربی الاعلی"
+       },
+       "duas": [
+        "h-20-1"
+       ]
+      },
+      {
+       "id": "sit",
+       "title": {
+        "ar": "أجلس وأقول: رب اغفر لي، ثم أسجد ثانية",
+        "en": "I sit and say: Rabbi-ghfir li, then prostrate again",
+        "ur": "بیٹھ کر کہتا ہوں: رب اغفر لی، پھر دوسرا سجدہ",
+        "id": "Aku duduk: Rabbighfir li, lalu sujud lagi",
+        "tr": "Oturur “Rabbiğfir lî” der, tekrar secde ederim",
+        "bn": "বসে বলি: রাব্বিগফির লি, আবার সিজদা করি",
+        "fa": "می‌نشینم و می‌گویم: رب اغفر لی، سپس دوباره سجده می‌کنم"
+       },
+       "duas": [
+        "h-21-1"
+       ]
+      },
+      {
+       "id": "tashahhud",
+       "title": {
+        "ar": "في آخر الصلاة: التشهد ثم السلام يمينًا ويسارًا",
+        "en": "At the end: the tashahhud, then salam to the right and left",
+        "ur": "آخر میں تشہد پھر دائیں بائیں سلام",
+        "id": "Di akhir: tasyahud lalu salam ke kanan dan kiri",
+        "tr": "Sonunda teşehhüd, sonra sağa ve sola selam",
+        "bn": "শেষে তাশাহহুদ, তারপর ডানে-বামে সালাম",
+        "fa": "در پایان: تشهد و سپس سلام به راست و چپ"
+       },
+       "duas": [
+        "h-23-1",
+        "h-24-1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -8,6 +8,7 @@ struct QuranReaderView: View {
     enum Start: Hashable { case surah(Int, ayah: Int?), page(Int) }
 
     @Environment(AppModel.self) private var model
+    @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
     @State private var start: Start
     @State private var ayahs: [Ayah] = []
@@ -63,8 +64,13 @@ struct QuranReaderView: View {
                             presenting: selected) { ayah in
             Button("quran.playFromHere") { play(from: ayah) }
             Button("quran.repeatAyah") { play(from: ayah, single: true, repeatEach: 3) }
+            Button("recite.fromHere") {
+                let last = model.content.quran?.surahs.first { $0.id == ayah.surah }?.ayahCount ?? ayah.number
+                router.push(.recite(surah: ayah.surah, from: ayah.number, to: min(last, ayah.number + 9)))
+            }
             Button("quran.addBookmark") { bookmark(ayah) }
             Button("quran.tafsirAndTranslation") { tafsirAyah = ayah }
+            if model.remote.isEnabled("assistant") { Button("ask.title") { router.push(.askAyah(surah: ayah.surah, ayah: ayah.number)) } }
             Button("common.copy") { UIPasteboard.general.string = shareText(ayah) }
         }
         .preferredColorScheme(themeRaw.isEmpty ? nil : theme.scheme)
@@ -199,13 +205,13 @@ struct QuranReaderView: View {
         let session = QuranSession(dayKey: DayKey.key(Date(), zone: model.timeZone),
                                    pagesRead: pagesSeen.count, ayahsRead: 0, seconds: seconds)
         context.insert(session)
-        // Advance an active khatma if the reader went past its current page.
-        if let maxPage = pagesSeen.max() {
-            let plans = (try? context.fetch(FetchDescriptor<KhatmaPlan>(predicate: #Predicate { $0.completedAt == nil }))) ?? []
-            for plan in plans where maxPage >= plan.currentPage && maxPage <= plan.totalPages {
-                plan.currentPage = maxPage + 1
-                if plan.currentPage > plan.totalPages { plan.completedAt = Date() }
-            }
+        // Advance an active khatma over the pages read from its place on. Opening a page far
+        // ahead (a search result, a bookmark) does not skip what lies between.
+        let plans = (try? context.fetch(FetchDescriptor<KhatmaPlan>(predicate: #Predicate { $0.completedAt == nil }))) ?? []
+        for plan in plans {
+            var next = plan.currentPage
+            while pagesSeen.contains(next) { next += 1 }
+            if next > plan.currentPage { plan.move(to: next, zone: model.timeZone) }
         }
     }
 
@@ -359,8 +365,14 @@ struct AudioMiniPlayer: View {
                 Picker("audio.rangeRepeat", selection: Binding(get: { audio.rangeRepeat }, set: { audio.rangeRepeat = $0 })) {
                     ForEach([1, 2, 3, 5], id: \.self) { Text(verbatim: "\($0)").tag($0) }
                 }
-                Picker("audio.sleepTimer", selection: Binding(get: { audio.sleepTimerMinutes ?? 0 }, set: { audio.sleepTimerMinutes = $0 == 0 ? nil : $0 })) {
+                Picker("audio.sleepTimer", selection: Binding(
+                    get: { audio.sleepAtSurahEnd ? -1 : audio.sleepTimerMinutes ?? 0 },
+                    set: { v in
+                        audio.sleepTimerMinutes = v > 0 ? v : nil
+                        audio.sleepAtSurahEnd = v == -1
+                    })) {
                     Text("audio.off").tag(0)
+                    Text("audio.untilSurahEnd").tag(-1)
                     ForEach([10, 20, 30, 60], id: \.self) { Text(L10n.t("audio.minutes", $0)).tag($0) }
                 }
                 Button("audio.stop", role: .destructive) { audio.stop() }

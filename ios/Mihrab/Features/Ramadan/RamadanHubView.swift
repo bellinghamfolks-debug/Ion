@@ -61,6 +61,8 @@ struct RamadanHubView: View {
                     .accessibilityElement(children: .combine)
                 }
             }
+            if h.isRamadan { Section { KhatmaTodayRow() } }
+            RamadanAlarmSection()
             if let first = ramadanStart {
                 Section("ramadan.timetable") {
                     let count = cal.daysInMonth(year: ramadanYear, month: 9)
@@ -95,6 +97,9 @@ struct RamadanHubView: View {
                     LabeledContent("occasion.eidAlFitr", value: gregorian(eid))
                     let d = daysBetween(model.today, eid)
                     if d > 0 { Text(L10n.t("ramadan.daysUntil", d)).foregroundStyle(.secondary) }
+                    if let guide = ContentRepository.guide("eidFitr") {
+                        NavigationLink(value: Route.guide(guide.id)) { MihrabRowLabel(title: L10n.t("ramadan.eidGuide"), systemImage: "sparkles") }
+                    }
                     Text("ramadan.eidNote").font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -102,6 +107,19 @@ struct RamadanHubView: View {
         .mihrabScreen(.more)
         .navigationTitle("ramadan.title")
         .trackScreen("ramadan")
+    }
+
+    /// Today's khatma share, or the way to start one.
+    private struct KhatmaTodayRow: View {
+        @Environment(AppModel.self) private var model
+        @Query(filter: #Predicate<KhatmaPlan> { $0.completedAt == nil }, sort: \KhatmaPlan.startDate, order: .reverse) private var plans: [KhatmaPlan]
+        var body: some View {
+            if let plan = plans.first {
+                NavigationLink(value: Route.khatma) { KhatmaTodayText(plan: plan, pace: plan.pace(on: model.now, zone: model.timeZone)) }
+            } else {
+                NavigationLink(value: Route.khatma) { MihrabListLabel("khatma.new", systemImage: "flag.checkered") }
+            }
+        }
     }
 
     private func timeTile(_ title: LocalizedStringKey, _ date: Date, systemImage: String) -> some View {
@@ -133,6 +151,23 @@ struct LaylatAlQadrView: View {
         let year = h.month > 9 ? h.year + 1 : h.year
         List {
             Section { Text("ramadan.lastTen.body") }
+            if h.isRamadan, h.day >= 20, let moment = model.moment {
+                Section("ramadan.tonight") {
+                    // The night that has begun, or the one that begins at maghrib today.
+                    let night = model.now < moment.today.fajr ? h.day : h.day + 1
+                    let start = model.now < moment.today.fajr ? moment.today.maghrib.addingTimeInterval(-86_400) : moment.today.maghrib
+                    let fajr = model.now < moment.today.fajr ? moment.today.fajr : moment.tomorrow.fajr
+                    if night <= 30 {
+                        LabeledContent(L10n.t("ramadan.nightNumber", night), value: L10n.t(night % 2 == 1 ? "ramadan.oddNight" : "ramadan.evenNight"))
+                    }
+                    LabeledContent("ramadan.lastThirdStarts", value: TimeText.time(fajr.addingTimeInterval(-fajr.timeIntervalSince(start) / 3), zone: model.timeZone, settings: model.settings))
+                    LabeledContent("ramadan.suhoorEnds", value: TimeText.time(fajr, zone: model.timeZone, settings: model.settings))
+                }
+            }
+            if let guide = ContentRepository.guide("lastTen") {
+                GuideSections(guide: guide)
+                LastTenProgress(year: year)
+            }
             Section("ramadan.oddNights") {
                 ForEach([21, 23, 25, 27, 29], id: \.self) { night in
                     // The night of day N begins at maghrib of day N-1.
@@ -151,6 +186,86 @@ struct LaylatAlQadrView: View {
     }
 }
 
+
+/// How many deeds were ticked on each of the ten nights, as a row of lanterns.
+struct LastTenProgress: View {
+    let year: Int
+    @Environment(AppModel.self) private var model
+    @Query(filter: #Predicate<RoutineLog> { $0.guide == "lastTen" }) private var logs: [RoutineLog]
+
+    var body: some View {
+        let cal = model.settings.hijriCalendar
+        let total = ContentRepository.guide("lastTen")?.tickableItems.count ?? 1
+        Section("ramadan.myNights") {
+            ForEach(21...cal.daysInMonth(year: year, month: 9), id: \.self) { night in
+                if let eve = cal.civilDate(for: HijriDate(year: year, month: 9, day: night - 1)), eve <= model.today {
+                    let key = String(format: "%04d-%02d-%02d", eve.year, eve.month, eve.day)
+                    let n = logs.first { $0.dayKey == key }?.items.count ?? 0
+                    HStack(spacing: 12) {
+                        GlyphView(.ramadan, size: 24, weight: n > 0 ? 1.2 : 0.8).foregroundStyle(n > 0 ? MihrabPalette.goldAdaptive : MihrabPalette.textSecondary.opacity(0.5))
+                        Text(L10n.t("ramadan.nightNumber", night))
+                        Spacer()
+                        Text(L10n.t("guide.progress", n, total)).font(.subheadline).foregroundStyle(MihrabPalette.textSecondary)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            }
+        }
+    }
+}
+
+/// Suhoor, imsak and iftar alarms, on the days of Ramadan only.
+struct RamadanAlarmSection: View {
+    @Environment(AppModel.self) private var model
+    @State private var center = PrayerAlarmCenter.shared
+    @State private var asking = false
+
+    var body: some View {
+        Section {
+            if center.access == .unsupported {
+                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
+            } else {
+                Toggle("ramadanAlarm.suhoorToggle", isOn: allowed(
+                    get: { center.ramadan.suhoorMinutesBeforeFajr != nil }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 ? 45 : nil }))
+                if let minutes = center.ramadan.suhoorMinutesBeforeFajr {
+                    Picker("ramadanAlarm.suhoorBefore", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
+                        ForEach([15, 20, 30, 45, 60, 75, 90, 120], id: \.self) { Text(L10n.t("ramadanAlarm.beforeFajr", $0)).tag($0) }
+                    }
+                }
+                Toggle("ramadanAlarm.imsakToggle", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
+                Toggle("ramadanAlarm.iftarToggle", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))
+                if center.ramadan.isOn && center.access == .denied {
+                    Label("alarms.denied", systemImage: "exclamationmark.triangle").foregroundStyle(.orange)
+                    Button("notifications.openSettings") {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    }
+                }
+                if let next = center.nextRamadan {
+                    LabeledContent("alarms.next") {
+                        Text(verbatim: "\(L10n.t("ramadanAlarm.\(next.kind.rawValue)")) \(TimeText.time(next.fire, zone: model.timeZone, settings: model.settings))")
+                    }
+                }
+            }
+        } header: { Text("ramadanAlarm.section") } footer: { Text("ramadanAlarm.footer") }
+        .disabled(asking)
+        .onAppear { center.refreshAccess() }
+        .onChange(of: center.ramadan) { _, _ in model.prayerAlarmsChanged() }
+    }
+
+    /// Asks for the alarm permission before the first switch goes on.
+    private func allowed(get: @escaping () -> Bool, set: @escaping (Bool) -> Void) -> Binding<Bool> {
+        Binding(get: get, set: { on in
+            guard on, center.access != .allowed else { set(on); return }
+            Task {
+                asking = true
+                let ok = await center.requestAccess()
+                asking = false
+                set(ok)
+                if !ok, UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(L10n.t("alarms.denied")) }
+            }
+        })
+    }
+}
 
 /// Ramadan's night: the crescent over the skyline and fanous lanterns swaying on their chains.
 struct RamadanHeader: View {

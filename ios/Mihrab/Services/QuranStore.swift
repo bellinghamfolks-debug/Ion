@@ -115,10 +115,21 @@ final class QuranStore: @unchecked Sendable {
     }
 
     private func mapAyah(_ r: SQLiteDatabase.Row) -> Ayah {
-        var a = Ayah(id: r.int(0), surah: r.int(1), number: r.int(2), text: r.string(3), juz: r.int(4),
+        let surah = r.int(1), number = r.int(2)
+        var a = Ayah(id: r.int(0), surah: surah, number: number,
+                     text: Self.withoutOpeningBasmala(r.string(3), surah: surah, ayah: number), juz: r.int(4),
                      page: r.int(5), hizbQuarter: r.int(6), sajda: r.int(7))
-        a.spoken = Self.speakable(r.string(8))
+        a.spoken = Self.withoutOpeningBasmala(Self.speakable(r.string(8)), surah: surah, ayah: number)
         return a
+    }
+
+    /// The source writes the basmala that opens a surah on the same line as its first ayah. The
+    /// reader shows it above the surah, so it is set apart here; no letter of the ayah changes.
+    static func withoutOpeningBasmala(_ text: String, surah: Int, ayah: Int) -> String {
+        guard ayah == 1, surah != 1, surah != 9 else { return text }
+        let parts = text.split(separator: " ", maxSplits: 4, omittingEmptySubsequences: true)
+        guard parts.count == 5, ArabicNormalizer.normalize(String(parts[0])) == "بسم" else { return text }
+        return String(parts[4])
     }
 
     /// Waqf signs, small high letters and tatweel removed; letters and vowel marks kept.
@@ -181,6 +192,13 @@ final class QuranStore: @unchecked Sendable {
             WHERE ayah_fts MATCH ? ORDER BY a.id LIMIT ?
             """, [.s(terms), .i(limit)], map: mapAyah)) ?? []
         return rows.map { SearchHit(ayah: $0, surahName: names[$0.surah] ?? "") }
+    }
+
+    /// Every ayah's everyday spelling in mushaf order, for finding where a piece of text comes from.
+    func allSimpleTexts() -> [(id: Int, surah: Int, number: Int, text: String)] {
+        (try? db.query("SELECT id, surah, number, text_simple FROM ayah ORDER BY id") { r in
+            (r.int(0), r.int(1), r.int(2), Self.withoutOpeningBasmala(r.string(3), surah: r.int(1), ayah: r.int(2)))
+        }) ?? []
     }
 
     func hadith(id: Int, language: String) -> HadithEntry? {

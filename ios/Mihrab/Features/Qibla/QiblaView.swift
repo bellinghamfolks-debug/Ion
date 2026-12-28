@@ -14,6 +14,8 @@ struct QiblaView: View {
     @State private var lastRaw: Double?
     @State private var lastDetent: Int?
     @AppStorage("qibla.show3D") private var show3D = false
+    @AppStorage("qibla.tone") private var toneOn = false
+    @State private var tone = QiblaTone()
 
     var body: some View {
         Group {
@@ -29,8 +31,16 @@ struct QiblaView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)
-        .onAppear { heading.start(); audioGuidance = UIAccessibility.isVoiceOverRunning }
-        .onDisappear { heading.stop(); SpeechService.shared.stop() }
+        .onAppear {
+            heading.start()
+            audioGuidance = UIAccessibility.isVoiceOverRunning && !toneOn
+            if toneOn { tone.start() }
+        }
+        .onDisappear { heading.stop(); SpeechService.shared.stop(); tone.stop() }
+        .onChange(of: toneOn) { _, on in
+            // Sounds and speech would cover each other: the tone guides, the words stay on the screen.
+            if on { audioGuidance = false; tone.start() } else { tone.stop() }
+        }
         .onChange(of: heading.heading) { _, h in if let h { track(h) } }
     }
 
@@ -102,6 +112,8 @@ struct QiblaView: View {
                         }
                         .pickerStyle(.segmented)
                         Toggle("qibla.audioGuidance", isOn: $audioGuidance)
+                        Toggle("qibla.toneGuidance", isOn: $toneOn)
+                        Text("qibla.toneHint").font(.footnote).foregroundStyle(MihrabPalette.ivory.opacity(0.7))
                         Text("qibla.tips").font(.footnote).foregroundStyle(MihrabPalette.ivory.opacity(0.7))
                     }
                     .padding()
@@ -164,6 +176,7 @@ struct QiblaView: View {
         lastRaw = raw
         guard let loc = model.settings.location else { return }
         let off = angleDelta(raw, Qibla.bearing(from: loc.coordinates))
+        tone.offset = off
         if abs(off) <= 30 {
             let detent = Int((off / 5).rounded())
             if detent != lastDetent, detent != 0 { Haptics.tap() }

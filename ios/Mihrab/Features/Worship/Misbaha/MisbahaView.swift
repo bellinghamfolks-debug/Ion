@@ -155,6 +155,8 @@ struct MisbahaView: View {
     @AppStorage("misbaha.haptics") private var hapticsOn = true
     @AppStorage("misbaha.keepAwake") private var keepAwake = true
     @AppStorage("misbaha.showMeaning") private var showMeaning = true
+    @State private var listener = SpeechListener()
+    @State private var voiceCounter = DhikrVoiceCounter(phrase: "")
 
     var body: some View {
         ZStack {
@@ -172,6 +174,8 @@ struct MisbahaView: View {
                     MisbahaString(offset: beadOffset, material: material, round: max(1, min(misbaha.target == 0 ? 33 : misbaha.target, 100)))
                         .frame(height: min(150, geo.size.height * 0.2))
                         .padding(.horizontal, -10)
+                    if listener.isListening { Text("misbaha.listening").font(.footnote).foregroundStyle(MihrabPalette.goldLight) }
+                    if let problem = listener.problem { ListeningProblemView(problem: problem).padding(.horizontal) }
                     controls
                         .padding(.horizontal)
                         .padding(.bottom, 8)
@@ -218,7 +222,9 @@ struct MisbahaView: View {
             MisbahaFeedback.shared.hapticsOn = hapticsOn
             UIApplication.shared.isIdleTimerDisabled = keepAwake
         }
-        .onDisappear { UIApplication.shared.isIdleTimerDisabled = false }
+        .onDisappear { listener.stop(); UIApplication.shared.isIdleTimerDisabled = false }
+        // Another dhikr was chosen, or a sequence moved to its next step: listen for its words.
+        .onChange(of: misbaha.preset.id) { _, _ in if listener.isListening { listener.stop(); startVoice() } }
         .onChange(of: soundOn) { _, v in MisbahaFeedback.shared.soundOn = v }
         .onChange(of: hapticsOn) { _, v in MisbahaFeedback.shared.hapticsOn = v }
         .onChange(of: keepAwake) { _, v in UIApplication.shared.isIdleTimerDisabled = v }
@@ -331,6 +337,7 @@ struct MisbahaView: View {
             }
             .accessibilityElement(children: .combine)
             Spacer()
+            control(listener.isListening ? "waveform" : "mic", key: listener.isListening ? "misbaha.voiceOff" : "misbaha.voiceOn", enabled: true) { toggleVoice() }
             control("arrow.counterclockwise", key: "common.reset", enabled: misbaha.count > 0) { confirmReset = true }
         }
     }
@@ -351,7 +358,7 @@ struct MisbahaView: View {
 
     // MARK: Actions
 
-    private func count() {
+    private func count(spoken: Bool = false) {
         let event = misbaha.increment(context: context, tracking: model.worshipTrackingEnabled, zone: model.timeZone)
         AnalyticsService.shared.count("misbaha_count")
         withAnimation(reduceMotion ? nil : .spring(response: 0.32, dampingFraction: 0.72)) {
@@ -366,7 +373,8 @@ struct MisbahaView: View {
         case .round, .stepDone: MisbahaFeedback.shared.roundComplete()
         case .goal: MisbahaFeedback.shared.goalComplete()
         }
-        if voiceOver {
+        // While counting by voice nothing is spoken: the microphone would hear it as dhikr.
+        if voiceOver, !spoken, !listener.isListening {
             // Keep VoiceOver on the counter and say the new number (or that a round is complete).
             counterFocused = true
             let text = event == .bead ? TimeText.number(misbaha.count, settings: model.settings)
@@ -374,6 +382,22 @@ struct MisbahaView: View {
             var message = AttributedString(text)
             message.accessibilitySpeechAnnouncementPriority = event == .bead ? .default : .high
             AccessibilityNotification.Announcement(message).post()
+        }
+    }
+
+    private func toggleVoice() {
+        if listener.isListening { listener.stop(); SpeechService.shared.say(L10n.t("misbaha.voiceStopped")) } else { startVoice() }
+    }
+
+    private func startVoice() {
+        voiceCounter = DhikrVoiceCounter(phrase: misbaha.preset.arabic)
+        Task {
+            await listener.start(language: "ar-SA", hints: [ArabicNormalizer.normalize(misbaha.preset.arabic)]) { text, isFinal in
+                let new = voiceCounter.update(transcript: text)
+                if new > 0 { for _ in 0..<new { count(spoken: true) } }
+                if isFinal { voiceCounter.closeSegment() }
+            }
+            if listener.isListening { MisbahaFeedback.shared.tick() }
         }
     }
 

@@ -8,7 +8,7 @@ struct MihrabApp: App {
     @State private var model = AppModel()
     @State private var router = AppRouter.shared
     @Environment(\.scenePhase) private var scenePhase
-    private let container = WorshipSchema.makeContainer()
+    private let container = WorshipSchema.shared
 
     @State private var showLaunch = !ProcessInfo.processInfo.arguments.contains("-uitest.skipLaunch")
 
@@ -68,12 +68,30 @@ struct MihrabApp: App {
     }
 }
 
+/// The simplified app: one stack over the large-button home.
+private struct SimpleRootView: View {
+    @Environment(AppRouter.self) private var router
+    var body: some View {
+        @Bindable var router = router
+        NavigationStack(path: $router.homePath) { SimpleHomeView().routeDestinations() }
+    }
+}
+
+private extension View {
+    /// On iPad the tabs become a sidebar when there is room.
+    @ViewBuilder
+    func adaptiveTabs() -> some View {
+        if #available(iOS 18.0, *) { tabViewStyle(.sidebarAdaptable) } else { self }
+    }
+}
+
 struct RootView: View {
     @Environment(AppModel.self) private var model
+    @AppStorage(SimpleHomeView.storageKey) private var simple = false
 
     var body: some View {
         if model.hasCompletedOnboarding {
-            RootTabView()
+            if simple { SimpleRootView() } else { RootTabView() }
         } else {
             OnboardingView()
         }
@@ -118,6 +136,7 @@ struct RootTabView: View {
             .tabItem { Label { Text("tab.more") } icon: { Image(uiImage: TabIcons.shared.more) } }
             .tag(AppTab.more)
         }
+        .adaptiveTabs()
         .tint(router.tab.section.tint)
         .sensoryFeedback(.selection, trigger: router.tab)
         .onChange(of: router.pendingPrayerLog != nil) { _, has in
@@ -186,6 +205,20 @@ extension View {
             case .reciterDownloads: ReciterDownloadsView()
             case .quranSettings: QuranSettingsView()
             case .prayerAlert(let p): PrayerAlertDetail(prayer: p)
+            case .guide(let id): GuideView(guideID: id)
+            case .hajj: HajjHubView()
+            case .ritualCounter(let kind): RitualCounterView(kind: kind)
+            case .travel: TravelView()
+            case .recite(let s, let from, let to): RecitationCheckView(surah: s, from: from, to: to)
+            case .hifz: HifzView()
+            case .meaningSearch(let q): MeaningSearchView(initial: q)
+            case .askAyah(let s, let a): AskAyahView(surah: s, ayah: a)
+            case .mushafCamera: MushafCameraView()
+            case .voiceCommands: VoiceCommandView()
+            case .hadithCheck: HadithCheckView()
+            case .groups: GroupsView()
+            case .group(let code): GroupView(code: code)
+            case .kids: KidsCornerView()
             }
         }
     }

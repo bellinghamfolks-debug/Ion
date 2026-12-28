@@ -30,10 +30,20 @@ struct MoreView: View {
                 NavigationLink(value: Route.ramadan) { MihrabListLabel("ramadan.title", systemImage: "moon.stars") }
                 NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
                     .accessibilityIdentifier("more.zakat") // l10n-ignore (UI test identifier)
+                NavigationLink(value: Route.hajj) { MihrabListLabel("hajj.title", systemImage: "building.columns.fill") }
+                    .accessibilityIdentifier("more.hajj") // l10n-ignore (UI test identifier)
+                NavigationLink(value: Route.travel) { MihrabListLabel("travel.title", systemImage: "airplane") }
                 if model.remote.isEnabled("assistant") {
                     NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkles") }
                         .accessibilityIdentifier("more.assistant") // l10n-ignore (UI test identifier)
                 }
+            }
+            Section {
+                NavigationLink(value: Route.voiceCommands) { MihrabListLabel("voice.title", systemImage: "mic") }
+                NavigationLink(value: Route.hadithCheck) { MihrabListLabel("hadithCheck.title", systemImage: "checkmark.seal") }
+                NavigationLink(value: Route.groups) { MihrabListLabel("groups.title", systemImage: "person.3") }
+                NavigationLink(value: Route.kids) { MihrabListLabel("kids.title", systemImage: "star") }
+                    .accessibilityIdentifier("more.kids") // l10n-ignore (UI test identifier)
             }
             Section {
                 NavigationLink(value: Route.settings) { MihrabListLabel("settings.title", systemImage: "gearshape") }
@@ -85,6 +95,7 @@ struct SettingsView: View {
     @State private var restartNotice = false
     @State private var showPicker = false
     @AppStorage("sounds.enabled") private var appSounds = true
+    @AppStorage(SimpleHomeView.storageKey) private var simpleMode = false
 
     var body: some View {
         @Bindable var model = model
@@ -122,6 +133,9 @@ struct SettingsView: View {
                 Toggle("settings.showNight", isOn: $model.settings.showMidnightAndLastThird)
                 Toggle("settings.liveActivity", isOn: $model.liveActivityEnabled)
             }
+            Section {
+                Toggle("simple.toggle", isOn: $simpleMode)
+            } footer: { Text("simple.footer") }
             Section("settings.accessibility") {
                 Toggle("settings.haptics", isOn: $model.hapticsEnabled)
                 Toggle("settings.sounds", isOn: $appSounds)
@@ -193,6 +207,8 @@ struct DataExporter {
             var bookmarks: [[String: String]] = []
             var khatmas: [[String: String]] = []
             var dhikr: [[String: String]] = []
+            var guides: [[String: String]] = []
+            var hifz: [[String: String]] = []
             var exportedAt = ISO8601DateFormatter().string(from: Date())
         }
         var d = Dump()
@@ -211,6 +227,10 @@ struct DataExporter {
         }
         d.bookmarks = ((try? context.fetch(FetchDescriptor<QuranBookmark>())) ?? []).map {
             ["surah": "\($0.surah)", "ayah": "\($0.ayah)", "note": $0.note, "created": iso.string(from: $0.createdAt)]
+        }
+        d.guides = ((try? context.fetch(FetchDescriptor<RoutineLog>())) ?? []).map { ["guide": $0.guide, "day": $0.dayKey, "items": $0.itemsRaw] }
+        d.hifz = ((try? context.fetch(FetchDescriptor<HifzItem>())) ?? []).map {
+            ["surah": "\($0.surah)", "from": "\($0.from)", "to": "\($0.to)", "due": iso.string(from: $0.dueAt), "repetitions": "\($0.repetitions)"]
         }
         d.khatmas = ((try? context.fetch(FetchDescriptor<KhatmaPlan>())) ?? []).map {
             ["title": $0.title, "start": iso.string(from: $0.startDate), "days": "\($0.targetDays)", "currentPage": "\($0.currentPage)"]

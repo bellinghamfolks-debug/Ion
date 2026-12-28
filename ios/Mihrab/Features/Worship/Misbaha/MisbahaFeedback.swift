@@ -144,7 +144,8 @@ final class MisbahaFeedback {
     /// While the app plays the adhan or a recitation (the playback session), that session stays.
     private static func useAmbientSession() {
         let session = AVAudioSession.sharedInstance()
-        guard session.category != .playback else { return }
+        // Neither while listening through the microphone: changing the session would cut it off.
+        guard session.category != .playback, session.category != .playAndRecord else { return }
         try? session.setCategory(.ambient, options: [.mixWithOthers])
     }
 

@@ -33,6 +33,8 @@ struct QuranHomeView: View {
                     Button { router.push(.reciterDownloads) } label: { Label("quran.downloads", systemImage: "arrow.down.circle") }
                     Button { router.push(.quranSettings) } label: { Label("quran.settings", systemImage: "textformat.size") }
                     Button { router.push(.khatma) } label: { Label("khatma.title", systemImage: "flag.checkered") }
+                    Button { router.push(.hifz) } label: { Label("hifz.title", systemImage: "brain.head.profile") }
+                    Button { router.push(.mushafCamera) } label: { Label("scan.title", systemImage: "camera.viewfinder") }
                 } label: { GlyphView(.more, size: 22) }
                 .accessibilityLabel(Text("common.more"))
             }
@@ -103,6 +105,11 @@ struct QuranHomeView: View {
                     }
                 }
             } else {
+                if model.remote.isEnabled("assistant") {
+                    Section {
+                        Button { router.push(.meaningSearch(query)) } label: { MihrabRowLabel(title: L10n.t("meaning.searchFor", query), subtitle: L10n.t("meaning.subtitle"), systemImage: "sparkle.magnifyingglass") }
+                    }
+                }
                 QuranSearchResults(store: store, query: query)
             }
         }

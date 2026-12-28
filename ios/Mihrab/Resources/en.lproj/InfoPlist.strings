@@ -1,3 +1,7 @@
 "CFBundleDisplayName" = "Mihrab";
 "NSLocationWhenInUseUsageDescription" = "Mihrab uses your location to calculate prayer times and the Qibla direction on your device only. It is never sent to a server.";
 "NSMotionUsageDescription" = "Mihrab uses motion sensors to steady the compass and detect magnetic interference on the Qibla screen.";
+"NSMicrophoneUsageDescription" = "Mihrab listens only when you press the microphone button: for spoken commands, counting dhikr and rounds, and reciting from memory. Nothing is recorded.";
+"NSSpeechRecognitionUsageDescription" = "Mihrab turns your speech into text to follow a command, count dhikr or compare your recitation with the mushaf. Nothing is recorded.";
+"NSCameraUsageDescription" = "Mihrab uses the camera to find which ayahs are on a printed page. Pictures are not kept and do not leave your device.";
+"NSAlarmKitUsageDescription" = "Mihrab uses alarms to alert you at the prayer times you choose, even in Silent mode.";

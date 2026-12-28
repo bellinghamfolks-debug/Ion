@@ -30,7 +30,9 @@ final class AudioPlayerService {
     /// Times the whole range is repeated.
     var rangeRepeat = 1
     /// Stop playback after this many minutes (sleep timer), or nil.
-    var sleepTimerMinutes: Int? { didSet { scheduleSleepTimer() } }
+    var sleepTimerMinutes: Int? { didSet { if sleepTimerMinutes != nil { sleepAtSurahEnd = false }; scheduleSleepTimer() } }
+    /// Stop when the surah being recited ends.
+    var sleepAtSurahEnd = false { didSet { if sleepAtSurahEnd, sleepTimerMinutes != nil { sleepTimerMinutes = nil } } }
 
     private var player: AVPlayer?
     private var index = 0
@@ -218,6 +220,11 @@ final class AudioPlayerService {
             if verseCount < effectiveVerseRepeat { player?.seek(to: .zero); player?.playImmediately(atRate: rate); return }
         }
         verseCount = 0
+        if sleepAtSurahEnd, !isBasmala, index + 1 >= queue.count || queue[index + 1].surah != current?.surah {
+            sleepAtSurahEnd = false
+            stop()
+            return
+        }
         if index + 1 < queue.count { index += 1; playCurrent(); return }
         rangeCount += 1
         if rangeCount < max(1, rangeRepeat) { index = 0; playCurrent(); return }
@@ -253,11 +260,20 @@ final class AudioPlayerService {
 
     private func scheduleSleepTimer() {
         sleepTask?.cancel()
+        player?.volume = 1
         guard let minutes = sleepTimerMinutes else { return }
         sleepTask = Task { [weak self] in
-            try? await Task.sleep(for: .seconds(minutes * 60))
-            guard !Task.isCancelled else { return }
-            await MainActor.run { self?.stop() }
+            // The voice fades over the last twenty seconds instead of stopping on a word.
+            let fade = 20
+            try? await Task.sleep(for: .seconds(max(1, minutes * 60 - fade)))
+            for step in 1...40 {
+                guard !Task.isCancelled, let self else { return }
+                self.player?.volume = Float(40 - step) / 40
+                try? await Task.sleep(for: .milliseconds(fade * 25))
+            }
+            guard !Task.isCancelled, let self else { return }
+            self.stop()
+            self.sleepTimerMinutes = nil
         }
     }
 

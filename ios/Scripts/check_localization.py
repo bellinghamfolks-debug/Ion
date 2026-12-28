@@ -22,7 +22,9 @@ NAMESPACES = {"adhkar", "announcements", "asr", "assistant", "audio", "calendar"
               "error", "fast", "help", "highLat", "home", "insights", "intent", "khatma", "location", "method", "more",
               "notif", "notifications", "numerals", "occasion", "onboarding", "prayer", "privacy", "qibla", "quick",
               "quran", "ramadan", "settings", "sound", "source", "sources", "stats", "status", "tab", "tasbeeh",
-              "theme", "tracker", "trackers", "update", "voluntary", "watch", "widget", "worship", "zakat", "app", "dhikr", "misbaha", "kaaba", "reader", "qiblax"}
+              "theme", "tracker", "trackers", "update", "voluntary", "watch", "widget", "worship", "zakat", "app", "dhikr", "misbaha", "kaaba", "reader", "qiblax", "alarms",
+              "ramadanAlarm", "guide", "hajj", "travel", "voice", "day", "recite", "hifz", "meaning", "ask", "scan", "hadithCheck", "groups",
+              "kids", "simple", "smart", "offline"}
 FILE_LIKE = re.compile(r'\.(json|sqlite|wav|caf|mp3|ttf|otf|plist|png|txt|csv|strings)$')
 
 DYNAMIC = {
@@ -38,6 +40,7 @@ DYNAMIC = {
     "method": ["ummAlQura", "muslimWorldLeague", "isna", "egyptian", "karachi", "dubai", "kuwait", "qatar",
                "singapore", "turkey", "tehran", "france", "custom"],
     "asr": ["standard", "hanafi"],
+    "ramadanAlarm": ["suhoor", "imsak", "iftar", "imsak.title", "iftar.title"],
     "highLat": ["none", "middleOfNight", "seventhOfNight", "twilightAngle"],
 }
 

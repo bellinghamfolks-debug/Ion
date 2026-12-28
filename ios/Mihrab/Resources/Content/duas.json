@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "reviewStatus": "pending",
  "categories": [
   {
@@ -2187,6 +2187,23 @@
      "note": "عند الذبح أو النحر",
      "note_en": "On slaughtering the sacrifice.",
      "meaning_en": "In the Name of Allah, and Allah is the Most Great. O Allah, (it is) from You and for You. O Allah, accept (it) from me."
+    }
+   ]
+  },
+  {
+   "id": "eid",
+   "titleKey": "duas.eid",
+   "symbol": "sparkles",
+   "items": [
+    {
+     "id": "eid-takbir",
+     "type": "hadith",
+     "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ",
+     "repeat": 1,
+     "source": "مصنف ابن أبي شيبة عن ابن مسعود رضي الله عنه",
+     "note": "تكبير العيدين وعشر ذي الحجة وأيام التشريق، ووردت صيغ أخرى",
+     "note_en": "The takbir of the two Eids and the days of Dhul-Hijjah; other wordings are also narrated.",
+     "meaning_en": "Allah is the Greatest, Allah is the Greatest, none has the right to be worshipped but Allah, and Allah is the Greatest, Allah is the Greatest, and all praise is for Allah."
     }
    ]
   }

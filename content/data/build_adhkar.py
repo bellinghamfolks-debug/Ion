@@ -128,10 +128,10 @@ def build(errors):
             errors.append(f"{raw['id']}: a repeat count is inside the text; put it in repeat and note")
         return out
 
-    adhkar = {"version": 3, "reviewStatus": "pending", "categories": [
+    adhkar = {"version": 4, "reviewStatus": "pending", "categories": [
         {"id": cid, "titleKey": f"adhkar.{cid}", "symbol": sym, "items": [item(x) for x in items]}
         for cid, sym, items in src.ADHKAR_CATEGORIES]}
-    duas = {"version": 3, "reviewStatus": "pending", "categories": [
+    duas = {"version": 4, "reviewStatus": "pending", "categories": [
         {"id": cid, "titleKey": f"duas.{cid}", "symbol": sym, "items": [item(x) for x in src.duas[cid]]}
         for cid, sym in src.DUA_CATEGORIES]}
     return adhkar, duas

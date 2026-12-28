@@ -269,33 +269,105 @@ struct KhatmaView: View {
 struct KhatmaRow: View {
     @Environment(AppModel.self) private var model
     @Bindable var plan: KhatmaPlan
+    @State private var extending = false
 
     var body: some View {
-        let expected = plan.expectedPage(on: Date())
-        VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text(plan.title.isEmpty ? L10n.t("khatma.title") : plan.title).font(.headline)
+        let pace = plan.pace(on: model.now, zone: model.timeZone)
+        VStack(alignment: .leading, spacing: 12) {
+            AdaptiveStack {
+                Text(plan.title.isEmpty ? L10n.t("khatma.title") : plan.title).font(Theme.headline)
                 Spacer()
-                if plan.completedAt != nil { Label("khatma.completed", systemImage: "checkmark.seal.fill").foregroundStyle(.green) }
+                if pace.isComplete { Label("khatma.completed", systemImage: "checkmark.seal.fill").foregroundStyle(MihrabPalette.emeraldAdaptive) }
             }
-            ProgressView(value: min(1, max(0, plan.progress)))
+            GoldProgressBar(value: min(1, max(0, plan.progress)), height: 8)
+                .accessibilityElement()
+                .accessibilityLabel(Text("khatma.progress"))
                 .accessibilityValue(Text(TimeText.number(Int(plan.progress * 100), settings: model.settings) + "%"))
-            Text(L10n.t("khatma.status", min(plan.currentPage, plan.totalPages), plan.totalPages, plan.pagesPerDay))
-                .font(.subheadline)
-            if plan.completedAt == nil {
-                Text(plan.currentPage >= expected ? L10n.t("khatma.onTrack") : L10n.t("khatma.behind", expected - plan.currentPage))
-                    .font(.caption).foregroundStyle(.secondary)
-                HStack {
-                    NavigationLink(value: Route.page(min(plan.currentPage, plan.totalPages))) { Text("khatma.continue") }
-                        .buttonStyle(.borderedProminent)
-                    Stepper(value: $plan.currentPage, in: plan.startPage...(plan.totalPages + 1)) {
-                        Text("khatma.adjustPage")
+            if !pace.isComplete {
+                KhatmaTodayText(plan: plan, pace: pace)
+                NavigationLink(value: Route.page(min(plan.currentPage, plan.totalPages))) {
+                    Text(L10n.t("khatma.continueFrom", min(plan.currentPage, plan.totalPages)))
+                }
+                .buttonStyle(GoldButtonStyle())
+                Stepper(value: Binding(get: { plan.currentPage }, set: { plan.move(to: $0, zone: model.timeZone) }),
+                        in: plan.startPage...(plan.totalPages + 1)) {
+                    Text(L10n.t("khatma.nextPage", min(plan.currentPage, plan.totalPages)))
+                }
+                Button { extending = true } label: { Label("khatma.moveDeadline", systemImage: "calendar.badge.clock") }
+                    .font(.subheadline)
+                    .frame(minHeight: 44)
+            }
+        }
+        .padding(.vertical, 6)
+        .confirmationDialog("khatma.moveDeadline", isPresented: $extending, titleVisibility: .visible) {
+            ForEach([7, 10, 15, 30], id: \.self) { days in
+                let pages = KhatmaPlanner.pace(startPage: plan.startPage, totalPages: plan.totalPages, targetDays: days, dayIndex: 0,
+                                               pageAtDayStart: plan.currentPage, currentPage: plan.currentPage).pagesToday
+                Button(L10n.t("khatma.finishIn", days, pages)) { plan.extend(days: days, on: model.now, zone: model.timeZone) }
+            }
+        }
+    }
+}
+
+/// Today's share in words: what is left of it, how it falls on the prayers ahead, and what
+/// happens to missed pages.
+struct KhatmaTodayText: View {
+    @Environment(AppModel.self) private var model
+    let plan: KhatmaPlan
+    let pace: KhatmaPace
+
+    /// Obligatory prayers still ahead today.
+    private var prayersAhead: Int {
+        guard let moment = model.moment else { return 0 }
+        return Prayer.obligatory.filter { moment.today.time(for: $0) > model.now }.count
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            if pace.leftToday == 0 {
+                Label("khatma.todayDone", systemImage: "checkmark.circle.fill").foregroundStyle(MihrabPalette.emeraldAdaptive)
+                if pace.pagesPerDayAfterToday > 0 {
+                    Text(L10n.t("khatma.fromTomorrow", pace.pagesPerDayAfterToday)).font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+                }
+            } else {
+                Text(L10n.t("khatma.today", pace.leftToday, min(plan.currentPage, plan.totalPages), pace.lastPageToday)).font(.callout.weight(.medium))
+                if prayersAhead > 1, pace.leftToday > prayersAhead {
+                    let share = KhatmaPlanner.split(pace.leftToday, over: prayersAhead).first ?? 0
+                    Text(L10n.t("khatma.perPrayer", share, prayersAhead)).font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+                }
+            }
+            Text(pace.isOverdue ? L10n.t("khatma.overdue")
+                 : pace.behind > 0 ? L10n.t("khatma.redistributed", pace.behind, pace.daysLeft)
+                 : L10n.t("khatma.daysLeft", pace.daysLeft))
+                .font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+        }
+        .fixedSize(horizontal: false, vertical: true)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// The active khatma on the Home screen.
+struct KhatmaTodayCard: View {
+    @Environment(AppModel.self) private var model
+    @Environment(AppRouter.self) private var router
+    @Query(filter: #Predicate<KhatmaPlan> { $0.completedAt == nil }, sort: \KhatmaPlan.startDate, order: .reverse) private var plans: [KhatmaPlan]
+
+    var body: some View {
+        if let plan = plans.first {
+            let pace = plan.pace(on: model.now, zone: model.timeZone)
+            Card {
+                VStack(alignment: .leading, spacing: 12) {
+                    SectionTitle(key: "khatma.todayTitle", systemImage: "flag.checkered")
+                    KhatmaTodayText(plan: plan, pace: pace)
+                    if pace.leftToday > 0 {
+                        Button { router.push(.page(min(plan.currentPage, plan.totalPages))) } label: {
+                            Text(L10n.t("khatma.continueFrom", min(plan.currentPage, plan.totalPages)))
+                        }
+                        .buttonStyle(PillButtonStyle())
                     }
-                    .onChange(of: plan.currentPage) { _, v in if v > plan.totalPages { plan.completedAt = Date() } else { plan.completedAt = nil } }
                 }
             }
         }
-        .padding(.vertical, 4)
     }
 }
 
@@ -315,7 +387,12 @@ struct NewKhatmaSheet: View {
                 Stepper(value: $days, in: 3...365) { Text(L10n.t("khatma.days", days)) }
                 Stepper(value: $startPage, in: 1...604) { Text(L10n.t("khatma.startPage", startPage)) }
                 Toggle("khatma.ramadanPlan", isOn: $ramadan)
-                    .onChange(of: ramadan) { _, on in if on { days = model.hijriToday.month == 9 ? max(3, 30 - model.hijriToday.day + 1) : 30 } }
+                    .onChange(of: ramadan) { _, on in
+                        guard on else { return }
+                        let h = model.hijriToday
+                        let length = model.settings.hijriCalendar.daysInMonth(year: h.month > 9 ? h.year + 1 : h.year, month: 9)
+                        days = h.isRamadan ? max(3, length - h.day + 1) : length
+                    }
                 Section {
                     let perDay = Int((Double(604 - startPage + 1) / Double(days)).rounded(.up))
                     Text(L10n.t("khatma.preview", perDay))

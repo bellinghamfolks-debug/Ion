@@ -24,7 +24,7 @@ class AdhkarFilesTests(unittest.TestCase):
     def items(self):
         for name in ("adhkar.json", "duas.json"):
             data = json.loads((CONTENT / name).read_text(encoding="utf-8"))
-            self.assertEqual(data["version"], 3, name)
+            self.assertEqual(data["version"], 4, name)
             for category in data["categories"]:
                 self.assertTrue(category["items"], category["id"])
                 yield from category["items"]

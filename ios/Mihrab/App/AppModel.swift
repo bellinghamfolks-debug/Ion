@@ -290,7 +290,7 @@ final class AppModel {
     private static let screenPreferenceKeys = [
         "misbaha.sound", "misbaha.haptics", "misbaha.keepAwake", "misbaha.showMeaning", "misbaha.material", // l10n-ignore (UserDefaults keys)
         "misbaha.mode", "misbaha.target", "sounds.enabled", "adhan.lastVoice", "adhan.fullInApp", // l10n-ignore (UserDefaults keys)
-        "quran.theme", "qibla.show3D", "zakat.goldKarat", "zakat.currency", // l10n-ignore (UserDefaults keys)
+        "quran.theme", "qibla.show3D", "qibla.tone", "ui.simpleMode", "zakat.goldKarat", "zakat.currency", // l10n-ignore (UserDefaults keys)
     ]
 
     /// Every setting back to how the app first came, keeping the location, the user's records
@@ -317,6 +317,7 @@ final class AppModel {
         worshipTrackingEnabled = true
         for key in Self.screenPreferenceKeys { defaults.removeObject(forKey: key) }
         PrayerAlarmCenter.shared.preferences = PrayerAlarmPreferences()
+        PrayerAlarmCenter.shared.ramadan = RamadanAlarmPreferences()
         prayerAlarmsChanged()
         DiagnosticLog.shared.record("settings", "restored default settings")
     }
@@ -331,8 +332,13 @@ final class AppModel {
         try? FileManager.default.removeItem(at: ContentRepository.overridesDirectory)
         KeychainStore.remove("assistant.token")
         assistant.clear()
+        GroupStore.shared.eraseAll()
+        TravelStore.shared.home = nil
+        TravelStore.shared.isTravelling = false
+        for kind in RitualCounter.Kind.allCases { RitualCounterStore.shared.reset(kind) }
         PrayerAlarmCenter.shared.cancelAll()
         PrayerAlarmCenter.shared.preferences = PrayerAlarmPreferences()
+        PrayerAlarmCenter.shared.ramadan = RamadanAlarmPreferences()
         AnalyticsService.shared.resetIdentity()
         DiagnosticLog.shared.clear()
         LiveActivityService.shared.endAll()
@@ -358,6 +364,8 @@ struct ModelContextProvider {
         try? context.delete(model: KhatmaPlan.self)
         try? context.delete(model: DhikrLog.self)
         try? context.delete(model: DhikrGoal.self)
+        try? context.delete(model: RoutineLog.self)
+        try? context.delete(model: HifzItem.self)
         try? context.save()
     }
 }

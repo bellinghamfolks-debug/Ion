@@ -179,7 +179,7 @@ final class AssistantService {
     }
 
     /// An anonymous token used only for rate limiting, stored in the Keychain.
-    private static func deviceToken(api: APIClient) async -> String? {
+    nonisolated static func deviceToken(api: APIClient) async -> String? {
         if let saved = KeychainStore.get("assistant.token") { return saved }
         struct Empty: Encodable {}
         struct Token: Decodable { let token: String }
@@ -209,7 +209,7 @@ final class AssistantService {
     }
 
     /// "2:255" or "2:255-257".
-    static func parse(_ reference: String) -> (surah: Int, from: Int, to: Int)? {
+    nonisolated static func parse(_ reference: String) -> (surah: Int, from: Int, to: Int)? {
         let parts = reference.split(separator: ":")
         guard parts.count == 2, let s = Int(parts[0]), (1...114).contains(s) else { return nil }
         let range = parts[1].split(separator: "-").compactMap { Int($0) }
@@ -218,7 +218,7 @@ final class AssistantService {
     }
 
     /// A reference whose verse does not start with the words the answer gave is a wrong number.
-    private static func openingMatches(_ opening: String?, ref: (surah: Int, from: Int, to: Int), quran: QuranStore) -> Bool {
+    nonisolated static func openingMatches(_ opening: String?, ref: (surah: Int, from: Int, to: Int), quran: QuranStore) -> Bool {
         guard let opening, !opening.isEmpty else { return true }
         guard let ayah = quran.ayah(surah: ref.surah, number: ref.from, style: .simple) else { return false }
         let words = ArabicNormalizer.normalize(opening).split(separator: " ").prefix(3)
@@ -229,7 +229,7 @@ final class AssistantService {
         return matched >= max(1, words.count - 1)
     }
 
-    private static func close(_ a: String, _ b: String) -> Bool {
+    private nonisolated static func close(_ a: String, _ b: String) -> Bool {
         if a == b { return true }
         let x = a.replacingOccurrences(of: "ا", with: ""), y = b.replacingOccurrences(of: "ا", with: "")
         return x == y || x.hasPrefix(y) || y.hasPrefix(x)

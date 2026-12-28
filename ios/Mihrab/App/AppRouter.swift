@@ -37,6 +37,20 @@ enum Route: Hashable {
     case reciterDownloads
     case quranSettings
     case prayerAlert(Prayer)
+    case guide(String)
+    case hajj
+    case ritualCounter(RitualCounter.Kind)
+    case travel
+    case recite(surah: Int, from: Int, to: Int)
+    case hifz
+    case meaningSearch(String)
+    case askAyah(surah: Int, ayah: Int)
+    case mushafCamera
+    case voiceCommands
+    case hadithCheck
+    case groups
+    case group(String)
+    case kids
 }
 
 /// Central navigation state, so notifications, widgets, Siri and deep links can open any screen.
@@ -54,13 +68,17 @@ final class AppRouter {
     /// Set when the user tapped "I prayed" on a notification; handled once the store is ready.
     var pendingPrayerLog: (Prayer, Date)?
 
+    /// The simplified home has one stack; everything opens on it.
+    private var isSimple: Bool { UserDefaults.standard.bool(forKey: SimpleHomeView.storageKey) }
+
     func go(_ route: Route) {
+        if isSimple { tab = .home; homePath = [route]; return }
         switch route {
-        case .surah, .page, .khatma:
+        case .surah, .page, .khatma, .recite, .hifz, .meaningSearch, .askAyah, .mushafCamera:
             tab = .quran; quranPath = [route]
-        case .adhkar, .duas, .tasbeeh, .trackers, .stats:
+        case .adhkar, .duas, .tasbeeh, .trackers, .stats, .groups, .group, .kids, .hadithCheck:
             tab = .worship; worshipPath = [route]
-        case .qibla, .monthlyTimes, .prayerSettings:
+        case .qibla, .monthlyTimes, .prayerSettings, .travel:
             tab = .prayer; prayerPath = [route]
         default:
             tab = .more; morePath = [route]
@@ -70,6 +88,7 @@ final class AppRouter {
     /// Opens a screen inside the tab the user is already on, so Back returns to where they were.
     /// (`go` is for deep links, widgets and Siri, which choose the tab themselves.)
     func push(_ route: Route) {
+        if isSimple { homePath.append(route); return }
         switch tab {
         case .home: homePath.append(route)
         case .prayer: prayerPath.append(route)
@@ -95,6 +114,11 @@ final class AppRouter {
         case "qibla": go(.qibla)
         case "tasbeeh": go(.tasbeeh)
         case "ramadan": go(.ramadan)
+        case "hajj": go(.hajj)
+        case "travel": go(.travel)
+        case "voice": go(.voiceCommands)
+        case "group": go(parts.count > 1 ? .group(parts[1].uppercased()) : .groups)
+        case "guide": go(.guide(parts.count > 1 ? parts[1] : "umrah"))
         case "prayer": tab = .prayer
         default: tab = .home
         }

@@ -1,0 +1,284 @@
+ask.answer	Cevap
+ask.example1	Bu ayetin anlamı nedir?
+ask.example2	Bu neden burada zikredilmiş?
+ask.example3	Ayet neye yol gösteriyor?
+ask.footer	Cevap yalnızca iki güvenilir Arapça tefsirden, el-Müyesser ve el-Muhtasar’dan, alıntılarıyla verilir. İfade otomatik üretilir, fetva değildir.
+ask.notFound	Bu iki tefsirde sorunun cevabı yok. Aşağıdan okuyun veya bir âlime sorun.
+ask.prompt	Ayet hakkındaki sorunuzu yazın
+ask.reading	Tefsirler okunuyor…
+ask.send	Sor
+ask.title	Ayet hakkında sor
+audio.untilSurahEnd	Sûre bitene kadar
+common.retry	Tekrar dene
+common.undo	Geri al
+day.allLogged	Vakti giren bütün namazları kaydettiniz
+day.fajrAt	Sabah namazı %@
+day.hint	Gününüzün özetini okur
+day.iftarAt	İftar %@
+day.khatmaLeft	Bugünkü hatimden %ld sayfa kaldı
+day.next	%@ namazına %@
+day.notLogged	Henüz kaydedilmedi: %@
+day.title	Günümün özeti
+day.tomorrow	Yarın: %@
+duas.eid	Bayram
+groups.allJuz	Bütün cüzler
+groups.claimHint	Bu cüzü sizin için ayırır
+groups.code	Grup kodu
+groups.create	Oluştur
+groups.distribute	Kalan cüzleri (%ld) üyelere paylaştır
+groups.error.general	Grup güncellenemedi. Biraz sonra deneyin.
+groups.error.name	Bağlantı veya telefon numarası içermeyen kısa bir ad yazın.
+groups.error.notFound	Bu kodla bir grup yok veya sona ermiş.
+groups.error.taken	Bu cüzü başka biri aldı. Yenilemek için aşağı çekin.
+groups.family	Aile
+groups.familyName	Aile adı
+groups.free	Boş
+groups.invite	Davet et
+groups.inviteFamily	Mihrab uygulamasında “%@” aile grubumuza katılın. Kod: %@
+groups.inviteKhatma	Mihrab uygulamasında “%@” hatmimize katılın. Kod: %@
+groups.join	Kodla katıl
+groups.joinNow	Katıl
+groups.juzDone	Okunan cüz: %ld
+groups.khatma	Toplu hatim
+groups.khatmaName	Hatmin adı
+groups.leave	Gruptan ayrıl
+groups.leaveConfirm	Gruptan ayrılsın mı? Okumadığınız cüzler diğerlerine döner.
+groups.me	siz
+groups.memberCount	Üyeler: %ld
+groups.mine	Gruplarım
+groups.myJuz	Cüzlerim
+groups.newFamily	Aile grubu
+groups.newFamily.sub	Ortak hatim; isteyen bugünkü namaz sayısını da paylaşır
+groups.newKhatma	Yeni toplu hatim
+groups.newKhatma.sub	Otuz cüz arkadaşlar arasında paylaşılır
+groups.newRound	Yeni hatim başlat
+groups.noJuz	Aşağıdan bir cüz seçin
+groups.openCode	Grubu aç
+groups.pagesToday	Bugünkü sayfa: %ld
+groups.privacy	Hesap yok. Sunucuda yalnızca yazdığınız ad ve cüzleriniz durur; kodu olanlar görür. Grup 120 gün hareketsiz kalınca biter.
+groups.progress	%ld / %ld cüz okundu
+groups.read	Cüzü oku
+groups.release	Cüzü geri ver
+groups.remove	Üyeyi çıkar
+groups.removeConfirm	%@ gruptan çıkarılsın mı?
+groups.round	%ld. hatim
+groups.shareDay	Bugün kaydettiğim namaz sayısını paylaş
+groups.shareDay.footer	Yalnızca sayı ve Kur’an sayfası gönderilir; hangi namaz olduğu veya saati gönderilmez. Kapatınca sunucudan silinir.
+groups.title	Toplu hatim ve aile
+groups.yourName	Üyelerin göreceği adınız
+guide.done	Tamam
+guide.notDone	Henüz değil
+guide.progress	%ld / %ld tamam
+guide.startOver	Baştan başla
+guide.startOver.confirm	Bu rehberdeki işaretler silinsin mi?
+guide.tickHint	İşaretler veya işareti kaldırır
+hadithCheck.attribution	Rivayet eden
+hadithCheck.check	Kontrol et
+hadithCheck.checking	Koleksiyonda aranıyor…
+hadithCheck.compare	İki metni kendiniz karşılaştırın; hadis eksik veya fazla sözle yayılabilir.
+hadithCheck.error	Şu anda kontrol edilemiyor. Biraz sonra deneyin.
+hadithCheck.footer	Metin yalnızca HadeethEnc.com ile, yapay zekâ olmadan karşılaştırılır. Hadisi Arapça yazın.
+hadithCheck.grade	Derecesi
+hadithCheck.notFound	Ansiklopedideki %ld hadis arasında bulunamadı.
+hadithCheck.notFoundMeaning	Bu, zayıf veya uydurma olduğu anlamına gelmez; ansiklopedi bütün hadisleri içermez. İlim ehline sormadan yaymayın.
+hadithCheck.openSource	Açıklamasıyla aç
+hadithCheck.prompt	Hadisi buraya yapıştırın
+hadithCheck.result	Sonuç
+hadithCheck.same	Ansiklopedide bulundu
+hadithCheck.similar	Bu hadise benziyor
+hadithCheck.title	Hadis kontrolü
+hajj.countHint	Her şavtın sonunda çift dokunun
+hajj.countSai	Sa‘y sayacı
+hajj.countTawaf	Tavaf sayacı
+hajj.daysToArafah	Arefe’ye kalan gün: %ld
+hajj.duas	Hac ve umre duaları
+hajj.guides	Menâsik
+hajj.marwa	Merve
+hajj.openSaiCounter	Sa‘y sayacını aç
+hajj.openTawafCounter	Tavaf sayacını aç
+hajj.resetConfirm	Sayım sıfırdan başlasın mı?
+hajj.round	%ld. şavt, tamamlanan %ld
+hajj.safa	Safâ
+hajj.sai	Sa‘y
+hajj.saiCounter	Sa‘y sayacı
+hajj.saiDone	Sa‘y tamam: yedi şavt
+hajj.season	Zilhicce
+hajj.seasonNow	Allah hacılardan kabul etsin
+hajj.tawaf	Tavaf
+hajj.tawafCounter	Tavaf sayacı
+hajj.tawafDone	Tavaf tamam: yedi şavt
+hajj.title	Hac ve umre
+hajj.towardMarwa	Safâ’dan Merve’ye
+hajj.towardSafa	Merve’den Safâ’ya
+hajj.voiceHint	Her şavtın sonunda “şavt” deyin
+hajj.voiceOff	Sesli saymayı durdur
+hajj.voiceOn	Sesle say
+hajj.voiceWords	şavt,tur
+hifz.addPassage	Ezber bölümü ekle
+hifz.due	Bugünkü tekrar (%ld)
+hifz.emptyBody	Bir bölüm ekleyip okuyun; takıldığınız yerler daha erken geri gelir.
+hifz.emptyTitle	Ezbere başla
+hifz.grade	Kendini değerlendir
+hifz.grade.easy	Kolay
+hifz.grade.forgot	Unuttum
+hifz.grade.good	Sağlam
+hifz.grade.hard	Takılarak
+hifz.how	Her sağlam okuyuş arayı altmış güne kadar açar; unutursanız aynı gün geri gelir.
+hifz.later	Daha sonra
+hifz.nextReview	Sonraki tekrar: %@
+hifz.title	Ezber ve tekrar
+hifz.weakAyah	%ld. ayette sık takılıyorsunuz
+intent.daySummary.description	Bugünün tarihini, sıradaki namazı ve kalan virdinizi okur
+intent.logPrayer.description	Uygulamayı açmadan namazınızı kaydeder
+intent.logPrayer.title	Namaz kaydet
+intent.prayer	Namaz
+khatma.continueFrom	%ld. sayfadan devam et
+khatma.daysLeft	Kalan gün: %ld
+khatma.finishIn	%ld günde bitir (günde %ld sayfa)
+khatma.fromTomorrow	Yarından itibaren günde %ld sayfa
+khatma.moveDeadline	Bitiş tarihini değiştir
+khatma.nextPage	Sıradaki sayfa: %ld
+khatma.overdue	Süre doldu, hatim bitmedi. Kalanı yeniden dağıtmak için tarihi değiştirin.
+khatma.perPrayer	Kalan her namazdan sonra yaklaşık %ld sayfa (%ld namaz)
+khatma.progress	Hatim ilerlemesi
+khatma.redistributed	Kaçırdığınız %ld sayfa kalan %ld güne dağıtıldı
+khatma.today	Bugün %ld sayfa kaldı: %ld–%ld
+khatma.todayDone	Bugünkü bölüm tamam
+khatma.todayTitle	Bugünkü hatim bölümü
+kids.heard	Dinlendi
+kids.listenHint	Sûreyi ayet ayet çalar, tekrar edersin
+kids.notHeard	Henüz dinlenmedi
+kids.stars	Yıldızlarım
+kids.starsA11y	%ld yıldızın var
+kids.surahs	Dinle ve tekrarla
+kids.surahsHint	Öğretmen bir ayet okur, çocuklar tekrarlar. Sen de tekrarla.
+kids.title	Çocuk köşesi
+meaning.error	Hizmete ulaşılamadı. Biraz sonra deneyin.
+meaning.example1	Hastalıkta sabır
+meaning.example2	Kaygıda huzur
+meaning.example3	Anne babaya iyilik
+meaning.example4	Allah’ın rahmetinin genişliği
+meaning.examples	Deneyin
+meaning.footer	Bir anlam veya yaşadığınız durumu herhangi bir dilde yazın. Ayetler cihazınızdaki mushaftan gösterilir.
+meaning.none	Buna kesin uyan ayet bulunamadı. Başka sözcükler deneyin.
+meaning.order	Ayetler otomatik seçilip sıralandı; bu tefsir değildir. Bağlamı için tefsire bakın.
+meaning.prompt	Ne arıyorsunuz?
+meaning.search	Anlama göre ara
+meaning.searchFor	“%@” hakkında ayetler
+meaning.searching	Anlamlarda aranıyor…
+meaning.subtitle	Harfe değil anlama göre
+meaning.title	Anlama göre arama
+misbaha.listening	Dinliyor… zikredin, sayılır
+misbaha.voiceOff	Sesli saymayı durdur
+misbaha.voiceOn	Sesle say
+misbaha.voiceStopped	Sesli sayma durdu
+offline.meaning	Bu sayfa internet gerektirir.
+qibla.toneGuidance	Sesle yönlendirme
+qibla.toneHint	Yaklaştıkça vuruşlar hızlanır: kıble soldaysa kalın, sağdaysa ince, karşınızdaysa sürekli ses.
+quick.hajj	Hac ve umre
+quick.voice	Sesli komut
+ramadan.eidGuide	Bayramın sünnetleri ve tekbir
+ramadan.evenNight	Çift gece
+ramadan.lastThirdStarts	Gecenin son üçte biri başlar
+ramadan.myNights	On gecem
+ramadan.oddNight	Tek gece
+ramadan.tonight	Bu gece
+ramadanAlarm.beforeFajr	Sabahtan %ld dakika önce
+ramadanAlarm.footer	Bunlar sistem alarmlarıdır: Sessiz ve Odak modunda da çalar, yalnızca Ramazan günlerinde.
+ramadanAlarm.iftar	İftar
+ramadanAlarm.iftar.title	İftar vakti
+ramadanAlarm.iftarToggle	İftar alarmı
+ramadanAlarm.imsak	İmsak
+ramadanAlarm.imsak.title	İmsak vakti
+ramadanAlarm.imsakToggle	İmsak alarmı
+ramadanAlarm.section	Ramazan alarmları
+ramadanAlarm.suhoor	Sahur
+ramadanAlarm.suhoor.title	Sahur: Sabaha %ld dakika
+ramadanAlarm.suhoorBefore	Alarm zamanı
+ramadanAlarm.suhoorToggle	Sahur alarmı
+recite.a11yHidden	Metin gizli, %ld ayet
+recite.a11yProgress	%ld / %ld. kelime, gözden geçirilecek: %ld
+recite.again	Tekrar oku
+recite.fromAyah	%ld. ayetten
+recite.fromHere	Buradan ezbere oku
+recite.goodSoFar	Durduğunuz yere kadar doğru (%ld kelime)
+recite.heardInstead	%ld. ayet, yerine duyulan: %@
+recite.hide	Henüz okumadığımı gizle
+recite.leftOut	%ld. ayet, bu kelime duyulmadı
+recite.limits	Yalnızca atlanan veya değişen kelimeleri bulur. Harekeyi ve tecvidi değerlendirmez, yanlış da duyabilir; bir hocaya danışın.
+recite.maybeMisheard	Hata sizde değil, duymada olabilir. O yeri tekrar okuyup mushafa bakın.
+recite.nothingHeard	Okuyuş duyulmadı. Telefonu yaklaştırıp tekrar deneyin.
+recite.passage	%@, %ld–%ld. ayetler
+recite.perfect	Aferin, bütün kelimeler doğru (%ld)
+recite.result	Sonuç
+recite.start	Okumaya başla
+recite.stop	Bitirdim
+recite.title	Ezberden okuma
+recite.toAyah	%ld. ayete
+recite.toReview	Gözden geçirilecek kelime: %ld / %ld
+scan.again	Başka sayfa
+scan.denied	Mihrab’ın ayetleri bulması için kamera izni gerekir.
+scan.footer	Görüntü cihazınızda okunur, saklanmaz. Kamera yalnızca yeri bulur; metin ve tilavet uygulamanın mushafındandır.
+scan.found	%@, %ld–%ld. ayetler
+scan.foundOne	%@, %ld. ayet
+scan.foundTwo	%@ %ld. ayetten %@ %ld. ayete
+scan.fromPhoto	Fotoğraftan
+scan.hint.noText	Yazı görünmüyor. Telefonu sayfadan biraz uzaklaştırın.
+scan.hint.photo	Bu fotoğrafta ayet tanınmadı. Daha net ve yakın bir fotoğraf deneyin.
+scan.hint.steady	Yazı var ama tanınmadı. Telefonu iyi ışıkta sayfanın üstünde sabit tutun.
+scan.listen	Sayfayı dinle
+scan.noCamera	Kamera yok. Sayfanın fotoğrafını seçin.
+scan.pointAtPage	Telefonu mushaf sayfasına doğrultun
+scan.preview	Kamera
+scan.title	Mushaf sayfasını tanı
+scan.torch	El feneri
+scan.unsupported	Kamerayla Arapça okuma sistem sürümünüzde yok.
+simple.exit	Tam görünüme dön
+simple.exitConfirm	Bütün bölümler geri gelir. Devam edilsin mi?
+simple.footer	Büyük düğmeli ve büyük yazılı tek sayfa; yaşlılar ve sadelik isteyenler için.
+simple.logPrayer	%@ namazını kaydet
+simple.prayed	%@ kılındı
+simple.toggle	Basit mod
+smart.limit	Şimdilik kullanım sınırına ulaştınız. Sonra deneyin.
+travel.active	Yolcuyum
+travel.cardActive	Kasr ve cem vakitleri
+travel.chooseHome	İkamet yerini seç
+travel.combining	Cem vakitleri
+travel.combiningFooter	Birçok âlime göre yatsı vakti gece yarısına kadar sürer.
+travel.early	Takdim: %@ – %@
+travel.footer	Uygulama evden yaklaşık 80 km uzaklaşınca önerir; karar sizindir. Mesafe cihazınızda kalır.
+travel.home	İkamet yeri
+travel.late	Tehir: %@ – %@
+travel.pair	%@ ile %@
+travel.prayers	Bugünün namazları
+travel.rakahs	Rekât: %ld
+travel.setHomeHere	%@ ikamet yerim olsun
+travel.suggestOff	Eve döndünüz. Yolculuk modu bitsin mi?
+travel.suggestOn	Evden yaklaşık %ld km uzaktasınız. Yolculuk modu başlasın mı?
+travel.title	Yolcu namazı
+travel.turnOff	Yolculuğu bitir
+travel.turnOn	Yolculuğu başlat
+voice.appleService	Sesiniz Apple’ın tanıma hizmetiyle yazıya çevrilir. Mihrab sesi almaz ve saklamaz.
+voice.example.adhkar	Akşam zikri aç
+voice.example.log	Öğle namazını kıldım
+voice.example.qibla	Kıble nerede?
+voice.example.summary	Günün özeti
+voice.example.surah	Kehf suresi 18 dinlet
+voice.example.time	İkindi ne zaman?
+voice.examples	Şöyle diyebilirsiniz
+voice.help	Namaz vaktini sorun, namaz kaydedin; gün özeti, sûre, kıble, zikirler veya tesbih isteyin.
+voice.logged	%@ namazı kaydedildi. Allah kabul etsin.
+voice.notUnderstood	Anlaşılmadı. “Yardım” deyin.
+voice.notYet	%@ vakti henüz girmedi.
+voice.nothingToLog	Bugün henüz bir namaz vakti girmedi.
+voice.onDevice	Konuşmanız bu cihazda anlaşılır; gönderilmez ve saklanmaz.
+voice.problem.failed	Dinleme durdu. Tekrar deneyin.
+voice.problem.microphone	Ayarlar’dan Mihrab’a mikrofon izni verin.
+voice.problem.speech	Ayarlar’dan Mihrab’a konuşma tanıma izni verin.
+voice.problem.unavailable	Bu dil için konuşma tanıma şu anda yok. İnternet gerekebilir.
+voice.siriHint	Kilit ekranından Siri’ye “Log my prayer in Mihrab” veya “My day in Mihrab” deyin.
+voice.start	Basın ve konuşun
+voice.stop	Dinlemeyi durdur
+voice.stopped	Tilavet durdu
+voice.timePassed	%@ bugün %@ idi, yarın %@
+voice.title	Mihrab’la konuş

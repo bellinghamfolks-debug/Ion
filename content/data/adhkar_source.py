@@ -800,6 +800,12 @@ duas.update({
         q("h-89-1", 18, 1, 10, 1, "مسلم", "من حفظ عشر آيات من أول سورة الكهف عصم من الدجال",
           "The first ten verses of al-Kahf: whoever memorises them is protected from the False Messiah.", note_en="Protection from the False Messiah."),
     ],
+    "eid": [
+        # Not in Hisn al-Muslim: the wording narrated from Ibn Masud, which most books of fiqh give.
+        h("eid-takbir", "الله أكبر، الله أكبر، لا إله إلا الله، والله أكبر، الله أكبر، ولله الحمد", 1, "مصنف ابن أبي شيبة عن ابن مسعود رضي الله عنه",
+          "تكبير العيدين وعشر ذي الحجة وأيام التشريق، ووردت صيغ أخرى", note_en="The takbir of the two Eids and the days of Dhul-Hijjah; other wordings are also narrated.",
+          en="Allah is the Greatest, Allah is the Greatest, none has the right to be worshipped but Allah, and Allah is the Greatest, Allah is the Greatest, and all praise is for Allah."),
+    ],
     "hajj": [
         h("h-116-1", "لبيك اللهم لبيك، لبيك لا شريك لك لبيك، إن الحمد والنعمة لك والملك، لا شريك لك", 1, "البخاري ومسلم",
           "التلبية في الحج والعمرة", ch=116, note_en="The talbiyah.",
@@ -832,5 +838,5 @@ DUA_CATEGORIES = [
     ("mosque", "building.columns"), ("prayer", "figure.stand"), ("witr", "moon.stars"), ("purity", "drop"),
     ("home", "house"), ("food", "fork.knife"), ("travel", "car"), ("fasting", "moon"), ("nature", "cloud.sun.rain"),
     ("repentance", "arrow.uturn.backward.circle"), ("debt", "banknote"), ("sick", "cross.case"), ("funeral", "leaf"),
-    ("family", "figure.2.and.child.holdinghands"), ("social", "person.2"), ("protection", "shield"), ("hajj", "building.2"),
+    ("family", "figure.2.and.child.holdinghands"), ("social", "person.2"), ("protection", "shield"), ("hajj", "building.2"), ("eid", "sparkles"),
 ]

@@ -1,0 +1,284 @@
+ask.answer	Jawaban
+ask.example1	Apa makna ayat ini?
+ask.example2	Mengapa ini disebut di sini?
+ask.example3	Apa petunjuk ayat ini?
+ask.footer	Jawaban hanya dari dua tafsir Arab tepercaya, al-Muyassar dan al-Mukhtasar, dengan kutipannya. Susunan kalimat dibuat otomatis dan bukan fatwa.
+ask.notFound	Kedua tafsir ini tidak menjawab pertanyaan tersebut. Bacalah di bawah, atau tanyakan kepada ulama.
+ask.prompt	Tulis pertanyaan Anda tentang ayat
+ask.reading	Membaca tafsir…
+ask.send	Tanya
+ask.title	Tanya tentang ayat
+audio.untilSurahEnd	Sampai surah selesai
+common.retry	Coba lagi
+common.undo	Urungkan
+day.allLogged	Semua salat yang sudah masuk waktunya telah dicatat
+day.fajrAt	Subuh pukul %@
+day.hint	Membacakan ringkasan hari Anda
+day.iftarAt	Berbuka pukul %@
+day.khatmaLeft	Sisa khatam hari ini %ld halaman
+day.next	%@ dalam %@
+day.notLogged	Belum dicatat: %@
+day.title	Ringkasan hariku
+day.tomorrow	Besok: %@
+duas.eid	Hari raya
+groups.allJuz	Semua juz
+groups.claimHint	Mengambil juz ini untuk Anda
+groups.code	Kode grup
+groups.create	Buat
+groups.distribute	Bagikan sisa juz (%ld) kepada anggota
+groups.error.general	Grup tidak dapat diperbarui. Coba sebentar lagi.
+groups.error.name	Gunakan nama pendek, tanpa tautan atau nomor telepon.
+groups.error.notFound	Tidak ada grup dengan kode ini, atau sudah berakhir.
+groups.error.taken	Juz ini sudah diambil anggota lain. Tarik ke bawah untuk memuat ulang.
+groups.family	Keluarga
+groups.familyName	Nama keluarga
+groups.free	Tersedia
+groups.invite	Undang
+groups.inviteFamily	Gabung grup keluarga kami “%@” di aplikasi Mihrab. Kode: %@
+groups.inviteKhatma	Ikuti khatam kami “%@” di aplikasi Mihrab. Kode: %@
+groups.join	Gabung dengan kode
+groups.joinNow	Gabung
+groups.juzDone	Juz dibaca: %ld
+groups.khatma	Khatam bersama
+groups.khatmaName	Nama khatam
+groups.leave	Keluar dari grup
+groups.leaveConfirm	Keluar dari grup? Juz Anda yang belum dibaca kembali ke anggota lain.
+groups.me	Anda
+groups.memberCount	Anggota: %ld
+groups.mine	Grup saya
+groups.myJuz	Juz saya
+groups.newFamily	Grup keluarga
+groups.newFamily.sub	Khatam bersama, dan jumlah salat hari ini bagi yang mau berbagi
+groups.newKhatma	Khatam bersama baru
+groups.newKhatma.sub	Tiga puluh juz dibagi bersama teman
+groups.newRound	Mulai khatam baru
+groups.noJuz	Pilih juz dari daftar di bawah
+groups.openCode	Buka grup
+groups.pagesToday	Halaman hari ini: %ld
+groups.privacy	Tanpa akun. Server hanya menyimpan nama yang Anda tulis dan juz Anda, terlihat oleh pemilik kode. Grup berakhir setelah 120 hari tanpa aktivitas.
+groups.progress	%ld dari %ld juz dibaca
+groups.read	Baca juz
+groups.release	Kembalikan juz
+groups.remove	Keluarkan anggota
+groups.removeConfirm	Keluarkan %@ dari grup?
+groups.round	Khatam ke-%ld
+groups.shareDay	Bagikan jumlah salat saya hari ini
+groups.shareDay.footer	Hanya jumlah dan halaman Al-Qur’an yang dikirim, bukan salat mana atau kapan. Matikan kapan saja dan data dihapus dari server.
+groups.title	Khatam bersama dan keluarga
+groups.yourName	Nama Anda yang dilihat anggota
+guide.done	Selesai
+guide.notDone	Belum
+guide.progress	%ld dari %ld selesai
+guide.startOver	Mulai dari awal
+guide.startOver.confirm	Hapus semua centang panduan ini?
+guide.tickHint	Memberi atau menghapus centang
+hadithCheck.attribution	Diriwayatkan oleh
+hadithCheck.check	Periksa
+hadithCheck.checking	Mencari dalam koleksi…
+hadithCheck.compare	Bandingkan sendiri kedua teks; hadis bisa tersebar dengan tambahan atau kekurangan.
+hadithCheck.error	Tidak dapat memeriksa saat ini. Coba sebentar lagi.
+hadithCheck.footer	Teks hanya dibandingkan dengan Ensiklopedia Hadis (HadeethEnc.com), tanpa AI. Tulis hadis dalam bahasa Arab.
+hadithCheck.grade	Derajat
+hadithCheck.notFound	Tidak ditemukan di antara %ld hadis ensiklopedia.
+hadithCheck.notFoundMeaning	Ini tidak berarti lemah atau palsu; ensiklopedia ini tidak memuat semua hadis. Jangan sebarkan sebelum bertanya kepada ahli ilmu.
+hadithCheck.openSource	Buka beserta penjelasannya
+hadithCheck.prompt	Tempel teks hadis di sini
+hadithCheck.result	Hasil
+hadithCheck.same	Ditemukan di ensiklopedia
+hadithCheck.similar	Mirip dengan hadis ini
+hadithCheck.title	Periksa hadis
+hajj.countHint	Ketuk dua kali setiap selesai satu putaran
+hajj.countSai	Penghitung sa‘i
+hajj.countTawaf	Penghitung tawaf
+hajj.daysToArafah	Hari menuju Arafah: %ld
+hajj.duas	Doa haji dan umrah
+hajj.guides	Manasik
+hajj.marwa	Marwah
+hajj.openSaiCounter	Buka penghitung sa‘i
+hajj.openTawafCounter	Buka penghitung tawaf
+hajj.resetConfirm	Mulai hitungan dari nol?
+hajj.round	Putaran %ld, selesai %ld
+hajj.safa	Shafa
+hajj.sai	Sa‘i
+hajj.saiCounter	Penghitung sa‘i
+hajj.saiDone	Sa‘i selesai: tujuh kali
+hajj.season	Dzulhijjah
+hajj.seasonNow	Semoga Allah menerima ibadah para jemaah
+hajj.tawaf	Tawaf
+hajj.tawafCounter	Penghitung tawaf
+hajj.tawafDone	Tawaf selesai: tujuh putaran
+hajj.title	Haji dan umrah
+hajj.towardMarwa	Dari Shafa ke Marwah
+hajj.towardSafa	Dari Marwah ke Shafa
+hajj.voiceHint	Ucapkan “putaran” setiap selesai
+hajj.voiceOff	Hentikan hitungan suara
+hajj.voiceOn	Hitung dengan suara
+hajj.voiceWords	putaran
+hifz.addPassage	Tambah bagian hafalan
+hifz.due	Murajaah hari ini (%ld)
+hifz.emptyBody	Tambahkan bagian lalu setorkan; yang tersendat kembali lebih cepat daripada yang lancar.
+hifz.emptyTitle	Mulai menghafal
+hifz.grade	Nilai sendiri
+hifz.grade.easy	Mudah
+hifz.grade.forgot	Lupa
+hifz.grade.good	Lancar
+hifz.grade.hard	Tersendat
+hifz.how	Setiap setoran lancar memperpanjang jeda hingga enam puluh hari; bila lupa, kembali di hari yang sama.
+hifz.later	Nanti
+hifz.nextReview	Murajaah berikutnya: %@
+hifz.title	Hafalan
+hifz.weakAyah	Sering tersendat di ayat %ld
+intent.daySummary.description	Membacakan tanggal, salat berikutnya dan sisa wirid Anda
+intent.logPrayer.description	Mencatat salat Anda tanpa membuka aplikasi
+intent.logPrayer.title	Catat salat
+intent.prayer	Salat
+khatma.continueFrom	Lanjut dari halaman %ld
+khatma.daysLeft	Sisa hari: %ld
+khatma.finishIn	Selesai dalam %ld hari (%ld halaman sehari)
+khatma.fromTomorrow	Mulai besok: %ld halaman sehari
+khatma.moveDeadline	Ubah target selesai
+khatma.nextPage	Halaman berikutnya: %ld
+khatma.overdue	Waktu habis dan khatam belum selesai. Ubah tanggal agar sisanya dibagi ulang.
+khatma.perPrayer	Sekitar %ld halaman setelah setiap salat (%ld salat tersisa)
+khatma.progress	Kemajuan khatam
+khatma.redistributed	%ld halaman yang tertinggal dibagi ke %ld hari tersisa
+khatma.today	Sisa hari ini %ld halaman: %ld sampai %ld
+khatma.todayDone	Bagian hari ini selesai
+khatma.todayTitle	Bagian khatam hari ini
+kids.heard	Sudah didengar
+kids.listenHint	Memutar surah ayat demi ayat untuk ditirukan
+kids.notHeard	Belum didengar
+kids.stars	Bintangku
+kids.starsA11y	Kamu punya %ld bintang
+kids.surahs	Dengar dan tirukan
+kids.surahsHint	Guru membaca satu ayat, lalu anak-anak menirukan. Tirukan bersama mereka.
+kids.title	Pojok anak
+meaning.error	Layanan tidak dapat dijangkau. Coba sebentar lagi.
+meaning.example1	Sabar saat sakit
+meaning.example2	Ketenangan saat cemas
+meaning.example3	Berbakti kepada orang tua
+meaning.example4	Luasnya rahmat Allah
+meaning.examples	Coba
+meaning.footer	Tulis makna atau keadaan yang Anda alami, dalam bahasa apa pun. Ayat ditampilkan dari mushaf di perangkat Anda.
+meaning.none	Tidak ditemukan ayat yang pasti sesuai. Coba kata lain.
+meaning.order	Ayat dipilih dan diurutkan otomatis; ini bukan tafsir. Lihat tafsir untuk memahami konteksnya.
+meaning.prompt	Apa yang Anda cari?
+meaning.search	Cari berdasarkan makna
+meaning.searchFor	Ayat tentang “%@”
+meaning.searching	Mencari makna ayat…
+meaning.subtitle	Berdasarkan makna, bukan huruf
+meaning.title	Pencarian makna
+misbaha.listening	Mendengarkan… berzikirlah dan akan dihitung
+misbaha.voiceOff	Hentikan hitungan suara
+misbaha.voiceOn	Hitung dengan suara
+misbaha.voiceStopped	Hitungan suara berhenti
+offline.meaning	Halaman ini memerlukan internet.
+qibla.toneGuidance	Panduan nada
+qibla.toneHint	Denyut makin cepat saat mendekat: rendah bila kiblat di kiri, tinggi bila di kanan, dan nada tetap saat menghadapnya.
+quick.hajj	Haji & umrah
+quick.voice	Suara
+ramadan.eidGuide	Sunah Id dan takbir
+ramadan.evenNight	Malam genap
+ramadan.lastThirdStarts	Sepertiga malam terakhir mulai
+ramadan.myNights	Sepuluh malamku
+ramadan.oddNight	Malam ganjil
+ramadan.tonight	Malam ini
+ramadanAlarm.beforeFajr	%ld menit sebelum Subuh
+ramadanAlarm.footer	Ini alarm sistem: berbunyi dalam mode Senyap dan Fokus, hanya pada hari Ramadan.
+ramadanAlarm.iftar	Berbuka
+ramadanAlarm.iftar.title	Waktunya berbuka
+ramadanAlarm.iftarToggle	Alarm berbuka
+ramadanAlarm.imsak	Imsak
+ramadanAlarm.imsak.title	Waktu imsak
+ramadanAlarm.imsakToggle	Alarm imsak
+ramadanAlarm.section	Alarm Ramadan
+ramadanAlarm.suhoor	Sahur
+ramadanAlarm.suhoor.title	Sahur: Subuh %ld menit lagi
+ramadanAlarm.suhoorBefore	Waktu alarm
+ramadanAlarm.suhoorToggle	Alarm sahur
+recite.a11yHidden	Teks disembunyikan, %ld ayat
+recite.a11yProgress	Kata %ld dari %ld, perlu ditinjau: %ld
+recite.again	Setor lagi
+recite.fromAyah	Dari ayat %ld
+recite.fromHere	Setor dari sini
+recite.goodSoFar	Benar sampai tempat Anda berhenti (%ld kata)
+recite.heardInstead	Ayat %ld, terdengar: %@
+recite.hide	Sembunyikan yang belum dibaca
+recite.leftOut	Ayat %ld, kata ini tidak terdengar
+recite.limits	Hanya menemukan kata yang terlewat atau tertukar. Tidak menilai harakat atau tajwid dan bisa salah dengar; periksakan kepada guru.
+recite.maybeMisheard	Mungkin salah dengar, bukan kesalahan Anda. Ulangi bagian itu dan cocokkan dengan mushaf.
+recite.nothingHeard	Bacaan tidak terdengar. Dekatkan ponsel dan coba lagi.
+recite.passage	%@, ayat %ld sampai %ld
+recite.perfect	Bagus, semua kata benar (%ld)
+recite.result	Hasil
+recite.start	Mulai setoran
+recite.stop	Selesai
+recite.title	Setoran hafalan
+recite.toAyah	Sampai ayat %ld
+recite.toReview	Kata yang perlu ditinjau: %ld dari %ld
+scan.again	Halaman lain
+scan.denied	Mihrab memerlukan kamera untuk menemukan ayat.
+scan.footer	Gambar dibaca di perangkat Anda dan tidak disimpan. Kamera hanya menemukan tempatnya; teks dan bacaan dari mushaf aplikasi.
+scan.found	%@, ayat %ld sampai %ld
+scan.foundOne	%@, ayat %ld
+scan.foundTwo	Dari %@ ayat %ld sampai %@ ayat %ld
+scan.fromPhoto	Dari foto
+scan.hint.noText	Tulisan tidak terlihat. Jauhkan ponsel sedikit dari halaman.
+scan.hint.photo	Tidak ada ayat yang dikenali di foto ini. Coba yang lebih jelas dan dekat.
+scan.hint.steady	Ada tulisan tetapi belum dikenali. Tahan ponsel di atas halaman dengan cahaya cukup.
+scan.listen	Dengarkan halaman
+scan.noCamera	Kamera tidak tersedia. Pilih foto halaman.
+scan.pointAtPage	Arahkan ponsel ke halaman mushaf
+scan.preview	Kamera
+scan.title	Kenali halaman mushaf
+scan.torch	Senter
+scan.unsupported	Membaca tulisan Arab lewat kamera tidak tersedia di versi sistem Anda.
+simple.exit	Kembali ke mode lengkap
+simple.exitConfirm	Semua bagian dan daftar kembali. Lanjutkan?
+simple.footer	Satu halaman dengan tombol dan huruf besar, untuk lansia dan siapa pun yang ingin lebih sederhana.
+simple.logPrayer	Catat salat %@
+simple.prayed	Sudah salat %@
+simple.toggle	Mode sederhana
+smart.limit	Batas penggunaan tercapai untuk saat ini. Coba nanti.
+travel.active	Saya sedang safar
+travel.cardActive	Qashar dan jamak beserta waktunya
+travel.chooseHome	Pilih tempat tinggal
+travel.combining	Waktu jamak
+travel.combiningFooter	Menurut banyak ulama, waktu Isya berlangsung hingga tengah malam.
+travel.early	Jamak taqdim: %@ sampai %@
+travel.footer	Aplikasi menyarankan saat Anda sekitar 80 km dari rumah; keputusan ada pada Anda. Jarak tetap di perangkat Anda.
+travel.home	Tempat tinggal
+travel.late	Jamak ta’khir: %@ sampai %@
+travel.pair	%@ dengan %@
+travel.prayers	Salat hari ini
+travel.rakahs	Rakaat: %ld
+travel.setHomeHere	Jadikan %@ tempat tinggal saya
+travel.suggestOff	Anda sudah pulang. Akhiri mode safar?
+travel.suggestOn	Anda sekitar %ld km dari rumah. Mulai mode safar?
+travel.title	Salat musafir
+travel.turnOff	Akhiri safar
+travel.turnOn	Mulai safar
+voice.appleService	Suara Anda diubah menjadi teks oleh layanan pengenalan Apple. Mihrab tidak menerima atau menyimpan suara.
+voice.example.adhkar	Buka zikir petang
+voice.example.log	Catat salat dzuhur
+voice.example.qibla	Arah kiblat
+voice.example.summary	Ringkasan
+voice.example.surah	Putar surah 18
+voice.example.time	Kapan ashar?
+voice.examples	Anda bisa mengucapkan
+voice.help	Tanyakan waktu salat, catat salat, atau minta ringkasan hari, surah, kiblat, zikir atau tasbih.
+voice.logged	Salat %@ dicatat. Semoga Allah menerimanya.
+voice.notUnderstood	Saya tidak mengerti. Ucapkan “bantuan”.
+voice.notYet	Belum masuk waktu %@.
+voice.nothingToLog	Belum ada waktu salat yang masuk hari ini.
+voice.onDevice	Ucapan Anda dipahami di perangkat ini; tidak dikirim atau disimpan.
+voice.problem.failed	Berhenti mendengarkan. Coba lagi.
+voice.problem.microphone	Izinkan Mihrab memakai mikrofon di Pengaturan.
+voice.problem.speech	Izinkan pengenalan ucapan untuk Mihrab di Pengaturan.
+voice.problem.unavailable	Pengenalan ucapan belum tersedia untuk bahasa ini. Mungkin perlu internet.
+voice.siriHint	Dari Layar Kunci, katakan kepada Siri: “Log my prayer in Mihrab” atau “My day in Mihrab”.
+voice.start	Tekan dan bicara
+voice.stop	Berhenti mendengarkan
+voice.stopped	Bacaan dihentikan
+voice.timePassed	%@ hari ini pukul %@, besok pukul %@
+voice.title	Bicara dengan Mihrab

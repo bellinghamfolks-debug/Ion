@@ -1,0 +1,284 @@
+ask.answer	الجواب	Answer
+ask.example1	ما معنى هذه الآية؟	What does this ayah mean?
+ask.example2	ما سبب ذكر هذا هنا؟	Why is this mentioned here?
+ask.example3	ما الذي ترشد إليه الآية؟	What does the ayah guide to?
+ask.footer	الجواب من التفسير الميسر والمختصر في التفسير وحدهما، مع اقتباس من نصهما. الصياغة مولَّدة آليًا وليست فتوى.	The answer comes only from two approved Arabic tafsirs, al-Muyassar and al-Mukhtasar, with their words quoted. The wording is generated and is not a fatwa.
+ask.notFound	لم أجد جواب هذا السؤال في التفسيرين. اقرأ نص التفسير أدناه، أو اسأل عالمًا.	These two tafsirs do not answer this question. Read them below, or ask a scholar.
+ask.prompt	اكتب سؤالك عن الآية	Write your question about the ayah
+ask.reading	أقرأ التفسير…	Reading the tafsirs…
+ask.send	اسأل	Ask
+ask.title	اسأل عن الآية	Ask about the ayah
+audio.untilSurahEnd	حتى نهاية السورة	Until the surah ends
+common.retry	أعد المحاولة	Try again
+common.undo	تراجع	Undo
+day.allLogged	سجّلت كل الصلوات التي دخل وقتها	You have logged every prayer so far
+day.fajrAt	الفجر %@	Fajr is at %@
+day.hint	اضغط ليُقرأ ملخص يومك	Reads a summary of your day
+day.iftarAt	الإفطار %@	Iftar is at %@
+day.khatmaLeft	المتبقي من ورد الختمة اليوم: %ld صفحة	%ld pages of today’s khatma are left
+day.next	%@ بعد %@	%@ in %@
+day.notLogged	لم تُسجّل بعد: %@	Not logged yet: %@
+day.title	ملخص يومي	My day
+day.tomorrow	غدًا %@	Tomorrow: %@
+duas.eid	العيد	Eid
+groups.allJuz	الأجزاء كلها	All thirty juz
+groups.claimHint	يحجز هذا الجزء لك	Takes this juz for you
+groups.code	رمز المجموعة	Group code
+groups.create	إنشاء	Create
+groups.distribute	توزيع الأجزاء الباقية (%ld) على الأعضاء	Share the remaining juz (%ld) between members
+groups.error.general	تعذّر تحديث المجموعة. حاول بعد قليل.	The group could not be updated. Try again shortly.
+groups.error.name	اكتب اسمًا قصيرًا بلا روابط ولا أرقام هواتف.	Use a short name, without links or phone numbers.
+groups.error.notFound	لا توجد مجموعة بهذا الرمز، أو انتهت.	There is no group with this code, or it has ended.
+groups.error.taken	سبقك عضو آخر إلى هذا الجزء. اسحب للأسفل للتحديث.	Someone else took this juz first. Pull down to refresh.
+groups.family	مجموعة العائلة	Family
+groups.familyName	اسم العائلة	Family name
+groups.free	متاح	Free
+groups.invite	دعوة	Invite
+groups.inviteFamily	انضم إلى مجموعة عائلتنا «%@» في تطبيق محراب. الرمز: %@	Join our family group “%@” in the Mihrab app. Code: %@
+groups.inviteKhatma	شاركنا الختمة «%@» في تطبيق محراب. الرمز: %@	Join our khatma “%@” in the Mihrab app. Code: %@
+groups.join	الانضمام برمز	Join with a code
+groups.joinNow	انضم	Join
+groups.juzDone	الأجزاء المقروءة: %ld	Juz read: %ld
+groups.khatma	ختمة جماعية	Group khatma
+groups.khatmaName	اسم الختمة	Name of the khatma
+groups.leave	مغادرة المجموعة	Leave the group
+groups.leaveConfirm	تغادر المجموعة؟ تعود أجزاؤك غير المقروءة إلى الأعضاء.	Leave the group? Your unread juz go back to the others.
+groups.me	أنت	you
+groups.memberCount	الأعضاء: %ld	Members: %ld
+groups.mine	مجموعاتي	My groups
+groups.myJuz	أجزائي	My juz
+groups.newFamily	مجموعة للعائلة	A family group
+groups.newFamily.sub	ختمة مشتركة، ومن شاء شارك عدد صلواته اليوم	A shared khatma, and today’s prayer count for those who choose to share it
+groups.newKhatma	ختمة جماعية جديدة	A new group khatma
+groups.newKhatma.sub	ثلاثون جزءًا يتقاسمها الأصدقاء	Thirty juz shared between friends
+groups.newRound	بدء ختمة جديدة	Start a new khatma
+groups.noJuz	اختر جزءًا من القائمة أدناه	Choose a juz from the list below
+groups.openCode	فتح المجموعة	Open the group
+groups.pagesToday	الصفحات اليوم: %ld	Pages today: %ld
+groups.privacy	بلا حساب. يُحفظ في الخادم اسمك كما تكتبه وأجزاؤك فقط، ويراهما من معه الرمز. تنتهي المجموعة بعد ١٢٠ يومًا بلا نشاط.	No account. The server keeps only the name you type and your juz, seen by those who have the code. A group ends after 120 days without activity.
+groups.progress	تمت قراءة %ld من %ld جزءًا	%ld of %ld juz read
+groups.read	قراءة الجزء	Read the juz
+groups.release	إرجاع الجزء	Give the juz back
+groups.remove	إزالة العضو	Remove member
+groups.removeConfirm	إزالة %@ من المجموعة؟	Remove %@ from the group?
+groups.round	الختمة رقم %ld	Khatma number %ld
+groups.shareDay	مشاركة عدد صلواتي اليوم مع العائلة	Share how many prayers I logged today
+groups.shareDay.footer	يُرسل العدد وصفحات القرآن فقط، لا أسماء الصلوات ولا أوقاتها. أوقفه متى شئت فيُحذف من الخادم.	Only the count and Quran pages are sent, not which prayers or when. Turn it off at any time and it is removed from the server.
+groups.title	الختمة الجماعية والعائلة	Group khatma and family
+groups.yourName	اسمك كما يراه الأعضاء	Your name, as members see it
+guide.done	تم	Done
+guide.notDone	لم يتم بعد	Not done yet
+guide.progress	تم %ld من %ld	%ld of %ld done
+guide.startOver	البدء من جديد	Start over
+guide.startOver.confirm	تُمسح علامات هذا الدليل. متابعة؟	Clear the ticks of this guide?
+guide.tickHint	يضع علامة الإتمام أو يزيلها	Ticks or unticks it
+hadithCheck.attribution	رواه	Narrated by
+hadithCheck.check	تحقق	Check
+hadithCheck.checking	أبحث في المجموعة…	Searching the collection…
+hadithCheck.compare	قارن النصين بنفسك، فقد يُنقل الحديث بزيادة أو نقص.	Compare the two texts yourself; a hadith may be passed on with words added or missing.
+hadithCheck.error	تعذّر التحقق الآن. حاول بعد قليل.	Checking is not possible right now. Try again shortly.
+hadithCheck.footer	يُقارن النص بموسوعة الأحاديث النبوية (HadeethEnc.com) وحدها، بلا ذكاء اصطناعي. اكتب متن الحديث بالعربية.	The text is compared only with the Encyclopedia of Prophetic Hadiths (HadeethEnc.com), without AI. Enter the hadith in Arabic.
+hadithCheck.grade	الدرجة	Grade
+hadithCheck.notFound	لم أجده بين %ld حديثًا في الموسوعة.	Not found among the %ld hadiths of the encyclopedia.
+hadithCheck.notFoundMeaning	هذا لا يعني أنه ضعيف أو مكذوب؛ فالموسوعة لا تجمع كل الأحاديث. لا تنشره حتى تسأل عنه أهل العلم.	This does not mean it is weak or fabricated: the encyclopedia does not hold every hadith. Do not pass it on until you have asked people of knowledge.
+hadithCheck.openSource	فتح الحديث وشرحه في الموسوعة	Open it with its explanation
+hadithCheck.prompt	ألصق نص الحديث هنا	Paste the hadith here
+hadithCheck.result	النتيجة	Result
+hadithCheck.same	وجدته في الموسوعة	Found in the encyclopedia
+hadithCheck.similar	يشبه هذا الحديث	Similar to this hadith
+hadithCheck.title	تحقق من حديث	Check a hadith
+hajj.countHint	اضغط مرتين عند إتمام كل شوط	Double-tap at the end of each round
+hajj.countSai	عدّاد السعي	Sa‘i counter
+hajj.countTawaf	عدّاد الطواف	Tawaf counter
+hajj.daysToArafah	الأيام الباقية ليوم عرفة: %ld	Days until Arafah: %ld
+hajj.duas	أدعية الحج والعمرة	Duas of hajj and umrah
+hajj.guides	المناسك	The rites
+hajj.marwa	المروة	Marwah
+hajj.openSaiCounter	افتح عدّاد السعي	Open the sa‘i counter
+hajj.openTawafCounter	افتح عدّاد الطواف	Open the tawaf counter
+hajj.resetConfirm	يبدأ العدّ من الصفر. متابعة؟	Start counting from zero?
+hajj.round	الشوط %ld، أتممت %ld	Round %ld, %ld completed
+hajj.safa	الصفا	Safa
+hajj.sai	السعي	Sa‘i
+hajj.saiCounter	عدّاد السعي	Sa‘i counter
+hajj.saiDone	أتممت السعي سبعة أشواط	Sa‘i complete: seven passes
+hajj.season	ذو الحجة	Dhul-Hijjah
+hajj.seasonNow	تقبّل الله من الحجاج والمعتمرين	May Allah accept from the pilgrims
+hajj.tawaf	الطواف	Tawaf
+hajj.tawafCounter	عدّاد الطواف	Tawaf counter
+hajj.tawafDone	أتممت الطواف سبعة أشواط	Tawaf complete: seven rounds
+hajj.title	الحج والعمرة	Hajj and umrah
+hajj.towardMarwa	من الصفا إلى المروة	From Safa to Marwah
+hajj.towardSafa	من المروة إلى الصفا	From Marwah to Safa
+hajj.voiceHint	قل «شوط» عند إتمام كل شوط	Say “round” at the end of each round
+hajj.voiceOff	إيقاف العدّ بالصوت	Stop counting by voice
+hajj.voiceOn	العدّ بالصوت	Count by voice
+hajj.voiceWords	شوط,الشوط	round,lap
+hifz.addPassage	إضافة مقطع للحفظ	Add a passage to memorise
+hifz.due	مراجعة اليوم (%ld)	Review today (%ld)
+hifz.emptyBody	أضف مقطعًا وسمّعه؛ يعود إليك ما تعثرت فيه أسرع مما أتقنته.	Add a passage and recite it; what you stumble on comes back sooner than what is firm.
+hifz.emptyTitle	ابدأ حفظك	Begin memorising
+hifz.grade	قيّم حفظك	Grade yourself
+hifz.grade.easy	سهل	Easy
+hifz.grade.forgot	نسيته	Forgot it
+hifz.grade.good	متقن	Firm
+hifz.grade.hard	مع تعثر	With stumbles
+hifz.how	كلما أتقنت المقطع تباعدت مراجعته حتى ستين يومًا، وإن نسيته عاد اليوم نفسه.	Each firm recitation widens the gap, up to sixty days; if you forget a passage it returns the same day.
+hifz.later	لاحقًا	Later
+hifz.nextReview	المراجعة القادمة: %@	Next review: %@
+hifz.title	الحفظ والمراجعة	Memorisation
+hifz.weakAyah	تتعثر كثيرًا في الآية %ld	You often stumble in ayah %ld
+intent.daySummary.description	يقرأ عليك تاريخ اليوم والصلاة القادمة وما بقي من وردك	Reads today’s date, the next prayer and what is left of your portion
+intent.logPrayer.description	يسجّل أنك صليت دون فتح التطبيق	Logs that you prayed, without opening the app
+intent.logPrayer.title	تسجيل صلاة	Log a prayer
+intent.prayer	الصلاة	Prayer
+khatma.continueFrom	تابع من الصفحة %ld	Continue from page %ld
+khatma.daysLeft	الأيام الباقية: %ld	Days left: %ld
+khatma.finishIn	الختم خلال %ld يومًا (%ld صفحة في اليوم)	Finish in %ld days (%ld pages a day)
+khatma.fromTomorrow	من الغد: %ld صفحة في اليوم	From tomorrow: %ld pages a day
+khatma.moveDeadline	تغيير موعد الختم	Change the finishing date
+khatma.nextPage	الصفحة القادمة: %ld	Next page: %ld
+khatma.overdue	انتهت المدة ولم تكتمل الختمة. غيّر الموعد ليُعاد التوزيع.	The time is up and the khatma is not finished. Change the date to share out the rest.
+khatma.perPrayer	نحو %ld صفحات بعد كل صلاة من %ld صلوات باقية	About %ld pages after each of the %ld prayers left today
+khatma.progress	تقدم الختمة	Khatma progress
+khatma.redistributed	وُزّع ما فاتك (%ld صفحة) على الأيام الباقية (%ld)	The %ld pages you missed are spread over the %ld days left
+khatma.today	المتبقي اليوم %ld صفحة: من %ld إلى %ld	%ld pages left today: %ld to %ld
+khatma.todayDone	أتممت ورد اليوم	Today’s portion is done
+khatma.todayTitle	ورد اليوم من الختمة	Today’s khatma portion
+kids.heard	سمعتها	Heard
+kids.listenHint	تسمع السورة آية آية وتردد معها	Plays the surah ayah by ayah, to repeat along
+kids.notHeard	لم تسمعها بعد	Not heard yet
+kids.stars	نجومي	My stars
+kids.starsA11y	جمعت %ld نجمة	You have %ld stars
+kids.surahs	أسمع وأردد	Listen and repeat
+kids.surahsHint	يقرأ المعلم الآية ثم يردد الأطفال. ردد معهم.	The teacher recites an ayah, then the children repeat it. Repeat with them.
+kids.title	ركن الأطفال	Children’s corner
+meaning.error	تعذّر الوصول إلى الخدمة الآن. حاول بعد قليل.	The service could not be reached. Try again shortly.
+meaning.example1	الصبر عند المرض	Patience in illness
+meaning.example2	الطمأنينة عند القلق	Peace of heart when anxious
+meaning.example3	بر الوالدين	Kindness to parents
+meaning.example4	سعة رحمة الله	The vastness of Allah’s mercy
+meaning.examples	جرّب	Try
+meaning.footer	اكتب معنى أو حالًا تمر بها، بأي لغة. نص الآيات من المصحف المحفوظ في جهازك.	Write a meaning or what you are going through, in any language. The ayahs are shown from the mushaf on your device.
+meaning.none	لم أجد آيات أثق في صلتها بهذا الطلب. جرّب كلمات أخرى.	No ayahs were found that surely fit this. Try other words.
+meaning.order	اختيرت الآيات ورُتّبت آليًا، وليست تفسيرًا. ارجع إلى التفسير لفهم الآية في سياقها.	The ayahs were chosen and ordered automatically; this is not tafsir. See the tafsir for an ayah in its context.
+meaning.prompt	عن ماذا تبحث؟	What are you looking for?
+meaning.search	ابحث بالمعنى	Search by meaning
+meaning.searchFor	آيات عن «%@»	Ayahs about “%@”
+meaning.searching	أبحث في معاني الآيات…	Searching the meanings…
+meaning.subtitle	بحث بالمعنى لا بالحروف	By meaning, not by letters
+meaning.title	البحث بالمعنى	Search by meaning
+misbaha.listening	أستمع… سبّح ويُحسب لك	Listening… say your dhikr and it is counted
+misbaha.voiceOff	إيقاف العدّ بالصوت	Stop counting by voice
+misbaha.voiceOn	العدّ بالصوت	Count by voice
+misbaha.voiceStopped	توقف العدّ بالصوت	Counting by voice stopped
+offline.meaning	تحتاج هذه الصفحة إلى الإنترنت.	This page needs the internet.
+qibla.toneGuidance	إرشاد بالنغمة	Guide by tone
+qibla.toneHint	نبض يتسارع كلما اقتربت: غليظ إذا كانت القبلة يسارك، ورفيع إذا كانت يمينك، ونغمة متصلة عند مواجهتها.	Pulses quicken as you get closer: low when the Qibla is to your left, high to your right, and a steady chord when you face it.
+quick.hajj	الحج والعمرة	Hajj and umrah
+quick.voice	أوامر صوتية	Voice
+ramadan.eidGuide	أحكام العيد وسننه والتكبير	Eid: its sunnahs and takbir
+ramadan.evenNight	ليلة شفع	An even night
+ramadan.lastThirdStarts	يبدأ ثلث الليل الآخر	The last third begins
+ramadan.myNights	ليالي العشر	My ten nights
+ramadan.oddNight	ليلة وتر	An odd night
+ramadan.tonight	الليلة	Tonight
+ramadanAlarm.beforeFajr	قبل الفجر بـ%ld دقيقة	%ld minutes before Fajr
+ramadanAlarm.footer	منبّهات النظام نفسه: ترن في الوضع الصامت وعدم الإزعاج، في أيام رمضان فقط.	These are system alarms: they ring in Silent mode and Focus, on the days of Ramadan only.
+ramadanAlarm.iftar	الإفطار	Iftar
+ramadanAlarm.iftar.title	حان وقت الإفطار	Time to break the fast
+ramadanAlarm.iftarToggle	منبّه الإفطار	Iftar alarm
+ramadanAlarm.imsak	الإمساك	Imsak
+ramadanAlarm.imsak.title	حان وقت الإمساك	Imsak: time to stop eating
+ramadanAlarm.imsakToggle	منبّه الإمساك	Imsak alarm
+ramadanAlarm.section	منبّهات رمضان	Ramadan alarms
+ramadanAlarm.suhoor	السحور	Suhoor
+ramadanAlarm.suhoor.title	السحور: الفجر بعد %ld دقيقة	Suhoor: Fajr in %ld minutes
+ramadanAlarm.suhoorBefore	وقت منبّه السحور	When it rings
+ramadanAlarm.suhoorToggle	منبّه السحور	Suhoor alarm
+recite.a11yHidden	النص مخفي، عدد الآيات %ld	The text is hidden, %ld ayahs
+recite.a11yProgress	وصلت إلى الكلمة %ld من %ld، وما يحتاج مراجعة: %ld	Word %ld of %ld, to review: %ld
+recite.again	سمّع مرة أخرى	Recite again
+recite.fromAyah	من الآية %ld	From ayah %ld
+recite.fromHere	سمّع من هنا	Recite from here
+recite.goodSoFar	صحيح إلى حيث وقفت (%ld كلمة)	Correct up to where you stopped (%ld words)
+recite.heardInstead	الآية %ld، سمعت بدلها: %@	Ayah %ld, heard instead: %@
+recite.hide	إخفاء ما لم أقرأه بعد	Hide what I have not reached
+recite.leftOut	الآية %ld، لم أسمع هذه الكلمة	Ayah %ld, this word was not heard
+recite.limits	يكشف الكلمة الناقصة أو المبدلة فقط. لا يحكم على التشكيل ولا التجويد، وقد يخطئ السمع؛ فراجع على شيخ أو معلم.	It finds words left out or swapped only. It does not judge vowel marks or tajwid, and it can mishear; check with a teacher.
+recite.maybeMisheard	قد يكون الخطأ من السمع لا منك. اقرأ الموضع مرة أخرى وتأكد من المصحف.	The mistake may be in the hearing, not yours. Recite the place again and check the mushaf.
+recite.nothingHeard	لم أسمع تلاوة. قرّب الهاتف وحاول مرة أخرى.	No recitation was heard. Bring the phone closer and try again.
+recite.passage	%@، من الآية %ld إلى %ld	%@, ayahs %ld to %ld
+recite.perfect	أحسنت، كل الكلمات صحيحة (%ld)	Well done, every word was right (%ld)
+recite.result	النتيجة	Result
+recite.start	ابدأ التسميع	Start reciting
+recite.stop	انتهيت	I have finished
+recite.title	تسميع القرآن	Recite from memory
+recite.toAyah	إلى الآية %ld	To ayah %ld
+recite.toReview	كلمات تحتاج مراجعة: %ld من %ld	Words to review: %ld of %ld
+scan.again	صفحة أخرى	Another page
+scan.denied	يحتاج محراب إلى إذن الكاميرا ليعرف موضع الآيات.	Mihrab needs the camera to find the ayahs.
+scan.footer	تُقرأ الصورة على جهازك ولا تُحفظ. الكاميرا تحدد الموضع فقط، والنص والتلاوة من مصحف التطبيق.	The picture is read on your device and not kept. The camera only finds the place; the text and recitation come from the app’s mushaf.
+scan.found	%@، الآيات %ld إلى %ld	%@, ayahs %ld to %ld
+scan.foundOne	%@، الآية %ld	%@, ayah %ld
+scan.foundTwo	من %@ آية %ld إلى %@ آية %ld	From %@ ayah %ld to %@ ayah %ld
+scan.fromPhoto	من صورة	From a photo
+scan.hint.noText	لا أرى كتابة. أبعد الهاتف عن الصفحة قليلًا.	No writing in view. Move the phone a little away from the page.
+scan.hint.photo	لم أتعرف على آيات في هذه الصورة. جرّب صورة أوضح وأقرب.	No ayahs were recognised in this photo. Try a clearer, closer one.
+scan.hint.steady	أرى كتابة ولم أتعرف عليها. ثبّت الهاتف فوق الصفحة مع إضاءة كافية.	There is writing but it is not recognised yet. Hold still above the page in good light.
+scan.listen	استمع إلى الصفحة	Listen to the page
+scan.noCamera	لا توجد كاميرا متاحة. اختر صورة للصفحة.	No camera is available. Choose a photo of the page.
+scan.pointAtPage	وجّه الهاتف إلى صفحة المصحف	Point the phone at a page of the mushaf
+scan.preview	الكاميرا	Camera
+scan.title	التعرف على صفحة المصحف	Recognise a mushaf page
+scan.torch	المصباح	Torch
+scan.unsupported	قراءة الخط العربي بالكاميرا غير متاحة في إصدار نظامك.	Reading Arabic through the camera is not available on your system version.
+simple.exit	العودة إلى الوضع الكامل	Back to the full app
+simple.exitConfirm	تعود كل الأقسام والقوائم. متابعة؟	All sections and lists come back. Continue?
+simple.footer	صفحة واحدة بأزرار كبيرة وخط كبير، لكبار السن ولمن يريد الأقل.	One page with large buttons and large type, for seniors and anyone who wants less.
+simple.logPrayer	سجّل أني صليت %@	Log that I prayed %@
+simple.prayed	صليت %@	I prayed %@
+simple.toggle	الوضع المبسّط	Simple mode
+smart.limit	بلغت حد الاستخدام لهذا الوقت. حاول لاحقًا.	You have reached the limit for now. Try later.
+travel.active	أنا مسافر	I am travelling
+travel.cardActive	القصر والجمع وأوقاتهما	Shortening and combining, with their times
+travel.chooseHome	اختيار بلد الإقامة	Choose the home place
+travel.combining	أوقات الجمع	Times for combining
+travel.combiningFooter	يمتد وقت العشاء عند كثير من العلماء إلى نصف الليل.	According to many scholars the time of ‘Isha extends to the middle of the night.
+travel.early	جمع تقديم: من %@ إلى %@	Early: from %@ to %@
+travel.footer	يقترح التطبيق حين تبعد نحو ٨٠ كيلومترًا عن بلدك، والقرار لك. تبقى المسافة على جهازك.	The app suggests this when you are about 80 km from home; the decision is yours. The distance stays on your device.
+travel.home	بلد الإقامة	Home place
+travel.late	جمع تأخير: من %@ إلى %@	Late: from %@ to %@
+travel.pair	%@ مع %@	%@ with %@
+travel.prayers	صلوات اليوم	Today’s prayers
+travel.rakahs	عدد الركعات: %ld	Rak‘ahs: %ld
+travel.setHomeHere	اجعل %@ بلد إقامتي	Set %@ as my home place
+travel.suggestOff	عدت إلى بلدك. تنهي وضع السفر؟	You are back home. End travel mode?
+travel.suggestOn	أنت على بعد نحو %ld كيلومترًا من بلدك. تبدأ وضع السفر؟	You are about %ld km from home. Start travel mode?
+travel.title	صلاة المسافر	The traveller’s prayer
+travel.turnOff	إنهاء السفر	End travel
+travel.turnOn	بدء السفر	Start travel
+voice.appleService	يُحوَّل صوتك إلى نص عبر خدمة التعرف من Apple، ولا يصل إلى محراب ولا يُحفظ فيه.	Your speech is turned into text by Apple’s recognition service. Mihrab does not receive or keep the sound.
+voice.example.adhkar	افتح أذكار المساء	Open evening adhkar
+voice.example.log	سجّل أني صليت الظهر	I prayed Dhuhr
+voice.example.qibla	أين القبلة؟	Where is the qibla?
+voice.example.summary	ملخص يومي	My day
+voice.example.surah	شغّل سورة الكهف	Play Surah 18
+voice.example.time	متى العصر؟	When is Asr?
+voice.examples	قل مثلًا	You can say
+voice.help	اسأل عن وقت صلاة، أو سجّل صلاة، أو اطلب ملخص يومك، أو سورة تسمعها، أو القبلة، أو الأذكار، أو المسبحة.	Ask for a prayer time, log a prayer, or ask for your day, a surah, the qibla, the adhkar or the misbaha.
+voice.logged	سجّلت صلاة %@. تقبّل الله.	%@ is logged. May Allah accept it.
+voice.notUnderstood	لم أفهم. قل «مساعدة» لتعرف ما يمكنك قوله.	I did not understand. Say “help” to hear what you can ask.
+voice.notYet	لم يدخل وقت %@ بعد.	It is not yet time for %@.
+voice.nothingToLog	لم تدخل صلاة بعد في هذا اليوم.	No prayer time has begun yet today.
+voice.onDevice	يُفهم كلامك على جهازك نفسه ولا يُرسل ولا يُحفظ.	Your speech is understood on this device; it is not sent or kept.
+voice.problem.failed	توقف الاستماع. حاول مرة أخرى.	Listening stopped. Try again.
+voice.problem.microphone	اسمح لمحراب باستخدام الميكروفون من الإعدادات.	Allow Mihrab to use the microphone in Settings.
+voice.problem.speech	اسمح لمحراب بالتعرف على الكلام من الإعدادات.	Allow speech recognition for Mihrab in Settings.
+voice.problem.unavailable	التعرف على الكلام غير متاح الآن لهذه اللغة. قد يحتاج إلى الإنترنت.	Speech recognition is not available for this language right now. It may need the internet.
+voice.siriHint	ومن شاشة القفل قل لـSiri: «سجّل صلاتي في محراب» أو «ملخص يومي في محراب».	From the Lock Screen, tell Siri: “Log my prayer in Mihrab” or “My day in Mihrab”.
+voice.start	اضغط وتكلم	Press and speak
+voice.stop	توقف عن الاستماع	Stop listening
+voice.stopped	توقفت التلاوة	Recitation stopped
+voice.timePassed	%@ دخل وقتها اليوم %@، وغدًا %@	%@ was at %@ today, and is at %@ tomorrow
+voice.title	تكلم مع محراب	Talk to Mihrab

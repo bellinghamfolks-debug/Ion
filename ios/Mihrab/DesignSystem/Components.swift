@@ -232,6 +232,25 @@ struct MessageStateView: View {
     }
 }
 
+// MARK: - Layout
+
+/// A row that becomes a column at the accessibility text sizes, so nothing is squeezed or cut.
+struct AdaptiveStack<Content: View>: View {
+    var alignment: VerticalAlignment = .center
+    var spacing: CGFloat?
+    @ViewBuilder var content: Content
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    var body: some View {
+        if typeSize.isAccessibilitySize {
+            VStack(alignment: .leading, spacing: spacing ?? 8) { content }
+                .frame(maxWidth: .infinity, alignment: .leading)
+        } else {
+            HStack(alignment: alignment, spacing: spacing) { content }
+        }
+    }
+}
+
 // MARK: - Progress and time
 
 /// Circular progress in gold leaf with a khatam riding the leading edge.
@@ -356,6 +375,7 @@ struct CountdownText: View {
     var body: some View {
         Text(timerInterval: Date()...max(Date(), target), countsDown: true)
             .font(font ?? .system(size: heroSize, weight: .semibold, design: .serif).monospacedDigit())
+            .lineLimit(1).minimumScaleFactor(0.4)
             .contentTransition(.numericText(countsDown: true))
             .accessibilityLabel(Text(TimeText.spokenDuration(target.timeIntervalSinceNow)))
     }

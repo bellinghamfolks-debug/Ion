@@ -96,12 +96,20 @@ struct WatchHomeView: View {
                         .accessibilityElement(children: .combine)
                     }
                 } header: { Text(TimeText.hijri(m.hijri, settings: store.settings)) }
+                if let p = Prayer.obligatory.last(where: { m.today.time(for: $0) <= store.now }) {
+                    Section { WatchLogButton(prayer: p, zone: loc.timeZone) }
+                }
                 Section {
                     NavigationLink { WatchQiblaView(location: loc) } label: {
                         HStack(spacing: 8) { GlyphView(.qibla, size: 18).foregroundStyle(MihrabPalette.goldLight); Text("qibla.title") }
                     }
                     NavigationLink { WatchTasbeehView() } label: {
                         HStack(spacing: 8) { GlyphView(.tasbeeh, size: 18).foregroundStyle(MihrabPalette.goldLight); Text("tasbeeh.title") }
+                    }
+                    ForEach(RitualCounter.Kind.allCases, id: \.self) { kind in
+                        NavigationLink { WatchRitualView(kind: kind) } label: {
+                            HStack(spacing: 8) { GlyphView(.kaaba, size: 18).foregroundStyle(MihrabPalette.goldLight); Text(kind == .tawaf ? "hajj.tawafCounter" : "hajj.saiCounter") }
+                        }
                     }
                 }
             } else {
@@ -240,4 +248,76 @@ struct WatchTasbeehView: View {
             WCSession.default.transferUserInfo(["tasbeeh": presetID, "delta": 1])
         }
     }
+}
+
+/// One touch logs the prayer whose time it is; the iPhone keeps the record.
+struct WatchLogButton: View {
+    let prayer: Prayer
+    let zone: TimeZone
+    @AppStorage("watch.logged") private var logged = "" // l10n-ignore (UserDefaults key)
+
+    private var key: String { let d = CivilDate(Date(), in: zone); return "\(d.year)-\(d.month)-\(d.day)-\(prayer.rawValue)" }
+
+    var body: some View {
+        let done = logged == key
+        Button {
+            guard !done, WCSession.isSupported() else { return }
+            WCSession.default.transferUserInfo(["prayed": prayer.rawValue, "at": Date().timeIntervalSince1970])
+            logged = key
+            WKInterfaceDevice.current().play(.success)
+        } label: {
+            HStack(spacing: 8) {
+                Image(systemName: done ? "checkmark.seal.fill" : "circle").foregroundStyle(MihrabPalette.goldLight)
+                Text(L10n.t(done ? "simple.prayed" : "simple.logPrayer", prayer.localizedName))
+            }
+        }
+        .disabled(done)
+    }
+}
+
+/// Tawaf and sa'i on the wrist: the whole screen is the button, so the phone stays in the bag.
+struct WatchRitualView: View {
+    let kind: RitualCounter.Kind
+    @State private var counter: RitualCounter
+
+    init(kind: RitualCounter.Kind) {
+        self.kind = kind
+        let saved = UserDefaults.standard.data(forKey: "ritual." + kind.rawValue).flatMap { try? JSONDecoder().decode(RitualCounter.self, from: $0) } // l10n-ignore (UserDefaults key)
+        _counter = State(initialValue: saved ?? RitualCounter(kind: kind))
+    }
+
+    var body: some View {
+        Button {
+            guard counter.countLap() else { WKInterfaceDevice.current().play(.failure); return }
+            save()
+            WKInterfaceDevice.current().play(counter.isFinished ? .success : .notification)
+        } label: {
+            ZStack {
+                ForEach(0..<7, id: \.self) { i in
+                    Circle().trim(from: Double(i) / 7 + 0.012, to: Double(i + 1) / 7 - 0.012)
+                        .stroke(i < counter.completed ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.gold.opacity(0.2)), style: StrokeStyle(lineWidth: 9, lineCap: .round))
+                        .rotationEffect(.degrees(-90))
+                }
+                VStack(spacing: 0) {
+                    Text(verbatim: "\(counter.completed)").font(.system(size: 54, weight: .semibold, design: .serif).monospacedDigit()).foregroundStyle(MihrabPalette.goldLight)
+                    if kind == .sai, !counter.isFinished { Text(counter.isTowardMarwa ? "hajj.towardMarwa" : "hajj.towardSafa").font(.caption2).multilineTextAlignment(.center) }
+                }
+            }
+            .padding(6)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(Text(kind == .tawaf ? "hajj.countTawaf" : "hajj.countSai"))
+        .accessibilityValue(Text(counter.isFinished ? L10n.t(kind == .tawaf ? "hajj.tawafDone" : "hajj.saiDone") : L10n.t("hajj.round", counter.currentLap, counter.completed)))
+        .navigationTitle(kind == .tawaf ? "hajj.tawaf" : "hajj.sai")
+        .toolbar {
+            ToolbarItemGroup(placement: .bottomBar) {
+                Button { counter.undo(); save() } label: { Image(systemName: "arrow.uturn.backward") }.accessibilityLabel(Text("common.undo"))
+                Button(role: .destructive) { counter = RitualCounter(kind: kind); save() } label: { Image(systemName: "arrow.counterclockwise") }.accessibilityLabel(Text("common.reset"))
+            }
+        }
+    }
+
+    private func save() { if let d = try? JSONEncoder().encode(counter) { UserDefaults.standard.set(d, forKey: "ritual." + kind.rawValue) } } // l10n-ignore (UserDefaults key)
 }

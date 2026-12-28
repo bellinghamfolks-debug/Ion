@@ -61,6 +61,7 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
         var preferences = settings.reminders
         let replaced = await MainActor.run { Prayer.allCases.filter { PrayerAlarmCenter.shared.replacesNotification(for: $0) } }
         for prayer in replaced { preferences[prayer].enabled = false }
+        if await MainActor.run(body: { PrayerAlarmCenter.shared.replacesSuhoorNotification }) { preferences.suhoorMinutesBeforeFajr = nil }
         let plan = NotificationPlanner.build(days: days, preferences: preferences, now: now)
         center.removeAllPendingNotificationRequests()
         for item in plan {

@@ -31,7 +31,9 @@ struct HomeView: View {
                         }
                     } else if let moment = model.moment {
                         if moment.hijri.isRamadan { RamadanDashboardCard(moment: moment) }
+                        TravelHomeCard()
                         QuickAccessGrid()
+                        KhatmaTodayCard()
                         WorshipProgressCard()
                         AdhkarReminderCard(moment: moment)
                         DailyAyahCard()
@@ -85,88 +87,94 @@ struct StaticSkyHeader: View {
 /// The prayer environment: the live sky over a mosque skyline, with the next prayer and its countdown.
 struct NextPrayerHero: View {
     let moment: PrayerMoment
+    @Environment(\.modelContext) private var context
     @Environment(AppModel.self) private var model
-    @ScaledMetric(relativeTo: .body) private var heroHeight: CGFloat = 500
+    @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let sky = model.currentSky
         let fg = sky.foreground
-        GeometryReader { geo in
-            let pull = max(0, geo.frame(in: .scrollView).minY)
-            ZStack(alignment: .top) {
-                SkyEnvironmentView(sky: sky)
-                    .frame(height: geo.size.height + pull)
-                    .offset(y: -pull)
-                // A soft scrim keeps the text legible on bright skies without hiding them.
-                LinearGradient(colors: [.black.opacity(sky.prefersLightContent ? 0.28 : 0.0), .clear],
-                               startPoint: .top, endPoint: .center)
-                    .frame(height: geo.size.height * 0.6)
-                    .offset(y: -pull)
-                    .accessibilityHidden(true)
-
-                VStack(spacing: 6) {
-                    HStack(alignment: .top) {
-                        HStack(spacing: 6) {
-                            GlyphView(.location, size: 15)
-                            Text(model.settings.location?.name ?? "").font(.subheadline.weight(.medium))
-                        }
-                        Spacer()
-                        VStack(alignment: .trailing, spacing: 2) {
-                            Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.semibold))
-                            Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
-                                .font(.caption).opacity(0.85)
-                        }
-                    }
-                    .accessibilityElement(children: .combine)
-                    .padding(.top, 108) // clear of the status bar and the floating settings button
-
-                    Spacer(minLength: 8)
-
-                    VStack(spacing: 4) {
-                        Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
-                            .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
-                            .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                        Text(L10n.t("home.nextPrayer", moment.next.localizedName))
-                            .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
-                            .multilineTextAlignment(.center)
-                            // The Quran font's tall letters reach past the line box; give them room.
-                            .padding(.vertical, 10)
-                            .fixedSize(horizontal: false, vertical: true)
-                            .contentTransition(.opacity)
-                        CountdownText(target: moment.nextTime)
-                        HStack(spacing: 8) {
-                            GlyphView(moment.next.glyph, size: 18)
-                            Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
-                                .font(.headline.monospacedDigit())
-                        }
-                        .padding(.horizontal, 14).padding(.vertical, 6)
-                        .background(.ultraThinMaterial.opacity(0.7), in: Capsule())
-                        .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.6))
-                    }
-                    .accessibilityElement(children: .combine)
-
-                    // The sky itself shows the sun's place; the bar shows the time between the two prayers.
-                    GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
-                        .padding(.horizontal, 60)
-                        .accessibilityLabel(Text("home.periodProgress"))
-
-                    if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
-                        Button {
-                            SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
-                                                            TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
-                        } label: {
-                            Label("home.speakCountdown", systemImage: "speaker.wave.2")
-                        }
-                        .buttonStyle(PillButtonStyle())
-                    }
-                    Spacer(minLength: 64)
+        VStack(spacing: 6) {
+            AdaptiveStack(alignment: .top) {
+                HStack(spacing: 6) {
+                    GlyphView(.location, size: 15)
+                    Text(model.settings.location?.name ?? "").font(.subheadline.weight(.medium))
                 }
-                .foregroundStyle(fg)
-                .padding(.horizontal, 20)
+                Spacer()
+                VStack(alignment: typeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
+                    Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.semibold))
+                    Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
+                        .font(.caption).opacity(0.85)
+                }
+            }
+            .accessibilityElement(children: .combine)
+            .padding(.top, 108) // clear of the status bar and the floating settings button
+
+            Spacer(minLength: 8)
+
+            VStack(spacing: 4) {
+                Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
+                    .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
+                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                Text(L10n.t("home.nextPrayer", moment.next.localizedName))
+                    .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
+                    .multilineTextAlignment(.center)
+                    // The Quran font's tall letters reach past the line box; give them room.
+                    .padding(.vertical, 10)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .contentTransition(.opacity)
+                CountdownText(target: moment.nextTime)
+                HStack(spacing: 8) {
+                    GlyphView(moment.next.glyph, size: 18)
+                    Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
+                        .font(.headline.monospacedDigit())
+                }
+                .padding(.horizontal, 14).padding(.vertical, 6)
+                .background(.ultraThinMaterial.opacity(0.7), in: Capsule())
+                .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.6))
+            }
+            .accessibilityElement(children: .combine)
+
+            // The sky itself shows the sun's place; the bar shows the time between the two prayers.
+            GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
+                .padding(.horizontal, 60)
+                .accessibilityLabel(Text("home.periodProgress"))
+
+            if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
+                Button {
+                    SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
+                                                    TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
+                } label: {
+                    Label("home.speakCountdown", systemImage: "speaker.wave.2")
+                }
+                .buttonStyle(PillButtonStyle())
+                Button {
+                    SpeechService.shared.say(DaySummary.text(settings: model.settings, now: model.now, context: context, tracking: model.worshipTrackingEnabled))
+                } label: { Label("day.title", systemImage: "text.bubble") }
+                .buttonStyle(PillButtonStyle())
+            }
+            Spacer(minLength: 64)
+        }
+        .foregroundStyle(fg)
+        .padding(.horizontal, 20)
+        .frame(maxWidth: .infinity, minHeight: 500)
+        .background {
+            GeometryReader { geo in
+                let pull = max(0, geo.frame(in: .scrollView).minY)
+                ZStack(alignment: .top) {
+                    SkyEnvironmentView(sky: sky)
+                        .frame(height: geo.size.height + pull)
+                        .offset(y: -pull)
+                    // A soft scrim keeps the text legible on bright skies without hiding them.
+                    LinearGradient(colors: [.black.opacity(sky.prefersLightContent ? 0.28 : 0.0), .clear],
+                                   startPoint: .top, endPoint: .center)
+                        .frame(height: geo.size.height * 0.6)
+                        .offset(y: -pull)
+                        .accessibilityHidden(true)
+                }
             }
         }
-        .frame(height: min(heroHeight, 1100))
         .accessibilityElement(children: .contain)
         .animation(reduceMotion ? nil : .easeInOut(duration: 1.2), value: moment.next)
     }
@@ -254,7 +262,7 @@ struct TodayScheduleCard: View {
     }
 
     private func row(name: String, time: Date, glyph: MihrabGlyph) -> some View {
-        HStack {
+        AdaptiveStack {
             GlyphView(glyph, size: 20).foregroundStyle(Theme.accent)
             Text(name)
             Spacer()
@@ -274,12 +282,12 @@ struct RamadanDashboardCard: View {
         let fastingNow = model.now >= moment.today.fajr && model.now < moment.today.maghrib
         Card {
             VStack(alignment: .leading, spacing: 12) {
-                HStack {
+                AdaptiveStack {
                     SectionTitle(key: "ramadan.title", systemImage: "moon.stars")
                     Spacer()
                     Text(L10n.t("ramadan.day", moment.hijri.day)).font(.subheadline.weight(.semibold))
                 }
-                HStack(spacing: 16) {
+                AdaptiveStack(spacing: 16) {
                     VStack(alignment: .leading) {
                         Text(fastingNow ? "ramadan.untilIftar" : "ramadan.untilSuhoorEnds").font(.caption).foregroundStyle(.secondary)
                         CountdownText(target: fastingNow ? moment.today.maghrib : (model.now < moment.today.fajr ? moment.today.fajr : moment.tomorrow.fajr),
@@ -316,7 +324,7 @@ struct WorshipProgressCard: View {
             Card {
                 VStack(alignment: .leading, spacing: 12) {
                     SectionTitle(key: "home.todayProgress", systemImage: "chart.bar")
-                    HStack(spacing: 20) {
+                    AdaptiveStack(spacing: 20) {
                         ring(value: Double(prayed) / 5, label: L10n.t("home.prayersCount", prayed, 5))
                         ring(value: Double(pages) / Double(max(1, model.dailyQuranGoalPages)),
                              label: L10n.t("home.pagesCount", pages, model.dailyQuranGoalPages))
@@ -345,7 +353,7 @@ struct AdhkarReminderCard: View {
     var body: some View {
         let isMorning = model.now >= moment.today.fajr && model.now < moment.today.asr
         Card {
-            HStack {
+            AdaptiveStack {
                 Medallion(systemName: isMorning ? "sunrise" : "sunset", tint: MihrabPalette.goldAdaptive, size: 46)
                 VStack(alignment: .leading) {
                     Text(isMorning ? "adhkar.morning" : "adhkar.evening").font(.headline)
@@ -497,7 +505,7 @@ struct UpcomingOccasionCard: View {
         if let next {
             let days = daysBetween(model.today, next.civil)
             Card {
-                HStack {
+                AdaptiveStack {
                     Medallion(systemName: "calendar", size: 46)
                     VStack(alignment: .leading) {
                         Text(L10n.t("occasion.\(next.kind.rawValue)")).font(.headline)
@@ -520,6 +528,7 @@ struct UpcomingOccasionCard: View {
 struct QuickAccessGrid: View {
     @Environment(AppRouter.self) private var router
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     private struct Item: Identifiable { let id: String; let symbol: String; let route: Route }
 
@@ -531,11 +540,15 @@ struct QuickAccessGrid: View {
             Item(id: "quick.calendar", symbol: "calendar", route: .hijriCalendar),
             Item(id: "quick.khatma", symbol: "book.closed", route: .khatma),
             Item(id: "quick.zakat", symbol: "percent", route: .zakat),
+            Item(id: "quick.voice", symbol: "mic", route: .voiceCommands),
+            Item(id: "quick.hajj", symbol: "building.columns.fill", route: .hajj),
         ]
         if model.assistant.isAvailable && model.remote.isEnabled("assistant", default: true) {
             items.append(Item(id: "quick.assistant", symbol: "sparkle.magnifyingglass", route: .assistant))
         }
-        return LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], spacing: 12) {
+        // Two or one wide tiles when the text is very large, so no name is cut.
+        let minimum: CGFloat = typeSize.isAccessibilitySize ? (typeSize >= .accessibility3 ? 260 : 150) : 100
+        return LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 12)], spacing: 12) {
             ForEach(items) { item in
                 Button { Haptics.tap(); router.push(item.route) } label: {
                     VStack(spacing: 8) {
@@ -558,7 +571,7 @@ struct AnnouncementBanner: View {
     var body: some View {
         if !dismissed.split(separator: ",").contains(Substring(announcement.id)) {
             Card {
-                HStack(alignment: .top) {
+                AdaptiveStack(alignment: .top) {
                     Medallion(systemName: "megaphone", size: 38)
                     VStack(alignment: .leading, spacing: 4) {
                         Text(announcement.title).font(.headline).foregroundStyle(MihrabPalette.textPrimary)

@@ -12,11 +12,11 @@ struct HadithCheckView: View {
     @State private var loading = false
     @FocusState private var focused: Bool
 
-    private struct Body: Encodable, Sendable { let text: String }
+    private struct Query: Encodable, Sendable { let text: String }
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 TextField("hadithCheck.prompt", text: $text, axis: .vertical).lineLimit(3...10).focused($focused)
                 PasteButton(payloadType: String.self) { items in
                     let pasted = items.first ?? ""
@@ -29,13 +29,13 @@ struct HadithCheckView: View {
             if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
             if let result {
                 if result.matches.isEmpty {
-                    Section("hadithCheck.result") {
+                    PageSection("hadithCheck.result") {
                         Text(L10n.t("hadithCheck.notFound", result.size)).font(.body.weight(.medium))
                         Text("hadithCheck.notFoundMeaning").font(.callout).foregroundStyle(MihrabPalette.textSecondary)
                     }
                 }
                 ForEach(result.matches) { m in
-                    Section {
+                    PageSection {
                         Label(m.match == "same" ? "hadithCheck.same" : "hadithCheck.similar", systemImage: m.match == "same" ? "checkmark.seal.fill" : "text.magnifyingglass")
                             .font(.headline).foregroundStyle(m.match == "same" ? MihrabPalette.emeraldAdaptive : MihrabPalette.goldAdaptive)
                         Text(verbatim: m.text).lineSpacing(6).environment(\.layoutDirection, .rightToLeft)
@@ -45,7 +45,7 @@ struct HadithCheckView: View {
                         if let url = URL(string: m.url) { Button { openURL(url) } label: { Label("hadithCheck.openSource", systemImage: "safari") } }
                     }
                 }
-                if !result.matches.isEmpty { Section { Text("hadithCheck.compare").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) } }
+                if !result.matches.isEmpty { PageSection { Text("hadithCheck.compare").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) } }
             }
         }
         .mihrabScreen(.worship)
@@ -63,7 +63,7 @@ struct HadithCheckView: View {
         result = nil
         Task {
             do {
-                let r = try await SmartAPI.post("v1/hadith/check", Body(text: String(t.prefix(3000))), as: HadithCheck.self)
+                let r = try await SmartAPI.post("v1/hadith/check", Query(text: String(t.prefix(3000))), as: HadithCheck.self)
                 result = r
                 AnalyticsService.shared.count("hadith_check")
                 if UIAccessibility.isVoiceOverRunning {

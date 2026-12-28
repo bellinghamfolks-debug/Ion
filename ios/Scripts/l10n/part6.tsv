@@ -85,9 +85,10 @@ settings.privacy	الخصوصية	Privacy
 settings.analytics	مشاركة إحصاءات مجهولة	Share anonymous statistics
 settings.analytics.footer	ملخص يومي مجهول يساعدنا على تحسين التطبيق، دون موقعك أو ما تقرؤه أو تكتبه. يمكنك إيقافه متى شئت.	An anonymous daily summary that helps us improve the app, without your location or anything you read or write. You can turn it off at any time.
 legal.privacy.title	سياسة الخصوصية	Privacy Policy
-legal.terms.title	الشروط والأحكام	Terms of Use
-legal.updated	آخر تحديث: %@	Last updated: %@
-legal.englishNotice	هذا النص متاح بالعربية والإنجليزية؛ يُعرض النص الإنجليزي.	This document is available in Arabic and English; the English text is shown.
+legal.terms.title	شروط الاستخدام	Terms of Use
+legal.articles	فهرس المواد	List of articles
+legal.effective	تاريخ السريان: %@	Effective date: %@
+legal.englishNotice	الوثيقة متاحة بالعربية والإنجليزية، والنص العربي هو المعتمد.	This document is available in Arabic and English. The Arabic text is authoritative; the English text is shown here.
 diag.title	التشخيص والدعم	Diagnostics & Support
 diag.intro	يفحص التطبيق نفسه ويجهّز تقريرًا تقنيًا يساعد المطور على معرفة سبب أي مشكلة. لا يُرسل شيء إلا إذا ضغطت «إرسال».	The app checks itself and prepares a technical report that helps the developer find the cause of a problem. Nothing is sent unless you tap Send.
 diag.health	فحص الحالة	Health check

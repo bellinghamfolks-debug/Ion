@@ -265,7 +265,7 @@ struct SurahHeader: View {
             }
             .frame(maxWidth: .infinity)
             .padding()
-            .background(Theme.accent.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+            .background(Theme.accent.opacity(0.08), in: TileShape(notch: 7))
             .padding(.horizontal)
             .accessibilityElement(children: .combine)
             .accessibilityAddTraits(.isHeader)
@@ -310,10 +310,10 @@ struct AyahRow: View {
         .padding(.vertical, 12)
         .background {
             if isPlaying {
-                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                TileShape(notch: 10)
                     .fill(theme.marker.opacity(theme == .night ? 0.16 : 0.10))
                     .overlay(alignment: .trailing) {
-                        Capsule().fill(theme.marker).frame(width: 3).padding(.vertical, 10)
+                        LintelShape().fill(theme.marker).frame(width: 3).padding(.vertical, 10)
                     }
                     .padding(.horizontal, 8)
                     .transition(.opacity)
@@ -380,9 +380,8 @@ struct AudioMiniPlayer: View {
             .accessibilityLabel(Text("audio.options"))
         }
         .padding(12)
-        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.45), lineWidth: 0.8))
-        .shadow(color: .black.opacity(0.15), radius: 12, y: 4)
+        .background(MihrabPalette.surfaceRaised, in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(Pigment.green.fill, lineWidth: 1.5))
     }
 }
 
@@ -404,7 +403,7 @@ struct TafsirSheet: View {
     var body: some View {
         NavigationStack {
             List {
-                Section {
+                PageSection {
                     Text(ayah.text).font(FontRegistry.quran(scale: 0.9))
                         .accessibilityLabel(Text(verbatim: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
                         .frame(maxWidth: .infinity, alignment: .trailing)
@@ -413,7 +412,7 @@ struct TafsirSheet: View {
                 let installed = model.translations?.installed() ?? []
                 if !installed.contains(where: { $0.key == onlineKey }) {
                     // Shown online, so the meaning is there before anything is downloaded.
-                    Section {
+                    PageSection {
                         if let online {
                             Text(online.translation)
                                 .frame(maxWidth: .infinity, alignment: L10n.isRightToLeft ? .trailing : .leading)
@@ -430,7 +429,7 @@ struct TafsirSheet: View {
                 }
                 ForEach(installed) { info in
                     if let entry = model.translations?.text(key: info.key, surah: ayah.surah, ayah: ayah.number) {
-                        Section {
+                        PageSection {
                             Text(entry.text)
                                 .frame(maxWidth: .infinity, alignment: info.isRightToLeft ? .trailing : .leading)
                                 .environment(\.layoutDirection, info.isRightToLeft ? .rightToLeft : .leftToRight)

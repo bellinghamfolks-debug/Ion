@@ -12,14 +12,12 @@ struct HomeView: View {
             VStack(spacing: 0) {
                 if let moment = model.moment {
                     NextPrayerHero(moment: moment)
-                    PrayerStrip(moment: moment)
-                        .padding(.horizontal)
-                        .offset(y: -44)
-                        .padding(.bottom, -44)
+                    PrayerArcade(moment: moment)
+                    HomeWall()
                 } else {
                     StaticSkyHeader()
                 }
-                VStack(spacing: Theme.spacing) {
+                VStack(spacing: 26) {
                     if model.remote.needsUpdate { UpdateBanner() }
                     if let a = model.remote.announcements.first { AnnouncementBanner(announcement: a) }
                     if model.settings.location == nil {
@@ -32,7 +30,6 @@ struct HomeView: View {
                     } else if let moment = model.moment {
                         if moment.hijri.isRamadan { RamadanDashboardCard(moment: moment) }
                         TravelHomeCard()
-                        QuickAccessGrid()
                         KhatmaTodayCard()
                         WorshipProgressCard()
                         AdhkarReminderCard(moment: moment)
@@ -50,11 +47,13 @@ struct HomeView: View {
                         }
                     }
                 }
-                .padding()
+                .padding(.horizontal, 16).padding(.vertical, 26)
             }
         }
         .ignoresSafeArea(edges: .top)
         .background(OrnateBackground(section: .home))
+        .environment(\.screenPigment, .red)
+        .tint(MihrabPalette.redAdaptive)
         .navigationTitle("tab.home")
         .trackScreen("home")
         .toolbarTitleDisplayMode(.inline)
@@ -78,162 +77,103 @@ struct StaticSkyHeader: View {
         SkyEnvironmentView(sky: SkyModel.representative(prayer))
             .frame(height: 300)
             .overlay(alignment: .bottom) {
-                Text("app.name").font(FontRegistry.calligraphy(size: 44)).foregroundStyle(.white).padding(.bottom, 70)
+                Text("app.name").font(Theme.display(56, weight: .bold)).foregroundStyle(.white).padding(.bottom, 70)
                     .accessibilityAddTraits(.isHeader)
             }
     }
 }
 
-/// The prayer environment: the live sky over a mosque skyline, with the next prayer and its countdown.
+/// The live sky with the next prayer's name set large in Kufi, and the time left.
 struct NextPrayerHero: View {
     let moment: PrayerMoment
     @Environment(\.modelContext) private var context
     @Environment(AppModel.self) private var model
-    @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let sky = model.currentSky
-        let fg = sky.foreground
-        VStack(spacing: 6) {
-            AdaptiveStack(alignment: .top) {
-                HStack(spacing: 6) {
-                    GlyphView(.location, size: 15)
-                    Text(model.settings.location?.name ?? "").font(.subheadline.weight(.medium))
-                }
-                Spacer()
-                VStack(alignment: typeSize.isAccessibilitySize ? .leading : .trailing, spacing: 2) {
-                    Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.semibold))
-                    Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
-                        .font(.caption).opacity(0.85)
-                }
+        VStack(alignment: .leading, spacing: 10) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(model.settings.location?.name ?? "").font(Theme.display(20))
+                Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.medium))
+                Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
+                    .font(.footnote).opacity(0.9)
             }
             .accessibilityElement(children: .combine)
-            .padding(.top, 108) // clear of the status bar and the floating settings button
+            .padding(.top, 66) // clear of the status bar
 
-            Spacer(minLength: 8)
+            Spacer(minLength: 18)
 
-            VStack(spacing: 4) {
-                Text(moment.current.map { L10n.t("home.currentPrayer", $0.localizedName) } ?? " ")
-                    .font(.footnote.weight(.medium)).textCase(.uppercase).latinTracking(1.2).opacity(0.85)
-                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                Text(L10n.t("home.nextPrayer", moment.next.localizedName))
-                    .font(FontRegistry.calligraphy(size: 34, relativeTo: .largeTitle))
-                    .multilineTextAlignment(.center)
-                    // The Quran font's tall letters reach past the line box; give them room.
-                    .padding(.vertical, 10)
-                    .fixedSize(horizontal: false, vertical: true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text("home.next").font(.headline).opacity(0.92)
+                Text(moment.next.localizedName)
+                    .font(Theme.display(82, weight: .bold))
+                    .lineLimit(1).minimumScaleFactor(0.45)
                     .contentTransition(.opacity)
-                CountdownText(target: moment.nextTime)
-                HStack(spacing: 8) {
-                    GlyphView(moment.next.glyph, size: 18)
+                AdaptiveStack(alignment: .firstTextBaseline, spacing: 14) {
+                    CountdownText(target: moment.nextTime)
                     Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
-                        .font(.headline.monospacedDigit())
+                        .font(.title3.weight(.semibold).monospacedDigit()).opacity(0.92)
                 }
-                .padding(.horizontal, 14).padding(.vertical, 6)
-                .background(.ultraThinMaterial.opacity(0.7), in: Capsule())
-                .overlay(Capsule().strokeBorder(.white.opacity(0.25), lineWidth: 0.6))
             }
             .accessibilityElement(children: .combine)
-
-            // The sky itself shows the sun's place; the bar shows the time between the two prayers.
-            GoldProgressBar(value: moment.progress(at: model.now), height: 4, tint: MihrabPalette.goldLight)
-                .padding(.horizontal, 60)
-                .accessibilityLabel(Text("home.periodProgress"))
 
             if model.spokenCountdown || UIAccessibility.isVoiceOverRunning {
-                Button {
-                    SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
-                                                    TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
-                } label: {
-                    Label("home.speakCountdown", systemImage: "speaker.wave.2")
+                AdaptiveStack(spacing: 10) {
+                    Button {
+                        SpeechService.shared.say(L10n.t("home.spoken", moment.next.localizedName,
+                                                        TimeText.spokenDuration(moment.nextTime.timeIntervalSince(model.now))))
+                    } label: { Label("home.speakCountdown", systemImage: "speaker.wave.2") }
+                    Button {
+                        SpeechService.shared.say(DaySummary.text(settings: model.settings, now: model.now, context: context, tracking: model.worshipTrackingEnabled))
+                    } label: { Label("day.title", systemImage: "text.bubble") }
                 }
                 .buttonStyle(PillButtonStyle())
-                Button {
-                    SpeechService.shared.say(DaySummary.text(settings: model.settings, now: model.now, context: context, tracking: model.worshipTrackingEnabled))
-                } label: { Label("day.title", systemImage: "text.bubble") }
-                .buttonStyle(PillButtonStyle())
+                .tint(sky.foreground)
             }
-            Spacer(minLength: 64)
         }
-        .foregroundStyle(fg)
-        .padding(.horizontal, 20)
-        .frame(maxWidth: .infinity, minHeight: 500)
+        .foregroundStyle(sky.foreground)
+        .shadow(color: .black.opacity(sky.prefersLightContent ? 0.35 : 0), radius: 5, y: 1)
+        .padding(.horizontal, 22).padding(.bottom, 26)
+        .frame(maxWidth: .infinity, minHeight: 380, alignment: .leading)
         .background {
             GeometryReader { geo in
                 let pull = max(0, geo.frame(in: .scrollView).minY)
-                ZStack(alignment: .top) {
-                    SkyEnvironmentView(sky: sky)
-                        .frame(height: geo.size.height + pull)
-                        .offset(y: -pull)
-                    // A soft scrim keeps the text legible on bright skies without hiding them.
-                    LinearGradient(colors: [.black.opacity(sky.prefersLightContent ? 0.28 : 0.0), .clear],
-                                   startPoint: .top, endPoint: .center)
-                        .frame(height: geo.size.height * 0.6)
-                        .offset(y: -pull)
-                        .accessibilityHidden(true)
-                }
+                SkyEnvironmentView(sky: sky, showsSkyline: false)
+                    .overlay {
+                        // A soft scrim on the side of the words keeps them legible on bright skies.
+                        LinearGradient(colors: [(sky.prefersLightContent ? Color.black : .white).opacity(0.26), .clear], startPoint: .leading, endPoint: .trailing)
+                    }
+                    .frame(height: geo.size.height + pull)
+                    .offset(y: -pull)
             }
+            .accessibilityHidden(true)
         }
         .accessibilityElement(children: .contain)
         .animation(reduceMotion ? nil : .easeInOut(duration: 1.2), value: moment.next)
     }
 }
 
-/// Today's six times as medallions in a raised strip; the next prayer is set in gold.
-struct PrayerStrip: View {
-    let moment: PrayerMoment
+/// The places used every day, as a tiled wall under the arcade.
+struct HomeWall: View {
+    @Environment(AppRouter.self) private var router
     @Environment(AppModel.self) private var model
-    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        let isNext: (Prayer) -> Bool = { $0 == moment.next && moment.nextTime == moment.today.time(for: $0) }
-        Group {
-            if typeSize.isAccessibilitySize {
-                VStack(spacing: 10) {
-                    ForEach(Prayer.allCases) { prayer in
-                        HStack {
-                            GlyphView(prayer.glyph, size: 22)
-                            Text(prayer.localizedName).font(.headline)
-                            Spacer()
-                            Text(TimeText.time(moment.today.time(for: prayer), zone: moment.timeZone, settings: model.settings)).monospacedDigit()
-                        }
-                        .foregroundStyle(isNext(prayer) ? Theme.accent : MihrabPalette.textPrimary)
-                        .accessibilityElement(children: .combine)
-                    }
-                }
-            } else {
-                HStack(spacing: 0) {
-                    ForEach(Prayer.allCases) { prayer in
-                        let next = isNext(prayer)
-                        VStack(spacing: 6) {
-                            GlyphView(prayer.glyph, size: 22, weight: next ? 1.25 : 1)
-                            Text(prayer.localizedName).font(.caption2.weight(next ? .bold : .medium)).lineLimit(1).minimumScaleFactor(0.7)
-                            Text(TimeText.time(moment.today.time(for: prayer), zone: moment.timeZone, settings: model.settings))
-                                .font(.caption.monospacedDigit().weight(next ? .bold : .regular)).lineLimit(1).minimumScaleFactor(0.7)
-                        }
-                        .foregroundStyle(next ? MihrabPalette.ink : MihrabPalette.textPrimary)
-                        .padding(.vertical, 10)
-                        .frame(maxWidth: .infinity)
-                        .background {
-                            if next {
-                                RoundedRectangle(cornerRadius: 14, style: .continuous).fill(MihrabPalette.goldLeaf)
-                                    .shadow(color: MihrabPalette.gold.opacity(0.5), radius: 6, y: 2)
-                            }
-                        }
-                        .accessibilityElement(children: .combine)
-                        .accessibilityAddTraits(next ? .isSelected : [])
-                    }
-                }
-            }
+        var tiles = [
+            WallTile(id: "qibla", title: L10n.t("quick.qibla"), symbol: "location.north.line", route: .qibla),
+            WallTile(id: "tasbeeh", title: L10n.t("quick.tasbeeh"), symbol: "circle.dotted", route: .tasbeeh),
+            WallTile(id: "duas", title: L10n.t("quick.duas"), symbol: "hands.sparkles", route: .duas("quranic")),
+            WallTile(id: "calendar", title: L10n.t("quick.calendar"), symbol: "calendar", route: .hijriCalendar),
+            WallTile(id: "khatma", title: L10n.t("quick.khatma"), symbol: "book.closed", route: .khatma),
+            WallTile(id: "zakat", title: L10n.t("quick.zakat"), symbol: "percent", route: .zakat),
+            WallTile(id: "voice", title: L10n.t("quick.voice"), symbol: "mic", route: .voiceCommands),
+            WallTile(id: "hajj", title: L10n.t("quick.hajj"), symbol: "building.columns.fill", route: .hajj),
+        ]
+        if model.assistant.isAvailable && model.remote.isEnabled("assistant", default: true) {
+            tiles.append(WallTile(id: "assistant", title: L10n.t("quick.assistant"), symbol: "sparkle.magnifyingglass", route: .assistant))
         }
-        .padding(8)
-        .background {
-            RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
-                .fill(MihrabPalette.surfaceRaised)
-                .shadow(color: .black.opacity(0.14), radius: 18, y: 8)
-        }
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+        return TileWall(tiles: tiles) { router.push($0) }
     }
 }
 
@@ -309,39 +249,62 @@ struct RamadanDashboardCard: View {
     }
 }
 
+/// The five prayers as stars: touch one to log it. Under them, today's pages of Quran.
 struct WorshipProgressCard: View {
     @Environment(AppModel.self) private var model
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
+    @Environment(\.dynamicTypeSize) private var typeSize
     @Query private var allLogs: [PrayerLog]
 
     var body: some View {
-        if model.worshipTrackingEnabled {
+        if model.worshipTrackingEnabled, let moment = model.moment {
             let tracker = PrayerTracker(context: context, zone: model.timeZone)
             let key = DayKey.key(model.now, zone: model.timeZone)
-            let prayed = allLogs.filter { $0.dayKey == key && $0.status.counts }.count
+            let today = allLogs.filter { $0.dayKey == key }
             let pages = tracker.quranPages(dayKey: key)
-            Card {
-                VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle(key: "home.todayProgress", systemImage: "chart.bar")
-                    AdaptiveStack(spacing: 20) {
-                        ring(value: Double(prayed) / 5, label: L10n.t("home.prayersCount", prayed, 5))
-                        ring(value: Double(pages) / Double(max(1, model.dailyQuranGoalPages)),
-                             label: L10n.t("home.pagesCount", pages, model.dailyQuranGoalPages))
-                        Spacer()
-                        Button("home.logPrayers") { router.push(.trackers) }.buttonStyle(PillButtonStyle())
-                    }
+            VStack(alignment: .leading, spacing: 18) {
+                SectionTitle(key: "home.todayProgress")
+                if typeSize.isAccessibilitySize {
+                    VStack(spacing: 6) { ForEach(Prayer.obligatory, id: \.self) { star($0, today, tracker, moment) } }
+                } else {
+                    HStack(alignment: .top, spacing: 0) { ForEach(Prayer.obligatory, id: \.self) { star($0, today, tracker, moment) } }
                 }
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(L10n.t("home.pagesCount", pages, model.dailyQuranGoalPages)).font(.subheadline.weight(.medium))
+                    GoldProgressBar(value: Double(pages) / Double(max(1, model.dailyQuranGoalPages)), height: 8, tint: Pigment.green.fill).accessibilityHidden(true)
+                }
+                .accessibilityElement(children: .combine)
+                Button("home.logPrayers") { router.push(.trackers) }.buttonStyle(PillButtonStyle())
             }
         }
     }
 
-    private func ring(value: Double, label: String) -> some View {
-        VStack(spacing: 6) {
-            ProgressRing(progress: value).frame(width: 52, height: 52)
-            Text(label).font(.caption).multilineTextAlignment(.center)
+    private func star(_ p: Prayer, _ logs: [PrayerLog], _ tracker: PrayerTracker, _ moment: PrayerMoment) -> some View {
+        let done = logs.contains { $0.prayer == p.rawValue && $0.status.counts }, entered = moment.today.time(for: p) <= model.now
+        return Button {
+            tracker.set(p, on: model.now, status: done ? nil : .onTime)
+            MisbahaFeedback.shared.done()
+        } label: {
+            let layout = typeSize.isAccessibilitySize ? AnyLayout(HStackLayout(spacing: 16)) : AnyLayout(VStackLayout(spacing: 8))
+            layout {
+                ZStack {
+                    StarPolygon(points: 8, innerRatio: 0.765).fill(done ? Pigment.green.fill : MihrabPalette.surface)
+                    StarPolygon(points: 8, innerRatio: 0.765).stroke(entered ? Pigment.green.text : MihrabPalette.hairline, lineWidth: 1.8)
+                    if done { Image(systemName: "checkmark").font(.system(size: 19, weight: .heavy)).foregroundStyle(.white) }
+                    else { GlyphView(p.glyph, size: 22).foregroundStyle(entered ? Pigment.green.text : MihrabPalette.textSecondary.opacity(0.7)) }
+                }
+                .frame(width: 54, height: 54)
+                Text(p.localizedName).font(typeSize.isAccessibilitySize ? .title3.weight(.semibold) : .footnote.weight(.semibold)).foregroundStyle(entered ? MihrabPalette.textPrimary : MihrabPalette.textSecondary)
+                    .lineLimit(1).minimumScaleFactor(0.7)
+                if typeSize.isAccessibilitySize { Spacer(minLength: 0) }
+            }
+            .frame(maxWidth: .infinity).contentShape(Rectangle())
         }
-        .accessibilityElement(children: .combine)
+        .buttonStyle(.plain)
+        .disabled(!entered)
+        .accessibilityLabel(Text(L10n.t("tracker.logPrayer", p.localizedName)))
+        .accessibilityValue(Text(done ? "guide.done" : entered ? "guide.notDone" : "home.notYet"))
     }
 }
 
@@ -374,15 +337,16 @@ struct DailyAyahCard: View {
     var body: some View {
         let dayIndex = Int(model.today.startDate(in: TimeZone(identifier: "UTC")!).timeIntervalSince1970 / 86_400)
         let ref = model.repository.dailyAyahRef(dayIndex: dayIndex)
-        Card {
+        Group {
             VStack(alignment: .leading, spacing: 10) {
-                SectionTitle(key: "home.dailyAyah", systemImage: "book")
+                SectionTitle(key: "home.dailyAyah")
                 if let store = model.content.quran, let ayah = store.ayah(surah: ref.surah, number: ref.ayah, style: model.quranTextStyle) {
                     Text(ayah.text)
                         .accessibilityLabel(Text(verbatim: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
-                        .font(FontRegistry.quran(scale: 0.9))
-                        .multilineTextAlignment(.trailing)
-                        .frame(maxWidth: .infinity, alignment: .trailing)
+                        .font(FontRegistry.quran(scale: 1.15))
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
                         .environment(\.layoutDirection, .rightToLeft)
                         .lineSpacing(8)
                         .textSelection(.enabled)
@@ -438,7 +402,7 @@ struct DailyHadithCard: View {
 
     var body: some View {
         if let h = shown {
-            Card {
+            Group {
                 VStack(alignment: .leading, spacing: 10) {
                     SectionTitle(key: "home.dailyHadith", systemImage: "text.quote")
                     Text(h.text).font(.body).lineSpacing(6).textSelection(.enabled)
@@ -451,7 +415,7 @@ struct DailyHadithCard: View {
                             Text(h.explanation).font(.callout).foregroundStyle(.secondary)
                         }
                         ForEach(h.hints, id: \.self) { hint in
-                            Label { Text(hint).font(.callout) } icon: { Image(systemName: "sparkle").font(.caption2) }
+                            Label { Text(hint).font(.callout) } icon: { StarPolygon(points: 8, innerRatio: 0.7).fill(Pigment.saffron.fill).frame(width: 10, height: 10) }
                                 .foregroundStyle(.secondary)
                         }
                     }
@@ -522,45 +486,6 @@ struct UpcomingOccasionCard: View {
     private func daysBetween(_ a: CivilDate, _ b: CivilDate) -> Int {
         let utc = TimeZone(identifier: "UTC")!
         return Int((b.startDate(in: utc).timeIntervalSince(a.startDate(in: utc)) / 86_400).rounded())
-    }
-}
-
-struct QuickAccessGrid: View {
-    @Environment(AppRouter.self) private var router
-    @Environment(AppModel.self) private var model
-    @Environment(\.dynamicTypeSize) private var typeSize
-
-    private struct Item: Identifiable { let id: String; let symbol: String; let route: Route }
-
-    var body: some View {
-        var items: [Item] = [
-            Item(id: "quick.qibla", symbol: "location.north.line", route: .qibla),
-            Item(id: "quick.tasbeeh", symbol: "circle.dotted", route: .tasbeeh),
-            Item(id: "quick.duas", symbol: "hands.sparkles", route: .duas("quranic")),
-            Item(id: "quick.calendar", symbol: "calendar", route: .hijriCalendar),
-            Item(id: "quick.khatma", symbol: "book.closed", route: .khatma),
-            Item(id: "quick.zakat", symbol: "percent", route: .zakat),
-            Item(id: "quick.voice", symbol: "mic", route: .voiceCommands),
-            Item(id: "quick.hajj", symbol: "building.columns.fill", route: .hajj),
-        ]
-        if model.assistant.isAvailable && model.remote.isEnabled("assistant", default: true) {
-            items.append(Item(id: "quick.assistant", symbol: "sparkle.magnifyingglass", route: .assistant))
-        }
-        // Two or one wide tiles when the text is very large, so no name is cut.
-        let minimum: CGFloat = typeSize.isAccessibilitySize ? (typeSize >= .accessibility3 ? 260 : 150) : 100
-        return LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 12)], spacing: 12) {
-            ForEach(items) { item in
-                Button { Haptics.tap(); router.push(item.route) } label: {
-                    VStack(spacing: 8) {
-                        Medallion(systemName: item.symbol, size: 42)
-                        Text(LocalizedStringKey(item.id)).font(.footnote.weight(.medium)).multilineTextAlignment(.center)
-                            .foregroundStyle(MihrabPalette.textPrimary)
-                    }
-                    .padding(.vertical, 8)
-                }
-                .buttonStyle(TileButtonStyle())
-            }
-        }
     }
 }
 

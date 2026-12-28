@@ -105,6 +105,25 @@ final class AppRouter {
         open(deepLink: parts.joined(separator: ":"))
     }
 
+    #if DEBUG
+    /// UI tests open any screen directly: `-uitest.open settings`.
+    func openForTesting() {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-uitest.open"), args.indices.contains(i + 1) else { return }
+        let routes: [String: Route] = [
+            "settings": .settings, "notifications": .notificationSettings, "prayerSettings": .prayerSettings, "monthly": .monthlyTimes,
+            "ramadan": .ramadan, "lastTen": .laylatAlQadr, "eid": .guide("eidFitr"), "zakat": .zakat, "calendar": .hijriCalendar,
+            "hajj": .hajj, "umrah": .guide("umrah"), "tawaf": .ritualCounter(.tawaf), "sai": .ritualCounter(.sai), "travel": .travel,
+            "khatma": .khatma, "hifz": .hifz, "recite": .recite(surah: 112, from: 1, to: 4), "meaning": .meaningSearch(""),
+            "ask": .askAyah(surah: 2, ayah: 255), "scan": .mushafCamera, "voice": .voiceCommands, "hadith": .hadithCheck,
+            "groups": .groups, "kids": .kids, "trackers": .trackers, "stats": .stats, "about": .about, "sources": .sources,
+            "help": .help, "diagnostics": .diagnostics, "assistant": .assistant, "adhkar": .adhkar("morning"), "page": .page(3),
+            "quranSettings": .quranSettings, "privacy": .privacy, "misbaha": .tasbeeh, "qibla": .qibla,
+        ]
+        if let route = routes[args[i + 1]] { go(route) } else if let tab = AppTab(rawValue: args[i + 1]) { self.tab = tab }
+    }
+    #endif
+
     func open(deepLink: String) {
         let parts = deepLink.split(separator: ":").map(String.init)
         switch parts.first {

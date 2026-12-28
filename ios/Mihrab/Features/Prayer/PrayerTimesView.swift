@@ -13,27 +13,26 @@ struct PrayerTimesView: View {
 
     var body: some View {
         ScrollView {
-            VStack(spacing: 18) {
+            VStack(spacing: 0) {
                 dayHeader
+                VStack(spacing: 24) {
                 if let times = ScheduleEngine.times(for: date, settings: model.settings) {
                     VStack(spacing: 0) {
                         if model.settings.showImsak {
                             TimelineRow(glyph: .imsak, name: L10n.t("prayer.imsak"), time: times.imsak, isNext: false, isPast: false,
-                                        isFirst: true, isLast: false) { EmptyView() }
+                                        sky: .fajr) { EmptyView() }
                         }
-                        ForEach(Array(Prayer.allCases.enumerated()), id: \.element) { index, prayer in
+                        ForEach(Prayer.allCases) { prayer in
                             let time = times.time(for: prayer)
                             PrayerRow(prayer: prayer, time: time, date: date,
                                       isNext: dayOffset == 0 && model.moment?.next == prayer && model.moment?.nextTime == time,
-                                      isFirst: index == 0 && !model.settings.showImsak, isLast: index == Prayer.allCases.count - 1,
                                       status: logs.first { $0.dayKey == dayKey && $0.prayer == prayer.rawValue }?.status)
                         }
                     }
-                    .padding(.vertical, 8)
-                    .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+                    .background(MihrabPalette.surface)
+                    .padding(.horizontal, -16)
 
-                    Card {
+                    Group {
                         VStack(alignment: .leading, spacing: 10) {
                             SectionTitle(key: "prayer.section.night", systemImage: "moon.stars")
                             nightRow(.midnight, L10n.t("prayer.midnight"), times.midnight)
@@ -69,19 +68,23 @@ struct PrayerTimesView: View {
                     }
                 }
 
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
-                    tile("qibla.title", symbol: "location.north.line", route: .qibla)
-                    tile("prayer.monthly", symbol: "calendar", route: .monthlyTimes)
-                    tile("prayer.settings", symbol: "slider.horizontal.3", route: .prayerSettings)
-                    tile("notifications.title", symbol: "bell", route: .notificationSettings)
-                }
+                TileWall(tiles: [
+                    WallTile(id: "qibla", title: L10n.t("qibla.title"), symbol: "location.north.line", route: .qibla),
+                    WallTile(id: "monthly", title: L10n.t("prayer.monthly"), symbol: "calendar", route: .monthlyTimes),
+                    WallTile(id: "travel", title: L10n.t("travel.title"), symbol: "airplane", route: .travel),
+                    WallTile(id: "settings", title: L10n.t("prayer.settings"), symbol: "slider.horizontal.3", route: .prayerSettings),
+                    WallTile(id: "alerts", title: L10n.t("notifications.title"), symbol: "bell", route: .notificationSettings),
+                    WallTile(id: "ramadan", title: L10n.t("ramadan.title"), symbol: "basket", route: .ramadan),
+                ]) { router.push($0) }
+                .padding(.horizontal, -16)
 
                 Text(L10n.t("prayer.methodFooter", L10n.t("method.\(model.settings.calculation.method.rawValue)"),
                             L10n.t("asr.\(model.settings.calculation.asr.rawValue)")))
                     .font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .padding(.horizontal, 16).padding(.bottom, 24)
             }
-            .padding()
         }
         .mihrabScreen(.prayer)
         .navigationTitle("tab.prayer")
@@ -113,8 +116,9 @@ struct PrayerTimesView: View {
                     if dayOffset != 0 {
                         Button("common.today") { withAnimation(.snappy) { dayOffset = 0 } }
                             .font(.caption.weight(.semibold))
-                            .padding(.horizontal, 10).padding(.vertical, 4)
-                            .background(.ultraThinMaterial, in: Capsule())
+                            .foregroundStyle(MihrabPalette.ink)
+                            .padding(.horizontal, 16).frame(minHeight: 44)
+                            .background(Pigment.saffron.fill, in: LintelShape())
                     }
                 }
                 .multilineTextAlignment(.center)
@@ -131,8 +135,7 @@ struct PrayerTimesView: View {
             .foregroundStyle(sky.foreground)
         }
         .frame(minHeight: 170)
-        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.4), lineWidth: 0.75))
+        .clipped()
         .contentTransition(.opacity)
     }
 
@@ -146,74 +149,51 @@ struct PrayerTimesView: View {
         .accessibilityElement(children: .combine)
     }
 
-    private func tile(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {
-        Button { Haptics.tap(); router.push(route) } label: {
-            HStack(spacing: 10) {
-                Medallion(systemName: symbol, tint: MihrabPalette.lapisAdaptive, size: 38)
-                Text(key).font(.subheadline.weight(.medium)).foregroundStyle(MihrabPalette.textPrimary)
-                    .lineLimit(2).minimumScaleFactor(0.85)
-                Spacer(minLength: 0)
-            }
-            .padding(.horizontal, 12)
-        }
-        .buttonStyle(TileButtonStyle())
-    }
-
     private var dayKey: String { DayKey.key(date.startDate(in: model.timeZone).addingTimeInterval(43_200), zone: model.timeZone) }
 
 }
 
-/// A point on the day's timeline: a medallion on a gold thread, the prayer and its time.
+/// One time of the day across the page: a small arch open on its sky, the name and the hour.
 struct TimelineRow<Trailing: View>: View {
     let glyph: MihrabGlyph
     let name: String
     let time: Date
     let isNext: Bool
     let isPast: Bool
-    let isFirst: Bool
-    let isLast: Bool
+    var sky: Prayer = .fajr
     @ViewBuilder var trailing: Trailing
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        HStack(spacing: 14) {
-            ZStack {
-                VStack(spacing: 0) {
-                    Rectangle().fill(isFirst ? .clear : MihrabPalette.gold.opacity(0.4)).frame(width: 1.2)
-                    Rectangle().fill(isLast ? .clear : MihrabPalette.gold.opacity(0.4)).frame(width: 1.2)
-                }
-                ZStack {
-                    StarPolygon(points: 8, innerRatio: 0.86)
-                        .fill(isNext ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.surfaceRaised))
-                    StarPolygon(points: 8, innerRatio: 0.86).stroke(MihrabPalette.gold.opacity(isNext ? 1 : 0.5), lineWidth: 0.9)
-                    GlyphView(glyph, size: 19, weight: isNext ? 1.2 : 1)
-                        .foregroundStyle(isNext ? MihrabPalette.ink : MihrabPalette.lapisAdaptive)
-                }
-                .frame(width: 40, height: 40)
-                .shadow(color: isNext ? MihrabPalette.gold.opacity(0.5) : .clear, radius: 6)
+        let s = SkyModel.representative(sky)
+        HStack(spacing: 16) {
+            ZStack(alignment: .bottom) {
+                MihrabArch(crown: 0.8).fill(LinearGradient(colors: [s.zenith.color, s.horizon.color], startPoint: .top, endPoint: .bottom))
+                GlyphView(glyph, size: 20, weight: isNext ? 1.3 : 1.05).foregroundStyle(.white).padding(.bottom, 7)
+                MihrabArch(crown: 0.8).stroke(isNext ? MihrabPalette.gold : MihrabPalette.hairline, lineWidth: isNext ? 2.4 : 1)
             }
-            .frame(width: 40)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(name).font(isNext ? Theme.headline : .body)
-                if isNext {
-                    Text(timerInterval: Date()...max(Date(), time), countsDown: true)
-                        .font(.caption.monospacedDigit().weight(.semibold))
-                        .foregroundStyle(Theme.accent)
+            .frame(width: 40, height: 54)
+            .accessibilityHidden(true)
+            AdaptiveStack {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(name).font(isNext ? Theme.display(25, weight: .bold) : Theme.display(20, weight: .medium))
+                    if isNext {
+                        Text(timerInterval: Date()...max(Date(), time), countsDown: true)
+                            .font(.subheadline.monospacedDigit().weight(.semibold))
+                    }
                 }
+                Spacer(minLength: 4)
+                Text(TimeText.time(time, zone: model.timeZone, settings: model.settings))
+                    .font((isNext ? Font.title2.weight(.bold) : Font.title3).monospacedDigit())
             }
-            Spacer()
-            Text(TimeText.time(time, zone: model.timeZone, settings: model.settings))
-                .font(isNext ? Theme.display(20).monospacedDigit() : .body.monospacedDigit())
             trailing
         }
-        .padding(.horizontal, 14)
-        .frame(minHeight: 58)
-        .opacity(isPast && !isNext ? 0.62 : 1)
-        .background {
-            if isNext {
-                RoundedRectangle(cornerRadius: 14, style: .continuous).fill(MihrabPalette.gold.opacity(0.10)).padding(.horizontal, 6)
-            }
-        }
+        .foregroundStyle(isNext ? MihrabPalette.ink : MihrabPalette.textPrimary)
+        .padding(.horizontal, 18).padding(.vertical, 11)
+        .background { if isNext { Pigment.saffron.fill } }
+        .overlay(alignment: .bottom) { if !isNext { Rectangle().fill(MihrabPalette.hairline).frame(height: 1).padding(.leading, 74) } }
+        .opacity(isPast && !isNext ? 0.7 : 1)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(isNext ? .isSelected : [])
     }
@@ -224,15 +204,12 @@ struct PrayerRow: View {
     let time: Date
     let date: CivilDate
     let isNext: Bool
-    var isFirst = false
-    var isLast = false
     let status: PrayerStatus?
     @Environment(AppModel.self) private var model
     @Environment(\.modelContext) private var context
 
     var body: some View {
-        TimelineRow(glyph: prayer.glyph, name: prayer.localizedName, time: time, isNext: isNext, isPast: time < Date(),
-                    isFirst: isFirst, isLast: isLast) {
+        TimelineRow(glyph: prayer.glyph, name: prayer.localizedName, time: time, isNext: isNext, isPast: time < Date(), sky: prayer) {
             if prayer.isObligatory && model.worshipTrackingEnabled && time <= Date() {
                 Menu {
                     ForEach(PrayerStatus.allCases) { s in
@@ -241,15 +218,15 @@ struct PrayerRow: View {
                     Button("status.clear", role: .destructive) { set(nil) }
                 } label: {
                     ZStack {
-                        Circle().strokeBorder(status?.counts == true ? MihrabPalette.emeraldAdaptive : MihrabPalette.hairline, lineWidth: 1.4)
+                        StarPolygon(points: 8, innerRatio: 0.765).stroke(isNext ? MihrabPalette.ink : Pigment.green.text, lineWidth: 1.6)
                         if status?.counts == true {
-                            Circle().fill(MihrabPalette.emeraldAdaptive).padding(3)
-                            Image(systemName: "checkmark").font(.caption.weight(.bold)).foregroundStyle(.white)
+                            StarPolygon(points: 8, innerRatio: 0.765).fill(Pigment.green.fill)
+                            Image(systemName: "checkmark").font(.caption.weight(.heavy)).foregroundStyle(.white)
                         } else if status == .missed {
                             Image(systemName: "xmark").font(.caption.weight(.bold)).foregroundStyle(MihrabPalette.terracotta)
                         }
                     }
-                    .frame(width: 28, height: 28)
+                    .frame(width: 32, height: 32).frame(width: 44, height: 44).contentShape(Rectangle())
                 }
                 .accessibilityLabel(Text(L10n.t("tracker.logPrayer", prayer.localizedName)))
                 .accessibilityValue(Text(status.map { L10n.t("status.\($0.rawValue)") } ?? L10n.t("status.none")))
@@ -288,7 +265,7 @@ struct MonthlyTimesView: View {
     var body: some View {
         let data = rows
         List {
-            Section {
+            PageSection {
                 Picker("calendar.type", selection: $useHijri) {
                     Text("calendar.gregorian").tag(false)
                     Text("calendar.hijri").tag(true)

@@ -10,80 +10,63 @@ struct WorshipView: View {
 
     var body: some View {
         ScrollView {
-            VStack(spacing: 18) {
-                MisbahaHeroCard()
-
-                VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle(key: "worship.adhkar", systemImage: "hands.sparkles")
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: typeSize.isAccessibilitySize ? 260 : 140), spacing: 12)], spacing: 12) {
+            VStack(spacing: 0) {
+                VStack(alignment: .leading, spacing: 26) {
+                    MisbahaHeroCard()
+                    SectionTitle(key: "worship.adhkar")
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: typeSize.isAccessibilitySize ? 260 : 150), spacing: 16)], spacing: 22) {
                         ForEach(model.repository.adhkar.categories) { c in
-                            Button { router.push(.adhkar(c.id)) } label: { AdhkarTile(category: c) }
-                                .buttonStyle(TileButtonStyle())
+                            Button { router.push(.adhkar(c.id)) } label: { AdhkarTile(category: c) }.buttonStyle(PressedTileStyle())
                         }
                     }
                 }
+                .padding(.horizontal, 16).padding(.vertical, 24)
 
-                VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle(key: "worship.duas", systemImage: "hand.raised")
-                    VStack(spacing: 0) {
-                        ForEach(Array(model.repository.duas.categories.enumerated()), id: \.element.id) { i, c in
-                            Button { router.push(.duas(c.id)) } label: {
-                                HStack {
-                                    MihrabRowLabel(title: L10n.t(c.titleKey), systemImage: c.symbol, tint: MihrabPalette.turquoise)
-                                    Spacer()
-                                    Image(systemName: "chevron.forward").font(.footnote.weight(.semibold)).foregroundStyle(.tertiary)
-                                        .flipsForRightToLeftLayoutDirection(true)
-                                }
-                                .padding(.horizontal, 14).padding(.vertical, 8)
-                                .contentShape(Rectangle())
+                StarCourse(ground: Pigment.turquoise.fill, stars: .white)
+                TileWall(tiles: tools) { router.push($0) }
+                StarCourse(ground: Pigment.turquoise.fill, stars: .white)
+
+                SectionTitle(key: "worship.duas").padding(.horizontal, 16).padding(.top, 28).padding(.bottom, 14)
+                VStack(spacing: 0) {
+                    ForEach(model.repository.duas.categories) { c in
+                        Button { router.push(.duas(c.id)) } label: {
+                            HStack(spacing: 12) {
+                                MihrabRowLabel(title: L10n.t(c.titleKey), systemImage: c.symbol)
+                                Spacer(minLength: 0)
+                                Text(TimeText.number(c.items.count, settings: model.settings)).font(.subheadline.monospacedDigit()).foregroundStyle(MihrabPalette.textSecondary)
+                                Image(systemName: "chevron.forward").font(.footnote.weight(.bold)).foregroundStyle(MihrabPalette.textSecondary)
                             }
-                            .buttonStyle(.plain)
-                            if i < model.repository.duas.categories.count - 1 { Divider().padding(.leading, 64) }
+                            .padding(.horizontal, 16).padding(.vertical, 7)
+                            .background(MihrabPalette.surface)
+                            .overlay(alignment: .bottom) { Rectangle().fill(MihrabPalette.hairline).frame(height: 1).padding(.leading, 68) }
+                            .contentShape(Rectangle())
                         }
-                    }
-                    .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
-                }
-
-                VStack(alignment: .leading, spacing: 12) {
-                    SectionTitle(key: "worship.tools", systemImage: "slider.horizontal.3")
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: typeSize.isAccessibilitySize ? 150 : 96), spacing: 12)], spacing: 12) {
-                        tool("khatma.title", symbol: "flag.checkered", route: .khatma)
-                        tool("zakat.title", symbol: "banknote", route: .zakat)
-                        if model.worshipTrackingEnabled {
-                            tool("trackers.title", symbol: "checklist", route: .trackers)
-                            tool("stats.title", symbol: "chart.bar", route: .stats)
-                        }
-                        tool("groups.title", symbol: "person.3", route: .groups)
-                        tool("hadithCheck.title", symbol: "checkmark.seal", route: .hadithCheck)
-                        tool("kids.title", symbol: "star", route: .kids)
+                        .buttonStyle(PressedTileStyle())
+                        .accessibilityElement(children: .combine)
                     }
                 }
 
-                Card {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Toggle("trackers.enable", isOn: Binding(get: { model.worshipTrackingEnabled }, set: { model.worshipTrackingEnabled = $0 }))
-                        Text("worship.trackingPrivacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
-                    }
+                VStack(alignment: .leading, spacing: 8) {
+                    Toggle("trackers.enable", isOn: Binding(get: { model.worshipTrackingEnabled }, set: { model.worshipTrackingEnabled = $0 }))
+                    Text("worship.trackingPrivacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                 }
+                .padding(.horizontal, 16).padding(.vertical, 24)
             }
-            .padding()
         }
         .mihrabScreen(.worship)
         .navigationTitle("tab.worship")
         .trackScreen("worship")
     }
 
-    private func tool(_ key: LocalizedStringKey, symbol: String, route: Route) -> some View {
-        Button { Haptics.tap(); router.push(route) } label: {
-            VStack(spacing: 8) {
-                Medallion(systemName: symbol, tint: MihrabPalette.turquoise, size: 40)
-                Text(key).font(.caption.weight(.medium)).multilineTextAlignment(.center)
-                    .foregroundStyle(MihrabPalette.textPrimary)
-            }
-            .padding(.vertical, 6)
+    private var tools: [WallTile] {
+        var out = [WallTile(id: "khatma", title: L10n.t("khatma.title"), symbol: "flag.checkered", route: .khatma)]
+        if model.worshipTrackingEnabled {
+            out += [WallTile(id: "trackers", title: L10n.t("trackers.title"), symbol: "checklist", route: .trackers),
+                    WallTile(id: "stats", title: L10n.t("stats.title"), symbol: "chart.bar", route: .stats)]
         }
-        .buttonStyle(TileButtonStyle())
+        return out + [WallTile(id: "groups", title: L10n.t("groups.short"), symbol: "person.3", route: .groups),
+                      WallTile(id: "hadith", title: L10n.t("hadithCheck.title"), symbol: "checkmark.seal", route: .hadithCheck),
+                      WallTile(id: "kids", title: L10n.t("kids.title"), symbol: "star", route: .kids)]
     }
 }
 
@@ -125,7 +108,7 @@ struct MisbahaHeroCard: View {
                         Image(systemName: "chevron.forward").font(.caption.weight(.bold)).flipsForRightToLeftLayoutDirection(true)
                     }
                     .padding(.horizontal, 16).padding(.vertical, 8)
-                    .background(MihrabPalette.goldLeaf, in: Capsule())
+                    .background(MihrabPalette.goldLeaf, in: LintelShape())
                     .foregroundStyle(MihrabPalette.ink)
                     .padding(.bottom, 4)
                 }
@@ -133,9 +116,8 @@ struct MisbahaHeroCard: View {
                 .foregroundStyle(MihrabPalette.ivory)
             }
             .frame(minHeight: 240) // grows with larger text
-            .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
-            .shadow(color: MihrabPalette.night.opacity(0.35), radius: 16, y: 8)
+            .clipShape(TileShape(notch: 18))
+            .overlay(TileShape(notch: 18).inset(by: 6).stroke(MihrabPalette.gold.opacity(0.8), lineWidth: 1.2))
         }
         .buttonStyle(.plain)
         .accessibilityElement(children: .ignore)
@@ -150,26 +132,35 @@ struct MisbahaHeroCard: View {
 }
 
 /// An adhkar category as a tile; morning and evening show their sky.
+/// A set of adhkar as a niche in the wall, open on the sky of its hour.
 struct AdhkarTile: View {
     let category: DhikrCategory
 
-    var body: some View {
-        let prayer: Prayer? = category.id == "morning" ? .sunrise : category.id == "evening" ? .maghrib : category.id == "sleep" ? .isha : nil
-        VStack(alignment: .leading, spacing: 8) {
-            if let prayer {
-                SkyCanvas(sky: SkyModel.representative(prayer), showsSkyline: true)
-                    .frame(height: 58)
-                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
-            } else {
-                Medallion(systemName: category.symbol, tint: MihrabPalette.turquoise, size: 40)
-                    .frame(height: 58)
-            }
-            Text(L10n.t(category.titleKey)).font(.subheadline.weight(.semibold)).foregroundStyle(MihrabPalette.textPrimary)
-                .lineLimit(2).minimumScaleFactor(0.85)
-            Text(L10n.t("worship.itemsCount", category.items.count)).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
+    private var hour: Prayer {
+        switch category.id {
+        case "morning": return .sunrise
+        case "evening": return .maghrib
+        case "sleep": return .isha
+        case "waking": return .fajr
+        default: return .dhuhr
         }
-        .padding(10)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SkyCanvas(sky: SkyModel.representative(hour), showsSkyline: true)
+                .frame(height: 132)
+                .clipShape(MihrabArch(crown: 0.42))
+                .overlay(MihrabArch(crown: 0.42).stroke(MihrabPalette.gold, lineWidth: 2))
+                .padding(8)
+                .background { TileShape(notch: 12).fill(Pigment.turquoise.fill) }
+            VStack(alignment: .leading, spacing: 2) {
+                Text(L10n.t(category.titleKey)).font(Theme.headline).foregroundStyle(MihrabPalette.textPrimary).multilineTextAlignment(.leading)
+                Text(L10n.t("worship.itemsCount", category.items.count)).font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+            }
+        }
         .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
     }
 }
@@ -186,7 +177,7 @@ struct DhikrListView: View {
         List {
             if let category {
                 let done = category.items.filter { (counts[$0.id] ?? 0) >= $0.repeatCount }.count
-                Section {
+                PageSection {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(L10n.t("adhkar.progress", done, category.items.count)).font(.subheadline.weight(.medium))
                         GoldProgressBar(value: Double(done) / Double(max(1, category.items.count)))
@@ -267,9 +258,9 @@ struct DhikrCard: View {
                     .padding(.horizontal, 16).padding(.vertical, 9)
                     .foregroundStyle(finished ? MihrabPalette.ink : MihrabPalette.turquoise)
                     .background {
-                        Capsule().fill(finished ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.turquoise.opacity(0.12)))
+                        LintelShape().fill(finished ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.turquoise.opacity(0.12)))
                     }
-                    .overlay(Capsule().strokeBorder(finished ? MihrabPalette.goldLight : MihrabPalette.turquoise.opacity(0.4), lineWidth: 0.8))
+                    .overlay(LintelShape().strokeBorder(finished ? MihrabPalette.goldLight : MihrabPalette.turquoise.opacity(0.4), lineWidth: 0.8))
                     .animation(.spring(response: 0.35, dampingFraction: 0.7), value: finished)
                 }
                 .buttonStyle(.plain)
@@ -278,8 +269,8 @@ struct DhikrCard: View {
             }
         }
         .padding()
-        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
+        .background(MihrabPalette.surface, in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14)
             .strokeBorder(finished ? MihrabPalette.gold.opacity(0.7) : MihrabPalette.hairline, lineWidth: finished ? 1.2 : 0.75))
         .overlay(alignment: .topLeading) {
             RubElHizb().stroke(MihrabPalette.gold.opacity(0.3), lineWidth: 0.8).frame(width: 16, height: 16).padding(10).accessibilityHidden(true)

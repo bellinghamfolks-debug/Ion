@@ -443,7 +443,7 @@ struct DhikrPickerSheet: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("misbaha.sequences") {
+                PageSection("misbaha.sequences") {
                     ForEach(DhikrSequence.all) { seq in
                         Button { misbaha.select(.sequence(seq.id)); onChange(); dismiss() } label: {
                             HStack {
@@ -460,7 +460,7 @@ struct DhikrPickerSheet: View {
                         .buttonStyle(.plain)
                     }
                 }
-                Section("misbaha.adhkar") {
+                PageSection("misbaha.adhkar") {
                     ForEach(DhikrPreset.all + customs) { p in
                         Button { misbaha.select(.single(p.id)); onChange(); dismiss() } label: {
                             HStack(alignment: .firstTextBaseline) {
@@ -505,7 +505,7 @@ struct CustomDhikrSheet: View {
 
     var body: some View {
         NavigationStack {
-            Form {
+            List {
                 TextField("misbaha.customText", text: $text, axis: .vertical).lineLimit(2...4)
                 Stepper(value: $target, in: 1...10_000, step: target < 100 ? 1 : 10) { Text(L10n.t("misbaha.recommended", target)) }
             }
@@ -537,8 +537,8 @@ struct MisbahaSettingsSheet: View {
 
     var body: some View {
         NavigationStack {
-            Form {
-                Section("misbaha.beads") {
+            List {
+                PageSection("misbaha.beads") {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 14) {
                             ForEach(BeadMaterial.allCases) { m in
@@ -546,9 +546,9 @@ struct MisbahaSettingsSheet: View {
                                     VStack(spacing: 6) {
                                         MisbahaString(offset: 0.5, material: m, round: 1000)
                                             .frame(width: 92, height: 54)
-                                            .clipShape(RoundedRectangle(cornerRadius: 12))
-                                            .background(RoundedRectangle(cornerRadius: 12).fill(MihrabPalette.night))
-                                            .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(material == m ? MihrabPalette.gold : .clear, lineWidth: 2))
+                                            .clipShape(TileShape(notch: 7))
+                                            .background(TileShape(notch: 7).fill(MihrabPalette.night))
+                                            .overlay(TileShape(notch: 7).strokeBorder(material == m ? MihrabPalette.gold : .clear, lineWidth: 2))
                                         Text(m.titleKey).font(.caption)
                                     }
                                 }
@@ -560,7 +560,7 @@ struct MisbahaSettingsSheet: View {
                     }
                 }
                 if misbaha.sequence == nil {
-                    Section("tasbeeh.target") {
+                    PageSection("tasbeeh.target") {
                         Picker("tasbeeh.target", selection: Binding(get: { misbaha.customTarget ?? -1 }, set: { misbaha.setTarget($0 == -1 ? nil : $0) })) {
                             Text(L10n.t("misbaha.recommended", misbaha.preset.target)).tag(-1)
                             ForEach([33, 99, 100, 300, 1000], id: \.self) { Text(TimeText.number($0, settings: SharedStore.shared.settings)).tag($0) }
@@ -568,11 +568,11 @@ struct MisbahaSettingsSheet: View {
                         }
                     }
                 }
-                Section {
-                    Toggle("misbaha.haptics", isOn: $hapticsOn)
-                    Toggle("misbaha.sound", isOn: $soundOn)
-                    Toggle("misbaha.keepAwake", isOn: $keepAwake)
-                    Toggle("misbaha.showMeaning", isOn: $showMeaning)
+                PageSection {
+                    Toggle("misbaha.haptics", systemImage: "iphone.radiowaves.left.and.right", isOn: $hapticsOn)
+                    Toggle("misbaha.sound", systemImage: "speaker.wave.2", isOn: $soundOn)
+                    Toggle("misbaha.keepAwake", systemImage: "sun.max", isOn: $keepAwake)
+                    Toggle("misbaha.showMeaning", systemImage: "text.bubble", isOn: $showMeaning)
                 } footer: {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("misbaha.soundHint")
@@ -609,7 +609,6 @@ struct MisbahaStatsSheet: View {
                             Chart(week) { item in
                                 BarMark(x: .value("day", item.day, unit: .day), y: .value("count", item.count))
                                     .foregroundStyle(MihrabPalette.goldLeaf)
-                                    .cornerRadius(4)
                             }
                             .chartXAxis { AxisMarks(values: .stride(by: .day, count: 2)) { _ in AxisValueLabel(format: .dateTime.day()) } }
                             .frame(height: 180)
@@ -634,8 +633,8 @@ struct MisbahaStatsSheet: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 14)
-        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.cornerSmall))
-        .overlay(RoundedRectangle(cornerRadius: Theme.cornerSmall).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+        .background(MihrabPalette.surface, in: TileShape(notch: 12))
+        .overlay(TileShape(notch: 12).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
         .accessibilityElement(children: .combine)
     }
 }

@@ -19,33 +19,59 @@
 4. **التشفير:** `ITSAppUsesNonExemptEncryption = false` مضبوط في Info.plist (التطبيق يستخدم HTTPS والتوقيع فقط).
 5. **سياسة الخصوصية:** رابط الصفحة المنشورة.
 6. **App Privacy (ملصق الخصوصية):**
-   - Data Not Linked to You: Diagnostics ‏> Crash Data وPerformance Data (فقط لمن فعّل المشاركة).
-   - Other User Content: أسئلة المساعد إن فعّلته (لا تُربط بالمستخدم ولا تُخزَّن).
-   - Tracking: لا.
-   - الموقع: لا يُجمع، لأنه لا يغادر الجهاز.
+   كلها «غير مرتبطة بهوية» (Data Not Linked to You) وبلا تتبع:
+   - Identifiers ‏> Device ID: المعرّف العشوائي ورمز الإشعارات.
+   - Usage Data ‏> Product Interaction: عدد مرات استخدام الميزات.
+   - Diagnostics ‏> Crash Data وPerformance Data وOther Diagnostic Data.
+   - Location ‏> Coarse Location: رمز الدولة، وإحداثيات مقرّبة في تقرير التشخيص الذي يرسله المستخدم.
+   - User Content ‏> Other User Content: أسئلة المساعد والبحث بالمعنى وسؤال الآية، والاسم المكتوب في المجموعات.
    هذا يطابق `PrivacyInfo.xcprivacy` المشحون.
 
-## نص المتجر (مسودة)
+## نص المتجر
 
-**الاسم:** محراب: مواقيت الصلاة والقرآن
-**العنوان الفرعي:** أذان دقيق، قبلة، مصحف وأذكار
+### العربية
+
+**الاسم (٣٠ حرفًا):** محراب: الصلاة والقرآن
+**العنوان الفرعي (٣٠ حرفًا):** أذان وقبلة ومصحف وأذكار
+**الكلمات المفتاحية (١٠٠ حرف):** صلاة,أذان,قبلة,قرآن,مصحف,أذكار,مسبحة,رمضان,هجري,زكاة,ختمة,حفظ,عمرة,حج,دعاء,تفسير,منبه
 
 **الوصف:**
 
-> محراب رفيقك اليومي للصلاة والقرآن، يعمل دون إنترنت ودون تتبع.
+> محراب للصلاة والقرآن. يعمل دون إنترنت، بلا إعلانات ولا حسابات.
 >
-> • مواقيت دقيقة بطرق الهيئات المعتمدة، مع أم القرى للسعودية
-> • تنبيهات الأذان والتذكير قبل الصلاة، والجمعة وسورة الكهف
-> • قبلة بالبوصلة مع تنبيه عند التشويش
-> • المصحف كاملًا بالرسم العثماني، مع البحث والتلاوة والتراجم والتفاسير
-> • أذكار الصباح والمساء والأدعية مع مراجعها، ومسبحة
-> • متابعة الصلوات والورد والختمة والصيام
-> • رمضان: الإمساك والإفطار والتراويح والعشر الأواخر
-> • التقويم الهجري والمناسبات، وحاسبة الزكاة
-> • ويدجت، وشاشة القفل، والجزيرة الديناميكية، وساعة أبل، وSiri
-> • مزامنة عبر iCloud الخاص بك، بلا حسابات ولا إعلانات
+> الصلاة: مواقيت دقيقة بطرق الهيئات المعتمدة، ومنبّه يرن حتى في الوضع الصامت، وقبلة بالبوصلة أو بالنغمة وحدها، ووضع للمسافر.
+>
+> القرآن: المصحف كاملًا مع التلاوة والتفسير والتراجم، والبحث بالمعنى لا بالحروف، والتسميع بصوتك، ومراجعة الحفظ، والتعرف على صفحة مصحفك المطبوع بالكاميرا.
+>
+> العبادات: أذكار وأدعية بمصادرها، ومسبحة تعدّ بصوتك، ودليل العمرة والحج مع عدّاد الطواف والسعي، ورمضان والعشر الأواخر والعيد والزكاة.
+>
+> معًا: ختمة جماعية ومجموعة للعائلة برمز بلا تسجيل، وركن للأطفال، ووضع مبسّط لكبار السن.
+>
+> صُمم ليستخدمه المكفوف كاملًا دون مساعدة. متاح بالعربية والإنجليزية والأردية والإندونيسية والتركية والبنغالية والفارسية.
 
-**الكلمات المفتاحية (100 حرف):** صلاة,أذان,قبلة,قرآن,مصحف,أذكار,مسبحة,رمضان,هجري,زكاة,prayer,quran
+### English
+
+**Name:** Mihrab: Prayer & Quran
+**Subtitle:** Adhan, Qibla, mushaf, adhkar
+**Keywords:** prayer,adhan,qibla,quran,adhkar,tasbeeh,ramadan,hijri,zakat,khatma,hifz,umrah,hajj,dua,athan,salah
+
+**Description:**
+
+> Mihrab is for prayer and the Quran. It works offline, with no ads and no accounts.
+>
+> Prayer: accurate times by the recognised methods, an alarm that rings even in Silent mode, the Qibla by compass or by sound alone, and a mode for travellers.
+>
+> Quran: the whole mushaf with recitation, tafsir and translations; search by meaning, not letters; recite from memory and have missing words found; spaced review; point the camera at a printed page to hear it.
+>
+> Worship: adhkar and duas with their sources, a misbaha that counts your voice, step-by-step umrah and hajj with tawaf and sa'i counters, Ramadan, the last ten nights, Eid and zakat.
+>
+> Together: a group khatma or family group with a code and no sign-up, a children's corner, and a simple mode for seniors.
+>
+> Built so that a blind person can use all of it unaided. In Arabic, English, Urdu, Indonesian, Turkish, Bengali and Persian.
+
+### ما الجديد في هذا الإصدار
+
+> تصميم جديد كامل بعمارة وبلاط. رمضان: منبّهات السحور والإمساك والإفطار، وختمة تعيد توزيع ما فاتك. البحث بالمعنى، والتسميع، والتعرف على صفحة المصحف. دليل الحج والعمرة. الأوامر الصوتية. الختمة الجماعية.
 
 ## لقطات الشاشة
 
@@ -53,7 +79,13 @@
 
 ## ملاحظات للمراجعين (App Review Notes)
 
-> The app works fully offline. Location is used only on device to compute prayer times and Qibla direction; users can also pick a city manually. Notifications are local. No account is required. Quran text: Tanzil.net (CC BY 3.0). The optional assistant is disabled by default and only shows Quran and hadith text verified against a stored reference.
+> The core of the app works offline. Location is used only on the device for prayer times and the Qibla; a city can be picked by hand. No account is required.
+>
+> Microphone and speech recognition: More > Talk to Mihrab, the misbaha, the tawaf counter, and "Recite from memory" in the Quran reader. Nothing is recorded. Camera: Quran tab > menu > Recognise a mushaf page; a photo can be used instead.
+>
+> Group khatma: Worship > Group khatma. Members type a first name and join by an 8-letter code; names with links or phone numbers are refused, the creator can remove members, and there is no messaging between users.
+>
+> Generated text appears only in the assistant and "Ask about the ayah", is labelled as generated, and never supplies scripture: verses come from the text stored in the app. Quran text: Tanzil.net (CC BY 3.0). Hadiths: HadeethEnc.com.
 
 ## بعد الرفع
 

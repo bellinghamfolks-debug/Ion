@@ -33,8 +33,8 @@ struct KidsCornerView: View {
                             Spacer(minLength: 0)
                         }
                         .padding(16)
-                        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 26, style: .continuous))
-                        .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 1))
+                        .background(MihrabPalette.surface, in: TileShape(notch: 14))
+                        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 1))
                     }
                     .buttonStyle(.plain)
                     .accessibilityElement(children: .combine)
@@ -54,8 +54,8 @@ struct KidsCornerView: View {
                                 .foregroundStyle(MihrabPalette.goldAdaptive)
                             }
                             .frame(maxWidth: .infinity, minHeight: 104)
-                            .background(playing ? AnyShapeStyle(MihrabPalette.gold.opacity(0.2)) : AnyShapeStyle(MihrabPalette.surface), in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-                            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 1))
+                            .background(playing ? AnyShapeStyle(MihrabPalette.gold.opacity(0.2)) : AnyShapeStyle(MihrabPalette.surface), in: TileShape(notch: 14))
+                            .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.hairline, lineWidth: 1))
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel(Text(verbatim: s.localizedName))
@@ -111,7 +111,7 @@ private struct KidsHeader: View {
             .padding(.bottom, 22)
         }
         .frame(minHeight: 170)
-        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .clipShape(TileShape(notch: 14))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(L10n.t("kids.starsA11y", stars)))
     }

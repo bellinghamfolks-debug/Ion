@@ -26,9 +26,9 @@ enum Theme {
     }
 
     // MARK: Type
-    /// Display type: a serif with the weight of engraved lettering, for titles and numbers.
-    /// Follows Dynamic Type: the size picks the nearest text style, which the system then scales.
-    static func display(_ size: CGFloat, weight: Font.Weight = .semibold, relativeTo style: Font.TextStyle = .largeTitle) -> Font {
+    /// Display type: a square Kufi, the script of carved stone and tile, for names and headings.
+    /// Reading text stays in the system face. Sizes follow Dynamic Type.
+    static func display(_ size: CGFloat, weight: Font.Weight = .semibold, relativeTo style: Font.TextStyle? = nil) -> Font {
         let textStyle: Font.TextStyle
         switch size {
         case 32...: textStyle = .largeTitle
@@ -37,11 +37,14 @@ enum Theme {
         case 19..<21: textStyle = .title3
         default: textStyle = .headline
         }
-        return .system(textStyle, design: .serif).weight(weight).leading(.tight)
+        guard FontRegistry.hasKufi else { return .system(style ?? textStyle, design: .serif).weight(weight).leading(.tight) }
+        return .custom(FontRegistry.kufiName, size: size, relativeTo: style ?? textStyle).weight(weight)
     }
 
-    static let title = Font.system(.title2, design: .serif).weight(.semibold)
-    static let headline = Font.system(.headline, design: .serif)
+    static let title = display(25, weight: .semibold, relativeTo: .title2)
+    static let headline = display(18, weight: .semibold, relativeTo: .headline)
+    /// The name of a band of rows.
+    static let band = display(20, weight: .bold, relativeTo: .title3)
     static let numerals = Font.system(.largeTitle, design: .serif).monospacedDigit().weight(.semibold)
 }
 
@@ -53,12 +56,26 @@ extension Color {
 enum FontRegistry {
     static let quranFontName = "Amiri Quran"
     static private(set) var hasQuranFont = false
+    static let kufiName = "Reem Kufi"
+    /// Reem Kufi (SIL Open Font License) covers every interface language but Bengali.
+    static private(set) var hasKufi = false
 
     static func registerBundledFonts() {
         let urls = (Bundle.main.urls(forResourcesWithExtension: "ttf", subdirectory: nil) ?? [])
             + (Bundle.main.urls(forResourcesWithExtension: "otf", subdirectory: nil) ?? [])
         for url in urls { CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil) }
         hasQuranFont = UIFont(name: quranFontName, size: 12) != nil
+        hasKufi = L10n.languageCode != "bn" && !UIFont.fontNames(forFamilyName: kufiName).isEmpty
+    }
+
+    /// The same Kufi for UIKit's navigation bar.
+    static func kufi(_ style: UIFont.TextStyle, size: CGFloat, weight: UIFont.Weight) -> UIFont {
+        guard hasKufi else {
+            let base = UIFont.systemFont(ofSize: UIFont.preferredFont(forTextStyle: style).pointSize, weight: weight)
+            return UIFont(descriptor: base.fontDescriptor.withDesign(.serif) ?? base.fontDescriptor, size: base.pointSize)
+        }
+        let descriptor = UIFontDescriptor(fontAttributes: [.family: kufiName, .traits: [UIFontDescriptor.TraitKey.weight: weight]])
+        return UIFontMetrics(forTextStyle: style).scaledFont(for: UIFont(descriptor: descriptor, size: size), maximumPointSize: size * 1.6)
     }
 
     /// Quran font scaled with Dynamic Type, multiplied by the reader's own size setting.

@@ -24,6 +24,11 @@ public struct RecitationResult: Sendable, Equatable {
     /// Words that were heard and are not in the passage.
     public let extra: [String]
 
+    public init(words: [RecitedWord], extra: [String]) {
+        self.words = words
+        self.extra = extra
+    }
+
     /// Words the reciter has come to.
     public var reached: Int { (words.lastIndex { $0 != .notReached } ?? -1) + 1 }
     public var correct: Int { words.filter { $0 == .correct }.count }

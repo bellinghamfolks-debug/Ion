@@ -21,7 +21,8 @@
 | [RELIGIOUS_REVIEW](docs/RELIGIOUS_REVIEW.md) | خطوات المراجعة الشرعية قبل الإطلاق |
 | [DESIGN_SYSTEM](docs/DESIGN_SYSTEM.md) | الألوان والخطوط والمكونات |
 | [APP_STORE](docs/APP_STORE.md) | تجهيز النشر في App Store |
-| [PRIVACY_POLICY](docs/PRIVACY_POLICY.md) | سياسة الخصوصية بالعربية والإنجليزية |
+| [PRIVACY_POLICY](docs/PRIVACY_POLICY.md) | سياسة الخصوصية بالعربية والإنجليزية (تُبنى من `content/data/legal`) |
+| [TERMS_OF_USE](docs/TERMS_OF_USE.md) | شروط الاستخدام بالعربية والإنجليزية (تُبنى من `content/data/legal`) |
 | [ACCESSIBILITY_TEST_PLAN](docs/ACCESSIBILITY_TEST_PLAN.md) | خطة اختبار سهولة الوصول |
 | [PERFORMANCE_TEST_PLAN](docs/PERFORMANCE_TEST_PLAN.md) | خطة اختبار الأداء |
 | [COSTS](docs/COSTS.md) | تقدير التكاليف الشهرية |

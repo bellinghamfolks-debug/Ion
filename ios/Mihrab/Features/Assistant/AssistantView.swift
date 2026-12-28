@@ -102,7 +102,7 @@ private struct WelcomeCard: View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 10) {
                 GlyphView(.assistant, size: 28)
-                Text("assistant.welcome.title").font(.title3.weight(.semibold))
+                Text("assistant.welcome.title").font(Theme.title)
             }
             .accessibilityElement(children: .combine)
             .accessibilityAddTraits(.isHeader)
@@ -114,8 +114,8 @@ private struct WelcomeCard: View {
             }
         }
         .padding(16)
-        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+        .background(MihrabPalette.surface, in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
     }
 }
 
@@ -134,14 +134,14 @@ private struct SuggestionButton: View {
     var body: some View {
         Button(action: action) {
             HStack(spacing: 8) {
-                Image(systemName: "sparkle").font(.caption).foregroundStyle(MihrabPalette.goldAdaptive)
+                StarPolygon(points: 8, innerRatio: 0.7).fill(Pigment.saffron.fill).frame(width: 11, height: 11)
                     .accessibilityHidden(true)
                 Text(text).font(.subheadline).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 12).padding(.vertical, 10)
             .frame(maxWidth: .infinity, minHeight: 44)
-            .background(MihrabPalette.goldAdaptive.opacity(0.10), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .background(MihrabPalette.goldAdaptive.opacity(0.10), in: TileShape(notch: 7))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -162,7 +162,7 @@ private struct MessageRow: View {
                 Spacer(minLength: 40)
                 Text(message.text)
                     .padding(.horizontal, 14).padding(.vertical, 10)
-                    .background(Theme.accent.opacity(0.16), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                    .foregroundStyle(.white).background(Pigment.aubergine.fill, in: TileShape(notch: 10))
             }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(Text(L10n.t("assistant.yourQuestion", message.text)))
@@ -176,7 +176,7 @@ private struct MessageRow: View {
             }
             .padding(12)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(MihrabPalette.terracotta.opacity(0.08), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .background(MihrabPalette.terracotta.opacity(0.08), in: TileShape(notch: 10))
         case .assistant:
             AnswerCard(message: message, ask: ask, showFollowUps: isLast)
         }
@@ -240,8 +240,8 @@ private struct AnswerCard: View {
             }
         }
         .padding(14)
-        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+        .background(MihrabPalette.surface, in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
     }
 
     private var shareText: String {
@@ -275,8 +275,8 @@ private struct CitationCard: View {
             }
         }
         .padding(10)
-        .background((citation.verified ? MihrabPalette.emeraldAdaptive : Color.orange).opacity(0.06),
-                    in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+        .background((citation.verified ? MihrabPalette.emeraldAdaptive : MihrabPalette.terracotta).opacity(0.06),
+                    in: TileShape(notch: 7))
         .accessibilityElement(children: .combine)
     }
 }
@@ -292,7 +292,7 @@ private struct ThinkingRow: View {
             Button("assistant.stop", action: stop).buttonStyle(.bordered)
         }
         .padding(12)
-        .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .background(MihrabPalette.surface, in: TileShape(notch: 10))
         .accessibilityElement(children: .contain)
     }
 }
@@ -321,8 +321,8 @@ private struct InputBar: View {
             // on every key while the conversation laid itself out again.
             TextField("assistant.placeholder", text: $question)
                 .padding(.horizontal, 14).frame(minHeight: 44)
-                .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
+                .background(MihrabPalette.surface, in: TileShape(notch: 14))
+                .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
                 .submitLabel(.send)
                 .onSubmit(submit)
                 .accessibilityIdentifier("assistant.input") // l10n-ignore (UI test identifier)

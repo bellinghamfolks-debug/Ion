@@ -91,7 +91,7 @@ settings.export	Verilerimi dışa aktar
 settings.shareExport	Dışa aktarma dosyasını paylaş
 settings.erase	Tüm verilerimi sil
 settings.erase.confirm	Tüm veriler silinsin mi?
-settings.erase.message	Uygulamanın bu cihazda sakladığı her şey ve eşzamanlama açıksa kopyaları silinecek. Bu işlem geri alınamaz.
+settings.erase.message	Uygulamanın bu cihazda sakladığı her şey, eşzamanlama açıksa eşlenen kopyalar ve sunucuda bu cihaza ait veriler silinecek. Bu işlem geri alınamaz.
 settings.erase.action	Kalıcı olarak sil
 settings.notifications	Bildirimler
 settings.prayerCalculation	Namaz hesaplaması

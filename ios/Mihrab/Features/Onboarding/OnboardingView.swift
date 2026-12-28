@@ -27,8 +27,8 @@ struct OnboardingView: View {
                     }
                     .padding(22)
                     .frame(maxWidth: 520)
-                    .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).strokeBorder(MihrabPalette.goldLight.opacity(0.35), lineWidth: 0.8))
+                    .background(MihrabPalette.night.opacity(0.86), in: TileShape(notch: 22))
+                    .overlay(TileShape(notch: 22).inset(by: 7).stroke(MihrabPalette.gold, lineWidth: 1.2))
                     .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
                                             removal: .move(edge: .leading).combined(with: .opacity)))
                     .id(step)
@@ -64,7 +64,7 @@ struct OnboardingView: View {
             }
             .frame(width: 86, height: 110)
             .accessibilityHidden(true)
-            Text("app.name").font(FontRegistry.calligraphy(size: 40)).foregroundStyle(MihrabPalette.goldLight)
+            Text("app.name").font(Theme.display(46, weight: .bold)).foregroundStyle(MihrabPalette.goldLight)
             Text("onboarding.welcome.title").font(Theme.display(28)).multilineTextAlignment(.center)
             Text("onboarding.welcome.body").font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center)
             Label("onboarding.privacy", systemImage: "lock.shield").font(.footnote).foregroundStyle(.secondary)
@@ -95,11 +95,11 @@ struct OnboardingView: View {
         return VStack(alignment: .leading, spacing: 16) {
             Text("onboarding.method.title").font(Theme.display(26))
             Text("onboarding.method.body").foregroundStyle(.secondary)
-            Picker("settings.method", selection: $model.settings.calculation.method) {
+            Picker("settings.method", systemImage: "globe.desk", selection: $model.settings.calculation.method) {
                 ForEach(CalculationMethod.allCases) { Text(L10n.t("method.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.navigationLink)
-            Picker("settings.asr", selection: $model.settings.calculation.asr) {
+            Picker("settings.asr", systemImage: "sun.min", selection: $model.settings.calculation.asr) {
                 ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.segmented)
@@ -144,7 +144,7 @@ struct OnboardingView: View {
             Spacer()
             HStack(spacing: 6) {
                 ForEach(0..<4, id: \.self) { i in
-                    Capsule().fill(i == step ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(Color.white.opacity(0.3)))
+                    LintelShape().fill(i == step ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(Color.white.opacity(0.3)))
                         .frame(width: i == step ? 22 : 8, height: 8)
                 }
             }
@@ -210,7 +210,7 @@ struct LocationPickerView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section {
+                PageSection {
                     Button {
                         Task {
                             locating = true
@@ -238,13 +238,13 @@ struct LocationPickerView: View {
                     }
                 }
                 if !online.isEmpty {
-                    Section("location.searchResults") {
+                    PageSection("location.searchResults") {
                         ForEach(online, id: \.self) { place in
                             Button(place.name) { pick(place) }
                         }
                     }
                 }
-                Section("location.cities") {
+                PageSection("location.cities") {
                     ForEach(filtered) { city in
                         Button {
                             pick(city.savedLocation)
@@ -256,7 +256,7 @@ struct LocationPickerView: View {
                         }
                     }
                 }
-                Section("location.coordinates") {
+                PageSection("location.coordinates") {
                     TextField("location.latitude", text: $lat).keyboardType(.numbersAndPunctuation)
                     TextField("location.longitude", text: $lon).keyboardType(.numbersAndPunctuation)
                     Button("location.useCoordinates") {

@@ -23,6 +23,7 @@ final class AnalyticsService {
         static let install = "analytics.install"
         static let counts = "analytics.counts"
         static let lastSent = "analytics.lastSentDay"
+        static let pendingErase = "analytics.pendingErase"
     }
 
     var isEnabled: Bool {
@@ -67,14 +68,27 @@ final class AnalyticsService {
     }
 
     func resetIdentity() {
+        // What the server keeps under the old ID goes too; asked again later if there is no connection.
+        if let old = KeychainStore.get(K.install), !old.isEmpty { defaults.set(old, forKey: K.pendingErase) }
+        Task { await sendPendingErase() }
         KeychainStore.remove(K.install)
         defaults.removeObject(forKey: K.install)
         defaults.removeObject(forKey: K.counts)
         defaults.removeObject(forKey: K.lastSent)
     }
 
+    /// Asks the server to delete the device's record, notification token and reports.
+    func sendPendingErase() async {
+        struct Body: Encodable, Sendable { let install: String }
+        struct Reply: Decodable, Sendable { let ok: Bool }
+        guard let old = defaults.string(forKey: K.pendingErase), !Self.isTestRun, let api = APIClient() else { return }
+        guard (try? await api.post("v1/privacy/erase", body: Body(install: old), token: nil, as: Reply.self))?.ok == true else { return }
+        if defaults.string(forKey: K.pendingErase) == old { defaults.removeObject(forKey: K.pendingErase) }
+    }
+
     /// Sends the counts gathered since the last report, once per day.
     func sendIfDue(settings: SharedSettings, extra: [String: Any] = [:]) async {
+        await sendPendingErase()
         guard isEnabled, !Self.isTestRun, let api = APIClient() else { return }
         let today = TasbeehStore.dayKey()
         guard defaults.string(forKey: K.lastSent) != today else { return }

@@ -282,3 +282,10 @@ voice.stop	توقف عن الاستماع	Stop listening
 voice.stopped	توقفت التلاوة	Recitation stopped
 voice.timePassed	%@ دخل وقتها اليوم %@، وغدًا %@	%@ was at %@ today, and is at %@ tomorrow
 voice.title	تكلم مع محراب	Talk to Mihrab
+home.next	الصلاة القادمة	Next prayer
+home.notYet	لم يدخل وقتها	Not time yet
+groups.short	الختمة الجماعية	Group khatma
+more.band.tools	أدوات	Tools
+more.band.new	صوت وعائلة ومعرفة	Voice, family and learning
+more.band.about	عن محراب	About Mihrab
+sources.section.type	الخطوط	Typefaces

@@ -9,8 +9,8 @@ struct PrayerSettingsView: View {
 
     var body: some View {
         @Bindable var model = model
-        Form {
-            Section("settings.location") {
+        List {
+            PageSection("settings.location") {
                 HStack {
                     Label(model.settings.location?.name ?? L10n.t("settings.noLocation"), systemImage: "mappin.and.ellipse")
                     Spacer()
@@ -23,12 +23,12 @@ struct PrayerSettingsView: View {
                         if let place = await model.location.currentPlace() { model.settings.location = place }
                     }
                 }
-                Toggle("settings.travelMode", isOn: $model.settings.travelMode)
+                Toggle("settings.travelMode", systemImage: "location", isOn: $model.settings.travelMode)
                 Text("settings.travelMode.footer").font(.footnote).foregroundStyle(.secondary)
             }
 
-            Section {
-                Picker("settings.method", selection: $model.settings.calculation.method) {
+            PageSection {
+                Picker("settings.method", systemImage: "globe.desk", selection: $model.settings.calculation.method) {
                     ForEach(CalculationMethod.allCases) { m in
                         VStack(alignment: .leading) {
                             Text(L10n.t("method.\(m.rawValue)"))
@@ -46,15 +46,15 @@ struct PrayerSettingsView: View {
                         Text(L10n.t("settings.ishaAngle", customIshaAngle.wrappedValue))
                     }
                 }
-                Picker("settings.asr", selection: $model.settings.calculation.asr) {
+                Picker("settings.asr", systemImage: "sun.min", selection: $model.settings.calculation.asr) {
                     ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
                 }
-                Picker("settings.highLatitude", selection: $model.settings.calculation.highLatitudeRule) {
+                Picker("settings.highLatitude", systemImage: "snowflake", selection: $model.settings.calculation.highLatitudeRule) {
                     ForEach(HighLatitudeRule.allCases) { Text(L10n.t("highLat.\($0.rawValue)")).tag($0) }
                 }
             } header: { Text("settings.calculation") } footer: { Text("settings.calculation.footer") }
 
-            Section {
+            PageSection {
                 ForEach(Prayer.allCases) { prayer in
                     Stepper(value: adjustment(prayer), in: -30...30) {
                         HStack {
@@ -69,26 +69,25 @@ struct PrayerSettingsView: View {
                 }
             } header: { Text("settings.adjustments") } footer: { Text("settings.adjustments.footer") }
 
-            Section {
+            PageSection {
                 Stepper(value: $model.settings.hijriAdjustment, in: -2...2) {
                     Text(L10n.t("settings.hijriAdjustment", model.settings.hijriAdjustment))
                 }
             } header: { Text("settings.hijri") } footer: { Text("settings.hijri.footer") }
 
-            Section("settings.display") {
-                Toggle("settings.showImsak", isOn: $model.settings.showImsak)
-                Toggle("settings.showNight", isOn: $model.settings.showMidnightAndLastThird)
-                Picker("settings.clock", selection: clock) {
+            PageSection("settings.display") {
+                Toggle("settings.showImsak", systemImage: "moon.haze", isOn: $model.settings.showImsak)
+                Toggle("settings.showNight", systemImage: "moon.stars", isOn: $model.settings.showMidnightAndLastThird)
+                Picker("settings.clock", systemImage: "clock", selection: clock) {
                     Text("settings.clock.system").tag(0)
                     Text("settings.clock.12").tag(12)
                     Text("settings.clock.24").tag(24)
                 }
-                Picker("settings.numerals", selection: $model.settings.numerals) {
+                Picker("settings.numerals", systemImage: "textformat.123", selection: $model.settings.numerals) {
                     ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
             }
 
-            RestoreDefaultsSection()
         }
         .mihrabScreen(.prayer)
         .navigationTitle("prayer.settings")
@@ -132,23 +131,23 @@ struct NotificationSettingsView: View {
 
     var body: some View {
         @Bindable var model = model
-        Form {
+        List {
             if status == .denied {
-                Section {
+                PageSection {
                     Label("notifications.denied", systemImage: "bell.slash").foregroundStyle(.orange)
                     Button("notifications.openSettings") {
                         if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
                     }
                 }
             } else if status == .notDetermined {
-                Section { Button("onboarding.notifications.allow") { Task { await NotificationService.shared.requestAuthorization(); await refresh() } } }
+                PageSection { Button("onboarding.notifications.allow") { Task { await NotificationService.shared.requestAuthorization(); await refresh() } } }
             }
 
             PrayerAlarmSection()
 
             AdhanSection()
 
-            Section {
+            PageSection {
                 ForEach(Prayer.allCases) { prayer in
                     NavigationLink(value: Route.prayerAlert(prayer)) {
                         HStack {
@@ -163,20 +162,20 @@ struct NotificationSettingsView: View {
                 }
             } header: { Text("notifications.prayers") }
 
-            Section("notifications.worship") {
+            PageSection("notifications.worship") {
                 optionalMinutes("notifications.jumuah", $model.settings.reminders.jumuahMinutesBeforeDhuhr, default: 60)
-                Toggle("notifications.kahf", isOn: $model.settings.reminders.kahfOnFriday)
+                Toggle("notifications.kahf", systemImage: "book", isOn: $model.settings.reminders.kahfOnFriday)
                 optionalMinutes("notifications.morningAdhkar", $model.settings.reminders.morningAdhkarMinutesAfterFajr, default: 30)
                 optionalMinutes("notifications.eveningAdhkar", $model.settings.reminders.eveningAdhkarMinutesAfterAsr, default: 30)
-                Toggle("notifications.lastThird", isOn: $model.settings.reminders.lastThirdReminder)
-                Toggle("notifications.recommendedFasts", isOn: $model.settings.reminders.recommendedFastReminders)
-                Toggle("notifications.mondayThursday", isOn: $model.settings.reminders.mondayThursdayReminders)
+                Toggle("notifications.lastThird", systemImage: "moon.stars", isOn: $model.settings.reminders.lastThirdReminder)
+                Toggle("notifications.recommendedFasts", systemImage: "moon", isOn: $model.settings.reminders.recommendedFastReminders)
+                Toggle("notifications.mondayThursday", systemImage: "calendar", isOn: $model.settings.reminders.mondayThursdayReminders)
             }
 
-            Section("notifications.ramadan") {
+            PageSection("notifications.ramadan") {
                 optionalMinutes("notifications.suhoor", $model.settings.reminders.suhoorMinutesBeforeFajr, default: 45)
                 optionalMinutes("notifications.taraweeh", $model.settings.reminders.taraweehMinutesAfterIsha, default: 15)
-                Toggle("notifications.qadr", isOn: $model.settings.reminders.laylatAlQadrReminders)
+                Toggle("notifications.qadr", systemImage: "sparkles", isOn: $model.settings.reminders.laylatAlQadrReminders)
             }
         }
         .mihrabScreen(.prayer)
@@ -217,15 +216,15 @@ struct AdhanSection: View {
     }
 
     var body: some View {
-        Section {
+        PageSection {
             Toggle(isOn: Binding(get: { adhanOn }, set: setAdhan)) {
                 Label("adhan.play", systemImage: "speaker.wave.3")
             }
             if adhanOn {
-                Picker("adhan.voice", selection: Binding(get: { currentVoice }, set: setVoice)) {
+                Picker("adhan.voice", systemImage: "speaker.wave.3", selection: Binding(get: { currentVoice }, set: setVoice)) {
                     ForEach(voices) { Text($0.displayName).tag($0.id) }
                 }
-                Toggle("adhan.fullInApp", isOn: $fullInApp)
+                Toggle("adhan.fullInApp", systemImage: "play.circle", isOn: $fullInApp)
             }
             Button {
                 if player.isPlaying { player.stop() }
@@ -264,9 +263,9 @@ struct PrayerAlertDetail: View {
         @Bindable var model = model
         let binding = Binding<PrayerAlertPreference>(get: { model.settings.reminders[prayer] },
                                                      set: { model.settings.reminders[prayer] = $0 })
-        Form {
-            Toggle("notifications.enabled", isOn: binding.enabled)
-            Section("notifications.sound") {
+        List {
+            Toggle("notifications.enabled", systemImage: "bell", isOn: binding.enabled)
+            PageSection("notifications.sound") {
                 ForEach(AdhanLibrary.shared.all) { sound in
                     Button {
                         binding.wrappedValue.soundID = sound.id
@@ -284,8 +283,8 @@ struct PrayerAlertDetail: View {
                     .accessibilityAddTraits(binding.wrappedValue.soundID == sound.id ? .isSelected : [])
                 }
             }
-            Section {
-                Picker("notifications.preReminder", selection: Binding(get: { binding.wrappedValue.preReminderMinutes ?? 0 },
+            PageSection {
+                Picker("notifications.preReminder", systemImage: "timer", selection: Binding(get: { binding.wrappedValue.preReminderMinutes ?? 0 },
                                                                        set: { binding.wrappedValue.preReminderMinutes = $0 == 0 ? nil : $0 })) {
                     Text("common.off").tag(0)
                     ForEach([5, 10, 15, 20, 30, 45, 60], id: \.self) { Text(L10n.t("notifications.minutes", $0)).tag($0) }
@@ -308,7 +307,7 @@ struct PrayerAlarmSection: View {
     private let before = [5, 10, 15, 20, 30, 45, 60]
 
     var body: some View {
-        Section {
+        PageSection {
             if center.access == .unsupported {
                 Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
             } else {
@@ -331,12 +330,12 @@ struct PrayerAlarmSection: View {
                             Label(prayer.localizedName, systemImage: prayer.symbolName)
                         }
                     }
-                    Picker("alarms.when", selection: $center.preferences.minutesBefore) {
+                    Picker("alarms.when", systemImage: "clock", selection: $center.preferences.minutesBefore) {
                         Text("alarms.atTime").tag(0)
                         ForEach(before, id: \.self) { Text(L10n.t("alarms.minutesBefore", $0)).tag($0) }
                     }
-                    Toggle("alarms.adhanSound", isOn: $center.preferences.adhanSound)
-                    Picker("alarms.snooze", selection: Binding(
+                    Toggle("alarms.adhanSound", systemImage: "speaker.wave.2", isOn: $center.preferences.adhanSound)
+                    Picker("alarms.snooze", systemImage: "zzz", selection: Binding(
                         get: { center.preferences.snoozeMinutes ?? 0 },
                         set: { center.preferences.snoozeMinutes = $0 == 0 ? nil : $0 })) {
                         Text("common.off").tag(0)

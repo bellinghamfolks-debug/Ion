@@ -17,8 +17,8 @@ struct ZakatCalculatorView: View {
 
     var body: some View {
         let result = ZakatCalculator.calculate(effectiveInput)
-        Form {
-            Section {
+        List {
+            PageSection {
                 Text("zakat.intro").font(.footnote).foregroundStyle(.secondary)
                 Picker("zakat.currency", selection: $currency) {
                     ForEach(Self.currencies, id: \.self) { code in
@@ -26,7 +26,7 @@ struct ZakatCalculatorView: View {
                     }
                 }
             }
-            Section {
+            PageSection {
                 DecimalField(title: "zakat.goldPrice", value: $input.goldPricePerGram)
                 DecimalField(title: "zakat.silverPrice", value: $input.silverPricePerGram)
                 Picker("zakat.nisabBasis", selection: $input.nisabBasis) {
@@ -35,7 +35,7 @@ struct ZakatCalculatorView: View {
                 }
                 pricesStatus
             } header: { Text("zakat.prices") }
-            Section("zakat.assets") {
+            PageSection("zakat.assets") {
                 DecimalField(title: "zakat.cash", value: $input.cash, id: "zakat.cash")
                 DecimalField(title: "zakat.bank", value: $input.bankBalances, id: "zakat.bank")
                 DecimalField(title: "zakat.goldGrams", value: $input.goldGrams, unit: "zakat.gramUnit", id: "zakat.goldGrams")
@@ -46,11 +46,11 @@ struct ZakatCalculatorView: View {
                 DecimalField(title: "zakat.trade", value: $input.tradeGoodsValue, id: "zakat.trade")
                 DecimalField(title: "zakat.receivables", value: $input.receivables, id: "zakat.receivables")
             }
-            Section("zakat.liabilities") {
+            PageSection("zakat.liabilities") {
                 DecimalField(title: "zakat.debts", value: $input.debtsDueNow, id: "zakat.debts")
                 Toggle("zakat.hawl", isOn: $input.hawlCompleted)
             }
-            Section("zakat.result") {
+            PageSection("zakat.result") {
                 LabeledContent("zakat.total", value: format(result.totalZakatable))
                 LabeledContent("zakat.nisab", value: result.nisabValue > 0 ? format(result.nisabValue) : L10n.t("zakat.enterPrice"))
                 if !input.hawlCompleted {
@@ -64,7 +64,7 @@ struct ZakatCalculatorView: View {
                 }
             }
             .accessibilityElement(children: .contain)
-            Section {
+            PageSection {
                 Text("zakat.disclaimer").font(.footnote).foregroundStyle(.secondary)
                 NavigationLink(value: Route.zakatFitr) { Text("zakat.fitr.title") }
                 Button("common.reset", role: .destructive) {
@@ -229,9 +229,9 @@ struct ZakatAlFitrView: View {
 
     var body: some View {
         let kg = ZakatAlFitr.totalKilograms(people: people)
-        Form {
-            Section { Text("zakat.fitr.intro").font(.footnote) }
-            Section {
+        List {
+            PageSection { Text("zakat.fitr.intro").font(.footnote) }
+            PageSection {
                 Stepper(value: $people, in: 1...40) { Text(L10n.t("zakat.fitr.people", people)) }
                 LabeledContent("zakat.fitr.amount", value: L10n.t("zakat.fitr.kg", NSDecimalNumber(decimal: kg).doubleValue))
                 DecimalField(title: "zakat.fitr.price", value: $pricePerKg)
@@ -239,7 +239,7 @@ struct ZakatAlFitrView: View {
                     LabeledContent("zakat.fitr.cost", value: (kg * pricePerKg).formatted(.currency(code: currency)))
                 }
             }
-            Section { Text("zakat.fitr.timing") ; Text("zakat.fitr.note").foregroundStyle(.secondary) }
+            PageSection { Text("zakat.fitr.timing") ; Text("zakat.fitr.note").foregroundStyle(.secondary) }
                 .font(.footnote)
         }
         .mihrabScreen(.worship)

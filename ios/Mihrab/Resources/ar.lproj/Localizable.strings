@@ -316,6 +316,7 @@
 "groups.round" = "الختمة رقم %ld";
 "groups.shareDay" = "مشاركة عدد صلواتي اليوم مع العائلة";
 "groups.shareDay.footer" = "يُرسل العدد وصفحات القرآن فقط، لا أسماء الصلوات ولا أوقاتها. أوقفه متى شئت فيُحذف من الخادم.";
+"groups.short" = "الختمة الجماعية";
 "groups.title" = "الختمة الجماعية والعائلة";
 "groups.yourName" = "اسمك كما يراه الأعضاء";
 "guide.done" = "تم";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "بعض المواقيت مقدّرة بطريقة خطوط العرض العليا.";
 "home.insights" = "لمحات";
 "home.logPrayers" = "سجّل الصلوات";
+"home.next" = "الصلاة القادمة";
 "home.nextPrayer" = "الصلاة القادمة: %@";
 "home.noLocation.action" = "تحديد الموقع";
 "home.noLocation.body" = "نحتاج موقعك لحساب مواقيت الصلاة واتجاه القبلة. يبقى الموقع على جهازك.";
 "home.noLocation.title" = "حدّد موقعك";
+"home.notYet" = "لم يدخل وقتها";
 "home.openInReader" = "افتح في المصحف";
 "home.pagesCount" = "%ld من %ld صفحات";
 "home.periodProgress" = "المضي في الوقت الحالي";
@@ -500,10 +503,11 @@
 "kids.surahs" = "أسمع وأردد";
 "kids.surahsHint" = "يقرأ المعلم الآية ثم يردد الأطفال. ردد معهم.";
 "kids.title" = "ركن الأطفال";
-"legal.englishNotice" = "هذا النص متاح بالعربية والإنجليزية؛ يُعرض النص الإنجليزي.";
+"legal.articles" = "فهرس المواد";
+"legal.effective" = "تاريخ السريان: %@";
+"legal.englishNotice" = "الوثيقة متاحة بالعربية والإنجليزية، والنص العربي هو المعتمد.";
 "legal.privacy.title" = "سياسة الخصوصية";
-"legal.terms.title" = "الشروط والأحكام";
-"legal.updated" = "آخر تحديث: %@";
+"legal.terms.title" = "شروط الاستخدام";
 "location.cities" = "المدن";
 "location.coordinates" = "إحداثيات يدوية";
 "location.currentFailed" = "تعذّر تحديد موقعك. تأكّد من السماح للتطبيق بالوصول إلى الموقع من الإعدادات، أو اختر مدينتك من القائمة.";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "العدّ بالصوت";
 "misbaha.voiceStopped" = "توقف العدّ بالصوت";
 "misbaha.widgetHint" = "أضف ودجت المسبحة إلى الشاشة الرئيسية لتسبّح دون فتح التطبيق.";
+"more.band.about" = "عن محراب";
+"more.band.new" = "صوت وعائلة ومعرفة";
+"more.band.tools" = "أدوات";
 "more.tagline" = "مواقيتك وقرآنك وأذكارك، بخصوصية على جهازك";
 "more.version" = "الإصدار";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "حذف كل بياناتي";
 "settings.erase.action" = "حذف نهائي";
 "settings.erase.confirm" = "حذف كل البيانات؟";
-"settings.erase.message" = "سيُحذف كل ما حفظه التطبيق على هذا الجهاز، والنسخ المتزامنة إن كانت المزامنة مفعّلة. لا يمكن التراجع.";
+"settings.erase.message" = "سيُحذف كل ما حفظه التطبيق على هذا الجهاز، والنسخ المتزامنة إن كانت المزامنة مفعّلة، وما يخص هذا الجهاز في الخادم. لا يمكن التراجع.";
 "settings.export" = "تصدير بياناتي";
 "settings.fajrAngle" = "زاوية الفجر %.1f°";
 "settings.general" = "عام";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "المصحف";
 "sources.section.recitations" = "التلاوات";
 "sources.section.translations" = "التراجم والتفاسير";
+"sources.section.type" = "الخطوط";
 "sources.title" = "المصادر";
 "stats.chartSummary" = "%ld من %ld صلاة مسجّلة";
 "stats.day" = "اليوم";

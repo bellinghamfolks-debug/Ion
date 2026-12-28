@@ -1,0 +1,1399 @@
+{
+ "effective": "2026-12-28",
+ "privacy": {
+  "ar": {
+   "preamble": "توضّح هذه السياسة أنواع البيانات التي يعالجها تطبيق «محراب»، وأغراض معالجتها، وأساسها النظامي، ومدد الاحتفاظ بها، والجهات التي يُفصح لها عنها، وحقوق المستخدم وطريقة ممارستها. وتُعدّ جزءًا لا يتجزأ من شروط الاستخدام.",
+   "articles": [
+    {
+     "title": "التعريفات",
+     "clauses": [
+      {
+       "text": "يُقصد بالمصطلحات الآتية، أينما وردت في هذه السياسة، المعاني المبينة أمام كل منها:",
+       "items": [
+        "التطبيق: تطبيق «محراب» بما في ذلك أدوات الشاشة والتطبيق المرافق على ساعة Apple.",
+        "المطوّر: الشخص أو الجهة التي تنشر التطبيق ويظهر اسمها بصفة المطوّر في صفحة التطبيق في متجر App Store، وهو جهة التحكم في البيانات.",
+        "المستخدم: كل شخص يثبّت التطبيق أو يستخدمه.",
+        "البيانات الشخصية: كل بيان من شأنه أن يؤدي إلى معرفة فرد على وجه التحديد، أو يجعل التعرف عليه ممكنًا بصفة مباشرة أو غير مباشرة.",
+        "المعالجة: أي عملية تُجرى على البيانات، ومنها الجمع والحفظ والاستخدام والنقل والإفصاح والحذف.",
+        "الخادم: الأنظمة الحاسوبية التي يشغّلها المطوّر لتقديم الخدمات التي تتطلب اتصالًا بالإنترنت.",
+        "المعرّف العشوائي: رمز يُولّد عشوائيًا على الجهاز، ولا يُشتق من هوية المستخدم ولا من حسابه لدى Apple ولا من رقم الجهاز."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نطاق السياسة",
+     "clauses": [
+      {
+       "text": "تسري هذه السياسة على جميع البيانات التي تُعالج بواسطة التطبيق والخادم.",
+       "items": []
+      },
+      {
+       "text": "لا تسري هذه السياسة على خدمات الغير ومواقعه، وتخضع تلك الخدمات لسياساتها الخاصة.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "البيانات المحفوظة على الجهاز",
+     "clauses": [
+      {
+       "text": "تُحفظ البيانات الآتية على جهاز المستخدم، ولا تُرسل إلى الخادم إلا في الحالات المنصوص عليها صراحة في هذه السياسة:",
+       "items": [
+        "سجلات الصلاة والصيام وقراءة القرآن والأذكار، والعلامات المرجعية، وخطط الختمة والحفظ.",
+        "إعدادات التطبيق وتفضيلاته.",
+        "النصوص التي يُدخلها المستخدم في الأذكار الخاصة والملاحظات."
+       ]
+      },
+      {
+       "text": "إذا فعّل المستخدم المزامنة، حُفظت نسخة من سجلاته في قاعدة بياناته الخاصة في خدمة iCloud التابعة لشركة Apple، ولا يملك المطوّر صلاحية الاطلاع عليها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الموقع الجغرافي",
+     "clauses": [
+      {
+       "text": "يعالج التطبيق الموقع الجغرافي على الجهاز، بعد موافقة المستخدم، لحساب مواقيت الصلاة واتجاه القبلة. وللمستخدم أن يختار مدينته يدويًا دون منح إذن الموقع.",
+       "items": []
+      },
+      {
+       "text": "تُرسل الإحداثيات إلى خدمة تحديد الأماكن التابعة لشركة Apple لمعرفة اسم المدينة والدولة، وفقًا لسياسة الخصوصية الخاصة بها.",
+       "items": []
+      },
+      {
+       "text": "لا يُرسل الموقع الجغرافي إلى الخادم، ويُستثنى من ذلك ما ورد في مادة تقارير التشخيص، ورمز الدولة الوارد في مادتي الإحصاءات والإشعارات.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "إحصاءات الاستخدام",
+     "clauses": [
+      {
+       "text": "يرسل التطبيق إلى الخادم، مرة واحدة في اليوم على الأكثر، تقريرًا إحصائيًا يتضمن:",
+       "items": [
+        "المعرّف العشوائي.",
+        "عدد مرات استخدام كل ميزة خلال اليوم، دون محتوى ما قرأه المستخدم أو كتبه.",
+        "إصدار التطبيق ونظام التشغيل وطراز الجهاز ولغة التطبيق ورمز الدولة.",
+        "إعدادات الحساب والعرض والتلاوة والأذان.",
+        "حالة أذونات الموقع والإشعارات، وحالة إعدادات تسهيلات الاستخدام في النظام."
+       ]
+      },
+      {
+       "text": "يحوّل الخادم المعرّف العشوائي إلى بصمة تشفيرية، ويحفظ مقترنًا بها طراز الجهاز وإصدار النظام والتطبيق واللغة ورمز الدولة وتاريخ أول استخدام وآخره. وتُحفظ بقية البيانات أعدادًا يومية مجمّعة غير مقترنة بجهاز بعينه.",
+       "items": []
+      },
+      {
+       "text": "الغرض من هذه المعالجة قياس استقرار التطبيق وتحسينه، ولا تُستخدم للإعلان ولا لبناء ملف شخصي عن المستخدم.",
+       "items": []
+      },
+      {
+       "text": "تكون هذه الإحصاءات مفعّلة ابتداءً، وللمستخدم إيقافها في أي وقت من: المزيد، ثم الإعدادات، ثم الخصوصية. ويترتب على إيقافها توقف جمعها وإرسالها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "تقارير الأعطال",
+     "clauses": [
+      {
+       "text": "يتلقى التطبيق من نظام التشغيل تقارير تقنية عن الأعطال والتوقف واستهلاك الموارد، ويحفظها على الجهاز.",
+       "items": []
+      },
+      {
+       "text": "تُرسل هذه التقارير إلى الخادم إذا كانت إحصاءات الاستخدام مفعّلة، ويقتصر استخدامها على تشخيص الأعطال وإصلاحها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "تقارير التشخيص",
+     "clauses": [
+      {
+       "text": "لا يُرسل تقرير التشخيص إلا بإجراء صريح من المستخدم، ويمكنه الاطلاع على محتواه كاملًا قبل إرساله.",
+       "items": []
+      },
+      {
+       "text": "يتضمن التقرير:",
+       "items": [
+        "بيانات التطبيق والنظام والجهاز واللغة والمنطقة الزمنية ومساحة التخزين.",
+        "إعدادات الحساب، واسم المدينة، وإحداثيات مقرّبة إلى نحو كيلومتر واحد، ومواقيت اليوم.",
+        "حالة الأذونات والإشعارات المجدولة والمحتوى المنزّل والاتصال بالخادم وإعدادات تسهيلات الاستخدام.",
+        "تقارير الأعطال والسجل التقني لأحداث التطبيق.",
+        "المعرّف العشوائي، والملاحظة التي يكتبها المستخدم إن وُجدت."
+       ]
+      },
+      {
+       "text": "يُخصَّص لكل تقرير رقم مرجعي يُعرض للمستخدم، وله أن يطلب حذف التقرير بذكر هذا الرقم.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الإشعارات المرسلة من الخادم",
+     "clauses": [
+      {
+       "text": "تُجدول تنبيهات الصلاة والأذكار على الجهاز ولا تمر بالخادم.",
+       "items": []
+      },
+      {
+       "text": "إذا أذن المستخدم بالإشعارات وكانت خدمة الإشعارات متاحة، سُجّل لدى الخادم رمز الإشعارات الصادر من Apple مع بصمة المعرّف العشوائي ولغة التطبيق ورمز الدولة، لغرض إرسال الإعلانات المتعلقة بالتطبيق وحده.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الخدمات المعتمدة على الذكاء الاصطناعي",
+     "clauses": [
+      {
+       "text": "تشمل هذه الخدمات المساعد، والبحث بالمعنى، والسؤال عن آية. ولا تُستخدم إلا بطلب من المستخدم.",
+       "items": []
+      },
+      {
+       "text": "عند استخدام أي منها يُرسل نص السؤال أو البحث إلى الخادم، ومعه الأسئلة والأجوبة السابقة القريبة في المحادثة ذاتها في حالة المساعد، ثم يُحال إلى مزوّد خدمة ذكاء اصطناعي خارجي يعالجه نيابة عن المطوّر لإعداد الجواب.",
+       "items": []
+      },
+      {
+       "text": "لا يُرفق بالنص اسم المستخدم ولا موقعه ولا معرّفه العشوائي. ويُستخدم رمز وصول مجهول لغرض تطبيق حدود الاستخدام فقط.",
+       "items": []
+      },
+      {
+       "text": "لا يحفظ الخادم الأسئلة الموجهة إلى المساعد. وتُحفظ نتائج البحث بالمعنى والسؤال عن آية في ذاكرة مؤقتة مدة لا تتجاوز ثلاثين يومًا، دون ما يدل على صاحب الطلب.",
+       "items": []
+      },
+      {
+       "text": "يلتزم المستخدم بعدم إدخال بيانات شخصية أو حساسة، تخصه أو تخص غيره، في هذه الخدمات.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "التحقق من الأحاديث",
+     "clauses": [
+      {
+       "text": "يُرسل نص الحديث المطلوب التحقق منه إلى الخادم لمقارنته بمجموعة أحاديث محفوظة لديه، ولا يُحال إلى مزوّد ذكاء اصطناعي، ولا يُحفظ بعد إصدار النتيجة.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "المجموعات",
+     "clauses": [
+      {
+       "text": "عند إنشاء مجموعة أو الانضمام إليها يحفظ الخادم اسم المجموعة، والاسم الذي يختاره المستخدم لنفسه، والأجزاء المسندة إليه وحالة إتمامها، وبصمة رمز عضوية عشوائي.",
+       "items": []
+      },
+      {
+       "text": "إذا فعّل المستخدم المشاركة في مجموعة العائلة، أُرسل عدد الصلوات المسجلة وصفحات القرآن المقروءة في اليوم، ويُحذف ذلك عند إيقاف المشاركة.",
+       "items": []
+      },
+      {
+       "text": "تكون هذه البيانات متاحة لكل من يملك رمز المجموعة، ويتحمل المستخدم مسؤولية اختيار من يشاركه الرمز.",
+       "items": []
+      },
+      {
+       "text": "تُحذف بيانات العضو من المجموعة عند مغادرتها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الميكروفون والكاميرا والصور",
+     "clauses": [
+      {
+       "text": "لا يُستخدم الميكروفون إلا أثناء تشغيل المستخدم لميزة تتطلبه، وهي الأوامر الصوتية، والعدّ الصوتي، والتسميع. ولا يحفظ التطبيق التسجيلات الصوتية ولا يرسلها إلى الخادم.",
+       "items": []
+      },
+      {
+       "text": "إذا لم يكن الجهاز قادرًا على التعرف على الكلام محليًا، أُرسل الصوت إلى خدمة التعرف على الكلام التابعة لشركة Apple وفقًا لسياستها، ويُنبَّه المستخدم إلى ذلك قبل البدء.",
+       "items": []
+      },
+      {
+       "text": "تُعالج صور الكاميرا والصور المختارة على الجهاز لتحديد موضع الآيات، ولا تُحفظ ولا تُرسل.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الأساس النظامي للمعالجة",
+     "clauses": [
+      {
+       "text": "تستند معالجة البيانات، بحسب الأحوال، إلى:",
+       "items": [
+        "موافقة المستخدم، وذلك في الموقع والميكروفون والكاميرا والإشعارات والمزامنة وتقارير التشخيص والمشاركة في المجموعات.",
+        "تنفيذ الخدمة التي يطلبها المستخدم، وذلك في الخدمات المعتمدة على الإنترنت.",
+        "المصلحة المشروعة للمطوّر في استقرار التطبيق وأمنه وتحسينه، وذلك في الإحصاءات وتقارير الأعطال ومنع إساءة الاستخدام، مع كفالة حق المستخدم في الاعتراض."
+       ]
+      },
+      {
+       "text": "للمستخدم سحب موافقته في أي وقت، دون أن يؤثر ذلك في مشروعية المعالجة السابقة للسحب.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الإفصاح عن البيانات",
+     "clauses": [
+      {
+       "text": "لا يبيع المطوّر البيانات ولا يؤجرها، ولا يعرض إعلانات، ولا يتتبع المستخدم عبر التطبيقات والمواقع الأخرى.",
+       "items": []
+      },
+      {
+       "text": "يقتصر الإفصاح عن البيانات على:",
+       "items": [
+        "مزوّد الاستضافة السحابية الذي يعمل عليه الخادم.",
+        "مزوّد خدمة الذكاء الاصطناعي، في حدود ما ورد في المادة الخاصة به.",
+        "شركة Apple، في حدود الخدمات التابعة لها المذكورة في هذه السياسة.",
+        "الجهات المختصة، إذا وُجب الإفصاح بموجب نظام أو أمر قضائي ملزم."
+       ]
+      },
+      {
+       "text": "عند تشغيل التلاوات أو تنزيلها يتصل الجهاز مباشرة بالمواقع المستضيفة لها، وعند تنزيل التراجم والتفاسير يتصل بموسوعة القرآن الكريم أو بالخادم. ويطّلع مشغّلو هذه المواقع على عنوان الشبكة وفقًا لسياساتهم.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "نقل البيانات خارج الدولة",
+     "clauses": [
+      {
+       "text": "تقع مراكز البيانات التي يعمل عليها الخادم خارج المملكة العربية السعودية، ومنها الاتحاد الأوروبي، وقد تُعالج البيانات في دول أخرى يعمل فيها مزوّدو الخدمة.",
+       "items": []
+      },
+      {
+       "text": "يقتصر النقل على الحد الأدنى من البيانات اللازم لتقديم الخدمة.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "مدد الاحتفاظ بالبيانات",
+     "clauses": [
+      {
+       "text": "يُحتفظ بالبيانات للمدد الآتية:",
+       "items": [
+        "سجل الجهاز في الإحصاءات ورمز الإشعارات: إلى حين حذف المستخدم بياناته أو طلبه ذلك.",
+        "الأعداد اليومية المجمّعة: دون حد زمني، لكونها لا تدل على مستخدم بعينه.",
+        "تقارير التشخيص والأعطال: للمدة اللازمة لمعالجة المشكلة والوقاية من تكرارها، أو إلى حين حذف المستخدم بياناته أو طلبه ذلك.",
+        "نتائج البحث بالمعنى والسؤال عن آية: ثلاثون يومًا على الأكثر.",
+        "بيانات المجموعات: إلى حين مغادرة العضو، وتنتهي المجموعة بعد مئة وعشرين يومًا من آخر نشاط فيها.",
+        "بصمة عنوان الشبكة المستخدمة لمنع إساءة الاستخدام: مدة قصيرة في الذاكرة المؤقتة، ولا تُحفظ في قاعدة البيانات.",
+        "سجلات التشغيل التقنية لدى مزوّد الاستضافة، وقد تتضمن عنوان الشبكة: للمدة المعتمدة لدى المزوّد لأغراض التشغيل والأمن."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "حقوق المستخدم",
+     "clauses": [
+      {
+       "text": "للمستخدم، وفقًا للأنظمة المعمول بها، الحقوق الآتية:",
+       "items": [
+        "الحق في العلم بأغراض المعالجة وأساسها.",
+        "الحق في الوصول إلى بياناته والحصول على نسخة منها.",
+        "الحق في تصحيح بياناته أو إتمامها.",
+        "الحق في حذف بياناته.",
+        "الحق في الاعتراض على المعالجة أو تقييدها، وفي سحب الموافقة.",
+        "الحق في تقديم شكوى إلى الجهة المختصة بحماية البيانات في دولته."
+       ]
+      },
+      {
+       "text": "تُمارس هذه الحقوق من داخل التطبيق على النحو الآتي:",
+       "items": [
+        "الحصول على نسخة: المزيد، ثم الإعدادات، ثم «تصدير بياناتي».",
+        "الحذف: المزيد، ثم الإعدادات، ثم «حذف كل بياناتي». ويشمل ذلك البيانات المحفوظة على الجهاز ونسخها المتزامنة، وسجل الجهاز ورمز إشعاراته وتقاريره المحفوظة في الخادم، وعضويته في المجموعات.",
+        "الاعتراض على الإحصاءات: المزيد، ثم الإعدادات، ثم الخصوصية.",
+        "سحب الأذونات: إعدادات نظام التشغيل."
+       ]
+      },
+      {
+       "text": "لا يؤدي حذف التطبيق وحده إلى حذف ما حُفظ في الخادم أو في خدمة iCloud، فيلزم استخدام خيار الحذف داخل التطبيق قبل إزالته.",
+       "items": []
+      },
+      {
+       "text": "للمستخدم أن يوجه طلبه إلى البريد الوارد في مادة التواصل. ويُجاب عن الطلب خلال ثلاثين يومًا من استلامه. وقد يطلب المطوّر ما يلزم لتحديد البيانات المقصودة، إذ لا تتوافر لديه وسيلة لمعرفة هوية المستخدم.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "أمن البيانات",
+     "clauses": [
+      {
+       "text": "يتخذ المطوّر تدابير تقنية وتنظيمية مناسبة لحماية البيانات، منها تشفير الاتصال، والتحقق من التوقيع الرقمي للمحتوى، وحفظ الرموز السرية في سلسلة مفاتيح الجهاز، وقصر الاطلاع على بيانات الخادم على المطوّر.",
+       "items": []
+      },
+      {
+       "text": "لا توجد وسيلة نقل أو حفظ آمنة أمانًا مطلقًا. وفي حال وقوع حادثة تسرب تضر بالمستخدمين، يلتزم المطوّر بإشعار الجهات المختصة والمستخدمين وفقًا للأنظمة المعمول بها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "بيانات الأطفال",
+     "clauses": [
+      {
+       "text": "التطبيق موجّه إلى عموم المستخدمين، ويتضمن قسمًا للأطفال لا يطلب منهم أي بيانات شخصية.",
+       "items": []
+      },
+      {
+       "text": "يكون استخدام القاصر للمجموعات والخدمات المعتمدة على الإنترنت بإشراف وليّ أمره. ولوليّ الأمر طلب حذف أي بيانات قدّمها القاصر.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "تعديل السياسة",
+     "clauses": [
+      {
+       "text": "للمطوّر تعديل هذه السياسة، ويُنشر النص المعدّل في التطبيق مع تاريخ سريانه.",
+       "items": []
+      },
+      {
+       "text": "يُعلن عن التعديلات الجوهرية داخل التطبيق قبل سريانها أو عنده، وتُطلب الموافقة من جديد إذا أوجب النظام ذلك.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "التواصل",
+     "clauses": [
+      {
+       "text": "تُوجّه الاستفسارات والطلبات والشكاوى المتعلقة بهذه السياسة إلى البريد الإلكتروني: ubdallahalrashdee@gmail.com.",
+       "items": []
+      },
+      {
+       "text": "النسخة العربية هي النسخة المعتمدة. وعند اختلافها عن أي ترجمة يُعمل بالنص العربي، ما لم يقضِ النظام الواجب التطبيق بغير ذلك.",
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "preamble": "This Policy sets out the categories of data processed by the Mihrab application, the purposes and legal bases of processing, the retention periods, the parties to whom data is disclosed, and the rights of the User and how to exercise them. It forms an integral part of the Terms of Use.",
+   "articles": [
+    {
+     "title": "Definitions",
+     "clauses": [
+      {
+       "text": "In this Policy, the following terms have the meanings set out below:",
+       "items": [
+        "\"Application\": the Mihrab application, including its widgets and the companion application for Apple Watch.",
+        "\"Developer\": the person or entity that publishes the Application and is named as its developer on the App Store, being the controller of the data.",
+        "\"User\": any person who installs or uses the Application.",
+        "\"Personal Data\": any data that identifies an individual or makes an individual identifiable, directly or indirectly.",
+        "\"Processing\": any operation performed on data, including collection, storage, use, transfer, disclosure and erasure.",
+        "\"Server\": the computer systems operated by the Developer to provide services that require an internet connection.",
+        "\"Random Identifier\": a code generated at random on the device that is not derived from the User's identity, Apple account or device number."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Scope",
+     "clauses": [
+      {
+       "text": "This Policy applies to all data processed by the Application and the Server.",
+       "items": []
+      },
+      {
+       "text": "This Policy does not apply to third-party services and websites, which are governed by their own policies.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Data Stored on the Device",
+     "clauses": [
+      {
+       "text": "The following data is stored on the User's device and is not transmitted to the Server except where this Policy expressly provides otherwise:",
+       "items": [
+        "records of prayer, fasting, Quran reading and dhikr, bookmarks, and khatma and memorisation plans;",
+        "the settings and preferences of the Application;",
+        "text entered by the User in custom adhkar and notes."
+       ]
+      },
+      {
+       "text": "If the User enables synchronisation, a copy of these records is stored in the User's private database in Apple's iCloud service, to which the Developer has no access.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Location",
+     "clauses": [
+      {
+       "text": "With the User's consent, the Application processes location on the device to calculate prayer times and the direction of the Qibla. The User may instead select a city manually without granting location permission.",
+       "items": []
+      },
+      {
+       "text": "Coordinates are transmitted to Apple's geocoding service to determine the name of the city and country, in accordance with Apple's privacy policy.",
+       "items": []
+      },
+      {
+       "text": "Location is not transmitted to the Server, except as stated in the article on diagnostic reports and except for the country code stated in the articles on statistics and notifications.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Usage Statistics",
+     "clauses": [
+      {
+       "text": "The Application transmits to the Server, not more than once a day, a statistical report containing:",
+       "items": [
+        "the Random Identifier;",
+        "the number of times each feature was used during the day, without the content read or written by the User;",
+        "the versions of the Application and operating system, the device model, the language of the Application and the country code;",
+        "calculation, display, recitation and adhan settings;",
+        "the status of location and notification permissions and of the system's accessibility settings."
+       ]
+      },
+      {
+       "text": "The Server converts the Random Identifier into a cryptographic digest and stores with it the device model, the system and Application versions, the language, the country code, and the dates of first and last use. All other data is stored as aggregate daily totals that are not associated with a particular device.",
+       "items": []
+      },
+      {
+       "text": "The purpose of this processing is to measure and improve the stability of the Application. The data is not used for advertising or for profiling the User.",
+       "items": []
+      },
+      {
+       "text": "Statistics are enabled by default. The User may disable them at any time under More, Settings, Privacy, whereupon their collection and transmission cease.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Crash Reports",
+     "clauses": [
+      {
+       "text": "The Application receives from the operating system technical reports on crashes, hangs and resource usage and stores them on the device.",
+       "items": []
+      },
+      {
+       "text": "These reports are transmitted to the Server where usage statistics are enabled, and are used solely to diagnose and correct faults.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Diagnostic Reports",
+     "clauses": [
+      {
+       "text": "A diagnostic report is transmitted only upon an express action by the User, who may review its full contents beforehand.",
+       "items": []
+      },
+      {
+       "text": "The report contains:",
+       "items": [
+        "details of the Application, system, device, language, time zone and storage space;",
+        "calculation settings, the name of the city, coordinates rounded to approximately one kilometre, and the prayer times of the day;",
+        "the status of permissions, scheduled notifications, downloaded content, the connection to the Server and accessibility settings;",
+        "crash reports and the technical log of Application events;",
+        "the Random Identifier, and any note written by the User."
+       ]
+      },
+      {
+       "text": "Each report is assigned a reference number that is displayed to the User, who may request erasure of the report by quoting that number.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Notifications Sent by the Server",
+     "clauses": [
+      {
+       "text": "Prayer and adhkar alerts are scheduled on the device and do not pass through the Server.",
+       "items": []
+      },
+      {
+       "text": "Where the User has permitted notifications and the notification service is available, the notification token issued by Apple is registered with the Server together with the digest of the Random Identifier, the language of the Application and the country code, solely for the purpose of sending announcements concerning the Application.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Services Based on Artificial Intelligence",
+     "clauses": [
+      {
+       "text": "These services comprise the assistant, search by meaning, and questions on an ayah. They are used only at the User's request.",
+       "items": []
+      },
+      {
+       "text": "When any of them is used, the text of the question or search is transmitted to the Server, together with recent questions and answers in the same conversation in the case of the assistant, and is then passed to an external provider of artificial intelligence services that processes it on behalf of the Developer in order to prepare the answer.",
+       "items": []
+      },
+      {
+       "text": "The User's name, location and Random Identifier are not attached to the text. An anonymous access token is used solely to apply usage limits.",
+       "items": []
+      },
+      {
+       "text": "The Server does not store questions addressed to the assistant. Results of search by meaning and of questions on an ayah are held in temporary memory for not more than thirty days, without any indication of the person who made the request.",
+       "items": []
+      },
+      {
+       "text": "The User shall not enter personal or sensitive data, whether relating to the User or to others, in these services.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Verification of Hadith",
+     "clauses": [
+      {
+       "text": "The text of a hadith submitted for verification is transmitted to the Server for comparison with a collection stored on it. It is not passed to any provider of artificial intelligence services and is not stored after the result has been produced.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Groups",
+     "clauses": [
+      {
+       "text": "When a group is created or joined, the Server stores the name of the group, the name chosen by the User, the portions assigned to the User and their completion status, and the digest of a random membership code.",
+       "items": []
+      },
+      {
+       "text": "If the User enables sharing in a family group, the number of prayers recorded and pages of the Quran read on that day is transmitted, and is erased when sharing is disabled.",
+       "items": []
+      },
+      {
+       "text": "This data is available to every person who holds the group code. The User is responsible for choosing the persons with whom the code is shared.",
+       "items": []
+      },
+      {
+       "text": "A member's data is erased from the group when that member leaves it.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Microphone, Camera and Photographs",
+     "clauses": [
+      {
+       "text": "The microphone is used only while the User is operating a feature that requires it, namely spoken commands, voice counting and recitation checking. The Application does not store audio recordings and does not transmit them to the Server.",
+       "items": []
+      },
+      {
+       "text": "Where the device is unable to recognise speech locally, audio is transmitted to Apple's speech recognition service in accordance with Apple's policy, and the User is informed of this before beginning.",
+       "items": []
+      },
+      {
+       "text": "Camera images and selected photographs are processed on the device to locate ayahs, and are neither stored nor transmitted.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Legal Bases for Processing",
+     "clauses": [
+      {
+       "text": "Processing is based, as applicable, on:",
+       "items": [
+        "the User's consent, in respect of location, microphone, camera, notifications, synchronisation, diagnostic reports and participation in groups;",
+        "the performance of a service requested by the User, in respect of internet-based services;",
+        "the Developer's legitimate interest in the stability, security and improvement of the Application, in respect of statistics, crash reports and the prevention of abuse, subject to the User's right to object."
+       ]
+      },
+      {
+       "text": "The User may withdraw consent at any time without affecting the lawfulness of processing carried out before withdrawal.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Disclosure of Data",
+     "clauses": [
+      {
+       "text": "The Developer does not sell or rent data, does not display advertising, and does not track the User across other applications and websites.",
+       "items": []
+      },
+      {
+       "text": "Data is disclosed only to:",
+       "items": [
+        "the cloud hosting provider on which the Server operates;",
+        "the provider of artificial intelligence services, within the limits stated in the relevant article;",
+        "Apple, within the limits of its services referred to in this Policy;",
+        "competent authorities, where disclosure is required by law or by a binding judicial order."
+       ]
+      },
+      {
+       "text": "When recitations are played or downloaded the device connects directly to the websites that host them, and when translations and tafsir are downloaded it connects to QuranEnc.com or to the Server. The operators of those websites receive the User's network address in accordance with their own policies.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "International Transfers",
+     "clauses": [
+      {
+       "text": "The data centres on which the Server operates are located outside the Kingdom of Saudi Arabia, including in the European Union, and data may be processed in other countries in which the service providers operate.",
+       "items": []
+      },
+      {
+       "text": "Transfers are limited to the minimum data necessary to provide the service.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Retention Periods",
+     "clauses": [
+      {
+       "text": "Data is retained for the following periods:",
+       "items": [
+        "the device record in the statistics and the notification token: until the User erases the data or requests its erasure;",
+        "aggregate daily totals: without limit of time, as they do not identify any User;",
+        "diagnostic and crash reports: for the period necessary to resolve the problem and prevent its recurrence, or until the User erases the data or requests its erasure;",
+        "results of search by meaning and of questions on an ayah: not more than thirty days;",
+        "group data: until the member leaves; a group terminates one hundred and twenty days after its last activity;",
+        "the digest of the network address used to prevent abuse: a short period in temporary memory, and it is not stored in any database;",
+        "technical operating logs held by the hosting provider, which may include the network address: for the period applied by the provider for operational and security purposes."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Rights of the User",
+     "clauses": [
+      {
+       "text": "Subject to applicable law, the User has the following rights:",
+       "items": [
+        "to be informed of the purposes and legal bases of processing;",
+        "to access the data and obtain a copy of it;",
+        "to have the data corrected or completed;",
+        "to have the data erased;",
+        "to object to or restrict processing, and to withdraw consent;",
+        "to lodge a complaint with the competent data protection authority in the User's country."
+       ]
+      },
+      {
+       "text": "These rights may be exercised within the Application as follows:",
+       "items": [
+        "obtaining a copy: More, Settings, \"Export my data\";",
+        "erasure: More, Settings, \"Delete all my data\", which covers the data stored on the device and its synchronised copies, the device record, notification token and reports held on the Server, and membership of groups;",
+        "objecting to statistics: More, Settings, Privacy;",
+        "withdrawing permissions: the settings of the operating system."
+       ]
+      },
+      {
+       "text": "Removing the Application does not by itself erase data held on the Server or in iCloud. The erasure option within the Application must be used before the Application is removed.",
+       "items": []
+      },
+      {
+       "text": "The User may address a request to the email address stated in the article on contact. A response shall be given within thirty days of receipt. The Developer may request the information necessary to locate the data concerned, as the Developer has no means of establishing the User's identity.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Data Security",
+     "clauses": [
+      {
+       "text": "The Developer applies appropriate technical and organisational measures to protect data, including encryption in transit, verification of the digital signature of content, storage of secret tokens in the device Keychain, and restriction of access to Server data to the Developer.",
+       "items": []
+      },
+      {
+       "text": "No method of transmission or storage is absolutely secure. In the event of a breach that is harmful to Users, the Developer shall notify the competent authorities and the Users in accordance with applicable law.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Children's Data",
+     "clauses": [
+      {
+       "text": "The Application is intended for the general public and includes a children's section that does not request any Personal Data.",
+       "items": []
+      },
+      {
+       "text": "The use by a minor of groups and internet-based services shall be under the supervision of a parent or guardian, who may request the erasure of any data provided by the minor.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Amendment of this Policy",
+     "clauses": [
+      {
+       "text": "The Developer may amend this Policy. The amended text shall be published in the Application with its effective date.",
+       "items": []
+      },
+      {
+       "text": "Material amendments shall be announced within the Application on or before their effective date, and consent shall be sought again where required by law.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Contact",
+     "clauses": [
+      {
+       "text": "Enquiries, requests and complaints concerning this Policy shall be addressed to: ubdallahalrashdee@gmail.com.",
+       "items": []
+      },
+      {
+       "text": "The Arabic version is the authoritative version. In the event of any discrepancy between it and a translation, the Arabic text prevails, unless applicable law provides otherwise.",
+       "items": []
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "terms": {
+  "ar": {
+   "preamble": "تنظّم هذه الشروط العلاقة بين المطوّر والمستخدم فيما يتعلق باستخدام تطبيق «محراب» والخدمات المرتبطة به، وتُعدّ اتفاقية ملزمة بينهما.",
+   "articles": [
+    {
+     "title": "التعريفات",
+     "clauses": [
+      {
+       "text": "يُقصد بالمصطلحات الآتية، أينما وردت في هذه الشروط، المعاني المبينة أمام كل منها:",
+       "items": [
+        "التطبيق: تطبيق «محراب» وأدوات الشاشة والتطبيق المرافق على ساعة Apple، وما يصدر من تحديثات لها.",
+        "الخدمات: الوظائف التي يقدّمها التطبيق، سواء عملت على الجهاز أو بالاتصال بالخادم.",
+        "المطوّر: الشخص أو الجهة التي تنشر التطبيق ويظهر اسمها بصفة المطوّر في صفحة التطبيق في متجر App Store.",
+        "المستخدم: كل شخص يثبّت التطبيق أو يستخدمه.",
+        "المحتوى: النصوص والتسجيلات والتراجم والتفاسير والصور والبيانات المتاحة من خلال التطبيق.",
+        "محتوى الغير: المحتوى الذي تعود حقوقه إلى جهة غير المطوّر."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "قبول الشروط",
+     "clauses": [
+      {
+       "text": "يُعدّ تثبيت التطبيق أو استخدامه إقرارًا من المستخدم باطلاعه على هذه الشروط وعلى سياسة الخصوصية وقبوله بهما.",
+       "items": []
+      },
+      {
+       "text": "إذا لم يوافق المستخدم على أي من هذه الشروط، وجب عليه الامتناع عن استخدام التطبيق.",
+       "items": []
+      },
+      {
+       "text": "يقرّ المستخدم بأهليته النظامية لقبول هذه الشروط، فإن كان قاصرًا وجب أن يقبلها عنه وليّ أمره وأن يشرف على استخدامه.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الترخيص بالاستخدام",
+     "clauses": [
+      {
+       "text": "يمنح المطوّر المستخدم ترخيصًا شخصيًا مجانيًا محدودًا غير حصري وغير قابل للتنازل أو الترخيص من الباطن، لاستخدام التطبيق على أجهزة Apple التي يملكها أو يتحكم فيها، وفقًا لقواعد الاستخدام في متجر App Store.",
+       "items": []
+      },
+      {
+       "text": "لا ينقل هذا الترخيص إلى المستخدم أي حق ملكية في التطبيق أو المحتوى.",
+       "items": []
+      },
+      {
+       "text": "ينتهي الترخيص تلقائيًا إذا أخلّ المستخدم بهذه الشروط إخلالًا جوهريًا.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الخدمات وتوافرها",
+     "clauses": [
+      {
+       "text": "تشمل الخدمات مواقيت الصلاة والتنبيه لها، واتجاه القبلة، والمصحف والتلاوات والتراجم والتفاسير، والأذكار والأدعية، والتقويم الهجري، وأدوات رمضان والحج والعمرة والزكاة والسفر، والحفظ والتسميع، والمجموعات، والمساعد، وما يضاف إليها.",
+       "items": []
+      },
+      {
+       "text": "يُقدّم التطبيق دون مقابل مالي. وقد يفرض مزوّد خدمة الاتصال رسومًا على نقل البيانات يتحملها المستخدم.",
+       "items": []
+      },
+      {
+       "text": "للمطوّر إضافة أي من الخدمات أو تعديلها أو تعليقها أو إيقافها، وله وضع حدود لاستخدام الخدمات المعتمدة على الخادم.",
+       "items": []
+      },
+      {
+       "text": "لا يلتزم المطوّر بتقديم صيانة أو دعم فني في مدد محددة.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "مواقيت الصلاة والتنبيهات والقبلة والتقويم",
+     "clauses": [
+      {
+       "text": "تُحسب مواقيت الصلاة فلكيًا وفقًا لموقع المستخدم وطريقة الحساب التي يختارها، وقد تختلف عن التقويم الرسمي أو توقيت المسجد. ويُعمل عند الاختلاف بما تعلنه الجهة الرسمية المختصة.",
+       "items": []
+      },
+      {
+       "text": "يعتمد وصول التنبيهات والمنبّهات على أذونات الجهاز وإعداداته وحالته. ولا يجوز الاعتماد على التطبيق وسيلةً وحيدة لمعرفة دخول الوقت أو الإمساك أو الإفطار.",
+       "items": []
+      },
+      {
+       "text": "يعتمد تحديد اتجاه القبلة على مستشعرات الجهاز، وقد تتأثر دقته بالمعادن والمجالات المغناطيسية القريبة، وعلى المستخدم التحقق منه بوسيلة أخرى متى أمكن.",
+       "items": []
+      },
+      {
+       "text": "التاريخ الهجري المعروض تقديري، ويُرجع في بدايات الأشهر والمناسبات إلى إعلان الجهة الرسمية المختصة.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "المحتوى الديني",
+     "clauses": [
+      {
+       "text": "يبذل المطوّر العناية المعتادة في نقل المحتوى الديني من مصادره المبينة في صفحة المصادر، ولا يضمن خلوّه من الخطأ.",
+       "items": []
+      },
+      {
+       "text": "المحتوى مخصص للتذكير والتعليم العام، ولا يُعدّ فتوى ولا يغني عن سؤال أهل العلم. ويُرجع في المسائل الشخصية والخلافية وأحكام المناسك والزكاة إلى جهة إفتاء معتمدة.",
+       "items": []
+      },
+      {
+       "text": "نتائج حاسبة الزكاة تقديرية تعتمد على ما يُدخله المستخدم وعلى أسعار مستمدة من مصادر خارجية.",
+       "items": []
+      },
+      {
+       "text": "نتيجة ميزة التسميع آلية، ولا تُعدّ إجازة ولا شهادة بصحة الحفظ أو التلاوة.",
+       "items": []
+      },
+      {
+       "text": "تقتصر أداة التحقق من الأحاديث على مجموعة محددة. ولا يدل عدم ظهور حديث فيها على ضعفه أو عدم ثبوته.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الخدمات المعتمدة على الذكاء الاصطناعي",
+     "clauses": [
+      {
+       "text": "تُنشأ إجابات المساعد والسؤال عن آية ونتائج البحث بالمعنى بوسائل آلية، وقد تكون ناقصة أو غير دقيقة.",
+       "items": []
+      },
+      {
+       "text": "لا تُعدّ هذه المخرجات فتوى ولا استشارة شرعية أو طبية أو قانونية أو مالية، ولا تعبّر عن رأي المطوّر.",
+       "items": []
+      },
+      {
+       "text": "يلتزم المستخدم بالتحقق من هذه المخرجات قبل الاعتماد عليها أو نشرها، ويتحمل مسؤولية استخدامه لها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "التزامات المستخدم",
+     "clauses": [
+      {
+       "text": "يلتزم المستخدم باستخدام التطبيق استخدامًا مشروعًا، ويُحظر عليه:",
+       "items": [
+        "الدخول غير المصرح به إلى الخادم أو أنظمته، أو تعطيلها، أو تجاوز حدود الاستخدام.",
+        "إرسال طلبات آلية أو كثيفة، أو استخراج المحتوى أو البيانات استخراجًا منهجيًا.",
+        "إجراء هندسة عكسية للتطبيق أو تعديله أو إعادة توزيعه، إلا في الحدود التي يجيزها النظام أو تراخيص المكونات مفتوحة المصدر.",
+        "تحريف القرآن الكريم أو الأحاديث، أو استخدام المحتوى بما يسيء إلى الدين أو يضلل الغير.",
+        "انتحال صفة الغير، أو إدخال محتوى مسيء أو مخالف للنظام أو منتهك لحقوق الغير أو خصوصيتهم."
+       ]
+      },
+      {
+       "text": "يتحمل المستخدم مسؤولية المحافظة على جهازه وعلى رموز المجموعات التي ينضم إليها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "المجموعات",
+     "clauses": [
+      {
+       "text": "يتحمل المستخدم مسؤولية ما يُدخله من أسماء وعناوين في المجموعات، ومن يشاركهم رمز المجموعة.",
+       "items": []
+      },
+      {
+       "text": "للمطوّر إزالة أي مجموعة أو محتوى يخالف هذه الشروط أو الأنظمة، دون إشعار سابق إذا اقتضت الحال ذلك.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الملكية الفكرية",
+     "clauses": [
+      {
+       "text": "تعود حقوق الملكية الفكرية في التطبيق، بما في ذلك تصميمه وشيفرته البرمجية ورسومه وعلامته، إلى المطوّر أو المرخصين له.",
+       "items": []
+      },
+      {
+       "text": "تبقى حقوق محتوى الغير لأصحابها، ويخضع استخدامه لتراخيصهم المبينة في صفحة المصادر.",
+       "items": []
+      },
+      {
+       "text": "لصاحب الحق الذي يرى أن محتوى في التطبيق ينتهك حقوقه أن يرسل إلى المطوّر إشعارًا يبين المحتوى والحق المدعى به وبيانات التواصل، ويتولى المطوّر النظر فيه واتخاذ ما يلزم.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "خدمات الغير",
+     "clauses": [
+      {
+       "text": "يعتمد التطبيق في بعض وظائفه على خدمات يقدّمها الغير، ومنها خدمات Apple ومواقع التلاوات والتراجم وأسعار المعادن.",
+       "items": []
+      },
+      {
+       "text": "لا يضمن المطوّر استمرار هذه الخدمات أو دقتها، ولا يُسأل عن محتواها أو انقطاعها، ويخضع استخدامها لشروط مقدّميها.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "إخلاء الضمان",
+     "clauses": [
+      {
+       "text": "يُقدَّم التطبيق والخدمات بحالتها الراهنة وبحسب توافرها، دون ضمان صريح أو ضمني من أي نوع، بما في ذلك ضمان الدقة أو الملاءمة لغرض معين أو عدم الانقطاع أو الخلو من الأخطاء، وذلك في الحدود التي يسمح بها النظام.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "حدود المسؤولية",
+     "clauses": [
+      {
+       "text": "لا يكون المطوّر مسؤولًا، في الحدود التي يسمح بها النظام، عن أي ضرر غير مباشر أو تبعي ينشأ عن استخدام التطبيق أو تعذر استخدامه، أو عن فقدان البيانات، أو عن الاعتماد على المواقيت أو الاتجاهات أو التنبيهات أو المحتوى دون التحقق منها.",
+       "items": []
+      },
+      {
+       "text": "لا تستبعد هذه الشروط أي مسؤولية لا يجوز استبعادها نظامًا، ومنها المسؤولية عن الغش والخطأ الجسيم، ولا تنتقص من حقوق المستهلك المقررة نظامًا.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "التعليق والإنهاء",
+     "clauses": [
+      {
+       "text": "للمستخدم إنهاء هذه الاتفاقية في أي وقت بالتوقف عن استخدام التطبيق وإزالته.",
+       "items": []
+      },
+      {
+       "text": "للمطوّر تقييد وصول المستخدم إلى الخدمات المعتمدة على الخادم أو تعليقه إذا خالف هذه الشروط أو أساء استخدام الخدمة.",
+       "items": []
+      },
+      {
+       "text": "تبقى نافذة بعد الإنهاء المواد المتعلقة بالملكية الفكرية وإخلاء الضمان وحدود المسؤولية والنظام الواجب التطبيق.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "الأحكام الخاصة بمتجر App Store",
+     "clauses": [
+      {
+       "text": "أُبرمت هذه الاتفاقية بين المطوّر والمستخدم وحدهما، ولا تُعدّ شركة Apple طرفًا فيها، ولا تتحمل أي مسؤولية عن التطبيق أو محتواه.",
+       "items": []
+      },
+      {
+       "text": "لا تلتزم Apple بتقديم أي صيانة أو دعم للتطبيق. وإذا لم يستوفِ التطبيق ضمانًا واجبًا، جاز للمستخدم إشعار Apple لاسترداد ثمن الشراء إن وُجد، ولا تتحمل Apple أي التزام ضمان آخر في الحدود التي يسمح بها النظام.",
+       "items": []
+      },
+      {
+       "text": "يتولى المطوّر دون Apple النظر في مطالبات المستخدم أو الغير المتعلقة بالتطبيق أو بحيازته أو استخدامه، بما في ذلك مطالبات المسؤولية عن المنتجات، وعدم استيفاء المتطلبات النظامية، وحماية المستهلك والخصوصية، والملكية الفكرية.",
+       "items": []
+      },
+      {
+       "text": "يقرّ المستخدم بأنه غير موجود في دولة خاضعة لحظر من حكومة الولايات المتحدة الأمريكية أو مصنفة لديها دولةً داعمة للإرهاب، وبأنه غير مدرج في أي من قوائمها للأطراف المحظورة أو المقيدة.",
+       "items": []
+      },
+      {
+       "text": "تُعدّ Apple والشركات التابعة لها مستفيدة من هذه الاتفاقية، ولها بعد قبول المستخدم حق إنفاذها في مواجهته.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "تعديل الشروط",
+     "clauses": [
+      {
+       "text": "للمطوّر تعديل هذه الشروط، ويُنشر النص المعدّل في التطبيق مع تاريخ سريانه، ويُعلن داخل التطبيق عن التعديلات الجوهرية.",
+       "items": []
+      },
+      {
+       "text": "يُعدّ استمرار المستخدم في استخدام التطبيق بعد سريان التعديل قبولًا به. وله عند عدم القبول التوقف عن الاستخدام.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "النظام الواجب التطبيق وتسوية النزاعات",
+     "clauses": [
+      {
+       "text": "تخضع هذه الشروط وتُفسَّر وفقًا للأنظمة المعمول بها في المملكة العربية السعودية.",
+       "items": []
+      },
+      {
+       "text": "يسعى الطرفان إلى تسوية أي نزاع وديًا خلال ثلاثين يومًا من تاريخ الإشعار به، فإن تعذر ذلك اختصت به المحاكم المختصة في المملكة العربية السعودية.",
+       "items": []
+      },
+      {
+       "text": "لا يخل ما تقدّم بأي حماية آمرة يقررها نظام الدولة التي يقيم فيها المستخدم بصفته مستهلكًا.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "أحكام عامة",
+     "clauses": [
+      {
+       "text": "إذا حُكم ببطلان أي بند من هذه الشروط أو عدم نفاذه، بقيت سائر البنود نافذة.",
+       "items": []
+      },
+      {
+       "text": "لا يُعدّ عدم تمسك المطوّر بأي حق تنازلًا عنه.",
+       "items": []
+      },
+      {
+       "text": "تمثل هذه الشروط وسياسة الخصوصية كامل الاتفاق بين الطرفين بشأن التطبيق.",
+       "items": []
+      },
+      {
+       "text": "النسخة العربية هي النسخة المعتمدة. وعند اختلافها عن أي ترجمة يُعمل بالنص العربي، ما لم يقضِ النظام الواجب التطبيق بغير ذلك.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "التواصل",
+     "clauses": [
+      {
+       "text": "تُوجّه الإشعارات والاستفسارات والشكاوى المتعلقة بهذه الشروط إلى البريد الإلكتروني: ubdallahalrashdee@gmail.com.",
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "preamble": "These Terms govern the relationship between the Developer and the User in respect of the use of the Mihrab application and its related services, and constitute a binding agreement between them.",
+   "articles": [
+    {
+     "title": "Definitions",
+     "clauses": [
+      {
+       "text": "In these Terms, the following terms have the meanings set out below:",
+       "items": [
+        "\"Application\": the Mihrab application, its widgets and the companion application for Apple Watch, together with their updates.",
+        "\"Services\": the functions provided by the Application, whether performed on the device or through a connection to the Server.",
+        "\"Developer\": the person or entity that publishes the Application and is named as its developer on the App Store.",
+        "\"User\": any person who installs or uses the Application.",
+        "\"Content\": the texts, recordings, translations, tafsir, images and data available through the Application.",
+        "\"Third-Party Content\": Content the rights in which belong to a party other than the Developer."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Acceptance",
+     "clauses": [
+      {
+       "text": "Installation or use of the Application constitutes the User's acknowledgement of having read these Terms and the Privacy Policy and acceptance of both.",
+       "items": []
+      },
+      {
+       "text": "A User who does not agree to any of these Terms shall refrain from using the Application.",
+       "items": []
+      },
+      {
+       "text": "The User represents having the legal capacity to accept these Terms. Where the User is a minor, a parent or guardian shall accept them on the minor's behalf and supervise the minor's use.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Licence",
+     "clauses": [
+      {
+       "text": "The Developer grants the User a personal, royalty-free, limited, non-exclusive, non-transferable and non-sublicensable licence to use the Application on Apple devices that the User owns or controls, in accordance with the Usage Rules of the App Store.",
+       "items": []
+      },
+      {
+       "text": "This licence does not transfer to the User any ownership of the Application or the Content.",
+       "items": []
+      },
+      {
+       "text": "The licence terminates automatically if the User commits a material breach of these Terms.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Services and Availability",
+     "clauses": [
+      {
+       "text": "The Services include prayer times and alerts, the direction of the Qibla, the mushaf with recitations, translations and tafsir, adhkar and duas, the Hijri calendar, tools for Ramadan, hajj, umrah, zakat and travel, memorisation and recitation checking, groups, the assistant, and such functions as may be added.",
+       "items": []
+      },
+      {
+       "text": "The Application is provided free of charge. The User bears any data charges imposed by the User's network operator.",
+       "items": []
+      },
+      {
+       "text": "The Developer may add, modify, suspend or discontinue any of the Services, and may impose limits on the use of Services that depend on the Server.",
+       "items": []
+      },
+      {
+       "text": "The Developer is under no obligation to provide maintenance or technical support within any specified period.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Prayer Times, Alerts, Qibla and Calendar",
+     "clauses": [
+      {
+       "text": "Prayer times are calculated astronomically according to the User's location and the calculation method selected by the User, and may differ from the official timetable or that of a mosque. In the event of a difference, the announcement of the competent official authority prevails.",
+       "items": []
+      },
+      {
+       "text": "The delivery of alerts and alarms depends on the permissions, settings and condition of the device. The Application shall not be relied upon as the sole means of determining the beginning of prayer times, imsak or iftar.",
+       "items": []
+      },
+      {
+       "text": "The direction of the Qibla is determined by means of the device's sensors, the accuracy of which may be affected by nearby metal and magnetic fields. The User shall verify it by other means where possible.",
+       "items": []
+      },
+      {
+       "text": "The Hijri date displayed is an estimate. For the beginning of months and for religious occasions, reference shall be made to the announcement of the competent official authority.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Religious Content",
+     "clauses": [
+      {
+       "text": "The Developer exercises reasonable care in reproducing religious Content from the sources stated on the Sources page, but does not warrant that it is free of error.",
+       "items": []
+      },
+      {
+       "text": "The Content is intended for reminder and general education. It does not constitute a fatwa and is not a substitute for consulting scholars. For personal or disputed matters, and for the rulings of hajj, umrah and zakat, reference shall be made to a recognised fatwa authority.",
+       "items": []
+      },
+      {
+       "text": "The results of the zakat calculator are estimates that depend on the information entered by the User and on prices obtained from external sources.",
+       "items": []
+      },
+      {
+       "text": "The result of the recitation check is automated and does not constitute an ijazah or certification of the correctness of memorisation or recitation.",
+       "items": []
+      },
+      {
+       "text": "The hadith verification tool is limited to a specific collection. The absence of a hadith from it does not indicate that the hadith is weak or unestablished.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Services Based on Artificial Intelligence",
+     "clauses": [
+      {
+       "text": "The answers of the assistant, answers to questions on an ayah and the results of search by meaning are generated by automated means and may be incomplete or inaccurate.",
+       "items": []
+      },
+      {
+       "text": "These outputs do not constitute a fatwa or religious, medical, legal or financial advice, and do not represent the opinion of the Developer.",
+       "items": []
+      },
+      {
+       "text": "The User shall verify these outputs before relying on or publishing them and is responsible for the User's use of them.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Obligations of the User",
+     "clauses": [
+      {
+       "text": "The User shall use the Application lawfully and shall not:",
+       "items": [
+        "gain unauthorised access to the Server or its systems, disrupt them, or circumvent usage limits;",
+        "send automated or excessive requests, or systematically extract Content or data;",
+        "reverse engineer, modify or redistribute the Application, except to the extent permitted by law or by the licences of open-source components;",
+        "distort the Quran or hadith, or use the Content in a manner that is offensive to religion or misleading to others;",
+        "impersonate others, or enter content that is offensive, unlawful, or in breach of the rights or privacy of others."
+       ]
+      },
+      {
+       "text": "The User is responsible for safeguarding the User's device and the codes of the groups that the User joins.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Groups",
+     "clauses": [
+      {
+       "text": "The User is responsible for the names and titles entered in groups and for the persons with whom a group code is shared.",
+       "items": []
+      },
+      {
+       "text": "The Developer may remove any group or content that contravenes these Terms or the law, without prior notice where circumstances so require.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Intellectual Property",
+     "clauses": [
+      {
+       "text": "All intellectual property rights in the Application, including its design, source code, artwork and mark, belong to the Developer or its licensors.",
+       "items": []
+      },
+      {
+       "text": "Rights in Third-Party Content remain with their owners, and its use is subject to their licences as stated on the Sources page.",
+       "items": []
+      },
+      {
+       "text": "A rights holder who considers that Content in the Application infringes its rights may send the Developer a notice identifying the Content, the right claimed and contact details. The Developer shall examine the notice and take appropriate action.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Third-Party Services",
+     "clauses": [
+      {
+       "text": "Certain functions of the Application depend on services provided by third parties, including Apple's services and websites providing recitations, translations and metal prices.",
+       "items": []
+      },
+      {
+       "text": "The Developer does not warrant the continuity or accuracy of those services and is not responsible for their content or interruption. Their use is subject to the terms of their providers.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Disclaimer of Warranties",
+     "clauses": [
+      {
+       "text": "To the extent permitted by law, the Application and the Services are provided \"as is\" and \"as available\", without warranty of any kind, whether express or implied, including any warranty of accuracy, fitness for a particular purpose, uninterrupted operation or freedom from error.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Limitation of Liability",
+     "clauses": [
+      {
+       "text": "To the extent permitted by law, the Developer shall not be liable for any indirect or consequential damage arising from the use of or inability to use the Application, for loss of data, or for reliance on times, directions, alerts or Content without verification.",
+       "items": []
+      },
+      {
+       "text": "These Terms do not exclude any liability that cannot be excluded by law, including liability for fraud and gross negligence, and do not diminish the statutory rights of consumers.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Suspension and Termination",
+     "clauses": [
+      {
+       "text": "The User may terminate this agreement at any time by ceasing to use the Application and removing it.",
+       "items": []
+      },
+      {
+       "text": "The Developer may restrict or suspend the User's access to Services that depend on the Server if the User breaches these Terms or misuses the service.",
+       "items": []
+      },
+      {
+       "text": "The articles on intellectual property, disclaimer of warranties, limitation of liability and governing law survive termination.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Provisions Concerning the App Store",
+     "clauses": [
+      {
+       "text": "This agreement is concluded solely between the Developer and the User. Apple is not a party to it and bears no responsibility for the Application or its content.",
+       "items": []
+      },
+      {
+       "text": "Apple has no obligation to furnish any maintenance or support for the Application. If the Application fails to conform to any applicable warranty, the User may notify Apple for a refund of the purchase price, if any; to the extent permitted by law, Apple has no other warranty obligation.",
+       "items": []
+      },
+      {
+       "text": "The Developer, and not Apple, is responsible for addressing claims by the User or any third party relating to the Application or its possession or use, including product liability claims, claims of failure to conform to legal or regulatory requirements, claims under consumer protection and privacy legislation, and intellectual property claims.",
+       "items": []
+      },
+      {
+       "text": "The User represents that the User is not located in a country that is subject to a United States Government embargo or designated by it as a terrorist-supporting country, and is not listed on any United States Government list of prohibited or restricted parties.",
+       "items": []
+      },
+      {
+       "text": "Apple and its subsidiaries are third-party beneficiaries of this agreement and, upon the User's acceptance, have the right to enforce it against the User.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Amendment of these Terms",
+     "clauses": [
+      {
+       "text": "The Developer may amend these Terms. The amended text shall be published in the Application with its effective date, and material amendments shall be announced within the Application.",
+       "items": []
+      },
+      {
+       "text": "Continued use of the Application after an amendment takes effect constitutes acceptance of it. A User who does not accept the amendment may cease using the Application.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Governing Law and Dispute Resolution",
+     "clauses": [
+      {
+       "text": "These Terms are governed by and construed in accordance with the laws in force in the Kingdom of Saudi Arabia.",
+       "items": []
+      },
+      {
+       "text": "The parties shall seek to settle any dispute amicably within thirty days of notice of it, failing which the competent courts of the Kingdom of Saudi Arabia shall have jurisdiction.",
+       "items": []
+      },
+      {
+       "text": "The foregoing does not affect any mandatory protection afforded by the law of the country in which the User resides as a consumer.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "General Provisions",
+     "clauses": [
+      {
+       "text": "If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in force.",
+       "items": []
+      },
+      {
+       "text": "Failure by the Developer to enforce any right does not constitute a waiver of it.",
+       "items": []
+      },
+      {
+       "text": "These Terms and the Privacy Policy constitute the entire agreement between the parties concerning the Application.",
+       "items": []
+      },
+      {
+       "text": "The Arabic version is the authoritative version. In the event of any discrepancy between it and a translation, the Arabic text prevails, unless applicable law provides otherwise.",
+       "items": []
+      }
+     ]
+    },
+    {
+     "title": "Contact",
+     "clauses": [
+      {
+       "text": "Notices, enquiries and complaints concerning these Terms shall be addressed to: ubdallahalrashdee@gmail.com.",
+       "items": []
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -102,7 +102,7 @@ struct OfflineBanner: View {
         }
         .padding(.horizontal, 16).padding(.vertical, 10)
         .frame(maxWidth: .infinity)
-        .background(.regularMaterial)
+        .background(MihrabPalette.surfaceRaised)
         .overlay(alignment: .bottom) { Rectangle().fill(MihrabPalette.terracotta.opacity(0.45)).frame(height: 1) }
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("offline.banner") // l10n-ignore (UI test identifier)

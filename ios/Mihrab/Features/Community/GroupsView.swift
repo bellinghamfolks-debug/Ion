@@ -127,7 +127,7 @@ struct GroupsView: View {
     var body: some View {
         List {
             if !store.groups.isEmpty {
-                Section("groups.mine") {
+                PageSection("groups.mine") {
                     ForEach(store.groups) { g in
                         NavigationLink(value: Route.group(g.code)) {
                             MihrabRowLabel(title: g.title, subtitle: L10n.t(g.kind == "family" ? "groups.family" : "groups.khatma"), systemImage: g.kind == "family" ? "house" : "flag.checkered")
@@ -135,11 +135,11 @@ struct GroupsView: View {
                     }
                 }
             }
-            Section {
+            PageSection {
                 Button { creating = "khatma" } label: { MihrabRowLabel(title: L10n.t("groups.newKhatma"), subtitle: L10n.t("groups.newKhatma.sub"), systemImage: "flag.checkered") }
                 Button { creating = "family" } label: { MihrabRowLabel(title: L10n.t("groups.newFamily"), subtitle: L10n.t("groups.newFamily.sub"), systemImage: "house") }
             }
-            Section {
+            PageSection {
                 TextField("groups.code", text: $code).textInputAutocapitalization(.characters).autocorrectionDisabled()
                     .environment(\.layoutDirection, .leftToRight)
                 Button { router.push(.group(Self.clean(code))); code = "" } label: { Text("groups.openCode") }
@@ -169,7 +169,7 @@ private struct NewGroupSheet: View {
     var body: some View {
         @Bindable var store = store
         NavigationStack {
-            Form {
+            List {
                 TextField(kind == "family" ? "groups.familyName" : "groups.khatmaName", text: $title)
                 TextField("groups.yourName", text: $store.name).textContentType(.givenName)
                 if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
@@ -213,7 +213,7 @@ struct GroupView: View {
             if let group {
                 if group.isMember { member(group) }
                 else {
-                    Section {
+                    PageSection {
                         Text(verbatim: group.title).font(Theme.title)
                         Text(L10n.t("groups.memberCount", group.memberCount)).foregroundStyle(MihrabPalette.textSecondary)
                         TextField("groups.yourName", text: $store.name).textContentType(.givenName)
@@ -222,7 +222,7 @@ struct GroupView: View {
                 }
             } else if error == nil { ProgressView().frame(maxWidth: .infinity).accessibilityLabel(Text("common.loading")) }
             if let error {
-                Section { Text(error).foregroundStyle(MihrabPalette.terracotta); Button("common.retry") { act("get") } }
+                PageSection { Text(error).foregroundStyle(MihrabPalette.terracotta); Button("common.retry") { act("get") } }
             }
         }
         .mihrabScreen(.worship)
@@ -251,7 +251,7 @@ struct GroupView: View {
     @ViewBuilder
     private func member(_ g: GroupInfo) -> some View {
         let done = g.juz.filter(\.done).count, free = g.juz.filter { $0.member == nil }.count
-        Section {
+        PageSection {
             VStack(alignment: .leading, spacing: 12) {
                 GoldProgressBar(value: Double(done) / 30, height: 10).accessibilityHidden(true)
                 Text(L10n.t("groups.progress", done, 30)).font(Theme.headline)
@@ -263,7 +263,7 @@ struct GroupView: View {
             else if free > 0 { Button { act("distribute") } label: { Label(L10n.t("groups.distribute", free), systemImage: "person.3") } }
         }
         let mine = g.juz.filter { $0.member != nil && $0.member == g.me?.id }
-        Section("groups.myJuz") {
+        PageSection("groups.myJuz") {
             if mine.isEmpty { Text("groups.noJuz").foregroundStyle(MihrabPalette.textSecondary) }
             ForEach(mine) { j in
                 HStack(spacing: 12) {
@@ -281,18 +281,18 @@ struct GroupView: View {
                 .swipeActions { if !j.done { Button("groups.release") { act("release", juz: j.number) } } }
             }
         }
-        Section("groups.allJuz") {
+        PageSection("groups.allJuz") {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 58), spacing: 10)], spacing: 10) {
                 ForEach(g.juz) { j in juzTile(j, g) }
             }
             .padding(.vertical, 6)
         }
         if g.isFamily {
-            Section {
-                Toggle("groups.shareDay", isOn: Binding(get: { store.sharing.contains(code) }, set: { store.setSharing($0, code: code); Task { await syncDay(force: true) } }))
+            PageSection {
+                Toggle("groups.shareDay", systemImage: "house", isOn: Binding(get: { store.sharing.contains(code) }, set: { store.setSharing($0, code: code); Task { await syncDay(force: true) } }))
             } footer: { Text("groups.shareDay.footer") }
         }
-        Section(L10n.t("groups.memberCount", g.memberCount)) {
+        PageSection(L10n.t("groups.memberCount", g.memberCount)) {
             ForEach(g.members) { m in
                 VStack(alignment: .leading, spacing: 4) {
                     Text(verbatim: m.isMe ? "\(m.name) (\(L10n.t("groups.me")))" : m.name).font(.body.weight(.medium))
@@ -316,8 +316,8 @@ struct GroupView: View {
             }
             .frame(maxWidth: .infinity, minHeight: 54)
             .foregroundStyle(j.done ? MihrabPalette.ink : MihrabPalette.textPrimary)
-            .background(j.done ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.gold.opacity(j.member == nil ? 0.04 : 0.14)), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).strokeBorder(mine ? MihrabPalette.goldAdaptive : MihrabPalette.hairline, lineWidth: mine ? 1.6 : 0.8))
+            .background(j.done ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.gold.opacity(j.member == nil ? 0.04 : 0.14)), in: TileShape(notch: 7))
+            .overlay(TileShape(notch: 7).strokeBorder(mine ? MihrabPalette.goldAdaptive : MihrabPalette.hairline, lineWidth: mine ? 1.6 : 0.8))
         }
         .buttonStyle(.plain)
         .disabled(working || (j.member != nil && !mine))

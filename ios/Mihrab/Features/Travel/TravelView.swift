@@ -43,7 +43,7 @@ struct TravelView: View {
     var body: some View {
         @Bindable var store = store
         List {
-            Section {
+            PageSection {
                 Toggle(isOn: $store.isTravelling) { Label("travel.active", systemImage: "airplane") }
                 if let suggestion = store.suggestion(at: model.settings.location), let d = store.distance(from: model.settings.location) {
                     VStack(alignment: .leading, spacing: 8) {
@@ -51,7 +51,7 @@ struct TravelView: View {
                         Button(suggestion ? "travel.turnOn" : "travel.turnOff") { store.isTravelling = suggestion; Haptics.success() }.buttonStyle(PillButtonStyle())
                     }
                 }
-                LabeledContent("travel.home", value: store.home?.name ?? L10n.t("common.notSet"))
+                LabeledContent { Text(store.home?.name ?? L10n.t("common.notSet")) } label: { Label("travel.home", systemImage: "house") }
                 if let here = model.settings.location, here != store.home {
                     Button { store.home = here; Haptics.success() } label: { Text(L10n.t("travel.setHomeHere", here.name)) }
                 }
@@ -59,7 +59,7 @@ struct TravelView: View {
             } footer: { Text("travel.footer") }
 
             if let moment = model.moment {
-                Section("travel.prayers") {
+                PageSection("travel.prayers") {
                     ForEach(Prayer.obligatory, id: \.self) { p in
                         AdaptiveStack {
                             HStack(spacing: 12) { GlyphView(p.glyph, size: 20).foregroundStyle(Theme.accent); Text(p.localizedName).font(.body.weight(.semibold)) }
@@ -71,7 +71,7 @@ struct TravelView: View {
                     }
                 }
                 if store.isTravelling {
-                    Section {
+                    PageSection {
                         ForEach(TravelPrayer.pairs(today: moment.today), id: \.first) { pair in
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(L10n.t("travel.pair", pair.first.localizedName, pair.second.localizedName)).font(.body.weight(.semibold))

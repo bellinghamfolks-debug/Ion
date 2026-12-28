@@ -316,6 +316,7 @@
 "groups.round" = "ختم نمبر %ld";
 "groups.shareDay" = "آج کی نمازوں کی تعداد خاندان کو دکھائیں";
 "groups.shareDay.footer" = "صرف تعداد اور قرآن کے صفحات بھیجے جاتے ہیں، نمازوں کے نام یا اوقات نہیں۔ بند کرنے پر سرور سے حذف ہو جاتا ہے۔";
+"groups.short" = "اجتماعی ختم";
 "groups.title" = "اجتماعی ختم اور خاندان";
 "groups.yourName" = "آپ کا نام جو ارکان دیکھیں گے";
 "guide.done" = "مکمل";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "کچھ اوقات بلند عرض بلد کے اصول سے تخمینی ہیں۔";
 "home.insights" = "جائزہ";
 "home.logPrayers" = "نمازیں درج کریں";
+"home.next" = "اگلی نماز";
 "home.nextPrayer" = "اگلی نماز: %@";
 "home.noLocation.action" = "مقام مقرر کریں";
 "home.noLocation.body" = "نماز کے اوقات اور قبلہ معلوم کرنے کے لیے آپ کا مقام درکار ہے۔ یہ آپ کے آلے پر ہی رہتا ہے۔";
 "home.noLocation.title" = "اپنا مقام مقرر کریں";
+"home.notYet" = "ابھی وقت نہیں ہوا";
 "home.openInReader" = "مصحف میں کھولیں";
 "home.pagesCount" = "%ld میں سے %ld صفحات";
 "home.periodProgress" = "موجودہ وقت میں پیش رفت";
@@ -500,10 +503,11 @@
 "kids.surahs" = "سنو اور دہراؤ";
 "kids.surahsHint" = "استاد آیت پڑھتے ہیں، پھر بچے دہراتے ہیں۔ ان کے ساتھ دہراؤ۔";
 "kids.title" = "بچوں کا گوشہ";
-"legal.englishNotice" = "یہ دستاویز عربی اور انگریزی میں دستیاب ہے؛ انگریزی متن دکھایا جا رہا ہے۔";
+"legal.articles" = "دفعات کی فہرست";
+"legal.effective" = "تاریخِ نفاذ: %@";
+"legal.englishNotice" = "یہ دستاویز عربی اور انگریزی میں دستیاب ہے۔ عربی متن معتبر ہے؛ یہاں انگریزی متن دکھایا گیا ہے۔";
 "legal.privacy.title" = "رازداری کی پالیسی";
 "legal.terms.title" = "شرائطِ استعمال";
-"legal.updated" = "آخری تازہ کاری: %@";
 "location.cities" = "شہر";
 "location.coordinates" = "دستی نقاط";
 "location.currentFailed" = "آپ کا مقام معلوم نہیں ہو سکا۔ ترتیبات میں ایپ کو مقام کی اجازت دیں، یا فہرست سے اپنا شہر منتخب کریں۔";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "آواز سے گنتی";
 "misbaha.voiceStopped" = "آواز سے گنتی بند";
 "misbaha.widgetHint" = "ایپ کھولے بغیر گننے کے لیے تسبیح کا ویجیٹ ہوم اسکرین پر شامل کریں۔";
+"more.band.about" = "محراب کے بارے میں";
+"more.band.new" = "آواز، خاندان اور علم";
+"more.band.tools" = "اوزار";
 "more.tagline" = "آپ کے نماز کے اوقات، قرآن اور اذکار، آپ کے آلے پر نجی";
 "more.version" = "ورژن";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "میرا تمام ڈیٹا حذف کریں";
 "settings.erase.action" = "مستقل طور پر حذف کریں";
 "settings.erase.confirm" = "تمام ڈیٹا حذف کریں؟";
-"settings.erase.message" = "ایپ نے اس آلے پر جو کچھ محفوظ کیا ہے، اور ہم آہنگی آن ہو تو اس کی نقول بھی، حذف ہو جائیں گی۔ یہ عمل واپس نہیں ہو سکتا۔";
+"settings.erase.message" = "اس ڈیوائس پر ایپ کا محفوظ کردہ سب کچھ، ہم آہنگی آن ہونے پر اس کی نقول، اور سرور پر اس ڈیوائس سے متعلق ڈیٹا حذف ہو جائے گا۔ یہ واپس نہیں ہو سکتا۔";
 "settings.export" = "میرا ڈیٹا برآمد کریں";
 "settings.fajrAngle" = "فجر کا زاویہ %.1f°";
 "settings.general" = "عمومی";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "قرآن";
 "sources.section.recitations" = "تلاوتیں";
 "sources.section.translations" = "تراجم و تفاسیر";
+"sources.section.type" = "فونٹس";
 "sources.title" = "ماخذ";
 "stats.chartSummary" = "%ld از %ld نمازیں درج";
 "stats.day" = "دن";

@@ -86,8 +86,9 @@ settings.analytics	Anonim istatistik paylaş
 settings.analytics.footer	Uygulamayı geliştirmemize yardım eden anonim günlük özet; konumunuz, okudukları ve yazdıklarınız olmadan. İstediğiniz zaman kapatabilirsiniz.
 legal.privacy.title	Gizlilik Politikası
 legal.terms.title	Kullanım Koşulları
-legal.updated	Son güncelleme: %@
-legal.englishNotice	Bu belge Arapça ve İngilizce mevcuttur; İngilizce metin gösteriliyor.
+legal.articles	Madde listesi
+legal.effective	Yürürlük tarihi: %@
+legal.englishNotice	Bu belge Arapça ve İngilizce olarak sunulur. Esas metin Arapçadır; burada İngilizce metin gösterilir.
 diag.title	Tanılama ve Destek
 diag.intro	Uygulama kendini denetler ve geliştiricinin sorunun nedenini bulmasına yardım eden teknik bir rapor hazırlar. Gönder'e dokunmadıkça hiçbir şey gönderilmez.
 diag.health	Durum denetimi

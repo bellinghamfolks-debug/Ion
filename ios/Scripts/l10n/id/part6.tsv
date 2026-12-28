@@ -86,8 +86,9 @@ settings.analytics	Bagikan statistik anonim
 settings.analytics.footer	Ringkasan harian anonim untuk membantu kami memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Anda dapat mematikannya kapan saja.
 legal.privacy.title	Kebijakan Privasi
 legal.terms.title	Ketentuan Penggunaan
-legal.updated	Terakhir diperbarui: %@
-legal.englishNotice	Dokumen ini tersedia dalam bahasa Arab dan Inggris; teks bahasa Inggris ditampilkan.
+legal.articles	Daftar pasal
+legal.effective	Berlaku sejak: %@
+legal.englishNotice	Dokumen ini tersedia dalam bahasa Arab dan Inggris. Teks Arab adalah teks resmi; di sini ditampilkan teks Inggris.
 diag.title	Diagnostik & Dukungan
 diag.intro	Aplikasi memeriksa dirinya dan menyiapkan laporan teknis yang membantu pengembang menemukan penyebab masalah. Tidak ada yang dikirim kecuali Anda mengetuk Kirim.
 diag.health	Pemeriksaan

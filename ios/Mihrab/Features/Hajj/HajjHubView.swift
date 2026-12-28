@@ -12,18 +12,18 @@ struct HajjHubView: View {
         let year = h.month == 12 && h.day > 13 ? h.year + 1 : h.year
         let arafah = cal.civilDate(for: HijriDate(year: year, month: 12, day: 9))
         List {
-            Section {
+            PageSection {
                 HajjHeader(daysToArafah: arafah.map { days(model.today, $0) })
                     .listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
             }
-            Section("hajj.guides") {
+            PageSection("hajj.guides") {
                 link("umrah", symbol: "building.columns.fill")
                 link("hajj", symbol: "moon.haze")
                 NavigationLink(value: Route.ritualCounter(.tawaf)) { MihrabListLabel("hajj.tawafCounter", systemImage: "circle.dotted") }
                 NavigationLink(value: Route.ritualCounter(.sai)) { MihrabListLabel("hajj.saiCounter", systemImage: "arrow.left.arrow.right") }
                 NavigationLink(value: Route.duas("hajj")) { MihrabListLabel("hajj.duas", systemImage: "hands.sparkles") }
             }
-            Section("hajj.season") {
+            PageSection("hajj.season") {
                 link("tenDays", symbol: "calendar")
                 link("udhiyah", symbol: "basket")
                 link("eidAdha", symbol: "sparkles")
@@ -32,7 +32,7 @@ struct HajjHubView: View {
                 }
                 Text("ramadan.dateNote").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
-            Section("travel.title") {
+            PageSection("travel.title") {
                 NavigationLink(value: Route.travel) { MihrabListLabel("travel.title", systemImage: "airplane") }
                 NavigationLink(value: Route.duas("travel")) { MihrabListLabel("duas.travel", systemImage: "hand.raised") }
             }
@@ -85,8 +85,8 @@ struct HajjHeader: View {
             }
         }
         .frame(minHeight: 220)
-        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
+        .clipShape(TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
         .accessibilityElement(children: .combine)
     }
 }

@@ -26,21 +26,15 @@ struct MihrabApp: App {
         }
     }
 
-    /// Serif navigation titles in ink and gold, matching the rest of the type.
+    /// Kufi titles, white over the tiled frieze that every screen has behind its navigation bar.
     private static func configureAppearance() {
-        func serif(_ style: UIFont.TextStyle, weight: UIFont.Weight) -> UIFont {
-            let base = UIFont.preferredFont(forTextStyle: style)
-            let descriptor = UIFont.systemFont(ofSize: base.pointSize, weight: weight).fontDescriptor.withDesign(.serif)
-                ?? base.fontDescriptor
-            return UIFont(descriptor: descriptor, size: base.pointSize)
-        }
-        let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.95, green: 0.93, blue: 0.89, alpha: 1) : UIColor(red: 0.1, green: 0.1, blue: 0.13, alpha: 1) }
+        let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.96, green: 0.97, blue: 0.95, alpha: 1) : UIColor(red: 0.07, green: 0.13, blue: 0.18, alpha: 1) }
         let nav = UINavigationBar.appearance()
-        nav.largeTitleTextAttributes = [.font: serif(.largeTitle, weight: .bold), .foregroundColor: ink]
-        nav.titleTextAttributes = [.font: serif(.headline, weight: .semibold), .foregroundColor: ink]
+        nav.largeTitleTextAttributes = [.font: FontRegistry.kufi(.largeTitle, size: 38, weight: .bold), .foregroundColor: ink]
+        nav.titleTextAttributes = [.font: FontRegistry.kufi(.headline, size: 20, weight: .semibold), .foregroundColor: ink]
         let tab = UITabBarAppearance()
         tab.configureWithDefaultBackground()
-        tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.04, green: 0.055, blue: 0.1, alpha: 0.92) : UIColor(red: 0.98, green: 0.96, blue: 0.92, alpha: 0.92) }
+        tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.05, green: 0.11, blue: 0.14, alpha: 0.94) : UIColor(red: 0.976, green: 0.98, blue: 0.965, alpha: 0.94) }
         tab.shadowColor = UIColor(red: 0.79, green: 0.64, blue: 0.36, alpha: 0.35)
         UITabBar.appearance().standardAppearance = tab
         UITabBar.appearance().scrollEdgeAppearance = tab
@@ -58,7 +52,12 @@ struct MihrabApp: App {
                 .environment(\.layoutDirection, model.layoutDirection)
                 .preferredColorScheme(model.colorScheme)
                 .modelContainer(container)
-                .task { await model.start() }
+                .task {
+                    await model.start()
+                    #if DEBUG
+                    router.openForTesting()
+                    #endif
+                }
                 .onOpenURL { router.open(url: $0) }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active { Task { await model.becameActive() } }
@@ -253,8 +252,8 @@ struct AdhanNowPlayingBanner: View {
                 .accessibilityLabel(Text("adhan.stop"))
             }
             .padding(.horizontal, 14).padding(.vertical, 10)
-            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(MihrabPalette.night.opacity(0.92)))
-            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.6), lineWidth: 0.8))
+            .background(TileShape(notch: 14).fill(MihrabPalette.night.opacity(0.92)))
+            .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.6), lineWidth: 0.8))
             .shadow(color: .black.opacity(0.3), radius: 16, y: 6)
             .padding(.horizontal, 12)
             .padding(.top, 6)
@@ -271,7 +270,7 @@ private struct SoundBars: View {
             let t = tl.date.timeIntervalSinceReferenceDate
             HStack(alignment: .bottom, spacing: 3) {
                 ForEach(0..<4, id: \.self) { i in
-                    Capsule().fill(MihrabPalette.goldLight)
+                    LintelShape().fill(MihrabPalette.goldLight)
                         .frame(width: 3.5, height: 5 + 13 * abs(sin(t * (2.2 + Double(i) * 0.7) + Double(i))))
                 }
             }

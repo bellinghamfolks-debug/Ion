@@ -91,7 +91,7 @@ settings.export	Ekspor data saya
 settings.shareExport	Bagikan file ekspor
 settings.erase	Hapus semua data saya
 settings.erase.confirm	Hapus semua data?
-settings.erase.message	Semua yang disimpan aplikasi di perangkat ini, dan salinan sinkronnya jika sinkronisasi aktif, akan dihapus. Tindakan ini tidak dapat dibatalkan.
+settings.erase.message	Semua yang disimpan aplikasi di perangkat ini, salinan tersinkron jika sinkronisasi aktif, dan data perangkat ini di server akan dihapus. Tindakan ini tidak dapat dibatalkan.
 settings.erase.action	Hapus permanen
 settings.notifications	Notifikasi
 settings.prayerCalculation	Perhitungan salat

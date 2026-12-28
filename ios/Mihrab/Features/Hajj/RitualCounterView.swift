@@ -94,7 +94,7 @@ struct RitualCounterView: View {
                     }
                 }
                 .padding()
-                .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
+                .background(.white.opacity(0.06), in: TileShape(notch: 14))
                 .environment(\.colorScheme, .dark)
             }
             .padding()
@@ -208,8 +208,8 @@ private struct SaiRoad: View {
             }
         }
         .padding(24)
-        .background(.white.opacity(0.05), in: RoundedRectangle(cornerRadius: 28, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.4), lineWidth: 0.8))
+        .background(.white.opacity(0.05), in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.4), lineWidth: 0.8))
         .accessibilityHidden(true)
     }
 }

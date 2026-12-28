@@ -15,7 +15,7 @@ struct DiagnosticsView: View {
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 HStack(spacing: 14) {
                     Medallion(systemName: "checklist", size: 46)
                     VStack(alignment: .leading, spacing: 3) {
@@ -26,7 +26,7 @@ struct DiagnosticsView: View {
                 .padding(.vertical, 4)
             }
 
-            Section("diag.health") {
+            PageSection("diag.health") {
                 if center.isRunning && center.checks.isEmpty {
                     LoadingStateView(messageKey: "diag.running")
                 }
@@ -48,11 +48,11 @@ struct DiagnosticsView: View {
                 .disabled(center.isRunning)
             }
 
-            Section {
+            PageSection {
                 TextField("diag.notePlaceholder", text: $note, axis: .vertical).lineLimit(3...6)
             } header: { Text("diag.noteTitle") } footer: { Text("diag.noteFooter") }
 
-            Section {
+            PageSection {
                 Button {
                     Task { sending = true; await center.send(note: note); sending = false }
                 } label: {
@@ -86,7 +86,7 @@ struct DiagnosticsView: View {
                 }
             } footer: { Text("diag.privacyFooter") }
 
-            Section {
+            PageSection {
                 DisclosureGroup(isExpanded: $showDetails) {
                     Text(prettyReport).font(.system(.caption2, design: .monospaced)).textSelection(.enabled)
                 } label: { Text("diag.showReport") }

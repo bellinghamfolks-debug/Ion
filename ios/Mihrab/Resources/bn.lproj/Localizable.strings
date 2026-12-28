@@ -316,6 +316,7 @@
 "groups.round" = "খতম নম্বর %ld";
 "groups.shareDay" = "আজকের নামাজের সংখ্যা পরিবারকে জানান";
 "groups.shareDay.footer" = "কেবল সংখ্যা ও কুরআনের পৃষ্ঠা পাঠানো হয়, কোন নামাজ বা কখন তা নয়। বন্ধ করলে সার্ভার থেকে মুছে যায়।";
+"groups.short" = "সম্মিলিত খতম";
 "groups.title" = "সম্মিলিত খতম ও পরিবার";
 "groups.yourName" = "সদস্যরা যে নাম দেখবেন";
 "guide.done" = "সম্পন্ন";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "কিছু সময় উচ্চ অক্ষাংশের নিয়মে আনুমানিক।";
 "home.insights" = "সারসংক্ষেপ";
 "home.logPrayers" = "নামাজ লিপিবদ্ধ করুন";
+"home.next" = "পরবর্তী নামাজ";
 "home.nextPrayer" = "পরবর্তী নামাজ: %@";
 "home.noLocation.action" = "অবস্থান নির্ধারণ";
 "home.noLocation.body" = "নামাজের সময় ও কিবলা নির্ণয়ে আপনার অবস্থান প্রয়োজন। এটি আপনার ডিভাইসেই থাকে।";
 "home.noLocation.title" = "আপনার অবস্থান নির্ধারণ করুন";
+"home.notYet" = "এখনও সময় হয়নি";
 "home.openInReader" = "মুসহাফে খুলুন";
 "home.pagesCount" = "%ld/%ld পৃষ্ঠা";
 "home.periodProgress" = "বর্তমান ওয়াক্তের অগ্রগতি";
@@ -500,10 +503,11 @@
 "kids.surahs" = "শোনো ও বলো";
 "kids.surahsHint" = "শিক্ষক আয়াত পড়েন, শিশুরা বলে। তাদের সঙ্গে বলো।";
 "kids.title" = "শিশুদের কোণ";
-"legal.englishNotice" = "এই নথি আরবি ও ইংরেজিতে আছে; ইংরেজি পাঠ দেখানো হচ্ছে।";
+"legal.articles" = "অনুচ্ছেদের তালিকা";
+"legal.effective" = "কার্যকর হওয়ার তারিখ: %@";
+"legal.englishNotice" = "এই নথি আরবি ও ইংরেজিতে পাওয়া যায়। আরবি পাঠই প্রামাণ্য; এখানে ইংরেজি পাঠ দেখানো হচ্ছে।";
 "legal.privacy.title" = "গোপনীয়তা নীতি";
 "legal.terms.title" = "ব্যবহারের শর্তাবলি";
-"legal.updated" = "সর্বশেষ হালনাগাদ: %@";
 "location.cities" = "শহর";
 "location.coordinates" = "হাতে দেওয়া স্থানাঙ্ক";
 "location.currentFailed" = "আপনার অবস্থান পাওয়া যায়নি। সেটিংসে অ্যাপকে অবস্থান ব্যবহারের অনুমতি দিন, অথবা তালিকা থেকে আপনার শহর বেছে নিন।";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "কণ্ঠে গণনা";
 "misbaha.voiceStopped" = "কণ্ঠে গণনা বন্ধ হয়েছে";
 "misbaha.widgetHint" = "অ্যাপ না খুলেই গুনতে হোম স্ক্রিনে তাসবিহ উইজেট যোগ করুন।";
+"more.band.about" = "মিহরাব সম্পর্কে";
+"more.band.new" = "কণ্ঠ, পরিবার ও জ্ঞান";
+"more.band.tools" = "উপকরণ";
 "more.tagline" = "আপনার নামাজের সময়, কুরআন ও জিকির, আপনার ডিভাইসে ব্যক্তিগত";
 "more.version" = "সংস্করণ";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "আমার সব তথ্য মুছুন";
 "settings.erase.action" = "স্থায়ীভাবে মুছুন";
 "settings.erase.confirm" = "সব তথ্য মুছবেন?";
-"settings.erase.message" = "এই ডিভাইসে অ্যাপের সংরক্ষিত সবকিছু এবং সিঙ্ক চালু থাকলে তার কপিও মুছে যাবে। এটি ফেরানো যাবে না।";
+"settings.erase.message" = "এই ডিভাইসে অ্যাপের সংরক্ষিত সবকিছু, সিঙ্ক চালু থাকলে তার অনুলিপি এবং সার্ভারে এই ডিভাইস সম্পর্কিত তথ্য মুছে যাবে। এটি ফেরানো যাবে না।";
 "settings.export" = "আমার তথ্য রপ্তানি";
 "settings.fajrAngle" = "ফজরের কোণ %.1f°";
 "settings.general" = "সাধারণ";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "কুরআন";
 "sources.section.recitations" = "তিলাওয়াত";
 "sources.section.translations" = "অনুবাদ ও তাফসির";
+"sources.section.type" = "ফন্ট";
 "sources.title" = "সূত্র";
 "stats.chartSummary" = "%ld/%ld নামাজ লিপিবদ্ধ";
 "stats.day" = "দিন";

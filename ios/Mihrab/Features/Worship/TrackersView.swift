@@ -15,22 +15,22 @@ struct TrackersView: View {
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 DatePicker("trackers.day", selection: $day, in: ...Date(), displayedComponents: .date)
             }
-            Section("trackers.prayers") {
+            PageSection("trackers.prayers") {
                 ForEach(Prayer.obligatory, id: \.self) { prayer in
                     PrayerStatusRow(prayer: prayer, status: tracker.status(prayer, dayKey: dayKey)) { status in
                         tracker.set(prayer, on: day, status: status); refresh += 1
                     }
                 }
             }
-            Section("trackers.voluntary") {
+            PageSection("trackers.voluntary") {
                 ForEach(VoluntaryKind.allCases) { kind in
                     VoluntaryRow(kind: kind, dayKey: dayKey) { refresh += 1 }
                 }
             }
-            Section("trackers.fasting") {
+            PageSection("trackers.fasting") {
                 Picker("trackers.fast", selection: Binding(
                     get: { tracker.fast(dayKey: dayKey)?.kind },
                     set: { tracker.setFast(dayKey: dayKey, kind: $0); refresh += 1 })) {
@@ -38,7 +38,7 @@ struct TrackersView: View {
                     ForEach(FastKind.allCases) { Text(L10n.t("fast.\($0.rawValue)")).tag(FastKind?.some($0)) }
                 }
             }
-            Section("trackers.quran") {
+            PageSection("trackers.quran") {
                 let pages = tracker.quranPages(dayKey: dayKey)
                 LabeledContent("trackers.pagesRead", value: TimeText.number(pages, settings: model.settings))
                 if model.dailyQuranGoalPages > 0 {
@@ -73,7 +73,7 @@ struct PrayerStatusRow: View {
                 Button("trackers.clear", role: .destructive) { set(nil) }
             } label: {
                 Text(status.map { L10n.t("status.\($0.rawValue)") } ?? L10n.t("trackers.notLogged"))
-                    .foregroundStyle(status?.counts == true ? Color.green : .secondary)
+                    .foregroundStyle(status?.counts == true ? MihrabPalette.emeraldAdaptive : MihrabPalette.textSecondary)
             }
         }
         .accessibilityElement(children: .combine)
@@ -126,14 +126,14 @@ struct StatsView: View {
                 Text("stats.week").tag(7); Text("stats.month").tag(30); Text("stats.quarter").tag(90)
             }
             .pickerStyle(.segmented)
-            Section {
+            PageSection {
                 HStack {
                     StatTile(value: TimeText.number(tracker.streak(endingAt: Date()), settings: model.settings), label: "stats.streak")
                     StatTile(value: TimeText.number(totalPrayers, settings: model.settings), label: "stats.prayersLogged")
                     StatTile(value: TimeText.number(totalPages, settings: model.settings), label: "stats.pagesRead")
                 }
             }
-            Section("stats.prayersChart") {
+            PageSection("stats.prayersChart") {
                 Chart(points) { p in
                     BarMark(x: .value(L10n.t("stats.day"), p.date, unit: .day), y: .value(L10n.t("stats.prayers"), p.prayers))
                         .foregroundStyle(Theme.accent)
@@ -143,7 +143,7 @@ struct StatsView: View {
                 .accessibilityLabel(Text("stats.prayersChart"))
                 .accessibilityValue(Text(L10n.t("stats.chartSummary", totalPrayers, range * 5)))
             }
-            Section("stats.quranChart") {
+            PageSection("stats.quranChart") {
                 Chart(points) { p in
                     LineMark(x: .value(L10n.t("stats.day"), p.date, unit: .day), y: .value(L10n.t("stats.pages"), p.pages))
                         .foregroundStyle(Theme.gold)
@@ -152,8 +152,8 @@ struct StatsView: View {
                 .accessibilityLabel(Text("stats.quranChart"))
                 .accessibilityValue(Text(L10n.t("stats.pagesSummary", totalPages)))
             }
-            Section { Text(insight(points: points)).foregroundStyle(.secondary) } header: { Text("stats.insight") }
-            Section {
+            PageSection { Text(insight(points: points)).foregroundStyle(.secondary) } header: { Text("stats.insight") }
+            PageSection {
                 ShareLink(item: report(points: points)) { Label("stats.exportReport", systemImage: "square.and.arrow.up") }
             } footer: { Text("stats.privacy") }
         }

@@ -19,7 +19,7 @@ struct HijriCalendarView: View {
                     Spacer()
                     VStack {
                         Text(verbatim: "\(TimeText.hijriMonth(month)) \(TimeText.number(year, settings: model.settings))")
-                            .font(.title2.bold())
+                            .font(Theme.display(34, weight: .bold))
                         if let f = days.first?.civil, let l = days.last?.civil {
                             Text(verbatim: "\(gregorian(f, style: .medium)) – \(gregorian(l, style: .medium))")
                                 .font(.caption).foregroundStyle(.secondary)
@@ -64,11 +64,11 @@ struct HijriCalendarView: View {
     }
 
     private func grid(days: [(hijri: HijriDate, civil: CivilDate)], occasions: [IslamicOccasion]) -> some View {
-        let columns = Array(repeating: GridItem(.flexible(), spacing: 4), count: 7)
+        let columns = Array(repeating: GridItem(.flexible(), spacing: 0), count: 7)
         let firstWeekday = days.first.map { weekday($0.civil) } ?? 1
         let blanks = (firstWeekday - Calendar.current.firstWeekday + 7) % 7
         let today = model.today
-        return LazyVGrid(columns: columns, spacing: 6) {
+        return LazyVGrid(columns: columns, spacing: 0) {
             ForEach((0..<7).map { "w\($0)" }, id: \.self) { key in
                 let i = Int(key.dropFirst())!
                 Text(weekdaySymbol((Calendar.current.firstWeekday - 1 + i) % 7))
@@ -82,23 +82,22 @@ struct HijriCalendarView: View {
                 let marked = occasions.contains { $0.civil == d.civil }
                 VStack(spacing: 2) {
                     // The moon as it is on this night of the month.
-                    MoonPhase(day: d.hijri.day).frame(width: 10, height: 10)
+                    MoonPhase(day: d.hijri.day).frame(width: 12, height: 12)
                     Text(TimeText.number(d.hijri.day, settings: model.settings))
-                        .font(.system(.body, design: .serif).weight(.semibold))
+                        .font(Theme.display(21, weight: isToday || marked ? .bold : .medium))
                         .foregroundStyle(isToday ? MihrabPalette.ink : MihrabPalette.textPrimary)
                     Text(TimeText.number(d.civil.day, settings: model.settings)).font(.caption2)
                         .foregroundStyle(isToday ? MihrabPalette.ink.opacity(0.7) : MihrabPalette.textSecondary)
                 }
-                .frame(maxWidth: .infinity, minHeight: 58)
+                .frame(maxWidth: .infinity, minHeight: 66)
                 .background {
                     if isToday {
-                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.goldLeaf)
-                            .shadow(color: MihrabPalette.gold.opacity(0.45), radius: 5, y: 2)
+                        TileShape(notch: 12).fill(Pigment.saffron.fill)
                     } else if marked {
-                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.gold.opacity(0.14))
-                            .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.7))
+                        TileShape(notch: 12).fill(Pigment.turquoise.text.opacity(0.18))
+                            .overlay(TileShape(notch: 12).inset(by: 3).stroke(Pigment.turquoise.text, lineWidth: 1.2))
                     } else {
-                        RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.surface)
+                        TileShape(notch: 12).fill(MihrabPalette.surface)
                     }
                 }
                 .accessibilityElement(children: .ignore)

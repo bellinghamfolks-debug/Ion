@@ -316,6 +316,7 @@
 "groups.round" = "ختم شماره %ld";
 "groups.shareDay" = "نمایش تعداد نمازهای امروزم به خانواده";
 "groups.shareDay.footer" = "تنها تعداد و صفحه‌های قرآن فرستاده می‌شود، نه نام و زمان نمازها. هر زمان خاموش کنید از سرور پاک می‌شود.";
+"groups.short" = "ختم گروهی";
 "groups.title" = "ختم گروهی و خانواده";
 "groups.yourName" = "نام شما برای اعضا";
 "guide.done" = "انجام شد";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "برخی اوقات با قاعدهٔ عرض‌های بالا تخمین زده شده‌اند.";
 "home.insights" = "نگاه کلی";
 "home.logPrayers" = "ثبت نمازها";
+"home.next" = "نماز بعدی";
 "home.nextPrayer" = "نماز بعدی: %@";
 "home.noLocation.action" = "تعیین موقعیت";
 "home.noLocation.body" = "برای محاسبهٔ اوقات نماز و قبله به موقعیت شما نیاز است. موقعیت روی دستگاه شما می‌ماند.";
 "home.noLocation.title" = "موقعیت خود را تعیین کنید";
+"home.notYet" = "هنوز وقتش نرسیده";
 "home.openInReader" = "باز کردن در مصحف";
 "home.pagesCount" = "%ld از %ld صفحه";
 "home.periodProgress" = "پیشرفت وقت کنونی";
@@ -500,10 +503,11 @@
 "kids.surahs" = "بشنو و تکرار کن";
 "kids.surahsHint" = "معلم آیه را می‌خواند و کودکان تکرار می‌کنند. با آن‌ها تکرار کن.";
 "kids.title" = "گوشه کودکان";
-"legal.englishNotice" = "این سند به عربی و انگلیسی موجود است؛ متن انگلیسی نمایش داده می‌شود.";
+"legal.articles" = "فهرست مواد";
+"legal.effective" = "تاریخ اجرا: %@";
+"legal.englishNotice" = "این سند به عربی و انگلیسی موجود است. متن عربی معتبر است؛ در اینجا متن انگلیسی نمایش داده می‌شود.";
 "legal.privacy.title" = "سیاست حریم خصوصی";
 "legal.terms.title" = "شرایط استفاده";
-"legal.updated" = "آخرین به‌روزرسانی: %@";
 "location.cities" = "شهرها";
 "location.coordinates" = "مختصات دستی";
 "location.currentFailed" = "موقعیت شما پیدا نشد. در تنظیمات به برنامه اجازهٔ دسترسی به موقعیت بدهید، یا شهرتان را از فهرست انتخاب کنید.";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "شمارش صوتی";
 "misbaha.voiceStopped" = "شمارش صوتی متوقف شد";
 "misbaha.widgetHint" = "ویجت تسبیح را به صفحهٔ اصلی بیفزایید تا بدون باز کردن برنامه بشمارید.";
+"more.band.about" = "درباره محراب";
+"more.band.new" = "صدا، خانواده و دانش";
+"more.band.tools" = "ابزارها";
 "more.tagline" = "اوقات نماز، قرآن و اذکار شما، خصوصی روی دستگاهتان";
 "more.version" = "نسخه";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "حذف همهٔ داده‌هایم";
 "settings.erase.action" = "حذف همیشگی";
 "settings.erase.confirm" = "همهٔ داده‌ها حذف شود؟";
-"settings.erase.message" = "هر آنچه برنامه روی این دستگاه ذخیره کرده، و نسخه‌های همگام‌شده اگر همگام‌سازی روشن باشد، حذف می‌شود. این کار برگشت‌پذیر نیست.";
+"settings.erase.message" = "همه آنچه برنامه در این دستگاه ذخیره کرده، نسخه‌های همگام‌شده در صورت فعال بودن همگام‌سازی، و داده‌های این دستگاه در سرور حذف می‌شود. این کار بازگشت‌پذیر نیست.";
 "settings.export" = "خروجی گرفتن از داده‌هایم";
 "settings.fajrAngle" = "زاویهٔ صبح %.1f°";
 "settings.general" = "عمومی";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "قرآن";
 "sources.section.recitations" = "تلاوت‌ها";
 "sources.section.translations" = "ترجمه‌ها و تفسیرها";
+"sources.section.type" = "قلم‌ها";
 "sources.title" = "منابع";
 "stats.chartSummary" = "%ld از %ld نماز ثبت شده";
 "stats.day" = "روز";

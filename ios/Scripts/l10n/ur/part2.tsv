@@ -91,7 +91,7 @@ settings.export	میرا ڈیٹا برآمد کریں
 settings.shareExport	برآمد شدہ فائل شیئر کریں
 settings.erase	میرا تمام ڈیٹا حذف کریں
 settings.erase.confirm	تمام ڈیٹا حذف کریں؟
-settings.erase.message	ایپ نے اس آلے پر جو کچھ محفوظ کیا ہے، اور ہم آہنگی آن ہو تو اس کی نقول بھی، حذف ہو جائیں گی۔ یہ عمل واپس نہیں ہو سکتا۔
+settings.erase.message	اس ڈیوائس پر ایپ کا محفوظ کردہ سب کچھ، ہم آہنگی آن ہونے پر اس کی نقول، اور سرور پر اس ڈیوائس سے متعلق ڈیٹا حذف ہو جائے گا۔ یہ واپس نہیں ہو سکتا۔
 settings.erase.action	مستقل طور پر حذف کریں
 settings.notifications	اطلاعات
 settings.prayerCalculation	نماز کا حساب

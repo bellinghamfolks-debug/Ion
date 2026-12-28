@@ -16,10 +16,10 @@ struct MushafCameraView: View {
         ScrollView {
             VStack(spacing: 18) {
                 ZStack {
-                    RoundedRectangle(cornerRadius: 24, style: .continuous).fill(MihrabPalette.night)
-                    if scanner.state == .running { CameraPreview(session: scanner.session).clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous)) }
+                    TileShape(notch: 22).fill(MihrabPalette.night)
+                    if scanner.state == .running { CameraPreview(session: scanner.session).clipShape(TileShape(notch: 22)) }
                     else { GlyphView(.quran, size: 90).foregroundStyle(MihrabPalette.gold.opacity(0.6)) }
-                    RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    TileShape(notch: 22)
                         .strokeBorder(scanner.match == nil ? AnyShapeStyle(MihrabPalette.gold.opacity(0.5)) : AnyShapeStyle(MihrabPalette.goldLeaf), lineWidth: scanner.match == nil ? 1 : 5)
                 }
                 .frame(height: 380)

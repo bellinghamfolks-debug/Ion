@@ -22,6 +22,12 @@ jobs:
       - run: python3 -m unittest discover -s content/tests -v
       - name: Adhkar and duas are built from the reviewed source (diacritics keep every letter)
         run: python3 content/data/build_adhkar.py --check
+      - name: Guides are complete in seven languages and point only to real duas and ayahs
+        run: python3 content/data/build_guides.py --check
+      - name: The legal documents are built from one source and match in both languages
+        run: python3 content/data/build_legal.py --check
+      - name: The religious reviewer's file matches what the app shows
+        run: python3 content/data/build_review.py --check
       - name: Strings are generated from the TSV files
         run: python3 ios/Scripts/generate_strings.py ios && git diff --exit-code ios/Mihrab/Resources
       - run: python3 ios/Scripts/check_localization.py ios
@@ -46,6 +52,9 @@ jobs:
           T=$(curl -fsS -X POST "$BASE/v1/assistant/token" | python3 -c "import json,sys; print(json.load(sys.stdin)['token'])")
           curl -sS -X POST "$BASE/v1/assistant/ask" -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
             -d '{"question":"ما فضل آية الكرسي؟","language":"ar"}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(json.dumps(d, ensure_ascii=False)[:1500]); assert 'explanation' in d"
+          curl -fsS -X POST "$BASE/v1/hadith/check" -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d '{"text":"إنما الأعمال بالنيات"}' | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['matches'][0]['grade'] and d['size'] > 1000"
+          curl -fsS -X POST "$BASE/v1/quran/meaning" -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d '{"query":"بر الوالدين","language":"ar"}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(d); assert d['results']"
+          curl -fsS -X POST "$BASE/v1/quran/ask" -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d '{"surah":112,"ayah":2,"question":"ما معنى الصمد؟","language":"ar"}' | python3 -c "import json,sys; d=json.load(sys.stdin); print(json.dumps(d, ensure_ascii=False)[:800]); assert d['tafsirs']"
 
   backend:
     runs-on: ubuntu-latest
@@ -109,6 +118,7 @@ jobs:
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
 
       - name: Build and test (simulator)
+        id: build
         working-directory: ios
         run: |
           status=0
@@ -122,7 +132,9 @@ jobs:
       - name: Compile errors
         if: failure()
         working-directory: ios
-        run: grep -E 'error:' build-test.log | sort -u | head -150 || true
+        run: |
+          grep -E 'error:' build-test.log | sort -u | head -150 || true
+          grep -E 'error:' build-test.log | sort -u | head -9 | sed "s#$GITHUB_WORKSPACE/##" | while read -r l; do echo "::error title=Build or test::${l:0:400}"; done
 
       - name: Crash reports
         if: failure()
@@ -180,7 +192,7 @@ jobs:
               exit 1; }
 
       - name: Screenshots (light and dark)
-        if: success() || failure()
+        if: (success() || failure()) && steps.build.outcome == 'success' # pointless without a build
         continue-on-error: true
         timeout-minutes: 60
         working-directory: ios
@@ -200,7 +212,7 @@ jobs:
           ls -R screenshots | head -80
 
       - name: Accessibility audits
-        if: success() || failure()
+        if: (success() || failure()) && steps.build.outcome == 'success' # pointless without a build
         continue-on-error: true
         timeout-minutes: 25
         working-directory: ios
@@ -212,13 +224,13 @@ jobs:
             CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E "Test Case|error|AUDIT|Executed" | tail -60 || true
 
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.build.outcome == 'success'
         with:
           name: screenshots
           path: ios/screenshots
 
       - name: Publish screenshots to the mihrab-screenshots branch
-        if: always()
+        if: always() && steps.build.outcome == 'success'
         continue-on-error: true
         working-directory: ios/screenshots
         run: |

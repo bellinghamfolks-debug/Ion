@@ -46,7 +46,7 @@ struct QuranHomeView: View {
         List {
             if query.isEmpty {
                 if let last = history.first, let surah = store.surahs.first(where: { $0.id == last.surah }) {
-                    Section {
+                    PageSection {
                         NavigationLink(value: Route.surah(last.surah, ayah: last.ayah)) {
                             ContinueReadingPanel(surah: surah, ayah: last.ayah, page: last.page)
                         }
@@ -54,7 +54,7 @@ struct QuranHomeView: View {
                         .listRowBackground(Color.clear)
                     }
                 }
-                Section {
+                PageSection {
                     Picker("quran.browse", selection: $segment) {
                         Text("quran.surahs").tag(0)
                         Text("quran.juz").tag(1)
@@ -106,7 +106,7 @@ struct QuranHomeView: View {
                 }
             } else {
                 if model.remote.isEnabled("assistant") {
-                    Section {
+                    PageSection {
                         Button { router.push(.meaningSearch(query)) } label: { MihrabRowLabel(title: L10n.t("meaning.searchFor", query), subtitle: L10n.t("meaning.subtitle"), systemImage: "sparkle.magnifyingglass") }
                     }
                 }
@@ -147,30 +147,27 @@ struct ContinueReadingPanel: View {
     let page: Int
 
     var body: some View {
-        ZStack {
-            LinearGradient(colors: [MihrabPalette.emerald, Color(rgb: 0x0A3B30)], startPoint: .topLeading, endPoint: .bottomTrailing)
-            GeometricPattern(cell: 34, lineWidth: 0.6, color: MihrabPalette.goldLight, opacity: 0.16)
-            HStack(spacing: 16) {
-                ZStack {
-                    MihrabArch().fill(MihrabPalette.night.opacity(0.35))
-                    MihrabArch().stroke(MihrabPalette.goldLeaf, lineWidth: 1.6)
-                    GlyphView(.quran, size: 30).foregroundStyle(MihrabPalette.goldLight).offset(y: 8)
-                }
-                .frame(width: 64, height: 84)
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("quran.continue").font(.caption.weight(.semibold)).textCase(.uppercase).latinTracking(1.1)
-                        .foregroundStyle(MihrabPalette.goldLight)
-                    Text(surah.nameArabic).font(FontRegistry.calligraphy(size: 30)).foregroundStyle(MihrabPalette.ivory)
-                    Text(L10n.t("quran.positionDetail", surah.localizedName, ayah, page))
-                        .font(.caption).foregroundStyle(MihrabPalette.ivory.opacity(0.8))
-                }
-                Spacer()
+        AdaptiveStack(spacing: 18) {
+            ZStack(alignment: .bottom) {
+                MihrabArch(crown: 0.7).fill(Color(rgb: 0x123B2C))
+                MihrabArch(crown: 0.7).stroke(MihrabPalette.gold, lineWidth: 2)
+                GlyphView(.quran, size: 36).foregroundStyle(MihrabPalette.goldLight).padding(.bottom, 16)
             }
-            .padding(16)
+            .frame(width: 72, height: 98)
+            VStack(alignment: .leading, spacing: 4) {
+                Text("quran.continue").font(.subheadline.weight(.semibold)).foregroundStyle(MihrabPalette.goldLight)
+                Text(surah.localizedName).font(Theme.display(34, weight: .bold)).foregroundStyle(.white)
+                Text(L10n.t("quran.positionDetail", surah.localizedName, ayah, page)).font(.footnote).foregroundStyle(.white.opacity(0.92))
+            }
+            .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
         }
-        .frame(height: 128)
-        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.6), lineWidth: 0.8))
+        .padding(22)
+        .frame(maxWidth: .infinity, minHeight: 140)
+        .background {
+            Tilework(pigment: .green, cell: 48)
+                .overlay { LinearGradient(colors: [Pigment.green.fill, Pigment.green.fill.opacity(0.4)], startPoint: .leading, endPoint: .trailing) }
+        }
         .accessibilityElement(children: .combine)
     }
 }
@@ -185,7 +182,7 @@ struct QuranSearchResults: View {
             if results.isEmpty {
                 Text("quran.noResults").foregroundStyle(.secondary)
             } else {
-                Section(L10n.t("quran.resultsCount", results.count)) {
+                PageSection(L10n.t("quran.resultsCount", results.count)) {
                     ForEach(results) { hit in
                         NavigationLink(value: Route.surah(hit.ayah.surah, ayah: hit.ayah.number)) {
                             VStack(alignment: .trailing, spacing: 6) {

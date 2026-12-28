@@ -16,7 +16,7 @@ struct MeaningSearchView: View {
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 TextField("meaning.prompt", text: $query, axis: .vertical)
                     .focused($focused).submitLabel(.search).lineLimit(1...3)
                     .onChange(of: query) { _, v in if v.contains("\n") { query = v.replacingOccurrences(of: "\n", with: " "); search() } }
@@ -33,7 +33,7 @@ struct MeaningSearchView: View {
             } else if let hits {
                 if hits.isEmpty { Text("meaning.none").foregroundStyle(MihrabPalette.textSecondary) }
                 else {
-                    Section {
+                    PageSection {
                         ForEach(hits) { hit in
                             NavigationLink(value: Route.surah(hit.surah, ayah: hit.from)) {
                                 VStack(alignment: .leading, spacing: 8) {
@@ -52,7 +52,7 @@ struct MeaningSearchView: View {
                     } footer: { Text("meaning.order") }
                 }
             } else {
-                Section("meaning.examples") {
+                PageSection("meaning.examples") {
                     ForEach(["meaning.example1", "meaning.example2", "meaning.example3", "meaning.example4"], id: \.self) { key in
                         Button { query = L10n.t(key); search() } label: { Text(LocalizedStringKey(key)) }
                     }
@@ -98,19 +98,19 @@ struct AskAyahView: View {
     @State private var loading = false
     @FocusState private var focused: Bool
 
-    private struct Body: Encodable, Sendable { let surah: Int; let ayah: Int; let question: String; let language: String }
+    private struct Inquiry: Encodable, Sendable { let surah: Int; let ayah: Int; let question: String; let language: String }
 
     var body: some View {
         List {
             if let a = model.content.quran?.ayah(surah: surah, number: ayah, style: model.quranTextStyle) {
-                Section {
+                PageSection {
                     Text(verbatim: "\(a.text) \(AyahRow.marker(a.number))").font(FontRegistry.quran(scale: 0.9)).lineSpacing(10)
                         .multilineTextAlignment(.trailing).frame(maxWidth: .infinity, alignment: .trailing)
                         .environment(\.layoutDirection, .rightToLeft)
                         .accessibilityLabel(Text(verbatim: a.spoken))
                 }
             }
-            Section {
+            PageSection {
                 TextField("ask.prompt", text: $question, axis: .vertical).focused($focused).lineLimit(1...5)
                 Button { ask() } label: { Label("ask.send", systemImage: "arrow.up.circle.fill") }
                     .disabled(loading || question.trimmingCharacters(in: .whitespaces).count < 3)
@@ -123,7 +123,7 @@ struct AskAyahView: View {
             if loading { HStack(spacing: 12) { ProgressView(); Text("ask.reading") }.accessibilityElement(children: .combine) }
             if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
             if let answer {
-                Section("ask.answer") {
+                PageSection("ask.answer") {
                     Text(answer.answered ? answer.answer : L10n.t("ask.notFound")).textSelection(.enabled)
                     ForEach(answer.quotes, id: \.self) { q in
                         VStack(alignment: .leading, spacing: 6) {
@@ -134,7 +134,7 @@ struct AskAyahView: View {
                     }
                 }
                 ForEach(answer.tafsirs) { t in
-                    Section {
+                    PageSection {
                         DisclosureGroup {
                             Text(verbatim: t.text).environment(\.layoutDirection, .rightToLeft)
                                 .frame(maxWidth: .infinity, alignment: .trailing).multilineTextAlignment(.trailing)
@@ -158,7 +158,7 @@ struct AskAyahView: View {
         error = nil
         Task {
             do {
-                let result = try await SmartAPI.post("v1/quran/ask", Body(surah: surah, ayah: ayah, question: String(q.prefix(400)), language: L10n.languageCode), as: AyahAnswer.self)
+                let result = try await SmartAPI.post("v1/quran/ask", Inquiry(surah: surah, ayah: ayah, question: String(q.prefix(400)), language: L10n.languageCode), as: AyahAnswer.self)
                 answer = result
                 AnalyticsService.shared.count("ask_ayah")
                 if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(result.answered ? result.answer : L10n.t("ask.notFound")) }

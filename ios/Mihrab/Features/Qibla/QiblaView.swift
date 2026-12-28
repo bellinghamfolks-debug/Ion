@@ -52,8 +52,8 @@ struct QiblaView: View {
             VStack(spacing: 22) {
                 if !heading.isAvailable {
                     MessageStateView(systemImage: "location.north.line.fill", title: "qibla.noCompass.title", message: "qibla.noCompass.body")
-                        .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-                        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
+                        .background(.white.opacity(0.06), in: TileShape(notch: 14))
+                        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
                     info(target: target, distance: distance)
                 } else {
                     let current = heading.heading ?? 0
@@ -117,8 +117,8 @@ struct QiblaView: View {
                         Text("qibla.tips").font(.footnote).foregroundStyle(MihrabPalette.ivory.opacity(0.7))
                     }
                     .padding()
-                    .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
+                    .background(.white.opacity(0.06), in: TileShape(notch: 14))
+                    .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
                 }
             }
             .padding()
@@ -144,8 +144,8 @@ struct QiblaView: View {
             }
         }
         .padding()
-        .background(.white.opacity(0.06), in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
+        .background(.white.opacity(0.06), in: TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.35), lineWidth: 0.75))
         .accessibilityElement(children: .combine)
     }
 
@@ -154,8 +154,8 @@ struct QiblaView: View {
             .font(.callout)
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(MihrabPalette.terracotta.opacity(0.25), in: RoundedRectangle(cornerRadius: 14))
-            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(MihrabPalette.terracotta.opacity(0.6), lineWidth: 0.75))
+            .background(MihrabPalette.terracotta.opacity(0.25), in: TileShape(notch: 10))
+            .overlay(TileShape(notch: 10).strokeBorder(MihrabPalette.terracotta.opacity(0.6), lineWidth: 0.75))
     }
 
     /// Signed shortest angle from `a` to `b`, in -180...180.

@@ -1,8 +1,8 @@
 import SwiftUI
 
-/// Mihrab's colour system, drawn from Islamic art and from the sky over the day:
-/// lapis and Iznik turquoise from tilework, gold leaf from illumination, parchment and
-/// ink from manuscripts, emerald and terracotta from architecture.
+/// Mihrab's colour system: the glazes of tilework (cobalt, turquoise, bole red, malachite,
+/// aubergine, saffron) set on plaster and paper, with ink for the words. Glazes are used in
+/// solid fields; saffron is kept for what is next and what is done.
 ///
 /// Every colour is defined once here and shared by the app, the widgets and the watch.
 public enum MihrabPalette {
@@ -23,14 +23,13 @@ public enum MihrabPalette {
     public static let ivory = Color(rgb: 0xFBF7EE)
 
     // Gold leaf: three tones so ornaments read as metal rather than flat yellow.
-    public static let goldLight = Color(rgb: 0xF1DCA6)
-    public static let gold = Color(rgb: 0xC9A45C)
-    public static let goldDeep = Color(rgb: 0x8E6B2E)
+    public static let goldLight = Color(rgb: 0xF6D28B)
+    public static let gold = Color(rgb: 0xDA9A33)
+    public static let goldDeep = Color(rgb: 0x9A6413)
 
     /// Gold leaf as a gradient, used for hairlines, ornaments and the compass.
     public static var goldLeaf: LinearGradient {
-        LinearGradient(colors: [goldLight, gold, goldDeep, gold, goldLight],
-                       startPoint: .topLeading, endPoint: .bottomTrailing)
+        LinearGradient(colors: [Color(rgb: 0xEFBC63), Color(rgb: 0xDD9E38)], startPoint: .top, endPoint: .bottom)
     }
 
     public static var goldLeafAngular: AngularGradient {
@@ -44,27 +43,30 @@ public enum MihrabPalette {
 
         public var tint: Color {
             switch self {
-            case .home: return MihrabPalette.gold
+            case .home: return MihrabPalette.redAdaptive
             case .prayer: return MihrabPalette.lapisAdaptive
             case .quran: return MihrabPalette.emeraldAdaptive
-            case .worship: return MihrabPalette.turquoise
-            case .more: return MihrabPalette.terracotta
+            case .worship: return MihrabPalette.turquoiseAdaptive
+            case .more: return MihrabPalette.aubergineAdaptive
             }
         }
     }
 
     /// Lapis is too dark on a dark background; these lighten in dark mode.
-    public static let lapisAdaptive = Color(light: 0x1C3478, dark: 0x8FA6E8)
-    public static let emeraldAdaptive = Color(light: 0x0E5A47, dark: 0x5FC5A2)
-    public static let goldAdaptive = Color(light: 0x8E6B2E, dark: 0xE2C27F)
+    public static let lapisAdaptive = Color(light: 0x1D4B8F, dark: 0x9DBEF0)
+    public static let emeraldAdaptive = Color(light: 0x23694F, dark: 0x84CDAE)
+    public static let goldAdaptive = Color(light: 0x85540A, dark: 0xEDBE6B)
+    public static let turquoiseAdaptive = Color(light: 0x17747C, dark: 0x7CD0D3)
+    public static let redAdaptive = Color(light: 0xB03A2A, dark: 0xF09A84)
+    public static let aubergineAdaptive = Color(light: 0x5B2B4C, dark: 0xD9A3CB)
 
-    /// App surfaces: warm ivory by day, deep ink-blue by night (never pure white or black).
-    public static let canvas = Color(light: 0xF7F2E7, dark: 0x0A0E1A)
-    public static let surface = Color(light: 0xFFFDF8, dark: 0x141A2B)
-    public static let surfaceRaised = Color(light: 0xFFFFFF, dark: 0x1B2236)
-    public static let hairline = Color(light: 0xD9C9A4, dark: 0x3A3220)
-    public static let textPrimary = Color(light: 0x1A1A22, dark: 0xF3EEE2)
-    public static let textSecondary = Color(light: 0x5F5A4E, dark: 0xB4AC98)
+    /// Plaster and paper by day, deep petrol by night (never pure white or black).
+    public static let canvas = Color(light: 0xEBEEE9, dark: 0x0D1B22)
+    public static let surface = Color(light: 0xF9FAF6, dark: 0x13262E)
+    public static let surfaceRaised = Color(light: 0xFFFFFF, dark: 0x1A323C)
+    public static let hairline = Color(light: 0xCFD6CF, dark: 0x2B4650)
+    public static let textPrimary = Color(light: 0x13222D, dark: 0xEDF2EE)
+    public static let textSecondary = Color(light: 0x4A5B65, dark: 0xA9BCC0)
 }
 
 public extension Color {
@@ -88,6 +90,49 @@ public extension Color {
                            blue: CGFloat(v & 0xFF) / 255, alpha: 1)
         })
         #endif
+    }
+}
+
+/// The glazes. Each fills whole tiles and headers; `text` is the same hue made legible for words
+/// on paper (4.5:1 or more on both appearances).
+public enum Pigment: Int, CaseIterable, Sendable {
+    case cobalt, turquoise, red, green, aubergine, saffron
+
+    public var fill: Color {
+        switch self {
+        case .cobalt: return Color(light: 0x1D4B8F, dark: 0x2A62B0)
+        case .turquoise: return Color(light: 0x17747C, dark: 0x1B7880)
+        case .red: return Color(light: 0xB03A2A, dark: 0xB4442E)
+        case .green: return Color(light: 0x23694F, dark: 0x2A785C)
+        case .aubergine: return Color(light: 0x5B2B4C, dark: 0x75406A)
+        case .saffron: return Color(light: 0xDA9A33, dark: 0xDA9A33)
+        }
+    }
+
+    /// What is drawn or written on the glaze.
+    public var onFill: Color { self == .saffron ? MihrabPalette.ink : .white }
+
+    public var text: Color {
+        switch self {
+        case .cobalt: return MihrabPalette.lapisAdaptive
+        case .turquoise: return MihrabPalette.turquoiseAdaptive
+        case .red: return MihrabPalette.redAdaptive
+        case .green: return MihrabPalette.emeraldAdaptive
+        case .aubergine: return MihrabPalette.aubergineAdaptive
+        case .saffron: return MihrabPalette.goldAdaptive
+        }
+    }
+}
+
+public extension MihrabPalette.Section {
+    var pigment: Pigment {
+        switch self {
+        case .home: return .red
+        case .prayer: return .cobalt
+        case .quran: return .green
+        case .worship: return .turquoise
+        case .more: return .aubergine
+        }
     }
 }
 

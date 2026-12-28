@@ -28,7 +28,7 @@ final class ContentRepositoryTests: XCTestCase {
 
     func testNotesAndPartsDecodeAndInstructionsStayOutOfTheText() {
         let repo = ContentRepository(bundle: Bundle(for: AppModel.self))
-        XCTAssertEqual(repo.adhkar.version, 3)
+        XCTAssertEqual(repo.adhkar.version, 4)
         let travel = repo.category("travel")
         let safar = travel?.items.first { $0.id == "t-safar" }
         XCTAssertNotNil(safar?.parts)

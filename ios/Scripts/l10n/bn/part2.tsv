@@ -91,7 +91,7 @@ settings.export	আমার তথ্য রপ্তানি
 settings.shareExport	রপ্তানি ফাইল শেয়ার
 settings.erase	আমার সব তথ্য মুছুন
 settings.erase.confirm	সব তথ্য মুছবেন?
-settings.erase.message	এই ডিভাইসে অ্যাপের সংরক্ষিত সবকিছু এবং সিঙ্ক চালু থাকলে তার কপিও মুছে যাবে। এটি ফেরানো যাবে না।
+settings.erase.message	এই ডিভাইসে অ্যাপের সংরক্ষিত সবকিছু, সিঙ্ক চালু থাকলে তার অনুলিপি এবং সার্ভারে এই ডিভাইস সম্পর্কিত তথ্য মুছে যাবে। এটি ফেরানো যাবে না।
 settings.erase.action	স্থায়ীভাবে মুছুন
 settings.notifications	বিজ্ঞপ্তি
 settings.prayerCalculation	নামাজের হিসাব

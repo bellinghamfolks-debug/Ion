@@ -35,8 +35,8 @@ struct SimpleHomeView: View {
                         }
                         .foregroundStyle(MihrabPalette.ivory)
                         .frame(maxWidth: .infinity).padding(24)
-                        .background(MihrabPalette.night, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
-                        .overlay(RoundedRectangle(cornerRadius: 28, style: .continuous).strokeBorder(MihrabPalette.goldLeaf, lineWidth: 2))
+                        .background(MihrabPalette.night, in: TileShape(notch: 14))
+                        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.goldLeaf, lineWidth: 2))
                     }
                     .buttonStyle(.plain)
                     .accessibilityElement(children: .combine)
@@ -74,8 +74,8 @@ struct SimpleHomeView: View {
                 Spacer(minLength: 0)
             }
             .padding(20).frame(minHeight: 88)
-            .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.55), lineWidth: 1.2))
+            .background(MihrabPalette.surface, in: TileShape(notch: 14))
+            .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.55), lineWidth: 1.2))
         }
         .buttonStyle(.plain)
     }
@@ -101,8 +101,8 @@ struct SimpleHomeView: View {
                     }
                     .foregroundStyle(MihrabPalette.textPrimary)
                     .padding(20).frame(minHeight: 88)
-                    .background(MihrabPalette.gold.opacity(done ? 0.22 : 0.08), in: RoundedRectangle(cornerRadius: 24, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).strokeBorder(MihrabPalette.goldAdaptive, lineWidth: 1.6))
+                    .background(MihrabPalette.gold.opacity(done ? 0.22 : 0.08), in: TileShape(notch: 14))
+                    .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.goldAdaptive, lineWidth: 1.6))
                 }
                 .buttonStyle(.plain)
             }

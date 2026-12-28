@@ -125,7 +125,6 @@ struct VoiceCommandView: View {
                         }
                         StarPolygon(points: 8, innerRatio: 0.84).fill(listener.isListening ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.surface))
                             .frame(width: 170, height: 170)
-                            .shadow(color: MihrabPalette.gold.opacity(0.35), radius: 18, y: 6)
                         Image(systemName: listener.isListening ? "waveform" : "mic.fill").font(.system(size: 54, weight: .medium))
                             .foregroundStyle(listener.isListening ? MihrabPalette.ink : MihrabPalette.goldAdaptive)
                     }

@@ -19,7 +19,7 @@ enum SmartAPI {
         }
     }
 
-    static func message(for error: Error, otherwise key: String) -> String {
+    @MainActor static func message(for error: Error, otherwise key: String) -> String {
         if case .badStatus(429)? = error as? APIError { return L10n.t("smart.limit") }
         return Connectivity.message(for: error, otherwise: key)
     }

@@ -56,21 +56,21 @@ struct RecitationCheckView: View {
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 Text(L10n.t("recite.passage", name, from, to)).font(Theme.headline)
                 if !listener.isListening {
                     Stepper(value: $from, in: 1...to) { Text(L10n.t("recite.fromAyah", from)) }
                     Stepper(value: $to, in: from...min(ayahCount, from + 49)) { Text(L10n.t("recite.toAyah", to)) }
                 }
-                Toggle("recite.hide", isOn: $hidden)
+                Toggle("recite.hide", systemImage: "eye.slash", isOn: $hidden)
             }
-            Section {
+            PageSection {
                 words
                 if !passage.words.isEmpty, result.reached > 0 {
                     GoldProgressBar(value: Double(result.reached) / Double(passage.words.count), height: 6).accessibilityHidden(true)
                 }
             }
-            Section {
+            PageSection {
                 Button { listener.isListening ? finish() : begin() } label: {
                     Label(listener.isListening ? "recite.stop" : finished ? "recite.again" : "recite.start",
                           systemImage: listener.isListening ? "stop.circle.fill" : "mic.circle.fill")
@@ -130,7 +130,7 @@ struct RecitationCheckView: View {
     @ViewBuilder
     private var summary: some View {
         let review = result.reviewIndices
-        Section("recite.result") {
+        PageSection("recite.result") {
             Text(resultText).font(.body.weight(.medium))
             ForEach(review.prefix(12), id: \.self) { i in
                 if let w = passage.words[safe: i] {
@@ -143,7 +143,7 @@ struct RecitationCheckView: View {
             }
             if !review.isEmpty { Text("recite.maybeMisheard").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
         }
-        Section("hifz.title") {
+        PageSection("hifz.title") {
             if let item = current {
                 Text(L10n.t("hifz.nextReview", nextReview(item)))
             } else {
@@ -237,9 +237,9 @@ struct HifzView: View {
                 MessageStateView(systemImage: "book.closed", title: "hifz.emptyTitle", message: "hifz.emptyBody", actionTitle: "hifz.addPassage") { adding = true }
                     .listRowBackground(Color.clear)
             }
-            if !due.isEmpty { Section(L10n.t("hifz.due", due.count)) { ForEach(due) { row($0) }.onDelete { delete(due, $0) } } }
-            if !later.isEmpty { Section("hifz.later") { ForEach(later) { row($0) }.onDelete { delete(later, $0) } } }
-            if !items.isEmpty { Section { Text("hifz.how").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) } }
+            if !due.isEmpty { PageSection(L10n.t("hifz.due", due.count)) { ForEach(due) { row($0) }.onDelete { delete(due, $0) } } }
+            if !later.isEmpty { PageSection("hifz.later") { ForEach(later) { row($0) }.onDelete { delete(later, $0) } } }
+            if !items.isEmpty { PageSection { Text("hifz.how").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) } }
         }
         .mihrabScreen(.quran)
         .navigationTitle("hifz.title")
@@ -304,7 +304,7 @@ private struct NewHifzSheet: View {
 
     var body: some View {
         NavigationStack {
-            Form {
+            List {
                 Picker("quran.surahs", selection: $surah) {
                     ForEach(model.content.quran?.surahs ?? []) { Text(verbatim: "\($0.id). \($0.localizedName)").tag($0.id) }
                 }

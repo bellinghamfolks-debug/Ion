@@ -18,7 +18,7 @@ struct LaunchSequence: View {
     var body: some View {
         ZStack {
             SkyCanvas(sky: SkyModel.representative(.isha), showsSkyline: false)
-                .overlay(GeometricPattern(cell: 52, lineWidth: 0.6, color: MihrabPalette.gold, opacity: 0.08))
+                
                 .ignoresSafeArea()
 
             ZStack {
@@ -54,7 +54,7 @@ struct LaunchSequence: View {
             .opacity(opening ? 0 : 1)
 
             Text("app.name")
-                .font(FontRegistry.calligraphy(size: 30))
+                .font(Theme.display(38, weight: .bold))
                 .foregroundStyle(MihrabPalette.goldLight)
                 .offset(y: 190)
                 .opacity(crescent && !opening ? 1 : 0)

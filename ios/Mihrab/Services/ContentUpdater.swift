@@ -22,29 +22,37 @@ final class ContentUpdater {
     }
 
     /// Opens the installed database, copying the bundled one on first launch.
+    /// Copying, opening and checking read the whole file, so none of it runs on the main thread:
+    /// after days without use the first read can take seconds.
     func prepare() async {
         state = .installing
-        let target = QuranStore.installedURL
-        let fm = FileManager.default
-        if let bundled = Bundle.main.url(forResource: "quran", withExtension: "sqlite") {
-            let bundledVersion = (try? QuranStore(url: bundled))?.metadata("content_version").flatMap(Int.init) ?? 0
-            let installedVersion = installedVersions["quran.sqlite"] ?? -1
-            if !fm.fileExists(atPath: target.path) || bundledVersion > installedVersion {
-                try? fm.removeItem(at: target)
-                do {
-                    try fm.copyItem(at: bundled, to: target)
-                    installedVersions["quran.sqlite"] = bundledVersion
-                } catch { log.error("copy failed: \(error.localizedDescription)") }
-            }
+        let installedVersion = installedVersions["quran.sqlite"] ?? -1
+        let bundled = Bundle.main.url(forResource: "quran", withExtension: "sqlite")
+        let copied = await Task.detached(priority: .userInitiated) { () -> Result<Int, Error>? in
+            guard let bundled else { return nil }
+            let target = QuranStore.installedURL, fm = FileManager.default
+            let version = (try? QuranStore(url: bundled))?.metadata("content_version").flatMap(Int.init) ?? 0
+            guard !fm.fileExists(atPath: target.path) || version > installedVersion else { return nil }
+            try? fm.removeItem(at: target)
+            return Result { try fm.copyItem(at: bundled, to: target); return version }
+        }.value
+        switch copied {
+        case .success(let version)?: installedVersions["quran.sqlite"] = version
+        case .failure(let error)?: log.error("copy failed: \(error.localizedDescription)")
+        case nil: break
         }
-        openInstalled()
+        await openInstalled()
         if quran == nil { await checkForUpdates() }
     }
 
-    private func openInstalled() {
-        guard FileManager.default.fileExists(atPath: QuranStore.installedURL.path),
-              let store = try? QuranStore(url: QuranStore.installedURL),
-              (try? store.verify()) == true else {
+    private func openInstalled() async {
+        let store = await Task.detached(priority: .userInitiated) { () -> QuranStore? in
+            guard FileManager.default.fileExists(atPath: QuranStore.installedURL.path),
+                  let store = try? QuranStore(url: QuranStore.installedURL),
+                  (try? store.verify()) == true else { return nil }
+            return store
+        }.value
+        guard let store else {
             DiagnosticLog.shared.record("content", "Quran database missing or failed verification")
             quran = nil
             state = .missingContent
@@ -66,10 +74,10 @@ final class ContentUpdater {
             for item in manifest.items where item.version > (installedVersions[item.key] ?? -1) {
                 try await install(item, api: api)
             }
-            if quran == nil { openInstalled() }
+            if quran == nil { await openInstalled() }
         } catch APIError.badStatus(404) {
             // No signed content update is published: the verified mushaf in the app stays in use.
-            if quran == nil { openInstalled() }
+            if quran == nil { await openInstalled() }
         } catch {
             log.error("update failed: \(String(describing: error))")
             DiagnosticLog.shared.record("content", "update failed: \(String(describing: error))")
@@ -98,7 +106,7 @@ final class ContentUpdater {
         try? fm.removeItem(at: destination)
         try fm.moveItem(at: temp, to: destination)
         installedVersions[item.key] = item.version
-        if item.kind == "database" { openInstalled() }
+        if item.kind == "database" { await openInstalled() }
         if item.kind == "json" { ContentRepository.shared.reload() }
         if item.kind == "sound" {
             AdhanLibrary.shared.registerDownloaded(key: item.key, title: item.title, license: item.license)

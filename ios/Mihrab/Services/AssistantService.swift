@@ -217,7 +217,8 @@ final class AssistantService {
         return (s, a, range.count > 1 ? range[1] : a)
     }
 
-    /// A reference whose verse does not start with the words the answer gave is a wrong number.
+    /// A reference whose verse does not hold the words the answer gave is a wrong number. They are
+    /// usually its first words; words from inside it count when three in a row match.
     nonisolated static func openingMatches(_ opening: String?, ref: (surah: Int, from: Int, to: Int), quran: QuranStore) -> Bool {
         guard let opening, !opening.isEmpty else { return true }
         guard let ayah = quran.ayah(surah: ref.surah, number: ref.from, style: .simple) else { return false }
@@ -226,7 +227,14 @@ final class AssistantService {
         let verse = ArabicNormalizer.normalize(ayah.text).split(separator: " ")
         // Uthmani spelling differs slightly from common spelling, so most (not all) words must match in order.
         let matched = zip(words, verse).filter { close(String($0), String($1)) }.count
-        return matched >= max(1, words.count - 1)
+        if matched >= max(1, words.count - 1) { return true }
+        guard words.count == 3, ref.to >= ref.from, ref.to - ref.from < 40 else { return false }
+        return (ref.from...ref.to).contains { n in
+            guard let text = quran.ayah(surah: ref.surah, number: n, style: .simple)?.text else { return false }
+            let verse = ArabicNormalizer.normalize(text).split(separator: " ")
+            guard verse.count >= 3 else { return false }
+            return (0...(verse.count - 3)).contains { i in zip(words, verse[i...]).allSatisfy { close(String($0), String($1)) } }
+        }
     }
 
     private nonisolated static func close(_ a: String, _ b: String) -> Bool {

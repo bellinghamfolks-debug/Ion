@@ -15,9 +15,13 @@ public struct SkyCanvas: View {
         self.sky = sky; self.showsSkyline = showsSkyline; self.showsBodies = showsBodies; self.twinkle = twinkle
     }
 
+    @Environment(\.layoutDirection) private var layoutDirection
+
     public var body: some View {
+        // The moon stands on the side away from where the words begin.
+        let moonX: CGFloat = layoutDirection == .rightToLeft ? 0.2 : 0.8
         Canvas { ctx, size in
-            SkyPainter.paint(&ctx, size: size, sky: sky, skyline: showsSkyline, bodies: showsBodies, twinkle: twinkle)
+            SkyPainter.paint(&ctx, size: size, sky: sky, skyline: showsSkyline, bodies: showsBodies, twinkle: twinkle, moonX: moonX)
         }
         .accessibilityHidden(true)
     }
@@ -31,7 +35,7 @@ public enum SkyPainter {
         return CGPoint(x: x, y: y)
     }
 
-    public static func paint(_ ctx: inout GraphicsContext, size: CGSize, sky: SkyState, skyline: Bool, bodies: Bool, twinkle: Double) {
+    public static func paint(_ ctx: inout GraphicsContext, size: CGSize, sky: SkyState, skyline: Bool, bodies: Bool, twinkle: Double, moonX: CGFloat = 0.78) {
         let rect = CGRect(origin: .zero, size: size)
         let horizonY = size.height * (skyline ? 0.8 : 0.95)
 
@@ -85,7 +89,7 @@ public enum SkyPainter {
                               with: .radialGradient(Gradient(colors: [.white, sky.glow.color]), center: sun, startRadius: 0, endRadius: d / 2))
                 }
             } else if sky.moonVisible {
-                let m = CGPoint(x: size.width * 0.78, y: horizonY * 0.28)
+                let m = CGPoint(x: size.width * moonX, y: horizonY * 0.28)
                 let d = max(14, size.width * 0.07)
                 let glowR = d * 3.2
                 ctx.fill(Path(ellipseIn: CGRect(x: m.x - glowR, y: m.y - glowR, width: glowR * 2, height: glowR * 2)),

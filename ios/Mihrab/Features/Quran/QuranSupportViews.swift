@@ -10,9 +10,9 @@ struct QuranSettingsView: View {
 
     var body: some View {
         @Bindable var model = model
-        Form {
-            Section {
-                Picker("quran.script", selection: $model.quranTextStyle) {
+        List {
+            PageSection {
+                Picker("quran.script", systemImage: "textformat", selection: $model.quranTextStyle) {
                     Text("quran.script.simple").tag(QuranTextStyle.simple)
                     Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                 }
@@ -25,7 +25,7 @@ struct QuranSettingsView: View {
                         .accessibilityHidden(true)
                 }
             } header: { Text("quran.text") } footer: { Text("quran.script.footer") }
-            Section("reader.theme") {
+            PageSection("reader.theme") {
                 HStack(spacing: 12) {
                     ForEach(QuranTheme.allCases) { t in
                         let selected = (QuranTheme(rawValue: themeRaw) ?? (model.quranNightMode ? .night : .ivory)) == t
@@ -40,8 +40,8 @@ struct QuranSettingsView: View {
                                     Text(verbatim: "ٱلْحَمْدُ لِلَّهِ").font(FontRegistry.quran(scale: 0.55)).foregroundStyle(t.ink)
                                 }
                                 .frame(height: 64)
-                                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
-                                .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous)
+                                .clipShape(TileShape(notch: 7))
+                                .overlay(TileShape(notch: 7)
                                     .strokeBorder(selected ? MihrabPalette.gold : MihrabPalette.hairline, lineWidth: selected ? 2 : 0.75))
                                 Text(t.titleKey).font(.caption)
                             }
@@ -52,21 +52,21 @@ struct QuranSettingsView: View {
                 }
                 .padding(.vertical, 4)
             }
-            Section("quran.translationUnderAyah") {
+            PageSection("quran.translationUnderAyah") {
                 let installed = model.translations?.installed() ?? []
-                Picker("quran.translation", selection: $model.translationKey) {
+                Picker("quran.translation", systemImage: "globe", selection: $model.translationKey) {
                     Text("common.none").tag(String?.none)
                     ForEach(installed) { Text($0.title ?? $0.key).tag(String?.some($0.key)) }
                 }
                 NavigationLink(value: Route.translations) { Text("quran.translations") }
             }
-            Section("quran.recitation") {
-                Picker("quran.reciter", selection: $model.reciterID) {
+            PageSection("quran.recitation") {
+                Picker("quran.reciter", systemImage: "person.wave.2", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { Text($0.localizedName).tag($0.id) }
                 }
                 NavigationLink(value: Route.reciterDownloads) { Text("quran.downloads") }
             }
-            Section("quran.dailyGoal") {
+            PageSection("quran.dailyGoal") {
                 Stepper(value: $model.dailyQuranGoalPages, in: 0...60) {
                     Text(model.dailyQuranGoalPages == 0 ? L10n.t("common.off") : L10n.t("quran.pagesPerDay", model.dailyQuranGoalPages))
                 }
@@ -94,7 +94,7 @@ struct TranslationsView: View {
     var body: some View {
         List {
             if !installed.isEmpty {
-                Section("quran.installed") {
+                PageSection("quran.installed") {
                     ForEach(installed) { info in
                         HStack {
                             Text(info.title ?? info.key)
@@ -114,8 +114,8 @@ struct TranslationsView: View {
                     }
                 }
             }
-            Section {
-                Picker("quran.language", selection: $language) {
+            PageSection {
+                Picker("quran.language", systemImage: "globe", selection: $language) {
                     ForEach(languages, id: \.self) { code in
                         Text(verbatim: TimeText.locale(for: model.settings).localizedString(forLanguageCode: code) ?? code).tag(code)
                     }
@@ -188,8 +188,8 @@ struct ReciterDownloadsView: View {
     var body: some View {
         @Bindable var model = model
         List {
-            Section {
-                Picker("quran.reciter", selection: $model.reciterID) {
+            PageSection {
+                Picker("quran.reciter", systemImage: "person.wave.2", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { r in
                         Text(r.localizedName).tag(r.id)
                     }
@@ -197,7 +197,7 @@ struct ReciterDownloadsView: View {
                 LabeledContent("quran.storageUsed", value: ByteCountFormatter.string(fromByteCount: used, countStyle: .file))
             }
             if let reciter = model.reciter, let store = model.content.quran {
-                Section("quran.surahs") {
+                PageSection("quran.surahs") {
                     ForEach(store.surahs) { surah in
                         let key = DownloadService.key(reciter, surah.id)
                         HStack {
@@ -220,11 +220,11 @@ struct ReciterDownloadsView: View {
                     }
                 }
                 if let failure = model.downloads.lastFailure {
-                    Section {
+                    PageSection {
                         Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.terracotta)
                     }
                 }
-                Section {
+                PageSection {
                     Button("quran.deleteReciterDownloads", role: .destructive) {
                         model.downloads.delete(reciter); used = model.downloads.usedBytes()
                     }
@@ -255,7 +255,7 @@ struct KhatmaView: View {
                     .listRowBackground(Color.clear)
             }
             ForEach(plans) { plan in
-                Section { KhatmaRow(plan: plan) }
+                PageSection { KhatmaRow(plan: plan) }
             }
             .onDelete { idx in idx.map { plans[$0] }.forEach(context.delete) }
         }
@@ -382,18 +382,18 @@ struct NewKhatmaSheet: View {
 
     var body: some View {
         NavigationStack {
-            Form {
+            List {
                 TextField("khatma.name", text: $title)
                 Stepper(value: $days, in: 3...365) { Text(L10n.t("khatma.days", days)) }
                 Stepper(value: $startPage, in: 1...604) { Text(L10n.t("khatma.startPage", startPage)) }
-                Toggle("khatma.ramadanPlan", isOn: $ramadan)
+                Toggle("khatma.ramadanPlan", systemImage: "moon.stars", isOn: $ramadan)
                     .onChange(of: ramadan) { _, on in
                         guard on else { return }
                         let h = model.hijriToday
                         let length = model.settings.hijriCalendar.daysInMonth(year: h.month > 9 ? h.year + 1 : h.year, month: 9)
                         days = h.isRamadan ? max(3, length - h.day + 1) : length
                     }
-                Section {
+                PageSection {
                     let perDay = Int((Double(604 - startPage + 1) / Double(days)).rounded(.up))
                     Text(L10n.t("khatma.preview", perDay))
                     Text(L10n.t("khatma.preview.prayers", Int((Double(perDay) / 5).rounded(.up)))).foregroundStyle(.secondary)

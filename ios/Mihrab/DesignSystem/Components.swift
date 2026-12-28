@@ -65,101 +65,80 @@ extension MihrabGlyph {
 
 // MARK: - Surfaces
 
-/// The app background: warm ivory by day, ink-blue by night, with a faint girih in the section's colour.
+/// The ground of every screen: plain plaster, so the tiles and the words stand out.
 struct OrnateBackground: View {
     var section: MihrabPalette.Section = .home
-    @Environment(\.colorScheme) private var scheme
-    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
+    var body: some View { MihrabPalette.canvas.ignoresSafeArea().accessibilityHidden(true) }
+}
 
-    var body: some View {
-        ZStack {
-            MihrabPalette.canvas
-            if !reduceTransparency {
-                LinearGradient(colors: [section.tint.opacity(scheme == .dark ? 0.16 : 0.08), .clear],
-                               startPoint: .top, endPoint: .center)
-                GeometricPattern(cell: 56, lineWidth: 0.6, color: section.tint, opacity: scheme == .dark ? 0.07 : 0.06)
-                    .mask(LinearGradient(colors: [.black, .black.opacity(0.2), .clear], startPoint: .top, endPoint: .bottom))
-            }
-        }
-        .ignoresSafeArea()
-        .accessibilityHidden(true)
+/// Everything a screen in the app shares: the tiled frieze in the section's glaze behind its title,
+/// paper rows that run across the page, and room at the sides on a wide screen.
+private struct MihrabScreen: ViewModifier {
+    let section: MihrabPalette.Section
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    func body(content: Content) -> some View {
+        content
+            .listStyle(.grouped)
+            .contentMargins(.horizontal, sizeClass == .regular ? 72 : 0, for: .scrollContent)
+            .scrollContentBackground(.hidden)
+            .background(OrnateBackground(section: section))
+            .environment(\.screenPigment, section.pigment)
+            .tint(section.tint)
+            .screenFrieze(section.pigment)
     }
 }
 
 extension View {
-    /// A screen in a tab: Mihrab's background behind lists and scroll views, and the tab's tint.
-    func mihrabScreen(_ section: MihrabPalette.Section) -> some View {
-        self
-            .scrollContentBackground(.hidden)
-            .background(OrnateBackground(section: section))
-            .tint(section == .home ? Theme.accent : section.tint)
-            .toolbarBackground(MihrabPalette.canvas.opacity(0.92), for: .navigationBar)
-    }
+    func mihrabScreen(_ section: MihrabPalette.Section) -> some View { modifier(MihrabScreen(section: section)) }
 
-    /// A list row drawn as a raised parchment tile.
+    /// A list row on paper.
     func mihrabRow() -> some View {
-        listRowBackground(
-            RoundedRectangle(cornerRadius: 0)
-                .fill(MihrabPalette.surface)
-                .overlay(alignment: .bottom) { Rectangle().fill(MihrabPalette.hairline.opacity(0.5)).frame(height: 0.5) }
-        )
+        listRowBackground(MihrabPalette.surface).listRowSeparatorTint(MihrabPalette.hairline)
     }
 }
 
-/// A raised card with a gold hairline and a small corner ornament.
+/// A leaf of paper with star-cut corners and a ruled border inside its edge, as pages are ruled.
 struct Card<Content: View>: View {
-    var padding: CGFloat = Theme.spacing
+    var padding: CGFloat = 20
     var ornament = true
     @ViewBuilder var content: Content
 
     @Environment(\.colorSchemeContrast) private var contrast
+    @Environment(\.screenPigment) private var pigment
 
     var body: some View {
         content
             .padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background {
-                RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
-                    .fill(MihrabPalette.surface)
-                    .shadow(color: .black.opacity(0.06), radius: 14, y: 6)
-            }
+            .background { TileShape(notch: 14).fill(MihrabPalette.surface) }
             .overlay {
-                RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
-                    .strokeBorder(contrast == .increased ? MihrabPalette.goldAdaptive : MihrabPalette.hairline,
-                                  lineWidth: contrast == .increased ? 1.2 : 0.75)
-            }
-            .overlay(alignment: .topTrailing) {
-                if ornament {
-                    RubElHizb()
-                        .stroke(MihrabPalette.gold.opacity(0.35), lineWidth: 0.8)
-                        .frame(width: 18, height: 18)
-                        .padding(10)
-                        .accessibilityHidden(true)
+                if ornament || contrast == .increased {
+                    TileShape(notch: 14).inset(by: 5)
+                        .stroke(pigment.text.opacity(contrast == .increased ? 1 : 0.35), lineWidth: contrast == .increased ? 1.6 : 1)
+                        .allowsHitTesting(false).accessibilityHidden(true)
                 }
             }
     }
 }
 
-/// Section heading: a glyph in a small gold medallion, serif title and a fading gold rule.
+/// A heading in Kufi over a double rule.
 struct SectionTitle: View {
     let key: LocalizedStringKey
     var systemImage: String?
+    @Environment(\.screenPigment) private var pigment
 
     var body: some View {
-        HStack(spacing: 10) {
-            if let systemImage {
-                ZStack {
-                    StarPolygon(points: 8, innerRatio: 0.8).fill(Theme.accent.opacity(0.12))
-                    IconImage(systemName: systemImage, size: 16).foregroundStyle(Theme.accent)
-                }
-                .frame(width: 30, height: 30)
+        VStack(alignment: .leading, spacing: 7) {
+            Text(key).font(Theme.title).foregroundStyle(MihrabPalette.textPrimary).fixedSize(horizontal: false, vertical: true)
+            VStack(spacing: 2.5) {
+                Rectangle().frame(height: 2)
+                Rectangle().frame(height: 0.8)
             }
-            Text(key).font(Theme.headline).foregroundStyle(MihrabPalette.textPrimary)
-            LinearGradient(colors: [MihrabPalette.gold.opacity(0.5), .clear], startPoint: .leading, endPoint: .trailing)
-                .frame(height: 0.75)
-                .flipsForRightToLeftLayoutDirection(true)
-                .accessibilityHidden(true)
+            .foregroundStyle(pigment.text)
+            .accessibilityHidden(true)
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isHeader)
     }
@@ -293,15 +272,13 @@ struct ProgressRing: View {
 struct GoldProgressBar: View {
     let value: Double
     var height: CGFloat = 6
-    var tint: Color = Theme.accent
+    var tint: Color = Pigment.saffron.fill
 
     var body: some View {
         GeometryReader { geo in
             ZStack(alignment: .leading) {
-                Capsule().fill(tint.opacity(0.15))
-                Capsule()
-                    .fill(LinearGradient(colors: [tint.opacity(0.8), MihrabPalette.goldLight], startPoint: .leading, endPoint: .trailing))
-                    .frame(width: max(height, geo.size.width * min(1, max(0, value))))
+                Rectangle().fill(MihrabPalette.textPrimary.opacity(0.13))
+                Rectangle().fill(tint).frame(width: value <= 0 ? 0 : max(height, geo.size.width * min(1, max(0, value))))
             }
         }
         .frame(height: height)
@@ -383,68 +360,61 @@ struct CountdownText: View {
 
 // MARK: - Buttons
 
-/// The primary action: gold leaf capsule with engraved text and a soft press.
+/// The primary action: a saffron lintel with ink lettering.
 struct GoldButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var isEnabled
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.headline)
+            .labelStyle(.titleAndIcon)
+            .font(Theme.headline)
             .foregroundStyle(MihrabPalette.ink)
-            .padding(.horizontal, 22).padding(.vertical, 12)
-            .background {
-                Capsule().fill(MihrabPalette.goldLeaf)
-                    .overlay(Capsule().strokeBorder(MihrabPalette.goldLight.opacity(0.9), lineWidth: 0.8))
-                    .shadow(color: MihrabPalette.goldDeep.opacity(configuration.isPressed ? 0.1 : 0.35), radius: configuration.isPressed ? 2 : 8, y: 3)
-            }
-            .scaleEffect(configuration.isPressed ? 0.97 : 1)
+            .padding(.horizontal, 24).padding(.vertical, 12)
+            .frame(minHeight: 48)
+            .background { LintelShape().fill(Pigment.saffron.fill) }
+            .overlay { LintelShape().inset(by: 3.5).stroke(MihrabPalette.ink.opacity(0.35), lineWidth: 0.9) }
+            .brightness(configuration.isPressed ? -0.08 : 0)
             .opacity(isEnabled ? 1 : 0.45)
-            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
+            .contentShape(LintelShape())
     }
 }
 
-/// Secondary action: a tinted capsule.
+/// The secondary action: the same lintel, drawn in outline.
 struct PillButtonStyle: ButtonStyle {
+    @Environment(\.isEnabled) private var isEnabled
+
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
+            .labelStyle(.titleAndIcon)
             .font(.subheadline.weight(.semibold))
-            .padding(.horizontal, 14).padding(.vertical, 8)
-            .background(Theme.accent.opacity(configuration.isPressed ? 0.24 : 0.12), in: Capsule())
-            .overlay(Capsule().strokeBorder(Theme.accent.opacity(0.3), lineWidth: 0.6))
-            .foregroundStyle(Theme.accent)
-            .scaleEffect(configuration.isPressed ? 0.97 : 1)
-            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
+            .padding(.horizontal, 16).padding(.vertical, 9)
+            .frame(minHeight: 44)
+            .foregroundStyle(.tint)
+            .background { LintelShape().fill(.tint.opacity(configuration.isPressed ? 0.22 : 0.08)) }
+            .overlay { LintelShape().strokeBorder(.tint, lineWidth: 1.3) }
+            .opacity(isEnabled ? 1 : 0.45)
+            .contentShape(LintelShape())
     }
 }
 
-/// A tile for quick actions: medallion glyph above a label, pressing in like a stamp.
+/// A paper tile that is itself a button.
 struct TileButtonStyle: ButtonStyle {
+    @Environment(\.screenPigment) private var pigment
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .frame(maxWidth: .infinity, minHeight: 86)
-            .background(MihrabPalette.surface, in: RoundedRectangle(cornerRadius: Theme.cornerSmall, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: Theme.cornerSmall, style: .continuous).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))
-            .scaleEffect(configuration.isPressed ? 0.95 : 1)
-            .brightness(configuration.isPressed ? -0.03 : 0)
-            .animation(.spring(response: 0.25, dampingFraction: 0.65), value: configuration.isPressed)
+            .background { TileShape(notch: 13).fill(configuration.isPressed ? pigment.text.opacity(0.14) : MihrabPalette.surface) }
+            .overlay { TileShape(notch: 13).inset(by: 4).stroke(pigment.text.opacity(0.4), lineWidth: 1) }
+            .contentShape(Rectangle())
     }
 }
 
-/// A glyph in a gold-edged medallion, used in tiles and list rows.
+/// A glazed tile with a glyph (kept under its old name where a screen sets its own size).
 struct Medallion: View {
     let systemName: String
-    var tint: Color = Theme.accent
+    var tint: Color?
     var size: CGFloat = 40
-
-    var body: some View {
-        ZStack {
-            StarPolygon(points: 8, innerRatio: 0.86).fill(tint.opacity(0.12))
-            StarPolygon(points: 8, innerRatio: 0.86).stroke(tint.opacity(0.45), lineWidth: 0.8)
-            IconImage(systemName: systemName, size: size * 0.5).foregroundStyle(tint)
-        }
-        .frame(width: size, height: size)
-        .accessibilityHidden(true)
-    }
+    var body: some View { TileIcon(systemName: systemName, size: size) }
 }
 
 /// A navigation row: medallion, title, optional subtitle.
@@ -452,11 +422,11 @@ struct MihrabRowLabel: View {
     let title: String
     var subtitle: String?
     let systemImage: String
-    var tint: Color = Theme.accent
+    var tint: Color?
 
     var body: some View {
         HStack(spacing: 14) {
-            Medallion(systemName: systemImage, tint: tint, size: 36)
+            TileIcon(systemName: systemImage, size: 38)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.body.weight(.medium)).foregroundStyle(MihrabPalette.textPrimary)
                 if let subtitle { Text(subtitle).font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
@@ -493,8 +463,8 @@ struct MihrabListLabel: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            Medallion(systemName: systemImage, size: 32)
-            Text(key).foregroundStyle(MihrabPalette.textPrimary)
+            TileIcon(systemName: systemImage, size: 36)
+            Text(key).font(.body.weight(.medium)).foregroundStyle(MihrabPalette.textPrimary)
         }
         .padding(.vertical, 2)
         .accessibilityElement(children: .combine)

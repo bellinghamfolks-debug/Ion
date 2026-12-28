@@ -7,23 +7,7 @@ struct MoreView: View {
 
     var body: some View {
         List {
-            Section {
-                HStack(spacing: 16) {
-                    ZStack {
-                        MihrabArch().fill(LinearGradient(colors: [Color(rgb: 0x14235C), MihrabPalette.night], startPoint: .top, endPoint: .bottom))
-                        MihrabArch().stroke(MihrabPalette.goldLeaf, lineWidth: 1.6)
-                        StarPolygon(points: 8, innerRatio: 0.765).fill(MihrabPalette.goldLeaf).frame(width: 20, height: 20).offset(y: 8)
-                    }
-                    .frame(width: 50, height: 66)
-                    VStack(alignment: .leading, spacing: 3) {
-                        Text("app.name").font(FontRegistry.calligraphy(size: 28)).foregroundStyle(MihrabPalette.goldAdaptive)
-                        Text("more.tagline").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
-                    }
-                }
-                .padding(.vertical, 6)
-                .accessibilityElement(children: .combine)
-            }
-            Section {
+            PageSection("more.band.tools") {
                 NavigationLink(value: Route.qibla) { MihrabListLabel("qibla.title", systemImage: "location.north.line") }
                 NavigationLink(value: Route.hijriCalendar) { MihrabListLabel("calendar.title", systemImage: "calendar") }
                     .accessibilityIdentifier("more.calendar") // l10n-ignore (UI test identifier)
@@ -38,21 +22,21 @@ struct MoreView: View {
                         .accessibilityIdentifier("more.assistant") // l10n-ignore (UI test identifier)
                 }
             }
-            Section {
+            PageSection("more.band.new") {
                 NavigationLink(value: Route.voiceCommands) { MihrabListLabel("voice.title", systemImage: "mic") }
                 NavigationLink(value: Route.hadithCheck) { MihrabListLabel("hadithCheck.title", systemImage: "checkmark.seal") }
                 NavigationLink(value: Route.groups) { MihrabListLabel("groups.title", systemImage: "person.3") }
                 NavigationLink(value: Route.kids) { MihrabListLabel("kids.title", systemImage: "star") }
                     .accessibilityIdentifier("more.kids") // l10n-ignore (UI test identifier)
             }
-            Section {
+            PageSection("settings.title") {
                 NavigationLink(value: Route.settings) { MihrabListLabel("settings.title", systemImage: "gearshape") }
                     .accessibilityIdentifier("more.settings") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.notificationSettings) { MihrabListLabel("settings.notifications", systemImage: "bell") }
                     .accessibilityIdentifier("more.notifications") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.prayerSettings) { MihrabListLabel("settings.prayerCalculation", systemImage: "slider.horizontal.3") }
             }
-            Section {
+            PageSection("more.band.about") {
                 NavigationLink(value: Route.announcements) {
                     MihrabListLabel("announcements.title", systemImage: "megaphone")
                         .badge(model.remote.announcements.count)
@@ -63,7 +47,7 @@ struct MoreView: View {
                 NavigationLink(value: Route.diagnostics) { MihrabListLabel("diag.title", systemImage: "checklist") }
                 NavigationLink(value: Route.help) { MihrabListLabel("help.title", systemImage: "questionmark.circle") }
             }
-            Section {
+            PageSection {
                 NavigationLink(value: Route.about) { MihrabListLabel("about.title", systemImage: "info.circle") }
                     .accessibilityIdentifier("more.about") // l10n-ignore (UI test identifier)
                 ContactDeveloperButton()
@@ -99,9 +83,9 @@ struct SettingsView: View {
 
     var body: some View {
         @Bindable var model = model
-        Form {
-            Section("settings.general") {
-                Picker("settings.language", selection: $model.language) {
+        List {
+            PageSection("settings.general") {
+                Picker("settings.language", systemImage: "globe", selection: $model.language) {
                     Text("settings.language.system").tag(AppLanguage.system)
                     ForEach(AppLanguage.allCases.filter { $0 != .system }) { lang in
                         Text(verbatim: lang.endonym).tag(lang)
@@ -109,56 +93,56 @@ struct SettingsView: View {
                 }
                 .onChange(of: model.language) { _, _ in restartNotice = true }
                 if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(.secondary) }
-                Picker("settings.theme", selection: $model.theme) {
+                Picker("settings.theme", systemImage: "circle.lefthalf.filled", selection: $model.theme) {
                     ForEach(ThemePreference.allCases) { Text(L10n.t("theme.\($0.rawValue)")).tag($0) }
                 }
-                Picker("settings.numerals", selection: $model.settings.numerals) {
+                Picker("settings.numerals", systemImage: "textformat.123", selection: $model.settings.numerals) {
                     ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
-                Picker("settings.clock", selection: $model.settings.use24HourClock) {
+                Picker("settings.clock", systemImage: "clock", selection: $model.settings.use24HourClock) {
                     Text("settings.clock.system").tag(Bool?.none)
                     Text("settings.clock.12").tag(Bool?.some(false))
                     Text("settings.clock.24").tag(Bool?.some(true))
                 }
             }
-            Section("settings.location") {
-                LabeledContent("settings.currentLocation", value: model.settings.location?.name ?? L10n.t("common.notSet"))
-                Button { showPicker = true } label: { Text("settings.changeLocation") }
+            PageSection("settings.location") {
+                LabeledContent { Text(model.settings.location?.name ?? L10n.t("common.notSet")) } label: { Label("settings.currentLocation", systemImage: "mappin.and.ellipse") }
+                Button { showPicker = true } label: { Label("settings.changeLocation", systemImage: "map") }
                     .accessibilityIdentifier("settings.changeLocation") // l10n-ignore (UI test identifier)
-                Toggle("settings.travelMode", isOn: $model.settings.travelMode)
+                Toggle("settings.travelMode", systemImage: "location", isOn: $model.settings.travelMode)
                 Text("settings.travelMode.footer").font(.caption).foregroundStyle(.secondary)
             }
-            Section("settings.display") {
-                Toggle("settings.showImsak", isOn: $model.settings.showImsak)
-                Toggle("settings.showNight", isOn: $model.settings.showMidnightAndLastThird)
-                Toggle("settings.liveActivity", isOn: $model.liveActivityEnabled)
+            PageSection("settings.display") {
+                Toggle("settings.showImsak", systemImage: "moon.haze", isOn: $model.settings.showImsak)
+                Toggle("settings.showNight", systemImage: "moon.stars", isOn: $model.settings.showMidnightAndLastThird)
+                Toggle("settings.liveActivity", systemImage: "platter.filled.top.iphone", isOn: $model.liveActivityEnabled)
             }
-            Section {
-                Toggle("simple.toggle", isOn: $simpleMode)
+            PageSection {
+                Toggle("simple.toggle", systemImage: "rectangle.grid.1x2", isOn: $simpleMode)
             } footer: { Text("simple.footer") }
-            Section("settings.accessibility") {
-                Toggle("settings.haptics", isOn: $model.hapticsEnabled)
-                Toggle("settings.sounds", isOn: $appSounds)
-                Toggle("settings.spokenCountdown", isOn: $model.spokenCountdown)
+            PageSection("settings.accessibility") {
+                Toggle("settings.haptics", systemImage: "iphone.radiowaves.left.and.right", isOn: $model.hapticsEnabled)
+                Toggle("settings.sounds", systemImage: "speaker.wave.2", isOn: $appSounds)
+                Toggle("settings.spokenCountdown", systemImage: "waveform", isOn: $model.spokenCountdown)
             }
-            Section {
-                Toggle("settings.worshipTracking", isOn: $model.worshipTrackingEnabled)
-                Toggle("settings.iCloudSync", isOn: $iCloudSync)
+            PageSection {
+                Toggle("settings.worshipTracking", systemImage: "checklist", isOn: $model.worshipTrackingEnabled)
+                Toggle("settings.iCloudSync", systemImage: "icloud", isOn: $iCloudSync)
                     .onChange(of: iCloudSync) { _, _ in restartNotice = true }
             } header: { Text("settings.data") } footer: { Text("settings.iCloudSync.footer") }
-            Section {
-                Toggle("settings.analytics", isOn: $analytics)
+            PageSection {
+                Toggle("settings.analytics", systemImage: "chart.bar", isOn: $analytics)
                     .onChange(of: analytics) { _, v in AnalyticsService.shared.isEnabled = v }
-                NavigationLink(value: Route.privacy) { Text("legal.privacy.title") }
+                NavigationLink(value: Route.privacy) { Label("legal.privacy.title", systemImage: "hand.raised") }
             } header: { Text("settings.privacy") } footer: { Text("settings.analytics.footer") }
-            RestoreDefaultsSection()
-            Section("settings.yourData") {
+            PageSection("settings.yourData") {
                 Button { exportURL = DataExporter(context: context).export() } label: { Label("settings.export", systemImage: "square.and.arrow.up") }
                 if let exportURL {
                     ShareLink(item: exportURL) { Label("settings.shareExport", systemImage: "doc") }
                 }
                 Button(role: .destructive) { confirmErase = true } label: { Label("settings.erase", systemImage: "trash") }
             }
+            RestoreDefaultsSection()
         }
         .mihrabScreen(.more)
         .navigationTitle("settings.title")
@@ -180,7 +164,7 @@ struct RestoreDefaultsSection: View {
     @State private var confirming = false
 
     var body: some View {
-        Section {
+        PageSection {
             Button { confirming = true } label: { Label("settings.restoreDefaults", systemImage: "arrow.counterclockwise") }
                 .accessibilityIdentifier("settings.restoreDefaults") // l10n-ignore (UI test identifier)
         } footer: { Text("settings.restoreDefaults.footer") }
@@ -253,38 +237,37 @@ struct SourcesView: View {
     var body: some View {
         let installed = model.translations?.installed() ?? []
         List {
-            Section { Text("sources.intro").font(.footnote) }
+            PageSection { Text("sources.intro").font(.footnote) }
 
-            Section("sources.section.quran") {
+            PageSection("sources.section.quran") {
                 ForEach(model.content.quran?.sources() ?? []) { s in
                     SourceRow(title: s.name, lines: [s.license, L10n.t("quran.versionLabel", s.version)], url: s.url)
                 }
-                SourceRow(title: "Amiri Quran — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/amiri")
             }
 
-            Section("sources.section.translations") {
+            PageSection("sources.section.translations") {
                 SourceRow(title: L10n.t("sources.quranEnc"), lines: [L10n.t("sources.quranEnc.detail")], url: "https://quranenc.com")
                 ForEach(installed) { info in
                     SourceRow(title: info.title ?? info.key, lines: [L10n.t("quran.versionLabel", info.version ?? "-")], url: nil)
                 }
             }
 
-            Section("sources.section.hadith") {
+            PageSection("sources.section.hadith") {
                 SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail")], url: "https://hadeethenc.com")
             }
 
-            Section("sources.section.adhkar") {
+            PageSection("sources.section.adhkar") {
                 SourceRow(title: L10n.t("sources.hisn"), lines: [L10n.t("sources.hisn.detail")], url: nil)
             }
 
-            Section("sources.section.recitations") {
+            PageSection("sources.section.recitations") {
                 SourceRow(title: "EveryAyah.com", lines: [L10n.t("sources.recitations.detail")], url: "https://everyayah.com")
                 SourceRow(title: "QuranicAudio.com", lines: [L10n.t("sources.recitations.mirror")], url: "https://quranicaudio.com")
                 Text(model.repository.reciters.map(\.localizedName).joined(separator: "، "))
                     .font(.caption).foregroundStyle(.secondary)
             }
 
-            Section("sources.section.adhan") {
+            PageSection("sources.section.adhan") {
                 SourceRow(title: L10n.t("sound.adhan.beautiful"), lines: ["Adam-synagda — CC0"],
                           url: "https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg")
                 SourceRow(title: L10n.t("sound.adhan.azeez"), lines: ["Aaqib Azeez — CC0"],
@@ -293,13 +276,18 @@ struct SourcesView: View {
                           url: "https://commons.wikimedia.org/wiki/File:Azan.ogg")
             }
 
-            Section("sources.section.data") {
+            PageSection("sources.section.data") {
                 SourceRow(title: L10n.t("sources.prayer.name"), lines: [L10n.t("sources.prayer.detail")], url: nil)
                 SourceRow(title: L10n.t("sources.cities.name"), lines: ["GeoNames — CC BY 4.0"], url: "https://www.geonames.org")
                 SourceRow(title: L10n.t("sources.prices.name"), lines: ["gold-api.com · exchangerate-api.com"], url: "https://gold-api.com")
             }
 
-            Section {
+            PageSection("sources.section.type") {
+                SourceRow(title: "Amiri Quran — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/amiri")
+                SourceRow(title: "Reem Kufi — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/reem-kufi")
+            }
+
+            PageSection {
                 ContactDeveloperButton(titleKey: "sources.reportError", systemImage: "exclamationmark.bubble", subjectKey: "contact.contentError")
             }
         }

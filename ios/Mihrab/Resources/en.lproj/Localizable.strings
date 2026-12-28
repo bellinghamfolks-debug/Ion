@@ -316,6 +316,7 @@
 "groups.round" = "Khatma number %ld";
 "groups.shareDay" = "Share how many prayers I logged today";
 "groups.shareDay.footer" = "Only the count and Quran pages are sent, not which prayers or when. Turn it off at any time and it is removed from the server.";
+"groups.short" = "Group khatma";
 "groups.title" = "Group khatma and family";
 "groups.yourName" = "Your name, as members see it";
 "guide.done" = "Done";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "Some times are estimated using the high-latitude rule.";
 "home.insights" = "Insights";
 "home.logPrayers" = "Log prayers";
+"home.next" = "Next prayer";
 "home.nextPrayer" = "Next prayer: %@";
 "home.noLocation.action" = "Set location";
 "home.noLocation.body" = "Your location is needed to calculate prayer times and the Qibla. It stays on your device.";
 "home.noLocation.title" = "Set your location";
+"home.notYet" = "Not time yet";
 "home.openInReader" = "Open in the reader";
 "home.pagesCount" = "%ld of %ld pages";
 "home.periodProgress" = "Progress through the current time";
@@ -500,10 +503,11 @@
 "kids.surahs" = "Listen and repeat";
 "kids.surahsHint" = "The teacher recites an ayah, then the children repeat it. Repeat with them.";
 "kids.title" = "Children’s corner";
-"legal.englishNotice" = "This document is available in Arabic and English; the English text is shown.";
+"legal.articles" = "List of articles";
+"legal.effective" = "Effective date: %@";
+"legal.englishNotice" = "This document is available in Arabic and English. The Arabic text is authoritative; the English text is shown here.";
 "legal.privacy.title" = "Privacy Policy";
 "legal.terms.title" = "Terms of Use";
-"legal.updated" = "Last updated: %@";
 "location.cities" = "Cities";
 "location.coordinates" = "Manual coordinates";
 "location.currentFailed" = "Could not find your location. Make sure the app is allowed to use location in Settings, or pick your city from the list.";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "Count by voice";
 "misbaha.voiceStopped" = "Counting by voice stopped";
 "misbaha.widgetHint" = "Add the misbaha widget to your Home Screen to count without opening the app.";
+"more.band.about" = "About Mihrab";
+"more.band.new" = "Voice, family and learning";
+"more.band.tools" = "Tools";
 "more.tagline" = "Your prayer times, Quran and adhkar, kept private on your device";
 "more.version" = "Version";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "Delete all my data";
 "settings.erase.action" = "Delete permanently";
 "settings.erase.confirm" = "Delete all data?";
-"settings.erase.message" = "Everything the app stored on this device, and synced copies if sync is on, will be deleted. This can't be undone.";
+"settings.erase.message" = "Everything the app stored on this device, synced copies if sync is on, and what the server keeps about this device will be deleted. This can't be undone.";
 "settings.export" = "Export my data";
 "settings.fajrAngle" = "Fajr angle %.1f°";
 "settings.general" = "General";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "The Quran";
 "sources.section.recitations" = "Recitations";
 "sources.section.translations" = "Translations and tafsir";
+"sources.section.type" = "Typefaces";
 "sources.title" = "Sources";
 "stats.chartSummary" = "%ld of %ld prayers logged";
 "stats.day" = "Day";

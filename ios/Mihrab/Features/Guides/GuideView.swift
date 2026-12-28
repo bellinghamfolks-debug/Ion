@@ -40,7 +40,7 @@ struct GuideSections: View {
         let done = logs.first { $0.dayKey == key }?.items ?? []
         let items = guide.tickableItems
         if showsIntro {
-            Section {
+            PageSection {
                 VStack(alignment: .leading, spacing: 12) {
                     if let intro = guide.intro { Text(verbatim: intro.text).font(.callout) }
                     if guide.checklist != .none {
@@ -53,7 +53,7 @@ struct GuideSections: View {
             }
         }
         ForEach(guide.sections) { section in
-            Section {
+            PageSection {
                 ForEach(section.items) { item in
                     GuideItemRow(item: item, tickable: section.isTickable && guide.checklist != .none, done: done.contains(item.id)) {
                         toggle(item.id, key: key)
@@ -62,10 +62,10 @@ struct GuideSections: View {
             } header: { Text(verbatim: section.title.text) }
         }
         if let notice = guide.notice {
-            Section { Label { Text(verbatim: notice.text) } icon: { Image(systemName: "info.circle") }.font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
+            PageSection { Label { Text(verbatim: notice.text) } icon: { Image(systemName: "info.circle") }.font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
         }
         if guide.checklist == .once, !done.isEmpty {
-            Section {
+            PageSection {
                 Button { confirmReset = true } label: { Label("guide.startOver", systemImage: "arrow.counterclockwise") }
                     .alert("guide.startOver.confirm", isPresented: $confirmReset) {
                         Button("guide.startOver", role: .destructive) { for l in logs where l.dayKey == key { l.items = [] } }
@@ -207,7 +207,7 @@ struct GuideDua: View {
                 Text(verbatim: item.source).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             .padding(12)
-            .background(MihrabPalette.gold.opacity(0.08), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .background(MihrabPalette.gold.opacity(0.08), in: TileShape(notch: 7))
         }
     }
 }

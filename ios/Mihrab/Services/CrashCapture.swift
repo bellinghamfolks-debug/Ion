@@ -261,7 +261,8 @@ final class HangWatchdog: @unchecked Sendable {
     static let shared = HangWatchdog()
     private let lock = NSLock()
     private var answered = true
-    private var active = true
+    /// False until the app is really on screen: the system may start it in the background.
+    private var active = false
     private var generation = 0
     private var started = false
     private var mainThread: thread_act_t = 0
@@ -303,14 +304,17 @@ final class HangWatchdog: @unchecked Sendable {
                 self.lock.lock(); self.answered = true; self.lock.unlock()
             }
             Thread.sleep(forTimeInterval: 2)
-            if isAnswered() { continue }
+            // This thread overslept too: the whole app was suspended, not busy.
+            if isAnswered() || ProcessInfo.processInfo.systemUptime - sent > 3.5 { continue }
             guard isSameRun(gen) else { continue }
             let screen = UserDefaults.standard.string(forKey: "diagnostics.lastScreen") ?? "" // l10n-ignore (UserDefaults key)
             var stacks = [sampleMain()]
             report(stacks: stacks, seconds: nil, screen: screen)
-            var sampledAgain = false
+            var sampledAgain = false, suspended = false
             while !isAnswered(), ProcessInfo.processInfo.systemUptime - sent < 120 {
+                let before = ProcessInfo.processInfo.systemUptime
                 Thread.sleep(forTimeInterval: 0.2)
+                if ProcessInfo.processInfo.systemUptime - before > 1.5 { suspended = true; break }
                 if !sampledAgain, ProcessInfo.processInfo.systemUptime - sent >= 8, !isAnswered() {
                     sampledAgain = true
                     stacks.append(sampleMain())
@@ -318,7 +322,7 @@ final class HangWatchdog: @unchecked Sendable {
                 }
             }
             let seconds = ProcessInfo.processInfo.systemUptime - sent
-            guard isSameRun(gen) else { continue } // the app went to the background meanwhile
+            guard !suspended, isSameRun(gen) else { continue } // the app went to the background meanwhile
             DiagnosticLog.shared.record("hang", String(format: "the screen stopped responding for %.1f s", seconds) + (screen.isEmpty ? "" : " [\(screen)]"))
             if seconds >= 4 { send(stacks: stacks, seconds: seconds, screen: screen) }
         }

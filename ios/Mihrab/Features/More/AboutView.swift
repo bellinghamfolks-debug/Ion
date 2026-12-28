@@ -86,7 +86,7 @@ struct AboutView: View {
 
     var body: some View {
         List {
-            Section {
+            PageSection {
                 VStack(spacing: 10) {
                     ZStack {
                         MihrabArch().fill(LinearGradient(colors: [Color(rgb: 0x14235C), MihrabPalette.night], startPoint: .top, endPoint: .bottom))
@@ -95,7 +95,7 @@ struct AboutView: View {
                     }
                     .frame(width: 72, height: 96)
                     .accessibilityHidden(true)
-                    Text("app.name").font(FontRegistry.calligraphy(size: 40, relativeTo: .largeTitle)).foregroundStyle(MihrabPalette.goldAdaptive)
+                    Text("app.name").font(Theme.display(46, weight: .bold)).foregroundStyle(MihrabPalette.goldAdaptive)
                     Text("more.tagline").font(.subheadline).foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
                     Text(L10n.t("about.version", Bundle.main.versionString)).font(.caption.monospacedDigit()).foregroundStyle(MihrabPalette.textSecondary)
                 }
@@ -104,11 +104,11 @@ struct AboutView: View {
                 .accessibilityElement(children: .combine)
             }
 
-            Section {
+            PageSection {
                 Text("about.body").font(.body).lineSpacing(3).fixedSize(horizontal: false, vertical: true)
             } header: { Text("about.title") }
 
-            Section("about.features") {
+            PageSection("about.features") {
                 ForEach(features, id: \.0) { item in
                     Label { Text(item.1).fixedSize(horizontal: false, vertical: true) } icon: {
                         Image(systemName: item.0).foregroundStyle(MihrabPalette.goldAdaptive)
@@ -116,7 +116,7 @@ struct AboutView: View {
                 }
             }
 
-            Section("about.principles") {
+            PageSection("about.principles") {
                 ForEach(principles, id: \.0) { item in
                     Label { Text(item.1).fixedSize(horizontal: false, vertical: true) } icon: {
                         Image(systemName: item.0).foregroundStyle(MihrabPalette.emeraldAdaptive)
@@ -124,7 +124,7 @@ struct AboutView: View {
                 }
             }
 
-            Section {
+            PageSection {
                 ContactDeveloperButton()
                 ContactDeveloperButton(titleKey: "contact.suggest", systemImage: "lightbulb", subjectKey: "contact.suggest")
                 ContactDeveloperButton(titleKey: "contact.contentError", systemImage: "exclamationmark.bubble", subjectKey: "contact.contentError")
@@ -134,13 +134,13 @@ struct AboutView: View {
                 } label: { Text("contact.email") }
             } header: { Text("contact.section") } footer: { Text("contact.footer") }
 
-            Section {
+            PageSection {
                 NavigationLink(value: Route.privacy) { MihrabListLabel("legal.privacy.title", systemImage: "hand.raised") }
                 NavigationLink(value: Route.terms) { MihrabListLabel("legal.terms.title", systemImage: "doc") }
                 NavigationLink(value: Route.sources) { MihrabListLabel("sources.title", systemImage: "books.vertical") }
             }
 
-            Section {
+            PageSection {
                 Text("about.dua")
                     .font(FontRegistry.calligraphy(size: 20, relativeTo: .title3))
                     .foregroundStyle(MihrabPalette.goldAdaptive)

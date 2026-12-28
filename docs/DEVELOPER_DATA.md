@@ -1,16 +1,22 @@
 # Statistics and diagnostic reports
 
 What the app sends, where it lands, and how the developer reads it. The in-app
-Privacy Policy (`ios/Mihrab/Features/More/LegalDocuments.swift`) describes the
-same thing to users; change both together.
+Privacy Policy (`content/data/legal/privacy.*.md`, built by `content/data/build_legal.py`)
+states the same thing to users; change both together.
 
 ## What arrives
 
 | Data | When | Server route | Kept |
 | --- | --- | --- | --- |
-| Anonymous daily summary: feature counts, app/iOS version, device model, language, country code, a few settings, accessibility switches | Once a day while **Settings › Privacy › Share anonymous statistics** is on (the default) | `POST /mihrab/v1/analytics` | Daily totals in `mihrab_days/{day}`; install digest with first/last day in `mihrab_installs` |
-| System crash and hang reports (MetricKit) | When iOS delivers them, while statistics are on | `POST /mihrab/v1/diagnostics` (`kind: metrickit`) | 90 days in `mihrab_reports` |
-| Diagnostic report with the user's note | Only when the user taps **Send to developer** on More › Diagnostics & Support | `POST /mihrab/v1/diagnostics` (`kind: user-report`) | 90 days in `mihrab_reports`; the user gets a reference such as `MH-4F2A91` |
+| Anonymous daily summary: feature counts, app/iOS version, device model, language, country code, a few settings, accessibility switches | Once a day while **Settings › Privacy › Share anonymous statistics** is on (the default) | `POST /mihrab/v1/analytics` | Daily totals in `mihrab_days/{day}`; per install digest in `mihrab_installs`: model, iOS and app version, language, country, first and last day |
+| System crash and hang reports (MetricKit) | When iOS delivers them, while statistics are on | `POST /mihrab/v1/diagnostics` (`kind: metrickit`) | In `mihrab_reports` until erased |
+| Diagnostic report with the user's note | Only when the user taps **Send to developer** on More › Diagnostics & Support | `POST /mihrab/v1/diagnostics` (`kind: user-report`) | In `mihrab_reports` until erased; the user gets a reference such as `MH-4F2A91` |
+| Notification token, language, country | When notifications are allowed and the build is signed for push | `POST /mihrab/v1/push/register` | `mihrab_push`, until erased or refused by Apple |
+
+**Erasing.** Settings › Delete all my data calls `POST /mihrab/v1/privacy/erase`, which removes the
+install's record, notification token and reports; if there is no connection the app asks again at
+the next launch. Reports carry an `expiresAt` 90 days ahead, but nothing is deleted by it unless a
+TTL policy is switched on for that field in Firestore, so the policy promises no fixed period.
 
 The random install ID is replaced on the server by an HMAC digest; coordinates are
 never in the statistics, and the diagnostic report rounds them to two decimals.

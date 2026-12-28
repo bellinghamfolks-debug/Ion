@@ -15,13 +15,13 @@ struct RamadanHubView: View {
         let ramadanStart = cal.civilDate(for: HijriDate(year: ramadanYear, month: 9, day: 1))
         let eid = cal.civilDate(for: HijriDate(year: ramadanYear, month: 10, day: 1))
         List {
-            Section {
+            PageSection {
                 RamadanHeader(dayOfRamadan: h.isRamadan ? h.day : nil)
                     .listRowInsets(EdgeInsets())
                     .listRowBackground(Color.clear)
             }
             if h.isRamadan, let today = ScheduleEngine.times(for: model.today, settings: model.settings) {
-                Section {
+                PageSection {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(L10n.t("ramadan.dayOf", h.day, cal.daysInMonth(year: h.year, month: 9))).font(.headline)
                         HStack {
@@ -38,10 +38,10 @@ struct RamadanHubView: View {
                         }
                     }
                 }
-                Section("ramadan.today") {
+                PageSection("ramadan.today") {
                     let key = DayKey.key(Date(), zone: model.timeZone)
                     let tracker = PrayerTracker(context: context, zone: model.timeZone)
-                    Toggle("ramadan.fastingToday", isOn: Binding(
+                    Toggle("ramadan.fastingToday", systemImage: "checkmark.circle", isOn: Binding(
                         get: { tracker.fast(dayKey: key) != nil },
                         set: { tracker.setFast(dayKey: key, kind: $0 ? .ramadan : nil) }))
                     VoluntaryRow(kind: .taraweeh, dayKey: key) {}
@@ -50,7 +50,7 @@ struct RamadanHubView: View {
                     }
                 }
             } else if let start = ramadanStart {
-                Section {
+                PageSection {
                     let days = daysBetween(model.today, start)
                     VStack(alignment: .leading, spacing: 6) {
                         Text("ramadan.countdownTitle").font(.headline)
@@ -61,10 +61,10 @@ struct RamadanHubView: View {
                     .accessibilityElement(children: .combine)
                 }
             }
-            if h.isRamadan { Section { KhatmaTodayRow() } }
+            if h.isRamadan { PageSection { KhatmaTodayRow() } }
             RamadanAlarmSection()
             if let first = ramadanStart {
-                Section("ramadan.timetable") {
+                PageSection("ramadan.timetable") {
                     let count = cal.daysInMonth(year: ramadanYear, month: 9)
                     ForEach(0..<count, id: \.self) { i in
                         let day = first.adding(days: i)
@@ -85,7 +85,7 @@ struct RamadanHubView: View {
                     }
                 }
             }
-            Section("ramadan.tools") {
+            PageSection("ramadan.tools") {
                 NavigationLink(value: Route.khatma) { MihrabListLabel("ramadan.khatma", systemImage: "book") }
                 NavigationLink(value: Route.duas("fasting")) { MihrabListLabel("ramadan.duas", systemImage: "hands.sparkles") }
                 NavigationLink(value: Route.laylatAlQadr) { MihrabListLabel("ramadan.lastTen", systemImage: "moon.stars") }
@@ -93,7 +93,7 @@ struct RamadanHubView: View {
                 NavigationLink(value: Route.zakat) { MihrabListLabel("zakat.title", systemImage: "banknote") }
             }
             if let eid {
-                Section("ramadan.eid") {
+                PageSection("ramadan.eid") {
                     LabeledContent("occasion.eidAlFitr", value: gregorian(eid))
                     let d = daysBetween(model.today, eid)
                     if d > 0 { Text(L10n.t("ramadan.daysUntil", d)).foregroundStyle(.secondary) }
@@ -150,9 +150,9 @@ struct LaylatAlQadrView: View {
         let h = model.hijriToday
         let year = h.month > 9 ? h.year + 1 : h.year
         List {
-            Section { Text("ramadan.lastTen.body") }
+            PageSection { Text("ramadan.lastTen.body") }
             if h.isRamadan, h.day >= 20, let moment = model.moment {
-                Section("ramadan.tonight") {
+                PageSection("ramadan.tonight") {
                     // The night that has begun, or the one that begins at maghrib today.
                     let night = model.now < moment.today.fajr ? h.day : h.day + 1
                     let start = model.now < moment.today.fajr ? moment.today.maghrib.addingTimeInterval(-86_400) : moment.today.maghrib
@@ -168,7 +168,7 @@ struct LaylatAlQadrView: View {
                 GuideSections(guide: guide)
                 LastTenProgress(year: year)
             }
-            Section("ramadan.oddNights") {
+            PageSection("ramadan.oddNights") {
                 ForEach([21, 23, 25, 27, 29], id: \.self) { night in
                     // The night of day N begins at maghrib of day N-1.
                     if let eve = cal.civilDate(for: HijriDate(year: year, month: 9, day: night - 1)) {
@@ -177,7 +177,7 @@ struct LaylatAlQadrView: View {
                     }
                 }
             }
-            Section {
+            PageSection {
                 NavigationLink(value: Route.duas("fasting")) { Text("ramadan.qadrDua") }
             } footer: { Text("ramadan.qadrSource") }
         }
@@ -196,7 +196,7 @@ struct LastTenProgress: View {
     var body: some View {
         let cal = model.settings.hijriCalendar
         let total = ContentRepository.guide("lastTen")?.tickableItems.count ?? 1
-        Section("ramadan.myNights") {
+        PageSection("ramadan.myNights") {
             ForEach(21...cal.daysInMonth(year: year, month: 9), id: \.self) { night in
                 if let eve = cal.civilDate(for: HijriDate(year: year, month: 9, day: night - 1)), eve <= model.today {
                     let key = String(format: "%04d-%02d-%02d", eve.year, eve.month, eve.day)
@@ -221,19 +221,19 @@ struct RamadanAlarmSection: View {
     @State private var asking = false
 
     var body: some View {
-        Section {
+        PageSection {
             if center.access == .unsupported {
                 Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
             } else {
-                Toggle("ramadanAlarm.suhoorToggle", isOn: allowed(
+                Toggle("ramadanAlarm.suhoorToggle", systemImage: "alarm", isOn: allowed(
                     get: { center.ramadan.suhoorMinutesBeforeFajr != nil }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 ? 45 : nil }))
                 if let minutes = center.ramadan.suhoorMinutesBeforeFajr {
-                    Picker("ramadanAlarm.suhoorBefore", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
+                    Picker("ramadanAlarm.suhoorBefore", systemImage: "timer", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
                         ForEach([15, 20, 30, 45, 60, 75, 90, 120], id: \.self) { Text(L10n.t("ramadanAlarm.beforeFajr", $0)).tag($0) }
                     }
                 }
-                Toggle("ramadanAlarm.imsakToggle", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
-                Toggle("ramadanAlarm.iftarToggle", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))
+                Toggle("ramadanAlarm.imsakToggle", systemImage: "moon.haze", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
+                Toggle("ramadanAlarm.iftarToggle", systemImage: "sunset", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))
                 if center.ramadan.isOn && center.access == .denied {
                     Label("alarms.denied", systemImage: "exclamationmark.triangle").foregroundStyle(.orange)
                     Button("notifications.openSettings") {
@@ -313,8 +313,8 @@ struct RamadanHeader: View {
             .shadow(color: .black.opacity(0.5), radius: 4)
         }
         .frame(height: 230)
-        .clipShape(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
+        .clipShape(TileShape(notch: 14))
+        .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(dayOfRamadan.map { L10n.t("ramadan.day", $0) } ?? L10n.t("ramadan.title")))
         .onAppear {

@@ -316,6 +316,7 @@
 "groups.round" = "%ld. hatim";
 "groups.shareDay" = "Bugün kaydettiğim namaz sayısını paylaş";
 "groups.shareDay.footer" = "Yalnızca sayı ve Kur’an sayfası gönderilir; hangi namaz olduğu veya saati gönderilmez. Kapatınca sunucudan silinir.";
+"groups.short" = "Toplu hatim";
 "groups.title" = "Toplu hatim ve aile";
 "groups.yourName" = "Üyelerin göreceği adınız";
 "guide.done" = "Tamam";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "Bazı vakitler yüksek enlem kuralıyla tahmin edilmiştir.";
 "home.insights" = "Özet";
 "home.logPrayers" = "Namazları kaydet";
+"home.next" = "Sıradaki namaz";
 "home.nextPrayer" = "Sıradaki namaz: %@";
 "home.noLocation.action" = "Konum belirle";
 "home.noLocation.body" = "Namaz vakitleri ve kıble için konumunuz gerekir. Konum cihazınızda kalır.";
 "home.noLocation.title" = "Konumunuzu belirleyin";
+"home.notYet" = "Vakti girmedi";
 "home.openInReader" = "Mushafta aç";
 "home.pagesCount" = "%ld / %ld sayfa";
 "home.periodProgress" = "Geçerli vaktin ilerleyişi";
@@ -500,10 +503,11 @@
 "kids.surahs" = "Dinle ve tekrarla";
 "kids.surahsHint" = "Öğretmen bir ayet okur, çocuklar tekrarlar. Sen de tekrarla.";
 "kids.title" = "Çocuk köşesi";
-"legal.englishNotice" = "Bu belge Arapça ve İngilizce mevcuttur; İngilizce metin gösteriliyor.";
+"legal.articles" = "Madde listesi";
+"legal.effective" = "Yürürlük tarihi: %@";
+"legal.englishNotice" = "Bu belge Arapça ve İngilizce olarak sunulur. Esas metin Arapçadır; burada İngilizce metin gösterilir.";
 "legal.privacy.title" = "Gizlilik Politikası";
 "legal.terms.title" = "Kullanım Koşulları";
-"legal.updated" = "Son güncelleme: %@";
 "location.cities" = "Şehirler";
 "location.coordinates" = "Elle koordinat";
 "location.currentFailed" = "Konumunuz bulunamadı. Ayarlar'da uygulamanın konuma erişmesine izin verin veya şehrinizi listeden seçin.";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "Sesle say";
 "misbaha.voiceStopped" = "Sesli sayma durdu";
 "misbaha.widgetHint" = "Uygulamayı açmadan saymak için tesbih widget'ını Ana Ekrana ekleyin.";
+"more.band.about" = "Mihrab hakkında";
+"more.band.new" = "Ses, aile ve bilgi";
+"more.band.tools" = "Araçlar";
 "more.tagline" = "Namaz vakitleriniz, Kur'an ve zikirleriniz, cihazınızda gizli kalır";
 "more.version" = "Sürüm";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "Tüm verilerimi sil";
 "settings.erase.action" = "Kalıcı olarak sil";
 "settings.erase.confirm" = "Tüm veriler silinsin mi?";
-"settings.erase.message" = "Uygulamanın bu cihazda sakladığı her şey ve eşzamanlama açıksa kopyaları silinecek. Bu işlem geri alınamaz.";
+"settings.erase.message" = "Uygulamanın bu cihazda sakladığı her şey, eşzamanlama açıksa eşlenen kopyalar ve sunucuda bu cihaza ait veriler silinecek. Bu işlem geri alınamaz.";
 "settings.export" = "Verilerimi dışa aktar";
 "settings.fajrAngle" = "Sabah açısı %.1f°";
 "settings.general" = "Genel";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "Kur'an";
 "sources.section.recitations" = "Tilavetler";
 "sources.section.translations" = "Mealler ve tefsirler";
+"sources.section.type" = "Yazı tipleri";
 "sources.title" = "Kaynaklar";
 "stats.chartSummary" = "%ld / %ld namaz kaydedildi";
 "stats.day" = "Gün";

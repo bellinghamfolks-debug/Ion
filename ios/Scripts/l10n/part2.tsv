@@ -91,7 +91,7 @@ settings.export	تصدير بياناتي	Export my data
 settings.shareExport	مشاركة ملف التصدير	Share export file
 settings.erase	حذف كل بياناتي	Delete all my data
 settings.erase.confirm	حذف كل البيانات؟	Delete all data?
-settings.erase.message	سيُحذف كل ما حفظه التطبيق على هذا الجهاز، والنسخ المتزامنة إن كانت المزامنة مفعّلة. لا يمكن التراجع.	Everything the app stored on this device, and synced copies if sync is on, will be deleted. This can't be undone.
+settings.erase.message	سيُحذف كل ما حفظه التطبيق على هذا الجهاز، والنسخ المتزامنة إن كانت المزامنة مفعّلة، وما يخص هذا الجهاز في الخادم. لا يمكن التراجع.	Everything the app stored on this device, synced copies if sync is on, and what the server keeps about this device will be deleted. This can't be undone.
 settings.erase.action	حذف نهائي	Delete permanently
 settings.notifications	التنبيهات	Notifications
 settings.prayerCalculation	حساب المواقيت	Prayer calculation

@@ -316,6 +316,7 @@
 "groups.round" = "Khatam ke-%ld";
 "groups.shareDay" = "Bagikan jumlah salat saya hari ini";
 "groups.shareDay.footer" = "Hanya jumlah dan halaman Al-Qur’an yang dikirim, bukan salat mana atau kapan. Matikan kapan saja dan data dihapus dari server.";
+"groups.short" = "Khatam bersama";
 "groups.title" = "Khatam bersama dan keluarga";
 "groups.yourName" = "Nama Anda yang dilihat anggota";
 "guide.done" = "Selesai";
@@ -418,10 +419,12 @@
 "home.highLatitudeNote" = "Beberapa waktu diperkirakan dengan aturan lintang tinggi.";
 "home.insights" = "Ringkasan";
 "home.logPrayers" = "Catat salat";
+"home.next" = "Salat berikutnya";
 "home.nextPrayer" = "Salat berikutnya: %@";
 "home.noLocation.action" = "Atur lokasi";
 "home.noLocation.body" = "Lokasi diperlukan untuk menghitung waktu salat dan kiblat. Lokasi tetap di perangkat Anda.";
 "home.noLocation.title" = "Atur lokasi Anda";
+"home.notYet" = "Belum waktunya";
 "home.openInReader" = "Buka di mushaf";
 "home.pagesCount" = "%ld dari %ld halaman";
 "home.periodProgress" = "Kemajuan waktu saat ini";
@@ -500,10 +503,11 @@
 "kids.surahs" = "Dengar dan tirukan";
 "kids.surahsHint" = "Guru membaca satu ayat, lalu anak-anak menirukan. Tirukan bersama mereka.";
 "kids.title" = "Pojok anak";
-"legal.englishNotice" = "Dokumen ini tersedia dalam bahasa Arab dan Inggris; teks bahasa Inggris ditampilkan.";
+"legal.articles" = "Daftar pasal";
+"legal.effective" = "Berlaku sejak: %@";
+"legal.englishNotice" = "Dokumen ini tersedia dalam bahasa Arab dan Inggris. Teks Arab adalah teks resmi; di sini ditampilkan teks Inggris.";
 "legal.privacy.title" = "Kebijakan Privasi";
 "legal.terms.title" = "Ketentuan Penggunaan";
-"legal.updated" = "Terakhir diperbarui: %@";
 "location.cities" = "Kota";
 "location.coordinates" = "Koordinat manual";
 "location.currentFailed" = "Lokasi Anda tidak dapat ditemukan. Izinkan aplikasi menggunakan lokasi di Pengaturan, atau pilih kota Anda dari daftar.";
@@ -597,6 +601,9 @@
 "misbaha.voiceOn" = "Hitung dengan suara";
 "misbaha.voiceStopped" = "Hitungan suara berhenti";
 "misbaha.widgetHint" = "Tambahkan widget tasbih ke Layar Utama untuk menghitung tanpa membuka aplikasi.";
+"more.band.about" = "Tentang Mihrab";
+"more.band.new" = "Suara, keluarga, dan ilmu";
+"more.band.tools" = "Alat";
 "more.tagline" = "Waktu salat, Al-Qur'an, dan zikir Anda, tetap pribadi di perangkat Anda";
 "more.version" = "Versi";
 "notif.adhan.body" = "%@ · %@";
@@ -919,7 +926,7 @@
 "settings.erase" = "Hapus semua data saya";
 "settings.erase.action" = "Hapus permanen";
 "settings.erase.confirm" = "Hapus semua data?";
-"settings.erase.message" = "Semua yang disimpan aplikasi di perangkat ini, dan salinan sinkronnya jika sinkronisasi aktif, akan dihapus. Tindakan ini tidak dapat dibatalkan.";
+"settings.erase.message" = "Semua yang disimpan aplikasi di perangkat ini, salinan tersinkron jika sinkronisasi aktif, dan data perangkat ini di server akan dihapus. Tindakan ini tidak dapat dibatalkan.";
 "settings.export" = "Ekspor data saya";
 "settings.fajrAngle" = "Sudut Subuh %.1f°";
 "settings.general" = "Umum";
@@ -997,6 +1004,7 @@
 "sources.section.quran" = "Al-Quran";
 "sources.section.recitations" = "Tilawah";
 "sources.section.translations" = "Terjemahan dan tafsir";
+"sources.section.type" = "Jenis huruf";
 "sources.title" = "Sumber";
 "stats.chartSummary" = "%ld dari %ld salat tercatat";
 "stats.day" = "Hari";

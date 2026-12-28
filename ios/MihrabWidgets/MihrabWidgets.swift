@@ -31,6 +31,12 @@ enum WidgetFonts {
         return UIFont(name: "Amiri Quran", size: 12) != nil
     }()
 
+    /// The app's Kufi display face (Bengali has none and stays in the system face).
+    static func kufi(_ size: CGFloat, weight: Font.Weight = .bold) -> Font {
+        registered && L10n.languageCode != "bn" && !UIFont.fontNames(forFamilyName: "Reem Kufi").isEmpty
+            ? .custom("Reem Kufi", size: size).weight(weight) : .system(size: size, weight: weight, design: .serif)
+    }
+
     static func quran(_ size: CGFloat) -> Font {
         registered ? .custom("Amiri Quran", size: size) : .system(size: size, weight: .regular, design: .serif)
     }
@@ -139,28 +145,19 @@ struct NextPrayerWidgetView: View {
                     }
                 }
             case .systemMedium:
-                HStack(alignment: .top) {
-                    hero(m, time: time)
-                    Spacer(minLength: 8)
-                    VStack(alignment: .trailing, spacing: 4) {
-                        ForEach(Prayer.allCases) { p in
-                            let next = p == m.next
-                            HStack(spacing: 6) {
-                                GlyphView(p.glyph, size: 12)
-                                Text(p.localizedName)
-                                Spacer(minLength: 4)
-                                Text(TimeText.time(m.today.time(for: p), zone: zone, settings: entry.settings)).monospacedDigit()
-                            }
-                            .font(.caption.weight(next ? .bold : .regular))
-                            .foregroundStyle(next ? MihrabPalette.ink : fg)
-                            .padding(.horizontal, 6).padding(.vertical, 1.5)
-                            .background { if next { Capsule().fill(MihrabPalette.goldLeaf) } }
-                            .opacity(m.today.time(for: p) < entry.date && !next ? 0.6 : 1)
+                VStack(spacing: 6) {
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(m.next.localizedName).font(WidgetFonts.kufi(34)).lineLimit(1).minimumScaleFactor(0.6)
+                        Spacer(minLength: 8)
+                        VStack(alignment: .trailing, spacing: 0) {
+                            Text(time).font(.headline.monospacedDigit())
+                            Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).font(.caption.monospacedDigit()).multilineTextAlignment(.trailing).opacity(0.9)
                         }
                     }
-                    .frame(width: 140)
+                    .foregroundStyle(fg)
+                    .accessibilityElement(children: .combine)
+                    WidgetArcade(moment: m, zone: zone, settings: entry.settings, height: 48)
                 }
-                .foregroundStyle(fg)
             default:
                 hero(m, time: time).foregroundStyle(fg)
             }
@@ -180,7 +177,7 @@ struct NextPrayerWidgetView: View {
                 Text("widget.next").font(.caption2.weight(.semibold)).textCase(.uppercase)
             }
             .opacity(0.85)
-            Text(m.next.localizedName).font(.system(size: 26, weight: .semibold, design: .serif)).minimumScaleFactor(0.7)
+            Text(m.next.localizedName).font(WidgetFonts.kufi(38)).lineLimit(1).minimumScaleFactor(0.6)
             Text(time).font(.system(.headline, design: .serif).monospacedDigit())
             Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
                 .font(.caption.monospacedDigit().weight(.medium)).opacity(0.9)
@@ -188,6 +185,41 @@ struct NextPrayerWidgetView: View {
             Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption2).opacity(0.8).lineLimit(1).minimumScaleFactor(0.7)
         }
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// The day's six prayers as an arcade, each arch open on the sky of its hour.
+struct WidgetArcade: View {
+    let moment: PrayerMoment
+    let zone: TimeZone
+    let settings: SharedSettings
+    var height: CGFloat = 48
+    @Environment(\.widgetRenderingMode) private var mode
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 6) {
+            ForEach(Prayer.allCases) { p in
+                let next = p == moment.next, sky = SkyModel.representative(p)
+                VStack(spacing: 2) {
+                    ZStack(alignment: .bottom) {
+                        if mode == .fullColor {
+                            MihrabArch(crown: 0.8).fill(LinearGradient(colors: [sky.zenith.color, sky.horizon.color], startPoint: .top, endPoint: .bottom))
+                        }
+                        MihrabArch(crown: 0.8).stroke(next ? MihrabPalette.goldLight : .white.opacity(0.45), lineWidth: next ? 2.2 : 0.8)
+                        GlyphView(p.glyph, size: height * 0.36, weight: next ? 1.3 : 1).padding(.bottom, height * 0.12)
+                    }
+                    .frame(height: height)
+                    .widgetAccentable(next)
+                    Text(p.localizedName).font(.system(size: 11, weight: next ? .bold : .medium)).lineLimit(1).minimumScaleFactor(0.6)
+                    Text(TimeText.time(moment.today.time(for: p), zone: zone, settings: settings)).font(.system(size: 10, weight: next ? .bold : .regular).monospacedDigit()).lineLimit(1).minimumScaleFactor(0.55)
+                }
+                .foregroundStyle(next ? MihrabPalette.goldLight : .white)
+                .frame(maxWidth: .infinity)
+                .accessibilityElement(children: .combine)
+            }
+        }
+        .padding(.horizontal, 6).padding(.top, 6).padding(.bottom, 5)
+        .background { if mode == .fullColor { Color(rgb: 0x16223F).opacity(0.88) } }
     }
 }
 
@@ -216,12 +248,12 @@ struct TodayScheduleView: View {
             VStack(alignment: .leading, spacing: 10) {
                 HStack(alignment: .top) {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(loc.name).font(.system(.headline, design: .serif))
+                        Text(loc.name).font(WidgetFonts.kufi(20))
                         Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption).opacity(0.85)
                     }
                     Spacer()
                     VStack(alignment: .trailing, spacing: 2) {
-                        Text(m.next.localizedName).font(.caption.weight(.semibold))
+                        Text(m.next.localizedName).font(WidgetFonts.kufi(24))
                         Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
                             .font(.system(.title3, design: .serif).bold().monospacedDigit()).multilineTextAlignment(.trailing)
                     }
@@ -241,13 +273,12 @@ struct TodayScheduleView: View {
                         .foregroundStyle(next ? MihrabPalette.ink : .white)
                         .padding(.vertical, 5)
                         .padding(.horizontal, 10)
-                        .background { if next { RoundedRectangle(cornerRadius: 10, style: .continuous).fill(MihrabPalette.goldLeaf) } }
+                        .background { if next { Rectangle().fill(Pigment.saffron.fill) } }
                         .opacity(m.today.time(for: p) < entry.date && !next ? 0.6 : 1)
                     }
                 }
                 .padding(6)
-                .background(MihrabPalette.night.opacity(mode == .fullColor ? 0.55 : 0), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.6))
+                .background(Color(rgb: 0x16223F).opacity(mode == .fullColor ? 0.82 : 0))
             }
         } else {
             Text("widget.noLocation")
@@ -295,7 +326,7 @@ struct ProgressBackground: View {
     var body: some View {
         if mode == .fullColor {
             ZStack {
-                LinearGradient(colors: [MihrabPalette.emerald, Color(rgb: 0x062A22)], startPoint: .top, endPoint: .bottom)
+                Pigment.green.fill
                 GeometricPattern(cell: 30, lineWidth: 0.5, color: MihrabPalette.goldLight, opacity: 0.14)
             }
         } else { Color.clear }

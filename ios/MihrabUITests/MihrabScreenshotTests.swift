@@ -136,4 +136,30 @@ final class MihrabScreenshotTests: XCTestCase {
         sleep(3)
         shot("50-onboarding")
     }
+
+    /// Every other screen, opened directly. SHOT_ONLY limits the list ("settings,hajj").
+    func test08_AllScreens() {
+        let all = ["home", "prayer", "quran", "worship", "more", "settings", "notifications", "prayerSettings", "monthly", "ramadan", "lastTen", "eid",
+                   "zakat", "calendar", "hajj", "umrah", "tawaf", "sai", "travel", "khatma", "hifz", "recite", "meaning", "ask", "scan", "voice",
+                   "hadith", "groups", "kids", "trackers", "stats", "about", "sources", "help", "diagnostics", "assistant", "adhkar", "page",
+                   "quranSettings", "privacy", "misbaha", "qibla"]
+        let only = ProcessInfo.processInfo.environment["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
+        for name in all where only?.contains(name) ?? true {
+            launch(["-uitest.open", name, "-uitest.heading", "236"])
+            sleep(4)
+            shot("s-\(name)")
+        }
+        if only?.contains("simple") ?? true {
+            launch(["-ui.simpleMode", "YES"])
+            sleep(3)
+            shot("s-simple")
+        }
+        if only?.contains("large") ?? true {
+            for name in ["home", "settings", "prayer"] {
+                launch(["-uitest.open", name, "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"])
+                sleep(3)
+                shot("s-large-\(name)")
+            }
+        }
+    }
 }

@@ -1,5 +1,5 @@
 "CFBundleDisplayName" = "Mihrab";
-"NSLocationWhenInUseUsageDescription" = "Mihrab, namaz vakitlerini ve kıble yönünü yalnızca cihazınızda hesaplamak için konumunuzu kullanır. Konumunuz hiçbir zaman bir sunucuya gönderilmez.";
+"NSLocationWhenInUseUsageDescription" = "Mihrab, namaz vakitlerini ve kıble yönünü cihazınızda hesaplamak için konumunuzu kullanır. Konumunuz uygulamanın sunucusuna gönderilmez.";
 "NSMotionUsageDescription" = "Mihrab, kıble ekranında pusulayı sabitlemek ve manyetik paraziti algılamak için hareket sensörlerini kullanır.";
 "NSMicrophoneUsageDescription" = "Mihrab yalnızca mikrofon düğmesine bastığınızda dinler: sesli komutlar, zikir ve şavt sayma, ezberden okuma için. Hiçbir kayıt saklanmaz.";
 "NSSpeechRecognitionUsageDescription" = "Mihrab konuşmanızı yazıya çevirerek komutu anlar, zikri sayar veya okuyuşunuzu mushafla karşılaştırır. Hiçbir kayıt saklanmaz.";

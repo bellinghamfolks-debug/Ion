@@ -44,6 +44,10 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: $(APP_BUNDLE_ID)
+            CFBundleTypeRole: Viewer
+            CFBundleURLSchemes: [mihrab]
         UILaunchScreen:
           UIColorName: LaunchBackground
         UIApplicationSceneManifest:
@@ -56,7 +60,7 @@ targets:
           - $(APP_BUNDLE_ID).content
         NSSupportsLiveActivities: true
         NSSupportsLiveActivitiesFrequentUpdates: false
-        NSLocationWhenInUseUsageDescription: "يستخدم محراب موقعك لحساب مواقيت الصلاة واتجاه القبلة على جهازك فقط، ولا يُرسل إلى أي خادم."
+        NSLocationWhenInUseUsageDescription: "يستخدم محراب موقعك لحساب مواقيت الصلاة واتجاه القبلة على جهازك، ولا يُرسل إلى خادم التطبيق."
         NSMotionUsageDescription: "يستخدم محراب مستشعرات الحركة لتثبيت البوصلة وكشف التشويش المغناطيسي في شاشة القبلة."
         NSMicrophoneUsageDescription: "يستمع محراب إليك حين تضغط زر الميكروفون فقط: للأوامر الصوتية، وعدّ الذكر والأشواط، وتسميع القرآن. لا يُحفظ أي تسجيل."
         NSSpeechRecognitionUsageDescription: "يحوّل محراب كلامك إلى نص ليفهم الأمر أو يعدّ الذكر أو يقارن تلاوتك بالمصحف. لا يُحفظ أي تسجيل."

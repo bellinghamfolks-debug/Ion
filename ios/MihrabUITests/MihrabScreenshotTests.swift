@@ -143,27 +143,29 @@ final class MihrabScreenshotTests: XCTestCase {
                    "hadith", "groups", "kids", "trackers", "stats", "about", "sources", "help", "diagnostics", "assistant", "adhkar", "page",
                    "quranSettings", "privacy", "terms", "misbaha", "qibla"]
 
-    /// SHOT_ONLY limits the list ("settings,hajj").
+    /// SHOT_ONLY limits the list ("settings,hajj"); SHOT_SHARD ("2/3") takes one part of it.
+    private static var wanted: [String] {
+        let env = ProcessInfo.processInfo.environment
+        let only = env["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
+        let shard = (env["SHOT_SHARD"] ?? "1/1").split(separator: "/").compactMap { Int($0) }
+        return screens.enumerated().filter { i, name in (only?.contains(name) ?? true) && i % shard[1] == shard[0] - 1 }.map(\.element)
+    }
+
+    /// Goes to a screen of the running app.
+    private func visit(_ name: String) {
+        if #available(iOS 16.4, *) { app.open(URL(string: "mihrab://uitest/\(name)")!) }
+        sleep(2)
+    }
+
+    private static let largest = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+
     func test08_AllScreens() {
-        let all = Self.screens
-        let only = ProcessInfo.processInfo.environment["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
-        for name in all where only?.contains(name) ?? true {
-            launch(["-uitest.open", name, "-uitest.heading", "236"])
-            sleep(4)
-            shot("s-\(name)")
-        }
-        if only?.contains("simple") ?? true {
-            launch(["-ui.simpleMode", "YES"])
-            sleep(3)
-            shot("s-simple")
-        }
-        if only?.contains("large") ?? true {
-            for name in ["home", "settings", "prayer"] {
-                launch(["-uitest.open", name, "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"])
-                sleep(3)
-                shot("s-large-\(name)")
-            }
-        }
+        launch(["-uitest.heading", "236"])
+        for name in Self.wanted { visit(name); shot("s-\(name)") }
+        guard ProcessInfo.processInfo.environment["SHOT_ONLY"] == nil else { return }
+        launch(["-ui.simpleMode", "YES"])
+        sleep(2)
+        shot("s-simple")
     }
 
     /// Apple's accessibility audit on every screen: at the usual text size for descriptions, traits,
@@ -171,8 +173,7 @@ final class MihrabScreenshotTests: XCTestCase {
     /// attached as one table instead of failing, so the whole app is seen in one run.
     func test09_AuditAllScreens() throws {
         guard #available(iOS 17.0, *) else { throw XCTSkip("Requires iOS 17") }
-        let only = ProcessInfo.processInfo.environment["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
-        var rows = ["screen\ttext\ttype\tfinding\telement\tlabel\tframe"]
+        var rows: [String] = []
         func audit(_ name: String, _ text: String, _ types: XCUIAccessibilityAuditType) {
             var found = 0
             do {
@@ -188,15 +189,10 @@ final class MihrabScreenshotTests: XCTestCase {
             } catch { rows.append("\(name)\t\(text)\terror\t\(error.localizedDescription)") }
             rows.append("\(name)\t\(text)\tdone\t\(found)")
         }
-        for name in Self.screens where only?.contains(name) ?? true {
-            launch(["-uitest.open", name, "-uitest.heading", "236"])
-            sleep(3)
-            audit(name, "usual", .all)
-            launch(["-uitest.open", name, "-uitest.heading", "236", "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"])
-            sleep(3)
-            audit(name, "largest", [.textClipped, .dynamicType])
-            shot("l-\(name)")
-        }
+        launch(["-uitest.heading", "236"])
+        for name in Self.wanted { visit(name); audit(name, "usual", .all) }
+        launch(["-uitest.heading", "236"] + Self.largest)
+        for name in Self.wanted { visit(name); audit(name, "largest", [.textClipped, .dynamicType]); shot("l-\(name)") }
         let table = XCTAttachment(string: rows.joined(separator: "\n"))
         table.name = "audit"
         table.lifetime = .keepAlways

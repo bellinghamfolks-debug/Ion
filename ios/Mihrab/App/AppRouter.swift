@@ -100,6 +100,10 @@ final class AppRouter {
 
     /// mihrab://quran/18, mihrab://adhkar/morning, mihrab://qibla, mihrab://tasbeeh …
     func open(url: URL) {
+        #if DEBUG
+        // Screenshots and audits move between screens without starting the app again.
+        if url.host() == "uitest" { openForTesting(url.lastPathComponent); return } // l10n-ignore (test link)
+        #endif
         guard url.scheme == "mihrab" else { return }
         let parts = [url.host ?? ""] + url.pathComponents.filter { $0 != "/" }
         open(deepLink: parts.joined(separator: ":"))
@@ -107,9 +111,10 @@ final class AppRouter {
 
     #if DEBUG
     /// UI tests open any screen directly: `-uitest.open settings`.
-    func openForTesting() {
+    func openForTesting(_ screen: String? = nil) {
         let args = ProcessInfo.processInfo.arguments
-        guard let i = args.firstIndex(of: "-uitest.open"), args.indices.contains(i + 1) else { return }
+        let named = args.firstIndex(of: "-uitest.open").flatMap { args.indices.contains($0 + 1) ? args[$0 + 1] : nil }
+        guard let name = screen ?? named else { return }
         let routes: [String: Route] = [
             "settings": .settings, "notifications": .notificationSettings, "prayerSettings": .prayerSettings, "monthly": .monthlyTimes,
             "ramadan": .ramadan, "lastTen": .laylatAlQadr, "eid": .guide("eidFitr"), "zakat": .zakat, "calendar": .hijriCalendar,
@@ -120,7 +125,10 @@ final class AppRouter {
             "help": .help, "diagnostics": .diagnostics, "assistant": .assistant, "adhkar": .adhkar("morning"), "page": .page(3),
             "quranSettings": .quranSettings, "privacy": .privacy, "terms": .terms, "misbaha": .tasbeeh, "qibla": .qibla,
         ]
-        if let route = routes[args[i + 1]] { go(route) } else if let tab = AppTab(rawValue: args[i + 1]) { self.tab = tab }
+        if let route = routes[name] { go(route) } else if let tab = AppTab(rawValue: name) {
+            self.tab = tab
+            homePath = []; prayerPath = []; quranPath = []; worshipPath = []; morePath = []
+        }
     }
     #endif
 

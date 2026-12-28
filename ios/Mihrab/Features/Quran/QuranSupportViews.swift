@@ -121,15 +121,15 @@ struct TranslationsView: View {
                     }
                 }
                 if loading { ProgressView().accessibilityLabel(Text("common.loading")) }
-                if let error { Text(error).foregroundStyle(.red).font(.footnote) }
+                if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive).font(.footnote) }
                 if !loading, error == nil, available.isEmpty {
-                    Text("quran.noneForLanguage").font(.footnote).foregroundStyle(.secondary)
+                    Text("quran.noneForLanguage").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                 }
                 ForEach(available.filter { info in !installed.contains { $0.key == info.key } }) { info in
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(info.title ?? info.key)
-                            if let d = info.description, !d.isEmpty { Text(d).font(.caption).foregroundStyle(.secondary).lineLimit(2) }
+                            if let d = info.description, !d.isEmpty { Text(d).font(.caption).foregroundStyle(MihrabPalette.textSecondary).lineLimit(2) }
                         }
                         Spacer()
                         if let p = progress[info.key] {
@@ -221,7 +221,7 @@ struct ReciterDownloadsView: View {
                 }
                 if let failure = model.downloads.lastFailure {
                     PageSection {
-                        Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.terracotta)
+                        Label(failure, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.redAdaptive)
                     }
                 }
                 PageSection {
@@ -396,7 +396,7 @@ struct NewKhatmaSheet: View {
                 PageSection {
                     let perDay = Int((Double(604 - startPage + 1) / Double(days)).rounded(.up))
                     Text(L10n.t("khatma.preview", perDay))
-                    Text(L10n.t("khatma.preview.prayers", Int((Double(perDay) / 5).rounded(.up)))).foregroundStyle(.secondary)
+                    Text(L10n.t("khatma.preview.prayers", Int((Double(perDay) / 5).rounded(.up)))).foregroundStyle(MihrabPalette.textSecondary)
                 }
             }
             .mihrabScreen(.quran)

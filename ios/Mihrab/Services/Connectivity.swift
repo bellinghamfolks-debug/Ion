@@ -91,7 +91,7 @@ struct OfflineBanner: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 10) {
-            Image(systemName: "wifi.slash").font(.body.weight(.semibold)).foregroundStyle(MihrabPalette.terracotta)
+            Image(systemName: "wifi.slash").font(.body.weight(.semibold)).foregroundStyle(MihrabPalette.redAdaptive)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text("offline.title").font(.subheadline.weight(.semibold))

@@ -172,7 +172,7 @@ private struct NewGroupSheet: View {
             List {
                 TextField(kind == "family" ? "groups.familyName" : "groups.khatmaName", text: $title)
                 TextField("groups.yourName", text: $store.name).textContentType(.givenName)
-                if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
+                if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive) }
                 Text("groups.privacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
             }
             .mihrabScreen(.worship)
@@ -222,7 +222,7 @@ struct GroupView: View {
                 }
             } else if error == nil { ProgressView().frame(maxWidth: .infinity).accessibilityLabel(Text("common.loading")) }
             if let error {
-                PageSection { Text(error).foregroundStyle(MihrabPalette.terracotta); Button("common.retry") { act("get") } }
+                PageSection { Text(error).foregroundStyle(MihrabPalette.redAdaptive); Button("common.retry") { act("get") } }
             }
         }
         .mihrabScreen(.worship)

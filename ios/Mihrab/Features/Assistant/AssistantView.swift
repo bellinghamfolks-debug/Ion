@@ -168,7 +168,7 @@ private struct MessageRow: View {
             .accessibilityLabel(Text(L10n.t("assistant.yourQuestion", message.text)))
         case .error:
             VStack(alignment: .leading, spacing: 8) {
-                Label(message.text, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.terracotta)
+                Label(message.text, systemImage: "exclamationmark.triangle").foregroundStyle(MihrabPalette.redAdaptive)
                 if let retry = message.retry, isLast {
                     Button { ask(retry) } label: { Label("assistant.retry", systemImage: "arrow.clockwise") }
                         .buttonStyle(.bordered)
@@ -213,7 +213,7 @@ private struct AnswerCard: View {
                 ForEach(message.citations) { CitationCard(citation: $0) }
             }
             if let notice = message.notice {
-                Text(notice).font(.caption2).foregroundStyle(.secondary)
+                Text(notice).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
             }
 
             HStack(spacing: 18) {
@@ -261,7 +261,7 @@ private struct CitationCard: View {
                     .font(.caption.bold())
                     .foregroundStyle(citation.verified ? MihrabPalette.emeraldAdaptive : .orange)
                 Spacer()
-                Text(verbatim: "\(citation.source) · \(citation.reference)").font(.caption).foregroundStyle(.secondary)
+                Text(verbatim: "\(citation.source) · \(citation.reference)").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             if let text = citation.text {
                 Text(text)

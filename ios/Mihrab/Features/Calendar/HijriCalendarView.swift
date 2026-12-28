@@ -22,7 +22,7 @@ struct HijriCalendarView: View {
                             .font(Theme.display(34, weight: .bold))
                         if let f = days.first?.civil, let l = days.last?.civil {
                             Text(verbatim: "\(gregorian(f, style: .medium)) – \(gregorian(l, style: .medium))")
-                                .font(.caption).foregroundStyle(.secondary)
+                                .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                         }
                     }
                     .accessibilityElement(children: .combine)
@@ -42,14 +42,14 @@ struct HijriCalendarView: View {
                             HStack {
                                 Text(L10n.t("occasion.\(o.kind.rawValue)"))
                                 Spacer()
-                                Text(gregorian(o.civil, style: .medium)).foregroundStyle(.secondary)
+                                Text(gregorian(o.civil, style: .medium)).foregroundStyle(MihrabPalette.textSecondary)
                             }
                             .accessibilityElement(children: .combine)
                         }
                     }
                 }
                 Card {
-                    Text("calendar.adjustmentNote").font(.footnote).foregroundStyle(.secondary)
+                    Text("calendar.adjustmentNote").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     NavigationLink(value: Route.prayerSettings) { Text("calendar.adjust") }
                 }
             }
@@ -72,7 +72,7 @@ struct HijriCalendarView: View {
             ForEach((0..<7).map { "w\($0)" }, id: \.self) { key in
                 let i = Int(key.dropFirst())!
                 Text(weekdaySymbol((Calendar.current.firstWeekday - 1 + i) % 7))
-                    .font(.caption.bold()).foregroundStyle(.secondary)
+                    .font(.caption.bold()).foregroundStyle(MihrabPalette.textSecondary)
                     .accessibilityHidden(true)
             }
             ForEach((0..<blanks).map { "b\($0)" }, id: \.self) { _ in Color.clear.frame(height: 44).accessibilityHidden(true) }

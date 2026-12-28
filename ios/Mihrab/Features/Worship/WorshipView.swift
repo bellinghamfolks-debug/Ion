@@ -244,9 +244,9 @@ struct DhikrCard: View {
                 .multilineTextAlignment(.trailing)
                 .frame(maxWidth: .infinity, alignment: .trailing)
                 .environment(\.layoutDirection, .rightToLeft)
-            if !L10n.isArabic, let m = item.meaningEn { Text(m).font(.subheadline).foregroundStyle(.secondary) }
+            if !L10n.isArabic, let m = item.meaningEn { Text(m).font(.subheadline).foregroundStyle(MihrabPalette.textSecondary) }
             HStack {
-                Text(item.source).font(.caption).foregroundStyle(.secondary)
+                Text(item.source).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 Spacer()
                 Button(action: tap) {
                     HStack(spacing: 8) {

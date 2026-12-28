@@ -95,7 +95,7 @@ struct VoluntaryRow: View {
             HStack {
                 Text(L10n.t("voluntary.\(kind.rawValue)"))
                 Spacer()
-                Text(L10n.t("trackers.rakahs", rakahs)).foregroundStyle(.secondary)
+                Text(L10n.t("trackers.rakahs", rakahs)).foregroundStyle(MihrabPalette.textSecondary)
             }
         } onIncrement: {
             context.insert(VoluntaryLog(dayKey: dayKey, kind: kind, rakahs: kind == .witr ? 1 : 2)); try? context.save(); changed()
@@ -152,7 +152,7 @@ struct StatsView: View {
                 .accessibilityLabel(Text("stats.quranChart"))
                 .accessibilityValue(Text(L10n.t("stats.pagesSummary", totalPages)))
             }
-            PageSection { Text(insight(points: points)).foregroundStyle(.secondary) } header: { Text("stats.insight") }
+            PageSection { Text(insight(points: points)).foregroundStyle(MihrabPalette.textSecondary) } header: { Text("stats.insight") }
             PageSection {
                 ShareLink(item: report(points: points)) { Label("stats.exportReport", systemImage: "square.and.arrow.up") }
             } footer: { Text("stats.privacy") }
@@ -182,7 +182,7 @@ struct StatTile: View {
     var body: some View {
         VStack(spacing: 4) {
             Text(value).font(.title2.bold().monospacedDigit())
-            Text(label).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Text(label).font(.caption).foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
         }
         .frame(maxWidth: .infinity)
         .accessibilityElement(children: .combine)

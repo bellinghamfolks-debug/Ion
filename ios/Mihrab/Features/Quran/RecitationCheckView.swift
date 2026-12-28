@@ -100,7 +100,7 @@ struct RecitationCheckView: View {
             var piece = Text(verbatim: w.text)
             switch state {
             case .correct: piece = piece.foregroundColor(MihrabPalette.textPrimary)
-            case .different, .missing: piece = piece.foregroundColor(MihrabPalette.terracotta).underline()
+            case .different, .missing: piece = piece.foregroundColor(MihrabPalette.redAdaptive).underline()
             case .notReached:
                 piece = hidden && !finished ? Text(verbatim: String(repeating: "ـ", count: 4)).foregroundColor(MihrabPalette.textSecondary.opacity(0.35))
                                             : piece.foregroundColor(MihrabPalette.textSecondary.opacity(0.7))
@@ -257,7 +257,7 @@ struct HifzView: View {
                     Text(L10n.t("recite.passage", model.content.quran?.surahs.first { $0.id == item.surah }?.localizedName ?? "\(item.surah)", item.from, item.to))
                         .font(.body.weight(.semibold))
                     Text(L10n.t("hifz.nextReview", Self.when(item, now: model.now))).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
-                    if let weak = weakest(item) { Text(L10n.t("hifz.weakAyah", weak)).font(.caption).foregroundStyle(MihrabPalette.terracotta) }
+                    if let weak = weakest(item) { Text(L10n.t("hifz.weakAyah", weak)).font(.caption).foregroundStyle(MihrabPalette.redAdaptive) }
                     GoldProgressBar(value: item.schedule.strength, height: 5).accessibilityHidden(true)
                 }
             }

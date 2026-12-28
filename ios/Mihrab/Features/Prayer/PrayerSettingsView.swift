@@ -14,7 +14,7 @@ struct PrayerSettingsView: View {
                 HStack {
                     Label(model.settings.location?.name ?? L10n.t("settings.noLocation"), systemImage: "mappin.and.ellipse")
                     Spacer()
-                    Text(model.settings.location?.timeZoneID ?? "").font(.caption).foregroundStyle(.secondary)
+                    Text(model.settings.location?.timeZoneID ?? "").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
                 Button("settings.changeLocation") { showingPicker = true }
                 Button("settings.useCurrentLocation") {
@@ -24,7 +24,7 @@ struct PrayerSettingsView: View {
                     }
                 }
                 Toggle("settings.travelMode", systemImage: "location", isOn: $model.settings.travelMode)
-                Text("settings.travelMode.footer").font(.footnote).foregroundStyle(.secondary)
+                Text("settings.travelMode.footer").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
             }
 
             PageSection {
@@ -32,7 +32,7 @@ struct PrayerSettingsView: View {
                     ForEach(CalculationMethod.allCases) { m in
                         VStack(alignment: .leading) {
                             Text(L10n.t("method.\(m.rawValue)"))
-                            Text(describe(m.parameters)).font(.caption).foregroundStyle(.secondary)
+                            Text(describe(m.parameters)).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                         }
                         .tag(m)
                     }
@@ -156,7 +156,7 @@ struct NotificationSettingsView: View {
                             Text(model.settings.reminders[prayer].enabled
                                  ? (AdhanLibrary.shared.sound(id: model.settings.reminders[prayer].soundID)?.displayName ?? "")
                                  : L10n.t("common.off"))
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(MihrabPalette.textSecondary)
                         }
                     }
                 }
@@ -309,7 +309,7 @@ struct PrayerAlarmSection: View {
     var body: some View {
         PageSection {
             if center.access == .unsupported {
-                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
+                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(MihrabPalette.textSecondary)
             } else {
                 Toggle(isOn: enabled) { Label("alarms.enable", systemImage: "alarm") }
                     .disabled(asking)
@@ -346,10 +346,10 @@ struct PrayerAlarmSection: View {
                             Text(verbatim: "\(next.prayer.localizedName) \(TimeText.time(next.date, zone: model.timeZone, settings: model.settings))")
                         }
                     } else if center.preferences.prayers.isEmpty || center.scheduled == 0 {
-                        Text("alarms.none").foregroundStyle(.secondary)
+                        Text("alarms.none").foregroundStyle(MihrabPalette.textSecondary)
                     }
                     if center.limitReached {
-                        Text("alarms.limit").font(.footnote).foregroundStyle(.secondary)
+                        Text("alarms.limit").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     }
                 }
             }

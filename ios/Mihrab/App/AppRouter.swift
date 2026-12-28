@@ -118,7 +118,7 @@ final class AppRouter {
             "ask": .askAyah(surah: 2, ayah: 255), "scan": .mushafCamera, "voice": .voiceCommands, "hadith": .hadithCheck,
             "groups": .groups, "kids": .kids, "trackers": .trackers, "stats": .stats, "about": .about, "sources": .sources,
             "help": .help, "diagnostics": .diagnostics, "assistant": .assistant, "adhkar": .adhkar("morning"), "page": .page(3),
-            "quranSettings": .quranSettings, "privacy": .privacy, "misbaha": .tasbeeh, "qibla": .qibla,
+            "quranSettings": .quranSettings, "privacy": .privacy, "terms": .terms, "misbaha": .tasbeeh, "qibla": .qibla,
         ]
         if let route = routes[args[i + 1]] { go(route) } else if let tab = AppTab(rawValue: args[i + 1]) { self.tab = tab }
     }

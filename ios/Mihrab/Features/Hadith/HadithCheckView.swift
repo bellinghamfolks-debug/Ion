@@ -26,7 +26,7 @@ struct HadithCheckView: View {
                     .disabled(loading || text.trimmingCharacters(in: .whitespacesAndNewlines).count < 8)
             } footer: { Text("hadithCheck.footer") }
             if loading { HStack(spacing: 12) { ProgressView(); Text("hadithCheck.checking") }.accessibilityElement(children: .combine) }
-            if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
+            if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive) }
             if let result {
                 if result.matches.isEmpty {
                     PageSection("hadithCheck.result") {

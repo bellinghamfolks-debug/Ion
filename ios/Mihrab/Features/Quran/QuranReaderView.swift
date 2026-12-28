@@ -261,7 +261,7 @@ struct SurahHeader: View {
         if let surah {
             VStack(spacing: 4) {
                 Text(surah.nameArabic).font(FontRegistry.quran(scale: 1.1))
-                Text(verbatim: "\(surah.nameTransliterated) · \(surah.nameTranslated)").font(.caption).foregroundStyle(.secondary)
+                Text(verbatim: "\(surah.nameTransliterated) · \(surah.nameTranslated)").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             .frame(maxWidth: .infinity)
             .padding()
@@ -345,8 +345,8 @@ struct AudioMiniPlayer: View {
                 if let c = audio.current {
                     Text(verbatim: "\(audio.surahNameProvider(c.surah)) \(c.surah):\(c.ayah)").font(.subheadline.bold())
                 }
-                Text(audio.reciter?.localizedName ?? "").font(.caption).foregroundStyle(.secondary)
-                if let e = audio.errorMessage { Text(e).font(.caption).foregroundStyle(.red) }
+                Text(audio.reciter?.localizedName ?? "").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
+                if let e = audio.errorMessage { Text(e).font(.caption).foregroundStyle(MihrabPalette.redAdaptive) }
             }
             Spacer()
             Button { audio.previous() } label: { Image(systemName: "backward.fill") }
@@ -416,9 +416,9 @@ struct TafsirSheet: View {
                         if let online {
                             Text(online.translation)
                                 .frame(maxWidth: .infinity, alignment: L10n.isRightToLeft ? .trailing : .leading)
-                            if let f = online.footnotes, !f.isEmpty { Text(f).font(.footnote).foregroundStyle(.secondary) }
+                            if let f = online.footnotes, !f.isEmpty { Text(f).font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
                         } else if onlineFailed {
-                            Text("quran.tafsirOffline").foregroundStyle(.secondary)
+                            Text("quran.tafsirOffline").foregroundStyle(MihrabPalette.textSecondary)
                         } else {
                             ProgressView().accessibilityLabel(Text("common.loading"))
                         }
@@ -434,7 +434,7 @@ struct TafsirSheet: View {
                                 .frame(maxWidth: .infinity, alignment: info.isRightToLeft ? .trailing : .leading)
                                 .environment(\.layoutDirection, info.isRightToLeft ? .rightToLeft : .leftToRight)
                             if let f = entry.footnotes, !f.isEmpty {
-                                Text(f).font(.footnote).foregroundStyle(.secondary)
+                                Text(f).font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                             }
                         } header: {
                             Text(info.title ?? info.key)

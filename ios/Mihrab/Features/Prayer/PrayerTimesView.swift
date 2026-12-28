@@ -223,7 +223,7 @@ struct PrayerRow: View {
                             StarPolygon(points: 8, innerRatio: 0.765).fill(Pigment.green.fill)
                             Image(systemName: "checkmark").font(.caption.weight(.heavy)).foregroundStyle(.white)
                         } else if status == .missed {
-                            Image(systemName: "xmark").font(.caption.weight(.bold)).foregroundStyle(MihrabPalette.terracotta)
+                            Image(systemName: "xmark").font(.caption.weight(.bold)).foregroundStyle(MihrabPalette.redAdaptive)
                         }
                     }
                     .frame(width: 32, height: 32).frame(width: 44, height: 44).contentShape(Rectangle())
@@ -287,7 +287,7 @@ struct MonthlyTimesView: View {
                     HStack {
                         ForEach(Prayer.allCases) { p in
                             VStack {
-                                Text(p.localizedName).font(.caption2).foregroundStyle(.secondary)
+                                Text(p.localizedName).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
                                 Text(TimeText.time(t.time(for: p), zone: model.timeZone, settings: model.settings))
                                     .font(.caption.monospacedDigit())
                             }

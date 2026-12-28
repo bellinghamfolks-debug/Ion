@@ -78,7 +78,7 @@ struct QuranHomeView: View {
                                 Text(L10n.t("quran.juzNumber", juz.id)).font(Theme.headline)
                                 Spacer()
                                 Text(verbatim: "\(store.surahs.first { $0.id == juz.surah }?.localizedName ?? "") \(juz.ayah)")
-                                    .foregroundStyle(.secondary)
+                                    .foregroundStyle(MihrabPalette.textSecondary)
                             }
                         }
                     }
@@ -93,13 +93,13 @@ struct QuranHomeView: View {
                     }
                 default:
                     if bookmarks.isEmpty {
-                        Text("quran.noBookmarks").foregroundStyle(.secondary)
+                        Text("quran.noBookmarks").foregroundStyle(MihrabPalette.textSecondary)
                     }
                     ForEach(bookmarks) { b in
                         NavigationLink(value: Route.surah(b.surah, ayah: b.ayah)) {
                             VStack(alignment: .leading) {
                                 Text(verbatim: "\(store.surahs.first { $0.id == b.surah }?.localizedName ?? "") \(b.surah):\(b.ayah)")
-                                if !b.note.isEmpty { Text(b.note).font(.caption).foregroundStyle(.secondary) }
+                                if !b.note.isEmpty { Text(b.note).font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
                             }
                         }
                     }
@@ -180,7 +180,7 @@ struct QuranSearchResults: View {
     var body: some View {
         Group {
             if results.isEmpty {
-                Text("quran.noResults").foregroundStyle(.secondary)
+                Text("quran.noResults").foregroundStyle(MihrabPalette.textSecondary)
             } else {
                 PageSection(L10n.t("quran.resultsCount", results.count)) {
                     ForEach(results) { hit in
@@ -189,7 +189,7 @@ struct QuranSearchResults: View {
                                 Text(hit.ayah.text).font(FontRegistry.quran(scale: 0.75)).multilineTextAlignment(.trailing)
                                     .accessibilityLabel(Text(verbatim: hit.ayah.spoken.isEmpty ? hit.ayah.text : hit.ayah.spoken))
                                     .environment(\.layoutDirection, .rightToLeft)
-                                Text(verbatim: "\(hit.surahName) \(hit.ayah.reference)").font(.caption).foregroundStyle(.secondary)
+                                Text(verbatim: "\(hit.surahName) \(hit.ayah.reference)").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                             }
                             .frame(maxWidth: .infinity, alignment: .trailing)
                         }

@@ -450,8 +450,8 @@ struct DhikrPickerSheet: View {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(LocalizedStringKey(seq.titleKey)).font(.headline)
                                     Text(seq.steps.map { step in "\(DhikrPreset.preset(step.presetID)?.arabic ?? "") (\(step.count))" }.joined(separator: " · "))
-                                        .font(.caption).foregroundStyle(.secondary).lineLimit(2)
-                                    Text(seq.source).font(.caption2).foregroundStyle(.secondary)
+                                        .font(.caption).foregroundStyle(MihrabPalette.textSecondary).lineLimit(2)
+                                    Text(seq.source).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
                                 }
                                 Spacer()
                                 if misbaha.mode == .sequence(seq.id) { GlyphView(.trackers, size: 20).foregroundStyle(Theme.accent) }
@@ -467,8 +467,8 @@ struct DhikrPickerSheet: View {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(p.arabic).font(FontRegistry.calligraphy(size: 22)).environment(\.layoutDirection, .rightToLeft)
                                     HStack(spacing: 8) {
-                                        Text(L10n.t("misbaha.recommended", p.target)).font(.caption).foregroundStyle(.secondary)
-                                        if let s = p.source { Text(s).font(.caption2).foregroundStyle(.secondary) }
+                                        Text(L10n.t("misbaha.recommended", p.target)).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
+                                        if let s = p.source { Text(s).font(.caption2).foregroundStyle(MihrabPalette.textSecondary) }
                                     }
                                 }
                                 Spacer()
@@ -615,7 +615,7 @@ struct MisbahaStatsSheet: View {
                             .accessibilityLabel(Text("misbaha.last14"))
                         }
                     }
-                    Text("misbaha.privacy").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                    Text("misbaha.privacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
                 }
                 .padding()
             }
@@ -629,7 +629,7 @@ struct MisbahaStatsSheet: View {
     private func stat(_ value: Int, _ key: LocalizedStringKey) -> some View {
         VStack(spacing: 4) {
             Text(TimeText.number(value, settings: model.settings)).font(Theme.display(28)).monospacedDigit()
-            Text(key).font(.caption).foregroundStyle(.secondary)
+            Text(key).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 14)

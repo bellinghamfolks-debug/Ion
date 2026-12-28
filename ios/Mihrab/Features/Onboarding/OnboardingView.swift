@@ -66,8 +66,8 @@ struct OnboardingView: View {
             .accessibilityHidden(true)
             Text("app.name").font(Theme.display(46, weight: .bold)).foregroundStyle(MihrabPalette.goldLight)
             Text("onboarding.welcome.title").font(Theme.display(28)).multilineTextAlignment(.center)
-            Text("onboarding.welcome.body").font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center)
-            Label("onboarding.privacy", systemImage: "lock.shield").font(.footnote).foregroundStyle(.secondary)
+            Text("onboarding.welcome.body").font(.body).foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
+            Label("onboarding.privacy", systemImage: "lock.shield").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
         }
     }
 
@@ -75,7 +75,7 @@ struct OnboardingView: View {
         VStack(spacing: 16) {
             Medallion(systemName: "location.fill", tint: MihrabPalette.goldLight, size: 76)
             Text("onboarding.location.title").font(Theme.display(26)).multilineTextAlignment(.center)
-            Text("onboarding.location.body").foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Text("onboarding.location.body").foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
             Button {
                 Task { await useCurrentLocation() }
             } label: {
@@ -94,7 +94,7 @@ struct OnboardingView: View {
         @Bindable var model = model
         return VStack(alignment: .leading, spacing: 16) {
             Text("onboarding.method.title").font(Theme.display(26))
-            Text("onboarding.method.body").foregroundStyle(.secondary)
+            Text("onboarding.method.body").foregroundStyle(MihrabPalette.textSecondary)
             Picker("settings.method", systemImage: "globe.desk", selection: $model.settings.calculation.method) {
                 ForEach(CalculationMethod.allCases) { Text(L10n.t("method.\($0.rawValue)")).tag($0) }
             }
@@ -124,7 +124,7 @@ struct OnboardingView: View {
         VStack(spacing: 16) {
             Medallion(systemName: "bell", tint: MihrabPalette.goldLight, size: 76)
             Text("onboarding.notifications.title").font(Theme.display(26)).multilineTextAlignment(.center)
-            Text("onboarding.notifications.body").foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Text("onboarding.notifications.body").foregroundStyle(MihrabPalette.textSecondary).multilineTextAlignment(.center)
             Button("onboarding.notifications.allow") {
                 Task {
                     await NotificationService.shared.requestAuthorization()
@@ -234,7 +234,7 @@ struct LocationPickerView: View {
                     }
                     .disabled(locating)
                     if locateFailed {
-                        Text("location.currentFailed").font(.footnote).foregroundStyle(.secondary)
+                        Text("location.currentFailed").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                     }
                 }
                 if !online.isEmpty {
@@ -251,7 +251,7 @@ struct LocationPickerView: View {
                         } label: {
                             VStack(alignment: .leading) {
                                 Text(L10n.isArabic ? city.nameAr : city.nameEn)
-                                Text(city.tz).font(.caption).foregroundStyle(.secondary)
+                                Text(city.tz).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                             }
                         }
                     }

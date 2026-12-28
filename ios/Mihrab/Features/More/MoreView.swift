@@ -92,7 +92,7 @@ struct SettingsView: View {
                     }
                 }
                 .onChange(of: model.language) { _, _ in restartNotice = true }
-                if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(.secondary) }
+                if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
                 Picker("settings.theme", systemImage: "circle.lefthalf.filled", selection: $model.theme) {
                     ForEach(ThemePreference.allCases) { Text(L10n.t("theme.\($0.rawValue)")).tag($0) }
                 }
@@ -110,7 +110,7 @@ struct SettingsView: View {
                 Button { showPicker = true } label: { Label("settings.changeLocation", systemImage: "map") }
                     .accessibilityIdentifier("settings.changeLocation") // l10n-ignore (UI test identifier)
                 Toggle("settings.travelMode", systemImage: "location", isOn: $model.settings.travelMode)
-                Text("settings.travelMode.footer").font(.caption).foregroundStyle(.secondary)
+                Text("settings.travelMode.footer").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             PageSection("settings.display") {
                 Toggle("settings.showImsak", systemImage: "moon.haze", isOn: $model.settings.showImsak)
@@ -264,7 +264,7 @@ struct SourcesView: View {
                 SourceRow(title: "EveryAyah.com", lines: [L10n.t("sources.recitations.detail")], url: "https://everyayah.com")
                 SourceRow(title: "QuranicAudio.com", lines: [L10n.t("sources.recitations.mirror")], url: "https://quranicaudio.com")
                 Text(model.repository.reciters.map(\.localizedName).joined(separator: "، "))
-                    .font(.caption).foregroundStyle(.secondary)
+                    .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
 
             PageSection("sources.section.adhan") {
@@ -303,7 +303,7 @@ private struct SourceRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(verbatim: title).font(.headline)
-            ForEach(lines.filter { !$0.isEmpty }, id: \.self) { Text(verbatim: $0).font(.caption).foregroundStyle(.secondary) }
+            ForEach(lines.filter { !$0.isEmpty }, id: \.self) { Text(verbatim: $0).font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
             if let url, let u = URL(string: url) {
                 Link(destination: u) { Text(verbatim: u.host() ?? url).font(.caption) }
             }
@@ -323,7 +323,7 @@ struct AnnouncementsView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(a.title).font(.headline)
                     Text(a.body)
-                    Text(a.publishedAt, style: .date).font(.caption).foregroundStyle(.secondary)
+                    Text(a.publishedAt, style: .date).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
             }
         }

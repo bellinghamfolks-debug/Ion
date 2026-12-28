@@ -194,7 +194,7 @@ struct TodayScheduleCard: View {
                         row(name: L10n.t("prayer.lastThird"), time: moment.today.lastThird, glyph: .lastThird)
                     }
                     if moment.today.usedHighLatitudeEstimate {
-                        Label("home.highLatitudeNote", systemImage: "info.circle").font(.caption).foregroundStyle(.secondary)
+                        Label("home.highLatitudeNote", systemImage: "info.circle").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                     }
                 }
             }
@@ -229,7 +229,7 @@ struct RamadanDashboardCard: View {
                 }
                 AdaptiveStack(spacing: 16) {
                     VStack(alignment: .leading) {
-                        Text(fastingNow ? "ramadan.untilIftar" : "ramadan.untilSuhoorEnds").font(.caption).foregroundStyle(.secondary)
+                        Text(fastingNow ? "ramadan.untilIftar" : "ramadan.untilSuhoorEnds").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                         CountdownText(target: fastingNow ? moment.today.maghrib : (model.now < moment.today.fajr ? moment.today.fajr : moment.tomorrow.fajr),
                                       font: .title2.monospacedDigit().bold())
                     }
@@ -320,7 +320,7 @@ struct AdhkarReminderCard: View {
                 Medallion(systemName: isMorning ? "sunrise" : "sunset", tint: MihrabPalette.goldAdaptive, size: 46)
                 VStack(alignment: .leading) {
                     Text(isMorning ? "adhkar.morning" : "adhkar.evening").font(.headline)
-                    Text("home.adhkarHint").font(.caption).foregroundStyle(.secondary)
+                    Text("home.adhkarHint").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
                 Spacer()
                 Button("common.open") { router.push(.adhkar(isMorning ? "morning" : "evening")) }
@@ -351,11 +351,11 @@ struct DailyAyahCard: View {
                         .lineSpacing(8)
                         .textSelection(.enabled)
                     if let key = model.translationKey, let t = model.translations?.text(key: key, surah: ref.surah, ayah: ref.ayah) {
-                        Text(t.text).font(.callout).foregroundStyle(.secondary)
+                        Text(t.text).font(.callout).foregroundStyle(MihrabPalette.textSecondary)
                     }
                     HStack {
                         Text(verbatim: "\(store.surahs.first { $0.id == ref.surah }?.localizedName ?? "") \(ref.surah):\(ref.ayah)")
-                            .font(.caption).foregroundStyle(.secondary)
+                            .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                         Spacer()
                         ShareLink(item: "\(ayah.text)\n— \(ref.surah):\(ref.ayah)") {
                             Image(systemName: "square.and.arrow.up").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle())
@@ -412,11 +412,11 @@ struct DailyHadithCard: View {
                     }
                     if expanded {
                         if !h.explanation.isEmpty {
-                            Text(h.explanation).font(.callout).foregroundStyle(.secondary)
+                            Text(h.explanation).font(.callout).foregroundStyle(MihrabPalette.textSecondary)
                         }
                         ForEach(h.hints, id: \.self) { hint in
                             Label { Text(hint).font(.callout) } icon: { StarPolygon(points: 8, innerRatio: 0.7).fill(Pigment.saffron.fill).frame(width: 10, height: 10) }
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(MihrabPalette.textSecondary)
                         }
                     }
                     if !h.explanation.isEmpty || !h.hints.isEmpty {
@@ -453,7 +453,7 @@ struct InsightsCard: View {
                     SectionTitle(key: "home.insights", systemImage: "lightbulb")
                     Text(L10n.t("insights.week", total, 35)).font(.callout)
                     if streak > 1 { Text(L10n.t("insights.streak", streak)).font(.callout) }
-                    Text("insights.gentle").font(.caption).foregroundStyle(.secondary)
+                    Text("insights.gentle").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
             }
         }
@@ -473,7 +473,7 @@ struct UpcomingOccasionCard: View {
                     Medallion(systemName: "calendar", size: 46)
                     VStack(alignment: .leading) {
                         Text(L10n.t("occasion.\(next.kind.rawValue)")).font(.headline)
-                        Text(TimeText.hijri(next.hijri, settings: model.settings)).font(.caption).foregroundStyle(.secondary)
+                        Text(TimeText.hijri(next.hijri, settings: model.settings)).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                     }
                     Spacer()
                     Text(days == 0 ? L10n.t("common.today") : L10n.t("common.inDays", days)).font(.subheadline.weight(.semibold))
@@ -530,7 +530,7 @@ struct ContentMissingNotice: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("content.missing").font(.callout)
-            if case .failed(let message) = model.content.state { Text(message).font(.caption).foregroundStyle(.red) }
+            if case .failed(let message) = model.content.state { Text(message).font(.caption).foregroundStyle(MihrabPalette.redAdaptive) }
             Button("content.retry") { Task { await model.content.checkForUpdates() } }.buttonStyle(PillButtonStyle())
         }
     }

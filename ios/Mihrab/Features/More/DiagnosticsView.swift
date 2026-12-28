@@ -78,7 +78,7 @@ struct DiagnosticsView: View {
                     ContactDeveloperButton(titleKey: "diag.emailAbout", systemImage: "envelope", subjectKey: "diag.title",
                                            extra: L10n.t("diag.reference", id))
                 }
-                if let error = center.sendError { Text(error).font(.caption).foregroundStyle(MihrabPalette.terracotta) }
+                if let error = center.sendError { Text(error).font(.caption).foregroundStyle(MihrabPalette.redAdaptive) }
                 Button { fileURL = center.exportFile(note: note) } label: { Label("diag.export", systemImage: "doc.badge.arrow.up") }
                     .disabled(center.report.isEmpty)
                 if let fileURL {
@@ -110,6 +110,6 @@ struct DiagnosticsView: View {
     }
 
     private func color(_ level: HealthCheck.Level) -> Color {
-        switch level { case .ok: return MihrabPalette.emeraldAdaptive; case .warning: return MihrabPalette.gold; case .problem: return MihrabPalette.terracotta }
+        switch level { case .ok: return MihrabPalette.emeraldAdaptive; case .warning: return MihrabPalette.goldAdaptive; case .problem: return MihrabPalette.redAdaptive }
     }
 }

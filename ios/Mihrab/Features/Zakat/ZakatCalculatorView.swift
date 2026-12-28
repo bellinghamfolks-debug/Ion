@@ -19,7 +19,7 @@ struct ZakatCalculatorView: View {
         let result = ZakatCalculator.calculate(effectiveInput)
         List {
             PageSection {
-                Text("zakat.intro").font(.footnote).foregroundStyle(.secondary)
+                Text("zakat.intro").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                 Picker("zakat.currency", selection: $currency) {
                     ForEach(Self.currencies, id: \.self) { code in
                         Text(verbatim: currencyName(code)).tag(code)
@@ -54,18 +54,18 @@ struct ZakatCalculatorView: View {
                 LabeledContent("zakat.total", value: format(result.totalZakatable))
                 LabeledContent("zakat.nisab", value: result.nisabValue > 0 ? format(result.nisabValue) : L10n.t("zakat.enterPrice"))
                 if !input.hawlCompleted {
-                    Text("zakat.noHawl").foregroundStyle(.secondary)
+                    Text("zakat.noHawl").foregroundStyle(MihrabPalette.textSecondary)
                 } else if result.nisabValue == 0 {
                     Text(LocalizedStringKey(prices.isLoading ? "zakat.loadingPrices" : "zakat.needPrice")).foregroundStyle(.orange)
                 } else if result.reachesNisab {
                     LabeledContent("zakat.due") { Text(format(result.zakatDue)).font(.title3.bold()).foregroundStyle(Theme.accent) }
                 } else {
-                    Text("zakat.belowNisab").foregroundStyle(.secondary)
+                    Text("zakat.belowNisab").foregroundStyle(MihrabPalette.textSecondary)
                 }
             }
             .accessibilityElement(children: .contain)
             PageSection {
-                Text("zakat.disclaimer").font(.footnote).foregroundStyle(.secondary)
+                Text("zakat.disclaimer").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
                 NavigationLink(value: Route.zakatFitr) { Text("zakat.fitr.title") }
                 Button("common.reset", role: .destructive) {
                     input = ZakatInput()
@@ -100,16 +100,16 @@ struct ZakatCalculatorView: View {
         if prices.isLoading {
             HStack(spacing: 8) {
                 ProgressView().accessibilityHidden(true)
-                Text("zakat.loadingPrices").font(.caption).foregroundStyle(.secondary)
+                Text("zakat.loadingPrices").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             .accessibilityElement(children: .combine)
         } else if let q = prices.quote(for: currency) {
-            Text(L10n.t("zakat.pricesUpdated", q.updatedText)).font(.caption).foregroundStyle(.secondary)
+            Text(L10n.t("zakat.pricesUpdated", q.updatedText)).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             Button {
                 Task { await prices.load(currency: currency, force: true); applyPrices(overwrite: true) }
             } label: { Label("zakat.refreshPrices", systemImage: "arrow.clockwise") }
         } else {
-            Text("zakat.pricesOffline").font(.caption).foregroundStyle(.secondary)
+            Text("zakat.pricesOffline").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             Button {
                 Task { await prices.load(currency: currency, force: true); applyPrices(overwrite: true) }
             } label: { Label("zakat.refreshPrices", systemImage: "arrow.clockwise") }
@@ -169,7 +169,7 @@ struct DecimalField: View {
                     .onChange(of: text) { _, t in
                         if let d = Self.parse(t) { if d != value { value = d } } else if t.isEmpty { value = 0 }
                     }
-                if let unit { Text(unit).foregroundStyle(.secondary).accessibilityHidden(true) }
+                if let unit { Text(unit).foregroundStyle(MihrabPalette.textSecondary).accessibilityHidden(true) }
             }
             .frame(width: 140)
         }
@@ -239,7 +239,7 @@ struct ZakatAlFitrView: View {
                     LabeledContent("zakat.fitr.cost", value: (kg * pricePerKg).formatted(.currency(code: currency)))
                 }
             }
-            PageSection { Text("zakat.fitr.timing") ; Text("zakat.fitr.note").foregroundStyle(.secondary) }
+            PageSection { Text("zakat.fitr.timing") ; Text("zakat.fitr.note").foregroundStyle(MihrabPalette.textSecondary) }
                 .font(.footnote)
         }
         .mihrabScreen(.worship)

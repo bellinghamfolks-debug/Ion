@@ -137,12 +137,15 @@ final class MihrabScreenshotTests: XCTestCase {
         shot("50-onboarding")
     }
 
-    /// Every other screen, opened directly. SHOT_ONLY limits the list ("settings,hajj").
-    func test08_AllScreens() {
-        let all = ["home", "prayer", "quran", "worship", "more", "settings", "notifications", "prayerSettings", "monthly", "ramadan", "lastTen", "eid",
+    /// Every screen the app can open directly.
+    private static let screens = ["home", "prayer", "quran", "worship", "more", "settings", "notifications", "prayerSettings", "monthly", "ramadan", "lastTen", "eid",
                    "zakat", "calendar", "hajj", "umrah", "tawaf", "sai", "travel", "khatma", "hifz", "recite", "meaning", "ask", "scan", "voice",
                    "hadith", "groups", "kids", "trackers", "stats", "about", "sources", "help", "diagnostics", "assistant", "adhkar", "page",
-                   "quranSettings", "privacy", "misbaha", "qibla"]
+                   "quranSettings", "privacy", "terms", "misbaha", "qibla"]
+
+    /// SHOT_ONLY limits the list ("settings,hajj").
+    func test08_AllScreens() {
+        let all = Self.screens
         let only = ProcessInfo.processInfo.environment["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
         for name in all where only?.contains(name) ?? true {
             launch(["-uitest.open", name, "-uitest.heading", "236"])
@@ -161,5 +164,42 @@ final class MihrabScreenshotTests: XCTestCase {
                 shot("s-large-\(name)")
             }
         }
+    }
+
+    /// Apple's accessibility audit on every screen: at the usual text size for descriptions, traits,
+    /// touch areas, contrast and clipping, and at the largest size for clipping. Findings are
+    /// attached as one table instead of failing, so the whole app is seen in one run.
+    func test09_AuditAllScreens() throws {
+        guard #available(iOS 17.0, *) else { throw XCTSkip("Requires iOS 17") }
+        let only = ProcessInfo.processInfo.environment["SHOT_ONLY"].map { $0.split(separator: ",").map(String.init) }
+        var rows = ["screen\ttext\ttype\tfinding\telement\tlabel\tframe"]
+        func audit(_ name: String, _ text: String, _ types: XCUIAccessibilityAuditType) {
+            var found = 0
+            do {
+                try app.performAccessibilityAudit(for: types) { issue in
+                    found += 1
+                    let e = issue.element, label = (e?.label ?? "").replacingOccurrences(of: "\n", with: " ").prefix(80)
+                    let f = e?.frame ?? .zero
+                    let hidden = e.map { !$0.isHittable } ?? false
+                    rows.append([name, text, "\(issue.auditType.rawValue)", issue.compactDescription, "\(e?.elementType.rawValue ?? 0)\(hidden ? " covered" : "")",
+                                 String(label), "\(Int(f.minX)),\(Int(f.minY)),\(Int(f.width)),\(Int(f.height))"].joined(separator: "\t"))
+                    return true
+                }
+            } catch { rows.append("\(name)\t\(text)\terror\t\(error.localizedDescription)") }
+            rows.append("\(name)\t\(text)\tdone\t\(found)")
+        }
+        for name in Self.screens where only?.contains(name) ?? true {
+            launch(["-uitest.open", name, "-uitest.heading", "236"])
+            sleep(3)
+            audit(name, "usual", .all)
+            launch(["-uitest.open", name, "-uitest.heading", "236", "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"])
+            sleep(3)
+            audit(name, "largest", [.textClipped, .dynamicType])
+            shot("l-\(name)")
+        }
+        let table = XCTAttachment(string: rows.joined(separator: "\n"))
+        table.name = "audit"
+        table.lifetime = .keepAlways
+        add(table)
     }
 }

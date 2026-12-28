@@ -121,7 +121,7 @@ struct AskAyahView: View {
                 }
             } footer: { Text("ask.footer") }
             if loading { HStack(spacing: 12) { ProgressView(); Text("ask.reading") }.accessibilityElement(children: .combine) }
-            if let error { Text(error).foregroundStyle(MihrabPalette.terracotta) }
+            if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive) }
             if let answer {
                 PageSection("ask.answer") {
                     Text(answer.answered ? answer.answer : L10n.t("ask.notFound")).textSelection(.enabled)

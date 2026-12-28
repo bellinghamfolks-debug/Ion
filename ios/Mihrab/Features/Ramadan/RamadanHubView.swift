@@ -55,8 +55,8 @@ struct RamadanHubView: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("ramadan.countdownTitle").font(.headline)
                         Text(L10n.t("ramadan.daysUntil", days)).font(.largeTitle.bold())
-                        Text(gregorian(start)).foregroundStyle(.secondary)
-                        Text("ramadan.dateNote").font(.caption).foregroundStyle(.secondary)
+                        Text(gregorian(start)).foregroundStyle(MihrabPalette.textSecondary)
+                        Text("ramadan.dateNote").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                     }
                     .accessibilityElement(children: .combine)
                 }
@@ -71,9 +71,9 @@ struct RamadanHubView: View {
                         if let t = ScheduleEngine.times(for: day, settings: model.settings) {
                             HStack {
                                 Text(TimeText.number(i + 1, settings: model.settings)).frame(width: 28).bold()
-                                Text(gregorian(day, style: .short)).foregroundStyle(.secondary)
+                                Text(gregorian(day, style: .short)).foregroundStyle(MihrabPalette.textSecondary)
                                 Spacer()
-                                Text(time(t.imsak)).foregroundStyle(.secondary)
+                                Text(time(t.imsak)).foregroundStyle(MihrabPalette.textSecondary)
                                 Text(time(t.fajr)).frame(minWidth: 56)
                                 Text(time(t.maghrib)).frame(minWidth: 56).bold()
                             }
@@ -96,11 +96,11 @@ struct RamadanHubView: View {
                 PageSection("ramadan.eid") {
                     LabeledContent("occasion.eidAlFitr", value: gregorian(eid))
                     let d = daysBetween(model.today, eid)
-                    if d > 0 { Text(L10n.t("ramadan.daysUntil", d)).foregroundStyle(.secondary) }
+                    if d > 0 { Text(L10n.t("ramadan.daysUntil", d)).foregroundStyle(MihrabPalette.textSecondary) }
                     if let guide = ContentRepository.guide("eidFitr") {
                         NavigationLink(value: Route.guide(guide.id)) { MihrabRowLabel(title: L10n.t("ramadan.eidGuide"), systemImage: "sparkles") }
                     }
-                    Text("ramadan.eidNote").font(.caption).foregroundStyle(.secondary)
+                    Text("ramadan.eidNote").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
             }
         }
@@ -124,7 +124,7 @@ struct RamadanHubView: View {
 
     private func timeTile(_ title: LocalizedStringKey, _ date: Date, systemImage: String) -> some View {
         VStack(alignment: .leading) {
-            Label(title, systemImage: systemImage).font(.caption).foregroundStyle(.secondary)
+            Label(title, systemImage: systemImage).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             Text(time(date)).font(.title2.bold().monospacedDigit())
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -223,7 +223,7 @@ struct RamadanAlarmSection: View {
     var body: some View {
         PageSection {
             if center.access == .unsupported {
-                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(.secondary)
+                Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(MihrabPalette.textSecondary)
             } else {
                 Toggle("ramadanAlarm.suhoorToggle", systemImage: "alarm", isOn: allowed(
                     get: { center.ramadan.suhoorMinutesBeforeFajr != nil }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 ? 45 : nil }))

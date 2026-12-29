@@ -307,6 +307,7 @@ private struct NewHifzSheet: View {
                     ForEach(model.content.quran?.surahs ?? []) { Text(verbatim: "\($0.id). \($0.localizedName)").tag($0.id) }
                 }
                 .onChange(of: surah) { _, _ in from = 1; to = min(5, count) }
+                .wrappingPickers()
                 Stepper(value: $from, in: 1...max(1, count)) { Text(L10n.t("recite.fromAyah", from)) }
                     .onChange(of: from) { _, v in to = min(max(to, v), v + 49) }
                 Stepper(value: $to, in: from...max(from, min(count, from + 49))) { Text(L10n.t("recite.toAyah", to)) }

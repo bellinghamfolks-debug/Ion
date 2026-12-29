@@ -30,6 +30,7 @@ case $PART in
   audit*) T=(-only-testing:MihrabUITests/MihrabScreenshotTests/test09_AuditAllScreens); export TEST_RUNNER_SHOT_SHARD="${PART#audit}/3";;
 esac
 
+rm -f /tmp/mihrab-tour*
 ok=1
 for try in 1 2 3; do
   rm -rf r.xcresult
@@ -45,6 +46,7 @@ if [ $ok -ne 0 ]; then
   xcrun simctl spawn "$UDID" log show --last 15m --style compact --predicate 'process == "Mihrab" AND eventMessage CONTAINS "MIHRAB-HANG"' 2>/dev/null | tail -150 || true
 fi
 [ "$PART" = unit ] && exit $ok
+[ -f /tmp/mihrab-tour-times ] && echo "QQ main thread held (ms): $(cat /tmp/mihrab-tour-times)"
 
 mkdir -p shots && xcrun xcresulttool export attachments --path r.xcresult --output-path shots > /dev/null || true
 cd shots && for f in *.png; do [ -f "$f" ] && sips -Z 1100 "$f" > /dev/null; done

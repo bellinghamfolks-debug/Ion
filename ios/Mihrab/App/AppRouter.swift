@@ -115,9 +115,15 @@ final class AppRouter {
             let line = (try? String(contentsOfFile: "/tmp/mihrab-tour", encoding: .utf8)) ?? "" // l10n-ignore (test file)
             if line != last {
                 last = line
-                openForTesting(line.split(separator: " ").first.map(String.init) ?? "")
+                let name = line.split(separator: " ").first.map(String.init) ?? ""
+                let start = ContinuousClock.now
+                openForTesting(name)
                 // This task runs on the main thread, so it goes on only when the screen is drawn.
                 try? await Task.sleep(for: .milliseconds(900))
+                // How long the main thread was held beyond the wait: a screen that is slow to open.
+                let held = Int((ContinuousClock.now - start - .milliseconds(900)) / .milliseconds(1))
+                let times = (try? String(contentsOfFile: "/tmp/mihrab-tour-times", encoding: .utf8)) ?? "" // l10n-ignore (test file)
+                try? (times + "\(name)=\(held) ").write(toFile: "/tmp/mihrab-tour-times", atomically: true, encoding: .utf8) // l10n-ignore (test file)
                 try? line.write(toFile: "/tmp/mihrab-tour-shown", atomically: true, encoding: .utf8) // l10n-ignore (test file)
             }
             try? await Task.sleep(for: .milliseconds(200))

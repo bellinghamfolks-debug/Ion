@@ -155,7 +155,7 @@ final class MihrabScreenshotTests: XCTestCase {
     private func visit(_ name: String) {
         let ask = "\(name) \(UUID().uuidString)"
         try? ask.write(toFile: "/tmp/mihrab-tour", atomically: true, encoding: .utf8)
-        for _ in 0..<100 {
+        for _ in 0..<450 { // a busy runner can take more than 20 seconds
             if (try? String(contentsOfFile: "/tmp/mihrab-tour-shown", encoding: .utf8)) == ask { break }
             usleep(200_000)
         }
@@ -176,7 +176,8 @@ final class MihrabScreenshotTests: XCTestCase {
         if restore.exists { restore.tap(); sleep(2); shot("s-alert"); app.alerts.buttons.firstMatch.tap(); sleep(1) }
         visit("settings")
         let place = app.buttons["settings.changeLocation"]
-        for _ in 0..<12 where !(place.exists && place.isHittable) { app.swipeDown() }
+        // Clear of the bar at the top, which would take the tap.
+        for _ in 0..<12 where !(place.exists && place.isHittable && place.frame.minY > 220) { app.swipeDown() }
         let cancel = app.buttons["location.cancel"]
         for _ in 0..<3 where place.exists && !cancel.exists { sleep(2); place.tap(); sleep(3) } // the first tap may only stop the list
         shot("s-picker")

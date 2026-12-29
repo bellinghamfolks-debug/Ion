@@ -430,6 +430,20 @@ extension Picker where Label == RowLabel {
     }
 }
 
+/// A menu keeps its chosen value on one line and cuts it at the largest text sizes ("ريال سعـ…").
+/// There, the picker opens a page of its own instead, and its value wraps.
+private struct WrappingPickers: ViewModifier {
+    @Environment(\.dynamicTypeSize) private var typeSize
+    func body(content: Content) -> some View {
+        if typeSize.isAccessibilitySize { content.pickerStyle(.navigationLink) } else { content }
+    }
+}
+
+extension View {
+    /// For lists inside a `NavigationStack`. A picker with a style of its own keeps it.
+    func wrappingPickers() -> some View { modifier(WrappingPickers()) }
+}
+
 /// A section of a list on Mihrab's paper: a named band, then ruled rows across the whole page.
 struct PageSection<Content: View, Header: View, Footer: View>: View {
     private let content: Content
@@ -443,6 +457,7 @@ struct PageSection<Content: View, Header: View, Footer: View>: View {
     var body: some View {
         Section {
             content
+                .wrappingPickers()
                 .labelStyle(TileLabelStyle())
                 .labeledContentStyle(PaperValueStyle())
                 .listRowBackground(MihrabPalette.surface)

@@ -6,14 +6,16 @@ import PrayerKit
 struct PrayerSettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var showingPicker = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         @Bindable var model = model
+        let row = typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading)) : AnyLayout(HStackLayout())
         List {
             PageSection("settings.location") {
-                HStack {
+                row {
                     Label(model.settings.location?.name ?? L10n.t("settings.noLocation"), systemImage: "mappin.and.ellipse")
-                    Spacer()
+                    if !typeSize.isAccessibilitySize { Spacer() }
                     Text(model.settings.location?.timeZoneID ?? "").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                 }
                 Button("settings.changeLocation") { showingPicker = true }

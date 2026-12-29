@@ -77,6 +77,8 @@ struct PrayerStatusRow: View {
             }
         }
         .accessibilityElement(children: .combine)
+        .accessibilityLabel(Text(verbatim: prayer.localizedName))
+        .accessibilityValue(Text(verbatim: status.map { L10n.t("status.\($0.rawValue)") } ?? L10n.t("trackers.notLogged")))
     }
 }
 

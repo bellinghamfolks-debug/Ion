@@ -95,7 +95,8 @@ struct QuranReaderView: View {
             MushafPager(page: Binding(get: { p }, set: { start = .page($0) }), pageCount: store.pageCount) { page in
                 AnyView(MushafPageContent(page: page, theme: theme,
                                           onSelect: { selected = $0 },
-                                          onVisible: { markVisible($0) })
+                                          onVisible: { markVisible($0) },
+                                          onTurn: { start = .page($0) })
                     .environment(model)
                     .environment(\.modelContext, context))
             }
@@ -469,6 +470,7 @@ struct MushafPageContent: View {
     let theme: QuranTheme
     var onSelect: (Ayah) -> Void
     var onVisible: (Ayah) -> Void
+    var onTurn: (Int) -> Void
 
     @Environment(AppModel.self) private var model
     @State private var ayahs: [Ayah] = []
@@ -498,13 +500,21 @@ struct MushafPageContent: View {
                         .accessibilityAction(named: Text("quran.ayahActionsShort")) { onSelect(ayah) }
                         .onAppear { onVisible(ayah) }
                 }
-                ZStack {
-                    StarPolygon(points: 8, innerRatio: 0.78).stroke(theme.marker, lineWidth: 1)
-                    Text(verbatim: TimeText.arabicDigits(page)).font(.system(size: 12, weight: .semibold, design: .serif)).foregroundStyle(theme.marker)
+                // Pages turn with a swipe, and with these buttons for anyone who cannot swipe.
+                HStack {
+                    turn(to: page - 1, "quran.previousPage", "chevron.backward")
+                    Spacer()
+                    ZStack {
+                        StarPolygon(points: 8, innerRatio: 0.78).stroke(theme.marker, lineWidth: 1)
+                        Text(verbatim: TimeText.arabicDigits(page)).font(.system(size: 12, weight: .semibold, design: .serif)).foregroundStyle(theme.marker)
+                    }
+                    .frame(width: 36, height: 36)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(L10n.t("quran.pageNumber", page)))
+                    Spacer()
+                    turn(to: page + 1, "quran.nextPage", "chevron.forward")
                 }
-                .frame(width: 36, height: 36)
-                .padding(.vertical, 18)
-                .accessibilityLabel(Text(L10n.t("quran.pageNumber", page)))
+                .padding(.horizontal, 12).padding(.vertical, 12)
             }
             .padding(.vertical, 8)
         }
@@ -514,6 +524,18 @@ struct MushafPageContent: View {
         .onChange(of: page) { _, _ in load() }
         .onChange(of: model.quranTextStyle) { _, _ in load() }
         .onChange(of: model.translationKey) { _, _ in load() }
+    }
+
+    @ViewBuilder
+    private func turn(to target: Int, _ name: LocalizedStringKey, _ symbol: String) -> some View {
+        let exists = target >= 1 && target <= (model.content.quran?.pageCount ?? 604)
+        Button { onTurn(target) } label: {
+            Image(systemName: symbol).font(.body.weight(.semibold)).foregroundStyle(theme.marker)
+                .frame(minWidth: 48, minHeight: 48).contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(Text(name))
+        .opacity(exists ? 1 : 0).disabled(!exists).accessibilityHidden(!exists)
     }
 
     private func load() {

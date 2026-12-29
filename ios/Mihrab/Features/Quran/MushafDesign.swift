@@ -207,7 +207,11 @@ struct MushafPager: UIViewControllerRepresentable {
         context.coordinator.parent = self
         if let current = pvc.viewControllers?.first as? PageHost, current.page != page {
             let forward = page > current.page
-            pvc.setViewControllers([context.coordinator.controller(for: page)], direction: forward ? .forward : .reverse, animated: true)
+            let next = context.coordinator.controller(for: page)
+            pvc.setViewControllers([next], direction: forward ? .forward : .reverse, animated: true) { _ in
+                // After the page-turn buttons VoiceOver goes on to the new page.
+                if UIAccessibility.isVoiceOverRunning { UIAccessibility.post(notification: .screenChanged, argument: next.view) }
+            }
         }
     }
 

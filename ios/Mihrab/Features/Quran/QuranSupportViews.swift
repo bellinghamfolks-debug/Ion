@@ -17,7 +17,8 @@ struct QuranSettingsView: View {
                     Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                 }
                 VStack(alignment: .leading) {
-                    Text("quran.fontSize")
+                    // Buttons as well as the slider, for anyone who cannot drag; VoiceOver adjusts the slider.
+                    Stepper("quran.fontSize", value: $model.quranFontScale, in: 0.8...2.2, step: 0.1).accessibilityHidden(true)
                     Slider(value: $model.quranFontScale, in: 0.8...2.2, step: 0.1) { Text("quran.fontSize") }
                     Text(verbatim: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ")
                         .font(FontRegistry.quran(scale: model.quranFontScale))

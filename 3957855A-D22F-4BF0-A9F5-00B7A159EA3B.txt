@@ -1,0 +1,120 @@
+quran	usual	description	DONE	0	
+quran	usual	trait	DONE	0	
+quran	usual	detection	DONE	0	
+quran	usual	hitRegion	DONE	0	
+quran	usual	contrast	DONE	0	
+settings	usual	description	DONE	0	
+settings	usual	trait	DONE	0	
+settings	usual	detection	DONE	0	
+settings	usual	hitRegion	DONE	0	
+settings	usual	contrast	DONE	0	
+monthly	usual	description	DONE	0	
+monthly	usual	trait	DONE	0	
+monthly	usual	detection	INCOMPLETE	0	Audit failed to complete in time
+monthly	usual	hitRegion	DONE	0	
+monthly	usual	contrast	Contrast failed	48	٥:٠١ ص	369,860,42,16
+monthly	usual	contrast	Contrast failed	48	٦:٢٤ ص	301,860,42,16
+monthly	usual	contrast	Contrast failed	48	١١:٤٤ ص	229,860,49,16
+monthly	usual	contrast	Contrast failed	48	٢:٤٤ م	168,860,34,16
+monthly	usual	contrast	Contrast failed	48	٥:٠٤ م	100,860,34,16
+monthly	usual	contrast	Contrast failed	48	٦:٣٤ م	32,860,34,16
+monthly	usual	contrast	DONE	6	
+eid	usual	description	DONE	0	
+eid	usual	trait	DONE	0	
+eid	usual	detection	DONE	0	
+eid	usual	hitRegion	DONE	0	
+eid	usual	contrast	DONE	0	
+hajj	usual	description	DONE	0	
+hajj	usual	trait	DONE	0	
+hajj	usual	detection	DONE	0	
+hajj	usual	hitRegion	DONE	0	
+hajj	usual	contrast	DONE	0	
+sai	usual	description	DONE	0	
+sai	usual	trait	DONE	0	
+sai	usual	detection	INCOMPLETE	0	Audit failed to complete in time
+sai	usual	hitRegion	DONE	0	
+sai	usual	contrast	Contrast failed	48	من الصفا إلى المروة	143,555,152,26
+sai	usual	contrast	Contrast failed	48	يُحوَّل صوتك إلى نص عبر خدمة التعرف من Apple، ولا يصل إلى محراب ولا يُحفظ فيه.	19,665,399,37
+sai	usual	contrast	Contrast failed	48	على الصفا والمروة: يقرأ الآية عند الدنو من الصفا، ثم يستقبل القبلة ويوحد الله وي	37,739,371,37
+sai	usual	contrast	Contrast failed	48	تراجع	300,601,92,44
+sai	usual	contrast	Contrast failed	48	العدّ بالصوت	153,601,135,44
+sai	usual	contrast	Contrast failed	48	تصفير	47,601,94,44
+sai	usual	contrast	DONE	6	
+hifz	usual	description	DONE	0	
+hifz	usual	trait	DONE	0	
+hifz	usual	detection	DONE	0	
+hifz	usual	hitRegion	DONE	0	
+hifz	usual	contrast	DONE	0	
+ask	usual	description	DONE	0	
+ask	usual	trait	DONE	0	
+ask	usual	detection	DONE	0	
+ask	usual	hitRegion	DONE	0	
+ask	usual	contrast	DONE	0	
+groups	usual	description	DONE	0	
+groups	usual	trait	DONE	0	
+groups	usual	detection	DONE	0	
+groups	usual	hitRegion	DONE	0	
+groups	usual	contrast	Contrast failed	9	فتح المجموعة	0,492,440,48
+groups	usual	contrast	DONE	1	
+stats	usual	description	DONE	0	
+stats	usual	trait	DONE	0	
+stats	usual	detection	DONE	0	
+stats	usual	hitRegion	DONE	0	
+stats	usual	contrast	DONE	0	
+help	usual	description	DONE	0	
+help	usual	trait	DONE	0	
+help	usual	detection	DONE	0	
+help	usual	hitRegion	DONE	0	
+help	usual	contrast	DONE	0	
+adhkar	usual	description	DONE	0	
+adhkar	usual	trait	DONE	0	
+adhkar	usual	detection	DONE	0	
+adhkar	usual	hitRegion	DONE	0	
+adhkar	usual	contrast	DONE	0	
+privacy	usual	description	DONE	0	
+privacy	usual	trait	DONE	0	
+privacy	usual	detection	DONE	0	
+privacy	usual	hitRegion	DONE	0	
+privacy	usual	contrast	DONE	0	
+qibla	usual	description	DONE	0	
+qibla	usual	trait	DONE	0	
+qibla	usual	detection	DONE	0	
+qibla	usual	hitRegion	DONE	0	
+qibla	usual	contrast	Contrast failed	48	حرّك الجهاز على شكل الرقم 8 لمعايرة البوصلة.	93,612,315,21
+qibla	usual	contrast	Contrast failed	48	30	259,433,18,18
+qibla	usual	contrast	Contrast failed	48	120	110,380,20,22
+qibla	usual	contrast	Contrast failed	48	150	101,325,15,19
+qibla	usual	contrast	Contrast failed	48	240	217,225,20,15
+qibla	usual	contrast	Contrast failed	48	330	322,340,15,21
+qibla	usual	contrast	Contrast failed	48	ج	116,269,31,28
+qibla	usual	contrast	Contrast failed	48	الاتجاه من الشمال	323,687,84,16
+qibla	usual	contrast	Contrast failed	48	المسافة إلى الكعبة	31,687,87,16
+qibla	usual	contrast	DONE	9	
+quran	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+settings	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+monthly	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+eid	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+hajj	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+sai	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+hifz	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+ask	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+groups	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+stats	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+help	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+adhkar	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+privacy	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+qibla	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+quran	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+settings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+monthly	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+eid	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+hajj	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+sai	largest	clipped	DONE	0	
+hifz	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+ask	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+groups	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+stats	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+help	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+adhkar	largest	clipped	DONE	0	
+privacy	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+qibla	largest	clipped	INCOMPLETE	0	Audit failed to complete in time

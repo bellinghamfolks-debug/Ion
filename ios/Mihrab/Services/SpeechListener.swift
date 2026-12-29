@@ -23,17 +23,27 @@ final class SpeechListener {
     private var recognizer: SFSpeechRecognizer?
     private var task: SFSpeechRecognitionTask?
     private var hints: [String] = []
+    private var onDevice = false
+    private var attempt = 0
     private var segment = 0
     private var restarts = 0
     private var onText: ((String, Bool) -> Void)?
     private var interruption: NSObjectProtocol?
 
     /// True when speech in this language is recognised on the device itself.
-    static func isOnDevice(_ language: String) -> Bool {
-        SFSpeechRecognizer(locale: Locale(identifier: language))?.supportsOnDeviceRecognition ?? false
+    /// The system answers through another process and can take seconds, so it is never asked on the
+    /// main thread; `knownOnDevice` keeps the answer.
+    static func isOnDevice(_ language: String) async -> Bool {
+        if let known = knownOnDevice[language] { return known }
+        let answer = await Task.detached(priority: .userInitiated) {
+            SFSpeechRecognizer(locale: Locale(identifier: language))?.supportsOnDeviceRecognition ?? false
+        }.value
+        // A "no" is asked again next time: the language may have been downloaded since.
+        if answer { knownOnDevice[language] = true }
+        return answer
     }
 
-    static func isSupported(_ language: String) -> Bool { SFSpeechRecognizer(locale: Locale(identifier: language)) != nil }
+    private(set) static var knownOnDevice: [String: Bool] = [:]
 
     /// - Parameters:
     ///   - hints: words that are likely to be said.
@@ -41,15 +51,21 @@ final class SpeechListener {
     ///     starts by itself after a pause, until `stop()`.
     func start(language: String, hints: [String] = [], onText: @escaping (String, Bool) -> Void) async {
         guard !isListening else { return }
+        attempt += 1
+        let mine = attempt
         problem = nil
         transcript = ""
         guard await Self.askSpeech() else { problem = .speechDenied; return }
         guard await AVAudioApplication.requestRecordPermission() else { problem = .microphoneDenied; return }
+        let onDevice = await Self.isOnDevice(language)
+        // The screen was left, or the button tapped again, while waiting for the answers above.
+        guard mine == attempt, !isListening else { return }
         guard let recognizer = SFSpeechRecognizer(locale: Locale(identifier: language)), recognizer.isAvailable else {
             problem = .unavailable
             return
         }
         self.recognizer = recognizer
+        self.onDevice = onDevice
         self.hints = Array(hints.prefix(100))
         self.onText = onText
         do {
@@ -77,6 +93,7 @@ final class SpeechListener {
     }
 
     func stop() {
+        attempt += 1
         guard isListening else { return }
         isListening = false
         UIApplication.shared.isIdleTimerDisabled = false
@@ -101,7 +118,7 @@ final class SpeechListener {
         request.taskHint = .dictation
         request.contextualStrings = hints
         request.addsPunctuation = false
-        request.requiresOnDeviceRecognition = recognizer.supportsOnDeviceRecognition
+        request.requiresOnDeviceRecognition = onDevice
         sink.request = request
         task = recognizer.recognitionTask(with: request, resultHandler: Self.handler { [weak self] text, isFinal, failed in
             self?.received(text: text, isFinal: isFinal, failed: failed, segment: mine)
@@ -205,8 +222,11 @@ struct ListeningProblemView: View {
 /// Where the sound goes, said before anyone speaks.
 struct ListeningPrivacyNote: View {
     let language: String
+    @State private var onDevice = false
     var body: some View {
-        Label(SpeechListener.isOnDevice(language) ? "voice.onDevice" : "voice.appleService", systemImage: "hand.raised")
+        // Until the system answers, the note says the less private of the two.
+        Label(onDevice || SpeechListener.knownOnDevice[language] == true ? "voice.onDevice" : "voice.appleService", systemImage: "hand.raised")
             .font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
+            .task(id: language) { onDevice = await SpeechListener.isOnDevice(language) }
     }
 }

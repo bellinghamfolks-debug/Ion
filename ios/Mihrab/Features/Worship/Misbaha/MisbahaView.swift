@@ -564,6 +564,7 @@ struct MisbahaSettingsSheet: View {
                             ForEach([33, 99, 100, 300, 1000], id: \.self) { Text(TimeText.number($0, settings: SharedStore.shared.settings)).tag($0) }
                             Text("tasbeeh.noTarget").tag(0)
                         }
+                        .wrappingPickers()
                     }
                 }
                 PageSection {

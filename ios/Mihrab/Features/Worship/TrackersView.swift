@@ -37,6 +37,7 @@ struct TrackersView: View {
                     Text("trackers.notFasting").tag(FastKind?.none)
                     ForEach(FastKind.allCases) { Text(L10n.t("fast.\($0.rawValue)")).tag(FastKind?.some($0)) }
                 }
+                .wrappingPickers()
             }
             PageSection("trackers.quran") {
                 let pages = tracker.quranPages(dayKey: dayKey)

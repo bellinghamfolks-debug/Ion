@@ -153,7 +153,9 @@ final class MihrabUITests: XCTestCase {
             let field = app.textFields["zakat.\(id)"]
             reveal(field)
             XCTAssertTrue(field.exists && field.isHittable, "No field \(id)")
+            sleep(3) // on a slow runner the list still glides after its frame reads the same twice, and a tap only stops it
             field.tap()
+            XCTAssertTrue(app.buttons["keyboard.done"].waitForExistence(timeout: 8), "The tap on \(id) did not start editing")
             field.typeText("12")
             let done = app.buttons["keyboard.done"]
             XCTAssertTrue(done.waitForExistence(timeout: 3), "No Done button for \(id)")

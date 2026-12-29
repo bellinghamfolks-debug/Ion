@@ -16,6 +16,7 @@ struct QuranSettingsView: View {
                     Text("quran.script.simple").tag(QuranTextStyle.simple)
                     Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                 }
+                .wrappingPickers()
                 VStack(alignment: .leading) {
                     // Buttons as well as the slider, for anyone who cannot drag; VoiceOver adjusts the slider.
                     Stepper("quran.fontSize", value: $model.quranFontScale, in: 0.8...2.2, step: 0.1).accessibilityHidden(true)
@@ -59,12 +60,14 @@ struct QuranSettingsView: View {
                     Text("common.none").tag(String?.none)
                     ForEach(installed) { Text($0.title ?? $0.key).tag(String?.some($0.key)) }
                 }
+                .wrappingPickers()
                 NavigationLink(value: Route.translations) { Text("quran.translations") }
             }
             PageSection("quran.recitation") {
                 Picker("quran.reciter", tile: "person.wave.2", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { Text($0.localizedName).tag($0.id) }
                 }
+                .wrappingPickers()
                 NavigationLink(value: Route.reciterDownloads) { Text("quran.downloads") }
             }
             PageSection("quran.dailyGoal") {
@@ -121,6 +124,7 @@ struct TranslationsView: View {
                         Text(verbatim: TimeText.locale(for: model.settings).localizedString(forLanguageCode: code) ?? code).tag(code)
                     }
                 }
+                .wrappingPickers()
                 if loading { ProgressView().accessibilityLabel(Text("common.loading")) }
                 if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive).font(.footnote) }
                 if !loading, error == nil, available.isEmpty {
@@ -195,6 +199,7 @@ struct ReciterDownloadsView: View {
                         Text(r.localizedName).tag(r.id)
                     }
                 }
+                .wrappingPickers()
                 LabeledContent("quran.storageUsed", value: ByteCountFormatter.string(fromByteCount: used, countStyle: .file))
             }
             if let reciter = model.reciter, let store = model.content.quran {

@@ -46,6 +46,14 @@ if [ $ok -ne 0 ]; then
   xcrun simctl spawn "$UDID" log show --last 15m --style compact --predicate 'process == "Mihrab" AND eventMessage CONTAINS "MIHRAB-HANG"' 2>/dev/null | tail -150 || true
 fi
 [ "$PART" = unit ] && exit $ok
+# What the main thread was doing whenever it was held for seconds: any frame of the app's own code is a defect to fix.
+xcrun simctl spawn "$UDID" log show --last 60m --style compact --predicate 'process == "Mihrab" AND eventMessage CONTAINS "MIHRAB-HANG"' 2>/dev/null | python3 -c "
+import re, sys
+for part in re.split(r'MIHRAB-HANG ', sys.stdin.read())[1:]:
+    lines = [l.strip() for l in part.splitlines() if l.strip()]
+    own = [l[:150] for l in lines[1:] if l.startswith('Mihrab')]
+    print('QQ held', lines[0].split(' stack')[0], '| top:', ' / '.join(l[:70] for l in lines[1:3]), '| own:', ' / '.join(own[:4]) or 'none')" || true
+echo "QQ load: $(uptime | sed 's/.*load/load/')"
 [ -f /tmp/mihrab-tour-times ] && echo "QQ main thread held (ms): $(cat /tmp/mihrab-tour-times)"
 
 mkdir -p shots && xcrun xcresulttool export attachments --path r.xcresult --output-path shots > /dev/null || true

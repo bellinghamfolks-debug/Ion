@@ -51,9 +51,11 @@ struct PrayerSettingsView: View {
                 Picker("settings.asr", tile: "sun.min", selection: $model.settings.calculation.asr) {
                     ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
                 }
+                .wrappingPickers()
                 Picker("settings.highLatitude", tile: "snowflake", selection: $model.settings.calculation.highLatitudeRule) {
                     ForEach(HighLatitudeRule.allCases) { Text(L10n.t("highLat.\($0.rawValue)")).tag($0) }
                 }
+                .wrappingPickers()
             } header: { Text("settings.calculation") } footer: { Text("settings.calculation.footer") }
 
             PageSection {
@@ -85,9 +87,11 @@ struct PrayerSettingsView: View {
                     Text("settings.clock.12").tag(12)
                     Text("settings.clock.24").tag(24)
                 }
+                .wrappingPickers()
                 Picker("settings.numerals", tile: "textformat.123", selection: $model.settings.numerals) {
                     ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
+                .wrappingPickers()
             }
 
         }
@@ -226,6 +230,7 @@ struct AdhanSection: View {
                 Picker("adhan.voice", tile: "speaker.wave.3", selection: Binding(get: { currentVoice }, set: setVoice)) {
                     ForEach(voices) { Text($0.displayName).tag($0.id) }
                 }
+                .wrappingPickers()
                 Toggle("adhan.fullInApp", tile: "play.circle", isOn: $fullInApp)
             }
             Button {
@@ -291,6 +296,7 @@ struct PrayerAlertDetail: View {
                     Text("common.off").tag(0)
                     ForEach([5, 10, 15, 20, 30, 45, 60], id: \.self) { Text(L10n.t("notifications.minutes", $0)).tag($0) }
                 }
+                .wrappingPickers()
             }
         }
         .mihrabScreen(.prayer)
@@ -336,6 +342,7 @@ struct PrayerAlarmSection: View {
                         Text("alarms.atTime").tag(0)
                         ForEach(before, id: \.self) { Text(L10n.t("alarms.minutesBefore", $0)).tag($0) }
                     }
+                    .wrappingPickers()
                     Toggle("alarms.adhanSound", tile: "speaker.wave.2", isOn: $center.preferences.adhanSound)
                     Picker("alarms.snooze", tile: "zzz", selection: Binding(
                         get: { center.preferences.snoozeMinutes ?? 0 },
@@ -343,6 +350,7 @@ struct PrayerAlarmSection: View {
                         Text("common.off").tag(0)
                         ForEach([5, 10, 15], id: \.self) { Text(L10n.t("alarms.snoozeMinutes", $0)).tag($0) }
                     }
+                    .wrappingPickers()
                     if let next = center.next {
                         LabeledContent("alarms.next") {
                             Text(verbatim: "\(next.prayer.localizedName) \(TimeText.time(next.date, zone: model.timeZone, settings: model.settings))")

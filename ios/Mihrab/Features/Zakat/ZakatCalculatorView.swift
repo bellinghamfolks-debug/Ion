@@ -25,6 +25,7 @@ struct ZakatCalculatorView: View {
                         Text(verbatim: currencyName(code)).tag(code)
                     }
                 }
+                .wrappingPickers()
             }
             PageSection {
                 DecimalField(title: "zakat.goldPrice", value: $input.goldPricePerGram)
@@ -33,6 +34,7 @@ struct ZakatCalculatorView: View {
                     Text("zakat.nisab.silver").tag(NisabBasis.silver)
                     Text("zakat.nisab.gold").tag(NisabBasis.gold)
                 }
+                .wrappingPickers()
                 pricesStatus
             } header: { Text("zakat.prices") }
             PageSection("zakat.assets") {
@@ -42,6 +44,7 @@ struct ZakatCalculatorView: View {
                 Picker("zakat.goldKarat", selection: $goldKarat) {
                     ForEach([24, 22, 21, 18], id: \.self) { k in Text(L10n.t("zakat.karat", k)).tag(k) }
                 }
+                .wrappingPickers()
                 DecimalField(title: "zakat.silverGrams", value: $input.silverGrams, unit: "zakat.gramUnit", id: "zakat.silverGrams")
                 DecimalField(title: "zakat.trade", value: $input.tradeGoodsValue, id: "zakat.trade")
                 DecimalField(title: "zakat.receivables", value: $input.receivables, id: "zakat.receivables")

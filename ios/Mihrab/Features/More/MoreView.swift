@@ -92,19 +92,23 @@ struct SettingsView: View {
                         Text(verbatim: lang.endonym).tag(lang)
                     }
                 }
+                .wrappingPickers()
                 .onChange(of: model.language) { _, _ in restartNotice = true }
                 if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
                 Picker("settings.theme", tile: "circle.lefthalf.filled", selection: $model.theme) {
                     ForEach(ThemePreference.allCases) { Text(L10n.t("theme.\($0.rawValue)")).tag($0) }
                 }
+                .wrappingPickers()
                 Picker("settings.numerals", tile: "textformat.123", selection: $model.settings.numerals) {
                     ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
+                .wrappingPickers()
                 Picker("settings.clock", tile: "clock", selection: $model.settings.use24HourClock) {
                     Text("settings.clock.system").tag(Bool?.none)
                     Text("settings.clock.12").tag(Bool?.some(false))
                     Text("settings.clock.24").tag(Bool?.some(true))
                 }
+                .wrappingPickers()
             }
             PageSection("settings.location") {
                 LabeledContent { Text(model.settings.location?.name ?? L10n.t("common.notSet")) } label: { RowLabel("settings.currentLocation", "mappin.and.ellipse") }

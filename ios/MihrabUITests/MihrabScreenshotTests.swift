@@ -219,14 +219,17 @@ final class MihrabScreenshotTests: XCTestCase {
             add(a)
         }
         launch(["-uitest.tour", "-uitest.heading", "236"])
+        // The pictures come first: an audit changes the text size and can leave the screen before on show.
+        for name in Self.wanted { visit(name); shot("a-\(name)") } // the contrast findings are checked against these
         for name in Self.wanted {
             visit(name)
-            shot("a-\(name)") // the pixels the contrast findings are checked against
             attach(app.debugDescription, "tree-\(name)") // what VoiceOver is given, in order
             audit(name, "usual", ["description", "trait", "detection", "hitRegion", "contrast"])
         }
+        for name in Self.wanted { visit(name); audit(name, "usual", ["clipped"]) } // it tries the larger sizes by itself
         launch(["-uitest.tour", "-uitest.heading", "236"] + Self.largest)
-        for name in Self.wanted { visit(name); shot("l-\(name)"); audit(name, "largest", ["clipped"]) }
+        for name in Self.wanted { visit(name); shot("l-\(name)") }
+        for name in Self.wanted { visit(name); audit(name, "largest", ["clipped"]) }
         attach(rows.joined(separator: "\n"), "audit")
     }
 }

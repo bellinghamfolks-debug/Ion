@@ -435,12 +435,17 @@ extension Picker where Label == RowLabel {
 private struct WrappingPickers: ViewModifier {
     @Environment(\.dynamicTypeSize) private var typeSize
     func body(content: Content) -> some View {
-        if typeSize.isAccessibilitySize { content.pickerStyle(.navigationLink) } else { content }
+        if typeSize.isAccessibilitySize {
+            // The second style is the value's: the system's grey is under 4.5:1.
+            content.pickerStyle(.navigationLink).foregroundStyle(MihrabPalette.textPrimary, MihrabPalette.textSecondary)
+        } else {
+            content
+        }
     }
 }
 
 extension View {
-    /// For lists inside a `NavigationStack`. A picker with a style of its own keeps it.
+    /// For a menu picker in a list inside a `NavigationStack`.
     func wrappingPickers() -> some View { modifier(WrappingPickers()) }
 }
 
@@ -457,7 +462,6 @@ struct PageSection<Content: View, Header: View, Footer: View>: View {
     var body: some View {
         Section {
             content
-                .wrappingPickers()
                 .labelStyle(TileLabelStyle())
                 .labeledContentStyle(PaperValueStyle())
                 .listRowBackground(MihrabPalette.surface)

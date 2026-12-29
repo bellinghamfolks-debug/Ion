@@ -231,6 +231,7 @@ struct RamadanAlarmSection: View {
                     Picker("ramadanAlarm.suhoorBefore", tile: "timer", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
                         ForEach([15, 20, 30, 45, 60, 75, 90, 120], id: \.self) { Text(L10n.t("ramadanAlarm.beforeFajr", $0)).tag($0) }
                     }
+                    .wrappingPickers()
                 }
                 Toggle("ramadanAlarm.imsakToggle", tile: "moon.haze", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
                 Toggle("ramadanAlarm.iftarToggle", tile: "sunset", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))

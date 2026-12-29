@@ -152,20 +152,28 @@ struct DecimalField: View {
     @State private var text = ""
     @FocusState private var focused: Bool
 
-    /// The field itself is the one VoiceOver element of the row (its name, unit and value), so a
-    /// double-tap always starts editing; the visible label is for sight only. Tapping anywhere on
-    /// the row edits too, and "Done" above the number pad closes it.
+    /// The field itself is the one VoiceOver element of the row (its name, unit and value) and it
+    /// spans the row under the visible label, so a tap anywhere lands on it. (Asking for the focus
+    /// from a tap beside the field was now and then ignored after scrolling, and VoiceOver's
+    /// double-tap lands in the middle of the row.) "Done" above the number pad closes it.
     var body: some View {
-        HStack(alignment: .center, spacing: 10) {
-            Text(title)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .accessibilityHidden(true)
+        ZStack {
+            // The strips above and below the field, which is only as tall as its text.
+            Color.clear.contentShape(Rectangle()).onTapGesture { focused = true }.accessibilityHidden(true)
+            HStack(alignment: .center, spacing: 10) {
+                Text(title)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                Color.clear.frame(width: 140, height: 1)
+            }
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
             HStack(spacing: 6) {
                 TextField(text: $text, prompt: Text(verbatim: "0").foregroundStyle(MihrabPalette.textSecondary)) { Text(title) }
                     .keyboardType(.decimalPad)
                     .multilineTextAlignment(.trailing)
                     .focused($focused)
+                    .frame(maxWidth: .infinity, minHeight: 44)
                     .accessibilityLabel(unit.map { Text(title) + Text(verbatim: "، ") + Text($0) } ?? Text(title))
                     .accessibilityHint(Text("zakat.field.hint"))
                     .accessibilityIdentifier(id)
@@ -174,11 +182,8 @@ struct DecimalField: View {
                     }
                 if let unit { Text(unit).foregroundStyle(MihrabPalette.textSecondary).accessibilityHidden(true) }
             }
-            .frame(width: 140)
         }
         .frame(minHeight: 44)
-        .contentShape(Rectangle())
-        .onTapGesture { focused = true }
         .toolbar {
             if focused {
                 ToolbarItemGroup(placement: .keyboard) {

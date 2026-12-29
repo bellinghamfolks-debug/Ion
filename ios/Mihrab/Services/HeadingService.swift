@@ -10,8 +10,16 @@ import PrayerKit
 final class HeadingService: NSObject, CLLocationManagerDelegate {
     enum NorthReference: String, CaseIterable, Identifiable { case trueNorth, magnetic; var id: String { rawValue } }
 
-    private let manager = CLLocationManager()
-    private let motion = CMMotionManager()
+    // Made when the compass starts: SwiftUI makes this object again whenever the screen's parent
+    // is drawn, and making a motion manager waits for a system service.
+    @ObservationIgnored private lazy var manager: CLLocationManager = {
+        let m = CLLocationManager()
+        m.delegate = self
+        m.headingFilter = 1
+        return m
+    }()
+    @ObservationIgnored private var motion: CMMotionManager?
+    @ObservationIgnored private var running = false
 
     private(set) var heading: Double?
     /// Estimated error in degrees (negative when invalid).
@@ -23,12 +31,6 @@ final class HeadingService: NSObject, CLLocationManagerDelegate {
 
     var needsCalibration: Bool { accuracy < 0 || accuracy > 15 }
 
-    override init() {
-        super.init()
-        manager.delegate = self
-        manager.headingFilter = 1
-    }
-
     func start() {
         #if DEBUG
         // Screenshot tests show the compass on the simulator, which has no magnetometer.
@@ -39,10 +41,15 @@ final class HeadingService: NSObject, CLLocationManagerDelegate {
             return
         }
         #endif
-        guard isAvailable else { return }
+        guard isAvailable, !running else { return }
+        running = true
         manager.startUpdatingHeading()
         manager.startUpdatingLocation() // needed for true north
-        if motion.isMagnetometerAvailable {
+        Task {
+            let box = await Task.detached { MotionBox(manager: CMMotionManager()) }.value // off the main thread
+            guard running, motion == nil, box.manager.isMagnetometerAvailable else { return }
+            let motion = box.manager
+            self.motion = motion
             motion.magnetometerUpdateInterval = 0.5
             motion.startMagnetometerUpdates(to: .main) { [weak self] data, _ in
                 guard let self, let f = data?.magneticField else { return }
@@ -54,9 +61,12 @@ final class HeadingService: NSObject, CLLocationManagerDelegate {
     }
 
     func stop() {
+        guard running else { return }
+        running = false
         manager.stopUpdatingHeading()
         manager.stopUpdatingLocation()
-        motion.stopMagnetometerUpdates()
+        motion?.stopMagnetometerUpdates()
+        motion = nil
     }
 
     nonisolated func locationManager(_ manager: CLLocationManager, didUpdateHeading newHeading: CLHeading) {
@@ -71,3 +81,6 @@ final class HeadingService: NSObject, CLLocationManagerDelegate {
 
     nonisolated func locationManagerShouldDisplayHeadingCalibration(_ manager: CLLocationManager) -> Bool { true }
 }
+
+/// Carries a new motion manager from the thread it was made on to the main one.
+private struct MotionBox: @unchecked Sendable { let manager: CMMotionManager }

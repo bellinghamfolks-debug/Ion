@@ -8,7 +8,8 @@ public enum L10n {
     }
 
     public static func t(_ key: String, _ args: CVarArg...) -> String {
-        String(format: NSLocalizedString(key, bundle: .main, comment: ""), locale: Locale.current, arguments: args)
+        let text = String(format: NSLocalizedString(key, bundle: .main, comment: ""), locale: Locale.current, arguments: args)
+        return isArabic ? CountedNoun.arabic(text) : text
     }
 
     public static var isArabic: Bool { languageCode == "ar" }

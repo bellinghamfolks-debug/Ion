@@ -149,7 +149,7 @@ final class MihrabUITests: XCTestCase {
         zakat.tap()
         // A field of each kind (plain amount, weight with a unit, a liability): typing on the CI
         // simulator is slow, and every field uses the same view.
-        for id in ["cash", "goldGrams", "debts"] {
+        for id in ["cash", "goldGrams", "receivables", "debts"] {
             let field = app.textFields["zakat.\(id)"]
             reveal(field)
             XCTAssertTrue(field.exists && field.isHittable, "No field \(id)")

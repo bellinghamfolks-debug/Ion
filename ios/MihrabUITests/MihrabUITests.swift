@@ -75,6 +75,7 @@ final class MihrabUITests: XCTestCase {
         XCTAssertTrue(tabs.waitForExistence(timeout: 10))
         tabs.buttons.element(boundBy: 4).tap()
         let settings = app.buttons["more.settings"]
+        reveal(settings)
         XCTAssertTrue(settings.waitForExistence(timeout: 5))
         settings.tap()
         let change = app.buttons["settings.changeLocation"]
@@ -96,6 +97,7 @@ final class MihrabUITests: XCTestCase {
         // Back to More: its links still open their screens.
         app.navigationBars.buttons.element(boundBy: 0).tap()
         let calendar = app.buttons["more.calendar"]
+        for _ in 0..<4 where !(calendar.exists && calendar.isHittable) { app.swipeDown() } // the list is where it was left
         XCTAssertTrue(calendar.waitForExistence(timeout: 5))
         calendar.tap()
         XCTAssertFalse(calendar.waitForExistence(timeout: 2) && calendar.isHittable, "The calendar did not open")
@@ -114,6 +116,7 @@ final class MihrabUITests: XCTestCase {
         XCTAssertTrue(tabs.waitForExistence(timeout: 10))
         tabs.buttons.element(boundBy: 4).tap()
         let link = app.buttons["more.assistant"]
+        reveal(link)
         XCTAssertTrue(link.waitForExistence(timeout: 5))
         link.tap()
         let field = app.descendants(matching: .any).matching(identifier: "assistant.input").firstMatch
@@ -129,8 +132,9 @@ final class MihrabUITests: XCTestCase {
             XCTAssertTrue(answer.waitForExistence(timeout: 15), "No answer to question \(n)")
         }
         // Still responsive: back to More and into Settings.
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.navigationBars.buttons[tabs.buttons.element(boundBy: 4).label].tap() // Back carries the tab's name
         let settings = app.buttons["more.settings"]
+        reveal(settings)
         XCTAssertTrue(settings.waitForExistence(timeout: 5), "The app stopped responding after the assistant")
     }
 
@@ -162,7 +166,12 @@ final class MihrabUITests: XCTestCase {
     private func reveal(_ element: XCUIElement) {
         let window = app.windows.firstMatch
         for _ in 0..<12 {
-            if element.exists && element.isHittable { return }
+            if element.exists && element.isHittable {
+                // A tap while the list still glides only stops it.
+                var last = element.frame
+                for _ in 0..<10 { usleep(300_000); if element.frame == last { return }; last = element.frame }
+                return
+            }
             let from = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.68))
             let to = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: element.exists ? 0.5 : 0.82))
             // Not in the list yet: further down. In the list but covered: a little up.

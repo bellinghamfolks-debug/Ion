@@ -67,7 +67,7 @@ jobs:
 
   ios:
     runs-on: macos-15-intel # arm64 macOS runners are queued out; the Intel pool has capacity
-    timeout-minutes: 150
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -105,147 +105,45 @@ jobs:
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           xcodegen generate
 
-      - name: Pick an iPhone simulator
-        id: sim
-        run: |
-          UDID=$(xcrun simctl list devices available --json | python3 -c "
-          import json, sys
-          d = json.load(sys.stdin)['devices']
-          ios = [(k, x) for k, v in d.items() if 'iOS' in k for x in v if 'iPhone' in x['name']]
-          ios.sort(key=lambda t: t[0])
-          print(ios[-1][1]['udid'])
-          ")
-          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
-
-      - name: Build and test (simulator)
-        id: build
+      - name: Build the app and its tests once for every check
         working-directory: ios
         run: |
           status=0
-          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab \
-            -destination "id=${{ steps.sim.outputs.udid }}" \
-            -skip-testing:MihrabUITests \
-            CODE_SIGNING_ALLOWED=NO > build-test.log 2>&1 || status=$?
-          grep -E 'error:|Test Suite .*(passed|failed)|Executed|\*\* ' build-test.log | tail -80 || true
-          exit $status
-
-      - name: Compile errors
-        if: failure()
-        working-directory: ios
-        run: |
-          grep -E 'error:' build-test.log | sort -u | head -150 || true
-          grep -E 'error:' build-test.log | sort -u | head -9 | sed "s#$GITHUB_WORKSPACE/##" | while read -r l; do echo "::error title=Build or test::${l:0:400}"; done
-
-      - name: Crash reports
-        if: failure()
-        working-directory: ios
-        run: python3 Scripts/print_crash_reports.py
-
-      - name: Navigation regression (change location, then More links)
-        if: success()
-        timeout-minutes: 55
-        working-directory: ios
-        run: |
-          UDID="${{ steps.sim.outputs.udid }}"
-          xcrun simctl boot "$UDID" || true
-          # A fully booted simulator avoids "Timed out waiting for AX loaded notification".
-          xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1 || true
-          # One retry: the simulator's test runner sometimes fails to start ("AX loaded notification").
-          run_nav() {
-            xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
-              -only-testing:MihrabUITests/MihrabUITests/testChangingLocationKeepsNavigationWorking \
-              -only-testing:MihrabUITests/MihrabUITests/testAssistantAnswersSeveralQuestionsInARow \
-              -only-testing:MihrabUITests/MihrabUITests/testZakatFieldsTakeNumbers \
-              -test-timeouts-enabled YES -default-test-execution-time-allowance 420 -maximum-test-execution-time-allowance 480 \
-              CODE_SIGNING_ALLOWED=NO > nav-test.log 2>&1
-          }
-          hang_report() {
-            echo "=== where the main thread was when the app stopped responding ==="
-            xcrun simctl spawn "$UDID" log show --last 15m --style compact \
-              --predicate 'process == "Mihrab" AND eventMessage CONTAINS "MIHRAB-HANG"' 2>/dev/null | tail -150 > hang.txt || true
-            cat hang.txt
-            # Also as an annotation, readable while the rest of the job is still running.
-            if [ -s hang.txt ]; then
-              echo "::warning title=Main thread stack during the freeze::$(tail -80 hang.txt | cut -c1-220 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
-            fi
-            grep -E "error:" nav-test.log | head -3 | while read -r l; do echo "::warning title=UI test::${l:0:400}"; done
-          }
-          attempt_summary() {
-            grep -E "Test Case .*(passed|failed)|error:|Testing failed|encountered an error" nav-test.log | cut -c1-300 | head -20
-            echo "--- end of the attempt's log ---"; tail -15 nav-test.log | cut -c1-300
-          }
-          { run_nav || { echo "first attempt failed:"; attempt_summary; hang_report
-                         xcrun simctl shutdown "$UDID" || true; xcrun simctl boot "$UDID" || true
-                         xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1 || true; run_nav; }; } \
-            && { echo "NAVIGATION TEST PASSED"; attempt_summary; hang_report; } || {
-              attempt_summary
-              hang_report
-              echo "NAVIGATION TEST FAILED"; grep -E "error:|failed" nav-test.log | head -20
-              python3 Scripts/print_crash_reports.py
-              echo "=== other system reports ==="; ls -t ~/Library/Logs/DiagnosticReports | head -15
-              echo "=== simulator log: why Mihrab ended ==="
-              xcrun simctl spawn "$UDID" log show --last 20m --style compact \
-                --predicate 'eventMessage CONTAINS[c] "mihrab" AND (process == "runningboardd" OR process == "SpringBoard" OR process == "FrontBoard" OR process == "launchd" OR process == "testmanagerd")' \
-                2>/dev/null | grep -iE "terminat|exit|kill|crash|watchdog|jetsam|reason|signal" | tail -60
-              echo "=== simulator log: Mihrab's own faults and errors ==="
-              xcrun simctl spawn "$UDID" log show --last 20m --style compact --predicate 'process == "Mihrab" AND (messageType == fault OR messageType == error)' 2>/dev/null | tail -60
-              exit 1; }
-
-      - name: Screenshots (light and dark)
-        if: (success() || failure()) && steps.build.outcome == 'success' # pointless without a build
-        continue-on-error: true
-        timeout-minutes: 60
-        working-directory: ios
-        run: |
-          UDID="${{ steps.sim.outputs.udid }}"
-          xcrun simctl boot "$UDID" || true
-          mkdir -p screenshots
-          for mode in light dark; do
-            xcrun simctl ui "$UDID" appearance $mode
-            xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=$UDID" \
-              -only-testing:MihrabUITests/MihrabScreenshotTests -resultBundlePath "shots-$mode.xcresult" \
-              CODE_SIGNING_ALLOWED=NO > "shots-$mode.log" 2>&1 || true
-            xcrun xcresulttool export attachments --path "shots-$mode.xcresult" --output-path "screenshots/$mode" || true
-            grep -E "error:|failed" "shots-$mode.log" | head -10 || true
-          done
-          xcrun simctl ui "$UDID" appearance light
-          ls -R screenshots | head -80
-
-      - name: Accessibility audits
-        if: (success() || failure()) && steps.build.outcome == 'success' # pointless without a build
-        continue-on-error: true
-        timeout-minutes: 25
-        working-directory: ios
-        run: |
-          xcodebuild test -project Mihrab.xcodeproj -scheme Mihrab -destination "id=${{ steps.sim.outputs.udid }}" \
-            -only-testing:MihrabUITests/MihrabUITests/testAccessibilityAuditHome \
-            -only-testing:MihrabUITests/MihrabUITests/testAccessibilityAuditEachTab \
-            -only-testing:MihrabUITests/MihrabUITests/testLargestDynamicTypeDoesNotTruncateHome \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E "Test Case|error|AUDIT|Executed" | tail -60 || true
+          xcodebuild build-for-testing -project Mihrab.xcodeproj -scheme Mihrab -destination "generic/platform=iOS Simulator" \
+            -derivedDataPath /tmp/dd ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > build-test.log 2>&1 || status=$?
+          grep -E 'error:' build-test.log | sort -u | head -150 | sed 's/^/QQ /' || true
+          grep -E 'error:' build-test.log | sort -u | head -9 | sed "s#$GITHUB_WORKSPACE/##" | while read -r l; do echo "::error title=Build::${l:0:400}"; done
+          test $status -eq 0
+          tar --exclude='*.dSYM' -czf /tmp/products.tgz -C /tmp/dd/Build/Products .
 
       - uses: actions/upload-artifact@v4
-        if: always() && steps.build.outcome == 'success'
-        with:
-          name: screenshots
-          path: ios/screenshots
-
-      - name: Publish screenshots to the mihrab-screenshots branch
-        if: always() && steps.build.outcome == 'success'
-        continue-on-error: true
-        working-directory: ios/screenshots
-        run: |
-          git init -q -b mihrab-screenshots
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
-          git add -A
-          git commit -qm "Screenshots for ${GITHUB_SHA}"
-          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-screenshots
+        with: { name: products, path: /tmp/products.tgz, retention-days: 1, compression-level: 0 }
 
       - uses: actions/upload-artifact@v4
         if: always()
-        with:
-          name: build-logs
-          path: ios/*.log
+        with: { name: build-logs, path: ios/*.log }
+
+  check:
+    # One simulator per part: in one job they took over two hours.
+    needs: ios
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    name: check-${{ matrix.part }}
+    # Pictures and audits are looked at by a person; a slow runner that misses one does not fail the build.
+    continue-on-error: ${{ matrix.part != 'unit' && matrix.part != 'nav' }}
+    strategy: { fail-fast: false, matrix: { part: [unit, nav, light, dark, audit1, audit2, audit3] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/download-artifact@v4
+        with: { name: products, path: /tmp }
+      - name: Run
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: mkdir -p /tmp/p && tar xzf /tmp/products.tgz -C /tmp/p && bash ios/Scripts/ci_check.sh ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "log-${{ matrix.part }}", path: "*.log" }
 
   ipa:
     # Separate job so the installable package never waits on simulator tests and screenshots.

@@ -159,7 +159,7 @@ struct DecimalField: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .accessibilityHidden(true)
             HStack(spacing: 6) {
-                TextField(text: $text, prompt: Text(verbatim: "0")) { Text(title) }
+                TextField(text: $text, prompt: Text(verbatim: "0").foregroundStyle(MihrabPalette.textSecondary)) { Text(title) }
                     .keyboardType(.decimalPad)
                     .multilineTextAlignment(.trailing)
                     .focused($focused)

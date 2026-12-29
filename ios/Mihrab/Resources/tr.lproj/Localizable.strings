@@ -138,6 +138,7 @@
 "calendar.type" = "Tarih türü";
 "common.back" = "Geri";
 "common.cancel" = "Vazgeç";
+"common.clear" = "Metni temizle";
 "common.copy" = "Kopyala";
 "common.delete" = "Sil";
 "common.dismiss" = "Kapat";

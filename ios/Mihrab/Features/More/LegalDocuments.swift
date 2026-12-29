@@ -74,7 +74,7 @@ struct LegalDocumentView: View {
                         ForEach(Array((text?.articles ?? []).enumerated()), id: \.offset) { index, article in
                             Button("\(number(index + 1)). \(article.title)") { proxy.scrollTo(index, anchor: .top) }
                         }
-                    } label: { Image(systemName: "list.number") }
+                    } label: { Image(systemName: "list.number").foregroundStyle(.white) }
                         .accessibilityLabel(Text("legal.articles"))
                 }
             }

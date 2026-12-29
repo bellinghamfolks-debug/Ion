@@ -98,14 +98,14 @@ public enum TimeText {
     }
 
     /// "2 h 15 min" style text for VoiceOver and spoken countdowns.
-    public static func spokenDuration(_ interval: TimeInterval) -> String {
+    public static func spokenDuration(_ interval: TimeInterval, settings: SharedSettings? = nil) -> String {
         let f = DateComponentsFormatter()
         f.allowedUnits = interval >= 3600 ? [.hour, .minute] : [.minute]
         f.unitsStyle = .full
         // The formatter has no calendar of its own; give it one in the app's language so the
         // spoken words match the interface (and VoiceOver's voice) rather than the system's.
         var calendar = Calendar(identifier: .gregorian)
-        calendar.locale = Locale(identifier: L10n.languageCode)
+        calendar.locale = settings.map(locale(for:)) ?? Locale(identifier: L10n.languageCode) // on screen, in the chosen digits
         f.calendar = calendar
         return f.string(from: max(60, interval)) ?? ""
     }

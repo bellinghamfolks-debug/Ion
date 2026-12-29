@@ -27,6 +27,23 @@ final class NewFeatureTests: XCTestCase {
         XCTAssertTrue(ArabicNormalizer.normalize(try XCTUnwrap(q.ayah(surah: 27, number: 30)).text).contains("بسم"))
     }
 
+    func testWordsAreReadableOnTheSkyAtEveryMinuteOfTheDay() throws {
+        for (lat, lon) in [(24.7, 46.7), (59.9, 10.7), (-33.9, 151.2)] {
+            var settings = SharedSettings()
+            settings.location = SavedLocation(name: "x", coordinates: Coordinates(latitude: lat, longitude: lon), timeZoneID: "UTC", countryCode: nil, isAutomatic: false)
+            let day = CivilDate(year: 2026, month: 12, day: 29)
+            let times = try XCTUnwrap(ScheduleEngine.times(for: day, settings: settings))
+            for minute in stride(from: 0, to: 1440, by: 5) {
+                let sky = SkyModel.state(at: times.fajr.addingTimeInterval(Double(minute - 120) * 60), times: times)
+                let light = sky.prefersLightContent
+                for y in stride(from: 0.0, through: 1.0, by: 0.1) {
+                    let veil = sky.veil(at: y, light: light)
+                    XCTAssertGreaterThanOrEqual(SkyState.contrast(sky.colour(at: y).mix(veil.colour, veil.opacity), light: light), 4.5, "\(lat) \(minute) \(y)")
+                }
+            }
+        }
+    }
+
     func testEveryGuideOpensAndItsDuasAndAyahsExist() throws {
         let guides = ContentRepository.guides.guides
         XCTAssertGreaterThanOrEqual(guides.count, 10)

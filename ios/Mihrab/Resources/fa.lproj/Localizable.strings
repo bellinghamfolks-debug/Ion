@@ -138,6 +138,7 @@
 "calendar.type" = "نوع تاریخ";
 "common.back" = "بازگشت";
 "common.cancel" = "لغو";
+"common.clear" = "پاک کردن متن";
 "common.copy" = "رونوشت";
 "common.delete" = "حذف";
 "common.dismiss" = "بستن";

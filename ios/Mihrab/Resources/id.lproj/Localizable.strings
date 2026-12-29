@@ -138,6 +138,7 @@
 "calendar.type" = "Jenis tanggal";
 "common.back" = "Kembali";
 "common.cancel" = "Batal";
+"common.clear" = "Hapus teks";
 "common.copy" = "Salin";
 "common.delete" = "Hapus";
 "common.dismiss" = "Tutup";

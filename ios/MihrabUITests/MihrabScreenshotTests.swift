@@ -173,7 +173,10 @@ final class MihrabScreenshotTests: XCTestCase {
         let restore = app.buttons["settings.restoreDefaults"]
         for _ in 0..<12 where !(restore.exists && restore.isHittable) { app.swipeUp() }
         shot("s-settingsEnd")
-        if restore.exists { restore.tap(); sleep(2); shot("s-alert") }
+        if restore.exists { restore.tap(); sleep(2); shot("s-alert"); app.alerts.buttons.firstMatch.tap(); sleep(1) }
+        visit("settings")
+        let place = app.buttons["settings.changeLocation"]
+        if place.exists { place.tap(); sleep(3); shot("s-picker"); app.buttons["location.cancel"].tap(); sleep(1) }
         launch(["-ui.simpleMode", "YES"])
         sleep(2)
         shot("s-simple")

@@ -503,6 +503,34 @@ extension TextField where Label == Text {
     }
 }
 
+/// The search field at the head of a list. The system's own stands in the navigation bar, where its
+/// dark ink is lost on the tiles.
+struct SearchField: View {
+    let prompt: LocalizedStringKey
+    @Binding var text: String
+    var onSubmit: () -> Void = {}
+    @FocusState private var focused: Bool
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: "magnifyingglass").foregroundStyle(MihrabPalette.textSecondary).accessibilityHidden(true)
+            TextField(name: prompt, text: $text)
+                .focused($focused)
+                .submitLabel(.search)
+                .autocorrectionDisabled()
+                .onSubmit(onSubmit)
+                .accessibilityAddTraits(.isSearchField)
+                .frame(minHeight: 44)
+            if !text.isEmpty {
+                Button { text = ""; focused = true } label: { Image(systemName: "xmark.circle.fill").frame(width: 44, height: 44).contentShape(Rectangle()) }
+                    .buttonStyle(.plain)
+                    .foregroundStyle(MihrabPalette.textSecondary)
+                    .accessibilityLabel(Text("common.clear"))
+            }
+        }
+    }
+}
+
 extension Text {
     /// Arabic words for VoiceOver. In another interface language they are marked as Arabic, so an
     /// Arabic voice reads them.

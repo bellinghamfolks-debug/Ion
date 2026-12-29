@@ -138,6 +138,7 @@
 "calendar.type" = "Date type";
 "common.back" = "Back";
 "common.cancel" = "Cancel";
+"common.clear" = "Clear text";
 "common.copy" = "Copy";
 "common.delete" = "Delete";
 "common.dismiss" = "Dismiss";

@@ -7,6 +7,7 @@ struct PrayerTimesView: View {
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
     @Query private var logs: [PrayerLog]
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var dayOffset = 0
 
     private var date: CivilDate { model.today.adding(days: dayOffset) }
@@ -98,8 +99,8 @@ struct PrayerTimesView: View {
             return SkyModel.representative(.dhuhr)
         }()
         return ZStack {
-            SkyCanvas(sky: sky, showsSkyline: true)
-            LinearGradient(colors: [.black.opacity(sky.prefersLightContent ? 0.25 : 0), .clear], startPoint: .top, endPoint: .bottom)
+            SkyCanvas(sky: sky, showsSkyline: !typeSize.isAccessibilitySize) // large words need the whole sky
+            sky.veil.mask { LinearGradient(stops: [.init(color: .black, location: 0), .init(color: .black, location: typeSize.isAccessibilitySize ? 1 : 0.58), .init(color: .black.opacity(typeSize.isAccessibilitySize ? 1 : 0.2), location: 1)], startPoint: .top, endPoint: .bottom) }
             HStack {
                 Button { withAnimation(.snappy) { dayOffset -= 1 } } label: {
                     Image(systemName: "chevron.backward").font(.headline).frame(width: 44, height: 44)
@@ -112,7 +113,7 @@ struct PrayerTimesView: View {
                         .font(Theme.headline)
                         .fixedSize(horizontal: false, vertical: true)
                     Text(TimeText.hijri(model.settings.hijriCalendar.hijriDate(for: date), settings: model.settings))
-                        .font(.subheadline).opacity(0.85)
+                        .font(.subheadline)
                     if dayOffset != 0 {
                         Button("common.today") { withAnimation(.snappy) { dayOffset = 0 } }
                             .font(.caption.weight(.semibold))

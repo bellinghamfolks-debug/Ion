@@ -210,6 +210,7 @@ struct LocationPickerView: View {
     var body: some View {
         NavigationStack {
             List {
+                PageSection { SearchField(prompt: "location.searchPrompt", text: $query) { Task { online = await model.location.search(query) } } }
                 PageSection {
                     Button {
                         Task {
@@ -269,8 +270,7 @@ struct LocationPickerView: View {
                     .disabled(Double(lat) == nil || Double(lon) == nil)
                 }
             }
-            .searchable(text: $query, prompt: Text("location.searchPrompt"))
-            .onSubmit(of: .search) { Task { online = await model.location.search(query) } }
+            .scrollDismissesKeyboard(.immediately)
             .mihrabScreen(.home)
             .offlineNotice("offline.citySearch")
             .screenTitle("location.title")

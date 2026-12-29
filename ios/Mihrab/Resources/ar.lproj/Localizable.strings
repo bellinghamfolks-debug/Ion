@@ -138,6 +138,7 @@
 "calendar.type" = "نوع التاريخ";
 "common.back" = "رجوع";
 "common.cancel" = "إلغاء";
+"common.clear" = "مسح النص";
 "common.copy" = "نسخ";
 "common.delete" = "حذف";
 "common.dismiss" = "إخفاء";

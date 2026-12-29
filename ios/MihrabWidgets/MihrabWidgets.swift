@@ -50,7 +50,8 @@ struct WidgetSky: View {
 
     var body: some View {
         if mode == .fullColor {
-            SkyCanvas(sky: entry.sky, showsSkyline: skyline)
+            // Ink words by day would be lost on the dark skyline, so it stands only under white ones.
+            SkyCanvas(sky: entry.sky, showsSkyline: skyline && entry.sky.prefersLightContent).overlay(entry.sky.veil)
         } else {
             Color.clear
         }
@@ -151,7 +152,7 @@ struct NextPrayerWidgetView: View {
                         Spacer(minLength: 8)
                         VStack(alignment: .trailing, spacing: 0) {
                             Text(time).font(.headline.monospacedDigit())
-                            Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).font(.caption.monospacedDigit()).multilineTextAlignment(.trailing).opacity(0.9)
+                            Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).font(.caption.monospacedDigit()).multilineTextAlignment(.trailing)
                         }
                     }
                     .foregroundStyle(fg)
@@ -180,9 +181,9 @@ struct NextPrayerWidgetView: View {
             Text(m.next.localizedName).font(WidgetFonts.kufi(38)).lineLimit(1).minimumScaleFactor(0.6)
             Text(time).font(.system(.headline, design: .serif).monospacedDigit())
             Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true)
-                .font(.caption.monospacedDigit().weight(.medium)).opacity(0.9)
+                .font(.caption.monospacedDigit().weight(.medium))
             Spacer(minLength: 0)
-            Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption2).opacity(0.8).lineLimit(1).minimumScaleFactor(0.7)
+            Text(TimeText.hijri(m.hijri, settings: entry.settings)).font(.caption2).lineLimit(1).minimumScaleFactor(0.7)
         }
         .accessibilityElement(children: .combine)
     }

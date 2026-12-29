@@ -138,6 +138,7 @@
 "calendar.type" = "তারিখের ধরন";
 "common.back" = "পেছনে";
 "common.cancel" = "বাতিল";
+"common.clear" = "লেখা মুছুন";
 "common.copy" = "কপি";
 "common.delete" = "মুছুন";
 "common.dismiss" = "বন্ধ করুন";

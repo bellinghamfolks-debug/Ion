@@ -22,7 +22,7 @@ struct QuranHomeView: View {
             }
         }
         .mihrabScreen(.quran)
-        .screenTitle("tab.quran", inline: true) // the search field stands under the bar
+        .screenTitle("tab.quran")
         .trackScreen("quran")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -44,6 +44,7 @@ struct QuranHomeView: View {
     @ViewBuilder
     private func list(_ store: QuranStore) -> some View {
         List {
+            PageSection { SearchField(prompt: "quran.searchPrompt", text: $query) }
             if query.isEmpty {
                 if let last = history.first, let surah = store.surahs.first(where: { $0.id == last.surah }) {
                     PageSection {
@@ -113,7 +114,7 @@ struct QuranHomeView: View {
                 QuranSearchResults(store: store, query: query)
             }
         }
-        .searchable(text: $query, prompt: Text("quran.searchPrompt"))
+        .scrollDismissesKeyboard(.immediately)
     }
 }
 

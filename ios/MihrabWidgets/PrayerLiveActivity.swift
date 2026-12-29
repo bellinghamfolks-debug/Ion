@@ -14,7 +14,7 @@ struct PrayerLiveActivity: Widget {
             let sky = SkyModel.representative(prayer)
             ZStack {
                 SkyCanvas(sky: sky, showsSkyline: true)
-                LinearGradient(colors: [.black.opacity(0.35), .black.opacity(0.1)], startPoint: .leading, endPoint: .trailing)
+                sky.veil(light: true)
                 HStack(spacing: 14) {
                     ZStack {
                         StarPolygon(points: 8, innerRatio: 0.84).fill(MihrabPalette.goldLeaf)
@@ -23,7 +23,7 @@ struct PrayerLiveActivity: Widget {
                     .frame(width: 48, height: 48)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(s.prayerName).font(.system(.title3, design: .serif).weight(.semibold))
-                        Text(s.placeName).font(.caption).opacity(0.85)
+                        Text(s.placeName).font(.caption)
                     }
                     Spacer()
                     VStack(alignment: .trailing, spacing: 6) {

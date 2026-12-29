@@ -25,13 +25,48 @@ public struct SkyState: Equatable, Sendable {
     /// The prayer period this sky belongs to, for labels and accents.
     public var period: Prayer?
 
-    /// Text drawn over this sky: light on dark skies, ink on bright ones.
-    public var foreground: Color {
-        let mid = zenith.mix(horizon, 0.35)
-        return mid.luminance > 0.32 ? MihrabPalette.ink : .white
+    /// Text drawn over this sky: white or ink, whichever needs less of a veil behind it.
+    /// White is kept when they are close, as at sunset.
+    public var foreground: Color { prefersLightContent ? .white : MihrabPalette.ink }
+
+    public var prefersLightContent: Bool {
+        let heights = stride(from: 0.0, through: 1.0, by: 0.1)
+        return heights.reduce(0) { $0 + veil(at: $1, light: true).opacity } <= heights.reduce(0) { $0 + veil(at: $1, light: false).opacity } + 0.5
     }
 
-    public var prefersLightContent: Bool { foreground != MihrabPalette.ink }
+    /// The colour of the sky at a height (0 top, 1 bottom), as `SkyPainter` draws it, with some of
+    /// the halo and cloud that may drift over it.
+    func colour(at y: Double) -> RGB {
+        let lowSun = max(0, 1 - abs(sunAltitude) * 2.2), middle = 0.45 - 0.15 * lowSun, end = 0.8
+        let mid = zenith.mix(horizon, 0.35)
+        let plain = y < middle ? zenith.mix(mid, y / middle) : mid.mix(horizon, min(1, (y - middle) / (end - middle)))
+        return sunAltitude > -0.15 ? plain.mix(glow, 0.12) : plain
+    }
+
+    /// What lies between the sky and the words on it: the sky's own colour, deeper under white and
+    /// paler under ink, no stronger at each height than 4.5:1 needs (with a little to spare).
+    func veil(at y: Double, light: Bool) -> (colour: RGB, opacity: Double) {
+        let ground = colour(at: y)
+        let tone = light ? ground.scaled(0.22) : ground.mix(RGB(1, 1, 1), 0.9)
+        var opacity = 0.0
+        while opacity < 0.9, Self.contrast(ground.mix(tone, opacity), light: light) < 4.7 { opacity += 0.02 }
+        return (tone, opacity)
+    }
+
+    static func contrast(_ ground: RGB, light: Bool) -> Double {
+        let words = light ? 1.0 : RGB(0.063, 0.082, 0.122).luminance // MihrabPalette.ink
+        let l = ground.luminance
+        return (max(l, words) + 0.05) / (min(l, words) + 0.05)
+    }
+
+    public var veil: LinearGradient { veil(light: prefersLightContent) }
+
+    public func veil(light: Bool) -> LinearGradient {
+        LinearGradient(stops: stride(from: 0.0, through: 1.0, by: 0.1).map { y in
+            let v = veil(at: y, light: light)
+            return Gradient.Stop(color: v.colour.color.opacity(v.opacity), location: y)
+        }, startPoint: .top, endPoint: .bottom)
+    }
 
     /// The skyline silhouette: the horizon colour pressed into shadow.
     public var silhouette: RGB { horizon.mix(zenith, 0.5).scaled(stars > 0.5 ? 0.35 : 0.42) }

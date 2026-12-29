@@ -30,7 +30,7 @@ struct SimpleHomeView: View {
                         VStack(spacing: 8) {
                             Text(L10n.t("home.nextPrayer", m.next.localizedName)).font(.system(.largeTitle, design: .serif).weight(.bold)).multilineTextAlignment(.center)
                             Text(TimeText.time(m.nextTime, zone: m.timeZone, settings: model.settings)).font(.system(size: 60, weight: .semibold, design: .serif).monospacedDigit()).lineLimit(1).minimumScaleFactor(0.5)
-                            Text(TimeText.spokenDuration(m.nextTime.timeIntervalSince(model.now))).font(.title2)
+                            Text(TimeText.spokenDuration(m.nextTime.timeIntervalSince(model.now), settings: model.settings)).font(.title2)
                             Text(TimeText.hijri(m.hijri, settings: model.settings)).font(.title3).opacity(0.85)
                         }
                         .foregroundStyle(MihrabPalette.ivory)

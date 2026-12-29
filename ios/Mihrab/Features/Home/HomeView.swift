@@ -75,10 +75,12 @@ struct StaticSkyHeader: View {
     var body: some View {
         let hour = Calendar.current.component(.hour, from: Date())
         let prayer: Prayer = hour < 5 ? .isha : hour < 7 ? .fajr : hour < 12 ? .sunrise : hour < 15 ? .dhuhr : hour < 18 ? .asr : hour < 20 ? .maghrib : .isha
-        SkyEnvironmentView(sky: SkyModel.representative(prayer))
+        let sky = SkyModel.representative(prayer)
+        SkyEnvironmentView(sky: sky)
+            .overlay(sky.veil)
             .frame(height: 300)
             .overlay(alignment: .bottom) {
-                Text("app.name").font(Theme.display(56, weight: .bold)).foregroundStyle(.white).padding(.bottom, 70)
+                Text("app.name").font(Theme.display(56, weight: .bold)).foregroundStyle(sky.foreground).padding(.bottom, 70)
                     .accessibilityAddTraits(.isHeader)
             }
     }
@@ -89,16 +91,18 @@ struct NextPrayerHero: View {
     let moment: PrayerMoment
     @Environment(\.modelContext) private var context
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let sky = model.currentSky
+        let wide = typeSize.isAccessibilitySize // the words then cross the whole width
         VStack(alignment: .leading, spacing: 10) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(model.settings.location?.name ?? "").font(Theme.display(20))
                 Text(TimeText.hijri(moment.hijri, settings: model.settings)).font(.subheadline.weight(.medium))
                 Text(TimeText.gregorianDate(model.now, zone: moment.timeZone, settings: model.settings, style: .medium))
-                    .font(.footnote).opacity(0.9)
+                    .font(.footnote)
             }
             .accessibilityElement(children: .combine)
             .padding(.top, 66) // clear of the status bar
@@ -106,7 +110,7 @@ struct NextPrayerHero: View {
             Spacer(minLength: 18)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text("home.next").font(.headline).opacity(0.92)
+                Text("home.next").font(.headline)
                 Text(moment.next.localizedName)
                     .font(Theme.display(82, weight: .bold))
                     .lineLimit(1).minimumScaleFactor(0.45)
@@ -114,7 +118,7 @@ struct NextPrayerHero: View {
                 AdaptiveStack(alignment: .firstTextBaseline, spacing: 14) {
                     CountdownText(target: moment.nextTime)
                     Text(TimeText.time(moment.nextTime, zone: moment.timeZone, settings: model.settings))
-                        .font(.title3.weight(.semibold).monospacedDigit()).opacity(0.92)
+                        .font(.title3.weight(.semibold).monospacedDigit())
                 }
             }
             .accessibilityElement(children: .combine)
@@ -142,8 +146,11 @@ struct NextPrayerHero: View {
                 let pull = max(0, geo.frame(in: .scrollView).minY)
                 SkyEnvironmentView(sky: sky, showsSkyline: false)
                     .overlay {
-                        // A soft scrim on the side of the words keeps them legible on bright skies.
-                        LinearGradient(colors: [(sky.prefersLightContent ? Color.black : .white).opacity(0.26), .clear], startPoint: .leading, endPoint: .trailing)
+                        // Just enough behind the words for them to be read; the far side stays open sky.
+                        sky.veil.mask {
+                            LinearGradient(stops: [.init(color: .black, location: 0), .init(color: .black, location: wide ? 1 : 0.62), .init(color: .black.opacity(wide ? 1 : 0.1), location: 1)],
+                                           startPoint: .leading, endPoint: .trailing)
+                        }
                     }
                     .frame(height: geo.size.height + pull)
                     .offset(y: -pull)

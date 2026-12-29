@@ -73,12 +73,12 @@ struct WatchHomeView: View {
                         }
                         Text(TimeText.time(m.nextTime, zone: loc.timeZone, settings: store.settings))
                             .font(.system(.title2, design: .serif).weight(.semibold).monospacedDigit())
-                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit().font(.footnote).opacity(0.85)
+                        Text(timerInterval: Date()...max(Date(), m.nextTime), countsDown: true).monospacedDigit().font(.footnote)
                     }
                     .foregroundStyle(sky.foreground)
                     .frame(maxWidth: .infinity, minHeight: 96, alignment: .leading)
                     .padding(10)
-                    .background { SkyCanvas(sky: sky, showsSkyline: true).clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous)) }
+                    .background { SkyCanvas(sky: sky, showsSkyline: sky.prefersLightContent).overlay(sky.veil).clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous)) }
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets())
                     .accessibilityElement(children: .combine)

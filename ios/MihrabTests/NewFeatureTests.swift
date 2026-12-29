@@ -167,5 +167,19 @@ final class NewFeatureTests: XCTestCase {
         }
     }
 
+    /// Every question has an answer, and the names it takes from the app are filled in.
+    func testHelpAnswersNameTheAppsOwnButtons() {
+        let topics = HelpView.groups.flatMap(\.topics)
+        XCTAssertEqual(Set(topics.map(\.id)).count, topics.count)
+        for t in topics {
+            XCTAssertFalse(t.question.hasPrefix("help."), t.id)
+            XCTAssertFalse(t.answer.hasPrefix("help."), t.id)
+            XCTAssertFalse(t.answer.contains("{") || t.answer.contains("}"), t.answer)
+            XCTAssertNil(t.answer.range(of: #"[a-z]+\.[a-z]+[A-Z][A-Za-z]*"#, options: .regularExpression), t.answer)
+            if t.route != nil { XCTAssertNotEqual(L10n.t(t.page), t.page) }
+        }
+        XCTAssertEqual(HelpView.fill("a {settings.title} b {x"), "a \(L10n.t("settings.title")) b {x")
+    }
+
     func testTheKufiFaceIsBundled() { XCTAssertTrue(FontRegistry.hasKufi || L10n.languageCode == "bn") }
 }

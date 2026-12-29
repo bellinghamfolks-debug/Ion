@@ -83,14 +83,14 @@ adhan.title	Ezan
 adhan.stop	Ezanı durdur
 settings.privacy	Gizlilik
 settings.analytics	Anonim istatistik paylaş
-settings.analytics.footer	Uygulamayı geliştirmemize yardım eden anonim günlük özet; konumunuz, okudukları ve yazdıklarınız olmadan. İstediğiniz zaman kapatabilirsiniz.
+settings.analytics.footer	Uygulamayı geliştirmemize yardım eden anonim günlük özet ve çökme raporları; konumunuz ya da okuyup yazdıklarınız yer almaz. İstediğiniz zaman kapatabilirsiniz.
 legal.privacy.title	Gizlilik Politikası
 legal.terms.title	Kullanım Koşulları
 legal.articles	Madde listesi
 legal.effective	Yürürlük tarihi: %@
 legal.englishNotice	Bu belge Arapça ve İngilizce olarak sunulur. Esas metin Arapçadır; burada İngilizce metin gösterilir.
 diag.title	Tanılama ve Destek
-diag.intro	Uygulama kendini denetler ve geliştiricinin sorunun nedenini bulmasına yardım eden teknik bir rapor hazırlar. Gönder'e dokunmadıkça hiçbir şey gönderilmez.
+diag.intro	Uygulama kendini denetler ve geliştiricinin sorunun nedenini bulmasına yardım eden teknik bir rapor hazırlar. Bu rapor yalnızca “Gönder”e basarsanız gönderilir.
 diag.health	Durum denetimi
 diag.running	Denetleniyor…
 diag.runAgain	Yeniden denetle
@@ -123,7 +123,7 @@ diag.sentTitle	Rapor alındı
 diag.sentBody	Bu referans numarasını saklayın ve iletişimde belirtin.
 diag.export	Rapor dosyası oluştur
 diag.shareFile	Dosyayı paylaş
-diag.privacyFooter	Rapor hesaplama ayarlarını, yuvarlanmış koordinatlarla şehri, izin durumlarını ve teknik bir günlüğü içerir; 90 gün sonra sunucudan silinir. Ayrıntılar gizlilik politikasındadır.
+diag.privacyFooter	Rapor hesaplama ayarlarını, yuvarlanmış koordinatlarla şehri, izin durumlarını ve teknik bir günlüğü içerir. Verilerinizi silene ya da kaldırılmasını isteyene kadar geliştiricide kalır. Ayrıntılar gizlilik politikasındadır.
 diag.showReport	Rapor içeriğini göster
 diag.sendUnavailable	Gönderim şu an kullanılamıyor; bunun yerine dosyayı paylaşın.
 diag.sendFailed	Gönderilemedi; bağlantınızı kontrol edin ya da dosyayı paylaşın.

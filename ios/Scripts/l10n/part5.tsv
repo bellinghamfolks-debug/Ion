@@ -15,21 +15,8 @@ assistant.referToScholar	هذا السؤال يحتاج إلى عالم مختص
 assistant.error	تعذّر الوصول إلى المساعد. حاول مرة أخرى.	Couldn't reach the assistant. Try again.
 assistant.rateLimited	وصلت إلى حد الأسئلة مؤقتًا. حاول بعد قليل.	You've reached the question limit for now. Try again shortly.
 assistant.unavailable.title	المساعد غير متاح الآن	The assistant isn't available right now
-assistant.unavailable.body	بقية التطبيق يعمل بالكامل دون المساعد.	The rest of the app works fully without it.
+assistant.unavailable.body	المواقيت والقبلة والمصحف والأذكار تعمل كالمعتاد.	Prayer times, the Qibla, the mushaf and adhkar work as usual.
 help.title	المساعدة	Help
-help.q1	لماذا يختلف وقت الصلاة عن مسجد حيّي؟	Why do the times differ from my local mosque?
-help.q1.a	تختلف طرق الحساب وزوايا الفجر والعشاء بين الجهات. اختر طريقة جهتك من إعدادات المواقيت، ويمكنك تعديل كل صلاة بالدقائق.	Authorities use different methods and Fajr and Isha angles. Pick your local method in prayer settings, and adjust each prayer by minutes if needed.
-help.q2	لماذا يكون الأذان في التنبيه قصيرًا؟	Why is the adhan short in the alert?
-help.q2.a	يسمح الآيفون بصوت قصير في التنبيه. افتح التنبيه، أو أبقِ التطبيق مفتوحًا، ليُرفع الأذان كاملًا.	iPhone allows only a short sound in alerts. Open the alert, or keep the app open, to hear the whole adhan.
-help.q3	لماذا توقفت التنبيهات؟	Why did notifications stop?
-help.q3.a	تُجهَّز التنبيهات للأيام القادمة. افتح التطبيق مرة كل بضعة أيام لتستمر دون انقطاع.	Alerts are prepared for the coming days. Open the app every few days to keep them going.
-help.q4	البوصلة غير دقيقة، ماذا أفعل؟	The compass seems wrong. What can I do?
-help.q4.a	ابتعد عن المعادن والمغناطيس وغطاء الجوال المغناطيسي، ثم حرّك الجوال على شكل رقم 8 للمعايرة.	Move away from metal, magnets and magnetic cases, then move the phone in a figure 8 to calibrate.
-help.q5	هل يعمل التطبيق دون إنترنت؟	Does the app work offline?
-help.q5.a	نعم. المواقيت والقبلة والمصحف والأذكار تعمل دون اتصال. التلاوات والتراجم تعمل دون اتصال بعد تنزيلها.	Yes. Prayer times, Qibla, the Quran text and adhkar work offline. Recitations and translations work offline after you download them.
-help.q6	أين تُحفظ بياناتي؟	Where is my data stored?
-help.q6.a	على جهازك فقط، ومع iCloud الخاص بك إن فعّلت المزامنة. لا نبيع البيانات ولا نتتبعك.	Only on your device, and in your own iCloud if you turn on sync. Nothing is sold and you aren't tracked.
-more.version	الإصدار	Version
 sources.title	المصادر	Sources
 sources.intro	مصادر نصوص التطبيق وتلاواته وبياناته، مع تراخيصها.	Where the app's texts, recitations and data come from, with their licences.
 sources.recitations.detail	ملفات التلاوة لكل آية	Verse-by-verse recitation files

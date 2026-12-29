@@ -83,14 +83,14 @@ adhan.title	Azan
 adhan.stop	Hentikan azan
 settings.privacy	Privasi
 settings.analytics	Bagikan statistik anonim
-settings.analytics.footer	Ringkasan harian anonim untuk membantu kami memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Anda dapat mematikannya kapan saja.
+settings.analytics.footer	Ringkasan harian anonim dan laporan kerusakan untuk memperbaiki aplikasi, tanpa lokasi Anda atau apa yang Anda baca dan tulis. Bisa dimatikan kapan saja.
 legal.privacy.title	Kebijakan Privasi
 legal.terms.title	Ketentuan Penggunaan
 legal.articles	Daftar pasal
 legal.effective	Berlaku sejak: %@
 legal.englishNotice	Dokumen ini tersedia dalam bahasa Arab dan Inggris. Teks Arab adalah teks resmi; di sini ditampilkan teks Inggris.
 diag.title	Diagnostik & Dukungan
-diag.intro	Aplikasi memeriksa dirinya dan menyiapkan laporan teknis yang membantu pengembang menemukan penyebab masalah. Tidak ada yang dikirim kecuali Anda mengetuk Kirim.
+diag.intro	Aplikasi memeriksa dirinya dan menyiapkan laporan teknis yang membantu pengembang menemukan penyebab masalah. Laporan ini hanya dikirim jika Anda menekan “Kirim”.
 diag.health	Pemeriksaan
 diag.running	Memeriksa…
 diag.runAgain	Periksa lagi
@@ -123,7 +123,7 @@ diag.sentTitle	Laporan diterima
 diag.sentBody	Simpan nomor referensi ini dan sebutkan saat menghubungi kami.
 diag.export	Buat file laporan
 diag.shareFile	Bagikan file
-diag.privacyFooter	Laporan berisi pengaturan perhitungan, kota dengan koordinat yang dibulatkan, status izin, dan log teknis, dan dihapus dari server setelah 90 hari. Rinciannya ada di kebijakan privasi.
+diag.privacyFooter	Laporan berisi pengaturan perhitungan, kota dengan koordinat yang dibulatkan, status izin, dan log teknis. Pengembang menyimpannya sampai Anda menghapus data atau meminta penghapusan. Rinciannya ada di kebijakan privasi.
 diag.showReport	Tampilkan isi laporan
 diag.sendUnavailable	Pengiriman tidak tersedia saat ini; bagikan file sebagai gantinya.
 diag.sendFailed	Gagal mengirim; periksa koneksi atau bagikan file.

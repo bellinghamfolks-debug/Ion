@@ -4,4 +4,4 @@
 "NSMicrophoneUsageDescription" = "Mihrab hanya mendengarkan saat Anda menekan tombol mikrofon: untuk perintah suara, menghitung zikir dan putaran, serta setoran hafalan. Tidak ada rekaman yang disimpan.";
 "NSSpeechRecognitionUsageDescription" = "Mihrab mengubah ucapan menjadi teks untuk memahami perintah, menghitung zikir, atau membandingkan bacaan dengan mushaf. Tidak ada rekaman yang disimpan.";
 "NSCameraUsageDescription" = "Mihrab memakai kamera untuk mengetahui ayat pada mushaf cetak. Gambar tidak disimpan dan tidak keluar dari perangkat.";
-"NSAlarmKitUsageDescription" = "Mihrab memakai alarm untuk mengingatkan waktu salat yang Anda pilih, bahkan dalam mode Senyap.";
+"NSAlarmKitUsageDescription" = "Mihrab memakai alarm untuk mengingatkan waktu salat yang Anda pilih, serta sahur, imsak, dan berbuka di bulan Ramadan, bahkan dalam mode Senyap.";

@@ -62,7 +62,7 @@ open Mihrab.xcodeproj
 2. في **Signing & Capabilities** تأكد أن الفريق صحيح لكل هدف (Mihrab، MihrabWidgets، MihrabWatch، MihrabWatchWidgets). يُنشئ Xcode معرّفات التطبيقات ومجموعة التطبيقات وحاوية iCloud تلقائيًا عند تفعيل «Automatically manage signing».
 3. اضغط Run.
 
-أول بناء قد يُظهر أخطاء ترجمة لم تظهر لأن الشيفرة كُتبت دون Xcode. انسخ قسم الأخطاء من Report navigator وأرسله لي.
+يُبنى المشروع ويُختبر آليًا عند كل دفع (`.github/workflows/ci.yml`)، ونسخة غير موقّعة من التطبيق تُنشر في الفرع `mihrab-ipa`.
 
 ## 6. الاختبارات
 

@@ -14,7 +14,7 @@ adhan.play	Putar azan saat waktu salat
 adhan.voice	Suara azan
 adhan.fullInApp	Azan lengkap saat aplikasi terbuka
 adhan.listen	Dengarkan azan
-adhan.footer	Azan terdengar saat waktu setiap salat masuk, dan diputar lengkap saat Anda membuka pemberitahuan atau aplikasi sedang terbuka. Pastikan ponsel tidak dalam mode senyap.
+adhan.footer	Azan diputar saat masuk waktu salat, dan lengkap bila Anda membuka pemberitahuan atau aplikasi sedang terbuka. Suara pemberitahuan tidak terdengar dalam mode Senyap; gunakan alarm salat.
 settings.sounds	Suara aplikasi (zikir, kiblat, mencatat salat)
 misbaha.soundHint	Suara mengikuti sakelar senyap ponsel; jika tidak terdengar, matikan mode senyap.
 duas.home	Rumah dan pakaian

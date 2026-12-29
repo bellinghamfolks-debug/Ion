@@ -1,0 +1,69 @@
+help.search	Yardımda ara
+help.noResults	Bu sözcüklerle yanıt yok. Başka bir sözcük deneyin ya da sayfanın sonundan geliştiriciye yazın.
+help.section.times	Vakitler ve bildirimler
+help.section.ease	Ses ve kolay kullanım
+help.section.data	İnternet ve veriler
+help.section.contact	Yanıtı bulamadınız mı?
+help.times	Vakitler neden mahallemdeki camiden farklı?
+help.times.a	Kurumlar farklı yöntemler ve farklı sabah/yatsı açıları kullanır. “{prayer.settings}” sayfasında ülkenizin yöntemini seçin ve caminize uyması için vakitleri dakika olarak düzeltin.
+help.adhan	Bildirimde ezan neden kısa?
+help.adhan.a	iPhone bildirimlerde yalnızca kısa sese izin verir. Ezanın tamamı için bildirimi açın veya uygulamayı açık tutun. Müezzini “{notifications.title}” sayfasından seçin.
+help.alarm	Telefon sessizdeyken uyarıyı nasıl duyarım?
+help.alarm.a	“{notifications.title}” sayfasına, ardından “{alarms.enable}” seçeneğine gidin. Sessiz modda ve Odak’ta bile saat alarmı gibi çalar; sesini, vaktini ve ertelemesini siz seçersiniz. iOS 26.1 veya sonrası gerekir.
+help.stopped	Bildirimler neden durdu?
+help.stopped.a	Bildirimler önümüzdeki günler için hazırlanır; uygulamayı birkaç günde bir açın. Hiç gelmiyorsa cihaz ayarlarından izin verin, sonra “{diag.title}” sayfasındaki denetime bakın.
+help.ramadan	Sahur ve iftar alarmını nasıl kurarım?
+help.ramadan.a	Ramazan sayfasında “{ramadanAlarm.section}” bölümünden: seçtiğiniz süre kadar sabahtan önce sahur, imsak ve iftar. Yalnızca Ramazan günlerinde çalar ve iOS 26.1 veya sonrası gerekir.
+help.travel	Yolculukta ne değişir?
+help.travel.a	“{settings.travelMode}” açıksa vakitler yeni yerinize göre değişir. “{travel.title}” sayfasında kısaltma ve birleştirme vakitleri vardır; evinizden yaklaşık 80 km uzaklaşınca uygulama bunu önerir.
+help.compass	Pusula yanlış görünüyor. Ne yapabilirim?
+help.compass.a	Metalden, mıknatıslardan ve mıknatıslı kılıflardan uzaklaşın, sonra telefonu 8 çizer gibi hareket ettirerek ayarlayın.
+help.tone	Ekrana bakmadan kıbleyi nasıl bulurum?
+help.tone.a	Kıble sayfasında “{qibla.toneGuidance}” seçeneğini açın. {qibla.toneHint} Kıbleye döndüğünüzde telefon titreşir.
+help.listen	Kur’an’ı internetsiz nasıl dinlerim?
+help.listen.a	İstediğiniz sureleri “{quran.downloads}” sayfasından indirin. Dinlerken “{audio.options}” ile hızı, tekrarı ve “{audio.sleepTimer}” ayarını yapın.
+help.ayah	Bir ayetle neler yapabilirim?
+help.ayah.a	Ayete dokunun (VoiceOver ile iki kez): oradan dinleyin, ezber için tekrarlayın, yer imi koyun, oradan ezbere okuyun, tefsirini okuyun ya da soru sorun.
+help.meaning	Ayetin anlamını hatırlıyorum, sözlerini değil. Nasıl bulurum?
+help.meaning.a	“{meaning.title}” sayfasında anlamı kendi dilinizde yazın; örneğin “{meaning.example1}”. Ayetler otomatik seçilir ve cihazınızdaki mushaftan gösterilir.
+help.hifz	Ezberimi nasıl tekrar ederim?
+help.hifz.a	“{hifz.title}” sayfasında bir bölüm ekleyip sesli okuyun. Uygulama metni gizler, atlanan ya da değişen kelimeyi gösterir, takıldığınız yeri daha erken getirir. Harekeyi ve tecvidi değerlendirmez.
+help.khatma	Hatim payımı kaçırdım. Ne yapmalıyım?
+help.khatma.a	Okumaya devam edin. Uygulama kaçan sayfaları kalan günlere yayar ve her namazın payını belirler. Bitiş tarihini “{khatma.moveDeadline}” ile değiştirebilirsiniz.
+help.scan	Basılı mushafımdaki sayfanın yerini nasıl bulurum?
+help.scan.a	“{scan.title}” sayfasında kamerayı sayfaya tutun ya da fotoğrafını seçin. Uygulama sureyi ve ayetleri söyler; açabilir veya dinleyebilirsiniz. Görüntü cihazınızda okunur, saklanmaz.
+help.log	Namazımı nasıl kaydederim?
+help.log.a	“{tab.prayer}” sekmesinde namazın yanındaki düğmeyle, “{trackers.title}” sayfasından, sesli komutla ya da saatten. Takip isteğe bağlıdır; “{settings.title}” bölümünden kapatılır.
+help.count	Zikri ve şavtları ekrana dokunmadan sayabilir miyim?
+help.count.a	Evet. Tesbihte “{misbaha.voiceOn}” seçeneğini açın; zikir söyledikçe sayılır. Tavaf ve sa‘y sayacında da vardır: {hajj.voiceHint}.
+help.hajj	Umre ve hac rehberi var mı?
+help.hajj.a	Evet, “{hajj.title}” sayfasında: sırasıyla adımlar, duaları, tavaf ve sa‘y sayacı; hepsi internetsiz çalışır. Kısa bir rehberdir; anlaşılmayanı bir âlime ya da kafile görevlisine sorun.
+help.groups	Birlikte nasıl hatim yaparız?
+help.groups.a	“{groups.title}” sayfasında grup kurup kodunu gönderin ya da size gelen kodla katılın. Her üye cüzlerini seçer, okuyunca işaretler. Hesap yok; kodu olanlar adınızı ve cüzlerinizi görür.
+help.hadith	Bana gelen bir hadisi nasıl kontrol ederim?
+help.hadith.a	Arapça metnini “{hadithCheck.title}” sayfasına yapıştırın. HadeethEnc ansiklopedisiyle karşılaştırılır; bulunursa derecesi görünür. Bulunmaması uydurma olduğu anlamına gelmez; âlimlere sorun.
+help.voice	Sesli komutta ne söyleyebilirim?
+help.voice.a	“{voice.title}” sayfasını açın, düğmeye basın ve örneğin “{voice.example.time}”, “{voice.example.log}”, “{voice.example.summary}” ya da “{voice.example.surah}” deyin.
+help.gestures	VoiceOver için özel hareketler var mı?
+help.gestures.a	Evet. Sayfanın herhangi bir yerine iki parmakla iki kez dokunmak tesbihte, tavafta ve sa‘yde sayar; sesli komutta ve ezber okumada dinlemeyi başlatır ya da durdurur.
+help.outside	Mihrab’ı açmadan kullanabilir miyim?
+help.outside.a	Evet. Ana Ekran’a ve Kilit Ekranı’na widget ekleyin, saat uygulamasını kullanın ya da Kestirmeler uygulamasındaki Mihrab eylemlerini seçin. Siri cümleleri Arapça ve İngilizcedir; örneğin “My day in Mihrab”.
+help.simple	Uygulamayı nasıl sadeleştiririm?
+help.simple.a	“{settings.title}” bölümünde büyük düğmeli tek sayfa için “{simple.toggle}” ya da “{settings.stopMotion}” seçeneğini açın. Yazı boyutu cihaz ayarınıza uyar.
+help.offline	İnternetsiz neler çalışır?
+help.offline.a	İnternetsiz: vakitler, alarmlar ve kıble; Kur’an metni ve kelime araması; zikirler ve tesbih; rehberler; indirdiğiniz tilavet ve mealler. İnternet gerekir: asistan, anlama göre arama, ayet sorusu, hadis kontrolü, gruplar ve altın fiyatları.
+help.data	Verilerim nerede saklanıyor?
+help.data.a	Kayıtlarınız ve ayarlarınız cihazınızda, eşzamanlamayı açarsanız kendi iCloud’unuzda durur. Sunucuya sizin gönderdikleriniz gider: sorunuz ya da aramanız, gruplardaki adınız ve cüzleriniz, tanılama raporu. Ayrıca “{settings.title}” bölümünden kapatabileceğiniz anonim istatistikler ve çökme raporları gider. Hiçbir şey satılmaz, reklam yoktur.
+help.erase	Verilerimi nasıl taşır ya da silerim?
+help.erase.a	“{settings.title}” bölümünde: cihazlar arası taşıma için “{settings.iCloudSync}”, kopya için “{settings.export}”, cihazdan ve sunucudan silmek için “{settings.erase}”. Yalnızca uygulamayı kaldırmak sunucudakini silmez.
+help.ai	Asistanın yanıtına güvenebilir miyim?
+help.ai.a	Açıklama otomatik üretilir ve hatalı olabilir; ondan fetva almayın. Ayetler ise cihazınızdaki mushaftan gösterilir. “{ask.title}” yanıtları iki muteber tefsire, onlardan alıntıyla dayanır.
+help.problem	Bir sorun buldum. Nasıl bildiririm?
+help.problem.a	“{diag.title}” sayfasını açın, olanı yazın, raporu gönderip numarasını saklayın. Ayet, zikir ya da hadis hatası için “{sources.title}” sayfasındaki “{sources.reportError}” seçeneğini kullanın.
+about.feature.recite	Sesli ezber okuma, ezber tekrar programı ve basılı mushaf sayfasını kamerayla tanıma
+about.feature.hajj	Adım adım umre ve hac, tavaf ve sa‘y sayacı, yolcu namazı
+about.feature.voice	Sesli komutlar, gün özeti ve sesle zikir sayma
+about.feature.together	Kodla toplu hatim ve aile grubu, çocuk köşesi ve basit mod
+sources.hadeethEnc.check	Hadis kontrolü de bunu kullanır
+sources.guides	Hac, yolculuk, bayram ve çocuk köşesi rehberleri
+sources.guides.detail	Kısa öğretici metinler; ayet ve dualar uygulamanın kendi metinlerindendir, delili olan adımların altında kaynak yazılır

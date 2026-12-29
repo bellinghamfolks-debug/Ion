@@ -1,23 +1,23 @@
 about.title	عن التطبيق	About Mihrab
 about.version	الإصدار %@	Version %@
-about.body	محراب رفيقك اليومي للصلاة: مواقيت دقيقة وأذان، واتجاه القبلة، والمصحف بالتلاوة والترجمات، والأذكار والمسبحة، في تطبيق واحد يعمل دون اتصال ويحترم خصوصيتك. كل نص ديني فيه مأخوذ من مصدر معروف ومذكور.	Mihrab is your daily companion for prayer: accurate times and the adhan, the Qibla, the Quran with recitations and translations, adhkar and the misbaha, in one app that works offline and respects your privacy. Every religious text in it comes from a known, cited source.
+about.body	محراب رفيقك في الصلاة والقرآن: مواقيت وأذان ومنبّه، وقبلة بالبوصلة أو بالنغمة، والمصحف بالتلاوة والتفسير والتسميع، والأذكار، ورمضان والحج والعمرة. صُمم ليُستخدم بالصوت واللمس كما يُستخدم بالنظر. تعمل أساسياته دون إنترنت، ولكل نص ديني فيه مصدر مذكور.	Mihrab is your companion for prayer and the Quran: times, adhan and alarms; the Qibla by compass or by tone; the mushaf with recitation, tafsir and reciting from memory; adhkar; Ramadan, hajj and umrah. It is made to be used by voice and touch as well as by sight. Its essentials work offline, and every religious text in it names its source.
 about.features	ما يقدّمه	What it offers
-about.feature.times	مواقيت الصلاة بطرق الحساب المعتمدة، والأذان كاملًا، وتنبيهات قبل الصلاة	Prayer times by recognised methods, the full adhan and reminders before each prayer
-about.feature.qibla	اتجاه القبلة ببوصلة دقيقة وكعبة ثلاثية الأبعاد	The Qibla with a precise compass and a 3D Kaaba
-about.feature.quran	المصحف بخط عثماني، وتلاوات أشهر القرّاء، وترجمات وتفاسير موثّقة	The Quran in Uthmani script, renowned reciters, and verified translations and tafsir
-about.feature.adhkar	أذكار الصباح والمساء والأدعية، ومسبحة بتصميم حيّ	Morning and evening adhkar, duas and a lifelike misbaha
-about.feature.calendar	التقويم الهجري والمناسبات ولوحة رمضان	The Hijri calendar, occasions and a Ramadan dashboard
-about.feature.zakat	حاسبة الزكاة وزكاة الفطر	A zakat and zakat al-fitr calculator
-about.feature.assistant	مساعد يشرح ويستشهد بالآيات من المصحف المحفوظ في جهازك	An assistant that explains and cites verses from the mushaf on your device
-about.feature.widgets	أدوات الشاشة الرئيسية وشاشة القفل وApple Watch	Home Screen and Lock Screen widgets and Apple Watch
+about.feature.times	مواقيت الصلاة بطرق الحساب المعتمدة، والأذان كاملًا، ومنبّه يرنّ في الوضع الصامت	Prayer times by recognised methods, the full adhan, and an alarm that rings in Silent mode
+about.feature.qibla	اتجاه القبلة بالبوصلة، أو بالنغمة والاهتزاز دون نظر، وكعبة ثلاثية الأبعاد	The Qibla by compass, or by tone and vibration without looking, and a 3D Kaaba
+about.feature.quran	المصحف مع التلاوات والتراجم والتفاسير، والبحث باللفظ أو بالمعنى، وختمة تعيد توزيع ما فاتك	The mushaf with recitations, translations and tafsir, search by words or by meaning, and a khatma that shares out what you missed
+about.feature.adhkar	الأذكار والأدعية بمراجعها، ومسبحة تعدّ باللمس أو بصوتك	Adhkar and duas with their references, and a misbaha that counts by touch or by voice
+about.feature.calendar	رمضان ومنبّهات السحور والإفطار، والعشر الأواخر والعيد، والتقويم الهجري	Ramadan with suhoor and iftar alarms, the last ten nights, Eid, and the Hijri calendar
+about.feature.zakat	حاسبة الزكاة بأسعار الذهب والفضة اليوم، وزكاة الفطر	A zakat calculator with today’s gold and silver prices, and zakat al-fitr
+about.feature.assistant	مساعد وأسئلة عن الآية من تفاسير معتمدة، والتحقق من الأحاديث	An assistant, questions on an ayah from approved tafsirs, and a hadith check
+about.feature.widgets	أدوات الشاشة الرئيسية وشاشة القفل، وSiri، وتطبيق Apple Watch	Home and Lock Screen widgets, Siri, and an Apple Watch app
 about.feature.languages	سبع لغات: العربية والإنجليزية والأردية والإندونيسية والتركية والبنغالية والفارسية	Seven languages: Arabic, English, Urdu, Indonesian, Turkish, Bengali and Persian
 about.principles	مبادئنا	Our principles
 about.principle.free	مجاني بالكامل	Completely free
 about.principle.noAds	بلا إعلانات ولا حسابات	No ads and no accounts
-about.principle.privacy	موقعك وعباداتك تبقى على جهازك	Your location and worship stay on your device
-about.principle.offline	يعمل دون اتصال بالإنترنت	Works without an internet connection
-about.principle.sources	نصوص دينية من مصادر موثّقة دون تعديل	Religious texts from verified sources, unaltered
-about.principle.accessible	مصمّم ليناسب الجميع، مع دعم VoiceOver والخط الكبير	Designed for everyone, with VoiceOver and large text support
+about.principle.privacy	سجلّ عباداتك على جهازك، ولا يُباع شيء من بياناتك	Your worship records stay on your device, and none of your data is sold
+about.principle.offline	الأساسيات تعمل دون إنترنت	The essentials work without the internet
+about.principle.sources	كل نص ديني معه مصدره، ولا يكتب الذكاء الاصطناعي آية ولا حديثًا ولا دعاءً	Every religious text names its source, and AI never writes an ayah, a hadith or a dua
+about.principle.accessible	صُمم للاستخدام مع VoiceOver وبالصوت وبأكبر خط	Made for VoiceOver, for voice, and for the largest text
 about.dua	نسأل الله أن يتقبّل منّا ومنكم	May Allah accept from us and from you
 contact.section	تواصل مع المطور	Contact the developer
 contact.title	راسل المطور	Email the developer

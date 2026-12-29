@@ -37,7 +37,7 @@
 
 **الوصف:**
 
-> محراب للصلاة والقرآن. يعمل دون إنترنت، بلا إعلانات ولا حسابات.
+> محراب للصلاة والقرآن. أساسياته تعمل دون إنترنت، بلا إعلانات ولا حسابات.
 >
 > الصلاة: مواقيت دقيقة بطرق الهيئات المعتمدة، ومنبّه يرن حتى في الوضع الصامت، وقبلة بالبوصلة أو بالنغمة وحدها، ووضع للمسافر.
 >
@@ -57,7 +57,7 @@
 
 **Description:**
 
-> Mihrab is for prayer and the Quran. It works offline, with no ads and no accounts.
+> Mihrab is for prayer and the Quran. Its essentials work offline, with no ads and no accounts.
 >
 > Prayer: accurate times by the recognised methods, an alarm that rings even in Silent mode, the Qibla by compass or by sound alone, and a mode for travellers.
 >
@@ -79,11 +79,13 @@
 
 ## ملاحظات للمراجعين (App Review Notes)
 
-> The core of the app works offline. Location is used only on the device for prayer times and the Qibla; a city can be picked by hand. No account is required.
+> The core of the app works offline. Location is used on the device for prayer times and the Qibla, and with Apple's place lookup to name the city; a city can be picked by hand. No account is required.
 >
 > Microphone and speech recognition: More > Talk to Mihrab, the misbaha, the tawaf counter, and "Recite from memory" in the Quran reader. Nothing is recorded. Camera: Quran tab > menu > Recognise a mushaf page; a photo can be used instead.
 >
 > Group khatma: Worship > Group khatma. Members type a first name and join by an 8-letter code; names with links or phone numbers are refused, the creator can remove members, and there is no messaging between users.
+>
+> Help for every feature: More > Help.
 >
 > Generated text appears only in the assistant and "Ask about the ayah", is labelled as generated, and never supplies scripture: verses come from the text stored in the app. Quran text: Tanzil.net (CC BY 3.0). Hadiths: HadeethEnc.com.
 

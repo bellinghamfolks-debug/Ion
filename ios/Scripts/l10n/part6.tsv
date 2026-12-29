@@ -83,14 +83,14 @@ adhan.title	الأذان	Adhan
 adhan.stop	إيقاف الأذان	Stop the adhan
 settings.privacy	الخصوصية	Privacy
 settings.analytics	مشاركة إحصاءات مجهولة	Share anonymous statistics
-settings.analytics.footer	ملخص يومي مجهول يساعدنا على تحسين التطبيق، دون موقعك أو ما تقرؤه أو تكتبه. يمكنك إيقافه متى شئت.	An anonymous daily summary that helps us improve the app, without your location or anything you read or write. You can turn it off at any time.
+settings.analytics.footer	ملخص يومي مجهول وتقارير الأعطال، تساعدنا على تحسين التطبيق، دون موقعك أو ما تقرؤه أو تكتبه. يمكنك إيقافها متى شئت.	An anonymous daily summary and crash reports that help improve the app, without your location or what you read or write. Turn it off whenever you like.
 legal.privacy.title	سياسة الخصوصية	Privacy Policy
 legal.terms.title	شروط الاستخدام	Terms of Use
 legal.articles	فهرس المواد	List of articles
 legal.effective	تاريخ السريان: %@	Effective date: %@
 legal.englishNotice	الوثيقة متاحة بالعربية والإنجليزية، والنص العربي هو المعتمد.	This document is available in Arabic and English. The Arabic text is authoritative; the English text is shown here.
 diag.title	التشخيص والدعم	Diagnostics & Support
-diag.intro	يفحص التطبيق نفسه ويجهّز تقريرًا تقنيًا يساعد المطور على معرفة سبب أي مشكلة. لا يُرسل شيء إلا إذا ضغطت «إرسال».	The app checks itself and prepares a technical report that helps the developer find the cause of a problem. Nothing is sent unless you tap Send.
+diag.intro	يفحص التطبيق نفسه ويجهّز تقريرًا تقنيًا يساعد المطور على معرفة سبب أي مشكلة. لا يُرسل هذا التقرير إلا إذا ضغطت «إرسال».	The app checks itself and prepares a technical report that helps the developer find the cause of a problem. This report is sent only if you press “Send”.
 diag.health	فحص الحالة	Health check
 diag.running	جارٍ الفحص…	Checking…
 diag.runAgain	إعادة الفحص	Check again
@@ -123,7 +123,7 @@ diag.sentTitle	وصل التقرير	Report received
 diag.sentBody	احتفظ بهذا الرقم المرجعي واذكره عند التواصل.	Keep this reference and quote it when you get in touch.
 diag.export	إنشاء ملف التقرير	Create report file
 diag.shareFile	مشاركة الملف	Share file
-diag.privacyFooter	يتضمن التقرير إعدادات الحساب والمدينة بإحداثيات مقرّبة وحالة الأذونات وسجلًا تقنيًا، ويُحذف من الخادم بعد ٩٠ يومًا. تفاصيله في سياسة الخصوصية.	The report includes calculation settings, the city with rounded coordinates, permission states and a technical log, and is deleted from the server after 90 days. See the privacy policy for details.
+diag.privacyFooter	يتضمن التقرير إعدادات الحساب والمدينة بإحداثيات مقرّبة وحالة الأذونات وسجلًا تقنيًا. ويبقى لدى المطور إلى أن تحذف بياناتك أو تطلب حذفه. تفاصيله في سياسة الخصوصية.	The report includes calculation settings, the city with rounded coordinates, permission states and a technical log. The developer keeps it until you delete your data or ask for its removal. See the privacy policy for details.
 diag.showReport	عرض محتوى التقرير	Show report contents
 diag.sendUnavailable	الإرسال غير متاح الآن؛ شارك الملف بدلًا من ذلك.	Sending is not available right now; share the file instead.
 diag.sendFailed	تعذّر الإرسال؛ تحقّق من الاتصال أو شارك الملف.	Could not send; check your connection or share the file.

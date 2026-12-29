@@ -38,7 +38,6 @@ quran.script	Rasm
 quran.script.uthmani	Usmani
 quran.script.simple	Sederhana
 quran.fontSize	Ukuran huruf
-quran.nightMode	Mode malam
 quran.translationUnderAyah	Terjemahan di bawah setiap ayat
 quran.translation	Terjemahan
 quran.recitation	Murotal
@@ -71,13 +70,8 @@ audio.error	Murotal tidak dapat diputar. Periksa koneksi atau unduh surahnya.
 khatma.title	Khatam
 khatma.new	Khatam baru
 khatma.emptyTitle	Mulai khatam
-khatma.emptyBody	Pilih jumlah hari; halaman dibagi ke hari-hari tersebut dan dicatat untuk Anda.
+khatma.emptyBody	Tentukan jumlah hari; halaman dibagi rata, dan yang terlewat dibagi ulang.
 khatma.completed	Selesai
-khatma.status	Halaman %ld dari %ld · %ld halaman sehari
-khatma.onTrack	Anda sesuai rencana
-khatma.behind	Tertinggal %ld halaman dari rencana. Tidak apa-apa, lanjutkan sesuai kemampuan.
-khatma.continue	Lanjutkan
-khatma.adjustPage	Halaman saat ini
 khatma.name	Nama (opsional)
 khatma.days	Dalam %ld hari
 khatma.startPage	Mulai dari halaman %ld
@@ -94,22 +88,12 @@ adhkar.counterHint	Ketuk dua kali untuk menghitung
 adhkar.quranUnavailable	Teks ayat belum terpasang (surah %ld, ayat %ld).
 worship.adhkar	Zikir
 worship.duas	Doa
-worship.tools	Alat
-worship.tracking	Catatan
-worship.trackingPrivacy	Pencatatan bersifat opsional dan pribadi. Tidak pernah dibagikan atau dibandingkan dengan siapa pun.
+worship.trackingPrivacy	Pencatatan bersifat opsional dan pribadi. Tidak ada yang dibagikan kecuali Anda memilih membagikan jumlah salat dan halaman kepada grup keluarga.
 tasbeeh.title	Tasbih
-tasbeeh.phrase	Bacaan
 tasbeeh.target	Target
 tasbeeh.noTarget	Tanpa target
 tasbeeh.rounds	%ld putaran × %ld
-tasbeeh.a11yCount	%@, hitungan %ld
 tasbeeh.a11yCountShort	Hitungan %ld
-tasbeeh.a11yHint	Ketuk dua kali untuk menghitung
-tasbeeh.tap	Hitung
-tasbeeh.addGoal	Target harian
-tasbeeh.goals	Target saya
-tasbeeh.dailyTarget	Target harian: %ld
-tasbeeh.goalLine	%@: %ld dari %ld
 trackers.title	Catatan ibadah
 trackers.enable	Aktifkan pencatatan
 trackers.day	Hari

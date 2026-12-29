@@ -1,6 +1,4 @@
 home.nextPrayer	Salat berikutnya: %@
-home.currentPrayer	Saat ini: %@
-home.periodProgress	Kemajuan waktu saat ini
 home.speakCountdown	Ucapkan sisa waktu
 home.spoken	%@ dalam %@
 home.sunPosition	Posisi matahari
@@ -18,7 +16,7 @@ home.dailyHadith	Hadis hari ini
 home.explanation	Penjelasan
 home.insights	Ringkasan
 home.noLocation.title	Atur lokasi Anda
-home.noLocation.body	Lokasi diperlukan untuk menghitung waktu salat dan kiblat. Lokasi tetap di perangkat Anda.
+home.noLocation.body	Lokasi atau kota Anda diperlukan untuk menghitung waktu salat dan kiblat di perangkat.
 home.noLocation.action	Atur lokasi
 home.polar.title	Waktu hari ini tidak terdefinisi secara astronomis
 home.polar.body	Di lokasi Anda matahari tidak terbenam atau terbit hari ini. Pilih aturan lintang tinggi untuk menampilkan waktu perkiraan.
@@ -37,9 +35,9 @@ quick.assistant	Asisten
 source.prefix	Sumber:
 onboarding.welcome.title	Selamat datang di Mihrab
 onboarding.welcome.body	Waktu salat, kiblat, Al-Qur'an, dan zikir dalam satu tempat, tanpa internet.
-onboarding.privacy	Tanpa akun, tanpa iklan. Data Anda tetap di perangkat; hanya statistik penggunaan anonim yang dibagikan, dan Anda bisa mematikannya di Pengaturan.
+onboarding.privacy	Tanpa akun, tanpa iklan. Catatan Anda tetap di perangkat. Statistik penggunaan anonim dan laporan kerusakan dikirim; Anda bisa mematikannya di Pengaturan.
 onboarding.location.title	Di mana Anda salat?
-onboarding.location.body	Lokasi Anda dipakai untuk menghitung waktu salat dan kiblat, dan tetap di perangkat Anda.
+onboarding.location.body	Lokasi Anda dipakai di perangkat untuk menghitung waktu salat dan kiblat. Anda juga bisa memilih kota.
 onboarding.location.auto	Gunakan lokasi saya saat ini
 onboarding.location.manual	Pilih kota secara manual
 onboarding.method.title	Metode perhitungan
@@ -73,7 +71,7 @@ settings.currentLocation	Lokasi saat ini
 settings.changeLocation	Ubah lokasi
 settings.noLocation	Lokasi belum diatur
 settings.useCurrentLocation	Gunakan lokasi saya saat ini
-settings.travelMode	Mode perjalanan
+settings.travelMode	Ikuti lokasi saat bepergian
 settings.travelMode.footer	Memperbarui waktu otomatis saat Anda pindah kota atau zona waktu.
 settings.display	Tampilan
 settings.showImsak	Tampilkan Imsak

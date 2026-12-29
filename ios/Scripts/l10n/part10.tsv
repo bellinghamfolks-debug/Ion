@@ -1,0 +1,69 @@
+help.search	ابحث في المساعدة	Search help
+help.noResults	لا جواب بهذه الكلمات. جرّب كلمة أخرى، أو راسل المطور من آخر الصفحة.	No answer has these words. Try another word, or write to the developer at the end of the page.
+help.section.times	المواقيت والتنبيهات	Times and alerts
+help.section.ease	الصوت وسهولة الاستخدام	Voice and ease of use
+help.section.data	الإنترنت والبيانات	Internet and data
+help.section.contact	لم تجد جوابك؟	Didn’t find your answer?
+help.times	لماذا يختلف وقت الصلاة عن مسجد حيّي؟	Why do the times differ from my local mosque?
+help.times.a	تختلف طرق الحساب وزوايا الفجر والعشاء بين الجهات. افتح «{prayer.settings}» واختر طريقة بلدك، وعدّل أي صلاة بالدقائق لتطابق مسجدك.	Authorities use different methods and Fajr and Isha angles. Open “{prayer.settings}”, pick your country’s method, and adjust any prayer by minutes to match your mosque.
+help.adhan	لماذا يكون الأذان في التنبيه قصيرًا؟	Why is the adhan short in the alert?
+help.adhan.a	يسمح الآيفون بصوت قصير في التنبيه. افتح التنبيه، أو أبقِ التطبيق مفتوحًا، ليُكمَل الأذان. وتختار صوت المؤذن من «{notifications.title}».	iPhone allows only a short sound in alerts. Open the alert, or keep the app open, to hear the whole adhan. Choose the voice in “{notifications.title}”.
+help.alarm	كيف أسمع التنبيه والجوال صامت؟	How do I hear the alert when the phone is silent?
+help.alarm.a	افتح «{notifications.title}» ثم «{alarms.enable}». ترنّ مثل منبّه الساعة في الوضع الصامت وأوضاع التركيز، وتختار صوتها ووقتها والغفوة. تحتاج iOS 26.1 أو أحدث.	Open “{notifications.title}” and switch on “{alarms.enable}”. They ring like a clock alarm in Silent mode and Focus, with your choice of sound, time and snooze. They need iOS 26.1 or later.
+help.stopped	لماذا توقفت التنبيهات؟	Why did the alerts stop?
+help.stopped.a	تُجهَّز التنبيهات للأيام القادمة، فافتح التطبيق كل بضعة أيام. وإن لم تصلك أبدًا فاسمح بها في إعدادات الجهاز، ثم راجع فحص الحالة في «{diag.title}».	Alerts are prepared for the coming days, so open the app every few days. If none arrive, allow them in the device settings, then look at the check in “{diag.title}”.
+help.ramadan	كيف أضبط منبّه السحور والإفطار؟	How do I set suhoor and iftar alarms?
+help.ramadan.a	في صفحة رمضان، من قسم «{ramadanAlarm.section}»: السحور قبل الفجر بالمدة التي تختارها، والإمساك، والإفطار. ترنّ في أيام رمضان فقط، وتحتاج iOS 26.1 أو أحدث.	On the Ramadan page, under “{ramadanAlarm.section}”: suhoor as long before Fajr as you choose, imsak, and iftar. They ring on the days of Ramadan only and need iOS 26.1 or later.
+help.travel	ماذا يتغير إذا سافرت؟	What changes when I travel?
+help.travel.a	تنتقل المواقيت إلى مكانك الجديد إذا كان «{settings.travelMode}» مفعّلًا. وفي «{travel.title}» تجد القصر وأوقات الجمع، ويقترحها التطبيق حين تبعد نحو 80 كيلومترًا عن بلد إقامتك.	Times move to your new place when “{settings.travelMode}” is on. “{travel.title}” shows shortening and the times for combining; the app suggests it when you are about 80 km from home.
+help.compass	البوصلة غير دقيقة، ماذا أفعل؟	The compass seems wrong. What can I do?
+help.compass.a	ابتعد عن المعادن والمغناطيس وغطاء الجوال المغناطيسي، ثم حرّك الجوال على شكل رقم 8 للمعايرة.	Move away from metal, magnets and magnetic cases, then move the phone in a figure 8 to calibrate.
+help.tone	كيف أجد القبلة دون النظر إلى الشاشة؟	How do I find the Qibla without looking?
+help.tone.a	في صفحة القبلة فعّل «{qibla.toneGuidance}». {qibla.toneHint} ويهتز الجوال عند إصابة القبلة.	On the Qibla page, turn on “{qibla.toneGuidance}”. {qibla.toneHint} The phone also vibrates when you face the Qibla.
+help.listen	كيف أستمع إلى القرآن دون إنترنت؟	How do I listen to the Quran offline?
+help.listen.a	نزّل السور التي تريدها من «{quran.downloads}». وأثناء الاستماع، من «{audio.options}»، تضبط السرعة والتكرار و«{audio.sleepTimer}».	Download the surahs you want in “{quran.downloads}”. While listening, “{audio.options}” sets the speed, repetition and “{audio.sleepTimer}”.
+help.ayah	ماذا يمكنني أن أفعل بالآية؟	What can I do with an ayah?
+help.ayah.a	اضغط على الآية (ومع VoiceOver اضغط مرتين) لتستمع منها، أو تكررها للحفظ، أو تضيف علامة، أو تسمّع من عندها، أو تقرأ تفسيرها، أو تسأل عنها.	Tap the ayah (double-tap with VoiceOver) to listen from it, repeat it to memorise, bookmark it, recite from it, read its tafsir, or ask about it.
+help.meaning	أذكر معنى الآية ولا أذكر لفظها، كيف أجدها؟	I remember what an ayah means, not its words. How do I find it?
+help.meaning.a	في «{meaning.title}» اكتب المعنى بلغتك، مثل «{meaning.example1}». تُختار الآيات آليًا، ويُعرض نصها من المصحف المحفوظ في جهازك.	In “{meaning.title}”, write the meaning in your language, such as “{meaning.example1}”. The ayahs are chosen automatically and shown from the mushaf on your device.
+help.hifz	كيف أراجع حفظي؟	How do I review what I have memorised?
+help.hifz.a	في «{hifz.title}» أضف مقطعًا ثم سمّعه بصوتك. يخفي التطبيق النص ويبيّن الكلمة الناقصة أو المبدلة، ويعيد إليك ما تعثرت فيه أسرع. لا يحكم على التشكيل ولا التجويد.	In “{hifz.title}”, add a passage and recite it aloud. The app hides the text, shows words left out or changed, and brings back sooner what you stumbled on. It does not judge vowels or tajwid.
+help.khatma	فاتني ورد الختمة، ماذا أفعل؟	I missed my khatma portion. What now?
+help.khatma.a	تابع القراءة فقط. يوزّع التطبيق ما فاتك على الأيام الباقية، ويحدد نصيب كل صلاة. ولك أن تغيّر موعد الختم من «{khatma.moveDeadline}».	Just read on. The app spreads the missed pages over the days left and gives each prayer its share. You can also change the finishing date with “{khatma.moveDeadline}”.
+help.scan	كيف أعرف موضع صفحة من مصحفي الورقي؟	How do I find where a page of my printed mushaf is from?
+help.scan.a	في «{scan.title}» وجّه الكاميرا إلى الصفحة أو اختر صورة لها. يذكر التطبيق السورة والآيات، ثم تفتحها أو تستمع إليها. تُقرأ الصورة على جهازك ولا تُحفظ.	In “{scan.title}”, point the camera at the page or choose a photo of it. The app names the surah and ayahs, and you can open or listen to them. The picture is read on your device and not kept.
+help.log	كيف أسجّل صلاتي؟	How do I log a prayer?
+help.log.a	من زر التسجيل بجانب الصلاة في «{tab.prayer}»، أو من «{trackers.title}»، أو بالأوامر الصوتية، أو من الساعة. المتابعة اختيارية، وتوقفها من «{settings.title}».	Use the button beside the prayer in “{tab.prayer}”, or “{trackers.title}”, a voice command, or the watch. Tracking is optional; turn it off in “{settings.title}”.
+help.count	هل أعدّ الذكر والأشواط دون لمس الشاشة؟	Can I count dhikr and rounds without touching the screen?
+help.count.a	نعم. فعّل «{misbaha.voiceOn}» في المسبحة، فيُحسب الذكر حين تقوله. والخيار نفسه في عدّاد الطواف والسعي: {hajj.voiceHint}.	Yes. Turn on “{misbaha.voiceOn}” in the misbaha and each dhikr is counted as you say it. The tawaf and sa‘i counters have it too: {hajj.voiceHint}.
+help.hajj	هل يوجد دليل للعمرة والحج؟	Is there a guide for umrah and hajj?
+help.hajj.a	نعم، في «{hajj.title}»: الخطوات بالترتيب وأدعيتها وعدّاد للطواف والسعي، وكلها تعمل دون إنترنت. هو دليل مختصر، فاسأل عالمًا أو مرشد حملتك فيما يشكل عليك.	Yes, in “{hajj.title}”: the steps in order, their duas, and counters for tawaf and sa‘i, all offline. It is a short guide, so ask a scholar or your group’s guide about anything unclear.
+help.groups	كيف نختم القرآن معًا؟	How do we complete the Quran together?
+help.groups.a	في «{groups.title}» أنشئ مجموعة وأرسل رمزها، أو انضم برمز وصلك. يختار كل عضو أجزاءه ويعلّمها حين يقرؤها. بلا حسابات، ويرى اسمك وأجزاءك من معه الرمز.	In “{groups.title}”, create a group and send its code, or join with a code you were sent. Each member takes juz and marks them when read. No accounts; whoever has the code sees your name and juz.
+help.hadith	كيف أتحقق من حديث وصلني؟	How do I check a hadith I was sent?
+help.hadith.a	ألصق نصه العربي في «{hadithCheck.title}». يُقارن بموسوعة الأحاديث النبوية وتظهر درجته إن وُجد. وعدم وجوده لا يعني أنه مكذوب، فاسأل عنه أهل العلم.	Paste its Arabic text in “{hadithCheck.title}”. It is compared with the HadeethEnc encyclopedia, and its grade is shown if found. Not finding it does not mean it is fabricated; ask a scholar.
+help.voice	ماذا أقول في الأوامر الصوتية؟	What can I say to Mihrab?
+help.voice.a	افتح «{voice.title}» واضغط الزر، ثم قل مثلًا «{voice.example.time}» أو «{voice.example.log}» أو «{voice.example.summary}» أو «{voice.example.surah}».	Open “{voice.title}”, press the button and say, for example, “{voice.example.time}”, “{voice.example.log}”, “{voice.example.summary}” or “{voice.example.surah}”.
+help.gestures	هل للتطبيق حركات خاصة مع VoiceOver؟	Are there special VoiceOver gestures?
+help.gestures.a	نعم. الضغط مرتين بإصبعين في أي مكان من الصفحة يعدّ في المسبحة وفي الطواف والسعي، ويبدأ الاستماع أو يوقفه في الأوامر الصوتية والتسميع.	Yes. A double-tap with two fingers anywhere on the page counts in the misbaha, tawaf and sa‘i, and starts or stops listening in voice commands and recitation.
+help.outside	هل أستخدم محراب دون فتحه؟	Can I use Mihrab without opening it?
+help.outside.a	نعم. أضف أدواته إلى الشاشة الرئيسية وشاشة القفل، واستخدم تطبيق الساعة، أو قل لـSiri: «متى الصلاة القادمة في محراب» أو «ملخص يومي في محراب». وتجد بقية الإجراءات في تطبيق الاختصارات.	Yes. Add its widgets to the Home and Lock Screen, use the watch app, or tell Siri “Next prayer Mihrab” or “My day in Mihrab”. The other actions are in the Shortcuts app.
+help.simple	كيف أجعل التطبيق أبسط أو أهدأ؟	How do I make the app simpler or calmer?
+help.simple.a	في «{settings.title}» فعّل «{simple.toggle}» لصفحة واحدة بأزرار كبيرة، أو «{settings.stopMotion}». وحجم الخط يتبع إعداد جهازك.	In “{settings.title}”, turn on “{simple.toggle}” for one page with large buttons, or “{settings.stopMotion}”. Text size follows your device setting.
+help.offline	ما الذي يعمل دون إنترنت؟	What works without the internet?
+help.offline.a	يعمل دون إنترنت: المواقيت والمنبّهات والقبلة، ونص المصحف والبحث بالكلمات، والأذكار والمسبحة، وأدلة المناسك، وما نزّلته من تلاوات وتراجم. ويحتاج إلى الإنترنت: المساعد، والبحث بالمعنى، والسؤال عن آية، والتحقق من حديث، والمجموعات، وأسعار الذهب.	Offline: prayer times, alarms and the Qibla; the Quran text and word search; adhkar and the misbaha; the guides; and recitations and translations you downloaded. Online: the assistant, search by meaning, questions on an ayah, the hadith check, groups, and gold prices.
+help.data	أين تُحفظ بياناتي؟	Where is my data kept?
+help.data.a	سجلّاتك وإعداداتك على جهازك، وفي iCloud الخاص بك إن فعّلت المزامنة. ويصل إلى الخادم ما ترسله أنت: سؤالك أو بحثك، واسمك وأجزاؤك في المجموعات، وتقرير التشخيص. ومعها إحصاءات مجهولة وتقارير أعطال يمكنك إيقافها من «{settings.title}». لا نبيع شيئًا ولا نعرض إعلانات.	Your records and settings stay on your device, and in your own iCloud if you turn on sync. The server gets what you send: your question or search, your name and juz in groups, and a diagnostic report. It also gets anonymous statistics and crash reports, which you can turn off in “{settings.title}”. Nothing is sold and there are no ads.
+help.erase	كيف أنقل بياناتي أو أحذفها؟	How do I move or delete my data?
+help.erase.a	في «{settings.title}»: «{settings.iCloudSync}» للنقل بين أجهزتك، و«{settings.export}» لأخذ نسخة، و«{settings.erase}» للحذف من الجهاز والخادم. حذف التطبيق وحده لا يمحو ما في الخادم.	In “{settings.title}”: “{settings.iCloudSync}” to move between your devices, “{settings.export}” to take a copy, and “{settings.erase}” to delete from the device and the server. Removing the app alone does not clear the server.
+help.ai	هل أعتمد على جواب المساعد؟	Can I rely on the assistant’s answers?
+help.ai.a	الشرح مولَّد آليًا وقد يخطئ، فلا تأخذ منه فتوى. أما الآيات فتُعرض من المصحف المحفوظ في جهازك. وجواب «{ask.title}» يُبنى على التفسير الميسر والمختصر في التفسير مع اقتباس منهما.	The explanation is generated and can be wrong, so do not take a fatwa from it. The ayahs themselves come from the mushaf on your device. Answers in “{ask.title}” are built on two approved tafsirs, with their words quoted.
+help.problem	وجدت مشكلة، كيف أبلّغ عنها؟	I found a problem. How do I report it?
+help.problem.a	افتح «{diag.title}» واكتب ما حدث، ثم أرسل التقرير واحتفظ برقمه. ولخطأ في نص آية أو ذكر أو حديث استخدم «{sources.reportError}» في صفحة «{sources.title}».	Open “{diag.title}”, write what happened, send the report and keep its number. For a mistake in an ayah, dhikr or hadith, use “{sources.reportError}” on the “{sources.title}” page.
+about.feature.recite	تسميع بصوتك، وجدول لمراجعة الحفظ، والتعرف على صفحة مصحفك الورقي بالكاميرا	Recite from memory aloud, a schedule for reviewing what you memorised, and recognising a printed mushaf page with the camera
+about.feature.hajj	دليل العمرة والحج خطوة بخطوة، وعدّاد الطواف والسعي، وصلاة المسافر	Umrah and hajj step by step, tawaf and sa‘i counters, and the traveller’s prayer
+about.feature.voice	أوامر بصوتك، وملخص ليومك، وعدّ الذكر بالصوت	Voice commands, a spoken summary of your day, and dhikr counted by voice
+about.feature.together	ختمة جماعية ومجموعة للعائلة برمز، وركن للأطفال، ووضع مبسّط	A group khatma and family group by code, a children’s corner, and a simple mode
+sources.hadeethEnc.check	ومنها أداة التحقق من الأحاديث	Also used by the hadith check
+sources.guides	أدلة المناسك والسفر والعيد وركن الأطفال	Guides to the rites, travel, Eid and the children’s corner
+sources.guides.detail	صياغة تعليمية مختصرة، والآيات والأدعية فيها من نصوص التطبيق نفسها، ويُذكر المصدر تحت الخطوات التي لها دليل	Short teaching texts; their ayahs and duas are the app’s own texts, and a source is named under the steps that have one

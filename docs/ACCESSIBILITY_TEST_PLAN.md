@@ -53,4 +53,4 @@
 
 ## 7. الأداة الآلية
 
-في Xcode: Accessibility Inspector ‏> Audit على كل شاشة رئيسية. اختبارات `MihrabUITests` تشغّل `performAccessibilityAudit()` على الرئيسية وكل تبويب، وتتحقق من عدم قطع النص في أكبر حجم خط.
+في Xcode: Accessibility Inspector ‏> Audit على كل شاشة رئيسية. اختبارات `MihrabUITests` تشغّل `performAccessibilityAudit()` على 43 شاشة في كل دفع، وتصوّرها بالحجم المعتاد وبأكبر خط وفي الوضعين. فحص قص النص لا يكتمل أحيانًا على أجهزة البناء البطيئة، فتُراجع الصور بالعين.

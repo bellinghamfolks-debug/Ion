@@ -15,8 +15,8 @@ states the same thing to users; change both together.
 
 **Erasing.** Settings › Delete all my data calls `POST /mihrab/v1/privacy/erase`, which removes the
 install's record, notification token and reports; if there is no connection the app asks again at
-the next launch. Reports carry an `expiresAt` 90 days ahead, but nothing is deleted by it unless a
-TTL policy is switched on for that field in Firestore, so the policy promises no fixed period.
+the next launch. Nothing else deletes a report: reports carry no expiry date (those saved before
+29 December 2026 had one; it is removed when the dashboard lists them).
 
 The random install ID is replaced on the server by an HMAC digest; coordinates are
 never in the statistics, and the diagnostic report rounds them to two decimals.

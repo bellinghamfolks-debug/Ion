@@ -1,6 +1,4 @@
 home.nextPrayer	نماز بعدی: %@
-home.currentPrayer	اکنون: %@
-home.periodProgress	پیشرفت وقت کنونی
 home.speakCountdown	خواندن زمان باقی‌مانده
 home.spoken	%@ تا %@ دیگر
 home.sunPosition	موقعیت خورشید
@@ -18,7 +16,7 @@ home.dailyHadith	حدیث روز
 home.explanation	شرح
 home.insights	نگاه کلی
 home.noLocation.title	موقعیت خود را تعیین کنید
-home.noLocation.body	برای محاسبهٔ اوقات نماز و قبله به موقعیت شما نیاز است. موقعیت روی دستگاه شما می‌ماند.
+home.noLocation.body	برای محاسبهٔ اوقات نماز و قبله روی دستگاه، موقعیت یا شهر شما لازم است.
 home.noLocation.action	تعیین موقعیت
 home.polar.title	اوقات امروز از نظر نجومی تعریف نشده است
 home.polar.body	در موقعیت شما امروز خورشید غروب یا طلوع نمی‌کند. برای نمایش اوقات تقریبی، قاعدهٔ عرض‌های بالا را انتخاب کنید.
@@ -37,9 +35,9 @@ quick.assistant	دستیار
 source.prefix	منبع:
 onboarding.welcome.title	به محراب خوش آمدید
 onboarding.welcome.body	اوقات نماز، قبله، قرآن و اذکار در یک‌جا، بدون اینترنت.
-onboarding.privacy	بدون حساب، بدون تبلیغ. داده‌های شما روی دستگاهتان می‌ماند؛ فقط آمار ناشناس استفاده به اشتراک گذاشته می‌شود که می‌توانید در تنظیمات خاموشش کنید.
+onboarding.privacy	بدون حساب، بدون تبلیغ. سوابق شما روی دستگاهتان می‌ماند. آمار ناشناس استفاده و گزارش خرابی فرستاده می‌شود و می‌توانید در تنظیمات خاموشش کنید.
 onboarding.location.title	کجا نماز می‌خوانید؟
-onboarding.location.body	موقعیت شما فقط برای محاسبهٔ اوقات و قبله به کار می‌رود و روی دستگاهتان می‌ماند.
+onboarding.location.body	موقعیت شما روی دستگاه برای محاسبهٔ اوقات و قبله به کار می‌رود. به جای آن می‌توانید شهر را برگزینید.
 onboarding.location.auto	استفاده از موقعیت کنونی من
 onboarding.location.manual	انتخاب دستی شهر
 onboarding.method.title	روش محاسبه
@@ -73,7 +71,7 @@ settings.currentLocation	موقعیت کنونی
 settings.changeLocation	تغییر موقعیت
 settings.noLocation	موقعیتی تعیین نشده
 settings.useCurrentLocation	استفاده از موقعیت کنونی من
-settings.travelMode	حالت سفر
+settings.travelMode	پیگیری موقعیت در سفر
 settings.travelMode.footer	با رفتن به شهر یا منطقهٔ زمانی دیگر، اوقات خودکار به‌روز می‌شود.
 settings.display	نمایش
 settings.showImsak	نمایش امساک

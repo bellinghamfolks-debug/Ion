@@ -12,7 +12,7 @@ adhan.play	تشغيل الأذان عند دخول الوقت	Play the adhan at 
 adhan.voice	صوت الأذان	Adhan voice
 adhan.fullInApp	الأذان كاملًا إذا كان التطبيق مفتوحًا	Full adhan when the app is open
 adhan.listen	استمع إلى الأذان	Listen to the adhan
-adhan.footer	يُرفع الأذان عند دخول وقت كل صلاة، ويُكمَل كاملًا إذا فتحت التنبيه أو كان التطبيق مفتوحًا. تأكّد أن الجهاز ليس على الوضع الصامت.	The adhan sounds when each prayer time begins, and plays in full when you open the alert or the app is open. Make sure silent mode is off.
+adhan.footer	يُرفع الأذان عند دخول وقت كل صلاة، ويُكمَل كاملًا إذا فتحت التنبيه أو كان التطبيق مفتوحًا. صوت التنبيه لا يُسمع في الوضع الصامت، فاستخدم منبّهات الصلاة لذلك.	The adhan plays when each prayer begins, and in full if you open the alert or the app is open. The alert’s sound is not heard in Silent mode; use prayer alarms for that.
 settings.sounds	أصوات التطبيق (الأذكار والقبلة وتسجيل الصلاة)	App sounds (adhkar, Qibla, logging a prayer)
 misbaha.soundHint	الأصوات تتبع زر الصامت في جهازك؛ إذا لم تسمعها فتأكّد أن الجهاز ليس على الوضع الصامت.	Sounds follow your phone's silent switch; if you cannot hear them, make sure silent mode is off.
 duas.home	البيت واللباس	Home and clothing

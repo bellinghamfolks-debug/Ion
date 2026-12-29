@@ -22,7 +22,7 @@
 
 ## 2. بيانات المستخدم (SwiftData، على الجهاز وiCloud)
 
-نماذج في `ios/Mihrab/Models/WorshipModels.swift`: `PrayerLog`، `VoluntaryLog`، `FastLog`، `QuranSession`، `QuranBookmark`، `ReadingHistory`، `KhatmaPlan`، `DhikrLog`، `DhikrGoal`.
+نماذج في `ios/Mihrab/Models/WorshipModels.swift`: `PrayerLog`، `VoluntaryLog`، `FastLog`، `QuranSession`، `QuranBookmark`، `ReadingHistory`، `KhatmaPlan`، `DhikrLog`، `DhikrGoal`، `RoutineLog`، `HifzItem`.
 
 قواعد CloudKit متّبعة: كل الخصائص اختيارية أو لها قيم افتراضية، ولا قيود تفرّد، والعلاقات اختيارية. إذا لم يكن iCloud متاحًا تُحفظ محليًا فقط.
 
@@ -30,7 +30,9 @@
 
 الإعدادات الخفيفة (طريقة الحساب، الموقع المحفوظ، خيارات التنبيه) في `UserDefaults` الخاص بمجموعة التطبيقات لتقرأها الويدجت والساعة.
 
-## 3. قاعدة الخادم (Cloudflare D1)
+## 3. قاعدة الخادم البديل (Cloudflare D1)، غير منشور
+
+الخادم الحي يستعمل Firestore، ومجموعاته في `DEVELOPER_DATA.md`.
 
 الهجرات في `backend/migrations/` وتُطبَّق بـ `npm run migrate:remote`. الجداول:
 

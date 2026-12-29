@@ -1,23 +1,23 @@
 about.title	Tentang Mihrab
 about.version	Versi %@
-about.body	Mihrab adalah teman harian Anda untuk salat: waktu yang akurat dan azan, arah kiblat, Al-Qur'an dengan murotal dan terjemahan, zikir dan tasbih, dalam satu aplikasi yang berfungsi tanpa internet dan menghormati privasi Anda. Setiap teks keagamaannya berasal dari sumber yang dikenal dan disebutkan.
+about.body	Mihrab adalah teman salat dan Al-Qur’an Anda: waktu, azan, dan alarm; kiblat dengan kompas atau nada; mushaf dengan murotal, tafsir, dan setoran hafalan; zikir; Ramadan, haji, dan umrah. Dirancang untuk dipakai dengan suara dan sentuhan, bukan hanya penglihatan. Fitur dasarnya berfungsi tanpa internet, dan setiap teks agamanya menyebut sumber.
 about.features	Yang ditawarkan
-about.feature.times	Waktu salat dengan metode yang diakui, azan lengkap, dan pengingat sebelum salat
-about.feature.qibla	Arah kiblat dengan kompas presisi dan Ka'bah 3D
-about.feature.quran	Al-Qur'an dengan rasm Usmani, qari ternama, serta terjemahan dan tafsir terverifikasi
-about.feature.adhkar	Zikir pagi dan petang, doa, dan tasbih yang hidup
-about.feature.calendar	Kalender Hijriah, hari-hari penting, dan dasbor Ramadan
-about.feature.zakat	Kalkulator zakat dan zakat fitrah
-about.feature.assistant	Asisten yang menjelaskan dan mengutip ayat dari mushaf di perangkat Anda
-about.feature.widgets	Widget Layar Utama dan Layar Terkunci serta Apple Watch
+about.feature.times	Waktu salat dengan metode yang diakui, azan lengkap, dan alarm yang berbunyi dalam mode Senyap
+about.feature.qibla	Kiblat dengan kompas, atau nada dan getaran tanpa melihat, serta Ka’bah 3D
+about.feature.quran	Mushaf dengan murotal, terjemahan, dan tafsir, pencarian kata atau makna, dan khatam yang membagi ulang yang terlewat
+about.feature.adhkar	Zikir dan doa beserta rujukannya, dan tasbih yang menghitung dengan sentuhan atau suara
+about.feature.calendar	Ramadan dengan alarm sahur dan berbuka, sepuluh malam terakhir, Id, dan kalender Hijriah
+about.feature.zakat	Kalkulator zakat dengan harga emas dan perak hari ini, dan zakat fitrah
+about.feature.assistant	Asisten, tanya ayat dari tafsir yang diakui, dan pemeriksa hadis
+about.feature.widgets	Widget Layar Utama dan Layar Terkunci, Siri, dan aplikasi Apple Watch
 about.feature.languages	Tujuh bahasa: Arab, Inggris, Urdu, Indonesia, Turki, Bengali, dan Persia
 about.principles	Prinsip kami
 about.principle.free	Sepenuhnya gratis
 about.principle.noAds	Tanpa iklan dan tanpa akun
-about.principle.privacy	Lokasi dan ibadah Anda tetap di perangkat Anda
-about.principle.offline	Berfungsi tanpa koneksi internet
-about.principle.sources	Teks keagamaan dari sumber terverifikasi, tanpa diubah
-about.principle.accessible	Dirancang untuk semua, dengan dukungan VoiceOver dan teks besar
+about.principle.privacy	Catatan ibadah Anda tetap di perangkat, dan data Anda tidak dijual
+about.principle.offline	Fitur dasar berfungsi tanpa internet
+about.principle.sources	Setiap teks agama menyebut sumbernya, dan AI tidak pernah menulis ayat, hadis, atau doa
+about.principle.accessible	Dirancang untuk VoiceOver, suara, dan teks terbesar
 about.dua	Semoga Allah menerima amal kami dan amal Anda
 contact.section	Hubungi pengembang
 contact.title	Kirim email ke pengembang

@@ -38,7 +38,6 @@ quran.script	লিপি
 quran.script.uthmani	উসমানি
 quran.script.simple	সরল
 quran.fontSize	অক্ষরের আকার
-quran.nightMode	রাত্রি মোড
 quran.translationUnderAyah	প্রতিটি আয়াতের নিচে অনুবাদ
 quran.translation	অনুবাদ
 quran.recitation	তিলাওয়াত
@@ -71,13 +70,8 @@ audio.error	তিলাওয়াত বাজানো যায়নি।
 khatma.title	খতম
 khatma.new	নতুন খতম
 khatma.emptyTitle	খতম শুরু করুন
-khatma.emptyBody	দিনের সংখ্যা বেছে নিন; পৃষ্ঠাগুলো ভাগ করে আপনার জন্য হিসাব রাখা হবে।
+khatma.emptyBody	কত দিনে তা ঠিক করুন; পৃষ্ঠা ভাগ হয়ে যায়, আর বাদ পড়া অংশ আবার ভাগ হয়।
 khatma.completed	সম্পন্ন
-khatma.status	পৃষ্ঠা %ld/%ld · দিনে %ld পৃষ্ঠা
-khatma.onTrack	আপনি পরিকল্পনা অনুযায়ী আছেন
-khatma.behind	পরিকল্পনা থেকে %ld পৃষ্ঠা পিছিয়ে। সমস্যা নেই, নিজের গতিতে চালিয়ে যান।
-khatma.continue	চালিয়ে যান
-khatma.adjustPage	বর্তমান পৃষ্ঠা
 khatma.name	নাম (ঐচ্ছিক)
 khatma.days	%ld দিনে
 khatma.startPage	পৃষ্ঠা %ld থেকে শুরু
@@ -94,22 +88,12 @@ adhkar.counterHint	গণনার জন্য দুবার ট্যাপ 
 adhkar.quranUnavailable	আয়াতের পাঠ এখনো ইনস্টল হয়নি (সূরা %ld, আয়াত %ld)।
 worship.adhkar	জিকির
 worship.duas	দোয়া
-worship.tools	সরঞ্জাম
-worship.tracking	হিসাব
-worship.trackingPrivacy	হিসাব রাখা ঐচ্ছিক ও ব্যক্তিগত। এটি কখনো কারও সঙ্গে শেয়ার বা তুলনা করা হয় না।
+worship.trackingPrivacy	হিসাব রাখা ঐচ্ছিক ও ব্যক্তিগত। আপনি নিজে পরিবারের গ্রুপে নামাজ ও পৃষ্ঠার সংখ্যা শেয়ার না করলে কিছুই শেয়ার হয় না।
 tasbeeh.title	তাসবিহ
-tasbeeh.phrase	জিকির
 tasbeeh.target	লক্ষ্য
 tasbeeh.noTarget	লক্ষ্য নেই
 tasbeeh.rounds	%ld বার × %ld
-tasbeeh.a11yCount	%@, গণনা %ld
 tasbeeh.a11yCountShort	গণনা %ld
-tasbeeh.a11yHint	গণনার জন্য দুবার ট্যাপ করুন
-tasbeeh.tap	গণনা
-tasbeeh.addGoal	দৈনিক লক্ষ্য
-tasbeeh.goals	আমার লক্ষ্য
-tasbeeh.dailyTarget	দৈনিক লক্ষ্য: %ld
-tasbeeh.goalLine	%@: %ld/%ld
 trackers.title	ইবাদতের হিসাব
 trackers.enable	হিসাব চালু করুন
 trackers.day	দিন

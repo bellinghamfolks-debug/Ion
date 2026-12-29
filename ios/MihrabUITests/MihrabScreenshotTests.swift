@@ -169,6 +169,10 @@ final class MihrabScreenshotTests: XCTestCase {
         sleep(3)
         for name in Self.wanted { visit(name); shot("s-\(name)") }
         guard ProcessInfo.processInfo.environment["SHOT_ONLY"] == nil else { return }
+        visit("help")
+        let topic = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "صامت")).firstMatch
+        if topic.waitForExistence(timeout: 10) { topic.tap(); sleep(2) }
+        shot("s-helpAnswer")
         visit("settings")
         let restore = app.buttons["settings.restoreDefaults"]
         for _ in 0..<12 where !(restore.exists && restore.isHittable) { app.swipeUp() }

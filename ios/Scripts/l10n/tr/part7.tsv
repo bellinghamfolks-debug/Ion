@@ -1,23 +1,23 @@
 about.title	Mihrab hakkında
 about.version	Sürüm %@
-about.body	Mihrab, namaz için günlük yol arkadaşınızdır: doğru vakitler ve ezan, kıble, tilavet ve meallerle Kur'an, zikirler ve tesbih; internetsiz çalışan ve gizliliğinize saygı duyan tek bir uygulamada. İçindeki her dinî metin bilinen ve belirtilen bir kaynaktan gelir.
+about.body	Mihrab, namaz ve Kur’an arkadaşınızdır: vakitler, ezan ve alarmlar; pusulayla ya da sesle kıble; tilavet, tefsir ve ezber okumayla mushaf; zikirler; Ramazan, hac ve umre. Gözle olduğu kadar sesle ve dokunarak da kullanılmak üzere yapıldı. Temel özellikleri internetsiz çalışır ve her dinî metnin kaynağı belirtilir.
 about.features	Neler sunar
-about.feature.times	Tanınmış yöntemlerle namaz vakitleri, ezanın tamamı ve namaz öncesi hatırlatmalar
-about.feature.qibla	Hassas pusula ve 3B Kâbe ile kıble yönü
-about.feature.quran	Osmanî hatla Kur'an, tanınmış kariler, doğrulanmış mealler ve tefsirler
-about.feature.adhkar	Sabah ve akşam zikirleri, dualar ve canlı bir tesbih
-about.feature.calendar	Hicri takvim, önemli günler ve Ramazan paneli
-about.feature.zakat	Zekât ve fitre hesaplayıcı
-about.feature.assistant	Cihazınızdaki mushaftan ayetlerle açıklayan bir asistan
-about.feature.widgets	Ana Ekran ve Kilit Ekranı widget'ları ile Apple Watch
+about.feature.times	Tanınmış yöntemlerle vakitler, ezanın tamamı ve sessiz modda çalan alarm
+about.feature.qibla	Pusulayla ya da bakmadan ses ve titreşimle kıble, 3B Kâbe
+about.feature.quran	Tilavet, meal ve tefsirlerle mushaf, kelimeyle ya da anlamla arama, kaçanı yeniden dağıtan hatim
+about.feature.adhkar	Kaynaklarıyla zikir ve dualar, dokunarak ya da sesle sayan tesbih
+about.feature.calendar	Sahur ve iftar alarmlarıyla Ramazan, son on gece, bayram ve Hicri takvim
+about.feature.zakat	Günün altın ve gümüş fiyatlarıyla zekât hesaplayıcı ve fitre
+about.feature.assistant	Asistan, muteber tefsirlerden ayet soruları ve hadis kontrolü
+about.feature.widgets	Ana Ekran ve Kilit Ekranı widget’ları, Siri ve Apple Watch uygulaması
 about.feature.languages	Yedi dil: Arapça, İngilizce, Urduca, Endonezce, Türkçe, Bengalce ve Farsça
 about.principles	İlkelerimiz
 about.principle.free	Tamamen ücretsiz
 about.principle.noAds	Reklam yok, hesap yok
-about.principle.privacy	Konumunuz ve ibadetleriniz cihazınızda kalır
-about.principle.offline	İnternet bağlantısı olmadan çalışır
-about.principle.sources	Doğrulanmış kaynaklardan, değiştirilmemiş dinî metinler
-about.principle.accessible	Herkes için tasarlandı; VoiceOver ve büyük metin desteğiyle
+about.principle.privacy	İbadet kayıtlarınız cihazınızda kalır, verileriniz satılmaz
+about.principle.offline	Temel özellikler internetsiz çalışır
+about.principle.sources	Her dinî metnin kaynağı yazılıdır; yapay zekâ ayet, hadis ya da dua yazmaz
+about.principle.accessible	VoiceOver, ses ve en büyük yazı için tasarlandı
 about.dua	Allah bizden ve sizden kabul etsin
 contact.section	Geliştiriciyle iletişim
 contact.title	Geliştiriciye e-posta gönder

@@ -67,10 +67,14 @@ struct AboutView: View {
         ("clock", "about.feature.times"),
         ("location.north.line", "about.feature.qibla"), // l10n-ignore (SF Symbol name)
         ("book", "about.feature.quran"),
+        ("camera.viewfinder", "about.feature.recite"), // l10n-ignore (SF Symbol name)
         ("circle.hexagongrid", "about.feature.adhkar"), // l10n-ignore (SF Symbol name)
-        ("calendar", "about.feature.calendar"),
+        ("moon.stars", "about.feature.calendar"), // l10n-ignore (SF Symbol name)
+        ("building.columns.fill", "about.feature.hajj"), // l10n-ignore (SF Symbol name)
         ("banknote", "about.feature.zakat"),
-        ("sparkles", "about.feature.assistant"),
+        ("sparkle.magnifyingglass", "about.feature.assistant"), // l10n-ignore (SF Symbol name)
+        ("mic", "about.feature.voice"),
+        ("person.3", "about.feature.together"), // l10n-ignore (SF Symbol name)
         ("applewatch", "about.feature.widgets"),
         ("globe", "about.feature.languages"),
     ]

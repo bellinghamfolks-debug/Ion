@@ -1,6 +1,4 @@
 home.nextPrayer	পরবর্তী নামাজ: %@
-home.currentPrayer	বর্তমান: %@
-home.periodProgress	বর্তমান ওয়াক্তের অগ্রগতি
 home.speakCountdown	বাকি সময় শুনুন
 home.spoken	%@ %@ পরে
 home.sunPosition	সূর্যের অবস্থান
@@ -18,7 +16,7 @@ home.dailyHadith	আজকের হাদিস
 home.explanation	ব্যাখ্যা
 home.insights	সারসংক্ষেপ
 home.noLocation.title	আপনার অবস্থান নির্ধারণ করুন
-home.noLocation.body	নামাজের সময় ও কিবলা নির্ণয়ে আপনার অবস্থান প্রয়োজন। এটি আপনার ডিভাইসেই থাকে।
+home.noLocation.body	ডিভাইসে নামাজের সময় ও কিবলা হিসাব করতে আপনার অবস্থান বা শহর দরকার।
 home.noLocation.action	অবস্থান নির্ধারণ
 home.polar.title	আজ সময় জ্যোতির্বিজ্ঞানগতভাবে নির্ধারিত নয়
 home.polar.body	আপনার অবস্থানে আজ সূর্য অস্ত বা উদয় হয় না। আনুমানিক সময় দেখাতে উচ্চ অক্ষাংশের নিয়ম বেছে নিন।
@@ -37,9 +35,9 @@ quick.assistant	সহকারী
 source.prefix	উৎস:
 onboarding.welcome.title	মিহরাবে স্বাগতম
 onboarding.welcome.body	নামাজের সময়, কিবলা, কুরআন ও জিকির এক জায়গায়, ইন্টারনেট ছাড়াই।
-onboarding.privacy	কোনো অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই। আপনার তথ্য আপনার ডিভাইসেই থাকে; শুধু বেনামি ব্যবহার-পরিসংখ্যান শেয়ার হয়, যা সেটিংসে বন্ধ করতে পারেন।
+onboarding.privacy	অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই। আপনার রেকর্ড ডিভাইসেই থাকে। বেনামি পরিসংখ্যান ও ক্র্যাশ রিপোর্ট পাঠানো হয়; সেটিংসে বন্ধ করতে পারেন।
 onboarding.location.title	আপনি কোথায় নামাজ পড়েন?
-onboarding.location.body	আপনার অবস্থান নামাজের সময় ও কিবলা হিসাবের জন্য ব্যবহৃত হয় এবং আপনার ডিভাইসেই থাকে।
+onboarding.location.body	সময় ও কিবলা ডিভাইসেই হিসাব করতে আপনার অবস্থান ব্যবহৃত হয়। চাইলে শহরও বেছে নিতে পারেন।
 onboarding.location.auto	আমার বর্তমান অবস্থান ব্যবহার করুন
 onboarding.location.manual	নিজে শহর বেছে নিন
 onboarding.method.title	হিসাবের পদ্ধতি
@@ -73,7 +71,7 @@ settings.currentLocation	বর্তমান অবস্থান
 settings.changeLocation	অবস্থান বদলান
 settings.noLocation	কোনো অবস্থান নির্ধারিত নয়
 settings.useCurrentLocation	আমার বর্তমান অবস্থান ব্যবহার করুন
-settings.travelMode	ভ্রমণ মোড
+settings.travelMode	সফরে আমার অবস্থান অনুসরণ
 settings.travelMode.footer	অন্য শহর বা সময় অঞ্চলে গেলে সময় স্বয়ংক্রিয়ভাবে হালনাগাদ হয়।
 settings.display	প্রদর্শন
 settings.showImsak	ইমসাক দেখান

@@ -1,6 +1,4 @@
 home.nextPrayer	الصلاة القادمة: %@	Next prayer: %@
-home.currentPrayer	الوقت الحالي: %@	Current: %@
-home.periodProgress	المضي في الوقت الحالي	Progress through the current time
 home.speakCountdown	انطق الوقت المتبقي	Speak time remaining
 home.spoken	صلاة %@ بعد %@	%@ in %@
 home.sunPosition	موضع الشمس	Sun position
@@ -18,7 +16,7 @@ home.dailyHadith	حديث اليوم	Hadith of the day
 home.explanation	الشرح	Explanation
 home.insights	لمحات	Insights
 home.noLocation.title	حدّد موقعك	Set your location
-home.noLocation.body	نحتاج موقعك لحساب مواقيت الصلاة واتجاه القبلة. يبقى الموقع على جهازك.	Your location is needed to calculate prayer times and the Qibla. It stays on your device.
+home.noLocation.body	نحتاج موقعك أو مدينتك لحساب مواقيت الصلاة واتجاه القبلة على جهازك.	Your location or city is needed to calculate prayer times and the Qibla on your device.
 home.noLocation.action	تحديد الموقع	Set location
 home.polar.title	المواقيت غير محددة فلكيًا اليوم	Times aren't astronomically defined today
 home.polar.body	في موقعك لا تغيب الشمس أو لا تشرق اليوم. اختر طريقة تقدير لخطوط العرض العليا لعرض المواقيت.	At your location the sun doesn't set or rise today. Choose a high-latitude rule to show estimated times.
@@ -37,9 +35,9 @@ quick.assistant	المساعد	Assistant
 source.prefix	المصدر:	Source:
 onboarding.welcome.title	أهلًا بك في محراب	Welcome to Mihrab
 onboarding.welcome.body	مواقيت الصلاة والقبلة والقرآن والأذكار في مكان واحد، تعمل دون اتصال.	Prayer times, Qibla, Quran and adhkar in one place, working offline.
-onboarding.privacy	لا حساب ولا إعلانات. بياناتك على جهازك، ونشارك فقط إحصاءات استخدام مجهولة يمكنك إيقافها من الإعدادات.	No account, no ads. Your data stays on your device; only anonymous usage statistics are shared, and you can turn them off in Settings.
+onboarding.privacy	لا حساب ولا إعلانات. سجلّاتك على جهازك، ونرسل إحصاءات استخدام مجهولة وتقارير أعطال يمكنك إيقافها من الإعدادات.	No account, no ads. Your records stay on your device. Anonymous usage statistics and crash reports are sent; you can turn them off in Settings.
 onboarding.location.title	أين تصلي؟	Where do you pray?
-onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة، ويبقى على جهازك.	We use your location to work out prayer times and the Qibla. It stays on your device.
+onboarding.location.body	نستخدم موقعك لحساب المواقيت والقبلة على جهازك، ولك أن تختار مدينتك بدلًا منه.	Your location is used on your device to work out prayer times and the Qibla. You can choose a city instead.
 onboarding.location.auto	استخدام موقعي الحالي	Use my current location
 onboarding.location.manual	اختيار مدينة يدويًا	Choose a city manually
 onboarding.method.title	طريقة الحساب	Calculation method
@@ -73,7 +71,7 @@ settings.currentLocation	الموقع الحالي	Current location
 settings.changeLocation	تغيير الموقع	Change location
 settings.noLocation	لم يُحدَّد موقع	No location set
 settings.useCurrentLocation	استخدام موقعي الحالي	Use my current location
-settings.travelMode	وضع السفر	Travel mode
+settings.travelMode	متابعة الموقع عند التنقل	Follow my location when I travel
 settings.travelMode.footer	يحدّث المواقيت تلقائيًا عند الانتقال لمدينة أخرى أو منطقة زمنية أخرى.	Updates times automatically when you move to another city or time zone.
 settings.display	العرض	Display
 settings.showImsak	إظهار وقت الإمساك	Show Imsak

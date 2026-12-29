@@ -15,21 +15,8 @@ assistant.referToScholar	Pertanyaan ini memerlukan ulama yang kompeten. Sebaikny
 assistant.error	Asisten tidak dapat dihubungi. Coba lagi.
 assistant.rateLimited	Anda mencapai batas pertanyaan untuk saat ini. Coba lagi sebentar lagi.
 assistant.unavailable.title	Asisten sedang tidak tersedia
-assistant.unavailable.body	Bagian lain aplikasi tetap berfungsi penuh tanpanya.
+assistant.unavailable.body	Waktu salat, kiblat, mushaf, dan zikir tetap berfungsi seperti biasa.
 help.title	Bantuan
-help.q1	Mengapa waktunya berbeda dengan masjid setempat?
-help.q1.a	Lembaga memakai metode serta sudut Subuh dan Isya yang berbeda. Pilih metode setempat di pengaturan salat, dan sesuaikan setiap salat dalam menit bila perlu.
-help.q2	Mengapa azan di pemberitahuan pendek?
-help.q2.a	iPhone hanya mengizinkan suara pendek di pemberitahuan. Buka pemberitahuan atau biarkan aplikasi terbuka untuk mendengar azan lengkap.
-help.q3	Mengapa notifikasi berhenti?
-help.q3.a	Pemberitahuan disiapkan untuk beberapa hari ke depan. Buka aplikasi setiap beberapa hari agar tetap berjalan.
-help.q4	Kompas tampak salah. Apa yang bisa saya lakukan?
-help.q4.a	Jauhi logam, magnet, dan casing bermagnet, lalu gerakkan ponsel membentuk angka 8 untuk kalibrasi.
-help.q5	Apakah aplikasi berfungsi tanpa internet?
-help.q5.a	Ya. Waktu salat, kiblat, teks Al-Qur'an, dan zikir berfungsi tanpa internet. Murotal dan terjemahan berfungsi luring setelah diunduh.
-help.q6	Di mana data saya disimpan?
-help.q6.a	Hanya di perangkat Anda, dan di iCloud Anda sendiri jika sinkronisasi diaktifkan. Tidak ada yang dijual dan Anda tidak dilacak.
-more.version	Versi
 sources.title	Sumber
 sources.intro	Sumber teks, tilawah, dan data aplikasi beserta lisensinya.
 sources.recitations.detail	Berkas tilawah per ayat

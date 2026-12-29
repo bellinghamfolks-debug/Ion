@@ -94,6 +94,25 @@ def json_title_keys(root):
     return {k for k in keys if k}
 
 
+def named_in_texts(path):
+    """Names of buttons and pages that a text takes from other texts, written {key} (HelpView.fill)."""
+    with open(path, encoding="utf-8") as f:
+        return {(m.group(1), k) for m in re.finditer(r'^"([^"]+)" = "(.*)";$', f.read(), re.M)
+                for k in re.findall(r"\{([a-z][A-Za-z0-9.]*)\}", m.group(2))}
+
+
+def unused(root, have, used):
+    """Texts no screen shows any more: they go stale unseen, so they are removed instead."""
+    src = ""
+    for folder, _, files in os.walk(root):
+        for name in files:
+            if name.endswith(".swift"):
+                with open(os.path.join(folder, name), encoding="utf-8") as f:
+                    src += f.read()
+    built = tuple(set(re.findall(r'"([a-zA-Z]+(?:\.[A-Za-z]+)*\.)\\\(', src)))
+    return sorted(k for k in have if k not in used and f'"{k}"' not in src and not k.startswith(built))
+
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     used = used_keys(root)
@@ -110,6 +129,17 @@ def main():
         for k in missing:
             print(f"error: missing {lang} localization for \"{k}\" (first used at {used[k]})")
         failed |= bool(missing)
+    folder = os.path.join(root, "Mihrab", "Resources")
+    for lang in ("ar", "en", "ur", "id", "tr", "bn", "fa"):
+        path = os.path.join(folder, f"{lang}.lproj", "Localizable.strings")
+        have = strings_keys(path)
+        for source, k in sorted(named_in_texts(path)):
+            if k not in have:
+                print(f"error: {lang} text \"{source}\" names \"{k}\", which does not exist")
+                failed = True
+    for k in unused(root, strings_keys(os.path.join(folder, "ar.lproj", "Localizable.strings")), used):
+        print(f"error: no screen uses the text \"{k}\" any more; remove it from Scripts/l10n")
+        failed = True
     return 1 if failed else 0
 
 

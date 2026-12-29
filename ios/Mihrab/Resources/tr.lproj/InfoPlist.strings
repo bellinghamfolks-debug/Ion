@@ -4,4 +4,4 @@
 "NSMicrophoneUsageDescription" = "Mihrab yalnızca mikrofon düğmesine bastığınızda dinler: sesli komutlar, zikir ve şavt sayma, ezberden okuma için. Hiçbir kayıt saklanmaz.";
 "NSSpeechRecognitionUsageDescription" = "Mihrab konuşmanızı yazıya çevirerek komutu anlar, zikri sayar veya okuyuşunuzu mushafla karşılaştırır. Hiçbir kayıt saklanmaz.";
 "NSCameraUsageDescription" = "Mihrab basılı mushaftaki ayetleri bulmak için kamerayı kullanır. Görüntüler saklanmaz ve cihazdan çıkmaz.";
-"NSAlarmKitUsageDescription" = "Mihrab seçtiğiniz namaz vakitlerinde, sessiz modda bile sizi uyarmak için alarm kullanır.";
+"NSAlarmKitUsageDescription" = "Mihrab seçtiğiniz namaz vakitlerinde ve Ramazan’da sahur, imsak ve iftarda, sessiz modda bile sizi uyarmak için alarm kullanır.";

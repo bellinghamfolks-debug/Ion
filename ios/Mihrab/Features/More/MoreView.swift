@@ -259,11 +259,12 @@ struct SourcesView: View {
             }
 
             PageSection("sources.section.hadith") {
-                SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail")], url: "https://hadeethenc.com")
+                SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail"), L10n.t("sources.hadeethEnc.check")], url: "https://hadeethenc.com")
             }
 
             PageSection("sources.section.adhkar") {
                 SourceRow(title: L10n.t("sources.hisn"), lines: [L10n.t("sources.hisn.detail")], url: nil)
+                SourceRow(title: L10n.t("sources.guides"), lines: [L10n.t("sources.guides.detail")], url: nil)
             }
 
             PageSection("sources.section.recitations") {
@@ -336,21 +337,5 @@ struct AnnouncementsView: View {
         .mihrabScreen(.more)
         .screenTitle("announcements.title")
         .refreshable { await model.remote.refresh() }
-    }
-}
-
-struct HelpView: View {
-    var body: some View {
-        List {
-            PageSection {
-                ForEach(["help.q1", "help.q2", "help.q3", "help.q4", "help.q5", "help.q6"], id: \.self) { key in
-                    DisclosureGroup { Text(LocalizedStringKey(key + ".a")).font(.callout).lineSpacing(4) } label: {
-                        Text(LocalizedStringKey(key)).font(.body.weight(.medium)).padding(.vertical, 6)
-                    }
-                }
-            }
-        }
-        .mihrabScreen(.more)
-        .screenTitle("help.title")
     }
 }

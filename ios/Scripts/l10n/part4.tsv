@@ -38,7 +38,6 @@ quran.script	الرسم	Script
 quran.script.uthmani	الرسم العثماني	Uthmani
 quran.script.simple	الإملائي	Simple
 quran.fontSize	حجم الخط	Font size
-quran.nightMode	الوضع الليلي	Night mode
 quran.translationUnderAyah	الترجمة تحت الآية	Translation under each ayah
 quran.translation	الترجمة	Translation
 quran.recitation	التلاوة	Recitation
@@ -71,13 +70,8 @@ audio.error	تعذّر تشغيل التلاوة. تحقق من الاتصال �
 khatma.title	الختمة	Khatma
 khatma.new	ختمة جديدة	New khatma
 khatma.emptyTitle	ابدأ ختمة	Start a khatma
-khatma.emptyBody	حدّد عدد الأيام، ونقسّم الصفحات عليها ونتابع معك.	Choose the number of days; the pages are split across them and tracked for you.
+khatma.emptyBody	حدّد عدد الأيام، ونقسّم الصفحات عليها، ونعيد توزيع ما فاتك.	Choose the number of days; the pages are shared between them, and what you miss is shared out again.
 khatma.completed	مكتملة	Completed
-khatma.status	الصفحة %ld من %ld · %ld صفحات يوميًا	Page %ld of %ld · %ld pages a day
-khatma.onTrack	أنت على الخطة	You're on track
-khatma.behind	متأخر %ld صفحة عن الخطة، ولا بأس، أكمل بهدوء.	%ld pages behind plan. That's fine, keep going at your pace.
-khatma.continue	متابعة	Continue
-khatma.adjustPage	الصفحة الحالية	Current page
 khatma.name	اسم الختمة (اختياري)	Name (optional)
 khatma.days	خلال %ld يوم	Over %ld days
 khatma.startPage	من الصفحة %ld	Starting at page %ld
@@ -94,22 +88,12 @@ adhkar.counterHint	اضغط مرتين للعد	Double-tap to count
 adhkar.quranUnavailable	نص الآية غير مثبت بعد (سورة %ld، آية %ld).	Verse text not installed yet (surah %ld, ayah %ld).
 worship.adhkar	الأذكار	Adhkar
 worship.duas	الأدعية	Duas
-worship.tools	أدوات	Tools
-worship.tracking	المتابعة	Tracking
-worship.trackingPrivacy	المتابعة اختيارية وخاصة بك، ولا تُشارك ولا تُقارن بأحد.	Tracking is optional and private. It's never shared or compared with anyone.
+worship.trackingPrivacy	المتابعة اختيارية وخاصة بك. لا يُشارك منها شيء إلا إذا اخترت مشاركة عدد صلواتك وصفحاتك مع مجموعة عائلتك.	Tracking is optional and private. Nothing is shared unless you choose to share your prayer and page counts with your family group.
 tasbeeh.title	المسبحة	Tasbeeh
-tasbeeh.phrase	الذكر	Phrase
 tasbeeh.target	الهدف	Target
 tasbeeh.noTarget	بلا هدف	No target
 tasbeeh.rounds	%ld دورات من %ld	%ld rounds of %ld
-tasbeeh.a11yCount	%@، العدد %ld	%@, count %ld
 tasbeeh.a11yCountShort	العدد %ld	Count %ld
-tasbeeh.a11yHint	اضغط مرتين للعد	Double-tap to count
-tasbeeh.tap	سبّح	Count
-tasbeeh.addGoal	هدف يومي	Daily goal
-tasbeeh.goals	أهدافي	My goals
-tasbeeh.dailyTarget	الهدف اليومي: %ld	Daily target: %ld
-tasbeeh.goalLine	%@: %ld من %ld	%@: %ld of %ld
 trackers.title	متابعة العبادات	Worship tracker
 trackers.enable	تفعيل المتابعة	Turn on tracking
 trackers.day	اليوم	Day

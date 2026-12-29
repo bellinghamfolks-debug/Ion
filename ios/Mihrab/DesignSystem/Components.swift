@@ -492,3 +492,23 @@ extension View {
         tracking(L10n.isArabic ? 0 : value)
     }
 }
+
+// MARK: - Accessible text
+
+extension TextField where Label == Text {
+    /// A field whose hint is as readable as other text (the system's grey is about 2:1) and whose
+    /// name stays with it after typing.
+    init(name key: LocalizedStringKey, text: Binding<String>, axis: Axis = .horizontal) {
+        self.init(text: text, prompt: Text(key).foregroundStyle(MihrabPalette.textSecondary), axis: axis) { Text(key) }
+    }
+}
+
+extension Text {
+    /// Arabic words for VoiceOver. In another interface language they are marked as Arabic, so an
+    /// Arabic voice reads them.
+    init(arabicSpoken words: String) {
+        var marked = AttributedString(words)
+        if !L10n.isArabic { marked.languageIdentifier = "ar" } // l10n-ignore (language code)
+        self.init(marked)
+    }
+}

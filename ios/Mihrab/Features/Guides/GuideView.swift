@@ -198,7 +198,7 @@ struct GuideDua: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text(verbatim: model.arabicText(of: item)).font(.title3).lineSpacing(8)
                     .arabicBlock()
-                    .accessibilityLabel(Text(verbatim: model.spokenText(of: item)))
+                    .accessibilityLabel(Text(arabicSpoken: model.spokenText(of: item)))
                 if !L10n.isArabic, let m = item.meaningEn { Text(verbatim: m).font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
                 Text(verbatim: item.source).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }

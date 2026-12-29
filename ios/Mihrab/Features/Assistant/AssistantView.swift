@@ -317,7 +317,7 @@ private struct InputBar: View {
         HStack(spacing: 10) {
             // One line: a field that grows as you type changed the height of the whole screen
             // on every key while the conversation laid itself out again.
-            TextField("assistant.placeholder", text: $question).accessibilityLabel(Text("assistant.placeholder"))
+            TextField(name: "assistant.placeholder", text: $question).accessibilityLabel(Text("assistant.placeholder"))
                 .padding(.horizontal, 14).frame(minHeight: 44)
                 .background(MihrabPalette.surface, in: TileShape(notch: 14))
                 .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.hairline, lineWidth: 0.75))

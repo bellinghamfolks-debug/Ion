@@ -319,7 +319,9 @@ struct AyahRow: View {
         }
         .animation(reduceMotion ? nil : .easeInOut(duration: 0.35), value: isPlaying)
         .accessibilityElement(children: .combine)
-        .accessibilityLabel(Text(verbatim: "\(L10n.t("quran.ayahNumber", ayah.number)). \(ayah.spoken.isEmpty ? ayah.text : ayah.spoken)" + (translation.map { ". \($0)" } ?? "")))
+        .accessibilityLabel(Text(verbatim: L10n.t("quran.ayahNumber", ayah.number) + ". ")
+                            + Text(arabicSpoken: ayah.spoken.isEmpty ? ayah.text : ayah.spoken)
+                            + Text(verbatim: translation.map { ". \($0)" } ?? ""))
         .accessibilityHint(Text("quran.ayahHint"))
     }
 
@@ -403,7 +405,7 @@ struct TafsirSheet: View {
             List {
                 PageSection {
                     Text(ayah.text).font(FontRegistry.quran(scale: 0.9))
-                        .accessibilityLabel(Text(verbatim: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
+                        .accessibilityLabel(Text(arabicSpoken: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
                         .arabicBlock()
                 }
                 let installed = model.translations?.installed() ?? []

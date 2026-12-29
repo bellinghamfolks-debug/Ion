@@ -187,7 +187,7 @@ struct QuranSearchResults: View {
                         NavigationLink(value: Route.surah(hit.ayah.surah, ayah: hit.ayah.number)) {
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(hit.ayah.text).font(FontRegistry.quran(scale: 0.75))
-                                    .accessibilityLabel(Text(verbatim: hit.ayah.spoken.isEmpty ? hit.ayah.text : hit.ayah.spoken))
+                                    .accessibilityLabel(Text(arabicSpoken: hit.ayah.spoken.isEmpty ? hit.ayah.text : hit.ayah.spoken))
                                     .arabicBlock()
                                 Text(verbatim: "\(hit.surahName) \(hit.ayah.reference)").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                             }

@@ -383,7 +383,7 @@ struct NewKhatmaSheet: View {
     var body: some View {
         NavigationStack {
             List {
-                TextField("khatma.name", text: $title).accessibilityLabel(Text("khatma.name"))
+                TextField(name: "khatma.name", text: $title).accessibilityLabel(Text("khatma.name"))
                 Stepper(value: $days, in: 3...365) { Text(L10n.t("khatma.days", days)) }
                 Stepper(value: $startPage, in: 1...604) { Text(L10n.t("khatma.startPage", startPage)) }
                 Toggle("khatma.ramadanPlan", tile: "moon.stars", isOn: $ramadan)

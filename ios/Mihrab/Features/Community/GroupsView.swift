@@ -107,11 +107,11 @@ final class GroupStore {
 
     static func message(for error: Error) -> String {
         if case .badStatus(let s)? = error as? APIError {
-            switch s {
-            case 404: return L10n.t("groups.error.notFound")
-            case 400: return L10n.t("groups.error.name")
-            case 409: return L10n.t("groups.error.taken")
-            default: break
+            let known = [404: "groups.error.notFound", 400: "groups.error.name", 409: "groups.error.taken"][s]
+            if let known {
+                let text = L10n.t(known)
+                if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(text) }
+                return text
             }
         }
         return SmartAPI.message(for: error, otherwise: "groups.error.general")
@@ -140,7 +140,7 @@ struct GroupsView: View {
                 Button { creating = "family" } label: { MihrabRowLabel(title: L10n.t("groups.newFamily"), subtitle: L10n.t("groups.newFamily.sub"), systemImage: "house") }
             }
             PageSection {
-                TextField("groups.code", text: $code).accessibilityLabel(Text("groups.code")).textInputAutocapitalization(.characters).autocorrectionDisabled()
+                TextField(name: "groups.code", text: $code).accessibilityLabel(Text("groups.code")).textInputAutocapitalization(.characters).autocorrectionDisabled()
                     .environment(\.layoutDirection, .leftToRight)
                 Button { router.push(.group(Self.clean(code))); code = "" } label: { Text("groups.openCode") }
                     .disabled(Self.clean(code).count != 8)
@@ -170,9 +170,9 @@ private struct NewGroupSheet: View {
         @Bindable var store = store
         NavigationStack {
             List {
-                TextField(kind == "family" ? "groups.familyName" : "groups.khatmaName", text: $title)
+                TextField(name: kind == "family" ? "groups.familyName" : "groups.khatmaName", text: $title)
                     .accessibilityLabel(Text(kind == "family" ? "groups.familyName" : "groups.khatmaName"))
-                TextField("groups.yourName", text: $store.name).accessibilityLabel(Text("groups.yourName")).textContentType(.givenName)
+                TextField(name: "groups.yourName", text: $store.name).accessibilityLabel(Text("groups.yourName")).textContentType(.givenName)
                 if let error { Text(error).foregroundStyle(MihrabPalette.redAdaptive) }
                 Text("groups.privacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
             }
@@ -217,7 +217,7 @@ struct GroupView: View {
                     PageSection {
                         Text(verbatim: group.title).font(Theme.title)
                         Text(L10n.t("groups.memberCount", group.memberCount)).foregroundStyle(MihrabPalette.textSecondary)
-                        TextField("groups.yourName", text: $store.name).accessibilityLabel(Text("groups.yourName")).textContentType(.givenName)
+                        TextField(name: "groups.yourName", text: $store.name).accessibilityLabel(Text("groups.yourName")).textContentType(.givenName)
                         Button("groups.joinNow") { act("join") }.disabled(working || store.name.trimmingCharacters(in: .whitespaces).isEmpty)
                     } footer: { Text("groups.privacy") }
                 }

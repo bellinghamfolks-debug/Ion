@@ -1,4 +1,5 @@
 import Foundation
+import UIKit
 import PrayerKit
 
 /// The server's optional helpers. Each call carries the app's anonymous token, which only limits
@@ -19,9 +20,13 @@ enum SmartAPI {
         }
     }
 
+    /// The words for a failure, also spoken with VoiceOver so it is not left waiting in silence.
     @MainActor static func message(for error: Error, otherwise key: String) -> String {
-        if case .badStatus(429)? = error as? APIError { return L10n.t("smart.limit") }
-        return Connectivity.message(for: error, otherwise: key)
+        let text: String
+        if case .badStatus(429)? = error as? APIError { text = L10n.t("smart.limit") }
+        else { text = Connectivity.message(for: error, otherwise: key) }
+        if UIAccessibility.isVoiceOverRunning { SpeechService.shared.say(text) }
+        return text
     }
 }
 

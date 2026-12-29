@@ -237,7 +237,7 @@ struct DhikrCard: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             Text(arabicText)
-                .accessibilityLabel(Text(verbatim: spokenText))
+                .accessibilityLabel(Text(arabicSpoken: spokenText))
                 .font(item.type == .quran ? FontRegistry.quran(scale: 0.85) : .title3)
                 .lineSpacing(8)
                 .arabicBlock()

@@ -17,7 +17,7 @@ struct MeaningSearchView: View {
     var body: some View {
         List {
             PageSection {
-                TextField("meaning.prompt", text: $query, axis: .vertical).accessibilityLabel(Text("meaning.prompt"))
+                TextField(name: "meaning.prompt", text: $query, axis: .vertical).accessibilityLabel(Text("meaning.prompt"))
                     .focused($focused).submitLabel(.search).lineLimit(1...3)
                     .onChange(of: query) { _, v in if v.contains("\n") { query = v.replacingOccurrences(of: "\n", with: " "); search() } }
                 Button { search() } label: { Label("meaning.search", systemImage: "sparkle.magnifyingglass") }
@@ -40,7 +40,7 @@ struct MeaningSearchView: View {
                                     if !hit.topic.isEmpty { Text(verbatim: hit.topic).font(.subheadline.weight(.semibold)).foregroundStyle(MihrabPalette.goldAdaptive) }
                                     Text(verbatim: hit.text).font(FontRegistry.quran(scale: 0.8)).lineSpacing(8)
                                         .arabicBlock()
-                                        .accessibilityLabel(Text(verbatim: hit.spoken))
+                                        .accessibilityLabel(Text(arabicSpoken: hit.spoken))
                                     Text(verbatim: "\(hit.surahName) \(hit.surah):\(hit.from)" + (hit.to > hit.from ? "-\(hit.to)" : ""))
                                         .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                                 }
@@ -105,11 +105,11 @@ struct AskAyahView: View {
                 PageSection {
                     Text(verbatim: "\(a.text) \(AyahRow.marker(a.number))").font(FontRegistry.quran(scale: 0.9)).lineSpacing(10)
                         .arabicBlock()
-                        .accessibilityLabel(Text(verbatim: a.spoken))
+                        .accessibilityLabel(Text(arabicSpoken: a.spoken))
                 }
             }
             PageSection {
-                TextField("ask.prompt", text: $question, axis: .vertical).accessibilityLabel(Text("ask.prompt")).focused($focused).lineLimit(1...5)
+                TextField(name: "ask.prompt", text: $question, axis: .vertical).accessibilityLabel(Text("ask.prompt")).focused($focused).lineLimit(1...5)
                 Button { ask() } label: { Label("ask.send", systemImage: "arrow.up.circle.fill") }
                     .disabled(loading || question.trimmingCharacters(in: .whitespaces).count < 3)
                 if answer == nil, !loading {

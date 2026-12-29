@@ -387,6 +387,13 @@ struct TileLabelStyle: LabelStyle {
     }
 }
 
+/// The value at the end of a row in a colour that passes 4.5:1 (the system's grey does not).
+struct PaperValueStyle: LabeledContentStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        LabeledContent { configuration.content.foregroundStyle(MihrabPalette.textSecondary) } label: { configuration.label }
+    }
+}
+
 /// The name of a row with its tile, for controls that do not take the list's label style.
 struct RowLabel: View {
     let key: LocalizedStringKey
@@ -419,6 +426,7 @@ struct PageSection<Content: View, Header: View, Footer: View>: View {
         Section {
             content
                 .labelStyle(TileLabelStyle())
+                .labeledContentStyle(PaperValueStyle())
                 .listRowBackground(MihrabPalette.surface)
                 .listRowSeparatorTint(MihrabPalette.hairline)
         } header: {

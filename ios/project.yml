@@ -44,6 +44,8 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
+        # Bars stay solid: glass buttons over the tiles turned pale under white symbols (contrast).
+        UIDesignRequiresCompatibility: true
         CFBundleURLTypes:
           - CFBundleURLName: $(APP_BUNDLE_ID)
             CFBundleTypeRole: Viewer

@@ -269,7 +269,7 @@ struct DhikrCard: View {
         .background(MihrabPalette.surface, in: TileShape(notch: 14))
         .overlay(TileShape(notch: 14)
             .strokeBorder(finished ? MihrabPalette.gold.opacity(0.7) : MihrabPalette.hairline, lineWidth: finished ? 1.2 : 0.75))
-        .overlay(alignment: .topLeading) {
+        .overlay(alignment: .topTrailing) {
             RubElHizb().stroke(MihrabPalette.gold.opacity(0.3), lineWidth: 0.8).frame(width: 16, height: 16).padding(10).accessibilityHidden(true)
         }
         .opacity(finished ? 0.72 : 1)

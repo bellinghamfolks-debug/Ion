@@ -1,0 +1,110 @@
+home	usual	description	DONE	0	
+home	usual	trait	DONE	0	
+home	usual	detection	INCOMPLETE	0	Audit failed to complete in time
+home	usual	hitRegion	DONE	0	
+home	usual	contrast	DONE	0	
+worship	usual	description	DONE	0	
+worship	usual	trait	DONE	0	
+worship	usual	detection	DONE	0	
+worship	usual	hitRegion	DONE	0	
+worship	usual	contrast	Contrast failed	48	٠ اليوم	33,238,20,60
+worship	usual	contrast	DONE	1	
+notifications	usual	description	DONE	0	
+notifications	usual	trait	DONE	0	
+notifications	usual	detection	DONE	0	
+notifications	usual	hitRegion	DONE	0	
+notifications	usual	contrast	DONE	0	
+ramadan	usual	description	DONE	0	
+ramadan	usual	trait	DONE	0	
+ramadan	usual	detection	DONE	0	
+ramadan	usual	hitRegion	DONE	0	
+ramadan	usual	contrast	Contrast failed	48	منبّهات النظام نفسه: ترن في الوضع الصامت وعدم الإزعاج، في أيام رمضان فقط.	0,853,440,35
+ramadan	usual	contrast	Contrast failed	48	رمضان	173,333,92,97
+ramadan	usual	contrast	DONE	2	
+zakat	usual	description	DONE	0	
+zakat	usual	trait	DONE	0	
+zakat	usual	detection	DONE	0	
+zakat	usual	hitRegion	DONE	0	
+zakat	usual	contrast	DONE	0	
+umrah	usual	description	DONE	0	
+umrah	usual	trait	DONE	0	
+umrah	usual	detection	DONE	0	
+umrah	usual	hitRegion	DONE	0	
+umrah	usual	contrast	Contrast failed	48	دخول المسجد الحرام بالرجل اليمنى مع الدعاء	20,865,400,30
+umrah	usual	contrast	DONE	1	
+travel	usual	description	DONE	0	
+travel	usual	trait	DONE	0	
+travel	usual	detection	DONE	0	
+travel	usual	hitRegion	DONE	0	
+travel	usual	contrast	DONE	0	
+recite	usual	description	DONE	0	
+recite	usual	trait	DONE	0	
+recite	usual	detection	DONE	0	
+recite	usual	hitRegion	DONE	0	
+recite	usual	contrast	DONE	0	
+voice	usual	description	DONE	0	
+voice	usual	trait	DONE	0	
+voice	usual	detection	DONE	0	
+voice	usual	hitRegion	DONE	0	
+voice	usual	contrast	DONE	0	
+kids	usual	description	DONE	0	
+kids	usual	trait	DONE	0	
+kids	usual	detection	DONE	0	
+kids	usual	hitRegion	DONE	0	
+kids	usual	contrast	DONE	0	
+about	usual	description	DONE	0	
+about	usual	trait	DONE	0	
+about	usual	detection	DONE	0	
+about	usual	hitRegion	DONE	0	
+about	usual	contrast	DONE	0	
+diagnostics	usual	description	DONE	0	
+diagnostics	usual	trait	DONE	0	
+diagnostics	usual	detection	DONE	0	
+diagnostics	usual	hitRegion	DONE	0	
+diagnostics	usual	contrast	Contrast failed	48	توقف الاستجابة	280,795,103,22
+diagnostics	usual	contrast	DONE	1	
+page	usual	description	DONE	0	
+page	usual	trait	DONE	0	
+page	usual	detection	DONE	0	
+page	usual	hitRegion	DONE	0	
+page	usual	contrast	DONE	0	
+terms	usual	description	DONE	0	
+terms	usual	trait	DONE	0	
+terms	usual	detection	DONE	0	
+terms	usual	hitRegion	DONE	0	
+terms	usual	contrast	DONE	0	
+scan	usual	description	DONE	0	
+scan	usual	trait	DONE	0	
+scan	usual	detection	DONE	0	
+scan	usual	hitRegion	DONE	0	
+scan	usual	contrast	DONE	0	
+home	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+worship	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+notifications	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+ramadan	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+zakat	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+umrah	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+travel	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+recite	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+voice	usual	clipped	DONE	0	
+kids	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+about	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+diagnostics	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+page	usual	clipped	DONE	0	
+terms	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+scan	usual	clipped	DONE	0	
+home	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+worship	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+notifications	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+ramadan	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+zakat	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+umrah	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+travel	largest	clipped	DONE	0	
+recite	largest	clipped	DONE	0	
+voice	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+kids	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+about	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+diagnostics	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+page	largest	clipped	DONE	0	
+terms	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+scan	largest	clipped	INCOMPLETE	0	Audit failed to complete in time

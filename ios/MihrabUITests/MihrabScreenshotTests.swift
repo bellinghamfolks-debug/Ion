@@ -176,6 +176,7 @@ final class MihrabScreenshotTests: XCTestCase {
         if restore.exists { restore.tap(); sleep(2); shot("s-alert"); app.alerts.buttons.firstMatch.tap(); sleep(1) }
         visit("settings")
         let place = app.buttons["settings.changeLocation"]
+        for _ in 0..<12 where !(place.exists && place.isHittable) { app.swipeDown() }
         if place.exists { place.tap(); sleep(3); shot("s-picker"); app.buttons["location.cancel"].tap(); sleep(1) }
         launch(["-ui.simpleMode", "YES"])
         sleep(2)

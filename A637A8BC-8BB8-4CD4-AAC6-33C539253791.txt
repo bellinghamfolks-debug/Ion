@@ -1,0 +1,113 @@
+prayer	usual	description	DONE	0	
+prayer	usual	trait	DONE	0	
+prayer	usual	detection	DONE	0	
+prayer	usual	hitRegion	DONE	0	
+prayer	usual	contrast	Contrast failed	48	٤٣:٤١	327,862,39,20
+prayer	usual	contrast	DONE	1	
+more	usual	description	DONE	0	
+more	usual	trait	DONE	0	
+more	usual	detection	DONE	0	
+more	usual	hitRegion	DONE	0	
+more	usual	contrast	Contrast failed	48	الإعدادات	333,893,87,30
+more	usual	contrast	DONE	1	
+prayerSettings	usual	description	DONE	0	
+prayerSettings	usual	trait	DONE	0	
+prayerSettings	usual	detection	DONE	0	
+prayerSettings	usual	hitRegion	DONE	0	
+prayerSettings	usual	contrast	DONE	0	
+lastTen	usual	description	DONE	0	
+lastTen	usual	trait	DONE	0	
+lastTen	usual	detection	DONE	0	
+lastTen	usual	hitRegion	DONE	0	
+lastTen	usual	contrast	DONE	0	
+calendar	usual	description	DONE	0	
+calendar	usual	trait	DONE	0	
+calendar	usual	detection	DONE	0	
+calendar	usual	hitRegion	DONE	0	
+calendar	usual	contrast	DONE	0	
+tawaf	usual	description	DONE	0	
+tawaf	usual	trait	DONE	0	
+tawaf	usual	detection	DONE	0	
+tawaf	usual	hitRegion	DONE	0	
+tawaf	usual	contrast	Contrast failed	48	يُحوَّل صوتك إلى نص عبر خدمة التعرف من Apple، ولا يصل إلى محراب ولا يُحفظ فيه.	19,619,399,37
+tawaf	usual	contrast	Contrast failed	48	أبو داود وأحمد	327,914,69,16
+tawaf	usual	contrast	Contrast failed	48	تراجع	300,555,92,44
+tawaf	usual	contrast	Contrast failed	48	العدّ بالصوت	153,555,135,44
+tawaf	usual	contrast	Contrast failed	48	تصفير	47,555,94,44
+tawaf	usual	contrast	DONE	5	
+khatma	usual	description	DONE	0	
+khatma	usual	trait	DONE	0	
+khatma	usual	detection	DONE	0	
+khatma	usual	hitRegion	DONE	0	
+khatma	usual	contrast	DONE	0	
+meaning	usual	description	Element has no description	1		293,610,146,45
+meaning	usual	description	Element has no description	1		146,610,146,45
+meaning	usual	description	Element has no description	1		0,610,146,45
+meaning	usual	description	DONE	3	
+meaning	usual	trait	DONE	0	
+meaning	usual	detection	DONE	0	
+meaning	usual	hitRegion	DONE	0	
+meaning	usual	contrast	Contrast failed	9	سعة رحمة الله	0,577,440,48
+meaning	usual	contrast	DONE	1	
+hadith	usual	description	DONE	0	
+hadith	usual	trait	DONE	0	
+hadith	usual	detection	DONE	0	
+hadith	usual	hitRegion	DONE	0	
+hadith	usual	contrast	DONE	0	
+trackers	usual	description	DONE	0	
+trackers	usual	trait	DONE	0	
+trackers	usual	detection	DONE	0	
+trackers	usual	hitRegion	DONE	0	
+trackers	usual	contrast	DONE	0	
+sources	usual	description	DONE	0	
+sources	usual	trait	DONE	0	
+sources	usual	detection	DONE	0	
+sources	usual	hitRegion	DONE	0	
+sources	usual	contrast	DONE	0	
+assistant	usual	description	DONE	0	
+assistant	usual	trait	DONE	0	
+assistant	usual	detection	DONE	0	
+assistant	usual	hitRegion	DONE	0	
+assistant	usual	contrast	DONE	0	
+quranSettings	usual	description	DONE	0	
+quranSettings	usual	trait	DONE	0	
+quranSettings	usual	detection	DONE	0	
+quranSettings	usual	hitRegion	DONE	0	
+quranSettings	usual	contrast	Contrast failed	48	ٱلْحَمْدُ لِلَّهِ	198,634,42,37
+quranSettings	usual	contrast	Contrast failed	48	ٱلْحَمْدُ لِلَّهِ	61,634,42,37
+quranSettings	usual	contrast	DONE	2	
+misbaha	usual	description	DONE	0	
+misbaha	usual	trait	DONE	0	
+misbaha	usual	detection	DONE	0	
+misbaha	usual	hitRegion	DONE	0	
+misbaha	usual	contrast	Contrast failed	48	٠	197,413,44,90
+misbaha	usual	contrast	Contrast failed	48	٠	245,869,10,22
+misbaha	usual	contrast	DONE	2	
+prayer	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+more	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+prayerSettings	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+lastTen	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+calendar	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+tawaf	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+khatma	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+meaning	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+hadith	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+trackers	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+sources	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+assistant	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+quranSettings	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+misbaha	usual	clipped	INCOMPLETE	0	Audit failed to complete in time
+prayer	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+more	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+prayerSettings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+lastTen	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+calendar	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+tawaf	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+khatma	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+meaning	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+hadith	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+trackers	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+sources	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+assistant	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+quranSettings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+misbaha	largest	clipped	DONE	0	

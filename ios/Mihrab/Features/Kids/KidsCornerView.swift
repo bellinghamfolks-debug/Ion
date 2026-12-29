@@ -92,7 +92,7 @@ private struct KidsHeader: View {
 
     var body: some View {
         ZStack(alignment: .bottom) {
-            LinearGradient(colors: [Color(rgb: 0x2B4C9B), Color(rgb: 0x6E7FC4), Color(rgb: 0xF3C98B)], startPoint: .top, endPoint: .bottom)
+            LinearGradient(colors: [Color(rgb: 0x2B4C9B), Color(rgb: 0x6E7FC4), Color(rgb: 0x8A5A3C)], startPoint: .top, endPoint: .bottom)
             Canvas { ctx, size in
                 for i in 0..<16 {
                     let x = size.width * CGFloat((i * 53) % 100) / 100, y = size.height * 0.6 * CGFloat((i * 37) % 100) / 100

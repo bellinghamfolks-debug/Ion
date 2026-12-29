@@ -194,11 +194,8 @@ struct MisbahaView: View {
         })
         // VoiceOver's two-finger double-tap counts from anywhere on the screen.
         .accessibilityAction(.magicTap) { count() }
-        .navigationTitle("tasbeeh.title")
+        .nightTitle("tasbeeh.title")
         .trackScreen("misbaha")
-        .navigationBarTitleDisplayMode(.inline)
-        .toolbarBackground(.hidden, for: .navigationBar)
-        .toolbarColorScheme(.dark, for: .navigationBar)
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {
                 Button { showStats = true } label: { GlyphView(.stats, size: 22) }
@@ -493,6 +490,7 @@ struct DhikrPickerSheet: View {
                 CustomDhikrSheet { p in customs.append(p); TasbeehStore.shared.customPresets = customs }
             }
         }
+        .tint(.white)
     }
 }
 
@@ -521,6 +519,7 @@ struct CustomDhikrSheet: View {
                 }
             }
         }
+        .tint(MihrabPalette.turquoiseAdaptive)
         .presentationDetents([.medium])
     }
 }
@@ -583,6 +582,7 @@ struct MisbahaSettingsSheet: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } } }
         }
+        .tint(MihrabPalette.turquoiseAdaptive)
         .presentationDetents([.large])
     }
 }
@@ -622,6 +622,7 @@ struct MisbahaStatsSheet: View {
             .screenTitle("misbaha.stats", inline: true)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } } }
         }
+        .tint(.white)
     }
 
     private func stat(_ value: Int, _ key: LocalizedStringKey) -> some View {

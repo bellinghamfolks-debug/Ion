@@ -31,7 +31,7 @@ struct PrayerSettingsView: View {
                 Picker("settings.method", tile: "globe.desk", selection: $model.settings.calculation.method) {
                     ForEach(CalculationMethod.allCases) { m in
                         VStack(alignment: .leading) {
-                            Text(L10n.t("method.\(m.rawValue)"))
+                            Text(L10n.t("method.\(m.rawValue)")).foregroundStyle(MihrabPalette.textPrimary)
                             Text(describe(m.parameters)).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                         }
                         .tag(m)

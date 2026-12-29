@@ -320,6 +320,7 @@ private struct NewHifzSheet: View {
                 }
             }
         }
+        .tint(.white)
     }
 
     private var count: Int { model.content.quran?.surahs.first { $0.id == surah }?.ayahCount ?? 7 }

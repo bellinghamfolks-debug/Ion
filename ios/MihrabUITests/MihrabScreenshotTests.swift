@@ -169,6 +169,11 @@ final class MihrabScreenshotTests: XCTestCase {
         sleep(3)
         for name in Self.wanted { visit(name); shot("s-\(name)") }
         guard ProcessInfo.processInfo.environment["SHOT_ONLY"] == nil else { return }
+        visit("settings")
+        let restore = app.buttons["settings.restoreDefaults"]
+        for _ in 0..<12 where !(restore.exists && restore.isHittable) { app.swipeUp() }
+        shot("s-settingsEnd")
+        if restore.exists { restore.tap(); sleep(2); shot("s-alert") }
         launch(["-ui.simpleMode", "YES"])
         sleep(2)
         shot("s-simple")

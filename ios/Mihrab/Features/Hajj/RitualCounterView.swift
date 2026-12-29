@@ -102,10 +102,7 @@ struct RitualCounterView: View {
         .foregroundStyle(MihrabPalette.ivory)
         .environment(\.colorScheme, .dark) // always a night sky, so the colours for dark
         .background(QiblaBackground())
-        .navigationTitle(kind == .tawaf ? "hajj.tawaf" : "hajj.sai")
-        .navigationBarTitleDisplayMode(.inline)
-        .toolbarBackground(.hidden, for: .navigationBar)
-        .toolbarColorScheme(.dark, for: .navigationBar)
+        .nightTitle(kind == .tawaf ? "hajj.tawaf" : "hajj.sai")
         .animation(reduceMotion ? nil : .spring(response: 0.5, dampingFraction: 0.7), value: c.completed)
         .trackScreen("ritual_\(kind.rawValue)")
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }

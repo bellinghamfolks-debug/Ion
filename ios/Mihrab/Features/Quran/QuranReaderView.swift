@@ -58,7 +58,7 @@ struct QuranReaderView: View {
             }
         }
         .sheet(item: $tafsirAyah) { ayah in TafsirSheet(ayah: ayah) }
-        .sheet(isPresented: $showSettings) { NavigationStack { QuranSettingsView().routeDestinations() }.presentationDetents([.large]) }
+        .sheet(isPresented: $showSettings) { NavigationStack { QuranSettingsView().routeDestinations() }.tint(.white).presentationDetents([.large]) }
         .confirmationDialog(Text(selected.map { L10n.t("quran.ayahActions", $0.reference) } ?? ""),
                             isPresented: Binding(get: { selected != nil }, set: { if !$0 { selected = nil } }),
                             presenting: selected) { ayah in
@@ -460,6 +460,7 @@ struct TafsirSheet: View {
                 }
             }
         }
+        .tint(MihrabPalette.emeraldAdaptive)
     }
 }
 

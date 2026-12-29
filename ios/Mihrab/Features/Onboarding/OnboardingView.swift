@@ -281,6 +281,7 @@ struct LocationPickerView: View {
                 }
             }
         }
+        .tint(.white)
     }
 
     private func pick(_ place: SavedLocation) {

@@ -40,6 +40,12 @@ struct MihrabApp: App {
         tab.configureWithDefaultBackground()
         tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.05, green: 0.11, blue: 0.14, alpha: 1) : UIColor(red: 0.976, green: 0.98, blue: 0.965, alpha: 1) }
         tab.shadowColor = UIColor(red: 0.79, green: 0.64, blue: 0.36, alpha: 0.35)
+        // The system's grey for the other tabs is under 3:1; this is the app's secondary ink.
+        let quiet = UIColor(MihrabPalette.textSecondary)
+        for item in [tab.stackedLayoutAppearance, tab.inlineLayoutAppearance, tab.compactInlineLayoutAppearance] {
+            item.normal.iconColor = quiet
+            item.normal.titleTextAttributes = [.foregroundColor: quiet]
+        }
         UITabBar.appearance().standardAppearance = tab
         UITabBar.appearance().scrollEdgeAppearance = tab
     }
@@ -78,6 +84,7 @@ private struct SimpleRootView: View {
     var body: some View {
         @Bindable var router = router
         NavigationStack(path: $router.homePath) { SimpleHomeView().routeDestinations() }
+            .tint(router.homePath.barTint(.home))
     }
 }
 
@@ -102,6 +109,17 @@ struct RootView: View {
     }
 }
 
+private extension Array where Element == Route {
+    /// Back and the bar's buttons: white on the tiles and the night screens, the section's own
+    /// colour on the paper of the mushaf. The screens set their own tint for what they hold.
+    func barTint(_ section: MihrabPalette.Section) -> Color {
+        switch last {
+        case .surah?, .page?: return section.tint
+        default: return .white
+        }
+    }
+}
+
 struct RootTabView: View {
     @Environment(AppModel.self) private var model
     @Environment(AppRouter.self) private var router
@@ -113,30 +131,35 @@ struct RootTabView: View {
             NavigationStack(path: $router.homePath) {
                 HomeView().routeDestinations()
             }
+            .tint(router.homePath.barTint(.home))
             .tabItem { Label { Text("tab.home") } icon: { Image(uiImage: TabIcons.shared.home) } }
             .tag(AppTab.home)
 
             NavigationStack(path: $router.prayerPath) {
                 PrayerTimesView().routeDestinations()
             }
+            .tint(router.prayerPath.barTint(.prayer))
             .tabItem { Label { Text("tab.prayer") } icon: { Image(uiImage: TabIcons.shared.prayer) } }
             .tag(AppTab.prayer)
 
             NavigationStack(path: $router.quranPath) {
                 QuranHomeView().routeDestinations()
             }
+            .tint(router.quranPath.barTint(.quran))
             .tabItem { Label { Text("tab.quran") } icon: { Image(uiImage: TabIcons.shared.quran) } }
             .tag(AppTab.quran)
 
             NavigationStack(path: $router.worshipPath) {
                 WorshipView().routeDestinations()
             }
+            .tint(router.worshipPath.barTint(.worship))
             .tabItem { Label { Text("tab.worship") } icon: { Image(uiImage: TabIcons.shared.worship) } }
             .tag(AppTab.worship)
 
             NavigationStack(path: $router.morePath) {
                 MoreView().routeDestinations()
             }
+            .tint(router.morePath.barTint(.more))
             .tabItem { Label { Text("tab.more") } icon: { Image(uiImage: TabIcons.shared.more) } }
             .tag(AppTab.more)
         }

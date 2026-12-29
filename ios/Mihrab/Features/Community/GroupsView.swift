@@ -193,6 +193,7 @@ private struct NewGroupSheet: View {
                 }
             }
         }
+        .tint(.white)
     }
 }
 

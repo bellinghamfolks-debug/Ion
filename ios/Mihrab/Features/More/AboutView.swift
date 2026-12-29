@@ -111,7 +111,7 @@ struct AboutView: View {
             PageSection("about.features") {
                 ForEach(features, id: \.0) { item in
                     Label { Text(item.1).fixedSize(horizontal: false, vertical: true) } icon: {
-                        Image(systemName: item.0).foregroundStyle(MihrabPalette.goldAdaptive)
+                        Image(systemName: item.0)
                     }
                 }
             }
@@ -119,7 +119,7 @@ struct AboutView: View {
             PageSection("about.principles") {
                 ForEach(principles, id: \.0) { item in
                     Label { Text(item.1).fixedSize(horizontal: false, vertical: true) } icon: {
-                        Image(systemName: item.0).foregroundStyle(MihrabPalette.emeraldAdaptive)
+                        Image(systemName: item.0)
                     }
                 }
             }

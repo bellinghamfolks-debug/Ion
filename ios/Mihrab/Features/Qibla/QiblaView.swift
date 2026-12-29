@@ -27,11 +27,8 @@ struct QiblaView: View {
         }
         .environment(\.colorScheme, .dark) // always a night sky, so the colours for dark
         .background(QiblaBackground())
-        .navigationTitle("qibla.title")
+        .nightTitle("qibla.title")
         .trackScreen("qibla")
-        .navigationBarTitleDisplayMode(.inline)
-        .toolbarBackground(.hidden, for: .navigationBar)
-        .toolbarColorScheme(.dark, for: .navigationBar)
         .onAppear {
             heading.start()
             audioGuidance = UIAccessibility.isVoiceOverRunning && !toneOn

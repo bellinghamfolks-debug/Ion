@@ -412,5 +412,6 @@ struct NewKhatmaSheet: View {
                 }
             }
         }
+        .tint(.white)
     }
 }

@@ -245,7 +245,7 @@ struct StarCourse: View {
             }
         }
         .frame(height: height)
-        .background(ground)
+        .background(ground, ignoresSafeAreaEdges: []) // only the course itself, never the bar above it
         .accessibilityHidden(true)
     }
 }
@@ -326,6 +326,22 @@ extension View {
     func screenTitle(_ key: LocalizedStringKey, inline: Bool = false) -> some View { screenTitle(Text(key), inline: inline) }
     @_disfavoredOverload
     func screenTitle(_ name: String, inline: Bool = false) -> some View { screenTitle(Text(verbatim: name), inline: inline) }
+}
+
+extension View {
+    /// The name of a screen that is a night sky from edge to edge, in white over it.
+    func nightTitle(_ key: LocalizedStringKey) -> some View {
+        navigationTitle(key)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Text(key).font(Theme.display(21, weight: .bold)).foregroundStyle(MihrabPalette.ivory).lineLimit(1).minimumScaleFactor(0.6)
+                        .accessibilityAddTraits(.isHeader)
+                }
+            }
+            .toolbarBackground(.hidden, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+    }
 }
 
 private struct ScreenTitleKey: EnvironmentKey { static let defaultValue: ScreenTitle? = nil }

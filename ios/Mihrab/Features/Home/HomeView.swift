@@ -92,7 +92,7 @@ struct NextPrayerHero: View {
     @Environment(\.modelContext) private var context
     @Environment(AppModel.self) private var model
     @Environment(\.dynamicTypeSize) private var typeSize
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         let sky = model.currentSky

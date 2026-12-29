@@ -157,7 +157,7 @@ struct GuideItemRow: View {
 /// An eight-pointed star that fills with gold when the item is done.
 struct TickMark: View {
     let done: Bool
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         ZStack {

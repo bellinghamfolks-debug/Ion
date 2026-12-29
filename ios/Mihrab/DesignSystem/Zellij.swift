@@ -190,7 +190,7 @@ struct TileFace: View {
 
 /// A tile sinks a little under the finger.
 struct PressedTileStyle: ButtonStyle {
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .brightness(configuration.isPressed ? -0.1 : 0)
@@ -478,7 +478,7 @@ struct PrayerArcade: View {
     let moment: PrayerMoment
     @Environment(AppModel.self) private var model
     @Environment(\.dynamicTypeSize) private var typeSize
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var glow = false
 
     private static let wall = Color(rgb: 0x16223F)

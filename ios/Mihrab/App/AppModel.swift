@@ -293,7 +293,7 @@ final class AppModel {
     private static let screenPreferenceKeys = [
         "misbaha.sound", "misbaha.haptics", "misbaha.keepAwake", "misbaha.showMeaning", "misbaha.material", // l10n-ignore (UserDefaults keys)
         "misbaha.mode", "misbaha.target", "sounds.enabled", "adhan.lastVoice", "adhan.fullInApp", // l10n-ignore (UserDefaults keys)
-        "quran.theme", "qibla.show3D", "qibla.tone", "ui.simpleMode", "zakat.goldKarat", "zakat.currency", // l10n-ignore (UserDefaults keys)
+        "quran.theme", "qibla.show3D", "qibla.tone", "ui.simpleMode", "ui.stopMotion", "zakat.goldKarat", "zakat.currency", // l10n-ignore (UserDefaults keys)
     ]
 
     /// Every setting back to how the app first came, keeping the location, the user's records

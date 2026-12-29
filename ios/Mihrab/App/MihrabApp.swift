@@ -255,7 +255,7 @@ extension View {
 /// While the full adhan plays: the prayer's name, moving sound bars and a stop button.
 struct AdhanNowPlayingBanner: View {
     @State private var player = FullAdhanPlayer.shared
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         if player.isPlaying {

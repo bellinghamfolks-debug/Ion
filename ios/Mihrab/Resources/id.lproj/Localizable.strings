@@ -963,6 +963,7 @@
 "settings.showNight" = "Tampilkan tengah malam dan sepertiga akhir";
 "settings.sounds" = "Suara aplikasi (zikir, kiblat, mencatat salat)";
 "settings.spokenCountdown" = "Hitung mundur bersuara";
+"settings.stopMotion" = "Hentikan gerakan langit dan ornamen";
 "settings.theme" = "Tampilan";
 "settings.title" = "Pengaturan";
 "settings.travelMode" = "Mode perjalanan";

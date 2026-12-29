@@ -963,6 +963,7 @@
 "settings.showNight" = "Gece yarısını ve son üçte biri göster";
 "settings.sounds" = "Uygulama sesleri (zikirler, kıble, namaz kaydı)";
 "settings.spokenCountdown" = "Sesli geri sayım";
+"settings.stopMotion" = "Gökyüzü ve süsleme hareketini durdur";
 "settings.theme" = "Görünüm";
 "settings.title" = "Ayarlar";
 "settings.travelMode" = "Seyahat modu";

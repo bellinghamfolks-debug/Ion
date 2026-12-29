@@ -276,7 +276,7 @@ struct SurahHeader: View {
 
 struct AyahRow: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     let ayah: Ayah
     let translation: String?
     let isPlaying: Bool

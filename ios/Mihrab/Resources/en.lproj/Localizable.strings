@@ -963,6 +963,7 @@
 "settings.showNight" = "Show midnight and last third";
 "settings.sounds" = "App sounds (adhkar, Qibla, logging a prayer)";
 "settings.spokenCountdown" = "Spoken countdown";
+"settings.stopMotion" = "Stop moving skies and ornaments";
 "settings.theme" = "Appearance";
 "settings.title" = "Settings";
 "settings.travelMode" = "Travel mode";

@@ -173,9 +173,11 @@ final class MihrabUITests: XCTestCase {
                 return
             }
             let from = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.68))
-            let to = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: element.exists ? 0.5 : 0.82))
-            // Not in the list yet: further down. In the list but covered: a little up.
-            if element.exists { from.press(forDuration: 0.05, thenDragTo: to) } else { from.press(forDuration: 0.05, thenDragTo: window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42))) }
+            let to = window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            // Not in the list yet: further down. In the list but covered: a little up. The finger
+            // rests before it lifts, so the list does not glide on (a tap then only stops it).
+            let target = element.exists ? to : window.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.42))
+            from.press(forDuration: 0.05, thenDragTo: target, withVelocity: .default, thenHoldForDuration: 0.5)
         }
     }
 }

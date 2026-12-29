@@ -270,7 +270,7 @@ struct RamadanAlarmSection: View {
 /// Ramadan's night: the crescent over the skyline and fanous lanterns swaying on their chains.
 struct RamadanHeader: View {
     let dayOfRamadan: Int?
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var sway = false
 
     var body: some View {

@@ -963,6 +963,7 @@
 "settings.showNight" = "إظهار منتصف الليل والثلث الأخير";
 "settings.sounds" = "أصوات التطبيق (الأذكار والقبلة وتسجيل الصلاة)";
 "settings.spokenCountdown" = "نطق الوقت المتبقي";
+"settings.stopMotion" = "إيقاف حركة السماء والزخارف";
 "settings.theme" = "المظهر";
 "settings.title" = "الإعدادات";
 "settings.travelMode" = "وضع السفر";

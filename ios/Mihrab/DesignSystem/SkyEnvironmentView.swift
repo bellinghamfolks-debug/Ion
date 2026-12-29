@@ -12,7 +12,7 @@ struct SkyEnvironmentView: View {
     var showsSkyline = true
     var animated = true
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @Environment(\.scenePhase) private var scenePhase
     @State private var start = Date()
 

@@ -963,6 +963,7 @@
 "settings.showNight" = "نمایش نیمه‌شب و یک‌سوم پایانی";
 "settings.sounds" = "صداهای برنامه (اذکار، قبله، ثبت نماز)";
 "settings.spokenCountdown" = "شمارش معکوس گفتاری";
+"settings.stopMotion" = "توقف حرکت آسمان و تزئینات";
 "settings.theme" = "ظاهر";
 "settings.title" = "تنظیمات";
 "settings.travelMode" = "حالت سفر";

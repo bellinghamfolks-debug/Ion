@@ -176,7 +176,7 @@ struct OrnamentDivider: View {
 /// Shown while content is loading: a slowly turning khatam instead of a spinner.
 struct LoadingStateView: View {
     var messageKey: LocalizedStringKey = "state.loading"
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var turning = false
 
     var body: some View {
@@ -252,7 +252,7 @@ struct ProgressRing: View {
     var lineWidth: CGFloat = 8
     var tint: Color = Theme.accent
     var showsHead = true
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         let p = max(0.001, min(1, progress))
@@ -501,6 +501,17 @@ extension TextField where Label == Text {
     init(name key: LocalizedStringKey, text: Binding<String>, axis: Axis = .horizontal) {
         self.init(text: text, prompt: Text(key).foregroundStyle(MihrabPalette.textSecondary), axis: axis) { Text(key) }
     }
+}
+
+/// True when things should stand still: "Reduce Motion" in the system, or the app's own switch
+/// (moving pictures that start by themselves need a way to stop them inside the app).
+@propertyWrapper
+struct ReduceMotion: DynamicProperty {
+    static let key = "ui.stopMotion" // l10n-ignore (UserDefaults key)
+    @Environment(\.accessibilityReduceMotion) private var system
+    @AppStorage(ReduceMotion.key) private var stopped = false
+    init() {}
+    var wrappedValue: Bool { system || stopped }
 }
 
 /// The search field at the head of a list. The system's own stands in the navigation bar, where its

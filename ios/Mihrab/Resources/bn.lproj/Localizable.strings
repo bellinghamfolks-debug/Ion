@@ -963,6 +963,7 @@
 "settings.showNight" = "মধ্যরাত ও শেষ তৃতীয়াংশ দেখান";
 "settings.sounds" = "অ্যাপের শব্দ (জিকির, কিবলা, নামাজ লিপিবদ্ধ করা)";
 "settings.spokenCountdown" = "কথ্য কাউন্টডাউন";
+"settings.stopMotion" = "আকাশ ও অলংকরণের নড়াচড়া বন্ধ করুন";
 "settings.theme" = "চেহারা";
 "settings.title" = "সেটিংস";
 "settings.travelMode" = "ভ্রমণ মোড";

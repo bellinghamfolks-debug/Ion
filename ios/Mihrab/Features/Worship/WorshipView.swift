@@ -76,7 +76,7 @@ struct MisbahaHeroCard: View {
     @Environment(AppRouter.self) private var router
     @AppStorage("misbaha.material") private var material: BeadMaterial = .amber
     @State private var drift: Double = 0
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         let store = TasbeehStore.shared

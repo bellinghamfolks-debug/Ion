@@ -6,7 +6,7 @@ import SwiftUI
 struct LaunchSequence: View {
     var onFinish: () -> Void
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var drawArch: CGFloat = 0
     @State private var starTurn: Double = -45
     @State private var starScale: CGFloat = 0.4

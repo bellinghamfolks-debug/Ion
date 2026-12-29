@@ -79,6 +79,7 @@ struct SettingsView: View {
     @State private var restartNotice = false
     @State private var showPicker = false
     @AppStorage("sounds.enabled") private var appSounds = true
+    @AppStorage(ReduceMotion.key) private var stopMotion = false
     @AppStorage(SimpleHomeView.storageKey) private var simpleMode = false
 
     var body: some View {
@@ -121,6 +122,7 @@ struct SettingsView: View {
                 Toggle("simple.toggle", tile: "rectangle.grid.1x2", isOn: $simpleMode)
             } footer: { Text("simple.footer") }
             PageSection("settings.accessibility") {
+                Toggle("settings.stopMotion", tile: "pause.circle", isOn: $stopMotion)
                 Toggle("settings.haptics", tile: "iphone.radiowaves.left.and.right", isOn: $model.hapticsEnabled)
                 Toggle("settings.sounds", tile: "speaker.wave.2", isOn: $appSounds)
                 Toggle("settings.spokenCountdown", tile: "waveform", isOn: $model.spokenCountdown)

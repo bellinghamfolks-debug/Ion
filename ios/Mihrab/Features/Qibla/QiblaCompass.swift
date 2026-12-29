@@ -11,7 +11,7 @@ struct QiblaCompass: View {
     let target: Double
     let aligned: Bool
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @Environment(\.colorSchemeContrast) private var contrast
 
     var body: some View {

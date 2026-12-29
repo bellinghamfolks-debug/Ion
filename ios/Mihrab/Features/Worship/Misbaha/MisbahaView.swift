@@ -140,7 +140,7 @@ final class MisbahaModel {
 struct MisbahaView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.modelContext) private var context
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var misbaha = MisbahaModel()
     @State private var beadOffset: Double = 0
     @State private var pulse = false

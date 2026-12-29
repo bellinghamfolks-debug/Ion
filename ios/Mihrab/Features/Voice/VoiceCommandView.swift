@@ -103,7 +103,7 @@ struct VoiceCommandView: View {
     @Environment(AppModel.self) private var model
     @Environment(AppRouter.self) private var router
     @Environment(\.modelContext) private var context
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var listener = SpeechListener()
     @State private var heard = ""
     @State private var answer = ""

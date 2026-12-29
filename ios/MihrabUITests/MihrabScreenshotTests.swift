@@ -177,7 +177,10 @@ final class MihrabScreenshotTests: XCTestCase {
         visit("settings")
         let place = app.buttons["settings.changeLocation"]
         for _ in 0..<12 where !(place.exists && place.isHittable) { app.swipeDown() }
-        if place.exists { place.tap(); sleep(3); shot("s-picker"); app.buttons["location.cancel"].tap(); sleep(1) }
+        let cancel = app.buttons["location.cancel"]
+        for _ in 0..<3 where place.exists && !cancel.exists { sleep(2); place.tap(); sleep(3) } // the first tap may only stop the list
+        shot("s-picker")
+        if cancel.exists { cancel.tap(); sleep(1) }
         launch(["-ui.simpleMode", "YES"])
         sleep(2)
         shot("s-simple")

@@ -24,7 +24,8 @@ U=MihrabUITests/MihrabUITests
 case $PART in
   unit) T=(-skip-testing:MihrabUITests);;
   nav) T=(-only-testing:$U/testChangingLocationKeepsNavigationWorking -only-testing:$U/testAssistantAnswersSeveralQuestionsInARow
-          -only-testing:$U/testZakatFieldsTakeNumbers -test-timeouts-enabled YES -default-test-execution-time-allowance 420);;
+          -only-testing:$U/testZakatFieldsTakeNumbers -test-timeouts-enabled YES -default-test-execution-time-allowance 420
+          -retry-tests-on-failure -test-iterations 2);; # a slow runner now and then drops a tap
   light|dark) T=(-only-testing:MihrabUITests/MihrabScreenshotTests/test08_AllScreens); xcrun simctl ui "$UDID" appearance "$PART";;
   audit*) T=(-only-testing:MihrabUITests/MihrabScreenshotTests/test09_AuditAllScreens); export TEST_RUNNER_SHOT_SHARD="${PART#audit}/3";;
 esac

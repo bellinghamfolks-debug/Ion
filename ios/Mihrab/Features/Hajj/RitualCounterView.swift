@@ -36,7 +36,7 @@ final class RitualCounterStore {
 struct RitualCounterView: View {
     let kind: RitualCounter.Kind
     @Environment(AppModel.self) private var model
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var store = RitualCounterStore.shared
     @State private var listener = SpeechListener()
     @State private var spokenRounds = 0

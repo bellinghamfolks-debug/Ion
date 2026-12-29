@@ -209,7 +209,7 @@ struct CounterRing: View, Animatable {
 struct CompletionBurst: View {
     let trigger: Int
     @State private var start: Date?
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
 
     var body: some View {
         TimelineView(.animation(paused: start == nil)) { tl in

@@ -5,7 +5,7 @@ import PrayerKit
 /// Haptics: a light detent every 5° within 30° of the Qibla, and a warm double pulse on alignment.
 struct QiblaView: View {
     @Environment(AppModel.self) private var model
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @ReduceMotion() private var reduceMotion
     @State private var heading = HeadingService()
     @State private var audioGuidance = false
     @State private var wasAligned = false

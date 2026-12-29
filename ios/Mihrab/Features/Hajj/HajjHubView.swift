@@ -63,8 +63,28 @@ struct HajjHubView: View {
 /// The Ka'bah under the stars with the pilgrims' circles around it.
 struct HajjHeader: View {
     let daysToArafah: Int?
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
+        // Very large words get their own room under the picture.
+        if typeSize.isAccessibilitySize, daysToArafah != nil {
+            VStack(spacing: 14) { picture(EmptyView()); count }
+                .accessibilityElement(children: .combine)
+        } else {
+            picture(count).accessibilityElement(children: .combine)
+        }
+    }
+
+    @ViewBuilder
+    private var count: some View {
+        if let d = daysToArafah {
+            Text(d > 0 ? L10n.t("hajj.daysToArafah", d) : L10n.t("hajj.seasonNow"))
+                .font(Theme.headline).multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private func picture(_ words: some View) -> some View {
         ZStack(alignment: .bottom) {
             LinearGradient(colors: [MihrabPalette.night, Color(rgb: 0x2A2450), Color(rgb: 0x7A4A3A)], startPoint: .top, endPoint: .bottom)
             Canvas { ctx, size in
@@ -78,15 +98,10 @@ struct HajjHeader: View {
             GlyphView(.kaaba, size: 76, weight: 1.1).foregroundStyle(MihrabPalette.goldLight)
                 .padding(18).background(Circle().fill(MihrabPalette.night.opacity(0.75)))
                 .offset(y: -62)
-            if let d = daysToArafah {
-                Text(d > 0 ? L10n.t("hajj.daysToArafah", d) : L10n.t("hajj.seasonNow"))
-                    .font(Theme.headline).foregroundStyle(MihrabPalette.ivory).multilineTextAlignment(.center)
-                    .padding(.bottom, 14).padding(.horizontal)
-            }
+            words.foregroundStyle(MihrabPalette.ivory).padding(.bottom, 14).padding(.horizontal)
         }
         .frame(minHeight: 220)
         .clipShape(TileShape(notch: 14))
         .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.5), lineWidth: 0.8))
-        .accessibilityElement(children: .combine)
     }
 }

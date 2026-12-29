@@ -245,6 +245,7 @@ struct StarCourse: View {
             }
         }
         .frame(height: height)
+        .background(ground)
         .accessibilityHidden(true)
     }
 }
@@ -276,7 +277,8 @@ private struct ScreenHead: View {
         }
         .background {
             ZStack {
-                if plain { pigment.fill } else { Tilework(pigment: pigment) }
+                pigment.fill
+                if !plain { Tilework(pigment: pigment) }
                 // Shaded under the status bar and the buttons, and quieter where the name stands.
                 LinearGradient(colors: [.black.opacity(0.42), .black.opacity(0.1)], startPoint: .top, endPoint: .bottom)
                 if scheme == .dark { Color.black.opacity(0.18) }

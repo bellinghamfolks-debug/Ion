@@ -61,9 +61,9 @@ struct PrayerStatusRow: View {
     let set: (PrayerStatus?) -> Void
 
     var body: some View {
-        HStack {
+        AdaptiveStack {
             Label(prayer.localizedName, systemImage: prayer.symbolName)
-            Spacer()
+            Spacer(minLength: 0)
             Menu {
                 ForEach(PrayerStatus.allCases) { s in
                     Button { set(s) } label: {
@@ -128,7 +128,7 @@ struct StatsView: View {
             .pickerStyle(.segmented)
             .listRowBackground(Color.clear)
             PageSection {
-                HStack {
+                AdaptiveStack(spacing: 12) {
                     StatTile(value: TimeText.number(tracker.streak(endingAt: Date()), settings: model.settings), label: "stats.streak")
                     StatTile(value: TimeText.number(totalPrayers, settings: model.settings), label: "stats.prayersLogged")
                     StatTile(value: TimeText.number(totalPages, settings: model.settings), label: "stats.pagesRead")

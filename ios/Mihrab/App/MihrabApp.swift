@@ -38,7 +38,7 @@ struct MihrabApp: App {
         UINavigationBar.appearance().scrollEdgeAppearance = nav
         let tab = UITabBarAppearance()
         tab.configureWithDefaultBackground()
-        tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.05, green: 0.11, blue: 0.14, alpha: 0.94) : UIColor(red: 0.976, green: 0.98, blue: 0.965, alpha: 0.94) }
+        tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.05, green: 0.11, blue: 0.14, alpha: 1) : UIColor(red: 0.976, green: 0.98, blue: 0.965, alpha: 1) }
         tab.shadowColor = UIColor(red: 0.79, green: 0.64, blue: 0.36, alpha: 0.35)
         UITabBar.appearance().standardAppearance = tab
         UITabBar.appearance().scrollEdgeAppearance = tab

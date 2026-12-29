@@ -204,8 +204,8 @@ private struct SaiRoad: View {
             ForEach(0..<7, id: \.self) { i in
                 let done = i < completed, current = i == completed
                 HStack(spacing: 8) {
-                    if i % 2 == 0 { Capsule().frame(height: done ? 10 : 6) ; Image(systemName: "chevron.forward").font(.body.weight(.bold)) }
-                    else { Image(systemName: "chevron.backward").font(.body.weight(.bold)); Capsule().frame(height: done ? 10 : 6) }
+                    if i % 2 == 0 { Capsule().frame(height: done ? 10 : 6) ; Image(systemName: "chevron.forward").font(.system(size: 17, weight: .bold)) }
+                    else { Image(systemName: "chevron.backward").font(.system(size: 17, weight: .bold)); Capsule().frame(height: done ? 10 : 6) }
                 }
                 .foregroundStyle(done ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.ivory.opacity(current ? 0.6 : 0.2)))
             }
@@ -213,6 +213,7 @@ private struct SaiRoad: View {
         .padding(24)
         .background(.white.opacity(0.05), in: TileShape(notch: 14))
         .overlay(TileShape(notch: 14).strokeBorder(MihrabPalette.gold.opacity(0.4), lineWidth: 0.8))
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge) // a drawing; the words below say the same and grow
         .accessibilityHidden(true)
     }
 }

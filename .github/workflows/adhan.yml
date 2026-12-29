@@ -1,0 +1,76 @@
+name: Mihrab quick look
+on:
+  push:
+    branches: [mihrab-server-check]
+permissions: { contents: write }
+concurrency: { group: mihrab-quick, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - name: Content from the published app
+        run: |
+          git fetch -q --depth 1 origin mihrab-ipa && git show FETCH_HEAD:Mihrab_unsigned.ipa > /tmp/m.ipa
+          mkdir -p /tmp/ipa ios/Mihrab/Resources/Fonts && cd /tmp/ipa && unzip -oq ../m.ipa
+          find . -name quran.sqlite -not -path '*/PlugIns/*' | head -1 | xargs -I{} cp {} "$GITHUB_WORKSPACE/ios/Mihrab/Resources/Content/quran.sqlite"
+          find . -name 'Amiri*.ttf' -not -path '*/PlugIns/*' | head -1 | xargs -I{} cp {} "$GITHUB_WORKSPACE/ios/Mihrab/Resources/Fonts/"
+      - name: Build
+        working-directory: ios
+        run: |
+          true
+          brew list xcodegen >/dev/null 2>&1 || brew install -q xcodegen
+          xcodegen generate -q
+          status=0
+          xcodebuild build-for-testing -project Mihrab.xcodeproj -scheme Mihrab -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/dd ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO > b.log 2>&1 || status=$?
+          grep -E 'error:' b.log | sort -u | head -60 | sed 's/^/QQ /' || true
+          test $status -eq 0
+          cd /tmp/dd/Build/Products && ls && tar --exclude='*.dSYM' -czf /tmp/products.tgz . && ls -la /tmp/products.tgz
+      - uses: actions/upload-artifact@v4
+        with: { name: products, path: /tmp/products.tgz, retention-days: 1, compression-level: 0 }
+  look:
+    needs: build
+    strategy: { fail-fast: false, max-parallel: 6, matrix: { part: [audit2] } }
+    name: look-${{ matrix.part }}
+    runs-on: macos-15-intel
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/download-artifact@v4
+        with: { name: products, path: /tmp }
+      - name: Run
+        env: { PART: "${{ matrix.part }}" }
+        run: |
+          mkdir -p /tmp/p && tar xzf /tmp/products.tgz -C /tmp/p; RUN=$(ls /tmp/p/*.xctestrun | head -1)
+          UDID=$(xcrun simctl list devices available --json | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']; c=[(k,x) for k,v in d.items() if 'iOS' in k for x in v if 'iPhone' in x['name']]
+          c.sort(key=lambda t:(t[0],'Pro Max' in t[1]['name'],t[1]['name'])); print(c[-1][1]['udid'])")
+          xcrun simctl boot "$UDID" || true; xcrun simctl bootstatus "$UDID" -b >/dev/null 2>&1 || true
+          # Dialogs would cover the screens, and endless motion keeps the test runner waiting.
+          xcrun simctl install "$UDID" "$(ls -d /tmp/p/*-iphonesimulator/Mihrab.app | head -1)"
+          for s in camera microphone location photos; do xcrun simctl privacy "$UDID" grant $s com.basir.mihrab || true; done
+          xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ReduceMotionEnabled -bool true || true
+          ONLY=$(cat shot-only.txt 2>/dev/null || true); [ -n "$ONLY" ] && export TEST_RUNNER_SHOT_ONLY="$ONLY"
+          case $PART in
+            unit) T="-skip-testing:MihrabUITests";;
+            light|dark) T="-only-testing:MihrabUITests/MihrabScreenshotTests/test08_AllScreens"; xcrun simctl ui "$UDID" appearance $PART;;
+            audit*) T="-only-testing:MihrabUITests/MihrabScreenshotTests/test09_AuditAllScreens"; export TEST_RUNNER_SHOT_SHARD="${PART#audit}/3";;
+          esac
+          for try in 1 2 3; do
+            rm -rf r.xcresult
+            xcodebuild test-without-building -xctestrun "$RUN" -destination "id=$UDID" $T -resultBundlePath r.xcresult > t.log 2>&1 || true
+            grep -q "Executed [1-9]" t.log && break # the runner sometimes fails to start
+            echo "QQ try $try: $(grep -E 'error|Timed out' t.log | head -2)"; xcrun simctl shutdown "$UDID" || true; xcrun simctl boot "$UDID" || true; xcrun simctl bootstatus "$UDID" -b >/dev/null 2>&1 || true
+          done
+          grep -E "error:|Executed|Test Case.*failed" t.log | sort -u | head -60 | sed 's/^/QQ /' || true
+          [ $PART = unit ] && exit 0
+          mkdir -p shots && xcrun xcresulttool export attachments --path r.xcresult --output-path shots
+          cd shots; for f in *.png; do sips -Z 1100 "$f" >/dev/null; done; ls | wc -l
+          git init -q -b mihrab-look-$PART; git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git add -A; git commit -qm "Look"; for t in 1 2 3 4 5; do git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" mihrab-look-$PART && break; sleep 15; done

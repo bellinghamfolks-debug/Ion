@@ -1,0 +1,291 @@
+home	usual	description	DONE	0	
+home	usual	trait	DONE	0	
+home	usual	detection	DONE	0	
+home	usual	hitRegion	DONE	0	
+home	usual	contrast	Contrast nearly passed	48	⁨٢٠⁩ ⁨رجب⁩ ⁨١٤٤٨⁩ هـ	259,98,94,20
+home	usual	contrast	Contrast failed	48	٢٩‏/١٢‏/٢٠٢٦	298,120,54,18
+home	usual	contrast	Contrast failed	48	الصلاة القادمة	254,176,99,22
+home	usual	contrast	Contrast failed	48	الظهر	165,200,188,123
+home	usual	contrast	Contrast failed	48	١١:٥٥ ص	97,350,82,26
+home	usual	contrast	DONE	5	
+prayer	usual	description	DONE	0	
+prayer	usual	trait	DONE	0	
+prayer	usual	detection	DONE	0	
+prayer	usual	hitRegion	DONE	0	
+prayer	usual	contrast	Contrast failed	48	⁨٢٠⁩ ⁨رجب⁩ ⁨١٤٤٨⁩ هـ	141,221,92,20
+prayer	usual	contrast	DONE	1	
+quran	usual	description	DONE	0	
+quran	usual	trait	DONE	0	
+quran	usual	detection	DONE	0	
+quran	usual	hitRegion	DONE	0	
+quran	usual	contrast	Contrast failed	45	ابحث في القرآن	16,65,343,36
+quran	usual	contrast	DONE	1	
+worship	usual	description	DONE	0	
+worship	usual	trait	DONE	0	
+worship	usual	detection	DONE	0	
+worship	usual	hitRegion	DONE	0	
+worship	usual	contrast	DONE	0	
+more	usual	description	DONE	0	
+more	usual	trait	DONE	0	
+more	usual	detection	DONE	0	
+more	usual	hitRegion	DONE	0	
+more	usual	contrast	DONE	0	
+settings	usual	description	DONE	0	
+settings	usual	trait	DONE	0	
+settings	usual	detection	DONE	0	
+settings	usual	hitRegion	DONE	0	
+settings	usual	contrast	DONE	0	
+notifications	usual	description	DONE	0	
+notifications	usual	trait	DONE	0	
+notifications	usual	detection	DONE	0	
+notifications	usual	hitRegion	DONE	0	
+notifications	usual	contrast	DONE	0	
+prayerSettings	usual	description	DONE	0	
+prayerSettings	usual	trait	DONE	0	
+prayerSettings	usual	detection	DONE	0	
+prayerSettings	usual	hitRegion	DONE	0	
+prayerSettings	usual	contrast	DONE	0	
+monthly	usual	description	DONE	0	
+monthly	usual	trait	DONE	0	
+monthly	usual	detection	DONE	0	
+monthly	usual	hitRegion	DONE	0	
+monthly	usual	contrast	Contrast failed	48	١١:٤٣ ص	192,661,49,16
+monthly	usual	contrast	Contrast failed	48	العشاء	27,644,28,15
+monthly	usual	contrast	DONE	2	
+ramadan	usual	description	DONE	0	
+ramadan	usual	trait	DONE	0	
+ramadan	usual	detection	DONE	0	
+ramadan	usual	hitRegion	DONE	0	
+ramadan	usual	contrast	Contrast failed	48	رمضان	141,297,92,98
+ramadan	usual	contrast	DONE	1	
+lastTen	usual	description	DONE	0	
+lastTen	usual	trait	DONE	0	
+lastTen	usual	detection	DONE	0	
+lastTen	usual	hitRegion	DONE	0	
+lastTen	usual	contrast	DONE	0	
+eid	usual	description	DONE	0	
+eid	usual	trait	DONE	0	
+eid	usual	detection	DONE	0	
+eid	usual	hitRegion	DONE	0	
+eid	usual	contrast	DONE	0	
+zakat	usual	description	DONE	0	
+zakat	usual	trait	DONE	0	
+zakat	usual	detection	DONE	0	
+zakat	usual	hitRegion	DONE	0	
+zakat	usual	contrast	DONE	0	
+calendar	usual	description	DONE	0	
+calendar	usual	trait	DONE	0	
+calendar	usual	detection	DONE	0	
+calendar	usual	hitRegion	DONE	0	
+calendar	usual	contrast	DONE	0	
+hajj	usual	description	DONE	0	
+hajj	usual	trait	DONE	0	
+hajj	usual	detection	DONE	0	
+hajj	usual	hitRegion	DONE	0	
+hajj	usual	contrast	DONE	0	
+umrah	usual	description	DONE	0	
+umrah	usual	trait	DONE	0	
+umrah	usual	detection	DONE	0	
+umrah	usual	hitRegion	DONE	0	
+umrah	usual	contrast	DONE	0	
+tawaf	usual	description	DONE	0	
+tawaf	usual	trait	DONE	0	
+tawaf	usual	detection	DONE	0	
+tawaf	usual	hitRegion	DONE	0	
+tawaf	usual	contrast	Contrast failed	48	يُحوَّل صوتك إلى نص عبر خدمة التعرف من Apple، ولا يصل إلى محراب ولا يُحفظ فيه.	16,599,341,38
+tawaf	usual	contrast	Contrast failed	48	تراجع	255,527,93,44
+tawaf	usual	contrast	Contrast failed	48	العدّ بالصوت	134,519,109,60
+tawaf	usual	contrast	Contrast failed	48	تصفير	27,527,95,44
+tawaf	usual	contrast	DONE	4	
+sai	usual	description	DONE	0	
+sai	usual	trait	DONE	0	
+sai	usual	detection	DONE	0	
+sai	usual	hitRegion	DONE	0	
+sai	usual	contrast	Contrast failed	48	من الصفا إلى المروة	111,519,153,26
+sai	usual	contrast	Contrast failed	48	تراجع	255,573,93,44
+sai	usual	contrast	Contrast failed	48	العدّ بالصوت	134,565,109,60
+sai	usual	contrast	Contrast failed	48	تصفير	27,573,95,44
+sai	usual	contrast	DONE	4	
+travel	usual	description	DONE	0	
+travel	usual	trait	DONE	0	
+travel	usual	detection	DONE	0	
+travel	usual	hitRegion	DONE	0	
+travel	usual	contrast	DONE	0	
+khatma	usual	description	DONE	0	
+khatma	usual	trait	DONE	0	
+khatma	usual	detection	DONE	0	
+khatma	usual	hitRegion	DONE	0	
+khatma	usual	contrast	DONE	0	
+hifz	usual	description	DONE	0	
+hifz	usual	trait	DONE	0	
+hifz	usual	detection	DONE	0	
+hifz	usual	hitRegion	DONE	0	
+hifz	usual	contrast	DONE	0	
+recite	usual	description	DONE	0	
+recite	usual	trait	DONE	0	
+recite	usual	detection	DONE	0	
+recite	usual	hitRegion	DONE	0	
+recite	usual	contrast	DONE	0	
+meaning	usual	description	Element has no description	1		250,407,125,44
+meaning	usual	description	Element has no description	1		125,407,125,44
+meaning	usual	description	Element has no description	1		0,407,125,44
+meaning	usual	description	DONE	3	
+meaning	usual	trait	DONE	0	
+meaning	usual	detection	DONE	0	
+meaning	usual	hitRegion	DONE	0	
+meaning	usual	contrast	Contrast failed	9	الصبر عند المرض	0,397,375,48
+meaning	usual	contrast	Contrast failed	9	الطمأنينة عند القلق	0,445,375,48
+meaning	usual	contrast	Contrast failed	9	بر الوالدين	0,493,375,48
+meaning	usual	contrast	Contrast failed	9	سعة رحمة الله	0,541,375,48
+meaning	usual	contrast	DONE	4	
+ask	usual	description	DONE	0	
+ask	usual	trait	DONE	0	
+ask	usual	detection	DONE	0	
+ask	usual	hitRegion	DONE	0	
+ask	usual	contrast	DONE	0	
+voice	usual	description	DONE	0	
+voice	usual	trait	DONE	0	
+voice	usual	detection	DONE	0	
+voice	usual	hitRegion	DONE	0	
+voice	usual	contrast	DONE	0	
+hadith	usual	description	DONE	0	
+hadith	usual	trait	DONE	0	
+hadith	usual	detection	DONE	0	
+hadith	usual	hitRegion	DONE	0	
+hadith	usual	contrast	DONE	0	
+groups	usual	description	DONE	0	
+groups	usual	trait	DONE	0	
+groups	usual	detection	DONE	0	
+groups	usual	hitRegion	DONE	0	
+groups	usual	contrast	Contrast failed	9	فتح المجموعة	0,456,375,48
+groups	usual	contrast	DONE	1	
+kids	usual	description	DONE	0	
+kids	usual	trait	DONE	0	
+kids	usual	detection	DONE	0	
+kids	usual	hitRegion	DONE	0	
+kids	usual	contrast	DONE	0	
+trackers	usual	description	DONE	0	
+trackers	usual	trait	DONE	0	
+trackers	usual	detection	DONE	0	
+trackers	usual	hitRegion	DONE	0	
+trackers	usual	contrast	DONE	0	
+stats	usual	description	DONE	0	
+stats	usual	trait	DONE	0	
+stats	usual	detection	DONE	0	
+stats	usual	hitRegion	DONE	0	
+stats	usual	contrast	DONE	0	
+about	usual	description	DONE	0	
+about	usual	trait	DONE	0	
+about	usual	detection	DONE	0	
+about	usual	hitRegion	DONE	0	
+about	usual	contrast	DONE	0	
+sources	usual	description	DONE	0	
+sources	usual	trait	DONE	0	
+sources	usual	detection	DONE	0	
+sources	usual	hitRegion	DONE	0	
+sources	usual	contrast	DONE	0	
+help	usual	description	DONE	0	
+help	usual	trait	DONE	0	
+help	usual	detection	DONE	0	
+help	usual	hitRegion	DONE	0	
+help	usual	contrast	DONE	0	
+diagnostics	usual	description	DONE	0	
+diagnostics	usual	trait	DONE	0	
+diagnostics	usual	detection	DONE	0	
+diagnostics	usual	hitRegion	DONE	0	
+diagnostics	usual	contrast	DONE	0	
+assistant	usual	description	DONE	0	
+assistant	usual	trait	DONE	0	
+assistant	usual	detection	DONE	0	
+assistant	usual	hitRegion	Hit area is too small	9	استمع إلى الجواب	322,360,22,16
+assistant	usual	hitRegion	Hit area is too small	9	مشاركة	248,357,18,21
+assistant	usual	hitRegion	DONE	2	
+assistant	usual	contrast	DONE	0	
+adhkar	usual	description	DONE	0	
+adhkar	usual	trait	DONE	0	
+adhkar	usual	detection	DONE	0	
+adhkar	usual	hitRegion	DONE	0	
+adhkar	usual	contrast	DONE	0	
+page	usual	description	DONE	0	
+page	usual	trait	DONE	0	
+page	usual	detection	DONE	0	
+page	usual	hitRegion	DONE	0	
+page	usual	contrast	DONE	0	
+quranSettings	usual	description	DONE	0	
+quranSettings	usual	trait	DONE	0	
+quranSettings	usual	detection	DONE	0	
+quranSettings	usual	hitRegion	DONE	0	
+quranSettings	usual	contrast	DONE	0	
+privacy	usual	description	DONE	0	
+privacy	usual	trait	DONE	0	
+privacy	usual	detection	DONE	0	
+privacy	usual	hitRegion	DONE	0	
+privacy	usual	contrast	DONE	0	
+terms	usual	description	DONE	0	
+terms	usual	trait	DONE	0	
+terms	usual	detection	DONE	0	
+terms	usual	hitRegion	DONE	0	
+terms	usual	contrast	DONE	0	
+misbaha	usual	description	DONE	0	
+misbaha	usual	trait	DONE	0	
+misbaha	usual	detection	DONE	0	
+misbaha	usual	hitRegion	DONE	0	
+misbaha	usual	contrast	Contrast failed	48	٧	167,285,41,82
+misbaha	usual	contrast	Contrast failed	48	اليوم	208,638,20,15
+misbaha	usual	contrast	DONE	2	
+qibla	usual	description	DONE	0	
+qibla	usual	trait	DONE	0	
+qibla	usual	detection	DONE	0	
+qibla	usual	hitRegion	DONE	0	
+qibla	usual	contrast	Contrast failed	48	حرّك الجهاز على شكل الرقم 8 لمعايرة البوصلة.	129,566,214,44
+qibla	usual	contrast	DONE	1	
+scan	usual	description	DONE	0	
+scan	usual	trait	DONE	0	
+scan	usual	detection	DONE	0	
+scan	usual	hitRegion	DONE	0	
+scan	usual	contrast	Contrast failed	48	تُقرأ الصورة على جهازك ولا تُحفظ. الكاميرا تحدد الموضع فقط، والنص والتلاوة من مصحف	31,599,312,38
+scan	usual	contrast	DONE	1	
+home	largest	clipped	DONE	0	
+prayer	largest	clipped	DONE	0	
+quran	largest	clipped	Text clipped	45	ابحث في القرآن	16,65,343,31
+quran	largest	clipped	DONE	1	
+worship	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+more	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+settings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+notifications	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+prayerSettings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+monthly	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+ramadan	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+lastTen	largest	clipped	DONE	0	
+eid	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+zakat	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+calendar	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+hajj	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+umrah	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+tawaf	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+sai	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+travel	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+khatma	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+hifz	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+recite	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+meaning	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+ask	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+voice	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+hadith	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+groups	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+kids	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+trackers	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+stats	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+about	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+sources	largest	clipped	DONE	0	
+help	largest	clipped	DONE	0	
+diagnostics	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+assistant	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+adhkar	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+page	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+quranSettings	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+privacy	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+terms	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+misbaha	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+qibla	largest	clipped	INCOMPLETE	0	Audit failed to complete in time
+scan	largest	clipped	INCOMPLETE	0	Audit failed to complete in time

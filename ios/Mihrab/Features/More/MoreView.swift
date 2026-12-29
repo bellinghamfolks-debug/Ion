@@ -18,7 +18,7 @@ struct MoreView: View {
                     .accessibilityIdentifier("more.hajj") // l10n-ignore (UI test identifier)
                 NavigationLink(value: Route.travel) { MihrabListLabel("travel.title", systemImage: "airplane") }
                 if model.remote.isEnabled("assistant") {
-                    NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkles") }
+                    NavigationLink(value: Route.assistant) { MihrabListLabel("assistant.title", systemImage: "sparkle.magnifyingglass") }
                         .accessibilityIdentifier("more.assistant") // l10n-ignore (UI test identifier)
                 }
             }
@@ -56,7 +56,7 @@ struct MoreView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("tab.more")
+        .screenTitle("tab.more")
         .trackScreen("more")
     }
 }
@@ -85,7 +85,7 @@ struct SettingsView: View {
         @Bindable var model = model
         List {
             PageSection("settings.general") {
-                Picker("settings.language", systemImage: "globe", selection: $model.language) {
+                Picker("settings.language", tile: "globe", selection: $model.language) {
                     Text("settings.language.system").tag(AppLanguage.system)
                     ForEach(AppLanguage.allCases.filter { $0 != .system }) { lang in
                         Text(verbatim: lang.endonym).tag(lang)
@@ -93,45 +93,45 @@ struct SettingsView: View {
                 }
                 .onChange(of: model.language) { _, _ in restartNotice = true }
                 if restartNotice { Text("settings.language.restart").font(.caption).foregroundStyle(MihrabPalette.textSecondary) }
-                Picker("settings.theme", systemImage: "circle.lefthalf.filled", selection: $model.theme) {
+                Picker("settings.theme", tile: "circle.lefthalf.filled", selection: $model.theme) {
                     ForEach(ThemePreference.allCases) { Text(L10n.t("theme.\($0.rawValue)")).tag($0) }
                 }
-                Picker("settings.numerals", systemImage: "textformat.123", selection: $model.settings.numerals) {
+                Picker("settings.numerals", tile: "textformat.123", selection: $model.settings.numerals) {
                     ForEach(NumeralStyle.allCases) { Text(L10n.t("numerals.\($0.rawValue)")).tag($0) }
                 }
-                Picker("settings.clock", systemImage: "clock", selection: $model.settings.use24HourClock) {
+                Picker("settings.clock", tile: "clock", selection: $model.settings.use24HourClock) {
                     Text("settings.clock.system").tag(Bool?.none)
                     Text("settings.clock.12").tag(Bool?.some(false))
                     Text("settings.clock.24").tag(Bool?.some(true))
                 }
             }
             PageSection("settings.location") {
-                LabeledContent { Text(model.settings.location?.name ?? L10n.t("common.notSet")) } label: { Label("settings.currentLocation", systemImage: "mappin.and.ellipse") }
+                LabeledContent { Text(model.settings.location?.name ?? L10n.t("common.notSet")) } label: { RowLabel("settings.currentLocation", "mappin.and.ellipse") }
                 Button { showPicker = true } label: { Label("settings.changeLocation", systemImage: "map") }
                     .accessibilityIdentifier("settings.changeLocation") // l10n-ignore (UI test identifier)
-                Toggle("settings.travelMode", systemImage: "location", isOn: $model.settings.travelMode)
+                Toggle("settings.travelMode", tile: "location", isOn: $model.settings.travelMode)
                 Text("settings.travelMode.footer").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
             }
             PageSection("settings.display") {
-                Toggle("settings.showImsak", systemImage: "moon.haze", isOn: $model.settings.showImsak)
-                Toggle("settings.showNight", systemImage: "moon.stars", isOn: $model.settings.showMidnightAndLastThird)
-                Toggle("settings.liveActivity", systemImage: "platter.filled.top.iphone", isOn: $model.liveActivityEnabled)
+                Toggle("settings.showImsak", tile: "moon.haze", isOn: $model.settings.showImsak)
+                Toggle("settings.showNight", tile: "moon.stars", isOn: $model.settings.showMidnightAndLastThird)
+                Toggle("settings.liveActivity", tile: "platter.filled.top.iphone", isOn: $model.liveActivityEnabled)
             }
             PageSection {
-                Toggle("simple.toggle", systemImage: "rectangle.grid.1x2", isOn: $simpleMode)
+                Toggle("simple.toggle", tile: "rectangle.grid.1x2", isOn: $simpleMode)
             } footer: { Text("simple.footer") }
             PageSection("settings.accessibility") {
-                Toggle("settings.haptics", systemImage: "iphone.radiowaves.left.and.right", isOn: $model.hapticsEnabled)
-                Toggle("settings.sounds", systemImage: "speaker.wave.2", isOn: $appSounds)
-                Toggle("settings.spokenCountdown", systemImage: "waveform", isOn: $model.spokenCountdown)
+                Toggle("settings.haptics", tile: "iphone.radiowaves.left.and.right", isOn: $model.hapticsEnabled)
+                Toggle("settings.sounds", tile: "speaker.wave.2", isOn: $appSounds)
+                Toggle("settings.spokenCountdown", tile: "waveform", isOn: $model.spokenCountdown)
             }
             PageSection {
-                Toggle("settings.worshipTracking", systemImage: "checklist", isOn: $model.worshipTrackingEnabled)
-                Toggle("settings.iCloudSync", systemImage: "icloud", isOn: $iCloudSync)
+                Toggle("settings.worshipTracking", tile: "checklist", isOn: $model.worshipTrackingEnabled)
+                Toggle("settings.iCloudSync", tile: "icloud", isOn: $iCloudSync)
                     .onChange(of: iCloudSync) { _, _ in restartNotice = true }
             } header: { Text("settings.data") } footer: { Text("settings.iCloudSync.footer") }
             PageSection {
-                Toggle("settings.analytics", systemImage: "chart.bar", isOn: $analytics)
+                Toggle("settings.analytics", tile: "chart.bar", isOn: $analytics)
                     .onChange(of: analytics) { _, v in AnalyticsService.shared.isEnabled = v }
                 NavigationLink(value: Route.privacy) { Label("legal.privacy.title", systemImage: "hand.raised") }
             } header: { Text("settings.privacy") } footer: { Text("settings.analytics.footer") }
@@ -145,7 +145,7 @@ struct SettingsView: View {
             RestoreDefaultsSection()
         }
         .mihrabScreen(.more)
-        .navigationTitle("settings.title")
+        .screenTitle("settings.title")
         .sheet(isPresented: $showPicker) {
             LocationPickerView { model.settings.location = $0 }
         }
@@ -292,7 +292,7 @@ struct SourcesView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("sources.title")
+        .screenTitle("sources.title")
     }
 }
 
@@ -328,7 +328,7 @@ struct AnnouncementsView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("announcements.title")
+        .screenTitle("announcements.title")
         .refreshable { await model.remote.refresh() }
     }
 }
@@ -336,11 +336,15 @@ struct AnnouncementsView: View {
 struct HelpView: View {
     var body: some View {
         List {
-            ForEach(["help.q1", "help.q2", "help.q3", "help.q4", "help.q5", "help.q6"], id: \.self) { key in
-                DisclosureGroup(LocalizedStringKey(key)) { Text(LocalizedStringKey(key + ".a")).font(.callout) }
+            PageSection {
+                ForEach(["help.q1", "help.q2", "help.q3", "help.q4", "help.q5", "help.q6"], id: \.self) { key in
+                    DisclosureGroup { Text(LocalizedStringKey(key + ".a")).font(.callout).lineSpacing(4) } label: {
+                        Text(LocalizedStringKey(key)).font(.body.weight(.medium)).padding(.vertical, 6)
+                    }
+                }
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("help.title")
+        .screenTitle("help.title")
     }
 }

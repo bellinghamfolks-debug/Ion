@@ -154,7 +154,7 @@ struct VoiceCommandView: View {
             .padding()
         }
         .mihrabScreen(.home)
-        .navigationTitle("voice.title")
+        .screenTitle("voice.title")
         .trackScreen("voice")
         .onAppear { parser = VoiceCommandRunner.parser(store: model.content.quran) }
         .onDisappear { silence?.cancel(); listener.stop() }

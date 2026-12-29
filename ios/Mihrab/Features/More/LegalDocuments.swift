@@ -83,8 +83,7 @@ struct LegalDocumentView: View {
         .environment(\.layoutDirection, arabic ? .rightToLeft : .leftToRight)
         .background(MihrabPalette.surface.ignoresSafeArea())
         .mihrabScreen(.more)
-        .navigationTitle(document.titleKey)
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle(document.titleKey, inline: true)
         .trackScreen("legal_\(document.rawValue)")
     }
 

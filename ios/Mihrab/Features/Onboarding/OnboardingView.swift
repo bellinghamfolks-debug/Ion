@@ -95,11 +95,11 @@ struct OnboardingView: View {
         return VStack(alignment: .leading, spacing: 16) {
             Text("onboarding.method.title").font(Theme.display(26))
             Text("onboarding.method.body").foregroundStyle(MihrabPalette.textSecondary)
-            Picker("settings.method", systemImage: "globe.desk", selection: $model.settings.calculation.method) {
+            Picker("settings.method", tile: "globe.desk", selection: $model.settings.calculation.method) {
                 ForEach(CalculationMethod.allCases) { Text(L10n.t("method.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.navigationLink)
-            Picker("settings.asr", systemImage: "sun.min", selection: $model.settings.calculation.asr) {
+            Picker("settings.asr", tile: "sun.min", selection: $model.settings.calculation.asr) {
                 ForEach(AsrJuristic.allCases) { Text(L10n.t("asr.\($0.rawValue)")).tag($0) }
             }
             .pickerStyle(.segmented)
@@ -273,7 +273,7 @@ struct LocationPickerView: View {
             .onSubmit(of: .search) { Task { online = await model.location.search(query) } }
             .mihrabScreen(.home)
             .offlineNotice("offline.citySearch")
-            .navigationTitle("location.title")
+            .screenTitle("location.title")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("common.cancel") { dismiss() }

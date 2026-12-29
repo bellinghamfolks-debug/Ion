@@ -150,8 +150,7 @@ struct AboutView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("about.title")
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle("about.title", inline: true)
         .trackScreen("about")
     }
 }

@@ -62,7 +62,7 @@ struct RecitationCheckView: View {
                     Stepper(value: $from, in: 1...to) { Text(L10n.t("recite.fromAyah", from)) }
                     Stepper(value: $to, in: from...min(ayahCount, from + 49)) { Text(L10n.t("recite.toAyah", to)) }
                 }
-                Toggle("recite.hide", systemImage: "eye.slash", isOn: $hidden)
+                Toggle("recite.hide", tile: "eye.slash", isOn: $hidden)
             }
             PageSection {
                 words
@@ -83,8 +83,7 @@ struct RecitationCheckView: View {
             if finished { summary }
         }
         .mihrabScreen(.quran)
-        .navigationTitle("recite.title")
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle("recite.title", inline: true)
         .trackScreen("recite")
         .task(id: "\(from)-\(to)") { load() }
         .onDisappear { listener.stop() }
@@ -111,8 +110,7 @@ struct RecitationCheckView: View {
             }
         }
         return text.font(FontRegistry.quran(scale: model.quranFontScale)).lineSpacing(14)
-            .multilineTextAlignment(.trailing).frame(maxWidth: .infinity, alignment: .trailing)
-            .environment(\.layoutDirection, .rightToLeft)
+            .arabicBlock()
             .accessibilityLabel(Text(spokenState))
     }
 
@@ -242,7 +240,7 @@ struct HifzView: View {
             if !items.isEmpty { PageSection { Text("hifz.how").font(.footnote).foregroundStyle(MihrabPalette.textSecondary) } }
         }
         .mihrabScreen(.quran)
-        .navigationTitle("hifz.title")
+        .screenTitle("hifz.title")
         .trackScreen("hifz")
         .toolbar { Button { adding = true } label: { Image(systemName: "plus") }.accessibilityLabel(Text("hifz.addPassage")) }
         .sheet(isPresented: $adding) { NewHifzSheet() }
@@ -314,7 +312,7 @@ private struct NewHifzSheet: View {
                 Stepper(value: $to, in: from...max(from, min(count, from + 49))) { Text(L10n.t("recite.toAyah", to)) }
             }
             .mihrabScreen(.quran)
-            .navigationTitle("hifz.addPassage")
+            .screenTitle("hifz.addPassage")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {

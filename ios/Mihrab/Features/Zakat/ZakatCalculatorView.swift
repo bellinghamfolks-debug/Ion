@@ -75,7 +75,7 @@ struct ZakatCalculatorView: View {
         }
         .mihrabScreen(.worship)
         .offlineNotice(prices.quote(for: currency) == nil ? "offline.pricesNone" : "offline.pricesSaved")
-        .navigationTitle("zakat.title")
+        .screenTitle("zakat.title")
         .trackScreen("zakat")
         .scrollDismissesKeyboard(.interactively)
         .task(id: currency) {
@@ -243,6 +243,6 @@ struct ZakatAlFitrView: View {
                 .font(.footnote)
         }
         .mihrabScreen(.worship)
-        .navigationTitle("zakat.fitr.title")
+        .screenTitle("zakat.fitr.title")
     }
 }

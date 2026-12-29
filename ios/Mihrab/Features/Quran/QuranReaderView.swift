@@ -287,9 +287,7 @@ struct AyahRow: View {
                 .font(FontRegistry.quran(scale: model.quranFontScale))
                 .foregroundStyle(theme.ink)
                 .lineSpacing(14)
-                .multilineTextAlignment(.trailing)
-                .frame(maxWidth: .infinity, alignment: .trailing)
-                .environment(\.layoutDirection, .rightToLeft)
+                .arabicBlock()
                 .textSelection(.enabled)
             if let translation {
                 Text(translation)
@@ -406,8 +404,7 @@ struct TafsirSheet: View {
                 PageSection {
                     Text(ayah.text).font(FontRegistry.quran(scale: 0.9))
                         .accessibilityLabel(Text(verbatim: ayah.spoken.isEmpty ? ayah.text : ayah.spoken))
-                        .frame(maxWidth: .infinity, alignment: .trailing)
-                        .environment(\.layoutDirection, .rightToLeft)
+                        .arabicBlock()
                 }
                 let installed = model.translations?.installed() ?? []
                 if !installed.contains(where: { $0.key == onlineKey }) {
@@ -415,7 +412,7 @@ struct TafsirSheet: View {
                     PageSection {
                         if let online {
                             Text(online.translation)
-                                .frame(maxWidth: .infinity, alignment: L10n.isRightToLeft ? .trailing : .leading)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                             if let f = online.footnotes, !f.isEmpty { Text(f).font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
                         } else if onlineFailed {
                             Text("quran.tafsirOffline").foregroundStyle(MihrabPalette.textSecondary)
@@ -431,7 +428,7 @@ struct TafsirSheet: View {
                     if let entry = model.translations?.text(key: info.key, surah: ayah.surah, ayah: ayah.number) {
                         PageSection {
                             Text(entry.text)
-                                .frame(maxWidth: .infinity, alignment: info.isRightToLeft ? .trailing : .leading)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                                 .environment(\.layoutDirection, info.isRightToLeft ? .rightToLeft : .leftToRight)
                             if let f = entry.footnotes, !f.isEmpty {
                                 Text(f).font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
@@ -510,17 +507,23 @@ struct MushafPageContent: View {
             .padding(.vertical, 8)
         }
         .background(MushafPaper(theme: theme))
-        .task(id: page) {
-            guard let store = model.content.quran else { return }
-            ayahs = store.ayahs(page: page, style: model.quranTextStyle)
-            if let key = model.translationKey, let t = model.translations {
-                var out: [Int: String] = [:]
-                for s in Set(ayahs.map(\.surah)) {
-                    let byAyah = t.texts(key: key, surah: s)
-                    for a in ayahs where a.surah == s { if let v = byAyah[a.number] { out[a.id] = v.text } }
-                }
-                translations = out
+        // Loaded with the page itself, so it is never seen empty.
+        .onAppear { if ayahs.isEmpty { load() } }
+        .onChange(of: page) { _, _ in load() }
+        .onChange(of: model.quranTextStyle) { _, _ in load() }
+        .onChange(of: model.translationKey) { _, _ in load() }
+    }
+
+    private func load() {
+        guard let store = model.content.quran else { return }
+        ayahs = store.ayahs(page: page, style: model.quranTextStyle)
+        if let key = model.translationKey, let t = model.translations {
+            var out: [Int: String] = [:]
+            for s in Set(ayahs.map(\.surah)) {
+                let byAyah = t.texts(key: key, surah: s)
+                for a in ayahs where a.surah == s { if let v = byAyah[a.number] { out[a.id] = v.text } }
             }
+            translations = out
         }
     }
 }

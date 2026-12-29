@@ -12,7 +12,7 @@ struct QuranSettingsView: View {
         @Bindable var model = model
         List {
             PageSection {
-                Picker("quran.script", systemImage: "textformat", selection: $model.quranTextStyle) {
+                Picker("quran.script", tile: "textformat", selection: $model.quranTextStyle) {
                     Text("quran.script.simple").tag(QuranTextStyle.simple)
                     Text("quran.script.uthmani").tag(QuranTextStyle.uthmani)
                 }
@@ -21,7 +21,7 @@ struct QuranSettingsView: View {
                     Slider(value: $model.quranFontScale, in: 0.8...2.2, step: 0.1) { Text("quran.fontSize") }
                     Text(verbatim: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ")
                         .font(FontRegistry.quran(scale: model.quranFontScale))
-                        .frame(maxWidth: .infinity, alignment: .trailing)
+                        .arabicBlock()
                         .accessibilityHidden(true)
                 }
             } header: { Text("quran.text") } footer: { Text("quran.script.footer") }
@@ -54,14 +54,14 @@ struct QuranSettingsView: View {
             }
             PageSection("quran.translationUnderAyah") {
                 let installed = model.translations?.installed() ?? []
-                Picker("quran.translation", systemImage: "globe", selection: $model.translationKey) {
+                Picker("quran.translation", tile: "globe", selection: $model.translationKey) {
                     Text("common.none").tag(String?.none)
                     ForEach(installed) { Text($0.title ?? $0.key).tag(String?.some($0.key)) }
                 }
                 NavigationLink(value: Route.translations) { Text("quran.translations") }
             }
             PageSection("quran.recitation") {
-                Picker("quran.reciter", systemImage: "person.wave.2", selection: $model.reciterID) {
+                Picker("quran.reciter", tile: "person.wave.2", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { Text($0.localizedName).tag($0.id) }
                 }
                 NavigationLink(value: Route.reciterDownloads) { Text("quran.downloads") }
@@ -73,7 +73,7 @@ struct QuranSettingsView: View {
             }
         }
         .mihrabScreen(.quran)
-        .navigationTitle("quran.settings")
+        .screenTitle("quran.settings")
     }
 }
 
@@ -115,7 +115,7 @@ struct TranslationsView: View {
                 }
             }
             PageSection {
-                Picker("quran.language", systemImage: "globe", selection: $language) {
+                Picker("quran.language", tile: "globe", selection: $language) {
                     ForEach(languages, id: \.self) { code in
                         Text(verbatim: TimeText.locale(for: model.settings).localizedString(forLanguageCode: code) ?? code).tag(code)
                     }
@@ -145,7 +145,7 @@ struct TranslationsView: View {
         }
         .mihrabScreen(.quran)
         .offlineNotice("offline.translations")
-        .navigationTitle("quran.translations")
+        .screenTitle("quran.translations")
         // Loaded again by itself when the connection comes back.
         .task(id: [language, Connectivity.shared.isOnline ? "1" : "0"]) { await loadList() } // l10n-ignore (task id)
         .onAppear(perform: refreshInstalled)
@@ -189,7 +189,7 @@ struct ReciterDownloadsView: View {
         @Bindable var model = model
         List {
             PageSection {
-                Picker("quran.reciter", systemImage: "person.wave.2", selection: $model.reciterID) {
+                Picker("quran.reciter", tile: "person.wave.2", selection: $model.reciterID) {
                     ForEach(model.repository.reciters) { r in
                         Text(r.localizedName).tag(r.id)
                     }
@@ -233,7 +233,7 @@ struct ReciterDownloadsView: View {
         }
         .mihrabScreen(.quran)
         .offlineNotice("offline.downloads")
-        .navigationTitle("quran.downloads")
+        .screenTitle("quran.downloads")
         .onAppear { used = model.downloads.usedBytes() }
         .onChange(of: model.downloads.progress.count) { _, _ in used = model.downloads.usedBytes() }
     }
@@ -260,7 +260,7 @@ struct KhatmaView: View {
             .onDelete { idx in idx.map { plans[$0] }.forEach(context.delete) }
         }
         .mihrabScreen(.quran)
-        .navigationTitle("khatma.title")
+        .screenTitle("khatma.title")
         .toolbar { Button { showNew = true } label: { Image(systemName: "plus") }.accessibilityLabel(Text("khatma.new")) }
         .sheet(isPresented: $showNew) { NewKhatmaSheet() }
     }
@@ -386,7 +386,7 @@ struct NewKhatmaSheet: View {
                 TextField("khatma.name", text: $title)
                 Stepper(value: $days, in: 3...365) { Text(L10n.t("khatma.days", days)) }
                 Stepper(value: $startPage, in: 1...604) { Text(L10n.t("khatma.startPage", startPage)) }
-                Toggle("khatma.ramadanPlan", systemImage: "moon.stars", isOn: $ramadan)
+                Toggle("khatma.ramadanPlan", tile: "moon.stars", isOn: $ramadan)
                     .onChange(of: ramadan) { _, on in
                         guard on else { return }
                         let h = model.hijriToday
@@ -400,7 +400,7 @@ struct NewKhatmaSheet: View {
                 }
             }
             .mihrabScreen(.quran)
-            .navigationTitle("khatma.new")
+            .screenTitle("khatma.new")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {

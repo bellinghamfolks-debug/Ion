@@ -32,8 +32,7 @@ struct MushafCameraView: View {
                 if let m = scanner.match, let first = scanner.first(m) {
                     VStack(spacing: 12) {
                         Text(verbatim: model.content.quran?.ayah(surah: first.surah, number: first.number, style: model.quranTextStyle)?.text ?? "")
-                            .font(FontRegistry.quran(scale: 0.8)).lineLimit(4).multilineTextAlignment(.trailing)
-                            .environment(\.layoutDirection, .rightToLeft).frame(maxWidth: .infinity, alignment: .trailing)
+                            .font(FontRegistry.quran(scale: 0.8)).lineLimit(4).arabicBlock()
                         AdaptiveStack(spacing: 12) {
                             Button { play(m) } label: { Label("scan.listen", systemImage: "play.fill") }.buttonStyle(GoldButtonStyle()).disabled(model.reciter == nil)
                             Button { router.push(.surah(first.surah, ayah: first.number)) } label: { Label("home.openInReader", systemImage: "book") }.buttonStyle(PillButtonStyle())
@@ -58,8 +57,7 @@ struct MushafCameraView: View {
             .padding()
         }
         .mihrabScreen(.quran)
-        .navigationTitle("scan.title")
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle("scan.title", inline: true)
         .trackScreen("scan")
         .safeAreaInset(edge: .bottom) { if model.audio.current != nil { AudioMiniPlayer().padding(.horizontal).padding(.bottom, 6) } }
         .task { await scanner.start(store: model.content.quran) }

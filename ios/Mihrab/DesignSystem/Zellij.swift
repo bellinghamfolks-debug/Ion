@@ -249,41 +249,90 @@ struct StarCourse: View {
     }
 }
 
-/// The tiled frieze over a screen. It fills exactly the area of the navigation bar, so it is tall
-/// under a large title and folds down with it.
-private struct ScreenFrieze: ViewModifier {
-    let pigment: Pigment
-    @Environment(\.accessibilityReduceTransparency) private var plain
+/// What stands at the head of a screen: its name, large on the tiles or in the bar.
+struct ScreenTitle {
+    var text: Text
+    var isLarge: Bool
+}
 
-    func body(content: Content) -> some View {
-        content.overlay(alignment: .top) {
-            GeometryReader { geo in
-                VStack(spacing: 0) {
-                    ZStack {
-                        if plain { pigment.fill } else { Tilework(pigment: pigment) }
-                        // Quieter where the title stands.
-                        LinearGradient(colors: [pigment.fill.opacity(0.2), pigment.fill.opacity(0.75)], startPoint: .top, endPoint: .bottom)
-                    }
-                    StarCourse(ground: pigment == .red ? Pigment.cobalt.fill : Pigment.saffron.fill, stars: pigment == .red ? .white : MihrabPalette.ink, height: 8)
-                }
-                .frame(height: geo.safeAreaInsets.top + 4)
-                .ignoresSafeArea(edges: [.top, .horizontal])
-                .offset(y: -geo.safeAreaInsets.top)
+/// The tiled head of a screen. It fills the area of the navigation bar and carries the name in
+/// Kufi, and the page scrolls away under it.
+private struct ScreenHead: View {
+    let pigment: Pigment
+    let title: ScreenTitle?
+    @Environment(\.accessibilityReduceTransparency) private var plain
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        VStack(spacing: 0) {
+            if let title {
+                title.text.font(Theme.display(40, weight: .bold)).foregroundStyle(.white)
+                    .lineLimit(2).minimumScaleFactor(0.6)
+                    .padding(.horizontal, 20).padding(.top, 2).padding(.bottom, 14)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityAddTraits(.isHeader)
             }
-            .allowsHitTesting(false)
+            StarCourse(ground: pigment == .red ? Pigment.cobalt.fill : Pigment.saffron.fill, stars: pigment == .red ? .white : MihrabPalette.ink, height: 8)
+        }
+        .background {
+            ZStack {
+                if plain { pigment.fill } else { Tilework(pigment: pigment) }
+                // Shaded under the status bar and the buttons, and quieter where the name stands.
+                LinearGradient(colors: [.black.opacity(0.42), .black.opacity(0.1)], startPoint: .top, endPoint: .bottom)
+                if scheme == .dark { Color.black.opacity(0.18) }
+            }
+            .ignoresSafeArea(edges: [.top, .horizontal])
             .accessibilityHidden(true)
         }
-        .toolbarBackground(.hidden, for: .navigationBar)
-        .toolbarColorScheme(.dark, for: .navigationBar)
+    }
+}
+
+private struct ScreenFrieze: ViewModifier {
+    let pigment: Pigment
+    @Environment(\.screenTitle) private var title
+    @Environment(\.verticalSizeClass) private var height
+
+    func body(content: Content) -> some View {
+        let large = title?.isLarge == true && height != .compact
+        content
+            .safeAreaInset(edge: .top, spacing: 0) { ScreenHead(pigment: pigment, title: large ? title : nil) }
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    if let title, !large {
+                        title.text.font(Theme.display(21, weight: .bold)).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.6)
+                            .accessibilityAddTraits(.isHeader)
+                    } else {
+                        Text(verbatim: "").accessibilityHidden(true) // the name is on the tiles below
+                    }
+                }
+            }
+            .toolbarBackground(.hidden, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
     }
 }
 
 extension View {
     func screenFrieze(_ pigment: Pigment) -> some View { modifier(ScreenFrieze(pigment: pigment)) }
+
+    /// The name of a screen that has `mihrabScreen`; it comes after it. The system keeps the name
+    /// too, for the Back button's menu and for VoiceOver.
+    func screenTitle(_ text: Text, inline: Bool = false) -> some View {
+        environment(\.screenTitle, ScreenTitle(text: text, isLarge: !inline))
+            .navigationTitle(text)
+            .navigationBarTitleDisplayMode(.inline)
+    }
+    func screenTitle(_ key: LocalizedStringKey, inline: Bool = false) -> some View { screenTitle(Text(key), inline: inline) }
+    @_disfavoredOverload
+    func screenTitle(_ name: String, inline: Bool = false) -> some View { screenTitle(Text(verbatim: name), inline: inline) }
 }
 
+private struct ScreenTitleKey: EnvironmentKey { static let defaultValue: ScreenTitle? = nil }
 private struct ScreenPigmentKey: EnvironmentKey { static let defaultValue: Pigment = .cobalt }
 extension EnvironmentValues {
+    var screenTitle: ScreenTitle? {
+        get { self[ScreenTitleKey.self] }
+        set { self[ScreenTitleKey.self] = newValue }
+    }
     /// The glaze of the screen, for its bands and controls.
     var screenPigment: Pigment {
         get { self[ScreenPigmentKey.self] }
@@ -335,6 +384,24 @@ struct TileLabelStyle: LabelStyle {
             configuration.title.font(.body.weight(.medium)).foregroundStyle(MihrabPalette.textPrimary)
         }
         .padding(.vertical, 2)
+    }
+}
+
+/// The name of a row with its tile, for controls that do not take the list's label style.
+struct RowLabel: View {
+    let key: LocalizedStringKey
+    let symbol: String
+    init(_ key: LocalizedStringKey, _ symbol: String) { self.key = key; self.symbol = symbol }
+    var body: some View { Label(key, systemImage: symbol).labelStyle(TileLabelStyle()) }
+}
+
+extension Toggle where Label == RowLabel {
+    init(_ key: LocalizedStringKey, tile: String, isOn: Binding<Bool>) { self.init(isOn: isOn) { RowLabel(key, tile) } }
+}
+
+extension Picker where Label == RowLabel {
+    init(_ key: LocalizedStringKey, tile: String, selection: Binding<SelectionValue>, @ViewBuilder content: () -> Content) {
+        self.init(selection: selection, content: content) { RowLabel(key, tile) }
     }
 }
 

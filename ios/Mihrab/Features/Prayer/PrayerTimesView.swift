@@ -87,7 +87,7 @@ struct PrayerTimesView: View {
             }
         }
         .mihrabScreen(.prayer)
-        .navigationTitle("tab.prayer")
+        .screenTitle("tab.prayer")
         .trackScreen("prayer")
     }
 
@@ -244,8 +244,14 @@ struct PrayerRow: View {
 struct MonthlyTimesView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dynamicTypeSize) private var typeSize
-    @State private var year = Calendar.current.component(.year, from: Date())
-    @State private var month = Calendar.current.component(.month, from: Date())
+    // Saudi settings make the Hijri calendar the current one; this table is Gregorian.
+    private static let gregorian: Calendar = {
+        var c = Calendar(identifier: .gregorian)
+        c.locale = Locale(identifier: L10n.languageCode)
+        return c
+    }()
+    @State private var year = Self.gregorian.component(.year, from: Date())
+    @State private var month = Self.gregorian.component(.month, from: Date())
     @State private var useHijri = false
 
     private var rows: [PrayerTimes] {
@@ -274,12 +280,13 @@ struct MonthlyTimesView: View {
                 .pickerStyle(.segmented)
                 if !useHijri {
                     Stepper(value: $month, in: 1...12) {
-                        Text(Calendar.current.monthSymbols[month - 1] + " \(year)")
+                        Text(Self.gregorian.standaloneMonthSymbols[month - 1] + " " + TimeText.number(year, settings: model.settings))
                     }
-                    Stepper(value: $year, in: 1950...2100) { Text(verbatim: "\(year)") }
+                    Stepper(value: $year, in: 1950...2100) { Text(TimeText.number(year, settings: model.settings)) }
                 }
             }
-            ForEach(data, id: \.date) { t in
+            PageSection {
+              ForEach(data, id: \.date) { t in
                 VStack(alignment: .leading, spacing: 4) {
                     Text(TimeText.gregorianDate(t.date.startDate(in: model.timeZone).addingTimeInterval(43_200),
                                                 zone: model.timeZone, settings: model.settings, style: .medium)
@@ -303,10 +310,11 @@ struct MonthlyTimesView: View {
                     }
                 }
                 .accessibilityElement(children: .combine)
+              }
             }
         }
         .mihrabScreen(.prayer)
-        .navigationTitle("prayer.monthly")
+        .screenTitle("prayer.monthly")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 ShareLink(item: csv(data), preview: SharePreview(L10n.t("prayer.monthly"))) {

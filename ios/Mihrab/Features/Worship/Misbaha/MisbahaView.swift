@@ -487,8 +487,7 @@ struct DhikrPickerSheet: View {
                 }
             }
             .mihrabScreen(.worship)
-            .navigationTitle("misbaha.choose")
-            .navigationBarTitleDisplayMode(.inline)
+            .screenTitle("misbaha.choose", inline: true)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } } }
             .sheet(isPresented: $showCustom) {
                 CustomDhikrSheet { p in customs.append(p); TasbeehStore.shared.customPresets = customs }
@@ -569,10 +568,10 @@ struct MisbahaSettingsSheet: View {
                     }
                 }
                 PageSection {
-                    Toggle("misbaha.haptics", systemImage: "iphone.radiowaves.left.and.right", isOn: $hapticsOn)
-                    Toggle("misbaha.sound", systemImage: "speaker.wave.2", isOn: $soundOn)
-                    Toggle("misbaha.keepAwake", systemImage: "sun.max", isOn: $keepAwake)
-                    Toggle("misbaha.showMeaning", systemImage: "text.bubble", isOn: $showMeaning)
+                    Toggle("misbaha.haptics", tile: "iphone.radiowaves.left.and.right", isOn: $hapticsOn)
+                    Toggle("misbaha.sound", tile: "speaker.wave.2", isOn: $soundOn)
+                    Toggle("misbaha.keepAwake", tile: "sun.max", isOn: $keepAwake)
+                    Toggle("misbaha.showMeaning", tile: "text.bubble", isOn: $showMeaning)
                 } footer: {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("misbaha.soundHint")
@@ -620,8 +619,7 @@ struct MisbahaStatsSheet: View {
                 .padding()
             }
             .mihrabScreen(.worship)
-            .navigationTitle("misbaha.stats")
-            .navigationBarTitleDisplayMode(.inline)
+            .screenTitle("misbaha.stats", inline: true)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("common.done") { dismiss() } } }
         }
     }

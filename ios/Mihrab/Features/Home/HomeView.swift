@@ -54,6 +54,7 @@ struct HomeView: View {
         .background(OrnateBackground(section: .home))
         .environment(\.screenPigment, .red)
         .tint(MihrabPalette.redAdaptive)
+        .clearTopEdge()
         .navigationTitle("tab.home")
         .trackScreen("home")
         .toolbarTitleDisplayMode(.inline)

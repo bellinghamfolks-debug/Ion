@@ -41,7 +41,7 @@ struct RamadanHubView: View {
                 PageSection("ramadan.today") {
                     let key = DayKey.key(Date(), zone: model.timeZone)
                     let tracker = PrayerTracker(context: context, zone: model.timeZone)
-                    Toggle("ramadan.fastingToday", systemImage: "checkmark.circle", isOn: Binding(
+                    Toggle("ramadan.fastingToday", tile: "checkmark.circle", isOn: Binding(
                         get: { tracker.fast(dayKey: key) != nil },
                         set: { tracker.setFast(dayKey: key, kind: $0 ? .ramadan : nil) }))
                     VoluntaryRow(kind: .taraweeh, dayKey: key) {}
@@ -105,7 +105,7 @@ struct RamadanHubView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("ramadan.title")
+        .screenTitle("ramadan.title")
         .trackScreen("ramadan")
     }
 
@@ -182,7 +182,7 @@ struct LaylatAlQadrView: View {
             } footer: { Text("ramadan.qadrSource") }
         }
         .mihrabScreen(.more)
-        .navigationTitle("ramadan.lastTen")
+        .screenTitle("ramadan.lastTen")
     }
 }
 
@@ -225,15 +225,15 @@ struct RamadanAlarmSection: View {
             if center.access == .unsupported {
                 Label("alarms.unsupported", systemImage: "alarm").foregroundStyle(MihrabPalette.textSecondary)
             } else {
-                Toggle("ramadanAlarm.suhoorToggle", systemImage: "alarm", isOn: allowed(
+                Toggle("ramadanAlarm.suhoorToggle", tile: "alarm", isOn: allowed(
                     get: { center.ramadan.suhoorMinutesBeforeFajr != nil }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 ? 45 : nil }))
                 if let minutes = center.ramadan.suhoorMinutesBeforeFajr {
-                    Picker("ramadanAlarm.suhoorBefore", systemImage: "timer", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
+                    Picker("ramadanAlarm.suhoorBefore", tile: "timer", selection: Binding(get: { minutes }, set: { center.ramadan.suhoorMinutesBeforeFajr = $0 })) {
                         ForEach([15, 20, 30, 45, 60, 75, 90, 120], id: \.self) { Text(L10n.t("ramadanAlarm.beforeFajr", $0)).tag($0) }
                     }
                 }
-                Toggle("ramadanAlarm.imsakToggle", systemImage: "moon.haze", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
-                Toggle("ramadanAlarm.iftarToggle", systemImage: "sunset", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))
+                Toggle("ramadanAlarm.imsakToggle", tile: "moon.haze", isOn: allowed(get: { center.ramadan.imsak }, set: { center.ramadan.imsak = $0 }))
+                Toggle("ramadanAlarm.iftarToggle", tile: "sunset", isOn: allowed(get: { center.ramadan.iftar }, set: { center.ramadan.iftar = $0 }))
                 if center.ramadan.isOn && center.access == .denied {
                     Label("alarms.denied", systemImage: "exclamationmark.triangle").foregroundStyle(.orange)
                     Button("notifications.openSettings") {

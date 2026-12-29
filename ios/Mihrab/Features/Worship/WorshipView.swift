@@ -54,7 +54,7 @@ struct WorshipView: View {
             }
         }
         .mihrabScreen(.worship)
-        .navigationTitle("tab.worship")
+        .screenTitle("tab.worship")
         .trackScreen("worship")
     }
 
@@ -198,7 +198,7 @@ struct DhikrListView: View {
         }
         .listStyle(.plain)
         .mihrabScreen(.worship)
-        .navigationTitle(category.map { L10n.t($0.titleKey) } ?? "")
+        .screenTitle(category.map { L10n.t($0.titleKey) } ?? "")
         .onAppear(perform: loadCounts)
     }
 
@@ -233,17 +233,14 @@ struct DhikrCard: View {
                 // When to say it, how often, or how: read first, apart from the words of the dhikr.
                 Text(verbatim: note)
                     .font(.footnote.weight(.medium))
-                    .foregroundStyle(MihrabPalette.turquoise)
-                    .multilineTextAlignment(L10n.isArabic ? .trailing : .leading)
-                    .frame(maxWidth: .infinity, alignment: L10n.isArabic ? .trailing : .leading)
+                    .foregroundStyle(MihrabPalette.turquoiseAdaptive)
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
             Text(arabicText)
                 .accessibilityLabel(Text(verbatim: spokenText))
                 .font(item.type == .quran ? FontRegistry.quran(scale: 0.85) : .title3)
                 .lineSpacing(8)
-                .multilineTextAlignment(.trailing)
-                .frame(maxWidth: .infinity, alignment: .trailing)
-                .environment(\.layoutDirection, .rightToLeft)
+                .arabicBlock()
             if !L10n.isArabic, let m = item.meaningEn { Text(m).font(.subheadline).foregroundStyle(MihrabPalette.textSecondary) }
             HStack {
                 Text(item.source).font(.caption).foregroundStyle(MihrabPalette.textSecondary)
@@ -256,7 +253,7 @@ struct DhikrCard: View {
                             .contentTransition(.numericText(value: Double(count)))
                     }
                     .padding(.horizontal, 16).padding(.vertical, 9)
-                    .foregroundStyle(finished ? MihrabPalette.ink : MihrabPalette.turquoise)
+                    .foregroundStyle(finished ? MihrabPalette.ink : MihrabPalette.turquoiseAdaptive)
                     .background {
                         LintelShape().fill(finished ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.turquoise.opacity(0.12)))
                     }

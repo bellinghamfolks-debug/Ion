@@ -85,12 +85,26 @@ private struct MihrabScreen: ViewModifier {
             .background(OrnateBackground(section: section))
             .environment(\.screenPigment, section.pigment)
             .tint(section.tint)
+            .toggleStyle(SwitchToggleStyle(tint: section.pigment.fill)) // the white knob stays clear of it at night
             .screenFrieze(section.pigment)
     }
 }
 
 extension View {
     func mihrabScreen(_ section: MihrabPalette.Section) -> some View { modifier(MihrabScreen(section: section)) }
+
+    /// Without the system's dimming under the bar, where the sky itself is the background.
+    @ViewBuilder
+    func clearTopEdge() -> some View {
+        if #available(iOS 26.0, *) { scrollEdgeEffectHidden(true, for: .top) } else { self }
+    }
+
+    /// Arabic words set from the right edge, whatever language the interface is in.
+    func arabicBlock() -> some View {
+        multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .environment(\.layoutDirection, .rightToLeft)
+    }
 
     /// A list row on paper.
     func mihrabRow() -> some View {

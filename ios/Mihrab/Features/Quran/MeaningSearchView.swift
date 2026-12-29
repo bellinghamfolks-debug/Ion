@@ -39,8 +39,7 @@ struct MeaningSearchView: View {
                                 VStack(alignment: .leading, spacing: 8) {
                                     if !hit.topic.isEmpty { Text(verbatim: hit.topic).font(.subheadline.weight(.semibold)).foregroundStyle(MihrabPalette.goldAdaptive) }
                                     Text(verbatim: hit.text).font(FontRegistry.quran(scale: 0.8)).lineSpacing(8)
-                                        .multilineTextAlignment(.trailing).frame(maxWidth: .infinity, alignment: .trailing)
-                                        .environment(\.layoutDirection, .rightToLeft)
+                                        .arabicBlock()
                                         .accessibilityLabel(Text(verbatim: hit.spoken))
                                     Text(verbatim: "\(hit.surahName) \(hit.surah):\(hit.from)" + (hit.to > hit.from ? "-\(hit.to)" : ""))
                                         .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
@@ -61,7 +60,7 @@ struct MeaningSearchView: View {
         }
         .mihrabScreen(.quran)
         .offlineNotice("offline.meaning")
-        .navigationTitle("meaning.title")
+        .screenTitle("meaning.title")
         .trackScreen("meaning")
         .task { if !query.isEmpty { search() } else { focused = true } }
     }
@@ -105,8 +104,7 @@ struct AskAyahView: View {
             if let a = model.content.quran?.ayah(surah: surah, number: ayah, style: model.quranTextStyle) {
                 PageSection {
                     Text(verbatim: "\(a.text) \(AyahRow.marker(a.number))").font(FontRegistry.quran(scale: 0.9)).lineSpacing(10)
-                        .multilineTextAlignment(.trailing).frame(maxWidth: .infinity, alignment: .trailing)
-                        .environment(\.layoutDirection, .rightToLeft)
+                        .arabicBlock()
                         .accessibilityLabel(Text(verbatim: a.spoken))
                 }
             }
@@ -127,8 +125,7 @@ struct AskAyahView: View {
                     Text(answer.answered ? answer.answer : L10n.t("ask.notFound")).textSelection(.enabled)
                     ForEach(answer.quotes, id: \.self) { q in
                         VStack(alignment: .leading, spacing: 6) {
-                            Text(verbatim: "«\(q.text)»").font(.callout).environment(\.layoutDirection, .rightToLeft)
-                                .frame(maxWidth: .infinity, alignment: .trailing).multilineTextAlignment(.trailing)
+                            Text(verbatim: "«\(q.text)»").font(.callout).arabicBlock()
                             SourceLine(text: "\(q.title) \(surah):\(q.aya)")
                         }
                     }
@@ -136,8 +133,7 @@ struct AskAyahView: View {
                 ForEach(answer.tafsirs) { t in
                     PageSection {
                         DisclosureGroup {
-                            Text(verbatim: t.text).environment(\.layoutDirection, .rightToLeft)
-                                .frame(maxWidth: .infinity, alignment: .trailing).multilineTextAlignment(.trailing)
+                            Text(verbatim: t.text).arabicBlock()
                         } label: { Text(verbatim: t.title) }
                     }
                 }
@@ -145,8 +141,7 @@ struct AskAyahView: View {
         }
         .mihrabScreen(.quran)
         .offlineNotice("offline.meaning")
-        .navigationTitle("ask.title")
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle("ask.title", inline: true)
         .trackScreen("ask_ayah")
     }
 

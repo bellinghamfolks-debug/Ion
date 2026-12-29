@@ -58,7 +58,7 @@ struct SimpleHomeView: View {
             .padding()
         }
         .mihrabScreen(.home)
-        .navigationTitle("app.name")
+        .screenTitle("app.name")
         .trackScreen("simple_home")
         .alert("simple.exitConfirm", isPresented: $confirmExit) {
             Button("simple.exit") { simple = false }

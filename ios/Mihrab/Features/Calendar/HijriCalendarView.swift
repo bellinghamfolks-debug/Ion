@@ -14,7 +14,7 @@ struct HijriCalendarView: View {
         ScrollView {
             VStack(spacing: Theme.spacing) {
                 HStack {
-                    Button { step(-1) } label: { Image(systemName: "chevron.backward") }
+                    Button { step(-1) } label: { Image(systemName: "chevron.backward").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle()) }
                         .accessibilityLabel(Text("calendar.previousMonth"))
                     Spacer()
                     VStack {
@@ -28,7 +28,7 @@ struct HijriCalendarView: View {
                     .accessibilityElement(children: .combine)
                     .accessibilityAddTraits(.isHeader)
                     Spacer()
-                    Button { step(1) } label: { Image(systemName: "chevron.forward") }
+                    Button { step(1) } label: { Image(systemName: "chevron.forward").frame(minWidth: 44, minHeight: 44).contentShape(Rectangle()) }
                         .accessibilityLabel(Text("calendar.nextMonth"))
                 }
                 .font(.title3)
@@ -56,7 +56,7 @@ struct HijriCalendarView: View {
             .padding()
         }
         .mihrabScreen(.more)
-        .navigationTitle("calendar.title")
+        .screenTitle("calendar.title")
         .trackScreen("calendar")
         .onAppear {
             if year == 0 { let h = model.hijriToday; year = h.year; month = h.month }
@@ -87,7 +87,7 @@ struct HijriCalendarView: View {
                         .font(Theme.display(21, weight: isToday || marked ? .bold : .medium))
                         .foregroundStyle(isToday ? MihrabPalette.ink : MihrabPalette.textPrimary)
                     Text(TimeText.number(d.civil.day, settings: model.settings)).font(.caption2)
-                        .foregroundStyle(isToday ? MihrabPalette.ink.opacity(0.7) : MihrabPalette.textSecondary)
+                        .foregroundStyle(isToday ? MihrabPalette.ink : MihrabPalette.textSecondary)
                 }
                 .frame(maxWidth: .infinity, minHeight: 66)
                 .background {

@@ -44,14 +44,14 @@ struct TravelView: View {
         @Bindable var store = store
         List {
             PageSection {
-                Toggle(isOn: $store.isTravelling) { Label("travel.active", systemImage: "airplane") }
+                Toggle(isOn: $store.isTravelling) { RowLabel("travel.active", "airplane") }
                 if let suggestion = store.suggestion(at: model.settings.location), let d = store.distance(from: model.settings.location) {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(suggestion ? L10n.t("travel.suggestOn", Int(d.rounded())) : L10n.t("travel.suggestOff")).font(.callout)
                         Button(suggestion ? "travel.turnOn" : "travel.turnOff") { store.isTravelling = suggestion; Haptics.success() }.buttonStyle(PillButtonStyle())
                     }
                 }
-                LabeledContent { Text(store.home?.name ?? L10n.t("common.notSet")) } label: { Label("travel.home", systemImage: "house") }
+                LabeledContent { Text(store.home?.name ?? L10n.t("common.notSet")) } label: { RowLabel("travel.home", "house") }
                 if let here = model.settings.location, here != store.home {
                     Button { store.home = here; Haptics.success() } label: { Text(L10n.t("travel.setHomeHere", here.name)) }
                 }
@@ -87,7 +87,7 @@ struct TravelView: View {
             if let guide = ContentRepository.guide("travel") { GuideSections(guide: guide, showsIntro: false) }
         }
         .mihrabScreen(.prayer)
-        .navigationTitle("travel.title")
+        .screenTitle("travel.title")
         .trackScreen("travel")
         .sheet(isPresented: $pickingHome) { LocationPickerView { store.home = $0 } }
         .onAppear { if store.home == nil, !store.isTravelling { store.home = model.settings.location } }

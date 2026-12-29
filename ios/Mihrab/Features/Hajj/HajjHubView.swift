@@ -38,7 +38,7 @@ struct HajjHubView: View {
             }
         }
         .mihrabScreen(.more)
-        .navigationTitle("hajj.title")
+        .screenTitle("hajj.title")
         .trackScreen("hajj")
     }
 

@@ -113,7 +113,13 @@ final class AppRouter {
         var last = ""
         while !Task.isCancelled {
             let line = (try? String(contentsOfFile: "/tmp/mihrab-tour", encoding: .utf8)) ?? "" // l10n-ignore (test file)
-            if line != last { last = line; openForTesting(line.split(separator: " ").first.map(String.init) ?? "") }
+            if line != last {
+                last = line
+                openForTesting(line.split(separator: " ").first.map(String.init) ?? "")
+                // This task runs on the main thread, so it goes on only when the screen is drawn.
+                try? await Task.sleep(for: .milliseconds(900))
+                try? line.write(toFile: "/tmp/mihrab-tour-shown", atomically: true, encoding: .utf8) // l10n-ignore (test file)
+            }
             try? await Task.sleep(for: .milliseconds(200))
         }
     }

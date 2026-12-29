@@ -148,7 +148,7 @@ struct GroupsView: View {
         }
         .mihrabScreen(.worship)
         .offlineNotice("offline.meaning")
-        .navigationTitle("groups.title")
+        .screenTitle("groups.title")
         .trackScreen("groups")
         .sheet(item: Binding(get: { creating.map(NewKind.init) }, set: { creating = $0?.id })) { NewGroupSheet(kind: $0.id) { router.push(.group($0)) } }
     }
@@ -176,7 +176,7 @@ private struct NewGroupSheet: View {
                 Text("groups.privacy").font(.footnote).foregroundStyle(MihrabPalette.textSecondary)
             }
             .mihrabScreen(.worship)
-            .navigationTitle(kind == "family" ? "groups.newFamily" : "groups.newKhatma")
+            .screenTitle(kind == "family" ? "groups.newFamily" : "groups.newKhatma")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("common.cancel") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {
@@ -227,8 +227,7 @@ struct GroupView: View {
         }
         .mihrabScreen(.worship)
         .offlineNotice("offline.meaning")
-        .navigationTitle(Text(verbatim: group?.title ?? L10n.t("groups.title")))
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle(Text(verbatim: group?.title ?? L10n.t("groups.title")), inline: true)
         .trackScreen("group")
         .refreshable { await load("get") }
         .task { await load("get"); await syncDay() }
@@ -289,7 +288,7 @@ struct GroupView: View {
         }
         if g.isFamily {
             PageSection {
-                Toggle("groups.shareDay", systemImage: "house", isOn: Binding(get: { store.sharing.contains(code) }, set: { store.setSharing($0, code: code); Task { await syncDay(force: true) } }))
+                Toggle("groups.shareDay", tile: "house", isOn: Binding(get: { store.sharing.contains(code) }, set: { store.setSharing($0, code: code); Task { await syncDay(force: true) } }))
             } footer: { Text("groups.shareDay.footer") }
         }
         PageSection(L10n.t("groups.memberCount", g.memberCount)) {

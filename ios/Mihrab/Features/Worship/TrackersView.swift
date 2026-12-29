@@ -51,7 +51,7 @@ struct TrackersView: View {
         }
         .id(refresh)
         .mihrabScreen(.worship)
-        .navigationTitle("trackers.title")
+        .screenTitle("trackers.title")
     }
 }
 
@@ -126,6 +126,7 @@ struct StatsView: View {
                 Text("stats.week").tag(7); Text("stats.month").tag(30); Text("stats.quarter").tag(90)
             }
             .pickerStyle(.segmented)
+            .listRowBackground(Color.clear)
             PageSection {
                 HStack {
                     StatTile(value: TimeText.number(tracker.streak(endingAt: Date()), settings: model.settings), label: "stats.streak")
@@ -158,7 +159,7 @@ struct StatsView: View {
             } footer: { Text("stats.privacy") }
         }
         .mihrabScreen(.worship)
-        .navigationTitle("stats.title")
+        .screenTitle("stats.title")
     }
 
     private func insight(points: [DayPoint]) -> String {

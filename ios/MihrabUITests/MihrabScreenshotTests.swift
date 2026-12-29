@@ -153,14 +153,20 @@ final class MihrabScreenshotTests: XCTestCase {
 
     /// Goes to a screen of the running app (see `AppRouter.followTour`).
     private func visit(_ name: String) {
-        try? "\(name) \(UUID().uuidString)".write(toFile: "/tmp/mihrab-tour", atomically: true, encoding: .utf8)
-        sleep(2)
+        let ask = "\(name) \(UUID().uuidString)"
+        try? ask.write(toFile: "/tmp/mihrab-tour", atomically: true, encoding: .utf8)
+        for _ in 0..<100 {
+            if (try? String(contentsOfFile: "/tmp/mihrab-tour-shown", encoding: .utf8)) == ask { break }
+            usleep(200_000)
+        }
+        sleep(1)
     }
 
     private static let largest = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
 
     func test08_AllScreens() {
         launch(["-uitest.tour", "-uitest.heading", "236"])
+        sleep(3)
         for name in Self.wanted { visit(name); shot("s-\(name)") }
         guard ProcessInfo.processInfo.environment["SHOT_ONLY"] == nil else { return }
         launch(["-ui.simpleMode", "YES"])
@@ -202,8 +208,9 @@ final class MihrabScreenshotTests: XCTestCase {
         launch(["-uitest.tour", "-uitest.heading", "236"])
         for name in Self.wanted {
             visit(name)
+            shot("a-\(name)") // the pixels the contrast findings are checked against
             attach(app.debugDescription, "tree-\(name)") // what VoiceOver is given, in order
-            audit(name, "usual", Set(kinds.map(\.0)))
+            audit(name, "usual", ["description", "trait", "detection", "hitRegion", "contrast"])
         }
         launch(["-uitest.tour", "-uitest.heading", "236"] + Self.largest)
         for name in Self.wanted { visit(name); shot("l-\(name)"); audit(name, "largest", ["clipped"]) }

@@ -80,9 +80,10 @@ enum FontRegistry {
 
     /// Quran font scaled with Dynamic Type, multiplied by the reader's own size setting.
     static func quran(scale: Double, relativeTo style: Font.TextStyle = .title2) -> Font {
-        let base = UIFont.preferredFont(forTextStyle: style == .title2 ? .title2 : .body).pointSize * scale * 1.25
+        // The style's size at the usual setting; `relativeTo` alone grows it, once.
+        let base = (style == .title2 ? 22 : 17) * scale * 1.25
         if hasQuranFont { return .custom(quranFontName, size: base, relativeTo: style) }
-        return .system(size: base, weight: .regular, design: .serif)
+        return .system(size: UIFontMetrics(forTextStyle: style == .title2 ? .title2 : .body).scaledValue(for: base), weight: .regular, design: .serif)
     }
 
     /// Calligraphic Arabic for titles (surah names, dhikr phrases): the Quran font when present.

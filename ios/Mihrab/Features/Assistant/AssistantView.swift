@@ -57,8 +57,7 @@ struct AssistantView: View {
         .background(MihrabPalette.canvas.ignoresSafeArea())
         .mihrabScreen(.more)
         .offlineNotice("offline.assistant")
-        .navigationTitle("assistant.title")
-        .navigationBarTitleDisplayMode(.inline)
+        .screenTitle("assistant.title", inline: true)
         .trackScreen("assistant")
         .toolbar {
             if !assistant.messages.isEmpty {
@@ -266,8 +265,7 @@ private struct CitationCard: View {
             if let text = citation.text {
                 Text(text)
                     .font(citation.kind == "quran" ? FontRegistry.quran(scale: 0.75) : .body)
-                    .frame(maxWidth: .infinity, alignment: .trailing)
-                    .environment(\.layoutDirection, .rightToLeft)
+                    .arabicBlock()
             }
             if let g = citation.grade, !g.isEmpty { Text(L10n.t("assistant.grade", g)).font(.caption) }
             if citation.verified, let surah = citation.surah, let ayah = citation.ayah {

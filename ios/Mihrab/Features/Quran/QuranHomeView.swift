@@ -22,7 +22,7 @@ struct QuranHomeView: View {
             }
         }
         .mihrabScreen(.quran)
-        .navigationTitle("tab.quran")
+        .screenTitle("tab.quran", inline: true) // the search field stands under the bar
         .trackScreen("quran")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -185,13 +185,13 @@ struct QuranSearchResults: View {
                 PageSection(L10n.t("quran.resultsCount", results.count)) {
                     ForEach(results) { hit in
                         NavigationLink(value: Route.surah(hit.ayah.surah, ayah: hit.ayah.number)) {
-                            VStack(alignment: .trailing, spacing: 6) {
-                                Text(hit.ayah.text).font(FontRegistry.quran(scale: 0.75)).multilineTextAlignment(.trailing)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(hit.ayah.text).font(FontRegistry.quran(scale: 0.75))
                                     .accessibilityLabel(Text(verbatim: hit.ayah.spoken.isEmpty ? hit.ayah.text : hit.ayah.spoken))
-                                    .environment(\.layoutDirection, .rightToLeft)
+                                    .arabicBlock()
                                 Text(verbatim: "\(hit.surahName) \(hit.ayah.reference)").font(.caption).foregroundStyle(MihrabPalette.textSecondary)
                             }
-                            .frame(maxWidth: .infinity, alignment: .trailing)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
                 }

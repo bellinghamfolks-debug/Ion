@@ -68,7 +68,7 @@ struct KidsCornerView: View {
         }
         .mihrabScreen(.worship)
         .offlineNotice("offline.recitation")
-        .navigationTitle("kids.title")
+        .screenTitle("kids.title")
         .trackScreen("kids")
         .onDisappear { model.audio.stop() }
     }

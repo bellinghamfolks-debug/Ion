@@ -11,7 +11,7 @@ struct GuideView: View {
         if let guide = ContentRepository.guide(guideID) {
             List { GuideSections(guide: guide) }
                 .mihrabScreen(guide.kids == true ? .worship : .more)
-                .navigationTitle(Text(verbatim: guide.title.text))
+                .screenTitle(Text(verbatim: guide.title.text))
                 .trackScreen("guide_\(guide.id)")
         } else {
             MessageStateView(systemImage: "exclamationmark.triangle", title: "common.notFound", message: "common.notFoundBody")
@@ -180,9 +180,7 @@ private struct GuideAyah: View {
         if let text = model.text(of: ref, spoken: false) {
             VStack(alignment: .leading, spacing: 6) {
                 Text(verbatim: "﴿\(text)﴾").font(FontRegistry.quran(scale: 0.75)).lineSpacing(8)
-                    .multilineTextAlignment(.trailing)
-                    .frame(maxWidth: .infinity, alignment: .trailing)
-                    .environment(\.layoutDirection, .rightToLeft)
+                    .arabicBlock()
                     .accessibilityLabel(Text(verbatim: model.text(of: ref, spoken: true) ?? text))
                 Text(verbatim: "\(model.content.quran?.surahs.first { $0.id == ref.surah }?.localizedName ?? "") \(ref.surah):\(ref.from)" + (ref.to > ref.from ? "-\(ref.to)" : ""))
                     .font(.caption).foregroundStyle(MihrabPalette.textSecondary)
@@ -199,9 +197,7 @@ struct GuideDua: View {
         if let item = model.repository.dhikr(id) {
             VStack(alignment: .leading, spacing: 6) {
                 Text(verbatim: model.arabicText(of: item)).font(.title3).lineSpacing(8)
-                    .multilineTextAlignment(.trailing)
-                    .frame(maxWidth: .infinity, alignment: .trailing)
-                    .environment(\.layoutDirection, .rightToLeft)
+                    .arabicBlock()
                     .accessibilityLabel(Text(verbatim: model.spokenText(of: item)))
                 if !L10n.isArabic, let m = item.meaningEn { Text(verbatim: m).font(.footnote).foregroundStyle(MihrabPalette.textSecondary) }
                 Text(verbatim: item.source).font(.caption).foregroundStyle(MihrabPalette.textSecondary)

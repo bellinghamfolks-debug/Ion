@@ -38,8 +38,7 @@ struct HadithCheckView: View {
                     PageSection {
                         Label(m.match == "same" ? "hadithCheck.same" : "hadithCheck.similar", systemImage: m.match == "same" ? "checkmark.seal.fill" : "text.magnifyingglass")
                             .font(.headline).foregroundStyle(m.match == "same" ? MihrabPalette.emeraldAdaptive : MihrabPalette.goldAdaptive)
-                        Text(verbatim: m.text).lineSpacing(6).environment(\.layoutDirection, .rightToLeft)
-                            .frame(maxWidth: .infinity, alignment: .trailing).multilineTextAlignment(.trailing).textSelection(.enabled)
+                        Text(verbatim: m.text).lineSpacing(6).arabicBlock().textSelection(.enabled)
                         LabeledContent("hadithCheck.grade", value: m.grade)
                         LabeledContent("hadithCheck.attribution", value: m.attribution)
                         if let url = URL(string: m.url) { Button { openURL(url) } label: { Label("hadithCheck.openSource", systemImage: "safari") } }
@@ -50,7 +49,7 @@ struct HadithCheckView: View {
         }
         .mihrabScreen(.worship)
         .offlineNotice("offline.meaning")
-        .navigationTitle("hadithCheck.title")
+        .screenTitle("hadithCheck.title")
         .trackScreen("hadith_check")
     }
 

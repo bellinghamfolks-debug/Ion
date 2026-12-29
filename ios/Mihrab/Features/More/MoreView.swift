@@ -242,11 +242,14 @@ struct SourcesView: View {
 
     var body: some View {
         let installed = model.translations?.installed() ?? []
+        let bundled = model.content.quran?.sources() ?? []
+        let version = { (key: String) in bundled.first { $0.key == key }.map { L10n.t("quran.versionLabel", $0.version) } ?? "" }
         List {
             PageSection { Text("sources.intro").font(.footnote) }
 
             PageSection("sources.section.quran") {
-                ForEach(model.content.quran?.sources() ?? []) { s in
+                // The hadith and the font have their own sections below.
+                ForEach(bundled.filter { $0.key == "tanzil" }) { s in
                     SourceRow(title: s.name, lines: [s.license, L10n.t("quran.versionLabel", s.version)], url: s.url)
                 }
             }
@@ -259,7 +262,7 @@ struct SourcesView: View {
             }
 
             PageSection("sources.section.hadith") {
-                SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail"), L10n.t("sources.hadeethEnc.check")], url: "https://hadeethenc.com")
+                SourceRow(title: L10n.t("sources.hadeethEnc"), lines: [L10n.t("sources.hadeethEnc.detail"), L10n.t("sources.hadeethEnc.check"), version("hadeethenc")], url: "https://hadeethenc.com")
             }
 
             PageSection("sources.section.adhkar") {
@@ -290,7 +293,7 @@ struct SourcesView: View {
             }
 
             PageSection("sources.section.type") {
-                SourceRow(title: "Amiri Quran — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/amiri")
+                SourceRow(title: "Amiri Quran — Khaled Hosny", lines: ["SIL Open Font License 1.1", version("amiri")], url: "https://github.com/aliftype/amiri")
                 SourceRow(title: "Reem Kufi — Khaled Hosny", lines: ["SIL Open Font License 1.1"], url: "https://github.com/aliftype/reem-kufi")
             }
 

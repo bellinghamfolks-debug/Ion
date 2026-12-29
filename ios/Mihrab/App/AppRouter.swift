@@ -100,16 +100,24 @@ final class AppRouter {
 
     /// mihrab://quran/18, mihrab://adhkar/morning, mihrab://qibla, mihrab://tasbeeh …
     func open(url: URL) {
-        #if DEBUG
-        // Screenshots and audits move between screens without starting the app again.
-        if url.host() == "uitest" { openForTesting(url.lastPathComponent); return } // l10n-ignore (test link)
-        #endif
         guard url.scheme == "mihrab" else { return }
         let parts = [url.host ?? ""] + url.pathComponents.filter { $0 != "/" }
         open(deepLink: parts.joined(separator: ":"))
     }
 
     #if DEBUG
+    /// With `-uitest.tour`, the UI tests name the next screen in a file of the simulator's Mac, so
+    /// they walk through the whole app without starting it again.
+    func followTour() async {
+        guard ProcessInfo.processInfo.arguments.contains("-uitest.tour") else { return }
+        var last = ""
+        while !Task.isCancelled {
+            let line = (try? String(contentsOfFile: "/tmp/mihrab-tour", encoding: .utf8)) ?? "" // l10n-ignore (test file)
+            if line != last { last = line; openForTesting(line.split(separator: " ").first.map(String.init) ?? "") }
+            try? await Task.sleep(for: .milliseconds(200))
+        }
+    }
+
     /// UI tests open any screen directly: `-uitest.open settings`.
     func openForTesting(_ screen: String? = nil) {
         let args = ProcessInfo.processInfo.arguments

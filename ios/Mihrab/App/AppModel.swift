@@ -184,6 +184,9 @@ final class AppModel {
     }
 
     private func startTicking() {
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("-uitest.tour") { return } // the audits wait for a still screen
+        #endif
         tickTask?.cancel()
         tickTask = Task { [weak self] in
             while !Task.isCancelled {

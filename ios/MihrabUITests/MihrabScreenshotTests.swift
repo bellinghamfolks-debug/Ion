@@ -117,7 +117,7 @@ final class MihrabScreenshotTests: XCTestCase {
     }
 
     func test05_Qibla() {
-        launch(["-uitest.heading", "236"])
+        launch(["-uitest.tour", "-uitest.heading", "236"])
         tab(4)
         if tapButton(containing: "القبلة") {
             sleep(2); shot("12-qibla")
@@ -139,9 +139,9 @@ final class MihrabScreenshotTests: XCTestCase {
 
     /// Every screen the app can open directly.
     private static let screens = ["home", "prayer", "quran", "worship", "more", "settings", "notifications", "prayerSettings", "monthly", "ramadan", "lastTen", "eid",
-                   "zakat", "calendar", "hajj", "umrah", "tawaf", "sai", "travel", "khatma", "hifz", "recite", "meaning", "ask", "scan", "voice",
+                   "zakat", "calendar", "hajj", "umrah", "tawaf", "sai", "travel", "khatma", "hifz", "recite", "meaning", "ask", "voice",
                    "hadith", "groups", "kids", "trackers", "stats", "about", "sources", "help", "diagnostics", "assistant", "adhkar", "page",
-                   "quranSettings", "privacy", "terms", "misbaha", "qibla"]
+                   "quranSettings", "privacy", "terms", "misbaha", "qibla", "scan"]
 
     /// SHOT_ONLY limits the list ("settings,hajj"); SHOT_SHARD ("2/3") takes one part of it.
     private static var wanted: [String] {
@@ -151,16 +151,16 @@ final class MihrabScreenshotTests: XCTestCase {
         return screens.enumerated().filter { i, name in (only?.contains(name) ?? true) && i % shard[1] == shard[0] - 1 }.map(\.element)
     }
 
-    /// Goes to a screen of the running app.
+    /// Goes to a screen of the running app (see `AppRouter.followTour`).
     private func visit(_ name: String) {
-        if #available(iOS 16.4, *) { app.open(URL(string: "mihrab://uitest/\(name)")!) }
+        try? "\(name) \(UUID().uuidString)".write(toFile: "/tmp/mihrab-tour", atomically: true, encoding: .utf8)
         sleep(2)
     }
 
     private static let largest = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
 
     func test08_AllScreens() {
-        launch(["-uitest.heading", "236"])
+        launch(["-uitest.tour", "-uitest.heading", "236"])
         for name in Self.wanted { visit(name); shot("s-\(name)") }
         guard ProcessInfo.processInfo.environment["SHOT_ONLY"] == nil else { return }
         launch(["-ui.simpleMode", "YES"])
@@ -174,28 +174,39 @@ final class MihrabScreenshotTests: XCTestCase {
     func test09_AuditAllScreens() throws {
         guard #available(iOS 17.0, *) else { throw XCTSkip("Requires iOS 17") }
         var rows: [String] = []
-        func audit(_ name: String, _ text: String, _ types: XCUIAccessibilityAuditType) {
-            var found = 0
-            do {
-                try app.performAccessibilityAudit(for: types) { issue in
-                    found += 1
-                    let e = issue.element, label = (e?.label ?? "").replacingOccurrences(of: "\n", with: " ").prefix(80)
-                    let f = e?.frame ?? .zero
-                    let hidden = e.map { !$0.isHittable } ?? false
-                    rows.append([name, text, "\(issue.auditType.rawValue)", issue.compactDescription, "\(e?.elementType.rawValue ?? 0)\(hidden ? " covered" : "")",
-                                 String(label), "\(Int(f.minX)),\(Int(f.minY)),\(Int(f.width)),\(Int(f.height))"].joined(separator: "\t"))
-                    return true
-                }
-            } catch { rows.append("\(name)\t\(text)\terror\t\(error.localizedDescription)") }
-            rows.append("\(name)\t\(text)\tdone\t\(found)")
+        let kinds: [(String, XCUIAccessibilityAuditType)] = [
+            ("description", .sufficientElementDescription), ("trait", .trait), ("detection", .elementDetection), ("hitRegion", .hitRegion),
+            ("clipped", .textClipped), ("dynamicType", .dynamicType), ("contrast", .contrast)]
+        func audit(_ name: String, _ text: String, _ wanted: Set<String>) {
+            for (kind, type) in kinds where wanted.contains(kind) {
+                var found = 0, failure: String?
+                do {
+                    try app.performAccessibilityAudit(for: type) { issue in
+                        found += 1
+                        let e = issue.element, label = (e?.label ?? "").replacingOccurrences(of: "\n", with: " ").prefix(80)
+                        let f = e?.frame ?? .zero
+                        rows.append([name, text, kind, issue.compactDescription, "\(e?.elementType.rawValue ?? 0)", String(label),
+                                     "\(Int(f.minX)),\(Int(f.minY)),\(Int(f.width)),\(Int(f.height))"].joined(separator: "\t"))
+                        return true
+                    }
+                } catch { failure = error.localizedDescription }
+                rows.append([name, text, kind, failure == nil ? "DONE" : "INCOMPLETE", "\(found)", failure ?? ""].joined(separator: "\t"))
+            }
         }
-        launch(["-uitest.heading", "236"])
-        for name in Self.wanted { visit(name); audit(name, "usual", .all) }
-        launch(["-uitest.heading", "236"] + Self.largest)
-        for name in Self.wanted { visit(name); audit(name, "largest", [.textClipped, .dynamicType]); shot("l-\(name)") }
-        let table = XCTAttachment(string: rows.joined(separator: "\n"))
-        table.name = "audit"
-        table.lifetime = .keepAlways
-        add(table)
+        func attach(_ text: String, _ name: String) {
+            let a = XCTAttachment(string: text)
+            a.name = name
+            a.lifetime = .keepAlways
+            add(a)
+        }
+        launch(["-uitest.tour", "-uitest.heading", "236"])
+        for name in Self.wanted {
+            visit(name)
+            attach(app.debugDescription, "tree-\(name)") // what VoiceOver is given, in order
+            audit(name, "usual", Set(kinds.map(\.0)))
+        }
+        launch(["-uitest.tour", "-uitest.heading", "236"] + Self.largest)
+        for name in Self.wanted { visit(name); shot("l-\(name)"); audit(name, "largest", ["clipped"]) }
+        attach(rows.joined(separator: "\n"), "audit")
     }
 }

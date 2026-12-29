@@ -25,6 +25,7 @@ struct QiblaView: View {
                 MessageStateView(systemImage: "location.slash", title: "home.noLocation.title", message: "home.noLocation.body")
             }
         }
+        .environment(\.colorScheme, .dark) // always a night sky, so the colours for dark
         .background(QiblaBackground())
         .navigationTitle("qibla.title")
         .trackScreen("qibla")

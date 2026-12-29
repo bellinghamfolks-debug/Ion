@@ -29,6 +29,18 @@ enum LegalDocument: String, Identifiable {
 
     static var effective: String { library?.effective ?? "" }
 
+    /// "28 December 2026", in the document's own language.
+    static func effectiveText(arabic: Bool) -> String {
+        let read = DateFormatter()
+        read.locale = Locale(identifier: "en_US_POSIX") // l10n-ignore (date format)
+        read.dateFormat = "yyyy-MM-dd" // l10n-ignore (date format)
+        guard let date = read.date(from: effective) else { return effective }
+        let write = DateFormatter()
+        write.locale = Locale(identifier: arabic ? "ar_SA@calendar=gregorian;numbers=arab" : "en_GB") // l10n-ignore (locale names)
+        write.dateStyle = .long
+        return write.string(from: date)
+    }
+
     var titleKey: LocalizedStringKey { self == .privacy ? "legal.privacy.title" : "legal.terms.title" }
 
     func text(arabic: Bool) -> Text? {
@@ -80,7 +92,7 @@ struct LegalDocumentView: View {
         VStack(alignment: .leading, spacing: 8) {
             Text(document.titleKey).font(Theme.display(32)).foregroundStyle(MihrabPalette.textPrimary)
                 .accessibilityAddTraits(.isHeader)
-            Text(L10n.t("legal.effective", LegalDocument.effective)).font(.subheadline).foregroundStyle(MihrabPalette.textSecondary)
+            Text(L10n.t("legal.effective", LegalDocument.effectiveText(arabic: arabic))).font(.subheadline).foregroundStyle(MihrabPalette.textSecondary)
             if !arabic && L10n.languageCode != "en" {
                 Text("legal.englishNotice").font(.subheadline).foregroundStyle(MihrabPalette.textSecondary)
             }

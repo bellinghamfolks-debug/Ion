@@ -29,9 +29,13 @@ struct MihrabApp: App {
     /// Kufi titles, white over the tiled frieze that every screen has behind its navigation bar.
     private static func configureAppearance() {
         let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.96, green: 0.97, blue: 0.95, alpha: 1) : UIColor(red: 0.07, green: 0.13, blue: 0.18, alpha: 1) }
-        let nav = UINavigationBar.appearance()
+        let nav = UINavigationBarAppearance()
+        nav.configureWithTransparentBackground()
         nav.largeTitleTextAttributes = [.font: FontRegistry.kufi(.largeTitle, size: 38, weight: .bold), .foregroundColor: ink]
         nav.titleTextAttributes = [.font: FontRegistry.kufi(.headline, size: 20, weight: .semibold), .foregroundColor: ink]
+        UINavigationBar.appearance().standardAppearance = nav
+        UINavigationBar.appearance().compactAppearance = nav
+        UINavigationBar.appearance().scrollEdgeAppearance = nav
         let tab = UITabBarAppearance()
         tab.configureWithDefaultBackground()
         tab.backgroundColor = UIColor { $0.userInterfaceStyle == .dark ? UIColor(red: 0.05, green: 0.11, blue: 0.14, alpha: 0.94) : UIColor(red: 0.976, green: 0.98, blue: 0.965, alpha: 0.94) }
@@ -56,6 +60,7 @@ struct MihrabApp: App {
                     await model.start()
                     #if DEBUG
                     router.openForTesting()
+                    await router.followTour()
                     #endif
                 }
                 .onOpenURL { router.open(url: $0) }

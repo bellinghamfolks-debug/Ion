@@ -84,8 +84,8 @@ struct RitualCounterView: View {
                 .tint(MihrabPalette.goldLight)
 
                 if let problem = listener.problem { ListeningProblemView(problem: problem) }
-                if listener.isListening { Text("hajj.voiceHint").font(.footnote).opacity(0.8) }
-                else { ListeningPrivacyNote(language: L10n.speechLanguage).opacity(0.8) }
+                if listener.isListening { Text("hajj.voiceHint").font(.footnote) }
+                else { ListeningPrivacyNote(language: L10n.speechLanguage) }
 
                 VStack(alignment: .leading, spacing: 12) {
                     ForEach(kind == .tawaf ? ["h-117-1", "h-118-1"] : ["h-119-1"], id: \.self) { id in
@@ -100,6 +100,7 @@ struct RitualCounterView: View {
             .padding()
         }
         .foregroundStyle(MihrabPalette.ivory)
+        .environment(\.colorScheme, .dark) // always a night sky, so the colours for dark
         .background(QiblaBackground())
         .navigationTitle(kind == .tawaf ? "hajj.tawaf" : "hajj.sai")
         .navigationBarTitleDisplayMode(.inline)
@@ -154,6 +155,8 @@ struct RitualCounterView: View {
 
 /// Seven stars around the Ka'bah; they fill with gold counter-clockwise, the way tawaf turns.
 private struct TawafDial: View {
+    @ScaledMetric(relativeTo: .footnote) private var scale: CGFloat = 1
+    private var grow: CGFloat { min(scale, 1.5) }
     let completed: Int
 
     var body: some View {
@@ -172,8 +175,8 @@ private struct TawafDial: View {
                     StarPolygon(points: 8, innerRatio: 0.78)
                         .fill(i < completed ? AnyShapeStyle(MihrabPalette.goldLeaf) : AnyShapeStyle(MihrabPalette.night))
                         .overlay(StarPolygon(points: 8, innerRatio: 0.78).stroke(MihrabPalette.goldLight.opacity(0.8), lineWidth: 1.2))
-                        .frame(width: 38, height: 38)
-                        .overlay(Text(verbatim: "\(i + 1)").font(.system(size: 14, weight: .bold, design: .serif))
+                        .frame(width: 38 * grow, height: 38 * grow)
+                        .overlay(Text(verbatim: TimeText.number(i + 1, settings: SharedStore.shared.settings)).font(.system(size: 15 * grow, weight: .bold, design: .serif))
                             .foregroundStyle(i < completed ? MihrabPalette.ink : MihrabPalette.ivory))
                         .offset(x: cos(a) * r, y: sin(a) * r)
                 }

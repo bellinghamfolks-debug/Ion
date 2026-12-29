@@ -103,7 +103,7 @@ private struct KidsHeader: View {
             VStack(spacing: 6) {
                 HStack(spacing: 10) {
                     StarPolygon(points: 5, innerRatio: 0.45).fill(MihrabPalette.goldLeaf).frame(width: 40, height: 40)
-                    Text(verbatim: "\(stars)").font(.system(size: 44, weight: .bold, design: .rounded)).foregroundStyle(.white)
+                    Text(verbatim: TimeText.number(stars, settings: SharedStore.shared.settings)).font(Theme.display(44, weight: .bold)).foregroundStyle(.white)
                 }
                 Text("kids.stars").font(.headline).foregroundStyle(.white)
             }

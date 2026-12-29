@@ -243,6 +243,7 @@ struct PrayerRow: View {
 
 struct MonthlyTimesView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var year = Calendar.current.component(.year, from: Date())
     @State private var month = Calendar.current.component(.month, from: Date())
     @State private var useHijri = false
@@ -284,7 +285,12 @@ struct MonthlyTimesView: View {
                                                 zone: model.timeZone, settings: model.settings, style: .medium)
                          + " • " + TimeText.hijri(model.settings.hijriCalendar.hijriDate(for: t.date), settings: model.settings))
                         .font(.subheadline.weight(.semibold))
-                    HStack {
+                    if typeSize.isAccessibilitySize {
+                        ForEach(Prayer.allCases) { p in
+                            LabeledContent(p.localizedName, value: TimeText.time(t.time(for: p), zone: model.timeZone, settings: model.settings))
+                        }
+                    } else {
+                      HStack {
                         ForEach(Prayer.allCases) { p in
                             VStack {
                                 Text(p.localizedName).font(.caption2).foregroundStyle(MihrabPalette.textSecondary)
@@ -293,6 +299,7 @@ struct MonthlyTimesView: View {
                             }
                             .frame(maxWidth: .infinity)
                         }
+                      }
                     }
                 }
                 .accessibilityElement(children: .combine)

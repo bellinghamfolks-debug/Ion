@@ -224,7 +224,7 @@ struct AdhanSection: View {
     var body: some View {
         PageSection {
             Toggle(isOn: Binding(get: { adhanOn }, set: setAdhan)) {
-                Label("adhan.play", systemImage: "speaker.wave.3")
+                RowLabel("adhan.play", "speaker.wave.3")
             }
             if adhanOn {
                 Picker("adhan.voice", tile: "speaker.wave.3", selection: Binding(get: { currentVoice }, set: setVoice)) {

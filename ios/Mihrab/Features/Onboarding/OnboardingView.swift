@@ -257,8 +257,8 @@ struct LocationPickerView: View {
                     }
                 }
                 PageSection("location.coordinates") {
-                    TextField("location.latitude", text: $lat).keyboardType(.numbersAndPunctuation)
-                    TextField("location.longitude", text: $lon).keyboardType(.numbersAndPunctuation)
+                    TextField("location.latitude", text: $lat).accessibilityLabel(Text("location.latitude")).keyboardType(.numbersAndPunctuation)
+                    TextField("location.longitude", text: $lon).accessibilityLabel(Text("location.longitude")).keyboardType(.numbersAndPunctuation)
                     Button("location.useCoordinates") {
                         guard let la = Double(lat), let lo = Double(lon),
                               Coordinates(latitude: la, longitude: lo).isValid else { return }

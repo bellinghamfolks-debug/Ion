@@ -505,7 +505,7 @@ struct CustomDhikrSheet: View {
     var body: some View {
         NavigationStack {
             List {
-                TextField("misbaha.customText", text: $text, axis: .vertical).lineLimit(2...4)
+                TextField("misbaha.customText", text: $text, axis: .vertical).accessibilityLabel(Text("misbaha.customText")).lineLimit(2...4)
                 Stepper(value: $target, in: 1...10_000, step: target < 100 ? 1 : 10) { Text(L10n.t("misbaha.recommended", target)) }
             }
             .navigationTitle("misbaha.addCustom")

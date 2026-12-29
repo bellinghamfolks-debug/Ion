@@ -17,7 +17,7 @@ struct MeaningSearchView: View {
     var body: some View {
         List {
             PageSection {
-                TextField("meaning.prompt", text: $query, axis: .vertical)
+                TextField("meaning.prompt", text: $query, axis: .vertical).accessibilityLabel(Text("meaning.prompt"))
                     .focused($focused).submitLabel(.search).lineLimit(1...3)
                     .onChange(of: query) { _, v in if v.contains("\n") { query = v.replacingOccurrences(of: "\n", with: " "); search() } }
                 Button { search() } label: { Label("meaning.search", systemImage: "sparkle.magnifyingglass") }
@@ -109,7 +109,7 @@ struct AskAyahView: View {
                 }
             }
             PageSection {
-                TextField("ask.prompt", text: $question, axis: .vertical).focused($focused).lineLimit(1...5)
+                TextField("ask.prompt", text: $question, axis: .vertical).accessibilityLabel(Text("ask.prompt")).focused($focused).lineLimit(1...5)
                 Button { ask() } label: { Label("ask.send", systemImage: "arrow.up.circle.fill") }
                     .disabled(loading || question.trimmingCharacters(in: .whitespaces).count < 3)
                 if answer == nil, !loading {

@@ -49,7 +49,7 @@ struct DiagnosticsView: View {
             }
 
             PageSection {
-                TextField("diag.notePlaceholder", text: $note, axis: .vertical).lineLimit(3...6)
+                TextField("diag.notePlaceholder", text: $note, axis: .vertical).accessibilityLabel(Text("diag.notePlaceholder")).lineLimit(3...6)
             } header: { Text("diag.noteTitle") } footer: { Text("diag.noteFooter") }
 
             PageSection {

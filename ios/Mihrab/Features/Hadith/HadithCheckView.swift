@@ -17,7 +17,7 @@ struct HadithCheckView: View {
     var body: some View {
         List {
             PageSection {
-                TextField("hadithCheck.prompt", text: $text, axis: .vertical).lineLimit(3...10).focused($focused)
+                TextField("hadithCheck.prompt", text: $text, axis: .vertical).accessibilityLabel(Text("hadithCheck.prompt")).lineLimit(3...10).focused($focused)
                 PasteButton(payloadType: String.self) { items in
                     let pasted = items.first ?? ""
                     Task { @MainActor in text = String(pasted.prefix(3000)); check() }

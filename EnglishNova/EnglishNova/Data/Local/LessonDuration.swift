@@ -50,7 +50,7 @@ enum LessonDuration {
         // Scripts/lesson_duration.py.
         if lesson.vocabulary.count >= 3 {
             let translations = Double(ExerciseSynthesizer.guidedTranslations(forLessonID: lesson.id))
-            let added: Double = 32 + 8 + 16 + 38 + 4 * 24 + 14
+            let added: Double = 204  // 32 + 8 + 16 + 38 + 4 × 24 + 14
             total += added + translations * 20
             graded += 9 + translations
         }

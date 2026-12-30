@@ -117,9 +117,12 @@ struct UsageGuideView: View {
                 .init(icon: "rectangle.stack.fill", title: LE("مراجعة", "Review")),
                 .init(icon: "play.fill", title: LE("درس", "Lesson")),
                 .init(icon: "arrow.uturn.backward", title: LE("أخطاؤك", "Mistakes")),
+                .init(icon: "scope", title: LE("تركيز اليوم", "Today's focus")),
                 .init(icon: "waveform.and.mic", title: LE("تحدّث", "Speak"))
             ],
             points: [
+                LE("«تركيز اليوم» خطوة تتغير كل يوم: يختارها التطبيق من أضعف مهاراتك في نتائجك الأخيرة، أو من كلمات توشك أن تنساها.",
+                   "Today's focus is a step that changes daily: the app picks it from your weakest recent skill, or from words you are about to forget."),
                 LE("زر «ابدأ الجلسة» يفتح الخطوة التالية مباشرة. الخطوة المنتهية تبقى ظاهرة بعلامة صح.",
                    "The Start session button opens the next step. Finished steps stay visible with a check mark."),
                 LE("تتغير الجلسة يوميًا بحسب ما حان وقت مراجعته وما أخطأت فيه. في الأيام الخفيفة تكون أقصر.",
@@ -145,8 +148,8 @@ struct UsageGuideView: View {
                    "Path shows each unit as a trail: done, then Start here, then not started. Every lesson stays open."),
                 LE("يظهر أعلى الدرس «السؤال 3 من 20». بعد آخر سؤال تعود الأسئلة التي أخطأت فيها في «جولة التصحيح»، وهي لا تغيّر درجتك.",
                    "The top of a lesson shows Question 3 of 20. After the last one, items you missed return in a correction round that doesn't change your score."),
-                LE("في كل درس تمارين جديدة من كلماته: التوصيل (اختر معنى كل كلمة من قائمة)، وصح أو خطأ، واستمع واكتب، والإملاء.",
-                   "Each lesson adds exercises from its own words: matching (pick each word's meaning from a menu), true or false, listen and type, and dictation."),
+                LE("في كل درس تمارين من كلماته: التوصيل، وصح أو خطأ، واستمع واكتب، والإملاء، وفهم جملة كاملة بالسمع، والترجمة إلى الإنجليزية، وأربعة تمارين تتكلم فيها.",
+                   "Each lesson adds exercises from its own words: matching, true or false, listen and type, dictation, understanding a full sentence by ear, translating into English, and four where you speak."),
                 LE("درجة الدرس ليست نسبة الصحيح فقط؛ نوع المهمة ومستوى CEFR يؤثران في وزنها. الملخص يعرض كلمات الدرس وما صحّحته.",
                    "The lesson score isn't just percent correct; task type and CEFR level affect the weighting. The summary lists the lesson's words and what you fixed.")
             ]
@@ -185,8 +188,8 @@ struct UsageGuideView: View {
                    "In voice conversation, turn on Hands-free: the app listens after your partner speaks, stops when you go quiet, then replies and continues."),
                 LE("من «الإعدادات ثم الأصوات الطبيعية» اختر صوتًا أوضح. نزّل الأصوات «المحسّنة» مجانًا من إعدادات iOS: تسهيلات الاستخدام ثم المحتوى المنطوق ثم الأصوات.",
                    "In Settings › Natural voices, choose a clearer voice. Download Enhanced voices for free in iOS Settings › Accessibility › Spoken Content › Voices."),
-                LE("تقييم النطق تعليمي وتقريبي يعتمد على النص الذي تعرّف إليه النظام، وليس قياسًا مخبريًا للأصوات.",
-                   "Pronunciation scoring is educational and approximate, based on recognized text, not a laboratory measurement.")
+                LE("درجة «مدرّب النطق» تقريبية وتعتمد على النص الذي تعرّف إليه جهازك. للتقييم صوتًا صوتًا استخدم «أصوات يصعب نطقها».",
+                   "The pronunciation coach's score is approximate and based on what your device recognised. For sound-by-sound assessment use Hard sounds.")
             ]
         ),
         .init(
@@ -245,12 +248,12 @@ struct UsageGuideView: View {
                 .init(icon: "moon.stars.fill", title: LE("يتجدد ليلًا", "Renews nightly"))
             ],
             points: [
-                LE("ميزات الذكاء الاصطناعي (المدرّس المباشر، المدرّب، الكتابة، الشرح، القصص، حلقة اليوم) تحتاج تسجيل الدخول والإنترنت.",
-                   "AI features (live tutor, coach, writing, explanations, stories, daily episode) need sign-in and an internet connection."),
+                LE("ميزات الذكاء الاصطناعي (المدرّس المباشر، المدرّب، الكتابة، الشرح، القصص، حلقة اليوم، تقييم النطق من صوتك، تحويل النصوص إلى دروس) تحتاج تسجيل الدخول والإنترنت.",
+                   "AI features (live tutor, coach, writing, explanations, stories, daily episode, voice assessment, turning texts into lessons) need sign-in and an internet connection."),
                 LE("لكل متعلّم رصيد يومي يظهر أعلى تبويب «التدريب»، ويتجدد عند منتصف الليل بتوقيت الرياض. الإجابات المحفوظة مسبقًا والطلبات الفاشلة لا تُحسب.",
                    "Each learner has a daily allowance shown at the top of Practice; it renews at midnight Riyadh time. Cached answers and failed requests don't count."),
-                LE("الدروس والمراجعة ومدرّب النطق والاختبار التجريبي تعمل دون إنترنت ولا تستهلك الرصيد.",
-                   "Lessons, review, the pronunciation coach and the mock test work offline and don't use the allowance."),
+                LE("الدروس والمراجعة ومدرّب النطق والاختبار التجريبي والمسارات تعمل دون إنترنت ولا تستهلك الرصيد. المكتبة تحتاج الإنترنت أول مرة لتنزيل الصوت، ولا تستهلك الرصيد.",
+                   "Lessons, review, the pronunciation coach, the mock test and the tracks work offline and don't use the allowance. The library needs the internet once to fetch a voice, and doesn't use the allowance."),
                 LE("للمكالمة المباشرة رصيد يومي من الدقائق، وتنتهي المكالمة الواحدة بعد مدة محددة.",
                    "Live calls have a daily allowance of minutes, and each call ends after a set time.")
             ]
@@ -265,12 +268,18 @@ struct UsageGuideView: View {
                 .init(icon: "doc.text.fill", title: LE("الملخّص", "Summary"))
             ],
             points: [
-                LE("من تبويب «المدرّس» اختر «اتصل بمدرّسك الآن». يسمعك المدرّس ويرد بصوت طبيعي، ويعرف مستواك وتقدّمك ودروسك.",
-                   "In the Tutor tab choose Call your tutor now. The tutor hears you, answers in a natural voice and knows your level, progress and lessons."),
+                LE("من تبويب «المدرّس» اختر «اتصل بمدرّسك الآن». يسمعك ويرد بصوت طبيعي، ويعرف مستواك ودروسك والكلمات التي تتعثر فيها.",
+                   "In the Tutor tab choose Call your tutor now. The tutor hears you, answers in a natural voice and knows your level, lessons and the words you struggle with."),
+                LE("اختر المدرّس الذي يناسبك: لكل واحد شخصيته ولهجته: أمريكية أو بريطانية أو أسترالية.",
+                   "Choose the teacher who suits you: each has a character and an accent: American, British or Australian."),
+                LE("اختر نوع المكالمة: حصة كاملة لها هدف وشرح وتدريب، أو حديث حر، أو تمثيل موقف مثل حجز فندق، أو نقاش يخالفك فيه المدرّس لتدافع عن رأيك.",
+                   "Choose the kind of call: a full class with a goal, explanation and practice, a free chat, a role-play such as booking a hotel, or a debate where the tutor disagrees so you defend your view."),
+                LE("اختر متى يصحح لك: فورًا، أو في آخر المكالمة حتى لا يقاطعك.",
+                   "Choose when you are corrected: at once, or at the end so you aren't interrupted."),
                 LE("زر «كتم» يوقف الميكروفون مؤقتًا، والنقر المزدوج بإصبعين يكتم أو يلغي الكتم. يمكنك أيضًا كتابة رسالة أثناء المكالمة.",
                    "Mute pauses the microphone, and a two-finger double-tap mutes or unmutes. You can also type a message during the call."),
-                LE("بعد المكالمة يظهر ملخّص بما تعلّمته وأخطائك. يتذكّر المدرّس مكالماتك السابقة إن سمحت بذلك من «الإعدادات ثم الخصوصية».",
-                   "After the call you get a summary of what you learned and your mistakes. The tutor remembers past calls if you allow it in Settings › Privacy.")
+                LE("بعد المكالمة تقرير بما أحسنت فيه وما أخطأت، ومنه تمارين جاهزة وكلمات تضيفها إلى مراجعتك. يتذكّر المدرّس مكالماتك إن سمحت بذلك من «الإعدادات ثم الخصوصية».",
+                   "After the call you get a report of what went well and what didn't, with exercises made from it and words to add to your review. The tutor remembers past calls if you allow it in Settings › Privacy.")
             ]
         ),
         .init(
@@ -309,6 +318,126 @@ struct UsageGuideView: View {
             ]
         ),
         .init(
+            title: LE("مكتبة الاستماع", "Listening library"),
+            icon: "books.vertical.fill",
+            tint: AppTheme.accentTeal,
+            steps: [
+                .init(icon: "headphones", title: LE("استمع", "Listen")),
+                .init(icon: "hand.tap.fill", title: LE("احفظ كلمة", "Save a word")),
+                .init(icon: "questionmark.circle", title: LE("أسئلة", "Questions"))
+            ],
+            points: [
+                LE("تجدها في «اليوم» وفي «التدريب»: بودكاست لكل مستوى، وكتب مسموعة، ومسلسل صوتي من مواسم، وأخبار اليوم مكتوبة بمستواك.",
+                   "Find it in Today and in Practice: podcasts for every level, audiobooks, an audio drama in seasons, and today's news written at your level."),
+                LE("أثناء الاستماع انقر أي جملة لترى كلماتها، وانقر أي كلمة لتعرف معناها وتضيفها إلى مراجعتك.",
+                   "While listening, tap a sentence to see its words, and tap any word to get its meaning and add it to your review."),
+                LE("يمكنك إضافة ضجيج غرفة أو شارع أو ناس يتكلمون، لتتعوّد على فهم الإنجليزية كما تُسمع في الواقع.",
+                   "You can add the noise of a room, a street or people talking, to get used to English as it is heard in real life."),
+                LE("«حوّل أي نص إلى درس»: ألصق مقالًا أو اختر ملف نص أو PDF، فيصير درسًا مسموعًا بمستواك مع كلمات وأسئلة.",
+                   "Turn any text into a lesson: paste an article or choose a text or PDF file, and it becomes a spoken lesson at your level with words and questions.")
+            ]
+        ),
+        .init(
+            title: LE("تعلّم والهاتف مقفل", "Learn with the phone locked"),
+            icon: "lock.fill",
+            tint: AppTheme.brand,
+            steps: [
+                .init(icon: "headphones", title: LE("شغّل", "Play")),
+                .init(icon: "lock.fill", title: LE("اقفل", "Lock")),
+                .init(icon: "mic.fill", title: LE("أجب", "Answer"))
+            ],
+            points: [
+                LE("«دروس صوتية» في «التدريب»: تسمع المعنى، ثم لك لحظة لتتذكر الكلمة قبل أن تسمعها. تستمر والهاتف مقفل.",
+                   "Audio lessons, in Practice: you hear the meaning and get a moment to recall the word before it is said. They continue with the phone locked."),
+                LE("زر السماعة: ضغطة توقف أو تكمل، وضغطتان للجملة التالية، وثلاث لإعادة الجملة. إعادتها مرة ثانية تقرؤها ببطء.",
+                   "Earphone button: one press pauses or resumes, two go to the next sentence, three repeat it. Repeating again reads it slowly."),
+                LE("«بلا لمس»: تسمع الكلمة ثم نغمة قصيرة، فتقولها، فيخبرك إن أصبت. لا تحتاج إلى الشاشة إطلاقًا. إن لم يسمعك والهاتف مقفل فاترك قفله مفتوحًا.",
+                   "Hands-free: you hear a word and a short tone, say it, and are told whether you got it. You never need the screen. If it doesn't hear you with the phone locked, leave it unlocked."),
+                LE("«وضع السيارة»: ثلاثة أزرار كبيرة فقط. ابدأ الدرس قبل أن تتحرك.",
+                   "Car mode: just three large buttons. Start the lesson before you drive."),
+                LE("«مستوى كامل دون إنترنت» في «أنا»: ينزّل أصوات الدروس والحلقات لمستوى كامل.",
+                   "A full level offline, in Me: downloads the voices of a whole level's lessons and episodes.")
+            ]
+        ),
+        .init(
+            title: LE("النطق والطلاقة", "Pronunciation and fluency"),
+            icon: "mouth.fill",
+            tint: AppTheme.streak,
+            steps: [
+                .init(icon: "ear", title: LE("ميّز", "Tell apart")),
+                .init(icon: "mic.fill", title: LE("سجّل", "Record")),
+                .init(icon: "list.bullet", title: LE("صوتًا صوتًا", "Sound by sound"))
+            ],
+            points: [
+                LE("«أصوات يصعب نطقها»: شرح لوضع اللسان والشفتين تحسه بيدك ونفَسك، ثم كلمتان متشابهتان تميّز بينهما، ثم تسجيل.",
+                   "Hard sounds: how to place your tongue and lips, felt with your hand and breath, then two similar words to tell apart, then a recording."),
+                LE("تقييم التسجيل يستمع إلى صوتك نفسه، لا إلى النص، ويخبرك أي صوت في أي كلمة يحتاج إلى تعديل وكيف. وهو تقدير تعليمي.",
+                   "The assessment listens to your voice itself, not to a transcript, and says which sound in which word to change and how. It is an educational estimate."),
+                LE("«النبر والنغمة والكلام السريع»: لماذا تُسمع gonna بدل going to، وأي كلمة تُقال أقوى.",
+                   "Stress, tune and fast speech: why going to sounds like gonna, and which word is said more strongly."),
+                LE("«دقيقة بلا توقف» تقيس سرعتك وصمتك من التسجيل، و«صوتي كل شهر» يحفظ على جهازك تسجيلًا للنص نفسه لتسمع الفرق.",
+                   "One minute non-stop measures your speed and pauses from the recording, and My voice each month keeps a recording of the same text on your device so you hear the difference.")
+            ]
+        ),
+        .init(
+            title: LE("مسارات إضافية", "More tracks"),
+            icon: "signpost.right.and.left.fill",
+            tint: AppTheme.brandSecondary,
+            steps: [
+                .init(icon: "textformat.abc", title: LE("الأساس", "Basics")),
+                .init(icon: "quote.bubble", title: LE("تعابير", "Expressions")),
+                .init(icon: "doc.text.magnifyingglass", title: LE("STEP", "STEP"))
+            ],
+            points: [
+                LE("في «التدريب ثم مسارات إضافية»: القراءة من الصفر، وآلاف الكلمات الشائعة داخل عبارات جاهزة، والأفعال المركبة والتعابير، والقواعد بالمقارنة مع العربية.",
+                   "In Practice › More tracks: reading from zero, thousands of common words inside ready phrases, phrasal verbs and idioms, and grammar compared with Arabic."),
+                LE("مسارات مهنية: الأعمال والصحة والتقنية والسفر. كل درس فيه حوار وعبارات وتمثيل موقف مع المدرّس.",
+                   "Career tracks: business, health care, technology and travel. Each lesson has a dialogue, phrases and a role-play with the tutor."),
+                LE("نماذج STEP كاملة للتدريب كتبناها نحن على شكل الاختبار، وليست أسئلة من اختبارات سابقة.",
+                   "Full STEP practice forms, written by us in the test's format; they are not questions from past tests."),
+                LE("«الإنجليزية ببرايل» يشرح الاختصارات في برايل الإنجليزي الموحد نقطة نقطة.",
+                   "English in braille explains Unified English Braille contractions dot by dot."),
+                LE("في «المسار»: بعد كل وحدة اختبار إتقان بأسئلة جديدة تعيده بعد مدة لتتأكد أنك لم تنسَ، وفي نهاية المستوى مشروع: مكالمة وقصة وكتابة.",
+                   "In Path: each unit ends with a mastery test with new questions, retaken later to be sure you still know it; each level ends with a project: a call, a story and writing.")
+            ]
+        ),
+        .init(
+            title: LE("سيري والأداة والساعة", "Siri, widget and watch"),
+            icon: "square.grid.2x2.fill",
+            tint: AppTheme.success,
+            steps: [
+                .init(icon: "mic.circle", title: LE("سيري", "Siri")),
+                .init(icon: "square.grid.2x2.fill", title: LE("الأداة", "Widget")),
+                .init(icon: "applewatch", title: LE("الساعة", "Watch"))
+            ],
+            points: [
+                LE("قل لسيري: «ابدأ مراجعتي في EnglishNova»، أو «اتصل بمدرّسي»، أو «شغّل درسًا صوتيًا»، أو «كلمة اليوم».",
+                   "Tell Siri “Start my review in EnglishNova”, “Call my teacher”, “Play an audio lesson” or “Word of the day”."),
+                LE("أداة «كلمة اليوم» للشاشة الرئيسية وشاشة القفل تعرض كلمة جديدة كل يوم وعدد مراجعاتك المستحقة.",
+                   "The Word of the day widget, for the Home and Lock Screen, shows a new word each day and how many reviews are due."),
+                LE("تطبيق الساعة مستقل ويُثبَّت وحده: كلمة اليوم، وجولة سريعة من عشر كلمات.",
+                   "The watch app is separate and installed on its own: the word of the day and a quick round of ten words.")
+            ]
+        ),
+        .init(
+            title: LE("مع الأصدقاء، وأين أنت بصدق", "With friends, and where you really are"),
+            icon: "person.3.fill",
+            tint: AppTheme.gold,
+            steps: [
+                .init(icon: "person.3.fill", title: LE("مجموعة", "Group")),
+                .init(icon: "scope", title: LE("الصدق", "Honest board")),
+                .init(icon: "rosette", title: LE("شهادة", "Certificate"))
+            ],
+            points: [
+                LE("«مجموعات الأصدقاء» في «أنا»: أنشئ مجموعة وأرسل رمزها، ولكم هدف أسبوعي مشترك تجمعون نقاطه معًا.",
+                   "Friend groups, in Me: create a group and share its code; you have one weekly goal you reach together."),
+                LE("«أين أنا بصدق؟» يعرض الكلمات التي أتقنتها حقًا، والتي توشك أن تنساها، وموعد إنهاء مستواك بسرعتك الحالية. إن لم تكفِ البيانات يقول ذلك.",
+                   "Where am I, honestly? shows the words you have truly mastered, those you are about to forget, and when you will finish your level at your current pace. If there isn't enough data, it says so."),
+                LE("«شهاداتي»: شهادة إتمام لكل مستوى تنهي معظم دروسه، برمز يتحقق منه أي شخص. ليست شهادة رسمية معتمدة.",
+                   "My certificates: a completion certificate for each level once you finish nearly all its lessons, with a code anyone can check. It is not an official qualification.")
+            ]
+        ),
+        .init(
             title: LE("VoiceOver واختصارات الوصول", "VoiceOver and access shortcuts"),
             icon: "accessibility",
             tint: AppTheme.success,
@@ -322,8 +451,14 @@ struct UsageGuideView: View {
                    "A two-finger double-tap (Magic Tap) replays the question audio in lessons and starts or stops recording in the pronunciation coach."),
                 LE("إيماءة الرجوع (حرف Z بإصبعين) تسأل قبل الخروج من الدرس أو الاختبار حتى لا تضيع إجاباتك.",
                    "The escape gesture (two-finger Z) asks before leaving a lesson or test so your answers aren't lost."),
-                LE("يقرأ VoiceOver نتيجة كل إجابة تلقائيًا، ويعلن الوقت المتبقي في الاختبار عند 10 و5 ودقيقة واحدة. تنقّل بين العناوين بالدوّار.",
-                   "VoiceOver reads each answer's result automatically and announces time left in a test at 10, 5 and 1 minutes. Use the rotor to move between headings.")
+                LE("يقرأ VoiceOver نتيجة كل إجابة تلقائيًا، ويعلن الوقت المتبقي في الاختبار عند 10 و5 ودقيقة واحدة.",
+                   "VoiceOver reads each answer's result automatically and announces time left in a test at 10, 5 and 1 minutes."),
+                LE("الدوّار: إضافة إلى العناوين، تجد فيه الأسئلة في الاختبارات القصيرة، وما يحتاج إلى تصحيح في تقييم النطق.",
+                   "Rotor: besides headings, it has the questions in quizzes and the points to correct in a pronunciation assessment."),
+                LE("النص الإنجليزي داخل العربي يُقرأ بصوت إنجليزي، ويصل إلى سطر برايل بلغته الصحيحة.",
+                   "English inside Arabic is read with an English voice and reaches a braille display in its own language."),
+                LE("لكل حدث نغمة واهتزاز مختلفان: الإجابة الصحيحة، والخاطئة، وبدء التسجيل وانتهاؤه، وإنهاء الدرس.",
+                   "Each event has its own sound and vibration: right, wrong, recording started and stopped, lesson finished.")
             ]
         ),
         .init(

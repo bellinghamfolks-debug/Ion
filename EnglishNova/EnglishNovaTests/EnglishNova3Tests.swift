@@ -19,19 +19,34 @@ final class EnglishNova3Tests: XCTestCase {
         let podcasts = await store.podcasts(), books = await store.books(), seasons = await store.seasons(), careers = await store.careers()
         let foundation = await store.foundation(), contrast = await store.contrast(), step = await store.stepForms()
         let extra = await store.extraWords(), sounds = await store.sounds(), stress = await store.stress(), fast = await store.fastSpeech(), phrases = await store.phrases()
-        for (name, count) in [("podcasts", podcasts.count), ("books", books.count), ("seasons", seasons.count), ("careers", careers.count),
-                              ("foundation", foundation.count), ("contrast", contrast.count), ("step", step.count), ("words", extra.count),
-                              ("sounds", sounds.count), ("stress", stress.count), ("fast", fast.count), ("phrases", phrases.count)] {
-            XCTAssertGreaterThan(count, 0, name)
-        }
-        let pieces = podcasts + careers + (books + seasons).flatMap(\.parts)
+        let counts: [String: Int] = [
+            "podcasts": podcasts.count,
+            "books": books.count,
+            "seasons": seasons.count,
+            "careers": careers.count,
+            "foundation": foundation.count,
+            "contrast": contrast.count,
+            "step": step.count,
+            "words": extra.count,
+            "sounds": sounds.count,
+            "stress": stress.count,
+            "fast": fast.count,
+            "phrases": phrases.count,
+        ]
+        for (name, count) in counts { XCTAssertGreaterThan(count, 0, name) }
+        var pieces: [LibraryPiece] = podcasts
+        pieces += careers
+        for series in books { pieces += series.parts }
+        for series in seasons { pieces += series.parts }
         XCTAssertEqual(Set(pieces.map(\.id)).count, pieces.count)
-        var quizzes = pieces.flatMap(\.quiz)
+        var quizzes: [LibraryQuiz] = pieces.flatMap(\.quiz)
         quizzes += foundation.flatMap(\.quiz)
         quizzes += contrast.flatMap(\.quiz)
         for form in step {
-            quizzes += form.reading.flatMap(\.quiz) + form.listening.flatMap(\.quiz)
-            quizzes += form.structure + form.analysis
+            for passage in form.reading { quizzes += passage.quiz }
+            for recording in form.listening { quizzes += recording.quiz }
+            quizzes += form.structure
+            quizzes += form.analysis
         }
         for quiz in quizzes {
             XCTAssertTrue(quiz.choices.contains(quiz.answer), quiz.q)

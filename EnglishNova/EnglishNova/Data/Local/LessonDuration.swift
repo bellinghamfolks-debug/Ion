@@ -42,7 +42,7 @@ enum LessonDuration {
         lock.lock()
         if let cached = cache[lesson.id] { lock.unlock(); return cached }
         lock.unlock()
-        var total = lesson.exercises.reduce(0) { $0 + seconds(for: $1) }
+        var total: Double = lesson.exercises.reduce(0.0) { $0 + seconds(for: $1) }
         var graded = Double(lesson.exercises.filter { $0.type.isGraded }.count)
         // Practice items the player adds (matching, true/false, listen-and-type,
         // dictation, four spoken items, a sentence to understand and guided
@@ -50,7 +50,8 @@ enum LessonDuration {
         // Scripts/lesson_duration.py.
         if lesson.vocabulary.count >= 3 {
             let translations = Double(ExerciseSynthesizer.guidedTranslations(forLessonID: lesson.id))
-            total += 32 + 8 + 16 + 38 + 4 * 24 + 14 + translations * 20
+            let added: Double = 32 + 8 + 16 + 38 + 4 * 24 + 14
+            total += added + translations * 20
             graded += 9 + translations
         }
         // A short correction round for the items a learner usually misses.

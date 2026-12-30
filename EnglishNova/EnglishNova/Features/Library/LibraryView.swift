@@ -26,12 +26,12 @@ struct LibraryView: View {
                 }
                 if !seasons.isEmpty {
                     Section(LE("المسلسل الصوتي", "Audio drama")) {
-                        ForEach(seasons) { NavigationLink(value: $0) { seriesRow($0, icon: "theatermasks.fill") } }
+                        ForEach(seasons) { series in NavigationLink(value: series) { seriesRow(series, icon: "theatermasks.fill") } }
                     }
                 }
                 if !books.isEmpty {
                     Section(LE("كتب مسموعة", "Audiobooks")) {
-                        ForEach(books) { NavigationLink(value: $0) { seriesRow($0, icon: "book.fill") } }
+                        ForEach(books) { series in NavigationLink(value: series) { seriesRow(series, icon: "book.fill") } }
                     }
                 }
             }

@@ -106,8 +106,7 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
                 if !audio.play() { resumeLine() }
             } else {
                 let utterance = AVSpeechUtterance(string: line.text)
-                let language = line.voice.hasPrefix("uk") ? "en-GB" : (line.voice == "arabic-guide" ? "ar-SA" : "en-US")
-                utterance.voice = TextToSpeechService.preferredVoice(for: language)
+                utterance.voice = TextToSpeechService.preferredVoice(for: NaturalVoicePreferences.locale(forVoice: line.voice))
                 utterance.rate = line.style == "slow" ? 0.38 : 0.47
                 synthesizer.speak(utterance)
             }

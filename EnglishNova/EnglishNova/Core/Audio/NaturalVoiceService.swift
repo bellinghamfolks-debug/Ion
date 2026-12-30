@@ -173,6 +173,17 @@ enum NaturalVoicePreferences {
         return "\(region)-\(gender)"
     }
 
+    /// The phone's locale closest to a server voice, for when its clip can't be had.
+    static func locale(forVoice voice: String) -> String {
+        switch voice.prefix(2) {
+        case "uk", "sc": return "en-GB"
+        case "au": return "en-AU"
+        case "in": return "en-IN"
+        case "ar": return "ar-SA"
+        default: return "en-US"
+        }
+    }
+
     /// Server style for a system speech rate (slower rates ask for a slow, clear reading).
     static func style(for text: String, rate: Float) -> String {
         if rate < 0.4 { return "slow" }

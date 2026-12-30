@@ -16,7 +16,7 @@ settings:
     INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
     INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
     INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
-    INFOPLIST_KEY_NSMicrophoneUsageDescription: نستخدم الميكروفون لتحليل نطقك أثناء تمارين المحادثة.
+    INFOPLIST_KEY_NSMicrophoneUsageDescription: نستخدم الميكروفون لمكالمات المدرّس وتمارين النطق والتحدث. لا يعمل إلا عندما تبدأ أنت.
     INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: نستخدم التعرف على الكلام لتحويل نطقك إلى نص وتقديم ملاحظات تعليمية.
     INFOPLIST_KEY_NSCameraUsageDescription: نستخدم الكاميرا لتصوير نص إنجليزي تريد شرحه أو لالتقاط صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
     INFOPLIST_KEY_NSPhotoLibraryUsageDescription: نستخدم مكتبة الصور لاختيار صورة نص تريد شرحه أو صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
@@ -47,6 +47,9 @@ targets:
         type: folder
         buildPhase: resources
       - path: EnglishNova/Resources/IELTS
+        type: folder
+        buildPhase: resources
+      - path: EnglishNova/Resources/Library
         type: folder
         buildPhase: resources
       - path: EnglishNova/Localization

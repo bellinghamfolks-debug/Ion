@@ -1,0 +1,1018 @@
+{
+ "doc": {
+  "title": "Signal",
+  "titleAr": "إشارة",
+  "blurbAr": "في محطة قطبية معزولة تلتقط مشغلة اللاسلكي رسائل من بعثة أُعلن فقدانها. لكن توقيت الرسائل لا يستقيم.",
+  "chapters": [
+   {
+    "title": "Station Nine",
+    "titleAr": "المحطة التاسعة",
+    "lines": [
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Log of Ingrid Dahl, radio operator, Station Nine. It's the fourteenth of June, and the sun hasn't risen for five weeks.",
+      "ar": "سجل إنغريد دال، مشغلة اللاسلكي، المحطة التاسعة. الرابع عشر من يونيو، ولم تشرق الشمس منذ خمسة أسابيع."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "There are three of us here for the winter: Marsh, who runs the station; Oduya, our doctor; and me.",
+      "ar": "نحن ثلاثة هنا هذا الشتاء: مارش الذي يدير المحطة، وأودويا طبيبنا، وأنا."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Anything on the evening watch?",
+      "ar": "هل من جديد في مناوبة المساء؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Static, and more static. I'm beginning to hear tunes in it.",
+      "ar": "تشويش ثم مزيد من التشويش. بدأت أسمع فيه ألحانًا."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "That's how it starts. The operator before you used to argue with it.",
+      "ar": "هكذا يبدأ الأمر. كان المشغل الذي سبقك يتجادل معه."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "We make jokes like that because of the Halvorsen party, although nobody mentions them.",
+      "ar": "نمزح هكذا بسبب فريق هالفورسن، وإن كان لا يذكرهم أحد."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Four people set out across the ice on the first of March. They reported every night for twelve days, and then they stopped.",
+      "ar": "انطلق أربعة أشخاص عبر الجليد في الأول من مارس. أرسلوا تقاريرهم كل ليلة اثني عشر يومًا ثم توقفوا."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Planes searched for a month. In April, the search was called off, and the families were told.",
+      "ar": "بحثت الطائرات شهرًا. وفي أبريل أوقف البحث وأُبلغت العائلات."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "I'm turning in. Wake me if the mast freezes.",
+      "ar": "سأنام. أيقظيني إن تجمد الصاري."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "At ten to midnight, I reached over to switch off the receiver. My hand was actually on the dial.",
+      "ar": "في الثانية عشرة إلا عشر دقائق مددت يدي لأطفئ جهاز الاستقبال. كانت يدي على القرص فعلًا."
+     },
+     {
+      "speaker": "Expedition",
+      "voice": "uk-male",
+      "text": "...any station, any station. This is Halvorsen. We are at the second depot. All four well. Over.",
+      "ar": "...أي محطة، أي محطة. هنا هالفورسن. نحن في المستودع الثاني. الأربعة بخير. انتهى."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "I didn't move. I don't believe that I even breathed.",
+      "ar": "لم أتحرك. لا أظن أنني تنفست حتى."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Halvorsen, this is Station Nine. I read you. Say again your position. Over!",
+      "ar": "هالفورسن، هنا المحطة التاسعة. أسمعكم. كرروا موقعكم. انتهى!"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Nothing. Only the wind, playing on the wire.",
+      "ar": "لا شيء. الريح وحدها تعزف على السلك."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "They've been dead for three months, and they sounded as though they'd just had dinner.",
+      "ar": "هم في عداد الموتى منذ ثلاثة أشهر، وبدوا كأنهم فرغوا للتو من عشائهم."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is the sun not rising?",
+      "choices": [
+       "It is the polar winter.",
+       "A storm is blocking the sky.",
+       "The station is underground."
+      ],
+      "answer": "It is the polar winter.",
+      "why": "يونيو هو شتاء القطب الجنوبي ولم تشرق الشمس منذ خمسة أسابيع."
+     },
+     {
+      "q": "What had happened to the Halvorsen party?",
+      "choices": [
+       "They were declared lost.",
+       "They returned home in April.",
+       "They moved to another station."
+      ],
+      "answer": "They were declared lost.",
+      "why": "أوقف البحث وأُبلغت العائلات."
+     },
+     {
+      "q": "What is strange about the message?",
+      "choices": [
+       "The speakers sound calm and well.",
+       "The voices are all children's.",
+       "The language is unknown to her."
+      ],
+      "answer": "The speakers sound calm and well.",
+      "why": "بدوا كأنهم فرغوا للتو من عشائهم رغم فقدانهم."
+     }
+    ],
+    "words": [
+     {
+      "en": "risen",
+      "ar": "أشرق"
+     },
+     {
+      "en": "static",
+      "ar": "تشويش"
+     },
+     {
+      "en": "set out",
+      "ar": "انطلق"
+     },
+     {
+      "en": "called off",
+      "ar": "أُلغي"
+     },
+     {
+      "en": "receiver",
+      "ar": "جهاز استقبال"
+     }
+    ]
+   },
+   {
+    "title": "All Four Well",
+    "titleAr": "الأربعة بخير",
+    "lines": [
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "You were tired. You'd been listening to nothing for eight hours.",
+      "ar": "كنتِ متعبة. ظللتِ تستمعين إلى لا شيء ثماني ساعات."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "He gave his name, Marsh. He gave the depot.",
+      "ar": "لقد ذكر اسمه يا مارش. وذكر المستودع."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "In my first winter, I smelled oranges for a week. There wasn't an orange within two thousand kilometers.",
+      "ar": "في شتائي الأول شممت البرتقال أسبوعًا كاملًا. لم تكن هناك برتقالة على بعد ألفي كيلومتر."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "So I'm not lying; I'm merely ill.",
+      "ar": "إذن لست كاذبة، بل مريضة فحسب."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "I didn't say that. I said that the dark is a very good storyteller.",
+      "ar": "لم أقل ذلك. قلت إن الظلام راوٍ بارع جدًا."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "There was a simple way to settle it. The next night, I asked them both to sit with me.",
+      "ar": "كانت هناك طريقة بسيطة لحسم الأمر. في الليلة التالية طلبت منهما أن يجلسا معي."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Midnight came and went. Marsh yawned, very politely. And at eleven minutes past, the needle jumped.",
+      "ar": "جاء منتصف الليل ومضى. تثاءب مارش بأدب شديد. وبعد إحدى عشرة دقيقة قفز المؤشر."
+     },
+     {
+      "speaker": "Expedition",
+      "voice": "uk-male",
+      "text": "This is Halvorsen. We have left the second depot and are heading east. The dogs are in good heart. Over.",
+      "ar": "هنا هالفورسن. غادرنا المستودع الثاني ونتجه شرقًا. الكلاب في حالة جيدة. انتهى."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Good God.",
+      "ar": "يا إلهي."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Halvorsen, Halvorsen, this is Station Nine! Do you hear me?",
+      "ar": "هالفورسن، هالفورسن، هنا المحطة التاسعة! هل تسمعونني؟"
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "He isn't answering. He's talking straight over you.",
+      "ar": "إنه لا يجيب. إنه يتكلم فوق كلامك."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Perhaps their receiver's broken, and they can only transmit.",
+      "ar": "ربما تعطل جهاز استقبالهم ولا يستطيعون إلا الإرسال."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "That was the reasonable explanation, and we held on to it like a rope.",
+      "ar": "كان ذلك التفسير المعقول، فتمسكنا به كالحبل."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "I'll get on to headquarters in the morning. If they're alive, we need a plane.",
+      "ar": "سأتصل بالمقر في الصباح. إن كانوا أحياء فنحن بحاجة إلى طائرة."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "In the middle of winter? Nobody can land here before September.",
+      "ar": "في منتصف الشتاء؟ لا يمكن لأحد أن يهبط هنا قبل سبتمبر."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Then we'll go ourselves, by tractor. The second depot is only four days away.",
+      "ar": "سنذهب بأنفسنا إذن بالجرار. المستودع الثاني على بعد أربعة أيام فقط."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "I ought to have been overjoyed. Instead, I lay awake with one small, stupid thought.",
+      "ar": "كان يجب أن أطير فرحًا. لكني بقيت مستيقظة مع فكرة واحدة صغيرة سخيفة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "He'd said that the dogs were in good heart. But in their very last report, on the twelfth of March, they had shot the last of the dogs.",
+      "ar": "قال إن الكلاب في حالة جيدة. لكنهم في آخر تقرير لهم، في الثاني عشر من مارس، كانوا قد قتلوا آخر الكلاب."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Dr. Oduya suggest at first?",
+      "choices": [
+       "The darkness can deceive people.",
+       "The radio needs a new part.",
+       "The message came from a ship."
+      ],
+      "answer": "The darkness can deceive people.",
+      "why": "قال إن الظلام راوٍ بارع جدًا وحكى عن رائحة البرتقال."
+     },
+     {
+      "q": "Why do the others finally believe Ingrid?",
+      "choices": [
+       "They hear the voice themselves.",
+       "Headquarters confirms the story.",
+       "She plays them a recording."
+      ],
+      "answer": "They hear the voice themselves.",
+      "why": "جلسا معها فقفز المؤشر وسمعا الصوت."
+     },
+     {
+      "q": "What detail troubles Ingrid?",
+      "choices": [
+       "The dogs were already dead.",
+       "The depot had been destroyed.",
+       "The voice was a woman's."
+      ],
+      "answer": "The dogs were already dead.",
+      "why": "جاء في آخر تقرير لهم أن آخر الكلاب قُتلت في الثاني عشر من مارس."
+     }
+    ],
+    "words": [
+     {
+      "en": "settle",
+      "ar": "يحسم"
+     },
+     {
+      "en": "yawned",
+      "ar": "تثاءب"
+     },
+     {
+      "en": "transmit",
+      "ar": "يرسل"
+     },
+     {
+      "en": "headquarters",
+      "ar": "المقر الرئيسي"
+     },
+     {
+      "en": "overjoyed",
+      "ar": "مسرور جدًا"
+     }
+    ]
+   },
+   {
+    "title": "The Weather Was Wrong",
+    "titleAr": "كان الطقس خاطئًا",
+    "lines": [
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh spent the day loading the tractor, whistling. I spent it with the old reports.",
+      "ar": "أمضى مارش النهار يحمّل الجرار وهو يصفر. وأمضيته أنا مع التقارير القديمة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Headquarters had answered with a single line: do nothing until we have confirmed.",
+      "ar": "أجاب المقر بسطر واحد: لا تفعلوا شيئًا حتى نتأكد."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Confirmed! By the time they've confirmed, there'll be nobody left to rescue.",
+      "ar": "نتأكد! حين يتأكدون لن يبقى أحد لإنقاذه."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "That night, I wrote down every word, and I wrote down the time beside it.",
+      "ar": "في تلك الليلة دونت كل كلمة ودونت الوقت بجانبها."
+     },
+     {
+      "speaker": "Expedition",
+      "voice": "uk-male",
+      "text": "This is Halvorsen. Clear sky, light wind from the south. We can see the mountains. Over.",
+      "ar": "هنا هالفورسن. السماء صافية والريح خفيفة من الجنوب. نستطيع رؤية الجبال. انتهى."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "See the mountains? In June? He couldn't see his own hand.",
+      "ar": "يرى الجبال؟ في يونيو؟ لا يستطيع أن يرى يده."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "There's a moon.",
+      "ar": "هناك قمر."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Not tonight. I checked.",
+      "ar": "ليس الليلة. لقد تحققت."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "I put the March folder on the table, opened it at the twelfth, and turned it toward them.",
+      "ar": "وضعت ملف مارس على الطاولة وفتحته على اليوم الثاني عشر وأدرته نحوهما."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "\"Clear sky, light wind from the south. We can see the mountains.\" It's the same report, word for word.",
+      "ar": "«السماء صافية والريح خفيفة من الجنوب. نستطيع رؤية الجبال». إنه التقرير نفسه كلمة بكلمة."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "That's not possible.",
+      "ar": "هذا غير ممكن."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Last night's was the eleventh of March. The night before that was the tenth. We aren't hearing them now. We're hearing them then.",
+      "ar": "تقرير الليلة الماضية كان من الحادي عشر من مارس، والليلة التي قبلها من العاشر. نحن لا نسمعهم الآن، بل نسمعهم آنذاك."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "A signal can't hang in the air for three months, Ingrid.",
+      "ar": "لا يمكن لإشارة أن تبقى معلقة في الهواء ثلاثة أشهر يا إنغريد."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "No. So somebody, or something, is sending it again.",
+      "ar": "صحيح. إذن هناك شخص ما أو شيء ما يرسلها من جديد."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Are you telling me that this is a joke? That someone out there is playing recordings of dead men?",
+      "ar": "هل تقولين لي إن هذه مزحة؟ إن هناك من يشغل تسجيلات لرجال موتى؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "I'm telling you that nobody on this continent is within nine hundred kilometers of us.",
+      "ar": "أقول لك إنه لا أحد في هذه القارة على بعد أقل من تسعمئة كيلومتر منا."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "The tractor's ready. I'm leaving at six, whatever you say.",
+      "ar": "الجرار جاهز. سأغادر في السادسة مهما قلتِ."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "For heaven's sake, man, where to?",
+      "ar": "إلى أين بحق السماء يا رجل؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "He stopped at the door, and I saw what he was really afraid of. It wasn't that they were dead.",
+      "ar": "توقف عند الباب ورأيت ما كان يخيفه حقًا. لم يكن أنهم موتى."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh had been the one who recommended ending the search.",
+      "ar": "كان مارش هو من أوصى بإنهاء البحث."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Ingrid discover in the March folder?",
+      "choices": [
+       "the same messages word for word",
+       "a farewell letter from the expedition",
+       "a map of the second depot"
+      ],
+      "answer": "the same messages word for word",
+      "why": "الرسائل الليلية مطابقة لتقارير مارس."
+     },
+     {
+      "q": "Why can't the message describe the present?",
+      "choices": [
+       "Mountains can't be seen in the dark.",
+       "The wind never blows from the south.",
+       "The station has no windows."
+      ],
+      "answer": "Mountains can't be seen in the dark.",
+      "why": "لا ضوء في يونيو ولا قمر تلك الليلة."
+     },
+     {
+      "q": "Why is Marsh so eager to go?",
+      "choices": [
+       "He feels responsible for stopping the search.",
+       "He wants to be famous for a rescue.",
+       "He has argued with headquarters before."
+      ],
+      "answer": "He feels responsible for stopping the search.",
+      "why": "هو من أوصى بإيقاف البحث."
+     }
+    ],
+    "words": [
+     {
+      "en": "confirmed",
+      "ar": "تأكد"
+     },
+     {
+      "en": "rescue",
+      "ar": "ينقذ"
+     },
+     {
+      "en": "folder",
+      "ar": "ملف"
+     },
+     {
+      "en": "continent",
+      "ar": "قارة"
+     },
+     {
+      "en": "recommended",
+      "ar": "أوصى"
+     }
+    ]
+   },
+   {
+    "title": "The Tractor",
+    "titleAr": "الجرار",
+    "lines": [
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh left at six, in minus forty-eight, and none of us said goodbye properly.",
+      "ar": "غادر مارش في السادسة في درجة ثمان وأربعين تحت الصفر، ولم يودعه أحد منا كما ينبغي."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "He'll turn back when he's cold enough.",
+      "ar": "سيعود حين يبرد بما يكفي."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "He has a radio in the cab. I'll call him every hour.",
+      "ar": "لديه جهاز لاسلكي في المقصورة. سأتصل به كل ساعة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Meanwhile, I did what I should have done on the first night. Instead of listening to the voice, I listened to where it came from.",
+      "ar": "في هذه الأثناء فعلت ما كان يجب أن أفعله في الليلة الأولى. بدل أن أستمع إلى الصوت استمعت إلى المكان الذي يأتي منه."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "If you turn the antenna slowly, a signal grows and fades. I turned it a few degrees at a time and wrote down the numbers.",
+      "ar": "إذا أدرت الهوائي ببطء قويت الإشارة ثم خفتت. أدرته بضع درجات في كل مرة ودونت الأرقام."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "And? Is it the second depot?",
+      "ar": "وماذا؟ هل هو المستودع الثاني؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "It isn't even in the east. It's behind us, to the west. It's practically on our doorstep.",
+      "ar": "ليس في الشرق أصلًا. إنه خلفنا إلى الغرب. يكاد يكون على عتبة بابنا."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "There's nothing to the west but the old weather hut.",
+      "ar": "لا شيء في الغرب سوى كوخ الأرصاد القديم."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh, this is Ingrid. Turn around. The signal is not where you're going. Over.",
+      "ar": "مارش، هنا إنغريد. عد أدراجك. الإشارة ليست حيث تتجه. انتهى."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Say again? You're breaking up. I've got wind here, a lot of wind.",
+      "ar": "كرري؟ صوتك يتقطع. لدي ريح هنا، ريح شديدة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Turn around! They're not out there!",
+      "ar": "عد! إنهم ليسوا هناك!"
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "I can see a light, Ingrid. There's a light ahead of me.",
+      "ar": "أرى ضوءًا يا إنغريد. هناك ضوء أمامي."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "And then his radio went dead, in the middle of a word.",
+      "ar": "ثم انقطع جهازه في منتصف كلمة."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "What light? What could possibly be out there?",
+      "ar": "أي ضوء؟ ماذا يمكن أن يكون هناك؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "His own. In blowing snow, headlights shine back at you. He was chasing himself.",
+      "ar": "ضوءه هو. في الثلج المتطاير ينعكس ضوء المصابيح عليك. كان يطارد نفسه."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "We've got one snowmobile and enough fuel for thirty kilometers.",
+      "ar": "لدينا دراجة ثلج واحدة ووقود يكفي ثلاثين كيلومترًا."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "At nine minutes past midnight, while we were pulling on our boots, the receiver spoke again.",
+      "ar": "بعد منتصف الليل بتسع دقائق، ونحن نلبس أحذيتنا، تكلم جهاز الاستقبال من جديد."
+     },
+     {
+      "speaker": "Expedition",
+      "voice": "uk-male",
+      "text": "This is Halvorsen. The surface is bad here. We are going to try the western route. Over.",
+      "ar": "هنا هالفورسن. السطح سيئ هنا. سنجرب الطريق الغربي. انتهى."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "I stopped with one boot on. That sentence was not in the reports.",
+      "ar": "توقفت وفي قدمي حذاء واحد. لم تكن تلك الجملة في التقارير."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does Ingrid locate the signal?",
+      "choices": [
+       "by turning the antenna",
+       "by asking headquarters",
+       "by following Marsh's tracks"
+      ],
+      "answer": "by turning the antenna",
+      "why": "أدارت الهوائي ببطء ودونت قوة الإشارة."
+     },
+     {
+      "q": "What was the light that Marsh saw?",
+      "choices": [
+       "a reflection of his own headlights",
+       "a lamp at the second depot",
+       "the first sunrise of the year"
+      ],
+      "answer": "a reflection of his own headlights",
+      "why": "ينعكس ضوء المصابيح في الثلج المتطاير."
+     },
+     {
+      "q": "What is new about the last message?",
+      "choices": [
+       "It had never been reported before.",
+       "It was spoken by Marsh himself.",
+       "It answered her question directly."
+      ],
+      "answer": "It had never been reported before.",
+      "why": "لم تكن الجملة موجودة في تقارير مارس."
+     }
+    ],
+    "words": [
+     {
+      "en": "antenna",
+      "ar": "هوائي"
+     },
+     {
+      "en": "fades",
+      "ar": "يخفت"
+     },
+     {
+      "en": "headlights",
+      "ar": "مصابيح أمامية"
+     },
+     {
+      "en": "chasing",
+      "ar": "يطارد"
+     },
+     {
+      "en": "fuel",
+      "ar": "وقود"
+     }
+    ]
+   },
+   {
+    "title": "The Weather Hut",
+    "titleAr": "كوخ الأرصاد",
+    "lines": [
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "We found the tractor by its engine. You couldn't see it until you had your hand on it.",
+      "ar": "وجدنا الجرار بصوت محركه. لم يكن يُرى حتى تضع يدك عليه."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh was still in the cab. He'd lost his gloves, and he was explaining something, very patiently, to the empty seat.",
+      "ar": "كان مارش ما زال في المقصورة. فقد قفازيه وكان يشرح شيئًا بصبر شديد للمقعد الفارغ."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "Marsh! Look at me. How many fingers?",
+      "ar": "مارش! انظر إليّ. كم إصبعًا؟"
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "I left them out here, Oduya. I signed the paper.",
+      "ar": "تركتهم هنا يا أودويا. وقعت الورقة."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "We all agreed with that paper. Get him between us, Ingrid. We won't make it back to the station in this.",
+      "ar": "كلنا وافقنا على تلك الورقة. ضعيه بيننا يا إنغريد. لن نصل إلى المحطة في هذا الجو."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "The weather hut was closer. It was a metal box on legs, unused since the new station had been built.",
+      "ar": "كان كوخ الأرصاد أقرب. كان صندوقًا معدنيًا على أرجل لم يُستعمل منذ بناء المحطة الجديدة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "But as I put my shoulder to the door, I felt it through my coat: a hum.",
+      "ar": "لكن حين دفعت الباب بكتفي أحسست به عبر معطفي: أزيز."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "Is that a battery?",
+      "ar": "هل هذه بطارية؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "In the corner stood a gray machine with two reels, turning. Above it, somebody had left a note.",
+      "ar": "في الزاوية كان جهاز رمادي فيه بكرتان تدوران. وفوقه ترك أحدهم ورقة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "\"Automatic recorder. Receives by day, repeats by night, so that weak signals can reach Station Nine. Do not switch off. K. Halvorsen.\"",
+      "ar": "«مسجل آلي. يستقبل نهارًا ويعيد الإرسال ليلًا كي تصل الإشارات الضعيفة إلى المحطة التاسعة. لا تطفئوه. ك. هالفورسن»."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "He built it himself. Before they left.",
+      "ar": "صنعه بنفسه. قبل أن يغادروا."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "He knew that their radio was too weak to reach us from the mountains. The cold must have stopped it in March, and something started it again in June.",
+      "ar": "كان يعرف أن جهازهم أضعف من أن يصل إلينا من الجبال. لا بد أن البرد أوقفه في مارس ثم أعاد شيء ما تشغيله في يونيو."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Then there are more. Messages that never got through.",
+      "ar": "هناك المزيد إذن. رسائل لم تصل قط."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "The reel on the left was still thick with tape. I put my finger on it to slow it down, and I turned up the sound.",
+      "ar": "كانت البكرة اليسرى ما زالت ممتلئة بالشريط. وضعت إصبعي عليها لأبطئها ورفعت الصوت."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "They had gone west on the thirteenth. On the fifteenth, they'd found an old whaling hut on the coast, with a stove and four years' worth of tinned food.",
+      "ar": "كانوا قد اتجهوا غربًا في الثالث عشر. وفي الخامس عشر وجدوا كوخًا قديمًا لصيادي الحيتان على الساحل، فيه موقد ومعلبات تكفي أربع سنوات."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "Every plane was searching in the east.",
+      "ar": "كانت كل طائرة تبحث في الشرق."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "The last entry was dated the second of April. \"We will stay where we are and wait for the sun. All four well.\"",
+      "ar": "كان آخر تسجيل بتاريخ الثاني من أبريل. «سنبقى حيث نحن وننتظر الشمس. الأربعة بخير»."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Nobody spoke. Marsh had taken off his hat, and he was holding it in his frozen hands like a man in a church.",
+      "ar": "لم يتكلم أحد. كان مارش قد خلع قبعته ويمسكها بيديه المتجمدتين كرجل في كنيسة."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the purpose of the machine?",
+      "choices": [
+       "to pass on weak messages",
+       "to measure the temperature",
+       "to record music for the crew"
+      ],
+      "answer": "to pass on weak messages",
+      "why": "يستقبل نهارًا ويعيد الإرسال ليلًا كي تصل الإشارات الضعيفة."
+     },
+     {
+      "q": "Why hadn't the planes found the group?",
+      "choices": [
+       "They had changed direction.",
+       "They were hiding in a cave.",
+       "They had no signal lamps."
+      ],
+      "answer": "They had changed direction.",
+      "why": "اتجهوا غربًا بينما كان البحث في الشرق."
+     },
+     {
+      "q": "What gives the listeners hope?",
+      "choices": [
+       "The group had shelter and food.",
+       "The dogs had come back alone.",
+       "The storm was nearly over."
+      ],
+      "answer": "The group had shelter and food.",
+      "why": "وجدوا كوخًا فيه موقد ومعلبات تكفي سنوات."
+     }
+    ],
+    "words": [
+     {
+      "en": "patiently",
+      "ar": "بصبر"
+     },
+     {
+      "en": "battery",
+      "ar": "بطارية"
+     },
+     {
+      "en": "automatic",
+      "ar": "آلي"
+     },
+     {
+      "en": "coast",
+      "ar": "ساحل"
+     },
+     {
+      "en": "frozen",
+      "ar": "متجمد"
+     }
+    ]
+   },
+   {
+    "title": "Sunrise",
+    "titleAr": "شروق",
+    "lines": [
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Log, the twenty-sixth of August. Marsh has eight fingers now, and he claims that it's quite enough for a man who doesn't play the piano.",
+      "ar": "السجل، السادس والعشرون من أغسطس. لدى مارش الآن ثمانية أصابع، ويزعم أن ذلك يكفي رجلًا لا يعزف البيانو."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Headquarters wouldn't risk a plane for a voice on an old tape. I read them the note, and they said that it proved nothing.",
+      "ar": "لم يرد المقر أن يخاطر بطائرة من أجل صوت على شريط قديم. قرأت لهم الورقة فقالوا إنها لا تثبت شيئًا."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "They're right. It doesn't. It only tells us where to look.",
+      "ar": "هم محقون. لا تثبت شيئًا. إنها تخبرنا أين نبحث فحسب."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "This time, nobody rushed. We waited for the light, we checked the engine twice, and all three of us went.",
+      "ar": "هذه المرة لم يستعجل أحد. انتظرنا الضوء وفحصنا المحرك مرتين وذهبنا نحن الثلاثة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "On the sixth day, the sun came up over the ice for eleven minutes, and Oduya cried without the least embarrassment.",
+      "ar": "في اليوم السادس أشرقت الشمس فوق الجليد إحدى عشرة دقيقة، وبكى أودويا بلا أدنى حرج."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "It's a medical condition.",
+      "ar": "إنها حالة طبية."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "We smelled the smoke before we saw the hut.",
+      "ar": "شممنا الدخان قبل أن نرى الكوخ."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "Tell me that you smell that. Tell me it isn't oranges.",
+      "ar": "قولا لي إنكما تشمان ذلك. قولا لي إنه ليس برتقالًا."
+     },
+     {
+      "speaker": "Oduya",
+      "voice": "uk-male",
+      "text": "It's smoke, my friend. It's burned beans.",
+      "ar": "إنه دخان يا صديقي. إنها فاصوليا محترقة."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "The door opened. A man stood there with a beard down to his chest and a saucepan in his hand.",
+      "ar": "انفتح الباب. وقف هناك رجل لحيته تصل إلى صدره وفي يده قدر."
+     },
+     {
+      "speaker": "Halvorsen",
+      "voice": "uk-male",
+      "text": "You're Station Nine. I'd know that voice anywhere. We could hear you, you know.",
+      "ar": "أنتِ المحطة التاسعة. أعرف هذا الصوت في أي مكان. كنا نسمعكم كما تعلمين."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "You could hear me?",
+      "ar": "كنتم تسمعونني؟"
+     },
+     {
+      "speaker": "Halvorsen",
+      "voice": "uk-male",
+      "text": "Every night, until our batteries died. \"Halvorsen, this is Station Nine.\" We used to say good night to you.",
+      "ar": "كل ليلة حتى نفدت بطارياتنا. «هالفورسن، هنا المحطة التاسعة». كنا نقول لك تصبحين على خير."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Marsh stepped forward. He'd been preparing the sentence for five months, and when the moment came, he couldn't find the beginning of it.",
+      "ar": "تقدم مارش. كان يحضّر الجملة منذ خمسة أشهر، وحين جاءت اللحظة لم يجد بدايتها."
+     },
+     {
+      "speaker": "Marsh",
+      "voice": "us-male",
+      "text": "I stopped the planes. It was me.",
+      "ar": "أنا أوقفت الطائرات. كنت أنا."
+     },
+     {
+      "speaker": "Halvorsen",
+      "voice": "uk-male",
+      "text": "You were looking in the wrong place, where we'd told you to look. And now you're here. Do you like beans?",
+      "ar": "كنتم تبحثون في المكان الخطأ حيث قلنا لكم أن تبحثوا. وها أنتم هنا. هل تحب الفاصوليا؟"
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "That evening, I sat down at the tractor's radio. It was ten to midnight.",
+      "ar": "ذلك المساء جلست إلى جهاز اللاسلكي في الجرار. كانت الثانية عشرة إلا عشر دقائق."
+     },
+     {
+      "speaker": "Ingrid",
+      "voice": "uk-female",
+      "text": "Any station, any station. This is Dahl, at the western hut. Seven of us. All well. Over.",
+      "ar": "أي محطة، أي محطة. هنا دال من الكوخ الغربي. نحن سبعة. الجميع بخير. انتهى."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why did headquarters refuse to send a plane?",
+      "choices": [
+       "The tape was not enough proof.",
+       "There was no fuel for the flight.",
+       "Marsh had asked them not to."
+      ],
+      "answer": "The tape was not enough proof.",
+      "why": "قالوا إن الورقة لا تثبت شيئًا."
+     },
+     {
+      "q": "What did the lost group hear during the winter?",
+      "choices": [
+       "Ingrid calling them",
+       "the planes overhead",
+       "music from a ship"
+      ],
+      "answer": "Ingrid calling them",
+      "why": "كانوا يسمعون نداء المحطة التاسعة كل ليلة حتى نفدت بطارياتهم."
+     },
+     {
+      "q": "How does Halvorsen treat Marsh?",
+      "choices": [
+       "without blame",
+       "with cold politeness",
+       "with open anger"
+      ],
+      "answer": "without blame",
+      "why": "قال إنهم بحثوا حيث قلنا لهم ثم دعاه إلى الطعام."
+     }
+    ],
+    "words": [
+     {
+      "en": "claims",
+      "ar": "يزعم"
+     },
+     {
+      "en": "embarrassment",
+      "ar": "حرج"
+     },
+     {
+      "en": "smoke",
+      "ar": "دخان"
+     },
+     {
+      "en": "beard",
+      "ar": "لحية"
+     },
+     {
+      "en": "preparing",
+      "ar": "يحضّر"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

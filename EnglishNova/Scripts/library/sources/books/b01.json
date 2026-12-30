@@ -1,0 +1,820 @@
+{
+ "doc": {
+  "title": "The Blue Door",
+  "titleAr": "الباب الأزرق",
+  "blurbAr": "تسكن مايا بجانب بيت هادئ لا يخرج منه أحد. وذات صباح تجد بابه الأزرق مفتوحًا.",
+  "chapters": [
+   {
+    "title": "The Quiet House",
+    "titleAr": "البيت الهادئ",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Maya is ten. She lives at number eight, Garden Street.",
+      "ar": "عمر مايا عشر سنوات. تسكن في رقم ثمانية، شارع غاردن."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Next to her house is number ten. It has a blue door.",
+      "ar": "بجانب بيتها رقم عشرة. له باب أزرق."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The blue door is always closed.",
+      "ar": "الباب الأزرق مغلق دائمًا."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Mom, who lives at number ten?",
+      "ar": "أمي، من يسكن في رقم عشرة؟"
+     },
+     {
+      "speaker": "Mother",
+      "voice": "us-female",
+      "text": "A man. His name is Mr. Bell.",
+      "ar": "رجل. اسمه السيد بيل."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Do you know him?",
+      "ar": "هل تعرفينه؟"
+     },
+     {
+      "speaker": "Mother",
+      "voice": "us-female",
+      "text": "No. He doesn't talk to people.",
+      "ar": "لا. إنه لا يكلم الناس."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Is he a bad man?",
+      "ar": "هل هو رجل سيئ؟"
+     },
+     {
+      "speaker": "Mother",
+      "voice": "us-female",
+      "text": "No, Maya. I think he's sad.",
+      "ar": "لا يا مايا. أظن أنه حزين."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At night, there is one small light in his window.",
+      "ar": "في الليل ضوء صغير واحد في نافذته."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Maya looks at the light. She says good night to it.",
+      "ar": "تنظر مايا إلى الضوء وتقول له تصبح على خير."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "But on Saturday morning, the blue door is open.",
+      "ar": "لكن صباح السبت الباب الأزرق مفتوح."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What color is the door?",
+      "choices": [
+       "blue",
+       "green",
+       "white"
+      ],
+      "answer": "blue",
+      "why": "الباب أزرق."
+     },
+     {
+      "q": "What does Maya's mother think about Mr. Bell?",
+      "choices": [
+       "He is sad.",
+       "He is angry.",
+       "He is rich."
+      ],
+      "answer": "He is sad.",
+      "why": "قالت I think he's sad."
+     },
+     {
+      "q": "What is different on Saturday?",
+      "choices": [
+       "The door is open.",
+       "The light is on.",
+       "The house is empty."
+      ],
+      "answer": "The door is open.",
+      "why": "كان الباب مغلقًا دائمًا وهو الآن مفتوح."
+     }
+    ],
+    "words": [
+     {
+      "en": "next to",
+      "ar": "بجانب"
+     },
+     {
+      "en": "always",
+      "ar": "دائمًا"
+     },
+     {
+      "en": "sad",
+      "ar": "حزين"
+     },
+     {
+      "en": "window",
+      "ar": "نافذة"
+     },
+     {
+      "en": "open",
+      "ar": "مفتوح"
+     }
+    ]
+   },
+   {
+    "title": "Maya Goes In",
+    "titleAr": "مايا تدخل",
+    "lines": [
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Hello? Mr. Bell? Your door is open!",
+      "ar": "مرحبًا؟ سيد بيل؟ بابك مفتوح!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Nobody answers. It is cold and dark inside.",
+      "ar": "لا يجيب أحد. المكان في الداخل بارد ومظلم."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Maya hears a sound. Tick, tock. Tick, tock.",
+      "ar": "تسمع مايا صوتًا. تك، توك. تك، توك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There are clocks on every wall! Big clocks and little clocks.",
+      "ar": "على كل جدار ساعات! ساعات كبيرة وساعات صغيرة."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Who is there? Please help me!",
+      "ar": "من هناك؟ ساعدوني من فضلكم!"
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Where are you?",
+      "ar": "أين أنت؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "I'm in the kitchen, on the floor.",
+      "ar": "أنا في المطبخ على الأرض."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "An old man is sitting by the table. His face is white.",
+      "ar": "رجل عجوز يجلس قرب الطاولة. وجهه شاحب."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "It's my leg. I can't stand up.",
+      "ar": "إنها ساقي. لا أستطيع الوقوف."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Don't move. My mother is a nurse!",
+      "ar": "لا تتحرك. أمي ممرضة!"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "You're the girl from number eight.",
+      "ar": "أنتِ البنت من رقم ثمانية."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Yes, I'm Maya. I'm coming back in one minute!",
+      "ar": "نعم، أنا مايا. سأعود بعد دقيقة واحدة!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is on the walls?",
+      "choices": [
+       "clocks",
+       "pictures",
+       "lights"
+      ],
+      "answer": "clocks",
+      "why": "على كل جدار ساعات كبيرة وصغيرة."
+     },
+     {
+      "q": "Where is Mr. Bell?",
+      "choices": [
+       "on the kitchen floor",
+       "in the garden",
+       "next to the front door"
+      ],
+      "answer": "on the kitchen floor",
+      "why": "قال I'm in the kitchen, on the floor."
+     },
+     {
+      "q": "Why does Maya go for her mother?",
+      "choices": [
+       "Her mother is a nurse.",
+       "Her mother is hungry.",
+       "Her mother has a car."
+      ],
+      "answer": "Her mother is a nurse.",
+      "why": "أمها ممرضة وتستطيع مساعدة السيد بيل."
+     }
+    ],
+    "words": [
+     {
+      "en": "dark",
+      "ar": "مظلم"
+     },
+     {
+      "en": "clocks",
+      "ar": "ساعات"
+     },
+     {
+      "en": "kitchen",
+      "ar": "مطبخ"
+     },
+     {
+      "en": "floor",
+      "ar": "أرض"
+     },
+     {
+      "en": "nurse",
+      "ar": "ممرضة"
+     }
+    ]
+   },
+   {
+    "title": "Soup and Clocks",
+    "titleAr": "شوربة وساعات",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Bell's leg is not broken, but he must rest for two weeks.",
+      "ar": "ساق السيد بيل ليست مكسورة، لكن عليه أن يرتاح أسبوعين."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Every day after school, Maya brings him soup.",
+      "ar": "كل يوم بعد المدرسة تحضر له مايا الشوربة."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Tomato! My favorite. Thank you, Maya.",
+      "ar": "طماطم! شوربتي المفضلة. شكرًا يا مايا."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Why do you have so many clocks?",
+      "ar": "لماذا لديك ساعات كثيرة؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "I make them. It's my job.",
+      "ar": "أنا أصنعها. هذا عملي."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "They all say different times!",
+      "ar": "كلها تشير إلى أوقات مختلفة!"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Yes. This one is Tokyo. That one is Cairo.",
+      "ar": "نعم. هذه طوكيو. وتلك القاهرة."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "And the little red one? It says five past three.",
+      "ar": "والحمراء الصغيرة؟ إنها تشير إلى الثالثة وخمس دقائق."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "That one doesn't work.",
+      "ar": "تلك لا تعمل."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Can you fix it?",
+      "ar": "هل تستطيع إصلاحها؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Bell looks at the red clock for a long time.",
+      "ar": "ينظر السيد بيل إلى الساعة الحمراء وقتًا طويلًا."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Yes, I can. But I don't want to.",
+      "ar": "نعم، أستطيع. لكني لا أريد."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Maya bring?",
+      "choices": [
+       "soup",
+       "bread",
+       "a clock"
+      ],
+      "answer": "soup",
+      "why": "تحضر له الشوربة كل يوم بعد المدرسة."
+     },
+     {
+      "q": "What is Mr. Bell's job?",
+      "choices": [
+       "He makes clocks.",
+       "He cooks food.",
+       "He is a doctor."
+      ],
+      "answer": "He makes clocks.",
+      "why": "قال I make them. It's my job."
+     },
+     {
+      "q": "What is special about the red clock?",
+      "choices": [
+       "He doesn't want to fix it.",
+       "It shows the time in Tokyo.",
+       "It is very big."
+      ],
+      "answer": "He doesn't want to fix it.",
+      "why": "يستطيع إصلاحها لكنه لا يريد."
+     }
+    ],
+    "words": [
+     {
+      "en": "rest",
+      "ar": "يرتاح"
+     },
+     {
+      "en": "after school",
+      "ar": "بعد المدرسة"
+     },
+     {
+      "en": "job",
+      "ar": "عمل"
+     },
+     {
+      "en": "different",
+      "ar": "مختلف"
+     },
+     {
+      "en": "fix",
+      "ar": "يصلح"
+     }
+    ]
+   },
+   {
+    "title": "The Red Clock",
+    "titleAr": "الساعة الحمراء",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is raining on Wednesday. Maya sits next to Mr. Bell.",
+      "ar": "تمطر يوم الأربعاء. تجلس مايا بجانب السيد بيل."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Can I ask you a question?",
+      "ar": "هل لي أن أسألك سؤالًا؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "You want to know about the red clock.",
+      "ar": "تريدين أن تعرفي عن الساعة الحمراء."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Yes. Is it OK?",
+      "ar": "نعم. هل هذا ممكن؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "It was a present for my daughter, Rose.",
+      "ar": "كانت هدية لابنتي روز."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "You have a daughter? Where is she?",
+      "ar": "لديك ابنة؟ أين هي؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Far away, in Scotland. We had a fight.",
+      "ar": "بعيدًا في اسكتلندا. تشاجرنا."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "She closed the blue door at five past three.",
+      "ar": "أغلقت الباب الأزرق في الثالثة وخمس دقائق."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "And you stopped the clock.",
+      "ar": "وأنت أوقفت الساعة."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "Yes. That was nine years ago.",
+      "ar": "نعم. كان ذلك قبل تسع سنوات."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Nine years! Why don't you call her?",
+      "ar": "تسع سنوات! لماذا لا تتصل بها؟"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "I'm afraid. Maybe she doesn't want to hear me.",
+      "ar": "أنا خائف. ربما لا تريد أن تسمعني."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Maybe she's afraid too.",
+      "ar": "ربما هي خائفة أيضًا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Who is Rose?",
+      "choices": [
+       "Mr. Bell's daughter",
+       "Mr. Bell's sister",
+       "Maya's friend"
+      ],
+      "answer": "Mr. Bell's daughter",
+      "why": "قال إنها ابنته."
+     },
+     {
+      "q": "When did the clock stop?",
+      "choices": [
+       "nine years ago",
+       "on Wednesday",
+       "two weeks ago"
+      ],
+      "answer": "nine years ago",
+      "why": "قبل تسع سنوات حين رحلت روز."
+     },
+     {
+      "q": "Why doesn't Mr. Bell call Rose?",
+      "choices": [
+       "He is afraid.",
+       "He is too busy.",
+       "He has no phone."
+      ],
+      "answer": "He is afraid.",
+      "why": "قال I'm afraid."
+     }
+    ],
+    "words": [
+     {
+      "en": "present",
+      "ar": "هدية"
+     },
+     {
+      "en": "daughter",
+      "ar": "ابنة"
+     },
+     {
+      "en": "far away",
+      "ar": "بعيدًا"
+     },
+     {
+      "en": "fight",
+      "ar": "شجار"
+     },
+     {
+      "en": "afraid",
+      "ar": "خائف"
+     }
+    ]
+   },
+   {
+    "title": "A Letter to Rose",
+    "titleAr": "رسالة إلى روز",
+    "lines": [
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "You don't like the phone. You can write a letter!",
+      "ar": "أنت لا تحب الهاتف. يمكنك أن تكتب رسالة!"
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "What can I say to her?",
+      "ar": "ماذا أقول لها؟"
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Say \"I'm sorry.\" My teacher says that's a good start.",
+      "ar": "قل «أنا آسف». تقول معلمتي إنها بداية جيدة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He writes slowly. \"Dear Rose, I'm sorry. I miss you.\"",
+      "ar": "يكتب ببطء. «عزيزتي روز، أنا آسف. أشتاق إليك»."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Good! Now tell her about your leg.",
+      "ar": "جيد! الآن أخبرها عن ساقك."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "And about a girl with tomato soup.",
+      "ar": "وعن بنت معها شوربة طماطم."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They walk to the post office together. Mr. Bell walks with a stick.",
+      "ar": "يمشيان معًا إلى مكتب البريد. يمشي السيد بيل بعصا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "One week goes by. There is no letter.",
+      "ar": "يمر أسبوع. لا توجد رسالة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Two weeks go by. There is still no letter.",
+      "ar": "يمر أسبوعان. ما زالت لا توجد رسالة."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "You see, Maya? She doesn't want to talk to me.",
+      "ar": "أرأيتِ يا مايا؟ إنها لا تريد أن تكلمني."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Scotland is far. Please wait one more day.",
+      "ar": "اسكتلندا بعيدة. انتظر يومًا آخر من فضلك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "That night, there is no light in his window.",
+      "ar": "في تلك الليلة لا ضوء في نافذته."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Mr. Bell write first?",
+      "choices": [
+       "I'm sorry.",
+       "I'm angry.",
+       "I'm hungry."
+      ],
+      "answer": "I'm sorry.",
+      "why": "بدأ رسالته بالاعتذار كما اقترحت مايا."
+     },
+     {
+      "q": "How long do they wait?",
+      "choices": [
+       "two weeks",
+       "two days",
+       "two months"
+      ],
+      "answer": "two weeks",
+      "why": "مر أسبوعان دون رسالة."
+     },
+     {
+      "q": "How does Mr. Bell feel at the end?",
+      "choices": [
+       "very sad",
+       "very happy",
+       "very hungry"
+      ],
+      "answer": "very sad",
+      "why": "لا يوجد ضوء في نافذته تلك الليلة."
+     }
+    ],
+    "words": [
+     {
+      "en": "letter",
+      "ar": "رسالة"
+     },
+     {
+      "en": "I miss you",
+      "ar": "أشتاق إليك"
+     },
+     {
+      "en": "post office",
+      "ar": "مكتب البريد"
+     },
+     {
+      "en": "together",
+      "ar": "معًا"
+     },
+     {
+      "en": "still",
+      "ar": "ما زال"
+     }
+    ]
+   },
+   {
+    "title": "Five Past Three",
+    "titleAr": "الثالثة وخمس دقائق",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On Sunday, Maya is playing in the garden. A yellow car stops.",
+      "ar": "يوم الأحد تلعب مايا في الحديقة. تتوقف سيارة صفراء."
+     },
+     {
+      "speaker": "Rose",
+      "voice": "uk-female",
+      "text": "Excuse me. Are you the girl with the soup?",
+      "ar": "عفوًا. هل أنتِ البنت صاحبة الشوربة؟"
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Yes! Are you Rose?",
+      "ar": "نعم! هل أنتِ روز؟"
+     },
+     {
+      "speaker": "Rose",
+      "voice": "uk-female",
+      "text": "I am. And this is my son, Sam. He's four.",
+      "ar": "أنا هي. وهذا ابني سام. عمره أربع سنوات."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Maya runs to the blue door. She knocks and knocks.",
+      "ar": "تركض مايا إلى الباب الأزرق. تطرق وتطرق."
+     },
+     {
+      "speaker": "Mr. Bell",
+      "voice": "uk-male",
+      "text": "What is it, Maya? No soup today, thank you.",
+      "ar": "ماذا هناك يا مايا؟ لا أريد شوربة اليوم، شكرًا."
+     },
+     {
+      "speaker": "Rose",
+      "voice": "uk-female",
+      "text": "Hello, Dad.",
+      "ar": "مرحبًا يا أبي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Bell can't speak. He opens his arms.",
+      "ar": "لا يستطيع السيد بيل الكلام. يفتح ذراعيه."
+     },
+     {
+      "speaker": "Rose",
+      "voice": "uk-female",
+      "text": "Your letter was beautiful. I wanted to answer it here.",
+      "ar": "كانت رسالتك جميلة. أردت أن أجيب عنها هنا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They drink tea. Sam looks at all the clocks.",
+      "ar": "يشربون الشاي. ينظر سام إلى الساعات كلها."
+     },
+     {
+      "speaker": "Maya",
+      "voice": "young-female",
+      "text": "Mr. Bell, look at the time!",
+      "ar": "سيد بيل، انظر إلى الوقت!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is five past three. Mr. Bell takes down the red clock.",
+      "ar": "إنها الثالثة وخمس دقائق. ينزل السيد بيل الساعة الحمراء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He turns a small key. Tick, tock. Tick, tock, tick.",
+      "ar": "يدير مفتاحًا صغيرًا. تك، توك. تك، توك، تك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Now, on sunny days, the blue door is always open.",
+      "ar": "والآن في الأيام المشمسة يبقى الباب الأزرق مفتوحًا دائمًا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Who is Sam?",
+      "choices": [
+       "Rose's son",
+       "Maya's brother",
+       "Rose's husband"
+      ],
+      "answer": "Rose's son",
+      "why": "قالت روز This is my son, Sam."
+     },
+     {
+      "q": "Why didn't Rose write a letter?",
+      "choices": [
+       "She wanted to come.",
+       "She was still angry.",
+       "She was ill."
+      ],
+      "answer": "She wanted to come.",
+      "why": "قالت إنها أرادت أن تجيب هنا بنفسها."
+     },
+     {
+      "q": "What does Mr. Bell do at the end?",
+      "choices": [
+       "He starts the red clock.",
+       "He closes the blue door.",
+       "He sells his clocks."
+      ],
+      "answer": "He starts the red clock.",
+      "why": "أدار المفتاح فعادت الساعة الحمراء تعمل."
+     }
+    ],
+    "words": [
+     {
+      "en": "knocks",
+      "ar": "تطرق"
+     },
+     {
+      "en": "beautiful",
+      "ar": "جميل"
+     },
+     {
+      "en": "arms",
+      "ar": "ذراعان"
+     },
+     {
+      "en": "key",
+      "ar": "مفتاح"
+     },
+     {
+      "en": "sunny days",
+      "ar": "أيام مشمسة"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

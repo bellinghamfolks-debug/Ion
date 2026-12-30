@@ -1,0 +1,910 @@
+{
+ "doc": {
+  "title": "The Night Baker",
+  "titleAr": "خباز الليل",
+  "blurbAr": "يفقد دانيال عمله فيبدأ التدرب في مخبز لا يعمل إلا ليلًا. ومع الخبز يتعلم سر الخباز العجوز الذي لا يخرج في النهار أبدًا.",
+  "chapters": [
+   {
+    "title": "Two in the Morning",
+    "titleAr": "الثانية فجرًا",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Daniel is twenty-two, and yesterday he lost his job.",
+      "ar": "دانيال في الثانية والعشرين، وأمس فقد وظيفته."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He can't sleep, so he walks through the empty streets at two in the morning.",
+      "ar": "لا يستطيع النوم، فيمشي في الشوارع الخالية في الثانية فجرًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Then he smells something warm. It is bread.",
+      "ar": "ثم يشم شيئًا دافئًا. إنه الخبز."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At the end of Baker's Lane, there is one yellow window.",
+      "ar": "في آخر زقاق الخبازين نافذة صفراء واحدة."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "The shop is closed. Come back at six.",
+      "ar": "المحل مغلق. عد في السادسة."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I'm sorry. I only wanted to smell it.",
+      "ar": "آسف. أردت فقط أن أشم الرائحة."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "You can't eat a smell. Here, this one is burned on one side.",
+      "ar": "الرائحة لا تؤكل. خذ، هذا الرغيف محترق من جانب."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is the best bread that Daniel has ever eaten.",
+      "ar": "إنه أفضل خبز أكله دانيال في حياته."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Do you work here alone?",
+      "ar": "هل تعمل هنا وحدك؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "For forty years. Why are you awake at this hour?",
+      "ar": "منذ أربعين سنة. لماذا أنت مستيقظ في هذه الساعة؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I worked in a phone shop. They closed it yesterday.",
+      "ar": "كنت أعمل في محل هواتف. أغلقوه أمس."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Show me your hands.",
+      "ar": "أرني يديك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Daniel holds them out. The old man shakes his head.",
+      "ar": "يمد دانيال يديه. يهز العجوز رأسه."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Soft, like butter. Be here tomorrow at midnight. Don't be late.",
+      "ar": "ناعمتان كالزبدة. كن هنا غدًا في منتصف الليل. ولا تتأخر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is Daniel walking at night?",
+      "choices": [
+       "He can't sleep.",
+       "He is going to work.",
+       "He lost his keys."
+      ],
+      "answer": "He can't sleep.",
+      "why": "فقد وظيفته فلم يستطع النوم."
+     },
+     {
+      "q": "What does Mr. Rossi give him?",
+      "choices": [
+       "bread with a burned side",
+       "a cup of coffee",
+       "some warm butter"
+      ],
+      "answer": "bread with a burned side",
+      "why": "أعطاه رغيفًا محترقًا من جانب."
+     },
+     {
+      "q": "What does \"Be here tomorrow\" mean for Daniel?",
+      "choices": [
+       "He has a chance to work.",
+       "He must pay for the bread.",
+       "He has to repair a phone."
+      ],
+      "answer": "He has a chance to work.",
+      "why": "طلب منه أن يأتي في منتصف الليل ليعمل."
+     }
+    ],
+    "words": [
+     {
+      "en": "empty streets",
+      "ar": "شوارع خالية"
+     },
+     {
+      "en": "burned",
+      "ar": "محترق"
+     },
+     {
+      "en": "awake",
+      "ar": "مستيقظ"
+     },
+     {
+      "en": "soft",
+      "ar": "ناعم"
+     },
+     {
+      "en": "midnight",
+      "ar": "منتصف الليل"
+     }
+    ]
+   },
+   {
+    "title": "Bread Is Alive",
+    "titleAr": "الخبز حي",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the first night, Daniel makes eleven loaves. Ten of them are as hard as stones.",
+      "ar": "في الليلة الأولى يصنع دانيال أحد عشر رغيفًا. عشرة منها قاسية كالحجارة."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "You were too quick. You pushed it like a door.",
+      "ar": "كنت مستعجلًا جدًا. دفعت العجين كأنه باب."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "The book says ten minutes.",
+      "ar": "الكتاب يقول عشر دقائق."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "The book has never touched bread. Put your hand here. What do you feel?",
+      "ar": "الكتاب لم يلمس خبزًا قط. ضع يدك هنا. ماذا تحس؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "It's warm. It's moving a little!",
+      "ar": "إنه دافئ. إنه يتحرك قليلًا!"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Of course. It's alive. If the night is cold, it wants more time.",
+      "ar": "بالطبع. إنه حي. إن كان الليل باردًا احتاج إلى وقت أكثر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "By the end of the week, only three loaves are hard.",
+      "ar": "في نهاية الأسبوع ثلاثة أرغفة فقط قاسية."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Can I stay and see the customers? I want to watch them eat my bread.",
+      "ar": "هل لي أن أبقى وأرى الزبائن؟ أريد أن أشاهدهم يأكلون خبزي."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Mrs. Lane sells it in the morning. I'm never here after five.",
+      "ar": "السيدة لين تبيعه في الصباح. أنا لا أكون هنا بعد الخامسة أبدًا."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Never? Don't you want to hear what they say?",
+      "ar": "أبدًا؟ ألا تريد أن تسمع ما يقولون؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The old man washes his hands for a long time.",
+      "ar": "يغسل العجوز يديه وقتًا طويلًا."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Clean the table. It's almost light.",
+      "ar": "نظف الطاولة. كاد الضوء يطلع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At ten to five, he puts on a hat, a scarf and dark glasses, and hurries away.",
+      "ar": "في الخامسة إلا عشر دقائق يضع قبعة ووشاحًا ونظارة سوداء ويسرع مبتعدًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is still summer. Daniel watches him go and wonders.",
+      "ar": "ما زال الوقت صيفًا. يراقبه دانيال وهو يذهب ويتساءل."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why were the first loaves hard?",
+      "choices": [
+       "Daniel was too fast.",
+       "The oven was cold.",
+       "The bread was too old."
+      ],
+      "answer": "Daniel was too fast.",
+      "why": "قال السيد روسي You were too quick."
+     },
+     {
+      "q": "What does cold weather change?",
+      "choices": [
+       "The bread needs more time.",
+       "The shop opens later.",
+       "The bread tastes sweet."
+      ],
+      "answer": "The bread needs more time.",
+      "why": "إذا كان الليل باردًا احتاج العجين إلى وقت أكثر."
+     },
+     {
+      "q": "What is strange about Mr. Rossi?",
+      "choices": [
+       "He always leaves before daylight.",
+       "He never eats his own bread.",
+       "He doesn't like Mrs. Lane."
+      ],
+      "answer": "He always leaves before daylight.",
+      "why": "يغادر قبل الخامسة دائمًا ويغطي نفسه رغم الصيف."
+     }
+    ],
+    "words": [
+     {
+      "en": "loaves",
+      "ar": "أرغفة"
+     },
+     {
+      "en": "touched",
+      "ar": "لمس"
+     },
+     {
+      "en": "alive",
+      "ar": "حي"
+     },
+     {
+      "en": "customers",
+      "ar": "زبائن"
+     },
+     {
+      "en": "scarf",
+      "ar": "وشاح"
+     }
+    ]
+   },
+   {
+    "title": "What People Say",
+    "titleAr": "ما يقوله الناس",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "One Friday, Daniel stays. He stands behind the bread and helps Mrs. Lane.",
+      "ar": "ذات جمعة يبقى دانيال. يقف خلف الخبز ويساعد السيدة لين."
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "You've got flour on your nose. It suits you.",
+      "ar": "على أنفك دقيق. يليق بك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The shop fills with people. They talk, they laugh, and they buy everything.",
+      "ar": "يمتلئ المحل بالناس. يتحدثون ويضحكون ويشترون كل شيء."
+     },
+     {
+      "speaker": "Boy",
+      "voice": "young-male",
+      "text": "Is it true that a ghost makes the bread?",
+      "ar": "هل صحيح أن شبحًا يصنع الخبز؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "A ghost? Who told you that?",
+      "ar": "شبح؟ من قال لك ذلك؟"
+     },
+     {
+      "speaker": "Boy",
+      "voice": "young-male",
+      "text": "Everybody at school. Nobody has ever seen the baker.",
+      "ar": "الجميع في المدرسة. لم يرَ أحد الخباز قط."
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "Take your bread and go to school, Tommy.",
+      "ar": "خذ خبزك واذهب إلى المدرسة يا تومي."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Mrs. Lane, have you ever seen him in the day?",
+      "ar": "سيدة لين، هل رأيته يومًا في النهار؟"
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "Once, twenty-five years ago. There was a fire in this shop.",
+      "ar": "مرة قبل خمس وعشرين سنة. شب حريق في هذا المحل."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Was he hurt?",
+      "ar": "هل أصيب؟"
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "He carried a child out of the smoke. It was his face, Daniel.",
+      "ar": "حمل طفلًا من وسط الدخان. الإصابة في وجهه يا دانيال."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Now Daniel understands why there is only one small lamp in the bakery.",
+      "ar": "يفهم دانيال الآن لماذا ليس في المخبز سوى مصباح صغير واحد."
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "After that, a woman saw him in the street and screamed. He never came out in the light again.",
+      "ar": "بعدها رأته امرأة في الشارع فصرخت. لم يخرج في الضوء مرة أخرى قط."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "And all these people love his bread!",
+      "ar": "وكل هؤلاء الناس يحبون خبزه!"
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "I tell him every week. He says they love the bread, not the baker.",
+      "ar": "أقول له ذلك كل أسبوع. فيقول إنهم يحبون الخبز لا الخباز."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What do the children at school believe?",
+      "choices": [
+       "A ghost makes the bread.",
+       "The bread is magic.",
+       "The shop will close soon."
+      ],
+      "answer": "A ghost makes the bread.",
+      "why": "سأل الولد هل صحيح أن شبحًا يصنع الخبز."
+     },
+     {
+      "q": "How was Mr. Rossi hurt?",
+      "choices": [
+       "He saved a child from a fire.",
+       "He fell down the stairs.",
+       "He had a car accident."
+      ],
+      "answer": "He saved a child from a fire.",
+      "why": "حمل طفلًا من وسط الدخان فأصيب وجهه."
+     },
+     {
+      "q": "Why did he stop going out in the day?",
+      "choices": [
+       "Someone screamed when she saw him.",
+       "The sun hurt his eyes.",
+       "He was too tired from work."
+      ],
+      "answer": "Someone screamed when she saw him.",
+      "why": "رأته امرأة في الشارع فصرخت."
+     }
+    ],
+    "words": [
+     {
+      "en": "flour",
+      "ar": "دقيق"
+     },
+     {
+      "en": "ghost",
+      "ar": "شبح"
+     },
+     {
+      "en": "smoke",
+      "ar": "دخان"
+     },
+     {
+      "en": "understands",
+      "ar": "يفهم"
+     },
+     {
+      "en": "screamed",
+      "ar": "صرخت"
+     }
+    ]
+   },
+   {
+    "title": "The Broken Oven",
+    "titleAr": "الفرن المعطل",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is the night before the Winter Fair. They must make three hundred loaves.",
+      "ar": "إنها الليلة التي تسبق مهرجان الشتاء. عليهما أن يصنعا ثلاثمئة رغيف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At one o'clock, there is a loud bang, and the oven goes cold.",
+      "ar": "في الواحدة يُسمع دوي عالٍ ويبرد الفرن."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "No, no, no. Not tonight!",
+      "ar": "لا، لا، لا. ليس الليلة!"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Can you repair it?",
+      "ar": "هل تستطيع إصلاحه؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "I need a new part. The shops open at nine, and that's too late.",
+      "ar": "أحتاج إلى قطعة جديدة. تفتح المتاجر في التاسعة، وهذا متأخر جدًا."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Then we need other ovens. How many houses are there in this street?",
+      "ar": "إذن نحتاج إلى أفران أخرى. كم بيتًا في هذا الشارع؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "What are you talking about?",
+      "ar": "عمّ تتحدث؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Every house has an oven. We can ask people to help us.",
+      "ar": "في كل بيت فرن. يمكننا أن نطلب من الناس مساعدتنا."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "It's the middle of the night! And they would see me.",
+      "ar": "نحن في منتصف الليل! وسيرونني."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Yes, they would see you.",
+      "ar": "نعم، سيرونك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is very quiet. The bread is growing on the table. It can't wait.",
+      "ar": "يسود صمت شديد. العجين ينتفخ على الطاولة ولا يستطيع الانتظار."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "You told me that bread is alive. If we do nothing, it will die here.",
+      "ar": "قلت لي إن الخبز حي. إن لم نفعل شيئًا فسيموت هنا."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "You don't know what you're asking, boy.",
+      "ar": "أنت لا تدري ما تطلبه يا فتى."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I'm not asking you to knock. I'll knock. Just stand next to me.",
+      "ar": "لا أطلب منك أن تطرق. سأطرق أنا. فقط قف بجانبي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Rossi looks at his hat and his scarf. Then he looks at the bread.",
+      "ar": "ينظر السيد روسي إلى قبعته ووشاحه، ثم ينظر إلى العجين."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He leaves the hat on the chair, and they go out into the snow.",
+      "ar": "يترك القبعة على الكرسي ويخرجان إلى الثلج."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What goes wrong before the fair?",
+      "choices": [
+       "The oven stops working.",
+       "The flour is wet.",
+       "Daniel is ill."
+      ],
+      "answer": "The oven stops working.",
+      "why": "سُمع دوي وبرد الفرن."
+     },
+     {
+      "q": "What is Daniel's idea?",
+      "choices": [
+       "to use the neighbors' ovens",
+       "to buy bread from another town",
+       "to wait until nine o'clock"
+      ],
+      "answer": "to use the neighbors' ovens",
+      "why": "قال إن في كل بيت فرنًا ويمكن طلب المساعدة."
+     },
+     {
+      "q": "What does it mean that Mr. Rossi leaves his hat?",
+      "choices": [
+       "He has decided to be seen.",
+       "He thinks it is warm outside.",
+       "He has forgotten it."
+      ],
+      "answer": "He has decided to be seen.",
+      "why": "كان يغطي وجهه بها، وتركها يعني أنه قبل أن يراه الناس."
+     }
+    ],
+    "words": [
+     {
+      "en": "oven",
+      "ar": "فرن"
+     },
+     {
+      "en": "repair",
+      "ar": "يصلح"
+     },
+     {
+      "en": "middle of the night",
+      "ar": "منتصف الليل"
+     },
+     {
+      "en": "growing",
+      "ar": "ينتفخ"
+     },
+     {
+      "en": "snow",
+      "ar": "ثلج"
+     }
+    ]
+   },
+   {
+    "title": "Twenty Kitchens",
+    "titleAr": "عشرون مطبخًا",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Daniel knocks at number one. A light goes on, and an angry man opens the door.",
+      "ar": "يطرق دانيال باب رقم واحد. يضيء ضوء ويفتح رجل غاضب."
+     },
+     {
+      "speaker": "Man",
+      "voice": "us-male",
+      "text": "Do you know what time it is?",
+      "ar": "هل تعرف كم الساعة؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "It's twenty past one, sir. We're from the bakery, and we need your oven.",
+      "ar": "الواحدة وثلث يا سيدي. نحن من المخبز ونحتاج إلى فرنك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The man looks past him. He sees Mr. Rossi's face in the light.",
+      "ar": "ينظر الرجل خلفه. يرى وجه السيد روسي في الضوء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Nobody speaks. Mr. Rossi doesn't turn away.",
+      "ar": "لا يتكلم أحد. ولا يدير السيد روسي وجهه."
+     },
+     {
+      "speaker": "Man",
+      "voice": "us-male",
+      "text": "You're the baker? You made the bread for my wedding.",
+      "ar": "أنت الخباز؟ أنت صنعت خبز عرسي."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Did I? I hope it was good.",
+      "ar": "حقًا؟ أرجو أنه كان جيدًا."
+     },
+     {
+      "speaker": "Man",
+      "voice": "us-male",
+      "text": "Come in, come in, you're covered in snow! Helen, turn on the oven!",
+      "ar": "تفضلا، تفضلا، الثلج يغطيكما! هيلين، شغّلي الفرن!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "After that, doors open all along the street.",
+      "ar": "بعد ذلك تُفتح الأبواب على طول الشارع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At number seven they are making coffee. At number twelve somebody is singing.",
+      "ar": "في رقم سبعة يُعدون القهوة. وفي رقم اثني عشر أحدهم يغني."
+     },
+     {
+      "speaker": "Mrs. Lane",
+      "voice": "uk-female",
+      "text": "Rossi! You're outside! Without a hat!",
+      "ar": "روسي! أنت في الخارج! بلا قبعة!"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "It's only snow, Mrs. Lane. Take these twelve, and don't open the oven early!",
+      "ar": "إنه مجرد ثلج يا سيدة لين. خذي هذه الاثني عشر ولا تفتحي الفرن قبل الوقت!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He runs from kitchen to kitchen. He touches the bread and shows people how to turn it.",
+      "ar": "يجري من مطبخ إلى مطبخ. يلمس الخبز ويري الناس كيف يقلبونه."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "He's smiling. I've never seen him smile.",
+      "ar": "إنه يبتسم. لم أره يبتسم قط."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "And then, at the last house, a young man opens the door and stops.",
+      "ar": "ثم في البيت الأخير يفتح الباب شاب ويتوقف."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does the first man know Mr. Rossi's work?",
+      "choices": [
+       "from his wedding",
+       "from his school",
+       "from the newspaper"
+      ],
+      "answer": "from his wedding",
+      "why": "قال إن خبز عرسه كان من صنعه."
+     },
+     {
+      "q": "What changes in the street that night?",
+      "choices": [
+       "The neighbors all help.",
+       "The snow stops.",
+       "The police arrive."
+      ],
+      "answer": "The neighbors all help.",
+      "why": "فُتحت الأبواب وشارك الجيران بأفرانهم."
+     },
+     {
+      "q": "What surprises Daniel?",
+      "choices": [
+       "Mr. Rossi is smiling.",
+       "Mrs. Lane is singing.",
+       "The bread is burned."
+      ],
+      "answer": "Mr. Rossi is smiling.",
+      "why": "قال إنه لم يره يبتسم من قبل."
+     }
+    ],
+    "words": [
+     {
+      "en": "angry",
+      "ar": "غاضب"
+     },
+     {
+      "en": "turn away",
+      "ar": "يدير وجهه"
+     },
+     {
+      "en": "wedding",
+      "ar": "عرس"
+     },
+     {
+      "en": "covered in snow",
+      "ar": "مغطى بالثلج"
+     },
+     {
+      "en": "singing",
+      "ar": "يغني"
+     }
+    ]
+   },
+   {
+    "title": "Morning",
+    "titleAr": "الصباح",
+    "lines": [
+     {
+      "speaker": "Adam",
+      "voice": "us-male",
+      "text": "I've wanted to meet you for twenty-five years.",
+      "ar": "أريد أن ألقاك منذ خمس وعشرين سنة."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Do I know you?",
+      "ar": "هل أعرفك؟"
+     },
+     {
+      "speaker": "Adam",
+      "voice": "us-male",
+      "text": "You carried me. I was three years old, and I remember your coat. It smelled of bread.",
+      "ar": "أنت حملتني. كنت في الثالثة وأتذكر معطفك. كانت رائحته رائحة الخبز."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The old baker has to hold the wall.",
+      "ar": "يضطر الخباز العجوز إلى الاستناد إلى الجدار."
+     },
+     {
+      "speaker": "Adam",
+      "voice": "us-male",
+      "text": "My mother looked for you. They told her that you didn't want visitors.",
+      "ar": "بحثت أمي عنك. قالوا لها إنك لا تريد زوارًا."
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "I thought people wanted to forget my face.",
+      "ar": "ظننت أن الناس يريدون أن ينسوا وجهي."
+     },
+     {
+      "speaker": "Adam",
+      "voice": "us-male",
+      "text": "I've looked for it in every crowd.",
+      "ar": "كنت أبحث عنه في كل زحام."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At eight o'clock, three hundred loaves stand on a long table in the square.",
+      "ar": "في الثامنة تصطف ثلاثمئة رغيف على طاولة طويلة في الساحة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The sun comes up over the roofs. It is Mr. Rossi's first morning in twenty-five years.",
+      "ar": "تشرق الشمس فوق السطوح. إنه أول صباح للسيد روسي منذ خمس وعشرين سنة."
+     },
+     {
+      "speaker": "Boy",
+      "voice": "young-male",
+      "text": "Excuse me. Are you the ghost?",
+      "ar": "عفوًا. هل أنت الشبح؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "Yes, I am. And you're the boy who never eats the crust. Mrs. Lane tells me everything.",
+      "ar": "نعم، أنا هو. وأنت الولد الذي لا يأكل قشرة الخبز أبدًا. السيدة لين تخبرني بكل شيء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Tommy laughs, and then he takes a very big bite, crust and all.",
+      "ar": "يضحك تومي ثم يأخذ قضمة كبيرة جدًا مع القشرة."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Are you coming in tonight?",
+      "ar": "هل ستأتي الليلة؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "No. You're the night baker now. Your hands are ready.",
+      "ar": "لا. أنت خباز الليل الآن. يداك جاهزتان."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "And what will you do?",
+      "ar": "وماذا ستفعل أنت؟"
+     },
+     {
+      "speaker": "Mr. Rossi",
+      "voice": "uk-male",
+      "text": "I'll sell the bread. I want to hear what they say.",
+      "ar": "سأبيع الخبز. أريد أن أسمع ما يقولون."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Who is Adam?",
+      "choices": [
+       "the child from the fire",
+       "Mrs. Lane's son",
+       "a new baker"
+      ],
+      "answer": "the child from the fire",
+      "why": "قال You carried me، فهو الطفل الذي أنقذه."
+     },
+     {
+      "q": "Why did Adam's mother never meet Mr. Rossi?",
+      "choices": [
+       "People said he didn't want visitors.",
+       "She moved to another country.",
+       "She was still very angry with him."
+      ],
+      "answer": "People said he didn't want visitors.",
+      "why": "قيل لها إنه لا يريد زوارًا."
+     },
+     {
+      "q": "What will Mr. Rossi do now?",
+      "choices": [
+       "sell bread in the daytime",
+       "open a second shop in town",
+       "work every night"
+      ],
+      "answer": "sell bread in the daytime",
+      "why": "يريد أن يبيع الخبز ويسمع ما يقوله الناس."
+     }
+    ],
+    "words": [
+     {
+      "en": "remember",
+      "ar": "يتذكر"
+     },
+     {
+      "en": "visitors",
+      "ar": "زوار"
+     },
+     {
+      "en": "crowd",
+      "ar": "زحام"
+     },
+     {
+      "en": "square",
+      "ar": "ساحة"
+     },
+     {
+      "en": "crust",
+      "ar": "قشرة الخبز"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

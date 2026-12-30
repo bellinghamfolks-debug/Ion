@@ -1,0 +1,952 @@
+{
+ "doc": {
+  "title": "What the River Kept",
+  "titleAr": "ما أبقاه النهر",
+  "blurbAr": "بعد أربعين سنة يكشف الجفاف عن قرية أغرقها سد. فتعود إليها عائلة انقسمت يوم الرحيل ولم تتصالح منذ ذلك الحين.",
+  "chapters": [
+   {
+    "title": "The Water Goes Down",
+    "titleAr": "الماء ينخفض",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "In the third summer without rain, the church tower came up out of the lake, and people drove for hours to photograph it.",
+      "ar": "في الصيف الثالث بلا مطر خرج برج الكنيسة من البحيرة، وقاد الناس سياراتهم ساعات لتصويره."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Rosa Alder saw it on the evening news, between a report on wheat prices and an advertisement for swimming pools.",
+      "ar": "رأته روزا ألدر في نشرة المساء، بين تقرير عن أسعار القمح وإعلان عن أحواض السباحة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She was fifty-one, and she had been eleven when the valley was flooded; she recognized the crack above the door before she recognized the church.",
+      "ar": "كانت في الحادية والخمسين، وكانت في الحادية عشرة حين غُمر الوادي؛ عرفت الشق فوق الباب قبل أن تعرف الكنيسة."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Danny, are you watching this?",
+      "ar": "داني، هل تشاهد هذا؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I turned it off.",
+      "ar": "لقد أطفأته."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "You can see the mill. You can practically see our gate.",
+      "ar": "تُرى الطاحونة. تكاد تُرى بوابتنا."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "It's a pile of mud, Rosa. It was a pile of mud when we left, and it hasn't improved.",
+      "ar": "إنها كومة طين يا روزا. كانت كومة طين حين رحلنا ولم تتحسن."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Her brother had a gift for closing a subject. He had learned it from their father, whom he otherwise never mentioned.",
+      "ar": "كان لأخيها موهبة في إغلاق أي موضوع. تعلمها من أبيهما الذي لا يذكره فيما عدا ذلك أبدًا."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "The authority says it'll be dry for six weeks at most. After that, they expect the autumn rain.",
+      "ar": "تقول الهيئة إنها ستبقى جافة ستة أسابيع على الأكثر. بعدها يتوقعون مطر الخريف."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Good. Then in six weeks this conversation will be over.",
+      "ar": "جيد. إذن ينتهي هذا الحديث بعد ستة أسابيع."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Mom would have wanted to see it.",
+      "ar": "كانت أمي ستود أن تراها."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Mom would have wanted a great many things.",
+      "ar": "كانت أمي ستود أشياء كثيرة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Neither of them spoke of the third person who might have an opinion.",
+      "ar": "لم يذكر أي منهما الشخص الثالث الذي قد يكون له رأي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Their uncle Walter lived ninety minutes away, and he had not been invited to a wedding, a christening or a funeral since 1984.",
+      "ar": "كان عمهما والتر يعيش على بعد ساعة ونصف، ولم يُدعَ إلى عرس ولا تعميد ولا جنازة منذ عام 1984."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Walter was the one who had signed first.",
+      "ar": "كان والتر أول من وقّع."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How did Rosa learn that the village had reappeared?",
+      "choices": [
+       "from a news report",
+       "from a letter by her uncle",
+       "from a neighbor's photograph"
+      ],
+      "answer": "from a news report",
+      "why": "رأته في نشرة المساء."
+     },
+     {
+      "q": "How does Daniel react to the news?",
+      "choices": [
+       "He refuses to discuss it.",
+       "He offers to drive her there.",
+       "He begins to cry quietly."
+      ],
+      "answer": "He refuses to discuss it.",
+      "why": "قال إنه أطفأ التلفاز وإنها كومة طين."
+     },
+     {
+      "q": "What does the last line suggest about Walter?",
+      "choices": [
+       "The family blames him for something.",
+       "He was the oldest man in the village.",
+       "He is about to sell his house."
+      ],
+      "answer": "The family blames him for something.",
+      "why": "كان أول من وقّع، ولم يُدعَ إلى أي مناسبة منذ ذلك الحين."
+     }
+    ],
+    "words": [
+     {
+      "en": "flooded",
+      "ar": "غُمر بالماء"
+     },
+     {
+      "en": "crack",
+      "ar": "شق"
+     },
+     {
+      "en": "authority",
+      "ar": "هيئة"
+     },
+     {
+      "en": "opinion",
+      "ar": "رأي"
+     },
+     {
+      "en": "funeral",
+      "ar": "جنازة"
+     }
+    ]
+   },
+   {
+    "title": "The First Signature",
+    "titleAr": "التوقيع الأول",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Every family has a version of its history that is told at the table, and another that is told in the car on the way home.",
+      "ar": "لكل عائلة رواية لتاريخها تُحكى على المائدة، وأخرى تُحكى في السيارة في طريق العودة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "In the version Rosa had grown up with, the village had stood together against the dam until one man took the company's money.",
+      "ar": "في الرواية التي نشأت عليها روزا وقفت القرية معًا ضد السد حتى أخذ رجل واحد مال الشركة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Once Walter Alder had signed, the others had lost heart, and within a month the whole valley was sold.",
+      "ar": "وما إن وقّع والتر ألدر حتى فقد الآخرون العزيمة، وخلال شهر بيع الوادي كله."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Her father never spoke to his brother again. He died of it, her mother used to say, only slowly.",
+      "ar": "لم يكلم أبوها أخاه بعدها قط. كانت أمها تقول إنه مات بسبب ذلك، ولكن ببطء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "And yet, on a Sunday in August, Rosa found herself standing at Walter's door with a cake that she couldn't remember deciding to buy.",
+      "ar": "ومع ذلك وجدت روزا نفسها ذات أحد من أغسطس واقفة عند باب والتر ومعها كعكة لا تذكر أنها قررت شراءها."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "You've got your mother's way of standing. As if you'd already started to leave.",
+      "ar": "لديك طريقة أمك في الوقوف. كأنك بدأت المغادرة بالفعل."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "You recognized me.",
+      "ar": "لقد عرفتني."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "I've been to all your school plays. I sat at the back. Come in, before the neighbors count us.",
+      "ar": "حضرت كل مسرحياتك المدرسية. كنت أجلس في الخلف. ادخلي قبل أن يعدّنا الجيران."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The room was almost bare. On the wall there was a single photograph: two boys on a gate, squinting into the sun.",
+      "ar": "كانت الغرفة شبه خالية. على الجدار صورة واحدة: ولدان على بوابة يضيقان أعينهما في وجه الشمس."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "They say that you can walk to the house now.",
+      "ar": "يقولون إنه يمكن المشي إلى البيت الآن."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "I know. I went on Thursday, and again on Friday. I haven't got as far as the gate.",
+      "ar": "أعرف. ذهبت يوم الخميس ثم الجمعة. لم أصل إلى البوابة."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Why not?",
+      "ar": "لماذا؟"
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "It turns out that you can be seventy-eight and still be afraid of your brother.",
+      "ar": "يتضح أن المرء قد يكون في الثامنة والسبعين وما زال يخاف من أخيه."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Uncle Walter, was it worth it? The money?",
+      "ar": "عمي والتر، هل كان المال يستحق ذلك؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He cut the cake into very exact slices before he answered, and when he did, his voice was perfectly mild.",
+      "ar": "قطّع الكعكة شرائح دقيقة جدًا قبل أن يجيب، وحين أجاب كان صوته هادئًا تمامًا."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "Is that what he told you? That I did it for the money?",
+      "ar": "أهذا ما قاله لكم؟ إنني فعلتها من أجل المال؟"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the family story about the dam?",
+      "choices": [
+       "Walter's signature broke the resistance.",
+       "The company had used force.",
+       "The river had flooded without warning."
+      ],
+      "answer": "Walter's signature broke the resistance.",
+      "why": "بعد توقيعه فقد الآخرون العزيمة وبيع الوادي."
+     },
+     {
+      "q": "What does Walter reveal about the past years?",
+      "choices": [
+       "He had watched Rosa from a distance.",
+       "He had written to her every month.",
+       "He had moved away to another country."
+      ],
+      "answer": "He had watched Rosa from a distance.",
+      "why": "حضر مسرحياتها المدرسية وجلس في الخلف."
+     },
+     {
+      "q": "What does his final question imply?",
+      "choices": [
+       "The story she knows may be wrong.",
+       "He has forgotten what happened.",
+       "He regrets having spent the money."
+      ],
+      "answer": "The story she knows may be wrong.",
+      "why": "سؤاله يوحي بأن الرواية التي سمعتها غير صحيحة."
+     }
+    ],
+    "words": [
+     {
+      "en": "version",
+      "ar": "رواية"
+     },
+     {
+      "en": "dam",
+      "ar": "سد"
+     },
+     {
+      "en": "slowly",
+      "ar": "ببطء"
+     },
+     {
+      "en": "bare",
+      "ar": "خالٍ"
+     },
+     {
+      "en": "slices",
+      "ar": "شرائح"
+     }
+    ]
+   },
+   {
+    "title": "Mud and Memory",
+    "titleAr": "طين وذاكرة",
+    "lines": [
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "He wouldn't tell me. He said it wasn't his to tell, and then he asked whether you still collected stamps.",
+      "ar": "لم يرد أن يخبرني. قال إن الأمر ليس له أن يحكيه، ثم سأل هل ما زلت تجمع الطوابع."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "You went to see him. Behind my back.",
+      "ar": "ذهبتِ لرؤيته. من وراء ظهري."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "I'm telling you to your face. Come with me tomorrow, Danny. If it's only mud, you'll have lost nothing but a morning.",
+      "ar": "أنا أقولها لك في وجهك. تعال معي غدًا يا داني. إن لم تكن إلا طينًا فلن تخسر سوى صباح."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He came. He brought the wrong shoes and a bad temper, and by nine o'clock he had lost them both.",
+      "ar": "جاء. أحضر حذاء غير مناسب ومزاجًا سيئًا، وبحلول التاسعة كان قد فقد كليهما."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The road was still there. Forty years under water had done it less harm than one winter of trucks.",
+      "ar": "كان الطريق ما زال هناك. أربعون سنة تحت الماء آذته أقل مما يؤذيه شتاء واحد من الشاحنات."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "That was the baker's. He used to throw us the burned ones.",
+      "ar": "كان ذلك محل الخباز. كان يرمي إلينا الأرغفة المحترقة."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "I thought you didn't remember anything.",
+      "ar": "ظننت أنك لا تتذكر شيئًا."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I said that it was mud. I never said that I didn't remember.",
+      "ar": "قلت إنها طين. لم أقل قط إنني لا أتذكر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The walls of the village stood no higher than their knees, so that they looked down into the rooms like giants, or like gods with no particular power.",
+      "ar": "لم تكن جدران القرية أعلى من الركبة، فكانا ينظران إلى الغرف من علٍ كعملاقين، أو كآلهة بلا قوة تُذكر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "In the third house from the bridge, the kitchen tiles were blue and white, and someone had scratched two heights into the stone beside the door.",
+      "ar": "في البيت الثالث بعد الجسر كان بلاط المطبخ أزرق وأبيض، وقد خدش أحدهم علامتي طول على الحجر بجانب الباب."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "That's me. And that's you. You were furious because I was taller.",
+      "ar": "هذه أنا. وهذا أنت. كنت غاضبًا لأني كنت أطول."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "You were standing on your toes.",
+      "ar": "كنتِ واقفة على أطراف أصابعك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He knelt down in the mud, which surprised both of them, and put his hand flat against the lower mark.",
+      "ar": "جثا في الطين، ففاجأهما ذلك معًا، ووضع كفه على العلامة السفلى."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It was from there, with his face close to the wall, that he noticed the loose stone.",
+      "ar": "ومن هناك، ووجهه قريب من الجدار، لاحظ الحجر المرتخي."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Rosa. Did Dad ever say anything about a box?",
+      "ar": "روزا. هل ذكر أبي يومًا شيئًا عن صندوق؟"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does Daniel agree to go?",
+      "choices": [
+       "He has little to lose but time.",
+       "He wants to find his old stamps.",
+       "He has been paid to take pictures."
+      ],
+      "answer": "He has little to lose but time.",
+      "why": "قالت له إنه إن لم تكن إلا طينًا فلن يخسر سوى صباح."
+     },
+     {
+      "q": "What do the marks beside the door show?",
+      "choices": [
+       "how tall the children had been",
+       "how high the water had risen",
+       "how many families lived there"
+      ],
+      "answer": "how tall the children had been",
+      "why": "كانت علامتا طول روزا ودانيال."
+     },
+     {
+      "q": "How does Daniel's behavior contradict his words?",
+      "choices": [
+       "He remembers more than he admitted.",
+       "He refuses to enter the kitchen.",
+       "He blames his sister for the mud."
+      ],
+      "answer": "He remembers more than he admitted.",
+      "why": "بدا كأنه لا يهتم، ثم تذكر الخباز وجثا عند علامته."
+     }
+    ],
+    "words": [
+     {
+      "en": "temper",
+      "ar": "مزاج"
+     },
+     {
+      "en": "burned",
+      "ar": "محترق"
+     },
+     {
+      "en": "tiles",
+      "ar": "بلاط"
+     },
+     {
+      "en": "furious",
+      "ar": "غاضب جدًا"
+     },
+     {
+      "en": "noticed",
+      "ar": "لاحظ"
+     }
+    ]
+   },
+   {
+    "title": "The Tin Box",
+    "titleAr": "العلبة المعدنية",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It had been wrapped in oilcloth and sealed with wax, by a man who evidently expected it to be under water for a long time.",
+      "ar": "كانت ملفوفة بقماش مشمع ومختومة بالشمع، على يد رجل يتوقع بوضوح أن تبقى تحت الماء طويلًا."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "That's his knot. He tied everything like that. You needed a knife to open a birthday present.",
+      "ar": "هذه عقدته. كان يربط كل شيء هكذا. كنت تحتاج إلى سكين لفتح هدية عيد ميلاد."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Inside lay a doctor's bill, a bank letter and three pages in their father's upright, unforgiving hand.",
+      "ar": "في داخلها كانت فاتورة طبيب ورسالة من البنك وثلاث صفحات بخط أبيهما القائم الصارم."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "The bill's from the children's hospital. March 1984. It's for you, Danny.",
+      "ar": "الفاتورة من مستشفى الأطفال. مارس 1984. إنها لك يا داني."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I had pneumonia. I was in for two weeks.",
+      "ar": "كان لدي التهاب رئوي. بقيت هناك أسبوعين."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "It says heart surgery. It says seven weeks.",
+      "ar": "مكتوب هنا جراحة قلب. ومكتوب سبعة أسابيع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He put his hand, without seeming to know it, on the scar that he had always been told came from a fall.",
+      "ar": "وضع يده، دون أن يبدو أنه يدري، على الندبة التي قيل له دائمًا إنها من سقطة."
+     },
+     {
+      "speaker": "Father",
+      "voice": "us-male",
+      "text": "\"I am writing this down because I shall never have the courage to say it.\"",
+      "ar": "«أكتب هذا لأنني لن أملك الشجاعة أبدًا لقوله»."
+     },
+     {
+      "speaker": "Father",
+      "voice": "us-male",
+      "text": "\"The bank refused me twice. I went to the company at night, and I asked them what they would pay for my land, and they told me: nothing, until the first man signs in public.\"",
+      "ar": "«رفضني البنك مرتين. ذهبت إلى الشركة ليلًا وسألتهم كم يدفعون ثمن أرضي، فقالوا لي: لا شيء، حتى يوقّع أول رجل علنًا»."
+     },
+     {
+      "speaker": "Father",
+      "voice": "us-male",
+      "text": "\"I had made speeches. I had called every man who hesitated a traitor. I could not be the first.\"",
+      "ar": "«كنت قد ألقيت الخطب، ووصفت كل من تردد بالخائن. لم أستطع أن أكون الأول»."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Oh, Dad.",
+      "ar": "آه يا أبي."
+     },
+     {
+      "speaker": "Father",
+      "voice": "us-male",
+      "text": "\"Walter said, 'Then let it be me. I've no children to be ashamed of me.' He signed on the Monday. The surgeon was paid on the Wednesday.\"",
+      "ar": "«قال والتر: ليكن أنا إذن. ليس لدي أولاد يخجلون بي. وقّع يوم الاثنين. ودُفع أجر الجراح يوم الأربعاء»."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Far off, on what had once been the opposite shore, a child was throwing stones, and there was no water for them to fall into.",
+      "ar": "بعيدًا، على ما كان يومًا الضفة المقابلة، كان طفل يرمي الحجارة ولا ماء تسقط فيه."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Forty years. I crossed the street to avoid that man. I taught my sons to do it.",
+      "ar": "أربعون سنة. كنت أعبر الشارع لأتجنب ذلك الرجل. وعلمت أبنائي أن يفعلوا ذلك."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "There's one more line.",
+      "ar": "بقي سطر واحد."
+     },
+     {
+      "speaker": "Father",
+      "voice": "us-male",
+      "text": "\"He asked me for only one thing in return: that the boy should never know what he had cost.\"",
+      "ar": "«لم يطلب مني في المقابل سوى شيء واحد: ألا يعرف الولد أبدًا كم كلف»."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the money really needed for?",
+      "choices": [
+       "an operation on Daniel's heart",
+       "a new house outside the valley",
+       "the debts of Walter's farm"
+      ],
+      "answer": "an operation on Daniel's heart",
+      "why": "الفاتورة من مستشفى الأطفال لجراحة قلب دانيال."
+     },
+     {
+      "q": "Why couldn't the father sign first?",
+      "choices": [
+       "He had publicly condemned those who gave in.",
+       "He did not legally own any land.",
+       "He was in the hospital with his son."
+      ],
+      "answer": "He had publicly condemned those who gave in.",
+      "why": "ألقى الخطب ووصف المترددين بالخونة فلم يستطع أن يكون الأول."
+     },
+     {
+      "q": "What did Walter ask for?",
+      "choices": [
+       "that Daniel should not be told",
+       "that his brother should pay him back",
+       "that the village should be rebuilt"
+      ],
+      "answer": "that Daniel should not be told",
+      "why": "طلب ألا يعرف الولد كم كلف."
+     }
+    ],
+    "words": [
+     {
+      "en": "knot",
+      "ar": "عقدة"
+     },
+     {
+      "en": "surgery",
+      "ar": "جراحة"
+     },
+     {
+      "en": "scar",
+      "ar": "ندبة"
+     },
+     {
+      "en": "courage",
+      "ar": "شجاعة"
+     },
+     {
+      "en": "traitor",
+      "ar": "خائن"
+     }
+    ]
+   },
+   {
+    "title": "The Hardest Mile",
+    "titleAr": "أصعب ميل",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is one thing to discover that you have wronged a man, and quite another to ring his bell.",
+      "ar": "أن تكتشف أنك ظلمت رجلًا شيء، وأن تدق جرس بابه شيء آخر تمامًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Daniel drove past the house four times. On the fifth, Rosa pulled up the handbrake herself.",
+      "ar": "مر دانيال أمام البيت أربع مرات. وفي الخامسة سحبت روزا فرامل اليد بنفسها."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "What do I even say? \"Sorry about the last four decades\"?",
+      "ar": "ماذا أقول أصلًا؟ «آسف على العقود الأربعة الماضية»؟"
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "It'd be a start.",
+      "ar": "ستكون بداية."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Walter was in the garden, tying up beans, and he went on tying them for some time after he had seen who it was.",
+      "ar": "كان والتر في الحديقة يربط الفاصوليا، وظل يربطها بعض الوقت بعد أن رأى من القادم."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "Well. You've got his shoulders.",
+      "ar": "حسنًا. لديك كتفاه."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I've got his handwriting as well. We found the box.",
+      "ar": "ولدي خطه أيضًا. وجدنا الصندوق."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The old man's hands stopped.",
+      "ar": "توقفت يدا العجوز."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "He promised me that he'd burn that.",
+      "ar": "وعدني أنه سيحرقه."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Why didn't you say something? When he died, at least. You could have had us back!",
+      "ar": "لماذا لم تقل شيئًا؟ عندما مات على الأقل. كان بإمكانك أن تستعيدنا!"
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "And have you bury your father twice? He was the hero of the valley. It was all he'd managed to save.",
+      "ar": "وأجعلك تدفن أباك مرتين؟ كان بطل الوادي. كان ذلك كل ما استطاع إنقاذه."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "At your expense.",
+      "ar": "على حسابك."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "I thought so, for the first ten years. After that, I noticed that you'd learned to ride a bicycle, and it seemed a fair price.",
+      "ar": "ظننت ذلك في السنوات العشر الأولى. بعدها لاحظت أنك تعلمت ركوب الدراجة، وبدا الثمن عادلًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Daniel, who had a gift for closing subjects, opened his mouth and found that it had deserted him.",
+      "ar": "فتح دانيال، صاحب موهبة إغلاق المواضيع، فمه فوجد أن موهبته خذلته."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "I don't know how to thank you for this. I'm not sure that I'm not angry with you.",
+      "ar": "لا أدري كيف أشكرك على هذا. ولست متأكدًا من أنني لست غاضبًا منك."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "Be angry, by all means. It's a sign of good circulation.",
+      "ar": "اغضب كما تشاء. إنها علامة على دورة دموية جيدة."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Have you still not been to the gate?",
+      "ar": "أما زلت لم تصل إلى البوابة؟"
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "I've been waiting for somebody to go with.",
+      "ar": "كنت أنتظر من أذهب معه."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why had Walter kept silent after his brother's death?",
+      "choices": [
+       "He wanted to protect his brother's reputation.",
+       "He had signed an agreement with the company.",
+       "He believed that nobody would listen to him."
+      ],
+      "answer": "He wanted to protect his brother's reputation.",
+      "why": "كان أخوه بطل الوادي، ولم يرد أن يدفنوه مرتين."
+     },
+     {
+      "q": "What made the sacrifice seem fair to Walter?",
+      "choices": [
+       "seeing the boy grow up healthy",
+       "receiving a very large sum of money",
+       "being praised by the villagers"
+      ],
+      "answer": "seeing the boy grow up healthy",
+      "why": "رأى دانيال يركب الدراجة فبدا الثمن عادلًا."
+     },
+     {
+      "q": "How would you describe Daniel's feelings?",
+      "choices": [
+       "gratitude mixed with anger",
+       "complete indifference to his uncle",
+       "simple and immediate joy"
+      ],
+      "answer": "gratitude mixed with anger",
+      "why": "قال إنه لا يدري كيف يشكره وليس متأكدًا من أنه ليس غاضبًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "discover",
+      "ar": "يكتشف"
+     },
+     {
+      "en": "beans",
+      "ar": "فاصوليا"
+     },
+     {
+      "en": "bury",
+      "ar": "يدفن"
+     },
+     {
+      "en": "expense",
+      "ar": "حساب"
+     },
+     {
+      "en": "fair price",
+      "ar": "ثمن عادل"
+     }
+    ]
+   },
+   {
+    "title": "Before the Rain",
+    "titleAr": "قبل المطر",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They went on the last dry Saturday in September: the three of them, Daniel's two sons and a folding chair.",
+      "ar": "ذهبوا في آخر سبت جاف من سبتمبر: ثلاثتهم وابنا دانيال وكرسي قابل للطي."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "I don't need a chair.",
+      "ar": "لا أحتاج إلى كرسي."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "It isn't for you. It's for the cake.",
+      "ar": "ليس لك. إنه للكعكة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The gate had no fence on either side of it any longer. It stood alone in the mud, shut, like a remark that nobody had answered.",
+      "ar": "لم يعد للبوابة سياج على أي من جانبيها. كانت واقفة وحدها في الطين مغلقة، كملاحظة لم يرد عليها أحد."
+     },
+     {
+      "speaker": "Boy",
+      "voice": "young-male",
+      "text": "You could just walk around it.",
+      "ar": "يمكنك أن تلتف حولها ببساطة."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "You could. But that isn't what it's for.",
+      "ar": "يمكنك ذلك. لكن ليس هذا ما صُنعت له."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He laid his palm on the top bar, where two boys had once sat squinting into the sun, and he pushed.",
+      "ar": "وضع كفه على العارضة العليا، حيث جلس يومًا ولدان يضيقان أعينهما في وجه الشمس، ودفع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "After forty years under a lake, it opened with no more than a sigh.",
+      "ar": "بعد أربعين سنة تحت بحيرة انفتحت بما لا يزيد على تنهيدة."
+     },
+     {
+      "speaker": "Walter",
+      "voice": "uk-male",
+      "text": "He oiled it. The night before we left, he went out in the dark and oiled it. I thought that he'd lost his mind.",
+      "ar": "لقد زيّتها. في الليلة التي سبقت رحيلنا خرج في الظلام وزيّتها. ظننت أنه فقد عقله."
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Maybe he thought that somebody might come back.",
+      "ar": "ربما ظن أن أحدًا قد يعود."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They ate the cake in the kitchen with the blue and white floor. The boys measured themselves against the wall and argued about toes.",
+      "ar": "أكلوا الكعكة في المطبخ ذي الأرضية الزرقاء والبيضاء. قاس الولدان طوليهما على الجدار وتجادلا حول أطراف الأصابع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Before they left, Daniel took a nail and scratched a third line, a good deal higher than the others.",
+      "ar": "قبل أن يغادروا أخذ دانيال مسمارًا وخدش خطًا ثالثًا أعلى من الآخرين بكثير."
+     },
+     {
+      "speaker": "Rosa",
+      "voice": "us-female",
+      "text": "Who's that supposed to be?",
+      "ar": "من يُفترض أن يكون هذا؟"
+     },
+     {
+      "speaker": "Daniel",
+      "voice": "us-male",
+      "text": "Him. Stand up straight, Uncle Walter.",
+      "ar": "هو. قف مستقيمًا يا عم والتر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The rain came on Tuesday, first as a rumor and then as a fact.",
+      "ar": "جاء المطر يوم الثلاثاء، شائعة في البداية ثم حقيقة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "By November, there was only the tower, and by Christmas not even that.",
+      "ar": "بحلول نوفمبر لم يبقَ سوى البرج، وبحلول نهاية ديسمبر لم يبقَ حتى هو."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "But on a clear day, if you know where to look, you can lean over the side of a boat and see, a long way down, a gate standing open.",
+      "ar": "لكن في يوم صافٍ، إن كنت تعرف أين تنظر، يمكنك أن تنحني على حافة قارب فترى في العمق البعيد بوابة مفتوحة."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does Walter refuse to walk around the gate?",
+      "choices": [
+       "Opening it matters to him.",
+       "The mud beside it is too deep.",
+       "He wants to test its strength."
+      ],
+      "answer": "Opening it matters to him.",
+      "why": "قال إن الالتفاف حولها ليس ما صُنعت له، ففتحها يعني له الكثير."
+     },
+     {
+      "q": "What does the oiled gate suggest about the father?",
+      "choices": [
+       "He secretly hoped for a return.",
+       "He had planned to sell it later.",
+       "He had been afraid of the noise."
+      ],
+      "answer": "He secretly hoped for a return.",
+      "why": "زيّتها في الليلة الأخيرة كأن أحدًا سيعود."
+     },
+     {
+      "q": "What does the third line on the wall mean?",
+      "choices": [
+       "Walter belongs to the family again.",
+       "The boys have grown taller than him.",
+       "The water will soon reach that height."
+      ],
+      "answer": "Walter belongs to the family again.",
+      "why": "سجل دانيال طول عمه على جدار العائلة فأعاده إليها."
+     }
+    ],
+    "words": [
+     {
+      "en": "fence",
+      "ar": "سياج"
+     },
+     {
+      "en": "remark",
+      "ar": "ملاحظة"
+     },
+     {
+      "en": "sigh",
+      "ar": "تنهيدة"
+     },
+     {
+      "en": "argued",
+      "ar": "تجادل"
+     },
+     {
+      "en": "rumor",
+      "ar": "شائعة"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

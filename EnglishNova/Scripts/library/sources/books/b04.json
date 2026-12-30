@@ -1,0 +1,910 @@
+{
+ "doc": {
+  "title": "Letters from the Lighthouse",
+  "titleAr": "رسائل من المنارة",
+  "blurbAr": "يقضي نوح الصيف في منارة جده فيجد رسائل قديمة لم تُرسل قط. كاتبها يعد شخصًا مجهولًا بأنه سيعود.",
+  "chapters": [
+   {
+    "title": "A Summer Without a Phone",
+    "titleAr": "صيف بلا هاتف",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah's phone fell into the sea before the boat reached the island.",
+      "ar": "سقط هاتف نوح في البحر قبل أن يصل القارب إلى الجزيرة."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "That's the best thing that could happen to a phone.",
+      "ar": "هذا أفضل ما يمكن أن يحدث لهاتف."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "It isn't funny, Grandpa. I'm here for six weeks!",
+      "ar": "هذا ليس مضحكًا يا جدي. سأبقى هنا ستة أسابيع!"
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "I've been here for thirty years. You'll live.",
+      "ar": "أنا هنا منذ ثلاثين سنة. ستعيش."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The lighthouse is tall and white, and there is no other house on the island.",
+      "ar": "المنارة طويلة وبيضاء، ولا يوجد بيت آخر على الجزيرة."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "What do you do all day?",
+      "ar": "ماذا تفعل طوال اليوم؟"
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "I clean the glass, I write down the weather and I feed the goat.",
+      "ar": "أنظف الزجاج، وأدوّن حالة الطقس، وأطعم العنزة."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "You've got a goat?",
+      "ar": "لديك عنزة؟"
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "She thinks that she's got me.",
+      "ar": "هي تظن أنها هي من تملكني."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah's room is under the stairs. The floor makes a noise when he walks.",
+      "ar": "غرفة نوح تحت الدرج. تصدر الأرضية صوتًا حين يمشي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the third night, he can't sleep, and he counts the sounds.",
+      "ar": "في الليلة الثالثة لا يستطيع النوم فيعد الأصوات."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The wind, the sea, the goat. And one board in the floor that sounds empty.",
+      "ar": "الريح والبحر والعنزة. ولوح في الأرضية يبدو صوته أجوف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He lifts it with a spoon. Under the board, there is a tin box.",
+      "ar": "يرفعه بملعقة. تحت اللوح علبة معدنية."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Inside are eleven letters. Nobody has ever opened them.",
+      "ar": "في داخلها إحدى عشرة رسالة لم يفتحها أحد قط."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What happened to Noah's phone?",
+      "choices": [
+       "It fell into the sea.",
+       "His grandfather took it.",
+       "The goat ate it."
+      ],
+      "answer": "It fell into the sea.",
+      "why": "سقط الهاتف في البحر قبل الوصول."
+     },
+     {
+      "q": "How does Noah find the box?",
+      "choices": [
+       "One board sounds different.",
+       "His grandfather shows him.",
+       "He sees a light."
+      ],
+      "answer": "One board sounds different.",
+      "why": "سمع أن أحد ألواح الأرضية يبدو أجوف."
+     },
+     {
+      "q": "What is special about the letters?",
+      "choices": [
+       "They were never opened.",
+       "They are written to Noah.",
+       "They are all empty."
+      ],
+      "answer": "They were never opened.",
+      "why": "لم يفتحها أحد قط."
+     }
+    ],
+    "words": [
+     {
+      "en": "island",
+      "ar": "جزيرة"
+     },
+     {
+      "en": "lighthouse",
+      "ar": "منارة"
+     },
+     {
+      "en": "weather",
+      "ar": "طقس"
+     },
+     {
+      "en": "goat",
+      "ar": "عنزة"
+     },
+     {
+      "en": "board",
+      "ar": "لوح خشبي"
+     }
+    ]
+   },
+   {
+    "title": "Dear Clara",
+    "titleAr": "عزيزتي كلارا",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah brings the box to breakfast and puts it next to the bread.",
+      "ar": "يحضر نوح العلبة إلى الإفطار ويضعها بجانب الخبز."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Where did you get that?",
+      "ar": "من أين جئت بهذه؟"
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Under my floor. They're all to the same person. \"Miss Clara Finch.\"",
+      "ar": "من تحت أرضية غرفتي. كلها إلى الشخص نفسه. «الآنسة كلارا فينش»."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "I've never heard of her. The keeper before me was called Edward Hale.",
+      "ar": "لم أسمع بها قط. حارس المنارة الذي سبقني كان اسمه إدوارد هيل."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Can we open one?",
+      "ar": "هل نفتح واحدة؟"
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Letters belong to people, Noah.",
+      "ar": "الرسائل ملك لأصحابها يا نوح."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "But they're from 1958! Maybe she's still waiting for them.",
+      "ar": "لكنها من عام 1958! ربما ما زالت تنتظرها."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Grandpa thinks about it. He drinks a whole cup of coffee first.",
+      "ar": "يفكر الجد. يشرب فنجان قهوة كاملًا أولًا."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "One. Only one, and only to learn where she lives.",
+      "ar": "واحدة. واحدة فقط، ولنعرف أين تعيش فحسب."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The paper is thin and yellow. Noah reads slowly.",
+      "ar": "الورقة رقيقة وصفراء. يقرأ نوح ببطء."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "\"Dear Clara, the boat didn't come again this week. I can't send this, but I'll write anyway.\"",
+      "ar": "«عزيزتي كلارا، لم يأتِ القارب هذا الأسبوع أيضًا. لا أستطيع إرسال هذه، لكني سأكتب على أي حال»."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "\"Please don't marry him. Wait for me until the spring.\"",
+      "ar": "«أرجوك لا تتزوجيه. انتظريني حتى الربيع»."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Oh, Edward.",
+      "ar": "آه يا إدوارد."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "And he never sent them? Not one?",
+      "ar": "ولم يرسلها قط؟ ولا واحدة؟"
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "There were terrible storms that winter. The boat stopped for four months.",
+      "ar": "كانت هناك عواصف رهيبة ذلك الشتاء. توقف القارب أربعة أشهر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Who wrote the letters?",
+      "choices": [
+       "the keeper before Grandpa",
+       "Noah's father",
+       "a man on the boat"
+      ],
+      "answer": "the keeper before Grandpa",
+      "why": "كاتبها إدوارد هيل، الحارس الذي سبق الجد."
+     },
+     {
+      "q": "What does Edward ask Clara to do?",
+      "choices": [
+       "to wait for him",
+       "to send him food",
+       "to visit the island"
+      ],
+      "answer": "to wait for him",
+      "why": "طلب منها أن تنتظره حتى الربيع."
+     },
+     {
+      "q": "Why couldn't Edward send the letters?",
+      "choices": [
+       "The boat didn't come.",
+       "He had no money.",
+       "He lost her address."
+      ],
+      "answer": "The boat didn't come.",
+      "why": "توقف القارب أربعة أشهر بسبب العواصف."
+     }
+    ],
+    "words": [
+     {
+      "en": "keeper",
+      "ar": "حارس"
+     },
+     {
+      "en": "belong to",
+      "ar": "ملك لـ"
+     },
+     {
+      "en": "marry",
+      "ar": "يتزوج"
+     },
+     {
+      "en": "spring",
+      "ar": "ربيع"
+     },
+     {
+      "en": "storms",
+      "ar": "عواصف"
+     }
+    ]
+   },
+   {
+    "title": "The Woman at the Post Office",
+    "titleAr": "المرأة في مكتب البريد",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On Saturday, they take the boat to town. Grandpa needs lamp oil, and Noah needs answers.",
+      "ar": "يوم السبت يركبان القارب إلى البلدة. الجد يحتاج إلى زيت للمصباح ونوح يحتاج إلى أجوبة."
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "Clara Finch? There's been no Finch here since I was a girl.",
+      "ar": "كلارا فينش؟ لم يعد هنا أحد من آل فينش منذ كنت طفلة."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Did she get married?",
+      "ar": "هل تزوجت؟"
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "Oh, that was a big story. She was going to marry the doctor's son.",
+      "ar": "كانت تلك قصة كبيرة. كانت ستتزوج ابن الطبيب."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Going to?",
+      "ar": "كانت؟"
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "On the morning of the wedding, she put on her coat and took a train. She never came back.",
+      "ar": "في صباح العرس لبست معطفها وركبت قطارًا، ولم تعد قط."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "When was that?",
+      "ar": "متى كان ذلك؟"
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "It was in March, I believe. March of 1959.",
+      "ar": "في مارس على ما أظن. مارس 1959."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "The first boat to the island was in April. She left before he could get to her!",
+      "ar": "كان أول قارب إلى الجزيرة في أبريل. لقد رحلت قبل أن يستطيع الوصول إليها!"
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "Who, dear?",
+      "ar": "من يا عزيزي؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah tells her about the box. Mrs. Dale takes off her glasses and cleans them twice.",
+      "ar": "يخبرها نوح عن العلبة. تخلع السيدة ديل نظارتها وتنظفها مرتين."
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "All that time, people said that Edward had forgotten her.",
+      "ar": "طوال ذلك الوقت كان الناس يقولون إن إدوارد نسيها."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Do you know where she went?",
+      "ar": "هل تعرفين إلى أين ذهبت؟"
+     },
+     {
+      "speaker": "Mrs. Dale",
+      "voice": "uk-female",
+      "text": "No. But she could play the piano better than anyone. Look for the music, not the name.",
+      "ar": "لا. لكنها كانت تعزف البيانو أفضل من الجميع. ابحث عن الموسيقى لا عن الاسم."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did Clara do on her wedding day?",
+      "choices": [
+       "She took a train.",
+       "She went to the island.",
+       "She wrote to Edward."
+      ],
+      "answer": "She took a train.",
+      "why": "لبست معطفها وركبت قطارًا."
+     },
+     {
+      "q": "When did the boat start again?",
+      "choices": [
+       "in April",
+       "in March",
+       "in February"
+      ],
+      "answer": "in April",
+      "why": "كان أول قارب في أبريل أي بعد رحيلها بشهر."
+     },
+     {
+      "q": "What clue does Mrs. Dale give?",
+      "choices": [
+       "Clara played the piano.",
+       "Clara had a sister.",
+       "Clara liked trains."
+      ],
+      "answer": "Clara played the piano.",
+      "why": "قالت إنها كانت تعزف البيانو أفضل من الجميع."
+     }
+    ],
+    "words": [
+     {
+      "en": "oil",
+      "ar": "زيت"
+     },
+     {
+      "en": "answers",
+      "ar": "أجوبة"
+     },
+     {
+      "en": "wedding",
+      "ar": "عرس"
+     },
+     {
+      "en": "forgotten",
+      "ar": "نسي"
+     },
+     {
+      "en": "play the piano",
+      "ar": "تعزف البيانو"
+     }
+    ]
+   },
+   {
+    "title": "Look for the Music",
+    "titleAr": "ابحث عن الموسيقى",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There is one computer in the town library, and it is older than Noah.",
+      "ar": "في مكتبة البلدة حاسوب واحد أكبر سنًا من نوح."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "\"Clara, piano, 1960.\" There are thousands of pages.",
+      "ar": "«كلارا، بيانو، 1960». هناك آلاف الصفحات."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "What would you do if you lost your name?",
+      "ar": "ماذا كنت ستفعل لو فقدت اسمك؟"
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "I'd choose a new one. Maybe something I loved.",
+      "ar": "كنت سأختار اسمًا جديدًا. ربما شيئًا أحببته."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They look at each other.",
+      "ar": "ينظر كل منهما إلى الآخر."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Hale! What if she used his name?",
+      "ar": "هيل! ماذا لو استعملت اسمه؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He types it, and there she is. \"Clara Hale Music School, Port Ellis.\"",
+      "ar": "يكتبه فتظهر. «مدرسة كلارا هيل للموسيقى، بورت إليس»."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "That's only two hours from here!",
+      "ar": "هذا على بعد ساعتين فقط من هنا!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Grandpa calls the number. Noah can hear a piano behind the voice.",
+      "ar": "يتصل الجد بالرقم. يسمع نوح بيانو خلف الصوت."
+     },
+     {
+      "speaker": "Teacher",
+      "voice": "us-female",
+      "text": "The music school, good afternoon.",
+      "ar": "مدرسة الموسيقى، مساء الخير."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Good afternoon. We're looking for Miss Clara Hale. We have some mail for her.",
+      "ar": "مساء الخير. نبحث عن الآنسة كلارا هيل. لدينا بريد لها."
+     },
+     {
+      "speaker": "Teacher",
+      "voice": "us-female",
+      "text": "I'm sorry, sir. Miss Hale doesn't teach anymore.",
+      "ar": "آسفة يا سيدي. لم تعد الآنسة هيل تدرّس."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah stops breathing.",
+      "ar": "يحبس نوح أنفاسه."
+     },
+     {
+      "speaker": "Teacher",
+      "voice": "us-female",
+      "text": "She's eighty-nine. But she still comes in every Tuesday to tell us that we play too fast.",
+      "ar": "إنها في التاسعة والثمانين. لكنها ما زالت تأتي كل ثلاثاء لتقول لنا إننا نعزف بسرعة زائدة."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "She's alive! Grandpa, she's alive!",
+      "ar": "إنها حية! جدي، إنها حية!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What name did Clara choose?",
+      "choices": [
+       "Edward's family name",
+       "her mother's name",
+       "the name of the island"
+      ],
+      "answer": "Edward's family name",
+      "why": "استعملت اسم هيل وهو اسم عائلة إدوارد."
+     },
+     {
+      "q": "How far is Port Ellis?",
+      "choices": [
+       "two hours",
+       "two days",
+       "one week"
+      ],
+      "answer": "two hours",
+      "why": "قال نوح إنها على بعد ساعتين فقط."
+     },
+     {
+      "q": "What do they learn about Clara?",
+      "choices": [
+       "She still visits the school.",
+       "She died last spring.",
+       "She moved to the island."
+      ],
+      "answer": "She still visits the school.",
+      "why": "تأتي كل ثلاثاء رغم أنها في التاسعة والثمانين."
+     }
+    ],
+    "words": [
+     {
+      "en": "library",
+      "ar": "مكتبة"
+     },
+     {
+      "en": "thousands",
+      "ar": "آلاف"
+     },
+     {
+      "en": "choose",
+      "ar": "يختار"
+     },
+     {
+      "en": "mail",
+      "ar": "بريد"
+     },
+     {
+      "en": "anymore",
+      "ar": "لم يعد"
+     }
+    ]
+   },
+   {
+    "title": "Eleven Letters",
+    "titleAr": "إحدى عشرة رسالة",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On Tuesday, a small woman in a green dress is sitting at a big black piano.",
+      "ar": "يوم الثلاثاء تجلس امرأة ضئيلة في ثوب أخضر أمام بيانو أسود كبير."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "You're standing in my light, young man. Do you play?",
+      "ar": "أنت تحجب عني الضوء يا فتى. هل تعزف؟"
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "No, ma'am. I've brought you something from the lighthouse.",
+      "ar": "لا يا سيدتي. أحضرت لك شيئًا من المنارة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Her hands come down on the keys, all the wrong notes together.",
+      "ar": "تهبط يداها على المفاتيح فتصدر نغمات خاطئة معًا."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "Which lighthouse?",
+      "ar": "أي منارة؟"
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Edward's. He wrote these in the winter of 1958, and the boat couldn't come.",
+      "ar": "منارة إدوارد. كتب هذه في شتاء 1958 ولم يستطع القارب أن يأتي."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "He didn't write. He promised to write, and he didn't.",
+      "ar": "لم يكتب. وعد أن يكتب ولم يفعل."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "He wrote eleven times.",
+      "ar": "كتب إحدى عشرة مرة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She looks at the box as if it is hot.",
+      "ar": "تنظر إلى العلبة كأنها ساخنة."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "My eyes are too old for such small writing. Will you read them to me?",
+      "ar": "عيناي أضعف من أن تقرآ خطًا بهذا الصغر. هل تقرؤها لي؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Noah reads for an hour. Outside, children wait for their lesson, and nobody calls them in.",
+      "ar": "يقرأ نوح ساعة كاملة. في الخارج ينتظر الأطفال درسهم ولا يناديهم أحد."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "\"The boat is here at last. I'm coming to the church, Clara. I'll stand at the back.\"",
+      "ar": "«وصل القارب أخيرًا. أنا قادم إلى الكنيسة يا كلارا. سأقف في الخلف»."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "But I wasn't there. I was already on the train, because I couldn't marry a man I didn't love.",
+      "ar": "لكني لم أكن هناك. كنت في القطار، لأني لم أستطع أن أتزوج رجلًا لا أحبه."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "He came back to the island alone, and he never said a word about it.",
+      "ar": "عاد إلى الجزيرة وحده ولم يقل كلمة عن ذلك قط."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "Is he...",
+      "ar": "هل هو..."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "He died in 1994. I'm sorry.",
+      "ar": "توفي عام 1994. أنا آسف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Clara closes her eyes, and then, very softly, she begins to play.",
+      "ar": "تغمض كلارا عينيها ثم تبدأ العزف بهدوء شديد."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did Clara believe all her life?",
+      "choices": [
+       "Edward never wrote to her.",
+       "Edward married someone else.",
+       "Edward left the country."
+      ],
+      "answer": "Edward never wrote to her.",
+      "why": "قالت إنه وعد أن يكتب ولم يفعل."
+     },
+     {
+      "q": "Why does Noah read aloud?",
+      "choices": [
+       "Her eyes are weak.",
+       "She is angry with him.",
+       "The children want to listen."
+      ],
+      "answer": "Her eyes are weak.",
+      "why": "الخط صغير وعيناها ضعيفتان."
+     },
+     {
+      "q": "What happened on the wedding day?",
+      "choices": [
+       "They missed each other.",
+       "They got married.",
+       "They had an argument."
+      ],
+      "answer": "They missed each other.",
+      "why": "جاء إلى الكنيسة وهي كانت في القطار."
+     }
+    ],
+    "words": [
+     {
+      "en": "wrong notes",
+      "ar": "نغمات خاطئة"
+     },
+     {
+      "en": "promised",
+      "ar": "وعد"
+     },
+     {
+      "en": "lesson",
+      "ar": "درس"
+     },
+     {
+      "en": "at last",
+      "ar": "أخيرًا"
+     },
+     {
+      "en": "already",
+      "ar": "بالفعل"
+     }
+    ]
+   },
+   {
+    "title": "The Light Turns",
+    "titleAr": "الضوء يدور",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the last day of summer, the boat brings a visitor to the island.",
+      "ar": "في آخر يوم من الصيف يحضر القارب زائرة إلى الجزيرة."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "I was twenty-four when he first asked me to come. I'm a little late.",
+      "ar": "كنت في الرابعة والعشرين حين دعاني أول مرة. تأخرت قليلًا."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Mind the goat. She doesn't like hats.",
+      "ar": "انتبهي للعنزة. إنها لا تحب القبعات."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There are ninety steps to the top. Clara stops on every tenth one, and she never complains.",
+      "ar": "إلى الأعلى تسعون درجة. تتوقف كلارا عند كل عاشرة ولا تشتكي أبدًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "From the window, you can see the town, the railway and the roof of the church.",
+      "ar": "من النافذة تُرى البلدة وسكة القطار وسطح الكنيسة."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "He could see everything from here.",
+      "ar": "كان يستطيع أن يرى كل شيء من هنا."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "There's something else. I found it yesterday behind the lamp.",
+      "ar": "هناك شيء آخر. وجدته أمس خلف المصباح."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the wall, somebody wrote a date every year, from 1959 to 1994. Always the same day in March.",
+      "ar": "على الجدار كتب أحدهم تاريخًا كل سنة من 1959 إلى 1994. اليوم نفسه من مارس دائمًا."
+     },
+     {
+      "speaker": "Clara",
+      "voice": "uk-female",
+      "text": "Our wedding day. The one we never had.",
+      "ar": "يوم عرسنا. العرس الذي لم يحدث قط."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She takes a pencil from her bag. Under the last date, she writes today's.",
+      "ar": "تأخذ قلم رصاص من حقيبتها. تحت آخر تاريخ تكتب تاريخ اليوم."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "It's getting dark. Would you like to turn on the light, Miss Hale?",
+      "ar": "بدأ الظلام يحل. هل تودين أن تشعلي الضوء يا آنسة هيل؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She pushes the switch, and the great lamp wakes up and begins to turn.",
+      "ar": "تضغط المفتاح فيستيقظ المصباح الكبير ويبدأ بالدوران."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "Mom called the radio last night. She's bought me a new phone.",
+      "ar": "اتصلت أمي عبر اللاسلكي الليلة الماضية. اشترت لي هاتفًا جديدًا."
+     },
+     {
+      "speaker": "Grandpa",
+      "voice": "us-male",
+      "text": "Poor you.",
+      "ar": "يا لك من مسكين."
+     },
+     {
+      "speaker": "Noah",
+      "voice": "young-male",
+      "text": "I told her there's no hurry. I still have some letters to write.",
+      "ar": "قلت لها لا داعي للعجلة. ما زالت لدي رسائل أكتبها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does Clara come to the island?",
+      "choices": [
+       "Edward once invited her.",
+       "She wants to buy it.",
+       "Her boat has lost its way at sea."
+      ],
+      "answer": "Edward once invited her.",
+      "why": "دعاها إدوارد وهي في الرابعة والعشرين."
+     },
+     {
+      "q": "What did Edward write on the wall?",
+      "choices": [
+       "the date of the wedding each year",
+       "the names of all the boats",
+       "a song for the piano"
+      ],
+      "answer": "the date of the wedding each year",
+      "why": "كتب اليوم نفسه من مارس كل سنة."
+     },
+     {
+      "q": "How has Noah changed?",
+      "choices": [
+       "He doesn't need his phone so much.",
+       "He is afraid of the sea.",
+       "He wants to leave quickly."
+      ],
+      "answer": "He doesn't need his phone so much.",
+      "why": "قال إنه لا داعي للعجلة وما زالت لديه رسائل يكتبها."
+     }
+    ],
+    "words": [
+     {
+      "en": "visitor",
+      "ar": "زائر"
+     },
+     {
+      "en": "complains",
+      "ar": "تشتكي"
+     },
+     {
+      "en": "railway",
+      "ar": "سكة القطار"
+     },
+     {
+      "en": "pencil",
+      "ar": "قلم رصاص"
+     },
+     {
+      "en": "switch",
+      "ar": "مفتاح الضوء"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

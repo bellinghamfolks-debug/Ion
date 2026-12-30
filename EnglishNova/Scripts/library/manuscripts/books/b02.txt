@@ -1,0 +1,138 @@
+!Sami and the Lost Bag|سامي والحقيبة الضائعة|يجد سامي حقيبة سوداء في محطة الحافلات ولا اسم عليها. فيبدأ رحلة طويلة في المدينة كي يعيدها إلى صاحبها.
+@b02-1|A Bag With No Name|حقيبة بلا اسم
+=Narrator:n, Sami:ym, Driver:usm
+Narrator: Sami waits for bus number six. He is twelve years old. | ينتظر سامي الحافلة رقم ستة. عمره اثنتا عشرة سنة.
+Narrator: There is a black bag under his seat. | تحت مقعده حقيبة سوداء.
+Sami: Excuse me, sir. Is this bag yours? | عفوًا يا سيدي. هل هذه الحقيبة لك؟
+Driver: No, son. Put it in the office. | لا يا بني. ضعها في المكتب.
+Narrator: But the office is closed. It opens on Monday. | لكن المكتب مغلق. يفتح يوم الاثنين.
+Driver: Is there a name in it? | هل فيها اسم؟
+Narrator: Sami opens the bag. He finds a pair of small red shoes. | يفتح سامي الحقيبة. يجد زوج حذاء أحمر صغير.
+Sami: They're dancing shoes! And here's a ticket. | إنه حذاء رقص! وهذه تذكرة.
+Driver: What does the ticket say? | ماذا تقول التذكرة؟
+Sami: "City Theater. Tonight, seven o'clock." | «مسرح المدينة. الليلة، الساعة السابعة».
+Driver: Tonight? It's three o'clock now! | الليلة؟ الساعة الآن الثالثة!
+Sami: Somebody needs these shoes today. | هناك من يحتاج إلى هذا الحذاء اليوم.
+?Where is the bag?|under a seat|in the office|on the bus|كانت الحقيبة تحت مقعد سامي في المحطة.
+?What is in the bag?|red shoes and a ticket|a phone and some money|a black coat|وجد حذاء أحمر وتذكرة.
+?Why can't Sami leave the bag at the office?|It is closed.|It is too far.|It is full.|المكتب مغلق حتى يوم الاثنين.
++seat|مقعد
++under|تحت
++shoes|حذاء
++ticket|تذكرة
++tonight|الليلة
+@b02-2|The Wrong Bus|الحافلة الخطأ
+=Narrator:n, Sami:ym, Woman:ukf
+Narrator: Sami gets on a bus with the bag. He sits next to an old woman. | يركب سامي حافلة ومعه الحقيبة. يجلس بجانب امرأة عجوز.
+Sami: Does this bus go to the City Theater? | هل تذهب هذه الحافلة إلى مسرح المدينة؟
+Woman: Oh no, dear. This bus goes to the zoo! | لا يا عزيزي. هذه الحافلة تذهب إلى حديقة الحيوان!
+Sami: The zoo? But I'm in a hurry! | حديقة الحيوان؟ لكني مستعجل!
+Woman: Get off at the bridge. Then take the train. | انزل عند الجسر. ثم اركب القطار.
+Sami: How much is the train? | بكم القطار؟
+Woman: Two dollars, I think. | دولاران على ما أظن.
+Narrator: Sami looks in his pocket. He has one dollar. | ينظر سامي في جيبه. معه دولار واحد.
+Woman: Here, take this. | تفضل، خذ هذا.
+Sami: Thank you, but I can't take your money. | شكرًا، لكن لا يمكنني أن آخذ مالك.
+Woman: You're helping a stranger. Now a stranger is helping you. | أنت تساعد شخصًا غريبًا. والآن شخص غريب يساعدك.
+Narrator: The bus stops at the bridge, and Sami jumps out. | تتوقف الحافلة عند الجسر فيقفز سامي منها.
+?Where does the bus go?|to the zoo|to the theater|to the airport|قالت المرأة This bus goes to the zoo.
+?How much money does Sami have?|one dollar|two dollars|ten dollars|في جيبه دولار واحد فقط.
+?What does the old woman give him?|some money|her ticket|a map|أعطته مالًا لأجل القطار.
++in a hurry|مستعجل
++get off|انزل
++bridge|جسر
++pocket|جيب
++stranger|شخص غريب
+@b02-3|At the Theater|في المسرح
+=Narrator:n, Sami:ym, Guard:usm
+Narrator: It is five o'clock. The theater has a big glass door. | الساعة الخامسة. للمسرح باب زجاجي كبير.
+Guard: Stop, please. We open at half past six. | توقف من فضلك. نفتح في السادسة والنصف.
+Sami: I have somebody's shoes. Look! | معي حذاء شخص ما. انظر!
+Guard: Thirty children are dancing tonight. They all have shoes. | ثلاثون طفلًا يرقصون الليلة. كلهم لديهم أحذية.
+Sami: One of them doesn't. | واحد منهم ليس لديه.
+Guard: What's the name? | ما الاسم؟
+Sami: I don't know. There's no name on the bag. | لا أدري. لا اسم على الحقيبة.
+Guard: Then I can't help you. I'm sorry. | إذن لا أستطيع مساعدتك. آسف.
+Narrator: Sami sits down on the steps. He looks at the shoes again. | يجلس سامي على الدرج. ينظر إلى الحذاء مرة أخرى.
+Narrator: Inside the left shoe, there is a very small number. | في الفردة اليسرى رقم صغير جدًا.
+Sami: It's a phone number! | إنه رقم هاتف!
+Narrator: But Sami doesn't have a phone. | لكن سامي ليس معه هاتف.
+?What time does the theater open?|at 6:30|at 5:00|at 7:30|قال الحارس half past six، أي السادسة والنصف.
+?What does Sami find in the shoe?|a phone number|a name|some money|في الفردة اليسرى رقم هاتف.
+?What is Sami's new problem?|He has no phone.|He has lost the red shoes.|He is lost.|وجد الرقم لكنه لا يملك هاتفًا.
++glass|زجاج
++half past six|السادسة والنصف
++steps|درج
++left|أيسر
++phone number|رقم هاتف
+@b02-4|A Voice on the Phone|صوت في الهاتف
+=Narrator:n, Sami:ym, Cook:usm, Father:ukm
+Narrator: Across the street, there is a small pizza shop. | في الجانب الآخر من الشارع مطعم بيتزا صغير.
+Sami: Please, can I use your phone? It's very important. | من فضلك، هل لي أن أستعمل هاتفك؟ الأمر مهم جدًا.
+Cook: OK, but be quick. We're busy! | حسنًا، لكن أسرع. نحن مشغولون!
+Narrator: The phone rings four times. Then a man answers. | يرن الهاتف أربع مرات، ثم يجيب رجل.
+Father: Hello? Who is this? | مرحبًا؟ من معي؟
+Sami: My name is Sami. I have a bag with red shoes. | اسمي سامي. معي حقيبة فيها حذاء أحمر.
+Father: The shoes! Lily, he has your shoes! | الحذاء! ليلي، حذاؤك معه!
+Sami: Is Lily at the theater? | هل ليلي في المسرح؟
+Father: No, she's in bed. She's crying. She doesn't want to dance. | لا، إنها في سريرها تبكي. لا تريد أن ترقص.
+Sami: But why? The shoes are here! | لكن لماذا؟ الحذاء هنا!
+Father: Those are her mother's shoes. Her mother danced in them. | إنه حذاء أمها. كانت أمها ترقص به.
+Father: She died last year, Sami. | لقد توفيت العام الماضي يا سامي.
+Narrator: Sami holds the bag with both hands now. | يمسك سامي الحقيبة الآن بكلتا يديه.
+Sami: Please tell Lily to come. I'm at the door, and I'm not leaving. | قل لليلي أن تأتي من فضلك. أنا عند الباب ولن أغادر.
+?Where does Sami use a phone?|in a pizza shop|at the theater|in the bus station|استعمل هاتف مطعم البيتزا.
+?Why is Lily crying?|She lost her mother's shoes.|She fell on the stairs.|She is hungry.|الحذاء كان لأمها التي توفيت.
+?What does Sami decide to do?|wait at the theater|take the bag home|send the bag by bus|قال إنه عند الباب ولن يغادر.
++important|مهم
++busy|مشغول
++answers|يجيب
++crying|تبكي
++last year|العام الماضي
+@b02-5|Ten Minutes to Seven|السابعة إلا عشر دقائق
+=Narrator:n, Sami:ym, Guard:usm, Lily:yf
+Narrator: At half past six, people walk in. Sami waits by the door. | في السادسة والنصف يدخل الناس. ينتظر سامي عند الباب.
+Narrator: It is cold, and he is hungry. He doesn't move. | الجو بارد وهو جائع. لا يتحرك.
+Guard: You're still here? | أما زلت هنا؟
+Sami: She's coming. I know it. | إنها قادمة. أنا أعرف ذلك.
+Guard: Here. Drink this tea, boy. | تفضل. اشرب هذا الشاي يا فتى.
+Narrator: It is ten minutes to seven. A taxi stops in the street. | الساعة السابعة إلا عشر دقائق. تتوقف سيارة أجرة في الشارع.
+Narrator: A small girl gets out. Her eyes are red. | تنزل بنت صغيرة. عيناها حمراوان.
+Lily: Are you Sami? | هل أنت سامي؟
+Sami: Yes. These are yours. They're clean and dry. | نعم. هذا لك. إنه نظيف وجاف.
+Narrator: Lily holds the shoes to her face. | تضم ليلي الحذاء إلى وجهها.
+Lily: They smell like my mother. | رائحته كرائحة أمي.
+Sami: Then dance with her tonight. | إذن ارقصي معها الليلة.
+Guard: Quick, both of you! This way! | أسرعا أنتما الاثنان! من هنا!
+?What does the guard give Sami?|some tea|a ticket|a coat|أعطاه الحارس شايًا.
+?How does Lily come to the theater?|by taxi|on bus number six|on foot|توقفت سيارة أجرة ونزلت منها.
+?What do the shoes smell like?|Lily's mother|flowers|tea|قالت They smell like my mother.
++hungry|جائع
++cold|بارد
++clean|نظيف
++dry|جاف
++smell|رائحة
+@b02-6|Front Row|الصف الأول
+=Narrator:n, Sami:ym, Lily:yf, Father:ukm, Woman:ukf
+Narrator: The lights go down. The music starts. | تنطفئ الأضواء وتبدأ الموسيقى.
+Narrator: Sami sits in the front row, next to Lily's father. | يجلس سامي في الصف الأول بجانب والد ليلي.
+Narrator: Lily walks out. For a moment, she doesn't move. | تخرج ليلي. لا تتحرك للحظة.
+Narrator: Then she looks down at the red shoes, and she dances. | ثم تنظر إلى الحذاء الأحمر وترقص.
+Father: Look at her. She's flying. | انظر إليها. إنها تطير.
+Narrator: At the end, everybody stands up. Sami's hands hurt from clapping. | في النهاية يقف الجميع. تؤلم سامي يداه من التصفيق.
+Lily: Sami! Come here! This is my grandmother. | سامي! تعال! هذه جدتي.
+Narrator: Sami looks at the old woman. He knows her face! | ينظر سامي إلى المرأة العجوز. إنه يعرف وجهها!
+Sami: You're the woman from the bus! | أنتِ المرأة التي كانت في الحافلة!
+Woman: And you're the boy with the bag. I didn't look at it! | وأنت الولد صاحب الحقيبة. لم أنظر إليها!
+Lily: Grandma, my shoes were next to you the whole time? | جدتي، هل كان حذائي بجانبك طوال الوقت؟
+Father: Come on, everybody. Who wants pizza? | هيا جميعًا. من يريد البيتزا؟
+Sami: Me! I know a very good shop. | أنا! أعرف مطعمًا جيدًا جدًا.
+Narrator: Lily writes her name on the black bag, in big white letters. | تكتب ليلي اسمها على الحقيبة السوداء بحروف بيضاء كبيرة.
+?Where does Sami sit?|in the front row|near the door|behind the stage|جلس في الصف الأول بجانب والد ليلي.
+?Who is the old woman from the bus?|Lily's grandmother|Sami's teacher|the owner of the pizza shop|قالت ليلي This is my grandmother.
+?What does Lily do at the end?|She writes her name on the bag.|She gives Sami the shoes.|She goes home by bus.|كتبت اسمها على الحقيبة كي لا تضيع مرة أخرى.
++front row|الصف الأول
++flying|تطير
++clapping|تصفيق
++grandmother|جدة
++letters|حروف

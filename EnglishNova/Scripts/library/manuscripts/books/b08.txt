@@ -1,0 +1,169 @@
+!Signal|إشارة|في محطة قطبية معزولة تلتقط مشغلة اللاسلكي رسائل من بعثة أُعلن فقدانها. لكن توقيت الرسائل لا يستقيم.
+@b08-1|Station Nine|المحطة التاسعة
+=Ingrid:ukf, Marsh:usm, Expedition:ukm
+Ingrid: Log of Ingrid Dahl, radio operator, Station Nine. It's the fourteenth of June, and the sun hasn't risen for five weeks. | سجل إنغريد دال، مشغلة اللاسلكي، المحطة التاسعة. الرابع عشر من يونيو، ولم تشرق الشمس منذ خمسة أسابيع.
+Ingrid: There are three of us here for the winter: Marsh, who runs the station; Oduya, our doctor; and me. | نحن ثلاثة هنا هذا الشتاء: مارش الذي يدير المحطة، وأودويا طبيبنا، وأنا.
+Marsh: Anything on the evening watch? | هل من جديد في مناوبة المساء؟
+Ingrid: Static, and more static. I'm beginning to hear tunes in it. | تشويش ثم مزيد من التشويش. بدأت أسمع فيه ألحانًا.
+Marsh: That's how it starts. The operator before you used to argue with it. | هكذا يبدأ الأمر. كان المشغل الذي سبقك يتجادل معه.
+Ingrid: We make jokes like that because of the Halvorsen party, although nobody mentions them. | نمزح هكذا بسبب فريق هالفورسن، وإن كان لا يذكرهم أحد.
+Ingrid: Four people set out across the ice on the first of March. They reported every night for twelve days, and then they stopped. | انطلق أربعة أشخاص عبر الجليد في الأول من مارس. أرسلوا تقاريرهم كل ليلة اثني عشر يومًا ثم توقفوا.
+Ingrid: Planes searched for a month. In April, the search was called off, and the families were told. | بحثت الطائرات شهرًا. وفي أبريل أوقف البحث وأُبلغت العائلات.
+Marsh: I'm turning in. Wake me if the mast freezes. | سأنام. أيقظيني إن تجمد الصاري.
+Ingrid: At ten to midnight, I reached over to switch off the receiver. My hand was actually on the dial. | في الثانية عشرة إلا عشر دقائق مددت يدي لأطفئ جهاز الاستقبال. كانت يدي على القرص فعلًا.
+Expedition: ...any station, any station. This is Halvorsen. We are at the second depot. All four well. Over. | ...أي محطة، أي محطة. هنا هالفورسن. نحن في المستودع الثاني. الأربعة بخير. انتهى.
+Ingrid: I didn't move. I don't believe that I even breathed. | لم أتحرك. لا أظن أنني تنفست حتى.
+Ingrid: Halvorsen, this is Station Nine. I read you. Say again your position. Over! | هالفورسن، هنا المحطة التاسعة. أسمعكم. كرروا موقعكم. انتهى!
+Ingrid: Nothing. Only the wind, playing on the wire. | لا شيء. الريح وحدها تعزف على السلك.
+Ingrid: They've been dead for three months, and they sounded as though they'd just had dinner. | هم في عداد الموتى منذ ثلاثة أشهر، وبدوا كأنهم فرغوا للتو من عشائهم.
+?Why is the sun not rising?|It is the polar winter.|A storm is blocking the sky.|The station is underground.|يونيو هو شتاء القطب الجنوبي ولم تشرق الشمس منذ خمسة أسابيع.
+?What had happened to the Halvorsen party?|They were declared lost.|They returned home in April.|They moved to another station.|أوقف البحث وأُبلغت العائلات.
+?What is strange about the message?|The speakers sound calm and well.|The voices are all children's.|The language is unknown to her.|بدوا كأنهم فرغوا للتو من عشائهم رغم فقدانهم.
++risen|أشرق
++static|تشويش
++set out|انطلق
++called off|أُلغي
++receiver|جهاز استقبال
+@b08-2|All Four Well|الأربعة بخير
+=Ingrid:ukf, Marsh:usm, Oduya:ukm, Expedition:ukm
+Marsh: You were tired. You'd been listening to nothing for eight hours. | كنتِ متعبة. ظللتِ تستمعين إلى لا شيء ثماني ساعات.
+Ingrid: He gave his name, Marsh. He gave the depot. | لقد ذكر اسمه يا مارش. وذكر المستودع.
+Oduya: In my first winter, I smelled oranges for a week. There wasn't an orange within two thousand kilometers. | في شتائي الأول شممت البرتقال أسبوعًا كاملًا. لم تكن هناك برتقالة على بعد ألفي كيلومتر.
+Ingrid: So I'm not lying; I'm merely ill. | إذن لست كاذبة، بل مريضة فحسب.
+Oduya: I didn't say that. I said that the dark is a very good storyteller. | لم أقل ذلك. قلت إن الظلام راوٍ بارع جدًا.
+Ingrid: There was a simple way to settle it. The next night, I asked them both to sit with me. | كانت هناك طريقة بسيطة لحسم الأمر. في الليلة التالية طلبت منهما أن يجلسا معي.
+Ingrid: Midnight came and went. Marsh yawned, very politely. And at eleven minutes past, the needle jumped. | جاء منتصف الليل ومضى. تثاءب مارش بأدب شديد. وبعد إحدى عشرة دقيقة قفز المؤشر.
+Expedition: This is Halvorsen. We have left the second depot and are heading east. The dogs are in good heart. Over. | هنا هالفورسن. غادرنا المستودع الثاني ونتجه شرقًا. الكلاب في حالة جيدة. انتهى.
+Marsh: Good God. | يا إلهي.
+Ingrid: Halvorsen, Halvorsen, this is Station Nine! Do you hear me? | هالفورسن، هالفورسن، هنا المحطة التاسعة! هل تسمعونني؟
+Oduya: He isn't answering. He's talking straight over you. | إنه لا يجيب. إنه يتكلم فوق كلامك.
+Marsh: Perhaps their receiver's broken, and they can only transmit. | ربما تعطل جهاز استقبالهم ولا يستطيعون إلا الإرسال.
+Ingrid: That was the reasonable explanation, and we held on to it like a rope. | كان ذلك التفسير المعقول، فتمسكنا به كالحبل.
+Marsh: I'll get on to headquarters in the morning. If they're alive, we need a plane. | سأتصل بالمقر في الصباح. إن كانوا أحياء فنحن بحاجة إلى طائرة.
+Oduya: In the middle of winter? Nobody can land here before September. | في منتصف الشتاء؟ لا يمكن لأحد أن يهبط هنا قبل سبتمبر.
+Marsh: Then we'll go ourselves, by tractor. The second depot is only four days away. | سنذهب بأنفسنا إذن بالجرار. المستودع الثاني على بعد أربعة أيام فقط.
+Ingrid: I ought to have been overjoyed. Instead, I lay awake with one small, stupid thought. | كان يجب أن أطير فرحًا. لكني بقيت مستيقظة مع فكرة واحدة صغيرة سخيفة.
+Ingrid: He'd said that the dogs were in good heart. But in their very last report, on the twelfth of March, they had shot the last of the dogs. | قال إن الكلاب في حالة جيدة. لكنهم في آخر تقرير لهم، في الثاني عشر من مارس، كانوا قد قتلوا آخر الكلاب.
+?What does Dr. Oduya suggest at first?|The darkness can deceive people.|The radio needs a new part.|The message came from a ship.|قال إن الظلام راوٍ بارع جدًا وحكى عن رائحة البرتقال.
+?Why do the others finally believe Ingrid?|They hear the voice themselves.|Headquarters confirms the story.|She plays them a recording.|جلسا معها فقفز المؤشر وسمعا الصوت.
+?What detail troubles Ingrid?|The dogs were already dead.|The depot had been destroyed.|The voice was a woman's.|جاء في آخر تقرير لهم أن آخر الكلاب قُتلت في الثاني عشر من مارس.
++settle|يحسم
++yawned|تثاءب
++transmit|يرسل
++headquarters|المقر الرئيسي
++overjoyed|مسرور جدًا
+@b08-3|The Weather Was Wrong|كان الطقس خاطئًا
+=Ingrid:ukf, Marsh:usm, Oduya:ukm, Expedition:ukm
+Ingrid: Marsh spent the day loading the tractor, whistling. I spent it with the old reports. | أمضى مارش النهار يحمّل الجرار وهو يصفر. وأمضيته أنا مع التقارير القديمة.
+Ingrid: Headquarters had answered with a single line: do nothing until we have confirmed. | أجاب المقر بسطر واحد: لا تفعلوا شيئًا حتى نتأكد.
+Marsh: Confirmed! By the time they've confirmed, there'll be nobody left to rescue. | نتأكد! حين يتأكدون لن يبقى أحد لإنقاذه.
+Ingrid: That night, I wrote down every word, and I wrote down the time beside it. | في تلك الليلة دونت كل كلمة ودونت الوقت بجانبها.
+Expedition: This is Halvorsen. Clear sky, light wind from the south. We can see the mountains. Over. | هنا هالفورسن. السماء صافية والريح خفيفة من الجنوب. نستطيع رؤية الجبال. انتهى.
+Oduya: See the mountains? In June? He couldn't see his own hand. | يرى الجبال؟ في يونيو؟ لا يستطيع أن يرى يده.
+Marsh: There's a moon. | هناك قمر.
+Ingrid: Not tonight. I checked. | ليس الليلة. لقد تحققت.
+Ingrid: I put the March folder on the table, opened it at the twelfth, and turned it toward them. | وضعت ملف مارس على الطاولة وفتحته على اليوم الثاني عشر وأدرته نحوهما.
+Ingrid: "Clear sky, light wind from the south. We can see the mountains." It's the same report, word for word. | «السماء صافية والريح خفيفة من الجنوب. نستطيع رؤية الجبال». إنه التقرير نفسه كلمة بكلمة.
+Marsh: That's not possible. | هذا غير ممكن.
+Ingrid: Last night's was the eleventh of March. The night before that was the tenth. We aren't hearing them now. We're hearing them then. | تقرير الليلة الماضية كان من الحادي عشر من مارس، والليلة التي قبلها من العاشر. نحن لا نسمعهم الآن، بل نسمعهم آنذاك.
+Oduya: A signal can't hang in the air for three months, Ingrid. | لا يمكن لإشارة أن تبقى معلقة في الهواء ثلاثة أشهر يا إنغريد.
+Ingrid: No. So somebody, or something, is sending it again. | صحيح. إذن هناك شخص ما أو شيء ما يرسلها من جديد.
+Marsh: Are you telling me that this is a joke? That someone out there is playing recordings of dead men? | هل تقولين لي إن هذه مزحة؟ إن هناك من يشغل تسجيلات لرجال موتى؟
+Ingrid: I'm telling you that nobody on this continent is within nine hundred kilometers of us. | أقول لك إنه لا أحد في هذه القارة على بعد أقل من تسعمئة كيلومتر منا.
+Marsh: The tractor's ready. I'm leaving at six, whatever you say. | الجرار جاهز. سأغادر في السادسة مهما قلتِ.
+Oduya: For heaven's sake, man, where to? | إلى أين بحق السماء يا رجل؟
+Ingrid: He stopped at the door, and I saw what he was really afraid of. It wasn't that they were dead. | توقف عند الباب ورأيت ما كان يخيفه حقًا. لم يكن أنهم موتى.
+Ingrid: Marsh had been the one who recommended ending the search. | كان مارش هو من أوصى بإنهاء البحث.
+?What does Ingrid discover in the March folder?|the same messages word for word|a farewell letter from the expedition|a map of the second depot|الرسائل الليلية مطابقة لتقارير مارس.
+?Why can't the message describe the present?|Mountains can't be seen in the dark.|The wind never blows from the south.|The station has no windows.|لا ضوء في يونيو ولا قمر تلك الليلة.
+?Why is Marsh so eager to go?|He feels responsible for stopping the search.|He wants to be famous for a rescue.|He has argued with headquarters before.|هو من أوصى بإيقاف البحث.
++confirmed|تأكد
++rescue|ينقذ
++folder|ملف
++continent|قارة
++recommended|أوصى
+@b08-4|The Tractor|الجرار
+=Ingrid:ukf, Marsh:usm, Oduya:ukm, Expedition:ukm
+Ingrid: Marsh left at six, in minus forty-eight, and none of us said goodbye properly. | غادر مارش في السادسة في درجة ثمان وأربعين تحت الصفر، ولم يودعه أحد منا كما ينبغي.
+Oduya: He'll turn back when he's cold enough. | سيعود حين يبرد بما يكفي.
+Ingrid: He has a radio in the cab. I'll call him every hour. | لديه جهاز لاسلكي في المقصورة. سأتصل به كل ساعة.
+Ingrid: Meanwhile, I did what I should have done on the first night. Instead of listening to the voice, I listened to where it came from. | في هذه الأثناء فعلت ما كان يجب أن أفعله في الليلة الأولى. بدل أن أستمع إلى الصوت استمعت إلى المكان الذي يأتي منه.
+Ingrid: If you turn the antenna slowly, a signal grows and fades. I turned it a few degrees at a time and wrote down the numbers. | إذا أدرت الهوائي ببطء قويت الإشارة ثم خفتت. أدرته بضع درجات في كل مرة ودونت الأرقام.
+Oduya: And? Is it the second depot? | وماذا؟ هل هو المستودع الثاني؟
+Ingrid: It isn't even in the east. It's behind us, to the west. It's practically on our doorstep. | ليس في الشرق أصلًا. إنه خلفنا إلى الغرب. يكاد يكون على عتبة بابنا.
+Oduya: There's nothing to the west but the old weather hut. | لا شيء في الغرب سوى كوخ الأرصاد القديم.
+Ingrid: Marsh, this is Ingrid. Turn around. The signal is not where you're going. Over. | مارش، هنا إنغريد. عد أدراجك. الإشارة ليست حيث تتجه. انتهى.
+Marsh: Say again? You're breaking up. I've got wind here, a lot of wind. | كرري؟ صوتك يتقطع. لدي ريح هنا، ريح شديدة.
+Ingrid: Turn around! They're not out there! | عد! إنهم ليسوا هناك!
+Marsh: I can see a light, Ingrid. There's a light ahead of me. | أرى ضوءًا يا إنغريد. هناك ضوء أمامي.
+Ingrid: And then his radio went dead, in the middle of a word. | ثم انقطع جهازه في منتصف كلمة.
+Oduya: What light? What could possibly be out there? | أي ضوء؟ ماذا يمكن أن يكون هناك؟
+Ingrid: His own. In blowing snow, headlights shine back at you. He was chasing himself. | ضوءه هو. في الثلج المتطاير ينعكس ضوء المصابيح عليك. كان يطارد نفسه.
+Oduya: We've got one snowmobile and enough fuel for thirty kilometers. | لدينا دراجة ثلج واحدة ووقود يكفي ثلاثين كيلومترًا.
+Ingrid: At nine minutes past midnight, while we were pulling on our boots, the receiver spoke again. | بعد منتصف الليل بتسع دقائق، ونحن نلبس أحذيتنا، تكلم جهاز الاستقبال من جديد.
+Expedition: This is Halvorsen. The surface is bad here. We are going to try the western route. Over. | هنا هالفورسن. السطح سيئ هنا. سنجرب الطريق الغربي. انتهى.
+Ingrid: I stopped with one boot on. That sentence was not in the reports. | توقفت وفي قدمي حذاء واحد. لم تكن تلك الجملة في التقارير.
+?How does Ingrid locate the signal?|by turning the antenna|by asking headquarters|by following Marsh's tracks|أدارت الهوائي ببطء ودونت قوة الإشارة.
+?What was the light that Marsh saw?|a reflection of his own headlights|a lamp at the second depot|the first sunrise of the year|ينعكس ضوء المصابيح في الثلج المتطاير.
+?What is new about the last message?|It had never been reported before.|It was spoken by Marsh himself.|It answered her question directly.|لم تكن الجملة موجودة في تقارير مارس.
++antenna|هوائي
++fades|يخفت
++headlights|مصابيح أمامية
++chasing|يطارد
++fuel|وقود
+@b08-5|The Weather Hut|كوخ الأرصاد
+=Ingrid:ukf, Marsh:usm, Oduya:ukm
+Ingrid: We found the tractor by its engine. You couldn't see it until you had your hand on it. | وجدنا الجرار بصوت محركه. لم يكن يُرى حتى تضع يدك عليه.
+Ingrid: Marsh was still in the cab. He'd lost his gloves, and he was explaining something, very patiently, to the empty seat. | كان مارش ما زال في المقصورة. فقد قفازيه وكان يشرح شيئًا بصبر شديد للمقعد الفارغ.
+Oduya: Marsh! Look at me. How many fingers? | مارش! انظر إليّ. كم إصبعًا؟
+Marsh: I left them out here, Oduya. I signed the paper. | تركتهم هنا يا أودويا. وقعت الورقة.
+Oduya: We all agreed with that paper. Get him between us, Ingrid. We won't make it back to the station in this. | كلنا وافقنا على تلك الورقة. ضعيه بيننا يا إنغريد. لن نصل إلى المحطة في هذا الجو.
+Ingrid: The weather hut was closer. It was a metal box on legs, unused since the new station had been built. | كان كوخ الأرصاد أقرب. كان صندوقًا معدنيًا على أرجل لم يُستعمل منذ بناء المحطة الجديدة.
+Ingrid: But as I put my shoulder to the door, I felt it through my coat: a hum. | لكن حين دفعت الباب بكتفي أحسست به عبر معطفي: أزيز.
+Oduya: Is that a battery? | هل هذه بطارية؟
+Ingrid: In the corner stood a gray machine with two reels, turning. Above it, somebody had left a note. | في الزاوية كان جهاز رمادي فيه بكرتان تدوران. وفوقه ترك أحدهم ورقة.
+Ingrid: "Automatic recorder. Receives by day, repeats by night, so that weak signals can reach Station Nine. Do not switch off. K. Halvorsen." | «مسجل آلي. يستقبل نهارًا ويعيد الإرسال ليلًا كي تصل الإشارات الضعيفة إلى المحطة التاسعة. لا تطفئوه. ك. هالفورسن».
+Oduya: He built it himself. Before they left. | صنعه بنفسه. قبل أن يغادروا.
+Ingrid: He knew that their radio was too weak to reach us from the mountains. The cold must have stopped it in March, and something started it again in June. | كان يعرف أن جهازهم أضعف من أن يصل إلينا من الجبال. لا بد أن البرد أوقفه في مارس ثم أعاد شيء ما تشغيله في يونيو.
+Marsh: Then there are more. Messages that never got through. | هناك المزيد إذن. رسائل لم تصل قط.
+Ingrid: The reel on the left was still thick with tape. I put my finger on it to slow it down, and I turned up the sound. | كانت البكرة اليسرى ما زالت ممتلئة بالشريط. وضعت إصبعي عليها لأبطئها ورفعت الصوت.
+Ingrid: They had gone west on the thirteenth. On the fifteenth, they'd found an old whaling hut on the coast, with a stove and four years' worth of tinned food. | كانوا قد اتجهوا غربًا في الثالث عشر. وفي الخامس عشر وجدوا كوخًا قديمًا لصيادي الحيتان على الساحل، فيه موقد ومعلبات تكفي أربع سنوات.
+Oduya: Every plane was searching in the east. | كانت كل طائرة تبحث في الشرق.
+Ingrid: The last entry was dated the second of April. "We will stay where we are and wait for the sun. All four well." | كان آخر تسجيل بتاريخ الثاني من أبريل. «سنبقى حيث نحن وننتظر الشمس. الأربعة بخير».
+Ingrid: Nobody spoke. Marsh had taken off his hat, and he was holding it in his frozen hands like a man in a church. | لم يتكلم أحد. كان مارش قد خلع قبعته ويمسكها بيديه المتجمدتين كرجل في كنيسة.
+?What was the purpose of the machine?|to pass on weak messages|to measure the temperature|to record music for the crew|يستقبل نهارًا ويعيد الإرسال ليلًا كي تصل الإشارات الضعيفة.
+?Why hadn't the planes found the group?|They had changed direction.|They were hiding in a cave.|They had no signal lamps.|اتجهوا غربًا بينما كان البحث في الشرق.
+?What gives the listeners hope?|The group had shelter and food.|The dogs had come back alone.|The storm was nearly over.|وجدوا كوخًا فيه موقد ومعلبات تكفي سنوات.
++patiently|بصبر
++battery|بطارية
++automatic|آلي
++coast|ساحل
++frozen|متجمد
+@b08-6|Sunrise|شروق
+=Ingrid:ukf, Marsh:usm, Oduya:ukm, Halvorsen:ukm
+Ingrid: Log, the twenty-sixth of August. Marsh has eight fingers now, and he claims that it's quite enough for a man who doesn't play the piano. | السجل، السادس والعشرون من أغسطس. لدى مارش الآن ثمانية أصابع، ويزعم أن ذلك يكفي رجلًا لا يعزف البيانو.
+Ingrid: Headquarters wouldn't risk a plane for a voice on an old tape. I read them the note, and they said that it proved nothing. | لم يرد المقر أن يخاطر بطائرة من أجل صوت على شريط قديم. قرأت لهم الورقة فقالوا إنها لا تثبت شيئًا.
+Marsh: They're right. It doesn't. It only tells us where to look. | هم محقون. لا تثبت شيئًا. إنها تخبرنا أين نبحث فحسب.
+Ingrid: This time, nobody rushed. We waited for the light, we checked the engine twice, and all three of us went. | هذه المرة لم يستعجل أحد. انتظرنا الضوء وفحصنا المحرك مرتين وذهبنا نحن الثلاثة.
+Ingrid: On the sixth day, the sun came up over the ice for eleven minutes, and Oduya cried without the least embarrassment. | في اليوم السادس أشرقت الشمس فوق الجليد إحدى عشرة دقيقة، وبكى أودويا بلا أدنى حرج.
+Oduya: It's a medical condition. | إنها حالة طبية.
+Ingrid: We smelled the smoke before we saw the hut. | شممنا الدخان قبل أن نرى الكوخ.
+Marsh: Tell me that you smell that. Tell me it isn't oranges. | قولا لي إنكما تشمان ذلك. قولا لي إنه ليس برتقالًا.
+Oduya: It's smoke, my friend. It's burned beans. | إنه دخان يا صديقي. إنها فاصوليا محترقة.
+Ingrid: The door opened. A man stood there with a beard down to his chest and a saucepan in his hand. | انفتح الباب. وقف هناك رجل لحيته تصل إلى صدره وفي يده قدر.
+Halvorsen: You're Station Nine. I'd know that voice anywhere. We could hear you, you know. | أنتِ المحطة التاسعة. أعرف هذا الصوت في أي مكان. كنا نسمعكم كما تعلمين.
+Ingrid: You could hear me? | كنتم تسمعونني؟
+Halvorsen: Every night, until our batteries died. "Halvorsen, this is Station Nine." We used to say good night to you. | كل ليلة حتى نفدت بطارياتنا. «هالفورسن، هنا المحطة التاسعة». كنا نقول لك تصبحين على خير.
+Ingrid: Marsh stepped forward. He'd been preparing the sentence for five months, and when the moment came, he couldn't find the beginning of it. | تقدم مارش. كان يحضّر الجملة منذ خمسة أشهر، وحين جاءت اللحظة لم يجد بدايتها.
+Marsh: I stopped the planes. It was me. | أنا أوقفت الطائرات. كنت أنا.
+Halvorsen: You were looking in the wrong place, where we'd told you to look. And now you're here. Do you like beans? | كنتم تبحثون في المكان الخطأ حيث قلنا لكم أن تبحثوا. وها أنتم هنا. هل تحب الفاصوليا؟
+Ingrid: That evening, I sat down at the tractor's radio. It was ten to midnight. | ذلك المساء جلست إلى جهاز اللاسلكي في الجرار. كانت الثانية عشرة إلا عشر دقائق.
+Ingrid: Any station, any station. This is Dahl, at the western hut. Seven of us. All well. Over. | أي محطة، أي محطة. هنا دال من الكوخ الغربي. نحن سبعة. الجميع بخير. انتهى.
+?Why did headquarters refuse to send a plane?|The tape was not enough proof.|There was no fuel for the flight.|Marsh had asked them not to.|قالوا إن الورقة لا تثبت شيئًا.
+?What did the lost group hear during the winter?|Ingrid calling them|the planes overhead|music from a ship|كانوا يسمعون نداء المحطة التاسعة كل ليلة حتى نفدت بطارياتهم.
+?How does Halvorsen treat Marsh?|without blame|with cold politeness|with open anger|قال إنهم بحثوا حيث قلنا لهم ثم دعاه إلى الطعام.
++claims|يزعم
++embarrassment|حرج
++smoke|دخان
++beard|لحية
++preparing|يحضّر

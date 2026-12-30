@@ -1,0 +1,151 @@
+!Letters from the Lighthouse|رسائل من المنارة|يقضي نوح الصيف في منارة جده فيجد رسائل قديمة لم تُرسل قط. كاتبها يعد شخصًا مجهولًا بأنه سيعود.
+@b04-1|A Summer Without a Phone|صيف بلا هاتف
+=Narrator:n, Noah:ym, Grandpa:usm
+Narrator: Noah's phone fell into the sea before the boat reached the island. | سقط هاتف نوح في البحر قبل أن يصل القارب إلى الجزيرة.
+Grandpa: That's the best thing that could happen to a phone. | هذا أفضل ما يمكن أن يحدث لهاتف.
+Noah: It isn't funny, Grandpa. I'm here for six weeks! | هذا ليس مضحكًا يا جدي. سأبقى هنا ستة أسابيع!
+Grandpa: I've been here for thirty years. You'll live. | أنا هنا منذ ثلاثين سنة. ستعيش.
+Narrator: The lighthouse is tall and white, and there is no other house on the island. | المنارة طويلة وبيضاء، ولا يوجد بيت آخر على الجزيرة.
+Noah: What do you do all day? | ماذا تفعل طوال اليوم؟
+Grandpa: I clean the glass, I write down the weather and I feed the goat. | أنظف الزجاج، وأدوّن حالة الطقس، وأطعم العنزة.
+Noah: You've got a goat? | لديك عنزة؟
+Grandpa: She thinks that she's got me. | هي تظن أنها هي من تملكني.
+Narrator: Noah's room is under the stairs. The floor makes a noise when he walks. | غرفة نوح تحت الدرج. تصدر الأرضية صوتًا حين يمشي.
+Narrator: On the third night, he can't sleep, and he counts the sounds. | في الليلة الثالثة لا يستطيع النوم فيعد الأصوات.
+Narrator: The wind, the sea, the goat. And one board in the floor that sounds empty. | الريح والبحر والعنزة. ولوح في الأرضية يبدو صوته أجوف.
+Narrator: He lifts it with a spoon. Under the board, there is a tin box. | يرفعه بملعقة. تحت اللوح علبة معدنية.
+Narrator: Inside are eleven letters. Nobody has ever opened them. | في داخلها إحدى عشرة رسالة لم يفتحها أحد قط.
+?What happened to Noah's phone?|It fell into the sea.|His grandfather took it.|The goat ate it.|سقط الهاتف في البحر قبل الوصول.
+?How does Noah find the box?|One board sounds different.|His grandfather shows him.|He sees a light.|سمع أن أحد ألواح الأرضية يبدو أجوف.
+?What is special about the letters?|They were never opened.|They are written to Noah.|They are all empty.|لم يفتحها أحد قط.
++island|جزيرة
++lighthouse|منارة
++weather|طقس
++goat|عنزة
++board|لوح خشبي
+@b04-2|Dear Clara|عزيزتي كلارا
+=Narrator:n, Noah:ym, Grandpa:usm
+Narrator: Noah brings the box to breakfast and puts it next to the bread. | يحضر نوح العلبة إلى الإفطار ويضعها بجانب الخبز.
+Grandpa: Where did you get that? | من أين جئت بهذه؟
+Noah: Under my floor. They're all to the same person. "Miss Clara Finch." | من تحت أرضية غرفتي. كلها إلى الشخص نفسه. «الآنسة كلارا فينش».
+Grandpa: I've never heard of her. The keeper before me was called Edward Hale. | لم أسمع بها قط. حارس المنارة الذي سبقني كان اسمه إدوارد هيل.
+Noah: Can we open one? | هل نفتح واحدة؟
+Grandpa: Letters belong to people, Noah. | الرسائل ملك لأصحابها يا نوح.
+Noah: But they're from 1958! Maybe she's still waiting for them. | لكنها من عام 1958! ربما ما زالت تنتظرها.
+Narrator: Grandpa thinks about it. He drinks a whole cup of coffee first. | يفكر الجد. يشرب فنجان قهوة كاملًا أولًا.
+Grandpa: One. Only one, and only to learn where she lives. | واحدة. واحدة فقط، ولنعرف أين تعيش فحسب.
+Narrator: The paper is thin and yellow. Noah reads slowly. | الورقة رقيقة وصفراء. يقرأ نوح ببطء.
+Noah: "Dear Clara, the boat didn't come again this week. I can't send this, but I'll write anyway." | «عزيزتي كلارا، لم يأتِ القارب هذا الأسبوع أيضًا. لا أستطيع إرسال هذه، لكني سأكتب على أي حال».
+Noah: "Please don't marry him. Wait for me until the spring." | «أرجوك لا تتزوجيه. انتظريني حتى الربيع».
+Grandpa: Oh, Edward. | آه يا إدوارد.
+Noah: And he never sent them? Not one? | ولم يرسلها قط؟ ولا واحدة؟
+Grandpa: There were terrible storms that winter. The boat stopped for four months. | كانت هناك عواصف رهيبة ذلك الشتاء. توقف القارب أربعة أشهر.
+?Who wrote the letters?|the keeper before Grandpa|Noah's father|a man on the boat|كاتبها إدوارد هيل، الحارس الذي سبق الجد.
+?What does Edward ask Clara to do?|to wait for him|to send him food|to visit the island|طلب منها أن تنتظره حتى الربيع.
+?Why couldn't Edward send the letters?|The boat didn't come.|He had no money.|He lost her address.|توقف القارب أربعة أشهر بسبب العواصف.
++keeper|حارس
++belong to|ملك لـ
++marry|يتزوج
++spring|ربيع
++storms|عواصف
+@b04-3|The Woman at the Post Office|المرأة في مكتب البريد
+=Narrator:n, Noah:ym, Grandpa:usm, Mrs. Dale:ukf
+Narrator: On Saturday, they take the boat to town. Grandpa needs lamp oil, and Noah needs answers. | يوم السبت يركبان القارب إلى البلدة. الجد يحتاج إلى زيت للمصباح ونوح يحتاج إلى أجوبة.
+Mrs. Dale: Clara Finch? There's been no Finch here since I was a girl. | كلارا فينش؟ لم يعد هنا أحد من آل فينش منذ كنت طفلة.
+Noah: Did she get married? | هل تزوجت؟
+Mrs. Dale: Oh, that was a big story. She was going to marry the doctor's son. | كانت تلك قصة كبيرة. كانت ستتزوج ابن الطبيب.
+Grandpa: Going to? | كانت؟
+Mrs. Dale: On the morning of the wedding, she put on her coat and took a train. She never came back. | في صباح العرس لبست معطفها وركبت قطارًا، ولم تعد قط.
+Noah: When was that? | متى كان ذلك؟
+Mrs. Dale: It was in March, I believe. March of 1959. | في مارس على ما أظن. مارس 1959.
+Noah: The first boat to the island was in April. She left before he could get to her! | كان أول قارب إلى الجزيرة في أبريل. لقد رحلت قبل أن يستطيع الوصول إليها!
+Mrs. Dale: Who, dear? | من يا عزيزي؟
+Narrator: Noah tells her about the box. Mrs. Dale takes off her glasses and cleans them twice. | يخبرها نوح عن العلبة. تخلع السيدة ديل نظارتها وتنظفها مرتين.
+Mrs. Dale: All that time, people said that Edward had forgotten her. | طوال ذلك الوقت كان الناس يقولون إن إدوارد نسيها.
+Noah: Do you know where she went? | هل تعرفين إلى أين ذهبت؟
+Mrs. Dale: No. But she could play the piano better than anyone. Look for the music, not the name. | لا. لكنها كانت تعزف البيانو أفضل من الجميع. ابحث عن الموسيقى لا عن الاسم.
+?What did Clara do on her wedding day?|She took a train.|She went to the island.|She wrote to Edward.|لبست معطفها وركبت قطارًا.
+?When did the boat start again?|in April|in March|in February|كان أول قارب في أبريل أي بعد رحيلها بشهر.
+?What clue does Mrs. Dale give?|Clara played the piano.|Clara had a sister.|Clara liked trains.|قالت إنها كانت تعزف البيانو أفضل من الجميع.
++oil|زيت
++answers|أجوبة
++wedding|عرس
++forgotten|نسي
++play the piano|تعزف البيانو
+@b04-4|Look for the Music|ابحث عن الموسيقى
+=Narrator:n, Noah:ym, Grandpa:usm, Teacher:usf
+Narrator: There is one computer in the town library, and it is older than Noah. | في مكتبة البلدة حاسوب واحد أكبر سنًا من نوح.
+Noah: "Clara, piano, 1960." There are thousands of pages. | «كلارا، بيانو، 1960». هناك آلاف الصفحات.
+Grandpa: What would you do if you lost your name? | ماذا كنت ستفعل لو فقدت اسمك؟
+Noah: I'd choose a new one. Maybe something I loved. | كنت سأختار اسمًا جديدًا. ربما شيئًا أحببته.
+Narrator: They look at each other. | ينظر كل منهما إلى الآخر.
+Noah: Hale! What if she used his name? | هيل! ماذا لو استعملت اسمه؟
+Narrator: He types it, and there she is. "Clara Hale Music School, Port Ellis." | يكتبه فتظهر. «مدرسة كلارا هيل للموسيقى، بورت إليس».
+Noah: That's only two hours from here! | هذا على بعد ساعتين فقط من هنا!
+Narrator: Grandpa calls the number. Noah can hear a piano behind the voice. | يتصل الجد بالرقم. يسمع نوح بيانو خلف الصوت.
+Teacher: The music school, good afternoon. | مدرسة الموسيقى، مساء الخير.
+Grandpa: Good afternoon. We're looking for Miss Clara Hale. We have some mail for her. | مساء الخير. نبحث عن الآنسة كلارا هيل. لدينا بريد لها.
+Teacher: I'm sorry, sir. Miss Hale doesn't teach anymore. | آسفة يا سيدي. لم تعد الآنسة هيل تدرّس.
+Narrator: Noah stops breathing. | يحبس نوح أنفاسه.
+Teacher: She's eighty-nine. But she still comes in every Tuesday to tell us that we play too fast. | إنها في التاسعة والثمانين. لكنها ما زالت تأتي كل ثلاثاء لتقول لنا إننا نعزف بسرعة زائدة.
+Noah: She's alive! Grandpa, she's alive! | إنها حية! جدي، إنها حية!
+?What name did Clara choose?|Edward's family name|her mother's name|the name of the island|استعملت اسم هيل وهو اسم عائلة إدوارد.
+?How far is Port Ellis?|two hours|two days|one week|قال نوح إنها على بعد ساعتين فقط.
+?What do they learn about Clara?|She still visits the school.|She died last spring.|She moved to the island.|تأتي كل ثلاثاء رغم أنها في التاسعة والثمانين.
++library|مكتبة
++thousands|آلاف
++choose|يختار
++mail|بريد
++anymore|لم يعد
+@b04-5|Eleven Letters|إحدى عشرة رسالة
+=Narrator:n, Noah:ym, Clara:ukf, Grandpa:usm
+Narrator: On Tuesday, a small woman in a green dress is sitting at a big black piano. | يوم الثلاثاء تجلس امرأة ضئيلة في ثوب أخضر أمام بيانو أسود كبير.
+Clara: You're standing in my light, young man. Do you play? | أنت تحجب عني الضوء يا فتى. هل تعزف؟
+Noah: No, ma'am. I've brought you something from the lighthouse. | لا يا سيدتي. أحضرت لك شيئًا من المنارة.
+Narrator: Her hands come down on the keys, all the wrong notes together. | تهبط يداها على المفاتيح فتصدر نغمات خاطئة معًا.
+Clara: Which lighthouse? | أي منارة؟
+Noah: Edward's. He wrote these in the winter of 1958, and the boat couldn't come. | منارة إدوارد. كتب هذه في شتاء 1958 ولم يستطع القارب أن يأتي.
+Clara: He didn't write. He promised to write, and he didn't. | لم يكتب. وعد أن يكتب ولم يفعل.
+Noah: He wrote eleven times. | كتب إحدى عشرة مرة.
+Narrator: She looks at the box as if it is hot. | تنظر إلى العلبة كأنها ساخنة.
+Clara: My eyes are too old for such small writing. Will you read them to me? | عيناي أضعف من أن تقرآ خطًا بهذا الصغر. هل تقرؤها لي؟
+Narrator: Noah reads for an hour. Outside, children wait for their lesson, and nobody calls them in. | يقرأ نوح ساعة كاملة. في الخارج ينتظر الأطفال درسهم ولا يناديهم أحد.
+Noah: "The boat is here at last. I'm coming to the church, Clara. I'll stand at the back." | «وصل القارب أخيرًا. أنا قادم إلى الكنيسة يا كلارا. سأقف في الخلف».
+Clara: But I wasn't there. I was already on the train, because I couldn't marry a man I didn't love. | لكني لم أكن هناك. كنت في القطار، لأني لم أستطع أن أتزوج رجلًا لا أحبه.
+Grandpa: He came back to the island alone, and he never said a word about it. | عاد إلى الجزيرة وحده ولم يقل كلمة عن ذلك قط.
+Clara: Is he... | هل هو...
+Grandpa: He died in 1994. I'm sorry. | توفي عام 1994. أنا آسف.
+Narrator: Clara closes her eyes, and then, very softly, she begins to play. | تغمض كلارا عينيها ثم تبدأ العزف بهدوء شديد.
+?What did Clara believe all her life?|Edward never wrote to her.|Edward married someone else.|Edward left the country.|قالت إنه وعد أن يكتب ولم يفعل.
+?Why does Noah read aloud?|Her eyes are weak.|She is angry with him.|The children want to listen.|الخط صغير وعيناها ضعيفتان.
+?What happened on the wedding day?|They missed each other.|They got married.|They had an argument.|جاء إلى الكنيسة وهي كانت في القطار.
++wrong notes|نغمات خاطئة
++promised|وعد
++lesson|درس
++at last|أخيرًا
++already|بالفعل
+@b04-6|The Light Turns|الضوء يدور
+=Narrator:n, Noah:ym, Clara:ukf, Grandpa:usm
+Narrator: On the last day of summer, the boat brings a visitor to the island. | في آخر يوم من الصيف يحضر القارب زائرة إلى الجزيرة.
+Clara: I was twenty-four when he first asked me to come. I'm a little late. | كنت في الرابعة والعشرين حين دعاني أول مرة. تأخرت قليلًا.
+Grandpa: Mind the goat. She doesn't like hats. | انتبهي للعنزة. إنها لا تحب القبعات.
+Narrator: There are ninety steps to the top. Clara stops on every tenth one, and she never complains. | إلى الأعلى تسعون درجة. تتوقف كلارا عند كل عاشرة ولا تشتكي أبدًا.
+Narrator: From the window, you can see the town, the railway and the roof of the church. | من النافذة تُرى البلدة وسكة القطار وسطح الكنيسة.
+Clara: He could see everything from here. | كان يستطيع أن يرى كل شيء من هنا.
+Noah: There's something else. I found it yesterday behind the lamp. | هناك شيء آخر. وجدته أمس خلف المصباح.
+Narrator: On the wall, somebody wrote a date every year, from 1959 to 1994. Always the same day in March. | على الجدار كتب أحدهم تاريخًا كل سنة من 1959 إلى 1994. اليوم نفسه من مارس دائمًا.
+Clara: Our wedding day. The one we never had. | يوم عرسنا. العرس الذي لم يحدث قط.
+Narrator: She takes a pencil from her bag. Under the last date, she writes today's. | تأخذ قلم رصاص من حقيبتها. تحت آخر تاريخ تكتب تاريخ اليوم.
+Grandpa: It's getting dark. Would you like to turn on the light, Miss Hale? | بدأ الظلام يحل. هل تودين أن تشعلي الضوء يا آنسة هيل؟
+Narrator: She pushes the switch, and the great lamp wakes up and begins to turn. | تضغط المفتاح فيستيقظ المصباح الكبير ويبدأ بالدوران.
+Noah: Mom called the radio last night. She's bought me a new phone. | اتصلت أمي عبر اللاسلكي الليلة الماضية. اشترت لي هاتفًا جديدًا.
+Grandpa: Poor you. | يا لك من مسكين.
+Noah: I told her there's no hurry. I still have some letters to write. | قلت لها لا داعي للعجلة. ما زالت لدي رسائل أكتبها.
+?Why does Clara come to the island?|Edward once invited her.|She wants to buy it.|Her boat has lost its way at sea.|دعاها إدوارد وهي في الرابعة والعشرين.
+?What did Edward write on the wall?|the date of the wedding each year|the names of all the boats|a song for the piano|كتب اليوم نفسه من مارس كل سنة.
+?How has Noah changed?|He doesn't need his phone so much.|He is afraid of the sea.|He wants to leave quickly.|قال إنه لا داعي للعجلة وما زالت لديه رسائل يكتبها.
++visitor|زائر
++complains|تشتكي
++railway|سكة القطار
++pencil|قلم رصاص
++switch|مفتاح الضوء

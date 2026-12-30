@@ -1,0 +1,170 @@
+!Second Chance Garage|كراج الفرصة الثانية|يعيد صديقان فتح ورشة سيارات مهجورة بمال قليل وثقة كثيرة. ثم تأتي سيارة تضع صداقتهما على المحك.
+@b06-1|The Key Still Works|المفتاح ما زال يعمل
+=Narrator:n, Karim:usm, Joe:ukm
+Narrator: The garage on Mercer Street had been closed for six years, and nature had moved in. | كان الكراج في شارع ميرسر مغلقًا منذ ست سنوات، وقد سكنته الطبيعة.
+Karim: There's a tree growing out of the office, Joe. | هناك شجرة تنمو من المكتب يا جو.
+Joe: That's not a problem. That's shade. | هذه ليست مشكلة. هذا ظل.
+Narrator: Joe's uncle had left him the building, together with a drawer full of unpaid bills. | ترك عم جو له المبنى ومعه درج مليء بفواتير غير مدفوعة.
+Karim: I have a steady job, a baby on the way and a bad back. Tell me why I'm here. | لدي وظيفة ثابتة وطفل في الطريق وظهر يؤلمني. قل لي لماذا أنا هنا.
+Joe: Because you hate that job. And because you're the only person I know who can hear what's wrong with an engine. | لأنك تكره تلك الوظيفة. ولأنك الوحيد الذي أعرفه يسمع علة المحرك.
+Narrator: They had met at fifteen, under a broken bus. Joe talked to the driver, and Karim repaired the bus. | التقيا في الخامسة عشرة تحت حافلة معطلة. تحدث جو مع السائق وأصلح كريم الحافلة.
+Karim: How much money do we need? | كم نحتاج من المال؟
+Joe: Eight thousand to open the doors. I've got two. | ثمانية آلاف لنفتح الأبواب. لدي ألفان.
+Karim: I've got three, but it's for the baby. | لدي ثلاثة، لكنها للطفل.
+Joe: Then keep it. I'm serious. I'd rather lose the garage than your wife's good opinion. | احتفظ بها إذن. أنا جاد. أفضّل أن أخسر الكراج على أن أخسر رأي زوجتك الحسن فيّ.
+Narrator: Karim walked around the old lift. He pushed a button, expecting nothing. | دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا.
+Narrator: Slowly, with a long complaint, the lift began to rise. | ببطء ومع أنين طويل بدأت الرافعة ترتفع.
+Joe: Six years without a drop of oil! | ست سنوات بلا قطرة زيت!
+Karim: It wants to work. Do you hear that? It's only thirsty. | إنها تريد أن تعمل. هل تسمع ذلك؟ إنها عطشى فحسب.
+Joe: You're talking to a machine, Karim. | أنت تكلم آلة يا كريم.
+Karim: I'll call Leila tonight and ask her about the three thousand. If she says no, it's no. | سأتصل بليلى الليلة وأسألها عن الثلاثة آلاف. إن قالت لا فهي لا.
+Narrator: Leila said yes, on one condition: that the two of them would write down every promise they made to each other. | وافقت ليلى بشرط واحد: أن يدوّن الاثنان كل وعد يقطعه أحدهما للآخر.
+?What condition was the garage in?|A tree was growing inside.|It had just been painted.|Another company was using it.|قال كريم إن شجرة تنمو من المكتب.
+?What is Karim's special skill?|He can hear engine problems.|He is good with customers.|He knows how to paint cars.|قال جو إنه يسمع علة المحرك.
+?What did Leila ask for?|written promises|a share of the profits|a new family car|اشترطت أن يدونا كل وعد بينهما.
++unpaid bills|فواتير غير مدفوعة
++steady job|وظيفة ثابتة
++engine|محرك
++thirsty|عطشان
++condition|شرط
+@b06-2|Rule Number One|القاعدة الأولى
+=Narrator:n, Karim:usm, Joe:ukm, Customer:usf
+Narrator: They wrote the rules on the back of an old calendar and hung it above the coffee machine. | كتبا القواعد على ظهر تقويم قديم وعلقاه فوق آلة القهوة.
+Joe: "One: we never charge for something we didn't do." | «أولًا: لا نأخذ أجرًا على شيء لم نفعله أبدًا».
+Karim: "Two: if one of us makes a mistake, he says so before lunch." | «ثانيًا: إذا أخطأ أحدنا يقول ذلك قبل الغداء».
+Joe: Why before lunch? | لماذا قبل الغداء؟
+Karim: Because after lunch you start to find excuses. | لأنك بعد الغداء تبدأ باختلاق الأعذار.
+Narrator: For the first nine days, nobody came. On the tenth, a woman arrived in a car that sounded like a drum. | في الأيام التسعة الأولى لم يأتِ أحد. وفي العاشر وصلت امرأة في سيارة صوتها كالطبل.
+Customer: The big garage says that I need a new engine. Four thousand dollars. | يقول الكراج الكبير إنني أحتاج إلى محرك جديد. أربعة آلاف دولار.
+Karim: Would you mind starting it again? | هل تمانعين أن تشغليها مرة أخرى؟
+Narrator: He closed his eyes and put his hand on the hood, like a doctor. | أغمض عينيه ووضع يده على غطاء المحرك كالطبيب.
+Karim: It isn't the engine. A bracket has come loose, and it's knocking against the pipe. | ليس المحرك. ارتخت قطعة تثبيت وهي تطرق على الأنبوب.
+Customer: And how much is that? | وكم يكلف ذلك؟
+Joe: It's one screw, ma'am. Twelve dollars, and that includes a cup of bad coffee. | إنه برغي واحد يا سيدتي. اثنا عشر دولارًا، ومعها فنجان قهوة سيئة.
+Narrator: She laughed so hard that she had to lean on the car. | ضحكت حتى اضطرت إلى الاستناد إلى السيارة.
+Customer: I drive a school bus, and I talk to three hundred parents every week. You're going to be busy, gentlemen. | أقود حافلة مدرسة وأتحدث مع ثلاثمئة من أولياء الأمور كل أسبوع. ستنشغلان كثيرًا يا سادة.
+Narrator: She was right. By the end of the month, cars were waiting in the street. | كانت محقة. بنهاية الشهر كانت السيارات تنتظر في الشارع.
+Joe: We could have asked for a hundred, you know. She'd have paid it gladly. | كان بإمكاننا أن نطلب مئة كما تعلم. كانت ستدفعها بسرور.
+Karim: Read me rule number one. | اقرأ لي القاعدة الأولى.
+Joe: I know, I know. I only wanted to hear how it sounded. | أعرف، أعرف. أردت فقط أن أسمع وقعها.
+?Why should mistakes be admitted before lunch?|because excuses come later|because the garage closes at noon|because customers call at noon|قال كريم إنك بعد الغداء تبدأ باختلاق الأعذار.
+?What was wrong with the woman's car?|A small part was loose.|The engine was finished.|The oil was too old.|قطعة تثبيت مرتخية تطرق على الأنبوب.
+?Why did the garage become busy?|The bus driver told many parents.|Joe put an advertisement in the paper.|The big garage closed down.|تتحدث مع ثلاثمئة من أولياء الأمور كل أسبوع.
++charge|يتقاضى أجرًا
++excuses|أعذار
++loose|مرتخٍ
++screw|برغي
++lean on|يستند إلى
+@b06-3|The Silver Car|السيارة الفضية
+=Narrator:n, Karim:usm, Joe:ukm, Mr. Voss:ukm
+Narrator: In October, a truck delivered a silver sports car, and behind it came its owner. | في أكتوبر أوصلت شاحنة سيارة رياضية فضية، وجاء خلفها صاحبها.
+Mr. Voss: 1967. There are only thirty of them left in the world. I'm told that you listen to engines. | عام 1967. لم يبقَ منها في العالم سوى ثلاثين. قيل لي إنكم تصغون إلى المحركات.
+Joe: My partner does. I listen to the owners. | شريكي يفعل. أنا أصغي إلى المُلّاك.
+Mr. Voss: I need it running by the first of December. I'll pay fifteen thousand. | أريدها أن تعمل قبل الأول من ديسمبر. سأدفع خمسة عشر ألفًا.
+Narrator: Joe had to put down his cup. Fifteen thousand would clear every bill in the drawer. | اضطر جو إلى أن يضع فنجانه. خمسة عشر ألفًا تسدد كل فاتورة في الدرج.
+Karim: Can I have a look before we say yes? | هل لي أن ألقي نظرة قبل أن نوافق؟
+Narrator: He spent an hour under the car, and when he came out, he wasn't smiling. | أمضى ساعة تحت السيارة، وحين خرج لم يكن يبتسم.
+Karim: The frame has been cut and welded. Somebody has made one car out of two. | لقد قُطع الهيكل ولُحم. صنع أحدهم سيارة واحدة من اثنتين.
+Joe: Does that matter, if it runs? | هل يهم ذلك إن كانت تعمل؟
+Karim: It matters if he's selling it as an original. And at high speed, that joint could open. | يهم إذا كان يبيعها على أنها أصلية. وعند السرعة العالية قد ينفتح ذلك اللحام.
+Narrator: Joe went outside to talk to Mr. Voss, and he was gone for ten minutes. | خرج جو ليتحدث مع السيد فوس وغاب عشر دقائق.
+Joe: He says that we should repair the engine and forget the rest. | يقول إن علينا إصلاح المحرك ونسيان الباقي.
+Karim: And what did you say? | وماذا قلت؟
+Joe: I said that we'd think about it. | قلت إننا سنفكر في الأمر.
+Narrator: It was twenty past two in the afternoon, long after lunch, and Joe was looking at the floor. | كانت الثانية وثلثًا بعد الظهر، بعد الغداء بكثير، وكان جو ينظر إلى الأرض.
+Karim: Joe, is there something that you want to tell me? | جو، هل هناك شيء تريد أن تخبرني به؟
+Joe: No. Nothing at all. | لا. لا شيء إطلاقًا.
+Narrator: But in his back pocket there was a check, and it already had both their names on it. | لكن في جيبه الخلفي كان شيك عليه اسماهما معًا.
+?What did Karim discover under the car?|It was made from two cars.|It had no engine inside.|It belonged to someone else.|قال إن أحدهم صنع سيارة واحدة من اثنتين.
+?Why is the car dangerous?|It could break at high speed.|Its brakes are missing.|It might catch fire.|قد ينفتح اللحام عند السرعة العالية.
+?What is Joe hiding?|He has already taken the money.|He has sold the garage.|He knows Mr. Voss's family.|كان الشيك في جيبه الخلفي.
++delivered|أوصل
++partner|شريك
++original|أصلي
++high speed|سرعة عالية
++check|شيك
+@b06-4|After Lunch|بعد الغداء
+=Narrator:n, Karim:usm, Joe:ukm, Leila:usf
+Narrator: Karim found out on a Thursday, from the bank. | عرف كريم بالأمر يوم خميس من البنك.
+Karim: There's fifteen thousand dollars in our account. Would you like to explain that? | في حسابنا خمسة عشر ألف دولار. هل لك أن توضح ذلك؟
+Joe: I was going to tell you. | كنت سأخبرك.
+Karim: Before lunch, Joe! That was the rule! It's been nine days! | قبل الغداء يا جو! تلك كانت القاعدة! مرت تسعة أيام!
+Joe: Do you know what was in that drawer? They were going to take the building! | هل تعرف ماذا كان في ذلك الدرج؟ كانوا سيأخذون المبنى!
+Karim: You never told me that either. | لم تخبرني بذلك أيضًا.
+Joe: Because your son is three weeks old, and you haven't slept, and I thought that I could carry it by myself. | لأن ابنك عمره ثلاثة أسابيع وأنت لم تنم، وظننت أنني أستطيع حمل ذلك وحدي.
+Narrator: Karim took off his gloves. He laid them on the bench, one beside the other. | خلع كريم قفازيه ووضعهما على الطاولة أحدهما بجانب الآخر.
+Karim: If that car opens up on the road, somebody dies. And it will be my work, with my name on it. | إن انفتحت تلك السيارة على الطريق مات أحدهم. وسيكون ذلك عملي وعليه اسمي.
+Joe: Then we'll tell him to drive slowly. | سنقول له إذن أن يقود ببطء.
+Narrator: As soon as he had said it, Joe wished that he could take it back. | ما إن قالها حتى تمنى جو لو استطاع سحبها.
+Karim: I'm going home. | أنا ذاهب إلى البيت.
+Narrator: For four days, the garage was silent. The telephone rang, and nobody picked it up. | ظل الكراج صامتًا أربعة أيام. كان الهاتف يرن ولا يرد أحد.
+Narrator: On the fifth day, Leila came in with the baby on her shoulder. She read the calendar from top to bottom. | في اليوم الخامس دخلت ليلى والطفل على كتفها. قرأت التقويم من أعلاه إلى أسفله.
+Leila: Do you know what's missing here? You two wrote rules about money and mistakes. | هل تعرف ما الذي ينقص هنا؟ كتبتما قواعد عن المال والأخطاء.
+Leila: You didn't write one about being afraid. | ولم تكتبا قاعدة عن الخوف.
+Joe: He won't answer my calls. | إنه لا يرد على اتصالاتي.
+Leila: He's sitting in the car outside. He's been there for an hour, listening to your radio through the wall. | إنه جالس في السيارة في الخارج منذ ساعة يستمع إلى مذياعك عبر الجدار.
+?How did Karim learn about the money?|from the bank|from Mr. Voss|from his wife|عرف كريم بالأمر من البنك.
+?Why had Joe kept the bills a secret?|He didn't want to worry Karim.|He had lost all of the papers.|He secretly planned to sell the garage.|كان كريم أبًا جديدًا لم ينم، فظن جو أنه يستطيع تحمل الأمر وحده.
+?What does Leila think is missing from the rules?|what to do when they are afraid|how to share the money|when to take a holiday|قالت You didn't write one about being afraid.
++account|حساب
++explain|يوضح
++gloves|قفازات
++silent|صامت
++picked it up|رد عليه
+@b06-5|Giving It Back|إعادة المال
+=Narrator:n, Karim:usm, Joe:ukm, Mr. Voss:ukm
+Narrator: They sat on two old tires in the yard, and neither of them knew how to start. | جلسا على إطارين قديمين في الساحة ولم يعرف أي منهما كيف يبدأ.
+Joe: I made a mistake. It's ten in the morning, so technically it's before lunch. | لقد أخطأت. الساعة العاشرة صباحًا، فنحن من الناحية الفنية قبل الغداء.
+Narrator: Karim tried not to laugh, and he failed. | حاول كريم ألا يضحك ففشل.
+Karim: How much do we owe, altogether? | كم علينا من الديون إجمالًا؟
+Joe: Eleven thousand and some change. They'll close us in January. | أحد عشر ألفًا وكسور. سيغلقوننا في يناير.
+Karim: Then they'll close us in January. But we give the check back today. | فليغلقونا في يناير إذن. لكننا سنعيد الشيك اليوم.
+Narrator: Mr. Voss didn't shout. Men like him rarely have to. | لم يصرخ السيد فوس. نادرًا ما يحتاج أمثاله إلى ذلك.
+Mr. Voss: You're turning down more money than this place is worth. | أنتما ترفضان مالًا أكثر مما يساويه هذا المكان.
+Karim: We'd be glad to rebuild the frame properly. It would take three months, and you'd have to tell the buyer. | يسعدنا أن نعيد بناء الهيكل كما ينبغي. سيستغرق ذلك ثلاثة أشهر، وسيكون عليك أن تخبر المشتري.
+Mr. Voss: The buyer is flying in on the first of December. He'll never know the difference. | سيصل المشتري بالطائرة في الأول من ديسمبر. لن يعرف الفرق أبدًا.
+Joe: We'd know. | نحن سنعرف.
+Narrator: The truck came for the silver car that same evening. The yard looked enormous without it. | جاءت الشاحنة لتأخذ السيارة الفضية في المساء نفسه. بدت الساحة هائلة من دونها.
+Joe: Do you think we've just done something noble, or something stupid? | هل تظن أننا فعلنا للتو شيئًا نبيلًا أم غبيًا؟
+Karim: Ask me in January. | اسألني في يناير.
+Narrator: That night, Joe took a pen and added a third line to the calendar. | تلك الليلة أخذ جو قلمًا وأضاف سطرًا ثالثًا إلى التقويم.
+Joe: "Three: if you're scared, say it out loud." | «ثالثًا: إن كنت خائفًا فقلها بصوت عالٍ».
+Karim: I'm scared, Joe. | أنا خائف يا جو.
+Joe: So am I. Do you want some bad coffee? | وأنا كذلك. هل تريد بعض القهوة السيئة؟
+?What do they decide to do with the money?|return it the same day|use half of it for bills|keep it until December|قال كريم إنهما سيعيدان الشيك اليوم.
+?What do they offer Mr. Voss instead?|an honest, slower repair|a lower price for the engine|another car of the same year|إعادة بناء الهيكل كما ينبغي مع إخبار المشتري.
+?What is the third rule?|to admit when you are afraid|to refuse rich customers|to drink better coffee|كتب جو: إن كنت خائفًا فقلها بصوت عالٍ.
++turning down|يرفض
++buyer|مشترٍ
++properly|كما ينبغي
++enormous|هائل
++scared|خائف
+@b06-6|January|يناير
+=Narrator:n, Karim:usm, Joe:ukm, Woman:usf, Customer:usf
+Narrator: On the ninth of January, a woman in a gray coat walked in without a car. | في التاسع من يناير دخلت امرأة في معطف رمادي بلا سيارة.
+Joe: If you're from the bank, the coffee's over there, and we're very sorry. | إن كنتِ من البنك فالقهوة هناك، ونحن آسفان جدًا.
+Woman: I'm not from the bank. I run a museum. My director nearly bought a silver sports car in December. | لست من البنك. أنا أدير متحفًا. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر.
+Karim: Nearly? | كاد؟
+Woman: The seller mentioned that two mechanics on Mercer Street had refused to touch it. He thought it was a funny story. | ذكر البائع أن ميكانيكيين في شارع ميرسر رفضا لمسها. ظنها قصة مضحكة.
+Woman: We asked ourselves why anybody would refuse fifteen thousand dollars, and then we looked under the car. | سألنا أنفسنا لماذا يرفض أحد خمسة عشر ألف دولار، ثم نظرنا تحت السيارة.
+Narrator: Joe opened his mouth, and for once nothing came out. | فتح جو فمه ولم يخرج منه شيء لأول مرة.
+Woman: You saved us from a very expensive mistake. We have fourteen old vehicles, and nobody we trust to look after them. | أنقذتمانا من خطأ باهظ الثمن. لدينا أربع عشرة مركبة قديمة ولا أحد نثق به ليعتني بها.
+Karim: Are you offering us a job? | هل تعرضين علينا عملًا؟
+Woman: A contract, for three years. I'd pay the first six months in advance, if you can start with a fire truck. | عقدًا لثلاث سنوات. سأدفع أول ستة أشهر مقدمًا إن استطعتما البدء بسيارة إطفاء.
+Joe: A fire truck. Karim, she has a fire truck. | سيارة إطفاء. كريم، لديها سيارة إطفاء.
+Karim: Breathe, Joe. | تنفس يا جو.
+Narrator: That evening, they put the unpaid bills in a metal bucket in the yard and burned them, one by one. | ذلك المساء وضعا الفواتير القديمة في دلو معدني في الساحة وأحرقاها واحدة واحدة.
+Narrator: The bus driver came, with pizza. Leila came, with the baby, who slept through everything. | جاءت سائقة الحافلة ومعها البيتزا. وجاءت ليلى ومعها الطفل الذي نام رغم كل شيء.
+Customer: What are you going to call this place? There's still no name on the door. | ماذا ستسميان هذا المكان؟ ما زال الباب بلا اسم.
+Narrator: Karim looked at the tree, which nobody had had the heart to cut down. It was full of small green leaves, in the middle of winter. | نظر كريم إلى الشجرة التي لم يطاوع قلب أحد قطعها. كانت مليئة بأوراق خضراء صغيرة في عز الشتاء.
+Karim: Second Chance. | الفرصة الثانية.
+Joe: For the cars? | للسيارات؟
+Karim: Sure. For the cars, too. | أكيد. للسيارات أيضًا.
+?How did the museum learn about the problem?|The seller told a story about them.|Karim wrote a letter to the director.|Joe called the newspaper.|ظن البائع أن رفضهما قصة مضحكة فحكاها.
+?What does the woman offer?|three years of work|a new building|a reward for one repair|عرضت عقدًا لثلاث سنوات.
+?What does Karim mean by "For the cars, too"?|The friends also got a second chance.|The garage will sell cars as well.|The tree should be saved as well.|يقصد أن الفرصة الثانية له ولصديقه أيضًا.
++museum|متحف
++mechanics|ميكانيكيون
++contract|عقد
++in advance|مقدمًا
++leaves|أوراق

@@ -1,0 +1,1024 @@
+{
+ "doc": {
+  "title": "Second Chance Garage",
+  "titleAr": "كراج الفرصة الثانية",
+  "blurbAr": "يعيد صديقان فتح ورشة سيارات مهجورة بمال قليل وثقة كثيرة. ثم تأتي سيارة تضع صداقتهما على المحك.",
+  "chapters": [
+   {
+    "title": "The Key Still Works",
+    "titleAr": "المفتاح ما زال يعمل",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The garage on Mercer Street had been closed for six years, and nature had moved in.",
+      "ar": "كان الكراج في شارع ميرسر مغلقًا منذ ست سنوات، وقد سكنته الطبيعة."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "There's a tree growing out of the office, Joe.",
+      "ar": "هناك شجرة تنمو من المكتب يا جو."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "That's not a problem. That's shade.",
+      "ar": "هذه ليست مشكلة. هذا ظل."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Joe's uncle had left him the building, together with a drawer full of unpaid bills.",
+      "ar": "ترك عم جو له المبنى ومعه درج مليء بفواتير غير مدفوعة."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "I have a steady job, a baby on the way and a bad back. Tell me why I'm here.",
+      "ar": "لدي وظيفة ثابتة وطفل في الطريق وظهر يؤلمني. قل لي لماذا أنا هنا."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Because you hate that job. And because you're the only person I know who can hear what's wrong with an engine.",
+      "ar": "لأنك تكره تلك الوظيفة. ولأنك الوحيد الذي أعرفه يسمع علة المحرك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They had met at fifteen, under a broken bus. Joe talked to the driver, and Karim repaired the bus.",
+      "ar": "التقيا في الخامسة عشرة تحت حافلة معطلة. تحدث جو مع السائق وأصلح كريم الحافلة."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "How much money do we need?",
+      "ar": "كم نحتاج من المال؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Eight thousand to open the doors. I've got two.",
+      "ar": "ثمانية آلاف لنفتح الأبواب. لدي ألفان."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "I've got three, but it's for the baby.",
+      "ar": "لدي ثلاثة، لكنها للطفل."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Then keep it. I'm serious. I'd rather lose the garage than your wife's good opinion.",
+      "ar": "احتفظ بها إذن. أنا جاد. أفضّل أن أخسر الكراج على أن أخسر رأي زوجتك الحسن فيّ."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Karim walked around the old lift. He pushed a button, expecting nothing.",
+      "ar": "دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Slowly, with a long complaint, the lift began to rise.",
+      "ar": "ببطء ومع أنين طويل بدأت الرافعة ترتفع."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Six years without a drop of oil!",
+      "ar": "ست سنوات بلا قطرة زيت!"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "It wants to work. Do you hear that? It's only thirsty.",
+      "ar": "إنها تريد أن تعمل. هل تسمع ذلك؟ إنها عطشى فحسب."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "You're talking to a machine, Karim.",
+      "ar": "أنت تكلم آلة يا كريم."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "I'll call Leila tonight and ask her about the three thousand. If she says no, it's no.",
+      "ar": "سأتصل بليلى الليلة وأسألها عن الثلاثة آلاف. إن قالت لا فهي لا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Leila said yes, on one condition: that the two of them would write down every promise they made to each other.",
+      "ar": "وافقت ليلى بشرط واحد: أن يدوّن الاثنان كل وعد يقطعه أحدهما للآخر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What condition was the garage in?",
+      "choices": [
+       "A tree was growing inside.",
+       "It had just been painted.",
+       "Another company was using it."
+      ],
+      "answer": "A tree was growing inside.",
+      "why": "قال كريم إن شجرة تنمو من المكتب."
+     },
+     {
+      "q": "What is Karim's special skill?",
+      "choices": [
+       "He can hear engine problems.",
+       "He is good with customers.",
+       "He knows how to paint cars."
+      ],
+      "answer": "He can hear engine problems.",
+      "why": "قال جو إنه يسمع علة المحرك."
+     },
+     {
+      "q": "What did Leila ask for?",
+      "choices": [
+       "written promises",
+       "a share of the profits",
+       "a new family car"
+      ],
+      "answer": "written promises",
+      "why": "اشترطت أن يدونا كل وعد بينهما."
+     }
+    ],
+    "words": [
+     {
+      "en": "unpaid bills",
+      "ar": "فواتير غير مدفوعة"
+     },
+     {
+      "en": "steady job",
+      "ar": "وظيفة ثابتة"
+     },
+     {
+      "en": "engine",
+      "ar": "محرك"
+     },
+     {
+      "en": "thirsty",
+      "ar": "عطشان"
+     },
+     {
+      "en": "condition",
+      "ar": "شرط"
+     }
+    ]
+   },
+   {
+    "title": "Rule Number One",
+    "titleAr": "القاعدة الأولى",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They wrote the rules on the back of an old calendar and hung it above the coffee machine.",
+      "ar": "كتبا القواعد على ظهر تقويم قديم وعلقاه فوق آلة القهوة."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "\"One: we never charge for something we didn't do.\"",
+      "ar": "«أولًا: لا نأخذ أجرًا على شيء لم نفعله أبدًا»."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "\"Two: if one of us makes a mistake, he says so before lunch.\"",
+      "ar": "«ثانيًا: إذا أخطأ أحدنا يقول ذلك قبل الغداء»."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Why before lunch?",
+      "ar": "لماذا قبل الغداء؟"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Because after lunch you start to find excuses.",
+      "ar": "لأنك بعد الغداء تبدأ باختلاق الأعذار."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "For the first nine days, nobody came. On the tenth, a woman arrived in a car that sounded like a drum.",
+      "ar": "في الأيام التسعة الأولى لم يأتِ أحد. وفي العاشر وصلت امرأة في سيارة صوتها كالطبل."
+     },
+     {
+      "speaker": "Customer",
+      "voice": "us-female",
+      "text": "The big garage says that I need a new engine. Four thousand dollars.",
+      "ar": "يقول الكراج الكبير إنني أحتاج إلى محرك جديد. أربعة آلاف دولار."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Would you mind starting it again?",
+      "ar": "هل تمانعين أن تشغليها مرة أخرى؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He closed his eyes and put his hand on the hood, like a doctor.",
+      "ar": "أغمض عينيه ووضع يده على غطاء المحرك كالطبيب."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "It isn't the engine. A bracket has come loose, and it's knocking against the pipe.",
+      "ar": "ليس المحرك. ارتخت قطعة تثبيت وهي تطرق على الأنبوب."
+     },
+     {
+      "speaker": "Customer",
+      "voice": "us-female",
+      "text": "And how much is that?",
+      "ar": "وكم يكلف ذلك؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "It's one screw, ma'am. Twelve dollars, and that includes a cup of bad coffee.",
+      "ar": "إنه برغي واحد يا سيدتي. اثنا عشر دولارًا، ومعها فنجان قهوة سيئة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She laughed so hard that she had to lean on the car.",
+      "ar": "ضحكت حتى اضطرت إلى الاستناد إلى السيارة."
+     },
+     {
+      "speaker": "Customer",
+      "voice": "us-female",
+      "text": "I drive a school bus, and I talk to three hundred parents every week. You're going to be busy, gentlemen.",
+      "ar": "أقود حافلة مدرسة وأتحدث مع ثلاثمئة من أولياء الأمور كل أسبوع. ستنشغلان كثيرًا يا سادة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She was right. By the end of the month, cars were waiting in the street.",
+      "ar": "كانت محقة. بنهاية الشهر كانت السيارات تنتظر في الشارع."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "We could have asked for a hundred, you know. She'd have paid it gladly.",
+      "ar": "كان بإمكاننا أن نطلب مئة كما تعلم. كانت ستدفعها بسرور."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Read me rule number one.",
+      "ar": "اقرأ لي القاعدة الأولى."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "I know, I know. I only wanted to hear how it sounded.",
+      "ar": "أعرف، أعرف. أردت فقط أن أسمع وقعها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why should mistakes be admitted before lunch?",
+      "choices": [
+       "because excuses come later",
+       "because the garage closes at noon",
+       "because customers call at noon"
+      ],
+      "answer": "because excuses come later",
+      "why": "قال كريم إنك بعد الغداء تبدأ باختلاق الأعذار."
+     },
+     {
+      "q": "What was wrong with the woman's car?",
+      "choices": [
+       "A small part was loose.",
+       "The engine was finished.",
+       "The oil was too old."
+      ],
+      "answer": "A small part was loose.",
+      "why": "قطعة تثبيت مرتخية تطرق على الأنبوب."
+     },
+     {
+      "q": "Why did the garage become busy?",
+      "choices": [
+       "The bus driver told many parents.",
+       "Joe put an advertisement in the paper.",
+       "The big garage closed down."
+      ],
+      "answer": "The bus driver told many parents.",
+      "why": "تتحدث مع ثلاثمئة من أولياء الأمور كل أسبوع."
+     }
+    ],
+    "words": [
+     {
+      "en": "charge",
+      "ar": "يتقاضى أجرًا"
+     },
+     {
+      "en": "excuses",
+      "ar": "أعذار"
+     },
+     {
+      "en": "loose",
+      "ar": "مرتخٍ"
+     },
+     {
+      "en": "screw",
+      "ar": "برغي"
+     },
+     {
+      "en": "lean on",
+      "ar": "يستند إلى"
+     }
+    ]
+   },
+   {
+    "title": "The Silver Car",
+    "titleAr": "السيارة الفضية",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "In October, a truck delivered a silver sports car, and behind it came its owner.",
+      "ar": "في أكتوبر أوصلت شاحنة سيارة رياضية فضية، وجاء خلفها صاحبها."
+     },
+     {
+      "speaker": "Mr. Voss",
+      "voice": "uk-male",
+      "text": "1967. There are only thirty of them left in the world. I'm told that you listen to engines.",
+      "ar": "عام 1967. لم يبقَ منها في العالم سوى ثلاثين. قيل لي إنكم تصغون إلى المحركات."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "My partner does. I listen to the owners.",
+      "ar": "شريكي يفعل. أنا أصغي إلى المُلّاك."
+     },
+     {
+      "speaker": "Mr. Voss",
+      "voice": "uk-male",
+      "text": "I need it running by the first of December. I'll pay fifteen thousand.",
+      "ar": "أريدها أن تعمل قبل الأول من ديسمبر. سأدفع خمسة عشر ألفًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Joe had to put down his cup. Fifteen thousand would clear every bill in the drawer.",
+      "ar": "اضطر جو إلى أن يضع فنجانه. خمسة عشر ألفًا تسدد كل فاتورة في الدرج."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Can I have a look before we say yes?",
+      "ar": "هل لي أن ألقي نظرة قبل أن نوافق؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He spent an hour under the car, and when he came out, he wasn't smiling.",
+      "ar": "أمضى ساعة تحت السيارة، وحين خرج لم يكن يبتسم."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "The frame has been cut and welded. Somebody has made one car out of two.",
+      "ar": "لقد قُطع الهيكل ولُحم. صنع أحدهم سيارة واحدة من اثنتين."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Does that matter, if it runs?",
+      "ar": "هل يهم ذلك إن كانت تعمل؟"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "It matters if he's selling it as an original. And at high speed, that joint could open.",
+      "ar": "يهم إذا كان يبيعها على أنها أصلية. وعند السرعة العالية قد ينفتح ذلك اللحام."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Joe went outside to talk to Mr. Voss, and he was gone for ten minutes.",
+      "ar": "خرج جو ليتحدث مع السيد فوس وغاب عشر دقائق."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "He says that we should repair the engine and forget the rest.",
+      "ar": "يقول إن علينا إصلاح المحرك ونسيان الباقي."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "And what did you say?",
+      "ar": "وماذا قلت؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "I said that we'd think about it.",
+      "ar": "قلت إننا سنفكر في الأمر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It was twenty past two in the afternoon, long after lunch, and Joe was looking at the floor.",
+      "ar": "كانت الثانية وثلثًا بعد الظهر، بعد الغداء بكثير، وكان جو ينظر إلى الأرض."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Joe, is there something that you want to tell me?",
+      "ar": "جو، هل هناك شيء تريد أن تخبرني به؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "No. Nothing at all.",
+      "ar": "لا. لا شيء إطلاقًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "But in his back pocket there was a check, and it already had both their names on it.",
+      "ar": "لكن في جيبه الخلفي كان شيك عليه اسماهما معًا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did Karim discover under the car?",
+      "choices": [
+       "It was made from two cars.",
+       "It had no engine inside.",
+       "It belonged to someone else."
+      ],
+      "answer": "It was made from two cars.",
+      "why": "قال إن أحدهم صنع سيارة واحدة من اثنتين."
+     },
+     {
+      "q": "Why is the car dangerous?",
+      "choices": [
+       "It could break at high speed.",
+       "Its brakes are missing.",
+       "It might catch fire."
+      ],
+      "answer": "It could break at high speed.",
+      "why": "قد ينفتح اللحام عند السرعة العالية."
+     },
+     {
+      "q": "What is Joe hiding?",
+      "choices": [
+       "He has already taken the money.",
+       "He has sold the garage.",
+       "He knows Mr. Voss's family."
+      ],
+      "answer": "He has already taken the money.",
+      "why": "كان الشيك في جيبه الخلفي."
+     }
+    ],
+    "words": [
+     {
+      "en": "delivered",
+      "ar": "أوصل"
+     },
+     {
+      "en": "partner",
+      "ar": "شريك"
+     },
+     {
+      "en": "original",
+      "ar": "أصلي"
+     },
+     {
+      "en": "high speed",
+      "ar": "سرعة عالية"
+     },
+     {
+      "en": "check",
+      "ar": "شيك"
+     }
+    ]
+   },
+   {
+    "title": "After Lunch",
+    "titleAr": "بعد الغداء",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Karim found out on a Thursday, from the bank.",
+      "ar": "عرف كريم بالأمر يوم خميس من البنك."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "There's fifteen thousand dollars in our account. Would you like to explain that?",
+      "ar": "في حسابنا خمسة عشر ألف دولار. هل لك أن توضح ذلك؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "I was going to tell you.",
+      "ar": "كنت سأخبرك."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Before lunch, Joe! That was the rule! It's been nine days!",
+      "ar": "قبل الغداء يا جو! تلك كانت القاعدة! مرت تسعة أيام!"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Do you know what was in that drawer? They were going to take the building!",
+      "ar": "هل تعرف ماذا كان في ذلك الدرج؟ كانوا سيأخذون المبنى!"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "You never told me that either.",
+      "ar": "لم تخبرني بذلك أيضًا."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Because your son is three weeks old, and you haven't slept, and I thought that I could carry it by myself.",
+      "ar": "لأن ابنك عمره ثلاثة أسابيع وأنت لم تنم، وظننت أنني أستطيع حمل ذلك وحدي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Karim took off his gloves. He laid them on the bench, one beside the other.",
+      "ar": "خلع كريم قفازيه ووضعهما على الطاولة أحدهما بجانب الآخر."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "If that car opens up on the road, somebody dies. And it will be my work, with my name on it.",
+      "ar": "إن انفتحت تلك السيارة على الطريق مات أحدهم. وسيكون ذلك عملي وعليه اسمي."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Then we'll tell him to drive slowly.",
+      "ar": "سنقول له إذن أن يقود ببطء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "As soon as he had said it, Joe wished that he could take it back.",
+      "ar": "ما إن قالها حتى تمنى جو لو استطاع سحبها."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "I'm going home.",
+      "ar": "أنا ذاهب إلى البيت."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "For four days, the garage was silent. The telephone rang, and nobody picked it up.",
+      "ar": "ظل الكراج صامتًا أربعة أيام. كان الهاتف يرن ولا يرد أحد."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the fifth day, Leila came in with the baby on her shoulder. She read the calendar from top to bottom.",
+      "ar": "في اليوم الخامس دخلت ليلى والطفل على كتفها. قرأت التقويم من أعلاه إلى أسفله."
+     },
+     {
+      "speaker": "Leila",
+      "voice": "us-female",
+      "text": "Do you know what's missing here? You two wrote rules about money and mistakes.",
+      "ar": "هل تعرف ما الذي ينقص هنا؟ كتبتما قواعد عن المال والأخطاء."
+     },
+     {
+      "speaker": "Leila",
+      "voice": "us-female",
+      "text": "You didn't write one about being afraid.",
+      "ar": "ولم تكتبا قاعدة عن الخوف."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "He won't answer my calls.",
+      "ar": "إنه لا يرد على اتصالاتي."
+     },
+     {
+      "speaker": "Leila",
+      "voice": "us-female",
+      "text": "He's sitting in the car outside. He's been there for an hour, listening to your radio through the wall.",
+      "ar": "إنه جالس في السيارة في الخارج منذ ساعة يستمع إلى مذياعك عبر الجدار."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How did Karim learn about the money?",
+      "choices": [
+       "from the bank",
+       "from Mr. Voss",
+       "from his wife"
+      ],
+      "answer": "from the bank",
+      "why": "عرف كريم بالأمر من البنك."
+     },
+     {
+      "q": "Why had Joe kept the bills a secret?",
+      "choices": [
+       "He didn't want to worry Karim.",
+       "He had lost all of the papers.",
+       "He secretly planned to sell the garage."
+      ],
+      "answer": "He didn't want to worry Karim.",
+      "why": "كان كريم أبًا جديدًا لم ينم، فظن جو أنه يستطيع تحمل الأمر وحده."
+     },
+     {
+      "q": "What does Leila think is missing from the rules?",
+      "choices": [
+       "what to do when they are afraid",
+       "how to share the money",
+       "when to take a holiday"
+      ],
+      "answer": "what to do when they are afraid",
+      "why": "قالت You didn't write one about being afraid."
+     }
+    ],
+    "words": [
+     {
+      "en": "account",
+      "ar": "حساب"
+     },
+     {
+      "en": "explain",
+      "ar": "يوضح"
+     },
+     {
+      "en": "gloves",
+      "ar": "قفازات"
+     },
+     {
+      "en": "silent",
+      "ar": "صامت"
+     },
+     {
+      "en": "picked it up",
+      "ar": "رد عليه"
+     }
+    ]
+   },
+   {
+    "title": "Giving It Back",
+    "titleAr": "إعادة المال",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They sat on two old tires in the yard, and neither of them knew how to start.",
+      "ar": "جلسا على إطارين قديمين في الساحة ولم يعرف أي منهما كيف يبدأ."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "I made a mistake. It's ten in the morning, so technically it's before lunch.",
+      "ar": "لقد أخطأت. الساعة العاشرة صباحًا، فنحن من الناحية الفنية قبل الغداء."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Karim tried not to laugh, and he failed.",
+      "ar": "حاول كريم ألا يضحك ففشل."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "How much do we owe, altogether?",
+      "ar": "كم علينا من الديون إجمالًا؟"
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Eleven thousand and some change. They'll close us in January.",
+      "ar": "أحد عشر ألفًا وكسور. سيغلقوننا في يناير."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Then they'll close us in January. But we give the check back today.",
+      "ar": "فليغلقونا في يناير إذن. لكننا سنعيد الشيك اليوم."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Voss didn't shout. Men like him rarely have to.",
+      "ar": "لم يصرخ السيد فوس. نادرًا ما يحتاج أمثاله إلى ذلك."
+     },
+     {
+      "speaker": "Mr. Voss",
+      "voice": "uk-male",
+      "text": "You're turning down more money than this place is worth.",
+      "ar": "أنتما ترفضان مالًا أكثر مما يساويه هذا المكان."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "We'd be glad to rebuild the frame properly. It would take three months, and you'd have to tell the buyer.",
+      "ar": "يسعدنا أن نعيد بناء الهيكل كما ينبغي. سيستغرق ذلك ثلاثة أشهر، وسيكون عليك أن تخبر المشتري."
+     },
+     {
+      "speaker": "Mr. Voss",
+      "voice": "uk-male",
+      "text": "The buyer is flying in on the first of December. He'll never know the difference.",
+      "ar": "سيصل المشتري بالطائرة في الأول من ديسمبر. لن يعرف الفرق أبدًا."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "We'd know.",
+      "ar": "نحن سنعرف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The truck came for the silver car that same evening. The yard looked enormous without it.",
+      "ar": "جاءت الشاحنة لتأخذ السيارة الفضية في المساء نفسه. بدت الساحة هائلة من دونها."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "Do you think we've just done something noble, or something stupid?",
+      "ar": "هل تظن أننا فعلنا للتو شيئًا نبيلًا أم غبيًا؟"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Ask me in January.",
+      "ar": "اسألني في يناير."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "That night, Joe took a pen and added a third line to the calendar.",
+      "ar": "تلك الليلة أخذ جو قلمًا وأضاف سطرًا ثالثًا إلى التقويم."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "\"Three: if you're scared, say it out loud.\"",
+      "ar": "«ثالثًا: إن كنت خائفًا فقلها بصوت عالٍ»."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "I'm scared, Joe.",
+      "ar": "أنا خائف يا جو."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "So am I. Do you want some bad coffee?",
+      "ar": "وأنا كذلك. هل تريد بعض القهوة السيئة؟"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What do they decide to do with the money?",
+      "choices": [
+       "return it the same day",
+       "use half of it for bills",
+       "keep it until December"
+      ],
+      "answer": "return it the same day",
+      "why": "قال كريم إنهما سيعيدان الشيك اليوم."
+     },
+     {
+      "q": "What do they offer Mr. Voss instead?",
+      "choices": [
+       "an honest, slower repair",
+       "a lower price for the engine",
+       "another car of the same year"
+      ],
+      "answer": "an honest, slower repair",
+      "why": "إعادة بناء الهيكل كما ينبغي مع إخبار المشتري."
+     },
+     {
+      "q": "What is the third rule?",
+      "choices": [
+       "to admit when you are afraid",
+       "to refuse rich customers",
+       "to drink better coffee"
+      ],
+      "answer": "to admit when you are afraid",
+      "why": "كتب جو: إن كنت خائفًا فقلها بصوت عالٍ."
+     }
+    ],
+    "words": [
+     {
+      "en": "turning down",
+      "ar": "يرفض"
+     },
+     {
+      "en": "buyer",
+      "ar": "مشترٍ"
+     },
+     {
+      "en": "properly",
+      "ar": "كما ينبغي"
+     },
+     {
+      "en": "enormous",
+      "ar": "هائل"
+     },
+     {
+      "en": "scared",
+      "ar": "خائف"
+     }
+    ]
+   },
+   {
+    "title": "January",
+    "titleAr": "يناير",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the ninth of January, a woman in a gray coat walked in without a car.",
+      "ar": "في التاسع من يناير دخلت امرأة في معطف رمادي بلا سيارة."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "If you're from the bank, the coffee's over there, and we're very sorry.",
+      "ar": "إن كنتِ من البنك فالقهوة هناك، ونحن آسفان جدًا."
+     },
+     {
+      "speaker": "Woman",
+      "voice": "us-female",
+      "text": "I'm not from the bank. I run a museum. My director nearly bought a silver sports car in December.",
+      "ar": "لست من البنك. أنا أدير متحفًا. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Nearly?",
+      "ar": "كاد؟"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "us-female",
+      "text": "The seller mentioned that two mechanics on Mercer Street had refused to touch it. He thought it was a funny story.",
+      "ar": "ذكر البائع أن ميكانيكيين في شارع ميرسر رفضا لمسها. ظنها قصة مضحكة."
+     },
+     {
+      "speaker": "Woman",
+      "voice": "us-female",
+      "text": "We asked ourselves why anybody would refuse fifteen thousand dollars, and then we looked under the car.",
+      "ar": "سألنا أنفسنا لماذا يرفض أحد خمسة عشر ألف دولار، ثم نظرنا تحت السيارة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Joe opened his mouth, and for once nothing came out.",
+      "ar": "فتح جو فمه ولم يخرج منه شيء لأول مرة."
+     },
+     {
+      "speaker": "Woman",
+      "voice": "us-female",
+      "text": "You saved us from a very expensive mistake. We have fourteen old vehicles, and nobody we trust to look after them.",
+      "ar": "أنقذتمانا من خطأ باهظ الثمن. لدينا أربع عشرة مركبة قديمة ولا أحد نثق به ليعتني بها."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Are you offering us a job?",
+      "ar": "هل تعرضين علينا عملًا؟"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "us-female",
+      "text": "A contract, for three years. I'd pay the first six months in advance, if you can start with a fire truck.",
+      "ar": "عقدًا لثلاث سنوات. سأدفع أول ستة أشهر مقدمًا إن استطعتما البدء بسيارة إطفاء."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "A fire truck. Karim, she has a fire truck.",
+      "ar": "سيارة إطفاء. كريم، لديها سيارة إطفاء."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Breathe, Joe.",
+      "ar": "تنفس يا جو."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "That evening, they put the unpaid bills in a metal bucket in the yard and burned them, one by one.",
+      "ar": "ذلك المساء وضعا الفواتير القديمة في دلو معدني في الساحة وأحرقاها واحدة واحدة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The bus driver came, with pizza. Leila came, with the baby, who slept through everything.",
+      "ar": "جاءت سائقة الحافلة ومعها البيتزا. وجاءت ليلى ومعها الطفل الذي نام رغم كل شيء."
+     },
+     {
+      "speaker": "Customer",
+      "voice": "us-female",
+      "text": "What are you going to call this place? There's still no name on the door.",
+      "ar": "ماذا ستسميان هذا المكان؟ ما زال الباب بلا اسم."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Karim looked at the tree, which nobody had had the heart to cut down. It was full of small green leaves, in the middle of winter.",
+      "ar": "نظر كريم إلى الشجرة التي لم يطاوع قلب أحد قطعها. كانت مليئة بأوراق خضراء صغيرة في عز الشتاء."
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Second Chance.",
+      "ar": "الفرصة الثانية."
+     },
+     {
+      "speaker": "Joe",
+      "voice": "uk-male",
+      "text": "For the cars?",
+      "ar": "للسيارات؟"
+     },
+     {
+      "speaker": "Karim",
+      "voice": "us-male",
+      "text": "Sure. For the cars, too.",
+      "ar": "أكيد. للسيارات أيضًا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How did the museum learn about the problem?",
+      "choices": [
+       "The seller told a story about them.",
+       "Karim wrote a letter to the director.",
+       "Joe called the newspaper."
+      ],
+      "answer": "The seller told a story about them.",
+      "why": "ظن البائع أن رفضهما قصة مضحكة فحكاها."
+     },
+     {
+      "q": "What does the woman offer?",
+      "choices": [
+       "three years of work",
+       "a new building",
+       "a reward for one repair"
+      ],
+      "answer": "three years of work",
+      "why": "عرضت عقدًا لثلاث سنوات."
+     },
+     {
+      "q": "What does Karim mean by \"For the cars, too\"?",
+      "choices": [
+       "The friends also got a second chance.",
+       "The garage will sell cars as well.",
+       "The tree should be saved as well."
+      ],
+      "answer": "The friends also got a second chance.",
+      "why": "يقصد أن الفرصة الثانية له ولصديقه أيضًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "museum",
+      "ar": "متحف"
+     },
+     {
+      "en": "mechanics",
+      "ar": "ميكانيكيون"
+     },
+     {
+      "en": "contract",
+      "ar": "عقد"
+     },
+     {
+      "en": "in advance",
+      "ar": "مقدمًا"
+     },
+     {
+      "en": "leaves",
+      "ar": "أوراق"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

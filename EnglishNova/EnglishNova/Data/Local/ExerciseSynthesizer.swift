@@ -199,14 +199,6 @@ enum ExerciseSynthesizer {
                         accessibilityHint: LE("شغّل الجملة، ثم اختر معناها.", "Play the sentence, then choose its meaning."), speechText: chosen[0].example, acceptableAnswers: nil)
     }
 
-    static func guidedTranslations(forLessonID id: String) -> Int {
-        switch id.prefix(2) {
-        case "b2", "c1": return 2
-        case "a2", "b1": return 1
-        default: return 0  // A0 and A1 lessons already have four translation items of their own
-        }
-    }
-
     /// From Arabic into English, one key phrase at a time: the rest of the sentence is given, so there is one right answer.
     private static func guidedTranslation(lesson: Lesson, words: [VocabularyWord]) -> [Exercise] {
         words.reversed().compactMap { word -> Exercise? in
@@ -220,7 +212,7 @@ enum ExerciseSynthesizer {
                             accessibilityHint: LE("اكتب الكلمة أو العبارة الناقصة بالإنجليزية.", "Type the missing English word or phrase."),
                             speechText: word.example, acceptableAnswers: nil)
         }
-        .prefix(guidedTranslations(forLessonID: lesson.id)).map { $0 }
+        .prefix(LessonDuration.guidedTranslations(forLessonID: lesson.id)).map { $0 }
     }
 
     // MARK: - Helpers

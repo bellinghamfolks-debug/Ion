@@ -49,7 +49,7 @@ enum LessonDuration {
         // translation) when the lesson has enough words; kept in step with
         // Scripts/lesson_duration.py.
         if lesson.vocabulary.count >= 3 {
-            let translations = Double(ExerciseSynthesizer.guidedTranslations(forLessonID: lesson.id))
+            let translations = Double(guidedTranslations(forLessonID: lesson.id))
             let added: Double = 204  // 32 + 8 + 16 + 38 + 4 × 24 + 14
             total += added + translations * 20
             graded += 9 + translations
@@ -60,6 +60,15 @@ enum LessonDuration {
         cache[lesson.id] = total
         lock.unlock()
         return total
+    }
+
+    /// Guided translation items the player adds, by level.
+    static func guidedTranslations(forLessonID id: String) -> Int {
+        switch id.prefix(2) {
+        case "b2", "c1": return 2
+        case "a2", "b1": return 1
+        default: return 0  // A0 and A1 lessons already have four translation items of their own
+        }
     }
 
     // MARK: Personal pace

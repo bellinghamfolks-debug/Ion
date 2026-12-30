@@ -6,7 +6,7 @@
 Input files hold {"doc": …, "log": …} (words: {"items": […]}). Nothing is written by this script: it only arranges,
 shuffles the choices the same way every time, and leaves out what the rules forbid. Scripts/audit_library.py
 then checks the whole set."""
-import glob, hashlib, json, os, sys
+import glob, hashlib, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "EnglishNova/Resources/Library")
@@ -23,7 +23,14 @@ def shuffled(quiz):
     return out
 
 
+def spaced(text):
+    """A space where Arabic touches English letters ("وsun"), so a screen reader changes voice cleanly."""
+    return re.sub(r"(?<=[\u0600-\u06FF])(?=[A-Za-z])|(?<=[A-Za-z])(?=[\u0600-\u06FF])", " ", text)
+
+
 def walk(value):
+    if isinstance(value, str):
+        return spaced(value)
     if isinstance(value, dict):
         return {k: shuffled(v) if k == "quiz" else walk(v) for k, v in value.items()}
     if isinstance(value, list):
@@ -102,13 +109,16 @@ def main(source):
         for unit in level["units"]:
             for lesson in unit["lessons"]:
                 course |= {w["english"].lower() for w in lesson["vocabulary"]}
-    words, taken = [], set(course)
+    # Corrections found by reading the finished set: {"drop": [words], "fix": {word: {field: text}}}.
+    hand = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "corrections.json"), encoding="utf-8"))
+    words, taken = [], course | set(hand["drop"])
     for path in sorted(glob.glob(os.path.join(source, "words", "*.json"))):
         for x in json.load(open(path, encoding="utf-8"))["items"]:
             w = x["w"].lower()
             if x["l"] not in LEVELS or w in taken or (w.endswith("s") and w[:-1] in taken) or (w.endswith("ly") and w[:-2] in taken and x["ar"].startswith("بشكل")):
                 continue
             taken.add(w)
+            x = {**x, **hand["fix"].get(w, {})}
             words.append({k: x[k] for k in ("w", "l", "pos", "ipa", "ar", "chunk", "chunkAr", "ex", "exAr")})
     words.sort(key=lambda x: LEVELS.index(x["l"]))   # stable: most-used first inside each level
     write("words", words)

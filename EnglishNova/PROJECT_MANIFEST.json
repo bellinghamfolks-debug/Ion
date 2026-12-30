@@ -1,8 +1,8 @@
 {
   "project": "EnglishNova",
   "batch": 5,
-  "version": "2.0.0",
-  "build": 61,
+  "version": "3.0.0",
+  "build": 70,
   "minimumIOS": "17.0",
   "generatedDate": "2026-10-05",
   "recoveryVerified": false,
@@ -12,7 +12,7 @@
     "translationsSHA256": "d982bf0af644af47bfd5fd22027700a7281be5d0d9cc2f2db11780121084b1fa"
   },
   "swiftSourceFiles": 177,
-  "testFiles": 27,
+  "testFiles": 28,
   "levels": 6,
   "lessons": 360,
   "a0Lessons": 60,

@@ -39,6 +39,9 @@ struct PathView: View {
             }
             .padding(AppTheme.screenPadding)
         }
+        .accessibilityRotor(LE("دروس لم تكتمل", "Unfinished lessons")) {
+            ForEach(unfinished) { lesson in AccessibilityRotorEntry(LE(lesson.titleAr, lesson.titleEn), id: lesson.id) }
+        }
         .screenBackground()
         .diagnosticsScreen("Path")
         .navigationTitle(LE("المسار", "Path"))
@@ -59,6 +62,10 @@ struct PathView: View {
             guard didLoad else { return }
             Task { model.progress = await container.progressRepository.snapshot() }
         }
+    }
+
+    private var unfinished: [Lesson] {
+        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { model.progress.lessons[$0.id]?.completedAt == nil }
     }
 
     private var levelPicker: some View {

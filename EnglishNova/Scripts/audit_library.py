@@ -111,7 +111,7 @@ once("same example", [(norm(x["ex"]), x["w"]) for x in words])
 openings("word examples", [x["ex"] for x in words], 0.01)
 IRREGULAR = json.load(open(os.path.join(ROOT, "Scripts/library/irregular.json"), encoding="utf-8"))
 def used(word, text):
-    text = " " + norm(text).replace("-", " ") + " "
+    text = " " + norm(text.replace("-", " ")) + " "
     for w in norm(word.replace("-", " ")).split():
         forms = [w, w[:-1]] + IRREGULAR.get(w, [])
         if not any(f and re.search(r"\b" + re.escape(f), text) for f in forms): return False

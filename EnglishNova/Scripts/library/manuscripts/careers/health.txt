@@ -41,7 +41,7 @@ Nurse Amal: Of course. I'll go and get her now. | بالطبع. سأذهب لأ�
 Dr. Shaw: Come in, Hassan. What brings you here today? | تفضل يا حسن. ما الذي جاء بك اليوم؟
 Hassan: I have a cough. It won't go away. | عندي سعال لا يذهب.
 Dr. Shaw: When did it start? | متى بدأ؟
-Hassan: About three weeks ago, after I moved to a new flat. | قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة.
+Hassan: About three weeks ago, after I moved to a new apartment. | قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة.
 Dr. Shaw: Is it worse at any time of day? | هل يشتد في وقت معين من اليوم؟
 Hassan: At night. My flatmate is not happy with me. | في الليل. شريكي في السكن ليس راضيًا عني.
 Dr. Shaw: Do you have a temperature? | هل عندك حرارة؟
@@ -67,7 +67,7 @@ Dr. Shaw: I'd like to listen to your chest, and then we'll talk about that carpe
 ?What seems to interest the doctor most?|The problem happens in one room.|He has checked his temperature.|His flatmate is also ill.|يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل.
 ?What will the doctor do first?|listen to his chest|take the carpet away|test his eyes|قالت إنها تود أن تستمع إلى صدره ثم يتحدثان عن السجادة.
 +cough|سعال
-+flat|شقة
++apartment|شقة
 +temperature|حرارة
 +symptoms|أعراض
 +sore throat|التهاب الحلق
@@ -199,12 +199,12 @@ Farida: Then let's do it properly. Keep the fountain behind you and walk straigh
 Visitor: How far? | كم المسافة؟
 Farida: Until the floor changes from stone to carpet. It's about thirty steps. | إلى أن تتغير الأرضية من حجر إلى سجاد. نحو ثلاثين خطوة.
 Visitor: Stone to carpet. Then what? | من حجر إلى سجاد. ثم ماذا؟
-Farida: Turn right, and you'll hear the lifts. Take one to the third floor. | انعطف يمينًا وستسمع المصاعد. اصعد بأحدها إلى الطابق الثالث.
-Visitor: Do the lifts speak? | هل المصاعد ناطقة؟
+Farida: Turn right, and you'll hear the elevators. Take one to the third floor. | انعطف يمينًا وستسمع المصاعد. اصعد بأحدها إلى الطابق الثالث.
+Visitor: Do the elevators speak? | هل المصاعد ناطقة؟
 Farida: The left one does. The right one has been silent since Christmas. | الأيسر نعم. أما الأيمن فصامت منذ عيد الميلاد.
-Visitor: Left lift, third floor. And when I get out? | المصعد الأيسر، الطابق الثالث. وعندما أخرج؟
+Visitor: Left elevator, third floor. And when I get out? | المصعد الأيسر، الطابق الثالث. وعندما أخرج؟
 Farida: Ward Seven is the second door on your left. There's a bell at waist height. | الجناح السابع هو الباب الثاني على يسارك. هناك جرس على ارتفاع الخصر.
-Visitor: Let me repeat it: carpet, right, left lift, third floor, second door on the left. | دعيني أكرره: سجاد، يمين، المصعد الأيسر، الطابق الثالث، الباب الثاني على اليسار.
+Visitor: Let me repeat it: carpet, right, left elevator, third floor, second door on the left. | دعيني أكرره: سجاد، يمين، المصعد الأيسر، الطابق الثالث، الباب الثاني على اليسار.
 Farida: Perfect. Or I could walk with you. My shift finished ten minutes ago. | ممتاز. أو يمكنني أن أمشي معك. انتهت ورديتي قبل عشر دقائق.
 Visitor: That's kind, but I'd like to try it alone. My wife has just had a baby. | هذا لطف منك، لكني أود أن أجرب وحدي. زوجتي وضعت مولودًا للتو.
 Farida: Then go! And congratulations! | انطلق إذن! ومبارك لكما!
@@ -219,7 +219,7 @@ Farida: Then go! And congratulations! | انطلق إذن! ومبارك لكما
 >You work in a large hospital and a blind visitor asks you for directions; the tutor is the visitor.
 ?Why does Farida stop talking about the green line?|The visitor cannot see it.|The line has been removed.|It leads to another ward.|رأت العصا فأدركت أن الخط الملون لا يفيده.
 ?How will the visitor know when to turn?|The floor will feel different.|He will hear the fountain.|Someone will call him from the desk.|تتغير الأرضية من حجر إلى سجاد.
-?Which lift should he use?|the one on the left|the one on the right|either of them|المصعد الأيسر ناطق، والأيمن صامت.
+?Which elevator should he use?|the one on the left|the one on the right|either of them|المصعد الأيسر ناطق، والأيمن صامت.
 ?Why does he want to go alone?|He wants to manage the way himself.|Farida is still working.|He is in a bad mood.|قال I'd like to try it alone مع شكره لها على لطفها.
 +ward|جناح في مستشفى
 +fountain|نافورة

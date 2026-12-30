@@ -125,7 +125,7 @@ Desk: Let me check. Yes, room 508. It's at the back. | دعيني أتحقق. ن
 Mona: Is it the same price? | هل السعر نفسه؟
 Desk: The same price, and a bigger bed. | السعر نفسه، والسرير أكبر.
 Mona: I'll take it! What time is breakfast? | سآخذها! متى الفطور؟
-Desk: From half past six to ten, next to the lift. | من السادسة والنصف إلى العاشرة، بجانب المصعد.
+Desk: From half past six to ten, next to the elevator. | من السادسة والنصف إلى العاشرة، بجانب المصعد.
 Mona: And the Wi-Fi password? | وكلمة مرور الإنترنت؟
 Desk: It's "goodmorning", one word, small letters. | هي «goodmorning» كلمة واحدة بحروف صغيرة.
 Mona: That's easy. How does this key card work? | سهلة. كيف تعمل بطاقة المفتاح هذه؟
@@ -142,14 +142,14 @@ Mona: Thank you. Good night! | شكرًا. تصبح على خير!
 >You arrive at a hotel and the first room is noisy; the tutor works at the front desk.
 ?Why doesn't Mona want the first room?|It may be noisy.|It is too expensive.|It has no bed.|تقع فوق المطعم وهي تحتاج إلى الهدوء.
 ?How is room 508 different?|It is higher and has a larger bed.|It costs more.|It is next to the restaurant.|السعر نفسه والسرير أكبر والغرفة أعلى.
-?Where is breakfast?|near the lift|on the fifth floor|in the room|قال next to the lift.
+?Where is breakfast?|near the elevator|on the fifth floor|in the room|قال next to the elevator.
 ?How will she know the door is open?|by a sound|by a light|by a message|قال الموظف You'll hear a click.
 +booking|حجز
 +single room|غرفة مفردة
 +floor|طابق
 +higher|أعلى
 +breakfast|فطور
-+lift|مصعد
++elevator|مصعد
 +key card|بطاقة المفتاح
 +click|نقرة
 @travel-05|Asking for directions|السؤال عن الطريق|تسأل عن الطريق، وتتأكد من الاتجاهات، وتصحح من فهمك خطأ.

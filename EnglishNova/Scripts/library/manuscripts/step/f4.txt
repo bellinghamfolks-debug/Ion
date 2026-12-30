@@ -130,7 +130,7 @@ Frank: So what now? | وماذا الآن؟
 Layla: He'll stop at eight, and he's giving my son free lessons on Saturdays. At his school, not here! | سيتوقف في الثامنة، وسيعطي ابني دروسًا مجانية أيام السبت. في مدرسته لا هنا!
 ?What is Frank unhappy about?|noise late at night|a cake he did not get|a thin blanket|the price of lessons|عزف الجار على الطبول في الحادية عشرة ليلًا.
 ?What did Layla do?|She visited the new neighbor.|She wrote him an angry letter.|She called the police at once.|She moved to the country.|صعدت إليه صباحًا ومعها كعكة.
-?Why had the boy played so late?|He didn't know others could hear.|He wanted to annoy them.|He had a concert that night.|He couldn't sleep in the new flat.|كان بيته السابق في الريف ولم يعلم أن الأرضية رقيقة.
+?Why had the boy played so late?|He didn't know others could hear.|He wanted to annoy them.|He had a concert that night.|He couldn't sleep in the new apartment.|كان بيته السابق في الريف ولم يعلم أن الأرضية رقيقة.
 ?What shows that Layla's way worked?|The boy agreed to stop at eight.|Frank decided to learn the drums.|The boy went back to his old house.|The floor was repaired.|اتفقا على موعد وكسبت دروسًا لابنها.
 #A Message about a Job
 =Manager:ukf

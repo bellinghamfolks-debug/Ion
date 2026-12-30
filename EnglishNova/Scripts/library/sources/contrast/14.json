@@ -51,7 +51,7 @@
   ],
   "quiz": [
    {
-    "q": "____ a good bakery near your new flat?",
+    "q": "____ a good bakery near your new apartment?",
     "choices": [
      "Is there",
      "Are there",
@@ -81,14 +81,14 @@
     "why": "كلمة eggs اسم جمع منفي بوجود any، والتركيب الصحيح لنفي وجود الجمع في الحاضر هو there aren't."
    },
    {
-    "q": "We don't need to stop; ____ a lot of petrol in the car.",
+    "q": "We don't need to stop; ____ a lot of gas in the car.",
     "choices": [
      "there is",
      "there are",
      "is there"
     ],
     "answer": "there is",
-    "why": "كلمة petrol اسم غير معدود يعامل معاملة المفرد، والجملة خبرية مثبتة، لذا نستخدم there is."
+    "why": "كلمة gas اسم غير معدود يعامل معاملة المفرد، والجملة خبرية مثبتة، لذا نستخدم there is."
    },
    {
     "q": "____ any clean towels in the bathroom?",

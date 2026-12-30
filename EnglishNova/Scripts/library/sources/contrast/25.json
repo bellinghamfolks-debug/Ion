@@ -22,9 +22,9 @@
     "whyAr": "وجود would في جواب الشرط يوضح أن الموقف خيالي، ولذلك يلزم استخدام الماضي البسيط (had) في شطر الشرط وليس المضارع."
    },
    {
-    "wrong": "If you practised every day, you will pass your driving test.",
-    "right": "If you practise every day, you will pass your driving test.",
-    "whyAr": "عند استخدام will في النتيجة، فهذا وعد حقيقي للمستقبل (النوع الأول)، ويجب أن يقترن بمضارع بسيط (practise) في البداية."
+    "wrong": "If you practiced every day, you will pass your driving test.",
+    "right": "If you practice every day, you will pass your driving test.",
+    "whyAr": "عند استخدام will في النتيجة، فهذا وعد حقيقي للمستقبل (النوع الأول)، ويجب أن يقترن بمضارع بسيط (practice) في البداية."
    }
   ],
   "examples": [

@@ -83,11 +83,11 @@
    {
     "q": "“I waited for an hour the bus was very late.” What is missing after the word hour?",
     "choices": [
-     "A full stop",
+     "A period",
      "A question mark",
      "The word and twice"
     ],
-    "answer": "A full stop",
+    "answer": "A period",
     "why": "هنا جملتان مستقلتان، فتُغلق الأولى بنقطة وتبدأ الثانية بحرف كبير."
    },
    {

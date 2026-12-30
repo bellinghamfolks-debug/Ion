@@ -7,8 +7,8 @@
   "englishWay": "يحتاج المبني للمجهول في الإنجليزية دائماً إلى فعل مساعد، وهو تصريف مناسب لفعل الكينونة (be) بحسب زمن الجملة وفاعلها الجديد، متبوعاً بالتصريف الثالث للفعل الأساسي. وإذا أردنا ذكر من قام بالفعل، نضعه في آخر الجملة مسبوقاً بكلمة (by).",
   "mistakes": [
    {
-    "wrong": "My flight cancelled because of the storm.",
-    "right": "My flight was cancelled because of the storm.",
+    "wrong": "My flight canceled because of the storm.",
+    "right": "My flight was canceled because of the storm.",
     "whyAr": "في الإنجليزية لا يتحول الفعل إلى مبني للمجهول بمفرده؛ لا بد من إضافة تصريف فعل الكينونة المناسب للزمن (was) قبل التصريف الثالث."
    },
    {

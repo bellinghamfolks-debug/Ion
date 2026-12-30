@@ -70,7 +70,7 @@ P: None of this makes a good headline, which may explain why the twenty-one days
 ?That is ____ interesting book I have ever read.|the most|more|most|the more|التفضيل المطلق لصفة طويلة the most.
 ?The teacher told us ____ noise.|not to make|don't make|to not making|not make|النهي في الكلام المنقول not to مع الفعل.
 ?There ____ a lot of traffic on this road at night.|isn't|aren't|don't|hasn't|كلمة traffic غير معدودة فتأخذ فعلًا مفردًا.
-?She used ____ in a small flat near the port.|to live|living|live|to living|التركيب used to مع الفعل المجرد لعادة ماضية.
+?She used ____ in a small apartment near the port.|to live|living|live|to living|التركيب used to مع الفعل المجرد لعادة ماضية.
 ?Could you tell me how much ____?|this costs|does this cost|costs this|is this cost|في السؤال غير المباشر يسبق الفاعل الفعل.
 ?My father, ____ is a pilot, travels every week.|who|that|which|whose|جملة معترضة عن شخص فنستعمل who.
 ?The boy fell off his bike and hurt ____.|himself|him|his|he|الفاعل والمفعول شخص واحد فنستعمل الضمير الانعكاسي.

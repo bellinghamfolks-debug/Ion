@@ -48,13 +48,13 @@
    {
     "speaker": "Farida",
     "voice": "uk-female",
-    "text": "Turn right, and you'll hear the lifts. Take one to the third floor.",
+    "text": "Turn right, and you'll hear the elevators. Take one to the third floor.",
     "ar": "انعطف يمينًا وستسمع المصاعد. اصعد بأحدها إلى الطابق الثالث."
    },
    {
     "speaker": "Visitor",
     "voice": "us-male",
-    "text": "Do the lifts speak?",
+    "text": "Do the elevators speak?",
     "ar": "هل المصاعد ناطقة؟"
    },
    {
@@ -66,7 +66,7 @@
    {
     "speaker": "Visitor",
     "voice": "us-male",
-    "text": "Left lift, third floor. And when I get out?",
+    "text": "Left elevator, third floor. And when I get out?",
     "ar": "المصعد الأيسر، الطابق الثالث. وعندما أخرج؟"
    },
    {
@@ -78,7 +78,7 @@
    {
     "speaker": "Visitor",
     "voice": "us-male",
-    "text": "Let me repeat it: carpet, right, left lift, third floor, second door on the left.",
+    "text": "Let me repeat it: carpet, right, left elevator, third floor, second door on the left.",
     "ar": "دعيني أكرره: سجاد، يمين، المصعد الأيسر، الطابق الثالث، الباب الثاني على اليسار."
    },
    {
@@ -122,7 +122,7 @@
     "why": "تتغير الأرضية من حجر إلى سجاد."
    },
    {
-    "q": "Which lift should he use?",
+    "q": "Which elevator should he use?",
     "choices": [
      "the one on the left",
      "the one on the right",

@@ -181,7 +181,7 @@
      {
       "speaker": "Tenant",
       "voice": "young-female",
-      "text": "Hello, Mr. Grant, it's Amy from flat three. The heater has stopped again.",
+      "text": "Hello, Mr. Grant, it's Amy from apartment three. The heater has stopped again.",
       "ar": "مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى."
      },
      {
@@ -234,7 +234,7 @@
        "the electrical wires",
        "the age of the heater",
        "the kitchen window",
-       "the neighbor's flat"
+       "the neighbor's apartment"
       ],
       "answer": "the electrical wires",
       "why": "قال That sounds like the wiring."

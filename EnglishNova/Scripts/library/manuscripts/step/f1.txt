@@ -120,7 +120,7 @@ Announcer: Free tea and coffee are available in the waiting room. We are sorry f
 ?What is free of charge?|hot drinks|sandwiches|taxis|new tickets for Westport|الشاي والقهوة مجانًا في غرفة الانتظار.
 #The Broken Heater
 =Tenant:yf, Landlord:usm
-Tenant: Hello, Mr. Grant, it's Amy from flat three. The heater has stopped again. | مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى.
+Tenant: Hello, Mr. Grant, it's Amy from apartment three. The heater has stopped again. | مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى.
 Landlord: Again? I thought we fixed it in October. | مرة أخرى؟ ظننت أننا أصلحناها في أكتوبر.
 Tenant: We did, but it only works when the kitchen light is off. | أصلحناها، لكنها لا تعمل إلا إذا كان ضوء المطبخ مطفأ.
 Landlord: That sounds like the wiring, not the heater. Please don't use either until someone comes. | يبدو أن المشكلة في الأسلاك لا في المدفأة. لا تستعملي أيًا منهما حتى يأتي أحد من فضلك.
@@ -128,7 +128,7 @@ Tenant: It's four degrees outside! | الحرارة في الخارج أربع �
 Landlord: I'll bring you an electric one from my own house tonight, and the electrician can come at eight tomorrow. | سأحضر لك الليلة مدفأة كهربائية من بيتي، ويمكن للكهربائي أن يأتي غدًا في الثامنة.
 Tenant: I leave at half past seven. Could my neighbor let him in? | أغادر في السابعة والنصف. هل يمكن لجاري أن يفتح له؟
 Landlord: That's fine. Just tell her to ask for his card. | لا بأس. فقط اطلبي منها أن تسأله عن بطاقته.
-?What does the landlord think is wrong?|the electrical wires|the age of the heater|the kitchen window|the neighbor's flat|قال That sounds like the wiring.
+?What does the landlord think is wrong?|the electrical wires|the age of the heater|the kitchen window|the neighbor's apartment|قال That sounds like the wiring.
 ?What does he ask Amy not to do?|use the heater or the light|open the window|leave home before eight|phone the electrician|طلب ألا تستعمل أيًا منهما حتى يأتي أحد.
 ?How will Amy stay warm tonight?|She will borrow a heater.|She will stay with a friend.|She will use the oven.|She will buy a blanket.|سيحضر لها مدفأة من بيته.
 ?Who will open the door for the electrician?|a neighbor|Amy|Mr. Grant|Amy's sister|ستغادر إيمي في السابعة والنصف، فيفتح له الجار.

@@ -42,7 +42,7 @@
    {
     "speaker": "Peter",
     "voice": "uk-male",
-    "text": "Next to the lift. Which team are you joining?",
+    "text": "Next to the elevator. Which team are you joining?",
     "ar": "بجانب المصعد. إلى أي فريق ستنضمين؟"
    },
    {
@@ -136,7 +136,7 @@
     "choices": [
      "Huda will meet the other designers.",
      "Huda will meet Ms. Lind.",
-     "Peter will show her the lift."
+     "Peter will show her the elevator."
     ],
     "answer": "Huda will meet the other designers.",
     "why": "دعاها بيتر إلى الغداء في الواحدة لتتعرف إلى بقية المصممين."
@@ -152,7 +152,7 @@
     "ar": "المبيعات"
    },
    {
-    "en": "lift",
+    "en": "elevator",
     "ar": "مصعد"
    },
    {
@@ -211,7 +211,7 @@
     "ar": "يسعدني ذلك."
    }
   ],
-  "roleplay": "It is your first day in a new office and a friendly colleague starts talking to you near the lift; the tutor is the colleague."
+  "roleplay": "It is your first day in a new office and a friendly colleague starts talking to you near the elevator; the tutor is the colleague."
  },
  "log": []
 }

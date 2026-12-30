@@ -71,7 +71,7 @@
     "why": "تأتي enough بعد الصفات والظروف، وهنا جاءت بعد الظرف fast لتدل على السرعة الكافية للحاق بالحافلة."
    },
    {
-    "q": "Huda is a ____ kind person; she always helps her neighbours.",
+    "q": "Huda is a ____ kind person; she always helps her neighbors.",
     "choices": [
      "very",
      "too",
@@ -81,14 +81,14 @@
     "why": "الجملة للمدح الإيجابي، فتستخدم very لتقوية الصفة، بينما تعني too زيادة مزعجة."
    },
    {
-    "q": "Make sure we have ____ petrol before we start the long drive.",
+    "q": "Make sure we have ____ gas before we start the long drive.",
     "choices": [
      "enough",
      "too",
      "very"
     ],
     "answer": "enough",
-    "why": "كلمة petrol اسم، وenough هي الكلمة التي تسبق الأسماء للدلالة على توفر كمية كافية."
+    "why": "كلمة gas اسم، وenough هي الكلمة التي تسبق الأسماء للدلالة على توفر كمية كافية."
    },
    {
     "q": "This box is ____ heavy for me to lift by myself. Can you help?",

@@ -38,7 +38,7 @@ It's not worth it.|الأمر لا يستحق.|B1|Don't argue with him. It's not
 I have mixed feelings about|مشاعري متضاربة حول|B2|I have mixed feelings about working from home.|مشاعري متضاربة حول العمل من المنزل.|مثالية حين ترى الجانبين.
 What makes you say that?|ما الذي يجعلك تقول ذلك؟|B1|You think she's angry? What makes you say that?|تظن أنها غاضبة؟ ما الذي يجعلك تقول ذلك؟|ألطف من Why للسؤال عن السبب.
 Let's agree to disagree.|لنتفق على أن نختلف.|B2|We won't solve this tonight. Let's agree to disagree.|لن نحل هذا الليلة. لنتفق على أن نختلف.|لإنهاء الجدال باحترام.
-On the other hand,|من ناحية أخرى،|B1|The flat is small. On the other hand, it's close to work.|الشقة صغيرة. ومن ناحية أخرى، هي قريبة من العمل.|لا تحتاج دائمًا إلى On the one hand قبلها.
+On the other hand,|من ناحية أخرى،|B1|The apartment is small. On the other hand, it's close to work.|الشقة صغيرة. ومن ناحية أخرى، هي قريبة من العمل.|لا تحتاج دائمًا إلى On the one hand قبلها.
 I could be wrong, but|قد أكون مخطئًا، لكن|B1|I could be wrong, but I think we've passed the exit.|قد أكون مخطئًا، لكن أظن أننا تجاوزنا المخرج.|تنبيه لطيف دون اتهام.
 # chunk-ask|Asking for Help and Meaning|السؤال وطلب التوضيح
 Could you say that again, please?|هل تعيد ما قلته من فضلك؟|A1|Could you say that again, please? The line is bad.|هل تعيد ما قلته من فضلك؟ الخط سيئ.|أنسب من كلمة What وحدها.
@@ -49,7 +49,7 @@ How do you spell that?|كيف تتهجى ذلك؟|A1|Your surname is Wright? How
 Do you mean|هل تقصد|A2|Do you mean this Sunday or next Sunday?|هل تقصد هذا الأحد أم الأحد القادم؟|أفضل وسيلة للتأكد قبل الخطأ.
 Can you help me with this?|هل تساعدني في هذا؟|A1|The door won't open. Can you help me with this?|الباب لا يفتح. هل تساعدني؟|بعد help الشخص ثم with ثم الشيء.
 I'm looking for|أبحث عن|A1|Hello, I'm looking for platform six.|مرحبًا، أبحث عن الرصيف رقم ستة.|ابدأ بها مع موظف أو مارّ.
-Could you tell me where|هل تخبرني أين|A2|Could you tell me where the lift is?|هل تخبرني أين المصعد؟|انتبه للترتيب: where the lift is، لا where is the lift.
+Could you tell me where|هل تخبرني أين|A2|Could you tell me where the elevator is?|هل تخبرني أين المصعد؟|انتبه للترتيب: where the elevator is، لا where is the elevator.
 Is there someone who can help me?|هل يوجد من يساعدني؟|A2|Is there someone who can help me to the gate?|هل يوجد من يرافقني إلى البوابة؟|مفيدة في المطارات والمحطات.
 Would you read this to me?|هل تقرأ لي هذا؟|A2|I can't see the menu. Would you read this to me?|لا أستطيع رؤية القائمة. هل تقرؤها لي؟|طلب واضح، ولا يحتاج إلى اعتذار.
 What do you call|ماذا يُسمى|A2|What do you call the man who fixes pipes?|ماذا يُسمى الرجل الذي يصلح الأنابيب؟|حين تنسى كلمة، صفها واسأل.
@@ -108,7 +108,7 @@ I'd like|أودّ|A1|I'd like a glass of water, please.|أودّ كأس ماء �
 Would you mind|هل تمانع أن|B1|Would you mind opening the window?|هل تمانع أن تفتح النافذة؟|بعدها الفعل مع ing، والموافقة No, of course not.
 I'm sorry to bother you.|آسف على الإزعاج.|A2|I'm sorry to bother you. Is this seat free?|آسف على الإزعاج. هل هذا المقعد شاغر؟|قبل طلب من شخص مشغول.
 Thank you for your time.|شكرًا على وقتك.|A2|Thank you for your time. I'll wait for your call.|شكرًا على وقتك. سأنتظر اتصالك.|ختام ممتاز لمقابلة عمل.
-You're welcome.|على الرحب والسعة.|A1|Thanks for the lift! You're welcome.|شكرًا على التوصيل! على الرحب والسعة.|الرد المعتاد على Thank you.
+You're welcome.|على الرحب والسعة.|A1|Thanks for the elevator! You're welcome.|شكرًا على التوصيل! على الرحب والسعة.|الرد المعتاد على Thank you.
 Don't worry about it.|لا تشغل بالك.|A2|You broke a cup? Don't worry about it.|كسرت كوبًا؟ لا تشغل بالك.|رد لطيف على الاعتذار.
 I really appreciate it.|أقدّر لك ذلك كثيرًا.|B1|You waited for me. I really appreciate it.|لقد انتظرتني. أقدّر لك ذلك كثيرًا.|أدفأ من Thank you وحدها.
 Excuse me, may I get past?|عفوًا، هل تسمح لي بالمرور؟|A2|Excuse me, may I get past? This is my stop.|عفوًا، هل تسمح لي بالمرور؟ هذه محطتي.|Excuse me قبل الإزعاج، وSorry بعده.

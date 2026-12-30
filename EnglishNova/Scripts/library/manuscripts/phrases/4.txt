@@ -116,7 +116,7 @@ There's no difference.|لا فرق.|A2|There's no difference in taste, only in p
 Which one do you prefer?|أيهما تفضّل؟|A2|The blue or the green? Which one do you prefer?|الأزرق أم الأخضر؟ أيهما تفضّل؟|which حين تكون الخيارات محدودة.
 I prefer tea to coffee.|أفضّل الشاي على القهوة.|B1|Thanks, but I prefer tea to coffee.|شكرًا، لكني أفضّل الشاي على القهوة.|prefer A to B، لا than.
 What they have in common is|ما يجمعهما هو|B2|What they have in common is patience.|ما يجمعهما هو الصبر.|have in common أي بينهما شيء مشترك.
-instead of|بدلًا من|A2|Take the stairs instead of the lift.|اصعد الدرج بدلًا من المصعد.|بعد of اسم أو فعل مع ing.
+instead of|بدلًا من|A2|Take the stairs instead of the elevator.|اصعد الدرج بدلًا من المصعد.|بعد of اسم أو فعل مع ing.
 neither of them|ولا واحد منهما|B1|I called both, but neither of them answered.|اتصلت بالاثنين، ولم يرد أي منهما.|معناها نفي، فالفعل بعدها مثبت.
 one of the most|من أكثر|B1|It's one of the most useful words in English.|إنها من أكثر الكلمات فائدة في الإنجليزية.|الاسم بعدها جمع دائمًا.
 the other way around|العكس|B2|I don't work for him. It's the other way around.|لا أعمل لديه، بل العكس.|لتصحيح ترتيب مقلوب.

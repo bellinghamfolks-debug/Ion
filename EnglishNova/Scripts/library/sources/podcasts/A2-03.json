@@ -1,6 +1,6 @@
 {
  "doc": {
-  "title": "How Lift Doors See You",
+  "title": "How Elevator Doors See You",
   "titleAr": "كيف يرانا باب المصعد",
   "lines": [
    {
@@ -36,7 +36,7 @@
    {
     "speaker": "Bridget",
     "voice": "uk-female",
-    "text": "Tariq asks: \"My hand didn't touch the lift door, but it opened. How?\"",
+    "text": "Tariq asks: \"My hand didn't touch the elevator door, but it opened. How?\"",
     "ar": "يسأل طارق: \"لم تلمس يدي باب المصعد، ومع ذلك انفتح. كيف؟\""
    },
    {
@@ -48,13 +48,13 @@
    {
     "speaker": "Bridget",
     "voice": "uk-female",
-    "text": "Older lifts really rely on a soft rubber edge.",
+    "text": "Older elevators really rely on a soft rubber edge.",
     "ar": "المصاعد الأقدم تعتمد فعلاً على حافة مطاطية مرنة."
    },
    {
     "speaker": "Ziad",
     "voice": "young-male",
-    "text": "Modern lifts send an invisible beam across the entrance instead.",
+    "text": "Modern elevators send an invisible beam across the entrance instead.",
     "ar": "المصاعد الحديثة ترسل شعاعاً غير مرئي عبر المدخل بدلاً من ذلك."
    },
    {
@@ -114,7 +114,7 @@
    {
     "speaker": "Ziad",
     "voice": "young-male",
-    "text": "Some lifts only have one beam near your knees.",
+    "text": "Some elevators only have one beam near your knees.",
     "ar": "تحتوي بعض المصاعد على شعاع واحد فقط قرب الركبتين."
    },
    {
@@ -142,7 +142,7 @@
     "why": "وافقت بريدجيت على قراءة الرسالة بشرط أن يشرح زياد التفسير العلمي كاملاً."
    },
    {
-    "q": "What happens when a hand moves into the lift entrance?",
+    "q": "What happens when a hand moves into the elevator entrance?",
     "choices": [
      "It breaks an invisible beam of light.",
      "It pushes a small switch hidden in the floor.",
@@ -155,16 +155,16 @@
     "q": "Why can putting your hand out still be dangerous?",
     "choices": [
      "The sensor does not work when people talk.",
-     "Some lifts have only one low beam near the knees.",
+     "Some elevators have only one low beam near the knees.",
      "The computer takes several seconds to react."
     ],
-    "answer": "Some lifts have only one low beam near the knees.",
+    "answer": "Some elevators have only one low beam near the knees.",
     "why": "بعض المصاعد تحتوي على شعاع منخفض واحد فقط، فلا تقطعه اليد المرتفعة."
    }
   ],
   "words": [
    {
-    "en": "lift",
+    "en": "elevator",
     "ar": "مصعد"
    },
    {
@@ -194,7 +194,7 @@
    "verdict": "edited",
    "editor": "fast",
    "problems": [
-    "The title 'The Invisible Lift Door' implies the door itself is invisible rather than the sensor beam.",
+    "The title 'The Invisible Elevator Door' implies the door itself is invisible rather than the sensor beam.",
     "Unnatural absence of common contractions in spoken dialogue ('it is', 'did not', 'That is', 'will not').",
     "Minor literal phrasing in Arabic translation ('تفعل ذلك بالفعل')."
    ]
@@ -203,7 +203,7 @@
    "verdict": "edited",
    "editor": "fast",
    "problems": [
-    "Lift door reopening devices use optical infrared light beams or light curtains, not beams of sound; removed the reference to sound."
+    "Elevator door reopening devices use optical infrared light beams or light curtains, not beams of sound; removed the reference to sound."
    ]
   },
   {

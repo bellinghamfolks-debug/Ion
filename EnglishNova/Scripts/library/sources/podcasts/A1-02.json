@@ -36,7 +36,7 @@
    {
     "speaker": "Jodie",
     "voice": "young-female",
-    "text": "But a longer trip uses more petrol, Graham.",
+    "text": "But a longer trip uses more gas, Graham.",
     "ar": "لكن الرحلة الأطول تستهلك وقوداً أكثر يا غراهام."
    },
    {
@@ -66,7 +66,7 @@
    {
     "speaker": "Graham",
     "voice": "uk-male",
-    "text": "He saves petrol because he keeps moving.",
+    "text": "He saves gas because he keeps moving.",
     "ar": "إنه يوفر الوقود لأنه يواصل التحرك."
    },
    {
@@ -138,7 +138,7 @@
     "ar": "حركة المرور"
    },
    {
-    "en": "petrol",
+    "en": "gas",
     "ar": "وقود"
    },
    {

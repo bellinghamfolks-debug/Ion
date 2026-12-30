@@ -6,7 +6,7 @@ Peter: Welcome! I'm Peter. I work in sales. | أهلًا بك! أنا بيتر. 
 Huda: Nice to meet you, Peter. How long have you been here? | سررت بلقائك يا بيتر. منذ متى تعمل هنا؟
 Peter: Six years. I know every coffee machine in the building. | منذ ست سنوات. أعرف كل ماكينة قهوة في المبنى.
 Huda: That's useful! Where is the nearest one? | هذا مفيد! أين أقربها؟
-Peter: Next to the lift. Which team are you joining? | بجانب المصعد. إلى أي فريق ستنضمين؟
+Peter: Next to the elevator. Which team are you joining? | بجانب المصعد. إلى أي فريق ستنضمين؟
 Huda: The website team. I report to Ms. Lind. | فريق الموقع. مديرتي المباشرة السيدة ليند.
 Peter: She's great, but she starts early. Eight o'clock! | هي رائعة، لكنها تبدأ مبكرًا. في الثامنة!
 Huda: Good. I like quiet mornings. | جيد. أحب الصباح الهادئ.
@@ -24,14 +24,14 @@ Huda: Thank you, Peter. I'd like that. | شكرًا يا بيتر. يسعدني 
 *I report to|مديري المباشر هو
 *where did you work?|أين كنت تعمل؟
 *I'd like that.|يسعدني ذلك.
->It is your first day in a new office and a friendly colleague starts talking to you near the lift; the tutor is the colleague.
+>It is your first day in a new office and a friendly colleague starts talking to you near the elevator; the tutor is the colleague.
 ?What is Huda's job?|She is a designer.|She works in sales.|She manages the website team.|يسألها بيتر هل هي المصممة الجديدة فتجيب بنعم؛ أما المبيعات فعمل بيتر.
 ?Who is Huda's manager?|Ms. Lind|Peter|Nobody yet|تقول هدى I report to Ms. Lind، أي أنها مديرتها المباشرة.
 ?What was different about Huda's old job?|She was the only designer.|She started at eight.|She worked with nine people.|كانت المصممة الوحيدة في شركة صغيرة في مسقط.
-?What will happen at one o'clock?|Huda will meet the other designers.|Huda will meet Ms. Lind.|Peter will show her the lift.|دعاها بيتر إلى الغداء في الواحدة لتتعرف إلى بقية المصممين.
+?What will happen at one o'clock?|Huda will meet the other designers.|Huda will meet Ms. Lind.|Peter will show her the elevator.|دعاها بيتر إلى الغداء في الواحدة لتتعرف إلى بقية المصممين.
 +designer|مصمم
 +sales|المبيعات
-+lift|مصعد
++elevator|مصعد
 +team|فريق
 +company|شركة
 +early|مبكرًا

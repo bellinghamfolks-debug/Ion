@@ -15,9 +15,19 @@ actor NaturalVoiceStore {
     private var inFlight: [String: Task<URL?, Never>] = [:]
 
     init() {
-        let caches = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-        folder = caches.appendingPathComponent("NaturalVoice", isDirectory: true)
-        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        // Not in Caches: iOS may empty that folder, and a level downloaded for offline use must stay.
+        let manager = FileManager.default
+        let old = manager.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("NaturalVoice", isDirectory: true)
+        var target = manager.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("NaturalVoice", isDirectory: true)
+        if !manager.fileExists(atPath: target.path), manager.fileExists(atPath: old.path) {
+            try? manager.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? manager.moveItem(at: old, to: target)
+        }
+        try? manager.createDirectory(at: target, withIntermediateDirectories: true)
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        try? target.setResourceValues(values)
+        folder = target
     }
 
     nonisolated static func key(text: String, voice: String, style: String) -> String {

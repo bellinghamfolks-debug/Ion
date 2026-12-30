@@ -34,6 +34,7 @@ targets:
           - Resources
           - Localization
           - Info.plist
+      - path: Shared
       - path: EnglishNova/Resources/Curriculum
         type: folder
         buildPhase: resources
@@ -58,9 +59,47 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.app
         INFOPLIST_FILE: EnglishNova/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Shared/AppGroup.entitlements
     scheme:
       testTargets:
         - EnglishNovaTests
+    dependencies:
+      - target: EnglishNovaWidget
+  EnglishNovaWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: EnglishNovaWidget
+        excludes: [Info.plist]
+      - path: Shared
+      - path: EnglishNova/Resources/Library/daily_words.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.app.widget
+        INFOPLIST_FILE: EnglishNovaWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Shared/AppGroup.entitlements
+        SKIP_INSTALL: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
+  # A separate app, not embedded in the iPhone app: signing an embedded watch app fails with the free signing tools.
+  EnglishNovaWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: EnglishNovaWatch
+      - path: Shared
+        excludes: ["*.entitlements"]
+      - path: EnglishNova/Resources/Library/daily_words.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.watch
+        INFOPLIST_KEY_WKApplication: YES
+        INFOPLIST_KEY_WKWatchOnly: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: ""
   EnglishNovaUITests:
     type: bundle.ui-testing
     platform: iOS
@@ -83,6 +122,10 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.tests
 schemes:
+  EnglishNovaWatch:
+    build:
+      targets:
+        EnglishNovaWatch: all
   EnglishNovaUITests:
     build:
       targets:

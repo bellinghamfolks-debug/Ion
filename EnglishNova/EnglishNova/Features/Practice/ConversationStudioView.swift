@@ -32,7 +32,7 @@ struct ConversationStudioView: View {
                             } label: {
                                 VStack(alignment: .leading, spacing: 5) {
                                     Text(L(scenario.titleAr)).font(.headline)
-                                    Text(scenario.titleEn)
+                                    SpokenEnglish(scenario.titleEn)
                                         .environment(\.layoutDirection, .leftToRight)
                                     Text(scenario.roleAr)
                                         .font(.caption)
@@ -78,7 +78,7 @@ private struct ConversationSessionView: View {
                 InfoCard(title: L("الطرف الآخر"), systemImage: "person.crop.circle.fill") {
                     let line = turnIndex == 0 ? scenario.openingLine : responseLine
                     HStack(alignment: .top) {
-                        Text(line)
+                        SpokenEnglish(line)
                             .font(.title3)
                             .environment(\.layoutDirection, .leftToRight)
                         Spacer()
@@ -164,7 +164,7 @@ private struct ConversationSessionView: View {
                             Divider()
                             Text(L("مثال لإجابة ممكنة"))
                                 .font(.caption.bold())
-                            Text(turn.sampleAnswer)
+                            SpokenEnglish(turn.sampleAnswer)
                                 .environment(\.layoutDirection, .leftToRight)
                         }
                     }
@@ -303,7 +303,7 @@ struct VoiceCoachView: View {
                     } label: {
                         VStack(alignment: .leading, spacing: 5) {
                             Text(L(scenario.titleAr)).font(.headline)
-                            Text(scenario.titleEn)
+                            SpokenEnglish(scenario.titleEn)
                                 .environment(\.layoutDirection, .leftToRight)
                             Text(Lf("%@ جولات • %@", "\(scenario.turns.count)", "\(scenario.roleAr)"))
                                 .font(.caption)
@@ -458,7 +458,7 @@ private struct VoiceCoachSessionView: View {
     @ViewBuilder
     private var coachCard: some View {
         InfoCard(title: L("الطرف الآخر"), systemImage: "waveform.circle.fill") {
-            Text(partnerLine.isEmpty ? scenario.openingLine : partnerLine)
+            SpokenEnglish(partnerLine.isEmpty ? scenario.openingLine : partnerLine)
                 .font(.title3)
                 .environment(\.layoutDirection, .leftToRight)
             HStack {
@@ -483,7 +483,7 @@ private struct VoiceCoachSessionView: View {
             Text(L("مثال تستخدمه المقارنة الصوتية"))
                 .font(.caption)
                 .foregroundStyle(.secondary)
-            Text(turn.sampleAnswer)
+            SpokenEnglish(turn.sampleAnswer)
                 .environment(\.layoutDirection, .leftToRight)
             Button(L("سماع المثال")) {
                 container.textToSpeech.speak(
@@ -538,7 +538,7 @@ private struct VoiceCoachSessionView: View {
                 if let suggestion = coachReply.suggestedAnswer {
                     Text(L("صياغة مقترحة"))
                         .font(.caption.bold())
-                    Text(suggestion)
+                    SpokenEnglish(suggestion)
                         .environment(\.layoutDirection, .leftToRight)
                 }
             }

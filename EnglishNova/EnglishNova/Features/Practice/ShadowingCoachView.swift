@@ -58,7 +58,7 @@ struct ShadowingCoachView: View {
                 AccessibleProgressView(title: LE("تقدّم الجلسة", "Session progress"),
                                        value: Double(index) / Double(max(sentences.count, 1)))
 
-                Text(sentence)
+                SpokenEnglish(sentence)
                     .font(.title2.bold())
                     .environment(\.layoutDirection, .leftToRight)
                     .accessibilityAddTraits(.isHeader)
@@ -87,7 +87,7 @@ struct ShadowingCoachView: View {
                 .tint(speechService.state == .listening ? AppTheme.streak : AppTheme.brand)
 
                 if !speechService.transcript.isEmpty {
-                    Text(speechService.transcript)
+                    SpokenEnglish(speechService.transcript)
                         .environment(\.layoutDirection, .leftToRight)
                         .foregroundStyle(.secondary)
                         .accessibilityLabel(LfE("سمعتُ: %@", "I heard: %@", speechService.transcript))

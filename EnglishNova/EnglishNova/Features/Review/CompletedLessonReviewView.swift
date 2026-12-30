@@ -240,7 +240,7 @@ struct LessonReviewSessionView: View {
                 Text(LE("الإجابة الصحيحة", "Correct answer"))
                     .font(.caption.bold())
                     .foregroundStyle(.secondary)
-                Text(L(exercise.answer))
+                SpokenEnglish(L(exercise.answer))
                     .font(.headline)
                     .environment(\.layoutDirection, .leftToRight)
             }

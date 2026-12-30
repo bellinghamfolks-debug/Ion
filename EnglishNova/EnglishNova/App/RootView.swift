@@ -41,6 +41,7 @@ struct MainTabView: View {
     @EnvironmentObject private var container: AppContainer
     @Environment(\.scenePhase) private var scenePhase
     @State private var selection: Tab = .today
+    @ObservedObject private var router = AppRouter.shared
 
     var body: some View {
         TabView(selection: $selection) {
@@ -61,6 +62,8 @@ struct MainTabView: View {
                 .tag(Tab.me)
         }
         .tint(AppTheme.brand)
+        .fullScreenCover(item: $router.route) { RoutedScreen(route: $0) }
+        .onOpenURL { router.open($0) }
         .onChange(of: scenePhase) { _, phase in
             // Re-plan reminders with fresh numbers whenever the app leaves the screen.
             if phase == .background { Task { await refreshSmartReminders() } }

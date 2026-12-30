@@ -155,7 +155,7 @@ private struct InteractiveStoryPlayerView: View {
                 if let scene {
                     InfoCard(title: L("المشهد"), systemImage: "book.pages.fill") {
                         HStack(alignment: .top) {
-                            Text(scene.english)
+                            SpokenEnglish(scene.english)
                                 .font(.title2.bold())
                                 .environment(\.layoutDirection, .leftToRight)
                             Spacer()
@@ -179,7 +179,7 @@ private struct InteractiveStoryPlayerView: View {
                                 choose(choice)
                             } label: {
                                 VStack(alignment: .leading, spacing: 5) {
-                                    Text(choice.english)
+                                    SpokenEnglish(choice.english)
                                         .font(.headline)
                                         .environment(\.layoutDirection, .leftToRight)
                                     Text(choice.arabic).font(.subheadline).foregroundStyle(.secondary)

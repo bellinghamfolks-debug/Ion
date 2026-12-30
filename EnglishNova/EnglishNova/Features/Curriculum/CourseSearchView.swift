@@ -41,7 +41,7 @@ struct CourseSearchView: View {
                 NavigationLink(value: lesson) {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(L(lesson.titleAr)).font(.headline)
-                        Text(lesson.titleEn)
+                        SpokenEnglish(lesson.titleEn)
                             .foregroundStyle(.secondary)
                             .environment(\.layoutDirection, .leftToRight)
                         Text(L(lesson.objectiveAr))

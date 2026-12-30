@@ -130,7 +130,7 @@ struct AIExerciseView: View {
 
     private func questionCard(number: Int, question: ExerciseQuestion) -> some View {
         InfoCard(title: Lf("سؤال %@", "\(number)"), systemImage: "questionmark.circle.fill") {
-            Text(question.prompt)
+            SpokenEnglish(question.prompt)
                 .font(.body.weight(.medium))
                 .environment(\.layoutDirection, .leftToRight)
 
@@ -142,7 +142,7 @@ struct AIExerciseView: View {
                     HStack {
                         Image(systemName: optionIcon(question: question, optionIndex: optionIndex))
                             .foregroundStyle(optionTint(question: question, optionIndex: optionIndex))
-                        Text(option)
+                        SpokenEnglish(option)
                             .environment(\.layoutDirection, .leftToRight)
                             .foregroundStyle(.primary)
                         Spacer()

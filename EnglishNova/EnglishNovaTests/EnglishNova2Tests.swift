@@ -40,7 +40,8 @@ final class EnglishNova2Tests: XCTestCase {
         let second = ExerciseSynthesizer.exercises(for: item)
         XCTAssertEqual(first, second)
         XCTAssertLessThanOrEqual(first.count, ExerciseSynthesizer.maximumPerLesson)
-        XCTAssertEqual(Set(first.map(\.type)), [.matchPairs, .trueFalse, .listenType, .dictation])
+        XCTAssertEqual(Set(first.map(\.type)), [.matchPairs, .trueFalse, .listenType, .dictation, .speak])
+        XCTAssertEqual(Set(first.map(\.id)).count, first.count)
         XCTAssertTrue(first.allSatisfy { $0.id.hasPrefix("syn-\(item.id)-") && $0.isSynthesized })
     }
 

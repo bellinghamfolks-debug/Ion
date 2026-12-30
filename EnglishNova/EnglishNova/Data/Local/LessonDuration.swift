@@ -45,11 +45,13 @@ enum LessonDuration {
         var total = lesson.exercises.reduce(0) { $0 + seconds(for: $1) }
         var graded = Double(lesson.exercises.filter { $0.type.isGraded }.count)
         // Practice items the player adds (matching, true/false, listen-and-type,
-        // dictation) when the lesson has enough words; kept in step with
+        // dictation, four spoken items, a sentence to understand and guided
+        // translation) when the lesson has enough words; kept in step with
         // Scripts/lesson_duration.py.
         if lesson.vocabulary.count >= 3 {
-            total += 32 + 8 + 16 + 38
-            graded += 4
+            let translations = Double(ExerciseSynthesizer.guidedTranslations(forLessonID: lesson.id))
+            total += 32 + 8 + 16 + 38 + 4 * 24 + 14 + translations * 20
+            graded += 9 + translations
         }
         // A short correction round for the items a learner usually misses.
         total += graded * 0.12 * 12

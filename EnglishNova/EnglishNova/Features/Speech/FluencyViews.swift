@@ -3,6 +3,10 @@ import SwiftUI
 
 /// Speak for one minute without stopping. Speed and pauses are measured from the recording itself.
 struct OneMinuteTalkView: View {
+    /// A set topic instead of a random one, and who to tell when it is done.
+    var fixedTopic: String?
+    var onDone: ((FreeTalkReport) -> Void)?
+
     @EnvironmentObject private var session: UserSession
     @EnvironmentObject private var container: AppContainer
     @StateObject private var recorder = VoiceRecorder()
@@ -18,7 +22,7 @@ struct OneMinuteTalkView: View {
                 Text(LE("تكلّم دقيقة كاملة دون توقف. إن نسيت كلمة فصفها بكلمات أخرى وأكمل.", "Talk for a full minute without stopping. If you forget a word, describe it and go on."))
                 InfoCard(title: LE("موضوعك", "Your topic"), systemImage: "text.bubble.fill") {
                     SpokenEnglish(topic).font(.title3.bold())
-                    Button(LE("موضوع آخر", "Another topic")) { pick() }.disabled(recorder.isRecording)
+                    if fixedTopic == nil { Button(LE("موضوع آخر", "Another topic")) { pick() }.disabled(recorder.isRecording) }
                 }
                 RecordButton(recorder: recorder, limit: 60, isBusy: busy, startTitle: LE("ابدأ الدقيقة", "Start the minute")) { recording in Task { await send(recording) } }
                 if let problem { Text(problem) }
@@ -79,6 +83,7 @@ struct OneMinuteTalkView: View {
     }
 
     private func pick() {
+        if let fixedTopic { topic = fixedTopic; return }
         let level = session.selectedLevel
         let easy = ["the best meal you ate this month", "your street and who lives on it", "a gift you still remember", "what you do on Friday",
                     "someone who makes you laugh", "a place where you feel calm", "your morning before work or school", "a skill you want to learn"]
@@ -99,11 +104,12 @@ struct OneMinuteTalkView: View {
         switch await LearningService.shared.freeTalk(recording, topic: topic, level: session.selectedLevel) {
         case .success(let value):
             report = value
+            onDone?(value)
             TalkHistory.add(value.numbers)
             history = TalkHistory.all()
             for item in value.corrections {
                 await container.learningMemoryRepository.recordMistake(LearningMistake(
-                    id: UUID().uuidString, category: "speaking", source: "one-minute", prompt: topic, learnerAnswer: item.said,
+                    id: UUID().uuidString, category: LE("المحادثة", "Speaking"), source: LE("دقيقة بلا توقف", "One minute non-stop"), prompt: topic, learnerAnswer: item.said,
                     correction: item.better, explanationAr: item.why, createdAt: .now, reviewCount: 0, resolved: false))
             }
             await container.finishedLibrary("one-minute", title: LE("دقيقة بلا توقف", "One minute non-stop"), domain: .speaking, level: session.selectedLevel.rawValue,

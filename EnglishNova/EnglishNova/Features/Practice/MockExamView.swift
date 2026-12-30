@@ -197,7 +197,7 @@ struct MockExamView: View {
     private var source: some View {
         if exam.section == .reading {
             InfoCard(title: L("النص الأكاديمي"), systemImage: "book.pages.fill") {
-                Text(module.sourceText)
+                SpokenEnglish(module.sourceText)
                     .lineSpacing(6)
                     .environment(\.layoutDirection, .leftToRight)
                     .textSelection(.enabled)

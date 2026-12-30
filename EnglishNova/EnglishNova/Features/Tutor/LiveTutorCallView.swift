@@ -8,6 +8,8 @@ struct LiveTutorCallView: View {
     var initialMode: CallMode?
     /// A situation written for this role-play (career lessons and the like); replaces the list of situations.
     var customScenario: String?
+    /// Told when the call's report arrives, for screens that need the call done (a level's final project).
+    var onReport: ((CallReport) -> Void)?
 
     @EnvironmentObject private var account: AccountService
     @EnvironmentObject private var session: UserSession
@@ -56,7 +58,7 @@ struct LiveTutorCallView: View {
         .onChange(of: call.status) { _, status in
             if let status { AccessibilityNotification.Announcement(status).post() }
         }
-        .onChange(of: call.summary) { _, report in if let report { keep(report) } }
+        .onChange(of: call.summary) { _, report in if let report { keep(report); onReport?(report) } }
     }
 
     // MARK: - Before the call

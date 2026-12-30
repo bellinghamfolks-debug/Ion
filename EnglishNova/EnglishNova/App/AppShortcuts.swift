@@ -1,0 +1,69 @@
+import AppIntents
+import SwiftUI
+
+/// Where Siri, a shortcut or the widget wants to go.
+@MainActor
+final class AppRouter: ObservableObject {
+    static let shared = AppRouter()
+    enum Route: String, Identifiable { case review, call, audio, word; var id: String { rawValue } }
+    @Published var route: Route?
+
+    func open(_ url: URL) { if url.scheme == "englishnova", let host = url.host { route = Route(rawValue: host) } }
+}
+
+struct RoutedScreen: View {
+    let route: AppRouter.Route
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            Group {
+                switch route {
+                case .review, .word: ReviewView()
+                case .call: LiveTutorCallView()
+                case .audio: AudioLessonsView()
+                }
+            }
+            .toolbar { ToolbarItem(placement: .cancellationAction) { Button(LE("إغلاق", "Close")) { dismiss() } } }
+        }
+    }
+}
+
+struct StartReviewIntent: AppIntent {
+    static var title: LocalizedStringResource = "ابدأ مراجعتي"
+    static var description = IntentDescription("يفتح الكلمات والدروس المستحقة للمراجعة.")
+    static var openAppWhenRun = true
+    @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .review; return .result() }
+}
+
+struct CallTeacherIntent: AppIntent {
+    static var title: LocalizedStringResource = "اتصل بمدرّسي"
+    static var description = IntentDescription("يفتح شاشة الاتصال بمدرّس الإنجليزية.")
+    static var openAppWhenRun = true
+    @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .call; return .result() }
+}
+
+struct AudioLessonIntent: AppIntent {
+    static var title: LocalizedStringResource = "شغّل درسًا صوتيًا"
+    static var description = IntentDescription("يفتح الدروس الصوتية التي تعمل والهاتف مقفل.")
+    static var openAppWhenRun = true
+    @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .audio; return .result() }
+}
+
+struct WordOfDayIntent: AppIntent {
+    static var title: LocalizedStringResource = "كلمة اليوم"
+    static var description = IntentDescription("يقول كلمة اليوم ومعناها دون فتح التطبيق.")
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        guard let word = DailyWord.shared()?.word ?? DailyWord.today(from: DailyWord.all()) else { return .result(dialog: "افتح التطبيق أولًا.") }
+        return .result(dialog: "كلمة اليوم: \(word.w)، ومعناها \(word.ar).")
+    }
+}
+
+struct EnglishNovaShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        AppShortcut(intent: StartReviewIntent(), phrases: ["ابدأ مراجعتي في \(.applicationName)", "Start my review in \(.applicationName)"], shortTitle: "ابدأ مراجعتي", systemImageName: "arrow.triangle.2.circlepath")
+        AppShortcut(intent: CallTeacherIntent(), phrases: ["اتصل بمدرّسي في \(.applicationName)", "Call my teacher in \(.applicationName)"], shortTitle: "اتصل بمدرّسي", systemImageName: "phone.bubble.fill")
+        AppShortcut(intent: AudioLessonIntent(), phrases: ["شغّل درسًا صوتيًا في \(.applicationName)", "Play an audio lesson in \(.applicationName)"], shortTitle: "درس صوتي", systemImageName: "headphones")
+        AppShortcut(intent: WordOfDayIntent(), phrases: ["كلمة اليوم في \(.applicationName)", "Word of the day in \(.applicationName)"], shortTitle: "كلمة اليوم", systemImageName: "textformat")
+    }
+}

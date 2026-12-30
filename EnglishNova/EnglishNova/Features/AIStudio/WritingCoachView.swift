@@ -106,7 +106,7 @@ struct WritingCoachView: View {
                     }
 
                     InfoCard(title: L("النص بعد المراجعة"), systemImage: "text.badge.checkmark", tint: AppTheme.success) {
-                        Text(result.corrected)
+                        SpokenEnglish(result.corrected)
                             .font(.body.weight(.medium))
                             .environment(\.layoutDirection, .leftToRight)
                             .textSelection(.enabled)
@@ -136,10 +136,10 @@ struct WritingCoachView: View {
                         InfoCard(title: L("تصحيحات محفوظة للتدريب القادم"), systemImage: "bookmark.fill", tint: AppTheme.brandSecondary) {
                             ForEach(result.corrections) { correction in
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text(correction.original)
+                                    SpokenEnglish(correction.original)
                                         .strikethrough()
                                         .environment(\.layoutDirection, .leftToRight)
-                                    Text(correction.replacement)
+                                    SpokenEnglish(correction.replacement)
                                         .font(.headline)
                                         .environment(\.layoutDirection, .leftToRight)
                                     Text(correction.reasonAr)
@@ -170,7 +170,7 @@ struct WritingCoachView: View {
 
                     if let task = result.nextTaskEn, !task.isEmpty {
                         InfoCard(title: L("جرّب مرة أخرى"), systemImage: "arrow.triangle.2.circlepath") {
-                            Text(task)
+                            SpokenEnglish(task)
                                 .environment(\.layoutDirection, .leftToRight)
                             Button(L("ابدأ إجابة جديدة")) {
                                 text = ""

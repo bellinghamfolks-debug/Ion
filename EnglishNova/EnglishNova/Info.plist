@@ -23,6 +23,17 @@
 	</array>
 
 	<!-- Standalone EnglishNova Google Cloud backend. Injected by Codemagic/Xcode. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.englishnova.app.open</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>englishnova</string>
+			</array>
+		</dict>
+	</array>
 	<key>EnglishNovaServerURL</key>
 	<string>$(ENGLISHNOVA_SERVER_URL)</string>
 </dict>

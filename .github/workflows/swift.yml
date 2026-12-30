@@ -137,6 +137,12 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             COMPILER_INDEX_STORE_ENABLE=NO
+      - name: Build the watch app
+        run: |
+          set -o pipefail
+          xcodebuild build -project EnglishNova.xcodeproj -scheme EnglishNovaWatch -configuration Release \
+            -sdk watchos -destination 'generic/platform=watchOS' -derivedDataPath build-watch \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" COMPILER_INDEX_STORE_ENABLE=NO
       - name: Verify release integrity and create unsigned IPA
         run: |
           set -euo pipefail

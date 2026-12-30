@@ -219,7 +219,7 @@ struct ReviewView: View {
                     .foregroundStyle(.secondary)
 
                 VStack(spacing: 18) {
-                    Text(card.word.english)
+                    SpokenEnglish(card.word.english)
                         .font(.system(size: 44, weight: .bold, design: .rounded))
                         .environment(\.layoutDirection, .leftToRight)
 
@@ -236,7 +236,7 @@ struct ReviewView: View {
                     if model.showingAnswer {
                         Divider()
                         Text(L(card.word.arabic)).font(.title.bold())
-                        Text(card.word.example)
+                        SpokenEnglish(card.word.example)
                             .environment(\.layoutDirection, .leftToRight)
                         Text(L(card.word.exampleArabic))
                             .foregroundStyle(.secondary)

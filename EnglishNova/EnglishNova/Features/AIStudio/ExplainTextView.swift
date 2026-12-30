@@ -144,7 +144,7 @@ struct ExplainTextView: View {
         if let simple = result.simplifiedEn, !simple.isEmpty {
             InfoCard(title: LfE("بإنجليزية أبسط (%@)", "In simpler English (%@)", session.selectedLevel.rawValue),
                      systemImage: "textformat.size.smaller", tint: AppTheme.success) {
-                Text(simple)
+                SpokenEnglish(simple)
                     .environment(\.layoutDirection, .leftToRight)
                     .textSelection(.enabled)
                 Button {

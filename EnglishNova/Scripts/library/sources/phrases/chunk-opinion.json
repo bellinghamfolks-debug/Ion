@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Giving an Opinion",
+  "titleAr": "إبداء الرأي",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "In my opinion,",
+    "ar": "في رأيي،",
+    "level": "A2",
+    "ex": "In my opinion, the first design is clearer.",
+    "exAr": "في رأيي، التصميم الأول أوضح.",
+    "noteAr": "لا تجمعها مع I think في جملة واحدة."
+   },
+   {
+    "en": "As far as I know,",
+    "ar": "على حد علمي،",
+    "level": "B1",
+    "ex": "As far as I know, the office is closed today.",
+    "exAr": "على حد علمي، المكتب مغلق اليوم.",
+    "noteAr": "تحميك إن كانت معلومتك قديمة."
+   },
+   {
+    "en": "I'd say",
+    "ar": "أظن، بتقديري",
+    "level": "B1",
+    "ex": "I'd say it takes about twenty minutes.",
+    "exAr": "أظن أنها تستغرق نحو عشرين دقيقة.",
+    "noteAr": "تقدير خفيف غير قاطع."
+   },
+   {
+    "en": "If you ask me,",
+    "ar": "إن سألتني رأيي،",
+    "level": "B1",
+    "ex": "If you ask me, he should apologize.",
+    "exAr": "إن سألتني رأيي، فعليه أن يعتذر.",
+    "noteAr": "تقال حتى لو لم يسألك أحد."
+   },
+   {
+    "en": "I see what you mean, but",
+    "ar": "أفهم قصدك، لكن",
+    "level": "B1",
+    "ex": "I see what you mean, but it's too expensive.",
+    "exAr": "أفهم قصدك، لكنه مكلف جدًا.",
+    "noteAr": "الموافقة أولًا تجعل الاعتراض ألطف."
+   },
+   {
+    "en": "I couldn't agree more.",
+    "ar": "أتفق معك تمامًا.",
+    "level": "B2",
+    "ex": "You're right about the noise. I couldn't agree more.",
+    "exAr": "أنت محق بشأن الضوضاء. أتفق معك تمامًا.",
+    "noteAr": "شكلها نفي ومعناها أقوى موافقة."
+   },
+   {
+    "en": "I'm not so sure about that.",
+    "ar": "لست متأكدًا من ذلك.",
+    "level": "B1",
+    "ex": "Free? I'm not so sure about that.",
+    "exAr": "مجاني؟ لست متأكدًا من ذلك.",
+    "noteAr": "اعتراض مهذب بدل You're wrong."
+   },
+   {
+    "en": "It depends on",
+    "ar": "يعتمد الأمر على",
+    "level": "A2",
+    "ex": "It depends on the weather and the traffic.",
+    "exAr": "يعتمد الأمر على الطقس والازدحام.",
+    "noteAr": "الحرف on دائمًا، لا of ولا from."
+   },
+   {
+    "en": "To be honest,",
+    "ar": "بصراحة،",
+    "level": "A2",
+    "ex": "To be honest, I didn't enjoy the film.",
+    "exAr": "بصراحة، لم أستمتع بالفيلم.",
+    "noteAr": "تمهيد لرأي قد لا يعجب السامع."
+   },
+   {
+    "en": "I don't mind either way.",
+    "ar": "لا فرق عندي.",
+    "level": "B1",
+    "ex": "Fish or chicken? I don't mind either way.",
+    "exAr": "سمك أم دجاج؟ لا فرق عندي.",
+    "noteAr": "ألطف كثيرًا من I don't care."
+   },
+   {
+    "en": "You have a point.",
+    "ar": "كلامك فيه وجهة نظر.",
+    "level": "B1",
+    "ex": "You have a point. Winter is a bad time to move.",
+    "exAr": "كلامك صحيح في هذه النقطة. الشتاء وقت سيئ للانتقال.",
+    "noteAr": "تعترف بنقطة دون أن توافق على كل شيء."
+   },
+   {
+    "en": "From my point of view,",
+    "ar": "من وجهة نظري،",
+    "level": "B1",
+    "ex": "From my point of view, both sides made mistakes.",
+    "exAr": "من وجهة نظري، أخطأ الطرفان.",
+    "noteAr": "رسمية قليلًا؛ تصلح للمقابلات."
+   },
+   {
+    "en": "That's a good question.",
+    "ar": "سؤال جيد.",
+    "level": "A2",
+    "ex": "That's a good question. Let me think.",
+    "exAr": "سؤال جيد. دعني أفكر.",
+    "noteAr": "تكسبك ثانيتين للتفكير."
+   },
+   {
+    "en": "I'd rather",
+    "ar": "أفضّل أن",
+    "level": "B1",
+    "ex": "I'd rather stay home and rest tonight.",
+    "exAr": "أفضّل البقاء في البيت والراحة الليلة.",
+    "noteAr": "بعدها الفعل بلا to."
+   },
+   {
+    "en": "It's not worth it.",
+    "ar": "الأمر لا يستحق.",
+    "level": "B1",
+    "ex": "Don't argue with him. It's not worth it.",
+    "exAr": "لا تجادله. الأمر لا يستحق.",
+    "noteAr": "يمكن أن يأتي بعد worth فعل مع ing."
+   },
+   {
+    "en": "I have mixed feelings about",
+    "ar": "مشاعري متضاربة حول",
+    "level": "B2",
+    "ex": "I have mixed feelings about working from home.",
+    "exAr": "مشاعري متضاربة حول العمل من المنزل.",
+    "noteAr": "مثالية حين ترى الجانبين."
+   },
+   {
+    "en": "What makes you say that?",
+    "ar": "ما الذي يجعلك تقول ذلك؟",
+    "level": "B1",
+    "ex": "You think she's angry? What makes you say that?",
+    "exAr": "تظن أنها غاضبة؟ ما الذي يجعلك تقول ذلك؟",
+    "noteAr": "ألطف من Why للسؤال عن السبب."
+   },
+   {
+    "en": "Let's agree to disagree.",
+    "ar": "لنتفق على أن نختلف.",
+    "level": "B2",
+    "ex": "We won't solve this tonight. Let's agree to disagree.",
+    "exAr": "لن نحل هذا الليلة. لنتفق على أن نختلف.",
+    "noteAr": "لإنهاء الجدال باحترام."
+   },
+   {
+    "en": "On the other hand,",
+    "ar": "من ناحية أخرى،",
+    "level": "B1",
+    "ex": "The flat is small. On the other hand, it's close to work.",
+    "exAr": "الشقة صغيرة. ومن ناحية أخرى، هي قريبة من العمل.",
+    "noteAr": "لا تحتاج دائمًا إلى On the one hand قبلها."
+   },
+   {
+    "en": "I could be wrong, but",
+    "ar": "قد أكون مخطئًا، لكن",
+    "level": "B1",
+    "ex": "I could be wrong, but I think we've passed the exit.",
+    "exAr": "قد أكون مخطئًا، لكن أظن أننا تجاوزنا المخرج.",
+    "noteAr": "تنبيه لطيف دون اتهام."
+   }
+  ]
+ },
+ "log": []
+}

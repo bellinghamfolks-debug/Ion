@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Work and Study",
+  "titleAr": "أفعال مركبة للعمل والدراسة",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "work out",
+    "ar": "يحل، ينجح، يتمرن",
+    "level": "B1",
+    "ex": "Don't worry, everything will work out.",
+    "exAr": "لا تقلق، ستسير الأمور على ما يرام.",
+    "noteAr": "ثلاثة معانٍ شائعة: يحل مسألة، ينجح الأمر، يتمرن في النادي."
+   },
+   {
+    "en": "work on",
+    "ar": "يعمل على",
+    "level": "A2",
+    "ex": "I'm working on my pronunciation this month.",
+    "exAr": "أعمل على تحسين نطقي هذا الشهر.",
+    "noteAr": "بعدها ما تحسّنه أو تنجزه، لا مكان العمل."
+   },
+   {
+    "en": "fill in",
+    "ar": "يملأ (نموذجًا)",
+    "level": "A2",
+    "ex": "Fill in this form and sign it at the bottom.",
+    "exAr": "املأ هذا النموذج ووقّع في أسفله.",
+    "noteAr": "الأمريكيون يقولون غالبًا fill out."
+   },
+   {
+    "en": "hand in",
+    "ar": "يسلّم للمعلم أو المدير",
+    "level": "A2",
+    "ex": "You must hand in your essay by noon.",
+    "exAr": "يجب أن تسلّم مقالك قبل الظهر.",
+    "noteAr": "عكسها give back حين يعيده المعلم."
+   },
+   {
+    "en": "write down",
+    "ar": "يدوّن",
+    "level": "A2",
+    "ex": "Let me write down your number.",
+    "exAr": "دعني أدوّن رقمك.",
+    "noteAr": "تنفصل: write it down."
+   },
+   {
+    "en": "set up",
+    "ar": "يؤسس، يجهّز",
+    "level": "B1",
+    "ex": "They set up a small company in Amman.",
+    "exAr": "أسسا شركة صغيرة في عمّان.",
+    "noteAr": "للشركات والأجهزة والاجتماعات."
+   },
+   {
+    "en": "carry on",
+    "ar": "يواصل",
+    "level": "B1",
+    "ex": "Carry on with your work; don't mind me.",
+    "exAr": "واصل عملك ولا تشغل بالك بي.",
+    "noteAr": "بريطانية أكثر؛ يأتي بعدها with أو فعل مع ing."
+   },
+   {
+    "en": "carry out",
+    "ar": "ينفّذ",
+    "level": "B2",
+    "ex": "The students carried out a survey in the market.",
+    "exAr": "أجرى الطلاب استطلاعًا في السوق.",
+    "noteAr": "مع plan وresearch وorder في الكتابة الرسمية."
+   },
+   {
+    "en": "catch up",
+    "ar": "يلحق بما فاته",
+    "level": "B1",
+    "ex": "I missed two lessons, so I have to catch up.",
+    "exAr": "فاتني درسان، لذا عليّ أن ألحق بما فاتني.",
+    "noteAr": "نقول catch up with شخص، وcatch up on عمل متأخر."
+   },
+   {
+    "en": "fall behind",
+    "ar": "يتأخر عن الآخرين",
+    "level": "B1",
+    "ex": "If you miss one week, you'll fall behind.",
+    "exAr": "إذا غبت أسبوعًا فستتأخر عن الآخرين.",
+    "noteAr": "عكسها keep up."
+   },
+   {
+    "en": "keep up",
+    "ar": "يجاري، يواصل بنفس المستوى",
+    "level": "B1",
+    "ex": "He speaks so fast that I can't keep up.",
+    "exAr": "يتحدث بسرعة حتى إنني لا أستطيع مجاراته.",
+    "noteAr": "Keep it up! عبارة تشجيع: واصل هكذا."
+   },
+   {
+    "en": "burn out",
+    "ar": "يُنهك تمامًا",
+    "level": "B2",
+    "ex": "Take breaks, or you'll burn out.",
+    "exAr": "خذ فترات راحة وإلا أُنهكت.",
+    "noteAr": "الاسم burnout أي الاحتراق الوظيفي."
+   },
+   {
+    "en": "drop out",
+    "ar": "يترك الدراسة",
+    "level": "B1",
+    "ex": "She dropped out of college to help her family.",
+    "exAr": "تركت الكلية لتساعد عائلتها.",
+    "noteAr": "يأتي بعدها of ثم المكان."
+   },
+   {
+    "en": "figure out",
+    "ar": "يكتشف، يفهم بعد تفكير",
+    "level": "B1",
+    "ex": "I can't figure out how to open this box.",
+    "exAr": "لا أستطيع أن أكتشف كيف يُفتح هذا الصندوق.",
+    "noteAr": "أمريكية شائعة جدًا، ومثلها work out."
+   },
+   {
+    "en": "point out",
+    "ar": "يلفت النظر إلى",
+    "level": "B1",
+    "ex": "My teacher pointed out two mistakes.",
+    "exAr": "لفتت معلمتي نظري إلى خطأين.",
+    "noteAr": "بالكلام لا بالإصبع؛ أما الإصبع فـ point at."
+   },
+   {
+    "en": "put forward",
+    "ar": "يقدّم (اقتراحًا)",
+    "level": "B2",
+    "ex": "She put forward a plan to cut costs.",
+    "exAr": "قدّمت خطة لخفض التكاليف.",
+    "noteAr": "رسمية، مع plan وidea وproposal."
+   },
+   {
+    "en": "read through",
+    "ar": "يقرأ كاملًا",
+    "level": "B1",
+    "ex": "Read through the contract before you sign.",
+    "exAr": "اقرأ العقد كاملًا قبل أن توقّع.",
+    "noteAr": "من البداية إلى النهاية، بخلاف look at."
+   },
+   {
+    "en": "sign up",
+    "ar": "يسجّل، يشترك",
+    "level": "A2",
+    "ex": "Have you signed up for the course yet?",
+    "exAr": "هل سجّلت في الدورة؟",
+    "noteAr": "يأتي بعدها for مع الدورات والخدمات."
+   },
+   {
+    "en": "back up",
+    "ar": "ينسخ احتياطيًا، يدعم",
+    "level": "B1",
+    "ex": "Back up your files every Friday.",
+    "exAr": "انسخ ملفاتك احتياطيًا كل جمعة.",
+    "noteAr": "الاسم backup كلمة واحدة، والفعل كلمتان."
+   },
+   {
+    "en": "wrap up",
+    "ar": "يختم، ينهي",
+    "level": "B2",
+    "ex": "Let's wrap up the meeting; it's nearly five.",
+    "exAr": "لنختم الاجتماع، الساعة تقارب الخامسة.",
+    "noteAr": "غير رسمية، وشائعة في الاجتماعات."
+   }
+  ]
+ },
+ "log": []
+}

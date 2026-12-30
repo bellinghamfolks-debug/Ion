@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Describing People and Things",
+  "titleAr": "وصف الناس والأشياء",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "What's it like?",
+    "ar": "كيف هو؟",
+    "level": "A2",
+    "ex": "You moved to Oslo! What's it like?",
+    "exAr": "انتقلت إلى أوسلو! كيف هي؟",
+    "noteAr": "عن الوصف، لا عن الحب رغم وجود like."
+   },
+   {
+    "en": "It looks like",
+    "ar": "يشبه",
+    "level": "A2",
+    "ex": "From the outside, it looks like a school.",
+    "exAr": "يشبه من الخارج مدرسة.",
+    "noteAr": "look like مع اسم، وlook وحدها مع صفة."
+   },
+   {
+    "en": "It sounds like",
+    "ar": "يبدو من الكلام أن",
+    "level": "A2",
+    "ex": "It sounds like you had a hard day.",
+    "exAr": "يبدو أن يومك كان صعبًا.",
+    "noteAr": "حين تحكم بما سمعت."
+   },
+   {
+    "en": "It's made of",
+    "ar": "مصنوع من",
+    "level": "A2",
+    "ex": "The bowl is made of olive wood.",
+    "exAr": "الوعاء مصنوع من خشب الزيتون.",
+    "noteAr": "made of للمادة، وmade in للبلد."
+   },
+   {
+    "en": "It's about the size of",
+    "ar": "حجمه تقريبًا كـ",
+    "level": "B1",
+    "ex": "The device is about the size of a coin.",
+    "exAr": "الجهاز بحجم قطعة نقدية تقريبًا.",
+    "noteAr": "من أنفع عبارات الوصف لمن يعتمد على اللمس."
+   },
+   {
+    "en": "It feels rough.",
+    "ar": "ملمسه خشن.",
+    "level": "A2",
+    "ex": "Touch this wall. It feels rough.",
+    "exAr": "المس هذا الجدار. ملمسه خشن.",
+    "noteAr": "feel مع صفة مباشرة، بلا is."
+   },
+   {
+    "en": "It smells of",
+    "ar": "تفوح منه رائحة",
+    "level": "B1",
+    "ex": "The kitchen smells of cinnamon.",
+    "exAr": "تفوح من المطبخ رائحة القرفة.",
+    "noteAr": "الأمريكيون يقولون smells like."
+   },
+   {
+    "en": "It's used for",
+    "ar": "يُستعمل لـ",
+    "level": "A2",
+    "ex": "This button is used for emergencies.",
+    "exAr": "يُستعمل هذا الزر لحالات الطوارئ.",
+    "noteAr": "بعد for اسم أو فعل مع ing."
+   },
+   {
+    "en": "She's in her thirties.",
+    "ar": "هي في الثلاثينيات من عمرها.",
+    "level": "B1",
+    "ex": "The new doctor is in her thirties.",
+    "exAr": "الطبيبة الجديدة في الثلاثينيات من عمرها.",
+    "noteAr": "لا تنسَ her أو his."
+   },
+   {
+    "en": "He's easy to talk to.",
+    "ar": "الحديث معه سهل.",
+    "level": "B1",
+    "ex": "My boss is easy to talk to.",
+    "exAr": "الحديث مع مديري سهل.",
+    "noteAr": "تنتهي بحرف to وهذا صحيح."
+   },
+   {
+    "en": "a kind of",
+    "ar": "نوع من",
+    "level": "A2",
+    "ex": "Kunafa is a kind of sweet pastry.",
+    "exAr": "الكنافة نوع من الحلوى.",
+    "noteAr": "لشرح طعامك وعاداتك للأجانب."
+   },
+   {
+    "en": "something like",
+    "ar": "شيء يشبه",
+    "level": "A2",
+    "ex": "I heard something like a bell.",
+    "exAr": "سمعت شيئًا يشبه الجرس.",
+    "noteAr": "حين لا تجد الكلمة الدقيقة."
+   },
+   {
+    "en": "as far as I can tell",
+    "ar": "بقدر ما أستطيع أن أحكم",
+    "level": "B2",
+    "ex": "As far as I can tell, nothing is broken.",
+    "exAr": "بقدر ما أستطيع أن أحكم، لا شيء مكسور.",
+    "noteAr": "حكم حذر."
+   },
+   {
+    "en": "full of",
+    "ar": "مليء بـ",
+    "level": "A2",
+    "ex": "The street was full of children.",
+    "exAr": "كان الشارع مليئًا بالأطفال.",
+    "noteAr": "of لا with؛ أما filled فتأخذ with."
+   },
+   {
+    "en": "at the back of",
+    "ar": "في آخر",
+    "level": "A2",
+    "ex": "There's a small door at the back of the shop.",
+    "exAr": "هناك باب صغير في آخر المتجر.",
+    "noteAr": "عكسها at the front of."
+   },
+   {
+    "en": "right next to",
+    "ar": "بجانب مباشرة",
+    "level": "A2",
+    "ex": "The clinic is right next to the bakery.",
+    "exAr": "العيادة بجانب المخبز مباشرة.",
+    "noteAr": "right هنا تأكيد، لا يمين."
+   },
+   {
+    "en": "on your left",
+    "ar": "على يسارك",
+    "level": "A1",
+    "ex": "The bathroom is on your left.",
+    "exAr": "الحمام على يسارك.",
+    "noteAr": "اطلب هذا الوصف بدل over there."
+   },
+   {
+    "en": "It reminds me of",
+    "ar": "يذكّرني بـ",
+    "level": "B1",
+    "ex": "This smell reminds me of my grandmother's house.",
+    "exAr": "تذكّرني هذه الرائحة ببيت جدتي.",
+    "noteAr": "remind of للذكرى، وremind to للتذكير بفعل."
+   },
+   {
+    "en": "There's something strange about",
+    "ar": "هناك شيء غريب في",
+    "level": "B1",
+    "ex": "There's something strange about his story.",
+    "exAr": "هناك شيء غريب في قصته.",
+    "noteAr": "بدّل strange بأي صفة."
+   },
+   {
+    "en": "It's hard to describe.",
+    "ar": "من الصعب وصفه.",
+    "level": "B1",
+    "ex": "The taste is hard to describe, a bit sour.",
+    "exAr": "من الصعب وصف الطعم، حامض قليلًا.",
+    "noteAr": "ثم حاول أن تصف؛ فهي تمهيد لا نهاية."
+   }
+  ]
+ },
+ "log": []
+}

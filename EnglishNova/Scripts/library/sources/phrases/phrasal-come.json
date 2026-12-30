@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Come, Look and Give",
+  "titleAr": "أفعال مركبة مع come وlook وgive",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "come in",
+    "ar": "يدخل",
+    "level": "A2",
+    "ex": "The door's open. Come in!",
+    "exAr": "الباب مفتوح. تفضل بالدخول!",
+    "noteAr": "come in إذا كنت أنت في الداخل، وgo in إذا كنتما في الخارج."
+   },
+   {
+    "en": "come back",
+    "ar": "يعود (إلى حيث أنا)",
+    "level": "A2",
+    "ex": "Come back soon; we'll miss you.",
+    "exAr": "عد قريبًا، سنشتاق إليك.",
+    "noteAr": "come نحو المتكلم، وgo بعيدًا عنه."
+   },
+   {
+    "en": "come from",
+    "ar": "يأتي من، أصله من",
+    "level": "A2",
+    "ex": "This coffee comes from Yemen.",
+    "exAr": "هذه القهوة من اليمن.",
+    "noteAr": "للأصل نستعمل المضارع: I come from Egypt، لا I came from."
+   },
+   {
+    "en": "come across",
+    "ar": "يصادف",
+    "level": "B1",
+    "ex": "I came across an old letter in the drawer.",
+    "exAr": "صادفت رسالة قديمة في الدرج.",
+    "noteAr": "لا تنفصل، ومفعولها شيء وجدته دون بحث."
+   },
+   {
+    "en": "come up with",
+    "ar": "يبتكر، يأتي بفكرة",
+    "level": "B2",
+    "ex": "Who came up with this brilliant idea?",
+    "exAr": "من جاء بهذه الفكرة الرائعة؟",
+    "noteAr": "مفعولها فكرة أو حل أو خطة، لا شيء مادي."
+   },
+   {
+    "en": "come out",
+    "ar": "يصدر (كتاب أو فيلم)",
+    "level": "B1",
+    "ex": "Her new book comes out in March.",
+    "exAr": "يصدر كتابها الجديد في مارس.",
+    "noteAr": "تُقال للكتب والأفلام والحقائق حين تظهر."
+   },
+   {
+    "en": "come over",
+    "ar": "يزور (بيت المتكلم)",
+    "level": "B1",
+    "ex": "Why don't you come over for dinner tonight?",
+    "exAr": "لم لا تزورنا الليلة على العشاء؟",
+    "noteAr": "دعوة ودية غير رسمية."
+   },
+   {
+    "en": "come down with",
+    "ar": "يصاب بـ (مرض خفيف)",
+    "level": "B2",
+    "ex": "Half the class came down with a cold.",
+    "exAr": "أصيب نصف الصف بالزكام.",
+    "noteAr": "للأمراض البسيطة، لا للخطيرة."
+   },
+   {
+    "en": "look for",
+    "ar": "يبحث عن",
+    "level": "A2",
+    "ex": "I'm looking for a quiet place to study.",
+    "exAr": "أبحث عن مكان هادئ للدراسة.",
+    "noteAr": "look for هي البحث، وfind هي النتيجة."
+   },
+   {
+    "en": "look after",
+    "ar": "يعتني بـ",
+    "level": "A2",
+    "ex": "Could you look after my cat this weekend?",
+    "exAr": "هل تعتني بقطتي في عطلة نهاية الأسبوع؟",
+    "noteAr": "مرادفها take care of."
+   },
+   {
+    "en": "look forward to",
+    "ar": "يتطلع إلى",
+    "level": "B1",
+    "ex": "We look forward to meeting you on Monday.",
+    "exAr": "نتطلع إلى لقائك يوم الاثنين.",
+    "noteAr": "بعد to هنا يأتي الفعل مع ing، وهذا خطأ شائع."
+   },
+   {
+    "en": "look up",
+    "ar": "يبحث في مرجع",
+    "level": "A2",
+    "ex": "Look up the word if you don't know it.",
+    "exAr": "ابحث عن الكلمة إذا كنت لا تعرفها.",
+    "noteAr": "تنفصل: look it up."
+   },
+   {
+    "en": "look into",
+    "ar": "يتحقق من، يدرس",
+    "level": "B2",
+    "ex": "The manager promised to look into my complaint.",
+    "exAr": "وعد المدير بالنظر في شكواي.",
+    "noteAr": "أقوى من look at؛ فيها معنى التحقيق."
+   },
+   {
+    "en": "look up to",
+    "ar": "يُجلّ، يعتبره قدوة",
+    "level": "B2",
+    "ex": "Many young writers look up to her.",
+    "exAr": "يعتبرها كثير من الكتّاب الشباب قدوة.",
+    "noteAr": "عكسها look down on أي يحتقر."
+   },
+   {
+    "en": "look out",
+    "ar": "انتبه!",
+    "level": "A2",
+    "ex": "Look out! There's a step in front of you.",
+    "exAr": "انتبه! أمامك درجة.",
+    "noteAr": "تحذير سريع؛ مثلها watch out."
+   },
+   {
+    "en": "give up",
+    "ar": "يستسلم، يقلع عن",
+    "level": "B1",
+    "ex": "He gave up smoking ten years ago.",
+    "exAr": "أقلع عن التدخين قبل عشر سنوات.",
+    "noteAr": "يأتي بعدها الفعل مع ing، لا مع to."
+   },
+   {
+    "en": "give back",
+    "ar": "يعيد (شيئًا لصاحبه)",
+    "level": "A2",
+    "ex": "Don't forget to give back the keys.",
+    "exAr": "لا تنسَ أن تعيد المفاتيح.",
+    "noteAr": "مع الضمير تنفصل: give them back."
+   },
+   {
+    "en": "give in",
+    "ar": "يرضخ",
+    "level": "B2",
+    "ex": "After an hour of crying, her parents gave in.",
+    "exAr": "بعد ساعة من البكاء رضخ والداها.",
+    "noteAr": "give in للضغط، وgive up لترك المحاولة."
+   },
+   {
+    "en": "give away",
+    "ar": "يتبرع بـ، يفشي سرًا",
+    "level": "B1",
+    "ex": "Don't tell me the ending and give away the story!",
+    "exAr": "لا تخبرني بالنهاية فتفسد القصة!",
+    "noteAr": "معنيان: يمنح مجانًا، أو يكشف سرًا."
+   },
+   {
+    "en": "give out",
+    "ar": "يوزّع",
+    "level": "B1",
+    "ex": "Volunteers gave out water to the runners.",
+    "exAr": "وزع المتطوعون الماء على العدّائين.",
+    "noteAr": "مثل hand out في المعنى."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Feelings and Support",
+  "titleAr": "المشاعر والمواساة",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "I'm so happy for you.",
+    "ar": "أنا سعيد جدًا لأجلك.",
+    "level": "A2",
+    "ex": "You got the job? I'm so happy for you!",
+    "exAr": "حصلت على الوظيفة؟ أنا سعيد جدًا لأجلك!",
+    "noteAr": "for you لا to you."
+   },
+   {
+    "en": "I'm sorry for your loss.",
+    "ar": "البقاء لله، أحسن الله عزاءك.",
+    "level": "B1",
+    "ex": "I heard about your grandfather. I'm sorry for your loss.",
+    "exAr": "سمعت عن جدك. أحسن الله عزاءك.",
+    "noteAr": "عبارة العزاء المعتادة، ولا شيء أطول منها يلزم."
+   },
+   {
+    "en": "Are you all right?",
+    "ar": "هل أنت بخير؟",
+    "level": "A1",
+    "ex": "You're very quiet. Are you all right?",
+    "exAr": "أنت هادئ جدًا. هل أنت بخير؟",
+    "noteAr": "في بريطانيا قد تكون مجرد تحية."
+   },
+   {
+    "en": "What's wrong?",
+    "ar": "ما الأمر؟",
+    "level": "A1",
+    "ex": "What's wrong? You didn't eat.",
+    "exAr": "ما الأمر؟ لم تأكل.",
+    "noteAr": "بنبرة هادئة، وإلا بدت اتهامًا."
+   },
+   {
+    "en": "I know how you feel.",
+    "ar": "أعرف شعورك.",
+    "level": "A2",
+    "ex": "I failed the first time too. I know how you feel.",
+    "exAr": "فشلت أنا أيضًا في المرة الأولى. أعرف شعورك.",
+    "noteAr": "قلها إن مررت بالموقف فعلًا."
+   },
+   {
+    "en": "It could be worse.",
+    "ar": "كان يمكن أن يكون أسوأ.",
+    "level": "B1",
+    "ex": "We lost one bag. It could be worse.",
+    "exAr": "فقدنا حقيبة واحدة. كان يمكن أن يكون أسوأ.",
+    "noteAr": "عن نفسك لا عن مصيبة غيرك."
+   },
+   {
+    "en": "I'm fed up with",
+    "ar": "ضقت ذرعًا بـ",
+    "level": "B1",
+    "ex": "I'm fed up with this slow internet.",
+    "exAr": "ضقت ذرعًا بهذا الإنترنت البطيء.",
+    "noteAr": "غير رسمية وأقوى من tired of."
+   },
+   {
+    "en": "I can't stand",
+    "ar": "لا أطيق",
+    "level": "B1",
+    "ex": "I can't stand people who shout at waiters.",
+    "exAr": "لا أطيق من يصرخ في وجه النادل.",
+    "noteAr": "بعدها اسم أو فعل مع ing."
+   },
+   {
+    "en": "That's a relief.",
+    "ar": "يا له من ارتياح.",
+    "level": "B1",
+    "ex": "The tests are clear? That's a relief!",
+    "exAr": "النتائج سليمة؟ الحمد لله، ارتحت!",
+    "noteAr": "بعد زوال قلق."
+   },
+   {
+    "en": "I'm worried about",
+    "ar": "أنا قلق بشأن",
+    "level": "A2",
+    "ex": "I'm worried about my father's health.",
+    "exAr": "أنا قلق على صحة والدي.",
+    "noteAr": "about لا from ولا on."
+   },
+   {
+    "en": "Take it easy.",
+    "ar": "هوّن عليك، على مهلك.",
+    "level": "A2",
+    "ex": "Take it easy. We have plenty of time.",
+    "exAr": "على مهلك. لدينا وقت كافٍ.",
+    "noteAr": "تُستعمل أيضًا وداعًا غير رسمي."
+   },
+   {
+    "en": "I'm proud of you.",
+    "ar": "أنا فخور بك.",
+    "level": "A2",
+    "ex": "You spoke for five minutes. I'm proud of you.",
+    "exAr": "تحدثت خمس دقائق. أنا فخور بك.",
+    "noteAr": "proud of دائمًا."
+   },
+   {
+    "en": "You can do it.",
+    "ar": "يمكنك فعلها.",
+    "level": "A1",
+    "ex": "One more page. You can do it!",
+    "exAr": "صفحة واحدة بعد. يمكنك فعلها!",
+    "noteAr": "شدد صوتك على do."
+   },
+   {
+    "en": "It's not the end of the world.",
+    "ar": "ليست نهاية العالم.",
+    "level": "B1",
+    "ex": "You missed one class. It's not the end of the world.",
+    "exAr": "فاتك درس واحد. ليست نهاية العالم.",
+    "noteAr": "للأمور البسيطة فقط."
+   },
+   {
+    "en": "I'm here if you need me.",
+    "ar": "أنا موجود إن احتجت إليّ.",
+    "level": "A2",
+    "ex": "You don't have to talk. I'm here if you need me.",
+    "exAr": "لست مضطرًا إلى الكلام. أنا موجود إن احتجت إليّ.",
+    "noteAr": "دعم بلا ضغط."
+   },
+   {
+    "en": "That must be hard.",
+    "ar": "لا بد أن ذلك صعب.",
+    "level": "B1",
+    "ex": "Two jobs and a baby? That must be hard.",
+    "exAr": "وظيفتان وطفل؟ لا بد أن ذلك صعب.",
+    "noteAr": "تعاطف دون نصيحة، وهو ما يريده كثيرون."
+   },
+   {
+    "en": "I'm a bit nervous.",
+    "ar": "أنا متوتر قليلًا.",
+    "level": "A2",
+    "ex": "It's my first flight, so I'm a bit nervous.",
+    "exAr": "إنها رحلتي الجوية الأولى، لذا أنا متوتر قليلًا.",
+    "noteAr": "nervous متوتر، لا عصبي المزاج."
+   },
+   {
+    "en": "I feel left out.",
+    "ar": "أشعر بأنني مستبعد.",
+    "level": "B2",
+    "ex": "They planned the trip without me. I feel left out.",
+    "exAr": "خططوا للرحلة من دوني. أشعر بأنني مستبعد.",
+    "noteAr": "صريحة وغير هجومية."
+   },
+   {
+    "en": "I changed my mind.",
+    "ar": "غيّرت رأيي.",
+    "level": "A2",
+    "ex": "I changed my mind. I'll have tea.",
+    "exAr": "غيّرت رأيي. سأشرب الشاي.",
+    "noteAr": "لا نقول changed my opinion هنا."
+   },
+   {
+    "en": "Get well soon.",
+    "ar": "أتمنى لك الشفاء العاجل.",
+    "level": "A2",
+    "ex": "Get well soon. The office is too quiet.",
+    "exAr": "أتمنى لك الشفاء العاجل. المكتب هادئ أكثر من اللازم.",
+    "noteAr": "للمريض، شفهيًا أو برسالة."
+   }
+  ]
+ },
+ "log": []
+}

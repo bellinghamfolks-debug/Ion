@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Problems and Solutions",
+  "titleAr": "أفعال مركبة للمشكلات والحلول",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "deal with",
+    "ar": "يتعامل مع",
+    "level": "B1",
+    "ex": "I'll deal with the emails after lunch.",
+    "exAr": "سأتعامل مع الرسائل بعد الغداء.",
+    "noteAr": "ماضيها dealt، ويُنطق حرف العلة فيه قصيرًا."
+   },
+   {
+    "en": "sort out",
+    "ar": "يحل، يرتب",
+    "level": "B1",
+    "ex": "Leave it to me; I'll sort it out.",
+    "exAr": "دع الأمر لي، سأحله.",
+    "noteAr": "غير رسمية وشائعة جدًا في العمل."
+   },
+   {
+    "en": "end up",
+    "ar": "ينتهي به الأمر",
+    "level": "B1",
+    "ex": "We missed the film and ended up in a café.",
+    "exAr": "فاتنا الفيلم وانتهى بنا الأمر في مقهى.",
+    "noteAr": "يأتي بعدها مكان أو فعل مع ing."
+   },
+   {
+    "en": "go wrong",
+    "ar": "يسوء، يحدث خطأ",
+    "level": "B1",
+    "ex": "Something went wrong with the payment.",
+    "exAr": "حدث خطأ في عملية الدفع.",
+    "noteAr": "لا نقول became wrong."
+   },
+   {
+    "en": "run into",
+    "ar": "يواجه (مشكلة)، يلتقي مصادفة",
+    "level": "B1",
+    "ex": "We ran into a problem on the first day.",
+    "exAr": "واجهتنا مشكلة في اليوم الأول.",
+    "noteAr": "مع شخص تعني لقيته مصادفة."
+   },
+   {
+    "en": "clear up",
+    "ar": "يوضّح، يصفو الجو",
+    "level": "B2",
+    "ex": "One phone call cleared up the confusion.",
+    "exAr": "أزالت مكالمة واحدة اللبس.",
+    "noteAr": "مع الطقس: The sky cleared up."
+   },
+   {
+    "en": "cover up",
+    "ar": "يتستر على",
+    "level": "B2",
+    "ex": "He tried to cover up his mistake.",
+    "exAr": "حاول التستر على خطئه.",
+    "noteAr": "الاسم cover-up أي عملية تستر."
+   },
+   {
+    "en": "fall apart",
+    "ar": "يتفكك، ينهار",
+    "level": "B2",
+    "ex": "These cheap shoes fell apart in a week.",
+    "exAr": "تفككت هذه الأحذية الرخيصة في أسبوع.",
+    "noteAr": "للأشياء والخطط والعلاقات."
+   },
+   {
+    "en": "find out",
+    "ar": "يكتشف، يعرف",
+    "level": "A2",
+    "ex": "How did you find out about the job?",
+    "exAr": "كيف عرفت بأمر الوظيفة؟",
+    "noteAr": "للمعلومات؛ أما الأشياء المفقودة فـ find."
+   },
+   {
+    "en": "fix up",
+    "ar": "يصلح ويجدد",
+    "level": "B1",
+    "ex": "We fixed up the old boat together.",
+    "exAr": "أصلحنا القارب القديم معًا.",
+    "noteAr": "أمريكية؛ البريطانيون يقولون do up."
+   },
+   {
+    "en": "give up on",
+    "ar": "ييأس من",
+    "level": "B2",
+    "ex": "Never give up on a slow student.",
+    "exAr": "لا تيأس أبدًا من طالب بطيء.",
+    "noteAr": "بعدها شخص أو مشروع، لا فعل."
+   },
+   {
+    "en": "hold on",
+    "ar": "ينتظر لحظة، يتمسك",
+    "level": "A2",
+    "ex": "Hold on, I'll ask my colleague.",
+    "exAr": "انتظر لحظة، سأسأل زميلي.",
+    "noteAr": "على الهاتف: لا تغلق الخط."
+   },
+   {
+    "en": "make up for",
+    "ar": "يعوّض عن",
+    "level": "B2",
+    "ex": "He bought dinner to make up for being late.",
+    "exAr": "دفع ثمن العشاء ليعوّض عن تأخره.",
+    "noteAr": "يأتي بعدها اسم أو فعل مع ing."
+   },
+   {
+    "en": "mix up",
+    "ar": "يخلط بين",
+    "level": "B1",
+    "ex": "I always mix up their names.",
+    "exAr": "أخلط دائمًا بين اسميهما.",
+    "noteAr": "الاسم mix-up أي التباس."
+   },
+   {
+    "en": "narrow down",
+    "ar": "يحصر الخيارات",
+    "level": "B2",
+    "ex": "We narrowed the list down to three names.",
+    "exAr": "حصرنا القائمة في ثلاثة أسماء.",
+    "noteAr": "بعدها to ثم العدد الباقي."
+   },
+   {
+    "en": "rule out",
+    "ar": "يستبعد",
+    "level": "B2",
+    "ex": "Doctors ruled out a heart problem.",
+    "exAr": "استبعد الأطباء وجود مشكلة في القلب.",
+    "noteAr": "شائعة في الطب والتحقيقات."
+   },
+   {
+    "en": "talk over",
+    "ar": "يناقش بهدوء",
+    "level": "B2",
+    "ex": "Let's talk it over before we decide.",
+    "exAr": "لنناقش الأمر قبل أن نقرر.",
+    "noteAr": "تنفصل غالبًا بالضمير it."
+   },
+   {
+    "en": "think over",
+    "ar": "يفكر مليًا في",
+    "level": "B1",
+    "ex": "Take a week to think it over.",
+    "exAr": "خذ أسبوعًا لتفكر في الأمر مليًا.",
+    "noteAr": "قبل قرار مهم."
+   },
+   {
+    "en": "try out",
+    "ar": "يجرّب",
+    "level": "B1",
+    "ex": "You can try out the app for free.",
+    "exAr": "يمكنك تجربة التطبيق مجانًا.",
+    "noteAr": "للأشياء الجديدة؛ أما الملابس فـ try on."
+   },
+   {
+    "en": "turn out",
+    "ar": "يتبيّن أن",
+    "level": "B2",
+    "ex": "The noise turned out to be a cat.",
+    "exAr": "تبيّن أن مصدر الصوت قطة.",
+    "noteAr": "يأتي بعدها to be أو جملة: It turned out that."
+   }
+  ]
+ },
+ "log": []
+}

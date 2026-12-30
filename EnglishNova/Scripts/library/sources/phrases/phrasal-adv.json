@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Advanced Phrasal Verbs",
+  "titleAr": "أفعال مركبة متقدمة",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "account for",
+    "ar": "يشكّل نسبة، يفسّر",
+    "level": "B2",
+    "ex": "Tourism accounts for a third of the island's income.",
+    "exAr": "تشكّل السياحة ثلث دخل الجزيرة.",
+    "noteAr": "أساسية في وصف الرسوم والأرقام في الاختبارات."
+   },
+   {
+    "en": "bring about",
+    "ar": "يُحدث، يسبب",
+    "level": "B2",
+    "ex": "One teacher brought about a real change.",
+    "exAr": "أحدثت معلمة واحدة تغييرًا حقيقيًا.",
+    "noteAr": "رسمية، ومفعولها change أو improvement."
+   },
+   {
+    "en": "build on",
+    "ar": "يبني على (نجاح أو فكرة)",
+    "level": "B2",
+    "ex": "Let's build on what Sami said.",
+    "exAr": "لنبنِ على ما قاله سامي.",
+    "noteAr": "طريقة لبقة للاتفاق ثم الإضافة."
+   },
+   {
+    "en": "come to terms with",
+    "ar": "يتقبل واقعًا صعبًا",
+    "level": "C1",
+    "ex": "He slowly came to terms with losing his sight.",
+    "exAr": "تقبّل فقدان بصره شيئًا فشيئًا.",
+    "noteAr": "عملية طويلة، لا قرار لحظة."
+   },
+   {
+    "en": "do away with",
+    "ar": "يلغي",
+    "level": "C1",
+    "ex": "The school did away with uniforms.",
+    "exAr": "ألغت المدرسة الزي الموحد.",
+    "noteAr": "للأنظمة والعادات لا للمواعيد."
+   },
+   {
+    "en": "fall through",
+    "ar": "يفشل (اتفاق أو خطة)",
+    "level": "B2",
+    "ex": "The deal fell through at the last minute.",
+    "exAr": "فشلت الصفقة في اللحظة الأخيرة.",
+    "noteAr": "قبل أن يتم الأمر، لا بعده."
+   },
+   {
+    "en": "fend off",
+    "ar": "يصدّ",
+    "level": "C1",
+    "ex": "She fended off questions about her salary.",
+    "exAr": "تهربت من الأسئلة عن راتبها.",
+    "noteAr": "مادية كصدّ هجوم، أو معنوية كصدّ أسئلة."
+   },
+   {
+    "en": "iron out",
+    "ar": "يذلل (تفاصيل أو خلافات)",
+    "level": "C1",
+    "ex": "We still have a few problems to iron out.",
+    "exAr": "ما زالت لدينا بضع مشكلات صغيرة نحتاج إلى تذليلها.",
+    "noteAr": "الصورة من كيّ التجاعيد؛ للمشكلات الصغيرة."
+   },
+   {
+    "en": "lay off",
+    "ar": "يسرّح عمالًا",
+    "level": "B2",
+    "ex": "The factory laid off two hundred workers.",
+    "exAr": "سرّح المصنع مئتي عامل.",
+    "noteAr": "لأسباب اقتصادية؛ أما الخطأ فـ fire."
+   },
+   {
+    "en": "live up to",
+    "ar": "يرقى إلى مستوى",
+    "level": "B2",
+    "ex": "The hotel didn't live up to its reviews.",
+    "exAr": "لم يرقَ الفندق إلى مستوى تقييماته.",
+    "noteAr": "مع expectations وname وpromise."
+   },
+   {
+    "en": "phase out",
+    "ar": "يلغي تدريجيًا",
+    "level": "C1",
+    "ex": "They plan to phase out plastic bags by May.",
+    "exAr": "يخططون للتخلص من أكياس البلاستيك تدريجيًا قبل مايو.",
+    "noteAr": "عكسها phase in."
+   },
+   {
+    "en": "play down",
+    "ar": "يقلل من شأن",
+    "level": "C1",
+    "ex": "The minister played down the danger.",
+    "exAr": "قلل الوزير من شأن الخطر.",
+    "noteAr": "كثيرة في الأخبار؛ عكسها play up."
+   },
+   {
+    "en": "set aside",
+    "ar": "يخصص، ينحّي جانبًا",
+    "level": "B2",
+    "ex": "Set aside twenty minutes a day for listening.",
+    "exAr": "خصص عشرين دقيقة يوميًا للاستماع.",
+    "noteAr": "للوقت والمال والخلافات."
+   },
+   {
+    "en": "step down",
+    "ar": "يتنحى",
+    "level": "B2",
+    "ex": "After eight years, the mayor stepped down.",
+    "exAr": "تنحى رئيس البلدية بعد ثماني سنوات.",
+    "noteAr": "عن منصب مهم، وغالبًا باختياره."
+   },
+   {
+    "en": "stem from",
+    "ar": "ينشأ عن",
+    "level": "C1",
+    "ex": "Most of his fears stem from childhood.",
+    "exAr": "تنشأ معظم مخاوفه من طفولته.",
+    "noteAr": "رسمية، ولا تأتي في الأزمنة المستمرة."
+   },
+   {
+    "en": "tap into",
+    "ar": "يستفيد من مورد",
+    "level": "C1",
+    "ex": "The program taps into local talent.",
+    "exAr": "يستفيد البرنامج من المواهب المحلية.",
+    "noteAr": "لموارد كانت غير مستغلة."
+   },
+   {
+    "en": "water down",
+    "ar": "يخفف حتى يفقد قوته",
+    "level": "C1",
+    "ex": "They watered down the report before printing it.",
+    "exAr": "خففوا لهجة التقرير قبل طباعته.",
+    "noteAr": "حرفيًا تخفيف سائل بالماء."
+   },
+   {
+    "en": "weigh up",
+    "ar": "يوازن بين",
+    "level": "B2",
+    "ex": "Weigh up the pros and cons before you move.",
+    "exAr": "وازن بين الإيجابيات والسلبيات قبل أن تنتقل.",
+    "noteAr": "مع pros and cons أو options."
+   },
+   {
+    "en": "wind up",
+    "ar": "ينتهي به المطاف",
+    "level": "B2",
+    "ex": "He wound up working for his old rival.",
+    "exAr": "انتهى به المطاف يعمل لدى منافسه القديم.",
+    "noteAr": "تُنطق wind هنا كصوت كلمة find."
+   },
+   {
+    "en": "zero in on",
+    "ar": "يركّز على نقطة",
+    "level": "C1",
+    "ex": "The editor zeroed in on one weak sentence.",
+    "exAr": "ركّزت المحررة على جملة ضعيفة واحدة.",
+    "noteAr": "بعد نظرة عامة، لا من البداية."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Problems: lost luggage",
+  "titleAr": "مشكلة: ضياع الأمتعة",
+  "lines": [
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "Everyone from my flight has gone home, and the belt has stopped. My suitcase never came out.",
+    "ar": "غادر كل ركاب رحلتي وتوقف السير. حقيبتي لم تخرج."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "I'm sorry to hear that. Do you still have the tag they gave you?",
+    "ar": "يؤسفني ذلك. هل ما زالت معك البطاقة التي أعطوك إياها؟"
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "It's stuck to the back of my boarding pass.",
+    "ar": "ملصقة خلف بطاقة الصعود."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "Lovely. Your bag was scanned in Madrid, but it didn't make the second plane.",
+    "ar": "رائع. مُسحت حقيبتك في مدريد لكنها لم تلحق بالطائرة الثانية."
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "It's having a holiday without me.",
+    "ar": "إنها في إجازة من دوني."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "It looks that way. Can you describe it?",
+    "ar": "يبدو ذلك. هل تصفينها؟"
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "Medium size, dark blue, four wheels, and one of them squeaks.",
+    "ar": "متوسطة الحجم، زرقاء داكنة، بأربع عجلات، وإحداها تصرّ."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "Anything on the outside that would help us?",
+    "ar": "هل عليها من الخارج ما يساعدنا؟"
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "A thick red ribbon on the handle, so I can find it by touch.",
+    "ar": "شريط أحمر سميك على المقبض لأجدها باللمس."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "That's more useful than you know. Most people just say \"black\".",
+    "ar": "هذا أنفع مما تظنين. معظم الناس يقولون «سوداء» فقط."
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "I'm giving a talk at nine tomorrow, and my suit is in there.",
+    "ar": "سألقي كلمة في التاسعة غدًا، وبدلتي في الحقيبة."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "You can buy what you need tonight. Keep the receipts, and the airline will pay you back up to a limit.",
+    "ar": "يمكنك شراء ما تحتاجين إليه الليلة. احتفظي بالإيصالات وستعوضك شركة الطيران حتى حد معين."
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "What is the limit? I don't want a surprise.",
+    "ar": "ما الحد؟ لا أريد مفاجآت."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "It's written on this form, along with your case number. The next flight lands at six.",
+    "ar": "مكتوب في هذا النموذج مع رقم بلاغك. تصل الرحلة التالية في السادسة."
+   },
+   {
+    "speaker": "Sahar",
+    "voice": "us-female",
+    "text": "And will someone bring it to the hotel, or do I have to come back?",
+    "ar": "وهل سيحضرها أحد إلى الفندق أم عليّ أن أعود؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-male",
+    "text": "A driver will bring it. He'll recognize it by the squeak.",
+    "ar": "سيحضرها سائق. سيعرفها من صريرها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where is the suitcase now?",
+    "choices": [
+     "probably in Madrid",
+     "on the second plane",
+     "at the hotel"
+    ],
+    "answer": "probably in Madrid",
+    "why": "مُسحت في مدريد ولم تلحق بالطائرة الثانية."
+   },
+   {
+    "q": "Why is there a ribbon on the handle?",
+    "choices": [
+     "Sahar uses touch to find the bag.",
+     "The handle is broken.",
+     "The airline put it there."
+    ],
+    "answer": "Sahar uses touch to find the bag.",
+    "why": "قالت إنه يساعدها على إيجاد الحقيبة باللمس."
+   },
+   {
+    "q": "What should she do if she buys a suit tonight?",
+    "choices": [
+     "keep the proof of payment",
+     "bring it to the airport",
+     "ask the hotel to pay"
+    ],
+    "answer": "keep the proof of payment",
+    "why": "تحتاج إلى الإيصالات حتى تعوضها الشركة."
+   },
+   {
+    "q": "How will she get her suitcase?",
+    "choices": [
+     "It will be delivered to her.",
+     "She must collect it at six.",
+     "A friend will bring it."
+    ],
+    "answer": "It will be delivered to her.",
+    "why": "سيحضرها سائق إلى الفندق."
+   }
+  ],
+  "words": [
+   {
+    "en": "belt",
+    "ar": "سير الأمتعة"
+   },
+   {
+    "en": "suitcase",
+    "ar": "حقيبة سفر"
+   },
+   {
+    "en": "tag",
+    "ar": "بطاقة الحقيبة"
+   },
+   {
+    "en": "squeaks",
+    "ar": "يُصدر صريرًا"
+   },
+   {
+    "en": "ribbon",
+    "ar": "شريط"
+   },
+   {
+    "en": "handle",
+    "ar": "مقبض"
+   },
+   {
+    "en": "airline",
+    "ar": "شركة طيران"
+   },
+   {
+    "en": "recognize",
+    "ar": "يتعرف على"
+   }
+  ],
+  "goalAr": "تبلغ عن حقيبة ضائعة، وتصفها بدقة، وتسأل عما يحق لك.",
+  "phrases": [
+   {
+    "en": "My suitcase never came out.",
+    "ar": "حقيبتي لم تخرج."
+   },
+   {
+    "en": "Do you still have the tag",
+    "ar": "هل ما زالت معك البطاقة"
+   },
+   {
+    "en": "Can you describe it?",
+    "ar": "هل تصفها؟"
+   },
+   {
+    "en": "Medium size, dark blue, four wheels",
+    "ar": "متوسطة الحجم، زرقاء داكنة، بأربع عجلات"
+   },
+   {
+    "en": "find it by touch",
+    "ar": "أجدها باللمس"
+   },
+   {
+    "en": "Keep the receipts",
+    "ar": "احتفظ بالإيصالات"
+   },
+   {
+    "en": "pay you back",
+    "ar": "يعوضك"
+   },
+   {
+    "en": "case number",
+    "ar": "رقم البلاغ"
+   }
+  ],
+  "roleplay": "Your suitcase has not arrived and you have an important event tomorrow; the tutor works at the lost luggage desk."
+ },
+ "log": []
+}

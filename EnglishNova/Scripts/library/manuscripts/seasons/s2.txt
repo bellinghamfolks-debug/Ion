@@ -1,0 +1,225 @@
+@s2-1|The Pages That Were Closed|الصفحات المغلقة
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: Steam rises from the kettle in Mrs. Reed's kitchen. | يتصاعد البخار من الإبريق في مطبخ السيدة ريد.
+Mrs. Reed: Hold the page over the steam, but don't let it get wet. | أمسكي الصفحة فوق البخار، لكن لا تدعيها تبتل.
+Lina: It's opening. Slowly, slowly... there! | إنها تنفتح. ببطء، ببطء... ها هي!
+Omar: What does it say? | ماذا تقول؟
+Lina: "If you are reading this, start where the sea breathes." | «إذا كنت تقرأ هذا فابدأ من حيث يتنفس البحر».
+Ben: That's Ellen's writing. My sister wrote that. | هذا خط إلين. أختي كتبت هذا.
+Lina: When did she have this notebook? | متى كان هذا الدفتر معها؟
+Ben: Before she left for Canada, in 1988. It came back to me in a box after she died. | قبل أن تسافر إلى كندا عام 1988. عاد إليّ في صندوق بعد وفاتها.
+Omar: And you never saw this page? | ولم ترَ هذه الصفحة قط؟
+Ben: Never. I thought the paper was just old. | أبدًا. ظننت أن الورق قديم فحسب.
+Mrs. Reed: Ellen always loved a puzzle. | كانت إلين تحب الألغاز دائمًا.
+Omar: There are five lines. Is it a poem? | هناك خمسة أسطر. هل هي قصيدة؟
+Lina: No, I think it's a map. A map without pictures. | لا، أظنها خريطة. خريطة بلا صور.
+Narrator: Mrs. Reed puts down her cup. Her voice is quiet. | تضع السيدة ريد فنجانها. صوتها خافت.
+Mrs. Reed: The place where the sea breathes. I haven't been there for thirty years. | المكان الذي يتنفس فيه البحر. لم أذهب إليه منذ ثلاثين سنة.
+Ben: You know it, Nora? | هل تعرفينه يا نورا؟
+Mrs. Reed: So do you, Ben. We used to be afraid of it. | وأنت تعرفه يا بن. كنا نخاف منه.
+Omar: Get your coats, everybody! | أحضروا معاطفكم جميعًا!
+?How do they open the pages?|with steam|with a knife|with cold water|وضعت لينا الصفحة فوق بخار الإبريق.
+?Who wrote the message?|Ben's sister|Mrs. Reed|a man in Canada|عرف بن خط أخته إلين.
+?What does Lina think the five lines are?|a map|a song|a letter to Ben|قالت إنها خريطة بلا صور.
++steam|بخار
++puzzle|لغز
++poem|قصيدة
++map|خريطة
++afraid|خائف
+@s2-2|Where the Sea Breathes|حيث يتنفس البحر
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: The path to the rocks is steep, and the wind is strong. | الطريق إلى الصخور شديد الانحدار والريح قوية.
+Omar: Hold my arm, Mrs. Reed. The stones are wet. | أمسكي بذراعي يا سيدة ريد. الحجارة مبللة.
+Mrs. Reed: I walked here before you were born, young man. But thank you. | كنت أمشي هنا قبل أن تولد يا فتى. لكن شكرًا لك.
+Lina: Listen! What is that sound? | اسمعوا! ما هذا الصوت؟
+Narrator: Under the rocks, something takes a long, deep breath. | تحت الصخور يأخذ شيء ما نفسًا طويلًا عميقًا.
+Ben: It's a cave. The water pushes the air out through a hole. | إنه كهف. يدفع الماء الهواء إلى الخارج من فتحة.
+Omar: It sounds like a sleeping giant. | يبدو كعملاق نائم.
+Ben: That's what Ellen told me when I was six. I didn't sleep for a week. | هذا ما قالته لي إلين وأنا في السادسة. لم أنم أسبوعًا.
+Lina: What's the second line of the puzzle? | ما السطر الثاني من اللغز؟
+Omar: "Count the breaths until the bird answers." | «عُدّ الأنفاس حتى يجيب الطائر».
+Mrs. Reed: One... two... three... | واحد... اثنان... ثلاثة...
+Narrator: At seven, a high whistle comes from the hill behind them. | عند السابع يأتي صفير حاد من التل خلفهم.
+Lina: That's not a bird. It's metal! | هذا ليس طائرًا. إنه معدن!
+Ben: I heard it. I really heard it! It's over there, on the left. | سمعته. سمعته حقًا! إنه هناك على اليسار.
+Omar: There's an old pipe in the wall. The wind goes through it. | هناك أنبوب قديم في الجدار، تمر الريح عبره.
+Lina: And there's a box behind it. A small metal box! | وخلفه صندوق. صندوق معدني صغير!
+Mrs. Reed: Open it, Ben. She left it for you. | افتحه يا بن. لقد تركته لك.
+Narrator: Inside the box there is one key, and nothing else. | في الصندوق مفتاح واحد لا غير.
+?What makes the sound of breathing?|water and air in a cave|a sleeping animal|a boat at sea|يدفع الماء الهواء من فتحة في الكهف.
+?What is the "bird" in the puzzle?|wind in a metal pipe|a real sea bird|a child's whistle|قالت لينا إنه معدن، والريح تمر في أنبوب قديم.
+?What do they find in the box?|a key|some money|a letter|وجدوا مفتاحًا واحدًا فقط.
++steep|شديد الانحدار
++cave|كهف
++breath|نفس
++pipe|أنبوب
++behind|خلف
+@s2-3|The Wrong Door|الباب الخطأ
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm
+Narrator: They try the key all over town, and it opens nothing. | يجربون المفتاح في كل أنحاء البلدة ولا يفتح شيئًا.
+Omar: Not the school, not the church, not the old cinema. | لا المدرسة ولا الكنيسة ولا السينما القديمة.
+Lina: Read me the third line again. | اقرأ لي السطر الثالث مرة أخرى.
+Omar: "Go up to the light that turns but does not walk." | «اصعد إلى الضوء الذي يدور ولا يمشي».
+Lina: A light that turns. A lighthouse! | ضوء يدور. منارة!
+Ben: The lighthouse is on Gull Island. There's a boat on Saturdays. | المنارة في جزيرة غل. هناك قارب أيام السبت.
+Narrator: On Saturday, the sea is gray, and Omar is green. | يوم السبت البحر رمادي ووجه عمر أصفر.
+Omar: How much longer? I feel terrible. | كم بقي؟ أشعر بسوء شديد.
+Lina: Ten minutes. Breathe slowly and think about bread. | عشر دقائق. تنفس ببطء وفكر في الخبز.
+Omar: Please don't talk about food! | أرجوكِ لا تتحدثي عن الطعام!
+Ben: Here we are. One hundred and twelve steps to the top. | وصلنا. مئة واثنتا عشرة درجة إلى الأعلى.
+Lina: The key fits the door! It's turning! | المفتاح يناسب الباب! إنه يدور!
+Narrator: The room at the top is small and full of dust. | الغرفة في الأعلى صغيرة ومليئة بالغبار.
+Ben: Ellen worked here one summer. She repaired the radio. | عملت إلين هنا في أحد فصول الصيف. كانت تصلح جهاز اللاسلكي.
+Omar: There's nothing here but a table and a chair. | لا يوجد هنا سوى طاولة وكرسي.
+Lina: Wait. Someone cut words into the table. Give me your finger, Ben. | مهلًا. حفر أحدهم كلمات في الطاولة. أعطني إصبعك يا بن.
+Ben: "Ask Nora... about the... red lamp." | «اسألوا نورا... عن... المصباح الأحمر».
+Omar: Nora? That's Mrs. Reed! | نورا؟ هذه السيدة ريد!
+?What does the third line describe?|a lighthouse|a child on a bicycle|the moon|ضوء يدور ولا يمشي هو المنارة.
+?What is wrong with Omar on the boat?|He is seasick.|He is hungry.|He is angry.|أصابه دوار البحر فطلب ألا يتحدثوا عن الطعام.
+?Where is the next message?|cut into a table|hidden under an old chair|inside the radio|كلمات محفورة في الطاولة قرأها بن بإصبعه.
++lighthouse|منارة
++island|جزيرة
++fits|يناسب
++dust|غبار
++repaired|أصلح
+@s2-4|Mrs. Reed Says No|السيدة ريد ترفض
+=Narrator:n, Lina:yf, Mrs. Reed:ukf, Ben:ukm
+Narrator: It is late when they come back. Mrs. Reed is washing the dishes. | الوقت متأخر حين يعودون. السيدة ريد تغسل الأطباق.
+Lina: Mrs. Reed, what is the red lamp? | سيدة ريد، ما المصباح الأحمر؟
+Narrator: A plate falls on the floor and breaks. | يسقط طبق على الأرض وينكسر.
+Mrs. Reed: Who told you about that? | من أخبركم بذلك؟
+Ben: Ellen did. She wrote it in the lighthouse. "Ask Nora." | إلين. كتبته في المنارة. «اسألوا نورا».
+Mrs. Reed: Then Ellen was wrong. I don't want to talk about it. | إذن أخطأت إلين. لا أريد الحديث عن ذلك.
+Lina: Did something bad happen? | هل حدث شيء سيئ؟
+Mrs. Reed: A long time ago, I had a job that I loved. Then I lost it. That's all. | منذ زمن بعيد كانت لي وظيفة أحبها ثم خسرتها. هذا كل شيء.
+Ben: Nora, you never told me why. | نورا، لم تخبريني قط بالسبب.
+Mrs. Reed: You never asked me, Ben. Nobody asked. Good night. | لم تسألني قط يا بن. لم يسأل أحد. تصبحون على خير.
+Narrator: She goes upstairs and closes her door. | تصعد وتغلق بابها.
+Lina: I feel bad. I only wanted to finish the puzzle. | أشعر بالذنب. أردت فقط أن أكمل اللغز.
+Ben: A puzzle is a game, but this is her life. | اللغز لعبة، أما هذه فحياتها.
+Lina: Should we stop? | هل نتوقف؟
+Ben: I don't know. Let's wait for her. | لا أدري. لننتظرها.
+Narrator: At midnight, Lina hears a voice from Mrs. Reed's room. | في منتصف الليل تسمع لينا صوتًا من غرفة السيدة ريد.
+Mrs. Reed: "Good evening, Wexley Bay. This is Nora, and you are not alone." | «مساء الخير يا وكسلي باي. معكم نورا، ولستم وحدكم».
+Lina: Who is she talking to? | مع من تتحدث؟
+?What happens when Lina asks about the red lamp?|A plate breaks.|A light goes on.|The phone rings.|سقط الطبق من يد السيدة ريد وانكسر.
+?Why does Ben think they should be careful?|This is Mrs. Reed's real life.|The lighthouse is dangerous.|Ellen made a mistake.|قال إن اللغز لعبة أما هذه فحياتها.
+?What does Lina hear at midnight?|Mrs. Reed speaking to listeners|Ben knocking at the door|the bell of the old school|كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو.
++dishes|أطباق
++plate|طبق
++lost|خسر
++midnight|منتصف الليل
++voice|صوت
+@s2-5|The Red Lamp|المصباح الأحمر
+=Narrator:n, Lina:yf, Mrs. Reed:ukf, Omar:ym
+Narrator: In the morning, there are three cups of tea on the table. | في الصباح ثلاثة فناجين شاي على الطاولة.
+Mrs. Reed: Sit down, both of you. I'm going to tell you about the red lamp. | اجلسا أنتما الاثنان. سأخبركما عن المصباح الأحمر.
+Omar: You don't have to, Mrs. Reed. | لستِ مضطرة يا سيدة ريد.
+Mrs. Reed: I know. That's why I want to. | أعرف. ولهذا أريد ذلك.
+Lina: We're listening. | نحن نستمع.
+Mrs. Reed: When I was twenty-three, this town had its own radio station. | حين كنت في الثالثة والعشرين كانت لهذه البلدة محطة إذاعة خاصة بها.
+Omar: Radio, here? In Wexley Bay? | إذاعة هنا؟ في وكسلي باي؟
+Mrs. Reed: Above the fish market. When the red lamp was on, we were on the air. | فوق سوق السمك. حين يضيء المصباح الأحمر نكون على الهواء.
+Lina: You were the voice! I heard you last night. | كنتِ أنتِ الصوت! سمعتك الليلة الماضية.
+Mrs. Reed: Oh dear. Yes. I still say good evening to them sometimes. | يا إلهي. نعم. ما زلت أقول لهم مساء الخير أحيانًا.
+Omar: And Ellen? | وإلين؟
+Mrs. Reed: She was our engineer, the best on the coast. She was my friend. | كانت مهندستنا، والأفضل على الساحل. كانت صديقتي.
+Lina: What happened to the station? | ماذا حدث للمحطة؟
+Mrs. Reed: It closed in one night, and people said it was because of me. | أُغلقت في ليلة واحدة، وقال الناس إن ذلك بسببي.
+Narrator: Nobody drinks the tea. | لا أحد يشرب الشاي.
+Lina: And was it? | وهل كان كذلك؟
+Mrs. Reed: I've asked myself that question for thirty-six years. | أسأل نفسي هذا السؤال منذ ست وثلاثين سنة.
+Omar: Then let's find the answer. The fourth line says, "Under the voices, the fish are sleeping." | إذن لنجد الجواب. يقول السطر الرابع: «تحت الأصوات تنام الأسماك».
+?What did the red lamp mean?|The station was on the air.|The fish market was open.|A ship was in danger.|حين يضيء المصباح تكون المحطة على الهواء.
+?What was Mrs. Reed's job?|a radio presenter|a radio engineer|a fish market owner|كانت صوت الإذاعة، أما المهندسة فكانت إلين.
+?Where will they look next?|at the fish market|at the lighthouse|on Gull Island|كانت المحطة فوق سوق السمك، والسطر يذكر الأسماك تحت الأصوات.
++radio station|محطة إذاعة
++on the air|على الهواء
++engineer|مهندس
++coast|ساحل
++because of|بسبب
+@s2-6|Under the Voices|تحت الأصوات
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm
+Narrator: The old fish market is dark. It still smells of the sea. | سوق السمك القديم مظلم، وما زالت تفوح منه رائحة البحر.
+Omar: Where do fish sleep? In boxes? | أين تنام الأسماك؟ في صناديق؟
+Ben: In ice. They kept the ice in a room under the floor. | في الثلج. كانوا يحفظون الثلج في غرفة تحت الأرض.
+Lina: Here's a metal ring in the floor. Help me pull! | هنا حلقة معدنية في الأرض. ساعداني على السحب!
+Narrator: The door in the floor opens with a loud cry. | يُفتح الباب الذي في الأرض بصرير عالٍ.
+Omar: It's really dark down there. Who wants to go first? | المكان مظلم جدًا في الأسفل. من يريد النزول أولًا؟
+Ben: Me. My ears are bad, not my legs. | أنا. أذناي هما الضعيفتان لا ساقاي.
+Lina: What can you feel, Ben? | ماذا تحس يا بن؟
+Ben: Shelves. Empty, empty, empty... no, wait. A box. It's heavy! | رفوف. فارغ، فارغ، فارغ... لا، مهلًا. صندوق. إنه ثقيل!
+Omar: Pass it up to me. Slowly. | ناولني إياه. ببطء.
+Narrator: Somebody is walking on the floor above them. | أحد ما يمشي على الأرضية فوقهم.
+Lina: Shh! Turn off the light! | اصمتوا! أطفئ الضوء!
+Narrator: The steps stop next to the open door. Then they go away. | تتوقف الخطوات بجانب الباب المفتوح ثم تبتعد.
+Omar: Who was that? | من كان ذلك؟
+Ben: Somebody with a walking stick. I felt it through the wood. | شخص معه عكاز. أحسست به عبر الخشب.
+Lina: Let's go home before he comes back. | لنعد إلى البيت قبل أن يرجع.
+Omar: What's in the box? | ماذا في الصندوق؟
+Ben: Tapes. Old radio tapes. There must be forty of them. | أشرطة. أشرطة إذاعية قديمة. لا بد أنها أربعون.
+?Where was the box?|in an old ice room|in a small fishing boat|behind a wall|كانت غرفة الثلج تحت أرضية سوق السمك.
+?How does Ben know about the walking stick?|He felt it through the floor.|He saw a man with it.|Omar told him.|أحس بضربات العكاز عبر الخشب.
+?What is in the box?|radio tapes|some frozen fish|photographs|قال بن إنها أشرطة إذاعية قديمة، نحو أربعين.
++dark|مظلم
++ice|ثلج
++shelves|رفوف
++heavy|ثقيل
++walking stick|عكاز
+@s2-7|Tape Thirty-Nine|الشريط التاسع والثلاثون
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: Ben has an old tape machine. It takes him two days to repair it. | عند بن مسجل قديم. يستغرق إصلاحه يومين.
+Omar: Forty tapes, and every tape has a number. | أربعون شريطًا، ولكل شريط رقم.
+Lina: No, thirty-nine. One is missing. | لا، تسعة وثلاثون. واحد مفقود.
+Ben: Which one? | أي واحد؟
+Lina: The last one. Number forty. | الأخير. رقم أربعين.
+Mrs. Reed: Play thirty-nine, Ben. I'm ready. | شغّل التاسع والثلاثين يا بن. أنا مستعدة.
+Narrator: The machine turns. A young voice fills the room. | يدور الجهاز. يملأ الغرفة صوت شاب.
+Mrs. Reed: That's me. I was so young! I spoke so quickly. | هذه أنا. كم كنت صغيرة! وكم كنت أتكلم بسرعة.
+Omar: You sound happy. | يبدو صوتك سعيدًا.
+Mrs. Reed: I was. That was the ninth of February, 1987. | كنت سعيدة. كان ذلك في التاسع من فبراير 1987.
+Lina: And tape forty? | والشريط الأربعون؟
+Mrs. Reed: The tenth of February. The night of the storm. | العاشر من فبراير. ليلة العاصفة.
+Narrator: At the end of the tape, there is another voice, very quiet. | في آخر الشريط صوت آخر خافت جدًا.
+Ben: Wait. That's Ellen! Turn it up! | مهلًا. هذه إلين! ارفعوا الصوت!
+Lina: She says, "Nora, it wasn't you. I can prove it. Find forty." | تقول: «نورا، لم يكن الذنب ذنبك. أستطيع إثبات ذلك. اعثري على الأربعين».
+Narrator: Mrs. Reed puts her hands over her face. | تغطي السيدة ريد وجهها بيديها.
+Mrs. Reed: She knew. All these years, and she knew. | كانت تعرف. كل هذه السنين وكانت تعرف.
+Omar: Then we'll find it. We have one line left. | سنعثر عليه إذن. بقي لدينا سطر واحد.
+?How many tapes are there in the box?|thirty-nine|forty|nine|الرقم أربعون مفقود.
+?What happened on the tenth of February, 1987?|There was a storm.|Ellen went to Canada.|The station opened.|قالت السيدة ريد إنها ليلة العاصفة.
+?What does Ellen want to tell Nora?|She was not to blame.|She must leave town.|She spoke too quickly.|قالت It wasn't you، أي لم يكن الذنب ذنبك.
++missing|مفقود
++storm|عاصفة
++prove|يثبت
++young|شاب
++turn it up|ارفع الصوت
+@s2-8|The Last Line|السطر الأخير
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: It is the last Sunday of spring. They sit on the wall by the sea. | آخر أحد في الربيع. يجلسون على الجدار قرب البحر.
+Omar: "The end is where Ben is brave." What does that mean? | «النهاية حيث يكون بن شجاعًا». ماذا يعني ذلك؟
+Ben: I was never brave. Ellen was the brave one. | لم أكن شجاعًا قط. إلين هي الشجاعة.
+Mrs. Reed: That isn't true. Think, Ben. When did you do something brave? | هذا ليس صحيحًا. فكر يا بن. متى فعلت شيئًا شجاعًا؟
+Ben: Well, once. I was nine. I climbed up to the school bell. | حسنًا، مرة واحدة. كنت في التاسعة. تسلقت إلى جرس المدرسة.
+Lina: The bell? You ring it every week! | الجرس؟ أنت تدقه كل أسبوع!
+Ben: From below, with the rope. I haven't been up there since 1962. | من الأسفل بالحبل. لم أصعد إلى هناك منذ عام 1962.
+Omar: So the last tape is inside the bell tower? | إذن الشريط الأخير داخل برج الجرس؟
+Narrator: They look at Ben. Ben looks at the ladder. | ينظرون إلى بن. وينظر بن إلى السلم.
+Ben: Hold it still, please. And don't tell me how high it is. | ثبّتوه من فضلكم. ولا تخبروني كم ارتفاعه.
+Mrs. Reed: One step at a time. I'm right behind you. | درجة درجة. أنا خلفك مباشرة.
+Ben: There's a tin box on the wood. Number forty! | هناك علبة معدنية على الخشب. رقم أربعون!
+Lina: He did it! Well done, Ben! | لقد فعلها! أحسنت يا بن!
+Narrator: But the tape is old and broken, and it will not play. | لكن الشريط قديم ومقطوع، ولا يعمل.
+Mrs. Reed: So we still don't know. | إذن ما زلنا لا نعرف.
+Ben: I can repair it, but I need time. Maybe months. | أستطيع إصلاحه، لكني أحتاج إلى وقت. ربما أشهر.
+Omar: There's a lot of old radio equipment here. And we have a good voice. | هناك الكثير من أجهزة الراديو القديمة هنا. ولدينا صوت جيد.
+Lina: Omar, are you thinking what I'm thinking? | عمر، هل تفكر فيما أفكر فيه؟
+Omar: Good evening, Wexley Bay! | مساء الخير يا وكسلي باي!
+?What brave thing did Ben do as a child?|He climbed to the bell.|He sailed in a storm.|He slept in the cave.|تسلق إلى جرس المدرسة وهو في التاسعة.
+?Why can't they hear tape forty now?|It is broken.|It is empty.|It belongs to someone else.|الشريط قديم ومقطوع ويحتاج إلى إصلاح.
+?What idea do Lina and Omar have?|to start a radio station|to sell the old tapes|to leave Wexley Bay|قال عمر «مساء الخير يا وكسلي باي» كمذيع.
++brave|شجاع
++climbed|تسلق
++ladder|سلم
++tower|برج
++equipment|معدات

@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "title": "Describing what an app does",
+  "titleAr": "شرح وظيفة تطبيق",
+  "lines": [
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "What are you working on, Lama?",
+    "ar": "على ماذا تعملين يا لمى؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "An app for people who share a kitchen.",
+    "ar": "على تطبيق لمن يتشاركون مطبخًا."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "A recipe app?",
+    "ar": "تطبيق وصفات؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "No. It tells you whose milk is in the fridge.",
+    "ar": "لا. يخبرك لمن الحليب الذي في الثلاجة."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "Ha! How does it know?",
+    "ar": "ها! وكيف يعرف؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "You put a small sticker on your food and scan it with your phone.",
+    "ar": "تضع ملصقًا صغيرًا على طعامك وتمسحه بهاتفك."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "Then what happens?",
+    "ar": "ثم ماذا يحدث؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "The app saves your name and the date.",
+    "ar": "يحفظ التطبيق اسمك والتاريخ."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "So if I scan the milk, it says \"Lama, Monday\"?",
+    "ar": "إذا مسحت الحليب يقول «لمى، الاثنين»؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "That's it. And after a week it sends me a message: \"Your milk is old.\"",
+    "ar": "هذا هو. وبعد أسبوع يرسل إليّ رسالة: «حليبك قديم»."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "Who is it for? Students?",
+    "ar": "لمن هو؟ للطلاب؟"
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "Students, offices, big families.",
+    "ar": "للطلاب والمكاتب والعائلات الكبيرة."
+   },
+   {
+    "speaker": "Oscar",
+    "voice": "us-male",
+    "text": "My brother needs this. He eats everything.",
+    "ar": "أخي يحتاج إلى هذا. إنه يأكل كل شيء."
+   },
+   {
+    "speaker": "Lama",
+    "voice": "young-female",
+    "text": "Then he's the reason I made it!",
+    "ar": "إذن هو سبب صنعي له!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What problem does the app solve?",
+    "choices": [
+     "People take food that isn't theirs.",
+     "People don't know how to cook.",
+     "People forget to clean the kitchen."
+    ],
+    "answer": "People take food that isn't theirs.",
+    "why": "التطبيق يخبرك لمن الطعام في مطبخ مشترك."
+   },
+   {
+    "q": "What do you scan?",
+    "choices": [
+     "a sticker on the food",
+     "the door of the fridge",
+     "a friend's phone"
+    ],
+    "answer": "a sticker on the food",
+    "why": "تضع ملصقًا على الطعام ثم تمسحه بالهاتف."
+   },
+   {
+    "q": "What happens after a week?",
+    "choices": [
+     "The app sends a warning.",
+     "The app deletes the food.",
+     "The milk is thrown away."
+    ],
+    "answer": "The app sends a warning.",
+    "why": "تصل رسالة تقول إن الحليب قديم."
+   },
+   {
+    "q": "Why does Oscar like the app?",
+    "choices": [
+     "He thinks of his brother.",
+     "He lives with students.",
+     "He buys a lot of milk."
+    ],
+    "answer": "He thinks of his brother.",
+    "why": "قال إن أخاه يأكل كل شيء ويحتاج إلى هذا التطبيق."
+   }
+  ],
+  "words": [
+   {
+    "en": "kitchen",
+    "ar": "مطبخ"
+   },
+   {
+    "en": "recipe",
+    "ar": "وصفة طعام"
+   },
+   {
+    "en": "fridge",
+    "ar": "ثلاجة"
+   },
+   {
+    "en": "sticker",
+    "ar": "ملصق"
+   },
+   {
+    "en": "scan",
+    "ar": "يمسح ضوئيًا"
+   },
+   {
+    "en": "saves",
+    "ar": "يحفظ"
+   },
+   {
+    "en": "message",
+    "ar": "رسالة"
+   },
+   {
+    "en": "share",
+    "ar": "يتشارك"
+   }
+  ],
+  "goalAr": "تشرح تطبيقًا في جملة واحدة، ثم تعطي مثالًا من الحياة.",
+  "phrases": [
+   {
+    "en": "What are you working on",
+    "ar": "على ماذا تعمل"
+   },
+   {
+    "en": "An app for people who",
+    "ar": "تطبيق لمن"
+   },
+   {
+    "en": "How does it know?",
+    "ar": "كيف يعرف؟"
+   },
+   {
+    "en": "scan it with your phone",
+    "ar": "امسحه بهاتفك"
+   },
+   {
+    "en": "Then what happens?",
+    "ar": "ثم ماذا يحدث؟"
+   },
+   {
+    "en": "The app saves your name",
+    "ar": "يحفظ التطبيق اسمك"
+   },
+   {
+    "en": "it sends me a message",
+    "ar": "يرسل إليّ رسالة"
+   },
+   {
+    "en": "Who is it for?",
+    "ar": "لمن هو؟"
+   }
+  ],
+  "roleplay": "You explain an app you use every day to someone who has never seen it; the tutor asks simple questions."
+ },
+ "log": []
+}

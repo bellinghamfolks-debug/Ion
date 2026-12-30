@@ -1,0 +1,82 @@
+{
+ "doc": {
+  "title": "Gonna, Wanna, Gotta",
+  "titleAr": "الكلمات المختصرة: gonna وwanna وgotta",
+  "introAr": "في الحديث اليومي لا تسمع going to ولا want to ولا got to كاملة، بل كلمة واحدة قصيرة. هذه الصيغ للسمع والكلام مع الأصدقاء، ولا تُكتب في رسالة رسمية. وتبقى الصيغة الكاملة صحيحة دائمًا إن فضّلتها.",
+  "items": [
+   {
+    "full": "I'm going to call the plumber tomorrow.",
+    "fast": "I'm gonna call the plumber tomorrow.",
+    "ar": "سأتصل بالسباك غدًا.",
+    "tipAr": "تصبح going to كلمة واحدة هي gonna حين يأتي بعدها فعل."
+   },
+   {
+    "full": "Is it going to rain tonight?",
+    "fast": "Is it gonna rain tonight?",
+    "ar": "هل ستمطر الليلة؟",
+    "tipAr": "تخف نهاية gonna حتى تكاد تختفي، وتبقى النغمة صاعدة في آخر السؤال."
+   },
+   {
+    "full": "I'm going to the pharmacy.",
+    "fast": "I'm goin' to the pharmacy.",
+    "ar": "أنا ذاهب إلى الصيدلية.",
+    "tipAr": "انتبه: لا نقول gonna هنا، لأن ما بعدها مكان لا فعل."
+   },
+   {
+    "full": "I want to sit near the door.",
+    "fast": "I wanna sit near the door.",
+    "ar": "أريد أن أجلس قرب الباب.",
+    "tipAr": "تلتصق want بكلمة to وتسقط التاء فتُسمع wanna."
+   },
+   {
+    "full": "They want to leave before the traffic.",
+    "fast": "They wanna leave before the traffic.",
+    "ar": "يريدون المغادرة قبل الازدحام.",
+    "tipAr": "تصلح wanna مع I وyou وwe وthey، ولا تصلح مع he أو she."
+   },
+   {
+    "full": "She wants to try the soup.",
+    "fast": "She wantsta try the soup.",
+    "ar": "تريد أن تجرب الشوربة.",
+    "tipAr": "مع she تبقى السين مسموعة، لذلك تسمع wantsta لا wanna."
+   },
+   {
+    "full": "I've got to finish this by noon.",
+    "fast": "I gotta finish this by noon.",
+    "ar": "عليّ أن أنهي هذا قبل الظهر.",
+    "tipAr": "تعني gotta وجوب الفعل، وكثيرًا ما تسقط have قبلها."
+   },
+   {
+    "full": "You've got to hear this song.",
+    "fast": "You gotta hear this song.",
+    "ar": "يجب أن تسمع هذه الأغنية.",
+    "tipAr": "تُستعمل gotta أيضًا للحماس، لا للواجب وحده."
+   },
+   {
+    "full": "He has to work on Saturday.",
+    "fast": "He hasta work on Saturday.",
+    "ar": "عليه أن يعمل يوم السبت.",
+    "tipAr": "تُنطق has هنا بسين مهموسة لا بزاي، وتلتصق بكلمة to."
+   },
+   {
+    "full": "We have to change trains here.",
+    "fast": "We hafta change trains here.",
+    "ar": "علينا أن نبدّل القطار هنا.",
+    "tipAr": "يتحول صوت v في have إلى صوت الفاء قبل to."
+   },
+   {
+    "full": "Let me get my coat.",
+    "fast": "Lemme get my coat.",
+    "ar": "دعني آخذ معطفي.",
+    "tipAr": "تسقط التاء من let فتلتقي بميم me وتُسمع lemme."
+   },
+   {
+    "full": "Give me a minute.",
+    "fast": "Gimme a minute.",
+    "ar": "أمهلني دقيقة.",
+    "tipAr": "يسقط صوت v من give فتُسمع gimme."
+   }
+  ]
+ },
+ "log": []
+}

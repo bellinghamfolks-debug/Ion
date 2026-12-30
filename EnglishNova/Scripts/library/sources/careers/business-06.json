@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Negotiating",
+  "titleAr": "التفاوض",
+  "lines": [
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "Your cups are lovely, Leila, but eight pounds each is more than I can pay.",
+    "ar": "أكوابك جميلة يا ليلى، لكن ثمانية جنيهات للكوب أكثر مما أستطيع دفعه."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "What price did you have in mind?",
+    "ar": "ما السعر الذي كنت تفكر فيه؟"
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "Five. The factory in my catalogue sells them for four.",
+    "ar": "خمسة. المصنع الذي في دليلي يبيعها بأربعة."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "Those are made by machine. Mine are made by hand, and no two are the same.",
+    "ar": "تلك تصنعها آلة. أكوابي مصنوعة يدويًا، ولا يتشابه منها اثنان."
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "My customers do like that. Still, five would make it easy.",
+    "ar": "زبائني يحبون ذلك فعلًا. ومع ذلك فالخمسة تسهّل الأمر."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "At five I'd lose money. How many would you take?",
+    "ar": "بخمسة سأخسر. كم كوبًا ستأخذ؟"
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "Fifty, to begin with.",
+    "ar": "خمسين كبداية."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "If you took two hundred, I could come down to seven.",
+    "ar": "لو أخذت مئتين، يمكنني النزول إلى سبعة."
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "Two hundred is a lot of cups to keep in my little shop.",
+    "ar": "مئتا كوب كثيرة على متجري الصغير."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "You wouldn't have to keep them. I can deliver fifty every three months.",
+    "ar": "لن تضطر إلى تخزينها. يمكنني توصيل خمسين كل ثلاثة أشهر."
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "That changes things. Six and a half?",
+    "ar": "هذا يغيّر الأمر. ستة ونصف؟"
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "Six and a half, if you pay for each delivery in advance.",
+    "ar": "ستة ونصف، إذا دفعت ثمن كل دفعة مقدمًا."
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "You drive a hard bargain. In advance it is.",
+    "ar": "أنت مفاوضة صعبة. ليكن مقدمًا."
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "Let me sum up: two hundred cups, six fifty each, four deliveries, paid in advance.",
+    "ar": "دعني ألخص: مئتا كوب، بستة ونصف للكوب، على أربع دفعات، مدفوعة مقدمًا."
+   },
+   {
+    "speaker": "Mr. Brandt",
+    "voice": "uk-male",
+    "text": "And the first fifty arrive before the holidays?",
+    "ar": "والخمسون الأولى تصل قبل العطلة؟"
+   },
+   {
+    "speaker": "Leila",
+    "voice": "us-female",
+    "text": "By the tenth of December. I'll put it all in writing tonight.",
+    "ar": "قبل العاشر من ديسمبر. سأكتب كل ذلك الليلة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Leila ask how many cups he wants?",
+    "choices": [
+     "A larger order lets her lower the price.",
+     "She has only fifty cups left.",
+     "She wants to know his shop's size."
+    ],
+    "answer": "A larger order lets her lower the price.",
+    "why": "ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا."
+   },
+   {
+    "q": "What problem does Mr. Brandt have with two hundred cups?",
+    "choices": [
+     "He has no space for them.",
+     "They would break in the post.",
+     "His customers prefer glass."
+    ],
+    "answer": "He has no space for them.",
+    "why": "متجره صغير لا يتسع لها."
+   },
+   {
+    "q": "What does Leila get in return for the final price?",
+    "choices": [
+     "payment before each delivery",
+     "a place in his catalogue",
+     "a longer contract"
+    ],
+    "answer": "payment before each delivery",
+    "why": "قبلت ستة ونصف بشرط الدفع مقدمًا."
+   },
+   {
+    "q": "Why does she repeat everything at the end?",
+    "choices": [
+     "to make sure both understand the deal",
+     "to ask for more money",
+     "to end the call politely"
+    ],
+    "answer": "to make sure both understand the deal",
+    "why": "تلخيص الاتفاق ثم كتابته يمنعان سوء الفهم."
+   }
+  ],
+  "words": [
+   {
+    "en": "factory",
+    "ar": "مصنع"
+   },
+   {
+    "en": "catalogue",
+    "ar": "دليل المنتجات"
+   },
+   {
+    "en": "by hand",
+    "ar": "يدويًا"
+   },
+   {
+    "en": "deliver",
+    "ar": "يوصل"
+   },
+   {
+    "en": "delivery",
+    "ar": "توصيل"
+   },
+   {
+    "en": "bargain",
+    "ar": "صفقة"
+   },
+   {
+    "en": "holidays",
+    "ar": "العطلة"
+   },
+   {
+    "en": "deliveries",
+    "ar": "دفعات توصيل"
+   }
+  ],
+  "goalAr": "تتفاوض على سعر: تعرف حدّك، وتطلب مقابلًا لكل تنازل، وتلخص الاتفاق.",
+  "phrases": [
+   {
+    "en": "What price did you have in mind?",
+    "ar": "ما السعر الذي كنت تفكر فيه؟"
+   },
+   {
+    "en": "At five I'd lose money.",
+    "ar": "بخمسة سأخسر."
+   },
+   {
+    "en": "How many would you take?",
+    "ar": "كم ستأخذ؟"
+   },
+   {
+    "en": "I could come down to",
+    "ar": "يمكنني النزول إلى"
+   },
+   {
+    "en": "That changes things.",
+    "ar": "هذا يغيّر الأمر."
+   },
+   {
+    "en": "in advance",
+    "ar": "مقدمًا"
+   },
+   {
+    "en": "Let me sum up",
+    "ar": "دعني ألخص"
+   },
+   {
+    "en": "I'll put it all in writing",
+    "ar": "سأكتب كل ذلك"
+   }
+  ],
+  "roleplay": "You make something by hand and a shop owner wants a lower price; the tutor is the shop owner."
+ },
+ "log": []
+}

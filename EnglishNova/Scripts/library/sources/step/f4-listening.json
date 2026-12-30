@@ -1,0 +1,448 @@
+{
+ "doc": {
+  "parts": [
+   {
+    "title": "Buying Concert Tickets",
+    "lines": [
+     {
+      "speaker": "Seller",
+      "voice": "us-male",
+      "text": "City Hall box office.",
+      "ar": "شباك تذاكر قاعة المدينة."
+     },
+     {
+      "speaker": "Nadia",
+      "voice": "young-female",
+      "text": "Hello. Are there any seats left for the piano concert on the twelfth?",
+      "ar": "مرحبًا. هل بقيت مقاعد لحفل البيانو في الثاني عشر؟"
+     },
+     {
+      "speaker": "Seller",
+      "voice": "us-male",
+      "text": "Only in the front row and right at the back.",
+      "ar": "في الصف الأول وفي آخر القاعة فقط."
+     },
+     {
+      "speaker": "Nadia",
+      "voice": "young-female",
+      "text": "Is the sound good at the back?",
+      "ar": "هل الصوت جيد في الخلف؟"
+     },
+     {
+      "speaker": "Seller",
+      "voice": "us-male",
+      "text": "Honestly, it's better than in the front. The front costs double because people like to see the pianist's hands.",
+      "ar": "بصراحة هو أفضل من الأمام. الأمام بضعف السعر لأن الناس يحبون رؤية يدي العازف."
+     },
+     {
+      "speaker": "Nadia",
+      "voice": "young-female",
+      "text": "I come for the music, not the hands. Two at the back, please.",
+      "ar": "أنا آتي للموسيقى لا لليدين. مقعدان في الخلف من فضلك."
+     },
+     {
+      "speaker": "Seller",
+      "voice": "us-male",
+      "text": "That's thirty pounds altogether. The doors open at seven, and nobody is let in after half past.",
+      "ar": "المجموع ثلاثون جنيهًا. تُفتح الأبواب في السابعة، ولا يُسمح لأحد بالدخول بعد السابعة والنصف."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why are the front seats more expensive?",
+      "choices": [
+       "People can watch the player.",
+       "The seats are more comfortable.",
+       "The music sounds much better.",
+       "They include a free drink."
+      ],
+      "answer": "People can watch the player.",
+      "why": "يحب الناس رؤية يدي العازف."
+     },
+     {
+      "q": "What does the seller say about the back?",
+      "choices": [
+       "The sound is better there.",
+       "It is already full.",
+       "It is only for students.",
+       "It is very cold."
+      ],
+      "answer": "The sound is better there.",
+      "why": "قال إن الصوت في الخلف أفضل من الأمام."
+     },
+     {
+      "q": "How much does one ticket at the back cost?",
+      "choices": [
+       "fifteen pounds",
+       "thirty pounds",
+       "twelve pounds",
+       "sixty pounds"
+      ],
+      "answer": "fifteen pounds",
+      "why": "تذكرتان بثلاثين جنيهًا."
+     },
+     {
+      "q": "What happens at half past seven?",
+      "choices": [
+       "The doors are closed.",
+       "The concert ends.",
+       "The tickets become cheaper.",
+       "The box office opens."
+      ],
+      "answer": "The doors are closed.",
+      "why": "لا يُسمح لأحد بالدخول بعد السابعة والنصف."
+     }
+    ]
+   },
+   {
+    "title": "A Supermarket Announcement",
+    "lines": [
+     {
+      "speaker": "Voice",
+      "voice": "us-female",
+      "text": "Good evening, shoppers. The bakery section has just reduced all of today's bread by half.",
+      "ar": "مساء الخير أعزاءنا المتسوقين. خفّض قسم المخبز للتو كل خبز اليوم إلى النصف."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "us-female",
+      "text": "Please note that checkouts one to four are for customers with ten items or fewer.",
+      "ar": "يرجى الانتباه إلى أن الصناديق من واحد إلى أربعة لمن معهم عشر قطع أو أقل."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "us-female",
+      "text": "If you need help reaching or finding a product, press the bell at the end of any aisle, and a member of staff will come to you.",
+      "ar": "إن احتجتم إلى مساعدة في الوصول إلى منتج أو إيجاده فاضغطوا الجرس في نهاية أي ممر، وسيأتي إليكم أحد الموظفين."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "us-female",
+      "text": "A small boy called Adam is waiting at the information desk. He says his mother is lost.",
+      "ar": "هناك طفل صغير اسمه آدم ينتظر عند مكتب الاستعلامات. يقول إن أمه ضائعة."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "us-female",
+      "text": "The store will close at nine. Thank you for shopping with us.",
+      "ar": "سيغلق المتجر في التاسعة. شكرًا لتسوقكم معنا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is now half price?",
+      "choices": [
+       "bread baked today",
+       "everything in the store",
+       "ten different items",
+       "fresh fruit"
+      ],
+      "answer": "bread baked today",
+      "why": "خبز اليوم كله بنصف السعر."
+     },
+     {
+      "q": "Who should use checkout two?",
+      "choices": [
+       "customers buying only a few things",
+       "customers who need assistance",
+       "customers with small children",
+       "customers who pay in cash"
+      ],
+      "answer": "customers buying only a few things",
+      "why": "الصناديق من واحد إلى أربعة لعشر قطع أو أقل."
+     },
+     {
+      "q": "How can a shopper get help?",
+      "choices": [
+       "by pressing a bell",
+       "by calling a number",
+       "by going to the bakery",
+       "by waiting at checkout one"
+      ],
+      "answer": "by pressing a bell",
+      "why": "الجرس في نهاية كل ممر."
+     },
+     {
+      "q": "What has really happened to Adam?",
+      "choices": [
+       "He has lost his mother.",
+       "He is looking for a job.",
+       "He has broken something.",
+       "He is paying for his bread."
+      ],
+      "answer": "He has lost his mother.",
+      "why": "هو الضائع، لكنه يقول إن أمه هي الضائعة."
+     }
+    ]
+   },
+   {
+    "title": "The New Neighbor's Drums",
+    "lines": [
+     {
+      "speaker": "Frank",
+      "voice": "uk-male",
+      "text": "Layla, have you met the boy who moved in upstairs?",
+      "ar": "ليلى، هل تعرفت إلى الفتى الذي سكن في الأعلى؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "us-female",
+      "text": "I've heard him. We all have. He plays the drums.",
+      "ar": "لقد سمعته. سمعناه جميعًا. إنه يعزف على الطبول."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "uk-male",
+      "text": "At eleven last night! I almost went up in my pajamas.",
+      "ar": "في الحادية عشرة ليلة أمس! كدت أصعد إليه بملابس النوم."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "us-female",
+      "text": "I did go up, this morning, with a cake.",
+      "ar": "أنا صعدت هذا الصباح ومعي كعكة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "uk-male",
+      "text": "You rewarded him?",
+      "ar": "كافأتِه؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "us-female",
+      "text": "I introduced myself. He had no idea the floor was so thin; his last house was in the country.",
+      "ar": "عرّفته بنفسي. لم يكن يعلم أن الأرضية رقيقة إلى هذا الحد، فقد كان بيته السابق في الريف."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "uk-male",
+      "text": "So what now?",
+      "ar": "وماذا الآن؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "us-female",
+      "text": "He'll stop at eight, and he's giving my son free lessons on Saturdays. At his school, not here!",
+      "ar": "سيتوقف في الثامنة، وسيعطي ابني دروسًا مجانية أيام السبت. في مدرسته لا هنا!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is Frank unhappy about?",
+      "choices": [
+       "noise late at night",
+       "a cake he did not get",
+       "a thin blanket",
+       "the price of lessons"
+      ],
+      "answer": "noise late at night",
+      "why": "عزف الجار على الطبول في الحادية عشرة ليلًا."
+     },
+     {
+      "q": "What did Layla do?",
+      "choices": [
+       "She visited the new neighbor.",
+       "She wrote him an angry letter.",
+       "She called the police at once.",
+       "She moved to the country."
+      ],
+      "answer": "She visited the new neighbor.",
+      "why": "صعدت إليه صباحًا ومعها كعكة."
+     },
+     {
+      "q": "Why had the boy played so late?",
+      "choices": [
+       "He didn't know others could hear.",
+       "He wanted to annoy them.",
+       "He had a concert that night.",
+       "He couldn't sleep in the new flat."
+      ],
+      "answer": "He didn't know others could hear.",
+      "why": "كان بيته السابق في الريف ولم يعلم أن الأرضية رقيقة."
+     },
+     {
+      "q": "What shows that Layla's way worked?",
+      "choices": [
+       "The boy agreed to stop at eight.",
+       "Frank decided to learn the drums.",
+       "The boy went back to his old house.",
+       "The floor was repaired."
+      ],
+      "answer": "The boy agreed to stop at eight.",
+      "why": "اتفقا على موعد وكسبت دروسًا لابنها."
+     }
+    ]
+   },
+   {
+    "title": "A Message about a Job",
+    "lines": [
+     {
+      "speaker": "Manager",
+      "voice": "uk-female",
+      "text": "Hello, Mr. Aziz. This is Helen Park from the translation office.",
+      "ar": "مرحبًا يا سيد عزيز. معك هيلين بارك من مكتب الترجمة."
+     },
+     {
+      "speaker": "Manager",
+      "voice": "uk-female",
+      "text": "We enjoyed meeting you last week, and we would like to offer you the part-time position.",
+      "ar": "سعدنا بلقائك الأسبوع الماضي، ونود أن نعرض عليك الوظيفة بدوام جزئي."
+     },
+     {
+      "speaker": "Manager",
+      "voice": "uk-female",
+      "text": "I know you applied for full-time work, so let me explain.",
+      "ar": "أعلم أنك تقدمت لعمل بدوام كامل، فدعني أوضح."
+     },
+     {
+      "speaker": "Manager",
+      "voice": "uk-female",
+      "text": "The full-time job will be free in September, when a colleague retires, and it would be yours if you are happy with us.",
+      "ar": "ستشغر الوظيفة الكاملة في سبتمبر حين يتقاعد زميل، وستكون لك إن كنت مرتاحًا معنا."
+     },
+     {
+      "speaker": "Manager",
+      "voice": "uk-female",
+      "text": "Please call me before Friday, because I have to print the contracts that afternoon.",
+      "ar": "اتصل بي قبل الجمعة من فضلك، لأن عليّ طباعة العقود بعد ظهر ذلك اليوم."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is Helen Park calling?",
+      "choices": [
+       "to offer Mr. Aziz work",
+       "to arrange a first interview",
+       "to say the job has gone",
+       "to ask for a translation"
+      ],
+      "answer": "to offer Mr. Aziz work",
+      "why": "تعرض عليه وظيفة بدوام جزئي."
+     },
+     {
+      "q": "How is the offer different from what he wanted?",
+      "choices": [
+       "It has fewer hours.",
+       "It is in another city.",
+       "It begins next year.",
+       "It is a different kind of work."
+      ],
+      "answer": "It has fewer hours.",
+      "why": "تقدّم لدوام كامل والعرض جزئي."
+     },
+     {
+      "q": "What will happen in September?",
+      "choices": [
+       "Someone will stop working there.",
+       "The office will move.",
+       "The contracts will be printed.",
+       "Mr. Aziz will retire."
+      ],
+      "answer": "Someone will stop working there.",
+      "why": "يتقاعد زميل فتشغر الوظيفة الكاملة."
+     },
+     {
+      "q": "What should Mr. Aziz do?",
+      "choices": [
+       "reply before Friday",
+       "print a contract",
+       "visit the office on Friday",
+       "wait until September"
+      ],
+      "answer": "reply before Friday",
+      "why": "طلبت أن يتصل بها قبل الجمعة."
+     }
+    ]
+   },
+   {
+    "title": "A Short Talk on Losing Things",
+    "lines": [
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "My grandmother never lost her keys, and she was blind for the last thirty years of her life.",
+      "ar": "لم تفقد جدتي مفاتيحها قط، وكانت كفيفة في الثلاثين سنة الأخيرة من حياتها."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "I lose mine twice a week, and my eyes are perfect.",
+      "ar": "وأنا أفقد مفاتيحي مرتين في الأسبوع وعيناي سليمتان."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "Her rule was that every object had one home, and it went home the moment she finished with it.",
+      "ar": "كانت قاعدتها أن لكل شيء بيتًا واحدًا، يعود إليه لحظة أن تنتهي منه."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "I, on the other hand, trust my eyes. I put things \"somewhere\", because I believe I'll see them later.",
+      "ar": "أما أنا فأثق بعينيّ. أضع الأشياء «في مكان ما» لأنني أظن أني سأراها لاحقًا."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "So last month I tried her method. I put one hook by the door.",
+      "ar": "لذلك جربت طريقتها الشهر الماضي. وضعت خطافًا واحدًا بجانب الباب."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "I haven't lost the keys since. I have, however, lost my telephone. It needs a hook of its own.",
+      "ar": "لم أفقد المفاتيح منذ ذلك الحين، لكني فقدت هاتفي. إنه يحتاج إلى خطاف خاص به."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the grandmother's method?",
+      "choices": [
+       "She always returned things to one place.",
+       "She tied her keys to her coat.",
+       "She asked her family to find things.",
+       "She owned very few objects."
+      ],
+      "answer": "She always returned things to one place.",
+      "why": "لكل شيء بيت واحد يعود إليه فورًا."
+     },
+     {
+      "q": "According to the speaker, why does he lose things?",
+      "choices": [
+       "He relies on finding them by sight.",
+       "He has too many keys.",
+       "His memory is getting worse.",
+       "His house is very dark."
+      ],
+      "answer": "He relies on finding them by sight.",
+      "why": "يضع الأشياء في أي مكان لأنه يثق بعينيه."
+     },
+     {
+      "q": "What did he do last month?",
+      "choices": [
+       "He put a hook near the door.",
+       "He bought a new telephone.",
+       "He moved to his grandmother's house.",
+       "He counted his keys every day."
+      ],
+      "answer": "He put a hook near the door.",
+      "why": "وضع خطافًا واحدًا بجانب الباب."
+     },
+     {
+      "q": "What does the ending show?",
+      "choices": [
+       "The method works only for things that have a place.",
+       "The method is useless for modern people.",
+       "The hook has already broken.",
+       "He has stopped using his telephone."
+      ],
+      "answer": "The method works only for things that have a place.",
+      "why": "نجحت الطريقة مع المفاتيح، والهاتف ما زال بلا مكان."
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

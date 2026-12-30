@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "What a Library Lends",
+  "passage": "Ask someone what a library is for, and the answer will almost certainly be books. Yet in a growing number of towns the most popular item on the shelf is not a novel but an electric drill. The reasoning behind this is hard to dispute. A drill is expensive, takes up space, and in most homes is used for only a few minutes in its entire life. It makes little sense for every family in a street to own one.\nCollections of this kind are often called \"libraries of things\". Some are run by volunteers in an old shop; others are part of a public library. Members borrow a tent for a weekend, a sewing machine for a month, or a set of large cooking pots for a wedding. Before an item goes back on the shelf, someone checks that it is clean and safe.\nThe system has its difficulties. Borrowed objects come back broken more often than borrowed books do, and repairing them takes skill as well as money. Demand is uneven too: everybody wants the carpet cleaner in spring, and nobody wants it in the summer. Organizers must also think about insurance, since a ladder can cause more harm than a dictionary.\nThose who support the idea point to benefits that do not appear in the accounts. In one town, a retired carpenter who came to return a saw stayed to show a young couple how to use it. He now teaches a class there every Saturday. The object was borrowed, but the knowledge was given away.\nIt would be a mistake to see this as a break with tradition. Libraries were created because books were once too costly for ordinary people to buy, and sharing them was the only practical solution. Lending a drill follows exactly the same logic. What has changed is not the purpose of the library, only the shape of what is on the shelf.",
+  "quiz": [
+   {
+    "q": "What is the writer's main argument?",
+    "choices": [
+     "Lending objects continues the original purpose of libraries.",
+     "Libraries should stop lending books.",
+     "Everyone should learn to use tools.",
+     "Volunteers manage libraries much better than governments do."
+    ],
+    "answer": "Lending objects continues the original purpose of libraries.",
+    "why": "يختم الكاتب بأن المنطق واحد وأن الغاية لم تتغير."
+   },
+   {
+    "q": "Why is a drill given as an example?",
+    "choices": [
+     "It is costly but rarely used.",
+     "It is easy to repair.",
+     "It is dangerous in the home.",
+     "It is popular with families."
+    ],
+    "answer": "It is costly but rarely used.",
+    "why": "غالٍ ويشغل مكانًا ولا يُستعمل إلا دقائق."
+   },
+   {
+    "q": "The word \"dispute\" in the first paragraph is closest in meaning to",
+    "choices": [
+     "argue against",
+     "describe",
+     "remember",
+     "pay for"
+    ],
+    "answer": "argue against",
+    "why": "أي يصعب الاعتراض على هذا المنطق."
+   },
+   {
+    "q": "What happens before an item is lent again?",
+    "choices": [
+     "It is inspected.",
+     "It is sold.",
+     "It is painted.",
+     "It is insured for a month."
+    ],
+    "answer": "It is inspected.",
+    "why": "يتحقق شخص من أنه نظيف وآمن."
+   },
+   {
+    "q": "What does the carpet cleaner illustrate?",
+    "choices": [
+     "Demand changes with the seasons.",
+     "Cleaning machines often break.",
+     "Members forget to return things.",
+     "Some objects are far too heavy for people to borrow."
+    ],
+    "answer": "Demand changes with the seasons.",
+    "why": "يطلبه الجميع في الربيع ولا يطلبه أحد في الصيف."
+   },
+   {
+    "q": "Why does the writer compare a ladder with a dictionary?",
+    "choices": [
+     "to show why insurance matters",
+     "to show that books are heavier",
+     "to explain how items are arranged",
+     "to suggest that ladders are cheaper than books"
+    ],
+    "answer": "to show why insurance matters",
+    "why": "السلم قد يسبب أذى أكبر، لذلك يلزم التأمين."
+   },
+   {
+    "q": "What does \"The object was borrowed, but the knowledge was given away\" mean?",
+    "choices": [
+     "People gained something they did not have to return.",
+     "The carpenter lost his saw.",
+     "The carpenter's class was too expensive for young people.",
+     "The young couple kept the tool."
+    ],
+    "answer": "People gained something they did not have to return.",
+    "why": "أعيد المنشار، أما ما تعلمه الزوجان فبقي لهما."
+   },
+   {
+    "q": "What does \"them\" refer to in \"sharing them was the only practical solution\"?",
+    "choices": [
+     "books",
+     "libraries",
+     "ordinary people",
+     "costs"
+    ],
+    "answer": "books",
+    "why": "الحديث عن الكتب التي كانت غالية على الناس."
+   },
+   {
+    "q": "Which benefit would \"not appear in the accounts\"?",
+    "choices": [
+     "people learning from one another",
+     "money saved on repairs",
+     "the price of membership",
+     "the number of tents"
+    ],
+    "answer": "people learning from one another",
+    "why": "فوائد لا تُقاس بالمال، مثل نقل الخبرة."
+   },
+   {
+    "q": "How does the writer feel about libraries of things?",
+    "choices": [
+     "generally positive but aware of problems",
+     "strongly opposed",
+     "completely uninterested",
+     "worried that they will soon replace ordinary shops"
+    ],
+    "answer": "generally positive but aware of problems",
+    "why": "يعرض الصعوبات بوضوح لكنه يدافع عن الفكرة."
+   }
+  ]
+ },
+ "log": []
+}

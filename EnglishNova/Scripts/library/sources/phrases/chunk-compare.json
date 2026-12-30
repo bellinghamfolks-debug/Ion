@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Comparing and Choosing",
+  "titleAr": "المقارنة والاختيار",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "better than",
+    "ar": "أفضل من",
+    "level": "A1",
+    "ex": "Your accent is better than mine.",
+    "exAr": "لهجتك أفضل من لهجتي.",
+    "noteAr": "لا نقول more better."
+   },
+   {
+    "en": "the same as",
+    "ar": "نفس، مثل",
+    "level": "A2",
+    "ex": "My phone is the same as yours.",
+    "exAr": "هاتفي مثل هاتفك.",
+    "noteAr": "as لا like بعد the same."
+   },
+   {
+    "en": "not as easy as",
+    "ar": "ليس سهلًا بقدر",
+    "level": "A2",
+    "ex": "Driving here is not as easy as it sounds.",
+    "exAr": "القيادة هنا ليست سهلة كما تبدو.",
+    "noteAr": "ألطف من harder than."
+   },
+   {
+    "en": "twice as much as",
+    "ar": "ضعف",
+    "level": "B1",
+    "ex": "This one costs twice as much as the other.",
+    "exAr": "يكلف هذا ضعف ما يكلفه الآخر.",
+    "noteAr": "مع المعدود twice as many."
+   },
+   {
+    "en": "by far the best",
+    "ar": "الأفضل بفارق كبير",
+    "level": "B1",
+    "ex": "This is by far the best bread in town.",
+    "exAr": "هذا أفضل خبز في المدينة بفارق كبير.",
+    "noteAr": "قبل the لا بعدها."
+   },
+   {
+    "en": "the sooner, the better",
+    "ar": "كلما أسرعنا كان أفضل",
+    "level": "B1",
+    "ex": "When should I come? The sooner, the better.",
+    "exAr": "متى آتي؟ كلما أسرعت كان أفضل.",
+    "noteAr": "the هنا تتكرر مرتين."
+   },
+   {
+    "en": "more and more",
+    "ar": "أكثر فأكثر",
+    "level": "B1",
+    "ex": "More and more people work at night.",
+    "exAr": "يزداد عدد من يعملون ليلًا.",
+    "noteAr": "لتغير مستمر."
+   },
+   {
+    "en": "compared to",
+    "ar": "مقارنة بـ",
+    "level": "B1",
+    "ex": "Rent is low here compared to the capital.",
+    "exAr": "الإيجار هنا منخفض مقارنة بالعاصمة.",
+    "noteAr": "في الكتابة compared with أيضًا."
+   },
+   {
+    "en": "There's no difference.",
+    "ar": "لا فرق.",
+    "level": "A2",
+    "ex": "There's no difference in taste, only in price.",
+    "exAr": "لا فرق في الطعم، بل في السعر فقط.",
+    "noteAr": "difference in للجانب، وbetween للشيئين."
+   },
+   {
+    "en": "Which one do you prefer?",
+    "ar": "أيهما تفضّل؟",
+    "level": "A2",
+    "ex": "The blue or the green? Which one do you prefer?",
+    "exAr": "الأزرق أم الأخضر؟ أيهما تفضّل؟",
+    "noteAr": "which حين تكون الخيارات محدودة."
+   },
+   {
+    "en": "I prefer tea to coffee.",
+    "ar": "أفضّل الشاي على القهوة.",
+    "level": "B1",
+    "ex": "Thanks, but I prefer tea to coffee.",
+    "exAr": "شكرًا، لكني أفضّل الشاي على القهوة.",
+    "noteAr": "prefer A to B، لا than."
+   },
+   {
+    "en": "What they have in common is",
+    "ar": "ما يجمعهما هو",
+    "level": "B2",
+    "ex": "What they have in common is patience.",
+    "exAr": "ما يجمعهما هو الصبر.",
+    "noteAr": "have in common أي بينهما شيء مشترك."
+   },
+   {
+    "en": "instead of",
+    "ar": "بدلًا من",
+    "level": "A2",
+    "ex": "Take the stairs instead of the lift.",
+    "exAr": "اصعد الدرج بدلًا من المصعد.",
+    "noteAr": "بعد of اسم أو فعل مع ing."
+   },
+   {
+    "en": "neither of them",
+    "ar": "ولا واحد منهما",
+    "level": "B1",
+    "ex": "I called both, but neither of them answered.",
+    "exAr": "اتصلت بالاثنين، ولم يرد أي منهما.",
+    "noteAr": "معناها نفي، فالفعل بعدها مثبت."
+   },
+   {
+    "en": "one of the most",
+    "ar": "من أكثر",
+    "level": "B1",
+    "ex": "It's one of the most useful words in English.",
+    "exAr": "إنها من أكثر الكلمات فائدة في الإنجليزية.",
+    "noteAr": "الاسم بعدها جمع دائمًا."
+   },
+   {
+    "en": "the other way around",
+    "ar": "العكس",
+    "level": "B2",
+    "ex": "I don't work for him. It's the other way around.",
+    "exAr": "لا أعمل لديه، بل العكس.",
+    "noteAr": "لتصحيح ترتيب مقلوب."
+   },
+   {
+    "en": "at least",
+    "ar": "على الأقل",
+    "level": "A2",
+    "ex": "The room is small, but at least it's quiet.",
+    "exAr": "الغرفة صغيرة، لكنها هادئة على الأقل.",
+    "noteAr": "لذكر جانب حسن."
+   },
+   {
+    "en": "It makes no difference to me.",
+    "ar": "لا يهمني أيهما.",
+    "level": "B1",
+    "ex": "Morning or evening, it makes no difference to me.",
+    "exAr": "صباحًا أو مساءً، لا فرق عندي.",
+    "noteAr": "to me لا for me."
+   },
+   {
+    "en": "a lot cheaper than",
+    "ar": "أرخص بكثير من",
+    "level": "A2",
+    "ex": "The market is a lot cheaper than the mall.",
+    "exAr": "السوق أرخص بكثير من المركز التجاري.",
+    "noteAr": "very لا تأتي قبل cheaper؛ استعمل a lot أو much."
+   },
+   {
+    "en": "If I had to choose,",
+    "ar": "لو كان عليّ الاختيار،",
+    "level": "B1",
+    "ex": "If I had to choose, I'd live by the sea.",
+    "exAr": "لو كان عليّ الاختيار لعشت قرب البحر.",
+    "noteAr": "يأتي بعدها would."
+   }
+  ]
+ },
+ "log": []
+}

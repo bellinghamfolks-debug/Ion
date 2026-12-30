@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Starting and Ending a Conversation",
+  "titleAr": "بدء الحديث وإنهاؤه",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "How's it going?",
+    "ar": "كيف الحال؟",
+    "level": "A1",
+    "ex": "Hi, Mona! How's it going?",
+    "exAr": "مرحبًا يا منى! كيف الحال؟",
+    "noteAr": "تحية سريعة؛ يكفي الرد: Good, thanks. You?"
+   },
+   {
+    "en": "Nice to meet you.",
+    "ar": "سررت بلقائك.",
+    "level": "A1",
+    "ex": "I'm Yousef. Nice to meet you.",
+    "exAr": "أنا يوسف. سررت بلقائك.",
+    "noteAr": "للمرة الأولى فقط؛ بعدها نقول Nice to see you."
+   },
+   {
+    "en": "Long time no see!",
+    "ar": "لم نلتقِ منذ زمن!",
+    "level": "A2",
+    "ex": "Long time no see! Where have you been?",
+    "exAr": "لم نلتقِ منذ زمن! أين كنت؟",
+    "noteAr": "لصديق أو معارف، لا لشخص غريب."
+   },
+   {
+    "en": "What have you been up to?",
+    "ar": "ماذا كنت تفعل في الفترة الأخيرة؟",
+    "level": "B1",
+    "ex": "So, what have you been up to since the summer?",
+    "exAr": "ماذا كنت تفعل منذ الصيف؟",
+    "noteAr": "الرد المعتاد: Not much أو جملة عن آخر أخبارك."
+   },
+   {
+    "en": "Do you mind if I sit here?",
+    "ar": "هل تمانع أن أجلس هنا؟",
+    "level": "A2",
+    "ex": "Excuse me, do you mind if I sit here?",
+    "exAr": "عفوًا، هل تمانع أن أجلس هنا؟",
+    "noteAr": "الموافقة تكون بالنفي: No, not at all."
+   },
+   {
+    "en": "I couldn't help hearing",
+    "ar": "سمعت دون قصد",
+    "level": "B2",
+    "ex": "Sorry, I couldn't help hearing that you're from Oman.",
+    "exAr": "عذرًا، سمعت دون قصد أنك من عُمان.",
+    "noteAr": "بداية لطيفة مع غريب في مكان عام."
+   },
+   {
+    "en": "By the way,",
+    "ar": "بالمناسبة،",
+    "level": "A2",
+    "ex": "By the way, your sister called this morning.",
+    "exAr": "بالمناسبة، اتصلت أختك هذا الصباح.",
+    "noteAr": "لإضافة موضوع جديد تذكرته."
+   },
+   {
+    "en": "That reminds me,",
+    "ar": "هذا يذكّرني،",
+    "level": "B1",
+    "ex": "That reminds me, I still have your book.",
+    "exAr": "هذا يذكّرني بأن كتابك ما زال عندي.",
+    "noteAr": "تنقلك من موضوع إلى آخر بسلاسة."
+   },
+   {
+    "en": "Anyway, I should get going.",
+    "ar": "على كل حال، عليّ أن أذهب.",
+    "level": "B1",
+    "ex": "Anyway, I should get going. My bus is at four.",
+    "exAr": "على كل حال، عليّ أن أذهب. حافلتي في الرابعة.",
+    "noteAr": "أشهر طريقة لإنهاء الحديث بلا إحراج."
+   },
+   {
+    "en": "It was great talking to you.",
+    "ar": "سررت بالحديث معك.",
+    "level": "A2",
+    "ex": "It was great talking to you. Let's do this again.",
+    "exAr": "سررت بالحديث معك. لنكررها.",
+    "noteAr": "تُقال في النهاية لا في البداية."
+   },
+   {
+    "en": "Say hi to your family for me.",
+    "ar": "سلّم لي على عائلتك.",
+    "level": "A2",
+    "ex": "Have a safe trip, and say hi to your family for me.",
+    "exAr": "رحلة آمنة، وسلّم لي على عائلتك.",
+    "noteAr": "الأكثر رسمية: Give my regards to."
+   },
+   {
+    "en": "Keep in touch.",
+    "ar": "لنبقَ على تواصل.",
+    "level": "A2",
+    "ex": "Good luck in Canada. Keep in touch!",
+    "exAr": "بالتوفيق في كندا. لنبقَ على تواصل!",
+    "noteAr": "عند فراق يطول."
+   },
+   {
+    "en": "Take care.",
+    "ar": "اعتنِ بنفسك.",
+    "level": "A1",
+    "ex": "Bye, Sara. Take care!",
+    "exAr": "مع السلامة يا سارة. اعتني بنفسك!",
+    "noteAr": "وداع دافئ وقصير."
+   },
+   {
+    "en": "I'll let you go.",
+    "ar": "لن أطيل عليك.",
+    "level": "B1",
+    "ex": "You sound busy, so I'll let you go.",
+    "exAr": "يبدو أنك مشغول، لن أطيل عليك.",
+    "noteAr": "على الهاتف خصوصًا، وتبدو مراعاة للطرف الآخر."
+   },
+   {
+    "en": "Have we met before?",
+    "ar": "هل التقينا من قبل؟",
+    "level": "A2",
+    "ex": "Your voice is familiar. Have we met before?",
+    "exAr": "صوتك مألوف. هل التقينا من قبل؟",
+    "noteAr": "مناسبة لمن يعرف الناس بأصواتهم."
+   },
+   {
+    "en": "Sorry, I didn't catch your name.",
+    "ar": "عذرًا، لم أسمع اسمك جيدًا.",
+    "level": "A2",
+    "ex": "Sorry, I didn't catch your name. Was it Dana?",
+    "exAr": "عذرًا، لم أسمع اسمك جيدًا. هل هو دانا؟",
+    "noteAr": "ألطف من What's your name مرة ثانية."
+   },
+   {
+    "en": "What do you do?",
+    "ar": "ما عملك؟",
+    "level": "A1",
+    "ex": "So, what do you do? I'm a nurse.",
+    "exAr": "ما عملك؟ أنا ممرضة.",
+    "noteAr": "عن المهنة، لا عما تفعله الآن."
+   },
+   {
+    "en": "Where were we?",
+    "ar": "أين توقفنا؟",
+    "level": "B1",
+    "ex": "Sorry about that call. Where were we?",
+    "exAr": "آسف على تلك المكالمة. أين توقفنا؟",
+    "noteAr": "للعودة إلى الموضوع بعد مقاطعة."
+   },
+   {
+    "en": "Talk to you soon.",
+    "ar": "نتحدث قريبًا.",
+    "level": "A1",
+    "ex": "I have to go now. Talk to you soon.",
+    "exAr": "عليّ أن أذهب الآن. نتحدث قريبًا.",
+    "noteAr": "للهاتف والرسائل."
+   },
+   {
+    "en": "Can I join you?",
+    "ar": "هل أنضم إليكم؟",
+    "level": "A2",
+    "ex": "Are you going for a walk? Can I join you?",
+    "exAr": "هل ستتمشون؟ هل أنضم إليكم؟",
+    "noteAr": "لا نضع with بعد join."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Making Plans",
+  "titleAr": "ترتيب المواعيد",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "Are you free on",
+    "ar": "هل أنت متفرغ يوم",
+    "level": "A1",
+    "ex": "Are you free on Thursday evening?",
+    "exAr": "هل أنت متفرغ مساء الخميس؟",
+    "noteAr": "on مع الأيام، وat مع الساعة."
+   },
+   {
+    "en": "How about",
+    "ar": "ما رأيك في",
+    "level": "A2",
+    "ex": "How about meeting at the library?",
+    "exAr": "ما رأيك أن نلتقي في المكتبة؟",
+    "noteAr": "بعدها اسم أو فعل مع ing."
+   },
+   {
+    "en": "Let's",
+    "ar": "هيا بنا",
+    "level": "A1",
+    "ex": "Let's take the stairs.",
+    "exAr": "هيا نصعد الدرج.",
+    "noteAr": "بعدها الفعل مباشرة بلا to."
+   },
+   {
+    "en": "What time suits you?",
+    "ar": "أي وقت يناسبك؟",
+    "level": "A2",
+    "ex": "I can come any day. What time suits you?",
+    "exAr": "يمكنني القدوم في أي يوم. أي وقت يناسبك؟",
+    "noteAr": "الأمريكيون يقولون What time works for you?"
+   },
+   {
+    "en": "That works for me.",
+    "ar": "هذا يناسبني.",
+    "level": "A2",
+    "ex": "Half past six? That works for me.",
+    "exAr": "السادسة والنصف؟ هذا يناسبني.",
+    "noteAr": "موافقة سريعة على موعد."
+   },
+   {
+    "en": "I can't make it.",
+    "ar": "لن أستطيع الحضور.",
+    "level": "A2",
+    "ex": "I'm sorry, I can't make it on Sunday.",
+    "exAr": "آسف، لن أستطيع الحضور يوم الأحد.",
+    "noteAr": "make it هنا بمعنى يحضر، لا يصنع."
+   },
+   {
+    "en": "Can we put it off until",
+    "ar": "هل نؤجله إلى",
+    "level": "B1",
+    "ex": "Can we put it off until next week?",
+    "exAr": "هل نؤجله إلى الأسبوع القادم؟",
+    "noteAr": "بعدها الموعد الجديد."
+   },
+   {
+    "en": "I'm planning to",
+    "ar": "أخطط لأن",
+    "level": "A2",
+    "ex": "I'm planning to visit my aunt in Tunis.",
+    "exAr": "أخطط لزيارة خالتي في تونس.",
+    "noteAr": "بعد plan يأتي to مع الفعل."
+   },
+   {
+    "en": "I'm thinking of",
+    "ar": "أفكر في أن",
+    "level": "A2",
+    "ex": "I'm thinking of changing my phone.",
+    "exAr": "أفكر في تغيير هاتفي.",
+    "noteAr": "لم تقرر بعد؛ بعدها فعل مع ing."
+   },
+   {
+    "en": "Something came up.",
+    "ar": "طرأ لي أمر.",
+    "level": "B1",
+    "ex": "Something came up, so I'll be an hour late.",
+    "exAr": "طرأ لي أمر، لذا سأتأخر ساعة.",
+    "noteAr": "اعتذار لا يلزمك بشرح التفاصيل."
+   },
+   {
+    "en": "I'll get back to you.",
+    "ar": "سأرد عليك لاحقًا.",
+    "level": "B1",
+    "ex": "I'll check with my wife and get back to you.",
+    "exAr": "سأسأل زوجتي ثم أرد عليك.",
+    "noteAr": "وعد بالرد، فأوفِ به."
+   },
+   {
+    "en": "Let me check my calendar.",
+    "ar": "دعني أراجع مواعيدي.",
+    "level": "A2",
+    "ex": "Let me check my calendar. Yes, Monday is fine.",
+    "exAr": "دعني أراجع مواعيدي. نعم، الاثنين مناسب.",
+    "noteAr": "تمنحك وقتًا قبل الالتزام."
+   },
+   {
+    "en": "Shall we say",
+    "ar": "لنقل",
+    "level": "B1",
+    "ex": "Shall we say eight o'clock at the gate?",
+    "exAr": "لنقل الثامنة عند البوابة؟",
+    "noteAr": "لاقتراح موعد محدد."
+   },
+   {
+    "en": "I'm looking forward to it.",
+    "ar": "أتطلع إلى ذلك.",
+    "level": "B1",
+    "ex": "Dinner on Friday? I'm looking forward to it.",
+    "exAr": "عشاء يوم الجمعة؟ أتطلع إلى ذلك.",
+    "noteAr": "ختام دافئ لأي دعوة."
+   },
+   {
+    "en": "Just in case,",
+    "ar": "تحسبًا لأي طارئ،",
+    "level": "B1",
+    "ex": "Take my number, just in case.",
+    "exAr": "خذ رقمي تحسبًا لأي طارئ.",
+    "noteAr": "في آخر الجملة غالبًا."
+   },
+   {
+    "en": "Is it still on?",
+    "ar": "هل ما زال الموعد قائمًا؟",
+    "level": "B1",
+    "ex": "It's raining. Is the match still on?",
+    "exAr": "إنها تمطر. هل ما زالت المباراة قائمة؟",
+    "noteAr": "on تعني قائمًا كما خُطط له."
+   },
+   {
+    "en": "I'm running late.",
+    "ar": "أنا متأخر.",
+    "level": "A2",
+    "ex": "I'm running late. Start without me.",
+    "exAr": "أنا متأخر. ابدؤوا من دوني.",
+    "noteAr": "تقال وأنت في الطريق؛ لا جري فيها."
+   },
+   {
+    "en": "Count me in.",
+    "ar": "احسبني معكم.",
+    "level": "B1",
+    "ex": "A trip to the desert? Count me in!",
+    "exAr": "رحلة إلى الصحراء؟ احسبني معكم!",
+    "noteAr": "عكسها Count me out."
+   },
+   {
+    "en": "Let's play it safe.",
+    "ar": "لنحتط للأمر.",
+    "level": "B2",
+    "ex": "Let's play it safe and leave at five.",
+    "exAr": "لنحتط ونغادر في الخامسة.",
+    "noteAr": "لاختيار ما يقل خطره."
+   },
+   {
+    "en": "Where shall we meet?",
+    "ar": "أين نلتقي؟",
+    "level": "A2",
+    "ex": "Where shall we meet, at the station or inside?",
+    "exAr": "أين نلتقي، في المحطة أم في الداخل؟",
+    "noteAr": "في أمريكا Where should we meet."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "At Work",
+  "titleAr": "في العمل",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "I'm in charge of",
+    "ar": "أنا مسؤول عن",
+    "level": "B1",
+    "ex": "I'm in charge of the training program.",
+    "exAr": "أنا مسؤول عن برنامج التدريب.",
+    "noteAr": "بعد of اسم أو فعل مع ing."
+   },
+   {
+    "en": "Could you send me",
+    "ar": "هل ترسل لي",
+    "level": "A2",
+    "ex": "Could you send me the final list today?",
+    "exAr": "هل ترسل لي القائمة النهائية اليوم؟",
+    "noteAr": "من دون to قبل me."
+   },
+   {
+    "en": "I'll look into it.",
+    "ar": "سأنظر في الأمر.",
+    "level": "B1",
+    "ex": "The printer is slow? I'll look into it.",
+    "exAr": "الطابعة بطيئة؟ سأنظر في الأمر.",
+    "noteAr": "وعد بالبحث لا بالحل."
+   },
+   {
+    "en": "When do you need it by?",
+    "ar": "متى آخر موعد تحتاجه فيه؟",
+    "level": "B1",
+    "ex": "I can do the report. When do you need it by?",
+    "exAr": "يمكنني كتابة التقرير. ما آخر موعد له؟",
+    "noteAr": "كلمة by هي التي تعني آخر موعد."
+   },
+   {
+    "en": "I'm on it.",
+    "ar": "أعمل عليه الآن.",
+    "level": "B1",
+    "ex": "The client is waiting? I'm on it.",
+    "exAr": "العميل ينتظر؟ أعمل عليه الآن.",
+    "noteAr": "رد سريع يطمئن المدير."
+   },
+   {
+    "en": "Let's move on.",
+    "ar": "لننتقل إلى التالي.",
+    "level": "B1",
+    "ex": "If there are no questions, let's move on.",
+    "exAr": "إن لم تكن هناك أسئلة فلننتقل إلى التالي.",
+    "noteAr": "لإدارة الاجتماع."
+   },
+   {
+    "en": "Can I add something?",
+    "ar": "هل أضيف شيئًا؟",
+    "level": "A2",
+    "ex": "Can I add something before we vote?",
+    "exAr": "هل أضيف شيئًا قبل أن نصوّت؟",
+    "noteAr": "تدخل مهذب في الاجتماع."
+   },
+   {
+    "en": "Please find attached",
+    "ar": "تجد مرفقًا",
+    "level": "B1",
+    "ex": "Please find attached my CV and cover letter.",
+    "exAr": "تجد مرفقًا سيرتي الذاتية وخطاب التقديم.",
+    "noteAr": "للبريد الرسمي؛ والأخف I've attached."
+   },
+   {
+    "en": "I'm calling about",
+    "ar": "أتصل بخصوص",
+    "level": "A2",
+    "ex": "I'm calling about the job you advertised.",
+    "exAr": "أتصل بخصوص الوظيفة التي أعلنتم عنها.",
+    "noteAr": "جملتك الأولى بعد اسمك."
+   },
+   {
+    "en": "We're short of staff.",
+    "ar": "لدينا نقص في الموظفين.",
+    "level": "B1",
+    "ex": "We're short of staff, so the queue is long.",
+    "exAr": "لدينا نقص في الموظفين، لذا الطابور طويل.",
+    "noteAr": "short of مع المال والوقت أيضًا."
+   },
+   {
+    "en": "I'm off tomorrow.",
+    "ar": "أنا في إجازة غدًا.",
+    "level": "A2",
+    "ex": "I'm off tomorrow, so call Rana.",
+    "exAr": "أنا في إجازة غدًا، فاتصل برنا.",
+    "noteAr": "off هنا خارج الدوام."
+   },
+   {
+    "en": "Let me get this straight.",
+    "ar": "دعني أفهم الأمر بوضوح.",
+    "level": "B2",
+    "ex": "Let me get this straight. You want both?",
+    "exAr": "دعني أفهم الأمر بوضوح. تريد الاثنين؟",
+    "noteAr": "قد تحمل استغرابًا بحسب النبرة."
+   },
+   {
+    "en": "I take full responsibility.",
+    "ar": "أتحمل المسؤولية كاملة.",
+    "level": "B2",
+    "ex": "The numbers were wrong, and I take full responsibility.",
+    "exAr": "كانت الأرقام خاطئة، وأتحمل المسؤولية كاملة.",
+    "noteAr": "الفعل take لا carry."
+   },
+   {
+    "en": "Keep me posted.",
+    "ar": "أبقني على اطلاع.",
+    "level": "B1",
+    "ex": "Good luck with the visa. Keep me posted.",
+    "exAr": "بالتوفيق في التأشيرة. أبقني على اطلاع.",
+    "noteAr": "لا علاقة لها بالبريد."
+   },
+   {
+    "en": "Does that make sense?",
+    "ar": "هل كلامي واضح؟",
+    "level": "A2",
+    "ex": "Press this key twice. Does that make sense?",
+    "exAr": "اضغط هذا المفتاح مرتين. هل كلامي واضح؟",
+    "noteAr": "ألطف من Do you understand."
+   },
+   {
+    "en": "I have a deadline.",
+    "ar": "لديّ موعد تسليم.",
+    "level": "A2",
+    "ex": "I can't talk now; I have a deadline.",
+    "exAr": "لا أستطيع الكلام الآن، لديّ موعد تسليم.",
+    "noteAr": "meet the deadline أي سلّم في الموعد."
+   },
+   {
+    "en": "It's a team effort.",
+    "ar": "إنه جهد جماعي.",
+    "level": "B1",
+    "ex": "Don't thank only me. It's a team effort.",
+    "exAr": "لا تشكرني وحدي. إنه جهد جماعي.",
+    "noteAr": "تواضع مقبول عند المدح."
+   },
+   {
+    "en": "I'd like to apply for",
+    "ar": "أودّ التقديم على",
+    "level": "A2",
+    "ex": "I'd like to apply for the evening shift.",
+    "exAr": "أودّ التقديم على الوردية المسائية.",
+    "noteAr": "for للوظيفة، وto للجهة."
+   },
+   {
+    "en": "As we discussed,",
+    "ar": "كما ناقشنا،",
+    "level": "B1",
+    "ex": "As we discussed, the price includes delivery.",
+    "exAr": "كما ناقشنا، يشمل السعر التوصيل.",
+    "noteAr": "بداية رسالة تثبّت اتفاقًا شفهيًا."
+   },
+   {
+    "en": "Let's take a short break.",
+    "ar": "لنأخذ استراحة قصيرة.",
+    "level": "A2",
+    "ex": "Let's take a short break and meet at ten.",
+    "exAr": "لنأخذ استراحة قصيرة ونلتقي في العاشرة.",
+    "noteAr": "take a break لا make."
+   }
+  ]
+ },
+ "log": []
+}

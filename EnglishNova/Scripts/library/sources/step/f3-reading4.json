@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "How Long Does a Habit Take?",
+  "passage": "It is often said that a new habit takes twenty-one days to form. The number is pleasant to believe: three weeks is long enough to sound serious and short enough to seem possible. Unfortunately, it does not come from research on habits. It is usually traced to a surgeon who wrote, in 1960, that his patients needed at least about three weeks to get used to a changed face. Over the years, \"at least\" quietly disappeared, and an observation became a rule.\nWhen researchers in London examined the question directly, the picture was less tidy. They asked ninety-six volunteers to choose one simple action, such as drinking a glass of water with lunch, and to repeat it every day in the same situation. The participants reported how automatic the action felt. On average, it took about sixty-six days for that feeling to level off. The differences between individuals, however, were enormous: from eighteen days to a period longer than the study itself.\nTwo findings deserve more attention than the average. First, the difficulty of the action mattered. Drinking water became automatic far sooner than doing fifty sit-ups. Second, missing a single day made hardly any difference to the final result. People who imagine that one failure has destroyed everything are therefore giving up for no good reason.\nWhat seems to help most is not willpower but a reliable signal. An intention such as \"I will read more\" floats free of the day and is easily forgotten. \"After I pour my morning coffee, I will read one page\" is tied to something that already happens. In time, the coffee does the remembering.\nNone of this makes a good headline, which may explain why the twenty-one days survive. Yet the truer version is also the kinder one. If your habit still requires effort in the fourth week, you are not weak. You are simply on schedule.",
+  "quiz": [
+   {
+    "q": "What is the writer's main purpose?",
+    "choices": [
+     "to correct a popular belief about habits",
+     "to encourage readers to drink more water",
+     "to describe the work of a famous surgeon",
+     "to prove that habits cannot be changed"
+    ],
+    "answer": "to correct a popular belief about habits",
+    "why": "يصحح الكاتب فكرة الأيام الواحد والعشرين."
+   },
+   {
+    "q": "What was the surgeon originally writing about?",
+    "choices": [
+     "people adjusting to a new appearance",
+     "people who were learning to exercise every day",
+     "patients who refused an operation",
+     "volunteers who drank water at lunch"
+    ],
+    "answer": "people adjusting to a new appearance",
+    "why": "كان يصف اعتياد مرضاه على وجوههم بعد تغيّرها."
+   },
+   {
+    "q": "How did the surgeon's statement change over time?",
+    "choices": [
+     "An important detail was dropped.",
+     "A new number was added to it.",
+     "It was translated into other languages incorrectly.",
+     "It was tested by other doctors."
+    ],
+    "answer": "An important detail was dropped.",
+    "why": "اختفت عبارة «على الأقل» فصارت الملاحظة قاعدة."
+   },
+   {
+    "q": "What did the London volunteers have to do?",
+    "choices": [
+     "repeat one action in the same situation",
+     "change several habits at the same time",
+     "avoid coffee for sixty-six days",
+     "write about their childhood habits"
+    ],
+    "answer": "repeat one action in the same situation",
+    "why": "اختار كل منهم فعلًا واحدًا يكرره يوميًا في الموقف نفسه."
+   },
+   {
+    "q": "What does the passage say about the average of sixty-six days?",
+    "choices": [
+     "It hides great differences between people.",
+     "It is true for nearly every volunteer who took part.",
+     "It was later reduced to eighteen days.",
+     "It applies only to difficult actions."
+    ],
+    "answer": "It hides great differences between people.",
+    "why": "تراوحت النتائج من ثمانية عشر يومًا إلى أطول من الدراسة."
+   },
+   {
+    "q": "The phrase \"level off\" in the second paragraph means to",
+    "choices": [
+     "stop increasing",
+     "begin suddenly",
+     "become dangerous",
+     "disappear completely"
+    ],
+    "answer": "stop increasing",
+    "why": "أي توقف الشعور بالتلقائية عن الزيادة واستقر."
+   },
+   {
+    "q": "According to the study, what happens if a person misses one day?",
+    "choices": [
+     "The result is almost unaffected.",
+     "The habit has to be started again.",
+     "The average doubles for that person.",
+     "The action becomes more automatic."
+    ],
+    "answer": "The result is almost unaffected.",
+    "why": "قيل إن يومًا واحدًا لا يكاد يؤثر."
+   },
+   {
+    "q": "Why does the writer mention morning coffee?",
+    "choices": [
+     "as an example of a dependable signal",
+     "as a drink that improves memory",
+     "as a habit that should be avoided",
+     "as a reward for reading every day"
+    ],
+    "answer": "as an example of a dependable signal",
+    "why": "ربط العادة الجديدة بشيء يحدث كل يوم."
+   },
+   {
+    "q": "What does \"the coffee does the remembering\" mean?",
+    "choices": [
+     "The existing habit reminds you of the new one.",
+     "Drinking coffee makes your memory stronger.",
+     "You no longer need to read the page in the morning.",
+     "You will forget to make your coffee."
+    ],
+    "answer": "The existing habit reminds you of the new one.",
+    "why": "تصير القهوة تذكيرًا بالقراءة دون جهد."
+   },
+   {
+    "q": "What attitude does the writer show toward readers in the last paragraph?",
+    "choices": [
+     "reassuring",
+     "mocking",
+     "impatient",
+     "indifferent"
+    ],
+    "answer": "reassuring",
+    "why": "يطمئن القارئ بأنه ليس ضعيفًا بل يسير كما ينبغي."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Price on the Door",
+  "passage": "A small bakery and a large supermarket may sell what appears to be the same loaf, yet the bakery's price is often twice as high. Customers who notice this sometimes conclude that the baker is greedy. A look at the figures suggests otherwise.\nBegin with buying. A supermarket orders flour by the truckload and can demand a discount; a bakery that buys twenty sacks a month has no such power. Then there is rent. A large shop spreads the cost of its building over thousands of products, so that each loaf carries only a fraction of it. The baker may have thirty products at most, and each must carry a much greater share.\nSupermarkets also enjoy an advantage that is less obvious. They can afford to sell bread at almost no profit, or even at a loss, because bread brings people through the door. A customer who comes for a cheap loaf usually leaves with coffee, cheese and washing powder as well. Economists call such a product a \"loss leader\". For the bakery, bread is not the bait; it is the whole business.\nWhy, then, have small shops not vanished altogether? Some have, of course. Those that survive tend to offer something that cannot be reduced to a price. The baker remembers that a certain customer cannot eat nuts, puts aside the last loaf for someone who is always late, and knows which bread will still be good on the third day. These are services, although nobody prints them on the bill.\nThere is a limit to such loyalty. If the difference in price grows too wide, even fond customers drift away, a little ashamed, to the larger shop. A wise baker therefore does not try to compete on the cheapest loaf, a contest he is bound to lose. He makes the bread that the supermarket cannot make, and explains to his customers, without complaining, what it costs to do so.",
+  "quiz": [
+   {
+    "q": "What is the passage mainly concerned with?",
+    "choices": [
+     "why small shops charge more and how they survive",
+     "how to bake bread more cheaply",
+     "why supermarkets should not be allowed to sell bread",
+     "how customers can save money"
+    ],
+    "answer": "why small shops charge more and how they survive",
+    "why": "يفسر النص فرق السعر ثم سبب بقاء المتاجر الصغيرة."
+   },
+   {
+    "q": "What do some customers wrongly believe?",
+    "choices": [
+     "that the baker wants too much profit",
+     "that the loaves are different",
+     "that supermarkets always sell old bread",
+     "that flour is expensive"
+    ],
+    "answer": "that the baker wants too much profit",
+    "why": "يظنون أن الخباز جشع."
+   },
+   {
+    "q": "Why does a supermarket pay less for flour?",
+    "choices": [
+     "It buys in very large quantities.",
+     "It uses flour of poor quality.",
+     "It owns the factory.",
+     "It pays every month."
+    ],
+    "answer": "It buys in very large quantities.",
+    "why": "الشراء بالشاحنات يمنحه قدرة على طلب الخصم."
+   },
+   {
+    "q": "What does the passage say about rent?",
+    "choices": [
+     "A shop with few products feels it more in each price.",
+     "Supermarkets do not have to pay any for their buildings.",
+     "It is the same for every business.",
+     "It rises each time bread is sold."
+    ],
+    "answer": "A shop with few products feels it more in each price.",
+    "why": "كلما قلّت المنتجات زاد نصيب كل منها من الإيجار."
+   },
+   {
+    "q": "What is a \"loss leader\"?",
+    "choices": [
+     "a product sold cheaply to attract customers",
+     "a shop that is losing money",
+     "a manager whose mistakes cost the shop money",
+     "a type of inexpensive flour"
+    ],
+    "answer": "a product sold cheaply to attract customers",
+    "why": "يُباع بلا ربح ليدخل الناس المتجر ويشتروا غيره."
+   },
+   {
+    "q": "The word \"bait\" in the third paragraph suggests something that",
+    "choices": [
+     "attracts",
+     "damages",
+     "decorates",
+     "replaces"
+    ],
+    "answer": "attracts",
+    "why": "الطُّعم هو ما يجذب."
+   },
+   {
+    "q": "Which service is mentioned in the passage?",
+    "choices": [
+     "remembering what a customer must avoid",
+     "delivering bread to the door",
+     "printing a detailed bill",
+     "giving free bread to customers who arrive late"
+    ],
+    "answer": "remembering what a customer must avoid",
+    "why": "يتذكر الخباز أن زبونًا معينًا لا يأكل المكسرات."
+   },
+   {
+    "q": "Why might some customers feel \"a little ashamed\"?",
+    "choices": [
+     "They have left a shop they like.",
+     "They cannot pay the bill.",
+     "They have insulted the baker by mistake.",
+     "They arrive too late."
+    ],
+    "answer": "They have left a shop they like.",
+    "why": "يتركون متجرًا يحبونه بسبب السعر."
+   },
+   {
+    "q": "What does the writer advise bakers to do?",
+    "choices": [
+     "offer bread that is different and explain its cost",
+     "sell the cheapest loaf in town",
+     "complain to the supermarket",
+     "increase the number of products until it reaches thousands"
+    ],
+    "answer": "offer bread that is different and explain its cost",
+    "why": "ينصح بصنع ما لا يستطيع المتجر الكبير صنعه وبشرح تكلفته."
+   },
+   {
+    "q": "What can be inferred about a baker who competes only on price?",
+    "choices": [
+     "He will probably fail.",
+     "He will gain loyal customers.",
+     "He will soon own a supermarket.",
+     "He will need more rooms."
+    ],
+    "answer": "He will probably fail.",
+    "why": "قال الكاتب إنها منافسة لا بد أن يخسرها."
+   }
+  ]
+ },
+ "log": []
+}

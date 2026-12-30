@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Time and Money",
+  "titleAr": "تعابير عن الوقت والمال",
+  "kind": "idiom",
+  "items": [
+   {
+    "en": "once in a while",
+    "ar": "من حين إلى آخر",
+    "level": "B1",
+    "ex": "I like to eat alone once in a while.",
+    "exAr": "أحب أن آكل وحدي من حين إلى آخر.",
+    "noteAr": "في آخر الجملة غالبًا."
+   },
+   {
+    "en": "in the nick of time",
+    "ar": "في اللحظة الأخيرة",
+    "level": "B2",
+    "ex": "The ambulance came in the nick of time.",
+    "exAr": "وصلت سيارة الإسعاف في اللحظة الأخيرة.",
+    "noteAr": "لأمر كاد يفوت ونتيجته سيئة لو فات."
+   },
+   {
+    "en": "around the clock",
+    "ar": "على مدار الساعة",
+    "level": "B2",
+    "ex": "Nurses worked around the clock that week.",
+    "exAr": "عملت الممرضات على مدار الساعة ذلك الأسبوع.",
+    "noteAr": "مثلها 24/7 في الحديث."
+   },
+   {
+    "en": "better late than never",
+    "ar": "أن تأتي متأخرًا خير من ألا تأتي",
+    "level": "B1",
+    "ex": "You're an hour late, but better late than never.",
+    "exAr": "تأخرت ساعة، لكن أن تأتي متأخرًا خير من ألا تأتي.",
+    "noteAr": "مثل يكاد يطابق المثل العربي."
+   },
+   {
+    "en": "time flies",
+    "ar": "يمر الوقت سريعًا",
+    "level": "B1",
+    "ex": "Time flies when you enjoy your work.",
+    "exAr": "يمر الوقت سريعًا عندما تستمتع بعملك.",
+    "noteAr": "تقال غالبًا وحدها بتعجب."
+   },
+   {
+    "en": "kill time",
+    "ar": "يضيّع الوقت منتظرًا",
+    "level": "B1",
+    "ex": "I read the menu again just to kill time.",
+    "exAr": "قرأت القائمة مرة أخرى لأقتل الوقت فحسب.",
+    "noteAr": "أثناء الانتظار، لا بمعنى الكسل."
+   },
+   {
+    "en": "against the clock",
+    "ar": "في سباق مع الزمن",
+    "level": "B2",
+    "ex": "We're working against the clock to finish.",
+    "exAr": "نحن نسابق الزمن لننتهي.",
+    "noteAr": "مع work أو race."
+   },
+   {
+    "en": "in no time",
+    "ar": "في لمح البصر",
+    "level": "B1",
+    "ex": "You'll learn the keys in no time.",
+    "exAr": "ستتعلم المفاتيح في لمح البصر.",
+    "noteAr": "للتشجيع، وليست نفيًا رغم no."
+   },
+   {
+    "en": "the other day",
+    "ar": "قبل أيام قليلة",
+    "level": "B1",
+    "ex": "I met your uncle the other day.",
+    "exAr": "التقيت بعمك قبل أيام.",
+    "noteAr": "تستعمل مع الماضي البسيط فقط."
+   },
+   {
+    "en": "call it a day",
+    "ar": "يكتفي بهذا القدر من العمل",
+    "level": "B2",
+    "ex": "I'm tired. Let's call it a day.",
+    "exAr": "أنا متعب. لنكتفِ بهذا القدر اليوم.",
+    "noteAr": "لإنهاء العمل حتى لو كان الوقت ليلًا."
+   },
+   {
+    "en": "cost an arm and a leg",
+    "ar": "يكلف ثروة",
+    "level": "B2",
+    "ex": "The repair cost an arm and a leg.",
+    "exAr": "كلّف الإصلاح ثروة.",
+    "noteAr": "مبالغة في الحديث، لا في الكتابة الرسمية."
+   },
+   {
+    "en": "make ends meet",
+    "ar": "يدبّر نفقات معيشته بصعوبة",
+    "level": "B2",
+    "ex": "She has two jobs just to make ends meet.",
+    "exAr": "تعمل في وظيفتين لتدبّر نفقاتها فحسب.",
+    "noteAr": "عن المصروف الشهري لا عن مشروع."
+   },
+   {
+    "en": "save for a rainy day",
+    "ar": "يدّخر لوقت الشدة",
+    "level": "B2",
+    "ex": "My mother always saved a little for a rainy day.",
+    "exAr": "كانت أمي تدخر دائمًا القليل لوقت الشدة.",
+    "noteAr": "تشبه المثل العربي عن القرش الأبيض."
+   },
+   {
+    "en": "a waste of money",
+    "ar": "تبذير",
+    "level": "B1",
+    "ex": "That gym membership was a waste of money.",
+    "exAr": "كان اشتراك النادي ذلك تبذيرًا.",
+    "noteAr": "ومثلها a waste of time."
+   },
+   {
+    "en": "on a tight budget",
+    "ar": "بميزانية محدودة",
+    "level": "B2",
+    "ex": "We traveled for a month on a tight budget.",
+    "exAr": "سافرنا شهرًا بميزانية محدودة.",
+    "noteAr": "ألطف من قول إنك فقير."
+   },
+   {
+    "en": "be broke",
+    "ar": "لا يملك مالًا",
+    "level": "B1",
+    "ex": "I can't come; I'm broke until Sunday.",
+    "exAr": "لا أستطيع المجيء، فأنا مفلس حتى الأحد.",
+    "noteAr": "مؤقتة ومازحة، بخلاف poor."
+   },
+   {
+    "en": "worth every penny",
+    "ar": "يستحق كل قرش",
+    "level": "B2",
+    "ex": "The course was expensive but worth every penny.",
+    "exAr": "كانت الدورة غالية لكنها تستحق كل قرش.",
+    "noteAr": "للمدح بعد الشراء."
+   },
+   {
+    "en": "sooner or later",
+    "ar": "عاجلًا أم آجلًا",
+    "level": "B1",
+    "ex": "Sooner or later, she'll find out.",
+    "exAr": "ستعرف عاجلًا أم آجلًا.",
+    "noteAr": "الترتيب ثابت لا يُعكس."
+   },
+   {
+    "en": "from time to time",
+    "ar": "بين الحين والآخر",
+    "level": "B1",
+    "ex": "We still write to each other from time to time.",
+    "exAr": "ما زلنا نتراسل بين الحين والآخر.",
+    "noteAr": "أندر قليلًا من sometimes."
+   },
+   {
+    "en": "money doesn't grow on trees",
+    "ar": "المال لا يأتي بسهولة",
+    "level": "B2",
+    "ex": "Another phone? Money doesn't grow on trees!",
+    "exAr": "هاتف آخر؟ المال لا ينبت على الأشجار!",
+    "noteAr": "يقولها الآباء كثيرًا لأولادهم."
+   }
+  ]
+ },
+ "log": []
+}

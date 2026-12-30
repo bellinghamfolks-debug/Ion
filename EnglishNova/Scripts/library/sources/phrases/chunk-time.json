@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Time and Frequency",
+  "titleAr": "الوقت والتكرار",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "at the moment",
+    "ar": "في الوقت الحالي",
+    "level": "A2",
+    "ex": "She's busy at the moment. Can you wait?",
+    "exAr": "هي مشغولة في الوقت الحالي. هل تنتظر؟",
+    "noteAr": "مع المضارع المستمر غالبًا."
+   },
+   {
+    "en": "in a minute",
+    "ar": "بعد قليل",
+    "level": "A1",
+    "ex": "I'll be there in a minute.",
+    "exAr": "سأكون هناك بعد قليل.",
+    "noteAr": "ليست دقيقة بالضبط."
+   },
+   {
+    "en": "twice a week",
+    "ar": "مرتين في الأسبوع",
+    "level": "A1",
+    "ex": "I swim twice a week.",
+    "exAr": "أسبح مرتين في الأسبوع.",
+    "noteAr": "لا نقول two times in the week."
+   },
+   {
+    "en": "every other day",
+    "ar": "يومًا بعد يوم",
+    "level": "B1",
+    "ex": "He calls his mother every other day.",
+    "exAr": "يتصل بأمه يومًا بعد يوم.",
+    "noteAr": "يوم نعم ويوم لا."
+   },
+   {
+    "en": "as soon as possible",
+    "ar": "في أقرب وقت ممكن",
+    "level": "A2",
+    "ex": "Please reply as soon as possible.",
+    "exAr": "يرجى الرد في أقرب وقت ممكن.",
+    "noteAr": "في الرسائل تُختصر ASAP، وقد تبدو آمرة."
+   },
+   {
+    "en": "the day after tomorrow",
+    "ar": "بعد غد",
+    "level": "A2",
+    "ex": "My exam is the day after tomorrow.",
+    "exAr": "امتحاني بعد غد.",
+    "noteAr": "لا تنسَ the في البداية."
+   },
+   {
+    "en": "the day before yesterday",
+    "ar": "أول أمس",
+    "level": "A2",
+    "ex": "I saw him the day before yesterday.",
+    "exAr": "رأيته أول أمس.",
+    "noteAr": "مع الماضي البسيط."
+   },
+   {
+    "en": "so far",
+    "ar": "حتى الآن",
+    "level": "B1",
+    "ex": "I've read forty pages so far.",
+    "exAr": "قرأت أربعين صفحة حتى الآن.",
+    "noteAr": "مع المضارع التام."
+   },
+   {
+    "en": "for ages",
+    "ar": "منذ مدة طويلة جدًا",
+    "level": "B1",
+    "ex": "We haven't been to the sea for ages.",
+    "exAr": "لم نذهب إلى البحر منذ مدة طويلة جدًا.",
+    "noteAr": "مبالغة ودية."
+   },
+   {
+    "en": "on time",
+    "ar": "في الموعد المحدد",
+    "level": "A2",
+    "ex": "The train is never on time.",
+    "exAr": "لا يصل القطار في موعده أبدًا.",
+    "noteAr": "on time في الموعد بالضبط، وin time قبل فوات الأوان."
+   },
+   {
+    "en": "at the last minute",
+    "ar": "في اللحظة الأخيرة",
+    "level": "B1",
+    "ex": "He always packs at the last minute.",
+    "exAr": "يحزم حقيبته دائمًا في اللحظة الأخيرة.",
+    "noteAr": "at لا in."
+   },
+   {
+    "en": "from now on",
+    "ar": "من الآن فصاعدًا",
+    "level": "B1",
+    "ex": "From now on, I'll write everything down.",
+    "exAr": "من الآن فصاعدًا سأدوّن كل شيء.",
+    "noteAr": "لوعد أو قاعدة جديدة."
+   },
+   {
+    "en": "in advance",
+    "ar": "مسبقًا",
+    "level": "B1",
+    "ex": "You have to pay a month in advance.",
+    "exAr": "عليك أن تدفع قبل شهر.",
+    "noteAr": "يأتي قبلها غالبًا مقدار الوقت."
+   },
+   {
+    "en": "first thing in the morning",
+    "ar": "أول شيء في الصباح",
+    "level": "B1",
+    "ex": "I'll send it first thing in the morning.",
+    "exAr": "سأرسله أول شيء في الصباح.",
+    "noteAr": "من دون the قبل first."
+   },
+   {
+    "en": "over the weekend",
+    "ar": "خلال عطلة نهاية الأسبوع",
+    "level": "A2",
+    "ex": "What did you do over the weekend?",
+    "exAr": "ماذا فعلت خلال عطلة نهاية الأسبوع؟",
+    "noteAr": "سؤال معتاد في أول يوم عمل."
+   },
+   {
+    "en": "most of the time",
+    "ar": "معظم الوقت",
+    "level": "A2",
+    "ex": "Most of the time, I cook at home.",
+    "exAr": "أطبخ في البيت معظم الوقت.",
+    "noteAr": "لا نقول the most of time."
+   },
+   {
+    "en": "hardly ever",
+    "ar": "نادرًا جدًا",
+    "level": "B1",
+    "ex": "My neighbor hardly ever speaks.",
+    "exAr": "نادرًا جدًا ما يتكلم جاري.",
+    "noteAr": "معناها نافٍ، فلا نضيف not."
+   },
+   {
+    "en": "sooner than expected",
+    "ar": "أسرع مما هو متوقع",
+    "level": "B1",
+    "ex": "The package came sooner than expected.",
+    "exAr": "وصل الطرد أسرع مما توقعنا.",
+    "noteAr": "expected وحدها تكفي دون we."
+   },
+   {
+    "en": "a couple of days",
+    "ar": "يومان أو نحو ذلك",
+    "level": "A2",
+    "ex": "I need a couple of days to decide.",
+    "exAr": "أحتاج إلى يومين تقريبًا لأقرر.",
+    "noteAr": "تقريبية، وليست اثنين بدقة دائمًا."
+   },
+   {
+    "en": "these days",
+    "ar": "هذه الأيام",
+    "level": "A2",
+    "ex": "Nobody writes letters these days.",
+    "exAr": "لا أحد يكتب رسائل هذه الأيام.",
+    "noteAr": "من دون in قبلها."
+   }
+  ]
+ },
+ "log": []
+}

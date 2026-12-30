@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Presenting a demo",
+  "titleAr": "عرض تجريبي لمنتج",
+  "lines": [
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "I could tell you what our reader does, or I could let it do the talking. Ms. Alvarez, did you bring some paper?",
+    "ar": "يمكنني أن أخبركم بما يفعله قارئنا، أو أدعه يتحدث بنفسه. سيدة ألفاريز، هل أحضرت ورقة؟"
+   },
+   {
+    "speaker": "Ms. Alvarez",
+    "voice": "us-female",
+    "text": "I did: a letter from my bank, still sealed.",
+    "ar": "نعم: رسالة من البنك ما زالت مغلقة."
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "Even better. None of us knows what's in it. Hold the phone above the page, please.",
+    "ar": "هذا أفضل. لا أحد منا يعرف ما فيها. أمسكي الهاتف فوق الورقة من فضلك."
+   },
+   {
+    "speaker": "Ms. Alvarez",
+    "voice": "us-female",
+    "text": "Like this? It's telling me to move left.",
+    "ar": "هكذا؟ يطلب مني أن أتحرك يسارًا."
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "It guides your hand until the whole page is in view. Now wait for the click.",
+    "ar": "يوجّه يدك حتى تظهر الصفحة كاملة. والآن انتظري صوت الالتقاط."
+   },
+   {
+    "speaker": "Guest",
+    "voice": "uk-male",
+    "text": "I don't hear anything.",
+    "ar": "لا أسمع شيئًا."
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "Neither do I. That's embarrassing, and rather useful, so let me show you what I'd do at home.",
+    "ar": "ولا أنا. هذا محرج ومفيد في الوقت نفسه، فدعوني أريكم ما أفعله في البيت."
+   },
+   {
+    "speaker": "Guest",
+    "voice": "uk-male",
+    "text": "You're not going to restart the whole thing, are you?",
+    "ar": "لن تعيد تشغيل كل شيء، أليس كذلك؟"
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "No need. It says the connection is weak, so I'm switching to offline mode. It's slower but private.",
+    "ar": "لا داعي. يقول إن الاتصال ضعيف، فسأنتقل إلى وضع عدم الاتصال. هو أبطأ لكنه يحفظ الخصوصية."
+   },
+   {
+    "speaker": "Ms. Alvarez",
+    "voice": "us-female",
+    "text": "There it goes! \"Dear Ms. Alvarez, your card will expire on the thirtieth.\"",
+    "ar": "ها هو! «عزيزتي السيدة ألفاريز، تنتهي صلاحية بطاقتك في الثلاثين»."
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "I'll stop it there; the rest is your business, not ours.",
+    "ar": "سأوقفه هنا، فالباقي شأنك لا شأننا."
+   },
+   {
+    "speaker": "Guest",
+    "voice": "uk-male",
+    "text": "What happens to the photo of the letter afterwards?",
+    "ar": "ماذا يحدث لصورة الرسالة بعد ذلك؟"
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "In offline mode it never leaves the phone, and it's deleted when you close the page.",
+    "ar": "في وضع عدم الاتصال لا تغادر الهاتف أبدًا، وتُحذف عند إغلاق الصفحة."
+   },
+   {
+    "speaker": "Guest",
+    "voice": "uk-male",
+    "text": "And handwriting? My doctor writes like a spider.",
+    "ar": "والخط اليدوي؟ طبيبي يكتب كأنه عنكبوت."
+   },
+   {
+    "speaker": "Samer",
+    "voice": "young-male",
+    "text": "Honestly, it struggles with that. Clear handwriting works; spiders don't, yet.",
+    "ar": "بصراحة، يجد صعوبة في ذلك. الخط الواضح ينجح، أما العناكب فليس بعد."
+   },
+   {
+    "speaker": "Ms. Alvarez",
+    "voice": "us-female",
+    "text": "I trust it more now that you've told me what it can't do.",
+    "ar": "صرت أثق به أكثر بعد أن أخبرتنا بما لا يستطيعه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is Samer happy that the letter is sealed?",
+    "choices": [
+     "It proves nothing was prepared.",
+     "It is easier to photograph.",
+     "It belongs to a famous bank."
+    ],
+    "answer": "It proves nothing was prepared.",
+    "why": "لا أحد يعرف محتواها، فالتجربة حقيقية."
+   },
+   {
+    "q": "How does he deal with the failure?",
+    "choices": [
+     "He explains it and uses another mode.",
+     "He starts again from the beginning.",
+     "He blames the visitor's phone."
+    ],
+    "answer": "He explains it and uses another mode.",
+    "why": "شرح أن الاتصال ضعيف وانتقل إلى وضع عدم الاتصال."
+   },
+   {
+    "q": "Why does he stop the reading?",
+    "choices": [
+     "to protect her private information",
+     "because the phone is too slow",
+     "because the letter is too long"
+    ],
+    "answer": "to protect her private information",
+    "why": "قال إن الباقي شأنها لا شأنهم."
+   },
+   {
+    "q": "What makes Ms. Alvarez trust the product more?",
+    "choices": [
+     "Samer's honesty about its limits",
+     "the speed and clarity of the reading",
+     "the guest's opinion"
+    ],
+    "answer": "Samer's honesty about its limits",
+    "why": "قالت إنها تثق به أكثر بعد أن ذكر ما لا يستطيعه."
+   }
+  ],
+  "words": [
+   {
+    "en": "sealed",
+    "ar": "مغلق بإحكام"
+   },
+   {
+    "en": "guides",
+    "ar": "يوجّه"
+   },
+   {
+    "en": "embarrassing",
+    "ar": "محرج"
+   },
+   {
+    "en": "connection",
+    "ar": "اتصال"
+   },
+   {
+    "en": "offline",
+    "ar": "دون اتصال"
+   },
+   {
+    "en": "expire",
+    "ar": "تنتهي صلاحيته"
+   },
+   {
+    "en": "handwriting",
+    "ar": "خط اليد"
+   },
+   {
+    "en": "struggles",
+    "ar": "يجد صعوبة"
+   }
+  ],
+  "goalAr": "تعرض منتجك مباشرة، وتتصرف بهدوء حين يفشل شيء أمام الحضور.",
+  "phrases": [
+   {
+    "en": "let it do the talking",
+    "ar": "أدعه يتحدث بنفسه"
+   },
+   {
+    "en": "let me show you what I'd do",
+    "ar": "دعوني أريكم ما أفعله"
+   },
+   {
+    "en": "No need.",
+    "ar": "لا داعي."
+   },
+   {
+    "en": "I'm switching to offline mode",
+    "ar": "سأنتقل إلى وضع عدم الاتصال"
+   },
+   {
+    "en": "There it goes!",
+    "ar": "ها هو!"
+   },
+   {
+    "en": "What happens to the photo",
+    "ar": "ماذا يحدث للصورة"
+   },
+   {
+    "en": "it struggles with that",
+    "ar": "يجد صعوبة في ذلك"
+   },
+   {
+    "en": "it never leaves the phone",
+    "ar": "لا تغادر الهاتف أبدًا"
+   }
+  ],
+  "roleplay": "You are showing a new app to visitors when it suddenly stops working; stay calm and answer the tutor, who is a doubtful guest."
+ },
+ "log": []
+}

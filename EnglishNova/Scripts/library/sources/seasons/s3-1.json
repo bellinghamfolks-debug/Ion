@@ -1,0 +1,767 @@
+{
+ "doc": [
+  {
+   "title": "A Studio in the School",
+   "titleAr": "استوديو في المدرسة",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The old music room has egg boxes on every wall and a blanket over the window.",
+     "ar": "غُطيت جدران غرفة الموسيقى القديمة بعلب البيض، وعُلّقت بطانية على النافذة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I have eaten ninety eggs for this project. I never want to see another one.",
+     "ar": "أكلت تسعين بيضة من أجل هذا المشروع. لا أريد أن أرى بيضة أخرى أبدًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "They keep the echo out. Clap your hands, and you'll notice the difference.",
+     "ar": "إنها تمنع الصدى. صفق بيديك وستلاحظ الفرق."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "The transmitter is ready, though it's older than both of you together.",
+     "ar": "جهاز الإرسال جاهز، وإن كان عمره أكبر من عمريكما معًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "And we're allowed to do this? I don't want any trouble.",
+     "ar": "وهل يُسمح لنا بهذا؟ لا أريد أي مشكلات."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The council gave us permission for six months, one hour a week.",
+     "ar": "منحنا المجلس إذنًا لستة أشهر، ساعة كل أسبوع."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "One hour. I used to talk for five.",
+     "ar": "ساعة واحدة. كنت أتحدث خمس ساعات."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What are we going to call it?",
+     "ar": "ماذا سنسمّي المحطة؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Ellen's name for this town was \"the harbor of small sounds\".",
+     "ar": "كانت إلين تسمّي هذه البلدة «ميناء الأصوات الصغيرة»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Harbor Radio, then. Short and easy to say.",
+     "ar": "إذن راديو الميناء. اسم قصير وسهل."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "At seven o'clock, Ben raises three fingers, then two, then one.",
+     "ar": "في السابعة يرفع بن ثلاث أصابع ثم اثنتين ثم واحدة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Good evening, Wexley Bay. This is Nora. It has been a long time.",
+     "ar": "مساء الخير يا وكسلي باي. معكم نورا. لقد مر وقت طويل."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "For an hour, they read the news, tell stories and play two songs.",
+     "ar": "يقرؤون الأخبار ساعة كاملة ويحكون قصصًا ويشغّلون أغنيتين."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That was wonderful! Has anybody called?",
+     "ar": "كان ذلك رائعًا! هل اتصل أحد؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "No one. Not a single person.",
+     "ar": "لا أحد. ولا شخص واحد."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Oh dear. I think I know the reason.",
+     "ar": "يا إلهي. أظن أنني أعرف السبب."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What?",
+     "ar": "ما هو؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Somebody forgot to press this button. It was me.",
+     "ar": "نسي أحدهم أن يضغط هذا الزر. إنه أنا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "So the first show was only for us?",
+     "ar": "إذن كانت الحلقة الأولى لنا وحدنا؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then it was a rehearsal, and a very good one. We'll do it again next week.",
+     "ar": "كانت تدريبًا إذن، وتدريبًا جيدًا جدًا. سنعيدها الأسبوع القادم."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Next time, I want a red lamp on this wall. I need to know when they can hear me.",
+     "ar": "في المرة القادمة أريد مصباحًا أحمر على هذا الجدار. أحتاج إلى أن أعرف متى يسمعونني."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are the egg boxes for?",
+     "choices": [
+      "to stop the echo",
+      "to keep the room warm",
+      "to block the light"
+     ],
+     "answer": "to stop the echo",
+     "why": "قالت لينا إنها تمنع الصدى."
+    },
+    {
+     "q": "How often may they broadcast?",
+     "choices": [
+      "once a week",
+      "every evening",
+      "five hours a day"
+     ],
+     "answer": "once a week",
+     "why": "أعطاهم المجلس ساعة واحدة كل أسبوع."
+    },
+    {
+     "q": "Why did nobody call?",
+     "choices": [
+      "The show was never sent out.",
+      "The songs were too long.",
+      "The town was asleep."
+     ],
+     "answer": "The show was never sent out.",
+     "why": "نسي بن أن يضغط زر الإرسال."
+    }
+   ],
+   "words": [
+    {
+     "en": "echo",
+     "ar": "صدى"
+    },
+    {
+     "en": "permission",
+     "ar": "إذن"
+    },
+    {
+     "en": "harbor",
+     "ar": "ميناء"
+    },
+    {
+     "en": "rehearsal",
+     "ar": "تدريب قبل العرض"
+    },
+    {
+     "en": "notice the difference",
+     "ar": "يلاحظ الفرق"
+    }
+   ]
+  },
+  {
+   "title": "The First Caller",
+   "titleAr": "المتصل الأول",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "This time the button is pressed, and the new red lamp is shining.",
+     "ar": "هذه المرة ضُغط الزر، والمصباح الأحمر الجديد مضيء."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "This is Harbor Radio, and tonight we want to hear from you.",
+     "ar": "هنا راديو الميناء، والليلة نريد أن نسمع منكم."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What did your kitchen sound like when you were a child? Call us and tell us.",
+     "ar": "كيف كانت أصوات مطبخكم وأنتم أطفال؟ اتصلوا وأخبرونا."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Five minutes pass, and then ten. The telephone sits there like a stone.",
+     "ar": "تمر خمس دقائق ثم عشر. الهاتف ساكن كالحجر."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Maybe people don't remember how to call a radio station.",
+     "ar": "ربما نسي الناس كيف يتصلون بمحطة إذاعية."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I'll tell them about my mother's kitchen. She sings to the rice so that it won't burn.",
+     "ar": "سأخبرهم عن مطبخ أمي. إنها تغني للأرز كي لا يحترق."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Suddenly, the telephone rings. Everyone jumps.",
+     "ar": "فجأة يرن الهاتف. يقفز الجميع."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "We have a caller! Hello, you're on Harbor Radio. What's your name?",
+     "ar": "لدينا متصل! مرحبًا، أنت على راديو الميناء. ما اسمك؟"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "My name doesn't matter. Turn it off.",
+     "ar": "اسمي لا يهم. أطفئوه."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I'm sorry? Turn what off?",
+     "ar": "عفوًا؟ نطفئ ماذا؟"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "The radio. That voice has no right to speak to this town again.",
+     "ar": "الراديو. لا يحق لذلك الصوت أن يخاطب هذه البلدة مرة أخرى."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Sir, if you don't like the show, you can simply turn off your own radio.",
+     "ar": "سيدي، إن لم يعجبك البرنامج فيمكنك ببساطة أن تطفئ جهازك."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "Ask her about the Kestrel. Ask her who sent those men to sea.",
+     "ar": "اسألوها عن الكستريل. اسألوها من أرسل أولئك الرجال إلى البحر."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The line goes dead. Mrs. Reed's face has lost its color.",
+     "ar": "ينقطع الخط. شحب وجه السيدة ريد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Here's some music, everybody. We'll be back in three minutes.",
+     "ar": "إليكم بعض الموسيقى. سنعود بعد ثلاث دقائق."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Who was that?",
+     "ar": "من كان ذلك؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "His voice is older, but I'd know it anywhere. He owned the station.",
+     "ar": "صوته أكبر سنًا، لكني أميزه في أي مكان. كان مالك المحطة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And while he was talking, I heard something tapping on a wooden floor.",
+     "ar": "وبينما كان يتكلم سمعت شيئًا يطرق على أرضية خشبية."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "A walking stick! He was the man in the fish market!",
+     "ar": "عكاز! كان هو الرجل الذي في سوق السمك!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Mr. Crane has been waiting thirty-six years for me to stay silent.",
+     "ar": "ينتظر السيد كرين منذ ست وثلاثين سنة أن أبقى صامتة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then why does your silence matter so much to him?",
+     "ar": "لماذا يهمه صمتك إلى هذا الحد إذن؟"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do they ask listeners to describe?",
+     "choices": [
+      "the sounds of their childhood kitchen",
+      "their favorite radio program",
+      "a night at sea"
+     ],
+     "answer": "the sounds of their childhood kitchen",
+     "why": "سألهم عمر عن أصوات مطبخهم وهم أطفال."
+    },
+    {
+     "q": "What does the caller demand?",
+     "choices": [
+      "that the show should stop",
+      "that they play more music",
+      "that Omar should sing"
+     ],
+     "answer": "that the show should stop",
+     "why": "قال Turn it off."
+    },
+    {
+     "q": "How does Lina connect the caller with the fish market?",
+     "choices": [
+      "by the sound of a walking stick",
+      "by his unusual family name",
+      "by the time of day when he called"
+     ],
+     "answer": "by the sound of a walking stick",
+     "why": "سمعت طرقًا على أرضية خشبية فتذكروا صاحب العكاز."
+    }
+   ],
+   "words": [
+    {
+     "en": "caller",
+     "ar": "متصل"
+    },
+    {
+     "en": "suddenly",
+     "ar": "فجأة"
+    },
+    {
+     "en": "has no right",
+     "ar": "لا يحق له"
+    },
+    {
+     "en": "owned",
+     "ar": "كان يملك"
+    },
+    {
+     "en": "silence",
+     "ar": "صمت"
+    }
+   ]
+  },
+  {
+   "title": "The Night of the Kestrel",
+   "titleAr": "ليلة الكستريل",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "After the show, they lock the door and sit down on the floor of the studio.",
+     "ar": "بعد البرنامج يقفلون الباب ويجلسون على أرض الاستوديو."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The Kestrel was a fishing boat with three men on it.",
+     "ar": "الكستريل قارب صيد كان عليه ثلاثة رجال."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What happened to them?",
+     "ar": "ماذا حدث لهم؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Every night at ten, I read the weather for the boats. They all listened.",
+     "ar": "كنت أقرأ حالة الطقس للقوارب كل ليلة في العاشرة. كانوا جميعًا يستمعون."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "So if a storm was coming, they stayed at home.",
+     "ar": "فإذا كانت هناك عاصفة قادمة بقوا في بيوتهم."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Yes. And that night a terrible storm was coming. I read the warning twice.",
+     "ar": "نعم. وتلك الليلة كانت عاصفة رهيبة قادمة. قرأت التحذير مرتين."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "But the Kestrel went out.",
+     "ar": "لكن الكستريل خرج."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "At eleven. They found it the next morning on the rocks.",
+     "ar": "في الحادية عشرة. وجدوه في صباح اليوم التالي على الصخور."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And the men?",
+     "ar": "والرجال؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Alive, thank God. But Jack Moran lost his hand, and he never fished again.",
+     "ar": "أحياء والحمد لله. لكن جاك موران فقد يده ولم يصطد بعدها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's awful, but why was it your fault? You warned them!",
+     "ar": "هذا فظيع، لكن لماذا يكون ذنبك؟ لقد حذرتهم!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "They said I hadn't. The whole town told me there had been no warning at ten, only music.",
+     "ar": "قالوا إنني لم أفعل. قال لي أهل البلدة كلهم إنه لم يكن هناك تحذير في العاشرة، بل موسيقى فقط."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But you remember reading it.",
+     "ar": "لكنك تتذكرين أنك قرأته."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I did remember. Then so many people said it that I stopped trusting my own memory.",
+     "ar": "كنت أتذكر. ثم قاله كثيرون حتى لم أعد أثق بذاكرتي."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "What did Mr. Crane say?",
+     "ar": "ماذا قال السيد كرين؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He told everyone that I had forgotten. He closed the station the next day.",
+     "ar": "قال للجميع إنني نسيت. وأغلق المحطة في اليوم التالي."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "For a while, there is only the sound of rain on the roof.",
+     "ar": "لا يُسمع لبعض الوقت سوى المطر على السقف."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Mrs. Reed, Ellen's message said, \"Ask Nora about the red lamp.\" Think about that night. Was it on?",
+     "ar": "سيدة ريد، قالت رسالة إلين: «اسألوا نورا عن المصباح الأحمر». فكري في تلك الليلة. هل كان مضاءً؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The lamp? I was reading. I didn't...",
+     "ar": "المصباح؟ كنت أقرأ. لم..."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She closes her eyes. Nobody moves.",
+     "ar": "تغمض عينيها. لا يتحرك أحد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The paper in my hand was white. It was always pink, because of the lamp. That night it was white.",
+     "ar": "كانت الورقة في يدي بيضاء. كانت وردية دائمًا بسبب المصباح. تلك الليلة كانت بيضاء."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Then the lamp was off.",
+     "ar": "إذن كان المصباح مطفأ."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "You read the warning, but nobody could hear you!",
+     "ar": "لقد قرأتِ التحذير، لكن لم يكن أحد يسمعك!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Nora do every night at ten?",
+     "choices": [
+      "She read the weather.",
+      "She played music.",
+      "She closed the station."
+     ],
+     "answer": "She read the weather.",
+     "why": "كانت تقرأ حالة الطقس للقوارب."
+    },
+    {
+     "q": "Why did she begin to doubt herself?",
+     "choices": [
+      "Everyone told her the same thing.",
+      "She had read the wrong page.",
+      "She had been asleep."
+     ],
+     "answer": "Everyone told her the same thing.",
+     "why": "قال أهل البلدة كلهم إنه لم يكن هناك تحذير."
+    },
+    {
+     "q": "What detail shows that the lamp was off?",
+     "choices": [
+      "The paper looked white.",
+      "The room was very cold.",
+      "The music was loud."
+     ],
+     "answer": "The paper looked white.",
+     "why": "كان ضوء المصباح يجعل الورقة وردية، وتلك الليلة كانت بيضاء."
+    }
+   ],
+   "words": [
+    {
+     "en": "warning",
+     "ar": "تحذير"
+    },
+    {
+     "en": "storm",
+     "ar": "عاصفة"
+    },
+    {
+     "en": "fault",
+     "ar": "ذنب"
+    },
+    {
+     "en": "trusting",
+     "ar": "يثق"
+    },
+    {
+     "en": "memory",
+     "ar": "ذاكرة"
+    }
+   ]
+  },
+  {
+   "title": "Jack Moran",
+   "titleAr": "جاك موران",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Jack Moran lives in a white house at the end of the beach road.",
+     "ar": "يعيش جاك موران في بيت أبيض في آخر طريق الشاطئ."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I can't do this. I have crossed the street to avoid him for half my life.",
+     "ar": "لا أستطيع. أمضيت نصف عمري أعبر إلى الرصيف الآخر كي أتجنبه."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Then you must be tired of crossing the street.",
+     "ar": "لا بد أنك تعبتِ من عبور الشارع إذن."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The door opens before they can knock.",
+     "ar": "يُفتح الباب قبل أن يطرقوه."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Nora Reed. You took your time.",
+     "ar": "نورا ريد. لقد تأخرتِ كثيرًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Jack, I came to say that I'm sorry about your hand.",
+     "ar": "جاك، جئت لأقول إنني آسفة على ما أصاب يدك."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Come in and sit down. I've still got one hand for making tea.",
+     "ar": "تفضلي واجلسي. ما زالت لي يد واحدة لإعداد الشاي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Mr. Moran, can you tell us what you heard on the radio that night?",
+     "ar": "سيد موران، هل تخبرنا بما سمعته على الراديو تلك الليلة؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "I've told this story a hundred times, and nobody has ever asked me that question.",
+     "ar": "حكيت هذه القصة مئة مرة، ولم يسألني أحد هذا السؤال قط."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Was there a weather report?",
+     "ar": "هل كانت هناك نشرة جوية؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "No. At ten o'clock there was dance music, and an advertisement for the Crane Hotel.",
+     "ar": "لا. في العاشرة كانت هناك موسيقى راقصة وإعلان عن فندق كرين."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Every night there was a report, and that night there was an advertisement?",
+     "ar": "كانت هناك نشرة كل ليلة، وتلك الليلة إعلان؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "The hotel was opening the next day. A big party, two hundred guests.",
+     "ar": "كان الفندق سيُفتتح في اليوم التالي. حفل كبير ومئتا ضيف."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What did they plan to eat?",
+     "ar": "وماذا كانوا سيأكلون؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Fish. Fresh fish. He had paid the three of us double to go out that night.",
+     "ar": "السمك. سمكًا طازجًا. دفع لنا نحن الثلاثة ضعف الأجر لنخرج تلك الليلة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Who had, Jack?",
+     "ar": "من الذي دفع يا جاك؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Crane, of course. I rang him at half past ten and asked about the weather, because the sky looked strange.",
+     "ar": "كرين بالطبع. اتصلت به في العاشرة والنصف وسألته عن الطقس، لأن السماء كانت غريبة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What did he tell you?",
+     "ar": "ماذا قال لك؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "He said, \"If there were a storm, Nora would have told you.\"",
+     "ar": "قال: «لو كانت هناك عاصفة لأخبرتكم نورا»."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed puts her cup down very carefully.",
+     "ar": "تضع السيدة ريد فنجانها بحذر شديد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I did tell you, Jack. I told you twice.",
+     "ar": "لقد أخبرتكم يا جاك. أخبرتكم مرتين."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "I never blamed you, girl. I was angry that you stopped speaking. I missed the voice.",
+     "ar": "لم ألُمك قط يا بنيتي. كنت غاضبًا لأنك توقفتِ عن الكلام. اشتقت إلى الصوت."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why has Nora avoided Jack for years?",
+     "choices": [
+      "She felt guilty.",
+      "She was afraid of the sea.",
+      "He had been rude to her."
+     ],
+     "answer": "She felt guilty.",
+     "why": "كانت تشعر بالذنب بسبب يده."
+    },
+    {
+     "q": "What was on the radio at ten that night?",
+     "choices": [
+      "music and an advertisement",
+      "a short weather report",
+      "a story about fishing"
+     ],
+     "answer": "music and an advertisement",
+     "why": "سمع جاك موسيقى راقصة وإعلانًا عن فندق كرين."
+    },
+    {
+     "q": "Why did Mr. Crane want the boat to go out?",
+     "choices": [
+      "He needed fish for his party.",
+      "He wanted to test the boat.",
+      "He had lost something at sea."
+     ],
+     "answer": "He needed fish for his party.",
+     "why": "كان فندقه سيُفتتح في اليوم التالي ويريد سمكًا طازجًا."
+    }
+   ],
+   "words": [
+    {
+     "en": "avoid",
+     "ar": "يتجنب"
+    },
+    {
+     "en": "advertisement",
+     "ar": "إعلان"
+    },
+    {
+     "en": "guests",
+     "ar": "ضيوف"
+    },
+    {
+     "en": "blamed",
+     "ar": "لام"
+    },
+    {
+     "en": "carefully",
+     "ar": "بحذر"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

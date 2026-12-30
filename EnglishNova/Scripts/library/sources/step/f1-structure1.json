@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "By the time we reached the station, the train ____.",
+    "choices": [
+     "had left",
+     "has left",
+     "leaves",
+     "was leave"
+    ],
+    "answer": "had left",
+    "why": "حدث سبق حدثًا ماضيًا آخر، فنستعمل الماضي التام."
+   },
+   {
+    "q": "She has lived in this building ____ 2012.",
+    "choices": [
+     "since",
+     "for",
+     "from",
+     "during"
+    ],
+    "answer": "since",
+    "why": "تأتي since مع نقطة بداية زمنية وfor مع المدة."
+   },
+   {
+    "q": "If it ____ tomorrow, we will move the party indoors.",
+    "choices": [
+     "rains",
+     "will rain",
+     "rained",
+     "would rain"
+    ],
+    "answer": "rains",
+    "why": "بعد if في الشرط الأول يأتي المضارع البسيط."
+   },
+   {
+    "q": "My brother is ____ engineer in a small company.",
+    "choices": [
+     "an",
+     "a",
+     "the",
+     "some"
+    ],
+    "answer": "an",
+    "why": "تبدأ engineer بصوت علة فتسبقها an."
+   },
+   {
+    "q": "The man ____ car was stolen called the police.",
+    "choices": [
+     "whose",
+     "who",
+     "which",
+     "whom"
+    ],
+    "answer": "whose",
+    "why": "تدل whose على الملكية: سيارته."
+   },
+   {
+    "q": "This road is ____ than the one we took yesterday.",
+    "choices": [
+     "narrower",
+     "narrow",
+     "more narrower",
+     "narrowest"
+    ],
+    "answer": "narrower",
+    "why": "المقارنة بين اثنين تحتاج إلى صيغة التفضيل بإضافة er فقط."
+   },
+   {
+    "q": "These carpets ____ by hand in the mountains.",
+    "choices": [
+     "are made",
+     "make",
+     "are making",
+     "made"
+    ],
+    "answer": "are made",
+    "why": "السجاد يُصنع ولا يصنع، فالمبني للمجهول هو الصحيح."
+   },
+   {
+    "q": "You ____ touch that wire; it is dangerous.",
+    "choices": [
+     "must not",
+     "do not have to",
+     "would not",
+     "need"
+    ],
+    "answer": "must not",
+    "why": "المقصود المنع لا عدم الوجوب."
+   },
+   {
+    "q": "He apologized for ____ late.",
+    "choices": [
+     "being",
+     "be",
+     "to be",
+     "been"
+    ],
+    "answer": "being",
+    "why": "بعد حرف الجر يأتي الفعل مع ing."
+   },
+   {
+    "q": "Neither the teacher nor the students ____ ready.",
+    "choices": [
+     "were",
+     "was",
+     "is",
+     "be"
+    ],
+    "answer": "were",
+    "why": "مع neither nor يتبع الفعل الاسم الأقرب، وهو جمع."
+   },
+   {
+    "q": "We stayed at home ____ the weather was terrible.",
+    "choices": [
+     "because",
+     "because of",
+     "although",
+     "despite"
+    ],
+    "answer": "because",
+    "why": "بعدها جملة كاملة، فنستعمل because لا because of."
+   },
+   {
+    "q": "She is very good ____ solving problems.",
+    "choices": [
+     "at",
+     "in",
+     "on",
+     "with"
+    ],
+    "answer": "at",
+    "why": "الصفة good يتبعها at مع المهارات."
+   },
+   {
+    "q": "How ____ sugar do you take in your coffee?",
+    "choices": [
+     "much",
+     "many",
+     "few",
+     "lots"
+    ],
+    "answer": "much",
+    "why": "السكر غير معدود فيأتي معه much."
+   },
+   {
+    "q": "I would rather ____ at home tonight.",
+    "choices": [
+     "stay",
+     "to stay",
+     "staying",
+     "stayed"
+    ],
+    "answer": "stay",
+    "why": "بعد would rather يأتي الفعل المجرد."
+   },
+   {
+    "q": "The lights went out while they ____ dinner.",
+    "choices": [
+     "were having",
+     "have",
+     "are having",
+     "will have"
+    ],
+    "answer": "were having",
+    "why": "حدث مستمر في الماضي بعد while قطعه حدث آخر."
+   }
+  ]
+ },
+ "log": []
+}

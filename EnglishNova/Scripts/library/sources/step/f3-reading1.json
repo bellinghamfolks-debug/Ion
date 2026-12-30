@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "What Thunder Tells You",
+  "passage": "Light travels so fast that we see a flash of lightning at almost the same moment it happens. Sound is much slower. It needs about three seconds to cover one kilometer, or roughly five seconds for a mile. This difference gives everyone a simple way to judge how far away a storm is.\nWhen you notice the flash, or when someone beside you says that there was one, begin to count the seconds. Stop when you hear the thunder, and divide the number by three. If you counted nine, the lightning was about three kilometers away. If you do this several times and the numbers grow smaller, the storm is moving toward you.\nThunder itself is made by heat. A lightning bolt warms the air around it in a tiny fraction of a second, and the air expands so violently that it creates a shock wave. Close to the storm, this sounds like a sharp crack. From a distance it becomes a long, low rumble, because the sound from different parts of the bolt reaches your ears at different times.\nCounting, however, does not tell you that you are safe. Lightning can strike several kilometers from the rain. The usual advice is clear: if you can hear thunder at all, go inside a building or a car with a hard roof, and wait half an hour after the last thunder before you go out again.",
+  "quiz": [
+   {
+    "q": "What does the passage teach the reader to do?",
+    "choices": [
+     "estimate the distance of a storm",
+     "measure the temperature of lightning",
+     "protect a building from lightning",
+     "predict tomorrow's weather exactly"
+    ],
+    "answer": "estimate the distance of a storm",
+    "why": "الفقرتان الأولى والثانية تشرحان حساب بُعد العاصفة."
+   },
+   {
+    "q": "Why do we see lightning before we hear thunder?",
+    "choices": [
+     "Light is faster than sound.",
+     "Thunder begins several seconds later.",
+     "The rain makes the sound slower.",
+     "Our eyes work better than our ears."
+    ],
+    "answer": "Light is faster than sound.",
+    "why": "يصل الضوء فورًا تقريبًا أما الصوت فأبطأ بكثير."
+   },
+   {
+    "q": "If you count twelve seconds, how far away was the lightning?",
+    "choices": [
+     "about four kilometers",
+     "about three kilometers",
+     "about twelve kilometers",
+     "about thirty-six kilometers"
+    ],
+    "answer": "about four kilometers",
+    "why": "نقسم اثني عشر على ثلاثة فيكون الناتج أربعة."
+   },
+   {
+    "q": "What does it mean if the numbers become smaller?",
+    "choices": [
+     "The storm is getting closer.",
+     "The storm is becoming weaker.",
+     "The lightning is less hot than before.",
+     "You are counting much too quickly."
+    ],
+    "answer": "The storm is getting closer.",
+    "why": "تقل الثواني كلما اقتربت العاصفة."
+   },
+   {
+    "q": "What produces the sound of thunder?",
+    "choices": [
+     "air that suddenly expands",
+     "two clouds that touch each other",
+     "rain that falls on hot ground",
+     "wind that blows through trees"
+    ],
+    "answer": "air that suddenly expands",
+    "why": "يسخن الهواء فجأة ويتمدد بعنف فيحدث موجة صدم."
+   },
+   {
+    "q": "The word \"rumble\" in the third paragraph describes a sound that is",
+    "choices": [
+     "deep and continuous",
+     "short and very sharp",
+     "high and musical",
+     "too quiet to hear"
+    ],
+    "answer": "deep and continuous",
+    "why": "ورد أنه طويل ومنخفض."
+   },
+   {
+    "q": "Why does distant thunder last longer?",
+    "choices": [
+     "Its sounds arrive at different times.",
+     "The lightning continues to shine.",
+     "The storm is moving very slowly.",
+     "The air near the storm is colder."
+    ],
+    "answer": "Its sounds arrive at different times.",
+    "why": "يصل صوت أجزاء الصاعقة المختلفة في أوقات مختلفة."
+   },
+   {
+    "q": "What warning is given in the last paragraph?",
+    "choices": [
+     "Lightning may strike away from the rain.",
+     "A car with a hard roof is dangerous.",
+     "Counting makes people lose time.",
+     "Storms always return after half an hour."
+    ],
+    "answer": "Lightning may strike away from the rain.",
+    "why": "قد تضرب الصاعقة على بعد كيلومترات من المطر."
+   },
+   {
+    "q": "When is it considered safe to go outside again?",
+    "choices": [
+     "thirty minutes after the last thunder",
+     "as soon as the rain has stopped",
+     "when you have counted to thirty",
+     "after the first flash of lightning"
+    ],
+    "answer": "thirty minutes after the last thunder",
+    "why": "النصيحة أن تنتظر نصف ساعة بعد آخر رعد."
+   },
+   {
+    "q": "Who could use the method without seeing the flash?",
+    "choices": [
+     "someone who is told about it",
+     "someone who is far from any storm",
+     "someone who cannot hear thunder",
+     "someone who measures the wind"
+    ],
+    "answer": "someone who is told about it",
+    "why": "يذكر النص أن شخصًا بجانبك قد يخبرك بحدوث الوميض."
+   }
+  ]
+ },
+ "log": []
+}

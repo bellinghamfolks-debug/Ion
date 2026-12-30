@@ -1,0 +1,587 @@
+{
+ "doc": [
+  {
+   "title": "A List of Sounds",
+   "titleAr": "قائمة أصوات",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is Friday evening. The café is empty.",
+     "ar": "مساء الجمعة. المقهى خالٍ."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Read me one more page.",
+     "ar": "اقرئي لي صفحة أخرى."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"Sunday. The baker sings. He sings badly.\"",
+     "ar": "«الأحد. الخباز يغني. غناؤه سيئ»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's true! He is terrible!",
+     "ar": "هذا صحيح! إنه سيئ جدًا!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"Monday. Rain on the boats. My favorite.\"",
+     "ar": "«الاثنين. المطر على القوارب. صوتي المفضل»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "This isn't a secret. It's a list of sounds.",
+     "ar": "هذا ليس سرًا. إنها قائمة أصوات."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But why? We all hear these sounds.",
+     "ar": "لكن لماذا؟ كلنا نسمع هذه الأصوات."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Is there a last page?",
+     "ar": "هل هناك صفحة أخيرة؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Yes. \"Today I can't hear the birds.\"",
+     "ar": "نعم. «اليوم لا أسمع الطيور»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "\"No birds.\" That was on the first page too.",
+     "ar": "«لا طيور». كان ذلك في الصفحة الأولى أيضًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Omar, there are birds every morning. Lots of birds.",
+     "ar": "عمر، هناك طيور كل صباح. طيور كثيرة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "So the birds sing, but the writer can't hear them.",
+     "ar": "إذن الطيور تغرّد، لكن الكاتب لا يسمعها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Who in this town can't hear well?",
+     "ar": "من في هذه البلدة لا يسمع جيدًا؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They both think of the same person.",
+     "ar": "يفكران معًا في الشخص نفسه."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the notebook?",
+     "choices": [
+      "a list of sounds",
+      "a list of names",
+      "a book of songs"
+     ],
+     "answer": "a list of sounds",
+     "why": "قال عمر إنها قائمة أصوات."
+    },
+    {
+     "q": "What does Omar say about the baker?",
+     "choices": [
+      "He sings badly.",
+      "He makes good bread.",
+      "He has a boat."
+     ],
+     "answer": "He sings badly.",
+     "why": "وافق على ما في الدفتر: غناؤه سيئ جدًا."
+    },
+    {
+     "q": "What do they understand at the end?",
+     "choices": [
+      "The writer has a hearing problem.",
+      "There are no birds in town.",
+      "The writer is the baker."
+     ],
+     "answer": "The writer has a hearing problem.",
+     "why": "الطيور تغرّد كل صباح والكاتب لا يسمعها."
+    }
+   ],
+   "words": [
+    {
+     "en": "empty",
+     "ar": "خالٍ"
+    },
+    {
+     "en": "terrible",
+     "ar": "سيئ جدًا"
+    },
+    {
+     "en": "secret",
+     "ar": "سر"
+    },
+    {
+     "en": "favorite",
+     "ar": "مفضل"
+    },
+    {
+     "en": "birds",
+     "ar": "طيور"
+    }
+   ]
+  },
+  {
+   "title": "Mrs. Reed Knows",
+   "titleAr": "السيدة ريد تعرف",
+   "lines": [
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Mrs. Reed, is the notebook Ben's?",
+     "ar": "سيدة ريد، هل الدفتر لبن؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Sit down, Lina. Yes, I think it is.",
+     "ar": "اجلسي يا لينا. نعم، أظن ذلك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Why did you say no?",
+     "ar": "لماذا قلتِ لا؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Because it's his secret, not mine.",
+     "ar": "لأنه سره لا سري."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Is he losing his hearing?",
+     "ar": "هل يفقد سمعه؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I think so. He doesn't answer the phone now.",
+     "ar": "أظن ذلك. لم يعد يرد على الهاتف."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "He called me Tina.",
+     "ar": "ناداني تينا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He called me \"Mr. Reed\" last week!",
+     "ar": "وناداني الأسبوع الماضي «السيد ريد»!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Does he have a doctor? Does he have a family?",
+     "ar": "هل لديه طبيب؟ هل لديه عائلة؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "His sister is dead. He lives alone.",
+     "ar": "أخته متوفاة. وهو يعيش وحده."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then he has us.",
+     "ar": "إذن لديه نحن."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He's a proud man, dear. Be careful.",
+     "ar": "إنه رجل عزيز النفس يا عزيزتي. كوني حذرة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I want to give him the notebook tomorrow.",
+     "ar": "أريد أن أعطيه الدفتر غدًا."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "But in the morning, the notebook is not on the table.",
+     "ar": "لكن في الصباح ليس الدفتر على الطاولة."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did Mrs. Reed say no before?",
+     "choices": [
+      "It was Ben's secret.",
+      "She didn't like Lina.",
+      "She was tired."
+     ],
+     "answer": "It was Ben's secret.",
+     "why": "قالت إنه سره هو لا سرها."
+    },
+    {
+     "q": "How does Mrs. Reed know about Ben's problem?",
+     "choices": [
+      "He doesn't answer the phone.",
+      "He told her on Monday.",
+      "His sister called her."
+     ],
+     "answer": "He doesn't answer the phone.",
+     "why": "لاحظت أنه لم يعد يرد على الهاتف."
+    },
+    {
+     "q": "What happens in the morning?",
+     "choices": [
+      "The notebook is gone.",
+      "Ben comes to the house.",
+      "Lina goes home."
+     ],
+     "answer": "The notebook is gone.",
+     "why": "لم يعد الدفتر على الطاولة."
+    }
+   ],
+   "words": [
+    {
+     "en": "hearing",
+     "ar": "سمع"
+    },
+    {
+     "en": "answer the phone",
+     "ar": "يرد على الهاتف"
+    },
+    {
+     "en": "alone",
+     "ar": "وحيدًا"
+    },
+    {
+     "en": "proud",
+     "ar": "عزيز النفس"
+    },
+    {
+     "en": "careful",
+     "ar": "حذر"
+    }
+   ]
+  },
+  {
+   "title": "No Bell on Tuesday",
+   "titleAr": "ثلاثاء بلا جرس",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Tuesday, ten past six. There is no bell today.",
+     "ar": "الثلاثاء، السادسة وعشر دقائق. لا جرس اليوم."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Something is wrong. Run!",
+     "ar": "هناك خطب ما. أسرع!"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Ben! Ben! He can't hear us.",
+     "ar": "بن! بن! إنه لا يسمعنا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Look for a light. There, at the top of the stairs!",
+     "ar": "ابحث عن ضوء. هناك، في أعلى الدرج!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Lina? Omar? Why are you here?",
+     "ar": "لينا؟ عمر؟ لماذا أنتما هنا؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "You didn't ring the bell. Are you all right?",
+     "ar": "لم تدق الجرس. هل أنت بخير؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I rang it. I rang it three times.",
+     "ar": "دققته. دققته ثلاث مرات."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "No, Ben. There was no bell.",
+     "ar": "لا يا بن. لم يكن هناك جرس."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "The rope is broken, then. And I didn't know.",
+     "ar": "الحبل مقطوع إذن. ولم أعرف."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben sits down on the stairs. The yellow notebook is in his hand.",
+     "ar": "يجلس بن على الدرج والدفتر الأصفر في يده."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "You took it from the kitchen?",
+     "ar": "أأخذته من المطبخ؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Mrs. Reed gave it to me. It is my book of sounds.",
+     "ar": "أعطتني إياه السيدة ريد. إنه كتاب أصواتي."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "But why do you write them?",
+     "ar": "لكن لماذا تكتبها؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "The sounds are leaving me. I want to keep them.",
+     "ar": "الأصوات تتركني. أريد أن أحتفظ بها."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why do Lina and Omar run to the school?",
+     "choices": [
+      "The bell doesn't ring.",
+      "They see a fire.",
+      "They are late for class."
+     ],
+     "answer": "The bell doesn't ring.",
+     "why": "لم يدق الجرس في موعده فخافا على بن."
+    },
+    {
+     "q": "Why was there no bell?",
+     "choices": [
+      "The rope was broken.",
+      "Ben was asleep.",
+      "It was Sunday."
+     ],
+     "answer": "The rope was broken.",
+     "why": "انقطع الحبل ولم ينتبه بن لأنه لا يسمع."
+    },
+    {
+     "q": "Why does Ben write the sounds?",
+     "choices": [
+      "He wants to remember them.",
+      "He wants to sell a book.",
+      "He is learning music."
+     ],
+     "answer": "He wants to remember them.",
+     "why": "الأصوات تتركه ويريد أن يحتفظ بها."
+    }
+   ],
+   "words": [
+    {
+     "en": "wrong",
+     "ar": "خطأ"
+    },
+    {
+     "en": "at the top of",
+     "ar": "في أعلى"
+    },
+    {
+     "en": "rope",
+     "ar": "حبل"
+    },
+    {
+     "en": "broken",
+     "ar": "مقطوع"
+    },
+    {
+     "en": "keep",
+     "ar": "يحتفظ بـ"
+    }
+   ]
+  },
+  {
+   "title": "The Notebook Club",
+   "titleAr": "نادي الدفتر",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is December. Four friends sit in the café.",
+     "ar": "نحن في ديسمبر. أربعة أصدقاء يجلسون في المقهى."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Well, Ben? How are your new hearing aids?",
+     "ar": "حسنًا يا بن؟ كيف سماعتاك الجديدتان؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Loud! Omar, you wash cups like a drummer.",
+     "ar": "صاخبتان! عمر، أنت تغسل الفناجين كعازف طبول."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Thank you!",
+     "ar": "شكرًا!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And the birds? Can you hear the birds?",
+     "ar": "والطيور؟ هل تسمع الطيور؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Not all of them. But this morning, I heard one.",
+     "ar": "ليس كلها. لكني سمعت هذا الصباح واحدًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Write it down, then!",
+     "ar": "دوّنه إذن!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I did. But now I want you to write too.",
+     "ar": "فعلت. لكني أريد الآن أن تكتبوا أنتم أيضًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Me? What can I write?",
+     "ar": "أنا؟ ماذا أكتب؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "One sound every day. We are the Notebook Club.",
+     "ar": "صوتًا واحدًا كل يوم. نحن نادي الدفتر."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I have one. \"December. Four friends, laughing.\"",
+     "ar": "عندي واحد. «ديسمبر. أربعة أصدقاء يضحكون»."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Lina turns to the front of the notebook. She stops.",
+     "ar": "تقلب لينا إلى أول الدفتر، ثم تتوقف."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Ben, two pages here are stuck together.",
+     "ar": "بن، هنا صفحتان ملتصقتان."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Really? It was my sister's notebook, long ago.",
+     "ar": "حقًا؟ كان دفتر أختي منذ زمن بعيد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "There's something inside. It isn't your writing!",
+     "ar": "هناك شيء في الداخل. إنه ليس خطك!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Ben have now?",
+     "choices": [
+      "hearing aids",
+      "a new school bell",
+      "a drum"
+     ],
+     "answer": "hearing aids",
+     "why": "سألته السيدة ريد عن سماعتيه الجديدتين."
+    },
+    {
+     "q": "What must each club member do?",
+     "choices": [
+      "write one sound a day",
+      "ring the bell every morning",
+      "wash the cups"
+     ],
+     "answer": "write one sound a day",
+     "why": "طلب بن أن يكتب كل واحد صوتًا كل يوم."
+    },
+    {
+     "q": "What does Lina find at the end?",
+     "choices": [
+      "writing by another person",
+      "a letter from Amman",
+      "an empty page"
+     ],
+     "answer": "writing by another person",
+     "why": "خط ليس خط بن بين صفحتين ملتصقتين."
+    }
+   ],
+   "words": [
+    {
+     "en": "hearing aids",
+     "ar": "سماعات طبية"
+    },
+    {
+     "en": "loud",
+     "ar": "صاخب"
+    },
+    {
+     "en": "laughing",
+     "ar": "يضحك"
+    },
+    {
+     "en": "stuck together",
+     "ar": "ملتصقان"
+    },
+    {
+     "en": "long ago",
+     "ar": "منذ زمن بعيد"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

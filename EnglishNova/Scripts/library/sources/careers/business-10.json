@@ -1,0 +1,229 @@
+{
+ "doc": {
+  "title": "Working with a team abroad",
+  "titleAr": "العمل مع فريق في بلد آخر",
+  "lines": [
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "Kenji, can I ask you something a little awkward?",
+    "ar": "هل أسألك عن أمر محرج قليلًا يا كينجي؟"
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "Please do. I'd rather hear it from you than guess.",
+    "ar": "تفضلي. أفضّل أن أسمعه منك على أن أخمّن."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "On Tuesday I asked whether the first of May was possible, and you said, \"It may be a little difficult.\"",
+    "ar": "سألت يوم الثلاثاء هل الأول من مايو ممكن، فقلت: «قد يكون صعبًا بعض الشيء»."
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "I remember.",
+    "ar": "أتذكر."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "My team heard, \"Difficult, but yes.\" We've already told the client.",
+    "ar": "فهم فريقي: «صعب، لكن نعم». وقد أبلغنا العميل بالفعل."
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "Ah. I'm afraid I meant no.",
+    "ar": "آه. أخشى أنني كنت أقصد لا."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "That's what I was beginning to suspect. Why didn't you simply say so?",
+    "ar": "هذا ما بدأت أشك فيه. لماذا لم تقلها ببساطة؟"
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "There were eleven people on the call. In my office, a flat no in front of everyone sounds harsh.",
+    "ar": "كان في المكالمة أحد عشر شخصًا. في مكتبي تبدو كلمة لا الصريحة أمام الجميع قاسية."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "And in mine, silence after a question counts as agreement. We were bound to collide.",
+    "ar": "وفي مكتبي يُعد الصمت بعد السؤال موافقة. كان لا بد أن نصطدم."
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "Could we agree on something simple? Next time, ask me for a date instead of a yes.",
+    "ar": "هل نتفق على شيء بسيط؟ في المرة القادمة اطلبي مني تاريخًا بدل نعم."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "So not \"Can you do it?\" but \"When can you do it?\"",
+    "ar": "أي ليس «هل يمكنك؟» بل «متى يمكنك؟»"
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "That way I can be honest without refusing anyone.",
+    "ar": "هكذا أكون صادقًا دون أن أرفض أحدًا."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "I like that. And I'll write to you privately before big meetings.",
+    "ar": "يعجبني ذلك. وسأراسلك على انفراد قبل الاجتماعات الكبيرة."
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "It would also help if we moved the call. It's nine at night here, and my daughter wants her story.",
+    "ar": "سيساعد أيضًا أن نغيّر موعد المكالمة. الساعة هنا التاسعة ليلًا، وابنتي تنتظر حكايتها."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "You should have told us months ago!",
+    "ar": "كان عليك أن تخبرنا منذ أشهر!"
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "I did. I said the hour was \"interesting\".",
+    "ar": "أخبرتكم. قلت إن الموعد «مثير للاهتمام»."
+   },
+   {
+    "speaker": "Rania",
+    "voice": "us-female",
+    "text": "Right. I'm going to need a dictionary for you. Now then: when can you do it?",
+    "ar": "حسنًا. سأحتاج إلى قاموس خاص بك. والآن: متى يمكنك إنجازه؟"
+   },
+   {
+    "speaker": "Kenji",
+    "voice": "young-male",
+    "text": "The twentieth of May, and that's a real yes.",
+    "ar": "العشرين من مايو، وهذه نعم حقيقية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Kenji mean by \"a little difficult\"?",
+    "choices": [
+     "He was refusing politely.",
+     "He needed one more person.",
+     "He was agreeing with doubts."
+    ],
+    "answer": "He was refusing politely.",
+    "why": "قال لاحقًا I meant no، فالعبارة كانت رفضًا مهذبًا."
+   },
+   {
+    "q": "Why had Rania's team told the client?",
+    "choices": [
+     "They took his words as a yes.",
+     "Kenji had signed a contract.",
+     "The client had insisted."
+    ],
+    "answer": "They took his words as a yes.",
+    "why": "فهموا العبارة على أنها صعب لكن ممكن."
+   },
+   {
+    "q": "What do they decide to ask in future?",
+    "choices": [
+     "when the work can be done",
+     "who can do the work",
+     "whether everyone agrees"
+    ],
+    "answer": "when the work can be done",
+    "why": "السؤال عن التاريخ يسمح بجواب صادق دون رفض مباشر."
+   },
+   {
+    "q": "What does Kenji's word \"interesting\" really show?",
+    "choices": [
+     "The meeting time was bad for him.",
+     "He enjoyed the late calls.",
+     "The topic was new to him."
+    ],
+    "answer": "The meeting time was bad for him.",
+    "why": "كانت شكوى مهذبة من موعد يقع في التاسعة ليلًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "awkward",
+    "ar": "محرج"
+   },
+   {
+    "en": "suspect",
+    "ar": "يشك في"
+   },
+   {
+    "en": "harsh",
+    "ar": "قاسٍ"
+   },
+   {
+    "en": "silence",
+    "ar": "صمت"
+   },
+   {
+    "en": "collide",
+    "ar": "يصطدم"
+   },
+   {
+    "en": "refusing",
+    "ar": "رفض"
+   },
+   {
+    "en": "privately",
+    "ar": "على انفراد"
+   },
+   {
+    "en": "dictionary",
+    "ar": "قاموس"
+   }
+  ],
+  "goalAr": "تتعامل مع اختلاف التوقيت والأسلوب بين فريقين، وتسأل بدل أن تفترض.",
+  "phrases": [
+   {
+    "en": "can I ask you something a little awkward?",
+    "ar": "هل أسألك عن أمر محرج قليلًا؟"
+   },
+   {
+    "en": "It may be a little difficult.",
+    "ar": "قد يكون صعبًا بعض الشيء."
+   },
+   {
+    "en": "I'm afraid I meant no.",
+    "ar": "أخشى أنني كنت أقصد لا."
+   },
+   {
+    "en": "Why didn't you simply say so?",
+    "ar": "لماذا لم تقلها ببساطة؟"
+   },
+   {
+    "en": "counts as agreement",
+    "ar": "يُعد موافقة"
+   },
+   {
+    "en": "Could we agree on something simple?",
+    "ar": "هل نتفق على شيء بسيط؟"
+   },
+   {
+    "en": "It would also help if",
+    "ar": "سيساعد أيضًا أن"
+   },
+   {
+    "en": "You should have told us",
+    "ar": "كان عليك أن تخبرنا"
+   }
+  ],
+  "roleplay": "A colleague in another country gave you an unclear answer about a deadline; the tutor is that colleague and avoids saying no."
+ },
+ "log": []
+}

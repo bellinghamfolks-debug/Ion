@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Work and Success",
+  "titleAr": "تعابير عن العمل والنجاح",
+  "kind": "idiom",
+  "items": [
+   {
+    "en": "get the hang of",
+    "ar": "يتقن بعد تدريب",
+    "level": "B2",
+    "ex": "It took me a week to get the hang of the keyboard.",
+    "exAr": "احتجت إلى أسبوع لأتقن استعمال لوحة المفاتيح.",
+    "noteAr": "بعد of اسم أو فعل مع ing."
+   },
+   {
+    "en": "learn the ropes",
+    "ar": "يتعلم أساسيات العمل",
+    "level": "B2",
+    "ex": "Give the new girl time to learn the ropes.",
+    "exAr": "امنح الموظفة الجديدة وقتًا لتتعلم أساسيات العمل.",
+    "noteAr": "لوظيفة أو مكان جديد."
+   },
+   {
+    "en": "think outside the box",
+    "ar": "يفكر بطريقة مبتكرة",
+    "level": "B2",
+    "ex": "We need people who think outside the box.",
+    "exAr": "نحتاج إلى أشخاص يفكرون بطريقة مبتكرة.",
+    "noteAr": "استُهلكت كثيرًا في إعلانات الوظائف."
+   },
+   {
+    "en": "back to square one",
+    "ar": "العودة إلى نقطة الصفر",
+    "level": "B2",
+    "ex": "The file was deleted, so we're back to square one.",
+    "exAr": "حُذف الملف فعدنا إلى نقطة الصفر.",
+    "noteAr": "للخيبة بعد جهد."
+   },
+   {
+    "en": "go the extra mile",
+    "ar": "يبذل جهدًا أكبر من المطلوب",
+    "level": "B2",
+    "ex": "Our nurses always go the extra mile.",
+    "exAr": "يبذل ممرضونا دائمًا أكثر مما هو مطلوب.",
+    "noteAr": "مدح ممتاز في رسالة شكر أو سيرة ذاتية."
+   },
+   {
+    "en": "hit the nail on the head",
+    "ar": "يصيب كبد الحقيقة",
+    "level": "B2",
+    "ex": "You've hit the nail on the head.",
+    "exAr": "لقد أصبت كبد الحقيقة.",
+    "noteAr": "رد على رأي دقيق."
+   },
+   {
+    "en": "cut corners",
+    "ar": "يتهاون في الجودة للتوفير",
+    "level": "B2",
+    "ex": "They cut corners, and the roof fell in.",
+    "exAr": "تهاونوا في الجودة فانهار السقف.",
+    "noteAr": "نقد دائمًا."
+   },
+   {
+    "en": "a win-win situation",
+    "ar": "وضع يكسب فيه الجميع",
+    "level": "B2",
+    "ex": "You get experience and we get help. It's a win-win situation.",
+    "exAr": "أنت تكسب خبرة ونحن نكسب مساعدة. الجميع رابح.",
+    "noteAr": "شائعة في التفاوض."
+   },
+   {
+    "en": "up in the air",
+    "ar": "غير محسوم بعد",
+    "level": "B2",
+    "ex": "Our travel plans are still up in the air.",
+    "exAr": "خطط سفرنا لم تُحسم بعد.",
+    "noteAr": "بعد فعل be غالبًا."
+   },
+   {
+    "en": "on the same page",
+    "ar": "على اتفاق في الفهم",
+    "level": "B2",
+    "ex": "Let's meet to make sure we're on the same page.",
+    "exAr": "لنجتمع كي نتأكد من أننا متفقون.",
+    "noteAr": "عن الفهم المشترك لا عن الرأي وحده."
+   },
+   {
+    "en": "in the long run",
+    "ar": "على المدى البعيد",
+    "level": "B1",
+    "ex": "Good shoes are cheaper in the long run.",
+    "exAr": "الأحذية الجيدة أرخص على المدى البعيد.",
+    "noteAr": "عكسها in the short run."
+   },
+   {
+    "en": "get the ball rolling",
+    "ar": "يبدأ العمل",
+    "level": "B2",
+    "ex": "I'll ask the first question to get the ball rolling.",
+    "exAr": "سأطرح السؤال الأول لنبدأ.",
+    "noteAr": "لبدء نقاش أو مشروع."
+   },
+   {
+    "en": "have a lot on my plate",
+    "ar": "لديه مشاغل كثيرة",
+    "level": "B2",
+    "ex": "I can't help this week; I have a lot on my plate.",
+    "exAr": "لا أستطيع المساعدة هذا الأسبوع، لديّ مشاغل كثيرة.",
+    "noteAr": "اعتذار مهذب ومقبول في العمل."
+   },
+   {
+    "en": "practice makes perfect",
+    "ar": "التكرار يصنع الإتقان",
+    "level": "B1",
+    "ex": "Read it aloud again. Practice makes perfect.",
+    "exAr": "اقرأها بصوت عالٍ مرة أخرى. بالتكرار تتقن.",
+    "noteAr": "مثل ثابت لا يتغير."
+   },
+   {
+    "en": "a steep learning curve",
+    "ar": "تعلّم سريع وصعب في البداية",
+    "level": "C1",
+    "ex": "My first month here was a steep learning curve.",
+    "exAr": "كان شهري الأول هنا مليئًا بالتعلم الصعب.",
+    "noteAr": "تعني كثرة ما عليك تعلمه بسرعة."
+   },
+   {
+    "en": "pull strings",
+    "ar": "يستخدم الواسطة",
+    "level": "C1",
+    "ex": "Her uncle pulled strings to get her the job.",
+    "exAr": "استخدم عمها الواسطة ليحصل لها على الوظيفة.",
+    "noteAr": "المقابل الأدق لكلمة الواسطة."
+   },
+   {
+    "en": "miss the boat",
+    "ar": "تفوته الفرصة",
+    "level": "B2",
+    "ex": "Apply today, or you'll miss the boat.",
+    "exAr": "قدّم اليوم وإلا فاتتك الفرصة.",
+    "noteAr": "لفرصة لها وقت محدد."
+   },
+   {
+    "en": "too many cooks",
+    "ar": "كثرة المتدخلين تفسد العمل",
+    "level": "C1",
+    "ex": "Six people wrote this letter. Too many cooks!",
+    "exAr": "كتب هذه الرسالة ستة أشخاص. كثرة الطباخين تفسد الطبخة!",
+    "noteAr": "تكملتها spoil the broth، وغالبًا تُحذف."
+   },
+   {
+    "en": "bend over backwards",
+    "ar": "يبذل أقصى جهده لإرضاء غيره",
+    "level": "C1",
+    "ex": "We bent over backwards to keep that client.",
+    "exAr": "بذلنا كل ما في وسعنا لنحتفظ بذلك العميل.",
+    "noteAr": "بعدها to مع الفعل."
+   },
+   {
+    "en": "the last straw",
+    "ar": "القشة التي قصمت ظهر البعير",
+    "level": "B2",
+    "ex": "His third lie was the last straw.",
+    "exAr": "كانت كذبته الثالثة القشة التي قصمت ظهر البعير.",
+    "noteAr": "أصل المثلين واحد تقريبًا."
+   }
+  ]
+ },
+ "log": []
+}

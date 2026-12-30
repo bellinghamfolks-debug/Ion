@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Travel and Transport",
+  "titleAr": "أفعال مركبة للسفر والمواصلات",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "set off",
+    "ar": "ينطلق في رحلة",
+    "level": "B1",
+    "ex": "We set off before sunrise to avoid the heat.",
+    "exAr": "انطلقنا قبل شروق الشمس لنتجنب الحر.",
+    "noteAr": "ماضيها set بلا تغيير."
+   },
+   {
+    "en": "check in",
+    "ar": "يسجّل الوصول",
+    "level": "A2",
+    "ex": "You can check in online the night before.",
+    "exAr": "يمكنك تسجيل الوصول عبر الإنترنت في الليلة السابقة.",
+    "noteAr": "في المطار نقول check in for a flight، وفي الفندق check in at."
+   },
+   {
+    "en": "check out",
+    "ar": "يغادر الفندق، يتفقد",
+    "level": "A2",
+    "ex": "Guests must check out by eleven.",
+    "exAr": "على النزلاء المغادرة قبل الحادية عشرة.",
+    "noteAr": "Check this out! تعني انظر إلى هذا أو جرّبه."
+   },
+   {
+    "en": "see off",
+    "ar": "يودّع مسافرًا",
+    "level": "B1",
+    "ex": "The whole family came to see me off.",
+    "exAr": "جاءت العائلة كلها لتوديعي.",
+    "noteAr": "تنفصل دائمًا بالشخص: see him off."
+   },
+   {
+    "en": "stop over",
+    "ar": "يتوقف أثناء السفر",
+    "level": "B1",
+    "ex": "We stopped over in Doha for one night.",
+    "exAr": "توقفنا في الدوحة ليلة واحدة.",
+    "noteAr": "الاسم stopover."
+   },
+   {
+    "en": "break down",
+    "ar": "يتعطل",
+    "level": "B1",
+    "ex": "Our car broke down in the middle of nowhere.",
+    "exAr": "تعطلت سيارتنا في مكان مقفر.",
+    "noteAr": "للآلات؛ وللناس تعني ينهار باكيًا."
+   },
+   {
+    "en": "speed up",
+    "ar": "يسرّع",
+    "level": "B1",
+    "ex": "The driver sped up when the light turned yellow.",
+    "exAr": "أسرع السائق عندما تحولت الإشارة إلى الصفراء.",
+    "noteAr": "عكسها slow down."
+   },
+   {
+    "en": "slow down",
+    "ar": "يبطئ",
+    "level": "A2",
+    "ex": "Slow down! There's a school ahead.",
+    "exAr": "أبطئ! أمامنا مدرسة.",
+    "noteAr": "نقولها أيضًا لمن يتكلم بسرعة."
+   },
+   {
+    "en": "pull over",
+    "ar": "يوقف السيارة على جانب الطريق",
+    "level": "B1",
+    "ex": "Pull over here, please; I feel sick.",
+    "exAr": "توقف هنا على الجانب من فضلك، أشعر بالغثيان.",
+    "noteAr": "مفيدة مع سائق الأجرة."
+   },
+   {
+    "en": "fill up",
+    "ar": "يملأ الخزان",
+    "level": "B1",
+    "ex": "Fill up before the highway; there's no station for an hour.",
+    "exAr": "املأ الخزان قبل الطريق السريع، فلا محطة لمدة ساعة.",
+    "noteAr": "من دون ذكر الوقود يُفهم المعنى."
+   },
+   {
+    "en": "hold up",
+    "ar": "يؤخّر",
+    "level": "B2",
+    "ex": "Sorry we're late; an accident held us up.",
+    "exAr": "آسفون على التأخر، أخّرنا حادث.",
+    "noteAr": "غالبًا في الماضي أو المبني للمجهول."
+   },
+   {
+    "en": "head for",
+    "ar": "يتجه نحو",
+    "level": "B1",
+    "ex": "They left the hotel and headed for the beach.",
+    "exAr": "غادروا الفندق واتجهوا نحو الشاطئ.",
+    "noteAr": "مثلها make for."
+   },
+   {
+    "en": "get in",
+    "ar": "يصل (قطار أو طائرة)",
+    "level": "B1",
+    "ex": "What time does your train get in?",
+    "exAr": "متى يصل قطارك؟",
+    "noteAr": "لها معنى آخر: يركب السيارة."
+   },
+   {
+    "en": "get around",
+    "ar": "يتنقل",
+    "level": "B1",
+    "ex": "The best way to get around the city is by tram.",
+    "exAr": "أفضل وسيلة للتنقل في المدينة هي الترام.",
+    "noteAr": "البريطانيون يقولون أيضًا get about."
+   },
+   {
+    "en": "drop by",
+    "ar": "يزور زيارة قصيرة",
+    "level": "B1",
+    "ex": "Drop by any time you're in the area.",
+    "exAr": "زرنا في أي وقت تكون فيه قريبًا.",
+    "noteAr": "من دون موعد؛ مثلها stop by."
+   },
+   {
+    "en": "go away",
+    "ar": "يسافر في إجازة، يبتعد",
+    "level": "A2",
+    "ex": "Are you going away this summer?",
+    "exAr": "هل ستسافر هذا الصيف؟",
+    "noteAr": "Go away! كأمر وقحة: ابتعد عني."
+   },
+   {
+    "en": "turn back",
+    "ar": "يعود أدراجه",
+    "level": "B1",
+    "ex": "The road was flooded, so we turned back.",
+    "exAr": "كان الطريق مغمورًا بالماء فعدنا أدراجنا.",
+    "noteAr": "قبل الوصول إلى المقصد، بخلاف go back."
+   },
+   {
+    "en": "pack up",
+    "ar": "يجمع أمتعته",
+    "level": "B1",
+    "ex": "We packed up the tent before the rain.",
+    "exAr": "جمعنا الخيمة قبل المطر.",
+    "noteAr": "تُستعمل أيضًا لنهاية يوم العمل."
+   },
+   {
+    "en": "touch down",
+    "ar": "تهبط (الطائرة)",
+    "level": "B2",
+    "ex": "We touched down ten minutes early.",
+    "exAr": "هبطنا قبل الموعد بعشر دقائق.",
+    "noteAr": "لحظة ملامسة الأرض تحديدًا."
+   },
+   {
+    "en": "stretch out",
+    "ar": "يمدد جسمه",
+    "level": "B2",
+    "ex": "There was no room to stretch out my legs.",
+    "exAr": "لم يكن هناك متسع لأمدد ساقيّ.",
+    "noteAr": "شائعة في وصف المقاعد الضيقة."
+   }
+  ]
+ },
+ "log": []
+}

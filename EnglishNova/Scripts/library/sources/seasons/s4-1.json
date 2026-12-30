@@ -1,0 +1,791 @@
+{
+ "doc": [
+  {
+   "title": "The Voice That Wasn't",
+   "titleAr": "الصوت الذي لم يكن",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "By nine o'clock that night, the message has reached nearly every telephone in Wexley Bay.",
+     "ar": "بحلول التاسعة من تلك الليلة تكون الرسالة قد وصلت إلى كل هاتف تقريبًا في وكسلي باي."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Play it again. I want to hear myself saying something I never said.",
+     "ar": "شغّلوها مرة أخرى. أريد أن أسمعني أقول ما لم أقله قط."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It even has your little laugh at the end. If I didn't know you, I'd believe it.",
+     "ar": "بل فيها ضحكتك القصيرة في آخرها. لو لم أكن أعرفك لصدقتها."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "How can a machine learn a man's laugh?",
+     "ar": "كيف تتعلم آلة ضحكة إنسان؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It needs only a minute of clean recording, and Omar talks on the radio every evening.",
+     "ar": "لا تحتاج إلا إلى دقيقة من تسجيل واضح، وعمر يتحدث على الراديو كل مساء."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Then we gave them the material ourselves.",
+     "ar": "إذن نحن من أعطيناهم المادة بأنفسنا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I had eleven customers today instead of eighty. A woman I've known for years asked me who had died.",
+     "ar": "جاءني اليوم أحد عشر زبونًا بدل ثمانين. سألتني امرأة أعرفها منذ سنوات من الذي مات."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "And what did you tell her?",
+     "ar": "وماذا قلت لها؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That the water is fine, that I drink it myself. She looked at my cup as if it might bite her.",
+     "ar": "قلت إن الماء سليم وإنني أشربه بنفسي. نظرت إلى كوبي كأنه قد يعضها."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "We should explain it on air tomorrow. People trust what they hear from us.",
+     "ar": "علينا أن نوضح الأمر على الهواء غدًا. الناس يثقون بما يسمعونه منا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That's exactly what worries me. They trusted what they heard this time as well.",
+     "ar": "هذا بالضبط ما يقلقني. لقد وثقوا بما سمعوه هذه المرة أيضًا."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The next evening, Omar speaks for four minutes, calmly and clearly.",
+     "ar": "في المساء التالي يتحدث عمر أربع دقائق بهدوء ووضوح."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "So if a message frightens you, call the person before you call your neighbors.",
+     "ar": "فإذا أخافتكم رسالة فاتصلوا بصاحبها قبل أن تتصلوا بجيرانكم."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That was well said. I think it will be forgotten by the weekend.",
+     "ar": "كلام جميل. أظن أن الأمر سيُنسى قبل نهاية الأسبوع."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The telephone lights up. Six people are waiting on the line.",
+     "ar": "يضيء الهاتف. ستة أشخاص ينتظرون على الخط."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Harbor Radio, good evening. Yes, we did say that the first message was false.",
+     "ar": "راديو الميناء، مساء الخير. نعم، قلنا إن الرسالة الأولى كاذبة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The second message? What second message?",
+     "ar": "الرسالة الثانية؟ أي رسالة ثانية؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Why are you all looking at me?",
+     "ar": "لماذا تنظرون إليّ جميعًا؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Because it's your voice this time, Ben. You've just told the whole town that the school is being sold.",
+     "ar": "لأنه صوتك هذه المرة يا بن. لقد أخبرتَ البلدة كلها للتو أن المدرسة ستُباع."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Sold? To whom?",
+     "ar": "تُباع؟ لمن؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "To the fishermen, according to you. And you said that they had paid you to keep quiet.",
+     "ar": "للصيادين على حد قولك. وقلتَ إنهم دفعوا لك كي تسكت."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Outside, a stone hits the wall of the studio, and somebody runs away.",
+     "ar": "في الخارج يصطدم حجر بجدار الاستوديو ويهرب أحدهم."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How could someone copy Omar's voice?",
+     "choices": [
+      "by using recordings of the show",
+      "by asking him to read a text",
+      "by calling the café many times"
+     ],
+     "answer": "by using recordings of the show",
+     "why": "يتحدث عمر على الراديو كل مساء، ودقيقة واضحة تكفي."
+    },
+    {
+     "q": "What does Lina worry about?",
+     "choices": [
+      "People believe whatever they hear.",
+      "Nobody listens to the radio.",
+      "Omar speaks too quickly on air."
+     ],
+     "answer": "People believe whatever they hear.",
+     "why": "قالت إنهم وثقوا بما سمعوه هذه المرة أيضًا."
+    },
+    {
+     "q": "What does the second message claim?",
+     "choices": [
+      "The school has been sold in secret.",
+      "The fishermen are all leaving the town.",
+      "The radio station is closing down."
+     ],
+     "answer": "The school has been sold in secret.",
+     "why": "بصوت بن: المدرسة تُباع للصيادين وقد دفعوا له ليسكت."
+    }
+   ],
+   "words": [
+    {
+     "en": "recording",
+     "ar": "تسجيل"
+    },
+    {
+     "en": "customers",
+     "ar": "زبائن"
+    },
+    {
+     "en": "calmly",
+     "ar": "بهدوء"
+    },
+    {
+     "en": "frightens",
+     "ar": "يخيف"
+    },
+    {
+     "en": "false",
+     "ar": "كاذب"
+    }
+   ]
+  },
+  {
+   "title": "Everybody Knows",
+   "titleAr": "الجميع يعرف",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "In the bakery queue on Saturday, two people who have shared a garden wall for thirty years are not speaking.",
+     "ar": "في طابور المخبز يوم السبت لا يتكلم جاران يفصل بين حديقتيهما جدار واحد منذ ثلاثين سنة."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "Good morning, Jack. Bought any schools lately?",
+     "ar": "صباح الخير يا جاك. هل اشتريت مدارس مؤخرًا؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "It was a fake, Helen. Ben told you so on the radio himself.",
+     "ar": "كانت مزيفة يا هيلين. قال لك بن ذلك بنفسه على الراديو."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "He would say that, wouldn't he? There's no smoke without fire.",
+     "ar": "بالطبع سيقول ذلك، أليس كذلك؟ لا دخان من دون نار."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Excuse me, but there is smoke without fire these days. Anybody can make it in ten minutes.",
+     "ar": "عفوًا، لكن الدخان يوجد اليوم من دون نار. يستطيع أي شخص أن يصنعه في عشر دقائق."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "And you'd know all about that, dear. You're the clever one with the machines.",
+     "ar": "وأنتِ أدرى بذلك يا عزيزتي. فأنتِ الذكية صاحبة الأجهزة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The shop goes quiet. Lina leaves without her bread.",
+     "ar": "يصمت المتجر. وتغادر لينا دون خبزها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What did she mean, \"the one with the machines\"?",
+     "ar": "ماذا قصدت بقولها «صاحبة الأجهزة»؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Think about it. The messages began after I arrived, I record everybody, and I'm not from here.",
+     "ar": "فكر في الأمر. بدأت الرسائل بعد مجيئي، وأنا أسجل الجميع، ولست من هنا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You arrived two years ago!",
+     "ar": "لقد جئتِ قبل سنتين!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "In this town, that's this morning.",
+     "ar": "في هذه البلدة يُعد ذلك هذا الصباح."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Sit down, both of you. There's a third one, and this time it's me.",
+     "ar": "اجلسا أنتما الاثنان. هناك رسالة ثالثة، وهذه المرة بصوتي أنا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What are you supposed to have said?",
+     "ar": "وماذا يُفترض أنك قلتِ؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That Jack Moran was drunk on the night of the Kestrel, and that I'd kept it secret for his sake.",
+     "ar": "إن جاك موران كان مخمورًا ليلة الكستريل، وإنني أخفيت ذلك من أجله."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's cruel. Has he heard it?",
+     "ar": "هذا قاسٍ. هل سمعها؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He knocked on my door at seven. He didn't ask whether it was true. He asked why I would say it.",
+     "ar": "طرق بابي في السابعة. لم يسأل هل هذا صحيح، بل سأل لماذا أقول ذلك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But he, of all people, knows what a false story can do!",
+     "ar": "لكنه أكثر من يعرف ما تفعله القصة الكاذبة!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He knows it with his head. He heard it with his ears, in my voice, and it hurt before he could think.",
+     "ar": "يعرف ذلك بعقله. لكنه سمعها بأذنيه وبصوتي، فآلمته قبل أن يستطيع التفكير."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She picks up her knitting and puts it down again.",
+     "ar": "تلتقط ما كانت تحيكه ثم تضعه ثانية."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Whoever is doing this knows us well. That story is about something only this town remembers.",
+     "ar": "من يفعل هذا يعرفنا جيدًا. تلك القصة عن أمر لا يتذكره إلا أهل هذه البلدة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You're saying it's one of us.",
+     "ar": "تقصدين أنه واحد منا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I'm saying it's somebody who listens to every single show.",
+     "ar": "أقصد أنه شخص يستمع إلى كل حلقة بلا استثناء."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then he's listening to us tonight.",
+     "ar": "إذن هو يستمع إلينا الليلة."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Helen mean by \"There's no smoke without fire\"?",
+     "choices": [
+      "The story must be partly true.",
+      "The bakery oven has caught fire again.",
+      "Jack should stop smoking now."
+     ],
+     "answer": "The story must be partly true.",
+     "why": "تقصد أن الشائعة لا بد أن يكون لها أساس."
+    },
+    {
+     "q": "Why do some people suspect Lina?",
+     "choices": [
+      "She is an outsider who records voices.",
+      "She refused to buy any bread.",
+      "She had a long and angry argument with Ben."
+     ],
+     "answer": "She is an outsider who records voices.",
+     "why": "جاءت من خارج البلدة وتسجل الجميع وتجيد استعمال الأجهزة."
+    },
+    {
+     "q": "What upset Jack most?",
+     "choices": [
+      "hearing the story in Nora's own voice",
+      "losing his boat once again",
+      "being ignored in the bakery queue"
+     ],
+     "answer": "hearing the story in Nora's own voice",
+     "why": "سمعها بصوتها فآلمته قبل أن يفكر."
+    }
+   ],
+   "words": [
+    {
+     "en": "queue",
+     "ar": "طابور"
+    },
+    {
+     "en": "fake",
+     "ar": "مزيف"
+    },
+    {
+     "en": "clever",
+     "ar": "ذكي"
+    },
+    {
+     "en": "cruel",
+     "ar": "قاسٍ"
+    },
+    {
+     "en": "for his sake",
+     "ar": "من أجله"
+    }
+   ]
+  },
+  {
+   "title": "The Meeting",
+   "titleAr": "الاجتماع",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The council calls a public meeting, and there are not enough chairs.",
+     "ar": "يدعو المجلس إلى اجتماع عام، ولا تكفي الكراسي."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "Nobody received a false message before that station opened. That's a fact.",
+     "ar": "لم تصل أحدًا رسالة كاذبة قبل افتتاح تلك المحطة. هذه حقيقة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Nobody had wet feet before we built the harbor, either. That doesn't prove anything.",
+     "ar": "ولم تبتل قدما أحد قبل بناء الميناء أيضًا. هذا لا يثبت شيئًا."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "My mother is eighty-eight. She got a call in my voice, asking for money. How do you think I feel?",
+     "ar": "أمي في الثامنة والثمانين. وصلتها مكالمة بصوتي تطلب مالًا. كيف تظنون شعوري؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "For the first time, nobody in the room is whispering.",
+     "ar": "لأول مرة لا يهمس أحد في القاعة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I'm so sorry. Did she lose anything?",
+     "ar": "أنا آسفة جدًا. هل خسرت شيئًا؟"
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "No. She said, \"My daughter never says please,\" and hung up.",
+     "ar": "لا. قالت: «ابنتي لا تقول من فضلك أبدًا»، وأغلقت الخط."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "A few people laugh, but not for long.",
+     "ar": "يضحك بعض الناس، لكن ليس طويلًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "That call can't have come from the same person. Ours never ask for money.",
+     "ar": "لا يمكن أن تكون تلك المكالمة من الشخص نفسه. رسائلنا لا تطلب مالًا أبدًا."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "Does it matter? We used to know each other by our voices. Now I'm afraid to answer my own telephone.",
+     "ar": "وما أهمية ذلك؟ كنا نعرف بعضنا بأصواتنا. وأنا الآن أخاف أن أرد على هاتفي."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Turn the station off until we know who it is. I don't say it happily.",
+     "ar": "أوقفوا المحطة حتى نعرف من هو. لا أقول ذلك وأنا سعيد."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Jack! That station brought your grandson home!",
+     "ar": "جاك! تلك المحطة أعادت حفيدك إلى البيت!"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "And I'll never forget it. But every word you broadcast is another word they can steal.",
+     "ar": "ولن أنسى ذلك أبدًا. لكن كل كلمة تبثونها كلمة أخرى يمكنهم سرقتها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "If we stop talking because someone might copy us, then he has already won.",
+     "ar": "إن توقفنا عن الكلام لأن أحدًا قد يقلدنا، فقد انتصر بالفعل."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "That's easy for you to say. You can go back to where you came from.",
+     "ar": "من السهل عليك قول ذلك. يمكنك العودة من حيث أتيتِ."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The silence that follows is worse than shouting.",
+     "ar": "الصمت الذي يلي ذلك أسوأ من الصراخ."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Helen, I have known you since you were born, and I have never been ashamed of you until tonight.",
+     "ar": "هيلين، أعرفك منذ ولدتِ، ولم أخجل منك قط حتى الليلة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It's all right, Mrs. Reed.",
+     "ar": "لا بأس يا سيدة ريد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It is not all right. But Jack has asked us fairly, and I'll answer him fairly.",
+     "ar": "بل هو ليس كذلك. لكن جاك طلب بإنصاف، وسأجيبه بإنصاف."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Please don't close it because of me.",
+     "ar": "أرجوكِ لا تغلقيها بسببي."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She stands up slowly, holding the back of the chair.",
+     "ar": "تنهض ببطء ممسكة بظهر الكرسي."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Harbor Radio will be silent for fourteen days. After that, we'll either have an answer or say goodbye.",
+     "ar": "سيصمت راديو الميناء أربعة عشر يومًا. بعدها إما أن يكون لدينا جواب أو نودعكم."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How did Helen's mother recognize the false call?",
+     "choices": [
+      "The caller was too polite.",
+      "The caller asked for too much money.",
+      "The number was unknown to her."
+     ],
+     "answer": "The caller was too polite.",
+     "why": "قالت إن ابنتها لا تقول من فضلك أبدًا."
+    },
+    {
+     "q": "Why does Jack want the station closed?",
+     "choices": [
+      "It gives the liar more voices to copy.",
+      "It has become boring to listen to.",
+      "It costs the fishermen too much."
+     ],
+     "answer": "It gives the liar more voices to copy.",
+     "why": "كل كلمة تُبث كلمة أخرى يمكن سرقتها."
+    },
+    {
+     "q": "What does Mrs. Reed promise?",
+     "choices": [
+      "a silence of two weeks",
+      "an apology to Helen",
+      "a new station next year"
+     ],
+     "answer": "a silence of two weeks",
+     "why": "سيصمت الراديو أربعة عشر يومًا ثم يقررون."
+    }
+   ],
+   "words": [
+    {
+     "en": "fact",
+     "ar": "حقيقة"
+    },
+    {
+     "en": "hung up",
+     "ar": "أغلق الخط"
+    },
+    {
+     "en": "steal",
+     "ar": "يسرق"
+    },
+    {
+     "en": "shouting",
+     "ar": "صراخ"
+    },
+    {
+     "en": "fairly",
+     "ar": "بإنصاف"
+    }
+   ]
+  },
+  {
+   "title": "Fourteen Days of Silence",
+   "titleAr": "أربعة عشر يومًا من الصمت",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On the third day without a broadcast, Lina takes her suitcase down from the cupboard.",
+     "ar": "في اليوم الثالث بلا بث تُنزل لينا حقيبتها من الخزانة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I heard the wheels. This house keeps no secrets.",
+     "ar": "سمعت صوت العجلات. هذا البيت لا يخفي أسرارًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I'm not leaving. I just wanted to know that I could.",
+     "ar": "لن أغادر. أردت فقط أن أعرف أنني أستطيع."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I did the same in 1987. I got as far as the bus stop.",
+     "ar": "فعلت الشيء نفسه عام 1987. ووصلت إلى موقف الحافلة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What brought you back?",
+     "ar": "ما الذي أعادك؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It was raining, and I'd left my umbrella. One should never make a great decision without an umbrella.",
+     "ar": "كانت تمطر وقد نسيت مظلتي. ينبغي ألا يتخذ المرء قرارًا كبيرًا بلا مظلة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "In the kitchen, Ben has spread the notebook, a pair of headphones and four telephones across the table.",
+     "ar": "في المطبخ نشر بن الدفتر وسماعتي رأس وأربعة هواتف على الطاولة."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I've been listening to the three messages all night. Something is bothering me.",
+     "ar": "أستمع إلى الرسائل الثلاث طوال الليل. هناك شيء يزعجني."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You're the one with the bad ears. What could you possibly hear that we can't?",
+     "ar": "أنت صاحب الأذنين الضعيفتين. ماذا يمكنك أن تسمع مما لا نسمعه؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "That's just it. When you can't catch the words, you begin to notice everything around them.",
+     "ar": "هذا هو بيت القصيد. حين لا تلتقط الكلمات تبدأ بملاحظة كل ما حولها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And what's around them?",
+     "ar": "وماذا يوجد حولها؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Nothing. Omar's café has a fridge that hums. My school has a clock. Nora's kitchen has that awful tap.",
+     "ar": "لا شيء. في مقهى عمر ثلاجة تطنّ. وفي مدرستي ساعة. وفي مطبخ نورا ذلك الصنبور المزعج."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It's a perfectly good tap.",
+     "ar": "إنه صنبور جيد تمامًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "In these messages, there's no room. The voices are speaking from nowhere.",
+     "ar": "في هذه الرسائل لا توجد غرفة. الأصوات تتكلم من لا مكان."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Wait, play Omar's again. Count his breaths.",
+     "ar": "مهلًا، شغّل رسالة عمر مرة أخرى. عُدّوا أنفاسه."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They listen, with their heads close together.",
+     "ar": "يستمعون ورؤوسهم متقاربة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I don't breathe! I speak for half a minute, and I don't take a single breath!",
+     "ar": "أنا لا أتنفس! أتكلم نصف دقيقة ولا آخذ نفسًا واحدًا!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"Start where the sea breathes.\" Ellen would have enjoyed this.",
+     "ar": "«ابدأ من حيث يتنفس البحر». كانت إلين ستستمتع بهذا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "So we have a way to tell a false voice from a real one, at least for now.",
+     "ar": "إذن لدينا طريقة لتمييز الصوت المزيف من الحقيقي، في الوقت الحاضر على الأقل."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "For now?",
+     "ar": "في الوقت الحاضر؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The machines will learn to breathe, Omar. We need more than a trick. We need to know who, and why.",
+     "ar": "ستتعلم الآلات أن تتنفس يا عمر. نحتاج إلى أكثر من حيلة. نحتاج إلى أن نعرف من ولماذا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Then stop asking how he makes the voices. Ask what all three messages have in common.",
+     "ar": "إذن كفّوا عن السؤال كيف يصنع الأصوات. اسألوا ما الذي يجمع الرسائل الثلاث."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Lina opens the notebook to a clean page and writes three names: Omar, Ben, Nora.",
+     "ar": "تفتح لينا الدفتر على صفحة بيضاء وتكتب ثلاثة أسماء: عمر، بن، نورا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Everyone in the club has been attacked except me. Why not me?",
+     "ar": "هوجم كل أعضاء النادي إلا أنا. لماذا لم أهاجَم؟"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did Lina take out her suitcase?",
+     "choices": [
+      "to feel that she had a choice",
+      "to go home the same evening",
+      "to lend it to Mrs. Reed"
+     ],
+     "answer": "to feel that she had a choice",
+     "why": "قالت إنها أرادت فقط أن تعرف أنها تستطيع المغادرة."
+    },
+    {
+     "q": "What did Ben notice about the messages?",
+     "choices": [
+      "There is no background sound.",
+      "There are mistakes in the grammar.",
+      "There is music behind the voices."
+     ],
+     "answer": "There is no background sound.",
+     "why": "لا ثلاجة ولا ساعة ولا صنبور، كأنها من لا مكان."
+    },
+    {
+     "q": "What question does the episode end with?",
+     "choices": [
+      "why Lina's voice was never copied",
+      "how the machine learned to laugh",
+      "when the station will open again"
+     ],
+     "answer": "why Lina's voice was never copied",
+     "why": "هوجم الجميع إلا لينا، فتسأل عن السبب."
+    }
+   ],
+   "words": [
+    {
+     "en": "suitcase",
+     "ar": "حقيبة سفر"
+    },
+    {
+     "en": "umbrella",
+     "ar": "مظلة"
+    },
+    {
+     "en": "headphones",
+     "ar": "سماعات رأس"
+    },
+    {
+     "en": "hums",
+     "ar": "يطنّ"
+    },
+    {
+     "en": "have in common",
+     "ar": "يشتركون في"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

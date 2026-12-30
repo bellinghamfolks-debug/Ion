@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Relationships and Feelings",
+  "titleAr": "أفعال مركبة للعلاقات والمشاعر",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "grow up",
+    "ar": "يكبر، ينشأ",
+    "level": "A2",
+    "ex": "Where did you grow up?",
+    "exAr": "أين نشأت؟",
+    "noteAr": "للناس فقط؛ أما النبات فـ grow."
+   },
+   {
+    "en": "bring up",
+    "ar": "يربّي، يطرح موضوعًا",
+    "level": "B1",
+    "ex": "She brought up three children on her own.",
+    "exAr": "ربّت ثلاثة أطفال وحدها.",
+    "noteAr": "المعنى الثاني: bring up a topic أي يطرح موضوعًا."
+   },
+   {
+    "en": "make up",
+    "ar": "يتصالح، يختلق",
+    "level": "B1",
+    "ex": "They argue every day and make up every night.",
+    "exAr": "يتشاجران كل يوم ويتصالحان كل ليلة.",
+    "noteAr": "make up a story تعني يختلق قصة."
+   },
+   {
+    "en": "fall out",
+    "ar": "يتخاصم",
+    "level": "B1",
+    "ex": "He fell out with his best friend over money.",
+    "exAr": "تخاصم مع أعز أصدقائه بسبب المال.",
+    "noteAr": "بريطانية أكثر؛ يأتي بعدها with."
+   },
+   {
+    "en": "break up",
+    "ar": "ينفصل، ينتهي",
+    "level": "B1",
+    "ex": "Their partnership broke up after ten years.",
+    "exAr": "انتهت شراكتهما بعد عشر سنوات.",
+    "noteAr": "للعلاقات والشراكات؛ أما الأجهزة فـ break down."
+   },
+   {
+    "en": "calm down",
+    "ar": "يهدأ، يهدّئ",
+    "level": "A2",
+    "ex": "Calm down and tell me what happened.",
+    "exAr": "اهدأ وأخبرني بما حدث.",
+    "noteAr": "قد تزيد غضب الغاضب؛ الألطف take a deep breath."
+   },
+   {
+    "en": "cheer up",
+    "ar": "يبتهج، يُبهج",
+    "level": "B1",
+    "ex": "I bought her flowers to cheer her up.",
+    "exAr": "اشتريت لها زهورًا لأبهجها.",
+    "noteAr": "Cheer up! وحدها تعني ابتهج."
+   },
+   {
+    "en": "let down",
+    "ar": "يخذل",
+    "level": "B1",
+    "ex": "I won't let you down this time.",
+    "exAr": "لن أخذلك هذه المرة.",
+    "noteAr": "تنفصل دائمًا مع الضمير."
+   },
+   {
+    "en": "stand up for",
+    "ar": "يدافع عن",
+    "level": "B2",
+    "ex": "He always stands up for his little brother.",
+    "exAr": "يدافع دائمًا عن أخيه الصغير.",
+    "noteAr": "دون for يصبح المعنى يقف."
+   },
+   {
+    "en": "stand by",
+    "ar": "يساند",
+    "level": "B2",
+    "ex": "My friends stood by me when I lost my job.",
+    "exAr": "ساندني أصدقائي عندما فقدت عملي.",
+    "noteAr": "لها معنى آخر: يقف متفرجًا، والسياق يفرق."
+   },
+   {
+    "en": "count on",
+    "ar": "يعتمد على",
+    "level": "B1",
+    "ex": "You can count on me.",
+    "exAr": "يمكنك الاعتماد عليّ.",
+    "noteAr": "لا نقول count of؛ الحرف هو on."
+   },
+   {
+    "en": "open up",
+    "ar": "يفتح قلبه",
+    "level": "B2",
+    "ex": "It took him years to open up about the accident.",
+    "exAr": "استغرق سنوات ليتحدث بصراحة عن الحادث.",
+    "noteAr": "يأتي بعدها about ثم الموضوع."
+   },
+   {
+    "en": "show off",
+    "ar": "يتباهى",
+    "level": "B1",
+    "ex": "Stop showing off your new watch!",
+    "exAr": "كفاك تباهيًا بساعتك الجديدة!",
+    "noteAr": "الاسم show-off أي المتباهي."
+   },
+   {
+    "en": "tell off",
+    "ar": "يوبّخ",
+    "level": "B1",
+    "ex": "Mum told me off for coming home late.",
+    "exAr": "وبّختني أمي لأني عدت متأخرًا.",
+    "noteAr": "بريطانية غير رسمية، ويأتي بعدها for."
+   },
+   {
+    "en": "pick on",
+    "ar": "يضايق شخصًا بعينه",
+    "level": "B2",
+    "ex": "Older boys used to pick on him at school.",
+    "exAr": "كان الأولاد الأكبر يضايقونه في المدرسة.",
+    "noteAr": "تكرار ظالم على شخص واحد."
+   },
+   {
+    "en": "get together",
+    "ar": "يجتمع (أصدقاء أو أهل)",
+    "level": "B1",
+    "ex": "Let's get together next weekend.",
+    "exAr": "لنجتمع عطلة نهاية الأسبوع القادمة.",
+    "noteAr": "غير رسمية؛ أما العمل فـ meet."
+   },
+   {
+    "en": "hang out",
+    "ar": "يقضي وقتًا مع أصدقائه",
+    "level": "B1",
+    "ex": "We used to hang out at the harbor.",
+    "exAr": "كنا نقضي الوقت معًا في الميناء.",
+    "noteAr": "شبابية غير رسمية."
+   },
+   {
+    "en": "drift apart",
+    "ar": "يتباعدان مع الوقت",
+    "level": "B2",
+    "ex": "After college, we slowly drifted apart.",
+    "exAr": "بعد الجامعة تباعدنا شيئًا فشيئًا.",
+    "noteAr": "من دون خصام، بخلاف fall out."
+   },
+   {
+    "en": "warm to",
+    "ar": "يبدأ يستلطف",
+    "level": "B2",
+    "ex": "I didn't like her at first, but I warmed to her.",
+    "exAr": "لم أحبها في البداية، ثم بدأت أستلطفها.",
+    "noteAr": "تدريجي دائمًا."
+   },
+   {
+    "en": "bottle up",
+    "ar": "يكبت مشاعره",
+    "level": "B2",
+    "ex": "Don't bottle up your feelings.",
+    "exAr": "لا تكبت مشاعرك.",
+    "noteAr": "صورتها زجاجة مغلقة؛ مفعولها المشاعر."
+   }
+  ]
+ },
+ "log": []
+}

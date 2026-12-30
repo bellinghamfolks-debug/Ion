@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Giving directions in a hospital",
+  "titleAr": "إرشاد الناس داخل المستشفى",
+  "lines": [
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "Excuse me, I'm trying to find Ward Seven. I've passed this fountain twice.",
+    "ar": "عفوًا، أحاول أن أجد الجناح السابع. مررت بهذه النافورة مرتين."
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "You're not the first. Normally I'd say follow the green line, but I see you have a cane.",
+    "ar": "لست أول من يفعل. أقول عادة اتبع الخط الأخضر، لكني أرى أن معك عصا."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "A green line won't help me much, no.",
+    "ar": "الخط الأخضر لن يفيدني كثيرًا، لا."
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Then let's do it properly. Keep the fountain behind you and walk straight ahead.",
+    "ar": "إذن لنفعلها كما ينبغي. اجعل النافورة خلفك وامشِ إلى الأمام مباشرة."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "How far?",
+    "ar": "كم المسافة؟"
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Until the floor changes from stone to carpet. It's about thirty steps.",
+    "ar": "إلى أن تتغير الأرضية من حجر إلى سجاد. نحو ثلاثين خطوة."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "Stone to carpet. Then what?",
+    "ar": "من حجر إلى سجاد. ثم ماذا؟"
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Turn right, and you'll hear the lifts. Take one to the third floor.",
+    "ar": "انعطف يمينًا وستسمع المصاعد. اصعد بأحدها إلى الطابق الثالث."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "Do the lifts speak?",
+    "ar": "هل المصاعد ناطقة؟"
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "The left one does. The right one has been silent since Christmas.",
+    "ar": "الأيسر نعم. أما الأيمن فصامت منذ عيد الميلاد."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "Left lift, third floor. And when I get out?",
+    "ar": "المصعد الأيسر، الطابق الثالث. وعندما أخرج؟"
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Ward Seven is the second door on your left. There's a bell at waist height.",
+    "ar": "الجناح السابع هو الباب الثاني على يسارك. هناك جرس على ارتفاع الخصر."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "Let me repeat it: carpet, right, left lift, third floor, second door on the left.",
+    "ar": "دعيني أكرره: سجاد، يمين، المصعد الأيسر، الطابق الثالث، الباب الثاني على اليسار."
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Perfect. Or I could walk with you. My shift finished ten minutes ago.",
+    "ar": "ممتاز. أو يمكنني أن أمشي معك. انتهت ورديتي قبل عشر دقائق."
+   },
+   {
+    "speaker": "Visitor",
+    "voice": "us-male",
+    "text": "That's kind, but I'd like to try it alone. My wife has just had a baby.",
+    "ar": "هذا لطف منك، لكني أود أن أجرب وحدي. زوجتي وضعت مولودًا للتو."
+   },
+   {
+    "speaker": "Farida",
+    "voice": "uk-female",
+    "text": "Then go! And congratulations!",
+    "ar": "انطلق إذن! ومبارك لكما!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Farida stop talking about the green line?",
+    "choices": [
+     "The visitor cannot see it.",
+     "The line has been removed.",
+     "It leads to another ward."
+    ],
+    "answer": "The visitor cannot see it.",
+    "why": "رأت العصا فأدركت أن الخط الملون لا يفيده."
+   },
+   {
+    "q": "How will the visitor know when to turn?",
+    "choices": [
+     "The floor will feel different.",
+     "He will hear the fountain.",
+     "Someone will call him."
+    ],
+    "answer": "The floor will feel different.",
+    "why": "تتغير الأرضية من حجر إلى سجاد."
+   },
+   {
+    "q": "Which lift should he use?",
+    "choices": [
+     "the one on the left",
+     "the one on the right",
+     "either of them"
+    ],
+    "answer": "the one on the left",
+    "why": "المصعد الأيسر ناطق، والأيمن صامت."
+   },
+   {
+    "q": "Why does he want to go alone?",
+    "choices": [
+     "He wants to manage the way himself.",
+     "Farida is still working.",
+     "He is in a bad mood."
+    ],
+    "answer": "He wants to manage the way himself.",
+    "why": "قال I'd like to try it alone مع شكره لها على لطفها."
+   }
+  ],
+  "words": [
+   {
+    "en": "ward",
+    "ar": "جناح في مستشفى"
+   },
+   {
+    "en": "fountain",
+    "ar": "نافورة"
+   },
+   {
+    "en": "cane",
+    "ar": "عصا"
+   },
+   {
+    "en": "stone",
+    "ar": "حجر"
+   },
+   {
+    "en": "carpet",
+    "ar": "سجاد"
+   },
+   {
+    "en": "waist",
+    "ar": "خصر"
+   },
+   {
+    "en": "bell",
+    "ar": "جرس"
+   },
+   {
+    "en": "congratulations",
+    "ar": "مبارك"
+   }
+  ],
+  "goalAr": "ترشد زائرًا داخل مبنى كبير بعلامات تُسمع وتُلمس، لا بالألوان وحدها.",
+  "phrases": [
+   {
+    "en": "I'm trying to find",
+    "ar": "أحاول أن أجد"
+   },
+   {
+    "en": "walk straight ahead",
+    "ar": "امشِ إلى الأمام مباشرة"
+   },
+   {
+    "en": "How far?",
+    "ar": "كم المسافة؟"
+   },
+   {
+    "en": "It's about thirty steps.",
+    "ar": "نحو ثلاثين خطوة."
+   },
+   {
+    "en": "Turn right",
+    "ar": "انعطف يمينًا"
+   },
+   {
+    "en": "the second door on your left",
+    "ar": "الباب الثاني على يسارك"
+   },
+   {
+    "en": "Let me repeat it",
+    "ar": "دعني أكرره"
+   },
+   {
+    "en": "I could walk with you",
+    "ar": "يمكنني أن أمشي معك"
+   }
+  ],
+  "roleplay": "You work in a large hospital and a blind visitor asks you for directions; the tutor is the visitor."
+ },
+ "log": []
+}

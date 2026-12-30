@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Weather and Nature",
+  "titleAr": "تعابير من الطقس والطبيعة",
+  "kind": "idiom",
+  "items": [
+   {
+    "en": "under the weather",
+    "ar": "متوعك قليلًا",
+    "level": "B1",
+    "ex": "I'm feeling a bit under the weather today.",
+    "exAr": "أشعر بتوعك بسيط اليوم.",
+    "noteAr": "لمرض خفيف فقط."
+   },
+   {
+    "en": "it's pouring",
+    "ar": "تمطر بغزارة",
+    "level": "B1",
+    "ex": "Take a taxi; it's pouring outside.",
+    "exAr": "خذ سيارة أجرة، فالمطر غزير في الخارج.",
+    "noteAr": "أشيع اليوم من raining cats and dogs القديمة."
+   },
+   {
+    "en": "break the ice",
+    "ar": "يكسر الجليد بين الغرباء",
+    "level": "B1",
+    "ex": "He told a joke to break the ice.",
+    "exAr": "قال نكتة ليكسر الجليد.",
+    "noteAr": "في أول لقاء."
+   },
+   {
+    "en": "a storm in a teacup",
+    "ar": "ضجة على أمر تافه",
+    "level": "B2",
+    "ex": "The argument was just a storm in a teacup.",
+    "exAr": "كان الجدال مجرد زوبعة في فنجان.",
+    "noteAr": "الأمريكيون يقولون a tempest in a teapot."
+   },
+   {
+    "en": "every cloud has a silver lining",
+    "ar": "في كل محنة خير",
+    "level": "B2",
+    "ex": "I lost my job but found a better one. Every cloud has a silver lining.",
+    "exAr": "خسرت وظيفتي ووجدت أفضل منها. في كل محنة خير.",
+    "noteAr": "كثيرًا ما يكتفون بـ silver lining."
+   },
+   {
+    "en": "come rain or shine",
+    "ar": "مهما كانت الظروف",
+    "level": "B2",
+    "ex": "She walks to work, come rain or shine.",
+    "exAr": "تمشي إلى عملها مهما كانت الظروف.",
+    "noteAr": "في آخر الجملة أو أولها."
+   },
+   {
+    "en": "the tip of the iceberg",
+    "ar": "جزء صغير من مشكلة كبيرة",
+    "level": "B2",
+    "ex": "These complaints are only the tip of the iceberg.",
+    "exAr": "هذه الشكاوى مجرد قمة جبل الجليد.",
+    "noteAr": "غالبًا مع only أو just."
+   },
+   {
+    "en": "out of the blue",
+    "ar": "فجأة دون مقدمات",
+    "level": "B1",
+    "ex": "Out of the blue, my old teacher called me.",
+    "exAr": "اتصل بي معلمي القديم فجأة دون مقدمات.",
+    "noteAr": "للأخبار السارة والسيئة."
+   },
+   {
+    "en": "on cloud nine",
+    "ar": "في غاية السعادة",
+    "level": "B2",
+    "ex": "She's been on cloud nine since the baby came.",
+    "exAr": "وهي في غاية السعادة منذ قدوم المولود.",
+    "noteAr": "الرقم ثابت: nine."
+   },
+   {
+    "en": "a breath of fresh air",
+    "ar": "شيء أو شخص منعش ومختلف",
+    "level": "B2",
+    "ex": "Our new manager is a breath of fresh air.",
+    "exAr": "مديرنا الجديد تغيير منعش.",
+    "noteAr": "مدح لتغيير جميل."
+   },
+   {
+    "en": "beat around the bush",
+    "ar": "يلف ويدور",
+    "level": "B2",
+    "ex": "Stop beating around the bush and answer me.",
+    "exAr": "كفّ عن اللف والدوران وأجبني.",
+    "noteAr": "البريطانيون يقولون beat about the bush."
+   },
+   {
+    "en": "a piece of cake",
+    "ar": "أمر سهل جدًا",
+    "level": "B1",
+    "ex": "The first exercise was a piece of cake.",
+    "exAr": "كان التمرين الأول سهلًا جدًا.",
+    "noteAr": "تعبير يومي، لا يُكتب في مقال."
+   },
+   {
+    "en": "turn over a new leaf",
+    "ar": "يبدأ صفحة جديدة",
+    "level": "B2",
+    "ex": "He turned over a new leaf after the accident.",
+    "exAr": "بدأ صفحة جديدة بعد الحادث.",
+    "noteAr": "leaf هنا ورقة كتاب لا شجرة."
+   },
+   {
+    "en": "the grass is always greener",
+    "ar": "يظن المرء حال غيره أفضل",
+    "level": "B2",
+    "ex": "He wants to change jobs again. The grass is always greener.",
+    "exAr": "يريد تغيير وظيفته ثانية. يظن المرء دائمًا أن حال غيره أفضل.",
+    "noteAr": "تُحذف بقيتها: on the other side."
+   },
+   {
+    "en": "a drop in the ocean",
+    "ar": "قطرة في بحر",
+    "level": "B2",
+    "ex": "My donation is just a drop in the ocean.",
+    "exAr": "تبرعي مجرد قطرة في بحر.",
+    "noteAr": "الأمريكيون يقولون a drop in the bucket."
+   },
+   {
+    "en": "make a mountain out of a molehill",
+    "ar": "يجعل من الحبة قبة",
+    "level": "C1",
+    "ex": "It's a small scratch. Don't make a mountain out of a molehill.",
+    "exAr": "إنه خدش صغير. لا تجعل من الحبة قبة.",
+    "noteAr": "المقابل العربي أقرب مما تظن."
+   },
+   {
+    "en": "in deep water",
+    "ar": "في ورطة",
+    "level": "B2",
+    "ex": "If the bank finds out, we'll be in deep water.",
+    "exAr": "إذا علم البنك فسنقع في ورطة.",
+    "noteAr": "مثلها in hot water، والثانية لغضب الآخرين."
+   },
+   {
+    "en": "clear the air",
+    "ar": "يصفّي الأجواء",
+    "level": "B2",
+    "ex": "We had a long talk to clear the air.",
+    "exAr": "تحدثنا طويلًا لنصفّي الأجواء.",
+    "noteAr": "بعد خلاف لا قبله."
+   },
+   {
+    "en": "a fair-weather friend",
+    "ar": "صديق وقت الرخاء فقط",
+    "level": "B2",
+    "ex": "I needed help and found he was a fair-weather friend.",
+    "exAr": "احتجت إلى المساعدة فاكتشفت أنه صديق وقت الرخاء فقط.",
+    "noteAr": "عكسها a true friend."
+   },
+   {
+    "en": "snowed under",
+    "ar": "غارق في العمل",
+    "level": "B2",
+    "ex": "Can we meet next week? I'm snowed under.",
+    "exAr": "هل نلتقي الأسبوع القادم؟ أنا غارق في العمل.",
+    "noteAr": "بعدها with: snowed under with emails."
+   }
+  ]
+ },
+ "log": []
+}

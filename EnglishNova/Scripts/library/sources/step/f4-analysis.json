@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Which sentence is correct?",
+    "choices": [
+     "Each of the students has a locker.",
+     "Each of the students have a locker.",
+     "Each of the student has a locker.",
+     "Each of students has a locker."
+    ],
+    "answer": "Each of the students has a locker.",
+    "why": "كلمة Each مفردة، وبعد of the يأتي جمع."
+   },
+   {
+    "q": "Which sentence contains a mistake?",
+    "choices": [
+     "She suggested me to call you.",
+     "She told me to call you.",
+     "She asked me to call you.",
+     "She advised me to call you."
+    ],
+    "answer": "She suggested me to call you.",
+    "why": "لا يأتي بعد suggest ضمير ثم to مع الفعل."
+   },
+   {
+    "q": "Choose the best connector: \"Some birds cannot fly. ____, the ostrich can run very fast but never leaves the ground.\"",
+    "choices": [
+     "For example",
+     "In contrast",
+     "Otherwise",
+     "Meanwhile"
+    ],
+    "answer": "For example",
+    "why": "الجملة الثانية مثال على الأولى."
+   },
+   {
+    "q": "Which sentence would best follow \"My first day at work was a disaster\"?",
+    "choices": [
+     "To begin with, I went to the wrong building.",
+     "In conclusion, I enjoyed every minute.",
+     "My uncle works in a bank in Tunis.",
+     "Work is important for young people."
+    ],
+    "answer": "To begin with, I went to the wrong building.",
+    "why": "الجملة المناسبة تبدأ بشرح ما حدث في ذلك اليوم."
+   },
+   {
+    "q": "Which sentence is the shortest without losing any meaning?",
+    "choices": [
+     "He arrived early because of the snow.",
+     "He arrived early due to the fact that it was snowing at that time.",
+     "He arrived early for the reason that there was snow.",
+     "The reason why he arrived early was because of the snow."
+    ],
+    "answer": "He arrived early because of the snow.",
+    "why": "العبارة because of تؤدي المعنى دون حشو."
+   },
+   {
+    "q": "In which sentence is a comma needed after the first word?",
+    "choices": [
+     "However I did not agree with him",
+     "Because I did not agree with him",
+     "Nobody agreed with him yesterday",
+     "Whoever agrees with him may leave"
+    ],
+    "answer": "However I did not agree with him",
+    "why": "بعد However في أول الجملة نضع فاصلة."
+   },
+   {
+    "q": "Which is the best order? 1. Add the rice and stir. 2. Heat the oil in a deep pan. 3. Pour in the water and wait.",
+    "choices": [
+     "2, 1, 3",
+     "1, 2, 3",
+     "3, 1, 2",
+     "2, 3, 1"
+    ],
+    "answer": "2, 1, 3",
+    "why": "نسخّن الزيت أولًا ثم نضيف الأرز ثم الماء."
+   },
+   {
+    "q": "Which sentence is NOT an opinion?",
+    "choices": [
+     "The bridge is two hundred meters long.",
+     "The bridge is ugly.",
+     "The bridge should be painted.",
+     "The bridge is better than the old one."
+    ],
+    "answer": "The bridge is two hundred meters long.",
+    "why": "الطول حقيقة تُقاس، والبقية آراء."
+   },
+   {
+    "q": "Which question matches the answer \"For about two years\"?",
+    "choices": [
+     "How long have you known her?",
+     "When did you meet her?",
+     "How often do you see her?",
+     "How far away does she live?"
+    ],
+    "answer": "How long have you known her?",
+    "why": "الجواب مدة، والسؤال عن المدة How long."
+   },
+   {
+    "q": "Which sentence is best for a formal email?",
+    "choices": [
+     "I am writing to ask about the evening course.",
+     "Hey, what's up with the evening course?",
+     "Tell me everything about the course.",
+     "I need the course info now, thanks!"
+    ],
+    "answer": "I am writing to ask about the evening course.",
+    "why": "بداية رسمية واضحة تذكر سبب الكتابة."
+   }
+  ]
+ },
+ "log": []
+}

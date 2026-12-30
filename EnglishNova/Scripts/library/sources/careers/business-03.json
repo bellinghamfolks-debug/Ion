@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Phone calls",
+  "titleAr": "المكالمات الهاتفية",
+  "lines": [
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "Good afternoon, Hillside Furniture. How can I help?",
+    "ar": "مساء الخير، هيلسايد للأثاث. كيف أساعدك؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "Hello, this is Karim Saleh from Blue Harbor Hotel. Could I speak to Mr. Dunn, please?",
+    "ar": "مرحبًا، معك كريم صالح من فندق بلو هاربر. هل يمكنني التحدث إلى السيد دان من فضلك؟"
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "I'm afraid he's in a meeting. Can I take a message?",
+    "ar": "للأسف هو في اجتماع. هل أدوّن رسالة؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "Yes, please. It's about our order of chairs.",
+    "ar": "نعم من فضلك. الأمر يخص طلبنا للكراسي."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "Is there a problem with it?",
+    "ar": "هل فيه مشكلة؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "We ordered sixty chairs, and sixteen arrived.",
+    "ar": "طلبنا ستين كرسيًا، ووصل ستة عشر."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "Sorry, did you say sixteen or sixty?",
+    "ar": "عذرًا، هل قلت ستة عشر أم ستين؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "One six arrived. We need six zero.",
+    "ar": "وصل واحد ستة. ونحن نحتاج إلى ستة صفر."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "I see how that happened! When is your event?",
+    "ar": "فهمت كيف حدث الخطأ! متى مناسبتكم؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "On Saturday. It's a wedding, and people will want to sit down.",
+    "ar": "يوم السبت. إنه حفل زفاف، والناس يريدون أن يجلسوا."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "I'll tell him it's urgent. What's your number?",
+    "ar": "سأخبره أن الأمر عاجل. ما رقمك؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "It's five five five, oh one nine two.",
+    "ar": "خمسة خمسة خمسة، صفر واحد تسعة اثنان."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "Let me read that back. Five five five, oh one nine two.",
+    "ar": "دعني أقرؤه عليك. خمسة خمسة خمسة، صفر واحد تسعة اثنان."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "That's right. I'll be at my desk until six.",
+    "ar": "صحيح. سأكون في مكتبي حتى السادسة."
+   },
+   {
+    "speaker": "Receptionist",
+    "voice": "us-female",
+    "text": "He'll call you back within the hour.",
+    "ar": "سيعاود الاتصال بك خلال ساعة."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "us-male",
+    "text": "Thank you for your help. Goodbye.",
+    "ar": "شكرًا على مساعدتك. مع السلامة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What went wrong with the order?",
+    "choices": [
+     "Someone heard the wrong number.",
+     "The chairs were broken.",
+     "The hotel paid too little."
+    ],
+    "answer": "Someone heard the wrong number.",
+    "why": "sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين."
+   },
+   {
+    "q": "How does Karim make the number clear?",
+    "choices": [
+     "He says each digit separately.",
+     "He sends an email.",
+     "He speaks more loudly."
+    ],
+    "answer": "He says each digit separately.",
+    "why": "قال one six ثم six zero رقمًا رقمًا."
+   },
+   {
+    "q": "Why is the matter urgent?",
+    "choices": [
+     "There is a wedding on Saturday.",
+     "The hotel closes at six.",
+     "Mr. Dunn is leaving town."
+    ],
+    "answer": "There is a wedding on Saturday.",
+    "why": "الحفل يوم السبت والضيوف يحتاجون إلى كراسي."
+   },
+   {
+    "q": "What will Mr. Dunn do?",
+    "choices": [
+     "phone Karim within an hour",
+     "visit the hotel on Saturday",
+     "meet Karim at his desk"
+    ],
+    "answer": "phone Karim within an hour",
+    "why": "قالت الموظفة إنه سيعاود الاتصال خلال ساعة."
+   }
+  ],
+  "words": [
+   {
+    "en": "meeting",
+    "ar": "اجتماع"
+   },
+   {
+    "en": "message",
+    "ar": "رسالة"
+   },
+   {
+    "en": "order",
+    "ar": "طلب"
+   },
+   {
+    "en": "chairs",
+    "ar": "كراسي"
+   },
+   {
+    "en": "event",
+    "ar": "مناسبة"
+   },
+   {
+    "en": "wedding",
+    "ar": "حفل زفاف"
+   },
+   {
+    "en": "urgent",
+    "ar": "عاجل"
+   },
+   {
+    "en": "desk",
+    "ar": "مكتب"
+   }
+  ],
+  "goalAr": "تطلب شخصًا على الهاتف، وتترك رسالة، وتتأكد من الرقم.",
+  "phrases": [
+   {
+    "en": "How can I help?",
+    "ar": "كيف أساعدك؟"
+   },
+   {
+    "en": "Could I speak to",
+    "ar": "هل يمكنني التحدث إلى"
+   },
+   {
+    "en": "Can I take a message?",
+    "ar": "هل أدوّن رسالة؟"
+   },
+   {
+    "en": "It's about our order",
+    "ar": "الأمر يخص طلبنا"
+   },
+   {
+    "en": "did you say sixteen or sixty?",
+    "ar": "هل قلت ستة عشر أم ستين؟"
+   },
+   {
+    "en": "Let me read that back.",
+    "ar": "دعني أقرؤه عليك."
+   },
+   {
+    "en": "He'll call you back",
+    "ar": "سيعاود الاتصال بك"
+   },
+   {
+    "en": "Thank you for your help.",
+    "ar": "شكرًا على مساعدتك."
+   }
+  ],
+  "roleplay": "You call a furniture company because part of your order is missing; the tutor is the receptionist and the manager is not available."
+ },
+ "log": []
+}

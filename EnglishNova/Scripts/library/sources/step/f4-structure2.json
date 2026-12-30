@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Scarcely had the plane landed ____ people stood up.",
+    "choices": [
+     "when",
+     "than",
+     "that",
+     "until"
+    ],
+    "answer": "when",
+    "why": "التركيب الصحيح Scarcely ... when."
+   },
+   {
+    "q": "The more ____ the exercise, the more you will learn.",
+    "choices": [
+     "difficult",
+     "difficulty",
+     "difficultly",
+     "difficulties"
+    ],
+    "answer": "difficult",
+    "why": "نحتاج إلى صفة بعد the more، والفعل محذوف."
+   },
+   {
+    "q": "If she ____ the map with her, she wouldn't be lost now.",
+    "choices": [
+     "had taken",
+     "took",
+     "has taken",
+     "would take"
+    ],
+    "answer": "had taken",
+    "why": "شرط في الماضي ونتيجته في الحاضر."
+   },
+   {
+    "q": "The documents need ____ before Friday.",
+    "choices": [
+     "signing",
+     "to sign",
+     "sign",
+     "signed"
+    ],
+    "answer": "signing",
+    "why": "بعد need مع معنى المفعول يأتي فعل مع ing."
+   },
+   {
+    "q": "____ is known about the writer's early life.",
+    "choices": [
+     "Little",
+     "Few",
+     "A few",
+     "Many"
+    ],
+    "answer": "Little",
+    "why": "الفعل is مفرد والمعلومات غير معدودة فنستعمل Little."
+   },
+   {
+    "q": "He was accused ____ the company's secrets.",
+    "choices": [
+     "of selling",
+     "for selling",
+     "to sell",
+     "selling"
+    ],
+    "answer": "of selling",
+    "why": "الفعل accuse يتبعه of ثم فعل مع ing."
+   },
+   {
+    "q": "The town ____ we stayed in had only one hotel.",
+    "choices": [
+     "that",
+     "where",
+     "what",
+     "whose"
+    ],
+    "answer": "that",
+    "why": "الجملة تنتهي بحرف in فلا نستعمل where."
+   },
+   {
+    "q": "You had better ____ a doctor about that cough.",
+    "choices": [
+     "see",
+     "to see",
+     "seeing",
+     "saw"
+    ],
+    "answer": "see",
+    "why": "بعد had better يأتي الفعل المجرد."
+   },
+   {
+    "q": "Were it not for his glasses, I ____ him.",
+    "choices": [
+     "wouldn't recognize",
+     "don't recognize",
+     "didn't recognize",
+     "hadn't recognize"
+    ],
+    "answer": "wouldn't recognize",
+    "why": "جواب شرط افتراضي في الحاضر."
+   },
+   {
+    "q": "The committee has not ____ reached a decision.",
+    "choices": [
+     "yet",
+     "already",
+     "still",
+     "longer"
+    ],
+    "answer": "yet",
+    "why": "تأتي yet بين not والتصريف الثالث في الأسلوب الرسمي."
+   },
+   {
+    "q": "She is believed ____ the country last night.",
+    "choices": [
+     "to have left",
+     "to leave",
+     "leaving",
+     "that she left"
+    ],
+    "answer": "to have left",
+    "why": "حدث سابق لوقت الاعتقاد فنستعمل to have مع التصريف الثالث."
+   },
+   {
+    "q": "____ you change your mind, here is my number.",
+    "choices": [
+     "Should",
+     "Would",
+     "Had",
+     "Unless"
+    ],
+    "answer": "Should",
+    "why": "صيغة مقلوبة بمعنى If you should."
+   },
+   {
+    "q": "He had his passport ____ while he was on holiday.",
+    "choices": [
+     "stolen",
+     "steal",
+     "stealing",
+     "stole"
+    ],
+    "answer": "stolen",
+    "why": "التركيب have something done لما يقع للشخص دون إرادته."
+   },
+   {
+    "q": "The film was not as good as I had been led ____.",
+    "choices": [
+     "to believe",
+     "believing",
+     "believe",
+     "for belief"
+    ],
+    "answer": "to believe",
+    "why": "التركيب be led to believe."
+   },
+   {
+    "q": "The lake froze, ____ is very unusual in this region.",
+    "choices": [
+     "which",
+     "that",
+     "what",
+     "it"
+    ],
+    "answer": "which",
+    "why": "تعود which على الجملة كلها بعد الفاصلة."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Two Seconds We Do Not Notice",
+  "passage": "In conversation, people take turns with astonishing speed. Studies of many languages have found that the typical gap between one speaker finishing and the next beginning is about a fifth of a second, roughly the time it takes to blink. Yet planning even a single word takes the brain considerably longer than that. The conclusion is unavoidable: we begin to prepare our reply while the other person is still talking.\nThis has an obvious cost. A listener who is busy building a sentence has less attention to give to the one he is hearing. Anyone who has asked a stranger's name and forgotten it a moment later knows the feeling. It also means that silence is loaded with meaning. When a reply to an invitation is delayed by even a second, the person who asked begins to expect a refusal, and is often right.\nThe acceptable length of a pause is not the same everywhere. In some communities a few seconds of quiet after a question show respect: the matter is being considered. In others, the same few seconds suggest confusion, disagreement or boredom, and somebody will rush to fill them. When speakers from the two backgrounds meet, one may never find an opening, while the other wonders why his companion has nothing to say. Each goes home with a poor opinion of the other, and neither suspects the clock.\nLearners of a foreign language suffer from this more than anyone. By the time they have found the right tense, the subject has changed. Teachers sometimes respond by urging them to speak faster, which usually produces more errors and less confidence. A more useful answer is to give them something to say while they think. Phrases such as \"That's a good question\" or \"Let me see\" carry almost no information, but they perform a vital service. They tell the listener that a turn has been taken and that the sentence is on its way.\nThe other half of the solution belongs to everyone else. The next time a hesitant speaker stops in the middle of a sentence, count two seconds before you help. It will feel unnaturally long. It may also be the first time that day that he has been allowed to finish.",
+  "quiz": [
+   {
+    "q": "What is the passage mainly about?",
+    "choices": [
+     "the timing of turns in conversation",
+     "the correct use of verb tenses",
+     "the reasons people forget names",
+     "the differences between written languages"
+    ],
+    "answer": "the timing of turns in conversation",
+    "why": "يدور النص حول التوقيت والصمت بين المتحدثين."
+   },
+   {
+    "q": "What does the short gap between speakers prove?",
+    "choices": [
+     "Replies are planned while listening.",
+     "People do not listen to each other at all.",
+     "Some languages are faster than others.",
+     "The brain needs no time to plan a word."
+    ],
+    "answer": "Replies are planned while listening.",
+    "why": "التخطيط أطول من الفاصل، فلا بد أن يبدأ أثناء كلام الآخر."
+   },
+   {
+    "q": "Why is forgetting a stranger's name mentioned?",
+    "choices": [
+     "as an effect of divided attention",
+     "as an example of bad manners",
+     "as proof of a weak memory",
+     "as a problem of older people"
+    ],
+    "answer": "as an effect of divided attention",
+    "why": "من ينشغل بإعداد رده يقل انتباهه لما يسمع."
+   },
+   {
+    "q": "The phrase \"loaded with meaning\" suggests that silence",
+    "choices": [
+     "communicates something",
+     "is difficult to measure",
+     "should be avoided",
+     "makes people tired"
+    ],
+    "answer": "communicates something",
+    "why": "الصمت يحمل رسالة، كتوقع الرفض."
+   },
+   {
+    "q": "What happens when speakers with different ideas about pauses meet?",
+    "choices": [
+     "They may judge each other unfairly.",
+     "They quickly learn the same rhythm.",
+     "They speak in shorter sentences.",
+     "They agree to use a clock."
+    ],
+    "answer": "They may judge each other unfairly.",
+    "why": "يخرج كل منهما برأي سيئ في الآخر."
+   },
+   {
+    "q": "What does \"neither suspects the clock\" mean?",
+    "choices": [
+     "They do not realize that timing is the cause.",
+     "They have forgotten what time it is.",
+     "They think the meeting was too long.",
+     "They do not trust each other's watches."
+    ],
+    "answer": "They do not realize that timing is the cause.",
+    "why": "لا يخطر لأي منهما أن سبب المشكلة طول الصمت."
+   },
+   {
+    "q": "What does the writer think of telling learners to speak faster?",
+    "choices": [
+     "It often makes matters worse.",
+     "It is the best method for beginners.",
+     "It works only in large classes.",
+     "It helps them choose the right tense."
+    ],
+    "answer": "It often makes matters worse.",
+    "why": "قال إنه يزيد الأخطاء ويقلل الثقة."
+   },
+   {
+    "q": "What is the function of a phrase like \"Let me see\"?",
+    "choices": [
+     "It keeps the speaker's turn.",
+     "It gives new information.",
+     "It ends the conversation politely.",
+     "It asks for the other person's help."
+    ],
+    "answer": "It keeps the speaker's turn.",
+    "why": "يخبر السامع أن الدور أُخذ وأن الجملة قادمة."
+   },
+   {
+    "q": "What does the writer ask listeners to do?",
+    "choices": [
+     "wait before helping",
+     "finish the speaker's sentence",
+     "ask an easier question",
+     "count the speaker's errors"
+    ],
+    "answer": "wait before helping",
+    "why": "يطلب عدّ ثانيتين قبل المساعدة."
+   },
+   {
+    "q": "What is suggested by the final sentence?",
+    "choices": [
+     "Hesitant speakers are often interrupted.",
+     "Two seconds is too long for most people.",
+     "Learners should speak only once a day.",
+     "Listeners rarely have time to talk."
+    ],
+    "answer": "Hesitant speakers are often interrupted.",
+    "why": "ربما كانت أول مرة ذلك اليوم يُسمح له بأن يكمل."
+   }
+  ]
+ },
+ "log": []
+}

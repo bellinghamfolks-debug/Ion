@@ -1,0 +1,581 @@
+{
+ "doc": [
+  {
+   "title": "The Yellow Notebook",
+   "titleAr": "الدفتر الأصفر",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is September. Lina gets off the bus in Wexley Bay.",
+     "ar": "نحن في سبتمبر. تنزل لينا من الحافلة في وكسلي باي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Excuse me. Where is Mill Road?",
+     "ar": "عفوًا. أين شارع ميل؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Mill Road? Walk past the clock and turn left.",
+     "ar": "شارع ميل؟ امشي وتجاوزي الساعة ثم انعطفي يسارًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Thank you. I'm new here.",
+     "ar": "شكرًا. أنا جديدة هنا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I can hear that! I'm Omar. I work in the café.",
+     "ar": "هذا واضح من كلامك! أنا عمر. أعمل في المقهى."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I'm Lina, from Amman. I'm a student.",
+     "ar": "أنا لينا، من عمّان. أنا طالبة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Is this your notebook?",
+     "ar": "هل هذا دفترك؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "No. It was here, on the bench.",
+     "ar": "لا. كان هنا على المقعد."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "There is no name on it.",
+     "ar": "لا يوجد اسم عليه."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Let's open it. Maybe there's a phone number.",
+     "ar": "لنفتحه. ربما فيه رقم هاتف."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "\"Tuesday, ten past six. Three bells. No birds.\"",
+     "ar": "«الثلاثاء، السادسة وعشر دقائق. ثلاث دقات جرس. لا طيور»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Three bells? What does that mean?",
+     "ar": "ثلاث دقات؟ ماذا يعني ذلك؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I don't know. Look, every page is like this!",
+     "ar": "لا أدري. كل صفحة مثل هذه!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Then, somewhere in the town, a bell rings three times.",
+     "ar": "ثم يدق جرس ثلاث مرات في مكان ما من البلدة."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where does Lina come from?",
+     "choices": [
+      "Amman",
+      "Wexley Bay",
+      "Cairo"
+     ],
+     "answer": "Amman",
+     "why": "قالت I'm Lina, from Amman."
+    },
+    {
+     "q": "Where was the notebook?",
+     "choices": [
+      "on a bench",
+      "in the café",
+      "on the bus"
+     ],
+     "answer": "on a bench",
+     "why": "وجدته لينا على المقعد عند موقف الحافلة."
+    },
+    {
+     "q": "What is strange about the notebook?",
+     "choices": [
+      "Every page has times and sounds.",
+      "Every page is empty.",
+      "It is full of phone numbers."
+     ],
+     "answer": "Every page has times and sounds.",
+     "why": "كل صفحة فيها وقت وأصوات مثل ثلاث دقات ولا طيور."
+    }
+   ],
+   "words": [
+    {
+     "en": "notebook",
+     "ar": "دفتر"
+    },
+    {
+     "en": "student",
+     "ar": "طالبة"
+    },
+    {
+     "en": "bench",
+     "ar": "مقعد طويل"
+    },
+    {
+     "en": "turn left",
+     "ar": "انعطف يسارًا"
+    },
+    {
+     "en": "bell",
+     "ar": "جرس"
+    }
+   ]
+  },
+  {
+   "title": "Mrs. Reed's House",
+   "titleAr": "بيت السيدة ريد",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Lina knocks on a green door on Mill Road.",
+     "ar": "تطرق لينا بابًا أخضر في شارع ميل."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "You're Lina! Come in, come in. You're cold.",
+     "ar": "أنتِ لينا! تفضلي، تفضلي. أنتِ تشعرين بالبرد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Hello, Mrs. Reed. Your house smells good.",
+     "ar": "مرحبًا يا سيدة ريد. رائحة بيتك طيبة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That's apple cake. Do you eat apples?",
+     "ar": "هذه كعكة تفاح. هل تأكلين التفاح؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I love apples.",
+     "ar": "أحب التفاح."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Good. Your room is upstairs, next to the bathroom.",
+     "ar": "جيد. غرفتك في الأعلى بجانب الحمام."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Mrs. Reed, do you know this notebook?",
+     "ar": "سيدة ريد، هل تعرفين هذا الدفتر؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed takes it. She says nothing for a moment.",
+     "ar": "تأخذه السيدة ريد، ولا تقول شيئًا للحظة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "No. No, I don't know it.",
+     "ar": "لا. لا أعرفه."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It was at the bus stop.",
+     "ar": "كان عند موقف الحافلة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Then put it back there, dear.",
+     "ar": "إذن أعيديه إلى هناك يا عزيزتي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But it's raining. It will get wet.",
+     "ar": "لكنها تمطر. سيبتل."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Yes. Yes, of course. Eat your cake.",
+     "ar": "نعم، بالطبع. كلي كعكتك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed's hands are shaking. Lina can hear the cup.",
+     "ar": "يدا السيدة ريد ترتجفان. تسمع لينا صوت الفنجان."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the house smell of?",
+     "choices": [
+      "cake",
+      "rain",
+      "coffee"
+     ],
+     "answer": "cake",
+     "why": "رائحة كعكة التفاح."
+    },
+    {
+     "q": "What does Mrs. Reed say about the notebook?",
+     "choices": [
+      "She doesn't know it.",
+      "It is hers.",
+      "It is very old."
+     ],
+     "answer": "She doesn't know it.",
+     "why": "قالت No, I don't know it."
+    },
+    {
+     "q": "Why does Lina think something is wrong?",
+     "choices": [
+      "The cup is shaking.",
+      "The door is open.",
+      "The cake is cold."
+     ],
+     "answer": "The cup is shaking.",
+     "why": "سمعت لينا الفنجان يهتز لأن يدي السيدة ريد ترتجفان."
+    }
+   ],
+   "words": [
+    {
+     "en": "upstairs",
+     "ar": "في الطابق الأعلى"
+    },
+    {
+     "en": "next to",
+     "ar": "بجانب"
+    },
+    {
+     "en": "bus stop",
+     "ar": "موقف حافلات"
+    },
+    {
+     "en": "raining",
+     "ar": "تمطر"
+    },
+    {
+     "en": "cup",
+     "ar": "فنجان"
+    }
+   ]
+  },
+  {
+   "title": "Three Bells",
+   "titleAr": "ثلاث دقات",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On Tuesday morning, Lina and Omar stand in the street.",
+     "ar": "صباح الثلاثاء تقف لينا مع عمر في الشارع."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "It's six o'clock. I'm usually asleep!",
+     "ar": "الساعة السادسة. أكون نائمًا عادة!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Drink your coffee. The notebook says ten past six.",
+     "ar": "اشرب قهوتك. الدفتر يقول السادسة وعشر دقائق."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What are we waiting for?",
+     "ar": "ماذا ننتظر؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The three bells. Who rings them?",
+     "ar": "الدقات الثلاث. من يدق الجرس؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They listen. The bell rings: one, two, three.",
+     "ar": "يستمعان. يدق الجرس: واحدة، اثنتان، ثلاث."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "It's the school! The bell at the old school!",
+     "ar": "إنها المدرسة! جرس المدرسة القديمة!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But the school is closed.",
+     "ar": "لكن المدرسة مغلقة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Yes. It closed ten years ago.",
+     "ar": "نعم. أُغلقت قبل عشر سنوات."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Come on. Let's go and see.",
+     "ar": "هيا. لنذهب ونرَ."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The gate is open. They walk in slowly.",
+     "ar": "البوابة مفتوحة. يدخلان ببطء."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Hello? Is anybody here?",
+     "ar": "مرحبًا؟ هل من أحد هنا؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Omar, stop. Listen. Someone is walking upstairs.",
+     "ar": "عمر، توقف. اسمع. أحد يمشي في الأعلى."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The steps come down, nearer and nearer.",
+     "ar": "تنزل الخطوات، وتقترب أكثر فأكثر."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What time do the bells ring?",
+     "choices": [
+      "at 6:10",
+      "at 6:00",
+      "at 10:00"
+     ],
+     "answer": "at 6:10",
+     "why": "كما كُتب في الدفتر: السادسة وعشر دقائق."
+    },
+    {
+     "q": "What is strange about the bell?",
+     "choices": [
+      "The school is closed.",
+      "It is very small.",
+      "It rings at night."
+     ],
+     "answer": "The school is closed.",
+     "why": "أُغلقت المدرسة قبل عشر سنوات وما زال جرسها يدق."
+    },
+    {
+     "q": "What do they hear in the school?",
+     "choices": [
+      "someone's steps",
+      "a dog",
+      "children"
+     ],
+     "answer": "someone's steps",
+     "why": "سمعت لينا شخصًا يمشي في الأعلى."
+    }
+   ],
+   "words": [
+    {
+     "en": "usually",
+     "ar": "عادة"
+    },
+    {
+     "en": "closed",
+     "ar": "مغلق"
+    },
+    {
+     "en": "ten years ago",
+     "ar": "قبل عشر سنوات"
+    },
+    {
+     "en": "gate",
+     "ar": "بوابة"
+    },
+    {
+     "en": "slowly",
+     "ar": "ببطء"
+    }
+   ]
+  },
+  {
+   "title": "The Man on the Stairs",
+   "titleAr": "الرجل على الدرج",
+   "lines": [
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Who's there? Speak up, please!",
+     "ar": "من هناك؟ ارفعوا أصواتكم من فضلكم!"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "It's only Ben! Hello, Ben!",
+     "ar": "إنه بن فقط! مرحبًا يا بن!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Omar? What are you doing here?",
+     "ar": "عمر؟ ماذا تفعل هنا؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "We heard the bell. This is my friend Lina.",
+     "ar": "سمعنا الجرس. هذه صديقتي لينا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Hello, Tina.",
+     "ar": "مرحبًا يا تينا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Lina. With an L.",
+     "ar": "لينا، بحرف اللام."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I'm sorry. Lina. I look after this building.",
+     "ar": "آسف. لينا. أنا أعتني بهذا المبنى."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Why do you ring the bell?",
+     "ar": "لماذا تدق الجرس؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "An old bell needs work, or it goes quiet.",
+     "ar": "الجرس القديم يحتاج إلى العمل، وإلا صمت."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "We found a notebook. It talks about your bell.",
+     "ar": "وجدنا دفترًا. إنه يتحدث عن جرسك."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "A notebook? No, I don't know. I'm very busy today.",
+     "ar": "دفتر؟ لا، لا أعرف. أنا مشغول جدًا اليوم."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben goes back up the stairs, very fast.",
+     "ar": "يصعد بن الدرج عائدًا بسرعة كبيرة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's strange. Ben is never busy.",
+     "ar": "هذا غريب. بن ليس مشغولًا أبدًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "First Mrs. Reed, and now Ben. Who owns this notebook?",
+     "ar": "السيدة ريد أولًا، والآن بن. من صاحب هذا الدفتر؟"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who rings the bell?",
+     "choices": [
+      "Ben",
+      "Omar",
+      "Mrs. Reed"
+     ],
+     "answer": "Ben",
+     "why": "بن يعتني بالمبنى ويدق الجرس."
+    },
+    {
+     "q": "What mistake does Ben make?",
+     "choices": [
+      "He says Lina's name wrong.",
+      "He rings the bell twice.",
+      "He falls on the stairs."
+     ],
+     "answer": "He says Lina's name wrong.",
+     "why": "سمع اسمها تينا بدل لينا."
+    },
+    {
+     "q": "How does Ben feel about the notebook?",
+     "choices": [
+      "He doesn't want to talk about it.",
+      "He wants to buy it.",
+      "He thinks it is funny."
+     ],
+     "answer": "He doesn't want to talk about it.",
+     "why": "قال إنه مشغول وصعد مسرعًا، وعمر يقول إنه ليس مشغولًا أبدًا."
+    }
+   ],
+   "words": [
+    {
+     "en": "speak up",
+     "ar": "ارفع صوتك"
+    },
+    {
+     "en": "building",
+     "ar": "مبنى"
+    },
+    {
+     "en": "quiet",
+     "ar": "صامت"
+    },
+    {
+     "en": "busy",
+     "ar": "مشغول"
+    },
+    {
+     "en": "strange",
+     "ar": "غريب"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

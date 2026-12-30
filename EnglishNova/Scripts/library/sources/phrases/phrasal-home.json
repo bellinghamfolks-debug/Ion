@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Home and Daily Routine",
+  "titleAr": "أفعال مركبة للبيت والروتين",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "wake up",
+    "ar": "يستيقظ",
+    "level": "A2",
+    "ex": "I woke up twice during the night.",
+    "exAr": "استيقظت مرتين أثناء الليل.",
+    "noteAr": "بعدها قد تبقى في السرير؛ النهوض هو get up."
+   },
+   {
+    "en": "clean up",
+    "ar": "ينظف ويرتب",
+    "level": "A2",
+    "ex": "You cook, and I'll clean up.",
+    "exAr": "أنت تطبخ وأنا أنظف.",
+    "noteAr": "أشمل من clean: فيها ترتيب الفوضى."
+   },
+   {
+    "en": "throw away",
+    "ar": "يرمي في القمامة",
+    "level": "A2",
+    "ex": "Don't throw away the box; we need it.",
+    "exAr": "لا ترمِ العلبة، فنحن نحتاج إليها.",
+    "noteAr": "تنفصل: throw it away."
+   },
+   {
+    "en": "pick up",
+    "ar": "يلتقط، يقلّ شخصًا",
+    "level": "A2",
+    "ex": "Could you pick up the kids at three?",
+    "exAr": "هل تقلّ الأطفال في الثالثة؟",
+    "noteAr": "يلتقط من الأرض، أو يوصل بالسيارة، أو يتعلم سماعيًا."
+   },
+   {
+    "en": "drop off",
+    "ar": "يوصل ويترك",
+    "level": "B1",
+    "ex": "I'll drop you off at the station.",
+    "exAr": "سأوصلك إلى المحطة.",
+    "noteAr": "عكسها pick up."
+   },
+   {
+    "en": "run out of",
+    "ar": "ينفد منه",
+    "level": "B1",
+    "ex": "We've run out of milk again.",
+    "exAr": "نفد الحليب عندنا مرة أخرى.",
+    "noteAr": "الفاعل هو الشخص لا الشيء: we ran out of milk."
+   },
+   {
+    "en": "sit down",
+    "ar": "يجلس",
+    "level": "A2",
+    "ex": "Sit down; the tea is ready.",
+    "exAr": "اجلس، الشاي جاهز.",
+    "noteAr": "كأمر وحدها قد تبدو قاسية؛ Have a seat ألطف."
+   },
+   {
+    "en": "lie down",
+    "ar": "يستلقي",
+    "level": "A2",
+    "ex": "Lie down for ten minutes and you'll feel better.",
+    "exAr": "استلقِ عشر دقائق وستتحسن.",
+    "noteAr": "ماضيها lay down، وهو مربك للجميع."
+   },
+   {
+    "en": "stay up",
+    "ar": "يسهر",
+    "level": "B1",
+    "ex": "He stayed up until two watching the final.",
+    "exAr": "سهر حتى الثانية يشاهد المباراة النهائية.",
+    "noteAr": "يأتي بعدها فعل مع ing أو late."
+   },
+   {
+    "en": "sleep in",
+    "ar": "ينام إلى وقت متأخر",
+    "level": "B1",
+    "ex": "On Saturdays, we all sleep in.",
+    "exAr": "ننام جميعًا إلى وقت متأخر أيام السبت.",
+    "noteAr": "عن قصد؛ أما oversleep فمن دون قصد."
+   },
+   {
+    "en": "eat out",
+    "ar": "يأكل خارج البيت",
+    "level": "A2",
+    "ex": "We eat out once a month to save money.",
+    "exAr": "نأكل خارج البيت مرة في الشهر لنوفر المال.",
+    "noteAr": "لا نضيف to a restaurant بعدها عادة."
+   },
+   {
+    "en": "heat up",
+    "ar": "يسخّن",
+    "level": "A2",
+    "ex": "Heat up the rice in the microwave.",
+    "exAr": "سخّن الأرز في الميكروويف.",
+    "noteAr": "تنفصل: heat it up."
+   },
+   {
+    "en": "cut down on",
+    "ar": "يقلل من",
+    "level": "B1",
+    "ex": "My doctor told me to cut down on salt.",
+    "exAr": "طلب مني طبيبي أن أقلل من الملح.",
+    "noteAr": "يقلل فقط؛ أما الترك الكامل فـ cut out."
+   },
+   {
+    "en": "hang up",
+    "ar": "يعلّق، يغلق الهاتف",
+    "level": "B1",
+    "ex": "Don't hang up! I haven't finished.",
+    "exAr": "لا تغلق الخط! لم أنته بعد.",
+    "noteAr": "hang up on someone أي أغلق في وجهه."
+   },
+   {
+    "en": "plug in",
+    "ar": "يوصل بالكهرباء",
+    "level": "A2",
+    "ex": "Is the lamp plugged in?",
+    "exAr": "هل المصباح موصول بالكهرباء؟",
+    "noteAr": "عكسها unplug كلمة واحدة."
+   },
+   {
+    "en": "lock up",
+    "ar": "يقفل المكان",
+    "level": "B1",
+    "ex": "The last person out locks up.",
+    "exAr": "آخر من يخرج يقفل المكان.",
+    "noteAr": "للبيت أو المتجر كله، لا لباب واحد."
+   },
+   {
+    "en": "move in",
+    "ar": "ينتقل للسكن",
+    "level": "B1",
+    "ex": "When are the new neighbors moving in?",
+    "exAr": "متى ينتقل الجيران الجدد إلى البيت؟",
+    "noteAr": "عكسها move out، ومع المكان: move into the flat."
+   },
+   {
+    "en": "settle in",
+    "ar": "يستقر ويعتاد",
+    "level": "B2",
+    "ex": "It took us a month to settle in.",
+    "exAr": "احتجنا إلى شهر لنستقر ونعتاد المكان.",
+    "noteAr": "لبيت أو عمل أو مدرسة جديدة."
+   },
+   {
+    "en": "do up",
+    "ar": "يزرّر، يجدد (بيتًا)",
+    "level": "B2",
+    "ex": "They bought an old house and did it up.",
+    "exAr": "اشتريا بيتًا قديمًا وجدّداه.",
+    "noteAr": "بريطانية؛ do up your coat أي زرّر معطفك."
+   },
+   {
+    "en": "doze off",
+    "ar": "يغفو دون قصد",
+    "level": "B2",
+    "ex": "Grandpa dozed off in front of the news.",
+    "exAr": "غفا جدي أمام نشرة الأخبار.",
+    "noteAr": "قصيرة وغير مقصودة، بخلاف go to sleep."
+   }
+  ]
+ },
+ "log": []
+}

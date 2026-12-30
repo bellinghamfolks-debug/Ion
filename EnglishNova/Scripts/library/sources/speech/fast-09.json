@@ -1,0 +1,82 @@
+{
+ "doc": {
+  "title": "Numbers, Times and Dates at Speed",
+  "titleAr": "الأرقام والأوقات والتواريخ بسرعة",
+  "introAr": "الأرقام أول ما يضيع في المطار والبنك والهاتف. استمع إلى موضع التشديد، فهو أدق من آخر الكلمة في التفريق بين الأعداد المتشابهة. ولا تتردد في إعادة الرقم على المتكلم لتتأكد.",
+  "items": [
+   {
+    "full": "The bus leaves at seven fifteen.",
+    "fast": "The bus leaves at seven fifTEEN.",
+    "ar": "تغادر الحافلة في السابعة والربع.",
+    "tipAr": "في fifteen يقع التشديد على teen ويطول صوتها."
+   },
+   {
+    "full": "The ticket costs fifty pounds.",
+    "fast": "The ticket costs FIFdy pounds.",
+    "ar": "تكلف التذكرة خمسين جنيهًا.",
+    "tipAr": "في fifty يقع التشديد على البداية، وآخرها قصير جدًا."
+   },
+   {
+    "full": "I need thirty copies, not thirteen.",
+    "fast": "I need THIRdy copies, not thirTEEN.",
+    "ar": "أحتاج إلى ثلاثين نسخة، لا ثلاث عشرة.",
+    "tipAr": "في الأمريكية تصير تاء thirty كالدال السريعة."
+   },
+   {
+    "full": "There were a hundred and twenty people.",
+    "fast": "There were a hundred 'n' twenny people.",
+    "ar": "كان هناك مئة وعشرون شخصًا.",
+    "tipAr": "تُختصر and إلى نون، وقد تسقط تاء twenty الثانية."
+   },
+   {
+    "full": "My room number is four oh six.",
+    "fast": "My room number is four-oh-six.",
+    "ar": "رقم غرفتي أربعمئة وستة.",
+    "tipAr": "يُقرأ الصفر oh في أرقام الغرف والهواتف."
+   },
+   {
+    "full": "Let's meet at half past nine.",
+    "fast": "Let's meet at haf-pas' nine.",
+    "ar": "لنلتقِ في التاسعة والنصف.",
+    "tipAr": "تسقط تاء past قبل nine، ولام half لا تُنطق أصلًا."
+   },
+   {
+    "full": "It's a quarter to eight.",
+    "fast": "It's a quarter t'eight.",
+    "ar": "الساعة الثامنة إلا ربعًا.",
+    "tipAr": "تلتصق to بكلمة eight، ومعناها إلا لا إلى."
+   },
+   {
+    "full": "Her birthday is on the twenty-first of May.",
+    "fast": "Her birthday's on the twenny-first 'v May.",
+    "ar": "عيد ميلادها في الحادي والعشرين من مايو.",
+    "tipAr": "تصير of صوت v خفيفًا بين رقم اليوم والشهر."
+   },
+   {
+    "full": "He was born in nineteen ninety-eight.",
+    "fast": "He was born 'n nineteen ninedy-eight.",
+    "ar": "وُلد عام ألف وتسعمئة وثمانية وتسعين.",
+    "tipAr": "تُقرأ السنة رقمين منفصلين، كل واحد من خانتين."
+   },
+   {
+    "full": "The number is double five, three, one.",
+    "fast": "The number's double-five, three, one.",
+    "ar": "الرقم خمسة خمسة ثلاثة واحد.",
+    "tipAr": "يقول البريطانيون double للرقم المكرر، فاكتبه مرتين."
+   },
+   {
+    "full": "It costs three ninety-nine.",
+    "fast": "It costs three-ninedy-nine.",
+    "ar": "سعره ثلاثة وتسعة وتسعون.",
+    "tipAr": "تُحذف كلمتا pounds وand، ويبقى الرقمان فقط."
+   },
+   {
+    "full": "About two and a half hours.",
+    "fast": "About two 'n' a haf hours.",
+    "ar": "نحو ساعتين ونصف.",
+    "tipAr": "تلتصق two and a معًا فلا تسمع بينها وقفة."
+   }
+  ]
+ },
+ "log": []
+}

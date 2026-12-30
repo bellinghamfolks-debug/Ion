@@ -1,0 +1,223 @@
+{
+ "doc": {
+  "title": "Appointments and discharge",
+  "titleAr": "المواعيد والخروج من المستشفى",
+  "lines": [
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "Good news, Mr. Fahd. The doctor has signed your papers, and you can go home after lunch.",
+    "ar": "خبر سار يا سيد فهد. وقّع الطبيب أوراقك ويمكنك العودة إلى البيت بعد الغداء."
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "After lunch? Couldn't I go before it? I've tasted the lunch.",
+    "ar": "بعد الغداء؟ ألا يمكنني الذهاب قبله؟ لقد ذقت الغداء هنا."
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "You can skip the soup but not the instructions. Shall we go through them?",
+    "ar": "يمكنك تجاوز الشوربة، لا التعليمات. هل نراجعها؟"
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "Fire away. My wife will ask me about every word.",
+    "ar": "هاتي ما عندك. ستسألني زوجتي عن كل كلمة."
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "First, the wound. Keep it dry for five days, which means washing carefully.",
+    "ar": "أولًا الجرح. أبقه جافًا خمسة أيام، أي أن تغتسل بحذر."
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "And lifting? I have a shop. Boxes don't move themselves.",
+    "ar": "وحمل الأشياء؟ عندي متجر، والصناديق لا تتحرك وحدها."
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "Nothing heavier than a full kettle until your check-up.",
+    "ar": "لا شيء أثقل من إبريق ممتلئ إلى موعد المراجعة."
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "A kettle! My nephew will finally have to do some work.",
+    "ar": "إبريق! سيضطر ابن أخي أخيرًا إلى أن يعمل."
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "Now, the important part. When should you call us rather than wait?",
+    "ar": "والآن الجزء المهم. متى تتصل بنا بدل أن تنتظر؟"
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "When it hurts?",
+    "ar": "عندما يؤلمني؟"
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "Some soreness is expected. Call if the wound becomes hot or swollen, or if you develop a fever.",
+    "ar": "بعض الألم متوقع. اتصل إذا صار الجرح ساخنًا أو متورمًا، أو إذا ارتفعت حرارتك."
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "Hot, swollen, fever. And if it's the middle of the night?",
+    "ar": "ساخن، متورم، حرارة. وإن كان ذلك في منتصف الليل؟"
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "The number at the top of the page is answered around the clock.",
+    "ar": "الرقم في أعلى الصفحة يُرد عليه على مدار الساعة."
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "When do I have to come back?",
+    "ar": "متى يجب أن أعود؟"
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "On the fourteenth at half past nine, second floor. Had you been planning to travel?",
+    "ar": "في الرابع عشر من الشهر، التاسعة والنصف، الطابق الثاني. هل كنت تنوي السفر؟"
+   },
+   {
+    "speaker": "Mr. Fahd",
+    "voice": "us-male",
+    "text": "I had, but the sea will still be there on the fifteenth.",
+    "ar": "كنت أنوي ذلك، لكن البحر سيبقى مكانه في الخامس عشر."
+   },
+   {
+    "speaker": "Nurse Imani",
+    "voice": "uk-female",
+    "text": "That's the spirit. Now, would you repeat the three warning signs for me?",
+    "ar": "هذه هي الروح المطلوبة. والآن، هل تعيد عليّ علامات الخطر الثلاث؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the kettle help Mr. Fahd understand?",
+    "choices": [
+     "how much he may lift",
+     "how to keep the wound dry",
+     "what he can drink"
+    ],
+    "answer": "how much he may lift",
+    "why": "استعملته الممرضة مقياسًا للوزن المسموح به."
+   },
+   {
+    "q": "Which of these is a reason to phone the hospital?",
+    "choices": [
+     "a swollen wound",
+     "a little soreness",
+     "tired legs"
+    ],
+    "answer": "a swollen wound",
+    "why": "التورم من علامات الخطر، أما بعض الألم فمتوقع."
+   },
+   {
+    "q": "How does the appointment affect his plans?",
+    "choices": [
+     "He will travel after it.",
+     "He will cancel the trip.",
+     "He will ask for an earlier date."
+    ],
+    "answer": "He will travel after it.",
+    "why": "قال إن البحر سيبقى مكانه في الخامس عشر، أي بعد الموعد."
+   },
+   {
+    "q": "Why does the nurse end with a question?",
+    "choices": [
+     "to check that he has understood",
+     "to find out if he is in pain",
+     "to learn when his wife is coming"
+    ],
+    "answer": "to check that he has understood",
+    "why": "طلبت منه إعادة علامات الخطر لتتأكد أنه فهمها."
+   }
+  ],
+  "words": [
+   {
+    "en": "wound",
+    "ar": "جرح"
+   },
+   {
+    "en": "lifting",
+    "ar": "رفع الأشياء"
+   },
+   {
+    "en": "kettle",
+    "ar": "إبريق"
+   },
+   {
+    "en": "check-up",
+    "ar": "مراجعة طبية"
+   },
+   {
+    "en": "soreness",
+    "ar": "ألم خفيف"
+   },
+   {
+    "en": "swollen",
+    "ar": "متورم"
+   },
+   {
+    "en": "fever",
+    "ar": "حمى"
+   },
+   {
+    "en": "nephew",
+    "ar": "ابن الأخ"
+   }
+  ],
+  "goalAr": "تشرح لمريض ما بعد الخروج: ما يفعله، ومتى يقلق، ومتى موعده القادم.",
+  "phrases": [
+   {
+    "en": "Shall we go through them?",
+    "ar": "هل نراجعها؟"
+   },
+   {
+    "en": "Keep it dry for five days",
+    "ar": "أبقه جافًا خمسة أيام"
+   },
+   {
+    "en": "Nothing heavier than",
+    "ar": "لا شيء أثقل من"
+   },
+   {
+    "en": "Some soreness is expected.",
+    "ar": "بعض الألم متوقع."
+   },
+   {
+    "en": "if you develop a fever",
+    "ar": "إذا ارتفعت حرارتك"
+   },
+   {
+    "en": "around the clock",
+    "ar": "على مدار الساعة"
+   },
+   {
+    "en": "When do I have to come back?",
+    "ar": "متى يجب أن أعود؟"
+   },
+   {
+    "en": "warning signs",
+    "ar": "علامات الخطر"
+   }
+  ],
+  "roleplay": "You are a nurse sending a patient home with instructions; the tutor is the patient, who jokes and may miss something important."
+ },
+ "log": []
+}

@@ -1,0 +1,442 @@
+{
+ "doc": {
+  "parts": [
+   {
+    "title": "At the Lost Property Office",
+    "lines": [
+     {
+      "speaker": "Student",
+      "voice": "young-male",
+      "text": "Hi, I left a black backpack on the number twelve bus this morning.",
+      "ar": "مرحبًا، تركت حقيبة ظهر سوداء في الحافلة رقم اثني عشر هذا الصباح."
+     },
+     {
+      "speaker": "Clerk",
+      "voice": "uk-female",
+      "text": "We've had four black backpacks today. What's inside yours?",
+      "ar": "وصلتنا اليوم أربع حقائب سوداء. ماذا في حقيبتك؟"
+     },
+     {
+      "speaker": "Student",
+      "voice": "young-male",
+      "text": "A laptop, a chemistry book and half a cheese sandwich.",
+      "ar": "حاسوب محمول وكتاب كيمياء ونصف شطيرة جبن."
+     },
+     {
+      "speaker": "Clerk",
+      "voice": "uk-female",
+      "text": "This one has the book and the sandwich, but there's no laptop in it.",
+      "ar": "في هذه الكتاب والشطيرة، لكن ليس فيها حاسوب."
+     },
+     {
+      "speaker": "Student",
+      "voice": "young-male",
+      "text": "Oh no! Wait. I lent the laptop to my sister last night.",
+      "ar": "يا إلهي! مهلًا. لقد أعرت الحاسوب لأختي الليلة الماضية."
+     },
+     {
+      "speaker": "Clerk",
+      "voice": "uk-female",
+      "text": "Then this must be yours. Sign here, and please take the sandwich with you.",
+      "ar": "إذن لا بد أنها حقيبتك. وقّع هنا، وخذ الشطيرة معك من فضلك."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where did the student leave his bag?",
+      "choices": [
+       "on a bus",
+       "in a classroom",
+       "at his sister's house",
+       "in a café"
+      ],
+      "answer": "on a bus",
+      "why": "تركها في الحافلة رقم اثني عشر."
+     },
+     {
+      "q": "Why does the clerk ask what is inside?",
+      "choices": [
+       "Several similar bags were found.",
+       "She is looking for food.",
+       "The bag is locked.",
+       "She wants to know who can repair the laptop."
+      ],
+      "answer": "Several similar bags were found.",
+      "why": "وصلت أربع حقائب سوداء في اليوم نفسه."
+     },
+     {
+      "q": "Where is the laptop?",
+      "choices": [
+       "with his sister",
+       "in another bag",
+       "still on the number twelve bus",
+       "at the office"
+      ],
+      "answer": "with his sister",
+      "why": "تذكّر أنه أعارها إياه الليلة الماضية."
+     },
+     {
+      "q": "What does the clerk ask him to do?",
+      "choices": [
+       "sign his name",
+       "come back later",
+       "pay a small amount",
+       "call the bus driver"
+      ],
+      "answer": "sign his name",
+      "why": "قالت Sign here."
+     }
+    ]
+   },
+   {
+    "title": "A Museum Announcement",
+    "lines": [
+     {
+      "speaker": "Voice",
+      "voice": "uk-male",
+      "text": "Ladies and gentlemen, the museum will close in thirty minutes.",
+      "ar": "سيداتي وسادتي، سيغلق المتحف بعد ثلاثين دقيقة."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "uk-male",
+      "text": "The shop on the ground floor will remain open for an extra quarter of an hour.",
+      "ar": "وسيبقى المتجر في الطابق الأرضي مفتوحًا ربع ساعة إضافية."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "uk-male",
+      "text": "If you have borrowed an audio guide, please return it to the desk by the exit, not to the ticket office.",
+      "ar": "إذا استعرت جهاز الإرشاد الصوتي فأعده إلى المكتب القريب من المخرج، لا إلى مكتب التذاكر."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "uk-male",
+      "text": "Tomorrow the second floor will be closed while the lights are repaired.",
+      "ar": "غدًا سيُغلق الطابق الثاني أثناء إصلاح الأضواء."
+     },
+     {
+      "speaker": "Voice",
+      "voice": "uk-male",
+      "text": "Visitors who come tomorrow will therefore pay half price.",
+      "ar": "لذلك سيدفع زوار الغد نصف السعر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "When will the shop close?",
+      "choices": [
+       "forty-five minutes from now",
+       "thirty minutes from now",
+       "fifteen minutes from now",
+       "an hour from now"
+      ],
+      "answer": "forty-five minutes from now",
+      "why": "يغلق المتحف بعد ثلاثين دقيقة والمتجر بعده بربع ساعة."
+     },
+     {
+      "q": "Where should audio guides be returned?",
+      "choices": [
+       "near the exit",
+       "at the ticket office",
+       "in the shop",
+       "on the second floor"
+      ],
+      "answer": "near the exit",
+      "why": "إلى المكتب القريب من المخرج."
+     },
+     {
+      "q": "Why will part of the museum be closed tomorrow?",
+      "choices": [
+       "The lights need repair.",
+       "A new exhibition is arriving soon.",
+       "There are too few guides.",
+       "It is a holiday."
+      ],
+      "answer": "The lights need repair.",
+      "why": "يُصلحون أضواء الطابق الثاني."
+     },
+     {
+      "q": "What is different for tomorrow's visitors?",
+      "choices": [
+       "Their tickets will be cheaper.",
+       "They will get a free guide.",
+       "They can stay for a longer time.",
+       "They must book early."
+      ],
+      "answer": "Their tickets will be cheaper.",
+      "why": "يدفعون نصف السعر."
+     }
+    ]
+   },
+   {
+    "title": "Choosing a Course",
+    "lines": [
+     {
+      "speaker": "Adviser",
+      "voice": "us-female",
+      "text": "You've put down photography and accounting, Tom. That's an unusual pair.",
+      "ar": "اخترت التصوير والمحاسبة يا توم. هذا ثنائي غير مألوف."
+     },
+     {
+      "speaker": "Tom",
+      "voice": "young-male",
+      "text": "I love photography, but my father says accounting will feed me.",
+      "ar": "أحب التصوير، لكن أبي يقول إن المحاسبة هي التي ستطعمني."
+     },
+     {
+      "speaker": "Adviser",
+      "voice": "us-female",
+      "text": "And what do you say?",
+      "ar": "وماذا تقول أنت؟"
+     },
+     {
+      "speaker": "Tom",
+      "voice": "young-male",
+      "text": "I say most photographers I know can't manage their money.",
+      "ar": "أقول إن معظم المصورين الذين أعرفهم لا يحسنون إدارة أموالهم."
+     },
+     {
+      "speaker": "Adviser",
+      "voice": "us-female",
+      "text": "That's a clever way to look at it. You could take both in the first year.",
+      "ar": "هذه نظرة ذكية. يمكنك دراسة الاثنين في السنة الأولى."
+     },
+     {
+      "speaker": "Tom",
+      "voice": "young-male",
+      "text": "Wouldn't that be too much work?",
+      "ar": "ألن يكون ذلك عملًا كثيرًا؟"
+     },
+     {
+      "speaker": "Adviser",
+      "voice": "us-female",
+      "text": "Accounting is mornings only, and photography is mostly projects. The hard month is May, when both have exams.",
+      "ar": "المحاسبة صباحًا فقط، والتصوير معظمه مشاريع. الشهر الصعب هو مايو، ففيه امتحانات الاثنين."
+     },
+     {
+      "speaker": "Tom",
+      "voice": "young-male",
+      "text": "I can live with one bad month.",
+      "ar": "يمكنني احتمال شهر واحد سيئ."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Tom's father prefer?",
+      "choices": [
+       "accounting",
+       "photography",
+       "both subjects",
+       "neither subject"
+      ],
+      "answer": "accounting",
+      "why": "يرى الأب أن المحاسبة تضمن الرزق."
+     },
+     {
+      "q": "How does Tom connect the two subjects?",
+      "choices": [
+       "Photographers need to handle money.",
+       "Accountants need good pictures for reports.",
+       "Both are taught in the morning.",
+       "Both have easy exams."
+      ],
+      "answer": "Photographers need to handle money.",
+      "why": "يرى أن معظم المصورين لا يحسنون إدارة المال."
+     },
+     {
+      "q": "What does the adviser suggest?",
+      "choices": [
+       "studying both for a year",
+       "changing to another college",
+       "choosing only one",
+       "starting in May"
+      ],
+      "answer": "studying both for a year",
+      "why": "قالت You could take both in the first year."
+     },
+     {
+      "q": "Why will May be difficult?",
+      "choices": [
+       "There are exams in both subjects.",
+       "There are no classes.",
+       "The projects begin.",
+       "The mornings are busier than usual."
+      ],
+      "answer": "There are exams in both subjects.",
+      "why": "امتحانات المادتين تقع في مايو."
+     }
+    ]
+   },
+   {
+    "title": "A Voicemail from a Neighbor",
+    "lines": [
+     {
+      "speaker": "Neighbor",
+      "voice": "uk-female",
+      "text": "Hi, it's Joan from downstairs. Don't worry, nothing is broken.",
+      "ar": "مرحبًا، معك جوان من الطابق الأسفل. لا تقلق، لم ينكسر شيء."
+     },
+     {
+      "speaker": "Neighbor",
+      "voice": "uk-female",
+      "text": "A delivery man left a very large box for you, and it was sitting in the rain, so I took it in.",
+      "ar": "ترك عامل توصيل صندوقًا كبيرًا جدًا لك، وكان تحت المطر، فأدخلته."
+     },
+     {
+      "speaker": "Neighbor",
+      "voice": "uk-female",
+      "text": "It's in my hallway, and I have to climb over it to reach the kitchen.",
+      "ar": "إنه في ممر بيتي، وعليّ أن أتخطاه لأصل إلى المطبخ."
+     },
+     {
+      "speaker": "Neighbor",
+      "voice": "uk-female",
+      "text": "I'm out until seven, but my son is at home if you want it sooner.",
+      "ar": "أنا في الخارج حتى السابعة، لكن ابني في البيت إن أردته قبل ذلك."
+     },
+     {
+      "speaker": "Neighbor",
+      "voice": "uk-female",
+      "text": "Bring a friend. I tried to lift it, and now I'm sitting on ice.",
+      "ar": "أحضر صديقًا معك. حاولت رفعه، وأنا الآن أضع الثلج على ظهري."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why did Joan take the box inside?",
+      "choices": [
+       "It was getting wet.",
+       "It was open.",
+       "It had her own name and address on it.",
+       "It was blocking the street."
+      ],
+      "answer": "It was getting wet.",
+      "why": "كان الصندوق تحت المطر."
+     },
+     {
+      "q": "What problem does the box cause her?",
+      "choices": [
+       "It blocks the way to the kitchen.",
+       "It smells bad.",
+       "It makes a noise.",
+       "It has damaged the floor."
+      ],
+      "answer": "It blocks the way to the kitchen.",
+      "why": "عليها أن تتخطاه لتصل إلى المطبخ."
+     },
+     {
+      "q": "Who can hand over the box before seven?",
+      "choices": [
+       "her son",
+       "the delivery man",
+       "a friend",
+       "nobody"
+      ],
+      "answer": "her son",
+      "why": "ابنها في البيت."
+     },
+     {
+      "q": "Why should the listener bring a friend?",
+      "choices": [
+       "The box is heavy.",
+       "The house is far.",
+       "The door is locked.",
+       "Joan needs a doctor."
+      ],
+      "answer": "The box is heavy.",
+      "why": "آذت نفسها حين حاولت رفعه."
+     }
+    ]
+   },
+   {
+    "title": "A Short Talk on Remembering Names",
+    "lines": [
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "If you forget people's names, your memory is probably not the problem.",
+      "ar": "إذا كنت تنسى أسماء الناس، فالأغلب أن ذاكرتك ليست هي المشكلة."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "Most of us never hear the name in the first place, because we are busy planning what to say next.",
+      "ar": "معظمنا لا يسمع الاسم أصلًا، لأننا مشغولون بالتفكير فيما سنقوله."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "So the first step is to stop and listen for one second.",
+      "ar": "الخطوة الأولى إذن أن تتوقف وتستمع ثانية واحدة."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "The second is to use the name at once: \"Good to meet you, Farah.\"",
+      "ar": "والثانية أن تستعمل الاسم فورًا: «سررت بلقائك يا فرح»."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "Then connect it to something about the person, perhaps the voice or the job, and not only the face.",
+      "ar": "ثم اربطه بشيء في الشخص، كصوته أو عمله، لا بوجهه فقط."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-male",
+      "text": "And if you still forget? Say so. \"Tell me your name again\" is a compliment, because it means you want to know.",
+      "ar": "وإن نسيت مع ذلك؟ قل ذلك. «ذكّرني باسمك» مجاملة، لأنها تعني أنك تريد أن تعرف."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "According to the speaker, why do we forget names?",
+      "choices": [
+       "We do not really listen to them.",
+       "We meet too many people.",
+       "Most names are too long to remember.",
+       "We are getting older."
+      ],
+      "answer": "We do not really listen to them.",
+      "why": "ننشغل بما سنقوله فلا نسمع الاسم أصلًا."
+     },
+     {
+      "q": "What is the second step?",
+      "choices": [
+       "saying the name immediately",
+       "writing the name down",
+       "looking carefully at the person's face",
+       "asking for a phone number"
+      ],
+      "answer": "saying the name immediately",
+      "why": "استعمال الاسم فورًا في الجملة."
+     },
+     {
+      "q": "What does the speaker advise us to connect the name with?",
+      "choices": [
+       "a detail about the person",
+       "the name of a city",
+       "a song",
+       "the day of the week"
+      ],
+      "answer": "a detail about the person",
+      "why": "مثل الصوت أو العمل."
+     },
+     {
+      "q": "How does the speaker view asking for a name again?",
+      "choices": [
+       "as something positive",
+       "as very rude",
+       "as a sign of illness",
+       "as a waste of time"
+      ],
+      "answer": "as something positive",
+      "why": "وصفه بأنه مجاملة لأنه يدل على الاهتمام."
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

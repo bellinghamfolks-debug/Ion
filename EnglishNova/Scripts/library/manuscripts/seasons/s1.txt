@@ -1,0 +1,193 @@
+@s1-1|The Yellow Notebook|الدفتر الأصفر
+=Narrator:n, Lina:yf, Omar:ym
+Narrator: It is September. Lina gets off the bus in Wexley Bay. | نحن في سبتمبر. تنزل لينا من الحافلة في وكسلي باي.
+Lina: Excuse me. Where is Mill Road? | عفوًا. أين شارع ميل؟
+Omar: Mill Road? Walk past the clock and turn left. | شارع ميل؟ امشي وتجاوزي الساعة ثم انعطفي يسارًا.
+Lina: Thank you. I'm new here. | شكرًا. أنا جديدة هنا.
+Omar: I can hear that! I'm Omar. I work in the café. | هذا واضح من كلامك! أنا عمر. أعمل في المقهى.
+Lina: I'm Lina, from Amman. I'm a student. | أنا لينا، من عمّان. أنا طالبة.
+Omar: Is this your notebook? | هل هذا دفترك؟
+Lina: No. It was here, on the bench. | لا. كان هنا على المقعد.
+Omar: There is no name on it. | لا يوجد اسم عليه.
+Lina: Let's open it. Maybe there's a phone number. | لنفتحه. ربما فيه رقم هاتف.
+Omar: "Tuesday, ten past six. Three bells. No birds." | «الثلاثاء، السادسة وعشر دقائق. ثلاث دقات جرس. لا طيور».
+Lina: Three bells? What does that mean? | ثلاث دقات؟ ماذا يعني ذلك؟
+Omar: I don't know. Look, every page is like this! | لا أدري. كل صفحة مثل هذه!
+Narrator: Then, somewhere in the town, a bell rings three times. | ثم يدق جرس ثلاث مرات في مكان ما من البلدة.
+?Where does Lina come from?|Amman|Wexley Bay|Cairo|قالت I'm Lina, from Amman.
+?Where was the notebook?|on a bench|in the café|on the bus|وجدته لينا على المقعد عند موقف الحافلة.
+?What is strange about the notebook?|Every page has times and sounds.|Every page is empty.|It is full of phone numbers.|كل صفحة فيها وقت وأصوات مثل ثلاث دقات ولا طيور.
++notebook|دفتر
++student|طالبة
++bench|مقعد طويل
++turn left|انعطف يسارًا
++bell|جرس
+@s1-2|Mrs. Reed's House|بيت السيدة ريد
+=Narrator:n, Lina:yf, Mrs. Reed:ukf
+Narrator: Lina knocks on a green door on Mill Road. | تطرق لينا بابًا أخضر في شارع ميل.
+Mrs. Reed: You're Lina! Come in, come in. You're cold. | أنتِ لينا! تفضلي، تفضلي. أنتِ تشعرين بالبرد.
+Lina: Hello, Mrs. Reed. Your house smells good. | مرحبًا يا سيدة ريد. رائحة بيتك طيبة.
+Mrs. Reed: That's apple cake. Do you eat apples? | هذه كعكة تفاح. هل تأكلين التفاح؟
+Lina: I love apples. | أحب التفاح.
+Mrs. Reed: Good. Your room is upstairs, next to the bathroom. | جيد. غرفتك في الأعلى بجانب الحمام.
+Lina: Mrs. Reed, do you know this notebook? | سيدة ريد، هل تعرفين هذا الدفتر؟
+Narrator: Mrs. Reed takes it. She says nothing for a moment. | تأخذه السيدة ريد، ولا تقول شيئًا للحظة.
+Mrs. Reed: No. No, I don't know it. | لا. لا أعرفه.
+Lina: It was at the bus stop. | كان عند موقف الحافلة.
+Mrs. Reed: Then put it back there, dear. | إذن أعيديه إلى هناك يا عزيزتي.
+Lina: But it's raining. It will get wet. | لكنها تمطر. سيبتل.
+Mrs. Reed: Yes. Yes, of course. Eat your cake. | نعم، بالطبع. كلي كعكتك.
+Narrator: Mrs. Reed's hands are shaking. Lina can hear the cup. | يدا السيدة ريد ترتجفان. تسمع لينا صوت الفنجان.
+?What does the house smell of?|cake|rain|coffee|رائحة كعكة التفاح.
+?What does Mrs. Reed say about the notebook?|She doesn't know it.|It is hers.|It is very old.|قالت No, I don't know it.
+?Why does Lina think something is wrong?|The cup is shaking.|The door is open.|The cake is cold.|سمعت لينا الفنجان يهتز لأن يدي السيدة ريد ترتجفان.
++upstairs|في الطابق الأعلى
++next to|بجانب
++bus stop|موقف حافلات
++raining|تمطر
++cup|فنجان
+@s1-3|Three Bells|ثلاث دقات
+=Narrator:n, Lina:yf, Omar:ym
+Narrator: On Tuesday morning, Lina and Omar stand in the street. | صباح الثلاثاء تقف لينا مع عمر في الشارع.
+Omar: It's six o'clock. I'm usually asleep! | الساعة السادسة. أكون نائمًا عادة!
+Lina: Drink your coffee. The notebook says ten past six. | اشرب قهوتك. الدفتر يقول السادسة وعشر دقائق.
+Omar: What are we waiting for? | ماذا ننتظر؟
+Lina: The three bells. Who rings them? | الدقات الثلاث. من يدق الجرس؟
+Narrator: They listen. The bell rings: one, two, three. | يستمعان. يدق الجرس: واحدة، اثنتان، ثلاث.
+Omar: It's the school! The bell at the old school! | إنها المدرسة! جرس المدرسة القديمة!
+Lina: But the school is closed. | لكن المدرسة مغلقة.
+Omar: Yes. It closed ten years ago. | نعم. أُغلقت قبل عشر سنوات.
+Lina: Come on. Let's go and see. | هيا. لنذهب ونرَ.
+Narrator: The gate is open. They walk in slowly. | البوابة مفتوحة. يدخلان ببطء.
+Omar: Hello? Is anybody here? | مرحبًا؟ هل من أحد هنا؟
+Lina: Omar, stop. Listen. Someone is walking upstairs. | عمر، توقف. اسمع. أحد يمشي في الأعلى.
+Narrator: The steps come down, nearer and nearer. | تنزل الخطوات، وتقترب أكثر فأكثر.
+?What time do the bells ring?|at 6:10|at 6:00|at 10:00|كما كُتب في الدفتر: السادسة وعشر دقائق.
+?What is strange about the bell?|The school is closed.|It is very small.|It rings at night.|أُغلقت المدرسة قبل عشر سنوات وما زال جرسها يدق.
+?What do they hear in the school?|someone's steps|a dog|children|سمعت لينا شخصًا يمشي في الأعلى.
++usually|عادة
++closed|مغلق
++ten years ago|قبل عشر سنوات
++gate|بوابة
++slowly|ببطء
+@s1-4|The Man on the Stairs|الرجل على الدرج
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm
+Ben: Who's there? Speak up, please! | من هناك؟ ارفعوا أصواتكم من فضلكم!
+Omar: It's only Ben! Hello, Ben! | إنه بن فقط! مرحبًا يا بن!
+Ben: Omar? What are you doing here? | عمر؟ ماذا تفعل هنا؟
+Omar: We heard the bell. This is my friend Lina. | سمعنا الجرس. هذه صديقتي لينا.
+Ben: Hello, Tina. | مرحبًا يا تينا.
+Lina: Lina. With an L. | لينا، بحرف اللام.
+Ben: I'm sorry. Lina. I look after this building. | آسف. لينا. أنا أعتني بهذا المبنى.
+Lina: Why do you ring the bell? | لماذا تدق الجرس؟
+Ben: An old bell needs work, or it goes quiet. | الجرس القديم يحتاج إلى العمل، وإلا صمت.
+Lina: We found a notebook. It talks about your bell. | وجدنا دفترًا. إنه يتحدث عن جرسك.
+Ben: A notebook? No, I don't know. I'm very busy today. | دفتر؟ لا، لا أعرف. أنا مشغول جدًا اليوم.
+Narrator: Ben goes back up the stairs, very fast. | يصعد بن الدرج عائدًا بسرعة كبيرة.
+Omar: That's strange. Ben is never busy. | هذا غريب. بن ليس مشغولًا أبدًا.
+Lina: First Mrs. Reed, and now Ben. Who owns this notebook? | السيدة ريد أولًا، والآن بن. من صاحب هذا الدفتر؟
+?Who rings the bell?|Ben|Omar|Mrs. Reed|بن يعتني بالمبنى ويدق الجرس.
+?What mistake does Ben make?|He says Lina's name wrong.|He rings the bell twice.|He falls on the stairs.|سمع اسمها تينا بدل لينا.
+?How does Ben feel about the notebook?|He doesn't want to talk about it.|He wants to buy it.|He thinks it is funny.|قال إنه مشغول وصعد مسرعًا، وعمر يقول إنه ليس مشغولًا أبدًا.
++speak up|ارفع صوتك
++building|مبنى
++quiet|صامت
++busy|مشغول
++strange|غريب
+@s1-5|A List of Sounds|قائمة أصوات
+=Narrator:n, Lina:yf, Omar:ym
+Narrator: It is Friday evening. The café is empty. | مساء الجمعة. المقهى خالٍ.
+Omar: Read me one more page. | اقرئي لي صفحة أخرى.
+Lina: "Sunday. The baker sings. He sings badly." | «الأحد. الخباز يغني. غناؤه سيئ».
+Omar: That's true! He is terrible! | هذا صحيح! إنه سيئ جدًا!
+Lina: "Monday. Rain on the boats. My favorite." | «الاثنين. المطر على القوارب. صوتي المفضل».
+Omar: This isn't a secret. It's a list of sounds. | هذا ليس سرًا. إنها قائمة أصوات.
+Lina: But why? We all hear these sounds. | لكن لماذا؟ كلنا نسمع هذه الأصوات.
+Omar: Is there a last page? | هل هناك صفحة أخيرة؟
+Lina: Yes. "Today I can't hear the birds." | نعم. «اليوم لا أسمع الطيور».
+Omar: "No birds." That was on the first page too. | «لا طيور». كان ذلك في الصفحة الأولى أيضًا.
+Lina: Omar, there are birds every morning. Lots of birds. | عمر، هناك طيور كل صباح. طيور كثيرة.
+Omar: So the birds sing, but the writer can't hear them. | إذن الطيور تغرّد، لكن الكاتب لا يسمعها.
+Lina: Who in this town can't hear well? | من في هذه البلدة لا يسمع جيدًا؟
+Narrator: They both think of the same person. | يفكران معًا في الشخص نفسه.
+?What is the notebook?|a list of sounds|a list of names|a book of songs|قال عمر إنها قائمة أصوات.
+?What does Omar say about the baker?|He sings badly.|He makes good bread.|He has a boat.|وافق على ما في الدفتر: غناؤه سيئ جدًا.
+?What do they understand at the end?|The writer has a hearing problem.|There are no birds in town.|The writer is the baker.|الطيور تغرّد كل صباح والكاتب لا يسمعها.
++empty|خالٍ
++terrible|سيئ جدًا
++secret|سر
++favorite|مفضل
++birds|طيور
+@s1-6|Mrs. Reed Knows|السيدة ريد تعرف
+=Narrator:n, Lina:yf, Mrs. Reed:ukf
+Lina: Mrs. Reed, is the notebook Ben's? | سيدة ريد، هل الدفتر لبن؟
+Mrs. Reed: Sit down, Lina. Yes, I think it is. | اجلسي يا لينا. نعم، أظن ذلك.
+Lina: Why did you say no? | لماذا قلتِ لا؟
+Mrs. Reed: Because it's his secret, not mine. | لأنه سره لا سري.
+Lina: Is he losing his hearing? | هل يفقد سمعه؟
+Mrs. Reed: I think so. He doesn't answer the phone now. | أظن ذلك. لم يعد يرد على الهاتف.
+Lina: He called me Tina. | ناداني تينا.
+Mrs. Reed: He called me "Mr. Reed" last week! | وناداني الأسبوع الماضي «السيد ريد»!
+Lina: Does he have a doctor? Does he have a family? | هل لديه طبيب؟ هل لديه عائلة؟
+Mrs. Reed: His sister is dead. He lives alone. | أخته متوفاة. وهو يعيش وحده.
+Lina: Then he has us. | إذن لديه نحن.
+Mrs. Reed: He's a proud man, dear. Be careful. | إنه رجل عزيز النفس يا عزيزتي. كوني حذرة.
+Lina: I want to give him the notebook tomorrow. | أريد أن أعطيه الدفتر غدًا.
+Narrator: But in the morning, the notebook is not on the table. | لكن في الصباح ليس الدفتر على الطاولة.
+?Why did Mrs. Reed say no before?|It was Ben's secret.|She didn't like Lina.|She was tired.|قالت إنه سره هو لا سرها.
+?How does Mrs. Reed know about Ben's problem?|He doesn't answer the phone.|He told her on Monday.|His sister called her.|لاحظت أنه لم يعد يرد على الهاتف.
+?What happens in the morning?|The notebook is gone.|Ben comes to the house.|Lina goes home.|لم يعد الدفتر على الطاولة.
++hearing|سمع
++answer the phone|يرد على الهاتف
++alone|وحيدًا
++proud|عزيز النفس
++careful|حذر
+@s1-7|No Bell on Tuesday|ثلاثاء بلا جرس
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm
+Narrator: Tuesday, ten past six. There is no bell today. | الثلاثاء، السادسة وعشر دقائق. لا جرس اليوم.
+Lina: Something is wrong. Run! | هناك خطب ما. أسرع!
+Omar: Ben! Ben! He can't hear us. | بن! بن! إنه لا يسمعنا.
+Lina: Look for a light. There, at the top of the stairs! | ابحث عن ضوء. هناك، في أعلى الدرج!
+Ben: Lina? Omar? Why are you here? | لينا؟ عمر؟ لماذا أنتما هنا؟
+Lina: You didn't ring the bell. Are you all right? | لم تدق الجرس. هل أنت بخير؟
+Ben: I rang it. I rang it three times. | دققته. دققته ثلاث مرات.
+Omar: No, Ben. There was no bell. | لا يا بن. لم يكن هناك جرس.
+Ben: The rope is broken, then. And I didn't know. | الحبل مقطوع إذن. ولم أعرف.
+Narrator: Ben sits down on the stairs. The yellow notebook is in his hand. | يجلس بن على الدرج والدفتر الأصفر في يده.
+Lina: You took it from the kitchen? | أأخذته من المطبخ؟
+Ben: Mrs. Reed gave it to me. It is my book of sounds. | أعطتني إياه السيدة ريد. إنه كتاب أصواتي.
+Omar: But why do you write them? | لكن لماذا تكتبها؟
+Ben: The sounds are leaving me. I want to keep them. | الأصوات تتركني. أريد أن أحتفظ بها.
+?Why do Lina and Omar run to the school?|The bell doesn't ring.|They see a fire.|They are late for class.|لم يدق الجرس في موعده فخافا على بن.
+?Why was there no bell?|The rope was broken.|Ben was asleep.|It was Sunday.|انقطع الحبل ولم ينتبه بن لأنه لا يسمع.
+?Why does Ben write the sounds?|He wants to remember them.|He wants to sell a book.|He is learning music.|الأصوات تتركه ويريد أن يحتفظ بها.
++wrong|خطأ
++at the top of|في أعلى
++rope|حبل
++broken|مقطوع
++keep|يحتفظ بـ
+@s1-8|The Notebook Club|نادي الدفتر
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: It is December. Four friends sit in the café. | نحن في ديسمبر. أربعة أصدقاء يجلسون في المقهى.
+Mrs. Reed: Well, Ben? How are your new hearing aids? | حسنًا يا بن؟ كيف سماعتاك الجديدتان؟
+Ben: Loud! Omar, you wash cups like a drummer. | صاخبتان! عمر، أنت تغسل الفناجين كعازف طبول.
+Omar: Thank you! | شكرًا!
+Lina: And the birds? Can you hear the birds? | والطيور؟ هل تسمع الطيور؟
+Ben: Not all of them. But this morning, I heard one. | ليس كلها. لكني سمعت هذا الصباح واحدًا.
+Mrs. Reed: Write it down, then! | دوّنه إذن!
+Ben: I did. But now I want you to write too. | فعلت. لكني أريد الآن أن تكتبوا أنتم أيضًا.
+Omar: Me? What can I write? | أنا؟ ماذا أكتب؟
+Ben: One sound every day. We are the Notebook Club. | صوتًا واحدًا كل يوم. نحن نادي الدفتر.
+Lina: I have one. "December. Four friends, laughing." | عندي واحد. «ديسمبر. أربعة أصدقاء يضحكون».
+Narrator: Lina turns to the front of the notebook. She stops. | تقلب لينا إلى أول الدفتر، ثم تتوقف.
+Lina: Ben, two pages here are stuck together. | بن، هنا صفحتان ملتصقتان.
+Ben: Really? It was my sister's notebook, long ago. | حقًا؟ كان دفتر أختي منذ زمن بعيد.
+Lina: There's something inside. It isn't your writing! | هناك شيء في الداخل. إنه ليس خطك!
+?What does Ben have now?|hearing aids|a new school bell|a drum|سألته السيدة ريد عن سماعتيه الجديدتين.
+?What must each club member do?|write one sound a day|ring the bell every morning|wash the cups|طلب بن أن يكتب كل واحد صوتًا كل يوم.
+?What does Lina find at the end?|writing by another person|a letter from Amman|an empty page|خط ليس خط بن بين صفحتين ملتصقتين.
++hearing aids|سماعات طبية
++loud|صاخب
++laughing|يضحك
++stuck together|ملتصقان
++long ago|منذ زمن بعيد

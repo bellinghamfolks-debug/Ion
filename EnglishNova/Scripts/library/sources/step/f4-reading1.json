@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "Farming Under the Palms",
+  "passage": "In the oases of North Africa and Arabia, farmers have long grown food in places where rain almost never falls. Water from a spring or a well is part of the secret. The other part is the way the plants are arranged, one above the other.\nThe highest level is formed by date palms. Their long leaves act as a roof that softens the sunlight and slows the dry wind. Beneath them, in their shade, grow smaller trees such as figs, oranges and pomegranates. The lowest level, close to the ground, is used for vegetables, herbs and food for animals.\nEach level helps the others. Without the palms, the sun would burn the vegetables, and much of the water would be lost into the air. The plants near the ground, in turn, keep the soil covered and cool. A single stream of water therefore feeds three gardens instead of one.\nSharing that water fairly has always required rules. In many oases, each family had the right to the water for a fixed number of hours, and a trusted person measured the time, sometimes with a bowl that had a small hole in it. When the bowl was full, it was the next family's turn.\nToday, deep pumps and modern farms draw so much water that some old springs have dried up. Scientists who are looking for ways to grow food in a hotter world have become interested in the oasis, not as a memory of the past, but as a design that still works.",
+  "quiz": [
+   {
+    "q": "What is the passage mainly about?",
+    "choices": [
+     "a traditional way of growing food in dry places",
+     "the best way to dig a deep well",
+     "the trade in dates and figs across the great desert",
+     "the life of animals in the oasis"
+    ],
+    "answer": "a traditional way of growing food in dry places",
+    "why": "يصف النص طريقة الزراعة في الواحات."
+   },
+   {
+    "q": "What do the leaves of the date palms do?",
+    "choices": [
+     "They protect the plants below.",
+     "They collect rain for the trees.",
+     "They provide food for all the animals.",
+     "They stop animals from entering."
+    ],
+    "answer": "They protect the plants below.",
+    "why": "تخفف أشعة الشمس وتبطئ الرياح الجافة."
+   },
+   {
+    "q": "Which plants grow in the middle level?",
+    "choices": [
+     "fruit trees",
+     "vegetables",
+     "date palms",
+     "herbs"
+    ],
+    "answer": "fruit trees",
+    "why": "التين والبرتقال والرمان."
+   },
+   {
+    "q": "What does \"in turn\" suggest in the third paragraph?",
+    "choices": [
+     "The low plants also give something back.",
+     "The plants are moved to a new place every season.",
+     "The palms are cut one by one.",
+     "The farmers work at different hours."
+    ],
+    "answer": "The low plants also give something back.",
+    "why": "النباتات المنخفضة تفيد غيرها أيضًا بتغطية التربة."
+   },
+   {
+    "q": "How was time measured in some oases?",
+    "choices": [
+     "with a bowl that slowly filled",
+     "with the shadow of a tall palm",
+     "with a bell in the market",
+     "with a clock that stood beside the well"
+    ],
+    "answer": "with a bowl that slowly filled",
+    "why": "وعاء فيه ثقب صغير يمتلئ ببطء."
+   },
+   {
+    "q": "Why were rules about water necessary?",
+    "choices": [
+     "Many families used the same source.",
+     "The water was often dirty.",
+     "Travelers took it without paying.",
+     "The government sold it to them by the hour."
+    ],
+    "answer": "Many families used the same source.",
+    "why": "كانت العائلات تتقاسم المصدر نفسه بالساعات."
+   },
+   {
+    "q": "Who most probably measured the time?",
+    "choices": [
+     "a person respected by the families",
+     "the youngest child of each family",
+     "a scientist from the city",
+     "the owner of the largest farm"
+    ],
+    "answer": "a person respected by the families",
+    "why": "ورد أنه شخص موثوق به."
+   },
+   {
+    "q": "What threatens some oases today?",
+    "choices": [
+     "too much water being pumped",
+     "too many palm trees",
+     "a lack of farmers' rules",
+     "cold winds from the north"
+    ],
+    "answer": "too much water being pumped",
+    "why": "جفت بعض العيون بسبب المضخات العميقة."
+   },
+   {
+    "q": "The word \"design\" in the last sentence refers to",
+    "choices": [
+     "the arrangement of the plants",
+     "the drawing of a new building",
+     "the shape of the water bowl",
+     "the plan of a modern pump"
+    ],
+    "answer": "the arrangement of the plants",
+    "why": "المقصود ترتيب النباتات في مستويات."
+   },
+   {
+    "q": "Why are scientists interested in the oasis?",
+    "choices": [
+     "It may help people farm in hotter conditions.",
+     "It is the oldest place in the world.",
+     "It shows how wild animals find water in summer.",
+     "It proves that rain is not important."
+    ],
+    "answer": "It may help people farm in hotter conditions.",
+    "why": "يبحثون عن طرق لإنتاج الغذاء في عالم أشد حرًا."
+   }
+  ]
+ },
+ "log": []
+}

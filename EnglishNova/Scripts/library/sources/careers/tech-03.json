@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Stand-up meetings",
+  "titleAr": "الاجتماع اليومي القصير",
+  "lines": [
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Good morning. Three people, three minutes. Jack?",
+    "ar": "صباح الخير. ثلاثة أشخاص، ثلاث دقائق. جاك؟"
+   },
+   {
+    "speaker": "Jack",
+    "voice": "us-male",
+    "text": "Yesterday I finished the login page. Today I'm testing it.",
+    "ar": "أمس أنهيت صفحة الدخول. اليوم أختبرها."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Is anything stopping you?",
+    "ar": "هل يوقفك شيء؟"
+   },
+   {
+    "speaker": "Jack",
+    "voice": "us-male",
+    "text": "No. Only my old laptop, but it's still alive.",
+    "ar": "لا. حاسوبي القديم فقط، لكنه ما زال حيًا."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Good. Noor, you're next.",
+    "ar": "جيد. نور، دورك."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Yesterday I worked on the search page. It isn't ready yet.",
+    "ar": "أمس عملت على صفحة البحث. ليست جاهزة بعد."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "What's the problem?",
+    "ar": "ما المشكلة؟"
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "I need the new list of cities. I asked for it on Monday.",
+    "ar": "أحتاج إلى قائمة المدن الجديدة. طلبتها يوم الاثنين."
+   },
+   {
+    "speaker": "Jack",
+    "voice": "us-male",
+    "text": "Oh! That was me. I forgot. Sorry, Noor.",
+    "ar": "آه! هذا أنا. نسيت. آسف يا نور."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Can you send it this morning?",
+    "ar": "هل يمكنك إرسالها هذا الصباح؟"
+   },
+   {
+    "speaker": "Jack",
+    "voice": "us-male",
+    "text": "I'll send it right after this meeting.",
+    "ar": "سأرسلها بعد هذا الاجتماع مباشرة."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Then Noor can finish today?",
+    "ar": "إذن يمكن لنور أن تنتهي اليوم؟"
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "By four o'clock, I think.",
+    "ar": "قبل الرابعة على ما أظن."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Lovely. I'm writing to the client today. That's all from me.",
+    "ar": "رائع. سأراسل العميل اليوم. هذا كل ما لديّ."
+   },
+   {
+    "speaker": "Jack",
+    "voice": "us-male",
+    "text": "Two minutes and fifty seconds. A new record!",
+    "ar": "دقيقتان وخمسون ثانية. رقم قياسي جديد!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Jack doing today?",
+    "choices": [
+     "testing the login page",
+     "finishing the search page",
+     "writing to the client"
+    ],
+    "answer": "testing the login page",
+    "why": "قال إنه أنهى الصفحة أمس ويختبرها اليوم."
+   },
+   {
+    "q": "What is Noor waiting for?",
+    "choices": [
+     "a list of cities",
+     "a new laptop",
+     "an answer from the client"
+    ],
+    "answer": "a list of cities",
+    "why": "طلبت قائمة المدن يوم الاثنين ولم تصلها."
+   },
+   {
+    "q": "Why didn't she get it?",
+    "choices": [
+     "Jack forgot to send it.",
+     "It wasn't finished.",
+     "Priya was away."
+    ],
+    "answer": "Jack forgot to send it.",
+    "why": "اعترف جاك بأنه نسي إرسالها."
+   },
+   {
+    "q": "How long did the meeting last?",
+    "choices": [
+     "less than three minutes",
+     "exactly four minutes",
+     "about ten minutes"
+    ],
+    "answer": "less than three minutes",
+    "why": "دقيقتان وخمسون ثانية، أي أقل من ثلاث دقائق."
+   }
+  ],
+  "words": [
+   {
+    "en": "finished",
+    "ar": "أنهى"
+   },
+   {
+    "en": "login",
+    "ar": "تسجيل الدخول"
+   },
+   {
+    "en": "testing",
+    "ar": "يختبر"
+   },
+   {
+    "en": "laptop",
+    "ar": "حاسوب محمول"
+   },
+   {
+    "en": "search",
+    "ar": "بحث"
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز"
+   },
+   {
+    "en": "record",
+    "ar": "رقم قياسي"
+   },
+   {
+    "en": "client",
+    "ar": "عميل"
+   }
+  ],
+  "goalAr": "تقول في نصف دقيقة: ماذا أنجزت أمس، وماذا ستفعل اليوم، وما الذي يوقفك.",
+  "phrases": [
+   {
+    "en": "Yesterday I finished",
+    "ar": "أمس أنهيت"
+   },
+   {
+    "en": "Today I'm testing it.",
+    "ar": "اليوم أختبره."
+   },
+   {
+    "en": "Is anything stopping you?",
+    "ar": "هل يوقفك شيء؟"
+   },
+   {
+    "en": "It isn't ready yet.",
+    "ar": "ليس جاهزًا بعد."
+   },
+   {
+    "en": "I need the new list",
+    "ar": "أحتاج إلى القائمة الجديدة"
+   },
+   {
+    "en": "I asked for it on Monday.",
+    "ar": "طلبته يوم الاثنين."
+   },
+   {
+    "en": "right after this meeting",
+    "ar": "بعد هذا الاجتماع مباشرة"
+   },
+   {
+    "en": "That's all from me.",
+    "ar": "هذا كل ما لديّ."
+   }
+  ],
+  "roleplay": "It is your turn in a short daily team meeting: say what you did, what you will do and what you need; the tutor leads the meeting."
+ },
+ "log": []
+}

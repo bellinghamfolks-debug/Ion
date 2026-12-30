@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Calming a worried relative",
+  "titleAr": "تهدئة قريب قلق",
+  "lines": [
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "Nobody will tell me anything! My mother went in at two, and it's nearly six.",
+    "ar": "لا أحد يخبرني بشيء! دخلت أمي في الثانية والساعة تقارب السادسة."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "You've been sitting here for four hours without a word. I'd be frightened too.",
+    "ar": "جلست هنا أربع ساعات دون كلمة واحدة. لو كنت مكانك لخفت أيضًا."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "Is she all right? Just say yes or no.",
+    "ar": "هل هي بخير؟ قولي نعم أو لا فقط."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "I can't answer that honestly yet. What I can tell you is what I know this minute.",
+    "ar": "لا أستطيع أن أجيب عن ذلك بصدق بعد. ما أستطيعه هو أن أخبرك بما أعرفه الآن."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "Then tell me that.",
+    "ar": "أخبريني بذلك إذن."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "She's still in the operating room. The team told us at five that things were going as planned.",
+    "ar": "ما زالت في غرفة العمليات. أخبرنا الفريق في الخامسة أن الأمور تسير كما هو مخطط لها."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "They said it would take two hours. Why would it take four?",
+    "ar": "قالوا إنها ستستغرق ساعتين. لماذا تستغرق أربعًا؟"
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "They started late, because an emergency came in first. That part has nothing to do with her.",
+    "ar": "بدؤوا متأخرين لأن حالة طارئة وصلت قبلها. وهذا لا علاقة له بحالتها."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "Someone could have mentioned that.",
+    "ar": "كان يمكن لأحد أن يذكر ذلك."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "Someone should have, and I'm sorry. You've been imagining the worst for no reason.",
+    "ar": "كان ينبغي ذلك، وأنا آسفة. لقد كنت تتخيل الأسوأ بلا داعٍ."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "She was joking when they took her in. She told me to water her plants.",
+    "ar": "كانت تمزح حين أدخلوها. أوصتني بأن أسقي نباتاتها."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "Then you've got a job for tonight. Is there anyone who could sit with you?",
+    "ar": "لديك إذن مهمة الليلة. هل هناك من يمكنه أن يجلس معك؟"
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "My brother is driving up. He'll be another hour.",
+    "ar": "أخي في الطريق. سيصل بعد ساعة."
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "In that case, here's what we'll do. I'll ring the team now and come back within ten minutes, even if there's no news.",
+    "ar": "إذن هذا ما سنفعله. سأتصل بالفريق الآن وأعود خلال عشر دقائق، حتى إن لم يكن هناك خبر."
+   },
+   {
+    "speaker": "Daniel",
+    "voice": "us-male",
+    "text": "Even if there's no news?",
+    "ar": "حتى إن لم يكن هناك خبر؟"
+   },
+   {
+    "speaker": "Sister Joy",
+    "voice": "uk-female",
+    "text": "Even then. Waiting is easier when you know somebody is coming back.",
+    "ar": "حتى عندها. الانتظار أسهل حين تعلم أن أحدًا سيعود إليك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why doesn't Sister Joy say \"yes, she's fine\"?",
+    "choices": [
+     "She does not know it for certain.",
+     "She is not allowed to speak.",
+     "She thinks the news is bad."
+    ],
+    "answer": "She does not know it for certain.",
+    "why": "رفضت أن تعده بما لا تعرفه واكتفت بما هو مؤكد."
+   },
+   {
+    "q": "Why did the operation take longer than expected?",
+    "choices": [
+     "It began later than planned.",
+     "It was more difficult than expected.",
+     "The doctor was changed."
+    ],
+    "answer": "It began later than planned.",
+    "why": "سبقتها حالة طارئة فتأخرت البداية."
+   },
+   {
+    "q": "What mistake does the nurse admit?",
+    "choices": [
+     "No one had told him about the delay.",
+     "She had given him the wrong time.",
+     "The plants were forgotten."
+    ],
+    "answer": "No one had told him about the delay.",
+    "why": "قالت Someone should have, and I'm sorry."
+   },
+   {
+    "q": "Which promise does she make?",
+    "choices": [
+     "to return in ten minutes, news or not",
+     "to bring his brother in",
+     "to let him see his mother"
+    ],
+    "answer": "to return in ten minutes, news or not",
+    "why": "وعدت بالعودة خلال عشر دقائق حتى من دون خبر."
+   }
+  ],
+  "words": [
+   {
+    "en": "frightened",
+    "ar": "خائف"
+   },
+   {
+    "en": "honestly",
+    "ar": "بصدق"
+   },
+   {
+    "en": "operating room",
+    "ar": "غرفة العمليات"
+   },
+   {
+    "en": "emergency",
+    "ar": "حالة طارئة"
+   },
+   {
+    "en": "imagining",
+    "ar": "تخيل"
+   },
+   {
+    "en": "mentioned",
+    "ar": "ذكر"
+   },
+   {
+    "en": "joking",
+    "ar": "يمزح"
+   },
+   {
+    "en": "news",
+    "ar": "خبر"
+   }
+  ],
+  "goalAr": "تطمئن قريبًا قلقًا دون وعود كاذبة: تعترف بخوفه وتقول ما تعرفه وما لا تعرفه.",
+  "phrases": [
+   {
+    "en": "I'd be frightened too.",
+    "ar": "لو كنت مكانك لخفت أيضًا."
+   },
+   {
+    "en": "I can't answer that honestly yet.",
+    "ar": "لا أستطيع أن أجيب عن ذلك بصدق بعد."
+   },
+   {
+    "en": "What I can tell you is",
+    "ar": "ما أستطيع أن أخبرك به هو"
+   },
+   {
+    "en": "things were going as planned",
+    "ar": "كانت الأمور تسير كما هو مخطط لها"
+   },
+   {
+    "en": "That part has nothing to do with her.",
+    "ar": "هذا لا علاقة له بها."
+   },
+   {
+    "en": "imagining the worst",
+    "ar": "تخيل الأسوأ"
+   },
+   {
+    "en": "Is there anyone who could sit with you?",
+    "ar": "هل هناك من يمكنه أن يجلس معك؟"
+   },
+   {
+    "en": "even if there's no news",
+    "ar": "حتى إن لم يكن هناك خبر"
+   }
+  ],
+  "roleplay": "A man has waited for hours without news of his mother's operation; you are the nurse, and the tutor is the worried son."
+ },
+ "log": []
+}

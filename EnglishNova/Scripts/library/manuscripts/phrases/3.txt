@@ -1,0 +1,126 @@
+# chunk-start|Starting and Ending a Conversation|بدء الحديث وإنهاؤه
+How's it going?|كيف الحال؟|A1|Hi, Mona! How's it going?|مرحبًا يا منى! كيف الحال؟|تحية سريعة؛ يكفي الرد: Good, thanks. You?
+Nice to meet you.|سررت بلقائك.|A1|I'm Yousef. Nice to meet you.|أنا يوسف. سررت بلقائك.|للمرة الأولى فقط؛ بعدها نقول Nice to see you.
+Long time no see!|لم نلتقِ منذ زمن!|A2|Long time no see! Where have you been?|لم نلتقِ منذ زمن! أين كنت؟|لصديق أو معارف، لا لشخص غريب.
+What have you been up to?|ماذا كنت تفعل في الفترة الأخيرة؟|B1|So, what have you been up to since the summer?|ماذا كنت تفعل منذ الصيف؟|الرد المعتاد: Not much أو جملة عن آخر أخبارك.
+Do you mind if I sit here?|هل تمانع أن أجلس هنا؟|A2|Excuse me, do you mind if I sit here?|عفوًا، هل تمانع أن أجلس هنا؟|الموافقة تكون بالنفي: No, not at all.
+I couldn't help hearing|سمعت دون قصد|B2|Sorry, I couldn't help hearing that you're from Oman.|عذرًا، سمعت دون قصد أنك من عُمان.|بداية لطيفة مع غريب في مكان عام.
+By the way,|بالمناسبة،|A2|By the way, your sister called this morning.|بالمناسبة، اتصلت أختك هذا الصباح.|لإضافة موضوع جديد تذكرته.
+That reminds me,|هذا يذكّرني،|B1|That reminds me, I still have your book.|هذا يذكّرني بأن كتابك ما زال عندي.|تنقلك من موضوع إلى آخر بسلاسة.
+Anyway, I should get going.|على كل حال، عليّ أن أذهب.|B1|Anyway, I should get going. My bus is at four.|على كل حال، عليّ أن أذهب. حافلتي في الرابعة.|أشهر طريقة لإنهاء الحديث بلا إحراج.
+It was great talking to you.|سررت بالحديث معك.|A2|It was great talking to you. Let's do this again.|سررت بالحديث معك. لنكررها.|تُقال في النهاية لا في البداية.
+Say hi to your family for me.|سلّم لي على عائلتك.|A2|Have a safe trip, and say hi to your family for me.|رحلة آمنة، وسلّم لي على عائلتك.|الأكثر رسمية: Give my regards to.
+Keep in touch.|لنبقَ على تواصل.|A2|Good luck in Canada. Keep in touch!|بالتوفيق في كندا. لنبقَ على تواصل!|عند فراق يطول.
+Take care.|اعتنِ بنفسك.|A1|Bye, Sara. Take care!|مع السلامة يا سارة. اعتني بنفسك!|وداع دافئ وقصير.
+I'll let you go.|لن أطيل عليك.|B1|You sound busy, so I'll let you go.|يبدو أنك مشغول، لن أطيل عليك.|على الهاتف خصوصًا، وتبدو مراعاة للطرف الآخر.
+Have we met before?|هل التقينا من قبل؟|A2|Your voice is familiar. Have we met before?|صوتك مألوف. هل التقينا من قبل؟|مناسبة لمن يعرف الناس بأصواتهم.
+Sorry, I didn't catch your name.|عذرًا، لم أسمع اسمك جيدًا.|A2|Sorry, I didn't catch your name. Was it Dana?|عذرًا، لم أسمع اسمك جيدًا. هل هو دانا؟|ألطف من What's your name مرة ثانية.
+What do you do?|ما عملك؟|A1|So, what do you do? I'm a nurse.|ما عملك؟ أنا ممرضة.|عن المهنة، لا عما تفعله الآن.
+Where were we?|أين توقفنا؟|B1|Sorry about that call. Where were we?|آسف على تلك المكالمة. أين توقفنا؟|للعودة إلى الموضوع بعد مقاطعة.
+Talk to you soon.|نتحدث قريبًا.|A1|I have to go now. Talk to you soon.|عليّ أن أذهب الآن. نتحدث قريبًا.|للهاتف والرسائل.
+Can I join you?|هل أنضم إليكم؟|A2|Are you going for a walk? Can I join you?|هل ستتمشون؟ هل أنضم إليكم؟|لا نضع with بعد join.
+# chunk-opinion|Giving an Opinion|إبداء الرأي
+In my opinion,|في رأيي،|A2|In my opinion, the first design is clearer.|في رأيي، التصميم الأول أوضح.|لا تجمعها مع I think في جملة واحدة.
+As far as I know,|على حد علمي،|B1|As far as I know, the office is closed today.|على حد علمي، المكتب مغلق اليوم.|تحميك إن كانت معلومتك قديمة.
+I'd say|أظن، بتقديري|B1|I'd say it takes about twenty minutes.|أظن أنها تستغرق نحو عشرين دقيقة.|تقدير خفيف غير قاطع.
+If you ask me,|إن سألتني رأيي،|B1|If you ask me, he should apologize.|إن سألتني رأيي، فعليه أن يعتذر.|تقال حتى لو لم يسألك أحد.
+I see what you mean, but|أفهم قصدك، لكن|B1|I see what you mean, but it's too expensive.|أفهم قصدك، لكنه مكلف جدًا.|الموافقة أولًا تجعل الاعتراض ألطف.
+I couldn't agree more.|أتفق معك تمامًا.|B2|You're right about the noise. I couldn't agree more.|أنت محق بشأن الضوضاء. أتفق معك تمامًا.|شكلها نفي ومعناها أقوى موافقة.
+I'm not so sure about that.|لست متأكدًا من ذلك.|B1|Free? I'm not so sure about that.|مجاني؟ لست متأكدًا من ذلك.|اعتراض مهذب بدل You're wrong.
+It depends on|يعتمد الأمر على|A2|It depends on the weather and the traffic.|يعتمد الأمر على الطقس والازدحام.|الحرف on دائمًا، لا of ولا from.
+To be honest,|بصراحة،|A2|To be honest, I didn't enjoy the film.|بصراحة، لم أستمتع بالفيلم.|تمهيد لرأي قد لا يعجب السامع.
+I don't mind either way.|لا فرق عندي.|B1|Fish or chicken? I don't mind either way.|سمك أم دجاج؟ لا فرق عندي.|ألطف كثيرًا من I don't care.
+You have a point.|كلامك فيه وجهة نظر.|B1|You have a point. Winter is a bad time to move.|كلامك صحيح في هذه النقطة. الشتاء وقت سيئ للانتقال.|تعترف بنقطة دون أن توافق على كل شيء.
+From my point of view,|من وجهة نظري،|B1|From my point of view, both sides made mistakes.|من وجهة نظري، أخطأ الطرفان.|رسمية قليلًا؛ تصلح للمقابلات.
+That's a good question.|سؤال جيد.|A2|That's a good question. Let me think.|سؤال جيد. دعني أفكر.|تكسبك ثانيتين للتفكير.
+I'd rather|أفضّل أن|B1|I'd rather stay home and rest tonight.|أفضّل البقاء في البيت والراحة الليلة.|بعدها الفعل بلا to.
+It's not worth it.|الأمر لا يستحق.|B1|Don't argue with him. It's not worth it.|لا تجادله. الأمر لا يستحق.|يمكن أن يأتي بعد worth فعل مع ing.
+I have mixed feelings about|مشاعري متضاربة حول|B2|I have mixed feelings about working from home.|مشاعري متضاربة حول العمل من المنزل.|مثالية حين ترى الجانبين.
+What makes you say that?|ما الذي يجعلك تقول ذلك؟|B1|You think she's angry? What makes you say that?|تظن أنها غاضبة؟ ما الذي يجعلك تقول ذلك؟|ألطف من Why للسؤال عن السبب.
+Let's agree to disagree.|لنتفق على أن نختلف.|B2|We won't solve this tonight. Let's agree to disagree.|لن نحل هذا الليلة. لنتفق على أن نختلف.|لإنهاء الجدال باحترام.
+On the other hand,|من ناحية أخرى،|B1|The flat is small. On the other hand, it's close to work.|الشقة صغيرة. ومن ناحية أخرى، هي قريبة من العمل.|لا تحتاج دائمًا إلى On the one hand قبلها.
+I could be wrong, but|قد أكون مخطئًا، لكن|B1|I could be wrong, but I think we've passed the exit.|قد أكون مخطئًا، لكن أظن أننا تجاوزنا المخرج.|تنبيه لطيف دون اتهام.
+# chunk-ask|Asking for Help and Meaning|السؤال وطلب التوضيح
+Could you say that again, please?|هل تعيد ما قلته من فضلك؟|A1|Could you say that again, please? The line is bad.|هل تعيد ما قلته من فضلك؟ الخط سيئ.|أنسب من كلمة What وحدها.
+Could you speak more slowly?|هل تتكلم ببطء أكثر؟|A1|I'm still learning. Could you speak more slowly?|ما زلت أتعلم. هل تتكلم ببطء أكثر؟|اطلبها بلا خجل؛ الناس يستجيبون عادة.
+What does that mean?|ماذا يعني ذلك؟|A1|You said "deposit". What does that mean?|قلت deposit. ماذا يعني ذلك؟|لا نقول What means that.
+How do you say this in English?|كيف تقول هذا بالإنجليزية؟|A1|How do you say this in English? It's for soup.|كيف تقول هذا بالإنجليزية؟ إنه للشوربة.|لا نقول How to say كسؤال كامل.
+How do you spell that?|كيف تتهجى ذلك؟|A1|Your surname is Wright? How do you spell that?|اسم عائلتك رايت؟ كيف تتهجاه؟|مهمة للأسماء والعناوين.
+Do you mean|هل تقصد|A2|Do you mean this Sunday or next Sunday?|هل تقصد هذا الأحد أم الأحد القادم؟|أفضل وسيلة للتأكد قبل الخطأ.
+Can you help me with this?|هل تساعدني في هذا؟|A1|The door won't open. Can you help me with this?|الباب لا يفتح. هل تساعدني؟|بعد help الشخص ثم with ثم الشيء.
+I'm looking for|أبحث عن|A1|Hello, I'm looking for platform six.|مرحبًا، أبحث عن الرصيف رقم ستة.|ابدأ بها مع موظف أو مارّ.
+Could you tell me where|هل تخبرني أين|A2|Could you tell me where the lift is?|هل تخبرني أين المصعد؟|انتبه للترتيب: where the lift is، لا where is the lift.
+Is there someone who can help me?|هل يوجد من يساعدني؟|A2|Is there someone who can help me to the gate?|هل يوجد من يرافقني إلى البوابة؟|مفيدة في المطارات والمحطات.
+Would you read this to me?|هل تقرأ لي هذا؟|A2|I can't see the menu. Would you read this to me?|لا أستطيع رؤية القائمة. هل تقرؤها لي؟|طلب واضح، ولا يحتاج إلى اعتذار.
+What do you call|ماذا يُسمى|A2|What do you call the man who fixes pipes?|ماذا يُسمى الرجل الذي يصلح الأنابيب؟|حين تنسى كلمة، صفها واسأل.
+Let me check I understood.|دعني أتأكد أنني فهمت.|B1|Let me check I understood. We meet at the back door?|دعني أتأكد أنني فهمت. نلتقي عند الباب الخلفي؟|ثم أعد المعلومة بكلماتك.
+I'm afraid I don't follow.|عذرًا، لم أفهم المقصود.|B1|I'm afraid I don't follow. Which form do you need?|عذرًا، لم أفهم المقصود. أي نموذج تحتاج؟|أكثر تهذيبًا من I don't understand.
+Could you give me an example?|هل تعطيني مثالًا؟|A2|Could you give me an example of a good answer?|هل تعطيني مثالًا على إجابة جيدة؟|سؤال ذكي في الدروس والمقابلات.
+Is it OK if I|هل يناسبك أن|A2|Is it OK if I record the lesson?|هل يناسبك أن أسجل الدرس؟|لطلب الإذن بلا رسمية.
+Do you happen to know|هل تعرف بالمصادفة|B1|Do you happen to know when the shop closes?|هل تعرف متى يغلق المتجر؟|تعطي السامع مجالًا ليقول لا.
+What's the difference between|ما الفرق بين|A2|What's the difference between "say" and "tell"?|ما الفرق بين say وtell؟|اسألها للمعلم كلما تشابهت كلمتان.
+Can you walk me through it?|هل تشرحه لي خطوة خطوة؟|B2|The app is new to me. Can you walk me through it?|التطبيق جديد عليّ. هل تشرحه لي خطوة خطوة؟|walk هنا مجاز، لا مشي فيه.
+Never mind, I found it.|لا عليك، وجدته.|A2|Where's my key? Never mind, I found it.|أين مفتاحي؟ لا عليك، وجدته.|Never mind وحدها قد تبدو ضجرًا، فأضف السبب.
+# chunk-story|Telling a Story|سرد ما حدث
+You won't believe what happened.|لن تصدق ما حدث.|A2|You won't believe what happened at the bank today.|لن تصدق ما حدث في البنك اليوم.|بداية تشد السامع فورًا.
+It all started when|بدأ كل شيء عندما|B1|It all started when I took the wrong suitcase.|بدأ كل شيء عندما أخذت الحقيبة الخطأ.|بعدها ماضٍ بسيط.
+At first,|في البداية،|A2|At first, I thought it was a joke.|في البداية ظننت أنها مزحة.|توحي بأن الأمر تغير لاحقًا؛ ليست مثل first بمعنى أولًا.
+All of a sudden,|فجأة،|B1|All of a sudden, the music stopped.|فجأة توقفت الموسيقى.|بمعنى suddenly لكنها أحيى في الحكاية.
+The next thing I knew,|وإذا بي فجأة|B2|I sat down, and the next thing I knew, it was morning.|جلست، وإذا بالصباح قد طلع.|لحدث سريع لم تنتبه له.
+In the end,|في النهاية،|A2|In the end, we took a taxi home.|في النهاية أخذنا سيارة أجرة إلى البيت.|بعد محاولات؛ أما at the end فمكان أو زمن محدد.
+To make a long story short,|باختصار،|B2|To make a long story short, she married the dentist.|باختصار، تزوجت طبيب الأسنان.|لتقفز إلى النهاية.
+Guess what!|احزر ماذا!|A2|Guess what! I passed the driving test.|احزر ماذا! نجحت في اختبار القيادة.|يرد السامع: What?
+It turned out that|تبيّن أن|B1|It turned out that we had the same teacher.|تبيّن أن معلمنا كان واحدًا.|لحقيقة لم تكن متوقعة.
+I was about to|كنت على وشك أن|B1|I was about to leave when the phone rang.|كنت على وشك المغادرة عندما رن الهاتف.|تليها when مع الحدث المفاجئ.
+As I was saying,|كما كنت أقول،|B1|As I was saying, the room had no windows.|كما كنت أقول، لم تكن في الغرفة نوافذ.|للعودة بعد مقاطعة.
+Can you imagine?|هل تتخيل؟|A2|He drove eight hours for a sandwich. Can you imagine?|قاد ثماني ساعات من أجل شطيرة. هل تتخيل؟|تطلب بها تفاعل السامع.
+Luckily,|لحسن الحظ،|A2|Luckily, someone found my wallet.|لحسن الحظ وجد أحدهم محفظتي.|عكسها Unfortunately.
+By the time we got there,|عندما وصلنا كان قد|B1|By the time we got there, the food was gone.|عندما وصلنا كان الطعام قد نفد.|كثيرًا ما يأتي بعدها الماضي التام.
+I'll never forget the day|لن أنسى يوم|B1|I'll never forget the day my son said his first word.|لن أنسى يوم نطق ابني كلمته الأولى.|لبدء ذكرى شخصية.
+And then what?|ثم ماذا؟|A2|He opened the letter? And then what?|فتح الرسالة؟ ثم ماذا؟|يقولها المستمع ليُظهر اهتمامه.
+No wonder|لا عجب أن|B1|You slept two hours? No wonder you're tired.|نمت ساعتين؟ لا عجب أنك متعب.|بعدها جملة كاملة مباشرة.
+Believe it or not,|صدّق أو لا تصدّق،|B1|Believe it or not, he learned to cook at seventy.|صدّق أو لا تصدّق، تعلم الطبخ في السبعين.|قبل معلومة غريبة لكنها صحيحة.
+Looking back,|بالنظر إلى الماضي،|B2|Looking back, I should have asked for help.|بالنظر إلى الماضي، كان عليّ أن أطلب المساعدة.|لختام القصة بدرس.
+The funny thing is,|الطريف في الأمر أن|B1|The funny thing is, I don't even like football.|الطريف في الأمر أنني لا أحب كرة القدم أصلًا.|funny هنا قد تعني غريبًا لا مضحكًا.
+# chunk-time|Time and Frequency|الوقت والتكرار
+at the moment|في الوقت الحالي|A2|She's busy at the moment. Can you wait?|هي مشغولة في الوقت الحالي. هل تنتظر؟|مع المضارع المستمر غالبًا.
+in a minute|بعد قليل|A1|I'll be there in a minute.|سأكون هناك بعد قليل.|ليست دقيقة بالضبط.
+twice a week|مرتين في الأسبوع|A1|I swim twice a week.|أسبح مرتين في الأسبوع.|لا نقول two times in the week.
+every other day|يومًا بعد يوم|B1|He calls his mother every other day.|يتصل بأمه يومًا بعد يوم.|يوم نعم ويوم لا.
+as soon as possible|في أقرب وقت ممكن|A2|Please reply as soon as possible.|يرجى الرد في أقرب وقت ممكن.|في الرسائل تُختصر ASAP، وقد تبدو آمرة.
+the day after tomorrow|بعد غد|A2|My exam is the day after tomorrow.|امتحاني بعد غد.|لا تنسَ the في البداية.
+the day before yesterday|أول أمس|A2|I saw him the day before yesterday.|رأيته أول أمس.|مع الماضي البسيط.
+so far|حتى الآن|B1|I've read forty pages so far.|قرأت أربعين صفحة حتى الآن.|مع المضارع التام.
+for ages|منذ مدة طويلة جدًا|B1|We haven't been to the sea for ages.|لم نذهب إلى البحر منذ مدة طويلة جدًا.|مبالغة ودية.
+on time|في الموعد المحدد|A2|The train is never on time.|لا يصل القطار في موعده أبدًا.|on time في الموعد بالضبط، وin time قبل فوات الأوان.
+at the last minute|في اللحظة الأخيرة|B1|He always packs at the last minute.|يحزم حقيبته دائمًا في اللحظة الأخيرة.|at لا in.
+from now on|من الآن فصاعدًا|B1|From now on, I'll write everything down.|من الآن فصاعدًا سأدوّن كل شيء.|لوعد أو قاعدة جديدة.
+in advance|مسبقًا|B1|You have to pay a month in advance.|عليك أن تدفع قبل شهر.|يأتي قبلها غالبًا مقدار الوقت.
+first thing in the morning|أول شيء في الصباح|B1|I'll send it first thing in the morning.|سأرسله أول شيء في الصباح.|من دون the قبل first.
+over the weekend|خلال عطلة نهاية الأسبوع|A2|What did you do over the weekend?|ماذا فعلت خلال عطلة نهاية الأسبوع؟|سؤال معتاد في أول يوم عمل.
+most of the time|معظم الوقت|A2|Most of the time, I cook at home.|أطبخ في البيت معظم الوقت.|لا نقول the most of time.
+hardly ever|نادرًا جدًا|B1|My neighbor hardly ever speaks.|نادرًا جدًا ما يتكلم جاري.|معناها نافٍ، فلا نضيف not.
+sooner than expected|أسرع مما هو متوقع|B1|The package came sooner than expected.|وصل الطرد أسرع مما توقعنا.|expected وحدها تكفي دون we.
+a couple of days|يومان أو نحو ذلك|A2|I need a couple of days to decide.|أحتاج إلى يومين تقريبًا لأقرر.|تقريبية، وليست اثنين بدقة دائمًا.
+these days|هذه الأيام|A2|Nobody writes letters these days.|لا أحد يكتب رسائل هذه الأيام.|من دون in قبلها.
+# chunk-polite|Being Polite|عبارات اللباقة
+I'd like|أودّ|A1|I'd like a glass of water, please.|أودّ كأس ماء من فضلك.|ألطف من I want في كل مكان.
+Would you mind|هل تمانع أن|B1|Would you mind opening the window?|هل تمانع أن تفتح النافذة؟|بعدها الفعل مع ing، والموافقة No, of course not.
+I'm sorry to bother you.|آسف على الإزعاج.|A2|I'm sorry to bother you. Is this seat free?|آسف على الإزعاج. هل هذا المقعد شاغر؟|قبل طلب من شخص مشغول.
+Thank you for your time.|شكرًا على وقتك.|A2|Thank you for your time. I'll wait for your call.|شكرًا على وقتك. سأنتظر اتصالك.|ختام ممتاز لمقابلة عمل.
+You're welcome.|على الرحب والسعة.|A1|Thanks for the lift! You're welcome.|شكرًا على التوصيل! على الرحب والسعة.|الرد المعتاد على Thank you.
+Don't worry about it.|لا تشغل بالك.|A2|You broke a cup? Don't worry about it.|كسرت كوبًا؟ لا تشغل بالك.|رد لطيف على الاعتذار.
+I really appreciate it.|أقدّر لك ذلك كثيرًا.|B1|You waited for me. I really appreciate it.|لقد انتظرتني. أقدّر لك ذلك كثيرًا.|أدفأ من Thank you وحدها.
+Excuse me, may I get past?|عفوًا، هل تسمح لي بالمرور؟|A2|Excuse me, may I get past? This is my stop.|عفوًا، هل تسمح لي بالمرور؟ هذه محطتي.|Excuse me قبل الإزعاج، وSorry بعده.
+After you.|تفضّل أنت أولًا.|A2|The door is open. After you.|الباب مفتوح. تفضّل أنت أولًا.|عند الأبواب والطوابير.
+I'm afraid not.|للأسف لا.|B1|Do you have a room for tonight? I'm afraid not.|هل لديكم غرفة الليلة؟ للأسف لا.|لا خوف هنا؛ هي تلطيف لكلمة No.
+That's very kind of you.|هذا لطف كبير منك.|A2|You carried my bags. That's very kind of you.|حملت حقائبي. هذا لطف كبير منك.|of you لا from you.
+If it's not too much trouble,|إن لم يكن في ذلك مشقة،|B1|If it's not too much trouble, could you print this?|إن لم يكن في ذلك مشقة، هل تطبع هذا؟|لطلب تعرف أنه سيكلف وقتًا.
+I'd love to, but|يسعدني ذلك، لكن|A2|I'd love to, but I'm working on Friday.|يسعدني ذلك، لكني أعمل يوم الجمعة.|الرفض المهذب: رغبة ثم سبب.
+Please, help yourself.|تفضّل، خذ ما تشاء.|A2|There's plenty of cake. Please, help yourself.|هناك كعك كثير. تفضّل، خذ ما تشاء.|للضيف مع الطعام، ولا علاقة لها بالمساعدة.
+Sorry for the delay.|آسف على التأخير.|A2|Sorry for the delay. I was away last week.|آسف على التأخير. كنت مسافرًا الأسبوع الماضي.|في أول رسالة متأخرة.
+No, thank you. I can manage.|لا، شكرًا. يمكنني تدبر الأمر.|B1|No, thank you. I can manage with my cane.|لا، شكرًا. أتدبر أمري بعصاي.|ترفض المساعدة بلا جفاء.
+Could I take your arm?|هل أمسك بذراعك؟|A2|Could I take your arm? It's easier for me.|هل أمسك بذراعك؟ هذا أسهل لي.|تعلّم المرافق الطريقة التي تناسبك.
+It was my fault.|كان الخطأ مني.|A2|It was my fault. I wrote the wrong date.|كان الخطأ مني. كتبت التاريخ الخطأ.|أقوى من Sorry لأنك تتحمل المسؤولية.
+No offense, but|دون إساءة، لكن|B2|No offense, but this coffee is terrible.|دون إساءة، لكن هذه القهوة سيئة جدًا.|استعملها مع الأصدقاء فقط؛ قد تزيد الإساءة.
+Make yourself at home.|البيت بيتك.|B1|Come in and make yourself at home.|تفضل، البيت بيتك.|مقابلها العربي مطابق في الروح.

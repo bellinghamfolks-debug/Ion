@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "Living Without Up and Down",
+  "passage": "On the International Space Station, astronauts float. It looks like freedom, but the body does not agree. On Earth, our legs and backs work against gravity from the moment we stand up. In space they have almost nothing to do, and the body, which never wastes effort, soon begins to take them apart.\nMuscles become smaller. Bones lose some of their minerals, roughly one percent a month in the parts that normally carry our weight. To slow this down, each astronaut exercises for about two hours a day. Ordinary weights would be useless, since nothing weighs anything there, so the crew use machines that push back. Runners are held onto a treadmill by straps, because otherwise the first step would send them to the ceiling.\nSmall habits have to be learned again. Bread is avoided because crumbs drift into the equipment; flat bread is used instead. Water does not pour but forms wobbling balls, so people drink from bags. At night, sleeping bags are tied to the wall. Several astronauts have said that the strangest thing is that their arms rise in front of them while they sleep.\nThe return is harder than the departure. After six months, many astronauts need help to walk on the first day. Some of them drop things, because they have grown used to leaving a cup in the air and expecting it to stay there. Most recover well within weeks or months, although the bones take longest of all.",
+  "quiz": [
+   {
+    "q": "What is the main idea of the passage?",
+    "choices": [
+     "Life without weight changes the body and daily habits.",
+     "Astronauts enjoy more freedom than other people.",
+     "Exercise machines work better in space.",
+     "The space station is too dangerous to live in."
+    ],
+    "answer": "Life without weight changes the body and daily habits.",
+    "why": "يصف النص أثر انعدام الوزن في الجسم والعادات."
+   },
+   {
+    "q": "Why do the legs become weaker in space?",
+    "choices": [
+     "They are hardly used.",
+     "They are too cold.",
+     "The food is not healthy.",
+     "The straps on the machines are too tight."
+    ],
+    "answer": "They are hardly used.",
+    "why": "لا تجد الساقان ما تفعلانه من دون جاذبية."
+   },
+   {
+    "q": "How much mineral do some bones lose?",
+    "choices": [
+     "around one percent each month",
+     "around two percent each day",
+     "half of it in six months",
+     "none, if the crew exercises"
+    ],
+    "answer": "around one percent each month",
+    "why": "ورد أنها نحو واحد بالمئة شهريًا."
+   },
+   {
+    "q": "Why are ordinary weights useless on the station?",
+    "choices": [
+     "They do not feel heavy there.",
+     "They take up too much space.",
+     "They could break the equipment.",
+     "They are not allowed on any of the rockets."
+    ],
+    "answer": "They do not feel heavy there.",
+    "why": "لا وزن لأي شيء هناك."
+   },
+   {
+    "q": "What are the straps on the treadmill for?",
+    "choices": [
+     "to keep the runner in place",
+     "to measure the runner's speed",
+     "to protect the runner's knees",
+     "to help the runner sleep"
+    ],
+    "answer": "to keep the runner in place",
+    "why": "من دونها تدفع الخطوة الأولى العدّاء إلى السقف."
+   },
+   {
+    "q": "What is the problem with bread?",
+    "choices": [
+     "Its crumbs can reach the machines.",
+     "It becomes hard very quickly up there.",
+     "It is too heavy to carry.",
+     "It forms balls in the air."
+    ],
+    "answer": "Its crumbs can reach the machines.",
+    "why": "يطفو الفتات ويصل إلى الأجهزة."
+   },
+   {
+    "q": "The word \"drift\" in the third paragraph is closest in meaning to",
+    "choices": [
+     "float slowly",
+     "break loudly",
+     "burn",
+     "disappear"
+    ],
+    "answer": "float slowly",
+    "why": "أي ينجرف ببطء في الهواء."
+   },
+   {
+    "q": "What surprises some astronauts about sleeping?",
+    "choices": [
+     "the position of their arms",
+     "the noise of the machines",
+     "the size of the bags",
+     "the length of the night"
+    ],
+    "answer": "the position of their arms",
+    "why": "ترتفع أذرعهم أمامهم وهم نائمون."
+   },
+   {
+    "q": "Why do some astronauts drop things after they return?",
+    "choices": [
+     "They forget that objects fall.",
+     "They can no longer see clearly.",
+     "They are too excited to be home.",
+     "They have lost feeling in their hands."
+    ],
+    "answer": "They forget that objects fall.",
+    "why": "اعتادوا ترك الكوب في الهواء."
+   },
+   {
+    "q": "What can be inferred about recovery?",
+    "choices": [
+     "Muscles return to normal sooner than bones.",
+     "Nobody recovers fully from a journey.",
+     "It takes exactly six months.",
+     "It is much quicker for those who do not exercise."
+    ],
+    "answer": "Muscles return to normal sooner than bones.",
+    "why": "ذُكر أن العظام تستغرق أطول وقت."
+   }
+  ]
+ },
+ "log": []
+}

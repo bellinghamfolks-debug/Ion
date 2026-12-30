@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Speaking and Phones",
+  "titleAr": "أفعال مركبة للكلام والهاتف",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "speak up",
+    "ar": "يرفع صوته، يعبّر عن رأيه",
+    "level": "B1",
+    "ex": "Could you speak up? The line is bad.",
+    "exAr": "هل ترفع صوتك؟ الخط سيئ.",
+    "noteAr": "في الاجتماعات تعني لا تسكت عن رأيك."
+   },
+   {
+    "en": "call back",
+    "ar": "يعاود الاتصال",
+    "level": "A2",
+    "ex": "I'm driving. Can I call you back?",
+    "exAr": "أنا أقود. هل أعاود الاتصال بك؟",
+    "noteAr": "الضمير في الوسط: call you back."
+   },
+   {
+    "en": "put through",
+    "ar": "يحوّل المكالمة",
+    "level": "B2",
+    "ex": "One moment, I'll put you through to the manager.",
+    "exAr": "لحظة، سأحوّلك إلى المدير.",
+    "noteAr": "يستعملها موظف الاستقبال، وبعدها to."
+   },
+   {
+    "en": "cut off",
+    "ar": "يقطع",
+    "level": "B1",
+    "ex": "We got cut off in the middle of the call.",
+    "exAr": "انقطع الخط في منتصف المكالمة.",
+    "noteAr": "في المبني للمجهول تُقال كثيرًا عن المكالمات."
+   },
+   {
+    "en": "break off",
+    "ar": "يتوقف فجأة عن الكلام",
+    "level": "B2",
+    "ex": "She broke off when her boss walked in.",
+    "exAr": "توقفت عن الكلام فجأة عندما دخل مديرها.",
+    "noteAr": "أكثر ورودًا في القصص منها في الحديث."
+   },
+   {
+    "en": "pass on",
+    "ar": "ينقل (رسالة)",
+    "level": "B1",
+    "ex": "Could you pass on a message to Huda?",
+    "exAr": "هل تنقل رسالة إلى هدى؟",
+    "noteAr": "انتبه: pass away تعني يتوفى."
+   },
+   {
+    "en": "spell out",
+    "ar": "يشرح بوضوح شديد",
+    "level": "B2",
+    "ex": "Do I have to spell it out for you?",
+    "exAr": "هل عليّ أن أشرحها لك حرفًا حرفًا؟",
+    "noteAr": "كسؤال قد تبدو غاضبة."
+   },
+   {
+    "en": "sum up",
+    "ar": "يلخّص",
+    "level": "B1",
+    "ex": "To sum up, we need more time.",
+    "exAr": "خلاصة القول، نحتاج إلى مزيد من الوقت.",
+    "noteAr": "مناسبة لختام عرض أو مقال."
+   },
+   {
+    "en": "talk into",
+    "ar": "يقنع بفعل شيء",
+    "level": "B2",
+    "ex": "He talked me into buying a second one.",
+    "exAr": "أقنعني بشراء واحدة ثانية.",
+    "noteAr": "عكسها talk out of؛ وبعد into فعل مع ing."
+   },
+   {
+    "en": "talk down to",
+    "ar": "يخاطب باستعلاء",
+    "level": "B2",
+    "ex": "Doctors shouldn't talk down to their patients.",
+    "exAr": "ينبغي ألا يخاطب الأطباء مرضاهم باستعلاء.",
+    "noteAr": "شكوى شائعة لدى ذوي الإعاقة، وتستحق أن تعرفها."
+   },
+   {
+    "en": "go into detail",
+    "ar": "يدخل في التفاصيل",
+    "level": "B1",
+    "ex": "Please don't go into detail; we're eating.",
+    "exAr": "أرجوك لا تدخل في التفاصيل، فنحن نأكل.",
+    "noteAr": "من دون the أو s في هذه العبارة."
+   },
+   {
+    "en": "butt in",
+    "ar": "يقاطع بوقاحة",
+    "level": "B2",
+    "ex": "Sorry to butt in, but the taxi is here.",
+    "exAr": "آسف على المقاطعة، لكن سيارة الأجرة وصلت.",
+    "noteAr": "مع sorry تصبح مهذبة وخفيفة."
+   },
+   {
+    "en": "blurt out",
+    "ar": "يقول دون تفكير",
+    "level": "B2",
+    "ex": "She blurted out the secret at the party.",
+    "exAr": "أفشت السر دون تفكير في الحفلة.",
+    "noteAr": "كلام يفلت قبل أن نفكر."
+   },
+   {
+    "en": "go on about",
+    "ar": "يثرثر عن أمر بلا توقف",
+    "level": "B2",
+    "ex": "He keeps going on about his new job.",
+    "exAr": "لا يكف عن الحديث عن وظيفته الجديدة.",
+    "noteAr": "فيها ملل من المتكلم."
+   },
+   {
+    "en": "hear from",
+    "ar": "يتلقى خبرًا من",
+    "level": "B1",
+    "ex": "Have you heard from your brother?",
+    "exAr": "هل وصلك خبر من أخيك؟",
+    "noteAr": "أما hear of فتعني يعرف بوجود الشيء."
+   },
+   {
+    "en": "ring up",
+    "ar": "يتصل هاتفيًا",
+    "level": "B1",
+    "ex": "Ring up the restaurant and book a table.",
+    "exAr": "اتصل بالمطعم واحجز طاولة.",
+    "noteAr": "بريطانية؛ الأمريكيون يقولون call."
+   },
+   {
+    "en": "pick up the phone",
+    "ar": "يرد على الهاتف",
+    "level": "A2",
+    "ex": "Nobody is picking up the phone.",
+    "exAr": "لا أحد يرد على الهاتف.",
+    "noteAr": "كثيرًا ما تُختصر إلى pick up."
+   },
+   {
+    "en": "top up",
+    "ar": "يعبّئ الرصيد",
+    "level": "B1",
+    "ex": "I need to top up my phone.",
+    "exAr": "أحتاج إلى تعبئة رصيد هاتفي.",
+    "noteAr": "للرصيد وبطاقة المواصلات والمشروب."
+   },
+   {
+    "en": "switch to",
+    "ar": "ينتقل إلى",
+    "level": "B1",
+    "ex": "Can we switch to English, please?",
+    "exAr": "هل ننتقل إلى الإنجليزية من فضلك؟",
+    "noteAr": "مفيدة جدًا لتتدرب مع من يعرف العربية."
+   },
+   {
+    "en": "slip out",
+    "ar": "يفلت (كلام)",
+    "level": "B2",
+    "ex": "I didn't mean to say it; it just slipped out.",
+    "exAr": "لم أقصد قولها، لقد أفلتت مني.",
+    "noteAr": "الفاعل هو الكلام لا الشخص."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,82 @@
+{
+ "doc": {
+  "title": "Losing the H: he, him, her, his",
+  "titleAr": "سقوط الهاء من الضمائر",
+  "introAr": "حين تقع he أو him أو her أو his في وسط الجملة دون تشديد، تسقط الهاء ويلتصق الباقي بالكلمة السابقة. أما في أول الجملة أو عند التشديد فتبقى الهاء واضحة. هذا سبب شائع لضياع الضمير عن أذن المتعلم.",
+  "items": [
+   {
+    "full": "Did you tell him the address?",
+    "fast": "Did you tell 'im the address?",
+    "ar": "هل أخبرته بالعنوان؟",
+    "tipAr": "تلتصق tell بما بقي من him فتُسمع tellim."
+   },
+   {
+    "full": "Ask her if the seat is free.",
+    "fast": "Ask 'er if the seat is free.",
+    "ar": "اسألها هل المقعد شاغر.",
+    "tipAr": "تسقط الهاء من her فتُسمع asker كأنها كلمة واحدة."
+   },
+   {
+    "full": "I gave him my umbrella.",
+    "fast": "I gave 'im my umbrella.",
+    "ar": "أعطيته مظلتي.",
+    "tipAr": "يتصل صوت v في gave بما بقي من him فتُسمع gavim."
+   },
+   {
+    "full": "What did he say about the price?",
+    "fast": "What did 'e say about the price?",
+    "ar": "ماذا قال عن السعر؟",
+    "tipAr": "تصير did he قريبة من diddy في السمع."
+   },
+   {
+    "full": "She left her glasses in the taxi.",
+    "fast": "She left 'er glasses in the taxi.",
+    "ar": "تركت نظارتها في سيارة الأجرة.",
+    "tipAr": "تسقط هاء her لأنها غير مشددة، أما she في أول الجملة فواضحة."
+   },
+   {
+    "full": "Is his brother coming too?",
+    "fast": "Is 'is brother coming too?",
+    "ar": "هل سيأتي أخوه أيضًا؟",
+    "tipAr": "تلتصق الكلمتان فتُسمعان iziz."
+   },
+   {
+    "full": "I met her at a wedding.",
+    "fast": "I met 'er at a wedding.",
+    "ar": "التقيت بها في حفل زفاف.",
+    "tipAr": "في النطق الأمريكي تصير تاء met خفيفة كالدال قبل حرف العلة."
+   },
+   {
+    "full": "Can he hear us from there?",
+    "fast": "Can 'e hear us from there?",
+    "ar": "هل يسمعنا من هناك؟",
+    "tipAr": "سقطت هاء he، وبقيت هاء hear لأنها في فعل مهم."
+   },
+   {
+    "full": "Tell his mother he's safe.",
+    "fast": "Tell 'is mother he's safe.",
+    "ar": "أخبر أمه أنه بخير.",
+    "tipAr": "تختفي الهاء من his بعد tell مباشرة."
+   },
+   {
+    "full": "Has he paid for the tickets?",
+    "fast": "Has 'e paid for the tickets?",
+    "ar": "هل دفع ثمن التذاكر؟",
+    "tipAr": "هاء has باقية لأنها أول الجملة، وهاء he سقطت بعدها."
+   },
+   {
+    "full": "I thought he was asleep.",
+    "fast": "I thought 'e was asleep.",
+    "ar": "ظننت أنه نائم.",
+    "tipAr": "تلتصق تاء thought بما بقي من he."
+   },
+   {
+    "full": "HE said it, not her.",
+    "fast": "HE said it, not HER.",
+    "ar": "هو من قالها، لا هي.",
+    "tipAr": "هنا الضميران مشددان للمقارنة، لذلك تبقى الهاء كاملة."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Which sentence is correct?",
+    "choices": [
+     "The news was better than we had hoped.",
+     "The news were better than we had hoped.",
+     "The news was more better than we hoped.",
+     "The news were good than we had hoped."
+    ],
+    "answer": "The news was better than we had hoped.",
+    "why": "كلمة news مفردة، وصيغة المقارنة better وحدها."
+   },
+   {
+    "q": "Which sentence contains a mistake?",
+    "choices": [
+     "I am agree with you.",
+     "I agree with you.",
+     "I am in agreement with you.",
+     "I do not agree with you."
+    ],
+    "answer": "I am agree with you.",
+    "why": "كلمة agree فعل فلا تسبقها am."
+   },
+   {
+    "q": "Choose the best connector: \"Take an umbrella; ____, you will get wet.\"",
+    "choices": [
+     "otherwise",
+     "therefore",
+     "moreover",
+     "similarly"
+    ],
+    "answer": "otherwise",
+    "why": "المعنى: وإلا ستبتل، فنستعمل otherwise."
+   },
+   {
+    "q": "Which sentence is the best ending for a paragraph about walking to work?",
+    "choices": [
+     "For these reasons, walking is the best start to my day.",
+     "First, walking to work costs nothing.",
+     "Another advantage is the fresh air.",
+     "For example, I walked in the rain yesterday."
+    ],
+    "answer": "For these reasons, walking is the best start to my day.",
+    "why": "الجملة الختامية تلخص الأسباب."
+   },
+   {
+    "q": "Which sentence is clear about who was tired?",
+    "choices": [
+     "Sara was tired when she spoke to Muna.",
+     "Sara spoke to Muna when she was tired.",
+     "When she was tired, Sara and Muna spoke.",
+     "Being tired, they said she spoke to Muna."
+    ],
+    "answer": "Sara was tired when she spoke to Muna.",
+    "why": "في الاختيار الصحيح لا لبس في أن سارة هي المتعبة."
+   },
+   {
+    "q": "Which is the best order? 1. However, the first attempt failed. 2. The team tried again a year later. 3. In 1950, a team tried to climb the mountain.",
+    "choices": [
+     "3, 1, 2",
+     "1, 2, 3",
+     "2, 3, 1",
+     "3, 2, 1"
+    ],
+    "answer": "3, 1, 2",
+    "why": "البداية بالمحاولة الأولى ثم فشلها ثم المحاولة الثانية."
+   },
+   {
+    "q": "Which sentence uses \"its\" or \"it's\" correctly when written?",
+    "choices": [
+     "The dog hurt its leg.",
+     "The dog hurt it's leg.",
+     "Its raining again today.",
+     "Its a very long story."
+    ],
+    "answer": "The dog hurt its leg.",
+    "why": "تدل its على الملكية من دون فاصلة علوية، وit's اختصار it is."
+   },
+   {
+    "q": "Which sentence is parallel in form?",
+    "choices": [
+     "She likes reading, swimming and cooking.",
+     "She likes reading, to swim and cooking.",
+     "She likes to read, swimming and cook.",
+     "She likes reading, swims and to cook."
+    ],
+    "answer": "She likes reading, swimming and cooking.",
+    "why": "تأتي العناصر المتعاطفة بصيغة واحدة."
+   },
+   {
+    "q": "Which sentence does NOT belong in a paragraph about a job interview?",
+    "choices": [
+     "The museum opens at ten on Sundays.",
+     "Arrive ten minutes before your appointment.",
+     "Prepare two questions to ask the manager.",
+     "Read about the company the night before."
+    ],
+    "answer": "The museum opens at ten on Sundays.",
+    "why": "مواعيد المتحف لا علاقة لها بالمقابلة."
+   },
+   {
+    "q": "Which sentence says the same as \"He is too young to drive\"?",
+    "choices": [
+     "He is not old enough to drive.",
+     "He is young, but he can drive.",
+     "He drives like a young man.",
+     "He was young when he drove."
+    ],
+    "answer": "He is not old enough to drive.",
+    "why": "التركيب too young to يعني أنه لم يبلغ السن الكافية."
+   }
+  ]
+ },
+ "log": []
+}

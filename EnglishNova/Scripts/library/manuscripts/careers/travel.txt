@@ -1,0 +1,388 @@
+@travel-01|At the check-in desk|عند مكتب تسجيل الوصول|تسلّم حقيبتك في المطار، وتختار مقعدك، وتسأل عن البوابة.
+=Clerk:usf, Jamal:usm
+Clerk: Hello. Where are you flying today? | مرحبًا. إلى أين تسافر اليوم؟
+Jamal: To Istanbul. Here's my passport. | إلى إسطنبول. تفضلي جواز سفري.
+Clerk: Thank you. How many bags do you have? | شكرًا. كم حقيبة معك؟
+Jamal: One big bag and one small one. | حقيبة كبيرة وأخرى صغيرة.
+Clerk: Please put the big one here. Oh, it's twenty-six kilos. | ضع الكبيرة هنا من فضلك. آه، وزنها ستة وعشرون كيلوغرامًا.
+Jamal: Is that a problem? | هل هذه مشكلة؟
+Clerk: The limit is twenty-three. You can pay, or take something out. | الحد ثلاثة وعشرون. يمكنك أن تدفع أو تُخرج شيئًا.
+Jamal: I have three kilos of dates for my aunt. | معي ثلاثة كيلوغرامات من التمر لخالتي.
+Clerk: Put them in your small bag. Your aunt will be happy. | ضعها في حقيبتك الصغيرة. ستفرح خالتك.
+Jamal: Good idea. Now it's twenty-three! | فكرة جيدة. صارت ثلاثة وعشرين!
+Clerk: Perfect. Would you like a window seat or an aisle seat? | ممتاز. هل تريد مقعدًا بجانب النافذة أم الممر؟
+Jamal: Aisle, please. I walk a lot. | الممر من فضلك. أتحرك كثيرًا.
+Clerk: Here's your boarding pass. Your gate is B12. | تفضل بطاقة الصعود. بوابتك ب 12.
+Jamal: What time should I be there? | في أي ساعة يجب أن أكون هناك؟
+Clerk: By half past ten. Have a good flight! | قبل العاشرة والنصف. رحلة سعيدة!
+*Here's my passport.|تفضل جواز سفري.
+*How many bags do you have?|كم حقيبة معك؟
+*Is that a problem?|هل هذه مشكلة؟
+*The limit is twenty-three.|الحد ثلاثة وعشرون.
+*Would you like a window seat|هل تريد مقعدًا بجانب النافذة
+*Here's your boarding pass.|تفضل بطاقة الصعود.
+*What time should I be there?|في أي ساعة يجب أن أكون هناك؟
+*Have a good flight!|رحلة سعيدة!
+>You are at the airport and your bag is too heavy; the tutor works at the check-in desk.
+?What is wrong with Jamal's big bag?|It is too heavy.|It is too old.|It is open.|وزنها ستة وعشرون والحد ثلاثة وعشرون.
+?How does he solve the problem?|He moves the dates.|He pays more money.|He leaves the bag there.|نقل التمر إلى حقيبته الصغيرة.
+?Why does he want an aisle seat?|He likes to move around.|He is afraid of windows.|He wants to sleep.|قال I walk a lot.
+?When must he be at the gate?|before 10:30|at 12 o'clock|after his meal|قالت الموظفة By half past ten.
++passport|جواز سفر
++kilos|كيلوغرامات
++limit|حد
++dates|تمر
++aisle|ممر
++boarding pass|بطاقة الصعود
++gate|بوابة
++flight|رحلة جوية
+@travel-02|Security and passport control|التفتيش ومراقبة الجوازات|تفهم أوامر التفتيش، وتجيب عن أسئلة موظف الجوازات بهدوء.
+=Guard:usm, Rasha:yf, Officer:ukf
+Guard: Next, please. Put your bag and phone in the tray. | التالي من فضلك. ضعي حقيبتك وهاتفك في الصينية.
+Rasha: Do I need to take off my shoes? | هل عليّ أن أخلع حذائي؟
+Guard: No, but take out any liquids. | لا، لكن أخرجي أي سوائل.
+Rasha: I have this bottle of water. | معي زجاجة الماء هذه.
+Guard: You can drink it now or leave it here. | يمكنك أن تشربيها الآن أو تتركيها هنا.
+Rasha: All of it? That's a lot of water! | كلها؟ هذا ماء كثير!
+Guard: Up to you. Walk through slowly, please. | كما تشائين. مرّي ببطء من فضلك.
+Rasha: Thank you. Is passport control this way? | شكرًا. هل مراقبة الجوازات من هنا؟
+Guard: Straight on, then left. | إلى الأمام ثم يسارًا.
+Officer: Good morning. What is the purpose of your visit? | صباح الخير. ما الغرض من زيارتك؟
+Rasha: I'm here to study English for six weeks. | جئت لأدرس الإنجليزية ستة أسابيع.
+Officer: Where will you stay? | أين ستقيمين؟
+Rasha: With a family in Bristol. This is their address. | مع عائلة في بريستول. هذا عنوانهم.
+Officer: And when are you going home? | ومتى ستعودين إلى بلدك؟
+Rasha: On the ninth of August. I have a return ticket. | في التاسع من أغسطس. معي تذكرة عودة.
+Officer: Your English is good already. Enjoy your stay. | لغتك الإنجليزية جيدة من الآن. إقامة ممتعة.
+*Do I need to take off my shoes?|هل عليّ أن أخلع حذائي؟
+*take out any liquids|أخرج أي سوائل
+*Is passport control this way?|هل مراقبة الجوازات من هنا؟
+*What is the purpose of your visit?|ما الغرض من زيارتك؟
+*I'm here to study English|جئت لأدرس الإنجليزية
+*Where will you stay?|أين ستقيم؟
+*I have a return ticket.|معي تذكرة عودة.
+*Enjoy your stay.|إقامة ممتعة.
+>You have just landed in a new country; the tutor is the passport officer and asks why you came and where you will stay.
+?What must Rasha do with her water?|drink it or leave it|put it in her bag|give it to the officer|خيّرها الحارس بين شربها وتركها.
+?Why has she come to the country?|to learn a language|to visit her family|to look for work|قالت إنها جاءت لدراسة الإنجليزية ستة أسابيع.
+?Where will she live?|with a family|in a hotel|at a school|ستقيم مع عائلة في بريستول.
+?What shows that she plans to leave?|her return ticket|her passport|the address|قالت إن معها تذكرة عودة في التاسع من أغسطس.
++tray|صينية
++liquids|سوائل
++bottle|زجاجة
++purpose|غرض
++visit|زيارة
++address|عنوان
++return ticket|تذكرة عودة
++study|يدرس
+@travel-03|On the plane|على متن الطائرة|تطلب ما تحتاج إليه في الطائرة، وتتحدث مع جارك في المقعد.
+=Attendant:ukf, Ziad:ym, Woman:usf
+Ziad: Excuse me, I think you're in my seat. | عفوًا، أظن أنكِ في مقعدي.
+Woman: Is this not 14C? | أليس هذا 14 ج؟
+Ziad: This is 15C. Yours is in front. | هذا 15 ج. مقعدك في الأمام.
+Woman: Oh! I'm so sorry. I'll move. | آه! آسفة جدًا. سأنتقل.
+Ziad: Don't get up, it's fine. I can sit in yours. | لا تنهضي، لا بأس. يمكنني الجلوس في مقعدك.
+Woman: That's very kind. I've just closed my eyes. | هذا لطف كبير. كنت قد أغمضت عيني للتو.
+Attendant: Would you like chicken or pasta, sir? | هل تفضّل الدجاج أم المعكرونة يا سيدي؟
+Ziad: Is the chicken halal? | هل الدجاج حلال؟
+Attendant: No, I'm afraid it isn't. The pasta has no meat. | للأسف لا. المعكرونة بلا لحم.
+Ziad: Pasta, please, and some water. | المعكرونة من فضلك، وبعض الماء.
+Attendant: Here you are. Is there anything else? | تفضل. هل من شيء آخر؟
+Ziad: Could I have a blanket? It's cold here. | هل لي ببطانية؟ الجو بارد هنا.
+Attendant: Of course. I'll bring one after dinner. | بالطبع. سأحضر لك واحدة بعد العشاء.
+Ziad: How long until we land? | كم بقي على الهبوط؟
+Attendant: About three hours. We're a little early. | نحو ثلاث ساعات. نحن متقدمون قليلًا عن الموعد.
+*I think you're in my seat|أظن أنك في مقعدي
+*I'll move.|سأنتقل.
+*Would you like chicken or pasta|هل تفضّل الدجاج أم المعكرونة
+*Is the chicken halal?|هل الدجاج حلال؟
+*Here you are.|تفضل.
+*Is there anything else?|هل من شيء آخر؟
+*Could I have a blanket?|هل لي ببطانية؟
+*How long until we land?|كم بقي على الهبوط؟
+>You are on a long flight, someone is in your seat, and later you want food and a blanket; the tutor plays the other people.
+?Where should the woman be sitting?|in 14C|in 15C|next to the door|مقعدها 14 ج وهي جالسة في 15 ج.
+?What does Ziad do about it?|He takes her seat instead.|He asks her to stand up.|He calls the attendant.|قال إنه يمكنه الجلوس في مقعدها حتى لا تنهض.
+?Why does he choose the pasta?|The chicken is not halal.|He doesn't like chicken.|There is no more chicken.|سأل عن الدجاج فقالت المضيفة إنه ليس حلالًا.
+?When will he get the blanket?|after dinner|before landing|right now|قالت I'll bring one after dinner.
++seat|مقعد
++pasta|معكرونة
++meat|لحم
++blanket|بطانية
++cold|بارد
++land|يهبط
++early|مبكر
++move|ينتقل
+@travel-04|Hotel check-in|الوصول إلى الفندق|تسجل دخولك في الفندق وتسأل عن الفطور والإنترنت، وتطلب تغيير الغرفة.
+=Desk:ukm, Mona:usf
+Desk: Good evening. Do you have a booking? | مساء الخير. هل لديك حجز؟
+Mona: Yes, for two nights. The name is Mona Haddad. | نعم، لليلتين. الاسم منى حداد.
+Desk: Here it is. A single room on the first floor. | ها هو. غرفة مفردة في الطابق الأول.
+Mona: Is it quiet? I have to work early tomorrow. | هل هي هادئة؟ عليّ أن أعمل مبكرًا غدًا.
+Desk: Well, it's above the restaurant. | حسنًا، هي فوق المطعم.
+Mona: Do you have anything higher up? | هل لديكم غرفة أعلى؟
+Desk: Let me check. Yes, room 508. It's at the back. | دعيني أتحقق. نعم، غرفة 508. تقع في الخلف.
+Mona: Is it the same price? | هل السعر نفسه؟
+Desk: The same price, and a bigger bed. | السعر نفسه، والسرير أكبر.
+Mona: I'll take it! What time is breakfast? | سآخذها! متى الفطور؟
+Desk: From half past six to ten, next to the lift. | من السادسة والنصف إلى العاشرة، بجانب المصعد.
+Mona: And the Wi-Fi password? | وكلمة مرور الإنترنت؟
+Desk: It's "goodmorning", one word, small letters. | هي «goodmorning» كلمة واحدة بحروف صغيرة.
+Mona: That's easy. How does this key card work? | سهلة. كيف تعمل بطاقة المفتاح هذه؟
+Desk: Hold it on the door, and you'll hear a click. | ضعيها على الباب وستسمعين نقرة.
+Mona: Thank you. Good night! | شكرًا. تصبح على خير!
+*Do you have a booking?|هل لديك حجز؟
+*for two nights|لليلتين
+*Is it quiet?|هل هي هادئة؟
+*Do you have anything higher up?|هل لديكم غرفة أعلى؟
+*Is it the same price?|هل السعر نفسه؟
+*What time is breakfast?|متى الفطور؟
+*And the Wi-Fi password?|وكلمة مرور الإنترنت؟
+*How does this key card work?|كيف تعمل بطاقة المفتاح هذه؟
+>You arrive at a hotel and the first room is noisy; the tutor works at the front desk.
+?Why doesn't Mona want the first room?|It may be noisy.|It is too expensive.|It has no bed.|تقع فوق المطعم وهي تحتاج إلى الهدوء.
+?How is room 508 different?|It is higher and has a larger bed.|It costs more.|It is next to the restaurant.|السعر نفسه والسرير أكبر والغرفة أعلى.
+?Where is breakfast?|near the lift|on the fifth floor|in the room|قال next to the lift.
+?How will she know the door is open?|by a sound|by a light|by a message|قال الموظف You'll hear a click.
++booking|حجز
++single room|غرفة مفردة
++floor|طابق
++higher|أعلى
++breakfast|فطور
++lift|مصعد
++key card|بطاقة المفتاح
++click|نقرة
+@travel-05|Asking for directions|السؤال عن الطريق|تسأل عن الطريق، وتتأكد من الاتجاهات، وتصحح من فهمك خطأ.
+=Nabil:usm, Local:ukf
+Nabil: Excuse me, am I anywhere near the old library? | عفوًا، هل أنا قريب من المكتبة القديمة؟
+Local: You're about ten minutes away, but you're walking in the wrong direction. | تبعد عنك عشر دقائق تقريبًا، لكنك تمشي في الاتجاه الخطأ.
+Nabil: Again? I've been walking in circles since lunch. | مرة أخرى؟ أدور في دوائر منذ الغداء.
+Local: This town does that to people. Do you know the market? | هذه المدينة تفعل ذلك بالناس. هل تعرف السوق؟
+Nabil: The one that smells of fish? I've passed it three times. | الذي تفوح منه رائحة السمك؟ مررت به ثلاث مرات.
+Local: Good. Go back there, keep the fish on your left, and take the second street. | جيد. ارجع إليه، واجعل السمك على يسارك، وخذ الشارع الثاني.
+Nabil: The second street on the left? | الشارع الثاني على اليسار؟
+Local: No, on the right. The fish is on your left; the street is on your right. | لا، على اليمين. السمك على يسارك والشارع على يمينك.
+Nabil: Glad I checked. Is it uphill? | جيد أني تأكدت. هل الطريق صاعد؟
+Local: A little. At the top there's a school, and you can't miss the noise at three o'clock. | قليلًا. في الأعلى مدرسة، ولن تفوتك ضوضاؤها في الثالثة.
+Nabil: And from the school? | ومن المدرسة؟
+Local: Cross at the lights. The library is the building with the wide steps, right opposite. | اعبر عند الإشارة. المكتبة هي المبنى ذو الدرج العريض، مقابلها مباشرة.
+Nabil: Market, second right, up to the school, cross, wide steps. | السوق، ثاني يمين، صعودًا إلى المدرسة، أعبر، درج عريض.
+Local: You've got it. But it closes at four on Fridays. | تمامًا. لكنها تغلق في الرابعة أيام الجمعة.
+Nabil: And today is Friday, isn't it? | واليوم هو الجمعة، أليس كذلك؟
+Local: It is. I'd walk fast if I were you. | نعم. لو كنت مكانك لأسرعت.
+*am I anywhere near|هل أنا قريب من
+*walking in the wrong direction|تمشي في الاتجاه الخطأ
+*keep the fish on your left|اجعل السمك على يسارك
+*take the second street|خذ الشارع الثاني
+*Is it uphill?|هل الطريق صاعد؟
+*you can't miss the noise|لن تفوتك الضوضاء
+*Cross at the lights.|اعبر عند الإشارة.
+*right opposite|مقابله مباشرة
+>You are lost in a small town and need the train station; the tutor is a local who gives directions quickly.
+?What has Nabil been doing since lunch?|getting lost|buying fish|waiting for a friend|قال إنه يدور في دوائر منذ الغداء.
+?What mistake does he almost make?|turning left at the second street|passing the school|crossing at the wrong place|ظن أن الشارع على اليسار فصححت له أنه على اليمين.
+?What will tell him he has reached the school?|the sound of children|the smell of fish|a set of wide steps|قالت إن ضوضاء المدرسة لا تفوته في الثالثة.
+?Why should he hurry?|The library closes early today.|It is going to rain.|The market is closing.|تغلق المكتبة في الرابعة أيام الجمعة، واليوم جمعة.
++direction|اتجاه
++circles|دوائر
++market|سوق
++uphill|صعودًا
++noise|ضوضاء
++cross|يعبر
++opposite|مقابل
++wide|عريض
+@travel-06|Eating out|تناول الطعام في مطعم|تطلب طعامًا وتسأل عن المكونات، وتنبه إلى خطأ في الحساب بلطف.
+=Waiter:ym, Lubna:usf, Hugh:ukm
+Waiter: Good evening. Would you like to hear today's specials? | مساء الخير. هل تودان سماع أطباق اليوم؟
+Lubna: Yes, please. And could you read us the main dishes? My friend left his glasses at home. | نعم من فضلك. وهل تقرأ لنا الأطباق الرئيسية؟ نسي صديقي نظارته في البيت.
+Hugh: I left them in a taxi, actually. | بل تركتها في سيارة أجرة.
+Waiter: No problem. We have grilled fish, lamb with rice, and a vegetable pie. | لا مشكلة. لدينا سمك مشوي، ولحم ضأن مع الأرز، وفطيرة خضار.
+Lubna: What does the fish come with? | ماذا يُقدَّم مع السمك؟
+Waiter: Potatoes and a lemon sauce. The sauce has butter in it. | بطاطس وصلصة ليمون. في الصلصة زبدة.
+Lubna: Could I have the sauce on the side? | هل يمكن وضع الصلصة جانبًا؟
+Waiter: Certainly. And for you, sir? | بالتأكيد. وأنت يا سيدي؟
+Hugh: Is the lamb spicy? My stomach and I have an agreement. | هل لحم الضأن حار؟ بيني وبين معدتي اتفاق.
+Waiter: It's mild. I can ask the chef to leave out the pepper altogether. | هو معتدل. يمكنني أن أطلب من الطاهي الاستغناء عن الفلفل تمامًا.
+Hugh: Then the lamb, please, and tap water for both of us. | إذن لحم الضأن من فضلك، وماء من الصنبور لنا نحن الاثنين.
+Waiter: Was everything all right with your meal? | هل كان كل شيء على ما يرام في وجبتكما؟
+Lubna: It was delicious. But I think there's a mistake in the bill. We've been charged for three desserts. | كانت لذيذة. لكن أظن أن في الحساب خطأ. حُسبت علينا ثلاث حلويات.
+Waiter: And you only had two. I'm so sorry; I'll fix it right away. | وقد طلبتما اثنتين فقط. آسف جدًا، سأصلحه حالًا.
+Hugh: We only had two because I was being polite. | لم نطلب سوى اثنتين لأنني كنت مهذبًا.
+Lubna: Leave the third one on, then. He'll eat it. | أبقِ الثالثة إذن. سيأكلها.
+*Would you like to hear today's specials?|هل تودان سماع أطباق اليوم؟
+*could you read us the main dishes?|هل تقرأ لنا الأطباق الرئيسية؟
+*What does the fish come with?|ماذا يُقدَّم مع السمك؟
+*Could I have the sauce on the side?|هل يمكن وضع الصلصة جانبًا؟
+*Is the lamb spicy?|هل لحم الضأن حار؟
+*tap water|ماء من الصنبور
+*I think there's a mistake in the bill.|أظن أن في الحساب خطأ.
+*We've been charged for|حُسب علينا
+>You are in a restaurant, you cannot eat one ingredient, and the bill is wrong; the tutor is the waiter.
+?Why does Lubna ask the waiter to read the menu?|Hugh cannot read it.|The menu is in French.|She wants him to hurry.|هيو من دون نظارته.
+?What does she want done with the sauce?|served separately|left out completely|made without lemon|on the side تعني في طبق جانبي.
+?What is wrong with the bill?|It has one dessert too many.|It is for another table.|The water is not free.|حُسبت ثلاث حلويات وهما طلبا اثنتين.
+?How does the evening end?|Hugh gets a second dessert.|They refuse to pay.|The waiter gives them free water.|طلبت لبنى إبقاء الحلوى الثالثة لأن هيو سيأكلها.
++specials|أطباق اليوم
++grilled|مشوي
++lamb|لحم ضأن
++sauce|صلصة
++spicy|حار
++mild|معتدل الطعم
++chef|طاهٍ
++desserts|حلويات
+@travel-07|Shopping and paying|التسوق والدفع|تسأل عن المقاس والسعر والإرجاع، وتدفع بأمان وتعرف المبلغ قبل الدفع.
+=Seller:yf, Anwar:usm
+Seller: Hi there. Are you after anything in particular? | مرحبًا. هل تبحث عن شيء معين؟
+Anwar: A present for my wife. She likes wool, but nothing scratchy. | هدية لزوجتي. تحب الصوف، لكن ليس الخشن.
+Seller: Feel this scarf. It's from the islands in the north. | المس هذا الوشاح. إنه من الجزر الشمالية.
+Anwar: Oh, that's soft. What color is it? | آه، إنه ناعم. ما لونه؟
+Seller: Dark green, with a thin gold line at each end. | أخضر داكن، مع خط ذهبي رفيع عند كل طرف.
+Anwar: She'd wear that. How much is it? | ستلبسه. كم سعره؟
+Seller: Forty-five, but there's twenty percent off if you buy two. | خمسة وأربعون، لكن هناك خصم عشرون بالمئة إذا اشتريت اثنين.
+Anwar: I only have one wife. | ليس لي إلا زوجة واحدة.
+Seller: You might have a mother. | قد تكون لك أم.
+Anwar: You're good at this! All right, two. Can she exchange it if she doesn't like it? | أنتِ بارعة في هذا! حسنًا، اثنان. هل يمكنها استبداله إن لم يعجبها؟
+Seller: Within thirty days, with the receipt. Shall I wrap them? | خلال ثلاثين يومًا مع الإيصال. هل أغلفهما؟
+Anwar: Please. Before I tap my card, could you tell me the total? | من فضلك. قبل أن أمرر بطاقتي، هل تخبرينني بالمجموع؟
+Seller: Seventy-two exactly. I'll turn the machine so you can hear it beep. | اثنان وسبعون تمامًا. سأدير الجهاز كي تسمع صوته.
+Anwar: Ninety minus eighteen, seventy-two. Good. | تسعون ناقص ثمانية عشر، اثنان وسبعون. جيد.
+Seller: You did that faster than my machine! | حسبتها أسرع من جهازي!
+Anwar: I can't see the screen, so I always do the math. Which one's for my mother? | لا أرى الشاشة، لذا أحسبها دائمًا. أيهما لأمي؟
+*Are you after anything in particular?|هل تبحث عن شيء معين؟
+*Feel this scarf.|المس هذا الوشاح.
+*How much is it?|كم سعره؟
+*twenty percent off|خصم عشرون بالمئة
+*Can she exchange it|هل يمكنها استبداله
+*Shall I wrap them?|هل أغلفهما؟
+*could you tell me the total?|هل تخبرني بالمجموع؟
+*Within thirty days|خلال ثلاثين يومًا
+>You are buying a present and want to know the price, the color and the return rules before you pay; the tutor is the seller.
+?What kind of present does Anwar want?|something warm and soft|something made of gold|something cheap|زوجته تحب الصوف غير الخشن.
+?How does the seller persuade him to buy two?|She mentions his mother.|She lowers the price by half.|She says they are the last ones.|قالت مازحة إنه قد تكون له أم.
+?Why does he ask for the total first?|He wants to check it himself.|He has little cash.|He is in a hurry.|لا يرى الشاشة، لذلك يحسب المبلغ قبل الدفع.
+?What does his wife need to exchange the scarf?|the receipt|the wrapping paper|his card|الاستبدال خلال ثلاثين يومًا مع الإيصال.
++wool|صوف
++scratchy|خشن على الجلد
++scarf|وشاح
++thin|رفيع
++exchange|يستبدل
++receipt|إيصال
++wrap|يغلف
++total|المجموع
+@travel-08|Problems: lost luggage|مشكلة: ضياع الأمتعة|تبلغ عن حقيبة ضائعة، وتصفها بدقة، وتسأل عما يحق لك.
+=Clerk:ukm, Sahar:usf
+Sahar: Everyone from my flight has gone home, and the belt has stopped. My suitcase never came out. | غادر كل ركاب رحلتي وتوقف السير. حقيبتي لم تخرج.
+Clerk: I'm sorry to hear that. Do you still have the tag they gave you? | يؤسفني ذلك. هل ما زالت معك البطاقة التي أعطوك إياها؟
+Sahar: It's stuck to the back of my boarding pass. | ملصقة خلف بطاقة الصعود.
+Clerk: Lovely. Your bag was scanned in Madrid, but it didn't make the second plane. | رائع. مُسحت حقيبتك في مدريد لكنها لم تلحق بالطائرة الثانية.
+Sahar: It's having a holiday without me. | إنها في إجازة من دوني.
+Clerk: It looks that way. Can you describe it? | يبدو ذلك. هل تصفينها؟
+Sahar: Medium size, dark blue, four wheels, and one of them squeaks. | متوسطة الحجم، زرقاء داكنة، بأربع عجلات، وإحداها تصرّ.
+Clerk: Anything on the outside that would help us? | هل عليها من الخارج ما يساعدنا؟
+Sahar: A thick red ribbon on the handle, so I can find it by touch. | شريط أحمر سميك على المقبض لأجدها باللمس.
+Clerk: That's more useful than you know. Most people just say "black". | هذا أنفع مما تظنين. معظم الناس يقولون «سوداء» فقط.
+Sahar: I'm giving a talk at nine tomorrow, and my suit is in there. | سألقي كلمة في التاسعة غدًا، وبدلتي في الحقيبة.
+Clerk: You can buy what you need tonight. Keep the receipts, and the airline will pay you back up to a limit. | يمكنك شراء ما تحتاجين إليه الليلة. احتفظي بالإيصالات وستعوضك شركة الطيران حتى حد معين.
+Sahar: What is the limit? I don't want a surprise. | ما الحد؟ لا أريد مفاجآت.
+Clerk: It's written on this form, along with your case number. The next flight lands at six. | مكتوب في هذا النموذج مع رقم بلاغك. تصل الرحلة التالية في السادسة.
+Sahar: And will someone bring it to the hotel, or do I have to come back? | وهل سيحضرها أحد إلى الفندق أم عليّ أن أعود؟
+Clerk: A driver will bring it. He'll recognize it by the squeak. | سيحضرها سائق. سيعرفها من صريرها.
+*My suitcase never came out.|حقيبتي لم تخرج.
+*Do you still have the tag|هل ما زالت معك البطاقة
+*Can you describe it?|هل تصفها؟
+*Medium size, dark blue, four wheels|متوسطة الحجم، زرقاء داكنة، بأربع عجلات
+*find it by touch|أجدها باللمس
+*Keep the receipts|احتفظ بالإيصالات
+*pay you back|يعوضك
+*case number|رقم البلاغ
+>Your suitcase has not arrived and you have an important event tomorrow; the tutor works at the lost luggage desk.
+?Where is the suitcase now?|probably in Madrid|on the second plane|at the hotel|مُسحت في مدريد ولم تلحق بالطائرة الثانية.
+?Why is there a ribbon on the handle?|Sahar uses touch to find the bag.|The handle is broken.|The airline put it there.|قالت إنه يساعدها على إيجاد الحقيبة باللمس.
+?What should she do if she buys a suit tonight?|keep the proof of payment|bring it to the airport|ask the hotel to pay|تحتاج إلى الإيصالات حتى تعوضها الشركة.
+?How will she get her suitcase?|It will be delivered to her.|She must collect it at six.|A friend will bring it.|سيحضرها سائق إلى الفندق.
++belt|سير الأمتعة
++suitcase|حقيبة سفر
++tag|بطاقة الحقيبة
++squeaks|يُصدر صريرًا
++ribbon|شريط
++handle|مقبض
++airline|شركة طيران
++recognize|يتعرف على
+@travel-09|Asking for assistance as a blind traveler|طلب المساعدة كمسافر كفيف|تطلب مرافقًا في المطار وتوضح له الطريقة التي تناسبك، وترفض ما لا تحتاج إليه.
+=Majed:usm, Helper:ukf
+Helper: Mr. Majed? I'm Trish, from assistance. I've brought you a wheelchair. | السيد ماجد؟ أنا تريش من خدمة المساعدة. أحضرت لك كرسيًا متحركًا.
+Majed: Hello, Trish. That's thoughtful, but it's my eyes that don't work. My legs are in excellent condition. | مرحبًا يا تريش. هذا لطف منك، لكن عينيّ هما اللتان لا تعملان. أما ساقاي ففي حالة ممتازة.
+Helper: Oh, I do apologize. They only told me "needs assistance". | أعتذر جدًا. لم يقولوا لي سوى «يحتاج إلى مساعدة».
+Majed: It happens on every trip. If you don't mind, I'd rather hold your elbow and walk half a step behind. | يحدث ذلك في كل رحلة. إن لم تمانعي، أفضّل أن أمسك بمرفقك وأمشي خلفك بنصف خطوة.
+Helper: Like this? Should I warn you about everything? | هكذا؟ هل أنبهك إلى كل شيء؟
+Majed: Just steps, narrow doors and moving walkways. I'll feel the turns through your arm. | الدرجات والأبواب الضيقة والممرات المتحركة فقط. سأحس بالانعطافات من ذراعك.
+Helper: Security is ahead. They'll probably want your cane to go through the machine. | التفتيش أمامنا. سيطلبون غالبًا تمرير عصاك في الجهاز.
+Majed: That's fine, as long as somebody hands it back to me and not to my neighbor. | لا بأس، بشرط أن يعيدها أحدهم إليّ أنا لا إلى من بجانبي.
+Helper: I'll stand on the other side and pass it to you myself. | سأقف في الجهة الأخرى وأناولك إياها بنفسي.
+Majed: Thank you. One more thing: if people talk to you instead of me, would you let me answer? | شكرًا. أمر آخر: إن تحدث الناس إليك بدلًا مني، فهل تتركين لي الجواب؟
+Helper: Do they really do that? | هل يفعلون ذلك حقًا؟
+Majed: "Does he want a window seat?" I've been standing right there. | «هل يريد مقعدًا بجانب النافذة؟» وأنا واقف هناك.
+Helper: Point taken. We've got forty minutes. Shall I leave you at the gate, or would you like a coffee first? | فهمت. أمامنا أربعون دقيقة. هل أتركك عند البوابة أم تود قهوة أولًا؟
+Majed: Coffee, if you'll join me. Then show me the nearest toilet and the gate desk, and I'll be fine on my own. | قهوة، إن شاركتني. ثم دليني على أقرب دورة مياه ومكتب البوابة، وسأتدبر أمري وحدي.
+Helper: And when it's time to board? | وعندما يحين وقت الصعود؟
+Majed: Ask them to call me early, and to tell the crew in Jeddah: an arm, please, and no wheelchair. | اطلبي منهم أن ينادوني مبكرًا، وأن يخبروا الطاقم في جدة: ذراع من فضلك، لا كرسي متحرك.
+*I'd rather hold your elbow|أفضّل أن أمسك بمرفقك
+*walk half a step behind|أمشي خلفك بنصف خطوة
+*Should I warn you about everything?|هل أنبهك إلى كل شيء؟
+*as long as somebody hands it back to me|بشرط أن يعيدها أحدهم إليّ
+*would you let me answer?|هل تترك لي الجواب؟
+*Point taken.|فهمت قصدك.
+*I'll be fine on my own|سأتدبر أمري وحدي
+*when it's time to board|عندما يحين وقت الصعود
+>You are a blind traveler at an airport and the helper has brought a wheelchair you do not need; the tutor is the helper.
+?Why did Trish bring a wheelchair?|She had not been told what he needed.|Majed had asked for one.|The gate was very far.|لم يُذكر لها إلا أنه يحتاج إلى مساعدة.
+?Which of these does Majed not need to be told about?|turns|steps|narrow doors|قال إنه يحس بالانعطافات من ذراعها.
+?What annoys him when he travels with a helper?|People speak to the helper about him.|Helpers walk too slowly.|Nobody offers him a window seat.|يسأل الناس المرافق عنه وهو واقف أمامهم.
+?What does he ask Trish to do before she leaves?|show him two important places|carry his bag to the plane|call his family in Jeddah|طلب أن تدله على دورة المياه ومكتب البوابة.
++wheelchair|كرسي متحرك
++assistance|مساعدة
++elbow|مرفق
++warn|ينبّه
++narrow|ضيق
++cane|عصا
++crew|طاقم
++board|يصعد إلى الطائرة
+@travel-10|Sightseeing and small talk|جولة سياحية وحديث عابر|تشارك في جولة سياحية وتتحدث مع الغرباء بخفة، وتسأل أسئلة تتجاوز الطقس.
+=Guide:ukm, Dalia:yf, Bruce:usm
+Guide: Before we go in, put your palm on this wall. It's six hundred years old and still a little warm from the morning. | قبل أن ندخل ضعوا راحة أيديكم على هذا الجدار. عمره ستمئة سنة وما زال دافئًا قليلًا من شمس الصباح.
+Bruce: Back home, a building is old if it had a telephone in it once. | في بلدي يُعد المبنى قديمًا إن كان فيه هاتف يومًا ما.
+Dalia: Where's home, if you don't mind my asking? | وأين بلدك، إن لم يكن لديك مانع من السؤال؟
+Bruce: A town in Texas you won't have heard of. And you? | بلدة في تكساس لن تكوني قد سمعت بها. وأنتِ؟
+Dalia: Aleppo, originally, so I'm hard to impress with old walls. | من حلب في الأصل، لذا يصعب إبهاري بالجدران القديمة.
+Bruce: I bet you are! What do you make of this one? | لا شك في ذلك! وما رأيك في هذا الجدار؟
+Dalia: Honestly? The stones are lovely, but nobody's told us who cut them. That's what I'd like to know. | بصراحة؟ الحجارة جميلة، لكن لم يخبرنا أحد من نحتها. هذا ما أود معرفته.
+Guide: You've asked the one question that isn't in my script. Come over here and run a finger along this edge. | سألتِ السؤال الوحيد غير الموجود في نصّي. تعالي إلى هنا ومرري إصبعك على هذه الحافة.
+Dalia: There's something cut into it. A letter? | هناك شيء محفور فيها. حرف؟
+Guide: A mason's mark. Each man signed his stones so that he would be paid for them. | علامة بنّاء. كان كل رجل يوقّع حجارته ليُدفع له أجرها.
+Bruce: So it's not art, it's an invoice. | إذن هي ليست فنًا، بل فاتورة.
+Guide: That may be the best description I've heard in twenty years of doing this. | ربما كان هذا أفضل وصف سمعته خلال عشرين سنة في هذا العمل.
+Dalia: Do we know anything else about him? | هل نعرف عنه شيئًا آخر؟
+Guide: Only that he made the same mark on the bridge, so he must have stayed for years. | لا نعرف إلا أنه وضع العلامة نفسها على الجسر، فلا بد أنه بقي سنوات.
+Bruce: Listen, there's a café by that bridge. My wife's feet have resigned. Would you care to join us? | اسمعي، هناك مقهى قرب ذلك الجسر. قدما زوجتي استقالتا. هل تودين الانضمام إلينا؟
+Dalia: I'd be glad to, on one condition: we find his mark before the cake. | يسعدني ذلك بشرط واحد: أن نجد علامته قبل الكعك.
+*if you don't mind my asking|إن لم يكن لديك مانع من السؤال
+*What do you make of this one?|ما رأيك في هذا؟
+*That's what I'd like to know.|هذا ما أود معرفته.
+*run a finger along this edge|مرر إصبعك على هذه الحافة
+*Do we know anything else about him?|هل نعرف عنه شيئًا آخر؟
+*he must have stayed for years|لا بد أنه بقي سنوات
+*Would you care to join us?|هل تود الانضمام إلينا؟
+*on one condition|بشرط واحد
+>You are on a walking tour and start talking to a stranger from another country; the tutor is the stranger.
+?Why isn't Dalia easily amazed by old walls?|She comes from a very old city.|She has read about this one.|She prefers modern buildings.|قالت إنها من حلب، وهي مدينة قديمة.
+?What was the purpose of the mark on the stone?|to make sure a worker was paid|to decorate the building|to show the date|كان البنّاء يوقّع حجارته ليأخذ أجرها.
+?What does Bruce mean by calling it an invoice?|It was about money, not beauty.|It was written on paper.|It was too expensive.|يمزح لأن العلامة كانت لحساب الأجر لا للفن.
+?What suggests that the mason stayed a long time?|His mark is also on the bridge.|The guide has found his name in a book.|The wall took twenty years.|وجود العلامة نفسها على الجسر يدل على سنوات من العمل.
++palm|راحة اليد
++originally|في الأصل
++impress|يبهر
++script|نص مكتوب
++edge|حافة
++mason's mark|علامة بنّاء الحجر
++invoice|فاتورة
++resigned|استقال

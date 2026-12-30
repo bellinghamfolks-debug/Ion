@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Greeting a patient",
+  "titleAr": "استقبال المريض",
+  "lines": [
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "Good morning. Mr. Webb?",
+    "ar": "صباح الخير. السيد ويب؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Yes, that's me. Am I late?",
+    "ar": "نعم، أنا هو. هل تأخرت؟"
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "No, you're right on time. I'm Amal, your nurse today.",
+    "ar": "لا، أنت في موعدك تمامًا. أنا أمل، ممرضتك اليوم."
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Hello, Amal. I couldn't find the door.",
+    "ar": "مرحبًا يا أمل. لم أجد الباب."
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "Everyone says that. Would you like to take my arm?",
+    "ar": "الجميع يقول ذلك. هل تود أن تمسك بذراعي؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Yes, please. My eyes are not good.",
+    "ar": "نعم من فضلك. نظري ضعيف."
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "There are three steps down, then a chair on your left.",
+    "ar": "هناك ثلاث درجات إلى الأسفل، ثم كرسي على يسارك."
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Got it. That's a comfortable chair.",
+    "ar": "وصلت. هذا كرسي مريح."
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "Before we start, what is your full name and date of birth?",
+    "ar": "قبل أن نبدأ، ما اسمك الكامل وتاريخ ميلادك؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Arthur Webb, the second of June, 1948.",
+    "ar": "آرثر ويب، الثاني من يونيو 1948."
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "Thank you. What would you like me to call you?",
+    "ar": "شكرًا. بمَ تحب أن أناديك؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Arthur is fine. Mr. Webb was my father.",
+    "ar": "آرثر يكفي. السيد ويب كان أبي."
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "All right, Arthur. The doctor will see you in ten minutes.",
+    "ar": "حسنًا يا آرثر. سيراك الطبيب بعد عشر دقائق."
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Can my daughter come in with me?",
+    "ar": "هل يمكن لابنتي أن تدخل معي؟"
+   },
+   {
+    "speaker": "Nurse Amal",
+    "voice": "us-female",
+    "text": "Of course. I'll go and get her now.",
+    "ar": "بالطبع. سأذهب لأحضرها الآن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Mr. Webb take the nurse's arm?",
+    "choices": [
+     "He cannot see well.",
+     "He has hurt his foot.",
+     "He feels cold."
+    ],
+    "answer": "He cannot see well.",
+    "why": "قال My eyes are not good فأمسك بذراعها."
+   },
+   {
+    "q": "What does Amal check before they start?",
+    "choices": [
+     "his name and birthday",
+     "his bag and coat",
+     "his daughter's number"
+    ],
+    "answer": "his name and birthday",
+    "why": "سألته عن اسمه الكامل وتاريخ ميلاده للتأكد من هويته."
+   },
+   {
+    "q": "What does he want to be called?",
+    "choices": [
+     "Arthur",
+     "Mr. Webb",
+     "Father"
+    ],
+    "answer": "Arthur",
+    "why": "قال إن السيد ويب كان أباه، ويكفي أن تناديه آرثر."
+   },
+   {
+    "q": "What will the nurse do next?",
+    "choices": [
+     "bring his daughter in",
+     "call the doctor at home",
+     "move the chair"
+    ],
+    "answer": "bring his daughter in",
+    "why": "قالت I'll go and get her now تقصد ابنته."
+   }
+  ],
+  "words": [
+   {
+    "en": "nurse",
+    "ar": "ممرضة"
+   },
+   {
+    "en": "late",
+    "ar": "متأخر"
+   },
+   {
+    "en": "steps",
+    "ar": "درجات"
+   },
+   {
+    "en": "comfortable",
+    "ar": "مريح"
+   },
+   {
+    "en": "full name",
+    "ar": "الاسم الكامل"
+   },
+   {
+    "en": "date of birth",
+    "ar": "تاريخ الميلاد"
+   },
+   {
+    "en": "doctor",
+    "ar": "طبيب"
+   },
+   {
+    "en": "daughter",
+    "ar": "ابنة"
+   }
+  ],
+  "goalAr": "ترحب بمريض، وتتأكد من هويته، وتوضح له ما سيحدث.",
+  "phrases": [
+   {
+    "en": "you're right on time",
+    "ar": "أنت في موعدك تمامًا"
+   },
+   {
+    "en": "your nurse today",
+    "ar": "ممرضتك اليوم"
+   },
+   {
+    "en": "Would you like to take my arm?",
+    "ar": "هل تود أن تمسك بذراعي؟"
+   },
+   {
+    "en": "Before we start",
+    "ar": "قبل أن نبدأ"
+   },
+   {
+    "en": "what is your full name and date of birth?",
+    "ar": "ما اسمك الكامل وتاريخ ميلادك؟"
+   },
+   {
+    "en": "What would you like me to call you?",
+    "ar": "بمَ تحب أن أناديك؟"
+   },
+   {
+    "en": "The doctor will see you in ten minutes.",
+    "ar": "سيراك الطبيب بعد عشر دقائق."
+   },
+   {
+    "en": "Can my daughter come in with me?",
+    "ar": "هل يمكن لابنتي أن تدخل معي؟"
+   }
+  ],
+  "roleplay": "You are a nurse meeting an elderly patient for the first time; the tutor is the patient, who is a little lost."
+ },
+ "log": []
+}

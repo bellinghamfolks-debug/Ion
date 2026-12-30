@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Take, Turn and Put",
+  "titleAr": "أفعال مركبة مع take وturn وput",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "turn on",
+    "ar": "يشغّل",
+    "level": "A2",
+    "ex": "Turn on the radio; the match is starting.",
+    "exAr": "شغّل الراديو، المباراة على وشك أن تبدأ.",
+    "noteAr": "نقول turn it on، لا turn on it."
+   },
+   {
+    "en": "turn off",
+    "ar": "يطفئ",
+    "level": "A2",
+    "ex": "Did you turn off the oven?",
+    "exAr": "هل أطفأت الفرن؟",
+    "noteAr": "لا نقول close the light كما في العربية، بل turn off the light."
+   },
+   {
+    "en": "turn down",
+    "ar": "يخفض الصوت، يرفض",
+    "level": "B1",
+    "ex": "She turned down the job because of the long hours.",
+    "exAr": "رفضت الوظيفة بسبب ساعات العمل الطويلة.",
+    "noteAr": "المعنى الأول للصوت والحرارة، والثاني للعروض والدعوات."
+   },
+   {
+    "en": "turn up",
+    "ar": "يرفع الصوت، يحضر",
+    "level": "B1",
+    "ex": "Only four people turned up for the class.",
+    "exAr": "لم يحضر الدرس سوى أربعة أشخاص.",
+    "noteAr": "بمعنى يحضر لا تأخذ مفعولًا."
+   },
+   {
+    "en": "take off",
+    "ar": "يخلع، تقلع",
+    "level": "A2",
+    "ex": "Please take off your shoes at the door.",
+    "exAr": "اخلع حذاءك عند الباب من فضلك.",
+    "noteAr": "الملابس تنفصل عن الفعل: take them off. والطائرة take off بلا مفعول."
+   },
+   {
+    "en": "put on",
+    "ar": "يلبس",
+    "level": "A2",
+    "ex": "Put on a jacket before you go outside.",
+    "exAr": "البس سترة قبل أن تخرج.",
+    "noteAr": "تصف لحظة اللبس، أما wear فتصف ما ترتديه الآن."
+   },
+   {
+    "en": "put away",
+    "ar": "يعيد الشيء إلى مكانه",
+    "level": "A2",
+    "ex": "He never puts away his tools.",
+    "exAr": "لا يعيد أدواته إلى مكانها أبدًا.",
+    "noteAr": "تختلف عن put down التي تعني يضع الشيء من يده."
+   },
+   {
+    "en": "put off",
+    "ar": "يؤجل",
+    "level": "B1",
+    "ex": "Don't put off your visit to the dentist.",
+    "exAr": "لا تؤجل زيارتك لطبيب الأسنان.",
+    "noteAr": "يأتي بعدها اسم أو فعل مع ing: put off studying."
+   },
+   {
+    "en": "put up with",
+    "ar": "يتحمل (مزعجًا)",
+    "level": "B2",
+    "ex": "How do you put up with that noise?",
+    "exAr": "كيف تتحمل تلك الضوضاء؟",
+    "noteAr": "لا تنفصل كلماتها الثلاث."
+   },
+   {
+    "en": "put together",
+    "ar": "يركّب، يجمع",
+    "level": "B1",
+    "ex": "It took us all day to put together the bed.",
+    "exAr": "استغرق منا تركيب السرير اليوم كله.",
+    "noteAr": "تُستعمل للأثاث وللأفكار والخطط أيضًا."
+   },
+   {
+    "en": "take out",
+    "ar": "يُخرج، يقترض",
+    "level": "B1",
+    "ex": "They took out a loan to open the bakery.",
+    "exAr": "أخذا قرضًا ليفتتحا المخبز.",
+    "noteAr": "القرض والتأمين نقول معهما take out."
+   },
+   {
+    "en": "take over",
+    "ar": "يتولى المسؤولية",
+    "level": "B2",
+    "ex": "My sister will take over the shop next year.",
+    "exAr": "ستتولى أختي إدارة المتجر العام القادم.",
+    "noteAr": "تأتي منها كلمة takeover أي استحواذ."
+   },
+   {
+    "en": "take up",
+    "ar": "يبدأ هواية، يشغل حيزًا",
+    "level": "B1",
+    "ex": "At sixty, my father took up swimming.",
+    "exAr": "بدأ أبي يمارس السباحة في الستين.",
+    "noteAr": "للهوايات الجديدة لا للعادات القديمة."
+   },
+   {
+    "en": "take after",
+    "ar": "يشبه (أحد والديه)",
+    "level": "B2",
+    "ex": "She takes after her grandmother in everything.",
+    "exAr": "تشبه جدتها في كل شيء.",
+    "noteAr": "للأقارب الأكبر سنًا فقط، ولا تنفصل."
+   },
+   {
+    "en": "take back",
+    "ar": "يرجع بضاعة، يسحب كلامه",
+    "level": "B1",
+    "ex": "I take back what I said about your cooking.",
+    "exAr": "أسحب ما قلته عن طبخك.",
+    "noteAr": "تنفصل مع الضمير: take it back."
+   },
+   {
+    "en": "turn into",
+    "ar": "يتحول إلى",
+    "level": "B1",
+    "ex": "Our short walk turned into a three-hour trip.",
+    "exAr": "تحولت نزهتنا القصيرة إلى رحلة من ثلاث ساعات.",
+    "noteAr": "لا تنفصل، ويأتي بعدها اسم."
+   },
+   {
+    "en": "turn around",
+    "ar": "يستدير",
+    "level": "A2",
+    "ex": "Turn around and walk ten steps.",
+    "exAr": "استدر وامشِ عشر خطوات.",
+    "noteAr": "مفيدة جدًا في وصف الاتجاهات."
+   },
+   {
+    "en": "turn in",
+    "ar": "يسلّم (عملًا)",
+    "level": "B1",
+    "ex": "I turned in my homework an hour late.",
+    "exAr": "سلّمت واجبي متأخرًا ساعة.",
+    "noteAr": "أمريكية؛ البريطانيون يقولون hand in."
+   },
+   {
+    "en": "put out",
+    "ar": "يطفئ (نارًا)",
+    "level": "B1",
+    "ex": "They put out the fire in ten minutes.",
+    "exAr": "أطفؤوا الحريق في عشر دقائق.",
+    "noteAr": "للنار والسيجارة، لا للمصباح."
+   },
+   {
+    "en": "take in",
+    "ar": "يستوعب",
+    "level": "B2",
+    "ex": "There was too much information to take in.",
+    "exAr": "كانت المعلومات أكثر من أن أستوعبها.",
+    "noteAr": "تكثر مع كلمات مثل news وinformation."
+   }
+  ]
+ },
+ "log": []
+}

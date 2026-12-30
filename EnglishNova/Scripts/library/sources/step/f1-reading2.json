@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Street That Lost Its Cars",
+  "passage": "For thirty years, Harbor Street was the fastest way through the middle of a small coastal town. Twelve thousand vehicles used it every day. Shopkeepers believed that these drivers were their customers, so when the council suggested closing the street to traffic, most of them were against the plan.\nThe council decided to try the idea for six months instead of arguing about it. Workers placed large plant boxes at both ends of the street and put benches where cars used to park. Buses were moved to the next road, and spaces for drivers with disabilities were kept close to each entrance.\nDuring the first month, sales fell, and several owners asked the council to stop the experiment. Then the numbers slowly changed. A survey showed that most shoppers had always come on foot or by bus; the drivers had mainly been passing through. Now that people could hear each other speak, they stayed longer. By the fourth month, two empty shops had found new owners.\nNot everyone was satisfied. People living on the next road complained about extra buses, and delivery drivers had to finish their work before ten in the morning. The council agreed to use quieter buses on that road.\nWhen the six months ended, the shopkeepers voted. Of forty-one owners, thirty-three wanted the street to stay closed to cars. One of them admitted that he had led the protest against the plan. \"I counted cars,\" he said. \"I should have counted customers.\"",
+  "quiz": [
+   {
+    "q": "What is the passage mainly about?",
+    "choices": [
+     "a trial that changed people's opinion",
+     "the history of a coastal town",
+     "the best way to design a bus route",
+     "a protest that stopped a project"
+    ],
+    "answer": "a trial that changed people's opinion",
+    "why": "يحكي النص عن تجربة غيّرت رأي أصحاب المتاجر."
+   },
+   {
+    "q": "Why were most shopkeepers against the plan at first?",
+    "choices": [
+     "They thought drivers bought from them.",
+     "They wanted more buses in the street.",
+     "They did not like the plants.",
+     "They had not been asked."
+    ],
+    "answer": "They thought drivers bought from them.",
+    "why": "كانوا يعتقدون أن السائقين زبائنهم."
+   },
+   {
+    "q": "What did the council do instead of arguing?",
+    "choices": [
+     "It tested the plan for a limited time.",
+     "It paid the shopkeepers to close for a while.",
+     "It built a new road.",
+     "It asked the drivers to vote."
+    ],
+    "answer": "It tested the plan for a limited time.",
+    "why": "جرّب المجلس الفكرة ستة أشهر."
+   },
+   {
+    "q": "Who could still park near the street?",
+    "choices": [
+     "drivers with disabilities",
+     "shop owners",
+     "delivery drivers",
+     "bus drivers"
+    ],
+    "answer": "drivers with disabilities",
+    "why": "أُبقيت أماكن لذوي الإعاقة قرب كل مدخل."
+   },
+   {
+    "q": "What did the survey show?",
+    "choices": [
+     "Most customers had not come by car.",
+     "Most customers wanted lower prices.",
+     "Drivers had spent the most money in the shops.",
+     "Shoppers preferred the next road."
+    ],
+    "answer": "Most customers had not come by car.",
+    "why": "معظم المتسوقين كانوا يأتون مشيًا أو بالحافلة."
+   },
+   {
+    "q": "What reason is suggested for people staying longer?",
+    "choices": [
+     "The street had become quieter.",
+     "The shops stayed open later.",
+     "The weather had improved.",
+     "The benches were free."
+    ],
+    "answer": "The street had become quieter.",
+    "why": "قيل إن الناس صاروا يسمع بعضهم بعضًا."
+   },
+   {
+    "q": "The phrase \"passing through\" is closest in meaning to",
+    "choices": [
+     "traveling without stopping",
+     "walking slowly",
+     "looking for a space",
+     "visiting friends"
+    ],
+    "answer": "traveling without stopping",
+    "why": "أي يعبرون الشارع دون توقف."
+   },
+   {
+    "q": "What change was made for people on the next road?",
+    "choices": [
+     "Quieter buses were used.",
+     "Fewer shops were opened.",
+     "The road was closed at night.",
+     "Deliveries were stopped."
+    ],
+    "answer": "Quieter buses were used.",
+    "why": "وافق المجلس على استعمال حافلات أهدأ."
+   },
+   {
+    "q": "What can be inferred from the final vote?",
+    "choices": [
+     "Some owners were still unhappy.",
+     "Every owner had changed his mind.",
+     "The council ignored the result.",
+     "The street was opened again."
+    ],
+    "answer": "Some owners were still unhappy.",
+    "why": "صوّت ثلاثة وثلاثون من واحد وأربعين، فبقي ثمانية معارضين."
+   },
+   {
+    "q": "What did the last speaker mean?",
+    "choices": [
+     "He had measured the wrong thing.",
+     "He had made a mistake in his sales.",
+     "He had lost many of his best customers.",
+     "He had wanted more cars."
+    ],
+    "answer": "He had measured the wrong thing.",
+    "why": "عدّ السيارات وظنها زبائن، وكان عليه أن يعد الزبائن."
+   }
+  ]
+ },
+ "log": []
+}

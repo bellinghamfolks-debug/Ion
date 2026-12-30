@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Reading documentation",
+  "titleAr": "قراءة دليل الاستخدام",
+  "lines": [
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "Kate, I'm reading the guide, and I'm stuck on step two.",
+    "ar": "كيت، أقرأ الدليل وقد توقفت عند الخطوة الثانية."
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Read it to me.",
+    "ar": "اقرأها لي."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "\"Before you install the program, close all other windows.\" Must I close the real windows?",
+    "ar": "«قبل أن تثبّت البرنامج، أغلق كل النوافذ الأخرى». هل عليّ إغلاق النوافذ الحقيقية؟"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "No! Windows on the screen. Your room can stay open.",
+    "ar": "لا! النوافذ التي على الشاشة. يمكن لغرفتك أن تبقى مفتوحة."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "Good, because it's hot. Next: \"Select a folder.\"",
+    "ar": "جيد، لأن الجو حار. التالي: «اختر مجلدًا»."
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Select means choose. Where do you keep your programs?",
+    "ar": "اختر، أي حدد واحدًا. أين تحفظ برامجك؟"
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "In a folder called Work.",
+    "ar": "في مجلد اسمه عمل."
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Then choose that one.",
+    "ar": "اختر ذلك المجلد إذن."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "Now it says \"optional\". What does that mean?",
+    "ar": "يقول الآن «اختياري». ماذا يعني ذلك؟"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "You can do it, but you don't have to.",
+    "ar": "يمكنك أن تفعله، لكنك لست مضطرًا."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "I'll skip it, then. And \"required\"?",
+    "ar": "سأتخطاه إذن. و«إلزامي»؟"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "That's the opposite. You must do it, or it won't work.",
+    "ar": "هذا عكسه. يجب أن تفعله وإلا فلن يعمل."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "Required: enter your email. Done. It's starting!",
+    "ar": "إلزامي: أدخل بريدك. تم. إنه يبدأ!"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "You see? The guide is long, but the words repeat.",
+    "ar": "أرأيت؟ الدليل طويل، لكن كلماته تتكرر."
+   },
+   {
+    "speaker": "Ibrahim",
+    "voice": "us-male",
+    "text": "I'm going to write them in a list. Page one: windows.",
+    "ar": "سأكتبها في قائمة. الصفحة الأولى: نوافذ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which windows must Ibrahim close?",
+    "choices": [
+     "the ones on his screen",
+     "the ones in his room",
+     "the ones in the office"
+    ],
+    "answer": "the ones on his screen",
+    "why": "المقصود نوافذ البرامج على الشاشة."
+   },
+   {
+    "q": "Which word in the guide tells you that you may skip a step?",
+    "choices": [
+     "optional",
+     "required",
+     "select"
+    ],
+    "answer": "optional",
+    "why": "قالت كيت إن optional تعني أنه يمكنك فعله ولست مضطرًا."
+   },
+   {
+    "q": "What was required?",
+    "choices": [
+     "an email address",
+     "a new folder",
+     "a phone number"
+    ],
+    "answer": "an email address",
+    "why": "قرأ إبراهيم Required: enter your email."
+   },
+   {
+    "q": "What does Kate say about long guides?",
+    "choices": [
+     "They use the same words again and again.",
+     "They are written for experts and nobody else.",
+     "They are better in print."
+    ],
+    "answer": "They use the same words again and again.",
+    "why": "قالت إن الدليل طويل لكن كلماته تتكرر."
+   }
+  ],
+  "words": [
+   {
+    "en": "guide",
+    "ar": "دليل"
+   },
+   {
+    "en": "install",
+    "ar": "يثبّت برنامجًا"
+   },
+   {
+    "en": "windows",
+    "ar": "نوافذ"
+   },
+   {
+    "en": "folder",
+    "ar": "مجلد"
+   },
+   {
+    "en": "select",
+    "ar": "يختار"
+   },
+   {
+    "en": "optional",
+    "ar": "اختياري"
+   },
+   {
+    "en": "required",
+    "ar": "إلزامي"
+   },
+   {
+    "en": "opposite",
+    "ar": "عكس"
+   }
+  ],
+  "goalAr": "تفهم تعليمات برنامج مكتوبة، وتسأل عن الكلمات التي توقفك.",
+  "phrases": [
+   {
+    "en": "I'm stuck on step two",
+    "ar": "توقفت عند الخطوة الثانية"
+   },
+   {
+    "en": "Before you install the program",
+    "ar": "قبل أن تثبّت البرنامج"
+   },
+   {
+    "en": "Select a folder.",
+    "ar": "اختر مجلدًا."
+   },
+   {
+    "en": "What does that mean?",
+    "ar": "ماذا يعني ذلك؟"
+   },
+   {
+    "en": "you don't have to",
+    "ar": "لست مضطرًا"
+   },
+   {
+    "en": "I'll skip it",
+    "ar": "سأتخطاه"
+   },
+   {
+    "en": "it won't work",
+    "ar": "لن يعمل"
+   },
+   {
+    "en": "enter your email",
+    "ar": "أدخل بريدك الإلكتروني"
+   }
+  ],
+  "roleplay": "You are installing a program and some words in the guide are new to you; the tutor is a colleague who explains them."
+ },
+ "log": []
+}

@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Not until he read the letter ____ what had happened.",
+    "choices": [
+     "did he understand",
+     "he understood",
+     "he did understand",
+     "understood he"
+    ],
+    "answer": "did he understand",
+    "why": "حين تبدأ الجملة بـ Not until ينقلب ترتيب الفعل المساعد والفاعل."
+   },
+   {
+    "q": "If I had known about the strike, I ____ earlier.",
+    "choices": [
+     "would have left",
+     "would leave",
+     "had left",
+     "will leave"
+    ],
+    "answer": "would have left",
+    "why": "شرط مستحيل في الماضي، فجوابه would have مع التصريف الثالث."
+   },
+   {
+    "q": "The report, ____ was published last week, has caused a debate.",
+    "choices": [
+     "which",
+     "that",
+     "what",
+     "who"
+    ],
+    "answer": "which",
+    "why": "الجملة المعترضة بين فاصلتين تأخذ which لا that."
+   },
+   {
+    "q": "The committee suggested ____ the meeting until May.",
+    "choices": [
+     "postponing",
+     "to postpone",
+     "postpone",
+     "postponed"
+    ],
+    "answer": "postponing",
+    "why": "الفعل suggest يتبعه فعل مع ing أو جملة كاملة، لا to مع الفعل."
+   },
+   {
+    "q": "____ the high price, the tickets sold out in an hour.",
+    "choices": [
+     "Despite",
+     "Although",
+     "However",
+     "Even"
+    ],
+    "answer": "Despite",
+    "why": "بعدها اسم لا جملة، فالصحيح Despite."
+   },
+   {
+    "q": "He denied ____ the window.",
+    "choices": [
+     "breaking",
+     "to break",
+     "break",
+     "to have break"
+    ],
+    "answer": "breaking",
+    "why": "الفعل deny يتبعه فعل مع ing."
+   },
+   {
+    "q": "The number of visitors ____ risen since the bridge opened.",
+    "choices": [
+     "has",
+     "have",
+     "are",
+     "were"
+    ],
+    "answer": "has",
+    "why": "الفاعل هو The number وهو مفرد."
+   },
+   {
+    "q": "She speaks English ____ than her sister does.",
+    "choices": [
+     "more fluently",
+     "more fluent",
+     "fluently",
+     "most fluently"
+    ],
+    "answer": "more fluently",
+    "why": "نحتاج إلى ظرف يصف الفعل وبصيغة المقارنة."
+   },
+   {
+    "q": "By next June, they ____ in this house for twenty years.",
+    "choices": [
+     "will have lived",
+     "will live",
+     "have lived",
+     "are living"
+    ],
+    "answer": "will have lived",
+    "why": "مدة تكتمل في وقت محدد من المستقبل، فنستعمل المستقبل التام."
+   },
+   {
+    "q": "I had my watch ____ at the shop near the bank.",
+    "choices": [
+     "repaired",
+     "repair",
+     "repairing",
+     "to repair"
+    ],
+    "answer": "repaired",
+    "why": "التركيب have something done يأخذ التصريف الثالث."
+   },
+   {
+    "q": "The hotel was so noisy ____ we could not sleep.",
+    "choices": [
+     "that",
+     "than",
+     "as",
+     "which"
+    ],
+    "answer": "that",
+    "why": "التركيب so مع صفة ثم that يدل على النتيجة."
+   },
+   {
+    "q": "He must ____ the message, because he replied to it.",
+    "choices": [
+     "have seen",
+     "see",
+     "saw",
+     "had seen"
+    ],
+    "answer": "have seen",
+    "why": "استنتاج عن الماضي: must have مع التصريف الثالث."
+   },
+   {
+    "q": "The more you practice, ____ you become.",
+    "choices": [
+     "the more confident",
+     "more confident",
+     "the most confident",
+     "confident more"
+    ],
+    "answer": "the more confident",
+    "why": "التركيب the more ... the more يدل على التناسب."
+   },
+   {
+    "q": "We are not used to ____ so early.",
+    "choices": [
+     "getting up",
+     "get up",
+     "got up",
+     "have got up"
+    ],
+    "answer": "getting up",
+    "why": "في be used to تكون to حرف جر بعدها فعل مع ing."
+   },
+   {
+    "q": "Hardly ____ sat down when the phone rang.",
+    "choices": [
+     "had she",
+     "she had",
+     "has she",
+     "she has"
+    ],
+    "answer": "had she",
+    "why": "بعد Hardly في أول الجملة ينقلب الترتيب مع الماضي التام."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Asking for directions",
+  "titleAr": "السؤال عن الطريق",
+  "lines": [
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "Excuse me, am I anywhere near the old library?",
+    "ar": "عفوًا، هل أنا قريب من المكتبة القديمة؟"
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "You're about ten minutes away, but you're walking in the wrong direction.",
+    "ar": "تبعد عنك عشر دقائق تقريبًا، لكنك تمشي في الاتجاه الخطأ."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "Again? I've been walking in circles since lunch.",
+    "ar": "مرة أخرى؟ أدور في دوائر منذ الغداء."
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "This town does that to people. Do you know the market?",
+    "ar": "هذه المدينة تفعل ذلك بالناس. هل تعرف السوق؟"
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "The one that smells of fish? I've passed it three times.",
+    "ar": "الذي تفوح منه رائحة السمك؟ مررت به ثلاث مرات."
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "Good. Go back there, keep the fish on your left, and take the second street.",
+    "ar": "جيد. ارجع إليه، واجعل السمك على يسارك، وخذ الشارع الثاني."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "The second street on the left?",
+    "ar": "الشارع الثاني على اليسار؟"
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "No, on the right. The fish is on your left; the street is on your right.",
+    "ar": "لا، على اليمين. السمك على يسارك والشارع على يمينك."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "Glad I checked. Is it uphill?",
+    "ar": "جيد أني تأكدت. هل الطريق صاعد؟"
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "A little. At the top there's a school, and you can't miss the noise at three o'clock.",
+    "ar": "قليلًا. في الأعلى مدرسة، ولن تفوتك ضوضاؤها في الثالثة."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "And from the school?",
+    "ar": "ومن المدرسة؟"
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "Cross at the lights. The library is the building with the wide steps, right opposite.",
+    "ar": "اعبر عند الإشارة. المكتبة هي المبنى ذو الدرج العريض، مقابلها مباشرة."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "Market, second right, up to the school, cross, wide steps.",
+    "ar": "السوق، ثاني يمين، صعودًا إلى المدرسة، أعبر، درج عريض."
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "You've got it. But it closes at four on Fridays.",
+    "ar": "تمامًا. لكنها تغلق في الرابعة أيام الجمعة."
+   },
+   {
+    "speaker": "Nabil",
+    "voice": "us-male",
+    "text": "And today is Friday, isn't it?",
+    "ar": "واليوم هو الجمعة، أليس كذلك؟"
+   },
+   {
+    "speaker": "Local",
+    "voice": "uk-female",
+    "text": "It is. I'd walk fast if I were you.",
+    "ar": "نعم. لو كنت مكانك لأسرعت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What has Nabil been doing since lunch?",
+    "choices": [
+     "getting lost",
+     "buying fish",
+     "waiting for a friend"
+    ],
+    "answer": "getting lost",
+    "why": "قال إنه يدور في دوائر منذ الغداء."
+   },
+   {
+    "q": "What mistake does he almost make?",
+    "choices": [
+     "turning left at the second street",
+     "passing the school",
+     "crossing at the wrong place"
+    ],
+    "answer": "turning left at the second street",
+    "why": "ظن أن الشارع على اليسار فصححت له أنه على اليمين."
+   },
+   {
+    "q": "What will tell him he has reached the school?",
+    "choices": [
+     "the sound of children",
+     "the smell of fish",
+     "a set of wide steps"
+    ],
+    "answer": "the sound of children",
+    "why": "قالت إن ضوضاء المدرسة لا تفوته في الثالثة."
+   },
+   {
+    "q": "Why should he hurry?",
+    "choices": [
+     "The library closes early today.",
+     "It is going to rain.",
+     "The market is closing."
+    ],
+    "answer": "The library closes early today.",
+    "why": "تغلق المكتبة في الرابعة أيام الجمعة، واليوم جمعة."
+   }
+  ],
+  "words": [
+   {
+    "en": "direction",
+    "ar": "اتجاه"
+   },
+   {
+    "en": "circles",
+    "ar": "دوائر"
+   },
+   {
+    "en": "market",
+    "ar": "سوق"
+   },
+   {
+    "en": "uphill",
+    "ar": "صعودًا"
+   },
+   {
+    "en": "noise",
+    "ar": "ضوضاء"
+   },
+   {
+    "en": "cross",
+    "ar": "يعبر"
+   },
+   {
+    "en": "opposite",
+    "ar": "مقابل"
+   },
+   {
+    "en": "wide",
+    "ar": "عريض"
+   }
+  ],
+  "goalAr": "تسأل عن الطريق، وتتأكد من الاتجاهات، وتصحح من فهمك خطأ.",
+  "phrases": [
+   {
+    "en": "am I anywhere near",
+    "ar": "هل أنا قريب من"
+   },
+   {
+    "en": "walking in the wrong direction",
+    "ar": "تمشي في الاتجاه الخطأ"
+   },
+   {
+    "en": "keep the fish on your left",
+    "ar": "اجعل السمك على يسارك"
+   },
+   {
+    "en": "take the second street",
+    "ar": "خذ الشارع الثاني"
+   },
+   {
+    "en": "Is it uphill?",
+    "ar": "هل الطريق صاعد؟"
+   },
+   {
+    "en": "you can't miss the noise",
+    "ar": "لن تفوتك الضوضاء"
+   },
+   {
+    "en": "Cross at the lights.",
+    "ar": "اعبر عند الإشارة."
+   },
+   {
+    "en": "right opposite",
+    "ar": "مقابله مباشرة"
+   }
+  ],
+  "roleplay": "You are lost in a small town and need the train station; the tutor is a local who gives directions quickly."
+ },
+ "log": []
+}

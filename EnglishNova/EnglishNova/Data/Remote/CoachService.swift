@@ -19,6 +19,20 @@ struct CoachAnalysis: Decodable, Equatable {
         let trend: String
         let advice: String
         var id: String { skill }
+
+        /// The server names skills in English; the learner sees them in the app's language.
+        var title: String {
+            switch skill.lowercased() {
+            case "vocabulary": return LE("المفردات", "Vocabulary")
+            case "grammar": return LE("القواعد", "Grammar")
+            case "reading": return LE("القراءة", "Reading")
+            case "listening": return LE("الاستماع", "Listening")
+            case "speaking", "practicalcommunication": return LE("المحادثة", "Speaking")
+            case "writing": return LE("الكتابة", "Writing")
+            case "pronunciation": return LE("النطق", "Pronunciation")
+            default: return skill
+            }
+        }
     }
 
     struct Day: Decodable, Equatable, Identifiable {

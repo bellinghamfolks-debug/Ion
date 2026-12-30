@@ -74,7 +74,7 @@ struct LearningHomeView: View {
     @ViewBuilder
     private var statChips: some View {
         StatChip(systemImage: "flame.fill", tint: AppTheme.streak,
-                 value: "\(session.streak)", label: LE("أيام متتالية", "day streak"))
+                 value: "\(session.streak)", label: LE(ArabicCount.streakUnit(session.streak), "day streak"))
         if session.streakFreezes > 0 {
             StatChip(systemImage: "snowflake", tint: AppTheme.accentTeal,
                      value: "\(session.streakFreezes)", label: LE("حماية للسلسلة", "streak freeze"))

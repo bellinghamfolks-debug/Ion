@@ -26,12 +26,12 @@ struct LibraryView: View {
                 }
                 if !seasons.isEmpty {
                     Section(LE("المسلسل الصوتي", "Audio drama")) {
-                        ForEach(seasons) { series in NavigationLink(value: series) { seriesRow(series, icon: "theatermasks.fill") } }
+                        ForEach(seasons) { series in NavigationLink { SeriesView(series: series, finished: finished) } label: { seriesRow(series, icon: "theatermasks.fill") } }
                     }
                 }
                 if !books.isEmpty {
                     Section(LE("كتب مسموعة", "Audiobooks")) {
-                        ForEach(books) { series in NavigationLink(value: series) { seriesRow(series, icon: "book.fill") } }
+                        ForEach(books) { series in NavigationLink { SeriesView(series: series, finished: finished) } label: { seriesRow(series, icon: "book.fill") } }
                     }
                 }
             }
@@ -41,7 +41,7 @@ struct LibraryView: View {
                     ForEach(CEFRLevel.allCases.filter { $0 != .a0 }) { Text($0.rawValue).tag(CEFRLevel?.some($0)) }
                 }
                 ForEach(shown) { piece in
-                    NavigationLink(value: piece) {
+                    NavigationLink { PieceView(piece: piece) } label: {
                         LibraryRow(title: piece.title, detail: "\(piece.titleAr) • \(piece.level) • " + LfE("%@ د", "%@ min", "\(piece.minutes)"),
                                    icon: "headphones", done: finished.contains(piece.id), started: LibraryBookmarks.position(piece.id) > 0)
                     }
@@ -53,8 +53,6 @@ struct LibraryView: View {
         .searchable(text: $query, prompt: LE("ابحث في الحلقات", "Search episodes"))
         .diagnosticsScreen("Library")
         .navigationTitle(LE("مكتبة الاستماع", "Listening library"))
-        .navigationDestination(for: LibraryPiece.self) { PieceView(piece: $0) }
-        .navigationDestination(for: LibrarySeries.self) { SeriesView(series: $0, finished: finished) }
         .task {
             if podcasts.isEmpty {
                 level = session.selectedLevel == .a0 ? .a1 : session.selectedLevel

@@ -13,7 +13,6 @@ struct DailyEpisodeView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                Text(LE("حلقتك اليومية", "Your daily episode")).font(.largeTitle.bold())
                 Text(LE("بودكاست قصير يُكتب لك كل يوم من كلماتك وأخطائك، بأصوات طبيعية، وينتهي باختبار سريع.",
                         "A short podcast written for you every day from your words and mistakes, in natural voices, ending with a quick quiz."))
                     .foregroundStyle(.secondary)

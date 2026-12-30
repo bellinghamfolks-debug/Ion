@@ -283,7 +283,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         openTab("التدريب")
         tap("مكتبة الاستماع", contains: true)
         tap("أخبار اليوم", contains: true)
-        check(waitUntil(timeout: 90) { self.app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch.exists || self.app.cells.count > 1 }, "today's news loaded")
+        check(waitUntil(timeout: 90) { self.app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'الأخبار من مصدر'")).firstMatch.exists }, "today's news loaded")
         shot("news")
         backToRoot()
     }
@@ -302,13 +302,13 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private func liveCall() {
         openTab("المدرّس")
         tap("اتصل بمدرّسك الآن", contains: true)
-        tap("ابدأ المكالمة", timeout: 10)
+        tap("ابدأ مع ", contains: true, timeout: 10)
         dismissSystemAlerts()
         let tutorSpoke = app.descendants(matching: .any).matching(identifier: "call.tutorLine").firstMatch
         check(tutorSpoke.waitForExistence(timeout: 60), "tutor greeted (transcript arrived)")
         var heardSpeaking = false
         _ = waitUntil(timeout: 25) {
-            if self.text("المدرّس يتحدث").exists { heardSpeaking = true }
+            if self.app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'يتحدث'")).firstMatch.exists { heardSpeaking = true }
             return heardSpeaking
         }
         check(heardSpeaking, "tutor's voice played (state became speaking)")
@@ -325,7 +325,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         shot("call-after-message")
         tap("إنهاء المكالمة")
-        check(text("انتهت المكالمة").waitForExistence(timeout: 40), "call ended cleanly")
+        check(text("انتهت الحصة").waitForExistence(timeout: 40), "call ended cleanly")
         _ = text("ملخّص المكالمة").waitForExistence(timeout: 30)
         shot("call-summary")
         backToRoot()

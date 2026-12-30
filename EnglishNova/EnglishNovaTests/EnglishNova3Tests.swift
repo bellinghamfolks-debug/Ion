@@ -154,6 +154,16 @@ final class EnglishNova3Tests: XCTestCase {
         XCTAssertEqual(full.vocabulary().first?.arabic, "خبز")
     }
 
+    func testArabicNounsAgreeWithTheirNumber() {
+        XCTAssertEqual(ArabicCount.agree("بعد 1 أيام"), "بعد 1 يوم")
+        XCTAssertEqual(ArabicCount.agree("بعد 11 أيام"), "بعد 11 يومًا")
+        XCTAssertEqual(ArabicCount.agree("6 كلمة مستحقة، 25 دقائق"), "6 كلمات مستحقة، 25 دقيقة")
+        XCTAssertEqual(ArabicCount.agree("0 من 300 نقطة"), "0 من 300 نقطة")
+        XCTAssertEqual(ArabicCount.agree("5 كلماتك"), "5 كلماتك")
+        XCTAssertEqual(ArabicCount.dayUnit(1), "يوم")
+        XCTAssertEqual(ArabicCount.streakUnit(12), "يومًا متتاليًا")
+    }
+
     // MARK: - Links, widget
 
     func testLinksOpenTheRightScreen() {

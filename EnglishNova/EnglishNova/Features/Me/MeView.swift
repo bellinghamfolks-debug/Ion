@@ -130,7 +130,7 @@ struct MeView: View {
 
     @ViewBuilder
     private var chips: some View {
-        StatChip(systemImage: "flame.fill", tint: AppTheme.streak, value: "\(session.streak)", label: LE("أيام", "days"))
+        StatChip(systemImage: "flame.fill", tint: AppTheme.streak, value: "\(session.streak)", label: LE(ArabicCount.dayUnit(session.streak), session.streak == 1 ? "day" : "days"))
         StatChip(systemImage: "star.fill", tint: AppTheme.warning, value: "\(session.points)", label: LE("نقطة", "pts"))
         StatChip(systemImage: "graduationcap.fill", tint: AppTheme.brand, value: session.selectedLevel.rawValue, label: "")
     }

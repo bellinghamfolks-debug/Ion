@@ -47,7 +47,7 @@ struct CoachAnalysisView: View {
             InfoCard(title: LE("مهاراتك", "Your skills"), systemImage: "chart.bar.fill", tint: AppTheme.accentTeal) {
                 ForEach(a.skills) { skill in
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(skill.skill).font(.headline)
+                        Text(skill.title).font(.headline)
                         if !skill.status.isEmpty { Text(skill.status) }
                         if !skill.trend.isEmpty { Label(skill.trend, systemImage: "arrow.up.right").foregroundStyle(.secondary) }
                         if !skill.advice.isEmpty { Label(skill.advice, systemImage: "lightbulb.fill") }

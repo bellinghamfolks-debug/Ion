@@ -1,0 +1,448 @@
+{
+ "doc": {
+  "parts": [
+   {
+    "title": "A Change of Appointment",
+    "lines": [
+     {
+      "speaker": "Receptionist",
+      "voice": "us-female",
+      "text": "Lakeside Dental Clinic, good morning.",
+      "ar": "عيادة ليكسايد للأسنان، صباح الخير."
+     },
+     {
+      "speaker": "Caller",
+      "voice": "uk-male",
+      "text": "Hello. I have an appointment on Thursday at three, but my daughter's school play is at the same time.",
+      "ar": "مرحبًا. لديّ موعد يوم الخميس في الثالثة، لكن مسرحية مدرسة ابنتي في الوقت نفسه."
+     },
+     {
+      "speaker": "Receptionist",
+      "voice": "us-female",
+      "text": "You can't miss that! I have Friday at nine, or next Tuesday at half past four.",
+      "ar": "لا يمكنك أن تفوّتها! عندي الجمعة في التاسعة، أو الثلاثاء القادم في الرابعة والنصف."
+     },
+     {
+      "speaker": "Caller",
+      "voice": "uk-male",
+      "text": "I start work at eight, so Tuesday is better.",
+      "ar": "أبدأ عملي في الثامنة، فالثلاثاء أفضل."
+     },
+     {
+      "speaker": "Receptionist",
+      "voice": "us-female",
+      "text": "Tuesday it is. Please come ten minutes early, because we have a new form.",
+      "ar": "الثلاثاء إذن. احضر قبل الموعد بعشر دقائق من فضلك، فلدينا نموذج جديد."
+     },
+     {
+      "speaker": "Caller",
+      "voice": "uk-male",
+      "text": "Ten minutes early. Do I need to bring anything?",
+      "ar": "قبل الموعد بعشر دقائق. هل أحضر شيئًا معي؟"
+     },
+     {
+      "speaker": "Receptionist",
+      "voice": "us-female",
+      "text": "Only your insurance card. The old one has expired.",
+      "ar": "بطاقة التأمين فقط. القديمة انتهت صلاحيتها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does the caller want to change the appointment?",
+      "choices": [
+       "He wants to go to his daughter's play.",
+       "He starts a new job.",
+       "He is ill on Thursday.",
+       "He has lost his card."
+      ],
+      "answer": "He wants to go to his daughter's play.",
+      "why": "مسرحية ابنته في وقت الموعد نفسه."
+     },
+     {
+      "q": "When is the new appointment?",
+      "choices": [
+       "Tuesday at 4:30",
+       "Friday at 9:00",
+       "Thursday at 3:00",
+       "Tuesday at 8:00"
+      ],
+      "answer": "Tuesday at 4:30",
+      "why": "اختار الثلاثاء في الرابعة والنصف."
+     },
+     {
+      "q": "Why is Friday not suitable?",
+      "choices": [
+       "He will be at work.",
+       "The clinic is closed.",
+       "The dentist is away.",
+       "It is too expensive."
+      ],
+      "answer": "He will be at work.",
+      "why": "يبدأ عمله في الثامنة صباحًا."
+     },
+     {
+      "q": "What should he bring?",
+      "choices": [
+       "a new insurance card",
+       "a school form",
+       "an old ticket",
+       "some photographs"
+      ],
+      "answer": "a new insurance card",
+      "why": "انتهت صلاحية بطاقته القديمة."
+     }
+    ]
+   },
+   {
+    "title": "Platform Announcement",
+    "lines": [
+     {
+      "speaker": "Announcer",
+      "voice": "uk-female",
+      "text": "Good afternoon. This is an announcement for passengers waiting for the two fifteen to Westport.",
+      "ar": "مساء الخير. هذا إعلان لركاب قطار الثانية والربع إلى ويستبورت."
+     },
+     {
+      "speaker": "Announcer",
+      "voice": "uk-female",
+      "text": "Because of a fallen tree on the line, this train will leave thirty-five minutes late.",
+      "ar": "بسبب شجرة سقطت على الخط سيتأخر القطار خمسًا وثلاثين دقيقة."
+     },
+     {
+      "speaker": "Announcer",
+      "voice": "uk-female",
+      "text": "It will now depart from platform six, not platform two.",
+      "ar": "وسيغادر الآن من الرصيف السادس لا الثاني."
+     },
+     {
+      "speaker": "Announcer",
+      "voice": "uk-female",
+      "text": "If your ticket is for Milton only, you may take the number eight bus from outside the main entrance at no extra cost.",
+      "ar": "إذا كانت تذكرتك إلى ميلتون فقط، فيمكنك ركوب الحافلة رقم ثمانية من أمام المدخل الرئيسي دون رسوم إضافية."
+     },
+     {
+      "speaker": "Announcer",
+      "voice": "uk-female",
+      "text": "Free tea and coffee are available in the waiting room. We are sorry for the delay.",
+      "ar": "الشاي والقهوة مجانًا في غرفة الانتظار. نعتذر عن التأخير."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is the train late?",
+      "choices": [
+       "A tree has fallen on the line.",
+       "The driver is ill.",
+       "There is snow on the platform.",
+       "The engine needs repair."
+      ],
+      "answer": "A tree has fallen on the line.",
+      "why": "سقطت شجرة على السكة."
+     },
+     {
+      "q": "When will the train leave?",
+      "choices": [
+       "at 2:50",
+       "at 2:15",
+       "at 2:35",
+       "at 3:15"
+      ],
+      "answer": "at 2:50",
+      "why": "الثانية والربع مع خمس وثلاثين دقيقة تساوي الثانية وخمسين دقيقة."
+     },
+     {
+      "q": "Who can take the bus?",
+      "choices": [
+       "passengers going to Milton",
+       "everyone with a ticket",
+       "people going to Westport",
+       "passengers on platform two"
+      ],
+      "answer": "passengers going to Milton",
+      "why": "الحافلة لمن تذكرته إلى ميلتون فقط."
+     },
+     {
+      "q": "What is free of charge?",
+      "choices": [
+       "hot drinks",
+       "sandwiches",
+       "taxis",
+       "new tickets for Westport"
+      ],
+      "answer": "hot drinks",
+      "why": "الشاي والقهوة مجانًا في غرفة الانتظار."
+     }
+    ]
+   },
+   {
+    "title": "The Broken Heater",
+    "lines": [
+     {
+      "speaker": "Tenant",
+      "voice": "young-female",
+      "text": "Hello, Mr. Grant, it's Amy from apartment three. The heater has stopped again.",
+      "ar": "مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى."
+     },
+     {
+      "speaker": "Landlord",
+      "voice": "us-male",
+      "text": "Again? I thought we fixed it in October.",
+      "ar": "مرة أخرى؟ ظننت أننا أصلحناها في أكتوبر."
+     },
+     {
+      "speaker": "Tenant",
+      "voice": "young-female",
+      "text": "We did, but it only works when the kitchen light is off.",
+      "ar": "أصلحناها، لكنها لا تعمل إلا إذا كان ضوء المطبخ مطفأ."
+     },
+     {
+      "speaker": "Landlord",
+      "voice": "us-male",
+      "text": "That sounds like the wiring, not the heater. Please don't use either until someone comes.",
+      "ar": "يبدو أن المشكلة في الأسلاك لا في المدفأة. لا تستعملي أيًا منهما حتى يأتي أحد من فضلك."
+     },
+     {
+      "speaker": "Tenant",
+      "voice": "young-female",
+      "text": "It's four degrees outside!",
+      "ar": "الحرارة في الخارج أربع درجات!"
+     },
+     {
+      "speaker": "Landlord",
+      "voice": "us-male",
+      "text": "I'll bring you an electric one from my own house tonight, and the electrician can come at eight tomorrow.",
+      "ar": "سأحضر لك الليلة مدفأة كهربائية من بيتي، ويمكن للكهربائي أن يأتي غدًا في الثامنة."
+     },
+     {
+      "speaker": "Tenant",
+      "voice": "young-female",
+      "text": "I leave at half past seven. Could my neighbor let him in?",
+      "ar": "أغادر في السابعة والنصف. هل يمكن لجارتي أن تفتح له؟"
+     },
+     {
+      "speaker": "Landlord",
+      "voice": "us-male",
+      "text": "That's fine. Just tell her to ask for his card.",
+      "ar": "لا بأس. فقط اطلبي منها أن تسأله عن بطاقته."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the landlord think is wrong?",
+      "choices": [
+       "the electrical wires",
+       "the age of the heater",
+       "the kitchen window",
+       "the neighbor's apartment"
+      ],
+      "answer": "the electrical wires",
+      "why": "قال That sounds like the wiring."
+     },
+     {
+      "q": "What does he ask Amy not to do?",
+      "choices": [
+       "use the heater or the light",
+       "open the window",
+       "leave home before eight",
+       "phone the electrician"
+      ],
+      "answer": "use the heater or the light",
+      "why": "طلب ألا تستعمل أيًا منهما حتى يأتي أحد."
+     },
+     {
+      "q": "How will Amy stay warm tonight?",
+      "choices": [
+       "She will borrow a heater.",
+       "She will stay with a friend.",
+       "She will use the oven.",
+       "She will buy a blanket."
+      ],
+      "answer": "She will borrow a heater.",
+      "why": "سيحضر لها مدفأة من بيته."
+     },
+     {
+      "q": "Who will open the door for the electrician?",
+      "choices": [
+       "a neighbor",
+       "Amy",
+       "Mr. Grant",
+       "Amy's sister"
+      ],
+      "answer": "a neighbor",
+      "why": "ستغادر إيمي في السابعة والنصف، فتفتح له جارتها."
+     }
+    ]
+   },
+   {
+    "title": "A Message from the Library",
+    "lines": [
+     {
+      "speaker": "Librarian",
+      "voice": "us-female",
+      "text": "Hello, this is a message for Mr. Salem from the Central Library.",
+      "ar": "مرحبًا، هذه رسالة للسيد سالم من المكتبة المركزية."
+     },
+     {
+      "speaker": "Librarian",
+      "voice": "us-female",
+      "text": "The audiobook you requested has arrived, and we are holding it at the front desk until Saturday evening.",
+      "ar": "وصل الكتاب الصوتي الذي طلبته، ونحتفظ به عند مكتب الاستقبال حتى مساء السبت."
+     },
+     {
+      "speaker": "Librarian",
+      "voice": "us-female",
+      "text": "You also have a book that was due last Monday.",
+      "ar": "لديك أيضًا كتاب كان موعد إرجاعه الاثنين الماضي."
+     },
+     {
+      "speaker": "Librarian",
+      "voice": "us-female",
+      "text": "There is nothing to pay if you return it this week, because we no longer charge for the first seven days.",
+      "ar": "لا يلزمك دفع شيء إن أعدته هذا الأسبوع، لأننا لم نعد نأخذ رسومًا عن الأيام السبعة الأولى."
+     },
+     {
+      "speaker": "Librarian",
+      "voice": "us-female",
+      "text": "Please note that we now close at six on weekdays, but we stay open until eight on Saturdays.",
+      "ar": "يرجى الانتباه إلى أننا نغلق الآن في السادسة في أيام العمل، ونبقى حتى الثامنة أيام السبت."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is waiting for Mr. Salem?",
+      "choices": [
+       "an audiobook",
+       "a library card",
+       "a bill",
+       "a newspaper"
+      ],
+      "answer": "an audiobook",
+      "why": "وصل الكتاب الصوتي الذي طلبه."
+     },
+     {
+      "q": "How long will the library keep it for him?",
+      "choices": [
+       "until Saturday evening",
+       "until Monday",
+       "for seven days",
+       "until six o'clock today"
+      ],
+      "answer": "until Saturday evening",
+      "why": "قالت until Saturday evening."
+     },
+     {
+      "q": "What is true about his late book?",
+      "choices": [
+       "He can still return it without paying.",
+       "He has to pay for one week.",
+       "It was lost by the library.",
+       "It is due next Monday."
+      ],
+      "answer": "He can still return it without paying.",
+      "why": "لا رسوم عن الأيام السبعة الأولى."
+     },
+     {
+      "q": "When is the library open longest in the evening?",
+      "choices": [
+       "on Saturdays",
+       "on Mondays",
+       "on Fridays",
+       "on weekdays"
+      ],
+      "answer": "on Saturdays",
+      "why": "حتى الثامنة يوم السبت، وحتى السادسة في أيام العمل."
+     }
+    ]
+   },
+   {
+    "title": "A Short Talk on Bread",
+    "lines": [
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "People often tell me they have no time to bake. I say that bread needs your time, but it hardly needs you.",
+      "ar": "كثيرًا ما يقول لي الناس إنه لا وقت لديهم للخبز. أقول إن الخبز يحتاج إلى وقتك، لكنه لا يكاد يحتاج إليك أنت."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "You mix flour, water, salt and yeast for five minutes in the evening, and then you go to bed.",
+      "ar": "تخلط الدقيق والماء والملح والخميرة خمس دقائق في المساء، ثم تنام."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "While you sleep, the yeast makes gas, and the dough slowly grows.",
+      "ar": "وبينما تنام تُنتج الخميرة غازًا فتنتفخ العجينة ببطء."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "A cold kitchen is not a problem. In fact, a slow night gives the bread more flavor.",
+      "ar": "المطبخ البارد ليس مشكلة، بل إن الليلة البطيئة تعطي الخبز نكهة أغنى."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "The commonest mistake is to add more flour because the dough feels sticky. Leave it sticky, and your bread will be soft.",
+      "ar": "أكثر الأخطاء شيوعًا إضافة دقيق لأن العجينة لزجة. اتركها لزجة وسيخرج خبزك طريًا."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "uk-male",
+      "text": "How do you know it's done? Knock on the bottom. If it sounds hollow, take it out.",
+      "ar": "كيف تعرف أنه نضج؟ اطرق أسفله. إن بدا الصوت أجوف فأخرجه."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the speaker's main point?",
+      "choices": [
+       "Baking takes little effort.",
+       "Bread is cheaper to buy.",
+       "Baking is only for experts.",
+       "Good bread needs a warm kitchen."
+      ],
+      "answer": "Baking takes little effort.",
+      "why": "الخبز يحتاج إلى وقت لا إلى جهد كبير."
+     },
+     {
+      "q": "What happens during the night?",
+      "choices": [
+       "The dough gets bigger.",
+       "The bread bakes.",
+       "The flour becomes dry.",
+       "The salt disappears."
+      ],
+      "answer": "The dough gets bigger.",
+      "why": "تنتج الخميرة غازًا فتكبر العجينة."
+     },
+     {
+      "q": "What does the speaker say about a cold kitchen?",
+      "choices": [
+       "It can improve the taste.",
+       "It stops the bread growing.",
+       "It makes the bread hard.",
+       "It needs more yeast."
+      ],
+      "answer": "It can improve the taste.",
+      "why": "الليلة البطيئة تعطي الخبز نكهة أغنى."
+     },
+     {
+      "q": "How can you tell that the bread is ready?",
+      "choices": [
+       "by its sound",
+       "by its smell",
+       "by its color",
+       "by its weight"
+      ],
+      "answer": "by its sound",
+      "why": "اطرق أسفله، فإن كان الصوت أجوف فقد نضج."
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Asking about symptoms",
+  "titleAr": "السؤال عن الأعراض",
+  "lines": [
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Come in, Hassan. What brings you here today?",
+    "ar": "تفضل يا حسن. ما الذي جاء بك اليوم؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "I have a cough. It won't go away.",
+    "ar": "عندي سعال لا يذهب."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "When did it start?",
+    "ar": "متى بدأ؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "About three weeks ago, after I moved to a new apartment.",
+    "ar": "قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Is it worse at any time of day?",
+    "ar": "هل يشتد في وقت معين من اليوم؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "At night. My roommate is not happy with me.",
+    "ar": "في الليل. شريكي في السكن ليس راضيًا عني."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Do you have a temperature?",
+    "ar": "هل عندك حرارة؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "No. I checked it twice.",
+    "ar": "لا. قستها مرتين."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Do you have any other symptoms? A sore throat, a runny nose?",
+    "ar": "هل لديك أعراض أخرى؟ التهاب في الحلق أو سيلان في الأنف؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "My eyes are itchy when I'm in my room.",
+    "ar": "تحكني عيناي عندما أكون في غرفتي."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Only in your room? That's interesting. What's in there?",
+    "ar": "في غرفتك فقط؟ هذا لافت. ماذا فيها؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "A bed, a desk, and a very old carpet.",
+    "ar": "سرير ومكتب وسجادة قديمة جدًا."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "Do you cough at work?",
+    "ar": "هل تسعل في العمل؟"
+   },
+   {
+    "speaker": "Hassan",
+    "voice": "young-male",
+    "text": "Now that I think about it, no. Never.",
+    "ar": "الآن وقد فكرت في الأمر، لا. أبدًا."
+   },
+   {
+    "speaker": "Dr. Shaw",
+    "voice": "uk-female",
+    "text": "I'd like to listen to your chest, and then we'll talk about that carpet.",
+    "ar": "أود أن أستمع إلى صدرك، ثم نتحدث عن تلك السجادة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When did Hassan's cough begin?",
+    "choices": [
+     "after he changed homes",
+     "after he started a new job",
+     "after a long flight"
+    ],
+    "answer": "after he changed homes",
+    "why": "بدأ بعد انتقاله إلى شقة جديدة قبل ثلاثة أسابيع."
+   },
+   {
+    "q": "When is the cough worst?",
+    "choices": [
+     "at night",
+     "at work",
+     "in the morning"
+    ],
+    "answer": "at night",
+    "why": "قال At night، وشريكه في السكن ليس راضيًا."
+   },
+   {
+    "q": "What seems to interest the doctor most?",
+    "choices": [
+     "The problem happens in one room.",
+     "He has checked his temperature.",
+     "His roommate is also ill."
+    ],
+    "answer": "The problem happens in one room.",
+    "why": "يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل."
+   },
+   {
+    "q": "What will the doctor do first?",
+    "choices": [
+     "listen to his chest",
+     "take the carpet away",
+     "test his eyes"
+    ],
+    "answer": "listen to his chest",
+    "why": "قالت إنها تود أن تستمع إلى صدره ثم يتحدثان عن السجادة."
+   }
+  ],
+  "words": [
+   {
+    "en": "cough",
+    "ar": "سعال"
+   },
+   {
+    "en": "apartment",
+    "ar": "شقة"
+   },
+   {
+    "en": "temperature",
+    "ar": "حرارة"
+   },
+   {
+    "en": "symptoms",
+    "ar": "أعراض"
+   },
+   {
+    "en": "sore throat",
+    "ar": "التهاب الحلق"
+   },
+   {
+    "en": "runny nose",
+    "ar": "سيلان الأنف"
+   },
+   {
+    "en": "itchy",
+    "ar": "فيه حكة"
+   },
+   {
+    "en": "chest",
+    "ar": "صدر"
+   }
+  ],
+  "goalAr": "تسأل مريضًا متى بدأت الأعراض وما الذي يصاحبها.",
+  "phrases": [
+   {
+    "en": "What brings you here today?",
+    "ar": "ما الذي جاء بك اليوم؟"
+   },
+   {
+    "en": "It won't go away.",
+    "ar": "لا يذهب."
+   },
+   {
+    "en": "When did it start?",
+    "ar": "متى بدأ؟"
+   },
+   {
+    "en": "Is it worse at any time of day?",
+    "ar": "هل يشتد في وقت معين من اليوم؟"
+   },
+   {
+    "en": "Do you have a temperature?",
+    "ar": "هل عندك حرارة؟"
+   },
+   {
+    "en": "Do you have any other symptoms?",
+    "ar": "هل لديك أعراض أخرى؟"
+   },
+   {
+    "en": "My eyes are itchy",
+    "ar": "تحكني عيناي"
+   },
+   {
+    "en": "I'd like to listen to your chest",
+    "ar": "أود أن أستمع إلى صدرك"
+   }
+  ],
+  "roleplay": "You are a doctor asking about a cough that started three weeks ago; the tutor is the patient."
+ },
+ "log": []
+}

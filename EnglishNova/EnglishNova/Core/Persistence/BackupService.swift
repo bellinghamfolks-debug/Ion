@@ -38,7 +38,7 @@ final class BackupService {
         self.learningMemoryRepository = learningMemoryRepository
     }
 
-    /// The installed version and build, e.g. "2.0.0 (61)".
+    /// The installed version and build, e.g. "3.0.0 (70)".
     static var appVersion: String {
         let info = Bundle.main.infoDictionary ?? [:]
         let version = info["CFBundleShortVersionString"] as? String ?? "?"

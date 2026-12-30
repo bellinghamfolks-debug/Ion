@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "It Was Funnier in Danish",
+  "titleAr": "كانت أطرف بالدنماركية",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Torben, you once told an entire conference to laugh at a joke that you hadn't translated. Is that true?",
+    "ar": "توربن، طلبت مرة من مؤتمر كامل أن يضحك على نكتة لم تترجمها. هل هذا صحيح؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "Shamefully so. The speaker had made a pun on the word for \"poison\", which in Danish is also the word for \"married\".",
+    "ar": "صحيح للأسف. تلاعب المتحدث بكلمة «سم»، وهي في الدنماركية كلمة «متزوج» أيضًا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "The same word? That's a joke in itself.",
+    "ar": "الكلمة نفسها؟ هذه نكتة في ذاتها."
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "To a Dane, it's barely noticeable. So I said into the microphone, \"He has just made a joke that can't be translated. Kindly laugh now.\"",
+    "ar": "بالنسبة إلى الدنماركي لا تكاد تُلاحظ. فقلت في الميكروفون: «ألقى للتو نكتة لا تُترجم. اضحكوا الآن من فضلكم»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "And did they?",
+    "ar": "وهل ضحكوا؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "Uproariously. He was enchanted. He thought that he'd finally been understood abroad.",
+    "ar": "بصخب. كان مفتونًا. ظن أنه فُهم أخيرًا في الخارج."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "What makes a joke untranslatable?",
+    "ar": "ما الذي يجعل النكتة غير قابلة للترجمة؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "There are two sorts. In one, the humor lives in the sound, and sound doesn't travel. In the other, it lives in something that everybody at home knows.",
+    "ar": "هناك نوعان. في أحدهما تسكن الطرافة في الصوت، والصوت لا يسافر. وفي الآخر تسكن في شيء يعرفه الجميع في الوطن."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Such as?",
+    "ar": "مثل ماذا؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "Suppose I say that somebody drives like my cousin from Aarhus. At home, the room is on the floor. Here, you're wondering about my cousin.",
+    "ar": "لنفترض أنني قلت إن أحدهم يقود كابن عمي من آرهوس. في بلدي تنفجر القاعة ضحكًا. وهنا تتساءلين عن ابن عمي."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "I am, rather.",
+    "ar": "هذا ما أفعله فعلًا."
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "You see? And once I've explained the city, its reputation and its roads, you'll have been informed, but you won't have been amused.",
+    "ar": "أرأيتِ؟ وحين أشرح المدينة وسمعتها وطرقها ستكونين قد عرفتِ، لكنك لن تكوني قد ضحكتِ."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "So what do you do, when there's no time to explain?",
+    "ar": "ماذا تفعل إذن حين لا يوجد وقت للشرح؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "I ask myself what the joke was for. If it was there to relax the room, any joke will do, and I keep three in my pocket.",
+    "ar": "أسأل نفسي لماذا قيلت النكتة. إن كانت لتلطيف الجو فأي نكتة تصلح، ولدي ثلاث في جيبي."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "You replace it with one of your own?",
+    "ar": "تستبدلها بواحدة من عندك؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "Of the same size and weight. A small one about the weather is remarkably robust.",
+    "ar": "بالحجم والوزن نفسيهما. النكتة الصغيرة عن الطقس متينة بشكل لافت."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "And if the joke was cruel?",
+    "ar": "وإن كانت النكتة قاسية؟"
+   },
+   {
+    "speaker": "Torben",
+    "voice": "us-male",
+    "text": "Then I translate it with perfect accuracy, word for word, and let the silence do the rest.",
+    "ar": "عندها أترجمها بدقة تامة كلمة بكلمة وأدع الصمت يتولى الباقي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the audience laugh at the speaker's pun?",
+    "choices": [
+     "The interpreter asked them to.",
+     "They all understood Danish.",
+     "The speaker acted it out."
+    ],
+    "answer": "The interpreter asked them to.",
+    "why": "طلب منهم المترجم أن يضحكوا لأن النكتة لا تُترجم."
+   },
+   {
+    "q": "What are the two sources of untranslatable humor?",
+    "choices": [
+     "sound and shared local knowledge",
+     "bad timing and long sentences",
+     "formal register and old vocabulary"
+    ],
+    "answer": "sound and shared local knowledge",
+    "why": "الصوت الذي لا يسافر وما يعرفه أهل البلد وحدهم."
+   },
+   {
+    "q": "How does Torben treat a cruel joke?",
+    "choices": [
+     "He renders it exactly and lets it fall flat.",
+     "He replaces it with a kinder one from his own supply.",
+     "He refuses to continue working."
+    ],
+    "answer": "He renders it exactly and lets it fall flat.",
+    "why": "يترجمها بدقة ويدع الصمت يتولى الباقي."
+   }
+  ],
+  "words": [
+   {
+    "en": "pun",
+    "ar": "تلاعب بالألفاظ"
+   },
+   {
+    "en": "barely",
+    "ar": "بالكاد"
+   },
+   {
+    "en": "reputation",
+    "ar": "سمعة"
+   },
+   {
+    "en": "remarkably",
+    "ar": "بشكل لافت"
+   },
+   {
+    "en": "accuracy",
+    "ar": "دقة"
+   }
+  ]
+ },
+ "log": []
+}

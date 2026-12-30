@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Introducing yourself at work",
+  "titleAr": "التعريف بنفسك في العمل",
+  "lines": [
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Good morning. Are you the new designer?",
+    "ar": "صباح الخير. هل أنتِ المصممة الجديدة؟"
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "Yes, I am. I'm Huda. It's my first day.",
+    "ar": "نعم، أنا هدى. هذا يومي الأول."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Welcome! I'm Peter. I work in sales.",
+    "ar": "أهلًا بك! أنا بيتر. أعمل في المبيعات."
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "Nice to meet you, Peter. How long have you been here?",
+    "ar": "سررت بلقائك يا بيتر. منذ متى تعمل هنا؟"
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Six years. I know every coffee machine in the building.",
+    "ar": "منذ ست سنوات. أعرف كل ماكينة قهوة في المبنى."
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "That's useful! Where is the nearest one?",
+    "ar": "هذا مفيد! أين أقربها؟"
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Next to the elevator. Which team are you joining?",
+    "ar": "بجانب المصعد. إلى أي فريق ستنضمين؟"
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "The website team. I report to Ms. Lind.",
+    "ar": "فريق الموقع. مديرتي المباشرة السيدة ليند."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "She's great, but she starts early. Eight o'clock!",
+    "ar": "هي رائعة، لكنها تبدأ مبكرًا. في الثامنة!"
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "Good. I like quiet mornings.",
+    "ar": "جيد. أحب الصباح الهادئ."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Before this, where did you work?",
+    "ar": "أين كنتِ تعملين قبل هذا؟"
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "At a small company in Muscat. I was their only designer.",
+    "ar": "في شركة صغيرة في مسقط. كنت المصممة الوحيدة فيها."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Here we have nine designers, so you won't be lonely.",
+    "ar": "لدينا هنا تسعة مصممين، فلن تشعري بالوحدة."
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "Nine! I should write down their names.",
+    "ar": "تسعة! عليّ أن أدوّن أسماءهم."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Come and have lunch with us at one. You'll meet them all.",
+    "ar": "تعالي وتناولي الغداء معنا في الواحدة. ستقابلينهم جميعًا."
+   },
+   {
+    "speaker": "Huda",
+    "voice": "us-female",
+    "text": "Thank you, Peter. I'd like that.",
+    "ar": "شكرًا يا بيتر. يسعدني ذلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Huda's job?",
+    "choices": [
+     "She is a designer.",
+     "She works in sales.",
+     "She manages the website team."
+    ],
+    "answer": "She is a designer.",
+    "why": "يسألها بيتر هل هي المصممة الجديدة فتجيب بنعم؛ أما المبيعات فعمل بيتر."
+   },
+   {
+    "q": "Who is Huda's manager?",
+    "choices": [
+     "Ms. Lind",
+     "Peter",
+     "Nobody yet"
+    ],
+    "answer": "Ms. Lind",
+    "why": "تقول هدى I report to Ms. Lind، أي أنها مديرتها المباشرة."
+   },
+   {
+    "q": "What was different about Huda's old job?",
+    "choices": [
+     "She was the only designer.",
+     "She started at eight.",
+     "She worked with nine people."
+    ],
+    "answer": "She was the only designer.",
+    "why": "كانت المصممة الوحيدة في شركة صغيرة في مسقط."
+   },
+   {
+    "q": "What will happen at one o'clock?",
+    "choices": [
+     "Huda will meet the other designers.",
+     "Huda will meet Ms. Lind.",
+     "Peter will show her the elevator."
+    ],
+    "answer": "Huda will meet the other designers.",
+    "why": "دعاها بيتر إلى الغداء في الواحدة لتتعرف إلى بقية المصممين."
+   }
+  ],
+  "words": [
+   {
+    "en": "designer",
+    "ar": "مصمم"
+   },
+   {
+    "en": "sales",
+    "ar": "المبيعات"
+   },
+   {
+    "en": "elevator",
+    "ar": "مصعد"
+   },
+   {
+    "en": "team",
+    "ar": "فريق"
+   },
+   {
+    "en": "company",
+    "ar": "شركة"
+   },
+   {
+    "en": "early",
+    "ar": "مبكرًا"
+   },
+   {
+    "en": "quiet",
+    "ar": "هادئ"
+   },
+   {
+    "en": "lonely",
+    "ar": "وحيد"
+   }
+  ],
+  "goalAr": "تقدّم نفسك في يومك الأول، وتقول ما عملك ومع من ستعمل.",
+  "phrases": [
+   {
+    "en": "It's my first day.",
+    "ar": "هذا يومي الأول."
+   },
+   {
+    "en": "I work in sales.",
+    "ar": "أعمل في المبيعات."
+   },
+   {
+    "en": "Nice to meet you",
+    "ar": "سررت بلقائك"
+   },
+   {
+    "en": "How long have you been here?",
+    "ar": "منذ متى تعمل هنا؟"
+   },
+   {
+    "en": "Which team are you joining?",
+    "ar": "إلى أي فريق ستنضم؟"
+   },
+   {
+    "en": "I report to",
+    "ar": "مديري المباشر هو"
+   },
+   {
+    "en": "where did you work?",
+    "ar": "أين كنت تعمل؟"
+   },
+   {
+    "en": "I'd like that.",
+    "ar": "يسعدني ذلك."
+   }
+  ],
+  "roleplay": "It is your first day in a new office and a friendly colleague starts talking to you near the elevator; the tutor is the colleague."
+ },
+ "log": []
+}

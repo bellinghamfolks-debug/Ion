@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Three Desserts",
+  "titleAr": "ثلاث حلويات",
+  "lines": [
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "That was delicious. How shall we do this?",
+    "ar": "كان ذلك لذيذًا. كيف نقسم الحساب؟"
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "Easy. A hundred and twenty divided by three. Forty each.",
+    "ar": "سهل. مئة وعشرون على ثلاثة. أربعون لكل واحد."
+   },
+   {
+    "speaker": "Kofi",
+    "voice": "uk-male",
+    "text": "Hmm. I only had a salad.",
+    "ar": "همم. أنا لم آكل سوى سلطة."
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "It was a big salad.",
+    "ar": "كانت سلطة كبيرة."
+   },
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "Dave, who had the steak?",
+    "ar": "ديف، من أكل شريحة اللحم؟"
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "I did. It was very good.",
+    "ar": "أنا. كانت طيبة جدًا."
+   },
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "And who had three desserts?",
+    "ar": "ومن أكل ثلاث حلويات؟"
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "I was tasting them for everybody!",
+    "ar": "كنت أتذوقها نيابة عن الجميع!"
+   },
+   {
+    "speaker": "Kofi",
+    "voice": "uk-male",
+    "text": "I don't mind splitting things, but I'm a little short this month.",
+    "ar": "لا أمانع أن نتقاسم، لكن وضعي المالي ضيق قليلًا هذا الشهر."
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "Oh. You should have said so.",
+    "ar": "آه. كان عليك أن تقول ذلك."
+   },
+   {
+    "speaker": "Kofi",
+    "voice": "uk-male",
+    "text": "I was hoping that you'd notice.",
+    "ar": "كنت آمل أن تلاحظ."
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "I never notice anything when there's cake. Let me look at the bill again.",
+    "ar": "لا ألاحظ شيئًا حين تكون هناك كعكة. دعوني أنظر إلى الفاتورة مرة أخرى."
+   },
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "Your part is seventy-one.",
+    "ar": "حصتك واحد وسبعون."
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "Seventy-one? What did I drink?",
+    "ar": "واحد وسبعون؟ ماذا شربت؟"
+   },
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "Everything that was orange.",
+    "ar": "كل ما كان برتقالي اللون."
+   },
+   {
+    "speaker": "Dave",
+    "voice": "us-male",
+    "text": "Fair enough. I'll get seventy-five, and next time, Kofi, please just kick me under the table.",
+    "ar": "معكم حق. سأدفع خمسة وسبعين، وفي المرة القادمة يا كوفي اركلني تحت الطاولة ببساطة."
+   },
+   {
+    "speaker": "Kofi",
+    "voice": "uk-male",
+    "text": "I did. Twice.",
+    "ar": "فعلت. مرتين."
+   },
+   {
+    "speaker": "Molly",
+    "voice": "uk-female",
+    "text": "That was me, actually.",
+    "ar": "تلك كنت أنا في الواقع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is equal sharing unfair here?",
+    "choices": [
+     "Dave ate far more.",
+     "The food was cold.",
+     "Molly paid last time."
+    ],
+    "answer": "Dave ate far more.",
+    "why": "أكل ديف شريحة لحم وثلاث حلويات وأكل كوفي سلطة."
+   },
+   {
+    "q": "What does \"I'm a little short\" mean here?",
+    "choices": [
+     "I don't have much money.",
+     "I'm not very tall.",
+     "I don't have much time."
+    ],
+    "answer": "I don't have much money.",
+    "why": "يقصد أن ماله قليل هذا الشهر."
+   },
+   {
+    "q": "How does Dave react in the end?",
+    "choices": [
+     "He pays more than his part.",
+     "He leaves the restaurant.",
+     "He asks for a cheaper bill."
+    ],
+    "answer": "He pays more than his part.",
+    "why": "حصته واحد وسبعون ودفع خمسة وسبعين."
+   }
+  ],
+  "words": [
+   {
+    "en": "divided by",
+    "ar": "مقسوم على"
+   },
+   {
+    "en": "desserts",
+    "ar": "حلويات"
+   },
+   {
+    "en": "notice",
+    "ar": "يلاحظ"
+   },
+   {
+    "en": "bill",
+    "ar": "فاتورة"
+   },
+   {
+    "en": "fair enough",
+    "ar": "معك حق"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,203 @@
+{
+ "doc": {
+  "title": "The Loudest Quiet",
+  "titleAr": "الهدوء الأكثر ضجيجاً",
+  "lines": [
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The heavy door clicked shut, and all sound disappeared.",
+    "ar": "أُغلق الباب الثقيل بإحكام، واختفى كل صوت تماماً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "I sat on a small chair in the middle of the room.",
+    "ar": "جلست على كرسي صغير في منتصف الغرفة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Through the glass window, Paige pressed a button on her microphone.",
+    "ar": "من خلف النافذة الزجاجية، ضغطت بيج زراً على ميكروفونها."
+   },
+   {
+    "speaker": "Paige",
+    "voice": "us-female",
+    "text": "Do you still want to stay in there for an hour?",
+    "ar": "هل ما زلت تريد البقاء هناك لمدة ساعة؟"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "\"Of course,\" I replied. \"I love quiet places.\"",
+    "ar": "أجبتها: \"بالتأكيد، فأنا أحب الأماكن الهادئة.\""
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She smiled and shook her head.",
+    "ar": "ابتسمت وهزت رأسها."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Our company tests audio equipment here, and I thought it was perfect for resting.",
+    "ar": "تختبر شركتنا أجهزة الصوت هنا، وظننت أن الغرفة مكان ممتاز للراحة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "For one minute, it felt wonderful.",
+    "ar": "لدقيقة واحدة، كان الشعور رائعاً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "No street traffic, no voices, and no computer fans.",
+    "ar": "لا حركة سيارات، ولا أصوات حديث، ولا مراوح حواسيب."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Then, my ears began to search for noise.",
+    "ar": "بعد ذلك، بدأت أذناي تبحثان عن أي صوت."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A deep thumping sound slowly filled the empty space.",
+    "ar": "ملأ صوت خفقان عميق أرجاء الغرفة الفارغة ببطء."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It took me a moment to understand: it was my own heartbeat.",
+    "ar": "احتجت برهة لأفهم الأمر: كان ذلك نبض قلبي."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Next, my stomach made a strange bubbling sound.",
+    "ar": "بعدها، أصدرت معدتي صوتاً غريباً كالقرقرة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It sounded louder than my morning alarm clock!",
+    "ar": "كان صوته أعلى من منبه الصباح!"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "When I turned my neck, my bones clicked like dry wood.",
+    "ar": "وعندما أدرت عنقي، طقطقت عظامي كحطب يابس."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "My body was suddenly making too much noise.",
+    "ar": "أصبح جسدي فجأة يصدر صخباً زائداً عن الحد."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "After seven minutes, I stood up and waved my hands at Paige.",
+    "ar": "بعد سبع دقائق، وقفت ولوحت بيدي لبيج."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She pulled the handle and let me out.",
+    "ar": "سحبت المقبض وفتحت الباب لأخرج."
+   },
+   {
+    "speaker": "Paige",
+    "voice": "us-female",
+    "text": "You see? Complete silence is not relaxing at all.",
+    "ar": "أرأيت؟ الصمت التام ليس مريحاً أبداً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "I nodded and stepped into the noisy hallway.",
+    "ar": "أومأت برأسي وخرجت إلى الرواق الصاخب."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Even the hum of the air conditioner sounded pleasant.",
+    "ar": "حتى طنين مكيف الهواء بدا لطيفاً على مسامعي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the narrator go inside the special room?",
+    "choices": [
+     "To test a new microphone",
+     "To rest in a quiet place",
+     "To repair a computer fan"
+    ],
+    "answer": "To rest in a quiet place",
+    "why": "دخل الراوي الغرفة لأنه اعتقد أنها مكان مثالي للراحة والهدوء."
+   },
+   {
+    "q": "What was the first sound from his body that the narrator noticed?",
+    "choices": [
+     "His stomach digesting lunch",
+     "His neck bones clicking",
+     "His heartbeat"
+    ],
+    "answer": "His heartbeat",
+    "why": "كانت نبضات قلبه أول صوت جسدي انتبه إليه داخل الغرفة."
+   },
+   {
+    "q": "How long did the narrator stay inside the room?",
+    "choices": [
+     "One full hour",
+     "Seven minutes",
+     "One minute"
+    ],
+    "answer": "Seven minutes",
+    "why": "طلب الراوي الخروج ولوح لبيج بعد مرور سبع دقائق فقط."
+   }
+  ],
+  "words": [
+   {
+    "en": "disappear",
+    "ar": "يختفي"
+   },
+   {
+    "en": "heartbeat",
+    "ar": "نبض القلب"
+   },
+   {
+    "en": "relaxing",
+    "ar": "مريح"
+   },
+   {
+    "en": "silence",
+    "ar": "صمت"
+   },
+   {
+    "en": "stomach",
+    "ar": "معدة"
+   },
+   {
+    "en": "traffic",
+    "ar": "حركة المرور"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Line 21 violates Rule 2 by adding an explicit moralizing conclusion ('We never truly want total silence...').",
+    "'Unbearable' in line 16 is CEFR B2, above the requested A2 level.",
+    "The word 'heartbeat' in the vocabulary list did not appear verbatim in the story text."
+   ]
+  }
+ ]
+}

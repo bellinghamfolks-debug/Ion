@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Asking for assistance as a blind traveler",
+  "titleAr": "طلب المساعدة كمسافر كفيف",
+  "lines": [
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Mr. Majed? I'm Trish, from assistance. I've brought you a wheelchair.",
+    "ar": "السيد ماجد؟ أنا تريش من خدمة المساعدة. أحضرت لك كرسيًا متحركًا."
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "Hello, Trish. That's thoughtful, but it's my eyes that don't work. My legs are in excellent condition.",
+    "ar": "مرحبًا يا تريش. هذا لطف منك، لكن عينيّ هما اللتان لا تعملان. أما ساقاي ففي حالة ممتازة."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Oh, I do apologize. They only told me \"needs assistance\".",
+    "ar": "أعتذر جدًا. لم يقولوا لي سوى «يحتاج إلى مساعدة»."
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "It happens on every trip. If you don't mind, I'd rather hold your elbow and walk half a step behind.",
+    "ar": "يحدث ذلك في كل رحلة. إن لم تمانعي، أفضّل أن أمسك بمرفقك وأمشي خلفك بنصف خطوة."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Like this? Should I warn you about everything?",
+    "ar": "هكذا؟ هل أنبهك إلى كل شيء؟"
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "Just steps, narrow doors and moving walkways. I'll feel the turns through your arm.",
+    "ar": "الدرجات والأبواب الضيقة والممرات المتحركة فقط. سأحس بالانعطافات من ذراعك."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Security is ahead. They'll probably want your cane to go through the machine.",
+    "ar": "التفتيش أمامنا. سيطلبون غالبًا تمرير عصاك في الجهاز."
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "That's fine, as long as somebody hands it back to me and not to my neighbor.",
+    "ar": "لا بأس، بشرط أن يعيدها أحدهم إليّ أنا لا إلى من بجانبي."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "I'll stand on the other side and pass it to you myself.",
+    "ar": "سأقف في الجهة الأخرى وأناولك إياها بنفسي."
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "Thank you. One more thing: if people talk to you instead of me, would you let me answer?",
+    "ar": "شكرًا. أمر آخر: إن تحدث الناس إليك بدلًا مني، فهل تتركين لي الجواب؟"
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Do they really do that?",
+    "ar": "هل يفعلون ذلك حقًا؟"
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "\"Does he want a window seat?\" I've been standing right there.",
+    "ar": "«هل يريد مقعدًا بجانب النافذة؟» وأنا واقف هناك."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "Point taken. We've got forty minutes. Shall I leave you at the gate, or would you like a coffee first?",
+    "ar": "فهمت. أمامنا أربعون دقيقة. هل أتركك عند البوابة أم تود قهوة أولًا؟"
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "Coffee, if you'll join me. Then show me the nearest toilet and the gate desk, and I'll be fine on my own.",
+    "ar": "قهوة، إن شاركتني. ثم دليني على أقرب دورة مياه ومكتب البوابة، وسأتدبر أمري وحدي."
+   },
+   {
+    "speaker": "Helper",
+    "voice": "uk-female",
+    "text": "And when it's time to board?",
+    "ar": "وعندما يحين وقت الصعود؟"
+   },
+   {
+    "speaker": "Majed",
+    "voice": "us-male",
+    "text": "Ask them to call me early, and to tell the crew in Jeddah: an arm, please, and no wheelchair.",
+    "ar": "اطلبي منهم أن ينادوني مبكرًا، وأن يخبروا الطاقم في جدة: ذراع من فضلك، لا كرسي متحرك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Trish bring a wheelchair?",
+    "choices": [
+     "She had not been told what he needed.",
+     "Majed had asked for one.",
+     "The gate was very far from the entrance."
+    ],
+    "answer": "She had not been told what he needed.",
+    "why": "لم يُذكر لها إلا أنه يحتاج إلى مساعدة."
+   },
+   {
+    "q": "Which of these does Majed not need to be told about?",
+    "choices": [
+     "turns",
+     "steps",
+     "narrow doors"
+    ],
+    "answer": "turns",
+    "why": "قال إنه يحس بالانعطافات من ذراعها."
+   },
+   {
+    "q": "What annoys him when he travels with a helper?",
+    "choices": [
+     "People speak to the helper about him.",
+     "Helpers walk too slowly.",
+     "Nobody ever offers him a seat by the window."
+    ],
+    "answer": "People speak to the helper about him.",
+    "why": "يسأل الناس المرافق عنه وهو واقف أمامهم."
+   },
+   {
+    "q": "What does he ask Trish to do before she leaves?",
+    "choices": [
+     "show him two important places",
+     "carry his bag to the plane",
+     "call his family in Jeddah"
+    ],
+    "answer": "show him two important places",
+    "why": "طلب أن تدله على دورة المياه ومكتب البوابة."
+   }
+  ],
+  "words": [
+   {
+    "en": "wheelchair",
+    "ar": "كرسي متحرك"
+   },
+   {
+    "en": "assistance",
+    "ar": "مساعدة"
+   },
+   {
+    "en": "elbow",
+    "ar": "مرفق"
+   },
+   {
+    "en": "warn",
+    "ar": "ينبّه"
+   },
+   {
+    "en": "narrow",
+    "ar": "ضيق"
+   },
+   {
+    "en": "cane",
+    "ar": "عصا"
+   },
+   {
+    "en": "crew",
+    "ar": "طاقم"
+   },
+   {
+    "en": "board",
+    "ar": "يصعد إلى الطائرة"
+   }
+  ],
+  "goalAr": "تطلب مرافقًا في المطار وتوضح له الطريقة التي تناسبك، وترفض ما لا تحتاج إليه.",
+  "phrases": [
+   {
+    "en": "I'd rather hold your elbow",
+    "ar": "أفضّل أن أمسك بمرفقك"
+   },
+   {
+    "en": "walk half a step behind",
+    "ar": "أمشي خلفك بنصف خطوة"
+   },
+   {
+    "en": "Should I warn you about everything?",
+    "ar": "هل أنبهك إلى كل شيء؟"
+   },
+   {
+    "en": "as long as somebody hands it back to me",
+    "ar": "بشرط أن يعيدها أحدهم إليّ"
+   },
+   {
+    "en": "would you let me answer?",
+    "ar": "هل تترك لي الجواب؟"
+   },
+   {
+    "en": "Point taken.",
+    "ar": "فهمت قصدك."
+   },
+   {
+    "en": "I'll be fine on my own",
+    "ar": "سأتدبر أمري وحدي"
+   },
+   {
+    "en": "when it's time to board",
+    "ar": "عندما يحين وقت الصعود"
+   }
+  ],
+  "roleplay": "You are a blind traveler at an airport and the helper has brought a wheelchair you do not need; the tutor is the helper."
+ },
+ "log": []
+}

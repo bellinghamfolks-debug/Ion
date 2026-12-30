@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Explaining a technical idea simply",
+  "titleAr": "تبسيط فكرة تقنية",
+  "lines": [
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "Everybody tells me my photos are \"in the cloud\". Which cloud? What if it rains?",
+    "ar": "الجميع يقول لي إن صوري «في السحابة». أي سحابة؟ وماذا لو أمطرت؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "There's no real cloud, Grandpa. It just means someone else's computer.",
+    "ar": "لا توجد سحابة حقيقية يا جدي. المقصود حاسوب عند جهة أخرى."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "Someone else has my photos?",
+    "ar": "صوري عند شخص آخر؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Think of it like a storage room you rent across town.",
+    "ar": "تخيلها كمخزن تستأجره في الطرف الآخر من المدينة."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "I had one of those for my furniture.",
+    "ar": "كان عندي واحد لأثاثي."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Right. It wasn't in your house, but it was yours, and you had the key.",
+    "ar": "نعم. لم يكن في بيتك لكنه كان لك، ومعك المفتاح."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "And the key here is my password?",
+    "ar": "والمفتاح هنا هو كلمة المرور؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Yes. That's why you should never give it to anyone on the phone.",
+    "ar": "نعم. ولهذا يجب ألا تعطيها أي شخص على الهاتف أبدًا."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "What happens if my telephone falls in the sea?",
+    "ar": "ماذا يحدث إذا سقط هاتفي في البحر؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "You lose the telephone, not the pictures. You buy a new one, type the password, and they come back.",
+    "ar": "تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور فتعود."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "Then why do people lose their pictures?",
+    "ar": "لماذا يفقد الناس صورهم إذن؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Sometimes they delete one from the phone, and it disappears from the storage room too.",
+    "ar": "أحيانًا يحذفون صورة من الهاتف فتختفي من المخزن أيضًا."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "Hold on. So it isn't a second copy?",
+    "ar": "مهلًا. فهي ليست نسخة ثانية؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Not always. It often mirrors your phone. For the wedding photos, keep another copy at home.",
+    "ar": "ليس دائمًا. كثيرًا ما تكون مرآة لهاتفك. احتفظ في البيت بنسخة أخرى من صور الزفاف."
+   },
+   {
+    "speaker": "Grandpa",
+    "voice": "uk-male",
+    "text": "Two storage rooms for your grandmother. She'd like that.",
+    "ar": "مخزنان من أجل جدتك. كان ذلك سيعجبها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Hana compare the cloud to?",
+    "choices": [
+     "a rented storage room",
+     "a rainy day",
+     "a photo album"
+    ],
+    "answer": "a rented storage room",
+    "why": "شبهتها بمخزن مستأجر له مفتاح."
+   },
+   {
+    "q": "What plays the part of the key?",
+    "choices": [
+     "the password",
+     "the telephone",
+     "the photo"
+    ],
+    "answer": "the password",
+    "why": "كلمة المرور هي ما يفتح المخزن."
+   },
+   {
+    "q": "What does Grandpa discover near the end?",
+    "choices": [
+     "Deleting a photo may remove it everywhere.",
+     "His photos were never saved.",
+     "The cloud costs more than a new telephone."
+    ],
+    "answer": "Deleting a photo may remove it everywhere.",
+    "why": "حذف الصورة من الهاتف قد يحذفها من السحابة أيضًا."
+   },
+   {
+    "q": "What advice does Hana give for the wedding photos?",
+    "choices": [
+     "Save them in a second place.",
+     "Print them all this week.",
+     "Send them to a friend."
+    ],
+    "answer": "Save them in a second place.",
+    "why": "نصحته بنسخة أخرى في البيت."
+   }
+  ],
+  "words": [
+   {
+    "en": "cloud",
+    "ar": "سحابة"
+   },
+   {
+    "en": "storage room",
+    "ar": "مخزن"
+   },
+   {
+    "en": "rent",
+    "ar": "يستأجر"
+   },
+   {
+    "en": "furniture",
+    "ar": "أثاث"
+   },
+   {
+    "en": "password",
+    "ar": "كلمة المرور"
+   },
+   {
+    "en": "disappears",
+    "ar": "يختفي"
+   },
+   {
+    "en": "copy",
+    "ar": "نسخة"
+   },
+   {
+    "en": "mirrors",
+    "ar": "يعكس كالمرآة"
+   }
+  ],
+  "goalAr": "تشرح فكرة تقنية بتشبيه من الحياة اليومية، وتصحح الفهم الخاطئ.",
+  "phrases": [
+   {
+    "en": "It just means",
+    "ar": "المقصود به فقط"
+   },
+   {
+    "en": "Think of it like",
+    "ar": "تخيله كأنه"
+   },
+   {
+    "en": "That's why you should never",
+    "ar": "ولهذا يجب ألا"
+   },
+   {
+    "en": "What happens if",
+    "ar": "ماذا يحدث إذا"
+   },
+   {
+    "en": "type the password",
+    "ar": "اكتب كلمة المرور"
+   },
+   {
+    "en": "Hold on.",
+    "ar": "مهلًا."
+   },
+   {
+    "en": "Not always.",
+    "ar": "ليس دائمًا."
+   },
+   {
+    "en": "keep another copy",
+    "ar": "احتفظ بنسخة أخرى"
+   }
+  ],
+  "roleplay": "Explain what \"the cloud\" or \"a password\" is to someone who has never used a computer; the tutor is that person."
+ },
+ "log": []
+}

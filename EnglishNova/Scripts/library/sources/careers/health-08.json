@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Medication instructions as language practice",
+  "titleAr": "لغة تعليمات الدواء",
+  "lines": [
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "Here's your prescription. Have you taken this medicine before?",
+    "ar": "تفضلي وصفتك. هل تناولتِ هذا الدواء من قبل؟"
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "No, it's new. Could you go through the instructions with me?",
+    "ar": "لا، إنه جديد. هل تشرح لي التعليمات؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "Of course. The label says \"one tablet twice a day, with food\".",
+    "ar": "بالطبع. مكتوب على الملصق «قرص واحد مرتين يوميًا مع الطعام»."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "Does \"with food\" mean before the meal or after it?",
+    "ar": "هل «مع الطعام» تعني قبل الوجبة أم بعدها؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "During it, or just after. The idea is that your stomach isn't empty.",
+    "ar": "أثناءها أو بعدها مباشرة. المقصود ألا تكون معدتك فارغة."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "And \"twice a day\"? Can I take both in the morning?",
+    "ar": "و«مرتين يوميًا»؟ هل يمكنني أخذ القرصين معًا في الصباح؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "No, that means two separate times, for example breakfast and dinner.",
+    "ar": "لا، تعني وقتين منفصلين، كالفطور والعشاء مثلًا."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "I'm glad I asked. What does \"complete the course\" mean?",
+    "ar": "يسعدني أني سألت. ماذا تعني عبارة «أكمل العلاج»؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "It means you finish the whole box, even if you feel better on day three.",
+    "ar": "تعني أن تنهي العلبة كلها، حتى لو تحسنتِ في اليوم الثالث."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "And this part, \"may cause drowsiness\"?",
+    "ar": "وهذا الجزء، «قد يسبب النعاس»؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "Drowsiness is feeling sleepy. If that happens, you mustn't drive.",
+    "ar": "النعاس هو الشعور بالرغبة في النوم. إن حدث ذلك فلا يجوز أن تقودي."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "What should I do if I forget one?",
+    "ar": "ماذا أفعل إذا نسيت قرصًا؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "The leaflet answers that for each medicine. Call me if it isn't clear.",
+    "ar": "النشرة توضح ذلك لكل دواء. اتصلي بي إن لم تكن واضحة."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "The print on that leaflet is tiny. I use a screen reader.",
+    "ar": "الخط في تلك النشرة صغير جدًا. أنا أستخدم قارئ شاشة."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "uk-male",
+    "text": "There's a web page with the same text. I'll send you the link.",
+    "ar": "هناك صفحة على الإنترنت فيها النص نفسه. سأرسل إليك الرابط."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "And a rubber band on the box, please, so I know which one it is.",
+    "ar": "وضع رباطًا مطاطيًا على العلبة من فضلك كي أميزها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"twice a day\" mean on the label?",
+    "choices": [
+     "at two separate times",
+     "two tablets at the same time",
+     "every two days"
+    ],
+    "answer": "at two separate times",
+    "why": "أوضح الصيدلي أنها تعني وقتين منفصلين كالفطور والعشاء."
+   },
+   {
+    "q": "What does \"complete the course\" tell a patient?",
+    "choices": [
+     "to finish the whole box",
+     "to stop when better",
+     "to come back in three days"
+    ],
+    "answer": "to finish the whole box",
+    "why": "تعني إنهاء العلبة كلها حتى مع التحسن."
+   },
+   {
+    "q": "Why does Reem ask for a web page?",
+    "choices": [
+     "Her screen reader can read it.",
+     "She has lost the leaflet.",
+     "She wants a second opinion about it."
+    ],
+    "answer": "Her screen reader can read it.",
+    "why": "الخط صغير جدًا وهي تستخدم قارئ شاشة."
+   },
+   {
+    "q": "What is the rubber band for?",
+    "choices": [
+     "to recognize the box by touch",
+     "to keep the box closed",
+     "to count the tablets"
+    ],
+    "answer": "to recognize the box by touch",
+    "why": "تميز به العلبة باللمس."
+   }
+  ],
+  "words": [
+   {
+    "en": "prescription",
+    "ar": "وصفة طبية"
+   },
+   {
+    "en": "label",
+    "ar": "ملصق"
+   },
+   {
+    "en": "tablet",
+    "ar": "قرص"
+   },
+   {
+    "en": "stomach",
+    "ar": "معدة"
+   },
+   {
+    "en": "drowsiness",
+    "ar": "نعاس"
+   },
+   {
+    "en": "leaflet",
+    "ar": "نشرة"
+   },
+   {
+    "en": "separate",
+    "ar": "منفصل"
+   },
+   {
+    "en": "rubber band",
+    "ar": "رباط مطاطي"
+   }
+  ],
+  "goalAr": "تفهم جمل تعليمات الدواء وتسأل عنها. هذا تدريب لغوي؛ والمرجع دائمًا طبيبك أو الصيدلي.",
+  "phrases": [
+   {
+    "en": "Could you go through the instructions with me?",
+    "ar": "هل تشرح لي التعليمات؟"
+   },
+   {
+    "en": "twice a day",
+    "ar": "مرتين يوميًا"
+   },
+   {
+    "en": "with food",
+    "ar": "مع الطعام"
+   },
+   {
+    "en": "complete the course",
+    "ar": "أكمل العلاج"
+   },
+   {
+    "en": "may cause drowsiness",
+    "ar": "قد يسبب النعاس"
+   },
+   {
+    "en": "you mustn't drive",
+    "ar": "لا يجوز أن تقود"
+   },
+   {
+    "en": "What should I do if I forget one?",
+    "ar": "ماذا أفعل إذا نسيت واحدًا؟"
+   },
+   {
+    "en": "Call me if it isn't clear.",
+    "ar": "اتصل بي إن لم يكن واضحًا."
+   }
+  ],
+  "roleplay": "You are at a pharmacy and want to understand every word on a label; the tutor is the pharmacist. This is language practice only."
+ },
+ "log": []
+}

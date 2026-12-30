@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Whose Voice?",
+  "titleAr": "صوت من؟",
+  "lines": [
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "What would you like to achieve, Dmitri?",
+    "ar": "ماذا تود أن تحقق يا ديمتري؟"
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "I want to lose my accent. All of it. I want people to hear me and think, \"Boston.\"",
+    "ar": "أريد أن أتخلص من لهجتي. كلها. أريد أن يسمعني الناس فيظنوا أنني من بوسطن."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "I can help you with that. May I ask what happened?",
+    "ar": "أستطيع مساعدتك في ذلك. هل لي أن أسأل ماذا حدث؟"
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "Why does something have to have happened?",
+    "ar": "ولماذا يجب أن يكون قد حدث شيء؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "People rarely call me on an ordinary day.",
+    "ar": "نادرًا ما يتصل بي الناس في يوم عادي."
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "I gave a talk on bridges. I've built nine of them. The first question was, \"Where are you from?\"",
+    "ar": "ألقيت محاضرة عن الجسور. لقد بنيت تسعة منها. كان السؤال الأول: «من أين أنت؟»."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "And you felt that nobody had heard the bridges.",
+    "ar": "وشعرت أن أحدًا لم يسمع عن الجسور."
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "Yes. That is it exactly.",
+    "ar": "نعم. هذا هو بالضبط."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "There are two problems there, and only one of them is yours. Did anybody fail to understand you?",
+    "ar": "هنا مشكلتان، وواحدة منهما فقط تخصك. هل عجز أحد عن فهمك؟"
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "One word. I said \"steel\", and half the room heard \"still\".",
+    "ar": "كلمة واحدة. قلت «فولاذ» فسمعها نصف القاعة كلمة أخرى تعني «ما زال»."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "That we can fix in a week. It's about clarity: vowels, stress, where you pause. The rest is music.",
+    "ar": "هذه نصلحها في أسبوع. إنها مسألة وضوح: حروف العلة والنبر ومواضع الوقف. والباقي موسيقى."
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "But the music is what gives me away.",
+    "ar": "لكن الموسيقى هي التي تكشفني."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "It tells people that you learned to do something difficult in a second language. I wouldn't be in a hurry to delete that.",
+    "ar": "إنها تخبر الناس أنك تعلمت أن تفعل شيئًا صعبًا بلغة ثانية. ما كنت سأستعجل حذف ذلك."
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "You don't have to live with it.",
+    "ar": "لست أنتِ من يعيش بها."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "That's true, and it's your voice, so you'll decide. I only want you to choose it, and not to run from it.",
+    "ar": "هذا صحيح، وهو صوتك، فالقرار لك. أريد فقط أن تختاره لا أن تهرب منه."
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "My daughter says that when I speak like the television, she can't find me.",
+    "ar": "تقول ابنتي إنني حين أتكلم كالتلفاز لا تجدني."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-female",
+    "text": "How old is she?",
+    "ar": "كم عمرها؟"
+   },
+   {
+    "speaker": "Dmitri",
+    "voice": "us-male",
+    "text": "Seven. OK. Let's start with the steel, and we'll see about Boston.",
+    "ar": "سبع سنوات. حسنًا. لنبدأ بالفولاذ، ثم ننظر في أمر بوسطن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What upset Dmitri after his talk?",
+    "choices": [
+     "People focused on his origin.",
+     "Nobody asked any questions.",
+     "Some engineers criticized his bridges."
+    ],
+    "answer": "People focused on his origin.",
+    "why": "كان السؤال الأول من أين أنت لا عن الجسور."
+   },
+   {
+    "q": "What difference does the coach explain?",
+    "choices": [
+     "between being clear and sounding native",
+     "between writing and speaking",
+     "between Boston and New York speech"
+    ],
+    "answer": "between being clear and sounding native",
+    "why": "الوضوح شيء يمكن إصلاحه أما اللحن فليس خطأ."
+   },
+   {
+    "q": "What does his daughter's comment suggest?",
+    "choices": [
+     "He loses something when he imitates others.",
+     "She has never understood his first language well.",
+     "He watches too much television."
+    ],
+    "answer": "He loses something when he imitates others.",
+    "why": "حين يقلد غيره لا تجد أباها في صوته."
+   }
+  ],
+  "words": [
+   {
+    "en": "achieve",
+    "ar": "يحقق"
+   },
+   {
+    "en": "rarely",
+    "ar": "نادرًا"
+   },
+   {
+    "en": "clarity",
+    "ar": "وضوح"
+   },
+   {
+    "en": "vowels",
+    "ar": "حروف العلة"
+   },
+   {
+    "en": "gives me away",
+    "ar": "يكشفني"
+   }
+  ]
+ },
+ "log": []
+}

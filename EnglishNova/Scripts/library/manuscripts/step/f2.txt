@@ -1,0 +1,167 @@
+@f2-reading1|Why the Sea Is Salty
+P: Rain is almost free of salt, and rivers taste fresh. It seems strange, then, that the sea, which receives water from both, is salty. The explanation begins on land.
+P: Rainwater is slightly acidic. When it falls on rocks, it slowly breaks them down and carries away tiny amounts of minerals, including the elements that make up ordinary salt. Rivers bring these minerals to the sea. There is so little salt in a river that nobody can taste it, but rivers have been flowing for a very long time.
+P: The sea does not simply fill up, because the sun heats its surface and turns some of the water into vapor. The vapor rises, forms clouds and falls again as rain. The salt, however, stays behind. More arrives every year, while only the water leaves.
+P: Rivers are not the only source. On the floor of the ocean there are openings where hot water, rich in minerals, flows out of the rock. Underwater volcanoes add more.
+P: If this were the whole story, the sea would become saltier every year. In fact, its saltiness has stayed fairly steady for a very long period. Some of the salt is used by living things or becomes part of new rock on the sea floor, so the amount that is removed is roughly equal to the amount that arrives.
+?What question does the passage answer?|Where the salt in the sea comes from|How salt is used in the kitchen|Why some rivers are drying up now|How to make sea water drinkable|يشرح النص مصدر ملح البحر.
+?How does rain affect rocks?|It slowly breaks them down.|It covers them with salt.|It makes them harder.|It heats them.|ماء المطر حمضي قليلًا فيفتت الصخور ببطء.
+?Why can't people taste salt in a river?|There is too little of it.|The river is too cold.|The salt sinks to the bottom.|Plants in the river remove it.|كمية الملح في النهر قليلة جدًا.
+?What does "it" refer to in "nobody can taste it"?|salt|a river|rain|time|الحديث عن الملح القليل في النهر.
+?What happens to salt when sea water turns into vapor?|It remains in the sea.|It rises with the vapor.|It falls as rain.|It turns into cloud.|يصعد الماء بخارًا ويبقى الملح.
+?Which of these is another source of minerals?|openings in the ocean floor|clouds over the land|fresh water lakes|heat from the sun|ذُكرت فتحات في قاع المحيط يخرج منها ماء غني بالمعادن.
+?The word "steady" in the last paragraph means|not changing much|very high|difficult to measure|falling slowly|أي بقيت ثابتة تقريبًا.
+?Why does the sea not become saltier each year?|Salt is also being removed.|Rivers have stopped carrying any minerals.|Rain has become cleaner.|Volcanoes have become quiet.|ما يُزال من الملح يساوي تقريبًا ما يصل.
+?What can be inferred from the third paragraph?|Rain that comes from the sea is not salty.|The sea will soon be empty.|Clouds are made mostly of salt.|The sun makes rivers salty.|البخار ماء بلا ملح، لذلك يكون المطر عذبًا.
+?How is the passage organized?|a puzzle followed by an explanation|a story told from the end to the beginning|two opinions that disagree|a list of instructions|يبدأ بسؤال محيّر ثم يشرحه خطوة خطوة.
+@f2-reading2|The Silent Football
+P: A football match for blind players sounds different from any other. The crowd, which would normally shout from beginning to end, sits in silence. It may cheer only when a goal is scored. The reason is simple: the players find the ball by listening to it. Inside the ball there are small pieces of metal that rattle whenever it moves.
+P: Each team has four outfield players and a goalkeeper. The outfield players wear covers over their eyes, so that those who can see some light have no advantage. The goalkeeper can see, but must stay inside a small area. There are low boards along both sides of the field. They keep the ball in play, and players use the sound that returns from them to judge their position.
+P: Voices are as important as feet. A guide behind the opponents' goal calls out directions and distances to the attackers. A defender who moves toward the player with the ball must say "voy", a Spanish word meaning "I'm going". If he stays quiet, the referee stops the game, because two people running silently toward each other could be badly hurt.
+P: The sport has been part of the Paralympic Games since 2004. People who watch it for the first time often say that they close their eyes for a few minutes to understand it better. Most of them open their eyes again quickly. As one spectator put it, "I could not even find my own seat."
+?What is the passage mainly about?|how football is played by blind people|why football crowds are noisy|the long history of the Paralympic Games|how footballs are made|يشرح النص قواعد كرة القدم للمكفوفين.
+?Why must the crowd be quiet?|The players need to hear the ball.|The referee's voice is not very loud.|The match is shown on television.|The players dislike noise.|يجد اللاعبون الكرة بسماعها.
+?What makes the ball noisy?|metal pieces inside it|a small radio|the boards|the grass|في داخلها قطع معدنية تُصدر صوتًا عند الحركة.
+?Why do outfield players cover their eyes?|to make the game fair|to protect them from the ball|to help them concentrate|to show which team they are on|حتى لا يستفيد من يرى بعض الضوء.
+?What is special about the goalkeeper?|He is able to see.|He can leave his area at any time.|He calls "voy".|He wears a cover on his eyes.|حارس المرمى مبصر لكنه يلتزم بمنطقة صغيرة.
+?How do the boards help the players?|They reflect sound.|They show the score.|They stop the wind.|They mark the time.|يستعمل اللاعبون الصوت المرتد منها لمعرفة موقعهم.
+?When must a defender say "voy"?|when he approaches the player with the ball|when he scores a goal|when he loses the ball|when the referee comes near to the ball|يجب أن يعلن اقترابه من حامل الكرة.
+?What is the purpose of the rule about "voy"?|to prevent injuries|to save time|to teach Spanish|to confuse the attackers|الجري بصمت نحو لاعب آخر قد يؤذي الاثنين.
+?The word "spectator" in the last paragraph means a person who|watches|plays|trains a team|sells tickets|المتفرج الذي يشاهد المباراة.
+?What does the final quotation suggest?|The players' skill is harder than it seems.|The stadium was badly built.|The match was boring.|The seats in the stadium were not numbered.|أدرك المتفرج صعوبة ما يفعله اللاعبون حين أغمض عينيه.
+@f2-reading3|What a Library Lends
+P: Ask someone what a library is for, and the answer will almost certainly be books. Yet in a growing number of towns the most popular item on the shelf is not a novel but an electric drill. The reasoning behind this is hard to dispute. A drill is expensive, takes up space, and in most homes is used for only a few minutes in its entire life. It makes little sense for every family in a street to own one.
+P: Collections of this kind are often called "libraries of things". Some are run by volunteers in an old shop; others are part of a public library. Members borrow a tent for a weekend, a sewing machine for a month, or a set of large cooking pots for a wedding. Before an item goes back on the shelf, someone checks that it is clean and safe.
+P: The system has its difficulties. Borrowed objects come back broken more often than borrowed books do, and repairing them takes skill as well as money. Demand is uneven too: everybody wants the carpet cleaner in spring, and nobody wants it in the summer. Organizers must also think about insurance, since a ladder can cause more harm than a dictionary.
+P: Those who support the idea point to benefits that do not appear in the accounts. In one town, a retired carpenter who came to return a saw stayed to show a young couple how to use it. He now teaches a class there every Saturday. The object was borrowed, but the knowledge was given away.
+P: It would be a mistake to see this as a break with tradition. Libraries were created because books were once too costly for ordinary people to buy, and sharing them was the only practical solution. Lending a drill follows exactly the same logic. What has changed is not the purpose of the library, only the shape of what is on the shelf.
+?What is the writer's main argument?|Lending objects continues the original purpose of libraries.|Libraries should stop lending books.|Everyone should learn to use tools.|Volunteers manage libraries much better than governments do.|يختم الكاتب بأن المنطق واحد وأن الغاية لم تتغير.
+?Why is a drill given as an example?|It is costly but rarely used.|It is easy to repair.|It is dangerous in the home.|It is popular with families.|غالٍ ويشغل مكانًا ولا يُستعمل إلا دقائق.
+?The word "dispute" in the first paragraph is closest in meaning to|argue against|describe|remember|pay for|أي يصعب الاعتراض على هذا المنطق.
+?What happens before an item is lent again?|It is inspected.|It is sold.|It is painted.|It is insured for a month.|يتحقق شخص من أنه نظيف وآمن.
+?What does the carpet cleaner illustrate?|Demand changes with the seasons.|Cleaning machines often break.|Members forget to return things.|Some objects are far too heavy for people to borrow.|يطلبه الجميع في الربيع ولا يطلبه أحد في الصيف.
+?Why does the writer compare a ladder with a dictionary?|to show why insurance matters|to show that books are heavier|to explain how items are arranged|to suggest that ladders are cheaper than books|السلم قد يسبب أذى أكبر، لذلك يلزم التأمين.
+?What does "The object was borrowed, but the knowledge was given away" mean?|People gained something they did not have to return.|The carpenter lost his saw.|The carpenter's class was too expensive for young people.|The young couple kept the tool.|أعيد المنشار، أما ما تعلمه الزوجان فبقي لهما.
+?What does "them" refer to in "sharing them was the only practical solution"?|books|libraries|ordinary people|costs|الحديث عن الكتب التي كانت غالية على الناس.
+?Which benefit would "not appear in the accounts"?|people learning from one another|money saved on repairs|the price of membership|the number of tents|فوائد لا تُقاس بالمال، مثل نقل الخبرة.
+?How does the writer feel about libraries of things?|generally positive but aware of problems|strongly opposed|completely uninterested|worried that they will soon replace ordinary shops|يعرض الصعوبات بوضوح لكنه يدافع عن الفكرة.
+@f2-reading4|The Price on the Door
+P: A small bakery and a large supermarket may sell what appears to be the same loaf, yet the bakery's price is often twice as high. Customers who notice this sometimes conclude that the baker is greedy. A look at the figures suggests otherwise.
+P: Begin with buying. A supermarket orders flour by the truckload and can demand a discount; a bakery that buys twenty sacks a month has no such power. Then there is rent. A large shop spreads the cost of its building over thousands of products, so that each loaf carries only a fraction of it. The baker may have thirty products at most, and each must carry a much greater share.
+P: Supermarkets also enjoy an advantage that is less obvious. They can afford to sell bread at almost no profit, or even at a loss, because bread brings people through the door. A customer who comes for a cheap loaf usually leaves with coffee, cheese and washing powder as well. Economists call such a product a "loss leader". For the bakery, bread is not the bait; it is the whole business.
+P: Why, then, have small shops not vanished altogether? Some have, of course. Those that survive tend to offer something that cannot be reduced to a price. The baker remembers that a certain customer cannot eat nuts, puts aside the last loaf for someone who is always late, and knows which bread will still be good on the third day. These are services, although nobody prints them on the bill.
+P: There is a limit to such loyalty. If the difference in price grows too wide, even fond customers drift away, a little ashamed, to the larger shop. A wise baker therefore does not try to compete on the cheapest loaf, a contest he is bound to lose. He makes the bread that the supermarket cannot make, and explains to his customers, without complaining, what it costs to do so.
+?What is the passage mainly concerned with?|why small shops charge more and how they survive|how to bake bread more cheaply|why supermarkets should not be allowed to sell bread|how customers can save money|يفسر النص فرق السعر ثم سبب بقاء المتاجر الصغيرة.
+?What do some customers wrongly believe?|that the baker wants too much profit|that the loaves are different|that supermarkets always sell old bread|that flour is expensive|يظنون أن الخباز جشع.
+?Why does a supermarket pay less for flour?|It buys in very large quantities.|It uses flour of poor quality.|It owns the factory.|It pays every month.|الشراء بالشاحنات يمنحه قدرة على طلب الخصم.
+?What does the passage say about rent?|A shop with few products feels it more in each price.|Supermarkets do not have to pay any for their buildings.|It is the same for every business.|It rises each time bread is sold.|كلما قلّت المنتجات زاد نصيب كل منها من الإيجار.
+?What is a "loss leader"?|a product sold cheaply to attract customers|a shop that is losing money|a manager whose mistakes cost the shop money|a type of inexpensive flour|يُباع بلا ربح ليدخل الناس المتجر ويشتروا غيره.
+?The word "bait" in the third paragraph suggests something that|attracts|damages|decorates|replaces|الطُّعم هو ما يجذب.
+?Which service is mentioned in the passage?|remembering what a customer must avoid|delivering bread to the door|printing a detailed bill|giving free bread to customers who arrive late|يتذكر الخباز أن زبونًا معينًا لا يأكل المكسرات.
+?Why might some customers feel "a little ashamed"?|They have left a shop they like.|They cannot pay the bill.|They have insulted the baker by mistake.|They arrive too late.|يتركون متجرًا يحبونه بسبب السعر.
+?What does the writer advise bakers to do?|offer bread that is different and explain its cost|sell the cheapest loaf in town|complain to the supermarket|increase the number of products until it reaches thousands|ينصح بصنع ما لا يستطيع المتجر الكبير صنعه وبشرح تكلفته.
+?What can be inferred about a baker who competes only on price?|He will probably fail.|He will gain loyal customers.|He will soon own a supermarket.|He will need more rooms.|قال الكاتب إنها منافسة لا بد أن يخسرها.
+@f2-structure1
+?My parents ____ married for thirty years next month.|will have been|are|have|will being|مدة تكتمل في المستقبل، فنستعمل المستقبل التام.
+?There isn't ____ milk left in the fridge.|any|some|no|many|في النفي مع غير المعدود نستعمل any.
+?She asked me where ____.|I lived|did I live|do I live|lived I|في السؤال غير المباشر يعود ترتيب الجملة الخبرية.
+?The film was so ____ that I fell asleep.|boring|bored|bore|boringly|الشيء الذي يسبب الملل boring، ومن يشعر به bored.
+?He drives ____ than his brother.|more carefully|more careful|carefully|careful|نصف الفعل بظرف في صيغة المقارنة.
+?We have to be there ____ time, or they will close the doors.|on|in the|at|by the|التعبير on time يعني في الموعد المحدد.
+?Would you like ____ a cup of tea?|to have|having|have|had|بعد would like يأتي to مع الفعل.
+?The keys ____ on the table this morning, but now they are gone.|were|was|are|have been|الفاعل جمع والزمن ماضٍ.
+?This is the house ____ my grandfather was born.|where|which|that he|who|للمكان الذي وقع فيه الحدث نستعمل where.
+?I haven't finished my homework ____.|yet|already|still|ever|تأتي yet في آخر الجملة المنفية.
+?You look tired. You ____ go to bed early tonight.|should|would|are|ought|النصيحة بـ should، أما ought فتحتاج إلى to.
+?The windows ____ every month by a man from the village.|are cleaned|clean|are cleaning|cleaned|النوافذ تُنظَّف، فنستعمل المبني للمجهول في المضارع.
+?My phone stopped working, ____ I bought a new one.|so|because|but|although|الجملة الثانية نتيجة للأولى.
+?There were only ____ people at the meeting, so we finished early.|a few|a little|much|any|الناس معدودون فنستعمل a few.
+?She ____ to the gym three times a week.|goes|go|going|is go|عادة متكررة مع she في المضارع البسيط.
+@f2-structure2
+?____ I known you were coming, I would have baked a cake.|Had|If|Have|Should|حُذفت if فانقلب الترتيب وبدأت الجملة بـ Had.
+?The new bridge, ____ took six years to build, opens today.|which|that|where|it|جملة معترضة بين فاصلتين عن شيء، فنستعمل which.
+?I regret ____ you that your application was not successful.|to inform|informing|inform|to informing|التعبير الرسمي regret to inform لإبلاغ خبر سيئ الآن.
+?No sooner had we sat down ____ the music began.|than|when|that|as|التركيب الصحيح No sooner ... than.
+?She insisted ____ for everyone's lunch.|on paying|to pay|paying|for paying|الفعل insist يتبعه on ثم فعل مع ing.
+?He speaks as if he ____ everything, but he doesn't.|knew|know|has known|knowing|بعد as if لأمر غير حقيقي نستعمل صيغة الماضي.
+?The police ____ looking for a man in a gray coat.|are|is|has|was been|كلمة police جمع في الإنجليزية.
+?It was ____ boring a speech that half the audience left.|so|such|too|very|الترتيب so مع صفة ثم a واسم، أما such فتأتي قبل a.
+?You ____ have shouted at him; he had done nothing wrong.|shouldn't|mustn't|couldn't|wouldn't|لوم على فعل ماضٍ: shouldn't have مع التصريف الثالث.
+?The children were made ____ their rooms.|to clean|clean|cleaning|cleaned|في المبني للمجهول يعود to بعد make.
+?____ of the two answers is correct; both are wrong.|Neither|None|Either|Both|لنفي الاثنين معًا نستعمل Neither.
+?He is said ____ the richest man in the region.|to be|being|that he is|be|بعد is said يأتي to مع الفعل.
+?The sooner you start, the ____ you will finish.|sooner|soonest|soon|more soon|التركيب the مع المقارنة مكررًا مرتين.
+?Only after the guests had left ____ the broken window.|did we notice|we noticed|we did notice|noticed we|بعد Only after في أول الجملة ينقلب الترتيب في الجملة الرئيسية.
+?I'd rather you ____ smoke in the car.|didn't|don't|not|won't|بعد would rather مع فاعل آخر نستعمل صيغة الماضي.
+@f2-listening
+#At the Lost Property Office
+=Clerk:ukf, Student:ym
+Student: Hi, I left a black backpack on the number twelve bus this morning. | مرحبًا، تركت حقيبة ظهر سوداء في الحافلة رقم اثني عشر هذا الصباح.
+Clerk: We've had four black backpacks today. What's inside yours? | وصلتنا اليوم أربع حقائب سوداء. ماذا في حقيبتك؟
+Student: A laptop, a chemistry book and half a cheese sandwich. | حاسوب محمول وكتاب كيمياء ونصف شطيرة جبن.
+Clerk: This one has the book and the sandwich, but there's no laptop in it. | في هذه الكتاب والشطيرة، لكن ليس فيها حاسوب.
+Student: Oh no! Wait. I lent the laptop to my sister last night. | يا إلهي! مهلًا. لقد أعرت الحاسوب لأختي الليلة الماضية.
+Clerk: Then this must be yours. Sign here, and please take the sandwich with you. | إذن لا بد أنها حقيبتك. وقّع هنا، وخذ الشطيرة معك من فضلك.
+?Where did the student leave his bag?|on a bus|in a classroom|at his sister's house|in a café|تركها في الحافلة رقم اثني عشر.
+?Why does the clerk ask what is inside?|Several similar bags were found.|She is looking for food.|The bag is locked.|She wants to know who can repair the laptop.|وصلت أربع حقائب سوداء في اليوم نفسه.
+?Where is the laptop?|with his sister|in another bag|still on the number twelve bus|at the office|تذكّر أنه أعارها إياه الليلة الماضية.
+?What does the clerk ask him to do?|sign his name|come back later|pay a small amount|call the bus driver|قالت Sign here.
+#A Museum Announcement
+=Voice:ukm
+Voice: Ladies and gentlemen, the museum will close in thirty minutes. | سيداتي وسادتي، سيغلق المتحف بعد ثلاثين دقيقة.
+Voice: The shop on the ground floor will remain open for an extra quarter of an hour. | وسيبقى المتجر في الطابق الأرضي مفتوحًا ربع ساعة إضافية.
+Voice: If you have borrowed an audio guide, please return it to the desk by the exit, not to the ticket office. | إذا استعرت جهاز الإرشاد الصوتي فأعده إلى المكتب القريب من المخرج، لا إلى مكتب التذاكر.
+Voice: Tomorrow the second floor will be closed while the lights are repaired. | غدًا سيُغلق الطابق الثاني أثناء إصلاح الأضواء.
+Voice: Visitors who come tomorrow will therefore pay half price. | لذلك سيدفع زوار الغد نصف السعر.
+?When will the shop close?|forty-five minutes from now|thirty minutes from now|fifteen minutes from now|an hour from now|يغلق المتحف بعد ثلاثين دقيقة والمتجر بعده بربع ساعة.
+?Where should audio guides be returned?|near the exit|at the ticket office|in the shop|on the second floor|إلى المكتب القريب من المخرج.
+?Why will part of the museum be closed tomorrow?|The lights need repair.|A new exhibition is arriving soon.|There are too few guides.|It is a holiday.|يُصلحون أضواء الطابق الثاني.
+?What is different for tomorrow's visitors?|Their tickets will be cheaper.|They will get a free guide.|They can stay for a longer time.|They must book early.|يدفعون نصف السعر.
+#Choosing a Course
+=Adviser:usf, Tom:ym
+Adviser: You've put down photography and accounting, Tom. That's an unusual pair. | اخترت التصوير والمحاسبة يا توم. هذا ثنائي غير مألوف.
+Tom: I love photography, but my father says accounting will feed me. | أحب التصوير، لكن أبي يقول إن المحاسبة هي التي ستطعمني.
+Adviser: And what do you say? | وماذا تقول أنت؟
+Tom: I say most photographers I know can't manage their money. | أقول إن معظم المصورين الذين أعرفهم لا يحسنون إدارة أموالهم.
+Adviser: That's a clever way to look at it. You could take both in the first year. | هذه نظرة ذكية. يمكنك دراسة الاثنين في السنة الأولى.
+Tom: Wouldn't that be too much work? | ألن يكون ذلك عملًا كثيرًا؟
+Adviser: Accounting is mornings only, and photography is mostly projects. The hard month is May, when both have exams. | المحاسبة صباحًا فقط، والتصوير معظمه مشاريع. الشهر الصعب هو مايو، ففيه امتحانات الاثنين.
+Tom: I can live with one bad month. | يمكنني احتمال شهر واحد سيئ.
+?What does Tom's father prefer?|accounting|photography|both subjects|neither subject|يرى الأب أن المحاسبة تضمن الرزق.
+?How does Tom connect the two subjects?|Photographers need to handle money.|Accountants need good pictures for reports.|Both are taught in the morning.|Both have easy exams.|يرى أن معظم المصورين لا يحسنون إدارة المال.
+?What does the adviser suggest?|studying both for a year|changing to another college|choosing only one|starting in May|قالت You could take both in the first year.
+?Why will May be difficult?|There are exams in both subjects.|There are no classes.|The projects begin.|The mornings are busier than usual.|امتحانات المادتين تقع في مايو.
+#A Voicemail from a Neighbor
+=Neighbor:ukf
+Neighbor: Hi, it's Joan from downstairs. Don't worry, nothing is broken. | مرحبًا، معك جوان من الطابق الأسفل. لا تقلق، لم ينكسر شيء.
+Neighbor: A delivery man left a very large box for you, and it was sitting in the rain, so I took it in. | ترك عامل توصيل صندوقًا كبيرًا جدًا لك، وكان تحت المطر، فأدخلته.
+Neighbor: It's in my hallway, and I have to climb over it to reach the kitchen. | إنه في ممر بيتي، وعليّ أن أتخطاه لأصل إلى المطبخ.
+Neighbor: I'm out until seven, but my son is at home if you want it sooner. | أنا في الخارج حتى السابعة، لكن ابني في البيت إن أردته قبل ذلك.
+Neighbor: Bring a friend. I tried to lift it, and now I'm sitting on ice. | أحضر صديقًا معك. حاولت رفعه، وأنا الآن أضع الثلج على ظهري.
+?Why did Joan take the box inside?|It was getting wet.|It was open.|It had her own name and address on it.|It was blocking the street.|كان الصندوق تحت المطر.
+?What problem does the box cause her?|It blocks the way to the kitchen.|It smells bad.|It makes a noise.|It has damaged the floor.|عليها أن تتخطاه لتصل إلى المطبخ.
+?Who can hand over the box before seven?|her son|the delivery man|a friend|nobody|ابنها في البيت.
+?Why should the listener bring a friend?|The box is heavy.|The house is far.|The door is locked.|Joan needs a doctor.|آذت نفسها حين حاولت رفعه.
+#A Short Talk on Remembering Names
+=Speaker:usm
+Speaker: If you forget people's names, your memory is probably not the problem. | إذا كنت تنسى أسماء الناس، فالأغلب أن ذاكرتك ليست هي المشكلة.
+Speaker: Most of us never hear the name in the first place, because we are busy planning what to say next. | معظمنا لا يسمع الاسم أصلًا، لأننا مشغولون بالتفكير فيما سنقوله.
+Speaker: So the first step is to stop and listen for one second. | الخطوة الأولى إذن أن تتوقف وتستمع ثانية واحدة.
+Speaker: The second is to use the name at once: "Good to meet you, Farah." | والثانية أن تستعمل الاسم فورًا: «سررت بلقائك يا فرح».
+Speaker: Then connect it to something about the person, perhaps the voice or the job, and not only the face. | ثم اربطه بشيء في الشخص، كصوته أو عمله، لا بوجهه فقط.
+Speaker: And if you still forget? Say so. "Tell me your name again" is a compliment, because it means you want to know. | وإن نسيت مع ذلك؟ قل ذلك. «ذكّرني باسمك» مجاملة، لأنها تعني أنك تريد أن تعرف.
+?According to the speaker, why do we forget names?|We do not really listen to them.|We meet too many people.|Most names are too long to remember.|We are getting older.|ننشغل بما سنقوله فلا نسمع الاسم أصلًا.
+?What is the second step?|saying the name immediately|writing the name down|looking carefully at the person's face|asking for a phone number|استعمال الاسم فورًا في الجملة.
+?What does the speaker advise us to connect the name with?|a detail about the person|the name of a city|a song|the day of the week|مثل الصوت أو العمل.
+?How does the speaker view asking for a name again?|as something positive|as very rude|as a sign of illness|as a waste of time|وصفه بأنه مجاملة لأنه يدل على الاهتمام.
+@f2-analysis
+?Which sentence is correct?|There are fewer cars on Fridays.|There are less cars on Fridays.|There is fewer cars on Fridays.|There are few cars than on Fridays.|السيارات معدودة فنستعمل fewer مع فعل جمع.
+?Which sentence contains a mistake?|He enjoys to read before bed.|She wants to learn French.|They decided to stay.|We agreed to wait.|الفعل enjoy يتبعه فعل مع ing.
+?Choose the best connector: "Fresh fruit is healthy; ____, it is cheap in summer."|moreover|however|otherwise|instead|الجملة الثانية تضيف ميزة أخرى فنستعمل moreover.
+?Which is the best opening sentence for a paragraph about learning to swim?|Learning to swim is easier when you follow a few simple steps.|Finally, try to swim without help.|Second, practice breathing in the water.|For example, my cousin did this last year.|الجملة الافتتاحية تقدّم الفكرة العامة قبل الخطوات.
+?Which sentence has the correct word order?|I have never seen such a clean kitchen.|I never have seen a such clean kitchen.|Never I have seen such a clean kitchen.|I have seen never such clean a kitchen.|تأتي never بين المساعد والفعل، وsuch قبل a.
+?Which sentence is a complete sentence?|The shop near my house sells fresh bread.|Because the shop near my house.|Selling fresh bread near my house.|The shop that sells fresh bread near my house.|وحدها فيها فاعل وفعل ومعنى تام.
+?Which is the best order? 1. As a result, she missed the bus. 2. Rana woke up late. 3. She had to take a taxi.|2, 1, 3|1, 2, 3|3, 2, 1|2, 3, 1|تأخرت في النوم، ففاتتها الحافلة، فركبت سيارة أجرة.
+?Which sentence avoids repeating the same idea?|The free gift surprised us.|The free gift that cost nothing surprised us.|The gift, which was free, cost us nothing at all.|We were surprised by the unexpected surprise.|كلمة free تكفي، والبقية تكرر المعنى.
+?Where should the period go? "The rain stopped we went outside"|after "stopped"|after "rain"|after "we"|after "went"|تنتهي الجملة الأولى عند stopped وتبدأ بعدها جملة جديدة.
+?Which sentence is the most polite way to refuse an invitation?|Thank you for asking me, but I'm afraid I can't come.|No, I don't want to.|I can't. Ask someone else.|Maybe, but probably not, I don't know.|الشكر ثم اعتذار واضح هو الأكثر لباقة.

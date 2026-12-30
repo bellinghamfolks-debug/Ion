@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Using Say, Tell, Speak, and Talk",
+  "titleAr": "الفرق بين الأفعال: say و tell و speak و talk",
+  "level": "A2",
+  "arabicWay": "في العربية، يعبر فعل واحد مثل «قال» عن نقل الكلام والإخبار معاً، فنقول «قال كلمة» و«قال لي الخبر». كما يؤدي الفعلان «تكلم» و«تحدث» المعنى نفسه غالباً، فنقول «أتحدث الإنجليزية» أو «أتحدث مع أخي».",
+  "englishWay": "تفرق الإنجليزية بدقة بين هذه الأفعال الأربعة: نستخدم say للتركيز على الكلمات المنطوقة، ولا يتبعها مفعول للشخص مباشرة. أما tell فتتطلب ذكر الشخص الذي يتلقى المعلومة (tell someone). ونستخدم speak في المواقف الرسمية وللإشارة إلى التحدث باللغات، بينما نستخدم talk لتبادل الأحاديث الودية وغير الرسمية.",
+  "mistakes": [
+   {
+    "wrong": "Khalid said me to wait outside.",
+    "right": "Khalid told me to wait outside.",
+    "whyAr": "لا يأتي بعد say مفعول به يدل على شخص مباشرة؛ نستخدم tell مع توجيه التعليمات أو إخبار شخص بشيء."
+   },
+   {
+    "wrong": "She told that the shop was closed.",
+    "right": "She said that the shop was closed.",
+    "whyAr": "يحتاج الفعل tell إلى ذكر المستمع أولاً (مثل told us)، وإذا لم نذكر من استمع للخبر نستخدم say."
+   },
+   {
+    "wrong": "My grandmother talks four languages fluently.",
+    "right": "My grandmother speaks four languages fluently.",
+    "whyAr": "عند الحديث عن اللغات والقدرة على النطق بها، نستخدم الفعل speak دائماً ولا نستعمل talk."
+   },
+   {
+    "wrong": "Can you say me your phone number?",
+    "right": "Can you tell me your phone number?",
+    "whyAr": "نستخدم tell عند طلب معلومة أو توجيهها لشخص، بينما تركز say على نطق الكلمات ذاتها."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Mona said she was too tired to go out.",
+    "ar": "قالت منى إنها متعبة جداً ولا تستطيع الخروج."
+   },
+   {
+    "en": "Could you tell the children a bedtime story?",
+    "ar": "هل يمكنك أن تحكي للأطفال قصة قبل النوم؟"
+   },
+   {
+    "en": "The doctor needs to speak to your father about the test results.",
+    "ar": "يحتاج الطبيب إلى التحدث مع والدك بشأن نتائج الفحوصات."
+   },
+   {
+    "en": "We sat in the garden and talked about our school days.",
+    "ar": "جلسنا في الحديقة وتحدثنا عن أيام المدرسة."
+   },
+   {
+    "en": "Always tell the truth, even when it feels difficult.",
+    "ar": "قل الحقيقة دائماً، حتى لو بدا الأمر صعباً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hassan didn't ____ anyone about his new job yet.",
+    "choices": [
+     "say",
+     "tell",
+     "speak"
+    ],
+    "answer": "tell",
+    "why": "جاء بعد الفراغ اسم شخص (anyone)، والفعل tell هو الذي يتبعه مباشرة الشخص المخبر."
+   },
+   {
+    "q": "Excuse me, does anyone in this office ____ Arabic?",
+    "choices": [
+     "talk",
+     "speak",
+     "tell"
+    ],
+    "answer": "speak",
+    "why": "نستخدم speak دائماً عند الإشارة إلى إتقان اللغات أو التحدث بها."
+   },
+   {
+    "q": "Tariq forgot to ____ goodbye before leaving the house.",
+    "choices": [
+     "say",
+     "tell",
+     "talk"
+    ],
+    "answer": "say",
+    "why": "تأتي say في العبارات الاصطلاحية الخاصة بالتحيات والوداع، مثل say goodbye و say hello."
+   },
+   {
+    "q": "Please stop ____! I am trying to read.",
+    "choices": [
+     "talking",
+     "saying",
+     "telling"
+    ],
+    "answer": "talking",
+    "why": "نستخدم talk للإشارة إلى فعل الكلام أو الدردشة بشكل عام، ولا تحتاج إلى مفعول به، بينما say و tell تحتاجان إلى كلام محدد لنقله."
+   },
+   {
+    "q": "Our teacher ____ that the exam starts at nine sharp.",
+    "choices": [
+     "said",
+     "told",
+     "talked"
+    ],
+    "answer": "said",
+    "why": "تبدأ الجملة المنقولة بكلمة that مباشرة دون وجود مفعول يدل على شخص، لذا نختار said."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Q4 had two defensible answers ('spoke' and 'talked' both work perfectly well in 'we spoke/talked for two hours').",
+    "Some Arabic translations were slightly too literary for A2 everyday speech ('تقص', 'تجاذبنا أطراف الحديث').",
+    "Example 1 felt a bit stiff ('arrive before sunset'); updated to a more common everyday situation."
+   ]
+  }
+ ]
+}

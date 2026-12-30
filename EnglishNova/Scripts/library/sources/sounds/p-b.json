@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "Distinguishing P and B",
+  "titleAr": "الفرق بين صوتي P و B",
+  "howAr": [
+   "أطبق شفتيك معاً لحبس الهواء خلفهما، كما تفعل تماماً عند نطق حرف الباء.",
+   "لإنتاج صوت B، استخدم أوتارك الصوتية وافتح شفتيك، ليخرج الهواء بهدوء.",
+   "لإنتاج صوت P، لا تستخدم أوتارك الصوتية؛ بل افتح شفتيك بسرعة ودع الهواء يندفع كنفخة قوية.",
+   "حافظ على لسانك مسترخياً في قاع الفم أثناء نطق الصوتين."
+  ],
+  "testAr": "ضع راحة يدك قريباً من فمك وانطق الكلمتين بالتناوب. مع صوت P ستشعر بدفقة هواء تصطدم بيدك، بينما مع صوت B لن تشعر بذلك. يمكنك أيضاً وضع إصبعين على مقدمة حنجرتك؛ ستشعر باهتزاز واضح مع B، وبسكون تام مع P.",
+  "pairs": [
+   {
+    "a": "pin",
+    "b": "bin",
+    "aAr": "دبوس",
+    "bAr": "سلة مهملات"
+   },
+   {
+    "a": "pat",
+    "b": "bat",
+    "aAr": "يربت",
+    "bAr": "مضرب"
+   },
+   {
+    "a": "pear",
+    "b": "bear",
+    "aAr": "كمثرى",
+    "bAr": "دب"
+   },
+   {
+    "a": "pack",
+    "b": "back",
+    "aAr": "يحزم",
+    "bAr": "ظهر"
+   },
+   {
+    "a": "pie",
+    "b": "buy",
+    "aAr": "فطيرة",
+    "bAr": "يشتري"
+   },
+   {
+    "a": "pill",
+    "b": "bill",
+    "aAr": "حبة دواء",
+    "bAr": "فاتورة"
+   },
+   {
+    "a": "park",
+    "b": "bark",
+    "aAr": "متنزه",
+    "bAr": "ينبح"
+   },
+   {
+    "a": "cap",
+    "b": "cab",
+    "aAr": "قبعة",
+    "bAr": "سيارة أجرة"
+   },
+   {
+    "a": "rope",
+    "b": "robe",
+    "aAr": "حبل",
+    "bAr": "رداء"
+   },
+   {
+    "a": "cup",
+    "b": "cub",
+    "aAr": "كوب",
+    "bAr": "شبل"
+   }
+  ],
+  "words": [
+   "problem",
+   "backpack",
+   "publish",
+   "passport",
+   "probable",
+   "blanket",
+   "pocket",
+   "public",
+   "republic",
+   "blueprint"
+  ],
+  "sentences": [
+   "Put the blue blanket into your backpack before we leave.",
+   "Can you help Bob pick up that big paper box?",
+   "My brother bought a brown teapot from the corner market.",
+   "Peter dropped his bus pass on the pavement.",
+   "Nobody told me about the picnic in the park.",
+   "The baker baked fresh peach pies this morning."
+  ],
+  "twister": "Peter packed baked beans in Bob's purple backpack."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Used non-metric measurements ('one inch') which are unnatural in Arabic.",
+    "Used literal idioms ('Adam's apple') instead of standard anatomical terms.",
+    "Over-translated simple verbs in the minimal pairs ('يحزم حقيبته' instead of just 'يحزم').",
+    "Slight wordiness in the Arabic instructions."
+   ]
+  }
+ ]
+}

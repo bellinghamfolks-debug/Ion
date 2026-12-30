@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Verbs with Fixed Prepositions",
+  "titleAr": "حروف الجر الثابتة بعد الأفعال",
+  "level": "A2",
+  "arabicWay": "في العربية يتعدى الفعل إلى مفعوله أحياناً بغير حرف جر، فنقول مثلاً: «أنتظرُ الحافلة»، أو يتعدى بحرف يختلف عن الإنجليزية.",
+  "englishWay": "في الإنجليزية ترتبط أفعال شائعة بحروف جر محددة يجب ذكرها دائماً قبل المفعول به، مثل wait for وlisten to، ولا يجوز حذفها.",
+  "mistakes": [
+   {
+    "wrong": "Can you wait me outside?",
+    "right": "Can you wait for me outside?",
+    "whyAr": "الفعل ينتظر في العربية يتصل بالمفعول به مباشرة (انتظرني)، بينما يحتاج الفعل wait في الإنجليزية إلى حرف الجر for."
+   },
+   {
+    "wrong": "I always listen the news before breakfast.",
+    "right": "I always listen to the news before breakfast.",
+    "whyAr": "لا يتعدى الفعل listen إلى مسموعه مباشرة، بل يلزمه حرف الجر to لربطه بالشيء المستمع إليه."
+   },
+   {
+    "wrong": "Our trip depends of the weather.",
+    "right": "Our trip depends on the weather.",
+    "whyAr": "يأتي حرف الجر on دائماً مع الفعل depend ليفيد الاعتماد على شيء، ولا يُستعمل معه of إطلاقاً."
+   },
+   {
+    "wrong": "I need to ask a glass of water.",
+    "right": "I need to ask for a glass of water.",
+    "whyAr": "في العربية نقول (أطلب ماء) دون واسطة، لكن في الإنجليزية نستخدم ask for عند طلب غرض ما."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Who are you waiting for?",
+    "ar": "من تنتظر؟"
+   },
+   {
+    "en": "Listen to me, please. This is important.",
+    "ar": "استمع إلي من فضلك. هذا مهم."
+   },
+   {
+    "en": "The price depends on the size of the box.",
+    "ar": "يعتمد السعر على حجم الصندوق."
+   },
+   {
+    "en": "Did you ask for the bill?",
+    "ar": "هل طلبت الفاتورة؟"
+   },
+   {
+    "en": "I am looking for my glasses. Have you seen them?",
+    "ar": "أبحث عن نظارتي. هل رأيتها؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I lost my phone, and now I am looking ____ it.",
+    "choices": [
+     "for",
+     "at",
+     "to"
+    ],
+    "answer": "for",
+    "why": "نستخدم look for بمعنى يبحث عن غرض ضائع، بينما تعني look at النظر إلى الشيء."
+   },
+   {
+    "q": "Please wait ____ me! I am coming.",
+    "choices": [
+     "for",
+     "to",
+     "on"
+    ],
+    "answer": "for",
+    "why": "يحتاج الفعل wait إلى حرف الجر for لتحديد من ننتظره."
+   },
+   {
+    "q": "Do you like to listen ____ music in the car?",
+    "choices": [
+     "to",
+     "at",
+     "for"
+    ],
+    "answer": "to",
+    "why": "يرتبط الفعل listen بحرف الجر to عند الاستماع لصوت ما."
+   },
+   {
+    "q": "We might go to the beach, but it depends ____ the weather.",
+    "choices": [
+     "on",
+     "of",
+     "from"
+    ],
+    "answer": "on",
+    "why": "يتبع الفعل depend حرف الجر on فقط لبيان الاعتماد على أمر ما."
+   },
+   {
+    "q": "I am thirsty. Can I ask ____ a glass of water?",
+    "choices": [
+     "for",
+     "to",
+     "from"
+    ],
+    "answer": "for",
+    "why": "يُستعمل التركيب ask for للتعبير عن طلب غرض ما من شخص."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Typo in Arabic explanation ('حرف الجr')",
+    "Some vocabulary above A2 level (announcement, counter)",
+    "Padding in examples and quiz questions (spent half an hour, at this late hour, front desk)"
+   ]
+  }
+ ]
+}

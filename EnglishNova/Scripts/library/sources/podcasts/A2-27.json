@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Nine Hours Without Light",
+  "titleAr": "تسع ساعات بلا ضوء",
+  "lines": [
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "I was cooking pasta when all the lights went out.",
+    "ar": "كنت أطبخ المعكرونة حين انطفأت الأضواء كلها."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "While I was looking for a candle, somebody knocked.",
+    "ar": "وبينما كنت أبحث عن شمعة طرق أحدهم الباب."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "It was the man from the third floor. I'd never spoken to him.",
+    "ar": "كان الرجل من الطابق الثالث. لم أكلمه قط من قبل."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "\"I have a gas stove and no food,\" he said.",
+    "ar": "قال: «لدي موقد غاز وليس لدي طعام»."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "\"I have food and no stove,\" I said.",
+    "ar": "قلت: «لدي طعام وليس لدي موقد»."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "When we opened his door, two students were already there with a guitar.",
+    "ar": "حين فتحنا بابه كان هناك طالبان ومعهما غيتار."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "After an hour, there were fourteen of us in one kitchen.",
+    "ar": "بعد ساعة كنا أربعة عشر شخصًا في مطبخ واحد."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "Mrs. Bloom from the top floor brought ice cream. \"It's dying,\" she said. \"Eat!\"",
+    "ar": "أحضرت السيدة بلوم من الطابق الأعلى المثلجات. قالت: «إنها تذوب. كلوا!»."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "While we were eating, she told us how the building looked in 1960.",
+    "ar": "وبينما كنا نأكل أخبرتنا كيف كان المبنى عام 1960."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "Two neighbors who'd argued about parking for years shared a chair.",
+    "ar": "تشارك جاران ظلا يتجادلان على موقف السيارة سنوات كرسيًا واحدًا."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "At three in the morning, the lights came back.",
+    "ar": "في الثالثة فجرًا عادت الأضواء."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "Everybody looked at each other, and nobody moved.",
+    "ar": "نظر كل منا إلى الآخر ولم يتحرك أحد."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "Then the man from the third floor stood up and turned them off again.",
+    "ar": "ثم نهض رجل الطابق الثالث وأطفأها من جديد."
+   },
+   {
+    "speaker": "Marta",
+    "voice": "us-female",
+    "text": "Now we do it every month. We call it the power cut, but nobody cuts anything.",
+    "ar": "الآن نفعل ذلك كل شهر. نسميه انقطاع الكهرباء، لكن لا شيء ينقطع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was Marta doing when the power went out?",
+    "choices": [
+     "cooking",
+     "sleeping",
+     "reading"
+    ],
+    "answer": "cooking",
+    "why": "كانت تطبخ المعكرونة."
+   },
+   {
+    "q": "Why did Mrs. Bloom bring ice cream?",
+    "choices": [
+     "It was melting.",
+     "It was her birthday.",
+     "She couldn't eat it."
+    ],
+    "answer": "It was melting.",
+    "why": "لا كهرباء فبدأت المثلجات تذوب."
+   },
+   {
+    "q": "What did the man do when the lights came back?",
+    "choices": [
+     "He turned them off.",
+     "He went to bed.",
+     "He thanked everyone."
+    ],
+    "answer": "He turned them off.",
+    "why": "أطفأها من جديد لأن أحدًا لم يرد أن تنتهي السهرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "went out",
+    "ar": "انطفأ"
+   },
+   {
+    "en": "candle",
+    "ar": "شمعة"
+   },
+   {
+    "en": "floor",
+    "ar": "طابق"
+   },
+   {
+    "en": "argued about",
+    "ar": "تجادل على"
+   },
+   {
+    "en": "power cut",
+    "ar": "انقطاع الكهرباء"
+   }
+  ]
+ },
+ "log": []
+}

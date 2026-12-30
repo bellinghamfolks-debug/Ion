@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Describing pain",
+  "titleAr": "وصف الألم",
+  "lines": [
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "Where does it hurt, Mr. Diaz?",
+    "ar": "أين يؤلمك يا سيد دياز؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "In my lower back, on the right side.",
+    "ar": "في أسفل ظهري، في الجهة اليمنى."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "What kind of pain is it, sharp or dull?",
+    "ar": "ما نوع الألم، حاد أم خفيف مستمر؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "Dull most of the day. Sharp when I stand up.",
+    "ar": "خفيف مستمر معظم اليوم، وحاد عندما أقف."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "On a scale of one to ten, how bad is it now?",
+    "ar": "على مقياس من واحد إلى عشرة، ما شدته الآن؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "Now? Three. Last night it was eight.",
+    "ar": "الآن؟ ثلاثة. الليلة الماضية كان ثمانية."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "Does it go down your leg?",
+    "ar": "هل يمتد إلى ساقك؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "No, it stays in my back.",
+    "ar": "لا، يبقى في ظهري."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "What were you doing when it started?",
+    "ar": "ماذا كنت تفعل عندما بدأ؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "I'd rather not say.",
+    "ar": "أفضّل ألا أقول."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "It helps me if I know.",
+    "ar": "معرفتي بذلك تساعدني."
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "Fine. I was showing my grandson how to dance.",
+    "ar": "حسنًا. كنت أعلّم حفيدي الرقص."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "I hope he was impressed! What makes it better?",
+    "ar": "أتمنى أنه أُعجب بك! ما الذي يخففه؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "Lying on the floor with my feet on a chair.",
+    "ar": "الاستلقاء على الأرض وقدماي على كرسي."
+   },
+   {
+    "speaker": "Physio",
+    "voice": "young-female",
+    "text": "Good. Let me see how far you can bend. Stop if it hurts.",
+    "ar": "جيد. دعني أرى إلى أي حد يمكنك الانحناء. توقف إن آلمك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When is Mr. Diaz's pain sharp?",
+    "choices": [
+     "when he stands up",
+     "when he lies down",
+     "all day long"
+    ],
+    "answer": "when he stands up",
+    "why": "قال إنه خفيف معظم اليوم وحاد عند الوقوف."
+   },
+   {
+    "q": "How was the pain last night?",
+    "choices": [
+     "worse than now",
+     "the same as now",
+     "better than now"
+    ],
+    "answer": "worse than now",
+    "why": "كان ثمانية من عشرة، وهو الآن ثلاثة."
+   },
+   {
+    "q": "Why doesn't he want to say how it started?",
+    "choices": [
+     "He feels a little embarrassed.",
+     "He has forgotten.",
+     "He is angry with his grandson."
+    ],
+    "answer": "He feels a little embarrassed.",
+    "why": "كان يرقص ليعلم حفيده فشعر بالحرج."
+   },
+   {
+    "q": "What does the physio ask him to do now?",
+    "choices": [
+     "bend slowly",
+     "walk to the door",
+     "lift a chair"
+    ],
+    "answer": "bend slowly",
+    "why": "تريد أن ترى إلى أي حد يمكنه الانحناء."
+   }
+  ],
+  "words": [
+   {
+    "en": "hurt",
+    "ar": "يؤلم"
+   },
+   {
+    "en": "lower back",
+    "ar": "أسفل الظهر"
+   },
+   {
+    "en": "sharp",
+    "ar": "حاد"
+   },
+   {
+    "en": "dull",
+    "ar": "خفيف مستمر"
+   },
+   {
+    "en": "scale",
+    "ar": "مقياس"
+   },
+   {
+    "en": "leg",
+    "ar": "ساق"
+   },
+   {
+    "en": "bend",
+    "ar": "ينحني"
+   },
+   {
+    "en": "better",
+    "ar": "أفضل"
+   }
+  ],
+  "goalAr": "تصف مكان الألم وشدته ونوعه، وتسأل مريضًا عنه.",
+  "phrases": [
+   {
+    "en": "Where does it hurt",
+    "ar": "أين يؤلمك"
+   },
+   {
+    "en": "What kind of pain is it",
+    "ar": "ما نوع الألم"
+   },
+   {
+    "en": "On a scale of one to ten",
+    "ar": "على مقياس من واحد إلى عشرة"
+   },
+   {
+    "en": "Does it go down your leg?",
+    "ar": "هل يمتد إلى ساقك؟"
+   },
+   {
+    "en": "What were you doing when it started?",
+    "ar": "ماذا كنت تفعل عندما بدأ؟"
+   },
+   {
+    "en": "What makes it better?",
+    "ar": "ما الذي يخففه؟"
+   },
+   {
+    "en": "It helps me if I know.",
+    "ar": "معرفتي بذلك تساعدني."
+   },
+   {
+    "en": "Stop if it hurts.",
+    "ar": "توقف إن آلمك."
+   }
+  ],
+  "roleplay": "You have a pain in your back or your knee and must describe it clearly; the tutor is a physiotherapist who asks questions."
+ },
+ "log": []
+}

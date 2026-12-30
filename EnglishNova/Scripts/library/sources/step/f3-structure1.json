@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Nobody in my family ____ how to ski.",
+    "choices": [
+     "knows",
+     "know",
+     "are knowing",
+     "have known"
+    ],
+    "answer": "knows",
+    "why": "كلمة nobody تُعامل معاملة المفرد."
+   },
+   {
+    "q": "We ____ to the new restaurant yet.",
+    "choices": [
+     "haven't been",
+     "didn't go",
+     "weren't",
+     "don't go"
+    ],
+    "answer": "haven't been",
+    "why": "مع yet نستعمل المضارع التام المنفي."
+   },
+   {
+    "q": "The water was ____ cold to swim in.",
+    "choices": [
+     "too",
+     "enough",
+     "so",
+     "very much"
+    ],
+    "answer": "too",
+    "why": "التركيب too مع صفة ثم to يدل على الزيادة المانعة."
+   },
+   {
+    "q": "She plays the piano, and her brother ____ too.",
+    "choices": [
+     "does",
+     "is",
+     "plays it so",
+     "do"
+    ],
+    "answer": "does",
+    "why": "نستعمل does بدل تكرار الفعل مع المفرد."
+   },
+   {
+    "q": "Let's meet ____ the entrance of the museum.",
+    "choices": [
+     "at",
+     "on",
+     "into",
+     "to"
+    ],
+    "answer": "at",
+    "why": "نستعمل at لنقطة محددة."
+   },
+   {
+    "q": "I'll call you as soon as I ____.",
+    "choices": [
+     "arrive",
+     "will arrive",
+     "arrived",
+     "would arrive"
+    ],
+    "answer": "arrive",
+    "why": "بعد as soon as للمستقبل يأتي المضارع البسيط."
+   },
+   {
+    "q": "That is ____ interesting book I have ever read.",
+    "choices": [
+     "the most",
+     "more",
+     "most",
+     "the more"
+    ],
+    "answer": "the most",
+    "why": "التفضيل المطلق لصفة طويلة the most."
+   },
+   {
+    "q": "The teacher told us ____ noise.",
+    "choices": [
+     "not to make",
+     "don't make",
+     "to not making",
+     "not make"
+    ],
+    "answer": "not to make",
+    "why": "النهي في الكلام المنقول not to مع الفعل."
+   },
+   {
+    "q": "There ____ a lot of traffic on this road at night.",
+    "choices": [
+     "isn't",
+     "aren't",
+     "don't",
+     "hasn't"
+    ],
+    "answer": "isn't",
+    "why": "كلمة traffic غير معدودة فتأخذ فعلًا مفردًا."
+   },
+   {
+    "q": "She used ____ in a small apartment near the port.",
+    "choices": [
+     "to live",
+     "living",
+     "live",
+     "to living"
+    ],
+    "answer": "to live",
+    "why": "التركيب used to مع الفعل المجرد لعادة ماضية."
+   },
+   {
+    "q": "Could you tell me how much ____?",
+    "choices": [
+     "this costs",
+     "does this cost",
+     "costs this",
+     "is this cost"
+    ],
+    "answer": "this costs",
+    "why": "في السؤال غير المباشر يسبق الفاعل الفعل."
+   },
+   {
+    "q": "My father, ____ is a pilot, travels every week.",
+    "choices": [
+     "who",
+     "that",
+     "which",
+     "whose"
+    ],
+    "answer": "who",
+    "why": "جملة معترضة عن شخص فنستعمل who."
+   },
+   {
+    "q": "The boy fell off his bike and hurt ____.",
+    "choices": [
+     "himself",
+     "him",
+     "his",
+     "he"
+    ],
+    "answer": "himself",
+    "why": "الفاعل والمفعول شخص واحد فنستعمل الضمير الانعكاسي."
+   },
+   {
+    "q": "This letter ____ in 1920.",
+    "choices": [
+     "was written",
+     "wrote",
+     "has written",
+     "is writing"
+    ],
+    "answer": "was written",
+    "why": "الرسالة كُتبت، والزمن محدد في الماضي."
+   },
+   {
+    "q": "You don't need a coat. It is ____ warm today.",
+    "choices": [
+     "quite",
+     "enough",
+     "such",
+     "too much"
+    ],
+    "answer": "quite",
+    "why": "تأتي quite قبل الصفة، أما enough فبعدها."
+   }
+  ]
+ },
+ "log": []
+}

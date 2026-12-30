@@ -1,0 +1,388 @@
+@health-01|Greeting a patient|استقبال المريض|ترحب بمريض، وتتأكد من هويته، وتوضح له ما سيحدث.
+=Nurse Amal:usf, Mr. Webb:ukm
+Nurse Amal: Good morning. Mr. Webb? | صباح الخير. السيد ويب؟
+Mr. Webb: Yes, that's me. Am I late? | نعم، أنا هو. هل تأخرت؟
+Nurse Amal: No, you're right on time. I'm Amal, your nurse today. | لا، أنت في موعدك تمامًا. أنا أمل، ممرضتك اليوم.
+Mr. Webb: Hello, Amal. I couldn't find the door. | مرحبًا يا أمل. لم أجد الباب.
+Nurse Amal: Everyone says that. Would you like to take my arm? | الجميع يقول ذلك. هل تود أن تمسك بذراعي؟
+Mr. Webb: Yes, please. My eyes are not good. | نعم من فضلك. نظري ضعيف.
+Nurse Amal: There are three steps down, then a chair on your left. | هناك ثلاث درجات إلى الأسفل، ثم كرسي على يسارك.
+Mr. Webb: Got it. That's a comfortable chair. | وصلت. هذا كرسي مريح.
+Nurse Amal: Before we start, what is your full name and date of birth? | قبل أن نبدأ، ما اسمك الكامل وتاريخ ميلادك؟
+Mr. Webb: Arthur Webb, the second of June, 1948. | آرثر ويب، الثاني من يونيو 1948.
+Nurse Amal: Thank you. What would you like me to call you? | شكرًا. بمَ تحب أن أناديك؟
+Mr. Webb: Arthur is fine. Mr. Webb was my father. | آرثر يكفي. السيد ويب كان أبي.
+Nurse Amal: All right, Arthur. The doctor will see you in ten minutes. | حسنًا يا آرثر. سيراك الطبيب بعد عشر دقائق.
+Mr. Webb: Can my daughter come in with me? | هل يمكن لابنتي أن تدخل معي؟
+Nurse Amal: Of course. I'll go and get her now. | بالطبع. سأذهب لأحضرها الآن.
+*you're right on time|أنت في موعدك تمامًا
+*your nurse today|ممرضتك اليوم
+*Would you like to take my arm?|هل تود أن تمسك بذراعي؟
+*Before we start|قبل أن نبدأ
+*what is your full name and date of birth?|ما اسمك الكامل وتاريخ ميلادك؟
+*What would you like me to call you?|بمَ تحب أن أناديك؟
+*The doctor will see you in ten minutes.|سيراك الطبيب بعد عشر دقائق.
+*Can my daughter come in with me?|هل يمكن لابنتي أن تدخل معي؟
+>You are a nurse meeting an elderly patient for the first time; the tutor is the patient, who is a little lost.
+?Why does Mr. Webb take the nurse's arm?|He cannot see well.|He has hurt his foot.|He feels cold.|قال My eyes are not good فأمسك بذراعها.
+?What does Amal check before they start?|his name and birthday|his bag and coat|his daughter's number|سألته عن اسمه الكامل وتاريخ ميلاده للتأكد من هويته.
+?What does he want to be called?|Arthur|Mr. Webb|Father|قال إن السيد ويب كان أباه، ويكفي أن تناديه آرثر.
+?What will the nurse do next?|bring his daughter in|call the doctor at home|move the chair|قالت I'll go and get her now تقصد ابنته.
++nurse|ممرضة
++late|متأخر
++steps|درجات
++comfortable|مريح
++full name|الاسم الكامل
++date of birth|تاريخ الميلاد
++doctor|طبيب
++daughter|ابنة
+@health-02|Asking about symptoms|السؤال عن الأعراض|تسأل مريضًا متى بدأت الأعراض وما الذي يصاحبها.
+=Dr. Shaw:ukf, Hassan:ym
+Dr. Shaw: Come in, Hassan. What brings you here today? | تفضل يا حسن. ما الذي جاء بك اليوم؟
+Hassan: I have a cough. It won't go away. | عندي سعال لا يذهب.
+Dr. Shaw: When did it start? | متى بدأ؟
+Hassan: About three weeks ago, after I moved to a new apartment. | قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة.
+Dr. Shaw: Is it worse at any time of day? | هل يشتد في وقت معين من اليوم؟
+Hassan: At night. My roommate is not happy with me. | في الليل. شريكي في السكن ليس راضيًا عني.
+Dr. Shaw: Do you have a temperature? | هل عندك حرارة؟
+Hassan: No. I checked it twice. | لا. قستها مرتين.
+Dr. Shaw: Do you have any other symptoms? A sore throat, a runny nose? | هل لديك أعراض أخرى؟ التهاب في الحلق أو سيلان في الأنف؟
+Hassan: My eyes are itchy when I'm in my room. | تحكني عيناي عندما أكون في غرفتي.
+Dr. Shaw: Only in your room? That's interesting. What's in there? | في غرفتك فقط؟ هذا لافت. ماذا فيها؟
+Hassan: A bed, a desk, and a very old carpet. | سرير ومكتب وسجادة قديمة جدًا.
+Dr. Shaw: Do you cough at work? | هل تسعل في العمل؟
+Hassan: Now that I think about it, no. Never. | الآن وقد فكرت في الأمر، لا. أبدًا.
+Dr. Shaw: I'd like to listen to your chest, and then we'll talk about that carpet. | أود أن أستمع إلى صدرك، ثم نتحدث عن تلك السجادة.
+*What brings you here today?|ما الذي جاء بك اليوم؟
+*It won't go away.|لا يذهب.
+*When did it start?|متى بدأ؟
+*Is it worse at any time of day?|هل يشتد في وقت معين من اليوم؟
+*Do you have a temperature?|هل عندك حرارة؟
+*Do you have any other symptoms?|هل لديك أعراض أخرى؟
+*My eyes are itchy|تحكني عيناي
+*I'd like to listen to your chest|أود أن أستمع إلى صدرك
+>You are a doctor asking about a cough that started three weeks ago; the tutor is the patient.
+?When did Hassan's cough begin?|after he changed homes|after he started a new job|after a long flight|بدأ بعد انتقاله إلى شقة جديدة قبل ثلاثة أسابيع.
+?When is the cough worst?|at night|at work|in the morning|قال At night، وشريكه في السكن ليس راضيًا.
+?What seems to interest the doctor most?|The problem happens in one room.|He has checked his temperature.|His roommate is also ill.|يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل.
+?What will the doctor do first?|listen to his chest|take the carpet away|test his eyes|قالت إنها تود أن تستمع إلى صدره ثم يتحدثان عن السجادة.
++cough|سعال
++apartment|شقة
++temperature|حرارة
++symptoms|أعراض
++sore throat|التهاب الحلق
++runny nose|سيلان الأنف
++itchy|فيه حكة
++chest|صدر
+@health-03|Describing pain|وصف الألم|تصف مكان الألم وشدته ونوعه، وتسأل مريضًا عنه.
+=Physio:yf, Mr. Diaz:usm
+Physio: Where does it hurt, Mr. Diaz? | أين يؤلمك يا سيد دياز؟
+Mr. Diaz: In my lower back, on the right side. | في أسفل ظهري، في الجهة اليمنى.
+Physio: What kind of pain is it, sharp or dull? | ما نوع الألم، حاد أم خفيف مستمر؟
+Mr. Diaz: Dull most of the day. Sharp when I stand up. | خفيف مستمر معظم اليوم، وحاد عندما أقف.
+Physio: On a scale of one to ten, how bad is it now? | على مقياس من واحد إلى عشرة، ما شدته الآن؟
+Mr. Diaz: Now? Three. Last night it was eight. | الآن؟ ثلاثة. الليلة الماضية كان ثمانية.
+Physio: Does it go down your leg? | هل يمتد إلى ساقك؟
+Mr. Diaz: No, it stays in my back. | لا، يبقى في ظهري.
+Physio: What were you doing when it started? | ماذا كنت تفعل عندما بدأ؟
+Mr. Diaz: I'd rather not say. | أفضّل ألا أقول.
+Physio: It helps me if I know. | معرفتي بذلك تساعدني.
+Mr. Diaz: Fine. I was showing my grandson how to dance. | حسنًا. كنت أعلّم حفيدي الرقص.
+Physio: I hope he was impressed! What makes it better? | أتمنى أنه أُعجب بك! ما الذي يخففه؟
+Mr. Diaz: Lying on the floor with my feet on a chair. | الاستلقاء على الأرض وقدماي على كرسي.
+Physio: Good. Let me see how far you can bend. Stop if it hurts. | جيد. دعني أرى إلى أي حد يمكنك الانحناء. توقف إن آلمك.
+*Where does it hurt|أين يؤلمك
+*What kind of pain is it|ما نوع الألم
+*On a scale of one to ten|على مقياس من واحد إلى عشرة
+*Does it go down your leg?|هل يمتد إلى ساقك؟
+*What were you doing when it started?|ماذا كنت تفعل عندما بدأ؟
+*What makes it better?|ما الذي يخففه؟
+*It helps me if I know.|معرفتي بذلك تساعدني.
+*Stop if it hurts.|توقف إن آلمك.
+>You have a pain in your back or your knee and must describe it clearly; the tutor is a physiotherapist who asks questions.
+?When is Mr. Diaz's pain sharp?|when he stands up|when he lies down|all day long|قال إنه خفيف معظم اليوم وحاد عند الوقوف.
+?How was the pain last night?|worse than now|the same as now|better than now|كان ثمانية من عشرة، وهو الآن ثلاثة.
+?Why doesn't he want to say how it started?|He feels a little embarrassed.|He has forgotten.|He is angry with his grandson.|كان يرقص ليعلم حفيده فشعر بالحرج.
+?What does the physio ask him to do now?|bend slowly|walk to the door|lift a chair|تريد أن ترى إلى أي حد يمكنه الانحناء.
++hurt|يؤلم
++lower back|أسفل الظهر
++sharp|حاد
++dull|خفيف مستمر
++scale|مقياس
++leg|ساق
++bend|ينحني
++better|أفضل
+@health-04|Taking a history|أخذ التاريخ المرضي|تسأل مريضًا جديدًا عن أمراضه وأدويته وحساسيته بترتيب واضح.
+=Nurse Paul:ukm, Mrs. Amin:usf
+Nurse Paul: You're new here, Mrs. Amin, so I have a few questions. | أنتِ جديدة هنا يا سيدة أمين، لذلك لديّ بعض الأسئلة.
+Mrs. Amin: Go ahead. I brought my list. | تفضل. أحضرت قائمتي.
+Nurse Paul: A list! You're my favorite patient today. | قائمة! أنتِ مريضتي المفضلة اليوم.
+Mrs. Amin: My son typed it for me. | كتبها لي ابني.
+Nurse Paul: Do you have any long-term illnesses? | هل لديك أمراض مزمنة؟
+Mrs. Amin: High blood pressure, for nine years. | ضغط الدم المرتفع، منذ تسع سنوات.
+Nurse Paul: Have you ever had an operation? | هل أجريتِ عملية من قبل؟
+Mrs. Amin: One, on my knee, in 2015. | واحدة في ركبتي عام 2015.
+Nurse Paul: Are you allergic to anything? | هل لديك حساسية من أي شيء؟
+Mrs. Amin: Yes, penicillin. It's in big letters at the top. | نعم، البنسلين. إنه مكتوب بخط كبير في الأعلى.
+Nurse Paul: Thank you, that's very important. What medicines do you take? | شكرًا، هذا مهم جدًا. ما الأدوية التي تتناولينها؟
+Mrs. Amin: One tablet for my blood pressure, and ginger tea. | قرصًا لضغط الدم، وشاي الزنجبيل.
+Nurse Paul: Good, please tell us about teas and herbs too. | جيد، أخبرينا عن الشاي والأعشاب أيضًا من فضلك.
+Mrs. Amin: Does tea count? I nearly didn't say it. | وهل يُحسب الشاي؟ كدت ألا أذكره.
+Nurse Paul: Everything counts. Does anyone in your family have heart problems? | كل شيء يُحسب. هل لدى أحد في عائلتك مشكلات في القلب؟
+Mrs. Amin: My father did. That's on page two. | أبي كان لديه. ذلك في الصفحة الثانية.
+*I have a few questions|لديّ بعض الأسئلة
+*Do you have any long-term illnesses?|هل لديك أمراض مزمنة؟
+*Have you ever had an operation?|هل أجريت عملية من قبل؟
+*Are you allergic to anything?|هل لديك حساسية من أي شيء؟
+*What medicines do you take?|ما الأدوية التي تتناولها؟
+*that's very important|هذا مهم جدًا
+*Everything counts.|كل شيء يُحسب.
+*Does anyone in your family have heart problems?|هل لدى أحد في عائلتك مشكلات في القلب؟
+>You are a nurse filling in a form for a new patient; the tutor is the patient and forgets to mention something important.
+?What makes the nurse's work easier?|She brought a written list.|Her son came with her.|She speaks very slowly.|أحضرت قائمة كتبها ابنها.
+?What must the clinic never give her?|penicillin|ginger tea|blood pressure tablets|لديها حساسية من البنسلين.
+?Why does the nurse ask about tea and herbs?|They may matter for her treatment.|He wants to make her a drink.|One part of her form is not finished yet.|قال Everything counts، فالأعشاب قد تهم الطبيب مع الأدوية.
+?Who in her family had heart problems?|her father|her son|her mother|قالت My father did.
++illnesses|أمراض
++blood pressure|ضغط الدم
++operation|عملية
++knee|ركبة
++allergic|لديه حساسية
++tablet|قرص
++herbs|أعشاب
++heart|قلب
+@health-05|Explaining a procedure simply|شرح إجراء طبي ببساطة|تشرح فحصًا بكلمات بسيطة، خطوة خطوة، وتتأكد من أن المريض فهم.
+=Dr. Malik:usm, Sophie:yf
+Dr. Malik: So, tomorrow we'd like to take an MRI of your knee. Have you had one before? | نود غدًا أن نجري لركبتك تصويرًا بالرنين المغناطيسي. هل أجريته من قبل؟
+Sophie: Never. My aunt said it was like being inside a washing machine. | أبدًا. قالت خالتي إنه يشبه الوجود داخل غسالة.
+Dr. Malik: Your aunt is half right. It's loud, but nothing moves around you. | خالتك محقة إلى النصف. صوته عالٍ، لكن لا شيء يدور حولك.
+Sophie: What does it actually do? | ماذا يفعل بالضبط؟
+Dr. Malik: It uses a strong magnet to make pictures of the inside of your knee. There's no cutting. | يستخدم مغناطيسًا قويًا ليصوّر ركبتك من الداخل. ليس فيه أي جراحة.
+Sophie: Will I feel anything? | هل سأشعر بشيء؟
+Dr. Malik: You shouldn't feel any pain. You may find it boring. | لن تشعري بألم في العادة. قد تجدينه مملًا.
+Sophie: How long do I have to keep still? | كم من الوقت يجب أن أبقى بلا حركة؟
+Dr. Malik: About twenty-five minutes. If you move, the pictures come out blurry. | نحو خمس وعشرين دقيقة. إذا تحركتِ خرجت الصور غير واضحة.
+Sophie: And what if I panic in there? | وماذا لو شعرت بالذعر هناك؟
+Dr. Malik: You'll hold a small rubber ball. Squeeze it, and we stop at once. | ستمسكين كرة مطاطية صغيرة. اضغطي عليها وسنتوقف فورًا.
+Sophie: That's good to know. Do I need to prepare? | من الجيد معرفة ذلك. هل أحتاج إلى استعداد؟
+Dr. Malik: Leave anything metal at home: rings, watches, coins. And tell us about any metal inside your body. | اتركي كل ما هو معدني في البيت: الخواتم والساعات والنقود. وأخبرينا عن أي معدن داخل جسمك.
+Sophie: I had a metal plate put in my wrist when I was ten. | وُضعت لي صفيحة معدنية في معصمي عندما كنت في العاشرة.
+Dr. Malik: I'm glad you told me. I'll check that with the scan team today. Now, tell me in your own words what will happen. | يسعدني أنك أخبرتني. سأتحقق من ذلك مع فريق الأشعة اليوم. والآن أخبريني بكلماتك ماذا سيحدث.
+Sophie: I lie still, it's noisy, nothing hurts, and I've got a ball if I'm scared. | أستلقي بلا حركة، والصوت مزعج، ولا شيء يؤلم، ومعي كرة إن خفت.
+*Have you had one before?|هل أجريته من قبل؟
+*What does it actually do?|ماذا يفعل بالضبط؟
+*Will I feel anything?|هل سأشعر بشيء؟
+*You shouldn't feel any pain.|لن تشعر بألم في العادة.
+*How long do I have to keep still?|كم من الوقت يجب أن أبقى بلا حركة؟
+*we stop at once|نتوقف فورًا
+*Do I need to prepare?|هل أحتاج إلى استعداد؟
+*tell me in your own words|أخبرني بكلماتك
+>You must explain a medical scan in simple English to a nervous patient; the tutor is the patient who asks many questions.
+?What did Sophie's aunt get right?|The machine is noisy.|The machine moves around you.|The scan is painful.|قال الطبيب إنها محقة إلى النصف: الصوت عالٍ لكن لا شيء يدور.
+?Why must she stay still?|to keep the pictures clear|to protect her knee|to let the machine work faster|الحركة تجعل الصور غير واضحة.
+?How can she stop the scan?|by squeezing a ball|by lifting her hand|by calling her aunt|تضغط الكرة المطاطية فيتوقفون فورًا.
+?What does the doctor need to check now?|the metal in her wrist|the date of the scan|the pain in her knee|أخبرته بوجود صفيحة معدنية في معصمها، والجهاز يستخدم مغناطيسًا قويًا.
++magnet|مغناطيس
++blurry|غير واضح
++panic|يُصاب بالذعر
++squeeze|يضغط
++metal|معدن
++wrist|معصم
++scan|تصوير طبي
++rubber|مطاط
+@health-06|Giving directions in a hospital|إرشاد الناس داخل المستشفى|ترشد زائرًا داخل مبنى كبير بعلامات تُسمع وتُلمس، لا بالألوان وحدها.
+=Visitor:usm, Farida:ukf
+Visitor: Excuse me, I'm trying to find Ward Seven. I've passed this fountain twice. | عفوًا، أحاول أن أجد الجناح السابع. مررت بهذه النافورة مرتين.
+Farida: You're not the first. Normally I'd say follow the green line, but I see you have a cane. | لست أول من يفعل. أقول عادة اتبع الخط الأخضر، لكني أرى أن معك عصا.
+Visitor: A green line won't help me much, no. | الخط الأخضر لن يفيدني كثيرًا، لا.
+Farida: Then let's do it properly. Keep the fountain behind you and walk straight ahead. | إذن لنفعلها كما ينبغي. اجعل النافورة خلفك وامشِ إلى الأمام مباشرة.
+Visitor: How far? | كم المسافة؟
+Farida: Until the floor changes from stone to carpet. It's about thirty steps. | إلى أن تتغير الأرضية من حجر إلى سجاد. نحو ثلاثين خطوة.
+Visitor: Stone to carpet. Then what? | من حجر إلى سجاد. ثم ماذا؟
+Farida: Turn right, and you'll hear the elevators. Take one to the third floor. | انعطف يمينًا وستسمع المصاعد. اصعد بأحدها إلى الطابق الثالث.
+Visitor: Do the elevators speak? | هل المصاعد ناطقة؟
+Farida: The left one does. The right one has been silent since Christmas. | الأيسر نعم. أما الأيمن فصامت منذ عيد الميلاد.
+Visitor: Left elevator, third floor. And when I get out? | المصعد الأيسر، الطابق الثالث. وعندما أخرج؟
+Farida: Ward Seven is the second door on your left. There's a bell at waist height. | الجناح السابع هو الباب الثاني على يسارك. هناك جرس على ارتفاع الخصر.
+Visitor: Let me repeat it: carpet, right, left elevator, third floor, second door on the left. | دعيني أكرره: سجاد، يمين، المصعد الأيسر، الطابق الثالث، الباب الثاني على اليسار.
+Farida: Perfect. Or I could walk with you. My shift finished ten minutes ago. | ممتاز. أو يمكنني أن أمشي معك. انتهت ورديتي قبل عشر دقائق.
+Visitor: That's kind, but I'd like to try it alone. My wife has just had a baby. | هذا لطف منك، لكني أود أن أجرب وحدي. زوجتي وضعت مولودًا للتو.
+Farida: Then go! And congratulations! | انطلق إذن! ومبارك لكما!
+*I'm trying to find|أحاول أن أجد
+*walk straight ahead|امشِ إلى الأمام مباشرة
+*How far?|كم المسافة؟
+*It's about thirty steps.|نحو ثلاثين خطوة.
+*Turn right|انعطف يمينًا
+*the second door on your left|الباب الثاني على يسارك
+*Let me repeat it|دعني أكرره
+*I could walk with you|يمكنني أن أمشي معك
+>You work in a large hospital and a blind visitor asks you for directions; the tutor is the visitor.
+?Why does Farida stop talking about the green line?|The visitor cannot see it.|The line has been removed.|It leads to another ward.|رأت العصا فأدركت أن الخط الملون لا يفيده.
+?How will the visitor know when to turn?|The floor will feel different.|He will hear the fountain.|Someone will call him from the desk.|تتغير الأرضية من حجر إلى سجاد.
+?Which elevator should he use?|the one on the left|the one on the right|either of them|المصعد الأيسر ناطق، والأيمن صامت.
+?Why does he want to go alone?|He wants to manage the way himself.|Farida is still working.|He is in a bad mood.|قال I'd like to try it alone مع شكره لها على لطفها.
++ward|جناح في مستشفى
++fountain|نافورة
++cane|عصا
++stone|حجر
++carpet|سجاد
++waist|خصر
++bell|جرس
++congratulations|مبارك
+@health-07|Handover between nurses|تسليم الوردية بين الممرضين|تسلّم معلومات مريض لزميل باختصار: من هو، وماذا حدث، وما المطلوب.
+=Beth:yf, Tariq:usm
+Beth: Have you got five minutes for the handover? There are only two you need to worry about. | هل لديك خمس دقائق لتسليم الوردية؟ هناك مريضان فقط يحتاجان إلى انتباهك.
+Tariq: Let me get a pen. Go on. | دعيني أحضر قلمًا. تفضلي.
+Beth: Bed four, Mrs. Lowe, seventy-one, second day after her hip operation. | السرير الرابع، السيدة لو، واحد وسبعون عامًا، في اليوم الثاني بعد عملية الورك.
+Tariq: How was her day? | كيف كان يومها؟
+Beth: She walked to the window and back this morning. Since lunch she's been quieter than usual. | مشت إلى النافذة وعادت هذا الصباح. ومنذ الغداء وهي أهدأ من المعتاد.
+Tariq: Quieter how? | أهدأ كيف؟
+Beth: She normally tells me about her roses. This afternoon she just said yes and no. | عادة تحدثني عن ورودها. وبعد ظهر اليوم لم تقل سوى نعم ولا.
+Tariq: And her temperature? | وحرارتها؟
+Beth: Slightly up at four o'clock, thirty-seven eight. The doctor knows and wants it checked every hour. | ارتفعت قليلًا في الرابعة: سبع وثلاثون وثمانية. الطبيب يعلم ويريد قياسها كل ساعة.
+Tariq: Every hour. When is the next one due? | كل ساعة. متى القياس التالي؟
+Beth: At seven, so that one's yours. If it goes over thirty-eight, call him straight away. | في السابعة، فهو عليك. وإذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا.
+Tariq: Seven o'clock, over thirty-eight, call. Who's the other one? | السابعة، فوق الثمانية والثلاثين، أتصل. ومن الآخر؟
+Beth: Mr. Osei in bed nine. He's going home tomorrow, but nobody has told his son. | السيد أوسي في السرير التاسع. سيخرج غدًا، لكن لم يخبر أحد ابنه.
+Tariq: Is the number in his notes? | هل الرقم في ملفه؟
+Beth: Yes, but it's the old one. The new one is on this piece of paper. Don't lose it! | نعم، لكنه الرقم القديم. الجديد على هذه الورقة. لا تضيعها!
+Tariq: I'm putting it in the notes right now. Go home, Beth. | سأضعه في الملف حالًا. عودي إلى بيتك يا بيث.
+*Have you got five minutes|هل لديك خمس دقائق
+*quieter than usual|أهدأ من المعتاد
+*Quieter how?|أهدأ كيف؟
+*When is the next one due?|متى موعد التالي؟
+*that one's yours|هذا عليك
+*call him straight away|اتصل به فورًا
+*nobody has told his son|لم يخبر أحد ابنه
+*Is the number in his notes?|هل الرقم في ملفه؟
+>You are finishing your shift and must hand over one patient to the next nurse; the tutor is the nurse, who asks for exact details.
+?What worries Beth about Mrs. Lowe?|She has stopped chatting.|She refuses to walk.|She cannot find her roses.|لاحظت أنها أهدأ من المعتاد ولم تعد تتحدث عن ورودها.
+?What must Tariq do at seven?|check a temperature|call Mr. Osei's son|help a patient walk|القياس التالي لحرارة السيدة لو في السابعة.
+?When should he phone the doctor?|if her temperature passes thirty-eight|if she asks for him|after every check|قالت بيث: إذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا.
+?What does Tariq do with the new number?|He adds it to the notes.|He keeps it in his pocket.|He gives it back to Beth.|قال إنه يضعه في الملف حالًا حتى لا يضيع.
++handover|تسليم الوردية
++hip|ورك
++usual|المعتاد
++slightly|قليلًا
++due|حان موعده
++right away|فورًا
++notes|ملف المريض
++pen|قلم
+@health-08|Medication instructions as language practice|لغة تعليمات الدواء|تفهم جمل تعليمات الدواء وتسأل عنها. هذا تدريب لغوي؛ والمرجع دائمًا طبيبك أو الصيدلي.
+=Pharmacist:ukm, Reem:usf
+Pharmacist: Here's your prescription. Have you taken this medicine before? | تفضلي وصفتك. هل تناولتِ هذا الدواء من قبل؟
+Reem: No, it's new. Could you go through the instructions with me? | لا، إنه جديد. هل تشرح لي التعليمات؟
+Pharmacist: Of course. The label says "one tablet twice a day, with food". | بالطبع. مكتوب على الملصق «قرص واحد مرتين يوميًا مع الطعام».
+Reem: Does "with food" mean before the meal or after it? | هل «مع الطعام» تعني قبل الوجبة أم بعدها؟
+Pharmacist: During it, or just after. The idea is that your stomach isn't empty. | أثناءها أو بعدها مباشرة. المقصود ألا تكون معدتك فارغة.
+Reem: And "twice a day"? Can I take both in the morning? | و«مرتين يوميًا»؟ هل يمكنني أخذ القرصين معًا في الصباح؟
+Pharmacist: No, that means two separate times, for example breakfast and dinner. | لا، تعني وقتين منفصلين، كالفطور والعشاء مثلًا.
+Reem: I'm glad I asked. What does "complete the course" mean? | يسعدني أني سألت. ماذا تعني عبارة «أكمل العلاج»؟
+Pharmacist: It means you finish the whole box, even if you feel better on day three. | تعني أن تنهي العلبة كلها، حتى لو تحسنتِ في اليوم الثالث.
+Reem: And this part, "may cause drowsiness"? | وهذا الجزء، «قد يسبب النعاس»؟
+Pharmacist: Drowsiness is feeling sleepy. If that happens, you mustn't drive. | النعاس هو الشعور بالرغبة في النوم. إن حدث ذلك فلا يجوز أن تقودي.
+Reem: What should I do if I forget one? | ماذا أفعل إذا نسيت قرصًا؟
+Pharmacist: The leaflet answers that for each medicine. Call me if it isn't clear. | النشرة توضح ذلك لكل دواء. اتصلي بي إن لم تكن واضحة.
+Reem: The print on that leaflet is tiny. I use a screen reader. | الخط في تلك النشرة صغير جدًا. أنا أستخدم قارئ شاشة.
+Pharmacist: There's a web page with the same text. I'll send you the link. | هناك صفحة على الإنترنت فيها النص نفسه. سأرسل إليك الرابط.
+Reem: And a rubber band on the box, please, so I know which one it is. | وضع رباطًا مطاطيًا على العلبة من فضلك كي أميزها.
+*Could you go through the instructions with me?|هل تشرح لي التعليمات؟
+*twice a day|مرتين يوميًا
+*with food|مع الطعام
+*complete the course|أكمل العلاج
+*may cause drowsiness|قد يسبب النعاس
+*you mustn't drive|لا يجوز أن تقود
+*What should I do if I forget one?|ماذا أفعل إذا نسيت واحدًا؟
+*Call me if it isn't clear.|اتصل بي إن لم يكن واضحًا.
+>You are at a pharmacy and want to understand every word on a label; the tutor is the pharmacist. This is language practice only.
+?What does "twice a day" mean on the label?|at two separate times|two tablets at the same time|every two days|أوضح الصيدلي أنها تعني وقتين منفصلين كالفطور والعشاء.
+?What does "complete the course" tell a patient?|to finish the whole box|to stop when better|to come back in three days|تعني إنهاء العلبة كلها حتى مع التحسن.
+?Why does Reem ask for a web page?|Her screen reader can read it.|She has lost the leaflet.|She wants a second opinion about it.|الخط صغير جدًا وهي تستخدم قارئ شاشة.
+?What is the rubber band for?|to recognize the box by touch|to keep the box closed|to count the tablets|تميز به العلبة باللمس.
++prescription|وصفة طبية
++label|ملصق
++tablet|قرص
++stomach|معدة
++drowsiness|نعاس
++leaflet|نشرة
++separate|منفصل
++rubber band|رباط مطاطي
+@health-09|Calming a worried relative|تهدئة قريب قلق|تطمئن قريبًا قلقًا دون وعود كاذبة: تعترف بخوفه وتقول ما تعرفه وما لا تعرفه.
+=Daniel:usm, Sister Joy:ukf
+Daniel: Nobody will tell me anything! My mother went in at two, and it's nearly six. | لا أحد يخبرني بشيء! دخلت أمي في الثانية والساعة تقارب السادسة.
+Sister Joy: You've been sitting here for four hours without a word. I'd be frightened too. | جلست هنا أربع ساعات دون كلمة واحدة. لو كنت مكانك لخفت أيضًا.
+Daniel: Is she all right? Just say yes or no. | هل هي بخير؟ قولي نعم أو لا فقط.
+Sister Joy: I can't answer that honestly yet. What I can tell you is what I know this minute. | لا أستطيع أن أجيب عن ذلك بصدق بعد. ما أستطيعه هو أن أخبرك بما أعرفه الآن.
+Daniel: Then tell me that. | أخبريني بذلك إذن.
+Sister Joy: She's still in the operating room. The team told us at five that things were going as planned. | ما زالت في غرفة العمليات. أخبرنا الفريق في الخامسة أن الأمور تسير كما هو مخطط لها.
+Daniel: They said it would take two hours. Why would it take four? | قالوا إنها ستستغرق ساعتين. لماذا تستغرق أربعًا؟
+Sister Joy: They started late, because an emergency came in first. That part has nothing to do with her. | بدؤوا متأخرين لأن حالة طارئة وصلت قبلها. وهذا لا علاقة له بحالتها.
+Daniel: Someone could have mentioned that. | كان يمكن لأحد أن يذكر ذلك.
+Sister Joy: Someone should have, and I'm sorry. You've been imagining the worst for no reason. | كان ينبغي ذلك، وأنا آسفة. لقد كنت تتخيل الأسوأ بلا داعٍ.
+Daniel: She was joking when they took her in. She told me to water her plants. | كانت تمزح حين أدخلوها. أوصتني بأن أسقي نباتاتها.
+Sister Joy: Then you've got a job for tonight. Is there anyone who could sit with you? | لديك إذن مهمة الليلة. هل هناك من يمكنه أن يجلس معك؟
+Daniel: My brother is driving up. He'll be another hour. | أخي في الطريق. سيصل بعد ساعة.
+Sister Joy: In that case, here's what we'll do. I'll call the team now and come back within ten minutes, even if there's no news. | إذن هذا ما سنفعله. سأتصل بالفريق الآن وأعود خلال عشر دقائق، حتى إن لم يكن هناك خبر.
+Daniel: Even if there's no news? | حتى إن لم يكن هناك خبر؟
+Sister Joy: Even then. Waiting is easier when you know somebody is coming back. | حتى عندها. الانتظار أسهل حين تعلم أن أحدًا سيعود إليك.
+*I'd be frightened too.|لو كنت مكانك لخفت أيضًا.
+*I can't answer that honestly yet.|لا أستطيع أن أجيب عن ذلك بصدق بعد.
+*What I can tell you is|ما أستطيع أن أخبرك به هو
+*things were going as planned|كانت الأمور تسير كما هو مخطط لها
+*That part has nothing to do with her.|هذا لا علاقة له بها.
+*imagining the worst|تخيل الأسوأ
+*Is there anyone who could sit with you?|هل هناك من يمكنه أن يجلس معك؟
+*even if there's no news|حتى إن لم يكن هناك خبر
+>A man has waited for hours without news of his mother's operation; you are the nurse, and the tutor is the worried son.
+?Why doesn't Sister Joy say "yes, she's fine"?|She does not know it for certain.|She is not allowed to speak.|She thinks the news is bad.|رفضت أن تعده بما لا تعرفه واكتفت بما هو مؤكد.
+?Why did the operation take longer than expected?|It began later than planned.|It was more difficult than expected.|The doctor was changed.|سبقتها حالة طارئة فتأخرت البداية.
+?What mistake does the nurse admit?|No one had told him about the delay.|She had given him the wrong time.|The plants in the room had been forgotten.|قالت Someone should have, and I'm sorry.
+?Which promise does she make?|to return in ten minutes, news or not|to bring his brother in|to let him see his mother before the evening|وعدت بالعودة خلال عشر دقائق حتى من دون خبر.
++frightened|خائف
++honestly|بصدق
++operating room|غرفة العمليات
++emergency|حالة طارئة
++imagining|تخيل
++mentioned|ذكر
++joking|يمزح
++news|خبر
+@health-10|Appointments and discharge|المواعيد والخروج من المستشفى|تشرح لمريض ما بعد الخروج: ما يفعله، ومتى يقلق، ومتى موعده القادم.
+=Nurse Imani:ukf, Mr. Fahd:usm
+Nurse Imani: Good news, Mr. Fahd. The doctor has signed your papers, and you can go home after lunch. | خبر سار يا سيد فهد. وقّع الطبيب أوراقك ويمكنك العودة إلى البيت بعد الغداء.
+Mr. Fahd: After lunch? Couldn't I go before it? I've tasted the lunch. | بعد الغداء؟ ألا يمكنني الذهاب قبله؟ لقد ذقت الغداء هنا.
+Nurse Imani: You can skip the soup but not the instructions. Shall we go through them? | يمكنك تجاوز الشوربة، لا التعليمات. هل نراجعها؟
+Mr. Fahd: Fire away. My wife will ask me about every word. | هاتي ما عندك. ستسألني زوجتي عن كل كلمة.
+Nurse Imani: First, the wound. Keep it dry for five days, which means washing carefully. | أولًا الجرح. أبقه جافًا خمسة أيام، أي أن تغتسل بحذر.
+Mr. Fahd: And lifting? I have a shop. Boxes don't move themselves. | وحمل الأشياء؟ عندي متجر، والصناديق لا تتحرك وحدها.
+Nurse Imani: Nothing heavier than a full kettle until your check-up. | لا شيء أثقل من إبريق ممتلئ إلى موعد المراجعة.
+Mr. Fahd: A kettle! My nephew will finally have to do some work. | إبريق! سيضطر ابن أخي أخيرًا إلى أن يعمل.
+Nurse Imani: Now, the important part. When should you call us rather than wait? | والآن الجزء المهم. متى تتصل بنا بدل أن تنتظر؟
+Mr. Fahd: When it hurts? | عندما يؤلمني؟
+Nurse Imani: Some soreness is expected. Call if the wound becomes hot or swollen, or if you develop a fever. | بعض الألم متوقع. اتصل إذا صار الجرح ساخنًا أو متورمًا، أو إذا ارتفعت حرارتك.
+Mr. Fahd: Hot, swollen, fever. And if it's the middle of the night? | ساخن، متورم، حرارة. وإن كان ذلك في منتصف الليل؟
+Nurse Imani: The number at the top of the page is answered around the clock. | الرقم في أعلى الصفحة يُرد عليه على مدار الساعة.
+Mr. Fahd: When do I have to come back? | متى يجب أن أعود؟
+Nurse Imani: On the fourteenth at half past nine, second floor. Had you been planning to travel? | في الرابع عشر من الشهر، التاسعة والنصف، الطابق الثاني. هل كنت تنوي السفر؟
+Mr. Fahd: I had, but the sea will still be there on the fifteenth. | كنت أنوي ذلك، لكن البحر سيبقى مكانه في الخامس عشر.
+Nurse Imani: That's the spirit. Now, would you repeat the three warning signs for me? | هذه هي الروح المطلوبة. والآن، هل تعيد عليّ علامات الخطر الثلاث؟
+*Shall we go through them?|هل نراجعها؟
+*Keep it dry for five days|أبقه جافًا خمسة أيام
+*Nothing heavier than|لا شيء أثقل من
+*Some soreness is expected.|بعض الألم متوقع.
+*if you develop a fever|إذا ارتفعت حرارتك
+*around the clock|على مدار الساعة
+*When do I have to come back?|متى يجب أن أعود؟
+*warning signs|علامات الخطر
+>You are a nurse sending a patient home with instructions; the tutor is the patient, who jokes and may miss something important.
+?What does the kettle help Mr. Fahd understand?|how much he may lift|how to keep the wound dry|what he can drink|استعملته الممرضة مقياسًا للوزن المسموح به.
+?Which of these is a reason to phone the hospital?|a swollen wound|a little soreness|tired legs|التورم من علامات الخطر، أما بعض الألم فمتوقع.
+?How does the appointment affect his plans?|He will travel after it.|He will cancel the trip.|He will ask for an earlier date.|قال إن البحر سيبقى مكانه في الخامس عشر، أي بعد الموعد.
+?Why does the nurse end with a question?|to check that he has understood|to find out if he is in pain|to learn when his wife is coming|طلبت منه إعادة علامات الخطر لتتأكد أنه فهمها.
++wound|جرح
++lifting|رفع الأشياء
++kettle|إبريق
++check-up|مراجعة طبية
++soreness|ألم خفيف
++swollen|متورم
++fever|حمى
++nephew|ابن الأخ

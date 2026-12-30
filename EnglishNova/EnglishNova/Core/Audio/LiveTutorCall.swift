@@ -19,18 +19,27 @@ final class LiveTutorCall: ObservableObject {
         var text: String
     }
 
-    struct Summary: Equatable {
-        var text: String
-        var wins: [String]
-        var toPractise: [String]
-        var newWords: [String]
+    /// Something the teacher put on the board: a word, a correction or the homework.
+    struct Note: Identifiable, Equatable {
+        let id = UUID()
+        let kind: String
+        let text: String
+        let arabic: String
+    }
+
+    /// The buttons a learner can press instead of saying it.
+    enum Control: String, CaseIterable {
+        case `repeat`, slower, faster, arabic, hint, example, correct, topic
     }
 
     @Published private(set) var phase: Phase = .idle
     @Published private(set) var lines: [Line] = []
     @Published private(set) var tutorSpeaking = false
     @Published private(set) var status: String?
-    @Published private(set) var summary: Summary?
+    @Published private(set) var summary: CallReport?
+    @Published private(set) var notes: [Note] = []
+    /// The line dropped and is being restored; the conversation is kept.
+    @Published private(set) var reconnecting = false
     @Published private(set) var seconds = 0
     @Published var muted = false
 
@@ -43,14 +52,21 @@ final class LiveTutorCall: ObservableObject {
     private var timer: Timer?
     private var pendingAudio = Data()
     private var scheduledBuffers = 0
+    private var startMessage: [String: Any] = [:]
+    private var reconnectAttempts = 0
+    private var droppedAt: Date?
 
     // MARK: - Call control
 
     func start(token: String, language: String, voice: String, context: [String: Any]) {
         guard phase == .idle || phase == .ended || isFailed else { return }
         lines = []
+        notes = []
         summary = nil
         seconds = 0
+        reconnecting = false
+        reconnectAttempts = 0
+        droppedAt = nil
         status = nil
         recentRestarts = []
         gaveUpRestarting = false
@@ -71,6 +87,12 @@ final class LiveTutorCall: ObservableObject {
         }
     }
 
+    func press(_ control: Control) {
+        guard phase == .live, !reconnecting else { return }
+        silenceTutor()  // the button means "now": the teacher stops and answers it
+        send(["type": "control", "action": control.rawValue])
+    }
+
     func sendText(_ text: String) {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard phase == .live, !trimmed.isEmpty else { return }
@@ -88,19 +110,74 @@ final class LiveTutorCall: ObservableObject {
     private func connect(token: String, language: String, voice: String, context: [String: Any]) async {
         // Without microphone permission the call still works: the learner hears the tutor and types.
         microphoneDenied = !(await Self.microphoneAllowed())
-        guard let base = ServerEndpoint.currentURL,
+        guard !PaidRequestGuard.blocks("live"), let base = ServerEndpoint.currentURL,
               var components = URLComponents(url: base.appendingPathComponent("live"), resolvingAgainstBaseURL: false) else {
             phase = .failed(LE("تعذر الوصول إلى الخادم.", "The server could not be reached."))
             return
         }
         components.scheme = "wss"
         guard let url = components.url else { return }
+        startMessage = ["type": "start", "token": token, "language": language, "voice": voice, "context": context]
+        open(url, message: startMessage)
+    }
+
+    private func open(_ url: URL, message: [String: Any]) {
         let socket = URLSession.shared.webSocketTask(with: url)
         socket.maximumMessageSize = 4 * 1024 * 1024
         self.socket = socket
         socket.resume()
-        send(["type": "start", "token": token, "language": language, "voice": voice, "context": context])
-        receive()
+        send(message)
+        receive(from: socket)
+    }
+
+    /// The network dropped (a lift, a tunnel, Wi-Fi to mobile data). The microphone and the teacher's voice stay
+    /// ready while the line is opened again, and the server gets the last lines so the class goes on where it was.
+    private func lineDropped() {
+        let first = droppedAt ?? Date()
+        droppedAt = first
+        socket?.cancel(with: .goingAway, reason: nil)
+        socket = nil
+        pendingAudio.removeAll()
+        guard reconnectAttempts < 8, Date().timeIntervalSince(first) < 120, let url = socketURL else {
+            reconnecting = false
+            phase = .failed(LE("انقطع الاتصال ولم يعد. ما قلته محفوظ لدى مدرّسك. تحقق من الإنترنت ثم اتصل من جديد.",
+                               "The line dropped and did not come back. Your teacher kept what you said. Check your connection and call again."))
+            stopAudio()
+            timer?.invalidate()
+            return
+        }
+        if !reconnecting {
+            reconnecting = true
+            status = LE("انقطع الخط. أعيد الاتصال…", "The line dropped. Reconnecting…")
+        }
+        reconnectAttempts += 1
+        let wait = min(12.0, pow(1.7, Double(reconnectAttempts)))
+        Task {
+            try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000))
+            guard self.reconnecting, self.phase == .live, self.socket == nil else { return }
+            var message = self.startMessage
+            var context = message["context"] as? [String: Any] ?? [:]
+            context["resumed"] = true
+            context["earlierLines"] = self.lines.suffix(20).map {
+                ["role": $0.fromTutor ? "tutor" : "learner", "text": String($0.text.prefix(400))]
+            }
+            message["context"] = context
+            self.open(url, message: message)
+        }
+    }
+
+    private var socketURL: URL? {
+        guard let base = ServerEndpoint.currentURL,
+              var components = URLComponents(url: base.appendingPathComponent("live"), resolvingAgainstBaseURL: false) else { return nil }
+        components.scheme = "wss"
+        return components.url
+    }
+
+    private func silenceTutor() {
+        player.stop()
+        scheduledBuffers = 0
+        tutorSpeaking = false
+        if engine.isRunning { player.play() }
     }
 
     private func send(_ message: [String: Any]) {
@@ -109,26 +186,31 @@ final class LiveTutorCall: ObservableObject {
         socket.send(.string(text)) { _ in }
     }
 
-    private func receive() {
-        socket?.receive { [weak self] result in
+    private func receive(from socket: URLSessionWebSocketTask) {
+        socket.receive { [weak self] result in
             Task { @MainActor in
-                guard let self else { return }
+                // An older socket may still report its end after a new one opened.
+                guard let self, self.socket === socket else { return }
                 switch result {
-                case .success(.string(let text)):
-                    self.handle(text)
-                    self.receive()
-                case .success(.data(let data)):
-                    if let text = String(data: data, encoding: .utf8) { self.handle(text) }
-                    self.receive()
-                case .success:
-                    self.receive()
+                case .success(let message):
+                    switch message {
+                    case .string(let text): self.handle(text)
+                    case .data(let data): if let text = String(data: data, encoding: .utf8) { self.handle(text) }
+                    @unknown default: break
+                    }
+                    self.receive(from: socket)
                 case .failure:
-                    if self.phase == .live || self.phase == .connecting {
-                        self.phase = .failed(LE("انقطع الاتصال. تحقق من الإنترنت ثم حاول مرة أخرى.",
-                                                "The call dropped. Check your connection and try again."))
+                    switch self.phase {
+                    case .live:
+                        self.lineDropped()
+                    case .connecting:
+                        self.phase = .failed(LE("تعذر الاتصال. تحقق من الإنترنت ثم حاول مرة أخرى.",
+                                                "Could not connect. Check your internet and try again."))
                         self.stopAudio()
-                    } else if self.phase == .ending {
+                    case .ending:
                         self.finish(reason: nil)
+                    default:
+                        break
                     }
                 }
             }
@@ -140,6 +222,13 @@ final class LiveTutorCall: ObservableObject {
               let message = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let type = message["type"] as? String else { return }
         switch type {
+        case "ready" where phase == .live:
+            reconnecting = false
+            reconnectAttempts = 0
+            droppedAt = nil
+            status = LE("عاد الاتصال", "Back on the line")
+        case "ready" where phase == .ending:
+            break
         case "ready":
             do {
                 try startAudio()
@@ -151,27 +240,30 @@ final class LiveTutorCall: ObservableObject {
             }
         case "audio":
             stats["audioChunks", default: 0] += 1
-            if let base64 = message["data"] as? String, let pcm = Data(base64Encoded: base64) { play(pcm) }
+            if !reconnecting, let base64 = message["data"] as? String, let pcm = Data(base64Encoded: base64) { play(pcm) }
         case "transcript":
             let fromTutor = (message["role"] as? String) == "tutor"
             appendTranscript(message["text"] as? String ?? "", fromTutor: fromTutor)
         case "interrupted":
-            player.stop()
-            scheduledBuffers = 0
-            tutorSpeaking = false
-            if engine.isRunning { player.play() }
+            silenceTutor()
+        case "note":
+            let text = (message["text"] as? String ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+            if !text.isEmpty, !notes.contains(where: { $0.text == text }) {
+                notes.append(Note(kind: message["kind"] as? String ?? "word", text: text, arabic: message["arabic"] as? String ?? ""))
+            }
         case "turn_complete":
             status = nil
         case "status":
             status = Self.statusText(message["key"] as? String ?? "")
         case "summary":
-            summary = Summary(text: message["summary"] as? String ?? "",
-                              wins: message["wins"] as? [String] ?? [],
-                              toPractise: message["toPractise"] as? [String] ?? [],
-                              newWords: message["newWords"] as? [String] ?? [])
+            summary = try? JSONDecoder().decode(CallReport.self, from: data)
+        case "error" where reconnecting:
+            lineDropped()
         case "error":
             phase = .failed(Self.errorText(message["code"] as? String ?? ""))
             stopAudio()
+        case "ended" where phase == .live && message["reason"] as? String == "closed":
+            lineDropped()  // the server lost the line, not the learner
         case "ended":
             finish(reason: message["reason"] as? String)
         default:
@@ -200,7 +292,7 @@ final class LiveTutorCall: ObservableObject {
     private func startTimer() {
         timer?.invalidate()
         timer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
-            Task { @MainActor in self?.seconds += 1 }
+            Task { @MainActor in if self?.reconnecting == false { self?.seconds += 1 } }
         }
     }
 
@@ -470,7 +562,7 @@ final class LiveTutorCall: ObservableObject {
         case "get_tutor_memory": return LE("يتذكّر مكالماتكما السابقة…", "Remembering your earlier calls…")
         case "get_lesson_context": return LE("ينظر في درسك الحالي…", "Looking at your current lesson…")
         case "record_mistake": return LE("دوّن ملاحظة لتراجعها لاحقًا", "Noted for your review")
-        case "save_memory": return nil
+        case "save_memory", "send_note": return nil
         case "time_limit": return LE("انتهى الوقت المتاح لهذه المكالمة.", "This call has reached its time limit.")
         default: return nil
         }

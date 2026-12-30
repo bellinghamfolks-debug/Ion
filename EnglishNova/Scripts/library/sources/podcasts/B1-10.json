@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "What's Your Weakness?",
+  "titleAr": "ما نقطة ضعفك؟",
+  "lines": [
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Sit up straight. I'm the manager, and this teapot is my secretary.",
+    "ar": "اجلس مستقيمًا. أنا المديرة، وإبريق الشاي هذا سكرتيرتي."
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "Good morning, madam. Good morning, teapot.",
+    "ar": "صباح الخير يا سيدتي. صباح الخير يا إبريق."
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Tell me, Bruno, what would you say is your greatest weakness?",
+    "ar": "أخبرني يا برونو، ما أكبر نقطة ضعف لديك؟"
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "I work too hard, and I care too much.",
+    "ar": "أعمل بجد زائد وأهتم أكثر من اللازم."
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Stop. Every manager in the world has heard that one, and none of them believed it.",
+    "ar": "توقف. سمع كل مدير في العالم هذه الجملة ولم يصدقها أحد."
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "But I can't tell them the truth!",
+    "ar": "لكن لا أستطيع أن أقول لهم الحقيقة!"
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "What is the truth?",
+    "ar": "ما الحقيقة؟"
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "I hate asking for help. Last year I lost two days because I didn't want to look stupid.",
+    "ar": "أكره طلب المساعدة. خسرت يومين العام الماضي لأني لم أرد أن أبدو غبيًا."
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "That's a real answer! What did you do about it?",
+    "ar": "هذه إجابة حقيقية! وماذا فعلت حيال ذلك؟"
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "Now I give myself twenty minutes. If I'm still stuck, I have to ask somebody.",
+    "ar": "الآن أمنح نفسي عشرين دقيقة. إن بقيت عالقًا فعليّ أن أسأل أحدًا."
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Say exactly that. It's a weakness, a story and a solution.",
+    "ar": "قل هذا بالضبط. إنها نقطة ضعف وقصة وحل."
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "Won't it make me look bad?",
+    "ar": "ألن يسيء ذلك إلى صورتي؟"
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "It makes you look like someone who learns.",
+    "ar": "يجعلك تبدو شخصًا يتعلم."
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "And if she asks why I left my last job?",
+    "ar": "وإن سألتني لماذا تركت عملي السابق؟"
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Why did you?",
+    "ar": "لماذا تركته؟"
+   },
+   {
+    "speaker": "Bruno",
+    "voice": "us-male",
+    "text": "Because my boss used to answer his phone in the bathroom, during meetings with me.",
+    "ar": "لأن مديري كان يرد على هاتفه من الحمام أثناء اجتماعاته معي."
+   },
+   {
+    "speaker": "Tessa",
+    "voice": "us-female",
+    "text": "Perhaps we'll say that you were looking for better communication.",
+    "ar": "لعلنا نقول إنك كنت تبحث عن تواصل أفضل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Tessa reject his first answer?",
+    "choices": [
+     "It sounds false.",
+     "It is too long.",
+     "It is about money."
+    ],
+    "answer": "It sounds false.",
+    "why": "قالت إن كل مدير سمعها ولم يصدقها أحد."
+   },
+   {
+    "q": "How does Bruno deal with his weakness now?",
+    "choices": [
+     "He sets a time limit before asking.",
+     "He avoids difficult tasks.",
+     "He works longer hours than the others."
+    ],
+    "answer": "He sets a time limit before asking.",
+    "why": "يمنح نفسه عشرين دقيقة ثم يسأل."
+   },
+   {
+    "q": "Which three parts make a good answer, according to Tessa?",
+    "choices": [
+     "a weakness, a story and a solution",
+     "a joke, a question and a smile",
+     "a name, a date and a place"
+    ],
+    "answer": "a weakness, a story and a solution",
+    "why": "قالت It's a weakness, a story and a solution."
+   }
+  ],
+  "words": [
+   {
+    "en": "weakness",
+    "ar": "نقطة ضعف"
+   },
+   {
+    "en": "believed",
+    "ar": "صدّق"
+   },
+   {
+    "en": "stuck",
+    "ar": "عالق"
+   },
+   {
+    "en": "solution",
+    "ar": "حل"
+   },
+   {
+    "en": "communication",
+    "ar": "تواصل"
+   }
+  ]
+ },
+ "log": []
+}

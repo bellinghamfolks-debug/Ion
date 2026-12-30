@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "title": "One Percent",
+  "titleAr": "واحد بالمئة",
+  "lines": [
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Last Saturday, I went to a huge mall with Dina.",
+    "ar": "السبت الماضي ذهبت إلى مركز تسوق ضخم مع دينا."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "I stopped to look at shoes, and Dina walked on.",
+    "ar": "توقفت لأنظر إلى الأحذية، وتابعت دينا المشي."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Five minutes later, I was alone.",
+    "ar": "بعد خمس دقائق كنت وحدي."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "I looked at my phone. The battery was at one percent.",
+    "ar": "نظرت إلى هاتفي. كانت البطارية عند واحد بالمئة."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "I wrote, \"I'm in front of the...\" and the phone died.",
+    "ar": "كتبت «أنا أمام...» فانطفأ الهاتف."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "In front of the what? Poor Dina!",
+    "ar": "أمام ماذا؟ مسكينة دينا!"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "I asked a man, \"Where is the exit, please?\"",
+    "ar": "سألت رجلًا: «أين المخرج من فضلك؟»."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "\"Behind the toy shop, next to the bank,\" he said.",
+    "ar": "قال: «خلف متجر الألعاب، بجانب البنك»."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "I walked past the toy shop, and I heard my name.",
+    "ar": "مررت بمتجر الألعاب فسمعت اسمي."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "It came from the ceiling!",
+    "ar": "كان آتيًا من السقف!"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "\"Hana, your friend is waiting between the two elevators.\"",
+    "ar": "«هناء، صديقتك تنتظرك بين المصعدين»."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "young-female",
+    "text": "Everybody looked at me. Now I always carry a charger.",
+    "ar": "نظر الجميع إليّ. الآن أحمل الشاحن دائمًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Hana lose her friend?",
+    "choices": [
+     "She stopped to see shoes.",
+     "She went to the bank.",
+     "She was on the phone."
+    ],
+    "answer": "She stopped to see shoes.",
+    "why": "توقفت لتنظر إلى الأحذية."
+   },
+   {
+    "q": "What was wrong with the message?",
+    "choices": [
+     "It wasn't finished.",
+     "It was much too long.",
+     "It went to a man."
+    ],
+    "answer": "It wasn't finished.",
+    "why": "انطفأ الهاتف قبل أن تكمل المكان."
+   },
+   {
+    "q": "Where was Dina waiting?",
+    "choices": [
+     "between the elevators",
+     "behind the toy shop",
+     "next to the coffee machine"
+    ],
+    "answer": "between the elevators",
+    "why": "قال الإعلان between the two elevators."
+   }
+  ],
+  "words": [
+   {
+    "en": "in front of",
+    "ar": "أمام"
+   },
+   {
+    "en": "exit",
+    "ar": "مخرج"
+   },
+   {
+    "en": "next to",
+    "ar": "بجانب"
+   },
+   {
+    "en": "between",
+    "ar": "بين"
+   },
+   {
+    "en": "charger",
+    "ar": "شاحن"
+   }
+  ]
+ },
+ "log": []
+}

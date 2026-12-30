@@ -1,0 +1,294 @@
+centre|drop=موجودة في المنهج center
+favourite|drop=موجودة في المنهج favorite
+colour|drop=موجودة في المنهج color
+grey|drop=موجودة في المنهج gray
+onwards|w=onward
+manufacture|ar=يصنّع (بكميات)
+make|ar=يصنع، يُعدّ
+scientist|ar=عالم (باحث)
+world|ar=العالَم
+public|ar=عام، للجميع|chunk=a public place|chunkAr=مكان عام|ex=You can't smoke in a public place.|exAr=لا يمكنك التدخين في مكان عام.
+general|ar=عام، غير مفصّل
+aspect|ar=جانب (من موضوع)
+side|ar=جانب، جهة
+zone|ar=منطقة (محددة لغرض)
+area|ar=منطقة، مساحة
+entire|ar=كامل، بأسره
+whole|ar=كل، كامل
+chain|ar=سلسلة (حديد أو متاجر)
+series|ar=سلسلة (كتب أو حلقات)
+behave|ar=يتصرف، يحسن السلوك
+act|ar=يتصرف، يمثّل
+obvious|ar=جليّ، بديهي
+evident|ar=ظاهر، بيّن
+average|ar=متوسط (معدل)
+medium|ar=متوسط (الحجم)
+drop|ar=يُسقط، ينخفض
+fall|ar=يقع، يسقط
+administration|ar=إدارة (حكومية أو عامة)
+management|ar=إدارة (شركة)
+image|ar=صورة، سمعة
+picture|ar=صورة، لوحة
+commerce|ar=تجارة (قطاع)
+trade|ar=تجارة، تبادل
+amazing|ar=رائع، مذهل
+astonishing|ar=مدهش للغاية
+phase|ar=مرحلة، طور
+stage|ar=مرحلة، خشبة المسرح
+code|ar=رمز (سري)، شفرة
+symbol|ar=رمز (يدل على شيء)
+select|ar=يختار، يحدد
+pick|ar=ينتقي، يقطف
+display|ar=يعرض (للأنظار)
+offer|ar=يعرض على، يقدّم
+defeat|ar=يهزم، يُلحق الهزيمة
+beat|ar=يهزم، يخفق
+therapy|ar=علاج (بجلسات)
+remedy|ar=علاج، وصفة
+treatment|ar=علاج، معاملة
+altogether|ar=كليًا، في المجموع
+motion|ar=حركة (جسم)
+movement|ar=حركة، تحرك
+photograph|ar=صورة فوتوغرافية (رسمية)
+photo|ar=صورة (بالكاميرا)
+substance|ar=مادة (كيميائية)
+material|ar=مادة، خامة
+illness|ar=مرض (حالة المريض)
+disease|ar=مرض (محدد)
+complicated|ar=معقد، صعب الفهم
+complex|ar=مركّب، معقد
+trademark|ar=علامة تجارية مسجلة
+brand|ar=ماركة، علامة تجارية
+formerly|ar=في السابق (لم يعد)
+previously|ar=سابقًا، من قبل
+separate|ar=منفصل، مستقل
+detached|ar=منفصل، غير متصل
+conventional|ar=تقليدي، مألوف
+traditional|ar=تقليدي، تراثي
+insert|ar=يُدخل (شيئًا في شيء)
+enter|ar=يدخل
+acquire|ar=يكتسب، يقتني
+gain|ar=يكسب، يزداد
+evidently|ar=كما يتضح
+apparently|ar=على ما يبدو
+advance|ar=تقدم، تطور (علمي)
+progress|ar=تقدم، تحسن
+potentially|ar=من المحتمل أن
+possibly|ar=ربما
+paste|ar=يلصق (نصًا)
+stick|ar=يلصق، يعلق
+remind|ar=يذكّر
+mention|ar=يذكر، يشير إلى
+tremendous|ar=هائل، عظيم
+immense|ar=هائل، لا يُقاس
+massive|ar=ضخم جدًا
+huge|ar=ضخم، كبير جدًا
+communal|ar=مشترك، جماعي
+joint|ar=مشترك (بين طرفين)
+scared|ar=خائف، مرعوب
+afraid|ar=خائف، يخشى
+ecological|ar=بيئي، إيكولوجي
+environmental|ar=بيئي
+inner|ar=داخلي، باطني
+indoor|ar=داخلي (داخل مبنى)
+internal|ar=داخلي (في الجسم أو المؤسسة)
+odd|ar=غريب، فردي
+peculiar|ar=غريب، غير مألوف
+typically|ar=عادةً، نموذجيًا
+normally|ar=في العادة
+cautious|ar=حذر، متحفظ
+careful|ar=حذر، منتبه
+presume|ar=يفترض (مبدئيًا)
+assume|ar=يفترض، يظن
+chaos|ar=فوضى عارمة
+mess|ar=فوضى، عدم ترتيب
+severe|ar=شديد، خطير
+intense|ar=حاد، قوي جدًا
+outer|ar=خارجي، بعيد عن المركز
+external|ar=خارجي، من الخارج
+instant|ar=فوري، لحظي
+immediate|ar=عاجل، مباشر
+vapor|ar=بخار (في الجو)
+steam|ar=بخار (ماء ساخن)
+registration|ar=تسجيل (في مدرسة أو حدث)
+recording|ar=تسجيل (صوتي)
+disregard|ar=يتجاهل، لا يبالي بـ
+ignore|ar=يتجاهل
+consciousness|ar=وعي (يقظة)
+awareness|ar=وعي، إدراك
+evaluation|ar=تقييم، تقدير
+rating|ar=تقييم (بالدرجات)
+surprising|ar=مدهش، غير متوقع
+sudden|ar=مفاجئ
+supplier|ar=مورّد (بضائع)
+resource|ar=مَوْرِد، مصدر
+competence|ar=كفاءة، جدارة
+efficiency|ar=كفاءة، فاعلية
+exceptional|ar=استثنائي، نادر
+extraordinary|ar=خارق للعادة
+pipe|ar=أنبوب، ماسورة
+tube|ar=أنبوب (صغير)
+fancy|ar=فاخر، مزخرف
+ferry|ar=عبّارة (سفينة)
+phrase|ar=عبارة (كلمات)
+gifted|ar=موهوب بالفطرة
+melody|ar=لحن، نغم
+tune|ar=لحن (أغنية)
+synthetic|ar=صناعي (مُركّب)
+artificial|ar=اصطناعي، غير طبيعي
+varied|ar=متنوع، منوّع
+diverse|ar=متنوع، مختلف
+informal|ar=غير رسمي
+casual|ar=غير رسمي، عابر
+pillar|ar=عمود (بناء)
+pole|ar=عمود، سارية
+cartoon|ar=كرتون، رسوم متحركة
+animation|ar=تحريك الرسوم
+competitor|ar=منافس (في سوق أو سباق)
+rival|ar=خصم، منافس
+hustle|ar=يستعجل، يكدّ
+hurry|ar=يسرع، يستعجل
+compulsory|ar=إلزامي، إجباري
+mandatory|ar=إلزامي (بنص القانون)
+nationality|ar=جنسية (انتماء)
+citizenship|ar=جنسية، مواطنة
+thrilled|ar=في غاية السعادة
+delighted|ar=مسرور جدًا
+intentionally|ar=عمدًا، عن قصد
+deliberately|ar=متعمدًا
+detrimental|ar=ضار، مؤذٍ
+harmful|ar=ضار
+terrific|ar=رائع جدًا (غير رسمية)
+superb|ar=ممتاز، بديع
+susceptible|ar=سريع التأثر بـ
+prone|ar=ميّال، عرضة لـ
+refusal|ar=رفض، امتناع
+rejection|ar=رفض، عدم قبول
+intervene|ar=يتدخل (للحل)
+interfere|ar=يتدخل (فيما لا يعنيه)
+differentiate|ar=يفرّق بين
+distinguish|ar=يميّز
+chaotic|ar=فوضوي، بلا نظام
+messy|ar=غير مرتب
+mentality|ar=عقلية، ذهنية
+mindset|ar=طريقة تفكير
+intentional|ar=مقصود
+deliberate|ar=متعمد، متأنٍّ
+insufficient|ar=غير كافٍ (العدد أو المقدار)
+inadequate|ar=غير كافٍ، دون المستوى
+contagious|ar=معدٍ (بالملامسة)
+infectious|ar=معدٍ (بالجراثيم)
+dim|ar=خافت (ضوء)
+faint|ar=خافت، باهت
+nutritional|ar=غذائي (في قيمته)
+dietary|ar=غذائي، متعلق بالحمية
+flaw|ar=عيب، خطأ في التصميم
+defect|ar=عيب، خلل (تصنيع)
+catastrophic|ar=كارثي، مدمّر
+disastrous|ar=كارثي، فاشل تمامًا
+anytime|chunkAr=يتصل في أي وقت
+beside|chunkAr=يجلس بجانب
+effectiveness|chunkAr=يختبر الفاعلية
+haircut|chunkAr=يحتاج إلى قص شعره
+hate|chunkAr=يكره الانتظار
+transport|chunk=means of transport|chunkAr=وسيلة نقل|ex=The bicycle is a cheap means of transport.|exAr=الدراجة وسيلة نقل رخيصة.
+human|chunk=a human being|chunkAr=إنسان، كائن بشري|ex=Every human being needs friends.|exAr=يحتاج كل إنسان إلى أصدقاء.
+sense|chunk=make sense|chunkAr=يبدو منطقيًا|ex=Your plan makes sense to me.|exAr=تبدو خطتك منطقية بالنسبة إليّ.
+test|chunk=take a test|chunkAr=يخضع لاختبار|ex=I have to take a driving test tomorrow.|exAr=عليّ أن أخضع لاختبار قيادة غدًا.
+button|chunk=the wrong button|chunkAr=الزر الخطأ|ex=I pressed the wrong button and the call ended.|exAr=ضغطت الزر الخطأ فانتهت المكالمة.
+growth|chunk=population growth|chunkAr=نمو السكان|ex=Population growth is slowing in many countries.|exAr=يتباطأ نمو السكان في بلدان كثيرة.
+speed|chunk=at high speed|chunkAr=بسرعة عالية|ex=The train travels at high speed.|exAr=يسير القطار بسرعة عالية.
+digital|chunk=a digital copy|chunkAr=نسخة رقمية|ex=Please send me a digital copy of the book.|exAr=أرسل إليّ نسخة رقمية من الكتاب من فضلك.
+status|chunk=social status|chunkAr=مكانة اجتماعية|ex=For him, a big car is a sign of social status.|exAr=السيارة الكبيرة عنده دليل على المكانة الاجتماعية.
+ride|chunk=ride a horse|chunkAr=يركب حصانًا|ex=She learned to ride a horse on her uncle's farm.|exAr=تعلمت ركوب الخيل في مزرعة عمها.
+artist|chunk=a local artist|chunkAr=فنان محلي|ex=A local artist painted the school wall.|exAr=رسم فنان محلي على جدار المدرسة.
+install|chunk=install an app|chunkAr=يثبّت تطبيقًا|ex=Install the app and make an account.|exAr=ثبّت التطبيق وأنشئ حسابًا.
+survey|chunk=a customer survey|chunkAr=استطلاع لآراء الزبائن|ex=The restaurant sent me a short customer survey.|exAr=أرسل إليّ المطعم استطلاعًا قصيرًا لآراء الزبائن.
+hole|chunk=a hole in|chunkAr=ثقب في|ex=There is a hole in my left shoe.|exAr=في حذائي الأيسر ثقب.
+bowl|chunk=a bowl of soup|chunkAr=طبق شوربة|ex=I had a bowl of hot soup for lunch.|exAr=تناولت طبق شوربة ساخنة على الغداء.
+bright|chunk=a bright room|chunkAr=غرفة مضيئة|ex=Our classroom is a bright room with big windows.|exAr=صفنا غرفة مضيئة نوافذها كبيرة.
+knife|chunk=a kitchen knife|chunkAr=سكين مطبخ|ex=Put the kitchen knife back in the drawer.|exAr=أعد سكين المطبخ إلى الدرج.
+resist|chunk=resist change|chunkAr=يقاوم التغيير|ex=Some people always resist change.|exAr=يقاوم بعض الناس التغيير دائمًا.
+strictly|chunk=strictly private|chunkAr=خاص تمامًا|ex=What I tell you now is strictly private.|exAr=ما سأخبرك به الآن خاص تمامًا.
+burst|chunk=burst a balloon|chunkAr=يفجّر بالونًا|ex=The baby cried when the balloon burst.|exAr=بكى الطفل عندما انفجر البالون.
+pill|chunk=a sleeping pill|chunkAr=حبة منومة|ex=He took a sleeping pill before the long flight.|exAr=تناول حبة منومة قبل الرحلة الطويلة.
+deficiency|chunk=iron deficiency|chunkAr=نقص الحديد|ex=Iron deficiency can make you feel tired.|exAr=قد يجعلك نقص الحديد تشعر بالتعب.
+dense|chunk=a dense forest|chunkAr=غابة كثيفة|ex=The hikers got lost in the dense forest.|exAr=ضاع المتنزهون في الغابة الكثيفة.
+absorb|chunk=absorb water|chunkAr=يمتص الماء|ex=This towel absorbs water very well.|exAr=تمتص هذه المنشفة الماء جيدًا.
+spit|ex=The baby spits out food he doesn't like.|exAr=يلفظ الطفل الطعام الذي لا يحبه.|chunk=spit out|chunkAr=يبصق، يلفظ من فمه
+all|ex=I ate all the bread.|exAr=أكلت كل الخبز.|chunk=all the bread|chunkAr=كل الخبز
+which|ex=Which one is your car?|exAr=أيّ واحدة سيارتك؟
+other|ex=I can't find my other shoe.|exAr=لا أجد فردة حذائي الأخرى.
+well|ex=I didn't sleep well last night.|exAr=لم أنم جيدًا الليلة الماضية.
+much|ex=I don't have much money today.|exAr=ليس معي كثير من المال اليوم.
+anything|ex=I'm hungry. Is there anything to eat?|exAr=أنا جائع. هل يوجد شيء للأكل؟
+enough|ex=Do we have enough time for coffee?|exAr=هل لدينا وقت كافٍ لشرب القهوة؟
+important|ex=Sleep is important for your health.|exAr=النوم مهم لصحتك.
+anyone|ex=Is anyone at home?|exAr=هل يوجد أحد في البيت؟
+move|ex=Help me move the sofa, please.|exAr=ساعدني في تحريك الأريكة من فضلك.
+star|ex=I can see one star in the sky.|exAr=أرى نجمة واحدة في السماء.
+picture|ex=She has a picture of her family on the desk.|exAr=لديها صورة لعائلتها على المكتب.
+add|ex=Add some sugar to my tea, please.|exAr=أضف بعض السكر إلى شايي من فضلك.
+activity|ex=Swimming is her favorite activity.|exAr=السباحة نشاطها المفضل.
+meaning|ex=What is the exact meaning of this word?|exAr=ما المعنى الدقيق لهذه الكلمة؟
+hundred|ex=This book has two hundred pages.|exAr=في هذا الكتاب مئتا صفحة.
+ourselves|ex=We painted the house ourselves.|exAr=دهنّا البيت بأنفسنا.
+signal|ex=Wait for my signal before you start.|exAr=انتظر إشارتي قبل أن تبدأ.
+wave|ex=She waved goodbye from the window of the train.|exAr=لوّحت مودّعة من نافذة القطار.
+guitar|ex=He is learning to play the guitar.|exAr=إنه يتعلم العزف على الغيتار.
+soccer|ex=We play soccer after school.|exAr=نلعب كرة القدم بعد المدرسة.
+bench|ex=We sat on a bench near the pond.|exAr=جلسنا على مقعد قرب البركة.
+theater|ex=We saw a funny play at the theater.|exAr=شاهدنا مسرحية مضحكة في المسرح.
+shoe|ex=I need a new pair of shoes.|exAr=أحتاج إلى حذاء جديد.
+climb|ex=The cat climbed the tree and couldn't come down.|exAr=تسلقت القطة الشجرة ولم تستطع النزول.
+photograph|ex=This is an old photograph of my grandfather.|exAr=هذه صورة قديمة لجدي.
+snake|ex=There is a snake in the garden!|exAr=في الحديقة ثعبان!
+soap|ex=Wash your hands with soap.|exAr=اغسل يديك بالصابون.
+classroom|ex=There are twenty chairs in the classroom.|exAr=في الصف عشرون كرسيًا.
+stamp|ex=Put a stamp on the letter and mail it.|exAr=ضع طابعًا على الرسالة وأرسلها.
+euro|ex=The ticket costs ten euros.|exAr=ثمن التذكرة عشرة يوروات.
+jeans|ex=I usually wear jeans on the weekend.|exAr=أرتدي الجينز عادة في عطلة نهاية الأسبوع.
+elephant|ex=We saw an elephant at the zoo.|exAr=رأينا فيلًا في حديقة الحيوان.
+fortunately|ex=The bus broke down, but fortunately a taxi came.|exAr=تعطلت الحافلة، لكن لحسن الحظ جاءت سيارة أجرة.
+melt|ex=The chocolate will melt in the sun.|exAr=ستذوب الشوكولاتة في الشمس.
+sixty|ex=My father is sixty years old.|exAr=عمر أبي ستون عامًا.
+sleeve|ex=This shirt has long sleeves.|exAr=لهذا القميص كمان طويلان.
+wool|ex=My winter coat is made of wool.|exAr=معطفي الشتوي مصنوع من الصوف.
+pumpkin|ex=My aunt makes pumpkin soup in the winter.|exAr=تعدّ خالتي شوربة القرع في الشتاء.
+cola|ex=He drank a cold can of cola.|exAr=شرب علبة كولا باردة.
+squirrel|ex=A squirrel ran up the tree with a nut.|exAr=ركض سنجاب إلى أعلى الشجرة ومعه بندقة.
+sock|ex=There is a hole in my sock.|exAr=في جوربي ثقب.
+scissors|ex=Use the scissors to cut the paper.|exAr=استخدم المقص لتقص الورق.
+might|ex=We might go to the beach on Friday.|exAr=ربما نذهب إلى الشاطئ يوم الجمعة.|chunk=might go|chunkAr=ربما يذهب
+kindergarten|ex=The kindergarten is next to our house.|exAr=الروضة بجانب بيتنا.
+civilian|ex=The hospital treated soldiers and civilians.|exAr=عالج المستشفى الجنود والمدنيين.
+disturbing|ex=The film has some disturbing scenes.|exAr=في الفيلم بعض المشاهد المزعجة.
+subway|ex=The subway stops running at midnight.|exAr=يتوقف مترو الأنفاق عن العمل عند منتصف الليل.
+baker|ex=The baker starts work at three in the morning.|exAr=يبدأ الخباز عمله في الثالثة صباحًا.
+candle|ex=She put ten candles on the cake.|exAr=وضعت عشر شموع على الكعكة.|chunk=light a candle|chunkAr=يشعل شمعة
+fabulous|ex=You look fabulous in that dress!|exAr=تبدين رائعة في ذلك الفستان!
+clause|ex=One clause in the contract says you can't work for others.|exAr=ينص أحد بنود العقد على أنك لا تستطيع العمل لدى غيرهم.
+twelve|ex=There are twelve months in a year.|exAr=في السنة اثنا عشر شهرًا.
+elect|ex=The country elects a president every four years.|exAr=تنتخب البلاد رئيسًا كل أربع سنوات.
+hers|ex=This phone isn't mine; it's hers.|exAr=هذا الهاتف ليس لي، بل لها.
+solid|ex=The table is made of solid wood.|exAr=الطاولة مصنوعة من خشب صلب.
+contest|ex=My brother won first prize in a cooking contest.|exAr=فاز أخي بالجائزة الأولى في مسابقة طبخ.
+lamb|ex=Roast lamb is my favorite dish.|exAr=لحم الضأن المشوي طبقي المفضل.
+recall|ex=I can't recall where I parked the car.|exAr=لا أستطيع أن أتذكر أين أوقفت السيارة.
+involvement|ex=Parents' involvement helps children do well at school.|exAr=تساعد مشاركة الوالدين الأطفال على التفوق في المدرسة.
+crane|ex=A crane lifted the car out of the river.|exAr=رفعت رافعة السيارة من النهر.
+basil|ex=We grow basil on the kitchen balcony.|exAr=نزرع الريحان في شرفة المطبخ.
+digit|ex=My new code has six digits.|exAr=رمزي الجديد مكون من ستة أرقام.|chunk=a six-digit code|chunkAr=رمز من ستة أرقام
+forbid|ex=My doctor forbids me to eat sugar.|exAr=يمنعني طبيبي من أكل السكر.|chunk=forbid me to|chunkAr=يمنعني من
+vest|ex=The police officer wore a vest under his shirt.|exAr=ارتدى الشرطي سترة واقية تحت قميصه.
+detector|ex=The smoke detector needs a new battery.|exAr=يحتاج كاشف الدخان إلى بطارية جديدة.
+plural|ar=جمع (في القواعد)
+bet|ar=يراهن
+rid|ar=يخلّص من
+lodge|ar=يقدّم (شكوى)، نُزُل
+perceive|ar=يدرك، يرى أن
+mind|ar=عقل، رأي
+lot|ar=الكثير
+nor|ar=ولا
+ought|ar=ينبغي
+dwell|ar=يطيل التفكير

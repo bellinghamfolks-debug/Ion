@@ -1,0 +1,382 @@
+@tech-01|Describing what an app does|شرح وظيفة تطبيق|تشرح تطبيقًا في جملة واحدة، ثم تعطي مثالًا من الحياة.
+=Lama:yf, Oscar:usm
+Oscar: What are you working on, Lama? | على ماذا تعملين يا لمى؟
+Lama: An app for people who share a kitchen. | على تطبيق لمن يتشاركون مطبخًا.
+Oscar: A recipe app? | تطبيق وصفات؟
+Lama: No. It tells you whose milk is in the fridge. | لا. يخبرك لمن الحليب الذي في الثلاجة.
+Oscar: Ha! How does it know? | ها! وكيف يعرف؟
+Lama: You put a small sticker on your food and scan it with your phone. | تضع ملصقًا صغيرًا على طعامك وتمسحه بهاتفك.
+Oscar: Then what happens? | ثم ماذا يحدث؟
+Lama: The app saves your name and the date. | يحفظ التطبيق اسمك والتاريخ.
+Oscar: So if I scan the milk, it says "Lama, Monday"? | إذا مسحت الحليب يقول «لمى، الاثنين»؟
+Lama: That's it. And after a week it sends me a message: "Your milk is old." | هذا هو. وبعد أسبوع يرسل إليّ رسالة: «حليبك قديم».
+Oscar: Who is it for? Students? | لمن هو؟ للطلاب؟
+Lama: Students, offices, big families. | للطلاب والمكاتب والعائلات الكبيرة.
+Oscar: My brother needs this. He eats everything. | أخي يحتاج إلى هذا. إنه يأكل كل شيء.
+Lama: Then he's the reason I made it! | إذن هو سبب صنعي له!
+*What are you working on|على ماذا تعمل
+*An app for people who|تطبيق لمن
+*How does it know?|كيف يعرف؟
+*scan it with your phone|امسحه بهاتفك
+*Then what happens?|ثم ماذا يحدث؟
+*The app saves your name|يحفظ التطبيق اسمك
+*it sends me a message|يرسل إليّ رسالة
+*Who is it for?|لمن هو؟
+>You explain an app you use every day to someone who has never seen it; the tutor asks simple questions.
+?What problem does the app solve?|People take food that isn't theirs.|People don't know how to cook.|People forget to clean the kitchen.|التطبيق يخبرك لمن الطعام في مطبخ مشترك.
+?What do you scan?|a sticker on the food|the door of the fridge|a friend's phone|تضع ملصقًا على الطعام ثم تمسحه بالهاتف.
+?What happens after a week?|The app sends a warning.|The app deletes the food.|The milk is thrown away.|تصل رسالة تقول إن الحليب قديم.
+?Why does Oscar like the app?|He thinks of his brother.|He lives with students.|He buys a lot of milk.|قال إن أخاه يأكل كل شيء ويحتاج إلى هذا التطبيق.
++kitchen|مطبخ
++recipe|وصفة طعام
++fridge|ثلاجة
++sticker|ملصق
++scan|يمسح ضوئيًا
++saves|يحفظ
++message|رسالة
++share|يتشارك
+@tech-02|Reporting a bug|الإبلاغ عن خطأ في برنامج|تصف عطلًا في برنامج: ماذا فعلت، وماذا توقعت، وماذا حدث.
+=Max:ym, Salma:usf
+Max: Hi Salma. You said the app is broken? | مرحبًا يا سلمى. قلتِ إن التطبيق معطل؟
+Salma: Not all of it. The Save button doesn't work. | ليس كله. زر الحفظ لا يعمل.
+Max: What did you do before that? | ماذا فعلتِ قبل ذلك؟
+Salma: I opened my profile and changed my phone number. | فتحت ملفي الشخصي وغيّرت رقم هاتفي.
+Max: And then you pressed Save? | ثم ضغطتِ حفظ؟
+Salma: Yes. Nothing happened. No sound and no message. | نعم. لم يحدث شيء. لا صوت ولا رسالة.
+Max: What did you expect? | ماذا كنتِ تتوقعين؟
+Salma: A message, like "Your number is saved". | رسالة مثل «حُفظ رقمك».
+Max: Does it happen every time? | هل يحدث ذلك في كل مرة؟
+Salma: I tried four times. It only works when I delete the plus sign. | جربت أربع مرات. لا يعمل إلا إذا حذفت علامة الزائد.
+Max: The plus sign! In front of the country code? | علامة الزائد! قبل رمز البلد؟
+Salma: Yes. With the plus, it fails. Without it, it's fine. | نعم. مع علامة الزائد يفشل، ومن دونها يعمل.
+Max: That's the best bug report I've had this month. | هذا أفضل بلاغ عن خطأ وصلني هذا الشهر.
+Salma: Do I win something? | هل أفوز بشيء؟
+Max: You win a working button by tonight. | تفوزين بزر يعمل قبل الليلة.
+*doesn't work|لا يعمل
+*What did you do before that?|ماذا فعلت قبل ذلك؟
+*Nothing happened.|لم يحدث شيء.
+*What did you expect?|ماذا كنت تتوقع؟
+*Does it happen every time?|هل يحدث ذلك في كل مرة؟
+*I tried four times.|جربت أربع مرات.
+*It only works when|لا يعمل إلا عندما
+*by tonight|قبل الليلة
+>A button in an app has stopped working and you call the developer; the tutor is the developer who needs exact steps.
+?Which part of the app has a problem?|the Save button|the whole profile page|the phone's sound|قالت إن المشكلة في زر الحفظ وحده لا في التطبيق كله.
+?When does saving fail?|when the number has a plus sign|when the number is too long|when she uses it late at night|مع علامة الزائد يفشل الحفظ، ومن دونها ينجح.
+?Why is Max pleased with her report?|She found the exact cause.|She fixed it herself.|She wrote it in one line.|جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط.
+?What will be ready tonight?|a button that works|a new phone number|a prize for Salma|وعدها ماكس بزر يعمل قبل الليلة.
++broken|معطل
++button|زر
++profile|ملف شخصي
++pressed|ضغط
++expect|يتوقع
++delete|يحذف
++fails|يفشل
++bug|خطأ برمجي
+@tech-03|Stand-up meetings|الاجتماع اليومي القصير|تقول في نصف دقيقة: ماذا أنجزت أمس، وماذا ستفعل اليوم، وما الذي يوقفك.
+=Priya:ukf, Jack:usm, Noor:yf
+Priya: Good morning. Three people, three minutes. Jack? | صباح الخير. ثلاثة أشخاص، ثلاث دقائق. جاك؟
+Jack: Yesterday I finished the login page. Today I'm testing it. | أمس أنهيت صفحة الدخول. اليوم أختبرها.
+Priya: Is anything stopping you? | هل يوقفك شيء؟
+Jack: No. Only my old laptop, but it's still alive. | لا. حاسوبي القديم فقط، لكنه ما زال حيًا.
+Priya: Good. Noor, you're next. | جيد. نور، دورك.
+Noor: Yesterday I worked on the search page. It isn't ready yet. | أمس عملت على صفحة البحث. ليست جاهزة بعد.
+Priya: What's the problem? | ما المشكلة؟
+Noor: I need the new list of cities. I asked for it on Monday. | أحتاج إلى قائمة المدن الجديدة. طلبتها يوم الاثنين.
+Jack: Oh! That was me. I forgot. Sorry, Noor. | آه! هذا أنا. نسيت. آسف يا نور.
+Noor: Can you send it this morning? | هل يمكنك إرسالها هذا الصباح؟
+Jack: I'll send it right after this meeting. | سأرسلها بعد هذا الاجتماع مباشرة.
+Priya: Then Noor can finish today? | إذن يمكن لنور أن تنتهي اليوم؟
+Noor: By four o'clock, I think. | قبل الرابعة على ما أظن.
+Priya: Lovely. I'm writing to the client today. That's all from me. | رائع. سأراسل العميل اليوم. هذا كل ما لديّ.
+Jack: Two minutes and fifty seconds. A new record! | دقيقتان وخمسون ثانية. رقم قياسي جديد!
+*Yesterday I finished|أمس أنهيت
+*Today I'm testing it.|اليوم أختبره.
+*Is anything stopping you?|هل يوقفك شيء؟
+*It isn't ready yet.|ليس جاهزًا بعد.
+*I need the new list|أحتاج إلى القائمة الجديدة
+*I asked for it on Monday.|طلبته يوم الاثنين.
+*right after this meeting|بعد هذا الاجتماع مباشرة
+*That's all from me.|هذا كل ما لديّ.
+>It is your turn in a short daily team meeting: say what you did, what you will do and what you need; the tutor leads the meeting.
+?What is Jack doing today?|testing the login page|finishing the search page|writing to the client|قال إنه أنهى الصفحة أمس ويختبرها اليوم.
+?What is Noor waiting for?|a list of cities|a new laptop|an answer from the client|طلبت قائمة المدن يوم الاثنين ولم تصلها.
+?Why didn't she get it?|Jack forgot to send it.|It wasn't finished in time.|Priya was away.|اعترف جاك بأنه نسي إرسالها.
+?How long did the meeting last?|less than three minutes|exactly four minutes|just under a quarter of an hour|دقيقتان وخمسون ثانية، أي أقل من ثلاث دقائق.
++finished|أنهى
++login|تسجيل الدخول
++testing|يختبر
++laptop|حاسوب محمول
++search|بحث
++ready|جاهز
++record|رقم قياسي
++client|عميل
+@tech-04|Reading documentation|قراءة دليل الاستخدام|تفهم تعليمات برنامج مكتوبة، وتسأل عن الكلمات التي توقفك.
+=Ibrahim:usm, Kate:ukf
+Ibrahim: Kate, I'm reading the guide, and I'm stuck on step two. | كيت، أقرأ الدليل وقد توقفت عند الخطوة الثانية.
+Kate: Read it to me. | اقرأها لي.
+Ibrahim: "Before you install the program, close all other windows." Must I close the real windows? | «قبل أن تثبّت البرنامج، أغلق كل النوافذ الأخرى». هل عليّ إغلاق النوافذ الحقيقية؟
+Kate: No! Windows on the screen. Your room can stay open. | لا! النوافذ التي على الشاشة. يمكن لغرفتك أن تبقى مفتوحة.
+Ibrahim: Good, because it's hot. Next: "Select a folder." | جيد، لأن الجو حار. التالي: «اختر مجلدًا».
+Kate: Select means choose. Where do you keep your programs? | اختر، أي حدد واحدًا. أين تحفظ برامجك؟
+Ibrahim: In a folder called Work. | في مجلد اسمه عمل.
+Kate: Then choose that one. | اختر ذلك المجلد إذن.
+Ibrahim: Now it says "optional". What does that mean? | يقول الآن «اختياري». ماذا يعني ذلك؟
+Kate: You can do it, but you don't have to. | يمكنك أن تفعله، لكنك لست مضطرًا.
+Ibrahim: I'll skip it, then. And "required"? | سأتخطاه إذن. و«إلزامي»؟
+Kate: That's the opposite. You must do it, or it won't work. | هذا عكسه. يجب أن تفعله وإلا فلن يعمل.
+Ibrahim: Required: enter your email. Done. It's starting! | إلزامي: أدخل بريدك. تم. إنه يبدأ!
+Kate: You see? The guide is long, but the words repeat. | أرأيت؟ الدليل طويل، لكن كلماته تتكرر.
+Ibrahim: I'm going to write them in a list. Page one: windows. | سأكتبها في قائمة. الصفحة الأولى: نوافذ.
+*I'm stuck on step two|توقفت عند الخطوة الثانية
+*Before you install the program|قبل أن تثبّت البرنامج
+*Select a folder.|اختر مجلدًا.
+*What does that mean?|ماذا يعني ذلك؟
+*you don't have to|لست مضطرًا
+*I'll skip it|سأتخطاه
+*it won't work|لن يعمل
+*enter your email|أدخل بريدك الإلكتروني
+>You are installing a program and some words in the guide are new to you; the tutor is a colleague who explains them.
+?Which windows must Ibrahim close?|the ones on his screen|the ones in his room|the ones in the office|المقصود نوافذ البرامج على الشاشة.
+?Which word in the guide tells you that you may skip a step?|optional|required|select|قالت كيت إن optional تعني أنه يمكنك فعله ولست مضطرًا.
+?What was required?|an email address|a new folder|a phone number|قرأ إبراهيم Required: enter your email.
+?What does Kate say about long guides?|They use the same words again and again.|They are written for experts and nobody else.|They are better in print.|قالت إن الدليل طويل لكن كلماته تتكرر.
++guide|دليل
++install|يثبّت برنامجًا
++windows|نوافذ
++folder|مجلد
++select|يختار
++optional|اختياري
++required|إلزامي
++opposite|عكس
+@tech-05|Explaining a technical idea simply|تبسيط فكرة تقنية|تشرح فكرة تقنية بتشبيه من الحياة اليومية، وتصحح الفهم الخاطئ.
+=Hana:yf, Grandpa:ukm
+Grandpa: Everybody tells me my photos are "in the cloud". Which cloud? What if it rains? | الجميع يقول لي إن صوري «في السحابة». أي سحابة؟ وماذا لو أمطرت؟
+Hana: There's no real cloud, Grandpa. It just means someone else's computer. | لا توجد سحابة حقيقية يا جدي. المقصود حاسوب عند جهة أخرى.
+Grandpa: Someone else has my photos? | صوري عند شخص آخر؟
+Hana: Think of it like a storage room you rent across town. | تخيلها كمخزن تستأجره في الطرف الآخر من المدينة.
+Grandpa: I had one of those for my furniture. | كان عندي واحد لأثاثي.
+Hana: Right. It wasn't in your house, but it was yours, and you had the key. | نعم. لم يكن في بيتك لكنه كان لك، ومعك المفتاح.
+Grandpa: And the key here is my password? | والمفتاح هنا هو كلمة المرور؟
+Hana: Yes. That's why you should never give it to anyone on the phone. | نعم. ولهذا يجب ألا تعطيها أي شخص على الهاتف أبدًا.
+Grandpa: What happens if my telephone falls in the sea? | ماذا يحدث إذا سقط هاتفي في البحر؟
+Hana: You lose the telephone, not the pictures. You buy a new one, type the password, and they come back. | تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور فتعود.
+Grandpa: Then why do people lose their pictures? | لماذا يفقد الناس صورهم إذن؟
+Hana: Sometimes they delete one from the phone, and it disappears from the storage room too. | أحيانًا يحذفون صورة من الهاتف فتختفي من المخزن أيضًا.
+Grandpa: Hold on. So it isn't a second copy? | مهلًا. فهي ليست نسخة ثانية؟
+Hana: Not always. It often mirrors your phone. For the wedding photos, keep another copy at home. | ليس دائمًا. كثيرًا ما تكون مرآة لهاتفك. احتفظ في البيت بنسخة أخرى من صور الزفاف.
+Grandpa: Two storage rooms for your grandmother. She'd like that. | مخزنان من أجل جدتك. كان ذلك سيعجبها.
+*It just means|المقصود به فقط
+*Think of it like|تخيله كأنه
+*That's why you should never|ولهذا يجب ألا
+*What happens if|ماذا يحدث إذا
+*type the password|اكتب كلمة المرور
+*Hold on.|مهلًا.
+*Not always.|ليس دائمًا.
+*keep another copy|احتفظ بنسخة أخرى
+>Explain what "the cloud" or "a password" is to someone who has never used a computer; the tutor is that person.
+?What does Hana compare the cloud to?|a rented storage room|a rainy day|a photo album|شبهتها بمخزن مستأجر له مفتاح.
+?What plays the part of the key?|the password|the telephone|the photo|كلمة المرور هي ما يفتح المخزن.
+?What does Grandpa discover near the end?|Deleting a photo may remove it everywhere.|His photos were never saved.|The cloud costs more than a new telephone.|حذف الصورة من الهاتف قد يحذفها من السحابة أيضًا.
+?What advice does Hana give for the wedding photos?|Save them in a second place.|Print them all this week.|Send them to a friend.|نصحته بنسخة أخرى في البيت.
++cloud|سحابة
++storage room|مخزن
++rent|يستأجر
++furniture|أثاث
++password|كلمة المرور
++disappears|يختفي
++copy|نسخة
++mirrors|يعكس كالمرآة
+@tech-06|Remote collaboration|العمل الجماعي عن بُعد|تتعامل مع مكالمة عمل عن بُعد: صوت مكتوم، وملف خاطئ، واتفاق مكتوب.
+=Yara:usf, Ben:ukm
+Yara: Ben, your lips may be moving, but I can't hear a thing. | بن، ربما تتكلم، لكني لا أسمع شيئًا.
+Ben: Sorry! I was on mute. I've just given a brilliant two-minute speech. | آسف! كان صوتي مكتومًا. ألقيت للتو خطابًا رائعًا من دقيقتين.
+Yara: What a loss. Give me the one-sentence version. | يا للخسارة. أعطني نسخة من جملة واحدة.
+Ben: The third chapter needs a new beginning. | الفصل الثالث يحتاج إلى بداية جديدة.
+Yara: Which version are you reading? The file from Monday or from last night? | أي نسخة تقرأ؟ ملف الاثنين أم ملف الليلة الماضية؟
+Ben: The one called "final". | الملف المسمى «نهائي».
+Yara: That's the oldest one! The newest is called "final four". | هذا أقدمها! الأحدث اسمه «نهائي أربعة».
+Ben: We need a better system. I've spent the morning correcting a dead file. | نحتاج إلى نظام أفضل. أمضيت الصباح أصحح ملفًا ميتًا.
+Yara: How about putting the date first, and deleting the old ones? | ما رأيك أن نضع التاريخ أولًا ونحذف القديم؟
+Ben: Don't delete them, just move them to a folder called "Old". | لا تحذفيها، انقليها فقط إلى مجلد اسمه «قديم».
+Yara: Fine. And only one of us edits at a time? | حسنًا. ولا يعدّل إلا واحد منا في كل مرة؟
+Ben: You take the mornings, and I'll take the afternoons. You're three hours ahead anyway. | لك الصباح ولي ما بعد الظهر. أنتِ تسبقينني بثلاث ساعات على كل حال.
+Yara: When you finish, leave me a note. Two lines are enough. | حين تنتهي اترك لي ملاحظة. سطران يكفيان.
+Ben: "Dear Yara, I fixed the comma. Goodnight." | «عزيزتي يارا، أصلحت الفاصلة. تصبحين على خير».
+Yara: That's one line too long, but yes. I'll write down what we agreed and send it now. | هذا أطول بسطر، لكن نعم. سأكتب ما اتفقنا عليه وأرسله الآن.
+*I can't hear a thing|لا أسمع شيئًا
+*I was on mute.|كان صوتي مكتومًا.
+*Which version are you reading?|أي نسخة تقرأ؟
+*We need a better system.|نحتاج إلى نظام أفضل.
+*How about putting the date first|ما رأيك أن نضع التاريخ أولًا
+*only one of us edits at a time|لا يعدّل إلا واحد منا في كل مرة
+*leave me a note|اترك لي ملاحظة
+*what we agreed|ما اتفقنا عليه
+>You and a colleague in another country keep editing the same file; agree on simple rules with the tutor, who is that colleague.
+?Why did Yara miss Ben's first words?|His microphone was off.|She was reading a file.|The call had not started.|كان صوته مكتومًا.
+?What had Ben been doing all morning?|working on the wrong file|writing chapter four|looking for his old notes|كان يصحح أقدم نسخة وهو يظنها النهائية.
+?Where will the old files go?|to a separate folder|to the bin|to Ben's computer|طلب ألا تُحذف بل تُنقل إلى مجلد اسمه قديم.
+?How will they avoid working at the same time?|They will use different parts of the day.|They will write different chapters.|They will work on different days of the week.|يارا صباحًا وبن بعد الظهر.
++mute|كتم الصوت
++version|نسخة
++chapter|فصل
++correcting|يصحح
++edits|يعدّل
++ahead|متقدم
++note|ملاحظة
++comma|فاصلة
+@tech-07|Customer support|دعم العملاء|تساعد عميلًا على الهاتف خطوة خطوة دون أن ترى شاشته.
+=Agent:ym, Mrs. Bell:ukf
+Agent: Support, this is Fares. What can I do for you? | الدعم الفني، معك فارس. كيف أخدمك؟
+Mrs. Bell: The internet has gone, and my granddaughter's class starts in twenty minutes. | انقطع الإنترنت، ودرس حفيدتي يبدأ بعد عشرين دقيقة.
+Agent: Twenty minutes should be enough. Can you get to the box near the wall? | عشرون دقيقة يُفترض أن تكفي. هل يمكنك الوصول إلى الجهاز قرب الجدار؟
+Mrs. Bell: I'm standing next to it. It has four little lights. | أنا واقفة بجانبه. فيه أربعة أضواء صغيرة.
+Agent: Are any of them blinking? | هل يومض أي منها؟
+Mrs. Bell: All of them are off. | كلها مطفأة.
+Agent: Then it may not be getting any power. Follow the black cable to the wall for me. | إذن ربما لا تصله الكهرباء. تتبعي السلك الأسود إلى الجدار من فضلك.
+Mrs. Bell: It goes behind the sofa. One moment. I'm seventy-six, you know. | يمتد خلف الأريكة. لحظة. عمري ستة وسبعون كما تعلم.
+Agent: Take all the time you need. Please don't move anything heavy. | خذي كل ما تحتاجين إليه من وقت. ولا تحركي شيئًا ثقيلًا من فضلك.
+Mrs. Bell: I see. There's a vacuum cleaner plugged in here. | فهمت. هناك مكنسة كهربائية موصولة هنا.
+Agent: And the black cable? | والسلك الأسود؟
+Mrs. Bell: Lying on the carpet. I unplugged the internet to clean the floor, didn't I? | ملقى على السجادة. لقد فصلت الإنترنت لأنظف الأرض، أليس كذلك؟
+Agent: It happens more often than you'd think. Plug it back in and tell me about the lights. | يحدث ذلك أكثر مما تظنين. أعيدي توصيله وأخبريني عن الأضواء.
+Mrs. Bell: One, two, three... all four! | واحد، اثنان، ثلاثة... الأربعة كلها!
+Agent: Wait two minutes, then try the computer. I'll stay on the line. | انتظري دقيقتين ثم جربي الحاسوب. سأبقى معك على الخط.
+Mrs. Bell: You're a patient young man. Please don't put this in your report. | أنت شاب صبور. أرجوك لا تكتب هذا في تقريرك.
+*What can I do for you?|كيف أخدمك؟
+*Are any of them blinking?|هل يومض أي منها؟
+*it may not be getting any power|ربما لا تصله الكهرباء
+*Take all the time you need.|خذ كل ما تحتاج إليه من وقت.
+*It happens more often than you'd think.|يحدث ذلك أكثر مما تظن.
+*Plug it back in|أعد توصيله
+*I'll stay on the line.|سأبقى معك على الخط.
+*tell me about the lights|أخبرني عن الأضواء
+>You work in technical support and must help an older customer over the phone; the tutor is the customer, who is not used to technology.
+?Why is Mrs. Bell in a hurry?|Her granddaughter has a lesson soon.|She is going out to shop with a friend.|The support office is closing.|درس الحفيدة يبدأ بعد عشرين دقيقة.
+?What do the dark lights suggest?|The box has no electricity.|The internet is slower than usual today.|The password is wrong.|كل الأضواء مطفأة، فالجهاز لا تصله الكهرباء.
+?What had caused the problem?|She had unplugged the box to clean.|A storm had cut the power.|The cable was broken.|فصلت الجهاز لتوصل المكنسة.
+?How does Fares treat her mistake?|He makes her feel it is normal.|He laughs at her.|He asks her to be more careful.|قال إن ذلك يحدث أكثر مما تظن، فلم يحرجها.
++support|دعم
++wall|جدار
++blinking|يومض
++power|كهرباء
++cable|سلك
++plugged|موصول
++unplugged|فصل عن الكهرباء
++patient|صبور
+@tech-08|Accessibility in software|سهولة الوصول في البرامج|تشرح لمطور لماذا لا يستطيع قارئ الشاشة استعمال صفحته، وتقترح إصلاحًا محددًا.
+=Waleed:usm, Chloe:yf
+Waleed: Your new app is beautiful, I'm told. Would you like to hear what I get? | يقال لي إن تطبيقكم الجديد جميل. هل تودين أن تسمعي ما يصلني أنا؟
+Chloe: Please. I've never listened to it with a screen reader. | من فضلك. لم أستمع إليه قط بقارئ شاشة.
+Waleed: Here's the first page: "Button. Button. Button. Image. Button." | هذه الصفحة الأولى: «زر. زر. زر. صورة. زر».
+Chloe: Oh no. Those are Home, Search, Messages and Profile. | يا إلهي. تلك هي الرئيسية والبحث والرسائل والملف الشخصي.
+Waleed: To you, yes. To me they're four locked doors with no names. | بالنسبة إليك نعم. أما بالنسبة إليّ فهي أربعة أبواب مغلقة بلا أسماء.
+Chloe: We used icons to keep the page clean. | استخدمنا الأيقونات لتبقى الصفحة مرتبة.
+Waleed: Keep the icons. Just give each one a label that my phone can read. | أبقوا الأيقونات. فقط أعطوا كل واحدة اسمًا يستطيع هاتفي قراءته.
+Chloe: Is that all? That's ten minutes of work. | هذا كل شيء؟ هذا عمل عشر دقائق.
+Waleed: That's the easy part. When I send a message, nothing tells me it was sent. | هذا هو الجزء السهل. حين أرسل رسالة لا يخبرني شيء بأنها أُرسلت.
+Chloe: There's a little green tick. | تظهر علامة خضراء صغيرة.
+Waleed: Which I can't hear. A short sound or the word "sent" would do. | وهي علامة لا أسمعها. يكفي صوت قصير أو كلمة «أُرسلت».
+Chloe: I feel terrible. We tested it with thirty people. | أشعر بالسوء. لقد اختبرناه مع ثلاثين شخصًا.
+Waleed: How many of them were blind? | كم منهم كان كفيفًا؟
+Chloe: None. Would you test the next version, and could we pay you for it? | ولا واحد. هل تختبر النسخة القادمة، وهل لنا أن ندفع لك مقابل ذلك؟
+Waleed: Yes to both. Start by turning your screen off for five minutes. You'll find half the problems yourself. | نعم للأمرين. ابدئي بإطفاء شاشتك خمس دقائق، وستجدين نصف المشكلات بنفسك.
+*Would you like to hear what I get?|هل تود أن تسمع ما يصلني؟
+*give each one a label|أعطِ كل واحد اسمًا
+*nothing tells me it was sent|لا يخبرني شيء بأنها أُرسلت
+*would do|يكفي
+*How many of them were blind?|كم منهم كان كفيفًا؟
+*Would you test the next version|هل تختبر النسخة القادمة
+*Yes to both.|نعم للأمرين.
+*turning your screen off|إطفاء شاشتك
+>You use a screen reader and an app has buttons without names; explain the problem and the fix to the tutor, who is the developer.
+?Why does Waleed hear only "button"?|The icons have no text labels.|His phone is too old.|The app is in another language.|الأيقونات بلا أسماء يقرؤها قارئ الشاشة.
+?What does he say about the icons?|They can stay.|They should be bigger.|They must be removed.|قال Keep the icons، والمطلوب إضافة اسم فقط.
+?What was missing from the company's test?|blind users|enough time|a good phone|اختبروه مع ثلاثين شخصًا ليس بينهم كفيف واحد.
+?What does he suggest she do first?|use the app without seeing the screen|call thirty new people|change the green color|إطفاء الشاشة يجعلها تكتشف نصف المشكلات بنفسها.
++screen reader|قارئ شاشة
++locked|مقفل
++icons|أيقونات
++label|تسمية
++tick|علامة صح
++tested|اختبر
++blind|كفيف
++version|نسخة
+@tech-09|Planning a project|التخطيط لمشروع|تناقش موعدًا غير واقعي، وتقترح تقليص المطلوب بدل الوعد بما لا يمكن.
+=Mr. Stone:ukm, Aisha:usf
+Mr. Stone: The client wants everything live by the first of September. I said we'd manage. | يريد العميل إطلاق كل شيء قبل الأول من سبتمبر. قلت إننا سنتدبر الأمر.
+Aisha: Before I answer that, can I show you what "everything" adds up to? | قبل أن أرد، هل لي أن أريك مجموع كلمة «كل شيء»؟
+Mr. Stone: I have a feeling I won't enjoy this. | عندي شعور بأن هذا لن يعجبني.
+Aisha: There are fourteen features. At our current pace, that takes us to the middle of November. | هناك أربع عشرة ميزة. بوتيرتنا الحالية سننتهي في منتصف نوفمبر.
+Mr. Stone: What if I found you two extra developers? | وماذا لو وجدت لك مطوّرَين إضافيين؟
+Aisha: They'd spend the first month learning the system, and we'd spend it teaching them. | سيمضيان الشهر الأول في تعلم النظام، ونمضيه نحن في تعليمهما.
+Mr. Stone: So more people would actually slow us down. | أي أن زيادة الأشخاص ستبطئنا في الواقع.
+Aisha: At first, yes. I'd rather take something away than add someone. | في البداية نعم. أفضّل أن أحذف شيئًا على أن أضيف شخصًا.
+Mr. Stone: Which of the fourteen would you sacrifice? | أيًا من الأربع عشرة ستضحين به؟
+Aisha: I looked at what their customers do today. Four features cover ninety percent of it. | نظرت إلى ما يفعله عملاؤهم اليوم. أربع ميزات تغطي تسعين بالمئة منه.
+Mr. Stone: And the remaining ten? | والعشر الباقية؟
+Aisha: They follow in two rounds, October and December. Nothing is canceled; it's just in line. | تتبعها على دفعتين، أكتوبر وديسمبر. لا شيء يُلغى، بل ينتظر دوره.
+Mr. Stone: They'll say we're delivering less than we promised. | سيقولون إننا نسلّم أقل مما وعدنا.
+Aisha: Unless you put it differently: four things that work, instead of fourteen that nearly do. | إلا إذا صغتها بشكل مختلف: أربعة أشياء تعمل، بدل أربعة عشر توشك أن تعمل.
+Mr. Stone: I may steal that sentence. | قد أسرق هذه الجملة.
+Aisha: It's yours, provided you use it this week. If we wait, I'll need a new plan. | هي لك، بشرط أن تستعملها هذا الأسبوع. إن انتظرنا فسأحتاج إلى خطة جديدة.
+*adds up to|يبلغ مجموعه
+*At our current pace|بوتيرتنا الحالية
+*What if I found you|ماذا لو وجدت لك
+*I'd rather take something away|أفضّل أن أحذف شيئًا
+*Which of the fourteen would you sacrifice?|أيًا من الأربع عشرة ستضحي به؟
+*it's just in line|هو فقط ينتظر دوره
+*Unless you put it differently|إلا إذا صغتها بشكل مختلف
+*provided you use it|بشرط أن تستعمله
+>Your boss has promised a client an impossible date; suggest a realistic plan to the tutor, who is your boss.
+?Why does Aisha reject the offer of two more developers?|Training them would cost time.|They would ask for more money.|The office has no room.|سيمضي الفريق شهرًا في تعليمهما فيبطؤ العمل أولًا.
+?How did she choose the first four features?|by studying what customers use|by asking Mr. Stone|by picking the easiest ones|نظرت إلى ما يفعله العملاء فعلًا فوجدت أن أربعًا تغطي معظمه.
+?What happens to the other ten features?|They arrive later in two stages.|They are dropped from the project completely.|Another company builds them.|قالت إن لا شيء يُلغى، بل يأتي في أكتوبر وديسمبر.
+?What condition does Aisha set at the end?|He must speak to the client soon.|He must hire someone this month.|He must write the whole sentence down.|اشترطت أن يستعمل الجملة هذا الأسبوع وإلا احتاجت إلى خطة جديدة.
++features|ميزات
++pace|وتيرة
++developers|مطورون
++sacrifice|يضحي بـ
++cover|يغطي
++rounds|دفعات
++delivering|يسلّم
++promised|وعد
+@tech-10|Presenting a demo|عرض تجريبي لمنتج|تعرض منتجك مباشرة، وتتصرف بهدوء حين يفشل شيء أمام الحضور.
+=Samer:ym, Ms. Alvarez:usf, Guest:ukm
+Samer: I could tell you what our reader does, or I could let it do the talking. Ms. Alvarez, did you bring some paper? | يمكنني أن أخبركم بما يفعله قارئنا، أو أدعه يتحدث بنفسه. سيدة ألفاريز، هل أحضرت ورقة؟
+Ms. Alvarez: I did: a letter from my bank, still sealed. | نعم: رسالة من البنك ما زالت مغلقة.
+Samer: Even better. None of us knows what's in it. Hold the phone above the page, please. | هذا أفضل. لا أحد منا يعرف ما فيها. أمسكي الهاتف فوق الورقة من فضلك.
+Ms. Alvarez: Like this? It's telling me to move left. | هكذا؟ يطلب مني أن أتحرك يسارًا.
+Samer: It guides your hand until the whole page is in view. Now wait for the click. | يوجّه يدك حتى تظهر الصفحة كاملة. والآن انتظري صوت الالتقاط.
+Guest: I don't hear anything. | لا أسمع شيئًا.
+Samer: Neither do I. That's embarrassing, and rather useful, so let me show you what I'd do at home. | ولا أنا. هذا محرج ومفيد في الوقت نفسه، فدعوني أريكم ما أفعله في البيت.
+Guest: You're not going to restart the whole thing, are you? | لن تعيد تشغيل كل شيء، أليس كذلك؟
+Samer: No need. It says the connection is weak, so I'm switching to offline mode. It's slower but private. | لا داعي. يقول إن الاتصال ضعيف، فسأنتقل إلى وضع عدم الاتصال. هو أبطأ لكنه يحفظ الخصوصية.
+Ms. Alvarez: There it goes! "Dear Ms. Alvarez, your card will expire on the thirtieth." | ها هو! «عزيزتي السيدة ألفاريز، تنتهي صلاحية بطاقتك في الثلاثين».
+Samer: I'll stop it there; the rest is your business, not ours. | سأوقفه هنا، فالباقي شأنك لا شأننا.
+Guest: What happens to the photo of the letter afterwards? | ماذا يحدث لصورة الرسالة بعد ذلك؟
+Samer: In offline mode it never leaves the phone, and it's deleted when you close the page. | في وضع عدم الاتصال لا تغادر الهاتف أبدًا، وتُحذف عند إغلاق الصفحة.
+Guest: And handwriting? My doctor writes like a spider. | والخط اليدوي؟ طبيبي يكتب كأنه عنكبوت.
+Samer: Honestly, it struggles with that. Clear handwriting works; spiders don't, yet. | بصراحة، يجد صعوبة في ذلك. الخط الواضح ينجح، أما العناكب فليس بعد.
+Ms. Alvarez: I trust it more now that you've told me what it can't do. | صرت أثق به أكثر بعد أن أخبرتنا بما لا يستطيعه.
+*let it do the talking|أدعه يتحدث بنفسه
+*let me show you what I'd do|دعوني أريكم ما أفعله
+*No need.|لا داعي.
+*I'm switching to offline mode|سأنتقل إلى وضع عدم الاتصال
+*There it goes!|ها هو!
+*What happens to the photo|ماذا يحدث للصورة
+*it struggles with that|يجد صعوبة في ذلك
+*it never leaves the phone|لا تغادر الهاتف أبدًا
+>You are showing a new app to visitors when it suddenly stops working; stay calm and answer the tutor, who is a doubtful guest.
+?Why is Samer happy that the letter is sealed?|It proves nothing was prepared.|It is easier to photograph.|It belongs to a very famous bank.|لا أحد يعرف محتواها، فالتجربة حقيقية.
+?How does he deal with the failure?|He explains it and uses another mode.|He starts again from the beginning.|He blames the visitor's phone.|شرح أن الاتصال ضعيف وانتقل إلى وضع عدم الاتصال.
+?Why does he stop the reading?|to protect her private information|because the phone is too slow|because the rest of the letter is too long|قال إن الباقي شأنها لا شأنهم.
+?What makes Ms. Alvarez trust the product more?|Samer's honesty about its limits|the speed and clarity of the reading|the guest's opinion|قالت إنها تثق به أكثر بعد أن ذكر ما لا يستطيعه.
++sealed|مغلق بإحكام
++guides|يوجّه
++embarrassing|محرج
++connection|اتصال
++offline|دون اتصال
++expire|تنتهي صلاحيته
++handwriting|خط اليد
++struggles|يجد صعوبة

@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Sightseeing and small talk",
+  "titleAr": "جولة سياحية وحديث عابر",
+  "lines": [
+   {
+    "speaker": "Guide",
+    "voice": "uk-male",
+    "text": "Before we go in, put your palm on this wall. It's six hundred years old and still a little warm from the morning.",
+    "ar": "قبل أن ندخل ضعوا راحة أيديكم على هذا الجدار. عمره ستمئة سنة وما زال دافئًا قليلًا من شمس الصباح."
+   },
+   {
+    "speaker": "Bruce",
+    "voice": "us-male",
+    "text": "Back home, a building is old if it had a telephone in it once.",
+    "ar": "في بلدي يُعد المبنى قديمًا إن كان فيه هاتف يومًا ما."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Where's home, if you don't mind my asking?",
+    "ar": "وأين بلدك، إن لم يكن لديك مانع من السؤال؟"
+   },
+   {
+    "speaker": "Bruce",
+    "voice": "us-male",
+    "text": "A town in Texas you won't have heard of. And you?",
+    "ar": "بلدة في تكساس لن تكوني قد سمعت بها. وأنتِ؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Aleppo, originally, so I'm hard to impress with old walls.",
+    "ar": "من حلب في الأصل، لذا يصعب إبهاري بالجدران القديمة."
+   },
+   {
+    "speaker": "Bruce",
+    "voice": "us-male",
+    "text": "I bet you are! What do you make of this one?",
+    "ar": "لا شك في ذلك! وما رأيك في هذا الجدار؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Honestly? The stones are lovely, but nobody's told us who cut them. That's what I'd like to know.",
+    "ar": "بصراحة؟ الحجارة جميلة، لكن لم يخبرنا أحد من نحتها. هذا ما أود معرفته."
+   },
+   {
+    "speaker": "Guide",
+    "voice": "uk-male",
+    "text": "You've asked the one question that isn't in my script. Come over here and run a finger along this edge.",
+    "ar": "سألتِ السؤال الوحيد غير الموجود في نصّي. تعالي إلى هنا ومرري إصبعك على هذه الحافة."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "There's something cut into it. A letter?",
+    "ar": "هناك شيء محفور فيها. حرف؟"
+   },
+   {
+    "speaker": "Guide",
+    "voice": "uk-male",
+    "text": "A mason's mark. Each man signed his stones so that he would be paid for them.",
+    "ar": "علامة بنّاء. كان كل رجل يوقّع حجارته ليُدفع له أجرها."
+   },
+   {
+    "speaker": "Bruce",
+    "voice": "us-male",
+    "text": "So it's not art, it's an invoice.",
+    "ar": "إذن هي ليست فنًا، بل فاتورة."
+   },
+   {
+    "speaker": "Guide",
+    "voice": "uk-male",
+    "text": "That may be the best description I've heard in twenty years of doing this.",
+    "ar": "ربما كان هذا أفضل وصف سمعته خلال عشرين سنة في هذا العمل."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Do we know anything else about him?",
+    "ar": "هل نعرف عنه شيئًا آخر؟"
+   },
+   {
+    "speaker": "Guide",
+    "voice": "uk-male",
+    "text": "Only that he made the same mark on the bridge, so he must have stayed for years.",
+    "ar": "لا نعرف إلا أنه وضع العلامة نفسها على الجسر، فلا بد أنه بقي سنوات."
+   },
+   {
+    "speaker": "Bruce",
+    "voice": "us-male",
+    "text": "Listen, there's a café by that bridge. My wife's feet have resigned. Would you care to join us?",
+    "ar": "اسمعي، هناك مقهى قرب ذلك الجسر. قدما زوجتي استقالتا. هل تودين الانضمام إلينا؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "I'd be glad to, on one condition: we find his mark before the cake.",
+    "ar": "يسعدني ذلك بشرط واحد: أن نجد علامته قبل الكعك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why isn't Dalia easily amazed by old walls?",
+    "choices": [
+     "She comes from a very old city.",
+     "She has read about this one.",
+     "She prefers tall modern buildings."
+    ],
+    "answer": "She comes from a very old city.",
+    "why": "قالت إنها من حلب، وهي مدينة قديمة."
+   },
+   {
+    "q": "What was the purpose of the mark on the stone?",
+    "choices": [
+     "to make sure a worker was paid",
+     "to decorate the building",
+     "to show the date"
+    ],
+    "answer": "to make sure a worker was paid",
+    "why": "كان البنّاء يوقّع حجارته ليأخذ أجرها."
+   },
+   {
+    "q": "What does Bruce mean by calling it an invoice?",
+    "choices": [
+     "It was about money, not beauty.",
+     "It was written on paper.",
+     "It was much too expensive to copy."
+    ],
+    "answer": "It was about money, not beauty.",
+    "why": "يمزح لأن العلامة كانت لحساب الأجر لا للفن."
+   },
+   {
+    "q": "What suggests that the mason stayed a long time?",
+    "choices": [
+     "His mark is also on the bridge.",
+     "The guide has found his name in a book.",
+     "The wall took twenty years."
+    ],
+    "answer": "His mark is also on the bridge.",
+    "why": "وجود العلامة نفسها على الجسر يدل على سنوات من العمل."
+   }
+  ],
+  "words": [
+   {
+    "en": "palm",
+    "ar": "راحة اليد"
+   },
+   {
+    "en": "originally",
+    "ar": "في الأصل"
+   },
+   {
+    "en": "impress",
+    "ar": "يبهر"
+   },
+   {
+    "en": "script",
+    "ar": "نص مكتوب"
+   },
+   {
+    "en": "edge",
+    "ar": "حافة"
+   },
+   {
+    "en": "mason's mark",
+    "ar": "علامة بنّاء الحجر"
+   },
+   {
+    "en": "invoice",
+    "ar": "فاتورة"
+   },
+   {
+    "en": "resigned",
+    "ar": "استقال"
+   }
+  ],
+  "goalAr": "تشارك في جولة سياحية وتتحدث مع الغرباء بخفة، وتسأل أسئلة تتجاوز الطقس.",
+  "phrases": [
+   {
+    "en": "if you don't mind my asking",
+    "ar": "إن لم يكن لديك مانع من السؤال"
+   },
+   {
+    "en": "What do you make of this one?",
+    "ar": "ما رأيك في هذا؟"
+   },
+   {
+    "en": "That's what I'd like to know.",
+    "ar": "هذا ما أود معرفته."
+   },
+   {
+    "en": "run a finger along this edge",
+    "ar": "مرر إصبعك على هذه الحافة"
+   },
+   {
+    "en": "Do we know anything else about him?",
+    "ar": "هل نعرف عنه شيئًا آخر؟"
+   },
+   {
+    "en": "he must have stayed for years",
+    "ar": "لا بد أنه بقي سنوات"
+   },
+   {
+    "en": "Would you care to join us?",
+    "ar": "هل تود الانضمام إلينا؟"
+   },
+   {
+    "en": "on one condition",
+    "ar": "بشرط واحد"
+   }
+  ],
+  "roleplay": "You are on a walking tour and start talking to a stranger from another country; the tutor is the stranger."
+ },
+ "log": []
+}

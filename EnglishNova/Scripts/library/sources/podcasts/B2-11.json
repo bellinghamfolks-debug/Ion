@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "My Old Boss",
+  "titleAr": "مديرتي السابقة",
+  "lines": [
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "Thanks for coming in, Barbara. This is a bit strange for me.",
+    "ar": "شكرًا على حضورك يا باربرا. هذا غريب عليّ قليلًا."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "Stranger for me. I chose that chair you're sitting in.",
+    "ar": "وأغرب عليّ. أنا من اختار الكرسي الذي تجلسين عليه."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "It's extremely uncomfortable.",
+    "ar": "إنه غير مريح إطلاقًا."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "That was the idea. It kept meetings short.",
+    "ar": "كانت تلك هي الفكرة. كان يُبقي الاجتماعات قصيرة."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "I want to talk about the Hansen project. The analysis was the best I've seen this year.",
+    "ar": "أريد أن أتحدث عن مشروع هانسن. كان التحليل أفضل ما رأيته هذا العام."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "I'm waiting for the \"but\".",
+    "ar": "أنتظر كلمة «لكن»."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "You taught me never to use it. You said that it erases everything that came before.",
+    "ar": "علمتني ألا أستعملها أبدًا. قلتِ إنها تمحو كل ما سبقها."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "Did I? How irritating of me.",
+    "ar": "حقًا؟ كم كنت مزعجة."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "The analysis was excellent, and two of the younger people told me that they were afraid to ask you questions about it.",
+    "ar": "كان التحليل ممتازًا، وأخبرني اثنان من الأصغر سنًا أنهما خافا أن يسألاك عنه."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "Afraid? Of me? What did I do?",
+    "ar": "خافا؟ مني؟ ماذا فعلت؟"
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "On the Tuesday, Kim asked what a term meant, and you said, \"It's in the file.\"",
+    "ar": "يوم الثلاثاء سألت كيم عن معنى مصطلح فقلتِ: «إنه في الملف»."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "It was in the file.",
+    "ar": "كان في الملف فعلًا."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "It was. She went home thinking that she was stupid, and the mistake on page nine came from that.",
+    "ar": "نعم. وعادت إلى بيتها تظن أنها غبية، ومن هنا جاء خطأ الصفحة التاسعة."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "I see. I used to say that to you as well, didn't I?",
+    "ar": "فهمت. كنت أقول لك ذلك أيضًا، أليس كذلك؟"
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "Quite often. I used to cry in the parking garage, and then I'd read the file.",
+    "ar": "كثيرًا. كنت أبكي في موقف السيارات ثم أقرأ الملف."
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "You might have told me.",
+    "ar": "كان بإمكانك أن تخبريني."
+   },
+   {
+    "speaker": "Nell",
+    "voice": "us-female",
+    "text": "I'm telling you now. What would make it easier for you to be asked?",
+    "ar": "أخبرك الآن. ما الذي يسهّل عليك أن يسألوك؟"
+   },
+   {
+    "speaker": "Barbara",
+    "voice": "uk-female",
+    "text": "A fixed hour, I think. I'm only sharp when I'm interrupted. And Nell? You're better at this than I was.",
+    "ar": "ساعة محددة على ما أظن. لا أكون حادة إلا حين أُقاطع. ونيل؟ أنتِ أبرع مني في هذا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is unusual about the situation?",
+    "choices": [
+     "Barbara used to be Nell's manager.",
+     "Nell has never met Barbara before.",
+     "The two women are related."
+    ],
+    "answer": "Barbara used to be Nell's manager.",
+    "why": "كانت باربرا مديرتها والآن انعكس الوضع."
+   },
+   {
+    "q": "How does Nell give the criticism?",
+    "choices": [
+     "She describes one incident and its effect.",
+     "She reads out an anonymous letter.",
+     "She compares Barbara with Kim."
+    ],
+    "answer": "She describes one incident and its effect.",
+    "why": "ذكرت موقف يوم الثلاثاء وما نتج عنه."
+   },
+   {
+    "q": "What does Barbara propose?",
+    "choices": [
+     "a regular time for questions",
+     "a more comfortable chair",
+     "a new version of the whole file"
+    ],
+    "answer": "a regular time for questions",
+    "why": "اقترحت ساعة محددة لأنها تكون حادة حين تُقاطع."
+   }
+  ],
+  "words": [
+   {
+    "en": "analysis",
+    "ar": "تحليل"
+   },
+   {
+    "en": "erases",
+    "ar": "يمحو"
+   },
+   {
+    "en": "term",
+    "ar": "مصطلح"
+   },
+   {
+    "en": "sharp",
+    "ar": "حاد"
+   },
+   {
+    "en": "interrupted",
+    "ar": "قوطع"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Six Books and One Shoe",
+  "titleAr": "ستة كتب وفردة حذاء",
+  "lines": [
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "Twenty-six kilos! We can only take twenty.",
+    "ar": "ستة وعشرون كيلو! يُسمح لنا بعشرين فقط."
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "My clothes are very small, Dad.",
+    "ar": "ملابسي صغيرة جدًا يا أبي."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "Then what's so heavy?",
+    "ar": "ما الشيء الثقيل إذن؟"
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "My books. I have six.",
+    "ar": "كتبي. لدي ستة."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "We're going for four days!",
+    "ar": "سنذهب أربعة أيام فقط!"
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "Four days, and two books for the plane.",
+    "ar": "أربعة أيام، وكتابان للطائرة."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "Choose two. And what's this? A stone?",
+    "ar": "اختاري اثنين. وما هذا؟ حجر؟"
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "It's my lucky stone. I need it.",
+    "ar": "إنه حجر الحظ. أحتاج إليه."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "You don't need a stone, Nina. You need socks.",
+    "ar": "لا تحتاجين إلى حجر يا نينا. تحتاجين إلى جوارب."
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "OK. I don't need this coat, then.",
+    "ar": "حسنًا. لا أحتاج إلى هذا المعطف إذن."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "That's my coat! And there's one shoe here!",
+    "ar": "هذا معطفي! وهنا فردة حذاء واحدة!"
+   },
+   {
+    "speaker": "Nina",
+    "voice": "young-female",
+    "text": "The other shoe is in your bag.",
+    "ar": "الفردة الأخرى في حقيبتك."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "uk-male",
+    "text": "Now I know why mine is heavy too.",
+    "ar": "الآن أعرف لماذا حقيبتي ثقيلة أيضًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many kilos can they take?",
+    "choices": [
+     "twenty",
+     "twenty-six",
+     "four"
+    ],
+    "answer": "twenty",
+    "why": "قال Dad إن المسموح عشرون فقط."
+   },
+   {
+    "q": "Why is the bag heavy?",
+    "choices": [
+     "It is full of books.",
+     "It is full of clothes.",
+     "It has two coats."
+    ],
+    "answer": "It is full of books.",
+    "why": "فيها ستة كتب وحجر."
+   },
+   {
+    "q": "Where is Nina's other shoe?",
+    "choices": [
+     "in Dad's bag",
+     "under the bed",
+     "on the plane"
+    ],
+    "answer": "in Dad's bag",
+    "why": "قالت The other shoe is in your bag."
+   }
+  ],
+  "words": [
+   {
+    "en": "heavy",
+    "ar": "ثقيل"
+   },
+   {
+    "en": "clothes",
+    "ar": "ملابس"
+   },
+   {
+    "en": "choose",
+    "ar": "اختر"
+   },
+   {
+    "en": "socks",
+    "ar": "جوارب"
+   },
+   {
+    "en": "coat",
+    "ar": "معطف"
+   }
+  ]
+ },
+ "log": []
+}

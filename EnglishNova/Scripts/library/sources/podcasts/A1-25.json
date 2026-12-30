@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "How Much Water?",
+  "titleAr": "كم من الماء؟",
+  "lines": [
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "Lucy! How much rice do I need?",
+    "ar": "لوسي! كم أحتاج من الأرز؟"
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "One cup! I'm in the bath, Sam!",
+    "ar": "كوبًا واحدًا! أنا في الحمام يا سام!"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "And how much water?",
+    "ar": "وكم من الماء؟"
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "Two cups! And wash the rice first!",
+    "ar": "كوبان! واغسل الأرز أولًا!"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "With soap?",
+    "ar": "بالصابون؟"
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "No! Only with water!",
+    "ar": "لا! بالماء فقط!"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "OK. Now it's in the pot.",
+    "ar": "حسنًا. إنه في القدر الآن."
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "Put a little salt in it. Then cover it.",
+    "ar": "ضع فيه قليلًا من الملح. ثم غطه."
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "How many minutes?",
+    "ar": "كم دقيقة؟"
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "Fifteen. And don't open it!",
+    "ar": "خمس عشرة. ولا تفتحه!"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "Can I look at it?",
+    "ar": "هل لي أن أنظر إليه؟"
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "No!",
+    "ar": "لا!"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "young-male",
+    "text": "It's making a noise. I think it's angry.",
+    "ar": "إنه يصدر صوتًا. أظن أنه غاضب."
+   },
+   {
+    "speaker": "Lucy",
+    "voice": "young-female",
+    "text": "Turn the heat down, Sam! I'm coming!",
+    "ar": "خفف النار يا سام! أنا قادمة!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How much water does Sam need?",
+    "choices": [
+     "two cups",
+     "one cup",
+     "three cups"
+    ],
+    "answer": "two cups",
+    "why": "كوب أرز وكوبا ماء."
+   },
+   {
+    "q": "What must he do first?",
+    "choices": [
+     "wash the rice",
+     "add salt",
+     "open the pot and look"
+    ],
+    "answer": "wash the rice",
+    "why": "قالت Wash the rice first."
+   },
+   {
+    "q": "What should he do when it makes a noise?",
+    "choices": [
+     "turn the heat down",
+     "add more rice",
+     "use soap"
+    ],
+    "answer": "turn the heat down",
+    "why": "قالت Turn the heat down."
+   }
+  ],
+  "words": [
+   {
+    "en": "rice",
+    "ar": "أرز"
+   },
+   {
+    "en": "cup",
+    "ar": "كوب"
+   },
+   {
+    "en": "salt",
+    "ar": "ملح"
+   },
+   {
+    "en": "cover",
+    "ar": "غطِّ"
+   },
+   {
+    "en": "pot",
+    "ar": "قدر"
+   }
+  ]
+ },
+ "log": []
+}

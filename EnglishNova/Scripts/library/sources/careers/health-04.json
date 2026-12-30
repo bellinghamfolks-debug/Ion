@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Taking a history",
+  "titleAr": "أخذ التاريخ المرضي",
+  "lines": [
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "You're new here, Mrs. Amin, so I have a few questions.",
+    "ar": "أنتِ جديدة هنا يا سيدة أمين، لذلك لديّ بعض الأسئلة."
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "Go ahead. I brought my list.",
+    "ar": "تفضل. أحضرت قائمتي."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "A list! You're my favorite patient today.",
+    "ar": "قائمة! أنتِ مريضتي المفضلة اليوم."
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "My son typed it for me.",
+    "ar": "كتبها لي ابني."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Do you have any long-term illnesses?",
+    "ar": "هل لديك أمراض مزمنة؟"
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "High blood pressure, for nine years.",
+    "ar": "ضغط الدم المرتفع، منذ تسع سنوات."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Have you ever had an operation?",
+    "ar": "هل أجريتِ عملية من قبل؟"
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "One, on my knee, in 2015.",
+    "ar": "واحدة في ركبتي عام 2015."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Are you allergic to anything?",
+    "ar": "هل لديك حساسية من أي شيء؟"
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "Yes, penicillin. It's in big letters at the top.",
+    "ar": "نعم، البنسلين. إنه مكتوب بخط كبير في الأعلى."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Thank you, that's very important. What medicines do you take?",
+    "ar": "شكرًا، هذا مهم جدًا. ما الأدوية التي تتناولينها؟"
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "One tablet for my blood pressure, and ginger tea.",
+    "ar": "قرصًا لضغط الدم، وشاي الزنجبيل."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Good, please tell us about teas and herbs too.",
+    "ar": "جيد، أخبرينا عن الشاي والأعشاب أيضًا من فضلك."
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "Does tea count? I nearly didn't say it.",
+    "ar": "وهل يُحسب الشاي؟ كدت ألا أذكره."
+   },
+   {
+    "speaker": "Nurse Paul",
+    "voice": "uk-male",
+    "text": "Everything counts. Does anyone in your family have heart problems?",
+    "ar": "كل شيء يُحسب. هل لدى أحد في عائلتك مشكلات في القلب؟"
+   },
+   {
+    "speaker": "Mrs. Amin",
+    "voice": "us-female",
+    "text": "My father did. That's on page two.",
+    "ar": "أبي كان لديه. ذلك في الصفحة الثانية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes the nurse's work easier?",
+    "choices": [
+     "She brought a written list.",
+     "Her son came with her.",
+     "She speaks very slowly."
+    ],
+    "answer": "She brought a written list.",
+    "why": "أحضرت قائمة كتبها ابنها."
+   },
+   {
+    "q": "What must the clinic never give her?",
+    "choices": [
+     "penicillin",
+     "ginger tea",
+     "blood pressure tablets"
+    ],
+    "answer": "penicillin",
+    "why": "لديها حساسية من البنسلين."
+   },
+   {
+    "q": "Why does the nurse ask about tea and herbs?",
+    "choices": [
+     "They may matter for her treatment.",
+     "He wants to make her a drink.",
+     "One part of her form is not finished yet."
+    ],
+    "answer": "They may matter for her treatment.",
+    "why": "قال Everything counts، فالأعشاب قد تهم الطبيب مع الأدوية."
+   },
+   {
+    "q": "Who in her family had heart problems?",
+    "choices": [
+     "her father",
+     "her son",
+     "her mother"
+    ],
+    "answer": "her father",
+    "why": "قالت My father did."
+   }
+  ],
+  "words": [
+   {
+    "en": "illnesses",
+    "ar": "أمراض"
+   },
+   {
+    "en": "blood pressure",
+    "ar": "ضغط الدم"
+   },
+   {
+    "en": "operation",
+    "ar": "عملية"
+   },
+   {
+    "en": "knee",
+    "ar": "ركبة"
+   },
+   {
+    "en": "allergic",
+    "ar": "لديه حساسية"
+   },
+   {
+    "en": "tablet",
+    "ar": "قرص"
+   },
+   {
+    "en": "herbs",
+    "ar": "أعشاب"
+   },
+   {
+    "en": "heart",
+    "ar": "قلب"
+   }
+  ],
+  "goalAr": "تسأل مريضًا جديدًا عن أمراضه وأدويته وحساسيته بترتيب واضح.",
+  "phrases": [
+   {
+    "en": "I have a few questions",
+    "ar": "لديّ بعض الأسئلة"
+   },
+   {
+    "en": "Do you have any long-term illnesses?",
+    "ar": "هل لديك أمراض مزمنة؟"
+   },
+   {
+    "en": "Have you ever had an operation?",
+    "ar": "هل أجريت عملية من قبل؟"
+   },
+   {
+    "en": "Are you allergic to anything?",
+    "ar": "هل لديك حساسية من أي شيء؟"
+   },
+   {
+    "en": "What medicines do you take?",
+    "ar": "ما الأدوية التي تتناولها؟"
+   },
+   {
+    "en": "that's very important",
+    "ar": "هذا مهم جدًا"
+   },
+   {
+    "en": "Everything counts.",
+    "ar": "كل شيء يُحسب."
+   },
+   {
+    "en": "Does anyone in your family have heart problems?",
+    "ar": "هل لدى أحد في عائلتك مشكلات في القلب؟"
+   }
+  ],
+  "roleplay": "You are a nurse filling in a form for a new patient; the tutor is the patient and forgets to mention something important."
+ },
+ "log": []
+}

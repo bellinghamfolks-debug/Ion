@@ -1,0 +1,189 @@
+{
+ "doc": {
+  "title": "Sorry If You Were Upset",
+  "titleAr": "نأسف إن انزعجتم",
+  "lines": [
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Read it out, and I'll stop you whenever nobody does anything.",
+    "ar": "اقرأها بصوت عالٍ وسأوقفك كلما لم يفعل أحد شيئًا."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "\"We are sorry if some customers felt disappointed.\"",
+    "ar": "«نأسف إن شعر بعض الزبائن بخيبة أمل»."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Stop. \"If.\" It hasn't even been established that anyone was disappointed.",
+    "ar": "توقف. «إن». لم يثبت حتى أن أحدًا خاب أمله."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "And \"felt\". The problem has been moved out of the company and into the customer.",
+    "ar": "و«شعر». نُقلت المشكلة من الشركة إلى الزبون."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Beautifully done. Go on.",
+    "ar": "عمل متقن. تابع."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "\"Mistakes were made during a very busy period.\"",
+    "ar": "«ارتُكبت أخطاء خلال فترة مزدحمة جدًا»."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "By whom? They sound like the weather.",
+    "ar": "ممن؟ تبدو كأنها أحوال الطقس."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "The busy period did it. I picture it coming in at night with a mask on.",
+    "ar": "الفترة المزدحمة فعلتها. أتخيلها تتسلل ليلًا وعليها قناع."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "What did actually happen?",
+    "ar": "ماذا حدث فعلًا؟"
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "They charged nine hundred people twice, and told them for a month that they were mistaken.",
+    "ar": "خصموا من تسعمئة شخص مرتين، وظلوا شهرًا يقولون لهم إنهم مخطئون."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Is that mentioned?",
+    "ar": "هل ذُكر ذلك؟"
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "There's a reference to \"certain payment issues\".",
+    "ar": "هناك إشارة إلى «بعض المشكلات في الدفع»."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "\"Certain\" is a lovely touch. It means \"we know exactly which, and we'd rather not say\".",
+    "ar": "كلمة «بعض» لمسة رائعة. معناها «نعرف أيها بالضبط ونفضّل ألا نقول»."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "And then: \"We take this opportunity to thank you for your patience.\"",
+    "ar": "ثم: «ننتهز هذه الفرصة لنشكركم على صبركم»."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Which nobody had offered. They've helped themselves to it.",
+    "ar": "صبر لم يعرضه أحد. لقد أخذوه من تلقاء أنفسهم."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "How would you have written it?",
+    "ar": "كيف كنتِ ستكتبينها؟"
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "\"We charged you twice. When you told us, we said that you were wrong. You weren't. The money will be back by Friday.\"",
+    "ar": "«خصمنا منكم مرتين. وحين أخبرتمونا قلنا إنكم مخطئون. لم تكونوا كذلك. سيعود المال قبل يوم الجمعة»."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "The lawyers would faint.",
+    "ar": "سيُغمى على المحامين."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Possibly. Though I've noticed that people seldom sue someone who has just agreed with them.",
+    "ar": "ربما. مع أنني لاحظت أن الناس نادرًا ما يقاضون من وافقهم للتو."
+   },
+   {
+    "speaker": "Bram",
+    "voice": "uk-male",
+    "text": "Shall I send them your version?",
+    "ar": "هل أرسل إليهم نسختك؟"
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "us-female",
+    "text": "Do. Tell them that we're sorry if they feel edited.",
+    "ar": "أرسلها. وقل لهم إننا نأسف إن شعروا بأننا حررنا نصهم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with \"Mistakes were made\"?",
+    "choices": [
+     "It hides who was responsible.",
+     "It is grammatically incorrect.",
+     "It admits too much too soon."
+    ],
+    "answer": "It hides who was responsible.",
+    "why": "الصيغة المبنية للمجهول تخفي الفاعل."
+   },
+   {
+    "q": "What does \"certain payment issues\" really conceal?",
+    "choices": [
+     "customers were charged twice and not believed",
+     "prices had been raised without notice",
+     "the company had lost its customers' records"
+    ],
+    "answer": "customers were charged twice and not believed",
+    "why": "خصموا من تسعمئة شخص مرتين وقالوا لهم إنهم مخطئون."
+   },
+   {
+    "q": "Why is Harriet's last line humorous?",
+    "choices": [
+     "It imitates the evasive style they criticized.",
+     "It announces that the firm has closed.",
+     "It quotes a well-known legal text."
+    ],
+    "answer": "It imitates the evasive style they criticized.",
+    "why": "قلدت صيغة «نأسف إن شعرتم» التي انتقداها."
+   }
+  ],
+  "words": [
+   {
+    "en": "established",
+    "ar": "ثبت"
+   },
+   {
+    "en": "disappointed",
+    "ar": "خائب الأمل"
+   },
+   {
+    "en": "reference",
+    "ar": "إشارة"
+   },
+   {
+    "en": "opportunity",
+    "ar": "فرصة"
+   },
+   {
+    "en": "sue",
+    "ar": "يقاضي"
+   }
+  ]
+ },
+ "log": []
+}

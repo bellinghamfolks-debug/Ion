@@ -14,9 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 CURRICULUM = ROOT / "EnglishNova" / "Resources" / "Curriculum" / "curriculum.json"
 GRADED_EXCLUDED = {"explanation", "flashcard"}
 # Practice items the app adds at run time (ExerciseSynthesizer): matching,
-# true/false, listen-and-type and dictation, when the lesson has enough words.
-SYNTHESIZED_SECONDS = 32 + 8 + 16 + 38
-SYNTHESIZED_GRADED = 4
+# true/false, listen-and-type, dictation, four spoken items and a sentence to
+# understand, when the lesson has enough words; then guided translation by level.
+SYNTHESIZED_SECONDS = 32 + 8 + 16 + 38 + 4 * 24 + 14
+SYNTHESIZED_GRADED = 9
+GUIDED_TRANSLATIONS = {"a2": 1, "b1": 1, "b2": 2, "c1": 2}
 
 
 def exercise_seconds(e: dict) -> float:
@@ -45,8 +47,9 @@ def lesson_minutes(lesson: dict) -> int:
     seconds = sum(exercise_seconds(e) for e in exercises)
     graded = sum(1 for e in exercises if e.get("type") not in GRADED_EXCLUDED)
     if len(lesson.get("vocabulary") or []) >= 3:
-        seconds += SYNTHESIZED_SECONDS
-        graded += SYNTHESIZED_GRADED
+        translations = GUIDED_TRANSLATIONS.get(str(lesson.get("id"))[:2], 0)
+        seconds += SYNTHESIZED_SECONDS + translations * 20
+        graded += SYNTHESIZED_GRADED + translations
     seconds += graded * 0.12 * 12
     return max(2, round(seconds / 60))
 

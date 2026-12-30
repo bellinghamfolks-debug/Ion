@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "One Suitcase",
+  "titleAr": "حقيبة واحدة",
+  "lines": [
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "You've really bought the ticket?",
+    "ar": "هل اشتريت التذكرة حقًا؟"
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "One way to Canada. The first of March.",
+    "ar": "ذهابًا فقط إلى كندا. الأول من مارس."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "I'm happy for you. I'm also furious, but I'm happy.",
+    "ar": "أنا سعيدة من أجلك. وغاضبة أيضًا، لكنني سعيدة."
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "You've got questions. I can see them on your face.",
+    "ar": "لديك أسئلة. أراها على وجهك."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "Have you got a job there?",
+    "ar": "هل لديك عمل هناك؟"
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "Not yet. I've got savings for five months and a cousin with a sofa.",
+    "ar": "ليس بعد. لدي مدخرات تكفي خمسة أشهر وابن عم لديه أريكة."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "What will you do if you don't find anything by August?",
+    "ar": "ماذا ستفعل إن لم تجد شيئًا قبل أغسطس؟"
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "Then I'll come home with a good winter coat.",
+    "ar": "سأعود إلى الوطن بمعطف شتوي جيد."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "Aren't you scared?",
+    "ar": "ألست خائفًا؟"
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "Terrified. But I'm more scared of being fifty and still wondering.",
+    "ar": "مرعوب. لكني أخاف أكثر من أن أبلغ الخمسين وأنا ما زلت أتساءل."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "You could visit first, for a month. That would be less risky.",
+    "ar": "يمكنك أن تزورها أولًا شهرًا. سيكون ذلك أقل مخاطرة."
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "I thought about it. On a visit, everything's a vacation. I want to know what a wet Tuesday feels like there.",
+    "ar": "فكرت في ذلك. في الزيارة كل شيء إجازة. أريد أن أعرف كيف يكون يوم ثلاثاء ماطر هناك."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "Hmm. That's annoyingly sensible.",
+    "ar": "همم. هذا منطقي بشكل مزعج."
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "What would you miss, if you went?",
+    "ar": "ماذا ستشتاقين إليه لو رحلتِ؟"
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "Somebody who asks me questions like that.",
+    "ar": "شخص يسألني أسئلة كهذه."
+   },
+   {
+    "speaker": "Paolo",
+    "voice": "us-male",
+    "text": "Then call me on Sundays. We'll have breakfast together, with six hours between us.",
+    "ar": "إذن اتصلي بي أيام الأحد. سنفطر معًا وبيننا ست ساعات."
+   },
+   {
+    "speaker": "Nadine",
+    "voice": "us-female",
+    "text": "Your breakfast, my lunch. All right. But you're washing the dishes.",
+    "ar": "فطورك وغدائي. حسنًا. لكن غسل الأطباق عليك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How has Paolo prepared?",
+    "choices": [
+     "He has saved some money.",
+     "He has found a job.",
+     "He has rented a house."
+    ],
+    "answer": "He has saved some money.",
+    "why": "لديه مدخرات خمسة أشهر وأريكة عند ابن عمه."
+   },
+   {
+    "q": "Why doesn't he want to visit first?",
+    "choices": [
+     "A visit isn't real life.",
+     "Visits are expensive.",
+     "His cousin is away this month."
+    ],
+    "answer": "A visit isn't real life.",
+    "why": "قال إن كل شيء في الزيارة يبدو إجازة."
+   },
+   {
+    "q": "How do they plan to stay close?",
+    "choices": [
+     "by sharing a weekly call",
+     "by writing letters",
+     "by traveling together"
+    ],
+    "answer": "by sharing a weekly call",
+    "why": "سيفطران معًا عبر الهاتف كل أحد."
+   }
+  ],
+  "words": [
+   {
+    "en": "savings",
+    "ar": "مدخرات"
+   },
+   {
+    "en": "terrified",
+    "ar": "مرعوب"
+   },
+   {
+    "en": "risky",
+    "ar": "محفوف بالمخاطر"
+   },
+   {
+    "en": "sensible",
+    "ar": "منطقي"
+   },
+   {
+    "en": "miss",
+    "ar": "يشتاق إلى"
+   }
+  ]
+ },
+ "log": []
+}

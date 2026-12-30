@@ -5,11 +5,16 @@ import XCTest
 /// and the run continues after a failure so one run shows everything broken.
 /// A temporary account is created for the account-based features and deleted
 /// at the end.
+///
+/// By default the run is free: the app refuses every request that costs money
+/// and the steps that need one are skipped (and recorded as skipped). Only a
+/// run started by hand with "paid" switched on plays them for real.
 final class EnglishNovaFeatureTests: XCTestCase {
     private let app = XCUIApplication()
     private var report: [String] = []
     private let email = "ui-test-\(Int(Date().timeIntervalSince1970))@example.com"
     private let password = "Test12345a"
+    private let paid = ProcessInfo.processInfo.environment["ENGLISHNOVA_PAID"] == "1"
     private var sessionToken: String?
     private let serverAPI = URL(string: "https://basir-convert-api-1045442243599.europe-west4.run.app/api/englishnova")!
 
@@ -17,6 +22,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         continueAfterFailure = true
         app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
         app.launchEnvironment["ENGLISHNOVA_UITEST"] = "1"
+        if !paid { app.launchEnvironment["ENGLISHNOVA_UITEST_FREE"] = "1" }
         addUIInterruptionMonitor(withDescription: "System alerts") { alert in
             for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
                 if alert.buttons[title].firstMatch.exists { alert.buttons[title].firstMatch.tap(); return true }
@@ -40,11 +46,16 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("2 Tabs") { visitTabs() }
         step("3 Lesson (signed out)") { playFirstLesson(expectCoach: false) }
         step("4 Create account") { createAccount() }
-        step("5 Lesson with coach tip") { playFirstLesson(expectCoach: true) }
-        step("6 Coach analysis") { coachAnalysis() }
-        step("7 Live tutor call") { liveCall() }
-        step("8 Daily episode") { dailyEpisode() }
-        step("9 Interactive story") { story() }
+        step("5 Lesson signed in") { playFirstLesson(expectCoach: paid) }
+        step("5b Every new screen opens") { newScreens() }
+        step("5c Library: a full episode") { library() }
+        step("5d Audio lesson") { audioLesson() }
+        step("5e Friend group") { group() }
+        paidStep("5f Today's news") { news() }
+        paidStep("6 Coach analysis") { coachAnalysis() }
+        paidStep("7 Live tutor call") { liveCall() }
+        paidStep("8 Daily episode") { dailyEpisode() }
+        paidStep("9 Interactive story") { story() }
         step("10 Audio games") { games() }
         step("10b Placement test") { placement() }
         step("11 Settings and voices") { settings() }
@@ -212,6 +223,82 @@ final class EnglishNovaFeatureTests: XCTestCase {
         return output
     }
 
+    /// Opens every screen added in 3.0 and checks it has content, not just a title.
+    private func newScreens() {
+        for name in ["مكتبة الاستماع", "دروس صوتية", "مسارات إضافية", "أصوات يصعب نطقها", "النبر والنغمة والكلام السريع", "ترديد في اللحظة نفسها", "دقيقة بلا توقف", "صوتي كل شهر"] {
+            openTab("التدريب")
+            tap(name, contains: true)
+            check(waitUntil(timeout: 10) { self.app.staticTexts.count > 2 && !self.app.tabBars.buttons["التدريب"].isSelected || self.app.navigationBars.buttons.count > 0 }, "screen \(name) opened")
+            sleep(1)
+            shot("new-\(name)")
+        }
+        openTab("التدريب")
+        tap("مسارات إضافية", contains: true)
+        shot("tracks")
+        for name in ["أين أنا بصدق", "شهاداتي", "مجموعات الأصدقاء", "مستوى كامل دون إنترنت"] {
+            openTab("أنا")
+            tap(name, contains: true)
+            sleep(3)
+            shot("new-\(name)")
+            check(app.navigationBars.buttons.firstMatch.exists, "screen \(name) opened")
+        }
+        backToRoot()
+    }
+
+    private func library() {
+        openTab("التدريب")
+        tap("مكتبة الاستماع", contains: true)
+        let episode = app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch
+        guard check(scrollTo(episode), "an A1 episode is listed") else { return }
+        episode.tap()
+        // The first match can be a season or a book: open its first part.
+        if !btn("library.play").waitForExistence(timeout: 4) {
+            let part = app.buttons.matching(NSPredicate(format: "label CONTAINS '1. '")).firstMatch
+            if check(scrollTo(part), "the series lists its parts") { part.tap() }
+        }
+        sleep(2)
+        shot("episode")
+        if check(btn("library.play").waitForExistence(timeout: 6), "play button exists") { btn("library.play").tap() }
+        sleep(8)
+        shot("episode-playing")
+        backToRoot()
+    }
+
+    private func audioLesson() {
+        openTab("التدريب")
+        tap("دروس صوتية", contains: true)
+        let lesson = app.buttons.matching(NSPredicate(format: "label CONTAINS ' كلمات'")).firstMatch
+        guard check(scrollTo(lesson), "an audio lesson is listed") else { return }
+        lesson.tap()
+        check(btn("إنهاء").waitForExistence(timeout: 10), "audio lesson plays")
+        sleep(5)
+        shot("audio-lesson")
+        if btn("إنهاء").exists { btn("إنهاء").tap() }
+        backToRoot()
+    }
+
+    private func group() {
+        openTab("أنا")
+        tap("مجموعات الأصدقاء", contains: true)
+        let field = app.textFields["اسم المجموعة"]
+        guard check(scrollTo(field), "group name field") else { return }
+        type(into: field, "UI test")
+        tap("أنشئ مجموعة")
+        check(waitUntil(timeout: 20) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "هدف الأسبوع المشترك")).firstMatch.exists
+            || self.app.progressIndicators.matching(NSPredicate(format: "label CONTAINS %@", "هدف الأسبوع المشترك")).firstMatch.exists }, "group created with a shared goal")
+        shot("group")
+        backToRoot()
+    }
+
+    private func news() {
+        openTab("التدريب")
+        tap("مكتبة الاستماع", contains: true)
+        tap("أخبار اليوم", contains: true)
+        check(waitUntil(timeout: 90) { self.app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'الأخبار من مصدر'")).firstMatch.exists }, "today's news loaded")
+        shot("news")
+        backToRoot()
+    }
+
     private func coachAnalysis() {
         openTab("المدرّس")
         tap("تحليل مدرّبك وخطة أسبوعك", contains: true)
@@ -226,19 +313,19 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private func liveCall() {
         openTab("المدرّس")
         tap("اتصل بمدرّسك الآن", contains: true)
-        tap("ابدأ المكالمة", timeout: 10)
+        tap("ابدأ مع ", contains: true, timeout: 10)
         dismissSystemAlerts()
         let tutorSpoke = app.descendants(matching: .any).matching(identifier: "call.tutorLine").firstMatch
         check(tutorSpoke.waitForExistence(timeout: 60), "tutor greeted (transcript arrived)")
         var heardSpeaking = false
         _ = waitUntil(timeout: 25) {
-            if self.text("المدرّس يتحدث").exists { heardSpeaking = true }
+            if self.app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'يتحدث'")).firstMatch.exists { heardSpeaking = true }
             return heardSpeaking
         }
         check(heardSpeaking, "tutor's voice played (state became speaking)")
         shot("call-live")
-        let field = app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "اكتب رسالة للمدرّس", "اكتب رسالة للمدرّس")).firstMatch
-        if field.waitForExistence(timeout: 5) {
+        let field = app.textFields.matching(NSPredicate(format: "placeholderValue == %@ OR label == %@", "اكتب رسالة للمدرّس", "اكتب رسالة للمدرّس")).firstMatch
+        if check(field.waitForExistence(timeout: 5), "typed message field exists") {
             field.tap()
             field.typeText("Hello! Yesterday I go to the market.")
             tap("إرسال")
@@ -249,7 +336,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         shot("call-after-message")
         tap("إنهاء المكالمة")
-        check(text("انتهت المكالمة").waitForExistence(timeout: 40), "call ended cleanly")
+        check(text("انتهت الحصة").waitForExistence(timeout: 40), "call ended cleanly")
         _ = text("ملخّص المكالمة").waitForExistence(timeout: 30)
         shot("call-summary")
         backToRoot()
@@ -347,7 +434,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         check(text("حُفظت النتيجة تلقائيًا").waitForExistence(timeout: 10), "placement result saved automatically")
         shot("placement-result")
         let report = app.staticTexts.matching(NSPredicate(format: "label == %@", "تقرير مدرّبك")).firstMatch
-        if account.isEmpty == false {
+        if paid, account.isEmpty == false {
             check(waitUntil(timeout: 60) { report.exists && !self.text("مدرّبك يكتب تقريرك…").exists }, "coach's placement report written")
             shot("placement-report")
         }
@@ -453,6 +540,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
             let failuresAfter = report.filter { $0.hasPrefix("FAIL") || $0.hasPrefix("STUCK") }.count
             record(failuresAfter == failuresBefore ? "STEP OK   \(name)" : "STEP FAIL \(name)")
         }
+    }
+
+    /// A step that costs money: played only when the run was started with "paid" on.
+    private func paidStep(_ name: String, _ body: () -> Void) {
+        guard paid else { record("STEP SKIP \(name) (paid, not requested)"); return }
+        step(name, body)
     }
 
     @discardableResult

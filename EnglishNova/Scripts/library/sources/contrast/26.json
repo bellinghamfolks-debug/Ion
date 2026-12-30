@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "Passive Voice",
+  "titleAr": "المبني للمجهول",
+  "level": "B1",
+  "arabicWay": "يُصاغ المبني للمجهول في العربية بتغيير بنية الفعل وحركاته دون الحاجة إلى فعل مساعد، مثل ضم أول الفعل الماضي وكسر ما قبل آخره في قولنا: كُسِر الزجاجُ. والفاعل يُحذف غالباً من الجملة تماماً.",
+  "englishWay": "يحتاج المبني للمجهول في الإنجليزية دائماً إلى فعل مساعد، وهو تصريف مناسب لفعل الكينونة (be) بحسب زمن الجملة وفاعلها الجديد، متبوعاً بالتصريف الثالث للفعل الأساسي. وإذا أردنا ذكر من قام بالفعل، نضعه في آخر الجملة مسبوقاً بكلمة (by).",
+  "mistakes": [
+   {
+    "wrong": "My flight canceled because of the storm.",
+    "right": "My flight was canceled because of the storm.",
+    "whyAr": "في الإنجليزية لا يتحول الفعل إلى مبني للمجهول بمفرده؛ لا بد من إضافة تصريف فعل الكينونة المناسب للزمن (was) قبل التصريف الثالث."
+   },
+   {
+    "wrong": "These blankets are make from recycled wool.",
+    "right": "These blankets are made from recycled wool.",
+    "whyAr": "تتطلب صيغة المبني للمجهول دائماً التصريف الثالث للفعل (made) بعد فعل الكينونة، وليس أصل الفعل (make)."
+   },
+   {
+    "wrong": "The clinic was opened from a famous doctor.",
+    "right": "The clinic was opened by a famous doctor.",
+    "whyAr": "عند ذكر من قام بالفعل في جملة المبني للمجهول، نستخدم حرف الجر (by) وليس (from)."
+   },
+   {
+    "wrong": "Several letters was sent to the wrong department.",
+    "right": "Several letters were sent to the wrong department.",
+    "whyAr": "يتبع فعل الكينونة المساعد الكلمة التي قبله؛ ولأن كلمة letters جمع، نستخدم were بدلاً من was."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Fresh bread is baked here every morning before sunrise.",
+    "ar": "يُخبز الخبز الطازج هنا كل صباح قبل شروق الشمس."
+   },
+   {
+    "en": "Our car was stolen from outside the garage last night.",
+    "ar": "سُرقت سيارتنا من أمام المرآب الليلة الماضية."
+   },
+   {
+    "en": "Have all the invitations been sent yet?",
+    "ar": "هل أُرسلت جميع الدعوات بعد؟"
+   },
+   {
+    "en": "This bridge is being repaired, so traffic is moving very slowly.",
+    "ar": "يُصلَح هذا الجسر حالياً، ولذلك تسير حركة المرور ببطء شديد."
+   },
+   {
+    "en": "The final exam results will be announced on Thursday afternoon.",
+    "ar": "ستُعلَن نتائج الاختبار النهائي بعد ظهر يوم الخميس."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My passport ____ at the airport yesterday, so I missed my flight.",
+    "choices": [
+     "was stolen",
+     "is stolen",
+     "stolen"
+    ],
+    "answer": "was stolen",
+    "why": "تدل كلمة yesterday على حدث في الماضي، وجواز السفر لم يَسرق بل سُرِق، لذلك نحتاج إلى فعل الكينونة في الماضي (was) مع التصريف الثالث (stolen)."
+   },
+   {
+    "q": "All these wooden chairs were made ____ a local carpenter in our town.",
+    "choices": [
+     "by",
+     "from",
+     "with"
+    ],
+    "answer": "by",
+    "why": "نستخدم حرف الجر by لتحديد الشخص الذي أنجز العمل في صيغة المبني للمجهول."
+   },
+   {
+    "q": "English ____ in secondary schools across the country.",
+    "choices": [
+     "is taught",
+     "teaches",
+     "taught"
+    ],
+    "answer": "is taught",
+    "why": "الجملة تعبر عن حقيقة عامة ومستمرة، واللغة الإنجليزية تُدرَّس ولا تُدرِّس بنفسها، لذا نستخدم is مع التصريف الثالث taught."
+   },
+   {
+    "q": "Two new community hospitals ____ in this province next year.",
+    "choices": [
+     "will be built",
+     "will build",
+     "are built"
+    ],
+    "answer": "will be built",
+    "why": "تشير عبارة next year إلى المستقبل، ولصياغة المبني للمجهول في زمن المستقبل نستخدم will be متبوعة بالتصريف الثالث built."
+   },
+   {
+    "q": "Why haven't the kitchen floors ____ yet?",
+    "choices": [
+     "been cleaned",
+     "being cleaned",
+     "be cleaned"
+    ],
+    "answer": "been cleaned",
+    "why": "في زمن المضارع التام بعد haven't، يحتاج المبني للمجهول إلى been متبوعة بالتصريف الثالث للفعل cleaned."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Changed 'was teach' to 'taught' in Q3 to provide a grammatically valid active-voice distractor.",
+    "Changed 'حتى الآن' to 'بعد' in Example 3 for a more natural Arabic translation of 'yet' in a question."
+   ]
+  }
+ ]
+}

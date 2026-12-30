@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "Saying What You Have",
+  "titleAr": "التعبير عن الملكية: have مقابل «عند»",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، نعبر عن الملكية بتركيب شبه جملة، غالباً باستخدام ظرف مثل «عند» أو حرف جر مثل «اللام» متبوعاً بضمير، دون الحاجة إلى فعل أصلي؛ فنقول مثلاً: «عندي موعد» أو «لي أخ».",
+  "englishWay": "في اللغة الإنجليزية، الملكية تحتاج دائماً إلى فعل حقيقي صريح وهو have. الشخص المالك هو فاعل الجملة (I, you, he...)، ويتحول الفعل إلى has مع المفرد الغائب. كما يلزم استخدام do أو does عند السؤال والنفي.",
+  "mistakes": [
+   {
+    "wrong": "At me a question about the schedule.",
+    "right": "I have a question about the schedule.",
+    "whyAr": "لا تبدأ الجملة في الإنجليزية بظرف مثل at me ترجمةً لكلمة «عندي»، بل يجب البدء بضمير الفاعل I متبوعاً بالفعل have."
+   },
+   {
+    "wrong": "My brother have an old laptop.",
+    "right": "My brother has an old laptop.",
+    "whyAr": "عندما يكون الفاعل مفرداً غائباً مثل my brother، يتغير الفعل have إلى has."
+   },
+   {
+    "wrong": "We haven't enough time before the flight.",
+    "right": "We don't have enough time before the flight.",
+    "whyAr": "لنفي الفعل have عندما يكون فعلاً أساسياً في الحاضر البسيط، نستخدم don't have. أما haven't وحدها فأسلوب قديم نادر اليوم."
+   },
+   {
+    "wrong": "With me your house keys.",
+    "right": "I have your house keys.",
+    "whyAr": "ترجمة «معي» حرفياً بـ With me لا تصنع جملة صحيحة؛ والصواب بناء الجملة بالفاعل I مع have للدلالة على وجود الشيء معك."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Do you have a moment to talk?",
+    "ar": "هل عندك دقيقة لنتحدث؟"
+   },
+   {
+    "en": "She has an appointment with the dentist at four.",
+    "ar": "عندها موعد مع طبيب الأسنان في الرابعة."
+   },
+   {
+    "en": "We don't have any bread left for breakfast.",
+    "ar": "لم يبق عندنا أي خبز للإفطار."
+   },
+   {
+    "en": "Hassan has a bad headache this evening.",
+    "ar": "حسن عنده صداع شديد هذا المساء."
+   },
+   {
+    "en": "I have your notebook in my bag.",
+    "ar": "دفترك معي في حقيبتي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Layla ____ an important meeting with her manager tomorrow.",
+    "choices": [
+     "has",
+     "have",
+     "is"
+    ],
+    "answer": "has",
+    "why": "الفاعل Layla اسم مفرد غائب، لذا يأخذ صيغة has للتعبير عن الامتلاك أو وجود موعد."
+   },
+   {
+    "q": "I checked my wallet, but I ____ enough cash for the taxi.",
+    "choices": [
+     "don't have",
+     "doesn't have",
+     "am not have"
+    ],
+    "answer": "don't have",
+    "why": "ضمير المتكلم I يُنفى معه الفعل have باستخدام don't وليس doesn't."
+   },
+   {
+    "q": "Excuse me, ____ any change for a twenty-dollar bill?",
+    "choices": [
+     "do you have",
+     "does you have",
+     "are you have"
+    ],
+    "answer": "do you have",
+    "why": "عند توجيه السؤال إلى المخاطب you في زمن الحاضر، نستخدم do متبوعة بالمصدر have."
+   },
+   {
+    "q": "My grandparents ____ a quiet house near the coast.",
+    "choices": [
+     "have",
+     "has",
+     "are"
+    ],
+    "answer": "have",
+    "why": "الفاعل My grandparents اسم جمع، وصيغة الجمع تأخذ have وليس has."
+   },
+   {
+    "q": "Faisal cannot call you back because his phone ____ any battery left.",
+    "choices": [
+     "doesn't have",
+     "don't have",
+     "isn't have"
+    ],
+    "answer": "doesn't have",
+    "why": "الاسم his phone مفرد غائب لغير العاقل يعامل معاملة it، ونفيه الصحيح يكون بـ doesn't have."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Minor stiffness in one Arabic translation ('خبز متبقٍ').",
+    "Clarified in the mistakes section that 'have' needs 'do/does' for negation specifically when it is a main verb (to avoid confusion with present perfect later)."
+   ]
+  }
+ ]
+}

@@ -10,13 +10,13 @@ settings:
     SWIFT_VERSION: 5.10
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
-    CURRENT_PROJECT_VERSION: 61
-    MARKETING_VERSION: 2.0.0
+    CURRENT_PROJECT_VERSION: 70
+    MARKETING_VERSION: 3.0.0
     INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
     INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
     INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
     INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
-    INFOPLIST_KEY_NSMicrophoneUsageDescription: نستخدم الميكروفون لتحليل نطقك أثناء تمارين المحادثة.
+    INFOPLIST_KEY_NSMicrophoneUsageDescription: نستخدم الميكروفون لمكالمات المدرّس وتمارين النطق والتحدث. لا يعمل إلا عندما تبدأ أنت.
     INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: نستخدم التعرف على الكلام لتحويل نطقك إلى نص وتقديم ملاحظات تعليمية.
     INFOPLIST_KEY_NSCameraUsageDescription: نستخدم الكاميرا لتصوير نص إنجليزي تريد شرحه أو لالتقاط صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
     INFOPLIST_KEY_NSPhotoLibraryUsageDescription: نستخدم مكتبة الصور لاختيار صورة نص تريد شرحه أو صورة ملفك الشخصي. تُقرأ الصورة على جهازك ولا تُرفع.
@@ -34,6 +34,7 @@ targets:
           - Resources
           - Localization
           - Info.plist
+      - path: Shared
       - path: EnglishNova/Resources/Curriculum
         type: folder
         buildPhase: resources
@@ -49,15 +50,56 @@ targets:
       - path: EnglishNova/Resources/IELTS
         type: folder
         buildPhase: resources
+      - path: EnglishNova/Resources/Library
+        type: folder
+        buildPhase: resources
       - path: EnglishNova/Localization
         buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.app
         INFOPLIST_FILE: EnglishNova/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Shared/AppGroup.entitlements
     scheme:
       testTargets:
         - EnglishNovaTests
+    dependencies:
+      - target: EnglishNovaWidget
+  EnglishNovaWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: EnglishNovaWidget
+        excludes: [Info.plist]
+      - path: Shared
+      - path: EnglishNova/Resources/Library/daily_words.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.app.widget
+        INFOPLIST_FILE: EnglishNovaWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Shared/AppGroup.entitlements
+        SKIP_INSTALL: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
+  # A separate app, not embedded in the iPhone app: signing an embedded watch app fails with the free signing tools.
+  EnglishNovaWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: EnglishNovaWatch
+      - path: Shared
+        excludes: ["*.entitlements"]
+      - path: EnglishNova/Resources/Library/daily_words.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.watch
+        INFOPLIST_KEY_WKApplication: YES
+        INFOPLIST_KEY_WKWatchOnly: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: ""
   EnglishNovaUITests:
     type: bundle.ui-testing
     platform: iOS
@@ -80,6 +122,10 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishnova.tests
 schemes:
+  EnglishNovaWatch:
+    build:
+      targets:
+        EnglishNovaWatch: all
   EnglishNovaUITests:
     build:
       targets:

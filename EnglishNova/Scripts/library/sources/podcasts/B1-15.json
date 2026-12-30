@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Night Road",
+  "titleAr": "طريق الليل",
+  "lines": [
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "Dad, can we talk about last night?",
+    "ar": "أبي، هل نتحدث عن الليلة الماضية؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "I got home, didn't I?",
+    "ar": "لقد وصلت إلى البيت، أليس كذلك؟"
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "You did. With a piece of somebody's fence on the front of the car.",
+    "ar": "نعم. ومعك قطعة من سياج أحدهم على مقدمة السيارة."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It was a very dark fence.",
+    "ar": "كان سياجًا مظلمًا جدًا."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "I'm not saying that you're a bad driver. You taught me.",
+    "ar": "لا أقول إنك سائق سيئ. أنت من علمني."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "But you're saying something.",
+    "ar": "لكنك تقولين شيئًا."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "I'm saying that you don't see as well at night as you used to. Nobody does at seventy-six.",
+    "ar": "أقول إنك لا ترى ليلًا كما كنت. لا أحد يرى كذلك في السادسة والسبعين."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "If I stop driving, I'll sit here and look at the wall.",
+    "ar": "إن توقفت عن القيادة فسأجلس هنا وأنظر إلى الجدار."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "I'm not asking you to stop. What if you only drove during the day?",
+    "ar": "لا أطلب منك التوقف. ماذا لو قدت في النهار فقط؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Chess club is on Thursday night.",
+    "ar": "نادي الشطرنج ليلة الخميس."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "I know. If somebody picked you up, would you still enjoy it?",
+    "ar": "أعرف. لو أوصلك أحد، هل ستظل تستمتع به؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It depends who it was. Not your cousin. He drives like a washing machine.",
+    "ar": "يعتمد على من يكون. ليس ابن عمك. إنه يقود كغسالة."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "Mr. Hughes lives on the next street. He told me that he'd love some company.",
+    "ar": "السيد هيوز يسكن في الشارع التالي. قال لي إنه يسعد بالرفقة."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "You've already spoken to him?",
+    "ar": "هل تحدثتِ إليه بالفعل؟"
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "Yes. I should have asked you first, and I'm sorry. I was frightened, Dad.",
+    "ar": "نعم. كان عليّ أن أسألك أولًا، وأنا آسفة. كنت خائفة يا أبي."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "So was I, to tell you the truth. That fence came out of nowhere.",
+    "ar": "وأنا كذلك بصراحة. ظهر ذلك السياج من العدم."
+   },
+   {
+    "speaker": "Julia",
+    "voice": "uk-female",
+    "text": "Thursday, then?",
+    "ar": "الخميس إذن؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Thursday. But I'm keeping the keys.",
+    "ar": "الخميس. لكني سأحتفظ بالمفاتيح."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What happened the night before?",
+    "choices": [
+     "He hit a fence.",
+     "He got lost.",
+     "He ran out of gas."
+    ],
+    "answer": "He hit a fence.",
+    "why": "عاد وعلى سيارته قطعة من سياج."
+   },
+   {
+    "q": "What does Julia suggest?",
+    "choices": [
+     "driving only in daylight",
+     "selling the car",
+     "moving to another street"
+    ],
+    "answer": "driving only in daylight",
+    "why": "اقترحت أن يقود في النهار فقط."
+   },
+   {
+    "q": "What does the father admit?",
+    "choices": [
+     "He was frightened too.",
+     "He dislikes chess.",
+     "He is tired of driving."
+    ],
+    "answer": "He was frightened too.",
+    "why": "قال So was I، أي إنه كان خائفًا أيضًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "fence",
+    "ar": "سياج"
+   },
+   {
+    "en": "used to",
+    "ar": "كان معتادًا"
+   },
+   {
+    "en": "picked you up",
+    "ar": "أوصلك"
+   },
+   {
+    "en": "it depends",
+    "ar": "يعتمد"
+   },
+   {
+    "en": "company",
+    "ar": "رفقة"
+   }
+  ]
+ },
+ "log": []
+}

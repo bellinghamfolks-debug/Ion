@@ -1,0 +1,167 @@
+{
+ "doc": {
+  "title": "Four in the Morning at the Bakery",
+  "titleAr": "الرابعة فجراً في المخبز",
+  "lines": [
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "Listen, Ruth! Hear that loud thud?",
+    "ar": "استمعي يا روث! أتسمعين هذا الصوت القوي؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "Are workers fixing the street at night?",
+    "ar": "هل يصلح العمال الشارع في الليل؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "No, it's inside this building.",
+    "ar": "لا، إنه داخل هذا المبنى."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "Someone is moving heavy boxes?",
+    "ar": "هل ينقل أحدهم صناديق ثقيلة؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "No boxes here. Step inside.",
+    "ar": "لا توجد صناديق هنا. ادخلي."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "Feel the air! It's so warm.",
+    "ar": "تحسس الهواء! إنه دافئ جداً."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "Hear that deep hum? Five giant ovens.",
+    "ar": "أتسمعين ذلك الطنين العميق؟ خمسة أفران عملاقة."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "Wham! That wooden table shook!",
+    "ar": "طاخ! اهتزت تلك الطاولة الخشبية!"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "The baker hits the wood with wet dough.",
+    "ar": "الخباز يضرب الخشب بالعجين الرطب."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "Heavy dough makes that loud noise?",
+    "ar": "هل يُحدث العجين الثقيل هذا الصوت العالي؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "Yes. Slap, fold, and slap again.",
+    "ar": "نعم. يصفعه ويطويه ثم يصفعه مجدداً."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "I don't smell fresh bread, Yusuf.",
+    "ar": "لا أشم رائحة خبز طازج يا يوسف."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "The dough is cold. It's not baking yet.",
+    "ar": "العجين بارد، ولم يبدأ خَبزه بعد."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "us-female",
+    "text": "So it's loud before it's sweet!",
+    "ar": "إذن يبدأ المكان بالضجيج قبل الرائحة الزكية!"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "uk-male",
+    "text": "Wait ten minutes. Then the smell starts.",
+    "ar": "انتظري عشر دقائق، ثم تبدأ الرائحة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Ruth think made the loud sound first?",
+    "choices": [
+     "Workers repairing the street",
+     "Heavy wooden boxes falling down",
+     "A truck engine starting outside"
+    ],
+    "answer": "Workers repairing the street",
+    "why": "ظنت روث في البداية أن عمالاً يصلحون الشارع في الليل."
+   },
+   {
+    "q": "What is actually making the banging sound?",
+    "choices": [
+     "A heavy wooden door closing",
+     "Bakers hitting dough on a table",
+     "Bags of flour falling on the floor"
+    ],
+    "answer": "Bakers hitting dough on a table",
+    "why": "الصوت ناتج عن ضرب الخباز للعجين الرطب بقوة على الطاولة الخشبية."
+   },
+   {
+    "q": "Why is there no smell of bread yet?",
+    "choices": [
+     "The dough is still cold",
+     "The five ovens are turned off",
+     "The kitchen window is wide open"
+    ],
+    "answer": "The dough is still cold",
+    "why": "أوضح يوسف أن العجين ما زال بارداً ولم يدخل الأفران بعد."
+   }
+  ],
+  "words": [
+   {
+    "en": "dough",
+    "ar": "عجين"
+   },
+   {
+    "en": "oven",
+    "ar": "فرن"
+   },
+   {
+    "en": "loud",
+    "ar": "عالٍ"
+   },
+   {
+    "en": "hit",
+    "ar": "يضرب"
+   },
+   {
+    "en": "warm",
+    "ar": "دافئ"
+   },
+   {
+    "en": "smell",
+    "ar": "يشم"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Unnatural lack of contractions in casual spoken dialogue ('What is', 'It is', 'I do not').",
+    "Consecutive lines assigned to the same speaker instead of a natural alternating exchange.",
+    "Clumsy Arabic dictionary entry for 'loud'."
+   ]
+  }
+ ]
+}

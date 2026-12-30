@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Planning a project",
+  "titleAr": "التخطيط لمشروع",
+  "lines": [
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "The client wants everything live by the first of September. I said we'd manage.",
+    "ar": "يريد العميل إطلاق كل شيء قبل الأول من سبتمبر. قلت إننا سنتدبر الأمر."
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "Before I answer that, can I show you what \"everything\" adds up to?",
+    "ar": "قبل أن أرد، هل لي أن أريك مجموع كلمة «كل شيء»؟"
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "I have a feeling I won't enjoy this.",
+    "ar": "عندي شعور بأن هذا لن يعجبني."
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "There are fourteen features. At our current pace, that takes us to the middle of November.",
+    "ar": "هناك أربع عشرة ميزة. بوتيرتنا الحالية سننتهي في منتصف نوفمبر."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "What if I found you two extra developers?",
+    "ar": "وماذا لو وجدت لك مطوّرَين إضافيين؟"
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "They'd spend the first month learning the system, and we'd spend it teaching them.",
+    "ar": "سيمضيان الشهر الأول في تعلم النظام، ونمضيه نحن في تعليمهما."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "So more people would actually slow us down.",
+    "ar": "أي أن زيادة الأشخاص ستبطئنا في الواقع."
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "At first, yes. I'd rather take something away than add someone.",
+    "ar": "في البداية نعم. أفضّل أن أحذف شيئًا على أن أضيف شخصًا."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "Which of the fourteen would you sacrifice?",
+    "ar": "أيًا من الأربع عشرة ستضحين به؟"
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "I looked at what their customers do today. Four features cover ninety percent of it.",
+    "ar": "نظرت إلى ما يفعله عملاؤهم اليوم. أربع ميزات تغطي تسعين بالمئة منه."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "And the remaining ten?",
+    "ar": "والعشر الباقية؟"
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "They follow in two rounds, October and December. Nothing is canceled; it's just in line.",
+    "ar": "تتبعها على دفعتين، أكتوبر وديسمبر. لا شيء يُلغى، بل ينتظر دوره."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "They'll say we're delivering less than we promised.",
+    "ar": "سيقولون إننا نسلّم أقل مما وعدنا."
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "Unless you put it differently: four things that work, instead of fourteen that nearly do.",
+    "ar": "إلا إذا صغتها بشكل مختلف: أربعة أشياء تعمل، بدل أربعة عشر توشك أن تعمل."
+   },
+   {
+    "speaker": "Mr. Stone",
+    "voice": "uk-male",
+    "text": "I may steal that sentence.",
+    "ar": "قد أسرق هذه الجملة."
+   },
+   {
+    "speaker": "Aisha",
+    "voice": "us-female",
+    "text": "It's yours, provided you use it this week. If we wait, I'll need a new plan.",
+    "ar": "هي لك، بشرط أن تستعملها هذا الأسبوع. إن انتظرنا فسأحتاج إلى خطة جديدة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Aisha reject the offer of two more developers?",
+    "choices": [
+     "Training them would cost time.",
+     "They would ask for more money.",
+     "The office has no room."
+    ],
+    "answer": "Training them would cost time.",
+    "why": "سيمضي الفريق شهرًا في تعليمهما فيبطؤ العمل أولًا."
+   },
+   {
+    "q": "How did she choose the first four features?",
+    "choices": [
+     "by studying what customers use",
+     "by asking Mr. Stone",
+     "by picking the easiest ones"
+    ],
+    "answer": "by studying what customers use",
+    "why": "نظرت إلى ما يفعله العملاء فعلًا فوجدت أن أربعًا تغطي معظمه."
+   },
+   {
+    "q": "What happens to the other ten features?",
+    "choices": [
+     "They arrive later in two stages.",
+     "They are dropped from the project completely.",
+     "Another company builds them."
+    ],
+    "answer": "They arrive later in two stages.",
+    "why": "قالت إن لا شيء يُلغى، بل يأتي في أكتوبر وديسمبر."
+   },
+   {
+    "q": "What condition does Aisha set at the end?",
+    "choices": [
+     "He must speak to the client soon.",
+     "He must hire someone this month.",
+     "He must write the whole sentence down."
+    ],
+    "answer": "He must speak to the client soon.",
+    "why": "اشترطت أن يستعمل الجملة هذا الأسبوع وإلا احتاجت إلى خطة جديدة."
+   }
+  ],
+  "words": [
+   {
+    "en": "features",
+    "ar": "ميزات"
+   },
+   {
+    "en": "pace",
+    "ar": "وتيرة"
+   },
+   {
+    "en": "developers",
+    "ar": "مطورون"
+   },
+   {
+    "en": "sacrifice",
+    "ar": "يضحي بـ"
+   },
+   {
+    "en": "cover",
+    "ar": "يغطي"
+   },
+   {
+    "en": "rounds",
+    "ar": "دفعات"
+   },
+   {
+    "en": "delivering",
+    "ar": "يسلّم"
+   },
+   {
+    "en": "promised",
+    "ar": "وعد"
+   }
+  ],
+  "goalAr": "تناقش موعدًا غير واقعي، وتقترح تقليص المطلوب بدل الوعد بما لا يمكن.",
+  "phrases": [
+   {
+    "en": "adds up to",
+    "ar": "يبلغ مجموعه"
+   },
+   {
+    "en": "At our current pace",
+    "ar": "بوتيرتنا الحالية"
+   },
+   {
+    "en": "What if I found you",
+    "ar": "ماذا لو وجدت لك"
+   },
+   {
+    "en": "I'd rather take something away",
+    "ar": "أفضّل أن أحذف شيئًا"
+   },
+   {
+    "en": "Which of the fourteen would you sacrifice?",
+    "ar": "أيًا من الأربع عشرة ستضحي به؟"
+   },
+   {
+    "en": "it's just in line",
+    "ar": "هو فقط ينتظر دوره"
+   },
+   {
+    "en": "Unless you put it differently",
+    "ar": "إلا إذا صغتها بشكل مختلف"
+   },
+   {
+    "en": "provided you use it",
+    "ar": "بشرط أن تستعمله"
+   }
+  ],
+  "roleplay": "Your boss has promised a client an impossible date; suggest a realistic plan to the tutor, who is your boss."
+ },
+ "log": []
+}

@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Learning to Float",
+  "titleAr": "تعلم الطفو",
+  "lines": [
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "I used to sit on the beach in my shoes and watch the bags.",
+    "ar": "كنت أجلس على الشاطئ بحذائي وأحرس الحقائب."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "My children could swim, and my wife could swim. I couldn't.",
+    "ar": "كان أولادي يجيدون السباحة وزوجتي كذلك. أما أنا فلا."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "On my sixtieth birthday, my granddaughter asked me to come into the water.",
+    "ar": "في عيد ميلادي الستين طلبت مني حفيدتي أن أنزل إلى الماء."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "\"I'll teach you,\" she said. She was six.",
+    "ar": "قالت: «سأعلمك». كان عمرها ست سنوات."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "In the first month, I only put my face in the pool.",
+    "ar": "في الشهر الأول لم أفعل سوى أن أضع وجهي في المسبح."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "I drank a lot of that pool.",
+    "ar": "شربت الكثير من ذلك المسبح."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "In the third month, I floated for four seconds. I counted them.",
+    "ar": "في الشهر الثالث طفوت أربع ثوانٍ. عددتها."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "My teacher was twenty-five, and he never laughed at me.",
+    "ar": "كان مدربي في الخامسة والعشرين ولم يضحك عليّ قط."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "He said, \"The water isn't fighting you. You're fighting the water.\"",
+    "ar": "قال: «الماء لا يقاتلك. أنت تقاتل الماء»."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "After that, something changed. I stopped fighting.",
+    "ar": "بعدها تغير شيء. توقفت عن القتال."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "By spring, I could swim across the pool, but not back.",
+    "ar": "بحلول الربيع كنت أستطيع عبور المسبح لكن دون العودة."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "I used to get out on the other side and walk.",
+    "ar": "كنت أخرج من الجانب الآخر وأعود مشيًا."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Last week, I turned sixty-one, and I swam in the sea.",
+    "ar": "الأسبوع الماضي بلغت الحادية والستين وسبحت في البحر."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "My granddaughter was on the beach. She was watching my shoes.",
+    "ar": "كانت حفيدتي على الشاطئ تحرس حذائي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Walter use to do at the beach?",
+    "choices": [
+     "He watched the bags.",
+     "He swam with his children.",
+     "He sold drinks."
+    ],
+    "answer": "He watched the bags.",
+    "why": "كان يجلس بحذائه ويحرس الحقائب."
+   },
+   {
+    "q": "What advice did his teacher give him?",
+    "choices": [
+     "Stop fighting the water.",
+     "Swim much faster.",
+     "Come back next year."
+    ],
+    "answer": "Stop fighting the water.",
+    "why": "قال له إنه هو من يقاتل الماء."
+   },
+   {
+    "q": "How long did it take him to swim in the sea?",
+    "choices": [
+     "a year",
+     "a week",
+     "three months"
+    ],
+    "answer": "a year",
+    "why": "بدأ في الستين وسبح في البحر حين بلغ الحادية والستين."
+   }
+  ],
+  "words": [
+   {
+    "en": "used to",
+    "ar": "كان معتادًا أن"
+   },
+   {
+    "en": "pool",
+    "ar": "مسبح"
+   },
+   {
+    "en": "floated",
+    "ar": "طفا"
+   },
+   {
+    "en": "fighting",
+    "ar": "يقاتل"
+   },
+   {
+    "en": "turned sixty-one",
+    "ar": "بلغ الحادية والستين"
+   }
+  ]
+ },
+ "log": []
+}

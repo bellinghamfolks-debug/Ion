@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "____ I known you were coming, I would have baked a cake.",
+    "choices": [
+     "Had",
+     "If",
+     "Have",
+     "Should"
+    ],
+    "answer": "Had",
+    "why": "حُذفت if فانقلب الترتيب وبدأت الجملة بـ Had."
+   },
+   {
+    "q": "The new bridge, ____ took six years to build, opens today.",
+    "choices": [
+     "which",
+     "that",
+     "where",
+     "it"
+    ],
+    "answer": "which",
+    "why": "جملة معترضة بين فاصلتين عن شيء، فنستعمل which."
+   },
+   {
+    "q": "I regret ____ you that your application was not successful.",
+    "choices": [
+     "to inform",
+     "informing",
+     "inform",
+     "to informing"
+    ],
+    "answer": "to inform",
+    "why": "التعبير الرسمي regret to inform لإبلاغ خبر سيئ الآن."
+   },
+   {
+    "q": "No sooner had we sat down ____ the music began.",
+    "choices": [
+     "than",
+     "when",
+     "that",
+     "as"
+    ],
+    "answer": "than",
+    "why": "التركيب الصحيح No sooner ... than."
+   },
+   {
+    "q": "She insisted ____ for everyone's lunch.",
+    "choices": [
+     "on paying",
+     "to pay",
+     "paying",
+     "for paying"
+    ],
+    "answer": "on paying",
+    "why": "الفعل insist يتبعه on ثم فعل مع ing."
+   },
+   {
+    "q": "He speaks as if he ____ everything, but he doesn't.",
+    "choices": [
+     "knew",
+     "know",
+     "has known",
+     "knowing"
+    ],
+    "answer": "knew",
+    "why": "بعد as if لأمر غير حقيقي نستعمل صيغة الماضي."
+   },
+   {
+    "q": "The police ____ looking for a man in a gray coat.",
+    "choices": [
+     "are",
+     "is",
+     "has",
+     "was been"
+    ],
+    "answer": "are",
+    "why": "كلمة police جمع في الإنجليزية."
+   },
+   {
+    "q": "It was ____ boring a speech that half the audience left.",
+    "choices": [
+     "so",
+     "such",
+     "too",
+     "very"
+    ],
+    "answer": "so",
+    "why": "الترتيب so مع صفة ثم a واسم، أما such فتأتي قبل a."
+   },
+   {
+    "q": "You ____ have shouted at him; he had done nothing wrong.",
+    "choices": [
+     "shouldn't",
+     "mustn't",
+     "couldn't",
+     "wouldn't"
+    ],
+    "answer": "shouldn't",
+    "why": "لوم على فعل ماضٍ: shouldn't have مع التصريف الثالث."
+   },
+   {
+    "q": "The children were made ____ their rooms.",
+    "choices": [
+     "to clean",
+     "clean",
+     "cleaning",
+     "cleaned"
+    ],
+    "answer": "to clean",
+    "why": "في المبني للمجهول يعود to بعد make."
+   },
+   {
+    "q": "____ of the two answers is correct; both are wrong.",
+    "choices": [
+     "Neither",
+     "None",
+     "Either",
+     "Both"
+    ],
+    "answer": "Neither",
+    "why": "لنفي الاثنين معًا نستعمل Neither."
+   },
+   {
+    "q": "He is said ____ the richest man in the region.",
+    "choices": [
+     "to be",
+     "being",
+     "that he is",
+     "be"
+    ],
+    "answer": "to be",
+    "why": "بعد is said يأتي to مع الفعل."
+   },
+   {
+    "q": "The sooner you start, the ____ you will finish.",
+    "choices": [
+     "sooner",
+     "soonest",
+     "soon",
+     "more soon"
+    ],
+    "answer": "sooner",
+    "why": "التركيب the مع المقارنة مكررًا مرتين."
+   },
+   {
+    "q": "Only after the guests had left ____ the broken window.",
+    "choices": [
+     "did we notice",
+     "we noticed",
+     "we did notice",
+     "noticed we"
+    ],
+    "answer": "did we notice",
+    "why": "بعد Only after في أول الجملة ينقلب الترتيب في الجملة الرئيسية."
+   },
+   {
+    "q": "I'd rather you ____ smoke in the car.",
+    "choices": [
+     "didn't",
+     "don't",
+     "not",
+     "won't"
+    ],
+    "answer": "didn't",
+    "why": "بعد would rather مع فاعل آخر نستعمل صيغة الماضي."
+   }
+  ]
+ },
+ "log": []
+}

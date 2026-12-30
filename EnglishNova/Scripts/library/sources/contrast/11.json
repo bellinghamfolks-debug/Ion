@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Present Perfect vs. Arabic Past",
+  "titleAr": "المضارع التام ومقابله في العربية",
+  "level": "B1",
+  "arabicWay": "تعتمد اللغة العربية على صيغتي الماضي والمضارع فقط، ولا يوجد فيها زمن مستقل يُعادل المضارع التام. للتعبير عن حدث وقع في الماضي وله أثر حاضر، نستخدم الفعل الماضي وغالبًا ما نضيف كلمة تفيد التحقق أو القرب مثل «قد» أو «للتو»، كما في قولنا: «وصلتُ للتو»، أو نستخدم الفعل المضارع مع «منذ» لحدث مستمر: «أعمل هنا منذ عامين».",
+  "englishWay": "تستخدم الإنجليزية زمن المضارع التام (have/has مع التصريف الثالث للفعل) لربط الماضي بالحاضر؛ إما لبيان نتيجة حدث ماضٍ ما زالت مؤثرة الآن، أو للحديث عن تجارب حياتية دون تحديد وقت، أو للتعبير عن فعل بدأ في الماضي وما زال مستمرًا حتى وقت الكلام.",
+  "mistakes": [
+   {
+    "wrong": "I live in this town since 2018.",
+    "right": "I have lived in this town since 2018.",
+    "whyAr": "ينقل المتعلم هنا صياغة العربية مباشرة (أعيش هنا منذ...) مستخدمًا المضارع البسيط، بينما تفرض الإنجليزية استخدام المضارع التام لوجود since للإشارة إلى حدث بدأ في الماضي ومستمر حتى الحاضر."
+   },
+   {
+    "wrong": "I didn't finish the report yet.",
+    "right": "I haven't finished the report yet.",
+    "whyAr": "تُستعمل كلمة yet للدلالة على أن الحدث كان متوقعًا ومرتبطًا باللحظة الحالية، ولذلك تتطلب نفي الفعل في صيغة المضارع التام وليس الماضي البسيط في الإنجليزية القياسية."
+   },
+   {
+    "wrong": "We have visited our uncle yesterday.",
+    "right": "We visited our uncle yesterday.",
+    "whyAr": "عند ذكر وقت محدد ومكتمل في الماضي مثل yesterday أو last week، يجب استخدام الماضي البسيط، ويمتنع استخدام المضارع التام."
+   },
+   {
+    "wrong": "Did you ever try camel milk?",
+    "right": "Have you ever tried camel milk?",
+    "whyAr": "عند السؤال عن تجربة خاضها الشخص في أي وقت من حياته حتى هذه اللحظة، نستخدم المضارع التام مع ever. قد تسمع Did you ever في الحديث الأمريكي، لكن المضارع التام هو المعتمد في الاختبارات."
+   }
+  ],
+  "examples": [
+   {
+    "en": "We've lived in this neighborhood for ten years, and we know everyone.",
+    "ar": "نعيش في هذا الحي منذ عشر سنوات، ونعرف الجميع."
+   },
+   {
+    "en": "Can you help me? I've lost my house keys.",
+    "ar": "هل يمكنك مساعدتي؟ لقد أضعتُ مفاتيح منزلي."
+   },
+   {
+    "en": "Salim has already printed the tickets for tomorrow's train.",
+    "ar": "طبع سليم تذاكر قطار الغد بالفعل."
+   },
+   {
+    "en": "Have you ever tried traditional Moroccan tea?",
+    "ar": "هل جربتَ الشاي المغربي التقليدي من قبل؟"
+   },
+   {
+    "en": "Layla hasn't answered my message yet, so she might be busy.",
+    "ar": "لم ترد ليلى على رسالتي بعد، لذا قد تكون مشغولة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Huda ____ in this hospital since she graduated from university.",
+    "choices": [
+     "works",
+     "has worked",
+     "is working"
+    ],
+    "answer": "has worked",
+    "why": "وجود since يشير إلى بداية حدث في الماضي مستمر حتى الوقت الحاضر، وهذا يتطلب المضارع التام (has worked)."
+   },
+   {
+    "q": "Be careful! The kitchen floor is wet. Someone ____ water on it.",
+    "choices": [
+     "has spilled",
+     "spills",
+     "is spilling"
+    ],
+    "answer": "has spilled",
+    "why": "الحدث وقع واكتمل في الماضي القريب لكن نتيجته (الماء المسكوب على الأرض) واضحة في الحاضر، وهو المعنى الأساسي للمضارع التام."
+   },
+   {
+    "q": "____ Tariq ever worked in customer service before this job?",
+    "choices": [
+     "Has",
+     "Did",
+     "Does"
+    ],
+    "answer": "Has",
+    "why": "نستخدم الفعل المساعد Has للسؤال عن الخبرات الحياتية مع الفاعل المفرد بوجود ever والتصريف الثالث worked."
+   },
+   {
+    "q": "Rami cannot enter his apartment because he ____ the key inside.",
+    "choices": [
+     "has left",
+     "leaves",
+     "is leaving"
+    ],
+    "answer": "has left",
+    "why": "نسيان المفتاح حدث في الماضي، لكن أثره المباشر يمنعه من الدخول الآن في الحاضر، فنحتاج إلى المضارع التام."
+   },
+   {
+    "q": "I sent the email an hour ago, but the manager hasn't ____ yet.",
+    "choices": [
+     "replied",
+     "reply",
+     "replying"
+    ],
+    "answer": "replied",
+    "why": "المضارع التام المنفي يتكون من hasn't متبوعاً بالتصريف الثالث للفعل (replied)."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Q2 distractors: 'will spill' is too unrelated to the context; changed to 'spills' to keep it within present tenses.",
+    "Q4 distractors: 'will leave' is unnatural here; changed to 'leaves'.",
+    "Q5 tests 'hasn't' vs 'didn't' with 'yet'. In US English, 'didn't reply yet' is widely accepted, which violates the 'exactly one defensible answer' rule. Changed the blank to test the past participle 'replied' instead."
+   ]
+  }
+ ]
+}

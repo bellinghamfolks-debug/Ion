@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "Why the Sea Is Salty",
+  "passage": "Rain is almost free of salt, and rivers taste fresh. It seems strange, then, that the sea, which receives water from both, is salty. The explanation begins on land.\nRainwater is slightly acidic. When it falls on rocks, it slowly breaks them down and carries away tiny amounts of minerals, including the elements that make up ordinary salt. Rivers bring these minerals to the sea. There is so little salt in a river that nobody can taste it, but rivers have been flowing for a very long time.\nThe sea does not simply fill up, because the sun heats its surface and turns some of the water into vapor. The vapor rises, forms clouds and falls again as rain. The salt, however, stays behind. More arrives every year, while only the water leaves.\nRivers are not the only source. On the floor of the ocean there are openings where hot water, rich in minerals, flows out of the rock. Underwater volcanoes add more.\nIf this were the whole story, the sea would become saltier every year. In fact, its saltiness has stayed fairly steady for a very long period. Some of the salt is used by living things or becomes part of new rock on the sea floor, so the amount that is removed is roughly equal to the amount that arrives.",
+  "quiz": [
+   {
+    "q": "What question does the passage answer?",
+    "choices": [
+     "Where the salt in the sea comes from",
+     "How salt is used in the kitchen",
+     "Why some rivers are drying up now",
+     "How to make sea water drinkable"
+    ],
+    "answer": "Where the salt in the sea comes from",
+    "why": "يشرح النص مصدر ملح البحر."
+   },
+   {
+    "q": "How does rain affect rocks?",
+    "choices": [
+     "It slowly breaks them down.",
+     "It covers them with salt.",
+     "It makes them harder.",
+     "It heats them."
+    ],
+    "answer": "It slowly breaks them down.",
+    "why": "ماء المطر حمضي قليلًا فيفتت الصخور ببطء."
+   },
+   {
+    "q": "Why can't people taste salt in a river?",
+    "choices": [
+     "There is too little of it.",
+     "The river is too cold.",
+     "The salt sinks to the bottom.",
+     "Plants in the river remove it."
+    ],
+    "answer": "There is too little of it.",
+    "why": "كمية الملح في النهر قليلة جدًا."
+   },
+   {
+    "q": "What does \"it\" refer to in \"nobody can taste it\"?",
+    "choices": [
+     "salt",
+     "a river",
+     "rain",
+     "time"
+    ],
+    "answer": "salt",
+    "why": "الحديث عن الملح القليل في النهر."
+   },
+   {
+    "q": "What happens to salt when sea water turns into vapor?",
+    "choices": [
+     "It remains in the sea.",
+     "It rises with the vapor.",
+     "It falls as rain.",
+     "It turns into cloud."
+    ],
+    "answer": "It remains in the sea.",
+    "why": "يصعد الماء بخارًا ويبقى الملح."
+   },
+   {
+    "q": "Which of these is another source of minerals?",
+    "choices": [
+     "openings in the ocean floor",
+     "clouds over the land",
+     "fresh water lakes",
+     "heat from the sun"
+    ],
+    "answer": "openings in the ocean floor",
+    "why": "ذُكرت فتحات في قاع المحيط يخرج منها ماء غني بالمعادن."
+   },
+   {
+    "q": "The word \"steady\" in the last paragraph means",
+    "choices": [
+     "not changing much",
+     "very high",
+     "difficult to measure",
+     "falling slowly"
+    ],
+    "answer": "not changing much",
+    "why": "أي بقيت ثابتة تقريبًا."
+   },
+   {
+    "q": "Why does the sea not become saltier each year?",
+    "choices": [
+     "Salt is also being removed.",
+     "Rivers have stopped carrying any minerals.",
+     "Rain has become cleaner.",
+     "Volcanoes have become quiet."
+    ],
+    "answer": "Salt is also being removed.",
+    "why": "ما يُزال من الملح يساوي تقريبًا ما يصل."
+   },
+   {
+    "q": "What can be inferred from the third paragraph?",
+    "choices": [
+     "Rain that comes from the sea is not salty.",
+     "The sea will soon be empty.",
+     "Clouds are made mostly of salt.",
+     "The sun makes rivers salty."
+    ],
+    "answer": "Rain that comes from the sea is not salty.",
+    "why": "البخار ماء بلا ملح، لذلك يكون المطر عذبًا."
+   },
+   {
+    "q": "How is the passage organized?",
+    "choices": [
+     "a puzzle followed by an explanation",
+     "a story told from the end to the beginning",
+     "two opinions that disagree",
+     "a list of instructions"
+    ],
+    "answer": "a puzzle followed by an explanation",
+    "why": "يبدأ بسؤال محيّر ثم يشرحه خطوة خطوة."
+   }
+  ]
+ },
+ "log": []
+}

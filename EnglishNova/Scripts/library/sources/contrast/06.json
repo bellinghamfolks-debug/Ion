@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Plural Nouns and Adjectives: Adjectives Never Change",
+  "titleAr": "الصفات مع الأسماء المجموعة: الصفة في الإنجليزية لا تُجمع",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، تتبع الصفةُ الموصوفَ دائماً في الإفراد والتثنية والجمع، فنقول مثلاً: «كتابٌ جديدٌ» للمفرد، و«كتبٌ جديدةٌ» للجمع.",
+  "englishWay": "في اللغة الإنجليزية، تلزم الصفةُ صورةً واحدةً ثابتة لا تتغير مطلقاً، سواء أكان الاسم الذي تصفه مفرداً أم جمعاً. لا نضيف إلى الصفة حرف الجمع أبداً، بل نجمع الاسم فقط، فنقول: «a new book» ونقول للجمع: «new books».",
+  "mistakes": [
+   {
+    "wrong": "I bought three cheaps shirts yesterday.",
+    "right": "I bought three cheap shirts yesterday.",
+    "whyAr": "الصفة cheap تصف القمصان، والصفات في الإنجليزية لا تأخذ علامة الجمع s، بل يُجمع الاسم فقط."
+   },
+   {
+    "wrong": "They have two youngs children.",
+    "right": "They have two young children.",
+    "whyAr": "كلمة young صفة، والصفة في الإنجليزية تظل مفردة دائماً حتى وإن كان الموصوف جمعاً."
+   },
+   {
+    "wrong": "These questions are very difficults.",
+    "right": "These questions are very difficult.",
+    "whyAr": "حتى عندما تأتي الصفة بعد أفعال الكينونة (مثل are) منفصلة عن الاسم، فإنها لا تُجمع أبداً."
+   },
+   {
+    "wrong": "We met some nices people at the library.",
+    "right": "We met some nice people at the library.",
+    "whyAr": "الصفة nice تصف الجمع people، ومع ذلك لا يجوز جمعها بإضافة حرف s إليها."
+   }
+  ],
+  "examples": [
+   {
+    "en": "My cousins live in two huge houses on the same street.",
+    "ar": "يعيش أبناء عمي في منزلين ضخمين في الشارع نفسه."
+   },
+   {
+    "en": "Do you need fresh eggs for breakfast?",
+    "ar": "هل تحتاج إلى بيض طازج لوجبة الإفطار؟"
+   },
+   {
+    "en": "Hassan repaired four broken windows this morning.",
+    "ar": "أصلح حسن أربع نوافذ مكسورة هذا الصباح."
+   },
+   {
+    "en": "The cold nights here make everyone stay indoors.",
+    "ar": "الليالي الباردة هنا تجعل الجميع يبقون في منازلهم."
+   },
+   {
+    "en": "Several young doctors joined our clinic recently.",
+    "ar": "انضم عدة أطباء شباب إلى عيادتنا مؤخراً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My brother bought two ____ jackets for the winter trip.",
+    "choices": [
+     "warm",
+     "warms",
+     "warmly"
+    ],
+    "answer": "warm",
+    "why": "الصفة warm تظل ثابتة ولا يضاف إليها حرف الجمع s حتى مع الأسماء المجموعة مثل jackets."
+   },
+   {
+    "q": "These ____ boxes are completely empty.",
+    "choices": [
+     "large",
+     "larges",
+     "largely"
+    ],
+    "answer": "large",
+    "why": "تبقى الصفة large دون تغيير ولا تُجمع بإضافة s، حتى لو كان الاسم الموصوف boxes جمعاً."
+   },
+   {
+    "q": "Can you slice three ____ apples for the fruit salad?",
+    "choices": [
+     "sweet",
+     "sweets",
+     "sweetly"
+    ],
+    "answer": "sweet",
+    "why": "تصف كلمة sweet كلمة apples، والصفات لا تأخذ علامة الجمع في الإنجليزية إطلاقاً."
+   },
+   {
+    "q": "Our neighborhood has many ____ trees along the sidewalks.",
+    "choices": [
+     "beautiful",
+     "beautifuls",
+     "beautifully"
+    ],
+    "answer": "beautiful",
+    "why": "كلمة beautiful صفة تصف الأشجار، والصفات الإنجليزية لا تلحق بها s الجمع مهما كان عدد الموصوف."
+   },
+   {
+    "q": "Those shoes look ____, but they hurt my feet after an hour.",
+    "choices": [
+     "comfortable",
+     "comfortables",
+     "comfortably"
+    ],
+    "answer": "comfortable",
+    "why": "تصف كلمة comfortable كلمة shoes، والصفة في الإنجليزية لا تجمع أبداً حتى لو كانت خبراً لاسم جمع."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Silly distractors in the quiz (warmies, bigness, greeners, tallness) give the answers away.",
+    "In the first mistake, 'news' is an actual noun, which makes 'news books' confusing rather than a clear example of a pluralized adjective.",
+    "Minor Arabic phrasing tweaks needed for maximum naturalness."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Reporting a bug",
+  "titleAr": "الإبلاغ عن خطأ في برنامج",
+  "lines": [
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "Hi Salma. You said the app is broken?",
+    "ar": "مرحبًا يا سلمى. قلتِ إن التطبيق معطل؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Not all of it. The Save button doesn't work.",
+    "ar": "ليس كله. زر الحفظ لا يعمل."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "What did you do before that?",
+    "ar": "ماذا فعلتِ قبل ذلك؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "I opened my profile and changed my phone number.",
+    "ar": "فتحت ملفي الشخصي وغيّرت رقم هاتفي."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "And then you pressed Save?",
+    "ar": "ثم ضغطتِ حفظ؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Yes. Nothing happened. No sound and no message.",
+    "ar": "نعم. لم يحدث شيء. لا صوت ولا رسالة."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "What did you expect?",
+    "ar": "ماذا كنتِ تتوقعين؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "A message, like \"Your number is saved\".",
+    "ar": "رسالة مثل «حُفظ رقمك»."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "Does it happen every time?",
+    "ar": "هل يحدث ذلك في كل مرة؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "I tried four times. It only works when I delete the plus sign.",
+    "ar": "جربت أربع مرات. لا يعمل إلا إذا حذفت علامة الزائد."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "The plus sign! In front of the country code?",
+    "ar": "علامة الزائد! قبل رمز البلد؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Yes. With the plus, it fails. Without it, it's fine.",
+    "ar": "نعم. مع علامة الزائد يفشل، ومن دونها يعمل."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "That's the best bug report I've had this month.",
+    "ar": "هذا أفضل بلاغ عن خطأ وصلني هذا الشهر."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Do I win something?",
+    "ar": "هل أفوز بشيء؟"
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "You win a working button by tonight.",
+    "ar": "تفوزين بزر يعمل قبل الليلة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which part of the app has a problem?",
+    "choices": [
+     "the Save button",
+     "the whole profile page",
+     "the phone's sound"
+    ],
+    "answer": "the Save button",
+    "why": "قالت إن المشكلة في زر الحفظ وحده لا في التطبيق كله."
+   },
+   {
+    "q": "When does saving fail?",
+    "choices": [
+     "when the number has a plus sign",
+     "when the number is too long",
+     "when she uses it late at night"
+    ],
+    "answer": "when the number has a plus sign",
+    "why": "مع علامة الزائد يفشل الحفظ، ومن دونها ينجح."
+   },
+   {
+    "q": "Why is Max pleased with her report?",
+    "choices": [
+     "She found the exact cause.",
+     "She fixed it herself.",
+     "She wrote it in one line."
+    ],
+    "answer": "She found the exact cause.",
+    "why": "جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط."
+   },
+   {
+    "q": "What will be ready tonight?",
+    "choices": [
+     "a button that works",
+     "a new phone number",
+     "a prize for Salma"
+    ],
+    "answer": "a button that works",
+    "why": "وعدها ماكس بزر يعمل قبل الليلة."
+   }
+  ],
+  "words": [
+   {
+    "en": "broken",
+    "ar": "معطل"
+   },
+   {
+    "en": "button",
+    "ar": "زر"
+   },
+   {
+    "en": "profile",
+    "ar": "ملف شخصي"
+   },
+   {
+    "en": "pressed",
+    "ar": "ضغط"
+   },
+   {
+    "en": "expect",
+    "ar": "يتوقع"
+   },
+   {
+    "en": "delete",
+    "ar": "يحذف"
+   },
+   {
+    "en": "fails",
+    "ar": "يفشل"
+   },
+   {
+    "en": "bug",
+    "ar": "خطأ برمجي"
+   }
+  ],
+  "goalAr": "تصف عطلًا في برنامج: ماذا فعلت، وماذا توقعت، وماذا حدث.",
+  "phrases": [
+   {
+    "en": "doesn't work",
+    "ar": "لا يعمل"
+   },
+   {
+    "en": "What did you do before that?",
+    "ar": "ماذا فعلت قبل ذلك؟"
+   },
+   {
+    "en": "Nothing happened.",
+    "ar": "لم يحدث شيء."
+   },
+   {
+    "en": "What did you expect?",
+    "ar": "ماذا كنت تتوقع؟"
+   },
+   {
+    "en": "Does it happen every time?",
+    "ar": "هل يحدث ذلك في كل مرة؟"
+   },
+   {
+    "en": "I tried four times.",
+    "ar": "جربت أربع مرات."
+   },
+   {
+    "en": "It only works when",
+    "ar": "لا يعمل إلا عندما"
+   },
+   {
+    "en": "by tonight",
+    "ar": "قبل الليلة"
+   }
+  ],
+  "roleplay": "A button in an app has stopped working and you call the developer; the tutor is the developer who needs exact steps."
+ },
+ "log": []
+}

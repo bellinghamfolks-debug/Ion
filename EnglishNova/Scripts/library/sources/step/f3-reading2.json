@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Language of Whistles",
+  "passage": "On La Gomera, one of the Canary Islands, deep valleys separate villages that are quite near each other. A person walking from one side to the other may need an hour, but a whistle crosses the valley in seconds. For centuries, the islanders have used this fact to hold real conversations.\nTheir system, called Silbo, is not a code with a fixed list of signals. It is Spanish turned into whistles. The speaker puts a finger in the mouth and changes the pitch and length of the sound to imitate the vowels and consonants of ordinary words. Because there are fewer whistled sounds than spoken ones, some words sound alike, and listeners depend on the context to understand them. In good conditions, a message can be heard more than three kilometers away.\nIn the twentieth century the practice almost died out. Roads were built, telephones arrived, and many families left the island to look for work. Whistling came to be seen as something for poor shepherds, and parents stopped passing it on.\nThe island's government decided to act before the last skilled whistlers were gone. Since 1999, Silbo has been taught in schools, and children learn it from people who once used it in the mountains. In 2009 it was added to the UNESCO list of the world's living heritage. Today, visitors hear it in restaurants, but islanders say its proper place is still the valley, where a voice alone is not enough.",
+  "quiz": [
+   {
+    "q": "What is the main topic of the passage?",
+    "choices": [
+     "a whistled form of speech",
+     "the geography of a Spanish island",
+     "the invention of the telephone",
+     "the music of mountain villages"
+    ],
+    "answer": "a whistled form of speech",
+    "why": "يتحدث النص عن لغة الصفير في لاغوميرا."
+   },
+   {
+    "q": "Why was whistling useful on the island?",
+    "choices": [
+     "The valleys made walking slow.",
+     "The islanders had no written language.",
+     "The villages were at war.",
+     "The wind carried away all other sounds."
+    ],
+    "answer": "The valleys made walking slow.",
+    "why": "يحتاج عبور الوادي إلى ساعة، أما الصفير فإلى ثوانٍ."
+   },
+   {
+    "q": "How is Silbo different from a code?",
+    "choices": [
+     "It copies the sounds of a real language.",
+     "It uses a short list of secret signals.",
+     "It can be written on paper.",
+     "It can only express warnings."
+    ],
+    "answer": "It copies the sounds of a real language.",
+    "why": "هو الإسبانية نفسها محوّلة إلى صفير."
+   },
+   {
+    "q": "Why do listeners need the context?",
+    "choices": [
+     "Different words can sound the same.",
+     "The whistlers often make mistakes.",
+     "The language has no vowels at all.",
+     "The messages are always very long."
+    ],
+    "answer": "Different words can sound the same.",
+    "why": "الأصوات المصفّرة أقل من المنطوقة فتتشابه كلمات."
+   },
+   {
+    "q": "The word \"imitate\" in the second paragraph is closest in meaning to",
+    "choices": [
+     "copy",
+     "replace",
+     "improve",
+     "forget"
+    ],
+    "answer": "copy",
+    "why": "أي يقلد أصوات الحروف."
+   },
+   {
+    "q": "Which of these was NOT given as a reason for the decline?",
+    "choices": [
+     "a law against whistling",
+     "the arrival of telephones",
+     "the building of roads",
+     "people leaving the island"
+    ],
+    "answer": "a law against whistling",
+    "why": "لم يذكر النص أي قانون يمنع الصفير."
+   },
+   {
+    "q": "How did some people feel about Silbo in the twentieth century?",
+    "choices": [
+     "They connected it with poverty.",
+     "They thought it was too modern.",
+     "They believed it was dangerous.",
+     "They were proud to teach it."
+    ],
+    "answer": "They connected it with poverty.",
+    "why": "صار يُعد شيئًا يخص الرعاة الفقراء."
+   },
+   {
+    "q": "What happened in 1999?",
+    "choices": [
+     "Schools began to teach it.",
+     "It was placed on a world list.",
+     "The last whistler died.",
+     "New roads were opened."
+    ],
+    "answer": "Schools began to teach it.",
+    "why": "بدأ تدريسه في المدارس منذ ذلك العام."
+   },
+   {
+    "q": "Who teaches the children?",
+    "choices": [
+     "people who used it in daily life",
+     "actors from the restaurants",
+     "visitors from other countries",
+     "teachers of music only"
+    ],
+    "answer": "people who used it in daily life",
+    "why": "يتعلمونه ممن كانوا يستعملونه في الجبال."
+   },
+   {
+    "q": "What does the last sentence suggest?",
+    "choices": [
+     "Silbo still has a practical use.",
+     "Restaurants should not play it.",
+     "Villagers no longer speak Spanish.",
+     "The valley has become very noisy."
+    ],
+    "answer": "Silbo still has a practical use.",
+    "why": "يرى أهل الجزيرة أن مكانه الحقيقي ما زال الوادي."
+   }
+  ]
+ },
+ "log": []
+}

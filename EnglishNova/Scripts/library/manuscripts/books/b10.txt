@@ -1,0 +1,163 @@
+!The Translator|المترجمة|في مفاوضات توشك أن تنهار تكتشف المترجمة ليلى حداد أن الطرفين لا يختلفان، بل يسيء كل منهما فهم الآخر. لكن مهنتها تمنعها من الكلام.
+@b10-1|The Glass Booth|الكابينة الزجاجية
+=Layla:ukf, Henrik:ukm
+Layla: The first rule of my profession is that I do not exist. | القاعدة الأولى في مهنتي أنني غير موجودة.
+Layla: I sit in a glass booth at the back of the room, and when the minister says "I", I say "I", and nobody thinks for a moment that it's me. | أجلس في كابينة زجاجية في آخر القاعة، وحين يقول الوزير «أنا» أقول «أنا»، ولا يظن أحد لحظة أنني المقصودة.
+Layla: In nineteen years, I have declared two wars, resigned four times and apologized for an oil spill. | في تسع عشرة سنة أعلنت حربين واستقلت أربع مرات واعتذرت عن تسرب نفطي.
+Henrik: You've got that look again. | لديك تلك النظرة مرة أخرى.
+Layla: Henrik shares my booth. We work in half-hour shifts, because after thirty minutes the brain begins to quietly invent things. | يشاركني هنريك الكابينة. نعمل بالتناوب نصف ساعة لكل منا، لأن الدماغ بعد ثلاثين دقيقة يبدأ باختلاق الأشياء في هدوء.
+Layla: That week we were in Geneva, in a hotel that smelled of lilies, for what the newspapers were calling the last chance. | كنا ذلك الأسبوع في جنيف، في فندق تفوح منه رائحة الزنابق، لما كانت الصحف تسميه الفرصة الأخيرة.
+Layla: Two countries shared one river, and for eleven years they had failed to agree on how to share it. | كان لبلدين نهر واحد، وقد أخفقا إحدى عشرة سنة في الاتفاق على كيفية تقاسمه.
+Henrik: What are the odds, do you think? | ما الاحتمالات في رأيك؟
+Layla: I don't have opinions, Henrik. I'm furniture. | ليست لدي آراء يا هنريك. أنا قطعة أثاث.
+Layla: The two heads of delegation came in by separate doors. Mr. Sorel was tall, brisk and impatient; Dr. Amani was small and deliberate, and she waited until everyone else was seated. | دخل رئيسا الوفدين من بابين منفصلين. كان السيد سوريل طويلًا سريع الحركة قليل الصبر؛ وكانت الدكتورة أماني ضئيلة متأنية، وانتظرت حتى جلس الجميع.
+Layla: He took her pause for arrogance. I could see it in his neck. She took his haste for contempt. | حسب هو تمهلها غرورًا. رأيت ذلك في رقبته. وحسبت هي عجلته احتقارًا.
+Layla: Nobody had said a word yet, and there was already nothing left to translate correctly. | لم يكن أحد قد قال كلمة بعد، ولم يعد هناك بالفعل ما يمكن أن يُترجم ترجمة صحيحة.
+Henrik: Thirty seconds. Water? | ثلاثون ثانية. ماء؟
+Layla: I put on my headphones, opened the microphone and ceased to exist. | وضعت سماعتي وفتحت الميكروفون وانقطعت عن الوجود.
+Layla: It lasted until eleven minutes past ten on the second morning, when Dr. Amani used a word that I had known since I was three years old. | دام ذلك حتى العاشرة وإحدى عشرة دقيقة من الصباح الثاني، حين استعملت الدكتورة أماني كلمة أعرفها منذ كنت في الثالثة.
+Layla: And I opened my mouth, and I had no idea how to say it. | ففتحت فمي ولم تكن لدي أدنى فكرة كيف أقولها.
+?What does Layla mean by "I do not exist"?|An interpreter must stay invisible.|She works under a false name.|She has never once been paid properly for it.|على المترجم ألا يُظهر نفسه، فهو صوت غيره.
+?Why do the interpreters change every half hour?|Concentration becomes unreliable.|The booth gets too hot.|The delegates ask for it.|بعد ثلاثين دقيقة يبدأ الدماغ باختلاق الأشياء.
+?What does Layla notice before the talks begin?|Each side misreads the other's manner.|The two leaders are old friends.|One of the delegations is still missing.|حسب التمهل غرورًا والعجلة احتقارًا.
++booth|كابينة
++resigned|استقال
++shifts|مناوبات
++delegation|وفد
++arrogance|غرور
+@b10-2|A Word for Trust|كلمة تعني الأمانة
+=Layla:ukf, Amani:usf, Sorel:usm, Henrik:ukm
+Amani: The river is an amana. We cannot sell what is an amana. | النهر أمانة. لا يمكننا أن نبيع ما هو أمانة.
+Layla: An amana is a thing left in your care by someone who trusts you. You may use it. You may not own it, and one day you'll be asked about it. | الأمانة شيء يتركه في رعايتك من يثق بك. لك أن تستعمله. وليس لك أن تملكه، وستُسأل عنه يومًا.
+Layla: English needs a sentence for it, and I had about a second and a half. | تحتاج الإنجليزية إلى جملة كاملة لها، وكان لدي نحو ثانية ونصف.
+Layla: I said, "The river is a trust. We cannot sell a trust." | قلت: «النهر أمانة موقوفة. لا يمكننا أن نبيع الموقوف».
+Layla: It was accurate. Any dictionary would have defended me. And I watched Mr. Sorel's lawyer lean over and write one word on his pad. | كان ذلك دقيقًا. كان أي قاموس سيدافع عني. ورأيت محامي السيد سوريل يميل ويكتب كلمة واحدة على دفتره.
+Sorel: If it's held in a trust, then who are the trustees? We've been negotiating for eleven years with people who don't legally control the water? | إن كان وقفًا فمن الأوصياء؟ هل ظللنا نتفاوض إحدى عشرة سنة مع من لا يملكون السيطرة القانونية على الماء؟
+Layla: He had heard a bank. She had said a promise. | سمع هو مصرفًا، وقالت هي وعدًا.
+Amani: I don't understand the question. Everyone is responsible for it. That is my point. | لا أفهم السؤال. الجميع مسؤولون عنه. هذا ما أقصده.
+Sorel: Everyone. Which is to say, no one. | الجميع. أي لا أحد.
+Layla: I translated that too, exactly as he said it, and I felt it land like a slap. | ترجمت ذلك أيضًا كما قاله بالضبط، وشعرت بوقعه كالصفعة.
+Henrik: Layla, it's my turn. You've gone white. | ليلى، جاء دوري. لقد شحب وجهك.
+Layla: At the break, I stood in the corridor with a cup of coffee that I didn't want. | في الاستراحة وقفت في الممر ومعي فنجان قهوة لا أريده.
+Henrik: It's a perfectly good translation. It's what I'd have said. | إنها ترجمة جيدة تمامًا. هذا ما كنت سأقوله.
+Layla: That's what frightens me. We'd both have been right, and they'd still have been talking about two different rivers. | هذا ما يخيفني. كنا سنكون كلانا على حق، وكانا سيظلان يتحدثان عن نهرين مختلفين.
+Henrik: You can't fix it. You know that. The moment we start explaining, we're no longer interpreters; we're a third party. | لا يمكنك إصلاح ذلك. أنتِ تعرفين. لحظة نبدأ بالشرح لا نعود مترجمين، بل نصير طرفًا ثالثًا.
+Layla: I did know that. I'd taught it to students for six years. | كنت أعرف ذلك. درّسته للطلاب ست سنوات.
+?What does the word "amana" imply?|a duty to protect something for others|a legal contract between two banks|a valuable gift that can never be returned|شيء تُرك في رعايتك تستعمله ولا تملكه وستُسأل عنه.
+?How did Mr. Sorel understand the translation?|as a question of legal ownership|as a traditional religious greeting|as an offer to sell the river|سأل عن الأوصياء ومن يسيطر قانونيًا على الماء.
+?What is Henrik's warning?|Explaining would break their neutrality.|The coffee is making her nervous.|Her translation was full of errors.|لحظة يبدآن بالشرح يصيران طرفًا ثالثًا.
++accurate|دقيق
++lawyer|محامٍ
++negotiating|يتفاوض
++responsible|مسؤول
++slap|صفعة
+@b10-3|The Schedule|الجدول
+=Layla:ukf, Amani:usf, Sorel:usm, Henrik:ukm
+Layla: Once you've noticed that two people are misunderstanding each other, you can't stop noticing. It's like a dripping tap. | ما إن تلاحظ أن شخصين يسيئان الفهم حتى لا تستطيع التوقف عن الملاحظة. كصنبور يقطر.
+Sorel: We need a timetable. Dates, volumes, penalties. Without that, frankly, this is just poetry. | نحتاج إلى جدول زمني. تواريخ وكميات وغرامات. من دون ذلك فهذا، بصراحة، مجرد شعر.
+Layla: In his world, a deadline is a courtesy. It means: I respect you enough to be held to something. | في عالمه الموعد النهائي مجاملة. معناه: أحترمك بما يكفي لأُلزم نفسي أمامك.
+Layla: In hers, to begin with penalties is to announce that you expect to be cheated. | وفي عالمها، البدء بالغرامات إعلان بأنك تتوقع الغش.
+Amani: Before we discuss punishment, perhaps we could discuss the farmers. | قبل أن نناقش العقوبة، لعلنا نستطيع أن نناقش المزارعين.
+Sorel: She's avoiding the question again. | إنها تتهرب من السؤال مرة أخرى.
+Layla: That was to his lawyer, with his hand over the microphone. He'd covered it badly. I heard it, and so, I think, did she. | كان ذلك لمحاميه ويده على الميكروفون. لم يغطه جيدًا. سمعته أنا، وأظن أنها سمعته أيضًا.
+Layla: I'm not obliged to translate a whisper. I've never been so grateful for a technicality. | لست ملزمة بترجمة الهمس. لم أمتنّ قط لتفصيل شكلي إلى هذا الحد.
+Layla: By four o'clock, they were discussing whether to discuss. By five, Dr. Amani had closed her folder. | بحلول الرابعة كانا يناقشان هل يناقشان. وبحلول الخامسة كانت الدكتورة أماني قد أغلقت ملفها.
+Amani: I shall inform my government that there is no common ground. | سأبلغ حكومتي أنه لا أرضية مشتركة.
+Sorel: On that, at least, we agree. | على هذا اتفقنا على الأقل.
+Layla: There were four hundred villages along that river. My grandmother was born in one of them. I had not mentioned this to anybody, because nobody asks the furniture where it comes from. | كانت على ذلك النهر أربعمئة قرية. وُلدت جدتي في إحداها. لم أذكر ذلك لأحد، لأن لا أحد يسأل الأثاث من أين جاء.
+Henrik: Go to bed, Layla. We've got the closing session at ten, and then we can all go home. | اذهبي إلى النوم يا ليلى. لدينا الجلسة الختامية في العاشرة ثم نعود كلنا إلى بيوتنا.
+Layla: I went up to my room, and I did something that I hadn't done since I was a student. | صعدت إلى غرفتي وفعلت شيئًا لم أفعله منذ كنت طالبة.
+Layla: I took a sheet of paper, drew a line down the middle, and wrote down what each of them had said. And beside it, what each of them had heard. | أخذت ورقة ورسمت خطًا في وسطها وكتبت ما قاله كل منهما. وبجانبه ما سمعه كل منهما.
+Layla: When I'd finished, I read down the left-hand column, and the hair rose on the back of my neck. | حين انتهيت قرأت العمود الأيسر من أعلاه إلى أسفله، فاقشعر جلدي.
+Layla: They had agreed on everything on Tuesday, before lunch. | كانا قد اتفقا على كل شيء يوم الثلاثاء قبل الغداء.
+?How do the two leaders view deadlines and penalties?|One sees respect, and the other sees suspicion.|Both see them as a waste of time.|Neither of them has mentioned them.|الموعد عنده احترام، والبدء بالغرامات عندها اتهام بالغش.
+?Why does Layla have a personal interest in the talks?|Her family comes from the river.|Her salary depends on the result.|She once worked for Mr. Sorel.|وُلدت جدتها في إحدى قرى النهر.
+?What does she discover from her notes?|The two sides already agree.|The translation had been recorded.|A page of the agreement is missing.|حين قرأت ما قيل فعلًا وجدت أنهما اتفقا منذ الثلاثاء.
++timetable|جدول زمني
++penalties|غرامات
++courtesy|مجاملة
++whisper|همس
++common ground|أرضية مشتركة
+@b10-4|Two Columns|عمودان
+=Layla:ukf, Henrik:ukm
+Layla: I knocked on Henrik's door at one in the morning, in a hotel robe, with the sheet of paper in my hand. | طرقت باب هنريك في الواحدة صباحًا بثوب الفندق والورقة في يدي.
+Henrik: If this is about the coffee machine, I've already complained. | إن كان الأمر عن آلة القهوة فقد اشتكيت بالفعل.
+Layla: Read it. Only the left side. | اقرأها. الجانب الأيسر فقط.
+Layla: He read standing up. Then he sat down on the end of the bed and read it again. | قرأها واقفًا. ثم جلس على طرف السرير وقرأها مرة أخرى.
+Henrik: He wants guaranteed water in the dry months. She wants the farmers protected in the dry months. | هو يريد ماء مضمونًا في الأشهر الجافة. وهي تريد حماية المزارعين في الأشهر الجافة.
+Layla: It's the same water, Henrik. It's the same farmers. | إنه الماء نفسه يا هنريك. إنهم المزارعون أنفسهم.
+Henrik: She offered him a joint council, and he thought that she was refusing to name an owner. | عرضت عليه مجلسًا مشتركًا فظن أنها ترفض تسمية المالك.
+Layla: And he offered to be fined if he broke his word, and she thought that he was calling her a thief. | وعرض هو أن يُغرّم إن أخلف وعده، فظنت أنه يصفها بالسارقة.
+Henrik: It's beautiful. It's also none of our business. | هذا رائع. وهو أيضًا ليس من شأننا.
+Layla: Four hundred villages. | أربعمئة قرية.
+Henrik: And if you're wrong? If you've read a kindness into it that isn't there? They'll say the interpreter took sides. No one will ever trust a booth again. | وإن كنتِ مخطئة؟ إن قرأتِ فيه لطفًا غير موجود؟ سيقولون إن المترجمة انحازت. لن يثق أحد بكابينة بعد ذلك أبدًا.
+Layla: He wasn't being a coward. The rule exists because clever people like me, with grandmothers and convictions, have done terrible harm by helping. | لم يكن جبانًا. وُضعت القاعدة لأن أذكياء مثلي، لهم جدات وقناعات، ألحقوا أذى فظيعًا وهم يساعدون.
+Layla: What would you do? | ماذا كنت ستفعل؟
+Henrik: I'd go to bed, and I'd regret it for the rest of my life. I'm not recommending it. I'm only telling you what I'd do. | كنت سأنام، ثم أندم بقية حياتي. لست أنصح بذلك. أنا أقول لك فقط ما كنت سأفعله.
+Layla: I walked the corridors until the windows turned gray. There is, as it happens, a clause in our code that almost nobody reads. | مشيت في الممرات حتى صارت النوافذ رمادية. ويوجد، بالمصادفة، بند في ميثاقنا لا يكاد يقرؤه أحد.
+Layla: "Where the interpreter becomes aware that a term has been understood differently by the parties, he or she may so inform them both." | «إذا تنبه المترجم إلى أن الطرفين فهما مصطلحًا فهمًا مختلفًا جاز له أن يخبرهما بذلك معًا».
+Layla: Both. In the open, at the same time, and in the same words. No opinions, no advice, and not one syllable about my grandmother. | معًا. علنًا وفي الوقت نفسه وبالكلمات نفسها. بلا آراء ولا نصائح ولا مقطع واحد عن جدتي.
+Layla: It was a very narrow door. I practiced walking through it until breakfast. | كان بابًا ضيقًا جدًا. تدربت على عبوره حتى الإفطار.
+?What does the left-hand column show?|that both sides want the same thing|that Mr. Sorel has been lying|that the river is running dry|كلاهما يريد حماية الماء نفسه للمزارعين أنفسهم.
+?Why does Layla take Henrik's objection seriously?|Well-meaning interference can do harm.|He is her superior at work.|He knows the river better than she does.|وُضعت القاعدة لأن من أرادوا المساعدة ألحقوا أذى فظيعًا.
+?What does the clause permit her to do?|point out a misunderstood term to both sides|advise the weaker party in private|refuse to translate an insult|لها أن تخبر الطرفين معًا بأن مصطلحًا فُهم فهمًا مختلفًا.
++complained|اشتكى
++guaranteed|مضمون
++took sides|انحاز
++coward|جبان
++regret|يندم
+@b10-5|Eleven Minutes Past Ten|العاشرة وإحدى عشرة دقيقة
+=Layla:ukf, Amani:usf, Sorel:usm, Chair:ukm
+Chair: If there are no further remarks, I propose to declare these talks closed. | إن لم تكن هناك ملاحظات أخرى فإنني أقترح إعلان انتهاء هذه المحادثات.
+Layla: I translated the sentence. Then I left the microphone open, and I heard someone say, "Mr. Chairman, the interpreter requests the floor." | ترجمت الجملة. ثم تركت الميكروفون مفتوحًا، وسمعت أحدًا يقول: «سيدي الرئيس، المترجمة تطلب الكلمة».
+Layla: Sixty heads turned toward the glass. In nineteen years, I had never seen the front of a delegation. | التفت ستون رأسًا نحو الزجاج. في تسع عشرة سنة لم أرَ وجوه أي وفد من الأمام.
+Chair: This is most irregular. Is there a technical fault? | هذا غير مألوف إطلاقًا. هل هناك عطل فني؟
+Layla: In a way, sir. Under article nine of our code, I'm obliged to report that a term has been understood differently by the two parties. | بمعنى ما يا سيدي. بموجب المادة التاسعة من ميثاقنا عليّ أن أبلغ بأن الطرفين فهما مصطلحًا فهمًا مختلفًا.
+Sorel: Which term? | أي مصطلح؟
+Layla: "Trust." On Tuesday, Dr. Amani used the word amana. I rendered it as "trust". That was correct, and it was not enough. | «الأمانة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة إنجليزية لها معنى قانوني. كان ذلك صحيحًا، ولم يكن كافيًا.
+Layla: My voice was shaking, so I did what I tell my students to do: I slowed down, and I let the consonants hold me up. | كان صوتي يرتجف، ففعلت ما أطلبه من طلابي: أبطأت وتركت الحروف الساكنة تسندني.
+Layla: It does not describe who owns the water. It describes what is owed by anyone who holds it. It is the strongest promise that the language has. | إنها لا تصف من يملك الماء، بل تصف ما يجب على كل من يحمله. إنها أقوى وعد في هذه اللغة.
+Layla: The second term is "penalty". Mr. Sorel's phrase was "we would accept penalties". I rendered it accurately. It may not have been clear that "we" came first. | المصطلح الثاني هو «الغرامة». كانت عبارة السيد سوريل «نحن نقبل الغرامات». نقلتها بدقة. وربما لم يتضح أن كلمة «نحن» جاءت أولًا.
+Layla: That is all. The interpreter withdraws. | هذا كل شيء. المترجمة تنسحب من الكلام.
+Layla: Then I closed the microphone, and I waited to find out whether I still had a profession. | ثم أغلقت الميكروفون وانتظرت لأعرف هل ما زالت لدي مهنة.
+Layla: It is remarkable how much noise sixty people make by not moving. | من العجيب كم من الضجيج يصدره ستون شخصًا لا يتحركون.
+Amani: Mr. Sorel, you were offering to be fined? Yourselves? | سيد سوريل، كنتم تعرضون أن تُغرّموا؟ أنتم أنفسكم؟
+Sorel: Of course ourselves. What did you think I... Oh. Oh, good Lord. | بالطبع نحن أنفسنا. ماذا ظننتِ أنني... آه. يا إلهي.
+Layla: It was Dr. Amani who laughed first. It was a very small laugh, and it seemed to surprise her as much as anyone. | كانت الدكتورة أماني أول من ضحك. كانت ضحكة صغيرة جدًا، وبدا أنها فاجأتها كما فاجأت غيرها.
+Sorel: Would you say that word again, please? The first one. I'd like to be able to pronounce it. | هل تقولين تلك الكلمة مرة أخرى من فضلك؟ الأولى. أود أن أستطيع نطقها.
+?How does Layla justify speaking?|by citing a rule of her profession|by revealing her family history|by claiming a technical fault|استندت إلى المادة التاسعة من ميثاق المهنة.
+?What had Dr. Amani misunderstood about the penalties?|that his own side would pay them|that they had already been paid|that they applied only to farmers|قال إنهم هم من يقبلون الغرامات على أنفسهم.
+?What does Mr. Sorel's final request show?|a new willingness to understand her|a wish to correct the interpreter|a doubt about the word's spelling|أراد أن يتعلم نطق الكلمة، وهذا انفتاح على فهمها.
++propose|يقترح
++irregular|غير مألوف
++obliged|ملزم
++accurately|بدقة
++pronounce|ينطق
+@b10-6|The River in English|النهر بالإنجليزية
+=Layla:ukf, Henrik:ukm, Amani:usf, Student:yf
+Layla: They signed nothing that day. People always hope that I'll say that they did. | لم يوقعا شيئًا ذلك اليوم. يأمل الناس دائمًا أن أقول إنهما وقّعا.
+Layla: They sent for sandwiches, and they started again from Tuesday, and it took another fourteen months. | طلبا شطائر وبدآ من جديد من يوم الثلاثاء، واستغرق الأمر أربعة عشر شهرًا أخرى.
+Layla: As for me, I was reported to my own association by three colleagues, none of whom had been in the room. | أما أنا فقد اشتكاني إلى جمعيتنا ثلاثة زملاء لم يكن أي منهم في القاعة.
+Henrik: Four. The fourth one withdrew it when I explained the article to him. Rather slowly. | أربعة. سحب الرابع شكواه حين شرحت له المادة. ببطء ملحوظ.
+Layla: The committee found that I had acted within the rules, and advised me, in a separate letter, not to make a habit of it. | رأت اللجنة أنني تصرفت ضمن القواعد، ونصحتني في رسالة منفصلة ألا أجعلها عادة.
+Layla: I've never done it since. People find that disappointing as well. | لم أفعلها منذ ذلك الحين. ويجد الناس ذلك مخيبًا أيضًا.
+Student: But surely it proves that the rule's wrong? | لكن أليس هذا دليلًا على أن القاعدة خاطئة؟
+Layla: It's the question my students always ask, and I always disappoint them. | هذا هو السؤال الذي يطرحه طلابي دائمًا، ودائمًا أخيب ظنهم.
+Layla: It proves that the rule had a door in it. If I'd broken down the wall, they would have been right never to listen to me again. | إنه يثبت أن في القاعدة بابًا. لو كنت هدمت الجدار لكانوا محقين في ألا يستمعوا إليّ مرة أخرى أبدًا.
+Layla: Last spring, I was invited to the opening of the joint council. It's a plain white building with a view of the water. | في الربيع الماضي دُعيت إلى افتتاح المجلس المشترك. إنه مبنى أبيض بسيط يطل على الماء.
+Amani: You never told me that your grandmother was from here. | لم تخبريني قط أن جدتك من هنا.
+Layla: You never asked, Doctor. And I'd have been obliged to stop working. | لم تسألي يا دكتورة. وكنت سأضطر إلى التوقف عن العمل.
+Amani: Where was she born? | أين وُلدت؟
+Layla: I pointed. It was only a line of trees on the far bank, and some washing on a roof. | أشرت بيدي. لم يكن سوى صف من الأشجار على الضفة البعيدة وغسيل على سطح.
+Amani: Then you'd better translate this for me. | إذن عليك أن تترجمي لي هذا.
+Layla: Over the entrance, there was a sentence cut into the stone, in both languages. In hers, it was a single word. | فوق المدخل كانت جملة منحوتة في الحجر باللغتين. بلغتها كانت كلمة واحدة.
+Layla: In English, they'd needed ten: "It is not ours, and we will answer for it." | وبالإنجليزية احتاجوا إلى جملة كاملة: «ليس ملكًا لنا، وسنُسأل عنه».
+Layla: I read it twice, once in each language, out loud, and for the first time in my life the voice that I heard was my own. | قرأتها مرتين، مرة بكل لغة، بصوت عالٍ، ولأول مرة في حياتي كان الصوت الذي سمعته صوتي أنا.
+?What was the immediate result of Layla's action?|The talks were resumed.|A treaty was signed that day.|She lost her position.|لم يوقعا شيئًا، بل بدآ من جديد من يوم الثلاثاء.
+?What is Layla's view of the rule?|It is sound, and it allowed for exceptions.|It should be abolished as soon as possible.|It matters only to beginners.|قالت إن في القاعدة بابًا، وإن هدم الجدار كان خطأ.
+?What does the last sentence suggest?|She no longer feels invisible.|She intends to change her career.|She has forgotten her first language.|كانت غير موجودة في الكابينة، والآن تسمع صوتها هي.
++colleagues|زملاء
++committee|لجنة
++habit|عادة
++disappointing|مخيب
++entrance|مدخل

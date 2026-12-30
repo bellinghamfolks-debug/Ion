@@ -69,7 +69,7 @@ struct ExplainView: View {
                             Text(L("مثال"))
                                 .font(.caption.bold())
                                 .foregroundStyle(.secondary)
-                            Text(example)
+                            SpokenEnglish(example)
                                 .font(.body.weight(.medium))
                                 .environment(\.layoutDirection, .leftToRight)
                         }

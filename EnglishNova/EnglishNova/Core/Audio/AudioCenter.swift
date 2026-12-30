@@ -20,6 +20,8 @@ final class AudioCenter {
     enum Mode: Equatable {
         /// Lessons, stories, games: spoken audio that briefly lowers other audio.
         case playback
+        /// Episodes, books and audio lessons: the app is the one playing, so the lock screen and earphone buttons control it.
+        case longForm
         /// Speech recognition while the learner speaks.
         case recording
         /// A live call with the tutor (echo cancellation).
@@ -120,13 +122,16 @@ final class AudioCenter {
     // MARK: Private
 
     private func category(for mode: Mode) -> AVAudioSession.Category {
-        mode == .playback ? .playback : .playAndRecord
+        mode == .playback || mode == .longForm ? .playback : .playAndRecord
     }
 
     private func configure(_ mode: Mode) throws {
         switch mode {
         case .playback:
             try session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        case .longForm:
+            // Not mixable on purpose: iOS gives the lock-screen controls only to an app that owns the audio.
+            try session.setCategory(.playback, mode: .spokenAudio, options: [])
         case .recording:
             // .playAndRecord keeps output alive so the tutor's voice is heard while the mic listens.
             try session.setCategory(.playAndRecord, mode: .default,

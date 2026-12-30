@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Two Brothers and a Shop",
+  "titleAr": "أخوان ومتجر",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "You've spent thirty years helping people who can't stand each other. What do you do first?",
+    "ar": "أمضيت ثلاثين سنة تساعد أناسًا لا يطيق بعضهم بعضًا. بماذا تبدأ؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "I ask about lunch. Nobody has a prepared speech about lunch.",
+    "ar": "أسأل عن الغداء. لا أحد لديه خطبة جاهزة عن الغداء."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Tell us about the brothers and the shop.",
+    "ar": "حدثنا عن الأخوين والمتجر."
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "They'd inherited a shoe shop from their father. One wanted to sell it, the other wanted to keep it, and they hadn't shared a meal in six years.",
+    "ar": "ورثا متجر أحذية عن أبيهما. أراد أحدهما بيعه والآخر الاحتفاظ به، ولم يتشاركا وجبة منذ ست سنوات."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "That sounds impossible to divide.",
+    "ar": "يبدو هذا مستحيل القسمة."
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "A position usually is. \"Sell\" and \"keep\" can't both win. So I asked each of them what selling or keeping would give him.",
+    "ar": "المواقف هكذا عادة. لا يمكن أن يفوز «البيع» و«الاحتفاظ» معًا. فسألت كلًا منهما ماذا سيمنحه البيع أو الاحتفاظ."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "And what did they say?",
+    "ar": "وماذا قالا؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "The one who wanted to sell had debts he was ashamed of. The one who wanted to keep it was afraid that their father would be forgotten.",
+    "ar": "كانت على من يريد البيع ديون يخجل منها. وكان من يريد الاحتفاظ به يخشى أن يُنسى أبوهما."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Neither of them had mentioned that?",
+    "ar": "ولم يذكر أي منهما ذلك؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "Each assumed that the other knew. In families, that's the most expensive word there is: \"obviously\".",
+    "ar": "افترض كل منهما أن الآخر يعرف. في العائلات هذه أغلى كلمة على الإطلاق: «طبعًا»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "How do you repeat such things without making them worse?",
+    "ar": "كيف تنقل مثل هذه الأشياء دون أن تزيدها سوءًا؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "I take out the arrow and leave the pain. If a man says, \"He robbed me,\" I say, \"You feel that you lost something that was yours.\"",
+    "ar": "أنزع السهم وأترك الألم. إن قال رجل «لقد سرقني» أقول: «تشعر أنك خسرت شيئًا كان لك»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "And how did it end?",
+    "ar": "وكيف انتهى الأمر؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "They rented the building to a young shoemaker, which paid the debts, and the father's name stayed above the door.",
+    "ar": "أجّرا المبنى لإسكافي شاب، فسدد ذلك الديون، وبقي اسم الأب فوق الباب."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "So both of them won.",
+    "ar": "إذن فاز كلاهما."
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "I never use that word. I'd say that both of them could go home.",
+    "ar": "لا أستعمل هذه الكلمة أبدًا. أقول إن كليهما استطاع أن يعود إلى بيته."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Do they have lunch together now?",
+    "ar": "هل يتغديان معًا الآن؟"
+   },
+   {
+    "speaker": "Mr. Lindqvist",
+    "voice": "uk-male",
+    "text": "Every Thursday. They argue about the bill.",
+    "ar": "كل خميس. ويتجادلان على الفاتورة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does he begin with a question about lunch?",
+    "choices": [
+     "People answer it without a rehearsed attack.",
+     "He likes to meet clients in restaurants.",
+     "It shows which brother is wealthier."
+    ],
+    "answer": "People answer it without a rehearsed attack.",
+    "why": "قال إن لا أحد لديه خطبة جاهزة عن الغداء."
+   },
+   {
+    "q": "What lay behind the brothers' positions?",
+    "choices": [
+     "hidden debts and a fear of forgetting",
+     "a disagreement over their father's will",
+     "jealousy about a younger shoemaker"
+    ],
+    "answer": "hidden debts and a fear of forgetting",
+    "why": "ديون يخجل منها أحدهما وخوف الآخر من أن يُنسى الأب."
+   },
+   {
+    "q": "What does \"I take out the arrow\" mean?",
+    "choices": [
+     "He removes the accusation.",
+     "He ends the meeting early.",
+     "He refuses to hear complaints."
+    ],
+    "answer": "He removes the accusation.",
+    "why": "يعيد صياغة الكلام بلا اتهام ويبقي الشعور."
+   }
+  ],
+  "words": [
+   {
+    "en": "can't stand",
+    "ar": "لا يطيق"
+   },
+   {
+    "en": "debts",
+    "ar": "ديون"
+   },
+   {
+    "en": "assumed",
+    "ar": "افترض"
+   },
+   {
+    "en": "obviously",
+    "ar": "من الواضح"
+   },
+   {
+    "en": "rented",
+    "ar": "أجّر"
+   }
+  ]
+ },
+ "log": []
+}

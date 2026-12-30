@@ -1,0 +1,281 @@
+principle|exAr=رفض الرشوة من باب المبدأ.
+alert|ar=يقظ، منتبه
+fundamental|exAr=التعليم حق أساسي لكل طفل.|ex=Education is a fundamental right for every child.
+guidance|exAr=يحتاج المعلمون الجدد غالبًا إلى توجيه من زملائهم الأكثر خبرة.|ex=New teachers often need guidance from more experienced colleagues.
+participation|ar=مشاركة|exAr=سترفع مشاركتك الفعالة في الصف درجتك.
+pregnancy|exAr=تجنبت رفع الأشياء الثقيلة أثناء حملها.|chunkAr=أثناء الحمل
+premium|ar=قسط تأمين|exAr=ارتفع قسط تأمينه الصحي هذا العام.|ex=His health insurance premium went up this year.
+residential|exAr=يُحظر مرور الشاحنات الثقيلة في هذا الشارع السكني.
+satellite|chunkAr=قمر صناعي للطقس|exAr=أطلق العلماء قمرًا صناعيًا للطقس لتتبع العواصف.|ex=Scientists launched a weather satellite to track storms.
+apparent|ar=واضح، ظاهر
+component|chunk=a key component|exAr=الثقة مكوّن رئيسي في كل صداقة.|chunkAr=مكوّن رئيسي|ex=Trust is a key component of any friendship.
+courage|exAr=كانت لديها الشجاعة لتعترف بخطئها.|chunkAr=لديه الشجاعة
+desperate|ex=They made a desperate attempt to save the ship.|exAr=قاموا بمحاولة يائسة لإنقاذ السفينة.
+innovation|exAr=كان الهاتف الذكي ابتكارًا غيّر طريقة تواصلنا.|ex=The smartphone was an innovation that changed how we communicate.
+manual|ar=دليل استخدام، كتيّب|exAr=راجع دليل التعليمات قبل تشغيل الجهاز.|ex=Check the instruction manual before using the device.
+occupied|ar=مشغول (مكان)|chunk=an occupied seat|chunkAr=مقعد مشغول|ex=Every seat on the train was occupied.|exAr=كانت كل مقاعد القطار مشغولة.
+ongoing|ar=مستمر، جارٍ|exAr=لا تستطيع الشرطة التعليق على تحقيق جارٍ.|ex=Police cannot comment on an ongoing investigation.|chunkAr=تحقيق جارٍ
+operator|ar=مشغّل، عامل تشغيل
+preparation|ex=She studied every night in preparation for the exam.|exAr=كانت تدرس كل ليلة استعدادًا للامتحان.
+punch|chunk=punch someone in the face|chunkAr=يلكم شخصًا في وجهه|ex=He got angry and punched the wall.|exAr=غضب ولكم الجدار.
+registration|ar=تسجيل|chunk=course registration|chunkAr=التسجيل في الدورة|exAr=يُغلق باب التسجيل في الدورات ظهر الغد.
+romance|chunk=a summer romance|chunkAr=قصة حب صيفية|ex=The movie is a romance between a nurse and a soldier.|exAr=الفيلم قصة حب بين ممرضة وجندي.
+sufficient|ar=كافٍ (رسمية)|ex=There was not sufficient evidence to arrest him.|exAr=لم تكن هناك أدلة كافية لاعتقاله.
+versus|ar=ضد، مقابل
+concerning|ar=بشأن (رسمية)|exAr=تلقيت عدة رسائل بشأن جدولنا الجديد.
+disorder|ar=اضطراب، خلل|exAr=يعاني من اضطراب نادر في الدم.|ex=He suffers from a rare blood disorder.
+dynamic|ar=حيوي، ديناميكي
+footage|exAr=راجعت الشرطة لقطات كاميرا المراقبة.|ex=Police reviewed the security camera footage.
+ruin|ar=يُفسد، يخرّب
+steady|exAr=حافظ على وتيرة ثابتة طوال السباق الطويل.
+terminal|ar=صالة (في المطار)|chunk=the airport terminal|chunkAr=صالة المطار|exAr=من أي صالة تغادر رحلتنا؟|ex=Which terminal does our flight leave from?
+triple|ar=يتضاعف ثلاث مرات|chunkAr=تتضاعف الأرباح ثلاث مرات|exAr=تضاعفت أرباح الشركة ثلاث مرات خلال العامين الماضيين.
+affair|ar=شأن، قضية
+collective|exAr=تطلبت إعادة بناء القرية جهدًا جماعيًا.
+cooperation|ex=The project succeeded because of close cooperation between the two teams.|exAr=نجح المشروع بفضل التعاون الوثيق بين الفريقين.
+enable|ar=يُمكّن، يتيح|ex=The new telescope enables scientists to see distant stars.|exAr=يتيح التلسكوب الجديد للعلماء رؤية النجوم البعيدة.|chunk=enable scientists to|chunkAr=يتيح للعلماء أن
+fortune|ar=ثروة، حظ|exAr=جمعت ثروة من بيع المنازل.|ex=She made a fortune selling houses.
+hardware|ar=عتاد، أجهزة
+involvement|ar=مشاركة، تورّط|chunk=his involvement in the crime|chunkAr=تورطه في الجريمة|ex=He denied any involvement in the crime.|exAr=أنكر أي تورط في الجريمة.
+regime|exAr=هرب آلاف الناس من النظام العسكري.|ex=Thousands of people fled the military regime.
+shield|ar=يحمي، يقي|exAr=ارتدِ نظارة شمسية لتقي عينيك من الضوء الساطع.|chunkAr=يقي عينيك
+similarly|ar=بالمثل|chunk=similarly priced|chunkAr=متقاربة السعر|ex=The two hotels are similarly priced.|exAr=الفندقان متقاربان في السعر.
+wisdom|exAr=شارك الجد حفيده بعض الكلمات الحكيمة.|ex=The grandfather shared some words of wisdom with his grandson.
+carrier|ar=ناقل، شركة نقل
+coaching|ar=تدريب (رياضي أو شخصي)|exAr=تحسن لعبها كثيرًا بعد التدريب الرياضي.|ex=Her game improved a lot after some sports coaching.
+default|ar=افتراضي (إعداد)
+distinct|ar=متمايز، مختلف بوضوح|exAr=هناك نوعان متمايزان من هذا الطائر.|ex=There are two distinct types of this bird.
+eligible|ar=مؤهل، مستحق|chunkAr=مؤهل للمنحة|exAr=الطلاب المتفرغون فقط مؤهلون للمنحة.|ex=Only full-time students are eligible for the grant.|chunk=eligible for the grant
+estimate|ar=يقدّر|exAr=سيقدّر البنّاء تكلفة إصلاح السقف.
+framework|ar=إطار (قانوني أو تنظيمي)|exAr=وضعت اللجنة إطارًا قانونيًا للشركات الجديدة.|ex=The committee created a legal framework for new businesses.
+franchise|chunk=a coffee franchise|chunkAr=امتياز مقهى|ex=They saved enough money to open a coffee franchise.|exAr=ادخروا مالًا كافيًا ليفتتحوا فرع مقهى بنظام الامتياز.
+interaction|exAr=يحتاج الأطفال إلى التفاعل الاجتماعي ليتعلموا الكلام.|ex=Children need social interaction to learn to speak.
+loop|ar=حلقة|chunk=make a loop|chunkAr=يصنع حلقة|ex=Make a loop with the rope and pull it tight.|exAr=اصنع حلقة بالحبل ثم شدّها.
+sacrifice|chunk=sacrifice his free time|chunkAr=يضحي بوقت فراغه|ex=He sacrificed his free time to help his brother study.|exAr=ضحى بوقت فراغه ليساعد أخاه على الدراسة.
+timing|exAr=كان توقيتك مثاليًا، فقد وصل الطعام للتو.|ex=Your timing was perfect; the food has just arrived.
+crucial|ar=حاسم، بالغ الأهمية
+dual|ar=مزدوج
+judgment|ar=حكم، تقدير|chunkAr=يثق بحكمي على الأمور|exAr=ثق بحكمي على الأمر، فهذه السيارة ليست جيدة.|ex=Trust my judgment; this car is not a good buy.
+mature|ar=ناضج
+odds|exAr=الدراسة يوميًا تحسّن احتمالات نجاحك.|ex=Studying daily improves your odds of success.
+chaos|ar=فوضى|exAr=تسببت العاصفة الثلجية في فوضى عارمة على الطرق.
+concentration|ar=تركيز|exAr=تجعلني الضوضاء العالية أفقد تركيزي أثناء الدراسة.|ex=Loud noise makes me lose concentration while studying.
+copper|exAr=كثيرًا ما تحتوي المنازل القديمة على أنابيب نحاسية.|ex=Older houses often have copper pipes.
+dawn|exAr=علينا أن نغادر عند الفجر لنتجنب الازدحام.
+dispute|ar=نزاع، خلاف|chunkAr=يسوّي نزاعًا|exAr=ساعد محامٍ في تسوية النزاع بين الجارين.|ex=A lawyer helped resolve the dispute between the two neighbors.
+hilarious|ar=مضحك جدًا
+specialist|ar=أخصائي، متخصص
+moderate|ar=معتدل، متوسط
+parallel|exAr=اسلك الشارع الموازي لتتجنب الازدحام.|ex=Take the parallel street to avoid the traffic.
+passage|ar=ممر ضيق، فقرة|exAr=يؤدي ممر سري إلى القبو.|ex=A secret passage leads to the basement.
+psychological|ar=نفسي
+stroke|chunk=have a stroke|chunkAr=يصاب بسكتة دماغية|ex=My grandfather had a stroke last year, but he recovered.|exAr=أصيب جدي بسكتة دماغية العام الماضي، لكنه تعافى.
+stunning|ar=مذهل، خلاب|chunkAr=إطلالة خلابة|exAr=كانت لغرفتنا إطلالة خلابة على الجبال.|ex=Our room had a stunning view of the mountains.
+utility|exAr=ارتفعت فواتير الخدمات هذا الشتاء.|ar=خدمة عامة (كهرباء، ماء)|chunkAr=فاتورة خدمات|ex=Utility bills went up this winter.
+bold|exAr=كان ترك وظيفتها لبدء مشروعها قرارًا جريئًا.
+encounter|ar=يواجه، يصادف
+guardian|ar=وصي، حارس
+offense|ar=مخالفة، إساءة
+oral|ar=شفهي
+pursue|ar=يسعى إلى، يلاحق|chunkAr=يسعى إلى مهنة|exAr=انتقل إلى الخارج ليسعى إلى مهنة في الهندسة.
+segment|ar=جزء، شريحة
+venture|exAr=استثمروا مدخراتهم في مشروع تجاري محفوف بالمخاطر.
+virtually|ar=تقريبًا، شبه|exAr=كان العثور على موقف للسيارة شبه مستحيل.|ex=It was virtually impossible to find a parking space.
+considerable|ar=كبير، لا يستهان به|exAr=تطلّب ترميم المكتبة قدرًا كبيرًا من المال.
+conventional|ar=تقليدي
+outer|ar=خارجي|exAr=انزع الطبقة الخارجية من البصلة.|ex=Remove the outer layer of the onion.
+racism|exAr=قال اللاعب إنه تعرض للعنصرية أثناء المباراة.|ex=The player said he had experienced racism during the match.
+screw|chunkAr=يشدّ برغيًا|exAr=أحتاج إلى مفك لأشدّ هذا البرغي المرتخي.
+vary|ar=يختلف، يتفاوت
+accuracy|ar=دقة، صحة|chunkAr=يتحقق من الدقة|exAr=راجع المحرر المقال ليتحقق من دقته.
+beneath|ar=تحت
+consistently|ar=باستمرار، بثبات
+copyright|exAr=يحمي هذا القانون حقوق النشر للمؤلفين.|ex=This law protects the copyright of authors.
+diverse|ar=متنوع|exAr=يعمل في الشركة فريق متنوع من بلدان كثيرة.|chunk=a diverse team|chunkAr=فريق متنوع|ex=The company has a diverse team from many countries.
+formerly|ex=The hotel, formerly known as the Grand Palace, has reopened.|exAr=أعيد افتتاح الفندق المعروف سابقًا باسم القصر الكبير.
+functional|ar=عملي، صالح للعمل
+municipal|exAr=وافق المجلس البلدي على خطط الحديقة الجديدة.|ex=The municipal council approved the new park.
+suspension|ar=تعليق، إيقاف مؤقت
+asset|ar=مكسب، أصل (مالي)
+certified|ex=Hire a certified accountant to check your taxes.|exAr=وظّف محاسبًا معتمدًا ليراجع ضرائبك.
+civilian|chunk=innocent civilians|chunkAr=مدنيون أبرياء|ex=Many innocent civilians lost their homes in the war.|exAr=فقد كثير من المدنيين الأبرياء منازلهم في الحرب.
+discipline|exAr=كان سبب درجاته المتدنية قلة الانضباط.|ex=His poor grades were caused by a lack of discipline.
+graphic|ar=جرافيكي، بياني|chunkAr=تصميم جرافيك|exAr=درست تصميم الجرافيك وتصمم الآن أغلفة الكتب.
+instantly|chunkAr=يرد على الفور
+invasion|chunk=the invasion of the island|chunkAr=غزو الجزيرة|ex=The invasion of the island began at dawn.|exAr=بدأ غزو الجزيرة عند الفجر.
+amateur|exAr=يلعب الشطرنج كالمحترفين، لكنه مجرد هاوٍ.
+briefly|chunk=speak briefly|chunkAr=يتحدث لفترة قصيرة|ar=لفترة قصيرة، بإيجاز|exAr=تحدثنا لفترة قصيرة على الهاتف قبل أن تصعد إلى الطائرة.
+serial|exAr=فحصت الشرطة الرقم التسلسلي للدراجة المسروقة.
+shed|ar=كوخ أدوات، سقيفة|chunkAr=كوخ الحديقة|exAr=يحتفظ بأدواته في كوخ الحديقة.|ex=He keeps his tools in the garden shed.
+substance|ar=مادة|chunk=a harmful substance|chunkAr=مادة ضارة|ex=Keep this harmful substance away from children.|exAr=أبعد هذه المادة الضارة عن متناول الأطفال.
+fluid|ar=سائل (رسمية)|chunk=drink plenty of fluids|chunkAr=يشرب سوائل كثيرة|ex=The doctor told me to drink plenty of fluids.|exAr=نصحني الطبيب بأن أشرب سوائل كثيرة.
+motivation|ar=دافع، حافز|exAr=نقص الدافع هو سبب توقف كثير من المتعلمين.|ex=A lack of motivation is why many learners stop.
+pension|ar=معاش تقاعدي|chunkAr=يعيش على معاش|exAr=يعيش جداي على معاش تقاعدي متواضع.|ex=My grandparents live on a small pension.
+productive|ar=مثمر، منتج
+slight|ar=طفيف
+advocate|chunkAr=ينادي بالإصلاح|ar=يدعو إلى، يناصر
+evaluation|ar=تقييم
+excess|ar=فائض، زيادة|chunk=an excess of sugar|chunkAr=زيادة في السكر|ex=An excess of sugar is bad for your teeth.|exAr=الزيادة في السكر تضر بأسنانك.
+hood|ar=غطاء الرأس، غطاء المحرك|exAr=ارفع غطاء رأسك فقد بدأ المطر.|ex=Pull up your hood; it has started to rain.
+manufacturer|exAr=استرجعت الشركة المصنعة آلاف السيارات بسبب عيب في المكابح.|ex=The car manufacturer recalled thousands of cars because of a brake problem.
+nonsense|exAr=لا تستمع إلى الشائعات، فتلك القصة هراء تام.|ex=Don't listen to rumors; that story is complete nonsense.
+operational|exAr=أصبحت صالة المطار الجديدة جاهزة للعمل بالكامل.
+snap|ar=ينكسر فجأة|ex=The stick snapped in half when I stepped on it.|exAr=انكسرت العصا إلى نصفين عندما دست عليها.|chunkAr=ينكسر إلى نصفين
+transaction|chunkAr=يُتم المعاملة
+demonstrate|ar=يوضح عمليًا، يبيّن|chunk=demonstrate how to|chunkAr=يوضح كيف|exAr=سيوضح المدرب كيف تُستخدم المعدات.
+opponent|exAr=صافح خصمه بعد مباراة الشطرنج.|ex=He shook hands with his opponent after the chess match.
+patience|exAr=يتطلب تعليم الأطفال الصغار قدرًا كبيرًا من الصبر.
+precisely|exAr=وصل القطار عند الظهر بالضبط.|ex=The train arrived precisely at noon.|chunkAr=عند الظهر بالضبط
+adopt|ar=يتبنى|exAr=قررا أن يتبنيا طفلًا من دار الأيتام.|ex=They decided to adopt a child from an orphanage.
+bacteria|exAr=يقتل غسل اليدين معظم البكتيريا الضارة.
+blade|ar=شفرة، نصل|exAr=لهذا السكين نصل حاد جدًا.|chunkAr=نصل حاد|ex=This knife has a very sharp blade.
+cargo|ar=حمولة، بضائع
+coastal|chunk=a coastal town|chunkAr=بلدة ساحلية|ex=He grew up in a small coastal town.|exAr=نشأ في بلدة ساحلية صغيرة.
+confusion|chunkAr=يسبب ارتباكًا
+dealer|ar=تاجر، وكيل بيع|chunkAr=تاجر سيارات|exAr=اشترى أخي سيارته الجديدة من تاجر سيارات موثوق.
+privilege|ex=It is a privilege to work with such talented people.|exAr=إنه لشرف أن أعمل مع أشخاص موهوبين كهؤلاء.|ar=امتياز، شرف|chunk=a special privilege
+transit|ar=نقل، عبور|chunkAr=وسائل النقل العام|exAr=أستخدم وسائل النقل العام لأتجنب القيادة في الزحام.|ex=I take public transit to avoid driving in traffic.
+emerging|exAr=يضخ المستثمرون أموالهم في الأسواق الناشئة هذا العام.
+emphasis|ar=تركيز، تشديد
+insight|ar=فهم عميق، رؤية ثاقبة|chunk=gain insight into|chunkAr=يكتسب فهمًا عميقًا لـ|ex=The book gave me real insight into life in Japan.|exAr=منحني الكتاب فهمًا عميقًا للحياة في اليابان.
+nerve|ex=The accident damaged a nerve in his hand.|exAr=أتلف الحادث عصبًا في يده.
+practically|ar=تقريبًا، عمليًا|ex=It was practically impossible to finish on time.|exAr=كان الانتهاء في الموعد مستحيلًا تقريبًا.
+restricted|ar=مقيَّد، محظور|chunkAr=منطقة محظورة|exAr=لا يمكن للزوار دخول هذه المنطقة المحظورة دون تصريح.
+scenario|exAr=في أسوأ الأحوال، سنؤجل الافتتاح.|chunkAr=أسوأ الأحوال|ex=In the worst-case scenario, we will delay the opening.
+trace|chunk=trace the call|chunkAr=يتتبع المكالمة|ex=The police traced the call to a hotel downtown.|exAr=تتبعت الشرطة المكالمة إلى فندق في وسط المدينة.
+weakness|ex=Asking for help is not a sign of weakness.
+widespread|exAr=سببت الفيضانات أضرارًا واسعة النطاق في الوادي.
+accessible|exAr=يسهل الوصول إلى المتحف بوسائل النقل العام.
+bare|ar=عارٍ، مكشوف|ex=He caught the fish with his bare hands.|exAr=أمسك السمكة بيديه العاريتين.
+chill|ar=يُبرّد|chunk=chill the drinks|chunkAr=يبرّد المشروبات|ex=Chill the drinks for an hour before the guests arrive.|exAr=برّد المشروبات ساعة قبل وصول الضيوف.
+collapse|exAr=انهار السقف تحت وزن الثلج.|ex=The roof collapsed under the weight of the snow.
+compound|ar=مجمّع (مبانٍ)، مركّب
+identification|exAr=يجب أن تبرز وثيقة إثبات هوية عند التفتيش.|ex=You must show a form of identification at security.
+physician|ar=طبيب (رسمية)
+proceed|ar=يواصل، يمضي|chunkAr=يمضي بحذر|exAr=على السائقين أن يمضوا بحذر عبر الشارع المغمور بالماء.
+rival|ar=منافس
+significance|ar=أهمية، دلالة
+suite|ar=جناح (في فندق)|exAr=حجزوا جناحًا فندقيًا في ليلة زفافهم.|ex=They booked a hotel suite for their wedding night.
+vintage|ar=قديم وأنيق|chunkAr=ملابس قديمة الطراز|exAr=تحب هدى جمع الملابس القديمة الطراز من الخمسينيات.
+adoption|exAr=بعد سنوات من الانتظار، قُبل طلبهما للتبني.|chunkAr=يقدم طلب تبنٍّ
+attendance|ar=حضور|exAr=لن يجتاز الطلاب ذوو الحضور الضعيف الدورة.
+contrary|ar=مخالف، معاكس|chunk=contrary to popular belief|chunkAr=خلافًا للاعتقاد الشائع|ex=Contrary to popular belief, bulls cannot see red.|exAr=خلافًا للاعتقاد الشائع، لا ترى الثيران اللون الأحمر.
+loyalty|exAr=تُظهر الكلاب ولاءً كبيرًا لأصحابها.
+partial|exAr=أعاد المتجر جزءًا من المبلغ مقابل السلعة التالفة.|ex=The store gave me a partial refund for the damaged item.
+tactics|exAr=غيّر المدرب التكتيكات في الشوط الثاني.
+acceptance|ar=قبول
+ash|exAr=غطى الرماد البركاني الطرق بعد الثوران.
+determination|ar=عزيمة، تصميم|exAr=أظهرت عزيمة كبيرة حتى أنهت دراستها وهي تعمل.
+embrace|ar=يتبنى بحماس، يعانق|chunk=embrace change|chunkAr=يرحب بالتغيير|ex=Successful companies embrace change.|exAr=ترحب الشركات الناجحة بالتغيير.
+exhibit|ar=يعرض (للجمهور)
+retain|ar=يحتفظ بـ|chunk=retain its customers|chunkAr=يحتفظ بعملائه|ex=The airline lowered its prices to retain its customers.|exAr=خفضت شركة الطيران أسعارها لتحتفظ بعملائها.
+satisfaction|exAr=قبل راتبًا أقل من أجل رضا وظيفي أكبر.
+strictly|ar=بصرامة، تمامًا
+tier|ar=مستوى، فئة
+yield|ar=يُثمر، ينتج
+burst|ar=ينفجر، ينفجر فجأة بـ
+screening|ar=فحص مبكر|chunk=a cancer screening|chunkAr=فحص مبكر للسرطان|ex=The clinic offers a free cancer screening for women.|exAr=تقدم العيادة فحصًا مبكرًا مجانيًا للسرطان للنساء.
+strain|ar=إجهاد، ضغط|exAr=قد يسبب التحديق في الشاشة طوال اليوم إجهادًا للعين.|ex=Staring at a screen all day can cause eye strain.
+timeline|exAr=وافقت الإدارة على جدول زمني واقعي للمشروع.
+vertical|ar=عمودي، رأسي
+violation|ar=مخالفة، انتهاك|chunk=a traffic violation|chunkAr=مخالفة مرورية|ex=He paid a fine for a traffic violation.|exAr=دفع غرامة بسبب مخالفة مرورية.
+corrupt|exAr=رفض المواطنون إعادة انتخاب المسؤول الفاسد.
+duration|ar=مدة
+harsh|ar=قاسٍ|chunk=a harsh winter|chunkAr=شتاء قاسٍ|ex=Many animals did not survive the harsh winter.|exAr=لم تنجُ حيوانات كثيرة من الشتاء القاسي.
+immune|chunk=the immune system
+inspection|exAr=يجري مسؤولو السلامة تفتيشًا روتينيًا كل اثنين.
+justify|ex=The high quality justifies the cost.|exAr=تبرر الجودة العالية التكلفة.
+migration|ar=هجرة (الطيور أو الناس)
+organ|ar=عضو (في الجسم)|exAr=الجلد هو أكبر عضو في الجسم.|chunk=organ donation|chunkAr=التبرع بالأعضاء|ex=The skin is the largest organ in the body.
+peer|ar=قرين، ند
+tragedy|exAr=كان تحطم الطائرة مأساة مروعة للبلاد كلها.|ex=The plane crash was a terrible tragedy for the whole country.
+trauma|ar=صدمة (نفسية أو جسدية)
+acquire|ar=يكتسب|ex=Students acquire research skills during this course.|exAr=يكتسب الطلاب مهارات بحثية خلال هذه الدورة.
+alike|ar=متشابه|ex=The two brothers look very much alike.|exAr=يبدو الأخوان متشابهين جدًا.
+boundary|ar=حدّ فاصل
+companion|ex=A good book is the best travel companion.|exAr=الكتاب الجيد خير رفيق سفر.
+consciousness|ar=وعي|exAr=فقد وعيه بعد أن ارتطم رأسه.|ex=He lost consciousness after he hit his head.
+consultant|ar=استشاري، مستشار
+controller|exAr=اشحن جهاز التحكم اللاسلكي قبل بدء اللعبة.|ex=Charge the wireless controller before you start the game.
+demanding|ar=شاق، كثير المطالب
+engaging|ar=جذاب، ممتع|exAr=كانت متحدثة جذابة شدّت انتباه الجميع.|ex=She was an engaging speaker who held everyone's attention.
+financing|ar=تمويل (بقروض عادة)|chunkAr=يؤمّن التمويل|exAr=تجد الشركات الصغيرة صعوبة في تأمين التمويل من البنوك.|ex=Small businesses struggle to secure financing from banks.
+guilt|ex=He felt guilt about missing his daughter's graduation.|exAr=شعر بالذنب لأنه فوّت حفل تخرج ابنته.
+iconic|ar=شهير، أيقوني|exAr=برج إيفل مبنى أيقوني يعرفه الجميع.|ex=The Eiffel Tower is an iconic building that everyone knows.
+keen|ar=شديد (الاهتمام)، متحمس|ex=She has a keen interest in history.|exAr=لديها اهتمام شديد بالتاريخ.
+mandatory|ar=إلزامي
+miracle|ex=It was a miracle that nobody was hurt.|exAr=كانت معجزة ألا يصاب أحد بأذى.|chunk=a small miracle
+observation|ar=مراقبة، ملاحظة|exAr=أبقى الأطباء المريض تحت المراقبة طوال الليل.|chunk=under observation|chunkAr=تحت المراقبة|ex=Doctors kept the patient under observation all night.
+phenomenon|ex=A rainbow is a natural phenomenon.|exAr=قوس قزح ظاهرة طبيعية.
+separation|ar=فصل، انفصال|chunk=separation from his family|chunkAr=انفصاله عن عائلته|ex=The long separation from his family was hard.|exAr=كان الانفصال الطويل عن عائلته صعبًا.
+adjacent|ar=مجاور، ملاصق|exAr=حجزوا غرفة مجاورة لأبنائهم المراهقين.
+appreciation|ar=تقدير، امتنان|chunk=show appreciation|chunkAr=يُظهر التقدير|ex=We sent her flowers to show our appreciation.|exAr=أرسلنا إليها زهورًا لنُظهر لها تقديرنا.
+charm|ar=سحر، جاذبية|chunkAr=مليء بالسحر|exAr=تلك القرية القديمة هادئة ومليئة بالسحر.|ex=That old village is quiet and full of charm.
+unfortunate|chunk=an unfortunate accident|chunkAr=حادث مؤسف|ex=The trip ended early because of an unfortunate accident.|exAr=انتهت الرحلة مبكرًا بسبب حادث مؤسف.
+alternate|ar=يتناوب، يتنقل بين أمرين|chunk=alternate between|chunkAr=يتنقل بين|ex=The weather alternated between rain and sunshine.|exAr=تناوب الطقس بين المطر والشمس.
+bankruptcy|chunkAr=يعلن إفلاسه|exAr=أجبر انخفاض المبيعات الشركة على إعلان إفلاسها.
+closure|exAr=تسببت الثلوج الكثيفة في إغلاق مؤقت لعدة طرق.
+generic|ar=عام، غير تجاري|chunk=a generic drug|chunkAr=دواء مكافئ بلا علامة تجارية|ex=The generic drug is cheaper but works just as well.|exAr=الدواء غير التجاري أرخص، لكنه يعمل بالكفاءة نفسها.
+grip|chunk=a firm grip|chunkAr=قبضة محكمة|ex=Keep a firm grip on the handle.|exAr=أبقِ قبضتك محكمة على المقبض.
+minimal|ar=ضئيل، في أدنى حد|chunkAr=ضرر ضئيل|ex=The fire caused only minimal damage.|exAr=لم يسبب الحريق سوى ضرر ضئيل.
+breakdown|ar=انهيار، عطل|chunk=a nervous breakdown|chunkAr=انهيار عصبي|ex=The stress led to a nervous breakdown.|exAr=أدى التوتر إلى انهيار عصبي.
+citizenship|chunkAr=يتقدم بطلب للجنسية
+preference|chunk=have a preference|chunkAr=يفضّل شيئًا|ex=Tea or coffee? I have no preference.|exAr=شاي أم قهوة؟ لا أفضّل أحدهما على الآخر.
+proportion|exAr=تُنفق نسبة كبيرة من الميزانية على الصحة.
+rage|exAr=استشاط غضبًا عندما رأى الضرر في سيارته.
+voter|chunkAr=يجذب الناخبين
+distinction|ar=فرق، تمييز
+fig|chunk=a fresh fig|chunkAr=تينة طازجة|ex=He picked a fresh fig from the tree.|exAr=قطف تينة طازجة من الشجرة.
+pose|ar=يشكّل (خطرًا)، يتخذ وضعية
+influential|ar=مؤثر|exAr=عمه شخصية مؤثرة في المدينة.|ex=His uncle is an influential figure in the city.
+technically|ar=نظريًا، من الناحية التقنية|exAr=من الناحية العلمية، الطماطم فاكهة.|chunk=technically speaking|chunkAr=من الناحية العلمية|ex=Technically speaking, a tomato is a fruit.
+basin|chunk=a basin of water|chunkAr=حوض ماء|ex=She washed her face in a basin of warm water.|exAr=غسلت وجهها في حوض من الماء الدافئ.
+beneficial|ar=مفيد
+lawsuit|exAr=قرر الجيران رفع دعوى قضائية ضد المصنع.|ex=The neighbors decided to file a lawsuit against the factory.
+leak|ar=يتسرب، يسرّب|chunk=leak water|chunkAr=يسرّب الماء
+passionate|ex=Hassan is passionate about teaching.|exAr=حسن شغوف بالتدريس.
+riot|exAr=أغلقت الشرطة الطريق بعد اندلاع أعمال شغب.|ex=Police closed the road after a riot broke out.|chunk=a riot breaks out|chunkAr=تندلع أعمال شغب|ar=شغب، أعمال شغب
+setup|exAr=يحتاج تسجيل الصوت الواضح إلى إعداد بسيط فقط.|ar=إعداد، تجهيز
+skull|exAr=سقط عن السطح فانكسرت جمجمته.|chunk=fracture his skull|chunkAr=يكسر جمجمته|ex=He fell off the roof and fractured his skull.
+smash|ar=يهشّم، يحطم|chunk=smash the window|chunkAr=يهشّم النافذة|ex=The thief smashed the window and took the bag.|exAr=هشّم اللص النافذة وأخذ الحقيبة.
+tender|ar=طري، حنون
+thoroughly|ar=جيدًا، بشكل شامل
+contractor|chunkAr=يتعاقد مع مقاول
+dump|ar=يلقي، يرمي (بإهمال)
+grief|ex=It took her years to recover from her grief.|exAr=احتاجت إلى سنوات لتتعافى من حزنها.|chunk=recover from grief|chunkAr=يتعافى من حزنه
+hub|ar=مركز، محور
+inevitable|ex=After so many mistakes, defeat was inevitable.|exAr=بعد كل هذه الأخطاء، كانت الهزيمة حتمية.|chunk=an inevitable defeat|chunkAr=هزيمة حتمية
+layout|ar=تصميم، توزيع المساحات|chunk=the layout of the house|chunkAr=تصميم البيت|ex=The layout of the house is very simple.|exAr=توزيع الغرف في البيت بسيط جدًا.
+lodge|ar=يقدّم (شكوى رسمية)، ينزل في مكان|ex=The residents lodged a formal complaint about the noise.|exAr=قدم السكان شكوى رسمية بشأن الضوضاء.
+adjust|ar=يضبط، يعدّل|exAr=أدر ذلك المقبض لتضبط مستوى الصوت.|ex=Turn that knob to adjust the volume.
+obsessed|chunk=obsessed with football|chunkAr=مهووس بكرة القدم|ex=My little brother is obsessed with football.|exAr=أخي الصغير مهووس بكرة القدم.
+permanently|exAr=أُغلق ذلك المتجر القديم بشكل دائم في ديسمبر الماضي.
+subtle|ar=دقيق، خفي|chunkAr=فرق دقيق|exAr=يوجد فرق دقيق بين هاتين الدرجتين من الأزرق.
+toll|chunkAr=يدفع رسوم العبور|exAr=يجب على السائقين دفع رسوم قبل عبور الجسر.
+altogether|ar=تمامًا، كليًا|ex=He stopped smoking altogether last year.|exAr=توقف عن التدخين تمامًا العام الماضي.|chunkAr=يتوقف تمامًا
+assess|ar=يقيّم
+capability|ar=قدرة، إمكانية
+consequence|ar=عاقبة، نتيجة
+drain|ar=يصرّف (السائل)
+ethical|ar=أخلاقي (مهنيًا)
+hostile|ex=The speaker faced a hostile crowd.|exAr=واجه المتحدث حشدًا عدائيًا.
+nationwide|exAr=بدأت الشرطة بحثًا على مستوى البلاد عن الصبي المفقود.
+obligation|ar=التزام، واجب|exAr=على أصحاب العمل التزام قانوني بضمان سلامة موظفيهم.|ex=Employers have a legal obligation to keep their staff safe.
+optical|exAr=تلك البحيرة في الصحراء مجرد خداع بصري.|ex=That lake in the desert is just an optical illusion.
+outlook|ar=نظرة (للأمور)، توقعات
+span|ar=مدة، مدى
+submission|exAr=الموعد النهائي لتقديم الطلبات غدًا.|ex=The deadline for submission is tomorrow.
+tremendous|ar=هائل|exAr=بذل الفريق جهدًا هائلًا لإنهاء البناء.|ex=The team made a tremendous effort to finish the building.
+assure|ex=The pilot assured the passengers that they were safe.|exAr=طمأن الطيار الركاب أنهم في أمان.
+blessing|exAr=تبين أن تفويت ذلك القطار كان نعمة في ثوب نقمة.|ex=Missing that train turned out to be a blessing in disguise.
+compact|ar=صغير الحجم، مدمج|chunkAr=سيارة صغيرة|exAr=ركن سيارة صغيرة في وسط المدينة أسهل بكثير.|ex=It is much easier to park a compact car downtown.
+demonstration|ar=عرض توضيحي، مظاهرة
+elder|exAr=تستشير أختها الكبرى دائمًا قبل القرارات الكبيرة.
+fiber|ar=ألياف
+indication|ar=مؤشر، دلالة|exAr=ابتسامته مؤشر واضح على أنه موافق.|ex=His smile was a clear indication that he agreed.
+intensive|chunk=an intensive course|chunkAr=دورة مكثفة|ex=She took an intensive course in Spanish before moving to Madrid.|exAr=أخذت دورة مكثفة في الإسبانية قبل انتقالها إلى مدريد.
+interactive|exAr=يحب الأطفال شاشات العرض التفاعلية في المتحف.|ex=Children love the interactive displays in the museum.
+observe|ar=يلاحظ، يراقب|exAr=يراقب العلماء سلوك الحيوانات في البرية.|ex=Scientists observe the behavior of animals in the wild.
+pulse|chunkAr=يقيس نبضك
+tolerance|ar=تسامح، تحمّل
+alter|ar=يغيّر، يعدّل

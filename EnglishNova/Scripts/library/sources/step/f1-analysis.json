@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Which sentence is written correctly?",
+    "choices": [
+     "My sister, who lives in Dubai, is a doctor.",
+     "My sister, who live in Dubai, is a doctor.",
+     "My sister, which lives in Dubai, is a doctor.",
+     "My sister who she lives in Dubai is a doctor."
+    ],
+    "answer": "My sister, who lives in Dubai, is a doctor.",
+    "why": "نستعمل who للإنسان، والفعل مفرد، ولا نكرر الضمير she."
+   },
+   {
+    "q": "Which sentence contains a mistake?",
+    "choices": [
+     "He don't like cold coffee.",
+     "She doesn't eat meat.",
+     "They don't live here now.",
+     "Do you know the answer?"
+    ],
+    "answer": "He don't like cold coffee.",
+    "why": "مع he نستعمل doesn't."
+   },
+   {
+    "q": "Choose the best connector: \"The room was small; ____, it was very comfortable.\"",
+    "choices": [
+     "however",
+     "therefore",
+     "because",
+     "for example"
+    ],
+    "answer": "however",
+    "why": "بين الفكرتين تضاد، فالمناسب however."
+   },
+   {
+    "q": "Which sentence is the clearest?",
+    "choices": [
+     "I saw a man with a dog while I was driving home.",
+     "Driving home, a man with a dog was seen.",
+     "While driving home, a dog saw me with a man.",
+     "A man I saw driving home a dog."
+    ],
+    "answer": "I saw a man with a dog while I was driving home.",
+    "why": "يوضح الاختيار الصحيح من كان يقود ومن كان معه الكلب."
+   },
+   {
+    "q": "Which sentence needs a question mark at the end?",
+    "choices": [
+     "Could you tell me the time",
+     "I wonder what time it is",
+     "Tell me what time it is",
+     "She asked me the time"
+    ],
+    "answer": "Could you tell me the time",
+    "why": "وحدها سؤال مباشر، والبقية جمل خبرية أو أمر."
+   },
+   {
+    "q": "Which is the best order? 1. Then she checked the address. 2. Huda wrote the letter. 3. Finally, she posted it.",
+    "choices": [
+     "2, 1, 3",
+     "1, 2, 3",
+     "3, 1, 2",
+     "2, 3, 1"
+    ],
+    "answer": "2, 1, 3",
+    "why": "الكتابة أولًا ثم التحقق ثم الإرسال، وتدل عليه then وfinally."
+   },
+   {
+    "q": "In which sentence should the word “may” begin with a capital letter?",
+    "choices": [
+     "Her birthday is in may.",
+     "You may sit down now.",
+     "It may rain this evening.",
+     "The train may arrive late."
+    ],
+    "answer": "Her birthday is in may.",
+    "why": "اسم الشهر May يبدأ بحرف كبير، أما الفعل may فلا."
+   },
+   {
+    "q": "Which sentence does NOT belong in a paragraph about saving water?",
+    "choices": [
+     "My uncle bought a new car last week.",
+     "Turn off the tap while you brush your teeth.",
+     "A short shower uses less than a bath.",
+     "Fix a leaking pipe as soon as possible."
+    ],
+    "answer": "My uncle bought a new car last week.",
+    "why": "شراء السيارة لا علاقة له بتوفير الماء."
+   },
+   {
+    "q": "Which sentence joins these ideas best? \"It was raining. We went for a walk.\"",
+    "choices": [
+     "Although it was raining, we went for a walk.",
+     "Because it was raining heavily, we went for a walk.",
+     "It was raining, so we went for a walk.",
+     "It was raining unless we went for a walk."
+    ],
+    "answer": "Although it was raining, we went for a walk.",
+    "why": "المشي رغم المطر تضاد تعبّر عنه although."
+   },
+   {
+    "q": "Which sentence is best for a formal letter?",
+    "choices": [
+     "I would be grateful for a reply by Friday.",
+     "Write back quick, okay?",
+     "I wanna hear from you soon.",
+     "Hey, don't forget to answer me!"
+    ],
+    "answer": "I would be grateful for a reply by Friday.",
+    "why": "الصيغة المهذبة الكاملة تناسب الرسالة الرسمية."
+   }
+  ]
+ },
+ "log": []
+}

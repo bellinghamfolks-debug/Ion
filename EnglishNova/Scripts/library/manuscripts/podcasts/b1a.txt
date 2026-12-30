@@ -1,0 +1,327 @@
+@B1-10|What's Your Weakness?|ما نقطة ضعفك؟
+=Tessa:usf, Bruno:usm
+Tessa: Sit up straight. I'm the manager, and this teapot is my secretary. | اجلس مستقيمًا. أنا المديرة، وإبريق الشاي هذا سكرتيرتي.
+Bruno: Good morning, madam. Good morning, teapot. | صباح الخير يا سيدتي. صباح الخير يا إبريق.
+Tessa: Tell me, Bruno, what would you say is your greatest weakness? | أخبرني يا برونو، ما أكبر نقطة ضعف لديك؟
+Bruno: I work too hard, and I care too much. | أعمل بجد زائد وأهتم أكثر من اللازم.
+Tessa: Stop. Every manager in the world has heard that one, and none of them believed it. | توقف. سمع كل مدير في العالم هذه الجملة ولم يصدقها أحد.
+Bruno: But I can't tell them the truth! | لكن لا أستطيع أن أقول لهم الحقيقة!
+Tessa: What is the truth? | ما الحقيقة؟
+Bruno: I hate asking for help. Last year I lost two days because I didn't want to look stupid. | أكره طلب المساعدة. خسرت يومين العام الماضي لأني لم أرد أن أبدو غبيًا.
+Tessa: That's a real answer! What did you do about it? | هذه إجابة حقيقية! وماذا فعلت حيال ذلك؟
+Bruno: Now I give myself twenty minutes. If I'm still stuck, I have to ask somebody. | الآن أمنح نفسي عشرين دقيقة. إن بقيت عالقًا فعليّ أن أسأل أحدًا.
+Tessa: Say exactly that. It's a weakness, a story and a solution. | قل هذا بالضبط. إنها نقطة ضعف وقصة وحل.
+Bruno: Won't it make me look bad? | ألن يسيء ذلك إلى صورتي؟
+Tessa: It makes you look like someone who learns. | يجعلك تبدو شخصًا يتعلم.
+Bruno: And if she asks why I left my last job? | وإن سألتني لماذا تركت عملي السابق؟
+Tessa: Why did you? | لماذا تركته؟
+Bruno: Because my boss used to answer his phone in the bathroom, during meetings with me. | لأن مديري كان يرد على هاتفه من الحمام أثناء اجتماعاته معي.
+Tessa: Perhaps we'll say that you were looking for better communication. | لعلنا نقول إنك كنت تبحث عن تواصل أفضل.
+?Why does Tessa reject his first answer?|It sounds false.|It is too long.|It is about money.|قالت إن كل مدير سمعها ولم يصدقها أحد.
+?How does Bruno deal with his weakness now?|He sets a time limit before asking.|He avoids difficult tasks.|He works longer hours than the others.|يمنح نفسه عشرين دقيقة ثم يسأل.
+?Which three parts make a good answer, according to Tessa?|a weakness, a story and a solution|a joke, a question and a smile|a name, a date and a place|قالت It's a weakness, a story and a solution.
++weakness|نقطة ضعف
++believed|صدّق
++stuck|عالق
++solution|حل
++communication|تواصل
+@B1-11|Two Weeks Late|تأخير أسبوعين
+=Priya:ukf, Dean:usm
+Priya: Shall we call them now, or shall we wait until Friday? | هل نتصل بهم الآن أم ننتظر حتى الجمعة؟
+Dean: If we wait, we'll be two weeks late and dishonest. | إن انتظرنا فسنكون متأخرين أسبوعين وغير صادقين.
+Priya: You're right. What do we say first? | أنت محق. ماذا نقول أولًا؟
+Dean: The bad news. People hear nothing else until they've heard it. | الخبر السيئ. لا يسمع الناس شيئًا آخر حتى يسمعوه.
+Priya: "We're calling because the kitchen won't be ready on the tenth." | «نتصل بكم لأن المطبخ لن يكون جاهزًا في العاشر».
+Dean: Good. Then the new date, before they have to ask for it. | جيد. ثم الموعد الجديد قبل أن يضطروا إلى السؤال عنه.
+Priya: "It'll be ready on the twenty-fourth." And should I explain about the wood? | «سيكون جاهزًا في الرابع والعشرين». وهل أشرح مسألة الخشب؟
+Dean: One sentence. If you give five reasons, they sound like excuses. | جملة واحدة. إن ذكرتِ خمسة أسباب بدت أعذارًا.
+Priya: "The wood arrived damaged, and we refused to use it." | «وصل الخشب تالفًا فرفضنا استعماله».
+Dean: I like "refused". It shows that we're on their side. | تعجبني كلمة «رفضنا». تظهر أننا في صفهم.
+Priya: They have forty guests on the fifteenth, Dean. It's her parents' anniversary. | لديهم أربعون ضيفًا في الخامس عشر يا دين. إنها ذكرى زواج والديها.
+Dean: Then "sorry" isn't enough. What can we actually do for them? | إذن لا يكفي أن نقول «آسفون». ماذا نستطيع أن نفعل لهم فعلًا؟
+Priya: We could lend them the stove from our showroom. | يمكننا أن نعيرهم موقد صالة العرض.
+Dean: And I could put in the sink by the fourteenth, if I work on Sunday. | ويمكنني تركيب المغسلة قبل الرابع عشر إن عملت يوم الأحد.
+Priya: I'll dial. Who's going to talk? | سأتصل. من سيتكلم؟
+Dean: You are. When I'm nervous, I make jokes about wood. | أنتِ. حين أتوتر ألقي نكاتًا عن الخشب.
+?What should they say first?|that the work will be late|that the wood is expensive|that they are very busy|قال دين إن الناس لا يسمعون شيئًا قبل الخبر السيئ.
+?Why give only one reason?|Too many reasons sound like excuses.|The clients are in a hurry.|They do not know the others at the party.|قال إن خمسة أسباب تبدو أعذارًا.
+?How will they help the clients?|by lending a stove and fitting a sink|by paying for a restaurant|by changing the date of the party|سيعيرونهم موقدًا ويركب دين المغسلة قبل الحفل.
++excuses|أعذار
++damaged|تالف
++refused|رفض
++anniversary|ذكرى سنوية
++lend|يعير
+@B1-12|Your Account Is in Danger|حسابك في خطر
+=Caller:usm, Mrs. Petrov:usf
+Caller: Mrs. Petrov? I'm calling from the security department of your bank. | السيدة بيتروف؟ أتصل بك من قسم الأمن في مصرفك.
+Mrs. Petrov: Oh, good morning. Is there a problem? | آه، صباح الخير. هل هناك مشكلة؟
+Caller: Somebody is taking money out of your account at this very moment. | أحدهم يسحب المال من حسابك في هذه اللحظة بالذات.
+Mrs. Petrov: How terrible! Which account? | يا للفظاعة! أي حساب؟
+Caller: Your main account. We have to act within ten minutes. | حسابك الرئيسي. علينا أن نتصرف خلال عشر دقائق.
+Mrs. Petrov: Ten minutes? My bank usually needs ten days. | عشر دقائق؟ مصرفي يحتاج عادة إلى عشرة أيام.
+Caller: I've just sent you a code. Please read it to me. | أرسلت إليك رمزًا للتو. اقرئيه لي من فضلك.
+Mrs. Petrov: It says here, "Never share this code with anyone." | مكتوب هنا: «لا تشارك هذا الرمز مع أي شخص».
+Caller: That means anyone except the bank. | يعني أي شخص ما عدا المصرف.
+Mrs. Petrov: I see. And what's my first name, please? | فهمت. وما اسمي الأول من فضلك؟
+Caller: For security reasons, I can't tell you that. | لأسباب أمنية لا أستطيع إخبارك بذلك.
+Mrs. Petrov: How funny. For security reasons, I can't tell you the code. | يا للطرافة. لأسباب أمنية لا أستطيع إخبارك بالرمز.
+Caller: Madam, you're going to lose everything! | سيدتي، ستخسرين كل شيء!
+Mrs. Petrov: Then I'll hang up and call the number on the back of my card. | إذن سأغلق الخط وأتصل بالرقم المكتوب على ظهر بطاقتي.
+Caller: Don't do that! The line is... under repair. | لا تفعلي ذلك! الخط... تحت الصيانة.
+Mrs. Petrov: Young man, I taught teenagers for thirty-five years. You'll have to do better than that. | يا فتى، درّست المراهقين خمسًا وثلاثين سنة. عليك أن تأتي بما هو أفضل من ذلك.
+?Which detail should make a listener suspicious?|He demands a quick decision.|He speaks politely.|He calls early in the morning.|الضغط بالوقت من علامات الاحتيال.
+?What does the message with the code say?|not to share it|to call him back|to change the card|كُتب فيه ألا يُشارك مع أي شخص.
+?What does Mrs. Petrov plan to do?|call the bank's real number|give him half of the code|wait ten days|ستغلق الخط وتتصل بالرقم المكتوب على بطاقتها.
++security|أمن
++account|حساب
++code|رمز
++hang up|أغلق الخط
++under repair|تحت الصيانة
+@B1-13|Three Desserts|ثلاث حلويات
+=Molly:ukf, Kofi:ukm, Dave:usm
+Molly: That was delicious. How shall we do this? | كان ذلك لذيذًا. كيف نقسم الحساب؟
+Dave: Easy. A hundred and twenty divided by three. Forty each. | سهل. مئة وعشرون على ثلاثة. أربعون لكل واحد.
+Kofi: Hmm. I only had a salad. | همم. أنا لم آكل سوى سلطة.
+Dave: It was a big salad. | كانت سلطة كبيرة.
+Molly: Dave, who had the steak? | ديف، من أكل شريحة اللحم؟
+Dave: I did. It was very good. | أنا. كانت طيبة جدًا.
+Molly: And who had three desserts? | ومن أكل ثلاث حلويات؟
+Dave: I was tasting them for everybody! | كنت أتذوقها نيابة عن الجميع!
+Kofi: I don't mind splitting things, but I'm a little short this month. | لا أمانع أن نتقاسم، لكن وضعي المالي ضيق قليلًا هذا الشهر.
+Dave: Oh. You should have said so. | آه. كان عليك أن تقول ذلك.
+Kofi: I was hoping that you'd notice. | كنت آمل أن تلاحظ.
+Dave: I never notice anything when there's cake. Let me look at the bill again. | لا ألاحظ شيئًا حين تكون هناك كعكة. دعوني أنظر إلى الفاتورة مرة أخرى.
+Molly: Your part is seventy-one. | حصتك واحد وسبعون.
+Dave: Seventy-one? What did I drink? | واحد وسبعون؟ ماذا شربت؟
+Molly: Everything that was orange. | كل ما كان برتقالي اللون.
+Dave: Fair enough. I'll get seventy-five, and next time, Kofi, please just kick me under the table. | معكم حق. سأدفع خمسة وسبعين، وفي المرة القادمة يا كوفي اركلني تحت الطاولة ببساطة.
+Kofi: I did. Twice. | فعلت. مرتين.
+Molly: That was me, actually. | تلك كنت أنا في الواقع.
+?Why is equal sharing unfair here?|Dave ate far more.|The food was cold.|Molly paid last time.|أكل ديف شريحة لحم وثلاث حلويات وأكل كوفي سلطة.
+?What does "I'm a little short" mean here?|I don't have much money.|I'm not very tall.|I don't have much time.|يقصد أن ماله قليل هذا الشهر.
+?How does Dave react in the end?|He pays more than his part.|He leaves the restaurant.|He asks for a cheaper bill.|حصته واحد وسبعون ودفع خمسة وسبعين.
++divided by|مقسوم على
++desserts|حلويات
++notice|يلاحظ
++bill|فاتورة
++fair enough|معك حق
+@B1-14|Reply All|الرد على الجميع
+=Carmen:usf
+Carmen: I'd been working for the company for six months when I wrote the worst email of my life. | كنت أعمل في الشركة منذ ستة أشهر حين كتبت أسوأ بريد في حياتي.
+Carmen: My manager, Victor, had changed the meeting again, for the fourth time in a week. | كان مديري فيكتور قد غير موعد الاجتماع مجددًا للمرة الرابعة في أسبوع.
+Carmen: I wrote to my friend Lucy: "Victor couldn't organize a sandwich." | كتبت إلى صديقتي لوسي: «فيكتور لا يستطيع تنظيم شطيرة».
+Carmen: Then I pressed the button, and somewhere behind me, somebody laughed. | ثم ضغطت الزر، وفي مكان ما خلفي ضحك أحدهم.
+Carmen: Then somebody else did. I looked at the screen. It had gone to all ninety of us. | ثم ضحك آخر. نظرت إلى الشاشة. لقد وصل إلينا جميعًا، التسعين كلهم.
+Carmen: I should have waited. I should have gone for a walk. I should have eaten a sandwich. | كان عليّ أن أنتظر. كان عليّ أن أتمشى. كان عليّ أن آكل شطيرة.
+Carmen: My first idea was to hide in the bathroom until I was old enough to retire. | كانت فكرتي الأولى أن أختبئ في الحمام حتى أبلغ سن التقاعد.
+Carmen: My second idea was better. I went to Victor's office, and I knocked. | كانت فكرتي الثانية أفضل. ذهبت إلى مكتب فيكتور وطرقت الباب.
+Carmen: "I've come to apologize," I said. "It was unkind, and I should have told you to your face." | قلت: «جئت لأعتذر. كان ذلك غير لطيف، وكان عليّ أن أقولها في وجهك».
+Carmen: He was quiet for a long time. Then he asked, "Told me what?" | ظل صامتًا وقتًا طويلًا. ثم سأل: «تقولين ماذا؟».
+Carmen: "That when you move a meeting, eleven people have to move their whole day." | «إنك حين تنقل اجتماعًا يضطر أحد عشر شخصًا إلى تغيير يومهم كله».
+Carmen: He hadn't known. Nobody had ever told him. | لم يكن يعرف. لم يخبره أحد قط.
+Carmen: The next Monday, a new rule appeared: no changes after nine o'clock. | يوم الاثنين التالي ظهرت قاعدة جديدة: لا تغيير بعد التاسعة.
+Carmen: And at lunchtime, there was a plate on every desk. | وعند الغداء كان هناك طبق على كل مكتب.
+Carmen: Ninety sandwiches, perfectly organized, each with a name on it. | تسعون شطيرة منظمة تمامًا وعلى كل منها اسم.
+Carmen: Mine said, "Please reply only to me." | كُتب على شطيرتي: «الرجاء الرد عليّ وحدي».
+?What mistake did Carmen make?|She sent a private joke to everyone.|She forgot about an important meeting.|She lost Victor's sandwich.|وصل بريدها إلى التسعين بدل صديقتها لوسي.
+?What did she tell Victor face to face?|how his changes affected others|that she was leaving the company|that Lucy had written the email|شرحت أن أحد عشر شخصًا يغيرون يومهم.
+?What do the sandwiches show about Victor?|He accepted the lesson with humor.|He was still very angry.|He had never read the email.|نظم تسعين شطيرة ومزح مع كارمن على بطاقتها.
++organize|ينظم
++retire|يتقاعد
++apologize|يعتذر
++unkind|غير لطيف
++appeared|ظهر
+@B1-15|The Night Road|طريق الليل
+=Julia:ukf, Father:ukm
+Julia: Dad, can we talk about last night? | أبي، هل نتحدث عن الليلة الماضية؟
+Father: I got home, didn't I? | لقد وصلت إلى البيت، أليس كذلك؟
+Julia: You did. With a piece of somebody's fence on the front of the car. | نعم. ومعك قطعة من سياج أحدهم على مقدمة السيارة.
+Father: It was a very dark fence. | كان سياجًا مظلمًا جدًا.
+Julia: I'm not saying that you're a bad driver. You taught me. | لا أقول إنك سائق سيئ. أنت من علمني.
+Father: But you're saying something. | لكنك تقولين شيئًا.
+Julia: I'm saying that you don't see as well at night as you used to. Nobody does at seventy-six. | أقول إنك لا ترى ليلًا كما كنت. لا أحد يرى كذلك في السادسة والسبعين.
+Father: If I stop driving, I'll sit here and look at the wall. | إن توقفت عن القيادة فسأجلس هنا وأنظر إلى الجدار.
+Julia: I'm not asking you to stop. What if you only drove during the day? | لا أطلب منك التوقف. ماذا لو قدت في النهار فقط؟
+Father: Chess club is on Thursday night. | نادي الشطرنج ليلة الخميس.
+Julia: I know. If somebody picked you up, would you still enjoy it? | أعرف. لو أوصلك أحد، هل ستظل تستمتع به؟
+Father: It depends who it was. Not your cousin. He drives like a washing machine. | يعتمد على من يكون. ليس ابن عمك. إنه يقود كغسالة.
+Julia: Mr. Hughes lives on the next street. He told me that he'd love some company. | السيد هيوز يسكن في الشارع التالي. قال لي إنه يسعد بالرفقة.
+Father: You've already spoken to him? | هل تحدثتِ إليه بالفعل؟
+Julia: Yes. I should have asked you first, and I'm sorry. I was frightened, Dad. | نعم. كان عليّ أن أسألك أولًا، وأنا آسفة. كنت خائفة يا أبي.
+Father: So was I, to tell you the truth. That fence came out of nowhere. | وأنا كذلك بصراحة. ظهر ذلك السياج من العدم.
+Julia: Thursday, then? | الخميس إذن؟
+Father: Thursday. But I'm keeping the keys. | الخميس. لكني سأحتفظ بالمفاتيح.
+?What happened the night before?|He hit a fence.|He got lost.|He ran out of gas.|عاد وعلى سيارته قطعة من سياج.
+?What does Julia suggest?|driving only in daylight|selling the car|moving to another street|اقترحت أن يقود في النهار فقط.
+?What does the father admit?|He was frightened too.|He dislikes chess.|He is tired of driving.|قال So was I، أي إنه كان خائفًا أيضًا.
++fence|سياج
++used to|كان معتادًا
++picked you up|أوصلك
++it depends|يعتمد
++company|رفقة
+@B1-16|My Hands Are Not a Dictionary|يداي ليستا قاموسًا
+=Host:usm, Ines:usf
+Host: Ines, you've been a sign language interpreter for fourteen years. What do people get wrong? | إينيس، أنتِ مترجمة لغة إشارة منذ أربع عشرة سنة. ما الذي يخطئ فيه الناس؟
+Ines: Where shall I start? They think that there's one sign language for the whole world. | من أين أبدأ؟ يظنون أن هناك لغة إشارة واحدة للعالم كله.
+Host: There isn't? | أليس كذلك؟
+Ines: There are hundreds. A deaf person from London and one from New York would struggle to understand each other. | هناك المئات. سيجد أصم من لندن وآخر من نيويورك صعوبة في التفاهم.
+Host: But they both speak English! | لكن كليهما يتكلم الإنجليزية!
+Ines: They write English. Their sign languages grew up separately, with their own grammar. | يكتبان الإنجليزية. أما لغتا الإشارة عندهما فنشأتا منفصلتين ولكل منهما قواعدها.
+Host: And what do people do wrong when they meet you at work? | وما الخطأ الذي يرتكبه الناس حين يقابلونك في العمل؟
+Ines: They look at me. A doctor once asked me, "Does she have any pain?" | ينظرون إليّ. سألني طبيب مرة: «هل تشعر بأي ألم؟».
+Host: Instead of asking the patient. | بدل أن يسأل المريضة.
+Ines: Right in front of her! So I signed it, and she answered, "Ask me yourself. I'm the one with the leg." | أمامها مباشرة! فترجمت ذلك بالإشارة فأجابت: «اسألني أنا. أنا صاحبة الساق».
+Host: Did you say that out loud? | هل قلتِ ذلك بصوت عالٍ؟
+Ines: Of course. My job is to say everything, including the parts that make people blush. | بالطبع. عملي أن أقول كل شيء، حتى ما يحرج الناس.
+Host: Is it tiring? | هل هو متعب؟
+Ines: After half an hour, my brain is soup. That's why we work in pairs. | بعد نصف ساعة يصير دماغي شوربة. لهذا نعمل اثنين اثنين.
+Host: What should I do if I meet a deaf person and there's no interpreter? | ماذا أفعل إن قابلت شخصًا أصم ولم يكن هناك مترجم؟
+Ines: Face them, use your phone to type, and don't give up after ten seconds. Most people do. | واجهه واكتب على هاتفك ولا تستسلم بعد عشر ثوانٍ. معظم الناس يستسلمون.
+Host: Can you teach me one sign for our listeners? | هل تعلمينني إشارة واحدة لمستمعينا؟
+Ines: On the radio? That's the best question I've ever had. | على الراديو؟ هذا أفضل سؤال طُرح عليّ.
+?What is the first false idea she mentions?|that all deaf people share one language|that signing is easy to learn|that interpreters work alone|يظن الناس أن هناك لغة إشارة واحدة للعالم.
+?What did the doctor do wrong?|He spoke to the interpreter.|He refused to write.|He arrived an hour after the interpreter.|سأل المترجمة بدل المريضة.
+?Why do interpreters work in pairs?|The work is mentally tiring.|They learn from each other.|One of them must drive.|بعد نصف ساعة يصير دماغها شوربة كما قالت.
++interpreter|مترجم
++struggle|يجد صعوبة
++separately|بشكل منفصل
++patient|مريض
++give up|يستسلم
+@B1-17|One Suitcase|حقيبة واحدة
+=Nadine:usf, Paolo:usm
+Nadine: You've really bought the ticket? | هل اشتريت التذكرة حقًا؟
+Paolo: One way to Canada. The first of March. | ذهابًا فقط إلى كندا. الأول من مارس.
+Nadine: I'm happy for you. I'm also furious, but I'm happy. | أنا سعيدة من أجلك. وغاضبة أيضًا، لكنني سعيدة.
+Paolo: You've got questions. I can see them on your face. | لديك أسئلة. أراها على وجهك.
+Nadine: Have you got a job there? | هل لديك عمل هناك؟
+Paolo: Not yet. I've got savings for five months and a cousin with a sofa. | ليس بعد. لدي مدخرات تكفي خمسة أشهر وابن عم لديه أريكة.
+Nadine: What will you do if you don't find anything by August? | ماذا ستفعل إن لم تجد شيئًا قبل أغسطس؟
+Paolo: Then I'll come home with a good winter coat. | سأعود إلى الوطن بمعطف شتوي جيد.
+Nadine: Aren't you scared? | ألست خائفًا؟
+Paolo: Terrified. But I'm more scared of being fifty and still wondering. | مرعوب. لكني أخاف أكثر من أن أبلغ الخمسين وأنا ما زلت أتساءل.
+Nadine: You could visit first, for a month. That would be less risky. | يمكنك أن تزورها أولًا شهرًا. سيكون ذلك أقل مخاطرة.
+Paolo: I thought about it. On a visit, everything's a vacation. I want to know what a wet Tuesday feels like there. | فكرت في ذلك. في الزيارة كل شيء إجازة. أريد أن أعرف كيف يكون يوم ثلاثاء ماطر هناك.
+Nadine: Hmm. That's annoyingly sensible. | همم. هذا منطقي بشكل مزعج.
+Paolo: What would you miss, if you went? | ماذا ستشتاقين إليه لو رحلتِ؟
+Nadine: Somebody who asks me questions like that. | شخص يسألني أسئلة كهذه.
+Paolo: Then call me on Sundays. We'll have breakfast together, with six hours between us. | إذن اتصلي بي أيام الأحد. سنفطر معًا وبيننا ست ساعات.
+Nadine: Your breakfast, my lunch. All right. But you're washing the dishes. | فطورك وغدائي. حسنًا. لكن غسل الأطباق عليك.
+?How has Paolo prepared?|He has saved some money.|He has found a job.|He has rented a house.|لديه مدخرات خمسة أشهر وأريكة عند ابن عمه.
+?Why doesn't he want to visit first?|A visit isn't real life.|Visits are expensive.|His cousin is away this month.|قال إن كل شيء في الزيارة يبدو إجازة.
+?How do they plan to stay close?|by sharing a weekly call|by writing letters|by traveling together|سيفطران معًا عبر الهاتف كل أحد.
++savings|مدخرات
++terrified|مرعوب
++risky|محفوف بالمخاطر
++sensible|منطقي
++miss|يشتاق إلى
+@B1-18|Page Four|الصفحة الرابعة
+=Landlord:usm, Ms. Ortiz:usf
+Landlord: As you know, prices are going up everywhere. From May, the rent will be nine hundred. | كما تعلمين، الأسعار ترتفع في كل مكان. من مايو سيكون الإيجار تسعمئة.
+Ms. Ortiz: That's a hundred and fifty more than I pay now. | هذا أكثر مما أدفعه الآن بمئة وخمسين.
+Landlord: It's the market, I'm afraid. | إنه السوق للأسف.
+Ms. Ortiz: I looked at the market. Similar apartments on this street cost between seven-eighty and eight-twenty. | لقد نظرت إلى السوق. الشقق المشابهة في هذا الشارع بين سبعمئة وثمانين وثمانمئة وعشرين.
+Landlord: Those are smaller. | تلك أصغر.
+Ms. Ortiz: By one square meter. And they've got windows that close. | بمتر مربع واحد. ونوافذها تُغلق.
+Landlord: You never told me about the window. | لم تخبريني بأمر النافذة قط.
+Ms. Ortiz: I wrote to you in October, in December and in February. I've brought copies. | كتبت إليك في أكتوبر وديسمبر وفبراير. وأحضرت نسخًا.
+Landlord: Ah. I see. | آه. فهمت.
+Ms. Ortiz: I like living here, and I've never paid late. I'd like to suggest something. | أحب السكن هنا ولم أتأخر في الدفع قط. وأود أن أقترح شيئًا.
+Landlord: Go ahead. | تفضلي.
+Ms. Ortiz: If you fix the window, I'll pay eight hundred, and I'll sign for two years. | إن أصلحت النافذة فسأدفع ثمانمئة وأوقّع لسنتين.
+Landlord: Two years? Most people leave after one. | سنتين؟ معظم الناس يغادرون بعد سنة.
+Ms. Ortiz: I know. That costs you a month of empty rooms each time. It's on page four. | أعرف. ويكلفك ذلك شهرًا من الشقة الخالية كل مرة. إنه في الصفحة الرابعة.
+Landlord: You've made a page four? | أعددتِ صفحة رابعة؟
+Ms. Ortiz: There's a graph. | فيها رسم بياني.
+Landlord: Eight hundred and ten, and I'll fix the kitchen faucet as well. | ثمانمئة وعشرة، وسأصلح صنبور المطبخ أيضًا.
+Ms. Ortiz: Done. I had the faucet on page five. | اتفقنا. كان الصنبور في الصفحة الخامسة.
+?How did Ms. Ortiz prepare?|She compared prices and kept records.|She asked a lawyer to come.|She found a new apartment.|قارنت أسعار الشارع وأحضرت نسخ رسائلها.
+?What does she offer the landlord?|to stay for two years|to repair the window herself|to pay in cash|عرضت أن توقع لسنتين.
+?What rent do they agree on?|810|900|750|قال Eight hundred and ten فوافقت.
++rent|إيجار
++similar|مشابه
++copies|نسخ
++suggest|يقترح
++sign|يوقّع
+@B1-19|Not Bad|ليس سيئًا
+=Emre:ym
+Emre: When I moved to London, I had studied English for eleven years. | حين انتقلت إلى لندن كنت قد درست الإنجليزية إحدى عشرة سنة.
+Emre: I knew nine thousand words. I'd counted them. | كنت أعرف تسعة آلاف كلمة. لقد عددتها.
+Emre: In my first week at work, I showed my report to my boss, Harriet. | في أسبوعي الأول في العمل عرضت تقريري على مديرتي هارييت.
+Emre: "Not bad," she said. "Not bad at all." | قالت: «ليس سيئًا. ليس سيئًا إطلاقًا».
+Emre: I went home and rewrote the whole thing. It took me until two in the morning. | عدت إلى البيت وأعدت كتابته كله. استغرق ذلك حتى الثانية فجرًا.
+Emre: She looked at the new one and said, "That's quite a brave idea." | نظرت إلى الجديد وقالت: «هذه فكرة جريئة إلى حد ما».
+Emre: I was so proud! I told my mother that my boss had called me brave. | كنت فخورًا جدًا! أخبرت أمي أن مديرتي وصفتني بالشجاعة.
+Emre: On Friday, Harriet said, "You must come for dinner sometime." | يوم الجمعة قالت هارييت: «يجب أن تأتي للعشاء يومًا ما».
+Emre: So on Saturday, at seven o'clock, I went, with flowers. | فذهبت يوم السبت في السابعة ومعي ورود.
+Emre: She opened the door in her pajamas. She was eating toast. | فتحت الباب وهي في ثياب النوم. كانت تأكل خبزًا محمصًا.
+Emre: We looked at each other for quite a long time. | نظر كل منا إلى الآخر وقتًا طويلًا نوعًا ما.
+Emre: Then she began to laugh, and she made me some toast, and she explained. | ثم بدأت تضحك وأعدت لي خبزًا محمصًا وشرحت لي.
+Emre: "Not bad" had meant that it was excellent. "Brave" had meant that it was terrible. | كانت «ليس سيئًا» تعني أنه ممتاز. وكانت «جريئة» تعني أنها سيئة جدًا.
+Emre: And "sometime" had meant "I like you, but please don't come on Saturday". | وكانت «يومًا ما» تعني «أنت تعجبني، لكن أرجوك لا تأتِ يوم السبت».
+Emre: I'd understood every word, and I had missed the whole conversation. | فهمت كل كلمة وفاتني الحديث كله.
+Emre: These days, I listen to the music as well as the words. | هذه الأيام أصغي إلى النبرة كما أصغي إلى الكلمات.
+Emre: Harriet read this story yesterday. She says it's not bad. | قرأت هارييت هذه القصة أمس. تقول إنها ليست سيئة.
+?What did Harriet mean by "Not bad at all"?|It was excellent.|It was unfinished.|It was too long.|شرحت له لاحقًا أن العبارة تعني أنه ممتاز.
+?Why did Emre go to her house?|He took a polite phrase literally.|He wanted to show her a report.|He had received a written invitation.|عبارة You must come sometime مجاملة وليست موعدًا.
+?What does "I listen to the music" mean here?|He pays attention to tone.|He plays songs at work.|He has stopped studying.|يقصد النبرة والمعنى المقصود لا الأغاني.
++rewrote|أعاد الكتابة
++brave|جريء
++toast|خبز محمص
++excellent|ممتاز
++conversation|حديث
+@B1-20|The Fourth Name|الاسم الرابع
+=Lea:yf, Finn:ym
+Lea: The project is due on Monday, and Oscar hasn't written a word. | موعد تسليم المشروع يوم الاثنين، ولم يكتب أوسكار كلمة.
+Finn: Let's take his name off it. | لنحذف اسمه منه.
+Lea: Before we've talked to him? | قبل أن نتحدث معه؟
+Finn: I sent him three messages! | أرسلت إليه ثلاث رسائل!
+Lea: What did they say? | ماذا كان فيها؟
+Finn: "Where is your part?" Then the same thing, in capital letters. | «أين الجزء الخاص بك؟». ثم الشيء نفسه بحروف كبيرة.
+Lea: Would you answer that? | هل كنت سترد على ذلك؟
+Finn: Probably not. What do you suggest? | على الأرجح لا. ماذا تقترحين؟
+Lea: I'd say what we see, not what he is. "We haven't got your part yet, and we're worried about Monday." | سأقول ما نراه، لا ما هو عليه. «لم يصلنا جزؤك بعد، ونحن قلقون بشأن يوم الاثنين».
+Finn: That's nicer than "you're lazy". | هذا ألطف من «أنت كسول».
+Lea: It's also something that he can't argue with. And then we ask a question. | وهو أيضًا شيء لا يستطيع مجادلته. ثم نطرح سؤالًا.
+Finn: Such as? | مثل ماذا؟
+Lea: "Is there something that's making it difficult?" | «هل هناك ما يصعّب الأمر عليك؟».
+Finn: He's answered already! Look, he says that he didn't understand the topic, and he was embarrassed to say so. | لقد رد بالفعل! انظري، يقول إنه لم يفهم الموضوع وكان محرجًا من قول ذلك.
+Lea: For three weeks? Poor Oscar! | ثلاثة أسابيع؟ مسكين أوسكار!
+Finn: He's asking whether he can do the drawings instead. | يسأل هل يمكنه أن ينجز الرسومات بدلًا من ذلك.
+Lea: Can he draw? | هل يجيد الرسم؟
+Finn: He's just sent one. It's you and me, and I'm writing in capital letters. | أرسل واحدة للتو. إنها أنا وأنتِ، وأنا أكتب بحروف كبيرة.
+?What was wrong with Finn's messages?|They sounded like an attack.|They were sent too late.|They had too many spelling mistakes.|كانت حادة وبحروف كبيرة فلم يرد أوسكار.
+?What is Lea's advice?|Describe the problem, not the person.|Tell the teacher at once.|Do all the work yourselves.|قالت I'd say what we see, not what he is.
+?Why had Oscar done nothing?|He hadn't understood the topic.|He had been in the hospital.|He disliked the other students.|لم يفهم الموضوع وكان محرجًا من قول ذلك.
++due on|موعد تسليمه
++lazy|كسول
++argue with|يجادل
++embarrassed|محرج
++instead|بدلًا من ذلك
+@B1-21|The Safe One|الوظيفة الآمنة
+=Mei:usf, Anton:ukm
+Mei: Two offers in one week! Why do you look so miserable? | عرضان في أسبوع واحد! لماذا تبدو بائسًا هكذا؟
+Anton: Because I have to disappoint one of them. | لأن عليّ أن أخيب ظن أحدهما.
+Mei: Tell me about the insurance company. | حدثني عن شركة التأمين.
+Anton: Good salary, a pension, and the same desk until I die. | راتب جيد ومعاش تقاعدي والمكتب نفسه حتى أموت.
+Mei: And the small one? | والشركة الصغيرة؟
+Anton: Six people above a pizzeria. They're building hearing tests for schools. | ستة أشخاص فوق مطعم بيتزا. يصنعون اختبارات سمع للمدارس.
+Mei: Your eyes just changed. | لقد تغيرت عيناك للتو.
+Anton: It pays a third less, and it might not exist next year. | راتبها أقل بالثلث، وقد لا تكون موجودة العام القادم.
+Mei: What's the worst thing that could happen? | ما أسوأ شيء قد يحدث؟
+Anton: They run out of money, and I'm looking for a job again, a year older. | أن ينفد مالهم وأبحث عن عمل من جديد وقد كبرت سنة.
+Mei: And what's the worst thing that could happen at the insurance company? | وما أسوأ شيء قد يحدث في شركة التأمين؟
+Anton: Nothing. Nothing would ever happen. | لا شيء. لن يحدث أي شيء أبدًا.
+Mei: You've gone quiet. | لقد صمتّ.
+Anton: I was imagining twenty years of nothing. | كنت أتخيل عشرين سنة من اللاشيء.
+Mei: How long could you live on what you've saved? | كم يمكنك أن تعيش على مدخراتك؟
+Anton: Eight months, if I stopped buying records. | ثمانية أشهر، إن توقفت عن شراء الأسطوانات.
+Mei: Then the risk has a number. It isn't a monster; it's eight months. | إذن للمخاطرة رقم. إنها ليست وحشًا، بل ثمانية أشهر.
+Anton: You should work for the insurance company. | عليك أنتِ أن تعملي في شركة التأمين.
+?What is the advantage of the large company?|It offers security.|It is near his home.|It does interesting work.|راتب جيد ومعاش تقاعدي.
+?What worries Anton about the small company?|It may run out of money.|It has too many employees.|It makes dangerous products.|قد لا تكون موجودة العام القادم.
+?How does Mei help him to see the risk?|She turns it into a number.|She tells him to ignore it.|She offers him a loan.|قالت إن المخاطرة ثمانية أشهر لا وحش.
++salary|راتب
++pension|معاش تقاعدي
++run out of|ينفد
++imagining|يتخيل
++risk|مخاطرة

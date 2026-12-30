@@ -1,0 +1,773 @@
+{
+ "doc": [
+  {
+   "title": "Twenty Seconds",
+   "titleAr": "عشرون ثانية",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben has been working on tape forty for four months, one centimeter at a time.",
+     "ar": "يعمل بن على الشريط الأربعين منذ أربعة أشهر، سنتيمترًا بعد سنتيمتر."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Most of it is lost. The rain got into the tower. But I've saved a piece.",
+     "ar": "معظمه ضاع. دخل المطر إلى البرج. لكني أنقذت قطعة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "How long is it?",
+     "ar": "كم طولها؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Twenty seconds. My hearing isn't good enough, so you'll have to tell me what's on it.",
+     "ar": "عشرون ثانية. سمعي لا يكفي، لذا عليكم أن تخبروني بما فيها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Nobody breathe.",
+     "ar": "لا يتنفس أحد."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "First there is only noise. Then, far away, a young woman is reading.",
+     "ar": "في البداية ضجيج فقط. ثم من بعيد تقرأ امرأة شابة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "\"...a severe storm from the northwest. All boats must stay in the harbor.\"",
+     "ar": "«...عاصفة شديدة من الشمال الغربي. على كل القوارب البقاء في الميناء»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That's you! You did read it!",
+     "ar": "هذه أنتِ! لقد قرأتِه فعلًا!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed does not speak. Tears are running down her face, and she is smiling.",
+     "ar": "لا تتكلم السيدة ريد. الدموع تنهمر على وجهها وهي تبتسم."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "But there are only ten seconds left, and I can hear someone else.",
+     "ar": "لكن بقيت عشر ثوانٍ فقط، وأسمع شخصًا آخر."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It's Ellen. She's whispering.",
+     "ar": "إنها إلين. إنها تهمس."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Whispering! Of course I can't hear it. What does she say?",
+     "ar": "تهمس! بالطبع لا أسمعها. ماذا تقول؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"The lamp is off. He has locked the main switch, and he won't open the door.\"",
+     "ar": "«المصباح مطفأ. لقد قفل المفتاح الرئيسي ولا يريد أن يفتح الباب»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "He. Mr. Crane.",
+     "ar": "هو. السيد كرين."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "She doesn't say his name. A person could argue about that.",
+     "ar": "لا تذكر اسمه. قد يجادل أحدهم في ذلك."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Why didn't my sister tell anybody? She lived for thirty more years!",
+     "ar": "لماذا لم تخبر أختي أحدًا؟ لقد عاشت ثلاثين سنة أخرى!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "She wrote to me from Canada, Ben. Four letters.",
+     "ar": "كتبت إليّ من كندا يا بن. أربع رسائل."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "And what was in them?",
+     "ar": "وماذا كان فيها؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I don't know. I was so ashamed that I sent them back without opening them.",
+     "ar": "لا أدري. كنت خجلة جدًا حتى إنني أعدتها دون أن أفتحها."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Now it is Ben who cannot speak.",
+     "ar": "والآن بن هو من لا يستطيع الكلام."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's why she made a puzzle. She couldn't tell you, so she hid it where you'd both find it one day.",
+     "ar": "لهذا صنعت لغزًا. لم تستطع أن تخبرك، فأخفته حيث ستجدانه معًا يومًا ما."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What shall we do with these twenty seconds?",
+     "ar": "ماذا نفعل بهذه الثواني العشرين؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Before we play them to the town, I want to play them to him.",
+     "ar": "قبل أن نسمعها للبلدة أريد أن أسمعها له."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How much of the tape could be saved?",
+     "choices": [
+      "twenty seconds",
+      "one centimeter",
+      "four months"
+     ],
+     "answer": "twenty seconds",
+     "why": "أنقذ بن عشرين ثانية فقط."
+    },
+    {
+     "q": "What does the tape prove?",
+     "choices": [
+      "Nora read the warning.",
+      "The boat never left.",
+      "Ellen had left the station."
+     ],
+     "answer": "Nora read the warning.",
+     "why": "يُسمع صوت نورا تقرأ التحذير من العاصفة."
+    },
+    {
+     "q": "Why did Nora never learn the truth from Ellen's letters?",
+     "choices": [
+      "She returned them unopened.",
+      "They were lost in the post.",
+      "Ben kept them for himself."
+     ],
+     "answer": "She returned them unopened.",
+     "why": "كانت خجلة فأعادتها دون أن تفتحها."
+    }
+   ],
+   "words": [
+    {
+     "en": "severe",
+     "ar": "شديد"
+    },
+    {
+     "en": "whispering",
+     "ar": "يهمس"
+    },
+    {
+     "en": "main switch",
+     "ar": "المفتاح الرئيسي"
+    },
+    {
+     "en": "argue",
+     "ar": "يجادل"
+    },
+    {
+     "en": "ashamed",
+     "ar": "خجل"
+    }
+   ]
+  },
+  {
+   "title": "A Visit to the Hotel",
+   "titleAr": "زيارة إلى الفندق",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The Crane Hotel closed long ago, but its owner still lives on the top floor.",
+     "ar": "أُغلق فندق كرين منذ زمن، لكن صاحبه ما زال يعيش في الطابق الأعلى."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "I knew you would come one day. I was hoping I'd be dead first.",
+     "ar": "كنت أعلم أنك ستأتين يومًا. وكنت آمل أن أموت قبل ذلك."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I haven't come to shout, Mr. Crane. I've brought something for you to hear.",
+     "ar": "لم آتِ لأصرخ يا سيد كرين. أحضرت شيئًا لتسمعه."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Lina puts the small player on the table and presses the button.",
+     "ar": "تضع لينا جهاز التشغيل الصغير على الطاولة وتضغط الزر."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Twenty seconds can be a very long time.",
+     "ar": "يمكن لعشرين ثانية أن تكون وقتًا طويلًا جدًا."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "Ellen. She stood outside my office and beat on the door with both hands.",
+     "ar": "إلين. وقفت خارج مكتبي وراحت تضرب الباب بكلتا يديها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Why did you turn off the microphone?",
+     "ar": "لماذا أطفأت الميكروفون؟"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "I had borrowed everything I had for that party. If the boats stayed in, there would be no dinner.",
+     "ar": "كنت قد اقترضت كل ما أملك من أجل ذلك الحفل. لو بقيت القوارب في الميناء لما كان هناك عشاء."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Three men, Mr. Crane. For a dinner.",
+     "ar": "ثلاثة رجال يا سيد كرين. من أجل عشاء."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "I told myself that the storm would turn north. They often do.",
+     "ar": "قلت لنفسي إن العاصفة ستتجه شمالًا. كثيرًا ما يحدث ذلك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And the next day? You could have told the truth then.",
+     "ar": "وفي اليوم التالي؟ كان يمكنك أن تقول الحقيقة عندها."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "The next day somebody asked, \"Did Nora forget?\" All I had to do was say nothing.",
+     "ar": "في اليوم التالي سأل أحدهم: «هل نسيت نورا؟». لم يكن عليّ إلا أن أصمت."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "So you didn't even tell a lie. You simply let it grow.",
+     "ar": "إذن لم تكذب حتى. تركت الكذبة تكبر فحسب."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "It grew very well. A lie that everybody likes needs no water.",
+     "ar": "كبرت جيدًا. الكذبة التي تعجب الجميع لا تحتاج إلى ماء."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Were you in the fish market that evening, when we found the tapes?",
+     "ar": "هل كنت في سوق السمك ذلك المساء عندما وجدنا الأشرطة؟"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "I go there sometimes. I stand under the old lamp and listen.",
+     "ar": "أذهب إلى هناك أحيانًا. أقف تحت المصباح القديم وأستمع."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "To what?",
+     "ar": "إلى ماذا؟"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "To nothing. That's my punishment, I suppose. What are you going to do with the tape?",
+     "ar": "إلى لا شيء. هذا عقابي على ما أظن. ماذا ستفعلون بالشريط؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "On Thursday at seven, I'm going to play it. You can listen at home, or you can come and speak.",
+     "ar": "يوم الخميس في السابعة سأشغّله. يمكنك أن تستمع في بيتك، أو أن تأتي وتتكلم."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "You would give me the microphone? After what I did with yours?",
+     "ar": "أتعطينني الميكروفون؟ بعد ما فعلته بميكروفونك؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That's the difference between us, Mr. Crane.",
+     "ar": "هذا هو الفرق بيننا يا سيد كرين."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why did Mr. Crane stop the warning?",
+     "choices": [
+      "He needed the boats to bring fish.",
+      "He thought Nora had made an error.",
+      "He had received a false report."
+     ],
+     "answer": "He needed the boats to bring fish.",
+     "why": "لو بقيت القوارب في الميناء لما كان لديه سمك للحفل."
+    },
+    {
+     "q": "How did the lie begin?",
+     "choices": [
+      "He stayed silent when someone guessed wrongly.",
+      "He wrote it in the newspaper.",
+      "He told it to Jack Moran first."
+     ],
+     "answer": "He stayed silent when someone guessed wrongly.",
+     "why": "سأل أحدهم هل نسيت نورا فاكتفى بالصمت."
+    },
+    {
+     "q": "What does Mrs. Reed offer him?",
+     "choices": [
+      "a chance to speak on air",
+      "money to repair the hotel",
+      "the only copy of the tape"
+     ],
+     "answer": "a chance to speak on air",
+     "why": "دعته إلى الحضور والكلام على الهواء."
+    }
+   ],
+   "words": [
+    {
+     "en": "borrowed",
+     "ar": "اقترض"
+    },
+    {
+     "en": "truth",
+     "ar": "حقيقة"
+    },
+    {
+     "en": "lie",
+     "ar": "كذبة"
+    },
+    {
+     "en": "punishment",
+     "ar": "عقاب"
+    },
+    {
+     "en": "microphone",
+     "ar": "ميكروفون"
+    }
+   ]
+  },
+  {
+   "title": "The Second Storm",
+   "titleAr": "العاصفة الثانية",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On Thursday, the sky turns green at four, and by six the whole town is dark.",
+     "ar": "يوم الخميس تخضرّ السماء في الرابعة، وفي السادسة تكون البلدة كلها بلا كهرباء."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "The electricity has gone, and so have the telephones.",
+     "ar": "انقطعت الكهرباء وانقطعت الهواتف أيضًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Jack Moran's grandson is out there with two other boats. They don't know what's coming.",
+     "ar": "حفيد جاك موران في البحر مع قاربين آخرين. إنهم لا يعلمون ما هو قادم."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Boats have radios with batteries. If we could broadcast, they would hear us.",
+     "ar": "في القوارب أجهزة راديو تعمل بالبطاريات. لو استطعنا البث لسمعونا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "With what power? We can't even boil an egg!",
+     "ar": "بأي كهرباء؟ لا نستطيع حتى أن نسلق بيضة!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "There is a knock at the door. An old man stands in the rain beside a heavy machine on wheels.",
+     "ar": "يُطرق الباب. رجل عجوز يقف تحت المطر بجانب آلة ثقيلة على عجلات."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "It's the generator from the hotel. It hasn't run for years, but I put fuel in it.",
+     "ar": "هذا مولّد الفندق. لم يعمل منذ سنوات، لكني وضعت فيه وقودًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Hold the lamp, Omar, and hand me that cable.",
+     "ar": "أمسك المصباح يا عمر وناولني ذلك السلك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The machine coughs once, twice, and then begins to roar.",
+     "ar": "تسعل الآلة مرة ومرتين ثم تبدأ بالهدير."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The needle is moving! We have power!",
+     "ar": "المؤشر يتحرك! لدينا كهرباء!"
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "Where's the main switch?",
+     "ar": "أين المفتاح الرئيسي؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They all look at him. Slowly, Mr. Crane reaches out and turns it on.",
+     "ar": "ينظرون إليه جميعًا. يمد السيد كرين يده ببطء ويشغّله."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The lamp is red. My paper is pink.",
+     "ar": "المصباح أحمر. ورقتي وردية."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "You're on, Nora.",
+     "ar": "أنتِ على الهواء يا نورا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "This is Harbor Radio with a storm warning. All boats must return at once. I will say it again.",
+     "ar": "هنا راديو الميناء مع تحذير من عاصفة. على كل القوارب العودة فورًا. سأكرر ذلك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She reads it again and again, for one hour and forty minutes, until her voice is almost gone.",
+     "ar": "تقرؤه مرة بعد مرة، ساعة وأربعين دقيقة، حتى يكاد صوتها يختفي."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Lights! I can see lights at the harbor wall! One, two...",
+     "ar": "أضواء! أرى أضواء عند جدار الميناء! واحد، اثنان..."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Is there a third one? Omar, is there a third?",
+     "ar": "هل هناك ثالث؟ عمر، هل هناك ثالث؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Three! They're all in!",
+     "ar": "ثلاثة! وصلوا جميعًا!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mr. Crane is sitting on the floor with his back against the egg boxes.",
+     "ar": "يجلس السيد كرين على الأرض وظهره إلى علب البيض."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "Nora, is it still on?",
+     "ar": "نورا، هل ما زال البث قائمًا؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Yes. There's a chair here, if you want it.",
+     "ar": "نعم. هنا كرسي إن أردت."
+    },
+    {
+     "speaker": "Mr. Crane",
+     "voice": "us-male",
+     "text": "My name is Walter Crane. Thirty-six years ago, I switched off a warning, and I let this woman carry the blame.",
+     "ar": "اسمي والتر كرين. قبل ست وثلاثين سنة أوقفت تحذيرًا وتركت هذه المرأة تحمل اللوم."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why could the boats still hear the radio?",
+     "choices": [
+      "Their radios used batteries.",
+      "They were near the school.",
+      "The telephones were working."
+     ],
+     "answer": "Their radios used batteries.",
+     "why": "في القوارب أجهزة تعمل بالبطاريات."
+    },
+    {
+     "q": "What does Mr. Crane bring?",
+     "choices": [
+      "a machine that makes electricity",
+      "a new microphone",
+      "food for the fishermen"
+     ],
+     "answer": "a machine that makes electricity",
+     "why": "أحضر مولّد كهرباء من فندقه القديم."
+    },
+    {
+     "q": "Why is it important that he turns on the switch?",
+     "choices": [
+      "He once turned it off.",
+      "Nobody else can reach it.",
+      "Ben has hurt his hand."
+     ],
+     "answer": "He once turned it off.",
+     "why": "هو نفسه من أوقف المفتاح قبل ست وثلاثين سنة."
+    }
+   ],
+   "words": [
+    {
+     "en": "electricity",
+     "ar": "كهرباء"
+    },
+    {
+     "en": "batteries",
+     "ar": "بطاريات"
+    },
+    {
+     "en": "fuel",
+     "ar": "وقود"
+    },
+    {
+     "en": "cable",
+     "ar": "سلك"
+    },
+    {
+     "en": "blame",
+     "ar": "لوم"
+    }
+   ]
+  },
+  {
+   "title": "Voices on the Wall",
+   "titleAr": "أصوات على الجدار",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "A week later, half the town is standing in the yard of the old school.",
+     "ar": "بعد أسبوع يقف نصف أهل البلدة في ساحة المدرسة القديمة."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "I'm not good at speeches, so I'll be quick. Nora, my grandson says thank you.",
+     "ar": "لا أجيد الخطب، لذا سأختصر. نورا، حفيدي يشكرك."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He came to see me himself. He brought me a fish the size of a dog.",
+     "ar": "لقد زارني بنفسه، وأحضر لي سمكة بحجم كلب."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "The boat owners have collected some money. It isn't for you. It's for the electricity bill.",
+     "ar": "جمع أصحاب القوارب بعض المال. ليس لك، بل لفاتورة الكهرباء."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "We've been given a permit for five years, and we can broadcast every evening.",
+     "ar": "حصلنا على ترخيص لخمس سنوات، ويمكننا البث كل مساء."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Every evening! Who's going to make the coffee?",
+     "ar": "كل مساء! ومن سيُعد القهوة؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "How is Mr. Crane?",
+     "ar": "كيف حال السيد كرين؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Some people won't speak to him, and I understand that. I took him some soup.",
+     "ar": "بعض الناس لا يكلمونه، وأنا أفهم ذلك. أخذت إليه بعض الشوربة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You've forgiven him?",
+     "ar": "هل سامحته؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I'm not sure that's the word. But I don't want to carry him around with me anymore.",
+     "ar": "لست متأكدة من أن هذه هي الكلمة. لكني لم أعد أريد أن أحمله معي أينما ذهبت."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I have something as well. A parcel came from Canada this morning, from Ellen's neighbor.",
+     "ar": "لديّ شيء أنا أيضًا. وصل هذا الصباح طرد من كندا من جارة إلين."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The letters. She kept my letters?",
+     "ar": "الرسائل. هل احتفظت برسائلي؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "All four, still closed. Would you like to be alone when you read them?",
+     "ar": "الأربع كلها، وما زالت مغلقة. هل تودين أن تكوني وحدك حين تقرئينها؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "No. I've been alone with this for long enough. Lina, read me the first one, please.",
+     "ar": "لا. بقيت وحدي مع هذا الأمر بما يكفي. لينا، اقرئي لي الأولى من فضلك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They read until the sun goes down. Sometimes they laugh.",
+     "ar": "يقرؤون حتى تغيب الشمس. ويضحكون أحيانًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Sorry, everyone, but my phone won't stop. People are asking why the café is closed.",
+     "ar": "عذرًا جميعًا، لكن هاتفي لا يتوقف. يسأل الناس لماذا المقهى مغلق."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It isn't closed. Your cousin is there.",
+     "ar": "إنه ليس مغلقًا. ابن عمك هناك."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "They say I sent them a voice message. Listen to this.",
+     "ar": "يقولون إنني أرسلت إليهم رسالة صوتية. اسمعوا هذه."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Omar's voice comes out of the phone. \"This is Omar. Don't come to the café. The water has made people ill.\"",
+     "ar": "يخرج صوت عمر من الهاتف: «معكم عمر. لا تأتوا إلى المقهى. الماء أمرض الناس»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Omar, when did you say that?",
+     "ar": "عمر، متى قلت ذلك؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's the problem. I never did.",
+     "ar": "هذه هي المشكلة. لم أقله قط."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the money from the boat owners for?",
+     "choices": [
+      "the station's electricity",
+      "a birthday present for Nora",
+      "a new boat"
+     ],
+     "answer": "the station's electricity",
+     "why": "قال جاك إنه لفاتورة الكهرباء."
+    },
+    {
+     "q": "How does Mrs. Reed feel about Mr. Crane now?",
+     "choices": [
+      "She wants to be free of her anger.",
+      "She refuses to go anywhere near his hotel.",
+      "She has forgotten what he did."
+     ],
+     "answer": "She wants to be free of her anger.",
+     "why": "قالت إنها لم تعد تريد أن تحمله معها أينما ذهبت."
+    },
+    {
+     "q": "What is the mystery at the end?",
+     "choices": [
+      "a message in Omar's voice that he didn't send",
+      "a letter that Ellen never finished",
+      "a caller who will not give his name"
+     ],
+     "answer": "a message in Omar's voice that he didn't send",
+     "why": "رسالة بصوت عمر لم يقلها."
+    }
+   ],
+   "words": [
+    {
+     "en": "speeches",
+     "ar": "خطب"
+    },
+    {
+     "en": "collected",
+     "ar": "جمع"
+    },
+    {
+     "en": "parcel",
+     "ar": "طرد"
+    },
+    {
+     "en": "forgiven",
+     "ar": "سامح"
+    },
+    {
+     "en": "voice message",
+     "ar": "رسالة صوتية"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

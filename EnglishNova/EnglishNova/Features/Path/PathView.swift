@@ -21,6 +21,11 @@ struct PathView: View {
                     ForEach(course.units) { unit in
                         unitSection(unit, course: course)
                     }
+                    NavigationLink { LevelProjectView(level: course.level) } label: {
+                        Label(LfE("المشروع النهائي للمستوى %@: مكالمة وقصة وكتابة", "Level %@ final project: a call, a story and writing", course.level.rawValue), systemImage: "trophy.fill")
+                            .font(.headline).frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+                    }
+                    .buttonStyle(.borderedProminent)
                 } else if model.isLoading {
                     ProgressView(L("جارٍ تحميل المنهج"))
                         .frame(maxWidth: .infinity, minHeight: 120)
@@ -33,6 +38,9 @@ struct PathView: View {
                 }
             }
             .padding(AppTheme.screenPadding)
+        }
+        .accessibilityRotor(LE("دروس لم تكتمل", "Unfinished lessons")) {
+            ForEach(unfinished) { lesson in AccessibilityRotorEntry(LE(lesson.titleAr, lesson.titleEn), id: lesson.id) }
         }
         .screenBackground()
         .diagnosticsScreen("Path")
@@ -54,6 +62,10 @@ struct PathView: View {
             guard didLoad else { return }
             Task { model.progress = await container.progressRepository.snapshot() }
         }
+    }
+
+    private var unfinished: [Lesson] {
+        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { model.progress.lessons[$0.id]?.completedAt == nil }
     }
 
     private var levelPicker: some View {
@@ -121,9 +133,23 @@ struct PathView: View {
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("path.lesson.\(lesson.id)")
             }
+            unitTestLink(unit, course: course)
         }
         .padding(16)
         .background(AppTheme.cardSurface, in: RoundedRectangle(cornerRadius: AppTheme.cornerRadius, style: .continuous))
+    }
+
+    private func unitTestLink(_ unit: CourseUnit, course: CourseLevel) -> some View {
+        let last = model.progress.knowledgeStates[UnitMastery.knowledgeID(unit)]
+        let mastered = (last?.successes ?? 0) > 0 && (last?.nextReviewAt ?? .distantPast) > .now
+        return NavigationLink { UnitTestView(unit: unit, level: course.level) } label: {
+            Label(mastered ? LE("اختبار إتقان الوحدة: أتقنتها", "Unit mastery test: mastered")
+                           : (last == nil ? LE("اختبار إتقان الوحدة", "Unit mastery test") : LE("اختبار إتقان الوحدة: حان وقت إعادته", "Unit mastery test: time to retake it")),
+                  systemImage: mastered ? "checkmark.seal.fill" : "seal")
+                .frame(maxWidth: .infinity, minHeight: 48)
+        }
+        .buttonStyle(.bordered)
+        .padding(.top, 12)
     }
 
     private func lessonNode(_ lesson: Lesson, state: LessonState, isLast: Bool) -> some View {

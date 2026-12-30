@@ -1,0 +1,189 @@
+{
+ "doc": {
+  "title": "No Vehicles in the Park",
+  "titleAr": "ممنوع دخول المركبات",
+  "lines": [
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "\"No vehicles in the park.\" Four words. Surely we can all go home.",
+    "ar": "«ممنوع دخول المركبات إلى الحديقة». أربع كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "Is a wheelchair a vehicle?",
+    "ar": "هل الكرسي المتحرك مركبة؟"
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "Obviously we don't mean wheelchairs.",
+    "ar": "من الواضح أننا لا نقصد الكراسي المتحركة."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "The rule doesn't know what we mean. It only knows what we've written.",
+    "ar": "القاعدة لا تعرف ما نقصد. إنها تعرف ما كتبناه فحسب."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "\"No motor vehicles\", then.",
+    "ar": "«ممنوع دخول المركبات الآلية» إذن."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "My brother's wheelchair has a motor.",
+    "ar": "لكرسي أخي محرك."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "And you've just let in horses.",
+    "ar": "وقد سمحتِ للخيول بالدخول للتو."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "Suppose we listed the exceptions.",
+    "ar": "لنفترض أننا ذكرنا الاستثناءات."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "Ambulances, wheelchairs, the man who cuts the grass, and the ice-cream van.",
+    "ar": "سيارات الإسعاف والكراسي المتحركة والرجل الذي يقص العشب وعربة المثلجات."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "The danger with a list is that whatever you leave out appears to have been left out on purpose.",
+    "ar": "خطر القائمة أن كل ما تغفله يبدو كأنك أغفلته عمدًا."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "You're saying that the more precise we are, the more holes we make.",
+    "ar": "تقول إننا كلما زدنا دقة زادت الثغرات."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "I'm saying that we ought to ask what we're afraid of. It isn't wheels.",
+    "ar": "أقول إن علينا أن نسأل ما الذي نخشاه. ليست العجلات."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "It was the boy on the scooter who knocked over Mrs. Dent.",
+    "ar": "كان الفتى الذي على الدراجة الصغيرة وأوقع السيدة دنت."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "So speed, really.",
+    "ar": "السرعة إذن في الواقع."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "Speed, and people who don't look where they're going.",
+    "ar": "السرعة ومن لا ينظرون أمامهم."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "\"Nothing in this park may move faster than a person walking, except to help someone.\"",
+    "ar": "«لا يتحرك شيء في هذه الحديقة أسرع من شخص يمشي، إلا لمساعدة أحد»."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "And children running?",
+    "ar": "والأطفال الذين يركضون؟"
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "Oh, for heaven's sake.",
+    "ar": "آه، بحق السماء."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "No, she's right. \"Nothing on wheels.\" There. It covers the scooter, it spares the children, and it lets the ambulance through.",
+    "ar": "لا، إنها محقة. «لا شيء على عجلات». هكذا. تشمل الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف."
+   },
+   {
+    "speaker": "June",
+    "voice": "uk-female",
+    "text": "Horses?",
+    "ar": "والخيول؟"
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-female",
+    "text": "If a horse comes, June, I shall reconvene the committee.",
+    "ar": "إن جاء حصان يا جون فسأدعو اللجنة إلى الانعقاد من جديد."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What principle does Alistair stress?",
+    "choices": [
+     "Rules are read by their words, not intentions.",
+     "Short rules are always the clearest.",
+     "Committees should never write rules."
+    ],
+    "answer": "Rules are read by their words, not intentions.",
+    "why": "قال إن القاعدة لا تعرف إلا ما كتبناه."
+   },
+   {
+    "q": "What is the disadvantage of listing exceptions?",
+    "choices": [
+     "Omissions look deliberate.",
+     "The sign becomes too expensive.",
+     "People stop reading halfway."
+    ],
+    "answer": "Omissions look deliberate.",
+    "why": "كل ما تغفله القائمة يبدو كأنه أُغفل عمدًا."
+   },
+   {
+    "q": "How do they finally make progress?",
+    "choices": [
+     "by identifying the harm they want to prevent",
+     "by copying a rule from another park",
+     "by letting each member of the committee vote in secret"
+    ],
+    "answer": "by identifying the harm they want to prevent",
+    "why": "سألوا عما يخشونه فعلًا فوجدوا أنه السرعة."
+   }
+  ],
+  "words": [
+   {
+    "en": "exceptions",
+    "ar": "استثناءات"
+   },
+   {
+    "en": "on purpose",
+    "ar": "عمدًا"
+   },
+   {
+    "en": "precise",
+    "ar": "دقيق"
+   },
+   {
+    "en": "spares",
+    "ar": "يستثني"
+   },
+   {
+    "en": "committee",
+    "ar": "لجنة"
+   }
+  ]
+ },
+ "log": []
+}

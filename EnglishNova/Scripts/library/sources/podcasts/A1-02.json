@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "No Left Turns",
+  "titleAr": "دون انعطاف إلى اليسار",
+  "lines": [
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "My brother drives a delivery van in New York, Jodie.",
+    "ar": "يقود أخي شاحنة توصيل في نيويورك يا جودي."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "I know. But why does he never turn left?",
+    "ar": "أعرف ذلك. لكن لماذا لا ينعطف يساراً أبداً؟"
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "It is strange. I thought his wheel was broken!",
+    "ar": "هذا غريب. ظننت أن عجلة القيادة لديه مكسورة!"
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "Is he scared of the busy traffic?",
+    "ar": "هل هو خائف من حركة المرور المزدحمة؟"
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "No, he takes a longer way on purpose.",
+    "ar": "لا، إنه يسلك طريقاً أطول عن قصد."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "But a longer trip uses more gas, Graham.",
+    "ar": "لكن الرحلة الأطول تستهلك وقوداً أكثر يا غراهام."
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "Not always. Think about a busy left turn.",
+    "ar": "ليس دائماً. فكري في انعطاف مزدحم نحو اليسار."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "You wait a long time for cars to pass.",
+    "ar": "تضطر للانتظار وقتاً طويلاً حتى تمر السيارات."
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "Yes. The van stops, but the engine runs.",
+    "ar": "نعم. تتوقف الشاحنة، لكن المحرك يستمر بالعمل."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "Oh, waiting wastes a lot of fuel.",
+    "ar": "آه، الانتظار يهدر الكثير من الوقود."
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "He saves gas because he keeps moving.",
+    "ar": "إنه يوفر الوقود لأنه يواصل التحرك."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "That is very clever.",
+    "ar": "هذا ذكي جداً."
+   },
+   {
+    "speaker": "Graham",
+    "voice": "uk-male",
+    "text": "He finishes his work faster too.",
+    "ar": "كما أنه ينهي عمله بشكل أسرع."
+   },
+   {
+    "speaker": "Jodie",
+    "voice": "young-female",
+    "text": "I will try this on my way home.",
+    "ar": "سأجرب ذلك في طريقي إلى المنزل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Graham first think about his brother's van?",
+    "choices": [
+     "Its wheel was broken.",
+     "Its fuel tank had a leak.",
+     "Its green paint was too old."
+    ],
+    "answer": "Its wheel was broken.",
+    "why": "ذكر غراهام أنه ظن في البداية أن عجلة قيادة الشاحنة كانت مكسورة."
+   },
+   {
+    "q": "Why did Jodie think the driver avoided left turns?",
+    "choices": [
+     "He was scared of the traffic.",
+     "He was new to the city.",
+     "He forgot his delivery map."
+    ],
+    "answer": "He was scared of the traffic.",
+    "why": "اعتقدت جودي في البداية أن السائق يتجنب الانعطاف يساراً لأنه خائف من حركة المرور."
+   },
+   {
+    "q": "Why does driving a longer route save fuel for the van?",
+    "choices": [
+     "The van keeps moving without waiting.",
+     "The van stays on empty roads.",
+     "The van drives slowly on long streets."
+    ],
+    "answer": "The van keeps moving without waiting.",
+    "why": "لأن الشاحنة تواصل التحرك بدلاً من التوقف والانتظار، مما يوفر الوقود."
+   }
+  ],
+  "words": [
+   {
+    "en": "delivery",
+    "ar": "توصيل"
+   },
+   {
+    "en": "strange",
+    "ar": "غريب"
+   },
+   {
+    "en": "broken",
+    "ar": "مكسور"
+   },
+   {
+    "en": "traffic",
+    "ar": "حركة المرور"
+   },
+   {
+    "en": "gas",
+    "ar": "وقود"
+   },
+   {
+    "en": "engine",
+    "ar": "محرك"
+   },
+   {
+    "en": "wastes",
+    "ar": "يهدر"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "problems": [
+    "Prompter dialogue: Jodie mostly asked empty questions to feed Graham his lines.",
+    "Stiff, unnatural English ('Yes, I know his green van').",
+    "UK/US driving side mismatch: Graham is British, but avoiding left turns only avoids crossing traffic in countries that drive on the right. Added 'in New York' to fix this logic hole.",
+    "Padding ('Exactly, Jodie', 'So')."
+   ]
+  }
+ ]
+}

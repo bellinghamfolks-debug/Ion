@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Road They Didn't Want",
+  "titleAr": "الطريق الذي لم يريدوه",
+  "lines": [
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The village of Hollin had asked for a proper road for forty years, and when it was finally offered one, it voted no.",
+    "ar": "ظلت قرية هولين تطالب بطريق معبد أربعين سنة، وحين عُرض عليها أخيرًا صوتت بالرفض."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The journalists who came to laugh had to leave their cars at the bottom of the hill and walk.",
+    "ar": "اضطر الصحفيون الذين جاؤوا ليضحكوا إلى ترك سياراتهم أسفل التل والمشي."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "On paper, the case was overwhelming. An ambulance needed fifty minutes to reach the village; with the road, it would need twelve.",
+    "ar": "على الورق كانت الحجة قاطعة. كانت سيارة الإسعاف تحتاج إلى خمسين دقيقة لتصل، ومع الطريق إلى اثنتي عشرة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The school had nine pupils. The shop opened when its owner felt like it.",
+    "ar": "كان في المدرسة تسعة تلاميذ. وكان المتجر يفتح حين يحلو لصاحبه."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "But a road runs in two directions, as the teacher pointed out at the first meeting.",
+    "ar": "لكن الطريق يمضي في اتجاهين كما أشارت المعلمة في الاجتماع الأول."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The neighboring village had been given one ten years earlier. It had brought tourists, then holiday homes, then prices that no farmer's son could pay.",
+    "ar": "حصلت القرية المجاورة على طريق قبل عشر سنوات. جلب السياح ثم بيوت العطلات ثم أسعارًا لا يقدر عليها ابن مزارع."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "There were now two hundred houses there, and in winter eleven lights.",
+    "ar": "صار فيها مئتا بيت، وفي الشتاء أحد عشر ضوءًا."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The young people of Hollin were furious. They hadn't been asked whether they wanted to live in a painting.",
+    "ar": "غضب شباب هولين. لم يسألهم أحد هل يريدون العيش في لوحة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A nurse named Alma asked the older voters to imagine being ill on a January night. The room went quiet, because most of them didn't need to imagine it.",
+    "ar": "طلبت ممرضة اسمها ألما من الناخبين الأكبر سنًا أن يتخيلوا المرض في ليلة من يناير. صمتت القاعة، فمعظمهم لم يحتج إلى التخيل."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The result was sixty-one to fifty-eight against.",
+    "ar": "كانت النتيجة واحدًا وستين مقابل ثمانية وخمسين ضد الطريق."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "What happened next was never reported, since the journalists had already gone home.",
+    "ar": "ما حدث بعدها لم يُنشر قط، إذ كان الصحفيون قد عادوا إلى بيوتهم."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Alma and the teacher, who had voted on opposite sides, sat down with a map.",
+    "ar": "جلست ألما والمعلمة، وقد صوتتا في اتجاهين متعاكسين، أمام خريطة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "They asked for a landing place for a rescue helicopter and a paved track for local vehicles. They also wanted a rule that no house could stand empty for more than half the year.",
+    "ar": "طلبتا مهبطًا لمروحية الإنقاذ، ومسارًا معبدًا للمركبات المحلية، وقاعدة تمنع بقاء أي بيت خاليًا أكثر من نصف السنة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It cost a third of the price of the road. It was passed without a single vote against it.",
+    "ar": "كلف ذلك ثلث ثمن الطريق. وأُقر دون صوت واحد معارض."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The school has fourteen pupils this year, and the shop still opens when its owner feels like it.",
+    "ar": "في المدرسة أربعة عشر تلميذًا هذا العام، وما زال المتجر يفتح حين يحلو لصاحبه."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Some things, the village feels, ought not to be improved.",
+    "ar": "ترى القرية أن بعض الأشياء ينبغي ألا تُحسَّن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was the strongest argument for the road?",
+    "choices": [
+     "faster medical help",
+     "more jobs for farmers",
+     "better weather protection"
+    ],
+    "answer": "faster medical help",
+    "why": "كانت سيارة الإسعاف ستصل في اثنتي عشرة دقيقة بدل خمسين."
+   },
+   {
+    "q": "What had happened in the neighboring village?",
+    "choices": [
+     "Local people could no longer afford homes.",
+     "The new road had been badly built.",
+     "The school had doubled in size within a year."
+    ],
+    "answer": "Local people could no longer afford homes.",
+    "why": "جاء السياح وبيوت العطلات فارتفعت الأسعار."
+   },
+   {
+    "q": "How was the conflict finally resolved?",
+    "choices": [
+     "through a cheaper plan that met both concerns",
+     "through a second vote on the same road",
+     "through a decision by the government"
+    ],
+    "answer": "through a cheaper plan that met both concerns",
+    "why": "مهبط مروحية ومسار محلي وقاعدة للبيوت الخالية."
+   }
+  ],
+  "words": [
+   {
+    "en": "overwhelming",
+    "ar": "قاطع"
+   },
+   {
+    "en": "pupils",
+    "ar": "تلاميذ"
+   },
+   {
+    "en": "voted",
+    "ar": "صوّت"
+   },
+   {
+    "en": "opposite sides",
+    "ar": "جهتان متعاكستان"
+   },
+   {
+    "en": "vehicles",
+    "ar": "مركبات"
+   }
+  ]
+ },
+ "log": []
+}

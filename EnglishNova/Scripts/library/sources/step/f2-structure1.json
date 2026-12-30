@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "My parents ____ married for thirty years next month.",
+    "choices": [
+     "will have been",
+     "are",
+     "have",
+     "will being"
+    ],
+    "answer": "will have been",
+    "why": "مدة تكتمل في المستقبل، فنستعمل المستقبل التام."
+   },
+   {
+    "q": "There isn't ____ milk left in the fridge.",
+    "choices": [
+     "any",
+     "some",
+     "no",
+     "many"
+    ],
+    "answer": "any",
+    "why": "في النفي مع غير المعدود نستعمل any."
+   },
+   {
+    "q": "She asked me where ____.",
+    "choices": [
+     "I lived",
+     "did I live",
+     "do I live",
+     "lived I"
+    ],
+    "answer": "I lived",
+    "why": "في السؤال غير المباشر يعود ترتيب الجملة الخبرية."
+   },
+   {
+    "q": "The film was so ____ that I fell asleep.",
+    "choices": [
+     "boring",
+     "bored",
+     "bore",
+     "boringly"
+    ],
+    "answer": "boring",
+    "why": "الشيء الذي يسبب الملل boring، ومن يشعر به bored."
+   },
+   {
+    "q": "He drives ____ than his brother.",
+    "choices": [
+     "more carefully",
+     "more careful",
+     "carefully",
+     "careful"
+    ],
+    "answer": "more carefully",
+    "why": "نصف الفعل بظرف في صيغة المقارنة."
+   },
+   {
+    "q": "We have to be there ____ time, or they will close the doors.",
+    "choices": [
+     "on",
+     "in the",
+     "at",
+     "by the"
+    ],
+    "answer": "on",
+    "why": "التعبير on time يعني في الموعد المحدد."
+   },
+   {
+    "q": "Would you like ____ a cup of tea?",
+    "choices": [
+     "to have",
+     "having",
+     "have",
+     "had"
+    ],
+    "answer": "to have",
+    "why": "بعد would like يأتي to مع الفعل."
+   },
+   {
+    "q": "The keys ____ on the table this morning, but now they are gone.",
+    "choices": [
+     "were",
+     "was",
+     "are",
+     "have been"
+    ],
+    "answer": "were",
+    "why": "الفاعل جمع والزمن ماضٍ."
+   },
+   {
+    "q": "This is the house ____ my grandfather was born.",
+    "choices": [
+     "where",
+     "which",
+     "that he",
+     "who"
+    ],
+    "answer": "where",
+    "why": "للمكان الذي وقع فيه الحدث نستعمل where."
+   },
+   {
+    "q": "I haven't finished my homework ____.",
+    "choices": [
+     "yet",
+     "already",
+     "still",
+     "ever"
+    ],
+    "answer": "yet",
+    "why": "تأتي yet في آخر الجملة المنفية."
+   },
+   {
+    "q": "You look tired. You ____ go to bed early tonight.",
+    "choices": [
+     "should",
+     "would",
+     "are",
+     "ought"
+    ],
+    "answer": "should",
+    "why": "النصيحة بـ should، أما ought فتحتاج إلى to."
+   },
+   {
+    "q": "The windows ____ every month by a man from the village.",
+    "choices": [
+     "are cleaned",
+     "clean",
+     "are cleaning",
+     "cleaned"
+    ],
+    "answer": "are cleaned",
+    "why": "النوافذ تُنظَّف، فنستعمل المبني للمجهول في المضارع."
+   },
+   {
+    "q": "My phone stopped working, ____ I bought a new one.",
+    "choices": [
+     "so",
+     "because",
+     "but",
+     "although"
+    ],
+    "answer": "so",
+    "why": "الجملة الثانية نتيجة للأولى."
+   },
+   {
+    "q": "There were only ____ people at the meeting, so we finished early.",
+    "choices": [
+     "a few",
+     "a little",
+     "much",
+     "any"
+    ],
+    "answer": "a few",
+    "why": "الناس معدودون فنستعمل a few."
+   },
+   {
+    "q": "She ____ to the gym three times a week.",
+    "choices": [
+     "goes",
+     "go",
+     "going",
+     "is go"
+    ],
+    "answer": "goes",
+    "why": "عادة متكررة مع she في المضارع البسيط."
+   }
+  ]
+ },
+ "log": []
+}

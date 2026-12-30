@@ -1,0 +1,218 @@
+{
+ "doc": {
+  "title": "A Fruit Bowl Mystery",
+  "titleAr": "لغز وعاء الفاكهة",
+  "lines": [
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "These apples feel completely soft already.",
+    "ar": "أصبح هذا التفاح طرياً تماماً بالفعل."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Already? I only bought them on Tuesday.",
+    "ar": "بالفعل؟ لم أشتره إلا يوم الثلاثاء."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "They were crisp two days ago, but now they've lost all their crunch.",
+    "ar": "كان مقرمشاً قبل يومين، لكنه فقد قرمشته بالكامل الآن."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Maybe the kitchen got too warm while the oven was on.",
+    "ar": "ربما ارتفعت حرارة المطبخ أثناء تشغيل الفرن."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "No, the oranges next to them are fine.",
+    "ar": "لا، فالبرتقال الذي بجانبه سليم."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Wait, did you put that bunch of yellow bananas right on top of them?",
+    "ar": "مهلاً، هل وضعت ذلك العنقود من الموز الأصفر فوقه مباشرة؟"
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "Yes, Dennis. I wanted everything in one bowl to save space on the counter.",
+    "ar": "نعم يا دينيس. أردت جمع كل شيء في وعاء واحد لتوفير مساحة على طاولة المطبخ."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "My grandmother always warned me that bananas ruin apples.",
+    "ar": "كانت جدتي تحذرني دائماً من أن الموز يفسد التفاح."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "Come on, that sounds like an old myth.",
+    "ar": "على رسلك، تبدو هذه خرافة قديمة."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "It's true. Bananas give off a natural gas into the air as they ripen.",
+    "ar": "بل هذا حقيقي. يطلق الموز غازاً طبيعياً في الهواء مع نضجه."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "Is it harmful?",
+    "ar": "وهل هو ضار؟"
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Not to us, no. But it makes nearby fruit ripen way too fast.",
+    "ar": "ليس ضاراً بنا، إطلاقاً. لكنه يجعل الفاكهة القريبة تنضج بسرعة تفوق الحد."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "So the gas hurried the apples up until they turned mushy.",
+    "ar": "إذن عجّل الغاز بنضج التفاح حتى صار رخواً."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Exactly, and that's why they softened in just a few days.",
+    "ar": "تماماً، ولهذا السبب لانَ ملمسه في غضون أيام قليلة."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "Why didn't the oranges soften then?",
+    "ar": "ولمَ لم يَلِن البرتقال إذن؟"
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Oranges don't really react to that gas, but apples are very sensitive to it.",
+    "ar": "البرتقال لا يتأثر بذلك الغاز فعلياً، أما التفاح فحساس له جداً."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "We can still stew these soft ones instead of throwing them out.",
+    "ar": "ما زال بوسعنا طبخ هذا التفاح الطري بدلاً من رميه."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Good plan. Warm apple sauce will taste great with breakfast tomorrow.",
+    "ar": "فكرة جيدة. ستكون صلصة التفاح الدافئة لذيذة مع إفطار الغد."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "I'll grab that wooden dish from the cupboard for the bananas.",
+    "ar": "سآخذ ذلك الطبق الخشبي من الخزانة لأضع فيه الموز."
+   },
+   {
+    "speaker": "Dennis",
+    "voice": "us-male",
+    "text": "Keep it on the other side of the sink, well away from the rest.",
+    "ar": "ضعه على الجانب الآخر من حوض الغسيل، بعيداً عن بقية الفاكهة."
+   },
+   {
+    "speaker": "Rhys",
+    "voice": "uk-male",
+    "text": "Done. No more mushy fruit surprises in this house.",
+    "ar": "تم. لن تفاجئنا فاكهة رخوة في هذا البيت بعد اليوم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Rhys put the apples and bananas in the same bowl?",
+    "choices": [
+     "He wanted to leave more free space on the counter.",
+     "He thought the bananas would stay yellow longer.",
+     "He was following a suggestion from Dennis."
+    ],
+    "answer": "He wanted to leave more free space on the counter.",
+    "why": "أوضح ريس أنه وضع الفاكهة كلها في وعاء واحد لتوفير مساحة على طاولة المطبخ."
+   },
+   {
+    "q": "What effect does the natural gas from bananas have on apples?",
+    "choices": [
+     "It makes them lose their sweet taste completely.",
+     "It speeds up their ripening process very quickly.",
+     "It causes their skin to turn dark green in one night."
+    ],
+    "answer": "It speeds up their ripening process very quickly.",
+    "why": "بيّن دينيس أن الغاز الذي يطلقه الموز يحث الفواكه المجاورة على النضج بسرعة كبيرة."
+   },
+   {
+    "q": "What do Rhys and Dennis decide to do with the soft apples?",
+    "choices": [
+     "Feed them to the birds in the garden.",
+     "Throw them into the kitchen trash can.",
+     "Cook them into sauce for tomorrow's breakfast."
+    ],
+    "answer": "Cook them into sauce for tomorrow's breakfast.",
+    "why": "قررا طبخ التفاح الطري لصنع صلصة دافئة لتناولها مع وجبة الإفطار."
+   }
+  ],
+  "words": [
+   {
+    "en": "crisp",
+    "ar": "مقرمش"
+   },
+   {
+    "en": "bunch",
+    "ar": "عنقود"
+   },
+   {
+    "en": "give off",
+    "ar": "يُطلِق"
+   },
+   {
+    "en": "ripen",
+    "ar": "ينضج"
+   },
+   {
+    "en": "mushy",
+    "ar": "رِخو"
+   },
+   {
+    "en": "sensitive",
+    "ar": "حساس"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The claim that bananas make nearby fruit ripen 'twice as fast' is an invented statistic; replaced with 'way too fast'.",
+    "Severe Arabic spelling error in line 15 ('يطرأ' instead of 'يَلِن').",
+    "Arabic grammatical gender disagreement in line 18 ('سيكون صلصة' instead of 'ستكون').",
+    "Stiff spoken dialogue with missing contractions ('It is', 'I will')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Dennis claimed thick citrus peel shields oranges from ripening gas, which is factually incorrect; ethylene penetrates citrus peel easily, but oranges are non-climacteric and simply do not soften in response to it."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Attributing rapid skin browning to ethylene gas was scientifically inaccurate; ethylene causes softening and accelerated ripening, whereas localized browning on top was due to bruising from resting heavy bananas on top."
+   ]
+  }
+ ]
+}

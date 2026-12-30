@@ -1,0 +1,116 @@
+{
+ "doc": {
+  "title": "Don't Repeat the Object Pronoun",
+  "titleAr": "عدم تكرار ضمير المفعول به في جمل الوصل",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، نستخدم غالباً ضميراً عائداً متصلاً بالفعل في جملة الصلة، مثل: «الكتاب الذي قرأته»؛ فالهاء هنا تعود على الكتاب الذي هو المفعول به.",
+  "englishWay": "في اللغة الإنجليزية، تحل أداة الوصل تماماً محل المفعول به. وحتى لو حُذفت الأداة، يظل موقع المفعول به فارغاً ولا نضع ضميراً يعود عليه، فنقول: the book that I read وليس the book that I read it.",
+  "mistakes": [
+   {
+    "wrong": "Where is the pen that I gave it to you yesterday?",
+    "right": "Where is the pen that I gave you yesterday?",
+    "whyAr": "كلمة that تعود على القلم وتحل محله كمفعول به، لذلك نحذف الضمير it تماماً."
+   },
+   {
+    "wrong": "This is the doctor who my father knows him well.",
+    "right": "This is the doctor who my father knows well.",
+    "whyAr": "لا نضع الضمير him لأن كلمة who أدت دور المفعول به في جملة الوصل."
+   },
+   {
+    "wrong": "I lost the keys which I left them on the table.",
+    "right": "I lost the keys which I left on the table.",
+    "whyAr": "الأداة which حلت محل المفاتيح، ولهذا لا يجوز تكرار المفعول به بوضع them."
+   },
+   {
+    "wrong": "Did you enjoy the meal that my mother cooked it?",
+    "right": "Did you enjoy the meal that my mother cooked?",
+    "whyAr": "لا نضيف الضمير it إلى نهاية الفعل، على خلاف العربية التي تتطلب وجود الهاء في «طبختها»."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can I borrow the novel you mentioned earlier?",
+    "ar": "هل يمكنني استعارة الرواية التي ذكرتَها سابقاً؟"
+   },
+   {
+    "en": "My uncle sold the car that he bought last winter.",
+    "ar": "باع عمي السيارة التي اشتراها الشتاء الماضي."
+   },
+   {
+    "en": "These are the shoes that I bought on sale.",
+    "ar": "هذا هو الحذاء الذي اشتريته في التخفيضات."
+   },
+   {
+    "en": "We finally met the teacher that everyone loves.",
+    "ar": "التقينا أخيراً بالمعلم الذي يحبه الجميع."
+   },
+   {
+    "en": "The coat you lent me kept me warm all night.",
+    "ar": "المعطف الذي أعرْتَني إياه أبقاني دافئاً طوال الليل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Is this the recipe that your grandmother ____?",
+    "choices": [
+     "shared with you",
+     "shared it with you",
+     "shares it to you"
+    ],
+    "answer": "shared with you",
+    "why": "نحذف الضمير it لأن أداة الوصل that حلت بالفعل محل المفعول به."
+   },
+   {
+    "q": "I really enjoyed the documentary which we ____ last night.",
+    "choices": [
+     "watched",
+     "watched it",
+     "watched them"
+    ],
+    "answer": "watched",
+    "why": "لا نكرر المفعول به بوضع it أو them لأن which تشير بالفعل إلى الفيلم الوثائقي."
+   },
+   {
+    "q": "Here are the glasses that you ____ on the desk.",
+    "choices": [
+     "left",
+     "left them",
+     "leave it"
+    ],
+    "answer": "left",
+    "why": "كلمة that تمثل النظارة، لذا يأتي الفعل مجرداً من أي ضمير عائد مثل them."
+   },
+   {
+    "q": "She introduced us to the engineer the company ____ last month.",
+    "choices": [
+     "hired",
+     "hired him",
+     "hired them"
+    ],
+    "answer": "hired",
+    "why": "حتى عند حذف أداة الوصل، لا نضع ضميراً يعود على المهندس (المفعول به) بعد الفعل."
+   },
+   {
+    "q": "Could you pass me the blue folder I ____ on the shelf?",
+    "choices": [
+     "put",
+     "put it",
+     "put them"
+    ],
+    "answer": "put",
+    "why": "الفعل put لا يحتاج إلى it لأن المجلد هو المفعول به المفهوم من سياق الجملة."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Used 'whom', which is too formal and high-level for A2",
+    "Unnatural English collocation: you 'leave' things on a desk, you don't 'forget' them on a desk",
+    "Used 'placed', which is a bit formal for A2 (changed to 'put')",
+    "Stiff Arabic translation 'ثمار التفاح الطازجة' (replaced the example entirely for better variety)"
+   ]
+  }
+ ]
+}

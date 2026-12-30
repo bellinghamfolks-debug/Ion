@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Security and passport control",
+  "titleAr": "التفتيش ومراقبة الجوازات",
+  "lines": [
+   {
+    "speaker": "Guard",
+    "voice": "us-male",
+    "text": "Next, please. Put your bag and phone in the tray.",
+    "ar": "التالي من فضلك. ضعي حقيبتك وهاتفك في الصينية."
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "Do I need to take off my shoes?",
+    "ar": "هل عليّ أن أخلع حذائي؟"
+   },
+   {
+    "speaker": "Guard",
+    "voice": "us-male",
+    "text": "No, but take out any liquids.",
+    "ar": "لا، لكن أخرجي أي سوائل."
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "I have this bottle of water.",
+    "ar": "معي زجاجة الماء هذه."
+   },
+   {
+    "speaker": "Guard",
+    "voice": "us-male",
+    "text": "You can drink it now or leave it here.",
+    "ar": "يمكنك أن تشربيها الآن أو تتركيها هنا."
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "All of it? That's a lot of water!",
+    "ar": "كلها؟ هذا ماء كثير!"
+   },
+   {
+    "speaker": "Guard",
+    "voice": "us-male",
+    "text": "Up to you. Walk through slowly, please.",
+    "ar": "كما تشائين. مرّي ببطء من فضلك."
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "Thank you. Is passport control this way?",
+    "ar": "شكرًا. هل مراقبة الجوازات من هنا؟"
+   },
+   {
+    "speaker": "Guard",
+    "voice": "us-male",
+    "text": "Straight on, then left.",
+    "ar": "إلى الأمام ثم يسارًا."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "uk-female",
+    "text": "Good morning. What is the purpose of your visit?",
+    "ar": "صباح الخير. ما الغرض من زيارتك؟"
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "I'm here to study English for six weeks.",
+    "ar": "جئت لأدرس الإنجليزية ستة أسابيع."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "uk-female",
+    "text": "Where will you stay?",
+    "ar": "أين ستقيمين؟"
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "With a family in Bristol. This is their address.",
+    "ar": "مع عائلة في بريستول. هذا عنوانهم."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "uk-female",
+    "text": "And when are you going home?",
+    "ar": "ومتى ستعودين إلى بلدك؟"
+   },
+   {
+    "speaker": "Rasha",
+    "voice": "young-female",
+    "text": "On the ninth of August. I have a return ticket.",
+    "ar": "في التاسع من أغسطس. معي تذكرة عودة."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "uk-female",
+    "text": "Your English is good already. Enjoy your stay.",
+    "ar": "لغتك الإنجليزية جيدة من الآن. إقامة ممتعة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What must Rasha do with her water?",
+    "choices": [
+     "drink it or leave it",
+     "put it in her bag",
+     "give it to the officer"
+    ],
+    "answer": "drink it or leave it",
+    "why": "خيّرها الحارس بين شربها وتركها."
+   },
+   {
+    "q": "Why has she come to the country?",
+    "choices": [
+     "to learn a language",
+     "to visit her family",
+     "to look for work"
+    ],
+    "answer": "to learn a language",
+    "why": "قالت إنها جاءت لدراسة الإنجليزية ستة أسابيع."
+   },
+   {
+    "q": "Where will she live?",
+    "choices": [
+     "with a family",
+     "in a hotel",
+     "in a room at the school"
+    ],
+    "answer": "with a family",
+    "why": "ستقيم مع عائلة في بريستول."
+   },
+   {
+    "q": "What shows that she plans to leave?",
+    "choices": [
+     "her return ticket",
+     "her passport",
+     "the address"
+    ],
+    "answer": "her return ticket",
+    "why": "قالت إن معها تذكرة عودة في التاسع من أغسطس."
+   }
+  ],
+  "words": [
+   {
+    "en": "tray",
+    "ar": "صينية"
+   },
+   {
+    "en": "liquids",
+    "ar": "سوائل"
+   },
+   {
+    "en": "bottle",
+    "ar": "زجاجة"
+   },
+   {
+    "en": "purpose",
+    "ar": "غرض"
+   },
+   {
+    "en": "visit",
+    "ar": "زيارة"
+   },
+   {
+    "en": "address",
+    "ar": "عنوان"
+   },
+   {
+    "en": "return ticket",
+    "ar": "تذكرة عودة"
+   },
+   {
+    "en": "study",
+    "ar": "يدرس"
+   }
+  ],
+  "goalAr": "تفهم أوامر التفتيش، وتجيب عن أسئلة موظف الجوازات بهدوء.",
+  "phrases": [
+   {
+    "en": "Do I need to take off my shoes?",
+    "ar": "هل عليّ أن أخلع حذائي؟"
+   },
+   {
+    "en": "take out any liquids",
+    "ar": "أخرج أي سوائل"
+   },
+   {
+    "en": "Is passport control this way?",
+    "ar": "هل مراقبة الجوازات من هنا؟"
+   },
+   {
+    "en": "What is the purpose of your visit?",
+    "ar": "ما الغرض من زيارتك؟"
+   },
+   {
+    "en": "I'm here to study English",
+    "ar": "جئت لأدرس الإنجليزية"
+   },
+   {
+    "en": "Where will you stay?",
+    "ar": "أين ستقيم؟"
+   },
+   {
+    "en": "I have a return ticket.",
+    "ar": "معي تذكرة عودة."
+   },
+   {
+    "en": "Enjoy your stay.",
+    "ar": "إقامة ممتعة."
+   }
+  ],
+  "roleplay": "You have just landed in a new country; the tutor is the passport officer and asks why you came and where you will stay."
+ },
+ "log": []
+}

@@ -1,0 +1,168 @@
+@f1-reading1|How Owls Hunt in the Dark
+P: Most birds that hunt depend on daylight. Many owls, however, look for food at night, when their prey feels safest. They manage this with two tools: remarkable ears and almost silent wings.
+P: An owl's ears are hidden under feathers on the sides of its head. In several species, one ear sits slightly higher than the other. Because of this, a sound from below reaches one ear a tiny moment before it reaches the other, or sounds a little louder in one of them. The owl's brain compares the two signals and works out where the mouse is, even when snow or leaves are covering it.
+P: Good hearing would be useless if the owl made a lot of noise itself. Most birds' wings make a clear sound as air rushes over them. The front edge of an owl's wing feathers is different: it has a comb-like border that breaks the air into smaller streams. The surface of the feathers is also soft. As a result, the owl can hear its prey during the whole flight, while the prey usually hears nothing.
+P: Engineers have studied these feathers with great interest. Some have tested similar edges on the blades of fans and wind turbines, hoping to make them quieter for the people who live nearby.
+?What is the main idea of the passage?|Owls hunt at night using sharp hearing and quiet flight.|Owls are more intelligent than most other birds that hunt.|Owls prefer cold places to warm ones.|Engineers have built machines that fly like owls.|الفقرة الأولى تحدد الأداتين، وبقية الفقرات تشرحهما.
+?Where are an owl's ears?|under feathers at the sides of the head|on top of the head|behind the wings|close to the beak|ورد في الفقرة الثانية أنها مختبئة تحت الريش على جانبي الرأس.
+?Why is it useful that one ear is higher than the other?|It helps the owl locate a sound.|It keeps the owl's head well balanced.|It protects the ears from snow.|It makes the owl fly faster.|يصل الصوت إلى الأذنين بفارق بسيط فيحدد الدماغ مكان الفريسة.
+?The word "prey" in the first paragraph means|animals that are hunted|young birds in a nest|night insects only|food left by people|الفريسة هي الحيوان الذي يُصطاد.
+?What does "it" refer to in "even when snow or leaves are covering it"?|the mouse|the owl|the ear|the brain|الحديث عن مكان الفأر المغطى بالثلج أو الأوراق.
+?What does the special edge of the feathers do?|It divides the air into small streams.|It keeps the wing warm.|It makes the owl lighter.|It frightens the mouse out of the snow.|ذُكر أن الحافة الشبيهة بالمشط تقسم الهواء إلى تيارات أصغر.
+?According to the passage, what is another advantage of quiet wings?|The owl can keep listening while it flies.|The owl can fly for more hours.|The owl can hide from larger and stronger birds.|The owl uses less energy.|تستطيع البومة سماع فريستها طوال الطيران لأنها لا تُحدث ضجيجًا.
+?What can we infer about a mouse under the snow?|It may still be in danger.|It cannot be heard.|It is easier to see.|It is always asleep.|تستطيع البومة تحديد مكانه بالسمع حتى تحت الثلج.
+?Why are engineers interested in owl feathers?|They want machines that make less noise.|They want to build stronger wings.|They hope to protect owls from wind turbines.|They need softer materials for clothes.|جرّبوا حواف مشابهة على شفرات المراوح والتوربينات لتقليل الضجيج.
+?Which statement is NOT supported by the passage?|All owls hunt only at night.|Some owls have uneven ears.|Most birds' wings can be heard.|Fan blades have been tested with similar edges.|يقول النص «كثير من البوم» لا كلها، فلا يصح التعميم.
+@f1-reading2|The Street That Lost Its Cars
+P: For thirty years, Harbor Street was the fastest way through the middle of a small coastal town. Twelve thousand vehicles used it every day. Shopkeepers believed that these drivers were their customers, so when the council suggested closing the street to traffic, most of them were against the plan.
+P: The council decided to try the idea for six months instead of arguing about it. Workers placed large plant boxes at both ends of the street and put benches where cars used to park. Buses were moved to the next road, and spaces for drivers with disabilities were kept close to each entrance.
+P: During the first month, sales fell, and several owners asked the council to stop the experiment. Then the numbers slowly changed. A survey showed that most shoppers had always come on foot or by bus; the drivers had mainly been passing through. Now that people could hear each other speak, they stayed longer. By the fourth month, two empty shops had found new owners.
+P: Not everyone was satisfied. People living on the next road complained about extra buses, and delivery drivers had to finish their work before ten in the morning. The council agreed to use quieter buses on that road.
+P: When the six months ended, the shopkeepers voted. Of forty-one owners, thirty-three wanted the street to stay closed to cars. One of them admitted that he had led the protest against the plan. "I counted cars," he said. "I should have counted customers."
+?What is the passage mainly about?|a trial that changed people's opinion|the history of a coastal town|the best way to design a bus route|a protest that stopped a project|يحكي النص عن تجربة غيّرت رأي أصحاب المتاجر.
+?Why were most shopkeepers against the plan at first?|They thought drivers bought from them.|They wanted more buses in the street.|They did not like the plants.|They had not been asked.|كانوا يعتقدون أن السائقين زبائنهم.
+?What did the council do instead of arguing?|It tested the plan for a limited time.|It paid the shopkeepers to close for a while.|It built a new road.|It asked the drivers to vote.|جرّب المجلس الفكرة ستة أشهر.
+?Who could still park near the street?|drivers with disabilities|shop owners|delivery drivers|bus drivers|أُبقيت أماكن لذوي الإعاقة قرب كل مدخل.
+?What did the survey show?|Most customers had not come by car.|Most customers wanted lower prices.|Drivers had spent the most money in the shops.|Shoppers preferred the next road.|معظم المتسوقين كانوا يأتون مشيًا أو بالحافلة.
+?What reason is suggested for people staying longer?|The street had become quieter.|The shops stayed open later.|The weather had improved.|The benches were free.|قيل إن الناس صاروا يسمع بعضهم بعضًا.
+?The phrase "passing through" is closest in meaning to|traveling without stopping|walking slowly|looking for a space|visiting friends|أي يعبرون الشارع دون توقف.
+?What change was made for people on the next road?|Quieter buses were used.|Fewer shops were opened.|The road was closed at night.|Deliveries were stopped.|وافق المجلس على استعمال حافلات أهدأ.
+?What can be inferred from the final vote?|Some owners were still unhappy.|Every owner had changed his mind.|The council ignored the result.|The street was opened again.|صوّت ثلاثة وثلاثون من واحد وأربعين، فبقي ثمانية معارضين.
+?What did the last speaker mean?|He had measured the wrong thing.|He had made a mistake in his sales.|He had lost many of his best customers.|He had wanted more cars.|عدّ السيارات وظنها زبائن، وكان عليه أن يعد الزبائن.
+@f1-reading3|The Button Nobody Wanted
+P: In the summer of 1941, a Swiss engineer named George de Mestral went walking in the mountains with his dog. When they came home, both his pants and the dog's coat were covered with small, round seeds. Most people would have pulled them off with annoyance and thought no more about it. De Mestral put one under a microscope.
+P: What he saw explained why the seeds held on so firmly. Each was covered with hundreds of tiny hooks, and the hooks had caught the loops in the cloth and the curls in the dog's hair. He began to wonder whether the same principle could be used to fasten clothes. If one strip of material had hooks and another had loops, the two could be joined with a touch and separated with a pull.
+P: The idea was simple, but making it was not. Many of the experts he visited did not take him seriously. A weaver in France finally produced the first strips by hand, in cotton, which soon wore out. De Mestral then turned to nylon and found that it formed strong hooks when it was sewn under heat. Developing a machine that could do this work took years more, and it was not until the 1950s that he was able to protect and sell his invention.
+P: He named it by joining parts of two French words, velours, meaning velvet, and crochet, meaning hook. At first the fashion world considered it ugly. Its reputation improved only after it was used in space travel, where astronauts needed to fasten objects that would otherwise float away. Skiers and divers followed, and then the makers of children's shoes.
+P: Today few people give it a second thought. Yet it also matters to those for whom buttons and laces are difficult: an elderly man with stiff fingers, for example, can close his own coat. An invention that began with a small annoyance ended by giving many people a little more independence.
+?What would be the best summary of the passage?|A close look at a small nuisance led to a useful invention.|A dog helped an engineer become rich very quickly.|Space travel produced many new materials for making clothes.|Natural materials are better than nylon.|بدأ الاختراع من ملاحظة بذور مزعجة علقت بالثياب.
+?How did de Mestral differ from "most people"?|He examined the seeds.|He threw the seeds away.|He was angry with his dog that day.|He avoided the mountains.|وضع البذرة تحت المجهر بدل أن يتخلص منها.
+?What held the seeds to the cloth?|tiny hooks|a kind of glue|rough hair|heat|كانت مغطاة بمئات الخطاطيف الدقيقة.
+?The word "fasten" in the second paragraph is closest in meaning to|close|clean|decorate|speed up|يُستعمل الفعل هنا بمعنى إغلاق الملابس وتثبيتها.
+?What was wrong with the first cotton strips?|They did not last.|They were too heavy.|They could not be sewn.|They were made by a machine.|ورد أن القطن تلف سريعًا.
+?Why did he choose nylon?|It made strong hooks when heated.|It was softer than cotton.|It was made in France.|It was popular in the fashion world at the time.|وجد أنه يكوّن خطاطيف قوية حين يُخاط تحت الحرارة.
+?What does the passage say about the invention's name?|It combines parts of two words.|It is the name of a town.|It was chosen by a weaver.|It means "seed" in French.|جمع بين جزأين من كلمتين فرنسيتين.
+?Why was it useful to astronauts?|It kept things from floating away.|It kept them warm.|It was lighter than paper.|It looked better than buttons.|احتاجوا إلى تثبيت الأشياء حتى لا تطفو.
+?What can be inferred about the fashion world?|Its opinion was not decisive in the end.|It paid for the first machine.|It used the invention before anyone else.|It preferred nylon to velvet.|عدّته قبيحًا في البداية ومع ذلك انتشر.
+?Why does the writer mention an elderly man?|to show the invention's value in daily life|to explain how it was discovered|to prove that buttons are old-fashioned|to describe the last years of the inventor's own life|مثال على من يصعب عليهم استعمال الأزرار.
+@f1-reading4|Should Students Mark Their Own Work?
+P: In most classrooms, the path of a piece of homework is predictable. The student writes it, the teacher corrects it, and the paper comes back a week later with a grade at the top. Many students look at the grade, feel pleased or disappointed, and never read the comments beside it. A great deal of a teacher's evening has gone into words that no one uses.
+P: Some schools have tried a different order. Before handing in an essay, students receive a short list of questions: Is the main argument clear in the first paragraph? Does each example support it? They then mark their own work, using the same scale as the teacher, and write one sentence explaining their decision. Only afterwards does the teacher add a mark.
+P: Critics raise a reasonable objection: students may simply give themselves high grades. In practice, the picture is more complicated. When self-marking counts toward the final result, some students do indeed inflate their scores. When it does not, and when the purpose is explained, their judgments tend to come much closer to those of their teachers. Interestingly, it is often the strongest students who are too hard on themselves, while weaker ones may not notice what is missing.
+P: This gap is precisely what makes the method worthwhile. If a student awards himself eight and the teacher awards five, the two have something definite to talk about. The conversation is no longer "Why did I get five?" but "What did you see that I did not?" Little by little, the student learns to notice weak points before anyone else mentions them, a skill that will still be needed when there is no teacher to ask.
+P: The method is not a way of saving teachers' time, at least not at first. Students have to be trained to use the scale, and early attempts are often careless. Nor does it suit every task; nobody would ask a beginner to mark his own pronunciation of sounds he cannot yet hear. Used carefully, however, it changes the role of a grade. Instead of closing the discussion, the number opens it.
+?What is the writer's main purpose?|to examine the value of a teaching method|to complain about how much work teachers have|to describe the history of school grades|to persuade schools to stop giving grades|يعرض الكاتب الطريقة ومزاياها وحدودها.
+?What problem is described in the first paragraph?|Teachers' comments are often ignored.|Homework is returned with no grade.|Students are given too much homework.|Teachers write comments that students cannot read.|ينظر الطلاب إلى الدرجة ولا يقرؤون الملاحظات.
+?What must students add to the mark they give themselves?|a sentence giving the reason|a list of new questions|a comment about the teacher|a second essay|يكتبون جملة واحدة تفسر قرارهم.
+?The word "inflate" in the third paragraph means|make higher than deserved|hide from others|calculate carefully|forget to include|أي يرفعون درجاتهم فوق ما يستحقون.
+?When are students' judgments closer to their teachers'?|when the self-given mark does not affect the final result|when the teacher marks the work first|when the strongest students in the class are absent|when the essays are very short|ذُكر أن الأحكام تتقارب حين لا تُحسب الدرجة في النتيجة ويُشرح الهدف.
+?What does the passage say about strong students?|They often judge themselves too severely.|They refuse to mark their own work.|They notice nothing missing.|They always agree with the teacher's final mark.|قيل إنهم كثيرًا ما يقسون على أنفسهم.
+?What does "This gap" refer to?|the difference between the two marks|the time before homework is returned|the space beside the comments|the distance between strong and weak classes|المقصود الفرق بين تقدير الطالب وتقدير المعلم.
+?Why does the writer mention pronunciation?|to show that the method has limits|to prove that beginners work hard|to suggest a new kind of homework|to criticize language teachers|مثال على مهمة لا تصلح لها الطريقة.
+?What can be inferred about teachers who start using this method?|They may have more work in the beginning.|They will stop writing comments.|They will need fewer lessons.|They must give higher grades.|قال الكاتب إنها لا توفر الوقت في البداية لأن الطلاب يحتاجون إلى تدريب.
+?What does the last sentence suggest?|A grade can be the start of learning.|A grade should be kept secret.|Discussions should replace writing.|Numbers are easier to understand than words.|الدرجة تفتح النقاش بدل أن تغلقه.
+@f1-structure1
+?By the time we reached the station, the train ____.|had left|has left|leaves|was leave|حدث سبق حدثًا ماضيًا آخر، فنستعمل الماضي التام.
+?She has lived in this building ____ 2012.|since|for|from|during|تأتي since مع نقطة بداية زمنية وfor مع المدة.
+?If it ____ tomorrow, we will move the party indoors.|rains|will rain|rained|would rain|بعد if في الشرط الأول يأتي المضارع البسيط.
+?My brother is ____ engineer in a small company.|an|a|the|some|تبدأ engineer بصوت علة فتسبقها an.
+?The man ____ car was stolen called the police.|whose|who|which|whom|تدل whose على الملكية: سيارته.
+?This road is ____ than the one we took yesterday.|narrower|narrow|more narrower|narrowest|المقارنة بين اثنين تحتاج إلى صيغة التفضيل بإضافة er فقط.
+?These carpets ____ by hand in the mountains.|are made|make|are making|made|السجاد يُصنع ولا يصنع، فالمبني للمجهول هو الصحيح.
+?You ____ touch that wire; it is dangerous.|must not|do not have to|would not|need|المقصود المنع لا عدم الوجوب.
+?He apologized for ____ late.|being|be|to be|been|بعد حرف الجر يأتي الفعل مع ing.
+?Neither the teacher nor the students ____ ready.|were|was|is|be|مع neither nor يتبع الفعل الاسم الأقرب، وهو جمع.
+?We stayed at home ____ the weather was terrible.|because|because of|although|despite|بعدها جملة كاملة، فنستعمل because لا because of.
+?She is very good ____ solving problems.|at|in|on|with|الصفة good يتبعها at مع المهارات.
+?How ____ sugar do you take in your coffee?|much|many|few|lots|السكر غير معدود فيأتي معه much.
+?I would rather ____ at home tonight.|stay|to stay|staying|stayed|بعد would rather يأتي الفعل المجرد.
+?The lights went out while they ____ dinner.|were having|have|are having|will have|حدث مستمر في الماضي بعد while قطعه حدث آخر.
+@f1-structure2
+?Not until he read the letter ____ what had happened.|did he understand|he understood|he did understand|understood he|حين تبدأ الجملة بـ Not until ينقلب ترتيب الفعل المساعد والفاعل.
+?If I had known about the strike, I ____ earlier.|would have left|would leave|had left|will leave|شرط مستحيل في الماضي، فجوابه would have مع التصريف الثالث.
+?The report, ____ was published last week, has caused a debate.|which|that|what|who|الجملة المعترضة بين فاصلتين تأخذ which لا that.
+?The committee suggested ____ the meeting until May.|postponing|to postpone|postpone|postponed|الفعل suggest يتبعه فعل مع ing أو جملة كاملة، لا to مع الفعل.
+?____ the high price, the tickets sold out in an hour.|Despite|Although|However|Even|بعدها اسم لا جملة، فالصحيح Despite.
+?He denied ____ the window.|breaking|to break|break|to have break|الفعل deny يتبعه فعل مع ing.
+?The number of visitors ____ risen since the bridge opened.|has|have|are|were|الفاعل هو The number وهو مفرد.
+?She speaks English ____ than her sister does.|more fluently|more fluent|fluently|most fluently|نحتاج إلى ظرف يصف الفعل وبصيغة المقارنة.
+?By next June, they ____ in this house for twenty years.|will have lived|will live|have lived|are living|مدة تكتمل في وقت محدد من المستقبل، فنستعمل المستقبل التام.
+?I had my watch ____ at the shop near the bank.|repaired|repair|repairing|to repair|التركيب have something done يأخذ التصريف الثالث.
+?The hotel was so noisy ____ we could not sleep.|that|than|as|which|التركيب so مع صفة ثم that يدل على النتيجة.
+?He must ____ the message, because he replied to it.|have seen|see|saw|had seen|استنتاج عن الماضي: must have مع التصريف الثالث.
+?The more you practice, ____ you become.|the more confident|more confident|the most confident|confident more|التركيب the more ... the more يدل على التناسب.
+?We are not used to ____ so early.|getting up|get up|got up|have got up|في be used to تكون to حرف جر بعدها فعل مع ing.
+?Hardly ____ sat down when the phone rang.|had she|she had|has she|she has|بعد Hardly في أول الجملة ينقلب الترتيب مع الماضي التام.
+@f1-listening
+#A Change of Appointment
+=Receptionist:usf, Caller:ukm
+Receptionist: Lakeside Dental Clinic, good morning. | عيادة ليكسايد للأسنان، صباح الخير.
+Caller: Hello. I have an appointment on Thursday at three, but my daughter's school play is at the same time. | مرحبًا. لديّ موعد يوم الخميس في الثالثة، لكن مسرحية مدرسة ابنتي في الوقت نفسه.
+Receptionist: You can't miss that! I have Friday at nine, or next Tuesday at half past four. | لا يمكنك أن تفوّتها! عندي الجمعة في التاسعة، أو الثلاثاء القادم في الرابعة والنصف.
+Caller: I start work at eight, so Tuesday is better. | أبدأ عملي في الثامنة، فالثلاثاء أفضل.
+Receptionist: Tuesday it is. Please come ten minutes early, because we have a new form. | الثلاثاء إذن. احضر قبل الموعد بعشر دقائق من فضلك، فلدينا نموذج جديد.
+Caller: Ten minutes early. Do I need to bring anything? | قبل الموعد بعشر دقائق. هل أحضر شيئًا معي؟
+Receptionist: Only your insurance card. The old one has expired. | بطاقة التأمين فقط. القديمة انتهت صلاحيتها.
+?Why does the caller want to change the appointment?|He wants to go to his daughter's play.|He starts a new job.|He is ill on Thursday.|He has lost his card.|مسرحية ابنته في وقت الموعد نفسه.
+?When is the new appointment?|Tuesday at 4:30|Friday at 9:00|Thursday at 3:00|Tuesday at 8:00|اختار الثلاثاء في الرابعة والنصف.
+?Why is Friday not suitable?|He will be at work.|The clinic is closed.|The dentist is away.|It is too expensive.|يبدأ عمله في الثامنة صباحًا.
+?What should he bring?|a new insurance card|a school form|an old ticket|some photographs|انتهت صلاحية بطاقته القديمة.
+#Platform Announcement
+=Announcer:ukf
+Announcer: Good afternoon. This is an announcement for passengers waiting for the two fifteen to Westport. | مساء الخير. هذا إعلان لركاب قطار الثانية والربع إلى ويستبورت.
+Announcer: Because of a fallen tree on the line, this train will leave thirty-five minutes late. | بسبب شجرة سقطت على الخط سيتأخر القطار خمسًا وثلاثين دقيقة.
+Announcer: It will now depart from platform six, not platform two. | وسيغادر الآن من الرصيف السادس لا الثاني.
+Announcer: If your ticket is for Milton only, you may take the number eight bus from outside the main entrance at no extra cost. | إذا كانت تذكرتك إلى ميلتون فقط، فيمكنك ركوب الحافلة رقم ثمانية من أمام المدخل الرئيسي دون رسوم إضافية.
+Announcer: Free tea and coffee are available in the waiting room. We are sorry for the delay. | الشاي والقهوة مجانًا في غرفة الانتظار. نعتذر عن التأخير.
+?Why is the train late?|A tree has fallen on the line.|The driver is ill.|There is snow on the platform.|The engine needs repair.|سقطت شجرة على السكة.
+?When will the train leave?|at 2:50|at 2:15|at 2:35|at 3:15|الثانية والربع مع خمس وثلاثين دقيقة تساوي الثانية وخمسين دقيقة.
+?Who can take the bus?|passengers going to Milton|everyone with a ticket|people going to Westport|passengers on platform two|الحافلة لمن تذكرته إلى ميلتون فقط.
+?What is free of charge?|hot drinks|sandwiches|taxis|new tickets for Westport|الشاي والقهوة مجانًا في غرفة الانتظار.
+#The Broken Heater
+=Tenant:yf, Landlord:usm
+Tenant: Hello, Mr. Grant, it's Amy from apartment three. The heater has stopped again. | مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى.
+Landlord: Again? I thought we fixed it in October. | مرة أخرى؟ ظننت أننا أصلحناها في أكتوبر.
+Tenant: We did, but it only works when the kitchen light is off. | أصلحناها، لكنها لا تعمل إلا إذا كان ضوء المطبخ مطفأ.
+Landlord: That sounds like the wiring, not the heater. Please don't use either until someone comes. | يبدو أن المشكلة في الأسلاك لا في المدفأة. لا تستعملي أيًا منهما حتى يأتي أحد من فضلك.
+Tenant: It's four degrees outside! | الحرارة في الخارج أربع درجات!
+Landlord: I'll bring you an electric one from my own house tonight, and the electrician can come at eight tomorrow. | سأحضر لك الليلة مدفأة كهربائية من بيتي، ويمكن للكهربائي أن يأتي غدًا في الثامنة.
+Tenant: I leave at half past seven. Could my neighbor let him in? | أغادر في السابعة والنصف. هل يمكن لجارتي أن تفتح له؟
+Landlord: That's fine. Just tell her to ask for his card. | لا بأس. فقط اطلبي منها أن تسأله عن بطاقته.
+?What does the landlord think is wrong?|the electrical wires|the age of the heater|the kitchen window|the neighbor's apartment|قال That sounds like the wiring.
+?What does he ask Amy not to do?|use the heater or the light|open the window|leave home before eight|phone the electrician|طلب ألا تستعمل أيًا منهما حتى يأتي أحد.
+?How will Amy stay warm tonight?|She will borrow a heater.|She will stay with a friend.|She will use the oven.|She will buy a blanket.|سيحضر لها مدفأة من بيته.
+?Who will open the door for the electrician?|a neighbor|Amy|Mr. Grant|Amy's sister|ستغادر إيمي في السابعة والنصف، فتفتح له جارتها.
+#A Message from the Library
+=Librarian:usf
+Librarian: Hello, this is a message for Mr. Salem from the Central Library. | مرحبًا، هذه رسالة للسيد سالم من المكتبة المركزية.
+Librarian: The audiobook you requested has arrived, and we are holding it at the front desk until Saturday evening. | وصل الكتاب الصوتي الذي طلبته، ونحتفظ به عند مكتب الاستقبال حتى مساء السبت.
+Librarian: You also have a book that was due last Monday. | لديك أيضًا كتاب كان موعد إرجاعه الاثنين الماضي.
+Librarian: There is nothing to pay if you return it this week, because we no longer charge for the first seven days. | لا يلزمك دفع شيء إن أعدته هذا الأسبوع، لأننا لم نعد نأخذ رسومًا عن الأيام السبعة الأولى.
+Librarian: Please note that we now close at six on weekdays, but we stay open until eight on Saturdays. | يرجى الانتباه إلى أننا نغلق الآن في السادسة في أيام العمل، ونبقى حتى الثامنة أيام السبت.
+?What is waiting for Mr. Salem?|an audiobook|a library card|a bill|a newspaper|وصل الكتاب الصوتي الذي طلبه.
+?How long will the library keep it for him?|until Saturday evening|until Monday|for seven days|until six o'clock today|قالت until Saturday evening.
+?What is true about his late book?|He can still return it without paying.|He has to pay for one week.|It was lost by the library.|It is due next Monday.|لا رسوم عن الأيام السبعة الأولى.
+?When is the library open longest in the evening?|on Saturdays|on Mondays|on Fridays|on weekdays|حتى الثامنة يوم السبت، وحتى السادسة في أيام العمل.
+#A Short Talk on Bread
+=Speaker:ukm
+Speaker: People often tell me they have no time to bake. I say that bread needs your time, but it hardly needs you. | كثيرًا ما يقول لي الناس إنه لا وقت لديهم للخبز. أقول إن الخبز يحتاج إلى وقتك، لكنه لا يكاد يحتاج إليك أنت.
+Speaker: You mix flour, water, salt and yeast for five minutes in the evening, and then you go to bed. | تخلط الدقيق والماء والملح والخميرة خمس دقائق في المساء، ثم تنام.
+Speaker: While you sleep, the yeast makes gas, and the dough slowly grows. | وبينما تنام تُنتج الخميرة غازًا فتنتفخ العجينة ببطء.
+Speaker: A cold kitchen is not a problem. In fact, a slow night gives the bread more flavor. | المطبخ البارد ليس مشكلة، بل إن الليلة البطيئة تعطي الخبز نكهة أغنى.
+Speaker: The commonest mistake is to add more flour because the dough feels sticky. Leave it sticky, and your bread will be soft. | أكثر الأخطاء شيوعًا إضافة دقيق لأن العجينة لزجة. اتركها لزجة وسيخرج خبزك طريًا.
+Speaker: How do you know it's done? Knock on the bottom. If it sounds hollow, take it out. | كيف تعرف أنه نضج؟ اطرق أسفله. إن بدا الصوت أجوف فأخرجه.
+?What is the speaker's main point?|Baking takes little effort.|Bread is cheaper to buy.|Baking is only for experts.|Good bread needs a warm kitchen.|الخبز يحتاج إلى وقت لا إلى جهد كبير.
+?What happens during the night?|The dough gets bigger.|The bread bakes.|The flour becomes dry.|The salt disappears.|تنتج الخميرة غازًا فتكبر العجينة.
+?What does the speaker say about a cold kitchen?|It can improve the taste.|It stops the bread growing.|It makes the bread hard.|It needs more yeast.|الليلة البطيئة تعطي الخبز نكهة أغنى.
+?How can you tell that the bread is ready?|by its sound|by its smell|by its color|by its weight|اطرق أسفله، فإن كان الصوت أجوف فقد نضج.
+@f1-analysis
+?Which sentence is written correctly?|My sister, who lives in Dubai, is a doctor.|My sister, who live in Dubai, is a doctor.|My sister, which lives in Dubai, is a doctor.|My sister who she lives in Dubai is a doctor.|نستعمل who للإنسان، والفعل مفرد، ولا نكرر الضمير she.
+?Which sentence contains a mistake?|He don't like cold coffee.|She doesn't eat meat.|They don't live here now.|Do you know the answer?|مع he نستعمل doesn't.
+?Choose the best connector: "The room was small; ____, it was very comfortable."|however|therefore|because|for example|بين الفكرتين تضاد، فالمناسب however.
+?Which sentence is the clearest?|I saw a man with a dog while I was driving home.|Driving home, a man with a dog was seen.|While driving home, a dog saw me with a man.|A man I saw driving home a dog.|يوضح الاختيار الصحيح من كان يقود ومن كان معه الكلب.
+?Which sentence needs a question mark at the end?|Could you tell me the time|I wonder what time it is|Tell me what time it is|She asked me the time|وحدها سؤال مباشر، والبقية جمل خبرية أو أمر.
+?Which is the best order? 1. Then she checked the address. 2. Huda wrote the letter. 3. Finally, she posted it.|2, 1, 3|1, 2, 3|3, 1, 2|2, 3, 1|الكتابة أولًا ثم التحقق ثم الإرسال، وتدل عليه then وfinally.
+?In which sentence should the word “may” begin with a capital letter?|Her birthday is in may.|You may sit down now.|It may rain this evening.|The train may arrive late.|اسم الشهر May يبدأ بحرف كبير، أما الفعل may فلا.
+?Which sentence does NOT belong in a paragraph about saving water?|My uncle bought a new car last week.|Turn off the tap while you brush your teeth.|A short shower uses less than a bath.|Fix a leaking pipe as soon as possible.|شراء السيارة لا علاقة له بتوفير الماء.
+?Which sentence joins these ideas best? "It was raining. We went for a walk."|Although it was raining, we went for a walk.|Because it was raining heavily, we went for a walk.|It was raining, so we went for a walk.|It was raining unless we went for a walk.|المشي رغم المطر تضاد تعبّر عنه although.
+?Which sentence is best for a formal letter?|I would be grateful for a reply by Friday.|Write back quick, okay?|I wanna hear from you soon.|Hey, don't forget to answer me!|الصيغة المهذبة الكاملة تناسب الرسالة الرسمية.

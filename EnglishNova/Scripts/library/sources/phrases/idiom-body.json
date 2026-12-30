@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Parts of the Body",
+  "titleAr": "تعابير من أعضاء الجسم",
+  "kind": "idiom",
+  "items": [
+   {
+    "en": "give someone a hand",
+    "ar": "يساعد شخصًا",
+    "level": "B1",
+    "ex": "Can you give me a hand with this box?",
+    "exAr": "هل تساعدني في حمل هذا الصندوق؟",
+    "noteAr": "ليست حرفية؛ لا علاقة لها بالمصافحة."
+   },
+   {
+    "en": "keep an eye on",
+    "ar": "ينتبه إلى",
+    "level": "B1",
+    "ex": "Keep an eye on my bag, please.",
+    "exAr": "انتبه لحقيبتي من فضلك.",
+    "noteAr": "يستعملها المكفوفون والمبصرون على السواء؛ هي مجاز."
+   },
+   {
+    "en": "by heart",
+    "ar": "عن ظهر قلب",
+    "level": "B1",
+    "ex": "He knows the whole poem by heart.",
+    "exAr": "يحفظ القصيدة كلها عن ظهر قلب.",
+    "noteAr": "مع learn وknow، وتشبه العربية."
+   },
+   {
+    "en": "have a sweet tooth",
+    "ar": "يحب الحلويات",
+    "level": "B2",
+    "ex": "My father has a real sweet tooth.",
+    "exAr": "أبي مولع بالحلويات.",
+    "noteAr": "مفرد دائمًا: tooth لا teeth."
+   },
+   {
+    "en": "play it by ear",
+    "ar": "يتصرف حسب الظروف",
+    "level": "B2",
+    "ex": "We have no plan; let's play it by ear.",
+    "exAr": "ليست لدينا خطة، لنتصرف حسب الظروف.",
+    "noteAr": "أصلها عزف الموسيقى سماعًا دون نوتة."
+   },
+   {
+    "en": "pull my leg",
+    "ar": "يمازحني بكلام غير صحيح",
+    "level": "B2",
+    "ex": "You won a car? You're pulling my leg!",
+    "exAr": "ربحت سيارة؟ أنت تمازحني!",
+    "noteAr": "لا علاقة لها بالعبارة العربية جرّ الرِّجل."
+   },
+   {
+    "en": "get cold feet",
+    "ar": "يتراجع خوفًا",
+    "level": "B2",
+    "ex": "He got cold feet an hour before the speech.",
+    "exAr": "تراجع خوفًا قبل الخطاب بساعة.",
+    "noteAr": "قبل خطوة مهمة مباشرة."
+   },
+   {
+    "en": "on the tip of my tongue",
+    "ar": "على طرف لساني",
+    "level": "B1",
+    "ex": "Her name is on the tip of my tongue.",
+    "exAr": "اسمها على طرف لساني.",
+    "noteAr": "مطابقة للعربية تمامًا."
+   },
+   {
+    "en": "off the top of my head",
+    "ar": "دون تفكير أو مراجعة",
+    "level": "B2",
+    "ex": "I can't tell you the price off the top of my head.",
+    "exAr": "لا أستطيع أن أخبرك بالسعر من ذاكرتي مباشرة.",
+    "noteAr": "تحمي نفسك بها حين لا تكون متأكدًا."
+   },
+   {
+    "en": "break a leg",
+    "ar": "بالتوفيق (قبل عرض)",
+    "level": "B2",
+    "ex": "It's your first show? Break a leg!",
+    "exAr": "أهو عرضك الأول؟ بالتوفيق!",
+    "noteAr": "للمسرح والعروض، لا لامتحان القيادة."
+   },
+   {
+    "en": "keep your chin up",
+    "ar": "لا تفقد عزيمتك",
+    "level": "B2",
+    "ex": "Keep your chin up; next year will be better.",
+    "exAr": "لا تفقد عزيمتك، فالعام القادم أفضل.",
+    "noteAr": "لمواساة شخص بعد خيبة."
+   },
+   {
+    "en": "have butterflies in my stomach",
+    "ar": "يشعر بتوتر قبل حدث",
+    "level": "B2",
+    "ex": "I had butterflies in my stomach before the interview.",
+    "exAr": "كنت متوترًا جدًا قبل المقابلة.",
+    "noteAr": "توتر خفيف لا مرض."
+   },
+   {
+    "en": "get it off my chest",
+    "ar": "يفضفض",
+    "level": "B2",
+    "ex": "I told her the truth just to get it off my chest.",
+    "exAr": "أخبرتها بالحقيقة لأفضفض فحسب.",
+    "noteAr": "بعد كتمان طويل."
+   },
+   {
+    "en": "a pain in the neck",
+    "ar": "شخص أو أمر مزعج جدًا",
+    "level": "B2",
+    "ex": "Filling in these forms is a pain in the neck.",
+    "exAr": "ملء هذه النماذج أمر مزعج جدًا.",
+    "noteAr": "لا تقلها أمام الشخص نفسه."
+   },
+   {
+    "en": "face to face",
+    "ar": "وجهًا لوجه",
+    "level": "B1",
+    "ex": "Some things are better said face to face.",
+    "exAr": "بعض الأمور يُستحسن قولها وجهًا لوجه.",
+    "noteAr": "كصفة تُكتب بشرطات: a face-to-face meeting."
+   },
+   {
+    "en": "word of mouth",
+    "ar": "من شخص إلى آخر",
+    "level": "B2",
+    "ex": "Most customers find us by word of mouth.",
+    "exAr": "يعرفنا معظم الزبائن من خلال كلام الناس.",
+    "noteAr": "دعاية مجانية بكلام الناس."
+   },
+   {
+    "en": "turn a blind eye",
+    "ar": "يتغاضى عن خطأ",
+    "level": "C1",
+    "ex": "The guard turned a blind eye to the broken rule.",
+    "exAr": "تغاضى الحارس عن المخالفة.",
+    "noteAr": "يفضّل بعض المكفوفين تجنبها؛ البديل ignore."
+   },
+   {
+    "en": "see eye to eye",
+    "ar": "يتفقان في الرأي",
+    "level": "B2",
+    "ex": "My brother and I don't see eye to eye on politics.",
+    "exAr": "لا أتفق أنا وأخي في السياسة.",
+    "noteAr": "غالبًا في النفي، وبعدها on."
+   },
+   {
+    "en": "all ears",
+    "ar": "كلي آذان صاغية",
+    "level": "B1",
+    "ex": "Tell me everything; I'm all ears.",
+    "exAr": "أخبرني بكل شيء، كلي آذان صاغية.",
+    "noteAr": "مطابقة للعربية."
+   },
+   {
+    "en": "bite your tongue",
+    "ar": "يمسك لسانه",
+    "level": "B2",
+    "ex": "I had to bite my tongue during the meeting.",
+    "exAr": "اضطررت إلى أن أمسك لساني أثناء الاجتماع.",
+    "noteAr": "حين تريد الرد وتمتنع."
+   }
+  ]
+ },
+ "log": []
+}

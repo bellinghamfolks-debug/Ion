@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Fifty Chairs",
+  "titleAr": "خمسون كرسيًا",
+  "lines": [
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "Fifty guests. That's what we decided, and that's how many chairs we've paid for.",
+    "ar": "خمسون ضيفًا. هذا ما قررناه، وهذا عدد الكراسي التي دفعنا ثمنها."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "My mother called this morning. She's invited the whole street.",
+    "ar": "اتصلت أمي هذا الصباح. لقد دعت الشارع كله."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "How many people live on your mother's street?",
+    "ar": "كم شخصًا يسكن في شارع أمك؟"
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "More than you'd think. And if we invite my uncle, we must invite his four brothers.",
+    "ar": "أكثر مما تظنين. وإن دعونا خالي فيجب أن ندعو إخوته الأربعة."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "My grandmother has a list as well. It's got page numbers.",
+    "ar": "لدى جدتي قائمة أيضًا. صفحاتها مرقمة."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "We could get a bigger hall.",
+    "ar": "يمكننا أن نستأجر قاعة أكبر."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "With what? We've spent most of the money on the fifty chairs.",
+    "ar": "بماذا؟ أنفقنا معظم المال على الكراسي الخمسين."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "What matters most to you? One thing.",
+    "ar": "ما أهم شيء لك؟ شيء واحد."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "I want to talk to everybody who comes. I don't want to wave at strangers.",
+    "ar": "أريد أن أتحدث مع كل من يأتي. لا أريد أن ألوّح لغرباء."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "I want my family not to be hurt.",
+    "ar": "وأنا أريد ألا يُجرح شعور عائلتي."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "Can both of those be true?",
+    "ar": "هل يمكن أن يتحقق الأمران معًا؟"
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "Perhaps on two different days.",
+    "ar": "ربما في يومين مختلفين."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "Go on.",
+    "ar": "تابع."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "Fifty people at the wedding. And the next day, tea and cake in my mother's street, with the doors open.",
+    "ar": "خمسون شخصًا في العرس. وفي اليوم التالي شاي وكعك في شارع أمي والأبواب مفتوحة."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "Everybody brings their own chair!",
+    "ar": "كل واحد يحضر كرسيه!"
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "And your grandmother can bring her list.",
+    "ar": "ويمكن لجدتك أن تحضر قائمتها."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "It'll cost almost nothing, and she'll be able to check the names.",
+    "ar": "لن يكلف شيئًا تقريبًا، وستتمكن من التحقق من الأسماء."
+   },
+   {
+    "speaker": "Adam",
+    "voice": "us-male",
+    "text": "Shall I tell my mother, or will you?",
+    "ar": "هل أخبر أمي أنا أم تخبرينها أنتِ؟"
+   },
+   {
+    "speaker": "Salma",
+    "voice": "young-female",
+    "text": "We'll tell her together. You hold the cake.",
+    "ar": "نخبرها معًا. أنت تمسك الكعكة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What problem do the couple have?",
+    "choices": [
+     "Too many people expect to come.",
+     "The hall has been closed.",
+     "They cannot agree on a date."
+    ],
+    "answer": "Too many people expect to come.",
+    "why": "قررا خمسين ضيفًا والعائلتان تدعوان أكثر بكثير."
+   },
+   {
+    "q": "What does Salma care about most?",
+    "choices": [
+     "speaking to every guest",
+     "having a large hall",
+     "saving all the money"
+    ],
+    "answer": "speaking to every guest",
+    "why": "تريد أن تتحدث مع كل من يأتي."
+   },
+   {
+    "q": "What is Adam's solution?",
+    "choices": [
+     "a second, simple celebration",
+     "a longer guest list",
+     "a wedding in another city next year"
+    ],
+    "answer": "a second, simple celebration",
+    "why": "شاي وكعك في شارع أمه في اليوم التالي."
+   }
+  ],
+  "words": [
+   {
+    "en": "decided",
+    "ar": "قرر"
+   },
+   {
+    "en": "guests",
+    "ar": "ضيوف"
+   },
+   {
+    "en": "hall",
+    "ar": "قاعة"
+   },
+   {
+    "en": "matters most",
+    "ar": "الأهم"
+   },
+   {
+    "en": "strangers",
+    "ar": "غرباء"
+   }
+  ]
+ },
+ "log": []
+}

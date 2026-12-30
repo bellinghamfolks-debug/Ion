@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Your Account Is in Danger",
+  "titleAr": "حسابك في خطر",
+  "lines": [
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "Mrs. Petrov? I'm calling from the security department of your bank.",
+    "ar": "السيدة بيتروف؟ أتصل بك من قسم الأمن في مصرفك."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "Oh, good morning. Is there a problem?",
+    "ar": "آه، صباح الخير. هل هناك مشكلة؟"
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "Somebody is taking money out of your account at this very moment.",
+    "ar": "أحدهم يسحب المال من حسابك في هذه اللحظة بالذات."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "How terrible! Which account?",
+    "ar": "يا للفظاعة! أي حساب؟"
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "Your main account. We have to act within ten minutes.",
+    "ar": "حسابك الرئيسي. علينا أن نتصرف خلال عشر دقائق."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "Ten minutes? My bank usually needs ten days.",
+    "ar": "عشر دقائق؟ مصرفي يحتاج عادة إلى عشرة أيام."
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "I've just sent you a code. Please read it to me.",
+    "ar": "أرسلت إليك رمزًا للتو. اقرئيه لي من فضلك."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "It says here, \"Never share this code with anyone.\"",
+    "ar": "مكتوب هنا: «لا تشارك هذا الرمز مع أي شخص»."
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "That means anyone except the bank.",
+    "ar": "يعني أي شخص ما عدا المصرف."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "I see. And what's my first name, please?",
+    "ar": "فهمت. وما اسمي الأول من فضلك؟"
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "For security reasons, I can't tell you that.",
+    "ar": "لأسباب أمنية لا أستطيع إخبارك بذلك."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "How funny. For security reasons, I can't tell you the code.",
+    "ar": "يا للطرافة. لأسباب أمنية لا أستطيع إخبارك بالرمز."
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "Madam, you're going to lose everything!",
+    "ar": "سيدتي، ستخسرين كل شيء!"
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "Then I'll hang up and call the number on the back of my card.",
+    "ar": "إذن سأغلق الخط وأتصل بالرقم المكتوب على ظهر بطاقتي."
+   },
+   {
+    "speaker": "Caller",
+    "voice": "us-male",
+    "text": "Don't do that! The line is... under repair.",
+    "ar": "لا تفعلي ذلك! الخط... تحت الصيانة."
+   },
+   {
+    "speaker": "Mrs. Petrov",
+    "voice": "us-female",
+    "text": "Young man, I taught teenagers for thirty-five years. You'll have to do better than that.",
+    "ar": "يا فتى، درّست المراهقين خمسًا وثلاثين سنة. عليك أن تأتي بما هو أفضل من ذلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which detail should make a listener suspicious?",
+    "choices": [
+     "He demands a quick decision.",
+     "He speaks politely.",
+     "He calls early in the morning."
+    ],
+    "answer": "He demands a quick decision.",
+    "why": "الضغط بالوقت من علامات الاحتيال."
+   },
+   {
+    "q": "What does the message with the code say?",
+    "choices": [
+     "not to share it",
+     "to call him back",
+     "to change the card"
+    ],
+    "answer": "not to share it",
+    "why": "كُتب فيه ألا يُشارك مع أي شخص."
+   },
+   {
+    "q": "What does Mrs. Petrov plan to do?",
+    "choices": [
+     "call the bank's real number",
+     "give him half of the code",
+     "wait ten days"
+    ],
+    "answer": "call the bank's real number",
+    "why": "ستغلق الخط وتتصل بالرقم المكتوب على بطاقتها."
+   }
+  ],
+  "words": [
+   {
+    "en": "security",
+    "ar": "أمن"
+   },
+   {
+    "en": "account",
+    "ar": "حساب"
+   },
+   {
+    "en": "code",
+    "ar": "رمز"
+   },
+   {
+    "en": "hang up",
+    "ar": "أغلق الخط"
+   },
+   {
+    "en": "under repair",
+    "ar": "تحت الصيانة"
+   }
+  ]
+ },
+ "log": []
+}

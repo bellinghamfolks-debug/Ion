@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Handling complaints",
+  "titleAr": "التعامل مع الشكاوى",
+  "lines": [
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "This is the third time I've called about the same washing machine.",
+    "ar": "هذه ثالث مرة أتصل فيها بخصوص الغسالة نفسها."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "I'm sorry, Mrs. Hale. Three calls is two too many. What is it doing now?",
+    "ar": "آسف يا سيدة هيل. ثلاث مكالمات كثيرة، كان ينبغي أن تكفي واحدة. ماذا تفعل الغسالة الآن؟"
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "It stops in the middle, full of water, with my children's uniforms inside.",
+    "ar": "تتوقف في المنتصف وهي ممتلئة بالماء، وداخلها ملابس أولادي المدرسية."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "That must be so frustrating, especially on a school night.",
+    "ar": "لا بد أن ذلك محبط جدًا، ولا سيما في ليلة مدرسة."
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "Your colleague told me to turn it off and on. I'm not stupid, you know.",
+    "ar": "طلب مني زميلك أن أطفئها وأشغلها. لست غبية كما تعلم."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "Of course not. You've already done that, so I won't ask you again.",
+    "ar": "بالطبع لا. لقد فعلت ذلك، فلن أطلبه منك مرة أخرى."
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "Good. What will you do instead?",
+    "ar": "جيد. ماذا ستفعل إذن؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "First, I can tell you how to let the water out safely tonight.",
+    "ar": "أولًا، يمكنني أن أشرح لك كيف تُخرجين الماء بأمان الليلة."
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "That would help. The clothes are swimming in there.",
+    "ar": "هذا سيفيدني. الملابس تسبح هناك."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "Second, I'm sending an engineer, not a phone call. Is tomorrow before ten all right?",
+    "ar": "ثانيًا، سأرسل إليك مهندسًا، لا مكالمة. هل يناسبك غدًا قبل العاشرة؟"
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "Before nine would be better. I work.",
+    "ar": "قبل التاسعة أفضل. عندي عمل."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "Eight fifteen, then. If he can't fix it, we'll replace the machine.",
+    "ar": "الثامنة والربع إذن. وإن لم يستطع إصلاحها فسنستبدل الغسالة."
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "Can I have that in writing?",
+    "ar": "هل أحصل على ذلك مكتوبًا؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "You'll get a message in two minutes, with my name and direct number.",
+    "ar": "ستصلك رسالة خلال دقيقتين، فيها اسمي ورقمي المباشر."
+   },
+   {
+    "speaker": "Mrs. Hale",
+    "voice": "us-female",
+    "text": "Well. That's the first useful answer I've had all week.",
+    "ar": "حسنًا. هذا أول جواب مفيد أسمعه طوال الأسبوع."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "young-male",
+    "text": "I'll call you myself at nine to make sure it's working. Now, about that water.",
+    "ar": "سأتصل بك بنفسي في التاسعة لأتأكد من أنها تعمل. والآن، بخصوص ذلك الماء."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is Mrs. Hale especially angry?",
+    "choices": [
+     "She has called twice before.",
+     "The machine is brand new.",
+     "The engineer came two hours late."
+    ],
+    "answer": "She has called twice before.",
+    "why": "هذه مكالمتها الثالثة عن المشكلة نفسها."
+   },
+   {
+    "q": "What does Omar avoid doing?",
+    "choices": [
+     "asking her to repeat a step",
+     "giving her his name",
+     "offering a time"
+    ],
+    "answer": "asking her to repeat a step",
+    "why": "لم يطلب منها إطفاء الجهاز وتشغيله مرة أخرى لأنها فعلت ذلك."
+   },
+   {
+    "q": "What happens if the repair fails?",
+    "choices": [
+     "She gets another machine.",
+     "She gets all of her money back.",
+     "She must call again."
+    ],
+    "answer": "She gets another machine.",
+    "why": "وعدها بأن يستبدلوا الغسالة."
+   },
+   {
+    "q": "What makes his promise easier to trust?",
+    "choices": [
+     "He sends it in writing with his number.",
+     "He speaks very quickly.",
+     "He blames a colleague for the first mistake."
+    ],
+    "answer": "He sends it in writing with his number.",
+    "why": "أرسل الوعد مكتوبًا مع اسمه ورقمه المباشر."
+   }
+  ],
+  "words": [
+   {
+    "en": "washing machine",
+    "ar": "غسالة"
+   },
+   {
+    "en": "uniforms",
+    "ar": "ملابس مدرسية موحدة"
+   },
+   {
+    "en": "frustrating",
+    "ar": "محبط"
+   },
+   {
+    "en": "colleague",
+    "ar": "زميل"
+   },
+   {
+    "en": "instead",
+    "ar": "بدلًا من ذلك"
+   },
+   {
+    "en": "engineer",
+    "ar": "مهندس"
+   },
+   {
+    "en": "replace",
+    "ar": "يستبدل"
+   },
+   {
+    "en": "direct number",
+    "ar": "رقم مباشر"
+   }
+  ],
+  "goalAr": "تهدّئ عميلًا غاضبًا: تستمع وتعتذر وتعطيه حلًا وموعدًا.",
+  "phrases": [
+   {
+    "en": "What is it doing now?",
+    "ar": "ماذا يحدث الآن؟"
+   },
+   {
+    "en": "That must be so frustrating",
+    "ar": "لا بد أن ذلك محبط جدًا"
+   },
+   {
+    "en": "I won't ask you again",
+    "ar": "لن أطلبه منك مرة أخرى"
+   },
+   {
+    "en": "That would help.",
+    "ar": "هذا سيفيدني."
+   },
+   {
+    "en": "I'm sending an engineer",
+    "ar": "سأرسل مهندسًا"
+   },
+   {
+    "en": "we'll replace the machine",
+    "ar": "سنستبدل الجهاز"
+   },
+   {
+    "en": "Can I have that in writing?",
+    "ar": "هل أحصل على ذلك مكتوبًا؟"
+   },
+   {
+    "en": "to make sure it's working",
+    "ar": "لأتأكد من أنه يعمل"
+   }
+  ],
+  "roleplay": "A customer is angry because a product has failed for the third time; the tutor is the angry customer."
+ },
+ "log": []
+}

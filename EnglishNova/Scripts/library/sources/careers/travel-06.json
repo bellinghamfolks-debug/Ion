@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Eating out",
+  "titleAr": "تناول الطعام في مطعم",
+  "lines": [
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "Good evening. Would you like to hear today's specials?",
+    "ar": "مساء الخير. هل تودان سماع أطباق اليوم؟"
+   },
+   {
+    "speaker": "Lubna",
+    "voice": "us-female",
+    "text": "Yes, please. And could you read us the main dishes? My friend left his glasses at home.",
+    "ar": "نعم من فضلك. وهل تقرأ لنا الأطباق الرئيسية؟ نسي صديقي نظارته في البيت."
+   },
+   {
+    "speaker": "Hugh",
+    "voice": "uk-male",
+    "text": "I left them in a taxi, actually.",
+    "ar": "بل تركتها في سيارة أجرة."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "No problem. We have grilled fish, lamb with rice, and a vegetable pie.",
+    "ar": "لا مشكلة. لدينا سمك مشوي، ولحم ضأن مع الأرز، وفطيرة خضار."
+   },
+   {
+    "speaker": "Lubna",
+    "voice": "us-female",
+    "text": "What does the fish come with?",
+    "ar": "ماذا يُقدَّم مع السمك؟"
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "Potatoes and a lemon sauce. The sauce has butter in it.",
+    "ar": "بطاطس وصلصة ليمون. في الصلصة زبدة."
+   },
+   {
+    "speaker": "Lubna",
+    "voice": "us-female",
+    "text": "Could I have the sauce on the side?",
+    "ar": "هل يمكن وضع الصلصة جانبًا؟"
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "Certainly. And for you, sir?",
+    "ar": "بالتأكيد. وأنت يا سيدي؟"
+   },
+   {
+    "speaker": "Hugh",
+    "voice": "uk-male",
+    "text": "Is the lamb spicy? My stomach and I have an agreement.",
+    "ar": "هل لحم الضأن حار؟ بيني وبين معدتي اتفاق."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "It's mild. I can ask the chef to leave out the pepper altogether.",
+    "ar": "هو معتدل. يمكنني أن أطلب من الطاهي الاستغناء عن الفلفل تمامًا."
+   },
+   {
+    "speaker": "Hugh",
+    "voice": "uk-male",
+    "text": "Then the lamb, please, and tap water for both of us.",
+    "ar": "إذن لحم الضأن من فضلك، وماء من الصنبور لنا نحن الاثنين."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "Was everything all right with your meal?",
+    "ar": "هل كان كل شيء على ما يرام في وجبتكما؟"
+   },
+   {
+    "speaker": "Lubna",
+    "voice": "us-female",
+    "text": "It was delicious. But I think there's a mistake in the bill. We've been charged for three desserts.",
+    "ar": "كانت لذيذة. لكن أظن أن في الحساب خطأ. حُسبت علينا ثلاث حلويات."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "young-male",
+    "text": "And you only had two. I'm so sorry; I'll fix it right away.",
+    "ar": "وقد طلبتما اثنتين فقط. آسف جدًا، سأصلحه حالًا."
+   },
+   {
+    "speaker": "Hugh",
+    "voice": "uk-male",
+    "text": "We only had two because I was being polite.",
+    "ar": "لم نطلب سوى اثنتين لأنني كنت مهذبًا."
+   },
+   {
+    "speaker": "Lubna",
+    "voice": "us-female",
+    "text": "Leave the third one on, then. He'll eat it.",
+    "ar": "أبقِ الثالثة إذن. سيأكلها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Lubna ask the waiter to read the menu?",
+    "choices": [
+     "Hugh cannot read it.",
+     "The menu is in French.",
+     "She wants him to hurry."
+    ],
+    "answer": "Hugh cannot read it.",
+    "why": "هيو من دون نظارته."
+   },
+   {
+    "q": "What does she want done with the sauce?",
+    "choices": [
+     "served separately",
+     "left out completely",
+     "made without lemon"
+    ],
+    "answer": "served separately",
+    "why": "on the side تعني في طبق جانبي."
+   },
+   {
+    "q": "What is wrong with the bill?",
+    "choices": [
+     "It has one dessert too many.",
+     "It is for another table.",
+     "The water is not free."
+    ],
+    "answer": "It has one dessert too many.",
+    "why": "حُسبت ثلاث حلويات وهما طلبا اثنتين."
+   },
+   {
+    "q": "How does the evening end?",
+    "choices": [
+     "Hugh gets a second dessert.",
+     "They refuse to pay.",
+     "The waiter gives them free water."
+    ],
+    "answer": "Hugh gets a second dessert.",
+    "why": "طلبت لبنى إبقاء الحلوى الثالثة لأن هيو سيأكلها."
+   }
+  ],
+  "words": [
+   {
+    "en": "specials",
+    "ar": "أطباق اليوم"
+   },
+   {
+    "en": "grilled",
+    "ar": "مشوي"
+   },
+   {
+    "en": "lamb",
+    "ar": "لحم ضأن"
+   },
+   {
+    "en": "sauce",
+    "ar": "صلصة"
+   },
+   {
+    "en": "spicy",
+    "ar": "حار"
+   },
+   {
+    "en": "mild",
+    "ar": "معتدل الطعم"
+   },
+   {
+    "en": "chef",
+    "ar": "طاهٍ"
+   },
+   {
+    "en": "desserts",
+    "ar": "حلويات"
+   }
+  ],
+  "goalAr": "تطلب طعامًا وتسأل عن المكونات، وتنبه إلى خطأ في الحساب بلطف.",
+  "phrases": [
+   {
+    "en": "Would you like to hear today's specials?",
+    "ar": "هل تودان سماع أطباق اليوم؟"
+   },
+   {
+    "en": "could you read us the main dishes?",
+    "ar": "هل تقرأ لنا الأطباق الرئيسية؟"
+   },
+   {
+    "en": "What does the fish come with?",
+    "ar": "ماذا يُقدَّم مع السمك؟"
+   },
+   {
+    "en": "Could I have the sauce on the side?",
+    "ar": "هل يمكن وضع الصلصة جانبًا؟"
+   },
+   {
+    "en": "Is the lamb spicy?",
+    "ar": "هل لحم الضأن حار؟"
+   },
+   {
+    "en": "tap water",
+    "ar": "ماء من الصنبور"
+   },
+   {
+    "en": "I think there's a mistake in the bill.",
+    "ar": "أظن أن في الحساب خطأ."
+   },
+   {
+    "en": "We've been charged for",
+    "ar": "حُسب علينا"
+   }
+  ],
+  "roleplay": "You are in a restaurant, you cannot eat one ingredient, and the bill is wrong; the tutor is the waiter."
+ },
+ "log": []
+}

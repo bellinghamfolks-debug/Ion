@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Happier at Home",
+  "titleAr": "أسعد في البيت",
+  "lines": [
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "Since I started working from home, I've slept better, I've finished more, and I've stopped shouting at traffic.",
+    "ar": "منذ بدأت العمل من البيت صرت أنام أفضل وأنجز أكثر وتوقفت عن الصراخ على الزحام."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "I'm glad. Honestly. But I need to show you the other half of the picture.",
+    "ar": "يسعدني ذلك. بصدق. لكن عليّ أن أريك النصف الآخر من الصورة."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "That sounds serious.",
+    "ar": "يبدو الأمر جادًا."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "Your own output is up by a fifth. Your team's is down, and Raj has asked to be moved.",
+    "ar": "ارتفع إنتاجك أنتِ بمقدار الخمس. وانخفض إنتاج فريقك، وطلب راج نقله."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "Raj? He never told me that anything was wrong.",
+    "ar": "راج؟ لم يخبرني قط أن هناك مشكلة."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "He said, \"I don't want to disturb her with small things.\"",
+    "ar": "قال: «لا أريد أن أزعجها بأمور صغيرة»."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "They could be connected to the new system, though, rather than to me.",
+    "ar": "قد يكون ذلك مرتبطًا بالنظام الجديد لا بي."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "Some of it is, I grant you. The other teams have the same system, and they slipped for a month and recovered.",
+    "ar": "بعضه كذلك، أسلّم لك بهذا. لدى الفرق الأخرى النظام نفسه، وتراجعت شهرًا ثم تعافت."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "Hmm. I can't really argue with that.",
+    "ar": "همم. لا أستطيع أن أجادل في ذلك."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "When you were in the office, they used to ask you four or five things on the way to the coffee machine.",
+    "ar": "حين كنتِ في المكتب كانوا يسألونك أربعة أو خمسة أشياء في الطريق إلى آلة القهوة."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "And no one's going to schedule a meeting to ask what a code means.",
+    "ar": "ولن يحدد أحد اجتماعًا ليسأل عن معنى رمز."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "Precisely. I'm not ordering you back. I don't want to lose the person who sleeps well.",
+    "ar": "بالضبط. لا آمرك بالعودة. لا أريد أن أخسر الإنسانة التي تنام جيدًا."
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "What if I came in on Tuesdays and Thursdays, with nothing in my calendar?",
+    "ar": "ماذا لو جئت أيام الثلاثاء والخميس دون أي شيء في تقويمي؟"
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "Nothing at all?",
+    "ar": "لا شيء إطلاقًا؟"
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "If it's full of meetings, I'm just working from home in a worse chair.",
+    "ar": "إن امتلأ بالاجتماعات فأنا أعمل من البيت على كرسي أسوأ."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "uk-male",
+    "text": "I like that. Shall we try it for six weeks and look at the numbers again?",
+    "ar": "يعجبني ذلك. هل نجربه ستة أسابيع ثم ننظر في الأرقام مجددًا؟"
+   },
+   {
+    "speaker": "Joanna",
+    "voice": "us-female",
+    "text": "Yes. And I'll call Raj this afternoon, about something small.",
+    "ar": "نعم. وسأتصل براج هذا المساء بشأن أمر صغير."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the problem with the new arrangement?",
+    "choices": [
+     "The team has lost easy access to Joanna.",
+     "Joanna is producing less than before.",
+     "The office has become too noisy."
+    ],
+    "answer": "The team has lost easy access to Joanna.",
+    "why": "لم يعودوا يسألونها الأمور الصغيرة كما كانوا في المكتب."
+   },
+   {
+    "q": "How does Marcus answer the point about the system?",
+    "choices": [
+     "Other teams had it and recovered.",
+     "The system has already been replaced.",
+     "Joanna chose the system herself."
+    ],
+    "answer": "Other teams had it and recovered.",
+    "why": "تراجعت الفرق الأخرى شهرًا ثم تعافت مع النظام نفسه."
+   },
+   {
+    "q": "Why does Joanna want an empty calendar on office days?",
+    "choices": [
+     "to be available for informal questions",
+     "to finish her own reports in peace",
+     "to leave earlier than usual in the afternoon"
+    ],
+    "answer": "to be available for informal questions",
+    "why": "تريد أن تكون متاحة للأسئلة العابرة لا للاجتماعات."
+   }
+  ],
+  "words": [
+   {
+    "en": "output",
+    "ar": "إنتاج"
+   },
+   {
+    "en": "disturb",
+    "ar": "يزعج"
+   },
+   {
+    "en": "grant",
+    "ar": "يسلّم"
+   },
+   {
+    "en": "recovered",
+    "ar": "تعافى"
+   },
+   {
+    "en": "schedule",
+    "ar": "يحدد موعدًا"
+   }
+  ]
+ },
+ "log": []
+}

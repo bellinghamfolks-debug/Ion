@@ -6,6 +6,8 @@ enum DailyStepKind: String, Codable, CaseIterable, Hashable {
     case lesson
     case mistakes
     case speaking
+    /// Changes every day: whatever recent results show is weakest.
+    case focus
 }
 
 struct DailyStep: Identifiable, Hashable {
@@ -43,6 +45,7 @@ struct DailySessionInput: Hashable {
     var plannedToday: Set<DailyStepKind>
     var completedToday: Set<DailyStepKind>
     var dailyGoalMinutes: Int
+    var focus: DailyFocus?
 }
 
 enum DailySessionEngine {
@@ -64,6 +67,10 @@ enum DailySessionEngine {
         if input.openMistakeCount > 0 || mistakesPlanned {
             let done = input.completedToday.contains(.mistakes) || (mistakesPlanned && input.openMistakeCount == 0)
             steps.append(DailyStep(kind: .mistakes, minutes: 3, isDone: done, count: input.openMistakeCount))
+        }
+
+        if input.focus != nil || input.plannedToday.contains(.focus) {
+            steps.append(DailyStep(kind: .focus, minutes: 6, isDone: input.completedToday.contains(.focus), count: 1))
         }
 
         // A short speaking turn closes every session; on light days (goal of

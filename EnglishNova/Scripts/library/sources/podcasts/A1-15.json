@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "The Big Chair",
+  "titleAr": "الكرسي الكبير",
+  "lines": [
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "My first day at work was in March.",
+    "ar": "كان أول يوم لي في العمل في مارس."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "I was early, and the office was empty.",
+    "ar": "كنت مبكرًا وكان المكتب خاليًا."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "There was one desk near the window, with a big chair.",
+    "ar": "كان هناك مكتب واحد قرب النافذة له كرسي كبير."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "\"This is my desk,\" I thought. \"What a nice company!\"",
+    "ar": "فكرت: «هذا مكتبي. ما ألطف هذه الشركة!»."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "I sat down, and I opened my lunch.",
+    "ar": "جلست وفتحت غدائي."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "At nine, a tall woman came in.",
+    "ar": "في التاسعة دخلت امرأة طويلة."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "She looked at my egg sandwich. She looked at me.",
+    "ar": "نظرت إلى شطيرة البيض. ثم نظرت إليّ."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "\"Are you comfortable?\" she asked.",
+    "ar": "سألتني: «هل أنت مرتاح؟»."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "\"Very,\" I said. \"And who are you?\"",
+    "ar": "قلت: «جدًا. ومن أنتِ؟»."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "\"I'm the manager,\" she said. \"And that's my chair.\"",
+    "ar": "قالت: «أنا المديرة. وهذا كرسيي»."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "My face was as red as a tomato.",
+    "ar": "صار وجهي أحمر كالطماطم."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "She laughed. She showed me a small desk by the door.",
+    "ar": "ضحكت وأرتني مكتبًا صغيرًا عند الباب."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "I work there now. But on Fridays, she lets me use the big chair.",
+    "ar": "أعمل هناك الآن. لكنها تسمح لي أيام الجمعة باستعمال الكرسي الكبير."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where did Theo sit first?",
+    "choices": [
+     "at the manager's desk",
+     "at the table by the door",
+     "in the kitchen"
+    ],
+    "answer": "at the manager's desk",
+    "why": "جلس على كرسي المديرة قرب النافذة."
+   },
+   {
+    "q": "What was Theo eating?",
+    "choices": [
+     "an egg sandwich",
+     "a big plate of rice",
+     "an apple"
+    ],
+    "answer": "an egg sandwich",
+    "why": "نظرت المديرة إلى شطيرة البيض."
+   },
+   {
+    "q": "How did the manager feel?",
+    "choices": [
+     "She thought it was funny.",
+     "She was very angry with Theo.",
+     "She was afraid."
+    ],
+    "answer": "She thought it was funny.",
+    "why": "ضحكت وأرته مكتبه."
+   }
+  ],
+  "words": [
+   {
+    "en": "desk",
+    "ar": "مكتب"
+   },
+   {
+    "en": "near the window",
+    "ar": "قرب النافذة"
+   },
+   {
+    "en": "comfortable",
+    "ar": "مرتاح"
+   },
+   {
+    "en": "manager",
+    "ar": "مدير"
+   },
+   {
+    "en": "laughed",
+    "ar": "ضحك"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Which sentence is correct?",
+    "choices": [
+     "There are fewer cars on Fridays.",
+     "There are less cars on Fridays.",
+     "There is fewer cars on Fridays.",
+     "There are few cars than on Fridays."
+    ],
+    "answer": "There are fewer cars on Fridays.",
+    "why": "السيارات معدودة فنستعمل fewer مع فعل جمع."
+   },
+   {
+    "q": "Which sentence contains a mistake?",
+    "choices": [
+     "He enjoys to read before bed.",
+     "She wants to learn French.",
+     "They decided to stay.",
+     "We agreed to wait."
+    ],
+    "answer": "He enjoys to read before bed.",
+    "why": "الفعل enjoy يتبعه فعل مع ing."
+   },
+   {
+    "q": "Choose the best connector: \"Fresh fruit is healthy; ____, it is cheap in summer.\"",
+    "choices": [
+     "moreover",
+     "however",
+     "otherwise",
+     "instead"
+    ],
+    "answer": "moreover",
+    "why": "الجملة الثانية تضيف ميزة أخرى فنستعمل moreover."
+   },
+   {
+    "q": "Which is the best opening sentence for a paragraph about learning to swim?",
+    "choices": [
+     "Learning to swim is easier when you follow a few simple steps.",
+     "Finally, try to swim without help.",
+     "Second, practice breathing in the water.",
+     "For example, my cousin did this last year."
+    ],
+    "answer": "Learning to swim is easier when you follow a few simple steps.",
+    "why": "الجملة الافتتاحية تقدّم الفكرة العامة قبل الخطوات."
+   },
+   {
+    "q": "Which sentence has the correct word order?",
+    "choices": [
+     "I have never seen such a clean kitchen.",
+     "I never have seen a such clean kitchen.",
+     "Never I have seen such a clean kitchen.",
+     "I have seen never such clean a kitchen."
+    ],
+    "answer": "I have never seen such a clean kitchen.",
+    "why": "تأتي never بين المساعد والفعل، وsuch قبل a."
+   },
+   {
+    "q": "Which sentence is a complete sentence?",
+    "choices": [
+     "The shop near my house sells fresh bread.",
+     "Because the shop near my house.",
+     "Selling fresh bread near my house.",
+     "The shop that sells fresh bread near my house."
+    ],
+    "answer": "The shop near my house sells fresh bread.",
+    "why": "وحدها فيها فاعل وفعل ومعنى تام."
+   },
+   {
+    "q": "Which is the best order? 1. As a result, she missed the bus. 2. Rana woke up late. 3. She had to take a taxi.",
+    "choices": [
+     "2, 1, 3",
+     "1, 2, 3",
+     "3, 2, 1",
+     "2, 3, 1"
+    ],
+    "answer": "2, 1, 3",
+    "why": "تأخرت في النوم، ففاتتها الحافلة، فركبت سيارة أجرة."
+   },
+   {
+    "q": "Which sentence avoids repeating the same idea?",
+    "choices": [
+     "The free gift surprised us.",
+     "The free gift that cost nothing surprised us.",
+     "The gift, which was free, cost us nothing at all.",
+     "We were surprised by the unexpected surprise."
+    ],
+    "answer": "The free gift surprised us.",
+    "why": "كلمة free تكفي، والبقية تكرر المعنى."
+   },
+   {
+    "q": "Where should the period go? \"The rain stopped we went outside\"",
+    "choices": [
+     "after \"stopped\"",
+     "after \"rain\"",
+     "after \"we\"",
+     "after \"went\""
+    ],
+    "answer": "after \"stopped\"",
+    "why": "تنتهي الجملة الأولى عند stopped وتبدأ بعدها جملة جديدة."
+   },
+   {
+    "q": "Which sentence is the most polite way to refuse an invitation?",
+    "choices": [
+     "Thank you for asking me, but I'm afraid I can't come.",
+     "No, I don't want to.",
+     "I can't. Ask someone else.",
+     "Maybe, but probably not, I don't know."
+    ],
+    "answer": "Thank you for asking me, but I'm afraid I can't come.",
+    "why": "الشكر ثم اعتذار واضح هو الأكثر لباقة."
+   }
+  ]
+ },
+ "log": []
+}

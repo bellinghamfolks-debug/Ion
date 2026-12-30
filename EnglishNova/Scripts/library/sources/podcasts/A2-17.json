@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "Turn It Off and On",
+  "titleAr": "أطفئه ثم شغله",
+  "lines": [
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "Thank you for waiting, Ruth. Have you restarted the box?",
+    "ar": "شكرًا على انتظارك يا روث. هل أعدت تشغيل الجهاز؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "Three times today. I've also talked to it nicely.",
+    "ar": "ثلاث مرات اليوم. وتكلمت معه بلطف أيضًا."
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "Could you please restart it one more time?",
+    "ar": "هل يمكنك إعادة تشغيله مرة أخرى من فضلك؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "You're the fourth person who has asked me that.",
+    "ar": "أنت رابع شخص يطلب مني ذلك."
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "I know, and I'm sorry. How many lights can you see on it?",
+    "ar": "أعرف، وأنا آسف. كم ضوءًا ترين عليه؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "I'm blind, so none. But I can hear it click.",
+    "ar": "أنا كفيفة، فلا أرى أيًا منها. لكني أسمعه يطقطق."
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "Oh, that's useful! How often does it click?",
+    "ar": "آه، هذا مفيد! كم مرة يطقطق؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "Every ten seconds. It started on Sunday.",
+    "ar": "كل عشر ثوانٍ. بدأ ذلك يوم الأحد."
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "Then it's restarting by itself, all the time. It isn't you, and it isn't the line.",
+    "ar": "إذن هو يعيد تشغيل نفسه طوال الوقت. الخلل ليس منك ولا من الخط."
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "So what is it?",
+    "ar": "ما السبب إذن؟"
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "The power cable is probably bad. Is there another one in the house?",
+    "ar": "سلك الكهرباء تالف على الأرجح. هل يوجد سلك آخر في البيت؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "Wait. I'll take the one from the lamp. I never use the lamp.",
+    "ar": "انتظر. سآخذ سلك المصباح. أنا لا أستعمل المصباح أبدًا."
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "And now?",
+    "ar": "والآن؟"
+   },
+   {
+    "speaker": "Ruth",
+    "voice": "uk-female",
+    "text": "Silence. No clicks. And my music has come back!",
+    "ar": "صمت. لا طقطقة. وعادت موسيقاي!"
+   },
+   {
+    "speaker": "Support",
+    "voice": "us-male",
+    "text": "Nobody has ever helped me so well.",
+    "ar": "لم يساعدني أحد بهذا الشكل من قبل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Ruth tired of?",
+    "choices": [
+     "restarting the box",
+     "paying for music",
+     "waiting for a visit"
+    ],
+    "answer": "restarting the box",
+    "why": "هو رابع شخص يطلب منها إعادة التشغيل."
+   },
+   {
+    "q": "What clue helps the man?",
+    "choices": [
+     "the clicking sound",
+     "the red light",
+     "the date of the bill"
+    ],
+    "answer": "the clicking sound",
+    "why": "سمعت الجهاز يطقطق كل عشر ثوانٍ."
+   },
+   {
+    "q": "What fixed the problem?",
+    "choices": [
+     "a different cable",
+     "a new box",
+     "a phone call to a friend"
+    ],
+    "answer": "a different cable",
+    "why": "أخذت سلك المصباح فتوقفت الطقطقة."
+   }
+  ],
+  "words": [
+   {
+    "en": "restart",
+    "ar": "يعيد التشغيل"
+   },
+   {
+    "en": "click",
+    "ar": "يطقطق"
+   },
+   {
+    "en": "by itself",
+    "ar": "من تلقاء نفسه"
+   },
+   {
+    "en": "cable",
+    "ar": "سلك"
+   },
+   {
+    "en": "useful",
+    "ar": "مفيد"
+   }
+  ]
+ },
+ "log": []
+}

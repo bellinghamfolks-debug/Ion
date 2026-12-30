@@ -74,7 +74,7 @@ struct LearningHomeView: View {
     @ViewBuilder
     private var statChips: some View {
         StatChip(systemImage: "flame.fill", tint: AppTheme.streak,
-                 value: "\(session.streak)", label: LE("أيام متتالية", "day streak"))
+                 value: "\(session.streak)", label: LE(ArabicCount.streakUnit(session.streak), "day streak"))
         if session.streakFreezes > 0 {
             StatChip(systemImage: "snowflake", tint: AppTheme.accentTeal,
                      value: "\(session.streakFreezes)", label: LE("حماية للسلسلة", "streak freeze"))
@@ -202,6 +202,7 @@ struct LearningHomeView: View {
         case .lesson: return step.isDone ? LE("درس اليوم مكتمل", "Today's lesson done") : LE("الدرس التالي", "Next lesson")
         case .mistakes: return LE("تدرّب على أخطائك", "Practise your mistakes")
         case .speaking: return LE("تحدّث دقيقتين", "Speak for two minutes")
+        case .focus: return (model.focus ?? .listening).title
         }
     }
 
@@ -218,6 +219,8 @@ struct LearningHomeView: View {
                                   : LE("لا أخطاء مفتوحة", "No open mistakes")
         case .speaking:
             return LE("قل جملة من درسك واحصل على ملاحظات على نطقك", "Say a sentence from your lesson and get pronunciation feedback")
+        case .focus:
+            return (model.focus ?? .listening).reason
         }
     }
 
@@ -227,6 +230,7 @@ struct LearningHomeView: View {
         case .lesson: return "play.fill"
         case .mistakes: return "arrow.uturn.backward"
         case .speaking: return "waveform.and.mic"
+        case .focus: return "scope"
         }
     }
 
@@ -236,6 +240,7 @@ struct LearningHomeView: View {
         case .lesson: return AppTheme.brand
         case .mistakes: return AppTheme.streak
         case .speaking: return AppTheme.brandSecondary
+        case .focus: return AppTheme.gold
         }
     }
 
@@ -255,6 +260,37 @@ struct LearningHomeView: View {
         case .speaking:
             PronunciationLabView(initialTarget: model.speakingSentence(for: session.selectedLevel),
                                  onComplete: { store.markDone(.speaking) })
+        case .focus:
+            focusScreen.onDisappear { Task { await checkFocus() } }
+        }
+    }
+
+    @ViewBuilder
+    private var focusScreen: some View {
+        switch model.focus ?? .listening {
+        case .fadingWords: HonestBoardView()
+        case .listening: LibraryView()
+        case .grammar: ContrastView()
+        case .fluency: OneMinuteTalkView()
+        case .reading: NewsView()
+        case .vocabulary: ExtraWordsView()
+        }
+    }
+
+    /// Done only when something was really finished there, not for opening the screen.
+    private func checkFocus() async {
+        let progress = await container.progressRepository.snapshot()
+        let domain: AdvancedSkillDomain? = switch model.focus ?? .listening {
+        case .fadingWords: nil
+        case .listening: .listening
+        case .grammar: .grammar
+        case .fluency: .speaking
+        case .reading: .reading
+        case .vocabulary: .vocabulary
+        }
+        let fading = ProgressForecast.fading(await container.vocabularyRepository.allCards())
+        if domain == nil ? fading.isEmpty : progress.practiceSessions.contains(where: { $0.domain == domain && Calendar.current.isDateInToday($0.createdAt) }) {
+            store.markDone(.focus)
         }
     }
 
@@ -265,7 +301,7 @@ struct LearningHomeView: View {
         if let word = DailyContentEngine.wordOfTheDay(catalog: model.catalog, level: session.selectedLevel) {
             InfoCard(title: LE("كلمة اليوم", "Word of the day"), systemImage: "sparkle", tint: AppTheme.warning) {
                 HStack(alignment: .firstTextBaseline) {
-                    Text(word.english)
+                    SpokenEnglish(word.english)
                         .font(.title.bold())
                         .environment(\.layoutDirection, .leftToRight)
                     if let phonetic = word.phonetic, !phonetic.isEmpty {
@@ -281,7 +317,7 @@ struct LearningHomeView: View {
                 }
                 Text(word.arabic).font(.headline)
                 if !word.example.isEmpty {
-                    Text(word.example)
+                    SpokenEnglish(word.example)
                         .environment(\.layoutDirection, .leftToRight)
                         .foregroundStyle(.secondary)
                 }
@@ -317,7 +353,7 @@ struct LearningHomeView: View {
                     Divider()
                     Text(L("تطبيق قصير"))
                         .font(.caption.bold())
-                    Text(brief.challengeEn)
+                    SpokenEnglish(brief.challengeEn)
                         .environment(\.layoutDirection, .leftToRight)
                         .textSelection(.enabled)
                 }
@@ -377,6 +413,14 @@ extension LearningHomeView {
                     NavigationLink { LiveTutorCallView() } label: {
                         ExperienceTile(title: LE("اتصل بمدرّسك", "Call your tutor"), systemImage: "phone.bubble.fill",
                                        colors: [AppTheme.brand, AppTheme.brandSecondary])
+                    }
+                    NavigationLink { LibraryView() } label: {
+                        ExperienceTile(title: LE("مكتبة الاستماع", "Listening library"), systemImage: "books.vertical.fill",
+                                       colors: [AppTheme.accentTeal, AppTheme.brandSecondary])
+                    }
+                    NavigationLink { AudioLessonsView() } label: {
+                        ExperienceTile(title: LE("درس والهاتف مقفل", "Lesson, phone locked"), systemImage: "lock.fill",
+                                       colors: [AppTheme.brand, AppTheme.accentTeal])
                     }
                     NavigationLink { DailyEpisodeView() } label: {
                         ExperienceTile(title: LE("حلقتك اليومية", "Daily episode"), systemImage: "headphones",

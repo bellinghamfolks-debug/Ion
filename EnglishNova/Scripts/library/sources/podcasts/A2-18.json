@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Grandpa Turtle",
+  "titleAr": "الجد سلحفاة",
+  "lines": [
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "Hello there. Are you waiting for somebody?",
+    "ar": "مرحبًا يا صغيري. هل تنتظر أحدًا؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "I can't find my grandpa.",
+    "ar": "لا أجد جدي."
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "Don't worry. We'll find him together. What's his name?",
+    "ar": "لا تقلق. سنجده معًا. ما اسمه؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "Turtle.",
+    "ar": "سلحفاة."
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "Is that his real name?",
+    "ar": "هل هذا اسمه الحقيقي؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "Everybody calls him that. He walks really slowly.",
+    "ar": "الجميع يناديه هكذا. إنه يمشي ببطء شديد."
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "That's good news. Then he isn't far away! What does he look like?",
+    "ar": "هذا خبر جيد. إذن ليس بعيدًا! كيف شكله؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "He's got a white beard and a green hat.",
+    "ar": "له لحية بيضاء وقبعة خضراء."
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "And what does he like at the market?",
+    "ar": "وماذا يحب في السوق؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "Cheese. He always tastes everything, and he never buys anything.",
+    "ar": "الجبن. يتذوق كل شيء دائمًا ولا يشتري شيئًا أبدًا."
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "Hold my hand. The cheese man is just over there.",
+    "ar": "أمسك يدي. بائع الجبن هناك قريبًا."
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "I can hear him! He's saying \"Mmm\"!",
+    "ar": "أسمعه! إنه يقول «ممم»!"
+   },
+   {
+    "speaker": "Vera",
+    "voice": "us-female",
+    "text": "Excuse me, sir. Are you Mr. Turtle?",
+    "ar": "عفوًا يا سيدي. هل أنت السيد سلحفاة؟"
+   },
+   {
+    "speaker": "Ollie",
+    "voice": "young-male",
+    "text": "Grandpa! You were lost!",
+    "ar": "جدي! لقد كنت ضائعًا!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is he called Turtle?",
+    "choices": [
+     "He walks slowly.",
+     "He has a green hat.",
+     "He likes the sea."
+    ],
+    "answer": "He walks slowly.",
+    "why": "قال أولي إنه يمشي ببطء شديد."
+   },
+   {
+    "q": "Where is the grandfather?",
+    "choices": [
+     "with the cheese seller",
+     "near the door",
+     "at home"
+    ],
+    "answer": "with the cheese seller",
+    "why": "كان يتذوق الجبن كعادته."
+   },
+   {
+    "q": "What does Ollie think at the end?",
+    "choices": [
+     "His grandfather was lost.",
+     "Vera is a teacher.",
+     "The market closes too early."
+    ],
+    "answer": "His grandfather was lost.",
+    "why": "قال لجده You were lost مع أن الطفل هو الضائع."
+   }
+  ],
+  "words": [
+   {
+    "en": "together",
+    "ar": "معًا"
+   },
+   {
+    "en": "turtle",
+    "ar": "سلحفاة"
+   },
+   {
+    "en": "beard",
+    "ar": "لحية"
+   },
+   {
+    "en": "tastes",
+    "ar": "يتذوق"
+   },
+   {
+    "en": "market",
+    "ar": "سوق"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,131 @@
+all|ar=كل، جميع
+who|chunk=who is that|chunkAr=مَن هذا
+what|ar=ماذا، ما
+more|ar=المزيد من، أكثر
+which|ar=أيّ (للاختيار)
+get|ar=يحصل على
+just|ar=فقط
+also|chunk=I also got a gift
+other|ar=آخر
+only|ar=فقط، ليس أكثر
+over|ar=فوق (مع الحركة عبره)
+make|ar=يصنع
+think|ar=يعتقد، يظن
+any|ar=أي
+very|ar=جدًا
+much|ar=كثير من (لما لا يُعَدّ)
+most|ar=معظم
+last|pos=adjective
+get|ex=He worked hard to get a good grade in math.|exAr=اجتهد ليحصل على درجة جيدة في الرياضيات.
+great|exAr=تبدو هذه فكرة رائعة للعشاء.
+every|ar=كل
+another|ar=آخر إضافي
+thing|ar=شيء
+give|chunk=give me the book|chunkAr=أعطني الكتاب
+each|ar=كل واحد على حدة
+someone|ar=شخص ما، أحدهم
+until|ar=حتى (وقت معيّن)
+company|ar=شركة
+real|l=A1
+different|ar=مختلف
+group|ar=مجموعة
+high|ar=مرتفع، عالٍ
+anything|ar=أي شيء
+enough|ar=كافٍ
+hard|ar=صعب
+everyone|ar=الجميع، كل الناس
+everybody|ar=الجميع (في الحديث اليومي)
+course|ar=دورة تعليمية|ex=I am taking an English course this summer.|exAr=أدرس في دورة للغة الإنجليزية هذا الصيف.
+true|ar=صحيح، حقيقي
+video|exAr=سجّل عمر مقطع فيديو قصيرًا للخطاب.
+large|ar=كبير، ضخم
+anyone|ar=أحد، أي شخص|exAr=إذا سأل عني أحد، فأخبره أنني سأعود في الثالثة.
+remember|ar=يتذكر
+yeah|ar=نعم (غير رسمية)
+idea|ar=فكرة|exAr=ركوب سيارة أجرة فكرة جيدة لأن السماء تمطر.
+move|ar=ينقل، يحرّك|chunkAr=ينقل هذه الطاولة الثقيلة
+special|ar=خاص، مميز
+stay|ar=يبقى، يمكث
+check|ar=يراجع، يتأكد من|chunkAr=يراجع إجاباتك
+yourself|ar=نفسك
+fun|ar=متعة، مرح
+fire|ar=نار، حريق
+bring|chunkAr=يُحضر مظلة|exAr=أحضر مظلة لأنها قد تمطر لاحقًا.
+example|ar=مثال
+program|ar=برنامج
+action|l=A2|ar=إجراء، فعل
+test|l=A2|ar=فحص، اختبار
+cool|l=A2
+rich|l=A1|ar=غني، ثري
+outside|exAr=يستمتع الأطفال عادة باللعب في الخارج في الجو المشمس.
+main|ar=رئيسي
+beautiful|ar=جميل
+above|ar=فوق، أعلى من
+happen|ar=يحدث، يقع
+drive|ar=يقود (سيارة)|chunkAr=يقود سيارة
+picture|ar=صورة
+hate|ar=يكره
+lose|chunkAr=يفقد مفاتيحك
+build|ar=يبني
+mine|ar=لي، مِلكي
+husband|ar=زوج (للمرأة)
+minute|exAr=تبدأ حصتنا بعد عشر دقائق.
+dance|chunkAr=يرقصون معًا
+choose|ar=يختار
+sweet|ar=حلو
+trip|ar=رحلة قصيرة
+carry|ar=يحمل
+famous|ar=مشهور
+glass|exAr=هل يمكنك أن تحضر لي كوبًا من الماء البارد؟
+correct|ar=صحيح (بلا خطأ)
+dangerous|ar=خطير
+healthy|ar=صحي، سليم الجسم
+somebody|ar=شخص ما (في الحديث اليومي)
+excited|ar=متحمس
+plane|ar=طائرة|chunkAr=تفوته الطائرة
+jump|ar=يقفز
+teach|exAr=تُدرِّس الإنجليزية في مدرسة ثانوية محلية.
+angry|ar=غاضب|chunkAr=يغضب
+actor|ar=ممثل
+holiday|ar=عطلة رسمية
+bathroom|ar=حمّام، دورة مياه
+cake|ar=كعكة
+math|ar=رياضيات
+taxi|ar=سيارة أجرة، تاكسي
+delicious|ar=لذيذ جدًا
+sheep|ar=خروف، أغنام
+aunt|chunk=my aunt's house|chunkAr=منزل خالتي
+uncle|ar=عم أو خال
+tiger|ar=نمر مخطط (ببر)|chunk=a large tiger|chunkAr=نمر مخطط كبير|exAr=رأينا نمرًا مخططًا كبيرًا في حديقة الحيوان.
+eleven|chunkAr=في الحادية عشرة من العمر|exAr=بلغ ابن أخيها الحادية عشرة من عمره.
+jeans|exAr=أرتدي عادة قميصًا قطنيًا وبنطال جينز في عطلة نهاية الأسبوع.
+mouse|ar=فأرة الحاسوب|chunk=a computer mouse|chunkAr=فأرة حاسوب
+even|ar=حتى (للتأكيد)
+through|ar=عبر، من خلال
+keep|ar=يحتفظ بـ، يُبقي|chunkAr=يحتفظ بالإيصال
+such|ar=مثل هذا، كهذا
+thought|ar=فكرة، خاطر
+however|ex=We planned to leave early. However, the car wouldn't start.|exAr=خططنا للمغادرة مبكرًا. ومع ذلك، لم تعمل السيارة.
+public|ar=عام
+case|ar=حالة، ظرف
+point|ar=نقطة، فكرة في نقاش
+power|ar=كهرباء، طاقة
+side|ar=جانب
+area|ar=منطقة
+whole|ar=كامل، بأكمله
+able|ar=قادر
+fact|ar=حقيقة، معلومة مؤكدة
+level|ar=مستوى
+president|ar=رئيس
+half|exAr=اقطع التفاحة نصفين وتقاسمها مع غيرك.
+almost|ar=تقريبًا، يكاد
+research|chunkAr=يجري بحثًا طبيًا
+guy|ar=رجل، شاب (غير رسمية)
+lot|ar=الكثير (في a lot)
+put|chunkAr=ضعه هنا
+second|ar=الثاني
+strawberry|exAr=وضعت حبات فراولة طازجة فوق وعاء الزبادي.
+carrot|chunk=a fresh carrot|chunkAr=جزرة طازجة|ex=She chopped a fresh carrot into the salad bowl.|exAr=قطّعت جزرة طازجة في وعاء السلطة.
+grandma|ar=جدتي (في الحديث العائلي)
+grandpa|ar=جدي (في الحديث العائلي)
+tooth|ar=سِنّ

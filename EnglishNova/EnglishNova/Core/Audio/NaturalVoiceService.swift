@@ -15,9 +15,19 @@ actor NaturalVoiceStore {
     private var inFlight: [String: Task<URL?, Never>] = [:]
 
     init() {
-        let caches = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-        folder = caches.appendingPathComponent("NaturalVoice", isDirectory: true)
-        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        // Not in Caches: iOS may empty that folder, and a level downloaded for offline use must stay.
+        let manager = FileManager.default
+        let old = manager.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("NaturalVoice", isDirectory: true)
+        var target = manager.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("NaturalVoice", isDirectory: true)
+        if !manager.fileExists(atPath: target.path), manager.fileExists(atPath: old.path) {
+            try? manager.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? manager.moveItem(at: old, to: target)
+        }
+        try? manager.createDirectory(at: target, withIntermediateDirectories: true)
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        try? target.setResourceValues(values)
+        folder = target
     }
 
     nonisolated static func key(text: String, voice: String, style: String) -> String {
@@ -97,6 +107,8 @@ actor NaturalVoiceStore {
     func clearCache() {
         try? FileManager.default.removeItem(at: folder)
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        // Levels are no longer complete offline.
+        for level in CEFRLevel.allCases { UserDefaults.standard.removeObject(forKey: "offline.level.\(level.rawValue)") }
     }
 
     private static func download(text: String, voice: String, style: String) async -> Data? {
@@ -123,6 +135,7 @@ actor NaturalVoiceStore {
             }
         }
         // 2. Ask the server to generate it (signed-in learners).
+        if PaidRequestGuard.blocks("voice/speak") { return (nil, "free-test") }
         guard let token = KeychainStore().string(for: "server.authToken"), !token.isEmpty else { return (nil, "signed-out") }
         var request = URLRequest(url: base.appendingPathComponent("voice/speak"), timeoutInterval: 40)
         request.httpMethod = "POST"
@@ -171,6 +184,17 @@ enum NaturalVoicePreferences {
     static func voice(for language: String) -> String {
         let region = language.lowercased().hasSuffix("gb") ? "uk" : "us"
         return "\(region)-\(gender)"
+    }
+
+    /// The phone's locale closest to a server voice, for when its clip can't be had.
+    static func locale(forVoice voice: String) -> String {
+        switch voice.prefix(2) {
+        case "uk", "sc": return "en-GB"
+        case "au": return "en-AU"
+        case "in": return "en-IN"
+        case "ar": return "ar-SA"
+        default: return "en-US"
+        }
     }
 
     /// Server style for a system speech rate (slower rates ask for a slow, clear reading).

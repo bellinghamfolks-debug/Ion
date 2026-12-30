@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Before My First Day",
+  "titleAr": "قبل يومي الأول",
+  "lines": [
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "Welcome to the team, Idris! Is there anything that you need before Monday?",
+    "ar": "أهلًا بك في الفريق يا إدريس! هل هناك ما تحتاج إليه قبل يوم الاثنين؟"
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "Yes, there is. I use a screen reader, so I'd like to ask about your software.",
+    "ar": "نعم. أستعمل قارئ شاشة، لذا أود أن أسأل عن برامجكم."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "Of course. I must admit that I don't know much about screen readers.",
+    "ar": "بالطبع. عليّ أن أعترف أنني لا أعرف الكثير عن قارئات الشاشة."
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "That's fine. It's a program that reads the screen to me and lets me work with the keyboard.",
+    "ar": "لا بأس. إنه برنامج يقرأ لي الشاشة ويتيح لي العمل بلوحة المفاتيح."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "We use three main programs. The calendar, the customer list and the ordering system.",
+    "ar": "نستعمل ثلاثة برامج رئيسية: التقويم وقائمة الزبائن ونظام الطلبات."
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "I know the first two, and they work well. Could I test the ordering system this week?",
+    "ar": "أعرف الأولين وهما يعملان جيدًا. هل يمكنني اختبار نظام الطلبات هذا الأسبوع؟"
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "This week? You don't start until Monday.",
+    "ar": "هذا الأسبوع؟ أنت لا تبدأ قبل يوم الاثنين."
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "I'd rather find a problem on Wednesday than in front of a customer.",
+    "ar": "أفضّل أن أكتشف مشكلة يوم الأربعاء على أن أكتشفها أمام زبون."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "That makes sense. And if there is a problem?",
+    "ar": "هذا منطقي. وإن وُجدت مشكلة؟"
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "Usually it's a button without a name. The company that made it can often fix that in a day.",
+    "ar": "عادة يكون زرًا بلا اسم. تستطيع الشركة المصممة إصلاحه غالبًا في يوم."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "Who should I put you in contact with?",
+    "ar": "بمن أصلك؟"
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "Whoever looks after the system. I'll send them a list with exact steps.",
+    "ar": "بمن يتولى النظام. سأرسل إليه قائمة بخطوات دقيقة."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "Is there anything we should change in the office?",
+    "ar": "هل هناك ما ينبغي أن نغيره في المكتب؟"
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "Just tell me when you move the furniture. Chairs are my natural enemies.",
+    "ar": "فقط أخبروني حين تحركون الأثاث. الكراسي أعدائي الطبيعيون."
+   },
+   {
+    "speaker": "Ms. Keller",
+    "voice": "us-female",
+    "text": "I'll warn everyone. Thank you for being so clear.",
+    "ar": "سأنبه الجميع. شكرًا على وضوحك."
+   },
+   {
+    "speaker": "Idris",
+    "voice": "uk-male",
+    "text": "Thank you for asking first. It saves both of us a difficult Monday.",
+    "ar": "شكرًا لأنك سألتِ أولًا. هذا يجنبنا معًا يوم اثنين صعبًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Idris want to do this week?",
+    "choices": [
+     "test one of the programs",
+     "meet the customers",
+     "buy a new keyboard for his desk"
+    ],
+    "answer": "test one of the programs",
+    "why": "طلب اختبار نظام الطلبات قبل يومه الأول."
+   },
+   {
+    "q": "What is the most common problem, according to Idris?",
+    "choices": [
+     "a button with no name",
+     "a slow computer",
+     "a missing screen"
+    ],
+    "answer": "a button with no name",
+    "why": "قال Usually it's a button without a name."
+   },
+   {
+    "q": "What does he ask the office to do?",
+    "choices": [
+     "tell him when furniture is moved",
+     "remove all of the chairs",
+     "give him a separate room"
+    ],
+    "answer": "tell him when furniture is moved",
+    "why": "طلب إخباره حين يُحرك الأثاث."
+   }
+  ],
+  "words": [
+   {
+    "en": "admit",
+    "ar": "يعترف"
+   },
+   {
+    "en": "keyboard",
+    "ar": "لوحة مفاتيح"
+   },
+   {
+    "en": "makes sense",
+    "ar": "منطقي"
+   },
+   {
+    "en": "in contact with",
+    "ar": "على تواصل مع"
+   },
+   {
+    "en": "warn",
+    "ar": "ينبه"
+   }
+  ]
+ },
+ "log": []
+}

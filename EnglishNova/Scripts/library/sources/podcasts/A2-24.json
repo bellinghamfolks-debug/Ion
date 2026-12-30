@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "A Very Small Scratch",
+  "titleAr": "خدش صغير جدًا",
+  "lines": [
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "Fiona, I've brought your car back. I washed it, too!",
+    "ar": "فيونا، أعدت سيارتك. وغسلتها أيضًا!"
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "You washed it? What did you break?",
+    "ar": "غسلتها؟ ماذا كسرت؟"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "Nothing! Well, there's a small scratch on the door.",
+    "ar": "لا شيء! حسنًا، هناك خدش صغير في الباب."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "How small?",
+    "ar": "كم صغره؟"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "Like a pencil.",
+    "ar": "كقلم رصاص."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "As thin as a pencil?",
+    "ar": "رفيع كقلم رصاص؟"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "As long as a pencil. As long as six pencils, maybe.",
+    "ar": "طويل كقلم رصاص. ربما كستة أقلام."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Ali!",
+    "ar": "علي!"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "I was parking near a wall, and the wall came closer.",
+    "ar": "كنت أوقفها قرب جدار، فاقترب الجدار."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Walls don't move.",
+    "ar": "الجدران لا تتحرك."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "I know. It was my fault, and I'll pay for the repair. I promise.",
+    "ar": "أعرف. كان خطئي وسأدفع تكلفة الإصلاح. أعدك."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Thank you for telling me right away.",
+    "ar": "شكرًا لأنك أخبرتني فورًا."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "You're not angry?",
+    "ar": "ألستِ غاضبة؟"
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Have you looked at the other door?",
+    "ar": "هل نظرت إلى الباب الآخر؟"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "us-male",
+    "text": "No. Why?",
+    "ar": "لا. لماذا؟"
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "I met the same wall last month.",
+    "ar": "لقد قابلت الجدار نفسه الشهر الماضي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How long is the scratch?",
+    "choices": [
+     "as long as six pencils",
+     "as long as one finger",
+     "as long as the car"
+    ],
+    "answer": "as long as six pencils",
+    "why": "اعترف أخيرًا أنه بطول ستة أقلام."
+   },
+   {
+    "q": "What does Ali promise?",
+    "choices": [
+     "to pay for the repair",
+     "to buy a new car",
+     "to paint the wall next week"
+    ],
+    "answer": "to pay for the repair",
+    "why": "قال I'll pay for the repair."
+   },
+   {
+    "q": "Why isn't Fiona very angry?",
+    "choices": [
+     "She did the same thing.",
+     "She has another car.",
+     "She didn't like the color."
+    ],
+    "answer": "She did the same thing.",
+    "why": "قابلت الجدار نفسه الشهر الماضي."
+   }
+  ],
+  "words": [
+   {
+    "en": "scratch",
+    "ar": "خدش"
+   },
+   {
+    "en": "parking",
+    "ar": "يوقف السيارة"
+   },
+   {
+    "en": "my fault",
+    "ar": "خطئي"
+   },
+   {
+    "en": "repair",
+    "ar": "إصلاح"
+   },
+   {
+    "en": "right away",
+    "ar": "فورًا"
+   }
+  ]
+ },
+ "log": []
+}

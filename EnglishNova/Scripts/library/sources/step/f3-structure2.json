@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "Were he to resign, the company ____ in trouble.",
+    "choices": [
+     "would be",
+     "will be",
+     "is",
+     "had been"
+    ],
+    "answer": "would be",
+    "why": "شرط افتراضي بصيغة مقلوبة، وجوابه would."
+   },
+   {
+    "q": "The students, half of ____ live abroad, attend online.",
+    "choices": [
+     "whom",
+     "who",
+     "them",
+     "which"
+    ],
+    "answer": "whom",
+    "why": "بعد حرف الجر of مع الأشخاص نستعمل whom."
+   },
+   {
+    "q": "She has difficulty ____ the difference between the two sounds.",
+    "choices": [
+     "hearing",
+     "to hear",
+     "hear",
+     "in hear"
+    ],
+    "answer": "hearing",
+    "why": "بعد have difficulty يأتي فعل مع ing."
+   },
+   {
+    "q": "The meeting has been put ____ until Thursday.",
+    "choices": [
+     "off",
+     "away",
+     "out",
+     "down"
+    ],
+    "answer": "off",
+    "why": "الفعل المركب put off يعني يؤجل."
+   },
+   {
+    "q": "____ having studied all night, he failed the test.",
+    "choices": [
+     "Despite",
+     "Although",
+     "Even though",
+     "However"
+    ],
+    "answer": "Despite",
+    "why": "بعدها فعل مع ing لا جملة، فنستعمل Despite."
+   },
+   {
+    "q": "He can't have taken the car; the keys ____ still here.",
+    "choices": [
+     "are",
+     "were been",
+     "have",
+     "being"
+    ],
+    "answer": "are",
+    "why": "المفاتيح جمع والوصف للحاضر."
+   },
+   {
+    "q": "Rarely ____ such a generous person.",
+    "choices": [
+     "have I met",
+     "I have met",
+     "I met",
+     "met I have"
+    ],
+    "answer": "have I met",
+    "why": "بعد Rarely في أول الجملة ينقلب الترتيب."
+   },
+   {
+    "q": "The tickets cost less than we ____.",
+    "choices": [
+     "had expected",
+     "have expected",
+     "would expecting",
+     "expecting"
+    ],
+    "answer": "had expected",
+    "why": "التوقع سبق معرفة السعر، فنستعمل الماضي التام."
+   },
+   {
+    "q": "It's high time we ____ this old computer.",
+    "choices": [
+     "replaced",
+     "replace",
+     "will replace",
+     "replacing"
+    ],
+    "answer": "replaced",
+    "why": "بعد it's high time نستعمل صيغة الماضي."
+   },
+   {
+    "q": "Not only ____ late, but he also forgot the documents.",
+    "choices": [
+     "did he arrive",
+     "he arrived",
+     "he did arrive",
+     "arrived he"
+    ],
+    "answer": "did he arrive",
+    "why": "بعد Not only في أول الجملة ينقلب الترتيب."
+   },
+   {
+    "q": "The scientist whose work ____ the prize is from Cairo.",
+    "choices": [
+     "won",
+     "winning",
+     "was won",
+     "has been won"
+    ],
+    "answer": "won",
+    "why": "الفاعل work والفعل مبني للمعلوم في الماضي."
+   },
+   {
+    "q": "By the time you get this message, I ____ the country.",
+    "choices": [
+     "will have left",
+     "had left",
+     "have left",
+     "am leaving"
+    ],
+    "answer": "will have left",
+    "why": "فعل يكتمل قبل لحظة في المستقبل."
+   },
+   {
+    "q": "She'd rather ____ than ask for help.",
+    "choices": [
+     "struggle",
+     "to struggle",
+     "struggling",
+     "struggled"
+    ],
+    "answer": "struggle",
+    "why": "بعد would rather يأتي الفعل المجرد."
+   },
+   {
+    "q": "There is no point ____ about it now.",
+    "choices": [
+     "in worrying",
+     "to worry",
+     "worry",
+     "of worry"
+    ],
+    "answer": "in worrying",
+    "why": "التركيب no point in مع فعل مع ing."
+   },
+   {
+    "q": "He spoke quietly ____ wake the baby.",
+    "choices": [
+     "so as not to",
+     "so not",
+     "for not",
+     "in order that"
+    ],
+    "answer": "so as not to",
+    "why": "نستعمل so as not to مع الفعل للتعبير عن غاية منفية."
+   }
+  ]
+ },
+ "log": []
+}

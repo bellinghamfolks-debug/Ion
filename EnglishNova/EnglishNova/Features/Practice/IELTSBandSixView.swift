@@ -288,13 +288,13 @@ struct IELTSWritingPracticeView: View {
                     .foregroundStyle(.secondary)
 
                 InfoCard(title: L("السؤال"), systemImage: "doc.text.fill") {
-                    Text(task.prompt)
+                    SpokenEnglish(task.prompt)
                         .environment(\.layoutDirection, .leftToRight)
                         .textSelection(.enabled)
                     if let description = task.accessibleSourceDescription {
                         Divider()
                         Text(L("وصف نصي كامل للبيانات")).font(.headline)
-                        Text(description)
+                        SpokenEnglish(description)
                             .environment(\.layoutDirection, .leftToRight)
                             .textSelection(.enabled)
                         Text(L("هذا الوصف النصي هو مصدر البيانات المعتمد للمهمة، ولا توجد صورة مطلوبة لفهمها."))

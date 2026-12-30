@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Get and Go",
+  "titleAr": "أفعال مركبة مع get وgo",
+  "kind": "phrasal",
+  "items": [
+   {
+    "en": "get up",
+    "ar": "ينهض من السرير",
+    "level": "A2",
+    "ex": "I get up at six, even on Fridays.",
+    "exAr": "أنهض في السادسة حتى يوم الجمعة.",
+    "noteAr": "يختلف عن wake up التي تعني يستيقظ فقط؛ قد تستيقظ ولا تنهض."
+   },
+   {
+    "en": "get on",
+    "ar": "يركب (حافلة أو قطارًا)",
+    "level": "A2",
+    "ex": "We got on the wrong bus and ended up at the port.",
+    "exAr": "ركبنا الحافلة الخطأ وانتهى بنا الأمر في الميناء.",
+    "noteAr": "للسيارة الصغيرة نقول get in لا get on."
+   },
+   {
+    "en": "get off",
+    "ar": "ينزل من (حافلة أو قطار)",
+    "level": "A2",
+    "ex": "Get off at the next stop and walk back.",
+    "exAr": "انزل في المحطة التالية وارجع ماشيًا.",
+    "noteAr": "لا نضع from بعدها: get off the bus."
+   },
+   {
+    "en": "get back",
+    "ar": "يعود",
+    "level": "A2",
+    "ex": "What time did you get back last night?",
+    "exAr": "في أي ساعة عدت ليلة أمس؟",
+    "noteAr": "لا نقول get back to home، بل get back home دون to."
+   },
+   {
+    "en": "go back",
+    "ar": "يرجع إلى مكان",
+    "level": "A2",
+    "ex": "She forgot her charger and had to go back.",
+    "exAr": "نسيت شاحنها واضطرت إلى الرجوع.",
+    "noteAr": "نقول go back to work، لكن go back home دون to."
+   },
+   {
+    "en": "go out",
+    "ar": "يخرج للترفيه",
+    "level": "A2",
+    "ex": "They hardly ever go out during the week.",
+    "exAr": "نادرًا ما يخرجان خلال أيام العمل.",
+    "noteAr": "تعني غالبًا الخروج للتسلية، لا مجرد مغادرة الغرفة."
+   },
+   {
+    "en": "go on",
+    "ar": "يستمر، يتابع",
+    "level": "A2",
+    "ex": "Sorry I interrupted you. Please go on.",
+    "exAr": "آسف لأني قاطعتك. تابع من فضلك.",
+    "noteAr": "يأتي بعدها الفعل مع ing: go on talking."
+   },
+   {
+    "en": "get along",
+    "ar": "ينسجم مع",
+    "level": "B1",
+    "ex": "My two sons finally get along with each other.",
+    "exAr": "صار ابناي ينسجمان معًا أخيرًا.",
+    "noteAr": "البريطانيون يقولون أيضًا get on with."
+   },
+   {
+    "en": "get over",
+    "ar": "يتعافى من، يتجاوز",
+    "level": "B1",
+    "ex": "It took him a month to get over the flu.",
+    "exAr": "احتاج إلى شهر ليتعافى من الإنفلونزا.",
+    "noteAr": "لا تفصل الفعل: get over it، لا get it over."
+   },
+   {
+    "en": "get rid of",
+    "ar": "يتخلص من",
+    "level": "B1",
+    "ex": "How can I get rid of this smell?",
+    "exAr": "كيف أتخلص من هذه الرائحة؟",
+    "noteAr": "ثلاث كلمات لا تنفصل، ولا تُستعمل من دون of."
+   },
+   {
+    "en": "get through",
+    "ar": "يجتاز وقتًا صعبًا، يتمكن من الاتصال",
+    "level": "B1",
+    "ex": "I called the clinic ten times before I got through.",
+    "exAr": "اتصلت بالعيادة عشر مرات قبل أن يردوا عليّ.",
+    "noteAr": "لها معنيان، والسياق يحدد: الاتصال أو تجاوز محنة."
+   },
+   {
+    "en": "go off",
+    "ar": "يرن (المنبه)، ينفجر",
+    "level": "B1",
+    "ex": "Her alarm goes off at five every morning.",
+    "exAr": "يرن منبهها في الخامسة كل صباح.",
+    "noteAr": "المنبه goes off أي يبدأ بالرنين، مع أن off توحي بالعكس."
+   },
+   {
+    "en": "go over",
+    "ar": "يراجع",
+    "level": "B1",
+    "ex": "Let's go over the numbers once more.",
+    "exAr": "لنراجع الأرقام مرة أخرى.",
+    "noteAr": "أخف من review، ومناسبة للعمل والدراسة."
+   },
+   {
+    "en": "go through",
+    "ar": "يمر بتجربة صعبة، يفحص بدقة",
+    "level": "B1",
+    "ex": "He's going through a difficult time at work.",
+    "exAr": "يمر بفترة صعبة في عمله.",
+    "noteAr": "تشبه العربية: يمر بـ، لكنها بلا حرف جر ثانٍ."
+   },
+   {
+    "en": "get away with",
+    "ar": "يفلت من العقاب على",
+    "level": "B2",
+    "ex": "You won't get away with copying his report.",
+    "exAr": "لن تفلت من العقاب على نسخ تقريره.",
+    "noteAr": "يأتي بعدها اسم أو فعل مع ing."
+   },
+   {
+    "en": "get around to",
+    "ar": "يجد وقتًا لفعل شيء مؤجل",
+    "level": "B2",
+    "ex": "I never got around to fixing that shelf.",
+    "exAr": "لم أجد وقتًا قط لإصلاح ذلك الرف.",
+    "noteAr": "تكثر في النفي، ويأتي بعدها الفعل مع ing."
+   },
+   {
+    "en": "go ahead",
+    "ar": "تفضّل، ابدأ",
+    "level": "A2",
+    "ex": "Go ahead, ask me anything.",
+    "exAr": "تفضّل، اسألني ما تشاء.",
+    "noteAr": "وحدها ردّ مهذب بالموافقة على طلب."
+   },
+   {
+    "en": "get by",
+    "ar": "يدبر أموره بالقليل",
+    "level": "B2",
+    "ex": "We can get by on one salary for now.",
+    "exAr": "يمكننا أن ندبر أمورنا براتب واحد حاليًا.",
+    "noteAr": "يأتي بعدها on مع المال، وin مع اللغة: get by in English."
+   },
+   {
+    "en": "go for",
+    "ar": "يختار",
+    "level": "B1",
+    "ex": "I think I'll go for the lentil soup.",
+    "exAr": "أظن أنني سأختار شوربة العدس.",
+    "noteAr": "شائعة عند الطلب في المطعم."
+   },
+   {
+    "en": "get to the point",
+    "ar": "يدخل في صلب الموضوع",
+    "level": "B2",
+    "ex": "Could you get to the point? I have a train to catch.",
+    "exAr": "هل تدخل في صلب الموضوع؟ عليّ اللحاق بقطار.",
+    "noteAr": "مباشرة وقد تبدو جافة؛ خففها بسؤال مهذب."
+   }
+  ]
+ },
+ "log": []
+}

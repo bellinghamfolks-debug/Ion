@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "A Letter for Number Nineteen",
+  "titleAr": "رسالة لرقم تسعة عشر",
+  "lines": [
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "I live at number sixteen. One day, a letter came.",
+    "ar": "أسكن في رقم ستة عشر. ذات يوم وصلت رسالة."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "First, I looked at the name. It wasn't my name.",
+    "ar": "في البداية نظرت إلى الاسم. لم يكن اسمي."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "Then I looked at the number. It was nineteen!",
+    "ar": "ثم نظرت إلى الرقم. كان تسعة عشر!"
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "The nine was very small, like a six.",
+    "ar": "كانت التسعة صغيرة جدًا كأنها ستة."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "After lunch, I walked to number nineteen.",
+    "ar": "بعد الغداء مشيت إلى رقم تسعة عشر."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "An old lady opened the door. Her name was Ruth.",
+    "ar": "فتحت الباب سيدة عجوز اسمها روث."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "She read the letter, and she danced!",
+    "ar": "قرأت الرسالة ورقصت!"
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "\"I have a baby granddaughter!\" she said.",
+    "ar": "قالت: «صارت لي حفيدة!»."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "We drank tea, and she showed me photos.",
+    "ar": "شربنا الشاي وأرتني صورًا."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "That was five years ago.",
+    "ar": "كان ذلك قبل خمس سنوات."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "Now I visit Ruth every Sunday.",
+    "ar": "والآن أزور روث كل يوم أحد."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "The baby is five, and she writes to me too.",
+    "ar": "صار عمر الطفلة خمس سنوات، وهي تكتب إليّ أيضًا."
+   },
+   {
+    "speaker": "Bella",
+    "voice": "uk-female",
+    "text": "Her nines look like sixes.",
+    "ar": "وتسعاتها تشبه الستات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the letter come to Bella?",
+    "choices": [
+     "The nine looked like a six.",
+     "Her sister Bella lives there too.",
+     "Ruth moved house."
+    ],
+    "answer": "The nine looked like a six.",
+    "why": "كانت التسعة مكتوبة كأنها ستة."
+   },
+   {
+    "q": "What was the news in the letter?",
+    "choices": [
+     "a new baby",
+     "a wedding",
+     "a new job"
+    ],
+    "answer": "a new baby",
+    "why": "قالت روث إن لها حفيدة."
+   },
+   {
+    "q": "How often does Bella visit Ruth?",
+    "choices": [
+     "every Sunday",
+     "only once a year",
+     "every day"
+    ],
+    "answer": "every Sunday",
+    "why": "قالت every Sunday."
+   }
+  ],
+  "words": [
+   {
+    "en": "letter",
+    "ar": "رسالة"
+   },
+   {
+    "en": "first",
+    "ar": "أولًا"
+   },
+   {
+    "en": "then",
+    "ar": "ثم"
+   },
+   {
+    "en": "granddaughter",
+    "ar": "حفيدة"
+   },
+   {
+    "en": "visit",
+    "ar": "يزور"
+   }
+  ]
+ },
+ "log": []
+}

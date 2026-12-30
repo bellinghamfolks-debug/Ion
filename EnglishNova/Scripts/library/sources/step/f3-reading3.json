@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Return of the Night Train",
+  "passage": "At the beginning of this century, Europe's night trains appeared to be finished. Budget airlines sold seats for less than the price of a meal, and high-speed lines had turned overnight journeys into morning ones. One after another, the sleeping cars were sold or left to rust behind the stations where they had once been the pride of the railway.\nThe economics were against them. An ordinary carriage can seat about eighty people and make several trips a day. A sleeping car carries perhaps thirty, makes a single journey, and needs clean sheets every morning. Railway companies also have to pay for each kilometer of track they use, whereas airlines cross borders in the air without paying tax on their fuel for international flights.\nWhat saved the night train was a combination of stubbornness and changing habits. When the German railway gave up its sleeping cars in 2016, the Austrian company bought many of them and took over some of the routes. Few experts expected it to succeed. Within a few years, however, its trains were often full weeks in advance. Some passengers wanted to reduce the pollution caused by their travel. Others had simply noticed that a short flight is not short at all once the journey to the airport, the lines and the waiting are included.\nNew routes have followed, though not all of them have survived. Old carriages break down, new ones take years to build, and each country still has its own signals, voltages and rules. A train that crosses four borders may need several different locomotives before breakfast.\nThose who love these trains rarely mention any of this. They talk about falling asleep to the beat of the wheels and waking in another language. It is, one regular traveler explained, the only hotel that moves you while you do nothing at all.",
+  "quiz": [
+   {
+    "q": "What does the passage mainly describe?",
+    "choices": [
+     "the decline and partial recovery of a form of travel",
+     "the advantages of cheap airlines over trains",
+     "the way sleeping cars are cleaned and repaired",
+     "the history of the German railway company"
+    ],
+    "answer": "the decline and partial recovery of a form of travel",
+    "why": "يصف النص تراجع قطارات الليل ثم عودتها الجزئية."
+   },
+   {
+    "q": "What had happened to many sleeping cars by the early 2000s?",
+    "choices": [
+     "They were no longer in use.",
+     "They were changed into hotels.",
+     "They were moved to Austria for free.",
+     "They were used by budget airlines."
+    ],
+    "answer": "They were no longer in use.",
+    "why": "بيعت أو تُركت تصدأ خلف المحطات."
+   },
+   {
+    "q": "Why does a sleeping car earn less than an ordinary one?",
+    "choices": [
+     "It carries fewer people and travels once a day.",
+     "Its tickets are always cheaper than a meal.",
+     "It uses more fuel than an airplane does.",
+     "It can only be used during the summer."
+    ],
+    "answer": "It carries fewer people and travels once a day.",
+    "why": "يحمل نحو ثلاثين ويقوم برحلة واحدة."
+   },
+   {
+    "q": "What advantage of airlines is mentioned?",
+    "choices": [
+     "They pay no fuel tax on international flights.",
+     "They offer passengers clean sheets.",
+     "They receive money from the railways.",
+     "They use smaller and quieter airports."
+    ],
+    "answer": "They pay no fuel tax on international flights.",
+    "why": "ذُكر أنها لا تدفع ضريبة وقود الرحلات الدولية."
+   },
+   {
+    "q": "The word \"stubbornness\" in the third paragraph suggests that the company",
+    "choices": [
+     "refused to give up",
+     "made a careless mistake",
+     "copied its competitors",
+     "lost interest quickly"
+    ],
+    "answer": "refused to give up",
+    "why": "العناد هنا هو الإصرار رغم توقعات الخبراء."
+   },
+   {
+    "q": "What surprised the experts?",
+    "choices": [
+     "the high demand for the trains",
+     "the price of the old carriages",
+     "the speed of the new routes",
+     "the number of flights each week"
+    ],
+    "answer": "the high demand for the trains",
+    "why": "لم يتوقعوا النجاح، ثم امتلأت القطارات قبل أسابيع."
+   },
+   {
+    "q": "Why do some travelers think a short flight is not really short?",
+    "choices": [
+     "Much time is spent before and after it.",
+     "The planes often fly more slowly at night.",
+     "The airports are closed in the morning.",
+     "The pilots must cross several borders."
+    ],
+    "answer": "Much time is spent before and after it.",
+    "why": "يُحسب معها الطريق إلى المطار والطوابير والانتظار."
+   },
+   {
+    "q": "What does the fourth paragraph mainly discuss?",
+    "choices": [
+     "technical difficulties",
+     "the comfort of passengers",
+     "the price of tickets",
+     "competition from buses"
+    ],
+    "answer": "technical difficulties",
+    "why": "تتحدث الفقرة عن الأعطال واختلاف الإشارات والجهد الكهربائي."
+   },
+   {
+    "q": "What does \"waking in another language\" mean?",
+    "choices": [
+     "arriving in a different country",
+     "dreaming in a foreign language",
+     "being woken by a stranger",
+     "forgetting where the train began"
+    ],
+    "answer": "arriving in a different country",
+    "why": "يستيقظ المسافر وقد صار في بلد يتكلم لغة أخرى."
+   },
+   {
+    "q": "What can be inferred about the future of night trains?",
+    "choices": [
+     "It is promising but uncertain.",
+     "It depends only on low prices.",
+     "It has already been decided.",
+     "It will be better than that of airlines."
+    ],
+    "answer": "It is promising but uncertain.",
+    "why": "هناك طرق جديدة لكن بعضها لم يستمر والصعوبات قائمة."
+   }
+  ]
+ },
+ "log": []
+}

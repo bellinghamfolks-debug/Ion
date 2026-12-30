@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "No Receipt",
+  "titleAr": "بلا إيصال",
+  "lines": [
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "Can I help you, sir?",
+    "ar": "هل أساعدك يا سيدي؟"
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "Yes. This shirt is too small.",
+    "ar": "نعم. هذا القميص صغير جدًا."
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "Is it for you?",
+    "ar": "هل هو لك؟"
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "It's a gift from my aunt. She thinks I'm ten.",
+    "ar": "هدية من خالتي. تظن أنني في العاشرة."
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "Do you have the receipt?",
+    "ar": "هل معك الإيصال؟"
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "No, I don't. Is that a problem?",
+    "ar": "لا، ليس معي. هل هذه مشكلة؟"
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "I can't give you money. But you can change it.",
+    "ar": "لا أستطيع أن أعيد لك المال. لكن يمكنك تبديله."
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "Great. Do you have it in a large?",
+    "ar": "رائع. هل لديكم مقاس كبير؟"
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "Only in pink.",
+    "ar": "باللون الوردي فقط."
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "Hmm. How does it look?",
+    "ar": "همم. كيف يبدو؟"
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "It's too big, to be honest.",
+    "ar": "إنه كبير جدًا بصراحة."
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "And the medium?",
+    "ar": "والمقاس المتوسط؟"
+   },
+   {
+    "speaker": "Assistant",
+    "voice": "uk-female",
+    "text": "Now that is a good shirt.",
+    "ar": "هذا هو القميص الجيد."
+   },
+   {
+    "speaker": "Leo",
+    "voice": "us-male",
+    "text": "Pink it is! My aunt will love it.",
+    "ar": "الوردي إذن! ستحبه خالتي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with the first shirt?",
+    "choices": [
+     "It is too small.",
+     "It has a small hole.",
+     "It is old."
+    ],
+    "answer": "It is too small.",
+    "why": "قال This shirt is too small."
+   },
+   {
+    "q": "Why can't Leo get his money back?",
+    "choices": [
+     "He has no receipt.",
+     "He wore the shirt.",
+     "The shop is closing."
+    ],
+    "answer": "He has no receipt.",
+    "why": "ليس معه الإيصال فيمكنه التبديل فقط."
+   },
+   {
+    "q": "Which size does he take?",
+    "choices": [
+     "medium",
+     "large",
+     "small"
+    ],
+    "answer": "medium",
+    "why": "الكبير واسع والمتوسط مناسب."
+   }
+  ],
+  "words": [
+   {
+    "en": "too small",
+    "ar": "صغير جدًا"
+   },
+   {
+    "en": "gift",
+    "ar": "هدية"
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال"
+   },
+   {
+    "en": "change it",
+    "ar": "بدّله"
+   },
+   {
+    "en": "medium",
+    "ar": "متوسط"
+   }
+  ]
+ },
+ "log": []
+}

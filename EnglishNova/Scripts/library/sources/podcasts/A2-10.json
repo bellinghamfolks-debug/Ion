@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "One Question About the Neighbors",
+  "titleAr": "سؤال واحد عن الجيران",
+  "lines": [
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "This is the living room. There's a lot of light in the morning.",
+    "ar": "هذه غرفة الجلوس. الضوء فيها كثير في الصباح."
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "It's lovely. Is it quiet at night?",
+    "ar": "جميلة. هل هي هادئة ليلًا؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "And there are two big closets in the bedroom!",
+    "ar": "وفي غرفة النوم خزانتان كبيرتان!"
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "Great. How much is the heating in winter?",
+    "ar": "رائع. كم تكلف التدفئة في الشتاء؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "About sixty dollars a month. The kitchen is new, too.",
+    "ar": "نحو ستين دولارًا في الشهر. والمطبخ جديد أيضًا."
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "And who lives upstairs?",
+    "ar": "ومن يسكن في الأعلى؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Have you seen the balcony? You can grow tomatoes there.",
+    "ar": "هل رأيتِ الشرفة؟ يمكنك زراعة الطماطم فيها."
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "Mr. Webb, I've asked you about the noise, and you talked about closets.",
+    "ar": "سيد ويب، سألتك عن الضجيج فتحدثت عن الخزائن."
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Did I?",
+    "ar": "حقًا؟"
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "Yes. Could you tell me who lives upstairs, please?",
+    "ar": "نعم. هل يمكنك أن تخبرني من يسكن في الأعلى من فضلك؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "He's a very nice young man. He plays the drums.",
+    "ar": "شاب لطيف جدًا. يعزف على الطبول."
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "I see. How often?",
+    "ar": "فهمت. كم مرة؟"
+   },
+   {
+    "speaker": "Mr. Webb",
+    "voice": "uk-male",
+    "text": "Only on days that end with a Y.",
+    "ar": "فقط في أيام الأسبوع كلها."
+   },
+   {
+    "speaker": "Dana",
+    "voice": "us-female",
+    "text": "Then we need to talk about the rent again.",
+    "ar": "إذن علينا أن نتحدث عن الإيجار مرة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Mr. Webb not want to talk about?",
+    "choices": [
+     "the noise",
+     "the kitchen",
+     "the balcony"
+    ],
+    "answer": "the noise",
+    "why": "سألته عن الضجيج فتحدث عن الخزائن والشرفة."
+   },
+   {
+    "q": "Why does Dana ask twice?",
+    "choices": [
+     "He didn't answer.",
+     "She didn't hear.",
+     "She forgot the price."
+    ],
+    "answer": "He didn't answer.",
+    "why": "تجنب السؤال فأعادته بأدب."
+   },
+   {
+    "q": "What does \"days that end with a Y\" mean?",
+    "choices": [
+     "every day",
+     "only Friday",
+     "never"
+    ],
+    "answer": "every day",
+    "why": "كل أيام الأسبوع بالإنجليزية تنتهي بحرف Y، فهو يعزف كل يوم."
+   }
+  ],
+  "words": [
+   {
+    "en": "living room",
+    "ar": "غرفة الجلوس"
+   },
+   {
+    "en": "closets",
+    "ar": "خزائن"
+   },
+   {
+    "en": "heating",
+    "ar": "تدفئة"
+   },
+   {
+    "en": "balcony",
+    "ar": "شرفة"
+   },
+   {
+    "en": "rent",
+    "ar": "إيجار"
+   }
+  ]
+ },
+ "log": []
+}

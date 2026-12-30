@@ -1,5 +1,6 @@
 import Foundation
 import Combine
+import WidgetKit
 
 @MainActor
 final class HomeViewModel: ObservableObject {
@@ -9,6 +10,7 @@ final class HomeViewModel: ObservableObject {
     @Published var dueCount = 0
     @Published var dueLessonReviewCount = 0
     @Published var remedialCount = 0
+    @Published var focus: DailyFocus?
     @Published var dailyPlan: DailyLearningPlan?
     @Published var insights: LearningInsights?
     @Published var personalizedRecommendations: [PersonalizedRecommendation] = []
@@ -33,6 +35,11 @@ final class HomeViewModel: ObservableObject {
             progress = loadedProgress
             memory = loadedMemory
             dueCount = dueCards.count
+            let fading = ProgressForecast.fading(await container.vocabularyRepository.allCards())
+            focus = DailyFocus.pick(progress: loadedProgress, fading: fading.count)
+            let word = DailyContentEngine.wordOfTheDay(catalog: loadedCatalog, level: container.session.selectedLevel)
+            DailyWord.share(word.map { DailyWord(w: $0.english, ar: $0.arabic, ex: $0.example, exAr: $0.exampleArabic) }, due: dueCards.count)
+            WidgetCenter.shared.reloadAllTimelines()
             dueLessonReviewCount = LessonReviewEngine.dueCandidates(catalog: loadedCatalog, snapshot: loadedProgress).count
             remedialCount = RemedialPracticeEngine.items(mistakes: loadedMemory.mistakes, catalog: loadedCatalog).count
             dailyPlan = LearningPlanner.makePlan(
@@ -103,7 +110,9 @@ final class HomeViewModel: ObservableObject {
             openMistakeCount: remedialCount,
             plannedToday: store.planned,
             completedToday: store.completed,
-            dailyGoalMinutes: goalMinutes
+            dailyGoalMinutes: goalMinutes,
+            // Light days stay light.
+            focus: goalMinutes > 5 ? focus : nil
         ))
     }
 

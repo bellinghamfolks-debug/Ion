@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "That Was My Idea",
+  "titleAr": "تلك كانت فكرتي",
+  "lines": [
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "Why didn't you say anything in there?",
+    "ar": "لماذا لم تقل شيئًا هناك؟"
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "About what?",
+    "ar": "عن ماذا؟"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "Colin stood up and presented your booking plan as his own, with your spelling mistake still in it.",
+    "ar": "وقف كولن وعرض خطة الحجز الخاصة بك على أنها خطته، وخطؤك الإملائي ما زال فيها."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "I noticed the spelling mistake.",
+    "ar": "لاحظت الخطأ الإملائي."
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "If I'd been you, I would have jumped on the table.",
+    "ar": "لو كنت مكانك لقفزت على الطاولة."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "And then I'd have been the man on the table. By the time I'd found the words, they were on item five.",
+    "ar": "وعندها كنت سأصير الرجل الذي على الطاولة. حين وجدت الكلمات كانوا قد وصلوا إلى البند الخامس."
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "You could have said something small. \"I'm glad Colin likes the plan I sent him on Monday.\"",
+    "ar": "كان يمكنك أن تقول شيئًا صغيرًا. «يسعدني أن كولن أعجبته الخطة التي أرسلتها إليه يوم الاثنين»."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "That's annoyingly good. Where were you when I needed it?",
+    "ar": "هذه جيدة بشكل مزعج. أين كنتِ حين احتجت إليها؟"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "Sitting opposite you, wondering whether I ought to speak.",
+    "ar": "جالسة قبالتك أتساءل هل ينبغي أن أتكلم."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "Why didn't you?",
+    "ar": "لماذا لم تفعلي؟"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "I thought that it might embarrass you. So we were both being polite, and Colin was being promoted.",
+    "ar": "ظننت أن ذلك قد يحرجك. كنا إذن كلانا مهذبين، وكان كولن يترقى."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "Do you think he did it on purpose?",
+    "ar": "هل تظنين أنه فعلها عمدًا؟"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "I honestly can't tell. He may have forgotten where he'd read it. It happens.",
+    "ar": "لا أستطيع الجزم بصراحة. ربما نسي أين قرأها. هذا يحدث."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "Then I'd rather ask him than accuse him.",
+    "ar": "إذن أفضّل أن أسأله على أن أتهمه."
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "Today, though. In a week it'll have become a fact.",
+    "ar": "لكن اليوم. بعد أسبوع سيكون قد صار حقيقة ثابتة."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "\"Colin, that was my plan. Would you mind telling the others, before I send round the details?\"",
+    "ar": "«كولن، تلك كانت خطتي. هل تمانع أن تخبر الآخرين قبل أن أرسل التفاصيل؟»"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "It's clear, it's calm, and it gives him a door to walk through.",
+    "ar": "واضحة وهادئة وتترك له بابًا يخرج منه."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "And next time?",
+    "ar": "وفي المرة القادمة؟"
+   },
+   {
+    "speaker": "Renee",
+    "voice": "us-female",
+    "text": "Next time I'll be the one who says, \"Tobias, isn't this yours?\" You'd do it for me.",
+    "ar": "في المرة القادمة سأكون أنا من يقول: «توبياس، أليست هذه لك؟». كنت ستفعلها من أجلي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What proved that the plan was Tobias's?",
+    "choices": [
+     "It contained his spelling mistake.",
+     "It was signed on every page.",
+     "It had been filmed the day before."
+    ],
+    "answer": "It contained his spelling mistake.",
+    "why": "بقي خطؤه الإملائي في الخطة كما هو."
+   },
+   {
+    "q": "Why did Renee keep quiet in the meeting?",
+    "choices": [
+     "She was afraid of embarrassing him.",
+     "She agreed with most of Colin's proposal.",
+     "She had arrived too late."
+    ],
+    "answer": "She was afraid of embarrassing him.",
+    "why": "ظنت أن كلامها قد يحرجه."
+   },
+   {
+    "q": "Why should Tobias act the same day?",
+    "choices": [
+     "Later, everyone will accept the false version.",
+     "Colin is leaving the company.",
+     "The plan will be canceled."
+    ],
+    "answer": "Later, everyone will accept the false version.",
+    "why": "قالت إن الأمر سيصير حقيقة ثابتة بعد أسبوع."
+   }
+  ],
+  "words": [
+   {
+    "en": "presented",
+    "ar": "عرض"
+   },
+   {
+    "en": "opposite",
+    "ar": "قبالة"
+   },
+   {
+    "en": "on purpose",
+    "ar": "عمدًا"
+   },
+   {
+    "en": "accuse",
+    "ar": "يتهم"
+   },
+   {
+    "en": "calm",
+    "ar": "هادئ"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,448 @@
+{
+ "doc": {
+  "parts": [
+   {
+    "title": "Renting a Bicycle",
+    "lines": [
+     {
+      "speaker": "Shop",
+      "voice": "young-male",
+      "text": "Morning! Looking for a bike?",
+      "ar": "صباح الخير! تبحثين عن دراجة؟"
+     },
+     {
+      "speaker": "Visitor",
+      "voice": "us-female",
+      "text": "Two, actually. My husband can't see, so we need one with two seats.",
+      "ar": "نحتاج إلى مقعدين. زوجي كفيف، لذا نريد دراجة بمقعدين."
+     },
+     {
+      "speaker": "Shop",
+      "voice": "young-male",
+      "text": "A tandem! I have one, but it's booked until noon.",
+      "ar": "دراجة لشخصين! عندي واحدة، لكنها محجوزة حتى الظهر."
+     },
+     {
+      "speaker": "Visitor",
+      "voice": "us-female",
+      "text": "Noon is fine. How much is it for the afternoon?",
+      "ar": "الظهر مناسب. كم أجرتها لفترة ما بعد الظهر؟"
+     },
+     {
+      "speaker": "Shop",
+      "voice": "young-male",
+      "text": "Twenty pounds, and I keep a card or a passport until you're back.",
+      "ar": "عشرون جنيهًا، وأحتفظ ببطاقة أو جواز سفر حتى تعودا."
+     },
+     {
+      "speaker": "Visitor",
+      "voice": "us-female",
+      "text": "And helmets?",
+      "ar": "والخوذتان؟"
+     },
+     {
+      "speaker": "Shop",
+      "voice": "young-male",
+      "text": "They're included. The river path is flat, but turn back at the bridge. After that it's all mud.",
+      "ar": "مشمولتان. طريق النهر مستوٍ، لكن ارجعا عند الجسر، فبعده كله طين."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why do they need a special bicycle?",
+      "choices": [
+       "One rider is blind.",
+       "They have a small child.",
+       "The road is very steep.",
+       "They have a lot of luggage."
+      ],
+      "answer": "One rider is blind.",
+      "why": "الزوج كفيف فيحتاجان إلى دراجة لشخصين."
+     },
+     {
+      "q": "When will the bicycle be free?",
+      "choices": [
+       "at midday",
+       "in the evening",
+       "the next morning",
+       "immediately"
+      ],
+      "answer": "at midday",
+      "why": "هي محجوزة حتى الظهر."
+     },
+     {
+      "q": "What must the visitor leave at the shop?",
+      "choices": [
+       "an identity document",
+       "twenty pounds extra",
+       "her telephone",
+       "both helmets"
+      ],
+      "answer": "an identity document",
+      "why": "يحتفظ البائع ببطاقة أو جواز سفر."
+     },
+     {
+      "q": "Why should they turn back at the bridge?",
+      "choices": [
+       "The path becomes muddy.",
+       "The bridge is closed.",
+       "The shop shuts early.",
+       "The river is too deep."
+      ],
+      "answer": "The path becomes muddy.",
+      "why": "بعد الجسر يصبح الطريق طينًا."
+     }
+    ]
+   },
+   {
+    "title": "A Radio Weather Report",
+    "lines": [
+     {
+      "speaker": "Presenter",
+      "voice": "uk-female",
+      "text": "And now the weather. If you are planning a picnic, have it this morning.",
+      "ar": "والآن حالة الطقس. إن كنتم تخططون لنزهة فاجعلوها هذا الصباح."
+     },
+     {
+      "speaker": "Presenter",
+      "voice": "uk-female",
+      "text": "The sun will stay with us until about one o'clock.",
+      "ar": "ستبقى الشمس معنا حتى الواحدة تقريبًا."
+     },
+     {
+      "speaker": "Presenter",
+      "voice": "uk-female",
+      "text": "After that, strong winds will arrive from the west, with heavy rain by the evening.",
+      "ar": "بعد ذلك تصل رياح قوية من الغرب، مع أمطار غزيرة بحلول المساء."
+     },
+     {
+      "speaker": "Presenter",
+      "voice": "uk-female",
+      "text": "Drivers on the coast road should expect delays, as parts of it may be closed.",
+      "ar": "على سائقي الطريق الساحلي توقع التأخير، فقد تُغلق أجزاء منه."
+     },
+     {
+      "speaker": "Presenter",
+      "voice": "uk-female",
+      "text": "Tomorrow will be dry but much colder, with a high of only six degrees.",
+      "ar": "سيكون الغد جافًا لكنه أبرد بكثير، ولن تتجاوز الحرارة ست درجات."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the best time for a picnic?",
+      "choices": [
+       "before one o'clock",
+       "in the late afternoon",
+       "during the evening",
+       "early tomorrow night"
+      ],
+      "answer": "before one o'clock",
+      "why": "تبقى الشمس حتى الواحدة تقريبًا."
+     },
+     {
+      "q": "What will happen in the evening?",
+      "choices": [
+       "It will rain a lot.",
+       "The wind will stop.",
+       "The sun will come back.",
+       "The temperature will rise."
+      ],
+      "answer": "It will rain a lot.",
+      "why": "أمطار غزيرة بحلول المساء."
+     },
+     {
+      "q": "What warning is given to drivers?",
+      "choices": [
+       "A road may be partly closed.",
+       "There will be ice on the roads.",
+       "There is a traffic accident.",
+       "Fuel stations will be shut."
+      ],
+      "answer": "A road may be partly closed.",
+      "why": "قد تُغلق أجزاء من الطريق الساحلي."
+     },
+     {
+      "q": "How will tomorrow be different?",
+      "choices": [
+       "colder and without rain",
+       "warmer and very windy",
+       "wetter than today",
+       "exactly the same as today"
+      ],
+      "answer": "colder and without rain",
+      "why": "جاف لكنه أبرد بكثير."
+     }
+    ]
+   },
+   {
+    "title": "Two Students and a Project",
+    "lines": [
+     {
+      "speaker": "Hind",
+      "voice": "young-female",
+      "text": "Marco, our presentation is on Monday, and we have eleven pages about coffee.",
+      "ar": "ماركو، عرضنا يوم الاثنين ولدينا إحدى عشرة صفحة عن القهوة."
+     },
+     {
+      "speaker": "Marco",
+      "voice": "us-male",
+      "text": "Coffee is a big subject!",
+      "ar": "القهوة موضوع كبير!"
+     },
+     {
+      "speaker": "Hind",
+      "voice": "young-female",
+      "text": "We have five minutes. The teacher stops people. Remember poor Luke?",
+      "ar": "لدينا خمس دقائق. المعلم يوقف الناس. هل تذكر لوك المسكين؟"
+     },
+     {
+      "speaker": "Marco",
+      "voice": "us-male",
+      "text": "He was still on the introduction. All right, what do we cut?",
+      "ar": "كان ما زال في المقدمة. حسنًا، ماذا نحذف؟"
+     },
+     {
+      "speaker": "Hind",
+      "voice": "young-female",
+      "text": "The history. Everyone does the history. Let's keep the part about the farmers' wages.",
+      "ar": "التاريخ. الجميع يتحدث عن التاريخ. لنُبقِ الجزء الخاص بأجور المزارعين."
+     },
+     {
+      "speaker": "Marco",
+      "voice": "us-male",
+      "text": "That's the strongest part, but it's also the saddest.",
+      "ar": "هذا أقوى جزء، لكنه أحزنها أيضًا."
+     },
+     {
+      "speaker": "Hind",
+      "voice": "young-female",
+      "text": "Then we finish with the village that opened its own shop.",
+      "ar": "إذن نختم بالقرية التي افتتحت متجرها الخاص."
+     },
+     {
+      "speaker": "Marco",
+      "voice": "us-male",
+      "text": "Good. I'll bring real coffee, so at least they'll stay awake.",
+      "ar": "جيد. سأحضر قهوة حقيقية، ليبقوا مستيقظين على الأقل."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the students' problem?",
+      "choices": [
+       "They have too much material.",
+       "They cannot agree on a subject.",
+       "They have lost some pages.",
+       "They have no time to practice."
+      ],
+      "answer": "They have too much material.",
+      "why": "إحدى عشرة صفحة لخمس دقائق."
+     },
+     {
+      "q": "What happened to Luke?",
+      "choices": [
+       "He was stopped before he finished.",
+       "He forgot his introduction.",
+       "He spoke about farmers.",
+       "He arrived on the wrong day."
+      ],
+      "answer": "He was stopped before he finished.",
+      "why": "أوقفه المعلم وهو ما زال في المقدمة."
+     },
+     {
+      "q": "Which part will they leave out?",
+      "choices": [
+       "the history of coffee",
+       "the wages of the farmers",
+       "the story of the village",
+       "the final conclusion"
+      ],
+      "answer": "the history of coffee",
+      "why": "قالت هند The history. Everyone does the history."
+     },
+     {
+      "q": "How will the presentation end?",
+      "choices": [
+       "with a hopeful example",
+       "with a sad story",
+       "with a list of prices",
+       "with a short test"
+      ],
+      "answer": "with a hopeful example",
+      "why": "يختمان بالقرية التي افتتحت متجرها."
+     }
+    ]
+   },
+   {
+    "title": "A Message from School",
+    "lines": [
+     {
+      "speaker": "Secretary",
+      "voice": "uk-female",
+      "text": "Good morning. This is Green Lane School with a message for all parents of year four.",
+      "ar": "صباح الخير. هذه مدرسة غرين لين برسالة إلى جميع أولياء أمور الصف الرابع."
+     },
+     {
+      "speaker": "Secretary",
+      "voice": "uk-female",
+      "text": "Tomorrow's trip to the farm will go ahead, but the bus will leave at eight fifteen instead of nine.",
+      "ar": "ستُقام رحلة الغد إلى المزرعة، لكن الحافلة ستغادر في الثامنة والربع بدل التاسعة."
+     },
+     {
+      "speaker": "Secretary",
+      "voice": "uk-female",
+      "text": "Please send your child with boots, a warm coat and a packed lunch without nuts.",
+      "ar": "أرسلوا مع أطفالكم أحذية طويلة ومعطفًا دافئًا وغداءً خاليًا من المكسرات."
+     },
+     {
+      "speaker": "Secretary",
+      "voice": "uk-female",
+      "text": "If your child is afraid of large animals, tell us today, so that a teacher can stay close by.",
+      "ar": "إن كان طفلكم يخاف الحيوانات الكبيرة فأخبرونا اليوم ليبقى معلم بقربه."
+     },
+     {
+      "speaker": "Secretary",
+      "voice": "uk-female",
+      "text": "We expect to be back by half past three.",
+      "ar": "نتوقع العودة قبل الثالثة والنصف."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What has changed about the trip?",
+      "choices": [
+       "the time the bus leaves",
+       "the place they will visit",
+       "the day of the trip",
+       "the price of the ticket"
+      ],
+      "answer": "the time the bus leaves",
+      "why": "تغادر الحافلة في الثامنة والربع بدل التاسعة."
+     },
+     {
+      "q": "What must the lunch not contain?",
+      "choices": [
+       "nuts",
+       "meat",
+       "fruit",
+       "sweets"
+      ],
+      "answer": "nuts",
+      "why": "طُلب غداء خالٍ من المكسرات."
+     },
+     {
+      "q": "Why should some parents contact the school?",
+      "choices": [
+       "Their child fears big animals.",
+       "Their child has no coat.",
+       "They want to join the trip.",
+       "They cannot pay today."
+      ],
+      "answer": "Their child fears big animals.",
+      "why": "حتى يبقى معلم قريبًا من الطفل."
+     },
+     {
+      "q": "When will the children return?",
+      "choices": [
+       "before 3:30",
+       "at 8:15",
+       "around 9:00",
+       "after 5:00"
+      ],
+      "answer": "before 3:30",
+      "why": "قالت by half past three."
+     }
+    ]
+   },
+   {
+    "title": "A Short Talk on Asking Better Questions",
+    "lines": [
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "When I was a young reporter, I asked a farmer, \"Was the winter difficult?\" He said, \"Yes.\" The interview was over.",
+      "ar": "حين كنت صحفية شابة سألت مزارعًا: «هل كان الشتاء صعبًا؟» فقال: «نعم»، وانتهت المقابلة."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "The next day I asked his wife, \"What did you eat in February?\" She talked for an hour.",
+      "ar": "وفي اليوم التالي سألت زوجته: «ماذا كنتم تأكلون في فبراير؟» فتحدثت ساعة."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "A question that can be answered with yes usually will be.",
+      "ar": "السؤال الذي يمكن أن يُجاب عنه بنعم يُجاب عنه بها في الغالب."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "Ask about one day, one meal, one room, and people begin to remember.",
+      "ar": "اسأل عن يوم واحد أو وجبة واحدة أو غرفة واحدة، فيبدأ الناس بالتذكر."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "And then comes the hardest part, which is to close your mouth.",
+      "ar": "ثم يأتي الجزء الأصعب، وهو أن تغلق فمك."
+     },
+     {
+      "speaker": "Speaker",
+      "voice": "us-female",
+      "text": "Three seconds of silence feel like an age, but the best sentences live on the other side of them.",
+      "ar": "ثلاث ثوانٍ من الصمت تبدو دهرًا، لكن أجمل الجمل تسكن خلفها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why did the first interview fail?",
+      "choices": [
+       "The question was too closed.",
+       "The farmer was too busy.",
+       "The winter had been mild.",
+       "The reporter arrived late."
+      ],
+      "answer": "The question was too closed.",
+      "why": "سؤال يُجاب عنه بنعم فقط."
+     },
+     {
+      "q": "Why was the second question better?",
+      "choices": [
+       "It asked about something specific.",
+       "It was much longer.",
+       "It was more polite.",
+       "It was asked by the wife."
+      ],
+      "answer": "It asked about something specific.",
+      "why": "سألت عن الطعام في شهر محدد فتذكرت الزوجة."
+     },
+     {
+      "q": "What does the speaker find hardest?",
+      "choices": [
+       "staying silent",
+       "writing quickly",
+       "finding farmers",
+       "traveling in winter"
+      ],
+      "answer": "staying silent",
+      "why": "قالت إن أصعب جزء أن تغلق فمك."
+     },
+     {
+      "q": "What does the last sentence mean?",
+      "choices": [
+       "Waiting often brings better answers.",
+       "Silence makes people uncomfortable.",
+       "Interviews should be very short.",
+       "Good sentences are difficult to write."
+      ],
+      "answer": "Waiting often brings better answers.",
+      "why": "بعد الصمت القصير تأتي أفضل الإجابات."
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

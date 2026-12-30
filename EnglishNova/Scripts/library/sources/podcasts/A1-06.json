@@ -1,0 +1,204 @@
+{
+ "doc": {
+  "title": "Inside the Shoe Shop",
+  "titleAr": "داخل دكان تصليح الأحذية",
+  "lines": [
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "I pushed the heavy door open.",
+    "ar": "دفعتُ الباب الثقيل لأفتحه."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A tiny bell rang above my head.",
+    "ar": "رنّ جرس صغير فوق رأسي."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Strong glue hit my nose right away.",
+    "ar": "فاحت رائحة الغِراء القوية فوراً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Then came the sound: tap, tap, tap.",
+    "ar": "ثم سَمِعتُ الصوت: طَق، طَق، طَق."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A small hammer hit hard leather fast.",
+    "ar": "مطرقة صغيرة تضرب جلداً صلباً بسرعة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Keira stepped inside behind me.",
+    "ar": "دخلت كايرا ورائي."
+   },
+   {
+    "speaker": "Keira",
+    "voice": "young-female",
+    "text": "Oof, the smell is so strong here!",
+    "ar": "أوف، الرائحة قوية جداً هنا!"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "I know, but it's cozy.",
+    "ar": "أعرف، لكن المكان دافئ ومريح."
+   },
+   {
+    "speaker": "Keira",
+    "voice": "young-female",
+    "text": "Can he fix my winter boot?",
+    "ar": "هل يستطيع إصلاح حذائي الشتوي؟"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The shoemaker smiled and took her shoe.",
+    "ar": "ابتسم الإسكافي وأخذ حذاءها."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "He checked the thick brown heel.",
+    "ar": "فحص الكعب البني السميك."
+   },
+   {
+    "speaker": "Keira",
+    "voice": "young-female",
+    "text": "Does it need new nails?",
+    "ar": "هل يحتاج إلى مسامير جديدة؟"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "He shook his head slowly.",
+    "ar": "هزّ رأسه ببطء نافياً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Her heel was completely fine.",
+    "ar": "كان كعب الحذاء سليماً تماماً."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A small stone was stuck inside.",
+    "ar": "كانت هناك حصاة صغيرة عالقة في الداخل."
+   },
+   {
+    "speaker": "Keira",
+    "voice": "young-female",
+    "text": "Just a stone?",
+    "ar": "مجرد حصاة؟"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "He pulled it out with pliers.",
+    "ar": "أخرجها بكَمّاشة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Click!",
+    "ar": "طَقْ!"
+   },
+   {
+    "speaker": "Keira",
+    "voice": "young-female",
+    "text": "It feels totally flat now!",
+    "ar": "أصبح مستوياً تماماً الآن!"
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She didn't need new boots after all.",
+    "ar": "لم تكن بحاجة إلى حذاء جديد أبداً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What made the fast tapping sound in the shop?",
+    "choices": [
+     "A small hammer",
+     "A wooden clock",
+     "A loose window"
+    ],
+    "answer": "A small hammer",
+    "why": "ذكر الراوي أن مطرقة صغيرة كانت تضرب الجلد وتُصدر صوت الطَّرق السريع."
+   },
+   {
+    "q": "What did Keira ask about her boot?",
+    "choices": [
+     "If it needed new nails",
+     "If it needed fresh glue",
+     "If it needed a new sole"
+    ],
+    "answer": "If it needed new nails",
+    "why": "سألت كايرا إن كان حذاؤها يحتاج إلى مسامير جديدة."
+   },
+   {
+    "q": "What was the real problem with the boot?",
+    "choices": [
+     "A small stuck stone",
+     "A cracked wooden heel",
+     "A loose piece of leather"
+    ],
+    "answer": "A small stuck stone",
+    "why": "وجد الإسكافي أن الكعب سليم تماماً وأن المشكلة كانت فقط حصاة صغيرة عالقة بداخله."
+   }
+  ],
+  "words": [
+   {
+    "en": "glue",
+    "ar": "غِراء"
+   },
+   {
+    "en": "hammer",
+    "ar": "مِطْرَقَة"
+   },
+   {
+    "en": "leather",
+    "ar": "جِلْد"
+   },
+   {
+    "en": "fix",
+    "ar": "يُصْلِح"
+   },
+   {
+    "en": "heel",
+    "ar": "كَعْب"
+   },
+   {
+    "en": "pliers",
+    "ar": "كَمَّاشَة"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The door bell rang several lines after the characters were already deep inside the shop talking.",
+    "Unnatural Arabic translation for 'Wow' in reaction to a pungent glue smell ('يا للروعة' instead of a natural Arabic reaction).",
+    "Stiff phrasing without natural contractions ('did not', 'it is')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The first quiz question asked what sound was heard first, but contradicted the text where a door bell rang before the hammer tapping."
+   ]
+  }
+ ]
+}

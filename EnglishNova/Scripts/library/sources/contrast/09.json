@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "title": "Present Simple vs Present Continuous",
+  "titleAr": "المضارع البسيط والمضارع المستمر",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، نستخدم صيغة الفعل المضارع نفسها للتعبير عن العادات اليومية وعن الأشياء التي تحدث الآن في هذه اللحظة، مثل قولنا: 'أنا أقرأ كتاباً كل مساء' و'أنا أقرأ كتاباً الآن'. السياق وحده هو الذي يوضح الفرق.",
+  "englishWay": "في اللغة الإنجليزية، يجب التمييز بوضوح بين الزمنين. نستخدم المضارع البسيط للحقائق الثابتة والروتين المتكرر، بينما نستخدم المضارع المستمر للأفعال التي تحدث الآن في لحظة الكلام أو بشكل مؤقت. كما أن أفعال الشعور والتفكير والحواس لا تأتي عادة في صيغة الاستمرار.",
+  "mistakes": [
+   {
+    "wrong": "I listen to a lecture right now.",
+    "right": "I'm listening to a lecture right now.",
+    "whyAr": "الحدث يقع في هذه اللحظة لوجود عبارة 'right now'، لذا يلزم استخدام المضارع المستمر بدلاً من البسيط."
+   },
+   {
+    "wrong": "My brother is playing tennis every Friday.",
+    "right": "My brother plays tennis every Friday.",
+    "whyAr": "تكرار الحدث كل يوم جمعة يجعله عادة، والعادات نستخدم معها المضارع البسيط لا المستمر."
+   },
+   {
+    "wrong": "I am understanding your explanation very well.",
+    "right": "I understand your explanation very well.",
+    "whyAr": "فعل الفهم يعبر عن حالة ذهنية، وهذه الأفعال لا تُستخدم في صيغة الاستمرار في الإنجليزية."
+   },
+   {
+    "wrong": "Where do you go at the moment?",
+    "right": "Where are you going at the moment?",
+    "whyAr": "السؤال عن حركة تحدث الآن في وقت الكلام، لذا نستخدم صيغة المضارع المستمر."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Huda usually drinks mint tea, but this morning she's having black coffee.",
+    "ar": "تشرب هدى شاي النعناع عادة، لكنها تتناول قهوة سوداء هذا الصباح."
+   },
+   {
+    "en": "Why are you whispering? The baby is sleeping in the other room.",
+    "ar": "لماذا تهمس؟ الرضيع نائم في الغرفة الأخرى."
+   },
+   {
+    "en": "Water boils at one hundred degrees Celsius.",
+    "ar": "يغلي الماء عند مئة درجة مئوية."
+   },
+   {
+    "en": "Dad doesn't hear you because he's running the vacuum cleaner.",
+    "ar": "لا يسمعك أبي لأنه يشغل المكنسة الكهربائية الآن."
+   },
+   {
+    "en": "Do you need any help with these heavy boxes?",
+    "ar": "هل تحتاج إلى أي مساعدة في حمل هذه الصناديق الثقيلة؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The children ____ in the garden at the moment.",
+    "choices": [
+     "play",
+     "are playing",
+     "plays"
+    ],
+    "answer": "are playing",
+    "why": "عبارة 'at the moment' تدل على أن اللعب يحدث الآن، فنستخدم المضارع المستمر."
+   },
+   {
+    "q": "We ____ fresh bread from the bakery every morning.",
+    "choices": [
+     "buy",
+     "are buying",
+     "buys"
+    ],
+    "answer": "buy",
+    "why": "وجود عبارة 'every morning' يدل على عادة يومية، لذلك نستخدم المضارع البسيط."
+   },
+   {
+    "q": "____ your brother usually drive to work?",
+    "choices": [
+     "Does",
+     "Is",
+     "Do"
+    ],
+    "answer": "Does",
+    "why": "كلمة 'usually' تدل على عادة، فنستخدم المضارع البسيط. ولأن الفاعل مفرد، نستخدم الفعل المساعد 'Does' في السؤال."
+   },
+   {
+    "q": "I ____ this soup needs a little more salt.",
+    "choices": [
+     "am thinking",
+     "think",
+     "thinks"
+    ],
+    "answer": "think",
+    "why": "فعل الاعتقاد وإبداء الرأي يعبر عن حالة ذهنية، لذلك لا يقبل صيغة الاستمرار."
+   },
+   {
+    "q": "I can't talk right now because I ____ dinner for the guests.",
+    "choices": [
+     "cook",
+     "am cooking",
+     "cooks"
+    ],
+    "answer": "am cooking",
+    "why": "عبارة 'right now' تبين أن الحدث يقع في لحظة الكلام، فنستخدم المضارع المستمر."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "One mistake example ('living with us every year') was unnatural even for a mistake."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "English terms in parentheses inside Arabic text (rule 6)",
+    "Quiz 2 had multiple defensible answers ('are living' is possible for temporary residence)",
+    "Quiz 3 was ambiguous ('Is this bus stop...' is valid if 'stop' is a noun)",
+    "Quiz 1 and 5 had repeated patterns (imperative drawing attention)"
+   ]
+  }
+ ]
+}

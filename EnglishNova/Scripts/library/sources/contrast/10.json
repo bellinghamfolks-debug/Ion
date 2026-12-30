@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "title": "Past Simple vs. Arabic Past Tense",
+  "titleAr": "الماضي البسيط مقارنة بالماضي في العربية",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، يدل الفعل الماضي على حدث وقع وانتهى في الزمن الماضي، مثل: «سافرَ أخي أمسِ». وعند النفي نستخدم غالباً «ما» مع الماضي («ما سافرَ») أو «لم» مع جزم المضارع («لم يسافرْ»)، وعند السؤال نضع أداة الاستفهام قبل الفعل الماضي مباشرة («هل سافرَ أخي؟»).",
+  "englishWay": "في الإنجليزية، نستخدم الماضي البسيط لأحداث انتهت في وقت محدد. الاختلاف الأساسي يظهر في النفي والسؤال؛ فنحن لا ننفي الفعل الماضي مباشرة، بل نستعين بفعل مساعد (did)، ومعه يعود الفعل الأساسي إلى صورته المجردة: (Did he travel?) و (He didn't travel). كما تنقسم الأفعال إلى منتظمة تنتهي بالحرفين (ed) وغير منتظمة تتغير صيغتها تماماً.",
+  "mistakes": [
+   {
+    "wrong": "I didn't saw you at the library yesterday.",
+    "right": "I didn't see you at the library yesterday.",
+    "whyAr": "بعد أداة النفي (didn't) يجب أن يعود الفعل إلى المصدر المجرد (see) ولا يبقى في صيغة الماضي."
+   },
+   {
+    "wrong": "Did they finished their homework on time?",
+    "right": "Did they finish their homework on time?",
+    "whyAr": "عند السؤال باستخدام الفعل المساعد (did)، نضع الفعل الأساسي في المصدر المجرد (finish) دون إضافة (ed)."
+   },
+   {
+    "wrong": "We was at the museum on Saturday.",
+    "right": "We were at the museum on Saturday.",
+    "whyAr": "الضمير (we) للجمع، ويأخذ في الماضي فعل الكينونة (were)، أما (was) فتأتي مع المفرد فقط."
+   },
+   {
+    "wrong": "Omar not answered my phone call.",
+    "right": "Omar didn't answer my phone call.",
+    "whyAr": "لا يجوز نفي الفعل الماضي بوضع (not) وحدها قبله؛ بل يلزم استخدام (didn't) متبوعة بالمصدر."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Faisal bought a new laptop last Thursday.",
+    "ar": "اشترى فيصل حاسوباً محمولاً جديداً يوم الخميس الماضي."
+   },
+   {
+    "en": "Did you find your car keys this morning?",
+    "ar": "هل وجدت مفاتيح سيارتك هذا الصباح؟"
+   },
+   {
+    "en": "My cousins didn't visit us during the holiday.",
+    "ar": "لم يزرنا أبناء عمي خلال العطلة."
+   },
+   {
+    "en": "Yesterday, we walked through the old market.",
+    "ar": "مشينا في السوق القديم أمس."
+   },
+   {
+    "en": "I left my umbrella in the taxi.",
+    "ar": "نسيت مظلتي في سيارة الأجرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why ____ to the meeting yesterday?",
+    "choices": [
+     "didn't you come",
+     "didn't you came",
+     "don't you come"
+    ],
+    "answer": "didn't you come",
+    "why": "في السؤال في الماضي، نستخدم الفعل المساعد (didn't) قبل الفاعل، ويليه الفعل الأساسي في المصدر المجرد (come)."
+   },
+   {
+    "q": "Sami ____ his arm while playing basketball.",
+    "choices": [
+     "broke",
+     "break",
+     "broked"
+    ],
+    "answer": "broke",
+    "why": "الفعل (break) غير منتظم، وصيغة ماضيه هي (broke)، ولا تضاف له (ed)."
+   },
+   {
+    "q": "Did your sister ____ you with the cooking?",
+    "choices": [
+     "help",
+     "helped",
+     "helps"
+    ],
+    "answer": "help",
+    "why": "وجود الفعل المساعد (did) في أول السؤال يفرض عودة الفعل الأساسي إلى المصدر المجرد بدون أي إضافات."
+   },
+   {
+    "q": "I searched everywhere, but I ____ my wallet.",
+    "choices": [
+     "didn't find",
+     "didn't found",
+     "wasn't find"
+    ],
+    "answer": "didn't find",
+    "why": "يتحقق نفي الفعل العادي في الماضي باستخدام (didn't) متبوعة بالمصدر (find)، ولا يجوز إبقاء الفعل في الماضي (found)."
+   },
+   {
+    "q": "Where ____ you and your family last weekend?",
+    "choices": [
+     "were",
+     "was",
+     "did"
+    ],
+    "answer": "were",
+    "why": "الفاعل هنا جمع (you and your family)، وفعل الكينونة المناسب للجمع في الماضي هو (were)، ولا نستخدم (did) لعدم وجود فعل أساسي."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Slightly unnatural Arabic translation in example 5",
+    "Minor capitalization consistency in explanations",
+    "Distractor in Q1 could be improved to test word order better"
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "ambiguous quiz distractor in Q1",
+    "Arabic glued to English letters"
+   ]
+  }
+ ]
+}

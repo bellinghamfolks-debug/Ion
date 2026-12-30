@@ -1,0 +1,183 @@
+{
+ "doc": {
+  "title": "The Promise at the Station",
+  "titleAr": "الوعد في المحطة",
+  "lines": [
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "You've kept the train ticket, I see. It's on the refrigerator.",
+    "ar": "أرى أنك احتفظت بتذكرة القطار. إنها على الثلاجة."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It's a good magnet. It needed something to hold.",
+    "ar": "إنه مغناطيس جيد. كان يحتاج إلى شيء يمسكه."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "Dad.",
+    "ar": "أبي."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "You were eighteen. You had that ridiculous yellow case.",
+    "ar": "كنتِ في الثامنة عشرة. وكانت معك تلك الحقيبة الصفراء السخيفة."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "And you said, \"If it doesn't work out, you can always come home.\"",
+    "ar": "وقلت: «إن لم تنجح الأمور فيمكنك العودة إلى البيت دائمًا»."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "No, no. You said that you'd come home. You promised. \"By winter,\" you said.",
+    "ar": "لا، لا. أنتِ قلتِ إنك ستعودين. وعدتِ. قلتِ «قبل الشتاء»."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "I'd never have said that. I was desperate to get away.",
+    "ar": "ما كنت لأقول ذلك قط. كنت متلهفة على الرحيل."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "So I gathered, in time.",
+    "ar": "هكذا فهمت مع الوقت."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "All these years, I thought that you expected me to fail. That was what I heard on that platform.",
+    "ar": "طوال هذه السنين ظننت أنك تتوقع فشلي. هذا ما سمعته على ذلك الرصيف."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Expected you to... Good Lord, Miriam. I was telling you that the door was open.",
+    "ar": "أتوقع... يا إلهي يا ميريام. كنت أقول لك إن الباب مفتوح."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "You might have said it differently.",
+    "ar": "كان يمكنك أن تقولها بطريقة مختلفة."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "I dare say. There was a great deal of steam, and your mother was watching my face.",
+    "ar": "أظن ذلك. كان هناك بخار كثير، وكانت أمك تراقب وجهي."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "And you've been waiting for a visit that I didn't know I owed you.",
+    "ar": "وكنت أنت تنتظر زيارة لم أكن أعرف أنني مدينة لك بها."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "I wouldn't say waiting. I kept the room aired.",
+    "ar": "لن أقول إنني كنت أنتظر. كنت أهوّي الغرفة."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "For twenty-six years?",
+    "ar": "ستًا وعشرين سنة؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It gets stuffy.",
+    "ar": "إنها تصير خانقة."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "What do you suppose we really said?",
+    "ar": "ماذا قلنا حقًا في رأيك؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Something about sandwiches, I shouldn't wonder.",
+    "ar": "شيئًا عن الشطائر على الأرجح."
+   },
+   {
+    "speaker": "Miriam",
+    "voice": "us-female",
+    "text": "I've got nowhere to be until Sunday. If the room's aired.",
+    "ar": "ليس لدي ما يشغلني حتى الأحد. إن كانت الغرفة مهوّاة."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "I believe that it is.",
+    "ar": "أظن أنها كذلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How had Miriam understood her father's words?",
+    "choices": [
+     "as a sign that he doubted her",
+     "as an order to return at once",
+     "as a joke about her suitcase"
+    ],
+    "answer": "as a sign that he doubted her",
+    "why": "ظنت أنه يتوقع فشلها وكان يقصد أن الباب مفتوح."
+   },
+   {
+    "q": "What does \"I kept the room aired\" really convey?",
+    "choices": [
+     "He had always hoped that she would return.",
+     "The house has a problem with damp.",
+     "He had been renting the room to visitors for years."
+    ],
+    "answer": "He had always hoped that she would return.",
+    "why": "تهوية الغرفة ستًا وعشرين سنة تعني أنه كان ينتظرها."
+   },
+   {
+    "q": "Why does the father talk about magnets and steam?",
+    "choices": [
+     "He finds it hard to express his feelings.",
+     "He has lost interest in the subject.",
+     "He is trying to correct her memory of that day."
+    ],
+    "answer": "He finds it hard to express his feelings.",
+    "why": "يهرب من الكلام العاطفي إلى التفاصيل الصغيرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "ridiculous",
+    "ar": "سخيف"
+   },
+   {
+    "en": "desperate",
+    "ar": "متلهف"
+   },
+   {
+    "en": "platform",
+    "ar": "رصيف القطار"
+   },
+   {
+    "en": "I dare say",
+    "ar": "أظن ذلك"
+   },
+   {
+    "en": "stuffy",
+    "ar": "خانق"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "On the plane",
+  "titleAr": "على متن الطائرة",
+  "lines": [
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Excuse me, I think you're in my seat.",
+    "ar": "عفوًا، أظن أنكِ في مقعدي."
+   },
+   {
+    "speaker": "Woman",
+    "voice": "us-female",
+    "text": "Is this not 14C?",
+    "ar": "أليس هذا 14 ج؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "This is 15C. Yours is in front.",
+    "ar": "هذا 15 ج. مقعدك في الأمام."
+   },
+   {
+    "speaker": "Woman",
+    "voice": "us-female",
+    "text": "Oh! I'm so sorry. I'll move.",
+    "ar": "آه! آسفة جدًا. سأنتقل."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Don't get up, it's fine. I can sit in yours.",
+    "ar": "لا تنهضي، لا بأس. يمكنني الجلوس في مقعدك."
+   },
+   {
+    "speaker": "Woman",
+    "voice": "us-female",
+    "text": "That's very kind. I've just closed my eyes.",
+    "ar": "هذا لطف كبير. كنت قد أغمضت عيني للتو."
+   },
+   {
+    "speaker": "Attendant",
+    "voice": "uk-female",
+    "text": "Would you like chicken or pasta, sir?",
+    "ar": "هل تفضّل الدجاج أم المعكرونة يا سيدي؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Is the chicken halal?",
+    "ar": "هل الدجاج حلال؟"
+   },
+   {
+    "speaker": "Attendant",
+    "voice": "uk-female",
+    "text": "No, I'm afraid it isn't. The pasta has no meat.",
+    "ar": "للأسف لا. المعكرونة بلا لحم."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Pasta, please, and some water.",
+    "ar": "المعكرونة من فضلك، وبعض الماء."
+   },
+   {
+    "speaker": "Attendant",
+    "voice": "uk-female",
+    "text": "Here you are. Is there anything else?",
+    "ar": "تفضل. هل من شيء آخر؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Could I have a blanket? It's cold here.",
+    "ar": "هل لي ببطانية؟ الجو بارد هنا."
+   },
+   {
+    "speaker": "Attendant",
+    "voice": "uk-female",
+    "text": "Of course. I'll bring one after dinner.",
+    "ar": "بالطبع. سأحضر لك واحدة بعد العشاء."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "How long until we land?",
+    "ar": "كم بقي على الهبوط؟"
+   },
+   {
+    "speaker": "Attendant",
+    "voice": "uk-female",
+    "text": "About three hours. We're a little early.",
+    "ar": "نحو ثلاث ساعات. نحن متقدمون قليلًا عن الموعد."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where should the woman be sitting?",
+    "choices": [
+     "in 14C",
+     "in 15C",
+     "next to the door"
+    ],
+    "answer": "in 14C",
+    "why": "مقعدها 14 ج وهي جالسة في 15 ج."
+   },
+   {
+    "q": "What does Ziad do about it?",
+    "choices": [
+     "He takes her seat instead.",
+     "He asks her to stand up.",
+     "He calls the attendant."
+    ],
+    "answer": "He takes her seat instead.",
+    "why": "قال إنه يمكنه الجلوس في مقعدها حتى لا تنهض."
+   },
+   {
+    "q": "Why does he choose the pasta?",
+    "choices": [
+     "The chicken is not halal.",
+     "He doesn't like chicken.",
+     "There is no more chicken."
+    ],
+    "answer": "The chicken is not halal.",
+    "why": "سأل عن الدجاج فقالت المضيفة إنه ليس حلالًا."
+   },
+   {
+    "q": "When will he get the blanket?",
+    "choices": [
+     "after dinner",
+     "before landing",
+     "right now"
+    ],
+    "answer": "after dinner",
+    "why": "قالت I'll bring one after dinner."
+   }
+  ],
+  "words": [
+   {
+    "en": "seat",
+    "ar": "مقعد"
+   },
+   {
+    "en": "pasta",
+    "ar": "معكرونة"
+   },
+   {
+    "en": "meat",
+    "ar": "لحم"
+   },
+   {
+    "en": "blanket",
+    "ar": "بطانية"
+   },
+   {
+    "en": "cold",
+    "ar": "بارد"
+   },
+   {
+    "en": "land",
+    "ar": "يهبط"
+   },
+   {
+    "en": "early",
+    "ar": "مبكر"
+   },
+   {
+    "en": "move",
+    "ar": "ينتقل"
+   }
+  ],
+  "goalAr": "تطلب ما تحتاج إليه في الطائرة، وتتحدث مع جارك في المقعد.",
+  "phrases": [
+   {
+    "en": "I think you're in my seat",
+    "ar": "أظن أنك في مقعدي"
+   },
+   {
+    "en": "I'll move.",
+    "ar": "سأنتقل."
+   },
+   {
+    "en": "Would you like chicken or pasta",
+    "ar": "هل تفضّل الدجاج أم المعكرونة"
+   },
+   {
+    "en": "Is the chicken halal?",
+    "ar": "هل الدجاج حلال؟"
+   },
+   {
+    "en": "Here you are.",
+    "ar": "تفضل."
+   },
+   {
+    "en": "Is there anything else?",
+    "ar": "هل من شيء آخر؟"
+   },
+   {
+    "en": "Could I have a blanket?",
+    "ar": "هل لي ببطانية؟"
+   },
+   {
+    "en": "How long until we land?",
+    "ar": "كم بقي على الهبوط؟"
+   }
+  ],
+  "roleplay": "You are on a long flight, someone is in your seat, and later you want food and a blanket; the tutor plays the other people."
+ },
+ "log": []
+}

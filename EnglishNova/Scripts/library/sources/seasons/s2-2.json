@@ -1,0 +1,683 @@
+{
+ "doc": [
+  {
+   "title": "The Red Lamp",
+   "titleAr": "المصباح الأحمر",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "In the morning, there are three cups of tea on the table.",
+     "ar": "في الصباح ثلاثة فناجين شاي على الطاولة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Sit down, both of you. I'm going to tell you about the red lamp.",
+     "ar": "اجلسا أنتما الاثنان. سأخبركما عن المصباح الأحمر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You don't have to, Mrs. Reed.",
+     "ar": "لستِ مضطرة يا سيدة ريد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I know. That's why I want to.",
+     "ar": "أعرف. ولهذا أريد ذلك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "We're listening.",
+     "ar": "نحن نستمع."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "When I was twenty-three, this town had its own radio station.",
+     "ar": "حين كنت في الثالثة والعشرين كانت لهذه البلدة محطة إذاعة خاصة بها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Radio, here? In Wexley Bay?",
+     "ar": "إذاعة هنا؟ في وكسلي باي؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Above the fish market. When the red lamp was on, we were on the air.",
+     "ar": "فوق سوق السمك. حين يضيء المصباح الأحمر نكون على الهواء."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "You were the voice! I heard you last night.",
+     "ar": "كنتِ أنتِ الصوت! سمعتك الليلة الماضية."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Oh dear. Yes. I still say good evening to them sometimes.",
+     "ar": "يا إلهي. نعم. ما زلت أقول لهم مساء الخير أحيانًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "And Ellen?",
+     "ar": "وإلين؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "She was our engineer, the best on the coast. She was my friend.",
+     "ar": "كانت مهندستنا، والأفضل على الساحل. كانت صديقتي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What happened to the station?",
+     "ar": "ماذا حدث للمحطة؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It closed in one night, and people said it was because of me.",
+     "ar": "أُغلقت في ليلة واحدة، وقال الناس إن ذلك بسببي."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Nobody drinks the tea.",
+     "ar": "لا أحد يشرب الشاي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And was it?",
+     "ar": "وهل كان كذلك؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I've asked myself that question for thirty-six years.",
+     "ar": "أسأل نفسي هذا السؤال منذ ست وثلاثين سنة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Then let's find the answer. The fourth line says, \"Under the voices, the fish are sleeping.\"",
+     "ar": "إذن لنجد الجواب. يقول السطر الرابع: «تحت الأصوات تنام الأسماك»."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the red lamp mean?",
+     "choices": [
+      "The station was on the air.",
+      "The fish market was open for business.",
+      "A ship was in danger."
+     ],
+     "answer": "The station was on the air.",
+     "why": "حين يضيء المصباح تكون المحطة على الهواء."
+    },
+    {
+     "q": "What was Mrs. Reed's job?",
+     "choices": [
+      "a radio presenter",
+      "a radio engineer",
+      "a fish market owner"
+     ],
+     "answer": "a radio presenter",
+     "why": "كانت صوت الإذاعة، أما المهندسة فكانت إلين."
+    },
+    {
+     "q": "Where will they look next?",
+     "choices": [
+      "at the fish market",
+      "at the lighthouse",
+      "on Gull Island"
+     ],
+     "answer": "at the fish market",
+     "why": "كانت المحطة فوق سوق السمك، والسطر يذكر الأسماك تحت الأصوات."
+    }
+   ],
+   "words": [
+    {
+     "en": "radio station",
+     "ar": "محطة إذاعة"
+    },
+    {
+     "en": "on the air",
+     "ar": "على الهواء"
+    },
+    {
+     "en": "engineer",
+     "ar": "مهندس"
+    },
+    {
+     "en": "coast",
+     "ar": "ساحل"
+    },
+    {
+     "en": "because of",
+     "ar": "بسبب"
+    }
+   ]
+  },
+  {
+   "title": "Under the Voices",
+   "titleAr": "تحت الأصوات",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The old fish market is dark. It still smells of the sea.",
+     "ar": "سوق السمك القديم مظلم، وما زالت تفوح منه رائحة البحر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Where do fish sleep? In boxes?",
+     "ar": "أين تنام الأسماك؟ في صناديق؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "In ice. They kept the ice in a room under the floor.",
+     "ar": "في الثلج. كانوا يحفظون الثلج في غرفة تحت الأرض."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Here's a metal ring in the floor. Help me pull!",
+     "ar": "هنا حلقة معدنية في الأرض. ساعداني على السحب!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The door in the floor opens with a loud cry.",
+     "ar": "يُفتح الباب الذي في الأرض بصرير عالٍ."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "It's really dark down there. Who wants to go first?",
+     "ar": "المكان مظلم جدًا في الأسفل. من يريد النزول أولًا؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Me. My ears are bad, not my legs.",
+     "ar": "أنا. أذناي هما الضعيفتان لا ساقاي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What can you feel, Ben?",
+     "ar": "ماذا تحس يا بن؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Shelves. Empty, empty, empty... no, wait. A box. It's heavy!",
+     "ar": "رفوف. فارغ، فارغ، فارغ... لا، مهلًا. صندوق. إنه ثقيل!"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Pass it up to me. Slowly.",
+     "ar": "ناولني إياه. ببطء."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Somebody is walking on the floor above them.",
+     "ar": "أحد ما يمشي على الأرضية فوقهم."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Shh! Turn off the light!",
+     "ar": "اصمتوا! أطفئ الضوء!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The steps stop next to the open door. Then they go away.",
+     "ar": "تتوقف الخطوات بجانب الباب المفتوح ثم تبتعد."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Who was that?",
+     "ar": "من كان ذلك؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Somebody with a walking stick. I felt it through the wood.",
+     "ar": "شخص معه عكاز. أحسست به عبر الخشب."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Let's go home before he comes back.",
+     "ar": "لنعد إلى البيت قبل أن يرجع."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What's in the box?",
+     "ar": "ماذا في الصندوق؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Tapes. Old radio tapes. There must be forty of them.",
+     "ar": "أشرطة. أشرطة إذاعية قديمة. لا بد أنها أربعون."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where was the box?",
+     "choices": [
+      "in an old ice room",
+      "in a small fishing boat",
+      "behind a wall"
+     ],
+     "answer": "in an old ice room",
+     "why": "كانت غرفة الثلج تحت أرضية سوق السمك."
+    },
+    {
+     "q": "How does Ben know about the walking stick?",
+     "choices": [
+      "He felt it through the floor.",
+      "He once saw a man walking with it.",
+      "Omar told him."
+     ],
+     "answer": "He felt it through the floor.",
+     "why": "أحس بضربات العكاز عبر الخشب."
+    },
+    {
+     "q": "What is in the box?",
+     "choices": [
+      "radio tapes",
+      "some frozen fish",
+      "photographs"
+     ],
+     "answer": "radio tapes",
+     "why": "قال بن إنها أشرطة إذاعية قديمة، نحو أربعين."
+    }
+   ],
+   "words": [
+    {
+     "en": "dark",
+     "ar": "مظلم"
+    },
+    {
+     "en": "ice",
+     "ar": "ثلج"
+    },
+    {
+     "en": "shelves",
+     "ar": "رفوف"
+    },
+    {
+     "en": "heavy",
+     "ar": "ثقيل"
+    },
+    {
+     "en": "walking stick",
+     "ar": "عكاز"
+    }
+   ]
+  },
+  {
+   "title": "Tape Thirty-Nine",
+   "titleAr": "الشريط التاسع والثلاثون",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben has an old tape machine. It takes him two days to repair it.",
+     "ar": "عند بن مسجل قديم. يستغرق إصلاحه يومين."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Forty tapes, and every tape has a number.",
+     "ar": "أربعون شريطًا، ولكل شريط رقم."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "No, thirty-nine. One is missing.",
+     "ar": "لا، تسعة وثلاثون. واحد مفقود."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Which one?",
+     "ar": "أي واحد؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The last one. Number forty.",
+     "ar": "الأخير. رقم أربعين."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Play thirty-nine, Ben. I'm ready.",
+     "ar": "شغّل التاسع والثلاثين يا بن. أنا مستعدة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The machine turns. A young voice fills the room.",
+     "ar": "يدور الجهاز. يملأ الغرفة صوت شاب."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That's me. I was so young! I spoke so quickly.",
+     "ar": "هذه أنا. كم كنت صغيرة! وكم كنت أتكلم بسرعة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "You sound happy.",
+     "ar": "يبدو صوتك سعيدًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I was. That was the ninth of February, 1987.",
+     "ar": "كنت سعيدة. كان ذلك في التاسع من فبراير 1987."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And tape forty?",
+     "ar": "والشريط الأربعون؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The tenth of February. The night of the storm.",
+     "ar": "العاشر من فبراير. ليلة العاصفة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "At the end of the tape, there is another voice, very quiet.",
+     "ar": "في آخر الشريط صوت آخر خافت جدًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Wait. That's Ellen! Turn it up!",
+     "ar": "مهلًا. هذه إلين! ارفعوا الصوت!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "She says, \"Nora, it wasn't you. I can prove it. Find forty.\"",
+     "ar": "تقول: «نورا، لم يكن الذنب ذنبك. أستطيع إثبات ذلك. اعثري على الأربعين»."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed puts her hands over her face.",
+     "ar": "تغطي السيدة ريد وجهها بيديها."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "She knew. All these years, and she knew.",
+     "ar": "كانت تعرف. كل هذه السنين وكانت تعرف."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Then we'll find it. We have one line left.",
+     "ar": "سنعثر عليه إذن. بقي لدينا سطر واحد."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many tapes are there in the box?",
+     "choices": [
+      "thirty-nine",
+      "forty",
+      "nine"
+     ],
+     "answer": "thirty-nine",
+     "why": "الرقم أربعون مفقود."
+    },
+    {
+     "q": "What happened on the tenth of February, 1987?",
+     "choices": [
+      "There was a storm.",
+      "Ellen went to Canada.",
+      "The station opened."
+     ],
+     "answer": "There was a storm.",
+     "why": "قالت السيدة ريد إنها ليلة العاصفة."
+    },
+    {
+     "q": "What does Ellen want to tell Nora?",
+     "choices": [
+      "She was not to blame.",
+      "She must leave town.",
+      "She spoke too quickly."
+     ],
+     "answer": "She was not to blame.",
+     "why": "قالت It wasn't you، أي لم يكن الذنب ذنبك."
+    }
+   ],
+   "words": [
+    {
+     "en": "missing",
+     "ar": "مفقود"
+    },
+    {
+     "en": "storm",
+     "ar": "عاصفة"
+    },
+    {
+     "en": "prove",
+     "ar": "يثبت"
+    },
+    {
+     "en": "young",
+     "ar": "شاب"
+    },
+    {
+     "en": "turn it up",
+     "ar": "ارفع الصوت"
+    }
+   ]
+  },
+  {
+   "title": "The Last Line",
+   "titleAr": "السطر الأخير",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is the last Sunday of spring. They sit on the wall by the sea.",
+     "ar": "آخر أحد في الربيع. يجلسون على الجدار قرب البحر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "\"The end is where Ben is brave.\" What does that mean?",
+     "ar": "«النهاية حيث يكون بن شجاعًا». ماذا يعني ذلك؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I was never brave. Ellen was the brave one.",
+     "ar": "لم أكن شجاعًا قط. إلين هي الشجاعة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That isn't true. Think, Ben. When did you do something brave?",
+     "ar": "هذا ليس صحيحًا. فكر يا بن. متى فعلت شيئًا شجاعًا؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Well, once. I was nine. I climbed up to the school bell.",
+     "ar": "حسنًا، مرة واحدة. كنت في التاسعة. تسلقت إلى جرس المدرسة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The bell? You ring it every week!",
+     "ar": "الجرس؟ أنت تدقه كل أسبوع!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "From below, with the rope. I haven't been up there since 1962.",
+     "ar": "من الأسفل بالحبل. لم أصعد إلى هناك منذ عام 1962."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "So the last tape is inside the bell tower?",
+     "ar": "إذن الشريط الأخير داخل برج الجرس؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They look at Ben. Ben looks at the ladder.",
+     "ar": "ينظرون إلى بن. وينظر بن إلى السلم."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Hold it still, please. And don't tell me how high it is.",
+     "ar": "ثبّتوه من فضلكم. ولا تخبروني كم ارتفاعه."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "One step at a time. I'm right behind you.",
+     "ar": "درجة درجة. أنا خلفك مباشرة."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "There's a tin box on the wood. Number forty!",
+     "ar": "هناك علبة معدنية على الخشب. رقم أربعون!"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "He did it! Well done, Ben!",
+     "ar": "لقد فعلها! أحسنت يا بن!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "But the tape is old and broken, and it will not play.",
+     "ar": "لكن الشريط قديم ومقطوع، ولا يعمل."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "So we still don't know.",
+     "ar": "إذن ما زلنا لا نعرف."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I can repair it, but I need time. Maybe months.",
+     "ar": "أستطيع إصلاحه، لكني أحتاج إلى وقت. ربما أشهر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "There's a lot of old radio equipment here. And we have a good voice.",
+     "ar": "هناك الكثير من أجهزة الراديو القديمة هنا. ولدينا صوت جيد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Omar, are you thinking what I'm thinking?",
+     "ar": "عمر، هل تفكر فيما أفكر فيه؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Good evening, Wexley Bay!",
+     "ar": "مساء الخير يا وكسلي باي!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What brave thing did Ben do as a child?",
+     "choices": [
+      "He climbed to the bell.",
+      "He sailed in a storm.",
+      "He slept in the cave one night."
+     ],
+     "answer": "He climbed to the bell.",
+     "why": "تسلق إلى جرس المدرسة وهو في التاسعة."
+    },
+    {
+     "q": "Why can't they hear tape forty now?",
+     "choices": [
+      "It is broken.",
+      "It is empty.",
+      "It belongs to someone else."
+     ],
+     "answer": "It is broken.",
+     "why": "الشريط قديم ومقطوع ويحتاج إلى إصلاح."
+    },
+    {
+     "q": "What idea do Lina and Omar have?",
+     "choices": [
+      "to start a radio station",
+      "to sell the old tapes",
+      "to leave Wexley Bay"
+     ],
+     "answer": "to start a radio station",
+     "why": "قال عمر «مساء الخير يا وكسلي باي» كمذيع."
+    }
+   ],
+   "words": [
+    {
+     "en": "brave",
+     "ar": "شجاع"
+    },
+    {
+     "en": "climbed",
+     "ar": "تسلق"
+    },
+    {
+     "en": "ladder",
+     "ar": "سلم"
+    },
+    {
+     "en": "tower",
+     "ar": "برج"
+    },
+    {
+     "en": "equipment",
+     "ar": "معدات"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

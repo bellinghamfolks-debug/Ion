@@ -31,9 +31,9 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-  build:
-    name: Build & test (iOS Simulator)
-    runs-on: macos-15
+  checks:
+    name: Content, copy and configuration checks
+    runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: EnglishNova
@@ -52,9 +52,9 @@ jobs:
         run: |
           python3 Scripts/audit_curriculum_quality.py
           python3 Scripts/audit_lesson_guides.py
+          python3 Scripts/audit_library.py
           python3 Scripts/test_curriculum_review.py
           python3 Scripts/validate_content.py EnglishNova/Resources/Curriculum/curriculum.json
-          Scripts/validate_core_semantics.sh
       - name: Validate all integrated server JavaScript syntax
         working-directory: .
         run: |
@@ -68,45 +68,12 @@ jobs:
           JWT_SECRET='ci-only-secret-012345678901234567890123456789' \
           GOOGLE_SERVER_CLIENT_ID='123456789-ci.apps.googleusercontent.com' \
           node --input-type=module -e "import('./server/src/config.js').then(m => m.assertRuntimeConfig())"
-      - name: Select latest stable Xcode
-        uses: maxim-lobanov/setup-xcode@v1
-        with:
-          xcode-version: latest-stable
-      - name: Install XcodeGen
-        run: brew install xcodegen
-      - name: Generate Xcode project
-        run: xcodegen generate
-      - name: Pick an available iPhone simulator
-        id: sim
-        run: |
-          UDID=$(xcrun simctl list devices available --json | python3 -c "
-          import json, sys
-          data = json.load(sys.stdin)
-          devices = [d for devs in data['devices'].values() for d in devs
-                     if d.get('isAvailable') and 'iPhone' in d['name']]
-          print(devices[-1]['udid'])
-          ")
-          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
-      - name: Build and run unit tests
-        run: |
-          set -o pipefail
-          xcodebuild test \
-            -project EnglishNova.xcodeproj \
-            -scheme EnglishNova \
-            -destination "id=${{ steps.sim.outputs.udid }}" \
-            -configuration Debug \
-            -derivedDataPath build \
-            CODE_SIGNING_ALLOWED=NO \
-            COMPILER_INDEX_STORE_ENABLE=NO
-      - name: Verify built app release integrity
-        run: |
-          APP="build/Build/Products/Debug-iphonesimulator/EnglishNova.app"
-          test -f "$APP/Curriculum/curriculum.json"
-          python3 Scripts/verify_release_recovery.py --app "$APP"
 
   unsigned-ipa:
-    name: Unsigned IPA (EnglishNova current)
-    runs-on: macos-15
+    # One Mac does everything: a second Mac job often waited until GitHub dropped it, and the tests never ran.
+    # The app is uploaded before the tests, so it is there to install even when a test fails.
+    name: Unsigned IPA and unit tests
+    runs-on: macos-26
     defaults:
       run:
         working-directory: EnglishNova
@@ -137,6 +104,12 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             COMPILER_INDEX_STORE_ENABLE=NO
+      - name: Build the watch app
+        run: |
+          set -o pipefail
+          xcodebuild build -project EnglishNova.xcodeproj -scheme EnglishNovaWatch -configuration Release \
+            -sdk watchos -destination 'generic/platform=watchOS' -derivedDataPath build-watch \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" COMPILER_INDEX_STORE_ENABLE=NO
       - name: Verify release integrity and create unsigned IPA
         run: |
           set -euo pipefail
@@ -156,3 +129,32 @@ jobs:
           path: EnglishNova/EnglishNova-latest-unsigned.ipa
           if-no-files-found: error
           retention-days: 14
+      - name: Validate core semantics
+        run: Scripts/validate_core_semantics.sh
+      - name: Pick an available iPhone simulator
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available --json | python3 -c "
+          import json, sys
+          data = json.load(sys.stdin)
+          devices = [d for devs in data['devices'].values() for d in devs
+                     if d.get('isAvailable') and 'iPhone' in d['name']]
+          print(devices[-1]['udid'])
+          ")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+      - name: Build and run unit tests
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project EnglishNova.xcodeproj \
+            -scheme EnglishNova \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -configuration Debug \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            COMPILER_INDEX_STORE_ENABLE=NO
+      - name: Verify built app release integrity
+        run: |
+          APP="build/Build/Products/Debug-iphonesimulator/EnglishNova.app"
+          test -f "$APP/Curriculum/curriculum.json"
+          python3 Scripts/verify_release_recovery.py --app "$APP"

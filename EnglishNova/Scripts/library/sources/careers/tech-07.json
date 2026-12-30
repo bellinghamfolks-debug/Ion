@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Customer support",
+  "titleAr": "دعم العملاء",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Support, this is Fares. What can I do for you?",
+    "ar": "الدعم الفني، معك فارس. كيف أخدمك؟"
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "The internet has gone, and my granddaughter's class starts in twenty minutes.",
+    "ar": "انقطع الإنترنت، ودرس حفيدتي يبدأ بعد عشرين دقيقة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Twenty minutes should be enough. Can you get to the box near the wall?",
+    "ar": "عشرون دقيقة يُفترض أن تكفي. هل يمكنك الوصول إلى الجهاز قرب الجدار؟"
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "I'm standing next to it. It has four little lights.",
+    "ar": "أنا واقفة بجانبه. فيه أربعة أضواء صغيرة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Are any of them blinking?",
+    "ar": "هل يومض أي منها؟"
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "All of them are off.",
+    "ar": "كلها مطفأة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Then it may not be getting any power. Follow the black cable to the wall for me.",
+    "ar": "إذن ربما لا تصله الكهرباء. تتبعي السلك الأسود إلى الجدار من فضلك."
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "It goes behind the sofa. One moment. I'm seventy-six, you know.",
+    "ar": "يمتد خلف الأريكة. لحظة. عمري ستة وسبعون كما تعلم."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Take all the time you need. Please don't move anything heavy.",
+    "ar": "خذي كل ما تحتاجين إليه من وقت. ولا تحركي شيئًا ثقيلًا من فضلك."
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "I see. There's a vacuum cleaner plugged in here.",
+    "ar": "فهمت. هناك مكنسة كهربائية موصولة هنا."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "And the black cable?",
+    "ar": "والسلك الأسود؟"
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "Lying on the carpet. I unplugged the internet to clean the floor, didn't I?",
+    "ar": "ملقى على السجادة. لقد فصلت الإنترنت لأنظف الأرض، أليس كذلك؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "It happens more often than you'd think. Plug it back in and tell me about the lights.",
+    "ar": "يحدث ذلك أكثر مما تظنين. أعيدي توصيله وأخبريني عن الأضواء."
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "One, two, three... all four!",
+    "ar": "واحد، اثنان، ثلاثة... الأربعة كلها!"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "young-male",
+    "text": "Wait two minutes, then try the computer. I'll stay on the line.",
+    "ar": "انتظري دقيقتين ثم جربي الحاسوب. سأبقى معك على الخط."
+   },
+   {
+    "speaker": "Mrs. Bell",
+    "voice": "uk-female",
+    "text": "You're a patient young man. Please don't put this in your report.",
+    "ar": "أنت شاب صبور. أرجوك لا تكتب هذا في تقريرك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is Mrs. Bell in a hurry?",
+    "choices": [
+     "Her granddaughter has a lesson soon.",
+     "She is going out to shop with a friend.",
+     "The support office is closing."
+    ],
+    "answer": "Her granddaughter has a lesson soon.",
+    "why": "درس الحفيدة يبدأ بعد عشرين دقيقة."
+   },
+   {
+    "q": "What do the dark lights suggest?",
+    "choices": [
+     "The box has no electricity.",
+     "The internet is slower than usual today.",
+     "The password is wrong."
+    ],
+    "answer": "The box has no electricity.",
+    "why": "كل الأضواء مطفأة، فالجهاز لا تصله الكهرباء."
+   },
+   {
+    "q": "What had caused the problem?",
+    "choices": [
+     "She had unplugged the box to clean.",
+     "A storm had cut the power.",
+     "The cable was broken."
+    ],
+    "answer": "She had unplugged the box to clean.",
+    "why": "فصلت الجهاز لتوصل المكنسة."
+   },
+   {
+    "q": "How does Fares treat her mistake?",
+    "choices": [
+     "He makes her feel it is normal.",
+     "He laughs at her.",
+     "He asks her to be more careful."
+    ],
+    "answer": "He makes her feel it is normal.",
+    "why": "قال إن ذلك يحدث أكثر مما تظن، فلم يحرجها."
+   }
+  ],
+  "words": [
+   {
+    "en": "support",
+    "ar": "دعم"
+   },
+   {
+    "en": "wall",
+    "ar": "جدار"
+   },
+   {
+    "en": "blinking",
+    "ar": "يومض"
+   },
+   {
+    "en": "power",
+    "ar": "كهرباء"
+   },
+   {
+    "en": "cable",
+    "ar": "سلك"
+   },
+   {
+    "en": "plugged",
+    "ar": "موصول"
+   },
+   {
+    "en": "unplugged",
+    "ar": "فصل عن الكهرباء"
+   },
+   {
+    "en": "patient",
+    "ar": "صبور"
+   }
+  ],
+  "goalAr": "تساعد عميلًا على الهاتف خطوة خطوة دون أن ترى شاشته.",
+  "phrases": [
+   {
+    "en": "What can I do for you?",
+    "ar": "كيف أخدمك؟"
+   },
+   {
+    "en": "Are any of them blinking?",
+    "ar": "هل يومض أي منها؟"
+   },
+   {
+    "en": "it may not be getting any power",
+    "ar": "ربما لا تصله الكهرباء"
+   },
+   {
+    "en": "Take all the time you need.",
+    "ar": "خذ كل ما تحتاج إليه من وقت."
+   },
+   {
+    "en": "It happens more often than you'd think.",
+    "ar": "يحدث ذلك أكثر مما تظن."
+   },
+   {
+    "en": "Plug it back in",
+    "ar": "أعد توصيله"
+   },
+   {
+    "en": "I'll stay on the line.",
+    "ar": "سأبقى معك على الخط."
+   },
+   {
+    "en": "tell me about the lights",
+    "ar": "أخبرني عن الأضواء"
+   }
+  ],
+  "roleplay": "You work in technical support and must help an older customer over the phone; the tutor is the customer, who is not used to technology."
+ },
+ "log": []
+}

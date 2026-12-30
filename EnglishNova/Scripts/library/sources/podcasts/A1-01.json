@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Bread in the Freezer",
+  "titleAr": "الخبز في المجمد",
+  "lines": [
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "Hannah, why is the new bread in the freezer?",
+    "ar": "لماذا الخبز الجديد في المجمد يا هانا؟"
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "It stays fresh there for weeks.",
+    "ar": "يبقى طازجاً هناك لأسابيع."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "But bread doesn't go in the freezer.",
+    "ar": "لكن الخبز لا يوضع في المجمد."
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "Yes, it does. The freezer is perfect.",
+    "ar": "بلى. المجمد مكان ممتاز."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "I always put it in the fridge.",
+    "ar": "أنا أضعه دائماً في الثلاجة."
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "The fridge is the worst place for bread.",
+    "ar": "الثلاجة هي أسوأ مكان للخبز."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "Why? Cold air keeps food good.",
+    "ar": "لماذا؟ الهواء البارد يحفظ الطعام جيداً."
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "Not bread. The fridge makes it dry.",
+    "ar": "ليس الخبز. الثلاجة تجعله جافاً."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "Worse than the kitchen table?",
+    "ar": "أسوأ من طاولة المطبخ؟"
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "Much worse. Touch this old slice from the fridge.",
+    "ar": "أسوأ بكثير. المس هذه الشريحة القديمة من الثلاجة."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "Oh, wow. It feels like dry wood.",
+    "ar": "يا للدهشة. ملمسها مثل الخشب الجاف."
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "See? The freezer stops that.",
+    "ar": "أرأيت؟ المجمد يمنع ذلك."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "So how do we eat it? It's frozen.",
+    "ar": "إذن كيف نأكله؟ إنه مجمد."
+   },
+   {
+    "speaker": "Hannah",
+    "voice": "us-female",
+    "text": "Just put a slice in the toaster.",
+    "ar": "فقط ضع شريحة في محمصة الخبز."
+   },
+   {
+    "speaker": "Alistair",
+    "voice": "uk-male",
+    "text": "That's easy. Okay, you win.",
+    "ar": "هذا سهل. حسناً، أنت محقة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where does Alistair usually put the bread?",
+    "choices": [
+     "In the fridge",
+     "On the table",
+     "In the freezer"
+    ],
+    "answer": "In the fridge",
+    "why": "قال أليستير إنه يضع الخبز دائماً في الثلاجة، قبل أن تخبره هانا أن ذلك يجعله جافاً."
+   },
+   {
+    "q": "What does the fridge do to bread?",
+    "choices": [
+     "It makes it dry.",
+     "It keeps it fresh.",
+     "It makes it warm."
+    ],
+    "answer": "It makes it dry.",
+    "why": "أوضحت هانا أن الثلاجة هي أسوأ مكان للخبز لأن هواءها يجعله جافاً."
+   },
+   {
+    "q": "How do they eat the frozen bread?",
+    "choices": [
+     "They put it in the toaster.",
+     "They warm it in the oven.",
+     "They leave it on the table."
+    ],
+    "answer": "They put it in the toaster.",
+    "why": "قالت هانا إن كل ما يحتاجونه هو وضع شريحة الخبز المجمدة في محمصة الخبز."
+   }
+  ],
+  "words": [
+   {
+    "en": "freezer",
+    "ar": "مجمد"
+   },
+   {
+    "en": "fresh",
+    "ar": "طازج"
+   },
+   {
+    "en": "fridge",
+    "ar": "ثلاجة"
+   },
+   {
+    "en": "worst",
+    "ar": "الأسوأ"
+   },
+   {
+    "en": "dry",
+    "ar": "جاف"
+   },
+   {
+    "en": "slice",
+    "ar": "شريحة"
+   },
+   {
+    "en": "toaster",
+    "ar": "محمصة خبز"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "problems": [
+    "Stiff and unnatural phrasing without contractions ('Bread does not belong', 'That is all').",
+    "Prompter-like dialogue ('But what happens in the freezer?').",
+    "Unclear transition at the end (Alistair suddenly eating soft toast without a clear action of making it).",
+    "Slightly unnatural Arabic translations in places (literal translation of 'feels like')."
+   ]
+  }
+ ]
+}

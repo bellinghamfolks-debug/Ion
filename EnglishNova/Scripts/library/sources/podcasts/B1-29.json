@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Headphones On",
+  "titleAr": "السماعات على الأذن",
+  "lines": [
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "Is it me, or is it rude to wear headphones all day at work?",
+    "ar": "هل أنا المخطئ، أم أن وضع السماعات طوال اليوم في العمل وقاحة؟"
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "I'm wearing them right now, Lars.",
+    "ar": "أنا أضعها الآن يا لارس."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "I know. I asked you three times.",
+    "ar": "أعرف. سألتك ثلاث مرات."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "Sorry! I don't think it's rude. It's how I think.",
+    "ar": "آسفة! لا أظنها وقاحة. هكذا أفكر."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "To me, it says, \"Go away.\"",
+    "ar": "بالنسبة إليّ تقول: «ابتعد»."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "To me, it says, \"I'm in the middle of something.\"",
+    "ar": "بالنسبة إليّ تقول: «أنا منشغلة بشيء»."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "In my first job, we talked all day. I learned everything by listening to other people's phone calls.",
+    "ar": "في وظيفتي الأولى كنا نتحدث طوال اليوم. تعلمت كل شيء من سماع مكالمات الآخرين."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "That's a good point. New people can't learn much from silence.",
+    "ar": "هذه نقطة جيدة. لا يتعلم الموظفون الجدد كثيرًا من الصمت."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "On the other hand, did I finish my work in that job? No, I took it home.",
+    "ar": "من ناحية أخرى، هل كنت أنهي عملي في تلك الوظيفة؟ لا، كنت آخذه إلى البيت."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "You're arguing against yourself now.",
+    "ar": "أنت تجادل ضد نفسك الآن."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "I do that. It saves time.",
+    "ar": "أفعل ذلك. إنه يوفر الوقت."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "What if there were a signal? One ear covered means that you can interrupt me.",
+    "ar": "ماذا لو كانت هناك إشارة؟ أذن واحدة مغطاة تعني أنك تستطيع مقاطعتي."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "And two ears?",
+    "ar": "وأذنان؟"
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "Only if the building's on fire.",
+    "ar": "فقط إن كان المبنى يحترق."
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "I could live with that. I suppose what bothers me isn't the headphones. It's not knowing.",
+    "ar": "أستطيع أن أتقبل ذلك. أظن أن ما يزعجني ليس السماعات، بل أنني لا أعرف."
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "So you've changed your mind?",
+    "ar": "هل غيرت رأيك إذن؟"
+   },
+   {
+    "speaker": "Lars",
+    "voice": "uk-male",
+    "text": "I've moved it a little to the left. What were you listening to, anyway?",
+    "ar": "حركته قليلًا إلى اليسار. ماذا كنت تسمعين على أي حال؟"
+   },
+   {
+    "speaker": "Wendy",
+    "voice": "us-female",
+    "text": "Nothing. The battery died at ten.",
+    "ar": "لا شيء. نفدت البطارية في العاشرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was Lars's first opinion?",
+    "choices": [
+     "Headphones at work are impolite.",
+     "Headphones help people learn.",
+     "Offices should be silent."
+    ],
+    "answer": "Headphones at work are impolite.",
+    "why": "سأل هل وضعها طوال اليوم وقاحة، وقال إنها تعني له ابتعد."
+   },
+   {
+    "q": "Which advantage of talking does Lars mention?",
+    "choices": [
+     "New workers learn from others.",
+     "People finish more quickly.",
+     "Customers feel more welcome there."
+    ],
+    "answer": "New workers learn from others.",
+    "why": "تعلم كل شيء من سماع مكالمات الآخرين."
+   },
+   {
+    "q": "What agreement do they reach?",
+    "choices": [
+     "a sign to show who can be interrupted",
+     "a rule against all headphones",
+     "an hour of music for everyone"
+    ],
+    "answer": "a sign to show who can be interrupted",
+    "why": "أذن واحدة مغطاة تعني أن المقاطعة ممكنة."
+   }
+  ],
+  "words": [
+   {
+    "en": "rude",
+    "ar": "وقح"
+   },
+   {
+    "en": "on the other hand",
+    "ar": "من ناحية أخرى"
+   },
+   {
+    "en": "interrupt",
+    "ar": "يقاطع"
+   },
+   {
+    "en": "bothers",
+    "ar": "يزعج"
+   },
+   {
+    "en": "changed your mind",
+    "ar": "غيّرت رأيك"
+   }
+  ]
+ },
+ "log": []
+}

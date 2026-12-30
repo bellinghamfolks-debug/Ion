@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Uncountable Nouns: Advice and Information",
+  "titleAr": "الأسماء غير المعدودة: النصيحة والمعلومات",
+  "level": "B1",
+  "arabicWay": "في اللغة العربية، كلمتا «نصيحة» و«معلومة» اسمان معدودان؛ يمكن إفرادهما وتثنيتهما وجمعهما بكل سلاسة. فنقول مثلاً: «قدّم لي المعلم نصيحتين مفيدتين، وثلاث معلومات جديدة».",
+  "englishWay": "في اللغة الإنجليزية، كلمتا advice وinformation اسمان غير معدودين. لا يمكنك إضافة حرف s لجمعهما، ولا وضع أداة التنكير a أو an قبلهما، وتأتي معهما الأفعال دائماً في صيغة المفرد. وإذا أردت الإشارة إلى نصيحة أو معلومة واحدة، استخدم تعبير a piece of.",
+  "mistakes": [
+   {
+    "wrong": "She gave me an advice about my job interview.",
+    "right": "She gave me some advice about my job interview.",
+    "whyAr": "كلمة advice اسم غير معدود في الإنجليزية، لذلك لا تسبقها أداة التنكير an. نستخدم بدلاً منها some أو a piece of."
+   },
+   {
+    "wrong": "I need many informations about the train schedule.",
+    "right": "I need a lot of information about the train schedule.",
+    "whyAr": "لا نجمع كلمة information بإضافة s، ولا نستخدم معها many لأنها خاصة بالمعدود. نستخدم a lot of أو much."
+   },
+   {
+    "wrong": "Their advice were really helpful to our team.",
+    "right": "Their advice was really helpful to our team.",
+    "whyAr": "الأسماء غير المعدودة تعامل معاملة المفرد النحوي، لذا نستخدم الفعل المفرد was بدلاً من were."
+   },
+   {
+    "wrong": "Can you share two advices with the new students?",
+    "right": "Can you share two pieces of advice with the new students?",
+    "whyAr": "لا نضع رقماً قبل كلمة advice مباشرة؛ وعند الرغبة في عدّها نستخدم تعبير pieces of advice."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you give me some advice on choosing a laptop?",
+    "ar": "هل يمكنك إعطائي بعض النصائح بشأن اختيار حاسوب محمول؟"
+   },
+   {
+    "en": "All the information on this website is completely free.",
+    "ar": "جميع المعلومات المتوفرة في هذا الموقع مجانية بالكامل."
+   },
+   {
+    "en": "My uncle offered an excellent piece of advice before my driving test.",
+    "ar": "قدّم لي عمي نصيحة ممتازة قبل اختبار القيادة."
+   },
+   {
+    "en": "How much information do we have about the flight delay?",
+    "ar": "ما مقدار المعلومات التي نملكها بخصوص تأخر الرحلة؟"
+   },
+   {
+    "en": "Doctors usually give clear advice about healthy sleep habits.",
+    "ar": "عادة ما يقدّم الأطباء نصائح واضحة حول عادات النوم الصحية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My grandfather always gives us wise ____ whenever we visit him.",
+    "choices": [
+     "advice",
+     "advices",
+     "an advice"
+    ],
+    "answer": "advice",
+    "why": "كلمة advice اسم غير معدود، فلا تقبل حرف الجمع s ولا أداة التنكير an."
+   },
+   {
+    "q": "The brochure provides useful ____ about public transportation.",
+    "choices": [
+     "informations",
+     "information",
+     "an information"
+    ],
+    "answer": "information",
+    "why": "كلمة information لا تُجمع بإضافة s ولا يسبقها an لأنها غير معدودة في اللغة الإنجليزية."
+   },
+   {
+    "q": "Let me share a valuable ____ of advice that helped my career.",
+    "choices": [
+     "slice",
+     "piece",
+     "sheet"
+    ],
+    "answer": "piece",
+    "why": "التعبير القياسي لعدّ النصيحة المفردة هو a piece of advice."
+   },
+   {
+    "q": "All the information you sent yesterday ____ very clear and accurate.",
+    "choices": [
+     "were",
+     "was",
+     "are"
+    ],
+    "answer": "was",
+    "why": "تعامل كلمة information معاملة المفرد دائماً، لذا تأخذ الفعل was في صيغة الماضي."
+   },
+   {
+    "q": "We asked the clerk for ____ information regarding the museum tour.",
+    "choices": [
+     "some",
+     "many",
+     "a few"
+    ],
+    "answer": "some",
+    "why": "تستخدم some مع الأسماء غير المعدودة، بينما تختص many وa few بالأسماء المعدودة في صيغة الجمع."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Referred to 'أداة التنكير' in Arabic, which is technically inaccurate (Arabic uses tanween or the absence of 'ال', not a separate article like a/an).",
+    "Slightly stilted Arabic translation in the first example ('تسديني بعض النصح' is too literary for a simple question about a laptop).",
+    "Passive voice used unnecessarily in explanations ('لا يوضع رقم')."
+   ]
+  }
+ ]
+}

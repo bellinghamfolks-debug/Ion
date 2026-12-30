@@ -41,6 +41,14 @@ struct MeView: View {
                     row(LE("اتصل بمدرّسك", "Call your tutor"), detail: LE("مكالمة صوتية مباشرة", "A live voice call"),
                         systemImage: "phone.bubble.fill", tint: AppTheme.accentTeal)
                 }
+                NavigationLink { HonestBoardView() } label: {
+                    row(LE("أين أنا بصدق؟", "Where am I, honestly?"), detail: LE("كلمات متقنة، وأخرى على وشك أن تُنسى، وموعد المستوى التالي", "Words mastered, words slipping, and when the next level comes"),
+                        systemImage: "scope", tint: AppTheme.accentTeal)
+                }
+                NavigationLink { CertificatesView() } label: {
+                    row(LE("شهاداتي", "My certificates"), detail: LE("شهادة لكل مستوى برمز تحقق", "One for each level, with a verification code"),
+                        systemImage: "rosette", tint: AppTheme.gold)
+                }
                 NavigationLink { SkillsDashboardView() } label: {
                     row(LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"),
                         systemImage: "hexagon.fill", tint: AppTheme.brand)
@@ -57,6 +65,10 @@ struct MeView: View {
                     row(L("الإنجازات"), detail: LE("الأوسمة التي حصلت عليها", "Badges you have earned"),
                         systemImage: "trophy.fill", tint: AppTheme.warning)
                 }
+                NavigationLink { GroupsView() } label: {
+                    row(LE("مجموعات الأصدقاء", "Friend groups"), detail: LE("هدف أسبوعي مشترك تدخله برمز", "A shared weekly goal, joined with a code"),
+                        systemImage: "person.3.fill", tint: AppTheme.brand)
+                }
                 NavigationLink { LeagueView() } label: {
                     row(LE("الدوري الأسبوعي", "Weekly league"), detail: LE("نافس متعلّمين في مستواك هذا الأسبوع", "Compete with learners in your tier this week"),
                         systemImage: "trophy.circle.fill", tint: AppTheme.streak)
@@ -72,6 +84,10 @@ struct MeView: View {
                     row(account.isAuthenticated ? LE("حسابي", "My account") : LE("تسجيل الدخول", "Sign in"),
                         detail: account.isAuthenticated ? LE("المزامنة والملف الشخصي", "Sync and profile") : LE("احفظ تقدّمك على كل أجهزتك", "Keep your progress on all your devices"),
                         systemImage: "person.crop.circle.fill", tint: AppTheme.brand)
+                }
+                NavigationLink { OfflineLevelsView() } label: {
+                    row(LE("مستوى كامل دون إنترنت", "A full level offline"), detail: LE("نزّل أصوات الدروس والحلقات", "Download the voices of lessons and episodes"),
+                        systemImage: "arrow.down.circle.fill", tint: AppTheme.accentTeal)
                 }
                 NavigationLink { SettingsView() } label: {
                     row(L("الإعدادات"), detail: LE("اللغة والتذكير والصوت والخصوصية", "Language, reminders, audio and privacy"),
@@ -114,7 +130,7 @@ struct MeView: View {
 
     @ViewBuilder
     private var chips: some View {
-        StatChip(systemImage: "flame.fill", tint: AppTheme.streak, value: "\(session.streak)", label: LE("أيام", "days"))
+        StatChip(systemImage: "flame.fill", tint: AppTheme.streak, value: "\(session.streak)", label: LE(ArabicCount.dayUnit(session.streak), session.streak == 1 ? "day" : "days"))
         StatChip(systemImage: "star.fill", tint: AppTheme.warning, value: "\(session.points)", label: LE("نقطة", "pts"))
         StatChip(systemImage: "graduationcap.fill", tint: AppTheme.brand, value: session.selectedLevel.rawValue, label: "")
     }

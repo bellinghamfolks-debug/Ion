@@ -50,7 +50,7 @@ struct IELTSQuestionCard: View {
                 .accessibilityLabel(LfE("إجابة السؤال %@", "Answer to question %@", "\(number)"))
                 .accessibilityHint(question.wordLimit.map { LfE("حد الإجابة: %@", "Limit: %@", $0) } ?? "")
             if let limit = question.wordLimit {
-                Text(limit).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+                SpokenEnglish(limit).font(.caption.weight(.semibold)).foregroundStyle(.secondary)
                     .environment(\.layoutDirection, .leftToRight)
                     .accessibilityHidden(true)
             }
@@ -196,7 +196,7 @@ struct IELTSExaminerReportCard: View {
                 Text(LE("تصحيحات", "Corrections")).font(.headline)
                 ForEach(report.corrections) { item in
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(item.original).strikethrough().foregroundStyle(.secondary)
+                        SpokenEnglish(item.original).strikethrough().foregroundStyle(.secondary)
                             .environment(\.layoutDirection, .leftToRight)
                             .accessibilityLabel(LfE("كتبت: %@", "You wrote: %@", item.original))
                         Text(item.corrected).environment(\.layoutDirection, .leftToRight)

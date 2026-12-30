@@ -1,0 +1,126 @@
+# chunk-plans|Making Plans|ترتيب المواعيد
+Are you free on|هل أنت متفرغ يوم|A1|Are you free on Thursday evening?|هل أنت متفرغ مساء الخميس؟|on مع الأيام، وat مع الساعة.
+How about|ما رأيك في|A2|How about meeting at the library?|ما رأيك أن نلتقي في المكتبة؟|بعدها اسم أو فعل مع ing.
+Let's|هيا بنا|A1|Let's take the stairs.|هيا نصعد الدرج.|بعدها الفعل مباشرة بلا to.
+What time suits you?|أي وقت يناسبك؟|A2|I can come any day. What time suits you?|يمكنني القدوم في أي يوم. أي وقت يناسبك؟|الأمريكيون يقولون What time works for you?
+That works for me.|هذا يناسبني.|A2|Half past six? That works for me.|السادسة والنصف؟ هذا يناسبني.|موافقة سريعة على موعد.
+I can't make it.|لن أستطيع الحضور.|A2|I'm sorry, I can't make it on Sunday.|آسف، لن أستطيع الحضور يوم الأحد.|make it هنا بمعنى يحضر، لا يصنع.
+Can we put it off until|هل نؤجله إلى|B1|Can we put it off until next week?|هل نؤجله إلى الأسبوع القادم؟|بعدها الموعد الجديد.
+I'm planning to|أخطط لأن|A2|I'm planning to visit my aunt in Tunis.|أخطط لزيارة خالتي في تونس.|بعد plan يأتي to مع الفعل.
+I'm thinking of|أفكر في أن|A2|I'm thinking of changing my phone.|أفكر في تغيير هاتفي.|لم تقرر بعد؛ بعدها فعل مع ing.
+Something came up.|طرأ لي أمر.|B1|Something came up, so I'll be an hour late.|طرأ لي أمر، لذا سأتأخر ساعة.|اعتذار لا يلزمك بشرح التفاصيل.
+I'll get back to you.|سأرد عليك لاحقًا.|B1|I'll check with my wife and get back to you.|سأسأل زوجتي ثم أرد عليك.|وعد بالرد، فأوفِ به.
+Let me check my calendar.|دعني أراجع مواعيدي.|A2|Let me check my calendar. Yes, Monday is fine.|دعني أراجع مواعيدي. نعم، الاثنين مناسب.|تمنحك وقتًا قبل الالتزام.
+Shall we say|لنقل|B1|Shall we say eight o'clock at the gate?|لنقل الثامنة عند البوابة؟|لاقتراح موعد محدد.
+I'm looking forward to it.|أتطلع إلى ذلك.|B1|Dinner on Friday? I'm looking forward to it.|عشاء يوم الجمعة؟ أتطلع إلى ذلك.|ختام دافئ لأي دعوة.
+Just in case,|تحسبًا لأي طارئ،|B1|Take my number, just in case.|خذ رقمي تحسبًا لأي طارئ.|في آخر الجملة غالبًا.
+Is it still on?|هل ما زال الموعد قائمًا؟|B1|It's raining. Is the match still on?|إنها تمطر. هل ما زالت المباراة قائمة؟|on تعني قائمًا كما خُطط له.
+I'm running late.|أنا متأخر.|A2|I'm running late. Start without me.|أنا متأخر. ابدؤوا من دوني.|تقال وأنت في الطريق؛ لا جري فيها.
+Count me in.|احسبني معكم.|B1|A trip to the desert? Count me in!|رحلة إلى الصحراء؟ احسبني معكم!|عكسها Count me out.
+Let's play it safe.|لنحتط للأمر.|B2|Let's play it safe and leave at five.|لنحتط ونغادر في الخامسة.|لاختيار ما يقل خطره.
+Where shall we meet?|أين نلتقي؟|A2|Where shall we meet, at the station or inside?|أين نلتقي، في المحطة أم في الداخل؟|في أمريكا Where should we meet.
+# chunk-shop|Shopping and Eating Out|في المتجر والمطعم
+How much is this?|كم سعر هذا؟|A1|Excuse me, how much is this scarf?|عفوًا، كم سعر هذا الوشاح؟|للجمع How much are these.
+I'm just looking, thanks.|أتفرج فقط، شكرًا.|A2|Can I help you? I'm just looking, thanks.|هل أساعدك؟ أتفرج فقط، شكرًا.|ترد بها على البائع بلطف.
+Can I try this on?|هل يمكنني قياس هذا؟|A2|Can I try this on? I'm usually a medium.|هل يمكنني قياس هذا؟ مقاسي عادة متوسط.|للملابس والأحذية.
+Do you have this in|هل لديكم هذا بـ|A2|Do you have this in a larger size?|هل لديكم هذا بمقاس أكبر؟|in مع المقاس ومع اللون.
+I'll take it.|سآخذه.|A1|It fits well. I'll take it.|مقاسه مناسب. سآخذه.|قرار الشراء.
+Can I pay by card?|هل أدفع بالبطاقة؟|A1|Can I pay by card, or is it cash only?|هل أدفع بالبطاقة أم نقدًا فقط؟|by card لكن in cash.
+Could I have a receipt?|هل تعطيني إيصالًا؟|A2|Could I have a receipt, please?|هل تعطيني إيصالًا من فضلك؟|حرف p في receipt لا يُنطق.
+I'd like to return this.|أودّ إرجاع هذا.|A2|I'd like to return this. The zip is broken.|أودّ إرجاع هذا. السحاب مكسور.|إن أردت بديلًا فقل exchange.
+Is this on sale?|هل على هذا تخفيض؟|A2|Is this on sale, or is it full price?|هل على هذا تخفيض أم سعره كامل؟|for sale معروض للبيع، وon sale مخفّض.
+A table for two, please.|طاولة لشخصين من فضلك.|A1|Good evening. A table for two, please.|مساء الخير. طاولة لشخصين من فضلك.|أول جملة عند باب المطعم.
+Are you ready to order?|هل أنتم مستعدون للطلب؟|A2|Are you ready to order, or do you need a minute?|هل أنتم مستعدون للطلب أم تحتاجون إلى دقيقة؟|يقولها النادل، فتدرب على سماعها.
+What do you recommend?|بمَ تنصح؟|A2|It's our first time here. What do you recommend?|هذه زيارتنا الأولى. بمَ تنصح؟|تغنيك عن قراءة القائمة كلها.
+Does this have nuts in it?|هل في هذا مكسرات؟|A2|Does this have nuts in it? I'm allergic.|هل في هذا مكسرات؟ لديّ حساسية.|بدّل nuts بما لا يناسبك.
+Is this halal?|هل هذا حلال؟|A1|Excuse me, is this halal?|عفوًا، هل هذا حلال؟|معروفة في معظم المدن الكبيرة.
+I didn't order this.|لم أطلب هذا.|A2|I'm sorry, but I didn't order this.|عذرًا، لكني لم أطلب هذا.|sorry هنا تلطيف لا اعتذار.
+Could we have the bill, please?|الحساب من فضلك.|A2|That was delicious. Could we have the bill, please?|كان لذيذًا. الحساب من فضلك.|في أمريكا check بدل bill.
+Keep the change.|احتفظ بالباقي.|A2|Here's twenty. Keep the change.|تفضل عشرين. احتفظ بالباقي.|للبقشيش مع النقد.
+To eat in or take away?|هنا أم سفري؟|A2|Two coffees? To eat in or take away?|قهوتان؟ هنا أم سفري؟|في أمريكا For here or to go.
+Do you need a bag?|هل تحتاج إلى كيس؟|A1|That's nine pounds. Do you need a bag?|الحساب تسعة جنيهات. هل تحتاج إلى كيس؟|الرد: Yes, please أو I'm fine, thanks.
+It's a bit over my budget.|يفوق ميزانيتي قليلًا.|B1|I love it, but it's a bit over my budget.|يعجبني، لكنه يفوق ميزانيتي قليلًا.|تفتح باب التفاوض بلا إحراج.
+# chunk-work|At Work|في العمل
+I'm in charge of|أنا مسؤول عن|B1|I'm in charge of the training program.|أنا مسؤول عن برنامج التدريب.|بعد of اسم أو فعل مع ing.
+Could you send me|هل ترسل لي|A2|Could you send me the final list today?|هل ترسل لي القائمة النهائية اليوم؟|من دون to قبل me.
+I'll look into it.|سأنظر في الأمر.|B1|The printer is slow? I'll look into it.|الطابعة بطيئة؟ سأنظر في الأمر.|وعد بالبحث لا بالحل.
+When do you need it by?|متى آخر موعد تحتاجه فيه؟|B1|I can do the report. When do you need it by?|يمكنني كتابة التقرير. ما آخر موعد له؟|كلمة by هي التي تعني آخر موعد.
+I'm on it.|أعمل عليه الآن.|B1|The client is waiting? I'm on it.|العميل ينتظر؟ أعمل عليه الآن.|رد سريع يطمئن المدير.
+Let's move on.|لننتقل إلى التالي.|B1|If there are no questions, let's move on.|إن لم تكن هناك أسئلة فلننتقل إلى التالي.|لإدارة الاجتماع.
+Can I add something?|هل أضيف شيئًا؟|A2|Can I add something before we vote?|هل أضيف شيئًا قبل أن نصوّت؟|تدخل مهذب في الاجتماع.
+Please find attached|تجد مرفقًا|B1|Please find attached my résumé and cover letter.|تجد مرفقًا سيرتي الذاتية وخطاب التقديم.|للبريد الرسمي؛ والأخف I've attached.
+I'm calling about|أتصل بخصوص|A2|I'm calling about the job you advertised.|أتصل بخصوص الوظيفة التي أعلنتم عنها.|جملتك الأولى بعد اسمك.
+We're short of staff.|لدينا نقص في الموظفين.|B1|We're short of staff, so the line is long.|لدينا نقص في الموظفين، لذا الطابور طويل.|short of مع المال والوقت أيضًا.
+I'm off tomorrow.|أنا في إجازة غدًا.|A2|I'm off tomorrow, so call Rana.|أنا في إجازة غدًا، فاتصل برنا.|off هنا خارج الدوام.
+Let me get this straight.|دعني أفهم الأمر بوضوح.|B2|Let me get this straight. You want both?|دعني أفهم الأمر بوضوح. تريد الاثنين؟|قد تحمل استغرابًا بحسب النبرة.
+I take full responsibility.|أتحمل المسؤولية كاملة.|B2|The numbers were wrong, and I take full responsibility.|كانت الأرقام خاطئة، وأتحمل المسؤولية كاملة.|الفعل take لا carry.
+Keep me posted.|أبقني على اطلاع.|B1|Good luck with the visa. Keep me posted.|بالتوفيق في التأشيرة. أبقني على اطلاع.|لا علاقة لها بالبريد.
+Does that make sense?|هل كلامي واضح؟|A2|Press this key twice. Does that make sense?|اضغط هذا المفتاح مرتين. هل كلامي واضح؟|ألطف من Do you understand.
+I have a deadline.|لديّ موعد تسليم.|A2|I can't talk now; I have a deadline.|لا أستطيع الكلام الآن، لديّ موعد تسليم.|meet the deadline أي سلّم في الموعد.
+It's a team effort.|إنه جهد جماعي.|B1|Don't thank only me. It's a team effort.|لا تشكرني وحدي. إنه جهد جماعي.|تواضع مقبول عند المدح.
+I'd like to apply for|أودّ التقديم على|A2|I'd like to apply for the evening shift.|أودّ التقديم على الوردية المسائية.|for للوظيفة، وto للجهة.
+As we discussed,|كما ناقشنا،|B1|As we discussed, the price includes delivery.|كما ناقشنا، يشمل السعر التوصيل.|بداية رسالة تثبّت اتفاقًا شفهيًا.
+Let's take a short break.|لنأخذ استراحة قصيرة.|A2|Let's take a short break and meet at ten.|لنأخذ استراحة قصيرة ونلتقي في العاشرة.|take a break لا make.
+# chunk-feel|Feelings and Support|المشاعر والمواساة
+I'm so happy for you.|أنا سعيد جدًا لأجلك.|A2|You got the job? I'm so happy for you!|حصلت على الوظيفة؟ أنا سعيد جدًا لأجلك!|for you لا to you.
+I'm sorry for your loss.|البقاء لله، أحسن الله عزاءك.|B1|I heard about your grandfather. I'm sorry for your loss.|سمعت عن جدك. أحسن الله عزاءك.|عبارة العزاء المعتادة، ولا شيء أطول منها يلزم.
+Are you all right?|هل أنت بخير؟|A1|You're very quiet. Are you all right?|أنت هادئ جدًا. هل أنت بخير؟|في بريطانيا قد تكون مجرد تحية.
+What's wrong?|ما الأمر؟|A1|What's wrong? You didn't eat.|ما الأمر؟ لم تأكل.|بنبرة هادئة، وإلا بدت اتهامًا.
+I know how you feel.|أعرف شعورك.|A2|I failed the first time too. I know how you feel.|فشلت أنا أيضًا في المرة الأولى. أعرف شعورك.|قلها إن مررت بالموقف فعلًا.
+It could be worse.|كان يمكن أن يكون أسوأ.|B1|We lost one bag. It could be worse.|فقدنا حقيبة واحدة. كان يمكن أن يكون أسوأ.|عن نفسك لا عن مصيبة غيرك.
+I'm fed up with|ضقت ذرعًا بـ|B1|I'm fed up with this slow internet.|ضقت ذرعًا بهذا الإنترنت البطيء.|غير رسمية وأقوى من tired of.
+I can't stand|لا أطيق|B1|I can't stand people who shout at waiters.|لا أطيق من يصرخ في وجه النادل.|بعدها اسم أو فعل مع ing.
+That's a relief.|يا له من ارتياح.|B1|The tests are clear? That's a relief!|النتائج سليمة؟ الحمد لله، ارتحت!|بعد زوال قلق.
+I'm worried about|أنا قلق بشأن|A2|I'm worried about my father's health.|أنا قلق على صحة والدي.|about لا from ولا on.
+Take it easy.|هوّن عليك، على مهلك.|A2|Take it easy. We have plenty of time.|على مهلك. لدينا وقت كافٍ.|تُستعمل أيضًا وداعًا غير رسمي.
+I'm proud of you.|أنا فخور بك.|A2|You spoke for five minutes. I'm proud of you.|تحدثت خمس دقائق. أنا فخور بك.|proud of دائمًا.
+You can do it.|يمكنك فعلها.|A1|One more page. You can do it!|صفحة واحدة بعد. يمكنك فعلها!|شدد صوتك على do.
+It's not the end of the world.|ليست نهاية العالم.|B1|You missed one class. It's not the end of the world.|فاتك درس واحد. ليست نهاية العالم.|للأمور البسيطة فقط.
+I'm here if you need me.|أنا موجود إن احتجت إليّ.|A2|You don't have to talk. I'm here if you need me.|لست مضطرًا إلى الكلام. أنا موجود إن احتجت إليّ.|دعم بلا ضغط.
+That must be hard.|لا بد أن ذلك صعب.|B1|Two jobs and a baby? That must be hard.|وظيفتان وطفل؟ لا بد أن ذلك صعب.|تعاطف دون نصيحة، وهو ما يريده كثيرون.
+I'm a bit nervous.|أنا متوتر قليلًا.|A2|It's my first flight, so I'm a bit nervous.|إنها رحلتي الجوية الأولى، لذا أنا متوتر قليلًا.|nervous متوتر، لا عصبي المزاج.
+I feel left out.|أشعر بأنني مستبعد.|B2|They planned the trip without me. I feel left out.|خططوا للرحلة من دوني. أشعر بأنني مستبعد.|صريحة وغير هجومية.
+I changed my mind.|غيّرت رأيي.|A2|I changed my mind. I'll have tea.|غيّرت رأيي. سأشرب الشاي.|لا نقول changed my opinion هنا.
+Get well soon.|أتمنى لك الشفاء العاجل.|A2|Get well soon. The office is too quiet.|أتمنى لك الشفاء العاجل. المكتب هادئ أكثر من اللازم.|للمريض، شفهيًا أو برسالة.
+# chunk-describe|Describing People and Things|وصف الناس والأشياء
+What's it like?|كيف هو؟|A2|You moved to Oslo! What's it like?|انتقلت إلى أوسلو! كيف هي؟|عن الوصف، لا عن الحب رغم وجود like.
+It looks like|يشبه|A2|From the outside, it looks like a school.|يشبه من الخارج مدرسة.|look like مع اسم، وlook وحدها مع صفة.
+It sounds like|يبدو من الكلام أن|A2|It sounds like you had a hard day.|يبدو أن يومك كان صعبًا.|حين تحكم بما سمعت.
+It's made of|مصنوع من|A2|The bowl is made of olive wood.|الوعاء مصنوع من خشب الزيتون.|made of للمادة، وmade in للبلد.
+It's about the size of|حجمه تقريبًا كـ|B1|The device is about the size of a coin.|الجهاز بحجم قطعة نقدية تقريبًا.|من أنفع عبارات الوصف لمن يعتمد على اللمس.
+It feels rough.|ملمسه خشن.|A2|Touch this wall. It feels rough.|المس هذا الجدار. ملمسه خشن.|feel مع صفة مباشرة، بلا is.
+It smells of|تفوح منه رائحة|B1|The kitchen smells of cinnamon.|تفوح من المطبخ رائحة القرفة.|الأمريكيون يقولون smells like.
+It's used for|يُستعمل لـ|A2|This button is used for emergencies.|يُستعمل هذا الزر لحالات الطوارئ.|بعد for اسم أو فعل مع ing.
+She's in her thirties.|هي في الثلاثينيات من عمرها.|B1|The new doctor is in her thirties.|الطبيبة الجديدة في الثلاثينيات من عمرها.|لا تنسَ her أو his.
+He's easy to talk to.|الحديث معه سهل.|B1|My boss is easy to talk to.|الحديث مع مديري سهل.|تنتهي بحرف to وهذا صحيح.
+a kind of|نوع من|A2|Kunafa is a kind of sweet pastry.|الكنافة نوع من الحلوى.|لشرح طعامك وعاداتك للأجانب.
+something like|شيء يشبه|A2|I heard something like a bell.|سمعت شيئًا يشبه الجرس.|حين لا تجد الكلمة الدقيقة.
+as far as I can tell|بقدر ما أستطيع أن أحكم|B2|As far as I can tell, nothing is broken.|بقدر ما أستطيع أن أحكم، لا شيء مكسور.|حكم حذر.
+full of|مليء بـ|A2|The street was full of children.|كان الشارع مليئًا بالأطفال.|of لا with؛ أما filled فتأخذ with.
+at the back of|في آخر|A2|There's a small door at the back of the shop.|هناك باب صغير في آخر المتجر.|عكسها at the front of.
+right next to|بجانب مباشرة|A2|The clinic is right next to the bakery.|العيادة بجانب المخبز مباشرة.|right هنا تأكيد، لا يمين.
+on your left|على يسارك|A1|The bathroom is on your left.|الحمام على يسارك.|اطلب هذا الوصف بدل over there.
+It reminds me of|يذكّرني بـ|B1|This smell reminds me of my grandmother's house.|تذكّرني هذه الرائحة ببيت جدتي.|remind of للذكرى، وremind to للتذكير بفعل.
+There's something strange about|هناك شيء غريب في|B1|There's something strange about his story.|هناك شيء غريب في قصته.|بدّل strange بأي صفة.
+It's hard to describe.|من الصعب وصفه.|B1|The taste is hard to describe, a bit sour.|من الصعب وصف الطعم، حامض قليلًا.|ثم حاول أن تصف؛ فهي تمهيد لا نهاية.
+# chunk-compare|Comparing and Choosing|المقارنة والاختيار
+better than|أفضل من|A1|Your accent is better than mine.|لهجتك أفضل من لهجتي.|لا نقول more better.
+the same as|نفس، مثل|A2|My phone is the same as yours.|هاتفي مثل هاتفك.|as لا like بعد the same.
+not as easy as|ليس سهلًا بقدر|A2|Driving here is not as easy as it sounds.|القيادة هنا ليست سهلة كما تبدو.|ألطف من harder than.
+twice as much as|ضعف|B1|This one costs twice as much as the other.|يكلف هذا ضعف ما يكلفه الآخر.|مع المعدود twice as many.
+by far the best|الأفضل بفارق كبير|B1|This is by far the best bread in town.|هذا أفضل خبز في المدينة بفارق كبير.|قبل the لا بعدها.
+the sooner, the better|كلما أسرعنا كان أفضل|B1|When should I come? The sooner, the better.|متى آتي؟ كلما أسرعت كان أفضل.|the هنا تتكرر مرتين.
+more and more|أكثر فأكثر|B1|More and more people work at night.|يزداد عدد من يعملون ليلًا.|لتغير مستمر.
+compared to|مقارنة بـ|B1|Rent is low here compared to the capital.|الإيجار هنا منخفض مقارنة بالعاصمة.|في الكتابة compared with أيضًا.
+There's no difference.|لا فرق.|A2|There's no difference in taste, only in price.|لا فرق في الطعم، بل في السعر فقط.|difference in للجانب، وbetween للشيئين.
+Which one do you prefer?|أيهما تفضّل؟|A2|The blue or the green? Which one do you prefer?|الأزرق أم الأخضر؟ أيهما تفضّل؟|which حين تكون الخيارات محدودة.
+I prefer tea to coffee.|أفضّل الشاي على القهوة.|B1|Thanks, but I prefer tea to coffee.|شكرًا، لكني أفضّل الشاي على القهوة.|prefer A to B، لا than.
+What they have in common is|ما يجمعهما هو|B2|What they have in common is patience.|ما يجمعهما هو الصبر.|have in common أي بينهما شيء مشترك.
+instead of|بدلًا من|A2|Take the stairs instead of the elevator.|اصعد الدرج بدلًا من المصعد.|بعد of اسم أو فعل مع ing.
+neither of them|ولا واحد منهما|B1|I called both, but neither of them answered.|اتصلت بالاثنين، ولم يرد أي منهما.|معناها نفي، فالفعل بعدها مثبت.
+one of the most|من أكثر|B1|It's one of the most useful words in English.|إنها من أكثر الكلمات فائدة في الإنجليزية.|الاسم بعدها جمع دائمًا.
+the other way around|العكس|B2|I don't work for him. It's the other way around.|لا أعمل لديه، بل العكس.|لتصحيح ترتيب مقلوب.
+at least|على الأقل|A2|The room is small, but at least it's quiet.|الغرفة صغيرة، لكنها هادئة على الأقل.|لذكر جانب حسن.
+It makes no difference to me.|لا يهمني أيهما.|B1|Morning or evening, it makes no difference to me.|صباحًا أو مساءً، لا فرق عندي.|to me لا for me.
+a lot cheaper than|أرخص بكثير من|A2|The market is a lot cheaper than the mall.|السوق أرخص بكثير من المركز التجاري.|very لا تأتي قبل cheaper؛ استعمل a lot أو much.
+If I had to choose,|لو كان عليّ الاختيار،|B1|If I had to choose, I'd live by the sea.|لو كان عليّ الاختيار لعشت قرب البحر.|يأتي بعدها would.

@@ -1,0 +1,677 @@
+{
+ "doc": [
+  {
+   "title": "The Pages That Were Closed",
+   "titleAr": "الصفحات المغلقة",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Steam rises from the kettle in Mrs. Reed's kitchen.",
+     "ar": "يتصاعد البخار من الإبريق في مطبخ السيدة ريد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Hold the page over the steam, but don't let it get wet.",
+     "ar": "أمسكي الصفحة فوق البخار، لكن لا تدعيها تبتل."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It's opening. Slowly, slowly... there!",
+     "ar": "إنها تنفتح. ببطء، ببطء... ها هي!"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What does it say?",
+     "ar": "ماذا تقول؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"If you are reading this, start where the sea breathes.\"",
+     "ar": "«إذا كنت تقرأ هذا فابدأ من حيث يتنفس البحر»."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "That's Ellen's writing. My sister wrote that.",
+     "ar": "هذا خط إلين. أختي كتبت هذا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "When did she have this notebook?",
+     "ar": "متى كان هذا الدفتر معها؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Before she left for Canada, in 1988. It came back to me in a box after she died.",
+     "ar": "قبل أن تسافر إلى كندا عام 1988. عاد إليّ في صندوق بعد وفاتها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "And you never saw this page?",
+     "ar": "ولم ترَ هذه الصفحة قط؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Never. I thought the paper was just old.",
+     "ar": "أبدًا. ظننت أن الورق قديم فحسب."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Ellen always loved a puzzle.",
+     "ar": "كانت إلين تحب الألغاز دائمًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "There are five lines. Is it a poem?",
+     "ar": "هناك خمسة أسطر. هل هي قصيدة؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "No, I think it's a map. A map without pictures.",
+     "ar": "لا، أظنها خريطة. خريطة بلا صور."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed puts down her cup. Her voice is quiet.",
+     "ar": "تضع السيدة ريد فنجانها. صوتها خافت."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The place where the sea breathes. I haven't been there for thirty years.",
+     "ar": "المكان الذي يتنفس فيه البحر. لم أذهب إليه منذ ثلاثين سنة."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "You know it, Nora?",
+     "ar": "هل تعرفينه يا نورا؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "So do you, Ben. We used to be afraid of it.",
+     "ar": "وأنت تعرفه يا بن. كنا نخاف منه."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Get your coats, everybody!",
+     "ar": "أحضروا معاطفكم جميعًا!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How do they open the pages?",
+     "choices": [
+      "with steam",
+      "with a knife",
+      "with cold water"
+     ],
+     "answer": "with steam",
+     "why": "وضعت لينا الصفحة فوق بخار الإبريق."
+    },
+    {
+     "q": "Who wrote the message?",
+     "choices": [
+      "Ben's sister",
+      "Mrs. Reed",
+      "a man in Canada"
+     ],
+     "answer": "Ben's sister",
+     "why": "عرف بن خط أخته إلين."
+    },
+    {
+     "q": "What does Lina think the five lines are?",
+     "choices": [
+      "a map",
+      "a song",
+      "a letter to Ben"
+     ],
+     "answer": "a map",
+     "why": "قالت إنها خريطة بلا صور."
+    }
+   ],
+   "words": [
+    {
+     "en": "steam",
+     "ar": "بخار"
+    },
+    {
+     "en": "puzzle",
+     "ar": "لغز"
+    },
+    {
+     "en": "poem",
+     "ar": "قصيدة"
+    },
+    {
+     "en": "map",
+     "ar": "خريطة"
+    },
+    {
+     "en": "afraid",
+     "ar": "خائف"
+    }
+   ]
+  },
+  {
+   "title": "Where the Sea Breathes",
+   "titleAr": "حيث يتنفس البحر",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The path to the rocks is steep, and the wind is strong.",
+     "ar": "الطريق إلى الصخور شديد الانحدار والريح قوية."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Hold my arm, Mrs. Reed. The stones are wet.",
+     "ar": "أمسكي بذراعي يا سيدة ريد. الحجارة مبللة."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I walked here before you were born, young man. But thank you.",
+     "ar": "كنت أمشي هنا قبل أن تولد يا فتى. لكن شكرًا لك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Listen! What is that sound?",
+     "ar": "اسمعوا! ما هذا الصوت؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Under the rocks, something takes a long, deep breath.",
+     "ar": "تحت الصخور يأخذ شيء ما نفسًا طويلًا عميقًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "It's a cave. The water pushes the air out through a hole.",
+     "ar": "إنه كهف. يدفع الماء الهواء إلى الخارج من فتحة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "It sounds like a sleeping giant.",
+     "ar": "يبدو كعملاق نائم."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "That's what Ellen told me when I was six. I didn't sleep for a week.",
+     "ar": "هذا ما قالته لي إلين وأنا في السادسة. لم أنم أسبوعًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "What's the second line of the puzzle?",
+     "ar": "ما السطر الثاني من اللغز؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "\"Count the breaths until the bird answers.\"",
+     "ar": "«عُدّ الأنفاس حتى يجيب الطائر»."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "One... two... three...",
+     "ar": "واحد... اثنان... ثلاثة..."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "At seven, a high whistle comes from the hill behind them.",
+     "ar": "عند السابع يأتي صفير حاد من التل خلفهم."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That's not a bird. It's metal!",
+     "ar": "هذا ليس طائرًا. إنه معدن!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I heard it. I really heard it! It's over there, on the left.",
+     "ar": "سمعته. سمعته حقًا! إنه هناك على اليسار."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "There's an old pipe in the wall. The wind goes through it.",
+     "ar": "هناك أنبوب قديم في الجدار، تمر الريح عبره."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And there's a box behind it. A small metal box!",
+     "ar": "وخلفه صندوق. صندوق معدني صغير!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Open it, Ben. She left it for you.",
+     "ar": "افتحه يا بن. لقد تركته لك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Inside the box there is one key, and nothing else.",
+     "ar": "في الصندوق مفتاح واحد لا غير."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes the sound of breathing?",
+     "choices": [
+      "water and air in a cave",
+      "a large animal asleep on the rocks",
+      "a boat at sea"
+     ],
+     "answer": "water and air in a cave",
+     "why": "يدفع الماء الهواء من فتحة في الكهف."
+    },
+    {
+     "q": "What is the \"bird\" in the puzzle?",
+     "choices": [
+      "wind in a metal pipe",
+      "a real sea bird",
+      "a child's whistle"
+     ],
+     "answer": "wind in a metal pipe",
+     "why": "قالت لينا إنه معدن، والريح تمر في أنبوب قديم."
+    },
+    {
+     "q": "What do they find in the box?",
+     "choices": [
+      "a key",
+      "some money",
+      "a letter"
+     ],
+     "answer": "a key",
+     "why": "وجدوا مفتاحًا واحدًا فقط."
+    }
+   ],
+   "words": [
+    {
+     "en": "steep",
+     "ar": "شديد الانحدار"
+    },
+    {
+     "en": "cave",
+     "ar": "كهف"
+    },
+    {
+     "en": "breath",
+     "ar": "نفس"
+    },
+    {
+     "en": "pipe",
+     "ar": "أنبوب"
+    },
+    {
+     "en": "behind",
+     "ar": "خلف"
+    }
+   ]
+  },
+  {
+   "title": "The Wrong Door",
+   "titleAr": "الباب الخطأ",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They try the key all over town, and it opens nothing.",
+     "ar": "يجربون المفتاح في كل أنحاء البلدة ولا يفتح شيئًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Not the school, not the church, not the old cinema.",
+     "ar": "لا المدرسة ولا الكنيسة ولا السينما القديمة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Read me the third line again.",
+     "ar": "اقرأ لي السطر الثالث مرة أخرى."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "\"Go up to the light that turns but does not walk.\"",
+     "ar": "«اصعد إلى الضوء الذي يدور ولا يمشي»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "A light that turns. A lighthouse!",
+     "ar": "ضوء يدور. منارة!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "The lighthouse is on Gull Island. There's a boat on Saturdays.",
+     "ar": "المنارة في جزيرة غل. هناك قارب أيام السبت."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On Saturday, the sea is gray, and Omar is green.",
+     "ar": "يوم السبت البحر رمادي ووجه عمر أصفر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "How much longer? I feel terrible.",
+     "ar": "كم بقي؟ أشعر بسوء شديد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Ten minutes. Breathe slowly and think about bread.",
+     "ar": "عشر دقائق. تنفس ببطء وفكر في الخبز."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Please don't talk about food!",
+     "ar": "أرجوكِ لا تتحدثي عن الطعام!"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Here we are. One hundred and twelve steps to the top.",
+     "ar": "وصلنا. مئة واثنتا عشرة درجة إلى الأعلى."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The key fits the door! It's turning!",
+     "ar": "المفتاح يناسب الباب! إنه يدور!"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The room at the top is small and full of dust.",
+     "ar": "الغرفة في الأعلى صغيرة ومليئة بالغبار."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Ellen worked here one summer. She repaired the radio.",
+     "ar": "عملت إلين هنا في أحد فصول الصيف. كانت تصلح جهاز اللاسلكي."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "There's nothing here but a table and a chair.",
+     "ar": "لا يوجد هنا سوى طاولة وكرسي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Wait. Someone cut words into the table. Give me your finger, Ben.",
+     "ar": "مهلًا. حفر أحدهم كلمات في الطاولة. أعطني إصبعك يا بن."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "\"Ask Nora... about the... red lamp.\"",
+     "ar": "«اسألوا نورا... عن... المصباح الأحمر»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Nora? That's Mrs. Reed!",
+     "ar": "نورا؟ هذه السيدة ريد!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the third line describe?",
+     "choices": [
+      "a lighthouse",
+      "a child on a bicycle",
+      "the moon"
+     ],
+     "answer": "a lighthouse",
+     "why": "ضوء يدور ولا يمشي هو المنارة."
+    },
+    {
+     "q": "What is wrong with Omar on the boat?",
+     "choices": [
+      "He is seasick.",
+      "He is hungry.",
+      "He is angry."
+     ],
+     "answer": "He is seasick.",
+     "why": "أصابه دوار البحر فطلب ألا يتحدثوا عن الطعام."
+    },
+    {
+     "q": "Where is the next message?",
+     "choices": [
+      "cut into a table",
+      "hidden under an old chair",
+      "inside the radio"
+     ],
+     "answer": "cut into a table",
+     "why": "كلمات محفورة في الطاولة قرأها بن بإصبعه."
+    }
+   ],
+   "words": [
+    {
+     "en": "lighthouse",
+     "ar": "منارة"
+    },
+    {
+     "en": "island",
+     "ar": "جزيرة"
+    },
+    {
+     "en": "fits",
+     "ar": "يناسب"
+    },
+    {
+     "en": "dust",
+     "ar": "غبار"
+    },
+    {
+     "en": "repaired",
+     "ar": "أصلح"
+    }
+   ]
+  },
+  {
+   "title": "Mrs. Reed Says No",
+   "titleAr": "السيدة ريد ترفض",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is late when they come back. Mrs. Reed is washing the dishes.",
+     "ar": "الوقت متأخر حين يعودون. السيدة ريد تغسل الأطباق."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Mrs. Reed, what is the red lamp?",
+     "ar": "سيدة ريد، ما المصباح الأحمر؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "A plate falls on the floor and breaks.",
+     "ar": "يسقط طبق على الأرض وينكسر."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Who told you about that?",
+     "ar": "من أخبركم بذلك؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Ellen did. She wrote it in the lighthouse. \"Ask Nora.\"",
+     "ar": "إلين. كتبته في المنارة. «اسألوا نورا»."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Then Ellen was wrong. I don't want to talk about it.",
+     "ar": "إذن أخطأت إلين. لا أريد الحديث عن ذلك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Did something bad happen?",
+     "ar": "هل حدث شيء سيئ؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "A long time ago, I had a job that I loved. Then I lost it. That's all.",
+     "ar": "منذ زمن بعيد كانت لي وظيفة أحبها ثم خسرتها. هذا كل شيء."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Nora, you never told me why.",
+     "ar": "نورا، لم تخبريني قط بالسبب."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "You never asked me, Ben. Nobody asked. Good night.",
+     "ar": "لم تسألني قط يا بن. لم يسأل أحد. تصبحون على خير."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She goes upstairs and closes her door.",
+     "ar": "تصعد وتغلق بابها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I feel bad. I only wanted to finish the puzzle.",
+     "ar": "أشعر بالذنب. أردت فقط أن أكمل اللغز."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "A puzzle is a game, but this is her life.",
+     "ar": "اللغز لعبة، أما هذه فحياتها."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Should we stop?",
+     "ar": "هل نتوقف؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I don't know. Let's wait for her.",
+     "ar": "لا أدري. لننتظرها."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "At midnight, Lina hears a voice from Mrs. Reed's room.",
+     "ar": "في منتصف الليل تسمع لينا صوتًا من غرفة السيدة ريد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "\"Good evening, Wexley Bay. This is Nora, and you are not alone.\"",
+     "ar": "«مساء الخير يا وكسلي باي. معكم نورا، ولستم وحدكم»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Who is she talking to?",
+     "ar": "مع من تتحدث؟"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What happens when Lina asks about the red lamp?",
+     "choices": [
+      "A plate breaks.",
+      "A light goes on.",
+      "The phone rings."
+     ],
+     "answer": "A plate breaks.",
+     "why": "سقط الطبق من يد السيدة ريد وانكسر."
+    },
+    {
+     "q": "Why does Ben think they should be careful?",
+     "choices": [
+      "This is Mrs. Reed's real life.",
+      "The lighthouse is dangerous.",
+      "Ellen made a mistake in the last tape."
+     ],
+     "answer": "This is Mrs. Reed's real life.",
+     "why": "قال إن اللغز لعبة أما هذه فحياتها."
+    },
+    {
+     "q": "What does Lina hear at midnight?",
+     "choices": [
+      "Mrs. Reed speaking to listeners",
+      "Ben knocking at the door",
+      "the bell of the old school on the hill"
+     ],
+     "answer": "Mrs. Reed speaking to listeners",
+     "why": "كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو."
+    }
+   ],
+   "words": [
+    {
+     "en": "dishes",
+     "ar": "أطباق"
+    },
+    {
+     "en": "plate",
+     "ar": "طبق"
+    },
+    {
+     "en": "lost",
+     "ar": "خسر"
+    },
+    {
+     "en": "midnight",
+     "ar": "منتصف الليل"
+    },
+    {
+     "en": "voice",
+     "ar": "صوت"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

@@ -1,0 +1,167 @@
+!The Map Without Names|الخريطة بلا أسماء|تتلقى المؤرخة إيلينا خريطة جبلية لا يظهر عليها اسم واحد. وكلما تقدمت في طريقها فهمت لماذا تعمد راسمها أن يصمت.
+@b07-1|A Tube in the Post|أسطوانة في البريد
+=Narrator:n, Elena:usf, Professor:ukm
+Narrator: The cardboard tube arrived without a letter, a sender or an explanation. | وصلت أسطوانة الورق المقوى بلا رسالة ولا مرسل ولا تفسير.
+Narrator: Elena Vidal, who had spent twenty years reading other people's maps, spread the sheet across her desk and frowned. | نشرت إيلينا فيدال، التي أمضت عشرين سنة تقرأ خرائط الآخرين، الورقة على مكتبها وقطبت حاجبيها.
+Elena: Every ridge is here, every stream, every footpath. It's the finest hand I've ever seen. | كل حافة جبل هنا وكل جدول وكل ممر. إنها أدق يد رأيتها في حياتي.
+Professor: Then what's bothering you? | ما الذي يزعجك إذن؟
+Elena: There isn't a single name on it. No villages, no rivers, not even an arrow for north. | لا يوجد عليها اسم واحد. لا قرى ولا أنهار، ولا حتى سهم للشمال.
+Professor: Perhaps it was never finished. | ربما لم تكتمل قط.
+Elena: Someone who draws individual trees doesn't forget the names. He left them out. | من يرسم الأشجار واحدة واحدة لا ينسى الأسماء. لقد حذفها عمدًا.
+Narrator: She held the paper against the window, and the light showed her a watermark: a mill, and the year 1936. | رفعت الورقة أمام النافذة فأظهر لها الضوء علامة مائية: طاحونة وعام 1936.
+Professor: That mill supplied paper to the whole of the northern border region. It was destroyed in the war. | كانت تلك الطاحونة تورد الورق إلى المنطقة الحدودية الشمالية كلها. دُمرت في الحرب.
+Elena: So we know roughly where it was drawn, and roughly when. | إذن نعرف تقريبًا أين رُسمت ومتى.
+Professor: And who sent it? | ومن أرسلها؟
+Elena: The stamp is from Valdoro. I had to look it up. It's a town of six hundred people at the end of a mountain road. | الطابع من فالدورو. اضطررت إلى البحث عنها. بلدة فيها ستمئة شخص في آخر طريق جبلي.
+Professor: You have a book to finish by June. | لديك كتاب يجب أن تنهيه قبل يونيو.
+Elena: I've been finishing that book for four years. It can manage without me for a week. | أنا أنهي ذلك الكتاب منذ أربع سنوات. يمكنه أن يتدبر أمره من دوني أسبوعًا.
+Narrator: She had already noticed the detail that would keep her awake on the train. | كانت قد لاحظت التفصيل الذي سيبقيها مستيقظة في القطار.
+Narrator: In the emptiest corner of the map, high above the last path, somebody had drawn a tiny house. In its window, with a single touch of red ink, there was a light. | في أكثر زوايا الخريطة خلوًا، فوق آخر ممر، رسم أحدهم بيتًا صغيرًا، وفي نافذته بلمسة واحدة من الحبر الأحمر ضوء.
+?Why does Elena believe the names were left out on purpose?|The drawing is extremely careful.|The paper was torn at the edges.|The professor told her about it.|من يرسم الأشجار واحدة واحدة لا ينسى الأسماء.
+?What does the watermark reveal?|where and when the paper was made|who drew the map|how long the war in the region lasted|أظهر الطاحونة وعام 1936.
+?What detail fascinates her most?|a small house with a red light|a bridge over a frozen stream|a missing arrow for north|بيت صغير في نافذته لمسة حبر أحمر.
++ridge|حافة جبلية
++stream|جدول
++destroyed|دُمّر
++roughly|تقريبًا
++tiny|صغير جدًا
+@b07-2|The Town That Said Nothing|البلدة التي لم تقل شيئًا
+=Narrator:n, Elena:usf, Innkeeper:ukf, Marco:ym
+Narrator: Valdoro received her politely, which is to say that it told her nothing. | استقبلتها فالدورو بأدب، أي أنها لم تخبرها بشيء.
+Innkeeper: A map? We don't need maps here. We know where everything is. | خريطة؟ لا نحتاج إلى خرائط هنا. نحن نعرف مكان كل شيء.
+Elena: I was hoping that you might recognize the valley. | كنت آمل أن تتعرفي على الوادي.
+Narrator: The innkeeper glanced at it for perhaps a second too long. | نظرت صاحبة النزل إليها أطول مما ينبغي بثانية ربما.
+Innkeeper: It could be anywhere. Breakfast is at seven. | قد يكون أي مكان. الإفطار في السابعة.
+Narrator: At the bakery, at the church, at the small museum with its three rooms, the answer was the same shrug. | في المخبز والكنيسة والمتحف الصغير ذي الغرف الثلاث كان الجواب هو هزة الكتف نفسها.
+Narrator: Elena had expected ignorance. What she met was agreement. | كانت إيلينا تتوقع الجهل، فوجدت اتفاقًا.
+Elena: They all know, and they've all decided not to say. | كلهم يعرفون، وكلهم قرروا ألا يقولوا.
+Narrator: That evening, a boy of about sixteen sat down opposite her without being invited. | ذلك المساء جلس أمامها فتى في السادسة عشرة تقريبًا دون دعوة.
+Marco: You're holding it upside down. | أنتِ تمسكينها مقلوبة.
+Elena: I beg your pardon? | عفوًا؟
+Marco: South is at the top. My grandfather drew it that way so that strangers would walk in the wrong direction. | الجنوب في الأعلى. رسمها جدي هكذا كي يمشي الغرباء في الاتجاه الخطأ.
+Elena: Your grandfather drew this? Is he still alive? | جدك رسم هذه؟ هل ما زال حيًا؟
+Marco: He died in the winter. I found the map behind the stove, and your book was on his shelf. It was full of his notes. | توفي في الشتاء. وجدت الخريطة خلف الموقد، وكان كتابك على رفه مليئًا بملاحظاته.
+Elena: You're the one who posted it. | أنت من أرسلها بالبريد.
+Marco: My mother would kill me. Nobody is supposed to talk about the house. | ستقتلني أمي. لا يُفترض أن يتحدث أحد عن البيت.
+Elena: Is it still standing? | هل ما زال قائمًا؟
+Marco: I've never dared to look. I thought that if a historian came, it wouldn't be my fault. | لم أجرؤ قط على النظر. فكرت أنه إن جاءت مؤرخة فلن يكون الذنب ذنبي.
+Narrator: Elena turned the map around, and the whole country rearranged itself before her eyes. | أدارت إيلينا الخريطة فأعادت البلاد كلها ترتيب نفسها أمام عينيها.
+?What does Elena realize about the townspeople?|They are hiding something together.|They have never seen a map.|They are afraid of the boy.|توقعت الجهل فوجدت اتفاقًا على الصمت.
+?Why had the map been drawn with south at the top?|to mislead outsiders|to save space on the paper|to follow an old tradition|كي يمشي الغرباء في الاتجاه الخطأ.
+?Why did Marco contact a historian?|He was afraid to act alone.|He wanted to sell the drawing.|His grandfather had asked him to.|قال إنه لم يجرؤ وإن مجيء مؤرخة يعفيه من الذنب.
++glanced|نظر سريعًا
++shrug|هزة كتف
++upside down|مقلوب
++stove|موقد
++dared|جرؤ
+@b07-3|The Path That Wasn't There|الممر الذي لم يكن
+=Narrator:n, Elena:usf, Marco:ym
+Narrator: They left before dawn, telling the innkeeper that they were going to photograph birds. | غادرا قبل الفجر وقالا لصاحبة النزل إنهما ذاهبان لتصوير الطيور.
+Marco: She didn't believe you. Nobody photographs birds in those shoes. | لم تصدقك. لا أحد يصور الطيور بهذا الحذاء.
+Narrator: For two hours the map behaved. Each bend and each stream appeared exactly where the old man had placed it. | ظلت الخريطة وفية ساعتين. ظهر كل منعطف وكل جدول حيث وضعه العجوز بالضبط.
+Narrator: Then they came to a wall of rock, and the path on the paper went straight through it. | ثم وصلا إلى جدار صخري، وكان الممر على الورقة يمر من خلاله مباشرة.
+Elena: That can't be a mistake. He's been right about every tree. | لا يمكن أن يكون هذا خطأ. لقد أصاب في كل شجرة.
+Marco: Maybe there was a landslide. | ربما حدث انهيار أرضي.
+Elena: In that case, there would be loose stones. Look how clean it is. | في تلك الحالة كانت ستوجد حجارة متناثرة. انظر كم هو نظيف.
+Narrator: She put her palm on the rock. It was cold everywhere, except in one place, where a thread of warmer air touched her fingers. | وضعت كفها على الصخر. كان باردًا في كل مكان إلا في موضع واحد، حيث لامس أصابعها خيط من هواء أدفأ.
+Elena: It's breathing, Marco. Help me with these branches. | إنه يتنفس يا ماركو. ساعدني في هذه الأغصان.
+Narrator: Behind a curtain of ivy there was an opening, no wider than a door. | خلف ستار من اللبلاب كانت فتحة لا يزيد عرضها على باب.
+Marco: I've walked past this a hundred times with the goats. | مررت من هنا مئة مرة مع الماعز.
+Elena: That's what it was for: to be walked past. | لهذا صُنعت: ليمر الناس بجانبها.
+Narrator: The passage was forty steps long. Somebody had cut a groove along the left wall at the height of a hand. | كان الممر بطول أربعين خطوة. وقد حفر أحدهم أخدودًا في الجدار الأيسر على ارتفاع اليد.
+Marco: What's the line for? | ما فائدة هذا الخط؟
+Elena: For people walking in the dark without a lamp. You follow it with your fingers. | لمن يمشون في الظلام بلا مصباح. تتبعه بأصابعك.
+Narrator: She did so, and halfway along, her fingertips found something that wasn't rock. | فعلت ذلك، وفي منتصف الطريق وجدت أطراف أصابعها شيئًا ليس صخرًا.
+Narrator: It was a child's button, pressed into the clay, and beside it was another, and another: dozens of them, all different. | كان زر ثوب طفل مغروسًا في الطين، وبجانبه آخر، ثم آخر: عشرات الأزرار وكلها مختلفة.
+Marco: Who would put buttons in a wall? | من يضع أزرارًا في جدار؟
+Elena: People who had nothing else to leave behind. | أناس لم يكن لديهم شيء آخر يتركونه خلفهم.
+?What seems wrong with the map at first?|The path leads into solid rock.|The streams are in the wrong place.|The distances are too short.|كان الممر على الورقة يمر عبر جدار صخري.
+?How does Elena find the opening?|She feels warm air.|She hears running water.|She follows the goats.|لامس أصابعها خيط من هواء أدفأ.
+?What was the groove in the wall for?|guiding people in darkness|carrying water into the valley|marking the height of children|يتبعه الناس بأصابعهم في الظلام بلا مصباح.
++dawn|فجر
++landslide|انهيار أرضي
++palm|كف
++passage|ممر
++clay|طين
+@b07-4|The House With the Red Light|بيت الضوء الأحمر
+=Narrator:n, Elena:usf, Marco:ym
+Narrator: On the far side lay a high, hidden meadow, and in the middle of it stood the house. | في الجانب الآخر كان مرج مرتفع مخفي، وفي وسطه يقف البيت.
+Narrator: The roof had half fallen in, but a red glass lamp was still hanging in the window. | كان السقف قد انهار نصفه، لكن مصباحًا من زجاج أحمر ما زال معلقًا في النافذة.
+Marco: From the other side of the border, you'd see that for miles. | من الجانب الآخر للحدود يُرى ذلك من أميال.
+Elena: And from Valdoro, you wouldn't see it at all. | ومن فالدورو لا يُرى إطلاقًا.
+Narrator: Inside they found eleven narrow beds, a stove and a shelf of tin cups, each one hung on its own nail. | في الداخل وجدا أحد عشر سريرًا ضيقًا وموقدًا ورفًا من الأكواب المعدنية، كل منها معلق على مسمار.
+Narrator: Beneath the shelf was a school notebook. It contained no names, only numbers, dates and a few words after each. | تحت الرف كان دفتر مدرسي. لم تكن فيه أسماء، بل أرقام وتواريخ وبضع كلمات بعد كل منها.
+Elena: "Fourteen. Two adults, a baby. Shoes needed." "Fifteen. An old man. He sang." | «أربعة عشر. بالغان ورضيع. يحتاجون إلى أحذية». «خمسة عشر. رجل عجوز. غنّى».
+Marco: They were hiding people. | كانوا يخفون الناس.
+Elena: They were bringing them across the border, out of the war. Look at the last number. | كانوا يعبرون بهم الحدود هربًا من الحرب. انظر إلى الرقم الأخير.
+Marco: Three hundred and twelve. My grandfather did this? | ثلاثمئة واثنا عشر. جدي فعل هذا؟
+Elena: Not alone. See how the handwriting changes? I count at least nine different hands. | ليس وحده. أترى كيف يتغير الخط؟ أعد تسعة خطوط مختلفة على الأقل.
+Narrator: She sat down on the nearest bed. She understood the map now, and she wished that she had understood it sooner. | جلست على أقرب سرير. فهمت الخريطة الآن، وتمنت لو فهمتها أبكر.
+Elena: He left out the names so that nobody could be betrayed by a piece of paper. | حذف الأسماء كي لا تفضح أحدًا قطعة ورق.
+Marco: Then why does the whole town act as if it's ashamed? These people were heroes! | لماذا يتصرف أهل البلدة كلهم إذن كأنهم يخجلون؟ هؤلاء كانوا أبطالًا!
+Narrator: Elena turned to the final page. The last entry was longer than the others, and it was written in a hand that shook. | قلبت إيلينا إلى الصفحة الأخيرة. كان آخر تدوين أطول من غيره، وبخط يرتجف.
+Elena: "March the third. The lamp was not lit. They came to the wrong side of the mountain. Seven. God forgive us, we were asleep." | «الثالث من مارس. لم يُشعل المصباح. جاؤوا إلى الجانب الخطأ من الجبل. سبعة. سامحنا الله، كنا نائمين».
+Narrator: The wind moved through the broken roof, and the red lamp turned slowly on its hook. | تحركت الريح عبر السقف المكسور، ودار المصباح الأحمر ببطء على خطافه.
+?What was the house used for?|helping people escape a war|storing goods from the border|teaching the village children|كانوا يخفون الناس ويعبرون بهم الحدود.
+?Why were there no names on the map?|to protect everyone involved|to make it cheaper to print|to confuse later historians|كي لا تفضح أحدًا قطعة ورق.
+?What happened on the third of March?|Seven people were lost.|The house caught fire.|The war came to an end.|لم يُشعل المصباح فضل سبعة أشخاص الطريق.
++meadow|مرج
++border|حدود
++handwriting|خط اليد
++betrayed|خان
++heroes|أبطال
+@b07-5|Seven|سبعة
+=Narrator:n, Elena:usf, Innkeeper:ukf, Marco:ym
+Narrator: The innkeeper was waiting for them on the steps, although it was nearly midnight. | كانت صاحبة النزل تنتظرهما على الدرج رغم اقتراب منتصف الليل.
+Innkeeper: Did you see many birds? | هل رأيتما طيورًا كثيرة؟
+Marco: Mamma, we know. We read the notebook. | أمي، نحن نعرف. قرأنا الدفتر.
+Narrator: She sat down where she was, as if someone had cut a string. | جلست حيث كانت كأن أحدًا قطع خيطًا.
+Innkeeper: It was my mother's turn. She was seventeen, and she'd been up for three nights with a sick child from the other side. | كان الدور على أمي. كانت في السابعة عشرة، وقد سهرت ثلاث ليال مع طفل مريض من الجانب الآخر.
+Innkeeper: She closed her eyes for an hour. In the morning, they found them in the snow, four hundred meters from the pass. | أغمضت عينيها ساعة. وفي الصباح وجدوهم في الثلج على بعد أربعمئة متر من المعبر.
+Elena: And the town agreed to keep silent, for her sake. | واتفقت البلدة على الصمت من أجلها.
+Innkeeper: They could have blamed her. Instead, they said, "We were asleep." All of them. They wrote it that way. | كان بإمكانهم أن يلوموها. لكنهم قالوا: «كنا نائمين». كلهم. وكتبوها هكذا.
+Narrator: Elena thought of the shaking letters on the page. God forgive us. Not her: us. | فكرت إيلينا في الحروف المرتجفة على الصفحة. سامحنا الله. لا سامحها: سامحنا.
+Innkeeper: You can't tell about the three hundred without telling about the seven, so we told nothing. | لا يمكن أن تحكي عن الثلاثمئة دون أن تحكي عن السبعة، فلم نحكِ شيئًا.
+Elena: Your mother, is she... | أمك، هل هي...
+Innkeeper: Upstairs. She's ninety-six. She has lit a lamp in her window every night of my life, and she has never told me why. | في الأعلى. عمرها ستة وتسعون عامًا. أشعلت مصباحًا في نافذتها كل ليلة من حياتي، ولم تخبرني قط بالسبب.
+Marco: I thought that she was afraid of the dark. | ظننت أنها تخاف الظلام.
+Innkeeper: What are you going to do, Signora? You write books. | ماذا ستفعلين يا سيدتي؟ أنتِ تكتبين الكتب.
+Narrator: It was, Elena knew, the find of a lifetime. It would finish her book, and probably make her name. | كانت إيلينا تعلم أنه اكتشاف العمر. سينهي كتابها وربما يصنع اسمها.
+Elena: I'm not going to do anything until I've spoken to her. It isn't my map. | لن أفعل شيئًا حتى أتحدث معها. ليست هذه خريطتي.
+Innkeeper: And if she says no? | وإن قالت لا؟
+Elena: Then I photographed birds. | إذن فقد صورت الطيور.
+?Who had fallen asleep that night?|the innkeeper's mother|Marco's grandfather|one of the refugees|كان الدور على أمها وهي في السابعة عشرة.
+?How did the town protect the girl?|They shared the responsibility.|They sent her to another country.|They blamed the bad weather.|كتبوا «كنا نائمين» كلهم ولم يلوموها وحدها.
+?What does "Then I photographed birds" mean?|Elena will keep the secret.|Elena will change her profession.|Elena wants to return in spring.|إن رفضت الأم فستكتم إيلينا السر كأنها لم تجد شيئًا.
++turn|دور
++silent|صامت
++blamed|لام
++lifetime|عمر كامل
++probably|على الأرجح
+@b07-6|Names|أسماء
+=Narrator:n, Elena:usf, Agata:ukf, Marco:ym
+Narrator: Agata's room was small and hot, and the lamp in the window was red. | كانت غرفة أغاتا صغيرة ودافئة، والمصباح في النافذة أحمر.
+Agata: You've brought my cup. I can hear the handle. It always had a loose handle. | أحضرتِ كوبي. أسمع مقبضه. كان مقبضه مرتخيًا دائمًا.
+Narrator: Elena had taken only one thing from the house, without knowing whose it was. She put it into the old woman's hands. | لم تأخذ إيلينا من البيت إلا شيئًا واحدًا دون أن تعرف لمن هو. وضعته في يدي العجوز.
+Elena: Signora Agata, I've read what the others wrote about that night. | سيدة أغاتا، قرأت ما كتبه الآخرون عن تلك الليلة.
+Agata: They were kind. Kindness can be very heavy, you know. I've carried it for seventy-nine years. | كانوا لطفاء. واللطف قد يكون ثقيلًا جدًا. حملته تسعًا وسبعين سنة.
+Elena: What would you have preferred? | ماذا كنتِ تفضلين؟
+Agata: For someone to say their names. Nobody ever would. They thought that it would hurt me. | أن يقول أحد أسماءهم. لم يقبل أحد ذلك قط. ظنوا أنه سيؤلمني.
+Marco: You know their names, Nonna? | هل تعرفين أسماءهم يا جدتي؟
+Agata: I found out every one. It took me eleven years and a great many letters. | عرفتها كلها. استغرق ذلك إحدى عشرة سنة ورسائل كثيرة جدًا.
+Narrator: And in the dark, without a pause, she recited them: seven names, seven ages, and the village each had come from. | وفي الظلام دون توقف راحت تتلوها: سبعة أسماء وسبعة أعمار والقرية التي جاء منها كل واحد.
+Agata: Write your book. But begin with the seven. The three hundred can look after themselves; most of them have grandchildren. | اكتبي كتابك. لكن ابدئي بالسبعة. الثلاثمئة يستطيعون تدبر أمرهم، فلمعظمهم أحفاد.
+Narrator: The following autumn, two buses climbed the mountain road, full of strangers who weren't quite strangers. | في الخريف التالي صعدت حافلتان الطريق الجبلي مليئتين بغرباء ليسوا غرباء تمامًا.
+Narrator: One of them, a tall man of eighty-five, went slowly along the passage with his hand on the wall until he found a small blue button. | أحدهم، رجل طويل في الخامسة والثمانين، مشى ببطء في الممر ويده على الجدار حتى وجد زرًا أزرق صغيرًا.
+Marco: Is that yours, sir? | هل هذا لك يا سيدي؟
+Narrator: The man couldn't answer, but he nodded, and he left it where it was. | لم يستطع الرجل أن يجيب، لكنه أومأ وتركه حيث كان.
+Narrator: On her desk at home, Elena keeps a copy of the map. She has added only one thing to it. | على مكتبها في البيت تحتفظ إيلينا بنسخة من الخريطة، لم تضف إليها سوى شيء واحد.
+Narrator: On the mountain's far side, four hundred meters below the pass, there are seven names, in red ink. | على الجانب البعيد من الجبل، على بعد أربعمئة متر تحت المعبر، سبعة أسماء بالحبر الأحمر.
+?What had been difficult for Agata?|Nobody would speak of the dead.|Everyone in town was angry with her.|She had forgotten what happened.|أرادت أن يقول أحد أسماءهم، ولم يقبل أحد ذلك.
+?What condition does she give Elena?|to start with the seven|to leave out her own name|to wait until after her death|قالت Begin with the seven.
+?Why does the old man touch the button?|He had left it there as a child.|He wants to take it to a museum.|He believes that it brings luck.|زر تركه طفل من الناجين، وقد عاد رجلًا في الخامسة والثمانين.
++handle|مقبض
++kindness|لطف
++recited|تلا
++grandchildren|أحفاد
++nodded|أومأ

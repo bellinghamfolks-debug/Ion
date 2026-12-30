@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "Close Your Eyes, Tom",
+  "titleAr": "أغمض عينيك يا توم",
+  "lines": [
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Turn the screen off, Tom. You won't need it.",
+    "ar": "أطفئ الشاشة يا توم. لن تحتاج إليها."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "Off? How can I send an email with no screen?",
+    "ar": "أطفئها؟ كيف أرسل بريدًا بلا شاشة؟"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "The same way I do it, two hundred times a week.",
+    "ar": "كما أفعل أنا مئتي مرة في الأسبوع."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "OK. It's off. This is going to be impossible.",
+    "ar": "حسنًا. أطفأتها. سيكون هذا مستحيلًا."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "First, press the Tab key once. What does it say?",
+    "ar": "أولًا، اضغط مفتاح Tab مرة. ماذا يقول؟"
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "\"New message, button.\" Oh! It tells me where I am!",
+    "ar": "«رسالة جديدة، زر». آه! إنه يخبرني أين أنا!"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Next, press Enter. Now try to write to me.",
+    "ar": "بعد ذلك اضغط Enter. الآن حاول أن تكتب إليّ."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "It's talking so fast. Is it always this fast?",
+    "ar": "إنه يتكلم بسرعة كبيرة. هل هو سريع هكذا دائمًا؟"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "That's slow. Mine is three times faster.",
+    "ar": "هذا بطيء. جهازي أسرع بثلاث مرات."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "You understand that? It sounds like an angry bee!",
+    "ar": "أتفهمين ذلك؟ يبدو كنحلة غاضبة!"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "You'll get used to it. What did you write?",
+    "ar": "ستعتاد عليه. ماذا كتبت؟"
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "\"Dear Yara, I was wrong.\" And... send!",
+    "ar": "«عزيزتي يارا، كنت مخطئًا». و... إرسال!"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "I've got it. Well done! That took you four minutes.",
+    "ar": "وصلتني. أحسنت! استغرق ذلك أربع دقائق."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "uk-male",
+    "text": "Four minutes? I've been here for an hour!",
+    "ar": "أربع دقائق؟ أنا هنا منذ ساعة!"
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Same time tomorrow. We'll do a table.",
+    "ar": "الوقت نفسه غدًا. سنجرب جدولًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Tom think at the beginning?",
+    "choices": [
+     "It can't be done.",
+     "It will be fun.",
+     "It is too slow."
+    ],
+    "answer": "It can't be done.",
+    "why": "قال This is going to be impossible."
+   },
+   {
+    "q": "What does the computer tell him?",
+    "choices": [
+     "where he is on the page",
+     "what time it is",
+     "who is calling him on the phone"
+    ],
+    "answer": "where he is on the page",
+    "why": "قال It tells me where I am."
+   },
+   {
+    "q": "What does Tom's email say?",
+    "choices": [
+     "He was wrong.",
+     "He is leaving.",
+     "He needs help."
+    ],
+    "answer": "He was wrong.",
+    "why": "كتب I was wrong لأنه ظن الأمر مستحيلًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "screen",
+    "ar": "شاشة"
+   },
+   {
+    "en": "impossible",
+    "ar": "مستحيل"
+   },
+   {
+    "en": "press",
+    "ar": "اضغط"
+   },
+   {
+    "en": "get used to",
+    "ar": "يعتاد على"
+   },
+   {
+    "en": "well done",
+    "ar": "أحسنت"
+   }
+  ]
+ },
+ "log": []
+}

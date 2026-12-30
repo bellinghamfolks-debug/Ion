@@ -1,0 +1,136 @@
+!The Blue Door|الباب الأزرق|تسكن مايا بجانب بيت هادئ لا يخرج منه أحد. وذات صباح تجد بابه الأزرق مفتوحًا.
+@b01-1|The Quiet House|البيت الهادئ
+=Narrator:n, Maya:yf, Mother:usf
+Narrator: Maya is ten. She lives at number eight, Garden Street. | عمر مايا عشر سنوات. تسكن في رقم ثمانية، شارع غاردن.
+Narrator: Next to her house is number ten. It has a blue door. | بجانب بيتها رقم عشرة. له باب أزرق.
+Narrator: The blue door is always closed. | الباب الأزرق مغلق دائمًا.
+Maya: Mom, who lives at number ten? | أمي، من يسكن في رقم عشرة؟
+Mother: A man. His name is Mr. Bell. | رجل. اسمه السيد بيل.
+Maya: Do you know him? | هل تعرفينه؟
+Mother: No. He doesn't talk to people. | لا. إنه لا يكلم الناس.
+Maya: Is he a bad man? | هل هو رجل سيئ؟
+Mother: No, Maya. I think he's sad. | لا يا مايا. أظن أنه حزين.
+Narrator: At night, there is one small light in his window. | في الليل ضوء صغير واحد في نافذته.
+Narrator: Maya looks at the light. She says good night to it. | تنظر مايا إلى الضوء وتقول له تصبح على خير.
+Narrator: But on Saturday morning, the blue door is open. | لكن صباح السبت الباب الأزرق مفتوح.
+?What color is the door?|blue|green|white|الباب أزرق.
+?What does Maya's mother think about Mr. Bell?|He is sad.|He is angry.|He is rich.|قالت I think he's sad.
+?What is different on Saturday?|The door is open.|The light is on.|The house is empty.|كان الباب مغلقًا دائمًا وهو الآن مفتوح.
++next to|بجانب
++always|دائمًا
++sad|حزين
++window|نافذة
++open|مفتوح
+@b01-2|Maya Goes In|مايا تدخل
+=Narrator:n, Maya:yf, Mr. Bell:ukm
+Maya: Hello? Mr. Bell? Your door is open! | مرحبًا؟ سيد بيل؟ بابك مفتوح!
+Narrator: Nobody answers. It is cold and dark inside. | لا يجيب أحد. المكان في الداخل بارد ومظلم.
+Narrator: Maya hears a sound. Tick, tock. Tick, tock. | تسمع مايا صوتًا. تك، توك. تك، توك.
+Narrator: There are clocks on every wall! Big clocks and little clocks. | على كل جدار ساعات! ساعات كبيرة وساعات صغيرة.
+Mr. Bell: Who is there? Please help me! | من هناك؟ ساعدوني من فضلكم!
+Maya: Where are you? | أين أنت؟
+Mr. Bell: I'm in the kitchen, on the floor. | أنا في المطبخ على الأرض.
+Narrator: An old man is sitting by the table. His face is white. | رجل عجوز يجلس قرب الطاولة. وجهه شاحب.
+Mr. Bell: It's my leg. I can't stand up. | إنها ساقي. لا أستطيع الوقوف.
+Maya: Don't move. My mother is a nurse! | لا تتحرك. أمي ممرضة!
+Mr. Bell: You're the girl from number eight. | أنتِ البنت من رقم ثمانية.
+Maya: Yes, I'm Maya. I'm coming back in one minute! | نعم، أنا مايا. سأعود بعد دقيقة واحدة!
+?What is on the walls?|clocks|pictures|lights|على كل جدار ساعات كبيرة وصغيرة.
+?Where is Mr. Bell?|on the kitchen floor|in the garden|next to the front door|قال I'm in the kitchen, on the floor.
+?Why does Maya go for her mother?|Her mother is a nurse.|Her mother is hungry.|Her mother has a car.|أمها ممرضة وتستطيع مساعدة السيد بيل.
++dark|مظلم
++clocks|ساعات
++kitchen|مطبخ
++floor|أرض
++nurse|ممرضة
+@b01-3|Soup and Clocks|شوربة وساعات
+=Narrator:n, Maya:yf, Mr. Bell:ukm
+Narrator: Mr. Bell's leg is not broken, but he must rest for two weeks. | ساق السيد بيل ليست مكسورة، لكن عليه أن يرتاح أسبوعين.
+Narrator: Every day after school, Maya brings him soup. | كل يوم بعد المدرسة تحضر له مايا الشوربة.
+Mr. Bell: Tomato! My favorite. Thank you, Maya. | طماطم! شوربتي المفضلة. شكرًا يا مايا.
+Maya: Why do you have so many clocks? | لماذا لديك ساعات كثيرة؟
+Mr. Bell: I make them. It's my job. | أنا أصنعها. هذا عملي.
+Maya: They all say different times! | كلها تشير إلى أوقات مختلفة!
+Mr. Bell: Yes. This one is Tokyo. That one is Cairo. | نعم. هذه طوكيو. وتلك القاهرة.
+Maya: And the little red one? It says five past three. | والحمراء الصغيرة؟ إنها تشير إلى الثالثة وخمس دقائق.
+Mr. Bell: That one doesn't work. | تلك لا تعمل.
+Maya: Can you fix it? | هل تستطيع إصلاحها؟
+Narrator: Mr. Bell looks at the red clock for a long time. | ينظر السيد بيل إلى الساعة الحمراء وقتًا طويلًا.
+Mr. Bell: Yes, I can. But I don't want to. | نعم، أستطيع. لكني لا أريد.
+?What does Maya bring?|soup|bread|a clock|تحضر له الشوربة كل يوم بعد المدرسة.
+?What is Mr. Bell's job?|He makes clocks.|He cooks food.|He is a doctor.|قال I make them. It's my job.
+?What is special about the red clock?|He doesn't want to fix it.|It shows the time in Tokyo.|It is very big.|يستطيع إصلاحها لكنه لا يريد.
++rest|يرتاح
++after school|بعد المدرسة
++job|عمل
++different|مختلف
++fix|يصلح
+@b01-4|The Red Clock|الساعة الحمراء
+=Narrator:n, Maya:yf, Mr. Bell:ukm
+Narrator: It is raining on Wednesday. Maya sits next to Mr. Bell. | تمطر يوم الأربعاء. تجلس مايا بجانب السيد بيل.
+Maya: Can I ask you a question? | هل لي أن أسألك سؤالًا؟
+Mr. Bell: You want to know about the red clock. | تريدين أن تعرفي عن الساعة الحمراء.
+Maya: Yes. Is it OK? | نعم. هل هذا ممكن؟
+Mr. Bell: It was a present for my daughter, Rose. | كانت هدية لابنتي روز.
+Maya: You have a daughter? Where is she? | لديك ابنة؟ أين هي؟
+Mr. Bell: Far away, in Scotland. We had a fight. | بعيدًا في اسكتلندا. تشاجرنا.
+Mr. Bell: She closed the blue door at five past three. | أغلقت الباب الأزرق في الثالثة وخمس دقائق.
+Maya: And you stopped the clock. | وأنت أوقفت الساعة.
+Mr. Bell: Yes. That was nine years ago. | نعم. كان ذلك قبل تسع سنوات.
+Maya: Nine years! Why don't you call her? | تسع سنوات! لماذا لا تتصل بها؟
+Mr. Bell: I'm afraid. Maybe she doesn't want to hear me. | أنا خائف. ربما لا تريد أن تسمعني.
+Maya: Maybe she's afraid too. | ربما هي خائفة أيضًا.
+?Who is Rose?|Mr. Bell's daughter|Mr. Bell's sister|Maya's friend|قال إنها ابنته.
+?When did the clock stop?|nine years ago|on Wednesday|two weeks ago|قبل تسع سنوات حين رحلت روز.
+?Why doesn't Mr. Bell call Rose?|He is afraid.|He is too busy.|He has no phone.|قال I'm afraid.
++present|هدية
++daughter|ابنة
++far away|بعيدًا
++fight|شجار
++afraid|خائف
+@b01-5|A Letter to Rose|رسالة إلى روز
+=Narrator:n, Maya:yf, Mr. Bell:ukm
+Maya: You don't like the phone. You can write a letter! | أنت لا تحب الهاتف. يمكنك أن تكتب رسالة!
+Mr. Bell: What can I say to her? | ماذا أقول لها؟
+Maya: Say "I'm sorry." My teacher says that's a good start. | قل «أنا آسف». تقول معلمتي إنها بداية جيدة.
+Narrator: He writes slowly. "Dear Rose, I'm sorry. I miss you." | يكتب ببطء. «عزيزتي روز، أنا آسف. أشتاق إليك».
+Maya: Good! Now tell her about your leg. | جيد! الآن أخبرها عن ساقك.
+Mr. Bell: And about a girl with tomato soup. | وعن بنت معها شوربة طماطم.
+Narrator: They walk to the post office together. Mr. Bell walks with a stick. | يمشيان معًا إلى مكتب البريد. يمشي السيد بيل بعصا.
+Narrator: One week goes by. There is no letter. | يمر أسبوع. لا توجد رسالة.
+Narrator: Two weeks go by. There is still no letter. | يمر أسبوعان. ما زالت لا توجد رسالة.
+Mr. Bell: You see, Maya? She doesn't want to talk to me. | أرأيتِ يا مايا؟ إنها لا تريد أن تكلمني.
+Maya: Scotland is far. Please wait one more day. | اسكتلندا بعيدة. انتظر يومًا آخر من فضلك.
+Narrator: That night, there is no light in his window. | في تلك الليلة لا ضوء في نافذته.
+?What does Mr. Bell write first?|I'm sorry.|I'm angry.|I'm hungry.|بدأ رسالته بالاعتذار كما اقترحت مايا.
+?How long do they wait?|two weeks|two days|two months|مر أسبوعان دون رسالة.
+?How does Mr. Bell feel at the end?|very sad|very happy|very hungry|لا يوجد ضوء في نافذته تلك الليلة.
++letter|رسالة
++I miss you|أشتاق إليك
++post office|مكتب البريد
++together|معًا
++still|ما زال
+@b01-6|Five Past Three|الثالثة وخمس دقائق
+=Narrator:n, Maya:yf, Mr. Bell:ukm, Rose:ukf
+Narrator: On Sunday, Maya is playing in the garden. A yellow car stops. | يوم الأحد تلعب مايا في الحديقة. تتوقف سيارة صفراء.
+Rose: Excuse me. Are you the girl with the soup? | عفوًا. هل أنتِ البنت صاحبة الشوربة؟
+Maya: Yes! Are you Rose? | نعم! هل أنتِ روز؟
+Rose: I am. And this is my son, Sam. He's four. | أنا هي. وهذا ابني سام. عمره أربع سنوات.
+Narrator: Maya runs to the blue door. She knocks and knocks. | تركض مايا إلى الباب الأزرق. تطرق وتطرق.
+Mr. Bell: What is it, Maya? No soup today, thank you. | ماذا هناك يا مايا؟ لا أريد شوربة اليوم، شكرًا.
+Rose: Hello, Dad. | مرحبًا يا أبي.
+Narrator: Mr. Bell can't speak. He opens his arms. | لا يستطيع السيد بيل الكلام. يفتح ذراعيه.
+Rose: Your letter was beautiful. I wanted to answer it here. | كانت رسالتك جميلة. أردت أن أجيب عنها هنا.
+Narrator: They drink tea. Sam looks at all the clocks. | يشربون الشاي. ينظر سام إلى الساعات كلها.
+Maya: Mr. Bell, look at the time! | سيد بيل، انظر إلى الوقت!
+Narrator: It is five past three. Mr. Bell takes down the red clock. | إنها الثالثة وخمس دقائق. ينزل السيد بيل الساعة الحمراء.
+Narrator: He turns a small key. Tick, tock. Tick, tock, tick. | يدير مفتاحًا صغيرًا. تك، توك. تك، توك، تك.
+Narrator: Now, on sunny days, the blue door is always open. | والآن في الأيام المشمسة يبقى الباب الأزرق مفتوحًا دائمًا.
+?Who is Sam?|Rose's son|Maya's brother|Rose's husband|قالت روز This is my son, Sam.
+?Why didn't Rose write a letter?|She wanted to come.|She was still angry.|She was ill.|قالت إنها أرادت أن تجيب هنا بنفسها.
+?What does Mr. Bell do at the end?|He starts the red clock.|He closes the blue door.|He sells his clocks.|أدار المفتاح فعادت الساعة الحمراء تعمل.
++knocks|تطرق
++beautiful|جميل
++arms|ذراعان
++key|مفتاح
++sunny days|أيام مشمسة

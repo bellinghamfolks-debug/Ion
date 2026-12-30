@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Asking for Help and Meaning",
+  "titleAr": "السؤال وطلب التوضيح",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "Could you say that again, please?",
+    "ar": "هل تعيد ما قلته من فضلك؟",
+    "level": "A1",
+    "ex": "Could you say that again, please? The line is bad.",
+    "exAr": "هل تعيد ما قلته من فضلك؟ الخط سيئ.",
+    "noteAr": "أنسب من كلمة What وحدها."
+   },
+   {
+    "en": "Could you speak more slowly?",
+    "ar": "هل تتكلم ببطء أكثر؟",
+    "level": "A1",
+    "ex": "I'm still learning. Could you speak more slowly?",
+    "exAr": "ما زلت أتعلم. هل تتكلم ببطء أكثر؟",
+    "noteAr": "اطلبها بلا خجل؛ الناس يستجيبون عادة."
+   },
+   {
+    "en": "What does that mean?",
+    "ar": "ماذا يعني ذلك؟",
+    "level": "A1",
+    "ex": "You said \"deposit\". What does that mean?",
+    "exAr": "قلت deposit. ماذا يعني ذلك؟",
+    "noteAr": "لا نقول What means that."
+   },
+   {
+    "en": "How do you say this in English?",
+    "ar": "كيف تقول هذا بالإنجليزية؟",
+    "level": "A1",
+    "ex": "How do you say this in English? It's for soup.",
+    "exAr": "كيف تقول هذا بالإنجليزية؟ إنه للشوربة.",
+    "noteAr": "لا نقول How to say كسؤال كامل."
+   },
+   {
+    "en": "How do you spell that?",
+    "ar": "كيف تتهجى ذلك؟",
+    "level": "A1",
+    "ex": "Your surname is Wright? How do you spell that?",
+    "exAr": "اسم عائلتك رايت؟ كيف تتهجاه؟",
+    "noteAr": "مهمة للأسماء والعناوين."
+   },
+   {
+    "en": "Do you mean",
+    "ar": "هل تقصد",
+    "level": "A2",
+    "ex": "Do you mean this Sunday or next Sunday?",
+    "exAr": "هل تقصد هذا الأحد أم الأحد القادم؟",
+    "noteAr": "أفضل وسيلة للتأكد قبل الخطأ."
+   },
+   {
+    "en": "Can you help me with this?",
+    "ar": "هل تساعدني في هذا؟",
+    "level": "A1",
+    "ex": "The door won't open. Can you help me with this?",
+    "exAr": "الباب لا يفتح. هل تساعدني؟",
+    "noteAr": "بعد help الشخص ثم with ثم الشيء."
+   },
+   {
+    "en": "I'm looking for",
+    "ar": "أبحث عن",
+    "level": "A1",
+    "ex": "Hello, I'm looking for platform six.",
+    "exAr": "مرحبًا، أبحث عن الرصيف رقم ستة.",
+    "noteAr": "ابدأ بها مع موظف أو مارّ."
+   },
+   {
+    "en": "Could you tell me where",
+    "ar": "هل تخبرني أين",
+    "level": "A2",
+    "ex": "Could you tell me where the elevator is?",
+    "exAr": "هل تخبرني أين المصعد؟",
+    "noteAr": "انتبه للترتيب: where the elevator is، لا where is the elevator."
+   },
+   {
+    "en": "Is there someone who can help me?",
+    "ar": "هل يوجد من يساعدني؟",
+    "level": "A2",
+    "ex": "Is there someone who can help me to the gate?",
+    "exAr": "هل يوجد من يرافقني إلى البوابة؟",
+    "noteAr": "مفيدة في المطارات والمحطات."
+   },
+   {
+    "en": "Would you read this to me?",
+    "ar": "هل تقرأ لي هذا؟",
+    "level": "A2",
+    "ex": "I can't see the menu. Would you read this to me?",
+    "exAr": "لا أستطيع رؤية القائمة. هل تقرؤها لي؟",
+    "noteAr": "طلب واضح، ولا يحتاج إلى اعتذار."
+   },
+   {
+    "en": "What do you call",
+    "ar": "ماذا يُسمى",
+    "level": "A2",
+    "ex": "What do you call the man who fixes pipes?",
+    "exAr": "ماذا يُسمى الرجل الذي يصلح الأنابيب؟",
+    "noteAr": "حين تنسى كلمة، صفها واسأل."
+   },
+   {
+    "en": "Let me check I understood.",
+    "ar": "دعني أتأكد أنني فهمت.",
+    "level": "B1",
+    "ex": "Let me check I understood. We meet at the back door?",
+    "exAr": "دعني أتأكد أنني فهمت. نلتقي عند الباب الخلفي؟",
+    "noteAr": "ثم أعد المعلومة بكلماتك."
+   },
+   {
+    "en": "I'm afraid I don't follow.",
+    "ar": "عذرًا، لم أفهم المقصود.",
+    "level": "B1",
+    "ex": "I'm afraid I don't follow. Which form do you need?",
+    "exAr": "عذرًا، لم أفهم المقصود. أي نموذج تحتاج؟",
+    "noteAr": "أكثر تهذيبًا من I don't understand."
+   },
+   {
+    "en": "Could you give me an example?",
+    "ar": "هل تعطيني مثالًا؟",
+    "level": "A2",
+    "ex": "Could you give me an example of a good answer?",
+    "exAr": "هل تعطيني مثالًا على إجابة جيدة؟",
+    "noteAr": "سؤال ذكي في الدروس والمقابلات."
+   },
+   {
+    "en": "Is it OK if I",
+    "ar": "هل يناسبك أن",
+    "level": "A2",
+    "ex": "Is it OK if I record the lesson?",
+    "exAr": "هل يناسبك أن أسجل الدرس؟",
+    "noteAr": "لطلب الإذن بلا رسمية."
+   },
+   {
+    "en": "Do you happen to know",
+    "ar": "هل تعرف بالمصادفة",
+    "level": "B1",
+    "ex": "Do you happen to know when the shop closes?",
+    "exAr": "هل تعرف متى يغلق المتجر؟",
+    "noteAr": "تعطي السامع مجالًا ليقول لا."
+   },
+   {
+    "en": "What's the difference between",
+    "ar": "ما الفرق بين",
+    "level": "A2",
+    "ex": "What's the difference between \"say\" and \"tell\"?",
+    "exAr": "ما الفرق بين say وtell؟",
+    "noteAr": "اسألها للمعلم كلما تشابهت كلمتان."
+   },
+   {
+    "en": "Can you walk me through it?",
+    "ar": "هل تشرحه لي خطوة خطوة؟",
+    "level": "B2",
+    "ex": "The app is new to me. Can you walk me through it?",
+    "exAr": "التطبيق جديد عليّ. هل تشرحه لي خطوة خطوة؟",
+    "noteAr": "walk هنا مجاز، لا مشي فيه."
+   },
+   {
+    "en": "Never mind, I found it.",
+    "ar": "لا عليك، وجدته.",
+    "level": "A2",
+    "ex": "Where's my key? Never mind, I found it.",
+    "exAr": "أين مفتاحي؟ لا عليك، وجدته.",
+    "noteAr": "Never mind وحدها قد تبدو ضجرًا، فأضف السبب."
+   }
+  ]
+ },
+ "log": []
+}

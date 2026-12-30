@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Five O'Clock Again",
+  "titleAr": "الخامسة مرة أخرى",
+  "lines": [
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "Lena! I'm glad you're still here. Have you got a minute?",
+    "ar": "لينا! يسعدني أنك ما زلت هنا. هل لديك دقيقة؟"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "It's five o'clock, Gary.",
+    "ar": "الساعة الخامسة يا غاري."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "I know! It's just a small report. Twenty pages.",
+    "ar": "أعرف! إنه تقرير صغير فقط. عشرون صفحة."
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "I'm sorry, but I can't stay today.",
+    "ar": "آسفة، لكن لا أستطيع البقاء اليوم."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "But you're so much faster than me!",
+    "ar": "لكنك أسرع مني بكثير!"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "That's kind. I stayed on Monday, on Tuesday and on Wednesday.",
+    "ar": "هذا لطف منك. بقيت يوم الاثنين والثلاثاء والأربعاء."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "And today is Thursday. We're almost finished!",
+    "ar": "واليوم الخميس. كدنا ننتهي!"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "No, Gary. My daughter has a concert, and I promised her.",
+    "ar": "لا يا غاري. لدى ابنتي حفل موسيقي وقد وعدتها."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "What does she play?",
+    "ar": "ماذا تعزف؟"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "The trumpet. Very badly and very loudly.",
+    "ar": "البوق. بعزف سيئ جدًا وصوت عالٍ جدًا."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "What am I going to do?",
+    "ar": "ماذا سأفعل؟"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "Bring me the report at ten tomorrow, and I'll show you a quicker way.",
+    "ar": "أحضر لي التقرير غدًا في العاشرة وسأريك طريقة أسرع."
+   },
+   {
+    "speaker": "Gary",
+    "voice": "us-male",
+    "text": "You'll do it at ten?",
+    "ar": "ستنجزينه في العاشرة؟"
+   },
+   {
+    "speaker": "Lena",
+    "voice": "uk-female",
+    "text": "You'll do it. I'll sit next to you and drink tea.",
+    "ar": "أنت من سينجزه. سأجلس بجانبك وأشرب الشاي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Gary want?",
+    "choices": [
+     "help with a report",
+     "a cup of tea",
+     "a ticket to the concert"
+    ],
+    "answer": "help with a report",
+    "why": "لديه تقرير من عشرين صفحة."
+   },
+   {
+    "q": "Why can't Lena stay?",
+    "choices": [
+     "She promised her daughter.",
+     "She is feeling ill.",
+     "She has another meeting at six."
+    ],
+    "answer": "She promised her daughter.",
+    "why": "لدى ابنتها حفل موسيقي وقد وعدتها."
+   },
+   {
+    "q": "What does Lena offer?",
+    "choices": [
+     "to teach him tomorrow",
+     "to do it tonight",
+     "to ask the manager"
+    ],
+    "answer": "to teach him tomorrow",
+    "why": "ستريه في العاشرة غدًا طريقة أسرع."
+   }
+  ],
+  "words": [
+   {
+    "en": "report",
+    "ar": "تقرير"
+   },
+   {
+    "en": "faster than",
+    "ar": "أسرع من"
+   },
+   {
+    "en": "concert",
+    "ar": "حفل موسيقي"
+   },
+   {
+    "en": "promised",
+    "ar": "وعد"
+   },
+   {
+    "en": "quicker way",
+    "ar": "طريقة أسرع"
+   }
+  ]
+ },
+ "log": []
+}

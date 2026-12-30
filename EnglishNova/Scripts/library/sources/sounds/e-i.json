@@ -1,0 +1,108 @@
+{
+ "doc": {
+  "title": "Short E and Short I: Pen vs. Pin",
+  "titleAr": "الفرق بين صوتي الفتح والكسر القصيرين: pen و pin",
+  "howAr": [
+   "ضع طرف سبابتك أفقياً بين أسنانك الأمامية: لنطق صوت الكسر القصير في كلمة pin، تكون المسافة بين فكيك ضيقة جداً ويكاد إصبعك ينحصر بين أسنانك.",
+   "لنطق صوت الفتح القصير في كلمة pen، أنزل فكك السفلي قليلاً لتهبط ذقنك وتتسع المسافة بين أسنانك بما يسمح بحركة حرة لإصبعك.",
+   "انتبه لحركة اللسان: يرتفع وسط اللسان نحو سقف الحلق مع الكسر القصير في pin، بينما يهبط اللسان مسترخياً نحو وسط الفم مع الفتح القصير في pen.",
+   "تحسس تفاحة آدم بحنجرتك بطرفي إصبعيك: يهتز الحبلان الصوتيان بوضوح مع الصوتين، ولا يخرج تيار هواء مندفع من شفتيك.",
+   "احذر إطالة النطق: كلاهما صوت قصير وخاطف، فلا تمط الكسر ليصير ياءً، ولا تمط الفتح ليصير ألفاً."
+  ],
+  "testAr": "ضع سبابتك أفقياً ملامسة لأسفل ذقنك وانطق الكلمتين بالتعاقب: 'pin... pen'. عند نطق pin تكاد ذقنك لا تتحرك، وحين تنطق pen يجب أن تشعر بذقنك تدفع إصبعك لأسفل مع هبوط الفك.",
+  "pairs": [
+   {
+    "a": "pen",
+    "b": "pin",
+    "aAr": "قلم حبر",
+    "bAr": "دبوس"
+   },
+   {
+    "a": "ten",
+    "b": "tin",
+    "aAr": "عشرة",
+    "bAr": "صفيح أو قصدير"
+   },
+   {
+    "a": "set",
+    "b": "sit",
+    "aAr": "يضع أو يرتب",
+    "bAr": "يجلس"
+   },
+   {
+    "a": "bed",
+    "b": "bid",
+    "aAr": "سرير",
+    "bAr": "يقدم عرض سعر"
+   },
+   {
+    "a": "desk",
+    "b": "disk",
+    "aAr": "مكتب دراسي",
+    "bAr": "قرص حاسوب"
+   },
+   {
+    "a": "fell",
+    "b": "fill",
+    "aAr": "سقط",
+    "bAr": "يملأ"
+   },
+   {
+    "a": "mess",
+    "b": "miss",
+    "aAr": "فوضى",
+    "bAr": "يفوّت أو يفتقد"
+   },
+   {
+    "a": "left",
+    "b": "lift",
+    "aAr": "غادر أو جهة اليسار",
+    "bAr": "يرفع أو مصعد"
+   },
+   {
+    "a": "bet",
+    "b": "bit",
+    "aAr": "يراهن",
+    "bAr": "قطعة صغيرة"
+   },
+   {
+    "a": "hem",
+    "b": "him",
+    "aAr": "حاشية الثوب",
+    "bAr": "إياه (ضمير الغائب المذكر)"
+   }
+  ],
+  "words": [
+   "red",
+   "rid",
+   "send",
+   "simple",
+   "blend",
+   "spill",
+   "next",
+   "brick",
+   "spend",
+   "print"
+  ],
+  "sentences": [
+   "Did you drop that metal pin next to my red pen?",
+   "Tim set his wooden desk by the window and tested the new disk.",
+   "Jen left her heavy bag by the lift and stepped inside.",
+   "Please fill this deep tin bowl instead of making a wet mess.",
+   "Ten tin cups fell off the low shelf onto the brick floor.",
+   "Which bed did the nurse give the sick man?"
+  ],
+  "twister": "Ben bit a bitter berry, then Bill sent ten better pens."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Step 3 had the tongue position backwards, claiming the tongue rises towards the palate for short /e/ rather than short /ɪ/.",
+    "Spelling error in Arabic gloss 'يملا' (should be 'يملأ').",
+    "Sentence 3 was weak in contrasting target sounds /e/ and /ɪ/."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "How Owls Hunt in the Dark",
+  "passage": "Most birds that hunt depend on daylight. Many owls, however, look for food at night, when their prey feels safest. They manage this with two tools: remarkable ears and almost silent wings.\nAn owl's ears are hidden under feathers on the sides of its head. In several species, one ear sits slightly higher than the other. Because of this, a sound from below reaches one ear a tiny moment before it reaches the other, or sounds a little louder in one of them. The owl's brain compares the two signals and works out where the mouse is, even when snow or leaves are covering it.\nGood hearing would be useless if the owl made a lot of noise itself. Most birds' wings make a clear sound as air rushes over them. The front edge of an owl's wing feathers is different: it has a comb-like border that breaks the air into smaller streams. The surface of the feathers is also soft. As a result, the owl can hear its prey during the whole flight, while the prey usually hears nothing.\nEngineers have studied these feathers with great interest. Some have tested similar edges on the blades of fans and wind turbines, hoping to make them quieter for the people who live nearby.",
+  "quiz": [
+   {
+    "q": "What is the main idea of the passage?",
+    "choices": [
+     "Owls hunt at night using sharp hearing and quiet flight.",
+     "Owls are more intelligent than most other birds that hunt.",
+     "Owls prefer cold places to warm ones.",
+     "Engineers have built machines that fly like owls."
+    ],
+    "answer": "Owls hunt at night using sharp hearing and quiet flight.",
+    "why": "الفقرة الأولى تحدد الأداتين، وبقية الفقرات تشرحهما."
+   },
+   {
+    "q": "Where are an owl's ears?",
+    "choices": [
+     "under feathers at the sides of the head",
+     "on top of the head",
+     "behind the wings",
+     "close to the beak"
+    ],
+    "answer": "under feathers at the sides of the head",
+    "why": "ورد في الفقرة الثانية أنها مختبئة تحت الريش على جانبي الرأس."
+   },
+   {
+    "q": "Why is it useful that one ear is higher than the other?",
+    "choices": [
+     "It helps the owl locate a sound.",
+     "It keeps the owl's head well balanced.",
+     "It protects the ears from snow.",
+     "It makes the owl fly faster."
+    ],
+    "answer": "It helps the owl locate a sound.",
+    "why": "يصل الصوت إلى الأذنين بفارق بسيط فيحدد الدماغ مكان الفريسة."
+   },
+   {
+    "q": "The word \"prey\" in the first paragraph means",
+    "choices": [
+     "animals that are hunted",
+     "young birds in a nest",
+     "night insects only",
+     "food left by people"
+    ],
+    "answer": "animals that are hunted",
+    "why": "الفريسة هي الحيوان الذي يُصطاد."
+   },
+   {
+    "q": "What does \"it\" refer to in \"even when snow or leaves are covering it\"?",
+    "choices": [
+     "the mouse",
+     "the owl",
+     "the ear",
+     "the brain"
+    ],
+    "answer": "the mouse",
+    "why": "الحديث عن مكان الفأر المغطى بالثلج أو الأوراق."
+   },
+   {
+    "q": "What does the special edge of the feathers do?",
+    "choices": [
+     "It divides the air into small streams.",
+     "It keeps the wing warm.",
+     "It makes the owl lighter.",
+     "It frightens the mouse out of the snow."
+    ],
+    "answer": "It divides the air into small streams.",
+    "why": "ذُكر أن الحافة الشبيهة بالمشط تقسم الهواء إلى تيارات أصغر."
+   },
+   {
+    "q": "According to the passage, what is another advantage of quiet wings?",
+    "choices": [
+     "The owl can keep listening while it flies.",
+     "The owl can fly for more hours.",
+     "The owl can hide from larger and stronger birds.",
+     "The owl uses less energy."
+    ],
+    "answer": "The owl can keep listening while it flies.",
+    "why": "تستطيع البومة سماع فريستها طوال الطيران لأنها لا تُحدث ضجيجًا."
+   },
+   {
+    "q": "What can we infer about a mouse under the snow?",
+    "choices": [
+     "It may still be in danger.",
+     "It cannot be heard.",
+     "It is easier to see.",
+     "It is always asleep."
+    ],
+    "answer": "It may still be in danger.",
+    "why": "تستطيع البومة تحديد مكانه بالسمع حتى تحت الثلج."
+   },
+   {
+    "q": "Why are engineers interested in owl feathers?",
+    "choices": [
+     "They want machines that make less noise.",
+     "They want to build stronger wings.",
+     "They hope to protect owls from wind turbines.",
+     "They need softer materials for clothes."
+    ],
+    "answer": "They want machines that make less noise.",
+    "why": "جرّبوا حواف مشابهة على شفرات المراوح والتوربينات لتقليل الضجيج."
+   },
+   {
+    "q": "Which statement is NOT supported by the passage?",
+    "choices": [
+     "All owls hunt only at night.",
+     "Some owls have uneven ears.",
+     "Most birds' wings can be heard.",
+     "Fan blades have been tested with similar edges."
+    ],
+    "answer": "All owls hunt only at night.",
+    "why": "يقول النص «كثير من البوم» لا كلها، فلا يصح التعميم."
+   }
+  ]
+ },
+ "log": []
+}

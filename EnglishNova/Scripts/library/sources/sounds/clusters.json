@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Consonant Clusters Without Extra Vowels",
+  "titleAr": "نطق تتابع السواكن دون إضافة صائت",
+  "howAr": [
+   "في الكلمات التي تبدأ بسواكن متتالية مثل (street)، ابدأ بصفير السين (s) دون أن تسبقه بهمزة مكسورة؛ اجعل الهواء يمر ولسانك مستعد سلفاً لمخرج التاء.",
+   "انقل طرف لسانك مباشرة من صفير السين ليلتصق باللثة خلف أسنانك العليا لنطق التاء (t)، ثم اسحبه برفق إلى الوراء لنطق الراء (r) في زفرة واحدة متصلة دون مباعدة بين الفكين.",
+   "في أواخر الكلمات مثل (asked)، مرر الهواء بصفير السين (s)، ثم الصق أقصى لسانك بسقف الحلق لحبس الهواء لنطق الكاف (k)، ثم ارفع طرف اللسان فوراً إلى منبت الأسنان العليا لإطلاق التاء (t) دون إقحام أي حركة بينها.",
+   "أبقِ عضلات الفم واللسان متماسكة دون ارتخاء؛ فارتخاء اللسان بين ساكنين هو ما يولد صوتاً شبيهاً بالكسرة أو السكون المقلقل لا إرادياً."
+  ],
+  "testAr": "ضع إصبعين برفق على تفاحة آدم في منتصف عنقك وانطق (sport)؛ يجب أن يظل حلقك ساكناً تماماً أثناء صفير السين وانحباس الهواء خلف شفتيك، وألا تشعر بالاهتزاز إلا مع خروج صوت العلة، دون أي رَفّة قبل السين أو بين الحرفين.",
+  "pairs": [
+   {
+    "a": "sport",
+    "b": "support",
+    "aAr": "رياضة",
+    "bAr": "دعم"
+   },
+   {
+    "a": "train",
+    "b": "terrain",
+    "aAr": "قطار",
+    "bAr": "تضاريس"
+   },
+   {
+    "a": "pride",
+    "b": "parade",
+    "aAr": "فخر",
+    "bAr": "استعراض"
+   },
+   {
+    "a": "blow",
+    "b": "below",
+    "aAr": "يعصف",
+    "bAr": "أسفل"
+   },
+   {
+    "a": "plight",
+    "b": "polite",
+    "aAr": "محنة",
+    "bAr": "مهذب"
+   },
+   {
+    "a": "claps",
+    "b": "collapse",
+    "aAr": "يصفق",
+    "bAr": "ينهار"
+   },
+   {
+    "a": "state",
+    "b": "estate",
+    "aAr": "ولاية",
+    "bAr": "عقار"
+   },
+   {
+    "a": "drive",
+    "b": "derive",
+    "aAr": "يقود",
+    "bAr": "يستمد"
+   },
+   {
+    "a": "steam",
+    "b": "esteem",
+    "aAr": "بخار",
+    "bAr": "تقدير"
+   },
+   {
+    "a": "please",
+    "b": "police",
+    "aAr": "من فضلك",
+    "bAr": "شرطة"
+   }
+  ],
+  "words": [
+   "street",
+   "asked",
+   "glimpse",
+   "texts",
+   "crisp",
+   "strength",
+   "split",
+   "risks",
+   "twelfth",
+   "clasped"
+  ],
+  "sentences": [
+   "Tariq asked for fresh milk at the corner store.",
+   "Strong winds split three thick branches across our street.",
+   "Salma clasped her notebook and walked to the bus stop.",
+   "Nobody risks driving across town without spare tires.",
+   "My uncle picked crisp apples straight from the garden.",
+   "Our crew tests six engines against strict safety standards."
+  ],
+  "twister": "Strict clerks print crisp scripts across six streets."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The pair 'fleece' / 'police' does not differ only in vowel insertion; it also contrasts /f/ with /p/.",
+    "The pair 'stall' / 'install' adds a full nasal consonant /n/, not an epenthetic vowel.",
+    "Anatomical description in Arabic referred to the alveolar ridge as 'سقف الحلق' (palate), which is inaccurate for tactile guidance."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The Arabic title mistakenly called the intrusive epenthetic vowel a long vowel (حرف مد) rather than a short vowel (صائت قصير).",
+    "The explanation for final clusters in 'asked' omitted the /s/ sound entirely, describing only the transition from /k/ to /t/."
+   ]
+  }
+ ]
+}

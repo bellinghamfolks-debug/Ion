@@ -1,0 +1,110 @@
+make|ex=My mother makes fresh bread every morning.|exAr=تصنع أمي خبزًا طازجًا كل صباح.
+misunderstand|ex=Please don't misunderstand me; I like your idea.|exAr=أرجوك لا تسئ فهمي، فأنا معجب بفكرتك.|chunk=don't misunderstand me|chunkAr=لا تسئ فهمي
+mislead|ex=False advertisements mislead people about prices.|exAr=تضلل الإعلانات الكاذبة الناس بشأن الأسعار.|chunk=mislead people|chunkAr=يضلل الناس
+downhill|ex=It's easier to ride downhill than uphill.|exAr=نزول المنحدر بالدراجة أسهل من صعوده.
+outdated|ex=Their factory still uses outdated equipment.|exAr=ما زال مصنعهم يستخدم معدات عفا عليها الزمن.
+veil|ex=Her bridal veil was simple and light.|exAr=كانت طرحة زفافها بسيطة وخفيفة.
+courtyard|ex=Children play in the inner courtyard after school.|exAr=يلعب الأطفال في الفناء الداخلي بعد المدرسة.
+indefinitely|ex=Tonight's match has been postponed indefinitely.|exAr=أُجّلت مباراة الليلة إلى أجل غير مسمى.
+intervene|ex=Our teacher had to intervene in the fight.|exAr=اضطر معلمنا إلى التدخل في الشجار.
+narrowly|ex=He narrowly escaped death on that road.|exAr=نجا من الموت بصعوبة على ذلك الطريق.
+vacancy|ex=We have a job vacancy for a science teacher.|exAr=لدينا وظيفة شاغرة لمعلم علوم.
+inaccurate|ex=His article was full of inaccurate information.|exAr=كان مقاله مليئًا بمعلومات غير دقيقة.
+compartment|ex=Look for the car papers in the glove compartment.|exAr=ابحث عن أوراق السيارة في الدرج الأمامي.
+deserted|ex=By midnight, it was a deserted street.|exAr=بحلول منتصف الليل كان الشارع خاليًا.
+dictatorship|ex=People there lived under a dictatorship for thirty years.|exAr=عاش الناس هناك ثلاثين عامًا تحت حكم دكتاتوري.
+dub|ex=Most cartoons here are dubbed into Arabic.|exAr=معظم الرسوم المتحركة هنا مدبلجة إلى العربية.
+quarantine|ex=All travelers spent ten days in quarantine.|exAr=أمضى المسافرون جميعًا عشرة أيام في الحجر الصحي.
+spokesperson|ex=A company spokesperson talked to reporters outside the building.|exAr=تحدث متحدث رسمي باسم الشركة إلى الصحفيين خارج المبنى.
+stitch|ex=Dr. Salma will remove your stitches tomorrow.|exAr=ستزيل الدكتورة سلمى غرزك غدًا.
+wig|ex=He had to wear a wig for his role.|exAr=اضطر إلى ارتداء شعر مستعار من أجل دوره.
+drastic|ex=We had to take drastic measures to save money.|exAr=اضطررنا إلى اتخاذ إجراءات جذرية لتوفير المال.
+stationary|ex=My bike hit a stationary car.|exAr=اصطدمت دراجتي بسيارة متوقفة.
+fertile|ex=Farmers love this valley for its fertile soil.|exAr=يحب المزارعون هذا الوادي لتربته الخصبة.
+fuse|ex=A blown fuse left us without lights.|exAr=تركنا فيوز محترق بلا أنوار.
+pointer|ex=My coach gave me a few pointers.|exAr=أعطاني مدربي بعض النصائح.
+shutdown|ex=Dozens of workers lost their income in the factory shutdown.|exAr=خسر عشرات العمال دخلهم بسبب إغلاق المصنع.
+casualty|ex=Both sides suffered heavy casualties in the battle.|exAr=تكبد الطرفان خسائر بشرية فادحة في المعركة.
+cavity|ex=My dentist found a cavity in my back tooth.|exAr=وجد طبيب أسناني تسوسًا في ضرسي.
+factual|ex=Your article contains several factual errors.|exAr=في مقالك عدة أخطاء في الحقائق.
+fraudulent|ex=My bank stopped a fraudulent transaction on my card.|exAr=أوقف مصرفي معاملة احتيالية على بطاقتي.
+hostility|ex=Neighbors met his plan with open hostility.|exAr=قابل الجيران خطته بعداء صريح.
+overthrow|ex=Army officers planned to overthrow the government.|exAr=خطط ضباط في الجيش للإطاحة بالحكومة.
+backstage|ex=Everyone waited backstage until their names were called.|exAr=انتظر الجميع خلف الكواليس حتى نوديت أسماؤهم.
+chant|ex=Thousands of fans chanted the player's name.|exAr=ردّد آلاف المشجعين اسم اللاعب.
+cockpit|ex=Only the pilots may sit in the cockpit.|exAr=لا يجلس في قمرة القيادة إلا الطيارون.
+flaw|ex=Engineers found a serious design flaw in the plane.|exAr=وجد المهندسون عيبًا خطيرًا في تصميم الطائرة.
+restless|ex=Children become restless after an hour of sitting.|exAr=يتململ الأطفال بعد ساعة من الجلوس.
+claw|ex=My cat scratched me with its sharp claws.|exAr=خدشتني قطتي بمخالبها الحادة.
+conditional|ex=I got a conditional offer from the university.|exAr=حصلت على قبول مشروط من الجامعة.
+sermon|ex=Our imam gave a sermon about patience.|exAr=ألقى إمامنا خطبة عن الصبر.
+glacier|ex=This river comes from a melting glacier.|exAr=ينبع هذا النهر من نهر جليدي ذائب.
+deportation|ex=He faces deportation to his home country.|exAr=يواجه الترحيل إلى بلده.
+disposable|ex=Our office stopped buying disposable cups.|exAr=توقف مكتبنا عن شراء الأكواب التي تُستعمل مرة واحدة.
+distressed|ex=She was deeply distressed when her child went missing.|exAr=انزعجت بشدة عندما ضاع طفلها.
+entrepreneurship|ex=I'm taking a course in entrepreneurship.|exAr=أدرس دورة في ريادة الأعمال.
+heartbreaking|ex=It was a heartbreaking story about a lost child.|exAr=كانت قصة تفطر القلب عن طفل ضائع.
+relocation|ex=My company paid my relocation expenses when I moved to Dubai.|exAr=دفعت شركتي نفقات انتقالي إلى دبي.
+satisfactory|ex=I'm still waiting for a satisfactory answer.|exAr=ما زلت أنتظر إجابة مُرضية.
+upsetting|ex=News of his illness was very upsetting.|exAr=كان خبر مرضه محزنًا جدًا.
+wellness|ex=Our hotel offers classes in health and wellness.|exAr=يقدم فندقنا دروسًا في الصحة والعافية.
+abruptly|ex=Our bus stopped abruptly, and everyone almost fell.|exAr=توقفت حافلتنا فجأة وكاد الجميع يسقطون.
+aspiring|ex=This website gives advice to every aspiring writer.|exAr=يقدم هذا الموقع نصائح لكل كاتب طموح.
+catastrophe|ex=No one expected a natural catastrophe of this size.|exAr=لم يتوقع أحد كارثة طبيعية بهذا الحجم.
+demographics|ex=Changing demographics mean the city needs new schools.|exAr=يعني تغيّر التركيبة السكانية أن المدينة تحتاج إلى مدارس جديدة.
+glitter|ex=After the art class, my hands were covered in glitter.|exAr=بعد درس الرسم كانت يداي مغطاتين باللمّاع.
+implication|ex=This decision has serious implications for small businesses.|exAr=لهذا القرار تبعات خطيرة على الشركات الصغيرة.
+intimidating|ex=I found him an intimidating man at first.|exAr=وجدته رجلًا مهيبًا في البداية.
+multimedia|ex=Students gave a multimedia presentation about their city.|exAr=قدم الطلاب عرضًا متعدد الوسائط عن مدينتهم.
+superficial|ex=Don't worry; it's only superficial damage.|exAr=لا تقلق، فهي أضرار سطحية فقط.
+tailored|ex=Your study plan is tailored to your level.|exAr=خطة دراستك مصممة لتناسب مستواك.
+bureaucracy|ex=Too much bureaucracy delayed the project.|exAr=أخّرت البيروقراطية الزائدة المشروع.
+compassionate|ex=She is a kind and compassionate nurse.|exAr=هي ممرضة عطوفة ورحيمة.
+giveaway|ex=A new store held a free giveaway on its opening day.|exAr=أقام متجر جديد توزيعًا مجانيًا للهدايا يوم افتتاحه.
+intricate|ex=You can feel the intricate pattern on this carpet.|exAr=يمكنك أن تلمس النقش الدقيق على هذه السجادة.
+onboard|ex=I used the onboard Wi-Fi to message my family.|exAr=استخدمت الإنترنت على متن الطائرة لأراسل عائلتي.
+knowledgeable|ex=Our guide was very knowledgeable about the old city.|exAr=كان مرشدنا واسع المعرفة بالمدينة القديمة.
+collaborate|ex=Two artists collaborated on this book.|exAr=تعاون فنانان على هذا الكتاب.
+descend|ex=Slowly, we descended the stairs in the dark.|exAr=نزلنا الدرج ببطء في الظلام.
+prohibit|ex=A new law prohibits smoking in taxis.|exAr=يحظر قانون جديد التدخين في سيارات الأجرة.
+unbearable|ex=Without a fan, the heat was unbearable.|exAr=من دون مروحة كان الحر لا يُطاق.
+sniff|ex=My cat sniffed the food and left it.|exAr=شمّت قطتي الطعام وتركته.
+giggle|ex=Two girls started to giggle in the back row.|exAr=بدأت فتاتان تضحكان بخفة في الصف الخلفي.
+frown|ex=She frowned at the noisy boys.|exAr=عبست في وجه الأولاد المشاغبين.
+growl|ex=Our dog growled at the stranger.|exAr=زمجر كلبنا في وجه الغريب.
+shiver|ex=We came out of the water shivering with cold.|exAr=خرجنا من الماء نرتجف من البرد.
+narrative|ex=Her book is a personal narrative about losing her sight.|exAr=كتابها سرد شخصي عن فقدانها البصر.
+warrant|ex=Police had an arrest warrant for the director.|exAr=كانت لدى الشرطة مذكرة اعتقال بحق المدير.
+custody|ex=After the divorce, she got custody of the children.|exAr=بعد الطلاق حصلت على حضانة الأطفال.
+perception|ex=His success changed the public perception of blindness.|exAr=غيّر نجاحه نظرة الناس إلى فقدان البصر.
+indigenous|ex=Many indigenous people still speak their own language.|exAr=ما زال كثير من السكان الأصليين يتحدثون لغتهم الخاصة.
+pursuit|ex=Everyone has a right to the pursuit of happiness.|exAr=لكل إنسان الحق في السعي إلى السعادة.
+momentum|ex=Our campaign is slowly gaining momentum.|exAr=تكتسب حملتنا زخمًا ببطء.
+elaborate|ex=They had an elaborate plan to rob the bank.|exAr=كانت لديهم خطة محكمة لسرقة البنك.
+hype|ex=That movie did not live up to the hype.|exAr=لم يستحق ذلك الفيلم كل هذه الضجة.
+cease|ex=Many small shops have ceased to exist.|exAr=زالت متاجر صغيرة كثيرة من الوجود.
+probe|ex=A space probe reached the planet after six years.|exAr=وصل مسبار فضائي إلى الكوكب بعد ست سنوات.
+robust|ex=A robust economy creates more jobs.|exAr=يوفر الاقتصاد المتين مزيدًا من الوظائف.
+surplus|ex=We ended the year with a budget surplus.|exAr=أنهينا العام بفائض في الميزانية.
+niche|ex=Braille watches are made for a niche market.|exAr=تُصنع ساعات برايل لسوق متخصصة.
+surge|ex=Nobody expected such a surge in prices.|exAr=لم يتوقع أحد مثل هذا الارتفاع المفاجئ في الأسعار.
+unprecedented|ex=This drought is an unprecedented challenge for farmers.|exAr=هذا الجفاف تحدٍ غير مسبوق للمزارعين.
+render|ex=One drop of water can render the device useless.|exAr=قد تجعل قطرة ماء واحدة الجهاز عديم الفائدة.
+abundant|ex=Thanks to abundant rainfall, the hills are green.|exAr=بفضل الأمطار الوفيرة، التلال خضراء.
+credentials|ex=They will check your credentials before hiring you.|exAr=سيتحققون من مؤهلاتك قبل توظيفك.
+counterpart|ex=Our minister met her foreign counterpart yesterday.|exAr=التقت وزيرتنا بنظيرها الأجنبي أمس.
+outreach|ex=Volunteers run a community outreach program in the villages.|exAr=يدير متطوعون برنامج تواصل مجتمعي في القرى.
+backlash|ex=Higher prices caused a public backlash.|exAr=أثار رفع الأسعار رد فعل شعبيًا غاضبًا.
+disregard|ex=He disregarded the warning sign and drove on.|exAr=تجاهل إشارة التحذير وواصل القيادة.
+incompetent|ex=One incompetent manager can ruin a good team.|exAr=قد يفسد مدير واحد غير كفء فريقًا جيدًا.
+standpoint|ex=From an economic standpoint, the plan is perfect.|exAr=الخطة مثالية من وجهة نظر اقتصادية.
+terminate|ex=Either side can terminate the contract early.|exAr=يمكن لأي من الطرفين إنهاء العقد مبكرًا.
+unanimously|ex=Board members voted unanimously for the new budget.|exAr=صوّت أعضاء المجلس بالإجماع على الميزانية الجديدة.
+comprise|ex=Our exam comprises three parts.|exAr=يتألف امتحاننا من ثلاثة أجزاء.
+unrest|ex=A water shortage led to civil unrest.|exAr=أدى نقص الماء إلى اضطرابات مدنية.
+fetus|ex=Her scan showed a healthy fetus.|exAr=أظهر فحصها جنينًا سليمًا.
+nominal|ex=You pay only a nominal fee at this clinic.|exAr=تدفع رسمًا رمزيًا فقط في هذه العيادة.
+influx|ex=Every summer brings an influx of tourists.|exAr=يجلب كل صيف تدفقًا من السياح.
+nominate|ex=Her students nominated her for the best teacher award.|exAr=رشحها طلابها لجائزة أفضل معلمة.
+coincide|ex=This year, the festival coincides with our school break.|exAr=يتزامن المهرجان هذا العام مع إجازتنا المدرسية.
+diminish|ex=Give it a week, and the pain will diminish.|exAr=أمهله أسبوعًا وسيتضاءل الألم.|chunk=the pain diminishes|chunkAr=يتضاءل الألم

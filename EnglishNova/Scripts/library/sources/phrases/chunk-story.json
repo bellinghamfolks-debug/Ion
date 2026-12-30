@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Telling a Story",
+  "titleAr": "سرد ما حدث",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "You won't believe what happened.",
+    "ar": "لن تصدق ما حدث.",
+    "level": "A2",
+    "ex": "You won't believe what happened at the bank today.",
+    "exAr": "لن تصدق ما حدث في البنك اليوم.",
+    "noteAr": "بداية تشد السامع فورًا."
+   },
+   {
+    "en": "It all started when",
+    "ar": "بدأ كل شيء عندما",
+    "level": "B1",
+    "ex": "It all started when I took the wrong suitcase.",
+    "exAr": "بدأ كل شيء عندما أخذت الحقيبة الخطأ.",
+    "noteAr": "بعدها ماضٍ بسيط."
+   },
+   {
+    "en": "At first,",
+    "ar": "في البداية،",
+    "level": "A2",
+    "ex": "At first, I thought it was a joke.",
+    "exAr": "في البداية ظننت أنها مزحة.",
+    "noteAr": "توحي بأن الأمر تغير لاحقًا؛ ليست مثل first بمعنى أولًا."
+   },
+   {
+    "en": "All of a sudden,",
+    "ar": "فجأة،",
+    "level": "B1",
+    "ex": "All of a sudden, the music stopped.",
+    "exAr": "فجأة توقفت الموسيقى.",
+    "noteAr": "بمعنى suddenly لكنها أحيى في الحكاية."
+   },
+   {
+    "en": "The next thing I knew,",
+    "ar": "وإذا بي فجأة",
+    "level": "B2",
+    "ex": "I sat down, and the next thing I knew, it was morning.",
+    "exAr": "جلست، وإذا بالصباح قد طلع.",
+    "noteAr": "لحدث سريع لم تنتبه له."
+   },
+   {
+    "en": "In the end,",
+    "ar": "في النهاية،",
+    "level": "A2",
+    "ex": "In the end, we took a taxi home.",
+    "exAr": "في النهاية أخذنا سيارة أجرة إلى البيت.",
+    "noteAr": "بعد محاولات؛ أما at the end فمكان أو زمن محدد."
+   },
+   {
+    "en": "To make a long story short,",
+    "ar": "باختصار،",
+    "level": "B2",
+    "ex": "To make a long story short, she married the dentist.",
+    "exAr": "باختصار، تزوجت طبيب الأسنان.",
+    "noteAr": "لتقفز إلى النهاية."
+   },
+   {
+    "en": "Guess what!",
+    "ar": "احزر ماذا!",
+    "level": "A2",
+    "ex": "Guess what! I passed the driving test.",
+    "exAr": "احزر ماذا! نجحت في اختبار القيادة.",
+    "noteAr": "يرد السامع: What?"
+   },
+   {
+    "en": "It turned out that",
+    "ar": "تبيّن أن",
+    "level": "B1",
+    "ex": "It turned out that we had the same teacher.",
+    "exAr": "تبيّن أن معلمنا كان واحدًا.",
+    "noteAr": "لحقيقة لم تكن متوقعة."
+   },
+   {
+    "en": "I was about to",
+    "ar": "كنت على وشك أن",
+    "level": "B1",
+    "ex": "I was about to leave when the phone rang.",
+    "exAr": "كنت على وشك المغادرة عندما رن الهاتف.",
+    "noteAr": "تليها when مع الحدث المفاجئ."
+   },
+   {
+    "en": "As I was saying,",
+    "ar": "كما كنت أقول،",
+    "level": "B1",
+    "ex": "As I was saying, the room had no windows.",
+    "exAr": "كما كنت أقول، لم تكن في الغرفة نوافذ.",
+    "noteAr": "للعودة بعد مقاطعة."
+   },
+   {
+    "en": "Can you imagine?",
+    "ar": "هل تتخيل؟",
+    "level": "A2",
+    "ex": "He drove eight hours for a sandwich. Can you imagine?",
+    "exAr": "قاد ثماني ساعات من أجل شطيرة. هل تتخيل؟",
+    "noteAr": "تطلب بها تفاعل السامع."
+   },
+   {
+    "en": "Luckily,",
+    "ar": "لحسن الحظ،",
+    "level": "A2",
+    "ex": "Luckily, someone found my wallet.",
+    "exAr": "لحسن الحظ وجد أحدهم محفظتي.",
+    "noteAr": "عكسها Unfortunately."
+   },
+   {
+    "en": "By the time we got there,",
+    "ar": "عندما وصلنا كان قد",
+    "level": "B1",
+    "ex": "By the time we got there, the food was gone.",
+    "exAr": "عندما وصلنا كان الطعام قد نفد.",
+    "noteAr": "كثيرًا ما يأتي بعدها الماضي التام."
+   },
+   {
+    "en": "I'll never forget the day",
+    "ar": "لن أنسى يوم",
+    "level": "B1",
+    "ex": "I'll never forget the day my son said his first word.",
+    "exAr": "لن أنسى يوم نطق ابني كلمته الأولى.",
+    "noteAr": "لبدء ذكرى شخصية."
+   },
+   {
+    "en": "And then what?",
+    "ar": "ثم ماذا؟",
+    "level": "A2",
+    "ex": "He opened the letter? And then what?",
+    "exAr": "فتح الرسالة؟ ثم ماذا؟",
+    "noteAr": "يقولها المستمع ليُظهر اهتمامه."
+   },
+   {
+    "en": "No wonder",
+    "ar": "لا عجب أن",
+    "level": "B1",
+    "ex": "You slept two hours? No wonder you're tired.",
+    "exAr": "نمت ساعتين؟ لا عجب أنك متعب.",
+    "noteAr": "بعدها جملة كاملة مباشرة."
+   },
+   {
+    "en": "Believe it or not,",
+    "ar": "صدّق أو لا تصدّق،",
+    "level": "B1",
+    "ex": "Believe it or not, he learned to cook at seventy.",
+    "exAr": "صدّق أو لا تصدّق، تعلم الطبخ في السبعين.",
+    "noteAr": "قبل معلومة غريبة لكنها صحيحة."
+   },
+   {
+    "en": "Looking back,",
+    "ar": "بالنظر إلى الماضي،",
+    "level": "B2",
+    "ex": "Looking back, I should have asked for help.",
+    "exAr": "بالنظر إلى الماضي، كان عليّ أن أطلب المساعدة.",
+    "noteAr": "لختام القصة بدرس."
+   },
+   {
+    "en": "The funny thing is,",
+    "ar": "الطريف في الأمر أن",
+    "level": "B1",
+    "ex": "The funny thing is, I don't even like football.",
+    "exAr": "الطريف في الأمر أنني لا أحب كرة القدم أصلًا.",
+    "noteAr": "funny هنا قد تعني غريبًا لا مضحكًا."
+   }
+  ]
+ },
+ "log": []
+}

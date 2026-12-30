@@ -82,7 +82,7 @@ struct ReadingComprehensionLabView: View {
                 .font(.subheadline)
 
                 InfoCard(title: passage.title, systemImage: "book.pages.fill") {
-                    Text(passage.text)
+                    SpokenEnglish(passage.text)
                         .font(.title3)
                         .lineSpacing(7)
                         .environment(\.layoutDirection, .leftToRight)
@@ -374,7 +374,7 @@ struct WritingStudioView: View {
                 if let evaluation {
                     evaluationView(evaluation)
                     DisclosureGroup(L("نموذج إجابة للمقارنة بعد المحاولة")) {
-                        Text(prompt.sampleAnswer)
+                        SpokenEnglish(prompt.sampleAnswer)
                             .environment(\.layoutDirection, .leftToRight)
                             .textSelection(.enabled)
                     }

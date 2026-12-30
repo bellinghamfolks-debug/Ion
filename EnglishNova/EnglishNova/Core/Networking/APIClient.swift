@@ -27,6 +27,26 @@ enum APIError: LocalizedError {
 
 struct EmptyBody: Encodable {}
 
+/// Automatic simulator tests must never spend the owner's money: unless the
+/// test run asks for it, every request that costs something is refused inside
+/// the app before it leaves. Debug builds only; release builds always return false.
+enum PaidRequestGuard {
+    static let paidPaths = ["ai/", "coach/", "fun/", "ielts/", "speech/", "library/", "placement/writing",
+                            "placement/report", "voice/speak", "live"]
+
+    static func isPaid(_ path: String) -> Bool {
+        path != "ai/quota" && paidPaths.contains { path.hasPrefix($0) }
+    }
+
+    static func blocks(_ path: String) -> Bool {
+        #if DEBUG
+        return ProcessInfo.processInfo.environment["ENGLISHNOVA_UITEST_FREE"] == "1" && isPaid(path)
+        #else
+        return false
+        #endif
+    }
+}
+
 final class APIClient {
     private let configuration: APIConfiguration
     private let session: URLSession
@@ -65,6 +85,7 @@ final class APIClient {
         bearerToken: String? = nil,
         query: [String: String] = [:]
     ) async throws -> Response {
+        if PaidRequestGuard.blocks(path) { throw APIError.server(status: 503, message: "blocked in free test run") }
         guard let baseURL = ServerEndpoint.currentURL ?? configuration.baseURL else { throw APIError.missingBaseURL }
         guard baseURL.scheme?.lowercased() == "https", baseURL.host != nil else { throw APIError.insecureBaseURL }
         var url = baseURL.appendingPathComponent(path)

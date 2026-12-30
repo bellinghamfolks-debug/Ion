@@ -88,7 +88,7 @@ struct IELTSObjectivePracticeView: View {
     private var sourceCard: some View {
         if section == .reading {
             InfoCard(title: L("النص الأكاديمي"), systemImage: "book.pages.fill") {
-                Text(module.sourceText)
+                SpokenEnglish(module.sourceText)
                     .font(.title3)
                     .lineSpacing(7)
                     .environment(\.layoutDirection, .leftToRight)

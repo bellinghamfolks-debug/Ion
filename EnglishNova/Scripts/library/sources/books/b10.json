@@ -1,0 +1,982 @@
+{
+ "doc": {
+  "title": "The Translator",
+  "titleAr": "المترجمة",
+  "blurbAr": "في مفاوضات توشك أن تنهار تكتشف المترجمة ليلى حداد أن الطرفين لا يختلفان، بل يسيء كل منهما فهم الآخر. لكن مهنتها تمنعها من الكلام.",
+  "chapters": [
+   {
+    "title": "The Glass Booth",
+    "titleAr": "الكابينة الزجاجية",
+    "lines": [
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "The first rule of my profession is that I do not exist.",
+      "ar": "القاعدة الأولى في مهنتي أنني غير موجودة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I sit in a glass booth at the back of the room, and when the minister says \"I\", I say \"I\", and nobody thinks for a moment that it's me.",
+      "ar": "أجلس في كابينة زجاجية في آخر القاعة، وحين يقول الوزير «أنا» أقول «أنا»، ولا يظن أحد لحظة أنني المقصودة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "In nineteen years, I have declared two wars, resigned four times and apologized for an oil spill.",
+      "ar": "في تسع عشرة سنة أعلنت حربين واستقلت أربع مرات واعتذرت عن تسرب نفطي."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "You've got that look again.",
+      "ar": "لديك تلك النظرة مرة أخرى."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Henrik shares my booth. We work in half-hour shifts, because after thirty minutes the brain begins to quietly invent things.",
+      "ar": "يشاركني هنريك الكابينة. نعمل بالتناوب نصف ساعة لكل منا، لأن الدماغ بعد ثلاثين دقيقة يبدأ باختلاق الأشياء في هدوء."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "That week we were in Geneva, in a hotel that smelled of lilies, for what the newspapers were calling the last chance.",
+      "ar": "كنا ذلك الأسبوع في جنيف، في فندق تفوح منه رائحة الزنابق، لما كانت الصحف تسميه الفرصة الأخيرة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Two countries shared one river, and for eleven years they had failed to agree on how to share it.",
+      "ar": "كان لبلدين نهر واحد، وقد أخفقا إحدى عشرة سنة في الاتفاق على كيفية تقاسمه."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "What are the odds, do you think?",
+      "ar": "ما الاحتمالات في رأيك؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I don't have opinions, Henrik. I'm furniture.",
+      "ar": "ليست لدي آراء يا هنريك. أنا قطعة أثاث."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "The two heads of delegation came in by separate doors. Mr. Sorel was tall, brisk and impatient; Dr. Amani was small and deliberate, and she waited until everyone else was seated.",
+      "ar": "دخل رئيسا الوفدين من بابين منفصلين. كان السيد سوريل طويلًا سريع الحركة قليل الصبر؛ وكانت الدكتورة أماني ضئيلة متأنية، وانتظرت حتى جلس الجميع."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "He took her pause for arrogance. I could see it in his neck. She took his haste for contempt.",
+      "ar": "حسب هو تمهلها غرورًا. رأيت ذلك في رقبته. وحسبت هي عجلته احتقارًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Nobody had said a word yet, and there was already nothing left to translate correctly.",
+      "ar": "لم يكن أحد قد قال كلمة بعد، ولم يعد هناك بالفعل ما يمكن أن يُترجم ترجمة صحيحة."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "Thirty seconds. Water?",
+      "ar": "ثلاثون ثانية. ماء؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I put on my headphones, opened the microphone and ceased to exist.",
+      "ar": "وضعت سماعتي وفتحت الميكروفون وانقطعت عن الوجود."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It lasted until eleven minutes past ten on the second morning, when Dr. Amani used a word that I had known since I was three years old.",
+      "ar": "دام ذلك حتى العاشرة وإحدى عشرة دقيقة من الصباح الثاني، حين استعملت الدكتورة أماني كلمة أعرفها منذ كنت في الثالثة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "And I opened my mouth, and I had no idea how to say it.",
+      "ar": "ففتحت فمي ولم تكن لدي أدنى فكرة كيف أقولها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Layla mean by \"I do not exist\"?",
+      "choices": [
+       "An interpreter must stay invisible.",
+       "She works under a false name.",
+       "She has never once been paid properly for it."
+      ],
+      "answer": "An interpreter must stay invisible.",
+      "why": "على المترجم ألا يُظهر نفسه، فهو صوت غيره."
+     },
+     {
+      "q": "Why do the interpreters change every half hour?",
+      "choices": [
+       "Concentration becomes unreliable.",
+       "The booth gets too hot.",
+       "The delegates ask for it."
+      ],
+      "answer": "Concentration becomes unreliable.",
+      "why": "بعد ثلاثين دقيقة يبدأ الدماغ باختلاق الأشياء."
+     },
+     {
+      "q": "What does Layla notice before the talks begin?",
+      "choices": [
+       "Each side misreads the other's manner.",
+       "The two leaders are old friends.",
+       "One of the delegations is still missing."
+      ],
+      "answer": "Each side misreads the other's manner.",
+      "why": "حسب التمهل غرورًا والعجلة احتقارًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "booth",
+      "ar": "كابينة"
+     },
+     {
+      "en": "resigned",
+      "ar": "استقال"
+     },
+     {
+      "en": "shifts",
+      "ar": "مناوبات"
+     },
+     {
+      "en": "delegation",
+      "ar": "وفد"
+     },
+     {
+      "en": "arrogance",
+      "ar": "غرور"
+     }
+    ]
+   },
+   {
+    "title": "A Word for Trust",
+    "titleAr": "كلمة تعني الأمانة",
+    "lines": [
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "The river is an amana. We cannot sell what is an amana.",
+      "ar": "النهر أمانة. لا يمكننا أن نبيع ما هو أمانة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "An amana is a thing left in your care by someone who trusts you. You may use it. You may not own it, and one day you'll be asked about it.",
+      "ar": "الأمانة شيء يتركه في رعايتك من يثق بك. لك أن تستعمله. وليس لك أن تملكه، وستُسأل عنه يومًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "English needs a sentence for it, and I had about a second and a half.",
+      "ar": "تحتاج الإنجليزية إلى جملة كاملة لها، وكان لدي نحو ثانية ونصف."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I said, \"The river is a trust. We cannot sell a trust.\"",
+      "ar": "قلت: «النهر أمانة موقوفة. لا يمكننا أن نبيع الموقوف»."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It was accurate. Any dictionary would have defended me. And I watched Mr. Sorel's lawyer lean over and write one word on his pad.",
+      "ar": "كان ذلك دقيقًا. كان أي قاموس سيدافع عني. ورأيت محامي السيد سوريل يميل ويكتب كلمة واحدة على دفتره."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "If it's held in a trust, then who are the trustees? We've been negotiating for eleven years with people who don't legally control the water?",
+      "ar": "إن كان وقفًا فمن الأوصياء؟ هل ظللنا نتفاوض إحدى عشرة سنة مع من لا يملكون السيطرة القانونية على الماء؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "He had heard a bank. She had said a promise.",
+      "ar": "سمع هو مصرفًا، وقالت هي وعدًا."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "I don't understand the question. Everyone is responsible for it. That is my point.",
+      "ar": "لا أفهم السؤال. الجميع مسؤولون عنه. هذا ما أقصده."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "Everyone. Which is to say, no one.",
+      "ar": "الجميع. أي لا أحد."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I translated that too, exactly as he said it, and I felt it land like a slap.",
+      "ar": "ترجمت ذلك أيضًا كما قاله بالضبط، وشعرت بوقعه كالصفعة."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "Layla, it's my turn. You've gone white.",
+      "ar": "ليلى، جاء دوري. لقد شحب وجهك."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "At the break, I stood in the corridor with a cup of coffee that I didn't want.",
+      "ar": "في الاستراحة وقفت في الممر ومعي فنجان قهوة لا أريده."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "It's a perfectly good translation. It's what I'd have said.",
+      "ar": "إنها ترجمة جيدة تمامًا. هذا ما كنت سأقوله."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "That's what frightens me. We'd both have been right, and they'd still have been talking about two different rivers.",
+      "ar": "هذا ما يخيفني. كنا سنكون كلانا على حق، وكانا سيظلان يتحدثان عن نهرين مختلفين."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "You can't fix it. You know that. The moment we start explaining, we're no longer interpreters; we're a third party.",
+      "ar": "لا يمكنك إصلاح ذلك. أنتِ تعرفين. لحظة نبدأ بالشرح لا نعود مترجمين، بل نصير طرفًا ثالثًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I did know that. I'd taught it to students for six years.",
+      "ar": "كنت أعرف ذلك. درّسته للطلاب ست سنوات."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the word \"amana\" imply?",
+      "choices": [
+       "a duty to protect something for others",
+       "a legal contract between two banks",
+       "a valuable gift that can never be returned"
+      ],
+      "answer": "a duty to protect something for others",
+      "why": "شيء تُرك في رعايتك تستعمله ولا تملكه وستُسأل عنه."
+     },
+     {
+      "q": "How did Mr. Sorel understand the translation?",
+      "choices": [
+       "as a question of legal ownership",
+       "as a traditional religious greeting",
+       "as an offer to sell the river"
+      ],
+      "answer": "as a question of legal ownership",
+      "why": "سأل عن الأوصياء ومن يسيطر قانونيًا على الماء."
+     },
+     {
+      "q": "What is Henrik's warning?",
+      "choices": [
+       "Explaining would break their neutrality.",
+       "The coffee is making her nervous.",
+       "Her translation was full of errors."
+      ],
+      "answer": "Explaining would break their neutrality.",
+      "why": "لحظة يبدآن بالشرح يصيران طرفًا ثالثًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "accurate",
+      "ar": "دقيق"
+     },
+     {
+      "en": "lawyer",
+      "ar": "محامٍ"
+     },
+     {
+      "en": "negotiating",
+      "ar": "يتفاوض"
+     },
+     {
+      "en": "responsible",
+      "ar": "مسؤول"
+     },
+     {
+      "en": "slap",
+      "ar": "صفعة"
+     }
+    ]
+   },
+   {
+    "title": "The Schedule",
+    "titleAr": "الجدول",
+    "lines": [
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Once you've noticed that two people are misunderstanding each other, you can't stop noticing. It's like a dripping tap.",
+      "ar": "ما إن تلاحظ أن شخصين يسيئان الفهم حتى لا تستطيع التوقف عن الملاحظة. كصنبور يقطر."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "We need a timetable. Dates, volumes, penalties. Without that, frankly, this is just poetry.",
+      "ar": "نحتاج إلى جدول زمني. تواريخ وكميات وغرامات. من دون ذلك فهذا، بصراحة، مجرد شعر."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "In his world, a deadline is a courtesy. It means: I respect you enough to be held to something.",
+      "ar": "في عالمه الموعد النهائي مجاملة. معناه: أحترمك بما يكفي لأُلزم نفسي أمامك."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "In hers, to begin with penalties is to announce that you expect to be cheated.",
+      "ar": "وفي عالمها، البدء بالغرامات إعلان بأنك تتوقع الغش."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "Before we discuss punishment, perhaps we could discuss the farmers.",
+      "ar": "قبل أن نناقش العقوبة، لعلنا نستطيع أن نناقش المزارعين."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "She's avoiding the question again.",
+      "ar": "إنها تتهرب من السؤال مرة أخرى."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "That was to his lawyer, with his hand over the microphone. He'd covered it badly. I heard it, and so, I think, did she.",
+      "ar": "كان ذلك لمحاميه ويده على الميكروفون. لم يغطه جيدًا. سمعته أنا، وأظن أنها سمعته أيضًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I'm not obliged to translate a whisper. I've never been so grateful for a technicality.",
+      "ar": "لست ملزمة بترجمة الهمس. لم أمتنّ قط لتفصيل شكلي إلى هذا الحد."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "By four o'clock, they were discussing whether to discuss. By five, Dr. Amani had closed her folder.",
+      "ar": "بحلول الرابعة كانا يناقشان هل يناقشان. وبحلول الخامسة كانت الدكتورة أماني قد أغلقت ملفها."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "I shall inform my government that there is no common ground.",
+      "ar": "سأبلغ حكومتي أنه لا أرضية مشتركة."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "On that, at least, we agree.",
+      "ar": "على هذا اتفقنا على الأقل."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "There were four hundred villages along that river. My grandmother was born in one of them. I had not mentioned this to anybody, because nobody asks the furniture where it comes from.",
+      "ar": "كانت على ذلك النهر أربعمئة قرية. وُلدت جدتي في إحداها. لم أذكر ذلك لأحد، لأن لا أحد يسأل الأثاث من أين جاء."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "Go to bed, Layla. We've got the closing session at ten, and then we can all go home.",
+      "ar": "اذهبي إلى النوم يا ليلى. لدينا الجلسة الختامية في العاشرة ثم نعود كلنا إلى بيوتنا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I went up to my room, and I did something that I hadn't done since I was a student.",
+      "ar": "صعدت إلى غرفتي وفعلت شيئًا لم أفعله منذ كنت طالبة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I took a sheet of paper, drew a line down the middle, and wrote down what each of them had said. And beside it, what each of them had heard.",
+      "ar": "أخذت ورقة ورسمت خطًا في وسطها وكتبت ما قاله كل منهما. وبجانبه ما سمعه كل منهما."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "When I'd finished, I read down the left-hand column, and the hair rose on the back of my neck.",
+      "ar": "حين انتهيت قرأت العمود الأيسر من أعلاه إلى أسفله، فاقشعر جلدي."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "They had agreed on everything on Tuesday, before lunch.",
+      "ar": "كانا قد اتفقا على كل شيء يوم الثلاثاء قبل الغداء."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How do the two leaders view deadlines and penalties?",
+      "choices": [
+       "One sees respect, and the other sees suspicion.",
+       "Both see them as a waste of time.",
+       "Neither of them has mentioned them."
+      ],
+      "answer": "One sees respect, and the other sees suspicion.",
+      "why": "الموعد عنده احترام، والبدء بالغرامات عندها اتهام بالغش."
+     },
+     {
+      "q": "Why does Layla have a personal interest in the talks?",
+      "choices": [
+       "Her family comes from the river.",
+       "Her salary depends on the result.",
+       "She once worked for Mr. Sorel."
+      ],
+      "answer": "Her family comes from the river.",
+      "why": "وُلدت جدتها في إحدى قرى النهر."
+     },
+     {
+      "q": "What does she discover from her notes?",
+      "choices": [
+       "The two sides already agree.",
+       "The translation had been recorded.",
+       "A page of the agreement is missing."
+      ],
+      "answer": "The two sides already agree.",
+      "why": "حين قرأت ما قيل فعلًا وجدت أنهما اتفقا منذ الثلاثاء."
+     }
+    ],
+    "words": [
+     {
+      "en": "timetable",
+      "ar": "جدول زمني"
+     },
+     {
+      "en": "penalties",
+      "ar": "غرامات"
+     },
+     {
+      "en": "courtesy",
+      "ar": "مجاملة"
+     },
+     {
+      "en": "whisper",
+      "ar": "همس"
+     },
+     {
+      "en": "common ground",
+      "ar": "أرضية مشتركة"
+     }
+    ]
+   },
+   {
+    "title": "Two Columns",
+    "titleAr": "عمودان",
+    "lines": [
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I knocked on Henrik's door at one in the morning, in a hotel robe, with the sheet of paper in my hand.",
+      "ar": "طرقت باب هنريك في الواحدة صباحًا بثوب الفندق والورقة في يدي."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "If this is about the coffee machine, I've already complained.",
+      "ar": "إن كان الأمر عن آلة القهوة فقد اشتكيت بالفعل."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Read it. Only the left side.",
+      "ar": "اقرأها. الجانب الأيسر فقط."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "He read standing up. Then he sat down on the end of the bed and read it again.",
+      "ar": "قرأها واقفًا. ثم جلس على طرف السرير وقرأها مرة أخرى."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "He wants guaranteed water in the dry months. She wants the farmers protected in the dry months.",
+      "ar": "هو يريد ماء مضمونًا في الأشهر الجافة. وهي تريد حماية المزارعين في الأشهر الجافة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It's the same water, Henrik. It's the same farmers.",
+      "ar": "إنه الماء نفسه يا هنريك. إنهم المزارعون أنفسهم."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "She offered him a joint council, and he thought that she was refusing to name an owner.",
+      "ar": "عرضت عليه مجلسًا مشتركًا فظن أنها ترفض تسمية المالك."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "And he offered to be fined if he broke his word, and she thought that he was calling her a thief.",
+      "ar": "وعرض هو أن يُغرّم إن أخلف وعده، فظنت أنه يصفها بالسارقة."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "It's beautiful. It's also none of our business.",
+      "ar": "هذا رائع. وهو أيضًا ليس من شأننا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Four hundred villages.",
+      "ar": "أربعمئة قرية."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "And if you're wrong? If you've read a kindness into it that isn't there? They'll say the interpreter took sides. No one will ever trust a booth again.",
+      "ar": "وإن كنتِ مخطئة؟ إن قرأتِ فيه لطفًا غير موجود؟ سيقولون إن المترجمة انحازت. لن يثق أحد بكابينة بعد ذلك أبدًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "He wasn't being a coward. The rule exists because clever people like me, with grandmothers and convictions, have done terrible harm by helping.",
+      "ar": "لم يكن جبانًا. وُضعت القاعدة لأن أذكياء مثلي، لهم جدات وقناعات، ألحقوا أذى فظيعًا وهم يساعدون."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "What would you do?",
+      "ar": "ماذا كنت ستفعل؟"
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "I'd go to bed, and I'd regret it for the rest of my life. I'm not recommending it. I'm only telling you what I'd do.",
+      "ar": "كنت سأنام، ثم أندم بقية حياتي. لست أنصح بذلك. أنا أقول لك فقط ما كنت سأفعله."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I walked the corridors until the windows turned gray. There is, as it happens, a clause in our code that almost nobody reads.",
+      "ar": "مشيت في الممرات حتى صارت النوافذ رمادية. ويوجد، بالمصادفة، بند في ميثاقنا لا يكاد يقرؤه أحد."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "\"Where the interpreter becomes aware that a term has been understood differently by the parties, he or she may so inform them both.\"",
+      "ar": "«إذا تنبه المترجم إلى أن الطرفين فهما مصطلحًا فهمًا مختلفًا جاز له أن يخبرهما بذلك معًا»."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Both. In the open, at the same time, and in the same words. No opinions, no advice, and not one syllable about my grandmother.",
+      "ar": "معًا. علنًا وفي الوقت نفسه وبالكلمات نفسها. بلا آراء ولا نصائح ولا مقطع واحد عن جدتي."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It was a very narrow door. I practiced walking through it until breakfast.",
+      "ar": "كان بابًا ضيقًا جدًا. تدربت على عبوره حتى الإفطار."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the left-hand column show?",
+      "choices": [
+       "that both sides want the same thing",
+       "that Mr. Sorel has been lying",
+       "that the river is running dry"
+      ],
+      "answer": "that both sides want the same thing",
+      "why": "كلاهما يريد حماية الماء نفسه للمزارعين أنفسهم."
+     },
+     {
+      "q": "Why does Layla take Henrik's objection seriously?",
+      "choices": [
+       "Well-meaning interference can do harm.",
+       "He is her superior at work.",
+       "He knows the river better than she does."
+      ],
+      "answer": "Well-meaning interference can do harm.",
+      "why": "وُضعت القاعدة لأن من أرادوا المساعدة ألحقوا أذى فظيعًا."
+     },
+     {
+      "q": "What does the clause permit her to do?",
+      "choices": [
+       "point out a misunderstood term to both sides",
+       "advise the weaker party in private",
+       "refuse to translate an insult"
+      ],
+      "answer": "point out a misunderstood term to both sides",
+      "why": "لها أن تخبر الطرفين معًا بأن مصطلحًا فُهم فهمًا مختلفًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "complained",
+      "ar": "اشتكى"
+     },
+     {
+      "en": "guaranteed",
+      "ar": "مضمون"
+     },
+     {
+      "en": "took sides",
+      "ar": "انحاز"
+     },
+     {
+      "en": "coward",
+      "ar": "جبان"
+     },
+     {
+      "en": "regret",
+      "ar": "يندم"
+     }
+    ]
+   },
+   {
+    "title": "Eleven Minutes Past Ten",
+    "titleAr": "العاشرة وإحدى عشرة دقيقة",
+    "lines": [
+     {
+      "speaker": "Chair",
+      "voice": "uk-male",
+      "text": "If there are no further remarks, I propose to declare these talks closed.",
+      "ar": "إن لم تكن هناك ملاحظات أخرى فإنني أقترح إعلان انتهاء هذه المحادثات."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I translated the sentence. Then I left the microphone open, and I heard someone say, \"Mr. Chairman, the interpreter requests the floor.\"",
+      "ar": "ترجمت الجملة. ثم تركت الميكروفون مفتوحًا، وسمعت أحدًا يقول: «سيدي الرئيس، المترجمة تطلب الكلمة»."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Sixty heads turned toward the glass. In nineteen years, I had never seen the front of a delegation.",
+      "ar": "التفت ستون رأسًا نحو الزجاج. في تسع عشرة سنة لم أرَ وجوه أي وفد من الأمام."
+     },
+     {
+      "speaker": "Chair",
+      "voice": "uk-male",
+      "text": "This is most irregular. Is there a technical fault?",
+      "ar": "هذا غير مألوف إطلاقًا. هل هناك عطل فني؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "In a way, sir. Under article nine of our code, I'm obliged to report that a term has been understood differently by the two parties.",
+      "ar": "بمعنى ما يا سيدي. بموجب المادة التاسعة من ميثاقنا عليّ أن أبلغ بأن الطرفين فهما مصطلحًا فهمًا مختلفًا."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "Which term?",
+      "ar": "أي مصطلح؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "\"Trust.\" On Tuesday, Dr. Amani used the word amana. I rendered it as \"trust\". That was correct, and it was not enough.",
+      "ar": "«الأمانة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة إنجليزية لها معنى قانوني. كان ذلك صحيحًا، ولم يكن كافيًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "My voice was shaking, so I did what I tell my students to do: I slowed down, and I let the consonants hold me up.",
+      "ar": "كان صوتي يرتجف، ففعلت ما أطلبه من طلابي: أبطأت وتركت الحروف الساكنة تسندني."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It does not describe who owns the water. It describes what is owed by anyone who holds it. It is the strongest promise that the language has.",
+      "ar": "إنها لا تصف من يملك الماء، بل تصف ما يجب على كل من يحمله. إنها أقوى وعد في هذه اللغة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "The second term is \"penalty\". Mr. Sorel's phrase was \"we would accept penalties\". I rendered it accurately. It may not have been clear that \"we\" came first.",
+      "ar": "المصطلح الثاني هو «الغرامة». كانت عبارة السيد سوريل «نحن نقبل الغرامات». نقلتها بدقة. وربما لم يتضح أن كلمة «نحن» جاءت أولًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "That is all. The interpreter withdraws.",
+      "ar": "هذا كل شيء. المترجمة تنسحب من الكلام."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Then I closed the microphone, and I waited to find out whether I still had a profession.",
+      "ar": "ثم أغلقت الميكروفون وانتظرت لأعرف هل ما زالت لدي مهنة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It is remarkable how much noise sixty people make by not moving.",
+      "ar": "من العجيب كم من الضجيج يصدره ستون شخصًا لا يتحركون."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "Mr. Sorel, you were offering to be fined? Yourselves?",
+      "ar": "سيد سوريل، كنتم تعرضون أن تُغرّموا؟ أنتم أنفسكم؟"
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "Of course ourselves. What did you think I... Oh. Oh, good Lord.",
+      "ar": "بالطبع نحن أنفسنا. ماذا ظننتِ أنني... آه. يا إلهي."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It was Dr. Amani who laughed first. It was a very small laugh, and it seemed to surprise her as much as anyone.",
+      "ar": "كانت الدكتورة أماني أول من ضحك. كانت ضحكة صغيرة جدًا، وبدا أنها فاجأتها كما فاجأت غيرها."
+     },
+     {
+      "speaker": "Sorel",
+      "voice": "us-male",
+      "text": "Would you say that word again, please? The first one. I'd like to be able to pronounce it.",
+      "ar": "هل تقولين تلك الكلمة مرة أخرى من فضلك؟ الأولى. أود أن أستطيع نطقها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does Layla justify speaking?",
+      "choices": [
+       "by citing a rule of her profession",
+       "by revealing her family history",
+       "by claiming a technical fault"
+      ],
+      "answer": "by citing a rule of her profession",
+      "why": "استندت إلى المادة التاسعة من ميثاق المهنة."
+     },
+     {
+      "q": "What had Dr. Amani misunderstood about the penalties?",
+      "choices": [
+       "that his own side would pay them",
+       "that they had already been paid",
+       "that they applied only to farmers"
+      ],
+      "answer": "that his own side would pay them",
+      "why": "قال إنهم هم من يقبلون الغرامات على أنفسهم."
+     },
+     {
+      "q": "What does Mr. Sorel's final request show?",
+      "choices": [
+       "a new willingness to understand her",
+       "a wish to correct the interpreter",
+       "a doubt about the word's spelling"
+      ],
+      "answer": "a new willingness to understand her",
+      "why": "أراد أن يتعلم نطق الكلمة، وهذا انفتاح على فهمها."
+     }
+    ],
+    "words": [
+     {
+      "en": "propose",
+      "ar": "يقترح"
+     },
+     {
+      "en": "irregular",
+      "ar": "غير مألوف"
+     },
+     {
+      "en": "obliged",
+      "ar": "ملزم"
+     },
+     {
+      "en": "accurately",
+      "ar": "بدقة"
+     },
+     {
+      "en": "pronounce",
+      "ar": "ينطق"
+     }
+    ]
+   },
+   {
+    "title": "The River in English",
+    "titleAr": "النهر بالإنجليزية",
+    "lines": [
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "They signed nothing that day. People always hope that I'll say that they did.",
+      "ar": "لم يوقعا شيئًا ذلك اليوم. يأمل الناس دائمًا أن أقول إنهما وقّعا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "They sent for sandwiches, and they started again from Tuesday, and it took another fourteen months.",
+      "ar": "طلبا شطائر وبدآ من جديد من يوم الثلاثاء، واستغرق الأمر أربعة عشر شهرًا أخرى."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "As for me, I was reported to my own association by three colleagues, none of whom had been in the room.",
+      "ar": "أما أنا فقد اشتكاني إلى جمعيتنا ثلاثة زملاء لم يكن أي منهم في القاعة."
+     },
+     {
+      "speaker": "Henrik",
+      "voice": "uk-male",
+      "text": "Four. The fourth one withdrew it when I explained the article to him. Rather slowly.",
+      "ar": "أربعة. سحب الرابع شكواه حين شرحت له المادة. ببطء ملحوظ."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "The committee found that I had acted within the rules, and advised me, in a separate letter, not to make a habit of it.",
+      "ar": "رأت اللجنة أنني تصرفت ضمن القواعد، ونصحتني في رسالة منفصلة ألا أجعلها عادة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I've never done it since. People find that disappointing as well.",
+      "ar": "لم أفعلها منذ ذلك الحين. ويجد الناس ذلك مخيبًا أيضًا."
+     },
+     {
+      "speaker": "Student",
+      "voice": "young-female",
+      "text": "But surely it proves that the rule's wrong?",
+      "ar": "لكن أليس هذا دليلًا على أن القاعدة خاطئة؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It's the question my students always ask, and I always disappoint them.",
+      "ar": "هذا هو السؤال الذي يطرحه طلابي دائمًا، ودائمًا أخيب ظنهم."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "It proves that the rule had a door in it. If I'd broken down the wall, they would have been right never to listen to me again.",
+      "ar": "إنه يثبت أن في القاعدة بابًا. لو كنت هدمت الجدار لكانوا محقين في ألا يستمعوا إليّ مرة أخرى أبدًا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Last spring, I was invited to the opening of the joint council. It's a plain white building with a view of the water.",
+      "ar": "في الربيع الماضي دُعيت إلى افتتاح المجلس المشترك. إنه مبنى أبيض بسيط يطل على الماء."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "You never told me that your grandmother was from here.",
+      "ar": "لم تخبريني قط أن جدتك من هنا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "You never asked, Doctor. And I'd have been obliged to stop working.",
+      "ar": "لم تسألي يا دكتورة. وكنت سأضطر إلى التوقف عن العمل."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "Where was she born?",
+      "ar": "أين وُلدت؟"
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I pointed. It was only a line of trees on the far bank, and some washing on a roof.",
+      "ar": "أشرت بيدي. لم يكن سوى صف من الأشجار على الضفة البعيدة وغسيل على سطح."
+     },
+     {
+      "speaker": "Amani",
+      "voice": "us-female",
+      "text": "Then you'd better translate this for me.",
+      "ar": "إذن عليك أن تترجمي لي هذا."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "Over the entrance, there was a sentence cut into the stone, in both languages. In hers, it was a single word.",
+      "ar": "فوق المدخل كانت جملة منحوتة في الحجر باللغتين. بلغتها كانت كلمة واحدة."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "In English, they'd needed ten: \"It is not ours, and we will answer for it.\"",
+      "ar": "وبالإنجليزية احتاجوا إلى جملة كاملة: «ليس ملكًا لنا، وسنُسأل عنه»."
+     },
+     {
+      "speaker": "Layla",
+      "voice": "uk-female",
+      "text": "I read it twice, once in each language, out loud, and for the first time in my life the voice that I heard was my own.",
+      "ar": "قرأتها مرتين، مرة بكل لغة، بصوت عالٍ، ولأول مرة في حياتي كان الصوت الذي سمعته صوتي أنا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the immediate result of Layla's action?",
+      "choices": [
+       "The talks were resumed.",
+       "A treaty was signed that day.",
+       "She lost her position."
+      ],
+      "answer": "The talks were resumed.",
+      "why": "لم يوقعا شيئًا، بل بدآ من جديد من يوم الثلاثاء."
+     },
+     {
+      "q": "What is Layla's view of the rule?",
+      "choices": [
+       "It is sound, and it allowed for exceptions.",
+       "It should be abolished as soon as possible.",
+       "It matters only to beginners."
+      ],
+      "answer": "It is sound, and it allowed for exceptions.",
+      "why": "قالت إن في القاعدة بابًا، وإن هدم الجدار كان خطأ."
+     },
+     {
+      "q": "What does the last sentence suggest?",
+      "choices": [
+       "She no longer feels invisible.",
+       "She intends to change her career.",
+       "She has forgotten her first language."
+      ],
+      "answer": "She no longer feels invisible.",
+      "why": "كانت غير موجودة في الكابينة، والآن تسمع صوتها هي."
+     }
+    ],
+    "words": [
+     {
+      "en": "colleagues",
+      "ar": "زملاء"
+     },
+     {
+      "en": "committee",
+      "ar": "لجنة"
+     },
+     {
+      "en": "habit",
+      "ar": "عادة"
+     },
+     {
+      "en": "disappointing",
+      "ar": "مخيب"
+     },
+     {
+      "en": "entrance",
+      "ar": "مدخل"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

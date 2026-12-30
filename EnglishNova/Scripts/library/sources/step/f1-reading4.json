@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "Should Students Mark Their Own Work?",
+  "passage": "In most classrooms, the path of a piece of homework is predictable. The student writes it, the teacher corrects it, and the paper comes back a week later with a grade at the top. Many students look at the grade, feel pleased or disappointed, and never read the comments beside it. A great deal of a teacher's evening has gone into words that no one uses.\nSome schools have tried a different order. Before handing in an essay, students receive a short list of questions: Is the main argument clear in the first paragraph? Does each example support it? They then mark their own work, using the same scale as the teacher, and write one sentence explaining their decision. Only afterwards does the teacher add a mark.\nCritics raise a reasonable objection: students may simply give themselves high grades. In practice, the picture is more complicated. When self-marking counts toward the final result, some students do indeed inflate their scores. When it does not, and when the purpose is explained, their judgments tend to come much closer to those of their teachers. Interestingly, it is often the strongest students who are too hard on themselves, while weaker ones may not notice what is missing.\nThis gap is precisely what makes the method worthwhile. If a student awards himself eight and the teacher awards five, the two have something definite to talk about. The conversation is no longer \"Why did I get five?\" but \"What did you see that I did not?\" Little by little, the student learns to notice weak points before anyone else mentions them, a skill that will still be needed when there is no teacher to ask.\nThe method is not a way of saving teachers' time, at least not at first. Students have to be trained to use the scale, and early attempts are often careless. Nor does it suit every task; nobody would ask a beginner to mark his own pronunciation of sounds he cannot yet hear. Used carefully, however, it changes the role of a grade. Instead of closing the discussion, the number opens it.",
+  "quiz": [
+   {
+    "q": "What is the writer's main purpose?",
+    "choices": [
+     "to examine the value of a teaching method",
+     "to complain about how much work teachers have",
+     "to describe the history of school grades",
+     "to persuade schools to stop giving grades"
+    ],
+    "answer": "to examine the value of a teaching method",
+    "why": "يعرض الكاتب الطريقة ومزاياها وحدودها."
+   },
+   {
+    "q": "What problem is described in the first paragraph?",
+    "choices": [
+     "Teachers' comments are often ignored.",
+     "Homework is returned with no grade.",
+     "Students are given too much homework.",
+     "Teachers write comments that students cannot read."
+    ],
+    "answer": "Teachers' comments are often ignored.",
+    "why": "ينظر الطلاب إلى الدرجة ولا يقرؤون الملاحظات."
+   },
+   {
+    "q": "What must students add to the mark they give themselves?",
+    "choices": [
+     "a sentence giving the reason",
+     "a list of new questions",
+     "a comment about the teacher",
+     "a second essay"
+    ],
+    "answer": "a sentence giving the reason",
+    "why": "يكتبون جملة واحدة تفسر قرارهم."
+   },
+   {
+    "q": "The word \"inflate\" in the third paragraph means",
+    "choices": [
+     "make higher than deserved",
+     "hide from others",
+     "calculate carefully",
+     "forget to include"
+    ],
+    "answer": "make higher than deserved",
+    "why": "أي يرفعون درجاتهم فوق ما يستحقون."
+   },
+   {
+    "q": "When are students' judgments closer to their teachers'?",
+    "choices": [
+     "when the self-given mark does not affect the final result",
+     "when the teacher marks the work first",
+     "when the strongest students in the class are absent",
+     "when the essays are very short"
+    ],
+    "answer": "when the self-given mark does not affect the final result",
+    "why": "ذُكر أن الأحكام تتقارب حين لا تُحسب الدرجة في النتيجة ويُشرح الهدف."
+   },
+   {
+    "q": "What does the passage say about strong students?",
+    "choices": [
+     "They often judge themselves too severely.",
+     "They refuse to mark their own work.",
+     "They notice nothing missing.",
+     "They always agree with the teacher's final mark."
+    ],
+    "answer": "They often judge themselves too severely.",
+    "why": "قيل إنهم كثيرًا ما يقسون على أنفسهم."
+   },
+   {
+    "q": "What does \"This gap\" refer to?",
+    "choices": [
+     "the difference between the two marks",
+     "the time before homework is returned",
+     "the space beside the comments",
+     "the distance between strong and weak classes"
+    ],
+    "answer": "the difference between the two marks",
+    "why": "المقصود الفرق بين تقدير الطالب وتقدير المعلم."
+   },
+   {
+    "q": "Why does the writer mention pronunciation?",
+    "choices": [
+     "to show that the method has limits",
+     "to prove that beginners work hard",
+     "to suggest a new kind of homework",
+     "to criticize language teachers"
+    ],
+    "answer": "to show that the method has limits",
+    "why": "مثال على مهمة لا تصلح لها الطريقة."
+   },
+   {
+    "q": "What can be inferred about teachers who start using this method?",
+    "choices": [
+     "They may have more work in the beginning.",
+     "They will stop writing comments.",
+     "They will need fewer lessons.",
+     "They must give higher grades."
+    ],
+    "answer": "They may have more work in the beginning.",
+    "why": "قال الكاتب إنها لا توفر الوقت في البداية لأن الطلاب يحتاجون إلى تدريب."
+   },
+   {
+    "q": "What does the last sentence suggest?",
+    "choices": [
+     "A grade can be the start of learning.",
+     "A grade should be kept secret.",
+     "Discussions should replace writing.",
+     "Numbers are easier to understand than words."
+    ],
+    "answer": "A grade can be the start of learning.",
+    "why": "الدرجة تفتح النقاش بدل أن تغلقه."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Shopping and Eating Out",
+  "titleAr": "في المتجر والمطعم",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "How much is this?",
+    "ar": "كم سعر هذا؟",
+    "level": "A1",
+    "ex": "Excuse me, how much is this scarf?",
+    "exAr": "عفوًا، كم سعر هذا الوشاح؟",
+    "noteAr": "للجمع How much are these."
+   },
+   {
+    "en": "I'm just looking, thanks.",
+    "ar": "أتفرج فقط، شكرًا.",
+    "level": "A2",
+    "ex": "Can I help you? I'm just looking, thanks.",
+    "exAr": "هل أساعدك؟ أتفرج فقط، شكرًا.",
+    "noteAr": "ترد بها على البائع بلطف."
+   },
+   {
+    "en": "Can I try this on?",
+    "ar": "هل يمكنني قياس هذا؟",
+    "level": "A2",
+    "ex": "Can I try this on? I'm usually a medium.",
+    "exAr": "هل يمكنني قياس هذا؟ مقاسي عادة متوسط.",
+    "noteAr": "للملابس والأحذية."
+   },
+   {
+    "en": "Do you have this in",
+    "ar": "هل لديكم هذا بـ",
+    "level": "A2",
+    "ex": "Do you have this in a larger size?",
+    "exAr": "هل لديكم هذا بمقاس أكبر؟",
+    "noteAr": "in مع المقاس ومع اللون."
+   },
+   {
+    "en": "I'll take it.",
+    "ar": "سآخذه.",
+    "level": "A1",
+    "ex": "It fits well. I'll take it.",
+    "exAr": "مقاسه مناسب. سآخذه.",
+    "noteAr": "قرار الشراء."
+   },
+   {
+    "en": "Can I pay by card?",
+    "ar": "هل أدفع بالبطاقة؟",
+    "level": "A1",
+    "ex": "Can I pay by card, or is it cash only?",
+    "exAr": "هل أدفع بالبطاقة أم نقدًا فقط؟",
+    "noteAr": "by card لكن in cash."
+   },
+   {
+    "en": "Could I have a receipt?",
+    "ar": "هل تعطيني إيصالًا؟",
+    "level": "A2",
+    "ex": "Could I have a receipt, please?",
+    "exAr": "هل تعطيني إيصالًا من فضلك؟",
+    "noteAr": "حرف p في receipt لا يُنطق."
+   },
+   {
+    "en": "I'd like to return this.",
+    "ar": "أودّ إرجاع هذا.",
+    "level": "A2",
+    "ex": "I'd like to return this. The zip is broken.",
+    "exAr": "أودّ إرجاع هذا. السحاب مكسور.",
+    "noteAr": "إن أردت بديلًا فقل exchange."
+   },
+   {
+    "en": "Is this on sale?",
+    "ar": "هل على هذا تخفيض؟",
+    "level": "A2",
+    "ex": "Is this on sale, or is it full price?",
+    "exAr": "هل على هذا تخفيض أم سعره كامل؟",
+    "noteAr": "for sale معروض للبيع، وon sale مخفّض."
+   },
+   {
+    "en": "A table for two, please.",
+    "ar": "طاولة لشخصين من فضلك.",
+    "level": "A1",
+    "ex": "Good evening. A table for two, please.",
+    "exAr": "مساء الخير. طاولة لشخصين من فضلك.",
+    "noteAr": "أول جملة عند باب المطعم."
+   },
+   {
+    "en": "Are you ready to order?",
+    "ar": "هل أنتم مستعدون للطلب؟",
+    "level": "A2",
+    "ex": "Are you ready to order, or do you need a minute?",
+    "exAr": "هل أنتم مستعدون للطلب أم تحتاجون إلى دقيقة؟",
+    "noteAr": "يقولها النادل، فتدرب على سماعها."
+   },
+   {
+    "en": "What do you recommend?",
+    "ar": "بمَ تنصح؟",
+    "level": "A2",
+    "ex": "It's our first time here. What do you recommend?",
+    "exAr": "هذه زيارتنا الأولى. بمَ تنصح؟",
+    "noteAr": "تغنيك عن قراءة القائمة كلها."
+   },
+   {
+    "en": "Does this have nuts in it?",
+    "ar": "هل في هذا مكسرات؟",
+    "level": "A2",
+    "ex": "Does this have nuts in it? I'm allergic.",
+    "exAr": "هل في هذا مكسرات؟ لديّ حساسية.",
+    "noteAr": "بدّل nuts بما لا يناسبك."
+   },
+   {
+    "en": "Is this halal?",
+    "ar": "هل هذا حلال؟",
+    "level": "A1",
+    "ex": "Excuse me, is this halal?",
+    "exAr": "عفوًا، هل هذا حلال؟",
+    "noteAr": "معروفة في معظم المدن الكبيرة."
+   },
+   {
+    "en": "I didn't order this.",
+    "ar": "لم أطلب هذا.",
+    "level": "A2",
+    "ex": "I'm sorry, but I didn't order this.",
+    "exAr": "عذرًا، لكني لم أطلب هذا.",
+    "noteAr": "sorry هنا تلطيف لا اعتذار."
+   },
+   {
+    "en": "Could we have the bill, please?",
+    "ar": "الحساب من فضلك.",
+    "level": "A2",
+    "ex": "That was delicious. Could we have the bill, please?",
+    "exAr": "كان لذيذًا. الحساب من فضلك.",
+    "noteAr": "في أمريكا check بدل bill."
+   },
+   {
+    "en": "Keep the change.",
+    "ar": "احتفظ بالباقي.",
+    "level": "A2",
+    "ex": "Here's twenty. Keep the change.",
+    "exAr": "تفضل عشرين. احتفظ بالباقي.",
+    "noteAr": "للبقشيش مع النقد."
+   },
+   {
+    "en": "To eat in or take away?",
+    "ar": "هنا أم سفري؟",
+    "level": "A2",
+    "ex": "Two coffees? To eat in or take away?",
+    "exAr": "قهوتان؟ هنا أم سفري؟",
+    "noteAr": "في أمريكا For here or to go."
+   },
+   {
+    "en": "Do you need a bag?",
+    "ar": "هل تحتاج إلى كيس؟",
+    "level": "A1",
+    "ex": "That's nine pounds. Do you need a bag?",
+    "exAr": "الحساب تسعة جنيهات. هل تحتاج إلى كيس؟",
+    "noteAr": "الرد: Yes, please أو I'm fine, thanks."
+   },
+   {
+    "en": "It's a bit over my budget.",
+    "ar": "يفوق ميزانيتي قليلًا.",
+    "level": "B1",
+    "ex": "I love it, but it's a bit over my budget.",
+    "exAr": "يعجبني، لكنه يفوق ميزانيتي قليلًا.",
+    "noteAr": "تفتح باب التفاوض بلا إحراج."
+   }
+  ]
+ },
+ "log": []
+}

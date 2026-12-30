@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Reports and numbers",
+  "titleAr": "التقارير والأرقام",
+  "lines": [
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "You have the March figures? Give me the short version.",
+    "ar": "هل معك أرقام مارس؟ أعطيني النسخة المختصرة."
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "Sales went up by twelve percent compared with February.",
+    "ar": "ارتفعت المبيعات اثني عشر بالمئة مقارنة بفبراير."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "Excellent! The new ad is working.",
+    "ar": "ممتاز! الإعلان الجديد ناجح."
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "I'd be careful there. The ad only started on the twenty-eighth.",
+    "ar": "سأكون حذرة هنا. لم يبدأ الإعلان إلا في الثامن والعشرين."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "Then where did the twelve percent come from?",
+    "ar": "فمن أين جاءت الاثنا عشر بالمئة إذن؟"
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "Mostly from one customer. A school bought three hundred desks.",
+    "ar": "معظمها من عميل واحد. اشترت مدرسة ثلاثمئة مكتب."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "And without the school?",
+    "ar": "ومن دون المدرسة؟"
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "Without it, sales fell slightly, by about two percent.",
+    "ar": "من دونها انخفضت المبيعات قليلًا، بنحو اثنين بالمئة."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "That's a very different story.",
+    "ar": "هذه قصة مختلفة تمامًا."
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "It is. That's why I put both numbers on the first page.",
+    "ar": "نعم. لذلك وضعت الرقمين معًا في الصفحة الأولى."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "What about returns?",
+    "ar": "وماذا عن المرتجعات؟"
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "They doubled, from eleven to twenty-two. Most were the gray chair.",
+    "ar": "تضاعفت من أحد عشر إلى اثنين وعشرين. ومعظمها الكرسي الرمادي."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "Do we know why?",
+    "ar": "هل نعرف السبب؟"
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "One leg is shorter than the others. I sat on it. It rocks.",
+    "ar": "إحدى أرجله أقصر من البقية. جلست عليه، وهو يهتز."
+   },
+   {
+    "speaker": "Mr. Ross",
+    "voice": "us-male",
+    "text": "Stop selling it today, and call the factory.",
+    "ar": "أوقفي بيعه اليوم واتصلي بالمصنع."
+   },
+   {
+    "speaker": "Dina",
+    "voice": "young-female",
+    "text": "I already have. The new ones should arrive on Monday.",
+    "ar": "اتصلت بالفعل. من المفترض أن تصل الكراسي الجديدة يوم الاثنين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why can't the ad explain the rise?",
+    "choices": [
+     "It began at the end of the month.",
+     "It was too expensive.",
+     "It was for a completely different product."
+    ],
+    "answer": "It began at the end of the month.",
+    "why": "بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله."
+   },
+   {
+    "q": "What really caused the twelve percent?",
+    "choices": [
+     "one large order from a school",
+     "many small orders",
+     "a lower price"
+    ],
+    "answer": "one large order from a school",
+    "why": "اشترت مدرسة واحدة ثلاثمئة مكتب."
+   },
+   {
+    "q": "What would have happened without that order?",
+    "choices": [
+     "Sales would have dropped a little.",
+     "Sales would have doubled.",
+     "Sales would have stayed exactly the same."
+    ],
+    "answer": "Sales would have dropped a little.",
+    "why": "من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة."
+   },
+   {
+    "q": "How did Dina find the fault in the chair?",
+    "choices": [
+     "She tried it herself.",
+     "A customer wrote to her.",
+     "The factory told her."
+    ],
+    "answer": "She tried it herself.",
+    "why": "قالت إنها جلست عليه ووجدته يهتز."
+   }
+  ],
+  "words": [
+   {
+    "en": "figures",
+    "ar": "أرقام"
+   },
+   {
+    "en": "percent",
+    "ar": "بالمئة"
+   },
+   {
+    "en": "ad",
+    "ar": "إعلان"
+   },
+   {
+    "en": "slightly",
+    "ar": "قليلًا"
+   },
+   {
+    "en": "returns",
+    "ar": "مرتجعات"
+   },
+   {
+    "en": "doubled",
+    "ar": "تضاعف"
+   },
+   {
+    "en": "shorter",
+    "ar": "أقصر"
+   },
+   {
+    "en": "compared",
+    "ar": "بالمقارنة"
+   }
+  ],
+  "goalAr": "تصف أرقامًا وتغيرها في تقرير شفهي، وتفرّق بين الرقم وسببه.",
+  "phrases": [
+   {
+    "en": "went up by twelve percent",
+    "ar": "ارتفع اثني عشر بالمئة"
+   },
+   {
+    "en": "compared with",
+    "ar": "مقارنة بـ"
+   },
+   {
+    "en": "I'd be careful there.",
+    "ar": "سأكون حذرًا هنا."
+   },
+   {
+    "en": "fell slightly",
+    "ar": "انخفض قليلًا"
+   },
+   {
+    "en": "That's a very different story.",
+    "ar": "هذه قصة مختلفة تمامًا."
+   },
+   {
+    "en": "They doubled",
+    "ar": "تضاعفت"
+   },
+   {
+    "en": "Do we know why?",
+    "ar": "هل نعرف السبب؟"
+   },
+   {
+    "en": "should arrive on Monday",
+    "ar": "من المفترض أن يصل يوم الاثنين"
+   }
+  ],
+  "roleplay": "You report last month's sales to your manager, who jumps to conclusions; the tutor is the manager."
+ },
+ "log": []
+}

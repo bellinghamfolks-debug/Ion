@@ -1,0 +1,832 @@
+{
+ "doc": {
+  "title": "Sami and the Lost Bag",
+  "titleAr": "سامي والحقيبة الضائعة",
+  "blurbAr": "يجد سامي حقيبة سوداء في محطة الحافلات ولا اسم عليها. فيبدأ رحلة طويلة في المدينة كي يعيدها إلى صاحبها.",
+  "chapters": [
+   {
+    "title": "A Bag With No Name",
+    "titleAr": "حقيبة بلا اسم",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami waits for bus number six. He is twelve years old.",
+      "ar": "ينتظر سامي الحافلة رقم ستة. عمره اثنتا عشرة سنة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There is a black bag under his seat.",
+      "ar": "تحت مقعده حقيبة سوداء."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Excuse me, sir. Is this bag yours?",
+      "ar": "عفوًا يا سيدي. هل هذه الحقيبة لك؟"
+     },
+     {
+      "speaker": "Driver",
+      "voice": "us-male",
+      "text": "No, son. Put it in the office.",
+      "ar": "لا يا بني. ضعها في المكتب."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "But the office is closed. It opens on Monday.",
+      "ar": "لكن المكتب مغلق. يفتح يوم الاثنين."
+     },
+     {
+      "speaker": "Driver",
+      "voice": "us-male",
+      "text": "Is there a name in it?",
+      "ar": "هل فيها اسم؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami opens the bag. He finds a pair of small red shoes.",
+      "ar": "يفتح سامي الحقيبة. يجد زوج حذاء أحمر صغير."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "They're dancing shoes! And here's a ticket.",
+      "ar": "إنه حذاء رقص! وهذه تذكرة."
+     },
+     {
+      "speaker": "Driver",
+      "voice": "us-male",
+      "text": "What does the ticket say?",
+      "ar": "ماذا تقول التذكرة؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "\"City Theater. Tonight, seven o'clock.\"",
+      "ar": "«مسرح المدينة. الليلة، الساعة السابعة»."
+     },
+     {
+      "speaker": "Driver",
+      "voice": "us-male",
+      "text": "Tonight? It's three o'clock now!",
+      "ar": "الليلة؟ الساعة الآن الثالثة!"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Somebody needs these shoes today.",
+      "ar": "هناك من يحتاج إلى هذا الحذاء اليوم."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where is the bag?",
+      "choices": [
+       "under a seat",
+       "in the office",
+       "on the bus"
+      ],
+      "answer": "under a seat",
+      "why": "كانت الحقيبة تحت مقعد سامي في المحطة."
+     },
+     {
+      "q": "What is in the bag?",
+      "choices": [
+       "red shoes and a ticket",
+       "a phone and some money",
+       "a black coat"
+      ],
+      "answer": "red shoes and a ticket",
+      "why": "وجد حذاء أحمر وتذكرة."
+     },
+     {
+      "q": "Why can't Sami leave the bag at the office?",
+      "choices": [
+       "It is closed.",
+       "It is too far.",
+       "It is full."
+      ],
+      "answer": "It is closed.",
+      "why": "المكتب مغلق حتى يوم الاثنين."
+     }
+    ],
+    "words": [
+     {
+      "en": "seat",
+      "ar": "مقعد"
+     },
+     {
+      "en": "under",
+      "ar": "تحت"
+     },
+     {
+      "en": "shoes",
+      "ar": "حذاء"
+     },
+     {
+      "en": "ticket",
+      "ar": "تذكرة"
+     },
+     {
+      "en": "tonight",
+      "ar": "الليلة"
+     }
+    ]
+   },
+   {
+    "title": "The Wrong Bus",
+    "titleAr": "الحافلة الخطأ",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami gets on a bus with the bag. He sits next to an old woman.",
+      "ar": "يركب سامي حافلة ومعه الحقيبة. يجلس بجانب امرأة عجوز."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Does this bus go to the City Theater?",
+      "ar": "هل تذهب هذه الحافلة إلى مسرح المدينة؟"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "Oh no, dear. This bus goes to the zoo!",
+      "ar": "لا يا عزيزي. هذه الحافلة تذهب إلى حديقة الحيوان!"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "The zoo? But I'm in a hurry!",
+      "ar": "حديقة الحيوان؟ لكني مستعجل!"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "Get off at the bridge. Then take the train.",
+      "ar": "انزل عند الجسر. ثم اركب القطار."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "How much is the train?",
+      "ar": "بكم القطار؟"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "Two dollars, I think.",
+      "ar": "دولاران على ما أظن."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami looks in his pocket. He has one dollar.",
+      "ar": "ينظر سامي في جيبه. معه دولار واحد."
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "Here, take this.",
+      "ar": "تفضل، خذ هذا."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Thank you, but I can't take your money.",
+      "ar": "شكرًا، لكن لا يمكنني أن آخذ مالك."
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "You're helping a stranger. Now a stranger is helping you.",
+      "ar": "أنت تساعد شخصًا غريبًا. والآن شخص غريب يساعدك."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The bus stops at the bridge, and Sami jumps out.",
+      "ar": "تتوقف الحافلة عند الجسر فيقفز سامي منها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where does the bus go?",
+      "choices": [
+       "to the zoo",
+       "to the theater",
+       "to the airport"
+      ],
+      "answer": "to the zoo",
+      "why": "قالت المرأة This bus goes to the zoo."
+     },
+     {
+      "q": "How much money does Sami have?",
+      "choices": [
+       "one dollar",
+       "two dollars",
+       "ten dollars"
+      ],
+      "answer": "one dollar",
+      "why": "في جيبه دولار واحد فقط."
+     },
+     {
+      "q": "What does the old woman give him?",
+      "choices": [
+       "some money",
+       "her ticket",
+       "a map"
+      ],
+      "answer": "some money",
+      "why": "أعطته مالًا لأجل القطار."
+     }
+    ],
+    "words": [
+     {
+      "en": "in a hurry",
+      "ar": "مستعجل"
+     },
+     {
+      "en": "get off",
+      "ar": "انزل"
+     },
+     {
+      "en": "bridge",
+      "ar": "جسر"
+     },
+     {
+      "en": "pocket",
+      "ar": "جيب"
+     },
+     {
+      "en": "stranger",
+      "ar": "شخص غريب"
+     }
+    ]
+   },
+   {
+    "title": "At the Theater",
+    "titleAr": "في المسرح",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is five o'clock. The theater has a big glass door.",
+      "ar": "الساعة الخامسة. للمسرح باب زجاجي كبير."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "Stop, please. We open at half past six.",
+      "ar": "توقف من فضلك. نفتح في السادسة والنصف."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "I have somebody's shoes. Look!",
+      "ar": "معي حذاء شخص ما. انظر!"
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "Thirty children are dancing tonight. They all have shoes.",
+      "ar": "ثلاثون طفلًا يرقصون الليلة. كلهم لديهم أحذية."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "One of them doesn't.",
+      "ar": "واحد منهم ليس لديه."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "What's the name?",
+      "ar": "ما الاسم؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "I don't know. There's no name on the bag.",
+      "ar": "لا أدري. لا اسم على الحقيبة."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "Then I can't help you. I'm sorry.",
+      "ar": "إذن لا أستطيع مساعدتك. آسف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami sits down on the steps. He looks at the shoes again.",
+      "ar": "يجلس سامي على الدرج. ينظر إلى الحذاء مرة أخرى."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Inside the left shoe, there is a very small number.",
+      "ar": "في الفردة اليسرى رقم صغير جدًا."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "It's a phone number!",
+      "ar": "إنه رقم هاتف!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "But Sami doesn't have a phone.",
+      "ar": "لكن سامي ليس معه هاتف."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What time does the theater open?",
+      "choices": [
+       "at 6:30",
+       "at 5:00",
+       "at 7:30"
+      ],
+      "answer": "at 6:30",
+      "why": "قال الحارس half past six، أي السادسة والنصف."
+     },
+     {
+      "q": "What does Sami find in the shoe?",
+      "choices": [
+       "a phone number",
+       "a name",
+       "some money"
+      ],
+      "answer": "a phone number",
+      "why": "في الفردة اليسرى رقم هاتف."
+     },
+     {
+      "q": "What is Sami's new problem?",
+      "choices": [
+       "He has no phone.",
+       "He has lost the red shoes.",
+       "He is lost."
+      ],
+      "answer": "He has no phone.",
+      "why": "وجد الرقم لكنه لا يملك هاتفًا."
+     }
+    ],
+    "words": [
+     {
+      "en": "glass",
+      "ar": "زجاج"
+     },
+     {
+      "en": "half past six",
+      "ar": "السادسة والنصف"
+     },
+     {
+      "en": "steps",
+      "ar": "درج"
+     },
+     {
+      "en": "left",
+      "ar": "أيسر"
+     },
+     {
+      "en": "phone number",
+      "ar": "رقم هاتف"
+     }
+    ]
+   },
+   {
+    "title": "A Voice on the Phone",
+    "titleAr": "صوت في الهاتف",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Across the street, there is a small pizza shop.",
+      "ar": "في الجانب الآخر من الشارع مطعم بيتزا صغير."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Please, can I use your phone? It's very important.",
+      "ar": "من فضلك، هل لي أن أستعمل هاتفك؟ الأمر مهم جدًا."
+     },
+     {
+      "speaker": "Cook",
+      "voice": "us-male",
+      "text": "OK, but be quick. We're busy!",
+      "ar": "حسنًا، لكن أسرع. نحن مشغولون!"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The phone rings four times. Then a man answers.",
+      "ar": "يرن الهاتف أربع مرات، ثم يجيب رجل."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Hello? Who is this?",
+      "ar": "مرحبًا؟ من معي؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "My name is Sami. I have a bag with red shoes.",
+      "ar": "اسمي سامي. معي حقيبة فيها حذاء أحمر."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "The shoes! Lily, he has your shoes!",
+      "ar": "الحذاء! ليلي، حذاؤك معه!"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Is Lily at the theater?",
+      "ar": "هل ليلي في المسرح؟"
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "No, she's in bed. She's crying. She doesn't want to dance.",
+      "ar": "لا، إنها في سريرها تبكي. لا تريد أن ترقص."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "But why? The shoes are here!",
+      "ar": "لكن لماذا؟ الحذاء هنا!"
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Those are her mother's shoes. Her mother danced in them.",
+      "ar": "إنه حذاء أمها. كانت أمها ترقص به."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "She died last year, Sami.",
+      "ar": "لقد توفيت العام الماضي يا سامي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami holds the bag with both hands now.",
+      "ar": "يمسك سامي الحقيبة الآن بكلتا يديه."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Please tell Lily to come. I'm at the door, and I'm not leaving.",
+      "ar": "قل لليلي أن تأتي من فضلك. أنا عند الباب ولن أغادر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where does Sami use a phone?",
+      "choices": [
+       "in a pizza shop",
+       "at the theater",
+       "in the bus station"
+      ],
+      "answer": "in a pizza shop",
+      "why": "استعمل هاتف مطعم البيتزا."
+     },
+     {
+      "q": "Why is Lily crying?",
+      "choices": [
+       "She lost her mother's shoes.",
+       "She fell on the stairs.",
+       "She is hungry."
+      ],
+      "answer": "She lost her mother's shoes.",
+      "why": "الحذاء كان لأمها التي توفيت."
+     },
+     {
+      "q": "What does Sami decide to do?",
+      "choices": [
+       "wait at the theater",
+       "take the bag home",
+       "send the bag by bus"
+      ],
+      "answer": "wait at the theater",
+      "why": "قال إنه عند الباب ولن يغادر."
+     }
+    ],
+    "words": [
+     {
+      "en": "important",
+      "ar": "مهم"
+     },
+     {
+      "en": "busy",
+      "ar": "مشغول"
+     },
+     {
+      "en": "answers",
+      "ar": "يجيب"
+     },
+     {
+      "en": "crying",
+      "ar": "تبكي"
+     },
+     {
+      "en": "last year",
+      "ar": "العام الماضي"
+     }
+    ]
+   },
+   {
+    "title": "Ten Minutes to Seven",
+    "titleAr": "السابعة إلا عشر دقائق",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At half past six, people walk in. Sami waits by the door.",
+      "ar": "في السادسة والنصف يدخل الناس. ينتظر سامي عند الباب."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is cold, and he is hungry. He doesn't move.",
+      "ar": "الجو بارد وهو جائع. لا يتحرك."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "You're still here?",
+      "ar": "أما زلت هنا؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "She's coming. I know it.",
+      "ar": "إنها قادمة. أنا أعرف ذلك."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "Here. Drink this tea, boy.",
+      "ar": "تفضل. اشرب هذا الشاي يا فتى."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It is ten minutes to seven. A taxi stops in the street.",
+      "ar": "الساعة السابعة إلا عشر دقائق. تتوقف سيارة أجرة في الشارع."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "A small girl gets out. Her eyes are red.",
+      "ar": "تنزل بنت صغيرة. عيناها حمراوان."
+     },
+     {
+      "speaker": "Lily",
+      "voice": "young-female",
+      "text": "Are you Sami?",
+      "ar": "هل أنت سامي؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Yes. These are yours. They're clean and dry.",
+      "ar": "نعم. هذا لك. إنه نظيف وجاف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Lily holds the shoes to her face.",
+      "ar": "تضم ليلي الحذاء إلى وجهها."
+     },
+     {
+      "speaker": "Lily",
+      "voice": "young-female",
+      "text": "They smell like my mother.",
+      "ar": "رائحته كرائحة أمي."
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Then dance with her tonight.",
+      "ar": "إذن ارقصي معها الليلة."
+     },
+     {
+      "speaker": "Guard",
+      "voice": "us-male",
+      "text": "Quick, both of you! This way!",
+      "ar": "أسرعا أنتما الاثنان! من هنا!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the guard give Sami?",
+      "choices": [
+       "some tea",
+       "a ticket",
+       "a coat"
+      ],
+      "answer": "some tea",
+      "why": "أعطاه الحارس شايًا."
+     },
+     {
+      "q": "How does Lily come to the theater?",
+      "choices": [
+       "by taxi",
+       "on bus number six",
+       "on foot"
+      ],
+      "answer": "by taxi",
+      "why": "توقفت سيارة أجرة ونزلت منها."
+     },
+     {
+      "q": "What do the shoes smell like?",
+      "choices": [
+       "Lily's mother",
+       "flowers",
+       "tea"
+      ],
+      "answer": "Lily's mother",
+      "why": "قالت They smell like my mother."
+     }
+    ],
+    "words": [
+     {
+      "en": "hungry",
+      "ar": "جائع"
+     },
+     {
+      "en": "cold",
+      "ar": "بارد"
+     },
+     {
+      "en": "clean",
+      "ar": "نظيف"
+     },
+     {
+      "en": "dry",
+      "ar": "جاف"
+     },
+     {
+      "en": "smell",
+      "ar": "رائحة"
+     }
+    ]
+   },
+   {
+    "title": "Front Row",
+    "titleAr": "الصف الأول",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The lights go down. The music starts.",
+      "ar": "تنطفئ الأضواء وتبدأ الموسيقى."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami sits in the front row, next to Lily's father.",
+      "ar": "يجلس سامي في الصف الأول بجانب والد ليلي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Lily walks out. For a moment, she doesn't move.",
+      "ar": "تخرج ليلي. لا تتحرك للحظة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Then she looks down at the red shoes, and she dances.",
+      "ar": "ثم تنظر إلى الحذاء الأحمر وترقص."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Look at her. She's flying.",
+      "ar": "انظر إليها. إنها تطير."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At the end, everybody stands up. Sami's hands hurt from clapping.",
+      "ar": "في النهاية يقف الجميع. تؤلم سامي يداه من التصفيق."
+     },
+     {
+      "speaker": "Lily",
+      "voice": "young-female",
+      "text": "Sami! Come here! This is my grandmother.",
+      "ar": "سامي! تعال! هذه جدتي."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Sami looks at the old woman. He knows her face!",
+      "ar": "ينظر سامي إلى المرأة العجوز. إنه يعرف وجهها!"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "You're the woman from the bus!",
+      "ar": "أنتِ المرأة التي كانت في الحافلة!"
+     },
+     {
+      "speaker": "Woman",
+      "voice": "uk-female",
+      "text": "And you're the boy with the bag. I didn't look at it!",
+      "ar": "وأنت الولد صاحب الحقيبة. لم أنظر إليها!"
+     },
+     {
+      "speaker": "Lily",
+      "voice": "young-female",
+      "text": "Grandma, my shoes were next to you the whole time?",
+      "ar": "جدتي، هل كان حذائي بجانبك طوال الوقت؟"
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Come on, everybody. Who wants pizza?",
+      "ar": "هيا جميعًا. من يريد البيتزا؟"
+     },
+     {
+      "speaker": "Sami",
+      "voice": "young-male",
+      "text": "Me! I know a very good shop.",
+      "ar": "أنا! أعرف مطعمًا جيدًا جدًا."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Lily writes her name on the black bag, in big white letters.",
+      "ar": "تكتب ليلي اسمها على الحقيبة السوداء بحروف بيضاء كبيرة."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where does Sami sit?",
+      "choices": [
+       "in the front row",
+       "near the door",
+       "behind the stage"
+      ],
+      "answer": "in the front row",
+      "why": "جلس في الصف الأول بجانب والد ليلي."
+     },
+     {
+      "q": "Who is the old woman from the bus?",
+      "choices": [
+       "Lily's grandmother",
+       "Sami's teacher",
+       "the owner of the pizza shop"
+      ],
+      "answer": "Lily's grandmother",
+      "why": "قالت ليلي This is my grandmother."
+     },
+     {
+      "q": "What does Lily do at the end?",
+      "choices": [
+       "She writes her name on the bag.",
+       "She gives Sami the shoes.",
+       "She goes home by bus."
+      ],
+      "answer": "She writes her name on the bag.",
+      "why": "كتبت اسمها على الحقيبة كي لا تضيع مرة أخرى."
+     }
+    ],
+    "words": [
+     {
+      "en": "front row",
+      "ar": "الصف الأول"
+     },
+     {
+      "en": "flying",
+      "ar": "تطير"
+     },
+     {
+      "en": "clapping",
+      "ar": "تصفيق"
+     },
+     {
+      "en": "grandmother",
+      "ar": "جدة"
+     },
+     {
+      "en": "letters",
+      "ar": "حروف"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

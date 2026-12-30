@@ -1,0 +1,170 @@
+{
+ "doc": {
+  "title": "Being Polite",
+  "titleAr": "عبارات اللباقة",
+  "kind": "chunk",
+  "items": [
+   {
+    "en": "I'd like",
+    "ar": "أودّ",
+    "level": "A1",
+    "ex": "I'd like a glass of water, please.",
+    "exAr": "أودّ كأس ماء من فضلك.",
+    "noteAr": "ألطف من I want في كل مكان."
+   },
+   {
+    "en": "Would you mind",
+    "ar": "هل تمانع أن",
+    "level": "B1",
+    "ex": "Would you mind opening the window?",
+    "exAr": "هل تمانع أن تفتح النافذة؟",
+    "noteAr": "بعدها الفعل مع ing، والموافقة No, of course not."
+   },
+   {
+    "en": "I'm sorry to bother you.",
+    "ar": "آسف على الإزعاج.",
+    "level": "A2",
+    "ex": "I'm sorry to bother you. Is this seat free?",
+    "exAr": "آسف على الإزعاج. هل هذا المقعد شاغر؟",
+    "noteAr": "قبل طلب من شخص مشغول."
+   },
+   {
+    "en": "Thank you for your time.",
+    "ar": "شكرًا على وقتك.",
+    "level": "A2",
+    "ex": "Thank you for your time. I'll wait for your call.",
+    "exAr": "شكرًا على وقتك. سأنتظر اتصالك.",
+    "noteAr": "ختام ممتاز لمقابلة عمل."
+   },
+   {
+    "en": "You're welcome.",
+    "ar": "على الرحب والسعة.",
+    "level": "A1",
+    "ex": "Thanks for the ride! You're welcome.",
+    "exAr": "شكرًا على التوصيل! على الرحب والسعة.",
+    "noteAr": "الرد المعتاد على Thank you."
+   },
+   {
+    "en": "Don't worry about it.",
+    "ar": "لا تشغل بالك.",
+    "level": "A2",
+    "ex": "You broke a cup? Don't worry about it.",
+    "exAr": "كسرت كوبًا؟ لا تشغل بالك.",
+    "noteAr": "رد لطيف على الاعتذار."
+   },
+   {
+    "en": "I really appreciate it.",
+    "ar": "أقدّر لك ذلك كثيرًا.",
+    "level": "B1",
+    "ex": "You waited for me. I really appreciate it.",
+    "exAr": "لقد انتظرتني. أقدّر لك ذلك كثيرًا.",
+    "noteAr": "أدفأ من Thank you وحدها."
+   },
+   {
+    "en": "Excuse me, may I get past?",
+    "ar": "عفوًا، هل تسمح لي بالمرور؟",
+    "level": "A2",
+    "ex": "Excuse me, may I get past? This is my stop.",
+    "exAr": "عفوًا، هل تسمح لي بالمرور؟ هذه محطتي.",
+    "noteAr": "Excuse me قبل الإزعاج، وSorry بعده."
+   },
+   {
+    "en": "After you.",
+    "ar": "تفضّل أنت أولًا.",
+    "level": "A2",
+    "ex": "The door is open. After you.",
+    "exAr": "الباب مفتوح. تفضّل أنت أولًا.",
+    "noteAr": "عند الأبواب والطوابير."
+   },
+   {
+    "en": "I'm afraid not.",
+    "ar": "للأسف لا.",
+    "level": "B1",
+    "ex": "Do you have a room for tonight? I'm afraid not.",
+    "exAr": "هل لديكم غرفة الليلة؟ للأسف لا.",
+    "noteAr": "لا خوف هنا؛ هي تلطيف لكلمة No."
+   },
+   {
+    "en": "That's very kind of you.",
+    "ar": "هذا لطف كبير منك.",
+    "level": "A2",
+    "ex": "You carried my bags. That's very kind of you.",
+    "exAr": "حملت حقائبي. هذا لطف كبير منك.",
+    "noteAr": "of you لا from you."
+   },
+   {
+    "en": "If it's not too much trouble,",
+    "ar": "إن لم يكن في ذلك مشقة،",
+    "level": "B1",
+    "ex": "If it's not too much trouble, could you print this?",
+    "exAr": "إن لم يكن في ذلك مشقة، هل تطبع هذا؟",
+    "noteAr": "لطلب تعرف أنه سيكلف وقتًا."
+   },
+   {
+    "en": "I'd love to, but",
+    "ar": "يسعدني ذلك، لكن",
+    "level": "A2",
+    "ex": "I'd love to, but I'm working on Friday.",
+    "exAr": "يسعدني ذلك، لكني أعمل يوم الجمعة.",
+    "noteAr": "الرفض المهذب: رغبة ثم سبب."
+   },
+   {
+    "en": "Please, help yourself.",
+    "ar": "تفضّل، خذ ما تشاء.",
+    "level": "A2",
+    "ex": "There's plenty of cake. Please, help yourself.",
+    "exAr": "هناك كعك كثير. تفضّل، خذ ما تشاء.",
+    "noteAr": "للضيف مع الطعام، ولا علاقة لها بالمساعدة."
+   },
+   {
+    "en": "Sorry for the delay.",
+    "ar": "آسف على التأخير.",
+    "level": "A2",
+    "ex": "Sorry for the delay. I was away last week.",
+    "exAr": "آسف على التأخير. كنت مسافرًا الأسبوع الماضي.",
+    "noteAr": "في أول رسالة متأخرة."
+   },
+   {
+    "en": "No, thank you. I can manage.",
+    "ar": "لا، شكرًا. يمكنني تدبر الأمر.",
+    "level": "B1",
+    "ex": "No, thank you. I can manage with my cane.",
+    "exAr": "لا، شكرًا. أتدبر أمري بعصاي.",
+    "noteAr": "ترفض المساعدة بلا جفاء."
+   },
+   {
+    "en": "Could I take your arm?",
+    "ar": "هل أمسك بذراعك؟",
+    "level": "A2",
+    "ex": "Could I take your arm? It's easier for me.",
+    "exAr": "هل أمسك بذراعك؟ هذا أسهل لي.",
+    "noteAr": "تعلّم المرافق الطريقة التي تناسبك."
+   },
+   {
+    "en": "It was my fault.",
+    "ar": "كان الخطأ مني.",
+    "level": "A2",
+    "ex": "It was my fault. I wrote the wrong date.",
+    "exAr": "كان الخطأ مني. كتبت التاريخ الخطأ.",
+    "noteAr": "أقوى من Sorry لأنك تتحمل المسؤولية."
+   },
+   {
+    "en": "No offense, but",
+    "ar": "دون إساءة، لكن",
+    "level": "B2",
+    "ex": "No offense, but this coffee is terrible.",
+    "exAr": "دون إساءة، لكن هذه القهوة سيئة جدًا.",
+    "noteAr": "استعملها مع الأصدقاء فقط؛ قد تزيد الإساءة."
+   },
+   {
+    "en": "Make yourself at home.",
+    "ar": "البيت بيتك.",
+    "level": "B1",
+    "ex": "Come in and make yourself at home.",
+    "exAr": "تفضل، البيت بيتك.",
+    "noteAr": "مقابلها العربي مطابق في الروح."
+   }
+  ]
+ },
+ "log": []
+}

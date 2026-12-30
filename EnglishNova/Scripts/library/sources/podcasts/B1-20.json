@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Fourth Name",
+  "titleAr": "الاسم الرابع",
+  "lines": [
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "The project is due on Monday, and Oscar hasn't written a word.",
+    "ar": "موعد تسليم المشروع يوم الاثنين، ولم يكتب أوسكار كلمة."
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "Let's take his name off it.",
+    "ar": "لنحذف اسمه منه."
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "Before we've talked to him?",
+    "ar": "قبل أن نتحدث معه؟"
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "I sent him three messages!",
+    "ar": "أرسلت إليه ثلاث رسائل!"
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "What did they say?",
+    "ar": "ماذا كان فيها؟"
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "\"Where is your part?\" Then the same thing, in capital letters.",
+    "ar": "«أين الجزء الخاص بك؟». ثم الشيء نفسه بحروف كبيرة."
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "Would you answer that?",
+    "ar": "هل كنت سترد على ذلك؟"
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "Probably not. What do you suggest?",
+    "ar": "على الأرجح لا. ماذا تقترحين؟"
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "I'd say what we see, not what he is. \"We haven't got your part yet, and we're worried about Monday.\"",
+    "ar": "سأقول ما نراه، لا ما هو عليه. «لم يصلنا جزؤك بعد، ونحن قلقون بشأن يوم الاثنين»."
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "That's nicer than \"you're lazy\".",
+    "ar": "هذا ألطف من «أنت كسول»."
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "It's also something that he can't argue with. And then we ask a question.",
+    "ar": "وهو أيضًا شيء لا يستطيع مجادلته. ثم نطرح سؤالًا."
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "Such as?",
+    "ar": "مثل ماذا؟"
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "\"Is there something that's making it difficult?\"",
+    "ar": "«هل هناك ما يصعّب الأمر عليك؟»."
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "He's answered already! Look, he says that he didn't understand the topic, and he was embarrassed to say so.",
+    "ar": "لقد رد بالفعل! انظري، يقول إنه لم يفهم الموضوع وكان محرجًا من قول ذلك."
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "For three weeks? Poor Oscar!",
+    "ar": "ثلاثة أسابيع؟ مسكين أوسكار!"
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "He's asking whether he can do the drawings instead.",
+    "ar": "يسأل هل يمكنه أن ينجز الرسومات بدلًا من ذلك."
+   },
+   {
+    "speaker": "Lea",
+    "voice": "young-female",
+    "text": "Can he draw?",
+    "ar": "هل يجيد الرسم؟"
+   },
+   {
+    "speaker": "Finn",
+    "voice": "young-male",
+    "text": "He's just sent one. It's you and me, and I'm writing in capital letters.",
+    "ar": "أرسل واحدة للتو. إنها أنا وأنتِ، وأنا أكتب بحروف كبيرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was wrong with Finn's messages?",
+    "choices": [
+     "They sounded like an attack.",
+     "They were sent too late.",
+     "They had too many spelling mistakes."
+    ],
+    "answer": "They sounded like an attack.",
+    "why": "كانت حادة وبحروف كبيرة فلم يرد أوسكار."
+   },
+   {
+    "q": "What is Lea's advice?",
+    "choices": [
+     "Describe the problem, not the person.",
+     "Tell the teacher at once.",
+     "Do all the work yourselves."
+    ],
+    "answer": "Describe the problem, not the person.",
+    "why": "قالت I'd say what we see, not what he is."
+   },
+   {
+    "q": "Why had Oscar done nothing?",
+    "choices": [
+     "He hadn't understood the topic.",
+     "He had been in the hospital.",
+     "He disliked the other students."
+    ],
+    "answer": "He hadn't understood the topic.",
+    "why": "لم يفهم الموضوع وكان محرجًا من قول ذلك."
+   }
+  ],
+  "words": [
+   {
+    "en": "due on",
+    "ar": "موعد تسليمه"
+   },
+   {
+    "en": "lazy",
+    "ar": "كسول"
+   },
+   {
+    "en": "argue with",
+    "ar": "يجادل"
+   },
+   {
+    "en": "embarrassed",
+    "ar": "محرج"
+   },
+   {
+    "en": "instead",
+    "ar": "بدلًا من ذلك"
+   }
+  ]
+ },
+ "log": []
+}

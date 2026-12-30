@@ -1,0 +1,140 @@
+turtle|ar=سلحفاة
+airplane|ar=طائرة (أمريكية)
+relaxing|ar=مريح للأعصاب، مُهدّئ
+unlock|ar=يفتح (قفلًا)
+dislike|ar=لا يحب، يكره
+hiking|ar=المشي في الطبيعة
+marker|ar=قلم تخطيط
+coupon|exAr=يمكن للزبائن استخدام قسيمة التخفيض عند أي صندوق دفع.|ex=You can use this coupon at any checkout.|chunk=a discount coupon
+coupon|exAr=يمكنك استخدام هذه القسيمة عند أي صندوق دفع.
+envelope|ar=ظرف (للرسائل)|chunk=a stamped envelope|chunkAr=ظرف عليه طابع|ex=Put the letter in an envelope and write the address on it.|exAr=ضع الرسالة في ظرف واكتب العنوان عليه.
+grandson|ex=He taught his oldest grandson how to ride a horse.|exAr=علّم حفيده الأكبر كيف يركب الخيل.
+advertisement|ar=إعلان تجاري
+elbow|ar=مِرفق، كوع
+mat|ar=ممسحة أرجل، حصيرة
+skating|ar=التزلج (على الجليد أو بالعجلات)
+tasty|ar=لذيذ|exAr=طهت الخالة مريم وجبة لذيذة جدًا لنا.
+dessert|ar=حلوى بعد الطعام
+niece|chunkAr=يزور ابنة أخيه|chunk=visit his niece|exAr=أزور ابنة أخي كل يوم أحد بعد الظهر وأحضر لها كتب رسم.
+quiz|ex=We had to take a short quiz on today's vocabulary.|exAr=كان علينا أن نؤدي اختبارًا قصيرًا في مفردات اليوم.
+roommate|exAr=كثيرًا ما يبحث طلاب الجامعة عن رفيق سكن لتقاسم الإيجار.
+picnic|ar=نزهة (مع طعام)|exAr=أعددنا بعض الشطائر لنخرج في نزهة اليوم.
+sticky|ex=The melting ice cream left the child with sticky fingers.|exAr=جعلت المثلجات الذائبة أصابع الطفل لزجة.
+kindergarten|ar=روضة أطفال
+drawer|ar=دُرج
+textbook|ar=كتاب دراسي
+insect|ar=حشرة
+folder|ar=ملف، حافظة أوراق
+policeman|ar=شرطي
+greet|ar=يحيّي، يرحّب بـ
+nationality|ar=جنسية
+mug|ar=كوب كبير
+sticker|ar=ملصق صغير
+haircut|ar=قَصّة شعر
+feather|exAr=طاردت القطة الصغيرة ريشة ناعمة عبر سجادة غرفة الجلوس.
+squirrel|chunk=a gray squirrel|chunkAr=سنجاب رمادي|ex=A gray squirrel ran up the tree with a nut in its mouth.|exAr=ركض سنجاب رمادي صاعدًا الشجرة وفي فمه حبة جوز.
+sidewalk|ex=Walk on the sidewalk, not in the street.|exAr=امشِ على الرصيف لا في الشارع.
+mattress|ex=I sleep better on a firm mattress.|exAr=أنام أفضل على مرتبة متماسكة.
+bulb|ar=مصباح، لمبة
+freezer|ar=مجمّد، فريزر
+checkout|ar=مكان الدفع|chunkAr=عند مكان الدفع|ex=Please pay for your items at the checkout.|exAr=يرجى دفع ثمن مشترياتك عند مكان الدفع.
+granny|ar=جدة (في الحديث العائلي)|chunkAr=يزور جدته
+motel|ar=فندق صغير على الطريق
+playlist|exAr=أحب أن أنشئ قائمة تشغيل من المدونات الصوتية للرحلات الطويلة.
+pudding|exAr=أعدت الجدة أطباقًا من بودينغ الموز الكريمي للتحلية.
+yogurt|ar=زبادي|chunkAr=زبادي سادة|exAr=نأكل الزبادي السادة مع فواكه طازجة كل صباح.
+seafood|exAr=تشتهر هذه البلدة الساحلية بالمأكولات البحرية الطازجة.
+refrigerator|ar=ثلاجة (الاسم الكامل)
+cashier|ar=أمين الصندوق، كاشير
+ouch|ar=آي! (عند الألم)|chunk=Ouch, that hurts!|chunkAr=آي، هذا مؤلم!
+blond|ar=أشقر
+kite|chunkAr=يطيّر طائرة ورقية|exAr=أخذنا الأطفال إلى الشاطئ ليطيّروا طائرة ورقية.
+state|ar=حالة، دولة
+set|ar=يضبط (منبهًا أو جهازًا)
+general|ar=عام
+following|ar=عقب، بعد
+means|ar=وسيلة، طريقة
+within|ar=خلال، في غضون
+matter|ar=مسألة، أمر
+series|ar=سلسلة
+whether|exAr=لا أحد يعلم ما إذا كان القطار سيصل في موعده.
+major|ar=كبير، رئيسي|chunkAr=مشكلة كبيرة|exAr=أصبح تسرب المياه المفاجئ مشكلة كبيرة للمدرسة.
+political|ar=سياسي
+former|ar=سابق (في منصب)
+process|ex=Learning a language is a slow process.|exAr=تعلم اللغة عملية بطيئة.
+account|ar=حساب
+record|ar=سجل
+likely|ar=مرجّح، محتمل
+policy|ar=سياسة، قواعد متبعة
+private|ar=خاص
+security|ar=أمن
+sense|ar=حس، شعور
+average|ar=متوسط
+original|ar=أصلي
+worth|ar=يستحق|exAr=كانت هذه الرحلة الشاقة سيرًا على الأقدام تستحق الجهد حقًا.
+director|ar=مدير، مخرج
+relationship|ar=علاقة
+whatever|ar=أي شيء، مهما
+amount|ar=كمية، مقدار
+management|ar=إدارة
+range|ar=تشكيلة، نطاق
+review|ar=يراجع|chunkAr=يراجع العقد
+trade|ar=تجارة
+various|ar=متنوع، مختلف
+property|ar=عقار، ملكية|chunkAr=يشتري عقارًا
+involved|ar=مشارك، منخرط
+related|ar=مرتبط بـ
+stage|ar=مرحلة
+attack|ar=نوبة، هجوم
+code|ar=رمز
+decision|ar=قرار
+entire|ar=كامل، بأكمله
+loss|ar=خسارة، فقدان
+version|ar=إصدار، نسخة
+access|ar=إمكانية الدخول، صلاحية الوصول
+district|ar=منطقة، حي (في مدينة)
+track|ar=درب، مسار|exAr=اتبع هذا الدرب الترابي حتى تصل إلى بوابة المزرعة.
+effect|ar=أثر، تأثير|chunk=have an effect on|chunkAr=يؤثر في
+network|ar=شبكة
+committee|ar=لجنة
+conference|ar=مؤتمر
+expect|ar=يتوقع|chunkAr=يتوقع الوصول
+population|ar=عدد السكان
+treatment|ar=علاج
+credit|ar=رصيد، ائتمان
+previous|ar=سابق (الذي قبله)|exAr=اعتنى المستأجر السابق لدينا بالحديقة جيدًا.
+region|ar=منطقة، إقليم
+section|ar=قسم، جزء
+absolutely|ar=تمامًا، قطعًا
+construction|ar=بناء، تشييد
+movement|ar=حركة
+scene|ar=مشهد
+collection|ar=مجموعة (مقتنيات)
+knowledge|ar=معرفة
+particularly|ar=خصوصًا|chunkAr=مفيد للمبتدئين خصوصًا
+generally|ar=عمومًا، عادةً
+global|ar=عالمي
+judge|ar=قاضٍ
+material|ar=مادة
+opportunity|ar=فرصة
+insurance|ex=Does your travel insurance cover canceled flights?
+contract|ar=عقد|chunkAr=يوقّع عقدًا
+image|ar=صورة
+defense|ar=دفاع
+awesome|ar=مذهل، رائع جدًا
+commercial|exAr=سيستقبل المطار الجديد رحلات الشحن والرحلات التجارية معًا.
+organization|ar=منظمة، هيئة
+protect|ar=يحمي|chunkAr=يحمي البيئة
+damage|ex=The storm caused serious damage to our roof.
+direct|chunk=a direct train|chunkAr=قطار مباشر
+disease|ar=مرض|chunkAr=يقي من أمراض القلب
+highly|ar=جدًا، بدرجة كبيرة
+reality|ar=واقع، حقيقة|chunkAr=يواجه الواقع
+equipment|ar=معدات
+primary|ar=رئيسي، أساسي
+application|ar=طلب رسمي، تطبيق
+complex|ar=معقد
+condition|ar=حالة
+independent|chunk=become independent|chunkAr=يصبح مستقلًا
+fishing|exAr=يحب جدي الذهاب لصيد السمك في البحيرة في عطلات نهاية الأسبوع.
+primary|exAr=كان السبب الرئيسي لانتقاله أن يكون أقرب إلى عائلته.

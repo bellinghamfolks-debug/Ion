@@ -45,7 +45,7 @@ struct ExerciseRenderer: View {
 
         case .flashcard:
             VStack(spacing: 16) {
-                Text(L(exercise.answer))
+                SpokenEnglish(L(exercise.answer))
                     .font(.system(.largeTitle, design: .rounded).bold())
                     .environment(\.layoutDirection, .leftToRight)
                 Button {
@@ -139,7 +139,7 @@ private struct MatchPairsView: View {
         VStack(spacing: 12) {
             ForEach(words, id: \.self) { word in
                 HStack(spacing: 12) {
-                    Text(word)
+                    SpokenEnglish(word)
                         .font(.headline)
                         .environment(\.layoutDirection, .leftToRight)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -317,6 +317,9 @@ private struct SpeakExerciseView: View {
                 .accessibilityIdentifier("lesson.speakType")
             }
         }
+        // A lesson has several spoken items: each starts without the words heard for the one before.
+        .onAppear { speechService.resetTranscript() }
+        .id(exercise.id)
     }
 }
 

@@ -1,0 +1,92 @@
+{
+ "doc": {
+  "title": "Connected Speech: Contractions and Weak Have",
+  "titleAr": "الكلام المتصل: اختصارات الأفعال وصيغة have الضعيفة",
+  "introAr": "في المحادثات الإنجليزية السريعة، نادراً ما ينطق المتحدثون كلمة have بوضوح عندما تأتي بعد الأفعال الناقصة مثل should وcould. يسقط صوت الهاء تماماً، وتتحول الكلمة غالباً إلى صوت خفيف يشبه الفتحة أو يندمج مع الحرف السابق. يساعدك فهم هذه الأنماط على التقاط المعنى فور سماعه والتحدث بانسيابية طبيعية دون تكلف.",
+  "items": [
+   {
+    "full": "You should have told me earlier.",
+    "fast": "You shoulda told me earlier.",
+    "ar": "كان عليك أن تخبرني قبل ذلك.",
+    "tipAr": "تُدغم (should have) لتصبح (shoulda) مع سقوط صوت الهاء تماماً وتحول الكلمة إلى صوت علة خفيف."
+   },
+   {
+    "full": "We could have missed the flight.",
+    "fast": "We coulda missed the flight.",
+    "ar": "كان يمكن أن تفوتنا الرحلة.",
+    "tipAr": "تتحول (could have) إلى (coulda) مع سقوط صوتي الهاء والـ (v) قبل الحرف الساكن التالي."
+   },
+   {
+    "full": "I would have carried that heavy box for you.",
+    "fast": "I woulda carried that heavy box fer ya.",
+    "ar": "كنتُ سأحمل عنك ذلك الصندوق الثقيل.",
+    "tipAr": "تُلفظ (would have) كـ (woulda)، وتتحول (for you) إلى (fer ya) بصوت علة ضعيف."
+   },
+   {
+    "full": "They must have left their keys on the counter.",
+    "fast": "They musta left their keys on the counter.",
+    "ar": "لا بد أنهم تركوا مفاتيحهم على المنضدة.",
+    "tipAr": "تُختصر (must have) إلى (musta) بحذف صوت الهاء وصوت (v) لتسهيل الانتقال إلى الحرف الساكن التالي."
+   },
+   {
+    "full": "Salma might have taken the earlier bus.",
+    "fast": "Salma mighta taken the earlier bus.",
+    "ar": "قد تكون سلمى استقلت الحافلة الأبكر.",
+    "tipAr": "تندمج (might have) في مقطع واحد سريع يُلفظ (mighta)."
+   },
+   {
+    "full": "What have you done with the tape measure?",
+    "fast": "Whadduv ya done with the tape measure?",
+    "ar": "ماذا فعلت بشريط القياس؟",
+    "tipAr": "تتحول التاء في (What) إلى دال سريعة خفيفة وتلتصق بها (have) المخففة كـ (whadduv)، وتُلفظ (you) كـ (ya)."
+   },
+   {
+    "full": "You shouldn't have stayed awake until midnight.",
+    "fast": "You shouldna stayed awake until midnight.",
+    "ar": "ما كان ينبغي أن تسهر حتى منتصف الليل.",
+    "tipAr": "تسقط التاء وصوت الهاء من (shouldn't have) لتنطق الكلمتان معاً (shouldna)."
+   },
+   {
+    "full": "I wouldn't have noticed the mistake without your note.",
+    "fast": "I wouldna noticed the mistake withoutcher note.",
+    "ar": "ما كنتُ لأنتبه للخطأ لولا ملاحظتك.",
+    "tipAr": "تُلفظ (wouldn't have) كـ (wouldna)، وتندمج (without your) لتصبح (withoutcher)."
+   },
+   {
+    "full": "Where have you put the receipt?",
+    "fast": "Where've ya put the receipt?",
+    "ar": "أين وضعت الإيصال؟",
+    "tipAr": "تُختصر (have) إلى صوت (v) خفيف متصل بأداة الاستفهام، وتُخفف (you) إلى (ya)."
+   },
+   {
+    "full": "Tariq couldn't have repaired the printer so quickly.",
+    "fast": "Tariq couldna repaired the printer so quickly.",
+    "ar": "يستحيل أن يكون طارق قد أصلح الطابعة بهذه السرعة.",
+    "tipAr": "تُختصر (couldn't have) في النطق السريع المترابط إلى (couldna)."
+   },
+   {
+    "full": "Who would have thought it would rain in July?",
+    "fast": "Who woulda thought it'd rain in July?",
+    "ar": "من كان يظن أنها ستمطر في شهر يوليو؟",
+    "tipAr": "تُختصر (would have) إلى (woulda)، وتُدمج (it would) في لفظ واحد هو (it'd)."
+   },
+   {
+    "full": "You seem to have forgotten your umbrella.",
+    "fast": "You seem tuv forgotten yer umbrella.",
+    "ar": "يبدو أنك نسيت مظلتك.",
+    "tipAr": "تُلفظ (to have) بسرعة كـ (tuv) دون نطق الهاء، وتتحول (your) إلى (yer)."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Arabic translation in item 2 ('كنا قد نفوت الرحلة') was unnatural and literal for 'We could have missed the flight'.",
+    "Phonetic descriptions in tips referred vaguely to English /v/ as Arabic فاء without qualification.",
+    "Arabic translation in item 1 used 'في وقت أبكر' instead of the more natural 'قبل ذلك'."
+   ]
+  }
+ ]
+}

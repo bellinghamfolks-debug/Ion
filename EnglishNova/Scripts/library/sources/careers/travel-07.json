@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Shopping and paying",
+  "titleAr": "التسوق والدفع",
+  "lines": [
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Hi there. Are you after anything in particular?",
+    "ar": "مرحبًا. هل تبحث عن شيء معين؟"
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "A present for my wife. She likes wool, but nothing scratchy.",
+    "ar": "هدية لزوجتي. تحب الصوف، لكن ليس الخشن."
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Feel this scarf. It's from the islands in the north.",
+    "ar": "المس هذا الوشاح. إنه من الجزر الشمالية."
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "Oh, that's soft. What color is it?",
+    "ar": "آه، إنه ناعم. ما لونه؟"
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Dark green, with a thin gold line at each end.",
+    "ar": "أخضر داكن، مع خط ذهبي رفيع عند كل طرف."
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "She'd wear that. How much is it?",
+    "ar": "ستلبسه. كم سعره؟"
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Forty-five, but there's twenty percent off if you buy two.",
+    "ar": "خمسة وأربعون، لكن هناك خصم عشرون بالمئة إذا اشتريت اثنين."
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "I only have one wife.",
+    "ar": "ليس لي إلا زوجة واحدة."
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "You might have a mother.",
+    "ar": "قد تكون لك أم."
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "You're good at this! All right, two. Can she exchange it if she doesn't like it?",
+    "ar": "أنتِ بارعة في هذا! حسنًا، اثنان. هل يمكنها استبداله إن لم يعجبها؟"
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Within thirty days, with the receipt. Shall I wrap them?",
+    "ar": "خلال ثلاثين يومًا مع الإيصال. هل أغلفهما؟"
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "Please. Before I tap my card, could you tell me the total?",
+    "ar": "من فضلك. قبل أن أمرر بطاقتي، هل تخبرينني بالمجموع؟"
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "Seventy-two exactly. I'll turn the machine so you can hear it beep.",
+    "ar": "اثنان وسبعون تمامًا. سأدير الجهاز كي تسمع صوته."
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "Ninety minus eighteen, seventy-two. Good.",
+    "ar": "تسعون ناقص ثمانية عشر، اثنان وسبعون. جيد."
+   },
+   {
+    "speaker": "Seller",
+    "voice": "young-female",
+    "text": "You did that faster than my machine!",
+    "ar": "حسبتها أسرع من جهازي!"
+   },
+   {
+    "speaker": "Anwar",
+    "voice": "us-male",
+    "text": "I can't see the screen, so I always do the math. Which one's for my mother?",
+    "ar": "لا أرى الشاشة، لذا أحسبها دائمًا. أيهما لأمي؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What kind of present does Anwar want?",
+    "choices": [
+     "something warm and soft",
+     "something made of gold",
+     "something cheap"
+    ],
+    "answer": "something warm and soft",
+    "why": "زوجته تحب الصوف غير الخشن."
+   },
+   {
+    "q": "How does the seller persuade him to buy two?",
+    "choices": [
+     "She mentions his mother.",
+     "She lowers the price by half.",
+     "She says they are the last ones."
+    ],
+    "answer": "She mentions his mother.",
+    "why": "قالت مازحة إنه قد تكون له أم."
+   },
+   {
+    "q": "Why does he ask for the total first?",
+    "choices": [
+     "He wants to check it himself.",
+     "He has little cash.",
+     "He is in a hurry to catch his bus."
+    ],
+    "answer": "He wants to check it himself.",
+    "why": "لا يرى الشاشة، لذلك يحسب المبلغ قبل الدفع."
+   },
+   {
+    "q": "What does his wife need to exchange the scarf?",
+    "choices": [
+     "the receipt",
+     "the wrapping paper",
+     "his card"
+    ],
+    "answer": "the receipt",
+    "why": "الاستبدال خلال ثلاثين يومًا مع الإيصال."
+   }
+  ],
+  "words": [
+   {
+    "en": "wool",
+    "ar": "صوف"
+   },
+   {
+    "en": "scratchy",
+    "ar": "خشن على الجلد"
+   },
+   {
+    "en": "scarf",
+    "ar": "وشاح"
+   },
+   {
+    "en": "thin",
+    "ar": "رفيع"
+   },
+   {
+    "en": "exchange",
+    "ar": "يستبدل"
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال"
+   },
+   {
+    "en": "wrap",
+    "ar": "يغلف"
+   },
+   {
+    "en": "total",
+    "ar": "المجموع"
+   }
+  ],
+  "goalAr": "تسأل عن المقاس والسعر والإرجاع، وتدفع بأمان وتعرف المبلغ قبل الدفع.",
+  "phrases": [
+   {
+    "en": "Are you after anything in particular?",
+    "ar": "هل تبحث عن شيء معين؟"
+   },
+   {
+    "en": "Feel this scarf.",
+    "ar": "المس هذا الوشاح."
+   },
+   {
+    "en": "How much is it?",
+    "ar": "كم سعره؟"
+   },
+   {
+    "en": "twenty percent off",
+    "ar": "خصم عشرون بالمئة"
+   },
+   {
+    "en": "Can she exchange it",
+    "ar": "هل يمكنها استبداله"
+   },
+   {
+    "en": "Shall I wrap them?",
+    "ar": "هل أغلفهما؟"
+   },
+   {
+    "en": "could you tell me the total?",
+    "ar": "هل تخبرني بالمجموع؟"
+   },
+   {
+    "en": "Within thirty days",
+    "ar": "خلال ثلاثين يومًا"
+   }
+  ],
+  "roleplay": "You are buying a present and want to know the price, the color and the return rules before you pay; the tutor is the seller."
+ },
+ "log": []
+}

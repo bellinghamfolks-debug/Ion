@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Accessibility in software",
+  "titleAr": "سهولة الوصول في البرامج",
+  "lines": [
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "Your new app is beautiful, I'm told. Would you like to hear what I get?",
+    "ar": "يقال لي إن تطبيقكم الجديد جميل. هل تودين أن تسمعي ما يصلني أنا؟"
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "Please. I've never listened to it with a screen reader.",
+    "ar": "من فضلك. لم أستمع إليه قط بقارئ شاشة."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "Here's the first page: \"Button. Button. Button. Image. Button.\"",
+    "ar": "هذه الصفحة الأولى: «زر. زر. زر. صورة. زر»."
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "Oh no. Those are Home, Search, Messages and Profile.",
+    "ar": "يا إلهي. تلك هي الرئيسية والبحث والرسائل والملف الشخصي."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "To you, yes. To me they're four locked doors with no names.",
+    "ar": "بالنسبة إليك نعم. أما بالنسبة إليّ فهي أربعة أبواب مغلقة بلا أسماء."
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "We used icons to keep the page clean.",
+    "ar": "استخدمنا الأيقونات لتبقى الصفحة مرتبة."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "Keep the icons. Just give each one a label that my phone can read.",
+    "ar": "أبقوا الأيقونات. فقط أعطوا كل واحدة اسمًا يستطيع هاتفي قراءته."
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "Is that all? That's ten minutes of work.",
+    "ar": "هذا كل شيء؟ هذا عمل عشر دقائق."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "That's the easy part. When I send a message, nothing tells me it was sent.",
+    "ar": "هذا هو الجزء السهل. حين أرسل رسالة لا يخبرني شيء بأنها أُرسلت."
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "There's a little green tick.",
+    "ar": "تظهر علامة خضراء صغيرة."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "Which I can't hear. A short sound or the word \"sent\" would do.",
+    "ar": "وهي علامة لا أسمعها. يكفي صوت قصير أو كلمة «أُرسلت»."
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "I feel terrible. We tested it with thirty people.",
+    "ar": "أشعر بالسوء. لقد اختبرناه مع ثلاثين شخصًا."
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "How many of them were blind?",
+    "ar": "كم منهم كان كفيفًا؟"
+   },
+   {
+    "speaker": "Chloe",
+    "voice": "young-female",
+    "text": "None. Would you test the next version, and could we pay you for it?",
+    "ar": "ولا واحد. هل تختبر النسخة القادمة، وهل لنا أن ندفع لك مقابل ذلك؟"
+   },
+   {
+    "speaker": "Waleed",
+    "voice": "us-male",
+    "text": "Yes to both. Start by turning your screen off for five minutes. You'll find half the problems yourself.",
+    "ar": "نعم للأمرين. ابدئي بإطفاء شاشتك خمس دقائق، وستجدين نصف المشكلات بنفسك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Waleed hear only \"button\"?",
+    "choices": [
+     "The icons have no text labels.",
+     "His phone is too old.",
+     "The app is in another language."
+    ],
+    "answer": "The icons have no text labels.",
+    "why": "الأيقونات بلا أسماء يقرؤها قارئ الشاشة."
+   },
+   {
+    "q": "What does he say about the icons?",
+    "choices": [
+     "They can stay.",
+     "They should be bigger.",
+     "They must be removed."
+    ],
+    "answer": "They can stay.",
+    "why": "قال Keep the icons، والمطلوب إضافة اسم فقط."
+   },
+   {
+    "q": "What was missing from the company's test?",
+    "choices": [
+     "blind users",
+     "enough time",
+     "a good phone"
+    ],
+    "answer": "blind users",
+    "why": "اختبروه مع ثلاثين شخصًا ليس بينهم كفيف واحد."
+   },
+   {
+    "q": "What does he suggest she do first?",
+    "choices": [
+     "use the app without seeing the screen",
+     "call thirty new people",
+     "change the green color"
+    ],
+    "answer": "use the app without seeing the screen",
+    "why": "إطفاء الشاشة يجعلها تكتشف نصف المشكلات بنفسها."
+   }
+  ],
+  "words": [
+   {
+    "en": "screen reader",
+    "ar": "قارئ شاشة"
+   },
+   {
+    "en": "locked",
+    "ar": "مقفل"
+   },
+   {
+    "en": "icons",
+    "ar": "أيقونات"
+   },
+   {
+    "en": "label",
+    "ar": "تسمية"
+   },
+   {
+    "en": "tick",
+    "ar": "علامة صح"
+   },
+   {
+    "en": "tested",
+    "ar": "اختبر"
+   },
+   {
+    "en": "blind",
+    "ar": "كفيف"
+   },
+   {
+    "en": "version",
+    "ar": "نسخة"
+   }
+  ],
+  "goalAr": "تشرح لمطور لماذا لا يستطيع قارئ الشاشة استعمال صفحته، وتقترح إصلاحًا محددًا.",
+  "phrases": [
+   {
+    "en": "Would you like to hear what I get?",
+    "ar": "هل تود أن تسمع ما يصلني؟"
+   },
+   {
+    "en": "give each one a label",
+    "ar": "أعطِ كل واحد اسمًا"
+   },
+   {
+    "en": "nothing tells me it was sent",
+    "ar": "لا يخبرني شيء بأنها أُرسلت"
+   },
+   {
+    "en": "would do",
+    "ar": "يكفي"
+   },
+   {
+    "en": "How many of them were blind?",
+    "ar": "كم منهم كان كفيفًا؟"
+   },
+   {
+    "en": "Would you test the next version",
+    "ar": "هل تختبر النسخة القادمة"
+   },
+   {
+    "en": "Yes to both.",
+    "ar": "نعم للأمرين."
+   },
+   {
+    "en": "turning your screen off",
+    "ar": "إطفاء شاشتك"
+   }
+  ],
+  "roleplay": "You use a screen reader and an app has buttons without names; explain the problem and the fix to the tutor, who is the developer."
+ },
+ "log": []
+}

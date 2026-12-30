@@ -1,0 +1,84 @@
+twins|drop=موجودة twin
+boots|drop=موجودة boot
+quicker|drop=صيغة من quick
+eighth|ex=He finished eighth in the race.|exAr=أنهى السباق في المركز الثامن.
+twelve|ex=We have twelve cups in the kitchen.|exAr=لدينا اثنا عشر كوبًا في المطبخ.
+dense|ex=Nobody lives in the dense forest beyond the river.|exAr=لا أحد يسكن الغابة الكثيفة وراء النهر.
+solid|chunk=solid rock|chunkAr=صخر صلب|ex=They built the house on solid rock.|exAr=بنوا البيت على صخر صلب.
+fifth|ex=His fifth book is his best one.|exAr=كتابه الخامس هو أفضل كتبه.|chunk=his fifth book|chunkAr=كتابه الخامس
+grandparents|ex=My grandparents live with us.|exAr=يعيش جدي وجدتي معنا.|chunk=live with my grandparents|chunkAr=يعيش مع جده وجدته
+contribution|ex=Every small contribution helps the school.|exAr=كل مساهمة صغيرة تساعد المدرسة.|chunk=a small contribution|chunkAr=مساهمة صغيرة
+wag|chunk=wag a finger|chunkAr=يهزّ إصبعه محذرًا|ex=The teacher wagged a finger at the late students.|exAr=هزّت المعلمة إصبعها محذرة الطلاب المتأخرين.|ar=يهزّ (الذيل أو الإصبع)
+deeply|chunk=deeply grateful|chunkAr=ممتن بشدة|ex=We are deeply grateful for your help.|exAr=نحن ممتنون لمساعدتك بشدة.
+inefficient|ex=Doing everything on paper is slow and inefficient.|exAr=إنجاز كل شيء على الورق بطيء وغير فعّال.|chunk=slow and inefficient|chunkAr=بطيء وغير فعّال
+football|ex=He watches football with his friends every weekend.|exAr=يشاهد كرة القدم مع أصدقائه كل عطلة أسبوع.|chunk=watch football|chunkAr=يشاهد كرة القدم|ar=كرة القدم (بريطانية)
+soccer|ar=كرة القدم (أمريكية)
+sneakers|ex=He ran to school in his white sneakers.|exAr=ركض إلى المدرسة بحذائه الرياضي الأبيض.
+sailor|ex=My great-grandfather was a sailor on a wooden ship.|exAr=كان جد أبي بحّارًا على سفينة خشبية.
+contest|ex=Half the village took part in the singing contest.|exAr=شارك نصف القرية في مسابقة الغناء.
+hole|ex=Rain came in through a hole in the roof.|exAr=دخل المطر من ثقب في السقف.
+crocodile|ex=The guide told us to stay away from the crocodile.|exAr=طلب منا المرشد أن نبتعد عن التمساح.|chunk=a hungry crocodile|chunkAr=تمساح جائع
+fluency|ex=I read aloud every day to improve my fluency.|exAr=أقرأ بصوت عالٍ كل يوم لأحسّن طلاقتي.|chunk=improve my fluency|chunkAr=يحسّن طلاقته
+lot|ar=الكثير (مع a)
+plenty|ar=وفرة، الكثير
+hard|ar=صعب، صلب
+difficult|ar=صعب
+additional|ar=إضافي (زيادة على المطلوب)
+further|ar=إضافي، أبعد
+cool|ar=بارد باعتدال، رائع
+official|ar=رسمي (حكومي)
+formal|ar=رسمي (أسلوب أو لباس)
+diverse|ar=متنوع (من خلفيات مختلفة)
+unity|ar=وحدة، اتحاد
+unit|ar=وحدة (قياس أو درس)
+holy|ar=مقدّس (ديني)
+sacred|ar=مقدّس، له حرمة
+gigantic|ar=عملاق
+utmost|ar=أقصى (رسمية)
+maximum|ar=الحد الأقصى
+fairly|ar=إلى حد ما، بإنصاف
+somewhat|ar=بعض الشيء
+daily|ar=يومي (كل يوم)
+everyday|ar=يومي، معتاد
+annoy|ar=يزعج، يغيظ
+bother|ar=يزعج، يهتم بأن
+rapid|ar=سريع (تغيّر أو نمو)
+quick|ar=سريع، خاطف
+courageous|ar=شجاع، جريء
+bravery|ar=بسالة، شجاعة
+fantasy|ar=خيال (غير واقعي)
+imagination|ar=خيال، مخيلة
+opponent|ar=خصم (في مباراة أو نقاش)
+rival|ar=غريم، منافس
+touching|ar=مؤثر (في المشاعر)
+influential|ar=ذو نفوذ، مؤثر
+cookie|ar=كعكة محلاة، كوكيز
+visual|ar=بصري، مرئي
+optical|ar=بصري (متعلق بالضوء والعدسات)
+frighten|ar=يخيف، يُفزع
+modest|ar=متواضع، بسيط
+considerably|ar=كثيرًا، بشكل ملحوظ
+largely|ar=في معظمه، إلى حد كبير
+uncertain|ar=غير مؤكد
+absurd|ar=عبثي، غير منطقي
+ridiculous|ar=سخيف، مضحك
+abusive|ar=مسيء، مؤذٍ (بالكلام أو الفعل)
+offensive|ar=مسيء، جارح
+pitcher|ar=إبريق كبير، رامي الكرة
+amusing|ar=مضحك، مسلٍّ
+severity|ar=شدة، خطورة
+graveyard|ar=مقبرة (قديمة أو صغيرة)
+severely|ar=بشدة (ضرر أو ألم)
+applaud|ar=يصفّق إعجابًا
+clap|ar=يصفّق (بيديه)
+destiny|ar=قَدَر مكتوب
+daily|chunk=a daily walk|chunkAr=نزهة يومية|ex=My daily walk takes thirty minutes.|exAr=تستغرق نزهتي اليومية ثلاثين دقيقة.|ar=يومي (كل يوم)
+horse|chunk=a white horse|chunkAr=حصان أبيض
+ride|chunk=ride a camel|chunkAr=يركب جملًا|ex=We rode a camel in the desert.|exAr=ركبنا جملًا في الصحراء.
+positive|chunk=positive feedback|chunkAr=ردود إيجابية|ex=The new course got positive feedback from students.|exAr=لقيت الدورة الجديدة ردودًا إيجابية من الطلاب.
+facial|chunk=facial recognition|chunkAr=التعرف على الوجه|ex=The phone opens with facial recognition.|exAr=يُفتح الهاتف بالتعرف على الوجه.
+toothpaste|chunk=buy toothpaste|chunkAr=يشتري معجون أسنان
+shampoo|ex=Don't forget to pack the shampoo.|exAr=لا تنسَ أن تضع الشامبو في الحقيبة.
+gigantic|ar=عملاق، هائل الحجم
+means|chunk=by means of|chunkAr=بواسطة|ex=They crossed the river by means of a rope.|exAr=عبروا النهر بواسطة حبل.
+transport|ex=The ferry is the only means of transport to the island.|exAr=العبّارة وسيلة النقل الوحيدة إلى الجزيرة.

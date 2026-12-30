@@ -1,0 +1,108 @@
+pretty|ar=إلى حد كبير (غير رسمية)
+hit|ex=He hit the ball over the fence.|exAr=ضرب الكرة فعبرت فوق السياج.
+past|ar=إلى ما بعد (مكان)|chunk=walk past the bank|chunkAr=يمشي إلى ما بعد البنك|exAr=امشِ إلى ما بعد مكتب البريد ثم انعطف يمينًا.
+either|exAr=يمكننا إما أن نأكل في المنزل أو أن نذهب إلى مطعم.
+among|ar=بين (مجموعة)
+quite|ar=إلى حد ما، جدًا
+chance|ar=فرصة، احتمال
+clear|ar=واضح
+fight|ar=يكافح، يقاتل
+land|ar=أرض
+strong|ar=قوي|chunk=a strong man|chunkAr=رجل قوي|ex=You need to be strong to lift this table.|exAr=يجب أن تكون قويًا لترفع هذه الطاولة.
+similar|ar=متشابه، مشابه
+dead|ar=ميت، نافد الشحن (للبطارية)
+event|ar=حدث، فعالية
+member|ar=عضو
+middle|ar=منتصف، وسط
+perfect|ar=مثالي
+present|ar=هدية (في مناسبة)
+result|ar=نتيجة
+view|ar=إطلالة، منظر
+church|exAr=دقت أجراس الكنيسة عاليًا عند الغروب.
+ground|ar=سطح الأرض
+themselves|exAr=أعدّ الأطفال الفطور كله بأنفسهم.
+fall|ar=يسقط
+match|ar=مباراة
+natural|ar=طبيعي (من الطبيعة)
+style|ar=أسلوب، نمط
+amazing|ar=مذهل
+complete|ar=كامل
+itself|ar=نفسه (لغير العاقل)
+serious|ar=خطير، جدي
+article|ar=مقال
+choice|ar=خيار، اختيار
+continue|ar=يستمر، يواصل|chunkAr=يواصل العمل
+career|exAr=بدأ مسيرته المهنية معلمًا قبل عشرين عامًا.
+pick|ar=يختار، ينتقي|chunkAr=يختار لونًا
+seem|ar=يبدو|chunkAr=يبدو متعبًا
+sign|ar=لافتة، علامة
+situation|ar=موقف، وضع
+technology|exAr=تتيح التكنولوجيا الحديثة للناس العمل عن بُعد من المنزل.
+title|ar=عنوان (كتاب أو عمل)|exAr=نسيت عنوان الكتاب، لكن غلافه أزرق زاهٍ.
+below|ar=تحت، أدنى من
+offer|ar=يعرض
+truth|ar=حقيقة، صدق
+voice|ar=صوت (الإنسان)
+note|ar=ملاحظة مكتوبة
+recent|ar=حديث، من الفترة الأخيرة
+beat|ar=يهزم|chunkAr=يهزم خصمًا
+difference|ar=فرق، اختلاف|chunkAr=يميز الفرق
+double|ar=مزدوج، ضعف
+gas|ar=غاز|chunkAr=يغلق الغاز
+normal|ar=طبيعي، معتاد
+completely|ar=تمامًا، كليًا
+female|ar=أنثى
+nearly|ar=تقريبًا، على وشك
+certainly|ar=بالتأكيد
+sort|ar=نوع
+speed|exAr=قُد ببطء لأن الحد الأقصى للسرعة منخفض.
+kid|ar=طفل (غير رسمية)
+manager|ar=مدير
+ability|ar=قدرة
+coach|ar=مدرب رياضي|chunkAr=مدرب تنس
+wide|ar=عريض، واسع
+nobody|ar=لا أحد
+anymore|ar=لم يعد، بعد الآن
+active|ar=نشيط|chunkAr=يبقى نشيطًا
+none|ar=لا أحد من، ولا واحد
+fan|chunkAr=معجب متحمس
+competition|ar=مسابقة، منافسة
+glad|ar=مسرور
+necessary|ar=ضروري
+basic|ar=أساسي
+crime|ar=جريمة
+advice|ar=نصيحة
+award|ar=جائزة|chunkAr=يفوز بجائزة
+comment|ar=تعليق
+catch|ar=يلحق بـ، يمسك
+worse|exAr=تزداد حركة المرور سوءًا قرابة الخامسة مساءً.
+appear|ar=يبدو، يظهر
+engine|ar=محرك
+serve|ar=يقدّم (طعامًا أو خدمة)
+traffic|ar=حركة المرور، ازدحام
+wonderful|ar=رائع، بهيج
+score|ar=نتيجة المباراة، نقاط
+smart|ar=ذكي
+fashion|chunkAr=رائج في الموضة
+enter|ar=يدخل
+advantage|ar=ميزة، أفضلية
+gift|ar=هدية
+prison|ar=سجن|chunkAr=يدخل السجن
+stone|ar=حجر
+van|ar=شاحنة صغيرة مغلقة|chunkAr=شاحنة توصيل
+copy|ar=نسخة
+birth|chunkAr=تاريخ الميلاد|exAr=اكتب اسمك الكامل وتاريخ ميلادك.
+dear|exAr=أحمد صديق عزيز جدًا عليّ.
+guide|ar=مرشد، دليل
+assistant|chunk=a teaching assistant|chunkAr=مساعد مدرّس|ex=My assistant will send you the details today.|exAr=سيرسل لك مساعدي التفاصيل اليوم.
+electric|ar=كهربائي
+pair|ar=زوج (شيئان معًا)|exAr=أحتاج إلى زوج نظيف من الجوارب للنادي الرياضي.
+path|ar=ممر، درب
+afraid|ar=خائف|chunkAr=خائف من الطيران
+terrible|ar=فظيع
+ancient|ar=قديم جدًا
+download|ar=ينزّل (من الإنترنت)
+hero|ar=بطل|exAr=أصبح الطيار بطلًا وطنيًا بعد أن هبط بالطائرة المتضررة بسلام.
+lawyer|ar=محامٍ|chunkAr=يستشير محاميًا
+leader|chunk=the team leader
+mind|ar=عقل، رأي (change your mind)

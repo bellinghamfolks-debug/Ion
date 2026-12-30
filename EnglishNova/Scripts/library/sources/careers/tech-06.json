@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Remote collaboration",
+  "titleAr": "العمل الجماعي عن بُعد",
+  "lines": [
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Ben, your lips may be moving, but I can't hear a thing.",
+    "ar": "بن، ربما تتكلم، لكني لا أسمع شيئًا."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "Sorry! I was on mute. I've just given a brilliant two-minute speech.",
+    "ar": "آسف! كان صوتي مكتومًا. ألقيت للتو خطابًا رائعًا من دقيقتين."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "What a loss. Give me the one-sentence version.",
+    "ar": "يا للخسارة. أعطني نسخة من جملة واحدة."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "The third chapter needs a new beginning.",
+    "ar": "الفصل الثالث يحتاج إلى بداية جديدة."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Which version are you reading? The file from Monday or from last night?",
+    "ar": "أي نسخة تقرأ؟ ملف الاثنين أم ملف الليلة الماضية؟"
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "The one called \"final\".",
+    "ar": "الملف المسمى «نهائي»."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "That's the oldest one! The newest is called \"final four\".",
+    "ar": "هذا أقدمها! الأحدث اسمه «نهائي أربعة»."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "We need a better system. I've spent the morning correcting a dead file.",
+    "ar": "نحتاج إلى نظام أفضل. أمضيت الصباح أصحح ملفًا ميتًا."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "How about putting the date first, and deleting the old ones?",
+    "ar": "ما رأيك أن نضع التاريخ أولًا ونحذف القديم؟"
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "Don't delete them, just move them to a folder called \"Old\".",
+    "ar": "لا تحذفيها، انقليها فقط إلى مجلد اسمه «قديم»."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "Fine. And only one of us edits at a time?",
+    "ar": "حسنًا. ولا يعدّل إلا واحد منا في كل مرة؟"
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "You take the mornings, and I'll take the afternoons. You're three hours ahead anyway.",
+    "ar": "لك الصباح ولي ما بعد الظهر. أنتِ تسبقينني بثلاث ساعات على كل حال."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "When you finish, leave me a note. Two lines are enough.",
+    "ar": "حين تنتهي اترك لي ملاحظة. سطران يكفيان."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "uk-male",
+    "text": "\"Dear Yara, I fixed the comma. Goodnight.\"",
+    "ar": "«عزيزتي يارا، أصلحت الفاصلة. تصبحين على خير»."
+   },
+   {
+    "speaker": "Yara",
+    "voice": "us-female",
+    "text": "That's one line too long, but yes. I'll write down what we agreed and send it now.",
+    "ar": "هذا أطول بسطر، لكن نعم. سأكتب ما اتفقنا عليه وأرسله الآن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Yara miss Ben's first words?",
+    "choices": [
+     "His microphone was off.",
+     "She was reading a file.",
+     "The call had not started."
+    ],
+    "answer": "His microphone was off.",
+    "why": "كان صوته مكتومًا."
+   },
+   {
+    "q": "What had Ben been doing all morning?",
+    "choices": [
+     "working on the wrong file",
+     "writing chapter four",
+     "looking for his old notes"
+    ],
+    "answer": "working on the wrong file",
+    "why": "كان يصحح أقدم نسخة وهو يظنها النهائية."
+   },
+   {
+    "q": "Where will the old files go?",
+    "choices": [
+     "to a separate folder",
+     "to the bin",
+     "to Ben's computer"
+    ],
+    "answer": "to a separate folder",
+    "why": "طلب ألا تُحذف بل تُنقل إلى مجلد اسمه قديم."
+   },
+   {
+    "q": "How will they avoid working at the same time?",
+    "choices": [
+     "They will use different parts of the day.",
+     "They will write different chapters.",
+     "They will work on different days of the week."
+    ],
+    "answer": "They will use different parts of the day.",
+    "why": "يارا صباحًا وبن بعد الظهر."
+   }
+  ],
+  "words": [
+   {
+    "en": "mute",
+    "ar": "كتم الصوت"
+   },
+   {
+    "en": "version",
+    "ar": "نسخة"
+   },
+   {
+    "en": "chapter",
+    "ar": "فصل"
+   },
+   {
+    "en": "correcting",
+    "ar": "يصحح"
+   },
+   {
+    "en": "edits",
+    "ar": "يعدّل"
+   },
+   {
+    "en": "ahead",
+    "ar": "متقدم"
+   },
+   {
+    "en": "note",
+    "ar": "ملاحظة"
+   },
+   {
+    "en": "comma",
+    "ar": "فاصلة"
+   }
+  ],
+  "goalAr": "تتعامل مع مكالمة عمل عن بُعد: صوت مكتوم، وملف خاطئ، واتفاق مكتوب.",
+  "phrases": [
+   {
+    "en": "I can't hear a thing",
+    "ar": "لا أسمع شيئًا"
+   },
+   {
+    "en": "I was on mute.",
+    "ar": "كان صوتي مكتومًا."
+   },
+   {
+    "en": "Which version are you reading?",
+    "ar": "أي نسخة تقرأ؟"
+   },
+   {
+    "en": "We need a better system.",
+    "ar": "نحتاج إلى نظام أفضل."
+   },
+   {
+    "en": "How about putting the date first",
+    "ar": "ما رأيك أن نضع التاريخ أولًا"
+   },
+   {
+    "en": "only one of us edits at a time",
+    "ar": "لا يعدّل إلا واحد منا في كل مرة"
+   },
+   {
+    "en": "leave me a note",
+    "ar": "اترك لي ملاحظة"
+   },
+   {
+    "en": "what we agreed",
+    "ar": "ما اتفقنا عليه"
+   }
+  ],
+  "roleplay": "You and a colleague in another country keep editing the same file; agree on simple rules with the tutor, who is that colleague."
+ },
+ "log": []
+}

@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Page Four",
+  "titleAr": "الصفحة الرابعة",
+  "lines": [
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "As you know, prices are going up everywhere. From May, the rent will be nine hundred.",
+    "ar": "كما تعلمين، الأسعار ترتفع في كل مكان. من مايو سيكون الإيجار تسعمئة."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "That's a hundred and fifty more than I pay now.",
+    "ar": "هذا أكثر مما أدفعه الآن بمئة وخمسين."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "It's the market, I'm afraid.",
+    "ar": "إنه السوق للأسف."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "I looked at the market. Similar apartments on this street cost between seven-eighty and eight-twenty.",
+    "ar": "لقد نظرت إلى السوق. الشقق المشابهة في هذا الشارع بين سبعمئة وثمانين وثمانمئة وعشرين."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "Those are smaller.",
+    "ar": "تلك أصغر."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "By one square meter. And they've got windows that close.",
+    "ar": "بمتر مربع واحد. ونوافذها تُغلق."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "You never told me about the window.",
+    "ar": "لم تخبريني بأمر النافذة قط."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "I wrote to you in October, in December and in February. I've brought copies.",
+    "ar": "كتبت إليك في أكتوبر وديسمبر وفبراير. وأحضرت نسخًا."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "Ah. I see.",
+    "ar": "آه. فهمت."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "I like living here, and I've never paid late. I'd like to suggest something.",
+    "ar": "أحب السكن هنا ولم أتأخر في الدفع قط. وأود أن أقترح شيئًا."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "Go ahead.",
+    "ar": "تفضلي."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "If you fix the window, I'll pay eight hundred, and I'll sign for two years.",
+    "ar": "إن أصلحت النافذة فسأدفع ثمانمئة وأوقّع لسنتين."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "Two years? Most people leave after one.",
+    "ar": "سنتين؟ معظم الناس يغادرون بعد سنة."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "I know. That costs you a month of empty rooms each time. It's on page four.",
+    "ar": "أعرف. ويكلفك ذلك شهرًا من الشقة الخالية كل مرة. إنه في الصفحة الرابعة."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "You've made a page four?",
+    "ar": "أعددتِ صفحة رابعة؟"
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "There's a graph.",
+    "ar": "فيها رسم بياني."
+   },
+   {
+    "speaker": "Landlord",
+    "voice": "us-male",
+    "text": "Eight hundred and ten, and I'll fix the kitchen faucet as well.",
+    "ar": "ثمانمئة وعشرة، وسأصلح صنبور المطبخ أيضًا."
+   },
+   {
+    "speaker": "Ms. Ortiz",
+    "voice": "us-female",
+    "text": "Done. I had the faucet on page five.",
+    "ar": "اتفقنا. كان الصنبور في الصفحة الخامسة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How did Ms. Ortiz prepare?",
+    "choices": [
+     "She compared prices and kept records.",
+     "She asked a lawyer to come.",
+     "She found a new apartment."
+    ],
+    "answer": "She compared prices and kept records.",
+    "why": "قارنت أسعار الشارع وأحضرت نسخ رسائلها."
+   },
+   {
+    "q": "What does she offer the landlord?",
+    "choices": [
+     "to stay for two years",
+     "to repair the window herself",
+     "to pay in cash"
+    ],
+    "answer": "to stay for two years",
+    "why": "عرضت أن توقع لسنتين."
+   },
+   {
+    "q": "What rent do they agree on?",
+    "choices": [
+     "810",
+     "900",
+     "750"
+    ],
+    "answer": "810",
+    "why": "قال Eight hundred and ten فوافقت."
+   }
+  ],
+  "words": [
+   {
+    "en": "rent",
+    "ar": "إيجار"
+   },
+   {
+    "en": "similar",
+    "ar": "مشابه"
+   },
+   {
+    "en": "copies",
+    "ar": "نسخ"
+   },
+   {
+    "en": "suggest",
+    "ar": "يقترح"
+   },
+   {
+    "en": "sign",
+    "ar": "يوقّع"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,169 @@
+!The Listener|المُصغية|هانا مهندسة صوت كفيفة ترمم التسجيلات القديمة. وفي شريط لحفلة عائلية تسمع شيئًا لم ينتبه إليه أحد منذ ثلاثين سنة.
+@b05-1|A Birthday in 1994|عيد ميلاد عام 1994
+=Hannah:usf, Mr. Cole:usm, Theo:ym
+Hannah: My name is Hannah Marsh. I've been blind since I was four, and I repair old recordings for a living. | اسمي هانا مارش. كفيفة منذ كنت في الرابعة، وأكسب رزقي من ترميم التسجيلات القديمة.
+Hannah: People bring me the voices of their grandparents in shoeboxes. I take away the noise and give the voices back. | يحضر الناس إليّ أصوات أجدادهم في علب أحذية. أزيل الضجيج وأعيد إليهم الأصوات.
+Hannah: Mr. Cole came on a wet Monday. He walked quickly, but he stopped for a moment before he sat down. | جاء السيد كول يوم اثنين ماطر. كان يمشي مسرعًا، لكنه توقف لحظة قبل أن يجلس.
+Mr. Cole: It's my sister's birthday party. She's turning forty next month, and I'd like to surprise her. | إنه حفل عيد ميلاد أختي. ستبلغ الأربعين الشهر القادم وأود أن أفاجئها.
+Hannah: That's a lovely idea. Who's on the tape? | فكرة جميلة. من في الشريط؟
+Mr. Cole: All of us. My parents, my sister and me. It was the last party we had in that house. | كلنا. والداي وأختي وأنا. كان آخر حفل لنا في ذلك البيت.
+Hannah: Why the last one? | ولماذا الأخير؟
+Mr. Cole: There was a robbery that night, and my father lost everything. It doesn't matter now. | وقعت سرقة تلك الليلة، وخسر أبي كل شيء. لم يعد ذلك يهم الآن.
+Hannah: He said that it didn't matter, but his voice went up at the end. Voices do that when something matters a lot. | قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. هكذا تفعل الأصوات حين يكون الأمر مهمًا جدًا.
+Theo: Shall I put it on the machine? | هل أضعه على الجهاز؟
+Hannah: That's Theo, my assistant. He reads the labels, and I do the listening. | هذا ثيو مساعدي. يقرأ هو الملصقات وأتولى أنا الإصغاء.
+Hannah: We played the first minute. A little girl was laughing, a dog was barking, and somebody dropped a glass. | شغلنا الدقيقة الأولى. كانت طفلة تضحك وكلب ينبح وأحدهم أسقط كأسًا.
+Mr. Cole: That's Rex! I'd forgotten his bark. | هذا ركس! كنت قد نسيت نباحه.
+Hannah: Come back on Friday, Mr. Cole. I'll have it ready for you. | عد يوم الجمعة يا سيد كول. سيكون جاهزًا.
+Hannah: He shook my hand and left. I put on my headphones, and I had no idea what I was about to hear. | صافحني وغادر. وضعت سماعتي ولم تكن لدي أدنى فكرة عما أوشك أن أسمعه.
+Theo: What are you smiling at? | على ماذا تبتسمين؟
+Hannah: The dog. He's the only one at that party who isn't pretending. | على الكلب. إنه الوحيد في ذلك الحفل الذي لا يتظاهر.
+?What does Hannah do for a living?|She restores old recordings.|She organizes birthday parties.|She teaches blind children.|قالت I repair old recordings for a living.
+?Why does Mr. Cole want the tape repaired?|as a surprise for his sister|to give it to the police|to remember his dog|ستبلغ أخته الأربعين ويريد أن يفاجئها.
+?How does Hannah know the robbery still matters to him?|His voice rises at the end.|He starts to cry.|He refuses to sit down.|لاحظت أن صوته ارتفع في آخر الجملة.
++blind|كفيف
++robbery|سرقة
++assistant|مساعد
++barking|ينبح
++pretending|يتظاهر
+@b05-2|The Missing Clock|الساعة الغائبة
+=Hannah:usf, Theo:ym
+Hannah: The first thing I do with any recording is learn the room. | أول ما أفعله بأي تسجيل هو أن أتعرف على الغرفة.
+Hannah: A kitchen rings, and a bedroom swallows sound. This was a dining room with a wooden floor and a big clock. | المطبخ يرن وغرفة النوم تبتلع الصوت. كانت هذه غرفة طعام بأرضية خشبية وساعة كبيرة.
+Theo: How can you tell that the clock was big? | كيف تعرفين أن الساعة كانت كبيرة؟
+Hannah: It's slow and deep. A small clock talks like a nervous person. | إنها بطيئة وعميقة. الساعة الصغيرة تتكلم كشخص متوتر.
+Hannah: I worked through the party minute by minute: the cake, the candles, a song in the wrong key. | مررت على الحفل دقيقة دقيقة: الكعكة والشموع وأغنية بنغمة خاطئة.
+Hannah: At the end, the family goes out into the garden to see the fireworks, and nobody turns off the tape. | في النهاية تخرج العائلة إلى الحديقة لمشاهدة الألعاب النارية ولا يوقف أحد الشريط.
+Theo: Then there's nothing on it after that? | ألا يوجد شيء بعد ذلك إذن؟
+Hannah: Twenty minutes of an empty room. Most people would stop there. | عشرون دقيقة من غرفة خالية. معظم الناس كانوا سيتوقفون هنا.
+Hannah: I don't, because empty rooms are never really empty. | أما أنا فلا، لأن الغرف الخالية ليست خالية حقًا أبدًا.
+Hannah: I turned the volume up. The fireworks were far away. The clock was going: tock, tock, tock. | رفعت الصوت. كانت الألعاب النارية بعيدة، والساعة مستمرة: توك، توك، توك.
+Hannah: And then the clock stopped. | ثم توقفت الساعة.
+Theo: Maybe it broke. | ربما تعطلت.
+Hannah: That's what I thought. But forty seconds later, it started again, and it was softer. | هذا ما ظننته. لكنها بعد أربعين ثانية عادت، وكان صوتها أخفت.
+Theo: Softer? How does a clock get softer? | أخفت؟ كيف يخفت صوت ساعة؟
+Hannah: It doesn't, unless something is standing between it and the microphone. | لا يخفت إلا إذا وقف شيء بينها وبين الميكروفون.
+Theo: Hannah, the hair on my arms is standing up. | هانا، شعر ذراعي واقف.
+Hannah: Someone came into that room while the family was outside. And look what the dog did. | دخل أحدهم تلك الغرفة والعائلة في الخارج. وانظر ماذا فعل الكلب.
+Theo: I didn't hear the dog. | لم أسمع الكلب.
+Hannah: No. That's the interesting part. Rex barked at everyone that evening, and he didn't bark at this person. | صحيح. وهذا هو المثير للاهتمام. نبح ركس على الجميع تلك الليلة، ولم ينبح على هذا الشخص.
+?How does Hannah know that the clock is big?|by its slow, deep sound|by Mr. Cole's description|by a photograph of the room|قالت إن صوتها بطيء وعميق.
+?What made the clock sound softer?|Someone stood in front of it.|The battery was weak.|The tape was damaged.|وقف شيء بينها وبين الميكروفون.
+?What does the dog's silence suggest?|He knew the person.|He was asleep in the garden.|He was afraid of fireworks.|نبح على الجميع إلا هذا الشخص، إذن كان يعرفه.
++candles|شموع
++fireworks|ألعاب نارية
++swallows|يبتلع
++volume|مستوى الصوت
++nervous|متوتر
+@b05-3|Three Steps and a Song|ثلاث خطوات ولحن
+=Hannah:usf, Theo:ym, Mr. Cole:usm
+Hannah: I didn't sleep much that night. I kept hearing the space around those footsteps. | لم أنم كثيرًا تلك الليلة. ظللت أسمع الفراغ حول تلك الخطوات.
+Hannah: In the morning, I cleaned the twenty minutes again, more carefully than I've ever cleaned anything. | في الصباح نظفت العشرين دقيقة مرة أخرى بعناية لم أبذلها في شيء من قبل.
+Theo: I can hear them now. Step, step, and then a kind of scratch. | أسمعها الآن. خطوة، خطوة، ثم ما يشبه الخدش.
+Hannah: One foot is dragging. This person had a bad leg, or a bad shoe. | إحدى القدمين تنجرّ. كانت لدى هذا الشخص ساق مصابة أو حذاء تالف.
+Theo: And what's that at the end, just before the door closes? | وما ذلك في النهاية قبل أن يُغلق الباب مباشرة؟
+Hannah: Humming. Four notes, going down. He didn't even know that he was doing it. | دندنة. أربع نغمات هابطة. لم يكن يدري حتى أنه يفعلها.
+Hannah: I should explain something. I'm paid to repair tapes, not to open old wounds. | عليّ أن أوضح شيئًا. أنا أتقاضى أجرًا على إصلاح الأشرطة، لا على فتح الجراح القديمة.
+Theo: But you can't just give it back and say nothing! | لكن لا يمكنك أن تعيديه ولا تقولي شيئًا!
+Hannah: Can't I? If you found a stranger's diary, would you read it to him? | ألا يمكنني؟ لو وجدت مذكرات شخص غريب، هل كنت ستقرؤها عليه؟
+Theo: If it told him who had robbed his father, then yes. | لو كانت تخبره بمن سرق أباه فنعم.
+Hannah: On Friday, Mr. Cole came early. I gave him the party, clean and bright, and he cried a little. | يوم الجمعة جاء السيد كول مبكرًا. أعطيته الحفل نقيًا وواضحًا فبكى قليلًا.
+Mr. Cole: It's as if somebody opened a window. How much do I owe you? | كأن أحدًا فتح نافذة. بكم أنا مدين لك؟
+Hannah: Before we talk about money, may I ask you a strange question? Did anyone in your family limp? | قبل أن نتحدث عن المال، هل لي بسؤال غريب؟ هل كان في عائلتك من يعرج؟
+Hannah: He took so long to answer that I heard the traffic lights change outside. | تأخر في الإجابة حتى إنني سمعت إشارة المرور تتغير في الخارج.
+Mr. Cole: My uncle Frank. He hurt his knee on a motorcycle. Why? | عمي فرانك. أصيبت ركبته في حادث دراجة نارية. لماذا؟
+Hannah: Was he at the party? | هل كان في الحفل؟
+Mr. Cole: No. He told us that he was three hundred miles away. | لا. قال لنا إنه على بعد ثلاثمئة ميل.
+?What two things does Hannah notice about the visitor?|a dragging foot and a tune|a deep voice and a cough|heavy boots and a ring of keys|سمعت قدمًا تنجر ودندنة من أربع نغمات.
+?Why does Hannah hesitate?|She doesn't want to cause pain.|She wants to be paid first.|She isn't sure the tape is real.|قالت إن عملها ليس فتح الجراح القديمة.
+?What did Uncle Frank say about that night?|that he was far away|that he had seen the thief|that he was ill in bed|قال إنه كان على بعد ثلاثمئة ميل.
++footsteps|خطوات
++dragging|ينجرّ
++humming|دندنة
++owe|يدين بـ
++limp|يعرج
+@b05-4|Uncle Frank|العم فرانك
+=Hannah:usf, Mr. Cole:usm, Frank:usm
+Hannah: Mr. Cole asked me to come with him. He said that he no longer trusted his own ears. | طلب مني السيد كول أن أذهب معه. قال إنه لم يعد يثق بأذنيه.
+Hannah: Frank Cole lived above a music shop, two towns away. He was eighty-one. | كان فرانك كول يسكن فوق محل للآلات الموسيقية على بعد بلدتين. كان في الحادية والثمانين.
+Hannah: I heard him come to the door: step, step, scratch. Thirty years hadn't changed the rhythm. | سمعته يأتي إلى الباب: خطوة، خطوة، خدش. لم تغير ثلاثون سنة الإيقاع.
+Frank: Peter! You should have called. I'd have bought a cake. | بيتر! كان عليك أن تتصل. كنت سأشتري كعكة.
+Mr. Cole: This is Hannah. She's been repairing a tape for me. The one from Anna's birthday. | هذه هانا. كانت ترمم لي شريطًا. شريط عيد ميلاد آنا.
+Hannah: The old man's breathing changed. It was only a small thing, like a page turning. | تغير تنفس العجوز. كان شيئًا بسيطًا كصفحة تُقلب.
+Frank: Was there a tape? | هل كان هناك شريط؟
+Mr. Cole: It was still running when we went outside. | كان ما زال يعمل حين خرجنا.
+Hannah: Nobody said anything else. I put the player on the table and let the room speak. | لم يقل أحد شيئًا آخر. وضعت الجهاز على الطاولة وتركت الغرفة تتكلم.
+Hannah: Tock, tock. Step, step, scratch. And then the four little notes, going down. | توك، توك. خطوة، خطوة، خدش. ثم النغمات الأربع الصغيرة الهابطة.
+Frank: I still do that, you know. My wife used to throw a shoe at me. | ما زلت أفعل ذلك كما تعلم. كانت زوجتي ترميني بحذاء.
+Mr. Cole: Dad lost the shop, Uncle Frank. He worked nights until he died. Why? | خسر أبي المحل يا عم فرانك. ظل يعمل ليلًا حتى مات. لماذا؟
+Frank: You think that I took the money. | تظن أنني أخذت المال.
+Mr. Cole: You were in the room! | كنت في الغرفة!
+Frank: I was. But listen again, boy. Ask your friend here what she doesn't hear. | كنت فيها. لكن استمع مرة أخرى يا بني. اسأل صديقتك هذه عما لا تسمعه.
+Hannah: I played it once more, and I felt my face go hot, because he was right. | شغلته مرة أخرى وشعرت بوجهي يحمر، لأنه كان على حق.
+Hannah: There was no drawer. There was no key, no metal, no paper. He had come in, stood by the clock and left. | لم يكن هناك درج. لا مفتاح ولا معدن ولا ورق. دخل ووقف عند الساعة ثم غادر.
+Frank: The safe was already empty when I got there. I came to put money in it, not to take it out. | كانت الخزنة فارغة حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها.
+?How does Hannah recognize Frank?|by the way he walks|by the smell of the shop|by his laugh|سمعت الإيقاع نفسه: خطوة، خطوة، خدش.
+?What important sound is missing from the tape?|the safe being opened|the clock on the wall|the family in the garden|لا صوت درج ولا مفتاح ولا مال.
+?What does Frank say he wanted to do?|to give money|to steal a clock|to surprise Anna|قال إنه جاء ليضع المال لا ليأخذه.
++trusted|يثق
++rhythm|إيقاع
++drawer|درج
++safe|خزنة
++empty|فارغ
+@b05-5|What the Father Did|ما فعله الأب
+=Hannah:usf, Mr. Cole:usm, Frank:usm
+Frank: Sit down, Peter. I promised your father I'd never tell you, but he's gone, and I'm not far behind him. | اجلس يا بيتر. وعدت أباك ألا أخبرك أبدًا، لكنه رحل ولست بعيدًا عن اللحاق به.
+Hannah: He poured three glasses of water, and his hand was steady now. | صب ثلاثة أكواب ماء، وكانت يده ثابتة الآن.
+Frank: There was no robbery. The shop had been losing money for two years. | لم تكن هناك سرقة. كان المحل يخسر المال منذ سنتين.
+Mr. Cole: That's not possible. We had parties. We had a new car. | هذا غير ممكن. كنا نقيم الحفلات. وكانت لدينا سيارة جديدة.
+Frank: That's where the money went. He couldn't bear to let you children see that he was failing. | هناك ذهب المال. لم يحتمل أن تعرفوا أنتم الأطفال أنه يفشل.
+Hannah: I thought about the party, and about the father's laugh, which had been half a second too late all evening. | فكرت في الحفل وفي ضحكة الأب التي كانت تتأخر نصف ثانية طوال المساء.
+Frank: He owed people. On the day of the birthday, he rang me and asked for a loan. I sold my motorcycle. | كان مدينًا للناس. يوم عيد الميلاد اتصل بي وطلب قرضًا. فبعت دراجتي النارية.
+Mr. Cole: You told us you'd sold it because of your knee. | قلت لنا إنك بعتها بسبب ركبتك.
+Frank: My knee was fine for riding. It was a beautiful machine. | كانت ركبتي صالحة للقيادة. كانت آلة جميلة.
+Frank: I drove all day to bring him the cash, and I came in through the dining room, because I didn't want a scene. | قدت السيارة طوال اليوم لأحضر له النقود، ودخلت من غرفة الطعام لأني لم أرد إثارة ضجة.
+Frank: The safe was open. There was a letter in it, to the insurance company, already written: "We have been robbed." | كانت الخزنة مفتوحة، وفيها رسالة إلى شركة التأمين مكتوبة سلفًا: «لقد سُرقنا».
+Hannah: He'd planned it before the cake was even cut. | لقد خطط لذلك حتى قبل قطع الكعكة.
+Frank: I stood there by the clock, and I didn't know what to do. Then I took the letter and left the money. | وقفت هناك عند الساعة ولم أدرِ ما أفعل. ثم أخذت الرسالة وتركت المال.
+Mr. Cole: You took the letter? | أخذت الرسالة؟
+Frank: He told the family there had been a robbery, but he never told the insurance. He couldn't. I had stopped him from becoming a thief. | قال للعائلة إن سرقة وقعت، لكنه لم يخبر التأمين قط. لم يستطع. لقد منعته من أن يصبح لصًا.
+Mr. Cole: And he never spoke to you again. | ولم يكلمك بعدها قط.
+Frank: He was ashamed, Peter. Shame is a much better lock than anger. | كان خجلًا يا بيتر. الخجل قفل أقوى بكثير من الغضب.
+Hannah: Outside, the shop bell rang, and somebody began to try a piano, badly and happily. | في الخارج رن جرس المحل، وبدأ أحدهم يجرب بيانو بعزف سيئ وسعيد.
+?What was the truth about the robbery?|It never happened.|A stranger did it.|Frank planned it.|قال فرانك There was no robbery.
+?Why did Frank take the letter?|to stop his brother from cheating|to show it to the children|to ask for the insurance money|منع أخاه من الاحتيال على شركة التأمين.
+?What did Frank give up to help?|his motorcycle|his house in the country|his music shop|باع دراجته النارية التي كان يحبها.
++poured|صب
++failing|يفشل
++loan|قرض
++insurance|تأمين
++shame|خجل
+@b05-6|Forty Candles|أربعون شمعة
+=Hannah:usf, Mr. Cole:usm, Frank:usm, Anna:usf, Theo:ym
+Hannah: I didn't expect to be invited to the party, but the card came in braille. Someone had made an effort. | لم أتوقع أن أُدعى إلى الحفل، لكن البطاقة وصلت بخط برايل. لقد بذل أحدهم جهدًا.
+Theo: There's a clock in here, Hannah. A big one. | توجد ساعة هنا يا هانا. ساعة كبيرة.
+Hannah: I know. I heard it from the street. | أعرف. سمعتها من الشارع.
+Hannah: Anna Cole had her father's laugh, but hers came exactly on time. | كانت لآنا كول ضحكة أبيها، لكن ضحكتها كانت تأتي في وقتها تمامًا.
+Anna: You're the woman who gave me back my dog. | أنتِ المرأة التي أعادت إليّ كلبي.
+Hannah: Your brother did that. I only removed the dust. | أخوك فعل ذلك. أنا أزلت الغبار فقط.
+Mr. Cole: Anna, there's one more guest. I asked him to wait in the hall until the candles were lit. | آنا، بقي ضيف واحد. طلبت منه أن ينتظر في الممر حتى تُشعل الشموع.
+Hannah: Step, step, scratch. The room went silent, one voice after another. | خطوة، خطوة، خدش. صمتت الغرفة صوتًا بعد صوت.
+Frank: Happy birthday, sweetheart. I'm about thirty years late, and I still haven't bought a cake. | عيد ميلاد سعيد يا عزيزتي. تأخرت نحو ثلاثين سنة وما زلت لم أشترِ كعكة.
+Anna: Uncle Frank? Dad always said that you didn't want to see us. | العم فرانك؟ كان أبي يقول دائمًا إنك لا تريد رؤيتنا.
+Frank: Your dad was a good man who told one bad story. Come here. | كان أبوك رجلًا طيبًا حكى قصة سيئة واحدة. تعالي إلى هنا.
+Hannah: There are things that a microphone can't catch. I was glad that nobody was recording. | هناك أشياء لا يلتقطها الميكروفون. كنت سعيدة لأن أحدًا لم يكن يسجل.
+Hannah: Later, Peter found me by the window. | لاحقًا وجدني بيتر عند النافذة.
+Mr. Cole: You could have given me a clean tape and sent me home. Why didn't you? | كان بإمكانك أن تعطيني شريطًا نقيًا وترسليني إلى البيت. لماذا لم تفعلي؟
+Hannah: I nearly did. And I nearly told you the wrong story, too. I was so proud of what I could hear that I forgot to ask what was missing. | كدت أفعل. وكدت أيضًا أخبرك بالقصة الخطأ. كنت فخورة جدًا بما أستطيع سماعه حتى نسيت أن أسأل عما ينقص.
+Mr. Cole: And now? | والآن؟
+Hannah: Now I listen twice. | الآن أستمع مرتين.
+Hannah: Behind us, they had started to sing, in the wrong key, like the first time. | خلفنا بدؤوا يغنون بنغمة خاطئة كالمرة الأولى.
+Hannah: And under the song, from an old man by the door, came four small notes, going down. | وتحت الأغنية جاءت من عجوز عند الباب أربع نغمات صغيرة هابطة.
+?What shows that the family thought about Hannah?|The invitation was in braille.|They sent a car for her.|They played the tape for her.|وصلت البطاقة بخط برايل فقالت إن أحدهم بذل جهدًا.
+?What had Anna been told about her uncle?|that he did not want to see them|that he had died years ago|that he had taken the money|كان أبوها يقول إنه لا يريد رؤيتهم.
+?What lesson does Hannah learn?|to ask what she might be missing|to keep every single secret that she hears|to stop repairing family tapes|اعترفت أنها نسيت أن تسأل عما ينقص، والآن تستمع مرتين.
++invited|مدعو
++made an effort|بذل جهدًا
++guest|ضيف
++proud|فخور
++missing|ناقص

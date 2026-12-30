@@ -1,0 +1,54 @@
+thanks|pos=interjection
+adult|ex=Children must enter the pool with an adult.|exAr=يجب أن يدخل الأطفال المسبح برفقة شخص بالغ.
+radio|ex=Grandmother listens to the morning news on the radio.|exAr=تستمع جدتي إلى نشرة أخبار الصباح في المذياع.
+wednesday|w=Wednesday
+thirty|pos=number
+fifty|pos=number
+sixty|pos=number
+thirteen|pos=number
+seventy|pos=number
+eighty|pos=number
+ninety|pos=number
+million|pos=number
+billion|pos=number
+trillion|pos=number
+sixth|pos=number
+ninth|pos=number
+snake|ex=A venomous snake bit him while he was hiking in the desert.
+might|pos=modal verb
+ought|pos=modal verb
+kill|chunk=kill the plants|chunkAr=يقتل النباتات|ex=The cold killed the flowers in our garden.|exAr=قتل البرد الأزهار في حديقتنا.
+towards|drop=same word as toward
+afterwards|drop=same word as afterward
+backwards|drop=same word as backward
+adviser|drop=same word as advisor
+certainly|ex=I will certainly pass your greetings on to my father.|exAr=سأنقل تحياتك إلى والدي بالتأكيد.
+vacation|l=A1
+shake|ex=Shake the bottle of juice before you open it.|exAr=رُجَّ زجاجة العصير قبل أن تفتحها.
+pill|ex=The last pill was still in the box.|exAr=كانت آخر حبة دواء لا تزال في العلبة.
+grapes|ipa=/ɡreɪps/
+ceremony|ipa=/ˈsɛrəmoʊni/
+beside|l=A2
+medication|ex=The pharmacist wrote the name of my medication on the box.|exAr=كتب الصيدلي اسم دوائي على العلبة.
+intersection|ipa=/ˌɪntɚˈsɛkʃən/
+gel|ex=The hair gel comes in a small blue tube.|exAr=يأتي جل الشعر في أنبوب أزرق صغير.
+lick|ex=The child tried to lick the ice cream before it dripped.|exAr=حاول الطفل أن يلعق المثلجات قبل أن تتقاطر.
+screenshot|l=A2
+selfie|l=A2
+offline|l=A2
+romance|chunk=a lifelong romance|chunkAr=قصة حب تدوم العمر كله|ex=My grandparents still tell us the story of their lifelong romance.|exAr=لا يزال جداي يرويان لنا قصة حبهما التي دامت العمر كله.
+fig|l=A2
+detector|ex=The smoke detector made a loud sound.|exAr=أصدر كاشف الدخان صوتًا عاليًا.
+onwards|w=onward|ipa=/ˈɑnwɚd/|chunk=from noon onward|ex=Temperatures rise rapidly from noon onward in summer.
+installment|l=B1
+staircase|l=A2
+swipe|l=A2
+fasting|l=B1|chunk=the fasting month|chunkAr=شهر الصيام|ex=I asked the clinic whether this blood test requires fasting.|exAr=سألت العيادة إن كان تحليل الدم هذا يتطلب الصيام.
+inventory|l=B2
+viral|l=B2
+insurance|ex=Does your travel insurance cover canceled flights?
+centre|w=center|chunk=the city center|ex=Our hotel is in the city center.
+favourite|w=favorite|chunk=my favorite food|ex=What is your favorite subject at school?
+colour|w=color|chunk=different colors|ex=The flag has three different colors: red, white, and green.
+grey|w=gray|chunk=a gray shirt|ex=My new cat is gray and white.
+adventure|ex=Traveling through the desert was an unforgettable adventure.

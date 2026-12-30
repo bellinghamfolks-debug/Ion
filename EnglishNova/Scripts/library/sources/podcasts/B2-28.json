@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "A Dollar for the Dishes",
+  "titleAr": "دولار مقابل الأطباق",
+  "lines": [
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "My son now charges me a dollar to set the table. I blame you. You gave him the idea.",
+    "ar": "صار ابني يأخذ مني دولارًا ليُعد المائدة. ألومك أنت. أنت أعطيته الفكرة."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "I stand by it. He's learning that work has a value.",
+    "ar": "أتمسك بها. إنه يتعلم أن للعمل قيمة."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "He's learning that kindness has a price. Yesterday he asked what I'd pay for a hug.",
+    "ar": "بل يتعلم أن للطف ثمنًا. سألني أمس كم سأدفع مقابل عناق."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "What did you offer?",
+    "ar": "وكم عرضتِ؟"
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "Nothing, on principle. I got it anyway.",
+    "ar": "لا شيء، من حيث المبدأ. وحصلت عليه على أي حال."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "Look, there are two questions here. Should children have money to manage? I'd say yes.",
+    "ar": "انظري، هنا سؤالان. هل ينبغي أن يكون للأطفال مال يديرونه؟ أقول نعم."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "So would I.",
+    "ar": "وأنا كذلك."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "And should it be tied to housework? That's where we part.",
+    "ar": "وهل ينبغي ربطه بأعمال البيت؟ هنا نختلف."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "Because the day he doesn't need a dollar, he'll have every right to leave the plates on the table.",
+    "ar": "لأنه يوم لا يحتاج إلى دولار سيكون له كل الحق في ترك الأطباق على المائدة."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "That's a good argument. But adults are paid, and we don't stop helping our friends.",
+    "ar": "هذه حجة جيدة. لكن الكبار يتقاضون أجرًا ولا نتوقف عن مساعدة أصدقائنا."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "Nobody pays you to wash your own cup, though.",
+    "ar": "لكن لا أحد يدفع لك كي تغسل كوبك."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "True. What about jobs that aren't his? Washing the car, say, or clearing the garage.",
+    "ar": "صحيح. وماذا عن أعمال ليست من شأنه؟ غسل السيارة مثلًا أو ترتيب المرآب."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "That I could live with. A family share that's free, and extra work that's paid.",
+    "ar": "أستطيع قبول ذلك. نصيب عائلي مجاني وعمل إضافي مدفوع."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "And pocket money that doesn't depend on either?",
+    "ar": "ومصروف لا يعتمد على أي منهما؟"
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "A small amount, so that he can waste it and regret it.",
+    "ar": "مبلغ صغير كي يبدده ويندم."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "us-male",
+    "text": "You've thought about this.",
+    "ar": "لقد فكرتِ في هذا."
+   },
+   {
+    "speaker": "Petra",
+    "voice": "uk-female",
+    "text": "I had to. His sister has started a union.",
+    "ar": "اضطررت. لقد أسست أخته نقابة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Petra fear about paying for chores?",
+    "choices": [
+     "Her son will help only for money.",
+     "Her son will spend too much.",
+     "Her son will be too tired to study."
+    ],
+    "answer": "Her son will help only for money.",
+    "why": "قالت إنه يتعلم أن للطف ثمنًا."
+   },
+   {
+    "q": "How does Ivan clarify the debate?",
+    "choices": [
+     "He separates two different questions.",
+     "He quotes his own parents.",
+     "He refuses to give an opinion."
+    ],
+    "answer": "He separates two different questions.",
+    "why": "فرّق بين امتلاك المال وربطه بأعمال البيت."
+   },
+   {
+    "q": "What system do they arrive at?",
+    "choices": [
+     "shared duties unpaid, extra jobs paid",
+     "every task paid at the same rate",
+     "no money at all until the age of eighteen"
+    ],
+    "answer": "shared duties unpaid, extra jobs paid",
+    "why": "نصيب عائلي مجاني وعمل إضافي مدفوع ومصروف صغير."
+   }
+  ],
+  "words": [
+   {
+    "en": "charges",
+    "ar": "يتقاضى"
+   },
+   {
+    "en": "principle",
+    "ar": "مبدأ"
+   },
+   {
+    "en": "housework",
+    "ar": "أعمال البيت"
+   },
+   {
+    "en": "extra",
+    "ar": "إضافي"
+   },
+   {
+    "en": "regret",
+    "ar": "يندم"
+   }
+  ]
+ },
+ "log": []
+}

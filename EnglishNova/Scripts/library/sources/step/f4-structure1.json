@@ -1,0 +1,172 @@
+{
+ "doc": {
+  "quiz": [
+   {
+    "q": "I ____ my keys, so I can't open the door.",
+    "choices": [
+     "have lost",
+     "am losing",
+     "lose",
+     "had lose"
+    ],
+    "answer": "have lost",
+    "why": "حدث ماضٍ أثره حاضر الآن، فنستعمل المضارع التام."
+   },
+   {
+    "q": "He is interested ____ old maps.",
+    "choices": [
+     "in",
+     "at",
+     "for",
+     "about"
+    ],
+    "answer": "in",
+    "why": "الصفة interested يتبعها in."
+   },
+   {
+    "q": "Whose bag is this? It's ____.",
+    "choices": [
+     "mine",
+     "my",
+     "me",
+     "of me"
+    ],
+    "answer": "mine",
+    "why": "ضمير الملكية المستقل mine لا يتبعه اسم."
+   },
+   {
+    "q": "The children were ____ to sleep because of the storm.",
+    "choices": [
+     "unable",
+     "impossible",
+     "couldn't",
+     "disabled"
+    ],
+    "answer": "unable",
+    "why": "التركيب be unable to يعني لا يستطيع، وimpossible لا تصف الأشخاص هنا."
+   },
+   {
+    "q": "If I ____ you, I would accept the offer.",
+    "choices": [
+     "were",
+     "am",
+     "will be",
+     "have been"
+    ],
+    "answer": "were",
+    "why": "شرط غير حقيقي في الحاضر If I were you."
+   },
+   {
+    "q": "He speaks three languages, ____ Turkish.",
+    "choices": [
+     "including",
+     "include",
+     "includes",
+     "included"
+    ],
+    "answer": "including",
+    "why": "نستعمل including لذكر مثال ضمن مجموعة."
+   },
+   {
+    "q": "My sister and I ____ the same room when we were small.",
+    "choices": [
+     "shared",
+     "share",
+     "have shared",
+     "are sharing"
+    ],
+    "answer": "shared",
+    "why": "زمن محدد في الماضي فنستعمل الماضي البسيط."
+   },
+   {
+    "q": "I've never bought ____ comfortable furniture.",
+    "choices": [
+     "such",
+     "so",
+     "such a",
+     "very"
+    ],
+    "answer": "such",
+    "why": "كلمة furniture غير معدودة فتأتي such دون a."
+   },
+   {
+    "q": "Please turn ____ the music; the baby is asleep.",
+    "choices": [
+     "down",
+     "up",
+     "over",
+     "into"
+    ],
+    "answer": "down",
+    "why": "لخفض الصوت turn down."
+   },
+   {
+    "q": "The shop was closed, ____ we went home.",
+    "choices": [
+     "so",
+     "but",
+     "because",
+     "or"
+    ],
+    "answer": "so",
+    "why": "العودة نتيجة لإغلاق المتجر."
+   },
+   {
+    "q": "There are two banks here; one is new and ____ is very old.",
+    "choices": [
+     "the other",
+     "another",
+     "other",
+     "others"
+    ],
+    "answer": "the other",
+    "why": "عند ذكر الثاني من اثنين نستعمل the other."
+   },
+   {
+    "q": "We watched the boats ____ into the harbor.",
+    "choices": [
+     "sail",
+     "to sail",
+     "sailed",
+     "sails"
+    ],
+    "answer": "sail",
+    "why": "بعد watch ومفعولها يأتي الفعل المجرد."
+   },
+   {
+    "q": "How long ____ this apartment?",
+    "choices": [
+     "have you had",
+     "do you have",
+     "are you having",
+     "did you have been"
+    ],
+    "answer": "have you had",
+    "why": "سؤال عن مدة مستمرة حتى الآن."
+   },
+   {
+    "q": "She is the ____ of the three sisters.",
+    "choices": [
+     "tallest",
+     "taller",
+     "most tall",
+     "tall"
+    ],
+    "answer": "tallest",
+    "why": "بين ثلاث نستعمل صيغة التفضيل المطلق."
+   },
+   {
+    "q": "You ____ hurry; we have plenty of time.",
+    "choices": [
+     "don't have to",
+     "must not",
+     "have",
+     "cannot to"
+    ],
+    "answer": "don't have to",
+    "why": "المعنى عدم الضرورة لا المنع."
+   }
+  ]
+ },
+ "log": []
+}

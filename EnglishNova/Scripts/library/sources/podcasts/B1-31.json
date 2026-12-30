@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "I Know a Short Cut",
+  "titleAr": "أعرف طريقًا مختصرًا",
+  "lines": [
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "I'd told everybody that I knew those mountains like my own kitchen.",
+    "ar": "كنت قد قلت للجميع إنني أعرف تلك الجبال كما أعرف مطبخي."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "The truth was that I'd been there once, when I was seven, asleep in the back of a car.",
+    "ar": "والحقيقة أنني كنت هناك مرة واحدة، وأنا في السابعة، نائمًا في المقعد الخلفي لسيارة."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "There were six of us. At the first crossing, Helga asked me which way to go.",
+    "ar": "كنا ستة. عند أول مفترق سألتني هيلغا أي طريق نسلك."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "\"Left,\" I said, in the voice of a man who has never been wrong.",
+    "ar": "قلت: «اليسار»، بصوت رجل لم يخطئ قط."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "After an hour, Helga said that she'd seen the same tree twice.",
+    "ar": "بعد ساعة قالت هيلغا إنها رأت الشجرة نفسها مرتين."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "I told her that there were many trees of that kind in the region.",
+    "ar": "قلت لها إن هناك أشجارًا كثيرة من هذا النوع في المنطقة."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "\"This one has my hat on it,\" she said.",
+    "ar": "قالت: «هذه عليها قبعتي»."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "I explained that we were going around the mountain in order to avoid the wind.",
+    "ar": "شرحت أننا ندور حول الجبل كي نتجنب الريح."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "There was no wind. There hadn't been any wind all week.",
+    "ar": "لم تكن هناك ريح. لم تهب ريح طوال الأسبوع."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "By the second hour, I was praying for a sign, a road, or a helicopter.",
+    "ar": "بحلول الساعة الثانية كنت أدعو أن تظهر لافتة أو طريق أو مروحية."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "What we met was a girl of about eight, with a goat.",
+    "ar": "لكننا قابلنا بنتًا في الثامنة تقريبًا ومعها عنزة."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "She asked us if we were lost. Five people looked at me.",
+    "ar": "سألتنا هل نحن تائهون. فنظر إليّ خمسة أشخاص."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "It was the smallest word I've ever said, and the heaviest. \"Yes.\"",
+    "ar": "كانت أصغر كلمة قلتها في حياتي وأثقلها: «نعم»."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "She pointed at the village. It was behind a hill, four minutes away.",
+    "ar": "أشارت إلى القرية. كانت خلف تل على بعد أربع دقائق."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "That evening, I bought everybody dinner, and I told them about the car and the kitchen.",
+    "ar": "ذلك المساء دفعت ثمن عشاء الجميع وحكيت لهم عن السيارة والمطبخ."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "Helga said that she'd known since the first crossing.",
+    "ar": "قالت هيلغا إنها كانت تعرف منذ المفترق الأول."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "\"Why didn't you say anything?\" I asked.",
+    "ar": "سألتها: «لماذا لم تقولي شيئًا؟»."
+   },
+   {
+    "speaker": "Gus",
+    "voice": "us-male",
+    "text": "\"I wanted to see how long you could do it,\" she said. \"It was better than the mountains.\"",
+    "ar": "قالت: «أردت أن أرى كم تستطيع الاستمرار. كان ذلك أمتع من الجبال»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How well did Gus really know the mountains?",
+    "choices": [
+     "hardly at all",
+     "very well",
+     "better than Helga"
+    ],
+    "answer": "hardly at all",
+    "why": "كان هناك مرة واحدة وهو طفل نائم."
+   },
+   {
+    "q": "What proved that they were walking in circles?",
+    "choices": [
+     "Helga's hat on a tree",
+     "the direction of the wind",
+     "a sign on the road"
+    ],
+    "answer": "Helga's hat on a tree",
+    "why": "رأت هيلغا الشجرة نفسها وعليها قبعتها."
+   },
+   {
+    "q": "Why did Helga say nothing?",
+    "choices": [
+     "She found his act entertaining.",
+     "She was afraid of him.",
+     "She was also lost."
+    ],
+    "answer": "She found his act entertaining.",
+    "why": "قالت إن ذلك كان أمتع من الجبال."
+   }
+  ],
+  "words": [
+   {
+    "en": "crossing",
+    "ar": "مفترق"
+   },
+   {
+    "en": "region",
+    "ar": "منطقة"
+   },
+   {
+    "en": "in order to",
+    "ar": "كي"
+   },
+   {
+    "en": "lost",
+    "ar": "تائه"
+   },
+   {
+    "en": "pointed at",
+    "ar": "أشار إلى"
+   }
+  ]
+ },
+ "log": []
+}

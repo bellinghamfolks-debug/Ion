@@ -1,0 +1,113 @@
+{
+ "doc": {
+  "title": "Lists, Choices, and Unfinished Thoughts",
+  "titleAr": "نبرات القوائم والخيارات والأفكار غير المكتملة",
+  "introAr": "يوضح تغير نبرة الصوت في الإنجليزية ما إذا كان المتكلم قد أنهى فكرته أم ما زال في جعبته كلام. ففي القوائم والخيارات، تصعد النبرة عند كل بند لتشد انتباه السامع، ثم تهبط عند البند الأخير إيذاناً باكتمال المعنى. أما النبرة الصاعدة أو المستوية في الجمل غير المكتملة، فتنبئ السامع بأن الفكرة مستمرة أو تدل على التردد والتريث.",
+  "items": [
+   {
+    "text": "We need lemons, GARlic, and olive oil.",
+    "stress": "GARlic",
+    "tune": "rise",
+    "ar": "نحتاج إلى ليمون، وثوم، وزيت زيتون.",
+    "tipAr": "ترتفع النبرة عند العناصر غير الأخيرة في القائمة لتنبيه المستمع إلى أن القائمة مستمرة."
+   },
+   {
+    "text": "Pack your passport, ticket, and WALlet.",
+    "stress": "WALlet",
+    "tune": "fall",
+    "ar": "احزم جواز سفرك، وتذكرتك، ومحفظتك.",
+    "tipAr": "تهبط النبرة عند آخر عنصر في القائمة لتعلن اكتمالها ونهاية التعداد."
+   },
+   {
+    "text": "He speaks Arabic, TURKish, and German.",
+    "stress": "TURKish",
+    "tune": "rise",
+    "ar": "يتحدث العربية، والتركية، والألمانية.",
+    "tipAr": "يرتفع الصوت مع العنصر الأوسط في القائمة تمهيداً للعنصر الأخير الذي سيكمل الجملة."
+   },
+   {
+    "text": "Do you sell notebooks, pens, FOLDers...?",
+    "stress": "FOLDers",
+    "tune": "rise",
+    "ar": "هل تبيعون دفاتر، وأقلاماً، وملفات...؟",
+    "tipAr": "يرتفع الصوت عند آخر عنصر ليوضح أن القائمة لم تنتهِ، فربما هناك أغراض أخرى يبحث عنها السائل."
+   },
+   {
+    "text": "Are you paying with CASH, or card?",
+    "stress": "CASH",
+    "tune": "rise",
+    "ar": "هل ستدفع نقداً أم بالبطاقة؟",
+    "tipAr": "ترتفع النبرة عند الخيار الأول في الأسئلة البديلة لتبين وجود خيار آخر قادم."
+   },
+   {
+    "text": "Is your appointment on Monday, or TUESday?",
+    "stress": "TUESday",
+    "tune": "fall",
+    "ar": "هل موعدك يوم الإثنين أم الثلاثاء؟",
+    "tipAr": "تهبط النبرة عند الخيار الثاني لتؤكد أن المطلوب هو الاختيار بين هذين الموعدين فقط."
+   },
+   {
+    "text": "Are we sitting inSIDE, or out on the patio?",
+    "stress": "inSIDE",
+    "tune": "rise",
+    "ar": "أنجلس في الداخل أم في الباحة الخارجية؟",
+    "tipAr": "يصعد الصوت مع الشق الأول من السؤال ليبرز المقابلة بين البديلين المطروحين."
+   },
+   {
+    "text": "Should I call you, or send a TEXT?",
+    "stress": "TEXT",
+    "tune": "fall",
+    "ar": "أأتصل بك أم أرسل رسالة نصية؟",
+    "tipAr": "يهبط الصوت في نهاية السؤال البديل المغلق ليدل على حصر الخيار بين أمرين محددين."
+   },
+   {
+    "text": "If the train is deLAYed, I'll take a cab.",
+    "stress": "deLAYed",
+    "tune": "rise",
+    "ar": "إذا تأخر القطار، فسأستقل سيارة أجرة.",
+    "tipAr": "ترتفع النبرة عند نهاية جملة الشرط لتنبه السامع إلى أن المعنى لم يكتمل وأن جواب الشرط آتٍ."
+   },
+   {
+    "text": "Although the road was STEEP, nobody stopped.",
+    "stress": "STEEP",
+    "tune": "rise",
+    "ar": "مع أن الطريق كان شديد الانحدار، لم يتوقف أحد.",
+    "tipAr": "تصعد النبرة عند نهاية الشق الأول التمهيدي لتبين أن الفكرة الأساسية قادمة في الشق الثاني."
+   },
+   {
+    "text": "Pardon me, OFficer...",
+    "stress": "OFficer",
+    "tune": "level",
+    "ar": "عذراً يا حضرة الضابط...",
+    "tipAr": "تظل النبرة مستوية وممدودة لجذب انتباه المخاطب بأدب قبل الشروع في الطلب."
+   },
+   {
+    "text": "He thinks he's a GENius...",
+    "stress": "GENius",
+    "tune": "rise-fall",
+    "ar": "يظن نفسه عبقرياً...",
+    "tipAr": "تدل النبرة الصاعدة ثم الهابطة هنا على التهكم والسخرية، وتوحي بأن للمتحدث رأياً مخالفاً لم يصرح به."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "editor": "fast",
+   "problems": [
+    "Items 1 and 2 repeated the exact same sentence.",
+    "Items 3 and 4 repeated the exact same sentence.",
+    "Item 9 had a contradiction between tipAr (which discussed 'or') and the stress word (TAXi).",
+    "Examples lacked variety in vocabulary, setting, and grammatical structure."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Item 12 wrongly attributed hesitation and reluctance to a rise-fall tune; in English intonation, hesitation and reservation are signaled by a fall-rise tune, whereas rise-fall conveys sarcasm, irony, or being impressed.",
+    "Minor literalism/padding in item 3 Arabic translation ('إنه يتحدث')."
+   ]
+  }
+ ]
+}

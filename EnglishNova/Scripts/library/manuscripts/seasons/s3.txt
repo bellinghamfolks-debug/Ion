@@ -1,0 +1,255 @@
+@s3-1|A Studio in the School|استوديو في المدرسة
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: The old music room has egg boxes on every wall and a blanket over the window. | غُطيت جدران غرفة الموسيقى القديمة بعلب البيض، وعُلّقت بطانية على النافذة.
+Omar: I have eaten ninety eggs for this project. I never want to see another one. | أكلت تسعين بيضة من أجل هذا المشروع. لا أريد أن أرى بيضة أخرى أبدًا.
+Lina: They keep the echo out. Clap your hands, and you'll notice the difference. | إنها تمنع الصدى. صفق بيديك وستلاحظ الفرق.
+Ben: The transmitter is ready, though it's older than both of you together. | جهاز الإرسال جاهز، وإن كان عمره أكبر من عمريكما معًا.
+Mrs. Reed: And we're allowed to do this? I don't want any trouble. | وهل يُسمح لنا بهذا؟ لا أريد أي مشكلات.
+Lina: The council gave us permission for six months, one hour a week. | منحنا المجلس إذنًا لستة أشهر، ساعة كل أسبوع.
+Mrs. Reed: One hour. I used to talk for five. | ساعة واحدة. كنت أتحدث خمس ساعات.
+Omar: What are we going to call it? | ماذا سنسمّي المحطة؟
+Ben: Ellen's name for this town was "the harbor of small sounds". | كانت إلين تسمّي هذه البلدة «ميناء الأصوات الصغيرة».
+Lina: Harbor Radio, then. Short and easy to say. | إذن راديو الميناء. اسم قصير وسهل.
+Narrator: At seven o'clock, Ben raises three fingers, then two, then one. | في السابعة يرفع بن ثلاث أصابع ثم اثنتين ثم واحدة.
+Mrs. Reed: Good evening, Wexley Bay. This is Nora. It has been a long time. | مساء الخير يا وكسلي باي. معكم نورا. لقد مر وقت طويل.
+Narrator: For an hour, they read the news, tell stories and play two songs. | يقرؤون الأخبار ساعة كاملة ويحكون قصصًا ويشغّلون أغنيتين.
+Omar: That was wonderful! Has anybody called? | كان ذلك رائعًا! هل اتصل أحد؟
+Lina: No one. Not a single person. | لا أحد. ولا شخص واحد.
+Ben: Oh dear. I think I know the reason. | يا إلهي. أظن أنني أعرف السبب.
+Omar: What? | ما هو؟
+Ben: Somebody forgot to press this button. It was me. | نسي أحدهم أن يضغط هذا الزر. إنه أنا.
+Mrs. Reed: So the first show was only for us? | إذن كانت الحلقة الأولى لنا وحدنا؟
+Lina: Then it was a rehearsal, and a very good one. We'll do it again next week. | كانت تدريبًا إذن، وتدريبًا جيدًا جدًا. سنعيدها الأسبوع القادم.
+Mrs. Reed: Next time, I want a red lamp on this wall. I need to know when they can hear me. | في المرة القادمة أريد مصباحًا أحمر على هذا الجدار. أحتاج إلى أن أعرف متى يسمعونني.
+?What are the egg boxes for?|to stop the echo|to keep the room warm|to block the light|قالت لينا إنها تمنع الصدى.
+?How often may they broadcast?|once a week|every evening|five hours a day|أعطاهم المجلس ساعة واحدة كل أسبوع.
+?Why did nobody call?|The show was never sent out.|The songs were too long.|The town was asleep.|نسي بن أن يضغط زر الإرسال.
++echo|صدى
++permission|إذن
++harbor|ميناء
++rehearsal|تدريب قبل العرض
++notice the difference|يلاحظ الفرق
+@s3-2|The First Caller|المتصل الأول
+=Narrator:n, Lina:yf, Omar:ym, Mrs. Reed:ukf, Mr. Crane:usm
+Narrator: This time the button is pressed, and the new red lamp is shining. | هذه المرة ضُغط الزر، والمصباح الأحمر الجديد مضيء.
+Mrs. Reed: This is Harbor Radio, and tonight we want to hear from you. | هنا راديو الميناء، والليلة نريد أن نسمع منكم.
+Omar: What did your kitchen sound like when you were a child? Call us and tell us. | كيف كانت أصوات مطبخكم وأنتم أطفال؟ اتصلوا وأخبرونا.
+Narrator: Five minutes pass, and then ten. The telephone sits there like a stone. | تمر خمس دقائق ثم عشر. الهاتف ساكن كالحجر.
+Lina: Maybe people don't remember how to call a radio station. | ربما نسي الناس كيف يتصلون بمحطة إذاعية.
+Omar: I'll tell them about my mother's kitchen. She sings to the rice so that it won't burn. | سأخبرهم عن مطبخ أمي. إنها تغني للأرز كي لا يحترق.
+Narrator: Suddenly, the telephone rings. Everyone jumps. | فجأة يرن الهاتف. يقفز الجميع.
+Lina: We have a caller! Hello, you're on Harbor Radio. What's your name? | لدينا متصل! مرحبًا، أنت على راديو الميناء. ما اسمك؟
+Mr. Crane: My name doesn't matter. Turn it off. | اسمي لا يهم. أطفئوه.
+Lina: I'm sorry? Turn what off? | عفوًا؟ نطفئ ماذا؟
+Mr. Crane: The radio. That voice has no right to speak to this town again. | الراديو. لا يحق لذلك الصوت أن يخاطب هذه البلدة مرة أخرى.
+Omar: Sir, if you don't like the show, you can simply turn off your own radio. | سيدي، إن لم يعجبك البرنامج فيمكنك ببساطة أن تطفئ جهازك.
+Mr. Crane: Ask her about the Kestrel. Ask her who sent those men to sea. | اسألوها عن الكستريل. اسألوها من أرسل أولئك الرجال إلى البحر.
+Narrator: The line goes dead. Mrs. Reed's face has lost its color. | ينقطع الخط. شحب وجه السيدة ريد.
+Lina: Here's some music, everybody. We'll be back in three minutes. | إليكم بعض الموسيقى. سنعود بعد ثلاث دقائق.
+Omar: Who was that? | من كان ذلك؟
+Mrs. Reed: His voice is older, but I'd know it anywhere. He owned the station. | صوته أكبر سنًا، لكني أميزه في أي مكان. كان مالك المحطة.
+Lina: And while he was talking, I heard something tapping on a wooden floor. | وبينما كان يتكلم سمعت شيئًا يطرق على أرضية خشبية.
+Omar: A walking stick! He was the man in the fish market! | عكاز! كان هو الرجل الذي في سوق السمك!
+Mrs. Reed: Mr. Crane has been waiting thirty-six years for me to stay silent. | ينتظر السيد كرين منذ ست وثلاثين سنة أن أبقى صامتة.
+Lina: Then why does your silence matter so much to him? | لماذا يهمه صمتك إلى هذا الحد إذن؟
+?What do they ask listeners to describe?|the sounds of their childhood kitchen|their favorite radio program|a night at sea|سألهم عمر عن أصوات مطبخهم وهم أطفال.
+?What does the caller demand?|that the show should stop|that they play more music|that Omar should sing|قال Turn it off.
+?How does Lina connect the caller with the fish market?|by the sound of a walking stick|by his unusual family name|by the time of day when he called|سمعت طرقًا على أرضية خشبية فتذكروا صاحب العكاز.
++caller|متصل
++suddenly|فجأة
++has no right|لا يحق له
++owned|كان يملك
++silence|صمت
+@s3-3|The Night of the Kestrel|ليلة الكستريل
+=Narrator:n, Lina:yf, Omar:ym, Mrs. Reed:ukf, Ben:ukm
+Narrator: After the show, they lock the door and sit down on the floor of the studio. | بعد البرنامج يقفلون الباب ويجلسون على أرض الاستوديو.
+Mrs. Reed: The Kestrel was a fishing boat with three men on it. | الكستريل قارب صيد كان عليه ثلاثة رجال.
+Lina: What happened to them? | ماذا حدث لهم؟
+Mrs. Reed: Every night at ten, I read the weather for the boats. They all listened. | كنت أقرأ حالة الطقس للقوارب كل ليلة في العاشرة. كانوا جميعًا يستمعون.
+Omar: So if a storm was coming, they stayed at home. | فإذا كانت هناك عاصفة قادمة بقوا في بيوتهم.
+Mrs. Reed: Yes. And that night a terrible storm was coming. I read the warning twice. | نعم. وتلك الليلة كانت عاصفة رهيبة قادمة. قرأت التحذير مرتين.
+Ben: But the Kestrel went out. | لكن الكستريل خرج.
+Mrs. Reed: At eleven. They found it the next morning on the rocks. | في الحادية عشرة. وجدوه في صباح اليوم التالي على الصخور.
+Lina: And the men? | والرجال؟
+Mrs. Reed: Alive, thank God. But Jack Moran lost his hand, and he never fished again. | أحياء والحمد لله. لكن جاك موران فقد يده ولم يصطد بعدها.
+Omar: That's awful, but why was it your fault? You warned them! | هذا فظيع، لكن لماذا يكون ذنبك؟ لقد حذرتهم!
+Mrs. Reed: They said I hadn't. The whole town told me there had been no warning at ten, only music. | قالوا إنني لم أفعل. قال لي أهل البلدة كلهم إنه لم يكن هناك تحذير في العاشرة، بل موسيقى فقط.
+Lina: But you remember reading it. | لكنك تتذكرين أنك قرأته.
+Mrs. Reed: I did remember. Then so many people said it that I stopped trusting my own memory. | كنت أتذكر. ثم قاله كثيرون حتى لم أعد أثق بذاكرتي.
+Ben: What did Mr. Crane say? | ماذا قال السيد كرين؟
+Mrs. Reed: He told everyone that I had forgotten. He closed the station the next day. | قال للجميع إنني نسيت. وأغلق المحطة في اليوم التالي.
+Narrator: For a while, there is only the sound of rain on the roof. | لا يُسمع لبعض الوقت سوى المطر على السقف.
+Lina: Mrs. Reed, Ellen's message said, "Ask Nora about the red lamp." Think about that night. Was it on? | سيدة ريد، قالت رسالة إلين: «اسألوا نورا عن المصباح الأحمر». فكري في تلك الليلة. هل كان مضاءً؟
+Mrs. Reed: The lamp? I was reading. I didn't... | المصباح؟ كنت أقرأ. لم...
+Narrator: She closes her eyes. Nobody moves. | تغمض عينيها. لا يتحرك أحد.
+Mrs. Reed: The paper in my hand was white. It was always pink, because of the lamp. That night it was white. | كانت الورقة في يدي بيضاء. كانت وردية دائمًا بسبب المصباح. تلك الليلة كانت بيضاء.
+Ben: Then the lamp was off. | إذن كان المصباح مطفأ.
+Lina: You read the warning, but nobody could hear you! | لقد قرأتِ التحذير، لكن لم يكن أحد يسمعك!
+?What did Nora do every night at ten?|She read the weather.|She played music.|She closed the station.|كانت تقرأ حالة الطقس للقوارب.
+?Why did she begin to doubt herself?|Everyone told her the same thing.|She had read the wrong page.|She had been asleep.|قال أهل البلدة كلهم إنه لم يكن هناك تحذير.
+?What detail shows that the lamp was off?|The paper looked white.|The room was very cold.|The music was loud.|كان ضوء المصباح يجعل الورقة وردية، وتلك الليلة كانت بيضاء.
++warning|تحذير
++storm|عاصفة
++fault|ذنب
++trusting|يثق
++memory|ذاكرة
+@s3-4|Jack Moran|جاك موران
+=Narrator:n, Lina:yf, Omar:ym, Jack:usm, Mrs. Reed:ukf
+Narrator: Jack Moran lives in a white house at the end of the beach road. | يعيش جاك موران في بيت أبيض في آخر طريق الشاطئ.
+Mrs. Reed: I can't do this. I have crossed the street to avoid him for half my life. | لا أستطيع. أمضيت نصف عمري أعبر إلى الرصيف الآخر كي أتجنبه.
+Omar: Then you must be tired of crossing the street. | لا بد أنك تعبتِ من عبور الشارع إذن.
+Narrator: The door opens before they can knock. | يُفتح الباب قبل أن يطرقوه.
+Jack: Nora Reed. You took your time. | نورا ريد. لقد تأخرتِ كثيرًا.
+Mrs. Reed: Jack, I came to say that I'm sorry about your hand. | جاك، جئت لأقول إنني آسفة على ما أصاب يدك.
+Jack: Come in and sit down. I've still got one hand for making tea. | تفضلي واجلسي. ما زالت لي يد واحدة لإعداد الشاي.
+Lina: Mr. Moran, can you tell us what you heard on the radio that night? | سيد موران، هل تخبرنا بما سمعته على الراديو تلك الليلة؟
+Jack: I've told this story a hundred times, and nobody has ever asked me that question. | حكيت هذه القصة مئة مرة، ولم يسألني أحد هذا السؤال قط.
+Omar: Was there a weather report? | هل كانت هناك نشرة جوية؟
+Jack: No. At ten o'clock there was dance music, and an advertisement for the Crane Hotel. | لا. في العاشرة كانت هناك موسيقى راقصة وإعلان عن فندق كرين.
+Lina: Every night there was a report, and that night there was an advertisement? | كانت هناك نشرة كل ليلة، وتلك الليلة إعلان؟
+Jack: The hotel was opening the next day. A big party, two hundred guests. | كان الفندق سيُفتتح في اليوم التالي. حفل كبير ومئتا ضيف.
+Omar: What did they plan to eat? | وماذا كانوا سيأكلون؟
+Jack: Fish. Fresh fish. He had paid the three of us double to go out that night. | السمك. سمكًا طازجًا. دفع لنا نحن الثلاثة ضعف الأجر لنخرج تلك الليلة.
+Mrs. Reed: Who had, Jack? | من الذي دفع يا جاك؟
+Jack: Crane, of course. I rang him at half past ten and asked about the weather, because the sky looked strange. | كرين بالطبع. اتصلت به في العاشرة والنصف وسألته عن الطقس، لأن السماء كانت غريبة.
+Lina: What did he tell you? | ماذا قال لك؟
+Jack: He said, "If there were a storm, Nora would have told you." | قال: «لو كانت هناك عاصفة لأخبرتكم نورا».
+Narrator: Mrs. Reed puts her cup down very carefully. | تضع السيدة ريد فنجانها بحذر شديد.
+Mrs. Reed: I did tell you, Jack. I told you twice. | لقد أخبرتكم يا جاك. أخبرتكم مرتين.
+Jack: I never blamed you, girl. I was angry that you stopped speaking. I missed the voice. | لم ألُمك قط يا بنيتي. كنت غاضبًا لأنك توقفتِ عن الكلام. اشتقت إلى الصوت.
+?Why has Nora avoided Jack for years?|She felt guilty.|She was afraid of the sea.|He had been rude to her.|كانت تشعر بالذنب بسبب يده.
+?What was on the radio at ten that night?|music and an advertisement|a short weather report|a story about fishing|سمع جاك موسيقى راقصة وإعلانًا عن فندق كرين.
+?Why did Mr. Crane want the boat to go out?|He needed fish for his party.|He wanted to test the boat.|He had lost something at sea.|كان فندقه سيُفتتح في اليوم التالي ويريد سمكًا طازجًا.
++avoid|يتجنب
++advertisement|إعلان
++guests|ضيوف
++blamed|لام
++carefully|بحذر
+@s3-5|Twenty Seconds|عشرون ثانية
+=Narrator:n, Lina:yf, Ben:ukm, Omar:ym, Mrs. Reed:ukf
+Narrator: Ben has been working on tape forty for four months, one centimeter at a time. | يعمل بن على الشريط الأربعين منذ أربعة أشهر، سنتيمترًا بعد سنتيمتر.
+Ben: Most of it is lost. The rain got into the tower. But I've saved a piece. | معظمه ضاع. دخل المطر إلى البرج. لكني أنقذت قطعة.
+Lina: How long is it? | كم طولها؟
+Ben: Twenty seconds. My hearing isn't good enough, so you'll have to tell me what's on it. | عشرون ثانية. سمعي لا يكفي، لذا عليكم أن تخبروني بما فيها.
+Omar: Nobody breathe. | لا يتنفس أحد.
+Narrator: First there is only noise. Then, far away, a young woman is reading. | في البداية ضجيج فقط. ثم من بعيد تقرأ امرأة شابة.
+Mrs. Reed: "...a severe storm from the northwest. All boats must stay in the harbor." | «...عاصفة شديدة من الشمال الغربي. على كل القوارب البقاء في الميناء».
+Lina: That's you! You did read it! | هذه أنتِ! لقد قرأتِه فعلًا!
+Narrator: Mrs. Reed does not speak. Tears are running down her face, and she is smiling. | لا تتكلم السيدة ريد. الدموع تنهمر على وجهها وهي تبتسم.
+Omar: But there are only ten seconds left, and I can hear someone else. | لكن بقيت عشر ثوانٍ فقط، وأسمع شخصًا آخر.
+Lina: It's Ellen. She's whispering. | إنها إلين. إنها تهمس.
+Ben: Whispering! Of course I can't hear it. What does she say? | تهمس! بالطبع لا أسمعها. ماذا تقول؟
+Lina: "The lamp is off. He has locked the main switch, and he won't open the door." | «المصباح مطفأ. لقد قفل المفتاح الرئيسي ولا يريد أن يفتح الباب».
+Omar: He. Mr. Crane. | هو. السيد كرين.
+Lina: She doesn't say his name. A person could argue about that. | لا تذكر اسمه. قد يجادل أحدهم في ذلك.
+Ben: Why didn't my sister tell anybody? She lived for thirty more years! | لماذا لم تخبر أختي أحدًا؟ لقد عاشت ثلاثين سنة أخرى!
+Mrs. Reed: She wrote to me from Canada, Ben. Four letters. | كتبت إليّ من كندا يا بن. أربع رسائل.
+Ben: And what was in them? | وماذا كان فيها؟
+Mrs. Reed: I don't know. I was so ashamed that I sent them back without opening them. | لا أدري. كنت خجلة جدًا حتى إنني أعدتها دون أن أفتحها.
+Narrator: Now it is Ben who cannot speak. | والآن بن هو من لا يستطيع الكلام.
+Omar: That's why she made a puzzle. She couldn't tell you, so she hid it where you'd both find it one day. | لهذا صنعت لغزًا. لم تستطع أن تخبرك، فأخفته حيث ستجدانه معًا يومًا ما.
+Lina: What shall we do with these twenty seconds? | ماذا نفعل بهذه الثواني العشرين؟
+Mrs. Reed: Before we play them to the town, I want to play them to him. | قبل أن نسمعها للبلدة أريد أن أسمعها له.
+?How much of the tape could be saved?|twenty seconds|one centimeter|four months|أنقذ بن عشرين ثانية فقط.
+?What does the tape prove?|Nora read the warning.|The boat never left.|Ellen had left the station.|يُسمع صوت نورا تقرأ التحذير من العاصفة.
+?Why did Nora never learn the truth from Ellen's letters?|She returned them unopened.|They were lost in the post.|Ben kept them for himself.|كانت خجلة فأعادتها دون أن تفتحها.
++severe|شديد
++whispering|يهمس
++main switch|المفتاح الرئيسي
++argue|يجادل
++ashamed|خجل
+@s3-6|A Visit to the Hotel|زيارة إلى الفندق
+=Narrator:n, Lina:yf, Mrs. Reed:ukf, Mr. Crane:usm
+Narrator: The Crane Hotel closed long ago, but its owner still lives on the top floor. | أُغلق فندق كرين منذ زمن، لكن صاحبه ما زال يعيش في الطابق الأعلى.
+Mr. Crane: I knew you would come one day. I was hoping I'd be dead first. | كنت أعلم أنك ستأتين يومًا. وكنت آمل أن أموت قبل ذلك.
+Mrs. Reed: I haven't come to shout, Mr. Crane. I've brought something for you to hear. | لم آتِ لأصرخ يا سيد كرين. أحضرت شيئًا لتسمعه.
+Narrator: Lina puts the small player on the table and presses the button. | تضع لينا جهاز التشغيل الصغير على الطاولة وتضغط الزر.
+Narrator: Twenty seconds can be a very long time. | يمكن لعشرين ثانية أن تكون وقتًا طويلًا جدًا.
+Mr. Crane: Ellen. She stood outside my office and beat on the door with both hands. | إلين. وقفت خارج مكتبي وراحت تضرب الباب بكلتا يديها.
+Lina: Why did you turn off the microphone? | لماذا أطفأت الميكروفون؟
+Mr. Crane: I had borrowed everything I had for that party. If the boats stayed in, there would be no dinner. | كنت قد اقترضت كل ما أملك من أجل ذلك الحفل. لو بقيت القوارب في الميناء لما كان هناك عشاء.
+Mrs. Reed: Three men, Mr. Crane. For a dinner. | ثلاثة رجال يا سيد كرين. من أجل عشاء.
+Mr. Crane: I told myself that the storm would turn north. They often do. | قلت لنفسي إن العاصفة ستتجه شمالًا. كثيرًا ما يحدث ذلك.
+Lina: And the next day? You could have told the truth then. | وفي اليوم التالي؟ كان يمكنك أن تقول الحقيقة عندها.
+Mr. Crane: The next day somebody asked, "Did Nora forget?" All I had to do was say nothing. | في اليوم التالي سأل أحدهم: «هل نسيت نورا؟». لم يكن عليّ إلا أن أصمت.
+Mrs. Reed: So you didn't even tell a lie. You simply let it grow. | إذن لم تكذب حتى. تركت الكذبة تكبر فحسب.
+Mr. Crane: It grew very well. A lie that everybody likes needs no water. | كبرت جيدًا. الكذبة التي تعجب الجميع لا تحتاج إلى ماء.
+Lina: Were you in the fish market that evening, when we found the tapes? | هل كنت في سوق السمك ذلك المساء عندما وجدنا الأشرطة؟
+Mr. Crane: I go there sometimes. I stand under the old lamp and listen. | أذهب إلى هناك أحيانًا. أقف تحت المصباح القديم وأستمع.
+Mrs. Reed: To what? | إلى ماذا؟
+Mr. Crane: To nothing. That's my punishment, I suppose. What are you going to do with the tape? | إلى لا شيء. هذا عقابي على ما أظن. ماذا ستفعلون بالشريط؟
+Mrs. Reed: On Thursday at seven, I'm going to play it. You can listen at home, or you can come and speak. | يوم الخميس في السابعة سأشغّله. يمكنك أن تستمع في بيتك، أو أن تأتي وتتكلم.
+Mr. Crane: You would give me the microphone? After what I did with yours? | أتعطينني الميكروفون؟ بعد ما فعلته بميكروفونك؟
+Mrs. Reed: That's the difference between us, Mr. Crane. | هذا هو الفرق بيننا يا سيد كرين.
+?Why did Mr. Crane stop the warning?|He needed the boats to bring fish.|He thought Nora had made an error.|He had received a false report.|لو بقيت القوارب في الميناء لما كان لديه سمك للحفل.
+?How did the lie begin?|He stayed silent when someone guessed wrongly.|He wrote it in the newspaper.|He told it to Jack Moran first.|سأل أحدهم هل نسيت نورا فاكتفى بالصمت.
+?What does Mrs. Reed offer him?|a chance to speak on air|money to repair the hotel|the only copy of the tape|دعته إلى الحضور والكلام على الهواء.
++borrowed|اقترض
++truth|حقيقة
++lie|كذبة
++punishment|عقاب
++microphone|ميكروفون
+@s3-7|The Second Storm|العاصفة الثانية
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf, Mr. Crane:usm
+Narrator: On Thursday, the sky turns green at four, and by six the whole town is dark. | يوم الخميس تخضرّ السماء في الرابعة، وفي السادسة تكون البلدة كلها بلا كهرباء.
+Omar: The electricity has gone, and so have the telephones. | انقطعت الكهرباء وانقطعت الهواتف أيضًا.
+Lina: Jack Moran's grandson is out there with two other boats. They don't know what's coming. | حفيد جاك موران في البحر مع قاربين آخرين. إنهم لا يعلمون ما هو قادم.
+Ben: Boats have radios with batteries. If we could broadcast, they would hear us. | في القوارب أجهزة راديو تعمل بالبطاريات. لو استطعنا البث لسمعونا.
+Omar: With what power? We can't even boil an egg! | بأي كهرباء؟ لا نستطيع حتى أن نسلق بيضة!
+Narrator: There is a knock at the door. An old man stands in the rain beside a heavy machine on wheels. | يُطرق الباب. رجل عجوز يقف تحت المطر بجانب آلة ثقيلة على عجلات.
+Mr. Crane: It's the generator from the hotel. It hasn't run for years, but I put fuel in it. | هذا مولّد الفندق. لم يعمل منذ سنوات، لكني وضعت فيه وقودًا.
+Ben: Hold the lamp, Omar, and hand me that cable. | أمسك المصباح يا عمر وناولني ذلك السلك.
+Narrator: The machine coughs once, twice, and then begins to roar. | تسعل الآلة مرة ومرتين ثم تبدأ بالهدير.
+Lina: The needle is moving! We have power! | المؤشر يتحرك! لدينا كهرباء!
+Mr. Crane: Where's the main switch? | أين المفتاح الرئيسي؟
+Narrator: They all look at him. Slowly, Mr. Crane reaches out and turns it on. | ينظرون إليه جميعًا. يمد السيد كرين يده ببطء ويشغّله.
+Mrs. Reed: The lamp is red. My paper is pink. | المصباح أحمر. ورقتي وردية.
+Ben: You're on, Nora. | أنتِ على الهواء يا نورا.
+Mrs. Reed: This is Harbor Radio with a storm warning. All boats must return at once. I will say it again. | هنا راديو الميناء مع تحذير من عاصفة. على كل القوارب العودة فورًا. سأكرر ذلك.
+Narrator: She reads it again and again, for one hour and forty minutes, until her voice is almost gone. | تقرؤه مرة بعد مرة، ساعة وأربعين دقيقة، حتى يكاد صوتها يختفي.
+Omar: Lights! I can see lights at the harbor wall! One, two... | أضواء! أرى أضواء عند جدار الميناء! واحد، اثنان...
+Lina: Is there a third one? Omar, is there a third? | هل هناك ثالث؟ عمر، هل هناك ثالث؟
+Omar: Three! They're all in! | ثلاثة! وصلوا جميعًا!
+Narrator: Mr. Crane is sitting on the floor with his back against the egg boxes. | يجلس السيد كرين على الأرض وظهره إلى علب البيض.
+Mr. Crane: Nora, is it still on? | نورا، هل ما زال البث قائمًا؟
+Mrs. Reed: Yes. There's a chair here, if you want it. | نعم. هنا كرسي إن أردت.
+Mr. Crane: My name is Walter Crane. Thirty-six years ago, I switched off a warning, and I let this woman carry the blame. | اسمي والتر كرين. قبل ست وثلاثين سنة أوقفت تحذيرًا وتركت هذه المرأة تحمل اللوم.
+?Why could the boats still hear the radio?|Their radios used batteries.|They were near the school.|The telephones were working.|في القوارب أجهزة تعمل بالبطاريات.
+?What does Mr. Crane bring?|a machine that makes electricity|a new microphone|food for the fishermen|أحضر مولّد كهرباء من فندقه القديم.
+?Why is it important that he turns on the switch?|He once turned it off.|Nobody else can reach it.|Ben has hurt his hand.|هو نفسه من أوقف المفتاح قبل ست وثلاثين سنة.
++electricity|كهرباء
++batteries|بطاريات
++fuel|وقود
++cable|سلك
++blame|لوم
+@s3-8|Voices on the Wall|أصوات على الجدار
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf, Jack:usm
+Narrator: A week later, half the town is standing in the yard of the old school. | بعد أسبوع يقف نصف أهل البلدة في ساحة المدرسة القديمة.
+Jack: I'm not good at speeches, so I'll be quick. Nora, my grandson says thank you. | لا أجيد الخطب، لذا سأختصر. نورا، حفيدي يشكرك.
+Mrs. Reed: He came to see me himself. He brought me a fish the size of a dog. | لقد زارني بنفسه، وأحضر لي سمكة بحجم كلب.
+Jack: The boat owners have collected some money. It isn't for you. It's for the electricity bill. | جمع أصحاب القوارب بعض المال. ليس لك، بل لفاتورة الكهرباء.
+Ben: We've been given a permit for five years, and we can broadcast every evening. | حصلنا على ترخيص لخمس سنوات، ويمكننا البث كل مساء.
+Omar: Every evening! Who's going to make the coffee? | كل مساء! ومن سيُعد القهوة؟
+Lina: How is Mr. Crane? | كيف حال السيد كرين؟
+Mrs. Reed: Some people won't speak to him, and I understand that. I took him some soup. | بعض الناس لا يكلمونه، وأنا أفهم ذلك. أخذت إليه بعض الشوربة.
+Omar: You've forgiven him? | هل سامحته؟
+Mrs. Reed: I'm not sure that's the word. But I don't want to carry him around with me anymore. | لست متأكدة من أن هذه هي الكلمة. لكني لم أعد أريد أن أحمله معي أينما ذهبت.
+Ben: I have something as well. A parcel came from Canada this morning, from Ellen's neighbor. | لديّ شيء أنا أيضًا. وصل هذا الصباح طرد من كندا من جارة إلين.
+Mrs. Reed: The letters. She kept my letters? | الرسائل. هل احتفظت برسائلي؟
+Ben: All four, still closed. Would you like to be alone when you read them? | الأربع كلها، وما زالت مغلقة. هل تودين أن تكوني وحدك حين تقرئينها؟
+Mrs. Reed: No. I've been alone with this for long enough. Lina, read me the first one, please. | لا. بقيت وحدي مع هذا الأمر بما يكفي. لينا، اقرئي لي الأولى من فضلك.
+Narrator: They read until the sun goes down. Sometimes they laugh. | يقرؤون حتى تغيب الشمس. ويضحكون أحيانًا.
+Omar: Sorry, everyone, but my phone won't stop. People are asking why the café is closed. | عذرًا جميعًا، لكن هاتفي لا يتوقف. يسأل الناس لماذا المقهى مغلق.
+Lina: It isn't closed. Your cousin is there. | إنه ليس مغلقًا. ابن عمك هناك.
+Omar: They say I sent them a voice message. Listen to this. | يقولون إنني أرسلت إليهم رسالة صوتية. اسمعوا هذه.
+Narrator: Omar's voice comes out of the phone. "This is Omar. Don't come to the café. The water has made people ill." | يخرج صوت عمر من الهاتف: «معكم عمر. لا تأتوا إلى المقهى. الماء أمرض الناس».
+Lina: Omar, when did you say that? | عمر، متى قلت ذلك؟
+Omar: That's the problem. I never did. | هذه هي المشكلة. لم أقله قط.
+?What is the money from the boat owners for?|the station's electricity|a birthday present for Nora|a new boat|قال جاك إنه لفاتورة الكهرباء.
+?How does Mrs. Reed feel about Mr. Crane now?|She wants to be free of her anger.|She refuses to go anywhere near his hotel.|She has forgotten what he did.|قالت إنها لم تعد تريد أن تحمله معها أينما ذهبت.
+?What is the mystery at the end?|a message in Omar's voice that he didn't send|a letter that Ellen never finished|a caller who will not give his name|رسالة بصوت عمر لم يقلها.
++speeches|خطب
++collected|جمع
++parcel|طرد
++forgiven|سامح
++voice message|رسالة صوتية

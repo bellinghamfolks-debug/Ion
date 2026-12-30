@@ -173,7 +173,7 @@ private struct MessageBubble: View {
                     Text(L("يمكنك أن تقول:"))
                         .font(.caption.bold())
                     ForEach(message.suggestedReplies, id: \.self) { reply in
-                        Text(reply)
+                        SpokenEnglish(reply)
                             .font(.caption)
                             .environment(\.layoutDirection, .leftToRight)
                     }

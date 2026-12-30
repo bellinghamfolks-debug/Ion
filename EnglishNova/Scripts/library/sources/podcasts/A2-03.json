@@ -1,0 +1,218 @@
+{
+ "doc": {
+  "title": "How Elevator Doors See You",
+  "titleAr": "كيف يرانا باب المصعد",
+  "lines": [
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Read this message for me, Bridget. My voice is tired.",
+    "ar": "اقرئي هذه الرسالة بدلاً مني يا بريدجيت، فصوتي متعب."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "No way. You always ask when a question is hard.",
+    "ar": "مستحيل! تطلب مني ذلك دائماً حين يصعب السؤال."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Come on, it's only three short sentences.",
+    "ar": "هيا، إنها ثلاث جُمل قصيرة فقط."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Fine, but you must explain the science completely. Deal?",
+    "ar": "حسناً، لكن عليك أن تشرح الجانب العلمي كاملاً. اتفقنا؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Deal. What did our listener write?",
+    "ar": "اتفقنا. ماذا كتب مستمعنا؟"
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Tariq asks: \"My hand didn't touch the elevator door, but it opened. How?\"",
+    "ar": "يسأل طارق: \"لم تلمس يدي باب المصعد، ومع ذلك انفتح. كيف؟\""
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Many people think the door must hit their arm first.",
+    "ar": "يعتقد كثير من الناس أن الباب يجب أن يصطدم بذراعهم أولاً."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Older elevators really rely on a soft rubber edge.",
+    "ar": "المصاعد الأقدم تعتمد فعلاً على حافة مطاطية مرنة."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Modern elevators send an invisible beam across the entrance instead.",
+    "ar": "المصاعد الحديثة ترسل شعاعاً غير مرئي عبر المدخل بدلاً من ذلك."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Is it made of light?",
+    "ar": "هل هو شعاع ضوئي؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Yes, invisible light that our eyes cannot see.",
+    "ar": "نعم، ضوء غير مرئي لا تراه أعيننا."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "And when a hand blocks that path...",
+    "ar": "وعندما تعترض اليد ذلك المسار..."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "The sensor on the other side stops getting the signal.",
+    "ar": "يتوقف المستشعر في الجانب الآخر عن استقبال الإشارة."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Then the computer knows a person is there.",
+    "ar": "حينها يعرف الحاسوب بوجود شخص ما."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "And the motor pulls the doors back at once.",
+    "ar": "ويسحب المحرك البابين فوراً."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "That's clever. Is my hand always safe then?",
+    "ar": "هذا ذكي. هل يدي بأمان دائماً إذاً؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Not always! That's a dangerous mistake.",
+    "ar": "ليس دائماً! هذا خطأ خطير."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Why? What can go wrong?",
+    "ar": "لماذا؟ ما الذي قد يحدث؟"
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Some elevators only have one beam near your knees.",
+    "ar": "تحتوي بعض المصاعد على شعاع واحد فقط قرب الركبتين."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "uk-female",
+    "text": "Oh! A hand held high won't break it.",
+    "ar": "أوه! إذا رُفعت اليد للأعلى فلن تقطع الشعاع."
+   },
+   {
+    "speaker": "Ziad",
+    "voice": "young-male",
+    "text": "Yes. It's much safer to press the door button.",
+    "ar": "نعم، الضغط على زر الباب أكثر أماناً بكثير."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Bridget agree to read the listener's question?",
+    "choices": [
+     "Ziad promised to explain the full answer.",
+     "Ziad offered to buy her a cup of tea.",
+     "The message was written in very large letters."
+    ],
+    "answer": "Ziad promised to explain the full answer.",
+    "why": "وافقت بريدجيت على قراءة الرسالة بشرط أن يشرح زياد التفسير العلمي كاملاً."
+   },
+   {
+    "q": "What happens when a hand moves into the elevator entrance?",
+    "choices": [
+     "It breaks an invisible beam of light.",
+     "It pushes a small switch hidden in the floor.",
+     "It changes the air pressure inside the cabin."
+    ],
+    "answer": "It breaks an invisible beam of light.",
+    "why": "تعترض اليد مسار شعاع ضوئي غير مرئي ممتد عبر فتحة الباب فيتوقف وصول الإشارة."
+   },
+   {
+    "q": "Why can putting your hand out still be dangerous?",
+    "choices": [
+     "The sensor does not work when people talk.",
+     "Some elevators have only one low beam near the knees.",
+     "The computer takes several seconds to react."
+    ],
+    "answer": "Some elevators have only one low beam near the knees.",
+    "why": "بعض المصاعد تحتوي على شعاع منخفض واحد فقط، فلا تقطعه اليد المرتفعة."
+   }
+  ],
+  "words": [
+   {
+    "en": "elevator",
+    "ar": "مصعد"
+   },
+   {
+    "en": "invisible",
+    "ar": "غير مرئي"
+   },
+   {
+    "en": "beam",
+    "ar": "شعاع"
+   },
+   {
+    "en": "entrance",
+    "ar": "مدخل"
+   },
+   {
+    "en": "sensor",
+    "ar": "مستشعر"
+   },
+   {
+    "en": "motor",
+    "ar": "محرك"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The title 'The Invisible Elevator Door' implies the door itself is invisible rather than the sensor beam.",
+    "Unnatural absence of common contractions in spoken dialogue ('it is', 'did not', 'That is', 'will not').",
+    "Minor literal phrasing in Arabic translation ('تفعل ذلك بالفعل')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Elevator door reopening devices use optical infrared light beams or light curtains, not beams of sound; removed the reference to sound."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Arabic translation for 'it opened' was 'فتح' instead of the natural reflexive 'انفتح'.",
+    "Arabic translation for 'Is it made of light?' was overly literal ('مصنوع من الضوء'); improved to natural phrasing ('هل هو شعاع ضوئي؟')."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "doc": {
+  "title": "Job interviews",
+  "titleAr": "مقابلات العمل",
+  "lines": [
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "Thanks for coming in, Yusuf. Rather than walk me through your résumé, tell me about a day that went badly.",
+    "ar": "شكرًا على حضورك يا يوسف. بدل أن تعرض عليّ سيرتك الذاتية، حدثني عن يوم سار بشكل سيئ."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "That's an unusual way to start. Let me think of an honest one.",
+    "ar": "بداية غير مألوفة. دعني أفكر في مثال صادق."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "Take your time.",
+    "ar": "خذ وقتك."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "Two years ago, I sent a delivery of medicine to the wrong clinic, forty kilometers away.",
+    "ar": "قبل سنتين أرسلت شحنة أدوية إلى العيادة الخطأ، على بعد أربعين كيلومترًا."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "What had gone wrong, exactly?",
+    "ar": "ما الذي حدث بالضبط؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "Two clinics had almost the same name, and I trusted my memory instead of the code.",
+    "ar": "كان لعيادتين الاسم نفسه تقريبًا، فوثقت بذاكرتي بدل الرمز."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "And how did you handle it?",
+    "ar": "وكيف تعاملت مع الأمر؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "I told my manager before anyone noticed, then drove there and moved the boxes myself.",
+    "ar": "أخبرت مديري قبل أن يلاحظ أحد، ثم قدت إلى هناك ونقلت الصناديق بنفسي."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "Plenty of people would have kept quiet.",
+    "ar": "كثيرون كانوا سيلزمون الصمت."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "I was tempted, frankly. But someone was waiting for that medicine.",
+    "ar": "راودني ذلك بصراحة. لكن هناك من كان ينتظر ذلك الدواء."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "What has changed since then?",
+    "ar": "وما الذي تغيّر منذ ذلك الوقت؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "I wrote a rule for the whole team: read the code aloud before the van leaves. We haven't had a mix-up since.",
+    "ar": "وضعت قاعدة للفريق كله: اقرأ الرمز بصوت عالٍ قبل خروج الشاحنة. ولم يحدث التباس منذ ذلك الحين."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "Where would you say you still fall short?",
+    "ar": "وفيمَ ترى أنك ما زلت مقصّرًا؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "I find it hard to hand work over. I tend to check things that other people have already checked.",
+    "ar": "يصعب عليّ تسليم العمل لغيري. أميل إلى مراجعة ما راجعه الآخرون."
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "At least you know it. Do you have any questions for me?",
+    "ar": "على الأقل أنت تدرك ذلك. هل لديك أسئلة لي؟"
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "us-male",
+    "text": "Yes. What made the last person leave this job?",
+    "ar": "نعم. ما الذي جعل من سبقني يترك هذه الوظيفة؟"
+   },
+   {
+    "speaker": "Ms. Okafor",
+    "voice": "uk-female",
+    "text": "That's a brave question. The hours, mostly. We've changed the shifts since then, and I'll show you how.",
+    "ar": "سؤال جريء. ساعات العمل في الغالب. لقد غيّرنا الورديات منذ ذلك الوقت، وسأريك كيف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the delivery go to the wrong clinic?",
+    "choices": [
+     "Yusuf relied on his memory.",
+     "The code was printed badly.",
+     "The driver got lost."
+    ],
+    "answer": "Yusuf relied on his memory.",
+    "why": "تشابه الاسمان فوثق بذاكرته بدل قراءة الرمز."
+   },
+   {
+    "q": "What does his story mainly show about him?",
+    "choices": [
+     "He admits mistakes and prevents them.",
+     "He works faster than others.",
+     "He knows every street in the area very well."
+    ],
+    "answer": "He admits mistakes and prevents them.",
+    "why": "أخبر مديره فورًا ثم وضع قاعدة تمنع تكرار الخطأ."
+   },
+   {
+    "q": "What weakness does he describe?",
+    "choices": [
+     "He struggles to let others finish work.",
+     "He is often late for his shifts.",
+     "He gets nervous with clients."
+    ],
+    "answer": "He struggles to let others finish work.",
+    "why": "قال إنه يعيد مراجعة ما راجعه غيره ويصعب عليه تسليم العمل."
+   },
+   {
+    "q": "How does Ms. Okafor react to his question?",
+    "choices": [
+     "She answers it openly.",
+     "She refuses to discuss it.",
+     "She says it is rude."
+    ],
+    "answer": "She answers it openly.",
+    "why": "وصفته بالجريء ثم أخبرته بالسبب الحقيقي وما تغير."
+   }
+  ],
+  "words": [
+   {
+    "en": "delivery",
+    "ar": "شحنة"
+   },
+   {
+    "en": "clinic",
+    "ar": "عيادة"
+   },
+   {
+    "en": "code",
+    "ar": "رمز"
+   },
+   {
+    "en": "tempted",
+    "ar": "راوده الأمر"
+   },
+   {
+    "en": "frankly",
+    "ar": "بصراحة"
+   },
+   {
+    "en": "mix-up",
+    "ar": "التباس"
+   },
+   {
+    "en": "shifts",
+    "ar": "ورديات"
+   },
+   {
+    "en": "brave",
+    "ar": "جريء"
+   }
+  ],
+  "goalAr": "تجيب عن أسئلة المقابلة بمثال حقيقي، وتذكر ضعفك بصدق، وتسأل سؤالًا ذكيًا.",
+  "phrases": [
+   {
+    "en": "Take your time.",
+    "ar": "خذ وقتك."
+   },
+   {
+    "en": "Let me think of an honest one.",
+    "ar": "دعني أفكر في مثال صادق."
+   },
+   {
+    "en": "how did you handle it?",
+    "ar": "كيف تعاملت مع الأمر؟"
+   },
+   {
+    "en": "What has changed since then?",
+    "ar": "ما الذي تغيّر منذ ذلك الوقت؟"
+   },
+   {
+    "en": "fall short",
+    "ar": "يقصّر"
+   },
+   {
+    "en": "I find it hard to",
+    "ar": "يصعب عليّ أن"
+   },
+   {
+    "en": "I tend to",
+    "ar": "أميل إلى"
+   },
+   {
+    "en": "Do you have any questions for me?",
+    "ar": "هل لديك أسئلة لي؟"
+   }
+  ],
+  "roleplay": "You are at an interview for a job you really want, and you must describe a mistake you once made; the tutor is the interviewer."
+ },
+ "log": []
+}

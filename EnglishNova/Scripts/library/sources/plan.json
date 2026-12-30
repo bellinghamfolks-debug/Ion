@@ -1,0 +1,798 @@
+{
+ "podcasts": {
+  "A1-01": {
+   "level": "A1",
+   "area": "everyday life"
+  },
+  "A1-02": {
+   "level": "A1",
+   "area": "everyday life"
+  },
+  "A1-03": {
+   "level": "A1",
+   "area": "how things work"
+  },
+  "A1-04": {
+   "level": "A1",
+   "area": "how things work"
+  },
+  "A1-05": {
+   "level": "A1",
+   "area": "places heard and felt"
+  },
+  "A1-06": {
+   "level": "A1",
+   "area": "places heard and felt"
+  },
+  "A1-07": {
+   "level": "A1",
+   "area": "work"
+  },
+  "A1-10": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-11": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-12": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-13": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-14": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-15": {
+   "level": "A1",
+   "area": "short human stories"
+  },
+  "A1-16": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-17": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-18": {
+   "level": "A1",
+   "area": "short human stories"
+  },
+  "A1-19": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-20": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-21": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-22": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-23": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-24": {
+   "level": "A1",
+   "area": "short human stories"
+  },
+  "A1-25": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-26": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-27": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-28": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-29": {
+   "level": "A1",
+   "area": "short human stories"
+  },
+  "A1-30": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A1-31": {
+   "level": "A1",
+   "area": "everyday English"
+  },
+  "A2-01": {
+   "level": "A2",
+   "area": "everyday life"
+  },
+  "A2-02": {
+   "level": "A2",
+   "area": "everyday life"
+  },
+  "A2-03": {
+   "level": "A2",
+   "area": "how things work"
+  },
+  "A2-04": {
+   "level": "A2",
+   "area": "how things work"
+  },
+  "A2-05": {
+   "level": "A2",
+   "area": "places heard and felt"
+  },
+  "A2-06": {
+   "level": "A2",
+   "area": "places heard and felt"
+  },
+  "A2-10": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-11": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-12": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-13": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-14": {
+   "level": "A2",
+   "area": "short human stories"
+  },
+  "A2-15": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-16": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-17": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-18": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-19": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-20": {
+   "level": "A2",
+   "area": "short human stories"
+  },
+  "A2-21": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-22": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-23": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-24": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-25": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-26": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-27": {
+   "level": "A2",
+   "area": "short human stories"
+  },
+  "A2-28": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-29": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-30": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "A2-31": {
+   "level": "A2",
+   "area": "everyday English"
+  },
+  "B1-01": {
+   "level": "B1",
+   "area": "everyday life"
+  },
+  "B1-02": {
+   "level": "B1",
+   "area": "everyday life"
+  },
+  "B1-03": {
+   "level": "B1",
+   "area": "how things work"
+  },
+  "B1-05": {
+   "level": "B1",
+   "area": "places heard and felt"
+  },
+  "B1-10": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-11": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-12": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-13": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-14": {
+   "level": "B1",
+   "area": "short human stories"
+  },
+  "B1-15": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-16": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-17": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-18": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-19": {
+   "level": "B1",
+   "area": "short human stories"
+  },
+  "B1-20": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-21": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-22": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-23": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-24": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-25": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-26": {
+   "level": "B1",
+   "area": "short human stories"
+  },
+  "B1-27": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-28": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-29": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-30": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-31": {
+   "level": "B1",
+   "area": "short human stories"
+  },
+  "B1-32": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B1-33": {
+   "level": "B1",
+   "area": "everyday English"
+  },
+  "B2-10": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-11": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-12": {
+   "level": "B2",
+   "area": "short human stories"
+  },
+  "B2-13": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-14": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-15": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-16": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-17": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-18": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-19": {
+   "level": "B2",
+   "area": "short human stories"
+  },
+  "B2-20": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-21": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-22": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-23": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-24": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-25": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-26": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-27": {
+   "level": "B2",
+   "area": "short human stories"
+  },
+  "B2-28": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-29": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-30": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-31": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-32": {
+   "level": "B2",
+   "area": "everyday English"
+  },
+  "B2-33": {
+   "level": "B2",
+   "area": "short human stories"
+  },
+  "C1-10": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-11": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-12": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-13": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-14": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-15": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-16": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-17": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-18": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-19": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-20": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-21": {
+   "level": "C1",
+   "area": "everyday English"
+  }
+ },
+ "books": {
+  "b01": {
+   "level": "A1"
+  },
+  "b02": {
+   "level": "A1"
+  },
+  "b03": {
+   "level": "A2"
+  },
+  "b04": {
+   "level": "A2"
+  },
+  "b05": {
+   "level": "B1"
+  },
+  "b06": {
+   "level": "B1"
+  },
+  "b07": {
+   "level": "B2"
+  },
+  "b08": {
+   "level": "B2"
+  },
+  "b09": {
+   "level": "C1"
+  },
+  "b10": {
+   "level": "C1"
+  }
+ },
+ "seasonInfo": {
+  "s1": {
+   "level": "A1",
+   "title": "New in Town",
+   "titleAr": "وافدة جديدة",
+   "blurbAr": "تصل لينا إلى بلدة إنجليزية صغيرة لتدرس اللغة، فتجد دفترًا غامضًا بلا اسم. من صاحبه؟"
+  },
+  "s2": {
+   "level": "A2",
+   "title": "The Notebook",
+   "titleAr": "الدفتر",
+   "blurbAr": "تتبع لينا وعمر والسيدة ريد وبن أدلة الدفتر على طول الساحل."
+  },
+  "s3": {
+   "level": "B1",
+   "title": "The Broadcast",
+   "titleAr": "البث",
+   "blurbAr": "يبدأ الأصدقاء برنامجًا في إذاعة البلدة، ويكتشفون لماذا أُغلقت المحطة القديمة."
+  },
+  "s4": {
+   "level": "B2",
+   "title": "Open Line",
+   "titleAr": "خط مفتوح",
+   "blurbAr": "رسائل كاذبة تفرّق أهل البلدة، والأصدقاء يبحثون عن مصدرها ويصلحون ما أفسدته."
+  }
+ },
+ "careers": {
+  "business-01": {
+   "level": "A2"
+  },
+  "business-02": {
+   "level": "A2"
+  },
+  "business-03": {
+   "level": "A2"
+  },
+  "business-04": {
+   "level": "A2"
+  },
+  "business-05": {
+   "level": "B1"
+  },
+  "business-06": {
+   "level": "B1"
+  },
+  "business-07": {
+   "level": "B1"
+  },
+  "business-08": {
+   "level": "B1"
+  },
+  "business-09": {
+   "level": "B2"
+  },
+  "business-10": {
+   "level": "B2"
+  },
+  "health-01": {
+   "level": "A2"
+  },
+  "health-02": {
+   "level": "A2"
+  },
+  "health-03": {
+   "level": "A2"
+  },
+  "health-04": {
+   "level": "A2"
+  },
+  "health-05": {
+   "level": "B1"
+  },
+  "health-06": {
+   "level": "B1"
+  },
+  "health-07": {
+   "level": "B1"
+  },
+  "health-08": {
+   "level": "B1"
+  },
+  "health-09": {
+   "level": "B2"
+  },
+  "health-10": {
+   "level": "B2"
+  },
+  "tech-01": {
+   "level": "A2"
+  },
+  "tech-02": {
+   "level": "A2"
+  },
+  "tech-03": {
+   "level": "A2"
+  },
+  "tech-04": {
+   "level": "A2"
+  },
+  "tech-05": {
+   "level": "B1"
+  },
+  "tech-06": {
+   "level": "B1"
+  },
+  "tech-07": {
+   "level": "B1"
+  },
+  "tech-08": {
+   "level": "B1"
+  },
+  "tech-09": {
+   "level": "B2"
+  },
+  "tech-10": {
+   "level": "B2"
+  },
+  "travel-01": {
+   "level": "A2"
+  },
+  "travel-02": {
+   "level": "A2"
+  },
+  "travel-03": {
+   "level": "A2"
+  },
+  "travel-04": {
+   "level": "A2"
+  },
+  "travel-05": {
+   "level": "B1"
+  },
+  "travel-06": {
+   "level": "B1"
+  },
+  "travel-07": {
+   "level": "B1"
+  },
+  "travel-08": {
+   "level": "B1"
+  },
+  "travel-09": {
+   "level": "B2"
+  },
+  "travel-10": {
+   "level": "B2"
+  }
+ },
+ "foundation": {
+  "letters-1": {},
+  "letters-2": {},
+  "letters-3": {},
+  "short-a": {},
+  "short-e": {},
+  "short-i": {},
+  "short-o": {},
+  "short-u": {},
+  "sh-ch": {},
+  "th": {},
+  "ck-ng": {},
+  "magic-e-1": {},
+  "magic-e-2": {},
+  "ee-ea": {},
+  "ai-ay": {},
+  "oa-ow": {},
+  "oo": {},
+  "ar-or": {},
+  "er-ir-ur": {},
+  "ou-oi": {},
+  "blends-1": {},
+  "blends-2": {},
+  "silent": {},
+  "sight-1": {},
+  "sight-2": {},
+  "numbers": {},
+  "spell-name": {},
+  "syllables": {},
+  "sentences": {},
+  "first-talk": {}
+ },
+ "phrases": {
+  "phrasal-get": {},
+  "phrasal-take": {},
+  "phrasal-come": {},
+  "phrasal-work": {},
+  "phrasal-home": {},
+  "phrasal-people": {},
+  "phrasal-travel": {},
+  "phrasal-problem": {},
+  "phrasal-talk": {},
+  "phrasal-adv": {},
+  "idiom-time": {},
+  "idiom-body": {},
+  "idiom-weather": {},
+  "idiom-work": {},
+  "idiom-feel": {},
+  "idiom-talk": {},
+  "chunk-start": {},
+  "chunk-opinion": {},
+  "chunk-ask": {},
+  "chunk-story": {},
+  "chunk-time": {},
+  "chunk-polite": {},
+  "chunk-plans": {},
+  "chunk-shop": {},
+  "chunk-work": {},
+  "chunk-feel": {},
+  "chunk-describe": {},
+  "chunk-compare": {}
+ },
+ "contrast": {
+  "01": {},
+  "02": {},
+  "03": {},
+  "04": {},
+  "05": {},
+  "06": {},
+  "07": {},
+  "08": {},
+  "09": {},
+  "10": {},
+  "11": {},
+  "12": {},
+  "13": {},
+  "14": {},
+  "15": {},
+  "16": {},
+  "17": {},
+  "18": {},
+  "19": {},
+  "20": {},
+  "21": {},
+  "22": {},
+  "23": {},
+  "24": {},
+  "25": {},
+  "26": {},
+  "27": {},
+  "28": {},
+  "29": {},
+  "30": {}
+ },
+ "sounds": {
+  "p-b": {},
+  "v-f": {},
+  "th-voiceless": {},
+  "th-voiced": {},
+  "ch-sh": {},
+  "ng": {},
+  "r": {},
+  "l-dark": {},
+  "i-ee": {},
+  "e-i": {},
+  "a-u": {},
+  "o-aw": {},
+  "schwa": {},
+  "w-v": {},
+  "zh": {},
+  "clusters": {}
+ },
+ "speech": {
+  "stress-1": {},
+  "stress-2": {},
+  "stress-3": {},
+  "stress-4": {},
+  "stress-5": {},
+  "stress-6": {},
+  "fast-01": {},
+  "fast-02": {},
+  "fast-03": {},
+  "fast-04": {},
+  "fast-05": {},
+  "fast-06": {},
+  "fast-07": {},
+  "fast-08": {},
+  "fast-09": {},
+  "fast-10": {}
+ }
+}

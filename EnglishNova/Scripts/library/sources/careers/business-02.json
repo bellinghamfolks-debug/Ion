@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Writing clear emails",
+  "titleAr": "كتابة رسائل واضحة",
+  "lines": [
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Tim, I read your email twice, and I still don't know what you want.",
+    "ar": "قرأت رسالتك مرتين يا تيم، وما زلت لا أعرف ماذا تريد."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "Oh no. Was my English bad?",
+    "ar": "يا إلهي. هل كانت لغتي سيئة؟"
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Your English was fine. The question was hiding at the end.",
+    "ar": "لغتك جيدة. لكن السؤال كان مختبئًا في النهاية."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "I wanted to be polite first.",
+    "ar": "أردت أن أكون مهذبًا أولًا."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "One polite line is enough. Then ask.",
+    "ar": "سطر مهذب واحد يكفي. ثم اسأل."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "Like this? \"Could you please send me the price list?\"",
+    "ar": "هكذا؟ «هل ترسلين لي قائمة الأسعار من فضلك؟»"
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Perfect. Now, when do you need it?",
+    "ar": "ممتاز. والآن، متى تحتاج إليها؟"
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "By Wednesday.",
+    "ar": "قبل الأربعاء."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Then say so, or I'll send it next month.",
+    "ar": "قل ذلك إذن، وإلا أرسلتها الشهر القادم."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "And the subject line? I wrote \"Hello\".",
+    "ar": "وعنوان الرسالة؟ كتبت «مرحبًا»."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "I get forty emails a day. Ten of them say \"Hello\".",
+    "ar": "تصلني أربعون رسالة يوميًا، عشر منها عنوانها «مرحبًا»."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "\"Price list needed by Wednesday\". Is that too direct?",
+    "ar": "«مطلوب قائمة الأسعار قبل الأربعاء». هل هذا مباشر أكثر من اللازم؟"
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "No, it's kind. I can answer without opening it.",
+    "ar": "لا، بل هو لطف. يمكنني الرد دون أن أفتحها."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "How should I finish?",
+    "ar": "وكيف أختم؟"
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "\"Best regards\" and your full name. No smiley faces to clients.",
+    "ar": "«مع أطيب التحيات» واسمك الكامل. لا وجوه ضاحكة للعملاء."
+   },
+   {
+    "speaker": "Tim",
+    "voice": "young-male",
+    "text": "I'll write it again now. It will take two minutes.",
+    "ar": "سأعيد كتابتها الآن. لن تستغرق سوى دقيقتين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was wrong with Tim's first email?",
+    "choices": [
+     "The request was hard to find.",
+     "The grammar was full of mistakes.",
+     "It was sent to the wrong person."
+    ],
+    "answer": "The request was hard to find.",
+    "why": "تقول نورا إن لغته جيدة لكن السؤال كان مختبئًا في نهاية الرسالة."
+   },
+   {
+    "q": "Why does Nora want a date in the email?",
+    "choices": [
+     "So she knows when to answer.",
+     "So she can file it.",
+     "So it looks more polite to him."
+    ],
+    "answer": "So she knows when to answer.",
+    "why": "من دون موعد قد ترسل القائمة الشهر القادم كما قالت مازحة."
+   },
+   {
+    "q": "Which subject line does Tim choose in the end?",
+    "choices": [
+     "Price list needed by Wednesday",
+     "Hello from Tim",
+     "Best regards"
+    ],
+    "answer": "Price list needed by Wednesday",
+    "why": "هذا العنوان يوضح الطلب والموعد دون فتح الرسالة."
+   },
+   {
+    "q": "What should Tim leave out of emails to clients?",
+    "choices": [
+     "smiley faces",
+     "his full name",
+     "a polite line"
+    ],
+    "answer": "smiley faces",
+    "why": "طلبت منه نورا ألا يضع وجوهًا ضاحكة للعملاء."
+   }
+  ],
+  "words": [
+   {
+    "en": "email",
+    "ar": "رسالة إلكترونية"
+   },
+   {
+    "en": "polite",
+    "ar": "مهذب"
+   },
+   {
+    "en": "price",
+    "ar": "سعر"
+   },
+   {
+    "en": "list",
+    "ar": "قائمة"
+   },
+   {
+    "en": "subject",
+    "ar": "موضوع أو عنوان الرسالة"
+   },
+   {
+    "en": "direct",
+    "ar": "مباشر"
+   },
+   {
+    "en": "clients",
+    "ar": "عملاء"
+   },
+   {
+    "en": "enough",
+    "ar": "كافٍ"
+   }
+  ],
+  "goalAr": "تكتب رسالة عمل قصيرة فيها عنوان واضح وطلب واحد وموعد.",
+  "phrases": [
+   {
+    "en": "Could you please send me",
+    "ar": "هل ترسل لي من فضلك"
+   },
+   {
+    "en": "when do you need it?",
+    "ar": "متى تحتاج إليه؟"
+   },
+   {
+    "en": "By Wednesday.",
+    "ar": "قبل الأربعاء."
+   },
+   {
+    "en": "Is that too direct?",
+    "ar": "هل هذا مباشر أكثر من اللازم؟"
+   },
+   {
+    "en": "One polite line is enough.",
+    "ar": "سطر مهذب واحد يكفي."
+   },
+   {
+    "en": "How should I finish?",
+    "ar": "كيف أختم؟"
+   },
+   {
+    "en": "Best regards",
+    "ar": "مع أطيب التحيات"
+   },
+   {
+    "en": "I'll write it again",
+    "ar": "سأعيد كتابتها"
+   }
+  ],
+  "roleplay": "You must ask a supplier by email for a price list; tell the tutor, who is your colleague, what you will write line by line."
+ },
+ "log": []
+}

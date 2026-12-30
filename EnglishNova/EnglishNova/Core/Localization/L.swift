@@ -251,7 +251,7 @@ func Lf(_ arabicTemplate: String, _ args: String...) -> String {
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return result
+    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
 }
 
 func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...) -> String {
@@ -260,5 +260,48 @@ func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...)
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return result
+    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
+}
+
+/// Arabic changes the counted noun with its number: ٣ أيام، ١١ يومًا، يوم واحد. Templates hold one form; this puts the right one.
+enum ArabicCount {
+    private static let nouns: [(forms: Set<String>, few: String, many: String, hundred: String)] = [
+        (["أيام", "يومًا", "يوم"], "أيام", "يومًا", "يوم"),
+        (["دقائق", "دقيقة"], "دقائق", "دقيقة", "دقيقة"),
+        (["نقاط", "نقطة"], "نقاط", "نقطة", "نقطة"),
+        (["كلمات", "كلمة"], "كلمات", "كلمة", "كلمة")
+    ]
+    private static let pattern = try? NSRegularExpression(pattern: #"(?<![\d.,/٫])(\d+) (أيام|يومًا|يوم|دقائق|دقيقة|نقاط|نقطة|كلمات|كلمة)(?![\p{L}\p{M}])"#)
+
+    static func agree(_ text: String) -> String {
+        guard let pattern else { return text }
+        var result = text
+        for match in pattern.matches(in: text, range: NSRange(text.startIndex..., in: text)).reversed() {
+            guard let whole = Range(match.range, in: text), let digits = Range(match.range(at: 1), in: text),
+                  let word = Range(match.range(at: 2), in: text), let number = Int(text[digits]),
+                  let noun = nouns.first(where: { $0.forms.contains(String(text[word])) }) else { continue }
+            let fixed: String
+            switch number % 100 {
+            case 3...10: fixed = "\(number) \(noun.few)"
+            case 11...99: fixed = "\(number) \(noun.many)"
+            default: fixed = "\(number) \(noun.hundred)"
+            }
+            result.replaceSubrange(whole, with: fixed)
+        }
+        return result
+    }
+
+    /// The words after a streak's number: ٣ أيام متتالية، ١١ يومًا متتاليًا، and just يوم for one.
+    static func streakUnit(_ number: Int) -> String {
+        switch number % 100 {
+        case 3...10: return "أيام متتالية"
+        case 11...99: return "يومًا متتاليًا"
+        default: return number == 0 ? "أيام متتالية" : "يوم"
+        }
+    }
+
+    static func dayUnit(_ number: Int) -> String {
+        if number == 0 { return "أيام" }
+        return String(agree("\(number) يوم").drop { $0 != " " }.dropFirst())
+    }
 }

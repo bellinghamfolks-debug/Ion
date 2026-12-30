@@ -40,7 +40,7 @@ struct PrivacyView: View {
     var body: some View {
         LegalDocumentView(
             title: L("سياسة الخصوصية"),
-            updated: LE("آخر تحديث: 24 ديسمبر 2026 (الإصدار 2.0)", "Last updated: December 24, 2026 (version 2.0)"),
+            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
             intro: privacyIntro,
             sections: privacySections
         )
@@ -92,7 +92,20 @@ struct PrivacyView: View {
             ]),
             .init(title: "الصوت والتعرّف على الكلام", paragraphs: [
                 "يستخدم التطبيق خدمات iOS للميكروفون والتعرّف على الكلام عندما تبدأ تدريبًا صوتيًا. طريقة معالجة Apple للصوت تخضع لإعدادات جهازك وسياسات Apple وقد تختلف بحسب اللغة والجهاز والاتصال.",
-                "في تدريب النطق والمحادثة النصية يحفظ EnglishNova النتائج التعليمية المشتقة فقط، مثل النص المتعرّف إليه والدرجات والكلمات التي تحتاج إلى مراجعة، ولا يرفع ملف التسجيل الصوتي الخام إلى خادمه. المكالمة المباشرة مع المدرّس استثناء موضّح في قسمها."
+                "في تدريب النطق والمحادثة النصية يحفظ EnglishNova النتائج التعليمية المشتقة فقط، مثل النص المتعرّف إليه والدرجات والكلمات التي تحتاج إلى مراجعة، ولا يرفع ملف التسجيل الصوتي الخام إلى خادمه. المكالمة المباشرة وتقييم النطق من صوتك استثناءان موضّحان في قسميهما."
+            ]),
+            .init(title: "تقييم النطق والطلاقة من صوتك", paragraphs: [
+                "في «أصوات يصعب نطقها» و«النبر والنغمة» وتمارين التحدّث التي تطلب فيها تقييمًا دقيقًا، وفي «دقيقة بلا توقف»، يُرسل تسجيلك القصير إلى خادم EnglishNova ومنه إلى خدمة الذكاء الاصطناعي ليُحلَّل، ثم لا يُحفظ على الخادم. تُحفظ في تقدّمك النتيجة والكلمات التي تحتاج إلى تدريب.",
+                "تسجيلات «صوتي كل شهر» تبقى على جهازك، ويمكنك حذف أي تسجيل منها. الأنشطة التي لا تطلب فيها تقييمًا لا ترسل صوتك.",
+                "في الدرس بلا لمس يتعرّف جهازك على إجابتك بخدمة Apple، ولا يُرسل الصوت إلى خادم EnglishNova."
+            ]),
+            .init(title: "الأخبار والنصوص التي تستوردها", paragraphs: [
+                "في «حوّل أي نص إلى درس» يُرسل النص الذي تلصقه أو تختار ملفه إلى الخادم ومنه إلى خدمة الذكاء الاصطناعي ليكتب منه درسًا. لا يُحفظ النص على الخادم، ويُحفظ الدرس الناتج على جهازك وحده. لا تستورد نصوصًا سرية.",
+                "تُكتب أخبار اليوم مرة واحدة لكل مستوى للجميع من مصادر عامة، ولا يدخل فيها شيء من بياناتك."
+            ]),
+            .init(title: "المجموعات والشهادات", paragraphs: [
+                "إذا أنشأت مجموعة أو انضممت إليها برمز، يرى أعضاؤها اسم العرض ونقاط أسبوعك فقط. يمكنك المغادرة متى شئت، ويستطيع منشئ المجموعة إخراج عضو منها.",
+                "الشهادة صفحة عامة لا يصل إليها إلا من يملك رمزها، وتعرض الاسم الذي كتبته والمستوى والتاريخ ومعدلك. تُحذف شهاداتك وعضويتك في المجموعات عند حذف حسابك."
             ]),
             .init(title: "تدريب الكتابة", paragraphs: [
                 "يُرسل نصك ونوع الكتابة والمهمة إلى الخادم للتقييم. وعند كتابة نسخة محسّنة تُرسل المسودة السابقة أيضًا للمقارنة بينهما."
@@ -119,7 +132,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "بيانات تبقى على جهازك", paragraphs: [
                 "صورة الملف الشخصي المختارة داخل التطبيق تبقى على الجهاز ولا تُرفع إلى خادم EnglishNova.",
-                "تبقى على جهازك أيضًا: جلسة اليوم وما أنجزته فيها، وحماية السلسلة، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة.",
+                "تبقى على جهازك أيضًا: جلسة اليوم وما أنجزته فيها، وحماية السلسلة، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة، وتسجيلات «صوتي كل شهر»، والدروس التي صنعتها من نصوصك، والأصوات التي نزّلتها.",
                 "رمز جلسة تسجيل الدخول يُحفظ في Keychain على الجهاز. كما قد تبقى محادثات المدرّب وملفات النسخ المحلية داخل مساحة التطبيق إلى أن تحذفها أو تحذف التطبيق."
             ]),
             .init(title: "التشخيص", paragraphs: [
@@ -135,7 +148,7 @@ struct PrivacyView: View {
                 "قد تمر بيانات الخدمة عبر مزودي الاستضافة والبنية التحتية اللازمين لتشغيل الخادم."
             ]),
             .init(title: "حذف الحساب والبيانات", paragraphs: [
-                "يمكنك حذف حسابك من شاشة الحساب. يؤدي ذلك إلى حذف الحساب والتقدّم وذاكرة المدرّس وتحليل المدرّب وإعدادات الخصوصية المرتبطة به من خادم EnglishNova.",
+                "يمكنك حذف حسابك من شاشة الحساب. يؤدي ذلك إلى حذف الحساب والتقدّم وذاكرة المدرّس وتحليل المدرّب والشهادات وعضوية المجموعات وإعدادات الخصوصية المرتبطة به من خادم EnglishNova.",
                 "حذف الحساب لا يمحو تلقائيًا كل نسخة محلية موجودة على جهازك. لحذف البيانات المحلية بالكامل يمكنك حذف التطبيق وبياناته من الجهاز."
             ]),
             .init(title: "المشاركة والبيع", paragraphs: [
@@ -182,7 +195,20 @@ struct PrivacyView: View {
             ]),
             .init(title: "Speech recognition", paragraphs: [
                 "The app uses iOS microphone and speech-recognition services when you start voice practice. Apple's processing depends on your device, language, connectivity, settings, and Apple policies.",
-                "In pronunciation and text conversation practice EnglishNova keeps only educational results such as recognized text and scores, and does not upload the raw audio file. Live tutor calls are the exception described in their own section."
+                "In pronunciation and text conversation practice EnglishNova keeps only educational results such as recognized text and scores, and does not upload the raw audio file. Live tutor calls and assessments of your voice are exceptions, described in their own sections."
+            ]),
+            .init(title: "Pronunciation and fluency from your voice", paragraphs: [
+                "In Hard sounds, Stress and tune, speaking exercises where you ask for a precise assessment, and One minute non-stop, your short recording is sent to the EnglishNova server and on to the AI service to be analysed, and is then not kept on the server. The result and the words to practise are saved in your progress.",
+                "Recordings in My voice each month stay on your device, and you can delete any of them. Activities where you don't ask for an assessment don't send your voice.",
+                "In a hands-free lesson your device recognises your answer with Apple's service; the audio isn't sent to the EnglishNova server."
+            ]),
+            .init(title: "News and texts you import", paragraphs: [
+                "In Turn any text into a lesson, the text you paste or the file you choose is sent to the server and on to the AI service, which writes a lesson from it. The text isn't kept on the server; the finished lesson is saved only on your device. Don't import confidential texts.",
+                "Daily news is written once per level for everyone from public sources, and uses none of your data."
+            ]),
+            .init(title: "Groups and certificates", paragraphs: [
+                "If you create a group or join one with a code, its members see only your display name and your points this week. You can leave at any time, and the person who created the group can remove a member.",
+                "A certificate is a public page reachable only with its code. It shows the name you typed, the level, the date and your average. Your certificates and group memberships are deleted with your account."
             ]),
             .init(title: "Writing coach", paragraphs: [
                 "Your text, writing type and task are sent to the server for feedback. When you write an improved version, the previous draft is sent too so both can be compared."
@@ -209,7 +235,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "Data on your device", paragraphs: [
                 "Your in-app profile photo remains on your device. The sign-in session token is stored in Keychain. Tutor history and local backup files may also remain in the app's local storage until removed.",
-                "Today's session progress, streak freezes, your voice choice and mock-test results before sync also stay on your device."
+                "Today's session progress, streak freezes, your voice choice, mock-test results before sync, My voice each month recordings, lessons made from your texts and downloaded voices also stay on your device."
             ]),
             .init(title: "Diagnostics", paragraphs: [
                 "The app keeps a technical log on your device to find faults: screens opened, how long they took to load, network and audio errors, hangs and crashes. It never contains your answers, what you say or your password, and emails and tokens are removed automatically.",
@@ -224,7 +250,7 @@ struct PrivacyView: View {
                 "Service data may pass through hosting and infrastructure providers required to operate the server."
             ]),
             .init(title: "Account deletion", paragraphs: [
-                "You can delete your account from the Account screen. This deletes the account, synced progress, tutor memory, the coach's analysis and privacy settings from the EnglishNova server.",
+                "You can delete your account from the Account screen. This deletes the account, synced progress, tutor memory, the coach's analysis, certificates, group memberships and privacy settings from the EnglishNova server.",
                 "Deleting the account does not automatically erase every local copy on your device. Deleting the app and its data removes the app's local storage."
             ]),
             .init(title: "Sharing and sale", paragraphs: [
@@ -242,7 +268,7 @@ struct TermsOfUseView: View {
     var body: some View {
         LegalDocumentView(
             title: L("شروط الاستخدام"),
-            updated: LE("آخر تحديث: 21 ديسمبر 2026 (الإصدار 2.0)", "Last updated: December 21, 2026 (version 2.0)"),
+            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
             intro: termsIntro,
             sections: termsSections
         )
@@ -269,15 +295,16 @@ struct TermsOfUseView: View {
             .init(title: "الذكاء الاصطناعي", paragraphs: [
                 "قد تتضمن بعض الميزات ردودًا منشأة بالذكاء الاصطناعي. يمكن أن تكون هذه الردود غير دقيقة أو ناقصة، لذلك لا تعتمد عليها وحدها في قرار مهم أو في معلومة تحتاج إلى تحقق متخصص.",
                 "يحاول التطبيق تكييف الرد مع مستواك وأدائك، لكن التخصيص لا يعني أن الذكاء الاصطناعي يعرف كل ظروفك أو أن تقييمه معصوم من الخطأ.",
-                "المدرّس المباشر والمدرّب الفوري والقصص وحلقة اليوم كلها منشأة بالذكاء الاصطناعي. المدرّس ليس معلّمًا بشريًا، ولا تشارك معه معلومات حساسة لا تحتاجها في التعلّم."
+                "المدرّس المباشر والمدرّب الفوري والقصص وحلقة اليوم وأخبار اليوم وتقييم النطق كلها منشأة بالذكاء الاصطناعي، وكذلك الأصوات الطبيعية. كُتبت المكتبة والمسارات بمساعدته ثم روجعت. المدرّس ليس معلّمًا بشريًا، ولا تشارك معه معلومات حساسة لا تحتاجها في التعلّم."
             ]),
             .init(title: "الرصيد اليومي والحدود", paragraphs: [
                 "لميزات الذكاء الاصطناعي والمكالمات المباشرة رصيد يومي لكل متعلّم وحد إجمالي للخدمة، وللمكالمة الواحدة حد زمني. عند انتهاء الرصيد تتوقف هذه الميزات حتى منتصف الليل بتوقيت الرياض، وتبقى الدروس والمراجعة والألعاب والتدريب المحلي متاحة.",
                 "قد نعدّل الرصيد أو تكلفة كل ميزة لحماية الخدمة، دون أن يؤثر ذلك في تقدّمك المحفوظ."
             ]),
             .init(title: "الاختبارات التجريبية والتقديرات", paragraphs: [
-                "الاختبار التجريبي الكامل وBand المعروض وتقدير مستوى CEFR في «مهاراتي» تقديرات تدريبية مبنية على مواد EnglishNova الأصلية. ليست نتائج رسمية من IELTS أو أي جهة اختبار، وEnglishNova لا يمثل تلك الجهات.",
-                "النقاط والسلسلة وحماية السلسلة والدوري الأسبوعي أدوات تحفيز داخل التطبيق، وليست لها قيمة مالية ولا يمكن تحويلها. التلاعب بالنقاط أو استخدام اسم عرض مسيء قد يؤدي إلى إزالتك من الدوري."
+                "الاختبار التجريبي الكامل وBand المعروض وتقدير مستوى CEFR في «مهاراتي» تقديرات تدريبية مبنية على مواد EnglishNova الأصلية. ليست نتائج رسمية من IELTS أو أي جهة اختبار، وEnglishNova لا يمثل تلك الجهات. نماذج STEP كتبناها للتدريب على شكل الاختبار وليست أسئلة سابقة.",
+                "شهادة المستوى تثبت أنك أتممت دروسه داخل التطبيق. ليست اختبارًا رسميًا ولا اعتمادًا أكاديميًا، ويجب أن تحمل اسمك أنت.",
+                "النقاط والسلسلة وحماية السلسلة والدوري الأسبوعي أدوات تحفيز داخل التطبيق، وليست لها قيمة مالية ولا يمكن تحويلها. التلاعب بالنقاط أو استخدام اسم عرض مسيء قد يؤدي إلى إزالتك من الدوري أو المجموعات."
             ]),
             .init(title: "حسابك", paragraphs: [
                 "أنت مسؤول عن المحافظة على سرية بيانات الدخول إلى حسابك وعن استخدام بريد تملكه أو يحق لك استخدامه.",
@@ -289,7 +316,7 @@ struct TermsOfUseView: View {
             ]),
             .init(title: "المحتوى والحقوق", paragraphs: [
                 "محتوى EnglishNova التعليمي والواجهة والبرمجيات محمية بالحقوق التي تنطبق عليها. استخدام التطبيق لا ينقل إليك ملكية هذه المواد.",
-                "تبقى النصوص التي تكتبها أنت مملوكة لك، مع السماح بمعالجتها بالقدر اللازم لتقديم الوظيفة التي طلبتها وفق سياسة الخصوصية."
+                "تبقى النصوص التي تكتبها أو تستوردها مملوكة لأصحابها، ولا تستورد إلا ما يحق لك استخدامه، مع السماح بمعالجتها بالقدر اللازم لتقديم الوظيفة التي طلبتها وفق سياسة الخصوصية."
             ]),
             .init(title: "توفر الخدمة", paragraphs: [
                 "قد تعمل بعض الوظائف دون إنترنت، بينما تعتمد وظائف أخرى على خادم EnglishNova أو خدمات خارجية. قد تتوقف ميزة متصلة مؤقتًا بسبب الصيانة أو الشبكة أو مزود الخدمة.",
@@ -316,15 +343,16 @@ struct TermsOfUseView: View {
             .init(title: "Artificial intelligence", paragraphs: [
                 "Some features may contain AI-generated responses. They can be inaccurate or incomplete and should not be your only source for an important decision or information that requires specialist verification.",
                 "Personalisation uses available learning data but does not mean the AI knows every circumstance or that its evaluation is error-free.",
-                "The live tutor, the instant coach, stories and the daily episode are all AI-generated. The tutor is not a human teacher; don't share sensitive information you don't need for learning."
+                "The live tutor, the instant coach, stories, the daily episode, daily news and pronunciation assessment are all AI-generated, and so are the natural voices. The library and tracks were written with its help and then reviewed. The tutor is not a human teacher; don't share sensitive information you don't need for learning."
             ]),
             .init(title: "Daily allowance and limits", paragraphs: [
                 "AI features and live calls have a daily allowance per learner and an overall service limit, and each call has a time limit. When the allowance runs out, these features pause until midnight Riyadh time; lessons, review, games and offline practice stay available.",
                 "We may adjust the allowance or the cost of each feature to protect the service, without affecting your saved progress."
             ]),
             .init(title: "Mock tests and estimates", paragraphs: [
-                "The full mock test, its band and the CEFR estimate in My skills are practice estimates built on EnglishNova's original material. They are not official results from IELTS or any testing body, and EnglishNova does not represent those bodies.",
-                "Points, streaks, streak freezes and the weekly league are in-app motivation tools with no monetary value and cannot be exchanged. Manipulating points or using an offensive display name may lead to removal from the league."
+                "The full mock test, its band and the CEFR estimate in My skills are practice estimates built on EnglishNova's original material. They are not official results from IELTS or any testing body, and EnglishNova does not represent those bodies. The STEP forms were written by us to practise the format and are not past questions.",
+                "A level certificate shows you completed its lessons in the app. It is not an official test or an academic accreditation, and it must carry your own name.",
+                "Points, streaks, streak freezes and the weekly league are in-app motivation tools with no monetary value and cannot be exchanged. Manipulating points or using an offensive display name may lead to removal from the league or groups."
             ]),
             .init(title: "Your account", paragraphs: [
                 "You are responsible for protecting your sign-in credentials and using an email address you own or are authorized to use.",
@@ -336,7 +364,7 @@ struct TermsOfUseView: View {
             ]),
             .init(title: "Content and rights", paragraphs: [
                 "EnglishNova educational content, interface, and software remain subject to their applicable rights. Using the app does not transfer ownership of those materials to you.",
-                "You retain ownership of text you create, while allowing it to be processed as needed to provide the feature you requested under the Privacy Policy."
+                "You retain ownership of text you create; import only texts you have the right to use, while allowing it to be processed as needed to provide the feature you requested under the Privacy Policy."
             ]),
             .init(title: "Availability", paragraphs: [
                 "Some features work offline while others depend on the EnglishNova server or third-party services. Connected features may be temporarily unavailable because of maintenance, networking, or provider outages.",
@@ -359,7 +387,7 @@ struct AccessibilityStatementView: View {
     var body: some View {
         LegalDocumentView(
             title: L("بيان الوصولية"),
-            updated: LE("آخر تحديث: 21 ديسمبر 2026 (الإصدار 2.0)", "Last updated: December 21, 2026 (version 2.0)"),
+            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
             intro: LE("نريد أن يتعلّم الجميع الإنجليزية في EnglishNova، ومنهم من يستخدم VoiceOver أو التحكم بالمفاتيح أو الخط الكبير. نسعى إلى مطابقة إرشادات WCAG 2.2 بمستوى AA وإرشادات Apple للوصولية، ونصلح ما يُبلَّغ عنه بأولوية.",
                       "We want everyone to learn English with EnglishNova, including people who use VoiceOver, Switch Control or large text. We aim to meet WCAG 2.2 Level AA and Apple's accessibility guidelines, and we fix reported issues as a priority."),
             sections: sections
@@ -399,6 +427,10 @@ struct AccessibilityStatementView: View {
                    "Most exercises accept typed or spoken answers, and any audio can be replayed at any time."),
                 LE("«محادثة بدون لمس» تتيح محادثة صوتية كاملة دون لمس الشاشة: يستمع التطبيق بعد أن ينتهي الطرف الآخر ويتوقف عند الصمت.",
                    "Hands-free conversation allows a full spoken conversation without touching the screen: the app listens after your partner speaks and stops on silence."),
+                LE("«الدرس بلا لمس» درس كامل بالصوت وحده: تسمع وتجيب ويُصحَّح لك دون شاشة. و«الدروس الصوتية» تعمل والهاتف مقفل وتتحكم فيها بزر السماعة.",
+                   "A hands-free lesson works by voice alone: you listen, answer and are corrected without the screen. Audio lessons play with the phone locked and follow your earphone button."),
+                LE("النص الإنجليزي معلّم بلغته في كل الشاشات، فيقرؤه VoiceOver بصوت إنجليزي ويصل إلى سطر برايل صحيحًا. ويشرح مسار خاص اختصارات برايل الإنجليزي.",
+                   "English text is marked as English on every screen, so VoiceOver reads it with an English voice and braille displays show it correctly. A track explains English braille contractions."),
                 LE("المكالمة مع المدرّس المباشر صوتية بالكامل: زر واحد للبدء وآخر للإنهاء، وزر لكتم الميكروفون، وتُعلن حالة المكالمة (يتصل، يستمع، يتحدث) لقارئ الشاشة. إذا لم يُسمح بالميكروفون تعمل المكالمة للاستماع مع إمكانية الكتابة.",
                    "Live tutor calls are fully spoken: one button to start, one to end and one to mute, and the call state (connecting, listening, speaking) is announced to the screen reader. Without microphone permission the call still works for listening, and you can type."),
                 LE("في الألعاب والقصص تُقرأ كل جولة بصوت طبيعي، وإذا تأخر الصوت يُستخدم صوت الجهاز فورًا حتى لا تنتظر. يمكن اختيار تعليمات بالعربية.",
@@ -409,8 +441,10 @@ struct AccessibilityStatementView: View {
                    "The mock test offers 25% extra time, a common access arrangement in official exams.")
             ]),
             .init(title: LE("حدود معروفة", "Known limitations"), paragraphs: [
-                LE("تقييم النطق تقريبي ويعتمد على النص الذي تعرّف إليه النظام، وقد يتأثر بالضوضاء أو اللكنة.",
-                   "Pronunciation scoring is approximate, based on recognized text, and can be affected by noise or accent."),
+                LE("تقييم النطق تقدير تعليمي، وقد يتأثر بالضوضاء أو اللكنة أو نوع الميكروفون.",
+                   "Pronunciation scoring is an educational estimate and can be affected by noise, accent or the microphone."),
+                LE("في الدرس بلا لمس قد يحتاج الميكروفون إلى أن يكون الهاتف غير مقفل.",
+                   "In a hands-free lesson the phone may need to stay unlocked for the microphone to work."),
                 LE("قراءة النص من الصور تعتمد على وضوح الصورة والإضاءة، لذا راجع النص المقروء قبل طلب الشرح.",
                    "Reading text from photos depends on image clarity and light, so check the recognized text before asking for an explanation."),
                 LE("الأصوات الاصطناعية ليست بديلًا كاملًا عن المتحدثين البشر في تدريب الاستماع.",

@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "A Quiet Place",
+  "titleAr": "مكان هادئ",
+  "lines": [
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "Excuse me, do you live here? I'm looking for somewhere quiet.",
+    "ar": "عفوًا، هل تسكن هنا؟ أبحث عن مكان هادئ."
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "In August? Good luck! Most people go to the old castle.",
+    "ar": "في أغسطس؟ حظًا موفقًا! معظم الناس يذهبون إلى القلعة القديمة."
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "I've just been there. There were four school groups and a wedding.",
+    "ar": "جئت من هناك للتو. كانت هناك أربع مجموعات مدرسية وعرس."
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "What about the beach? No, forget the beach.",
+    "ar": "ماذا عن الشاطئ؟ لا، انسي الشاطئ."
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "I only want to sit down and hear nothing.",
+    "ar": "أريد فقط أن أجلس ولا أسمع شيئًا."
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "Then I know the place. Do you see the bus station?",
+    "ar": "إذن أعرف المكان. هل ترين محطة الحافلات؟"
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "The bus station isn't quiet!",
+    "ar": "محطة الحافلات ليست هادئة!"
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "No, but go through it, and there's a small green door.",
+    "ar": "لا، لكن اعبريها وستجدين بابًا أخضر صغيرًا."
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "What's behind it?",
+    "ar": "ماذا خلفه؟"
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "The drivers' garden. They grow roses, and they sleep there after lunch.",
+    "ar": "حديقة السائقين. يزرعون الورود وينامون هناك بعد الغداء."
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "Am I allowed to go in?",
+    "ar": "هل يُسمح لي بالدخول؟"
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "Say that Milo sent you. And take off your shoes.",
+    "ar": "قولي إن مايلو أرسلك. واخلعي حذاءك."
+   },
+   {
+    "speaker": "Tourist",
+    "voice": "us-female",
+    "text": "Why my shoes?",
+    "ar": "لماذا حذائي؟"
+   },
+   {
+    "speaker": "Milo",
+    "voice": "uk-male",
+    "text": "The last visitor woke up eleven bus drivers. In my opinion, that's enough.",
+    "ar": "آخر زائر أيقظ أحد عشر سائق حافلة. وهذا يكفي في رأيي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why didn't the tourist like the castle?",
+    "choices": [
+     "It was too crowded.",
+     "It was too expensive.",
+     "It was closed."
+    ],
+    "answer": "It was too crowded.",
+    "why": "كانت هناك أربع مجموعات مدرسية وعرس."
+   },
+   {
+    "q": "Where is the quiet garden?",
+    "choices": [
+     "behind the bus station",
+     "next to the beach",
+     "inside the castle"
+    ],
+    "answer": "behind the bus station",
+    "why": "خلف باب أخضر بعد محطة الحافلات."
+   },
+   {
+    "q": "Why should she take off her shoes?",
+    "choices": [
+     "People are sleeping there.",
+     "The grass is wet in the morning.",
+     "It is a religious place."
+    ],
+    "answer": "People are sleeping there.",
+    "why": "السائقون ينامون هناك بعد الغداء."
+   }
+  ],
+  "words": [
+   {
+    "en": "castle",
+    "ar": "قلعة"
+   },
+   {
+    "en": "beach",
+    "ar": "شاطئ"
+   },
+   {
+    "en": "roses",
+    "ar": "ورود"
+   },
+   {
+    "en": "allowed",
+    "ar": "مسموح"
+   },
+   {
+    "en": "in my opinion",
+    "ar": "في رأيي"
+   }
+  ]
+ },
+ "log": []
+}

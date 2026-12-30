@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "The Interview on the Stairs",
+  "titleAr": "المقابلة على الدرج",
+  "lines": [
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "I was walking to my interview when it started to rain.",
+    "ar": "كنت أمشي إلى مقابلتي حين بدأت تمطر."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "By the time I arrived, my shoes were singing. Squeak, squeak, squeak.",
+    "ar": "حين وصلت كان حذائي يغني. صرير، صرير، صرير."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "The elevator was broken, and the office was on the ninth floor.",
+    "ar": "كان المصعد معطلًا والمكتب في الطابق التاسع."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "On the fifth floor, an old man was sitting with two heavy boxes.",
+    "ar": "في الطابق الخامس كان رجل عجوز يجلس ومعه صندوقان ثقيلان."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "I was already late, and I was feeling sick.",
+    "ar": "كنت متأخرًا أصلًا وأشعر بالغثيان من القلق."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "But I took one box, and we climbed together, very slowly.",
+    "ar": "لكني أخذت صندوقًا وصعدنا معًا ببطء شديد."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "He asked me why I wanted the job, and I told him the truth.",
+    "ar": "سألني لماذا أريد الوظيفة فقلت له الحقيقة."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "\"I need it,\" I said, \"and I like fixing things that other people throw away.\"",
+    "ar": "قلت: «أحتاج إليها، وأحب إصلاح ما يرميه الآخرون»."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "The interview was terrible. I forgot the name of the company!",
+    "ar": "كانت المقابلة سيئة جدًا. نسيت اسم الشركة!"
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "I went home, and I told my wife to forget about it.",
+    "ar": "عدت إلى البيت وقلت لزوجتي أن تنسى الأمر."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "The next morning, the phone rang. \"Can you start on Monday?\"",
+    "ar": "في الصباح التالي رن الهاتف. «هل يمكنك أن تبدأ يوم الاثنين؟»."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "\"But I was so bad!\" I said.",
+    "ar": "قلت: «لكني كنت سيئًا جدًا!»."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "\"Yes,\" said the voice. \"But my father says that you were very good on the stairs.\"",
+    "ar": "قال الصوت: «نعم. لكن أبي يقول إنك كنت جيدًا جدًا على الدرج»."
+   },
+   {
+    "speaker": "Rafael",
+    "voice": "us-male",
+    "text": "I still have that job. And at the end of every year, I carry the boxes.",
+    "ar": "ما زلت في تلك الوظيفة. وفي نهاية كل سنة أحمل الصناديق."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was Rafael late?",
+    "choices": [
+     "He helped a man with boxes.",
+     "He went back home for his jacket.",
+     "He forgot the address."
+    ],
+    "answer": "He helped a man with boxes.",
+    "why": "توقف ليحمل صندوقًا مع الرجل العجوز."
+   },
+   {
+    "q": "What went wrong in the interview?",
+    "choices": [
+     "He forgot the company's name.",
+     "He broke a chair.",
+     "He fell asleep."
+    ],
+    "answer": "He forgot the company's name.",
+    "why": "نسي اسم الشركة."
+   },
+   {
+    "q": "Who was the old man?",
+    "choices": [
+     "the boss's father",
+     "a customer",
+     "the owner of the building"
+    ],
+    "answer": "the boss's father",
+    "why": "قال الصوت My father says."
+   }
+  ],
+  "words": [
+   {
+    "en": "interview",
+    "ar": "مقابلة"
+   },
+   {
+    "en": "elevator",
+    "ar": "مصعد"
+   },
+   {
+    "en": "stairs",
+    "ar": "درج"
+   },
+   {
+    "en": "the truth",
+    "ar": "الحقيقة"
+   },
+   {
+    "en": "throw away",
+    "ar": "يرمي"
+   }
+  ]
+ },
+ "log": []
+}

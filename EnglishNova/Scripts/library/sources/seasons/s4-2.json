@@ -1,0 +1,815 @@
+{
+ "doc": [
+  {
+   "title": "Seven Unanswered Letters",
+   "titleAr": "سبع رسائل بلا رد",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Behind the studio door stands a cardboard box marked \"Later\".",
+     "ar": "خلف باب الاستوديو صندوق كرتوني كُتب عليه «لاحقًا»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What's in there?",
+     "ar": "ماذا فيه؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Letters from listeners. We always meant to answer them, and then there was always another show.",
+     "ar": "رسائل من المستمعين. كنا ننوي دائمًا أن نرد، ثم كانت هناك دائمًا حلقة أخرى."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "There must be two hundred of them.",
+     "ar": "لا بد أنها مئتان."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Sort them by handwriting. People who write once want to be polite. People who write often want something.",
+     "ar": "رتّبوها بحسب الخط. من يكتب مرة يريد أن يكون لطيفًا، ومن يكتب كثيرًا يريد شيئًا."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "By midnight, there are four small piles on the floor, and one of them has seven letters.",
+     "ar": "بحلول منتصف الليل تكون على الأرض أربع كومات صغيرة، في إحداها سبع رسائل."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"Dear Harbor Radio, I am sixteen and I make sound effects. Could I show you?\" That was in March.",
+     "ar": "«أعزائي راديو الميناء، عمري ستة عشر عامًا وأصنع مؤثرات صوتية. هل لي أن أريكم؟» كان ذلك في مارس."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Did we ever reply?",
+     "ar": "هل رددنا قط؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "No. Here's April: \"I have written a short play. It needs four voices, and I can do all of them.\"",
+     "ar": "لا. وهذه من أبريل: «كتبت مسرحية قصيرة. تحتاج إلى أربعة أصوات، وأستطيع أداءها كلها»."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "All of them. Oh dear.",
+     "ar": "كلها. يا إلهي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "May: \"Perhaps you didn't get my other letters.\" June: \"I called the café, and Omar said he'd call me back.\"",
+     "ar": "مايو: «ربما لم تصلكم رسائلي الأخرى». يونيو: «اتصلت بالمقهى، وقال عمر إنه سيعاود الاتصال بي»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I don't remember that. I say that to a lot of people.",
+     "ar": "لا أتذكر ذلك. أقوله لكثير من الناس."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "July: \"I met Ben at the school, and he told me he was busy.\" August: \"Mrs. Reed said I had a pleasant voice, and closed the door.\"",
+     "ar": "يوليو: «قابلت بن في المدرسة فقال لي إنه مشغول». أغسطس: «قالت السيدة ريد إن صوتي لطيف وأغلقت الباب»."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "I remember him. A thin boy in a yellow raincoat. It was raining, and I didn't ask him in.",
+     "ar": "أتذكره. فتى نحيل في معطف مطر أصفر. كانت تمطر ولم أدعُه إلى الدخول."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Nobody says anything for a while.",
+     "ar": "لا يقول أحد شيئًا لبعض الوقت."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "And the seventh letter?",
+     "ar": "والرسالة السابعة؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It isn't addressed to the station. It's addressed to me.",
+     "ar": "ليست موجهة إلى المحطة، بل إليّ."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "What does it say?",
+     "ar": "ماذا تقول؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"You said hello to me at the bus stop. You were the only one. I know you are new here too. Toby.\"",
+     "ar": "«ألقيتِ عليّ التحية عند موقف الحافلة. كنتِ الوحيدة. أعرف أنك جديدة هنا أيضًا. توبي»."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "That's why he left your voice alone.",
+     "ar": "لهذا ترك صوتك وشأنه."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I'm furious with him, and I also want to hide under this table.",
+     "ar": "أنا غاضب منه جدًا، وأريد أيضًا أن أختبئ تحت هذه الطاولة."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Being hurt doesn't give him the right to hurt people.",
+     "ar": "كونه مجروحًا لا يعطيه الحق في جرح الناس."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "No, it doesn't. But if we'd answered one letter out of seven, we might have been having a play tonight instead of a police matter.",
+     "ar": "لا، لا يعطيه. لكن لو رددنا على رسالة واحدة من سبع لكنا الليلة نقدم مسرحية بدل قضية للشرطة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "There's an address. Hill Street, number four.",
+     "ar": "هناك عنوان. شارع هيل، رقم أربعة."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What had the group done with the letters?",
+     "choices": [
+      "kept them without replying",
+      "thrown them into the sea",
+      "read them aloud on the air"
+     ],
+     "answer": "kept them without replying",
+     "why": "وضعوها في صندوق كُتب عليه لاحقًا ولم يردوا."
+    },
+    {
+     "q": "What do Omar, Ben and Nora have in common?",
+     "choices": [
+      "Each had turned the boy away.",
+      "Each had asked for his play.",
+      "Each had written a letter to Lina."
+     ],
+     "answer": "Each had turned the boy away.",
+     "why": "وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب."
+    },
+    {
+     "q": "Why wasn't Lina's voice copied?",
+     "choices": [
+      "She had once been kind to him.",
+      "She had never been on the radio.",
+      "She had a very difficult accent."
+     ],
+     "answer": "She had once been kind to him.",
+     "why": "كانت الوحيدة التي ألقت عليه التحية."
+    }
+   ],
+   "words": [
+    {
+     "en": "handwriting",
+     "ar": "خط اليد"
+    },
+    {
+     "en": "sound effects",
+     "ar": "مؤثرات صوتية"
+    },
+    {
+     "en": "reply",
+     "ar": "يرد"
+    },
+    {
+     "en": "pleasant",
+     "ar": "لطيف"
+    },
+    {
+     "en": "furious",
+     "ar": "غاضب جدًا"
+    }
+   ]
+  },
+  {
+   "title": "Number Four, Hill Street",
+   "titleAr": "شارع هيل، رقم أربعة",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Lina and Mrs. Reed go alone. Too many visitors would look like an army.",
+     "ar": "تذهب لينا والسيدة ريد وحدهما. كثرة الزوار ستبدو كأنها جيش."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "My mom's at work. She works nights at the hospital.",
+     "ar": "أمي في العمل. إنها تعمل ليلًا في المستشفى."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It's you we came to see, Toby. I believe I owe you a cup of tea and an open door.",
+     "ar": "جئنا لنراك أنت يا توبي. أظن أنني مدينة لك بفنجان شاي وباب مفتوح."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "You found the letters.",
+     "ar": "لقد وجدتم الرسائل."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Eleven months too late. We should have answered you, and I'm truly sorry that we didn't.",
+     "ar": "متأخرين أحد عشر شهرًا. كان علينا أن نرد عليك، وأنا آسفة حقًا لأننا لم نفعل."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "He had clearly prepared himself for shouting. He doesn't know what to do with an apology.",
+     "ar": "من الواضح أنه هيأ نفسه للصراخ. لا يعرف ماذا يفعل بالاعتذار."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "The first one was meant to be a joke. I thought Omar would laugh, and you'd ask who was so good at voices.",
+     "ar": "كانت الأولى مزحة. ظننت أن عمر سيضحك وأنكم ستسألون من هذا البارع في الأصوات."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "People stopped eating at his café, Toby.",
+     "ar": "توقف الناس عن الأكل في مقهاه يا توبي."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "I know. I saw him throwing away the bread. I wanted to stop then.",
+     "ar": "أعرف. رأيته يرمي الخبز. أردت أن أتوقف عندها."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "But you made another one.",
+     "ar": "لكنك صنعت رسالة أخرى."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "Everyone was talking about it. For the first time since we moved here, the whole town was listening to something I'd made.",
+     "ar": "كان الجميع يتحدث عنها. لأول مرة منذ انتقلنا إلى هنا كانت البلدة كلها تستمع إلى شيء صنعته أنا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "And the one about Jack?",
+     "ar": "والرسالة التي عن جاك؟"
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Toby stares at the floor.",
+     "ar": "يحدق توبي في الأرض."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "That wasn't mine.",
+     "ar": "تلك لم تكن مني."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "It was in my voice.",
+     "ar": "كانت بصوتي."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "I made two: Omar's and Ben's. I put the program online, and I showed three boys at school how it worked. After that I couldn't get it back.",
+     "ar": "صنعت اثنتين: رسالة عمر ورسالة بن. وضعت البرنامج على الإنترنت وأريت ثلاثة أولاد في المدرسة طريقة عمله. بعدها لم أستطع استرجاعه."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "So the call to Helen's mother could have come from anyone, anywhere.",
+     "ar": "إذن قد تكون المكالمة إلى أم هيلين من أي شخص في أي مكان."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "I read about her in the paper. I was sick when I read it. I actually threw up.",
+     "ar": "قرأت عنها في الجريدة. شعرت بالغثيان حين قرأت ذلك. تقيأت فعلًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "A man I know once switched something off for one evening. He thought he could switch it on again the next day.",
+     "ar": "رجل أعرفه أوقف شيئًا ذات مساء، وظن أنه يستطيع تشغيله في اليوم التالي."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "What happened to him?",
+     "ar": "ماذا حدث له؟"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "He waited thirty-six years to say so. I wouldn't recommend it.",
+     "ar": "انتظر ستًا وثلاثين سنة ليعترف. لا أنصح بذلك."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "Are you going to call the police?",
+     "ar": "هل ستتصلان بالشرطة؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That's for Omar and Ben to decide, and for your mother to know first. But there's something only you can do.",
+     "ar": "هذا قرار عمر وبن، وعلى أمك أن تعرف أولًا. لكن هناك شيئًا لا يستطيع أحد غيرك فعله."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How does Lina begin the conversation?",
+     "choices": [
+      "by apologizing to Toby",
+      "by threatening to call the police",
+      "by asking for the program"
+     ],
+     "answer": "by apologizing to Toby",
+     "why": "اعتذرت له لأنهم لم يردوا على رسائله."
+    },
+    {
+     "q": "Why did Toby continue after the first message?",
+     "choices": [
+      "He enjoyed being heard at last.",
+      "He was paid by three boys.",
+      "He wanted Omar to lose all his listeners."
+     ],
+     "answer": "He enjoyed being heard at last.",
+     "why": "كانت البلدة كلها تستمع إلى شيء صنعه لأول مرة."
+    },
+    {
+     "q": "What does Mrs. Reed's story teach Toby?",
+     "choices": [
+      "It is better to admit a mistake quickly.",
+      "It is easy to repair an old switch.",
+      "It is wise to wait until people forget."
+     ],
+     "answer": "It is better to admit a mistake quickly.",
+     "why": "انتظر السيد كرين ستًا وثلاثين سنة ليعترف، وهي لا تنصح بذلك."
+    }
+   ],
+   "words": [
+    {
+     "en": "army",
+     "ar": "جيش"
+    },
+    {
+     "en": "apology",
+     "ar": "اعتذار"
+    },
+    {
+     "en": "joke",
+     "ar": "مزحة"
+    },
+    {
+     "en": "stares",
+     "ar": "يحدق"
+    },
+    {
+     "en": "recommend",
+     "ar": "ينصح بـ"
+    }
+   ]
+  },
+  {
+   "title": "Open Line",
+   "titleAr": "خط مفتوح",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On the fourteenth day, at seven o'clock, the red lamp goes on again.",
+     "ar": "في اليوم الرابع عشر، في السابعة، يضيء المصباح الأحمر من جديد."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Good evening, Wexley Bay. This is Nora, and you can hear my terrible kitchen tap behind me.",
+     "ar": "مساء الخير يا وكسلي باي. معكم نورا، وتسمعون خلفي صنبور مطبخي المزعج."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "We're not in the studio tonight. We're in my kitchen, with the window open, because we've nothing to hide.",
+     "ar": "لسنا في الاستوديو الليلة. نحن في مطبخي والنافذة مفتوحة، إذ ليس لدينا ما نخفيه."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Two weeks ago, you asked us for an answer. He's sitting next to me, and he's shaking.",
+     "ar": "قبل أسبوعين طلبتم منا جوابًا. إنه يجلس بجانبي وهو يرتجف."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "My name is Toby Marsh. I made the first two messages. Nobody forced me, and I'm not going to tell you it was a joke.",
+     "ar": "اسمي توبي مارش. أنا من صنع الرسالتين الأوليين. لم يجبرني أحد، ولن أقول لكم إنها كانت مزحة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "He reads for three minutes, and he breathes in all the wrong places.",
+     "ar": "يقرأ ثلاث دقائق، ويأخذ أنفاسه في كل المواضع الخطأ."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "Omar, I'm working in your café every Saturday until the money is paid back. Mr. Moran, I didn't write yours, but I built the tool that did it. I'm sorry.",
+     "ar": "عمر، سأعمل في مقهاك كل سبت حتى أسدد المال. سيد موران، لم أكتب رسالتك، لكني صنعت الأداة التي صنعتها. أنا آسف."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The line is open now. You can say whatever you like to him, provided you say it in your own voice.",
+     "ar": "الخط مفتوح الآن. يمكنكم أن تقولوا له ما تشاؤون، بشرط أن تقولوه بأصواتكم."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The telephone rings before she has finished the sentence.",
+     "ar": "يرن الهاتف قبل أن تكمل الجملة."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "It's Helen Price. My mother slept with the lights on for a week. I want him to know that.",
+     "ar": "معكم هيلين برايس. نامت أمي أسبوعًا والأضواء مشتعلة. أريده أن يعرف ذلك."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "I'll remember it, Mrs. Price.",
+     "ar": "سأتذكر ذلك يا سيدة برايس."
+    },
+    {
+     "speaker": "Woman",
+     "voice": "us-female",
+     "text": "And Lina, if you're there. I said something to you that I can't unsay. I've been buying your bread every morning and not having the courage to bring it round.",
+     "ar": "ويا لينا إن كنتِ هناك. قلت لك كلامًا لا يمكنني سحبه. أشتري خبزك كل صباح ولا أجد الشجاعة لأحمله إليك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That must be fourteen loaves, Helen. Come over. We'll need them.",
+     "ar": "لا بد أنها أربعة عشر رغيفًا يا هيلين. تعالي. سنحتاج إليها."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Somebody in the kitchen laughs, and then so does half the town.",
+     "ar": "يضحك أحدهم في المطبخ، ثم يضحك نصف البلدة."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Jack Moran here. I believed a machine rather than a friend. The machine didn't make me do that.",
+     "ar": "معكم جاك موران. صدقتُ آلة وكذّبت صديقة. ولم تجبرني الآلة على ذلك."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "You came and asked me, Jack. Most people didn't.",
+     "ar": "لقد جئتَ وسألتني يا جاك. ومعظم الناس لم يفعلوا."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Here's my suggestion. Let every family choose a word that nobody else knows. If the voice can't say it, hang up and ring back.",
+     "ar": "إليكم اقتراحي. لتختر كل عائلة كلمة لا يعرفها غيرها. فإن لم يقلها الصوت فأغلقوا الخط واتصلوا أنتم."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "What's yours, Jack?",
+     "ar": "وما كلمتكم يا جاك؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Nice try, Ben.",
+     "ar": "محاولة جيدة يا بن."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Toby, how many callers are waiting?",
+     "ar": "توبي، كم متصلًا ينتظر؟"
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "Twenty-three. Do they all want to shout at me?",
+     "ar": "ثلاثة وعشرون. هل يريدون جميعًا أن يصرخوا في وجهي؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Some of them. The rest probably want to know how you did my laugh.",
+     "ar": "بعضهم. أما البقية فربما يريدون أن يعرفوا كيف قلدت ضحكتي."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "The program is supposed to last an hour. It ends at a quarter past two in the morning.",
+     "ar": "يُفترض أن يستمر البرنامج ساعة. وينتهي في الثانية والربع فجرًا."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why do they broadcast from the kitchen?",
+     "choices": [
+      "to show that nothing is hidden",
+      "to save money on electricity",
+      "to stop people throwing stones"
+     ],
+     "answer": "to show that nothing is hidden",
+     "why": "قالت نورا إن النافذة مفتوحة إذ ليس لديهم ما يخفونه."
+    },
+    {
+     "q": "What does Jack accept about himself?",
+     "choices": [
+      "He chose to trust the message.",
+      "He had taught Toby the trick.",
+      "He was wrong to visit Nora."
+     ],
+     "answer": "He chose to trust the message.",
+     "why": "قال إن الآلة لم تجبره على تصديقها بدل صديقته."
+    },
+    {
+     "q": "What does Jack advise families to do?",
+     "choices": [
+      "agree on a private word",
+      "stop using the telephone",
+      "record all of their calls"
+     ],
+     "answer": "agree on a private word",
+     "why": "كلمة سرية لا يعرفها غيرهم، ومعاودة الاتصال عند الشك."
+    }
+   ],
+   "words": [
+    {
+     "en": "forced",
+     "ar": "أجبر"
+    },
+    {
+     "en": "provided",
+     "ar": "بشرط"
+    },
+    {
+     "en": "courage",
+     "ar": "شجاعة"
+    },
+    {
+     "en": "suggestion",
+     "ar": "اقتراح"
+    },
+    {
+     "en": "ring back",
+     "ar": "يعاود الاتصال"
+    }
+   ]
+  },
+  {
+   "title": "A Clean Page",
+   "titleAr": "صفحة بيضاء",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "It is September again, three years after a girl got off a bus and found a yellow notebook.",
+     "ar": "إنه سبتمبر من جديد، بعد ثلاث سنوات من نزول فتاة من حافلة وعثورها على دفتر أصفر."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Your train is in two hours, and you've packed nothing but headphones.",
+     "ar": "قطارك بعد ساعتين، ولم تضعي في حقيبتك سوى سماعات الرأس."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The radio school in London said they'd provide the rest.",
+     "ar": "قالت مدرسة الإذاعة في لندن إنهم سيوفرون الباقي."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "They're lucky to have you. Tell them you were trained by the finest engineer on the coast.",
+     "ar": "هم محظوظون بك. قولي لهم إن أفضل مهندسة على الساحل دربتك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "By you?",
+     "ar": "تقصد أنت؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "By Ellen. I only turned the pages.",
+     "ar": "إلين. أنا لم أفعل سوى تقليب الصفحات."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "On the wall, among the egg boxes, hangs a list in large print, with braille beneath it.",
+     "ar": "على الجدار بين علب البيض عُلّقت قائمة بخط كبير وتحتها كتابة برايل."
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "\"One: breathe. Two: who is speaking, and who gains? Three: ring back.\" I read it out at the primary school yesterday.",
+     "ar": "«أولًا: تنفس. ثانيًا: من يتكلم، ومن المستفيد؟ ثالثًا: عاود الاتصال». قرأتها أمس في المدرسة الابتدائية."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Did they listen?",
+     "ar": "هل استمعوا؟"
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "One girl asked me why they should trust a person who used to fake voices.",
+     "ar": "سألتني فتاة لماذا يثقون بشخص كان يزيّف الأصوات."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "And what did you say?",
+     "ar": "وماذا قلت؟"
+    },
+    {
+     "speaker": "Toby",
+     "voice": "young-male",
+     "text": "That they shouldn't. That they should check. She wrote it down.",
+     "ar": "قلت إن عليهم ألا يثقوا، بل أن يتحققوا. ودوّنت ذلك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Mrs. Reed goes to the shelf and takes down the yellow notebook. It is almost full.",
+     "ar": "تتجه السيدة ريد إلى الرف وتُنزل الدفتر الأصفر. يكاد يمتلئ."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "There's one page left, and we've agreed that it's yours.",
+     "ar": "بقيت صفحة واحدة، وقد اتفقنا على أنها لك."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I can't. I'll cry, and the ink will run.",
+     "ar": "لا أستطيع. سأبكي وسيسيل الحبر."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Then use a pencil. It's a list of sounds, not a poem.",
+     "ar": "استعملي قلم رصاص إذن. إنها قائمة أصوات لا قصيدة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She listens for a long moment, and then she writes.",
+     "ar": "تصغي لحظة طويلة ثم تكتب."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"Thursday. A tap that nobody will ever repair. Omar pretending he has a cold. Three bells.\"",
+     "ar": "«الخميس. صنبور لن يصلحه أحد أبدًا. عمر يتظاهر بأنه مصاب بالزكام. ثلاث دقات جرس»."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "I do have a cold!",
+     "ar": "أنا مصاب بالزكام فعلًا!"
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "Three bells? It's not Tuesday, and Ben is standing right here.",
+     "ar": "ثلاث دقات؟ ليس اليوم الثلاثاء، وبن واقف هنا."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They all turn toward the window. Across the roofs, the old school bell rings a second time: one, two, three.",
+     "ar": "يلتفتون جميعًا نحو النافذة. عبر السطوح يدق جرس المدرسة القديمة مرة ثانية: واحدة، اثنتان، ثلاث."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I locked that tower myself, and I've got the only key.",
+     "ar": "أقفلت ذلك البرج بنفسي، ومعي المفتاح الوحيد."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "How long did you say I had before the train?",
+     "ar": "كم قلتَ بقي على القطار؟"
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Two hours.",
+     "ar": "ساعتان."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "That's plenty. Get your coats, everybody.",
+     "ar": "هذا كثير. أحضروا معاطفكم جميعًا."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is Lina going to London?",
+     "choices": [
+      "to study radio",
+      "to look for Toby's family",
+      "to sell the notebook"
+     ],
+     "answer": "to study radio",
+     "why": "قُبلت في مدرسة الإذاعة هناك."
+    },
+    {
+     "q": "What did Toby tell the children?",
+     "choices": [
+      "to check instead of simply trusting",
+      "to avoid talking to people they don't know",
+      "to learn how to copy voices"
+     ],
+     "answer": "to check instead of simply trusting",
+     "why": "قال لهم ألا يثقوا بل يتحققوا."
+    },
+    {
+     "q": "What is mysterious about the bell?",
+     "choices": [
+      "The tower is locked and Ben has the key.",
+      "The bell was sold the year before.",
+      "The bell has never once been rung on a Tuesday."
+     ],
+     "answer": "The tower is locked and Ben has the key.",
+     "why": "البرج مقفل ومعه المفتاح الوحيد وهو واقف معهم."
+    }
+   ],
+   "words": [
+    {
+     "en": "provide",
+     "ar": "يوفر"
+    },
+    {
+     "en": "trained",
+     "ar": "درّب"
+    },
+    {
+     "en": "gains",
+     "ar": "يستفيد"
+    },
+    {
+     "en": "pretending",
+     "ar": "يتظاهر"
+    },
+    {
+     "en": "plenty",
+     "ar": "كثير"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

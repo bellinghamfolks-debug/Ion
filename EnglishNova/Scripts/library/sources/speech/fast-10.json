@@ -1,0 +1,82 @@
+{
+ "doc": {
+  "title": "A Whole Fast Conversation",
+  "titleAr": "محادثة سريعة كاملة",
+  "introAr": "اثنا عشر سطرًا من مكالمة واحدة بين صديقين يرتبان لقاء. فيها كل ما تدربت عليه: الاختصار والوصل وسقوط الحروف. استمع إلى المكالمة كلها أولًا ثم ارجع إليها سطرًا سطرًا.",
+  "items": [
+   {
+    "full": "Hi, what are you doing tonight?",
+    "fast": "Hi, whatcha doin' tonight?",
+    "ar": "مرحبًا، ماذا ستفعل الليلة؟",
+    "tipAr": "تندمج what are you في whatcha، وتخف نهاية doing."
+   },
+   {
+    "full": "Nothing much. Why do you ask?",
+    "fast": "Nothin' much. Why d'you ask?",
+    "ar": "لا شيء يُذكر. لماذا تسأل؟",
+    "tipAr": "تُضغط do you في مقطع واحد قصير."
+   },
+   {
+    "full": "I've got two tickets for the match.",
+    "fast": "I got two tickets fer the match.",
+    "ar": "عندي تذكرتان للمباراة.",
+    "tipAr": "تختفي have بعد I، وتخف for."
+   },
+   {
+    "full": "Are you kidding? Where did you get them?",
+    "fast": "Ya kiddin'? Where'dja get 'em?",
+    "ar": "هل تمزح؟ من أين حصلت عليهما؟",
+    "tipAr": "تصير them مجرد em بعد الفعل، وهي من أكثر ما يُسمع."
+   },
+   {
+    "full": "My boss gave them to me.",
+    "fast": "My boss gave 'em to me.",
+    "ar": "أعطاني إياهما مديري.",
+    "tipAr": "تلتصق gave بما بقي من them فتُسمع gavem."
+   },
+   {
+    "full": "What time does it start?",
+    "fast": "What time's it start?",
+    "ar": "في أي ساعة تبدأ؟",
+    "tipAr": "تُختصر does إلى صوت زاي بعد time."
+   },
+   {
+    "full": "At eight, but we should have left by now.",
+    "fast": "At eight, but we shoulda left by now.",
+    "ar": "في الثامنة، لكن كان ينبغي أن ننطلق قبل الآن.",
+    "tipAr": "تصير should have في السمع shoulda."
+   },
+   {
+    "full": "I don't know if I can make it.",
+    "fast": "I dunno if I c'n make it.",
+    "ar": "لا أدري إن كنت أستطيع الحضور.",
+    "tipAr": "تُسمع don't know كلمة واحدة هي dunno."
+   },
+   {
+    "full": "Come on, it will be fun!",
+    "fast": "C'mon, it'll be fun!",
+    "ar": "هيا، سيكون الأمر ممتعًا!",
+    "tipAr": "تسقط حركة come الأولى، وتُختصر it will."
+   },
+   {
+    "full": "All right, let me find my shoes.",
+    "fast": "A'right, lemme find my shoes.",
+    "ar": "حسنًا، دعني أجد حذائي.",
+    "tipAr": "تختفي اللام من all right في الكلام السريع."
+   },
+   {
+    "full": "I'll pick you up in a couple of minutes.",
+    "fast": "I'll pick ya up in a coupla minutes.",
+    "ar": "سأمر عليك بعد دقيقتين تقريبًا.",
+    "tipAr": "تصير couple of كلمة واحدة هي coupla."
+   },
+   {
+    "full": "Okay, see you at the corner.",
+    "fast": "'Kay, see ya at the corner.",
+    "ar": "حسنًا، أراك عند الزاوية.",
+    "tipAr": "يبقى من okay مقطعها الأخير، وتخف you."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Last Day at Number Forty",
+  "titleAr": "اليوم الأخير في رقم أربعين",
+  "lines": [
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I turned the sign to \"Open\" this morning for the last time, and the string broke.",
+    "ar": "قلبت اللافتة إلى «مفتوح» هذا الصباح للمرة الأخيرة فانقطع الخيط."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I've sold buttons, thread and advice from this counter for thirty years, and mostly it was the advice that people came for.",
+    "ar": "بعت الأزرار والخيوط والنصائح من هذه الطاولة ثلاثين سنة، وغالبًا كان الناس يأتون من أجل النصائح."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "When I opened, there were four shops like mine in the city. Nobody threw away a coat because it had lost a button.",
+    "ar": "حين افتتحت كانت في المدينة أربعة متاجر كمتجري. لم يكن أحد يرمي معطفًا لأنه فقد زرًا."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "Then coats became cheaper than buttons, or so it seemed, and one by one the others closed.",
+    "ar": "ثم صارت المعاطف أرخص من الأزرار، أو هكذا بدا، وأغلقت المتاجر الأخرى واحدًا بعد آخر."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I'm not going to tell you that everything was better. The roof leaked, and in the first winter I wore two hats.",
+    "ar": "لن أقول لكم إن كل شيء كان أفضل. كان السقف يسرب، وفي الشتاء الأول كنت ألبس قبعتين."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "But I knew who was getting married, because they came for white ribbon.",
+    "ar": "لكني كنت أعرف من سيتزوج لأنهم كانوا يأتون لشراء شريط أبيض."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I knew who had died, because somebody would come in with a jacket and ask me to make it smaller.",
+    "ar": "وكنت أعرف من مات، لأن أحدًا كان يدخل ومعه سترة ويطلب مني أن أصغّرها."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "One man bought a single button every month for two years. He had no coat at all, as far as I could tell.",
+    "ar": "كان رجل يشتري زرًا واحدًا كل شهر مدة سنتين. لم يكن لديه معطف أصلًا بحسب ما رأيت."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "It wasn't the button that he needed, and neither of us ever mentioned it.",
+    "ar": "لم يكن الزر هو ما يحتاج إليه، ولم يذكر أي منا ذلك قط."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "People have been asking me all week whether I'm sad.",
+    "ar": "يسألني الناس طوال الأسبوع هل أنا حزينة."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I tell them that a shop isn't a person. It's allowed to finish.",
+    "ar": "أقول لهم إن المتجر ليس إنسانًا. يُسمح له أن ينتهي."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "This afternoon a girl of about sixteen came in with torn pants, and she asked whether I could teach her instead of selling her something.",
+    "ar": "بعد ظهر اليوم دخلت فتاة في السادسة عشرة تقريبًا ببنطال ممزق، وسألت هل أستطيع أن أعلمها بدل أن أبيعها شيئًا."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "We sat in the window for an hour. Two more came in to watch, and they pulled up boxes to sit on.",
+    "ar": "جلسنا عند النافذة ساعة. ودخلت اثنتان أخريان لتشاهدا وسحبتا صناديق لتجلسا عليها."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "By six, there were seven of them, and I'd run out of boxes.",
+    "ar": "بحلول السادسة كنّ سبعًا، وقد نفدت الصناديق."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "I've turned the sign round now. It hangs by a piece of green thread, the strongest that I had.",
+    "ar": "قلبت اللافتة الآن. إنها معلقة بقطعة من الخيط الأخضر، أقوى ما كان لدي."
+   },
+   {
+    "speaker": "Agnes",
+    "voice": "uk-female",
+    "text": "It says \"Closed\" on it. And underneath, in pencil: \"Lessons, Thursdays, my kitchen. Bring something broken.\"",
+    "ar": "مكتوب عليها «مغلق». وتحتها بقلم الرصاص: «دروس أيام الخميس في مطبخي. أحضروا شيئًا مكسورًا»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did shops like hers disappear?",
+    "choices": [
+     "People began to replace things, not repair them.",
+     "The city made rents too high for any small business.",
+     "The owners had all moved abroad."
+    ],
+    "answer": "People began to replace things, not repair them.",
+    "why": "صارت المعاطف أرخص فلم يعد الناس يصلحونها."
+   },
+   {
+    "q": "What did the man with the buttons really want?",
+    "choices": [
+     "a little human contact",
+     "a discount for regular customers",
+     "a button of a rare color"
+    ],
+    "answer": "a little human contact",
+    "why": "لم يكن لديه معطف، فكان يحتاج إلى الرفقة لا الزر."
+   },
+   {
+    "q": "What does the sign tell us about her future?",
+    "choices": [
+     "She will go on teaching what she knows.",
+     "She will open a larger shop.",
+     "She will leave the city on Thursday."
+    ],
+    "answer": "She will go on teaching what she knows.",
+    "why": "كتبت أن الدروس أيام الخميس في مطبخها."
+   }
+  ],
+  "words": [
+   {
+    "en": "counter",
+    "ar": "طاولة البيع"
+   },
+   {
+    "en": "thread",
+    "ar": "خيط"
+   },
+   {
+    "en": "leaked",
+    "ar": "سرّب"
+   },
+   {
+    "en": "ribbon",
+    "ar": "شريط"
+   },
+   {
+    "en": "torn",
+    "ar": "ممزق"
+   }
+  ]
+ },
+ "log": []
+}

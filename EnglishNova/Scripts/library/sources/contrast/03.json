@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Third-Person S in the Present Simple",
+  "titleAr": "حرف s مع المفرد الغائب في المضارع البسيط",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، يتغير أول الفعل المضارع بحسب الفاعل؛ فنقول مع المذكر: هو يقرأُ، ومع المؤنث: هي تقرأُ، ولا تلحق نهاية الفعل علامة تدل على المفرد الغائب.",
+  "englishWay": "في اللغة الإنجليزية، لا يتغير أول الفعل، بل يبقى في أصله مع ضمائر المتكلم والمخاطب والجمع، لكن نضيف حرف s أو es إلى نهاية الفعل إذا كان الفاعل مفرداً غائباً مثل he أو she أو it أو أي اسم مفرد.",
+  "mistakes": [
+   {
+    "wrong": "My uncle live in Cairo.",
+    "right": "My uncle lives in Cairo.",
+    "whyAr": "الفاعل اسم مفرد غائب، لذا يلزم إضافة حرف s إلى نهاية الفعل في زمن المضارع البسيط."
+   },
+   {
+    "wrong": "He doesn't drinks coffee.",
+    "right": "He doesn't drink coffee.",
+    "whyAr": "عند استخدام أداة النفي doesn't، يعود الفعل الأساسي إلى أصله المجرّد دون s."
+   },
+   {
+    "wrong": "My parents works at the university.",
+    "right": "My parents work at the university.",
+    "whyAr": "الفاعل جمع (والداي)، وحرف s يضاف إلى الفعل مع المفرد الغائب فقط."
+   },
+   {
+    "wrong": "She cans fix this door.",
+    "right": "She can fix this door.",
+    "whyAr": "الأفعال المساعدة الناقصة مثل can لا تقبل إضافة s في نهايتها أبداً."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Tariq drinks warm tea every morning before work.",
+    "ar": "يشرب طارق الشاي الدافئ كل صباح قبل العمل."
+   },
+   {
+    "en": "My father teaches mathematics at the local school.",
+    "ar": "يدرّس والدي الرياضيات في المدرسة المحلية."
+   },
+   {
+    "en": "This old printer makes a strange noise when it starts.",
+    "ar": "تصدر هذه الطابعة القديمة صوتاً غريباً عندما تبدأ بالعمل."
+   },
+   {
+    "en": "He doesn't carry cash when he travels.",
+    "ar": "لا يحمل نقوداً عندما يسافر."
+   },
+   {
+    "en": "Does the supermarket open on Fridays?",
+    "ar": "هل يفتح المتجر أبوابه أيام الجمعة؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My cousin ____ an old apartment in downtown Amman.",
+    "choices": [
+     "owns",
+     "own",
+     "owning"
+    ],
+    "answer": "owns",
+    "why": "الفاعل مفرد غائب (ابن عمي)، لذا يحتاج الفعل في المضارع البسيط إلى إضافة حرف s."
+   },
+   {
+    "q": "Where does your sister ____ on Saturday mornings?",
+    "choices": [
+     "works",
+     "work",
+     "working"
+    ],
+    "answer": "work",
+    "why": "مع وجود الفعل المساعد does في السؤال، يبقى الفعل الرئيسي مجرداً دون s."
+   },
+   {
+    "q": "The night bus ____ outside our building.",
+    "choices": [
+     "stops",
+     "stop",
+     "stopping"
+    ],
+    "answer": "stops",
+    "why": "الحافلة اسم مفرد غير عاقل يعادله الضمير it، فيأخذ الفعل حرف s في آخره."
+   },
+   {
+    "q": "Mona ____ like cold weather very much.",
+    "choices": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": "doesn't",
+    "why": "نستخدم doesn't لنفي الفعل في المضارع البسيط إذا كان الفاعل مفرداً غائباً."
+   },
+   {
+    "q": "My younger brother never ____ his house keys.",
+    "choices": [
+     "forget",
+     "forgets",
+     "forgetting"
+    ],
+    "answer": "forgets",
+    "why": "وجود كلمة never لا يلغي قاعدة إضافة s للفعل مع الفاعل المفرد الغائب."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Some vocabulary ('volunteers' as a verb, 'express train') was slightly above the A1 level.",
+    "The examples did not clearly demonstrate the 'es' spelling rule mentioned in the explanation.",
+    "Minor adjustments made to ensure all sentences are strictly A1 and provide a better variety of sentence types (affirmative, negative, question)."
+   ]
+  }
+ ]
+}

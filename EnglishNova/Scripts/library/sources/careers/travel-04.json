@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Hotel check-in",
+  "titleAr": "الوصول إلى الفندق",
+  "lines": [
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "Good evening. Do you have a booking?",
+    "ar": "مساء الخير. هل لديك حجز؟"
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "Yes, for two nights. The name is Mona Haddad.",
+    "ar": "نعم، لليلتين. الاسم منى حداد."
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "Here it is. A single room on the first floor.",
+    "ar": "ها هو. غرفة مفردة في الطابق الأول."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "Is it quiet? I have to work early tomorrow.",
+    "ar": "هل هي هادئة؟ عليّ أن أعمل مبكرًا غدًا."
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "Well, it's above the restaurant.",
+    "ar": "حسنًا، هي فوق المطعم."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "Do you have anything higher up?",
+    "ar": "هل لديكم غرفة أعلى؟"
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "Let me check. Yes, room 508. It's at the back.",
+    "ar": "دعيني أتحقق. نعم، غرفة 508. تقع في الخلف."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "Is it the same price?",
+    "ar": "هل السعر نفسه؟"
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "The same price, and a bigger bed.",
+    "ar": "السعر نفسه، والسرير أكبر."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "I'll take it! What time is breakfast?",
+    "ar": "سآخذها! متى الفطور؟"
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "From half past six to ten, next to the elevator.",
+    "ar": "من السادسة والنصف إلى العاشرة، بجانب المصعد."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "And the Wi-Fi password?",
+    "ar": "وكلمة مرور الإنترنت؟"
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "It's \"goodmorning\", one word, small letters.",
+    "ar": "هي «goodmorning» كلمة واحدة بحروف صغيرة."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "That's easy. How does this key card work?",
+    "ar": "سهلة. كيف تعمل بطاقة المفتاح هذه؟"
+   },
+   {
+    "speaker": "Desk",
+    "voice": "uk-male",
+    "text": "Hold it on the door, and you'll hear a click.",
+    "ar": "ضعيها على الباب وستسمعين نقرة."
+   },
+   {
+    "speaker": "Mona",
+    "voice": "us-female",
+    "text": "Thank you. Good night!",
+    "ar": "شكرًا. تصبح على خير!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why doesn't Mona want the first room?",
+    "choices": [
+     "It may be noisy.",
+     "It is too expensive.",
+     "It has no bed."
+    ],
+    "answer": "It may be noisy.",
+    "why": "تقع فوق المطعم وهي تحتاج إلى الهدوء."
+   },
+   {
+    "q": "How is room 508 different?",
+    "choices": [
+     "It is higher and has a larger bed.",
+     "It costs more.",
+     "It is next to the restaurant."
+    ],
+    "answer": "It is higher and has a larger bed.",
+    "why": "السعر نفسه والسرير أكبر والغرفة أعلى."
+   },
+   {
+    "q": "Where is breakfast?",
+    "choices": [
+     "near the elevator",
+     "on the fifth floor",
+     "in the room"
+    ],
+    "answer": "near the elevator",
+    "why": "قال next to the elevator."
+   },
+   {
+    "q": "How will she know the door is open?",
+    "choices": [
+     "by a sound",
+     "by a light",
+     "by a message"
+    ],
+    "answer": "by a sound",
+    "why": "قال الموظف You'll hear a click."
+   }
+  ],
+  "words": [
+   {
+    "en": "booking",
+    "ar": "حجز"
+   },
+   {
+    "en": "single room",
+    "ar": "غرفة مفردة"
+   },
+   {
+    "en": "floor",
+    "ar": "طابق"
+   },
+   {
+    "en": "higher",
+    "ar": "أعلى"
+   },
+   {
+    "en": "breakfast",
+    "ar": "فطور"
+   },
+   {
+    "en": "elevator",
+    "ar": "مصعد"
+   },
+   {
+    "en": "key card",
+    "ar": "بطاقة المفتاح"
+   },
+   {
+    "en": "click",
+    "ar": "نقرة"
+   }
+  ],
+  "goalAr": "تسجل دخولك في الفندق وتسأل عن الفطور والإنترنت، وتطلب تغيير الغرفة.",
+  "phrases": [
+   {
+    "en": "Do you have a booking?",
+    "ar": "هل لديك حجز؟"
+   },
+   {
+    "en": "for two nights",
+    "ar": "لليلتين"
+   },
+   {
+    "en": "Is it quiet?",
+    "ar": "هل هي هادئة؟"
+   },
+   {
+    "en": "Do you have anything higher up?",
+    "ar": "هل لديكم غرفة أعلى؟"
+   },
+   {
+    "en": "Is it the same price?",
+    "ar": "هل السعر نفسه؟"
+   },
+   {
+    "en": "What time is breakfast?",
+    "ar": "متى الفطور؟"
+   },
+   {
+    "en": "And the Wi-Fi password?",
+    "ar": "وكلمة مرور الإنترنت؟"
+   },
+   {
+    "en": "How does this key card work?",
+    "ar": "كيف تعمل بطاقة المفتاح هذه؟"
+   }
+  ],
+  "roleplay": "You arrive at a hotel and the first room is noisy; the tutor works at the front desk."
+ },
+ "log": []
+}

@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Angry Customer",
+  "titleAr": "الزبون الغاضب",
+  "lines": [
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "I'm a customer, Nico. My washing machine has flooded my kitchen, and I'm shouting.",
+    "ar": "أنا زبونة يا نيكو. أغرقت غسالتي مطبخي وأنا أصرخ."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "Calm down, madam.",
+    "ar": "اهدئي يا سيدتي."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "Stop there. Has anybody ever calmed down because they were told to?",
+    "ar": "توقف هنا. هل هدأ أحد يومًا لأنه أُمر بأن يهدأ؟"
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "My little brother throws things when I say it.",
+    "ar": "أخي الصغير يرمي الأشياء حين أقولها."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "Exactly like a customer. Try again, and start with her kitchen, not with her voice.",
+    "ar": "كالزبون تمامًا. حاول مرة أخرى وابدأ بمطبخها لا بصوتها."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "\"Oh no, there's water in your kitchen? That sounds awful.\"",
+    "ar": "«يا إلهي، الماء في مطبخك؟ هذا يبدو فظيعًا»."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "Much better. She was ready to fight, and you've picked up a towel.",
+    "ar": "أفضل بكثير. كانت مستعدة للقتال فأمسكت أنت بمنشفة."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "What next? \"It isn't my fault\"?",
+    "ar": "وماذا بعد؟ «ليس خطئي»؟"
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "It's true, and it doesn't help her at all. She doesn't care whose fault it is.",
+    "ar": "هذا صحيح ولا يساعدها إطلاقًا. لا يهمها خطأ من هو."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "\"Let me see what I can do\"?",
+    "ar": "«دعيني أرَ ما أستطيع فعله»؟"
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "Good. Then say what you're doing while you do it. Silence frightens people on the phone.",
+    "ar": "جيد. ثم قل ما تفعله وأنت تفعله. الصمت يخيف الناس على الهاتف."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "\"I'm looking at tomorrow's visits. I can send someone at eight.\"",
+    "ar": "«أنظر الآن إلى زيارات الغد. أستطيع أن أرسل شخصًا في الثامنة»."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "And if you can't send anyone until Thursday?",
+    "ar": "وإن لم تستطع إرسال أحد قبل الخميس؟"
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "I'd say so. If I promise eight and nobody comes, I'll have the same customer, only wetter.",
+    "ar": "سأقول ذلك. إن وعدت بالثامنة ولم يأتِ أحد فستبقى الزبونة نفسها لكن أكثر بللًا."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "You're a natural. Have you done this before?",
+    "ar": "أنت موهوب بالفطرة. هل فعلت هذا من قبل؟"
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "I've been a brother for nine years.",
+    "ar": "أنا أخ منذ تسع سنوات."
+   },
+   {
+    "speaker": "Trainer",
+    "voice": "us-female",
+    "text": "Then you're ready. Line two is flashing, and he's calling about a freezer.",
+    "ar": "إذن أنت جاهز. الخط الثاني يومض، والمتصل يشكو من مجمد."
+   },
+   {
+    "speaker": "Nico",
+    "voice": "young-male",
+    "text": "Oh no. There's ice in his kitchen?",
+    "ar": "يا إلهي. هل الثلج في مطبخه؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is \"Calm down\" a bad answer?",
+    "choices": [
+     "It makes people angrier.",
+     "It takes too much time.",
+     "It is only for children."
+    ],
+    "answer": "It makes people angrier.",
+    "why": "سألته هل هدأ أحد يومًا لأنه أُمر بذلك."
+   },
+   {
+    "q": "What should Nico do while he is searching?",
+    "choices": [
+     "describe what he is doing",
+     "play some music",
+     "ask the customer to call later"
+    ],
+    "answer": "describe what he is doing",
+    "why": "قالت إن الصمت يخيف الناس على الهاتف."
+   },
+   {
+    "q": "Why should he not promise a false time?",
+    "choices": [
+     "The problem would come back worse.",
+     "The trainer would be angry.",
+     "The visits are too expensive."
+    ],
+    "answer": "The problem would come back worse.",
+    "why": "قال إنه سيحصل على الزبونة نفسها لكن أكثر بللًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "flooded",
+    "ar": "أغرق"
+   },
+   {
+    "en": "awful",
+    "ar": "فظيع"
+   },
+   {
+    "en": "towel",
+    "ar": "منشفة"
+   },
+   {
+    "en": "fault",
+    "ar": "خطأ"
+   },
+   {
+    "en": "promise",
+    "ar": "يعد"
+   }
+  ]
+ },
+ "log": []
+}

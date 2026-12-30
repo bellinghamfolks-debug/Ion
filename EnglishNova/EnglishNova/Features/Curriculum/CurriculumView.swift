@@ -61,7 +61,6 @@ struct CurriculumView: View {
             }
             .accessibilityLabel(L("البحث في الدروس"))
         }
-        .navigationDestination(for: Lesson.self) { LessonPlayerView(lesson: $0) }
         .task { await model.load(container: container, initialLevel: session.selectedLevel) }
     }
 }
@@ -78,7 +77,7 @@ private struct UnitCard: View {
 
             VStack(spacing: 8) {
                 ForEach(unit.lessons) { lesson in
-                    NavigationLink(value: lesson) {
+                    NavigationLink { LessonPlayerView(lesson: lesson) } label: {
                         HStack(spacing: 12) {
                             Image(systemName: isCompleted(lesson) ? "checkmark.circle.fill" : "circle")
                                 .accessibilityHidden(true)

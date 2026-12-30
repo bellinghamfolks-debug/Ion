@@ -38,10 +38,10 @@ struct CourseSearchView: View {
                 ProgressView(L("جارٍ تجهيز البحث"))
             }
             ForEach(model.filtered) { lesson in
-                NavigationLink(value: lesson) {
+                NavigationLink { LessonPlayerView(lesson: lesson) } label: {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(L(lesson.titleAr)).font(.headline)
-                        Text(lesson.titleEn)
+                        SpokenEnglish(lesson.titleEn)
                             .foregroundStyle(.secondary)
                             .environment(\.layoutDirection, .leftToRight)
                         Text(L(lesson.objectiveAr))
@@ -54,7 +54,6 @@ struct CourseSearchView: View {
         }
         .searchable(text: $model.query, prompt: L("درس، مهارة، أو كلمة"))
         .navigationTitle(L("البحث في المنهج"))
-        .navigationDestination(for: Lesson.self) { LessonPlayerView(lesson: $0) }
         .task { await model.load(repository: container.courseRepository) }
     }
 }

@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Two Soups, No, Three",
+  "titleAr": "شوربتان، لا، ثلاث",
+  "lines": [
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "Green Kitchen, hello.",
+    "ar": "المطبخ الأخضر، مرحبًا."
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "Hello. I'd like lunch for four, please.",
+    "ar": "مرحبًا. أود غداء لأربعة أشخاص من فضلك."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "What would you like?",
+    "ar": "ماذا تريد؟"
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "Two tomato soups and two chicken sandwiches.",
+    "ar": "شوربتا طماطم وشطيرتا دجاج."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "Two soups, two sandwiches.",
+    "ar": "شوربتان وشطيرتان."
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "Wait. Maria wants soup now. Three soups.",
+    "ar": "لحظة. ماريا تريد شوربة الآن. ثلاث شوربات."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "Three soups and one sandwich?",
+    "ar": "ثلاث شوربات وشطيرة واحدة؟"
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "Yes. Oh no, she wants the sandwich again.",
+    "ar": "نعم. آه لا، تريد الشطيرة مرة أخرى."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "So it's two and two?",
+    "ar": "إذن اثنتان واثنتان؟"
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "It's two and two. I'm very sorry.",
+    "ar": "اثنتان واثنتان. أنا آسف جدًا."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "Don't worry. That's eighteen dollars.",
+    "ar": "لا تقلق. المجموع ثمانية عشر دولارًا."
+   },
+   {
+    "speaker": "Neil",
+    "voice": "us-male",
+    "text": "When is it ready?",
+    "ar": "متى يجهز؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "uk-female",
+    "text": "In fifteen minutes. Quick, hang up before Maria speaks!",
+    "ar": "بعد خمس عشرة دقيقة. أسرع، أغلق قبل أن تتكلم ماريا!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many soups does Neil order in the end?",
+    "choices": [
+     "two",
+     "three",
+     "four"
+    ],
+    "answer": "two",
+    "why": "عاد الطلب إلى شوربتين وشطيرتين."
+   },
+   {
+    "q": "How much is the lunch?",
+    "choices": [
+     "18 dollars",
+     "15 dollars",
+     "80 dollars"
+    ],
+    "answer": "18 dollars",
+    "why": "قالت eighteen dollars."
+   },
+   {
+    "q": "Why does the clerk say \"hang up\"?",
+    "choices": [
+     "Maria may change again.",
+     "The shop is closed.",
+     "The line is bad."
+    ],
+    "answer": "Maria may change again.",
+    "why": "تمزح لأن ماريا غيرت رأيها مرتين."
+   }
+  ],
+  "words": [
+   {
+    "en": "lunch",
+    "ar": "غداء"
+   },
+   {
+    "en": "chicken",
+    "ar": "دجاج"
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز"
+   },
+   {
+    "en": "don't worry",
+    "ar": "لا تقلق"
+   },
+   {
+    "en": "hang up",
+    "ar": "أغلق الخط"
+   }
+  ]
+ },
+ "log": []
+}

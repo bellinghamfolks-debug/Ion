@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Whose Mask Is It?",
+  "titleAr": "لمن القناع؟",
+  "lines": [
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "Suppose a museum has cared for a mask for a hundred and twenty years. Without that museum, it would be dust.",
+    "ar": "لنفترض أن متحفًا اعتنى بقناع مئة وعشرين سنة. لولا ذلك المتحف لصار غبارًا."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "Suppose somebody looks after my bicycle beautifully after stealing it. Do I owe him the bicycle?",
+    "ar": "ولنفترض أن أحدًا اعتنى بدراجتي عناية رائعة بعد أن سرقها. هل أدين له بالدراجة؟"
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "That assumes that it was stolen. Many objects were bought, or given.",
+    "ar": "هذا يفترض أنه سُرق. قطع كثيرة اشتُريت أو أُهديت."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "Some were. Others were \"bought\" while a warship waited in the harbor. I'd want to read the receipt.",
+    "ar": "بعضها. وغيرها «اشتُري» وسفينة حربية تنتظر في الميناء. أود أن أقرأ الإيصال."
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "I'd accept that. Each case on its own evidence.",
+    "ar": "أقبل ذلك. كل حالة بحسب أدلتها."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "Then we're closer than we sound. What is your real worry?",
+    "ar": "إذن نحن أقرب مما نبدو. ما الذي يقلقك حقًا؟"
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "That we empty the one building where a child can walk from one civilization to another in an afternoon.",
+    "ar": "أن نفرغ المبنى الوحيد الذي يستطيع فيه طفل أن ينتقل من حضارة إلى أخرى في عصر يوم واحد."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "Which child? The one who lives an hour from it. The child whose ancestors carved the mask has seen it on a postcard.",
+    "ar": "أي طفل؟ الذي يسكن على بعد ساعة منه. أما الطفل الذي نحت أجداده القناع فقد رآه على بطاقة بريدية."
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "That's a serious point, and I don't have a quick answer to it.",
+    "ar": "هذه نقطة جادة، وليس لدي جواب سريع عنها."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "And the mask isn't only a thing to be looked at. In its own village, it was danced.",
+    "ar": "وليس القناع شيئًا للنظر فحسب. في قريته كان يُرقص به."
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "If it were danced again, it might be broken.",
+    "ar": "إن رُقص به مجددًا فقد ينكسر."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "It might. Is an object that can never be used really preserved, or is it merely not allowed to die?",
+    "ar": "قد ينكسر. هل الشيء الذي لا يمكن استعماله أبدًا محفوظ حقًا، أم أنه ممنوع من الموت فحسب؟"
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "You should have been a lawyer. What would you say to a long loan?",
+    "ar": "كان ينبغي أن تكوني محامية. ما رأيك بإعارة طويلة؟"
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "I'd say that it depends who's lending to whom.",
+    "ar": "أقول إن ذلك يعتمد على من يعير من."
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "You mean that it should go home, and we should borrow it.",
+    "ar": "تقصدين أن يعود إلى موطنه ونستعيره نحن."
+   },
+   {
+    "speaker": "Dr. Mensah",
+    "voice": "us-female",
+    "text": "It would be the same glass case. Only the label would change.",
+    "ar": "ستكون الخزانة الزجاجية نفسها. وحدها البطاقة ستتغير."
+   },
+   {
+    "speaker": "Dr. Hale",
+    "voice": "uk-male",
+    "text": "In my experience, nothing in a museum is harder to change than a label.",
+    "ar": "في تجربتي لا شيء في المتحف أصعب تغييرًا من البطاقة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the purpose of the bicycle example?",
+    "choices": [
+     "to show that good care doesn't create ownership",
+     "to prove that most museums are very badly guarded",
+     "to suggest that masks have little value"
+    ],
+    "answer": "to show that good care doesn't create ownership",
+    "why": "العناية بالشيء المسروق لا تجعله ملكًا لمن سرقه."
+   },
+   {
+    "q": "Which point does Dr. Hale find hard to answer?",
+    "choices": [
+     "The makers' descendants cannot see the object.",
+     "The museum has lost most of its receipts.",
+     "The mask was carved in a single afternoon."
+    ],
+    "answer": "The makers' descendants cannot see the object.",
+    "why": "الطفل الذي نحت أجداده القناع لم يره إلا على بطاقة."
+   },
+   {
+    "q": "What does Dr. Mensah suggest about a loan?",
+    "choices": [
+     "The original community should be the lender.",
+     "The museum should charge visitors a higher price.",
+     "The object should travel every year."
+    ],
+    "answer": "The original community should be the lender.",
+    "why": "يعود القناع إلى موطنه ثم يستعيره المتحف."
+   }
+  ],
+  "words": [
+   {
+    "en": "evidence",
+    "ar": "دليل"
+   },
+   {
+    "en": "civilization",
+    "ar": "حضارة"
+   },
+   {
+    "en": "ancestors",
+    "ar": "أجداد"
+   },
+   {
+    "en": "carved",
+    "ar": "نحت"
+   },
+   {
+    "en": "preserved",
+    "ar": "محفوظ"
+   }
+  ]
+ },
+ "log": []
+}

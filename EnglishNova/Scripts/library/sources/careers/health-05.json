@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Explaining a procedure simply",
+  "titleAr": "شرح إجراء طبي ببساطة",
+  "lines": [
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "So, tomorrow we'd like to take an MRI of your knee. Have you had one before?",
+    "ar": "نود غدًا أن نجري لركبتك تصويرًا بالرنين المغناطيسي. هل أجريته من قبل؟"
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "Never. My aunt said it was like being inside a washing machine.",
+    "ar": "أبدًا. قالت خالتي إنه يشبه الوجود داخل غسالة."
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "Your aunt is half right. It's loud, but nothing moves around you.",
+    "ar": "خالتك محقة إلى النصف. صوته عالٍ، لكن لا شيء يدور حولك."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "What does it actually do?",
+    "ar": "ماذا يفعل بالضبط؟"
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "It uses a strong magnet to make pictures of the inside of your knee. There's no cutting.",
+    "ar": "يستخدم مغناطيسًا قويًا ليصوّر ركبتك من الداخل. ليس فيه أي جراحة."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "Will I feel anything?",
+    "ar": "هل سأشعر بشيء؟"
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "You shouldn't feel any pain. You may find it boring.",
+    "ar": "لن تشعري بألم في العادة. قد تجدينه مملًا."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "How long do I have to keep still?",
+    "ar": "كم من الوقت يجب أن أبقى بلا حركة؟"
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "About twenty-five minutes. If you move, the pictures come out blurry.",
+    "ar": "نحو خمس وعشرين دقيقة. إذا تحركتِ خرجت الصور غير واضحة."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "And what if I panic in there?",
+    "ar": "وماذا لو شعرت بالذعر هناك؟"
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "You'll hold a small rubber ball. Squeeze it, and we stop at once.",
+    "ar": "ستمسكين كرة مطاطية صغيرة. اضغطي عليها وسنتوقف فورًا."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "That's good to know. Do I need to prepare?",
+    "ar": "من الجيد معرفة ذلك. هل أحتاج إلى استعداد؟"
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "Leave anything metal at home: rings, watches, coins. And tell us about any metal inside your body.",
+    "ar": "اتركي كل ما هو معدني في البيت: الخواتم والساعات والنقود. وأخبرينا عن أي معدن داخل جسمك."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "I had a metal plate put in my wrist when I was ten.",
+    "ar": "وُضعت لي صفيحة معدنية في معصمي عندما كنت في العاشرة."
+   },
+   {
+    "speaker": "Dr. Malik",
+    "voice": "us-male",
+    "text": "I'm glad you told me. I'll check that with the scan team today. Now, tell me in your own words what will happen.",
+    "ar": "يسعدني أنك أخبرتني. سأتحقق من ذلك مع فريق الأشعة اليوم. والآن أخبريني بكلماتك ماذا سيحدث."
+   },
+   {
+    "speaker": "Sophie",
+    "voice": "young-female",
+    "text": "I lie still, it's noisy, nothing hurts, and I've got a ball if I'm scared.",
+    "ar": "أستلقي بلا حركة، والصوت مزعج، ولا شيء يؤلم، ومعي كرة إن خفت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Sophie's aunt get right?",
+    "choices": [
+     "The machine is noisy.",
+     "The machine moves around you.",
+     "The scan is painful."
+    ],
+    "answer": "The machine is noisy.",
+    "why": "قال الطبيب إنها محقة إلى النصف: الصوت عالٍ لكن لا شيء يدور."
+   },
+   {
+    "q": "Why must she stay still?",
+    "choices": [
+     "to keep the pictures clear",
+     "to protect her knee",
+     "to let the machine work faster"
+    ],
+    "answer": "to keep the pictures clear",
+    "why": "الحركة تجعل الصور غير واضحة."
+   },
+   {
+    "q": "How can she stop the scan?",
+    "choices": [
+     "by squeezing a ball",
+     "by lifting her hand",
+     "by calling her aunt"
+    ],
+    "answer": "by squeezing a ball",
+    "why": "تضغط الكرة المطاطية فيتوقفون فورًا."
+   },
+   {
+    "q": "What does the doctor need to check now?",
+    "choices": [
+     "the metal in her wrist",
+     "the date of the scan",
+     "the pain in her knee"
+    ],
+    "answer": "the metal in her wrist",
+    "why": "أخبرته بوجود صفيحة معدنية في معصمها، والجهاز يستخدم مغناطيسًا قويًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "magnet",
+    "ar": "مغناطيس"
+   },
+   {
+    "en": "blurry",
+    "ar": "غير واضح"
+   },
+   {
+    "en": "panic",
+    "ar": "يُصاب بالذعر"
+   },
+   {
+    "en": "squeeze",
+    "ar": "يضغط"
+   },
+   {
+    "en": "metal",
+    "ar": "معدن"
+   },
+   {
+    "en": "wrist",
+    "ar": "معصم"
+   },
+   {
+    "en": "scan",
+    "ar": "تصوير طبي"
+   },
+   {
+    "en": "rubber",
+    "ar": "مطاط"
+   }
+  ],
+  "goalAr": "تشرح فحصًا بكلمات بسيطة، خطوة خطوة، وتتأكد من أن المريض فهم.",
+  "phrases": [
+   {
+    "en": "Have you had one before?",
+    "ar": "هل أجريته من قبل؟"
+   },
+   {
+    "en": "What does it actually do?",
+    "ar": "ماذا يفعل بالضبط؟"
+   },
+   {
+    "en": "Will I feel anything?",
+    "ar": "هل سأشعر بشيء؟"
+   },
+   {
+    "en": "You shouldn't feel any pain.",
+    "ar": "لن تشعر بألم في العادة."
+   },
+   {
+    "en": "How long do I have to keep still?",
+    "ar": "كم من الوقت يجب أن أبقى بلا حركة؟"
+   },
+   {
+    "en": "we stop at once",
+    "ar": "نتوقف فورًا"
+   },
+   {
+    "en": "Do I need to prepare?",
+    "ar": "هل أحتاج إلى استعداد؟"
+   },
+   {
+    "en": "tell me in your own words",
+    "ar": "أخبرني بكلماتك"
+   }
+  ],
+  "roleplay": "You must explain a medical scan in simple English to a nervous patient; the tutor is the patient who asks many questions."
+ },
+ "log": []
+}

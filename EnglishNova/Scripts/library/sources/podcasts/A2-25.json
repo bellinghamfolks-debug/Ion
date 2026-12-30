@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "No Rooms on Friday",
+  "titleAr": "لا غرف يوم الجمعة",
+  "lines": [
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "Harbor Hotel, good evening.",
+    "ar": "فندق الميناء، مساء الخير."
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "Hello. I have a room for Saturday, and I'd like to come on Friday instead.",
+    "ar": "مرحبًا. لدي حجز يوم السبت وأود أن آتي يوم الجمعة بدلًا منه."
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "I'm afraid we're full on Friday. There's a dentists' conference.",
+    "ar": "للأسف نحن ممتلئون يوم الجمعة. هناك مؤتمر لأطباء الأسنان."
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "Could you check again, please? It's rather important.",
+    "ar": "هل يمكنك التحقق مرة أخرى من فضلك؟ الأمر مهم إلى حد ما."
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "I've checked. We have a hundred and ten dentists.",
+    "ar": "لقد تحققت. لدينا مئة وعشرة أطباء أسنان."
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "Would it be possible to have a very small room?",
+    "ar": "هل يمكن أن أحصل على غرفة صغيرة جدًا؟"
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "The smallest one has two dentists in it.",
+    "ar": "أصغر غرفة فيها طبيبا أسنان."
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "You see, my son's ship leaves on Saturday morning, and I'd like to wave.",
+    "ar": "سفينة ابني تغادر صباح السبت وأود أن ألوّح له."
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "Oh. Would you hold on for a moment?",
+    "ar": "آه. هل تنتظرين لحظة؟"
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "Of course.",
+    "ar": "بالطبع."
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "Mrs. Lind? My sister has a guest room on the harbor. She'd be happy to have you.",
+    "ar": "سيدة ليند؟ لدى أختي غرفة ضيوف على الميناء. يسعدها أن تستضيفك."
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "That's so kind! How much would it be?",
+    "ar": "هذا لطف كبير! كم ستكلف؟"
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "Nothing. But could you do one thing for her?",
+    "ar": "لا شيء. لكن هل يمكنك أن تفعلي لها شيئًا واحدًا؟"
+   },
+   {
+    "speaker": "Mrs. Lind",
+    "voice": "us-female",
+    "text": "Anything.",
+    "ar": "أي شيء."
+   },
+   {
+    "speaker": "Hotel",
+    "voice": "uk-male",
+    "text": "Her son is on the same ship. Please wave twice.",
+    "ar": "ابنها على السفينة نفسها. لوّحي مرتين من فضلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is the hotel full?",
+    "choices": [
+     "There is a conference.",
+     "It is a holiday.",
+     "Some rooms are closed."
+    ],
+    "answer": "There is a conference.",
+    "why": "مؤتمر لأطباء الأسنان."
+   },
+   {
+    "q": "Why does Mrs. Lind want to come on Friday?",
+    "choices": [
+     "to see her son's ship leave",
+     "to visit the dentist",
+     "to meet the manager's sister"
+    ],
+    "answer": "to see her son's ship leave",
+    "why": "سفينة ابنها تغادر صباح السبت وتريد أن تلوّح له."
+   },
+   {
+    "q": "Where will she sleep?",
+    "choices": [
+     "at the sister's house",
+     "on the ship",
+     "in the smallest room"
+    ],
+    "answer": "at the sister's house",
+    "why": "غرفة ضيوف عند أخت الموظف."
+   }
+  ],
+  "words": [
+   {
+    "en": "instead",
+    "ar": "بدلًا من ذلك"
+   },
+   {
+    "en": "I'm afraid",
+    "ar": "للأسف"
+   },
+   {
+    "en": "conference",
+    "ar": "مؤتمر"
+   },
+   {
+    "en": "wave",
+    "ar": "يلوّح"
+   },
+   {
+    "en": "guest room",
+    "ar": "غرفة ضيوف"
+   }
+  ]
+ },
+ "log": []
+}

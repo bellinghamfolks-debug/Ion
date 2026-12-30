@@ -1,0 +1,151 @@
+!The Night Baker|خباز الليل|يفقد دانيال عمله فيبدأ التدرب في مخبز لا يعمل إلا ليلًا. ومع الخبز يتعلم سر الخباز العجوز الذي لا يخرج في النهار أبدًا.
+@b03-1|Two in the Morning|الثانية فجرًا
+=Narrator:n, Daniel:usm, Mr. Rossi:ukm
+Narrator: Daniel is twenty-two, and yesterday he lost his job. | دانيال في الثانية والعشرين، وأمس فقد وظيفته.
+Narrator: He can't sleep, so he walks through the empty streets at two in the morning. | لا يستطيع النوم، فيمشي في الشوارع الخالية في الثانية فجرًا.
+Narrator: Then he smells something warm. It is bread. | ثم يشم شيئًا دافئًا. إنه الخبز.
+Narrator: At the end of Baker's Lane, there is one yellow window. | في آخر زقاق الخبازين نافذة صفراء واحدة.
+Mr. Rossi: The shop is closed. Come back at six. | المحل مغلق. عد في السادسة.
+Daniel: I'm sorry. I only wanted to smell it. | آسف. أردت فقط أن أشم الرائحة.
+Mr. Rossi: You can't eat a smell. Here, this one is burned on one side. | الرائحة لا تؤكل. خذ، هذا الرغيف محترق من جانب.
+Narrator: It is the best bread that Daniel has ever eaten. | إنه أفضل خبز أكله دانيال في حياته.
+Daniel: Do you work here alone? | هل تعمل هنا وحدك؟
+Mr. Rossi: For forty years. Why are you awake at this hour? | منذ أربعين سنة. لماذا أنت مستيقظ في هذه الساعة؟
+Daniel: I worked in a phone shop. They closed it yesterday. | كنت أعمل في محل هواتف. أغلقوه أمس.
+Mr. Rossi: Show me your hands. | أرني يديك.
+Narrator: Daniel holds them out. The old man shakes his head. | يمد دانيال يديه. يهز العجوز رأسه.
+Mr. Rossi: Soft, like butter. Be here tomorrow at midnight. Don't be late. | ناعمتان كالزبدة. كن هنا غدًا في منتصف الليل. ولا تتأخر.
+?Why is Daniel walking at night?|He can't sleep.|He is going to work.|He lost his keys.|فقد وظيفته فلم يستطع النوم.
+?What does Mr. Rossi give him?|bread with a burned side|a cup of coffee|some warm butter|أعطاه رغيفًا محترقًا من جانب.
+?What does "Be here tomorrow" mean for Daniel?|He has a chance to work.|He must pay for the bread.|He has to repair a phone.|طلب منه أن يأتي في منتصف الليل ليعمل.
++empty streets|شوارع خالية
++burned|محترق
++awake|مستيقظ
++soft|ناعم
++midnight|منتصف الليل
+@b03-2|Bread Is Alive|الخبز حي
+=Narrator:n, Daniel:usm, Mr. Rossi:ukm
+Narrator: On the first night, Daniel makes eleven loaves. Ten of them are as hard as stones. | في الليلة الأولى يصنع دانيال أحد عشر رغيفًا. عشرة منها قاسية كالحجارة.
+Mr. Rossi: You were too quick. You pushed it like a door. | كنت مستعجلًا جدًا. دفعت العجين كأنه باب.
+Daniel: The book says ten minutes. | الكتاب يقول عشر دقائق.
+Mr. Rossi: The book has never touched bread. Put your hand here. What do you feel? | الكتاب لم يلمس خبزًا قط. ضع يدك هنا. ماذا تحس؟
+Daniel: It's warm. It's moving a little! | إنه دافئ. إنه يتحرك قليلًا!
+Mr. Rossi: Of course. It's alive. If the night is cold, it wants more time. | بالطبع. إنه حي. إن كان الليل باردًا احتاج إلى وقت أكثر.
+Narrator: By the end of the week, only three loaves are hard. | في نهاية الأسبوع ثلاثة أرغفة فقط قاسية.
+Daniel: Can I stay and see the customers? I want to watch them eat my bread. | هل لي أن أبقى وأرى الزبائن؟ أريد أن أشاهدهم يأكلون خبزي.
+Mr. Rossi: Mrs. Lane sells it in the morning. I'm never here after five. | السيدة لين تبيعه في الصباح. أنا لا أكون هنا بعد الخامسة أبدًا.
+Daniel: Never? Don't you want to hear what they say? | أبدًا؟ ألا تريد أن تسمع ما يقولون؟
+Narrator: The old man washes his hands for a long time. | يغسل العجوز يديه وقتًا طويلًا.
+Mr. Rossi: Clean the table. It's almost light. | نظف الطاولة. كاد الضوء يطلع.
+Narrator: At ten to five, he puts on a hat, a scarf and dark glasses, and hurries away. | في الخامسة إلا عشر دقائق يضع قبعة ووشاحًا ونظارة سوداء ويسرع مبتعدًا.
+Narrator: It is still summer. Daniel watches him go and wonders. | ما زال الوقت صيفًا. يراقبه دانيال وهو يذهب ويتساءل.
+?Why were the first loaves hard?|Daniel was too fast.|The oven was cold.|The bread was too old.|قال السيد روسي You were too quick.
+?What does cold weather change?|The bread needs more time.|The shop opens later.|The bread tastes sweet.|إذا كان الليل باردًا احتاج العجين إلى وقت أكثر.
+?What is strange about Mr. Rossi?|He always leaves before daylight.|He never eats his own bread.|He doesn't like Mrs. Lane.|يغادر قبل الخامسة دائمًا ويغطي نفسه رغم الصيف.
++loaves|أرغفة
++touched|لمس
++alive|حي
++customers|زبائن
++scarf|وشاح
+@b03-3|What People Say|ما يقوله الناس
+=Narrator:n, Daniel:usm, Mrs. Lane:ukf, Boy:ym
+Narrator: One Friday, Daniel stays. He stands behind the bread and helps Mrs. Lane. | ذات جمعة يبقى دانيال. يقف خلف الخبز ويساعد السيدة لين.
+Mrs. Lane: You've got flour on your nose. It suits you. | على أنفك دقيق. يليق بك.
+Narrator: The shop fills with people. They talk, they laugh, and they buy everything. | يمتلئ المحل بالناس. يتحدثون ويضحكون ويشترون كل شيء.
+Boy: Is it true that a ghost makes the bread? | هل صحيح أن شبحًا يصنع الخبز؟
+Daniel: A ghost? Who told you that? | شبح؟ من قال لك ذلك؟
+Boy: Everybody at school. Nobody has ever seen the baker. | الجميع في المدرسة. لم يرَ أحد الخباز قط.
+Mrs. Lane: Take your bread and go to school, Tommy. | خذ خبزك واذهب إلى المدرسة يا تومي.
+Daniel: Mrs. Lane, have you ever seen him in the day? | سيدة لين، هل رأيته يومًا في النهار؟
+Mrs. Lane: Once, twenty-five years ago. There was a fire in this shop. | مرة قبل خمس وعشرين سنة. شب حريق في هذا المحل.
+Daniel: Was he hurt? | هل أصيب؟
+Mrs. Lane: He carried a child out of the smoke. It was his face, Daniel. | حمل طفلًا من وسط الدخان. الإصابة في وجهه يا دانيال.
+Narrator: Now Daniel understands why there is only one small lamp in the bakery. | يفهم دانيال الآن لماذا ليس في المخبز سوى مصباح صغير واحد.
+Mrs. Lane: After that, a woman saw him in the street and screamed. He never came out in the light again. | بعدها رأته امرأة في الشارع فصرخت. لم يخرج في الضوء مرة أخرى قط.
+Daniel: And all these people love his bread! | وكل هؤلاء الناس يحبون خبزه!
+Mrs. Lane: I tell him every week. He says they love the bread, not the baker. | أقول له ذلك كل أسبوع. فيقول إنهم يحبون الخبز لا الخباز.
+?What do the children at school believe?|A ghost makes the bread.|The bread is magic.|The shop will close soon.|سأل الولد هل صحيح أن شبحًا يصنع الخبز.
+?How was Mr. Rossi hurt?|He saved a child from a fire.|He fell down the stairs.|He had a car accident.|حمل طفلًا من وسط الدخان فأصيب وجهه.
+?Why did he stop going out in the day?|Someone screamed when she saw him.|The sun hurt his eyes.|He was too tired from work.|رأته امرأة في الشارع فصرخت.
++flour|دقيق
++ghost|شبح
++smoke|دخان
++understands|يفهم
++screamed|صرخت
+@b03-4|The Broken Oven|الفرن المعطل
+=Narrator:n, Daniel:usm, Mr. Rossi:ukm
+Narrator: It is the night before the Winter Fair. They must make three hundred loaves. | إنها الليلة التي تسبق مهرجان الشتاء. عليهما أن يصنعا ثلاثمئة رغيف.
+Narrator: At one o'clock, there is a loud bang, and the oven goes cold. | في الواحدة يُسمع دوي عالٍ ويبرد الفرن.
+Mr. Rossi: No, no, no. Not tonight! | لا، لا، لا. ليس الليلة!
+Daniel: Can you repair it? | هل تستطيع إصلاحه؟
+Mr. Rossi: I need a new part. The shops open at nine, and that's too late. | أحتاج إلى قطعة جديدة. تفتح المتاجر في التاسعة، وهذا متأخر جدًا.
+Daniel: Then we need other ovens. How many houses are there in this street? | إذن نحتاج إلى أفران أخرى. كم بيتًا في هذا الشارع؟
+Mr. Rossi: What are you talking about? | عمّ تتحدث؟
+Daniel: Every house has an oven. We can ask people to help us. | في كل بيت فرن. يمكننا أن نطلب من الناس مساعدتنا.
+Mr. Rossi: It's the middle of the night! And they would see me. | نحن في منتصف الليل! وسيرونني.
+Daniel: Yes, they would see you. | نعم، سيرونك.
+Narrator: It is very quiet. The bread is growing on the table. It can't wait. | يسود صمت شديد. العجين ينتفخ على الطاولة ولا يستطيع الانتظار.
+Daniel: You told me that bread is alive. If we do nothing, it will die here. | قلت لي إن الخبز حي. إن لم نفعل شيئًا فسيموت هنا.
+Mr. Rossi: You don't know what you're asking, boy. | أنت لا تدري ما تطلبه يا فتى.
+Daniel: I'm not asking you to knock. I'll knock. Just stand next to me. | لا أطلب منك أن تطرق. سأطرق أنا. فقط قف بجانبي.
+Narrator: Mr. Rossi looks at his hat and his scarf. Then he looks at the bread. | ينظر السيد روسي إلى قبعته ووشاحه، ثم ينظر إلى العجين.
+Narrator: He leaves the hat on the chair, and they go out into the snow. | يترك القبعة على الكرسي ويخرجان إلى الثلج.
+?What goes wrong before the fair?|The oven stops working.|The flour is wet.|Daniel is ill.|سُمع دوي وبرد الفرن.
+?What is Daniel's idea?|to use the neighbors' ovens|to buy bread from another town|to wait until nine o'clock|قال إن في كل بيت فرنًا ويمكن طلب المساعدة.
+?What does it mean that Mr. Rossi leaves his hat?|He has decided to be seen.|He thinks it is warm outside.|He has forgotten it.|كان يغطي وجهه بها، وتركها يعني أنه قبل أن يراه الناس.
++oven|فرن
++repair|يصلح
++middle of the night|منتصف الليل
++growing|ينتفخ
++snow|ثلج
+@b03-5|Twenty Kitchens|عشرون مطبخًا
+=Narrator:n, Daniel:usm, Mr. Rossi:ukm, Mrs. Lane:ukf, Man:usm
+Narrator: Daniel knocks at number one. A light goes on, and an angry man opens the door. | يطرق دانيال باب رقم واحد. يضيء ضوء ويفتح رجل غاضب.
+Man: Do you know what time it is? | هل تعرف كم الساعة؟
+Daniel: It's twenty past one, sir. We're from the bakery, and we need your oven. | الواحدة وثلث يا سيدي. نحن من المخبز ونحتاج إلى فرنك.
+Narrator: The man looks past him. He sees Mr. Rossi's face in the light. | ينظر الرجل خلفه. يرى وجه السيد روسي في الضوء.
+Narrator: Nobody speaks. Mr. Rossi doesn't turn away. | لا يتكلم أحد. ولا يدير السيد روسي وجهه.
+Man: You're the baker? You made the bread for my wedding. | أنت الخباز؟ أنت صنعت خبز عرسي.
+Mr. Rossi: Did I? I hope it was good. | حقًا؟ أرجو أنه كان جيدًا.
+Man: Come in, come in, you're covered in snow! Helen, turn on the oven! | تفضلا، تفضلا، الثلج يغطيكما! هيلين، شغّلي الفرن!
+Narrator: After that, doors open all along the street. | بعد ذلك تُفتح الأبواب على طول الشارع.
+Narrator: At number seven they are making coffee. At number twelve somebody is singing. | في رقم سبعة يُعدون القهوة. وفي رقم اثني عشر أحدهم يغني.
+Mrs. Lane: Rossi! You're outside! Without a hat! | روسي! أنت في الخارج! بلا قبعة!
+Mr. Rossi: It's only snow, Mrs. Lane. Take these twelve, and don't open the oven early! | إنه مجرد ثلج يا سيدة لين. خذي هذه الاثني عشر ولا تفتحي الفرن قبل الوقت!
+Narrator: He runs from kitchen to kitchen. He touches the bread and shows people how to turn it. | يجري من مطبخ إلى مطبخ. يلمس الخبز ويري الناس كيف يقلبونه.
+Daniel: He's smiling. I've never seen him smile. | إنه يبتسم. لم أره يبتسم قط.
+Narrator: And then, at the last house, a young man opens the door and stops. | ثم في البيت الأخير يفتح الباب شاب ويتوقف.
+?How does the first man know Mr. Rossi's work?|from his wedding|from his school|from the newspaper|قال إن خبز عرسه كان من صنعه.
+?What changes in the street that night?|The neighbors all help.|The snow stops.|The police arrive.|فُتحت الأبواب وشارك الجيران بأفرانهم.
+?What surprises Daniel?|Mr. Rossi is smiling.|Mrs. Lane is singing.|The bread is burned.|قال إنه لم يره يبتسم من قبل.
++angry|غاضب
++turn away|يدير وجهه
++wedding|عرس
++covered in snow|مغطى بالثلج
++singing|يغني
+@b03-6|Morning|الصباح
+=Narrator:n, Daniel:usm, Mr. Rossi:ukm, Adam:usm, Boy:ym
+Adam: I've wanted to meet you for twenty-five years. | أريد أن ألقاك منذ خمس وعشرين سنة.
+Mr. Rossi: Do I know you? | هل أعرفك؟
+Adam: You carried me. I was three years old, and I remember your coat. It smelled of bread. | أنت حملتني. كنت في الثالثة وأتذكر معطفك. كانت رائحته رائحة الخبز.
+Narrator: The old baker has to hold the wall. | يضطر الخباز العجوز إلى الاستناد إلى الجدار.
+Adam: My mother looked for you. They told her that you didn't want visitors. | بحثت أمي عنك. قالوا لها إنك لا تريد زوارًا.
+Mr. Rossi: I thought people wanted to forget my face. | ظننت أن الناس يريدون أن ينسوا وجهي.
+Adam: I've looked for it in every crowd. | كنت أبحث عنه في كل زحام.
+Narrator: At eight o'clock, three hundred loaves stand on a long table in the square. | في الثامنة تصطف ثلاثمئة رغيف على طاولة طويلة في الساحة.
+Narrator: The sun comes up over the roofs. It is Mr. Rossi's first morning in twenty-five years. | تشرق الشمس فوق السطوح. إنه أول صباح للسيد روسي منذ خمس وعشرين سنة.
+Boy: Excuse me. Are you the ghost? | عفوًا. هل أنت الشبح؟
+Mr. Rossi: Yes, I am. And you're the boy who never eats the crust. Mrs. Lane tells me everything. | نعم، أنا هو. وأنت الولد الذي لا يأكل قشرة الخبز أبدًا. السيدة لين تخبرني بكل شيء.
+Narrator: Tommy laughs, and then he takes a very big bite, crust and all. | يضحك تومي ثم يأخذ قضمة كبيرة جدًا مع القشرة.
+Daniel: Are you coming in tonight? | هل ستأتي الليلة؟
+Mr. Rossi: No. You're the night baker now. Your hands are ready. | لا. أنت خباز الليل الآن. يداك جاهزتان.
+Daniel: And what will you do? | وماذا ستفعل أنت؟
+Mr. Rossi: I'll sell the bread. I want to hear what they say. | سأبيع الخبز. أريد أن أسمع ما يقولون.
+?Who is Adam?|the child from the fire|Mrs. Lane's son|a new baker|قال You carried me، فهو الطفل الذي أنقذه.
+?Why did Adam's mother never meet Mr. Rossi?|People said he didn't want visitors.|She moved to another country.|She was still very angry with him.|قيل لها إنه لا يريد زوارًا.
+?What will Mr. Rossi do now?|sell bread in the daytime|open a second shop in town|work every night|يريد أن يبيع الخبز ويسمع ما يقوله الناس.
++remember|يتذكر
++visitors|زوار
++crowd|زحام
++square|ساحة
++crust|قشرة الخبز

@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Three Rules",
+  "titleAr": "ثلاث قواعد",
+  "lines": [
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "This room is very small, Marco.",
+    "ar": "هذه الغرفة صغيرة جدًا يا ماركو."
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "And there are two of us. We must have rules.",
+    "ar": "ونحن اثنان. يجب أن تكون لدينا قواعد."
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "Rule one: please don't play music after ten.",
+    "ar": "القاعدة الأولى: من فضلك لا تشغّل الموسيقى بعد العاشرة."
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "OK. Can I use headphones?",
+    "ar": "حسنًا. هل يمكنني استعمال السماعات؟"
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "Yes, you can. But don't sing.",
+    "ar": "نعم، يمكنك. لكن لا تغنِّ."
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "That's hard for me. Rule two: we must open the window.",
+    "ar": "هذا صعب عليّ. القاعدة الثانية: يجب أن نفتح النافذة."
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "In winter?",
+    "ar": "في الشتاء؟"
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "For ten minutes. Your shoes, Jin!",
+    "ar": "عشر دقائق. حذاؤك يا جين!"
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "Oh. Sorry. What's rule three?",
+    "ar": "آه. آسف. ما القاعدة الثالثة؟"
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "You can eat my bread, but you must tell me.",
+    "ar": "يمكنك أن تأكل خبزي، لكن يجب أن تخبرني."
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "Good rule. Marco?",
+    "ar": "قاعدة جيدة. ماركو؟"
+   },
+   {
+    "speaker": "Marco",
+    "voice": "us-male",
+    "text": "Yes?",
+    "ar": "نعم؟"
+   },
+   {
+    "speaker": "Jin",
+    "voice": "young-male",
+    "text": "I ate your bread this morning.",
+    "ar": "أكلت خبزك هذا الصباح."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the first rule about?",
+    "choices": [
+     "music at night",
+     "food",
+     "shoes"
+    ],
+    "answer": "music at night",
+    "why": "لا موسيقى بعد العاشرة."
+   },
+   {
+    "q": "Why does Marco want to open the window?",
+    "choices": [
+     "Jin's shoes smell.",
+     "The room is hot.",
+     "He wants to sing."
+    ],
+    "answer": "Jin's shoes smell.",
+    "why": "قال Your shoes, Jin! بسبب رائحتها."
+   },
+   {
+    "q": "What does Jin say at the end?",
+    "choices": [
+     "He ate Marco's bread.",
+     "He bought new shoes.",
+     "He opened the small window."
+    ],
+    "answer": "He ate Marco's bread.",
+    "why": "اعترف بأنه أكل الخبز."
+   }
+  ],
+  "words": [
+   {
+    "en": "rules",
+    "ar": "قواعد"
+   },
+   {
+    "en": "must",
+    "ar": "يجب"
+   },
+   {
+    "en": "headphones",
+    "ar": "سماعات"
+   },
+   {
+    "en": "winter",
+    "ar": "شتاء"
+   },
+   {
+    "en": "tell me",
+    "ar": "أخبرني"
+   }
+  ]
+ },
+ "log": []
+}

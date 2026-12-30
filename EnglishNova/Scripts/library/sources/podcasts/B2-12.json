@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Missing Sentence",
+  "titleAr": "الجملة المحذوفة",
+  "lines": [
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "For most of my life I translated letters for families who had been separated by a border.",
+    "ar": "ترجمت معظم حياتي رسائل لعائلات فرقتها الحدود."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "People brought them to my kitchen table, and I read them aloud, one language in my eyes and another in my mouth.",
+    "ar": "كان الناس يحضرونها إلى طاولة مطبخي فأقرؤها بصوت عالٍ، لغة في عيني وأخرى في فمي."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "I had one rule, and I'd inherited it from my teacher: you're a window, and a window has no opinions.",
+    "ar": "كانت لي قاعدة واحدة ورثتها عن معلمي: أنت نافذة، والنافذة لا رأي لها."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "One autumn, a man called Josef brought me a letter from his brother, the first in nineteen years.",
+    "ar": "في أحد فصول الخريف أحضر لي رجل اسمه يوزف رسالة من أخيه، الأولى منذ تسع عشرة سنة."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "He had put on a tie to hear it.",
+    "ar": "كان قد لبس ربطة عنق ليسمعها."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "It was a warm letter. It was full of children, and a roof, and an apple tree.",
+    "ar": "كانت رسالة دافئة، مليئة بالأطفال وبسقف وبشجرة تفاح."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "And then, near the end, there was a sentence that had been crossed out, though not very well.",
+    "ar": "ثم قرب النهاية كانت جملة مشطوبة، وإن لم تُشطب جيدًا."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "\"Mother asked for you every day, and we told her that you didn't care.\"",
+    "ar": "«كانت أمي تسأل عنك كل يوم، وكنا نقول لها إنك لا تهتم»."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "I had about two seconds. I left it out, and I went on to the apple tree.",
+    "ar": "كان لدي نحو ثانيتين. تركتها وتابعت إلى شجرة التفاح."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "Josef cried, and he thanked me, and he paid me with a jar of honey that I couldn't eat.",
+    "ar": "بكى يوزف وشكرني ودفع لي مرطبان عسل لم أستطع أكله."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "For a month I told myself that the brother had crossed it out, and that I'd only respected his wish.",
+    "ar": "ظللت شهرًا أقول لنفسي إن الأخ شطبها وإنني احترمت رغبته فحسب."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "But if that had been the whole truth, I would have mentioned that something had been crossed out.",
+    "ar": "لكن لو كانت تلك هي الحقيقة كلها لذكرت أن شيئًا قد شُطب."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "I took the honey back to him, and I told him what I'd done.",
+    "ar": "أعدت إليه العسل وأخبرته بما فعلت."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "He didn't shout. He asked me to read it, the way it was written, and I did.",
+    "ar": "لم يصرخ. طلب مني أن أقرأها كما كُتبت ففعلت."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "Then he said, \"Thank you. I've known that for nineteen years. What I didn't know was that he was sorry.\"",
+    "ar": "ثم قال: «شكرًا. أعرف ذلك منذ تسع عشرة سنة. ما لم أكن أعرفه أنه نادم»."
+   },
+   {
+    "speaker": "Ilse",
+    "voice": "uk-female",
+    "text": "You see, I had thought that I was protecting him from the sentence. I'd kept from him the line drawn through it.",
+    "ar": "كما ترون، ظننت أنني أحميه من الجملة. وقد حجبت عنه الخط الذي يشطبها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was Ilse's professional rule?",
+    "choices": [
+     "to add no opinion of her own",
+     "to translate only happy news",
+     "to keep a copy of every letter"
+    ],
+    "answer": "to add no opinion of her own",
+    "why": "قال معلمها إن المترجم نافذة والنافذة لا رأي لها."
+   },
+   {
+    "q": "Why did she feel guilty?",
+    "choices": [
+     "She had hidden the omission from Josef.",
+     "She had accepted too much money.",
+     "She had misread the name of Josef's brother."
+    ],
+    "answer": "She had hidden the omission from Josef.",
+    "why": "لو كانت أمينة لذكرت أن شيئًا قد شُطب."
+   },
+   {
+    "q": "What did the crossed-out sentence mean to Josef?",
+    "choices": [
+     "His brother regretted what had been said.",
+     "His mother had never asked for him.",
+     "His brother was still angry with him."
+    ],
+    "answer": "His brother regretted what had been said.",
+    "why": "الخط الذي يشطب الجملة دله على ندم أخيه."
+   }
+  ],
+  "words": [
+   {
+    "en": "separated",
+    "ar": "فُرّق"
+   },
+   {
+    "en": "inherited",
+    "ar": "ورث"
+   },
+   {
+    "en": "crossed out",
+    "ar": "مشطوب"
+   },
+   {
+    "en": "respected",
+    "ar": "احترم"
+   },
+   {
+    "en": "protecting",
+    "ar": "يحمي"
+   }
+  ]
+ },
+ "log": []
+}

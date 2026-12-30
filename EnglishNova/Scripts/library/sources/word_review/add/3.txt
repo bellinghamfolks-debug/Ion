@@ -1,0 +1,149 @@
+clumsy|B1|a|أخرق، قليل البراعة|clumsy hands|يدان غير بارعتين|I'm so clumsy; I dropped another cup.|كم أنا أخرق، أسقطت كوبًا آخر.
+dishonest|B1|a|غير أمين|a dishonest seller|بائع غير أمين|A dishonest seller cheated my father.|غشّ بائع غير أمين والدي.
+foolish|B1|a|أحمق|a foolish mistake|خطأ أحمق|Trusting him was a foolish mistake.|كان الوثوق به خطأً أحمق.
+forgetful|B1|a|كثير النسيان|become forgetful|يصبح كثير النسيان|Grandfather has become forgetful in his old age.|أصبح جدي كثير النسيان في كبره.
+gloomy|B2|a|كئيب، معتم|a gloomy day|يوم كئيب|Rain and dark clouds made it a gloomy day.|جعله المطر والغيوم الداكنة يومًا كئيبًا.
+harmless|B1|a|غير ضار|a harmless joke|مزحة بريئة|It was only a harmless joke.|لم تكن سوى مزحة بريئة.
+hopeful|B1|a|متفائل، مفعم بالأمل|hopeful about|متفائل بشأن|Doctors are hopeful about her recovery.|الأطباء متفائلون بشأن شفائها.
+humble|B1|a|متواضع|a humble man|رجل متواضع|He is rich, but he is still a humble man.|هو غني، لكنه ما زال رجلًا متواضعًا.
+impatient|B1|a|قليل الصبر|get impatient|ينفد صبره|The customers were getting impatient.|بدأ صبر الزبائن ينفد.
+impolite|A2|a|غير مهذب|it is impolite to|من غير المهذب أن|It is impolite to talk with your mouth full.|من غير المهذب أن تتحدث وفمك ممتلئ.
+incorrect|A2|a|غير صحيح|an incorrect answer|إجابة غير صحيحة|You lose a point for each incorrect answer.|تخسر نقطة عن كل إجابة غير صحيحة.
+pessimistic|B2|a|متشائم|pessimistic about|متشائم بشأن|Don't be so pessimistic about the exam.|لا تكن متشائمًا هكذا بشأن الامتحان.
+playful|B1|a|لعوب، مرح|a playful kitten|قطة صغيرة مرحة|The playful kitten hid behind the curtain.|اختبأت القطة الصغيرة المرحة خلف الستارة.
+punctual|B1|a|دقيق في مواعيده|always punctual|دقيق في مواعيده دائمًا|She is always punctual for class.|تحضر إلى الدرس في موعدها دائمًا.
+smelly|B1|a|كريه الرائحة|smelly socks|جوارب كريهة الرائحة|Put those smelly socks in the washing machine.|ضع هذه الجوارب الكريهة الرائحة في الغسالة.
+sociable|B1|a|محب للاختلاط بالناس|a sociable person|شخص محب للاختلاط|Huda is a sociable person with many friends.|هدى محبة للاختلاط ولها أصدقاء كثيرون.
+spacious|B1|a|واسع، فسيح|a spacious kitchen|مطبخ واسع|The apartment has a spacious kitchen.|في الشقة مطبخ واسع.
+talkative|B1|a|كثير الكلام|a talkative neighbor|جار كثير الكلام|Our talkative neighbor stopped us for an hour.|أوقفنا جارنا الكثير الكلام ساعة كاملة.
+thoughtless|B2|a|غير مراعٍ للآخرين|a thoughtless remark|تعليق جارح|His thoughtless remark hurt her feelings.|جرح تعليقه الطائش مشاعرها.
+unfriendly|A2|a|غير ودود|unfriendly staff|موظفون غير ودودين|The hotel was clean, but the staff were unfriendly.|كان الفندق نظيفًا، لكن الموظفين لم يكونوا ودودين.
+blurry|B1|a|ضبابي، غير واضح|a blurry photo|صورة ضبابية|Every photo I took was blurry.|كانت كل صورة التقطتها ضبابية.
+tasteless|B1|a|بلا طعم|tasteless soup|شوربة بلا طعم|The soup was tasteless, so I added salt.|كانت الشوربة بلا طعم فأضفت الملح.
+woolen|B1|a|صوفي|a woolen hat|قبعة صوفية|My aunt knitted me a woolen hat.|حاكت لي خالتي قبعة صوفية.
+bilingual|B2|a|ثنائي اللغة|a bilingual school|مدرسة ثنائية اللغة|Their children go to a bilingual school.|يدرس أطفالهم في مدرسة ثنائية اللغة.
+doubtful|B2|a|مشكوك فيه، متشكك|it is doubtful whether|من المشكوك فيه أن|It is doubtful whether he will come.|من المشكوك فيه أن يأتي.
+hesitant|B2|a|drop
+insignificant|B2|a|غير مهم، ضئيل|an insignificant amount|مبلغ ضئيل|Ten dollars is an insignificant amount to him.|عشرة دولارات مبلغ ضئيل بالنسبة إليه.
+knowledgeable|B2|a|واسع المعرفة|knowledgeable about|واسع المعرفة بـ|The guide was very knowledgeable about the old city.|كان المرشد واسع المعرفة بالمدينة القديمة.
+unreliable|B2|a|لا يُعتمد عليه|an unreliable car|سيارة لا يُعتمد عليها|We sold our old, unreliable car.|بعنا سيارتنا القديمة التي لا يُعتمد عليها.
+unrealistic|B2|a|غير واقعي|unrealistic expectations|توقعات غير واقعية|Learning a language in a week is an unrealistic goal.|تعلم لغة في أسبوع هدف غير واقعي.
+trustworthy|B2|a|جدير بالثقة|a trustworthy friend|صديق جدير بالثقة|Leave the keys with a trustworthy friend.|اترك المفاتيح عند صديق جدير بالثقة.
+tedious|B2|a|ممل، مضجر|a tedious task|مهمة مملة|Copying the names by hand was a tedious task.|كان نسخ الأسماء باليد مهمة مملة.
+waterproof|B1|a|مقاوم للماء|a waterproof jacket|سترة مقاومة للماء|Take a waterproof jacket to the mountains.|خذ معك سترة مقاومة للماء إلى الجبال.
+uneven|B2|a|غير مستوٍ|uneven ground|أرض غير مستوية|Use your cane carefully on uneven ground.|استخدم عصاك بحذر على الأرض غير المستوية.
+numb|B2|a|خدِر، بلا إحساس|go numb|يخدر|My fingers went numb in the cold.|خدرت أصابعي من البرد.
+adventurous|B2|a|مغامر، محب للمغامرة|an adventurous traveler|مسافر محب للمغامرة|Only the most adventurous travelers visit this cave.|لا يزور هذا الكهف إلا أكثر المسافرين حبًا للمغامرة.
+unbearable|B2|a|لا يُطاق|unbearable heat|حر لا يُطاق|The heat was unbearable without a fan.|كان الحر لا يُطاق من دون مروحة.
+appalling|C1|a|مروّع، فظيع|appalling conditions|ظروف مروعة|The prisoners lived in appalling conditions.|عاش السجناء في ظروف مروعة.
+audible|B2|a|مسموع|clearly audible|مسموع بوضوح|Her voice was clearly audible from the back row.|كان صوتها مسموعًا بوضوح من الصف الخلفي.
+incompatible|B2|a|غير متوافق|incompatible with|غير متوافق مع|This charger is incompatible with your phone.|هذا الشاحن غير متوافق مع هاتفك.
+inconvenient|B1|a|غير ملائم|at an inconvenient time|في وقت غير ملائم|You've called at an inconvenient time.|لقد اتصلت في وقت غير ملائم.
+inefficient|B2|a|غير فعّال|an inefficient system|نظام غير فعّال|The old heating system is inefficient.|نظام التدفئة القديم غير فعّال.
+respectful|B2|a|محترِم، مهذب|respectful of|يحترم|Be respectful of other people's opinions.|احترم آراء الآخرين.
+unsuccessful|B2|a|غير ناجح|an unsuccessful attempt|محاولة فاشلة|After two unsuccessful attempts, she passed the test.|نجحت في الاختبار بعد محاولتين فاشلتين.
+humorous|B2|a|فكاهي|a humorous story|قصة فكاهية|He began his talk with a humorous story.|بدأ حديثه بقصة فكاهية.
+courageous|B2|a|شجاع|a courageous decision|قرار شجاع|Leaving that job was a courageous decision.|كان ترك تلك الوظيفة قرارًا شجاعًا.
+lethal|C1|a|قاتل، مميت|a lethal dose|جرعة قاتلة|Even a small amount of this poison is lethal.|حتى كمية صغيرة من هذا السم قاتلة.
+enjoyable|B1|a|ممتع|an enjoyable evening|أمسية ممتعة|Thank you for an enjoyable evening.|شكرًا على هذه الأمسية الممتعة.
+respected|B1|a|محترم|a respected doctor|طبيب محترم|He is the most respected doctor in the region.|هو أكثر الأطباء احترامًا في المنطقة.
+noble|B2|a|نبيل|a noble cause|قضية نبيلة|They raised money for a noble cause.|جمعوا المال من أجل قضية نبيلة.
+endless|B1|a|لا نهاية له|endless questions|أسئلة لا تنتهي|The child had endless questions about the sea.|كان لدى الطفل أسئلة لا تنتهي عن البحر.
+incredible|A2|a|drop
+informed|B2|a|مطّلع، مبني على معرفة|an informed decision|قرار مدروس|Read the report and make an informed decision.|اقرأ التقرير واتخذ قرارًا مدروسًا.
+historical|B1|a|تاريخي|a historical novel|رواية تاريخية|I'm reading a historical novel about Baghdad.|أقرأ رواية تاريخية عن بغداد.
+numerous|B2|a|عديد|on numerous occasions|في مناسبات عديدة|I have warned him on numerous occasions.|حذّرته في مناسبات عديدة.
+weekly|A2|a|أسبوعي|a weekly meeting|اجتماع أسبوعي|Our weekly meeting is on Monday morning.|اجتماعنا الأسبوعي صباح الاثنين.
+opposing|B2|a|معارض، مقابل|the opposing team|الفريق المنافس|The opposing team scored in the last minute.|سجل الفريق المنافس في الدقيقة الأخيرة.
+damaging|B2|a|مضر، مؤذٍ|damaging effects|آثار مؤذية|Loud music has damaging effects on your ears.|للموسيقى الصاخبة آثار مؤذية على أذنيك.
+desirable|B2|a|مرغوب فيه|highly desirable|مرغوب جدًا|A house near the sea is highly desirable.|البيت القريب من البحر مرغوب جدًا.
+harmful|B1|a|drop
+costly|B2|a|مكلف، باهظ|a costly mistake|خطأ مكلف|Not checking the contract was a costly mistake.|كان عدم مراجعة العقد خطأً مكلفًا.
+abundant|C1|a|وفير|abundant rainfall|أمطار وفيرة|The south has abundant rainfall and green hills.|في الجنوب أمطار وفيرة وتلال خضراء.
+unpopular|B1|a|غير محبوب|an unpopular decision|قرار غير محبوب|Closing the park was an unpopular decision.|كان إغلاق الحديقة قرارًا غير محبوب.
+inaccurate|B2|a|غير دقيق|inaccurate information|معلومات غير دقيقة|The article was full of inaccurate information.|كان المقال مليئًا بمعلومات غير دقيقة.
+entertaining|B1|a|مسلٍّ|an entertaining book|كتاب مسلٍّ|It's an entertaining book for a long flight.|إنه كتاب مسلٍّ لرحلة طويلة.
+rocky|B1|a|صخري|a rocky beach|شاطئ صخري|Wear shoes, because it's a rocky beach.|البس حذاءً، فالشاطئ صخري.
+socket|B1|n|مقبس كهرباء|plug into the socket|يوصل بالمقبس|Is there a socket near the bed for my charger?|هل يوجد مقبس قرب السرير لشاحني؟
+bookmark|B1|n|إشارة مرجعية|add a bookmark|يضيف إشارة مرجعية|Add a bookmark so you can find the page again.|أضف إشارة مرجعية لتجد الصفحة مرة أخرى.
+homepage|A2|n|الصفحة الرئيسية|on the homepage|في الصفحة الرئيسية|The phone number is on the homepage.|رقم الهاتف في الصفحة الرئيسية.
+inbox|A2|n|صندوق الوارد|check your inbox|يتفقد صندوق الوارد|Check your inbox for a message from the school.|تفقد صندوق الوارد بحثًا عن رسالة من المدرسة.
+emoji|A2|n|رمز تعبيري|send an emoji|يرسل رمزًا تعبيريًا|She sent me a smiling emoji.|أرسلت إليّ رمزًا تعبيريًا مبتسمًا.
+chatbot|B1|n|روبوت محادثة|ask the chatbot|يسأل روبوت المحادثة|I asked the chatbot about the delivery time.|سألت روبوت المحادثة عن موعد التوصيل.
+classmate|A1|n|زميل الصف|my classmate|زميلي في الصف|My classmate helps me with math.|يساعدني زميلي في الصف في الرياضيات.
+whiteboard|A2|n|سبورة بيضاء|write on the whiteboard|يكتب على السبورة|The teacher wrote the new words on the whiteboard.|كتبت المعلمة الكلمات الجديدة على السبورة.
+eraser|A2|n|ممحاة|a pencil and an eraser|قلم رصاص وممحاة|Bring a pencil and an eraser to the exam.|أحضر قلم رصاص وممحاة إلى الامتحان.
+cafeteria|A2|n|مطعم المدرسة أو العمل|the school cafeteria|مطعم المدرسة|We eat lunch in the school cafeteria.|نتناول الغداء في مطعم المدرسة.
+firefighter|A2|n|رجل إطفاء|a brave firefighter|رجل إطفاء شجاع|A firefighter carried the old man outside.|حمل رجل إطفاء الرجل المسن إلى الخارج.
+fisherman|A2|n|صياد سمك|a fisherman's boat|قارب صياد|The fisherman sold us two fresh fish.|باعنا الصياد سمكتين طازجتين.
+gardener|A2|n|بستاني|hire a gardener|يوظف بستانيًا|The gardener waters the roses every evening.|يسقي البستاني الورود كل مساء.
+lifeguard|B1|n|منقذ سباحة|the lifeguard on duty|المنقذ المناوب|A lifeguard pulled the boy out of the sea.|أخرج المنقذ الولد من البحر.
+painter|A2|n|رسام، دهّان|a famous painter|رسام مشهور|Picasso was a famous painter from Spain.|كان بيكاسو رسامًا مشهورًا من إسبانيا.
+singer|A1|n|مغنٍّ|a famous singer|مغنٍّ مشهور|Who is your favorite singer?|من مغنيك المفضل؟
+sailor|B1|n|بحّار|a sailor on a ship|بحّار على سفينة|He worked as a sailor for ten years.|عمل بحّارًا عشر سنوات.
+waitress|A1|n|نادلة|call the waitress|ينادي النادلة|The waitress brought us the menu.|أحضرت لنا النادلة قائمة الطعام.
+librarian|B1|n|أمين مكتبة|ask the librarian|يسأل أمين المكتبة|Ask the librarian for the audio version.|اسأل أمينة المكتبة عن النسخة الصوتية.
+beginner|A2|n|مبتدئ|a course for beginners|دورة للمبتدئين|This is a swimming course for beginners.|هذه دورة سباحة للمبتدئين.
+foreigner|A2|n|أجنبي|a foreigner in the city|أجنبي في المدينة|Many foreigners work in this city.|يعمل كثير من الأجانب في هذه المدينة.
+listener|B1|n|مستمع|a good listener|مستمع جيد|My sister is a good listener.|أختي مستمعة جيدة.
+interpreter|B1|n|مترجم فوري|through an interpreter|عن طريق مترجم|She spoke to the doctor through an interpreter.|تحدثت إلى الطبيب عن طريق مترجم.
+subscriber|B1|n|مشترك|a million subscribers|مليون مشترك|His channel has a million subscribers.|لقناته مليون مشترك.
+volunteer|A2|n|drop
+housewife|B1|n|drop
+boyfriend|A2|n|drop
+doorbell|A2|n|جرس الباب|ring the doorbell|يقرع جرس الباب|Somebody rang the doorbell at midnight.|قرع أحدهم جرس الباب عند منتصف الليل.
+bathtub|A2|n|حوض الاستحمام|fill the bathtub|يملأ حوض الاستحمام|She filled the bathtub with warm water.|ملأت حوض الاستحمام بماء دافئ.
+toothpaste|A1|n|معجون أسنان|a tube of toothpaste|أنبوب معجون أسنان|We need to buy toothpaste.|نحتاج إلى شراء معجون أسنان.
+lotion|B1|n|مرطب للجلد|hand lotion|مرطب لليدين|I use hand lotion in the winter.|أستخدم مرطبًا لليدين في الشتاء.
+diaper|A2|n|حفاض|change a diaper|يغيّر الحفاض|He learned to change a diaper in one day.|تعلم تغيير الحفاض في يوم واحد.
+stroller|A2|n|عربة أطفال|push a stroller|يدفع عربة أطفال|She was pushing a stroller in the park.|كانت تدفع عربة أطفال في الحديقة.
+earring|A2|n|قرط، حلق|gold earrings|قرط ذهبي|He gave his wife gold earrings.|أهدى زوجته قرطًا ذهبيًا.
+blouse|A2|n|بلوزة|a white blouse|بلوزة بيضاء|She wore a white blouse to the interview.|ارتدت بلوزة بيضاء في المقابلة.
+pajamas|A2|n|بيجامة|wear pajamas|يرتدي بيجامة|I stayed in my pajamas all day.|بقيت بالبيجامة طوال اليوم.
+football|A1|n|كرة القدم|play football|يلعب كرة القدم|My brothers play football after school.|يلعب إخوتي كرة القدم بعد المدرسة.
+yoga|B1|n|يوغا|do yoga|يمارس اليوغا|She does yoga to relax.|تمارس اليوغا لتسترخي.
+medal|A2|n|ميدالية|win a medal|يفوز بميدالية|He won a gold medal in swimming.|فاز بميدالية ذهبية في السباحة.
+bookstore|A2|n|متجر كتب|at the bookstore|في متجر الكتب|I bought this dictionary at the bookstore.|اشتريت هذا القاموس من متجر الكتب.
+germ|B1|n|جرثومة|kill germs|يقتل الجراثيم|Soap and water kill most germs.|يقتل الماء والصابون معظم الجراثيم.
+migraine|B2|n|صداع نصفي|have a migraine|يعاني من صداع نصفي|Bright light gives me a migraine.|يسبب لي الضوء الساطع صداعًا نصفيًا.
+nausea|B2|n|غثيان|cause nausea|يسبب الغثيان|This medicine may cause nausea.|قد يسبب هذا الدواء الغثيان.
+ointment|B2|n|مرهم|apply the ointment|يضع المرهم|Apply the ointment to the burn twice a day.|ضع المرهم على الحرق مرتين يوميًا.
+thermometer|B1|n|ميزان حرارة|a talking thermometer|ميزان حرارة ناطق|I use a talking thermometer at home.|أستخدم في البيت ميزان حرارة ناطقًا.
+crutches|B1|n|عكازات|walk on crutches|يمشي على عكازين|He walked on crutches for a month.|مشى على عكازين مدة شهر.
+gravy|B2|n|drop
+vomit|B1|v|يتقيأ|feel like vomiting|يشعر برغبة في التقيؤ|The child vomited twice last night.|تقيأ الطفل مرتين الليلة الماضية.
+diarrhea|B2|n|إسهال|have diarrhea|يعاني من إسهال|Drink plenty of water if you have diarrhea.|اشرب كثيرًا من الماء إذا أصبت بالإسهال.
+antibiotic|B1|n|مضاد حيوي|take antibiotics|يتناول مضادات حيوية|Antibiotics don't work against a cold.|لا تنفع المضادات الحيوية مع الزكام.
+overdose|B2|n|جرعة زائدة|an accidental overdose|جرعة زائدة بالخطأ|Keep medicine away from children to avoid an overdose.|أبعد الأدوية عن الأطفال لتتجنب جرعة زائدة.
+dosage|B2|n|مقدار الجرعة|the correct dosage|الجرعة الصحيحة|Ask the pharmacist about the correct dosage.|اسأل الصيدلي عن الجرعة الصحيحة.
+rectangle|A2|n|مستطيل|draw a rectangle|يرسم مستطيلًا|A door has the shape of a rectangle.|للباب شكل مستطيل.
+golden|B1|a|ذهبي|a golden opportunity|فرصة ذهبية|Studying abroad is a golden opportunity.|الدراسة في الخارج فرصة ذهبية.
+jug|A2|n|إبريق|a jug of water|إبريق ماء|There's a jug of cold water on the table.|على الطاولة إبريق ماء بارد.
+teapot|A2|n|إبريق شاي|fill the teapot|يملأ إبريق الشاي|The teapot is hot, so be careful.|إبريق الشاي ساخن، فانتبه.
+chopsticks|B1|n|عيدان الأكل|eat with chopsticks|يأكل بالعيدان|I'm learning to eat with chopsticks.|أتعلم الأكل بالعيدان.
+cockroach|A2|n|صرصور|find a cockroach|يجد صرصورًا|She found a cockroach in the bathroom.|وجدت صرصورًا في الحمام.
+tram|A2|n|ترام|take the tram|يركب الترام|We took the tram to the old city.|ركبنا الترام إلى المدينة القديمة.
+yacht|B2|n|يخت|a private yacht|يخت خاص|They sailed around the islands on a private yacht.|أبحروا حول الجزر على متن يخت خاص.
+tractor|B1|n|جرّار زراعي|drive a tractor|يقود جرّارًا|His uncle drives a tractor on the farm.|يقود عمه جرّارًا في المزرعة.
+oops|A2|i|عفوًا، يا إلهي (عند الخطأ)|oops, sorry|عفوًا، آسف|Oops, sorry! I called the wrong number.|عفوًا، آسف! اتصلت بالرقم الخطأ.
+wow|A1|i|يا سلام، واو|wow, that's great|واو، هذا رائع|Wow, that's great news!|واو، هذه أخبار رائعة!
+alarm|A2|n|drop
+flashlight|A2|n|مصباح يدوي|turn on the flashlight|يشغّل المصباح اليدوي|Take a flashlight; the path is dark.|خذ مصباحًا يدويًا، فالطريق مظلم.
+fireplace|B1|n|مدفأة حطب|sit by the fireplace|يجلس قرب المدفأة|We sat by the fireplace and told stories.|جلسنا قرب المدفأة نحكي القصص.
+shovel|B1|n|مجرفة|dig with a shovel|يحفر بمجرفة|He dug a hole with a small shovel.|حفر حفرة بمجرفة صغيرة.
+lighthouse|B1|n|منارة|the old lighthouse|المنارة القديمة|You can hear the sea from the old lighthouse.|يمكنك سماع البحر من المنارة القديمة.
+vase|A2|n|مزهرية|a vase of flowers|مزهرية زهور|She put the roses in a tall vase.|وضعت الورود في مزهرية طويلة.
+fingerprint|B1|n|بصمة إصبع|scan your fingerprint|يمسح بصمة إصبعك|I open my phone with my fingerprint.|أفتح هاتفي ببصمة إصبعي.
+surname|A2|n|اسم العائلة|spell your surname|يتهجى اسم عائلته|Could you spell your surname, please?|هل يمكنك تهجئة اسم عائلتك من فضلك؟
+postage|B1|n|أجرة البريد|postage is included|أجرة البريد مشمولة|The price includes postage.|يشمل السعر أجرة البريد.
+hangover|B2|n|drop
+landslide|B2|n|انهيار أرضي|cause a landslide|يسبب انهيارًا أرضيًا|Heavy rain caused a landslide near the road.|سببت الأمطار الغزيرة انهيارًا أرضيًا قرب الطريق.
+tsunami|B2|n|تسونامي، موجة مدّ مدمرة|a tsunami warning|تحذير من تسونامي|People ran to the hills after the tsunami warning.|هرب الناس إلى التلال بعد التحذير من تسونامي.
+crocodile|A2|n|تمساح|a crocodile in the river|تمساح في النهر|Don't swim here; there are crocodiles in the river.|لا تسبح هنا، ففي النهر تماسيح.
+beetle|B1|n|خنفساء|a black beetle|خنفساء سوداء|A black beetle walked across my book.|مشت خنفساء سوداء على كتابي.
+deer|A2|n|غزال، أيل|a wild deer|غزال بري|A deer ran in front of our car.|ركض غزال أمام سيارتنا.
+dinosaur|A2|n|ديناصور|dinosaur bones|عظام ديناصور|My son knows the name of every dinosaur.|يعرف ابني اسم كل ديناصور.
+penguin|A2|n|بطريق|a group of penguins|مجموعة بطاريق|Penguins can swim, but they can't fly.|تستطيع البطاريق السباحة لكنها لا تطير.
+panda|A2|n|باندا|a giant panda|باندا عملاقة|The giant panda eats bamboo all day.|تأكل الباندا العملاقة الخيزران طوال اليوم.
+snail|B1|n|حلزون|as slow as a snail|بطيء كالحلزون|The internet here is as slow as a snail.|الإنترنت هنا بطيء كالحلزون.
+lobster|B1|n|كركند|grilled lobster|كركند مشوي|Grilled lobster is the most expensive dish here.|الكركند المشوي أغلى طبق هنا.

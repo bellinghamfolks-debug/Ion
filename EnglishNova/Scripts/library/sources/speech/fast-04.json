@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "title": "Fast Speech: Disappearing T and D",
+  "titleAr": "الكلام السريع: سقوط صوتي T و D",
+  "introAr": "عندما يتحدث المتحدثون بالإنجليزية بسرعة وعفوية، تسقط بعض الأصوات لتسهيل النطق وسلاسته. وتحدث هذه الظاهرة بوضوح مع صوتي /t/ و /d/ في نهاية الكلمة إذا سبقهما صوت ساكن وجاءت بعدهما كلمة تبدأ بصوت ساكن آخر. معرفة هذه القاعدة تدرب أذنك على التقاط الكلمات المألوفة حتى لو غابت نهاياتها.",
+  "items": [
+   {
+    "full": "We ate dinner together last night.",
+    "fast": "We ate dinner together las' night.",
+    "ar": "تناولنا العشاء معاً ليلة البارحة.",
+    "tipAr": "سقط صوت /t/ من نهاية last لأن الكلمة التالية بدأت بصوت ساكن وهو /n/."
+   },
+   {
+    "full": "Wait here for the next bus.",
+    "fast": "Wait here for the nex' bus.",
+    "ar": "انتظر هنا الحافلة القادمة.",
+    "tipAr": "حُذف صوت /t/ من next لوقوعه بين صوت /s/ وصوت /b/ في بداية bus."
+   },
+   {
+    "full": "There is just one slice of bread left.",
+    "fast": "There's jus' one slice of bread left.",
+    "ar": "لم يتبقَّ سوى شريحة خبز واحدة.",
+    "tipAr": "سقط صوت /t/ من just لأن كلمة one تبدأ بصوت ساكن وهو /w/."
+   },
+   {
+    "full": "That must be the mail carrier at the gate.",
+    "fast": "That mus' be the mail carrier at the gate.",
+    "ar": "لا بد أنه ساعي البريد عند البوابة.",
+    "tipAr": "اختفى صوت /t/ من must فالتقت السين بالباء مباشرة ليُسمع التركيب 'mus-be'."
+   },
+   {
+    "full": "My best friend moved to another city.",
+    "fast": "My bes' friend moved to another city.",
+    "ar": "انتقل أعز أصدقائي إلى مدينة أخرى.",
+    "tipAr": "سقط صوت /t/ من best قبل صوت /f/ في بداية friend فتُسمع 'bes' friend'."
+   },
+   {
+    "full": "Take the stairs to the second floor.",
+    "fast": "Take the stairs to the secon' floor.",
+    "ar": "اصعد الدرج إلى الطابق الثاني.",
+    "tipAr": "يسقط صوت /d/ من نهاية second قبل صوت /f/ الساكن في floor لتصبح 'secon' floor'."
+   },
+   {
+    "full": "Tell him to stand still for a minute.",
+    "fast": "Tell him to stan' still for a minute.",
+    "ar": "اطلب منه أن يقف دون حراك لدقيقة.",
+    "tipAr": "سقط صوت /d/ من stand لتتصل النون مباشرة بصوت /s/ في still."
+   },
+   {
+    "full": "I don't think we have enough flour.",
+    "fast": "I don' think we have enough flour.",
+    "ar": "لا أظن أن لدينا ما يكفي من الطحين.",
+    "tipAr": "يختفي صوت /t/ من don't وتنتقل الكلمة مباشرة من صوت النون إلى صوت /θ/ (الثاء) في think."
+   },
+   {
+    "full": "Ahmad walked past me without saying a word.",
+    "fast": "Ahmad walked pas' me without saying a word.",
+    "ar": "مر أحمد بجانبي دون أن ينطق بكلمة.",
+    "tipAr": "سقط صوت /t/ من past لوقوعه بين صوت /s/ وصوت /m/ الساكن في me."
+   },
+   {
+    "full": "Please send me that recipe when you get home.",
+    "fast": "Please sen' me that recipe when you get home.",
+    "ar": "أرسل لي تلك الوصفة عندما تصل إلى البيت لو سمحت.",
+    "tipAr": "سقط صوت /d/ من نهاية send قبل ضمير me فتتصل النون بالميم مباشرة 'sen-me'."
+   },
+   {
+    "full": "Today is her first day at the new clinic.",
+    "fast": "Today is her firs' day at the new clinic.",
+    "ar": "اليوم هو أول يوم لها في العيادة الجديدة.",
+    "tipAr": "سقط صوت /t/ من first قبل صوت /d/ في day لتسهيل الانتقال بين الكلمتين."
+   },
+   {
+    "full": "Grandpa held my hand while we crossed the street.",
+    "fast": "Grandpa held my han' while we crossed the street.",
+    "ar": "أمسك جدي بيدي ونحن نعبر الشارع.",
+    "tipAr": "حُذف صوت /d/ من hand قبل الصوت الساكن /w/ في أول while."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Used 'حرف' (letter) instead of 'صوت' (sound) when describing phonological elision in connected speech.",
+    "Item 11 paired 'first' with 'time', which is stop degemination/shared closure rather than distinct consonant elision."
+   ]
+  }
+ ]
+}

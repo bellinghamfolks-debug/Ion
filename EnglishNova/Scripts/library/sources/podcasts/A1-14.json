@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Thursday at Four",
+  "titleAr": "الخميس الساعة الرابعة",
+  "lines": [
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "City Clinic, good morning.",
+    "ar": "عيادة المدينة، صباح الخير."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "Morning. I need an appointment with Dr. Hill.",
+    "ar": "صباح النور. أحتاج إلى موعد مع الدكتور هيل."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "Can you come on Monday at nine?",
+    "ar": "هل يمكنك المجيء يوم الاثنين الساعة التاسعة؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "I can't. I work in the morning.",
+    "ar": "لا أستطيع. أعمل في الصباح."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "What about Tuesday at two?",
+    "ar": "ما رأيك بالثلاثاء الساعة الثانية؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "My son finishes school at two.",
+    "ar": "ابني ينتهي من المدرسة في الثانية."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "OK. Wednesday at five?",
+    "ar": "حسنًا. الأربعاء الساعة الخامسة؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "Wednesday is my mother's birthday.",
+    "ar": "الأربعاء عيد ميلاد أمي."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "You're a busy man. When are you free?",
+    "ar": "أنت رجل مشغول. متى تكون متفرغًا؟"
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "Thursday, after three.",
+    "ar": "الخميس بعد الثالثة."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "I have four o'clock.",
+    "ar": "لدي موعد الساعة الرابعة."
+   },
+   {
+    "speaker": "Omar",
+    "voice": "us-male",
+    "text": "Four is perfect. Thank you for waiting.",
+    "ar": "الرابعة ممتازة. شكرًا على صبرك."
+   },
+   {
+    "speaker": "Reception",
+    "voice": "us-female",
+    "text": "See you on Thursday. And happy birthday to your mother!",
+    "ar": "نراك يوم الخميس. وعيد ميلاد سعيد لوالدتك!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When is the appointment?",
+    "choices": [
+     "Thursday at four",
+     "Wednesday at five",
+     "Tuesday at two"
+    ],
+    "answer": "Thursday at four",
+    "why": "اتفقا على الخميس الساعة الرابعة."
+   },
+   {
+    "q": "Why can't Omar come on Monday?",
+    "choices": [
+     "He works then.",
+     "His son is ill.",
+     "The clinic is closed."
+    ],
+    "answer": "He works then.",
+    "why": "قال I work in the morning."
+   },
+   {
+    "q": "What is on Wednesday?",
+    "choices": [
+     "a birthday",
+     "a school party",
+     "a football game"
+    ],
+    "answer": "a birthday",
+    "why": "عيد ميلاد والدته."
+   }
+  ],
+  "words": [
+   {
+    "en": "appointment",
+    "ar": "موعد"
+   },
+   {
+    "en": "finishes school",
+    "ar": "ينتهي من المدرسة"
+   },
+   {
+    "en": "birthday",
+    "ar": "عيد ميلاد"
+   },
+   {
+    "en": "free",
+    "ar": "متفرغ"
+   },
+   {
+    "en": "waiting",
+    "ar": "انتظار"
+   }
+  ]
+ },
+ "log": []
+}

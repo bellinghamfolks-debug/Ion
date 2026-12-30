@@ -100,7 +100,7 @@ struct WordbookView: View {
                 } label: {
                     VStack(alignment: .leading, spacing: 7) {
                         HStack {
-                            Text(card.word.english)
+                            SpokenEnglish(card.word.english)
                                 .font(.headline)
                                 .environment(\.layoutDirection, .leftToRight)
                             if card.isFavorite {
@@ -111,7 +111,7 @@ struct WordbookView: View {
                                 .font(.caption.monospacedDigit())
                         }
                         Text(card.word.arabic)
-                        Text(card.word.example)
+                        SpokenEnglish(card.word.example)
                             .font(.caption)
                             .foregroundStyle(.secondary)
                             .environment(\.layoutDirection, .leftToRight)
@@ -177,7 +177,7 @@ private struct WordDetailView: View {
             Section(L("الكلمة")) {
                 HStack {
                     VStack(alignment: .leading) {
-                        Text(card.word.english)
+                        SpokenEnglish(card.word.english)
                             .font(.largeTitle.bold())
                             .environment(\.layoutDirection, .leftToRight)
                         Text(card.word.arabic).font(.title2)

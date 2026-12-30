@@ -1,0 +1,194 @@
+{
+ "doc": {
+  "title": "No Battery Inside",
+  "titleAr": "بلا بطارية في الداخل",
+  "lines": [
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "You fixed this wall clock, Callum?",
+    "ar": "هل أصلحتَ ساعة الحائط هذه يا كالوم؟"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "Yes. Listen, it's ticking again.",
+    "ar": "نعم. اسمعي، لقد عادت تدق من جديد."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Great! But where's the battery hidden?",
+    "ar": "رائع! لكن أين البطارية مخبأة؟"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "There's no battery inside.",
+    "ar": "لا توجد بطارية في داخلها."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Stop joking. Every clock needs electricity!",
+    "ar": "كفاك مزاحاً! كل ساعة تحتاج إلى الكهرباء."
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "Not this one. Hold this metal piece.",
+    "ar": "ليست هذه الساعة. أمسكي هذه القطعة المعدنية."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Oof! It's really heavy.",
+    "ar": "أوه! إنها ثقيلة حقاً."
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "That weight hangs on a strong cord.",
+    "ar": "هذا ثِقَل معلّق بحبل متين."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Why? Does it just hang there?",
+    "ar": "لماذا؟ هل يبقى معلّقاً هكذا فحسب؟"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "It drops slowly to turn the gears.",
+    "ar": "يهبط ببطء ليدير التروس."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Wait, it will hit the bottom!",
+    "ar": "مهلاً، سيصل إلى القاع في النهاية!"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "And then the clock stops.",
+    "ar": "وعندها تتوقف الساعة."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Show me the key. What's it for?",
+    "ar": "أرني المفتاح. ما فائدته؟"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "Wind it, Layan. Turn it right.",
+    "ar": "عبّئيها يا ليان. أَديري المفتاح يميناً."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "Ah! The cord pulls the weight up!",
+    "ar": "فهمت! الحبل يرفع الثقل إلى الأعلى!"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "Exactly. You give it fresh power.",
+    "ar": "تماماً. أنتِ تمنحينها طاقة جديدة."
+   },
+   {
+    "speaker": "Layan",
+    "voice": "young-female",
+    "text": "I was wrong. No batteries at all!",
+    "ar": "كنتُ مخطئة. لا بطاريات على الإطلاق!"
+   },
+   {
+    "speaker": "Callum",
+    "voice": "uk-male",
+    "text": "Just simple physics.",
+    "ar": "مجرد فيزياء بسيطة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What turns the gears inside this wall clock?",
+    "choices": [
+     "A heavy falling weight",
+     "A small hidden motor",
+     "A tight electric wire"
+    ],
+    "answer": "A heavy falling weight",
+    "why": "يهبط الثقل المعدني ببطء إلى الأسفل فتؤدي حركته إلى إدارة التروس."
+   },
+   {
+    "q": "What happens when the weight reaches the bottom?",
+    "choices": [
+     "A loud bell rings",
+     "The clock stops running",
+     "The cord snaps quickly"
+    ],
+    "answer": "The clock stops running",
+    "why": "عندما يصل الثقل إلى القاع يتوقف عن الهبوط، فتتوقف تروس الساعة عن الدوران."
+   },
+   {
+    "q": "What does turning the key do to the clock?",
+    "choices": [
+     "It changes the clock speed",
+     "It pulls the weight back up",
+     "It unlocks the wooden case"
+    ],
+    "answer": "It pulls the weight back up",
+    "why": "تدوير المفتاح يرفع الثقل المعدني إلى الأعلى، فيعود إلى الهبوط وتعمل الساعة من جديد."
+   }
+  ],
+  "words": [
+   {
+    "en": "heavy",
+    "ar": "ثقيل"
+   },
+   {
+    "en": "metal",
+    "ar": "معدن"
+   },
+   {
+    "en": "weight",
+    "ar": "ثِقَل"
+   },
+   {
+    "en": "gear",
+    "ar": "تِرْس"
+   },
+   {
+    "en": "cord",
+    "ar": "حبل رفيع"
+   },
+   {
+    "en": "wind",
+    "ar": "يُعبّئ (ساعة)"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "editor": "fast",
+   "problems": [
+    "Dialogue used an unnatural prompter-and-lecturer structure where one character only fed questions.",
+    "Spoken dialogue lacked natural contractions ('There is', 'it is').",
+    "Three lines out of 16 started with 'The', violating the rule of at most one in eight.",
+    "Callum's job as a clock repairer was not established early in the scene."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Arabic agreement error in line 6: 'الساعة' is feminine, so 'ليس هذه' must be 'ليست هذه'.",
+    "Minor Arabic phrasing adjustments to sound more natural and avoid literalisms."
+   ]
+  }
+ ]
+}

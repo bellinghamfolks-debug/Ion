@@ -328,7 +328,7 @@ struct PlacementTestView: View {
                 Label(L(question.skill.titleAr), systemImage: question.skill.systemImage)
                     .font(.subheadline.weight(.semibold)).foregroundStyle(.secondary)
                 if let promptAr = question.promptAr { Text(promptAr).font(.headline) }
-                Text(question.prompt)
+                SpokenEnglish(question.prompt)
                     .font(.title2.bold())
                     .environment(\.layoutDirection, .leftToRight)
                     .accessibilityAddTraits(.isHeader)
@@ -406,14 +406,14 @@ struct PlacementTestView: View {
                 switch model.speakingStage {
                 case .readAloud:
                     Text(LE("1 من 2: اقرأ الجملة التالية بصوت واضح.", "1 of 2: read this sentence aloud clearly."))
-                    Text(model.speakingTask.readAloud)
+                    SpokenEnglish(model.speakingTask.readAloud)
                         .font(.title2.bold())
                         .environment(\.layoutDirection, .leftToRight)
                     recordButton { transcript, seconds in model.finishReadAloud(transcript: transcript, seconds: seconds) }
                 case .answer:
                     Text(LE("2 من 2: أجب عن السؤال بجملتين أو ثلاث.", "2 of 2: answer the question in two or three sentences."))
                     Text(model.speakingTask.questionAr).font(.headline)
-                    Text(model.speakingTask.questionEn)
+                    SpokenEnglish(model.speakingTask.questionEn)
                         .font(.title2.bold())
                         .environment(\.layoutDirection, .leftToRight)
                     recordButton { transcript, _ in Task { await model.finishSpokenAnswer(transcript: transcript) } }
@@ -452,7 +452,7 @@ struct PlacementTestView: View {
             .accessibilityHint(LE("النقر المزدوج بإصبعين يبدأ التسجيل أو يوقفه", "A two-finger double-tap starts or stops recording"))
             .accessibilityAction(.magicTap) { toggleRecording(onFinish: onFinish) }
             if !speech.transcript.isEmpty {
-                Text(speech.transcript)
+                SpokenEnglish(speech.transcript)
                     .font(.callout)
                     .foregroundStyle(.secondary)
                     .environment(\.layoutDirection, .leftToRight)
@@ -487,7 +487,7 @@ struct PlacementTestView: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text(LE("قسم الكتابة", "Writing")).font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
                 Text(model.writingTask.taskAr).font(.headline)
-                Text(model.writingTask.taskEn)
+                SpokenEnglish(model.writingTask.taskEn)
                     .environment(\.layoutDirection, .leftToRight)
                 LabeledContent(LE("الوقت المتبقي", "Time left"),
                                value: String(format: "%d:%02d", max(0, model.writingSecondsLeft) / 60, max(0, model.writingSecondsLeft) % 60))

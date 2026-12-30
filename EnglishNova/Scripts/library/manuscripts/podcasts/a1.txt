@@ -1,0 +1,506 @@
+@A1-10|Bread on Tuesday|الخبز يوم الثلاثاء
+=Pia:usf, Hugo:usm
+Pia: Hi! I'm your new neighbor, from number four. | مرحبًا! أنا جارتك الجديدة من رقم أربعة.
+Hugo: Welcome! I'm Hugo. How is the apartment? | أهلًا بك! أنا هوغو. كيف الشقة؟
+Pia: It's nice, but the kitchen is empty. | إنها جميلة، لكن المطبخ خالٍ.
+Hugo: You need bread, then. | تحتاجين إلى الخبز إذن.
+Pia: Yes! Where can I buy it? | نعم! أين أشتريه؟
+Hugo: At the corner shop. But not on Mondays. | من متجر الزاوية. لكن ليس أيام الاثنين.
+Pia: Why not on Mondays? | لماذا ليس أيام الاثنين؟
+Hugo: Monday's bread is Sunday's bread. | خبز الاثنين هو خبز الأحد.
+Pia: Ha! Good to know. And the garbage? | ها! معلومة مفيدة. والقمامة؟
+Hugo: They take it on Wednesday, very early. | يأخذونها يوم الأربعاء في وقت مبكر جدًا.
+Pia: How early? | كم الوقت بالضبط؟
+Hugo: Before six. Put it out on Tuesday night. | قبل السادسة. أخرجيها ليلة الأربعاء، أي مساء الثلاثاء.
+Pia: Bread on Tuesday, garbage on Tuesday night. | الخبز يوم الثلاثاء، والقمامة مساء الثلاثاء.
+Hugo: Just don't mix them up! | فقط لا تخلطي بينهما!
+?When is the bread old?|on Monday|on Tuesday|on Wednesday|خبز الاثنين هو خبز الأحد.
+?When does Pia put the garbage out?|Tuesday night|Monday morning|Sunday night|يأخذونها فجر الأربعاء، فتخرجها مساء الثلاثاء.
+?Where does Pia live?|at number four|above the shop|at number six|قالت from number four.
++neighbor|جار
++empty|خالٍ
++corner shop|متجر الزاوية
++garbage|قمامة
++early|مبكرًا
+@A1-11|Two Soups, No, Three|شوربتان، لا، ثلاث
+=Clerk:ukf, Neil:usm
+Clerk: Green Kitchen, hello. | المطبخ الأخضر، مرحبًا.
+Neil: Hello. I'd like lunch for four, please. | مرحبًا. أود غداء لأربعة أشخاص من فضلك.
+Clerk: What would you like? | ماذا تريد؟
+Neil: Two tomato soups and two chicken sandwiches. | شوربتا طماطم وشطيرتا دجاج.
+Clerk: Two soups, two sandwiches. | شوربتان وشطيرتان.
+Neil: Wait. Maria wants soup now. Three soups. | لحظة. ماريا تريد شوربة الآن. ثلاث شوربات.
+Clerk: Three soups and one sandwich? | ثلاث شوربات وشطيرة واحدة؟
+Neil: Yes. Oh no, she wants the sandwich again. | نعم. آه لا، تريد الشطيرة مرة أخرى.
+Clerk: So it's two and two? | إذن اثنتان واثنتان؟
+Neil: It's two and two. I'm very sorry. | اثنتان واثنتان. أنا آسف جدًا.
+Clerk: Don't worry. That's eighteen dollars. | لا تقلق. المجموع ثمانية عشر دولارًا.
+Neil: When is it ready? | متى يجهز؟
+Clerk: In fifteen minutes. Quick, hang up before Maria speaks! | بعد خمس عشرة دقيقة. أسرع، أغلق قبل أن تتكلم ماريا!
+?How many soups does Neil order in the end?|two|three|four|عاد الطلب إلى شوربتين وشطيرتين.
+?How much is the lunch?|18 dollars|15 dollars|80 dollars|قالت eighteen dollars.
+?Why does the clerk say "hang up"?|Maria may change again.|The shop is closed.|The line is bad.|تمزح لأن ماريا غيرت رأيها مرتين.
++lunch|غداء
++chicken|دجاج
++ready|جاهز
++don't worry|لا تقلق
++hang up|أغلق الخط
+@A1-12|The Other Park Hotel|فندق بارك الآخر
+=Driver:usm, Sofia:usf
+Driver: Here we are. The Park Hotel. | وصلنا. فندق بارك.
+Sofia: This isn't my hotel. My hotel is white. | هذا ليس فندقي. فندقي أبيض.
+Driver: You said the Park Hotel, on Lake Street. | قلتِ فندق بارك في شارع ليك.
+Sofia: No, the Park View Hotel. On Lark Street. | لا، فندق بارك فيو. في شارع لارك.
+Driver: Lark, with an R? | لارك، بحرف الراء؟
+Sofia: Yes. L, A, R, K. Like the bird. | نعم. لام، ألف، راء، كاف. كاسم الطائر.
+Driver: Oh! That's on the other side of the river. | آه! إنه في الجانب الآخر من النهر.
+Sofia: Is it far? | هل هو بعيد؟
+Driver: Ten minutes. I turn left at the bridge. | عشر دقائق. أنعطف يسارًا عند الجسر.
+Sofia: Do I pay for both trips? | هل أدفع أجرة الرحلتين؟
+Driver: No. My ears, my mistake. | لا. أذناي، وخطئي.
+Sofia: You're very kind. And next time, I'll write it down. | أنت لطيف جدًا. وفي المرة القادمة سأكتبه.
+?What is the name of Sofia's hotel?|Park View|Park|Lake View|فندقها Park View والسائق ذهب إلى Park.
+?Which street is it on?|Lark Street|Lake Street|Bridge Street|لارك بحرف الراء.
+?Who pays for the mistake?|the driver|Sofia|the hotel|قال My mistake ولم يأخذ أجرة الرحلة الأولى.
++on the other side|في الجانب الآخر
++far|بعيد
++turn left|أنعطف يسارًا
++pay|يدفع
++mistake|خطأ
+@A1-13|Six Books and One Shoe|ستة كتب وفردة حذاء
+=Dad:ukm, Nina:yf
+Dad: Twenty-six kilos! We can only take twenty. | ستة وعشرون كيلو! يُسمح لنا بعشرين فقط.
+Nina: My clothes are very small, Dad. | ملابسي صغيرة جدًا يا أبي.
+Dad: Then what's so heavy? | ما الشيء الثقيل إذن؟
+Nina: My books. I have six. | كتبي. لدي ستة.
+Dad: We're going for four days! | سنذهب أربعة أيام فقط!
+Nina: Four days, and two books for the plane. | أربعة أيام، وكتابان للطائرة.
+Dad: Choose two. And what's this? A stone? | اختاري اثنين. وما هذا؟ حجر؟
+Nina: It's my lucky stone. I need it. | إنه حجر الحظ. أحتاج إليه.
+Dad: You don't need a stone, Nina. You need socks. | لا تحتاجين إلى حجر يا نينا. تحتاجين إلى جوارب.
+Nina: OK. I don't need this coat, then. | حسنًا. لا أحتاج إلى هذا المعطف إذن.
+Dad: That's my coat! And there's one shoe here! | هذا معطفي! وهنا فردة حذاء واحدة!
+Nina: The other shoe is in your bag. | الفردة الأخرى في حقيبتك.
+Dad: Now I know why mine is heavy too. | الآن أعرف لماذا حقيبتي ثقيلة أيضًا.
+?How many kilos can they take?|twenty|twenty-six|four|قال Dad إن المسموح عشرون فقط.
+?Why is the bag heavy?|It is full of books.|It is full of clothes.|It has two coats.|فيها ستة كتب وحجر.
+?Where is Nina's other shoe?|in Dad's bag|under the bed|on the plane|قالت The other shoe is in your bag.
++heavy|ثقيل
++clothes|ملابس
++choose|اختر
++socks|جوارب
++coat|معطف
+@A1-14|Thursday at Four|الخميس الساعة الرابعة
+=Reception:usf, Omar:usm
+Reception: City Clinic, good morning. | عيادة المدينة، صباح الخير.
+Omar: Morning. I need an appointment with Dr. Hill. | صباح النور. أحتاج إلى موعد مع الدكتور هيل.
+Reception: Can you come on Monday at nine? | هل يمكنك المجيء يوم الاثنين الساعة التاسعة؟
+Omar: I can't. I work in the morning. | لا أستطيع. أعمل في الصباح.
+Reception: What about Tuesday at two? | ما رأيك بالثلاثاء الساعة الثانية؟
+Omar: My son finishes school at two. | ابني ينتهي من المدرسة في الثانية.
+Reception: OK. Wednesday at five? | حسنًا. الأربعاء الساعة الخامسة؟
+Omar: Wednesday is my mother's birthday. | الأربعاء عيد ميلاد أمي.
+Reception: You're a busy man. When are you free? | أنت رجل مشغول. متى تكون متفرغًا؟
+Omar: Thursday, after three. | الخميس بعد الثالثة.
+Reception: I have four o'clock. | لدي موعد الساعة الرابعة.
+Omar: Four is perfect. Thank you for waiting. | الرابعة ممتازة. شكرًا على صبرك.
+Reception: See you on Thursday. And happy birthday to your mother! | نراك يوم الخميس. وعيد ميلاد سعيد لوالدتك!
+?When is the appointment?|Thursday at four|Wednesday at five|Tuesday at two|اتفقا على الخميس الساعة الرابعة.
+?Why can't Omar come on Monday?|He works then.|His son is ill.|The clinic is closed.|قال I work in the morning.
+?What is on Wednesday?|a birthday|a school party|a football game|عيد ميلاد والدته.
++appointment|موعد
++finishes school|ينتهي من المدرسة
++birthday|عيد ميلاد
++free|متفرغ
++waiting|انتظار
+@A1-15|The Big Chair|الكرسي الكبير
+=Theo:ym
+Theo: My first day at work was in March. | كان أول يوم لي في العمل في مارس.
+Theo: I was early, and the office was empty. | كنت مبكرًا وكان المكتب خاليًا.
+Theo: There was one desk near the window, with a big chair. | كان هناك مكتب واحد قرب النافذة له كرسي كبير.
+Theo: "This is my desk," I thought. "What a nice company!" | فكرت: «هذا مكتبي. ما ألطف هذه الشركة!».
+Theo: I sat down, and I opened my lunch. | جلست وفتحت غدائي.
+Theo: At nine, a tall woman came in. | في التاسعة دخلت امرأة طويلة.
+Theo: She looked at my egg sandwich. She looked at me. | نظرت إلى شطيرة البيض. ثم نظرت إليّ.
+Theo: "Are you comfortable?" she asked. | سألتني: «هل أنت مرتاح؟».
+Theo: "Very," I said. "And who are you?" | قلت: «جدًا. ومن أنتِ؟».
+Theo: "I'm the manager," she said. "And that's my chair." | قالت: «أنا المديرة. وهذا كرسيي».
+Theo: My face was as red as a tomato. | صار وجهي أحمر كالطماطم.
+Theo: She laughed. She showed me a small desk by the door. | ضحكت وأرتني مكتبًا صغيرًا عند الباب.
+Theo: I work there now. But on Fridays, she lets me use the big chair. | أعمل هناك الآن. لكنها تسمح لي أيام الجمعة باستعمال الكرسي الكبير.
+?Where did Theo sit first?|at the manager's desk|at the table by the door|in the kitchen|جلس على كرسي المديرة قرب النافذة.
+?What was Theo eating?|an egg sandwich|a big plate of rice|an apple|نظرت المديرة إلى شطيرة البيض.
+?How did the manager feel?|She thought it was funny.|She was very angry with Theo.|She was afraid.|ضحكت وأرته مكتبه.
++desk|مكتب
++near the window|قرب النافذة
++comfortable|مرتاح
++manager|مدير
++laughed|ضحك
+@A1-16|No Receipt|بلا إيصال
+=Assistant:ukf, Leo:usm
+Assistant: Can I help you, sir? | هل أساعدك يا سيدي؟
+Leo: Yes. This shirt is too small. | نعم. هذا القميص صغير جدًا.
+Assistant: Is it for you? | هل هو لك؟
+Leo: It's a gift from my aunt. She thinks I'm ten. | هدية من خالتي. تظن أنني في العاشرة.
+Assistant: Do you have the receipt? | هل معك الإيصال؟
+Leo: No, I don't. Is that a problem? | لا، ليس معي. هل هذه مشكلة؟
+Assistant: I can't give you money. But you can change it. | لا أستطيع أن أعيد لك المال. لكن يمكنك تبديله.
+Leo: Great. Do you have it in a large? | رائع. هل لديكم مقاس كبير؟
+Assistant: Only in pink. | باللون الوردي فقط.
+Leo: Hmm. How does it look? | همم. كيف يبدو؟
+Assistant: It's too big, to be honest. | إنه كبير جدًا بصراحة.
+Leo: And the medium? | والمقاس المتوسط؟
+Assistant: Now that is a good shirt. | هذا هو القميص الجيد.
+Leo: Pink it is! My aunt will love it. | الوردي إذن! ستحبه خالتي.
+?What is wrong with the first shirt?|It is too small.|It has a small hole.|It is old.|قال This shirt is too small.
+?Why can't Leo get his money back?|He has no receipt.|He wore the shirt.|The shop is closing.|ليس معه الإيصال فيمكنه التبديل فقط.
+?Which size does he take?|medium|large|small|الكبير واسع والمتوسط مناسب.
++too small|صغير جدًا
++gift|هدية
++receipt|إيصال
++change it|بدّله
++medium|متوسط
+@A1-17|She's Coming!|إنها قادمة!
+=Max:ym, Eric:usm, Mom:usf
+Max: Quiet! Mom is in the hall. | اهدأ! أمي في الممر.
+Eric: OK. I'm going to cook the fish. | حسنًا. أنا سأطبخ السمك.
+Max: And I'm going to make a cake. | وأنا سأصنع كعكة.
+Eric: You? You can't make tea! | أنت؟ أنت لا تعرف كيف تُعد الشاي!
+Max: Shh! She's coming! | اصمت! إنها قادمة!
+Mom: Hello, boys. What are you doing? | مرحبًا يا ولديّ. ماذا تفعلان؟
+Eric: Nothing. We're washing the plates. | لا شيء. نغسل الأطباق.
+Mom: The plates are clean. And why is there a fish in the sink? | الأطباق نظيفة. ولماذا توجد سمكة في المغسلة؟
+Max: It's... thirsty. | إنها... عطشى.
+Mom: I see. Well, I'm going to read my book. | فهمت. حسنًا، سأقرأ كتابي.
+Eric: Good! Read all of it. Slowly. | جيد! اقرئيه كله. ببطء.
+Mom: Boys? The candles are in the top drawer. | يا ولدان؟ الشموع في الدرج الأعلى.
+Max: She knows everything! | إنها تعرف كل شيء!
+?What is Eric going to cook?|fish|cake|rice|قال I'm going to cook the fish.
+?What does Max say about the fish?|It is thirsty.|It is for the cat.|It is old.|ارتبك فقال إنها عطشى.
+?How do we know Mom understands the surprise?|She talks about candles.|She eats the cake.|She calls their father.|أخبرتهما بمكان الشموع دون أن يسألا.
++cook|يطبخ
++plates|أطباق
++sink|مغسلة
++candles|شموع
++drawer|درج
+@A1-18|Mr. Stone|السيد ستون
+=Ivan:ym
+Ivan: When I was nine, I was afraid of Mr. Stone. | حين كنت في التاسعة كنت أخاف من السيد ستون.
+Ivan: He had a small shop next to our school. | كان له متجر صغير بجانب مدرستنا.
+Ivan: He was big and quiet, and he never smiled. | كان ضخمًا وهادئًا ولا يبتسم أبدًا.
+Ivan: One evening, I missed the last bus home. | ذات مساء فاتتني آخر حافلة إلى البيت.
+Ivan: It was dark, and I started to cry. | كان الظلام قد حل فبدأت أبكي.
+Ivan: Then a door opened. It was Mr. Stone. | ثم انفتح باب. كان السيد ستون.
+Ivan: "Come in," he said. "It's cold out there." | قال: «ادخل. الجو بارد في الخارج».
+Ivan: He gave me hot milk and called my father. | أعطاني حليبًا ساخنًا واتصل بأبي.
+Ivan: We waited for an hour. He taught me a card game. | انتظرنا ساعة وعلمني لعبة ورق.
+Ivan: I won, and he said, "Good boy." | فزت فقال: «أحسنت يا ولد».
+Ivan: He still didn't smile. But his eyes did. | لم يبتسم مع ذلك. لكن عينيه ابتسمتا.
+Ivan: After that day, I said hello to him every morning. | بعد ذلك اليوم صرت أحييه كل صباح.
+?Why did Ivan cry?|He missed the bus.|He lost a game.|Mr. Stone shouted.|فاتته آخر حافلة وحل الظلام.
+?What did Mr. Stone give him?|hot milk|some candy|a coat|أعطاه حليبًا ساخنًا.
+?What did Ivan learn about Mr. Stone?|He was kind.|He was rich.|He was ill.|كان يخاف منه ثم اكتشف لطفه.
++afraid of|خائف من
++smiled|ابتسم
++last bus|آخر حافلة
++cry|يبكي
++card game|لعبة ورق
+@A1-19|Your Arm, Please|ذراعك من فضلك
+=Kelly:yf, Mr. Grant:usm
+Kelly: Good morning, sir. I'm Kelly. I work here. | صباح الخير يا سيدي. أنا كيلي. أعمل هنا.
+Mr. Grant: Hello, Kelly. I'm taking the train to Oxford. | مرحبًا يا كيلي. سأركب القطار إلى أكسفورد.
+Kelly: Can I help you? It's my first week. | هل أساعدك؟ هذا أسبوعي الأول.
+Mr. Grant: Yes, please. Can I take your arm? | نعم من فضلك. هل لي أن أمسك بذراعك؟
+Kelly: Oh! I don't pull you? | آه! ألا أسحبك أنا؟
+Mr. Grant: No, please don't pull. I hold your arm, and I walk behind you. | لا، من فضلك لا تسحبيني. أمسك بذراعك وأمشي خلفك.
+Kelly: Like this? | هكذا؟
+Mr. Grant: That's right. And tell me about steps. | هكذا تمامًا. وأخبريني عن الدرج.
+Kelly: There are three steps, going down. | هناك ثلاث درجات إلى الأسفل.
+Mr. Grant: Very good. "Going down" is important! | جيد جدًا. عبارة «إلى الأسفل» مهمة!
+Kelly: The train is here. The door is on your right. | القطار هنا. الباب على يمينك.
+Mr. Grant: Thank you, Kelly. You ask before you help. That's the best thing. | شكرًا يا كيلي. أنتِ تسألين قبل أن تساعدي. هذا أفضل شيء.
+?How does Mr. Grant like to walk?|He holds Kelly's arm.|Kelly pulls his hand.|He walks in front.|يمسك بذراعها ويمشي خلفها.
+?What information about the steps is important?|up or down|their color|their age|قال إن عبارة going down مهمة.
+?What does Mr. Grant like about Kelly?|She asks first.|She is fast.|She is quiet.|قال You ask before you help.
++hold|يمسك
++pull|يسحب
++steps|درجات
++on your right|على يمينك
++behind you|خلفك
+@A1-20|A Cat, a Dog or a Snake|قطة أم كلب أم أفعى
+=Dad:usm, Zoe:yf, Ben:ym
+Dad: One pet. Only one. What do you want? | حيوان واحد. واحد فقط. ماذا تريدان؟
+Zoe: A dog! Dogs like to play. | كلبًا! الكلاب تحب اللعب.
+Ben: I prefer a snake. | أنا أفضّل أفعى.
+Dad: A snake? In my house? | أفعى؟ في بيتي؟
+Ben: Yes, because it's quiet. | نعم، لأنها هادئة.
+Zoe: I don't like snakes. They have no legs! | لا أحب الأفاعي. ليست لها أرجل!
+Dad: What about a cat? Cats are quiet, and they have legs. | ما رأيكما بقطة؟ القطط هادئة ولها أرجل.
+Zoe: Do cats play? | هل تلعب القطط؟
+Dad: They do, at three in the morning. | نعم، في الثالثة فجرًا.
+Ben: And who feeds the cat? | ومن يطعم القطة؟
+Dad: You two. Every day. | أنتما. كل يوم.
+Zoe: Every day? Then I prefer a fish. | كل يوم؟ إذن أفضّل سمكة.
+Dad: A fish! Quiet, no legs, and it plays. Perfect! | سمكة! هادئة وبلا أرجل وتلعب. ممتاز!
+?Why does Ben want a snake?|It is quiet.|It is small and cheap.|It is green.|قال because it's quiet.
+?What is the problem with a cat?|It plays at night.|It sleeps on the sofa.|It eats fish.|قال الأب إنها تلعب في الثالثة فجرًا.
+?Which pet do they choose?|a fish|a dog|a cat|وافق الأب على السمكة في النهاية.
++pet|حيوان أليف
++prefer|يفضّل
++quiet|هادئ
++feeds|يطعم
++legs|أرجل
+@A1-21|Grandma's First Message|أول رسالة من الجدة
+=Grandma:ukf, Luke:ym
+Grandma: Luke? I'm holding the phone. Now what? | لوك؟ أنا أمسك الهاتف. ماذا أفعل الآن؟
+Luke: Open the chat with my name. | افتحي المحادثة التي باسمي.
+Grandma: I see it. There's a photo of your ear. | أراها. هناك صورة لأذنك.
+Luke: That's my face, Grandma. Now find the microphone. | هذا وجهي يا جدتي. الآن ابحثي عن الميكروفون.
+Grandma: The little stick? | العصا الصغيرة؟
+Luke: Yes. Press it and don't let go. | نعم. اضغطي عليه ولا ترفعي إصبعك.
+Grandma: I'm pressing. What do I say? | أنا أضغط. ماذا أقول؟
+Luke: Anything! Then lift your finger. | أي شيء! ثم ارفعي إصبعك.
+Grandma: It's gone! Did I break it? | اختفت! هل أفسدته؟
+Luke: No, you sent it! I have it here. | لا، لقد أرسلتها! وصلتني.
+Grandma: What does it say? | ماذا تقول؟
+Luke: It says, "What do I say? What do I say?" | تقول: «ماذا أقول؟ ماذا أقول؟».
+Grandma: Well, that's me! Send me one back. | حسنًا، هذه أنا! أرسل لي واحدة.
+?What does Grandma press?|the microphone|the photo|the red button|طلب منها لوك أن تضغط على الميكروفون.
+?What does she think happens?|She breaks the phone.|The phone is ringing now.|Luke is angry.|سألت Did I break it?
+?What is in the message?|What do I say?|Hello, Luke.|Good night.|سجلت سؤالها دون أن تدري.
++chat|محادثة
++press|اضغط
++let go|يفلت
++lift|ارفع
++sent|أرسل
+@A1-22|That's My Dentist!|هذا طبيب أسناني!
+=Aya:yf, Tom:ym
+Aya: This is my family. Look, it's from last summer. | هذه عائلتي. انظر، الصورة من الصيف الماضي.
+Tom: You have a big family! | لديك عائلة كبيرة!
+Aya: Yes. I have two sisters and one brother. | نعم. لدي أختان وأخ واحد.
+Tom: Who is she? | من هذه؟
+Aya: She's my aunt, Mona. She has a bakery. | هذه عمتي منى. لديها مخبز.
+Tom: And he's your grandfather? | وهذا جدك؟
+Aya: No! He's my dad. He has gray hair. | لا! هذا أبي. شعره رمادي.
+Tom: Oh, sorry! Wait. I know him! | آه، آسف! مهلًا. أنا أعرفه!
+Aya: You know my dad? | تعرف أبي؟
+Tom: Yes! He's my dentist! | نعم! إنه طبيب أسناني!
+Aya: Really? Is he nice? | حقًا؟ هل هو لطيف؟
+Tom: He's very nice. But he says I eat too much candy. | لطيف جدًا. لكنه يقول إنني آكل الكثير من الحلوى.
+Aya: He says that to me, too! | يقول لي ذلك أيضًا!
+?How many sisters does Aya have?|two|one|three|قالت two sisters and one brother.
+?Who does Tom know?|Aya's father|Aya's aunt|Aya's brother|والد آية هو طبيب أسنانه.
+?What mistake does Tom make?|He thinks her dad is her grandfather.|He forgets her name.|He calls her aunt her sister.|رأى الشعر الرمادي فظنه جدها.
++last summer|الصيف الماضي
++aunt|عمة أو خالة
++grandfather|جد
++dentist|طبيب أسنان
++candy|حلوى
+@A1-23|Maybe a Small Umbrella|ربما مظلة صغيرة
+=Carl:usm, Emma:ukf
+Carl: It will be sunny today. The radio says it. | سيكون الجو مشمسًا اليوم. هكذا يقول المذياع.
+Emma: Take the umbrella, Carl. | خذ المظلة يا كارل.
+Carl: Why? There isn't one cloud. | لماذا؟ لا توجد غيمة واحدة.
+Emma: My knee hurts. It will rain. | ركبتي تؤلمني. ستمطر.
+Carl: Your knee is not a weather station! | ركبتك ليست محطة أرصاد!
+Emma: It was right last week. | كانت محقة الأسبوع الماضي.
+Carl: Last week it rained every day. | الأسبوع الماضي أمطرت كل يوم.
+Emma: Take the small one. Maybe you won't need it. | خذ الصغيرة. ربما لن تحتاج إليها.
+Carl: OK, OK. I'll take it. For your knee. | حسنًا، حسنًا. سآخذها. من أجل ركبتك.
+Emma: Good. Now open the door. | جيد. الآن افتح الباب.
+Carl: Oh. | آه.
+Emma: What is it? | ما الأمر؟
+Carl: It's raining. How is your other knee? | إنها تمطر. كيف ركبتك الأخرى؟
+?What does the radio say?|It will be sunny.|It will be windy.|It will be cold.|قال كارل It will be sunny today.
+?Why does Emma think it will rain?|Her knee hurts.|She sees a cloud.|She heard the news.|ركبتها تؤلمها فتتوقع المطر.
+?Who is right?|Emma|Carl|the radio|فتح الباب فوجدها تمطر.
++sunny|مشمس
++cloud|غيمة
++knee|ركبة
++hurts|يؤلم
++maybe|ربما
+@A1-24|A Letter for Number Nineteen|رسالة لرقم تسعة عشر
+=Bella:ukf
+Bella: I live at number sixteen. One day, a letter came. | أسكن في رقم ستة عشر. ذات يوم وصلت رسالة.
+Bella: First, I looked at the name. It wasn't my name. | في البداية نظرت إلى الاسم. لم يكن اسمي.
+Bella: Then I looked at the number. It was nineteen! | ثم نظرت إلى الرقم. كان تسعة عشر!
+Bella: The nine was very small, like a six. | كانت التسعة صغيرة جدًا كأنها ستة.
+Bella: After lunch, I walked to number nineteen. | بعد الغداء مشيت إلى رقم تسعة عشر.
+Bella: An old lady opened the door. Her name was Ruth. | فتحت الباب سيدة عجوز اسمها روث.
+Bella: She read the letter, and she danced! | قرأت الرسالة ورقصت!
+Bella: "I have a baby granddaughter!" she said. | قالت: «صارت لي حفيدة!».
+Bella: We drank tea, and she showed me photos. | شربنا الشاي وأرتني صورًا.
+Bella: That was five years ago. | كان ذلك قبل خمس سنوات.
+Bella: Now I visit Ruth every Sunday. | والآن أزور روث كل يوم أحد.
+Bella: The baby is five, and she writes to me too. | صار عمر الطفلة خمس سنوات، وهي تكتب إليّ أيضًا.
+Bella: Her nines look like sixes. | وتسعاتها تشبه الستات.
+?Why did the letter come to Bella?|The nine looked like a six.|Her sister Bella lives there too.|Ruth moved house.|كانت التسعة مكتوبة كأنها ستة.
+?What was the news in the letter?|a new baby|a wedding|a new job|قالت روث إن لها حفيدة.
+?How often does Bella visit Ruth?|every Sunday|only once a year|every day|قالت every Sunday.
++letter|رسالة
++first|أولًا
++then|ثم
++granddaughter|حفيدة
++visit|يزور
+@A1-25|How Much Water?|كم من الماء؟
+=Sam:ym, Lucy:yf
+Sam: Lucy! How much rice do I need? | لوسي! كم أحتاج من الأرز؟
+Lucy: One cup! I'm in the bath, Sam! | كوبًا واحدًا! أنا في الحمام يا سام!
+Sam: And how much water? | وكم من الماء؟
+Lucy: Two cups! And wash the rice first! | كوبان! واغسل الأرز أولًا!
+Sam: With soap? | بالصابون؟
+Lucy: No! Only with water! | لا! بالماء فقط!
+Sam: OK. Now it's in the pot. | حسنًا. إنه في القدر الآن.
+Lucy: Put a little salt in it. Then cover it. | ضع فيه قليلًا من الملح. ثم غطه.
+Sam: How many minutes? | كم دقيقة؟
+Lucy: Fifteen. And don't open it! | خمس عشرة. ولا تفتحه!
+Sam: Can I look at it? | هل لي أن أنظر إليه؟
+Lucy: No! | لا!
+Sam: It's making a noise. I think it's angry. | إنه يصدر صوتًا. أظن أنه غاضب.
+Lucy: Turn the heat down, Sam! I'm coming! | خفف النار يا سام! أنا قادمة!
+?How much water does Sam need?|two cups|one cup|three cups|كوب أرز وكوبا ماء.
+?What must he do first?|wash the rice|add salt|open the pot and look|قالت Wash the rice first.
+?What should he do when it makes a noise?|turn the heat down|add more rice|use soap|قالت Turn the heat down.
++rice|أرز
++cup|كوب
++salt|ملح
++cover|غطِّ
++pot|قدر
+@A1-26|Questions at the Pharmacy|أسئلة في الصيدلية
+=Pharmacist:usf, Dan:usm
+Pharmacist: Hello. How can I help? | مرحبًا. كيف أساعدك؟
+Dan: I have a cold. | لدي زكام.
+Pharmacist: Since when? | منذ متى؟
+Dan: Since yesterday. | منذ أمس.
+Pharmacist: Do you have a headache? | هل لديك صداع؟
+Dan: Yes, a small one. | نعم، صداع خفيف.
+Pharmacist: Are you taking any other medicine? | هل تتناول أي دواء آخر؟
+Dan: No, nothing. | لا، لا شيء.
+Pharmacist: Is it for you, or for a child? | هل هو لك أم لطفل؟
+Dan: For me. Why do you ask so many questions? | لي أنا. لماذا تسألين كل هذه الأسئلة؟
+Pharmacist: Because I want to give you the right thing. | لأنني أريد أن أعطيك الشيء المناسب.
+Dan: Oh. Thank you. | آه. شكرًا.
+Pharmacist: Here. The paper inside says "twice a day". | تفضل. الورقة في الداخل تقول «مرتين في اليوم».
+Dan: Twice a day. And if I'm not better? | مرتين في اليوم. وإن لم أتحسن؟
+Pharmacist: Then see your doctor. | إذن راجع طبيبك.
+?When did the cold start?|yesterday|last week|this morning|قال Since yesterday.
+?Why does the pharmacist ask questions?|to give the right medicine|to be friendly|to sell more|قالت إنها تريد أن تعطيه الشيء المناسب.
+?How often does the paper say?|two times a day|once a day|three times a day|معنى twice مرتان.
++cold|زكام
++since yesterday|منذ أمس
++headache|صداع
++medicine|دواء
++twice a day|مرتين في اليوم
+@A1-27|The Best Hour|أفضل ساعة
+=Host:ukf, Mr. Diaz:usm
+Host: Mr. Diaz, you clean a school. When do you start? | سيد دياز، أنت تنظف مدرسة. متى تبدأ؟
+Mr. Diaz: At five. The children are still sleeping. | في الخامسة. الأطفال ما زالوا نائمين.
+Host: Is that the worst hour? | هل هذه أسوأ ساعة؟
+Mr. Diaz: No, it's the best! The school is quiet, and I sing. | لا، إنها الأفضل! المدرسة هادئة وأنا أغني.
+Host: What do you sing? | ماذا تغني؟
+Mr. Diaz: Old love songs. I'm never good, but I'm always loud. | أغاني حب قديمة. لا أجيد الغناء أبدًا، لكن صوتي عالٍ دائمًا.
+Host: And the worst hour? | وما أسوأ ساعة؟
+Mr. Diaz: One o'clock, after lunch. There is rice everywhere! | الواحدة بعد الغداء. الأرز في كل مكان!
+Host: What do the children say to you? | ماذا يقول لك الأطفال؟
+Mr. Diaz: They say good morning. They all know my name. | يقولون صباح الخير. كلهم يعرفون اسمي.
+Host: Do you know their names? | هل تعرف أسماءهم؟
+Mr. Diaz: All three hundred. I find their hats every day! | الثلاثمئة كلهم. أجد قبعاتهم كل يوم!
+?When does Mr. Diaz start work?|at five|at six|at one|يبدأ في الخامسة والأطفال نائمون.
+?Why is one o'clock a bad hour?|There is rice on the floor.|The children are sleeping.|The new neighbors have a party.|بعد الغداء يكون الأرز في كل مكان.
+?How does he know the children's names?|from their lost hats|from the class teacher|from a song|يجد قبعاتهم كل يوم وعليها أسماؤهم.
++clean|ينظف
++always|دائمًا
++never|أبدًا
++worst|الأسوأ
++everywhere|في كل مكان
+@A1-28|Three Rules|ثلاث قواعد
+=Jin:ym, Marco:usm
+Jin: This room is very small, Marco. | هذه الغرفة صغيرة جدًا يا ماركو.
+Marco: And there are two of us. We must have rules. | ونحن اثنان. يجب أن تكون لدينا قواعد.
+Jin: Rule one: please don't play music after ten. | القاعدة الأولى: من فضلك لا تشغّل الموسيقى بعد العاشرة.
+Marco: OK. Can I use headphones? | حسنًا. هل يمكنني استعمال السماعات؟
+Jin: Yes, you can. But don't sing. | نعم، يمكنك. لكن لا تغنِّ.
+Marco: That's hard for me. Rule two: we must open the window. | هذا صعب عليّ. القاعدة الثانية: يجب أن نفتح النافذة.
+Jin: In winter? | في الشتاء؟
+Marco: For ten minutes. Your shoes, Jin! | عشر دقائق. حذاؤك يا جين!
+Jin: Oh. Sorry. What's rule three? | آه. آسف. ما القاعدة الثالثة؟
+Marco: You can eat my bread, but you must tell me. | يمكنك أن تأكل خبزي، لكن يجب أن تخبرني.
+Jin: Good rule. Marco? | قاعدة جيدة. ماركو؟
+Marco: Yes? | نعم؟
+Jin: I ate your bread this morning. | أكلت خبزك هذا الصباح.
+?What is the first rule about?|music at night|food|shoes|لا موسيقى بعد العاشرة.
+?Why does Marco want to open the window?|There is a cat in the garden.|The room is hot.|He wants to sing.|قال Your shoes, Jin! بسبب رائحتها.
+?What does Jin say at the end?|He ate Marco's bread.|He bought new shoes.|He opened the small window.|اعترف بأنه أكل الخبز.
++rules|قواعد
++must|يجب
++headphones|سماعات
++winter|شتاء
++tell me|أخبرني
+@A1-29|One Percent|واحد بالمئة
+=Hana:yf
+Hana: Last Saturday, I went to a huge mall with Dina. | السبت الماضي ذهبت إلى مركز تسوق ضخم مع دينا.
+Hana: I stopped to look at shoes, and Dina walked on. | توقفت لأنظر إلى الأحذية، وتابعت دينا المشي.
+Hana: Five minutes later, I was alone. | بعد خمس دقائق كنت وحدي.
+Hana: I looked at my phone. The battery was at one percent. | نظرت إلى هاتفي. كانت البطارية عند واحد بالمئة.
+Hana: I wrote, "I'm in front of the..." and the phone died. | كتبت «أنا أمام...» فانطفأ الهاتف.
+Hana: In front of the what? Poor Dina! | أمام ماذا؟ مسكينة دينا!
+Hana: I asked a man, "Where is the exit, please?" | سألت رجلًا: «أين المخرج من فضلك؟».
+Hana: "Behind the toy shop, next to the bank," he said. | قال: «خلف متجر الألعاب، بجانب البنك».
+Hana: I walked past the toy shop, and I heard my name. | مررت بمتجر الألعاب فسمعت اسمي.
+Hana: It came from the ceiling! | كان آتيًا من السقف!
+Hana: "Hana, your friend is waiting between the two elevators." | «هناء، صديقتك تنتظرك بين المصعدين».
+Hana: Everybody looked at me. Now I always carry a charger. | نظر الجميع إليّ. الآن أحمل الشاحن دائمًا.
+?Why did Hana lose her friend?|She stopped to see shoes.|She went to the bank.|She was on the phone.|توقفت لتنظر إلى الأحذية.
+?What was wrong with the message?|It wasn't finished.|It was much too long.|It went to a man.|انطفأ الهاتف قبل أن تكمل المكان.
+?Where was Dina waiting?|between the elevators|behind the toy shop|next to the coffee machine|قال الإعلان between the two elevators.
++in front of|أمام
++exit|مخرج
++next to|بجانب
++between|بين
++charger|شاحن
+@A1-30|A Man Who Needs Nothing|رجل لا يحتاج إلى شيء
+=Rita:usf, Paul:ukm
+Rita: It's Grandpa's birthday, and he says he needs nothing. | إنه عيد ميلاد جدي، ويقول إنه لا يحتاج إلى شيء.
+Paul: How about a book? | ما رأيك بكتاب؟
+Rita: He has four hundred. | لديه أربعمئة.
+Paul: How about a warm hat? | ما رأيك بقبعة دافئة؟
+Rita: We gave him a hat last year. The dog wears it. | أهديناه قبعة العام الماضي. الكلب يلبسها.
+Paul: What does he like doing? | ماذا يحب أن يفعل؟
+Rita: He likes telling stories. Long ones. | يحب أن يحكي القصص. الطويلة منها.
+Paul: Look at this! It's a small recorder. | انظري إلى هذا! إنه مسجل صغير.
+Rita: How much is it? | بكم هو؟
+Paul: Thirty dollars. He can tell his stories to it. | ثلاثون دولارًا. يمكنه أن يحكي له قصصه.
+Rita: And we can keep them! | ويمكننا أن نحتفظ بها!
+Paul: And when he starts at dinner... | وحين يبدأ على العشاء...
+Rita: We can say, "Grandpa, tell the machine!" | نستطيع أن نقول: «جدي، احكِ للجهاز!».
+?Who wears last year's hat?|the dog|Grandpa|Paul|قالت The dog wears it.
+?What does Grandpa like?|telling stories|reading the news|buying hats|يحب أن يحكي القصص الطويلة.
+?What do they buy?|a recorder|a book|a hat|وجدا مسجلًا صغيرًا بثلاثين دولارًا.
++nothing|لا شيء
++how about|ما رأيك بـ
++warm|دافئ
++stories|قصص
++keep|يحتفظ
+@A1-31|Not Today, Sorry|ليس اليوم، آسفة
+=Grace:ukf, Ella:usf
+Grace: Ella, hi. It's about tonight. | إيلا، مرحبًا. أتصل بخصوص الليلة.
+Ella: I'm cooking! Are you hungry? | أنا أطبخ! هل أنتِ جائعة؟
+Grace: Oh, Ella. I'm so sorry. I can't come. | آه يا إيلا. أنا آسفة جدًا. لا أستطيع المجيء.
+Ella: Why? Is something wrong? | لماذا؟ هل حدث شيء؟
+Grace: No, but my sister is here, and she's sad. | لا، لكن أختي هنا وهي حزينة.
+Ella: I see. She needs you. | فهمت. إنها تحتاج إليك.
+Grace: Are you angry? | هل أنتِ غاضبة؟
+Ella: No. I'm looking at a very big chicken, that's all. | لا. أنا أنظر إلى دجاجة كبيرة جدًا، هذا كل شيء.
+Grace: Can we do it another day? | هل نؤجلها إلى يوم آخر؟
+Ella: I have a better idea. Does your sister like chicken? | لدي فكرة أفضل. هل تحب أختك الدجاج؟
+Grace: She loves it. | تحبه كثيرًا.
+Ella: Good. I'll be at your door in twenty minutes. | جيد. سأكون عند بابك بعد عشرين دقيقة.
+Grace: You're the best friend in the world. | أنتِ أفضل صديقة في العالم.
+?Why can't Grace visit Ella?|Her sister is sad.|She is ill in bed today.|She is at work.|أختها عندها وهي حزينة.
+?What is Ella cooking?|a chicken|a fish|soup|قالت إنها تنظر إلى دجاجة كبيرة.
+?What does Ella decide?|to go to Grace's house|to eat alone|to give the food to a neighbor|ستكون عند باب غريس بعد عشرين دقيقة.
++tonight|الليلة
++I can't come|لا أستطيع المجيء
++angry|غاضب
++another day|يوم آخر
++idea|فكرة

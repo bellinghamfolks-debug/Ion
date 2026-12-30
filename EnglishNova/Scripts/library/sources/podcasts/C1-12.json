@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Value of a Pause",
+  "titleAr": "قيمة الصمت",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Constance, you answered a crisis line for twenty-two years. I imagine you became a very good talker.",
+    "ar": "كونستانس، كنتِ تردين على خط للأزمات اثنتين وعشرين سنة. أتخيل أنك صرتِ متحدثة بارعة."
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "I became a rather poor one. My children complain that I leave gaps in conversations large enough to park in.",
+    "ar": "بل صرت متحدثة رديئة إلى حد ما. يشتكي أولادي من أنني أترك في الحديث فجوات تتسع لموقف سيارة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "What is the gap for?",
+    "ar": "ما فائدة الفجوة؟"
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "For the second sentence. The first thing people say is seldom why they've called.",
+    "ar": "للجملة الثانية. أول ما يقوله الناس نادرًا ما يكون سبب اتصالهم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Could you give us an example, without identifying anyone?",
+    "ar": "هل تعطيننا مثالًا دون الكشف عن هوية أحد؟"
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "Someone might ring at three in the morning to ask whether we were open.",
+    "ar": "قد يتصل أحدهم في الثالثة فجرًا ليسأل هل نحن نعمل."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "And you'd say yes.",
+    "ar": "فتقولين نعم."
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "I'd say, \"We are,\" and then nothing whatsoever. It's surprising what will walk into a silence, provided that you don't stand in the doorway.",
+    "ar": "أقول «نعم، نحن هنا»، ثم لا شيء إطلاقًا. من المدهش ما يدخل إلى الصمت، بشرط ألا تقف أنت في المدخل."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Wasn't there a temptation to offer advice?",
+    "ar": "ألم يكن هناك إغراء بتقديم النصيحة؟"
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "Constantly. Advice is wonderfully soothing for the person who gives it.",
+    "ar": "باستمرار. النصيحة مهدئة بشكل رائع لمن يقدمها."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "That's a wicked remark.",
+    "ar": "هذه ملاحظة لاذعة."
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "It's a confession. In my first year I solved everybody's problems, and hardly anyone rang back to thank me.",
+    "ar": "إنه اعتراف. في سنتي الأولى حللت مشكلات الجميع، ولم يكد أحد يعاود الاتصال ليشكرني."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "What did you learn to do instead?",
+    "ar": "ماذا تعلمتِ أن تفعلي بدلًا من ذلك؟"
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "To ask one plain question, and to be able to bear the answer. And to know precisely whom to call when listening wasn't enough.",
+    "ar": "أن أسأل سؤالًا واحدًا بسيطًا وأن أحتمل الجواب. وأن أعرف بالضبط بمن أتصل حين لا يكفي الإصغاء."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "For anyone who recognizes themselves in this, there are people like you awake tonight.",
+    "ar": "ولمن يجد نفسه في هذا الكلام، هناك أناس مثلك مستيقظون الليلة."
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "There are. One needn't have a good reason to ring. I used to say that to people who apologized for not being unhappy enough.",
+    "ar": "نعم. ولا يحتاج المرء إلى سبب وجيه ليتصل. كنت أقول ذلك لمن يعتذرون لأنهم ليسوا تعساء بما يكفي."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Did you ever find out what became of them?",
+    "ar": "هل عرفتِ يومًا ما آل إليه حالهم؟"
+   },
+   {
+    "speaker": "Constance",
+    "voice": "uk-female",
+    "text": "Almost never. One learns to be content with a door that closed quietly.",
+    "ar": "نادرًا جدًا. يتعلم المرء أن يرضى بباب أُغلق بهدوء."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Constance leave long silences?",
+    "choices": [
+     "to let the real concern emerge",
+     "to save time for other callers",
+     "to write down every detail"
+    ],
+    "answer": "to let the real concern emerge",
+    "why": "قالت إن أول ما يقال نادرًا ما يكون سبب الاتصال."
+   },
+   {
+    "q": "What is ironic in her view of advice?",
+    "choices": [
+     "It comforts the giver more than the receiver.",
+     "It is always given too late.",
+     "It usually costs the listener more than it is worth."
+    ],
+    "answer": "It comforts the giver more than the receiver.",
+    "why": "قالت إن النصيحة مهدئة لمن يقدمها."
+   },
+   {
+    "q": "What does she tell people who feel that their problem is too small?",
+    "choices": [
+     "They need no special reason to call.",
+     "They should write a letter instead.",
+     "They ought to call during the day."
+    ],
+    "answer": "They need no special reason to call.",
+    "why": "لا يحتاج المرء إلى سبب وجيه ليتصل."
+   }
+  ],
+  "words": [
+   {
+    "en": "seldom",
+    "ar": "نادرًا ما"
+   },
+   {
+    "en": "whatsoever",
+    "ar": "إطلاقًا"
+   },
+   {
+    "en": "temptation",
+    "ar": "إغراء"
+   },
+   {
+    "en": "soothing",
+    "ar": "مهدئ"
+   },
+   {
+    "en": "content",
+    "ar": "راضٍ"
+   }
+  ]
+ },
+ "log": []
+}

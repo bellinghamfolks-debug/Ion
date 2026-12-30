@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Meetings",
+  "titleAr": "الاجتماعات",
+  "lines": [
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Thanks for coming. We have fifteen minutes and one question.",
+    "ar": "شكرًا على الحضور. لدينا خمس عشرة دقيقة وسؤال واحد."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "young-male",
+    "text": "Only one? This is my favorite kind of meeting.",
+    "ar": "سؤال واحد فقط؟ هذا نوع الاجتماعات المفضل لديّ."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Customers wait too long on the phone. What can we do?",
+    "ar": "ينتظر العملاء طويلًا على الهاتف. ماذا يمكننا أن نفعل؟"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "us-male",
+    "text": "Can we hire two more people?",
+    "ar": "هل يمكننا توظيف شخصين إضافيين؟"
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Not before June. There's no money.",
+    "ar": "ليس قبل يونيو. لا يوجد مال."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "young-male",
+    "text": "Can I add something? Most callers ask the same thing.",
+    "ar": "هل أضيف شيئًا؟ معظم المتصلين يسألون الشيء نفسه."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "What do they ask?",
+    "ar": "ماذا يسألون؟"
+   },
+   {
+    "speaker": "Ali",
+    "voice": "young-male",
+    "text": "\"Where is my order?\" I counted fifty calls yesterday. Thirty were about that.",
+    "ar": "«أين طلبي؟» أحصيت خمسين مكالمة أمس، ثلاثون منها عن ذلك."
+   },
+   {
+    "speaker": "Sam",
+    "voice": "us-male",
+    "text": "We could send a text message when the order leaves.",
+    "ar": "يمكننا إرسال رسالة نصية عند خروج الطلب."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "young-male",
+    "text": "And another one when it's near the house.",
+    "ar": "وأخرى عندما يقترب من البيت."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "I like it. How long would it take?",
+    "ar": "يعجبني. كم سيستغرق؟"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "us-male",
+    "text": "The system can already do it. I need three days.",
+    "ar": "النظام يستطيع ذلك أصلًا. أحتاج إلى ثلاثة أيام."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Good. Sam will set it up by Friday.",
+    "ar": "جيد. سام سيجهّزه قبل الجمعة."
+   },
+   {
+    "speaker": "Ali",
+    "voice": "young-male",
+    "text": "I'll count the calls again next week.",
+    "ar": "وأنا سأحصي المكالمات مرة أخرى الأسبوع القادم."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Then we'll know if it works. Any questions?",
+    "ar": "عندها سنعرف هل نجح الأمر. هل من أسئلة؟"
+   },
+   {
+    "speaker": "Sam",
+    "voice": "us-male",
+    "text": "Just one. We still have six minutes. Is there any cake?",
+    "ar": "سؤال واحد. بقيت ست دقائق. هل يوجد كعك؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why can't they hire more people now?",
+    "choices": [
+     "They have no money until June.",
+     "Nobody wants the job.",
+     "The office is too small for more desks."
+    ],
+    "answer": "They have no money until June.",
+    "why": "قالت غريس إنه لا يوجد مال قبل يونيو."
+   },
+   {
+    "q": "What did Ali do before the meeting?",
+    "choices": [
+     "He counted the calls and their reasons.",
+     "He sent text messages to callers.",
+     "He asked for more staff."
+    ],
+    "answer": "He counted the calls and their reasons.",
+    "why": "أحصى خمسين مكالمة ووجد ثلاثين منها عن مكان الطلب."
+   },
+   {
+    "q": "What is their solution?",
+    "choices": [
+     "text messages about each order",
+     "a new phone menu with fewer choices",
+     "a new delivery company"
+    ],
+    "answer": "text messages about each order",
+    "why": "سيرسلون رسالة عند خروج الطلب وأخرى عند اقترابه."
+   },
+   {
+    "q": "How will they check that it works?",
+    "choices": [
+     "Ali will count the calls again.",
+     "Grace will phone customers.",
+     "Sam will test it for a month."
+    ],
+    "answer": "Ali will count the calls again.",
+    "why": "سيعيد علي الإحصاء الأسبوع القادم ويقارن."
+   }
+  ],
+  "words": [
+   {
+    "en": "customers",
+    "ar": "عملاء"
+   },
+   {
+    "en": "hire",
+    "ar": "يوظف"
+   },
+   {
+    "en": "callers",
+    "ar": "متصلون"
+   },
+   {
+    "en": "counted",
+    "ar": "أحصى"
+   },
+   {
+    "en": "text message",
+    "ar": "رسالة نصية"
+   },
+   {
+    "en": "system",
+    "ar": "نظام"
+   },
+   {
+    "en": "near",
+    "ar": "قريب من"
+   },
+   {
+    "en": "favorite",
+    "ar": "مفضل"
+   }
+  ],
+  "goalAr": "تشارك في اجتماع قصير: تسأل وتقترح وتتفق على من يفعل ماذا.",
+  "phrases": [
+   {
+    "en": "What can we do?",
+    "ar": "ماذا يمكننا أن نفعل؟"
+   },
+   {
+    "en": "Can I add something?",
+    "ar": "هل أضيف شيئًا؟"
+   },
+   {
+    "en": "We could send",
+    "ar": "يمكننا أن نرسل"
+   },
+   {
+    "en": "I like it.",
+    "ar": "يعجبني."
+   },
+   {
+    "en": "How long would it take?",
+    "ar": "كم سيستغرق؟"
+   },
+   {
+    "en": "I need three days.",
+    "ar": "أحتاج إلى ثلاثة أيام."
+   },
+   {
+    "en": "by Friday",
+    "ar": "قبل الجمعة"
+   },
+   {
+    "en": "Any questions?",
+    "ar": "هل من أسئلة؟"
+   }
+  ],
+  "roleplay": "You are in a short team meeting about slow customer service; suggest one idea and explain it to the tutor, who leads the meeting."
+ },
+ "log": []
+}

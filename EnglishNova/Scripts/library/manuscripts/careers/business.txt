@@ -1,0 +1,393 @@
+@business-01|Introducing yourself at work|التعريف بنفسك في العمل|تقدّم نفسك في يومك الأول، وتقول ما عملك ومع من ستعمل.
+=Huda:usf, Peter:ukm
+Peter: Good morning. Are you the new designer? | صباح الخير. هل أنتِ المصممة الجديدة؟
+Huda: Yes, I am. I'm Huda. It's my first day. | نعم، أنا هدى. هذا يومي الأول.
+Peter: Welcome! I'm Peter. I work in sales. | أهلًا بك! أنا بيتر. أعمل في المبيعات.
+Huda: Nice to meet you, Peter. How long have you been here? | سررت بلقائك يا بيتر. منذ متى تعمل هنا؟
+Peter: Six years. I know every coffee machine in the building. | منذ ست سنوات. أعرف كل ماكينة قهوة في المبنى.
+Huda: That's useful! Where is the nearest one? | هذا مفيد! أين أقربها؟
+Peter: Next to the elevator. Which team are you joining? | بجانب المصعد. إلى أي فريق ستنضمين؟
+Huda: The website team. I report to Ms. Lind. | فريق الموقع. مديرتي المباشرة السيدة ليند.
+Peter: She's great, but she starts early. Eight o'clock! | هي رائعة، لكنها تبدأ مبكرًا. في الثامنة!
+Huda: Good. I like quiet mornings. | جيد. أحب الصباح الهادئ.
+Peter: Before this, where did you work? | أين كنتِ تعملين قبل هذا؟
+Huda: At a small company in Muscat. I was their only designer. | في شركة صغيرة في مسقط. كنت المصممة الوحيدة فيها.
+Peter: Here we have nine designers, so you won't be lonely. | لدينا هنا تسعة مصممين، فلن تشعري بالوحدة.
+Huda: Nine! I should write down their names. | تسعة! عليّ أن أدوّن أسماءهم.
+Peter: Come and have lunch with us at one. You'll meet them all. | تعالي وتناولي الغداء معنا في الواحدة. ستقابلينهم جميعًا.
+Huda: Thank you, Peter. I'd like that. | شكرًا يا بيتر. يسعدني ذلك.
+*It's my first day.|هذا يومي الأول.
+*I work in sales.|أعمل في المبيعات.
+*Nice to meet you|سررت بلقائك
+*How long have you been here?|منذ متى تعمل هنا؟
+*Which team are you joining?|إلى أي فريق ستنضم؟
+*I report to|مديري المباشر هو
+*where did you work?|أين كنت تعمل؟
+*I'd like that.|يسعدني ذلك.
+>It is your first day in a new office and a friendly colleague starts talking to you near the elevator; the tutor is the colleague.
+?What is Huda's job?|She is a designer.|She works in sales.|She manages the website team.|يسألها بيتر هل هي المصممة الجديدة فتجيب بنعم؛ أما المبيعات فعمل بيتر.
+?Who is Huda's manager?|Ms. Lind|Peter|Nobody yet|تقول هدى I report to Ms. Lind، أي أنها مديرتها المباشرة.
+?What was different about Huda's old job?|She was the only designer.|She started at eight.|She worked with nine people.|كانت المصممة الوحيدة في شركة صغيرة في مسقط.
+?What will happen at one o'clock?|Huda will meet the other designers.|Huda will meet Ms. Lind.|Peter will show her the elevator.|دعاها بيتر إلى الغداء في الواحدة لتتعرف إلى بقية المصممين.
++designer|مصمم
++sales|المبيعات
++elevator|مصعد
++team|فريق
++company|شركة
++early|مبكرًا
++quiet|هادئ
++lonely|وحيد
+@business-02|Writing clear emails|كتابة رسائل واضحة|تكتب رسالة عمل قصيرة فيها عنوان واضح وطلب واحد وموعد.
+=Nora:ukf, Tim:ym
+Nora: Tim, I read your email twice, and I still don't know what you want. | قرأت رسالتك مرتين يا تيم، وما زلت لا أعرف ماذا تريد.
+Tim: Oh no. Was my English bad? | يا إلهي. هل كانت لغتي سيئة؟
+Nora: Your English was fine. The question was hiding at the end. | لغتك جيدة. لكن السؤال كان مختبئًا في النهاية.
+Tim: I wanted to be polite first. | أردت أن أكون مهذبًا أولًا.
+Nora: One polite line is enough. Then ask. | سطر مهذب واحد يكفي. ثم اسأل.
+Tim: Like this? "Could you please send me the price list?" | هكذا؟ «هل ترسلين لي قائمة الأسعار من فضلك؟»
+Nora: Perfect. Now, when do you need it? | ممتاز. والآن، متى تحتاج إليها؟
+Tim: By Wednesday. | قبل الأربعاء.
+Nora: Then say so, or I'll send it next month. | قل ذلك إذن، وإلا أرسلتها الشهر القادم.
+Tim: And the subject line? I wrote "Hello". | وعنوان الرسالة؟ كتبت «مرحبًا».
+Nora: I get forty emails a day. Ten of them say "Hello". | تصلني أربعون رسالة يوميًا، عشر منها عنوانها «مرحبًا».
+Tim: "Price list needed by Wednesday". Is that too direct? | «مطلوب قائمة الأسعار قبل الأربعاء». هل هذا مباشر أكثر من اللازم؟
+Nora: No, it's kind. I can answer without opening it. | لا، بل هو لطف. يمكنني الرد دون أن أفتحها.
+Tim: How should I finish? | وكيف أختم؟
+Nora: "Best regards" and your full name. No smiley faces to clients. | «مع أطيب التحيات» واسمك الكامل. لا وجوه ضاحكة للعملاء.
+Tim: I'll write it again now. It will take two minutes. | سأعيد كتابتها الآن. لن تستغرق سوى دقيقتين.
+*Could you please send me|هل ترسل لي من فضلك
+*when do you need it?|متى تحتاج إليه؟
+*By Wednesday.|قبل الأربعاء.
+*Is that too direct?|هل هذا مباشر أكثر من اللازم؟
+*One polite line is enough.|سطر مهذب واحد يكفي.
+*How should I finish?|كيف أختم؟
+*Best regards|مع أطيب التحيات
+*I'll write it again|سأعيد كتابتها
+>You must ask a supplier by email for a price list; tell the tutor, who is your colleague, what you will write line by line.
+?What was wrong with Tim's first email?|The request was hard to find.|The grammar was full of mistakes.|It was sent to the wrong person.|تقول نورا إن لغته جيدة لكن السؤال كان مختبئًا في نهاية الرسالة.
+?Why does Nora want a date in the email?|So she knows when to answer.|So she can file it.|So it looks more polite to him.|من دون موعد قد ترسل القائمة الشهر القادم كما قالت مازحة.
+?Which subject line does Tim choose in the end?|Price list needed by Wednesday|Hello from Tim|Best regards|هذا العنوان يوضح الطلب والموعد دون فتح الرسالة.
+?What should Tim leave out of emails to clients?|smiley faces|his full name|a polite line|طلبت منه نورا ألا يضع وجوهًا ضاحكة للعملاء.
++email|رسالة إلكترونية
++polite|مهذب
++price|سعر
++list|قائمة
++subject|موضوع أو عنوان الرسالة
++direct|مباشر
++clients|عملاء
++enough|كافٍ
+@business-03|Phone calls|المكالمات الهاتفية|تطلب شخصًا على الهاتف، وتترك رسالة، وتتأكد من الرقم.
+=Receptionist:usf, Karim:usm
+Receptionist: Good afternoon, Hillside Furniture. How can I help? | مساء الخير، هيلسايد للأثاث. كيف أساعدك؟
+Karim: Hello, this is Karim Saleh from Blue Harbor Hotel. Could I speak to Mr. Dunn, please? | مرحبًا، معك كريم صالح من فندق بلو هاربر. هل يمكنني التحدث إلى السيد دان من فضلك؟
+Receptionist: I'm afraid he's in a meeting. Can I take a message? | للأسف هو في اجتماع. هل أدوّن رسالة؟
+Karim: Yes, please. It's about our order of chairs. | نعم من فضلك. الأمر يخص طلبنا للكراسي.
+Receptionist: Is there a problem with it? | هل فيه مشكلة؟
+Karim: We ordered sixty chairs, and sixteen arrived. | طلبنا ستين كرسيًا، ووصل ستة عشر.
+Receptionist: Sorry, did you say sixteen or sixty? | عذرًا، هل قلت ستة عشر أم ستين؟
+Karim: One six arrived. We need six zero. | وصل واحد ستة. ونحن نحتاج إلى ستة صفر.
+Receptionist: I see how that happened! When is your event? | فهمت كيف حدث الخطأ! متى مناسبتكم؟
+Karim: On Saturday. It's a wedding, and people will want to sit down. | يوم السبت. إنه حفل زفاف، والناس يريدون أن يجلسوا.
+Receptionist: I'll tell him it's urgent. What's your number? | سأخبره أن الأمر عاجل. ما رقمك؟
+Karim: It's five five five, oh one nine two. | خمسة خمسة خمسة، صفر واحد تسعة اثنان.
+Receptionist: Let me read that back. Five five five, oh one nine two. | دعني أقرؤه عليك. خمسة خمسة خمسة، صفر واحد تسعة اثنان.
+Karim: That's right. I'll be at my desk until six. | صحيح. سأكون في مكتبي حتى السادسة.
+Receptionist: He'll call you back within the hour. | سيعاود الاتصال بك خلال ساعة.
+Karim: Thank you for your help. Goodbye. | شكرًا على مساعدتك. مع السلامة.
+*How can I help?|كيف أساعدك؟
+*Could I speak to|هل يمكنني التحدث إلى
+*Can I take a message?|هل أدوّن رسالة؟
+*It's about our order|الأمر يخص طلبنا
+*did you say sixteen or sixty?|هل قلت ستة عشر أم ستين؟
+*Let me read that back.|دعني أقرؤه عليك.
+*He'll call you back|سيعاود الاتصال بك
+*Thank you for your help.|شكرًا على مساعدتك.
+>You call a furniture company because part of your order is missing; the tutor is the receptionist and the manager is not available.
+?What went wrong with the order?|Someone heard the wrong number.|The chairs were broken.|The hotel paid too late this time.|sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين.
+?How does Karim make the number clear?|He says each digit separately.|He sends an email.|He speaks more loudly.|قال one six ثم six zero رقمًا رقمًا.
+?Why is the matter urgent?|There is a wedding on Saturday.|The hotel closes at six.|Mr. Dunn is leaving town tomorrow.|الحفل يوم السبت والضيوف يحتاجون إلى كراسي.
+?What will Mr. Dunn do?|phone Karim within an hour|visit the hotel on Saturday|meet Karim at his desk|قالت الموظفة إنه سيعاود الاتصال خلال ساعة.
++meeting|اجتماع
++message|رسالة
++order|طلب
++chairs|كراسي
++event|مناسبة
++wedding|حفل زفاف
++urgent|عاجل
++desk|مكتب
+@business-04|Meetings|الاجتماعات|تشارك في اجتماع قصير: تسأل وتقترح وتتفق على من يفعل ماذا.
+=Grace:ukf, Ali:ym, Sam:usm
+Grace: Thanks for coming. We have fifteen minutes and one question. | شكرًا على الحضور. لدينا خمس عشرة دقيقة وسؤال واحد.
+Ali: Only one? This is my favorite kind of meeting. | سؤال واحد فقط؟ هذا نوع الاجتماعات المفضل لديّ.
+Grace: Customers wait too long on the phone. What can we do? | ينتظر العملاء طويلًا على الهاتف. ماذا يمكننا أن نفعل؟
+Sam: Can we hire two more people? | هل يمكننا توظيف شخصين إضافيين؟
+Grace: Not before June. There's no money. | ليس قبل يونيو. لا يوجد مال.
+Ali: Can I add something? Most callers ask the same thing. | هل أضيف شيئًا؟ معظم المتصلين يسألون الشيء نفسه.
+Grace: What do they ask? | ماذا يسألون؟
+Ali: "Where is my order?" I counted fifty calls yesterday. Thirty were about that. | «أين طلبي؟» أحصيت خمسين مكالمة أمس، ثلاثون منها عن ذلك.
+Sam: We could send a text message when the order leaves. | يمكننا إرسال رسالة نصية عند خروج الطلب.
+Ali: And another one when it's near the house. | وأخرى عندما يقترب من البيت.
+Grace: I like it. How long would it take? | يعجبني. كم سيستغرق؟
+Sam: The system can already do it. I need three days. | النظام يستطيع ذلك أصلًا. أحتاج إلى ثلاثة أيام.
+Grace: Good. Sam will set it up by Friday. | جيد. سام سيجهّزه قبل الجمعة.
+Ali: I'll count the calls again next week. | وأنا سأحصي المكالمات مرة أخرى الأسبوع القادم.
+Grace: Then we'll know if it works. Any questions? | عندها سنعرف هل نجح الأمر. هل من أسئلة؟
+Sam: Just one. We still have six minutes. Is there any cake? | سؤال واحد. بقيت ست دقائق. هل يوجد كعك؟
+*What can we do?|ماذا يمكننا أن نفعل؟
+*Can I add something?|هل أضيف شيئًا؟
+*We could send|يمكننا أن نرسل
+*I like it.|يعجبني.
+*How long would it take?|كم سيستغرق؟
+*I need three days.|أحتاج إلى ثلاثة أيام.
+*by Friday|قبل الجمعة
+*Any questions?|هل من أسئلة؟
+>You are in a short team meeting about slow customer service; suggest one idea and explain it to the tutor, who leads the meeting.
+?Why can't they hire more people now?|They have no money until June.|Nobody wants the job.|The office is too small for more desks.|قالت غريس إنه لا يوجد مال قبل يونيو.
+?What did Ali do before the meeting?|He counted the calls and their reasons.|He sent text messages to callers.|He asked for more staff.|أحصى خمسين مكالمة ووجد ثلاثين منها عن مكان الطلب.
+?What is their solution?|text messages about each order|a new phone menu with fewer choices|a new delivery company|سيرسلون رسالة عند خروج الطلب وأخرى عند اقترابه.
+?How will they check that it works?|Ali will count the calls again.|Grace will phone customers.|Sam will test it for a month.|سيعيد علي الإحصاء الأسبوع القادم ويقارن.
++customers|عملاء
++hire|يوظف
++callers|متصلون
++counted|أحصى
++text message|رسالة نصية
++system|نظام
++near|قريب من
++favorite|مفضل
+@business-05|Presenting an idea|عرض فكرة|تعرض فكرة في دقيقتين: المشكلة ثم الحل ثم الأرقام، وترد على اعتراض.
+=Mariam:yf, Mr. Cole:usm, Janet:ukf
+Mariam: Thank you for your time. I'll be brief: we throw away forty kilos of bread every night. | شكرًا على وقتكم. سأختصر: نرمي أربعين كيلوغرامًا من الخبز كل ليلة.
+Mr. Cole: Forty? I thought it was closer to ten. | أربعين؟ كنت أظنها أقرب إلى عشرة.
+Mariam: I weighed it for two weeks. Here are the numbers, branch by branch. | وزنته أسبوعين. هذه هي الأرقام لكل فرع.
+Janet: And you have an idea for fixing that? | ولديكِ فكرة لحل ذلك؟
+Mariam: I do. After seven, we sell a surprise bag at one third of the price. | نعم. بعد السابعة نبيع كيس مفاجآت بثلث السعر.
+Mr. Cole: Won't people simply wait until seven and stop paying full price? | ألن ينتظر الناس حتى السابعة ويتوقفوا عن دفع السعر الكامل؟
+Mariam: That was my first worry too, so I tested it in one shop. | كان ذلك أول ما أقلقني أيضًا، لذا جربته في متجر واحد.
+Janet: What happened to the daytime sales? | ماذا حدث لمبيعات النهار؟
+Mariam: They stayed the same. The evening customers were mostly students who had never come in before. | بقيت كما هي. كان معظم زبائن المساء طلابًا لم يدخلوا المتجر من قبل.
+Mr. Cole: How much would it cost us to run this everywhere? | كم سيكلفنا تطبيق هذا في كل مكان؟
+Mariam: Almost nothing: paper bags and ten minutes of work at closing time. | لا شيء تقريبًا: أكياس ورقية وعشر دقائق عمل عند الإغلاق.
+Janet: And if a bag has something a customer is allergic to? | وماذا لو كان في الكيس شيء لدى الزبون حساسية منه؟
+Mariam: Good point. I hadn't thought of that. We could put a printed list in every bag. | ملاحظة مهمة. لم أفكر في ذلك. يمكننا وضع قائمة مطبوعة في كل كيس.
+Mr. Cole: Printed, and read aloud if someone asks. My brother can't see small print. | مطبوعة، وتُقرأ لمن يطلب. أخي لا يستطيع رؤية الخط الصغير.
+Mariam: Agreed. May I try it in three shops for a month? | متفقون. هل لي أن أجربه في ثلاثة متاجر لمدة شهر؟
+Mr. Cole: Three shops, one month. Then bring me the numbers again. | ثلاثة متاجر، شهر واحد. ثم أحضري لي الأرقام مرة أخرى.
+*I'll be brief|سأختصر
+*Here are the numbers|هذه هي الأرقام
+*That was my first worry too|كان ذلك أول ما أقلقني أيضًا
+*I tested it|جربته
+*How much would it cost us|كم سيكلفنا
+*Good point.|ملاحظة مهمة.
+*I hadn't thought of that.|لم أفكر في ذلك.
+*May I try it|هل لي أن أجربه
+>You have two minutes to present an idea that saves your company money; the tutor is a manager who asks hard questions.
+?How does Mariam know how much bread is wasted?|She weighed it for two weeks.|The branches told her by email.|She guessed from the sales.|قالت إنها وزنته أسبوعين ولم تعتمد على التقدير.
+?What is Mr. Cole's objection?|People may stop paying full price.|The bags are too expensive to print.|Students will not come.|خاف أن ينتظر الناس حتى السابعة ليشتروا بسعر أقل.
+?How does she answer the question about allergies?|She accepts it and suggests a list.|She says it is not a problem.|She promises to ask a doctor about it first.|اعترفت بأنها لم تفكر في الأمر واقترحت قائمة مطبوعة.
+?What does she get at the end?|a one-month trial in three shops|permission for every branch|a bigger budget|وافق المدير على ثلاثة متاجر لمدة شهر ثم مراجعة الأرقام.
++branch|فرع
++weighed|وزن
++surprise|مفاجأة
++full price|السعر الكامل
++daytime|النهار
++allergic|لديه حساسية
++printed|مطبوع
++brief|مختصر
+@business-06|Negotiating|التفاوض|تتفاوض على سعر: تعرف حدّك، وتطلب مقابلًا لكل تنازل، وتلخص الاتفاق.
+=Leila:usf, Mr. Brandt:ukm
+Mr. Brandt: Your cups are lovely, Leila, but eight pounds each is more than I can pay. | أكوابك جميلة يا ليلى، لكن ثمانية جنيهات للكوب أكثر مما أستطيع دفعه.
+Leila: What price did you have in mind? | ما السعر الذي كنت تفكر فيه؟
+Mr. Brandt: Five. The factory in my catalog sells them for four. | خمسة. المصنع الذي في دليلي يبيعها بأربعة.
+Leila: Those are made by machine. Mine are made by hand, and no two are the same. | تلك تصنعها آلة. أكوابي مصنوعة يدويًا، ولا يتشابه منها اثنان.
+Mr. Brandt: My customers do like that. Still, five would make it easy. | زبائني يحبون ذلك فعلًا. ومع ذلك فالخمسة تسهّل الأمر.
+Leila: At five I'd lose money. How many would you take? | بخمسة سأخسر. كم كوبًا ستأخذ؟
+Mr. Brandt: Fifty, to begin with. | خمسين كبداية.
+Leila: If you took two hundred, I could come down to seven. | لو أخذت مئتين، يمكنني النزول إلى سبعة.
+Mr. Brandt: Two hundred is a lot of cups to keep in my little shop. | مئتا كوب كثيرة على متجري الصغير.
+Leila: You wouldn't have to keep them. I can deliver fifty every three months. | لن تضطر إلى تخزينها. يمكنني توصيل خمسين كل ثلاثة أشهر.
+Mr. Brandt: That changes things. Six and a half? | هذا يغيّر الأمر. ستة ونصف؟
+Leila: Six and a half, if you pay for each delivery in advance. | ستة ونصف، إذا دفعت ثمن كل دفعة مقدمًا.
+Mr. Brandt: You drive a hard bargain. In advance it is. | أنت مفاوضة صعبة. ليكن مقدمًا.
+Leila: Let me sum up: two hundred cups, six fifty each, four deliveries, paid in advance. | دعني ألخص: مئتا كوب، بستة ونصف للكوب، على أربع دفعات، مدفوعة مقدمًا.
+Mr. Brandt: And the first fifty arrive before the holidays? | والخمسون الأولى تصل قبل العطلة؟
+Leila: By the tenth of December. I'll put it all in writing tonight. | قبل العاشر من ديسمبر. سأكتب كل ذلك الليلة.
+*What price did you have in mind?|ما السعر الذي كنت تفكر فيه؟
+*At five I'd lose money.|بخمسة سأخسر.
+*How many would you take?|كم ستأخذ؟
+*I could come down to|يمكنني النزول إلى
+*That changes things.|هذا يغيّر الأمر.
+*in advance|مقدمًا
+*Let me sum up|دعني ألخص
+*I'll put it all in writing|سأكتب كل ذلك
+>You make something by hand and a shop owner wants a lower price; the tutor is the shop owner.
+?Why does Leila ask how many cups he wants?|A larger order lets her lower the price.|She has only fifty cups left.|She wants to find out how big his shop is.|ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا.
+?What problem does Mr. Brandt have with two hundred cups?|He has no space for them.|They would break in the post.|His customers prefer glass.|متجره صغير لا يتسع لها.
+?What does Leila get in return for the final price?|payment before each delivery|a full page in his new catalog|a longer contract|قبلت ستة ونصف بشرط الدفع مقدمًا.
+?Why does she repeat everything at the end?|to make sure both understand the deal|to ask for more money|to end the call politely|تلخيص الاتفاق ثم كتابته يمنعان سوء الفهم.
++factory|مصنع
++catalog|دليل المنتجات
++by hand|يدويًا
++deliver|يوصل
++delivery|توصيل
++bargain|صفقة
++holidays|العطلة
++deliveries|دفعات توصيل
+@business-07|Handling complaints|التعامل مع الشكاوى|تهدّئ عميلًا غاضبًا: تستمع وتعتذر وتعطيه حلًا وموعدًا.
+=Mrs. Hale:usf, Omar:ym
+Mrs. Hale: This is the third time I've called about the same washing machine. | هذه ثالث مرة أتصل فيها بخصوص الغسالة نفسها.
+Omar: I'm sorry, Mrs. Hale. Three calls is two too many. What is it doing now? | آسف يا سيدة هيل. ثلاث مكالمات كثيرة، كان ينبغي أن تكفي واحدة. ماذا تفعل الغسالة الآن؟
+Mrs. Hale: It stops in the middle, full of water, with my children's uniforms inside. | تتوقف في المنتصف وهي ممتلئة بالماء، وداخلها ملابس أولادي المدرسية.
+Omar: That must be so frustrating, especially on a school night. | لا بد أن ذلك محبط جدًا، ولا سيما في ليلة مدرسة.
+Mrs. Hale: Your colleague told me to turn it off and on. I'm not stupid, you know. | طلب مني زميلك أن أطفئها وأشغلها. لست غبية كما تعلم.
+Omar: Of course not. You've already done that, so I won't ask you again. | بالطبع لا. لقد فعلت ذلك، فلن أطلبه منك مرة أخرى.
+Mrs. Hale: Good. What will you do instead? | جيد. ماذا ستفعل إذن؟
+Omar: First, I can tell you how to let the water out safely tonight. | أولًا، يمكنني أن أشرح لك كيف تُخرجين الماء بأمان الليلة.
+Mrs. Hale: That would help. The clothes are swimming in there. | هذا سيفيدني. الملابس تسبح هناك.
+Omar: Second, I'm sending an engineer, not a phone call. Is tomorrow before ten all right? | ثانيًا، سأرسل إليك مهندسًا، لا مكالمة. هل يناسبك غدًا قبل العاشرة؟
+Mrs. Hale: Before nine would be better. I work. | قبل التاسعة أفضل. عندي عمل.
+Omar: Eight fifteen, then. If he can't fix it, we'll replace the machine. | الثامنة والربع إذن. وإن لم يستطع إصلاحها فسنستبدل الغسالة.
+Mrs. Hale: Can I have that in writing? | هل أحصل على ذلك مكتوبًا؟
+Omar: You'll get a message in two minutes, with my name and direct number. | ستصلك رسالة خلال دقيقتين، فيها اسمي ورقمي المباشر.
+Mrs. Hale: Well. That's the first useful answer I've had all week. | حسنًا. هذا أول جواب مفيد أسمعه طوال الأسبوع.
+Omar: I'll call you myself at nine to make sure it's working. Now, about that water. | سأتصل بك بنفسي في التاسعة لأتأكد من أنها تعمل. والآن، بخصوص ذلك الماء.
+*What is it doing now?|ماذا يحدث الآن؟
+*That must be so frustrating|لا بد أن ذلك محبط جدًا
+*I won't ask you again|لن أطلبه منك مرة أخرى
+*That would help.|هذا سيفيدني.
+*I'm sending an engineer|سأرسل مهندسًا
+*we'll replace the machine|سنستبدل الجهاز
+*Can I have that in writing?|هل أحصل على ذلك مكتوبًا؟
+*to make sure it's working|لأتأكد من أنه يعمل
+>A customer is angry because a product has failed for the third time; the tutor is the angry customer.
+?Why is Mrs. Hale especially angry?|She has called twice before.|The machine is brand new.|The engineer came two hours late.|هذه مكالمتها الثالثة عن المشكلة نفسها.
+?What does Omar avoid doing?|asking her to repeat a step|giving her his name|offering a time|لم يطلب منها إطفاء الجهاز وتشغيله مرة أخرى لأنها فعلت ذلك.
+?What happens if the repair fails?|She gets another machine.|She gets all of her money back.|She must call again.|وعدها بأن يستبدلوا الغسالة.
+?What makes his promise easier to trust?|He sends it in writing with his number.|He speaks very quickly.|He blames a colleague for the first mistake.|أرسل الوعد مكتوبًا مع اسمه ورقمه المباشر.
++washing machine|غسالة
++uniforms|ملابس مدرسية موحدة
++frustrating|محبط
++colleague|زميل
++instead|بدلًا من ذلك
++engineer|مهندس
++replace|يستبدل
++direct number|رقم مباشر
+@business-08|Reports and numbers|التقارير والأرقام|تصف أرقامًا وتغيرها في تقرير شفهي، وتفرّق بين الرقم وسببه.
+=Dina:yf, Mr. Ross:usm
+Mr. Ross: You have the March figures? Give me the short version. | هل معك أرقام مارس؟ أعطيني النسخة المختصرة.
+Dina: Sales went up by twelve percent compared with February. | ارتفعت المبيعات اثني عشر بالمئة مقارنة بفبراير.
+Mr. Ross: Excellent! The new ad is working. | ممتاز! الإعلان الجديد ناجح.
+Dina: I'd be careful there. The ad only started on the twenty-eighth. | سأكون حذرة هنا. لم يبدأ الإعلان إلا في الثامن والعشرين.
+Mr. Ross: Then where did the twelve percent come from? | فمن أين جاءت الاثنا عشر بالمئة إذن؟
+Dina: Mostly from one customer. A school bought three hundred desks. | معظمها من عميل واحد. اشترت مدرسة ثلاثمئة مكتب.
+Mr. Ross: And without the school? | ومن دون المدرسة؟
+Dina: Without it, sales fell slightly, by about two percent. | من دونها انخفضت المبيعات قليلًا، بنحو اثنين بالمئة.
+Mr. Ross: That's a very different story. | هذه قصة مختلفة تمامًا.
+Dina: It is. That's why I put both numbers on the first page. | نعم. لذلك وضعت الرقمين معًا في الصفحة الأولى.
+Mr. Ross: What about returns? | وماذا عن المرتجعات؟
+Dina: They doubled, from eleven to twenty-two. Most were the gray chair. | تضاعفت من أحد عشر إلى اثنين وعشرين. ومعظمها الكرسي الرمادي.
+Mr. Ross: Do we know why? | هل نعرف السبب؟
+Dina: One leg is shorter than the others. I sat on it. It rocks. | إحدى أرجله أقصر من البقية. جلست عليه، وهو يهتز.
+Mr. Ross: Stop selling it today, and call the factory. | أوقفي بيعه اليوم واتصلي بالمصنع.
+Dina: I already have. The new ones should arrive on Monday. | اتصلت بالفعل. من المفترض أن تصل الكراسي الجديدة يوم الاثنين.
+*went up by twelve percent|ارتفع اثني عشر بالمئة
+*compared with|مقارنة بـ
+*I'd be careful there.|سأكون حذرًا هنا.
+*fell slightly|انخفض قليلًا
+*That's a very different story.|هذه قصة مختلفة تمامًا.
+*They doubled|تضاعفت
+*Do we know why?|هل نعرف السبب؟
+*should arrive on Monday|من المفترض أن يصل يوم الاثنين
+>You report last month's sales to your manager, who jumps to conclusions; the tutor is the manager.
+?Why can't the ad explain the rise?|It began at the end of the month.|It was too expensive.|It was for a completely different product.|بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله.
+?What really caused the twelve percent?|one large order from a school|many small orders|a lower price|اشترت مدرسة واحدة ثلاثمئة مكتب.
+?What would have happened without that order?|Sales would have dropped a little.|Sales would have doubled.|Sales would have stayed exactly the same.|من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة.
+?How did Dina find the fault in the chair?|She tried it herself.|A customer wrote to her.|The factory told her.|قالت إنها جلست عليه ووجدته يهتز.
++figures|أرقام
++percent|بالمئة
++ad|إعلان
++slightly|قليلًا
++returns|مرتجعات
++doubled|تضاعف
++shorter|أقصر
++compared|بالمقارنة
+@business-09|Job interviews|مقابلات العمل|تجيب عن أسئلة المقابلة بمثال حقيقي، وتذكر ضعفك بصدق، وتسأل سؤالًا ذكيًا.
+=Ms. Okafor:ukf, Yusuf:usm
+Ms. Okafor: Thanks for coming in, Yusuf. Rather than walk me through your résumé, tell me about a day that went badly. | شكرًا على حضورك يا يوسف. بدل أن تعرض عليّ سيرتك الذاتية، حدثني عن يوم سار بشكل سيئ.
+Yusuf: That's an unusual way to start. Let me think of an honest one. | بداية غير مألوفة. دعني أفكر في مثال صادق.
+Ms. Okafor: Take your time. | خذ وقتك.
+Yusuf: Two years ago, I sent a delivery of medicine to the wrong clinic, forty kilometers away. | قبل سنتين أرسلت شحنة أدوية إلى العيادة الخطأ، على بعد أربعين كيلومترًا.
+Ms. Okafor: What had gone wrong, exactly? | ما الذي حدث بالضبط؟
+Yusuf: Two clinics had almost the same name, and I trusted my memory instead of the code. | كان لعيادتين الاسم نفسه تقريبًا، فوثقت بذاكرتي بدل الرمز.
+Ms. Okafor: And how did you handle it? | وكيف تعاملت مع الأمر؟
+Yusuf: I told my manager before anyone noticed, then drove there and moved the boxes myself. | أخبرت مديري قبل أن يلاحظ أحد، ثم قدت إلى هناك ونقلت الصناديق بنفسي.
+Ms. Okafor: Plenty of people would have kept quiet. | كثيرون كانوا سيلزمون الصمت.
+Yusuf: I was tempted, frankly. But someone was waiting for that medicine. | راودني ذلك بصراحة. لكن هناك من كان ينتظر ذلك الدواء.
+Ms. Okafor: What has changed since then? | وما الذي تغيّر منذ ذلك الوقت؟
+Yusuf: I wrote a rule for the whole team: read the code aloud before the van leaves. We haven't had a mix-up since. | وضعت قاعدة للفريق كله: اقرأ الرمز بصوت عالٍ قبل خروج الشاحنة. ولم يحدث التباس منذ ذلك الحين.
+Ms. Okafor: Where would you say you still fall short? | وفيمَ ترى أنك ما زلت مقصّرًا؟
+Yusuf: I find it hard to hand work over. I tend to check things that other people have already checked. | يصعب عليّ تسليم العمل لغيري. أميل إلى مراجعة ما راجعه الآخرون.
+Ms. Okafor: At least you know it. Do you have any questions for me? | على الأقل أنت تدرك ذلك. هل لديك أسئلة لي؟
+Yusuf: Yes. What made the last person leave this job? | نعم. ما الذي جعل من سبقني يترك هذه الوظيفة؟
+Ms. Okafor: That's a brave question. The hours, mostly. We've changed the shifts since then, and I'll show you how. | سؤال جريء. ساعات العمل في الغالب. لقد غيّرنا الورديات منذ ذلك الوقت، وسأريك كيف.
+*Take your time.|خذ وقتك.
+*Let me think of an honest one.|دعني أفكر في مثال صادق.
+*how did you handle it?|كيف تعاملت مع الأمر؟
+*What has changed since then?|ما الذي تغيّر منذ ذلك الوقت؟
+*fall short|يقصّر
+*I find it hard to|يصعب عليّ أن
+*I tend to|أميل إلى
+*Do you have any questions for me?|هل لديك أسئلة لي؟
+>You are at an interview for a job you really want, and you must describe a mistake you once made; the tutor is the interviewer.
+?Why did the delivery go to the wrong clinic?|Yusuf relied on his memory.|The code was printed badly.|The driver got lost.|تشابه الاسمان فوثق بذاكرته بدل قراءة الرمز.
+?What does his story mainly show about him?|He admits mistakes and prevents them.|He works faster than others.|He knows every street in the area very well.|أخبر مديره فورًا ثم وضع قاعدة تمنع تكرار الخطأ.
+?What weakness does he describe?|He struggles to let others finish work.|He is often late for his shifts.|He gets nervous with clients.|قال إنه يعيد مراجعة ما راجعه غيره ويصعب عليه تسليم العمل.
+?How does Ms. Okafor react to his question?|She answers it openly.|She refuses to discuss it.|She says it is rude.|وصفته بالجريء ثم أخبرته بالسبب الحقيقي وما تغير.
++delivery|شحنة
++clinic|عيادة
++code|رمز
++tempted|راوده الأمر
++frankly|بصراحة
++mix-up|التباس
++shifts|ورديات
++brave|جريء
+@business-10|Working with a team abroad|العمل مع فريق في بلد آخر|تتعامل مع اختلاف التوقيت والأسلوب بين فريقين، وتسأل بدل أن تفترض.
+=Rania:usf, Kenji:ym
+Rania: Kenji, can I ask you something a little awkward? | هل أسألك عن أمر محرج قليلًا يا كينجي؟
+Kenji: Please do. I'd rather hear it from you than guess. | تفضلي. أفضّل أن أسمعه منك على أن أخمّن.
+Rania: On Tuesday I asked whether the first of May was possible, and you said, "It may be a little difficult." | سألت يوم الثلاثاء هل الأول من مايو ممكن، فقلت: «قد يكون صعبًا بعض الشيء».
+Kenji: I remember. | أتذكر.
+Rania: My team heard, "Difficult, but yes." We've already told the client. | فهم فريقي: «صعب، لكن نعم». وقد أبلغنا العميل بالفعل.
+Kenji: Ah. I'm afraid I meant no. | آه. أخشى أنني كنت أقصد لا.
+Rania: That's what I was beginning to suspect. Why didn't you simply say so? | هذا ما بدأت أشك فيه. لماذا لم تقلها ببساطة؟
+Kenji: There were eleven people on the call. In my office, a flat no in front of everyone sounds harsh. | كان في المكالمة أحد عشر شخصًا. في مكتبي تبدو كلمة لا الصريحة أمام الجميع قاسية.
+Rania: And in mine, silence after a question counts as agreement. We were bound to collide. | وفي مكتبي يُعد الصمت بعد السؤال موافقة. كان لا بد أن نصطدم.
+Kenji: Could we agree on something simple? Next time, ask me for a date instead of a yes. | هل نتفق على شيء بسيط؟ في المرة القادمة اطلبي مني تاريخًا بدل نعم.
+Rania: So not "Can you do it?" but "When can you do it?" | أي ليس «هل يمكنك؟» بل «متى يمكنك؟»
+Kenji: That way I can be honest without refusing anyone. | هكذا أكون صادقًا دون أن أرفض أحدًا.
+Rania: I like that. And I'll write to you privately before big meetings. | يعجبني ذلك. وسأراسلك على انفراد قبل الاجتماعات الكبيرة.
+Kenji: It would also help if we moved the call. It's nine at night here, and my daughter wants her story. | سيساعد أيضًا أن نغيّر موعد المكالمة. الساعة هنا التاسعة ليلًا، وابنتي تنتظر حكايتها.
+Rania: You should have told us months ago! | كان عليك أن تخبرنا منذ أشهر!
+Kenji: I did. I said the hour was "interesting". | أخبرتكم. قلت إن الموعد «مثير للاهتمام».
+Rania: Right. I'm going to need a dictionary for you. Now then: when can you do it? | حسنًا. سأحتاج إلى قاموس خاص بك. والآن: متى يمكنك إنجازه؟
+Kenji: The twentieth of May, and that's a real yes. | العشرين من مايو، وهذه نعم حقيقية.
+*can I ask you something a little awkward?|هل أسألك عن أمر محرج قليلًا؟
+*It may be a little difficult.|قد يكون صعبًا بعض الشيء.
+*I'm afraid I meant no.|أخشى أنني كنت أقصد لا.
+*Why didn't you simply say so?|لماذا لم تقلها ببساطة؟
+*counts as agreement|يُعد موافقة
+*Could we agree on something simple?|هل نتفق على شيء بسيط؟
+*It would also help if|سيساعد أيضًا أن
+*You should have told us|كان عليك أن تخبرنا
+>A colleague in another country gave you an unclear answer about a deadline; the tutor is that colleague and avoids saying no.
+?What did Kenji mean by "a little difficult"?|He was refusing politely.|He needed one more person.|He was agreeing with doubts.|قال لاحقًا I meant no، فالعبارة كانت رفضًا مهذبًا.
+?Why had Rania's team told the client?|They took his words as a yes.|Kenji had signed a contract.|The client had refused to wait any longer.|فهموا العبارة على أنها صعب لكن ممكن.
+?What do they decide to ask in future?|when the work can be done|who can do the work|whether everyone in the room agrees|السؤال عن التاريخ يسمح بجواب صادق دون رفض مباشر.
+?What does Kenji's word "interesting" really show?|The meeting time was bad for him.|He enjoyed the late calls.|The topic was new to him.|كانت شكوى مهذبة من موعد يقع في التاسعة ليلًا.
++awkward|محرج
++suspect|يشك في
++harsh|قاسٍ
++silence|صمت
++collide|يصطدم
++refusing|رفض
++privately|على انفراد
++dictionary|قاموس

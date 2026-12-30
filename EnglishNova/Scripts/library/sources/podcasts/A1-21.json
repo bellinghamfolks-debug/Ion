@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Grandma's First Message",
+  "titleAr": "أول رسالة من الجدة",
+  "lines": [
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "Luke? I'm holding the phone. Now what?",
+    "ar": "لوك؟ أنا أمسك الهاتف. ماذا أفعل الآن؟"
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "Open the chat with my name.",
+    "ar": "افتحي المحادثة التي باسمي."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "I see it. There's a photo of your ear.",
+    "ar": "أراها. هناك صورة لأذنك."
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "That's my face, Grandma. Now find the microphone.",
+    "ar": "هذا وجهي يا جدتي. الآن ابحثي عن الميكروفون."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "The little stick?",
+    "ar": "العصا الصغيرة؟"
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "Yes. Press it and don't let go.",
+    "ar": "نعم. اضغطي عليه ولا ترفعي إصبعك."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "I'm pressing. What do I say?",
+    "ar": "أنا أضغط. ماذا أقول؟"
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "Anything! Then lift your finger.",
+    "ar": "أي شيء! ثم ارفعي إصبعك."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "It's gone! Did I break it?",
+    "ar": "اختفت! هل أفسدته؟"
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "No, you sent it! I have it here.",
+    "ar": "لا، لقد أرسلتها! وصلتني."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "What does it say?",
+    "ar": "ماذا تقول؟"
+   },
+   {
+    "speaker": "Luke",
+    "voice": "young-male",
+    "text": "It says, \"What do I say? What do I say?\"",
+    "ar": "تقول: «ماذا أقول؟ ماذا أقول؟»."
+   },
+   {
+    "speaker": "Grandma",
+    "voice": "uk-female",
+    "text": "Well, that's me! Send me one back.",
+    "ar": "حسنًا، هذه أنا! أرسل لي واحدة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Grandma press?",
+    "choices": [
+     "the microphone",
+     "the photo",
+     "the red button"
+    ],
+    "answer": "the microphone",
+    "why": "طلب منها لوك أن تضغط على الميكروفون."
+   },
+   {
+    "q": "What does she think happens?",
+    "choices": [
+     "She breaks the phone.",
+     "The phone is ringing now.",
+     "Luke is angry."
+    ],
+    "answer": "She breaks the phone.",
+    "why": "سألت Did I break it?"
+   },
+   {
+    "q": "What is in the message?",
+    "choices": [
+     "What do I say?",
+     "Hello, Luke.",
+     "Good night."
+    ],
+    "answer": "What do I say?",
+    "why": "سجلت سؤالها دون أن تدري."
+   }
+  ],
+  "words": [
+   {
+    "en": "chat",
+    "ar": "محادثة"
+   },
+   {
+    "en": "press",
+    "ar": "اضغط"
+   },
+   {
+    "en": "let go",
+    "ar": "يفلت"
+   },
+   {
+    "en": "lift",
+    "ar": "ارفع"
+   },
+   {
+    "en": "sent",
+    "ar": "أرسل"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "Hugo Doesn't Speak",
+  "titleAr": "هوغو لا يتكلم",
+  "lines": [
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "Thank you for coming, Mr. Lang. I'm a little worried about Hugo.",
+    "ar": "شكرًا على مجيئك يا سيد لانغ. أنا قلقة قليلًا على هوغو."
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "Has he done something wrong?",
+    "ar": "هل ارتكب خطأ؟"
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "Not at all. But he hasn't spoken in class for two weeks.",
+    "ar": "أبدًا. لكنه لم يتكلم في الصف منذ أسبوعين."
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "That's strange. At home, he never stops!",
+    "ar": "هذا غريب. في البيت لا يتوقف أبدًا!"
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "Did anything happen two weeks ago?",
+    "ar": "هل حدث شيء قبل أسبوعين؟"
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "He lost a tooth. The front one.",
+    "ar": "فقد سنًا. السن الأمامية."
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "Oh! And how does he sound now?",
+    "ar": "آه! وكيف صار نطقه الآن؟"
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "He can't say S. His sister laughed at him.",
+    "ar": "لا يستطيع نطق السين. ضحكت عليه أخته."
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "I think you've found the problem.",
+    "ar": "أظن أنك وجدت المشكلة."
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "What should I do? Should I talk to him?",
+    "ar": "ماذا أفعل؟ هل أتحدث معه؟"
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "Maybe we should both listen first. I have an idea for tomorrow.",
+    "ar": "ربما علينا أن نستمع كلانا أولًا. لدي فكرة للغد."
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "What is it?",
+    "ar": "ما هي؟"
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "I'll ask everyone with a missing tooth to stand up. It's half the class.",
+    "ar": "سأطلب من كل من فقد سنًا أن يقف. إنهم نصف الصف."
+   },
+   {
+    "speaker": "Mr. Lang",
+    "voice": "uk-male",
+    "text": "He'll love that.",
+    "ar": "سيحب ذلك."
+   },
+   {
+    "speaker": "Teacher",
+    "voice": "us-female",
+    "text": "And I'll stand up too. I lost mine on a bicycle.",
+    "ar": "وسأقف أنا أيضًا. فقدت سني وأنا على دراجة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the teacher worried about?",
+    "choices": [
+     "Hugo is silent in class.",
+     "Hugo is often late.",
+     "Hugo fights with his sister."
+    ],
+    "answer": "Hugo is silent in class.",
+    "why": "لم يتكلم في الصف منذ أسبوعين."
+   },
+   {
+    "q": "What is the real reason?",
+    "choices": [
+     "He is shy about his tooth.",
+     "He doesn't like the teacher.",
+     "He is always tired."
+    ],
+    "answer": "He is shy about his tooth.",
+    "why": "فقد سنه الأمامية وضحكت عليه أخته."
+   },
+   {
+    "q": "What is the teacher's idea?",
+    "choices": [
+     "to show he is not the only one",
+     "to send him to a dentist",
+     "to speak to his sister"
+    ],
+    "answer": "to show he is not the only one",
+    "why": "سيقف كل من فقد سنًا، وهم نصف الصف."
+   }
+  ],
+  "words": [
+   {
+    "en": "worried about",
+    "ar": "قلق على"
+   },
+   {
+    "en": "tooth",
+    "ar": "سن"
+   },
+   {
+    "en": "laughed at",
+    "ar": "ضحك على"
+   },
+   {
+    "en": "should",
+    "ar": "ينبغي"
+   },
+   {
+    "en": "missing",
+    "ar": "مفقود"
+   }
+  ]
+ },
+ "log": []
+}

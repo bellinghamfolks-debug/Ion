@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Presenting an idea",
+  "titleAr": "عرض فكرة",
+  "lines": [
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "Thank you for your time. I'll be brief: we throw away forty kilos of bread every night.",
+    "ar": "شكرًا على وقتكم. سأختصر: نرمي أربعين كيلوغرامًا من الخبز كل ليلة."
+   },
+   {
+    "speaker": "Mr. Cole",
+    "voice": "us-male",
+    "text": "Forty? I thought it was closer to ten.",
+    "ar": "أربعين؟ كنت أظنها أقرب إلى عشرة."
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "I weighed it for two weeks. Here are the numbers, branch by branch.",
+    "ar": "وزنته أسبوعين. هذه هي الأرقام لكل فرع."
+   },
+   {
+    "speaker": "Janet",
+    "voice": "uk-female",
+    "text": "And you have an idea for fixing that?",
+    "ar": "ولديكِ فكرة لحل ذلك؟"
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "I do. After seven, we sell a surprise bag at one third of the price.",
+    "ar": "نعم. بعد السابعة نبيع كيس مفاجآت بثلث السعر."
+   },
+   {
+    "speaker": "Mr. Cole",
+    "voice": "us-male",
+    "text": "Won't people simply wait until seven and stop paying full price?",
+    "ar": "ألن ينتظر الناس حتى السابعة ويتوقفوا عن دفع السعر الكامل؟"
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "That was my first worry too, so I tested it in one shop.",
+    "ar": "كان ذلك أول ما أقلقني أيضًا، لذا جربته في متجر واحد."
+   },
+   {
+    "speaker": "Janet",
+    "voice": "uk-female",
+    "text": "What happened to the daytime sales?",
+    "ar": "ماذا حدث لمبيعات النهار؟"
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "They stayed the same. The evening customers were mostly students who had never come in before.",
+    "ar": "بقيت كما هي. كان معظم زبائن المساء طلابًا لم يدخلوا المتجر من قبل."
+   },
+   {
+    "speaker": "Mr. Cole",
+    "voice": "us-male",
+    "text": "How much would it cost us to run this everywhere?",
+    "ar": "كم سيكلفنا تطبيق هذا في كل مكان؟"
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "Almost nothing: paper bags and ten minutes of work at closing time.",
+    "ar": "لا شيء تقريبًا: أكياس ورقية وعشر دقائق عمل عند الإغلاق."
+   },
+   {
+    "speaker": "Janet",
+    "voice": "uk-female",
+    "text": "And if a bag has something a customer is allergic to?",
+    "ar": "وماذا لو كان في الكيس شيء لدى الزبون حساسية منه؟"
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "Good point. I hadn't thought of that. We could put a printed list in every bag.",
+    "ar": "ملاحظة مهمة. لم أفكر في ذلك. يمكننا وضع قائمة مطبوعة في كل كيس."
+   },
+   {
+    "speaker": "Mr. Cole",
+    "voice": "us-male",
+    "text": "Printed, and read aloud if someone asks. My brother can't see small print.",
+    "ar": "مطبوعة، وتُقرأ لمن يطلب. أخي لا يستطيع رؤية الخط الصغير."
+   },
+   {
+    "speaker": "Mariam",
+    "voice": "young-female",
+    "text": "Agreed. May I try it in three shops for a month?",
+    "ar": "متفقون. هل لي أن أجربه في ثلاثة متاجر لمدة شهر؟"
+   },
+   {
+    "speaker": "Mr. Cole",
+    "voice": "us-male",
+    "text": "Three shops, one month. Then bring me the numbers again.",
+    "ar": "ثلاثة متاجر، شهر واحد. ثم أحضري لي الأرقام مرة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Mariam know how much bread is wasted?",
+    "choices": [
+     "She weighed it for two weeks.",
+     "The branches told her by email.",
+     "She guessed from the sales."
+    ],
+    "answer": "She weighed it for two weeks.",
+    "why": "قالت إنها وزنته أسبوعين ولم تعتمد على التقدير."
+   },
+   {
+    "q": "What is Mr. Cole's objection?",
+    "choices": [
+     "People may stop paying full price.",
+     "The bags are too expensive to print.",
+     "Students will not come."
+    ],
+    "answer": "People may stop paying full price.",
+    "why": "خاف أن ينتظر الناس حتى السابعة ليشتروا بسعر أقل."
+   },
+   {
+    "q": "How does she answer the question about allergies?",
+    "choices": [
+     "She accepts it and suggests a list.",
+     "She says it is not a problem.",
+     "She promises to ask a doctor about it first."
+    ],
+    "answer": "She accepts it and suggests a list.",
+    "why": "اعترفت بأنها لم تفكر في الأمر واقترحت قائمة مطبوعة."
+   },
+   {
+    "q": "What does she get at the end?",
+    "choices": [
+     "a one-month trial in three shops",
+     "permission for every branch",
+     "a bigger budget"
+    ],
+    "answer": "a one-month trial in three shops",
+    "why": "وافق المدير على ثلاثة متاجر لمدة شهر ثم مراجعة الأرقام."
+   }
+  ],
+  "words": [
+   {
+    "en": "branch",
+    "ar": "فرع"
+   },
+   {
+    "en": "weighed",
+    "ar": "وزن"
+   },
+   {
+    "en": "surprise",
+    "ar": "مفاجأة"
+   },
+   {
+    "en": "full price",
+    "ar": "السعر الكامل"
+   },
+   {
+    "en": "daytime",
+    "ar": "النهار"
+   },
+   {
+    "en": "allergic",
+    "ar": "لديه حساسية"
+   },
+   {
+    "en": "printed",
+    "ar": "مطبوع"
+   },
+   {
+    "en": "brief",
+    "ar": "مختصر"
+   }
+  ],
+  "goalAr": "تعرض فكرة في دقيقتين: المشكلة ثم الحل ثم الأرقام، وترد على اعتراض.",
+  "phrases": [
+   {
+    "en": "I'll be brief",
+    "ar": "سأختصر"
+   },
+   {
+    "en": "Here are the numbers",
+    "ar": "هذه هي الأرقام"
+   },
+   {
+    "en": "That was my first worry too",
+    "ar": "كان ذلك أول ما أقلقني أيضًا"
+   },
+   {
+    "en": "I tested it",
+    "ar": "جربته"
+   },
+   {
+    "en": "How much would it cost us",
+    "ar": "كم سيكلفنا"
+   },
+   {
+    "en": "Good point.",
+    "ar": "ملاحظة مهمة."
+   },
+   {
+    "en": "I hadn't thought of that.",
+    "ar": "لم أفكر في ذلك."
+   },
+   {
+    "en": "May I try it",
+    "ar": "هل لي أن أجربه"
+   }
+  ],
+  "roleplay": "You have two minutes to present an idea that saves your company money; the tutor is a manager who asks hard questions."
+ },
+ "log": []
+}

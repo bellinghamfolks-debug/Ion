@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Not Now",
+  "titleAr": "ليس الآن",
+  "lines": [
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "I've put it all on one page. Since January I've taken over the training, and complaints have fallen by a third.",
+    "ar": "وضعت كل شيء في صفحة واحدة. توليت التدريب منذ يناير وانخفضت الشكاوى بمقدار الثلث."
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "I've read it. It's impressive, Samir, and I'm not going to argue with a single number.",
+    "ar": "قرأتها. إنها مثيرة للإعجاب يا سمير، ولن أجادل في رقم واحد منها."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "Then I'd like my salary to reflect it. I'm asking for eight percent.",
+    "ar": "إذن أود أن يعكس راتبي ذلك. أطلب ثمانية بالمئة."
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "You deserve it. Unfortunately, the answer is \"not now\".",
+    "ar": "أنت تستحقها. للأسف الجواب «ليس الآن»."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "I appreciate your honesty. Could you help me understand what \"not now\" means?",
+    "ar": "أقدّر صراحتك. هل يمكنك أن توضحي لي ما معنى «ليس الآن»؟"
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "The budget is frozen until the end of the quarter.",
+    "ar": "الميزانية مجمدة حتى نهاية الربع."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "So the obstacle is the date, rather than my work?",
+    "ar": "إذن العائق هو التاريخ لا عملي؟"
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "Entirely the date.",
+    "ar": "التاريخ تمامًا."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "In that case, could we agree on what happens on the first of April?",
+    "ar": "في هذه الحالة، هل يمكننا أن نتفق على ما سيحدث في الأول من أبريل؟"
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "We can certainly look at it again in the spring.",
+    "ar": "يمكننا بالتأكيد أن ننظر فيه مجددًا في الربيع."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "\"Look at it again\" worries me a little. I've heard that sentence every spring for three years.",
+    "ar": "عبارة «ننظر فيه مجددًا» تقلقني قليلًا. أسمع هذه الجملة كل ربيع منذ ثلاث سنوات."
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "Have you really? From me?",
+    "ar": "حقًا؟ مني أنا؟"
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "Twice from you. I'm not complaining. I'd simply like it to be a decision this time and not a season.",
+    "ar": "مرتين منك. لست أشتكي. أود فقط أن يكون قرارًا هذه المرة لا فصلًا من السنة."
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "That's fair. Suppose I put it in writing: eight percent from April, provided that the freeze is lifted.",
+    "ar": "هذا عادل. لنفترض أنني كتبته: ثمانية بالمئة من أبريل بشرط رفع التجميد."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "And if it isn't lifted?",
+    "ar": "وإن لم يُرفع؟"
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "Then five days of extra leave until it is. That comes out of a different pocket.",
+    "ar": "إذن خمسة أيام إجازة إضافية حتى يُرفع. هذه من جيب آخر."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "us-male",
+    "text": "I'd be happy with that. Shall I draft the email, so that you only have to press Send?",
+    "ar": "يسعدني ذلك. هل أكتب مسودة الرسالة بحيث لا يبقى عليك إلا أن تضغطي إرسال؟"
+   },
+   {
+    "speaker": "Director",
+    "voice": "uk-female",
+    "text": "Now I see why the complaints have gone down.",
+    "ar": "الآن أفهم لماذا انخفضت الشكاوى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Samir's main evidence?",
+    "choices": [
+     "a drop in the number of complaints",
+     "a letter from a satisfied client",
+     "a better offer from another company"
+    ],
+    "answer": "a drop in the number of complaints",
+    "why": "انخفضت الشكاوى بمقدار الثلث منذ تولى التدريب."
+   },
+   {
+    "q": "How does he respond to \"not now\"?",
+    "choices": [
+     "He asks for a precise condition and date.",
+     "He threatens to leave the company.",
+     "He lowers his request at once."
+    ],
+    "answer": "He asks for a precise condition and date.",
+    "why": "سأل عن معنى العبارة وعما سيحدث في الأول من أبريل."
+   },
+   {
+    "q": "What happens if the freeze continues?",
+    "choices": [
+     "He receives extra days off.",
+     "He gets a smaller increase.",
+     "He must apply again next year."
+    ],
+    "answer": "He receives extra days off.",
+    "why": "خمسة أيام إجازة إضافية حتى يُرفع التجميد."
+   }
+  ],
+  "words": [
+   {
+    "en": "deserve",
+    "ar": "يستحق"
+   },
+   {
+    "en": "budget",
+    "ar": "ميزانية"
+   },
+   {
+    "en": "obstacle",
+    "ar": "عائق"
+   },
+   {
+    "en": "provided that",
+    "ar": "بشرط أن"
+   },
+   {
+    "en": "draft",
+    "ar": "يكتب مسودة"
+   }
+  ]
+ },
+ "log": []
+}

@@ -42,14 +42,17 @@ enum LessonDuration {
         lock.lock()
         if let cached = cache[lesson.id] { lock.unlock(); return cached }
         lock.unlock()
-        var total = lesson.exercises.reduce(0) { $0 + seconds(for: $1) }
+        var total: Double = lesson.exercises.reduce(0.0) { $0 + seconds(for: $1) }
         var graded = Double(lesson.exercises.filter { $0.type.isGraded }.count)
         // Practice items the player adds (matching, true/false, listen-and-type,
-        // dictation) when the lesson has enough words; kept in step with
+        // dictation, four spoken items, a sentence to understand and guided
+        // translation) when the lesson has enough words; kept in step with
         // Scripts/lesson_duration.py.
         if lesson.vocabulary.count >= 3 {
-            total += 32 + 8 + 16 + 38
-            graded += 4
+            let translations = Double(guidedTranslations(forLessonID: lesson.id))
+            let added: Double = 204  // 32 + 8 + 16 + 38 + 4 × 24 + 14
+            total += added + translations * 20
+            graded += 9 + translations
         }
         // A short correction round for the items a learner usually misses.
         total += graded * 0.12 * 12
@@ -57,6 +60,15 @@ enum LessonDuration {
         cache[lesson.id] = total
         lock.unlock()
         return total
+    }
+
+    /// Guided translation items the player adds, by level.
+    static func guidedTranslations(forLessonID id: String) -> Int {
+        switch id.prefix(2) {
+        case "b2", "c1": return 2
+        case "a2", "b1": return 1
+        default: return 0  // A0 and A1 lessons already have four translation items of their own
+        }
     }
 
     // MARK: Personal pace

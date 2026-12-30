@@ -1,0 +1,332 @@
+@B2-10|Swap Sides|تبادل المواقف
+=Ms. Farrow:ukf, Mr. Bakker:usm
+Ms. Farrow: I'd ban phones from the building tomorrow. Last week a boy tried to photograph his exam with one while I was holding it. | لو كان الأمر بيدي لحظرت الهواتف في المبنى غدًا. الأسبوع الماضي حاول ولد تصوير امتحانه بهاتف وأنا أمسك الورقة.
+Mr. Bakker: And I'm the father who needs to know that his daughter got off the bus. | وأنا الأب الذي يحتاج إلى أن يعرف أن ابنته نزلت من الحافلة.
+Ms. Farrow: We've been round this twice. Shall we try something? You argue my side, and I'll argue yours. | دُرنا في هذا مرتين. هل نجرب شيئًا؟ دافع أنت عن موقفي وأدافع أنا عن موقفك.
+Mr. Bakker: All right. As a teacher, I'm competing with a machine built by thousands of engineers to be more interesting than I am. | حسنًا. بصفتي معلمة، أنا أنافس آلة بناها آلاف المهندسين لتكون أكثر إثارة مني.
+Ms. Farrow: Ouch. That's better than my version. | مؤلم. هذه أفضل من نسختي.
+Mr. Bakker: And it isn't a fair fight, because the machine never has a bad night's sleep. Your turn. | وليست معركة عادلة، لأن الآلة لا تعاني قلة النوم أبدًا. دورك.
+Ms. Farrow: As a parent, I carry a fear that I can't switch off. The phone isn't for her. It's for me. | بصفتي ولي أمر، أحمل خوفًا لا أستطيع إطفاءه. الهاتف ليس لها، بل لي أنا.
+Mr. Bakker: I wouldn't have admitted that. | ما كنت سأعترف بذلك.
+Ms. Farrow: Is it true? | هل هو صحيح؟
+Mr. Bakker: Mostly. She's fifteen, and she's never once missed the bus. | في الغالب. عمرها خمسة عشر عامًا ولم تفتها الحافلة مرة واحدة.
+Ms. Farrow: So what you need is one message in the morning, not six hours of access. | إذن ما تحتاج إليه رسالة واحدة في الصباح، لا ست ساعات من الاستخدام.
+Mr. Bakker: And what you need is for the thing to be out of reach, not out of the building. | وما تحتاجين إليه أن يكون الجهاز بعيدًا عن المتناول، لا خارج المبنى.
+Ms. Farrow: Which would be a box at the classroom door. | أي صندوق عند باب الصف.
+Mr. Bakker: There's one objection that neither of us has mentioned. Some students use a phone as a reading aid. | هناك اعتراض لم يذكره أي منا. بعض الطلاب يستعملون الهاتف أداة مساعدة على القراءة.
+Ms. Farrow: Then the rule has to say so in its first line, not in a footnote. | إذن يجب أن تنص القاعدة على ذلك في سطرها الأول، لا في حاشية.
+Mr. Bakker: I still think that I'm right, you know. I'm just no longer sure which side I'm on. | ما زلت أظن أنني على حق كما تعلمين. لكني لم أعد متأكدًا في أي صف أنا.
+?Why do they exchange positions?|Their discussion was going in circles.|They had forgotten their arguments.|The school had asked them to do it.|قالت إنهما دارا في الأمر مرتين.
+?What does the father realize about the phone?|It mainly calms his own worry.|His daughter hardly uses it.|It is too expensive to replace.|قالت المعلمة بلسانه إن الهاتف له هو، فوافق.
+?What compromise do they reach?|phones kept in a box by the door|phones allowed only at lunchtime|phones left at home every day|بعيدًا عن المتناول لا خارج المبنى، مع استثناء من يحتاجون إليه للقراءة.
++ban|يحظر
++competing|ينافس
++admitted|اعترف
++out of reach|بعيد عن المتناول
++objection|اعتراض
+@B2-11|My Old Boss|مديرتي السابقة
+=Nell:usf, Barbara:ukf
+Nell: Thanks for coming in, Barbara. This is a bit strange for me. | شكرًا على حضورك يا باربرا. هذا غريب عليّ قليلًا.
+Barbara: Stranger for me. I chose that chair you're sitting in. | وأغرب عليّ. أنا من اختار الكرسي الذي تجلسين عليه.
+Nell: It's extremely uncomfortable. | إنه غير مريح إطلاقًا.
+Barbara: That was the idea. It kept meetings short. | كانت تلك هي الفكرة. كان يُبقي الاجتماعات قصيرة.
+Nell: I want to talk about the Hansen project. The analysis was the best I've seen this year. | أريد أن أتحدث عن مشروع هانسن. كان التحليل أفضل ما رأيته هذا العام.
+Barbara: I'm waiting for the "but". | أنتظر كلمة «لكن».
+Nell: You taught me never to use it. You said that it erases everything that came before. | علمتني ألا أستعملها أبدًا. قلتِ إنها تمحو كل ما سبقها.
+Barbara: Did I? How irritating of me. | حقًا؟ كم كنت مزعجة.
+Nell: The analysis was excellent, and two of the younger people told me that they were afraid to ask you questions about it. | كان التحليل ممتازًا، وأخبرني اثنان من الأصغر سنًا أنهما خافا أن يسألاك عنه.
+Barbara: Afraid? Of me? What did I do? | خافا؟ مني؟ ماذا فعلت؟
+Nell: On the Tuesday, Kim asked what a term meant, and you said, "It's in the file." | يوم الثلاثاء سألت كيم عن معنى مصطلح فقلتِ: «إنه في الملف».
+Barbara: It was in the file. | كان في الملف فعلًا.
+Nell: It was. She went home thinking that she was stupid, and the mistake on page nine came from that. | نعم. وعادت إلى بيتها تظن أنها غبية، ومن هنا جاء خطأ الصفحة التاسعة.
+Barbara: I see. I used to say that to you as well, didn't I? | فهمت. كنت أقول لك ذلك أيضًا، أليس كذلك؟
+Nell: Quite often. I used to cry in the parking garage, and then I'd read the file. | كثيرًا. كنت أبكي في موقف السيارات ثم أقرأ الملف.
+Barbara: You might have told me. | كان بإمكانك أن تخبريني.
+Nell: I'm telling you now. What would make it easier for you to be asked? | أخبرك الآن. ما الذي يسهّل عليك أن يسألوك؟
+Barbara: A fixed hour, I think. I'm only sharp when I'm interrupted. And Nell? You're better at this than I was. | ساعة محددة على ما أظن. لا أكون حادة إلا حين أُقاطع. ونيل؟ أنتِ أبرع مني في هذا.
+?What is unusual about the situation?|Barbara used to be Nell's manager.|Nell has never met Barbara before.|The two women are related.|كانت باربرا مديرتها والآن انعكس الوضع.
+?How does Nell give the criticism?|She describes one incident and its effect.|She reads out an anonymous letter.|She compares Barbara with Kim.|ذكرت موقف يوم الثلاثاء وما نتج عنه.
+?What does Barbara propose?|a regular time for questions|a more comfortable chair|a new version of the whole file|اقترحت ساعة محددة لأنها تكون حادة حين تُقاطع.
++analysis|تحليل
++erases|يمحو
++term|مصطلح
++sharp|حاد
++interrupted|قوطع
+@B2-12|The Missing Sentence|الجملة المحذوفة
+=Ilse:ukf
+Ilse: For most of my life I translated letters for families who had been separated by a border. | ترجمت معظم حياتي رسائل لعائلات فرقتها الحدود.
+Ilse: People brought them to my kitchen table, and I read them aloud, one language in my eyes and another in my mouth. | كان الناس يحضرونها إلى طاولة مطبخي فأقرؤها بصوت عالٍ، لغة في عيني وأخرى في فمي.
+Ilse: I had one rule, and I'd inherited it from my teacher: you're a window, and a window has no opinions. | كانت لي قاعدة واحدة ورثتها عن معلمي: أنت نافذة، والنافذة لا رأي لها.
+Ilse: One autumn, a man called Josef brought me a letter from his brother, the first in nineteen years. | في أحد فصول الخريف أحضر لي رجل اسمه يوزف رسالة من أخيه، الأولى منذ تسع عشرة سنة.
+Ilse: He had put on a tie to hear it. | كان قد لبس ربطة عنق ليسمعها.
+Ilse: It was a warm letter. It was full of children, and a roof, and an apple tree. | كانت رسالة دافئة، مليئة بالأطفال وبسقف وبشجرة تفاح.
+Ilse: And then, near the end, there was a sentence that had been crossed out, though not very well. | ثم قرب النهاية كانت جملة مشطوبة، وإن لم تُشطب جيدًا.
+Ilse: "Mother asked for you every day, and we told her that you didn't care." | «كانت أمي تسأل عنك كل يوم، وكنا نقول لها إنك لا تهتم».
+Ilse: I had about two seconds. I left it out, and I went on to the apple tree. | كان لدي نحو ثانيتين. تركتها وتابعت إلى شجرة التفاح.
+Ilse: Josef cried, and he thanked me, and he paid me with a jar of honey that I couldn't eat. | بكى يوزف وشكرني ودفع لي مرطبان عسل لم أستطع أكله.
+Ilse: For a month I told myself that the brother had crossed it out, and that I'd only respected his wish. | ظللت شهرًا أقول لنفسي إن الأخ شطبها وإنني احترمت رغبته فحسب.
+Ilse: But if that had been the whole truth, I would have mentioned that something had been crossed out. | لكن لو كانت تلك هي الحقيقة كلها لذكرت أن شيئًا قد شُطب.
+Ilse: I took the honey back to him, and I told him what I'd done. | أعدت إليه العسل وأخبرته بما فعلت.
+Ilse: He didn't shout. He asked me to read it, the way it was written, and I did. | لم يصرخ. طلب مني أن أقرأها كما كُتبت ففعلت.
+Ilse: Then he said, "Thank you. I've known that for nineteen years. What I didn't know was that he was sorry." | ثم قال: «شكرًا. أعرف ذلك منذ تسع عشرة سنة. ما لم أكن أعرفه أنه نادم».
+Ilse: You see, I had thought that I was protecting him from the sentence. I'd kept from him the line drawn through it. | كما ترون، ظننت أنني أحميه من الجملة. وقد حجبت عنه الخط الذي يشطبها.
+?What was Ilse's professional rule?|to add no opinion of her own|to translate only happy news|to keep a copy of every letter|قال معلمها إن المترجم نافذة والنافذة لا رأي لها.
+?Why did she feel guilty?|She had hidden the omission from Josef.|She had accepted too much money.|She had misread the name of Josef's brother.|لو كانت أمينة لذكرت أن شيئًا قد شُطب.
+?What did the crossed-out sentence mean to Josef?|His brother regretted what had been said.|His mother had never asked for him.|His brother was still angry with him.|الخط الذي يشطب الجملة دله على ندم أخيه.
++separated|فُرّق
++inherited|ورث
++crossed out|مشطوب
++respected|احترم
++protecting|يحمي
+@B2-13|Not Now|ليس الآن
+=Samir:usm, Director:ukf
+Samir: I've put it all on one page. Since January I've taken over the training, and complaints have fallen by a third. | وضعت كل شيء في صفحة واحدة. توليت التدريب منذ يناير وانخفضت الشكاوى بمقدار الثلث.
+Director: I've read it. It's impressive, Samir, and I'm not going to argue with a single number. | قرأتها. إنها مثيرة للإعجاب يا سمير، ولن أجادل في رقم واحد منها.
+Samir: Then I'd like my salary to reflect it. I'm asking for eight percent. | إذن أود أن يعكس راتبي ذلك. أطلب ثمانية بالمئة.
+Director: You deserve it. Unfortunately, the answer is "not now". | أنت تستحقها. للأسف الجواب «ليس الآن».
+Samir: I appreciate your honesty. Could you help me understand what "not now" means? | أقدّر صراحتك. هل يمكنك أن توضحي لي ما معنى «ليس الآن»؟
+Director: The budget is frozen until the end of the quarter. | الميزانية مجمدة حتى نهاية الربع.
+Samir: So the obstacle is the date, rather than my work? | إذن العائق هو التاريخ لا عملي؟
+Director: Entirely the date. | التاريخ تمامًا.
+Samir: In that case, could we agree on what happens on the first of April? | في هذه الحالة، هل يمكننا أن نتفق على ما سيحدث في الأول من أبريل؟
+Director: We can certainly look at it again in the spring. | يمكننا بالتأكيد أن ننظر فيه مجددًا في الربيع.
+Samir: "Look at it again" worries me a little. I've heard that sentence every spring for three years. | عبارة «ننظر فيه مجددًا» تقلقني قليلًا. أسمع هذه الجملة كل ربيع منذ ثلاث سنوات.
+Director: Have you really? From me? | حقًا؟ مني أنا؟
+Samir: Twice from you. I'm not complaining. I'd simply like it to be a decision this time and not a season. | مرتين منك. لست أشتكي. أود فقط أن يكون قرارًا هذه المرة لا فصلًا من السنة.
+Director: That's fair. Suppose I put it in writing: eight percent from April, provided that the freeze is lifted. | هذا عادل. لنفترض أنني كتبته: ثمانية بالمئة من أبريل بشرط رفع التجميد.
+Samir: And if it isn't lifted? | وإن لم يُرفع؟
+Director: Then five days of extra leave until it is. That comes out of a different pocket. | إذن خمسة أيام إجازة إضافية حتى يُرفع. هذه من جيب آخر.
+Samir: I'd be happy with that. Shall I draft the email, so that you only have to press Send? | يسعدني ذلك. هل أكتب مسودة الرسالة بحيث لا يبقى عليك إلا أن تضغطي إرسال؟
+Director: Now I see why the complaints have gone down. | الآن أفهم لماذا انخفضت الشكاوى.
+?What is Samir's main evidence?|a drop in the number of complaints|a letter from a satisfied client|a better offer from another company|انخفضت الشكاوى بمقدار الثلث منذ تولى التدريب.
+?How does he respond to "not now"?|He asks for a precise condition and date.|He threatens to leave the company.|He lowers his request at once.|سأل عن معنى العبارة وعما سيحدث في الأول من أبريل.
+?What happens if the freeze continues?|He receives extra days off.|He gets a smaller increase.|He must apply again next year.|خمسة أيام إجازة إضافية حتى يُرفع التجميد.
++deserve|يستحق
++budget|ميزانية
++obstacle|عائق
++provided that|بشرط أن
++draft|يكتب مسودة
+@B2-14|Two Brothers and a Shop|أخوان ومتجر
+=Host:usf, Mr. Lindqvist:ukm
+Host: You've spent thirty years helping people who can't stand each other. What do you do first? | أمضيت ثلاثين سنة تساعد أناسًا لا يطيق بعضهم بعضًا. بماذا تبدأ؟
+Mr. Lindqvist: I ask about lunch. Nobody has a prepared speech about lunch. | أسأل عن الغداء. لا أحد لديه خطبة جاهزة عن الغداء.
+Host: Tell us about the brothers and the shop. | حدثنا عن الأخوين والمتجر.
+Mr. Lindqvist: They'd inherited a shoe shop from their father. One wanted to sell it, the other wanted to keep it, and they hadn't shared a meal in six years. | ورثا متجر أحذية عن أبيهما. أراد أحدهما بيعه والآخر الاحتفاظ به، ولم يتشاركا وجبة منذ ست سنوات.
+Host: That sounds impossible to divide. | يبدو هذا مستحيل القسمة.
+Mr. Lindqvist: A position usually is. "Sell" and "keep" can't both win. So I asked each of them what selling or keeping would give him. | المواقف هكذا عادة. لا يمكن أن يفوز «البيع» و«الاحتفاظ» معًا. فسألت كلًا منهما ماذا سيمنحه البيع أو الاحتفاظ.
+Host: And what did they say? | وماذا قالا؟
+Mr. Lindqvist: The one who wanted to sell had debts he was ashamed of. The one who wanted to keep it was afraid that their father would be forgotten. | كانت على من يريد البيع ديون يخجل منها. وكان من يريد الاحتفاظ به يخشى أن يُنسى أبوهما.
+Host: Neither of them had mentioned that? | ولم يذكر أي منهما ذلك؟
+Mr. Lindqvist: Each assumed that the other knew. In families, that's the most expensive word there is: "obviously". | افترض كل منهما أن الآخر يعرف. في العائلات هذه أغلى كلمة على الإطلاق: «طبعًا».
+Host: How do you repeat such things without making them worse? | كيف تنقل مثل هذه الأشياء دون أن تزيدها سوءًا؟
+Mr. Lindqvist: I take out the arrow and leave the pain. If a man says, "He robbed me," I say, "You feel that you lost something that was yours." | أنزع السهم وأترك الألم. إن قال رجل «لقد سرقني» أقول: «تشعر أنك خسرت شيئًا كان لك».
+Host: And how did it end? | وكيف انتهى الأمر؟
+Mr. Lindqvist: They rented the building to a young shoemaker, which paid the debts, and the father's name stayed above the door. | أجّرا المبنى لإسكافي شاب، فسدد ذلك الديون، وبقي اسم الأب فوق الباب.
+Host: So both of them won. | إذن فاز كلاهما.
+Mr. Lindqvist: I never use that word. I'd say that both of them could go home. | لا أستعمل هذه الكلمة أبدًا. أقول إن كليهما استطاع أن يعود إلى بيته.
+Host: Do they have lunch together now? | هل يتغديان معًا الآن؟
+Mr. Lindqvist: Every Thursday. They argue about the bill. | كل خميس. ويتجادلان على الفاتورة.
+?Why does he begin with a question about lunch?|People answer it without a rehearsed attack.|He likes to meet clients in restaurants.|It shows which brother is wealthier.|قال إن لا أحد لديه خطبة جاهزة عن الغداء.
+?What lay behind the brothers' positions?|hidden debts and a fear of forgetting|a disagreement over their father's will|jealousy about a younger shoemaker|ديون يخجل منها أحدهما وخوف الآخر من أن يُنسى الأب.
+?What does "I take out the arrow" mean?|He removes the accusation.|He ends the meeting early.|He refuses to hear complaints.|يعيد صياغة الكلام بلا اتهام ويبقي الشعور.
++can't stand|لا يطيق
++debts|ديون
++assumed|افترض
++obviously|من الواضح
++rented|أجّر
+@B2-15|One Star|نجمة واحدة
+=Theresa:ukf, Milan:usm
+Theresa: Listen to this one. "The soup was cold, the waiter sang, and I left hungry. One star." | اسمع هذا. «كانت الشوربة باردة والنادل يغني وخرجت جائعًا. نجمة واحدة».
+Milan: That's harsh. | هذا قاسٍ.
+Theresa: It's signed "Hungry Pianist". I've been awake since four, wondering who it was. | موقّع باسم «عازف بيانو جائع». أنا مستيقظة منذ الرابعة أتساءل من يكون.
+Milan: There must be a lot of pianists in this town. | لا بد أن في هذه البلدة عازفي بيانو كثيرين.
+Theresa: There are two, and the other one is ninety and only drinks tea. | هناك اثنان، والآخر في التسعين ولا يشرب إلا الشاي.
+Milan: I've been meaning to tell you. | كنت أنوي أن أخبرك.
+Theresa: You! You sat at my table and said that everything was lovely! | أنت! جلست إلى مائدتي وقلت إن كل شيء رائع!
+Milan: You'd just opened. You looked so happy, and I hadn't the heart to say anything. | كنتِ قد افتتحتِ للتو. بدوتِ سعيدة جدًا ولم يطاوعني قلبي أن أقول شيئًا.
+Theresa: So you told eleven thousand strangers instead? | فأخبرت أحد عشر ألف غريب بدلًا من ذلك؟
+Milan: When you put it like that, it was cowardly. I thought that an anonymous note would help without hurting. | حين تقولينها هكذا فقد كان ذلك جبنًا. ظننت أن ملاحظة مجهولة ستفيد دون أن تجرح.
+Theresa: It hurt more. I couldn't ask it any questions. | جرحت أكثر. لم أستطع أن أسألها شيئًا.
+Milan: Ask me, then. Anything. | اسأليني إذن. أي شيء.
+Theresa: Was the soup really cold? | هل كانت الشوربة باردة حقًا؟
+Milan: Like a lake. It's a long way from your kitchen to the terrace. | كبحيرة. المسافة طويلة من مطبخك إلى الشرفة.
+Theresa: I never thought of the terrace. And the singing? | لم تخطر الشرفة ببالي قط. والغناء؟
+Milan: He's a good waiter, but he was flat, Theresa. For two hours. | إنه نادل جيد، لكن نغمته كانت نشازًا يا تيريزا. ساعتين كاملتين.
+Theresa: He's my son. | إنه ابني.
+Milan: I'll take the review down tonight. | سأحذف التقييم الليلة.
+Theresa: No. Leave it up, and write another one when the soup is hot. And give the boy lessons. | لا. اتركه، واكتب آخر حين تكون الشوربة ساخنة. وأعطِ الولد دروسًا.
+?How does Theresa work out who wrote the review?|There are hardly any pianists in town.|She recognizes the way he complains about food.|The waiter tells her his name.|في البلدة عازفان فقط والآخر لا يشرب إلا الشاي.
+?Why was the anonymous review more painful?|She couldn't discuss it with anyone.|It contained several lies.|It was read by her family.|قالت I couldn't ask it any questions.
+?What does Theresa want Milan to do?|write again when things have improved|remove the review before anyone else reads it|apologize to the waiter in public|طلبت أن يترك التقييم ويكتب آخر حين تسخن الشوربة.
++harsh|قاسٍ
++cowardly|جبان
++anonymous|مجهول
++terrace|شرفة
++flat|نشاز
+@B2-16|Happier at Home|أسعد في البيت
+=Joanna:usf, Marcus:ukm
+Joanna: Since I started working from home, I've slept better, I've finished more, and I've stopped shouting at traffic. | منذ بدأت العمل من البيت صرت أنام أفضل وأنجز أكثر وتوقفت عن الصراخ على الزحام.
+Marcus: I'm glad. Honestly. But I need to show you the other half of the picture. | يسعدني ذلك. بصدق. لكن عليّ أن أريك النصف الآخر من الصورة.
+Joanna: That sounds serious. | يبدو الأمر جادًا.
+Marcus: Your own output is up by a fifth. Your team's is down, and Raj has asked to be moved. | ارتفع إنتاجك أنتِ بمقدار الخمس. وانخفض إنتاج فريقك، وطلب راج نقله.
+Joanna: Raj? He never told me that anything was wrong. | راج؟ لم يخبرني قط أن هناك مشكلة.
+Marcus: He said, "I don't want to disturb her with small things." | قال: «لا أريد أن أزعجها بأمور صغيرة».
+Joanna: They could be connected to the new system, though, rather than to me. | قد يكون ذلك مرتبطًا بالنظام الجديد لا بي.
+Marcus: Some of it is, I grant you. The other teams have the same system, and they slipped for a month and recovered. | بعضه كذلك، أسلّم لك بهذا. لدى الفرق الأخرى النظام نفسه، وتراجعت شهرًا ثم تعافت.
+Joanna: Hmm. I can't really argue with that. | همم. لا أستطيع أن أجادل في ذلك.
+Marcus: When you were in the office, they used to ask you four or five things on the way to the coffee machine. | حين كنتِ في المكتب كانوا يسألونك أربعة أو خمسة أشياء في الطريق إلى آلة القهوة.
+Joanna: And no one's going to schedule a meeting to ask what a code means. | ولن يحدد أحد اجتماعًا ليسأل عن معنى رمز.
+Marcus: Precisely. I'm not ordering you back. I don't want to lose the person who sleeps well. | بالضبط. لا آمرك بالعودة. لا أريد أن أخسر الإنسانة التي تنام جيدًا.
+Joanna: What if I came in on Tuesdays and Thursdays, with nothing in my calendar? | ماذا لو جئت أيام الثلاثاء والخميس دون أي شيء في تقويمي؟
+Marcus: Nothing at all? | لا شيء إطلاقًا؟
+Joanna: If it's full of meetings, I'm just working from home in a worse chair. | إن امتلأ بالاجتماعات فأنا أعمل من البيت على كرسي أسوأ.
+Marcus: I like that. Shall we try it for six weeks and look at the numbers again? | يعجبني ذلك. هل نجربه ستة أسابيع ثم ننظر في الأرقام مجددًا؟
+Joanna: Yes. And I'll call Raj this afternoon, about something small. | نعم. وسأتصل براج هذا المساء بشأن أمر صغير.
+?What is the problem with the new arrangement?|The team has lost easy access to Joanna.|Joanna is producing less than before.|The office has become too noisy.|لم يعودوا يسألونها الأمور الصغيرة كما كانوا في المكتب.
+?How does Marcus answer the point about the system?|Other teams had it and recovered.|The system has already been replaced.|Joanna chose the system herself.|تراجعت الفرق الأخرى شهرًا ثم تعافت مع النظام نفسه.
+?Why does Joanna want an empty calendar on office days?|to be available for informal questions|to finish her own reports in peace|to leave earlier than usual in the afternoon|تريد أن تكون متاحة للأسئلة العابرة لا للاجتماعات.
++output|إنتاج
++disturb|يزعج
++grant|يسلّم
++recovered|تعافى
++schedule|يحدد موعدًا
+@B2-17|Which Tuesday?|أي ثلاثاء؟
+=Leigh:ukf, Mr. Cobb:usm
+Leigh: Mr. Cobb, it's Leigh Sanders from the paper. I'm just checking the facts before we print. | سيد كوب، معك لي ساندرز من الصحيفة. أتحقق من الوقائع فقط قبل الطباعة.
+Mr. Cobb: Of course. Ask away. | بالطبع. تفضلي بالسؤال.
+Leigh: You told me that the factory gate was open on Tuesday the fourth. | قلت لي إن بوابة المصنع كانت مفتوحة يوم الثلاثاء الرابع.
+Mr. Cobb: On the Tuesday, yes. Or thereabouts. | يوم الثلاثاء، نعم. أو نحو ذلك.
+Leigh: I'm sorry, "thereabouts"? In my recording, you say, "I'm certain, because it was my birthday." | عفوًا، «نحو ذلك»؟ في تسجيلي تقول: «أنا متأكد لأنه كان عيد ميلادي».
+Mr. Cobb: It might have been the day after my birthday. | ربما كان اليوم التالي لعيد ميلادي.
+Leigh: That would be Wednesday the fifth. Did you see the open gate yourself on that day? | سيكون ذلك الأربعاء الخامس. هل رأيت البوابة المفتوحة بنفسك في ذلك اليوم؟
+Mr. Cobb: Well, I was given to understand that it was open. | حسنًا، قيل لي ما فهمت منه أنها كانت مفتوحة.
+Leigh: By whom? | ممن؟
+Mr. Cobb: People were talking. | كان الناس يتحدثون.
+Leigh: I need to be careful here. Last week you were a witness, and now you seem to be repeating what others said. | عليّ أن أكون دقيقة هنا. الأسبوع الماضي كنت شاهدًا، ويبدو الآن أنك تكرر ما قاله آخرون.
+Mr. Cobb: Does it make a difference? The gate was open! | وما الفرق؟ كانت البوابة مفتوحة!
+Leigh: It makes all the difference. A man may lose his job over that gate. | الفرق كبير جدًا. قد يفقد رجل وظيفته بسبب تلك البوابة.
+Mr. Cobb: I didn't know that. | لم أكن أعرف ذلك.
+Leigh: So let me ask you once more. What did you see with your own eyes? | دعني أسألك إذن مرة أخرى. ماذا رأيت بعينيك؟
+Mr. Cobb: A truck. Coming out. That's all, if I'm honest. | شاحنة تخرج. هذا كل شيء إن كنت صادقًا.
+Leigh: Thank you. That's what I'll write: a truck, coming out, and no gate. | شكرًا. هذا ما سأكتبه: شاحنة تخرج، ولا ذكر للبوابة.
+Mr. Cobb: It isn't much of a story now, is it? | لم تعد قصة تُذكر الآن، أليس كذلك؟
+Leigh: No. It's a true one, and there's a small market for those. | لا. لكنها قصة حقيقية، ولهذه سوق صغيرة.
+?What makes Leigh suspicious?|His account differs from the recording.|He refuses to give his full name.|He asks to be paid for the story.|كان متأكدًا في التسجيل ثم قال «أو نحو ذلك».
+?What does "I was given to understand" reveal?|He heard it from other people.|He saw everything very clearly.|He received written permission.|العبارة تعني أن غيره أخبره ولم يرَ بنفسه.
+?Why does accuracy matter in this case?|A person's job is at risk.|The newspaper is losing readers.|The factory is about to close.|قالت إن رجلًا قد يفقد وظيفته بسبب تلك البوابة.
++certain|متأكد
++witness|شاهد
++repeating|يكرر
++make a difference|يُحدث فرقًا
++honest|صادق
+@B2-18|That Was My Idea|تلك كانت فكرتي
+=Renee:usf, Tobias:ukm
+Renee: Why didn't you say anything in there? | لماذا لم تقل شيئًا هناك؟
+Tobias: About what? | عن ماذا؟
+Renee: Colin stood up and presented your booking plan as his own, with your spelling mistake still in it. | وقف كولن وعرض خطة الحجز الخاصة بك على أنها خطته، وخطؤك الإملائي ما زال فيها.
+Tobias: I noticed the spelling mistake. | لاحظت الخطأ الإملائي.
+Renee: If I'd been you, I would have jumped on the table. | لو كنت مكانك لقفزت على الطاولة.
+Tobias: And then I'd have been the man on the table. By the time I'd found the words, they were on item five. | وعندها كنت سأصير الرجل الذي على الطاولة. حين وجدت الكلمات كانوا قد وصلوا إلى البند الخامس.
+Renee: You could have said something small. "I'm glad Colin likes the plan I sent him on Monday." | كان يمكنك أن تقول شيئًا صغيرًا. «يسعدني أن كولن أعجبته الخطة التي أرسلتها إليه يوم الاثنين».
+Tobias: That's annoyingly good. Where were you when I needed it? | هذه جيدة بشكل مزعج. أين كنتِ حين احتجت إليها؟
+Renee: Sitting opposite you, wondering whether I ought to speak. | جالسة قبالتك أتساءل هل ينبغي أن أتكلم.
+Tobias: Why didn't you? | لماذا لم تفعلي؟
+Renee: I thought that it might embarrass you. So we were both being polite, and Colin was being promoted. | ظننت أن ذلك قد يحرجك. كنا إذن كلانا مهذبين، وكان كولن يترقى.
+Tobias: Do you think he did it on purpose? | هل تظنين أنه فعلها عمدًا؟
+Renee: I honestly can't tell. He may have forgotten where he'd read it. It happens. | لا أستطيع الجزم بصراحة. ربما نسي أين قرأها. هذا يحدث.
+Tobias: Then I'd rather ask him than accuse him. | إذن أفضّل أن أسأله على أن أتهمه.
+Renee: Today, though. In a week it'll have become a fact. | لكن اليوم. بعد أسبوع سيكون قد صار حقيقة ثابتة.
+Tobias: "Colin, that was my plan. Would you mind telling the others, before I send round the details?" | «كولن، تلك كانت خطتي. هل تمانع أن تخبر الآخرين قبل أن أرسل التفاصيل؟»
+Renee: It's clear, it's calm, and it gives him a door to walk through. | واضحة وهادئة وتترك له بابًا يخرج منه.
+Tobias: And next time? | وفي المرة القادمة؟
+Renee: Next time I'll be the one who says, "Tobias, isn't this yours?" You'd do it for me. | في المرة القادمة سأكون أنا من يقول: «توبياس، أليست هذه لك؟». كنت ستفعلها من أجلي.
+?What proved that the plan was Tobias's?|It contained his spelling mistake.|It was signed on every page.|It had been filmed the day before.|بقي خطؤه الإملائي في الخطة كما هو.
+?Why did Renee keep quiet in the meeting?|She was afraid of embarrassing him.|She agreed with most of Colin's proposal.|She had arrived too late.|ظنت أن كلامها قد يحرجه.
+?Why should Tobias act the same day?|Later, everyone will accept the false version.|Colin is leaving the company.|The plan will be canceled.|قالت إن الأمر سيصير حقيقة ثابتة بعد أسبوع.
++presented|عرض
++opposite|قبالة
++on purpose|عمدًا
++accuse|يتهم
++calm|هادئ
+@B2-19|The Road They Didn't Want|الطريق الذي لم يريدوه
+=Narrator:n
+Narrator: The village of Hollin had asked for a proper road for forty years, and when it was finally offered one, it voted no. | ظلت قرية هولين تطالب بطريق معبد أربعين سنة، وحين عُرض عليها أخيرًا صوتت بالرفض.
+Narrator: The journalists who came to laugh had to leave their cars at the bottom of the hill and walk. | اضطر الصحفيون الذين جاؤوا ليضحكوا إلى ترك سياراتهم أسفل التل والمشي.
+Narrator: On paper, the case was overwhelming. An ambulance needed fifty minutes to reach the village; with the road, it would need twelve. | على الورق كانت الحجة قاطعة. كانت سيارة الإسعاف تحتاج إلى خمسين دقيقة لتصل، ومع الطريق إلى اثنتي عشرة.
+Narrator: The school had nine pupils. The shop opened when its owner felt like it. | كان في المدرسة تسعة تلاميذ. وكان المتجر يفتح حين يحلو لصاحبه.
+Narrator: But a road runs in two directions, as the teacher pointed out at the first meeting. | لكن الطريق يمضي في اتجاهين كما أشارت المعلمة في الاجتماع الأول.
+Narrator: The neighboring village had been given one ten years earlier. It had brought tourists, then holiday homes, then prices that no farmer's son could pay. | حصلت القرية المجاورة على طريق قبل عشر سنوات. جلب السياح ثم بيوت العطلات ثم أسعارًا لا يقدر عليها ابن مزارع.
+Narrator: There were now two hundred houses there, and in winter eleven lights. | صار فيها مئتا بيت، وفي الشتاء أحد عشر ضوءًا.
+Narrator: The young people of Hollin were furious. They hadn't been asked whether they wanted to live in a painting. | غضب شباب هولين. لم يسألهم أحد هل يريدون العيش في لوحة.
+Narrator: A nurse named Alma asked the older voters to imagine being ill on a January night. The room went quiet, because most of them didn't need to imagine it. | طلبت ممرضة اسمها ألما من الناخبين الأكبر سنًا أن يتخيلوا المرض في ليلة من يناير. صمتت القاعة، فمعظمهم لم يحتج إلى التخيل.
+Narrator: The result was sixty-one to fifty-eight against. | كانت النتيجة واحدًا وستين مقابل ثمانية وخمسين ضد الطريق.
+Narrator: What happened next was never reported, since the journalists had already gone home. | ما حدث بعدها لم يُنشر قط، إذ كان الصحفيون قد عادوا إلى بيوتهم.
+Narrator: Alma and the teacher, who had voted on opposite sides, sat down with a map. | جلست ألما والمعلمة، وقد صوتتا في اتجاهين متعاكسين، أمام خريطة.
+Narrator: They asked for a landing place for a rescue helicopter and a paved track for local vehicles. They also wanted a rule that no house could stand empty for more than half the year. | طلبتا مهبطًا لمروحية الإنقاذ، ومسارًا معبدًا للمركبات المحلية، وقاعدة تمنع بقاء أي بيت خاليًا أكثر من نصف السنة.
+Narrator: It cost a third of the price of the road. It was passed without a single vote against it. | كلف ذلك ثلث ثمن الطريق. وأُقر دون صوت واحد معارض.
+Narrator: The school has fourteen pupils this year, and the shop still opens when its owner feels like it. | في المدرسة أربعة عشر تلميذًا هذا العام، وما زال المتجر يفتح حين يحلو لصاحبه.
+Narrator: Some things, the village feels, ought not to be improved. | ترى القرية أن بعض الأشياء ينبغي ألا تُحسَّن.
+?What was the strongest argument for the road?|faster medical help|more jobs for farmers|better weather protection|كانت سيارة الإسعاف ستصل في اثنتي عشرة دقيقة بدل خمسين.
+?What had happened in the neighboring village?|Local people could no longer afford homes.|The new road had been badly built.|The school had doubled in size within a year.|جاء السياح وبيوت العطلات فارتفعت الأسعار.
+?How was the conflict finally resolved?|through a cheaper plan that met both concerns|through a second vote on the same road|through a decision by the government|مهبط مروحية ومسار محلي وقاعدة للبيوت الخالية.
++overwhelming|قاطع
++pupils|تلاميذ
++voted|صوّت
++opposite sides|جهتان متعاكستان
++vehicles|مركبات
+@B2-20|Whose Mask Is It?|لمن القناع؟
+=Dr. Hale:ukm, Dr. Mensah:usf
+Dr. Hale: Suppose a museum has cared for a mask for a hundred and twenty years. Without that museum, it would be dust. | لنفترض أن متحفًا اعتنى بقناع مئة وعشرين سنة. لولا ذلك المتحف لصار غبارًا.
+Dr. Mensah: Suppose somebody looks after my bicycle beautifully after stealing it. Do I owe him the bicycle? | ولنفترض أن أحدًا اعتنى بدراجتي عناية رائعة بعد أن سرقها. هل أدين له بالدراجة؟
+Dr. Hale: That assumes that it was stolen. Many objects were bought, or given. | هذا يفترض أنه سُرق. قطع كثيرة اشتُريت أو أُهديت.
+Dr. Mensah: Some were. Others were "bought" while a warship waited in the harbor. I'd want to read the receipt. | بعضها. وغيرها «اشتُري» وسفينة حربية تنتظر في الميناء. أود أن أقرأ الإيصال.
+Dr. Hale: I'd accept that. Each case on its own evidence. | أقبل ذلك. كل حالة بحسب أدلتها.
+Dr. Mensah: Then we're closer than we sound. What is your real worry? | إذن نحن أقرب مما نبدو. ما الذي يقلقك حقًا؟
+Dr. Hale: That we empty the one building where a child can walk from one civilization to another in an afternoon. | أن نفرغ المبنى الوحيد الذي يستطيع فيه طفل أن ينتقل من حضارة إلى أخرى في عصر يوم واحد.
+Dr. Mensah: Which child? The one who lives an hour from it. The child whose ancestors carved the mask has seen it on a postcard. | أي طفل؟ الذي يسكن على بعد ساعة منه. أما الطفل الذي نحت أجداده القناع فقد رآه على بطاقة بريدية.
+Dr. Hale: That's a serious point, and I don't have a quick answer to it. | هذه نقطة جادة، وليس لدي جواب سريع عنها.
+Dr. Mensah: And the mask isn't only a thing to be looked at. In its own village, it was danced. | وليس القناع شيئًا للنظر فحسب. في قريته كان يُرقص به.
+Dr. Hale: If it were danced again, it might be broken. | إن رُقص به مجددًا فقد ينكسر.
+Dr. Mensah: It might. Is an object that can never be used really preserved, or is it merely not allowed to die? | قد ينكسر. هل الشيء الذي لا يمكن استعماله أبدًا محفوظ حقًا، أم أنه ممنوع من الموت فحسب؟
+Dr. Hale: You should have been a lawyer. What would you say to a long loan? | كان ينبغي أن تكوني محامية. ما رأيك بإعارة طويلة؟
+Dr. Mensah: I'd say that it depends who's lending to whom. | أقول إن ذلك يعتمد على من يعير من.
+Dr. Hale: You mean that it should go home, and we should borrow it. | تقصدين أن يعود إلى موطنه ونستعيره نحن.
+Dr. Mensah: It would be the same glass case. Only the label would change. | ستكون الخزانة الزجاجية نفسها. وحدها البطاقة ستتغير.
+Dr. Hale: In my experience, nothing in a museum is harder to change than a label. | في تجربتي لا شيء في المتحف أصعب تغييرًا من البطاقة.
+?What is the purpose of the bicycle example?|to show that good care doesn't create ownership|to prove that most museums are very badly guarded|to suggest that masks have little value|العناية بالشيء المسروق لا تجعله ملكًا لمن سرقه.
+?Which point does Dr. Hale find hard to answer?|The makers' descendants cannot see the object.|The museum has lost most of its receipts.|The mask was carved in a single afternoon.|الطفل الذي نحت أجداده القناع لم يره إلا على بطاقة.
+?What does Dr. Mensah suggest about a loan?|The original community should be the lender.|The museum should charge visitors a higher price.|The object should travel every year.|يعود القناع إلى موطنه ثم يستعيره المتحف.
++evidence|دليل
++civilization|حضارة
++ancestors|أجداد
++carved|نحت
++preserved|محفوظ
+@B2-21|Eleven Months In|بعد أحد عشر شهرًا
+=Owen:ukm, Sadie:usf
+Owen: I'm giving up the course. I've written the email. | سأترك الدورة. لقد كتبت الرسالة.
+Sadie: You've got four weeks left! After eleven months! | بقيت لك أربعة أسابيع! بعد أحد عشر شهرًا!
+Owen: That's what everybody says. But I don't want to be an accountant, Sadie. Finishing won't change that. | هذا ما يقوله الجميع. لكني لا أريد أن أكون محاسبًا يا سادي. لن يغير الإكمال ذلك.
+Sadie: You've already spent two thousand on it. | لقد أنفقت عليها ألفين بالفعل.
+Owen: That money's gone, whether I finish or not. I can't earn it back by being miserable for another month. | ذلك المال ذهب سواء أكملت أم لا. لا أستطيع استعادته بأن أتعس شهرًا آخر.
+Sadie: All right, that's a fair argument. Forget the eleven months. Look only at the four weeks. | حسنًا، هذه حجة منصفة. انسَ الأحد عشر شهرًا. انظر إلى الأسابيع الأربعة فقط.
+Owen: Meaning what? | ما معنى ذلك؟
+Sadie: If somebody offered you, today, a certificate for four weeks' work, would you take it? | لو عرض عليك أحد اليوم شهادة مقابل عمل أربعة أسابيع، هل كنت ستأخذها؟
+Owen: That's sneaky. | هذه حيلة ماكرة.
+Sadie: It's the same logic as yours. You just pointed it at the past. | إنه منطقك نفسه. لكنك وجهته نحو الماضي.
+Owen: I suppose I would. I'd like to have it when I open the workshop. | أظن أنني كنت سآخذها. أود أن تكون لدي حين أفتح الورشة.
+Sadie: What workshop? | أي ورشة؟
+Owen: Oh. I hadn't told you that part. Guitars. I want to repair guitars. | آه. لم أخبرك بهذا الجزء. الغيتارات. أريد أن أصلح الغيتارات.
+Sadie: And who's going to do the accounts for this workshop? | ومن سيتولى حسابات هذه الورشة؟
+Owen: Don't say it. | لا تقوليها.
+Sadie: I'm not saying anything. I'm just looking at you. | لا أقول شيئًا. أنا أنظر إليك فحسب.
+Owen: Four weeks. Then I never want to see a tax form again. | أربعة أسابيع. ثم لا أريد أن أرى نموذج ضرائب مرة أخرى أبدًا.
+Sadie: Except your own. Is that email still in the drafts? | إلا نموذجك أنت. هل ما زالت الرسالة في المسودات؟
+Owen: I'll keep it there. It makes me feel free. | سأبقيها هناك. إنها تشعرني بالحرية.
+?Why does Owen reject the point about the money?|It is lost in either case.|He never paid the full amount.|His parents paid for the course.|قال إن المال ذهب سواء أكمل أم لا.
+?How does Sadie change the question?|She compares only the remaining cost and benefit.|She reminds him of how much he has suffered.|She offers to finish the course for him.|طلبت أن ينظر إلى الأسابيع الأربعة الباقية وحدها.
+?Why might the course be useful after all?|He plans to run his own business.|He has been offered an office job.|He wants to teach accounting.|سيحتاج إلى معرفة الحسابات حين يفتح ورشة الغيتارات.
++giving up|يتخلى عن
++accountant|محاسب
++miserable|تعيس
++certificate|شهادة
++workshop|ورشة

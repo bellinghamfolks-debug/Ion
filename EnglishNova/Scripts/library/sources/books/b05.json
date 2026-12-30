@@ -1,0 +1,1018 @@
+{
+ "doc": {
+  "title": "The Listener",
+  "titleAr": "المُصغية",
+  "blurbAr": "هانا مهندسة صوت كفيفة ترمم التسجيلات القديمة. وفي شريط لحفلة عائلية تسمع شيئًا لم ينتبه إليه أحد منذ ثلاثين سنة.",
+  "chapters": [
+   {
+    "title": "A Birthday in 1994",
+    "titleAr": "عيد ميلاد عام 1994",
+    "lines": [
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "My name is Hannah Marsh. I've been blind since I was four, and I repair old recordings for a living.",
+      "ar": "اسمي هانا مارش. كفيفة منذ كنت في الرابعة، وأكسب رزقي من ترميم التسجيلات القديمة."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "People bring me the voices of their grandparents in shoeboxes. I take away the noise and give the voices back.",
+      "ar": "يحضر الناس إليّ أصوات أجدادهم في علب أحذية. أزيل الضجيج وأعيد إليهم الأصوات."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Mr. Cole came on a wet Monday. He walked quickly, but he stopped for a moment before he sat down.",
+      "ar": "جاء السيد كول يوم اثنين ماطر. كان يمشي مسرعًا، لكنه توقف لحظة قبل أن يجلس."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "It's my sister's birthday party. She's turning forty next month, and I'd like to surprise her.",
+      "ar": "إنه حفل عيد ميلاد أختي. ستبلغ الأربعين الشهر القادم وأود أن أفاجئها."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "That's a lovely idea. Who's on the tape?",
+      "ar": "فكرة جميلة. من في الشريط؟"
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "All of us. My parents, my sister and me. It was the last party we had in that house.",
+      "ar": "كلنا. والداي وأختي وأنا. كان آخر حفل لنا في ذلك البيت."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Why the last one?",
+      "ar": "ولماذا الأخير؟"
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "There was a robbery that night, and my father lost everything. It doesn't matter now.",
+      "ar": "وقعت سرقة تلك الليلة، وخسر أبي كل شيء. لم يعد ذلك يهم الآن."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "He said that it didn't matter, but his voice went up at the end. Voices do that when something matters a lot.",
+      "ar": "قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. هكذا تفعل الأصوات حين يكون الأمر مهمًا جدًا."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "Shall I put it on the machine?",
+      "ar": "هل أضعه على الجهاز؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "That's Theo, my assistant. He reads the labels, and I do the listening.",
+      "ar": "هذا ثيو مساعدي. يقرأ هو الملصقات وأتولى أنا الإصغاء."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "We played the first minute. A little girl was laughing, a dog was barking, and somebody dropped a glass.",
+      "ar": "شغلنا الدقيقة الأولى. كانت طفلة تضحك وكلب ينبح وأحدهم أسقط كأسًا."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "That's Rex! I'd forgotten his bark.",
+      "ar": "هذا ركس! كنت قد نسيت نباحه."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Come back on Friday, Mr. Cole. I'll have it ready for you.",
+      "ar": "عد يوم الجمعة يا سيد كول. سيكون جاهزًا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "He shook my hand and left. I put on my headphones, and I had no idea what I was about to hear.",
+      "ar": "صافحني وغادر. وضعت سماعتي ولم تكن لدي أدنى فكرة عما أوشك أن أسمعه."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "What are you smiling at?",
+      "ar": "على ماذا تبتسمين؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "The dog. He's the only one at that party who isn't pretending.",
+      "ar": "على الكلب. إنه الوحيد في ذلك الحفل الذي لا يتظاهر."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Hannah do for a living?",
+      "choices": [
+       "She restores old recordings.",
+       "She organizes birthday parties.",
+       "She teaches blind children."
+      ],
+      "answer": "She restores old recordings.",
+      "why": "قالت I repair old recordings for a living."
+     },
+     {
+      "q": "Why does Mr. Cole want the tape repaired?",
+      "choices": [
+       "as a surprise for his sister",
+       "to give it to the police",
+       "to remember his dog"
+      ],
+      "answer": "as a surprise for his sister",
+      "why": "ستبلغ أخته الأربعين ويريد أن يفاجئها."
+     },
+     {
+      "q": "How does Hannah know the robbery still matters to him?",
+      "choices": [
+       "His voice rises at the end.",
+       "He starts to cry.",
+       "He refuses to sit down."
+      ],
+      "answer": "His voice rises at the end.",
+      "why": "لاحظت أن صوته ارتفع في آخر الجملة."
+     }
+    ],
+    "words": [
+     {
+      "en": "blind",
+      "ar": "كفيف"
+     },
+     {
+      "en": "robbery",
+      "ar": "سرقة"
+     },
+     {
+      "en": "assistant",
+      "ar": "مساعد"
+     },
+     {
+      "en": "barking",
+      "ar": "ينبح"
+     },
+     {
+      "en": "pretending",
+      "ar": "يتظاهر"
+     }
+    ]
+   },
+   {
+    "title": "The Missing Clock",
+    "titleAr": "الساعة الغائبة",
+    "lines": [
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "The first thing I do with any recording is learn the room.",
+      "ar": "أول ما أفعله بأي تسجيل هو أن أتعرف على الغرفة."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "A kitchen rings, and a bedroom swallows sound. This was a dining room with a wooden floor and a big clock.",
+      "ar": "المطبخ يرن وغرفة النوم تبتلع الصوت. كانت هذه غرفة طعام بأرضية خشبية وساعة كبيرة."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "How can you tell that the clock was big?",
+      "ar": "كيف تعرفين أن الساعة كانت كبيرة؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "It's slow and deep. A small clock talks like a nervous person.",
+      "ar": "إنها بطيئة وعميقة. الساعة الصغيرة تتكلم كشخص متوتر."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I worked through the party minute by minute: the cake, the candles, a song in the wrong key.",
+      "ar": "مررت على الحفل دقيقة دقيقة: الكعكة والشموع وأغنية بنغمة خاطئة."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "At the end, the family goes out into the garden to see the fireworks, and nobody turns off the tape.",
+      "ar": "في النهاية تخرج العائلة إلى الحديقة لمشاهدة الألعاب النارية ولا يوقف أحد الشريط."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "Then there's nothing on it after that?",
+      "ar": "ألا يوجد شيء بعد ذلك إذن؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Twenty minutes of an empty room. Most people would stop there.",
+      "ar": "عشرون دقيقة من غرفة خالية. معظم الناس كانوا سيتوقفون هنا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I don't, because empty rooms are never really empty.",
+      "ar": "أما أنا فلا، لأن الغرف الخالية ليست خالية حقًا أبدًا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I turned the volume up. The fireworks were far away. The clock was going: tock, tock, tock.",
+      "ar": "رفعت الصوت. كانت الألعاب النارية بعيدة، والساعة مستمرة: توك، توك، توك."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "And then the clock stopped.",
+      "ar": "ثم توقفت الساعة."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "Maybe it broke.",
+      "ar": "ربما تعطلت."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "That's what I thought. But forty seconds later, it started again, and it was softer.",
+      "ar": "هذا ما ظننته. لكنها بعد أربعين ثانية عادت، وكان صوتها أخفت."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "Softer? How does a clock get softer?",
+      "ar": "أخفت؟ كيف يخفت صوت ساعة؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "It doesn't, unless something is standing between it and the microphone.",
+      "ar": "لا يخفت إلا إذا وقف شيء بينها وبين الميكروفون."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "Hannah, the hair on my arms is standing up.",
+      "ar": "هانا، شعر ذراعي واقف."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Someone came into that room while the family was outside. And look what the dog did.",
+      "ar": "دخل أحدهم تلك الغرفة والعائلة في الخارج. وانظر ماذا فعل الكلب."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "I didn't hear the dog.",
+      "ar": "لم أسمع الكلب."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "No. That's the interesting part. Rex barked at everyone that evening, and he didn't bark at this person.",
+      "ar": "صحيح. وهذا هو المثير للاهتمام. نبح ركس على الجميع تلك الليلة، ولم ينبح على هذا الشخص."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does Hannah know that the clock is big?",
+      "choices": [
+       "by its slow, deep sound",
+       "by Mr. Cole's description",
+       "by a photograph of the room"
+      ],
+      "answer": "by its slow, deep sound",
+      "why": "قالت إن صوتها بطيء وعميق."
+     },
+     {
+      "q": "What made the clock sound softer?",
+      "choices": [
+       "Someone stood in front of it.",
+       "The battery was weak.",
+       "The tape was damaged."
+      ],
+      "answer": "Someone stood in front of it.",
+      "why": "وقف شيء بينها وبين الميكروفون."
+     },
+     {
+      "q": "What does the dog's silence suggest?",
+      "choices": [
+       "He knew the person.",
+       "He was asleep in the garden.",
+       "He was afraid of fireworks."
+      ],
+      "answer": "He knew the person.",
+      "why": "نبح على الجميع إلا هذا الشخص، إذن كان يعرفه."
+     }
+    ],
+    "words": [
+     {
+      "en": "candles",
+      "ar": "شموع"
+     },
+     {
+      "en": "fireworks",
+      "ar": "ألعاب نارية"
+     },
+     {
+      "en": "swallows",
+      "ar": "يبتلع"
+     },
+     {
+      "en": "volume",
+      "ar": "مستوى الصوت"
+     },
+     {
+      "en": "nervous",
+      "ar": "متوتر"
+     }
+    ]
+   },
+   {
+    "title": "Three Steps and a Song",
+    "titleAr": "ثلاث خطوات ولحن",
+    "lines": [
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I didn't sleep much that night. I kept hearing the space around those footsteps.",
+      "ar": "لم أنم كثيرًا تلك الليلة. ظللت أسمع الفراغ حول تلك الخطوات."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "In the morning, I cleaned the twenty minutes again, more carefully than I've ever cleaned anything.",
+      "ar": "في الصباح نظفت العشرين دقيقة مرة أخرى بعناية لم أبذلها في شيء من قبل."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "I can hear them now. Step, step, and then a kind of scratch.",
+      "ar": "أسمعها الآن. خطوة، خطوة، ثم ما يشبه الخدش."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "One foot is dragging. This person had a bad leg, or a bad shoe.",
+      "ar": "إحدى القدمين تنجرّ. كانت لدى هذا الشخص ساق مصابة أو حذاء تالف."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "And what's that at the end, just before the door closes?",
+      "ar": "وما ذلك في النهاية قبل أن يُغلق الباب مباشرة؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Humming. Four notes, going down. He didn't even know that he was doing it.",
+      "ar": "دندنة. أربع نغمات هابطة. لم يكن يدري حتى أنه يفعلها."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I should explain something. I'm paid to repair tapes, not to open old wounds.",
+      "ar": "عليّ أن أوضح شيئًا. أنا أتقاضى أجرًا على إصلاح الأشرطة، لا على فتح الجراح القديمة."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "But you can't just give it back and say nothing!",
+      "ar": "لكن لا يمكنك أن تعيديه ولا تقولي شيئًا!"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Can't I? If you found a stranger's diary, would you read it to him?",
+      "ar": "ألا يمكنني؟ لو وجدت مذكرات شخص غريب، هل كنت ستقرؤها عليه؟"
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "If it told him who had robbed his father, then yes.",
+      "ar": "لو كانت تخبره بمن سرق أباه فنعم."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "On Friday, Mr. Cole came early. I gave him the party, clean and bright, and he cried a little.",
+      "ar": "يوم الجمعة جاء السيد كول مبكرًا. أعطيته الحفل نقيًا وواضحًا فبكى قليلًا."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "It's as if somebody opened a window. How much do I owe you?",
+      "ar": "كأن أحدًا فتح نافذة. بكم أنا مدين لك؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Before we talk about money, may I ask you a strange question? Did anyone in your family limp?",
+      "ar": "قبل أن نتحدث عن المال، هل لي بسؤال غريب؟ هل كان في عائلتك من يعرج؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "He took so long to answer that I heard the traffic lights change outside.",
+      "ar": "تأخر في الإجابة حتى إنني سمعت إشارة المرور تتغير في الخارج."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "My uncle Frank. He hurt his knee on a motorcycle. Why?",
+      "ar": "عمي فرانك. أصيبت ركبته في حادث دراجة نارية. لماذا؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Was he at the party?",
+      "ar": "هل كان في الحفل؟"
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "No. He told us that he was three hundred miles away.",
+      "ar": "لا. قال لنا إنه على بعد ثلاثمئة ميل."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What two things does Hannah notice about the visitor?",
+      "choices": [
+       "a dragging foot and a tune",
+       "a deep voice and a cough",
+       "heavy boots and a ring of keys"
+      ],
+      "answer": "a dragging foot and a tune",
+      "why": "سمعت قدمًا تنجر ودندنة من أربع نغمات."
+     },
+     {
+      "q": "Why does Hannah hesitate?",
+      "choices": [
+       "She doesn't want to cause pain.",
+       "She wants to be paid first.",
+       "She isn't sure the tape is real."
+      ],
+      "answer": "She doesn't want to cause pain.",
+      "why": "قالت إن عملها ليس فتح الجراح القديمة."
+     },
+     {
+      "q": "What did Uncle Frank say about that night?",
+      "choices": [
+       "that he was far away",
+       "that he had seen the thief",
+       "that he was ill in bed"
+      ],
+      "answer": "that he was far away",
+      "why": "قال إنه كان على بعد ثلاثمئة ميل."
+     }
+    ],
+    "words": [
+     {
+      "en": "footsteps",
+      "ar": "خطوات"
+     },
+     {
+      "en": "dragging",
+      "ar": "ينجرّ"
+     },
+     {
+      "en": "humming",
+      "ar": "دندنة"
+     },
+     {
+      "en": "owe",
+      "ar": "يدين بـ"
+     },
+     {
+      "en": "limp",
+      "ar": "يعرج"
+     }
+    ]
+   },
+   {
+    "title": "Uncle Frank",
+    "titleAr": "العم فرانك",
+    "lines": [
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Mr. Cole asked me to come with him. He said that he no longer trusted his own ears.",
+      "ar": "طلب مني السيد كول أن أذهب معه. قال إنه لم يعد يثق بأذنيه."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Frank Cole lived above a music shop, two towns away. He was eighty-one.",
+      "ar": "كان فرانك كول يسكن فوق محل للآلات الموسيقية على بعد بلدتين. كان في الحادية والثمانين."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I heard him come to the door: step, step, scratch. Thirty years hadn't changed the rhythm.",
+      "ar": "سمعته يأتي إلى الباب: خطوة، خطوة، خدش. لم تغير ثلاثون سنة الإيقاع."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "Peter! You should have called. I'd have bought a cake.",
+      "ar": "بيتر! كان عليك أن تتصل. كنت سأشتري كعكة."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "This is Hannah. She's been repairing a tape for me. The one from Anna's birthday.",
+      "ar": "هذه هانا. كانت ترمم لي شريطًا. شريط عيد ميلاد آنا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "The old man's breathing changed. It was only a small thing, like a page turning.",
+      "ar": "تغير تنفس العجوز. كان شيئًا بسيطًا كصفحة تُقلب."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "Was there a tape?",
+      "ar": "هل كان هناك شريط؟"
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "It was still running when we went outside.",
+      "ar": "كان ما زال يعمل حين خرجنا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Nobody said anything else. I put the player on the table and let the room speak.",
+      "ar": "لم يقل أحد شيئًا آخر. وضعت الجهاز على الطاولة وتركت الغرفة تتكلم."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Tock, tock. Step, step, scratch. And then the four little notes, going down.",
+      "ar": "توك، توك. خطوة، خطوة، خدش. ثم النغمات الأربع الصغيرة الهابطة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "I still do that, you know. My wife used to throw a shoe at me.",
+      "ar": "ما زلت أفعل ذلك كما تعلم. كانت زوجتي ترميني بحذاء."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "Dad lost the shop, Uncle Frank. He worked nights until he died. Why?",
+      "ar": "خسر أبي المحل يا عم فرانك. ظل يعمل ليلًا حتى مات. لماذا؟"
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "You think that I took the money.",
+      "ar": "تظن أنني أخذت المال."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "You were in the room!",
+      "ar": "كنت في الغرفة!"
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "I was. But listen again, boy. Ask your friend here what she doesn't hear.",
+      "ar": "كنت فيها. لكن استمع مرة أخرى يا بني. اسأل صديقتك هذه عما لا تسمعه."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I played it once more, and I felt my face go hot, because he was right.",
+      "ar": "شغلته مرة أخرى وشعرت بوجهي يحمر، لأنه كان على حق."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "There was no drawer. There was no key, no metal, no paper. He had come in, stood by the clock and left.",
+      "ar": "لم يكن هناك درج. لا مفتاح ولا معدن ولا ورق. دخل ووقف عند الساعة ثم غادر."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "The safe was already empty when I got there. I came to put money in it, not to take it out.",
+      "ar": "كانت الخزنة فارغة حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does Hannah recognize Frank?",
+      "choices": [
+       "by the way he walks",
+       "by the smell of the shop",
+       "by his laugh"
+      ],
+      "answer": "by the way he walks",
+      "why": "سمعت الإيقاع نفسه: خطوة، خطوة، خدش."
+     },
+     {
+      "q": "What important sound is missing from the tape?",
+      "choices": [
+       "the safe being opened",
+       "the clock on the wall",
+       "the family in the garden"
+      ],
+      "answer": "the safe being opened",
+      "why": "لا صوت درج ولا مفتاح ولا مال."
+     },
+     {
+      "q": "What does Frank say he wanted to do?",
+      "choices": [
+       "to give money",
+       "to steal a clock",
+       "to surprise Anna"
+      ],
+      "answer": "to give money",
+      "why": "قال إنه جاء ليضع المال لا ليأخذه."
+     }
+    ],
+    "words": [
+     {
+      "en": "trusted",
+      "ar": "يثق"
+     },
+     {
+      "en": "rhythm",
+      "ar": "إيقاع"
+     },
+     {
+      "en": "drawer",
+      "ar": "درج"
+     },
+     {
+      "en": "safe",
+      "ar": "خزنة"
+     },
+     {
+      "en": "empty",
+      "ar": "فارغ"
+     }
+    ]
+   },
+   {
+    "title": "What the Father Did",
+    "titleAr": "ما فعله الأب",
+    "lines": [
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "Sit down, Peter. I promised your father I'd never tell you, but he's gone, and I'm not far behind him.",
+      "ar": "اجلس يا بيتر. وعدت أباك ألا أخبرك أبدًا، لكنه رحل ولست بعيدًا عن اللحاق به."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "He poured three glasses of water, and his hand was steady now.",
+      "ar": "صب ثلاثة أكواب ماء، وكانت يده ثابتة الآن."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "There was no robbery. The shop had been losing money for two years.",
+      "ar": "لم تكن هناك سرقة. كان المحل يخسر المال منذ سنتين."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "That's not possible. We had parties. We had a new car.",
+      "ar": "هذا غير ممكن. كنا نقيم الحفلات. وكانت لدينا سيارة جديدة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "That's where the money went. He couldn't bear to let you children see that he was failing.",
+      "ar": "هناك ذهب المال. لم يحتمل أن تعرفوا أنتم الأطفال أنه يفشل."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I thought about the party, and about the father's laugh, which had been half a second too late all evening.",
+      "ar": "فكرت في الحفل وفي ضحكة الأب التي كانت تتأخر نصف ثانية طوال المساء."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "He owed people. On the day of the birthday, he rang me and asked for a loan. I sold my motorcycle.",
+      "ar": "كان مدينًا للناس. يوم عيد الميلاد اتصل بي وطلب قرضًا. فبعت دراجتي النارية."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "You told us you'd sold it because of your knee.",
+      "ar": "قلت لنا إنك بعتها بسبب ركبتك."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "My knee was fine for riding. It was a beautiful machine.",
+      "ar": "كانت ركبتي صالحة للقيادة. كانت آلة جميلة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "I drove all day to bring him the cash, and I came in through the dining room, because I didn't want a scene.",
+      "ar": "قدت السيارة طوال اليوم لأحضر له النقود، ودخلت من غرفة الطعام لأني لم أرد إثارة ضجة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "The safe was open. There was a letter in it, to the insurance company, already written: \"We have been robbed.\"",
+      "ar": "كانت الخزنة مفتوحة، وفيها رسالة إلى شركة التأمين مكتوبة سلفًا: «لقد سُرقنا»."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "He'd planned it before the cake was even cut.",
+      "ar": "لقد خطط لذلك حتى قبل قطع الكعكة."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "I stood there by the clock, and I didn't know what to do. Then I took the letter and left the money.",
+      "ar": "وقفت هناك عند الساعة ولم أدرِ ما أفعل. ثم أخذت الرسالة وتركت المال."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "You took the letter?",
+      "ar": "أخذت الرسالة؟"
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "He told the family there had been a robbery, but he never told the insurance. He couldn't. I had stopped him from becoming a thief.",
+      "ar": "قال للعائلة إن سرقة وقعت، لكنه لم يخبر التأمين قط. لم يستطع. لقد منعته من أن يصبح لصًا."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "And he never spoke to you again.",
+      "ar": "ولم يكلمك بعدها قط."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "He was ashamed, Peter. Shame is a much better lock than anger.",
+      "ar": "كان خجلًا يا بيتر. الخجل قفل أقوى بكثير من الغضب."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Outside, the shop bell rang, and somebody began to try a piano, badly and happily.",
+      "ar": "في الخارج رن جرس المحل، وبدأ أحدهم يجرب بيانو بعزف سيئ وسعيد."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What was the truth about the robbery?",
+      "choices": [
+       "It never happened.",
+       "A stranger did it.",
+       "Frank planned it."
+      ],
+      "answer": "It never happened.",
+      "why": "قال فرانك There was no robbery."
+     },
+     {
+      "q": "Why did Frank take the letter?",
+      "choices": [
+       "to stop his brother from cheating",
+       "to show it to the children",
+       "to ask for the insurance money"
+      ],
+      "answer": "to stop his brother from cheating",
+      "why": "منع أخاه من الاحتيال على شركة التأمين."
+     },
+     {
+      "q": "What did Frank give up to help?",
+      "choices": [
+       "his motorcycle",
+       "his house in the country",
+       "his music shop"
+      ],
+      "answer": "his motorcycle",
+      "why": "باع دراجته النارية التي كان يحبها."
+     }
+    ],
+    "words": [
+     {
+      "en": "poured",
+      "ar": "صب"
+     },
+     {
+      "en": "failing",
+      "ar": "يفشل"
+     },
+     {
+      "en": "loan",
+      "ar": "قرض"
+     },
+     {
+      "en": "insurance",
+      "ar": "تأمين"
+     },
+     {
+      "en": "shame",
+      "ar": "خجل"
+     }
+    ]
+   },
+   {
+    "title": "Forty Candles",
+    "titleAr": "أربعون شمعة",
+    "lines": [
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I didn't expect to be invited to the party, but the card came in braille. Someone had made an effort.",
+      "ar": "لم أتوقع أن أُدعى إلى الحفل، لكن البطاقة وصلت بخط برايل. لقد بذل أحدهم جهدًا."
+     },
+     {
+      "speaker": "Theo",
+      "voice": "young-male",
+      "text": "There's a clock in here, Hannah. A big one.",
+      "ar": "توجد ساعة هنا يا هانا. ساعة كبيرة."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I know. I heard it from the street.",
+      "ar": "أعرف. سمعتها من الشارع."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Anna Cole had her father's laugh, but hers came exactly on time.",
+      "ar": "كانت لآنا كول ضحكة أبيها، لكن ضحكتها كانت تأتي في وقتها تمامًا."
+     },
+     {
+      "speaker": "Anna",
+      "voice": "us-female",
+      "text": "You're the woman who gave me back my dog.",
+      "ar": "أنتِ المرأة التي أعادت إليّ كلبي."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Your brother did that. I only removed the dust.",
+      "ar": "أخوك فعل ذلك. أنا أزلت الغبار فقط."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "Anna, there's one more guest. I asked him to wait in the hall until the candles were lit.",
+      "ar": "آنا، بقي ضيف واحد. طلبت منه أن ينتظر في الممر حتى تُشعل الشموع."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Step, step, scratch. The room went silent, one voice after another.",
+      "ar": "خطوة، خطوة، خدش. صمتت الغرفة صوتًا بعد صوت."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "Happy birthday, sweetheart. I'm about thirty years late, and I still haven't bought a cake.",
+      "ar": "عيد ميلاد سعيد يا عزيزتي. تأخرت نحو ثلاثين سنة وما زلت لم أشترِ كعكة."
+     },
+     {
+      "speaker": "Anna",
+      "voice": "us-female",
+      "text": "Uncle Frank? Dad always said that you didn't want to see us.",
+      "ar": "العم فرانك؟ كان أبي يقول دائمًا إنك لا تريد رؤيتنا."
+     },
+     {
+      "speaker": "Frank",
+      "voice": "us-male",
+      "text": "Your dad was a good man who told one bad story. Come here.",
+      "ar": "كان أبوك رجلًا طيبًا حكى قصة سيئة واحدة. تعالي إلى هنا."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "There are things that a microphone can't catch. I was glad that nobody was recording.",
+      "ar": "هناك أشياء لا يلتقطها الميكروفون. كنت سعيدة لأن أحدًا لم يكن يسجل."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Later, Peter found me by the window.",
+      "ar": "لاحقًا وجدني بيتر عند النافذة."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "You could have given me a clean tape and sent me home. Why didn't you?",
+      "ar": "كان بإمكانك أن تعطيني شريطًا نقيًا وترسليني إلى البيت. لماذا لم تفعلي؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "I nearly did. And I nearly told you the wrong story, too. I was so proud of what I could hear that I forgot to ask what was missing.",
+      "ar": "كدت أفعل. وكدت أيضًا أخبرك بالقصة الخطأ. كنت فخورة جدًا بما أستطيع سماعه حتى نسيت أن أسأل عما ينقص."
+     },
+     {
+      "speaker": "Mr. Cole",
+      "voice": "us-male",
+      "text": "And now?",
+      "ar": "والآن؟"
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Now I listen twice.",
+      "ar": "الآن أستمع مرتين."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "Behind us, they had started to sing, in the wrong key, like the first time.",
+      "ar": "خلفنا بدؤوا يغنون بنغمة خاطئة كالمرة الأولى."
+     },
+     {
+      "speaker": "Hannah",
+      "voice": "us-female",
+      "text": "And under the song, from an old man by the door, came four small notes, going down.",
+      "ar": "وتحت الأغنية جاءت من عجوز عند الباب أربع نغمات صغيرة هابطة."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What shows that the family thought about Hannah?",
+      "choices": [
+       "The invitation was in braille.",
+       "They sent a car for her.",
+       "They played the tape for her."
+      ],
+      "answer": "The invitation was in braille.",
+      "why": "وصلت البطاقة بخط برايل فقالت إن أحدهم بذل جهدًا."
+     },
+     {
+      "q": "What had Anna been told about her uncle?",
+      "choices": [
+       "that he did not want to see them",
+       "that he had died years ago",
+       "that he had taken the money"
+      ],
+      "answer": "that he did not want to see them",
+      "why": "كان أبوها يقول إنه لا يريد رؤيتهم."
+     },
+     {
+      "q": "What lesson does Hannah learn?",
+      "choices": [
+       "to ask what she might be missing",
+       "to keep every single secret that she hears",
+       "to stop repairing family tapes"
+      ],
+      "answer": "to ask what she might be missing",
+      "why": "اعترفت أنها نسيت أن تسأل عما ينقص، والآن تستمع مرتين."
+     }
+    ],
+    "words": [
+     {
+      "en": "invited",
+      "ar": "مدعو"
+     },
+     {
+      "en": "made an effort",
+      "ar": "بذل جهدًا"
+     },
+     {
+      "en": "guest",
+      "ar": "ضيف"
+     },
+     {
+      "en": "proud",
+      "ar": "فخور"
+     },
+     {
+      "en": "missing",
+      "ar": "ناقص"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

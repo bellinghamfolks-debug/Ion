@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "title": "The Bowl That Was Broken on Purpose",
+  "passage": "When a favorite cup breaks, most of us either throw it away or try to hide the damage. Good glue is supposed to be invisible. In Japan there is an old craft, called kintsugi, that does precisely the opposite. The broken pieces are joined with lacquer, a sticky material taken from a tree, and the joins are then covered with powdered gold. The cracks become the most noticeable part of the bowl.\nThe work cannot be hurried. The lacquer needs warm, damp air to harden, and each layer has to rest for days before the next one can be added. A single repair may take a month or longer. Raw lacquer can also irritate the skin badly, so beginners learn patience and caution at the same time. The gold comes last, and there is surprisingly little of it; most of the skill lies in what is underneath.\nThe craft is often presented abroad as a lesson about life: we are all broken, and our scars make us beautiful. Some Japanese craftspeople find this a little too sweet. They point out that the original motive was practical. A tea bowl that had been used by one's teacher, and by the teacher's teacher, could not simply be replaced. Repairing it was a way of continuing to use it.\nSuccess has produced a curious problem. As the style became fashionable, collectors were prepared to pay more for a repaired bowl than for a perfect one. According to one often repeated story, people even began to break good pottery in order to have it mended with gold. Whether or not this is true, cheap plates with printed golden lines can now be bought in many shops. They have never been broken, and so they have never been repaired.\nFor those who practice the craft seriously, the difference is easy to feel. Run your finger across a printed plate and it is perfectly smooth. Cross a real repair, and there is a slight ridge, the place where someone once decided that a thing was worth the trouble.",
+  "quiz": [
+   {
+    "q": "What is the passage mainly about?",
+    "choices": [
+     "a craft that makes repairs visible",
+     "the production of cheap plates",
+     "a method of hiding broken pottery",
+     "the rules of the tea ceremony"
+    ],
+    "answer": "a craft that makes repairs visible",
+    "why": "يصف النص حرفة تُظهر الكسر بالذهب بدل إخفائه."
+   },
+   {
+    "q": "How does kintsugi differ from ordinary repair?",
+    "choices": [
+     "It draws attention to the damage.",
+     "It uses no kind of glue at all.",
+     "It can usually be finished in one afternoon.",
+     "It is done only by collectors."
+    ],
+    "answer": "It draws attention to the damage.",
+    "why": "تصبح الشقوق أبرز جزء في الوعاء."
+   },
+   {
+    "q": "What does the lacquer need in order to harden?",
+    "choices": [
+     "warm and damp air",
+     "a layer of gold",
+     "strong sunlight",
+     "very cold water"
+    ],
+    "answer": "warm and damp air",
+    "why": "ورد أنه يحتاج إلى هواء دافئ رطب."
+   },
+   {
+    "q": "Why must beginners be careful?",
+    "choices": [
+     "The raw material can harm the skin.",
+     "The gold is extremely expensive.",
+     "The pieces are easily lost.",
+     "The bowls belong to their teachers."
+    ],
+    "answer": "The raw material can harm the skin.",
+    "why": "اللك الخام قد يهيّج الجلد بشدة."
+   },
+   {
+    "q": "What do some craftspeople think of the \"lesson about life\"?",
+    "choices": [
+     "It is overly sentimental.",
+     "It is the true origin of the craft.",
+     "It should be taught in schools.",
+     "It is offensive to foreigners."
+    ],
+    "answer": "It is overly sentimental.",
+    "why": "يرونها «حلوة أكثر من اللازم»، أي عاطفية مبالغًا فيها."
+   },
+   {
+    "q": "What was the original reason for such repairs?",
+    "choices": [
+     "to go on using a valued object",
+     "to raise the price of old bowls",
+     "to practice working with gold",
+     "to teach patience to children"
+    ],
+    "answer": "to go on using a valued object",
+    "why": "كان الدافع عمليًا: الاستمرار في استعمال وعاء ذي قيمة."
+   },
+   {
+    "q": "The word \"curious\" in the fourth paragraph means",
+    "choices": [
+     "strange",
+     "eager to learn",
+     "careful",
+     "serious"
+    ],
+    "answer": "strange",
+    "why": "تعني هنا غريب لا فضولي."
+   },
+   {
+    "q": "How does the writer treat the story about breaking good pottery?",
+    "choices": [
+     "as something that may not be true",
+     "as a fact proved by research",
+     "as a joke invented by shops",
+     "as advice for collectors"
+    ],
+    "answer": "as something that may not be true",
+    "why": "قال Whether or not this is true."
+   },
+   {
+    "q": "What is false about the plates sold in many shops?",
+    "choices": [
+     "Their golden lines do not mark a real repair.",
+     "Their gold is much more expensive than it seems to be.",
+     "They break more easily than old bowls.",
+     "They were made before kintsugi existed."
+    ],
+    "answer": "Their golden lines do not mark a real repair.",
+    "why": "خطوط مطبوعة على أطباق لم تنكسر قط."
+   },
+   {
+    "q": "What does the \"slight ridge\" represent to the writer?",
+    "choices": [
+     "the value someone placed on the object",
+     "a mistake that was made by a beginner",
+     "the age of the original clay",
+     "the difference in price"
+    ],
+    "answer": "the value someone placed on the object",
+    "why": "علامة على أن شخصًا رأى الشيء يستحق العناء."
+   }
+  ]
+ },
+ "log": []
+}

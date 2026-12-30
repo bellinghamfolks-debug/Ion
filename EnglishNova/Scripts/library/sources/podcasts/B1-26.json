@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Yellow Umbrella",
+  "titleAr": "المظلة الصفراء",
+  "lines": [
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "In January, a yellow umbrella was left on a bench outside a library.",
+    "ar": "في يناير تُركت مظلة صفراء على مقعد أمام مكتبة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Nobody knows who left it, but a small card had been tied to the handle.",
+    "ar": "لا أحد يعرف من تركها، لكن بطاقة صغيرة كانت مربوطة بالمقبض."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It said, \"Borrow me. Then leave me where somebody will need me.\"",
+    "ar": "كُتب عليها: «استعرني. ثم اتركني حيث يحتاج إليّ أحد»."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It was first taken by a student, who was late for an exam and very wet.",
+    "ar": "أخذها أولًا طالب متأخر عن امتحانه ومبلل جدًا."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "He passed the exam, and he hung the umbrella on the door of the hospital.",
+    "ar": "نجح في الامتحان وعلق المظلة على باب المستشفى."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "There it was found by a man who had just become a father.",
+    "ar": "هناك وجدها رجل صار أبًا للتو."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "He'd walked out into the rain without noticing that it was raining.",
+    "ar": "كان قد خرج إلى المطر دون أن يلاحظ أنها تمطر."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "In March, it was seen at the bus station. In May, it was used as a goal by four boys with a ball.",
+    "ar": "في مارس شوهدت في محطة الحافلات. وفي مايو استعملها أربعة أولاد مرمى لكرتهم."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "One of its bones was broken, and it was mended by a tailor, who never mentioned it to anybody.",
+    "ar": "انكسر أحد أضلاعها فأصلحه خياط لم يذكر ذلك لأحد قط."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "During the summer, it was forgotten for six weeks behind the curtain of a barbershop.",
+    "ar": "في الصيف نُسيت ستة أسابيع خلف ستارة محل حلاقة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Then the autumn came, and so did the rain, and off it went again.",
+    "ar": "ثم جاء الخريف وجاء معه المطر فانطلقت من جديد."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "By then, the card was full. People had been writing on it, in smaller and smaller letters.",
+    "ar": "كانت البطاقة قد امتلأت حينها. كان الناس يكتبون عليها بحروف أصغر فأصغر."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "\"Thank you. It was my first day at work.\" \"Thank you. I'd been crying, and nobody could tell.\"",
+    "ar": "«شكرًا. كان أول يوم لي في العمل». «شكرًا. كنت أبكي ولم يلاحظ أحد»."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "In December, an old woman sat down on the bench outside the library, and there was the umbrella.",
+    "ar": "في ديسمبر جلست عجوز على المقعد أمام المكتبة فوجدت المظلة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She read every word on the card. It took her a long time.",
+    "ar": "قرأت كل كلمة على البطاقة. استغرق ذلك وقتًا طويلًا."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Then she took a clean card out of her bag and tied it to the handle. She walked home in the rain, smiling.",
+    "ar": "ثم أخرجت من حقيبتها بطاقة نظيفة وربطتها بالمقبض ومشت إلى بيتها تحت المطر مبتسمة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What were people asked to do with the umbrella?",
+    "choices": [
+     "use it and pass it on",
+     "return it to the library",
+     "buy a new one"
+    ],
+    "answer": "use it and pass it on",
+    "why": "كُتب على البطاقة أن يستعيرها المرء ثم يتركها لمن يحتاج."
+   },
+   {
+    "q": "Who repaired it?",
+    "choices": [
+     "a tailor",
+     "a barber",
+     "a student"
+    ],
+    "answer": "a tailor",
+    "why": "أصلحها خياط لم يذكر ذلك لأحد."
+   },
+   {
+    "q": "Who is the old woman, most probably?",
+    "choices": [
+     "the person who left the umbrella",
+     "a doctor from the hospital",
+     "the owner of the bakery"
+    ],
+    "answer": "the person who left the umbrella",
+    "why": "كانت معها بطاقة نظيفة جاهزة، فهي على الأرجح من بدأت الفكرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "borrow",
+    "ar": "يستعير"
+   },
+   {
+    "en": "handle",
+    "ar": "مقبض"
+   },
+   {
+    "en": "passed the exam",
+    "ar": "نجح في الامتحان"
+   },
+   {
+    "en": "mended",
+    "ar": "أصلح"
+   },
+   {
+    "en": "tied",
+    "ar": "ربط"
+   }
+  ]
+ },
+ "log": []
+}

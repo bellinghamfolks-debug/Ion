@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "Pronouncing the Dark L at Word Ends",
+  "titleAr": "نطق اللام المفخمة في نهايات الكلمات الإنجليزية",
+  "howAr": [
+   "ضع طرف لسانك بثبات خلف أسنانك العلوية مباشرة على اللثة العظمية، كما تنطق اللام العادية.",
+   "دون أن تفقد ملامسة طرف لسانك للثة، اسحب مؤخرة لسانك إلى الخلف وارفعها قليلاً باتجاه الحلق كأنك تهم بنطق ضمة عميقة.",
+   "ضع باطن إصبعك على حنجرتك من الخارج لتشعر باهتزاز الأوتار الصوتية المستمر مع اندفاع الصوت.",
+   "دع الهواء يخرج بسلاسة من جانبي لسانك من فوق أضراسك دون أن تقطع مجرى النفس.",
+   "أبقِ شفتيك مسترخيتين تماماً دون لفهما أو ضمهما إلى الأمام كما تفعل مع حرف الواو."
+  ],
+  "testAr": "انطق كلمة 'feel' ومد الصوت في نهايتها: ضع سبابتك ملامسة لشفتيك برفق للتأكد من ثباتهما وعدم اندفاعهما للأمام، وتأكد بيدك الأخرى من وجود اهتزاز واضح في الحنجرة مع بقاء طرف لسانك ثابتاً خلف أسنانك العلوية.",
+  "pairs": [
+   {
+    "a": "fee",
+    "b": "feel",
+    "aAr": "رسوم",
+    "bAr": "يشعر"
+   },
+   {
+    "a": "toe",
+    "b": "toll",
+    "aAr": "إصبع القدم",
+    "bAr": "رسوم المرور"
+   },
+   {
+    "a": "go",
+    "b": "goal",
+    "aAr": "يذهب",
+    "bAr": "هدف"
+   },
+   {
+    "a": "see",
+    "b": "seal",
+    "aAr": "يرى",
+    "bAr": "يختم"
+   },
+   {
+    "a": "pay",
+    "b": "pale",
+    "aAr": "يدفع",
+    "bAr": "شاحب"
+   },
+   {
+    "a": "pie",
+    "b": "pile",
+    "aAr": "فطيرة",
+    "bAr": "كومة"
+   },
+   {
+    "a": "ray",
+    "b": "rail",
+    "aAr": "شعاع",
+    "bAr": "سكة حديدية"
+   },
+   {
+    "a": "so",
+    "b": "soul",
+    "aAr": "لذلك",
+    "bAr": "روح"
+   },
+   {
+    "a": "bay",
+    "b": "bail",
+    "aAr": "خليج",
+    "bAr": "كفالة"
+   },
+   {
+    "a": "too",
+    "b": "tool",
+    "aAr": "أيضاً",
+    "bAr": "أداة"
+   }
+  ],
+  "words": [
+   "call",
+   "tall",
+   "bell",
+   "hill",
+   "pool",
+   "real",
+   "bowl",
+   "sell",
+   "full",
+   "cool"
+  ],
+  "sentences": [
+   "Bill put the tall metal stool near the back wall.",
+   "If the well runs dry, we will call our uncle for help.",
+   "Did you feel the cool chill coming through that small hole?",
+   "Paul hung his heavy wool shawl on the nail by the hall.",
+   "Can you tell me if this old cell phone will still sell?",
+   "Every spring, we fill the bird feeder and clean the grill."
+  ],
+  "twister": "Tell Paul to pull the tall mule up the hill."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Several Arabic definitions in the minimal pairs contained redundant alternate glosses ('وعاء أو زبدية', 'قضيب معدني أو سكة').",
+    "Step 1 instructed the learner to press the tongue tip forcefully ('بقوة'), which causes excessive tension rather than clean articulation."
+   ]
+  }
+ ]
+}

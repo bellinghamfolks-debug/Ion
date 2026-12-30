@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Three Words in Court",
+  "titleAr": "ثلاث كلمات في المحكمة",
+  "lines": [
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "I had been paid, I regret to say, extremely well to be certain.",
+    "ar": "يؤسفني القول إنني كنت قد تقاضيت أجرًا مجزيًا جدًا كي أكون متأكدًا."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "My field is handwriting. I'd given evidence in some two hundred trials, and I owned a gray suit that did nothing else.",
+    "ar": "مجالي هو الخطوط. أدليت بشهادتي في نحو مئتي محاكمة، وكنت أملك بدلة رمادية لا عمل لها سوى ذلك."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "The question on this occasion was whether a will had been signed by a Mrs. Ottoline Frame, or by her devoted nephew.",
+    "ar": "كان السؤال هذه المرة هل وقّعت الوصية السيدة أوتولين فريم أم ابن أخيها المخلص."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "I had told the lawyers in private that the signature was probably hers. Lawyers have a way of hearing \"probably\" as a mere courtesy.",
+    "ar": "كنت قد قلت للمحامين على انفراد إن التوقيع لها على الأرجح. وللمحامين طريقة في سماع «على الأرجح» كمجاملة فحسب."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "\"Dr. Pell,\" said our man, beaming, \"is this the signature of Mrs. Frame?\"",
+    "ar": "قال محامينا وهو يشع ابتسامًا: «دكتور بيل، هل هذا توقيع السيدة فريم؟»."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "Rarely have I wanted so much to be a dentist.",
+    "ar": "نادرًا ما تمنيت بهذا القدر أن أكون طبيب أسنان."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "\"I don't know,\" I said.",
+    "ar": "قلت: «لا أعرف»."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "It is not a long sentence. It seemed, however, to take up most of the morning.",
+    "ar": "ليست جملة طويلة. لكنها بدت كأنها استغرقت معظم الصباح."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "Our man's smile stayed exactly where it was, like a hat left behind on a chair.",
+    "ar": "بقيت ابتسامة محامينا في مكانها تمامًا كقبعة نُسيت على كرسي."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "The judge leaned forward. In thirty years on the bench, she remarked, she had not often heard an expert say so, and she wondered whether I would care to go on.",
+    "ar": "انحنت القاضية إلى الأمام. علقت بأنها في ثلاثين سنة على المنصة لم تسمع خبيرًا يقول ذلك كثيرًا، وتساءلت هل أود المتابعة."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "I explained what I did know: that an old hand trembles, that a careful forger trembles too, and that four letters are not enough to tell the two apart.",
+    "ar": "شرحت ما أعرفه فعلًا: أن اليد العجوز ترتجف، وأن المزوّر الحذر يرتجف أيضًا، وأن أربعة أحرف لا تكفي للتمييز بينهما."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "The other side's expert, a cheerful man, had been entirely sure. By noon he was noticeably less so.",
+    "ar": "كان خبير الطرف الآخر، وهو رجل بشوش، متأكدًا تمامًا. وبحلول الظهر كان أقل تأكدًا بشكل ملحوظ."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "In the end it was settled by a milkman, who had seen her sign it. It generally is a milkman.",
+    "ar": "في النهاية حسم الأمر بائع حليب رآها توقّع. غالبًا ما يكون بائع حليب."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "I was not, needless to say, engaged by that firm again.",
+    "ar": "غني عن القول إن ذلك المكتب لم يستعن بي مرة أخرى."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "But for some years afterwards, when judges had to choose whom to believe, it was my name that they wrote down.",
+    "ar": "لكن لسنوات بعدها، حين كان على القضاة أن يختاروا من يصدقون، كان اسمي هو ما يدونونه."
+   },
+   {
+    "speaker": "Edmund",
+    "voice": "uk-male",
+    "text": "It turns out that one's \"yes\" is worth precisely as much as one's \"I don't know\".",
+    "ar": "يتضح أن قيمة «نعم» عند المرء تساوي بالضبط قيمة «لا أعرف» عنده."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What had the lawyers misunderstood?",
+    "choices": [
+     "They took his doubt for politeness.",
+     "They believed that he was the nephew.",
+     "They thought that the will was missing."
+    ],
+    "answer": "They took his doubt for politeness.",
+    "why": "سمعوا «على الأرجح» كمجاملة لا كشك حقيقي."
+   },
+   {
+    "q": "Why couldn't he identify the signature?",
+    "choices": [
+     "Age and forgery can look alike.",
+     "He had left his glasses at home.",
+     "The paper had been destroyed."
+    ],
+    "answer": "Age and forgery can look alike.",
+    "why": "يد العجوز ترتجف ويد المزوّر الحذر ترتجف أيضًا."
+   },
+   {
+    "q": "What is the point of the final sentence?",
+    "choices": [
+     "Admitting ignorance makes one's certainty credible.",
+     "Experts should avoid answering in court.",
+     "Both answers are equally worthless."
+    ],
+    "answer": "Admitting ignorance makes one's certainty credible.",
+    "why": "من يعترف بما لا يعرف يصدقه الناس حين يؤكد."
+   }
+  ],
+  "words": [
+   {
+    "en": "evidence",
+    "ar": "شهادة"
+   },
+   {
+    "en": "will",
+    "ar": "وصية"
+   },
+   {
+    "en": "courtesy",
+    "ar": "مجاملة"
+   },
+   {
+    "en": "forger",
+    "ar": "مزوّر"
+   },
+   {
+    "en": "needless to say",
+    "ar": "غني عن القول"
+   }
+  ]
+ },
+ "log": []
+}

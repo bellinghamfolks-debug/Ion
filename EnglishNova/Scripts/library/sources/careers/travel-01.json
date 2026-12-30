@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "At the check-in desk",
+  "titleAr": "عند مكتب تسجيل الوصول",
+  "lines": [
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Hello. Where are you flying today?",
+    "ar": "مرحبًا. إلى أين تسافر اليوم؟"
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "To Istanbul. Here's my passport.",
+    "ar": "إلى إسطنبول. تفضلي جواز سفري."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Thank you. How many bags do you have?",
+    "ar": "شكرًا. كم حقيبة معك؟"
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "One big bag and one small one.",
+    "ar": "حقيبة كبيرة وأخرى صغيرة."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Please put the big one here. Oh, it's twenty-six kilos.",
+    "ar": "ضع الكبيرة هنا من فضلك. آه، وزنها ستة وعشرون كيلوغرامًا."
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "Is that a problem?",
+    "ar": "هل هذه مشكلة؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "The limit is twenty-three. You can pay, or take something out.",
+    "ar": "الحد ثلاثة وعشرون. يمكنك أن تدفع أو تُخرج شيئًا."
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "I have three kilos of dates for my aunt.",
+    "ar": "معي ثلاثة كيلوغرامات من التمر لخالتي."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Put them in your small bag. Your aunt will be happy.",
+    "ar": "ضعها في حقيبتك الصغيرة. ستفرح خالتك."
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "Good idea. Now it's twenty-three!",
+    "ar": "فكرة جيدة. صارت ثلاثة وعشرين!"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Perfect. Would you like a window seat or an aisle seat?",
+    "ar": "ممتاز. هل تريد مقعدًا بجانب النافذة أم الممر؟"
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "Aisle, please. I walk a lot.",
+    "ar": "الممر من فضلك. أتحرك كثيرًا."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Here's your boarding pass. Your gate is B12.",
+    "ar": "تفضل بطاقة الصعود. بوابتك ب 12."
+   },
+   {
+    "speaker": "Jamal",
+    "voice": "us-male",
+    "text": "What time should I be there?",
+    "ar": "في أي ساعة يجب أن أكون هناك؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "By half past ten. Have a good flight!",
+    "ar": "قبل العاشرة والنصف. رحلة سعيدة!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with Jamal's big bag?",
+    "choices": [
+     "It is too heavy.",
+     "It is too old.",
+     "It is open."
+    ],
+    "answer": "It is too heavy.",
+    "why": "وزنها ستة وعشرون والحد ثلاثة وعشرون."
+   },
+   {
+    "q": "How does he solve the problem?",
+    "choices": [
+     "He moves the dates.",
+     "He pays more money.",
+     "He leaves the bag there."
+    ],
+    "answer": "He moves the dates.",
+    "why": "نقل التمر إلى حقيبته الصغيرة."
+   },
+   {
+    "q": "Why does he want an aisle seat?",
+    "choices": [
+     "He likes to move around.",
+     "He is afraid of windows.",
+     "He wants to sleep."
+    ],
+    "answer": "He likes to move around.",
+    "why": "قال I walk a lot."
+   },
+   {
+    "q": "When must he be at the gate?",
+    "choices": [
+     "before 10:30",
+     "at 12 o'clock",
+     "after his meal"
+    ],
+    "answer": "before 10:30",
+    "why": "قالت الموظفة By half past ten."
+   }
+  ],
+  "words": [
+   {
+    "en": "passport",
+    "ar": "جواز سفر"
+   },
+   {
+    "en": "kilos",
+    "ar": "كيلوغرامات"
+   },
+   {
+    "en": "limit",
+    "ar": "حد"
+   },
+   {
+    "en": "dates",
+    "ar": "تمر"
+   },
+   {
+    "en": "aisle",
+    "ar": "ممر"
+   },
+   {
+    "en": "boarding pass",
+    "ar": "بطاقة الصعود"
+   },
+   {
+    "en": "gate",
+    "ar": "بوابة"
+   },
+   {
+    "en": "flight",
+    "ar": "رحلة جوية"
+   }
+  ],
+  "goalAr": "تسلّم حقيبتك في المطار، وتختار مقعدك، وتسأل عن البوابة.",
+  "phrases": [
+   {
+    "en": "Here's my passport.",
+    "ar": "تفضل جواز سفري."
+   },
+   {
+    "en": "How many bags do you have?",
+    "ar": "كم حقيبة معك؟"
+   },
+   {
+    "en": "Is that a problem?",
+    "ar": "هل هذه مشكلة؟"
+   },
+   {
+    "en": "The limit is twenty-three.",
+    "ar": "الحد ثلاثة وعشرون."
+   },
+   {
+    "en": "Would you like a window seat",
+    "ar": "هل تريد مقعدًا بجانب النافذة"
+   },
+   {
+    "en": "Here's your boarding pass.",
+    "ar": "تفضل بطاقة الصعود."
+   },
+   {
+    "en": "What time should I be there?",
+    "ar": "في أي ساعة يجب أن أكون هناك؟"
+   },
+   {
+    "en": "Have a good flight!",
+    "ar": "رحلة سعيدة!"
+   }
+  ],
+  "roleplay": "You are at the airport and your bag is too heavy; the tutor works at the check-in desk."
+ },
+ "log": []
+}

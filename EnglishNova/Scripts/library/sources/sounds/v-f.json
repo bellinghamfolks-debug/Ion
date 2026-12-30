@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "title": "Distinguishing V and F",
+  "titleAr": "التمييز بين صوتي V و F",
+  "howAr": [
+   "ضع حافة أسنانك العلوية برفق على الجزء الرطب الداخلي من شفتك السفلية.",
+   "لإخراج صوت F، ادفع هواء الزفير بسلاسة بين الأسنان والشفة دون إحداث اهتزاز في الحنجرة، تماماً كحرف الفاء.",
+   "لإخراج صوت V، حافظ على نفس موقع الأسنان والشفة بالضبط، ولكن أضف صوتاً من حنجرتك لتشعر بارتجاج ونغمة مسموعة.",
+   "عند نطق F، ستشعر بمرور هواء بارد وسريع إذا قرّبت راحة يدك من فمك، بينما يقل اندفاع الهواء في صوت V."
+  ],
+  "testAr": "ضع طرف إصبعين برفق على تفاحة آدم أو منتصف الرقبة، وانطق الصوتين بالتناوب: مع صوت F لن تجد أي اهتزاز تحت أصابعك، ومع صوت V ستشعر فجأة بذبذبة مستمرة وواضحة تشبه طنين النحلة.",
+  "pairs": [
+   {
+    "a": "van",
+    "b": "fan",
+    "aAr": "شاحنة صغيرة",
+    "bAr": "مروحة"
+   },
+   {
+    "a": "vine",
+    "b": "fine",
+    "aAr": "كرمة",
+    "bAr": "بخير"
+   },
+   {
+    "a": "view",
+    "b": "few",
+    "aAr": "منظر",
+    "bAr": "قليل"
+   },
+   {
+    "a": "vast",
+    "b": "fast",
+    "aAr": "شاسع",
+    "bAr": "سريع"
+   },
+   {
+    "a": "vault",
+    "b": "fault",
+    "aAr": "خزنة",
+    "bAr": "خطأ"
+   },
+   {
+    "a": "very",
+    "b": "ferry",
+    "aAr": "جداً",
+    "bAr": "عبّارة"
+   },
+   {
+    "a": "leave",
+    "b": "leaf",
+    "aAr": "يغادر",
+    "bAr": "ورقة شجر"
+   },
+   {
+    "a": "save",
+    "b": "safe",
+    "aAr": "ينقذ",
+    "bAr": "آمن"
+   },
+   {
+    "a": "prove",
+    "b": "proof",
+    "aAr": "يثبت",
+    "bAr": "دليل"
+   },
+   {
+    "a": "serve",
+    "b": "surf",
+    "aAr": "يخدم",
+    "bAr": "يركب الأمواج"
+   }
+  ],
+  "words": [
+   "flavor",
+   "travel",
+   "flight",
+   "forgive",
+   "voice",
+   "silver",
+   "fever",
+   "twelve",
+   "provide",
+   "scarf"
+  ],
+  "sentences": [
+   "Five visitors arrived at the farm before noon.",
+   "Can you move that heavy fan away from the stove?",
+   "Fiona saved four files on her computer last night.",
+   "Every summer, we travel to a quiet village near the forest.",
+   "Put the fresh vegetables in the large bowl on the shelf.",
+   "He felt nervous when he gave his first speech."
+  ],
+  "twister": "Five brave farmers visit five vast fields."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "The word 'nephew' has an ambiguous pronunciation (/f/ in American English, often /v/ in British English), making it a poor practice word for distinguishing the two.",
+    "The phrase 'white bowl' relies on a visual descriptor; changed to 'large bowl' to be more tactile and inclusive for blind learners.",
+    "Minor tweaks to the Arabic explanations to make the physical descriptions of the throat and vocal cords even clearer."
+   ]
+  }
+ ]
+}

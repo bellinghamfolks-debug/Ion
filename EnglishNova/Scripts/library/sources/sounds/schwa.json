@@ -1,0 +1,108 @@
+{
+ "doc": {
+  "title": "The Weak Central Vowel: Schwa",
+  "titleAr": "الصوت الحيادي الضعيف: الشوا",
+  "howAr": [
+   "ارخِ فكك السفلي قليلاً حتى تنفرج الشفتان براحة تامة دون شد أو تدوير.",
+   "دع لسانك يستقر في منتصف الفم مستوياً ومرتاحاً دون ملامسة الأسنان.",
+   "ضع طرف إصبعك على حنجرتك لتتحسس الحبال الصوتية.",
+   "أخرج صوتاً قصيراً وخافتاً جداً من الحلق بتكاسل، وكأنك تتنهد بخفة.",
+   "احرص ألا تفتح فمك بمد أو اتساع؛ فالصوت سريع وغير مجهد إطلاقاً."
+  ],
+  "testAr": "ضع راحة يدك أمام فمك والمس حنجرتك بإصبعك؛ عند نطق الصوت بشكل صحيح، ستشعر باهتزاز خفيف جداً تحت إصبعك، ولن تلمس يدك سوى دفقة هواء قصيرة وضعيفة للغاية دون أن يتحرك فكك.",
+  "pairs": [
+   {
+    "a": "asleep",
+    "b": "sleep",
+    "aAr": "نائم",
+    "bAr": "نوم"
+   },
+   {
+    "a": "ahead",
+    "b": "head",
+    "aAr": "إلى الأمام",
+    "bAr": "رأس"
+   },
+   {
+    "a": "awake",
+    "b": "wake",
+    "aAr": "مستيقظ",
+    "bAr": "يستيقظ"
+   },
+   {
+    "a": "around",
+    "b": "round",
+    "aAr": "حول",
+    "bAr": "مستدير"
+   },
+   {
+    "a": "along",
+    "b": "long",
+    "aAr": "بمحاذاة",
+    "bAr": "طويل"
+   },
+   {
+    "a": "support",
+    "b": "sport",
+    "aAr": "دعم",
+    "bAr": "رياضة"
+   },
+   {
+    "a": "terrain",
+    "b": "train",
+    "aAr": "تضاريس",
+    "bAr": "قطار"
+   },
+   {
+    "a": "parade",
+    "b": "prayed",
+    "aAr": "استعراض",
+    "bAr": "صلّى"
+   },
+   {
+    "a": "arise",
+    "b": "rise",
+    "aAr": "ينشأ",
+    "bAr": "يرتفع"
+   },
+   {
+    "a": "account",
+    "b": "count",
+    "aAr": "حساب",
+    "bAr": "عَدّ"
+   }
+  ],
+  "words": [
+   "sofa",
+   "banana",
+   "pencil",
+   "lemon",
+   "cousin",
+   "doctor",
+   "about",
+   "today",
+   "problem",
+   "camera"
+  ],
+  "sentences": [
+   "There is a cup of water on the table beside you.",
+   "Can you open the bottom drawer for a second?",
+   "My cousin bought a lemon and a melon at the market.",
+   "Tariq arrived about seven minutes ago.",
+   "The doctor suggested a walk around the garden.",
+   "Please listen to your brother and consider his advice."
+  ],
+  "twister": "A clever baker bought a buttered bun for a brother."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The pair 'police / please' is not a minimal pair because the final consonants differ (/s/ vs /z/).",
+    "The pair 'affect / effect' is unreliable for teaching schwa because both are commonly pronounced with an initial schwa (/ə/) in natural connected speech.",
+    "In 'asleep' (نائم) vs 'sleep' (ينام), the parts of speech were mismatched; 'sleep' should be 'نوم' to match nominal/adjectival forms."
+   ]
+  }
+ ]
+}

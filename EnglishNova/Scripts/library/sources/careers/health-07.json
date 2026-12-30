@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Handover between nurses",
+  "titleAr": "تسليم الوردية بين الممرضين",
+  "lines": [
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "Have you got five minutes for the handover? There are only two you need to worry about.",
+    "ar": "هل لديك خمس دقائق لتسليم الوردية؟ هناك مريضان فقط يحتاجان إلى انتباهك."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "Let me get a pen. Go on.",
+    "ar": "دعيني أحضر قلمًا. تفضلي."
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "Bed four, Mrs. Lowe, seventy-one, second day after her hip operation.",
+    "ar": "السرير الرابع، السيدة لو، واحد وسبعون عامًا، في اليوم الثاني بعد عملية الورك."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "How was her day?",
+    "ar": "كيف كان يومها؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "She walked to the window and back this morning. Since lunch she's been quieter than usual.",
+    "ar": "مشت إلى النافذة وعادت هذا الصباح. ومنذ الغداء وهي أهدأ من المعتاد."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "Quieter how?",
+    "ar": "أهدأ كيف؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "She normally tells me about her roses. This afternoon she just said yes and no.",
+    "ar": "عادة تحدثني عن ورودها. وبعد ظهر اليوم لم تقل سوى نعم ولا."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "And her temperature?",
+    "ar": "وحرارتها؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "Slightly up at four o'clock, thirty-seven eight. The doctor knows and wants it checked every hour.",
+    "ar": "ارتفعت قليلًا في الرابعة: سبع وثلاثون وثمانية. الطبيب يعلم ويريد قياسها كل ساعة."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "Every hour. When is the next one due?",
+    "ar": "كل ساعة. متى القياس التالي؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "At seven, so that one's yours. If it goes over thirty-eight, call him straight away.",
+    "ar": "في السابعة، فهو عليك. وإذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "Seven o'clock, over thirty-eight, call. Who's the other one?",
+    "ar": "السابعة، فوق الثمانية والثلاثين، أتصل. ومن الآخر؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "Mr. Osei in bed nine. He's going home tomorrow, but nobody has told his son.",
+    "ar": "السيد أوسي في السرير التاسع. سيخرج غدًا، لكن لم يخبر أحد ابنه."
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "Is the number in his notes?",
+    "ar": "هل الرقم في ملفه؟"
+   },
+   {
+    "speaker": "Beth",
+    "voice": "young-female",
+    "text": "Yes, but it's the old one. The new one is on this piece of paper. Don't lose it!",
+    "ar": "نعم، لكنه الرقم القديم. الجديد على هذه الورقة. لا تضيعها!"
+   },
+   {
+    "speaker": "Tariq",
+    "voice": "us-male",
+    "text": "I'm putting it in the notes right now. Go home, Beth.",
+    "ar": "سأضعه في الملف حالًا. عودي إلى بيتك يا بيث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What worries Beth about Mrs. Lowe?",
+    "choices": [
+     "She has stopped chatting.",
+     "She refuses to walk.",
+     "She cannot find her roses."
+    ],
+    "answer": "She has stopped chatting.",
+    "why": "لاحظت أنها أهدأ من المعتاد ولم تعد تتحدث عن ورودها."
+   },
+   {
+    "q": "What must Tariq do at seven?",
+    "choices": [
+     "check a temperature",
+     "call Mr. Osei's son",
+     "help a patient walk"
+    ],
+    "answer": "check a temperature",
+    "why": "القياس التالي لحرارة السيدة لو في السابعة."
+   },
+   {
+    "q": "When should he phone the doctor?",
+    "choices": [
+     "if her temperature passes thirty-eight",
+     "if she asks for him",
+     "after every check"
+    ],
+    "answer": "if her temperature passes thirty-eight",
+    "why": "قالت بيث: إذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا."
+   },
+   {
+    "q": "What does Tariq do with the new number?",
+    "choices": [
+     "He adds it to the notes.",
+     "He keeps it in his pocket.",
+     "He gives it back to Beth."
+    ],
+    "answer": "He adds it to the notes.",
+    "why": "قال إنه يضعه في الملف حالًا حتى لا يضيع."
+   }
+  ],
+  "words": [
+   {
+    "en": "handover",
+    "ar": "تسليم الوردية"
+   },
+   {
+    "en": "hip",
+    "ar": "ورك"
+   },
+   {
+    "en": "usual",
+    "ar": "المعتاد"
+   },
+   {
+    "en": "slightly",
+    "ar": "قليلًا"
+   },
+   {
+    "en": "due",
+    "ar": "حان موعده"
+   },
+   {
+    "en": "straight away",
+    "ar": "فورًا"
+   },
+   {
+    "en": "notes",
+    "ar": "ملف المريض"
+   },
+   {
+    "en": "pen",
+    "ar": "قلم"
+   }
+  ],
+  "goalAr": "تسلّم معلومات مريض لزميل باختصار: من هو، وماذا حدث، وما المطلوب.",
+  "phrases": [
+   {
+    "en": "Have you got five minutes",
+    "ar": "هل لديك خمس دقائق"
+   },
+   {
+    "en": "quieter than usual",
+    "ar": "أهدأ من المعتاد"
+   },
+   {
+    "en": "Quieter how?",
+    "ar": "أهدأ كيف؟"
+   },
+   {
+    "en": "When is the next one due?",
+    "ar": "متى موعد التالي؟"
+   },
+   {
+    "en": "that one's yours",
+    "ar": "هذا عليك"
+   },
+   {
+    "en": "call him straight away",
+    "ar": "اتصل به فورًا"
+   },
+   {
+    "en": "nobody has told his son",
+    "ar": "لم يخبر أحد ابنه"
+   },
+   {
+    "en": "Is the number in his notes?",
+    "ar": "هل الرقم في ملفه؟"
+   }
+  ],
+  "roleplay": "You are finishing your shift and must hand over one patient to the next nurse; the tutor is the nurse, who asks for exact details."
+ },
+ "log": []
+}

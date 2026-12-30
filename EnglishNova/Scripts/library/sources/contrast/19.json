@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "title": "Expressing Ability, Obligation, and Advice: Can, Must, Should",
+  "titleAr": "التعبير عن القدرة والإلزام والنصيحة: can و must و should",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، نستخدم أفعالاً أو تعابير مختلفة للتعبير عن هذه المعاني، فنقول يستطيع أو يقدر للقدرة، ويجب أو يلزم للإلزام، وينبغي أو من الأفضل للنصيحة. وعادة ما نضع بعدها حرف أن مع فعل مضارع تتغير حركته بحسب الفاعل، مثل: يجب أن تغادرَ مبكراً.",
+  "englishWay": "في الإنجليزية، نستخدم أفعالاً مساعدة مميزة: can للاستطاعة، وmust للإلزام الضروري والقواعد الصارمة، وshould للنصيحة المفيدة. هذه الكلمات لا تتغير أبداً مع الضمائر المختلفة، فلا نضيف لها حرف s مع المفرد، ويأتي بعدها دائماً الفعل في شكله المجرد دون كلمة to.",
+  "mistakes": [
+   {
+    "wrong": "He cans speak three languages.",
+    "right": "He can speak three languages.",
+    "whyAr": "الأفعال المساعدة مثل can لا تقبل إضافة حرف s في نهايتها، حتى لو كان الفاعل مفرداً غائباً."
+   },
+   {
+    "wrong": "You must to show your passport at the gate.",
+    "right": "You must show your passport at the gate.",
+    "whyAr": "يأتي الفعل بعد must في المصدر مباشرة دون أداة الربط to."
+   },
+   {
+    "wrong": "I think you should drinking more water.",
+    "right": "I think you should drink more water.",
+    "whyAr": "الفعل بعد should يكون دائماً في التصريف الأساسي دون أي زيادة مثل ing."
+   },
+   {
+    "wrong": "Do you can swim across the river?",
+    "right": "Can you swim across the river?",
+    "whyAr": "عند تكوين السؤال مع can، لا نستخدم do، بل ننقل can إلى أول الجملة قبل الفاعل مباشرة."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can your brother fix this washing machine?",
+    "ar": "هل يستطيع أخوك إصلاح هذه الغسالة؟"
+   },
+   {
+    "en": "Passengers must wear their seatbelts during takeoff.",
+    "ar": "يجب على الركاب ربط أحزمة الأمان أثناء الإقلاع."
+   },
+   {
+    "en": "You've worked all day, so you should rest tonight.",
+    "ar": "لقد عملت طوال اليوم، لذا ينبغي أن ترتاح الليلة."
+   },
+   {
+    "en": "We can't hear the speaker from the back row.",
+    "ar": "لا نستطيع سماع المتحدث من الصف الخلفي."
+   },
+   {
+    "en": "Should I bring some fresh bread for dinner?",
+    "ar": "هل من الأفضل أن أحضر بعض الخبز الطازج للعشاء؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I don't need a translator. I ____ speak Arabic and English.",
+    "choices": [
+     "can",
+     "must",
+     "should"
+    ],
+    "answer": "can",
+    "why": "المتحدث يعبر عن قدرته على التحدث بلغتين، وللتعبير عن الاستطاعة نستخدم can."
+   },
+   {
+    "q": "You ____ have a ticket to enter the stadium. It's the rule.",
+    "choices": [
+     "must",
+     "can",
+     "should"
+    ],
+    "answer": "must",
+    "why": "وجود التذكرة شرط أساسي وقانون لدخول الملعب، وللتعبير عن القواعد والإلزام نستخدم must."
+   },
+   {
+    "q": "____ I bring anything to the party tonight?",
+    "choices": [
+     "Should",
+     "Ought",
+     "Am"
+    ],
+    "answer": "Should",
+    "why": "لطلب النصيحة أو الرأي نستخدم should. الخيار ought يحتاج إلى to، و am لا يصح استخدامها مع فعل في المصدر (bring)."
+   },
+   {
+    "q": "It is raining outside, so you should ____ an umbrella.",
+    "choices": [
+     "take",
+     "to take",
+     "taking"
+    ],
+    "answer": "take",
+    "why": "يأتي بعد الفعل المساعد should فعل في المصدر المجرد تماماً من أي لواحق ومن كلمة to."
+   },
+   {
+    "q": "Can your sister ____ French fluently?",
+    "choices": [
+     "speak",
+     "speaks",
+     "to speak"
+    ],
+    "answer": "speak",
+    "why": "يأتي الفعل دائماً في المصدر المجرد بعد can، فلا نضيف له s حتى لو كان الفاعل مفرداً."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz 2 had more than one defensible answer ('must' could also be used for saving electricity if it's a strict household/office rule).",
+    "Quiz 5 used highly unnatural distractors ('Does can', 'Is can'). If 'Does' were used alone, it would create a grammatically correct sentence, breaking the 'exactly one right choice' rule. Changed to test the verb form after 'can'."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz questions 1, 2, and 3 had multiple defensible answers (must/can/should could all fit grammatically and semantically in the original contexts). Modified the contexts and distractors to ensure only one correct answer."
+   ]
+  }
+ ]
+}

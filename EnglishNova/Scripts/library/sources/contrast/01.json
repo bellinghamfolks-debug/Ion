@@ -1,0 +1,113 @@
+{
+ "doc": {
+  "title": "Using 'To Be' in Present Sentences",
+  "titleAr": "فعل الكينونة في زمن الحاضر",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، تتكون الجملة الاسمية من مبتدأ وخبر دون الحاجة إلى فعل في الحاضر؛ فنقول مثلاً: «الطقسُ باردٌ» أو «أخي طبيبٌ».",
+  "englishWay": "في اللغة الإنجليزية، لا توجد جملة بلا فعل على الإطلاق. لذلك نستخدم فعل الكينونة (am أو is أو are) لربط الفاعل بوصفه أو وظيفته أو مكانه.",
+  "mistakes": [
+   {
+    "wrong": "I tired today.",
+    "right": "I'm tired today.",
+    "whyAr": "لا يمكن إسقاط الفعل في الإنجليزية. مع الضمير I نستخدم am، وغالباً ما نختصرها إلى 'm."
+   },
+   {
+    "wrong": "My brother engineer.",
+    "right": "My brother is an engineer.",
+    "whyAr": "تحتاج الجملة إلى فعل الكينونة is مع الفاعل المفرد الغائب، بالإضافة إلى أداة التنكير an قبل المهنة."
+   },
+   {
+    "wrong": "Where you now?",
+    "right": "Where are you now?",
+    "whyAr": "في تكوين الأسئلة أيضاً، لا بد من وجود فعل الكينونة are قبل الضمير you."
+   },
+   {
+    "wrong": "They in the kitchen.",
+    "right": "They are in the kitchen.",
+    "whyAr": "للإخبار عن مكان الفاعل الجمع (They)، نستخدم فعل الكينونة are قبل حرف الجر."
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm ready for the exam.",
+    "ar": "أنا مستعدٌّ للاختبار."
+   },
+   {
+    "en": "Your tea is on the table.",
+    "ar": "شايُك على الطاولة."
+   },
+   {
+    "en": "We aren't hungry yet.",
+    "ar": "لسنا جائعين بعد."
+   },
+   {
+    "en": "Why is he late this morning?",
+    "ar": "لماذا هو متأخرٌ هذا الصباح؟"
+   },
+   {
+    "en": "These shoes are too small for me.",
+    "ar": "هذا الحذاء ضيقٌ عليّ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mariam ____ at work right now.",
+    "choices": [
+     "is",
+     "be",
+     "has"
+    ],
+    "answer": "is",
+    "why": "نستخدم is مع المفرد الغائب للتعبير عن مكان وجود الشخص في الحاضر."
+   },
+   {
+    "q": "Excuse me, ____ you Omar's brother?",
+    "choices": [
+     "are",
+     "do",
+     "have"
+    ],
+    "answer": "are",
+    "why": "هذا سؤال عن صلة قرابة مع الضمير you، فيبدأ بفعل الكينونة are."
+   },
+   {
+    "q": "I ____ really glad to hear that news.",
+    "choices": [
+     "am",
+     "is",
+     "be"
+    ],
+    "answer": "am",
+    "why": "يأتي فعل الكينونة بصيغة am دائماً مع ضمير المتكلم المفرد I."
+   },
+   {
+    "q": "Those questions ____ very difficult.",
+    "choices": [
+     "are",
+     "is",
+     "have"
+    ],
+    "answer": "are",
+    "why": "الفاعل هنا اسم جمع (Those questions)، لذا يطابقه فعل الكينونة are."
+   },
+   {
+    "q": "Don't touch the plate; it ____ hot.",
+    "choices": [
+     "is",
+     "does",
+     "has"
+    ],
+    "answer": "is",
+    "why": "الجملة تصف حالة الشيء بحرارته، والوصف يحتاج إلى is بعد المفرد غير العاقل it."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Minor tweaks to Arabic explanations for better flow and conciseness."
+   ]
+  }
+ ]
+}

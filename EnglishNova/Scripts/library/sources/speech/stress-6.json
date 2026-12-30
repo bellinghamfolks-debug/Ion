@@ -1,0 +1,112 @@
+{
+ "doc": {
+  "title": "Showing Feelings with Stress and Intonation",
+  "titleAr": "التعبير عن المشاعر بالنبرة والتنغيم",
+  "introAr": "تتغير معاني العبارات الإنجليزية وتكشف عن مقاصد المتحدث من خلال موضع التشديد ونبرة الصوت. فالجملة الواحدة قد تعبر عن غاية الأدب أو الشك أو المفاجأة بمجرد رفع الصوت أو خفضه في الموضع المناسب. استمع بانتباه إلى صعود النغمة وهبوطها، لتدرك كيف تنقل النبرة مشاعر المتحدث إلى أذنك دون حاجة إلى كلمات إضافية.",
+  "items": [
+   {
+    "text": "Could you hold this door for a second?",
+    "stress": "Could you hold this door for a SECond?",
+    "tune": "rise",
+    "ar": "هل يمكنك إمساك الباب للحظة؟",
+    "tipAr": "يرتفع الصوت بنعومة عند نهاية الطلب ليجعله دافئًا ومهذبًا بدلًا من أن يبدو كأمر جاف."
+   },
+   {
+    "text": "You walked all the way from the station?",
+    "stress": "You walked all the way from the STAtion?",
+    "tune": "rise",
+    "ar": "أمشيت كل تلك المسافة من المحطة؟",
+    "tipAr": "صعود النبرة الحاد في نهاية جملة خبرية يحولها إلى تعبير صريح عن الذهول والاستغراب."
+   },
+   {
+    "text": "I guess we could try again.",
+    "stress": "I guess we could try aGAIN.",
+    "tune": "level",
+    "ar": "أظن أن بوسعنا المحاولة ثانية.",
+    "tipAr": "بقاء النبرة مستوية دون صعود أو هبوط يعكس ترددًا واضحًا وقلة حماس للنتيجة المتوقعة."
+   },
+   {
+    "text": "He paid for everyone?",
+    "stress": "He paid for EVeryone?",
+    "tune": "rise-fall",
+    "ar": "أدفع الحساب عن الجميع؟",
+    "tipAr": "صعود الصوت ثم هبوطه السريع على المقطع المشدد يظهر مفاجأة ممزوجة بالانبهار من كرم غير متوقع."
+   },
+   {
+    "text": "Would you care for some more tea?",
+    "stress": "Would you care for some more TEA?",
+    "tune": "rise",
+    "ar": "هل ترغب في المزيد من الشاي؟",
+    "tipAr": "ارتفاع الصوت في ختام السؤال الاستئذاني يمنح السامع شعورًا بالترحاب وحرية الاختيار بلطف."
+   },
+   {
+    "text": "His excuse sounds true, but something feels off.",
+    "stress": "His excuse sounds TRUE, but something feels off.",
+    "tune": "rise",
+    "ar": "يبدو عذره صادقًا، غير أن في الأمر ريبة.",
+    "tipAr": "صعود النغمة قليلًا عند كلمة true يرسل إشارة شك تفيد بأن المتحدث لم يقتنع تمامًا بما سمع."
+   },
+   {
+    "text": "Thank you so much for your help.",
+    "stress": "Thank you SO much for your help.",
+    "tune": "rise-fall",
+    "ar": "أشكرك جزيل الشكر على عونك.",
+    "tipAr": "تموج النبرة صعودًا وهبوطًا على كلمة so يبرز صدق الامتنان والتقدير ويخرجه من قالب المجاملة العابرة."
+   },
+   {
+    "text": "You found my lost keys?",
+    "stress": "You found my lost KEYS?",
+    "tune": "rise-fall",
+    "ar": "أعثرت على مفاتيحي الضائعة؟",
+    "tipAr": "ارتفاع الصوت ثم انحداره عند اسم الشيء يعبر عن صدمة سارة وفرحة بانتهاء مشكلة البحث."
+   },
+   {
+    "text": "It's a fair price, I suppose.",
+    "stress": "It's a fair PRICE, I suppose.",
+    "tune": "level",
+    "ar": "إنه ثمن معقول، على ما أظن.",
+    "tipAr": "النبرة الرتيبة المستوية في العبارة تدل على موافقة مشوبة بعدم الرضا الكامل عن الصفقة."
+   },
+   {
+    "text": "Do you mind if I open the window?",
+    "stress": "Do you mind if I open the WINdow?",
+    "tune": "rise",
+    "ar": "أتأذن لي بفتح النافذة؟",
+    "tipAr": "صعود الصوت عند الكلمة الأخيرة يضفي على السؤال غاية الأدب والحرص على راحة الجالس معك."
+   },
+   {
+    "text": "Twenty miles on foot?",
+    "stress": "TWENty miles on foot?",
+    "tune": "rise",
+    "ar": "عشرون ميلًا مشيًا؟",
+    "tipAr": "التشديد القوي مع ارتفاع النبرة عند نطق العدد ينقل دهشة المستمع وصعوبة تصديقه لهذا الرقم."
+   },
+   {
+    "text": "We can finish before sunset?",
+    "stress": "We can finish before SUNset?",
+    "tune": "rise",
+    "ar": "أيمكننا الانتهاء قبل الغروب؟",
+    "tipAr": "استخدام نبرة صاعدة مع صياغة خبرية يحول العبارة إلى تساؤل يشكك في القدرة على إنجاز العمل في الوقت المحدد."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Stress notation used hyphens (e.g., STA-tion, a-GAIN) instead of capitalizing the stressed syllable directly within the word as required (e.g., STAtion, aGAIN).",
+    "Used uncontracted 'It is' instead of natural spoken 'It's'.",
+    "Literal translation in item 5 ('قليل من الشاي الإضافي' for 'some more tea') replaced with idiomatic Arabic ('المزيد من الشاي')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "In introAr, 'تنقل الأذن مشاعر المتحدث' treated the ear as the transmitter rather than the receiver of speech.",
+    "In item 1, the nucleus of a standard polite request naturally falls on 'SECond' rather than 'DOOR'."
+   ]
+  }
+ ]
+}

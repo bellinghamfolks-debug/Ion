@@ -12,6 +12,20 @@ final class EnglishNova3Tests: XCTestCase {
          word("ticket", "تذكرة", "I lost my ticket on the bus."), word("neighbour", "جار", "Our neighbour plays the oud.")]
     }
 
+    // MARK: - Free test runs
+
+    func testPaidRequestsAreRecognisedAndNeverBlockedForLearners() {
+        for path in ["ai/tutor", "coach/lesson", "coach/analysis", "fun/story", "fun/episode", "ielts/writing",
+                     "speech/assess", "library/news", "placement/report", "voice/speak", "live"] {
+            XCTAssertTrue(PaidRequestGuard.isPaid(path), path)
+            XCTAssertFalse(PaidRequestGuard.blocks(path), "\(path) must work outside the simulator test run")
+        }
+        for path in ["auth/login", "me", "progress", "groups", "certificates", "privacy", "ai/quota",
+                     "placement/result", "voice/clip", "v1/content/manifest"] {
+            XCTAssertFalse(PaidRequestGuard.isPaid(path), path)
+        }
+    }
+
     // MARK: - Bundled library
 
     func testEveryLibraryFileDecodesAndEveryQuestionHasItsAnswer() async {

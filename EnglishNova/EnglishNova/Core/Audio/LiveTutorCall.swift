@@ -110,7 +110,7 @@ final class LiveTutorCall: ObservableObject {
     private func connect(token: String, language: String, voice: String, context: [String: Any]) async {
         // Without microphone permission the call still works: the learner hears the tutor and types.
         microphoneDenied = !(await Self.microphoneAllowed())
-        guard let base = ServerEndpoint.currentURL,
+        guard !PaidRequestGuard.blocks("live"), let base = ServerEndpoint.currentURL,
               var components = URLComponents(url: base.appendingPathComponent("live"), resolvingAgainstBaseURL: false) else {
             phase = .failed(LE("تعذر الوصول إلى الخادم.", "The server could not be reached."))
             return

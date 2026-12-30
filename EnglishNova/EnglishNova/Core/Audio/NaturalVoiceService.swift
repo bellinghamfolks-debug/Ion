@@ -135,6 +135,7 @@ actor NaturalVoiceStore {
             }
         }
         // 2. Ask the server to generate it (signed-in learners).
+        if PaidRequestGuard.blocks("voice/speak") { return (nil, "free-test") }
         guard let token = KeychainStore().string(for: "server.authToken"), !token.isEmpty else { return (nil, "signed-out") }
         var request = URLRequest(url: base.appendingPathComponent("voice/speak"), timeoutInterval: 40)
         request.httpMethod = "POST"

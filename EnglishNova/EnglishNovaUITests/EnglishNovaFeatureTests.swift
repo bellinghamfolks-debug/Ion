@@ -5,11 +5,16 @@ import XCTest
 /// and the run continues after a failure so one run shows everything broken.
 /// A temporary account is created for the account-based features and deleted
 /// at the end.
+///
+/// By default the run is free: the app refuses every request that costs money
+/// and the steps that need one are skipped (and recorded as skipped). Only a
+/// run started by hand with "paid" switched on plays them for real.
 final class EnglishNovaFeatureTests: XCTestCase {
     private let app = XCUIApplication()
     private var report: [String] = []
     private let email = "ui-test-\(Int(Date().timeIntervalSince1970))@example.com"
     private let password = "Test12345a"
+    private let paid = ProcessInfo.processInfo.environment["ENGLISHNOVA_PAID"] == "1"
     private var sessionToken: String?
     private let serverAPI = URL(string: "https://basir-convert-api-1045442243599.europe-west4.run.app/api/englishnova")!
 
@@ -17,6 +22,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         continueAfterFailure = true
         app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
         app.launchEnvironment["ENGLISHNOVA_UITEST"] = "1"
+        if !paid { app.launchEnvironment["ENGLISHNOVA_UITEST_FREE"] = "1" }
         addUIInterruptionMonitor(withDescription: "System alerts") { alert in
             for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
                 if alert.buttons[title].firstMatch.exists { alert.buttons[title].firstMatch.tap(); return true }
@@ -40,16 +46,16 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("2 Tabs") { visitTabs() }
         step("3 Lesson (signed out)") { playFirstLesson(expectCoach: false) }
         step("4 Create account") { createAccount() }
-        step("5 Lesson with coach tip") { playFirstLesson(expectCoach: true) }
+        step("5 Lesson signed in") { playFirstLesson(expectCoach: paid) }
         step("5b Every new screen opens") { newScreens() }
         step("5c Library: a full episode") { library() }
         step("5d Audio lesson") { audioLesson() }
         step("5e Friend group") { group() }
-        step("5f Today's news") { news() }
-        step("6 Coach analysis") { coachAnalysis() }
-        step("7 Live tutor call") { liveCall() }
-        step("8 Daily episode") { dailyEpisode() }
-        step("9 Interactive story") { story() }
+        paidStep("5f Today's news") { news() }
+        paidStep("6 Coach analysis") { coachAnalysis() }
+        paidStep("7 Live tutor call") { liveCall() }
+        paidStep("8 Daily episode") { dailyEpisode() }
+        paidStep("9 Interactive story") { story() }
         step("10 Audio games") { games() }
         step("10b Placement test") { placement() }
         step("11 Settings and voices") { settings() }
@@ -423,7 +429,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         check(text("حُفظت النتيجة تلقائيًا").waitForExistence(timeout: 10), "placement result saved automatically")
         shot("placement-result")
         let report = app.staticTexts.matching(NSPredicate(format: "label == %@", "تقرير مدرّبك")).firstMatch
-        if account.isEmpty == false {
+        if paid, account.isEmpty == false {
             check(waitUntil(timeout: 60) { report.exists && !self.text("مدرّبك يكتب تقريرك…").exists }, "coach's placement report written")
             shot("placement-report")
         }
@@ -529,6 +535,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
             let failuresAfter = report.filter { $0.hasPrefix("FAIL") || $0.hasPrefix("STUCK") }.count
             record(failuresAfter == failuresBefore ? "STEP OK   \(name)" : "STEP FAIL \(name)")
         }
+    }
+
+    /// A step that costs money: played only when the run was started with "paid" on.
+    private func paidStep(_ name: String, _ body: () -> Void) {
+        guard paid else { record("STEP SKIP \(name) (paid, not requested)"); return }
+        step(name, body)
     }
 
     @discardableResult

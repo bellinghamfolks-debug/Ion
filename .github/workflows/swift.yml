@@ -107,6 +107,9 @@ jobs:
 
   unsigned-ipa:
     name: Unsigned IPA (EnglishNova current)
+    # One Mac at a time: asking for several at once made GitHub drop the jobs that waited longest.
+    needs: build
+    if: ${{ !cancelled() }}
     runs-on: macos-26
     defaults:
       run:

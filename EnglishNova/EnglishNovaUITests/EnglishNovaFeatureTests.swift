@@ -247,7 +247,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         episode.tap()
         sleep(2)
         shot("episode")
-        tap("استمع", contains: true)
+        if check(btn("library.play").waitForExistence(timeout: 6), "play button exists") { btn("library.play").tap() }
         sleep(8)
         shot("episode-playing")
         backToRoot()

@@ -107,6 +107,8 @@ actor NaturalVoiceStore {
     func clearCache() {
         try? FileManager.default.removeItem(at: folder)
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        // Levels are no longer complete offline.
+        for level in CEFRLevel.allCases { UserDefaults.standard.removeObject(forKey: "offline.level.\(level.rawValue)") }
     }
 
     private static func download(text: String, voice: String, style: String) async -> Data? {

@@ -313,8 +313,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         check(heardSpeaking, "tutor's voice played (state became speaking)")
         shot("call-live")
-        let field = app.textFields.matching(NSPredicate(format: "identifier == %@ OR label == %@", "اكتب رسالة للمدرّس", "اكتب رسالة للمدرّس")).firstMatch
-        if field.waitForExistence(timeout: 5) {
+        let field = app.textFields.matching(NSPredicate(format: "placeholderValue == %@ OR label == %@", "اكتب رسالة للمدرّس", "اكتب رسالة للمدرّس")).firstMatch
+        if check(field.waitForExistence(timeout: 5), "typed message field exists") {
             field.tap()
             field.typeText("Hello! Yesterday I go to the market.")
             tap("إرسال")

@@ -159,7 +159,7 @@ struct HonestBoardView: View {
                 }
                 Section(LE("المستوى التالي", "Next level")) {
                     LabeledContent(LE("دروس باقية في مستواك", "Lessons left at your level"), value: "\(board.lessonsLeft)")
-                    LabeledContent(LE("سرعتك الآن", "Your pace now"), value: LfE("%@ دروس في الأسبوع", "%@ lessons a week", String(format: "%.1f", board.lessonsPerWeek)))
+                    LabeledContent(LE("سرعتك الآن", "Your pace now"), value: LfE("%@ درس في الأسبوع", "%@ lessons a week", String(format: "%.1f", board.lessonsPerWeek)))
                     if let date = board.nextLevelDate {
                         Text(LfE("إن واصلت بهذه السرعة تنهي دروس مستواك قرابة %@.", "At this pace you finish this level's lessons around %@.", date.formatted(date: .long, time: .omitted))).font(.headline)
                     } else if board.lessonsLeft == 0 {

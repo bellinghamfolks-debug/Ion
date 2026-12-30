@@ -1,0 +1,103 @@
+{
+ "doc": {
+  "title": "Noun and Verb Stress Shifts",
+  "titleAr": "تغير موضع النبر بين الأسماء والأفعال",
+  "introAr": "تتغير وظيفة بعض الكلمات المكونة من مقطعين في الإنجليزية بحسب موضع النبر الصوتي. إذا وقع النبر على المقطع الأول، تكون الكلمة في الغالب اسماً. أما إذا انتقل النبر بقوة إلى المقطع الثاني، فإن الكلمة تصبح فعلاً. استمع جيداً إلى المقطع الأطول والأوضح لتحدد المعنى بدقة.",
+  "items": [
+   {
+    "text": "Keep a written record of every expense.",
+    "stress": "REcord",
+    "tune": "fall",
+    "ar": "احتفظ بسجل مكتوب لكل نفقة.",
+    "tipAr": "يقع النبر على المقطع الأول لأن الكلمة اسم هنا بمعنى سجل."
+   },
+   {
+    "text": "Did you record the temperature this morning?",
+    "stress": "reCORD",
+    "tune": "rise",
+    "ar": "هل سجلت درجة الحرارة هذا الصباح؟",
+    "tipAr": "ينتقل النبر إلى المقطع الثاني لأن الكلمة هنا فعل بمعنى يسجل."
+   },
+   {
+    "text": "Aunt Sarah brought a small present for your brother.",
+    "stress": "PREsent",
+    "tune": "fall",
+    "ar": "أحضرت العمة سارة هدية صغيرة لأخيك.",
+    "tipAr": "عندما تأتي الكلمة اسماً بمعنى هدية، ننبر المقطع الأول بقوة."
+   },
+   {
+    "text": "Omar will present his research at noon.",
+    "stress": "preSENT",
+    "tune": "fall",
+    "ar": "سيعرض عمر بحثه عند الظهيرة.",
+    "tipAr": "عندما تُستخدم الكلمة فعلاً بمعنى يعرض أو يقدم، ينتقل النبر إلى المقطع الثاني."
+   },
+   {
+    "text": "Police questioned the main suspect for two hours.",
+    "stress": "SUSpect",
+    "tune": "fall",
+    "ar": "استجوبت الشرطة المشتبه به الرئيسي لمدة ساعتين.",
+    "tipAr": "يقع النبر على المقطع الأول عندما تكون الكلمة اسماً بمعنى المشتبه به."
+   },
+   {
+    "text": "Do you suspect a leak in the water pipe?",
+    "stress": "susPECT",
+    "tune": "rise",
+    "ar": "هل تشك في وجود تسرب في أنبوب الماء؟",
+    "tipAr": "الفعل بمعنى يشك أو يرتاب ينبر مقطعه الثاني."
+   },
+   {
+    "text": "Our local market sells fresh produce every Friday.",
+    "stress": "PROduce",
+    "tune": "fall",
+    "ar": "يبيع السوق المحلي خضاراً وفواكه طازجة كل جمعة.",
+    "tipAr": "كلمة produce كاسم تعني المحاصيل الزراعية وتُنبر على مقطعها الأول."
+   },
+   {
+    "text": "These olive trees produce excellent oil.",
+    "stress": "proDUCE",
+    "tune": "fall",
+    "ar": "تنتج أشجار الزيتون هذه زيتاً ممتازاً.",
+    "tipAr": "الفعل بمعنى ينتج يُنبر صوته على المقطع الثاني."
+   },
+   {
+    "text": "You need a parking permit for this street.",
+    "stress": "PERmit",
+    "tune": "fall",
+    "ar": "تحتاج إلى تصريح وقوف لهذا الشارع.",
+    "tipAr": "الاسم بمعنى تصريح أو إذن رسمي يُنبر على المقطع الأول."
+   },
+   {
+    "text": "My doctor doesn't permit heavy lifting yet.",
+    "stress": "perMIT",
+    "tune": "fall",
+    "ar": "لا يسمح طبيبي برفع الأحمال الثقيلة بعد.",
+    "tipAr": "الفعل بمعنى يسمح أو يجيز ينال النبر على المقطع الثاني."
+   },
+   {
+    "text": "What strange object is sitting on the kitchen shelf?",
+    "stress": "OBject",
+    "tune": "fall",
+    "ar": "ما هذا الشيء الغريب الموضوع على رف المطبخ؟",
+    "tipAr": "الاسم بمعنى شيء مادي أو غرض يُنبر على مقطعه الأول."
+   },
+   {
+    "text": "Did anyone object to the new schedule?",
+    "stress": "obJECT",
+    "tune": "rise",
+    "ar": "هل اعترض أحد على الجدول الجديد؟",
+    "tipAr": "الفعل بمعنى يعترض على أمر ما يرتكز نبره على المقطع الثاني."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Grammatical gender agreement error in Arabic item 9 ('لهذه الشارع' instead of 'لهذا الشارع').",
+    "Uncontracted 'does not' in item 10 where spoken conversational English requires 'doesn't'."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "Avoiding Run-On Sentences and the Overuse of 'And'",
+  "titleAr": "تجنب الجمل المترابطة خطأً والإفراط في استخدام and",
+  "level": "B1",
+  "arabicWay": "في اللغة العربية، يُعدّ استخدام حرف العطف «الواو» للربط بين جمل متتابعة أسلوباً فصيحاً وطبيعياً لسرد الأحداث، مثل: «وصلنا إلى الفندق ووضعنا الحقائب واسترحنا قليلاً وخرجنا للبحث عن مطعم». هذا التتابع لا يُعتبر عيباً في الكتابة العربية.",
+  "englishWay": "في اللغة الإنجليزية، يؤدي تكرار and بين الجمل إلى أسلوب ضعيف وركيك. كما أن دمج جملتين مستقلتين دون فاصل واضح، أو باستخدام فاصلة وحدها دون أداة ربط، يُنشئ خطأً نحوياً يُعرف بالجملة الملتصقة (run-on sentence). الأسلوب السليم يعتمد على إنهاء الجمل بنقاط، أو استخدام روابط متنوعة توضح السبب أو النتيجة أو التوقيت مثل because أو so أو when.",
+  "mistakes": [
+   {
+    "wrong": "Omar woke up early and he packed his bag and he drove to the airport and he met his client.",
+    "right": "Omar woke up early and packed his bag. Then he drove to the airport to meet his client.",
+    "whyAr": "تكرار and عدة مرات يثقل الجملة في الإنجليزية. الأفضل إنهاء الفكرة الأولى بنقطة، والبدء بظرف تتابع زمني مثل Then."
+   },
+   {
+    "wrong": "My phone died, I couldn't call a taxi.",
+    "right": "My phone died, so I couldn't call a taxi.",
+    "whyAr": "ربط جملتين كاملتين بفاصلة فقط دون رابط هو خطأ شائع يسمى comma splice. يلزم وضع أداة نتيجة مثل so بعد الفاصلة، أو فصل الجملتين بنقطة."
+   },
+   {
+    "wrong": "Mariam loves baking bread she practices every weekend.",
+    "right": "Mariam loves baking bread. She practices every weekend.",
+    "whyAr": "دمج جملتين مستقلتين دون أي علامة ترقيم خطأ يربك القارئ. الحل المباشر هو وضع نقطة بعد اكتمال الفكرة الأولى."
+   },
+   {
+    "wrong": "We waited outside. And nobody answered the door. And it started raining.",
+    "right": "We waited outside, but nobody answered the door. Soon after that, it started raining.",
+    "whyAr": "بدء كل جملة جديدة بكلمة And نقلاً للواو العربية يضعف النص المكتوب. الأفضل استعمال روابط تدل على التباين كـ but أو التتابع الزمني."
+   }
+  ],
+  "examples": [
+   {
+    "en": "After we finished the report, we sent a copy to the manager.",
+    "ar": "بعدما أنهينا التقرير، أرسلنا نسخة إلى المدير."
+   },
+   {
+    "en": "Faisal checked the oil level before he started the engine.",
+    "ar": "فحص فيصل مستوى الزيت قبل أن يشغّل المحرك."
+   },
+   {
+    "en": "Our flight was delayed for two hours, so we missed the morning train.",
+    "ar": "تأخرت رحلتنا ساعتين، ولهذا فاتنا قطار الصباح."
+   },
+   {
+    "en": "Huda wanted to bake a cake, but she ran out of flour.",
+    "ar": "أرادت هدى خبز كعكة، لكن الدقيق نفد."
+   },
+   {
+    "en": "Can you wait in the reception area while I find your file?",
+    "ar": "هل يمكنك الانتظار في منطقة الاستقبال بينما أبحث عن ملفك؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nasser felt dizzy, ____ he sat down on the bench to rest.",
+    "choices": [
+     "so",
+     "because",
+     "although"
+    ],
+    "answer": "so",
+    "why": "الرابط so يوضح النتيجة ويربط الجملتين بسلامة بعد الفاصلة، بينما because تعلل السبب وalthough تفيد التناقض."
+   },
+   {
+    "q": "Sarah finished painting the fence. ____, she washed all her brushes in warm water.",
+    "choices": [
+     "Afterwards",
+     "Because",
+     "Unless"
+    ],
+    "answer": "Afterwards",
+    "why": "الظرف Afterwards يأتي في بداية جملة جديدة ليدل على الترتيب الزمني، بينما Because وUnless تتطلبان جملة فرعية تابعة."
+   },
+   {
+    "q": "I checked the train schedule twice, ____ I still arrived at the wrong platform.",
+    "choices": [
+     "yet",
+     "so",
+     "as"
+    ],
+    "answer": "yet",
+    "why": "كلمة yet تعبر عن المفارقة بين فحص الجدول والوصول الخاطئ، في حين تدل so على النتيجة وas على التعليل."
+   },
+   {
+    "q": "____ the technician repaired the air conditioner, the office cooled down quickly.",
+    "choices": [
+     "Once",
+     "During",
+     "Despite"
+    ],
+    "answer": "Once",
+    "why": "الرابط Once يربط جملتين فعليتين بمعنى بمجرد أن، خلافاً لـ During وDespite اللتين تليهما أسماء وليس جملاً فعلية كاملة."
+   },
+   {
+    "q": "Salem stayed at home yesterday ____ he had to prepare for his driving test.",
+    "choices": [
+     "because",
+     "or",
+     "though"
+    ],
+    "answer": "because",
+    "why": "الجملة الثانية تبيّن علّة بقاء سالم في البيت، لذا يُستخدم رابط التعليل because بدلاً من التخيير or أو التناقض though."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "minor phrasing improvements in English and Arabic",
+    "changed 'the battery died' to 'my phone died' for naturalness"
+   ]
+  }
+ ]
+}

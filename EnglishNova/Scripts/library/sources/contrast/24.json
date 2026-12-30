@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "title": "Comparing Things: Comparatives and Superlatives",
+  "titleAr": "المقارنة والتفضيل بين الإنجليزية والعربية",
+  "level": "A2",
+  "arabicWay": "تصوغ العربية اسم التفضيل عادة على وزن أَفْعَل من الصفة الثلاثية، وتستعمل الصيغة نفسها للمقارنة وللتفضيل؛ فتقول في المقارنة: \"بيتنا أكبرُ من بيتكم\"، وتقول في التفضيل: \"هذا أكبرُ بيتٍ في الحي\". وإذا زادت حروف الصفة عن ثلاثة، استعانت باسم مساعد مثل أكثر، كقولك: \"هذا الشارع أكثرُ ازدحامًا من غيره\".",
+  "englishWay": "تعتمد الإنجليزية على طول الصفة وعدد مقاطعها الصوتية. فالصفة القصيرة (ذات المقطع الواحد) يضاف لآخرها er متبوعة بكلمة than للمقارنة، ويضاف لآخرها est وتسبقها the للتفضيل. والصفة ذات المقطعين المنتهية بحرف y يتحول فيها y إلى ier وiest، مثل easy وeasier. أما الصفة من ثلاثة مقاطع فأكثر، ومعظم ذوات المقطعين، فتسبقها more للمقارنة وmost للتفضيل. وبعض ذوات المقطعين يأخذ er أيضًا، مثل quiet وquieter. وتوجد صفات شاذة تتغير كليًا عند المقارنة والتفضيل، مثل good التي تصبح better وbest.",
+  "mistakes": [
+   {
+    "wrong": "This small laptop is more cheaper than my old computer.",
+    "right": "This small laptop is cheaper than my old computer.",
+    "whyAr": "الصفة cheap قصيرة وتتكون من مقطع واحد، لذا نكتفي بإضافة er في المقارنة، ولا يجوز الجمع بين more واللاحقة er معًا."
+   },
+   {
+    "wrong": "Taking the train is faster from driving.",
+    "right": "Taking the train is faster than driving.",
+    "whyAr": "نستخدم كلمة than للمقارنة في الإنجليزية، والخطأ هنا ناتج عن الترجمة الحرفية لحرف الجر العربي (من) بكلمة from."
+   },
+   {
+    "wrong": "Our village has the beautifulest sunsets in the whole area.",
+    "right": "Our village has the most beautiful sunsets in the whole area.",
+    "whyAr": "الصفة beautiful تتكون من عدة مقاطع، لذا تعامل معاملة الصفات الطويلة وتسبقها the most في صيغة التفضيل بدلًا من إضافة est."
+   },
+   {
+    "wrong": "A cold drink feels gooder than hot tea in the summer.",
+    "right": "A cold drink feels better than hot tea in the summer.",
+    "whyAr": "الصفة good شاذة ولا تتبع القاعدة العامة بإضافة er، وصيغة المقارنة الصحيحة منها هي better."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you speak a bit louder so everyone in the back can hear?",
+    "ar": "هل يمكنك التحدث بصوت أعلى قليلًا حتى يسمع الجميع في الخلف؟"
+   },
+   {
+    "en": "My uncle bought the most comfortable sofa he could find for the living room.",
+    "ar": "اشترى عمي أكثر الأرائك راحة من بين ما وجده لغرفة الجلوس."
+   },
+   {
+    "en": "Is your new apartment quieter than your old room?",
+    "ar": "هل شقتك الجديدة أهدأ من غرفتك القديمة؟"
+   },
+   {
+    "en": "Heavy rain makes this dirt road worse than usual.",
+    "ar": "يجعل المطر الغزير هذا الطريق الترابي أسوأ من المعتاد."
+   },
+   {
+    "en": "Tariq is the youngest of all my cousins.",
+    "ar": "طارق هو الأصغر بين جميع أبناء عمومتي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sending an email is usually ____ than writing a letter.",
+    "choices": [
+     "faster",
+     "more fast",
+     "fastest"
+    ],
+    "answer": "faster",
+    "why": "الصفة fast قصيرة وتتكون من مقطع صوتي واحد، لذلك تصاغ المقارنة بإضافة اللاحقة er قبل كلمة than."
+   },
+   {
+    "q": "Working in the hospital was the ____ experience of his life.",
+    "choices": [
+     "most difficult",
+     "more difficult",
+     "difficultest"
+    ],
+    "answer": "most difficult",
+    "why": "الصفة difficult متعددة المقاطع، ولأن الجملة تفضيل بوجود أداة التعريف the، نضع قبل الصفة most دون إضافة أي لاحقة."
+   },
+   {
+    "q": "Fresh vegetables taste much better ____ canned ones.",
+    "choices": [
+     "than",
+     "from",
+     "that"
+    ],
+    "answer": "than",
+    "why": "تأتي كلمة than بعد صيغ المقارنة للربط بين الطرفين، ولا نستخدم from التي تعني (من) المكانية أو الزمانية."
+   },
+   {
+    "q": "Our team played badly last week, but the game yesterday was even ____.",
+    "choices": [
+     "worse",
+     "baddest",
+     "worser"
+    ],
+    "answer": "worse",
+    "why": "الصفة bad من الصفات الشاذة، وتتحول في صيغة المقارنة إلى worse ولا تقبل إضافة er."
+   },
+   {
+    "q": "Mount Everest is ____ mountain on Earth.",
+    "choices": [
+     "the highest",
+     "the most high",
+     "the higher"
+    ],
+    "answer": "the highest",
+    "why": "الصفة high قصيرة، لذا تصاغ في التفضيل بإضافة اللاحقة est مسبوقة بأداة التعريف the."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Vocabulary too high for A2 (commute, reliable, province, emergency room)",
+    "Doubtful medical claim (warm tea for a cough)",
+    "Some examples were slightly unnatural or overly complex for the level"
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz Q1 repeated the exact context of Mistake 2 ('Taking the train is faster...'). Changed Q1 to a different context.",
+    "Slight tweak to the Arabic translation in Example 2 for a more elegant and natural phrasing ('أكثر الأرائك راحة' instead of 'أكثر أريكة مريحة')."
+   ]
+  }
+ ]
+}

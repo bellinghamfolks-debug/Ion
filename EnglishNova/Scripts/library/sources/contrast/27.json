@@ -1,0 +1,113 @@
+{
+ "doc": {
+  "title": "Gerund or Infinitive",
+  "titleAr": "استخدام صيغة ing أو المصدر مع to",
+  "level": "B1",
+  "arabicWay": "في اللغة العربية، نستخدم غالباً المصدر الصريح مثل \"القراءة\" أو المصدر المؤول مثل \"أن أقرأ\" بعد كثير من الأفعال دون اختلاف في القواعد، فنقول مثلاً: \"قررتُ السفر\" أو \"قررتُ أن أسافر\".",
+  "englishWay": "في الإنجليزية، الفعل الأول هو الذي يفرض الصيغة التي تأتي بعده. بعض الأفعال تقبل فقط صيغة ing، وأفعال أخرى تتطلب المصدر مع to، وقليل منها يقبل الصيغتين، مثل start وbegin. كما أن حروف الجر تُتبع دائماً بصيغة ing.",
+  "mistakes": [
+   {
+    "wrong": "I decided studying abroad next year.",
+    "right": "I decided to study abroad next year.",
+    "whyAr": "الفعل decide يتطلب دائماً بعده مصدراً مسبوقاً بكلمة to، ولا يقبل صيغة ing مباشرة."
+   },
+   {
+    "wrong": "Do you enjoy to cook for your family?",
+    "right": "Do you enjoy cooking for your family?",
+    "whyAr": "الفعل enjoy يُتبع دائماً بصيغة ing، ولا يصح استخدام to بعده."
+   },
+   {
+    "wrong": "He apologized for be late to the meeting.",
+    "right": "He apologized for being late to the meeting.",
+    "whyAr": "حروف الجر في الإنجليزية (مثل for أو about) تُتبع دائماً بصيغة ing عند استخدام فعل بعدها."
+   },
+   {
+    "wrong": "My sister avoided to answer my question.",
+    "right": "My sister avoided answering my question.",
+    "whyAr": "الفعل avoid يأخذ بعده صيغة ing دائماً، واستخدام المصدر معه خطأ شائع."
+   }
+  ],
+  "examples": [
+   {
+    "en": "We agreed to meet outside the library after lunch.",
+    "ar": "اتفقنا على أن نلتقي خارج المكتبة بعد الغداء."
+   },
+   {
+    "en": "Have you finished writing your report yet?",
+    "ar": "هل انتهيت من كتابة تقريرك بعد؟"
+   },
+   {
+    "en": "I'm really looking forward to visiting my grandparents this weekend.",
+    "ar": "أتطلع حقاً إلى زيارة جدي وجدتي في عطلة نهاية هذا الأسبوع."
+   },
+   {
+    "en": "Hassan promised to call his supervisor before leaving.",
+    "ar": "وعد حسن بالاتصال بمشرفه قبل المغادرة."
+   },
+   {
+    "en": "Avoid carrying heavy bags if your back still hurts.",
+    "ar": "تجنب حمل الحقائب الثقيلة إذا كان ظهرك لا يزال يؤلمك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Farah hopes ____ her own design studio one day.",
+    "choices": [
+     "to open",
+     "opening",
+     "open"
+    ],
+    "answer": "to open",
+    "why": "الفعل hope يعبر عن أمل مستقبلي ويُتبع دائماً بالمصدر مع to."
+   },
+   {
+    "q": "Would you mind ____ the window? It's getting cold in here.",
+    "choices": [
+     "closing",
+     "to close",
+     "close"
+    ],
+    "answer": "closing",
+    "why": "التعبير would you mind يُتبع دائماً بصيغة ing في الطلب المهذب."
+   },
+   {
+    "q": "After hours of discussion, they refused ____ the contract.",
+    "choices": [
+     "to sign",
+     "signing",
+     "sign"
+    ],
+    "answer": "to sign",
+    "why": "الفعل refuse يتطلب بعده المصدر مع to ولا يقبل صيغة ing."
+   },
+   {
+    "q": "Thank you for ____ me carry these boxes upstairs.",
+    "choices": [
+     "helping",
+     "to help",
+     "help"
+    ],
+    "answer": "helping",
+    "why": "حرف الجر for يجب أن يتبعه فعل ينتهي بحروف ing."
+   },
+   {
+    "q": "I can't imagine ____ in a noisy city like that.",
+    "choices": [
+     "living",
+     "to live",
+     "live"
+    ],
+    "answer": "living",
+    "why": "الفعل imagine من الأفعال التي تُتبع دائماً بصيغة ing."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Arabic letters glued to English words (e.g., 'بـ to', 'وabout', 'بـ ing') which causes rendering issues in RTL/LTR mixed text. Replaced with separated phrasing."
+   ]
+  }
+ ]
+}

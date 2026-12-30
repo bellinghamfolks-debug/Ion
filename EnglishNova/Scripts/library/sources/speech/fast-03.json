@@ -1,0 +1,101 @@
+{
+ "doc": {
+  "title": "Linking Consonants to Vowels in Fast Speech",
+  "titleAr": "وصل الصوت الساكن بالصوت المتحرك في الكلام السريع",
+  "introAr": "عندما تنتهي كلمة بصوت ساكن وتبدأ الكلمة التالية بصوت متحرك، يصل المتحدثون الصوتين معاً دون أي سكتة صوتية. ينتقل الصوت الساكن الأخير ليبدو كأنه بداية الكلمة التي تليه، مما يدمج الكلمات المتتالية في تدفق صوتي واحد. يساعدك إدراك هذا الوصل على فهم الكلام السريع والتحدث بنبرة طبيعية مترابطة.",
+  "items": [
+   {
+    "full": "Take a seat by the window.",
+    "fast": "Tay-ka seat by the window.",
+    "ar": "تفضل بالجلوس بجانب النافذة.",
+    "tipAr": "ينتقل صوت الكاف في نهاية (take) ليتصل مباشرة بالصوت المتحرك في (a)، فيُسمعان معاً كأنهما مقطع واحد: تَايْ-كَ."
+   },
+   {
+    "full": "Did anyone call while I was out?",
+    "fast": "Di-danyone call while I was out?",
+    "ar": "هل اتصل أحد في أثناء غيابي؟",
+    "tipAr": "يرتبط صوت الدال في (did) مباشرة بالصوت المتحرك في (anyone)، فتُسمع: دِ-دَني-وان."
+   },
+   {
+    "full": "She lives in an old cottage.",
+    "fast": "She liv-zi-na-nold cottage.",
+    "ar": "تعيش في كوخ قديم.",
+    "tipAr": "يرتبط صوت الزاي في (lives) بكلمة (in)، وتتصل نون (in) بـ (an)، ونون (an) بـ (old)، فتُنطق السلسلة متصلة: لِف-زِ-نَ-نُولْد."
+   },
+   {
+    "full": "It was an honest mistake.",
+    "fast": "It wa-za-nhonest mistake.",
+    "ar": "كان ذلك خطأً غير مقصود.",
+    "tipAr": "يرتبط صوت الزاي في (was) بـ (an)، وتتصل النون بكلمة (honest) التي تبدأ بصوت متحرك لأن حرف الهاء صامت، فتُسمع: وَ-زَ-نُونِست."
+   },
+   {
+    "full": "Can I ask a quick question?",
+    "fast": "Ca-nI as-ka quick question?",
+    "ar": "هل لي أن أطرح سؤالاً سريعاً؟",
+    "tipAr": "تتصل نون (can) بضمير المتكلم (I)، وينتقل صوت الكاف في (ask) إلى أداة التنكير (a)، لتُسمع: كَ-ناي أس-كَ."
+   },
+   {
+    "full": "Turn off the engine, please.",
+    "fast": "Tur-noff the engine, please.",
+    "ar": "أوقف تشغيل المحرك من فضلك.",
+    "tipAr": "ينتقل صوت النون في (turn) ليتصل مباشرة بـ (off)، فتُلفظ الكلمتان كأنهما كتلة واحدة: تَر-نُف."
+   },
+   {
+    "full": "It took an hour to fix the pipe.",
+    "fast": "It too-ka-nhour to fix the pipe.",
+    "ar": "استغرق إصلاح الأنبوب ساعة كاملة.",
+    "tipAr": "يرتبط صوت الكاف في (took) بـ (an)، وتتصل النون بالصوت المتحرك في (hour) لأن حرف الهاء لا يُلفظ، لتُسمع: تُو-كَ-نَاوَر."
+   },
+   {
+    "full": "I don't agree with you at all.",
+    "fast": "I don't agree with you a-tall.",
+    "ar": "لا أتفق معك إطلاقاً.",
+    "tipAr": "ينتقل صوت التاء في (at) ليرتبط بكلمة (all)، فتُسمعان معاً ككتلة واحدة: أَ-تُول."
+   },
+   {
+    "full": "Keep in touch while you're away.",
+    "fast": "Kee-pin touch while you're away.",
+    "ar": "ابقَ على تواصل في أثناء سفرك.",
+    "tipAr": "يلتحم صوت (p) في (keep) مع بداية كلمة (in)، فتُلفظ العبارة بسلاسة: كِي-بِن."
+   },
+   {
+    "full": "You should wear a warm coat.",
+    "fast": "You should wea-ra warm coat.",
+    "ar": "ينبغي أن ترتدي معطفاً دافئاً.",
+    "tipAr": "يتصل صوت الراء في (wear) بأداة التنكير (a)، فيبدو كأنه بداية المقطع التالي: وِير-رَ."
+   },
+   {
+    "full": "Stand up when the judge enters.",
+    "fast": "Stan-dup when the judge enters.",
+    "ar": "قف عند دخول القاضي.",
+    "tipAr": "ينتقل صوت الدال في (stand) ليبدأ به نطق (up)، فتُلفظ العبارة: سْتَان-دَب."
+   },
+   {
+    "full": "Are you looking for an apartment?",
+    "fast": "Are you looking fo-ra-napartment?",
+    "ar": "هل تبحث عن شقة سكنية؟",
+    "tipAr": "يتصل صوت الراء في (for) بأداة التنكير (an)، وتتصل نون (an) بكلمة (apartment)، فتُسمع متصلة: فُـ-رَ-نَبَارْتْمَنْت."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "editor": "fast",
+   "problems": [
+    "Severe template repetition: eight of the twelve items were imperative phrasal verbs, with four sharing the exact structural pattern '[verb] + it + [preposition]' (turn it off, pick it up, fill it up, leave it on).",
+    "Inaccurate phonetic respellings in the Arabic tips (e.g. rendering 'off' as 'تُوف').",
+    "Lack of structural diversity across sentence types (questions, negatives, modals, and narrative clauses were underrepresented)."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Item 3: The Arabic transcription 'لِف-زِن-أَ-نولد' preserved a glottal stop before 'an' instead of linking the /n/ of 'in' to the vowel of 'an', breaking the phonetic chain (corrected to 'لِف-زِ-نَ-نُولْد').",
+    "Item 1: Tip referred to letter 'a' ('بحرف') rather than the vowel sound ('بالصوت المتحرك'), which is imprecise for phonetics.",
+    "Item 12: In 'for an apartment', rhotic or linking /r/ also joins with 'an' alongside 'an' linking to 'apartment'; respelling updated to 'fo-ra-napartment' to model natural connected speech."
+   ]
+  }
+ ]
+}

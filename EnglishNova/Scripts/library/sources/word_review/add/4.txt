@@ -1,0 +1,197 @@
+simply|B1|r|ببساطة|simply don't know|لا يعرف ببساطة|I simply don't know the answer.|ببساطة، لا أعرف الإجابة.
+super|A2|a|رائع (غير رسمية)|a super idea|فكرة رائعة|A picnic by the lake is a super idea.|نزهة قرب البحيرة فكرة رائعة.
+shoot|B1|v|يطلق النار، يسدد|shoot the ball|يسدد الكرة|She shot the ball straight into the net.|سددت الكرة مباشرة في الشبكة.
+victory|B1|n|انتصار، فوز|celebrate the victory|يحتفل بالفوز|Fans celebrated the victory until midnight.|احتفل المشجعون بالفوز حتى منتصف الليل.
+battle|B1|n|معركة|a long battle|معركة طويلة|He won his long battle with cancer.|انتصر في معركته الطويلة مع السرطان.
+justice|B2|n|عدالة|demand justice|يطالب بالعدالة|The families are demanding justice.|تطالب العائلات بالعدالة.
+association|B2|n|جمعية، رابطة|a sports association|اتحاد رياضي|He belongs to an association for blind athletes.|ينتمي إلى جمعية للرياضيين المكفوفين.
+northern|B1|a|شمالي|the northern part|الجزء الشمالي|It snows in the northern part of the country.|يتساقط الثلج في الجزء الشمالي من البلاد.
+southern|B1|a|جنوبي|the southern coast|الساحل الجنوبي|They live on the southern coast.|يعيشون على الساحل الجنوبي.
+eastern|B1|a|شرقي|the eastern side|الجانب الشرقي|The gate is on the eastern side of the wall.|البوابة في الجانب الشرقي من السور.
+species|B2|n|نوع (من الكائنات)|a rare species|نوع نادر|This lake is home to a rare species of fish.|تعيش في هذه البحيرة نوعية نادرة من الأسماك.
+soul|B2|n|روح|body and soul|جسد وروح|Music is good for the body and soul.|الموسيقى مفيدة للجسد والروح.
+spirit|B2|n|روح، معنويات|team spirit|روح الفريق|Good team spirit helped them win.|ساعدتهم روح الفريق العالية على الفوز.
+evil|B1|a|شرير|an evil king|ملك شرير|In the story, an evil king steals the treasure.|في القصة يسرق ملك شرير الكنز.
+magic|A2|n|سحر|a magic trick|خدعة سحرية|My uncle taught me a magic trick.|علمني عمي خدعة سحرية.
+investigation|B2|n|تحقيق|under investigation|قيد التحقيق|The cause of the fire is still under investigation.|ما زال سبب الحريق قيد التحقيق.
+parliament|B2|n|برلمان|a member of parliament|عضو في البرلمان|She became a member of parliament at thirty.|أصبحت عضوًا في البرلمان في الثلاثين.
+democratic|B2|a|ديمقراطي|a democratic country|بلد ديمقراطي|People vote freely in a democratic country.|يصوّت الناس بحرية في البلد الديمقراطي.
+nuclear|B2|a|نووي|nuclear power|طاقة نووية|The city gets its electricity from nuclear power.|تحصل المدينة على كهربائها من الطاقة النووية.
+governor|B2|n|حاكم (ولاية أو إقليم)|the governor of the state|حاكم الولاية|The governor of the state visited the flooded towns.|زار حاكم الولاية البلدات التي غمرتها الفيضانات.
+mayor|B1|n|رئيس البلدية|the mayor of the city|رئيس بلدية المدينة|The mayor of the city opened the new bridge.|افتتح رئيس بلدية المدينة الجسر الجديد.
+command|B1|n|أمر|give a command|يعطي أمرًا|The guide dog sits when I give the command.|يجلس الكلب المرشد عندما أعطيه الأمر.
+enemy|B1|n|عدو|make enemies|يكسب أعداء|He made many enemies in politics.|كسب أعداء كثيرين في السياسة.
+era|B2|n|عصر، حقبة|the digital era|العصر الرقمي|Life moves faster in the digital era.|الحياة أسرع في العصر الرقمي.
+squad|B2|n|فرقة، تشكيلة|the national squad|تشكيلة المنتخب|He was chosen for the national squad.|اختير ضمن تشكيلة المنتخب.
+perfectly|B1|r|تمامًا، بإتقان|perfectly clear|واضح تمامًا|Your instructions were perfectly clear.|كانت تعليماتك واضحة تمامًا.
+naturally|B1|r|بطبيعة الحال، طبيعيًا|speak naturally|يتحدث بطبيعية|Relax and speak naturally.|استرخِ وتحدث بشكل طبيعي.
+heavily|B1|r|بغزارة، بكثافة|rain heavily|تمطر بغزارة|It rained heavily all night.|أمطرت بغزارة طوال الليل.
+closely|B1|r|عن كثب|look closely|يدقق النظر|Listen closely to the end of the word.|استمع بدقة إلى نهاية الكلمة.
+strongly|B1|r|بشدة|strongly recommend|يوصي بشدة|I strongly recommend this book.|أوصي بشدة بهذا الكتاب.
+largely|B2|r|إلى حد كبير|largely because of|إلى حد كبير بسبب|We won largely because of the goalkeeper.|فزنا إلى حد كبير بفضل الحارس.
+somewhat|B2|r|إلى حد ما|somewhat different|مختلف إلى حد ما|The second story is somewhat different.|القصة الثانية مختلفة إلى حد ما.
+thus|B2|r|وهكذا، وبذلك|thus avoiding|متجنبًا بذلك|He left early, thus avoiding the traffic.|خرج مبكرًا، وبذلك تجنب الازدحام.
+indeed|B2|r|فعلًا، حقًا|yes, indeed|نعم، فعلًا|The exam was very difficult indeed.|كان الامتحان صعبًا جدًا فعلًا.
+territory|B2|n|أرض، إقليم|enemy territory|أرض العدو|The soldiers entered enemy territory at night.|دخل الجنود أرض العدو ليلًا.
+universe|B1|n|كون|in the universe|في الكون|How many stars are there in the universe?|كم عدد النجوم في الكون؟
+heaven|B1|n|جنة، سماء|in heaven|في الجنة|I believe my grandmother is in heaven.|أؤمن أن جدتي في الجنة.
+navy|B1|n|القوات البحرية|join the navy|ينضم إلى البحرية|He joined the navy at eighteen.|انضم إلى القوات البحرية في الثامنة عشرة.
+opposition|B2|n|معارضة|face opposition|يواجه معارضة|The plan faced strong opposition from residents.|واجهت الخطة معارضة قوية من السكان.
+creation|B2|n|إنشاء، خلق|job creation|توفير الوظائف|The new law encourages job creation.|يشجع القانون الجديد على توفير الوظائف.
+empire|B2|n|إمبراطورية|the Roman Empire|الإمبراطورية الرومانية|The Roman Empire lasted for centuries.|دامت الإمبراطورية الرومانية قرونًا.
+crown|B1|n|تاج|a gold crown|تاج ذهبي|The queen wore a gold crown.|ارتدت الملكة تاجًا ذهبيًا.
+princess|A2|n|أميرة|a little princess|أميرة صغيرة|The story is about a princess and a dragon.|القصة عن أميرة وتنين.
+castle|A2|n|قلعة|an old castle|قلعة قديمة|We visited an old castle on the hill.|زرنا قلعة قديمة على التل.
+dragon|A2|n|تنين|a sleeping dragon|تنين نائم|The boy walked past the sleeping dragon.|مرّ الولد بجانب التنين النائم.
+ghost|A2|n|شبح|believe in ghosts|يؤمن بالأشباح|Do you believe in ghosts?|هل تؤمن بالأشباح؟
+monster|A2|n|وحش|afraid of monsters|يخاف من الوحوش|My little brother is afraid of monsters under the bed.|يخاف أخي الصغير من الوحوش تحت السرير.
+fantasy|B1|n|خيال|a fantasy novel|رواية خيالية|She is writing a fantasy novel about a flying city.|تكتب رواية خيالية عن مدينة طائرة.
+philosophy|B2|n|فلسفة|study philosophy|يدرس الفلسفة|He studied philosophy before he became a lawyer.|درس الفلسفة قبل أن يصبح محاميًا.
+settlement|B2|n|تسوية، مستوطنة|reach a settlement|يتوصل إلى تسوية|The two companies reached a settlement out of court.|توصلت الشركتان إلى تسوية خارج المحكمة.
+jury|B2|n|هيئة محلفين|the jury decided|قررت هيئة المحلفين|The jury decided that he was not guilty.|قررت هيئة المحلفين أنه غير مذنب.
+province|B2|n|مقاطعة، محافظة|in every province|في كل محافظة|The project will open a school in every province.|سيفتتح المشروع مدرسة في كل محافظة.
+acid|B2|n|حمض|stomach acid|حمض المعدة|This pill reduces stomach acid.|يقلل هذا القرص حمض المعدة.
+cooking|A2|n|طبخ|home cooking|الطبخ المنزلي|I miss my mother's home cooking.|أشتاق إلى طبخ أمي المنزلي.
+publication|B2|n|نشر، مطبوعة|the date of publication|تاريخ النشر|Write the title and the date of publication.|اكتب العنوان وتاريخ النشر.
+temple|B1|n|معبد|an ancient temple|معبد قديم|Tourists come to see the ancient temple.|يأتي السياح لرؤية المعبد القديم.
+deeply|B2|r|بعمق، بشدة|breathe deeply|يتنفس بعمق|Close your eyes and breathe deeply.|أغمض عينيك وتنفس بعمق.
+legend|B1|n|أسطورة|an old legend|أسطورة قديمة|An old legend says the lake has no bottom.|تقول أسطورة قديمة إن البحيرة بلا قاع.
+rank|B2|n|رتبة، مرتبة|a high rank|رتبة عالية|She holds a high rank in the police.|تحمل رتبة عالية في الشرطة.
+comic|B1|n|مجلة مصورة|a comic book|كتاب قصص مصورة|He collected comic books as a child.|كان يجمع كتب القصص المصورة في طفولته.
+poetry|B1|n|شعر|write poetry|يكتب الشعر|She writes poetry in both Arabic and English.|تكتب الشعر بالعربية والإنجليزية.
+spiritual|B2|a|روحي|a spiritual journey|رحلة روحية|For many people, the pilgrimage is a spiritual journey.|الحج عند كثير من الناس رحلة روحية.
+narrative|C1|n|سرد، رواية أحداث|a personal narrative|سرد شخصي|The book is a personal narrative about losing her sight.|الكتاب سرد شخصي عن فقدانها البصر.
+defensive|B2|a|دفاعي|get defensive|يأخذ موقفًا دفاعيًا|He gets defensive when I ask about money.|يأخذ موقفًا دفاعيًا عندما أسأله عن المال.
+possession|B2|n|ملكية، حيازة|personal possessions|ممتلكات شخصية|Please keep your personal possessions with you.|يرجى إبقاء ممتلكاتك الشخصية معك.
+legacy|B2|n|إرث|leave a legacy|يترك إرثًا|The professor left a great legacy.|ترك الأستاذ إرثًا عظيمًا.
+merely|B2|r|مجرد، فحسب|merely a suggestion|مجرد اقتراح|It was merely a suggestion, not an order.|كان مجرد اقتراح لا أمرًا.
+sword|B1|n|سيف|a sharp sword|سيف حاد|The museum keeps the king's sword.|يحتفظ المتحف بسيف الملك.
+ambassador|B2|n|سفير|the ambassador to Egypt|السفير لدى مصر|She was the ambassador to Egypt for six years.|كانت السفيرة لدى مصر ست سنوات.
+fate|B2|n|قدر، مصير|decide my fate|يقرر مصيري|One phone call decided my fate.|قررت مكالمة واحدة مصيري.
+gene|B2|n|جين، مورّث|carry the gene|يحمل الجين|Both parents carry the gene for this disease.|يحمل الوالدان كلاهما جين هذا المرض.
+genetic|B2|a|وراثي، جيني|a genetic disease|مرض وراثي|Doctors found the cause of the genetic disease.|وجد الأطباء سبب المرض الوراثي.
+agricultural|B2|a|زراعي|agricultural land|أرض زراعية|The dam supplies water to agricultural land.|يمد السد الأراضي الزراعية بالماء.
+substantial|B2|a|كبير، ملموس|a substantial amount|مبلغ كبير|They spent a substantial amount on repairs.|أنفقوا مبلغًا كبيرًا على الإصلاحات.
+radical|B2|a|جذري|radical changes|تغييرات جذرية|The new director made radical changes.|أجرى المدير الجديد تغييرات جذرية.
+ethnic|B2|a|عرقي|ethnic groups|جماعات عرقية|People from many ethnic groups live here.|يعيش هنا أناس من جماعات عرقية كثيرة.
+biological|B2|a|بيولوجي، أحيائي|her biological mother|أمها البيولوجية|She met her biological mother at twenty.|التقت بأمها البيولوجية في العشرين.
+humanity|B2|n|الإنسانية، البشرية|a crime against humanity|جريمة ضد الإنسانية|This discovery will help all of humanity.|سيفيد هذا الاكتشاف البشرية كلها.
+grave|B1|n|قبر|visit a grave|يزور قبرًا|He puts flowers on his father's grave.|يضع الزهور على قبر أبيه.
+rocket|B1|n|صاروخ|launch a rocket|يطلق صاروخًا|They will launch the rocket early on Monday.|سيطلقون الصاروخ باكرًا يوم الاثنين.
+slave|B2|n|عبد مملوك|freed slaves|عبيد محررون|The town was built by freed slaves.|بنى البلدة عبيد محررون.
+slavery|B2|n|رق، عبودية|end slavery|ينهي العبودية|They fought for years to end slavery.|ناضلوا سنوات لإنهاء العبودية.
+treaty|B2|n|معاهدة|a peace treaty|معاهدة سلام|Both presidents signed the peace treaty.|وقّع الرئيسان كلاهما معاهدة السلام.
+darkness|B1|n|ظلام|in total darkness|في ظلام تام|The power went out and left us in total darkness.|انقطعت الكهرباء وتركتنا في ظلام تام.
+intellectual|B2|a|فكري|intellectual property|ملكية فكرية|Copying the software breaks intellectual property laws.|نسخ البرنامج يخالف قوانين الملكية الفكرية.
+tale|B1|n|حكاية|a fairy tale|حكاية خرافية|My grandmother told us a fairy tale every night.|كانت جدتي تحكي لنا حكاية خرافية كل ليلة.
+revenge|B2|n|انتقام|take revenge|ينتقم|The film is about a man who takes revenge.|الفيلم عن رجل ينتقم.
+radiation|B2|n|إشعاع|exposure to radiation|التعرض للإشعاع|Workers wear special suits against radiation.|يرتدي العمال بدلات خاصة تقيهم الإشعاع.
+mercy|B2|n|رحمة|show mercy|يُظهر الرحمة|The judge showed no mercy.|لم يُظهر القاضي أي رحمة.
+popularity|B2|n|شعبية|gain popularity|يكتسب شعبية|Audiobooks are gaining popularity.|تكتسب الكتب الصوتية شعبية متزايدة.
+sacred|B2|a|مقدّس|a sacred place|مكان مقدس|Take off your shoes; this is a sacred place.|اخلع حذاءك، فهذا مكان مقدس.
+warrant|C1|n|مذكرة قضائية|an arrest warrant|مذكرة اعتقال|The court issued an arrest warrant for the director.|أصدرت المحكمة مذكرة اعتقال بحق المدير.
+integrity|C1|n|نزاهة|a man of integrity|رجل نزيه|Everyone trusts her because of her integrity.|يثق بها الجميع بسبب نزاهتها.
+completion|B2|n|إتمام، إكمال|on completion|عند الإتمام|You will receive a certificate on completion of the course.|ستحصل على شهادة عند إتمام الدورة.
+custody|C1|n|حضانة، احتجاز|custody of the children|حضانة الأطفال|The mother was given custody of the children.|مُنحت الأم حضانة الأطفال.
+legitimate|C1|a|مشروع، قانوني|a legitimate business|نشاط تجاري مشروع|He runs a legitimate business.|يدير نشاطًا تجاريًا مشروعًا.
+sue|B2|v|يقاضي|sue the company|يقاضي الشركة|She sued the company after the accident.|قاضت الشركة بعد الحادث.
+touching|B1|a|مؤثر|a touching story|قصة مؤثرة|He told a touching story about his teacher.|حكى قصة مؤثرة عن معلمه.
+unity|B2|n|وحدة|national unity|وحدة وطنية|The speech called for national unity.|دعا الخطاب إلى الوحدة الوطنية.
+gravity|B2|n|جاذبية|the force of gravity|قوة الجاذبية|The force of gravity pulls everything down.|تسحب قوة الجاذبية كل شيء إلى الأسفل.
+transformation|B2|n|تحوّل|a complete transformation|تحول كامل|The old factory went through a complete transformation.|شهد المصنع القديم تحولًا كاملًا.
+bronze|B1|n|برونز|a bronze medal|ميدالية برونزية|Our team won the bronze medal.|فاز فريقنا بالميدالية البرونزية.
+flesh|B2|n|لحم (الجسد)|flesh and blood|لحم ودم|Doctors are only flesh and blood like us.|الأطباء مجرد بشر من لحم ودم مثلنا.
+laser|B1|n|ليزر|laser surgery|جراحة بالليزر|He had laser surgery on his eyes.|أجرى جراحة بالليزر في عينيه.
+destiny|B2|n|قَدَر، مصير|believe in destiny|يؤمن بالقدر|She believes it was destiny that brought them together.|تؤمن أن القدر هو الذي جمعهما.
+exploration|B2|n|استكشاف|space exploration|استكشاف الفضاء|Space exploration costs billions of dollars.|يكلف استكشاف الفضاء مليارات الدولارات.
+partially|B2|r|جزئيًا|partially sighted|ضعيف البصر|The course is open to partially sighted students.|الدورة متاحة للطلاب ضعاف البصر.
+consecutive|B2|a|متتالٍ|three consecutive days|ثلاثة أيام متتالية|It rained for three consecutive days.|أمطرت ثلاثة أيام متتالية.
+perception|C1|n|إدراك، تصوّر|public perception|نظرة الناس|The campaign changed the public perception of blindness.|غيّرت الحملة نظرة الناس إلى فقدان البصر.
+artistic|B1|a|فني|artistic talent|موهبة فنية|He discovered his artistic talent late in life.|اكتشف موهبته الفنية في وقت متأخر من حياته.
+aviation|B2|n|طيران|the aviation industry|قطاع الطيران|She has worked in the aviation industry for years.|تعمل في قطاع الطيران منذ سنوات.
+beloved|B2|a|محبوب، عزيز|her beloved cat|قطتها العزيزة|She buried her beloved cat in the garden.|دفنت قطتها العزيزة في الحديقة.
+dam|B1|n|سد|build a dam|يبني سدًا|They built a dam across the river.|بنوا سدًا على النهر.
+magnetic|B2|a|مغناطيسي|a magnetic field|مجال مغناطيسي|The earth has a magnetic field.|للأرض مجال مغناطيسي.
+treasure|B1|n|كنز|hidden treasure|كنز مخبأ|The map shows the way to the hidden treasure.|تبين الخريطة الطريق إلى الكنز المخبأ.
+indigenous|C1|a|أصلي (من السكان الأصليين)|indigenous people|السكان الأصليون|The indigenous people of the island speak their own language.|يتحدث السكان الأصليون للجزيرة لغتهم الخاصة.
+marathon|B1|n|ماراثون|run a marathon|يركض ماراثونًا|She ran a marathon with a sighted guide.|ركضت ماراثونًا مع مرافقة مبصرة.
+encouraging|B1|a|مشجّع|encouraging words|كلمات مشجعة|His encouraging words helped me continue.|ساعدتني كلماته المشجعة على الاستمرار.
+intensity|B2|n|شدة|the intensity of the pain|شدة الألم|The intensity of the pain surprised him.|فاجأته شدة الألم.
+meaningful|B2|a|ذو معنى|a meaningful life|حياة ذات معنى|Helping others gives her a meaningful life.|تمنحها مساعدة الآخرين حياة ذات معنى.
+pearl|B1|n|لؤلؤة|a pearl necklace|عقد لؤلؤ|My aunt wore a pearl necklace.|ارتدت خالتي عقد لؤلؤ.
+pursuit|C1|n|سعي، ملاحقة|the pursuit of happiness|السعي إلى السعادة|The pursuit of money did not make him happy.|لم يجعله السعي وراء المال سعيدًا.
+drum|A2|n|طبل|play the drum|يقرع الطبل|He plays the drum in a school band.|يقرع الطبل في فرقة المدرسة.
+eternal|B2|a|أبدي|eternal love|حب أبدي|The song is about eternal love.|الأغنية عن الحب الأبدي.
+harmony|B2|n|انسجام|live in harmony|يعيش في انسجام|People of different religions live here in harmony.|يعيش هنا أناس من أديان مختلفة في انسجام.
+brutal|B2|a|وحشي، قاسٍ|a brutal attack|هجوم وحشي|The newspaper described the brutal attack.|وصفت الصحيفة الهجوم الوحشي.
+declaration|B2|n|إعلان، تصريح|a customs declaration|إقرار جمركي|Fill in a customs declaration before you land.|املأ إقرارًا جمركيًا قبل أن تهبط الطائرة.
+pathetic|B2|a|مثير للشفقة|a pathetic excuse|عذر سخيف|That is a pathetic excuse for being late.|هذا عذر سخيف للتأخر.
+restoration|B2|n|ترميم، استعادة|restoration work|أعمال ترميم|The mosque is closed for restoration work.|المسجد مغلق لأعمال الترميم.
+throne|B2|n|عرش|on the throne|على العرش|The king was on the throne for fifty years.|بقي الملك على العرش خمسين عامًا.
+heated|B2|a|محتدم، مدفأ|a heated argument|جدال محتدم|They had a heated argument about politics.|دار بينهما جدال محتدم حول السياسة.
+servant|B1|n|خادم|a faithful servant|خادم وفيّ|The rich family had twelve servants.|كان لدى العائلة الغنية اثنا عشر خادمًا.
+surrender|B2|v|يستسلم|refuse to surrender|يرفض الاستسلام|The soldiers refused to surrender.|رفض الجنود الاستسلام.
+comparable|C1|a|مماثل، قابل للمقارنة|comparable to|مماثل لـ|His salary is comparable to mine.|راتبه مماثل لراتبي.
+glorious|B2|a|رائع، مجيد|a glorious sunset|غروب رائع|We enjoyed a glorious sunset from the roof.|استمتعنا بغروب رائع من السطح.
+rebel|B2|n|متمرد|armed rebels|متمردون مسلحون|Armed rebels took control of the airport.|سيطر متمردون مسلحون على المطار.
+variation|B2|n|تفاوت، اختلاف|a variation in|تفاوت في|There is a wide variation in prices.|هناك تفاوت كبير في الأسعار.
+excellence|B2|n|تميّز، امتياز|academic excellence|تميز أكاديمي|The school is known for academic excellence.|تُعرف المدرسة بتميزها الأكاديمي.
+notable|B2|a|بارز، جدير بالذكر|a notable exception|استثناء بارز|With one notable exception, everyone agreed.|وافق الجميع باستثناء واحد بارز.
+cemetery|B2|n|مقبرة|the local cemetery|المقبرة المحلية|He is buried in the local cemetery.|دُفن في المقبرة المحلية.
+deficit|C1|n|عجز (مالي)|a budget deficit|عجز في الميزانية|The country has a large budget deficit.|لدى البلد عجز كبير في الميزانية.
+detection|B2|n|كشف، اكتشاف|early detection|الكشف المبكر|Early detection of cancer saves lives.|الكشف المبكر عن السرطان ينقذ الأرواح.
+elaborate|C1|a|متقن، معقد التفاصيل|an elaborate plan|خطة محكمة|The thieves had an elaborate plan.|كانت لدى اللصوص خطة محكمة.
+streak|B2|n|سلسلة (متواصلة)|a winning streak|سلسلة انتصارات|Our team is on a winning streak.|يعيش فريقنا سلسلة انتصارات.
+hatred|B2|n|كراهية|full of hatred|مليء بالكراهية|His letter was full of hatred.|كانت رسالته مليئة بالكراهية.
+medieval|B2|a|من العصور الوسطى|a medieval town|بلدة من العصور الوسطى|We walked through a small medieval town.|تجولنا في بلدة صغيرة من العصور الوسطى.
+ignorance|B2|n|جهل|out of ignorance|عن جهل|People often fear blindness out of ignorance.|كثيرًا ما يخاف الناس من العمى عن جهل.
+essence|C1|n|جوهر|the essence of|جوهر|Listening is the essence of good teaching.|الاستماع جوهر التدريس الجيد.
+orbit|B2|n|مدار|in orbit|في المدار|The satellite has been in orbit for ten years.|القمر الصناعي في المدار منذ عشر سنوات.
+equation|B2|n|معادلة|solve an equation|يحل معادلة|She solved the equation in one minute.|حلت المعادلة في دقيقة واحدة.
+ideology|C1|n|أيديولوجية|political ideology|أيديولوجية سياسية|They disagree on every point of political ideology.|يختلفون في كل نقطة من الأيديولوجية السياسية.
+mansion|B2|n|قصر، منزل فخم|a luxury mansion|قصر فاخر|The actor bought a mansion with twenty rooms.|اشترى الممثل قصرًا فيه عشرون غرفة.
+ritual|B2|n|طقس، عادة ثابتة|a morning ritual|عادة صباحية|Coffee on the balcony is my morning ritual.|القهوة على الشرفة عادتي الصباحية.
+orchestra|B1|n|أوركسترا|play in an orchestra|يعزف في أوركسترا|She plays the violin in an orchestra.|تعزف على الكمان في أوركسترا.
+theoretical|C1|a|نظري|theoretical knowledge|معرفة نظرية|He has theoretical knowledge but no experience.|لديه معرفة نظرية لكن بلا خبرة.
+inequality|B2|n|عدم مساواة|social inequality|عدم المساواة الاجتماعية|Free education can reduce social inequality.|يمكن للتعليم المجاني أن يقلل عدم المساواة الاجتماعية.
+painful|A2|a|drop
+probe|C1|n|تحقيق، مسبار|a space probe|مسبار فضائي|The space probe reached the planet after six years.|وصل المسبار الفضائي إلى الكوكب بعد ست سنوات.
+seasonal|B2|a|موسمي|seasonal work|عمل موسمي|Picking fruit is seasonal work.|قطف الثمار عمل موسمي.
+explosive|B2|a|متفجر|an explosive device|جهاز متفجر|Police found an explosive device under the car.|عثرت الشرطة على جهاز متفجر تحت السيارة.
+fortunate|B1|a|محظوظ|fortunate enough to|محظوظ بما يكفي لـ|I was fortunate enough to have good teachers.|كنت محظوظًا بأن لدي معلمين جيدين.
+madness|B2|n|جنون|pure madness|جنون محض|Driving in this snow is pure madness.|القيادة في هذا الثلج جنون محض.
+economist|B2|n|خبير اقتصادي|a leading economist|خبير اقتصادي بارز|A leading economist explained why prices rose.|شرح خبير اقتصادي بارز سبب ارتفاع الأسعار.
+historian|B2|n|مؤرخ|a local historian|مؤرخ محلي|A local historian wrote about our street.|كتب مؤرخ محلي عن شارعنا.
+novelist|B2|n|روائي|a famous novelist|روائي مشهور|He became a famous novelist after his third book.|أصبح روائيًا مشهورًا بعد كتابه الثالث.
+inventor|B1|n|مخترع|the inventor of|مخترع|Who was the inventor of the telephone?|من مخترع الهاتف؟
+astronomy|B2|n|علم الفلك|an interest in astronomy|اهتمام بعلم الفلك|Her interest in astronomy began with a radio program.|بدأ اهتمامها بعلم الفلك ببرنامج إذاعي.
+telescope|B1|n|تلسكوب|through a telescope|عبر التلسكوب|You can see the moon clearly through a telescope.|يمكنك رؤية القمر بوضوح عبر التلسكوب.
+submarine|B2|n|غواصة|a nuclear submarine|غواصة نووية|The submarine stayed under the ice for a month.|بقيت الغواصة تحت الجليد شهرًا.
+pirate|B1|n|قرصان|a pirate ship|سفينة قراصنة|A pirate ship attacked the island.|هاجمت سفينة قراصنة الجزيرة.
+hostage|B2|n|رهينة|hold hostage|يحتجز رهينة|The robbers held three people hostage.|احتجز اللصوص ثلاثة أشخاص رهائن.
+loneliness|B2|n|وحدة، شعور بالوحدة|suffer from loneliness|يعاني من الوحدة|Many old people suffer from loneliness.|يعاني كثير من كبار السن من الوحدة.
+sadness|B1|n|حزن|with great sadness|بحزن شديد|We heard the news with great sadness.|سمعنا الخبر بحزن شديد.
+sorrow|B2|n|حزن عميق|joy and sorrow|الفرح والحزن|They shared joy and sorrow for fifty years.|تقاسما الفرح والحزن خمسين عامًا.
+bravery|B1|n|شجاعة|an award for bravery|جائزة للشجاعة|The boy received an award for bravery.|تلقى الولد جائزة تقديرًا لشجاعته.
+kindness|B1|n|drop
+sunny|A1|a|drop
+steadily|B2|r|باطراد|rise steadily|يرتفع باطراد|House prices are rising steadily.|ترتفع أسعار المنازل باطراد.
+gradual|B2|a|drop
+timely|C1|a|في الوقت المناسب|in a timely manner|في الوقت المناسب|Please answer in a timely manner.|يرجى الرد في الوقت المناسب.
+upbringing|B2|n|drop
+glacier|B2|n|نهر جليدي|a melting glacier|نهر جليدي ذائب|The melting glacier feeds this river.|يغذي النهر الجليدي الذائب هذا النهر.
+peninsula|B2|n|شبه جزيرة|the Arabian Peninsula|شبه الجزيرة العربية|Most of the Arabian Peninsula is desert.|معظم شبه الجزيرة العربية صحراء.
+latitude|C1|n|drop
+desperation|B2|n|يأس|in desperation|في يأس|In desperation, she called her old boss.|في لحظة يأس، اتصلت بمديرها القديم.
+deception|C1|n|خداع|based on deception|قائم على الخداع|Their marriage was based on deception.|كان زواجهما قائمًا على الخداع.
+exclusion|C1|n|إقصاء، استبعاد|social exclusion|إقصاء اجتماعي|Unemployment often leads to social exclusion.|تؤدي البطالة غالبًا إلى الإقصاء الاجتماعي.
+endeavor|C1|n|مسعى|a joint endeavor|مسعى مشترك|The library is a joint endeavor by two villages.|المكتبة مسعى مشترك بين قريتين.
+plateau|C1|n|هضبة، مرحلة ثبات|reach a plateau|يصل إلى مرحلة ثبات|Many learners reach a plateau at this level.|يصل كثير من المتعلمين إلى مرحلة ثبات عند هذا المستوى.
+prevalent|C1|a|منتشر|prevalent among|منتشر بين|This illness is prevalent among older people.|ينتشر هذا المرض بين كبار السن.
+strive|C1|v|يسعى جاهدًا|strive for|يسعى جاهدًا إلى|We strive for perfect sound in every recording.|نسعى جاهدين إلى صوت مثالي في كل تسجيل.
+comprise|C1|v|يتألف من|comprise three parts|يتألف من ثلاثة أجزاء|The exam comprises three parts.|يتألف الامتحان من ثلاثة أجزاء.
+render|C1|v|يجعل، يصيّر|render useless|يجعله عديم الفائدة|The water rendered the phone useless.|جعل الماء الهاتف عديم الفائدة.
+testify|C1|v|يشهد (في المحكمة)|testify in court|يشهد في المحكمة|Two neighbors testified in court.|شهد جاران في المحكمة.
+cease|C1|v|يتوقف، يكف عن|cease to exist|يزول من الوجود|The magazine ceased to exist in 2010.|توقفت المجلة عن الوجود عام 2010.
+utter|C1|a|تام، مطلق|utter silence|صمت تام|They waited in utter silence.|انتظروا في صمت تام.
+humble|B1|a|drop

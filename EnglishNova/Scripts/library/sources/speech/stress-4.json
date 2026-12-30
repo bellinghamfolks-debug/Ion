@@ -1,0 +1,103 @@
+{
+ "doc": {
+  "title": "Question Tunes: Rising and Falling",
+  "titleAr": "نبرة الأسئلة: الصاعدة والهابطة",
+  "introAr": "تتغير نغمة الصوت في نهاية السؤال بالإنجليزية لتوضح نوعه ومقصده. ترتفع النغمة عادةً في نهاية الأسئلة التي تبدأ بفعل مساعد وتكون إجابتها بنعم أو لا. بينما تنخفض النغمة في نهاية الأسئلة التي تبدأ بأدوات الاستفهام مثل أين ومتى، لتشير إلى طلب معلومة محددة.",
+  "items": [
+   {
+    "text": "Are you ready to go?",
+    "stress": "GO",
+    "tune": "rise",
+    "ar": "هل أنت مستعد للذهاب؟",
+    "tipAr": "سؤال إجابته نعم أو لا، لذا ترتفع النغمة في آخره."
+   },
+   {
+    "text": "Where did you leave the keys?",
+    "stress": "KEYS",
+    "tune": "fall",
+    "ar": "أين تركت المفاتيح؟",
+    "tipAr": "في أسئلة أدوات الاستفهام، تنخفض النغمة في نهاية الجملة لطلب معلومة."
+   },
+   {
+    "text": "Is there any sugar left?",
+    "stress": "SUGar",
+    "tune": "rise",
+    "ar": "هل تبقى أي سكر؟",
+    "tipAr": "يبدأ ارتفاع الصوت عند الكلمة الأهم في السؤال، وهي هنا 'سكر'."
+   },
+   {
+    "text": "What time is the meeting?",
+    "stress": "MEETing",
+    "tune": "fall",
+    "ar": "في أي وقت يبدأ الاجتماع؟",
+    "tipAr": "تنخفض نبرة الصوت عند الكلمة الأساسية الأخيرة، وهي هنا 'الاجتماع'."
+   },
+   {
+    "text": "Could you pass me the salt, please?",
+    "stress": "SALT",
+    "tune": "rise",
+    "ar": "هل يمكنك تمرير الملح، من فضلك؟",
+    "tipAr": "الطلبات المهذبة تأخذ نغمة صاعدة لتبدو أكثر ودية."
+   },
+   {
+    "text": "How much are these apples?",
+    "stress": "APples",
+    "tune": "fall",
+    "ar": "بكم هذا التفاح؟",
+    "tipAr": "السؤال عن السعر يبدأ بأداة استفهام، لذا ينتهي بنغمة هابطة."
+   },
+   {
+    "text": "Is this seat taken?",
+    "stress": "TAKen",
+    "tune": "rise",
+    "ar": "هل هذا المقعد محجوز؟",
+    "tipAr": "يبدأ ارتفاع الصوت من المقطع المنبور TAK ويستمر حتى آخر السؤال، لأن الإجابة نعم أو لا."
+   },
+   {
+    "text": "Why is the road closed?",
+    "stress": "CLOSED",
+    "tune": "fall",
+    "ar": "لماذا الطريق مغلق؟",
+    "tipAr": "ينحدر الصوت نزولاً عند نهاية الاستفسار عن السبب."
+   },
+   {
+    "text": "Have you seen my phone anywhere?",
+    "stress": "PHONE",
+    "tune": "rise",
+    "ar": "هل رأيت هاتفي في أي مكان؟",
+    "tipAr": "تصعد النغمة عند كلمة 'هاتف' لأنها محور السؤال، وتستمر صاعدة حتى النهاية."
+   },
+   {
+    "text": "Who left this message for me?",
+    "stress": "MESsage",
+    "tune": "fall",
+    "ar": "من ترك لي هذه الرسالة؟",
+    "tipAr": "السؤال عن الفاعل ينتهي بنبرة صوت منخفضة ومستقرة."
+   },
+   {
+    "text": "Can I pay by card?",
+    "stress": "CARD",
+    "tune": "rise",
+    "ar": "هل يمكنني الدفع بالبطاقة؟",
+    "tipAr": "تصعد النغمة الصوتية في النهاية طلباً لتأكيد طريقة الدفع."
+   },
+   {
+    "text": "When is your flight?",
+    "stress": "FLIGHT",
+    "tune": "fall",
+    "ar": "متى موعد رحلتك؟",
+    "tipAr": "تنخفض النغمة عند السؤال عن موعد محدد."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "editor": "strong",
+   "problems": [
+    "Fundamentally misunderstood English sentence stress: placed the main stress (nucleus) on question words (WHERE, WHEN) or early verbs instead of the last content word.",
+    "Capitalized entire words instead of just the stressed syllable in multi-syllable words as instructed by the brief."
+   ]
+  }
+ ]
+}

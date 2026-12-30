@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "title": "The 'zh' Sound (/ʒ/) in Vision and Measure",
+  "titleAr": "نطق صوت /ʒ/ (كما في vision و measure)",
+  "howAr": [
+   "ضع لسانك في نفس الموضع المخصص لنطق صوت الشين تماماً، بحيث ترتفع حافتاه لتلامسا الأضراس العلوية.",
+   "قرّب مقدمة لسانك من سقف الحلق الصلب خلف الأسنان العلوية دون أن تلمسه، مع إبقاء ممر ضيق ومفتوح للهواء.",
+   "ضم شفتيك قليلاً وادفعهما برفق إلى الأمام كأنك تهمس لشخص ما.",
+   "ادفع الهواء بسلاسة ودون انقطاع، وشغّل أوتارك الصوتية في الوقت ذاته لتوليد رنين جهوري مستمر.",
+   "احرص على ألا تحبس الهواء أو تفجره كما تفعل مع الجيم، بل دعه يتدفق باحتكاك متواصل مثل شين مجهورة."
+  ],
+  "testAr": "ضع أطراف أصابعك برفق على مقدمة حنجرتك وانطق صوت الشين المطول (shhh)؛ ستلاحظ خروج الهواء دون أي اهتزاز تحت أصابعك. الآن، حوّله إلى هذا الصوت (zhhh) دون تحريك لسانك؛ ستشعر فوراً باهتزاز وطنين واضح ومستمر في حنجرتك.",
+  "pairs": [
+   {
+    "a": "leisure",
+    "b": "ledger",
+    "aAr": "وقت الفراغ",
+    "bAr": "دفتر الحسابات"
+   },
+   {
+    "a": "closure",
+    "b": "closer",
+    "aAr": "إغلاق",
+    "bAr": "أقرب"
+   },
+   {
+    "a": "beige",
+    "b": "bays",
+    "aAr": "لون بيج",
+    "bAr": "خلجان"
+   },
+   {
+    "a": "vision",
+    "b": "mission",
+    "aAr": "رؤية",
+    "bAr": "مهمة"
+   },
+   {
+    "a": "pleasure",
+    "b": "pressure",
+    "aAr": "سرور",
+    "bAr": "ضغط"
+   },
+   {
+    "a": "illusion",
+    "b": "solution",
+    "aAr": "وهم",
+    "bAr": "حل"
+   },
+   {
+    "a": "explosion",
+    "b": "emotion",
+    "aAr": "انفجار",
+    "bAr": "عاطفة"
+   },
+   {
+    "a": "casual",
+    "b": "cashew",
+    "aAr": "غير رسمي",
+    "bAr": "كاجو"
+   },
+   {
+    "a": "collision",
+    "b": "condition",
+    "aAr": "تصادم",
+    "bAr": "حالة"
+   },
+   {
+    "a": "occasion",
+    "b": "location",
+    "aAr": "مناسبة",
+    "bAr": "موقع"
+   }
+  ],
+  "words": [
+   "vision",
+   "measure",
+   "decision",
+   "treasure",
+   "casual",
+   "television",
+   "unusual",
+   "massage",
+   "garage",
+   "conclusion"
+  ],
+  "sentences": [
+   "Did you measure the garage before storing that tall cabinet?",
+   "Wear casual clothes if you want a relaxing massage after work.",
+   "Mom made a firm decision to limit our television time.",
+   "It's an unusual pleasure to spend our leisure time outdoors.",
+   "Finding that hidden treasure brought immense joy and pleasure.",
+   "His clear vision helped the team reach a sound conclusion."
+  ],
+  "twister": "Measure the treasure in your leisure with pleasure."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Several practice sentences contained only a single instance of the target sound /ʒ/, making them insufficiently rich for a pronunciation drill."
+   ]
+  }
+ ]
+}

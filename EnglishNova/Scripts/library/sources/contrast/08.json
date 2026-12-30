@@ -1,0 +1,113 @@
+{
+ "doc": {
+  "title": "Making Negatives with Don't and Doesn't",
+  "titleAr": "نفي الأفعال في المضارع البسيط باستخدام don't و doesn't",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، ننفي الفعل المضارع بوضع كلمة نفي قبله مباشرة (مثل 'لا') ويبقى الفعل بصيغته المعتادة حسب الفاعل، فنقول مثلاً: 'أحمد لا يحب الشاي' أو 'نحن لا نلعب اليوم'.",
+  "englishWay": "في اللغة الإنجليزية، لا يكفي وضع أداة نفي أمام الفعل. نحتاج إلى فعل مساعد؛ فنضع don't قبل الفعل مع الضمائر (I, you, we, they)، ونضع doesn't مع (he, she, it). والأهم أن الفعل الأصلي يعود دائماً إلى صيغته الأساسية المجردة دون أي زيادة، حتى مع المفرد الغائب.",
+  "mistakes": [
+   {
+    "wrong": "He doesn't likes fish.",
+    "right": "He doesn't like fish.",
+    "whyAr": "عند استخدام doesn't، نحذف حرف s من نهاية الفعل لأن doesn't تكفي للدلالة على المفرد الغائب."
+   },
+   {
+    "wrong": "My brother don't wake up early.",
+    "right": "My brother doesn't wake up early.",
+    "whyAr": "الفاعل هنا اسم مفرد غائب، لذلك نستخدم doesn't بدلاً من don't."
+   },
+   {
+    "wrong": "I no understand this word.",
+    "right": "I don't understand this word.",
+    "whyAr": "لا يجوز نفي الفعل في الإنجليزية بكلمة no؛ بل يجب استخدام الفعل المساعد don't."
+   },
+   {
+    "wrong": "They not work on Fridays.",
+    "right": "They don't work on Fridays.",
+    "whyAr": "كلمة not لا تأتي وحدها لنفي المضارع البسيط، بل يجب أن تتصل بالفعل المساعد do فتصبح don't."
+   }
+  ],
+  "examples": [
+   {
+    "en": "We don't need a ride; we can walk.",
+    "ar": "لسنا بحاجة إلى توصيلة، يمكننا المشي."
+   },
+   {
+    "en": "Tariq doesn't drink coffee after dinner.",
+    "ar": "طارق لا يشرب القهوة بعد العشاء."
+   },
+   {
+    "en": "I don't remember where I left my keys.",
+    "ar": "لا أتذكر أين تركت مفاتيحي."
+   },
+   {
+    "en": "This bus doesn't stop at the central market.",
+    "ar": "هذه الحافلة لا تقف عند السوق المركزي."
+   },
+   {
+    "en": "My cousins don't live in the same neighborhood.",
+    "ar": "أبناء عمي لا يسكنون في نفس الحي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Sami ____ eat breakfast before seven in the morning.",
+    "choices": [
+     "don't",
+     "doesn't",
+     "not"
+    ],
+    "answer": "doesn't",
+    "why": "الفاعل هنا مفرد غائب (Sami)، لذلك نستخدم doesn't لنفي الفعل في المضارع البسيط."
+   },
+   {
+    "q": "My parents ____ drive at night because of poor lighting.",
+    "choices": [
+     "doesn't",
+     "aren't",
+     "don't"
+    ],
+    "answer": "don't",
+    "why": "الفاعل جمع (My parents)، لذلك نستخدم الفعل المساعد المنفي don't قبل الفعل الأصلي drive."
+   },
+   {
+    "q": "She doesn't ____ English, but she understands Arabic very well.",
+    "choices": [
+     "speaks",
+     "speaking",
+     "speak"
+    ],
+    "answer": "speak",
+    "why": "الفعل بعد doesn't يجب أن يكون في صيغته الأساسية المجردة دون s أو ing."
+   },
+   {
+    "q": "I'm sorry, but I ____ have change for twenty dollars.",
+    "choices": [
+     "don't",
+     "doesn't",
+     "am not"
+    ],
+    "answer": "don't",
+    "why": "ضمير المتكلم I يأخذ don't في نفي المضارع البسيط."
+   },
+   {
+    "q": "The supermarket ____ sell fresh fish on Mondays.",
+    "choices": [
+     "isn't",
+     "doesn't",
+     "don't"
+    ],
+    "answer": "doesn't",
+    "why": "الفاعل مفرد غير عاقل (The supermarket)، لذلك ننفي الفعل sell باستخدام doesn't."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz 5 had two correct answers: 'isn't' is perfectly correct if 'open' is read as an adjective ('The library isn't open'). Changed the verb to avoid ambiguity."
+   ]
+  }
+ ]
+}

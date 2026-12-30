@@ -1,0 +1,171 @@
+economy|chunk=help the economy|chunkAr=يدعم الاقتصاد|ex=Building new factories will create jobs and help the economy.|exAr=سيؤدي بناء مصانع جديدة إلى توفير فرص عمل ودعم الاقتصاد.
+environment|ar=بيئة|chunk=a clean environment|chunkAr=بيئة نظيفة
+located|ar=واقع، موجود
+politics|ar=سياسة
+attempt|chunkAr=يقوم بمحاولة
+powerful|ar=قوي، ذو نفوذ
+brand|ar=علامة تجارية
+realize|ar=يدرك
+remain|ar=يبقى، يظل
+separate|ar=منفصل
+structure|ar=هيكل، بنية
+surface|ar=سطح (الشيء)
+totally|ar=تمامًا|chunkAr=يتفق تمامًا
+traditional|ar=تقليدي
+faith|chunk=lose faith in|chunkAr=يفقد ثقته في|ar=إيمان، ثقة|exAr=ما زلت أثق بقدرتك على النجاح.
+feature|ar=ميزة، خاصية
+profile|chunkAr=يحدّث ملفه التعريفي|chunk=update his profile
+weird|ar=غريب (غير رسمية)
+apart|ar=متباعدًا|chunkAr=يعيشان متباعدَين|exAr=أنا وأختي نسكن على بُعد ثلاث ساعات من بعضنا.
+bet|ar=أراهن أن، متأكد أن (في I bet)|chunkAr=أراهن أنك متعب|exAr=أراهن أنه نسي مفاتيحه مجددًا.
+extremely|ar=للغاية|chunkAr=طقس شديد البرودة|exAr=أُلغيت الرحلات الجوية الشتوية بسبب الطقس الشديد البرودة.
+firm|ar=شركة (مهنية كالمحاماة)|ex=After graduation, she joined a law firm downtown.|exAr=بعد التخرج، انضمت إلى شركة محاماة في وسط المدينة.
+function|ar=وظيفة (دور الشيء)
+obviously|exAr=من الواضح أنك متعب، فاذهب ونم قليلًا.
+prevent|ar=يمنع
+trouble|ar=صعوبة، مشكلة
+influence|ar=تأثير، نفوذ
+nor|ar=ولا (مع neither)
+progress|ar=تقدم|chunkAr=يحرز تقدمًا
+length|ar=طول
+neither|ar=ولا واحد من الاثنين|exAr=لا يناسب أيٌّ من الخيارين جدولنا المزدحم.
+possibly|ar=ربما، من المحتمل|chunk=could possibly arrive|chunkAr=من المحتمل أن يصل
+prove|ar=يثبت|chunkAr=يثبت هويتك
+setting|ar=بيئة، مكان محيط
+tough|ar=صعب، قاسٍ
+net|ar=شبكة (صيد أو مرمى)
+stick|ar=يلصق|chunkAr=يلصق ملاحظة
+raise|chunkAr=يرفع يده|chunk=raise his hand
+roll|chunkAr=يتدحرج إلى أسفل التل|exAr=تدحرجت الكرة ببطء إلى أسفل التل.
+appreciate|ar=يقدّر، يمتنّ لـ
+edge|ar=حافة
+variety|ar=تشكيلة، تنوّع
+mad|ar=غاضب (غير رسمية)
+exist|chunk=exist on other planets|chunkAr=يوجد على كواكب أخرى
+mention|ar=يذكر
+port|ar=ميناء
+solid|ar=صلب، خالص
+stress|chunkAr=تحت ضغط نفسي|ar=توتر، ضغط نفسي
+proper|ar=مناسب، صحيح
+environmental|ar=بيئي
+honestly|ar=بصراحة، بصدق
+limit|ar=حد أقصى
+profit|chunkAr=يحقق ربحًا|exAr=حقق مخبزنا الصغير ربحًا متواضعًا هذا الربع من السنة.
+proof|exAr=يجب أن تقدم فاتورة خدمات إثباتًا للسكن.
+express|ar=يعبّر عن|chunkAr=يعبّر عن مشاعره|chunk=express his feelings
+honor|ar=شرف
+minimum|exAr=تحتاج إلى ثلاثة لاعبين على الأقل في لعبة الطاولة هذه.
+native|ar=أصلي، ناطق باللغة الأم|chunkAr=متحدث باللغة الأم|exAr=من المفيد أن تتدرب مع متحدث باللغة الأم عند تعلم لغة.
+originally|exAr=أصل جدي وجدتي من قرية صيد صغيرة.
+survey|ar=استطلاع، مسح
+drama|ar=مسلسل درامي، دراما
+factor|ar=عامل، سبب مؤثر
+candidate|ar=مرشح
+emotional|ar=مؤثر، عاطفي
+chain|ar=سلسلة
+measure|exAr=قاس الخياط ذراعيّ قبل أن يصنع البدلة.
+specifically|ar=تحديدًا، خصيصًا
+approximately|ar=تقريبًا (رسمية)
+fault|ar=خطأ، ذنب
+mixed|ar=متباين، مختلط
+determine|ar=يحدد، يكتشف
+display|ar=يعرض
+incredible|ar=مذهل، لا يُصدَّق
+obvious|ar=واضح
+stadium|ar=ملعب كبير، إستاد
+champion|ar=بطل (رياضي)|ex=Our school had a national chess champion last year.|exAr=كان في مدرستنا بطل وطني في الشطرنج العام الماضي.
+editor|ex=The newspaper editor removed the last paragraph of my article.|exAr=حذف محرر الصحيفة الفقرة الأخيرة من مقالي.
+jail|ar=سجن (قصير المدة)|chunk=go to jail|chunkAr=يدخل السجن
+theme|ar=موضوع رئيسي، فكرة
+typically|ar=عادةً
+cycle|ar=دورة (متكررة)
+essential|ar=ضروري، أساسي
+goods|ar=بضائع، سلع
+mainly|ar=أساسًا، غالبًا
+medium|ar=متوسط
+unable|exAr=لم يتمكن من حضور الاجتماع بسبب المرض.
+upset|ar=منزعج، مستاء
+affect|ar=يؤثر في|chunkAr=يؤثر في صحتك|exAr=يمكن أن تؤثر قلة النوم سلبًا في ذاكرتك.
+deserve|ar=يستحق
+typical|chunkAr=يوم معتاد|exAr=كان مجرد صباح إثنين معتاد في المكتب.
+attitude|ar=موقف، أسلوب تفكير|chunkAr=موقف إيجابي|exAr=تحتاج إلى موقف إيجابي لتنجح في المبيعات.
+load|exAr=وجد صعوبة في حمل حزمة الحطب الثقيلة إلى أعلى التل.
+bunch|ar=باقة، مجموعة
+lane|ar=مسار، حارة (في الطريق)
+mess|ar=فوضى
+tight|ar=ضيق، مشدود|chunk=tight jeans|chunkAr=بنطال جينز ضيق|ex=This jacket is too tight around my shoulders.|exAr=هذه السترة ضيقة جدًا عند كتفيّ.
+employment|ar=عمل، توظيف
+importance|ar=أهمية
+tournament|ar=بطولة، دورة رياضية
+personality|exAr=شخصيتها الودودة تُشعر الجميع بالترحيب فورًا.
+shame|ar=أمر مؤسف، عار|exAr=من المؤسف حقًا أنك لا تستطيع الانضمام إلينا الليلة.
+surely|ar=لا بد أن، بالتأكيد
+advertising|ar=إعلان، دعاية (كمجال)
+championship|ar=بطولة
+quit|ar=يترك (عملًا أو عادة)
+sight|ar=منظر، بصر|chunkAr=منظر يسرّ العين|exAr=كانت أضواء القرية منظرًا يسرّ العين بعد حلول الظلام.
+worldwide|chunk=known worldwide|chunkAr=معروف حول العالم
+attractive|ar=جذاب
+contest|ar=مسابقة
+hardly|ar=بالكاد
+height|ar=طول، ارتفاع
+motor|ar=محرك (كهربائي غالبًا)
+sample|ar=عينة
+secondary|ex=My daughter will start secondary school next September.
+decade|ar=عقد (عشر سنوات)
+grab|ar=يأخذ بسرعة، يمسك|chunk=grab a coat|chunkAr=يأخذ معطفًا بسرعة
+introduction|ar=مقدمة
+recognize|ar=يتعرّف على|chunkAr=يتعرّف على صوت شخص
+steam|ar=بخار
+quote|exAr=قررت الصحفية أن تقتبس كلام رئيس البلدية في مقالها.
+trend|ar=توجه سائد، صيحة
+suspect|chunk=suspect a man of theft|chunkAr=يشتبه في رجل بالسرقة|ex=Police suspect that the thief entered through the back window.
+wise|ar=حكيم
+graduate|chunkAr=يتخرج من الجامعة|exAr=سيتخرج أخي من الجامعة الصيف القادم.
+operate|exAr=لا يُسمح بتشغيل الآلات الثقيلة في الموقع إلا للعمال المدربين.
+rid|ar=يخلّص من (get rid of = يتخلص من)|chunk=get rid of|chunkAr=يتخلص من|ex=We need to get rid of these old boxes.|exAr=علينا أن نتخلص من هذه الصناديق القديمة.
+barely|ar=بالكاد، بصعوبة|chunk=barely awake|chunkAr=مستيقظ بالكاد|ex=He was barely awake when the phone rang.|exAr=كان بالكاد مستيقظًا عندما رن الهاتف.
+highway|ar=طريق سريع
+heading|ar=عنوان (قسم في نص)|exAr=اذكر وظائفك السابقة تحت عنوان «الخبرة».
+ignore|ar=يتجاهل
+practical|ar=عملي
+relative|chunkAr=قريب من الدرجة الأولى|exAr=أقمنا عند أحد أقاربنا المقربين أثناء رحلتنا.
+rush|ar=يسرع، يهرع
+temporary|ar=مؤقت
+audio|ar=صوت (مسجّل)|chunk=audio file|chunkAr=ملف صوتي|ex=The video is fine, but the audio is not clear.|exAr=الفيديو جيد، لكن الصوت غير واضح.
+complicated|ar=معقد|chunk=too complicated|chunkAr=معقد أكثر من اللازم|exAr=قواعد هذه اللعبة معقدة جدًا على الأطفال الصغار.|ex=The rules of this game are too complicated for young children.
+format|ar=صيغة، تنسيق|chunkAr=بصيغة PDF|exAr=يرجى تقديم تقريرك بصيغة PDF بحلول الظهر.
+immigration|ar=هجرة (إلى بلد)|chunk=immigration office|chunkAr=مكتب الهجرة|ex=He went to the immigration office to renew his visa.|exAr=ذهب إلى مكتب الهجرة ليجدد تأشيرته.
+impressive|chunkAr=مبهر حقًا|exAr=مهاراتها اللغوية مبهرة حقًا لشخص في سنها.
+occur|ar=يحدث، يقع (رسمية)|chunk=occur at night|chunkAr=يحدث ليلًا|ex=Most of these accidents occur at night.|exAr=تقع معظم هذه الحوادث ليلًا.
+gear|ar=معدات، عتاد
+discovery|exAr=حققت العالمة اكتشافًا مهمًا في مختبرها.
+shock|ar=صدمة|exAr=شكّل خبر استقالته المفاجئة صدمة.
+mystery|ar=لغز، غموض|chunk=remain a mystery|chunkAr=يبقى لغزًا
+rating|ar=تقييم|chunk=a high rating|chunkAr=تقييم عالٍ|ex=This restaurant has a very high rating online.|exAr=لهذا المطعم تقييم عالٍ جدًا على الإنترنت.
+select|ar=يختار، ينتقي
+trail|ar=مسار (في الطبيعة)
+fiction|ar=أدب قصصي، خيال|chunk=a work of fiction|chunkAr=عمل أدبي خيالي
+horrible|ar=فظيع، كريه
+ideal|ar=مثالي، الأنسب
+mood|ar=مزاج
+muscle|exAr=يذهب إلى النادي الرياضي ثلاث مرات في الأسبوع لبناء العضلات.
+pleased|ar=مسرور، راضٍ
+retired|exAr=يقضي عمي المتقاعد معظم صباحاته في العناية بالحديقة.
+shadow|ar=ظل (خيال الشيء)
+anger|chunkAr=يتحكم في غضبه|chunk=control his anger
+label|ar=ملصق (معلومات المنتج)
+plain|ar=بسيط، سادة|chunk=a plain white shirt|chunkAr=قميص أبيض سادة|exAr=تشترط مدرستنا على الطلاب ارتداء قمصان بيضاء سادة.
+efficient|ar=كفء، موفّر
+electrical|ar=كهربائي (للأجهزة والأنظمة)
+kit|ar=طقم أدوات، حقيبة
+odd|ar=غريب
+ordinary|ar=عادي
+participate|ar=يشارك
+trash|ar=قمامة (أمريكية)
+virus|exAr=أبقى فيروس مزعج نصف الموظفين في منازلهم.
+ceremony|ar=حفل، مراسم
+cell|chunk=a blood cell
+stadium|chunkAr=ملعب رياضي كبير|exAr=تخطط المدينة لبناء ملعب رياضي كبير بالقرب من النهر.
+architecture|ar=هندسة معمارية، عمارة
+criminal|exAr=ألقت الشرطة القبض على المجرم قبل أن يهرب.

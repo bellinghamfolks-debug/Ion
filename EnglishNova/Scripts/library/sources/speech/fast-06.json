@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "title": "Weak Words in Fast Speech",
+  "titleAr": "الكلمات المخففة في الكلام السريع",
+  "introAr": "في المحادثة اليومية السريعة، لا ينطق المتحدثون بالإنجليزية كل الكلمات بالقوة نفسها. الكلمات الوظيفية الصغيرة مثل of وand وto وfor تفقد وضوحها وتتحول إلى أصوات خفيفة وقصيرة تسمى الصيغ الضعيفة. فهم هذه التغيرات يساعدك على تمييز الكلام السريع ونطق الجمل بطلاقة ومرونة طبيعية.",
+  "items": [
+   {
+    "full": "Could you pass me a piece of paper?",
+    "fast": "Could you pass me a piece uh paper?",
+    "ar": "هل يمكنك أن تناولني ورقة؟",
+    "tipAr": "تخف of في العبارات الشائعة السريعة لتصبح صوتاً خفيفاً (uh) مع إسقاط صوت /v/ تماماً قبل الأصوات الساكنة."
+   },
+   {
+    "full": "Most of the shops close at ten.",
+    "fast": "Most uv the shops close at ten.",
+    "ar": "معظم المحلات تغلق عند العاشرة.",
+    "tipAr": "الصيغة الضعيفة القياسية لكلمة of تُنطق (uv) بحركة قصيرة وصوت /v/ خفيف بدلاً من تفخيمها أو مدها."
+   },
+   {
+    "full": "The vending machine is out of order.",
+    "fast": "The vending machine is outta order.",
+    "ar": "آلة البيع الذاتي معطلة.",
+    "tipAr": "تندمج out مع of في الكلام السريع لتصبحا كلمة واحدة شائعة هي outta بنطق (آوتا)."
+   },
+   {
+    "full": "Mix the flour and water together.",
+    "fast": "Mix the flour 'n' water together.",
+    "ar": "اخلط الدقيق والماء معاً.",
+    "tipAr": "يسقط حرف d من كلمة and ويتبقى صوت نون خفيف ومختصر ('n') يصل بين الكلمتين."
+   },
+   {
+    "full": "Come and see this old clock.",
+    "fast": "Come 'n' see this old clock.",
+    "ar": "تعال وانظر إلى هذه الساعة القديمة.",
+    "tipAr": "تتحول and بين فعلين متتابعين إلى صوت نون سريع يتصل مباشرة بما قبله وما بعده."
+   },
+   {
+    "full": "We bought apples, oranges, and bananas.",
+    "fast": "We bought apples, oranges, 'n' bananas.",
+    "ar": "اشترينا تفاحاً وبرتقالاً وموزاً.",
+    "tipAr": "في القوائم والتعداد، تُختصر and إلى مجرد نون خاطفة ('n') دون لفظ الهمزة أو الدال."
+   },
+   {
+    "full": "I tried to call your office twice.",
+    "fast": "I tried tuh call your office twice.",
+    "ar": "حاولت الاتصال بمكتبك مرتين.",
+    "tipAr": "تتحول to من صوت المد الطويل إلى صوت قصير خفيف جداً (tuh / تَـ) لتسريع الانتقال للفعل."
+   },
+   {
+    "full": "Send the receipt to my email.",
+    "fast": "Send the receipt tuh my email.",
+    "ar": "أرسل الإيصال إلى بريدي الإلكتروني.",
+    "tipAr": "يخف نطق to ليصبح (tuh) بحيث تلتصق بالكلمة التالية دون وقفة صوتية."
+   },
+   {
+    "full": "You need to rest after that long drive.",
+    "fast": "You need tuh rest after that long drive.",
+    "ar": "تحتاج إلى أن ترتاح بعد تلك الرحلة الطويلة بالسيارة.",
+    "tipAr": "يتحول حرف العلة في to بعد الأفعال الشائعة إلى حركة شوا قصيرة (tuh)."
+   },
+   {
+    "full": "Wait for me outside the library.",
+    "fast": "Wait fer me outside the library.",
+    "ar": "انتظرني خارج المكتبة.",
+    "tipAr": "تتحول for من النطق الكامل المشبع إلى صوت خفيف وسريع يُشبه (fer / فِر)."
+   },
+   {
+    "full": "This warm coat is perfect for winter.",
+    "fast": "This warm coat is perfect fer winter.",
+    "ar": "هذا المعطف الدافئ مثالي لفصل الشتاء.",
+    "tipAr": "تُنطق for بصوت علة ضعيف ومختصر (fer) لتنساب الجملة دون ثقل في الإيقاع."
+   },
+   {
+    "full": "Who cooked all this food for dinner?",
+    "fast": "Who cooked all this food fer dinner?",
+    "ar": "من طبخ كل هذا الطعام للعشاء؟",
+    "tipAr": "يقل زمن نطق for فتُسمع (fer) ملتصقة بالاسم الذي بعدها مباشرة."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Phonetic note in item 1 referred to the consonant sound of 'of' as 'فاء' (/f/) rather than /v/, which reinforces a common Arabic pronunciation error.",
+    "Items 1 and 2 gave conflicting explanations for consonant contexts without distinguishing standard reduction (/əv/) from casual elision (/ə/)."
+   ]
+  }
+ ]
+}

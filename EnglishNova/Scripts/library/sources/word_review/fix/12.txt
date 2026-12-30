@@ -1,0 +1,134 @@
+comfortable|ar=مريح
+cute|ar=لطيف، ظريف
+journey|ar=رحلة طويلة
+strange|ar=غريب
+bowl|ar=وعاء (للطعام)|exAr=عادة ما أتناول وعاءً من الحبوب على الإفطار.
+argument|exAr=دخلوا في جدال صاخب حول المال الليلة الماضية.
+false|ar=خاطئ، غير صحيح
+worried|ar=قلق
+bright|ar=ساطع، مشرق
+usual|ar=معتاد
+unfortunately|exAr=للأسف، لا يمكننا أن نعرض عليك وظيفة المهندس في الوقت الحالي.
+creative|chunkAr=طرق مبدعة
+scared|ar=خائف
+careful|ar=حذر|chunk=be careful|chunkAr=كن حذرًا|exAr=احذر من ذلك الحساء الساخن كي لا تحرق نفسك.
+danger|chunk=a danger to walkers|chunkAr=خطر على المشاة
+empty|ar=فارغ
+mile|ar=ميل
+prize|ar=جائزة (في مسابقة)
+normally|ar=عادةً
+anybody|ar=أي أحد (في الحديث اليومي)
+attend|ar=يحضر (اجتماعًا أو درسًا)|chunkAr=يحضر اجتماعًا
+brilliant|ar=رائع، شديد الذكاء
+hopefully|ar=نأمل أن
+identify|ar=يحدد هوية، يتعرّف على
+object|ar=شيء، جسم
+error|ar=خطأ (تقني أو سهو)
+roof|ar=سطح المبنى
+tip|ar=نصيحة سريعة، بقشيش
+cap|exAr=ارتدى قبعة بيسبول سوداء لتحجب الشمس عنه.
+tie|ar=يربط|chunkAr=يربط حذاءه|chunk=tie his shoes
+employee|ar=موظف
+wheel|exAr=سقطت العجلة الأمامية للدراجة أثناء ركوبه لها.
+gallery|exAr=يبقى معرض الفنون المحلي مفتوحًا حتى وقت متأخر أيام الخميس.
+pants|ar=بنطال
+topic|ar=موضوع
+sharp|ar=حاد
+earn|exAr=تعمل في عطلات نهاية الأسبوع لتكسب مالًا إضافيًا.
+chart|chunk=a sales chart|chunkAr=مخطط بياني للمبيعات|ex=This sales chart shows our growth over the past year.|exAr=يوضح مخطط المبيعات هذا نمونا خلال العام الماضي.
+awful|ar=سيئ جدًا، فظيع
+carefully|ar=بحذر، بعناية
+railway|ar=سكة حديد
+badly|ar=بشدة، بشكل سيئ
+unusual|ar=غير معتاد
+alright|ar=بخير، لا بأس
+electricity|ar=كهرباء|chunkAr=يوفر الكهرباء
+helpful|ar=مفيد، متعاون
+worker|ar=عامل
+lab|ar=مختبر
+silent|chunk=stay completely silent|chunkAr=يبقى صامتًا تمامًا
+skill|exAr=الطهي الجيد مهارة يستغرق تعلمها سنوات.
+solve|exAr=هل يمكنك مساعدتي في حل لغز الرياضيات هذا؟
+illness|ar=مرض
+nowhere|ar=ليس في أي مكان
+vacation|ar=إجازة، عطلة|chunkAr=في إجازة
+abroad|ar=خارج البلاد|chunkAr=يسافر إلى الخارج
+bench|ar=مقعد طويل
+narrow|ar=ضيق
+belong|chunk=belong to me|chunkAr=يخصّني
+passenger|ar=راكب، مسافر
+introduce|ar=يعرّف شخصًا بآخر، يقدم
+discount|ar=خصم، تخفيض
+exit|exAr=اسلك المخرج التالي من الطريق السريع لتصل إلى بيتي.
+reporter|exAr=أجرى مراسل تلفزيوني مقابلة مع رئيس البلدية خارج مبنى البلدية.
+theater|ar=مسرح|chunkAr=يذهب إلى المسرح
+brave|exAr=كان شجاعًا جدًا منه أن ينقذ القطة الصغيرة.
+column|ar=عمود (في صفحة أو جدول)
+phrase|ar=عبارة
+sauce|ar=صلصة
+mask|ar=كمامة، قناع
+furniture|chunkAr=يشتري أثاثًا جديدًا
+stranger|ar=شخص غريب
+autumn|ar=خريف (بريطانية)|exAr=يصبح الجو باردًا نوعًا ما هنا في الخريف.
+laptop|chunkAr=يطفئ الحاسوب المحمول
+outdoor|ar=خارجي، في الهواء الطلق
+delete|chunkAr=يحذف ملفًا
+dig|chunkAr=يحفر حفرة
+clever|ar=ذكي، بارع
+farming|ar=زراعة (كعمل)
+bug|ar=حشرة صغيرة، خلل برمجي
+cave|chunkAr=يدخل كهفًا مظلمًا
+communicate|chunkAr=يتواصل عبر البريد الإلكتروني
+depend|chunkAr=يعتمد على والديه
+eighth|ar=ثامن
+anytime|chunkAr=اتصل في أي وقت
+poster|ar=ملصق جداري|chunkAr=يعلق ملصقًا
+garbage|ar=قمامة|chunkAr=يُخرج القمامة
+cinema|chunkAr=يذهب إلى السينما
+shine|ar=يسطع، يلمع|chunkAr=يسطع بقوة|exAr=تسطع النجوم بقوة في سماء الصحراء.
+shade|ar=ظل
+mathematics|ar=رياضيات (الاسم الكامل)
+hurry|ar=يسرع، يستعجل|chunkAr=أسرِع
+closet|exAr=في غرفة النوم الرئيسية خزانة ملابس كبيرة يمكن الدخول إليها.
+athlete|ar=رياضي
+helicopter|ex=Rescue workers arrived by helicopter within thirty minutes.|exAr=وصل رجال الإنقاذ بالمروحية خلال ثلاثين دقيقة.
+mud|exAr=كان الحذاء مغطى بطين كثيف بعد المشي في الجبال.
+cycling|chunkAr=يستمتع بركوب الدراجات|exAr=يستمتع كثير من الطلاب بركوب الدراجات إلى المدرسة في الصباحات المشمسة.
+hunger|chunkAr=يُشبع جوعك
+pour|chunkAr=يصب بعض الماء البارد
+diary|chunkAr=يكتب يومياته
+disappear|chunkAr=يختفي تمامًا
+euro|chunkAr=يدفع باليورو
+cartoon|ar=رسوم متحركة|chunkAr=فيلم رسوم متحركة مضحك|exAr=ضحك الأطفال عاليًا وهم يشاهدون فيلم رسوم متحركة مضحكًا.
+fold|chunkAr=يطوي الملاءات النظيفة
+trainer|ar=مدرب لياقة
+shout|ar=يصرخ|chunkAr=يصرخ طلبًا للمساعدة|exAr=بدأ متنزه عالق على الجرف يصرخ طلبًا للمساعدة.
+smartphone|exAr=اشترى أبي هاتفًا ذكيًا جديدًا تدوم بطاريته طويلًا.
+unhappy|ar=غير راضٍ، حزين
+dot|ar=نقطة صغيرة
+graph|chunkAr=يرسم رسمًا بيانيًا|exAr=كان على كل طالب في الفصل أن يرسم رسمًا بيانيًا.
+subway|ar=مترو الأنفاق|chunkAr=يركب مترو الأنفاق
+tent|chunkAr=ينصب خيمة
+blonde|ar=أشقر، شقراء
+divorced|chunkAr=ينفصل بالطلاق
+sunset|chunkAr=يشاهد غروب الشمس
+ladder|ar=سُلَّم (متنقل)|chunkAr=يصعد سلمًا
+pill|chunkAr=يبتلع حبة دواء|ex=She swallowed the pill with a glass of water.|exAr=ابتلعت حبة الدواء مع كوب من الماء.
+fridge|ar=ثلاجة|chunkAr=يضع الحليب في الثلاجة
+helmet|chunkAr=يرتدي خوذة أمان
+lamb|ar=لحم ضأن، حَمَل
+musician|ar=موسيقي، عازف
+sail|chunkAr=يبحر عبر البحر
+wipe|ar=يمسح (سطحًا)|chunkAr=يمسح الطاولة
+camping|chunkAr=يذهب للتخييم
+chin|chunkAr=يرفع ذقنه|chunk=lift his chin
+clerk|ar=موظف مكتب أو استقبال
+slice|ar=شريحة
+weigh|chunkAr=يزن الأمتعة|exAr=يزن موظفو شركة الطيران الأمتعة قبل صعود الركاب.
+organize|chunkAr=ينظم اجتماعًا
+fortunately|ar=لحسن الحظ
+melt|chunkAr=يذوب في الشمس
+pillow|ar=وسادة
+cab|ar=سيارة أجرة (أمريكية)
+minus|ar=ناقص، تحت الصفر
+bean|exAr=اطبخ الفاصولياء الخضراء على البخار لخمس دقائق حتى تلين.

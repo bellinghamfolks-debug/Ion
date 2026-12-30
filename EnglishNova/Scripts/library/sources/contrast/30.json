@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "Capital Letters and Punctuation",
+  "titleAr": "الحروف الكبيرة وعلامات الترقيم",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، شكل الحرف لا يتغير سواء كان في بداية الجملة أو في وسطها، ولا توجد حروف كبيرة وصغيرة. كما تتصل الجمل غالبًا بحروف العطف مثل الواو بدلاً من الوقوف المتكرر، مثل: استيقظ طارق مبكرًا وتناول فطوره ثم ركب الحافلة إلى عمله.",
+  "englishWay": "في اللغة الإنجليزية، تنقسم الحروف إلى شكلين: كبير وصغير. يبدأ الحرف الأول من كل جملة بحرف كبير دائمًا. وتُكتب أسماء الأشخاص، والمدن، والبلدان، وأيام الأسبوع، والشهور، واللغات بحرف كبير أينما وردت. كما يُكتب ضمير المتكلم (I) دائمًا بحرف كبير. وتنتهي الجملة بنقطة واضحة تفصلها تمامًا عما بعدها.",
+  "mistakes": [
+   {
+    "wrong": "Yesterday, i visited my grandmother.",
+    "right": "Yesterday, I visited my grandmother.",
+    "whyAr": "ضمير المتكلم (I) يُكتب دائمًا بحرف كبير في الإنجليزية أينما ورد في الجملة."
+   },
+   {
+    "wrong": "We have an english test on monday.",
+    "right": "We have an English test on Monday.",
+    "whyAr": "أسماء اللغات وأيام الأسبوع هي أسماء علم، لذلك يجب أن تبدأ بحرف كبير."
+   },
+   {
+    "wrong": "My uncle lives in Amman he works at a bank.",
+    "right": "My uncle lives in Amman. He works at a bank.",
+    "whyAr": "لا يجوز دمج جملتين مستقلتين دون فاصل؛ يجب وضع نقطة لإنهاء الجملة الأولى، وبدء الجملة التالية بحرف كبير."
+   },
+   {
+    "wrong": "Our flight to cairo leaves early tomorrow.",
+    "right": "Our flight to Cairo leaves early tomorrow.",
+    "whyAr": "أسماء المدن والبلدان تبدأ دائمًا بحرف كبير."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Faisal and I play tennis every Saturday.",
+    "ar": "فيصل وأنا نلعب التنس كل يوم سبت."
+   },
+   {
+    "en": "Does your sister speak French?",
+    "ar": "هل تتحدث أختك الفرنسية؟"
+   },
+   {
+    "en": "We moved to Riyadh last November.",
+    "ar": "انتقلنا إلى الرياض في شهر نوفمبر الماضي."
+   },
+   {
+    "en": "My friend Ali lives in London.",
+    "ar": "يعيش صديقي علي في لندن."
+   },
+   {
+    "en": "I bought some fresh milk, but Omar forgot the bread.",
+    "ar": "اشتريت بعض الحليب الطازج، لكن عمر نسي الخبز."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which pronoun is always written with a capital letter?",
+    "choices": [
+     "I",
+     "he",
+     "we"
+    ],
+    "answer": "I",
+    "why": "ضمير المتكلم I يُكتب بحرف كبير أينما ورد، أما بقية الضمائر فتكبر في أول الجملة فقط."
+   },
+   {
+    "q": "In the sentence “My brother starts work on Tuesday in Jordan”, how many words begin with a capital letter?",
+    "choices": [
+     "Three",
+     "One",
+     "Five"
+    ],
+    "answer": "Three",
+    "why": "الكلمات هي My لأنها أول الجملة، وTuesday لأنها يوم، وJordan لأنها بلد."
+   },
+   {
+    "q": "Which of these words needs a capital letter even in the middle of a sentence?",
+    "choices": [
+     "Spanish",
+     "science",
+     "winter"
+    ],
+    "answer": "Spanish",
+    "why": "أسماء اللغات تبدأ بحرف كبير دائمًا، أما المواد الدراسية العامة والفصول فلا."
+   },
+   {
+    "q": "“I waited for an hour the bus was very late.” What is missing after the word hour?",
+    "choices": [
+     "A full stop",
+     "A question mark",
+     "The word and twice"
+    ],
+    "answer": "A full stop",
+    "why": "هنا جملتان مستقلتان، فتُغلق الأولى بنقطة وتبدأ الثانية بحرف كبير."
+   },
+   {
+    "q": "Which of these does NOT need a capital letter?",
+    "choices": [
+     "the name of a season",
+     "the name of a month",
+     "the name of a city"
+    ],
+    "answer": "the name of a season",
+    "why": "أسماء الفصول مثل summer تُكتب بحرف صغير، بخلاف الشهور والمدن."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Example 4 did not clearly demonstrate the specific capitalization or punctuation rules taught in the lesson.",
+    "Minor formatting and phrasing improvements needed in the Arabic explanations to ensure screen readers handle them perfectly (e.g., adding spaces and parentheses around English letters)."
+   ]
+  }
+ ]
+}

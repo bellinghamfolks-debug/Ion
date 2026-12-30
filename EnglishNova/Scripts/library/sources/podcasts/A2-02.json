@@ -1,0 +1,203 @@
+{
+ "doc": {
+  "title": "A Midnight Step",
+  "titleAr": "خطوة في منتصف الليل",
+  "lines": [
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "I still can't put my right foot down properly today.",
+    "ar": "ما زلتُ عاجزة اليوم عن الضغط بقدمي اليمنى على الأرض."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "Did you drop a heavy cooking pot again?",
+    "ar": "هل أسقطتِ قدر طهي ثقيلاً مجدداً؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Worse. At two in the morning, I walked to the kitchen for water.",
+    "ar": "أسوأ من ذلك. في الثانية فجراً، ذهبتُ إلى المطبخ لأشرب ماءً."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "Barefoot? In the dark hallway?",
+    "ar": "حافية القدمين؟ في الممر المظلم؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Completely dark. Then I felt sudden, terrible pain under my heel.",
+    "ar": "كان مظلماً تماماً، وفجأة شعرتُ بألم فظيع في كعبي."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "Oh no! A piece of broken glass?",
+    "ar": "يا للأسف! قطعة زجاج مكسور؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Just a tiny blue plastic building brick from Leo's box.",
+    "ar": "مجرد قطعة تركيب بلاستيكية زرقاء صغيرة من صندوق ليو."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "Wait, that little toy made you shout like that?",
+    "ar": "مهلاً، هل تلك اللعبة الصغيرة جعلتكِ تصرخين هكذا؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "I didn't shout, Toby! Well, maybe a little sound.",
+    "ar": "لم أصرخ يا توبي! حسناً، ربما أصدرتُ صوتاً خفيفاً."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "But it weighs almost nothing. How can it hurt that much?",
+    "ar": "لكنها خفيفة جداً ولا تكاد تزن شيئاً. كيف تؤلم إلى هذه الدرجة؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "I actually looked it up while sitting on the floor.",
+    "ar": "في الواقع بحثتُ عن السبب وأنا جالسة على الأرض."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "You read science articles at two in the morning?",
+    "ar": "تقرئين مقالات علمية في الثانية فجراً؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Our soles have thousands of sensitive nerve endings.",
+    "ar": "باطن أقدامنا يحتوي على آلاف النهايات العصبية الحساسة."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "To help us keep our balance while walking, right?",
+    "ar": "لتساعدنا على حفظ التوازن أثناء المشي، صحيح؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Yes, and all my body weight pressed down onto one sharp plastic corner.",
+    "ar": "نعم، وضغط وزن جسمي بالكامل على زاوية بلاستيكية حادة واحدة."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "So all that weight squeezed onto a tiny point!",
+    "ar": "إذن انحصر كل ذلك الوزن في نقطة صغيرة جداً!"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Exactly. The plastic doesn't bend, so the skin takes all the force.",
+    "ar": "بالضبط. البلاستيك لا ينثني، لذلك يتلقى الجلد القوة كلها."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "No wonder you hurt so much. Is your foot okay now?",
+    "ar": "لا عجب أنكِ تألمتِ كثيراً. هل قدمكِ بخير الآن؟"
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "It's bruised, but fine.",
+    "ar": "فيها كدمة، لكنها بخير."
+   },
+   {
+    "speaker": "Toby",
+    "voice": "young-male",
+    "text": "From now on, let's keep the nightlight on in the hall.",
+    "ar": "من الآن فصاعداً، فلنترك مصباح الممر الصغير مضاءً في الليل."
+   },
+   {
+    "speaker": "Denise",
+    "voice": "us-female",
+    "text": "Or better yet, Leo must put every single brick away before bedtime.",
+    "ar": "أو الأفضل من ذلك، يجب على ليو أن يجمع كل قطعة تركيب قبل وقت النوم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Denise leave her bed in the middle of the night?",
+    "choices": [
+     "To get a glass of water",
+     "To turn off the hallway light",
+     "To tidy up Leo's building blocks"
+    ],
+    "answer": "To get a glass of water",
+    "why": "ذكرت دينيس في بداية الحوار أنها توجهت إلى المطبخ في الثانية فجراً لتشرب ماءً."
+   },
+   {
+    "q": "According to Denise, why does stepping on a tiny plastic block hurt so much?",
+    "choices": [
+     "The toy has sharp metal edges that cut the skin",
+     "The body's full weight presses onto one tiny hard point",
+     "The building blocks break into dangerous small pieces"
+    ],
+    "answer": "The body's full weight presses onto one tiny hard point",
+    "why": "أوضحت دينيس أن باطن القدم مليء بالأعصاب الحساسة، وأن وزن الجسم بالكامل تمركز على زاوية حادة وصغيرة من البلاستيك."
+   },
+   {
+    "q": "What did Denise decide to do about the toys at the end?",
+    "choices": [
+     "Throw away all the building bricks",
+     "Buy Leo softer plastic blocks to play with",
+     "Make sure Leo clears away all the blocks before sleep"
+    ],
+    "answer": "Make sure Leo clears away all the blocks before sleep",
+    "why": "قالت دينيس في السطر الأخير إن على ليو ترتيب وجمع كل قطع التركيب قبل وقت النوم."
+   }
+  ],
+  "words": [
+   {
+    "en": "put my right foot down",
+    "ar": "أضع قدمي اليمنى على الأرض"
+   },
+   {
+    "en": "terrible pain",
+    "ar": "ألم فظيع"
+   },
+   {
+    "en": "looked it up",
+    "ar": "بحثت عنه"
+   },
+   {
+    "en": "keep our balance",
+    "ar": "نحافظ على توازننا"
+   },
+   {
+    "en": "no wonder",
+    "ar": "لا عجب"
+   },
+   {
+    "en": "from now on",
+    "ar": "من الآن فصاعداً"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Line 1 Arabic translation was stilted ('أن أطأ بقدمي').",
+    "Line 5 Arabic had redundant phrasing ('وفجأة شعرتُ بألم... ومفاجئ').",
+    "Line 20 Arabic used masculine dual 'دعنا' when addressing a woman; changed to neutral 'فلنترك'."
+   ]
+  }
+ ]
+}

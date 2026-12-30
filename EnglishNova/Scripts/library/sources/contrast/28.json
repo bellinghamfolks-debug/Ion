@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Reported Speech",
+  "titleAr": "الكلام المنقول",
+  "level": "B1",
+  "arabicWay": "في اللغة العربية، عندما ننقل كلام شخص آخر بعد فعل ماضٍ، نحافظ غالباً على زمن الجملة كما نطق به صاحبه؛ فنقول مثلاً: «أخبرني طارق أنه متعبٌ اليوم» أو «قال إنه سيسافر غداً»، ويبقى المعنى واضحاً دون حاجة لتغيير زمن الفعل الأصلي إلى الماضي.",
+  "englishWay": "في اللغة الإنجليزية، عندما نستخدم فعل نقل في زمن الماضي مثل said أو told، فإننا نرجع زمن الجملة الأصلية خطوة إلى الوراء نحو الماضي. يتحول المضارع البسيط إلى ماضٍ بسيط، وتتحول will إلى would، وcan إلى could. وقد يبقى الزمن كما هو إذا كان الكلام ما زال صحيحًا الآن، لكن إرجاعه صحيح دائمًا وهو المطلوب في الاختبارات. كما يجب استخدام مفعول به بعد الفعل told مباشرة لتحديد من استمع للحديث، بينما يأتي الفعل said دون مفعول به مباشر.",
+  "mistakes": [
+   {
+    "wrong": "She said me that she was ready to leave.",
+    "right": "She told me that she was ready to leave.",
+    "whyAr": "الفعل say لا يتبعه مفعول به يدل على الشخص مباشرة، والصحيح استخدام told مع الضمير me، أو الاكتفاء بـ said that دون ذكر الضمير."
+   },
+   {
+    "wrong": "Tariq told us he will call after dinner, but he forgot.",
+    "right": "Tariq told us he would call after dinner, but he forgot.",
+    "whyAr": "عند النقل بعد فعل ماضٍ مثل told، يجب إرجاع أداة المستقبل will خطوة إلى الماضي فتصبح would."
+   },
+   {
+    "wrong": "My uncle asked where did I buy that rare book.",
+    "right": "My uncle asked where I had bought that rare book.",
+    "whyAr": "في السؤال المنقول، نلغي صيغة الاستفهام المعتمدة على الأفعال المساعدة مثل did، ونرتب الجملة كجملة خبرية تبدأ بالفاعل ثم الفعل في زمن أقدم."
+   },
+   {
+    "wrong": "Layla said that she is writing her final report.",
+    "right": "Layla said that she was writing her final report.",
+    "whyAr": "بما أن فعل النقل said في الماضي، يتحول زمن المضارع المستمر is writing إلى الماضي المستمر was writing."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Kareem mentioned that he lived near the train station.",
+    "ar": "ذكر كريم أنه يسكن قرب محطة القطار."
+   },
+   {
+    "en": "The mechanic told us that the repairs would take two days.",
+    "ar": "أخبرنا الميكانيكي أن الإصلاحات ستستغرق يومين."
+   },
+   {
+    "en": "At the meeting, Huda asked if I needed help with the presentation.",
+    "ar": "في الاجتماع، سألت هدى عما إذا كنت أحتاج إلى مساعدة في العرض التقديمي."
+   },
+   {
+    "en": "After searching for hours, Faisal admitted that he had lost the car keys.",
+    "ar": "بعد البحث لساعات، اعترف فيصل بأنه أضاع مفاتيح السيارة."
+   },
+   {
+    "en": "My neighbours promised that they could keep the noise down after ten.",
+    "ar": "وعد جيراني بأنهم يستطيعون خفض الضجيج بعد العاشرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I called Zaid last month, but he said that he ____ busy that day.",
+    "choices": [
+     "was",
+     "is",
+     "has been"
+    ],
+    "answer": "was",
+    "why": "فعل القول said ماضٍ، لذا يعود فعل الكينونة المضارع is خطوة إلى الوراء ليصبح was."
+   },
+   {
+    "q": "Nour ____ her parents that she wanted to study medicine.",
+    "choices": [
+     "told",
+     "said",
+     "spoke"
+    ],
+    "answer": "told",
+    "why": "يأتي بعد الفعل told مفعول به مباشر يحدد السامع (her parents)، في حين لا تأتي said أو spoke متبوعة بمفعول به دون حرف جر."
+   },
+   {
+    "q": "The manager promised that he ____ send the contract before noon, but he never did.",
+    "choices": [
+     "would",
+     "will",
+     "can"
+    ],
+    "answer": "would",
+    "why": "لأن فعل النقل promised في الماضي، تتحول صيغة المستقبل will إلى would لمطابقة السياق الزمني."
+   },
+   {
+    "q": "Bilal asked me where ____ my holiday.",
+    "choices": [
+     "I had spent",
+     "did I spend",
+     "had I spent"
+    ],
+    "answer": "I had spent",
+    "why": "يعود ترتيب السؤال المنقول إلى صيغة خبرية تبدأ بالفاعل I، ويتحول الماضي البسيط إلى ماضٍ تام had spent."
+   },
+   {
+    "q": "Mariam said that she ____ fix the computer alone, but in the end she needed help.",
+    "choices": [
+     "could",
+     "can",
+     "will"
+    ],
+    "answer": "could",
+    "why": "يتحول فعل الاستطاعة can إلى صيغة الماضي could لتوافق فعل النقل الماضي said."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Sentences were slightly generic and lacked context.",
+    "Some quiz distractors were near-synonyms ('can' and 'is able to').",
+    "Too many simple Subject-Verb sentence openings; needed more variety in structure."
+   ]
+  }
+ ]
+}

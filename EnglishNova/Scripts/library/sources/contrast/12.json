@@ -1,0 +1,116 @@
+{
+ "doc": {
+  "title": "Prepositions of Place and Time: In, On, At",
+  "titleAr": "حروف الجر للمكان والزمان: in و on و at",
+  "level": "A2",
+  "arabicWay": "تعتمد اللغة العربية غالباً على حرف الجر 'في' للدلالة على المكان والزمان بصفة عامة، كقولنا: 'وصلت في الساعة الرابعة، والتقيت بأخي في الشارع، ثم جلسنا في المطعم'.",
+  "englishWay": "تُفرّق اللغة الإنجليزية بدقة بين هذه الحالات؛ نستخدم in للمساحات المغلقة والمدن والشهور والسنوات. ونستخدم on للأسطح المستوية وأسماء الشوارع وأيام الأسبوع. بينما تُخصص at للنقاط المحددة كالعناوين الكاملة وساعات اليوم.",
+  "mistakes": [
+   {
+    "wrong": "I will see you in Friday.",
+    "right": "I will see you on Friday.",
+    "whyAr": "تأتي on مع أيام الأسبوع، بينما تُستخدم in مع الفترات الأطول كالشهور والسنوات."
+   },
+   {
+    "wrong": "Our flight leaves on 6:30 AM.",
+    "right": "Our flight leaves at 6:30 AM.",
+    "whyAr": "تُستخدم at دائماً مع الساعات المحددة من اليوم، ولا يجوز استخدام on مع أوقات الساعة."
+   },
+   {
+    "wrong": "My brother was born at August.",
+    "right": "My brother was born in August.",
+    "whyAr": "تأخذ الشهور حرف الجر in، ولا نستخدم at إلا مع نقطة زمنية دقيقة كالساعة."
+   },
+   {
+    "wrong": "Put your phone at the desk.",
+    "right": "Put your phone on the desk.",
+    "whyAr": "نستخدم on عندما يستقر الشيء فوق سطح مستوٍ كالمكتب أو الطاولة."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Sarah lives in a small apartment in Cairo.",
+    "ar": "تعيش سارة في شقة صغيرة في القاهرة."
+   },
+   {
+    "en": "Can you meet me at the library entrance?",
+    "ar": "هل يمكنك مقابلتي عند مدخل المكتبة؟"
+   },
+   {
+    "en": "I always visit my grandparents on Saturdays.",
+    "ar": "أزور جدي وجدتي دائماً أيام السبت."
+   },
+   {
+    "en": "Is your passport in your bag or in your coat?",
+    "ar": "هل جواز سفرك في حقيبتك أم في معطفك؟"
+   },
+   {
+    "en": "Classes start at two o'clock.",
+    "ar": "تبدأ الدروس في الساعة الثانية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hassan finishes work ____ noon tomorrow.",
+    "choices": [
+     "at",
+     "in",
+     "on"
+    ],
+    "answer": "at",
+    "why": "تأخذ كلمة noon (ظهراً) حرف الجر at لأنها تشير إلى نقطة زمنية محددة تماماً مثل ساعات اليوم."
+   },
+   {
+    "q": "Don't leave your keys ____ the kitchen table.",
+    "choices": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why": "طاولة المطبخ سطح مستوٍ توضع الأشياء فوقه، لذا يناسبها حرف الجر on."
+   },
+   {
+    "q": "Do you usually travel to the mountains ____ July?",
+    "choices": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "in",
+    "why": "تُستخدم in مع شهور السنة لأنها فترات زمنية ممتدة وليست أياماً أو ساعات محددة."
+   },
+   {
+    "q": "There is a great bakery ____ Oak Street.",
+    "choices": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": "on",
+    "why": "تستخدم الإنجليزية on مع أسماء الشوارع طالما لم يُذكر رقم المبنى بالتحديد."
+   },
+   {
+    "q": "Can we discuss the project ____ Monday morning?",
+    "choices": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why": "عندما يقترن جزء من اليوم باسم يوم محدد مثل Monday morning، فإن اليوم هو الذي يحدد حرف الجر on."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Overuse of 'My' and 'Our' as subjects.",
+    "Slightly literal Arabic in one example ('نحن نستريح' instead of just 'نستريح').",
+    "Too many sentences starting with 'The'.",
+    "The word 'counter' might be a bit difficult for A2; changed to 'table' to be safe."
+   ]
+  }
+ ]
+}

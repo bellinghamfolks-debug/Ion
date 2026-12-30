@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "There is and There are",
+  "titleAr": "استخدام There is و There are",
+  "level": "A1",
+  "arabicWay": "نستخدم في العربية كلمات مثل «يوجد» أو «هناك»، فنقول مثلاً: «يوجد قلم على المكتب» أو «هناك أطفال في الحديقة».",
+  "englishWay": "تعتمد الإنجليزية على تركيب يبدأ بكلمة there متبوعة بالفعل be. نختار there is إذا كان الاسم مفرداً أو غير معدود، ونختار there are إذا كان الاسم جمعاً. في النفي نقول there isn't أو there aren't، وعند السؤال نعكس الترتيب فنبدأ بالفعل: Is there...? أو Are there...؟",
+  "mistakes": [
+   {
+    "wrong": "In my room has a big window.",
+    "right": "There is a big window in my room.",
+    "whyAr": "لا يُستخدم الفعل have للدلالة على وجود شيء في مكان ما، بل نستخدم there is للمفرد."
+   },
+   {
+    "wrong": "There is four chairs around the table.",
+    "right": "There are four chairs around the table.",
+    "whyAr": "كلمة chairs اسم جمع، لذلك يجب استخدام there are وليس there is."
+   },
+   {
+    "wrong": "Is a pharmacy on this street?",
+    "right": "Is there a pharmacy on this street?",
+    "whyAr": "لا يكفي استخدام فعل الكينونة is وحده للسؤال عن الوجود، بل يجب وضع there بعده ليصبح السؤال Is there."
+   },
+   {
+    "wrong": "There are some orange juice in the fridge.",
+    "right": "There is some orange juice in the fridge.",
+    "whyAr": "العصير اسم غير معدود يعامل معاملة المفرد، لذلك نستخدم معه there is."
+   }
+  ],
+  "examples": [
+   {
+    "en": "There's a bus stop right outside our building.",
+    "ar": "توجد محطة حافلات أمام مبنانا مباشرة."
+   },
+   {
+    "en": "Is there any hot water for the tea?",
+    "ar": "هل يوجد أي ماء ساخن للشاي؟"
+   },
+   {
+    "en": "There aren't enough plates on the table for our guests.",
+    "ar": "لا توجد أطباق كافية على المائدة لضيوفنا."
+   },
+   {
+    "en": "Are there many quiet places to study in your town?",
+    "ar": "هل توجد أماكن هادئة كثيرة للدراسة في مدينتك؟"
+   },
+   {
+    "en": "Excuse me, there's a letter for you on the desk.",
+    "ar": "معذرة، هناك رسالة لك على المكتب."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ a good bakery near your new flat?",
+    "choices": [
+     "Is there",
+     "Are there",
+     "There is"
+    ],
+    "answer": "Is there",
+    "why": "الجملة سؤال عن اسم مفرد معدود (a good bakery)، لذلك نبدأ بالفعل ثم الفاعل: Is there."
+   },
+   {
+    "q": "____ twenty students in our morning class today.",
+    "choices": [
+     "There are",
+     "There is",
+     "It has"
+    ],
+    "answer": "There are",
+    "why": "الاسم الذي يلي الفراغ جمع (twenty students)، لذلك نستخدم there are للتعبير عن وجودهم."
+   },
+   {
+    "q": "I want to make a cake, but ____ any eggs in the fridge.",
+    "choices": [
+     "there aren't",
+     "there isn't",
+     "it isn't"
+    ],
+    "answer": "there aren't",
+    "why": "كلمة eggs اسم جمع منفي بوجود any، والتركيب الصحيح لنفي وجود الجمع في الحاضر هو there aren't."
+   },
+   {
+    "q": "We don't need to stop; ____ a lot of petrol in the car.",
+    "choices": [
+     "there is",
+     "there are",
+     "is there"
+    ],
+    "answer": "there is",
+    "why": "كلمة petrol اسم غير معدود يعامل معاملة المفرد، والجملة خبرية مثبتة، لذا نستخدم there is."
+   },
+   {
+    "q": "____ any clean towels in the bathroom?",
+    "choices": [
+     "Are there",
+     "Is there",
+     "Do there"
+    ],
+    "answer": "Are there",
+    "why": "السؤال موجه عن اسم جمع (clean towels)، وصيغة السؤال عن وجود الجمع هي Are there."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Vocabulary above A1 level (kettle, plenty, spare blankets, wardrobe, omelette).",
+    "Title was slightly overly academic ('Existence').",
+    "Minor stiffness in the Arabic explanation."
+   ]
+  }
+ ]
+}

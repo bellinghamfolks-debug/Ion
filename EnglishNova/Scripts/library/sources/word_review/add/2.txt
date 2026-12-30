@@ -1,0 +1,133 @@
+January|A1|n|يناير|in January|في يناير|My birthday is in January.|عيد ميلادي في يناير.
+February|A1|n|فبراير|in February|في فبراير|February is the shortest month of the year.|فبراير أقصر أشهر السنة.
+March|A1|n|مارس|in March|في مارس|The weather gets warmer in March.|يصبح الجو أدفأ في مارس.
+April|A1|n|أبريل|in April|في أبريل|Flowers grow everywhere here in April.|تنمو الأزهار هنا في كل مكان في أبريل.
+May|A1|n|مايو|in May|في مايو|We have our final exams in May.|امتحاناتنا النهائية في مايو.
+June|A1|n|يونيو|in June|في يونيو|School ends in June.|تنتهي المدرسة في يونيو.
+July|A1|n|يوليو|in July|في يوليو|It is very hot here in July.|الجو حار جدًا هنا في يوليو.
+August|A1|n|أغسطس|in August|في أغسطس|Our family travels in August.|تسافر عائلتنا في أغسطس.
+September|A1|n|سبتمبر|in September|في سبتمبر|Classes start in September.|تبدأ الدروس في سبتمبر.
+October|A1|n|أكتوبر|in October|في أكتوبر|They got married in October.|تزوجا في أكتوبر.
+November|A1|n|نوفمبر|in November|في نوفمبر|The rain usually starts in November.|يبدأ المطر عادة في نوفمبر.
+December|A1|n|ديسمبر|in December|في ديسمبر|December is the last month of the year.|ديسمبر آخر أشهر السنة.
+Sunday|A1|n|الأحد|on Sunday|يوم الأحد|The bank is open on Sunday.|البنك مفتوح يوم الأحد.
+Saturday|A1|n|السبت|on Saturday|يوم السبت|I sleep late on Saturday.|أنام إلى وقت متأخر يوم السبت.
+weekday|A2|n|يوم عمل|on weekdays|في أيام العمل|The library opens at eight on weekdays.|تفتح المكتبة في الثامنة في أيام العمل.
+sixteen|A1|u|ستة عشر|sixteen years old|عمره ستة عشر عامًا|My son is sixteen years old.|عمر ابني ستة عشر عامًا.
+eighteen|A1|u|ثمانية عشر|eighteen students|ثمانية عشر طالبًا|There are eighteen students in my class.|في صفي ثمانية عشر طالبًا.
+nineteen|A1|u|تسعة عشر|nineteen days|تسعة عشر يومًا|Our trip was nineteen days long.|استمرت رحلتنا تسعة عشر يومًا.
+twenty|A1|u|عشرون|twenty minutes|عشرون دقيقة|The bus comes every twenty minutes.|تأتي الحافلة كل عشرين دقيقة.
+fourth|A1|u|رابع|the fourth floor|الطابق الرابع|Our apartment is on the fourth floor.|شقتنا في الطابق الرابع.
+fifth|A1|u|خامس|the fifth time|المرة الخامسة|This is the fifth time I've called you.|هذه المرة الخامسة التي أتصل بك فيها.
+seventh|A2|u|سابع|the seventh day|اليوم السابع|On the seventh day, we rested.|في اليوم السابع استرحنا.
+tenth|A2|u|عاشر|the tenth page|الصفحة العاشرة|The answer is on the tenth page.|الإجابة في الصفحة العاشرة.
+twelfth|A2|u|ثاني عشر|the twelfth floor|الطابق الثاني عشر|His office is on the twelfth floor.|مكتبه في الطابق الثاني عشر.
+Arabic|A1|n|اللغة العربية|speak Arabic|يتحدث العربية|Do you speak Arabic at home?|هل تتحدث العربية في البيت؟
+Arab|A2|a|عربي|Arab countries|البلدان العربية|She has visited twelve Arab countries.|زارت اثني عشر بلدًا عربيًا.
+Islamic|B1|a|إسلامي|Islamic art|الفن الإسلامي|The museum has a hall for Islamic art.|في المتحف قاعة للفن الإسلامي.
+Muslim|A2|n|مسلم|a Muslim family|عائلة مسلمة|He grew up in a Muslim family in London.|نشأ في عائلة مسلمة في لندن.
+Christian|B1|n|مسيحي|Muslims and Christians|المسلمون والمسيحيون|Muslims and Christians live together in this village.|يعيش المسلمون والمسيحيون معًا في هذه القرية.
+imam|B1|n|إمام|the imam of the mosque|إمام المسجد|The imam of the mosque visited my sick father.|زار إمام المسجد والدي المريض.
+annoy|B1|v|يزعج، يضايق|it annoys me|يزعجني|It annoys me when people talk in the cinema.|يزعجني أن يتحدث الناس في السينما.
+amuse|B1|v|يسلّي، يُضحك|amuse the children|يسلّي الأطفال|He told a funny story to amuse the children.|حكى قصة مضحكة ليسلّي الأطفال.
+applaud|B2|v|يصفّق|stand and applaud|يقف ويصفق|The audience stood and applauded the pianist.|وقف الجمهور وصفّق لعازف البيانو.
+clap|A2|v|يصفّق|clap your hands|يصفّق بيديه|Clap your hands when the music starts.|صفّق بيديك عندما تبدأ الموسيقى.
+boast|B2|v|يتباهى|boast about|يتباهى بـ|He always boasts about his new car.|يتباهى دائمًا بسيارته الجديدة.
+carve|B2|v|ينحت، يقطّع (اللحم)|carve wood|ينحت الخشب|My grandfather carved birds out of wood.|كان جدي ينحت طيورًا من الخشب.
+compose|B2|v|يؤلف (لحنًا أو نصًا)|compose music|يؤلف موسيقى|She composes music for children's films.|تؤلف موسيقى لأفلام الأطفال.
+curl|B1|v|يجعّد، يلتف|curl her hair|تجعّد شعرها|She curled her hair before the wedding.|جعّدت شعرها قبل الزفاف.
+decorate|A2|v|يزيّن|decorate the room|يزيّن الغرفة|We decorated the room for her birthday.|زيّنّا الغرفة لعيد ميلادها.
+embarrass|B1|v|يُحرج|embarrass me|يُحرجني|Please don't embarrass me in front of my friends.|أرجوك لا تُحرجني أمام أصدقائي.
+endanger|B2|v|يعرّض للخطر|endanger lives|يعرّض الأرواح للخطر|Fast driving endangers lives.|القيادة السريعة تعرّض الأرواح للخطر.
+enlarge|B1|v|يكبّر|enlarge the text|يكبّر النص|You can enlarge the text on this page.|يمكنك تكبير النص في هذه الصفحة.
+exaggerate|B2|v|يبالغ|don't exaggerate|لا تبالغ|Don't exaggerate; it was only a small fish.|لا تبالغ، كانت مجرد سمكة صغيرة.
+exhale|B2|v|يزفر|exhale slowly|يزفر ببطء|Breathe in, wait, and then exhale slowly.|خذ نفسًا، وانتظر، ثم ازفر ببطء.
+inhale|B2|v|يستنشق|inhale smoke|يستنشق الدخان|Two firefighters inhaled smoke and needed oxygen.|استنشق رجلا إطفاء الدخان واحتاجا إلى الأكسجين.
+expire|B1|v|تنتهي صلاحيته|expire next month|تنتهي صلاحيته الشهر القادم|My passport expires next month.|تنتهي صلاحية جواز سفري الشهر القادم.
+flatten|B2|v|يسطّح|flatten the dough|يبسط العجين|Flatten the dough with your hands.|ابسط العجين بيديك.
+frighten|B1|v|يخيف|frighten the baby|يخيف الطفل|The loud noise frightened the baby.|أخاف الصوت العالي الطفل.
+giggle|B2|v|يقهقه بخفة|start to giggle|يبدأ يضحك بخفة|The girls started to giggle in the back row.|بدأت الفتيات يضحكن بخفة في الصف الخلفي.
+growl|B2|v|يزمجر|growl at|يزمجر في وجه|The dog growled at the stranger.|زمجر الكلب في وجه الغريب.
+hatch|B2|v|يفقس|the eggs hatch|يفقس البيض|The eggs will hatch in three weeks.|سيفقس البيض بعد ثلاثة أسابيع.
+imitate|B1|v|يقلّد|imitate the sound|يقلّد الصوت|Listen to the word, then imitate the sound.|استمع إلى الكلمة ثم قلّد الصوت.
+inject|B2|v|يحقن|inject insulin|يحقن الإنسولين|He learned to inject insulin by himself.|تعلم أن يحقن الإنسولين بنفسه.
+injure|B1|v|يصيب بجرح|injure his knee|يصيب ركبته|He injured his knee during the match.|أصيبت ركبته أثناء المباراة.
+itch|B1|v|يسبب الحكة|my nose itches|أنفي يحكّني|My nose itches whenever I'm near a cat.|يحكّني أنفي كلما اقتربت من قطة.
+jog|A2|v|يهرول|go jogging|يذهب للهرولة|I go jogging in the park before work.|أذهب للهرولة في الحديقة قبل العمل.
+kneel|B1|v|يجثو|kneel down|يجثو على ركبتيه|She knelt down to talk to the child.|جثت على ركبتيها لتتحدث مع الطفل.
+mend|B1|v|يصلح، يرقع|mend his shirt|يرقع قميصه|My mother mended my torn shirt.|رقعت أمي قميصي الممزق.
+mislead|B2|v|يضلل|mislead the public|يضلل الناس|The advertisement misled customers about the price.|ضلل الإعلان الزبائن بشأن السعر.
+misunderstand|B1|v|يسيء الفهم|misunderstand the question|يسيء فهم السؤال|I'm sorry, I misunderstood your question.|آسف، أسأت فهم سؤالك.
+moan|B2|v|يئنّ، يتذمر|moan about|يتذمر من|He is always moaning about the traffic.|يتذمر دائمًا من الازدحام.
+multiply|B1|v|يضرب (في الحساب)، يتكاثر|multiply by|يضرب في|Multiply four by five and you get twenty.|اضرب أربعة في خمسة تحصل على عشرين.
+subtract|B1|v|يطرح (في الحساب)|subtract from|يطرح من|Subtract the discount from the total price.|اطرح الخصم من السعر الإجمالي.
+murmur|B2|v|يهمهم|murmur softly|يهمهم بصوت خافت|She murmured something and fell asleep.|همهمت بشيء ثم نامت.
+overcharge|B2|v|يأخذ أكثر من السعر|overcharge customers|يزيد السعر على الزبائن|I think the taxi driver overcharged us.|أظن أن سائق الأجرة أخذ منا أكثر من الأجرة.
+overhear|B2|v|يسمع مصادفة|overhear a conversation|يسمع حديثًا مصادفة|I overheard their conversation on the bus.|سمعت حديثهما مصادفة في الحافلة.
+overlook|B2|v|يغفل عن، يطل على|overlook the sea|يطل على البحر|Our balcony overlooks the sea.|تطل شرفتنا على البحر.
+overtake|B1|v|يتجاوز (مركبة)|overtake a truck|يتجاوز شاحنة|Never overtake a truck on a bend.|لا تتجاوز شاحنة عند المنعطف أبدًا.
+pop|B1|v|يفرقع، ينفجر|pop a balloon|يفرقع بالونًا|The child cried when his balloon popped.|بكى الطفل عندما انفجر بالونه.
+quarrel|B1|v|يتشاجر (بالكلام)|quarrel with|يتشاجر مع|He quarreled with his brother over money.|تشاجر مع أخيه بسبب المال.
+rearrange|B1|v|يعيد ترتيب|rearrange the furniture|يعيد ترتيب الأثاث|Tell me before you rearrange the furniture.|أخبرني قبل أن تعيد ترتيب الأثاث.
+recharge|A2|v|يعيد الشحن|recharge the battery|يعيد شحن البطارية|I need to recharge my phone.|أحتاج إلى إعادة شحن هاتفي.
+reboot|B2|v|يعيد التشغيل|reboot the computer|يعيد تشغيل الحاسوب|If the screen freezes, reboot the computer.|إذا تجمدت الشاشة فأعد تشغيل الحاسوب.
+reheat|B1|v|يعيد التسخين|reheat the soup|يعيد تسخين الشوربة|You can reheat the soup in the microwave.|يمكنك إعادة تسخين الشوربة في الميكروويف.
+rinse|B1|v|يشطف|rinse the rice|يشطف الأرز|Rinse the rice twice before you cook it.|اشطف الأرز مرتين قبل أن تطبخه.
+scold|B2|v|يوبّخ|scold her son|توبّخ ابنها|She scolded her son for breaking the window.|وبّخت ابنها لأنه كسر النافذة.
+sew|B1|v|يخيط|sew a button|يخيط زرًا|Can you sew this button on my shirt?|هل تخيط هذا الزر في قميصي؟
+shiver|B2|v|يرتجف (بردًا أو خوفًا)|shiver with cold|يرتجف من البرد|The boys came out of the water shivering with cold.|خرج الأولاد من الماء يرتجفون من البرد.
+tremble|B2|v|ترتعد، يرتجف|tremble with fear|يرتجف خوفًا|Her hands trembled with fear.|ارتجفت يداها من الخوف.
+shrug|B2|v|يهزّ كتفيه|shrug his shoulders|يهزّ كتفيه|He shrugged his shoulders and walked away.|هزّ كتفيه ومضى.
+snatch|B2|v|يخطف|snatch a bag|يخطف حقيبة|A thief snatched her bag and ran.|خطف لص حقيبتها وهرب.
+sniff|B2|v|يشمّ، يستنشق بأنفه|sniff the food|يشمّ الطعام|The cat sniffed the food and left it.|شمّت القطة الطعام وتركته.
+sob|B2|v|ينتحب|start to sob|يبدأ ينتحب|He sat on the floor and started to sob.|جلس على الأرض وبدأ ينتحب.
+weep|B2|v|يبكي (بصمت)|weep for|يبكي على|The whole town wept for the lost sailors.|بكت البلدة كلها على البحارة المفقودين.
+stutter|B2|v|يتلعثم|stutter when nervous|يتلعثم عند التوتر|I sometimes stutter when I'm nervous.|أتلعثم أحيانًا عندما أتوتر.
+starve|B1|v|يتضور جوعًا|starve to death|يموت جوعًا|Without help, thousands of people could starve.|من دون مساعدة قد يموت آلاف الناس جوعًا.
+stroll|B2|v|يتمشى|stroll along the beach|يتمشى على الشاطئ|We strolled along the beach after dinner.|تمشينا على الشاطئ بعد العشاء.
+stumble|B2|v|يتعثر|stumble over|يتعثر بـ|She stumbled over a toy in the dark.|تعثرت بلعبة في الظلام.
+suck|B1|v|يمصّ|suck his thumb|يمصّ إبهامه|The baby sucks his thumb when he is tired.|يمصّ الطفل إبهامه عندما يتعب.
+swear|B1|v|يقسم، يشتم|I swear|أقسم|I swear I didn't take your keys.|أقسم أني لم آخذ مفاتيحك.
+tempt|B2|v|يغري|tempt me|يغريني|Don't tempt me with chocolate.|لا تغرني بالشوكولاتة.
+tickle|B1|v|يدغدغ|tickle his feet|يدغدغ قدميه|The baby laughs when you tickle his feet.|يضحك الطفل عندما تدغدغ قدميه.
+undress|B1|v|يخلع ملابسه|undress and shower|يخلع ملابسه ويستحم|He undressed and took a hot shower.|خلع ملابسه واستحم بماء ساخن.
+unfold|B2|v|يفتح (المطوي)، تتكشف|unfold the map|يفتح الخريطة|She unfolded the letter and read it aloud.|فتحت الرسالة وقرأتها بصوت عالٍ.
+unpack|A2|v|يفرغ (الحقائب)|unpack your suitcase|يفرغ حقيبته|I'll unpack my suitcase in the morning.|سأفرغ حقيبتي في الصباح.
+unplug|B1|v|ينزع القابس|unplug the iron|ينزع قابس المكواة|Unplug the iron before you leave.|انزع قابس المكواة قبل أن تخرج.
+untie|B1|v|يفك (الرباط)|untie his shoes|يفك رباط حذائه|He untied his shoes and lay down.|فك رباط حذائه واستلقى.
+unwrap|B1|v|يفتح (المغلّف)|unwrap a present|يفتح هدية|The children unwrapped their presents.|فتح الأطفال هداياهم.
+vanish|B2|v|يختفي فجأة|vanish into thin air|يختفي تمامًا|My keys have vanished into thin air.|اختفت مفاتيحي تمامًا.
+vibrate|B1|v|يهتز|my phone vibrates|يهتز هاتفي|My phone vibrates when I get a message.|يهتز هاتفي عندما تصلني رسالة.
+wag|B2|v|يهزّ (الذيل)|wag its tail|يهزّ ذيله|The guide dog wagged its tail.|هزّ الكلب المرشد ذيله.
+wink|B2|v|يغمز|wink at|يغمز لـ|My uncle winked at me and hid the gift.|غمز لي عمي وأخفى الهدية.
+wrestle|B2|v|يصارع|wrestle with|يصارع|The brothers used to wrestle on the carpet.|كان الأخوان يتصارعان على السجادة.
+chuckle|B2|v|يضحك ضحكة خافتة|chuckle at|يضحك من|He chuckled at his own joke.|ضحك ضحكة خافتة من نكتته.
+harden|B2|v|يتصلب|let it harden|يتركه يتصلب|Leave the chocolate in the fridge to harden.|اترك الشوكولاتة في الثلاجة لتتصلب.
+tighten|B1|v|يشدّ، يُحكم|tighten the screws|يشدّ البراغي|Tighten the screws with this small tool.|شدّ البراغي بهذه الأداة الصغيرة.
+weaken|B2|v|يُضعف|weaken the body|يُضعف الجسم|Lack of sleep weakens the body.|تُضعف قلة النوم الجسم.
+discriminate|B2|v|يميّز (ضد)|discriminate against|يميّز ضد|It is illegal to discriminate against disabled workers.|يحظر القانون التمييز ضد العمال ذوي الإعاقة.
+dedicate|B2|v|يكرّس، يُهدي|dedicate his life to|يكرّس حياته لـ|She dedicated her life to teaching blind children.|كرّست حياتها لتعليم الأطفال المكفوفين.
+derive|C1|v|يستمد، يشتق|derive from|يستمد من|She derives great pleasure from gardening.|تستمد متعة كبيرة من العناية بالحديقة.
+dispose|B2|v|يتخلص (مع of)|dispose of|يتخلص من|Dispose of old batteries safely.|تخلص من البطاريات القديمة بأمان.
+dissolve|B1|v|يذوب، يذيب|dissolve in water|يذوب في الماء|This tablet dissolves in water.|يذوب هذا القرص في الماء.
+diminish|C1|v|يتضاءل|diminish over time|يتضاءل بمرور الوقت|The pain will diminish over time.|سيتضاءل الألم بمرور الوقت.
+flourish|B2|v|يزدهر|flourish in|يزدهر في|Small businesses flourish in this part of town.|تزدهر المشاريع الصغيرة في هذا الجزء من المدينة.
+indulge|C1|v|يدلل نفسه|indulge in|ينغمس في|I sometimes indulge in a large piece of cake.|أدلل نفسي أحيانًا بقطعة كعك كبيرة.
+collaborate|B2|v|يتعاون (في عمل)|collaborate on|يتعاون على|The two artists collaborated on a book.|تعاون الفنانان على كتاب.
+administer|C1|v|يدير، يعطي (دواء)|administer a test|يجري اختبارًا|A trained nurse will administer the vaccine.|ستعطي ممرضة مدربة اللقاح.
+accumulate|C1|v|يتراكم|dust accumulates|يتراكم الغبار|Dust accumulates quickly in this old house.|يتراكم الغبار بسرعة في هذا البيت القديم.
+abolish|C1|v|يلغي (قانونًا أو نظامًا)|abolish the tax|يلغي الضريبة|The new government abolished the travel tax.|ألغت الحكومة الجديدة ضريبة السفر.
+aspire|C1|v|يطمح|aspire to be|يطمح إلى أن يكون|He aspires to be a radio presenter.|يطمح إلى أن يكون مذيعًا.
+conceal|C1|v|يخفي|conceal the truth|يخفي الحقيقة|She tried to conceal the truth from her family.|حاولت أن تخفي الحقيقة عن عائلتها.
+coincide|C1|v|يتزامن|coincide with|يتزامن مع|The festival coincides with our school break.|يتزامن المهرجان مع إجازتنا المدرسية.
+cherish|C1|v|يعتز بـ|cherish the memory|يعتز بالذكرى|I cherish the memory of that summer.|أعتز بذكرى ذلك الصيف.
+descend|B2|v|ينزل، يهبط|descend the stairs|ينزل الدرج|The plane began to descend toward the city.|بدأت الطائرة تهبط نحو المدينة.
+beep|B1|v|يصدر صفيرًا|the machine beeps|يصدر الجهاز صفيرًا|The microwave beeps when the food is ready.|يصدر الميكروويف صفيرًا عندما يجهز الطعام.
+provoke|C1|v|يستفز، يثير|provoke an argument|يثير جدالًا|His comment provoked a long argument.|أثار تعليقه جدالًا طويلًا.
+simplify|B1|v|يبسّط|simplify the process|يبسّط الإجراء|The new app simplifies the process of booking.|يبسّط التطبيق الجديد إجراء الحجز.
+speculate|C1|v|يخمّن، يضارب|speculate about|يخمّن بشأن|Reporters are speculating about his next job.|يخمّن الصحفيون بشأن وظيفته القادمة.
+unlock|A2|v|drop
+prohibit|B2|v|يحظر|prohibit smoking|يحظر التدخين|The law prohibits smoking in taxis.|يحظر القانون التدخين في سيارات الأجرة.
+redeem|C1|v|يستبدل (قسيمة)|redeem a voucher|يستخدم قسيمة|You can redeem this voucher at any branch.|يمكنك استخدام هذه القسيمة في أي فرع.
+voucher|B1|n|قسيمة|a gift voucher|قسيمة هدية|My colleagues gave me a gift voucher.|أعطاني زملائي قسيمة هدية.
+misuse|B2|n|إساءة استخدام|misuse of power|إساءة استخدام السلطة|He was fired for misuse of company money.|طُرد بسبب إساءة استخدام أموال الشركة.

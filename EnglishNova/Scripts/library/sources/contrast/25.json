@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "First and Second Conditionals",
+  "titleAr": "الجمل الشرطية: النوع الأول والثاني",
+  "level": "B1",
+  "arabicWay": "تعتمد اللغة العربية على أدوات شرط مختلفة لتمييز المعنى؛ فنستخدم (إذا) أو (إنْ) للأمر الممكن والواقعي في الحاضر والمستقبل، مثل: «إذا اجتهدتَ ستنجح». بينما نستخدم (لو) للأمر التخيلي غير الواقعي، مثل: «لو كان لدي وقت لساعدتك».",
+  "englishWay": "في الإنجليزية، تبقى أداة الشرط (if) ثابتة، لكن أزمنة الأفعال تتغير لتعكس مدى واقعية الموقف. في النوع الأول (الشرط الممكن)، نستخدم المضارع البسيط بعد if ونضع will مع المصدر في جواب الشرط. أما في النوع الثاني (الشرط الافتراضي أو الخيالي)، فنرجع خطوة بالزمن إلى الوراء؛ فنستخدم الماضي البسيط بعد if ونضع would مع المصدر في جواب الشرط.",
+  "mistakes": [
+   {
+    "wrong": "If it will rain tomorrow, we will cancel our hike.",
+    "right": "If it rains tomorrow, we will cancel our hike.",
+    "whyAr": "لا نستخدم will في الشطر الذي يحوي أداة الشرط if، بل نستخدم المضارع البسيط (rains) حتى لو كان المعنى مستقبلياً."
+   },
+   {
+    "wrong": "If I would know his phone number, I would call him.",
+    "right": "If I knew his phone number, I would call him.",
+    "whyAr": "لا تتكرر would في شطر الشرط؛ إذ يجب استخدام الماضي البسيط (knew) بعد if مباشرة، وتقتصر would على شطر جواب الشرط."
+   },
+   {
+    "wrong": "If Tariq has more free time, he would learn carpentry.",
+    "right": "If Tariq had more free time, he would learn carpentry.",
+    "whyAr": "وجود would في جواب الشرط يوضح أن الموقف خيالي، ولذلك يلزم استخدام الماضي البسيط (had) في شطر الشرط وليس المضارع."
+   },
+   {
+    "wrong": "If you practised every day, you will pass your driving test.",
+    "right": "If you practise every day, you will pass your driving test.",
+    "whyAr": "عند استخدام will في النتيجة، فهذا وعد حقيقي للمستقبل (النوع الأول)، ويجب أن يقترن بمضارع بسيط (practise) في البداية."
+   }
+  ],
+  "examples": [
+   {
+    "en": "If my train arrives on time, I'll meet you at the station gate.",
+    "ar": "إذا وصل قطاري في الموعد، فسألتقي بك عند بوابة المحطة."
+   },
+   {
+    "en": "What will you do if your phone battery dies during the trip?",
+    "ar": "ماذا ستفعل إذا نفدت بطارية هاتفك أثناء الرحلة؟"
+   },
+   {
+    "en": "If we lived closer to my grandparents, we'd visit them every weekend.",
+    "ar": "لو كنا نسكن بالقرب من جدي وجدتي، لزرناهم في كل عطلة أسبوعية."
+   },
+   {
+    "en": "I wouldn't buy that bicycle if it cost that much.",
+    "ar": "ما كنتُ لأشتري تلك الدراجة لو كانت تكلف كل هذا المبلغ."
+   },
+   {
+    "en": "If Hassan saves enough money this summer, he'll buy a new laptop.",
+    "ar": "إذا ادخر حسن مالاً كافياً هذا الصيف، فسيشتري حاسوباً محمولاً جديداً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If Farid finishes his shift early tonight, he ____ us for dinner.",
+    "choices": [
+     "will join",
+     "would join",
+     "joined"
+    ],
+    "answer": "will join",
+    "why": "فعل الشرط في المضارع البسيط (finishes)، مما يوضح أن الموقف ممكن التحقق الليلة، ولذلك نختار will مع المصدر للنتيجة."
+   },
+   {
+    "q": "I would walk to work every morning if I ____ in the city center.",
+    "choices": [
+     "live",
+     "lived",
+     "will live"
+    ],
+    "answer": "lived",
+    "why": "وجود would walk في شطر النتيجة يدل على شرط افتراضي (النوع الثاني)، لذا يلزم استخدام الماضي البسيط (lived) بعد if."
+   },
+   {
+    "q": "You will miss your morning appointment if you ____ leave the house right now.",
+    "choices": [
+     "don't",
+     "didn't",
+     "won't"
+    ],
+    "answer": "don't",
+    "why": "في الشرط الأول، ننفي الفعل بعد if في زمن المضارع البسيط باستخدام don't، ولا نضع won't بعد if أبداً."
+   },
+   {
+    "q": "If Mariam had a bigger kitchen, she ____ fresh bread for the whole family.",
+    "choices": [
+     "bakes",
+     "will bake",
+     "would bake"
+    ],
+    "answer": "would bake",
+    "why": "الفعل بعد if ماضٍ بسيط (had) ليعبر عن أمنية خيالية غير واقعية حالياً، لذا نحتاج إلى would مع المصدر في جواب الشرط."
+   },
+   {
+    "q": "Where would you travel this winter if you ____ enough savings?",
+    "choices": [
+     "have",
+     "had",
+     "will have"
+    ],
+    "answer": "had",
+    "why": "صيغة السؤال تبدأ بـ would you travel لافتراض موقف خيالي، وبالتالي يتبع if فعل في صيغة الماضي البسيط (had)."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Arabic example in arabicWay was a cliché about having wings",
+    "'cost so much money' in example 4 is slightly unnatural phrasing"
+   ]
+  }
+ ]
+}

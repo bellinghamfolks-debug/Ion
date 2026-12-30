@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "title": "Possession: 's and of",
+  "titleAr": "التعبير عن الملكية: فاصلة الملكية وحرف الجر of",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية نعبر عن الملكية بأسلوب الإضافة المباشر؛ فنذكر الشيء المملوك أولاً ثم نتبعه بالمالك دون أي فواصل أو أحرف إضافية، مثل قولنا: «مفتاحُ البيتِ» أو «دفترُ مريمَ».",
+  "englishWay": "في الإنجليزية تختلف الأداة بحسب طبيعة المالك؛ فإذا كان المالك شخصاً أو كائناً حياً، نضع اسمه أولاً ونلحق به فاصلة عليا وحرف إس ('s) ثم نذكر الشيء، مثل: «Maryam's notebook». أما مع الجمادات والأماكن، فنبدأ بالشيء المملوك متبوعاً بحرف الجر of ثم الجماد، مثل: «the roof of the house».",
+  "mistakes": [
+   {
+    "wrong": "This is the phone of my father.",
+    "right": "This is my father's phone.",
+    "whyAr": "عندما يكون المالك إنساناً، نستخدم الفاصلة العليا مع حرف الإس ('s) بعد اسمه، وتعد الصياغة بكلمة of ثقيلة وغير طبيعية."
+   },
+   {
+    "wrong": "We live at the street's end.",
+    "right": "We live at the end of the street.",
+    "whyAr": "مع الأماكن والجمادات، نستخدم التركيب مع of بدلاً من إضافة 's."
+   },
+   {
+    "wrong": "We met the parents of Khalid at the hospital.",
+    "right": "We met Khalid's parents at the hospital.",
+    "whyAr": "لا نستخدم of للإشارة إلى قرابة الأشخاص، بل نقدم اسم الشخص ونضيف إليه 's الملكية."
+   },
+   {
+    "wrong": "Where is the boys's classroom?",
+    "right": "Where is the boys' classroom?",
+    "whyAr": "عندما ينتهي اسم الجمع المنتظم بحرف s، نكتفي بإضافة فاصلة عليا فقط في آخره دون كتابة حرف s إضافي."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Tariq's brother works at the central library.",
+    "ar": "يعمل أخو طارق في المكتبة المركزية."
+   },
+   {
+    "en": "Can you reach the top of that tall cupboard?",
+    "ar": "هل تستطيع الوصول إلى أعلى تلك الخزانة العالية؟"
+   },
+   {
+    "en": "My aunt's house stays cool even in summer.",
+    "ar": "يبقى بيت خالتي بارداً حتى في فصل الصيف."
+   },
+   {
+    "en": "Nobody remembered the name of that quiet village.",
+    "ar": "لم يتذكر أحد اسم تلك القرية الهادئة."
+   },
+   {
+    "en": "The doctor's advice helped my grandfather recover quickly.",
+    "ar": "ساعدت نصيحة الطبيب جدي على التعافي سريعاً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I accidentally picked up ____ phone instead of mine.",
+    "choices": [
+     "my brother's",
+     "the phone of my brother",
+     "my brother"
+    ],
+    "answer": "my brother's",
+    "why": "المالك هنا شخص، لذلك نضيف الفاصلة العليا وحرف s إلى نهاية الاسم للدلالة على الملكية."
+   },
+   {
+    "q": "Please write your full name at ____.",
+    "choices": [
+     "the bottom of the page",
+     "the page's bottom",
+     "the bottom page"
+    ],
+    "answer": "the bottom of the page",
+    "why": "الصفحة جماد، ومع أجزاء الجماد نستخدم of ونضع الشيء التابع أولاً."
+   },
+   {
+    "q": "Is that warm jacket on the chair ____?",
+    "choices": [
+     "your sister's",
+     "of your sister",
+     "your sisters"
+    ],
+    "answer": "your sister's",
+    "why": "نستخدم فاصلة الملكية مع اسم الشخص للدلالة على ملكيته للشيء، حتى لو لم نكرر ذكر الشيء المملوك بعدها."
+   },
+   {
+    "q": "Please move your chairs to ____.",
+    "choices": [
+     "the back of the room",
+     "the room's back",
+     "the room of the back"
+    ],
+    "answer": "the back of the room",
+    "why": "الغرفة جماد، وللإشارة إلى أجزاء الأماكن والجمادات نستخدم of ونضع الجزء التابع أولاً."
+   },
+   {
+    "q": "Our ____ coats are hanging in the hallway.",
+    "choices": [
+     "children's",
+     "childrens'",
+     "children"
+    ],
+    "answer": "children's",
+    "why": "كلمة children جمع غير منتظم لا ينتهي بحرف s، لذلك نعامله كالمفرد ونضيف فاصلة عليا متبوعة بحرف s."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Some distractors in the quiz (like 'the length\\'s') created grammatically impossible sentences when inserted into the blank.",
+    "Mistake 2 used 'the leg of the table', but native speakers often just say 'the table leg'. Changed to 'the end of the street' which strongly requires 'of'."
+   ]
+  }
+ ]
+}

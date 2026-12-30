@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Short O and Long O: Not versus Note",
+  "titleAr": "التمييز بين صوت O القصير في not والممدود في note",
+  "howAr": [
+   "لصوت (o) القصير كما في (not): اخفض فكك السفلي لفتح الفم برفق، ودع لسانك مستوياً في قاع الفم دون ضم الشفتين نهائياً.",
+   "أخرج صوتاً رناناً واضحاً؛ ضع إصبعك على حنجرتك لتشعر باهتزاز الحبال الصوتية، مع بقاء شفتيك مسترخيتين وثابتتين تماماً.",
+   "لصوت (o-e) الطويل كما في (note): لا يبقى الفم ثابتاً، بل ينزلق الصوت بين حركتين تبدأ بفتحة فم متوسطة وتنتهي بضم الشفتين.",
+   "أثناء خروج صوت (note)، استدر بشفتيك وضيقهما تدريجياً لتشكيل دائرة صغيرة، بينما ترتفع مؤخرة لسانك قليلاً إلى الوراء.",
+   "الفارق الذي تتحسسه بإصبعك: شفتك السفلية تظل مستقرة في مكانها في (not)، بينما تبرز بوضوح وتضيق في (note)."
+  ],
+  "testAr": "ضع سبابتك ملامسة لمنتصف شفتك السفلية برفق. انطق (hop) ثم (hope)؛ إن بقيت شفتك مكانها والفك هابطاً فأنت تنطق الأولى، وإن شعرت بها تندفع للأمام وتنقبض في دائرة فأنت تنطق الثانية.",
+  "pairs": [
+   {
+    "a": "not",
+    "b": "note",
+    "aAr": "ليس",
+    "bAr": "ملاحظة"
+   },
+   {
+    "a": "hop",
+    "b": "hope",
+    "aAr": "يقفز",
+    "bAr": "يأمل"
+   },
+   {
+    "a": "rob",
+    "b": "robe",
+    "aAr": "يسرق",
+    "bAr": "رداء"
+   },
+   {
+    "a": "cod",
+    "b": "code",
+    "aAr": "سمك القد",
+    "bAr": "شفرة"
+   },
+   {
+    "a": "rod",
+    "b": "rode",
+    "aAr": "قضيب",
+    "bAr": "ركبَ"
+   },
+   {
+    "a": "mop",
+    "b": "mope",
+    "aAr": "يمسح",
+    "bAr": "يكتئب"
+   },
+   {
+    "a": "cop",
+    "b": "cope",
+    "aAr": "شرطي",
+    "bAr": "يتأقلم"
+   },
+   {
+    "a": "con",
+    "b": "cone",
+    "aAr": "يحتال",
+    "bAr": "مخروط"
+   },
+   {
+    "a": "rot",
+    "b": "rote",
+    "aAr": "يتعفن",
+    "bAr": "تكرار آلي"
+   },
+   {
+    "a": "slop",
+    "b": "slope",
+    "aAr": "يسكب",
+    "bAr": "ينحدر"
+   }
+  ],
+  "words": [
+   "clock",
+   "stone",
+   "lock",
+   "bone",
+   "drop",
+   "close",
+   "box",
+   "home",
+   "shock",
+   "rope"
+  ],
+  "sentences": [
+   "Put that heavy box on the stone step outside.",
+   "I hope the soup in the hot pot does not spill.",
+   "Omar left a quick note on the lock of the shop.",
+   "Can you close the top drawer before the cat jumps up?",
+   "We rode past the old clock on our way home.",
+   "Drop the wet rope on the rock so it dries faster."
+  ],
+  "twister": "Rose hopes Cole does not drop the hot pot on the stone."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "titleAr referred to the English short O as 'صوت الواو', which misleads Arabic speakers into rounding their lips for short O.",
+    "Arabic translations in pairs needed tightening to ensure verbs use the third-person present tense (يكتب) as required by Rule 5.",
+    "The tongue twister included 'cold', which contains the long O sound before L rather than the targeted 'o-e' spelling pattern."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Aspiration/air puff felt on the palm occurs with voiceless plosive consonants (p, t, k), not open vowels like short 'o'; replaced with tactile check of vocal cord vibration and lip stillness."
+   ]
+  }
+ ]
+}

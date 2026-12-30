@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "title": "Short I and Long EE: Ship vs Sheep",
+  "titleAr": "الفرق بين صوتي الكسرة السريعة والياء الممدودة",
+  "howAr": [
+   "لنطق صوت الياء الممدودة في كلمة (sheep)، اسحب زاويتي شفتيك بلطف نحو الجانبين، وارفع وسط لسانك حتى يقترب جداً من سقف الحلق.",
+   "اضغط بحافتي لسانك الجانبيتين على أضراسك العلوية؛ ستشعر بشد عضلي واضح في شفتيك ولسانك.",
+   "لنطق صوت الكسرة السريعة في كلمة (ship)، أرخِ لسانك وشفتيك تماماً، ودع فكك السفلي يهبط مقدار ميليمترات قليلة.",
+   "احذر أن تمد شفتيك جانباً عند نطق الصوت القصير، بل اجعلهما في وضع محايد ومسترخٍ كأنك لا تبذل أي مجهود.",
+   "الصوت الممدود أطول زمناً وتصحبه عضلات مشدودة، بينما الصوت القصير خاطف ومسترخٍ جداً."
+  ],
+  "testAr": "ضع سبابتك وإبهامك برفق على جانبي خديك: عند نطق (sheep) ستشعر بصلابة العضلات وشدها نحو الخلف، بينما تظل عضلات وجهك رخوة ولا تتحرك عند نطق (ship).",
+  "pairs": [
+   {
+    "a": "ship",
+    "b": "sheep",
+    "aAr": "سفينة",
+    "bAr": "خروف"
+   },
+   {
+    "a": "bin",
+    "b": "bean",
+    "aAr": "سلة",
+    "bAr": "حبة فاصولياء"
+   },
+   {
+    "a": "hill",
+    "b": "heel",
+    "aAr": "تل",
+    "bAr": "كعب"
+   },
+   {
+    "a": "mill",
+    "b": "meal",
+    "aAr": "طاحونة",
+    "bAr": "وجبة"
+   },
+   {
+    "a": "pill",
+    "b": "peel",
+    "aAr": "حبة دواء",
+    "bAr": "قشرة"
+   },
+   {
+    "a": "hit",
+    "b": "heat",
+    "aAr": "يضرب",
+    "bAr": "يسخن"
+   },
+   {
+    "a": "live",
+    "b": "leave",
+    "aAr": "يعيش",
+    "bAr": "يغادر"
+   },
+   {
+    "a": "slip",
+    "b": "sleep",
+    "aAr": "ينزلق",
+    "bAr": "ينام"
+   },
+   {
+    "a": "fill",
+    "b": "feel",
+    "aAr": "يملأ",
+    "bAr": "يشعر"
+   },
+   {
+    "a": "rip",
+    "b": "reap",
+    "aAr": "يمزق",
+    "bAr": "يحصد"
+   }
+  ],
+  "words": [
+   "pin",
+   "dream",
+   "trip",
+   "clean",
+   "fish",
+   "green",
+   "drink",
+   "sweet",
+   "rich",
+   "peace"
+  ],
+  "sentences": [
+   "Please sit in this seat near the wooden door.",
+   "Did you feel the cold wind fill the hall?",
+   "We can leave these heavy bags where we live.",
+   "Nasser slipped on the wet steps before he went to sleep.",
+   "That cheap computer chip will not fit in the radio.",
+   "Eat each warm meal slowly so you do not feel sick."
+  ],
+  "twister": "Six sick sheep sit still in deep green fields."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Several minimal pairs in the original table mixed parts of speech (e.g. noun with verb or adjective), violating Rule 5's requirement for matching parts of speech in vocabulary glosses."
+   ]
+  }
+ ]
+}

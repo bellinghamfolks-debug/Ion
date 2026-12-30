@@ -1,0 +1,197 @@
+{
+ "doc": {
+  "title": "Night Watch",
+  "titleAr": "الحراسة الليلية",
+  "lines": [
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "You catch bad people every night, Stuart?",
+    "ar": "هل تمسك بالأشرار كل ليلة يا ستيوارت؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "No, never. Not even once.",
+    "ar": "لا، أبداً. ولا حتى لمرة واحدة."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Really? But you guard a big office!",
+    "ar": "حقاً؟ لكنك تحرس مبنى مكاتب كبيراً!"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Yes. Twelve floors. All empty.",
+    "ar": "نعم. اثنا عشر طابقاً، وكلها فارغة."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Thieves want computers, right?",
+    "ar": "اللصوص يريدون الحواسيب، أليس كذلك؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Maybe. But nobody comes.",
+    "ar": "ربما، لكن لا أحد يأتي."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Is anything dangerous at all?",
+    "ar": "هل هناك أي خطر على الإطلاق؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Nothing is dangerous, Gwen.",
+    "ar": "لا يوجد شيء خطير يا غوين."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Then what is the hard part?",
+    "ar": "ما الجزء الصعب إذن؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Sleep. Sleep is my enemy.",
+    "ar": "النوم. النوم هو عدوي."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "You get sleepy?",
+    "ar": "هل تشعر بالنعاس؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "At three in the morning, yes.",
+    "ar": "في الثالثة فجراً، نعم."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Do you sit down?",
+    "ar": "هل تجلس؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Sitting is bad. I fall asleep.",
+    "ar": "الجلوس أمر سيئ، فهو يجعلني أنام."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "So I was wrong about the thieves.",
+    "ar": "إذن كنتُ مخطئة بشأن اللصوص."
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Very wrong! I just walk the stairs.",
+    "ar": "مخطئة جداً! أنا فقط أصعد الدرج وأنزل."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "Up and down?",
+    "ar": "صعوداً وهبوطاً؟"
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "Yes. Cold water and stairs.",
+    "ar": "نعم، ماء بارد ودرج."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "us-female",
+    "text": "That sounds very boring.",
+    "ar": "يبدو هذا مملاً جداً."
+   },
+   {
+    "speaker": "Stuart",
+    "voice": "uk-male",
+    "text": "It is! But it keeps me awake.",
+    "ar": "هو كذلك بالفعل! لكنه يبقيني مستيقظاً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many floors are in the office building?",
+    "choices": [
+     "Six floors",
+     "Twelve floors",
+     "Twenty floors"
+    ],
+    "answer": "Twelve floors",
+    "why": "ذكر ستيوارت بوضوح أن المبنى يتكون من اثني عشر طابقاً."
+   },
+   {
+    "q": "What is the hardest part of Stuart's job?",
+    "choices": [
+     "Fighting sleep",
+     "Catching thieves",
+     "Fixing computers"
+    ],
+    "answer": "Fighting sleep",
+    "why": "أوضح ستيوارت أن المبنى هادئ وأن مقاومة النوم في الليل هي التحدي الأكبر."
+   },
+   {
+    "q": "What does Stuart do to stay awake?",
+    "choices": [
+     "He drinks hot tea",
+     "He walks the stairs",
+     "He sits at a desk"
+    ],
+    "answer": "He walks the stairs",
+    "why": "أوضح ستيوارت أنه يصعد الدرج ويهبط لتجنب النوم أثناء نوبة عمله."
+   }
+  ],
+  "words": [
+   {
+    "en": "guard",
+    "ar": "يحرس"
+   },
+   {
+    "en": "empty",
+    "ar": "فارغ"
+   },
+   {
+    "en": "thieves",
+    "ar": "لصوص"
+   },
+   {
+    "en": "enemy",
+    "ar": "عدو"
+   },
+   {
+    "en": "stairs",
+    "ar": "دَرَج"
+   },
+   {
+    "en": "awake",
+    "ar": "مستيقظ"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Unnatural phrasing 'I just walk stairs' corrected to 'I just walk the stairs'.",
+    "Repetitive sentence pattern ('Then what is dangerous?' followed by 'Then what is hard?') varied.",
+    "Opening line cleaned up to start directly in media res rather than opening with conversational filler 'So'."
+   ]
+  }
+ ]
+}

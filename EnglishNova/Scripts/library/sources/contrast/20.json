@@ -1,0 +1,129 @@
+{
+ "doc": {
+  "title": "Make vs. Do",
+  "titleAr": "الفرق بين Make و Do",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، نستخدم غالباً فعلاً واحداً مثل 'يعمل' في مواقف مختلفة، فنقول مثلاً: 'أعمل واجبي' و'أعمل كوباً من القهوة'.",
+  "englishWay": "في الإنجليزية نستخدم do مع الواجبات والمهام والأنشطة اليومية، بينما نستخدم make عندما نبتكر أو ننتج شيئاً جديداً أو نُعد طعاماً أو نتخذ قراراً.",
+  "mistakes": [
+   {
+    "wrong": "I need to make my homework before dinner.",
+    "right": "I need to do my homework before dinner.",
+    "whyAr": "الواجبات والمهام الدراسية تأخذ الفعل do لأنها نشاط يؤديه الشخص وليست شيئاً ملموساً يصنعه."
+   },
+   {
+    "wrong": "Can you do a cup of tea for our guest?",
+    "right": "Can you make a cup of tea for our guest?",
+    "whyAr": "إعداد الطعام والمشروبات يعني تحضير شيء جديد، لذلك نستخدم معه make."
+   },
+   {
+    "wrong": "Try not to do noise while your sister is studying.",
+    "right": "Try not to make noise while your sister is studying.",
+    "whyAr": "إحداث الأصوات والضجيج يقترن دائماً بالفعل make."
+   },
+   {
+    "wrong": "My brother promised to make the dishes tonight.",
+    "right": "My brother promised to do the dishes tonight.",
+    "whyAr": "غسيل الأطباق مهمة منزلية روتينية، والأعمال المنزلية تأتي عادةً مع do."
+   }
+  ],
+  "examples": [
+   {
+    "en": "We always make a list before we go to the market.",
+    "ar": "نُعد قائمة دائماً قبل أن نذهب إلى السوق."
+   },
+   {
+    "en": "Could you do me a quick favor this afternoon?",
+    "ar": "هل يمكنك أن تقدم لي معروفاً سريعاً بعد ظهر اليوم؟"
+   },
+   {
+    "en": "Hassan made an important decision about his career.",
+    "ar": "اتخذ حسان قراراً مهماً بشأن مسيرته المهنية."
+   },
+   {
+    "en": "He always does his best to help his friends.",
+    "ar": "إنه يبذل دائماً قصارى جهده لمساعدة أصدقائه."
+   },
+   {
+    "en": "Don't worry if you make a mistake on the first try.",
+    "ar": "لا تقلق إذا ارتكبت خطأً في المحاولة الأولى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "It takes time to ____ new friends when you move to a different city.",
+    "choices": [
+     "make",
+     "do",
+     "say"
+    ],
+    "answer": "make",
+    "why": "تكوين الصداقات يعتبر بناء علاقة جديدة، لذا نستخدم make."
+   },
+   {
+    "q": "Who is going to ____ the laundry this weekend?",
+    "choices": [
+     "make",
+     "do",
+     "work"
+    ],
+    "answer": "do",
+    "why": "غسيل الملابس مهمة منزلية روتينية، والأعمال المنزلية تأتي في الإنجليزية مع do."
+   },
+   {
+    "q": "Please lower your voice; you are ____ too much noise.",
+    "choices": [
+     "doing",
+     "making",
+     "saying"
+    ],
+    "answer": "making",
+    "why": "إحداث الصوت أو الضوضاء يأتي دائماً مع الفعل make."
+   },
+   {
+    "q": "I usually ____ some exercise before breakfast.",
+    "choices": [
+     "make",
+     "do",
+     "play"
+    ],
+    "answer": "do",
+    "why": "الأنشطة البدنية والتمارين الرياضية العامة نستخدم معها الفعل do."
+   },
+   {
+    "q": "My grandmother is going to ____ a large chocolate cake for the party.",
+    "choices": [
+     "make",
+     "do",
+     "read"
+    ],
+    "answer": "make",
+    "why": "إعداد الطعام والخبز يتطلب الفعل make لأنه إنتاج لشيء جديد."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "One quiz distractor ('wash') was a near-synonym for the answer, violating the rule against using synonyms as wrong choices.",
+    "'She does exercises' is slightly unnatural; changed to a more common A2 collocation ('do your best')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz questions had ambiguous distractors or multiple defensible answers (e.g., 'do my bed' or 'do an appointment' are sometimes used informally or not structurally excluded).",
+    "Replaced problematic quiz questions with clearer, unambiguous collocations (make friends, do your best, make a cake).",
+    "Adjusted some Arabic phrasing to be slightly more natural ('تقدم لي معروفاً' instead of 'تسدي')."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Question 4 had multiple valid answers ('give their best' is also correct); replaced with a question about 'do exercise'.",
+    "Tweaked some quiz distractors to ensure no other choice could accidentally be correct in context."
+   ]
+  }
+ ]
+}

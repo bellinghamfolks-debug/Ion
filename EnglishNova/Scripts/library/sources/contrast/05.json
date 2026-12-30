@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Adjectives Before Nouns",
+  "titleAr": "موقع الصفة قبل الاسم",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، تأتي الصفة بعد الاسم الموصوف دائماً، فنقول مثلاً: «بيتٌ قديم» أو «طعامٌ لذيذ».",
+  "englishWay": "في اللغة الإنجليزية، تنعكس القاعدة تماماً؛ إذ تأتي الصفة قبل الاسم الموصوف مباشرة، فنقول: an old house أو delicious food.",
+  "mistakes": [
+   {
+    "wrong": "I bought a car new yesterday.",
+    "right": "I bought a new car yesterday.",
+    "whyAr": "تأتي الصفة new قبل الاسم car، على عكس اللغة العربية."
+   },
+   {
+    "wrong": "Do you have tea hot?",
+    "right": "Do you have hot tea?",
+    "whyAr": "تسبق الصفة hot الاسم tea مباشرة."
+   },
+   {
+    "wrong": "She works in a building tall.",
+    "right": "She works in a tall building.",
+    "whyAr": "توضع الصفة tall قبل الاسم building."
+   },
+   {
+    "wrong": "We need two spoons clean for soup.",
+    "right": "We need two clean spoons for soup.",
+    "whyAr": "تأتي الصفة clean قبل الاسم spoons، وتذكر أن الصفات في الإنجليزية لا تُجمع."
+   }
+  ],
+  "examples": [
+   {
+    "en": "We sat under an old tree in the garden.",
+    "ar": "جلسنا تحت شجرة قديمة في الحديقة."
+   },
+   {
+    "en": "Could you pass me that small bowl?",
+    "ar": "هل يمكنك أن تناولني ذلك الوعاء الصغير؟"
+   },
+   {
+    "en": "My brother drives a noisy truck to work.",
+    "ar": "يقود أخي شاحنة مزعجة إلى العمل."
+   },
+   {
+    "en": "This soup needs some fresh bread.",
+    "ar": "يحتاج هذا الحساء إلى بعض الخبز الطازج."
+   },
+   {
+    "en": "The cold wind woke everyone up early.",
+    "ar": "أيقظت الرياح الباردة الجميع مبكراً."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I need to buy ____ for tomorrow's trip.",
+    "choices": [
+     "a warm jacket",
+     "a jacket warm",
+     "warm jacket"
+    ],
+    "answer": "a warm jacket",
+    "why": "تأتي أداة النكرة a أولاً، ثم الصفة warm، وأخيراً الاسم الموصوف jacket."
+   },
+   {
+    "q": "Do you know that ____ over there?",
+    "choices": [
+     "tall man",
+     "man tall",
+     "tall men"
+    ],
+    "answer": "tall man",
+    "why": "تأتي الصفة tall قبل الاسم man مباشرة، ولا نستخدم الجمع men لأن كلمة that تشير إلى مفرد."
+   },
+   {
+    "q": "Sami found ____ under his desk.",
+    "choices": [
+     "an old key",
+     "a key old",
+     "a old key"
+    ],
+    "answer": "an old key",
+    "why": "تسبق الصفة old الاسم key، ونستخدم an بدلاً من a لأن الصفة تبدأ بصوت متحرك."
+   },
+   {
+    "q": "My sister made ____ for dinner tonight.",
+    "choices": [
+     "fresh soup",
+     "soup fresh",
+     "soups fresh"
+    ],
+    "answer": "fresh soup",
+    "why": "تأتي الصفة fresh قبل الاسم soup، ولا يصح وضعها بعده."
+   },
+   {
+    "q": "They stayed in a ____ during their holiday.",
+    "choices": [
+     "quiet hotel",
+     "hotel quiet",
+     "quiet a hotel"
+    ],
+    "answer": "quiet hotel",
+    "why": "توضع الصفة quiet قبل الاسم hotel مباشرة لتصفه، وتأتي أداة النكرة a قبل الصفة."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Some quiz distractors were unnatural or tested concepts beyond A1 (e.g., 'an key old', 'freshly soup'). They were replaced with more plausible learner mistakes like article errors or incorrect plurals.",
+    "Minor tweaks to Arabic translation for better naturalness ('noisy truck' translated to 'شاحنة مزعجة' instead of 'صاخبة').",
+    "Improved the 'why' explanations in the quiz to be more specific about the distractors."
+   ]
+  }
+ ]
+}

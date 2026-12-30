@@ -1,0 +1,92 @@
+{
+ "doc": {
+  "title": "Fast Connected Speech: Common Questions",
+  "titleAr": "الكلام السريع المتصل: الأسئلة اليومية",
+  "introAr": "يميل المتحدثون بالإنجليزية إلى دمج الكلمات وتخفيف الحروف عند طرح الأسئلة في المحادثات اليومية السريعة. يساعدك التعرف على هذه الاختصارات الصوتية في فهم المتحدث الأصلي بسهولة وسرعة دون ارتباك. ستتعلم هنا كيف تتغير الأسئلة الشائعة وتندمج أصواتها أثناء الكلام الطبيعي.",
+  "items": [
+   {
+    "full": "What do you think of the new schedule?",
+    "fast": "Whaddya think of the new schedule?",
+    "ar": "ما رأيك في الجدول الجديد؟",
+    "tipAr": "تتحول عبارة 'What do you' في الكلام السريع إلى صوت واحد مركب يُنطق 'whaddya'."
+   },
+   {
+    "full": "Did you lock the front door?",
+    "fast": "Didja lock the front door?",
+    "ar": "هل أغلقت الباب الأمامي؟",
+    "tipAr": "يندمج صوت الدال مع الياء في 'Did you' ليتحولا معاً إلى صوت شبيه بالجيم 'didja'."
+   },
+   {
+    "full": "What are you cooking for dinner?",
+    "fast": "Whatcha cookin' for dinner?",
+    "ar": "ماذا تعد للعشاء؟",
+    "tipAr": "تُختصر 'What are you' إلى 'whatcha'، ويتحول صوت الـ g الأخير في 'cooking' إلى نون صريحة."
+   },
+   {
+    "full": "Do you want to take a break now?",
+    "fast": "D'ya wanna take a break now?",
+    "ar": "هل تريد أخذ استراحة الآن؟",
+    "tipAr": "تُخفف 'Do you' إلى 'd'ya' وتندمج 'want to' في الصيغة السريعة 'wanna'."
+   },
+   {
+    "full": "Could you carry this box for me?",
+    "fast": "Couldja carry this box for me?",
+    "ar": "هل يمكنك حمل هذا الصندوق عني؟",
+    "tipAr": "يلتقي صوت الدال في 'Could' مع صوت الياء في 'you' لينتجا صوتاً شبيهاً بالجيم 'couldja'."
+   },
+   {
+    "full": "Why did you sell your bicycle?",
+    "fast": "Why'dja sell your bicycle?",
+    "ar": "لماذا بعت دراجتك؟",
+    "tipAr": "تُختصر 'Why did you' إلى 'why'dja' بدمج أداة الاستفهام مع الفعل المساعد والضمير."
+   },
+   {
+    "full": "Where did he leave the keys?",
+    "fast": "Where'd'e leave the keys?",
+    "ar": "أين ترك المفاتيح؟",
+    "tipAr": "يسقط صوت الهاء من 'he' وتتصل بالكلمة السابقة فتُسمع وكأنها 'where-dee'."
+   },
+   {
+    "full": "How are you going to fix this engine?",
+    "fast": "How ya gonna fix this engine?",
+    "ar": "كيف ستصلح هذا المحرك؟",
+    "tipAr": "تتحول 'How are you' إلى 'How ya'، وتُدغم 'going to' لتصبح 'gonna'."
+   },
+   {
+    "full": "Would you mind turning off the fan?",
+    "fast": "Wouldja mind turnin' off the fan?",
+    "ar": "هل تمانع في إطفاء المروحة؟",
+    "tipAr": "تندمج الدال مع الياء في 'Would you' لينشأ صوت 'wouldja'."
+   },
+   {
+    "full": "Don't you recognize your old teacher?",
+    "fast": "Doncha recognize your old teacher?",
+    "ar": "ألم تعرف أستاذك القديم؟",
+    "tipAr": "يلتقي صوت التاء في 'Don't' مع الياء في 'you' ليصدرا صوتاً شبيهاً بـ 'تش' في 'doncha'."
+   },
+   {
+    "full": "What have you got in that bag?",
+    "fast": "Whatcha got in that bag?",
+    "ar": "ماذا تحمل في تلك الحقيبة؟",
+    "tipAr": "تُختصر عبارة 'What have you' في النطق اليومي السريع لتصبح 'whatcha'."
+   },
+   {
+    "full": "Is he ready for the interview?",
+    "fast": "Izzy ready for the interview?",
+    "ar": "هل هو مستعد للمقابلة؟",
+    "tipAr": "يسقط صوت الهاء من 'he' ويلتصق صوت الزاي بالكسرة فتُنطق الكلمتان معاً 'izzy'."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Item 2: 'بالمفتاح' in Arabic is padding not present in the English 'lock the front door'.",
+    "Item 5: 'من أجلي' is stiff translationese for 'for me' in this context; 'عني' or 'لي' is natural Arabic.",
+    "Item 10: 'ألا تتعرف على' is slightly clumsy for 'Don't you recognize'; 'ألم تعرف' or 'ألا تذكر' is idiomatic."
+   ]
+  }
+ ]
+}

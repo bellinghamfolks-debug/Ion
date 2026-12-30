@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "title": "Using Articles: A, An, and The",
+  "titleAr": "أدوات التعريف والتنكير: a وan وthe مقارنة باللغة العربية",
+  "level": "A2",
+  "arabicWay": "في اللغة العربية، تدل (الـ) على الشيء المعرّف، فنقول: قرأتُ الكتاب. وعند التنكير، نكتفي بالتنوين ولا نضع أداة منفصلة، فنقول: قرأتُ كتاباً. كما نستخدم (الـ) أيضاً مع الأسماء العامة والمجردة، فنقول مثلاً: العسل مفيد، أو: أحب القراءة.",
+  "englishWay": "في اللغة الإنجليزية، نستخدم the للشيء المحدد الذي يعرفه السامع، ونستخدم a مع الاسم المفرد النكرة الذي يبدأ بصوت ساكن، وan مع المفرد النكرة الذي يبدأ بصوت متحرك. والفرق الجوهري عن العربية هو أن الأسماء غير المعدودة أو صيغ الجمع لا تأخذ أي أداة إطلاقاً عند الحديث عنها بوجه عام، فلا نضع the قبل كلمة مثل honey إلا إذا قصدنا عسلاً معيناً.",
+  "mistakes": [
+   {
+    "wrong": "I usually drink the tea after breakfast.",
+    "right": "I usually drink tea after breakfast.",
+    "whyAr": "عند الحديث عن المشروبات أو الأسماء غير المعدودة بوجه عام، لا نستخدم the كما نستخدم (الـ) في العربية."
+   },
+   {
+    "wrong": "My brother is engineer in a local company.",
+    "right": "My brother is an engineer in a local company.",
+    "whyAr": "الأسماء المفردة المعدودة التي تدل على المهن تحتاج دائماً أداة تنكير (an هنا لأن الكلمة تبدأ بصوت متحرك)، ولا يجوز تركها بلا أداة كما في العربية."
+   },
+   {
+    "wrong": "We waited for a hour outside the clinic.",
+    "right": "We waited for an hour outside the clinic.",
+    "whyAr": "نختار an لأن حرف h في كلمة hour صامت، والصوت الأول المنطوق متحرك، فالعبرة بالصوت لا بالحرف المكتوب."
+   },
+   {
+    "wrong": "The children need plenty of sleep to grow.",
+    "right": "Children need plenty of sleep to grow.",
+    "whyAr": "إذا قصدت الأطفال عموماً لا مجموعة محددة، يجب حذف the؛ فالجمع العام في الإنجليزية لا يأخذ أداة تعريف."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you pass me the salt, please?",
+    "ar": "هل يمكنك أن تناولني الملح من فضلك؟"
+   },
+   {
+    "en": "She bought an umbrella because rain was forecast.",
+    "ar": "اشترت مظلة لأن الأرصاد توقعت هطول المطر."
+   },
+   {
+    "en": "Fresh milk doesn't stay good for very long.",
+    "ar": "لا يبقى الحليب الطازج صالحاً لفترة طويلة."
+   },
+   {
+    "en": "There's a strange noise coming from the engine.",
+    "ar": "هناك صوت غريب يصدر من المحرك."
+   },
+   {
+    "en": "Bicycles are much cheaper to repair than cars.",
+    "ar": "إصلاح الدراجات الهوائية أرخص بكثير من إصلاح السيارات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Salma has ____ brother and two sisters.",
+    "choices": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "a",
+    "why": "نستخدم a قبل الاسم المفرد النكرة الذي يبدأ بصوت ساكن بمعنى (واحد)."
+   },
+   {
+    "q": "What is ____ highest mountain in the world?",
+    "choices": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "the",
+    "why": "نستخدم the دائماً مع صيغة التفضيل العليا (highest) لأن الشيء يكون فريداً ومحدداً."
+   },
+   {
+    "q": "We were stuck in traffic for over ____ hour.",
+    "choices": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "an",
+    "why": "كلمة hour تبدأ بصوت متحرك لأن حرف h صامت، لذا نستخدم an."
+   },
+   {
+    "q": "Did you lock ____ front door before we left?",
+    "choices": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "the",
+    "why": "الباب الأمامي للمنزل شيء محدد ومعروف للطرفين، لذا نستخدم the."
+   },
+   {
+    "q": "My cousin is studying to become ____ engineer.",
+    "choices": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "an",
+    "why": "نستخدم an قبل أسماء المهن المفردة التي تبدأ بصوت متحرك."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Quiz 3 repeated the 'an hour' example already used in Mistake 3. Replaced it with a different vowel-sound example to ensure variety."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Sight-dependent wording in Example 1 ('on your right').",
+    "Multiple defensible answers in the quiz (e.g., 'a kitchen window' or 'a small hotel' are grammatically possible in the original sentences)."
+   ]
+  }
+ ]
+}

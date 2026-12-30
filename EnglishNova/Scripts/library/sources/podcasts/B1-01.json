@@ -1,0 +1,209 @@
+{
+ "doc": {
+  "title": "Turn Down the Volume",
+  "titleAr": "اخفض الصوت",
+  "lines": [
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Leave the radio off for one minute, please.",
+    "ar": "اتركي المذياع مطفأ لدقيقة واحدة من فضلك."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "We just entered the neighborhood, Walter. Why do you always cut the sound?",
+    "ar": "لقد دخلنا الحي للتو يا والتر. لمَ تخفض الصوت دائماً؟"
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Because I need to find house forty-four, and this street is confusing.",
+    "ar": "لأنني أحتاج إلى العثور على المنزل رقم أربعة وأربعين، وهذا الشارع مربك."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Lowering the volume won't help your vision. It's just a strange habit.",
+    "ar": "خفض الصوت لن يساعد بصرك. إنها مجرد عادة غريبة."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "It isn't about vision, Dalia. It clears my head.",
+    "ar": "الأمر لا يتعلق بالبصر يا داليا، بل يصفي ذهني."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Nonsense. Hearing a podcast doesn't block your eyes from reading numbers.",
+    "ar": "هذا هراء. الاستماع إلى بودكاست لا يمنع عينيك من قراءة الأرقام."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Your brain only has so much space for hard tasks.",
+    "ar": "دماغك يملك مساحة محدودة للمهام الصعبة."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Prove it, then.",
+    "ar": "أثبت ذلك إذاً."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Okay. Imagine you are standing in front of the post office downtown.",
+    "ar": "حسناً. تخيلي أنكِ تقفين أمام مكتب البريد في وسط المدينة."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Okay. I'm there.",
+    "ar": "حسناً. أنا هناك."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Now, turn left, walk two blocks, turn right, and picture the third shop.",
+    "ar": "الآن، استديري يساراً، وسيري لمسافة شارعين، ثم اتجهي يميناً، وتخيلي المتجر الثالث."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Easy. That's the old bakery.",
+    "ar": "هذا سهل. إنه المخبز القديم."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Now do the same from the train station, but listen to this.",
+    "ar": "افعلي الشيء نفسه الآن انطلاقاً من محطة القطار، لكن استمعي إلى هذا."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Wait, why are you playing that loud engine noise on your phone?",
+    "ar": "مهلاً، لمَ تشغل صوت هذا المحرك الصاخب من هاتفك؟"
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "Picture the station. Turn right, take the second left, then cross diagonally.",
+    "ar": "تخيلي المحطة. اتجهي يميناً، ثم خذي المنعطف الثاني يساراً، واعبري بشكل مائل."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Hold on... turn right... no, stop that audio!",
+    "ar": "لحظة... أتجه يميناً... لا، أوقف هذا الصوت!"
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "What happened?",
+    "ar": "ماذا حدث؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "I lost the map in my head. The noise felt like it crowded my thoughts.",
+    "ar": "فقدت الخريطة في ذهني. شعرت وكأن الضجيج يزاحم أفكاري."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "That is your working memory. You can't process a complex route and ignore loud sounds at the same time.",
+    "ar": "هذه هي ذاكرتك العاملة. لا يمكنك معالجة مسار معقد وتجاهل الأصوات الصاخبة في الوقت نفسه."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "I hate to admit it, but you are right. The noise just pushed the directions out.",
+    "ar": "أكره الاعتراف بذلك، لكنك على حق. لقد طرد الضجيج الاتجاهات تماماً."
+   },
+   {
+    "speaker": "Walter",
+    "voice": "us-male",
+    "text": "So my radio habit makes sense. Anyway, we can stop here. House forty-four is on your side.",
+    "ar": "إذاً عادتي مع المذياع منطقية. على أي حال، يمكننا التوقف هنا. المنزل رقم أربعة وأربعين في جهتك."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "young-female",
+    "text": "Great. I am opening my door. Let's grab the bags and go inside.",
+    "ar": "ممتاز. سأفتح بابي. لنأخذ الحقائب وندخل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Walter want the radio turned off?",
+    "choices": [
+     "He wanted to concentrate on finding a specific house number.",
+     "The podcast hosts were speaking too quickly for him to follow.",
+     "Dalia asked him for complete silence so she could make a phone call."
+    ],
+    "answer": "He wanted to concentrate on finding a specific house number.",
+    "why": "أراد والتر إطفاء المذياع لأنه كان يحاول التركيز للوصول إلى المنزل رقم أربعة وأربعين في شارع مربك."
+   },
+   {
+    "q": "What happened when Walter played the loud noise during Dalia's test?",
+    "choices": [
+     "She answered correctly after taking extra time to think.",
+     "She lost her mental map and could not follow the directions.",
+     "She refused to participate until Walter chose a different route."
+    ],
+    "answer": "She lost her mental map and could not follow the directions.",
+    "why": "شوش الضجيج العالي أفكار داليا، مما جعلها تفقد مسار الخريطة التي رسمتها في مخيلتها."
+   },
+   {
+    "q": "According to the conversation, why do loud sounds affect navigation?",
+    "choices": [
+     "Sound waves directly reduce the sharpness of human vision.",
+     "Loud volume causes drivers to turn their steering wheels too quickly.",
+     "The brain has limited working memory for difficult spatial tasks."
+    ],
+    "answer": "The brain has limited working memory for difficult spatial tasks.",
+    "why": "أوضح والتر أن سعة الذاكرة العاملة محدودة، والضجيج يزاحم الجهد المطلوب لتخيل ومعالجة الاتجاهات."
+   }
+  ],
+  "words": [
+   {
+    "en": "confusing",
+    "ar": "مربك"
+   },
+   {
+    "en": "habit",
+    "ar": "عادة"
+   },
+   {
+    "en": "working memory",
+    "ar": "الذاكرة العاملة"
+   },
+   {
+    "en": "diagonally",
+    "ar": "بشكل مائل"
+   },
+   {
+    "en": "process",
+    "ar": "يعالج"
+   },
+   {
+    "en": "ignore",
+    "ar": "يتجاهل"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Used literal Arabic 'تم' for simple verb.",
+    "Lecturer/prompter dialogue chain with 'Exactly' at the end.",
+    "Sight-dependent wording 'turn around' and 'I see it'.",
+    "Word list included 'concentrate' which was not in the text."
+   ]
+  }
+ ]
+}

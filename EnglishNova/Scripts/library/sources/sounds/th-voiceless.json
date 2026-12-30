@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "Pronouncing the Voiceless TH Sound (as in \"Think\")",
+  "titleAr": "نطق صوت TH في مثل think وتمييزه عن S وT",
+  "howAr": [
+   "ضع طرف لسانك برفق بين أسنانك العلوية والسفلية بحيث يبرز قليلاً جداً إلى الخارج.",
+   "انفخ الهواء بسلاسة واستمرار من بين لسانك وأسنانك، دون أن تحبسه تماماً.",
+   "دع الأوتار الصوتية في راحة؛ هذا الصوت عبارة عن هواء صافٍ دون اهتزاز في الحنجرة، وهو تماماً مثل حرف الثاء في العربية الفصحى.",
+   "تجنب سحب لسانك خلف أسنانك العلوية كي لا ينقلب الصوت إلى سين (S).",
+   "احذر من ضغط لسانك بقوة على الحنك لقطع الهواء فجأة، لأن ذلك يحوله إلى تاء (T)."
+  ],
+  "testAr": "ضع إصبع السبابة أمام شفتيك مباشرة وانطق الصوت باستمرار: ينبغي أن تشعر بتيار هواء خفيف ودافئ يلامس إصبعك دون انقطاع، مع لمس حنجرتك باليد الأخرى للتأكد من عدم وجود أي اهتزاز.",
+  "pairs": [
+   {
+    "a": "think",
+    "b": "sink",
+    "aAr": "يفكر",
+    "bAr": "يغرق"
+   },
+   {
+    "a": "thick",
+    "b": "sick",
+    "aAr": "سميك",
+    "bAr": "مريض"
+   },
+   {
+    "a": "thin",
+    "b": "tin",
+    "aAr": "نحيف",
+    "bAr": "قصدير"
+   },
+   {
+    "a": "three",
+    "b": "tree",
+    "aAr": "ثلاثة",
+    "bAr": "شجرة"
+   },
+   {
+    "a": "thought",
+    "b": "taught",
+    "aAr": "اعتقد",
+    "bAr": "علّم"
+   },
+   {
+    "a": "theme",
+    "b": "team",
+    "aAr": "فكرة رئيسية",
+    "bAr": "فريق"
+   },
+   {
+    "a": "path",
+    "b": "pass",
+    "aAr": "مسار",
+    "bAr": "يمر"
+   },
+   {
+    "a": "mouth",
+    "b": "mouse",
+    "aAr": "فم",
+    "bAr": "فأر"
+   },
+   {
+    "a": "math",
+    "b": "mass",
+    "aAr": "رياضيات",
+    "bAr": "كتلة"
+   },
+   {
+    "a": "thank",
+    "b": "tank",
+    "aAr": "يشكر",
+    "bAr": "خزان"
+   }
+  ],
+  "words": [
+   "thumb",
+   "author",
+   "healthy",
+   "north",
+   "breath",
+   "thirsty",
+   "tooth",
+   "birthday",
+   "fourth",
+   "method"
+  ],
+  "sentences": [
+   "My fourth tooth came loose on Thursday.",
+   "Did you thank Arthur for fixing the bathroom sink?",
+   "Three thousand pounds is way too much for a used truck.",
+   "We need thirty thick blankets for the winter shelter.",
+   "Throw the thin cloth in the trash.",
+   "If you feel thirsty, grab a healthy drink from the kitchen."
+  ],
+  "twister": "Thirty thirsty athletes threw three thick ropes across the path."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Doubtful claim about habits taking 30 days to build (science suggests an average of 66 days).",
+    "Some Arabic translations in the pairs were dictionary-style with 'or' instead of a single precise word.",
+    "Sentence structures lacked variety (mostly basic statements)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "Pronouncing W and V",
+  "titleAr": "التمييز بين صوتي W و V",
+  "howAr": [
+   "لنطق صوت W: ضم شفتيك إلى الأمام في شكل دائري ضيق كما في حرف الواو العربي، مع إبقاء الأسنان بعيدة تماماً عن الشفتين.",
+   "أخرج الهواء مع تشغيل أوتارك الصوتية ليهتز حلقك بينما تفتح شفتيك باتجاه الصوت التالي.",
+   "لنطق صوت V: ضع أطراف أسنانك الأمامية العلوية برفق على الحافة الداخلية لشفتك السفلية، كما تفعل تماماً في حرف الفاء.",
+   "أخرج الهواء مع تشغيل الصوت في حنجرتك لتحصل على طنين مستمر واهتزاز واضح بين شفتك السفلية وأسنانك.",
+   "تذكر: صوت W يعتمد على ضم الشفتين فقط دون ملامسة الأسنان، بينما صوت V يتطلب احتكاك الأسنان بالشَّفة السفلية."
+  ],
+  "testAr": "ضع طرف سبابتك بخفة على شفتك السفلية وأصابع يدك الأخرى على مقدمة حنجرتك: عند نطق صوت W ستتحرك شفتك للأمام دون أن تلمس أسنانك إصبعك، بينما عند نطق V ستشعر بأسنانك تضغط على الشفة ويهتز إصبعك مع صوت الطنين.",
+  "pairs": [
+   {
+    "a": "wet",
+    "b": "vet",
+    "aAr": "مبتل",
+    "bAr": "طبيب بيطري"
+   },
+   {
+    "a": "west",
+    "b": "vest",
+    "aAr": "غرب",
+    "bAr": "سترة"
+   },
+   {
+    "a": "went",
+    "b": "vent",
+    "aAr": "ذهب",
+    "bAr": "فتحة تهوية"
+   },
+   {
+    "a": "wary",
+    "b": "vary",
+    "aAr": "حذر",
+    "bAr": "يتفاوت"
+   },
+   {
+    "a": "worse",
+    "b": "verse",
+    "aAr": "أسوأ",
+    "bAr": "بيت شعر"
+   },
+   {
+    "a": "wiper",
+    "b": "viper",
+    "aAr": "ممسحة",
+    "bAr": "أفعى"
+   },
+   {
+    "a": "wail",
+    "b": "veil",
+    "aAr": "عويل",
+    "bAr": "حجاب"
+   },
+   {
+    "a": "wheel",
+    "b": "veal",
+    "aAr": "عجلة",
+    "bAr": "لحم عجل"
+   },
+   {
+    "a": "wow",
+    "b": "vow",
+    "aAr": "صيحة تعجب",
+    "bAr": "عهد"
+   },
+   {
+    "a": "wane",
+    "b": "vane",
+    "aAr": "تضاؤل",
+    "bAr": "دوارة رياح"
+   }
+  ],
+  "words": [
+   "voice",
+   "water",
+   "travel",
+   "winter",
+   "silver",
+   "window",
+   "glove",
+   "reward",
+   "valley",
+   "forward"
+  ],
+  "sentences": [
+   "Victor wore a warm woolen vest during his visit to the valley.",
+   "Keep the wipers running on the windshield whenever the wet weather worsens.",
+   "Can you move that heavy wooden wardrobe away from the wall vent?",
+   "Several visitors waited in the village square while the river water rose.",
+   "Our travel guide warned everyone to watch out for venomous vipers in the woods.",
+   "Even with violent winds outside, we drove forward without any fear."
+  ],
+  "twister": "Valerie washed twenty velvet vests with warm water."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "The pair went/vent used a past tense verb translated as a past verb, conflicting with the requirement for present third-person verb forms in vocabulary entries.",
+    "'ventilation vent' in sentence 3 was redundant phrasing."
+   ]
+  }
+ ]
+}

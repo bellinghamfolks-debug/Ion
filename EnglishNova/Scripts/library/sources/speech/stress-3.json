@@ -1,0 +1,112 @@
+{
+ "doc": {
+  "title": "Sentence Stress: Content Words",
+  "titleAr": "نبر الجملة: كلمات المحتوى",
+  "introAr": "في اللغة الإنجليزية، تنال الكلمات ذات المعنى الأساسي، مثل الأسماء والأفعال والصفات، النصيب الأكبر من نبرة الصوت وتُسمّى كلمات المحتوى. في المقابل، تُنطق الكلمات الوظيفية كحروف الجر والضمائر بصوت أخف وسرعة أكبر دون تشديد. يساعدك إدراك هذا التناغم بين الشدة والخفة على فهم الإيقاع الطبيعي للكلام وتحدث الإنجليزية بوضوح وثقة.",
+  "items": [
+   {
+    "text": "Mona lost her wallet.",
+    "stress": "WALlet",
+    "tune": "fall",
+    "ar": "فقدت منى محفظتها.",
+    "tipAr": "تحمل الأسماء المعنى المحوري في الجملة، لذا تنال كلمة 'wallet' النبر الأقوى على مقطعها الأول مع هبوط النغمة في ختام الجملة التقريرية."
+   },
+   {
+    "text": "Could you pass the salt, please?",
+    "stress": "SALT",
+    "tune": "rise",
+    "ar": "هل يمكنك أن تُناولني الملح من فضلك؟",
+    "tipAr": "في الأسئلة المهذبة للطلب، يرتفع الصوت عند النهاية وتبرز كلمة 'salt' بوصفها الاسم المحوري المقصود."
+   },
+   {
+    "text": "Don't touch that hot pan!",
+    "stress": "PAN",
+    "tune": "fall",
+    "ar": "لا تلمس هذه المقلاة الساخنة!",
+    "tipAr": "في جمل التحذير، تبرز كلمات المحتوى كالنهي والصفة والموصوف، وتستقر الشدة الختامية على الاسم 'pan' مع هبوط النبرة."
+   },
+   {
+    "text": "Our train leaves at midnight.",
+    "stress": "MIDnight",
+    "tune": "fall",
+    "ar": "ينطلق قطارنا في منتصف الليل.",
+    "tipAr": "الكلمات الدالة على الزمان والمكان من كلمات المحتوى، ونبر كلمة 'midnight' يقع على مقطعها الأول."
+   },
+   {
+    "text": "Why did Tariq cancel his appointment?",
+    "stress": "apPOINTment",
+    "tune": "fall",
+    "ar": "لماذا ألغى طارق موعده؟",
+    "tipAr": "في أسئلة أدوات الاستفهام، تهبط النبرة تدريجياً وتتركز الشدة في المقطع الأوسط من كلمة 'appointment'."
+   },
+   {
+    "text": "If it rains, we'll stay inside.",
+    "stress": "inSIDE",
+    "tune": "fall",
+    "ar": "إذا أمطرت، سنبقى بالداخل.",
+    "tipAr": "تبقى الضمائر والأفعال المساعدة خفيفة وسريعة، بينما ينال ظرف المكان 'inside' النبر الأساسي على مقطعه الثاني."
+   },
+   {
+    "text": "Did you bake this fresh bread?",
+    "stress": "BREAD",
+    "tune": "rise",
+    "ar": "هل خبزت هذا الخبز الطازج؟",
+    "tipAr": "يرتفع الصوت بنبرة صاعدة في الأسئلة التي ننتظر فيها تأكيداً بنعم أو لا، وتبرز كلمة 'bread'."
+   },
+   {
+    "text": "Turn left at the bridge.",
+    "stress": "BRIDGE",
+    "tune": "fall",
+    "ar": "انعطف يساراً عند الجسر.",
+    "tipAr": "في إعطاء الاتجاهات، تُشدد كلمات التوجيه وأسماء المعالم، بينما تمر الكلمات الوظيفية مثل 'at' و'the' بخفة ودون نبر."
+   },
+   {
+    "text": "That soup tastes delicious!",
+    "stress": "deLIcious",
+    "tune": "rise-fall",
+    "ar": "هذا الحساء لذيذ حقاً!",
+    "tipAr": "تُستخدم نغمة الصعود فالهبوط للتعجب وإظهار الإعجاب الشديد، مع تركيز النبر على المقطع الثاني من كلمة 'delicious'."
+   },
+   {
+    "text": "Sami bought a warm coat.",
+    "stress": "COAT",
+    "tune": "fall",
+    "ar": "اشترى سامي معطفاً دافئاً.",
+    "tipAr": "تنال الصفة والاسم النبر لأنهما كلمتا محتوى، وتستقر الشدة الختامية على الاسم 'coat' مع هبوط النغمة في ختام الجملة."
+   },
+   {
+    "text": "Can the mechanic fix this broken wheel?",
+    "stress": "WHEEL",
+    "tune": "rise",
+    "ar": "هل يستطيع الميكانيكي إصلاح هذه العجلة المكسورة؟",
+    "tipAr": "يتصاعد الصوت في الأسئلة التي تبدأ بفعل مساعد وتُجاب بنعم أو لا، وتبرز كلمة 'wheel' في ختام السؤال."
+   },
+   {
+    "text": "Her speech was incredibly moving!",
+    "stress": "MOVing",
+    "tune": "rise-fall",
+    "ar": "كانت كلمتها مؤثرة للغاية!",
+    "tipAr": "تُستخدم نغمة الصعود فالهبوط للتعبير عن التأثر العاطفي، مع تركيز النبر على المقطع الأول من 'moving'."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "In item 1, 'house keys' is a compound noun where primary stress falls on 'HOUSE', not 'keys'. Stressed item replaced with 'wallet' to maintain clear final content-word stress.",
+    "In item 3, 'هذا المقلى' in Arabic is unnatural; corrected to feminine 'هذه المقلاة'.",
+    "In item 10, 'No, I bought the blue shirt' suggests contrastive stress rather than standard content-word stress; replaced with an unambiguous declarative statement."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "In 'winter coat', 'winter' is a noun adjunct in a compound noun, placing primary stress on 'WINter' rather than 'coat'.",
+    "Disyllabic prepositions like 'after' carry lexical stress and do not have weak forms; replaced with 'at' to demonstrate genuinely unstressed functional words."
+   ]
+  }
+ ]
+}

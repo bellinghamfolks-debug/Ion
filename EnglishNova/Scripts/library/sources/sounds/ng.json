@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "The NG Sound versus N Plus G",
+  "titleAr": "صوت NG الأنفي مقارنة بصوت N مع G",
+  "howAr": [
+   "ارفع مؤخرة لسانك لتلتصق بسقف الحلق الرخو في أقصى الفم من الخلف، تماماً كما تتهيأ لنطق الكاف.",
+   "أبقِ طرف لسانك مسترخياً في الأسفل خلف أسنانك السفلية، ولا ترفعه إلى سقف الفم كما تفعل مع النون العادية.",
+   "أخرج الهواء والاهتزاز الصوتي من أنفك بالكامل، لأن مجرى الهواء من الفم مغلق بمؤخرة اللسان.",
+   "أوقف الصوت بهدوء دون أن تفصل لسانك فجأة، وتجنب نطق حرف الجيم غير المعطشة في نهايته في كلمات مثل sing.",
+   "في الكلمات التي تتطلب صوتاً مزدوجاً مثل finger، افتح مؤخرة اللسان بعد الغنة لتسمع دفعة الجيم الصريحة."
+  ],
+  "testAr": "ضع سبابتك برفق على جانب أنفك؛ ستشعر باهتزاز واضح أثناء نطق الصوت. إذا أغلقت أنفك بيدك فجأة سينقطع الصوت تماماً، وهذا يؤكد خروج الهواء من الأنف لا من الفم.",
+  "pairs": [
+   {
+    "a": "singer",
+    "b": "finger",
+    "aAr": "مغنٍّ",
+    "bAr": "إصبع"
+   },
+   {
+    "a": "hanger",
+    "b": "anger",
+    "aAr": "علّاقة",
+    "bAr": "غضب"
+   },
+   {
+    "a": "ringer",
+    "b": "linger",
+    "aAr": "قارِع الجرس",
+    "bAr": "يتمهّل"
+   },
+   {
+    "a": "long",
+    "b": "longer",
+    "aAr": "طويل",
+    "bAr": "أطول"
+   },
+   {
+    "a": "strong",
+    "b": "stronger",
+    "aAr": "قوي",
+    "bAr": "أقوى"
+   },
+   {
+    "a": "young",
+    "b": "younger",
+    "aAr": "صغير السن",
+    "bAr": "أصغر سناً"
+   },
+   {
+    "a": "thing",
+    "b": "thin",
+    "aAr": "شيء",
+    "bAr": "رفيع"
+   },
+   {
+    "a": "wing",
+    "b": "win",
+    "aAr": "جناح",
+    "bAr": "يفوز"
+   },
+   {
+    "a": "rang",
+    "b": "ran",
+    "aAr": "رنّ",
+    "bAr": "ركض"
+   },
+   {
+    "a": "sung",
+    "b": "sun",
+    "aAr": "مُغنّى",
+    "bAr": "شمس"
+   }
+  ],
+  "words": [
+   "sing",
+   "ring",
+   "wing",
+   "song",
+   "long",
+   "king",
+   "hang",
+   "bring",
+   "spring",
+   "young"
+  ],
+  "sentences": [
+   "Bring that long piece of string so we can tie the box.",
+   "Nothing went wrong during our morning training session.",
+   "Listen to the birds singing high up in the tall trees.",
+   "Hang your winter coat in the hall before coming inside.",
+   "Grandmother lost her gold ring while working in the garden.",
+   "The young runner finished first without feeling any pain."
+  ],
+  "twister": "Young kings bring long rings every spring."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "In pair 1, 'مُنشد' is overly formal for 'singer'; 'مغنٍّ' is the standard primary meaning.",
+    "In pair 7, 'singing' is translated as 'إنشاد' rather than the natural verbal noun 'الغناء'."
+   ]
+  }
+ ]
+}

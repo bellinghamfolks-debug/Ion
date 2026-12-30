@@ -1,0 +1,223 @@
+semester|chunkAr=الفصل الدراسي الخريفي
+creepy|ar=مخيف، مقشعر للأبدان|chunkAr=صوت مخيف|exAr=صدر صوت مخيف من القبو بعد منتصف الليل.
+immigrant|ar=مهاجر (إلى بلد)|ex=My neighbor is an immigrant from South Korea.|exAr=جاري مهاجر من كوريا الجنوبية.|chunk=a recent immigrant|chunkAr=مهاجر حديث الوصول
+intermediate|ar=متوسط (المستوى)
+invention|exAr=كانت المطبعة اختراعًا ذكيًا غيّر مجرى التاريخ البشري.
+magnificent|ar=بديع، رائع الجمال|chunkAr=إطلالة بديعة|exAr=توقفنا على الجسر لنتأمل الإطلالة البديعة.
+container|ar=وعاء، حاوية
+mineral|ex=Calcium is an essential mineral for strong bones.
+reject|ar=يرفض (رفضًا قاطعًا)
+tin|ar=صفيح، علبة معدنية
+bounce|chunk=bounce off the wall|chunkAr=يرتد عن الجدار|ex=The ball bounced off the wall and rolled into the street.|exAr=ارتدت الكرة عن الجدار وتدحرجت إلى الشارع.
+confusing|chunk=confusing instructions|chunkAr=تعليمات مربكة|ex=The instructions were so confusing that nobody could follow them.|exAr=كانت التعليمات مربكة جدًا حتى لم يستطع أحد اتباعها.
+diving|chunk=go diving|chunkAr=يذهب للغوص|ex=We went diving in the Red Sea last summer.|exAr=ذهبنا للغوص في البحر الأحمر الصيف الماضي.
+ferry|ar=عبّارة|chunk=take the ferry|chunkAr=يركب العبّارة|ex=We took the ferry across the bay.|exAr=ركبنا العبّارة لنعبر الخليج.
+instructor|ar=مدرب، معلم مهارة|chunk=a driving instructor|chunkAr=مدرب قيادة|ex=My driving instructor is very patient.|exAr=مدرب القيادة الذي يعلمني صبور جدًا.
+liar|ar=كذّاب|chunk=call someone a liar|chunkAr=يصف شخصًا بأنه كذّاب|ex=He called me a liar in front of everyone.|exAr=وصفني بالكذّاب أمام الجميع.
+warn|ar=يحذر|ex=The police warned drivers about thick fog in the mountains.|exAr=حذرت الشرطة السائقين من ضباب كثيف في الجبال.
+workout|ex=I feel full of energy after a morning workout.|exAr=أشعر بنشاط كبير بعد تمرين الصباح.
+advisor|ar=مستشار
+disappointment|exAr=ظهرت على وجهه خيبة أمل عميقة عندما أُلغيت الرحلة.
+disk|ar=قرص (تخزين)
+insert|ar=يُدخل
+behave|ex=Please behave well while our guests are here.|exAr=أرجو أن تتصرف بأدب أثناء وجود ضيوفنا.
+drone|chunkAr=يشغّل طائرة مسيّرة|ar=طائرة مسيّرة (درون)|exAr=يشغّل المزارعون طائرة مسيّرة لتفقد حقول القمح الكبيرة.
+inspire|ex=A good story can inspire students to read more.|exAr=يمكن للقصة الجيدة أن تلهم الطلاب ليقرؤوا أكثر.
+kindly|ar=بلطف، من فضلك (رسمية)|chunk=smile kindly|chunkAr=يبتسم بلطف|ex=The nurse smiled kindly at the frightened child.|exAr=ابتسمت الممرضة بلطف للطفل الخائف.
+kindness|ar=لطف، إحسان|chunkAr=لفتة لطيفة|exAr=كانت مساعدة الطائر المصاب لفتة لطيفة.
+expectation|chunkAr=يلبي التوقعات|ex=The new hotel did not meet our expectations.|exAr=لم يلبِّ الفندق الجديد توقعاتنا.
+honesty|ar=صدق، أمانة|chunk=appreciate his honesty|chunkAr=يقدّر صدقه|ex=I appreciate your honesty, even when it hurts.|exAr=أقدّر صدقك حتى عندما يكون مؤلمًا.
+injection|ar=حقنة|chunk=give an injection|chunkAr=يعطي حقنة|ex=The nurse gave me an injection in my arm.|exAr=أعطتني الممرضة حقنة في ذراعي.
+neat|ar=مرتب، أنيق
+pal|ar=صديق (غير رسمية)
+skinny|exAr=قال الطبيب إن أخي الأصغر نحيف أكثر من اللازم.|ex=The doctor said my younger brother is too skinny.
+sore|ar=موجوع، ملتهب|chunkAr=عضلات موجوعة
+steep|exAr=يجد راكبو الدراجات صعوبة في صعود هذه التلة الشديدة الانحدار.
+straw|ar=شفاطة، قش|chunk=drink through a straw|chunkAr=يشرب بشفاطة|ex=She drank her juice through a straw.|exAr=شربت عصيرها بشفاطة.
+bump|ar=مطب، نتوء
+construct|ar=يشيّد، يبني (رسمية)
+lawn|ar=عشب الحديقة|chunkAr=يقص عشب الحديقة|exAr=يقص الجيران عشب حدائقهم عادة صباح السبت.
+satisfy|ar=يُرضي، يستوفي|chunk=satisfy a customer|chunkAr=يُرضي زبونًا|ex=It is impossible to satisfy every customer.|exAr=من المستحيل إرضاء كل زبون.
+sensible|ar=عاقل، معقول|chunkAr=قرار عاقل|exAr=كان أخذ سترة إضافية قرارًا عاقلًا.|ex=Taking an extra jacket was a sensible decision.
+berry|chunkAr=يقطف التوت البري
+bullying|exAr=تطبّق مدرستنا قواعد صارمة ضد التنمر.
+portable|ex=Take a portable charger with you on the trip.|exAr=خذ معك شاحنًا محمولًا في الرحلة.
+sweep|exAr=ساعدني في كنس الأرضية قبل وصول الضيوف.
+cheek|chunkAr=خدود متوردة|ex=She kissed her grandmother on the cheek.|exAr=قبّلت جدتها على خدها.|chunk=kiss her on the cheek|chunkAr=يقبّلها على خدها
+comedian|chunk=a famous comedian|chunkAr=ممثل كوميدي مشهور|ex=The comedian kept everyone laughing for two hours.|exAr=جعل الممثل الكوميدي الجميع يضحكون ساعتين.
+cooler|chunkAr=يجهّز صندوق تبريد|ex=We packed a cooler with ice and water bottles for the trip.|exAr=ملأنا صندوق تبريد بالثلج وزجاجات الماء للرحلة.
+employ|ar=يوظف (رسمية)
+puzzle|ar=أحجية، لغز|chunkAr=يحل الأحجية
+spa|chunk=spend a day at the spa|chunkAr=يقضي يومًا في المنتجع الصحي|ex=She relaxed at the hotel spa after a long week.|exAr=استرخت في المنتجع الصحي بالفندق بعد أسبوع طويل.
+tricky|ar=صعب، يحتاج إلى حذر|chunkAr=مشكلة صعبة|exAr=تبين أن إصلاح تلك الساعة القديمة مشكلة صعبة.|ex=Repairing that old clock turned out to be a tricky problem.
+ambitious|ar=طموح
+annoyed|ar=منزعج
+bargain|ar=صفقة رابحة، سلعة رخيصة|exAr=حصلت على صفقة رابحة في ذلك المكتب الخشبي المتين.
+brake|ar=مكبح، فرامل|chunkAr=يضغط على الفرامل|exAr=اضغط على الفرامل برفق قبل أن تنعطف.|ex=Step on the brake gently before you turn.
+frost|exAr=ألحق صقيع كثيف أضرارًا بأشجار البرتقال خلال الليل.
+hike|ar=مشي طويل في الطبيعة|exAr=لنخرج في جولة مشي طويلة قبل أن يشتد حر الظهيرة.
+messenger|ar=رسول، ساعٍ
+punish|chunk=punish a child|chunkAr=يعاقب طفلًا|ex=The school punished the boys who broke the window.|exAr=عاقبت المدرسة الأولاد الذين كسروا النافذة.
+cement|chunkAr=يخلط الإسمنت
+dull|ar=ممل، غير حاد|chunk=a dull movie|chunkAr=فيلم ممل|ex=The movie was so dull that I fell asleep.|exAr=كان الفيلم مملًا جدًا حتى إنني نمت.
+tense|ar=متوتر، مشدود
+vegan|ar=نباتي صِرف|ex=As a vegan, he avoids milk and eggs.|exAr=لأنه نباتي صِرف، يتجنب الحليب والبيض.
+junction|ar=تقاطع، ملتقى طرق
+spice|chunk=herbs and spices|chunkAr=أعشاب وبهارات|ex=Cinnamon is a spice used in many desserts.|exAr=القرفة من البهارات المستخدمة في حلويات كثيرة.
+swap|ar=يتبادل، يبدّل
+terrified|exAr=إنه مذعور من المرتفعات ويرفض الخروج إلى الشرفة.
+dial|ar=يطلب رقمًا (بالهاتف)|chunk=dial a number|chunkAr=يطلب رقمًا
+occupy|ar=يشغل (مكانًا)
+reunion|ar=لقاء بعد غياب، لمّ شمل|chunkAr=لقاء عائلي|exAr=اجتمع خمسون قريبًا في المزرعة في لقاء عائلي.
+satisfying|ar=مُرضٍ، مُشبِع
+educate|ar=يعلّم، يوعّي
+leisure|chunk=leisure time|chunkAr=وقت الفراغ|ex=What do you do in your leisure time?|exAr=ماذا تفعل في وقت فراغك؟
+mint|chunk=mint tea|chunkAr=شاي بالنعناع|ex=We drank mint tea after the meal.|exAr=شربنا الشاي بالنعناع بعد الوجبة.
+researcher|ar=باحث (علمي)
+amazed|ex=The doctors were amazed by the results.|exAr=كان الأطباء مندهشين من النتائج.
+ambition|ar=طموح|chunk=his main ambition|chunkAr=طموحه الأكبر|ex=Her main ambition is to run her own clinic.|exAr=طموحها الأكبر أن تدير عيادتها الخاصة.
+catalog|ar=كتالوج، دليل منتجات|chunkAr=يتصفح الكتالوج|exAr=يمكن للعملاء تصفح الكتالوج لمقارنة الأسعار.|ex=Customers can browse the catalog to compare prices.
+fountain|exAr=تجمع الأطفال حول نافورة المياه في الساحة ليتبردوا.
+hometown|ar=البلدة التي نشأ فيها المرء|chunk=visit my hometown|chunkAr=أزور بلدتي
+paste|ar=يلصق
+sack|ar=كيس كبير، شوال|chunkAr=شوال بطاطس|exAr=حمّل المزارع شوال بطاطس ثقيلًا على العربة الخشبية.
+terribly|ar=للغاية، جدًا
+thriller|ar=قصة أو فيلم تشويق|chunk=read a thriller|chunkAr=يقرأ رواية تشويق|ex=I stayed up past midnight to finish that thriller.|exAr=سهرت إلى ما بعد منتصف الليل لأنهي رواية التشويق تلك.
+chorus|ar=مقطع متكرر في أغنية|chunkAr=يغني المقطع المتكرر|exAr=شارك الحاضرون في غناء المقطع المتكرر.
+conclude|ar=يختم، يستنتج|chunkAr=يختم الاجتماع
+rack|ar=رفّ، علّاقة|chunkAr=علّاقة معاطف|exAr=علّق سترتك الرطبة على علّاقة المعاطف بجوار الباب.
+slope|ar=منحدر|chunk=a steep slope
+terrific|ar=رائع جدًا
+biography|ar=سيرة شخصية|chunkAr=يقرأ سيرة شخصية|exAr=قررت أن أقرأ سيرة ابن بطوطة.
+bury|chunk=bury in the sand|chunkAr=يدفن في الرمل
+fist|ar=قبضة اليد|chunkAr=يشدّ قبضته|ex=He clenched his fist when he heard the news.|exAr=شدّ قبضته عندما سمع الخبر.
+nursery|ar=حضانة أطفال
+sincerely|chunkAr=يعتذر بصدق
+corridor|ar=ممر (في مبنى)
+intersection|ar=تقاطع طرق (أمريكية)
+stressful|ar=مرهق للأعصاب|chunkAr=وظيفة مرهقة|exAr=العمل في الطوارئ وظيفة مرهقة للأعصاب.
+terrace|ar=شرفة، تراس
+backyard|ar=فناء خلفي، حديقة خلفية
+bully|ar=يتنمر على
+forehead|chunkAr=يلمس جبهتك
+informal|ar=غير رسمي
+messy|ar=فوضوي
+roast|ar=يشوي (في الفرن)
+appetite|chunk=lose my appetite|chunkAr=أفقد شهيتي
+swallow|exAr=اشرب بعض الماء ليساعدك على ابتلاع الحبة.
+antique|ar=قطعة أثرية، أنتيكة
+carnival|ar=كرنفال، مهرجان|chunk=the town carnival|chunkAr=كرنفال البلدة|ex=The children loved the rides at the town carnival.|exAr=أحب الأطفال الألعاب في كرنفال البلدة.
+dough|chunk=knead the dough|chunkAr=يعجن العجين|ex=Knead the dough for ten minutes.|exAr=اعجن العجين لمدة عشر دقائق.
+handbook|ar=دليل، كتيّب إرشادات
+lime|ar=ليمون أخضر
+lively|ar=حيوي، مفعم بالنشاط|ex=We had a lively discussion about football.|exAr=أجرينا نقاشًا مفعمًا بالحيوية عن كرة القدم.
+referee|ex=The match referee stopped play immediately.|exAr=أوقف حكم المباراة اللعب فورًا.
+sunlight|ex=Keep these plants out of direct sunlight.|exAr=أبقِ هذه النباتات بعيدًا عن ضوء الشمس المباشر.
+surf|ex=My cousin surfs big waves every summer.|exAr=يركب ابن عمي الأمواج العالية كل صيف.
+wheelchair|ex=The museum has a ramp for visitors who use a wheelchair.|exAr=في المتحف ممر مائل للزوار الذين يستخدمون كرسيًا متحركًا.
+builder|ar=بنّاء|chunkAr=يستعين ببنّاء
+gasoline|ar=بنزين (أمريكية)|chunkAr=ينفد منه البنزين|ex=We ran out of gasoline on the highway.|exAr=نفد منا البنزين على الطريق السريع.
+incomplete|chunk=an incomplete form|chunkAr=استمارة غير مكتملة|ex=The office rejected my form because it was incomplete.|exAr=رفض المكتب استمارتي لأنها غير مكتملة.
+porch|chunkAr=يجلس في الشرفة الأمامية
+tub|chunkAr=يملأ حوض الاستحمام
+yell|ar=يصرخ (بغضب)
+enthusiastic|ar=متحمس، شديد الاهتمام
+grill|exAr=لنشوِ الدجاج على الفحم للعشاء الليلة.
+heel|ar=كعب، عقب القدم
+paperwork|ar=معاملات ورقية|chunkAr=يملأ الأوراق المطلوبة|exAr=يرجى ملء الأوراق المطلوبة قبل مقابلة الطبيب.
+spill|ar=يسكب (دون قصد)
+teammate|chunk=pass to a teammate|chunkAr=يمرر إلى زميل
+afterward|ar=بعد ذلك
+cone|ar=مخروط، قمع|chunk=an ice cream cone|chunkAr=مخروط مثلجات|ex=The boy dropped his ice cream cone on the ground.|exAr=أسقط الولد مخروط المثلجات على الأرض.
+vanilla|chunk=vanilla ice cream|chunkAr=مثلجات الفانيليا|ex=I prefer vanilla ice cream to chocolate.|exAr=أفضل مثلجات الفانيليا على الشوكولاتة.
+humidity|ar=رطوبة
+sickness|ar=مرض (عام)|chunkAr=يقي من المرض
+toddler|ar=طفل بدأ يمشي|chunk=a busy toddler|chunkAr=طفل صغير كثير الحركة|ex=Our toddler runs around the house all day.|exAr=يركض طفلنا الصغير في أرجاء البيت طوال اليوم.
+zoom|ar=يكبّر الصورة، يقرّب|chunkAr=يقرّب الصورة إلى
+athletics|chunkAr=ينافس في ألعاب القوى|ex=She has competed in athletics since she was twelve.|exAr=تنافس في ألعاب القوى منذ كانت في الثانية عشرة.
+persuade|chunk=persuade him to stay
+rainfall|ex=Heavy rainfall flooded the main road this morning.
+tornado|ex=The family hid in the basement during the tornado.|exAr=اختبأت العائلة في القبو أثناء الإعصار القمعي.
+carpenter|chunkAr=يستعين بنجار|ex=We hired a carpenter to build shelves for the office.|exAr=استعنّا بنجار ليصنع رفوفًا للمكتب.
+coding|ar=برمجة، كتابة الأكواد
+competitor|ar=منافس
+cuisine|ar=مطبخ (أسلوب طهي)|chunk=Italian cuisine|chunkAr=المطبخ الإيطالي|ex=This restaurant is famous for its Moroccan cuisine.|exAr=يشتهر هذا المطعم بمطبخه المغربي.
+exhaust|ar=يُنهك، يستنفد|chunk=exhaust the players|chunkAr=يُنهك اللاعبين|ex=The long journey exhausted the children.|exAr=أنهكت الرحلة الطويلة الأطفال.
+homemade|chunk=homemade soup|chunkAr=حساء منزلي الصنع|ex=My grandmother serves homemade soup every winter.|exAr=تقدم جدتي حساءً منزلي الصنع كل شتاء.
+melody|ar=لحن|chunk=a sweet melody|chunkAr=لحن عذب|ex=She hummed a sweet melody while she worked.|exAr=دندنت لحنًا عذبًا وهي تعمل.
+rotten|ar=فاسد، متعفن|chunk=rotten eggs|chunkAr=بيض فاسد|ex=The kitchen smelled of rotten eggs.|exAr=كانت رائحة البيض الفاسد تملأ المطبخ.
+spoil|ar=يُفسد
+suburb|ar=ضاحية|exAr=اشتروا منزلًا في ضاحية هادئة بالقرب من شيكاغو.|chunkAr=ضاحية هادئة
+conductor|ar=محصّل التذاكر، قائد الأوركسترا
+explode|ar=ينفجر|chunk=explode suddenly|chunkAr=ينفجر فجأة|ex=The gas tank exploded suddenly during the fire.|exAr=انفجر خزان الغاز فجأة أثناء الحريق.
+font|ar=خط (الكتابة على الحاسوب)
+skeleton|ex=We studied a plastic model of the human skeleton.|exAr=درسنا نموذجًا بلاستيكيًا للهيكل العظمي البشري.
+sting|chunk=sting my hand|chunkAr=يلسع يدي|ex=A bee stung my hand in the garden.|exAr=لسعت نحلة يدي في الحديقة.
+thankfully|ar=لحسن الحظ (بارتياح)
+tick|ar=يدقّ (الساعة)
+tutorial|ex=I followed an online tutorial to fix my bike.|exAr=تابعت درسًا تعليميًا عبر الإنترنت لأصلح دراجتي.
+unpleasant|ar=مزعج، كريه
+definite|ar=قاطع، مؤكد
+greenhouse|ar=بيت زجاجي (للزراعة)|exAr=يزرعون الطماطم في البيت الزجاجي طوال الشتاء.|ex=They grow tomatoes in the greenhouse all winter.
+embarrassment|chunk=red with embarrassment|chunkAr=أحمر الوجه من الإحراج|ex=His face turned red with embarrassment.|exAr=احمرّ وجهه من الإحراج.
+jelly|ar=جيلي، هلام الفواكه|chunkAr=جيلي العنب|exAr=دهن جيلي العنب على شريحتي خبز محمص.
+lick|chunkAr=يلعق الملعقة|exAr=حاول الطفل أن يلعق المثلجات قبل أن تسيل.
+packet|ar=كيس صغير|ex=He opened a packet of seeds and planted them.|exAr=فتح كيس بذور صغيرًا وزرعها.
+seminar|ar=ندوة، حلقة دراسية|ex=I attended a seminar on starting a small business.|exAr=حضرت ندوة عن تأسيس مشروع صغير.
+viewer|ex=This documentary attracted millions of viewers.|exAr=جذب هذا الفيلم الوثائقي ملايين المشاهدين.
+accountant|ar=محاسب
+amusing|exAr=روى طارق قصة مسلية عن وظيفته الأولى.|ex=Tariq told an amusing story about his first job.
+crab|ex=We caught a crab in the shallow water.|exAr=اصطدنا سلطعونًا في المياه الضحلة.
+newsletter|chunkAr=يشترك في النشرة الإخبارية
+recycling|chunk=a recycling center|chunkAr=مركز إعادة التدوير|ex=We take our old newspapers to the recycling center.|exAr=نأخذ جرائدنا القديمة إلى مركز إعادة التدوير.
+boiling|ar=شديد الحرارة، مغليّ|chunk=boiling water|chunkAr=ماء مغلي|ex=Pour boiling water over the tea.|exAr=صب الماء المغلي على الشاي.
+butcher|chunk=the local butcher|chunkAr=جزار الحي|ex=We buy our meat from the local butcher.|exAr=نشتري اللحم من جزار الحي.
+greedy|ar=طماع، جشع
+screenshot|exAr=التقطت لقطة شاشة لجدول مواعيد القطارات.
+selfie|ar=صورة سيلفي|ex=She took a selfie with her friends at the party.|exAr=التقطت صورة سيلفي مع صديقاتها في الحفلة.|chunkAr=يلتقط صورة سيلفي
+baggage|ar=أمتعة (السفر)|chunkAr=يستلم أمتعته|chunk=collect his baggage|ex=We waited an hour to collect our baggage.|exAr=انتظرنا ساعة لنستلم أمتعتنا.
+compass|ex=He used a compass to find the way north.|exAr=استخدم بوصلة ليعرف طريق الشمال.
+frightened|ar=خائف، مذعور|ex=My son is still frightened of dogs.|exAr=ما زال ابني خائفًا من الكلاب.
+offline|ar=غير متصل بالإنترنت|chunk=work offline|chunkAr=يعمل دون اتصال|ex=This map app also works offline.|exAr=يعمل تطبيق الخرائط هذا أيضًا دون اتصال.|pos=adverb
+chili|exAr=جعلت إضافة المزيد من الفلفل الحار الحساء لاذعًا جدًا.
+supper|ar=عشاء (خفيف أو عائلي)
+torch|ar=شعلة، كشاف (بريطانية)
+whisper|chunk=whisper in my ear|chunkAr=يهمس في أذني|ex=She whispered something in my ear.|exAr=همست بشيء في أذني.
+notify|ar=يُخطر، يبلغ (رسمية)
+bleed|ex=His nose began to bleed heavily.|exAr=بدأ أنفه ينزف بشدة.
+vest|ar=صدرية، سترة بلا أكمام
+hallway|ar=ممر، ردهة
+knot|ar=عقدة
+razor|ar=شفرة حلاقة|chunk=a sharp razor|chunkAr=شفرة حلاقة حادة|ex=Be careful with that razor; it is very sharp.|exAr=احذر من شفرة الحلاقة تلك، فهي حادة جدًا.
+slogan|ar=شعار (عبارة دعائية)
+logo|ar=شعار (رسم)
+surfing|chunkAr=يذهب لركوب الأمواج|exAr=قررنا الذهاب لركوب الأمواج مبكرًا قبل أن يزدحم الشاطئ.
+backward|ex=He took a step backward to let her pass.|exAr=تراجع خطوة إلى الوراء ليدعها تمر.
+disadvantage|ar=عيب، سلبية
+energetic|ar=نشيط، مليء بالطاقة|ex=She is always energetic in the morning.|exAr=تكون دائمًا نشيطة في الصباح.
+hopeless|ex=The situation looked hopeless, but they did not give up.|exAr=بدا الوضع ميؤوسًا منه، لكنهم لم يستسلموا.
+adore|chunk=adore her children|chunkAr=تحب أطفالها حبًا شديدًا|ex=My nieces adore going to the zoo.|exAr=تعشق بنات أختي الذهاب إلى حديقة الحيوان.
+irregular|chunk=irregular verbs|chunkAr=أفعال شاذة|ar=غير منتظم، شاذ|ex=We have to learn the irregular verbs by heart.|exAr=علينا أن نحفظ الأفعال الشاذة عن ظهر قلب.
+stain|chunkAr=يزيل البقعة
+stylish|ar=أنيق، عصري
+whichever|ar=أيّ (من الخيارات)، أيًّا كان
+emphasize|ar=يشدد على، يؤكد
+flock|ar=سرب، قطيع
+helpless|ex=I felt completely helpless when my son was sick.|exAr=شعرت بعجز تام عندما كان ابني مريضًا.
+lastly|chunk=and lastly
+lipstick|ex=She put on lipstick before the party.|exAr=وضعت أحمر الشفاه قبل الحفلة.
+mustard|chunkAr=يضيف بعض الخردل
+scoop|ar=مغرفة، كرة (مثلجات)|chunk=a scoop of ice cream|chunkAr=كرة مثلجات|ex=I would like two scoops of ice cream, please.|exAr=أريد كرتين من المثلجات من فضلك.
+scrub|ar=يفرك (للتنظيف)
+wallpaper|chunk=new wallpaper|chunkAr=ورق جدران جديد|ex=We put new wallpaper in the living room.|exAr=وضعنا ورق جدران جديدًا في غرفة المعيشة.
+honeymoon|ex=They went to Morocco on their honeymoon.|exAr=ذهبا إلى المغرب في شهر العسل.
+jewel|ar=جوهرة|ex=The crown was covered with precious jewels.|exAr=كان التاج مغطى بجواهر ثمينة.
+navigate|ar=يجد طريقه، يتنقل
+rehearsal|ar=بروفة، تدريب قبل العرض|ex=The actors met for the final rehearsal last night.|exAr=اجتمع الممثلون للبروفة النهائية الليلة الماضية.
+scenery|chunkAr=يستمتع بالمناظر الطبيعية
+smoothly|ex=The first day of work went smoothly.|exAr=سار يوم العمل الأول بسلاسة.|chunk=go smoothly
+timer|ar=مؤقِّت
+caffeine|chunkAr=يتجنب الكافيين ليلًا
+frightening|ar=مخيف، مفزع|chunk=a frightening dream|chunkAr=حلم مخيف|ex=I had a frightening dream last night.|exAr=حلمت حلمًا مخيفًا الليلة الماضية.
+confuse|ex=These new road signs confuse many drivers.|exAr=تربك لافتات الطريق الجديدة هذه كثيرًا من السائقين.|chunk=confuse the drivers|chunkAr=يربك السائقين
+hashtag|ar=وسم، هاشتاق|ex=Use this hashtag when you post your photos.|exAr=استخدم هذا الوسم عندما تنشر صورك.

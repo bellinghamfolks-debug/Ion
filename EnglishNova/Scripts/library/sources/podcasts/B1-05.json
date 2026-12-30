@@ -1,0 +1,238 @@
+{
+ "doc": {
+  "title": "The First Crack",
+  "titleAr": "الفرقعة الأولى",
+  "lines": [
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Step back from that drum! Did you hear that sharp pop?",
+    "ar": "ابتعدي عن الأسطوانة! أسمعتِ تلك الفرقعة الحادة؟"
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "I heard it, but don't shut the roaster down.",
+    "ar": "سمعتها، لكن لا توقف المحمصة."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Another one just snapped. A belt must have broken inside the motor.",
+    "ar": "فرقعت واحدة أخرى للتو! لا بد أن حزاماً انقطع داخل المحرك."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "The motor is humming fine. Just feel the dry heat radiating off the steel.",
+    "ar": "صوت المحرك طبيعي تماماً. اشعر فقط بالحرارة الجافة المنبعثة من الفولاذ."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Yeah, my face is burning already. It feels like standing before an open furnace.",
+    "ar": "أجل، وجهي يلتهب بالفعل. كأننا نقف أمام فرن مفتوح."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Listen closely now. That's not metal snapping. It's dozens of tiny wooden clicks.",
+    "ar": "استمع باهتمام الآن؛ ليس هذا صوت انكسار معدن، بل عشرات النقرات الخشبية الدقيقة."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Wait, it's speeding up. It sounds just like popcorn in a pan.",
+    "ar": "مهلاً، الصوت يتسارع، كفرقعة الفشار في مقلاة تماماً."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Because that's basically what's happening inside.",
+    "ar": "لأن هذا ما يحدث بالداخل بالفعل."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "So the bearings aren't shattering?",
+    "ar": "أتقصدين أن المدحرجات لم تتحطم؟"
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Not even close. What does the digital thermometer read?",
+    "ar": "على الإطلاق. ما القراءة التي يشير إليها مقياس الحرارة الرقمي؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "It just hit two hundred degrees Celsius.",
+    "ar": "وصل للتو إلى مئتي درجة مئوية."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "That's the threshold where built-up steam bursts right through the bean.",
+    "ar": "هذا هو الحد الذي ينفجر عنده البخار المحبوس خارج الحبة."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Steam? Those raw beans felt like hard little pebbles when we poured them in.",
+    "ar": "بخار؟ بدت تلك الحبوب النيئة كالحصى الصلب الصغير حين سكبناها."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "They still hold moisture inside. It turns into steam, expands, and blows the cell walls apart.",
+    "ar": "ما زالت تحبس رطوبة في الداخل؛ تتحول إلى بخار يتمدد ويفجر جدران الخلايا."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "And that pressure makes this whole racket?",
+    "ar": "وهذا الضغط هو ما يُحدث كل هذه الجلبة؟"
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Roasters call it the first crack. It means the beans are finally expanding and roasting, not just drying.",
+    "ar": "يسميه المحمصون 'الفرقعة الأولى'. هذا يعني أن الحبوب تتمدد وتتحمص أخيراً، لا تجف فحسب."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "The pops are slowing down already. Just a few isolated clicks now.",
+    "ar": "بدأت الفرقعات تخف بالفعل، ولم يتبقَ سوى نقرات متفرقة."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Grab the release handle now, Vince. Pull it hard.",
+    "ar": "أمسك مقبض التفريغ الآن يا فينس، واجذبه بقوة."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Done! Wow, that warm, toasted smell just washed over the whole floor.",
+    "ar": "ها قد فتحتُه! يا لها من رائحة دافئة ومحمصة ملأت صالة التحميص كلها."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Hear them rushing out into the cooling tray?",
+    "ar": "أتسمع تدفقها السريع نحو حوض التبريد؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Thousands of warm beans hissing as the spinning arms push them over the cold air vents.",
+    "ar": "آلاف الحبوب الدافئة تَئِزّ وأذرع التدوير تدفعها فوق فتحات الهواء البارد."
+   },
+   {
+    "speaker": "Noor",
+    "voice": "young-female",
+    "text": "Sixty seconds more in that drum, and we would have pushed them into a dark, bitter roast.",
+    "ar": "لو بقيت ستين ثانية أخرى في الأسطوانة، لتحولت إلى درجة تحميص داكنة ومرة."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Let's check the roast profile before we weigh the second batch.",
+    "ar": "فلنراجع بيانات التحميص قبل أن نزن الدفعة الثانية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Vince initially think caused the loud snapping noise?",
+    "choices": [
+     "A broken motor belt",
+     "A cracked metal drum",
+     "An overheating electrical wire"
+    ],
+    "answer": "A broken motor belt",
+    "why": "ظن فينس في البداية أن الصوت الحاد ناتج عن انقطاع حزام في المحرك."
+   },
+   {
+    "q": "What makes the coffee beans crack during the roasting process?",
+    "choices": [
+     "Trapped steam expanding and bursting cell walls",
+     "Hot metal blades cutting the beans open",
+     "Cold air rushing suddenly into the drum"
+    ],
+    "answer": "Trapped steam expanding and bursting cell walls",
+    "why": "أوضحت نور أن الرطوبة المتبقية تتحول إلى بخار يتمدد ويفجر جدران خلايا الحبة."
+   },
+   {
+    "q": "Why did they dump the beans into the cooling tray immediately after the cracking slowed?",
+    "choices": [
+     "To avoid turning the batch into an overly dark roast",
+     "To protect the drum's motor from overheating",
+     "To allow cold water to wash away the bean husks"
+    ],
+    "answer": "To avoid turning the batch into an overly dark roast",
+    "why": "أوضحت نور أن بقاء الحبوب دقيقة إضافية في تلك الحرارة كان سينقلها إلى درجة تحميص داكنة ومرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "step back",
+    "ar": "ابتعد إلى الخلف"
+   },
+   {
+    "en": "speeding up",
+    "ar": "يتسارع"
+   },
+   {
+    "en": "slowing down",
+    "ar": "يتباطأ"
+   },
+   {
+    "en": "must have broken",
+    "ar": "لا بد أنه انكسر"
+   },
+   {
+    "en": "just like",
+    "ar": "تماماً مثل"
+   },
+   {
+    "en": "moisture",
+    "ar": "رطوبة"
+   },
+   {
+    "en": "check",
+    "ar": "يتحقق من"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Line 16 used the stock confirmation 'Exactly' in a classic lecturer-prompter pattern.",
+    "Line 23 ended on a moralizing wrap-up sentence ('Next time, I won't panic...').",
+    "Line 4 suggested placing a hand near an industrial hot air duct, which is an unnecessary burn hazard.",
+    "Arabic phrasing had minor stiffness ('المحامصون' instead of 'خبراء التحميص', and literal rendering in line 19)."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Factual error: Green coffee loses most water during the drying phase (100–160 °C); first crack at 200 °C is driven by the rapid expansion of remaining steam and pyrolysis gases breaking cell walls.",
+    "Factual exaggeration: An extra 60 seconds after first crack does not reduce beans to 'black embers' (charcoal); it advances them to a medium or dark roast.",
+    "Updated quiz question and vocabulary to align with the corrected factual lines."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Describing beans right after the first crack as 'dark' contradicts the roast level and Noor's following line about avoiding a dark roast.",
+    "Mentioning 'on the screen' relies unnecessarily on sight; reviewing the roast profile or log works better for blind listeners.",
+    "Literal Arabic rendering of 'Done!' as 'تم!' instead of natural phrasing like 'ها قد فتحتُه!'."
+   ]
+  }
+ ]
+}

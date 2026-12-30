@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Asking Questions with Do and Does",
+  "titleAr": "تكوين الأسئلة باستخدام Do و Does",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، نحوّل الجملة إلى سؤال بنبرة الصوت أو بإضافة أداة استفهام مثل 'هل' في بداية الجملة دون تغيير في شكل الفعل، مثل: 'هل تسكن قريباً من هنا؟' أو 'هل يحب أخوك القراءة؟'.",
+  "englishWay": "في اللغة الإنجليزية، لا نكتفي بتغيير نبرة الصوت لتكوين سؤال. في زمن المضارع البسيط، نحتاج إلى فعل مساعد في أول السؤال: نضع Do مع الضمائر I و you و we و they أو مع أسماء الجمع، ونضع Does مع المفرد الغائب he و she و it أو مع أي اسم مفرد. والأهم من ذلك أن الفعل الأساسي يعود دائماً إلى شكله المجرّد بدون أي إضافات مثل حرف s.",
+  "mistakes": [
+   {
+    "wrong": "Does your brother works in a hospital?",
+    "right": "Does your brother work in a hospital?",
+    "whyAr": "عند استخدام Does في السؤال، يجب أن يرجع الفعل الأساسي إلى أصله المجرّد (work) بدون حرف s، لأن أداة السؤال حملت علامة المفرد بالفعل."
+   },
+   {
+    "wrong": "Are you speak English?",
+    "right": "Do you speak English?",
+    "whyAr": "الفعل speak يعبّر عن نشاط عادي وليس صفة أو موقعاً، والأسئلة عن الأفعال العادية في الحاضر تحتاج إلى الفعل المساعد Do وليس Are."
+   },
+   {
+    "wrong": "You live near the university?",
+    "right": "Do you live near the university?",
+    "whyAr": "في القواعد السليمة، لا نكتفي بنبرة الصوت لتكوين السؤال، بل يجب وضع الفعل المساعد Do قبل الفاعل."
+   },
+   {
+    "wrong": "Do the manager know about the delay?",
+    "right": "Does the manager know about the delay?",
+    "whyAr": "الفاعل 'the manager' اسم مفرد، والاسم المفرد يحتاج إلى Does وليس Do في السؤال."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Do you need help with your luggage?",
+    "ar": "هل تحتاج إلى المساعدة في حمل حقائبك؟"
+   },
+   {
+    "en": "Where does your uncle buy these fresh oranges?",
+    "ar": "من أين يشتري عمك هذا البرتقال الطازج؟"
+   },
+   {
+    "en": "Do they deliver packages on Saturdays?",
+    "ar": "هل يوصلون الطرود أيام السبت؟"
+   },
+   {
+    "en": "Does this bus stop in front of the library?",
+    "ar": "هل تتوقف هذه الحافلة أمام المكتبة؟"
+   },
+   {
+    "en": "What time do we start tomorrow morning?",
+    "ar": "في أي ساعة نبدأ صباح الغد؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ your sister walk to school every morning?",
+    "choices": [
+     "Does",
+     "Do",
+     "Is"
+    ],
+    "answer": "Does",
+    "why": "الفاعل 'your sister' اسم مفرد، والفعل 'walk' فعل أساسي، لذا يبدأ السؤال بـ Does."
+   },
+   {
+    "q": "Where do you ____ your car keys?",
+    "choices": [
+     "keep",
+     "keeps",
+     "keeping"
+    ],
+    "answer": "keep",
+    "why": "بعد الفعل المساعد do يأتي الفعل دائماً مجرداً من أي إضافات."
+   },
+   {
+    "q": "____ your neighbors own that white van?",
+    "choices": [
+     "Do",
+     "Does",
+     "Are"
+    ],
+    "answer": "Do",
+    "why": "كلمة neighbors تدل على جمع، ونسأل عن الجمع باستخدام Do."
+   },
+   {
+    "q": "Does your father ____ coffee after dinner?",
+    "choices": [
+     "drink",
+     "drinks",
+     "drinking"
+    ],
+    "answer": "drink",
+    "why": "وجود Does في أول السؤال يفرض عودة الفعل الأساسي إلى صيغة المصدر دون حرف s."
+   },
+   {
+    "q": "Why ____ they close the store so early?",
+    "choices": [
+     "do",
+     "does",
+     "are"
+    ],
+    "answer": "do",
+    "why": "الضمير they ضمير جمع، ويتطلب استخدام الفعل المساعد do عند السؤال في المضارع البسيط."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Contradictory phrasing 'everyday formal conversation' in englishWay",
+    "Slightly unnatural Arabic translation for 'help with your luggage'",
+    "Inconsistent distractor type in Q4 (used past tense 'drank' instead of an 'ing' form to match Q2)"
+   ]
+  }
+ ]
+}

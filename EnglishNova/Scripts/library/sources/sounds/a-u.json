@@ -1,0 +1,108 @@
+{
+ "doc": {
+  "title": "Distinguishing Short A and Short U: Cat vs Cut",
+  "titleAr": "التمييز بين صوتي A القصير وU القصير: cat مقابل cut",
+  "howAr": [
+   "لصوت /æ/ في كلمة cat: افتح فمك باتساع واجعل فكك السفلي يهبط بوضوح، مع شد خفيف في زاويتي شفتيك نحو الجانبين.",
+   "ضع طرف لسانك ملامساً للأسنان السفلية من الداخل، واشعر بجسم اللسان مسطحاً ومتقدماً إلى الأمام في قاع الفم.",
+   "لصوت /ʌ/ في كلمة cut: أرخِ عضلات شفتيك ووجهك تماماً، وافتح فمك نصف فتحة فقط دون أي ابتسامة أو شد.",
+   "دع لسانك يسترخي في منتصف الفم دون أن يلامس الأسنان السفلية، واخرج الصوت قصيراً ومسترخياً مثل تنهيدة خفيفة.",
+   "ضع إصبعين أفقياً بين شفتيك: في صوت cat يتسع المجرى ليمر الإصبعان بارتياح، بينما في صوت cut يضيق ولا يتسع إلا لإصبع واحد تقريباً."
+  ],
+  "testAr": "ضع راحة يدك ملامسة لأسفل ذقنك: عندما تنطق كلمة cat تشعر بذقنك يهبط بقوة ليضغط على يدك، أما عند نطق cut فيهبط ذقنك مسافة قصيرة جداً ويبقى وجهك مسترخياً.",
+  "pairs": [
+   {
+    "a": "cat",
+    "b": "cut",
+    "aAr": "قطة",
+    "bAr": "يقص"
+   },
+   {
+    "a": "hat",
+    "b": "hut",
+    "aAr": "قبعة",
+    "bAr": "كوخ"
+   },
+   {
+    "a": "bat",
+    "b": "but",
+    "aAr": "خفاش",
+    "bAr": "لكن"
+   },
+   {
+    "a": "bag",
+    "b": "bug",
+    "aAr": "حقيبة",
+    "bAr": "حشرة"
+   },
+   {
+    "a": "fan",
+    "b": "fun",
+    "aAr": "مروحة",
+    "bAr": "متعة"
+   },
+   {
+    "a": "match",
+    "b": "much",
+    "aAr": "عود ثقاب",
+    "bAr": "كثير"
+   },
+   {
+    "a": "cap",
+    "b": "cup",
+    "aAr": "قبعة ذات حافة",
+    "bAr": "كوب"
+   },
+   {
+    "a": "ankle",
+    "b": "uncle",
+    "aAr": "كاحل",
+    "bAr": "عم"
+   },
+   {
+    "a": "rag",
+    "b": "rug",
+    "aAr": "خرقة",
+    "bAr": "سجادة أرضية"
+   },
+   {
+    "a": "track",
+    "b": "truck",
+    "aAr": "مسار",
+    "bAr": "شاحنة"
+   }
+  ],
+  "words": [
+   "black",
+   "lunch",
+   "stamp",
+   "dust",
+   "flat",
+   "jump",
+   "traffic",
+   "sunny",
+   "ladder",
+   "butter"
+  ],
+  "sentences": [
+   "Pack your lunch in that black backpack before we miss the bus.",
+   "Uncle Dan stepped off the track and slipped into the wet mud.",
+   "Did Jack drop a cup of butter on that flat rug?",
+   "Sam ran up the hill to catch his puppy.",
+   "The heavy truck crushed an empty tin can on the gravel.",
+   "Hurry inside, shut the front door, and hang your damp jacket here."
+  ],
+  "twister": "Dan dug a muddy track for his black truck."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Describing /ʌ/ as coming 'from the throat' (من الحلق) misleads Arabic speakers into pharyngealizing the vowel instead of keeping it central and relaxed.",
+    "Sentence 3 contained only /ʌ/ words and lacked /æ/ contrast words.",
+    "The translation 'قطعة قماش للتنظيف' for 'rag' is wordy and literal; 'خرقة' is standard and concise."
+   ]
+  }
+ ]
+}

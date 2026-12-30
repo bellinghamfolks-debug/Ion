@@ -1,0 +1,185 @@
+huge|A2|a|ضخم، هائل|a huge house|بيت ضخم|They live in a huge house with ten rooms.|يعيشون في بيت ضخم فيه عشر غرف.
+popular|A2|a|محبوب، رائج|popular with tourists|رائج بين السياح|This beach is popular with tourists.|هذا الشاطئ رائج بين السياح.
+heavy|A1|a|ثقيل|a heavy bag|حقيبة ثقيلة|This bag is too heavy for me.|هذه الحقيبة ثقيلة عليّ جدًا.
+thick|A2|a|سميك، كثيف|a thick book|كتاب سميك|She is reading a very thick book.|تقرأ كتابًا سميكًا جدًا.
+safe|A1|a|آمن|feel safe|يشعر بالأمان|I feel safe in this neighborhood.|أشعر بالأمان في هذا الحي.
+difficult|A1|a|صعب|a difficult question|سؤال صعب|That was a difficult question.|كان ذلك سؤالًا صعبًا.
+quick|A1|a|سريع|a quick answer|إجابة سريعة|I need a quick answer, please.|أحتاج إلى إجابة سريعة من فضلك.
+deep|A2|a|عميق|deep water|ماء عميق|Don't swim here; the water is deep.|لا تسبح هنا، فالماء عميق.
+daily|A2|a|يومي|daily life|الحياة اليومية|English is part of my daily life now.|صارت الإنجليزية جزءًا من حياتي اليومية.
+positive|A2|a|إيجابي|a positive attitude|نظرة إيجابية|She faces every problem with a positive attitude.|تواجه كل مشكلة بنظرة إيجابية.
+additional|B1|a|إضافي|at no additional cost|دون تكلفة إضافية|Breakfast is included at no additional cost.|الإفطار مشمول دون تكلفة إضافية.
+extra|A2|a|إضافي، زائد|an extra blanket|بطانية إضافية|Could I have an extra blanket, please?|هل يمكنني الحصول على بطانية إضافية من فضلك؟
+professional|B1|a|مهني، محترف|professional advice|مشورة مهنية|You should get professional advice before you invest.|ينبغي أن تطلب مشورة مهنية قبل أن تستثمر.
+currently|B1|r|حاليًا|currently unavailable|غير متاح حاليًا|This service is currently unavailable.|هذه الخدمة غير متاحة حاليًا.
+regularly|A2|r|بانتظام|exercise regularly|يمارس الرياضة بانتظام|He exercises regularly to stay healthy.|يمارس الرياضة بانتظام ليحافظ على صحته.
+quicker|A2|a|أسرع|a quicker way|طريق أسرع|Is there a quicker way to the airport?|هل هناك طريق أسرع إلى المطار؟
+earth|A2|n|الأرض|around the earth|حول الأرض|The moon goes around the earth.|يدور القمر حول الأرض.
+girlfriend|A2|n|drop
+sensitive|B1|a|حساس|sensitive skin|بشرة حساسة|This soap is made for sensitive skin.|هذا الصابون مخصص للبشرة الحساسة.
+curious|B1|a|فضولي|curious about|لديه فضول تجاه|Children are curious about everything.|لدى الأطفال فضول تجاه كل شيء.
+ridiculous|B1|a|سخيف، غير معقول|a ridiculous price|سعر غير معقول|Fifty dollars for a coffee is a ridiculous price.|خمسون دولارًا للقهوة سعر غير معقول.
+violent|B1|a|عنيف|a violent storm|عاصفة عنيفة|A violent storm damaged the harbor.|دمرت عاصفة عنيفة الميناء.
+formal|B1|a|رسمي|a formal letter|رسالة رسمية|Do not use slang in a formal letter.|لا تستخدم العامية في رسالة رسمية.
+spoken|B1|a|منطوق، محكي|spoken English|الإنجليزية المحكية|Her spoken English is better than her writing.|إنجليزيتها المحكية أفضل من كتابتها.
+romantic|B1|a|رومانسي|a romantic poem|قصيدة رومانسية|He wrote a romantic poem for his wife.|كتب قصيدة رومانسية لزوجته.
+superior|B2|a|أعلى جودة، متفوق|superior to|متفوق على|The new model is superior to the old one.|الطراز الجديد متفوق على القديم.
+offensive|B2|a|مسيء|an offensive joke|نكتة مسيئة|Nobody laughed at his offensive joke.|لم يضحك أحد على نكتته المسيئة.
+visual|B1|a|بصري|visual effects|مؤثرات بصرية|The movie is famous for its visual effects.|يشتهر الفيلم بمؤثراته البصرية.
+extensive|B2|a|واسع، شامل|extensive experience|خبرة واسعة|She has extensive experience in teaching.|لديها خبرة واسعة في التدريس.
+contemporary|B2|a|معاصر|contemporary art|الفن المعاصر|The museum has a new room for contemporary art.|في المتحف قاعة جديدة للفن المعاصر.
+outstanding|B2|a|متميز، بارز|outstanding work|عمل متميز|She won a prize for her outstanding work.|فازت بجائزة عن عملها المتميز.
+strategic|B2|a|استراتيجي|a strategic location|موقع استراتيجي|The port has a strategic location.|للميناء موقع استراتيجي.
+monthly|A2|a|شهري|a monthly payment|دفعة شهرية|My monthly payment is two hundred dollars.|دفعتي الشهرية مئتا دولار.
+exact|A2|a|دقيق، بالضبط|the exact time|الوقت بالضبط|Do you know the exact time of the flight?|هل تعرف وقت الرحلة بالضبط؟
+unknown|B1|a|مجهول|an unknown number|رقم مجهول|I never answer calls from an unknown number.|لا أرد أبدًا على مكالمات من رقم مجهول.
+hidden|B1|a|مخفي|hidden fees|رسوم مخفية|Check the bill for hidden fees.|تفقد الفاتورة بحثًا عن رسوم مخفية.
+bomb|B1|n|قنبلة|a bomb went off|انفجرت قنبلة|A bomb went off in the empty building.|انفجرت قنبلة في المبنى الخالي.
+pizza|A1|n|بيتزا|a slice of pizza|قطعة بيتزا|I ate a slice of pizza for lunch.|أكلت قطعة بيتزا على الغداء.
+consideration|B2|n|مراعاة، دراسة متأنية|take into consideration|يأخذ في الاعتبار|We took your age into consideration.|أخذنا عمرك في الاعتبار.
+contribution|B2|n|مساهمة|make a contribution|يقدم مساهمة|Everyone made a contribution to the project.|قدّم كل شخص مساهمة في المشروع.
+differently|B1|r|بطريقة مختلفة|think differently|يفكر بطريقة مختلفة|Living abroad made me think differently.|جعلني العيش في الخارج أفكر بطريقة مختلفة.
+furthermore|B2|r|علاوة على ذلك|and furthermore|وعلاوة على ذلك|The room was small; furthermore, it was dirty.|كانت الغرفة صغيرة، وعلاوة على ذلك كانت قذرة.
+moreover|B2|r|إضافة إلى ذلك|and moreover|وإضافة إلى ذلك|The job pays well; moreover, it is close to home.|راتب الوظيفة جيد، وإضافة إلى ذلك هي قريبة من البيت.
+additionally|B2|r|بالإضافة إلى ذلك|additionally offer|يقدم أيضًا|The gym additionally offers free swimming lessons.|يقدم النادي بالإضافة إلى ذلك دروس سباحة مجانية.
+syndrome|B2|n|متلازمة|Down syndrome|متلازمة داون|My cousin has Down syndrome and works in a bakery.|ابن عمي من ذوي متلازمة داون، ويعمل في مخبز.
+torture|B2|n|تعذيب|a form of torture|نوع من التعذيب|Waiting for the exam results was a form of torture.|كان انتظار نتائج الامتحان نوعًا من التعذيب.
+fatal|B2|a|مميت، قاتل|a fatal accident|حادث مميت|The road was closed after a fatal accident.|أُغلق الطريق بعد حادث مميت.
+facial|B2|a|خاص بالوجه|facial expression|تعبير الوجه|You can hear a smile without seeing a facial expression.|يمكنك أن تسمع الابتسامة دون أن ترى تعبير الوجه.
+faithful|B1|a|وفيّ، مخلص|a faithful friend|صديق وفيّ|He was a faithful friend for forty years.|كان صديقًا وفيًّا أربعين عامًا.
+genuinely|B2|r|حقًا، بصدق|genuinely sorry|آسف حقًا|She was genuinely sorry for the mistake.|كانت آسفة حقًا على الخطأ.
+purely|B2|r|محض، فقط|purely by chance|بمحض المصادفة|We met purely by chance in the airport.|التقينا بمحض المصادفة في المطار.
+poorly|B1|r|بشكل سيئ|poorly paid|زهيد الأجر|Many nurses are poorly paid.|أجور كثير من الممرضات زهيدة.
+severely|B2|r|بشدة|severely damaged|متضرر بشدة|The bridge was severely damaged by the flood.|تضرر الجسر بشدة من الفيضان.
+seemingly|B2|r|كما يبدو|a seemingly simple|بسيط كما يبدو|This seemingly simple question confused everyone.|هذا السؤال البسيط كما يبدو حيّر الجميع.
+innovative|B2|a|مبتكر|an innovative idea|فكرة مبتكرة|Her innovative idea saved the company money.|وفّرت فكرتها المبتكرة المال للشركة.
+dairy|B1|n|ألبان|dairy products|منتجات الألبان|I can't eat dairy products like milk and cheese.|لا أستطيع أكل منتجات الألبان كالحليب والجبن.
+hug|A2|v|يعانق، يحتضن|hug me tight|يعانقني بقوة|My mother hugged me at the airport.|عانقتني أمي في المطار.
+cigarette|B1|n|سيجارة|smoke a cigarette|يدخن سيجارة|He went outside to smoke a cigarette.|خرج ليدخن سيجارة.
+tobacco|B2|n|تبغ|tobacco smoke|دخان التبغ|Tobacco smoke is harmful to children.|دخان التبغ ضار بالأطفال.
+burnt|B1|a|محترق|burnt toast|خبز محمص محترق|The kitchen smells of burnt toast.|تفوح من المطبخ رائحة خبز محترق.
+missile|B2|n|صاروخ (حربي)|launch a missile|يطلق صاروخًا|The navy launched a missile during the exercise.|أطلقت البحرية صاروخًا أثناء التدريب.
+tattoo|B1|n|وشم|get a tattoo|يضع وشمًا|He got a tattoo and later regretted it.|وضع وشمًا ثم ندم عليه.
+pig|A2|n|خنزير|a pig farm|مزرعة خنازير|There is a pig farm outside the village.|توجد مزرعة خنازير خارج القرية.
+pork|A2|n|لحم خنزير|contain pork|يحتوي على لحم خنزير|Does this soup contain pork?|هل تحتوي هذه الشوربة على لحم خنزير؟
+alcohol|B1|n|كحول|contain alcohol|يحتوي على كحول|Does this medicine contain alcohol?|هل يحتوي هذا الدواء على كحول؟
+terrorist|B2|n|إرهابي|a terrorist attack|هجوم إرهابي|Security was tight after the terrorist attack.|كان الأمن مشددًا بعد الهجوم الإرهابي.
+terrorism|B2|n|إرهاب|fight terrorism|يحارب الإرهاب|The two countries agreed to fight terrorism together.|اتفق البلدان على محاربة الإرهاب معًا.
+murder|B1|n|جريمة قتل|commit murder|يرتكب جريمة قتل|The police say he did not commit the murder.|تقول الشرطة إنه لم يرتكب جريمة القتل.
+suicide|B2|n|انتحار|suicide prevention|الوقاية من الانتحار|This phone line works on suicide prevention.|يعمل هذا الخط الهاتفي على الوقاية من الانتحار.
+advisory|B2|a|استشاري|an advisory board|مجلس استشاري|A blind engineer joined the advisory board.|انضم مهندس كفيف إلى المجلس الاستشاري.
+classification|B2|n|تصنيف|classification system|نظام تصنيف|The library uses an old classification system.|تستخدم المكتبة نظام تصنيف قديمًا.
+gang|B2|n|عصابة|a gang of thieves|عصابة لصوص|Police caught a gang of thieves in the old market.|قبضت الشرطة على عصابة لصوص في السوق القديم.
+extraordinary|B2|a|drop
+criteria|B2|n|معايير|meet the criteria|يستوفي المعايير|Only three people met the criteria for the job.|استوفى ثلاثة أشخاص فقط معايير الوظيفة.
+merry|B1|a|drop
+upward|B2|r|إلى أعلى|move upward|يتحرك إلى أعلى|The balloon moved slowly upward.|تحرك البالون ببطء إلى أعلى.
+unexpectedly|B2|r|على نحو غير متوقع|arrive unexpectedly|يصل دون توقع|My uncle arrived unexpectedly last night.|وصل عمي الليلة الماضية على غير توقع.
+spontaneous|B2|a|عفوي|a spontaneous decision|قرار عفوي|Our trip was a spontaneous decision.|كانت رحلتنا قرارًا عفويًا.
+unreasonable|B2|a|غير معقول|an unreasonable request|طلب غير معقول|Working all weekend is an unreasonable request.|العمل طوال عطلة نهاية الأسبوع طلب غير معقول.
+unsure|B1|a|غير متأكد|unsure about|غير متأكد من|If you are unsure about a word, ask me.|إذا كنت غير متأكد من كلمة فاسألني.
+arrogant|B2|a|مغرور|an arrogant man|رجل مغرور|He seems arrogant, but he is only shy.|يبدو مغرورًا، لكنه خجول فحسب.
+unavailable|B1|a|غير متاح|temporarily unavailable|غير متاح مؤقتًا|The website is temporarily unavailable.|الموقع غير متاح مؤقتًا.
+unlucky|A2|a|سيئ الحظ|an unlucky day|يوم سيئ الحظ|I lost my keys and my phone; it was an unlucky day.|أضعت مفاتيحي وهاتفي، كان يومًا سيئ الحظ.
+scarce|B2|a|نادر، شحيح|scarce water|ماء شحيح|Water is scarce in the desert.|الماء شحيح في الصحراء.
+utmost|C1|a|أقصى|of the utmost importance|في غاية الأهمية|Safety is of the utmost importance to us.|السلامة في غاية الأهمية لدينا.
+unforgettable|B1|a|لا يُنسى|an unforgettable trip|رحلة لا تُنسى|Our visit to the islands was an unforgettable trip.|كانت زيارتنا للجزر رحلة لا تُنسى.
+drug|B1|n|دواء، مخدر|a new drug|دواء جديد|Doctors are testing a new drug for cancer.|يختبر الأطباء دواءً جديدًا للسرطان.
+shocked|B1|a|drop
+postpone|B1|v|يؤجل|postpone a meeting|يؤجل اجتماعًا|We postponed the meeting until Thursday.|أجّلنا الاجتماع إلى الخميس.
+disconnect|B1|v|يفصل، يقطع الاتصال|disconnect the charger|يفصل الشاحن|Disconnect the charger when the battery is full.|افصل الشاحن عندما تمتلئ البطارية.
+invoice|B1|n|فاتورة (تجارية)|send an invoice|يرسل فاتورة|I'll send you an invoice at the end of the month.|سأرسل إليك فاتورة في نهاية الشهر.
+settings|A2|n|إعدادات|open settings|يفتح الإعدادات|Open settings and turn on the screen reader.|افتح الإعدادات وشغّل قارئ الشاشة.
+shortcut|B1|n|اختصار، طريق مختصر|take a shortcut|يسلك طريقًا مختصرًا|We took a shortcut through the park.|سلكنا طريقًا مختصرًا عبر الحديقة.
+accessibility|B2|n|إمكانية الوصول، تسهيلات الاستخدام|accessibility features|ميزات تسهيلات الاستخدام|This phone has excellent accessibility features.|في هذا الهاتف ميزات ممتازة لتسهيلات الاستخدام.
+Braille|B1|n|طريقة برايل|read Braille|يقرأ بطريقة برايل|She learned to read Braille at the age of six.|تعلمت القراءة بطريقة برايل في السادسة من عمرها.
+headphones|A2|n|سماعات رأس|wear headphones|يضع سماعات|I wear headphones when I practice listening.|أضع سماعات عندما أتدرب على الاستماع.
+earphones|A2|n|سماعات أذن|wireless earphones|سماعات أذن لاسلكية|I lost one of my wireless earphones.|أضعت إحدى سماعتي الأذن اللاسلكيتين.
+login|A2|n|تسجيل الدخول|login details|بيانات الدخول|Never share your login details with anyone.|لا تشارك بيانات الدخول مع أحد أبدًا.
+unsubscribe|B1|v|يلغي الاشتراك|unsubscribe from|يلغي الاشتراك في|How do I unsubscribe from these emails?|كيف ألغي الاشتراك في هذه الرسائل؟
+stomachache|A2|n|ألم المعدة|have a stomachache|يعاني من ألم في المعدة|I ate too much and now I have a stomachache.|أكلت كثيرًا، والآن معدتي تؤلمني.
+toothache|A2|n|ألم الأسنان|have a toothache|يعاني من ألم في أسنانه|He couldn't sleep because he had a toothache.|لم يستطع النوم لأن سنّه تؤلمه.
+ache|B1|v|يؤلم، يوجع|my back aches|ظهري يؤلمني|My back aches after sitting all day.|يؤلمني ظهري بعد الجلوس طوال اليوم.
+dizzy|B1|a|مصاب بالدوار|feel dizzy|يشعر بالدوار|I feel dizzy when I stand up quickly.|أشعر بالدوار عندما أقف بسرعة.
+bandage|B1|n|ضمادة|put on a bandage|يضع ضمادة|The nurse put a clean bandage on my hand.|وضعت الممرضة ضمادة نظيفة على يدي.
+hairdresser|A2|n|مصفف شعر|go to the hairdresser|يذهب إلى مصفف الشعر|She goes to the hairdresser once a month.|تذهب إلى مصففة الشعر مرة في الشهر.
+dryer|A2|n|مجفف|a hair dryer|مجفف شعر|Is there a hair dryer in the bathroom?|هل يوجد مجفف شعر في الحمام؟
+broom|A2|n|مكنسة (يدوية)|sweep with a broom|يكنس بالمكنسة|He swept the kitchen floor with a broom.|كنس أرضية المطبخ بالمكنسة.
+kettle|A2|n|غلاية ماء|put the kettle on|يشغّل الغلاية|I'll put the kettle on for tea.|سأشغّل الغلاية لنعد الشاي.
+toaster|A2|n|محمصة خبز|in the toaster|في المحمصة|Put two slices of bread in the toaster.|ضع شريحتي خبز في المحمصة.
+blender|A2|n|خلاط|use a blender|يستخدم الخلاط|Use a blender to mix the banana and milk.|استخدم الخلاط لتخلط الموز بالحليب.
+napkin|A2|n|منديل مائدة|a paper napkin|منديل ورقي|He wiped his mouth with a paper napkin.|مسح فمه بمنديل ورقي.
+faucet|A2|n|صنبور|turn off the faucet|يغلق الصنبور|Turn off the faucet while you brush your teeth.|أغلق الصنبور وأنت تنظف أسنانك.
+hanger|A2|n|علّاقة ملابس|a coat hanger|علّاقة معطف|Hang your jacket on a coat hanger.|علّق سترتك على علّاقة.
+zipper|A2|n|سحّاب|the zipper is stuck|السحّاب عالق|The zipper on my jacket is stuck.|سحّاب سترتي عالق.
+raincoat|A2|n|معطف مطر|wear a raincoat|يرتدي معطف مطر|Wear your raincoat; it's going to rain.|ارتدِ معطف المطر، فالسماء ستمطر.
+boots|A1|n|حذاء طويل الساق|a pair of boots|حذاء طويل الساق|She bought a warm pair of boots for the winter.|اشترت حذاءً طويلًا دافئًا للشتاء.
+sandals|A2|n|صندل|wear sandals|يلبس صندلًا|I wear sandals in the summer.|ألبس صندلًا في الصيف.
+slippers|A2|n|خف منزلي، شبشب|put on my slippers|ألبس الشبشب|I put on my slippers when I get home.|ألبس الشبشب عندما أصل إلى البيت.
+sneakers|A2|n|حذاء رياضي|a pair of sneakers|حذاء رياضي|I need a new pair of sneakers for running.|أحتاج إلى حذاء رياضي جديد للجري.
+layover|B1|n|توقف بين رحلتين|a two-hour layover|توقف ساعتين|We had a two-hour layover in Istanbul.|توقفنا ساعتين في إسطنبول بين الرحلتين.
+takeoff|B1|n|إقلاع|before takeoff|قبل الإقلاع|Turn off your phone before takeoff.|أغلق هاتفك قبل الإقلاع.
+seatbelt|A2|n|حزام الأمان|fasten your seatbelt|اربط حزام الأمان|Please fasten your seatbelt; we are landing.|اربط حزام الأمان من فضلك، نحن على وشك الهبوط.
+fasten|B1|v|يربط، يثبّت|fasten the strap|يربط الحزام|Fasten the strap under your chin.|اربط الحزام تحت ذقنك.
+detour|B2|n|طريق بديل، تحويلة|take a detour|يسلك طريقًا بديلًا|The bridge was closed, so we took a detour.|كان الجسر مغلقًا فسلكنا طريقًا بديلًا.
+roundabout|B1|n|دوّار (مروري)|at the roundabout|عند الدوّار|Take the second exit at the roundabout.|اسلك المخرج الثاني عند الدوّار.
+crosswalk|A2|n|ممر المشاة|use the crosswalk|يستخدم ممر المشاة|Always use the crosswalk to cross the street.|استخدم ممر المشاة دائمًا لعبور الشارع.
+escalator|A2|n|سلم كهربائي|take the escalator|يصعد بالسلم الكهربائي|Take the escalator to the second floor.|اصعد بالسلم الكهربائي إلى الطابق الثاني.
+stairs|A1|n|سلالم، درج|go up the stairs|يصعد السلالم|Go up the stairs and turn left.|اصعد السلالم ثم انعطف يسارًا.
+sighted|B2|a|مبصر|a sighted friend|صديق مبصر|A sighted friend described the paintings to me.|وصف لي صديق مبصر اللوحات.
+snowy|A2|a|مثلج|a snowy day|يوم مثلج|School was closed on that snowy day.|أُغلقت المدرسة في ذلك اليوم المثلج.
+foggy|A2|a|ضبابي|a foggy morning|صباح ضبابي|Drive slowly on a foggy morning.|قُد ببطء في الصباح الضبابي.
+humid|B1|a|رطب (جو)|hot and humid|حار ورطب|Summers here are hot and humid.|الصيف هنا حار ورطب.
+chilly|B1|a|بارد قليلًا|a chilly evening|مساء بارد قليلًا|Bring a jacket; it gets chilly in the evening.|أحضر سترة، فالجو يبرد قليلًا في المساء.
+grandparents|A1|n|الجد والجدة|visit my grandparents|يزور جده وجدته|I visit my grandparents every Friday.|أزور جدي وجدتي كل جمعة.
+twins|A2|n|توأم|identical twins|توأم متطابق|My sisters are identical twins.|أختاي توأم متطابق.
+engaged|B1|a|مخطوب|get engaged|يخطب|They got engaged last month.|خُطبا الشهر الماضي.
+pilgrimage|B2|n|حج|go on a pilgrimage|يذهب إلى الحج|My parents went on a pilgrimage to Mecca.|ذهب والداي إلى الحج في مكة.
+Ramadan|A2|n|رمضان|during Ramadan|في رمضان|We break our fast together during Ramadan.|نفطر معًا في رمضان.
+appetizer|B1|n|مقبّلات|order an appetizer|يطلب مقبّلات|Would you like to order an appetizer first?|هل تود أن تطلب مقبّلات أولًا؟
+stale|B2|a|بائت، غير طازج|stale bread|خبز بائت|She fed the birds with stale bread.|أطعمت الطيور خبزًا بائتًا.
+frown|B2|v|يعبس|frown at|يعبس في وجه|The teacher frowned at the noisy boys.|عبس المعلم في وجه الأولاد المشاغبين.
+yawn|B1|v|يتثاءب|start to yawn|يبدأ يتثاءب|Everyone started to yawn during the long speech.|بدأ الجميع يتثاءبون أثناء الخطاب الطويل.
+sneeze|B1|v|يعطس|cough and sneeze|يسعل ويعطس|Cover your mouth when you cough or sneeze.|غطِّ فمك عندما تسعل أو تعطس.
+surprised|A2|a|متفاجئ|surprised to hear|متفاجئ لسماع|I was surprised to hear your voice.|تفاجأت بسماع صوتك.
+memorize|B1|v|يحفظ عن ظهر قلب|memorize new words|يحفظ كلمات جديدة|I memorize new words by using them in sentences.|أحفظ الكلمات الجديدة باستخدامها في جمل.
+fluency|B2|n|طلاقة|improve your fluency|يحسّن طلاقته|Speaking every day will improve your fluency.|التحدث كل يوم سيحسّن طلاقتك.
+coworker|A2|n|زميل عمل|a new coworker|زميل عمل جديد|My new coworker sits next to me.|زميلي الجديد في العمل يجلس بجانبي.
+stapler|A2|n|دبّاسة ورق|use a stapler|يستخدم الدبّاسة|Can I borrow your stapler for these papers?|هل أستعير دبّاستك لهذه الأوراق؟
+postcard|A2|n|بطاقة بريدية|send a postcard|يرسل بطاقة بريدية|She sent me a postcard from Morocco.|أرسلت إليّ بطاقة بريدية من المغرب.
+eyebrow|B1|n|حاجب العين|raise an eyebrow|يرفع حاجبه|He raised an eyebrow but said nothing.|رفع حاجبه ولم يقل شيئًا.
+eyelash|B1|n|رمش|long eyelashes|رموش طويلة|The baby has very long eyelashes.|للطفل رموش طويلة جدًا.
+cliff|B1|n|جرف|the edge of the cliff|حافة الجرف|Stay away from the edge of the cliff.|ابتعد عن حافة الجرف.
+waterfall|B1|n|شلال|the sound of a waterfall|صوت شلال|We heard the waterfall before we reached it.|سمعنا صوت الشلال قبل أن نصل إليه.
+bear|A2|n|دب|a brown bear|دب بني|A brown bear came near our tent.|اقترب دب بني من خيمتنا.
+wolf|A2|n|ذئب|a pack of wolves|قطيع ذئاب|The wolf attacked the sheep at night.|هاجم الذئب الأغنام ليلًا.
+fox|A2|n|ثعلب|a clever fox|ثعلب ماكر|A fox stole two chickens from the farm.|سرق ثعلب دجاجتين من المزرعة.
+bull|B1|n|ثور|an angry bull|ثور غاضب|The farmer ran away from the angry bull.|هرب المزارع من الثور الغاضب.
+rooster|B1|n|ديك|the rooster crows|يصيح الديك|The rooster wakes the whole village at dawn.|يوقظ الديك القرية كلها عند الفجر.
+goose|B1|n|إوزة|a wild goose|إوزة برية|A goose chased the boy around the pond.|طاردت إوزة الولد حول البركة.
+eagle|B1|n|نسر|a flying eagle|نسر محلّق|The eagle flew high above the valley.|حلّق النسر عاليًا فوق الوادي.
+owl|B1|n|بومة|hear an owl|يسمع بومة|I heard an owl in the garden last night.|سمعت بومة في الحديقة الليلة الماضية.
+parrot|A2|n|ببغاء|a talking parrot|ببغاء متكلم|Our neighbor has a talking parrot.|لدى جارنا ببغاء يتكلم.
+kangaroo|A2|n|كنغر|a baby kangaroo|صغير الكنغر|A baby kangaroo stays in its mother's pocket.|يبقى صغير الكنغر في جيب أمه.
+cucumber|A1|n|خيار|slice a cucumber|يقطّع الخيار|I put cucumber and tomato in the salad.|أضع الخيار والطماطم في السلطة.
+spinach|A2|n|سبانخ|fresh spinach|سبانخ طازجة|She made a pie with fresh spinach.|أعدّت فطيرة بالسبانخ الطازجة.
+eggplant|A2|n|باذنجان|fried eggplant|باذنجان مقلي|I love fried eggplant with yogurt.|أحب الباذنجان المقلي مع اللبن.
+zucchini|B1|n|كوسا|stuffed zucchini|كوسا محشوة|My aunt makes the best stuffed zucchini.|تعدّ خالتي أفضل كوسا محشوة.
+pea|A2|n|بازلاء|green peas|بازلاء خضراء|He doesn't like green peas with his rice.|لا يحب البازلاء الخضراء مع الأرز.
+lentil|A2|n|عدس|lentil soup|شوربة عدس|Lentil soup is perfect for a cold night.|شوربة العدس مثالية لليلة باردة.
+pear|A2|n|كمثرى، إجاص|a ripe pear|كمثرى ناضجة|I ate a ripe pear after dinner.|أكلت كمثرى ناضجة بعد العشاء.
+melon|A2|n|شمام|a slice of melon|شريحة شمام|Would you like a slice of cold melon?|هل تود شريحة من الشمام البارد؟
+watermelon|A1|n|بطيخ|cold watermelon|بطيخ بارد|We ate cold watermelon on the beach.|أكلنا بطيخًا باردًا على الشاطئ.
+pomegranate|B1|n|رمان|pomegranate juice|عصير رمان|A glass of pomegranate juice costs two dollars.|كوب عصير الرمان بدولارين.
+apricot|B1|n|مشمش|apricot jam|مربى المشمش|I put apricot jam on my toast.|أضع مربى المشمش على الخبز المحمص.
+almond|A2|n|لوز|a handful of almonds|حفنة لوز|I take a handful of almonds to work.|آخذ معي حفنة لوز إلى العمل.
+avocado|A2|n|أفوكادو|a ripe avocado|أفوكادو ناضجة|Cut the avocado in half and remove the seed.|اقطع الأفوكادو نصفين وأخرج البذرة.
+broccoli|A2|n|بروكلي|steamed broccoli|بروكلي مطهو بالبخار|The fish comes with steamed broccoli.|يُقدَّم السمك مع بروكلي مطهو بالبخار.
+strawberry|A1|n|drop
+ketchup|A2|n|كاتشب|with ketchup|مع الكاتشب|He eats everything with ketchup.|يأكل كل شيء مع الكاتشب.
+biscuit|A2|n|بسكويت|a packet of biscuits|علبة بسكويت|She offered me tea and a biscuit.|قدّمت لي الشاي وقطعة بسكويت.
+noodle|A2|n|نودلز|noodle soup|شوربة نودلز|I'd like a bowl of noodle soup, please.|أريد طبق شوربة نودلز من فضلك.
+turkey|A2|n|ديك رومي|a turkey sandwich|شطيرة ديك رومي|I ordered a turkey sandwich with cheese.|طلبت شطيرة ديك رومي بالجبن.
+stew|B1|n|يخنة|beef stew|يخنة لحم|The beef stew cooked slowly for three hours.|طُبخت يخنة اللحم ببطء ثلاث ساعات.
+pastry|B1|n|معجنات|a sweet pastry|معجنات حلوة|I bought a warm pastry from the bakery.|اشتريت قطعة معجنات دافئة من المخبز.
+buffet|B1|n|بوفيه|a breakfast buffet|بوفيه إفطار|The hotel has a large breakfast buffet.|في الفندق بوفيه إفطار كبير.

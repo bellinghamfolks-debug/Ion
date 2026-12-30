@@ -1,0 +1,121 @@
+{
+ "doc": {
+  "title": "Using \"too\", \"very\", and \"enough\"",
+  "titleAr": "استخدام too وvery وenough",
+  "level": "A2",
+  "arabicWay": "نستخدم في العربية كلمة \"جداً\" للتقوية، وعبارة \"أكثر من اللازم\" للزيادة غير المرغوبة، ونضع كلمة \"كافٍ\" أو \"بما يكفي\" بعد الصفة أو الاسم؛ فنقول مثلاً: \"الماء دافئ بما يكفي\".",
+  "englishWay": "نستخدم very قبل الصفة لتقويتها دون أن تعني وجود مشكلة، بينما تعني too أن الصفة زادت عن الحد المطلوب لدرجة تمنع حدوث شيء آخر. أما enough فتأتي بعد الصفة لتدل على الكفاية، وتأتي قبل الأسماء.",
+  "mistakes": [
+   {
+    "wrong": "I cannot drink this tea because it is very hot.",
+    "right": "I cannot drink this tea because it's too hot.",
+    "whyAr": "نستخدم too عندما تمنعك شدة الصفة من القيام بشيء ما، مثل سخونة الشاي الزائدة التي تمنع شربه."
+   },
+   {
+    "wrong": "He is enough tall to reach the top shelf.",
+    "right": "He is tall enough to reach the top shelf.",
+    "whyAr": "تأتي كلمة enough بعد الصفة مباشرة في اللغة الإنجليزية، ولا تسبقها أبداً."
+   },
+   {
+    "wrong": "Do we have milk enough for breakfast?",
+    "right": "Do we have enough milk for breakfast?",
+    "whyAr": "تأتي كلمة enough قبل الأسماء وليس بعدها، لذلك نقول enough milk."
+   },
+   {
+    "wrong": "Thank you for the meal, it was too good!",
+    "right": "Thank you for the meal, it was very good!",
+    "whyAr": "تحمل كلمة too معنى سلبياً يشير إلى زيادة غير مرغوبة، لذا لا نستخدمها للمدح، بل نستخدم very."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can we go to the library? It's too noisy in here to study.",
+    "ar": "هل يمكننا الذهاب إلى المكتبة؟ المكان هنا صاخب أكثر من اللازم ولا يمكنني الدراسة."
+   },
+   {
+    "en": "My brother speaks very fast when he gets excited.",
+    "ar": "يتحدث أخي بسرعة كبيرة عندما يتحمس."
+   },
+   {
+    "en": "Is the water warm enough for you, or should I add more hot water?",
+    "ar": "هل الماء دافئ بما يكفي بالنسبة لك، أم أضيف المزيد من الماء الساخن؟"
+   },
+   {
+    "en": "We don't have enough chairs for everyone in the living room.",
+    "ar": "ليس لدينا كراسٍ كافية للجميع في غرفة الجلوس."
+   },
+   {
+    "en": "The soup is very tasty, but it's too spicy for the kids.",
+    "ar": "الحساء لذيذ جداً، لكنه حار أكثر من اللازم بالنسبة للأطفال."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The jacket was ____ expensive for me to buy, so I left it in the shop.",
+    "choices": [
+     "too",
+     "very",
+     "enough"
+    ],
+    "answer": "too",
+    "why": "تركيبة (too + صفة + to + فعل) تعني أن الصفة زادت لدرجة تمنع الفعل. لا يمكن استخدام very هنا."
+   },
+   {
+    "q": "You won't catch the bus if you don't walk fast ____.",
+    "choices": [
+     "enough",
+     "too",
+     "very"
+    ],
+    "answer": "enough",
+    "why": "تأتي enough بعد الصفات والظروف، وهنا جاءت بعد الظرف fast لتدل على السرعة الكافية للحاق بالحافلة."
+   },
+   {
+    "q": "Huda is a ____ kind person; she always helps her neighbours.",
+    "choices": [
+     "very",
+     "too",
+     "enough"
+    ],
+    "answer": "very",
+    "why": "الجملة للمدح الإيجابي، فتستخدم very لتقوية الصفة، بينما تعني too زيادة مزعجة."
+   },
+   {
+    "q": "Make sure we have ____ petrol before we start the long drive.",
+    "choices": [
+     "enough",
+     "too",
+     "very"
+    ],
+    "answer": "enough",
+    "why": "كلمة petrol اسم، وenough هي الكلمة التي تسبق الأسماء للدلالة على توفر كمية كافية."
+   },
+   {
+    "q": "This box is ____ heavy for me to lift by myself. Can you help?",
+    "choices": [
+     "too",
+     "very",
+     "enough"
+    ],
+    "answer": "too",
+    "why": "وجود (for me to lift) يحتم استخدام too، لأنها تدل على أن الوزن الزائد يمنع الشخص من رفع الصندوق."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Example 1 had an illogical context (opening a window because it is noisy inside).",
+    "Example 5 used 'too much' instead of 'too + adjective', which strays from the core lesson.",
+    "Quiz 2 had the blank in the wrong place for the intended answer 'enough' (placed before 'fast' instead of after)."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Q1 and Q5 had multiple defensible answers ('very' was also grammatically possible). Fixed by adding infinitive clauses ('to buy', 'to lift') to lock in 'too'."
+   ]
+  }
+ ]
+}

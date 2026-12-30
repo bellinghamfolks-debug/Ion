@@ -1,0 +1,103 @@
+{
+ "doc": {
+  "title": "Word Stress in Two- and Three-Syllable Words",
+  "titleAr": "نبر الكلمات ذات المقطعين والثلاثة مقاطع",
+  "introAr": "يعتمد وضوح الكلام بالإنجليزية على نبر الكلمات، أي إبراز مقطع صوتي معين ليصبح أوضح وأطول من المقاطع الأخرى. يختلف موضع هذا النبر في الكلمات المكونة من مقطعين أو ثلاثة بحسب نوع الكلمة وتركيبها الصوتي. يصاحب النبرَ أيضاً تغيرٌ في نغمة الصوت بالصعود أو الهبوط لإيصال المعنى المقصود كالسؤال أو الخبر. استمع بانتباه إلى المقاطع المشددة وحركة النغمة في كل مثال لتعتاد أذنك عليها.",
+  "items": [
+   {
+    "text": "Ask the doctor about your knee.",
+    "stress": "Ask the DOCtor about your knee.",
+    "tune": "fall",
+    "ar": "اسأل الطبيب عن ركبتك.",
+    "tipAr": "في معظم الأسماء المكونة من مقطعين، يقع النبر على المقطع الأول: DOC-tor، مع نغمة هابطة في ختام الجملة."
+   },
+   {
+    "text": "Do you agree with his plan?",
+    "stress": "Do you aGREE with his plan?",
+    "tune": "rise",
+    "ar": "هل توافق على خطته؟",
+    "tipAr": "في معظم الأفعال المكونة من مقطعين، يقع النبر على المقطع الثاني: a-GREE، وترتفع النغمة في نهاية السؤال."
+   },
+   {
+    "text": "I left the spare keys at my office.",
+    "stress": "I left the spare keys at my OFFice.",
+    "tune": "fall",
+    "ar": "تركتُ المفاتيح الاحتياطية في مكتبي.",
+    "tipAr": "الاسم office مكون من مقطعين، ويُنبر مقطعه الأول: OFF-ice بصوت أعلى وأوضح من المقطع الثاني."
+   },
+   {
+    "text": "Don't forget your warm coat.",
+    "stress": "Don't forGET your warm coat.",
+    "tune": "fall",
+    "ar": "لا تنسَ معطفك الدافئ.",
+    "tipAr": "الفعل forget من مقطعين، ويُنبر المقطع الثاني منه: for-GET، وتستقر النغمة هابطة في أسلوب النهي."
+   },
+   {
+    "text": "Can we meet tomorrow?",
+    "stress": "Can we meet toMORrow?",
+    "tune": "rise",
+    "ar": "هل يمكننا أن نلتقي غداً؟",
+    "tipAr": "كلمة tomorrow مكونة من ثلاثة مقاطع، ويقع النبر على المقطع الأوسط: to-MOR-row، مع نغمة صاعدة للسؤال."
+   },
+   {
+    "text": "I marked our appointment on the calendar.",
+    "stress": "I marked our appointment on the CALendar.",
+    "tune": "fall",
+    "ar": "حددتُ موعدنا على التقويم.",
+    "tipAr": "الاسم calendar يتألف من ثلاثة مقاطع، ويستقر النبر القوي على مقطعه الأول: CAL-en-dar."
+   },
+   {
+    "text": "This message is really important.",
+    "stress": "This message is really imPORtant.",
+    "tune": "rise-fall",
+    "ar": "هذه الرسالة مهمة جداً.",
+    "tipAr": "الصفة important تُنبر على مقطعها الثاني: im-POR-tant، وترتفع النغمة ثم تهبط لإبراز التأكيد والأهمية."
+   },
+   {
+    "text": "Fresh bread smells delicious!",
+    "stress": "Fresh bread smells deLIcious!",
+    "tune": "rise-fall",
+    "ar": "رائحة الخبز الطازج شهية!",
+    "tipAr": "في الكلمات المنتهية باللاحقة -cious، يقع النبر دائماً على المقطع السابق لها: de-LI-cious."
+   },
+   {
+    "text": "Walking uphill takes a lot of energy.",
+    "stress": "Walking uphill takes a lot of ENergy.",
+    "tune": "fall",
+    "ar": "المشي صعوداً يستهلك طاقة كبيرة.",
+    "tipAr": "كلمة energy تتكون من ثلاثة مقاطع، والمقطع الأول هو الأقوى صوتاً: EN-er-gy."
+   },
+   {
+    "text": "Did you remember to lock the gate?",
+    "stress": "Did you reMEMber to lock the gate?",
+    "tune": "rise",
+    "ar": "هل تذكرت أن تقفل البوابة؟",
+    "tipAr": "الفعل remember يُنبر على مقطعه الثاني: re-MEM-ber، وتتصاعد نغمة الصوت نحو نهاية السؤال المباشر."
+   },
+   {
+    "text": "He was very polite to the bus driver.",
+    "stress": "He was very poLITE to the bus driver.",
+    "tune": "fall",
+    "ar": "كان مهذباً جداً مع سائق الحافلة.",
+    "tipAr": "الصفة polite تتكون من مقطعين، وينال المقطع الثاني النبر الأساسي: po-LITE."
+   },
+   {
+    "text": "To be honest, we need more time.",
+    "stress": "To be HONest, we need more time.",
+    "tune": "level",
+    "ar": "بصراحة، نحتاج إلى مزيد من الوقت.",
+    "tipAr": "الصفة honest تُنبر على المقطع الأول: HON-est، وتبقى النغمة مستوية عند الفاصلة قبل إكمال الجملة."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Repetitive sentence structures: five of the twelve sentences were imperatives (Ask, Leave, Don't forget, Check, Always be polite).",
+    "Edited three imperatives into varied declarative structures to ensure balanced sentence patterns across the unit."
+   ]
+  }
+ ]
+}

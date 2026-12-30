@@ -1,0 +1,166 @@
+performance|chunkAr=أداء حي
+manufacture|chunkAr=يصنّع بضائع
+impose|chunkAr=يفرض ضرائب جديدة
+discharge|chunkAr=يُخرج مريضًا من المستشفى
+balloon|chunkAr=ينفخ بالونًا
+swallow|chunkAr=يبتلع حبة دواء
+wheelchair|chunkAr=يستخدم كرسيًا متحركًا
+diagram|chunkAr=يرسم مخططًا بسيطًا
+splash|chunkAr=يرش ماءً باردًا
+livestock|chunkAr=يربي ماشية سليمة
+ribbon|chunkAr=يربط شريطًا أزرق
+flick|chunkAr=يحرّك مفتاحًا بخفة
+portray|chunkAr=يصوّر شخصًا بدقة
+messenger|chunkAr=يرسل ساعيًا
+remind|chunk=remind me to call|chunkAr=يذكّرني بأن أتصل
+reflection|chunk=see her reflection|chunkAr=ترى انعكاسها
+spine|chunk=protect your spine|chunkAr=يحمي عموده الفقري
+apprentice|chunkAr=يعمل متدربًا مهنيًا
+yourselves|chunkAr=اعتنوا بأنفسكم
+honeymoon|chunkAr=يذهبان في شهر العسل
+whoever|ar=مَن، أيًّا كان
+deck|exAr=وقفنا على سطح السفينة حتى رست.
+remote|ar=ناءٍ، بعيد
+conclusion|exAr=توصلنا إلى أننا نحتاج إلى مزيد من الوقت.
+hire|ar=يوظف
+hop|ar=يقفز قفزات قصيرة|chunkAr=يقفز عبر
+layer|ar=طبقة
+recall|ar=يتذكر، يستحضر
+string|ar=خيط سميك
+sudden|ar=مفاجئ
+bother|chunk=bother someone|chunkAr=يزعج شخصًا|ex=I'm sorry to bother you, but what time does the bank close?|exAr=أعتذر عن إزعاجك، لكن متى يغلق البنك؟
+compete|ex=Ten local teams will compete this weekend.|exAr=ستتنافس عشرة فرق محلية في عطلة نهاية هذا الأسبوع.
+disaster|ar=كارثة
+liquid|ar=سائل
+reflect|ar=يعكس
+refuse|ar=يرفض
+resource|ar=مورد
+shell|ar=صَدَفة، قشرة
+cop|ar=شرطي (غير رسمية)
+incredibly|ar=للغاية، بشكل مذهل|chunkAr=سريع بشكل مذهل
+resident|ar=ساكن، مقيم|exAr=استلم كل ساكن مفتاحًا لبوابة العمارة.
+suitable|ar=مناسب
+settle|chunk=settle down|ex=After years of traveling, they decided to settle in a small town.|exAr=بعد سنوات من السفر، قرروا أن يستقروا في بلدة صغيرة.
+scary|ar=مخيف
+seed|ex=Plant the seed in a small pot and water it daily.|exAr=ازرع البذرة في وعاء صغير واسقها يوميًا.
+automatic|ar=آلي، تلقائي
+tube|ar=أنبوب
+dozen|ar=اثنا عشر، دزينة|chunk=a dozen eggs|chunkAr=اثنتا عشرة بيضة|ex=We need about a dozen chairs for the meeting.|exAr=نحتاج إلى نحو اثني عشر كرسيًا للاجتماع.
+expand|ar=يتوسع، يوسّع
+fancy|ar=فاخر
+gorgeous|ar=رائع الجمال
+ought|ar=ينبغي (مع to)
+rob|exAr=حاول رجلان ملثمان السطو على البنك أمس.|chunkAr=يسطو على بنك
+tear|ar=يمزق، يشق
+difficulty|ar=صعوبة
+genius|exAr=يرى معلمها أنها عبقرية في الرياضيات.
+sum|ar=مبلغ، مجموع
+swing|ex=The boy was swinging back and forth under the tree.|exAr=كان الولد يتأرجح ذهابًا وإيابًا تحت الشجرة.
+teen|ar=مراهق (غير رسمية)
+frozen|ar=مجمد
+railroad|ar=سكة حديد (أمريكية)
+trailer|ar=مقطع دعائي (لفيلم)|chunkAr=يشاهد مقطعًا دعائيًا
+announcement|ar=إعلان، بيان
+chip|ar=رقاقة إلكترونية|chunkAr=رقاقة حاسوب
+define|ar=يحدد، يعرّف|chunk=define the goals|chunkAr=يحدد الأهداف
+laboratory|ar=مختبر (الاسم الكامل)
+relation|ar=علاقة، صلة|chunk=the relation between|chunkAr=العلاقة بين|ex=Is there a relation between sleep and memory?|exAr=هل هناك علاقة بين النوم والذاكرة؟
+symbol|ar=رمز
+slide|ar=ينزلق|chunk=slide on the floor|chunkAr=ينزلق على الأرض|ex=The children love to slide on the wet floor.|exAr=يحب الأطفال أن ينزلقوا على الأرض المبتلة.
+talented|ar=موهوب
+disabled|ar=ذو إعاقة|chunkAr=ركاب من ذوي الإعاقة
+drag|ar=يسحب، يجرّ
+intelligent|ar=ذكي (رسمية)|chunk=an intelligent question|chunkAr=سؤال ذكي
+jet|ex=The president arrived on a private jet.|exAr=وصل الرئيس على متن طائرة نفاثة خاصة.
+lighting|exAr=قد ترهق القراءة في إضاءة ضعيفة عينيك.
+overseas|ar=خارج البلاد (وراء البحار)
+filter|ar=فلتر، مرشّح
+examination|ar=فحص، معاينة
+clip|ar=مقطع فيديو قصير
+spare|ex=I always leave a spare key with my neighbor.|exAr=أترك دائمًا مفتاحًا احتياطيًا لدى جاري.
+submit|ar=يقدّم، يسلّم (طلبًا)
+surprising|ar=مفاجئ
+slip|ar=ينزلق (دون قصد)
+tune|ar=لحن
+breathe|chunkAr=يتنفس بعمق
+nope|ar=لا (غير رسمية)
+rip|ar=يمزق (بقوة)|chunk=rip his shirt|chunkAr=يمزق قميصه|ex=He ripped his shirt on a nail.|exAr=مزّق مسمار قميصه.
+enormous|ar=هائل، ضخم جدًا
+pipe|ar=أنبوب
+artificial|ar=صناعي، غير طبيعي|chunkAr=ضوء صناعي|exAr=تنمو هذه النباتات جيدًا حتى تحت الضوء الصناعي.
+destination|exAr=هذه البلدة الساحلية وجهة عطلات شهيرة.
+gather|ar=يتجمع، يجمع
+upgrade|ar=يرقّي، يحدّث إلى الأحدث|chunk=upgrade your phone|chunkAr=يرقّي هاتفك إلى طراز أحدث
+essay|ar=مقال (دراسي)
+canal|exAr=استأجرنا دراجات وسرنا بها على طول القناة المائية.
+palm|chunk=the palm of my hand
+pole|ex=The car crashed into a metal pole beside the road.|exAr=اصطدمت السيارة بعمود معدني بجانب الطريق.
+folk|ar=ناس، أهل
+imagination|ar=خيال
+nasty|ar=كريه، بغيض
+permit|ar=يسمح (رسمية)
+pleasant|ar=لطيف، ممتع
+bitter|ar=مرّ
+continuous|ar=مستمر، متواصل
+creator|exAr=يعمل صانع محتوى مشهورًا على يوتيوب.
+twist|chunkAr=يلوي كاحله|chunk=twist his ankle
+sink|ar=يغرق (الشيء أو السفينة)
+flip|ar=يقلب، يقذف (عملة)|exAr=لنقذف عملة معدنية لنقرر من يبدأ.
+occupation|ar=مهنة (في الاستمارات)
+prisoner|chunkAr=يرافق السجين|exAr=أعاد الحراس السجين إلى زنزانته.
+beside|l=A2
+excitement|ar=حماس، إثارة
+humor|exAr=أضحك حس الفكاهة لديه كل من في الاجتماع.
+situated|ar=واقع (في مكان)
+animation|ar=رسوم متحركة
+assignment|ar=واجب، مهمة مكلَّف بها|chunkAr=ينجز الواجب|exAr=منحنا المعلم أسبوعًا لإنجاز واجب التاريخ.
+basement|ar=قبو
+clue|ar=دليل (يساعد على الحل)
+lap|ar=حِجر (الجالس)
+metro|ar=مترو
+sadly|ar=للأسف، بحزن|chunk=smile sadly|chunkAr=يبتسم بحزن|ex=Sadly, the old library closed last year.|exAr=للأسف، أُغلقت المكتبة القديمة العام الماضي.
+spray|ar=يرش
+stressed|ar=متوتر
+bless|chunkAr=يبارك هذا البيت
+dressing|ar=صلصة سلطة
+gentle|ar=لطيف، رقيق
+mysterious|ar=غامض
+trophy|chunkAr=يفوز بكأس
+react|ar=يتفاعل، يستجيب
+admission|ar=قبول، دخول
+crop|exAr=يستيقظ المزارعون باكرًا ليحصدوا المحاصيل قبل أن يشتد الحر.
+harbor|ar=ميناء، مرسى
+medication|chunkAr=يتناول دواءه|chunk=take his medication
+blank|ar=فارغ (بلا كتابة)
+horn|chunkAr=يطلق بوق السيارة
+pile|ar=كومة
+plug|ar=قابس، فيش|chunkAr=ينزع القابس
+scream|ar=يصرخ (بفزع)
+fascinating|ar=مثير للاهتمام جدًا|chunkAr=قصة شائقة|exAr=روت قصة شائقة عن الحياة في القارة القطبية الجنوبية.|ex=She told a fascinating story about life in Antarctica.
+profession|ar=مهنة (تتطلب تأهيلًا)
+bend|chunkAr=يثني ركبتيه|chunk=bend his knees
+athletic|ar=رياضي (البنية)
+banner|ar=لافتة قماشية
+cruel|ar=قاسٍ، بلا رحمة
+occasional|ar=متقطع، من حين لآخر
+attraction|ar=معلم جذب، جاذبية
+convert|chunkAr=يحوّل الدولارات إلى يورو
+belly|ar=بطن (غير رسمية)
+laughter|chunkAr=ينفجر ضاحكًا
+lung|chunk=lung disease|chunkAr=مرض في الرئة|exAr=يسبب التدخين ضررًا خطيرًا لرئتيك.
+publish|ar=ينشر
+delighted|ar=مسرور جدًا
+indoor|ar=داخلي
+fabulous|ar=رائع، باهر
+gently|chunkAr=يحرّك برفق
+relaxed|chunkAr=يشعر باسترخاء تام
+horizon|ex=Dark clouds gathered slowly on the horizon.
+separately|ex=The batteries are sold separately.|exAr=تُباع البطاريات بشكل منفصل.
+animated|ar=متحرك، من الرسوم المتحركة|exAr=يحب الأطفال مشاهدة فيلم الرسوم المتحركة الجديد ذاك.
+quantity|ar=كمية
+adorable|ar=لطيف جدًا، محبوب
+halfway|chunk=stop halfway|chunkAr=يتوقف في منتصف الطريق|ex=We had to stop halfway up the hill to rest.|exAr=اضطررنا إلى التوقف في منتصف التل لنستريح.
+spectacular|ar=مذهل (المنظر)
+adequate|ar=كافٍ|exAr=أحضرنا كمية كافية من الماء للرحلة.
+beg|ex=I had to beg him for help.|exAr=اضطررت إلى أن أتوسل إليه ليساعدني.
+slim|ar=نحيف، ضئيل|chunk=tall and slim|chunkAr=طويل ونحيف|ex=He was tall and slim with dark hair.|exAr=كان طويلًا ونحيفًا بشعر داكن.

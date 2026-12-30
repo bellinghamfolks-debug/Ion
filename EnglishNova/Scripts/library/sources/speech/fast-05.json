@@ -1,0 +1,90 @@
+{
+ "doc": {
+  "title": "Connected Speech: Did you, Would you, Don't you",
+  "titleAr": "الكلام المتصل: نطق Did you و Would you و Don't you في الكلام السريع",
+  "introAr": "يميل المتحدثون بالإنجليزية في كلامهم اليومي السريع إلى دمج أواخر الكلمات مع ضمير المخاطب (you). يتحول صوت الدال مع الياء في (did you) و (would you) إلى صوت شبيه بالجيم، بينما يتحول صوت التاء مع الياء في (don't you) إلى صوت مركب يشبه (تش). معرفة هذا الاندماج الصوتي يساعدك على تمييز الكلمات المألوفة فور سماعها في المحادثات الواقعية.",
+  "items": [
+   {
+    "full": "Did you lock the back door?",
+    "fast": "Didja lock the back door?",
+    "ar": "هل أقفلتَ الباب الخلفي؟",
+    "tipAr": "اندمج صوت الدال في (did) مع الياء في (you) ليصبح صوتاً شبيهاً بالجيم: (دِجا)."
+   },
+   {
+    "full": "What did you say to the mechanic?",
+    "fast": "Whadja say to the mechanic?",
+    "ar": "ماذا قلتَ للميكانيكي؟",
+    "tipAr": "سقط صوت التاء تقريباً واندمجت الكلمات لتُلفظ كوحدة واحدة: (وَجا)."
+   },
+   {
+    "full": "Where did you buy those fresh figs?",
+    "fast": "Wheredja buy those fresh figs?",
+    "ar": "من أين اشتريت هذا التين الطازج؟",
+    "tipAr": "التقت (Where) مع (did you) السريعة فأصبحت تُسمع: (ويرجا)."
+   },
+   {
+    "full": "How did you fix this broken shelf?",
+    "fast": "Howdja fix this broken shelf?",
+    "ar": "كيف أصلحتَ هذا الرف المكسور؟",
+    "tipAr": "اتصلت أداة الاستفهام مع الفعل والضمير ليصبح النطق: (هاودْجا)."
+   },
+   {
+    "full": "Would you pass me the wrench, please?",
+    "fast": "Wouldja pass me the wrench, please?",
+    "ar": "هل تناوِلني مفتاح الربط، لو سمحت؟",
+    "tipAr": "التقى صوت الدال مع الياء في (Would you) ليتحول إلى صوت جيم خفيف: (وُدجا)."
+   },
+   {
+    "full": "Would you mind carrying this heavy box?",
+    "fast": "Wouldja mind carrying this heavy box?",
+    "ar": "هل تمانع في حمل هذا الصندوق الثقيل؟",
+    "tipAr": "تُخفف كلمة (you) إلى حركة قصيرة وتندمج مع الدال لتُلفظ: (وُدجا)."
+   },
+   {
+    "full": "What would you do if the power went out?",
+    "fast": "What wouldja do if the power went out?",
+    "ar": "ماذا ستفعل لو انقطع التيار الكهربائي؟",
+    "tipAr": "تتصل (would you) بالفعل وتُنطق بسرعة كأنها: (وُدجا)."
+   },
+   {
+    "full": "How would you handle this plumbing leak?",
+    "fast": "How wouldja handle this plumbing leak?",
+    "ar": "كيف ستتعامل مع تسرب المياه هذا؟",
+    "tipAr": "تندمج (would you) بعد أداة الاستفهام لتُسمع: (هاو وُدجا)."
+   },
+   {
+    "full": "Don't you want some warm lentil soup?",
+    "fast": "Dontchu want some warm lentil soup?",
+    "ar": "ألا تريد بعض حساء العدس الدافئ؟",
+    "tipAr": "يندمج صوت التاء في (don't) مع الياء ليعطي صوتاً شبيهاً بـ (تش): (دونتْشو)."
+   },
+   {
+    "full": "Why don't you take a short break?",
+    "fast": "Why dontcha take a short break?",
+    "ar": "لِمَ لا تأخذ استراحة قصيرة؟",
+    "tipAr": "تتحول (don't you) الشائعة في الاقتراحات إلى لفظ سريع ومألوف: (دونتْشا)."
+   },
+   {
+    "full": "Don't you think the bus is late today?",
+    "fast": "Dontchu think the bus is late today?",
+    "ar": "ألا تظن أن الحافلة متأخرة اليوم؟",
+    "tipAr": "يتحول التقاء التاء والياء إلى صوت (تش) واضح: (دونتْشو ثِنك)."
+   },
+   {
+    "full": "Don't you have an extra umbrella in your car?",
+    "fast": "Dontcha have an extra umbrella in your car?",
+    "ar": "أليست لديك مظلة إضافية في سيارتك؟",
+    "tipAr": "تُلفظ (don't you) ككلمة واحدة بصوت مركب: (دونتْشا هاف)."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Arabic conjunction 'wa' was attached directly to English letters in titleAr, violating rule 6."
+   ]
+  }
+ ]
+}

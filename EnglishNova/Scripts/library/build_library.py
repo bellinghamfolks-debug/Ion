@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turns edited material into the files the app bundles (EnglishNova/Resources/Library/*.json).
 
-    python3 Scripts/library/build_library.py <folder with one sub-folder per kind>
+    python3 Scripts/library/build_library.py [folder with one sub-folder per kind, Scripts/library/sources by default]
 
 Input files hold {"doc": …, "log": …} (words: {"items": […]}). Nothing is written by this script: it only arranges,
 shuffles the choices the same way every time, and leaves out what the rules forbid. Scripts/audit_library.py
@@ -25,6 +25,7 @@ def shuffled(quiz):
 
 def spaced(text):
     """A space where Arabic touches English letters ("وsun"), so a screen reader changes voice cleanly."""
+    text = text.replace("\u0627\u064b", "\u064b\u0627")   # one spelling of tanween everywhere
     return re.sub(r"(?<=[\u0600-\u06FF])(?=[A-Za-z])|(?<=[A-Za-z])(?=[\u0600-\u06FF])", " ", text)
 
 
@@ -109,16 +110,14 @@ def main(source):
         for unit in level["units"]:
             for lesson in unit["lessons"]:
                 course |= {w["english"].lower() for w in lesson["vocabulary"]}
-    # Corrections found by reading the finished set: {"drop": [words], "fix": {word: {field: text}}}.
-    hand = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "corrections.json"), encoding="utf-8"))
-    words, taken = [], course | set(hand["drop"])
+    # sources/words.json was read and corrected word by word, and is already in order of use (Docs/CONTENT_QUALITY_RULES.md).
+    words, taken = [], set(course)
     for path in sorted(glob.glob(os.path.join(source, "words", "*.json"))):
         for x in json.load(open(path, encoding="utf-8"))["items"]:
             w = x["w"].lower()
-            if x["l"] not in LEVELS or w in taken or (w.endswith("s") and w[:-1] in taken) or (w.endswith("ly") and w[:-2] in taken and x["ar"].startswith("بشكل")):
-                continue
+            if x["l"] not in LEVELS or w in taken:
+                raise SystemExit(f"word already taught, or without a level: {w}")
             taken.add(w)
-            x = {**x, **hand["fix"].get(w, {})}
             words.append({k: x[k] for k in ("w", "l", "pos", "ipa", "ar", "chunk", "chunkAr", "ex", "exAr")})
     words.sort(key=lambda x: LEVELS.index(x["l"]))   # stable: most-used first inside each level
     write("words", words)
@@ -129,4 +128,4 @@ def main(source):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources"))

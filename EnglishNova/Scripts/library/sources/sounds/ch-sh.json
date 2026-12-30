@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "CH and SH Sounds",
+  "titleAr": "التمييز بين صوتي CH و SH",
+  "howAr": [
+   "صوت (SH) يماثل حرف الشين العربي تماماً؛ يخرج الهواء فيه متدفقاً دون أي انحباس.",
+   "صوت (CH) مركب من صوتين؛ ضع طرف لسانك بقوة على الحنك خلف الأسنان العلوية كما تفعل لنطق حرف التاء لحبس مجرى الهواء تماماً.",
+   "افتح المجرى فجأة ليخرج الهواء بانفجار حاد وصغير مصحوباً بصوت الشين مباشرة كأنك تنطق (تْش).",
+   "لا تهتز الحبال الصوتية في أي من الصوتين؛ إذا تحسست حنجرتك بيدك فلن تجد اهتزازاً.",
+   "المفتاح الصوتي هو النفس: صوت (SH) تيار ممتد، وصوت (CH) حبس مفاجئ يتبعه تفريغ سريع للهواء."
+  ],
+  "testAr": "ضع باطن كفك أمام شفتيك مباشرة وانطق الكلمتين: مع صوت (SH) تشعر بهواء دافئ متصل وناعم، ومع صوت (CH) تصطدم بكفك دفعة هواء مفاجئة وقاطعة تشبه عطسة مكتومة.",
+  "pairs": [
+   {
+    "a": "chair",
+    "b": "share",
+    "aAr": "كرسي",
+    "bAr": "يشارك"
+   },
+   {
+    "a": "cheap",
+    "b": "sheep",
+    "aAr": "رخيص",
+    "bAr": "خروف"
+   },
+   {
+    "a": "chin",
+    "b": "shin",
+    "aAr": "ذقن",
+    "bAr": "قصبة الساق"
+   },
+   {
+    "a": "chip",
+    "b": "ship",
+    "aAr": "رقاقة",
+    "bAr": "سفينة"
+   },
+   {
+    "a": "chore",
+    "b": "shore",
+    "aAr": "عمل روتيني",
+    "bAr": "شاطئ"
+   },
+   {
+    "a": "chew",
+    "b": "shoe",
+    "aAr": "يمضغ",
+    "bAr": "حذاء"
+   },
+   {
+    "a": "choose",
+    "b": "shoes",
+    "aAr": "يختار",
+    "bAr": "أحذية"
+   },
+   {
+    "a": "catch",
+    "b": "cash",
+    "aAr": "يمسك",
+    "bAr": "نقد"
+   },
+   {
+    "a": "match",
+    "b": "mash",
+    "aAr": "عود ثقاب",
+    "bAr": "يهرس"
+   },
+   {
+    "a": "ditch",
+    "b": "dish",
+    "aAr": "خندق",
+    "bAr": "طبق"
+   }
+  ],
+  "words": [
+   "change",
+   "shadow",
+   "kitchen",
+   "cushion",
+   "search",
+   "brush",
+   "chocolate",
+   "shoulder",
+   "branch",
+   "finish"
+  ],
+  "sentences": [
+   "Could you check which shop sells fresh cheese?",
+   "Charlie washed his white shirt after eating cherries.",
+   "She chose a soft cushion for the wooden bench.",
+   "Don't push the child while he's reaching for the shelf.",
+   "We shared a bowl of hot chicken soup by the seashore.",
+   "Watch your fingers while you chop these mushrooms."
+  ],
+  "twister": "Charlie washes cheap chairs with fresh polish."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Awkward 'ضعي أو ضع' phrasing in Arabic instructions (standard instructional Arabic uses the masculine singular for general address).",
+    "Redundant 'نقود نقدية' for cash.",
+    "Slightly clunky translations for 'chip' and 'ditch'."
+   ]
+  }
+ ]
+}

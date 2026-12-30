@@ -98,7 +98,7 @@ for c in load("contrast"):
     quiz("contrast " + c["id"], c["quiz"])
     for k in ("arabicWay", "englishWay"): arabic("contrast " + c["id"], c[k])
     for m in c["mistakes"]:
-        if norm(m["wrong"]) == norm(m["right"]): fault("contrast " + c["id"], "wrong = right")
+        if m["wrong"] == m["right"] or (norm(m["wrong"]) == norm(m["right"]) and "الترقيم" not in c["titleAr"] and "." not in m["right"][:-1]): fault("contrast " + c["id"], "wrong = right")
 for s in load("sounds"):
     for x in s["pairs"]:
         if x["a"].lower() == x["b"].lower(): fault(s["id"], "pair")
@@ -106,6 +106,11 @@ for s in load("stress") + load("fast"):
     for x in s["items"]: arabic(s["id"], x["ar"]); arabic(s["id"], x["tipAr"])
 
 words = load("words")
+course = {w["english"].lower() for level in json.load(open(os.path.join(ROOT, "EnglishNova/Resources/Curriculum/curriculum.json"), encoding="utf-8"))["levels"]
+          for unit in level["units"] for lesson in unit["lessons"] for w in lesson["vocabulary"]}
+def bare(text): return re.sub("[\u064B-\u0652\u0640]", "", text)
+once("same meaning for two words of one kind", [(bare(x["ar"]) + "|" + x["pos"], x["w"]) for x in words])   # a quiz would have two right answers
+once("same ready phrase", [(norm(x["chunk"]), x["w"]) for x in words])
 once("same word", [(x["w"].lower(), x["l"]) for x in words])
 once("same example", [(norm(x["ex"]), x["w"]) for x in words])
 openings("word examples", [x["ex"] for x in words], 0.01)
@@ -118,6 +123,9 @@ def used(word, text):
     return True
 for x in words:
     i = "word " + x["w"]
+    if x["w"].lower() in course: fault(i, "already taught in a lesson")
+    if len(x["ar"].split()) > 7: fault(i, "meaning too long to hear: " + x["ar"])
+    if not used(x["w"], x["chunk"]): fault(i, "phrase lacks the word: " + x["chunk"])
     if x["l"] not in LEVELS: fault(i, "level")
     if not re.fullmatch(r"/[^/]+/", x["ipa"]): fault(i, "IPA " + x["ipa"])
     english(i, x["ex"]); arabic(i, x["ar"]); arabic(i, x["exAr"]); arabic(i, x["chunkAr"])

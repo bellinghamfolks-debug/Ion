@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "title": "Relative Pronouns: Choosing Between Who, Which, Whose, and Where",
+  "titleAr": "ضمائر الوصل: اختيار الكلمة المناسبة بدل «الذي» و«التي»",
+  "level": "B1",
+  "arabicWay": "تستعمل اللغة العربية كلمة واحدة مثل «الذي» أو «التي» للوصل، سواء كان المقصود إنسانًا أو جمادًا أو مكانًا أو ملكية؛ فنقول: «الرجل الذي ساعدني»، و«الكتاب الذي اشتريته»، و«القرية التي عشت فيها».",
+  "englishWay": "تخصّص الإنجليزية ضمير وصل محددًا حسب المعنى: نستخدم who للعاقل، وwhich لغير العاقل، وwhere للمكان الذي يقع فيه حدث، وwhose للملكية. وتستعمل that كبديل شائع لكل من who وwhich.",
+  "mistakes": [
+   {
+    "wrong": "I spoke to the doctor which gave me the prescription.",
+    "right": "I spoke to the doctor who gave me the prescription.",
+    "whyAr": "كلمة doctor تشير إلى إنسان، واللغة الإنجليزية تخصّص who للبشر، بينما تُستعمل which للأشياء."
+   },
+   {
+    "wrong": "Do you know the boy who bicycle broke down outside?",
+    "right": "Do you know the boy whose bicycle broke down outside?",
+    "whyAr": "المعنى هنا يفيد ملكية الدراجة للفتى، وضمير الوصل الدال على الملكية هو whose."
+   },
+   {
+    "wrong": "That is the hospital which I was born.",
+    "right": "That is the hospital where I was born.",
+    "whyAr": "المستشفى هنا مكان وقع فيه حدث (الولادة)، لذلك نستخدم where. أما which فتُستخدم مع الأماكن إذا كانت فاعلاً أو مفعولاً به، مثل قولنا: المستشفى الذي افتُتح أمس."
+   },
+   {
+    "wrong": "She bought a small notebook where had lined pages.",
+    "right": "She bought a small notebook which had lined pages.",
+    "whyAr": "دفتر الملاحظات شيء مادي وليس مكانًا تحدث فيه أفعال، لذا نستعمل معه which."
+   }
+  ],
+  "examples": [
+   {
+    "en": "The friend who lives in Amman sent us some delicious dates.",
+    "ar": "أرسل لنا الصديق الذي يعيش في عمّان بعض التمر اللذيذ."
+   },
+   {
+    "en": "Can you pass me the heavy folder which is on the printer?",
+    "ar": "هل يمكنك مناولتي الملف الثقيل الموجود على الطابعة؟"
+   },
+   {
+    "en": "We visited an old village where my grandfather used to work as a carpenter.",
+    "ar": "زرنا قرية قديمة كان جدي يعمل فيها نجارًا."
+   },
+   {
+    "en": "Yesterday, I helped a driver whose car had broken down.",
+    "ar": "ساعدت أمس سائقًا تعطلت سيارته."
+   },
+   {
+    "en": "I finally found a shop that sells proper Arabic coffee.",
+    "ar": "وجدت أخيرًا متجرًا يبيع قهوة عربية أصلية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My cousin ____ fixed our computer yesterday refused to take any money.",
+    "choices": [
+     "which",
+     "who",
+     "where"
+    ],
+    "answer": "who",
+    "why": "الحديث يدور عن قريب العائلة (إنسان)، لذا يلزم استخدام who."
+   },
+   {
+    "q": "Nobody wanted to sit at the table ____ leg was broken.",
+    "choices": [
+     "whose",
+     "which",
+     "where"
+    ],
+    "answer": "whose",
+    "why": "المقصود هنا الإشارة إلى ساق الطاولة (ملكية الساق للطاولة)، والضمير المناسب للملكية هو whose."
+   },
+   {
+    "q": "I left my winter coat in the locker room ____ we keep our sports gear.",
+    "choices": [
+     "which",
+     "whose",
+     "where"
+    ],
+    "answer": "where",
+    "why": "غرفة الخزائن مكان يجري فيه فعل الحفظ، لذلك نربط الجملة بـ where."
+   },
+   {
+    "q": "Did you find the silver key ____ opens the storage room door?",
+    "choices": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": "which",
+    "why": "المفتاح جماد، والضمير الذي يشير إلى الأشياء هو which."
+   },
+   {
+    "q": "We need a car ____ can fit seven passengers comfortably.",
+    "choices": [
+     "who",
+     "whose",
+     "that"
+    ],
+    "answer": "that",
+    "why": "السيارة غير عاقل، ويمكن استخدام which أو that. بما أن that موجودة في الخيارات، فهي الإجابة الصحيحة."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "problems": [
+    "Mistake 3 used a wrong sentence that was grammatically confusing rather than a clear relative pronoun error.",
+    "Example 2 used 'blue', which is fine, but 'heavy' is more tactile and completely avoids sight-dependence.",
+    "Example 4 was slightly clunky ('whose car engine stopped in the rain').",
+    "Quiz tested 'whose' twice; swapped one out to test 'that' and ensure all pronouns are covered."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "problems": [
+    "Inaccurate explanation regarding 'which' and places (fixed as requested in questionsThatFailed)."
+   ]
+  }
+ ]
+}

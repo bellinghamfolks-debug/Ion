@@ -1,0 +1,203 @@
+{
+ "doc": {
+  "title": "The Crossing Button",
+  "titleAr": "زر معبر المشاة",
+  "lines": [
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Put on your coat, Desmond.",
+    "ar": "ارتدِ معطفك يا ديزموند."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Why? It's early.",
+    "ar": "لماذا؟ ما زال الوقت مبكراً."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "The library closes in twenty minutes.",
+    "ar": "ستُغلق المكتبة بعد عشرين دقيقة."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "I'm ready. I'll run ahead.",
+    "ar": "أنا مستعد. سأسبقك ركضاً."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "And wait at every red light?",
+    "ar": "وتنتظر عند كل إشارة حمراء؟"
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "No, I push the street buttons.",
+    "ar": "لا، سأضغط أزرار الإشارة في الشارع."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "A listener asked about those today.",
+    "ar": "سألتنا إحدى المستمعات عنها اليوم."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Mona's question?",
+    "ar": "سؤال منى؟"
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Yes. She asked if they work.",
+    "ar": "نعم. سألت إن كانت تعمل حقاً."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "They do! They stop the cars.",
+    "ar": "إنها تعمل بالطبع! فهي توقف السيارات."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Not in this town.",
+    "ar": "ليس في هذه المدينة."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "You're joking.",
+    "ar": "أنتِ تمزحين."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Computers control the lights all day.",
+    "ar": "تتحكم الحواسيب في الإشارات طوال اليوم."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "So the button does nothing?",
+    "ar": "إذن الزر لا يفعل شيئاً؟"
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "It makes a sound for blind walkers.",
+    "ar": "يُصدر صوتاً لتنبيه المشاة المكفوفين."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "That is helpful. But cars still go?",
+    "ar": "هذا مفيد، لكن السيارات تواصل السير؟"
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Yes. The light changes on a timer.",
+    "ar": "نعم، تتغير الإشارة وفق موقّت زمني."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Then running will not help.",
+    "ar": "إذن لن يفيدنا الركض في شيء."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Main Street has four slow lights.",
+    "ar": "شارع 'مين ستريت' فيه أربع إشارات بطيئة."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "We can cut through the park.",
+    "ar": "يمكننا اختصار الطريق عبر الحديقة."
+   },
+   {
+    "speaker": "Brooke",
+    "voice": "us-female",
+    "text": "Smart choice. No lights there.",
+    "ar": "خيار ذكي، فلا توجد إشارات هناك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Desmond want to run ahead?",
+    "choices": [
+     "To meet Mona at the library",
+     "To beat the library's closing time",
+     "To test if the buttons make sounds"
+    ],
+    "answer": "To beat the library's closing time",
+    "why": "أراد ديزموند الإسراع لأن المكتبة ستُغلق أبوابها بعد عشرين دقيقة فقط."
+   },
+   {
+    "q": "What does the crosswalk button actually do in their town?",
+    "choices": [
+     "It stops traffic immediately",
+     "It makes a sound for blind pedestrians",
+     "It turns the lights green for cars"
+    ],
+    "answer": "It makes a sound for blind pedestrians",
+    "why": "أوضحت بروك أن الزر يصدر تنبيهاً صوتياً لمساعدة المشاة المكفوفين ولا يتحكم في سرعة الإشارة."
+   },
+   {
+    "q": "How do Brooke and Desmond change their travel plan?",
+    "choices": [
+     "They take the bus along Main Street",
+     "They wait until tomorrow to visit",
+     "They walk through the park instead"
+    ],
+    "answer": "They walk through the park instead",
+    "why": "قررا المشي عبر الحديقة لتفادي إشارات المرور البطيئة في الشارع الرئيسي."
+   }
+  ],
+  "words": [
+   {
+    "en": "put on",
+    "ar": "يرتدي"
+   },
+   {
+    "en": "early",
+    "ar": "مبكراً"
+   },
+   {
+    "en": "push",
+    "ar": "يضغط"
+   },
+   {
+    "en": "control",
+    "ar": "يتحكم في"
+   },
+   {
+    "en": "helpful",
+    "ar": "مفيد"
+   },
+   {
+    "en": "slow",
+    "ar": "بطيء"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "editor": "fast",
+   "problems": [
+    "Desmond acted as a passive prompter feeding questions to Brooke rather than a real conversational partner.",
+    "Failed the brief requirement for real speech variation with two-word lines.",
+    "Unnatural English phrasing in Desmond's opening ('I run and press every street button')."
+   ]
+  }
+ ]
+}

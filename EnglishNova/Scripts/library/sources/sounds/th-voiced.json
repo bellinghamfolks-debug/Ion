@@ -1,0 +1,107 @@
+{
+ "doc": {
+  "title": "Voiced TH Sound (/ð/) vs Z and D",
+  "titleAr": "صوت الذال في الإنجليزية ومقارنته بالزاي والدال",
+  "howAr": [
+   "أخرج طرف لسانك قليلاً بين أسنانك العلوية والسفلية دون الضغط عليه بشدة.",
+   "دع الهواء يمر بنعومة عبر الفجوة بين لسانك وحواف أسنانك دون أن تحبسه كلياً.",
+   "شغّل أوتارك الصوتية لتصدر رنيناً واهتزازاً مستمراً كصوت حرف الذال تماماً.",
+   "تجنب رفع لسانك إلى سقف الحلق خلف الأسنان حتى لا يتحول الصوت إلى صوت حرف الدال.",
+   "احرص على ألا تسحب لسانك خلف أسنانك المطبقة حتى لا يتحول الصوت إلى صوت حرف الزاي الصفيري."
+  ],
+  "testAr": "ضع سبابتك على مقدمة حنجرتك: ستشعر باهتزاز ورنين واضح عند نطق الصوت. ثم ضع إصبعاً آخر أمام شفتيك: ستشعر بمرور تيار هواء خفيف ومستمر بدون دفعة انفجارية كما في حرف الدال.",
+  "pairs": [
+   {
+    "a": "then",
+    "b": "den",
+    "aAr": "حينئذ",
+    "bAr": "عرين"
+   },
+   {
+    "a": "they",
+    "b": "day",
+    "aAr": "هم",
+    "bAr": "يوم"
+   },
+   {
+    "a": "there",
+    "b": "dare",
+    "aAr": "هناك",
+    "bAr": "يجرؤ"
+   },
+   {
+    "a": "though",
+    "b": "dough",
+    "aAr": "مع أن",
+    "bAr": "عجين"
+   },
+   {
+    "a": "breathe",
+    "b": "breeze",
+    "aAr": "يتنفس",
+    "bAr": "نسيم"
+   },
+   {
+    "a": "clothe",
+    "b": "close",
+    "aAr": "يكسو",
+    "bAr": "يُغلق"
+   },
+   {
+    "a": "teethe",
+    "b": "tease",
+    "aAr": "يُسنّن",
+    "bAr": "يمازح"
+   },
+   {
+    "a": "loathe",
+    "b": "load",
+    "aAr": "يمقت",
+    "bAr": "حمولة"
+   },
+   {
+    "a": "writhe",
+    "b": "ride",
+    "aAr": "يتلوى",
+    "bAr": "يركب"
+   },
+   {
+    "a": "worthy",
+    "b": "wordy",
+    "aAr": "جدير",
+    "bAr": "مسهب"
+   }
+  ],
+  "words": [
+   "brother",
+   "weather",
+   "feather",
+   "leather",
+   "together",
+   "gather",
+   "smooth",
+   "southern",
+   "either",
+   "another"
+  ],
+  "sentences": [
+   "My father and brother work together in southern Jordan.",
+   "Whether it rains or not, we prefer to gather outside.",
+   "Take another blanket if you can't breathe well in this cold weather.",
+   "Neither of them likes this cold weather.",
+   "Those workers told their manager they needed more leather.",
+   "The doctor said his breathing sounds much smoother today."
+  ],
+  "twister": "My mother and father gather smooth leather together in southern weather."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "English capital letters were placed in parentheses directly next to Arabic text in howAr, violating Rule 6.",
+    "Sentence 3 used the uncontracted 'cannot' instead of natural spoken contraction 'can't', violating Rule 2."
+   ]
+  }
+ ]
+}

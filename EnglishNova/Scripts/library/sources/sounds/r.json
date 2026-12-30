@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "title": "Mastering the English R Sound",
+  "titleAr": "إتقان نطق صوت R الإنجليزي",
+  "howAr": [
+   "الفرق الأساسي: الراء العربية يضرب فيها طرف اللسان خلف الأسنان العلوية فيهتز، أما صوت (R) الإنجليزي فلا يلمس فيه طرف اللسان أي جزء من الفم إطلاقاً.",
+   "اسحب لسانك قليلاً إلى منتصف الفم، واجعل طرفه يرتفع للأعلى باتجاه سقف الحلق مع إبقائه معلقاً في الهواء دون ملامسة.",
+   "اضغط جانبي لسانك بلطف على الأضراس العلوية الخلفية لتثبيته، تاركاً مجرى في المنتصف ليمر الهواء بحرية.",
+   "ضم شفتيك قليلاً للأمام بحركة دائرية رخوة كما لو كنت تتهيأ لنطق حرف الواو.",
+   "أخرج الصوت من حنجرتك بنعومة واستمرار، مع الحفاظ على تدفق الهواء دون أي طرطقة أو تقطيع."
+  ],
+  "testAr": "ضع إصبعك أمام فمك وتحسس لسانك من الداخل: عند نطق (R) الإنجليزية بشكل صحيح، لن تشعر بنبضات هواء متقطعة على إصبعك، ولن يدق لسانك لثتك العلوية أبداً بل يظل ثابتاً في مكانه.",
+  "pairs": [
+   {
+    "a": "red",
+    "b": "led",
+    "aAr": "أحمر",
+    "bAr": "قاد"
+   },
+   {
+    "a": "right",
+    "b": "light",
+    "aAr": "يمين",
+    "bAr": "ضوء"
+   },
+   {
+    "a": "row",
+    "b": "low",
+    "aAr": "صف",
+    "bAr": "منخفض"
+   },
+   {
+    "a": "rake",
+    "b": "lake",
+    "aAr": "مشط الحديقة",
+    "bAr": "بحيرة"
+   },
+   {
+    "a": "ramp",
+    "b": "lamp",
+    "aAr": "منحدر",
+    "bAr": "مصباح"
+   },
+   {
+    "a": "race",
+    "b": "lace",
+    "aAr": "سباق",
+    "bAr": "رباط"
+   },
+   {
+    "a": "rip",
+    "b": "lip",
+    "aAr": "يمزق",
+    "bAr": "شفة"
+   },
+   {
+    "a": "read",
+    "b": "lead",
+    "aAr": "يقرأ",
+    "bAr": "يقود"
+   },
+   {
+    "a": "pray",
+    "b": "play",
+    "aAr": "يصلي",
+    "bAr": "يلعب"
+   },
+   {
+    "a": "grow",
+    "b": "glow",
+    "aAr": "ينمو",
+    "bAr": "يتوهج"
+   }
+  ],
+  "words": [
+   "rain",
+   "river",
+   "green",
+   "bread",
+   "train",
+   "carry",
+   "morning",
+   "street",
+   "bridge",
+   "travel"
+  ],
+  "sentences": [
+   "Could you bring three warm drinks from the kitchen?",
+   "My brother rarely drives across the narrow river bridge at night.",
+   "We didn't order red grapes for the fruit salad.",
+   "If the morning train arrives early, wait for me by the entrance.",
+   "Fresh strawberries always taste better at room temperature.",
+   "Rami dropped his car keys right outside the grocery store."
+  ],
+  "twister": "Robert rarely runs around red brick roads."
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "A few word glosses in the minimal pairs offered multiple slash-separated definitions instead of the single most direct and common equivalent."
+   ]
+  }
+ ]
+}

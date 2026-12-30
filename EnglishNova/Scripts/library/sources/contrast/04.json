@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "title": "Word Order: Subject First",
+  "titleAr": "ترتيب الكلمات: الفاعل أولاً",
+  "level": "A1",
+  "arabicWay": "في اللغة العربية، يمكن أن تبدأ الجملة بالفعل قبل الفاعل بشكل طبيعي وشائع، فنقول مثلاً: «سافرَ والدي صباح اليوم».",
+  "englishWay": "في اللغة الإنجليزية، يجب أن تبدأ الجملة الخبرية بالفاعل أولاً ثم الفعل. لا يصح أبداً تقديم الفعل على الفاعل في الجمل العادية، كما لا يمكن حذف الفاعل حتى لو فُهم من السياق.",
+  "mistakes": [
+   {
+    "wrong": "Arrived my uncle yesterday.",
+    "right": "My uncle arrived yesterday.",
+    "whyAr": "في الإنجليزية نضع الفاعل (My uncle) أولاً ثم الفعل (arrived)، ولا يجوز البدء بالفعل."
+   },
+   {
+    "wrong": "Plays Tariq football every Friday.",
+    "right": "Tariq plays football every Friday.",
+    "whyAr": "يجب أن يسبق الفاعل (Tariq) الفعل (plays) في الجملة الخبرية."
+   },
+   {
+    "wrong": "Is very cold outside.",
+    "right": "It is very cold outside.",
+    "whyAr": "لا يمكن إسقاط الفاعل في الإنجليزية، ونستخدم الضمير (It) للحديث عن الطقس."
+   },
+   {
+    "wrong": "Love pizza very much.",
+    "right": "I love pizza very much.",
+    "whyAr": "لا يمكن حذف الفاعل في الإنجليزية حتى لو كان مفهوماً من السياق، بل يجب ذكر الضمير (I)."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Mona baked fresh bread this morning.",
+    "ar": "خبزت منى خبزاً طازجاً هذا الصباح."
+   },
+   {
+    "en": "My new phone takes great pictures.",
+    "ar": "يلتقط هاتفي الجديد صوراً رائعة."
+   },
+   {
+    "en": "It always snows here in January.",
+    "ar": "يتساقط الثلج هنا دائماً في شهر يناير."
+   },
+   {
+    "en": "The children are sleeping upstairs.",
+    "ar": "ينام الأطفال في الطابق العلوي."
+   },
+   {
+    "en": "Nobody knows the answer to that question.",
+    "ar": "لا أحد يعرف الإجابة على ذلك السؤال."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ me an hour ago.",
+    "choices": [
+     "Omar called",
+     "Called Omar",
+     "Omar he called"
+    ],
+    "answer": "Omar called",
+    "why": "نضع الفاعل (Omar) ثم الفعل (called). لا نبدأ بالفعل، ولا نكرر الفاعل بضمير (he)."
+   },
+   {
+    "q": "____ the bus to the library.",
+    "choices": [
+     "My cousins took",
+     "Took my cousins",
+     "My cousins they took"
+    ],
+    "answer": "My cousins took",
+    "why": "تبدأ الجملة بالفاعل (My cousins) ثم الفعل (took) مباشرة."
+   },
+   {
+    "q": "____ very cold in the room.",
+    "choices": [
+     "It is",
+     "Is",
+     "There is"
+    ],
+    "answer": "It is",
+    "why": "لا يمكن حذف الفاعل في الإنجليزية، ونستخدم الضمير (It) للحديث عن حالة الجو أو المكان."
+   },
+   {
+    "q": "Every morning, ____ a cup of warm tea.",
+    "choices": [
+     "Grandma drinks",
+     "drinks Grandma",
+     "Grandma she drinks"
+    ],
+    "answer": "Grandma drinks",
+    "why": "حتى بعد عبارة الوقت، يجب أن يأتي الفاعل (Grandma) قبل الفعل (drinks)."
+   },
+   {
+    "q": "____ a new wall in the garden.",
+    "choices": [
+     "The workers built",
+     "Built the workers",
+     "The workers they built"
+    ],
+    "answer": "The workers built",
+    "why": "في الجملة الخبرية نضع الفاعل (The workers) قبل الفعل (built)."
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "problems": [
+    "Quiz choices did not fit the blanks grammatically (e.g., placing 'Called Omar' in a blank before 'called you' creates nonsense, not a typical mistake).",
+    "Missed the opportunity to address the very common Arabic mistake of dropping the subject entirely (pro-drop).",
+    "Some examples were a bit generic; improved variety in sentence structures and vocabulary while keeping it A1."
+   ]
+  }
+ ]
+}

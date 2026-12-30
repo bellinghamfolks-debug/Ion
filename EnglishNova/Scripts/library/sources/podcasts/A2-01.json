@@ -1,0 +1,190 @@
+{
+ "doc": {
+  "title": "Drying in the Wind",
+  "titleAr": "التجفيف في مهب الريح",
+  "lines": [
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Pass me two extra pegs from your basket.",
+    "ar": "أعطني مشبكين إضافيين من سلتك."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Here. Are you hanging your wet work shirt out here?",
+    "ar": "تفضل. هل ستعلق قميص عملك المبلل هنا في الخارج؟"
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Yes, but the sun is behind thick clouds today.",
+    "ar": "نعم، لكن الشمس خلف غيوم كثيفة اليوم."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "The sun doesn't matter. Feel this strong breeze!",
+    "ar": "الشمس لا تهم. اشعر بهذا النسيم القوي!"
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Wind is cold, Fiona. Heat dries things, not cold air.",
+    "ar": "الرياح باردة يا فيونا. الحرارة هي ما يجفف الأشياء، وليس الهواء البارد."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Wind works differently. Wet clothes make the air right next to them damp.",
+    "ar": "الرياح تعمل بطريقة مختلفة. الملابس المبللة تجعل الهواء الملاصق لها رطباً."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Because the water leaves the fabric. I know that.",
+    "ar": "لأن الماء يخرج من القماش. أعرف ذلك."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "But then that nearby air gets completely full of invisible water.",
+    "ar": "لكن بعد ذلك يمتلئ ذلك الهواء القريب تماماً بماء غير مرئي."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Let me guess. The water inside the shirt has nowhere to go.",
+    "ar": "دعيني أخمن. لن يجد الماء الموجود داخل القميص مكاناً يذهب إليه."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Yes. That wet air just sits there like a blanket.",
+    "ar": "نعم. ذلك الهواء الرطب يبقى هناك كبطانية."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "So the breeze pushes the damp air away.",
+    "ar": "إذن، يدفع النسيم الهواء الرطب بعيداً."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "And brings fresh, dry air to take its place.",
+    "ar": "ويجلب هواءً جافاً ومنعشاً ليحل محله."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Which makes space for more water to leave the cloth.",
+    "ar": "مما يوفر مساحة لخروج مزيد من الماء من القماش."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Indoor air gets full of water with closed windows.",
+    "ar": "هواء الغرفة يمتلئ بالماء عندما تكون النوافذ مغلقة."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "No wonder my towels stayed damp inside yesterday!",
+    "ar": "لا عجب أن مناشفي بقيت رطبة في الداخل بالأمس!"
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Put three pegs on that collar, by the way.",
+    "ar": "بالمناسبة، ضع ثلاثة مشابك على تلك الياقة."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Three? Two is usually enough.",
+    "ar": "ثلاثة؟ اثنان يكفيان عادة."
+   },
+   {
+    "speaker": "Fiona",
+    "voice": "uk-female",
+    "text": "Not today. This gust will steal your shirt!",
+    "ar": "ليس اليوم. هذه الهبة ستسرق قميصك!"
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "I better use four. I need this for my evening shift.",
+    "ar": "من الأفضل أن أستخدم أربعة. أحتاج هذا لنوبة عملي المسائية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was Fahad unsure about hanging his shirt outside?",
+    "choices": [
+     "The sun was hidden behind clouds.",
+     "He did not have enough plastic pegs.",
+     "A rainstorm was about to start."
+    ],
+    "answer": "The sun was hidden behind clouds.",
+    "why": "تردد فهد لأن الجو كان غائماً، وظن أن الملابس تحتاج إلى حرارة الشمس المباشرة لتجف."
+   },
+   {
+    "q": "How does wind help wet clothes dry, according to Fiona?",
+    "choices": [
+     "It makes the fabric much warmer.",
+     "It blows away the damp air around them.",
+     "It shakes the water drops onto the floor."
+    ],
+    "answer": "It blows away the damp air around them.",
+    "why": "شرحت فيونا أن الرياح تبعد الهواء الرطب المحيط بالملابس، مما يسمح لهواء جاف باستيعاب المزيد من الرطوبة."
+   },
+   {
+    "q": "Why were Fahad's towels still damp yesterday?",
+    "choices": [
+     "He dried them in a room with closed windows.",
+     "He washed them with cold water twice.",
+     "He left them in the washing basket all night."
+    ],
+    "answer": "He dried them in a room with closed windows.",
+    "why": "أوضح الحوار أن هواء الغرفة المغلقة يمتلئ بالرطوبة بسرعة، فلا تجف الأقمشة جيداً."
+   }
+  ],
+  "words": [
+   {
+    "en": "peg",
+    "ar": "مشبك غسيل"
+   },
+   {
+    "en": "breeze",
+    "ar": "نسيم"
+   },
+   {
+    "en": "damp",
+    "ar": "رطب"
+   },
+   {
+    "en": "invisible",
+    "ar": "غير مرئي"
+   },
+   {
+    "en": "gust",
+    "ar": "هبة ريح"
+   },
+   {
+    "en": "fabric",
+    "ar": "قماش"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "rewritten",
+   "problems": [
+    "prompter dynamic: Fahad just asks leading questions for Fiona's lecture",
+    "chain of question-answer",
+    "stock replies used too often"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "doc": {
+  "title": "Morning at the Fish Market",
+  "titleAr": "صباح في سوق السمك",
+  "lines": [
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "My sneakers completely lost their grip on the wet tiles.",
+    "ar": "فقد حذائي الرياضي ثباته تمامًا على البلاط المبلل."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Wait, why were you running?",
+    "ar": "مهلًا، لماذا كنت تركض؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "I wasn't running! A worker threw a bucket of ice water across the floor.",
+    "ar": "لم أكن أركض! ألقى أحد العمال دلوًا من الماء المثلج على الأرض."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "At five in the morning?",
+    "ar": "في الخامسة صباحًا؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "Yes! They wash the floor constantly to wash away fish scales and slime.",
+    "ar": "نعم! يغسلون الأرض باستمرار لإزالة قشور السمك وبقاياه اللزجة."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Did it smell bad in there?",
+    "ar": "هل كانت الرائحة كريهة هناك؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "Not at all. It smelled like clean sea air and crushed ice.",
+    "ar": "أبدًا، بل كانت تشبه هواء البحر النقي والثلج المجروش."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "What about that loud noise on your phone recording?",
+    "ar": "وماذا عن ذلك الصوت العالي في تسجيل هاتفك؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "Big heavy knives. Fish sellers were cutting tuna on thick wooden blocks.",
+    "ar": "سكاكين كبيرة وثقيلة. كان بائعو السمك يقطعون سمك التونة على كتل خشبية سميكة."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "It sounded like small explosions.",
+    "ar": "كان صوته كأنه انفجارات صغيرة."
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "The chopping sound echoed off the wet concrete walls.",
+    "ar": "تردد صدى صوت التقطيع على الجدران الخرسانية المبللة."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "So how did you stop yourself from slipping?",
+    "ar": "إذن كيف منعت نفسك من الانزلاق؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "I watched an older seller walk past me.",
+    "ar": "راقبت بائعًا مسنًا مر بجانبي."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "What did he do differently?",
+    "ar": "ماذا فعل بشكل مختلف؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "He never lifted his boots off the tiles.",
+    "ar": "لم يكن يرفع حذاءه عن البلاط أبدًا."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "He slid his feet?",
+    "ar": "كان يزلق قدميه؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "Yes, like walking on a frozen lake.",
+    "ar": "نعم، تمامًا كالمشي على بحيرة متجمدة."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Did that actually work with your sneakers?",
+    "ar": "وهل نجح ذلك معك بحذائك الرياضي؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "A little, but flat running shoes cannot grip wet stone.",
+    "ar": "قليلًا، لكن أحذية الجري المسطحة لا تثبت على الحجر المبلل."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Are you going back there, Majid?",
+    "ar": "هل ستعود إلى هناك يا ماجد؟"
+   },
+   {
+    "speaker": "Majid",
+    "voice": "young-male",
+    "text": "Tomorrow morning, but only in tall rubber boots.",
+    "ar": "صباح الغد، ولكن بحذاء مطاطي طويل فقط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was the floor of the market wet and slippery?",
+    "choices": [
+     "Workers washed it constantly with cold water.",
+     "Heavy rain came through the open roof.",
+     "Melting fish boxes leaked across the tiles."
+    ],
+    "answer": "Workers washed it constantly with cold water.",
+    "why": "ذكر ماجد أن العمال يلقون دلاء الماء البارد باستمرار لإزالة قشور السمك والمخلفات."
+   },
+   {
+    "q": "Why did the chopping sound seem so loud?",
+    "choices": [
+     "The market hall was completely empty.",
+     "The noise bounced off wet concrete walls.",
+     "Sellers used electric cutting saws."
+    ],
+    "answer": "The noise bounced off wet concrete walls.",
+    "why": "أوضح ماجد أن صوت السكاكين الثقيلة تردد صداه على الجدران الخرسانية المبللة."
+   },
+   {
+    "q": "What technique helped the older seller move safely?",
+    "choices": [
+     "Walking fast without stopping.",
+     "Stepping only on dry wooden boards.",
+     "Sliding his boots without lifting them."
+    ],
+    "answer": "Sliding his boots without lifting them.",
+    "why": "لاحظ ماجد أن البائع المسن لم يكن يرفع حذاءه عن البلاط، بل كان يزلق قدميه بثبات."
+   }
+  ],
+  "words": [
+   {
+    "en": "grip",
+    "ar": "ثبات"
+   },
+   {
+    "en": "tiles",
+    "ar": "بلاط"
+   },
+   {
+    "en": "constantly",
+    "ar": "باستمرار"
+   },
+   {
+    "en": "echo",
+    "ar": "يتردد صداه"
+   },
+   {
+    "en": "slip",
+    "ar": "ينزلق"
+   },
+   {
+    "en": "rubber",
+    "ar": "مطاط"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Uncontracted 'was not' in spoken dialogue sounded stiff for CEFR A2 informal speech."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Factual inaccuracy: market floors are washed constantly to clear away fish slime, scales, and blood for sanitation, not to keep the entire room freezing cold."
+   ]
+  }
+ ]
+}

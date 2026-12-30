@@ -1,0 +1,221 @@
+{
+ "doc": {
+  "title": "Why Heavy Ships Float",
+  "titleAr": "لماذا تطفو السفن الثقيلة؟",
+  "lines": [
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Joan, please sign my cargo sheet right now.",
+    "ar": "جوان، يُرجى توقيع ورقة الشحنة الآن."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Did your team finish loading the passenger bags?",
+    "ar": "هل أنهى فريقك تحميل حقائب الركاب؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Yes, five heavy carts of luggage and food crates.",
+    "ar": "نعم، خمس عربات ثقيلة من الأمتعة وصناديق الطعام."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Good. The ship leaves the port in ten minutes.",
+    "ar": "جيد. ستغادر السفينة الميناء خلال عشر دقائق."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Are you sure it will stay on top of the water?",
+    "ar": "هل أنتِ متأكدة من أنها ستطفو على وجه الماء؟"
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "What are you worried about?",
+    "ar": "ممَّ تقلق؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Even a small iron nail drops straight to the bottom.",
+    "ar": "حتى مسمار الحديد الصغير يسقط مباشرةً إلى القاع."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "A nail is solid metal.",
+    "ar": "المسمار معدن مصمت."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Well, this ferry is made of thick steel plates!",
+    "ar": "حسنًا، هذه العبّارة مصنوعة من ألواح فولاذية سميكة!"
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "True, but it's not solid inside.",
+    "ar": "صحيح، لكنها ليست مصمتة من الداخل."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "It felt completely solid when I walked across the deck.",
+    "ar": "بدت صلبةً تمامًا حين سرتُ على سطحها."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Think about the passenger cabins, long hallways, and restaurants.",
+    "ar": "فكّر في مقصورات الركاب والممرات الطويلة والمطاعم."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "They are full of beds and tables.",
+    "ar": "إنها مليئة بالأسِرّة والطاولات."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Mostly, they are full of trapped air.",
+    "ar": "في الغالب، هي مليئة بهواء محبوس."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Just air?",
+    "ar": "مجرد هواء؟"
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Yes. A block of seawater that size weighs far more than this entire ship.",
+    "ar": "نعم. كتلة من ماء البحر بهذا الحجم تزن أكثر بكثير من هذه السفينة بأكملها."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "I can hear the waves crashing against the hull.",
+    "ar": "أستطيع سماع الأمواج وهي ترتطم بهيكل السفينة."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "The heavy water pushes up and holds the light ship high.",
+    "ar": "الماء الثقيل يدفع إلى أعلى ويُبقي السفينة الخفيفة طافية."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "So all that open space saves us?",
+    "ar": "إذن كل تلك المساحة الفارغة هي ما ينقذنا؟"
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "It keeps three thousand passengers safe above the waves.",
+    "ar": "إنها تُبقي ثلاثة آلاف راكب بأمان فوق الأمواج."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "young-male",
+    "text": "Then I can load that final crate of fruit.",
+    "ar": "إذن يمكنني تحميل صندوق الفاكهة الأخير."
+   },
+   {
+    "speaker": "Joan",
+    "voice": "us-female",
+    "text": "Move fast, Owen, or the crew pulls the ramp up!",
+    "ar": "تحرّك بسرعة يا أوين، وإلا سيرفع الطاقم الممشى!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What practical task does Owen want Joan to do at the beginning?",
+    "choices": [
+     "Sign his cargo document",
+     "Help him carry luggage",
+     "Inspect the food crates"
+    ],
+    "answer": "Sign his cargo document",
+    "why": "طلب أوين من جوان في بداية الحوار توقيع ورقة الشحنة الخاصة به."
+   },
+   {
+    "q": "Why does the metal ship stay afloat instead of sinking like a nail?",
+    "choices": [
+     "It contains huge spaces filled with air",
+     "It has engines that constantly lift the hull",
+     "It is coated with a special waterproof oil"
+    ],
+    "answer": "It contains huge spaces filled with air",
+    "why": "أوضحت جوان أن السفينة ليست مصمتة كالمسمار، بل تحوي مساحات شاسعة من الهواء تجعل كثافتها الإجمالية خفيفة."
+   },
+   {
+    "q": "What does Owen decide to do after listening to Joan?",
+    "choices": [
+     "Load the final crate of fruit",
+     "Check the tickets of passengers",
+     "Remove heavy carts from the deck"
+    ],
+    "answer": "Load the final crate of fruit",
+    "why": "اطمأن أوين بعد سماع الشرح وقرر إضافة الصندوق الأخير من الفاكهة إلى السفينة."
+   }
+  ],
+  "words": [
+   {
+    "en": "sign",
+    "ar": "يوقّع"
+   },
+   {
+    "en": "finish loading",
+    "ar": "ينتهي من التحميل"
+   },
+   {
+    "en": "leaves the port",
+    "ar": "تغادر الميناء"
+   },
+   {
+    "en": "worried about",
+    "ar": "قلق بشأن"
+   },
+   {
+    "en": "is made of",
+    "ar": "مصنوع من"
+   },
+   {
+    "en": "heavy",
+    "ar": "ثقيل"
+   },
+   {
+    "en": "move fast",
+    "ar": "تحرّك بسرعة"
+   }
+  ]
+ },
+ "log": [
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Uncontracted 'it is not' sounded stiff in rapid workplace speech.",
+    "'Without fear' sounded melodramatic for an everyday cargo worker loading fruit; adjusted to 'without worrying'."
+   ]
+  },
+  {
+   "verdict": "edited",
+   "editor": "fast",
+   "problems": [
+    "Line 18 incorrectly claimed the displaced water is heavier than the entire ship in equilibrium; scientifically, the hollow hull gives the ship an overall average density lower than water, meaning a block of water equal to the hull's total volume would be much heavier.",
+    "Line 17 used sight-dependent phrasing ('I saw the big waves'). Changed to auditory feedback for blind listeners.",
+    "Lines needed tighter colloquial rhythm suitable for CEFR A2."
+   ]
+  }
+ ]
+}

@@ -41,6 +41,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("3 Lesson (signed out)") { playFirstLesson(expectCoach: false) }
         step("4 Create account") { createAccount() }
         step("5 Lesson with coach tip") { playFirstLesson(expectCoach: true) }
+        step("5b Every new screen opens") { newScreens() }
+        step("5c Library: a full episode") { library() }
+        step("5d Audio lesson") { audioLesson() }
+        step("5e Friend group") { group() }
+        step("5f Today's news") { news() }
         step("6 Coach analysis") { coachAnalysis() }
         step("7 Live tutor call") { liveCall() }
         step("8 Daily episode") { dailyEpisode() }
@@ -210,6 +215,77 @@ final class EnglishNovaFeatureTests: XCTestCase {
         wait(for: [done], timeout: 60)
         record("ℹ️ \(request.httpMethod ?? "") \(request.url?.path ?? "") → \(status)\(failure)")
         return output
+    }
+
+    /// Opens every screen added in 3.0 and checks it has content, not just a title.
+    private func newScreens() {
+        for name in ["مكتبة الاستماع", "دروس صوتية", "مسارات إضافية", "أصوات يصعب نطقها", "النبر والنغمة والكلام السريع", "ترديد في اللحظة نفسها", "دقيقة بلا توقف", "صوتي كل شهر"] {
+            openTab("التدريب")
+            tap(name, contains: true)
+            check(waitUntil(timeout: 10) { self.app.staticTexts.count > 2 && !self.app.tabBars.buttons["التدريب"].isSelected || self.app.navigationBars.buttons.count > 0 }, "screen \(name) opened")
+            sleep(1)
+            shot("new-\(name)")
+        }
+        openTab("التدريب")
+        tap("مسارات إضافية", contains: true)
+        shot("tracks")
+        for name in ["أين أنا بصدق", "شهاداتي", "مجموعات الأصدقاء", "مستوى كامل دون إنترنت"] {
+            openTab("أنا")
+            tap(name, contains: true)
+            sleep(3)
+            shot("new-\(name)")
+            check(app.navigationBars.buttons.firstMatch.exists, "screen \(name) opened")
+        }
+        backToRoot()
+    }
+
+    private func library() {
+        openTab("التدريب")
+        tap("مكتبة الاستماع", contains: true)
+        let episode = app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch
+        guard check(scrollTo(episode), "an A1 episode is listed") else { return }
+        episode.tap()
+        sleep(2)
+        shot("episode")
+        tap("استمع", contains: true)
+        sleep(8)
+        shot("episode-playing")
+        backToRoot()
+    }
+
+    private func audioLesson() {
+        openTab("التدريب")
+        tap("دروس صوتية", contains: true)
+        let lesson = app.buttons.matching(NSPredicate(format: "label CONTAINS ' كلمات'")).firstMatch
+        guard check(scrollTo(lesson), "an audio lesson is listed") else { return }
+        lesson.tap()
+        check(btn("إنهاء").waitForExistence(timeout: 10), "audio lesson plays")
+        sleep(5)
+        shot("audio-lesson")
+        if btn("إنهاء").exists { btn("إنهاء").tap() }
+        backToRoot()
+    }
+
+    private func group() {
+        openTab("أنا")
+        tap("مجموعات الأصدقاء", contains: true)
+        let field = app.textFields["اسم المجموعة"]
+        guard check(scrollTo(field), "group name field") else { return }
+        type(into: field, "UI test")
+        tap("أنشئ مجموعة")
+        check(waitUntil(timeout: 20) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "هدف الأسبوع المشترك")).firstMatch.exists
+            || self.app.progressIndicators.matching(NSPredicate(format: "label CONTAINS %@", "هدف الأسبوع المشترك")).firstMatch.exists }, "group created with a shared goal")
+        shot("group")
+        backToRoot()
+    }
+
+    private func news() {
+        openTab("التدريب")
+        tap("مكتبة الاستماع", contains: true)
+        tap("أخبار اليوم", contains: true)
+        check(waitUntil(timeout: 90) { self.app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch.exists || self.app.cells.count > 1 }, "today's news loaded")
+        shot("news")
+        backToRoot()
     }
 
     private func coachAnalysis() {

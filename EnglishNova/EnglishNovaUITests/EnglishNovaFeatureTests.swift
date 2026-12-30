@@ -251,6 +251,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
         let episode = app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch
         guard check(scrollTo(episode), "an A1 episode is listed") else { return }
         episode.tap()
+        // The first match can be a season or a book: open its first part.
+        if !btn("library.play").waitForExistence(timeout: 4) {
+            let part = app.buttons.matching(NSPredicate(format: "label CONTAINS '1. '")).firstMatch
+            if check(scrollTo(part), "the series lists its parts") { part.tap() }
+        }
         sleep(2)
         shot("episode")
         if check(btn("library.play").waitForExistence(timeout: 6), "play button exists") { btn("library.play").tap() }

@@ -1,0 +1,183 @@
+{
+ "doc": {
+  "title": "No Slides",
+  "titleAr": "بلا شرائح",
+  "lines": [
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "They're gone. Forty slides. The file says \"damaged\", and we're on in ten minutes.",
+    "ar": "اختفت. أربعون شريحة. يقول الملف «تالف»، وسنبدأ بعد عشر دقائق."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "All right. Put the laptop down before you damage that too.",
+    "ar": "حسنًا. ضع الحاسوب قبل أن تتلفه أيضًا."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Shall I try to rebuild them?",
+    "ar": "هل أحاول أن أعيد بناءها؟"
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "In ten minutes you'd make four bad ones. Tell me this: what do they need to remember tomorrow?",
+    "ar": "في عشر دقائق ستصنع أربعًا سيئة. قل لي: ماذا يحتاجون أن يتذكروا غدًا؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "That the old bridge will fail in six years, and that repairing it now costs a third of replacing it.",
+    "ar": "إن الجسر القديم سينهار بعد ست سنوات، وإن إصلاحه الآن يكلف ثلث استبداله."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "That's one sentence. What were the other thirty-nine slides for?",
+    "ar": "هذه جملة واحدة. لماذا كانت الشرائح التسع والثلاثون الأخرى؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "To make me feel safe, I think.",
+    "ar": "لتشعرني بالأمان على ما أظن."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "Is there a whiteboard in there?",
+    "ar": "هل يوجد لوح أبيض هناك؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Yes, a big one.",
+    "ar": "نعم، لوح كبير."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "Then draw the bridge. Badly is fine. Put a cross where the crack is, and don't say a word until they're looking at it.",
+    "ar": "ارسم الجسر إذن. لا بأس إن كان رسمًا سيئًا. ضع علامة حيث الشق ولا تقل كلمة حتى ينظروا إليه."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "And the figures?",
+    "ar": "والأرقام؟"
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "Two numbers only. Write one on the left and one on the right, and let them do the subtraction.",
+    "ar": "رقمان فقط. اكتب واحدًا على اليسار وآخر على اليمين ودعهم يطرحون."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "What if they ask something that was on slide thirty-one?",
+    "ar": "وماذا لو سألوا عن شيء كان في الشريحة الحادية والثلاثين؟"
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "\"I'll send you that this afternoon.\" It's a complete answer. People respect it.",
+    "ar": "«سأرسل إليكم ذلك بعد الظهر». إنه جواب كامل. والناس يحترمونه."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "My hands are shaking.",
+    "ar": "يداي ترتجفان."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "Good, hold the pen with them. How long have you worked on this bridge?",
+    "ar": "جيد، أمسك بهما القلم. منذ متى تعمل على هذا الجسر؟"
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Seven years.",
+    "ar": "سبع سنوات."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "Then nobody in that room can stop you talking about it. Go on. I'll bring the water.",
+    "ar": "إذن لا يستطيع أحد في تلك القاعة أن يوقفك عن الحديث عنه. هيا. سأحضر الماء."
+   },
+   {
+    "speaker": "Vince",
+    "voice": "us-male",
+    "text": "Hope? If this goes well, I'm deleting the backup.",
+    "ar": "هوب؟ إن سار هذا جيدًا فسأحذف النسخة الاحتياطية."
+   },
+   {
+    "speaker": "Hope",
+    "voice": "uk-female",
+    "text": "There's a backup?",
+    "ar": "هناك نسخة احتياطية؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Hope ask Vince to do first?",
+    "choices": [
+     "identify his main message",
+     "repair the damaged file",
+     "ask the audience for a later start"
+    ],
+    "answer": "identify his main message",
+    "why": "سألته ماذا يحتاجون أن يتذكروا غدًا."
+   },
+   {
+    "q": "Why did Vince have forty slides?",
+    "choices": [
+     "They gave him a sense of security.",
+     "The audience had requested them.",
+     "Each one showed a different bridge."
+    ],
+    "answer": "They gave him a sense of security.",
+    "why": "اعترف أنها كانت تشعره بالأمان."
+   },
+   {
+    "q": "What advice does she give about unexpected questions?",
+    "choices": [
+     "promise to send the answer later",
+     "invent a reasonable figure",
+     "move on to another subject"
+    ],
+    "answer": "promise to send the answer later",
+    "why": "قالت إن «سأرسل إليكم ذلك» جواب كامل."
+   }
+  ],
+  "words": [
+   {
+    "en": "damaged",
+    "ar": "تالف"
+   },
+   {
+    "en": "replacing",
+    "ar": "استبدال"
+   },
+   {
+    "en": "figures",
+    "ar": "أرقام"
+   },
+   {
+    "en": "subtraction",
+    "ar": "طرح"
+   },
+   {
+    "en": "backup",
+    "ar": "نسخة احتياطية"
+   }
+  ]
+ },
+ "log": []
+}

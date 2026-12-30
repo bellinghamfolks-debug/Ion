@@ -286,7 +286,7 @@
      "q": "What makes the sound of breathing?",
      "choices": [
       "water and air in a cave",
-      "a sleeping animal",
+      "a large animal asleep on the rocks",
       "a boat at sea"
      ],
      "answer": "water and air in a cave",
@@ -633,7 +633,7 @@
      "choices": [
       "This is Mrs. Reed's real life.",
       "The lighthouse is dangerous.",
-      "Ellen made a mistake."
+      "Ellen made a mistake in the last tape."
      ],
      "answer": "This is Mrs. Reed's real life.",
      "why": "قال إن اللغز لعبة أما هذه فحياتها."
@@ -643,7 +643,7 @@
      "choices": [
       "Mrs. Reed speaking to listeners",
       "Ben knocking at the door",
-      "the bell of the old school"
+      "the bell of the old school on the hill"
      ],
      "answer": "Mrs. Reed speaking to listeners",
      "why": "كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو."

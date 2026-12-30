@@ -16,7 +16,7 @@ Omar: I don't know. Look, every page is like this! | لا أدري. كل صفح�
 Narrator: Then, somewhere in the town, a bell rings three times. | ثم يدق جرس ثلاث مرات في مكان ما من البلدة.
 ?Where does Lina come from?|Amman|Wexley Bay|Cairo|قالت I'm Lina, from Amman.
 ?Where was the notebook?|on a bench|in the café|on the bus|وجدته لينا على المقعد عند موقف الحافلة.
-?What is strange about the notebook?|Every page has times and sounds.|Every page is empty.|It is full of phone numbers.|كل صفحة فيها وقت وأصوات مثل ثلاث دقات ولا طيور.
+?What is strange about the notebook?|Every page has times and sounds.|Every page is empty.|It is full of old telephone numbers.|كل صفحة فيها وقت وأصوات مثل ثلاث دقات ولا طيور.
 +notebook|دفتر
 +student|طالبة
 +bench|مقعد طويل
@@ -40,7 +40,7 @@ Mrs. Reed: Yes. Yes, of course. Eat your cake. | نعم، بالطبع. كلي �
 Narrator: Mrs. Reed's hands are shaking. Lina can hear the cup. | يدا السيدة ريد ترتجفان. تسمع لينا صوت الفنجان.
 ?What does the house smell of?|cake|rain|coffee|رائحة كعكة التفاح.
 ?What does Mrs. Reed say about the notebook?|She doesn't know it.|It is hers.|It is very old.|قالت No, I don't know it.
-?Why does Lina think something is wrong?|The cup is shaking.|The door is open.|The cake is cold.|سمعت لينا الفنجان يهتز لأن يدي السيدة ريد ترتجفان.
+?Why does Lina think something is wrong?|The cup is shaking.|The front door is open.|The cake is cold.|سمعت لينا الفنجان يهتز لأن يدي السيدة ريد ترتجفان.
 +upstairs|في الطابق الأعلى
 +next to|بجانب
 +bus stop|موقف حافلات
@@ -87,8 +87,8 @@ Narrator: Ben goes back up the stairs, very fast. | يصعد بن الدرج ع�
 Omar: That's strange. Ben is never busy. | هذا غريب. بن ليس مشغولًا أبدًا.
 Lina: First Mrs. Reed, and now Ben. Who owns this notebook? | السيدة ريد أولًا، والآن بن. من صاحب هذا الدفتر؟
 ?Who rings the bell?|Ben|Omar|Mrs. Reed|بن يعتني بالمبنى ويدق الجرس.
-?What mistake does Ben make?|He says Lina's name wrong.|He rings the bell twice.|He falls on the stairs.|سمع اسمها تينا بدل لينا.
-?How does Ben feel about the notebook?|He doesn't want to talk about it.|He wants to buy it.|He thinks it is funny.|قال إنه مشغول وصعد مسرعًا، وعمر يقول إنه ليس مشغولًا أبدًا.
+?What mistake does Ben make?|He says Lina's name wrong.|He rings the bell twice.|He falls on the stairs in the dark.|سمع اسمها تينا بدل لينا.
+?How does Ben feel about the notebook?|He doesn't want to talk about it.|He wants to buy it.|He thinks it is the funniest thing in town.|قال إنه مشغول وصعد مسرعًا، وعمر يقول إنه ليس مشغولًا أبدًا.
 +speak up|ارفع صوتك
 +building|مبنى
 +quiet|صامت
@@ -112,7 +112,7 @@ Lina: Who in this town can't hear well? | من في هذه البلدة لا ي�
 Narrator: They both think of the same person. | يفكران معًا في الشخص نفسه.
 ?What is the notebook?|a list of sounds|a list of names|a book of songs|قال عمر إنها قائمة أصوات.
 ?What does Omar say about the baker?|He sings badly.|He makes good bread.|He has a boat.|وافق على ما في الدفتر: غناؤه سيئ جدًا.
-?What do they understand at the end?|The writer has a hearing problem.|There are no birds in town.|The writer is the baker.|الطيور تغرّد كل صباح والكاتب لا يسمعها.
+?What do they understand at the end?|The writer has a hearing problem.|There are no birds left in the town.|The writer is the baker.|الطيور تغرّد كل صباح والكاتب لا يسمعها.
 +empty|خالٍ
 +terrible|سيئ جدًا
 +secret|سر
@@ -135,7 +135,7 @@ Mrs. Reed: He's a proud man, dear. Be careful. | إنه رجل عزيز النف
 Lina: I want to give him the notebook tomorrow. | أريد أن أعطيه الدفتر غدًا.
 Narrator: But in the morning, the notebook is not on the table. | لكن في الصباح ليس الدفتر على الطاولة.
 ?Why did Mrs. Reed say no before?|It was Ben's secret.|She didn't like Lina.|She was tired.|قالت إنه سره هو لا سرها.
-?How does Mrs. Reed know about Ben's problem?|He doesn't answer the phone.|He told her on Monday.|His sister called her.|لاحظت أنه لم يعد يرد على الهاتف.
+?How does Mrs. Reed know about Ben's problem?|He doesn't answer the phone.|He told her about it on Monday.|His sister called her.|لاحظت أنه لم يعد يرد على الهاتف.
 ?What happens in the morning?|The notebook is gone.|Ben comes to the house.|Lina goes home.|لم يعد الدفتر على الطاولة.
 +hearing|سمع
 +answer the phone|يرد على الهاتف
@@ -160,7 +160,7 @@ Omar: But why do you write them? | لكن لماذا تكتبها؟
 Ben: The sounds are leaving me. I want to keep them. | الأصوات تتركني. أريد أن أحتفظ بها.
 ?Why do Lina and Omar run to the school?|The bell doesn't ring.|They see a fire.|They are late for class.|لم يدق الجرس في موعده فخافا على بن.
 ?Why was there no bell?|The rope was broken.|Ben was asleep.|It was Sunday.|انقطع الحبل ولم ينتبه بن لأنه لا يسمع.
-?Why does Ben write the sounds?|He wants to remember them.|He wants to sell a book.|He is learning music.|الأصوات تتركه ويريد أن يحتفظ بها.
+?Why does Ben write the sounds?|He wants to remember them.|He wants to sell a book.|He is learning to write music.|الأصوات تتركه ويريد أن يحتفظ بها.
 +wrong|خطأ
 +at the top of|في أعلى
 +rope|حبل
@@ -185,7 +185,7 @@ Ben: Really? It was my sister's notebook, long ago. | حقًا؟ كان دفتر
 Lina: There's something inside. It isn't your writing! | هناك شيء في الداخل. إنه ليس خطك!
 ?What does Ben have now?|hearing aids|a new school bell|a drum|سألته السيدة ريد عن سماعتيه الجديدتين.
 ?What must each club member do?|write one sound a day|ring the bell every morning|wash the cups|طلب بن أن يكتب كل واحد صوتًا كل يوم.
-?What does Lina find at the end?|writing by another person|a letter from Amman|an empty page|خط ليس خط بن بين صفحتين ملتصقتين.
+?What does Lina find at the end?|writing by another person|a letter from her mother in Amman|an empty page|خط ليس خط بن بين صفحتين ملتصقتين.
 +hearing aids|سماعات طبية
 +loud|صاخب
 +laughing|يضحك

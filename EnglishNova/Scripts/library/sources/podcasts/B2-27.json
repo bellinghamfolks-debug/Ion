@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Violin With Two Fathers",
+  "titleAr": "الكمان ذو الأبوين",
+  "lines": [
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "I'd been an apprentice to Mr. Farkas, the violin maker, for two years when the famous soloist walked in.",
+    "ar": "كنت متدربًا عند السيد فاركاش صانع الكمان منذ سنتين حين دخلت العازفة المنفردة الشهيرة."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "She took a violin from the wall, played for about a minute, and asked who had made it.",
+    "ar": "أخذت كمانًا من الجدار وعزفت نحو دقيقة وسألت من صنعه."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "\"The boy did,\" said Mr. Farkas, without looking up.",
+    "ar": "قال السيد فاركاش دون أن يرفع رأسه: «الولد»."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "She turned to me and told me that it was the most honest sound she'd heard in years.",
+    "ar": "التفتت إليّ وقالت إنه أصدق صوت سمعته منذ سنوات."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "I should have said it then. I'd made the body, yes. But the neck, the part that gives it that voice, was the work of Ana.",
+    "ar": "كان عليّ أن أقولها حينها. صنعت أنا الجسم، نعم. أما العنق، وهو ما يمنحه ذلك الصوت، فكان عمل آنا."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "Ana had left us in the spring, after an argument, and nobody mentioned her name in the workshop.",
+    "ar": "تركتنا آنا في الربيع بعد خلاف، ولم يكن أحد يذكر اسمها في الورشة."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "I told myself that it would only cause trouble, and that somebody would surely correct it.",
+    "ar": "قلت لنفسي إن ذلك لن يسبب إلا المتاعب، وإن أحدًا سيصحح الأمر حتمًا."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "Within a month there was an article about me. There was a photograph. My mother framed it.",
+    "ar": "خلال شهر نُشر عني مقال. وكانت معه صورة. وضعتها أمي في إطار."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "Every time somebody congratulated me, I smiled, and I felt a little smaller, as if I were being paid in somebody else's coins.",
+    "ar": "كلما هنأني أحد ابتسمت وشعرت أنني أصغر قليلًا، كأنني أُدفع بنقود شخص آخر."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "In September I opened the violin to repair a crack, and there, inside, in pencil, I found four words.",
+    "ar": "في سبتمبر فتحت الكمان لأصلح شقًا، وهناك في داخله وجدت أربع كلمات بقلم الرصاص."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "\"Neck by Ana. Listen.\"",
+    "ar": "«العنق من صنع آنا. أصغِ»."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "She'd known. She'd known that nobody would say it, and so she had told the only one who would ever look.",
+    "ar": "كانت تعرف. عرفت أن أحدًا لن يقولها، فأخبرت الوحيد الذي سينظر يومًا."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "I wrote to the soloist, and to the newspaper, and then I went to find Ana, which was much harder.",
+    "ar": "كتبت إلى العازفة وإلى الصحيفة ثم ذهبت أبحث عن آنا، وكان ذلك أصعب بكثير."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "She was making tables in a village two hours away. She let me stand in the doorway for a while.",
+    "ar": "كانت تصنع الطاولات في قرية على بعد ساعتين. تركتني واقفًا عند الباب بعض الوقت."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "\"It took you five months,\" she said. \"I'd guessed three.\"",
+    "ar": "قالت: «استغرقت خمسة أشهر. كنت قد خمنت ثلاثة»."
+   },
+   {
+    "speaker": "Lukas",
+    "voice": "young-male",
+    "text": "The new label has both our names on it. Mine comes second. I asked for that.",
+    "ar": "على البطاقة الجديدة اسمانا معًا. واسمي هو الثاني. أنا طلبت ذلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What had Lukas failed to say?",
+    "choices": [
+     "that another person had made part of it",
+     "that the violin wasn't for sale",
+     "that he had nearly broken the instrument"
+    ],
+    "answer": "that another person had made part of it",
+    "why": "صنع هو الجسم وصنعت آنا العنق الذي يمنحه صوته."
+   },
+   {
+    "q": "How did he feel when he was praised?",
+    "choices": [
+     "uneasy, as if the praise belonged to another",
+     "proud and completely satisfied",
+     "angry with the famous musician"
+    ],
+    "answer": "uneasy, as if the praise belonged to another",
+    "why": "شعر أنه أصغر كأنه يُدفع له بنقود شخص آخر."
+   },
+   {
+    "q": "Why had Ana written inside the violin?",
+    "choices": [
+     "Only its maker would ever read it there.",
+     "She wanted to raise its price.",
+     "She was testing a new kind of pencil on the wood."
+    ],
+    "answer": "Only its maker would ever read it there.",
+    "why": "لن يفتح الكمان وينظر في داخله إلا من يصلحه."
+   }
+  ],
+  "words": [
+   {
+    "en": "apprentice",
+    "ar": "متدرب"
+   },
+   {
+    "en": "argument",
+    "ar": "خلاف"
+   },
+   {
+    "en": "congratulated",
+    "ar": "هنأ"
+   },
+   {
+    "en": "crack",
+    "ar": "شق"
+   },
+   {
+    "en": "guessed",
+    "ar": "خمّن"
+   }
+  ]
+ },
+ "log": []
+}

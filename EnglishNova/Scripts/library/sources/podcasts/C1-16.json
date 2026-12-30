@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Waiting for the Kettle",
+  "titleAr": "في انتظار الغلاية",
+  "lines": [
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "I caught myself sighing at a page this morning because it took three seconds to load.",
+    "ar": "ضبطت نفسي هذا الصباح أتنهد لأن صفحة استغرقت ثلاث ثوانٍ لتفتح."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "Three whole seconds. In 1985 I waited six weeks for a pair of trousers.",
+    "ar": "ثلاث ثوانٍ كاملة. في عام 1985 انتظرت بنطالًا ستة أسابيع."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "And were you a better man for it?",
+    "ar": "وهل صرت رجلًا أفضل بسبب ذلك؟"
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "I was a man without trousers. I shouldn't like to romanticize it.",
+    "ar": "صرت رجلًا بلا بنطال. لا أود أن أضفي عليه رومانسية."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "But surely something's been lost. We've forgotten how to be bored.",
+    "ar": "لكن لا بد أن شيئًا قد ضاع. لقد نسينا كيف نشعر بالملل."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "Have we, though? People were impatient in the Roman baths. Seneca complained about the noise.",
+    "ar": "هل نسينا حقًا؟ كان الناس نافدي الصبر في الحمامات الرومانية. واشتكى سينيكا من الضجيج."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "Complaining isn't the same as being unable to wait.",
+    "ar": "الشكوى ليست عجزًا عن الانتظار."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "Granted. What I'd question is whether patience is a single thing. My grandson can't wait for a kettle, yet he'll spend nine hours on a drawing.",
+    "ar": "أسلّم بذلك. ما أشكك فيه هو أن الصبر شيء واحد. حفيدي لا يحتمل انتظار غلاية، لكنه يقضي تسع ساعات على رسم."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "So perhaps we've become impatient only with things that don't deserve our patience.",
+    "ar": "ربما صرنا إذن نافدي الصبر مع ما لا يستحق صبرنا فقط."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "That would be the cheerful reading.",
+    "ar": "ستكون هذه القراءة المتفائلة."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "And the gloomy one?",
+    "ar": "والمتشائمة؟"
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "That the kettle was doing something for us. It's conceivable that most of my better ideas arrived while I was waiting for something dull.",
+    "ar": "أن الغلاية كانت تفعل شيئًا من أجلنا. من المحتمل أن معظم أفكاري الجيدة جاءتني وأنا أنتظر شيئًا مملًا."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "Whereas now you'd be looking at your phone.",
+    "ar": "أما الآن فستكون ناظرًا إلى هاتفك."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "I'd be reading someone else's better ideas, which isn't quite the same.",
+    "ar": "سأكون أقرأ أفكار غيري الجيدة، وهذا ليس الشيء نفسه تمامًا."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "Then it isn't convenience as such that's to blame, but what we pour into the time it saves.",
+    "ar": "إذن ليست الراحة في ذاتها هي الملومة، بل ما نسكبه في الوقت الذي توفره."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "I'd be inclined to agree, though I can't prove a word of it.",
+    "ar": "أميل إلى الموافقة، وإن كنت لا أستطيع إثبات كلمة منه."
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "Shall we try an experiment? Phones in the drawer until the tea's ready.",
+    "ar": "هل نجري تجربة؟ الهاتفان في الدرج حتى يجهز الشاي."
+   },
+   {
+    "speaker": "Gordon",
+    "voice": "uk-male",
+    "text": "Gladly. How long does your kettle take?",
+    "ar": "بكل سرور. كم تستغرق غلايتك؟"
+   },
+   {
+    "speaker": "Sylvie",
+    "voice": "us-female",
+    "text": "Forty seconds. It's a new one.",
+    "ar": "أربعين ثانية. إنها جديدة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Gordon mention his trousers?",
+    "choices": [
+     "to avoid idealizing the past",
+     "to prove that clothes were better",
+     "to change the subject politely"
+    ],
+    "answer": "to avoid idealizing the past",
+    "why": "قال إنه لا يود أن يضفي على الماضي رومانسية."
+   },
+   {
+    "q": "What does his grandson's behavior illustrate?",
+    "choices": [
+     "Patience varies with what is at stake.",
+     "Children no longer enjoy drawing.",
+     "Young people have lost the ability to concentrate."
+    ],
+    "answer": "Patience varies with what is at stake.",
+    "why": "لا يصبر على غلاية ويصبر تسع ساعات على رسم."
+   },
+   {
+    "q": "What conclusion do they tentatively reach?",
+    "choices": [
+     "The use of saved time matters more than speed.",
+     "Technology ought to be made slower.",
+     "Ancient people were more patient than we are."
+    ],
+    "answer": "The use of saved time matters more than speed.",
+    "why": "الملوم ليس الراحة بل ما نسكبه في الوقت الذي توفره."
+   }
+  ],
+  "words": [
+   {
+    "en": "impatient",
+    "ar": "نافد الصبر"
+   },
+   {
+    "en": "granted",
+    "ar": "أسلّم بذلك"
+   },
+   {
+    "en": "conceivable",
+    "ar": "محتمل"
+   },
+   {
+    "en": "whereas",
+    "ar": "في حين أن"
+   },
+   {
+    "en": "inclined",
+    "ar": "يميل"
+   }
+  ]
+ },
+ "log": []
+}

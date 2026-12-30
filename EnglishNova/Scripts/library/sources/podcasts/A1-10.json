@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Bread on Tuesday",
+  "titleAr": "الخبز يوم الثلاثاء",
+  "lines": [
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "Hi! I'm your new neighbor, from number four.",
+    "ar": "مرحبًا! أنا جارتك الجديدة من رقم أربعة."
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "Welcome! I'm Hugo. How is the apartment?",
+    "ar": "أهلًا بك! أنا هوغو. كيف الشقة؟"
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "It's nice, but the kitchen is empty.",
+    "ar": "إنها جميلة، لكن المطبخ خالٍ."
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "You need bread, then.",
+    "ar": "تحتاجين إلى الخبز إذن."
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "Yes! Where can I buy it?",
+    "ar": "نعم! أين أشتريه؟"
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "At the corner shop. But not on Mondays.",
+    "ar": "من متجر الزاوية. لكن ليس أيام الاثنين."
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "Why not on Mondays?",
+    "ar": "لماذا ليس أيام الاثنين؟"
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "Monday's bread is Sunday's bread.",
+    "ar": "خبز الاثنين هو خبز الأحد."
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "Ha! Good to know. And the garbage?",
+    "ar": "ها! معلومة مفيدة. والقمامة؟"
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "They take it on Wednesday, very early.",
+    "ar": "يأخذونها يوم الأربعاء في وقت مبكر جدًا."
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "How early?",
+    "ar": "كم الوقت بالضبط؟"
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "Before six. Put it out on Tuesday night.",
+    "ar": "قبل السادسة. أخرجيها ليلة الأربعاء، أي مساء الثلاثاء."
+   },
+   {
+    "speaker": "Pia",
+    "voice": "us-female",
+    "text": "Bread on Tuesday, garbage on Tuesday night.",
+    "ar": "الخبز يوم الثلاثاء، والقمامة مساء الثلاثاء."
+   },
+   {
+    "speaker": "Hugo",
+    "voice": "us-male",
+    "text": "Just don't mix them up!",
+    "ar": "فقط لا تخلطي بينهما!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When is the bread old?",
+    "choices": [
+     "on Monday",
+     "on Tuesday",
+     "on Wednesday"
+    ],
+    "answer": "on Monday",
+    "why": "خبز الاثنين هو خبز الأحد."
+   },
+   {
+    "q": "When does Pia put the garbage out?",
+    "choices": [
+     "Tuesday night",
+     "Monday morning",
+     "Sunday night"
+    ],
+    "answer": "Tuesday night",
+    "why": "يأخذونها فجر الأربعاء، فتخرجها مساء الثلاثاء."
+   },
+   {
+    "q": "Where does Pia live?",
+    "choices": [
+     "at number four",
+     "above the shop",
+     "at number six"
+    ],
+    "answer": "at number four",
+    "why": "قالت from number four."
+   }
+  ],
+  "words": [
+   {
+    "en": "neighbor",
+    "ar": "جار"
+   },
+   {
+    "en": "empty",
+    "ar": "خالٍ"
+   },
+   {
+    "en": "corner shop",
+    "ar": "متجر الزاوية"
+   },
+   {
+    "en": "garbage",
+    "ar": "قمامة"
+   },
+   {
+    "en": "early",
+    "ar": "مبكرًا"
+   }
+  ]
+ },
+ "log": []
+}

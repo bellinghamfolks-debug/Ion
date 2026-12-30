@@ -1,0 +1,183 @@
+{
+ "doc": {
+  "title": "The Kind Lie",
+  "titleAr": "الكذبة اللطيفة",
+  "lines": [
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "My neighbor asked whether I liked her painting. I said that it was full of energy.",
+    "ar": "سألتني جارتي هل أعجبتني لوحتها. فقلت إنها مليئة بالحيوية."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "And what did you think?",
+    "ar": "وماذا كان رأيك؟"
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "That it looked like an accident in a jam factory.",
+    "ar": "إنها تبدو كحادث في مصنع مربى."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "Then you lied.",
+    "ar": "إذن كذبتِ."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "Did I? An accident has plenty of energy.",
+    "ar": "حقًا؟ في الحوادث حيوية كثيرة."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "You chose words that were true in order to give her a false idea. I'm not sure that's better.",
+    "ar": "اخترتِ كلمات صحيحة لتعطيها فكرة خاطئة. لست متأكدًا من أن ذلك أفضل."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "What would you have said? She was holding a tray of cakes.",
+    "ar": "ماذا كنت ستقول أنت؟ كانت تحمل صينية كعك."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "It depends on what she was asking. If she's painting for pleasure, she wants company, not a judge.",
+    "ar": "يعتمد على ما كانت تسأل عنه. إن كانت ترسم للمتعة فهي تريد رفقة لا قاضيًا."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "And if she were about to rent a gallery?",
+    "ar": "وإن كانت على وشك استئجار معرض؟"
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "Then the kind lie would cost her four thousand dollars, and it would stop being kind.",
+    "ar": "عندها ستكلفها الكذبة اللطيفة أربعة آلاف دولار ولن تعود لطيفة."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "So your test is who pays for it later.",
+    "ar": "إذن معيارك هو من يدفع ثمنها لاحقًا."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "That's half of it. The other half is whom I'm protecting. Very often it's myself, from an awkward minute.",
+    "ar": "هذا نصفه. والنصف الآخر من الذي أحميه. كثيرًا ما أحمي نفسي من دقيقة محرجة."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "That's uncomfortable, because it's exactly what I was doing.",
+    "ar": "هذا غير مريح، لأنه ما كنت أفعله تمامًا."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "What about people who are very ill? My aunt kept asking whether she looked better.",
+    "ar": "وماذا عن المرضى جدًا؟ كانت خالتي تسأل دائمًا هل تبدو أفضل."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "What did you tell her?",
+    "ar": "ماذا قلت لها؟"
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "That I was happy to see her face. It was true every single time.",
+    "ar": "إنني سعيد برؤية وجهها. وكان ذلك صحيحًا في كل مرة."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "So there's usually a true sentence somewhere, if you're willing to look for it.",
+    "ar": "إذن توجد عادة جملة صادقة في مكان ما إن كنت مستعدًا للبحث عنها."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "Usually. It takes longer, which is why the lie was invented.",
+    "ar": "عادة. لكنها تستغرق وقتًا أطول، ولهذا اختُرعت الكذبة."
+   },
+   {
+    "speaker": "Yvonne",
+    "voice": "uk-female",
+    "text": "She's having an exhibition in May, by the way.",
+    "ar": "ستقيم معرضًا في مايو بالمناسبة."
+   },
+   {
+    "speaker": "Hal",
+    "voice": "us-male",
+    "text": "Then you'd better go next door, Yvonne. Take the tray back.",
+    "ar": "إذن من الأفضل أن تذهبي إلى جارتك يا إيفون. وأعيدي الصينية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Hal's criticism of Yvonne's answer?",
+    "choices": [
+     "True words were used to mislead.",
+     "She insulted her neighbor openly.",
+     "She gave no answer at all."
+    ],
+    "answer": "True words were used to mislead.",
+    "why": "اختارت كلمات صحيحة لتعطي فكرة خاطئة."
+   },
+   {
+    "q": "Which two questions does Hal ask about a lie?",
+    "choices": [
+     "who pays for it and whom it protects",
+     "how old it is and who heard it",
+     "whether it is funny and how long it lasts"
+    ],
+    "answer": "who pays for it and whom it protects",
+    "why": "من يدفع ثمنها لاحقًا ومن الذي تحميه."
+   },
+   {
+    "q": "Why should Yvonne speak to her neighbor soon?",
+    "choices": [
+     "The neighbor is about to risk money and pride.",
+     "The cakes were not very fresh.",
+     "The neighbor has asked for the painting back."
+    ],
+    "answer": "The neighbor is about to risk money and pride.",
+    "why": "ستقيم معرضًا في مايو، فتصير الكذبة مكلفة."
+   }
+  ],
+  "words": [
+   {
+    "en": "judge",
+    "ar": "قاضٍ"
+   },
+   {
+    "en": "gallery",
+    "ar": "معرض"
+   },
+   {
+    "en": "awkward",
+    "ar": "محرج"
+   },
+   {
+    "en": "willing",
+    "ar": "مستعد"
+   },
+   {
+    "en": "exhibition",
+    "ar": "معرض"
+   }
+  ]
+ },
+ "log": []
+}

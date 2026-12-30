@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "A Different Person in Spanish",
+  "titleAr": "شخص مختلف بالإسبانية",
+  "lines": [
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "My husband claims that he married two women, and that the Spanish one is more fun.",
+    "ar": "يزعم زوجي أنه تزوج امرأتين، وأن الإسبانية منهما أكثر مرحًا."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Is he wrong?",
+    "ar": "هل هو مخطئ؟"
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "I interrupt more. I touch people's sleeves. I've even been known to sing. But is that a personality, or just a set of manners?",
+    "ar": "أقاطع أكثر. ألمس أكمام الناس. بل يُعرف عني أنني أغني. لكن هل هذه شخصية أم مجرد آداب سلوك؟"
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "I'd be wary of the word \"personality\". What changes may be the audience rather than the actor.",
+    "ar": "كنت سأحذر من كلمة «شخصية». ما يتغير قد يكون الجمهور لا الممثل."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "Meaning that I behave as that audience expects.",
+    "ar": "أي أنني أتصرف كما يتوقع ذلك الجمهور."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Partly. And partly that you learned Spanish at twenty-five, in cafés, in love. Of course she's cheerful. She has never filled in a tax return.",
+    "ar": "جزئيًا. وجزئيًا لأنك تعلمت الإسبانية في الخامسة والعشرين في المقاهي وأنتِ عاشقة. من الطبيعي أن تكون مرحة. لم تملأ إقرارًا ضريبيًا قط."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "Whereas my English self was told off by my mother in it.",
+    "ar": "أما ذاتي الإنجليزية فقد وبختها أمي بها."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Quite. A first language comes with fingerprints all over it.",
+    "ar": "تمامًا. اللغة الأولى تأتي وعليها بصمات في كل مكان."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "But I've heard the opposite, too: that people are colder in a second language, and more rational.",
+    "ar": "لكني سمعت العكس أيضًا: أن الناس أبرد في اللغة الثانية وأكثر عقلانية."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "To some extent, perhaps. Swearing certainly loses its sting. I can say the most dreadful things in German and feel nothing at all.",
+    "ar": "إلى حد ما ربما. تفقد الشتائم لسعتها بالتأكيد. أستطيع أن أقول أفظع الأشياء بالألمانية ولا أشعر بشيء إطلاقًا."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "So the same language could free one person and freeze another.",
+    "ar": "إذن قد تحرر اللغة نفسها شخصًا وتجمّد آخر."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Which suggests that it isn't the language as such, but how one came by it.",
+    "ar": "وهذا يوحي بأن الأمر ليس اللغة في ذاتها بل كيف اكتسبها المرء."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "I'd go along with that, up to a point. Still, there are things I can only say in Spanish.",
+    "ar": "أوافق على ذلك إلى حد معين. ومع ذلك هناك أشياء لا أستطيع قولها إلا بالإسبانية."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Because the words don't exist in English?",
+    "ar": "لأن الكلمات غير موجودة في الإنجليزية؟"
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "No. Because in English I'd hear myself saying them.",
+    "ar": "لا. لأنني بالإنجليزية سأسمع نفسي وأنا أقولها."
+   },
+   {
+    "speaker": "Rafe",
+    "voice": "us-male",
+    "text": "Now that is a better argument than anything I've offered.",
+    "ar": "هذه حجة أفضل من كل ما قدمته أنا."
+   },
+   {
+    "speaker": "Imogen",
+    "voice": "uk-female",
+    "text": "I should have made it in Spanish. I'd have sung it.",
+    "ar": "كان عليّ أن أقولها بالإسبانية. كنت سأغنيها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What alternative explanation does Rafe offer?",
+    "choices": [
+     "The social setting shapes her behavior.",
+     "Spanish grammar encourages singing.",
+     "Her husband has misunderstood her."
+    ],
+    "answer": "The social setting shapes her behavior.",
+    "why": "قال إن ما يتغير قد يكون الجمهور لا الممثل."
+   },
+   {
+    "q": "Why does he mention cafés and tax returns?",
+    "choices": [
+     "The conditions of learning color a language.",
+     "Spanish is of little use for official matters.",
+     "She ought to study more formal vocabulary."
+    ],
+    "answer": "The conditions of learning color a language.",
+    "why": "تعلمت الإسبانية في ظروف مرحة فارتبطت بها."
+   },
+   {
+    "q": "What does Imogen's final argument imply?",
+    "choices": [
+     "Distance from one's first language can be liberating.",
+     "English has fewer words for emotion than Spanish.",
+     "She is secretly ashamed of speaking a foreign language."
+    ],
+    "answer": "Distance from one's first language can be liberating.",
+    "why": "بلغتها الأولى تسمع نفسها فتتحرج، وفي الثانية تتحرر."
+   }
+  ],
+  "words": [
+   {
+    "en": "wary",
+    "ar": "حذر"
+   },
+   {
+    "en": "fingerprints",
+    "ar": "بصمات"
+   },
+   {
+    "en": "rational",
+    "ar": "عقلاني"
+   },
+   {
+    "en": "to some extent",
+    "ar": "إلى حد ما"
+   },
+   {
+    "en": "as such",
+    "ar": "في ذاته"
+   }
+  ]
+ },
+ "log": []
+}

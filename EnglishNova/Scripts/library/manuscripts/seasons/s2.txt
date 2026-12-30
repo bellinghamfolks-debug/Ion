@@ -46,7 +46,7 @@ Omar: There's an old pipe in the wall. The wind goes through it. | هناك أن
 Lina: And there's a box behind it. A small metal box! | وخلفه صندوق. صندوق معدني صغير!
 Mrs. Reed: Open it, Ben. She left it for you. | افتحه يا بن. لقد تركته لك.
 Narrator: Inside the box there is one key, and nothing else. | في الصندوق مفتاح واحد لا غير.
-?What makes the sound of breathing?|water and air in a cave|a sleeping animal|a boat at sea|يدفع الماء الهواء من فتحة في الكهف.
+?What makes the sound of breathing?|water and air in a cave|a large animal asleep on the rocks|a boat at sea|يدفع الماء الهواء من فتحة في الكهف.
 ?What is the "bird" in the puzzle?|wind in a metal pipe|a real sea bird|a child's whistle|قالت لينا إنه معدن، والريح تمر في أنبوب قديم.
 ?What do they find in the box?|a key|some money|a letter|وجدوا مفتاحًا واحدًا فقط.
 +steep|شديد الانحدار
@@ -103,8 +103,8 @@ Narrator: At midnight, Lina hears a voice from Mrs. Reed's room. | في منتص
 Mrs. Reed: "Good evening, Wexley Bay. This is Nora, and you are not alone." | «مساء الخير يا وكسلي باي. معكم نورا، ولستم وحدكم».
 Lina: Who is she talking to? | مع من تتحدث؟
 ?What happens when Lina asks about the red lamp?|A plate breaks.|A light goes on.|The phone rings.|سقط الطبق من يد السيدة ريد وانكسر.
-?Why does Ben think they should be careful?|This is Mrs. Reed's real life.|The lighthouse is dangerous.|Ellen made a mistake.|قال إن اللغز لعبة أما هذه فحياتها.
-?What does Lina hear at midnight?|Mrs. Reed speaking to listeners|Ben knocking at the door|the bell of the old school|كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو.
+?Why does Ben think they should be careful?|This is Mrs. Reed's real life.|The lighthouse is dangerous.|Ellen made a mistake in the last tape.|قال إن اللغز لعبة أما هذه فحياتها.
+?What does Lina hear at midnight?|Mrs. Reed speaking to listeners|Ben knocking at the door|the bell of the old school on the hill|كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو.
 +dishes|أطباق
 +plate|طبق
 +lost|خسر
@@ -130,7 +130,7 @@ Narrator: Nobody drinks the tea. | لا أحد يشرب الشاي.
 Lina: And was it? | وهل كان كذلك؟
 Mrs. Reed: I've asked myself that question for thirty-six years. | أسأل نفسي هذا السؤال منذ ست وثلاثين سنة.
 Omar: Then let's find the answer. The fourth line says, "Under the voices, the fish are sleeping." | إذن لنجد الجواب. يقول السطر الرابع: «تحت الأصوات تنام الأسماك».
-?What did the red lamp mean?|The station was on the air.|The fish market was open.|A ship was in danger.|حين يضيء المصباح تكون المحطة على الهواء.
+?What did the red lamp mean?|The station was on the air.|The fish market was open for business.|A ship was in danger.|حين يضيء المصباح تكون المحطة على الهواء.
 ?What was Mrs. Reed's job?|a radio presenter|a radio engineer|a fish market owner|كانت صوت الإذاعة، أما المهندسة فكانت إلين.
 ?Where will they look next?|at the fish market|at the lighthouse|on Gull Island|كانت المحطة فوق سوق السمك، والسطر يذكر الأسماك تحت الأصوات.
 +radio station|محطة إذاعة
@@ -159,7 +159,7 @@ Lina: Let's go home before he comes back. | لنعد إلى البيت قبل أ
 Omar: What's in the box? | ماذا في الصندوق؟
 Ben: Tapes. Old radio tapes. There must be forty of them. | أشرطة. أشرطة إذاعية قديمة. لا بد أنها أربعون.
 ?Where was the box?|in an old ice room|in a small fishing boat|behind a wall|كانت غرفة الثلج تحت أرضية سوق السمك.
-?How does Ben know about the walking stick?|He felt it through the floor.|He saw a man with it.|Omar told him.|أحس بضربات العكاز عبر الخشب.
+?How does Ben know about the walking stick?|He felt it through the floor.|He once saw a man walking with it.|Omar told him.|أحس بضربات العكاز عبر الخشب.
 ?What is in the box?|radio tapes|some frozen fish|photographs|قال بن إنها أشرطة إذاعية قديمة، نحو أربعين.
 +dark|مظلم
 +ice|ثلج
@@ -215,7 +215,7 @@ Ben: I can repair it, but I need time. Maybe months. | أستطيع إصلاحه
 Omar: There's a lot of old radio equipment here. And we have a good voice. | هناك الكثير من أجهزة الراديو القديمة هنا. ولدينا صوت جيد.
 Lina: Omar, are you thinking what I'm thinking? | عمر، هل تفكر فيما أفكر فيه؟
 Omar: Good evening, Wexley Bay! | مساء الخير يا وكسلي باي!
-?What brave thing did Ben do as a child?|He climbed to the bell.|He sailed in a storm.|He slept in the cave.|تسلق إلى جرس المدرسة وهو في التاسعة.
+?What brave thing did Ben do as a child?|He climbed to the bell.|He sailed in a storm.|He slept in the cave one night.|تسلق إلى جرس المدرسة وهو في التاسعة.
 ?Why can't they hear tape forty now?|It is broken.|It is empty.|It belongs to someone else.|الشريط قديم ومقطوع ويحتاج إلى إصلاح.
 ?What idea do Lina and Omar have?|to start a radio station|to sell the old tapes|to leave Wexley Bay|قال عمر «مساء الخير يا وكسلي باي» كمذيع.
 +brave|شجاع

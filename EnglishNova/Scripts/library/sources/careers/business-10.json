@@ -128,7 +128,7 @@
     "choices": [
      "They took his words as a yes.",
      "Kenji had signed a contract.",
-     "The client had insisted."
+     "The client had refused to wait any longer."
     ],
     "answer": "They took his words as a yes.",
     "why": "فهموا العبارة على أنها صعب لكن ممكن."
@@ -138,7 +138,7 @@
     "choices": [
      "when the work can be done",
      "who can do the work",
-     "whether everyone agrees"
+     "whether everyone in the room agrees"
     ],
     "answer": "when the work can be done",
     "why": "السؤال عن التاريخ يسمح بجواب صادق دون رفض مباشر."

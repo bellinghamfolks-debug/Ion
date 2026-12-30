@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "The Invisible Brake",
+  "titleAr": "المكبح الخفي",
+  "lines": [
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Slowly. Slowly! There's a corner in two hundred meters!",
+    "ar": "ببطء. ببطء! هناك منعطف بعد مئتي متر!"
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "Dad, I'm doing twenty. A bicycle just passed us.",
+    "ar": "أبي، سرعتي عشرون. تجاوزتنا دراجة هوائية للتو."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Look in the mirror. Now the other mirror.",
+    "ar": "انظري في المرآة. الآن المرآة الأخرى."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "Why is your foot moving?",
+    "ar": "لماذا تتحرك قدمك؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It isn't.",
+    "ar": "إنها لا تتحرك."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "You're pressing the floor. There's no brake on your side!",
+    "ar": "أنت تضغط على الأرضية. لا يوجد مكبح في جهتك!"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "It makes me feel better. Careful, that man wants to cross.",
+    "ar": "هذا يريحني. انتبهي، ذلك الرجل يريد العبور."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "I've seen him. I'm stopping, look.",
+    "ar": "رأيته. ها أنا أتوقف، انظر."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Oh. That was very smooth.",
+    "ar": "آه. كان ذلك سلسًا جدًا."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "Thank you. You can open your eyes now.",
+    "ar": "شكرًا. يمكنك أن تفتح عينيك الآن."
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Turn right here, but don't touch the sidewalk.",
+    "ar": "انعطفي يمينًا هنا، لكن لا تلمسي الرصيف."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "Did Grandpa teach you to drive?",
+    "ar": "هل علمك جدي القيادة؟"
+   },
+   {
+    "speaker": "Father",
+    "voice": "uk-male",
+    "text": "Yes. He held a handkerchief over his face for two weeks.",
+    "ar": "نعم. وضع منديلًا على وجهه أسبوعين."
+   },
+   {
+    "speaker": "Jess",
+    "voice": "young-female",
+    "text": "Then you're doing very well, Dad.",
+    "ar": "إذن أنت تبلي بلاء حسنًا يا أبي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the father doing with his foot?",
+    "choices": [
+     "pressing a brake that isn't there",
+     "hitting the door",
+     "helping her to stop"
+    ],
+    "answer": "pressing a brake that isn't there",
+    "why": "يضغط على الأرضية كأن فيها مكبحًا."
+   },
+   {
+    "q": "How does Jess drive?",
+    "choices": [
+     "calmly and well",
+     "too fast",
+     "with her eyes closed"
+    ],
+    "answer": "calmly and well",
+    "why": "توقفت بسلاسة وسرعتها عشرون."
+   },
+   {
+    "q": "What did Grandpa do?",
+    "choices": [
+     "He covered his face.",
+     "He shouted all day.",
+     "He bought a new car."
+    ],
+    "answer": "He covered his face.",
+    "why": "وضع منديلًا على وجهه أسبوعين."
+   }
+  ],
+  "words": [
+   {
+    "en": "corner",
+    "ar": "منعطف"
+   },
+   {
+    "en": "mirror",
+    "ar": "مرآة"
+   },
+   {
+    "en": "brake",
+    "ar": "مكبح"
+   },
+   {
+    "en": "cross",
+    "ar": "يعبر"
+   },
+   {
+    "en": "sidewalk",
+    "ar": "رصيف"
+   }
+  ]
+ },
+ "log": []
+}

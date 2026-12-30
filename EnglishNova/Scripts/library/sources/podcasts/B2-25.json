@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Sudden",
+  "titleAr": "مفاجئ",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "I'm sorry, Mrs. Quill, but the policy covers \"sudden\" water damage only.",
+    "ar": "آسف يا سيدة كويل، لكن الوثيقة تغطي أضرار المياه «المفاجئة» فقط."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "I came home and my ceiling was on my sofa. I found that quite sudden.",
+    "ar": "عدت إلى البيت فوجدت سقفي على أريكتي. بدا لي ذلك مفاجئًا جدًا."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "Our inspector's report says that the pipe had been leaking for some time.",
+    "ar": "يقول تقرير مفتشنا إن الأنبوب كان يسرب منذ فترة."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "Where was this pipe?",
+    "ar": "أين كان هذا الأنبوب؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "Inside the wall, madam.",
+    "ar": "داخل الجدار يا سيدتي."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "So neither I nor anyone else could have seen it.",
+    "ar": "إذن لم يكن بإمكاني ولا بإمكان غيري أن يراه."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "That may be so, but the wording is quite clear.",
+    "ar": "ربما، لكن الصياغة واضحة تمامًا."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "Is it? I have it in front of me. Section three says \"sudden damage\". It doesn't say \"a sudden leak\".",
+    "ar": "حقًا؟ إنها أمامي. البند الثالث يقول «ضرر مفاجئ». ولا يقول «تسرب مفاجئ»."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "I'm not sure that I follow you.",
+    "ar": "لست متأكدًا من أنني أفهمك."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "The leak was slow. The damage happened on the ninth of May, at about ten past four. My neighbor heard it.",
+    "ar": "كان التسرب بطيئًا. أما الضرر فحدث في التاسع من مايو في نحو الرابعة وعشر دقائق. وسمعته جارتي."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "I see. That's an interesting reading.",
+    "ar": "فهمت. هذه قراءة مثيرة للاهتمام."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "It's the only one that uses all the words. Does the policy define \"sudden\" anywhere?",
+    "ar": "إنها الوحيدة التي تستعمل كل الكلمات. هل تعرّف الوثيقة «مفاجئ» في أي موضع؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "Let me look. No. It doesn't appear to.",
+    "ar": "دعيني أبحث. لا. لا يبدو ذلك."
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "Then I'd like the refusal in writing, please, with that sentence in it. And the name of the person who reviews complaints.",
+    "ar": "إذن أود الرفض مكتوبًا من فضلك وفيه تلك الجملة. واسم من ينظر في الشكاوى."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "There may be no need for that. Could you hold the line?",
+    "ar": "قد لا تكون هناك حاجة إلى ذلك. هل تنتظرين على الخط؟"
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "I've got a sofa full of ceiling. I'm not going anywhere.",
+    "ar": "لدي أريكة مليئة بالسقف. لن أذهب إلى أي مكان."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-male",
+    "text": "Mrs. Quill? My supervisor agrees that the claim should be looked at again. May I ask what you do for a living?",
+    "ar": "سيدة كويل؟ توافق مشرفتي على إعادة النظر في المطالبة. هل لي أن أسأل ما عملك؟"
+   },
+   {
+    "speaker": "Mrs. Quill",
+    "voice": "uk-female",
+    "text": "I'm retired. I used to write crossword puzzles.",
+    "ar": "أنا متقاعدة. كنت أؤلف الكلمات المتقاطعة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was the claim refused at first?",
+    "choices": [
+     "The leak was said to be gradual.",
+     "Mrs. Quill had not paid on time.",
+     "The sofa was not included."
+    ],
+    "answer": "The leak was said to be gradual.",
+    "why": "قال التقرير إن الأنبوب كان يسرب منذ فترة."
+   },
+   {
+    "q": "What distinction does Mrs. Quill make?",
+    "choices": [
+     "between the leak and the damage",
+     "between the ceiling and the wall",
+     "between the agent and the inspector"
+    ],
+    "answer": "between the leak and the damage",
+    "why": "التسرب بطيء لكن سقوط السقف كان مفاجئًا."
+   },
+   {
+    "q": "Why does she ask for the refusal in writing?",
+    "choices": [
+     "to be able to challenge it formally",
+     "to show it to her neighbor",
+     "to use it in a puzzle"
+    ],
+    "answer": "to be able to challenge it formally",
+    "why": "تريد وثيقة تعترض بها عند من ينظر في الشكاوى."
+   }
+  ],
+  "words": [
+   {
+    "en": "policy",
+    "ar": "وثيقة تأمين"
+   },
+   {
+    "en": "leaking",
+    "ar": "يسرب"
+   },
+   {
+    "en": "wording",
+    "ar": "صياغة"
+   },
+   {
+    "en": "define",
+    "ar": "يعرّف"
+   },
+   {
+    "en": "claim",
+    "ar": "مطالبة"
+   }
+  ]
+ },
+ "log": []
+}

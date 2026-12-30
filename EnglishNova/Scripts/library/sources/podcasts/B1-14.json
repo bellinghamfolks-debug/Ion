@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Reply All",
+  "titleAr": "الرد على الجميع",
+  "lines": [
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "I'd been working for the company for six months when I wrote the worst email of my life.",
+    "ar": "كنت أعمل في الشركة منذ ستة أشهر حين كتبت أسوأ بريد في حياتي."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "My manager, Victor, had changed the meeting again, for the fourth time in a week.",
+    "ar": "كان مديري فيكتور قد غير موعد الاجتماع مجددًا للمرة الرابعة في أسبوع."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "I wrote to my friend Lucy: \"Victor couldn't organize a sandwich.\"",
+    "ar": "كتبت إلى صديقتي لوسي: «فيكتور لا يستطيع تنظيم شطيرة»."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "Then I pressed the button, and somewhere behind me, somebody laughed.",
+    "ar": "ثم ضغطت الزر، وفي مكان ما خلفي ضحك أحدهم."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "Then somebody else did. I looked at the screen. It had gone to all ninety of us.",
+    "ar": "ثم ضحك آخر. نظرت إلى الشاشة. لقد وصل إلينا جميعًا، التسعين كلهم."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "I should have waited. I should have gone for a walk. I should have eaten a sandwich.",
+    "ar": "كان عليّ أن أنتظر. كان عليّ أن أتمشى. كان عليّ أن آكل شطيرة."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "My first idea was to hide in the bathroom until I was old enough to retire.",
+    "ar": "كانت فكرتي الأولى أن أختبئ في الحمام حتى أبلغ سن التقاعد."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "My second idea was better. I went to Victor's office, and I knocked.",
+    "ar": "كانت فكرتي الثانية أفضل. ذهبت إلى مكتب فيكتور وطرقت الباب."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "\"I've come to apologize,\" I said. \"It was unkind, and I should have told you to your face.\"",
+    "ar": "قلت: «جئت لأعتذر. كان ذلك غير لطيف، وكان عليّ أن أقولها في وجهك»."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "He was quiet for a long time. Then he asked, \"Told me what?\"",
+    "ar": "ظل صامتًا وقتًا طويلًا. ثم سأل: «تقولين ماذا؟»."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "\"That when you move a meeting, eleven people have to move their whole day.\"",
+    "ar": "«إنك حين تنقل اجتماعًا يضطر أحد عشر شخصًا إلى تغيير يومهم كله»."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "He hadn't known. Nobody had ever told him.",
+    "ar": "لم يكن يعرف. لم يخبره أحد قط."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "The next Monday, a new rule appeared: no changes after nine o'clock.",
+    "ar": "يوم الاثنين التالي ظهرت قاعدة جديدة: لا تغيير بعد التاسعة."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "And at lunchtime, there was a plate on every desk.",
+    "ar": "وعند الغداء كان هناك طبق على كل مكتب."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "Ninety sandwiches, perfectly organized, each with a name on it.",
+    "ar": "تسعون شطيرة منظمة تمامًا وعلى كل منها اسم."
+   },
+   {
+    "speaker": "Carmen",
+    "voice": "us-female",
+    "text": "Mine said, \"Please reply only to me.\"",
+    "ar": "كُتب على شطيرتي: «الرجاء الرد عليّ وحدي»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What mistake did Carmen make?",
+    "choices": [
+     "She sent a private joke to everyone.",
+     "She forgot about an important meeting.",
+     "She lost Victor's sandwich."
+    ],
+    "answer": "She sent a private joke to everyone.",
+    "why": "وصل بريدها إلى التسعين بدل صديقتها لوسي."
+   },
+   {
+    "q": "What did she tell Victor face to face?",
+    "choices": [
+     "how his changes affected others",
+     "that she was leaving the company",
+     "that Lucy had written the email"
+    ],
+    "answer": "how his changes affected others",
+    "why": "شرحت أن أحد عشر شخصًا يغيرون يومهم."
+   },
+   {
+    "q": "What do the sandwiches show about Victor?",
+    "choices": [
+     "He accepted the lesson with humor.",
+     "He was still very angry.",
+     "He had never read the email."
+    ],
+    "answer": "He accepted the lesson with humor.",
+    "why": "نظم تسعين شطيرة ومزح مع كارمن على بطاقتها."
+   }
+  ],
+  "words": [
+   {
+    "en": "organize",
+    "ar": "ينظم"
+   },
+   {
+    "en": "retire",
+    "ar": "يتقاعد"
+   },
+   {
+    "en": "apologize",
+    "ar": "يعتذر"
+   },
+   {
+    "en": "unkind",
+    "ar": "غير لطيف"
+   },
+   {
+    "en": "appeared",
+    "ar": "ظهر"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,540 @@
+@A2-10|One Question About the Neighbors|سؤال واحد عن الجيران
+=Mr. Webb:ukm, Dana:usf
+Mr. Webb: This is the living room. There's a lot of light in the morning. | هذه غرفة الجلوس. الضوء فيها كثير في الصباح.
+Dana: It's lovely. Is it quiet at night? | جميلة. هل هي هادئة ليلًا؟
+Mr. Webb: And there are two big closets in the bedroom! | وفي غرفة النوم خزانتان كبيرتان!
+Dana: Great. How much is the heating in winter? | رائع. كم تكلف التدفئة في الشتاء؟
+Mr. Webb: About sixty dollars a month. The kitchen is new, too. | نحو ستين دولارًا في الشهر. والمطبخ جديد أيضًا.
+Dana: And who lives upstairs? | ومن يسكن في الأعلى؟
+Mr. Webb: Have you seen the balcony? You can grow tomatoes there. | هل رأيتِ الشرفة؟ يمكنك زراعة الطماطم فيها.
+Dana: Mr. Webb, I've asked you about the noise, and you talked about closets. | سيد ويب، سألتك عن الضجيج فتحدثت عن الخزائن.
+Mr. Webb: Did I? | حقًا؟
+Dana: Yes. Could you tell me who lives upstairs, please? | نعم. هل يمكنك أن تخبرني من يسكن في الأعلى من فضلك؟
+Mr. Webb: He's a very nice young man. He plays the drums. | شاب لطيف جدًا. يعزف على الطبول.
+Dana: I see. How often? | فهمت. كم مرة؟
+Mr. Webb: Only on days that end with a Y. | فقط في أيام الأسبوع كلها.
+Dana: Then we need to talk about the rent again. | إذن علينا أن نتحدث عن الإيجار مرة أخرى.
+?What does Mr. Webb not want to talk about?|the noise|the kitchen|the balcony|سألته عن الضجيج فتحدث عن الخزائن والشرفة.
+?Why does Dana ask twice?|He didn't answer.|She didn't hear.|She forgot the price.|تجنب السؤال فأعادته بأدب.
+?What does "days that end with a Y" mean?|every day|only Friday|never|كل أيام الأسبوع بالإنجليزية تنتهي بحرف Y، فهو يعزف كل يوم.
++living room|غرفة الجلوس
++closets|خزائن
++heating|تدفئة
++balcony|شرفة
++rent|إيجار
+@A2-11|Delivered to Whom?|سُلّم إلى من؟
+=Agent:usf, Mr. Osman:usm
+Agent: Fast Post, this is Carla. How can I help? | البريد السريع، معك كارلا. كيف أساعدك؟
+Mr. Osman: My parcel was delivered yesterday at noon, but I don't have it. | سُلّم طردي أمس ظهرًا، لكنه ليس معي.
+Agent: Let me check. Yes, somebody signed for it. | دعني أتحقق. نعم، وقّع أحدهم عند استلامه.
+Mr. Osman: That's strange. I was at work until six. | هذا غريب. كنت في العمل حتى السادسة.
+Agent: The signature says "Biscuit". | التوقيع يقول «بسكويت».
+Mr. Osman: Biscuit? Biscuit is my neighbor's dog! | بسكويت؟ بسكويت كلب جارتي!
+Agent: I'm sorry, sir. Did you say a dog? | عفوًا يا سيدي. هل قلت كلب؟
+Mr. Osman: Yes. First the driver came to my door, and then he probably went next door. | نعم. جاء السائق إلى بابي أولًا ثم ذهب على الأرجح إلى الباب المجاور.
+Agent: And your neighbor wrote the dog's name? | وكتبت جارتك اسم الكلب؟
+Mr. Osman: She always does that. She says it's safer. | تفعل ذلك دائمًا. تقول إنه أكثر أمانًا.
+Agent: Could you ask her while I wait? | هل يمكنك أن تسألها وأنا أنتظر؟
+Mr. Osman: One moment. I can see it from here. He's sleeping on it. | لحظة. أستطيع رؤيته من هنا. إنه نائم عليه.
+Agent: Would you like to make a complaint? | هل تود تقديم شكوى؟
+Mr. Osman: No, thank you. He looks very comfortable. | لا، شكرًا. يبدو مرتاحًا جدًا.
+?What is the problem at first?|The parcel is missing.|The parcel is broken.|The parcel has no name on it.|سُلّم الطرد لكنه ليس معه.
+?Who is Biscuit?|a dog|a driver|a neighbor's son|قال إنه كلب جارته.
+?Where was the parcel?|at the neighbor's house|at the post office|at his work|رآه من مكانه والكلب نائم عليه.
++parcel|طرد
++signed for|وقّع عند الاستلام
++neighbor|جار
++probably|على الأرجح
++complaint|شكوى
+@A2-12|The Invisible Brake|المكبح الخفي
+=Father:ukm, Jess:yf
+Father: Slowly. Slowly! There's a corner in two hundred meters! | ببطء. ببطء! هناك منعطف بعد مئتي متر!
+Jess: Dad, I'm doing twenty. A bicycle just passed us. | أبي، سرعتي عشرون. تجاوزتنا دراجة هوائية للتو.
+Father: Look in the mirror. Now the other mirror. | انظري في المرآة. الآن المرآة الأخرى.
+Jess: Why is your foot moving? | لماذا تتحرك قدمك؟
+Father: It isn't. | إنها لا تتحرك.
+Jess: You're pressing the floor. There's no brake on your side! | أنت تضغط على الأرضية. لا يوجد مكبح في جهتك!
+Father: It makes me feel better. Careful, that man wants to cross. | هذا يريحني. انتبهي، ذلك الرجل يريد العبور.
+Jess: I've seen him. I'm stopping, look. | رأيته. ها أنا أتوقف، انظر.
+Father: Oh. That was very smooth. | آه. كان ذلك سلسًا جدًا.
+Jess: Thank you. You can open your eyes now. | شكرًا. يمكنك أن تفتح عينيك الآن.
+Father: Turn right here, but don't touch the sidewalk. | انعطفي يمينًا هنا، لكن لا تلمسي الرصيف.
+Jess: Did Grandpa teach you to drive? | هل علمك جدي القيادة؟
+Father: Yes. He held a handkerchief over his face for two weeks. | نعم. وضع منديلًا على وجهه أسبوعين.
+Jess: Then you're doing very well, Dad. | إذن أنت تبلي بلاء حسنًا يا أبي.
+?What is the father doing with his foot?|pressing a brake that isn't there|hitting the door|helping her to stop|يضغط على الأرضية كأن فيها مكبحًا.
+?How does Jess drive?|calmly and well|too fast|with her eyes closed|توقفت بسلاسة وسرعتها عشرون.
+?What did Grandpa do?|He covered his face.|He shouted all day.|He bought a new car.|وضع منديلًا على وجهه أسبوعين.
++corner|منعطف
++mirror|مرآة
++brake|مكبح
++cross|يعبر
++sidewalk|رصيف
+@A2-13|Jon Without an H|جون بلا حرف الهاء
+=Agent:ukf, Jon:usm
+Agent: Your passport says Jon, J-O-N, but your ticket says John with an H. | جواز سفرك يقول Jon، لكن تذكرتك تقول John بحرف H.
+Jon: My uncle bought the ticket. He's known me for thirty years. | خالي اشترى التذكرة. إنه يعرفني منذ ثلاثين سنة.
+Agent: The two names have to be the same, sir. | يجب أن يتطابق الاسمان يا سيدي.
+Jon: Does that mean I can't fly? | هل يعني هذا أنني لا أستطيع السفر؟
+Agent: Not yet. I can correct one letter, but I need to call the office. | ليس بعد. أستطيع تصحيح حرف واحد، لكن عليّ أن أتصل بالمكتب.
+Jon: My flight leaves in fifty minutes. | رحلتي تغادر بعد خمسين دقيقة.
+Agent: Then please don't go anywhere. Is this your only bag? | إذن أرجوك لا تذهب إلى أي مكان. هل هذه حقيبتك الوحيدة؟
+Jon: Yes, and a cake. It's for my uncle, actually. | نعم، ومعها كعكة. إنها لخالي في الواقع.
+Agent: What does it say on the cake? | ماذا كُتب على الكعكة؟
+Jon: "Happy birthday, Stephen." With a P-H. | «عيد ميلاد سعيد يا ستيفن». بحرفي PH.
+Agent: And how does he spell his name? | وكيف يكتب هو اسمه؟
+Jon: With a V. Now we're even. | بحرف V. الآن تعادلنا.
+Agent: Your new ticket, Mr. Jon. Gate twelve, and please run. | تذكرتك الجديدة يا سيد جون. البوابة الثانية عشرة، واركض من فضلك.
+Jon: Thank you! I owe you a slice! | شكرًا! أنا مدين لك بقطعة!
+?What is wrong with the ticket?|one extra letter|a completely wrong date|the wrong city|فيه حرف H زائد.
+?Who made the mistake?|Jon's uncle|the agent|Jon|قال جون إن خاله اشترى التذكرة.
+?Why does Jon say "Now we're even"?|He spelled his uncle's name wrong.|He paid for the new ticket.|He took his uncle to the airport.|كتب اسم خاله على الكعكة خطأ كما أخطأ خاله في اسمه.
++passport|جواز سفر
++ticket|تذكرة
++correct|يصحح
++spell|يتهجى
++gate|بوابة
+@A2-14|The Interview on the Stairs|المقابلة على الدرج
+=Rafael:usm
+Rafael: I was walking to my interview when it started to rain. | كنت أمشي إلى مقابلتي حين بدأت تمطر.
+Rafael: By the time I arrived, my shoes were singing. Squeak, squeak, squeak. | حين وصلت كان حذائي يغني. صرير، صرير، صرير.
+Rafael: The elevator was broken, and the office was on the ninth floor. | كان المصعد معطلًا والمكتب في الطابق التاسع.
+Rafael: On the fifth floor, an old man was sitting with two heavy boxes. | في الطابق الخامس كان رجل عجوز يجلس ومعه صندوقان ثقيلان.
+Rafael: I was already late, and I was feeling sick. | كنت متأخرًا أصلًا وأشعر بالغثيان من القلق.
+Rafael: But I took one box, and we climbed together, very slowly. | لكني أخذت صندوقًا وصعدنا معًا ببطء شديد.
+Rafael: He asked me why I wanted the job, and I told him the truth. | سألني لماذا أريد الوظيفة فقلت له الحقيقة.
+Rafael: "I need it," I said, "and I like fixing things that other people throw away." | قلت: «أحتاج إليها، وأحب إصلاح ما يرميه الآخرون».
+Rafael: The interview was terrible. I forgot the name of the company! | كانت المقابلة سيئة جدًا. نسيت اسم الشركة!
+Rafael: I went home, and I told my wife to forget about it. | عدت إلى البيت وقلت لزوجتي أن تنسى الأمر.
+Rafael: The next morning, the phone rang. "Can you start on Monday?" | في الصباح التالي رن الهاتف. «هل يمكنك أن تبدأ يوم الاثنين؟».
+Rafael: "But I was so bad!" I said. | قلت: «لكني كنت سيئًا جدًا!».
+Rafael: "Yes," said the voice. "But my father says that you were very good on the stairs." | قال الصوت: «نعم. لكن أبي يقول إنك كنت جيدًا جدًا على الدرج».
+Rafael: I still have that job. And at the end of every year, I carry the boxes. | ما زلت في تلك الوظيفة. وفي نهاية كل سنة أحمل الصناديق.
+?Why was Rafael late?|He helped a man with boxes.|He went back home for his jacket.|He forgot the address.|توقف ليحمل صندوقًا مع الرجل العجوز.
+?What went wrong in the interview?|He forgot the company's name.|He broke a chair.|He fell asleep.|نسي اسم الشركة.
+?Who was the old man?|the boss's father|a customer|the owner of the building|قال الصوت My father says.
++interview|مقابلة
++elevator|مصعد
++stairs|درج
++the truth|الحقيقة
++throw away|يرمي
+@A2-15|Who Does the Most?|من يعمل أكثر؟
+=Amy:usf, Rob:usm, Kate:ukf
+Amy: I made a list. I wash the dishes more often than anyone. | أعددت قائمة. أنا أغسل الأطباق أكثر من الجميع.
+Rob: That's because you use more dishes than anyone! | لأنك تستعملين أطباقًا أكثر من الجميع!
+Kate: And who cleans the bathroom? Me. Every single week. | ومن ينظف الحمام؟ أنا. كل أسبوع بلا استثناء.
+Rob: I take out the trash. | أنا أخرج القمامة.
+Kate: Rob, you took it out once. In April. | روب، أخرجتها مرة واحدة. في أبريل.
+Rob: It was a very heavy bag. | كان كيسًا ثقيلًا جدًا.
+Amy: Let's do this fairly. How long does each job take? | لنفعل ذلك بعدل. كم يستغرق كل عمل؟
+Kate: The bathroom takes an hour. The dishes take twenty minutes. | الحمام يستغرق ساعة. والأطباق عشرين دقيقة.
+Rob: And the trash takes two minutes. Oh. | والقمامة دقيقتين. آه.
+Amy: Oh, indeed. | آه فعلًا.
+Rob: All right. What if I cook three times a week? | حسنًا. ما رأيكما أن أطبخ ثلاث مرات في الأسبوع؟
+Kate: Can you cook? | هل تجيد الطبخ؟
+Rob: Not as well as you, but better than Amy. | ليس مثلك، لكن أفضل من إيمي.
+Amy: That's true. I burned a salad once. | هذا صحيح. لقد أحرقت سلطة ذات مرة.
+Kate: Deal. But the trash is still yours. | اتفقنا. لكن القمامة تبقى عليك.
+?Who cleans the bathroom?|Kate|Rob|Amy|قالت كيت إنها تنظفه كل أسبوع.
+?How often has Rob taken out the trash?|once|every week|three times|قالت كيت مرة واحدة في أبريل.
+?What does Rob offer to do?|cook three times a week|wash the dishes every day|clean the bathroom|عرض أن يطبخ ثلاث مرات في الأسبوع.
++dishes|أطباق
++more often|بتكرار أكثر
++trash|قمامة
++fairly|بعدل
++burned|أحرق
+@A2-16|A Quiet Place|مكان هادئ
+=Tourist:usf, Milo:ukm
+Tourist: Excuse me, do you live here? I'm looking for somewhere quiet. | عفوًا، هل تسكن هنا؟ أبحث عن مكان هادئ.
+Milo: In August? Good luck! Most people go to the old castle. | في أغسطس؟ حظًا موفقًا! معظم الناس يذهبون إلى القلعة القديمة.
+Tourist: I've just been there. There were four school groups and a wedding. | جئت من هناك للتو. كانت هناك أربع مجموعات مدرسية وعرس.
+Milo: What about the beach? No, forget the beach. | ماذا عن الشاطئ؟ لا، انسي الشاطئ.
+Tourist: I only want to sit down and hear nothing. | أريد فقط أن أجلس ولا أسمع شيئًا.
+Milo: Then I know the place. Do you see the bus station? | إذن أعرف المكان. هل ترين محطة الحافلات؟
+Tourist: The bus station isn't quiet! | محطة الحافلات ليست هادئة!
+Milo: No, but go through it, and there's a small green door. | لا، لكن اعبريها وستجدين بابًا أخضر صغيرًا.
+Tourist: What's behind it? | ماذا خلفه؟
+Milo: The drivers' garden. They grow roses, and they sleep there after lunch. | حديقة السائقين. يزرعون الورود وينامون هناك بعد الغداء.
+Tourist: Am I allowed to go in? | هل يُسمح لي بالدخول؟
+Milo: Say that Milo sent you. And take off your shoes. | قولي إن مايلو أرسلك. واخلعي حذاءك.
+Tourist: Why my shoes? | لماذا حذائي؟
+Milo: The last visitor woke up eleven bus drivers. In my opinion, that's enough. | آخر زائر أيقظ أحد عشر سائق حافلة. وهذا يكفي في رأيي.
+?Why didn't the tourist like the castle?|It was too crowded.|It was too expensive.|It was closed.|كانت هناك أربع مجموعات مدرسية وعرس.
+?Where is the quiet garden?|behind the bus station|next to the beach|inside the castle|خلف باب أخضر بعد محطة الحافلات.
+?Why should she take off her shoes?|People are sleeping there.|The grass is wet in the morning.|It is a religious place.|السائقون ينامون هناك بعد الغداء.
++castle|قلعة
++beach|شاطئ
++roses|ورود
++allowed|مسموح
++in my opinion|في رأيي
+@A2-17|Turn It Off and On|أطفئه ثم شغله
+=Support:usm, Ruth:ukf
+Support: Thank you for waiting, Ruth. Have you restarted the box? | شكرًا على انتظارك يا روث. هل أعدت تشغيل الجهاز؟
+Ruth: Three times today. I've also talked to it nicely. | ثلاث مرات اليوم. وتكلمت معه بلطف أيضًا.
+Support: Could you please restart it one more time? | هل يمكنك إعادة تشغيله مرة أخرى من فضلك؟
+Ruth: You're the fourth person who has asked me that. | أنت رابع شخص يطلب مني ذلك.
+Support: I know, and I'm sorry. How many lights can you see on it? | أعرف، وأنا آسف. كم ضوءًا ترين عليه؟
+Ruth: I'm blind, so none. But I can hear it click. | أنا كفيفة، فلا أرى أيًا منها. لكني أسمعه يطقطق.
+Support: Oh, that's useful! How often does it click? | آه، هذا مفيد! كم مرة يطقطق؟
+Ruth: Every ten seconds. It started on Sunday. | كل عشر ثوانٍ. بدأ ذلك يوم الأحد.
+Support: Then it's restarting by itself, all the time. It isn't you, and it isn't the line. | إذن هو يعيد تشغيل نفسه طوال الوقت. الخلل ليس منك ولا من الخط.
+Ruth: So what is it? | ما السبب إذن؟
+Support: The power cable is probably bad. Is there another one in the house? | سلك الكهرباء تالف على الأرجح. هل يوجد سلك آخر في البيت؟
+Ruth: Wait. I'll take the one from the lamp. I never use the lamp. | انتظر. سآخذ سلك المصباح. أنا لا أستعمل المصباح أبدًا.
+Support: And now? | والآن؟
+Ruth: Silence. No clicks. And my music has come back! | صمت. لا طقطقة. وعادت موسيقاي!
+Support: Nobody has ever helped me so well. | لم يساعدني أحد بهذا الشكل من قبل.
+?What is Ruth tired of?|restarting the box|paying for music|waiting for a visit|هو رابع شخص يطلب منها إعادة التشغيل.
+?What clue helps the man?|the clicking sound|the red light|the date of the bill|سمعت الجهاز يطقطق كل عشر ثوانٍ.
+?What fixed the problem?|a different cable|a new box|a phone call to a friend|أخذت سلك المصباح فتوقفت الطقطقة.
++restart|يعيد التشغيل
++click|يطقطق
++by itself|من تلقاء نفسه
++cable|سلك
++useful|مفيد
+@A2-18|Grandpa Turtle|الجد سلحفاة
+=Vera:usf, Ollie:ym
+Vera: Hello there. Are you waiting for somebody? | مرحبًا يا صغيري. هل تنتظر أحدًا؟
+Ollie: I can't find my grandpa. | لا أجد جدي.
+Vera: Don't worry. We'll find him together. What's his name? | لا تقلق. سنجده معًا. ما اسمه؟
+Ollie: Turtle. | سلحفاة.
+Vera: Is that his real name? | هل هذا اسمه الحقيقي؟
+Ollie: Everybody calls him that. He walks really slowly. | الجميع يناديه هكذا. إنه يمشي ببطء شديد.
+Vera: That's good news. Then he isn't far away! What does he look like? | هذا خبر جيد. إذن ليس بعيدًا! كيف شكله؟
+Ollie: He's got a white beard and a green hat. | له لحية بيضاء وقبعة خضراء.
+Vera: And what does he like at the market? | وماذا يحب في السوق؟
+Ollie: Cheese. He always tastes everything, and he never buys anything. | الجبن. يتذوق كل شيء دائمًا ولا يشتري شيئًا أبدًا.
+Vera: Hold my hand. The cheese man is just over there. | أمسك يدي. بائع الجبن هناك قريبًا.
+Ollie: I can hear him! He's saying "Mmm"! | أسمعه! إنه يقول «ممم»!
+Vera: Excuse me, sir. Are you Mr. Turtle? | عفوًا يا سيدي. هل أنت السيد سلحفاة؟
+Ollie: Grandpa! You were lost! | جدي! لقد كنت ضائعًا!
+?Why is he called Turtle?|He walks slowly.|He has a green hat.|He likes the sea.|قال أولي إنه يمشي ببطء شديد.
+?Where is the grandfather?|with the cheese seller|near the door|at home|كان يتذوق الجبن كعادته.
+?What does Ollie think at the end?|His grandfather was lost.|Vera is a teacher.|The market closes too early.|قال لجده You were lost مع أن الطفل هو الضائع.
++together|معًا
++turtle|سلحفاة
++beard|لحية
++tastes|يتذوق
++market|سوق
+@A2-19|Just a Little|قليلًا فقط
+=Stylist:ukm, Nadia:usf
+Stylist: And here we are! What do you think? | وها قد انتهينا! ما رأيك؟
+Nadia: It's... Where's the rest of it? | إنه... أين بقيته؟
+Stylist: On the floor. You said "short". | على الأرض. قلتِ «قصير».
+Nadia: I said "a little shorter". I wanted it to touch my shoulders. | قلت «أقصر قليلًا». أردته أن يلامس كتفيّ.
+Stylist: Oh dear. Now it touches your ears. | يا إلهي. إنه يلامس أذنيك الآن.
+Nadia: And one side is longer than the other. | وأحد الجانبين أطول من الآخر.
+Stylist: That's fashion. | هذه موضة.
+Nadia: Is it? | حقًا؟
+Stylist: No, it isn't. I'm sorry. I can make both sides the same. | لا، ليست كذلك. أنا آسف. أستطيع أن أساوي الجانبين.
+Nadia: Without cutting much, please. I have a photo tomorrow for my passport. | دون أن تقص كثيرًا من فضلك. لدي صورة غدًا لجواز سفري.
+Stylist: For ten years? | لعشر سنوات؟
+Nadia: Yes. For ten years. | نعم. لعشر سنوات.
+Stylist: Then sit down again. I'll go very slowly, and today is free. | إذن اجلسي مرة أخرى. سأعمل ببطء شديد، واليوم مجاني.
+Nadia: Actually, from the front, I look a bit like my mother. | في الواقع، من الأمام أشبه أمي قليلًا.
+Stylist: Is that good? | هل هذا جيد؟
+Nadia: She's very beautiful. Keep going. | إنها جميلة جدًا. تابع.
+?What did Nadia ask for?|a little shorter|very short at the back|a new color|قالت إنها طلبت أقصر قليلًا.
+?Why is she worried about the haircut?|She needs a passport photo.|She is getting married.|She must pay a lot.|لديها صورة غدًا لجواز يدوم عشر سنوات.
+?What does the stylist offer?|not to charge her|a free hat|a new appointment|قال Today is free.
++shoulders|كتفان
++fashion|موضة
++the same|متساوٍ
++free|مجاني
++from the front|من الأمام
+@A2-20|Learning to Float|تعلم الطفو
+=Walter:usm
+Walter: I used to sit on the beach in my shoes and watch the bags. | كنت أجلس على الشاطئ بحذائي وأحرس الحقائب.
+Walter: My children could swim, and my wife could swim. I couldn't. | كان أولادي يجيدون السباحة وزوجتي كذلك. أما أنا فلا.
+Walter: On my sixtieth birthday, my granddaughter asked me to come into the water. | في عيد ميلادي الستين طلبت مني حفيدتي أن أنزل إلى الماء.
+Walter: "I'll teach you," she said. She was six. | قالت: «سأعلمك». كان عمرها ست سنوات.
+Walter: In the first month, I only put my face in the pool. | في الشهر الأول لم أفعل سوى أن أضع وجهي في المسبح.
+Walter: I drank a lot of that pool. | شربت الكثير من ذلك المسبح.
+Walter: In the third month, I floated for four seconds. I counted them. | في الشهر الثالث طفوت أربع ثوانٍ. عددتها.
+Walter: My teacher was twenty-five, and he never laughed at me. | كان مدربي في الخامسة والعشرين ولم يضحك عليّ قط.
+Walter: He said, "The water isn't fighting you. You're fighting the water." | قال: «الماء لا يقاتلك. أنت تقاتل الماء».
+Walter: After that, something changed. I stopped fighting. | بعدها تغير شيء. توقفت عن القتال.
+Walter: By spring, I could swim across the pool, but not back. | بحلول الربيع كنت أستطيع عبور المسبح لكن دون العودة.
+Walter: I used to get out on the other side and walk. | كنت أخرج من الجانب الآخر وأعود مشيًا.
+Walter: Last week, I turned sixty-one, and I swam in the sea. | الأسبوع الماضي بلغت الحادية والستين وسبحت في البحر.
+Walter: My granddaughter was on the beach. She was watching my shoes. | كانت حفيدتي على الشاطئ تحرس حذائي.
+?What did Walter use to do at the beach?|He watched the bags.|He swam with his children.|He sold drinks.|كان يجلس بحذائه ويحرس الحقائب.
+?What advice did his teacher give him?|Stop fighting the water.|Swim much faster.|Come back next year.|قال له إنه هو من يقاتل الماء.
+?How long did it take him to swim in the sea?|a year|a week|three months|بدأ في الستين وسبح في البحر حين بلغ الحادية والستين.
++used to|كان معتادًا أن
++pool|مسبح
++floated|طفا
++fighting|يقاتل
++turned sixty-one|بلغ الحادية والستين
+@A2-21|Seat Seven|المقعد السابع
+=Host:usf, Mr. Abbot:ukm
+Host: Mr. Abbot, you've driven the number nine bus for twenty-two years. | سيد أبوت، أنت تقود الحافلة رقم تسعة منذ اثنتين وعشرين سنة.
+Mr. Abbot: Twenty-three in June. | ثلاثًا وعشرين في يونيو.
+Host: People say that you know every passenger. How do you remember them? | يقول الناس إنك تعرف كل راكب. كيف تتذكرهم؟
+Mr. Abbot: I'm terrible with names, so I remember their seats. | أنا سيئ جدًا في حفظ الأسماء، لذلك أتذكر مقاعدهم.
+Host: Their seats? | مقاعدهم؟
+Mr. Abbot: People always sit in the same place. Seat seven has just had a baby. | يجلس الناس في المكان نفسه دائمًا. المقعد السابع رُزقت بمولود للتو.
+Host: And do they know that you call them that? | وهل يعرفون أنك تسميهم هكذا؟
+Mr. Abbot: Seat two does. She's my wife. That's how we met. | المقعد الثاني تعرف. إنها زوجتي. هكذا تعارفنا.
+Host: Has anyone ever changed seats? | هل غير أحد مقعده يومًا؟
+Mr. Abbot: Once. An old man moved from fifteen to one, right behind me. | مرة واحدة. انتقل رجل عجوز من الخامس عشر إلى الأول خلفي مباشرة.
+Host: Why did he do that? | لماذا فعل ذلك؟
+Mr. Abbot: His wife had died, and he wanted somebody to talk to. | توفيت زوجته وكان يريد من يتحدث معه.
+Host: What do you talk about? | عمّ تتحدثان؟
+Mr. Abbot: Football, mostly. He's wrong about everything, and I hope he never stops. | عن كرة القدم غالبًا. إنه مخطئ في كل شيء، وأتمنى ألا يتوقف أبدًا.
+?How does the driver remember people?|by their seats|by their names|by their coats|يتذكر المقاعد لأن الناس يجلسون في المكان نفسه.
+?Who is seat two?|his wife|his boss|his daughter|قال She's my wife.
+?Why did the old man move to the front?|He felt lonely.|He couldn't see well.|He liked the window.|توفيت زوجته وأراد من يتحدث معه.
++passenger|راكب
++seats|مقاعد
++the same place|المكان نفسه
++behind me|خلفي
++mostly|غالبًا
+@A2-22|The Coffee Problem|مشكلة القهوة
+=Bea:usf, Jonas:usm
+Bea: We said we'd each save two hundred dollars this month. How much do you have? | اتفقنا أن يوفر كل منا مئتي دولار هذا الشهر. كم لديك؟
+Jonas: Eleven. | أحد عشر.
+Bea: Eleven dollars? What happened to the rest? | أحد عشر دولارًا؟ أين ذهب الباقي؟
+Jonas: Well, I needed coffee. | حسنًا، كنت أحتاج إلى القهوة.
+Bea: How many coffees can one person need? | كم قهوة يحتاج شخص واحد؟
+Jonas: Two a day. Three if it's raining. | اثنتين في اليوم. وثلاثًا إن كانت تمطر.
+Bea: At five dollars each, that's more than three hundred a month! | بخمسة دولارات للواحدة، هذا أكثر من ثلاثمئة في الشهر!
+Jonas: When you say it like that, it sounds bad. | حين تقولينها هكذا تبدو سيئة.
+Bea: Why don't you make coffee at home? | لماذا لا تصنع القهوة في البيت؟
+Jonas: I tried. It tasted like a wet newspaper. | حاولت. كان طعمها كجريدة مبللة.
+Bea: Here's my plan. I'll buy a good machine, and you'll pay me one dollar a cup. | إليك خطتي. سأشتري آلة جيدة، وتدفع لي دولارًا عن كل فنجان.
+Jonas: So I save four dollars every time? | أوفر إذن أربعة دولارات في كل مرة؟
+Bea: And by June, you'll have your two hundred. | وبحلول يونيو ستكون لديك المئتان.
+Jonas: And what will you have? | وماذا سيكون لديك أنتِ؟
+Bea: A coffee shop. | مقهى.
+?How much has Jonas saved?|eleven dollars|two hundred dollars|five dollars|قال Eleven.
+?How much does a coffee cost at the shop?|five dollars|three dollars|one dollar|قالت At five dollars each.
+?What is Bea's plan?|to sell him cheap coffee|to stop drinking coffee|to borrow his money|تشتري آلة ويدفع لها دولارًا عن كل فنجان.
++save|يوفر
++the rest|الباقي
++tasted like|كان طعمه مثل
++plan|خطة
++machine|آلة
+@A2-23|The Fish in the Oven|السمكة في الفرن
+=Helen:ukf, Karl:usm
+Helen: Dinner's ready! I've made my famous fish. | العشاء جاهز! أعددت سمكي الشهير.
+Karl: Oh. It smells... wonderful, Helen. | آه. رائحته... رائعة يا هيلين.
+Helen: You've gone a strange color. What's wrong? | لقد تغير لونك. ما الأمر؟
+Karl: I should have told you before. I'm allergic to fish. | كان عليّ أن أخبرك من قبل. لدي حساسية من السمك.
+Helen: Oh no! I'm so sorry. I should have asked you! | يا إلهي! أنا آسفة جدًا. كان عليّ أن أسألك!
+Karl: Please don't apologize. The bread looks great. | أرجوك لا تعتذري. الخبز يبدو رائعًا.
+Helen: You can't eat only bread. What about eggs? | لا يمكنك أن تأكل الخبز فقط. ما رأيك بالبيض؟
+Karl: Eggs are fine. But in a clean pan, if that's OK. | البيض مناسب. لكن في مقلاة نظيفة إن أمكن.
+Helen: A clean pan and a clean spoon. | مقلاة نظيفة وملعقة نظيفة.
+Karl: Can I help you? | هل أساعدك؟
+Helen: You can cut the tomatoes, far away from the oven. | يمكنك تقطيع الطماطم بعيدًا عن الفرن.
+Karl: You know, eggs were my favorite dinner when I was a child. | أتعلمين، كان البيض عشائي المفضل وأنا طفل.
+Helen: Really? Mine too. | حقًا؟ وأنا كذلك.
+Karl: Then why are we looking at that fish? | لماذا ننظر إلى تلك السمكة إذن؟
+Helen: The cat has been asking the same question. | القطة تطرح السؤال نفسه.
+?Why can't Karl eat the main dish?|It is bad for him.|It is too salty.|It is still cold.|لديه حساسية من السمك.
+?What does Karl ask for?|a clean pan|more bread|a glass of milk|طلب مقلاة نظيفة كي لا تلامس السمك.
+?Who will probably eat the fish?|the cat|Karl|the neighbors|قالت إن القطة تطرح السؤال نفسه.
++allergic to|لديه حساسية من
++apologize|يعتذر
++pan|مقلاة
++spoon|ملعقة
++favorite|مفضل
+@A2-24|A Very Small Scratch|خدش صغير جدًا
+=Ali:usm, Fiona:ukf
+Ali: Fiona, I've brought your car back. I washed it, too! | فيونا، أعدت سيارتك. وغسلتها أيضًا!
+Fiona: You washed it? What did you break? | غسلتها؟ ماذا كسرت؟
+Ali: Nothing! Well, there's a small scratch on the door. | لا شيء! حسنًا، هناك خدش صغير في الباب.
+Fiona: How small? | كم صغره؟
+Ali: Like a pencil. | كقلم رصاص.
+Fiona: As thin as a pencil? | رفيع كقلم رصاص؟
+Ali: As long as a pencil. As long as six pencils, maybe. | طويل كقلم رصاص. ربما كستة أقلام.
+Fiona: Ali! | علي!
+Ali: I was parking near a wall, and the wall came closer. | كنت أوقفها قرب جدار، فاقترب الجدار.
+Fiona: Walls don't move. | الجدران لا تتحرك.
+Ali: I know. It was my fault, and I'll pay for the repair. I promise. | أعرف. كان خطئي وسأدفع تكلفة الإصلاح. أعدك.
+Fiona: Thank you for telling me straight away. | شكرًا لأنك أخبرتني فورًا.
+Ali: You're not angry? | ألستِ غاضبة؟
+Fiona: Have you looked at the other door? | هل نظرت إلى الباب الآخر؟
+Ali: No. Why? | لا. لماذا؟
+Fiona: I met the same wall last month. | لقد قابلت الجدار نفسه الشهر الماضي.
+?How long is the scratch?|as long as six pencils|as long as one finger|as long as the car|اعترف أخيرًا أنه بطول ستة أقلام.
+?What does Ali promise?|to pay for the repair|to buy a new car|to paint the wall next week|قال I'll pay for the repair.
+?Why isn't Fiona very angry?|She did the same thing.|She has another car.|She didn't like the color.|قابلت الجدار نفسه الشهر الماضي.
++scratch|خدش
++parking|يوقف السيارة
++my fault|خطئي
++repair|إصلاح
++straight away|فورًا
+@A2-25|No Rooms on Friday|لا غرف يوم الجمعة
+=Hotel:ukm, Mrs. Lind:usf
+Hotel: Harbor Hotel, good evening. | فندق الميناء، مساء الخير.
+Mrs. Lind: Hello. I have a room for Saturday, and I'd like to come on Friday instead. | مرحبًا. لدي حجز يوم السبت وأود أن آتي يوم الجمعة بدلًا منه.
+Hotel: I'm afraid we're full on Friday. There's a dentists' conference. | للأسف نحن ممتلئون يوم الجمعة. هناك مؤتمر لأطباء الأسنان.
+Mrs. Lind: Could you check again, please? It's rather important. | هل يمكنك التحقق مرة أخرى من فضلك؟ الأمر مهم إلى حد ما.
+Hotel: I've checked. We have a hundred and ten dentists. | لقد تحققت. لدينا مئة وعشرة أطباء أسنان.
+Mrs. Lind: Would it be possible to have a very small room? | هل يمكن أن أحصل على غرفة صغيرة جدًا؟
+Hotel: The smallest one has two dentists in it. | أصغر غرفة فيها طبيبا أسنان.
+Mrs. Lind: You see, my son's ship leaves on Saturday morning, and I'd like to wave. | سفينة ابني تغادر صباح السبت وأود أن ألوّح له.
+Hotel: Oh. Would you hold on for a moment? | آه. هل تنتظرين لحظة؟
+Mrs. Lind: Of course. | بالطبع.
+Hotel: Mrs. Lind? My sister has a guest room on the harbor. She'd be happy to have you. | سيدة ليند؟ لدى أختي غرفة ضيوف على الميناء. يسعدها أن تستضيفك.
+Mrs. Lind: That's so kind! How much would it be? | هذا لطف كبير! كم ستكلف؟
+Hotel: Nothing. But could you do one thing for her? | لا شيء. لكن هل يمكنك أن تفعلي لها شيئًا واحدًا؟
+Mrs. Lind: Anything. | أي شيء.
+Hotel: Her son is on the same ship. Please wave twice. | ابنها على السفينة نفسها. لوّحي مرتين من فضلك.
+?Why is the hotel full?|There is a conference.|It is a holiday.|Some rooms are closed.|مؤتمر لأطباء الأسنان.
+?Why does Mrs. Lind want to come on Friday?|to see her son's ship leave|to visit the dentist|to meet the manager's sister|سفينة ابنها تغادر صباح السبت وتريد أن تلوّح له.
+?Where will she sleep?|at the sister's house|on the ship|in the smallest room|غرفة ضيوف عند أخت الموظف.
++instead|بدلًا من ذلك
++I'm afraid|للأسف
++conference|مؤتمر
++wave|يلوّح
++guest room|غرفة ضيوف
+@A2-26|Hugo Doesn't Speak|هوغو لا يتكلم
+=Teacher:usf, Mr. Lang:ukm
+Teacher: Thank you for coming, Mr. Lang. I'm a little worried about Hugo. | شكرًا على مجيئك يا سيد لانغ. أنا قلقة قليلًا على هوغو.
+Mr. Lang: Has he done something wrong? | هل ارتكب خطأ؟
+Teacher: Not at all. But he hasn't spoken in class for two weeks. | أبدًا. لكنه لم يتكلم في الصف منذ أسبوعين.
+Mr. Lang: That's strange. At home, he never stops! | هذا غريب. في البيت لا يتوقف أبدًا!
+Teacher: Did anything happen two weeks ago? | هل حدث شيء قبل أسبوعين؟
+Mr. Lang: He lost a tooth. The front one. | فقد سنًا. السن الأمامية.
+Teacher: Oh! And how does he sound now? | آه! وكيف صار نطقه الآن؟
+Mr. Lang: He can't say S. His sister laughed at him. | لا يستطيع نطق السين. ضحكت عليه أخته.
+Teacher: I think you've found the problem. | أظن أنك وجدت المشكلة.
+Mr. Lang: What should I do? Should I talk to him? | ماذا أفعل؟ هل أتحدث معه؟
+Teacher: Maybe we should both listen first. I have an idea for tomorrow. | ربما علينا أن نستمع كلانا أولًا. لدي فكرة للغد.
+Mr. Lang: What is it? | ما هي؟
+Teacher: I'll ask everyone with a missing tooth to stand up. It's half the class. | سأطلب من كل من فقد سنًا أن يقف. إنهم نصف الصف.
+Mr. Lang: He'll love that. | سيحب ذلك.
+Teacher: And I'll stand up too. I lost mine on a bicycle. | وسأقف أنا أيضًا. فقدت سني وأنا على دراجة.
+?What is the teacher worried about?|Hugo is silent in class.|Hugo is often late.|Hugo fights with his sister.|لم يتكلم في الصف منذ أسبوعين.
+?What is the real reason?|He is shy about his tooth.|He doesn't like the teacher.|He is always tired.|فقد سنه الأمامية وضحكت عليه أخته.
+?What is the teacher's idea?|to show he is not the only one|to send him to a dentist|to speak to his sister|سيقف كل من فقد سنًا، وهم نصف الصف.
++worried about|قلق على
++tooth|سن
++laughed at|ضحك على
++should|ينبغي
++missing|مفقود
+@A2-27|Nine Hours Without Light|تسع ساعات بلا ضوء
+=Marta:usf
+Marta: I was cooking pasta when all the lights went out. | كنت أطبخ المعكرونة حين انطفأت الأضواء كلها.
+Marta: While I was looking for a candle, somebody knocked. | وبينما كنت أبحث عن شمعة طرق أحدهم الباب.
+Marta: It was the man from the third floor. I'd never spoken to him. | كان الرجل من الطابق الثالث. لم أكلمه قط من قبل.
+Marta: "I have a gas cooker and no food," he said. | قال: «لدي موقد غاز وليس لدي طعام».
+Marta: "I have food and no cooker," I said. | قلت: «لدي طعام وليس لدي موقد».
+Marta: When we opened his door, two students were already there with a guitar. | حين فتحنا بابه كان هناك طالبان ومعهما غيتار.
+Marta: After an hour, there were fourteen of us in one kitchen. | بعد ساعة كنا أربعة عشر شخصًا في مطبخ واحد.
+Marta: Mrs. Bloom from the top floor brought ice cream. "It's dying," she said. "Eat!" | أحضرت السيدة بلوم من الطابق الأعلى المثلجات. قالت: «إنها تذوب. كلوا!».
+Marta: While we were eating, she told us how the building looked in 1960. | وبينما كنا نأكل أخبرتنا كيف كان المبنى عام 1960.
+Marta: Two neighbors who'd argued about parking for years shared a chair. | تشارك جاران ظلا يتجادلان على موقف السيارة سنوات كرسيًا واحدًا.
+Marta: At three in the morning, the lights came back. | في الثالثة فجرًا عادت الأضواء.
+Marta: Everybody looked at each other, and nobody moved. | نظر كل منا إلى الآخر ولم يتحرك أحد.
+Marta: Then the man from the third floor stood up and turned them off again. | ثم نهض رجل الطابق الثالث وأطفأها من جديد.
+Marta: Now we do it every month. We call it the power cut, but nobody cuts anything. | الآن نفعل ذلك كل شهر. نسميه انقطاع الكهرباء، لكن لا شيء ينقطع.
+?What was Marta doing when the power went out?|cooking|sleeping|reading|كانت تطبخ المعكرونة.
+?Why did Mrs. Bloom bring ice cream?|It was melting.|It was her birthday.|She couldn't eat it.|لا كهرباء فبدأت المثلجات تذوب.
+?What did the man do when the lights came back?|He turned them off.|He went to bed.|He thanked everyone.|أطفأها من جديد لأن أحدًا لم يرد أن تنتهي السهرة.
++went out|انطفأ
++candle|شمعة
++floor|طابق
++argued about|تجادل على
++power cut|انقطاع الكهرباء
+@A2-28|Close Your Eyes, Tom|أغمض عينيك يا توم
+=Yara:usf, Tom:ukm
+Yara: Turn the screen off, Tom. You won't need it. | أطفئ الشاشة يا توم. لن تحتاج إليها.
+Tom: Off? How can I send an email with no screen? | أطفئها؟ كيف أرسل بريدًا بلا شاشة؟
+Yara: The same way I do it, two hundred times a week. | كما أفعل أنا مئتي مرة في الأسبوع.
+Tom: OK. It's off. This is going to be impossible. | حسنًا. أطفأتها. سيكون هذا مستحيلًا.
+Yara: First, press the Tab key once. What does it say? | أولًا، اضغط مفتاح Tab مرة. ماذا يقول؟
+Tom: "New message, button." Oh! It tells me where I am! | «رسالة جديدة، زر». آه! إنه يخبرني أين أنا!
+Yara: Next, press Enter. Now try to write to me. | بعد ذلك اضغط Enter. الآن حاول أن تكتب إليّ.
+Tom: It's talking so fast. Is it always this fast? | إنه يتكلم بسرعة كبيرة. هل هو سريع هكذا دائمًا؟
+Yara: That's slow. Mine is three times faster. | هذا بطيء. جهازي أسرع بثلاث مرات.
+Tom: You understand that? It sounds like an angry bee! | أتفهمين ذلك؟ يبدو كنحلة غاضبة!
+Yara: You'll get used to it. What did you write? | ستعتاد عليه. ماذا كتبت؟
+Tom: "Dear Yara, I was wrong." And... send! | «عزيزتي يارا، كنت مخطئًا». و... إرسال!
+Yara: I've got it. Well done! That took you four minutes. | وصلتني. أحسنت! استغرق ذلك أربع دقائق.
+Tom: Four minutes? I've been here for an hour! | أربع دقائق؟ أنا هنا منذ ساعة!
+Yara: Same time tomorrow. We'll do a table. | الوقت نفسه غدًا. سنجرب جدولًا.
+?What does Tom think at the beginning?|It can't be done.|It will be fun.|It is too slow.|قال This is going to be impossible.
+?What does the computer tell him?|where he is on the page|what time it is|who is calling him on the phone|قال It tells me where I am.
+?What does Tom's email say?|He was wrong.|He is leaving.|He needs help.|كتب I was wrong لأنه ظن الأمر مستحيلًا.
++screen|شاشة
++impossible|مستحيل
++press|اضغط
++get used to|يعتاد على
++well done|أحسنت
+@A2-29|The Same Lake|البحيرة نفسها
+=Nora:ukf, Iris:usf
+Nora: Do you remember our summer at the lake? It rained for two weeks. | هل تتذكرين صيفنا عند البحيرة؟ أمطرت أسبوعين.
+Iris: Rained? It was hot and sunny! I still have the photos. | أمطرت؟ كان الجو حارًا ومشمسًا! ما زالت لدي الصور.
+Nora: You had a red raincoat, Iris. | كان لديك معطف مطر أحمر يا آيريس.
+Iris: That was you! I had a yellow swimsuit. | تلك كنتِ أنتِ! كان لدي ثوب سباحة أصفر.
+Nora: And did Dad catch a fish? | وهل اصطاد أبي سمكة؟
+Iris: He caught nothing. He caught his own hat. | لم يصطد شيئًا. اصطاد قبعته.
+Nora: That's right! And Mom laughed until she fell in. | صحيح! وضحكت أمي حتى سقطت في الماء.
+Iris: No, I fell in. Mom pulled me out. | لا، أنا سقطت. وأمي سحبتني.
+Nora: Were you scared? | هل كنتِ خائفة؟
+Iris: Not at all. You held my hand all the way home. Don't you remember? | أبدًا. أمسكتِ يدي طوال الطريق إلى البيت. ألا تتذكرين؟
+Nora: I don't. I only remember that I was cold. | لا أتذكر. أتذكر فقط أنني كنت أشعر بالبرد.
+Iris: You were cold because you gave me your raincoat. | كنتِ تشعرين بالبرد لأنك أعطيتني معطفك.
+Nora: The red one? | الأحمر؟
+Iris: The red one. So maybe it did rain a little. | الأحمر. ربما أمطرت قليلًا إذن.
+?What do the sisters disagree about?|the weather|the name of the lake|the year|تقول نورا إنها أمطرت وتقول آيريس إن الجو كان مشمسًا.
+?What did their father catch?|his hat|a big fish|a cold|قالت He caught his own hat.
+?Why was Nora cold?|She gave her coat away.|She fell in the lake.|She lost her shoes.|أعطت أختها معطف المطر.
++lake|بحيرة
++raincoat|معطف مطر
++caught|اصطاد
++pulled me out|سحبني
++scared|خائف
+@A2-30|The Small Letters|الحروف الصغيرة
+=Coach:usm, Mina:yf
+Coach: Welcome to City Sports! It's only nineteen dollars a month. | أهلًا بك في نادي المدينة الرياضي! تسعة عشر دولارًا فقط في الشهر.
+Mina: That's cheap! Is the pool included? | هذا رخيص! هل يشمل ذلك المسبح؟
+Coach: The pool is ten dollars extra. | المسبح بعشرة دولارات إضافية.
+Mina: Oh. And the showers? | آه. والاستحمام؟
+Coach: The showers are free. The hot water is two dollars. | الاستحمام مجاني. والماء الساخن بدولارين.
+Mina: Can I stop whenever I want? | هل أستطيع التوقف متى شئت؟
+Coach: Of course! After twelve months. | بالطبع! بعد اثني عشر شهرًا.
+Mina: And if I'm ill, do I still have to pay? | وإن مرضت، هل عليّ أن أدفع أيضًا؟
+Coach: It's all here in the contract, in the small letters. | كل شيء هنا في العقد بالحروف الصغيرة.
+Mina: They're very small. Could you read them to me? | إنها صغيرة جدًا. هل يمكنك أن تقرأها لي؟
+Coach: "Members must bring their own chairs." I've never read that before! | «على الأعضاء إحضار كراسيهم». لم أقرأ هذا من قبل!
+Mina: How much would it really cost, with everything? | كم سيكلف حقًا مع كل شيء؟
+Coach: Let me see. Forty-four dollars. And a chair. | دعيني أرَ. أربعة وأربعين دولارًا. وكرسيًا.
+Mina: Thank you for being honest. I think I'll run in the park. | شكرًا على صراحتك. أظن أنني سأجري في الحديقة.
+Coach: Is it free? Wait for me! | هل هي مجانية؟ انتظريني!
+?What does the nineteen dollars include?|very little|the pool|hot water|كل شيء تقريبًا بسعر إضافي.
+?When can Mina stop paying?|after a year|after a month|at any time|قال After twelve months.
+?What does Mina decide to do?|run in the park|sign the contract|buy a chair|قالت إنها ستجري في الحديقة.
++included|مشمول
++extra|إضافي
++contract|عقد
++members|أعضاء
++honest|صريح
+@A2-31|Five O'Clock Again|الخامسة مرة أخرى
+=Gary:usm, Lena:ukf
+Gary: Lena! I'm glad you're still here. Have you got a minute? | لينا! يسعدني أنك ما زلت هنا. هل لديك دقيقة؟
+Lena: It's five o'clock, Gary. | الساعة الخامسة يا غاري.
+Gary: I know! It's just a small report. Twenty pages. | أعرف! إنه تقرير صغير فقط. عشرون صفحة.
+Lena: I'm sorry, but I can't stay today. | آسفة، لكن لا أستطيع البقاء اليوم.
+Gary: But you're so much faster than me! | لكنك أسرع مني بكثير!
+Lena: That's kind. I stayed on Monday, on Tuesday and on Wednesday. | هذا لطف منك. بقيت يوم الاثنين والثلاثاء والأربعاء.
+Gary: And today is Thursday. We're almost finished! | واليوم الخميس. كدنا ننتهي!
+Lena: No, Gary. My daughter has a concert, and I promised her. | لا يا غاري. لدى ابنتي حفل موسيقي وقد وعدتها.
+Gary: What does she play? | ماذا تعزف؟
+Lena: The trumpet. Very badly and very loudly. | البوق. بعزف سيئ جدًا وصوت عالٍ جدًا.
+Gary: What am I going to do? | ماذا سأفعل؟
+Lena: Bring me the report at ten tomorrow, and I'll show you a quicker way. | أحضر لي التقرير غدًا في العاشرة وسأريك طريقة أسرع.
+Gary: You'll do it at ten? | ستنجزينه في العاشرة؟
+Lena: You'll do it. I'll sit next to you and drink tea. | أنت من سينجزه. سأجلس بجانبك وأشرب الشاي.
+?What does Gary want?|help with a report|a cup of tea|a ticket to the concert|لديه تقرير من عشرين صفحة.
+?Why can't Lena stay?|She promised her daughter.|She is feeling ill.|She has another meeting at six.|لدى ابنتها حفل موسيقي وقد وعدتها.
+?What does Lena offer?|to teach him tomorrow|to do it tonight|to ask the manager|ستريه في العاشرة غدًا طريقة أسرع.
++report|تقرير
++faster than|أسرع من
++concert|حفل موسيقي
++promised|وعد
++quicker way|طريقة أسرع

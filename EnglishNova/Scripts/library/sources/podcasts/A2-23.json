@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "The Fish in the Oven",
+  "titleAr": "السمكة في الفرن",
+  "lines": [
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "Dinner's ready! I've made my famous fish.",
+    "ar": "العشاء جاهز! أعددت سمكي الشهير."
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "Oh. It smells... wonderful, Helen.",
+    "ar": "آه. رائحته... رائعة يا هيلين."
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "You've gone a strange color. What's wrong?",
+    "ar": "لقد تغير لونك. ما الأمر؟"
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "I should have told you before. I'm allergic to fish.",
+    "ar": "كان عليّ أن أخبرك من قبل. لدي حساسية من السمك."
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "Oh no! I'm so sorry. I should have asked you!",
+    "ar": "يا إلهي! أنا آسفة جدًا. كان عليّ أن أسألك!"
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "Please don't apologize. The bread looks great.",
+    "ar": "أرجوك لا تعتذري. الخبز يبدو رائعًا."
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "You can't eat only bread. What about eggs?",
+    "ar": "لا يمكنك أن تأكل الخبز فقط. ما رأيك بالبيض؟"
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "Eggs are fine. But in a clean pan, if that's OK.",
+    "ar": "البيض مناسب. لكن في مقلاة نظيفة إن أمكن."
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "A clean pan and a clean spoon.",
+    "ar": "مقلاة نظيفة وملعقة نظيفة."
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "Can I help you?",
+    "ar": "هل أساعدك؟"
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "You can cut the tomatoes, far away from the oven.",
+    "ar": "يمكنك تقطيع الطماطم بعيدًا عن الفرن."
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "You know, eggs were my favorite dinner when I was a child.",
+    "ar": "أتعلمين، كان البيض عشائي المفضل وأنا طفل."
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "Really? Mine too.",
+    "ar": "حقًا؟ وأنا كذلك."
+   },
+   {
+    "speaker": "Karl",
+    "voice": "us-male",
+    "text": "Then why are we looking at that fish?",
+    "ar": "لماذا ننظر إلى تلك السمكة إذن؟"
+   },
+   {
+    "speaker": "Helen",
+    "voice": "uk-female",
+    "text": "The cat has been asking the same question.",
+    "ar": "القطة تطرح السؤال نفسه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why can't Karl eat the main dish?",
+    "choices": [
+     "It is bad for him.",
+     "It is too salty.",
+     "It is still cold."
+    ],
+    "answer": "It is bad for him.",
+    "why": "لديه حساسية من السمك."
+   },
+   {
+    "q": "What does Karl ask for?",
+    "choices": [
+     "a clean pan",
+     "more bread",
+     "a glass of milk"
+    ],
+    "answer": "a clean pan",
+    "why": "طلب مقلاة نظيفة كي لا تلامس السمك."
+   },
+   {
+    "q": "Who will probably eat the fish?",
+    "choices": [
+     "the cat",
+     "Karl",
+     "the neighbors"
+    ],
+    "answer": "the cat",
+    "why": "قالت إن القطة تطرح السؤال نفسه."
+   }
+  ],
+  "words": [
+   {
+    "en": "allergic to",
+    "ar": "لديه حساسية من"
+   },
+   {
+    "en": "apologize",
+    "ar": "يعتذر"
+   },
+   {
+    "en": "pan",
+    "ar": "مقلاة"
+   },
+   {
+    "en": "spoon",
+    "ar": "ملعقة"
+   },
+   {
+    "en": "favorite",
+    "ar": "مفضل"
+   }
+  ]
+ },
+ "log": []
+}

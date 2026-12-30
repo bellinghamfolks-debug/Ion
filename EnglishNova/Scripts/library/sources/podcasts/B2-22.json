@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Missing T",
+  "titleAr": "التاء الضائعة",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Anselm, your business card says \"voice fitter\". What on earth is that?",
+    "ar": "أنسلم، بطاقتك تقول «ضابط أصوات». ما هذا بالضبط؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "People come to me when their hearing aids are perfect on paper and useless at breakfast.",
+    "ar": "يأتيني الناس حين تكون سماعاتهم الطبية ممتازة على الورق وعديمة الفائدة على الإفطار."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "What goes wrong at breakfast?",
+    "ar": "ما المشكلة على الإفطار؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "Plates, mostly. A test room is silent. A kitchen is a battle between a spoon and your wife.",
+    "ar": "الأطباق غالبًا. غرفة الاختبار صامتة. أما المطبخ فمعركة بين ملعقة وزوجتك."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "So how do you test someone?",
+    "ar": "كيف تختبر الشخص إذن؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "I ask for a recording of a voice that they miss. A grandson, very often. Then I find out which parts have disappeared.",
+    "ar": "أطلب تسجيلًا لصوت يشتاقون إليه. حفيد في الغالب. ثم أكتشف أي أجزاء منه اختفت."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Parts of a voice can disappear?",
+    "ar": "هل يمكن أن تختفي أجزاء من الصوت؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "The high, thin sounds go first: S, F, T. They carry very little energy and nearly all the meaning.",
+    "ar": "تذهب الأصوات الحادة الرفيعة أولًا: السين والفاء والتاء. طاقتها قليلة جدًا ومعظم المعنى فيها."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Give me an example.",
+    "ar": "أعطني مثالًا."
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "A man told me that his daughter had grown cold. Before every visit he heard, \"I can wait to see you.\" In fact she was saying, \"I can't wait.\"",
+    "ar": "قال لي رجل إن ابنته صارت باردة معه. كان يسمعها قبل كل زيارة تقول: «أستطيع الانتظار حتى أراك». وكانت تقول في الواقع: «لا أطيق الانتظار»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "That's heartbreaking.",
+    "ar": "هذا يفطر القلب."
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "He'd been offended for two years by a missing T.",
+    "ar": "ظل مستاء سنتين بسبب تاء مفقودة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "And you simply turn those sounds up?",
+    "ar": "وتقوم أنت برفع تلك الأصوات فحسب؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "If you turn them up too far, paper sounds like thunder. You add a little, wait a week, and let the brain remember.",
+    "ar": "إن رفعتها أكثر من اللازم صار صوت الورق كالرعد. تضيف قليلًا وتنتظر أسبوعًا وتدع الدماغ يتذكر."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "The brain has to remember?",
+    "ar": "على الدماغ أن يتذكر؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "Hearing isn't in the ear, any more than reading is in the glasses.",
+    "ar": "السمع ليس في الأذن، كما أن القراءة ليست في النظارة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "What's the best moment in your work?",
+    "ar": "ما أجمل لحظة في عملك؟"
+   },
+   {
+    "speaker": "Anselm",
+    "voice": "uk-male",
+    "text": "When they stop looking at my lips. They don't notice that they've done it. I never tell them.",
+    "ar": "حين يكفون عن النظر إلى شفتي. لا يلاحظون أنهم فعلوا ذلك. ولا أخبرهم أبدًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why do good hearing aids sometimes fail at home?",
+    "choices": [
+     "Real rooms are full of competing noise.",
+     "The batteries lose their power more quickly there.",
+     "Families speak too politely."
+    ],
+    "answer": "Real rooms are full of competing noise.",
+    "why": "غرفة الاختبار صامتة والمطبخ مليء بأصوات الأطباق."
+   },
+   {
+    "q": "Why did the man think that his daughter was cold?",
+    "choices": [
+     "One small sound was lost to him.",
+     "She had stopped coming to visit him.",
+     "She shouted whenever she spoke to him."
+    ],
+    "answer": "One small sound was lost to him.",
+    "why": "ضاعت التاء من can't فسمع عكس ما قالته."
+   },
+   {
+    "q": "What does the comparison with glasses mean?",
+    "choices": [
+     "Understanding happens in the brain.",
+     "Hearing aids should be cheaper.",
+     "Reading is harder than listening."
+    ],
+    "answer": "Understanding happens in the brain.",
+    "why": "السمع في الدماغ كما أن القراءة ليست في النظارة."
+   }
+  ],
+  "words": [
+   {
+    "en": "disappeared",
+    "ar": "اختفى"
+   },
+   {
+    "en": "meaning",
+    "ar": "معنى"
+   },
+   {
+    "en": "offended",
+    "ar": "مستاء"
+   },
+   {
+    "en": "thunder",
+    "ar": "رعد"
+   },
+   {
+    "en": "lips",
+    "ar": "شفاه"
+   }
+  ]
+ },
+ "log": []
+}

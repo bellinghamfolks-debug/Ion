@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Not Today, Sorry",
+  "titleAr": "ليس اليوم، آسفة",
+  "lines": [
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Ella, hi. It's about tonight.",
+    "ar": "إيلا، مرحبًا. أتصل بخصوص الليلة."
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "I'm cooking! Are you hungry?",
+    "ar": "أنا أطبخ! هل أنتِ جائعة؟"
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Oh, Ella. I'm so sorry. I can't come.",
+    "ar": "آه يا إيلا. أنا آسفة جدًا. لا أستطيع المجيء."
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "Why? Is something wrong?",
+    "ar": "لماذا؟ هل حدث شيء؟"
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "No, but my sister is here, and she's sad.",
+    "ar": "لا، لكن أختي هنا وهي حزينة."
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "I see. She needs you.",
+    "ar": "فهمت. إنها تحتاج إليك."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Are you angry?",
+    "ar": "هل أنتِ غاضبة؟"
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "No. I'm looking at a very big chicken, that's all.",
+    "ar": "لا. أنا أنظر إلى دجاجة كبيرة جدًا، هذا كل شيء."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "Can we do it another day?",
+    "ar": "هل نؤجلها إلى يوم آخر؟"
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "I have a better idea. Does your sister like chicken?",
+    "ar": "لدي فكرة أفضل. هل تحب أختك الدجاج؟"
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "She loves it.",
+    "ar": "تحبه كثيرًا."
+   },
+   {
+    "speaker": "Ella",
+    "voice": "us-female",
+    "text": "Good. I'll be at your door in twenty minutes.",
+    "ar": "جيد. سأكون عند بابك بعد عشرين دقيقة."
+   },
+   {
+    "speaker": "Grace",
+    "voice": "uk-female",
+    "text": "You're the best friend in the world.",
+    "ar": "أنتِ أفضل صديقة في العالم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why can't Grace visit Ella?",
+    "choices": [
+     "Her sister is sad.",
+     "She is ill in bed today.",
+     "She is at work."
+    ],
+    "answer": "Her sister is sad.",
+    "why": "أختها عندها وهي حزينة."
+   },
+   {
+    "q": "What is Ella cooking?",
+    "choices": [
+     "a chicken",
+     "a fish",
+     "soup"
+    ],
+    "answer": "a chicken",
+    "why": "قالت إنها تنظر إلى دجاجة كبيرة."
+   },
+   {
+    "q": "What does Ella decide?",
+    "choices": [
+     "to go to Grace's house",
+     "to eat alone",
+     "to give the food to a neighbor"
+    ],
+    "answer": "to go to Grace's house",
+    "why": "ستكون عند باب غريس بعد عشرين دقيقة."
+   }
+  ],
+  "words": [
+   {
+    "en": "tonight",
+    "ar": "الليلة"
+   },
+   {
+    "en": "I can't come",
+    "ar": "لا أستطيع المجيء"
+   },
+   {
+    "en": "angry",
+    "ar": "غاضب"
+   },
+   {
+    "en": "another day",
+    "ar": "يوم آخر"
+   },
+   {
+    "en": "idea",
+    "ar": "فكرة"
+   }
+  ]
+ },
+ "log": []
+}

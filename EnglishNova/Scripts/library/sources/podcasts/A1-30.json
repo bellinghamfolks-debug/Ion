@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "A Man Who Needs Nothing",
+  "titleAr": "رجل لا يحتاج إلى شيء",
+  "lines": [
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "It's Grandpa's birthday, and he says he needs nothing.",
+    "ar": "إنه عيد ميلاد جدي، ويقول إنه لا يحتاج إلى شيء."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "How about a book?",
+    "ar": "ما رأيك بكتاب؟"
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "He has four hundred.",
+    "ar": "لديه أربعمئة."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "How about a warm hat?",
+    "ar": "ما رأيك بقبعة دافئة؟"
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "We gave him a hat last year. The dog wears it.",
+    "ar": "أهديناه قبعة العام الماضي. الكلب يلبسها."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "What does he like doing?",
+    "ar": "ماذا يحب أن يفعل؟"
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "He likes telling stories. Long ones.",
+    "ar": "يحب أن يحكي القصص. الطويلة منها."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "Look at this! It's a small recorder.",
+    "ar": "انظري إلى هذا! إنه مسجل صغير."
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "How much is it?",
+    "ar": "بكم هو؟"
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "Thirty dollars. He can tell his stories to it.",
+    "ar": "ثلاثون دولارًا. يمكنه أن يحكي له قصصه."
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "And we can keep them!",
+    "ar": "ويمكننا أن نحتفظ بها!"
+   },
+   {
+    "speaker": "Paul",
+    "voice": "uk-male",
+    "text": "And when he starts at dinner...",
+    "ar": "وحين يبدأ على العشاء..."
+   },
+   {
+    "speaker": "Rita",
+    "voice": "us-female",
+    "text": "We can say, \"Grandpa, tell the machine!\"",
+    "ar": "نستطيع أن نقول: «جدي، احكِ للجهاز!»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who wears last year's hat?",
+    "choices": [
+     "the dog",
+     "Grandpa",
+     "Paul"
+    ],
+    "answer": "the dog",
+    "why": "قالت The dog wears it."
+   },
+   {
+    "q": "What does Grandpa like?",
+    "choices": [
+     "telling stories",
+     "reading the news",
+     "buying hats"
+    ],
+    "answer": "telling stories",
+    "why": "يحب أن يحكي القصص الطويلة."
+   },
+   {
+    "q": "What do they buy?",
+    "choices": [
+     "a recorder",
+     "a book",
+     "a hat"
+    ],
+    "answer": "a recorder",
+    "why": "وجدا مسجلًا صغيرًا بثلاثين دولارًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "nothing",
+    "ar": "لا شيء"
+   },
+   {
+    "en": "how about",
+    "ar": "ما رأيك بـ"
+   },
+   {
+    "en": "warm",
+    "ar": "دافئ"
+   },
+   {
+    "en": "stories",
+    "ar": "قصص"
+   },
+   {
+    "en": "keep",
+    "ar": "يحتفظ"
+   }
+  ]
+ },
+ "log": []
+}

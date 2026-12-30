@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "Who Does the Most?",
+  "titleAr": "من يعمل أكثر؟",
+  "lines": [
+   {
+    "speaker": "Amy",
+    "voice": "us-female",
+    "text": "I made a list. I wash the dishes more often than anyone.",
+    "ar": "أعددت قائمة. أنا أغسل الأطباق أكثر من الجميع."
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "That's because you use more dishes than anyone!",
+    "ar": "لأنك تستعملين أطباقًا أكثر من الجميع!"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "And who cleans the bathroom? Me. Every single week.",
+    "ar": "ومن ينظف الحمام؟ أنا. كل أسبوع بلا استثناء."
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "I take out the trash.",
+    "ar": "أنا أخرج القمامة."
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Rob, you took it out once. In April.",
+    "ar": "روب، أخرجتها مرة واحدة. في أبريل."
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "It was a very heavy bag.",
+    "ar": "كان كيسًا ثقيلًا جدًا."
+   },
+   {
+    "speaker": "Amy",
+    "voice": "us-female",
+    "text": "Let's do this fairly. How long does each job take?",
+    "ar": "لنفعل ذلك بعدل. كم يستغرق كل عمل؟"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "The bathroom takes an hour. The dishes take twenty minutes.",
+    "ar": "الحمام يستغرق ساعة. والأطباق عشرين دقيقة."
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "And the trash takes two minutes. Oh.",
+    "ar": "والقمامة دقيقتين. آه."
+   },
+   {
+    "speaker": "Amy",
+    "voice": "us-female",
+    "text": "Oh, indeed.",
+    "ar": "آه فعلًا."
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "All right. What if I cook three times a week?",
+    "ar": "حسنًا. ما رأيكما أن أطبخ ثلاث مرات في الأسبوع؟"
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Can you cook?",
+    "ar": "هل تجيد الطبخ؟"
+   },
+   {
+    "speaker": "Rob",
+    "voice": "us-male",
+    "text": "Not as well as you, but better than Amy.",
+    "ar": "ليس مثلك، لكن أفضل من إيمي."
+   },
+   {
+    "speaker": "Amy",
+    "voice": "us-female",
+    "text": "That's true. I burned a salad once.",
+    "ar": "هذا صحيح. لقد أحرقت سلطة ذات مرة."
+   },
+   {
+    "speaker": "Kate",
+    "voice": "uk-female",
+    "text": "Deal. But the trash is still yours.",
+    "ar": "اتفقنا. لكن القمامة تبقى عليك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who cleans the bathroom?",
+    "choices": [
+     "Kate",
+     "Rob",
+     "Amy"
+    ],
+    "answer": "Kate",
+    "why": "قالت كيت إنها تنظفه كل أسبوع."
+   },
+   {
+    "q": "How often has Rob taken out the trash?",
+    "choices": [
+     "once",
+     "every week",
+     "three times"
+    ],
+    "answer": "once",
+    "why": "قالت كيت مرة واحدة في أبريل."
+   },
+   {
+    "q": "What does Rob offer to do?",
+    "choices": [
+     "cook three times a week",
+     "wash the dishes every day",
+     "clean the bathroom"
+    ],
+    "answer": "cook three times a week",
+    "why": "عرض أن يطبخ ثلاث مرات في الأسبوع."
+   }
+  ],
+  "words": [
+   {
+    "en": "dishes",
+    "ar": "أطباق"
+   },
+   {
+    "en": "more often",
+    "ar": "بتكرار أكثر"
+   },
+   {
+    "en": "trash",
+    "ar": "قمامة"
+   },
+   {
+    "en": "fairly",
+    "ar": "بعدل"
+   },
+   {
+    "en": "burned",
+    "ar": "أحرق"
+   }
+  ]
+ },
+ "log": []
+}

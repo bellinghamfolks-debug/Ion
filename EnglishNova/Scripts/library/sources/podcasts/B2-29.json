@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "One Grant, Two Projects",
+  "titleAr": "منحة واحدة ومشروعان",
+  "lines": [
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "We have ninety thousand and two excellent proposals. We can't fund both, so let's hear the case for each.",
+    "ar": "لدينا تسعون ألفًا ومقترحان ممتازان. لا يمكننا تمويل كليهما، فلنسمع حجة كل منهما."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "The well serves eleven hundred people from the day it opens. It's simple, and we can measure it.",
+    "ar": "البئر تخدم ألفًا ومئة شخص منذ يوم افتتاحها. إنها بسيطة ويمكننا قياس أثرها."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "And in five years, if nobody can repair the pump, it'll serve no one. I've seen a dozen dry monuments like that.",
+    "ar": "وبعد خمس سنوات إن لم يستطع أحد إصلاح المضخة فلن تخدم أحدًا. رأيت دزينة من هذه الآثار الجافة."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "The training project reaches forty students. Forty!",
+    "ar": "مشروع التدريب يصل إلى أربعين طالبًا. أربعين!"
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "Forty mechanics, who'll keep every pump in the district running for a generation.",
+    "ar": "أربعين فنيًا سيبقون كل مضخة في المنطقة تعمل جيلًا كاملًا."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "Before we go on, can we agree on what we're judging? Otherwise we'll each win our own argument.",
+    "ar": "قبل أن نتابع، هل نتفق على ما نحكم به؟ وإلا فسيكسب كل منا حجته الخاصة."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Number of people helped.",
+    "ar": "عدد من تتم مساعدتهم."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "How long the help lasts.",
+    "ar": "مدة دوام المساعدة."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "And I'd add a third: what happens if we say no.",
+    "ar": "وأضيف معيارًا ثالثًا: ماذا يحدث إن رفضنا."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "If we refuse the well, people walk four kilometers for another year.",
+    "ar": "إن رفضنا البئر مشى الناس أربعة كيلومترات سنة أخرى."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "If we refuse the school, it opens next year, with another donor. They've told me so.",
+    "ar": "وإن رفضنا المدرسة فستفتح العام القادم بمانح آخر. لقد قالوا لي ذلك."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "That's very honest of you, Lucia. You've just weakened your own case.",
+    "ar": "هذه أمانة كبيرة منك يا لوسيا. لقد أضعفتِ حجتك للتو."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "I know. I'd rather lose the vote than hide it.",
+    "ar": "أعرف. أفضّل أن أخسر التصويت على أن أخفي ذلك."
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Then let me be honest as well. The budget for the well has nothing in it for repairs. You were right about the pumps.",
+    "ar": "دعيني أكن صادقًا أيضًا إذن. ليس في ميزانية البئر شيء للصيانة. كنتِ محقة بشأن المضخات."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "How much would it take?",
+    "ar": "كم سيتطلب ذلك؟"
+   },
+   {
+    "speaker": "Desmond",
+    "voice": "uk-male",
+    "text": "Eight thousand would send four local people on Lucia's course.",
+    "ar": "ثمانية آلاف ترسل أربعة من أهل المنطقة إلى دورة لوسيا."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "So the well, on condition that four people learn to look after it.",
+    "ar": "البئر إذن، بشرط أن يتعلم أربعة أشخاص العناية بها."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-female",
+    "text": "And a letter to the school, saying yes for next year. All in favor?",
+    "ar": "ورسالة إلى المدرسة بالموافقة للعام القادم. من يوافق؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the chair ask for shared criteria?",
+    "choices": [
+     "Each speaker was judging differently.",
+     "The two projects cost exactly the same.",
+     "The meeting was running late."
+    ],
+    "answer": "Each speaker was judging differently.",
+    "why": "قاس أحدهما بالعدد والأخرى بدوام الأثر."
+   },
+   {
+    "q": "What information weakens Lucia's case?",
+    "choices": [
+     "Another donor will support the school.",
+     "The school has only forty chairs.",
+     "The students have already left the district."
+    ],
+    "answer": "Another donor will support the school.",
+    "why": "قالت إن المدرسة ستفتح العام القادم بمانح آخر."
+   },
+   {
+    "q": "What is the final decision?",
+    "choices": [
+     "to build the well and train people to maintain it",
+     "to divide the money equally between the two",
+     "to delay both projects for a year"
+    ],
+    "answer": "to build the well and train people to maintain it",
+    "why": "البئر بشرط أن يتدرب أربعة من أهل المنطقة على صيانتها."
+   }
+  ],
+  "words": [
+   {
+    "en": "proposals",
+    "ar": "مقترحات"
+   },
+   {
+    "en": "measure",
+    "ar": "يقيس"
+   },
+   {
+    "en": "generation",
+    "ar": "جيل"
+   },
+   {
+    "en": "donor",
+    "ar": "مانح"
+   },
+   {
+    "en": "on condition that",
+    "ar": "بشرط أن"
+   }
+  ]
+ },
+ "log": []
+}

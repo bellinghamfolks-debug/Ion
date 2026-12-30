@@ -62,7 +62,7 @@ Max: You win a working button by tonight. | تفوزين بزر يعمل قبل 
 *by tonight|قبل الليلة
 >A button in an app has stopped working and you call the developer; the tutor is the developer who needs exact steps.
 ?Which part of the app has a problem?|the Save button|the whole profile page|the phone's sound|قالت إن المشكلة في زر الحفظ وحده لا في التطبيق كله.
-?When does saving fail?|when the number has a plus sign|when the number is too long|when she uses it at night|مع علامة الزائد يفشل الحفظ، ومن دونها ينجح.
+?When does saving fail?|when the number has a plus sign|when the number is too long|when she uses it late at night|مع علامة الزائد يفشل الحفظ، ومن دونها ينجح.
 ?Why is Max pleased with her report?|She found the exact cause.|She fixed it herself.|She wrote it in one line.|جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط.
 ?What will be ready tonight?|a button that works|a new phone number|a prize for Salma|وعدها ماكس بزر يعمل قبل الليلة.
 +broken|معطل
@@ -101,8 +101,8 @@ Jack: Two minutes and fifty seconds. A new record! | دقيقتان وخمسون
 >It is your turn in a short daily team meeting: say what you did, what you will do and what you need; the tutor leads the meeting.
 ?What is Jack doing today?|testing the login page|finishing the search page|writing to the client|قال إنه أنهى الصفحة أمس ويختبرها اليوم.
 ?What is Noor waiting for?|a list of cities|a new laptop|an answer from the client|طلبت قائمة المدن يوم الاثنين ولم تصلها.
-?Why didn't she get it?|Jack forgot to send it.|It wasn't finished.|Priya was away.|اعترف جاك بأنه نسي إرسالها.
-?How long did the meeting last?|less than three minutes|exactly four minutes|about ten minutes|دقيقتان وخمسون ثانية، أي أقل من ثلاث دقائق.
+?Why didn't she get it?|Jack forgot to send it.|It wasn't finished in time.|Priya was away.|اعترف جاك بأنه نسي إرسالها.
+?How long did the meeting last?|less than three minutes|exactly four minutes|just under a quarter of an hour|دقيقتان وخمسون ثانية، أي أقل من ثلاث دقائق.
 +finished|أنهى
 +login|تسجيل الدخول
 +testing|يختبر
@@ -177,7 +177,7 @@ Grandpa: Two storage rooms for your grandmother. She'd like that. | مخزنان
 >Explain what "the cloud" or "a password" is to someone who has never used a computer; the tutor is that person.
 ?What does Hana compare the cloud to?|a rented storage room|a rainy day|a photo album|شبهتها بمخزن مستأجر له مفتاح.
 ?What plays the part of the key?|the password|the telephone|the photo|كلمة المرور هي ما يفتح المخزن.
-?What does Grandpa discover near the end?|Deleting a photo may remove it everywhere.|His photos were never saved.|The cloud costs too much.|حذف الصورة من الهاتف قد يحذفها من السحابة أيضًا.
+?What does Grandpa discover near the end?|Deleting a photo may remove it everywhere.|His photos were never saved.|The cloud costs more than a new telephone.|حذف الصورة من الهاتف قد يحذفها من السحابة أيضًا.
 ?What advice does Hana give for the wedding photos?|Save them in a second place.|Print them all this week.|Send them to a friend.|نصحته بنسخة أخرى في البيت.
 +cloud|سحابة
 +storage room|مخزن
@@ -214,9 +214,9 @@ Yara: That's one line too long, but yes. I'll write down what we agreed and send
 *what we agreed|ما اتفقنا عليه
 >You and a colleague in another country keep editing the same file; agree on simple rules with the tutor, who is that colleague.
 ?Why did Yara miss Ben's first words?|His microphone was off.|She was reading a file.|The call had not started.|كان صوته مكتومًا.
-?What had Ben been doing all morning?|working on the wrong file|writing chapter four|looking for his notes|كان يصحح أقدم نسخة وهو يظنها النهائية.
+?What had Ben been doing all morning?|working on the wrong file|writing chapter four|looking for his old notes|كان يصحح أقدم نسخة وهو يظنها النهائية.
 ?Where will the old files go?|to a separate folder|to the bin|to Ben's computer|طلب ألا تُحذف بل تُنقل إلى مجلد اسمه قديم.
-?How will they avoid working at the same time?|They will use different parts of the day.|They will write different chapters.|They will work on different days.|يارا صباحًا وبن بعد الظهر.
+?How will they avoid working at the same time?|They will use different parts of the day.|They will write different chapters.|They will work on different days of the week.|يارا صباحًا وبن بعد الظهر.
 +mute|كتم الصوت
 +version|نسخة
 +chapter|فصل
@@ -252,7 +252,7 @@ Mrs. Bell: You're a patient young man. Please don't put this in your report. | �
 *I'll stay on the line.|سأبقى معك على الخط.
 *tell me about the lights|أخبرني عن الأضواء
 >You work in technical support and must help an older customer over the phone; the tutor is the customer, who is not used to technology.
-?Why is Mrs. Bell in a hurry?|Her granddaughter has a lesson soon.|She is going out to shop.|The support office is closing.|درس الحفيدة يبدأ بعد عشرين دقيقة.
+?Why is Mrs. Bell in a hurry?|Her granddaughter has a lesson soon.|She is going out to shop with a friend.|The support office is closing.|درس الحفيدة يبدأ بعد عشرين دقيقة.
 ?What do the dark lights suggest?|The box has no electricity.|The internet is slower than usual today.|The password is wrong.|كل الأضواء مطفأة، فالجهاز لا تصله الكهرباء.
 ?What had caused the problem?|She had unplugged the box to clean.|A storm had cut the power.|The cable was broken.|فصلت الجهاز لتوصل المكنسة.
 ?How does Fares treat her mistake?|He makes her feel it is normal.|He laughs at her.|He asks her to be more careful.|قال إن ذلك يحدث أكثر مما تظن، فلم يحرجها.
@@ -329,10 +329,10 @@ Aisha: It's yours, provided you use it this week. If we wait, I'll need a new pl
 *Unless you put it differently|إلا إذا صغتها بشكل مختلف
 *provided you use it|بشرط أن تستعمله
 >Your boss has promised a client an impossible date; suggest a realistic plan to the tutor, who is your boss.
-?Why does Aisha reject the offer of two more developers?|Training them would cost time.|They would be too expensive.|The office has no room.|سيمضي الفريق شهرًا في تعليمهما فيبطؤ العمل أولًا.
+?Why does Aisha reject the offer of two more developers?|Training them would cost time.|They would ask for more money.|The office has no room.|سيمضي الفريق شهرًا في تعليمهما فيبطؤ العمل أولًا.
 ?How did she choose the first four features?|by studying what customers use|by asking Mr. Stone|by picking the easiest ones|نظرت إلى ما يفعله العملاء فعلًا فوجدت أن أربعًا تغطي معظمه.
 ?What happens to the other ten features?|They arrive later in two stages.|They are dropped from the project completely.|Another company builds them.|قالت إن لا شيء يُلغى، بل يأتي في أكتوبر وديسمبر.
-?What condition does Aisha set at the end?|He must speak to the client soon.|He must hire someone this month.|He must write the sentence down.|اشترطت أن يستعمل الجملة هذا الأسبوع وإلا احتاجت إلى خطة جديدة.
+?What condition does Aisha set at the end?|He must speak to the client soon.|He must hire someone this month.|He must write the whole sentence down.|اشترطت أن يستعمل الجملة هذا الأسبوع وإلا احتاجت إلى خطة جديدة.
 +features|ميزات
 +pace|وتيرة
 +developers|مطورون
@@ -368,9 +368,9 @@ Ms. Alvarez: I trust it more now that you've told me what it can't do. | صرت 
 *it struggles with that|يجد صعوبة في ذلك
 *it never leaves the phone|لا تغادر الهاتف أبدًا
 >You are showing a new app to visitors when it suddenly stops working; stay calm and answer the tutor, who is a doubtful guest.
-?Why is Samer happy that the letter is sealed?|It proves nothing was prepared.|It is easier to photograph.|It belongs to a famous bank.|لا أحد يعرف محتواها، فالتجربة حقيقية.
+?Why is Samer happy that the letter is sealed?|It proves nothing was prepared.|It is easier to photograph.|It belongs to a very famous bank.|لا أحد يعرف محتواها، فالتجربة حقيقية.
 ?How does he deal with the failure?|He explains it and uses another mode.|He starts again from the beginning.|He blames the visitor's phone.|شرح أن الاتصال ضعيف وانتقل إلى وضع عدم الاتصال.
-?Why does he stop the reading?|to protect her private information|because the phone is too slow|because the letter is too long|قال إن الباقي شأنها لا شأنهم.
+?Why does he stop the reading?|to protect her private information|because the phone is too slow|because the rest of the letter is too long|قال إن الباقي شأنها لا شأنهم.
 ?What makes Ms. Alvarez trust the product more?|Samer's honesty about its limits|the speed and clarity of the reading|the guest's opinion|قالت إنها تثق به أكثر بعد أن ذكر ما لا يستطيعه.
 +sealed|مغلق بإحكام
 +guides|يوجّه

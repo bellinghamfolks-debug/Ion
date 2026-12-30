@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Not Bad",
+  "titleAr": "ليس سيئًا",
+  "lines": [
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "When I moved to London, I had studied English for eleven years.",
+    "ar": "حين انتقلت إلى لندن كنت قد درست الإنجليزية إحدى عشرة سنة."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "I knew nine thousand words. I'd counted them.",
+    "ar": "كنت أعرف تسعة آلاف كلمة. لقد عددتها."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "In my first week at work, I showed my report to my boss, Harriet.",
+    "ar": "في أسبوعي الأول في العمل عرضت تقريري على مديرتي هارييت."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "\"Not bad,\" she said. \"Not bad at all.\"",
+    "ar": "قالت: «ليس سيئًا. ليس سيئًا إطلاقًا»."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "I went home and rewrote the whole thing. It took me until two in the morning.",
+    "ar": "عدت إلى البيت وأعدت كتابته كله. استغرق ذلك حتى الثانية فجرًا."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "She looked at the new one and said, \"That's quite a brave idea.\"",
+    "ar": "نظرت إلى الجديد وقالت: «هذه فكرة جريئة إلى حد ما»."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "I was so proud! I told my mother that my boss had called me brave.",
+    "ar": "كنت فخورًا جدًا! أخبرت أمي أن مديرتي وصفتني بالشجاعة."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "On Friday, Harriet said, \"You must come for dinner sometime.\"",
+    "ar": "يوم الجمعة قالت هارييت: «يجب أن تأتي للعشاء يومًا ما»."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "So on Saturday, at seven o'clock, I went, with flowers.",
+    "ar": "فذهبت يوم السبت في السابعة ومعي ورود."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "She opened the door in her pajamas. She was eating toast.",
+    "ar": "فتحت الباب وهي في ثياب النوم. كانت تأكل خبزًا محمصًا."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "We looked at each other for quite a long time.",
+    "ar": "نظر كل منا إلى الآخر وقتًا طويلًا نوعًا ما."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "Then she began to laugh, and she made me some toast, and she explained.",
+    "ar": "ثم بدأت تضحك وأعدت لي خبزًا محمصًا وشرحت لي."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "\"Not bad\" had meant that it was excellent. \"Brave\" had meant that it was terrible.",
+    "ar": "كانت «ليس سيئًا» تعني أنه ممتاز. وكانت «جريئة» تعني أنها سيئة جدًا."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "And \"sometime\" had meant \"I like you, but please don't come on Saturday\".",
+    "ar": "وكانت «يومًا ما» تعني «أنت تعجبني، لكن أرجوك لا تأتِ يوم السبت»."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "I'd understood every word, and I had missed the whole conversation.",
+    "ar": "فهمت كل كلمة وفاتني الحديث كله."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "These days, I listen to the music as well as the words.",
+    "ar": "هذه الأيام أصغي إلى النبرة كما أصغي إلى الكلمات."
+   },
+   {
+    "speaker": "Emre",
+    "voice": "young-male",
+    "text": "Harriet read this story yesterday. She says it's not bad.",
+    "ar": "قرأت هارييت هذه القصة أمس. تقول إنها ليست سيئة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Harriet mean by \"Not bad at all\"?",
+    "choices": [
+     "It was excellent.",
+     "It was unfinished.",
+     "It was too long."
+    ],
+    "answer": "It was excellent.",
+    "why": "شرحت له لاحقًا أن العبارة تعني أنه ممتاز."
+   },
+   {
+    "q": "Why did Emre go to her house?",
+    "choices": [
+     "He took a polite phrase literally.",
+     "He wanted to show her a report.",
+     "He had received a written invitation."
+    ],
+    "answer": "He took a polite phrase literally.",
+    "why": "عبارة You must come sometime مجاملة وليست موعدًا."
+   },
+   {
+    "q": "What does \"I listen to the music\" mean here?",
+    "choices": [
+     "He pays attention to tone.",
+     "He plays songs at work.",
+     "He has stopped studying."
+    ],
+    "answer": "He pays attention to tone.",
+    "why": "يقصد النبرة والمعنى المقصود لا الأغاني."
+   }
+  ],
+  "words": [
+   {
+    "en": "rewrote",
+    "ar": "أعاد الكتابة"
+   },
+   {
+    "en": "brave",
+    "ar": "جريء"
+   },
+   {
+    "en": "toast",
+    "ar": "خبز محمص"
+   },
+   {
+    "en": "excellent",
+    "ar": "ممتاز"
+   },
+   {
+    "en": "conversation",
+    "ar": "حديث"
+   }
+  ]
+ },
+ "log": []
+}

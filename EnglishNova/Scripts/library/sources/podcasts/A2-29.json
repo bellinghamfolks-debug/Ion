@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "The Same Lake",
+  "titleAr": "البحيرة نفسها",
+  "lines": [
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Do you remember our summer at the lake? It rained for two weeks.",
+    "ar": "هل تتذكرين صيفنا عند البحيرة؟ أمطرت أسبوعين."
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "Rained? It was hot and sunny! I still have the photos.",
+    "ar": "أمطرت؟ كان الجو حارًا ومشمسًا! ما زالت لدي الصور."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "You had a red raincoat, Iris.",
+    "ar": "كان لديك معطف مطر أحمر يا آيريس."
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "That was you! I had a yellow swimsuit.",
+    "ar": "تلك كنتِ أنتِ! كان لدي ثوب سباحة أصفر."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "And did Dad catch a fish?",
+    "ar": "وهل اصطاد أبي سمكة؟"
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "He caught nothing. He caught his own hat.",
+    "ar": "لم يصطد شيئًا. اصطاد قبعته."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "That's right! And Mom laughed until she fell in.",
+    "ar": "صحيح! وضحكت أمي حتى سقطت في الماء."
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "No, I fell in. Mom pulled me out.",
+    "ar": "لا، أنا سقطت. وأمي سحبتني."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "Were you scared?",
+    "ar": "هل كنتِ خائفة؟"
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "Not at all. You held my hand all the way home. Don't you remember?",
+    "ar": "أبدًا. أمسكتِ يدي طوال الطريق إلى البيت. ألا تتذكرين؟"
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "I don't. I only remember that I was cold.",
+    "ar": "لا أتذكر. أتذكر فقط أنني كنت أشعر بالبرد."
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "You were cold because you gave me your raincoat.",
+    "ar": "كنتِ تشعرين بالبرد لأنك أعطيتني معطفك."
+   },
+   {
+    "speaker": "Nora",
+    "voice": "uk-female",
+    "text": "The red one?",
+    "ar": "الأحمر؟"
+   },
+   {
+    "speaker": "Iris",
+    "voice": "us-female",
+    "text": "The red one. So maybe it did rain a little.",
+    "ar": "الأحمر. ربما أمطرت قليلًا إذن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What do the sisters disagree about?",
+    "choices": [
+     "the weather",
+     "the name of the lake",
+     "the year"
+    ],
+    "answer": "the weather",
+    "why": "تقول نورا إنها أمطرت وتقول آيريس إن الجو كان مشمسًا."
+   },
+   {
+    "q": "What did their father catch?",
+    "choices": [
+     "his hat",
+     "a big fish",
+     "a cold"
+    ],
+    "answer": "his hat",
+    "why": "قالت He caught his own hat."
+   },
+   {
+    "q": "Why was Nora cold?",
+    "choices": [
+     "She gave her coat away.",
+     "She fell in the lake.",
+     "She lost her shoes."
+    ],
+    "answer": "She gave her coat away.",
+    "why": "أعطت أختها معطف المطر."
+   }
+  ],
+  "words": [
+   {
+    "en": "lake",
+    "ar": "بحيرة"
+   },
+   {
+    "en": "raincoat",
+    "ar": "معطف مطر"
+   },
+   {
+    "en": "caught",
+    "ar": "اصطاد"
+   },
+   {
+    "en": "pulled me out",
+    "ar": "سحبني"
+   },
+   {
+    "en": "scared",
+    "ar": "خائف"
+   }
+  ]
+ },
+ "log": []
+}

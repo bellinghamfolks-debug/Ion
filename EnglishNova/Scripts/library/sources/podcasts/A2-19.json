@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Just a Little",
+  "titleAr": "قليلًا فقط",
+  "lines": [
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "And here we are! What do you think?",
+    "ar": "وها قد انتهينا! ما رأيك؟"
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "It's... Where's the rest of it?",
+    "ar": "إنه... أين بقيته؟"
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "On the floor. You said \"short\".",
+    "ar": "على الأرض. قلتِ «قصير»."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "I said \"a little shorter\". I wanted it to touch my shoulders.",
+    "ar": "قلت «أقصر قليلًا». أردته أن يلامس كتفيّ."
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "Oh dear. Now it touches your ears.",
+    "ar": "يا إلهي. إنه يلامس أذنيك الآن."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "And one side is longer than the other.",
+    "ar": "وأحد الجانبين أطول من الآخر."
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "That's fashion.",
+    "ar": "هذه موضة."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "Is it?",
+    "ar": "حقًا؟"
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "No, it isn't. I'm sorry. I can make both sides the same.",
+    "ar": "لا، ليست كذلك. أنا آسف. أستطيع أن أساوي الجانبين."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "Without cutting much, please. I have a photo tomorrow for my passport.",
+    "ar": "دون أن تقص كثيرًا من فضلك. لدي صورة غدًا لجواز سفري."
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "For ten years?",
+    "ar": "لعشر سنوات؟"
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "Yes. For ten years.",
+    "ar": "نعم. لعشر سنوات."
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "Then sit down again. I'll go very slowly, and today is free.",
+    "ar": "إذن اجلسي مرة أخرى. سأعمل ببطء شديد، واليوم مجاني."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "Actually, from the front, I look a bit like my mother.",
+    "ar": "في الواقع، من الأمام أشبه أمي قليلًا."
+   },
+   {
+    "speaker": "Stylist",
+    "voice": "uk-male",
+    "text": "Is that good?",
+    "ar": "هل هذا جيد؟"
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "us-female",
+    "text": "She's very beautiful. Keep going.",
+    "ar": "إنها جميلة جدًا. تابع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Nadia ask for?",
+    "choices": [
+     "a little shorter",
+     "very short at the back",
+     "a new color"
+    ],
+    "answer": "a little shorter",
+    "why": "قالت إنها طلبت أقصر قليلًا."
+   },
+   {
+    "q": "Why is she worried about the haircut?",
+    "choices": [
+     "She needs a passport photo.",
+     "She is getting married.",
+     "She must pay a lot."
+    ],
+    "answer": "She needs a passport photo.",
+    "why": "لديها صورة غدًا لجواز يدوم عشر سنوات."
+   },
+   {
+    "q": "What does the stylist offer?",
+    "choices": [
+     "not to charge her",
+     "a free hat",
+     "a new appointment"
+    ],
+    "answer": "not to charge her",
+    "why": "قال Today is free."
+   }
+  ],
+  "words": [
+   {
+    "en": "shoulders",
+    "ar": "كتفان"
+   },
+   {
+    "en": "fashion",
+    "ar": "موضة"
+   },
+   {
+    "en": "the same",
+    "ar": "متساوٍ"
+   },
+   {
+    "en": "free",
+    "ar": "مجاني"
+   },
+   {
+    "en": "from the front",
+    "ar": "من الأمام"
+   }
+  ]
+ },
+ "log": []
+}

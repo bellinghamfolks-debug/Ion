@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Eleven Months In",
+  "titleAr": "بعد أحد عشر شهرًا",
+  "lines": [
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "I'm giving up the course. I've written the email.",
+    "ar": "سأترك الدورة. لقد كتبت الرسالة."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "You've got four weeks left! After eleven months!",
+    "ar": "بقيت لك أربعة أسابيع! بعد أحد عشر شهرًا!"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "That's what everybody says. But I don't want to be an accountant, Sadie. Finishing won't change that.",
+    "ar": "هذا ما يقوله الجميع. لكني لا أريد أن أكون محاسبًا يا سادي. لن يغير الإكمال ذلك."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "You've already spent two thousand on it.",
+    "ar": "لقد أنفقت عليها ألفين بالفعل."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "That money's gone, whether I finish or not. I can't earn it back by being miserable for another month.",
+    "ar": "ذلك المال ذهب سواء أكملت أم لا. لا أستطيع استعادته بأن أتعس شهرًا آخر."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "All right, that's a fair argument. Forget the eleven months. Look only at the four weeks.",
+    "ar": "حسنًا، هذه حجة منصفة. انسَ الأحد عشر شهرًا. انظر إلى الأسابيع الأربعة فقط."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "Meaning what?",
+    "ar": "ما معنى ذلك؟"
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "If somebody offered you, today, a certificate for four weeks' work, would you take it?",
+    "ar": "لو عرض عليك أحد اليوم شهادة مقابل عمل أربعة أسابيع، هل كنت ستأخذها؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "That's sneaky.",
+    "ar": "هذه حيلة ماكرة."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "It's the same logic as yours. You just pointed it at the past.",
+    "ar": "إنه منطقك نفسه. لكنك وجهته نحو الماضي."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "I suppose I would. I'd like to have it when I open the workshop.",
+    "ar": "أظن أنني كنت سآخذها. أود أن تكون لدي حين أفتح الورشة."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "What workshop?",
+    "ar": "أي ورشة؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "Oh. I hadn't told you that part. Guitars. I want to repair guitars.",
+    "ar": "آه. لم أخبرك بهذا الجزء. الغيتارات. أريد أن أصلح الغيتارات."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "And who's going to do the accounts for this workshop?",
+    "ar": "ومن سيتولى حسابات هذه الورشة؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "Don't say it.",
+    "ar": "لا تقوليها."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "I'm not saying anything. I'm just looking at you.",
+    "ar": "لا أقول شيئًا. أنا أنظر إليك فحسب."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "Four weeks. Then I never want to see a tax form again.",
+    "ar": "أربعة أسابيع. ثم لا أريد أن أرى نموذج ضرائب مرة أخرى أبدًا."
+   },
+   {
+    "speaker": "Sadie",
+    "voice": "us-female",
+    "text": "Except your own. Is that email still in the drafts?",
+    "ar": "إلا نموذجك أنت. هل ما زالت الرسالة في المسودات؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "uk-male",
+    "text": "I'll keep it there. It makes me feel free.",
+    "ar": "سأبقيها هناك. إنها تشعرني بالحرية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Owen reject the point about the money?",
+    "choices": [
+     "It is lost in either case.",
+     "He never paid the full amount.",
+     "His parents paid for the course."
+    ],
+    "answer": "It is lost in either case.",
+    "why": "قال إن المال ذهب سواء أكمل أم لا."
+   },
+   {
+    "q": "How does Sadie change the question?",
+    "choices": [
+     "She compares only the remaining cost and benefit.",
+     "She reminds him of how much he has suffered.",
+     "She offers to finish the course for him."
+    ],
+    "answer": "She compares only the remaining cost and benefit.",
+    "why": "طلبت أن ينظر إلى الأسابيع الأربعة الباقية وحدها."
+   },
+   {
+    "q": "Why might the course be useful after all?",
+    "choices": [
+     "He plans to run his own business.",
+     "He has been offered an office job.",
+     "He wants to teach accounting."
+    ],
+    "answer": "He plans to run his own business.",
+    "why": "سيحتاج إلى معرفة الحسابات حين يفتح ورشة الغيتارات."
+   }
+  ],
+  "words": [
+   {
+    "en": "giving up",
+    "ar": "يتخلى عن"
+   },
+   {
+    "en": "accountant",
+    "ar": "محاسب"
+   },
+   {
+    "en": "miserable",
+    "ar": "تعيس"
+   },
+   {
+    "en": "certificate",
+    "ar": "شهادة"
+   },
+   {
+    "en": "workshop",
+    "ar": "ورشة"
+   }
+  ]
+ },
+ "log": []
+}

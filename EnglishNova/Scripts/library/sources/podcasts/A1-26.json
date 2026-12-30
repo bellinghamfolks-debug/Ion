@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "Questions at the Pharmacy",
+  "titleAr": "أسئلة في الصيدلية",
+  "lines": [
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Hello. How can I help?",
+    "ar": "مرحبًا. كيف أساعدك؟"
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "I have a cold.",
+    "ar": "لدي زكام."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Since when?",
+    "ar": "منذ متى؟"
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "Since yesterday.",
+    "ar": "منذ أمس."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Do you have a headache?",
+    "ar": "هل لديك صداع؟"
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "Yes, a small one.",
+    "ar": "نعم، صداع خفيف."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Are you taking any other medicine?",
+    "ar": "هل تتناول أي دواء آخر؟"
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "No, nothing.",
+    "ar": "لا، لا شيء."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Is it for you, or for a child?",
+    "ar": "هل هو لك أم لطفل؟"
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "For me. Why do you ask so many questions?",
+    "ar": "لي أنا. لماذا تسألين كل هذه الأسئلة؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Because I want to give you the right thing.",
+    "ar": "لأنني أريد أن أعطيك الشيء المناسب."
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "Oh. Thank you.",
+    "ar": "آه. شكرًا."
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Here. The paper inside says \"twice a day\".",
+    "ar": "تفضل. الورقة في الداخل تقول «مرتين في اليوم»."
+   },
+   {
+    "speaker": "Dan",
+    "voice": "us-male",
+    "text": "Twice a day. And if I'm not better?",
+    "ar": "مرتين في اليوم. وإن لم أتحسن؟"
+   },
+   {
+    "speaker": "Pharmacist",
+    "voice": "us-female",
+    "text": "Then see your doctor.",
+    "ar": "إذن راجع طبيبك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When did the cold start?",
+    "choices": [
+     "yesterday",
+     "last week",
+     "this morning"
+    ],
+    "answer": "yesterday",
+    "why": "قال Since yesterday."
+   },
+   {
+    "q": "Why does the pharmacist ask questions?",
+    "choices": [
+     "to give the right medicine",
+     "to be friendly",
+     "to sell more"
+    ],
+    "answer": "to give the right medicine",
+    "why": "قالت إنها تريد أن تعطيه الشيء المناسب."
+   },
+   {
+    "q": "How often does the paper say?",
+    "choices": [
+     "two times a day",
+     "once a day",
+     "three times a day"
+    ],
+    "answer": "two times a day",
+    "why": "معنى twice مرتان."
+   }
+  ],
+  "words": [
+   {
+    "en": "cold",
+    "ar": "زكام"
+   },
+   {
+    "en": "since yesterday",
+    "ar": "منذ أمس"
+   },
+   {
+    "en": "headache",
+    "ar": "صداع"
+   },
+   {
+    "en": "medicine",
+    "ar": "دواء"
+   },
+   {
+    "en": "twice a day",
+    "ar": "مرتين في اليوم"
+   }
+  ]
+ },
+ "log": []
+}

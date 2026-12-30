@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "For the Memories",
+  "titleAr": "للذكرى",
+  "lines": [
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Is that thing recording?",
+    "ar": "هل هذا الشيء يسجل؟"
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "It's always recording. It's for the memories!",
+    "ar": "إنه يسجل دائمًا. للذكرى!"
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "I'm eating cereal in a towel, Farah.",
+    "ar": "أنا آكل حبوب الإفطار وعليّ منشفة يا فرح."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "In twenty years, you'll be grateful.",
+    "ar": "بعد عشرين سنة ستكون ممتنًا."
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Can you switch it off, please? I want to talk about it properly.",
+    "ar": "هل تطفئينه من فضلك؟ أريد أن نتحدث في الأمر بجدية."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "All right. It's off. You sound upset.",
+    "ar": "حسنًا. أطفأته. تبدو منزعجًا."
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "I've started to think before I speak in my own kitchen. I don't like who I am when I'm being filmed.",
+    "ar": "بدأت أفكر قبل أن أتكلم في مطبخي. لا يعجبني من أكون حين أُصوَّر."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "I'm the only one who ever watches them.",
+    "ar": "أنا الوحيدة التي تشاهدها."
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "I believe you. But they're on a phone, and phones get lost. It isn't about trusting you.",
+    "ar": "أصدقك. لكنها على هاتف، والهواتف تضيع. الأمر ليس عن الثقة بك."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "Can I tell you why I do it?",
+    "ar": "هل أخبرك لماذا أفعل ذلك؟"
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Go on.",
+    "ar": "تفضلي."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "I've got eleven photos of my dad and not one recording. I can't remember how he laughed.",
+    "ar": "لدي إحدى عشرة صورة لأبي ولا تسجيل واحد. لا أستطيع أن أتذكر كيف كان يضحك."
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Oh, Farah. I'm sorry. I didn't know.",
+    "ar": "آه يا فرح. أنا آسف. لم أكن أعرف."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "So when people are just talking, just being ordinary, I panic.",
+    "ar": "لذلك حين يتحدث الناس فحسب ويكونون على طبيعتهم أصاب بالذعر."
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "I understand that now. I still need a kitchen, though.",
+    "ar": "أفهم ذلك الآن. لكني ما زلت أحتاج إلى مطبخ."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "What if I asked every time?",
+    "ar": "ماذا لو سألت في كل مرة؟"
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Then I'd perform for you. How about Sunday dinner? Everybody knows, the phone's on the table, and we forget it after five minutes.",
+    "ar": "عندها سأمثّل لك. ما رأيك بعشاء الأحد؟ الجميع يعرف، والهاتف على الطاولة، وننساه بعد خمس دقائق."
+   },
+   {
+    "speaker": "Farah",
+    "voice": "us-female",
+    "text": "And the old ones?",
+    "ar": "والتسجيلات القديمة؟"
+   },
+   {
+    "speaker": "Jude",
+    "voice": "uk-male",
+    "text": "Delete the towel. Keep the one where I burned the rice and laughed.",
+    "ar": "احذفي المنشفة. واحتفظي بالذي أحرقت فيه الأرز وضحكت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What troubles Jude about the recordings?",
+    "choices": [
+     "He no longer behaves naturally at home.",
+     "He has seen them on the internet.",
+     "He thinks that they are badly made."
+    ],
+    "answer": "He no longer behaves naturally at home.",
+    "why": "صار يفكر قبل أن يتكلم في مطبخه."
+   },
+   {
+    "q": "What lies behind Farah's habit?",
+    "choices": [
+     "She has no recording of her father.",
+     "She wants to become a film director.",
+     "She is collecting evidence for the landlord."
+    ],
+    "answer": "She has no recording of her father.",
+    "why": "لا تستطيع أن تتذكر كيف كان أبوها يضحك."
+   },
+   {
+    "q": "What do they agree on?",
+    "choices": [
+     "recording one meal a week openly",
+     "deleting every file on the phone",
+     "filming only when guests are away"
+    ],
+    "answer": "recording one meal a week openly",
+    "why": "عشاء الأحد والهاتف على الطاولة والجميع يعرف."
+   }
+  ],
+  "words": [
+   {
+    "en": "upset",
+    "ar": "منزعج"
+   },
+   {
+    "en": "ordinary",
+    "ar": "عادي"
+   },
+   {
+    "en": "panic",
+    "ar": "يصاب بالذعر"
+   },
+   {
+    "en": "perform",
+    "ar": "يمثّل"
+   },
+   {
+    "en": "delete",
+    "ar": "يحذف"
+   }
+  ]
+ },
+ "log": []
+}

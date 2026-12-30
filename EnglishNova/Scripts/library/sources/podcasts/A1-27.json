@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "title": "The Best Hour",
+  "titleAr": "أفضل ساعة",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Mr. Diaz, you clean a school. When do you start?",
+    "ar": "سيد دياز، أنت تنظف مدرسة. متى تبدأ؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "At five. The children are still sleeping.",
+    "ar": "في الخامسة. الأطفال ما زالوا نائمين."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Is that the worst hour?",
+    "ar": "هل هذه أسوأ ساعة؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "No, it's the best! The school is quiet, and I sing.",
+    "ar": "لا، إنها الأفضل! المدرسة هادئة وأنا أغني."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "What do you sing?",
+    "ar": "ماذا تغني؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "Old love songs. I'm never good, but I'm always loud.",
+    "ar": "أغاني حب قديمة. لا أجيد الغناء أبدًا، لكن صوتي عالٍ دائمًا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "And the worst hour?",
+    "ar": "وما أسوأ ساعة؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "One o'clock, after lunch. There is rice everywhere!",
+    "ar": "الواحدة بعد الغداء. الأرز في كل مكان!"
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "What do the children say to you?",
+    "ar": "ماذا يقول لك الأطفال؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "They say good morning. They all know my name.",
+    "ar": "يقولون صباح الخير. كلهم يعرفون اسمي."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Do you know their names?",
+    "ar": "هل تعرف أسماءهم؟"
+   },
+   {
+    "speaker": "Mr. Diaz",
+    "voice": "us-male",
+    "text": "All three hundred. I find their hats every day!",
+    "ar": "الثلاثمئة كلهم. أجد قبعاتهم كل يوم!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When does Mr. Diaz start work?",
+    "choices": [
+     "at five",
+     "at six",
+     "at one"
+    ],
+    "answer": "at five",
+    "why": "يبدأ في الخامسة والأطفال نائمون."
+   },
+   {
+    "q": "Why is one o'clock a bad hour?",
+    "choices": [
+     "There is rice on the floor.",
+     "The children are sleeping.",
+     "The new neighbors have a party."
+    ],
+    "answer": "There is rice on the floor.",
+    "why": "بعد الغداء يكون الأرز في كل مكان."
+   },
+   {
+    "q": "How does he know the children's names?",
+    "choices": [
+     "from their lost hats",
+     "from the class teacher",
+     "from a song"
+    ],
+    "answer": "from their lost hats",
+    "why": "يجد قبعاتهم كل يوم وعليها أسماؤهم."
+   }
+  ],
+  "words": [
+   {
+    "en": "clean",
+    "ar": "ينظف"
+   },
+   {
+    "en": "always",
+    "ar": "دائمًا"
+   },
+   {
+    "en": "never",
+    "ar": "أبدًا"
+   },
+   {
+    "en": "worst",
+    "ar": "الأسوأ"
+   },
+   {
+    "en": "everywhere",
+    "ar": "في كل مكان"
+   }
+  ]
+ },
+ "log": []
+}

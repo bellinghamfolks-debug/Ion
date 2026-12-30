@@ -1,0 +1,336 @@
+@B1-22|Two Parked Cars|سيارتان متوقفتان
+=Officer:usf, Mr. Banks:ukm
+Officer: Police information line. What would you like to report? | خط معلومات الشرطة. عمّ تريد الإبلاغ؟
+Mr. Banks: An accident between two cars. Both of them were parked. | حادث بين سيارتين. كانتا كلتاهما متوقفتين.
+Officer: Both parked? Then who was driving? | كلتاهما متوقفتان؟ من كان يقود إذن؟
+Mr. Banks: Nobody. That's what makes it interesting. | لا أحد. هذا ما يجعله مثيرًا للاهتمام.
+Officer: Please start at the beginning, sir. | ابدأ من البداية من فضلك يا سيدي.
+Mr. Banks: At about eight o'clock, I parked on Hill Road, and I went into the bakery. | في نحو الثامنة أوقفت سيارتي في طريق هيل ودخلت المخبز.
+Officer: Was your handbrake on? | هل كانت فرامل اليد مشدودة؟
+Mr. Banks: It was. The red van above me wasn't so careful. | نعم. أما الشاحنة الحمراء التي فوقي فلم تكن بهذا الحرص.
+Officer: Above you? You mean higher up the hill? | فوقك؟ تقصد في أعلى التل؟
+Mr. Banks: Yes. While I was paying, it started to roll. It rolled past the church, very slowly. | نعم. بينما كنت أدفع بدأت تتدحرج. مرت بالكنيسة ببطء شديد.
+Officer: Did you see this yourself? | هل رأيت ذلك بنفسك؟
+Mr. Banks: No, the baker did. I only heard the bang, but she'll speak to you. | لا، الخبازة رأته. أنا سمعت الدوي فقط، لكنها ستتحدث إليكم.
+Officer: Was anybody hurt? | هل أصيب أحد؟
+Mr. Banks: Only my back light, and a birthday cake in the van. | مصباح سيارتي الخلفي فقط، وكعكة عيد ميلاد في الشاحنة.
+Officer: Have you moved either vehicle? | هل حركت أيًا من المركبتين؟
+Mr. Banks: No, and I've written down the number and the time. | لا، وقد دونت رقم اللوحة والوقت.
+Officer: You've done everything right. Is the driver of the van there now? | لقد فعلت كل شيء كما ينبغي. هل سائق الشاحنة موجود الآن؟
+Mr. Banks: He's just arrived. He's looking at the place where his van used to be. | وصل للتو. إنه ينظر إلى المكان الذي كانت فيه شاحنته.
+?What caused the accident?|The van rolled downhill.|Mr. Banks drove too fast.|The road was icy.|لم تكن فرامل الشاحنة مشدودة فتدحرجت.
+?Who saw it happen?|the baker|Mr. Banks|the officer|قال إن الخبازة رأته وهو سمع الدوي فقط.
+?What did Mr. Banks do correctly?|He noted the details and moved nothing.|He repaired the light himself.|He argued with the other driver.|دوّن الرقم والوقت ولم يحرك المركبتين.
++report|يبلغ عن
++parked|متوقف
++roll|يتدحرج
++bang|دوي
++vehicle|مركبة
+@B1-23|A Very Cheap Coat|معطف رخيص جدًا
+=Simon:usm, Mother:ukf
+Simon: You type what you want here, and then you press Search. | تكتبين ما تريدين هنا ثم تضغطين بحث.
+Mother: Winter coat, blue, size fourteen. Goodness, four thousand of them! | معطف شتوي أزرق مقاس أربعة عشر. يا إلهي، أربعة آلاف!
+Simon: Now look at the prices. This one's only nineteen dollars. That's a bargain! | انظري الآن إلى الأسعار. هذا بتسعة عشر دولارًا فقط. إنها صفقة!
+Mother: Nineteen dollars? The buttons alone would cost ten. | تسعة عشر دولارًا؟ الأزرار وحدها تكلف عشرة.
+Simon: Mom, that's how the internet works. | أمي، هكذا يعمل الإنترنت.
+Mother: Who's selling it? | من يبيعه؟
+Simon: It says "Best Coat Happy Store". | مكتوب «متجر المعطف الأفضل السعيد».
+Mother: And where is this happy store? | وأين هذا المتجر السعيد؟
+Simon: It doesn't say. That's a little odd. | لا يذكر. هذا غريب قليلًا.
+Mother: What do the customers think? | وما رأي الزبائن؟
+Simon: Five stars! Two hundred reviews! | خمس نجوم! مئتا تقييم!
+Mother: Read me three of them. | اقرأ لي ثلاثة منها.
+Simon: "Very good product, I am happy." "Very good product, I am happy." Oh. | «منتج جيد جدًا، أنا سعيد». «منتج جيد جدًا، أنا سعيد». آه.
+Mother: Two hundred happy people with one mouth. | مئتا شخص سعيد بفم واحد.
+Simon: How did you know? | كيف عرفتِ؟
+Mother: I bought fruit in a market for fifty years. You never look at the front of the box. | اشتريت الفاكهة من السوق خمسين سنة. لا تنظر أبدًا إلى واجهة الصندوق.
+Simon: Shall we look for a shop with an address and a phone number? | هل نبحث عن متجر له عنوان ورقم هاتف؟
+Mother: Good boy. And check whether I can send it back. | أحسنت يا بني. وتحقق هل يمكنني إعادته.
+Simon: I was supposed to be teaching you. | كان يُفترض أن أعلمك أنا.
+?What makes Simon like the first coat?|its low price|its color|its famous brand|سعره تسعة عشر دولارًا فقط.
+?What is suspicious about the reviews?|They are all the same.|They are very old.|They are negative.|تكررت الجملة نفسها في كل التقييمات.
+?What does the market experience teach?|Look beyond the attractive part.|Always pay in cash.|Buy only early in the morning.|قالت You never look at the front of the box.
++bargain|صفقة رابحة
++odd|غريب
++reviews|تقييمات
++product|منتج
++send it back|يعيده
+@B1-24|Four in the Morning|الرابعة فجرًا
+=Host:ukm, Beatrice:usf
+Host: Beatrice, you've worked nights in a hospital for nineteen years. What's four in the morning like? | بياتريس، أنتِ تعملين ليلًا في المستشفى منذ تسع عشرة سنة. كيف تبدو الرابعة فجرًا؟
+Beatrice: It's the longest hour of the day. Everything that people have been avoiding comes and sits on the bed. | إنها أطول ساعة في اليوم. كل ما كان الناس يتجنبونه يأتي ويجلس على السرير.
+Host: And they call you. | فيستدعونك.
+Beatrice: They ask for water. Nobody's really thirsty at that time. | يطلبون الماء. لا أحد عطشان حقًا في ذلك الوقت.
+Host: What do they want, then? | ماذا يريدون إذن؟
+Beatrice: To hear another voice. So I bring the water, and I sit down, even if it's only for a minute. | أن يسمعوا صوتًا آخر. فأحضر الماء وأجلس ولو دقيقة واحدة.
+Host: What do you say to them? | ماذا تقولين لهم؟
+Beatrice: Very little. When I was young, I used to say, "Don't worry." It's a useless sentence. | القليل جدًا. في صغري كنت أقول «لا تقلق». إنها جملة بلا فائدة.
+Host: Why useless? | لماذا بلا فائدة؟
+Beatrice: It closes the door. Now I say, "It's a long night, isn't it?" And they start talking. | لأنها تغلق الباب. الآن أقول: «إنها ليلة طويلة، أليس كذلك؟» فيبدؤون بالكلام.
+Host: About their illness? | عن مرضهم؟
+Beatrice: Hardly ever. They talk about a dog, or a brother they haven't called. One man taught me to make pickles. | نادرًا جدًا. يتحدثون عن كلب أو أخ لم يتصلوا به. علمني رجل صنع المخللات.
+Host: Is your voice different at night? | هل يختلف صوتك ليلًا؟
+Beatrice: Lower and slower. If I hurry, they feel that they're a problem. | أخفض وأبطأ. إن استعجلت شعروا بأنهم مشكلة.
+Host: And who listens to you, when you get home? | ومن يصغي إليك حين تعودين إلى البيت؟
+Beatrice: My husband. He makes me toast and asks nothing. After nineteen years, he knows that I'll start when I'm ready. | زوجي. يعد لي الخبز المحمص ولا يسأل شيئًا. بعد تسع عشرة سنة يعرف أنني سأبدأ حين أكون مستعدة.
+Host: Did you ever make the pickles? | هل صنعتِ المخللات يومًا؟
+Beatrice: Every autumn. They're awful. I'd never change the recipe. | كل خريف. إنها سيئة جدًا. ولن أغير الوصفة أبدًا.
+?Why do patients ask for water at night?|They want some company.|The rooms are too hot.|The medicine makes them thirsty.|قالت إنهم يريدون أن يسمعوا صوتًا آخر.
+?What is wrong with saying "Don't worry"?|It stops the person from talking.|It is not polite enough.|It is hard to understand in a second language.|قالت It closes the door.
+?Why won't she change the pickle recipe?|It reminds her of a patient.|It has won several prizes.|Her husband likes it.|علمها إياها أحد المرضى فاحتفظت بها كما هي.
++avoiding|يتجنب
++thirsty|عطشان
++useless|بلا فائدة
++hurry|يستعجل
++recipe|وصفة
+@B1-25|Fifty Chairs|خمسون كرسيًا
+=Salma:yf, Adam:usm
+Salma: Fifty guests. That's what we decided, and that's how many chairs we've paid for. | خمسون ضيفًا. هذا ما قررناه، وهذا عدد الكراسي التي دفعنا ثمنها.
+Adam: My mother called this morning. She's invited the whole street. | اتصلت أمي هذا الصباح. لقد دعت الشارع كله.
+Salma: How many people live on your mother's street? | كم شخصًا يسكن في شارع أمك؟
+Adam: More than you'd think. And if we invite my uncle, we must invite his four brothers. | أكثر مما تظنين. وإن دعونا خالي فيجب أن ندعو إخوته الأربعة.
+Salma: My grandmother has a list as well. It's got page numbers. | لدى جدتي قائمة أيضًا. صفحاتها مرقمة.
+Adam: We could get a bigger hall. | يمكننا أن نستأجر قاعة أكبر.
+Salma: With what? We've spent most of the money on the fifty chairs. | بماذا؟ أنفقنا معظم المال على الكراسي الخمسين.
+Adam: What matters most to you? One thing. | ما أهم شيء لك؟ شيء واحد.
+Salma: I want to talk to everybody who comes. I don't want to wave at strangers. | أريد أن أتحدث مع كل من يأتي. لا أريد أن ألوّح لغرباء.
+Adam: I want my family not to be hurt. | وأنا أريد ألا يُجرح شعور عائلتي.
+Salma: Can both of those be true? | هل يمكن أن يتحقق الأمران معًا؟
+Adam: Perhaps on two different days. | ربما في يومين مختلفين.
+Salma: Go on. | تابع.
+Adam: Fifty people at the wedding. And the next day, tea and cake in my mother's street, with the doors open. | خمسون شخصًا في العرس. وفي اليوم التالي شاي وكعك في شارع أمي والأبواب مفتوحة.
+Salma: Everybody brings their own chair! | كل واحد يحضر كرسيه!
+Adam: And your grandmother can bring her list. | ويمكن لجدتك أن تحضر قائمتها.
+Salma: It'll cost almost nothing, and she'll be able to check the names. | لن يكلف شيئًا تقريبًا، وستتمكن من التحقق من الأسماء.
+Adam: Shall I tell my mother, or will you? | هل أخبر أمي أنا أم تخبرينها أنتِ؟
+Salma: We'll tell her together. You hold the cake. | نخبرها معًا. أنت تمسك الكعكة.
+?What problem do the couple have?|Too many people expect to come.|The hall has been closed.|They cannot agree on a date.|قررا خمسين ضيفًا والعائلتان تدعوان أكثر بكثير.
+?What does Salma care about most?|speaking to every guest|having a large hall|saving all the money|تريد أن تتحدث مع كل من يأتي.
+?What is Adam's solution?|a second, simple celebration|a longer guest list|a wedding in another city next year|شاي وكعك في شارع أمه في اليوم التالي.
++decided|قرر
++guests|ضيوف
++hall|قاعة
++matters most|الأهم
++strangers|غرباء
+@B1-26|The Yellow Umbrella|المظلة الصفراء
+=Narrator:n
+Narrator: In January, a yellow umbrella was left on a bench outside a library. | في يناير تُركت مظلة صفراء على مقعد أمام مكتبة.
+Narrator: Nobody knows who left it, but a small card had been tied to the handle. | لا أحد يعرف من تركها، لكن بطاقة صغيرة كانت مربوطة بالمقبض.
+Narrator: It said, "Borrow me. Then leave me where somebody will need me." | كُتب عليها: «استعرني. ثم اتركني حيث يحتاج إليّ أحد».
+Narrator: It was first taken by a student, who was late for an exam and very wet. | أخذها أولًا طالب متأخر عن امتحانه ومبلل جدًا.
+Narrator: He passed the exam, and he hung the umbrella on the door of the hospital. | نجح في الامتحان وعلق المظلة على باب المستشفى.
+Narrator: There it was found by a man who had just become a father. | هناك وجدها رجل صار أبًا للتو.
+Narrator: He'd walked out into the rain without noticing that it was raining. | كان قد خرج إلى المطر دون أن يلاحظ أنها تمطر.
+Narrator: In March, it was seen at the bus station. In May, it was used as a goal by four boys with a ball. | في مارس شوهدت في محطة الحافلات. وفي مايو استعملها أربعة أولاد مرمى لكرتهم.
+Narrator: One of its bones was broken, and it was mended by a tailor, who never mentioned it to anybody. | انكسر أحد أضلاعها فأصلحه خياط لم يذكر ذلك لأحد قط.
+Narrator: During the summer, it was forgotten for six weeks behind the curtain of a barber's shop. | في الصيف نُسيت ستة أسابيع خلف ستارة محل حلاقة.
+Narrator: Then the autumn came, and so did the rain, and off it went again. | ثم جاء الخريف وجاء معه المطر فانطلقت من جديد.
+Narrator: By then, the card was full. People had been writing on it, in smaller and smaller letters. | كانت البطاقة قد امتلأت حينها. كان الناس يكتبون عليها بحروف أصغر فأصغر.
+Narrator: "Thank you. It was my first day at work." "Thank you. I'd been crying, and nobody could tell." | «شكرًا. كان أول يوم لي في العمل». «شكرًا. كنت أبكي ولم يلاحظ أحد».
+Narrator: In December, an old woman sat down on the bench outside the library, and there was the umbrella. | في ديسمبر جلست عجوز على المقعد أمام المكتبة فوجدت المظلة.
+Narrator: She read every word on the card. It took her a long time. | قرأت كل كلمة على البطاقة. استغرق ذلك وقتًا طويلًا.
+Narrator: Then she took a clean card out of her bag and tied it to the handle. She walked home in the rain, smiling. | ثم أخرجت من حقيبتها بطاقة نظيفة وربطتها بالمقبض ومشت إلى بيتها تحت المطر مبتسمة.
+?What were people asked to do with the umbrella?|use it and pass it on|return it to the library|buy a new one|كُتب على البطاقة أن يستعيرها المرء ثم يتركها لمن يحتاج.
+?Who repaired it?|a tailor|a barber|a student|أصلحها خياط لم يذكر ذلك لأحد.
+?Who is the old woman, most probably?|the person who left the umbrella|a doctor from the hospital|the owner of the bakery|كانت معها بطاقة نظيفة جاهزة، فهي على الأرجح من بدأت الفكرة.
++borrow|يستعير
++handle|مقبض
++passed the exam|نجح في الامتحان
++mended|أصلح
++tied|ربط
+@B1-27|There's a Hair in My Soup|شعرة في شوربتي
+=Olga:usf, Peter:ukm, Waiter:usm
+Olga: Don't look now, but there's a hair in my soup. | لا تنظر الآن، لكن هناك شعرة في شوربتي.
+Peter: Is it yours? | هل هي شعرتك؟
+Olga: It's gray and curly, Peter. | إنها رمادية ومجعدة يا بيتر.
+Peter: It isn't mine. I haven't got any. Shall I call the manager? | ليست لي. لا شعر لدي. هل أستدعي المدير؟
+Olga: No! It's our anniversary. I don't want a war. | لا! إنها ذكرى زواجنا. لا أريد حربًا.
+Peter: You don't have to eat it, either. | لست مضطرة إلى أكلها أيضًا.
+Olga: Excuse me. The soup tastes wonderful, but I'm afraid something has fallen into it. | عفوًا. طعم الشوربة رائع، لكن يبدو أن شيئًا سقط فيها للأسف.
+Waiter: Oh! I'm terribly sorry, madam. I'll change it immediately. | آه! أنا آسف جدًا يا سيدتي. سأغيرها فورًا.
+Olga: Thank you. There's no hurry. | شكرًا. لا داعي للعجلة.
+Peter: That was very smooth. You began with something nice. | كان ذلك بارعًا. بدأتِ بشيء لطيف.
+Olga: And I said "something has fallen", not "you have dropped". Nobody likes to be pointed at. | وقلت «شيء سقط» لا «أنتم أسقطتم». لا أحد يحب أن يُشار إليه بالإصبع.
+Peter: I would've stood on a chair. | أنا كنت سأقف على كرسي.
+Olga: You did, in 2009. We can't go back to that restaurant. | فعلت ذلك عام 2009. لا نستطيع العودة إلى ذلك المطعم.
+Waiter: Here's your new soup, madam, and the chef has sent two desserts, with his apologies. | هذه شوربتك الجديدة يا سيدتي، وقد أرسل الطاهي حلويين مع اعتذاره.
+Olga: How kind! Please thank him. | يا للطف! اشكره من فضلك.
+Peter: What does he look like, this chef? | كيف شكل هذا الطاهي؟
+Waiter: He's coming to say hello, sir. The tall man with the gray, curly beard. | إنه قادم ليلقي التحية يا سيدي. الرجل الطويل ذو اللحية الرمادية المجعدة.
+Peter: Ah. Mystery solved. | آه. حُل اللغز.
+?How does Olga begin her complaint?|with something positive|with a demand for money|with a loud voice|بدأت بأن طعم الشوربة رائع.
+?Why does she say "something has fallen into it"?|to avoid blaming anyone|because she isn't sure what it is|because the waiter is new|قالت إن لا أحد يحب أن يُشار إليه بالإصبع.
+?Where did the hair come from?|the chef's beard|Peter's head|the waiter's jacket|لحيته رمادية ومجعدة كالشعرة.
++curly|مجعد
++manager|مدير
++immediately|فورًا
++dropped|أسقط
++apologies|اعتذار
+@B1-28|The Apple Tree|شجرة التفاح
+=Mr. Shaw:ukm, Mrs. Novak:usf
+Mr. Shaw: Mrs. Novak, your tree is throwing apples at my greenhouse. | سيدة نوفاك، شجرتك ترمي التفاح على بيتي الزجاجي.
+Mrs. Novak: It's a tree, Mr. Shaw. It doesn't throw. It drops. | إنها شجرة يا سيد شو. هي لا ترمي، بل تُسقط.
+Mr. Shaw: It has dropped through two windows since August. | أسقطت التفاح عبر نافذتين منذ أغسطس.
+Mrs. Novak: My grandfather planted that tree before your house was built. | زرع جدي تلك الشجرة قبل أن يُبنى بيتك.
+Mr. Shaw: I'm not asking you to cut it down. I'm asking you to cut one branch. | لا أطلب منك قطعها. أطلب منك قطع غصن واحد.
+Mrs. Novak: Which one? | أي غصن؟
+Mr. Shaw: The one that's sitting on my fence like a cat. | الذي يجلس على سياجي كالقطة.
+Mrs. Novak: That's the best branch! It gives half the fruit. | هذا أفضل غصن! إنه يعطي نصف الثمار.
+Mr. Shaw: I know. I've been collecting it with a bucket. | أعرف. كنت أجمعها بدلو.
+Mrs. Novak: You've been eating my apples? | كنت تأكل تفاحي؟
+Mr. Shaw: I've been making jam. It seemed a pity to waste them. | كنت أصنع المربى. بدا من المؤسف أن تضيع.
+Mrs. Novak: Is it any good? | هل هي جيدة؟
+Mr. Shaw: My wife used to say that it was the only thing I could cook. | كانت زوجتي تقول إنها الشيء الوحيد الذي أجيد طهيه.
+Mrs. Novak: Hmm. What if we didn't cut the branch, but put a net under it? | همم. ماذا لو لم نقطع الغصن ووضعنا تحته شبكة؟
+Mr. Shaw: On my side or yours? | في جهتي أم في جهتك؟
+Mrs. Novak: Across both. We'd have to take down a bit of the fence. | عبر الجهتين. سنضطر إلى إزالة جزء من السياج.
+Mr. Shaw: I never liked that fence. | لم يعجبني ذلك السياج قط.
+Mrs. Novak: Nor did I. I'll pay for the glass, and you'll give me twelve jars. | ولا أنا. سأدفع ثمن الزجاج وتعطيني اثني عشر مرطبانًا.
+Mr. Shaw: Ten, and you help me with the sugar. | عشرة، وتساعدينني في السكر.
+?What is Mr. Shaw's complaint?|Falling apples break his glass.|The tree blocks his light.|The leaves cover his car every autumn.|كسر التفاح نافذتين في بيته الزجاجي.
+?What has he been doing with the apples?|making jam|selling them|giving them to animals|كان يصنع المربى كي لا تضيع.
+?What do they agree to do?|share a net and open the fence|cut down the whole tree|build a higher fence|شبكة عبر الجهتين وإزالة جزء من السياج.
++planted|زرع
++branch|غصن
++waste|يهدر
++net|شبكة
++jars|مرطبانات
+@B1-29|Headphones On|السماعات على الأذن
+=Lars:ukm, Wendy:usf
+Lars: Is it me, or is it rude to wear headphones all day at work? | هل أنا المخطئ، أم أن وضع السماعات طوال اليوم في العمل وقاحة؟
+Wendy: I'm wearing them right now, Lars. | أنا أضعها الآن يا لارس.
+Lars: I know. I asked you three times. | أعرف. سألتك ثلاث مرات.
+Wendy: Sorry! I don't think it's rude. It's how I think. | آسفة! لا أظنها وقاحة. هكذا أفكر.
+Lars: To me, it says, "Go away." | بالنسبة إليّ تقول: «ابتعد».
+Wendy: To me, it says, "I'm in the middle of something." | بالنسبة إليّ تقول: «أنا منشغلة بشيء».
+Lars: In my first job, we talked all day. I learned everything by listening to other people's phone calls. | في وظيفتي الأولى كنا نتحدث طوال اليوم. تعلمت كل شيء من سماع مكالمات الآخرين.
+Wendy: That's a good point. New people can't learn much from silence. | هذه نقطة جيدة. لا يتعلم الموظفون الجدد كثيرًا من الصمت.
+Lars: On the other hand, did I finish my work in that job? No, I took it home. | من ناحية أخرى، هل كنت أنهي عملي في تلك الوظيفة؟ لا، كنت آخذه إلى البيت.
+Wendy: You're arguing against yourself now. | أنت تجادل ضد نفسك الآن.
+Lars: I do that. It saves time. | أفعل ذلك. إنه يوفر الوقت.
+Wendy: What if there were a signal? One ear covered means that you can interrupt me. | ماذا لو كانت هناك إشارة؟ أذن واحدة مغطاة تعني أنك تستطيع مقاطعتي.
+Lars: And two ears? | وأذنان؟
+Wendy: Only if the building's on fire. | فقط إن كان المبنى يحترق.
+Lars: I could live with that. I suppose what bothers me isn't the headphones. It's not knowing. | أستطيع أن أتقبل ذلك. أظن أن ما يزعجني ليس السماعات، بل أنني لا أعرف.
+Wendy: So you've changed your mind? | هل غيرت رأيك إذن؟
+Lars: I've moved it a little to the left. What were you listening to, anyway? | حركته قليلًا إلى اليسار. ماذا كنت تسمعين على أي حال؟
+Wendy: Nothing. The battery died at ten. | لا شيء. نفدت البطارية في العاشرة.
+?What was Lars's first opinion?|Headphones at work are impolite.|Headphones help people learn.|Offices should be silent.|سأل هل وضعها طوال اليوم وقاحة، وقال إنها تعني له ابتعد.
+?Which advantage of talking does Lars mention?|New workers learn from others.|People finish more quickly.|Customers feel more welcome there.|تعلم كل شيء من سماع مكالمات الآخرين.
+?What agreement do they reach?|a sign to show who can be interrupted|a rule against all headphones|an hour of music for everyone|أذن واحدة مغطاة تعني أن المقاطعة ممكنة.
++rude|وقح
++on the other hand|من ناحية أخرى
++interrupt|يقاطع
++bothers|يزعج
++changed your mind|غيّرت رأيك
+@B1-30|The Angry Customer|الزبون الغاضب
+=Trainer:usf, Nico:ym
+Trainer: I'm a customer, Nico. My washing machine has flooded my kitchen, and I'm shouting. | أنا زبونة يا نيكو. أغرقت غسالتي مطبخي وأنا أصرخ.
+Nico: Calm down, madam. | اهدئي يا سيدتي.
+Trainer: Stop there. Has anybody ever calmed down because they were told to? | توقف هنا. هل هدأ أحد يومًا لأنه أُمر بأن يهدأ؟
+Nico: My little brother throws things when I say it. | أخي الصغير يرمي الأشياء حين أقولها.
+Trainer: Exactly like a customer. Try again, and start with her kitchen, not with her voice. | كالزبون تمامًا. حاول مرة أخرى وابدأ بمطبخها لا بصوتها.
+Nico: "Oh no, there's water in your kitchen? That sounds awful." | «يا إلهي، الماء في مطبخك؟ هذا يبدو فظيعًا».
+Trainer: Much better. She was ready to fight, and you've picked up a towel. | أفضل بكثير. كانت مستعدة للقتال فأمسكت أنت بمنشفة.
+Nico: What next? "It isn't my fault"? | وماذا بعد؟ «ليس خطئي»؟
+Trainer: It's true, and it doesn't help her at all. She doesn't care whose fault it is. | هذا صحيح ولا يساعدها إطلاقًا. لا يهمها خطأ من هو.
+Nico: "Let me see what I can do"? | «دعيني أرَ ما أستطيع فعله»؟
+Trainer: Good. Then say what you're doing while you do it. Silence frightens people on the phone. | جيد. ثم قل ما تفعله وأنت تفعله. الصمت يخيف الناس على الهاتف.
+Nico: "I'm looking at tomorrow's visits. I can send someone at eight." | «أنظر الآن إلى زيارات الغد. أستطيع أن أرسل شخصًا في الثامنة».
+Trainer: And if you can't send anyone until Thursday? | وإن لم تستطع إرسال أحد قبل الخميس؟
+Nico: I'd say so. If I promise eight and nobody comes, I'll have the same customer, only wetter. | سأقول ذلك. إن وعدت بالثامنة ولم يأتِ أحد فستبقى الزبونة نفسها لكن أكثر بللًا.
+Trainer: You're a natural. Have you done this before? | أنت موهوب بالفطرة. هل فعلت هذا من قبل؟
+Nico: I've been a brother for nine years. | أنا أخ منذ تسع سنوات.
+Trainer: Then you're ready. Line two is flashing, and he's calling about a freezer. | إذن أنت جاهز. الخط الثاني يومض، والمتصل يشكو من مجمد.
+Nico: Oh no. There's ice in his kitchen? | يا إلهي. هل الثلج في مطبخه؟
+?Why is "Calm down" a bad answer?|It makes people angrier.|It takes too much time.|It is only for children.|سألته هل هدأ أحد يومًا لأنه أُمر بذلك.
+?What should Nico do while he is searching?|describe what he is doing|play some music|ask the customer to call later|قالت إن الصمت يخيف الناس على الهاتف.
+?Why should he not promise a false time?|The problem would come back worse.|The trainer would be angry.|The visits are too expensive.|قال إنه سيحصل على الزبونة نفسها لكن أكثر بللًا.
++flooded|أغرق
++awful|فظيع
++towel|منشفة
++fault|خطأ
++promise|يعد
+@B1-31|I Know a Short Cut|أعرف طريقًا مختصرًا
+=Gus:usm
+Gus: I'd told everybody that I knew those mountains like my own kitchen. | كنت قد قلت للجميع إنني أعرف تلك الجبال كما أعرف مطبخي.
+Gus: The truth was that I'd been there once, when I was seven, asleep in the back of a car. | والحقيقة أنني كنت هناك مرة واحدة، وأنا في السابعة، نائمًا في المقعد الخلفي لسيارة.
+Gus: There were six of us. At the first crossing, Helga asked me which way to go. | كنا ستة. عند أول مفترق سألتني هيلغا أي طريق نسلك.
+Gus: "Left," I said, in the voice of a man who has never been wrong. | قلت: «اليسار»، بصوت رجل لم يخطئ قط.
+Gus: After an hour, Helga said that she'd seen the same tree twice. | بعد ساعة قالت هيلغا إنها رأت الشجرة نفسها مرتين.
+Gus: I told her that there were many trees of that kind in the region. | قلت لها إن هناك أشجارًا كثيرة من هذا النوع في المنطقة.
+Gus: "This one has my hat on it," she said. | قالت: «هذه عليها قبعتي».
+Gus: I explained that we were going around the mountain in order to avoid the wind. | شرحت أننا ندور حول الجبل كي نتجنب الريح.
+Gus: There was no wind. There hadn't been any wind all week. | لم تكن هناك ريح. لم تهب ريح طوال الأسبوع.
+Gus: By the second hour, I was praying for a sign, a road, or a helicopter. | بحلول الساعة الثانية كنت أدعو أن تظهر لافتة أو طريق أو مروحية.
+Gus: What we met was a girl of about eight, with a goat. | لكننا قابلنا بنتًا في الثامنة تقريبًا ومعها عنزة.
+Gus: She asked us if we were lost. Five people looked at me. | سألتنا هل نحن تائهون. فنظر إليّ خمسة أشخاص.
+Gus: It was the smallest word I've ever said, and the heaviest. "Yes." | كانت أصغر كلمة قلتها في حياتي وأثقلها: «نعم».
+Gus: She pointed at the village. It was behind a hill, four minutes away. | أشارت إلى القرية. كانت خلف تل على بعد أربع دقائق.
+Gus: That evening, I bought everybody dinner, and I told them about the car and the kitchen. | ذلك المساء دفعت ثمن عشاء الجميع وحكيت لهم عن السيارة والمطبخ.
+Gus: Helga said that she'd known since the first crossing. | قالت هيلغا إنها كانت تعرف منذ المفترق الأول.
+Gus: "Why didn't you say anything?" I asked. | سألتها: «لماذا لم تقولي شيئًا؟».
+Gus: "I wanted to see how long you could do it," she said. "It was better than the mountains." | قالت: «أردت أن أرى كم تستطيع الاستمرار. كان ذلك أمتع من الجبال».
+?How well did Gus really know the mountains?|hardly at all|very well|better than Helga|كان هناك مرة واحدة وهو طفل نائم.
+?What proved that they were walking in circles?|Helga's hat on a tree|the direction of the wind|a sign on the road|رأت هيلغا الشجرة نفسها وعليها قبعتها.
+?Why did Helga say nothing?|She found his act entertaining.|She was afraid of him.|She was also lost.|قالت إن ذلك كان أمتع من الجبال.
++crossing|مفترق
++region|منطقة
++in order to|كي
++lost|تائه
++pointed at|أشار إلى
+@B1-32|Before My First Day|قبل يومي الأول
+=Ms. Keller:usf, Idris:ukm
+Ms. Keller: Welcome to the team, Idris! Is there anything that you need before Monday? | أهلًا بك في الفريق يا إدريس! هل هناك ما تحتاج إليه قبل يوم الاثنين؟
+Idris: Yes, there is. I use a screen reader, so I'd like to ask about your software. | نعم. أستعمل قارئ شاشة، لذا أود أن أسأل عن برامجكم.
+Ms. Keller: Of course. I must admit that I don't know much about screen readers. | بالطبع. عليّ أن أعترف أنني لا أعرف الكثير عن قارئات الشاشة.
+Idris: That's fine. It's a program that reads the screen to me and lets me work with the keyboard. | لا بأس. إنه برنامج يقرأ لي الشاشة ويتيح لي العمل بلوحة المفاتيح.
+Ms. Keller: We use three main programs. The calendar, the customer list and the ordering system. | نستعمل ثلاثة برامج رئيسية: التقويم وقائمة الزبائن ونظام الطلبات.
+Idris: I know the first two, and they work well. Could I test the ordering system this week? | أعرف الأولين وهما يعملان جيدًا. هل يمكنني اختبار نظام الطلبات هذا الأسبوع؟
+Ms. Keller: This week? You don't start until Monday. | هذا الأسبوع؟ أنت لا تبدأ قبل يوم الاثنين.
+Idris: I'd rather find a problem on Wednesday than in front of a customer. | أفضّل أن أكتشف مشكلة يوم الأربعاء على أن أكتشفها أمام زبون.
+Ms. Keller: That makes sense. And if there is a problem? | هذا منطقي. وإن وُجدت مشكلة؟
+Idris: Usually it's a button without a name. The company that made it can often fix that in a day. | عادة يكون زرًا بلا اسم. تستطيع الشركة المصممة إصلاحه غالبًا في يوم.
+Ms. Keller: Who should I put you in contact with? | بمن أصلك؟
+Idris: Whoever looks after the system. I'll send them a list with exact steps. | بمن يتولى النظام. سأرسل إليه قائمة بخطوات دقيقة.
+Ms. Keller: Is there anything we should change in the office? | هل هناك ما ينبغي أن نغيره في المكتب؟
+Idris: Just tell me when you move the furniture. Chairs are my natural enemies. | فقط أخبروني حين تحركون الأثاث. الكراسي أعدائي الطبيعيون.
+Ms. Keller: I'll warn everyone. Thank you for being so clear. | سأنبه الجميع. شكرًا على وضوحك.
+Idris: Thank you for asking first. It saves both of us a difficult Monday. | شكرًا لأنك سألتِ أولًا. هذا يجنبنا معًا يوم اثنين صعبًا.
+?What does Idris want to do this week?|test one of the programs|meet the customers|buy a new keyboard for his desk|طلب اختبار نظام الطلبات قبل يومه الأول.
+?What is the most common problem, according to Idris?|a button with no name|a slow computer|a missing screen|قال Usually it's a button without a name.
+?What does he ask the office to do?|tell him when furniture is moved|remove all of the chairs|give him a separate room|طلب إخباره حين يُحرك الأثاث.
++admit|يعترف
++keyboard|لوحة مفاتيح
++makes sense|منطقي
++in contact with|على تواصل مع
++warn|ينبه
+@B1-33|Grandma's Kitchen Drawer|درج مطبخ الجدة
+=Clare:ukf, Matt:usm
+Clare: We've got one weekend to empty the house, and you've been holding that spoon for ten minutes. | لدينا عطلة أسبوع واحدة لإفراغ البيت، وأنت تمسك تلك الملعقة منذ عشر دقائق.
+Matt: She stirred everything with it. Look, it's shorter on one side. | كانت تحرك بها كل شيء. انظري، إنها أقصر من جانب.
+Clare: Sixty years of soup. | ستون سنة من الشوربة.
+Matt: We ate that side of the spoon, Clare. | لقد أكلنا ذلك الجانب من الملعقة يا كلير.
+Clare: Keep it, then. But we can't keep everything. What about the piano? | احتفظ بها إذن. لكن لا يمكننا الاحتفاظ بكل شيء. ماذا عن البيانو؟
+Matt: Neither of us can play. | لا أحد منا يعزف.
+Clare: The school down the road might want it. | قد ترغب فيه المدرسة القريبة.
+Matt: She'd like that. She always said that it was lonely. | كانت ستحب ذلك. كانت تقول دائمًا إنه وحيد.
+Clare: And there are eleven coats. | وهناك أحد عشر معطفًا.
+Matt: Give them away while it's still cold. Somebody might need one tonight. | لنتبرع بها ما دام الجو باردًا. قد يحتاج أحد إلى واحد منها الليلة.
+Clare: Wait, there's something in this pocket. It's a shopping list. | مهلًا، هناك شيء في هذا الجيب. إنها قائمة مشتريات.
+Matt: What does it say? | ماذا تقول؟
+Clare: "Eggs. Flour. Lemons. Call Matt, he sounded tired." | «بيض. طحين. ليمون. اتصلي بمات، بدا صوته متعبًا».
+Matt: She did call. I remember. She talked about lemons for half an hour. | لقد اتصلت فعلًا. أتذكر. تحدثت عن الليمون نصف ساعة.
+Clare: You take the list. I'd like the one thing that nobody will understand. | خذ أنت القائمة. وأنا أريد الشيء الوحيد الذي لن يفهمه أحد.
+Matt: Which is? | وما هو؟
+Clare: The kitchen door. It has got all our birthdays on it, in pencil. | باب المطبخ. عليه كل أعياد ميلادنا بقلم الرصاص.
+Matt: How are you going to explain a door to the bus driver? | كيف ستشرحين بابًا لسائق الحافلة؟
+Clare: I'll tell him that it's a long story, and that I got off before the end. | سأقول له إنها قصة طويلة وإنني نزلت قبل نهايتها.
+?Why is the spoon special?|It is worn from years of use.|It is made of silver.|It was a present on her wedding day.|قصرت من جانب بعد ستين سنة من التحريك.
+?What will probably happen to the piano?|A school will receive it.|Clare will learn to play it.|It will be sold.|قالت كلير إن المدرسة القريبة قد ترغب فيه.
+?What did the shopping list reveal?|Their grandmother had worried about Matt.|She had forgotten to buy lemons.|She had hidden some money.|كتبت أن تتصل بمات لأن صوته بدا متعبًا.
++empty|يفرغ
++stirred|حرّك
++lonely|وحيد
++give them away|نتبرع بها
++pocket|جيب

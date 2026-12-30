@@ -119,7 +119,7 @@
     "q": "Why didn't she get it?",
     "choices": [
      "Jack forgot to send it.",
-     "It wasn't finished.",
+     "It wasn't finished in time.",
      "Priya was away."
     ],
     "answer": "Jack forgot to send it.",
@@ -130,7 +130,7 @@
     "choices": [
      "less than three minutes",
      "exactly four minutes",
-     "about ten minutes"
+     "just under a quarter of an hour"
     ],
     "answer": "less than three minutes",
     "why": "دقيقتان وخمسون ثانية، أي أقل من ثلاث دقائق."

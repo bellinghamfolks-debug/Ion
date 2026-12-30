@@ -115,7 +115,7 @@
     "q": "Why is there a ribbon on the handle?",
     "choices": [
      "Sahar uses touch to find the bag.",
-     "The handle is broken.",
+     "The handle broke on her last flight.",
      "The airline put it there."
     ],
     "answer": "Sahar uses touch to find the bag.",
@@ -136,7 +136,7 @@
     "choices": [
      "It will be delivered to her.",
      "She must collect it at six.",
-     "A friend will bring it."
+     "A friend will bring it at night."
     ],
     "answer": "It will be delivered to her.",
     "why": "سيحضرها سائق إلى الفندق."

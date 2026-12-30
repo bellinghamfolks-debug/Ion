@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "The Coffee Problem",
+  "titleAr": "مشكلة القهوة",
+  "lines": [
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "We said we'd each save two hundred dollars this month. How much do you have?",
+    "ar": "اتفقنا أن يوفر كل منا مئتي دولار هذا الشهر. كم لديك؟"
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "Eleven.",
+    "ar": "أحد عشر."
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "Eleven dollars? What happened to the rest?",
+    "ar": "أحد عشر دولارًا؟ أين ذهب الباقي؟"
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "Well, I needed coffee.",
+    "ar": "حسنًا، كنت أحتاج إلى القهوة."
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "How many coffees can one person need?",
+    "ar": "كم قهوة يحتاج شخص واحد؟"
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "Two a day. Three if it's raining.",
+    "ar": "اثنتين في اليوم. وثلاثًا إن كانت تمطر."
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "At five dollars each, that's more than three hundred a month!",
+    "ar": "بخمسة دولارات للواحدة، هذا أكثر من ثلاثمئة في الشهر!"
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "When you say it like that, it sounds bad.",
+    "ar": "حين تقولينها هكذا تبدو سيئة."
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "Why don't you make coffee at home?",
+    "ar": "لماذا لا تصنع القهوة في البيت؟"
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "I tried. It tasted like a wet newspaper.",
+    "ar": "حاولت. كان طعمها كجريدة مبللة."
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "Here's my plan. I'll buy a good machine, and you'll pay me one dollar a cup.",
+    "ar": "إليك خطتي. سأشتري آلة جيدة، وتدفع لي دولارًا عن كل فنجان."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "So I save four dollars every time?",
+    "ar": "أوفر إذن أربعة دولارات في كل مرة؟"
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "And by June, you'll have your two hundred.",
+    "ar": "وبحلول يونيو ستكون لديك المئتان."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "us-male",
+    "text": "And what will you have?",
+    "ar": "وماذا سيكون لديك أنتِ؟"
+   },
+   {
+    "speaker": "Bea",
+    "voice": "us-female",
+    "text": "A coffee shop.",
+    "ar": "مقهى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How much has Jonas saved?",
+    "choices": [
+     "eleven dollars",
+     "two hundred dollars",
+     "five dollars"
+    ],
+    "answer": "eleven dollars",
+    "why": "قال Eleven."
+   },
+   {
+    "q": "How much does a coffee cost at the shop?",
+    "choices": [
+     "five dollars",
+     "three dollars",
+     "one dollar"
+    ],
+    "answer": "five dollars",
+    "why": "قالت At five dollars each."
+   },
+   {
+    "q": "What is Bea's plan?",
+    "choices": [
+     "to sell him cheap coffee",
+     "to stop drinking coffee",
+     "to borrow his money"
+    ],
+    "answer": "to sell him cheap coffee",
+    "why": "تشتري آلة ويدفع لها دولارًا عن كل فنجان."
+   }
+  ],
+  "words": [
+   {
+    "en": "save",
+    "ar": "يوفر"
+   },
+   {
+    "en": "the rest",
+    "ar": "الباقي"
+   },
+   {
+    "en": "tasted like",
+    "ar": "كان طعمه مثل"
+   },
+   {
+    "en": "plan",
+    "ar": "خطة"
+   },
+   {
+    "en": "machine",
+    "ar": "آلة"
+   }
+  ]
+ },
+ "log": []
+}

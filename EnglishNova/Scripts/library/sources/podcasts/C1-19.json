@@ -1,0 +1,183 @@
+{
+ "doc": {
+  "title": "A Door Left Open",
+  "titleAr": "باب تُرك مفتوحًا",
+  "lines": [
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "\"Dear Mr. Tran, we regret to inform you that your proposal has been rejected.\" What do you hear?",
+    "ar": "«عزيزي السيد تران، يؤسفنا إبلاغك بأن مقترحك قد رُفض». ماذا تسمع؟"
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "A guillotine. With good manners.",
+    "ar": "مقصلة. بآداب حسنة."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "And yet we want him to write to us again. His idea was sound; it was simply two years early.",
+    "ar": "ومع ذلك نريد أن يكتب إلينا مرة أخرى. كانت فكرته سليمة، لكنها سبقت أوانها بسنتين."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Does the letter say that?",
+    "ar": "هل تقول الرسالة ذلك؟"
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "Not in so many words.",
+    "ar": "ليس صراحة."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Not in any words. He'll read \"rejected\", and he'll never get as far as \"regret\".",
+    "ar": "ولا بأي كلمات. سيقرأ «رُفض» ولن يصل أبدًا إلى «يؤسفنا»."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "Suppose we began with what we liked.",
+    "ar": "لنفترض أننا بدأنا بما أعجبنا."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Provided that it's specific. \"We read your proposal with interest\" is what one says to people whose proposals one hasn't read.",
+    "ar": "بشرط أن يكون محددًا. عبارة «قرأنا مقترحك باهتمام» تقال لمن لم نقرأ مقترحاتهم."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "\"Your method for reusing rainwater was the most practical we have seen.\"",
+    "ar": "«كانت طريقتك لإعادة استعمال مياه الأمطار أكثر ما رأيناه عملية»."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "That's real. He'll believe the rest because of that. Now the no, and quickly. A slow no is cruel.",
+    "ar": "هذه حقيقية. سيصدق الباقي بسببها. الآن الرفض، وبسرعة. الرفض البطيء قاسٍ."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "\"We are unable to fund it this year.\"",
+    "ar": "«لا نستطيع تمويله هذا العام»."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "\"This year.\" Is that true, or merely kind?",
+    "ar": "«هذا العام». هل هذا صحيح أم لطيف فحسب؟"
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "It's true. There'll be new money in March.",
+    "ar": "صحيح. ستكون هناك أموال جديدة في مارس."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Then tell him so. Otherwise he'll take it for upholstery.",
+    "ar": "إذن قولي له ذلك. وإلا ظنه حشوًا."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "\"Should you wish to submit it again in March, we would suggest including the cost of maintenance, which was our one reservation.\"",
+    "ar": "«إن رغبت في تقديمه مجددًا في مارس فنقترح إضافة تكلفة الصيانة، وكانت تحفظنا الوحيد»."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Now that is a refusal I'd frame. It tells him what was wrong, what to do, and when.",
+    "ar": "هذا رفض كنت سأضعه في إطار. يخبره ما الخلل وماذا يفعل ومتى."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "And the ending? \"We wish you every success in your future endeavors\"?",
+    "ar": "والخاتمة؟ «نتمنى لك كل النجاح في مساعيك المستقبلية»؟"
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "That's the sound of the door closing again.",
+    "ar": "هذا صوت الباب وهو يُغلق من جديد."
+   },
+   {
+    "speaker": "Odile",
+    "voice": "uk-female",
+    "text": "\"We hope to hear from you.\"",
+    "ar": "«نأمل أن نسمع منك»."
+   },
+   {
+    "speaker": "Kenneth",
+    "voice": "us-male",
+    "text": "Sign it with your own name, Odile, not the department's. A department can't hope.",
+    "ar": "وقّعيها باسمك يا أوديل لا باسم القسم. القسم لا يستطيع أن يأمل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with the original letter?",
+    "choices": [
+     "It hides their continuing interest.",
+     "It is far too informal.",
+     "It gives far too many reasons for the decision."
+    ],
+    "answer": "It hides their continuing interest.",
+    "why": "يريدون أن يكتب إليهم مجددًا والرسالة لا تقول ذلك."
+   },
+   {
+    "q": "Why must the praise be specific?",
+    "choices": [
+     "Vague praise suggests that nobody read the text.",
+     "Detailed praise is required by the department's own rules.",
+     "Mr. Tran asked for a full report."
+    ],
+    "answer": "Vague praise suggests that nobody read the text.",
+    "why": "العبارات العامة تقال لمن لم نقرأ مقترحاتهم."
+   },
+   {
+    "q": "What makes the revised refusal useful?",
+    "choices": [
+     "It states the fault, the remedy and the date.",
+     "It promises him the money in advance.",
+     "It avoids the word \"unable\"."
+    ],
+    "answer": "It states the fault, the remedy and the date.",
+    "why": "يخبره ما الخلل وماذا يفعل ومتى."
+   }
+  ],
+  "words": [
+   {
+    "en": "rejected",
+    "ar": "مرفوض"
+   },
+   {
+    "en": "sound",
+    "ar": "سليم"
+   },
+   {
+    "en": "specific",
+    "ar": "محدد"
+   },
+   {
+    "en": "maintenance",
+    "ar": "صيانة"
+   },
+   {
+    "en": "reservation",
+    "ar": "تحفظ"
+   }
+  ]
+ },
+ "log": []
+}

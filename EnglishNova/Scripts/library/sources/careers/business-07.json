@@ -106,7 +106,7 @@
     "choices": [
      "She has called twice before.",
      "The machine is brand new.",
-     "The engineer came late."
+     "The engineer came two hours late."
     ],
     "answer": "She has called twice before.",
     "why": "هذه مكالمتها الثالثة عن المشكلة نفسها."
@@ -136,7 +136,7 @@
     "choices": [
      "He sends it in writing with his number.",
      "He speaks very quickly.",
-     "He blames his colleague."
+     "He blames a colleague for the first mistake."
     ],
     "answer": "He sends it in writing with his number.",
     "why": "أرسل الوعد مكتوبًا مع اسمه ورقمه المباشر."

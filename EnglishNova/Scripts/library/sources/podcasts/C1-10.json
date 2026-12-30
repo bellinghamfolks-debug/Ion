@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Paragraph About Rain",
+  "titleAr": "الفقرة التي عن المطر",
+  "lines": [
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "I've marked one passage, Leopold, and I suspect you know which.",
+    "ar": "وضعت علامة على مقطع واحد يا ليوبولد، وأظن أنك تعرف أيها."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "Not the rain.",
+    "ar": "ليس المطر."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "I'm afraid it's the rain.",
+    "ar": "للأسف إنه المطر."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "I spent eleven days on that paragraph. It's the best thing in the book.",
+    "ar": "أمضيت أحد عشر يومًا على تلك الفقرة. إنها أفضل ما في الكتاب."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "It may well be. That's rather the trouble with it. The heroine has just learned that her son is alive, and we stop to admire a gutter.",
+    "ar": "قد تكون كذلك فعلًا. وهذه مشكلتها إلى حد ما. علمت البطلة للتو أن ابنها حي، ونحن نتوقف لنتأمل مزرابًا."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "The gutter is her state of mind.",
+    "ar": "المزراب هو حالتها النفسية."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "It's yours. She wouldn't notice a gutter if it fell on her.",
+    "ar": "بل حالتك أنت. ما كانت لتلاحظ مزرابًا لو سقط عليها."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "That's a little brutal.",
+    "ar": "هذا قاسٍ قليلًا."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "Then let me put it another way. In every other scene I forget that you exist, which is the highest compliment I know. Here, I can hear you clearing your throat.",
+    "ar": "دعني أصغها بطريقة أخرى إذن. في كل مشهد آخر أنسى أنك موجود، وهذا أعلى مديح أعرفه. أما هنا فأسمعك تتنحنح."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "Couldn't one argue that the reader needs a pause at that point?",
+    "ar": "ألا يمكن القول إن القارئ يحتاج إلى وقفة عند تلك النقطة؟"
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "One could, and you'd be right about the pause. But a pause isn't necessarily a paragraph.",
+    "ar": "يمكن، وستكون محقًا بشأن الوقفة. لكن الوقفة ليست بالضرورة فقرة."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "What would you leave?",
+    "ar": "ماذا كنتِ ستُبقين؟"
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "The last line. \"It went on raining, as if nothing had happened.\"",
+    "ar": "السطر الأخير. «وظل المطر يهطل كأن شيئًا لم يحدث»."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "Eleven days, for nine words.",
+    "ar": "أحد عشر يومًا من أجل تسع كلمات."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "You couldn't have written them without the other two hundred. They did their work; they simply don't have to be there when the guests arrive.",
+    "ar": "ما كنت لتكتبها لولا المئتين الأخريات. لقد أدت عملها، وليس عليها أن تكون حاضرة حين يصل الضيوف."
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "I should like it noted that I'm agreeing under protest.",
+    "ar": "أود أن يُسجَّل أنني أوافق معترضًا."
+   },
+   {
+    "speaker": "Vivian",
+    "voice": "uk-female",
+    "text": "Noted. What will you do with the rest of the rain?",
+    "ar": "سُجّل. ماذا ستفعل ببقية المطر؟"
+   },
+   {
+    "speaker": "Leopold",
+    "voice": "us-male",
+    "text": "Keep it in a drawer. Some other poor woman may need it.",
+    "ar": "سأحفظه في درج. قد تحتاج إليه امرأة مسكينة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Vivian want to cut the paragraph?",
+    "choices": [
+     "It draws attention to the writer.",
+     "It contains factual errors.",
+     "It reveals the ending of the book too early."
+    ],
+    "answer": "It draws attention to the writer.",
+    "why": "قالت إنها تسمعه يتنحنح، أي أن الكاتب يظهر فيها."
+   },
+   {
+    "q": "How does she respond to the argument about a pause?",
+    "choices": [
+     "She accepts the need but not the length.",
+     "She denies that a pause is required.",
+     "She asks him to extend it."
+    ],
+    "answer": "She accepts the need but not the length.",
+    "why": "قالت إنه محق بشأن الوقفة لكنها ليست بالضرورة فقرة."
+   },
+   {
+    "q": "What does Leopold's last remark suggest?",
+    "choices": [
+     "He may use the text in another book.",
+     "He plans to give up writing.",
+     "He intends to keep the original version."
+    ],
+    "answer": "He may use the text in another book.",
+    "why": "قد تحتاج إليه بطلة أخرى في كتاب آخر."
+   }
+  ],
+  "words": [
+   {
+    "en": "passage",
+    "ar": "مقطع"
+   },
+   {
+    "en": "suspect",
+    "ar": "يظن"
+   },
+   {
+    "en": "compliment",
+    "ar": "مديح"
+   },
+   {
+    "en": "necessarily",
+    "ar": "بالضرورة"
+   },
+   {
+    "en": "under protest",
+    "ar": "معترضًا"
+   }
+  ]
+ },
+ "log": []
+}

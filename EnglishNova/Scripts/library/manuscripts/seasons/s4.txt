@@ -22,8 +22,8 @@ Lina: Because it's your voice this time, Ben. You've just told the whole town th
 Ben: Sold? To whom? | تُباع؟ لمن؟
 Lina: To the fishermen, according to you. And you said that they had paid you to keep quiet. | للصيادين على حد قولك. وقلتَ إنهم دفعوا لك كي تسكت.
 Narrator: Outside, a stone hits the wall of the studio, and somebody runs away. | في الخارج يصطدم حجر بجدار الاستوديو ويهرب أحدهم.
-?How could someone copy Omar's voice?|by using recordings of the show|by asking him to read a text|by calling the café many times|يتحدث عمر على الراديو كل مساء، ودقيقة واضحة تكفي.
-?What does Lina worry about?|People believe whatever they hear.|Nobody listens to the radio.|Omar speaks too quickly on air.|قالت إنهم وثقوا بما سمعوه هذه المرة أيضًا.
+?How could someone copy Omar's voice?|by using recordings of the show|by asking him to read a text|by calling him at the café many times|يتحدث عمر على الراديو كل مساء، ودقيقة واضحة تكفي.
+?What does Lina worry about?|People believe whatever they hear.|Nobody listens to the radio.|Omar speaks much too quickly on the air.|قالت إنهم وثقوا بما سمعوه هذه المرة أيضًا.
 ?What does the second message claim?|The school has been sold in secret.|The fishermen are all leaving the town.|The radio station is closing down.|بصوت بن: المدرسة تُباع للصيادين وقد دفعوا له ليسكت.
 +recording|تسجيل
 +customers|زبائن
@@ -88,7 +88,7 @@ Lina: Please don't close it because of me. | أرجوكِ لا تغلقيها ب
 Narrator: She stands up slowly, holding the back of the chair. | تنهض ببطء ممسكة بظهر الكرسي.
 Mrs. Reed: Harbor Radio will be silent for fourteen days. After that, we'll either have an answer or say goodbye. | سيصمت راديو الميناء أربعة عشر يومًا. بعدها إما أن يكون لدينا جواب أو نودعكم.
 ?How did Helen's mother recognize the false call?|The caller was too polite.|The caller asked for too much money.|The number was unknown to her.|قالت إن ابنتها لا تقول من فضلك أبدًا.
-?Why does Jack want the station closed?|It gives the liar more voices to copy.|It has become boring to listen to.|It costs the fishermen too much.|كل كلمة تُبث كلمة أخرى يمكن سرقتها.
+?Why does Jack want the station closed?|It gives the liar more voices to copy.|It has become boring to listen to.|It costs the fishermen too much every month.|كل كلمة تُبث كلمة أخرى يمكن سرقتها.
 ?What does Mrs. Reed promise?|a silence of two weeks|an apology to Helen|a new station next year|سيصمت الراديو أربعة عشر يومًا ثم يقررون.
 +fact|حقيقة
 +hung up|أغلق الخط
@@ -123,7 +123,7 @@ Narrator: Lina opens the notebook to a clean page and writes three names: Omar, 
 Lina: Everyone in the club has been attacked except me. Why not me? | هوجم كل أعضاء النادي إلا أنا. لماذا لم أهاجَم؟
 ?Why did Lina take out her suitcase?|to feel that she had a choice|to go home the same evening|to lend it to Mrs. Reed|قالت إنها أرادت فقط أن تعرف أنها تستطيع المغادرة.
 ?What did Ben notice about the messages?|There is no background sound.|There are mistakes in the grammar.|There is music behind the voices.|لا ثلاجة ولا ساعة ولا صنبور، كأنها من لا مكان.
-?What question does the episode end with?|why Lina's voice was never copied|how the machine learned to laugh|when the station will open again|هوجم الجميع إلا لينا، فتسأل عن السبب.
+?What question does the episode end with?|why Lina's voice was never copied|how the machine learned to laugh|when the radio station will open again|هوجم الجميع إلا لينا، فتسأل عن السبب.
 +suitcase|حقيبة سفر
 +umbrella|مظلة
 +headphones|سماعات رأس
@@ -156,7 +156,7 @@ Ben: Being hurt doesn't give him the right to hurt people. | كونه مجروح
 Mrs. Reed: No, it doesn't. But if we'd answered one letter out of seven, we might have been having a play tonight instead of a police matter. | لا، لا يعطيه. لكن لو رددنا على رسالة واحدة من سبع لكنا الليلة نقدم مسرحية بدل قضية للشرطة.
 Lina: There's an address. Hill Street, number four. | هناك عنوان. شارع هيل، رقم أربعة.
 ?What had the group done with the letters?|kept them without replying|thrown them into the sea|read them aloud on the air|وضعوها في صندوق كُتب عليه لاحقًا ولم يردوا.
-?What do Omar, Ben and Nora have in common?|Each had turned the boy away.|Each had asked for his play.|Each had written to Lina.|وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب.
+?What do Omar, Ben and Nora have in common?|Each had turned the boy away.|Each had asked for his play.|Each had written a letter to Lina.|وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب.
 ?Why wasn't Lina's voice copied?|She had once been kind to him.|She had never been on the radio.|She had a very difficult accent.|كانت الوحيدة التي ألقت عليه التحية.
 +handwriting|خط اليد
 +sound effects|مؤثرات صوتية
@@ -189,7 +189,7 @@ Mrs. Reed: He waited thirty-six years to say so. I wouldn't recommend it. | ان
 Toby: Are you going to call the police? | هل ستتصلان بالشرطة؟
 Lina: That's for Omar and Ben to decide, and for your mother to know first. But there's something only you can do. | هذا قرار عمر وبن، وعلى أمك أن تعرف أولًا. لكن هناك شيئًا لا يستطيع أحد غيرك فعله.
 ?How does Lina begin the conversation?|by apologizing to Toby|by threatening to call the police|by asking for the program|اعتذرت له لأنهم لم يردوا على رسائله.
-?Why did Toby continue after the first message?|He enjoyed being heard at last.|He was paid by three boys.|He wanted Omar to lose money.|كانت البلدة كلها تستمع إلى شيء صنعه لأول مرة.
+?Why did Toby continue after the first message?|He enjoyed being heard at last.|He was paid by three boys.|He wanted Omar to lose all his listeners.|كانت البلدة كلها تستمع إلى شيء صنعه لأول مرة.
 ?What does Mrs. Reed's story teach Toby?|It is better to admit a mistake quickly.|It is easy to repair an old switch.|It is wise to wait until people forget.|انتظر السيد كرين ستًا وثلاثين سنة ليعترف، وهي لا تنصح بذلك.
 +army|جيش
 +apology|اعتذار
@@ -257,8 +257,8 @@ Lina: How long did you say I had before the train? | كم قلتَ بقي على
 Omar: Two hours. | ساعتان.
 Lina: That's plenty. Get your coats, everybody. | هذا كثير. أحضروا معاطفكم جميعًا.
 ?Why is Lina going to London?|to study radio|to look for Toby's family|to sell the notebook|قُبلت في مدرسة الإذاعة هناك.
-?What did Toby tell the children?|to check instead of simply trusting|to avoid talking to strangers|to learn how to copy voices|قال لهم ألا يثقوا بل يتحققوا.
-?What is mysterious about the bell?|The tower is locked and Ben has the key.|The bell was sold the year before.|The bell has never rung on a Tuesday.|البرج مقفل ومعه المفتاح الوحيد وهو واقف معهم.
+?What did Toby tell the children?|to check instead of simply trusting|to avoid talking to people they don't know|to learn how to copy voices|قال لهم ألا يثقوا بل يتحققوا.
+?What is mysterious about the bell?|The tower is locked and Ben has the key.|The bell was sold the year before.|The bell has never once been rung on a Tuesday.|البرج مقفل ومعه المفتاح الوحيد وهو واقف معهم.
 +provide|يوفر
 +trained|درّب
 +gains|يستفيد

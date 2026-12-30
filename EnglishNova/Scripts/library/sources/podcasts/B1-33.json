@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Grandma's Kitchen Drawer",
+  "titleAr": "درج مطبخ الجدة",
+  "lines": [
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "We've got one weekend to empty the house, and you've been holding that spoon for ten minutes.",
+    "ar": "لدينا عطلة أسبوع واحدة لإفراغ البيت، وأنت تمسك تلك الملعقة منذ عشر دقائق."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "She stirred everything with it. Look, it's shorter on one side.",
+    "ar": "كانت تحرك بها كل شيء. انظري، إنها أقصر من جانب."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "Sixty years of soup.",
+    "ar": "ستون سنة من الشوربة."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "We ate that side of the spoon, Clare.",
+    "ar": "لقد أكلنا ذلك الجانب من الملعقة يا كلير."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "Keep it, then. But we can't keep everything. What about the piano?",
+    "ar": "احتفظ بها إذن. لكن لا يمكننا الاحتفاظ بكل شيء. ماذا عن البيانو؟"
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "Neither of us can play.",
+    "ar": "لا أحد منا يعزف."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "The school down the road might want it.",
+    "ar": "قد ترغب فيه المدرسة القريبة."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "She'd like that. She always said that it was lonely.",
+    "ar": "كانت ستحب ذلك. كانت تقول دائمًا إنه وحيد."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "And there are eleven coats.",
+    "ar": "وهناك أحد عشر معطفًا."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "Give them away while it's still cold. Somebody might need one tonight.",
+    "ar": "لنتبرع بها ما دام الجو باردًا. قد يحتاج أحد إلى واحد منها الليلة."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "Wait, there's something in this pocket. It's a shopping list.",
+    "ar": "مهلًا، هناك شيء في هذا الجيب. إنها قائمة مشتريات."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "What does it say?",
+    "ar": "ماذا تقول؟"
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "\"Eggs. Flour. Lemons. Call Matt, he sounded tired.\"",
+    "ar": "«بيض. طحين. ليمون. اتصلي بمات، بدا صوته متعبًا»."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "She did call. I remember. She talked about lemons for half an hour.",
+    "ar": "لقد اتصلت فعلًا. أتذكر. تحدثت عن الليمون نصف ساعة."
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "You take the list. I'd like the one thing that nobody will understand.",
+    "ar": "خذ أنت القائمة. وأنا أريد الشيء الوحيد الذي لن يفهمه أحد."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "Which is?",
+    "ar": "وما هو؟"
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "The kitchen door. It has got all our birthdays on it, in pencil.",
+    "ar": "باب المطبخ. عليه كل أعياد ميلادنا بقلم الرصاص."
+   },
+   {
+    "speaker": "Matt",
+    "voice": "us-male",
+    "text": "How are you going to explain a door to the bus driver?",
+    "ar": "كيف ستشرحين بابًا لسائق الحافلة؟"
+   },
+   {
+    "speaker": "Clare",
+    "voice": "uk-female",
+    "text": "I'll tell him that it's a long story, and that I got off before the end.",
+    "ar": "سأقول له إنها قصة طويلة وإنني نزلت قبل نهايتها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is the spoon special?",
+    "choices": [
+     "It is worn from years of use.",
+     "It is made of silver.",
+     "It was a present on her wedding day."
+    ],
+    "answer": "It is worn from years of use.",
+    "why": "قصرت من جانب بعد ستين سنة من التحريك."
+   },
+   {
+    "q": "What will probably happen to the piano?",
+    "choices": [
+     "A school will receive it.",
+     "Clare will learn to play it.",
+     "It will be sold."
+    ],
+    "answer": "A school will receive it.",
+    "why": "قالت كلير إن المدرسة القريبة قد ترغب فيه."
+   },
+   {
+    "q": "What did the shopping list reveal?",
+    "choices": [
+     "Their grandmother had worried about Matt.",
+     "She had forgotten to buy lemons.",
+     "She had hidden some money."
+    ],
+    "answer": "Their grandmother had worried about Matt.",
+    "why": "كتبت أن تتصل بمات لأن صوته بدا متعبًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "empty",
+    "ar": "يفرغ"
+   },
+   {
+    "en": "stirred",
+    "ar": "حرّك"
+   },
+   {
+    "en": "lonely",
+    "ar": "وحيد"
+   },
+   {
+    "en": "give them away",
+    "ar": "نتبرع بها"
+   },
+   {
+    "en": "pocket",
+    "ar": "جيب"
+   }
+  ]
+ },
+ "log": []
+}

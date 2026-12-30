@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Four in the Morning",
+  "titleAr": "الرابعة فجرًا",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Beatrice, you've worked nights in a hospital for nineteen years. What's four in the morning like?",
+    "ar": "بياتريس، أنتِ تعملين ليلًا في المستشفى منذ تسع عشرة سنة. كيف تبدو الرابعة فجرًا؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "It's the longest hour of the day. Everything that people have been avoiding comes and sits on the bed.",
+    "ar": "إنها أطول ساعة في اليوم. كل ما كان الناس يتجنبونه يأتي ويجلس على السرير."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "And they call you.",
+    "ar": "فيستدعونك."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "They ask for water. Nobody's really thirsty at that time.",
+    "ar": "يطلبون الماء. لا أحد عطشان حقًا في ذلك الوقت."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "What do they want, then?",
+    "ar": "ماذا يريدون إذن؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "To hear another voice. So I bring the water, and I sit down, even if it's only for a minute.",
+    "ar": "أن يسمعوا صوتًا آخر. فأحضر الماء وأجلس ولو دقيقة واحدة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "What do you say to them?",
+    "ar": "ماذا تقولين لهم؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Very little. When I was young, I used to say, \"Don't worry.\" It's a useless sentence.",
+    "ar": "القليل جدًا. في صغري كنت أقول «لا تقلق». إنها جملة بلا فائدة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Why useless?",
+    "ar": "لماذا بلا فائدة؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "It closes the door. Now I say, \"It's a long night, isn't it?\" And they start talking.",
+    "ar": "لأنها تغلق الباب. الآن أقول: «إنها ليلة طويلة، أليس كذلك؟» فيبدؤون بالكلام."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "About their illness?",
+    "ar": "عن مرضهم؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Hardly ever. They talk about a dog, or a brother they haven't called. One man taught me to make pickles.",
+    "ar": "نادرًا جدًا. يتحدثون عن كلب أو أخ لم يتصلوا به. علمني رجل صنع المخللات."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Is your voice different at night?",
+    "ar": "هل يختلف صوتك ليلًا؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Lower and slower. If I hurry, they feel that they're a problem.",
+    "ar": "أخفض وأبطأ. إن استعجلت شعروا بأنهم مشكلة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "And who listens to you, when you get home?",
+    "ar": "ومن يصغي إليك حين تعودين إلى البيت؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "My husband. He makes me toast and asks nothing. After nineteen years, he knows that I'll start when I'm ready.",
+    "ar": "زوجي. يعد لي الخبز المحمص ولا يسأل شيئًا. بعد تسع عشرة سنة يعرف أنني سأبدأ حين أكون مستعدة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Did you ever make the pickles?",
+    "ar": "هل صنعتِ المخللات يومًا؟"
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Every autumn. They're awful. I'd never change the recipe.",
+    "ar": "كل خريف. إنها سيئة جدًا. ولن أغير الوصفة أبدًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why do patients ask for water at night?",
+    "choices": [
+     "They want some company.",
+     "The rooms are too hot.",
+     "The medicine makes them thirsty."
+    ],
+    "answer": "They want some company.",
+    "why": "قالت إنهم يريدون أن يسمعوا صوتًا آخر."
+   },
+   {
+    "q": "What is wrong with saying \"Don't worry\"?",
+    "choices": [
+     "It stops the person from talking.",
+     "It is not polite enough.",
+     "It is hard to understand in a second language."
+    ],
+    "answer": "It stops the person from talking.",
+    "why": "قالت It closes the door."
+   },
+   {
+    "q": "Why won't she change the pickle recipe?",
+    "choices": [
+     "It reminds her of a patient.",
+     "It has won several prizes.",
+     "Her husband likes it."
+    ],
+    "answer": "It reminds her of a patient.",
+    "why": "علمها إياها أحد المرضى فاحتفظت بها كما هي."
+   }
+  ],
+  "words": [
+   {
+    "en": "avoiding",
+    "ar": "يتجنب"
+   },
+   {
+    "en": "thirsty",
+    "ar": "عطشان"
+   },
+   {
+    "en": "useless",
+    "ar": "بلا فائدة"
+   },
+   {
+    "en": "hurry",
+    "ar": "يستعجل"
+   },
+   {
+    "en": "recipe",
+    "ar": "وصفة"
+   }
+  ]
+ },
+ "log": []
+}

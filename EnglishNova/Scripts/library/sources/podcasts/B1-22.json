@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Two Parked Cars",
+  "titleAr": "سيارتان متوقفتان",
+  "lines": [
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Police information line. What would you like to report?",
+    "ar": "خط معلومات الشرطة. عمّ تريد الإبلاغ؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "An accident between two cars. Both of them were parked.",
+    "ar": "حادث بين سيارتين. كانتا كلتاهما متوقفتين."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Both parked? Then who was driving?",
+    "ar": "كلتاهما متوقفتان؟ من كان يقود إذن؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "Nobody. That's what makes it interesting.",
+    "ar": "لا أحد. هذا ما يجعله مثيرًا للاهتمام."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Please start at the beginning, sir.",
+    "ar": "ابدأ من البداية من فضلك يا سيدي."
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "At about eight o'clock, I parked on Hill Road, and I went into the bakery.",
+    "ar": "في نحو الثامنة أوقفت سيارتي في طريق هيل ودخلت المخبز."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Was your handbrake on?",
+    "ar": "هل كانت فرامل اليد مشدودة؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "It was. The red van above me wasn't so careful.",
+    "ar": "نعم. أما الشاحنة الحمراء التي فوقي فلم تكن بهذا الحرص."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Above you? You mean higher up the hill?",
+    "ar": "فوقك؟ تقصد في أعلى التل؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "Yes. While I was paying, it started to roll. It rolled past the church, very slowly.",
+    "ar": "نعم. بينما كنت أدفع بدأت تتدحرج. مرت بالكنيسة ببطء شديد."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Did you see this yourself?",
+    "ar": "هل رأيت ذلك بنفسك؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "No, the baker did. I only heard the bang, but she'll speak to you.",
+    "ar": "لا، الخبازة رأته. أنا سمعت الدوي فقط، لكنها ستتحدث إليكم."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Was anybody hurt?",
+    "ar": "هل أصيب أحد؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "Only my back light, and a birthday cake in the van.",
+    "ar": "مصباح سيارتي الخلفي فقط، وكعكة عيد ميلاد في الشاحنة."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "Have you moved either vehicle?",
+    "ar": "هل حركت أيًا من المركبتين؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "No, and I've written down the number and the time.",
+    "ar": "لا، وقد دونت رقم اللوحة والوقت."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-female",
+    "text": "You've done everything right. Is the driver of the van there now?",
+    "ar": "لقد فعلت كل شيء كما ينبغي. هل سائق الشاحنة موجود الآن؟"
+   },
+   {
+    "speaker": "Mr. Banks",
+    "voice": "uk-male",
+    "text": "He's just arrived. He's looking at the place where his van used to be.",
+    "ar": "وصل للتو. إنه ينظر إلى المكان الذي كانت فيه شاحنته."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What caused the accident?",
+    "choices": [
+     "The van rolled downhill.",
+     "Mr. Banks drove too fast.",
+     "The road was icy."
+    ],
+    "answer": "The van rolled downhill.",
+    "why": "لم تكن فرامل الشاحنة مشدودة فتدحرجت."
+   },
+   {
+    "q": "Who saw it happen?",
+    "choices": [
+     "the baker",
+     "Mr. Banks",
+     "the officer"
+    ],
+    "answer": "the baker",
+    "why": "قال إن الخبازة رأته وهو سمع الدوي فقط."
+   },
+   {
+    "q": "What did Mr. Banks do correctly?",
+    "choices": [
+     "He noted the details and moved nothing.",
+     "He repaired the light himself.",
+     "He argued with the other driver."
+    ],
+    "answer": "He noted the details and moved nothing.",
+    "why": "دوّن الرقم والوقت ولم يحرك المركبتين."
+   }
+  ],
+  "words": [
+   {
+    "en": "report",
+    "ar": "يبلغ عن"
+   },
+   {
+    "en": "parked",
+    "ar": "متوقف"
+   },
+   {
+    "en": "roll",
+    "ar": "يتدحرج"
+   },
+   {
+    "en": "bang",
+    "ar": "دوي"
+   },
+   {
+    "en": "vehicle",
+    "ar": "مركبة"
+   }
+  ]
+ },
+ "log": []
+}

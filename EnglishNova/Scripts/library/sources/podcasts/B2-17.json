@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Which Tuesday?",
+  "titleAr": "أي ثلاثاء؟",
+  "lines": [
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "Mr. Cobb, it's Leigh Sanders from the paper. I'm just checking the facts before we print.",
+    "ar": "سيد كوب، معك لي ساندرز من الصحيفة. أتحقق من الوقائع فقط قبل الطباعة."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "Of course. Ask away.",
+    "ar": "بالطبع. تفضلي بالسؤال."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "You told me that the factory gate was open on Tuesday the fourth.",
+    "ar": "قلت لي إن بوابة المصنع كانت مفتوحة يوم الثلاثاء الرابع."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "On the Tuesday, yes. Or thereabouts.",
+    "ar": "يوم الثلاثاء، نعم. أو نحو ذلك."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "I'm sorry, \"thereabouts\"? In my recording, you say, \"I'm certain, because it was my birthday.\"",
+    "ar": "عفوًا، «نحو ذلك»؟ في تسجيلي تقول: «أنا متأكد لأنه كان عيد ميلادي»."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "It might have been the day after my birthday.",
+    "ar": "ربما كان اليوم التالي لعيد ميلادي."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "That would be Wednesday the fifth. Did you see the open gate yourself on that day?",
+    "ar": "سيكون ذلك الأربعاء الخامس. هل رأيت البوابة المفتوحة بنفسك في ذلك اليوم؟"
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "Well, I was given to understand that it was open.",
+    "ar": "حسنًا، فُهم لي أنها كانت مفتوحة."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "By whom?",
+    "ar": "ممن؟"
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "People were talking.",
+    "ar": "كان الناس يتحدثون."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "I need to be careful here. Last week you were a witness, and now you seem to be repeating what others said.",
+    "ar": "عليّ أن أكون دقيقة هنا. الأسبوع الماضي كنت شاهدًا، ويبدو الآن أنك تكرر ما قاله آخرون."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "Does it make a difference? The gate was open!",
+    "ar": "وما الفرق؟ كانت البوابة مفتوحة!"
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "It makes all the difference. A man may lose his job over that gate.",
+    "ar": "الفرق كبير جدًا. قد يفقد رجل وظيفته بسبب تلك البوابة."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "I didn't know that.",
+    "ar": "لم أكن أعرف ذلك."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "So let me ask you once more. What did you see with your own eyes?",
+    "ar": "دعني أسألك إذن مرة أخرى. ماذا رأيت بعينيك؟"
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "A truck. Coming out. That's all, if I'm honest.",
+    "ar": "شاحنة تخرج. هذا كل شيء إن كنت صادقًا."
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "Thank you. That's what I'll write: a truck, coming out, and no gate.",
+    "ar": "شكرًا. هذا ما سأكتبه: شاحنة تخرج، ولا ذكر للبوابة."
+   },
+   {
+    "speaker": "Mr. Cobb",
+    "voice": "us-male",
+    "text": "It isn't much of a story now, is it?",
+    "ar": "لم تعد قصة تُذكر الآن، أليس كذلك؟"
+   },
+   {
+    "speaker": "Leigh",
+    "voice": "uk-female",
+    "text": "No. It's a true one, and there's a small market for those.",
+    "ar": "لا. لكنها قصة حقيقية، ولهذه سوق صغيرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes Leigh suspicious?",
+    "choices": [
+     "His account differs from the recording.",
+     "He refuses to give his full name.",
+     "He asks to be paid for the story."
+    ],
+    "answer": "His account differs from the recording.",
+    "why": "كان متأكدًا في التسجيل ثم قال «أو نحو ذلك»."
+   },
+   {
+    "q": "What does \"I was given to understand\" reveal?",
+    "choices": [
+     "He heard it from other people.",
+     "He saw everything very clearly.",
+     "He received written permission."
+    ],
+    "answer": "He heard it from other people.",
+    "why": "العبارة تعني أن غيره أخبره ولم يرَ بنفسه."
+   },
+   {
+    "q": "Why does accuracy matter in this case?",
+    "choices": [
+     "A person's job is at risk.",
+     "The newspaper is losing readers.",
+     "The factory is about to close."
+    ],
+    "answer": "A person's job is at risk.",
+    "why": "قالت إن رجلًا قد يفقد وظيفته بسبب تلك البوابة."
+   }
+  ],
+  "words": [
+   {
+    "en": "certain",
+    "ar": "متأكد"
+   },
+   {
+    "en": "witness",
+    "ar": "شاهد"
+   },
+   {
+    "en": "repeating",
+    "ar": "يكرر"
+   },
+   {
+    "en": "make a difference",
+    "ar": "يُحدث فرقًا"
+   },
+   {
+    "en": "honest",
+    "ar": "صادق"
+   }
+  ]
+ },
+ "log": []
+}

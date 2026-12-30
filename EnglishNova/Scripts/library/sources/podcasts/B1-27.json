@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "There's a Hair in My Soup",
+  "titleAr": "شعرة في شوربتي",
+  "lines": [
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "Don't look now, but there's a hair in my soup.",
+    "ar": "لا تنظر الآن، لكن هناك شعرة في شوربتي."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Is it yours?",
+    "ar": "هل هي شعرتك؟"
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "It's gray and curly, Peter.",
+    "ar": "إنها رمادية ومجعدة يا بيتر."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "It isn't mine. I haven't got any. Shall I call the manager?",
+    "ar": "ليست لي. لا شعر لدي. هل أستدعي المدير؟"
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "No! It's our anniversary. I don't want a war.",
+    "ar": "لا! إنها ذكرى زواجنا. لا أريد حربًا."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "You don't have to eat it, either.",
+    "ar": "لست مضطرة إلى أكلها أيضًا."
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "Excuse me. The soup tastes wonderful, but I'm afraid something has fallen into it.",
+    "ar": "عفوًا. طعم الشوربة رائع، لكن يبدو أن شيئًا سقط فيها للأسف."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "us-male",
+    "text": "Oh! I'm terribly sorry, madam. I'll change it immediately.",
+    "ar": "آه! أنا آسف جدًا يا سيدتي. سأغيرها فورًا."
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "Thank you. There's no hurry.",
+    "ar": "شكرًا. لا داعي للعجلة."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "That was very smooth. You began with something nice.",
+    "ar": "كان ذلك بارعًا. بدأتِ بشيء لطيف."
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "And I said \"something has fallen\", not \"you have dropped\". Nobody likes to be pointed at.",
+    "ar": "وقلت «شيء سقط» لا «أنتم أسقطتم». لا أحد يحب أن يُشار إليه بالإصبع."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "I would've stood on a chair.",
+    "ar": "أنا كنت سأقف على كرسي."
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "You did, in 2009. We can't go back to that restaurant.",
+    "ar": "فعلت ذلك عام 2009. لا نستطيع العودة إلى ذلك المطعم."
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "us-male",
+    "text": "Here's your new soup, madam, and the chef has sent two desserts, with his apologies.",
+    "ar": "هذه شوربتك الجديدة يا سيدتي، وقد أرسل الطاهي حلويين مع اعتذاره."
+   },
+   {
+    "speaker": "Olga",
+    "voice": "us-female",
+    "text": "How kind! Please thank him.",
+    "ar": "يا للطف! اشكره من فضلك."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "What does he look like, this chef?",
+    "ar": "كيف شكل هذا الطاهي؟"
+   },
+   {
+    "speaker": "Waiter",
+    "voice": "us-male",
+    "text": "He's coming to say hello, sir. The tall man with the gray, curly beard.",
+    "ar": "إنه قادم ليلقي التحية يا سيدي. الرجل الطويل ذو اللحية الرمادية المجعدة."
+   },
+   {
+    "speaker": "Peter",
+    "voice": "uk-male",
+    "text": "Ah. Mystery solved.",
+    "ar": "آه. حُل اللغز."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Olga begin her complaint?",
+    "choices": [
+     "with something positive",
+     "with a demand for money",
+     "with a loud voice"
+    ],
+    "answer": "with something positive",
+    "why": "بدأت بأن طعم الشوربة رائع."
+   },
+   {
+    "q": "Why does she say \"something has fallen into it\"?",
+    "choices": [
+     "to avoid blaming anyone",
+     "because she isn't sure what it is",
+     "because the waiter is new"
+    ],
+    "answer": "to avoid blaming anyone",
+    "why": "قالت إن لا أحد يحب أن يُشار إليه بالإصبع."
+   },
+   {
+    "q": "Where did the hair come from?",
+    "choices": [
+     "the chef's beard",
+     "Peter's head",
+     "the waiter's jacket"
+    ],
+    "answer": "the chef's beard",
+    "why": "لحيته رمادية ومجعدة كالشعرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "curly",
+    "ar": "مجعد"
+   },
+   {
+    "en": "manager",
+    "ar": "مدير"
+   },
+   {
+    "en": "immediately",
+    "ar": "فورًا"
+   },
+   {
+    "en": "dropped",
+    "ar": "أسقط"
+   },
+   {
+    "en": "apologies",
+    "ar": "اعتذار"
+   }
+  ]
+ },
+ "log": []
+}

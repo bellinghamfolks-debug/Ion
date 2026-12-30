@@ -106,7 +106,7 @@
     "choices": [
      "She comes from a very old city.",
      "She has read about this one.",
-     "She prefers modern buildings."
+     "She prefers tall modern buildings."
     ],
     "answer": "She comes from a very old city.",
     "why": "قالت إنها من حلب، وهي مدينة قديمة."
@@ -126,7 +126,7 @@
     "choices": [
      "It was about money, not beauty.",
      "It was written on paper.",
-     "It was too expensive."
+     "It was much too expensive to copy."
     ],
     "answer": "It was about money, not beauty.",
     "why": "يمزح لأن العلامة كانت لحساب الأجر لا للفن."

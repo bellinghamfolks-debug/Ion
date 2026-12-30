@@ -65,7 +65,7 @@ Officer: Your English is good already. Enjoy your stay. | لغتك الإنجل�
 >You have just landed in a new country; the tutor is the passport officer and asks why you came and where you will stay.
 ?What must Rasha do with her water?|drink it or leave it|put it in her bag|give it to the officer|خيّرها الحارس بين شربها وتركها.
 ?Why has she come to the country?|to learn a language|to visit her family|to look for work|قالت إنها جاءت لدراسة الإنجليزية ستة أسابيع.
-?Where will she live?|with a family|in a hotel|at a school|ستقيم مع عائلة في بريستول.
+?Where will she live?|with a family|in a hotel|in a room at the school|ستقيم مع عائلة في بريستول.
 ?What shows that she plans to leave?|her return ticket|her passport|the address|قالت إن معها تذكرة عودة في التاسع من أغسطس.
 +tray|صينية
 +liquids|سوائل
@@ -181,8 +181,8 @@ Local: It is. I'd walk fast if I were you. | نعم. لو كنت مكانك لأ
 >You are lost in a small town and need the train station; the tutor is a local who gives directions quickly.
 ?What has Nabil been doing since lunch?|getting lost|buying fish|waiting for a friend|قال إنه يدور في دوائر منذ الغداء.
 ?What mistake does he almost make?|turning left at the second street|passing the school|crossing at the wrong place|ظن أن الشارع على اليسار فصححت له أنه على اليمين.
-?What will tell him he has reached the school?|the sound of children|the smell of fish|a set of wide steps|قالت إن ضوضاء المدرسة لا تفوته في الثالثة.
-?Why should he hurry?|The library closes early today.|It is going to rain.|The market is closing.|تغلق المكتبة في الرابعة أيام الجمعة، واليوم جمعة.
+?What will tell him he has reached the school?|the sound of children|the smell of fresh bread|a set of wide steps|قالت إن ضوضاء المدرسة لا تفوته في الثالثة.
+?Why should he hurry?|The library closes early today.|It is going to rain in ten minutes.|The market is closing.|تغلق المكتبة في الرابعة أيام الجمعة، واليوم جمعة.
 +direction|اتجاه
 +circles|دوائر
 +market|سوق
@@ -259,7 +259,7 @@ Anwar: I can't see the screen, so I always do the math. Which one's for my mothe
 >You are buying a present and want to know the price, the color and the return rules before you pay; the tutor is the seller.
 ?What kind of present does Anwar want?|something warm and soft|something made of gold|something cheap|زوجته تحب الصوف غير الخشن.
 ?How does the seller persuade him to buy two?|She mentions his mother.|She lowers the price by half.|She says they are the last ones.|قالت مازحة إنه قد تكون له أم.
-?Why does he ask for the total first?|He wants to check it himself.|He has little cash.|He is in a hurry.|لا يرى الشاشة، لذلك يحسب المبلغ قبل الدفع.
+?Why does he ask for the total first?|He wants to check it himself.|He has little cash.|He is in a hurry to catch his bus.|لا يرى الشاشة، لذلك يحسب المبلغ قبل الدفع.
 ?What does his wife need to exchange the scarf?|the receipt|the wrapping paper|his card|الاستبدال خلال ثلاثين يومًا مع الإيصال.
 +wool|صوف
 +scratchy|خشن على الجلد
@@ -297,9 +297,9 @@ Clerk: A driver will bring it. He'll recognize it by the squeak. | سيحضره�
 *case number|رقم البلاغ
 >Your suitcase has not arrived and you have an important event tomorrow; the tutor works at the lost luggage desk.
 ?Where is the suitcase now?|probably in Madrid|on the second plane|at the hotel|مُسحت في مدريد ولم تلحق بالطائرة الثانية.
-?Why is there a ribbon on the handle?|Sahar uses touch to find the bag.|The handle is broken.|The airline put it there.|قالت إنه يساعدها على إيجاد الحقيبة باللمس.
+?Why is there a ribbon on the handle?|Sahar uses touch to find the bag.|The handle broke on her last flight.|The airline put it there.|قالت إنه يساعدها على إيجاد الحقيبة باللمس.
 ?What should she do if she buys a suit tonight?|keep the proof of payment|bring it to the airport|ask the hotel to pay|تحتاج إلى الإيصالات حتى تعوضها الشركة.
-?How will she get her suitcase?|It will be delivered to her.|She must collect it at six.|A friend will bring it.|سيحضرها سائق إلى الفندق.
+?How will she get her suitcase?|It will be delivered to her.|She must collect it at six.|A friend will bring it at night.|سيحضرها سائق إلى الفندق.
 +belt|سير الأمتعة
 +suitcase|حقيبة سفر
 +tag|بطاقة الحقيبة
@@ -335,9 +335,9 @@ Majed: Ask them to call me early, and to tell the crew in Jeddah: an arm, please
 *I'll be fine on my own|سأتدبر أمري وحدي
 *when it's time to board|عندما يحين وقت الصعود
 >You are a blind traveler at an airport and the helper has brought a wheelchair you do not need; the tutor is the helper.
-?Why did Trish bring a wheelchair?|She had not been told what he needed.|Majed had asked for one.|The gate was very far.|لم يُذكر لها إلا أنه يحتاج إلى مساعدة.
+?Why did Trish bring a wheelchair?|She had not been told what he needed.|Majed had asked for one.|The gate was very far from the entrance.|لم يُذكر لها إلا أنه يحتاج إلى مساعدة.
 ?Which of these does Majed not need to be told about?|turns|steps|narrow doors|قال إنه يحس بالانعطافات من ذراعها.
-?What annoys him when he travels with a helper?|People speak to the helper about him.|Helpers walk too slowly.|Nobody offers him a window seat.|يسأل الناس المرافق عنه وهو واقف أمامهم.
+?What annoys him when he travels with a helper?|People speak to the helper about him.|Helpers walk too slowly.|Nobody ever offers him a seat by the window.|يسأل الناس المرافق عنه وهو واقف أمامهم.
 ?What does he ask Trish to do before she leaves?|show him two important places|carry his bag to the plane|call his family in Jeddah|طلب أن تدله على دورة المياه ومكتب البوابة.
 +wheelchair|كرسي متحرك
 +assistance|مساعدة
@@ -374,9 +374,9 @@ Dalia: I'd be glad to, on one condition: we find his mark before the cake. | ي�
 *Would you care to join us?|هل تود الانضمام إلينا؟
 *on one condition|بشرط واحد
 >You are on a walking tour and start talking to a stranger from another country; the tutor is the stranger.
-?Why isn't Dalia easily amazed by old walls?|She comes from a very old city.|She has read about this one.|She prefers modern buildings.|قالت إنها من حلب، وهي مدينة قديمة.
+?Why isn't Dalia easily amazed by old walls?|She comes from a very old city.|She has read about this one.|She prefers tall modern buildings.|قالت إنها من حلب، وهي مدينة قديمة.
 ?What was the purpose of the mark on the stone?|to make sure a worker was paid|to decorate the building|to show the date|كان البنّاء يوقّع حجارته ليأخذ أجرها.
-?What does Bruce mean by calling it an invoice?|It was about money, not beauty.|It was written on paper.|It was too expensive.|يمزح لأن العلامة كانت لحساب الأجر لا للفن.
+?What does Bruce mean by calling it an invoice?|It was about money, not beauty.|It was written on paper.|It was much too expensive to copy.|يمزح لأن العلامة كانت لحساب الأجر لا للفن.
 ?What suggests that the mason stayed a long time?|His mark is also on the bridge.|The guide has found his name in a book.|The wall took twenty years.|وجود العلامة نفسها على الجسر يدل على سنوات من العمل.
 +palm|راحة اليد
 +originally|في الأصل

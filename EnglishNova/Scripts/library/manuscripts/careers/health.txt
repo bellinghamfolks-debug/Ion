@@ -141,7 +141,7 @@ Mrs. Amin: My father did. That's on page two. | أبي كان لديه. ذلك �
 >You are a nurse filling in a form for a new patient; the tutor is the patient and forgets to mention something important.
 ?What makes the nurse's work easier?|She brought a written list.|Her son came with her.|She speaks very slowly.|أحضرت قائمة كتبها ابنها.
 ?What must the clinic never give her?|penicillin|ginger tea|blood pressure tablets|لديها حساسية من البنسلين.
-?Why does the nurse ask about tea and herbs?|They may matter for her treatment.|He wants to make her a drink.|The form is not finished.|قال Everything counts، فالأعشاب قد تهم الطبيب مع الأدوية.
+?Why does the nurse ask about tea and herbs?|They may matter for her treatment.|He wants to make her a drink.|One part of her form is not finished yet.|قال Everything counts، فالأعشاب قد تهم الطبيب مع الأدوية.
 ?Who in her family had heart problems?|her father|her son|her mother|قالت My father did.
 +illnesses|أمراض
 +blood pressure|ضغط الدم
@@ -179,7 +179,7 @@ Sophie: I lie still, it's noisy, nothing hurts, and I've got a ball if I'm scare
 *tell me in your own words|أخبرني بكلماتك
 >You must explain a medical scan in simple English to a nervous patient; the tutor is the patient who asks many questions.
 ?What did Sophie's aunt get right?|The machine is noisy.|The machine moves around you.|The scan is painful.|قال الطبيب إنها محقة إلى النصف: الصوت عالٍ لكن لا شيء يدور.
-?Why must she stay still?|to keep the pictures clear|to protect her knee|to save time|الحركة تجعل الصور غير واضحة.
+?Why must she stay still?|to keep the pictures clear|to protect her knee|to let the machine work faster|الحركة تجعل الصور غير واضحة.
 ?How can she stop the scan?|by squeezing a ball|by lifting her hand|by calling her aunt|تضغط الكرة المطاطية فيتوقفون فورًا.
 ?What does the doctor need to check now?|the metal in her wrist|the date of the scan|the pain in her knee|أخبرته بوجود صفيحة معدنية في معصمها، والجهاز يستخدم مغناطيسًا قويًا.
 +magnet|مغناطيس
@@ -218,7 +218,7 @@ Farida: Then go! And congratulations! | انطلق إذن! ومبارك لكما
 *I could walk with you|يمكنني أن أمشي معك
 >You work in a large hospital and a blind visitor asks you for directions; the tutor is the visitor.
 ?Why does Farida stop talking about the green line?|The visitor cannot see it.|The line has been removed.|It leads to another ward.|رأت العصا فأدركت أن الخط الملون لا يفيده.
-?How will the visitor know when to turn?|The floor will feel different.|He will hear the fountain.|Someone will call him.|تتغير الأرضية من حجر إلى سجاد.
+?How will the visitor know when to turn?|The floor will feel different.|He will hear the fountain.|Someone will call him from the desk.|تتغير الأرضية من حجر إلى سجاد.
 ?Which lift should he use?|the one on the left|the one on the right|either of them|المصعد الأيسر ناطق، والأيمن صامت.
 ?Why does he want to go alone?|He wants to manage the way himself.|Farida is still working.|He is in a bad mood.|قال I'd like to try it alone مع شكره لها على لطفها.
 +ward|جناح في مستشفى
@@ -295,9 +295,9 @@ Reem: And a rubber band on the box, please, so I know which one it is. | وضع 
 *What should I do if I forget one?|ماذا أفعل إذا نسيت واحدًا؟
 *Call me if it isn't clear.|اتصل بي إن لم يكن واضحًا.
 >You are at a pharmacy and want to understand every word on a label; the tutor is the pharmacist. This is language practice only.
-?What does "twice a day" mean on the label?|at two separate times|two tablets together|every two days|أوضح الصيدلي أنها تعني وقتين منفصلين كالفطور والعشاء.
+?What does "twice a day" mean on the label?|at two separate times|two tablets at the same time|every two days|أوضح الصيدلي أنها تعني وقتين منفصلين كالفطور والعشاء.
 ?What does "complete the course" tell a patient?|to finish the whole box|to stop when better|to come back in three days|تعني إنهاء العلبة كلها حتى مع التحسن.
-?Why does Reem ask for a web page?|Her screen reader can read it.|She has lost the leaflet.|She wants a second opinion.|الخط صغير جدًا وهي تستخدم قارئ شاشة.
+?Why does Reem ask for a web page?|Her screen reader can read it.|She has lost the leaflet.|She wants a second opinion about it.|الخط صغير جدًا وهي تستخدم قارئ شاشة.
 ?What is the rubber band for?|to recognize the box by touch|to keep the box closed|to count the tablets|تميز به العلبة باللمس.
 +prescription|وصفة طبية
 +label|ملصق
@@ -336,8 +336,8 @@ Sister Joy: Even then. Waiting is easier when you know somebody is coming back. 
 >A man has waited for hours without news of his mother's operation; you are the nurse, and the tutor is the worried son.
 ?Why doesn't Sister Joy say "yes, she's fine"?|She does not know it for certain.|She is not allowed to speak.|She thinks the news is bad.|رفضت أن تعده بما لا تعرفه واكتفت بما هو مؤكد.
 ?Why did the operation take longer than expected?|It began later than planned.|It was more difficult than expected.|The doctor was changed.|سبقتها حالة طارئة فتأخرت البداية.
-?What mistake does the nurse admit?|No one had told him about the delay.|She had given him the wrong time.|The plants were forgotten.|قالت Someone should have, and I'm sorry.
-?Which promise does she make?|to return in ten minutes, news or not|to bring his brother in|to let him see his mother|وعدت بالعودة خلال عشر دقائق حتى من دون خبر.
+?What mistake does the nurse admit?|No one had told him about the delay.|She had given him the wrong time.|The plants in the room had been forgotten.|قالت Someone should have, and I'm sorry.
+?Which promise does she make?|to return in ten minutes, news or not|to bring his brother in|to let him see his mother before the evening|وعدت بالعودة خلال عشر دقائق حتى من دون خبر.
 +frightened|خائف
 +honestly|بصدق
 +operating room|غرفة العمليات

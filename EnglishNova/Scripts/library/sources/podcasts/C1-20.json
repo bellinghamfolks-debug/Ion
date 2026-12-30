@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Festival of the Empty Chair",
+  "titleAr": "مهرجان الكرسي الخالي",
+  "lines": [
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "On the second Saturday of October, the town of Marlow Fell carries a chair through its streets, and nobody sits in it.",
+    "ar": "في السبت الثاني من أكتوبر تحمل بلدة مارلو فيل كرسيًا عبر شوارعها ولا يجلس عليه أحد."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Visitors invariably ask why. The townspeople, just as invariably, tell them, and no two accounts agree.",
+    "ar": "يسأل الزوار عن السبب دائمًا. ويجيبهم أهل البلدة دائمًا كذلك، ولا تتفق روايتان."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "It is for a king who promised to visit and sent a cold instead. It is for the dead. It is for a carpenter's daughter.",
+    "ar": "إنه لملك وعد بالزيارة فأرسل بدلًا منها زكامًا. إنه للموتى. إنه لابنة نجار."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Never has the uncertainty troubled anybody very much. A tradition, after all, is a question that has stopped asking.",
+    "ar": "لم يزعج هذا الغموض أحدًا كثيرًا قط. فالتقليد في النهاية سؤال كف عن السؤال."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Then, in 1998, a retired schoolteacher called Ida Venn was given the keys to the church cellar, and with them a flood-stained box of papers.",
+    "ar": "ثم في عام 1998 أُعطيت معلمة متقاعدة اسمها آيدا فن مفاتيح قبو الكنيسة ومعها صندوق أوراق عليه آثار فيضان."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Not until the third winter did she find it: a page from 1741, in the hand of the parish clerk.",
+    "ar": "لم تجدها إلا في الشتاء الثالث: صفحة من عام 1741 بخط كاتب الأبرشية."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "A woman had come to the town in October, ill and speaking no language that anybody knew.",
+    "ar": "جاءت إلى البلدة في أكتوبر امرأة مريضة لا تتكلم لغة يعرفها أحد."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She had gone from door to door. At each of them, she had been told that there was no chair to spare.",
+    "ar": "تنقلت من باب إلى باب. وقيل لها عند كل باب إنه لا يوجد كرسي زائد."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "She was found on the Sunday. The clerk does not say in what condition; he merely records that the bells were not rung.",
+    "ar": "عُثر عليها يوم الأحد. لا يقول الكاتب في أي حال؛ بل يسجل فحسب أن الأجراس لم تُقرع."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "The following year, someone, and he does not say who, carried an empty chair to every door that had been closed.",
+    "ar": "في السنة التالية حمل أحدهم، ولا يقول من، كرسيًا خاليًا إلى كل باب كان قد أُغلق."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Ida Venn sat for a long while with the page in her lap. It was the week before the festival, and children were practicing trumpets in the square.",
+    "ar": "جلست آيدا فن طويلًا والصفحة في حجرها. كان ذلك في الأسبوع السابق للمهرجان، والأطفال يتدربون على الأبواق في الساحة."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "Had she read it aloud from the church steps, there would no doubt have been speeches. There might even have been a plaque.",
+    "ar": "لو قرأتها بصوت عالٍ من درج الكنيسة لكانت هناك خطب بلا شك. وربما لوحة تذكارية أيضًا."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "What she did was to have forty copies made, and to put one, without a word, through every door on the old clerk's list.",
+    "ar": "ما فعلته أنها طبعت أربعين نسخة ودست واحدة، دون كلمة، تحت كل باب في قائمة الكاتب القديم."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "On the Saturday, the trumpets played as badly as ever. The chair came down the hill on four shoulders.",
+    "ar": "يوم السبت عزفت الأبواق بشكل سيئ كعادتها. ونزل الكرسي من التل على أربعة أكتاف."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "And all along the street, one after another, the doors were standing open.",
+    "ar": "وعلى طول الشارع كانت الأبواب مفتوحة واحدًا بعد آخر."
+   },
+   {
+    "speaker": "Narrator",
+    "voice": "narrator",
+    "text": "They have been open every October since. Ask why, and you will be told about the king.",
+    "ar": "وهي مفتوحة كل أكتوبر منذ ذلك الحين. اسأل عن السبب فسيحدثونك عن الملك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was the true origin of the festival?",
+    "choices": [
+     "shame at having turned away a stranger",
+     "the visit of a sick king",
+     "the wedding of a local carpenter's daughter"
+    ],
+    "answer": "shame at having turned away a stranger",
+    "why": "رفضت كل البيوت امرأة مريضة عام 1741."
+   },
+   {
+    "q": "How did Ida Venn share her discovery?",
+    "choices": [
+     "privately, with the houses concerned",
+     "in a speech from the church steps",
+     "through an article in the newspaper"
+    ],
+    "answer": "privately, with the houses concerned",
+    "why": "دست نسخة تحت كل باب في القائمة دون كلمة."
+   },
+   {
+    "q": "Why do people still mention the king?",
+    "choices": [
+     "They prefer not to speak of the real reason.",
+     "They never received the copies.",
+     "They have forgotten what the old clerk had written."
+    ],
+    "answer": "They prefer not to speak of the real reason.",
+    "why": "عرفوا الحقيقة وفتحوا الأبواب لكنهم لا يصرحون بها."
+   }
+  ],
+  "words": [
+   {
+    "en": "invariably",
+    "ar": "دائمًا"
+   },
+   {
+    "en": "accounts",
+    "ar": "روايات"
+   },
+   {
+    "en": "cellar",
+    "ar": "قبو"
+   },
+   {
+    "en": "to spare",
+    "ar": "زائد"
+   },
+   {
+    "en": "merely",
+    "ar": "فحسب"
+   }
+  ]
+ },
+ "log": []
+}

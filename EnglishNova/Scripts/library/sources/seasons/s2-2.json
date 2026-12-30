@@ -118,7 +118,7 @@
      "q": "What did the red lamp mean?",
      "choices": [
       "The station was on the air.",
-      "The fish market was open.",
+      "The fish market was open for business.",
       "A ship was in danger."
      ],
      "answer": "The station was on the air.",
@@ -296,7 +296,7 @@
      "q": "How does Ben know about the walking stick?",
      "choices": [
       "He felt it through the floor.",
-      "He saw a man with it.",
+      "He once saw a man walking with it.",
       "Omar told him."
      ],
      "answer": "He felt it through the floor.",
@@ -629,7 +629,7 @@
      "choices": [
       "He climbed to the bell.",
       "He sailed in a storm.",
-      "He slept in the cave."
+      "He slept in the cave one night."
      ],
      "answer": "He climbed to the bell.",
      "why": "تسلق إلى جرس المدرسة وهو في التاسعة."

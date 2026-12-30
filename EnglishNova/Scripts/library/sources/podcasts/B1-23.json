@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "A Very Cheap Coat",
+  "titleAr": "معطف رخيص جدًا",
+  "lines": [
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "You type what you want here, and then you press Search.",
+    "ar": "تكتبين ما تريدين هنا ثم تضغطين بحث."
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Winter coat, blue, size fourteen. Goodness, four thousand of them!",
+    "ar": "معطف شتوي أزرق مقاس أربعة عشر. يا إلهي، أربعة آلاف!"
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "Now look at the prices. This one's only nineteen dollars. That's a bargain!",
+    "ar": "انظري الآن إلى الأسعار. هذا بتسعة عشر دولارًا فقط. إنها صفقة!"
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Nineteen dollars? The buttons alone would cost ten.",
+    "ar": "تسعة عشر دولارًا؟ الأزرار وحدها تكلف عشرة."
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "Mom, that's how the internet works.",
+    "ar": "أمي، هكذا يعمل الإنترنت."
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Who's selling it?",
+    "ar": "من يبيعه؟"
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "It says \"Best Coat Happy Store\".",
+    "ar": "مكتوب «متجر المعطف الأفضل السعيد»."
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "And where is this happy store?",
+    "ar": "وأين هذا المتجر السعيد؟"
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "It doesn't say. That's a little odd.",
+    "ar": "لا يذكر. هذا غريب قليلًا."
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "What do the customers think?",
+    "ar": "وما رأي الزبائن؟"
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "Five stars! Two hundred reviews!",
+    "ar": "خمس نجوم! مئتا تقييم!"
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Read me three of them.",
+    "ar": "اقرأ لي ثلاثة منها."
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "\"Very good product, I am happy.\" \"Very good product, I am happy.\" Oh.",
+    "ar": "«منتج جيد جدًا، أنا سعيد». «منتج جيد جدًا، أنا سعيد». آه."
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Two hundred happy people with one mouth.",
+    "ar": "مئتا شخص سعيد بفم واحد."
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "How did you know?",
+    "ar": "كيف عرفتِ؟"
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "I bought fruit in a market for fifty years. You never look at the front of the box.",
+    "ar": "اشتريت الفاكهة من السوق خمسين سنة. لا تنظر أبدًا إلى واجهة الصندوق."
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "Shall we look for a shop with an address and a phone number?",
+    "ar": "هل نبحث عن متجر له عنوان ورقم هاتف؟"
+   },
+   {
+    "speaker": "Mother",
+    "voice": "uk-female",
+    "text": "Good boy. And check whether I can send it back.",
+    "ar": "أحسنت يا بني. وتحقق هل يمكنني إعادته."
+   },
+   {
+    "speaker": "Simon",
+    "voice": "us-male",
+    "text": "I was supposed to be teaching you.",
+    "ar": "كان يُفترض أن أعلمك أنا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes Simon like the first coat?",
+    "choices": [
+     "its low price",
+     "its color",
+     "its famous brand"
+    ],
+    "answer": "its low price",
+    "why": "سعره تسعة عشر دولارًا فقط."
+   },
+   {
+    "q": "What is suspicious about the reviews?",
+    "choices": [
+     "They are all the same.",
+     "They are very old.",
+     "They are negative."
+    ],
+    "answer": "They are all the same.",
+    "why": "تكررت الجملة نفسها في كل التقييمات."
+   },
+   {
+    "q": "What does the market experience teach?",
+    "choices": [
+     "Look beyond the attractive part.",
+     "Always pay in cash.",
+     "Buy only early in the morning."
+    ],
+    "answer": "Look beyond the attractive part.",
+    "why": "قالت You never look at the front of the box."
+   }
+  ],
+  "words": [
+   {
+    "en": "bargain",
+    "ar": "صفقة رابحة"
+   },
+   {
+    "en": "odd",
+    "ar": "غريب"
+   },
+   {
+    "en": "reviews",
+    "ar": "تقييمات"
+   },
+   {
+    "en": "product",
+    "ar": "منتج"
+   },
+   {
+    "en": "send it back",
+    "ar": "يعيده"
+   }
+  ]
+ },
+ "log": []
+}

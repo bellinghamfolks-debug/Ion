@@ -125,7 +125,7 @@
     "q": "What will tell him he has reached the school?",
     "choices": [
      "the sound of children",
-     "the smell of fish",
+     "the smell of fresh bread",
      "a set of wide steps"
     ],
     "answer": "the sound of children",
@@ -135,7 +135,7 @@
     "q": "Why should he hurry?",
     "choices": [
      "The library closes early today.",
-     "It is going to rain.",
+     "It is going to rain in ten minutes.",
      "The market is closing."
     ],
     "answer": "The library closes early today.",

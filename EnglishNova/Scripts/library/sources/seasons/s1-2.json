@@ -114,7 +114,7 @@
      "q": "What do they understand at the end?",
      "choices": [
       "The writer has a hearing problem.",
-      "There are no birds in town.",
+      "There are no birds left in the town.",
       "The writer is the baker."
      ],
      "answer": "The writer has a hearing problem.",
@@ -248,7 +248,7 @@
      "q": "How does Mrs. Reed know about Ben's problem?",
      "choices": [
       "He doesn't answer the phone.",
-      "He told her on Monday.",
+      "He told her about it on Monday.",
       "His sister called her."
      ],
      "answer": "He doesn't answer the phone.",
@@ -403,7 +403,7 @@
      "choices": [
       "He wants to remember them.",
       "He wants to sell a book.",
-      "He is learning music."
+      "He is learning to write music."
      ],
      "answer": "He wants to remember them.",
      "why": "الأصوات تتركه ويريد أن يحتفظ بها."
@@ -552,7 +552,7 @@
      "q": "What does Lina find at the end?",
      "choices": [
       "writing by another person",
-      "a letter from Amman",
+      "a letter from her mother in Amman",
       "an empty page"
      ],
      "answer": "writing by another person",

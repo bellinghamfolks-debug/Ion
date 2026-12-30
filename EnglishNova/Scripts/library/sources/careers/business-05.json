@@ -115,7 +115,7 @@
     "q": "What is Mr. Cole's objection?",
     "choices": [
      "People may stop paying full price.",
-     "The bags are too expensive.",
+     "The bags are too expensive to print.",
      "Students will not come."
     ],
     "answer": "People may stop paying full price.",
@@ -126,7 +126,7 @@
     "choices": [
      "She accepts it and suggests a list.",
      "She says it is not a problem.",
-     "She promises to ask a doctor."
+     "She promises to ask a doctor about it first."
     ],
     "answer": "She accepts it and suggests a list.",
     "why": "اعترفت بأنها لم تفكر في الأمر واقترحت قائمة مطبوعة."

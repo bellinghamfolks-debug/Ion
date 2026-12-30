@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Seat Seven",
+  "titleAr": "المقعد السابع",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Mr. Abbot, you've driven the number nine bus for twenty-two years.",
+    "ar": "سيد أبوت، أنت تقود الحافلة رقم تسعة منذ اثنتين وعشرين سنة."
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "Twenty-three in June.",
+    "ar": "ثلاثًا وعشرين في يونيو."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "People say that you know every passenger. How do you remember them?",
+    "ar": "يقول الناس إنك تعرف كل راكب. كيف تتذكرهم؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "I'm terrible with names, so I remember their seats.",
+    "ar": "أنا سيئ جدًا في حفظ الأسماء، لذلك أتذكر مقاعدهم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Their seats?",
+    "ar": "مقاعدهم؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "People always sit in the same place. Seat seven has just had a baby.",
+    "ar": "يجلس الناس في المكان نفسه دائمًا. المقعد السابع رُزقت بمولود للتو."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "And do they know that you call them that?",
+    "ar": "وهل يعرفون أنك تسميهم هكذا؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "Seat two does. She's my wife. That's how we met.",
+    "ar": "المقعد الثاني تعرف. إنها زوجتي. هكذا تعارفنا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Has anyone ever changed seats?",
+    "ar": "هل غير أحد مقعده يومًا؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "Once. An old man moved from fifteen to one, right behind me.",
+    "ar": "مرة واحدة. انتقل رجل عجوز من الخامس عشر إلى الأول خلفي مباشرة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "Why did he do that?",
+    "ar": "لماذا فعل ذلك؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "His wife had died, and he wanted somebody to talk to.",
+    "ar": "توفيت زوجته وكان يريد من يتحدث معه."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-female",
+    "text": "What do you talk about?",
+    "ar": "عمّ تتحدثان؟"
+   },
+   {
+    "speaker": "Mr. Abbot",
+    "voice": "uk-male",
+    "text": "Football, mostly. He's wrong about everything, and I hope he never stops.",
+    "ar": "عن كرة القدم غالبًا. إنه مخطئ في كل شيء، وأتمنى ألا يتوقف أبدًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does the driver remember people?",
+    "choices": [
+     "by their seats",
+     "by their names",
+     "by their coats"
+    ],
+    "answer": "by their seats",
+    "why": "يتذكر المقاعد لأن الناس يجلسون في المكان نفسه."
+   },
+   {
+    "q": "Who is seat two?",
+    "choices": [
+     "his wife",
+     "his boss",
+     "his daughter"
+    ],
+    "answer": "his wife",
+    "why": "قال She's my wife."
+   },
+   {
+    "q": "Why did the old man move to the front?",
+    "choices": [
+     "He felt lonely.",
+     "He couldn't see well.",
+     "He liked the window."
+    ],
+    "answer": "He felt lonely.",
+    "why": "توفيت زوجته وأراد من يتحدث معه."
+   }
+  ],
+  "words": [
+   {
+    "en": "passenger",
+    "ar": "راكب"
+   },
+   {
+    "en": "seats",
+    "ar": "مقاعد"
+   },
+   {
+    "en": "the same place",
+    "ar": "المكان نفسه"
+   },
+   {
+    "en": "behind me",
+    "ar": "خلفي"
+   },
+   {
+    "en": "mostly",
+    "ar": "غالبًا"
+   }
+  ]
+ },
+ "log": []
+}

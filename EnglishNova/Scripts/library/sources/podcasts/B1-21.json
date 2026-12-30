@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Safe One",
+  "titleAr": "الوظيفة الآمنة",
+  "lines": [
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "Two offers in one week! Why do you look so miserable?",
+    "ar": "عرضان في أسبوع واحد! لماذا تبدو بائسًا هكذا؟"
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "Because I have to disappoint one of them.",
+    "ar": "لأن عليّ أن أخيب ظن أحدهما."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "Tell me about the insurance company.",
+    "ar": "حدثني عن شركة التأمين."
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "Good salary, a pension, and the same desk until I die.",
+    "ar": "راتب جيد ومعاش تقاعدي والمكتب نفسه حتى أموت."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "And the small one?",
+    "ar": "والشركة الصغيرة؟"
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "Six people above a pizzeria. They're building hearing tests for schools.",
+    "ar": "ستة أشخاص فوق مطعم بيتزا. يصنعون اختبارات سمع للمدارس."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "Your eyes just changed.",
+    "ar": "لقد تغيرت عيناك للتو."
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "It pays a third less, and it might not exist next year.",
+    "ar": "راتبها أقل بالثلث، وقد لا تكون موجودة العام القادم."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "What's the worst thing that could happen?",
+    "ar": "ما أسوأ شيء قد يحدث؟"
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "They run out of money, and I'm looking for a job again, a year older.",
+    "ar": "أن ينفد مالهم وأبحث عن عمل من جديد وقد كبرت سنة."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "And what's the worst thing that could happen at the insurance company?",
+    "ar": "وما أسوأ شيء قد يحدث في شركة التأمين؟"
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "Nothing. Nothing would ever happen.",
+    "ar": "لا شيء. لن يحدث أي شيء أبدًا."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "You've gone quiet.",
+    "ar": "لقد صمتّ."
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "I was imagining twenty years of nothing.",
+    "ar": "كنت أتخيل عشرين سنة من اللاشيء."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "How long could you live on what you've saved?",
+    "ar": "كم يمكنك أن تعيش على مدخراتك؟"
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "Eight months, if I stopped buying records.",
+    "ar": "ثمانية أشهر، إن توقفت عن شراء الأسطوانات."
+   },
+   {
+    "speaker": "Mei",
+    "voice": "us-female",
+    "text": "Then the risk has a number. It isn't a monster; it's eight months.",
+    "ar": "إذن للمخاطرة رقم. إنها ليست وحشًا، بل ثمانية أشهر."
+   },
+   {
+    "speaker": "Anton",
+    "voice": "uk-male",
+    "text": "You should work for the insurance company.",
+    "ar": "عليك أنتِ أن تعملي في شركة التأمين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the advantage of the large company?",
+    "choices": [
+     "It offers security.",
+     "It is near his home.",
+     "It does interesting work."
+    ],
+    "answer": "It offers security.",
+    "why": "راتب جيد ومعاش تقاعدي."
+   },
+   {
+    "q": "What worries Anton about the small company?",
+    "choices": [
+     "It may run out of money.",
+     "It has too many employees.",
+     "It makes dangerous products."
+    ],
+    "answer": "It may run out of money.",
+    "why": "قد لا تكون موجودة العام القادم."
+   },
+   {
+    "q": "How does Mei help him to see the risk?",
+    "choices": [
+     "She turns it into a number.",
+     "She tells him to ignore it.",
+     "She offers him a loan."
+    ],
+    "answer": "She turns it into a number.",
+    "why": "قالت إن المخاطرة ثمانية أشهر لا وحش."
+   }
+  ],
+  "words": [
+   {
+    "en": "salary",
+    "ar": "راتب"
+   },
+   {
+    "en": "pension",
+    "ar": "معاش تقاعدي"
+   },
+   {
+    "en": "run out of",
+    "ar": "ينفد"
+   },
+   {
+    "en": "imagining",
+    "ar": "يتخيل"
+   },
+   {
+    "en": "risk",
+    "ar": "مخاطرة"
+   }
+  ]
+ },
+ "log": []
+}

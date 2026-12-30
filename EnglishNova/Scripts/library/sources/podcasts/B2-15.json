@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "One Star",
+  "titleAr": "نجمة واحدة",
+  "lines": [
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "Listen to this one. \"The soup was cold, the waiter sang, and I left hungry. One star.\"",
+    "ar": "اسمع هذا. «كانت الشوربة باردة والنادل يغني وخرجت جائعًا. نجمة واحدة»."
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "That's harsh.",
+    "ar": "هذا قاسٍ."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "It's signed \"Hungry Pianist\". I've been awake since four, wondering who it was.",
+    "ar": "موقّع باسم «عازف بيانو جائع». أنا مستيقظة منذ الرابعة أتساءل من يكون."
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "There must be a lot of pianists in this town.",
+    "ar": "لا بد أن في هذه البلدة عازفي بيانو كثيرين."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "There are two, and the other one is ninety and only drinks tea.",
+    "ar": "هناك اثنان، والآخر في التسعين ولا يشرب إلا الشاي."
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "I've been meaning to tell you.",
+    "ar": "كنت أنوي أن أخبرك."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "You! You sat at my table and said that everything was lovely!",
+    "ar": "أنت! جلست إلى مائدتي وقلت إن كل شيء رائع!"
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "You'd just opened. You looked so happy, and I hadn't the heart to say anything.",
+    "ar": "كنتِ قد افتتحتِ للتو. بدوتِ سعيدة جدًا ولم يطاوعني قلبي أن أقول شيئًا."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "So you told eleven thousand strangers instead?",
+    "ar": "فأخبرت أحد عشر ألف غريب بدلًا من ذلك؟"
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "When you put it like that, it was cowardly. I thought that an anonymous note would help without hurting.",
+    "ar": "حين تقولينها هكذا فقد كان ذلك جبنًا. ظننت أن ملاحظة مجهولة ستفيد دون أن تجرح."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "It hurt more. I couldn't ask it any questions.",
+    "ar": "جرحت أكثر. لم أستطع أن أسألها شيئًا."
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "Ask me, then. Anything.",
+    "ar": "اسأليني إذن. أي شيء."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "Was the soup really cold?",
+    "ar": "هل كانت الشوربة باردة حقًا؟"
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "Like a lake. It's a long way from your kitchen to the terrace.",
+    "ar": "كبحيرة. المسافة طويلة من مطبخك إلى الشرفة."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "I never thought of the terrace. And the singing?",
+    "ar": "لم تخطر الشرفة ببالي قط. والغناء؟"
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "He's a good waiter, but he was flat, Theresa. For two hours.",
+    "ar": "إنه نادل جيد، لكن نغمته كانت نشازًا يا تيريزا. ساعتين كاملتين."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "He's my son.",
+    "ar": "إنه ابني."
+   },
+   {
+    "speaker": "Milan",
+    "voice": "us-male",
+    "text": "I'll take the review down tonight.",
+    "ar": "سأحذف التقييم الليلة."
+   },
+   {
+    "speaker": "Theresa",
+    "voice": "uk-female",
+    "text": "No. Leave it up, and write another one when the soup is hot. And give the boy lessons.",
+    "ar": "لا. اتركه، واكتب آخر حين تكون الشوربة ساخنة. وأعطِ الولد دروسًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Theresa work out who wrote the review?",
+    "choices": [
+     "There are hardly any pianists in town.",
+     "She recognizes the way he complains about food.",
+     "The waiter tells her his name."
+    ],
+    "answer": "There are hardly any pianists in town.",
+    "why": "في البلدة عازفان فقط والآخر لا يشرب إلا الشاي."
+   },
+   {
+    "q": "Why was the anonymous review more painful?",
+    "choices": [
+     "She couldn't discuss it with anyone.",
+     "It contained several lies.",
+     "It was read by her family."
+    ],
+    "answer": "She couldn't discuss it with anyone.",
+    "why": "قالت I couldn't ask it any questions."
+   },
+   {
+    "q": "What does Theresa want Milan to do?",
+    "choices": [
+     "write again when things have improved",
+     "remove the review before anyone else reads it",
+     "apologize to the waiter in public"
+    ],
+    "answer": "write again when things have improved",
+    "why": "طلبت أن يترك التقييم ويكتب آخر حين تسخن الشوربة."
+   }
+  ],
+  "words": [
+   {
+    "en": "harsh",
+    "ar": "قاسٍ"
+   },
+   {
+    "en": "cowardly",
+    "ar": "جبان"
+   },
+   {
+    "en": "anonymous",
+    "ar": "مجهول"
+   },
+   {
+    "en": "terrace",
+    "ar": "شرفة"
+   },
+   {
+    "en": "flat",
+    "ar": "نشاز"
+   }
+  ]
+ },
+ "log": []
+}

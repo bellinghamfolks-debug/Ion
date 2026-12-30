@@ -1,0 +1,153 @@
+{
+ "doc": {
+  "title": "The Small Letters",
+  "titleAr": "الحروف الصغيرة",
+  "lines": [
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "Welcome to City Sports! It's only nineteen dollars a month.",
+    "ar": "أهلًا بك في نادي المدينة الرياضي! تسعة عشر دولارًا فقط في الشهر."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "That's cheap! Is the pool included?",
+    "ar": "هذا رخيص! هل يشمل ذلك المسبح؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "The pool is ten dollars extra.",
+    "ar": "المسبح بعشرة دولارات إضافية."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "Oh. And the showers?",
+    "ar": "آه. والاستحمام؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "The showers are free. The hot water is two dollars.",
+    "ar": "الاستحمام مجاني. والماء الساخن بدولارين."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "Can I stop whenever I want?",
+    "ar": "هل أستطيع التوقف متى شئت؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "Of course! After twelve months.",
+    "ar": "بالطبع! بعد اثني عشر شهرًا."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "And if I'm ill, do I still have to pay?",
+    "ar": "وإن مرضت، هل عليّ أن أدفع أيضًا؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "It's all here in the contract, in the small letters.",
+    "ar": "كل شيء هنا في العقد بالحروف الصغيرة."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "They're very small. Could you read them to me?",
+    "ar": "إنها صغيرة جدًا. هل يمكنك أن تقرأها لي؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "\"Members must bring their own chairs.\" I've never read that before!",
+    "ar": "«على الأعضاء إحضار كراسيهم». لم أقرأ هذا من قبل!"
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "How much would it really cost, with everything?",
+    "ar": "كم سيكلف حقًا مع كل شيء؟"
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "Let me see. Forty-four dollars. And a chair.",
+    "ar": "دعيني أرَ. أربعة وأربعين دولارًا. وكرسيًا."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "Thank you for being honest. I think I'll run in the park.",
+    "ar": "شكرًا على صراحتك. أظن أنني سأجري في الحديقة."
+   },
+   {
+    "speaker": "Coach",
+    "voice": "us-male",
+    "text": "Is it free? Wait for me!",
+    "ar": "هل هي مجانية؟ انتظريني!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the nineteen dollars include?",
+    "choices": [
+     "very little",
+     "the pool",
+     "hot water"
+    ],
+    "answer": "very little",
+    "why": "كل شيء تقريبًا بسعر إضافي."
+   },
+   {
+    "q": "When can Mina stop paying?",
+    "choices": [
+     "after a year",
+     "after a month",
+     "at any time"
+    ],
+    "answer": "after a year",
+    "why": "قال After twelve months."
+   },
+   {
+    "q": "What does Mina decide to do?",
+    "choices": [
+     "run in the park",
+     "sign the contract",
+     "buy a chair"
+    ],
+    "answer": "run in the park",
+    "why": "قالت إنها ستجري في الحديقة."
+   }
+  ],
+  "words": [
+   {
+    "en": "included",
+    "ar": "مشمول"
+   },
+   {
+    "en": "extra",
+    "ar": "إضافي"
+   },
+   {
+    "en": "contract",
+    "ar": "عقد"
+   },
+   {
+    "en": "members",
+    "ar": "أعضاء"
+   },
+   {
+    "en": "honest",
+    "ar": "صريح"
+   }
+  ]
+ },
+ "log": []
+}

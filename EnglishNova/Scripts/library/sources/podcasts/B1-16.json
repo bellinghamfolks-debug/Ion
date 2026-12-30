@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "My Hands Are Not a Dictionary",
+  "titleAr": "يداي ليستا قاموسًا",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Ines, you've been a sign language interpreter for fourteen years. What do people get wrong?",
+    "ar": "إينيس، أنتِ مترجمة لغة إشارة منذ أربع عشرة سنة. ما الذي يخطئ فيه الناس؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Where shall I start? They think that there's one sign language for the whole world.",
+    "ar": "من أين أبدأ؟ يظنون أن هناك لغة إشارة واحدة للعالم كله."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "There isn't?",
+    "ar": "أليس كذلك؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "There are hundreds. A deaf person from London and one from New York would struggle to understand each other.",
+    "ar": "هناك المئات. سيجد أصم من لندن وآخر من نيويورك صعوبة في التفاهم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "But they both speak English!",
+    "ar": "لكن كليهما يتكلم الإنجليزية!"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "They write English. Their sign languages grew up separately, with their own grammar.",
+    "ar": "يكتبان الإنجليزية. أما لغتا الإشارة عندهما فنشأتا منفصلتين ولكل منهما قواعدها."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "And what do people do wrong when they meet you at work?",
+    "ar": "وما الخطأ الذي يرتكبه الناس حين يقابلونك في العمل؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "They look at me. A doctor once asked me, \"Does she have any pain?\"",
+    "ar": "ينظرون إليّ. سألني طبيب مرة: «هل تشعر بأي ألم؟»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Instead of asking the patient.",
+    "ar": "بدل أن يسأل المريضة."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Right in front of her! So I signed it, and she answered, \"Ask me yourself. I'm the one with the leg.\"",
+    "ar": "أمامها مباشرة! فترجمت ذلك بالإشارة فأجابت: «اسألني أنا. أنا صاحبة الساق»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Did you say that out loud?",
+    "ar": "هل قلتِ ذلك بصوت عالٍ؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Of course. My job is to say everything, including the parts that make people blush.",
+    "ar": "بالطبع. عملي أن أقول كل شيء، حتى ما يحرج الناس."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Is it tiring?",
+    "ar": "هل هو متعب؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "After half an hour, my brain is soup. That's why we work in pairs.",
+    "ar": "بعد نصف ساعة يصير دماغي شوربة. لهذا نعمل اثنين اثنين."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "What should I do if I meet a deaf person and there's no interpreter?",
+    "ar": "ماذا أفعل إن قابلت شخصًا أصم ولم يكن هناك مترجم؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Face them, use your phone to type, and don't give up after ten seconds. Most people do.",
+    "ar": "واجهه واكتب على هاتفك ولا تستسلم بعد عشر ثوانٍ. معظم الناس يستسلمون."
+   },
+   {
+    "speaker": "Host",
+    "voice": "us-male",
+    "text": "Can you teach me one sign for our listeners?",
+    "ar": "هل تعلمينني إشارة واحدة لمستمعينا؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "On the radio? That's the best question I've ever had.",
+    "ar": "على الراديو؟ هذا أفضل سؤال طُرح عليّ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the first false idea she mentions?",
+    "choices": [
+     "that all deaf people share one language",
+     "that signing is easy to learn",
+     "that interpreters work alone"
+    ],
+    "answer": "that all deaf people share one language",
+    "why": "يظن الناس أن هناك لغة إشارة واحدة للعالم."
+   },
+   {
+    "q": "What did the doctor do wrong?",
+    "choices": [
+     "He spoke to the interpreter.",
+     "He refused to write.",
+     "He arrived an hour after the interpreter."
+    ],
+    "answer": "He spoke to the interpreter.",
+    "why": "سأل المترجمة بدل المريضة."
+   },
+   {
+    "q": "Why do interpreters work in pairs?",
+    "choices": [
+     "The work is mentally tiring.",
+     "They learn from each other.",
+     "One of them must drive."
+    ],
+    "answer": "The work is mentally tiring.",
+    "why": "بعد نصف ساعة يصير دماغها شوربة كما قالت."
+   }
+  ],
+  "words": [
+   {
+    "en": "interpreter",
+    "ar": "مترجم"
+   },
+   {
+    "en": "struggle",
+    "ar": "يجد صعوبة"
+   },
+   {
+    "en": "separately",
+    "ar": "بشكل منفصل"
+   },
+   {
+    "en": "patient",
+    "ar": "مريض"
+   },
+   {
+    "en": "give up",
+    "ar": "يستسلم"
+   }
+  ]
+ },
+ "log": []
+}

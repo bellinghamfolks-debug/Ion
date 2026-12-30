@@ -1,0 +1,337 @@
+@B2-22|The Missing T|التاء الضائعة
+=Host:usf, Anselm:ukm
+Host: Anselm, your business card says "voice fitter". What on earth is that? | أنسلم، بطاقتك تقول «ضابط أصوات». ما هذا بالضبط؟
+Anselm: People come to me when their hearing aids are perfect on paper and useless at breakfast. | يأتيني الناس حين تكون سماعاتهم الطبية ممتازة على الورق وعديمة الفائدة على الإفطار.
+Host: What goes wrong at breakfast? | ما المشكلة على الإفطار؟
+Anselm: Plates, mostly. A test room is silent. A kitchen is a battle between a spoon and your wife. | الأطباق غالبًا. غرفة الاختبار صامتة. أما المطبخ فمعركة بين ملعقة وزوجتك.
+Host: So how do you test someone? | كيف تختبر الشخص إذن؟
+Anselm: I ask for a recording of a voice that they miss. A grandson, very often. Then I find out which parts have disappeared. | أطلب تسجيلًا لصوت يشتاقون إليه. حفيد في الغالب. ثم أكتشف أي أجزاء منه اختفت.
+Host: Parts of a voice can disappear? | هل يمكن أن تختفي أجزاء من الصوت؟
+Anselm: The high, thin sounds go first: S, F, T. They carry very little energy and nearly all the meaning. | تذهب الأصوات الحادة الرفيعة أولًا: السين والفاء والتاء. طاقتها قليلة جدًا ومعظم المعنى فيها.
+Host: Give me an example. | أعطني مثالًا.
+Anselm: A man told me that his daughter had grown cold. Before every visit he heard, "I can wait to see you." In fact she was saying, "I can't wait." | قال لي رجل إن ابنته صارت باردة معه. كان يسمعها قبل كل زيارة تقول: «أستطيع الانتظار حتى أراك». وكانت تقول في الواقع: «لا أطيق الانتظار».
+Host: That's heartbreaking. | هذا يفطر القلب.
+Anselm: He'd been offended for two years by a missing T. | ظل مستاء سنتين بسبب تاء مفقودة.
+Host: And you simply turn those sounds up? | وتقوم أنت برفع تلك الأصوات فحسب؟
+Anselm: If you turn them up too far, paper sounds like thunder. You add a little, wait a week, and let the brain remember. | إن رفعتها أكثر من اللازم صار صوت الورق كالرعد. تضيف قليلًا وتنتظر أسبوعًا وتدع الدماغ يتذكر.
+Host: The brain has to remember? | على الدماغ أن يتذكر؟
+Anselm: Hearing isn't in the ear, any more than reading is in the glasses. | السمع ليس في الأذن، كما أن القراءة ليست في النظارة.
+Host: What's the best moment in your work? | ما أجمل لحظة في عملك؟
+Anselm: When they stop looking at my lips. They don't notice that they've done it. I never tell them. | حين يكفون عن النظر إلى شفتي. لا يلاحظون أنهم فعلوا ذلك. ولا أخبرهم أبدًا.
+?Why do good hearing aids sometimes fail at home?|Real rooms are full of competing noise.|The batteries lose their power more quickly there.|Families speak too politely.|غرفة الاختبار صامتة والمطبخ مليء بأصوات الأطباق.
+?Why did the man think that his daughter was cold?|One small sound was lost to him.|She had stopped coming to visit him.|She shouted whenever she spoke to him.|ضاعت التاء من can't فسمع عكس ما قالته.
+?What does the comparison with glasses mean?|Understanding happens in the brain.|Hearing aids should be cheaper.|Reading is harder than listening.|السمع في الدماغ كما أن القراءة ليست في النظارة.
++disappeared|اختفى
++meaning|معنى
++offended|مستاء
++thunder|رعد
++lips|شفاه
+@B2-23|The Kind Lie|الكذبة اللطيفة
+=Yvonne:ukf, Hal:usm
+Yvonne: My neighbor asked whether I liked her painting. I said that it was full of energy. | سألتني جارتي هل أعجبتني لوحتها. فقلت إنها مليئة بالحيوية.
+Hal: And what did you think? | وماذا كان رأيك؟
+Yvonne: That it looked like an accident in a jam factory. | إنها تبدو كحادث في مصنع مربى.
+Hal: Then you lied. | إذن كذبتِ.
+Yvonne: Did I? An accident has plenty of energy. | حقًا؟ في الحوادث حيوية كثيرة.
+Hal: You chose words that were true in order to give her a false idea. I'm not sure that's better. | اخترتِ كلمات صحيحة لتعطيها فكرة خاطئة. لست متأكدًا من أن ذلك أفضل.
+Yvonne: What would you have said? She was holding a tray of cakes. | ماذا كنت ستقول أنت؟ كانت تحمل صينية كعك.
+Hal: It depends on what she was asking. If she's painting for pleasure, she wants company, not a judge. | يعتمد على ما كانت تسأل عنه. إن كانت ترسم للمتعة فهي تريد رفقة لا قاضيًا.
+Yvonne: And if she were about to rent a gallery? | وإن كانت على وشك استئجار معرض؟
+Hal: Then the kind lie would cost her four thousand dollars, and it would stop being kind. | عندها ستكلفها الكذبة اللطيفة أربعة آلاف دولار ولن تعود لطيفة.
+Yvonne: So your test is who pays for it later. | إذن معيارك هو من يدفع ثمنها لاحقًا.
+Hal: That's half of it. The other half is whom I'm protecting. Very often it's myself, from an awkward minute. | هذا نصفه. والنصف الآخر من الذي أحميه. كثيرًا ما أحمي نفسي من دقيقة محرجة.
+Yvonne: That's uncomfortable, because it's exactly what I was doing. | هذا غير مريح، لأنه ما كنت أفعله تمامًا.
+Hal: What about people who are very ill? My aunt kept asking whether she looked better. | وماذا عن المرضى جدًا؟ كانت خالتي تسأل دائمًا هل تبدو أفضل.
+Yvonne: What did you tell her? | ماذا قلت لها؟
+Hal: That I was happy to see her face. It was true every single time. | إنني سعيد برؤية وجهها. وكان ذلك صحيحًا في كل مرة.
+Yvonne: So there's usually a true sentence somewhere, if you're willing to look for it. | إذن توجد عادة جملة صادقة في مكان ما إن كنت مستعدًا للبحث عنها.
+Hal: Usually. It takes longer, which is why the lie was invented. | عادة. لكنها تستغرق وقتًا أطول، ولهذا اختُرعت الكذبة.
+Yvonne: She's having an exhibition in May, by the way. | ستقيم معرضًا في مايو بالمناسبة.
+Hal: Then you'd better go next door, Yvonne. Take the tray back. | إذن من الأفضل أن تذهبي إلى جارتك يا إيفون. وأعيدي الصينية.
+?What is Hal's criticism of Yvonne's answer?|True words were used to mislead.|She insulted her neighbor openly.|She gave no answer at all.|اختارت كلمات صحيحة لتعطي فكرة خاطئة.
+?Which two questions does Hal ask about a lie?|who pays for it and whom it protects|how old it is and who heard it|whether it is funny and how long it lasts|من يدفع ثمنها لاحقًا ومن الذي تحميه.
+?Why should Yvonne speak to her neighbor soon?|The neighbor is about to risk money and pride.|The cakes were not very fresh.|The neighbor has asked for the painting back.|ستقيم معرضًا في مايو، فتصير الكذبة مكلفة.
++judge|قاضٍ
++gallery|معرض
++awkward|محرج
++willing|مستعد
++exhibition|معرض
+@B2-24|For the Memories|للذكرى
+=Jude:ukm, Farah:usf
+Jude: Is that thing recording? | هل هذا الشيء يسجل؟
+Farah: It's always recording. It's for the memories! | إنه يسجل دائمًا. للذكرى!
+Jude: I'm eating cereal in a towel, Farah. | أنا آكل حبوب الإفطار وعليّ منشفة يا فرح.
+Farah: In twenty years, you'll be grateful. | بعد عشرين سنة ستكون ممتنًا.
+Jude: Can you switch it off, please? I want to talk about it properly. | هل تطفئينه من فضلك؟ أريد أن نتحدث في الأمر بجدية.
+Farah: All right. It's off. You sound upset. | حسنًا. أطفأته. تبدو منزعجًا.
+Jude: I've started to think before I speak in my own kitchen. I don't like who I am when I'm being filmed. | بدأت أفكر قبل أن أتكلم في مطبخي. لا يعجبني من أكون حين أُصوَّر.
+Farah: I'm the only one who ever watches them. | أنا الوحيدة التي تشاهدها.
+Jude: I believe you. But they're on a phone, and phones get lost. It isn't about trusting you. | أصدقك. لكنها على هاتف، والهواتف تضيع. الأمر ليس عن الثقة بك.
+Farah: Can I tell you why I do it? | هل أخبرك لماذا أفعل ذلك؟
+Jude: Go on. | تفضلي.
+Farah: I've got eleven photos of my dad and not one recording. I can't remember how he laughed. | لدي إحدى عشرة صورة لأبي ولا تسجيل واحد. لا أستطيع أن أتذكر كيف كان يضحك.
+Jude: Oh, Farah. I'm sorry. I didn't know. | آه يا فرح. أنا آسف. لم أكن أعرف.
+Farah: So when people are just talking, just being ordinary, I panic. | لذلك حين يتحدث الناس فحسب ويكونون على طبيعتهم أصاب بالذعر.
+Jude: I understand that now. I still need a kitchen, though. | أفهم ذلك الآن. لكني ما زلت أحتاج إلى مطبخ.
+Farah: What if I asked every time? | ماذا لو سألت في كل مرة؟
+Jude: Then I'd perform for you. How about Sunday dinner? Everybody knows, the phone's on the table, and we forget it after five minutes. | عندها سأمثّل لك. ما رأيك بعشاء الأحد؟ الجميع يعرف، والهاتف على الطاولة، وننساه بعد خمس دقائق.
+Farah: And the old ones? | والتسجيلات القديمة؟
+Jude: Delete the towel. Keep the one where I burned the rice and laughed. | احذفي المنشفة. واحتفظي بالذي أحرقت فيه الأرز وضحكت.
+?What troubles Jude about the recordings?|He no longer behaves naturally at home.|He has seen them on the internet.|He thinks that they are badly made.|صار يفكر قبل أن يتكلم في مطبخه.
+?What lies behind Farah's habit?|She has no recording of her father.|She wants to become a film director.|She is collecting evidence for the landlord.|لا تستطيع أن تتذكر كيف كان أبوها يضحك.
+?What do they agree on?|recording one meal a week openly|deleting every file on the phone|filming only when guests are away|عشاء الأحد والهاتف على الطاولة والجميع يعرف.
++upset|منزعج
++ordinary|عادي
++panic|يصاب بالذعر
++perform|يمثّل
++delete|يحذف
+@B2-25|Sudden|مفاجئ
+=Agent:usm, Mrs. Quill:ukf
+Agent: I'm sorry, Mrs. Quill, but the policy covers "sudden" water damage only. | آسف يا سيدة كويل، لكن الوثيقة تغطي أضرار المياه «المفاجئة» فقط.
+Mrs. Quill: I came home and my ceiling was on my sofa. I found that quite sudden. | عدت إلى البيت فوجدت سقفي على أريكتي. بدا لي ذلك مفاجئًا جدًا.
+Agent: Our inspector's report says that the pipe had been leaking for some time. | يقول تقرير مفتشنا إن الأنبوب كان يسرب منذ فترة.
+Mrs. Quill: Where was this pipe? | أين كان هذا الأنبوب؟
+Agent: Inside the wall, madam. | داخل الجدار يا سيدتي.
+Mrs. Quill: So neither I nor anyone else could have seen it. | إذن لم يكن بإمكاني ولا بإمكان غيري أن يراه.
+Agent: That may be so, but the wording is quite clear. | ربما، لكن الصياغة واضحة تمامًا.
+Mrs. Quill: Is it? I have it in front of me. Section three says "sudden damage". It doesn't say "a sudden leak". | حقًا؟ إنها أمامي. البند الثالث يقول «ضرر مفاجئ». ولا يقول «تسرب مفاجئ».
+Agent: I'm not sure that I follow you. | لست متأكدًا من أنني أفهمك.
+Mrs. Quill: The leak was slow. The damage happened on the ninth of May, at about ten past four. My neighbor heard it. | كان التسرب بطيئًا. أما الضرر فحدث في التاسع من مايو في نحو الرابعة وعشر دقائق. وسمعته جارتي.
+Agent: I see. That's an interesting reading. | فهمت. هذه قراءة مثيرة للاهتمام.
+Mrs. Quill: It's the only one that uses all the words. Does the policy define "sudden" anywhere? | إنها الوحيدة التي تستعمل كل الكلمات. هل تعرّف الوثيقة «مفاجئ» في أي موضع؟
+Agent: Let me look. No. It doesn't appear to. | دعيني أبحث. لا. لا يبدو ذلك.
+Mrs. Quill: Then I'd like the refusal in writing, please, with that sentence in it. And the name of the person who reviews complaints. | إذن أود الرفض مكتوبًا من فضلك وفيه تلك الجملة. واسم من ينظر في الشكاوى.
+Agent: There may be no need for that. Could you hold the line? | قد لا تكون هناك حاجة إلى ذلك. هل تنتظرين على الخط؟
+Mrs. Quill: I've got a sofa full of ceiling. I'm not going anywhere. | لدي أريكة مليئة بالسقف. لن أذهب إلى أي مكان.
+Agent: Mrs. Quill? My supervisor agrees that the claim should be looked at again. May I ask what you do for a living? | سيدة كويل؟ توافق مشرفتي على إعادة النظر في المطالبة. هل لي أن أسأل ما عملك؟
+Mrs. Quill: I'm retired. I used to write crossword puzzles. | أنا متقاعدة. كنت أؤلف الكلمات المتقاطعة.
+?Why was the claim refused at first?|The leak was said to be gradual.|Mrs. Quill had not paid on time.|The sofa was not included.|قال التقرير إن الأنبوب كان يسرب منذ فترة.
+?What distinction does Mrs. Quill make?|between the leak and the damage|between the ceiling and the wall|between the agent and the inspector|التسرب بطيء لكن سقوط السقف كان مفاجئًا.
+?Why does she ask for the refusal in writing?|to be able to challenge it formally|to show it to her neighbor|to use it in a puzzle|تريد وثيقة تعترض بها عند من ينظر في الشكاوى.
++policy|وثيقة تأمين
++leaking|يسرب
++wording|صياغة
++define|يعرّف
++claim|مطالبة
+@B2-26|Whose Voice?|صوت من؟
+=Coach:usf, Dmitri:usm
+Coach: What would you like to achieve, Dmitri? | ماذا تود أن تحقق يا ديمتري؟
+Dmitri: I want to lose my accent. All of it. I want people to hear me and think, "Boston." | أريد أن أتخلص من لهجتي. كلها. أريد أن يسمعني الناس فيظنوا أنني من بوسطن.
+Coach: I can help you with that. May I ask what happened? | أستطيع مساعدتك في ذلك. هل لي أن أسأل ماذا حدث؟
+Dmitri: Why does something have to have happened? | ولماذا يجب أن يكون قد حدث شيء؟
+Coach: People rarely call me on an ordinary day. | نادرًا ما يتصل بي الناس في يوم عادي.
+Dmitri: I gave a talk on bridges. I've built nine of them. The first question was, "Where are you from?" | ألقيت محاضرة عن الجسور. لقد بنيت تسعة منها. كان السؤال الأول: «من أين أنت؟».
+Coach: And you felt that nobody had heard the bridges. | وشعرت أن أحدًا لم يسمع عن الجسور.
+Dmitri: Yes. That is it exactly. | نعم. هذا هو بالضبط.
+Coach: There are two problems there, and only one of them is yours. Did anybody fail to understand you? | هنا مشكلتان، وواحدة منهما فقط تخصك. هل عجز أحد عن فهمك؟
+Dmitri: One word. I said "sheet" of steel, and some people laughed. | كلمة واحدة. قلت «لوح» من الفولاذ فضحك بعضهم.
+Coach: That we can fix in a week. It's about clarity: vowels, stress, where you pause. The rest is music. | هذه نصلحها في أسبوع. إنها مسألة وضوح: حروف العلة والنبر ومواضع الوقف. والباقي موسيقى.
+Dmitri: But the music is what gives me away. | لكن الموسيقى هي التي تكشفني.
+Coach: It tells people that you learned to do something difficult in a second language. I wouldn't be in a hurry to delete that. | إنها تخبر الناس أنك تعلمت أن تفعل شيئًا صعبًا بلغة ثانية. ما كنت سأستعجل حذف ذلك.
+Dmitri: You don't have to live with it. | لست أنتِ من يعيش بها.
+Coach: That's true, and it's your voice, so you'll decide. I only want you to choose it, and not to run from it. | هذا صحيح، وهو صوتك، فالقرار لك. أريد فقط أن تختاره لا أن تهرب منه.
+Dmitri: My daughter says that when I speak like the television, she can't find me. | تقول ابنتي إنني حين أتكلم كالتلفاز لا تجدني.
+Coach: How old is she? | كم عمرها؟
+Dmitri: Seven. OK. Let's start with the steel, and we'll see about Boston. | سبع سنوات. حسنًا. لنبدأ بالفولاذ، ثم ننظر في أمر بوسطن.
+?What upset Dmitri after his talk?|People focused on his origin.|Nobody asked any questions.|Some engineers criticized his bridges.|كان السؤال الأول من أين أنت لا عن الجسور.
+?What difference does the coach explain?|between being clear and sounding native|between writing and speaking|between Boston and New York speech|الوضوح شيء يمكن إصلاحه أما اللحن فليس خطأ.
+?What does his daughter's comment suggest?|He loses something when he imitates others.|She has never understood his first language well.|He watches too much television.|حين يقلد غيره لا تجد أباها في صوته.
++achieve|يحقق
++rarely|نادرًا
++clarity|وضوح
++vowels|حروف العلة
++gives me away|يكشفني
+@B2-27|The Violin With Two Fathers|الكمان ذو الأبوين
+=Lukas:ym
+Lukas: I'd been an apprentice to Mr. Farkas, the violin maker, for two years when the famous soloist walked in. | كنت متدربًا عند السيد فاركاش صانع الكمان منذ سنتين حين دخلت العازفة المنفردة الشهيرة.
+Lukas: She took a violin from the wall, played for about a minute, and asked who had made it. | أخذت كمانًا من الجدار وعزفت نحو دقيقة وسألت من صنعه.
+Lukas: "The boy did," said Mr. Farkas, without looking up. | قال السيد فاركاش دون أن يرفع رأسه: «الولد».
+Lukas: She turned to me and told me that it was the most honest sound she'd heard in years. | التفتت إليّ وقالت إنه أصدق صوت سمعته منذ سنوات.
+Lukas: I should have said it then. I'd made the body, yes. But the neck, the part that gives it that voice, was the work of Ana. | كان عليّ أن أقولها حينها. صنعت أنا الجسم، نعم. أما العنق، وهو ما يمنحه ذلك الصوت، فكان عمل آنا.
+Lukas: Ana had left us in the spring, after an argument, and nobody mentioned her name in the workshop. | تركتنا آنا في الربيع بعد خلاف، ولم يكن أحد يذكر اسمها في الورشة.
+Lukas: I told myself that it would only cause trouble, and that somebody would surely correct it. | قلت لنفسي إن ذلك لن يسبب إلا المتاعب، وإن أحدًا سيصحح الأمر حتمًا.
+Lukas: Within a month there was an article about me. There was a photograph. My mother framed it. | خلال شهر نُشر عني مقال. وكانت معه صورة. وضعتها أمي في إطار.
+Lukas: Every time somebody congratulated me, I smiled, and I felt a little smaller, as if I were being paid in somebody else's coins. | كلما هنأني أحد ابتسمت وشعرت أنني أصغر قليلًا، كأنني أُدفع بنقود شخص آخر.
+Lukas: In September I opened the violin to repair a crack, and there, inside, in pencil, I found four words. | في سبتمبر فتحت الكمان لأصلح شقًا، وهناك في داخله وجدت أربع كلمات بقلم الرصاص.
+Lukas: "Neck by Ana. Listen." | «العنق من صنع آنا. أصغِ».
+Lukas: She'd known. She'd known that nobody would say it, and so she had told the only one who would ever look. | كانت تعرف. عرفت أن أحدًا لن يقولها، فأخبرت الوحيد الذي سينظر يومًا.
+Lukas: I wrote to the soloist, and to the newspaper, and then I went to find Ana, which was much harder. | كتبت إلى العازفة وإلى الصحيفة ثم ذهبت أبحث عن آنا، وكان ذلك أصعب بكثير.
+Lukas: She was making tables in a village two hours away. She let me stand in the doorway for a while. | كانت تصنع الطاولات في قرية على بعد ساعتين. تركتني واقفًا عند الباب بعض الوقت.
+Lukas: "It took you five months," she said. "I'd guessed three." | قالت: «استغرقت خمسة أشهر. كنت قد خمنت ثلاثة».
+Lukas: The new label has both our names on it. Mine comes second. I asked for that. | على البطاقة الجديدة اسمانا معًا. واسمي هو الثاني. أنا طلبت ذلك.
+?What had Lukas failed to say?|that another person had made part of it|that the violin wasn't for sale|that he had nearly broken the instrument|صنع هو الجسم وصنعت آنا العنق الذي يمنحه صوته.
+?How did he feel when he was praised?|uneasy, as if the praise belonged to another|proud and completely satisfied|angry with the famous musician|شعر أنه أصغر كأنه يُدفع له بنقود شخص آخر.
+?Why had Ana written inside the violin?|Only its maker would ever read it there.|She wanted to raise its price.|She was testing a new kind of pencil on the wood.|لن يفتح الكمان وينظر في داخله إلا من يصلحه.
++apprentice|متدرب
++argument|خلاف
++congratulated|هنأ
++crack|شق
++guessed|خمّن
+@B2-28|A Dollar for the Dishes|دولار مقابل الأطباق
+=Petra:ukf, Ivan:usm
+Petra: My son now charges me a dollar to set the table. I blame you. You gave him the idea. | صار ابني يأخذ مني دولارًا ليُعد المائدة. ألومك أنت. أنت أعطيته الفكرة.
+Ivan: I stand by it. He's learning that work has a value. | أتمسك بها. إنه يتعلم أن للعمل قيمة.
+Petra: He's learning that kindness has a price. Yesterday he asked what I'd pay for a hug. | بل يتعلم أن للطف ثمنًا. سألني أمس كم سأدفع مقابل عناق.
+Ivan: What did you offer? | وكم عرضتِ؟
+Petra: Nothing, on principle. I got it anyway. | لا شيء، من حيث المبدأ. وحصلت عليه على أي حال.
+Ivan: Look, there are two questions here. Should children have money to manage? I'd say yes. | انظري، هنا سؤالان. هل ينبغي أن يكون للأطفال مال يديرونه؟ أقول نعم.
+Petra: So would I. | وأنا كذلك.
+Ivan: And should it be tied to housework? That's where we part. | وهل ينبغي ربطه بأعمال البيت؟ هنا نختلف.
+Petra: Because the day he doesn't need a dollar, he'll have every right to leave the plates on the table. | لأنه يوم لا يحتاج إلى دولار سيكون له كل الحق في ترك الأطباق على المائدة.
+Ivan: That's a good argument. But adults are paid, and we don't stop helping our friends. | هذه حجة جيدة. لكن الكبار يتقاضون أجرًا ولا نتوقف عن مساعدة أصدقائنا.
+Petra: Nobody pays you to wash your own cup, though. | لكن لا أحد يدفع لك كي تغسل كوبك.
+Ivan: True. What about jobs that aren't his? Washing the car, say, or clearing the garage. | صحيح. وماذا عن أعمال ليست من شأنه؟ غسل السيارة مثلًا أو ترتيب المرآب.
+Petra: That I could live with. A family share that's free, and extra work that's paid. | أستطيع قبول ذلك. نصيب عائلي مجاني وعمل إضافي مدفوع.
+Ivan: And pocket money that doesn't depend on either? | ومصروف لا يعتمد على أي منهما؟
+Petra: A small amount, so that he can waste it and regret it. | مبلغ صغير كي يبدده ويندم.
+Ivan: You've thought about this. | لقد فكرتِ في هذا.
+Petra: I had to. His sister has started a union. | اضطررت. لقد أسست أخته نقابة.
+?What does Petra fear about paying for chores?|Her son will help only for money.|Her son will spend too much.|Her son will be too tired to study.|قالت إنه يتعلم أن للطف ثمنًا.
+?How does Ivan clarify the debate?|He separates two different questions.|He quotes his own parents.|He refuses to give an opinion.|فرّق بين امتلاك المال وربطه بأعمال البيت.
+?What system do they arrive at?|shared duties unpaid, extra jobs paid|every task paid at the same rate|no money at all until the age of eighteen|نصيب عائلي مجاني وعمل إضافي مدفوع ومصروف صغير.
++charges|يتقاضى
++principle|مبدأ
++housework|أعمال البيت
++extra|إضافي
++regret|يندم
+@B2-29|One Grant, Two Projects|منحة واحدة ومشروعان
+=Chair:ukf, Desmond:ukm, Lucia:usf
+Chair: We have ninety thousand and two excellent proposals. We can't fund both, so let's hear the case for each. | لدينا تسعون ألفًا ومقترحان ممتازان. لا يمكننا تمويل كليهما، فلنسمع حجة كل منهما.
+Desmond: The well serves eleven hundred people from the day it opens. It's simple, and we can measure it. | البئر تخدم ألفًا ومئة شخص منذ يوم افتتاحها. إنها بسيطة ويمكننا قياس أثرها.
+Lucia: And in five years, if nobody can repair the pump, it'll serve no one. I've seen a dozen dry monuments like that. | وبعد خمس سنوات إن لم يستطع أحد إصلاح المضخة فلن تخدم أحدًا. رأيت دزينة من هذه الآثار الجافة.
+Desmond: The training project reaches forty students. Forty! | مشروع التدريب يصل إلى أربعين طالبًا. أربعين!
+Lucia: Forty mechanics, who'll keep every pump in the district running for a generation. | أربعين فنيًا سيبقون كل مضخة في المنطقة تعمل جيلًا كاملًا.
+Chair: Before we go on, can we agree on what we're judging? Otherwise we'll each win our own argument. | قبل أن نتابع، هل نتفق على ما نحكم به؟ وإلا فسيكسب كل منا حجته الخاصة.
+Desmond: Number of people helped. | عدد من تتم مساعدتهم.
+Lucia: How long the help lasts. | مدة دوام المساعدة.
+Chair: And I'd add a third: what happens if we say no. | وأضيف معيارًا ثالثًا: ماذا يحدث إن رفضنا.
+Desmond: If we refuse the well, people walk four kilometers for another year. | إن رفضنا البئر مشى الناس أربعة كيلومترات سنة أخرى.
+Lucia: If we refuse the school, it opens next year, with another donor. They've told me so. | وإن رفضنا المدرسة فستفتح العام القادم بمانح آخر. لقد قالوا لي ذلك.
+Chair: That's very honest of you, Lucia. You've just weakened your own case. | هذه أمانة كبيرة منك يا لوسيا. لقد أضعفتِ حجتك للتو.
+Lucia: I know. I'd rather lose the vote than hide it. | أعرف. أفضّل أن أخسر التصويت على أن أخفي ذلك.
+Desmond: Then let me be honest as well. The budget for the well has nothing in it for repairs. You were right about the pumps. | دعيني أكن صادقًا أيضًا إذن. ليس في ميزانية البئر شيء للصيانة. كنتِ محقة بشأن المضخات.
+Chair: How much would it take? | كم سيتطلب ذلك؟
+Desmond: Eight thousand would send four local people on Lucia's course. | ثمانية آلاف ترسل أربعة من أهل المنطقة إلى دورة لوسيا.
+Lucia: So the well, on condition that four people learn to look after it. | البئر إذن، بشرط أن يتعلم أربعة أشخاص العناية بها.
+Chair: And a letter to the school, saying yes for next year. All in favor? | ورسالة إلى المدرسة بالموافقة للعام القادم. من يوافق؟
+?Why does the chair ask for shared criteria?|Each speaker was judging differently.|The two projects cost exactly the same.|The meeting was running late.|قاس أحدهما بالعدد والأخرى بدوام الأثر.
+?What information weakens Lucia's case?|Another donor will support the school.|The school has only forty chairs.|The students have already left the district.|قالت إن المدرسة ستفتح العام القادم بمانح آخر.
+?What is the final decision?|to build the well and train people to maintain it|to divide the money equally between the two|to delay both projects for a year|البئر بشرط أن يتدرب أربعة من أهل المنطقة على صيانتها.
++proposals|مقترحات
++measure|يقيس
++generation|جيل
++donor|مانح
++on condition that|بشرط أن
+@B2-30|Beautiful Silence|صمت جميل
+=Cleo:yf, Mr. Rahman:usm
+Cleo: I'm rather nervous. We've won two prizes for this design. | أنا متوترة إلى حد ما. فزنا بجائزتين عن هذا التصميم.
+Mr. Rahman: Congratulations. Let me tell you what it sounds like. | تهانينا. دعيني أخبرك كيف يبدو صوته.
+Cleo: Please. | تفضل.
+Mr. Rahman: I open the app. "Button. Button. Image. Button." It's like being shown round a palace by someone who doesn't know the word "door". | أفتح التطبيق. «زر. زر. صورة. زر». كأن أحدًا يطوف بي في قصر وهو لا يعرف كلمة «باب».
+Cleo: Oh no. The icons are so clear that we never thought of naming them. | يا إلهي. الأيقونات واضحة جدًا حتى إننا لم نفكر قط في تسميتها.
+Mr. Rahman: Clear to whom? | واضحة لمن؟
+Cleo: Fair point. What else? | معك حق. ماذا أيضًا؟
+Mr. Rahman: The order is lovely. Whoever arranged the screens was thinking. I got from the front page to a booking without getting lost. | الترتيب رائع. من رتب الشاشات كان يفكر. وصلت من الصفحة الأولى إلى الحجز دون أن أتوه.
+Cleo: That was me! | كنت أنا!
+Mr. Rahman: Then you'll enjoy the next part less. The payment button only appears when you slide your finger along a curve. | إذن سيعجبك الجزء التالي أقل. زر الدفع لا يظهر إلا حين تمررين إصبعك على منحنى.
+Cleo: That's our signature movement. It's what the prize was for. | تلك حركتنا المميزة. نلنا الجائزة من أجلها.
+Mr. Rahman: I'm not asking you to remove it. Keep the curve, and put an ordinary button beside it for the rest of us. | لا أطلب منك إزالتها. احتفظي بالمنحنى وضعي بجانبه زرًا عاديًا لبقيتنا.
+Cleo: My colleagues will say that it spoils the page. | سيقول زملائي إنه يفسد الصفحة.
+Mr. Rahman: Ask them how they pay with a baby on one arm. It won't be only blind people who thank you. | اسأليهم كيف يدفعون وعلى ذراعهم رضيع. لن يشكرك المكفوفون وحدهم.
+Cleo: I hadn't looked at it that way. | لم أنظر إلى الأمر من هذه الزاوية.
+Mr. Rahman: Beauty isn't the enemy, you know. My grandmother's staircase was beautiful, and it had a handrail. | الجمال ليس العدو كما تعلمين. كان درج جدتي جميلًا وكان له درابزين.
+Cleo: May I quote that in the meeting? | هل لي أن أقتبس ذلك في الاجتماع؟
+Mr. Rahman: You may. And bring me the next version before it wins anything. | لك ذلك. وأحضري لي النسخة التالية قبل أن تفوز بأي شيء.
+?What is the main problem with the icons?|They have no names for a screen reader.|They are too small to press.|They change color every time he touches one.|لا يسمع إلا كلمة «زر» لأن الأيقونات بلا أسماء.
+?What does Mr. Rahman suggest about the curve?|Add a simple alternative next to it.|Remove it from every page.|Make it twice as large.|طلب إبقاء المنحنى مع زر عادي بجانبه.
+?What is the point of the staircase comparison?|Useful features and beauty can go together.|Old buildings are safer than new ones.|Design prizes are seldom given to the right people.|كان الدرج جميلًا وله درابزين في الوقت نفسه.
++palace|قصر
++icons|أيقونات
++curve|منحنى
++spoils|يفسد
++handrail|درابزين
+@B2-31|No Slides|بلا شرائح
+=Vince:usm, Hope:ukf
+Vince: They're gone. Forty slides. The file says "damaged", and we're on in ten minutes. | اختفت. أربعون شريحة. يقول الملف «تالف»، وسنبدأ بعد عشر دقائق.
+Hope: All right. Put the laptop down before you damage that too. | حسنًا. ضع الحاسوب قبل أن تتلفه أيضًا.
+Vince: Shall I try to rebuild them? | هل أحاول أن أعيد بناءها؟
+Hope: In ten minutes you'd make four bad ones. Tell me this: what do they need to remember tomorrow? | في عشر دقائق ستصنع أربعًا سيئة. قل لي: ماذا يحتاجون أن يتذكروا غدًا؟
+Vince: That the old bridge will fail in six years, and that repairing it now costs a third of replacing it. | إن الجسر القديم سينهار بعد ست سنوات، وإن إصلاحه الآن يكلف ثلث استبداله.
+Hope: That's one sentence. What were the other thirty-nine slides for? | هذه جملة واحدة. لماذا كانت الشرائح التسع والثلاثون الأخرى؟
+Vince: To make me feel safe, I think. | لتشعرني بالأمان على ما أظن.
+Hope: Is there a whiteboard in there? | هل يوجد لوح أبيض هناك؟
+Vince: Yes, a big one. | نعم، لوح كبير.
+Hope: Then draw the bridge. Badly is fine. Put a cross where the crack is, and don't say a word until they're looking at it. | ارسم الجسر إذن. لا بأس إن كان رسمًا سيئًا. ضع علامة حيث الشق ولا تقل كلمة حتى ينظروا إليه.
+Vince: And the figures? | والأرقام؟
+Hope: Two numbers only. Write one on the left and one on the right, and let them do the subtraction. | رقمان فقط. اكتب واحدًا على اليسار وآخر على اليمين ودعهم يطرحون.
+Vince: What if they ask something that was on slide thirty-one? | وماذا لو سألوا عن شيء كان في الشريحة الحادية والثلاثين؟
+Hope: "I'll send you that this afternoon." It's a complete answer. People respect it. | «سأرسل إليكم ذلك بعد الظهر». إنه جواب كامل. والناس يحترمونه.
+Vince: My hands are shaking. | يداي ترتجفان.
+Hope: Good, hold the pen with them. How long have you worked on this bridge? | جيد، أمسك بهما القلم. منذ متى تعمل على هذا الجسر؟
+Vince: Seven years. | سبع سنوات.
+Hope: Then nobody in that room can stop you talking about it. Go on. I'll bring the water. | إذن لا يستطيع أحد في تلك القاعة أن يوقفك عن الحديث عنه. هيا. سأحضر الماء.
+Vince: Hope? If this goes well, I'm deleting the backup. | هوب؟ إن سار هذا جيدًا فسأحذف النسخة الاحتياطية.
+Hope: There's a backup? | هناك نسخة احتياطية؟
+?What does Hope ask Vince to do first?|identify his main message|repair the damaged file|ask the audience for a later start|سألته ماذا يحتاجون أن يتذكروا غدًا.
+?Why did Vince have forty slides?|They gave him a sense of security.|The audience had requested them.|Each one showed a different bridge.|اعترف أنها كانت تشعره بالأمان.
+?What advice does she give about unexpected questions?|promise to send the answer later|invent a reasonable figure|move on to another subject|قالت إن «سأرسل إليكم ذلك» جواب كامل.
++damaged|تالف
++replacing|استبدال
++figures|أرقام
++subtraction|طرح
++backup|نسخة احتياطية
+@B2-32|Four Thousand Strangers|أربعة آلاف غريب
+=Gemma:usf, Rolf:ukm
+Gemma: I nearly bought a pillow last night because four thousand people told me to. | كدت أشتري وسادة الليلة الماضية لأن أربعة آلاف شخص نصحوني بها.
+Rolf: Do you know any of them? | هل تعرفين أيًا منهم؟
+Gemma: Not one. If a stranger on the bus said, "Buy this pillow," I'd change seats. | ولا واحدًا. لو قال لي غريب في الحافلة «اشتري هذه الوسادة» لغيرت مقعدي.
+Rolf: It's the number that does it. We assume that four thousand people can't all be wrong. | الرقم هو السبب. نفترض أن أربعة آلاف شخص لا يمكن أن يخطئوا جميعًا.
+Gemma: Can they? | وهل يمكن؟
+Rolf: They can all be the same person. Or they can be honest and still mislead you. | قد يكونون جميعًا الشخص نفسه. وقد يكونون صادقين ومع ذلك يضللونك.
+Gemma: How could honest people mislead me? | كيف يضللني الصادقون؟
+Rolf: Think about who bothers to write. The delighted, the furious, and nobody in between. | فكري فيمن يكلف نفسه الكتابة. المبتهجون والغاضبون ولا أحد بينهما.
+Gemma: I've never reviewed a thing that was simply all right. | لم أقيّم قط شيئًا كان لا بأس به فحسب.
+Rolf: And most people write on the first day, when a pillow is always wonderful. | ومعظم الناس يكتبون في اليوم الأول، حين تكون الوسادة رائعة دائمًا.
+Gemma: So are they worthless? | هل هي بلا قيمة إذن؟
+Rolf: No. You just have to read them like a detective. I skip the five stars and the one stars. | لا. عليك فقط أن تقرئيها كمحقق. أتخطى النجوم الخمس والنجمة الواحدة.
+Gemma: What's left? | ماذا يبقى؟
+Rolf: The three-star people. They say, "It's fine, but it goes flat after a month." That person has nothing to sell you. | أصحاب النجوم الثلاث. يقولون: «لا بأس بها، لكنها تصبح مسطحة بعد شهر». هذا الشخص ليس لديه ما يبيعك إياه.
+Gemma: Details, and a complaint about something real. | تفاصيل وشكوى من شيء حقيقي.
+Rolf: And a date. A review without a date is a rumor. | وتاريخ. التقييم بلا تاريخ شائعة.
+Gemma: Do you ever just ask a friend? | ألا تسأل صديقًا فحسب أحيانًا؟
+Rolf: I asked my sister about a vacuum cleaner once. She talked for an hour, and I still have it, fourteen years later. | سألت أختي مرة عن مكنسة كهربائية. تحدثت ساعة، وما زالت لدي بعد أربع عشرة سنة.
+Gemma: What pillow does your sister use? | أي وسادة تستعمل أختك؟
+?Why can honest reviews be misleading?|Mostly people with strong feelings write them.|They are often badly translated from other languages.|They are written by experts.|يكتب المبتهجون والغاضبون ولا يكتب من بينهما.
+?Why does Rolf prefer three-star reviews?|They tend to be specific and balanced.|They are shorter than the others.|They are written by his friends.|فيها تفاصيل وشكوى حقيقية ولا مصلحة لصاحبها.
+?What does the vacuum cleaner story suggest?|One trusted opinion may outweigh thousands.|Older machines are usually better made than new ones.|His sister works in a shop.|نصيحة أخته وحدها خدمته أربع عشرة سنة.
++mislead|يضلل
++delighted|مبتهج
++worthless|بلا قيمة
++skip|يتخطى
++rumor|شائعة
+@B2-33|The Last Day at Number Forty|اليوم الأخير في رقم أربعين
+=Agnes:ukf
+Agnes: I turned the sign to "Open" this morning for the last time, and the string broke. | قلبت اللافتة إلى «مفتوح» هذا الصباح للمرة الأخيرة فانقطع الخيط.
+Agnes: I've sold buttons, thread and advice from this counter for thirty years, and mostly it was the advice that people came for. | بعت الأزرار والخيوط والنصائح من هذه الطاولة ثلاثين سنة، وغالبًا كان الناس يأتون من أجل النصائح.
+Agnes: When I opened, there were four shops like mine in the city. Nobody threw away a coat because it had lost a button. | حين افتتحت كانت في المدينة أربعة متاجر كمتجري. لم يكن أحد يرمي معطفًا لأنه فقد زرًا.
+Agnes: Then coats became cheaper than buttons, or so it seemed, and one by one the others closed. | ثم صارت المعاطف أرخص من الأزرار، أو هكذا بدا، وأغلقت المتاجر الأخرى واحدًا بعد آخر.
+Agnes: I'm not going to tell you that everything was better. The roof leaked, and in the first winter I wore two hats. | لن أقول لكم إن كل شيء كان أفضل. كان السقف يسرب، وفي الشتاء الأول كنت ألبس قبعتين.
+Agnes: But I knew who was getting married, because they came for white ribbon. | لكني كنت أعرف من سيتزوج لأنهم كانوا يأتون لشراء شريط أبيض.
+Agnes: I knew who had died, because somebody would come in with a jacket and ask me to make it smaller. | وكنت أعرف من مات، لأن أحدًا كان يدخل ومعه سترة ويطلب مني أن أصغّرها.
+Agnes: One man bought a single button every month for two years. He had no coat at all, as far as I could tell. | كان رجل يشتري زرًا واحدًا كل شهر مدة سنتين. لم يكن لديه معطف أصلًا بحسب ما رأيت.
+Agnes: It wasn't the button that he needed, and neither of us ever mentioned it. | لم يكن الزر هو ما يحتاج إليه، ولم يذكر أي منا ذلك قط.
+Agnes: People have been asking me all week whether I'm sad. | يسألني الناس طوال الأسبوع هل أنا حزينة.
+Agnes: I tell them that a shop isn't a person. It's allowed to finish. | أقول لهم إن المتجر ليس إنسانًا. يُسمح له أن ينتهي.
+Agnes: This afternoon a girl of about sixteen came in with torn trousers, and she asked whether I could teach her instead of selling her something. | بعد ظهر اليوم دخلت فتاة في السادسة عشرة تقريبًا ببنطال ممزق، وسألت هل أستطيع أن أعلمها بدل أن أبيعها شيئًا.
+Agnes: We sat in the window for an hour. Two more came in to watch, and they pulled up boxes to sit on. | جلسنا عند النافذة ساعة. ودخلت اثنتان أخريان لتشاهدا وسحبتا صناديق لتجلسا عليها.
+Agnes: By six, there were seven of them, and I'd run out of boxes. | بحلول السادسة كنّ سبعًا، وقد نفدت الصناديق.
+Agnes: I've turned the sign round now. It hangs by a piece of green thread, the strongest that I had. | قلبت اللافتة الآن. إنها معلقة بقطعة من الخيط الأخضر، أقوى ما كان لدي.
+Agnes: It says "Closed" on it. And underneath, in pencil: "Lessons, Thursdays, my kitchen. Bring something broken." | مكتوب عليها «مغلق». وتحتها بقلم الرصاص: «دروس أيام الخميس في مطبخي. أحضروا شيئًا مكسورًا».
+?Why did shops like hers disappear?|People began to replace things, not repair them.|The city made rents too high for any small business.|The owners had all moved abroad.|صارت المعاطف أرخص فلم يعد الناس يصلحونها.
+?What did the man with the buttons really want?|a little human contact|a discount for regular customers|a button of a rare color|لم يكن لديه معطف، فكان يحتاج إلى الرفقة لا الزر.
+?What does the sign tell us about her future?|She will go on teaching what she knows.|She will open a larger shop.|She will leave the city on Thursday.|كتبت أن الدروس أيام الخميس في مطبخها.
++counter|طاولة البيع
++thread|خيط
++leaked|سرّب
++ribbon|شريط
++torn|ممزق

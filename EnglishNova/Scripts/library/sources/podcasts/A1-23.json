@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "Maybe a Small Umbrella",
+  "titleAr": "ربما مظلة صغيرة",
+  "lines": [
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "It will be sunny today. The radio says it.",
+    "ar": "سيكون الجو مشمسًا اليوم. هكذا يقول المذياع."
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "Take the umbrella, Carl.",
+    "ar": "خذ المظلة يا كارل."
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "Why? There isn't one cloud.",
+    "ar": "لماذا؟ لا توجد غيمة واحدة."
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "My knee hurts. It will rain.",
+    "ar": "ركبتي تؤلمني. ستمطر."
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "Your knee is not a weather station!",
+    "ar": "ركبتك ليست محطة أرصاد!"
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "It was right last week.",
+    "ar": "كانت محقة الأسبوع الماضي."
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "Last week it rained every day.",
+    "ar": "الأسبوع الماضي أمطرت كل يوم."
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "Take the small one. Maybe you won't need it.",
+    "ar": "خذ الصغيرة. ربما لن تحتاج إليها."
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "OK, OK. I'll take it. For your knee.",
+    "ar": "حسنًا، حسنًا. سآخذها. من أجل ركبتك."
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "Good. Now open the door.",
+    "ar": "جيد. الآن افتح الباب."
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "Oh.",
+    "ar": "آه."
+   },
+   {
+    "speaker": "Emma",
+    "voice": "uk-female",
+    "text": "What is it?",
+    "ar": "ما الأمر؟"
+   },
+   {
+    "speaker": "Carl",
+    "voice": "us-male",
+    "text": "It's raining. How is your other knee?",
+    "ar": "إنها تمطر. كيف ركبتك الأخرى؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the radio say?",
+    "choices": [
+     "It will be sunny.",
+     "It will be windy.",
+     "It will be cold."
+    ],
+    "answer": "It will be sunny.",
+    "why": "قال كارل It will be sunny today."
+   },
+   {
+    "q": "Why does Emma think it will rain?",
+    "choices": [
+     "Her knee hurts.",
+     "She sees a cloud.",
+     "She heard the news."
+    ],
+    "answer": "Her knee hurts.",
+    "why": "ركبتها تؤلمها فتتوقع المطر."
+   },
+   {
+    "q": "Who is right?",
+    "choices": [
+     "Emma",
+     "Carl",
+     "the radio"
+    ],
+    "answer": "Emma",
+    "why": "فتح الباب فوجدها تمطر."
+   }
+  ],
+  "words": [
+   {
+    "en": "sunny",
+    "ar": "مشمس"
+   },
+   {
+    "en": "cloud",
+    "ar": "غيمة"
+   },
+   {
+    "en": "knee",
+    "ar": "ركبة"
+   },
+   {
+    "en": "hurts",
+    "ar": "يؤلم"
+   },
+   {
+    "en": "maybe",
+    "ar": "ربما"
+   }
+  ]
+ },
+ "log": []
+}

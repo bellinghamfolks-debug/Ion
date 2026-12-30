@@ -110,7 +110,7 @@
     "choices": [
      "when the number has a plus sign",
      "when the number is too long",
-     "when she uses it at night"
+     "when she uses it late at night"
     ],
     "answer": "when the number has a plus sign",
     "why": "مع علامة الزائد يفشل الحفظ، ومن دونها ينجح."

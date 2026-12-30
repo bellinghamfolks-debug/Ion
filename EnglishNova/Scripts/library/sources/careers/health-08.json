@@ -105,7 +105,7 @@
     "q": "What does \"twice a day\" mean on the label?",
     "choices": [
      "at two separate times",
-     "two tablets together",
+     "two tablets at the same time",
      "every two days"
     ],
     "answer": "at two separate times",
@@ -126,7 +126,7 @@
     "choices": [
      "Her screen reader can read it.",
      "She has lost the leaflet.",
-     "She wants a second opinion."
+     "She wants a second opinion about it."
     ],
     "answer": "Her screen reader can read it.",
     "why": "الخط صغير جدًا وهي تستخدم قارئ شاشة."

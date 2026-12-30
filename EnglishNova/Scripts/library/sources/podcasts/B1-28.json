@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "The Apple Tree",
+  "titleAr": "شجرة التفاح",
+  "lines": [
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "Mrs. Novak, your tree is throwing apples at my greenhouse.",
+    "ar": "سيدة نوفاك، شجرتك ترمي التفاح على بيتي الزجاجي."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "It's a tree, Mr. Shaw. It doesn't throw. It drops.",
+    "ar": "إنها شجرة يا سيد شو. هي لا ترمي، بل تُسقط."
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "It has dropped through two windows since August.",
+    "ar": "أسقطت التفاح عبر نافذتين منذ أغسطس."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "My grandfather planted that tree before your house was built.",
+    "ar": "زرع جدي تلك الشجرة قبل أن يُبنى بيتك."
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "I'm not asking you to cut it down. I'm asking you to cut one branch.",
+    "ar": "لا أطلب منك قطعها. أطلب منك قطع غصن واحد."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "Which one?",
+    "ar": "أي غصن؟"
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "The one that's sitting on my fence like a cat.",
+    "ar": "الذي يجلس على سياجي كالقطة."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "That's the best branch! It gives half the fruit.",
+    "ar": "هذا أفضل غصن! إنه يعطي نصف الثمار."
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "I know. I've been collecting it with a bucket.",
+    "ar": "أعرف. كنت أجمعها بدلو."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "You've been eating my apples?",
+    "ar": "كنت تأكل تفاحي؟"
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "I've been making jam. It seemed a pity to waste them.",
+    "ar": "كنت أصنع المربى. بدا من المؤسف أن تضيع."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "Is it any good?",
+    "ar": "هل هي جيدة؟"
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "My wife used to say that it was the only thing I could cook.",
+    "ar": "كانت زوجتي تقول إنها الشيء الوحيد الذي أجيد طهيه."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "Hmm. What if we didn't cut the branch, but put a net under it?",
+    "ar": "همم. ماذا لو لم نقطع الغصن ووضعنا تحته شبكة؟"
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "On my side or yours?",
+    "ar": "في جهتي أم في جهتك؟"
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "Across both. We'd have to take down a bit of the fence.",
+    "ar": "عبر الجهتين. سنضطر إلى إزالة جزء من السياج."
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "I never liked that fence.",
+    "ar": "لم يعجبني ذلك السياج قط."
+   },
+   {
+    "speaker": "Mrs. Novak",
+    "voice": "us-female",
+    "text": "Nor did I. I'll pay for the glass, and you'll give me twelve jars.",
+    "ar": "ولا أنا. سأدفع ثمن الزجاج وتعطيني اثني عشر مرطبانًا."
+   },
+   {
+    "speaker": "Mr. Shaw",
+    "voice": "uk-male",
+    "text": "Ten, and you help me with the sugar.",
+    "ar": "عشرة، وتساعدينني في السكر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Mr. Shaw's complaint?",
+    "choices": [
+     "Falling apples break his glass.",
+     "The tree blocks his light.",
+     "The leaves cover his car every autumn."
+    ],
+    "answer": "Falling apples break his glass.",
+    "why": "كسر التفاح نافذتين في بيته الزجاجي."
+   },
+   {
+    "q": "What has he been doing with the apples?",
+    "choices": [
+     "making jam",
+     "selling them",
+     "giving them to animals"
+    ],
+    "answer": "making jam",
+    "why": "كان يصنع المربى كي لا تضيع."
+   },
+   {
+    "q": "What do they agree to do?",
+    "choices": [
+     "share a net and open the fence",
+     "cut down the whole tree",
+     "build a higher fence"
+    ],
+    "answer": "share a net and open the fence",
+    "why": "شبكة عبر الجهتين وإزالة جزء من السياج."
+   }
+  ],
+  "words": [
+   {
+    "en": "planted",
+    "ar": "زرع"
+   },
+   {
+    "en": "branch",
+    "ar": "غصن"
+   },
+   {
+    "en": "waste",
+    "ar": "يهدر"
+   },
+   {
+    "en": "net",
+    "ar": "شبكة"
+   },
+   {
+    "en": "jars",
+    "ar": "مرطبانات"
+   }
+  ]
+ },
+ "log": []
+}

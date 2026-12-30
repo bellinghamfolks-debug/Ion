@@ -106,7 +106,7 @@
     "choices": [
      "A larger order lets her lower the price.",
      "She has only fifty cups left.",
-     "She wants to know his shop's size."
+     "She wants to find out how big his shop is."
     ],
     "answer": "A larger order lets her lower the price.",
     "why": "ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا."
@@ -125,7 +125,7 @@
     "q": "What does Leila get in return for the final price?",
     "choices": [
      "payment before each delivery",
-     "a place in his catalogue",
+     "a full page in his new catalogue",
      "a longer contract"
     ],
     "answer": "payment before each delivery",

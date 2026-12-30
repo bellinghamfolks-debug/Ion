@@ -165,7 +165,7 @@
      "choices": [
       "Each had turned the boy away.",
       "Each had asked for his play.",
-      "Each had written to Lina."
+      "Each had written a letter to Lina."
      ],
      "answer": "Each had turned the boy away.",
      "why": "وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب."
@@ -363,7 +363,7 @@
      "choices": [
       "He enjoyed being heard at last.",
       "He was paid by three boys.",
-      "He wanted Omar to lose money."
+      "He wanted Omar to lose all his listeners."
      ],
      "answer": "He enjoyed being heard at last.",
      "why": "كانت البلدة كلها تستمع إلى شيء صنعه لأول مرة."
@@ -770,7 +770,7 @@
      "q": "What did Toby tell the children?",
      "choices": [
       "to check instead of simply trusting",
-      "to avoid talking to strangers",
+      "to avoid talking to people they don't know",
       "to learn how to copy voices"
      ],
      "answer": "to check instead of simply trusting",
@@ -781,7 +781,7 @@
      "choices": [
       "The tower is locked and Ben has the key.",
       "The bell was sold the year before.",
-      "The bell has never rung on a Tuesday."
+      "The bell has never once been rung on a Tuesday."
      ],
      "answer": "The tower is locked and Ben has the key.",
      "why": "البرج مقفل ومعه المفتاح الوحيد وهو واقف معهم."

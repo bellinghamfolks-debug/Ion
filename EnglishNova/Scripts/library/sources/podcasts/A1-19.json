@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "title": "Your Arm, Please",
+  "titleAr": "ذراعك من فضلك",
+  "lines": [
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "Good morning, sir. I'm Kelly. I work here.",
+    "ar": "صباح الخير يا سيدي. أنا كيلي. أعمل هنا."
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "Hello, Kelly. I'm taking the train to Oxford.",
+    "ar": "مرحبًا يا كيلي. سأركب القطار إلى أكسفورد."
+   },
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "Can I help you? It's my first week.",
+    "ar": "هل أساعدك؟ هذا أسبوعي الأول."
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "Yes, please. Can I take your arm?",
+    "ar": "نعم من فضلك. هل لي أن أمسك بذراعك؟"
+   },
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "Oh! I don't pull you?",
+    "ar": "آه! ألا أسحبك أنا؟"
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "No, please don't pull. I hold your arm, and I walk behind you.",
+    "ar": "لا، من فضلك لا تسحبيني. أمسك بذراعك وأمشي خلفك."
+   },
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "Like this?",
+    "ar": "هكذا؟"
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "That's right. And tell me about steps.",
+    "ar": "هكذا تمامًا. وأخبريني عن الدرج."
+   },
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "There are three steps, going down.",
+    "ar": "هناك ثلاث درجات إلى الأسفل."
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "Very good. \"Going down\" is important!",
+    "ar": "جيد جدًا. عبارة «إلى الأسفل» مهمة!"
+   },
+   {
+    "speaker": "Kelly",
+    "voice": "young-female",
+    "text": "The train is here. The door is on your right.",
+    "ar": "القطار هنا. الباب على يمينك."
+   },
+   {
+    "speaker": "Mr. Grant",
+    "voice": "us-male",
+    "text": "Thank you, Kelly. You ask before you help. That's the best thing.",
+    "ar": "شكرًا يا كيلي. أنتِ تسألين قبل أن تساعدي. هذا أفضل شيء."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Mr. Grant like to walk?",
+    "choices": [
+     "He holds Kelly's arm.",
+     "Kelly pulls his hand.",
+     "He walks in front."
+    ],
+    "answer": "He holds Kelly's arm.",
+    "why": "يمسك بذراعها ويمشي خلفها."
+   },
+   {
+    "q": "What information about the steps is important?",
+    "choices": [
+     "up or down",
+     "their color",
+     "their age"
+    ],
+    "answer": "up or down",
+    "why": "قال إن عبارة going down مهمة."
+   },
+   {
+    "q": "What does Mr. Grant like about Kelly?",
+    "choices": [
+     "She asks first.",
+     "She is fast.",
+     "She is quiet."
+    ],
+    "answer": "She asks first.",
+    "why": "قال You ask before you help."
+   }
+  ],
+  "words": [
+   {
+    "en": "hold",
+    "ar": "يمسك"
+   },
+   {
+    "en": "pull",
+    "ar": "يسحب"
+   },
+   {
+    "en": "steps",
+    "ar": "درجات"
+   },
+   {
+    "en": "on your right",
+    "ar": "على يمينك"
+   },
+   {
+    "en": "behind you",
+    "ar": "خلفك"
+   }
+  ]
+ },
+ "log": []
+}

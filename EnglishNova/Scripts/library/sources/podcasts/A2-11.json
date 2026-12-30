@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Delivered to Whom?",
+  "titleAr": "سُلّم إلى من؟",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Fast Post, this is Carla. How can I help?",
+    "ar": "البريد السريع، معك كارلا. كيف أساعدك؟"
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "My parcel was delivered yesterday at noon, but I don't have it.",
+    "ar": "سُلّم طردي أمس ظهرًا، لكنه ليس معي."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Let me check. Yes, somebody signed for it.",
+    "ar": "دعني أتحقق. نعم، وقّع أحدهم عند استلامه."
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "That's strange. I was at work until six.",
+    "ar": "هذا غريب. كنت في العمل حتى السادسة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "The signature says \"Biscuit\".",
+    "ar": "التوقيع يقول «بسكويت»."
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "Biscuit? Biscuit is my neighbor's dog!",
+    "ar": "بسكويت؟ بسكويت كلب جارتي!"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "I'm sorry, sir. Did you say a dog?",
+    "ar": "عفوًا يا سيدي. هل قلت كلب؟"
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "Yes. First the driver came to my door, and then he probably went next door.",
+    "ar": "نعم. جاء السائق إلى بابي أولًا ثم ذهب على الأرجح إلى الباب المجاور."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "And your neighbor wrote the dog's name?",
+    "ar": "وكتبت جارتك اسم الكلب؟"
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "She always does that. She says it's safer.",
+    "ar": "تفعل ذلك دائمًا. تقول إنه أكثر أمانًا."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Could you ask her while I wait?",
+    "ar": "هل يمكنك أن تسألها وأنا أنتظر؟"
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "One moment. I can see it from here. He's sleeping on it.",
+    "ar": "لحظة. أستطيع رؤيته من هنا. إنه نائم عليه."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Would you like to make a complaint?",
+    "ar": "هل تود تقديم شكوى؟"
+   },
+   {
+    "speaker": "Mr. Osman",
+    "voice": "us-male",
+    "text": "No, thank you. He looks very comfortable.",
+    "ar": "لا، شكرًا. يبدو مرتاحًا جدًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the problem at first?",
+    "choices": [
+     "The parcel is missing.",
+     "The parcel is broken.",
+     "The parcel has no name on it."
+    ],
+    "answer": "The parcel is missing.",
+    "why": "سُلّم الطرد لكنه ليس معه."
+   },
+   {
+    "q": "Who is Biscuit?",
+    "choices": [
+     "a dog",
+     "a driver",
+     "a neighbor's son"
+    ],
+    "answer": "a dog",
+    "why": "قال إنه كلب جارته."
+   },
+   {
+    "q": "Where was the parcel?",
+    "choices": [
+     "at the neighbor's house",
+     "at the post office",
+     "at his work"
+    ],
+    "answer": "at the neighbor's house",
+    "why": "رآه من مكانه والكلب نائم عليه."
+   }
+  ],
+  "words": [
+   {
+    "en": "parcel",
+    "ar": "طرد"
+   },
+   {
+    "en": "signed for",
+    "ar": "وقّع عند الاستلام"
+   },
+   {
+    "en": "neighbor",
+    "ar": "جار"
+   },
+   {
+    "en": "probably",
+    "ar": "على الأرجح"
+   },
+   {
+    "en": "complaint",
+    "ar": "شكوى"
+   }
+  ]
+ },
+ "log": []
+}

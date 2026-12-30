@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "title": "The Other Park Hotel",
+  "titleAr": "فندق بارك الآخر",
+  "lines": [
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "Here we are. The Park Hotel.",
+    "ar": "وصلنا. فندق بارك."
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "This isn't my hotel. My hotel is white.",
+    "ar": "هذا ليس فندقي. فندقي أبيض."
+   },
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "You said the Park Hotel, on Lake Street.",
+    "ar": "قلتِ فندق بارك في شارع ليك."
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "No, the Park View Hotel. On Lark Street.",
+    "ar": "لا، فندق بارك فيو. في شارع لارك."
+   },
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "Lark, with an R?",
+    "ar": "لارك، بحرف الراء؟"
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "Yes. L, A, R, K. Like the bird.",
+    "ar": "نعم. لام، ألف، راء، كاف. كاسم الطائر."
+   },
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "Oh! That's on the other side of the river.",
+    "ar": "آه! إنه في الجانب الآخر من النهر."
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "Is it far?",
+    "ar": "هل هو بعيد؟"
+   },
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "Ten minutes. I turn left at the bridge.",
+    "ar": "عشر دقائق. أنعطف يسارًا عند الجسر."
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "Do I pay for both trips?",
+    "ar": "هل أدفع أجرة الرحلتين؟"
+   },
+   {
+    "speaker": "Driver",
+    "voice": "us-male",
+    "text": "No. My ears, my mistake.",
+    "ar": "لا. أذناي، وخطئي."
+   },
+   {
+    "speaker": "Sofia",
+    "voice": "us-female",
+    "text": "You're very kind. And next time, I'll write it down.",
+    "ar": "أنت لطيف جدًا. وفي المرة القادمة سأكتبه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the name of Sofia's hotel?",
+    "choices": [
+     "Park View",
+     "Park",
+     "Lake View"
+    ],
+    "answer": "Park View",
+    "why": "فندقها Park View والسائق ذهب إلى Park."
+   },
+   {
+    "q": "Which street is it on?",
+    "choices": [
+     "Lark Street",
+     "Lake Street",
+     "Bridge Street"
+    ],
+    "answer": "Lark Street",
+    "why": "لارك بحرف الراء."
+   },
+   {
+    "q": "Who pays for the mistake?",
+    "choices": [
+     "the driver",
+     "Sofia",
+     "the hotel"
+    ],
+    "answer": "the driver",
+    "why": "قال My mistake ولم يأخذ أجرة الرحلة الأولى."
+   }
+  ],
+  "words": [
+   {
+    "en": "on the other side",
+    "ar": "في الجانب الآخر"
+   },
+   {
+    "en": "far",
+    "ar": "بعيد"
+   },
+   {
+    "en": "turn left",
+    "ar": "أنعطف يسارًا"
+   },
+   {
+    "en": "pay",
+    "ar": "يدفع"
+   },
+   {
+    "en": "mistake",
+    "ar": "خطأ"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Two Weeks Late",
+  "titleAr": "تأخير أسبوعين",
+  "lines": [
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "Shall we call them now, or shall we wait until Friday?",
+    "ar": "هل نتصل بهم الآن أم ننتظر حتى الجمعة؟"
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "If we wait, we'll be two weeks late and dishonest.",
+    "ar": "إن انتظرنا فسنكون متأخرين أسبوعين وغير صادقين."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "You're right. What do we say first?",
+    "ar": "أنت محق. ماذا نقول أولًا؟"
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "The bad news. People hear nothing else until they've heard it.",
+    "ar": "الخبر السيئ. لا يسمع الناس شيئًا آخر حتى يسمعوه."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "\"We're calling because the kitchen won't be ready on the tenth.\"",
+    "ar": "«نتصل بكم لأن المطبخ لن يكون جاهزًا في العاشر»."
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "Good. Then the new date, before they have to ask for it.",
+    "ar": "جيد. ثم الموعد الجديد قبل أن يضطروا إلى السؤال عنه."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "\"It'll be ready on the twenty-fourth.\" And should I explain about the wood?",
+    "ar": "«سيكون جاهزًا في الرابع والعشرين». وهل أشرح مسألة الخشب؟"
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "One sentence. If you give five reasons, they sound like excuses.",
+    "ar": "جملة واحدة. إن ذكرتِ خمسة أسباب بدت أعذارًا."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "\"The wood arrived damaged, and we refused to use it.\"",
+    "ar": "«وصل الخشب تالفًا فرفضنا استعماله»."
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "I like \"refused\". It shows that we're on their side.",
+    "ar": "تعجبني كلمة «رفضنا». تظهر أننا في صفهم."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "They have forty guests on the fifteenth, Dean. It's her parents' anniversary.",
+    "ar": "لديهم أربعون ضيفًا في الخامس عشر يا دين. إنها ذكرى زواج والديها."
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "Then \"sorry\" isn't enough. What can we actually do for them?",
+    "ar": "إذن لا يكفي أن نقول «آسفون». ماذا نستطيع أن نفعل لهم فعلًا؟"
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "We could lend them the cooker from our showroom.",
+    "ar": "يمكننا أن نعيرهم موقد صالة العرض."
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "And I could put in the sink by the fourteenth, if I work on Sunday.",
+    "ar": "ويمكنني تركيب المغسلة قبل الرابع عشر إن عملت يوم الأحد."
+   },
+   {
+    "speaker": "Priya",
+    "voice": "uk-female",
+    "text": "I'll dial. Who's going to talk?",
+    "ar": "سأتصل. من سيتكلم؟"
+   },
+   {
+    "speaker": "Dean",
+    "voice": "us-male",
+    "text": "You are. When I'm nervous, I make jokes about wood.",
+    "ar": "أنتِ. حين أتوتر ألقي نكاتًا عن الخشب."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What should they say first?",
+    "choices": [
+     "that the work will be late",
+     "that the wood is expensive",
+     "that they are very busy"
+    ],
+    "answer": "that the work will be late",
+    "why": "قال دين إن الناس لا يسمعون شيئًا قبل الخبر السيئ."
+   },
+   {
+    "q": "Why give only one reason?",
+    "choices": [
+     "Too many reasons sound like excuses.",
+     "The clients are in a hurry.",
+     "They do not know the others at the party."
+    ],
+    "answer": "Too many reasons sound like excuses.",
+    "why": "قال إن خمسة أسباب تبدو أعذارًا."
+   },
+   {
+    "q": "How will they help the clients?",
+    "choices": [
+     "by lending a cooker and fitting a sink",
+     "by paying for a restaurant",
+     "by changing the date of the party"
+    ],
+    "answer": "by lending a cooker and fitting a sink",
+    "why": "سيعيرونهم موقدًا ويركب دين المغسلة قبل الحفل."
+   }
+  ],
+  "words": [
+   {
+    "en": "excuses",
+    "ar": "أعذار"
+   },
+   {
+    "en": "damaged",
+    "ar": "تالف"
+   },
+   {
+    "en": "refused",
+    "ar": "رفض"
+   },
+   {
+    "en": "anniversary",
+    "ar": "ذكرى سنوية"
+   },
+   {
+    "en": "lend",
+    "ar": "يعير"
+   }
+  ]
+ },
+ "log": []
+}

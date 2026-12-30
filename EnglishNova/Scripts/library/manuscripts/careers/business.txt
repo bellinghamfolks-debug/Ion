@@ -65,7 +65,7 @@ Tim: I'll write it again now. It will take two minutes. | سأعيد كتابت�
 *I'll write it again|سأعيد كتابتها
 >You must ask a supplier by email for a price list; tell the tutor, who is your colleague, what you will write line by line.
 ?What was wrong with Tim's first email?|The request was hard to find.|The grammar was full of mistakes.|It was sent to the wrong person.|تقول نورا إن لغته جيدة لكن السؤال كان مختبئًا في نهاية الرسالة.
-?Why does Nora want a date in the email?|So she knows when to answer.|So she can file it.|So it looks more polite.|من دون موعد قد ترسل القائمة الشهر القادم كما قالت مازحة.
+?Why does Nora want a date in the email?|So she knows when to answer.|So she can file it.|So it looks more polite to him.|من دون موعد قد ترسل القائمة الشهر القادم كما قالت مازحة.
 ?Which subject line does Tim choose in the end?|Price list needed by Wednesday|Hello from Tim|Best regards|هذا العنوان يوضح الطلب والموعد دون فتح الرسالة.
 ?What should Tim leave out of emails to clients?|smiley faces|his full name|a polite line|طلبت منه نورا ألا يضع وجوهًا ضاحكة للعملاء.
 +email|رسالة إلكترونية
@@ -103,9 +103,9 @@ Karim: Thank you for your help. Goodbye. | شكرًا على مساعدتك. م�
 *He'll call you back|سيعاود الاتصال بك
 *Thank you for your help.|شكرًا على مساعدتك.
 >You call a furniture company because part of your order is missing; the tutor is the receptionist and the manager is not available.
-?What went wrong with the order?|Someone heard the wrong number.|The chairs were broken.|The hotel paid too little.|sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين.
+?What went wrong with the order?|Someone heard the wrong number.|The chairs were broken.|The hotel paid too late this time.|sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين.
 ?How does Karim make the number clear?|He says each digit separately.|He sends an email.|He speaks more loudly.|قال one six ثم six zero رقمًا رقمًا.
-?Why is the matter urgent?|There is a wedding on Saturday.|The hotel closes at six.|Mr. Dunn is leaving town.|الحفل يوم السبت والضيوف يحتاجون إلى كراسي.
+?Why is the matter urgent?|There is a wedding on Saturday.|The hotel closes at six.|Mr. Dunn is leaving town tomorrow.|الحفل يوم السبت والضيوف يحتاجون إلى كراسي.
 ?What will Mr. Dunn do?|phone Karim within an hour|visit the hotel on Saturday|meet Karim at his desk|قالت الموظفة إنه سيعاود الاتصال خلال ساعة.
 +meeting|اجتماع
 +message|رسالة
@@ -142,7 +142,7 @@ Sam: Just one. We still have six minutes. Is there any cake? | سؤال واحد
 *by Friday|قبل الجمعة
 *Any questions?|هل من أسئلة؟
 >You are in a short team meeting about slow customer service; suggest one idea and explain it to the tutor, who leads the meeting.
-?Why can't they hire more people now?|They have no money until June.|Nobody wants the job.|The office is too small.|قالت غريس إنه لا يوجد مال قبل يونيو.
+?Why can't they hire more people now?|They have no money until June.|Nobody wants the job.|The office is too small for more desks.|قالت غريس إنه لا يوجد مال قبل يونيو.
 ?What did Ali do before the meeting?|He counted the calls and their reasons.|He sent text messages to callers.|He asked for more staff.|أحصى خمسين مكالمة ووجد ثلاثين منها عن مكان الطلب.
 ?What is their solution?|text messages about each order|a new phone menu with fewer choices|a new delivery company|سيرسلون رسالة عند خروج الطلب وأخرى عند اقترابه.
 ?How will they check that it works?|Ali will count the calls again.|Grace will phone customers.|Sam will test it for a month.|سيعيد علي الإحصاء الأسبوع القادم ويقارن.
@@ -182,8 +182,8 @@ Mr. Cole: Three shops, one month. Then bring me the numbers again. | ثلاثة 
 *May I try it|هل لي أن أجربه
 >You have two minutes to present an idea that saves your company money; the tutor is a manager who asks hard questions.
 ?How does Mariam know how much bread is wasted?|She weighed it for two weeks.|The branches told her by email.|She guessed from the sales.|قالت إنها وزنته أسبوعين ولم تعتمد على التقدير.
-?What is Mr. Cole's objection?|People may stop paying full price.|The bags are too expensive.|Students will not come.|خاف أن ينتظر الناس حتى السابعة ليشتروا بسعر أقل.
-?How does she answer the question about allergies?|She accepts it and suggests a list.|She says it is not a problem.|She promises to ask a doctor.|اعترفت بأنها لم تفكر في الأمر واقترحت قائمة مطبوعة.
+?What is Mr. Cole's objection?|People may stop paying full price.|The bags are too expensive to print.|Students will not come.|خاف أن ينتظر الناس حتى السابعة ليشتروا بسعر أقل.
+?How does she answer the question about allergies?|She accepts it and suggests a list.|She says it is not a problem.|She promises to ask a doctor about it first.|اعترفت بأنها لم تفكر في الأمر واقترحت قائمة مطبوعة.
 ?What does she get at the end?|a one-month trial in three shops|permission for every branch|a bigger budget|وافق المدير على ثلاثة متاجر لمدة شهر ثم مراجعة الأرقام.
 +branch|فرع
 +weighed|وزن
@@ -220,9 +220,9 @@ Leila: By the tenth of December. I'll put it all in writing tonight. | قبل ا
 *Let me sum up|دعني ألخص
 *I'll put it all in writing|سأكتب كل ذلك
 >You make something by hand and a shop owner wants a lower price; the tutor is the shop owner.
-?Why does Leila ask how many cups he wants?|A larger order lets her lower the price.|She has only fifty cups left.|She wants to know his shop's size.|ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا.
+?Why does Leila ask how many cups he wants?|A larger order lets her lower the price.|She has only fifty cups left.|She wants to find out how big his shop is.|ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا.
 ?What problem does Mr. Brandt have with two hundred cups?|He has no space for them.|They would break in the post.|His customers prefer glass.|متجره صغير لا يتسع لها.
-?What does Leila get in return for the final price?|payment before each delivery|a place in his catalogue|a longer contract|قبلت ستة ونصف بشرط الدفع مقدمًا.
+?What does Leila get in return for the final price?|payment before each delivery|a full page in his new catalogue|a longer contract|قبلت ستة ونصف بشرط الدفع مقدمًا.
 ?Why does she repeat everything at the end?|to make sure both understand the deal|to ask for more money|to end the call politely|تلخيص الاتفاق ثم كتابته يمنعان سوء الفهم.
 +factory|مصنع
 +catalogue|دليل المنتجات
@@ -259,10 +259,10 @@ Omar: I'll call you myself at nine to make sure it's working. Now, about that wa
 *Can I have that in writing?|هل أحصل على ذلك مكتوبًا؟
 *to make sure it's working|لأتأكد من أنه يعمل
 >A customer is angry because a product has failed for the third time; the tutor is the angry customer.
-?Why is Mrs. Hale especially angry?|She has called twice before.|The machine is brand new.|The engineer came late.|هذه مكالمتها الثالثة عن المشكلة نفسها.
+?Why is Mrs. Hale especially angry?|She has called twice before.|The machine is brand new.|The engineer came two hours late.|هذه مكالمتها الثالثة عن المشكلة نفسها.
 ?What does Omar avoid doing?|asking her to repeat a step|giving her his name|offering a time|لم يطلب منها إطفاء الجهاز وتشغيله مرة أخرى لأنها فعلت ذلك.
 ?What happens if the repair fails?|She gets another machine.|She gets all of her money back.|She must call again.|وعدها بأن يستبدلوا الغسالة.
-?What makes his promise easier to trust?|He sends it in writing with his number.|He speaks very quickly.|He blames his colleague.|أرسل الوعد مكتوبًا مع اسمه ورقمه المباشر.
+?What makes his promise easier to trust?|He sends it in writing with his number.|He speaks very quickly.|He blames a colleague for the first mistake.|أرسل الوعد مكتوبًا مع اسمه ورقمه المباشر.
 +washing machine|غسالة
 +uniforms|ملابس مدرسية موحدة
 +frustrating|محبط
@@ -298,9 +298,9 @@ Dina: I already have. The new ones should arrive on Monday. | اتصلت بال�
 *Do we know why?|هل نعرف السبب؟
 *should arrive on Monday|من المفترض أن يصل يوم الاثنين
 >You report last month's sales to your manager, who jumps to conclusions; the tutor is the manager.
-?Why can't the advert explain the rise?|It began at the end of the month.|It was too expensive.|It was for a different product.|بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله.
+?Why can't the advert explain the rise?|It began at the end of the month.|It was too expensive.|It was for a completely different product.|بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله.
 ?What really caused the twelve percent?|one large order from a school|many small orders|a lower price|اشترت مدرسة واحدة ثلاثمئة مكتب.
-?What would have happened without that order?|Sales would have dropped a little.|Sales would have doubled.|Sales would have stayed equal.|من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة.
+?What would have happened without that order?|Sales would have dropped a little.|Sales would have doubled.|Sales would have stayed exactly the same.|من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة.
 ?How did Dina find the fault in the chair?|She tried it herself.|A customer wrote to her.|The factory told her.|قالت إنها جلست عليه ووجدته يهتز.
 +figures|أرقام
 +percent|بالمئة
@@ -339,7 +339,7 @@ Ms. Okafor: That's a brave question. The hours, mostly. We've changed the shifts
 *Do you have any questions for me?|هل لديك أسئلة لي؟
 >You are at an interview for a job you really want, and you must describe a mistake you once made; the tutor is the interviewer.
 ?Why did the delivery go to the wrong clinic?|Yusuf relied on his memory.|The code was printed badly.|The driver got lost.|تشابه الاسمان فوثق بذاكرته بدل قراءة الرمز.
-?What does his story mainly show about him?|He admits mistakes and prevents them.|He works faster than others.|He knows the area very well.|أخبر مديره فورًا ثم وضع قاعدة تمنع تكرار الخطأ.
+?What does his story mainly show about him?|He admits mistakes and prevents them.|He works faster than others.|He knows every street in the area very well.|أخبر مديره فورًا ثم وضع قاعدة تمنع تكرار الخطأ.
 ?What weakness does he describe?|He struggles to let others finish work.|He is often late for his shifts.|He gets nervous with clients.|قال إنه يعيد مراجعة ما راجعه غيره ويصعب عليه تسليم العمل.
 ?How does Ms. Okafor react to his question?|She answers it openly.|She refuses to discuss it.|She says it is rude.|وصفته بالجريء ثم أخبرته بالسبب الحقيقي وما تغير.
 +delivery|شحنة
@@ -380,8 +380,8 @@ Kenji: The twentieth of May, and that's a real yes. | العشرين من ماي
 *You should have told us|كان عليك أن تخبرنا
 >A colleague in another country gave you an unclear answer about a deadline; the tutor is that colleague and avoids saying no.
 ?What did Kenji mean by "a little difficult"?|He was refusing politely.|He needed one more person.|He was agreeing with doubts.|قال لاحقًا I meant no، فالعبارة كانت رفضًا مهذبًا.
-?Why had Rania's team told the client?|They took his words as a yes.|Kenji had signed a contract.|The client had insisted.|فهموا العبارة على أنها صعب لكن ممكن.
-?What do they decide to ask in future?|when the work can be done|who can do the work|whether everyone agrees|السؤال عن التاريخ يسمح بجواب صادق دون رفض مباشر.
+?Why had Rania's team told the client?|They took his words as a yes.|Kenji had signed a contract.|The client had refused to wait any longer.|فهموا العبارة على أنها صعب لكن ممكن.
+?What do they decide to ask in future?|when the work can be done|who can do the work|whether everyone in the room agrees|السؤال عن التاريخ يسمح بجواب صادق دون رفض مباشر.
 ?What does Kenji's word "interesting" really show?|The meeting time was bad for him.|He enjoyed the late calls.|The topic was new to him.|كانت شكوى مهذبة من موعد يقع في التاسعة ليلًا.
 +awkward|محرج
 +suspect|يشك في

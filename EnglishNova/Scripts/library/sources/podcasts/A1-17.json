@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "She's Coming!",
+  "titleAr": "إنها قادمة!",
+  "lines": [
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "Quiet! Mom is in the hall.",
+    "ar": "اهدأ! أمي في الممر."
+   },
+   {
+    "speaker": "Eric",
+    "voice": "us-male",
+    "text": "OK. I'm going to cook the fish.",
+    "ar": "حسنًا. أنا سأطبخ السمك."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "And I'm going to make a cake.",
+    "ar": "وأنا سأصنع كعكة."
+   },
+   {
+    "speaker": "Eric",
+    "voice": "us-male",
+    "text": "You? You can't make tea!",
+    "ar": "أنت؟ أنت لا تعرف كيف تُعد الشاي!"
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "Shh! She's coming!",
+    "ar": "اصمت! إنها قادمة!"
+   },
+   {
+    "speaker": "Mom",
+    "voice": "us-female",
+    "text": "Hello, boys. What are you doing?",
+    "ar": "مرحبًا يا ولديّ. ماذا تفعلان؟"
+   },
+   {
+    "speaker": "Eric",
+    "voice": "us-male",
+    "text": "Nothing. We're washing the plates.",
+    "ar": "لا شيء. نغسل الأطباق."
+   },
+   {
+    "speaker": "Mom",
+    "voice": "us-female",
+    "text": "The plates are clean. And why is there a fish in the sink?",
+    "ar": "الأطباق نظيفة. ولماذا توجد سمكة في المغسلة؟"
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "It's... thirsty.",
+    "ar": "إنها... عطشى."
+   },
+   {
+    "speaker": "Mom",
+    "voice": "us-female",
+    "text": "I see. Well, I'm going to read my book.",
+    "ar": "فهمت. حسنًا، سأقرأ كتابي."
+   },
+   {
+    "speaker": "Eric",
+    "voice": "us-male",
+    "text": "Good! Read all of it. Slowly.",
+    "ar": "جيد! اقرئيه كله. ببطء."
+   },
+   {
+    "speaker": "Mom",
+    "voice": "us-female",
+    "text": "Boys? The candles are in the top drawer.",
+    "ar": "يا ولدان؟ الشموع في الدرج الأعلى."
+   },
+   {
+    "speaker": "Max",
+    "voice": "young-male",
+    "text": "She knows everything!",
+    "ar": "إنها تعرف كل شيء!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Eric going to cook?",
+    "choices": [
+     "fish",
+     "cake",
+     "rice"
+    ],
+    "answer": "fish",
+    "why": "قال I'm going to cook the fish."
+   },
+   {
+    "q": "What does Max say about the fish?",
+    "choices": [
+     "It is thirsty.",
+     "It is for the cat.",
+     "It is old."
+    ],
+    "answer": "It is thirsty.",
+    "why": "ارتبك فقال إنها عطشى."
+   },
+   {
+    "q": "How do we know Mom understands the surprise?",
+    "choices": [
+     "She talks about candles.",
+     "She eats the cake.",
+     "She calls their father."
+    ],
+    "answer": "She talks about candles.",
+    "why": "أخبرتهما بمكان الشموع دون أن يسألا."
+   }
+  ],
+  "words": [
+   {
+    "en": "cook",
+    "ar": "يطبخ"
+   },
+   {
+    "en": "plates",
+    "ar": "أطباق"
+   },
+   {
+    "en": "sink",
+    "ar": "مغسلة"
+   },
+   {
+    "en": "candles",
+    "ar": "شموع"
+   },
+   {
+    "en": "drawer",
+    "ar": "درج"
+   }
+  ]
+ },
+ "log": []
+}

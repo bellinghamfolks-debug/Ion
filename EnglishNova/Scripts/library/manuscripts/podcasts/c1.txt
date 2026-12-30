@@ -1,0 +1,345 @@
+@C1-10|The Paragraph About Rain|الفقرة التي عن المطر
+=Vivian:ukf, Leopold:usm
+Vivian: I've marked one passage, Leopold, and I suspect you know which. | وضعت علامة على مقطع واحد يا ليوبولد، وأظن أنك تعرف أيها.
+Leopold: Not the rain. | ليس المطر.
+Vivian: I'm afraid it's the rain. | للأسف إنه المطر.
+Leopold: I spent eleven days on that paragraph. It's the best thing in the book. | أمضيت أحد عشر يومًا على تلك الفقرة. إنها أفضل ما في الكتاب.
+Vivian: It may well be. That's rather the trouble with it. The heroine has just learned that her son is alive, and we stop to admire a gutter. | قد تكون كذلك فعلًا. وهذه مشكلتها إلى حد ما. علمت البطلة للتو أن ابنها حي، ونحن نتوقف لنتأمل مزرابًا.
+Leopold: The gutter is her state of mind. | المزراب هو حالتها النفسية.
+Vivian: It's yours. She wouldn't notice a gutter if it fell on her. | بل حالتك أنت. ما كانت لتلاحظ مزرابًا لو سقط عليها.
+Leopold: That's a little brutal. | هذا قاسٍ قليلًا.
+Vivian: Then let me put it another way. In every other scene I forget that you exist, which is the highest compliment I know. Here, I can hear you clearing your throat. | دعني أصغها بطريقة أخرى إذن. في كل مشهد آخر أنسى أنك موجود، وهذا أعلى مديح أعرفه. أما هنا فأسمعك تتنحنح.
+Leopold: Couldn't one argue that the reader needs a pause at that point? | ألا يمكن القول إن القارئ يحتاج إلى وقفة عند تلك النقطة؟
+Vivian: One could, and you'd be right about the pause. But a pause isn't necessarily a paragraph. | يمكن، وستكون محقًا بشأن الوقفة. لكن الوقفة ليست بالضرورة فقرة.
+Leopold: What would you leave? | ماذا كنتِ ستُبقين؟
+Vivian: The last line. "It went on raining, as if nothing had happened." | السطر الأخير. «وظل المطر يهطل كأن شيئًا لم يحدث».
+Leopold: Eleven days, for nine words. | أحد عشر يومًا من أجل تسع كلمات.
+Vivian: You couldn't have written them without the other two hundred. They did their work; they simply don't have to be there when the guests arrive. | ما كنت لتكتبها لولا المئتين الأخريات. لقد أدت عملها، وليس عليها أن تكون حاضرة حين يصل الضيوف.
+Leopold: I should like it noted that I'm agreeing under protest. | أود أن يُسجَّل أنني أوافق معترضًا.
+Vivian: Noted. What will you do with the rest of the rain? | سُجّل. ماذا ستفعل ببقية المطر؟
+Leopold: Keep it in a drawer. Some other poor woman may need it. | سأحفظه في درج. قد تحتاج إليه امرأة مسكينة أخرى.
+?Why does Vivian want to cut the paragraph?|It draws attention to the writer.|It contains factual errors.|It reveals the ending of the book too early.|قالت إنها تسمعه يتنحنح، أي أن الكاتب يظهر فيها.
+?How does she respond to the argument about a pause?|She accepts the need but not the length.|She denies that a pause is required.|She asks him to extend it.|قالت إنه محق بشأن الوقفة لكنها ليست بالضرورة فقرة.
+?What does Leopold's last remark suggest?|He may use the text in another book.|He plans to give up writing.|He intends to keep the original version.|قد تحتاج إليه بطلة أخرى في كتاب آخر.
++passage|مقطع
++suspect|يظن
++compliment|مديح
++necessarily|بالضرورة
++under protest|معترضًا
+@C1-11|A Different Person in Spanish|شخص مختلف بالإسبانية
+=Imogen:ukf, Rafe:usm
+Imogen: My husband claims that he married two women, and that the Spanish one is more fun. | يزعم زوجي أنه تزوج امرأتين، وأن الإسبانية منهما أكثر مرحًا.
+Rafe: Is he wrong? | هل هو مخطئ؟
+Imogen: I interrupt more. I touch people's sleeves. I've even been known to sing. But is that a personality, or just a set of manners? | أقاطع أكثر. ألمس أكمام الناس. بل يُعرف عني أنني أغني. لكن هل هذه شخصية أم مجرد آداب سلوك؟
+Rafe: I'd be wary of the word "personality". What changes may be the audience rather than the actor. | كنت سأحذر من كلمة «شخصية». ما يتغير قد يكون الجمهور لا الممثل.
+Imogen: Meaning that I behave as that audience expects. | أي أنني أتصرف كما يتوقع ذلك الجمهور.
+Rafe: Partly. And partly that you learned Spanish at twenty-five, in cafés, in love. Of course she's cheerful. She has never filled in a tax return. | جزئيًا. وجزئيًا لأنك تعلمت الإسبانية في الخامسة والعشرين في المقاهي وأنتِ عاشقة. من الطبيعي أن تكون مرحة. لم تملأ إقرارًا ضريبيًا قط.
+Imogen: Whereas my English self was told off by my mother in it. | أما ذاتي الإنجليزية فقد وبختها أمي بها.
+Rafe: Quite. A first language comes with fingerprints all over it. | تمامًا. اللغة الأولى تأتي وعليها بصمات في كل مكان.
+Imogen: But I've heard the opposite, too: that people are colder in a second language, and more rational. | لكني سمعت العكس أيضًا: أن الناس أبرد في اللغة الثانية وأكثر عقلانية.
+Rafe: To some extent, perhaps. Swearing certainly loses its sting. I can say the most dreadful things in German and feel nothing at all. | إلى حد ما ربما. تفقد الشتائم لسعتها بالتأكيد. أستطيع أن أقول أفظع الأشياء بالألمانية ولا أشعر بشيء إطلاقًا.
+Imogen: So the same language could free one person and freeze another. | إذن قد تحرر اللغة نفسها شخصًا وتجمّد آخر.
+Rafe: Which suggests that it isn't the language as such, but how one came by it. | وهذا يوحي بأن الأمر ليس اللغة في ذاتها بل كيف اكتسبها المرء.
+Imogen: I'd go along with that, up to a point. Still, there are things I can only say in Spanish. | أوافق على ذلك إلى حد معين. ومع ذلك هناك أشياء لا أستطيع قولها إلا بالإسبانية.
+Rafe: Because the words don't exist in English? | لأن الكلمات غير موجودة في الإنجليزية؟
+Imogen: No. Because in English I'd hear myself saying them. | لا. لأنني بالإنجليزية سأسمع نفسي وأنا أقولها.
+Rafe: Now that is a better argument than anything I've offered. | هذه حجة أفضل من كل ما قدمته أنا.
+Imogen: I should have made it in Spanish. I'd have sung it. | كان عليّ أن أقولها بالإسبانية. كنت سأغنيها.
+?What alternative explanation does Rafe offer?|The social setting shapes her behavior.|Spanish grammar encourages singing.|Her husband has misunderstood her.|قال إن ما يتغير قد يكون الجمهور لا الممثل.
+?Why does he mention cafés and tax returns?|The conditions of learning color a language.|Spanish is of little use for official matters.|She ought to study more formal vocabulary.|تعلمت الإسبانية في ظروف مرحة فارتبطت بها.
+?What does Imogen's final argument imply?|Distance from one's first language can be liberating.|English has fewer words for emotion than Spanish.|She is secretly ashamed of speaking a foreign language.|بلغتها الأولى تسمع نفسها فتتحرج، وفي الثانية تتحرر.
++wary|حذر
++fingerprints|بصمات
++rational|عقلاني
++to some extent|إلى حد ما
++as such|في ذاته
+@C1-12|The Value of a Pause|قيمة الصمت
+=Host:usm, Constance:ukf
+Host: Constance, you answered a crisis line for twenty-two years. I imagine you became a very good talker. | كونستانس، كنتِ تردين على خط للأزمات اثنتين وعشرين سنة. أتخيل أنك صرتِ متحدثة بارعة.
+Constance: I became a rather poor one. My children complain that I leave gaps in conversations large enough to park in. | بل صرت متحدثة رديئة إلى حد ما. يشتكي أولادي من أنني أترك في الحديث فجوات تتسع لموقف سيارة.
+Host: What is the gap for? | ما فائدة الفجوة؟
+Constance: For the second sentence. The first thing people say is seldom why they've called. | للجملة الثانية. أول ما يقوله الناس نادرًا ما يكون سبب اتصالهم.
+Host: Could you give us an example, without identifying anyone? | هل تعطيننا مثالًا دون الكشف عن هوية أحد؟
+Constance: Someone might ring at three in the morning to ask whether we were open. | قد يتصل أحدهم في الثالثة فجرًا ليسأل هل نحن نعمل.
+Host: And you'd say yes. | فتقولين نعم.
+Constance: I'd say, "We are," and then nothing whatsoever. It's surprising what will walk into a silence, provided that you don't stand in the doorway. | أقول «نعم، نحن هنا»، ثم لا شيء إطلاقًا. من المدهش ما يدخل إلى الصمت، بشرط ألا تقف أنت في المدخل.
+Host: Wasn't there a temptation to offer advice? | ألم يكن هناك إغراء بتقديم النصيحة؟
+Constance: Constantly. Advice is wonderfully soothing for the person who gives it. | باستمرار. النصيحة مهدئة بشكل رائع لمن يقدمها.
+Host: That's a wicked remark. | هذه ملاحظة لاذعة.
+Constance: It's a confession. In my first year I solved everybody's problems, and hardly anyone rang back to thank me. | إنه اعتراف. في سنتي الأولى حللت مشكلات الجميع، ولم يكد أحد يعاود الاتصال ليشكرني.
+Host: What did you learn to do instead? | ماذا تعلمتِ أن تفعلي بدلًا من ذلك؟
+Constance: To ask one plain question, and to be able to bear the answer. And to know precisely whom to call when listening wasn't enough. | أن أسأل سؤالًا واحدًا بسيطًا وأن أحتمل الجواب. وأن أعرف بالضبط بمن أتصل حين لا يكفي الإصغاء.
+Host: For anyone who recognizes themselves in this, there are people like you awake tonight. | ولمن يجد نفسه في هذا الكلام، هناك أناس مثلك مستيقظون الليلة.
+Constance: There are. One needn't have a good reason to ring. I used to say that to people who apologized for not being unhappy enough. | نعم. ولا يحتاج المرء إلى سبب وجيه ليتصل. كنت أقول ذلك لمن يعتذرون لأنهم ليسوا تعساء بما يكفي.
+Host: Did you ever find out what became of them? | هل عرفتِ يومًا ما آل إليه حالهم؟
+Constance: Almost never. One learns to be content with a door that closed quietly. | نادرًا جدًا. يتعلم المرء أن يرضى بباب أُغلق بهدوء.
+?Why did Constance leave long silences?|to let the real concern emerge|to save time for other callers|to write down every detail|قالت إن أول ما يقال نادرًا ما يكون سبب الاتصال.
+?What is ironic in her view of advice?|It comforts the giver more than the receiver.|It is always given too late.|It usually costs the listener more than it is worth.|قالت إن النصيحة مهدئة لمن يقدمها.
+?What does she tell people who feel that their problem is too small?|They need no special reason to call.|They should write a letter instead.|They ought to call during the day.|لا يحتاج المرء إلى سبب وجيه ليتصل.
++seldom|نادرًا ما
++whatsoever|إطلاقًا
++temptation|إغراء
++soothing|مهدئ
++content|راضٍ
+@C1-13|No Vehicles in the Park|ممنوع دخول المركبات
+=Chair:usf, Alistair:ukm, June:ukf
+Chair: "No vehicles in the park." Four words. Surely we can all go home. | «ممنوع دخول المركبات إلى الحديقة». أربع كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا.
+Alistair: Is a wheelchair a vehicle? | هل الكرسي المتحرك مركبة؟
+June: Obviously we don't mean wheelchairs. | من الواضح أننا لا نقصد الكراسي المتحركة.
+Alistair: The rule doesn't know what we mean. It only knows what we've written. | القاعدة لا تعرف ما نقصد. إنها تعرف ما كتبناه فحسب.
+Chair: "No motor vehicles", then. | «ممنوع دخول المركبات الآلية» إذن.
+June: My brother's wheelchair has a motor. | لكرسي أخي محرك.
+Alistair: And you've just let in horses. | وقد سمحتِ للخيول بالدخول للتو.
+Chair: Suppose we listed the exceptions. | لنفترض أننا ذكرنا الاستثناءات.
+June: Ambulances, wheelchairs, the man who cuts the grass, and the ice-cream van. | سيارات الإسعاف والكراسي المتحركة والرجل الذي يقص العشب وعربة المثلجات.
+Alistair: The danger with a list is that whatever you leave out appears to have been left out on purpose. | خطر القائمة أن كل ما تغفله يبدو كأنك أغفلته عمدًا.
+Chair: You're saying that the more precise we are, the more holes we make. | تقول إننا كلما زدنا دقة زادت الثغرات.
+Alistair: I'm saying that we ought to ask what we're afraid of. It isn't wheels. | أقول إن علينا أن نسأل ما الذي نخشاه. ليست العجلات.
+June: It was the boy on the scooter who knocked over Mrs. Dent. | كان الفتى الذي على الدراجة الصغيرة وأوقع السيدة دنت.
+Chair: So speed, really. | السرعة إذن في الواقع.
+June: Speed, and people who don't look where they're going. | السرعة ومن لا ينظرون أمامهم.
+Alistair: "Nothing in this park may move faster than a person walking, except to help someone." | «لا يتحرك شيء في هذه الحديقة أسرع من شخص يمشي، إلا لمساعدة أحد».
+June: And children running? | والأطفال الذين يركضون؟
+Chair: Oh, for heaven's sake. | آه، بحق السماء.
+Alistair: No, she's right. "Nothing on wheels." There. It covers the scooter, it spares the children, and it lets the ambulance through. | لا، إنها محقة. «لا شيء على عجلات». هكذا. تشمل الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف.
+June: Horses? | والخيول؟
+Chair: If a horse comes, June, I shall reconvene the committee. | إن جاء حصان يا جون فسأدعو اللجنة إلى الانعقاد من جديد.
+?What principle does Alistair stress?|Rules are read by their words, not intentions.|Short rules are always the clearest.|Committees should never write rules.|قال إن القاعدة لا تعرف إلا ما كتبناه.
+?What is the disadvantage of listing exceptions?|Omissions look deliberate.|The sign becomes too expensive.|People stop reading halfway.|كل ما تغفله القائمة يبدو كأنه أُغفل عمدًا.
+?How do they finally make progress?|by identifying the harm they want to prevent|by copying a rule from another park|by letting each member of the committee vote in secret|سألوا عما يخشونه فعلًا فوجدوا أنه السرعة.
++exceptions|استثناءات
++on purpose|عمدًا
++precise|دقيق
++spares|يستثني
++committee|لجنة
+@C1-14|Three Words in Court|ثلاث كلمات في المحكمة
+=Edmund:ukm
+Edmund: I had been paid, I regret to say, extremely well to be certain. | يؤسفني القول إنني كنت قد تقاضيت أجرًا مجزيًا جدًا كي أكون متأكدًا.
+Edmund: My field is handwriting. I'd given evidence in some two hundred trials, and I owned a gray suit that did nothing else. | مجالي هو الخطوط. أدليت بشهادتي في نحو مئتي محاكمة، وكنت أملك بدلة رمادية لا عمل لها سوى ذلك.
+Edmund: The question on this occasion was whether a will had been signed by a Mrs. Ottoline Frame, or by her devoted nephew. | كان السؤال هذه المرة هل وقّعت الوصية السيدة أوتولين فريم أم ابن أخيها المخلص.
+Edmund: I had told the lawyers in private that the signature was probably hers. Lawyers have a way of hearing "probably" as a mere courtesy. | كنت قد قلت للمحامين على انفراد إن التوقيع لها على الأرجح. وللمحامين طريقة في سماع «على الأرجح» كمجاملة فحسب.
+Edmund: "Dr. Pell," said our man, beaming, "is this the signature of Mrs. Frame?" | قال محامينا وهو يشع ابتسامًا: «دكتور بيل، هل هذا توقيع السيدة فريم؟».
+Edmund: Rarely have I wanted so much to be a dentist. | نادرًا ما تمنيت بهذا القدر أن أكون طبيب أسنان.
+Edmund: "I don't know," I said. | قلت: «لا أعرف».
+Edmund: It is not a long sentence. It seemed, however, to take up most of the morning. | ليست جملة طويلة. لكنها بدت كأنها استغرقت معظم الصباح.
+Edmund: Our man's smile stayed exactly where it was, like a hat left behind on a chair. | بقيت ابتسامة محامينا في مكانها تمامًا كقبعة نُسيت على كرسي.
+Edmund: The judge leaned forward. In thirty years on the bench, she remarked, she had not often heard an expert say so, and she wondered whether I would care to go on. | انحنت القاضية إلى الأمام. علقت بأنها في ثلاثين سنة على المنصة لم تسمع خبيرًا يقول ذلك كثيرًا، وتساءلت هل أود المتابعة.
+Edmund: I explained what I did know: that an old hand trembles, that a careful forger trembles too, and that four letters are not enough to tell the two apart. | شرحت ما أعرفه فعلًا: أن اليد العجوز ترتجف، وأن المزوّر الحذر يرتجف أيضًا، وأن أربعة أحرف لا تكفي للتمييز بينهما.
+Edmund: The other side's expert, a cheerful man, had been entirely sure. By noon he was noticeably less so. | كان خبير الطرف الآخر، وهو رجل بشوش، متأكدًا تمامًا. وبحلول الظهر كان أقل تأكدًا بشكل ملحوظ.
+Edmund: In the end it was settled by a milkman, who had seen her sign it. It generally is a milkman. | في النهاية حسم الأمر بائع حليب رآها توقّع. غالبًا ما يكون بائع حليب.
+Edmund: I was not, needless to say, engaged by that firm again. | غني عن القول إن ذلك المكتب لم يستعن بي مرة أخرى.
+Edmund: But for some years afterwards, when judges had to choose whom to believe, it was my name that they wrote down. | لكن لسنوات بعدها، حين كان على القضاة أن يختاروا من يصدقون، كان اسمي هو ما يدونونه.
+Edmund: It turns out that one's "yes" is worth precisely as much as one's "I don't know". | يتضح أن قيمة «نعم» عند المرء تساوي بالضبط قيمة «لا أعرف» عنده.
+?What had the lawyers misunderstood?|They took his doubt for politeness.|They believed that he was the nephew.|They thought that the will was missing.|سمعوا «على الأرجح» كمجاملة لا كشك حقيقي.
+?Why couldn't he identify the signature?|Age and forgery can look alike.|He had left his glasses at home.|The paper had been destroyed.|يد العجوز ترتجف ويد المزوّر الحذر ترتجف أيضًا.
+?What is the point of the final sentence?|Admitting ignorance makes one's certainty credible.|Experts should avoid answering in court.|Both answers are equally worthless.|من يعترف بما لا يعرف يصدقه الناس حين يؤكد.
++evidence|شهادة
++will|وصية
++courtesy|مجاملة
++forger|مزوّر
++needless to say|غني عن القول
+@C1-15|Sorry If You Were Upset|نأسف إن انزعجتم
+=Harriet:usf, Bram:ukm
+Harriet: Read it out, and I'll stop you whenever nobody does anything. | اقرأها بصوت عالٍ وسأوقفك كلما لم يفعل أحد شيئًا.
+Bram: "We are sorry if some customers felt disappointed." | «نأسف إن شعر بعض الزبائن بخيبة أمل».
+Harriet: Stop. "If." It hasn't even been established that anyone was disappointed. | توقف. «إن». لم يثبت حتى أن أحدًا خاب أمله.
+Bram: And "felt". The problem has been moved out of the company and into the customer. | و«شعر». نُقلت المشكلة من الشركة إلى الزبون.
+Harriet: Beautifully done. Go on. | عمل متقن. تابع.
+Bram: "Mistakes were made during a very busy period." | «ارتُكبت أخطاء خلال فترة مزدحمة جدًا».
+Harriet: By whom? They sound like the weather. | ممن؟ تبدو كأنها أحوال الطقس.
+Bram: The busy period did it. I picture it coming in at night with a mask on. | الفترة المزدحمة فعلتها. أتخيلها تتسلل ليلًا وعليها قناع.
+Harriet: What did actually happen? | ماذا حدث فعلًا؟
+Bram: They charged nine hundred people twice, and told them for a month that they were mistaken. | خصموا من تسعمئة شخص مرتين، وظلوا شهرًا يقولون لهم إنهم مخطئون.
+Harriet: Is that mentioned? | هل ذُكر ذلك؟
+Bram: There's a reference to "certain payment issues". | هناك إشارة إلى «بعض المشكلات في الدفع».
+Harriet: "Certain" is a lovely touch. It means "we know exactly which, and we'd rather not say". | كلمة «بعض» لمسة رائعة. معناها «نعرف أيها بالضبط ونفضّل ألا نقول».
+Bram: And then: "We take this opportunity to thank you for your patience." | ثم: «ننتهز هذه الفرصة لنشكركم على صبركم».
+Harriet: Which nobody had offered. They've helped themselves to it. | صبر لم يعرضه أحد. لقد أخذوه من تلقاء أنفسهم.
+Bram: How would you have written it? | كيف كنتِ ستكتبينها؟
+Harriet: "We charged you twice. When you told us, we said that you were wrong. You weren't. The money will be back by Friday." | «خصمنا منكم مرتين. وحين أخبرتمونا قلنا إنكم مخطئون. لم تكونوا كذلك. سيعود المال قبل يوم الجمعة».
+Bram: The lawyers would faint. | سيُغمى على المحامين.
+Harriet: Possibly. Though I've noticed that people seldom sue someone who has just agreed with them. | ربما. مع أنني لاحظت أن الناس نادرًا ما يقاضون من وافقهم للتو.
+Bram: Shall I send them your version? | هل أرسل إليهم نسختك؟
+Harriet: Do. Tell them that we're sorry if they feel edited. | أرسلها. وقل لهم إننا نأسف إن شعروا بأننا حررنا نصهم.
+?What is wrong with "Mistakes were made"?|It hides who was responsible.|It is grammatically incorrect.|It admits too much too soon.|الصيغة المبنية للمجهول تخفي الفاعل.
+?What does "certain payment issues" really conceal?|customers were charged twice and not believed|prices had been raised without notice|the company had lost its customers' records|خصموا من تسعمئة شخص مرتين وقالوا لهم إنهم مخطئون.
+?Why is Harriet's last line humorous?|It imitates the evasive style they criticized.|It announces that the firm has closed.|It quotes a well-known legal text.|قلدت صيغة «نأسف إن شعرتم» التي انتقداها.
++established|ثبت
++disappointed|خائب الأمل
++reference|إشارة
++opportunity|فرصة
++sue|يقاضي
+@C1-16|Waiting for the Kettle|في انتظار الغلاية
+=Sylvie:usf, Gordon:ukm
+Sylvie: I caught myself sighing at a page this morning because it took three seconds to load. | ضبطت نفسي هذا الصباح أتنهد لأن صفحة استغرقت ثلاث ثوانٍ لتفتح.
+Gordon: Three whole seconds. In 1985 I waited six weeks for a pair of trousers. | ثلاث ثوانٍ كاملة. في عام 1985 انتظرت بنطالًا ستة أسابيع.
+Sylvie: And were you a better man for it? | وهل صرت رجلًا أفضل بسبب ذلك؟
+Gordon: I was a man without trousers. I shouldn't like to romanticize it. | صرت رجلًا بلا بنطال. لا أود أن أضفي عليه رومانسية.
+Sylvie: But surely something's been lost. We've forgotten how to be bored. | لكن لا بد أن شيئًا قد ضاع. لقد نسينا كيف نشعر بالملل.
+Gordon: Have we, though? People were impatient in the Roman baths. Seneca complained about the noise. | هل نسينا حقًا؟ كان الناس نافدي الصبر في الحمامات الرومانية. واشتكى سينيكا من الضجيج.
+Sylvie: Complaining isn't the same as being unable to wait. | الشكوى ليست عجزًا عن الانتظار.
+Gordon: Granted. What I'd question is whether patience is a single thing. My grandson can't wait for a kettle, yet he'll spend nine hours on a drawing. | أسلّم بذلك. ما أشكك فيه هو أن الصبر شيء واحد. حفيدي لا يحتمل انتظار غلاية، لكنه يقضي تسع ساعات على رسم.
+Sylvie: So perhaps we've become impatient only with things that don't deserve our patience. | ربما صرنا إذن نافدي الصبر مع ما لا يستحق صبرنا فقط.
+Gordon: That would be the cheerful reading. | ستكون هذه القراءة المتفائلة.
+Sylvie: And the gloomy one? | والمتشائمة؟
+Gordon: That the kettle was doing something for us. It's conceivable that most of my better ideas arrived while I was waiting for something dull. | أن الغلاية كانت تفعل شيئًا من أجلنا. من المحتمل أن معظم أفكاري الجيدة جاءتني وأنا أنتظر شيئًا مملًا.
+Sylvie: Whereas now you'd be looking at your phone. | أما الآن فستكون ناظرًا إلى هاتفك.
+Gordon: I'd be reading someone else's better ideas, which isn't quite the same. | سأكون أقرأ أفكار غيري الجيدة، وهذا ليس الشيء نفسه تمامًا.
+Sylvie: Then it isn't convenience as such that's to blame, but what we pour into the time it saves. | إذن ليست الراحة في ذاتها هي الملومة، بل ما نسكبه في الوقت الذي توفره.
+Gordon: I'd be inclined to agree, though I can't prove a word of it. | أميل إلى الموافقة، وإن كنت لا أستطيع إثبات كلمة منه.
+Sylvie: Shall we try an experiment? Phones in the drawer until the tea's ready. | هل نجري تجربة؟ الهاتفان في الدرج حتى يجهز الشاي.
+Gordon: Gladly. How long does your kettle take? | بكل سرور. كم تستغرق غلايتك؟
+Sylvie: Forty seconds. It's a new one. | أربعين ثانية. إنها جديدة.
+?Why does Gordon mention his trousers?|to avoid idealizing the past|to prove that clothes were better|to change the subject politely|قال إنه لا يود أن يضفي على الماضي رومانسية.
+?What does his grandson's behavior illustrate?|Patience varies with what is at stake.|Children no longer enjoy drawing.|Young people have lost the ability to concentrate.|لا يصبر على غلاية ويصبر تسع ساعات على رسم.
+?What conclusion do they tentatively reach?|The use of saved time matters more than speed.|Technology ought to be made slower.|Ancient people were more patient than we are.|الملوم ليس الراحة بل ما نسكبه في الوقت الذي توفره.
++impatient|نافد الصبر
++granted|أسلّم بذلك
++conceivable|محتمل
++whereas|في حين أن
++inclined|يميل
+@C1-17|The Promise at the Station|الوعد في المحطة
+=Miriam:usf, Father:ukm
+Miriam: You've kept the train ticket, I see. It's on the refrigerator. | أرى أنك احتفظت بتذكرة القطار. إنها على الثلاجة.
+Father: It's a good magnet. It needed something to hold. | إنه مغناطيس جيد. كان يحتاج إلى شيء يمسكه.
+Miriam: Dad. | أبي.
+Father: You were eighteen. You had that ridiculous yellow case. | كنتِ في الثامنة عشرة. وكانت معك تلك الحقيبة الصفراء السخيفة.
+Miriam: And you said, "If it doesn't work out, you can always come home." | وقلت: «إن لم تنجح الأمور فيمكنك العودة إلى البيت دائمًا».
+Father: No, no. You said that you'd come home. You promised. "By winter," you said. | لا، لا. أنتِ قلتِ إنك ستعودين. وعدتِ. قلتِ «قبل الشتاء».
+Miriam: I'd never have said that. I was desperate to get away. | ما كنت لأقول ذلك قط. كنت متلهفة على الرحيل.
+Father: So I gathered, in time. | هكذا فهمت مع الوقت.
+Miriam: All these years, I thought that you expected me to fail. That was what I heard on that platform. | طوال هذه السنين ظننت أنك تتوقع فشلي. هذا ما سمعته على ذلك الرصيف.
+Father: Expected you to... Good Lord, Miriam. I was telling you that the door was open. | أتوقع... يا إلهي يا ميريام. كنت أقول لك إن الباب مفتوح.
+Miriam: You might have said it differently. | كان يمكنك أن تقولها بطريقة مختلفة.
+Father: I dare say. There was a great deal of steam, and your mother was watching my face. | أظن ذلك. كان هناك بخار كثير، وكانت أمك تراقب وجهي.
+Miriam: And you've been waiting for a visit that I didn't know I owed you. | وكنت أنت تنتظر زيارة لم أكن أعرف أنني مدينة لك بها.
+Father: I wouldn't say waiting. I kept the room aired. | لن أقول إنني كنت أنتظر. كنت أهوّي الغرفة.
+Miriam: For twenty-six years? | ستًا وعشرين سنة؟
+Father: It gets stuffy. | إنها تصير خانقة.
+Miriam: What do you suppose we really said? | ماذا قلنا حقًا في رأيك؟
+Father: Something about sandwiches, I shouldn't wonder. | شيئًا عن الشطائر على الأرجح.
+Miriam: I've got nowhere to be until Sunday. If the room's aired. | ليس لدي ما يشغلني حتى الأحد. إن كانت الغرفة مهوّاة.
+Father: I believe that it is. | أظن أنها كذلك.
+?How had Miriam understood her father's words?|as a sign that he doubted her|as an order to return at once|as a joke about her suitcase|ظنت أنه يتوقع فشلها وكان يقصد أن الباب مفتوح.
+?What does "I kept the room aired" really convey?|He had always hoped that she would return.|The house has a problem with damp.|He had been renting the room to visitors for years.|تهوية الغرفة ستًا وعشرين سنة تعني أنه كان ينتظرها.
+?Why does the father talk about magnets and steam?|He finds it hard to express his feelings.|He has lost interest in the subject.|He is trying to correct her memory of that day.|يهرب من الكلام العاطفي إلى التفاصيل الصغيرة.
++ridiculous|سخيف
++desperate|متلهف
++platform|رصيف القطار
++I dare say|أظن ذلك
++stuffy|خانق
+@C1-18|It Was Funnier in Danish|كانت أطرف بالدنماركية
+=Host:ukf, Torben:usm
+Host: Torben, you once told an entire conference to laugh at a joke that you hadn't translated. Is that true? | توربن، طلبت مرة من مؤتمر كامل أن يضحك على نكتة لم تترجمها. هل هذا صحيح؟
+Torben: Shamefully so. The speaker had made a pun on the word for "poison", which in Danish is also the word for "married". | صحيح للأسف. تلاعب المتحدث بكلمة «سم»، وهي في الدنماركية كلمة «متزوج» أيضًا.
+Host: The same word? That's a joke in itself. | الكلمة نفسها؟ هذه نكتة في ذاتها.
+Torben: To a Dane, it's barely noticeable. So I said into the microphone, "He has just made a joke that can't be translated. Kindly laugh now." | بالنسبة إلى الدنماركي لا تكاد تُلاحظ. فقلت في الميكروفون: «ألقى للتو نكتة لا تُترجم. اضحكوا الآن من فضلكم».
+Host: And did they? | وهل ضحكوا؟
+Torben: Uproariously. He was enchanted. He thought that he'd finally been understood abroad. | بصخب. كان مفتونًا. ظن أنه فُهم أخيرًا في الخارج.
+Host: What makes a joke untranslatable? | ما الذي يجعل النكتة غير قابلة للترجمة؟
+Torben: There are two sorts. In one, the humor lives in the sound, and sound doesn't travel. In the other, it lives in something that everybody at home knows. | هناك نوعان. في أحدهما تسكن الطرافة في الصوت، والصوت لا يسافر. وفي الآخر تسكن في شيء يعرفه الجميع في الوطن.
+Host: Such as? | مثل ماذا؟
+Torben: Suppose I say that somebody drives like my cousin from Aarhus. At home, the room is on the floor. Here, you're wondering about my cousin. | لنفترض أنني قلت إن أحدهم يقود كابن عمي من آرهوس. في بلدي تنفجر القاعة ضحكًا. وهنا تتساءلين عن ابن عمي.
+Host: I am, rather. | هذا ما أفعله فعلًا.
+Torben: You see? And once I've explained the city, its reputation and its roads, you'll have been informed, but you won't have been amused. | أرأيتِ؟ وحين أشرح المدينة وسمعتها وطرقها ستكونين قد عرفتِ، لكنك لن تكوني قد ضحكتِ.
+Host: So what do you do, when there's no time to explain? | ماذا تفعل إذن حين لا يوجد وقت للشرح؟
+Torben: I ask myself what the joke was for. If it was there to relax the room, any joke will do, and I keep three in my pocket. | أسأل نفسي لماذا قيلت النكتة. إن كانت لتلطيف الجو فأي نكتة تصلح، ولدي ثلاث في جيبي.
+Host: You replace it with one of your own? | تستبدلها بواحدة من عندك؟
+Torben: Of the same size and weight. A small one about the weather is remarkably robust. | بالحجم والوزن نفسيهما. النكتة الصغيرة عن الطقس متينة بشكل لافت.
+Host: And if the joke was cruel? | وإن كانت النكتة قاسية؟
+Torben: Then I translate it with perfect accuracy, word for word, and let the silence do the rest. | عندها أترجمها بدقة تامة كلمة بكلمة وأدع الصمت يتولى الباقي.
+?Why did the audience laugh at the speaker's pun?|The interpreter asked them to.|They all understood Danish.|The speaker acted it out.|طلب منهم المترجم أن يضحكوا لأن النكتة لا تُترجم.
+?What are the two sources of untranslatable humor?|sound and shared local knowledge|bad timing and long sentences|formal register and old vocabulary|الصوت الذي لا يسافر وما يعرفه أهل البلد وحدهم.
+?How does Torben treat a cruel joke?|He renders it exactly and lets it fall flat.|He replaces it with a kinder one from his own supply.|He refuses to continue working.|يترجمها بدقة ويدع الصمت يتولى الباقي.
++pun|تلاعب بالألفاظ
++barely|بالكاد
++reputation|سمعة
++remarkably|بشكل لافت
++accuracy|دقة
+@C1-19|A Door Left Open|باب تُرك مفتوحًا
+=Odile:ukf, Kenneth:usm
+Odile: "Dear Mr. Tran, we regret to inform you that your proposal has been rejected." What do you hear? | «عزيزي السيد تران، يؤسفنا إبلاغك بأن مقترحك قد رُفض». ماذا تسمع؟
+Kenneth: A guillotine. With good manners. | مقصلة. بآداب حسنة.
+Odile: And yet we want him to write to us again. His idea was sound; it was simply two years early. | ومع ذلك نريد أن يكتب إلينا مرة أخرى. كانت فكرته سليمة، لكنها سبقت أوانها بسنتين.
+Kenneth: Does the letter say that? | هل تقول الرسالة ذلك؟
+Odile: Not in so many words. | ليس صراحة.
+Kenneth: Not in any words. He'll read "rejected", and he'll never get as far as "regret". | ولا بأي كلمات. سيقرأ «رُفض» ولن يصل أبدًا إلى «يؤسفنا».
+Odile: Suppose we began with what we liked. | لنفترض أننا بدأنا بما أعجبنا.
+Kenneth: Provided that it's specific. "We read your proposal with interest" is what one says to people whose proposals one hasn't read. | بشرط أن يكون محددًا. عبارة «قرأنا مقترحك باهتمام» تقال لمن لم نقرأ مقترحاتهم.
+Odile: "Your method for reusing rainwater was the most practical we have seen." | «كانت طريقتك لإعادة استعمال مياه الأمطار أكثر ما رأيناه عملية».
+Kenneth: That's real. He'll believe the rest because of that. Now the no, and quickly. A slow no is cruel. | هذه حقيقية. سيصدق الباقي بسببها. الآن الرفض، وبسرعة. الرفض البطيء قاسٍ.
+Odile: "We are unable to fund it this year." | «لا نستطيع تمويله هذا العام».
+Kenneth: "This year." Is that true, or merely kind? | «هذا العام». هل هذا صحيح أم لطيف فحسب؟
+Odile: It's true. There'll be new money in March. | صحيح. ستكون هناك أموال جديدة في مارس.
+Kenneth: Then tell him so. Otherwise he'll take it for upholstery. | إذن قولي له ذلك. وإلا ظنه حشوًا.
+Odile: "Should you wish to submit it again in March, we would suggest including the cost of maintenance, which was our one reservation." | «إن رغبت في تقديمه مجددًا في مارس فنقترح إضافة تكلفة الصيانة، وكانت تحفظنا الوحيد».
+Kenneth: Now that is a refusal I'd frame. It tells him what was wrong, what to do, and when. | هذا رفض كنت سأضعه في إطار. يخبره ما الخلل وماذا يفعل ومتى.
+Odile: And the ending? "We wish you every success in your future endeavors"? | والخاتمة؟ «نتمنى لك كل النجاح في مساعيك المستقبلية»؟
+Kenneth: That's the sound of the door closing again. | هذا صوت الباب وهو يُغلق من جديد.
+Odile: "We hope to hear from you." | «نأمل أن نسمع منك».
+Kenneth: Sign it with your own name, Odile, not the department's. A department can't hope. | وقّعيها باسمك يا أوديل لا باسم القسم. القسم لا يستطيع أن يأمل.
+?What is wrong with the original letter?|It hides their continuing interest.|It is far too informal.|It gives far too many reasons for the decision.|يريدون أن يكتب إليهم مجددًا والرسالة لا تقول ذلك.
+?Why must the praise be specific?|Vague praise suggests that nobody read the text.|Detailed praise is required by the department's own rules.|Mr. Tran asked for a full report.|العبارات العامة تقال لمن لم نقرأ مقترحاتهم.
+?What makes the revised refusal useful?|It states the fault, the remedy and the date.|It promises him the money in advance.|It avoids the word "unable".|يخبره ما الخلل وماذا يفعل ومتى.
++rejected|مرفوض
++sound|سليم
++specific|محدد
++maintenance|صيانة
++reservation|تحفظ
+@C1-20|The Festival of the Empty Chair|مهرجان الكرسي الخالي
+=Narrator:n
+Narrator: On the second Saturday of October, the town of Marlow Fell carries a chair through its streets, and nobody sits in it. | في السبت الثاني من أكتوبر تحمل بلدة مارلو فيل كرسيًا عبر شوارعها ولا يجلس عليه أحد.
+Narrator: Visitors invariably ask why. The townspeople, just as invariably, tell them, and no two accounts agree. | يسأل الزوار عن السبب دائمًا. ويجيبهم أهل البلدة دائمًا كذلك، ولا تتفق روايتان.
+Narrator: It is for a king who promised to visit and sent a cold instead. It is for the dead. It is for a carpenter's daughter. | إنه لملك وعد بالزيارة فأرسل بدلًا منها زكامًا. إنه للموتى. إنه لابنة نجار.
+Narrator: Never has the uncertainty troubled anybody very much. A tradition, after all, is a question that has stopped asking. | لم يزعج هذا الغموض أحدًا كثيرًا قط. فالتقليد في النهاية سؤال كف عن السؤال.
+Narrator: Then, in 1998, a retired schoolteacher called Ida Venn was given the keys to the church cellar, and with them a flood-stained box of papers. | ثم في عام 1998 أُعطيت معلمة متقاعدة اسمها آيدا فن مفاتيح قبو الكنيسة ومعها صندوق أوراق عليه آثار فيضان.
+Narrator: Not until the third winter did she find it: a page from 1741, in the hand of the parish clerk. | لم تجدها إلا في الشتاء الثالث: صفحة من عام 1741 بخط كاتب الأبرشية.
+Narrator: A woman had come to the town in October, ill and speaking no language that anybody knew. | جاءت إلى البلدة في أكتوبر امرأة مريضة لا تتكلم لغة يعرفها أحد.
+Narrator: She had gone from door to door. At each of them, she had been told that there was no chair to spare. | تنقلت من باب إلى باب. وقيل لها عند كل باب إنه لا يوجد كرسي زائد.
+Narrator: She was found on the Sunday. The clerk does not say in what condition; he merely records that the bells were not rung. | عُثر عليها يوم الأحد. لا يقول الكاتب في أي حال؛ بل يسجل فحسب أن الأجراس لم تُقرع.
+Narrator: The following year, someone, and he does not say who, carried an empty chair to every door that had been closed. | في السنة التالية حمل أحدهم، ولا يقول من، كرسيًا خاليًا إلى كل باب كان قد أُغلق.
+Narrator: Ida Venn sat for a long while with the page in her lap. It was the week before the festival, and children were practicing trumpets in the square. | جلست آيدا فن طويلًا والصفحة في حجرها. كان ذلك في الأسبوع السابق للمهرجان، والأطفال يتدربون على الأبواق في الساحة.
+Narrator: Had she read it aloud from the church steps, there would no doubt have been speeches. There might even have been a plaque. | لو قرأتها بصوت عالٍ من درج الكنيسة لكانت هناك خطب بلا شك. وربما لوحة تذكارية أيضًا.
+Narrator: What she did was to have forty copies made, and to put one, without a word, through every door on the old clerk's list. | ما فعلته أنها طبعت أربعين نسخة ودست واحدة، دون كلمة، تحت كل باب في قائمة الكاتب القديم.
+Narrator: On the Saturday, the trumpets played as badly as ever. The chair came down the hill on four shoulders. | يوم السبت عزفت الأبواق بشكل سيئ كعادتها. ونزل الكرسي من التل على أربعة أكتاف.
+Narrator: And all along the street, one after another, the doors were standing open. | وعلى طول الشارع كانت الأبواب مفتوحة واحدًا بعد آخر.
+Narrator: They have been open every October since. Ask why, and you will be told about the king. | وهي مفتوحة كل أكتوبر منذ ذلك الحين. اسأل عن السبب فسيحدثونك عن الملك.
+?What was the true origin of the festival?|shame at having turned away a stranger|the visit of a sick king|the wedding of a local carpenter's daughter|رفضت كل البيوت امرأة مريضة عام 1741.
+?How did Ida Venn share her discovery?|privately, with the houses concerned|in a speech from the church steps|through an article in the newspaper|دست نسخة تحت كل باب في القائمة دون كلمة.
+?Why do people still mention the king?|They prefer not to speak of the real reason.|They never received the copies.|They have forgotten what the old clerk had written.|عرفوا الحقيقة وفتحوا الأبواب لكنهم لا يصرحون بها.
++invariably|دائمًا
++accounts|روايات
++cellar|قبو
++to spare|زائد
++merely|فحسب
+@C1-21|If I Were You|لو كنت مكانك
+=Beatrix:ukf, Angus:ukm
+Beatrix: I've told my sister that she ought to leave that job, and she hasn't rung me for a fortnight. | قلت لأختي إن عليها أن تترك تلك الوظيفة، ولم تتصل بي منذ أسبوعين.
+Angus: Had she asked what you thought? | هل كانت قد سألت عن رأيك؟
+Beatrix: She'd described it for an hour. If that isn't asking, what is? | وصفتها ساعة كاملة. إن لم يكن هذا سؤالًا فما هو؟
+Angus: It might be describing. | قد يكون وصفًا.
+Beatrix: Oh, come. If you saw a man walking toward a hole, would you wait until he'd put it in the form of a question? | هيا. لو رأيت رجلًا يمشي نحو حفرة، هل ستنتظر حتى يصوغها على شكل سؤال؟
+Angus: No, I'd shout. But a hole's a hole. She may have walked round this one every morning for years, and know its edges rather better than you do. | لا، كنت سأصرخ. لكن الحفرة حفرة. ربما كانت تدور حول هذه كل صباح منذ سنوات وتعرف حوافها أفضل منك.
+Beatrix: So one should simply nod? | إذن على المرء أن يومئ فحسب؟
+Angus: I wouldn't go that far. If she were in danger, I'd interfere without a second thought, and apologize afterwards. | لن أذهب إلى هذا الحد. لو كانت في خطر لتدخلت دون تردد واعتذرت لاحقًا.
+Beatrix: And if she's merely unhappy? | وإن كانت غير سعيدة فحسب؟
+Angus: Then it's hers. One can carry a person's bag; one can't very well carry her decision. | عندها يكون الأمر أمرها. يستطيع المرء أن يحمل حقيبة شخص، لكن لا يستطيع أن يحمل عنه قراره.
+Beatrix: That's elegantly put, and I'm not at all convinced. Had somebody interfered with me at thirty, I'd have been spared a very dull marriage. | صيغة أنيقة، ولست مقتنعة إطلاقًا. لو تدخل أحد في شأني في الثلاثين لأُعفيت من زواج ممل جدًا.
+Angus: Did nobody try? | ألم يحاول أحد؟
+Beatrix: Well, my sister did, as a matter of fact. | حسنًا، أختي حاولت في الواقع.
+Angus: And? | وماذا حدث؟
+Beatrix: I didn't ring her for a year. | لم أتصل بها سنة كاملة.
+Angus: Ah. | آه.
+Beatrix: You needn't say "ah" like that. She was right, you know. Being right was no use whatever. | لا داعي لأن تقول «آه» هكذا. كانت محقة كما تعلم. ولم ينفع كونها محقة في شيء.
+Angus: What would have been of use? | وما الذي كان سينفع؟
+Beatrix: If she'd asked me what I was afraid of, I suppose. I might have heard myself answer. | لو سألتني مم أخاف على ما أظن. ربما كنت سأسمع نفسي وأنا أجيب.
+Angus: I shan't give you any advice, Beatrix. | لن أقدم لك أي نصيحة يا بياتريكس.
+Beatrix: No. Pass me the telephone. | لا. ناولني الهاتف.
+?What distinction does Angus draw?|between danger and mere unhappiness|between sisters and close friends|between spoken and written advice|يتدخل عند الخطر أما التعاسة فالقرار فيها لصاحبها.
+?What undermines Beatrix's own argument?|She once rejected good advice herself.|She has never been given any advice herself.|Her sister has already left the job.|نصحتها أختها يومًا فلم تتصل بها سنة كاملة.
+?What will Beatrix probably do on the telephone?|ask her sister a question|repeat her earlier advice|cancel a family visit|أدركت أن السؤال عما يخيف المرء أنفع من النصيحة.
++fortnight|أسبوعان
++interfere|يتدخل
++convinced|مقتنع
++as a matter of fact|في الواقع
++no use whatever|بلا أي نفع

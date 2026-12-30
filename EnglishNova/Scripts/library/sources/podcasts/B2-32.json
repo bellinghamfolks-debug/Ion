@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Four Thousand Strangers",
+  "titleAr": "أربعة آلاف غريب",
+  "lines": [
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "I nearly bought a pillow last night because four thousand people told me to.",
+    "ar": "كدت أشتري وسادة الليلة الماضية لأن أربعة آلاف شخص نصحوني بها."
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "Do you know any of them?",
+    "ar": "هل تعرفين أيًا منهم؟"
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "Not one. If a stranger on the bus said, \"Buy this pillow,\" I'd change seats.",
+    "ar": "ولا واحدًا. لو قال لي غريب في الحافلة «اشتري هذه الوسادة» لغيرت مقعدي."
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "It's the number that does it. We assume that four thousand people can't all be wrong.",
+    "ar": "الرقم هو السبب. نفترض أن أربعة آلاف شخص لا يمكن أن يخطئوا جميعًا."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "Can they?",
+    "ar": "وهل يمكن؟"
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "They can all be the same person. Or they can be honest and still mislead you.",
+    "ar": "قد يكونون جميعًا الشخص نفسه. وقد يكونون صادقين ومع ذلك يضللونك."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "How could honest people mislead me?",
+    "ar": "كيف يضللني الصادقون؟"
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "Think about who bothers to write. The delighted, the furious, and nobody in between.",
+    "ar": "فكري فيمن يكلف نفسه الكتابة. المبتهجون والغاضبون ولا أحد بينهما."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "I've never reviewed a thing that was simply all right.",
+    "ar": "لم أقيّم قط شيئًا كان لا بأس به فحسب."
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "And most people write on the first day, when a pillow is always wonderful.",
+    "ar": "ومعظم الناس يكتبون في اليوم الأول، حين تكون الوسادة رائعة دائمًا."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "So are they worthless?",
+    "ar": "هل هي بلا قيمة إذن؟"
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "No. You just have to read them like a detective. I skip the five stars and the one stars.",
+    "ar": "لا. عليك فقط أن تقرئيها كمحقق. أتخطى النجوم الخمس والنجمة الواحدة."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "What's left?",
+    "ar": "ماذا يبقى؟"
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "The three-star people. They say, \"It's fine, but it goes flat after a month.\" That person has nothing to sell you.",
+    "ar": "أصحاب النجوم الثلاث. يقولون: «لا بأس بها، لكنها تصبح مسطحة بعد شهر». هذا الشخص ليس لديه ما يبيعك إياه."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "Details, and a complaint about something real.",
+    "ar": "تفاصيل وشكوى من شيء حقيقي."
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "And a date. A review without a date is a rumor.",
+    "ar": "وتاريخ. التقييم بلا تاريخ شائعة."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "Do you ever just ask a friend?",
+    "ar": "ألا تسأل صديقًا فحسب أحيانًا؟"
+   },
+   {
+    "speaker": "Rolf",
+    "voice": "uk-male",
+    "text": "I asked my sister about a vacuum cleaner once. She talked for an hour, and I still have it, fourteen years later.",
+    "ar": "سألت أختي مرة عن مكنسة كهربائية. تحدثت ساعة، وما زالت لدي بعد أربع عشرة سنة."
+   },
+   {
+    "speaker": "Gemma",
+    "voice": "us-female",
+    "text": "What pillow does your sister use?",
+    "ar": "أي وسادة تستعمل أختك؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why can honest reviews be misleading?",
+    "choices": [
+     "Mostly people with strong feelings write them.",
+     "They are often badly translated from other languages.",
+     "They are written by experts."
+    ],
+    "answer": "Mostly people with strong feelings write them.",
+    "why": "يكتب المبتهجون والغاضبون ولا يكتب من بينهما."
+   },
+   {
+    "q": "Why does Rolf prefer three-star reviews?",
+    "choices": [
+     "They tend to be specific and balanced.",
+     "They are shorter than the others.",
+     "They are written by his friends."
+    ],
+    "answer": "They tend to be specific and balanced.",
+    "why": "فيها تفاصيل وشكوى حقيقية ولا مصلحة لصاحبها."
+   },
+   {
+    "q": "What does the vacuum cleaner story suggest?",
+    "choices": [
+     "One trusted opinion may outweigh thousands.",
+     "Older machines are usually better made than new ones.",
+     "His sister works in a shop."
+    ],
+    "answer": "One trusted opinion may outweigh thousands.",
+    "why": "نصيحة أخته وحدها خدمته أربع عشرة سنة."
+   }
+  ],
+  "words": [
+   {
+    "en": "mislead",
+    "ar": "يضلل"
+   },
+   {
+    "en": "delighted",
+    "ar": "مبتهج"
+   },
+   {
+    "en": "worthless",
+    "ar": "بلا قيمة"
+   },
+   {
+    "en": "skip",
+    "ar": "يتخطى"
+   },
+   {
+    "en": "rumor",
+    "ar": "شائعة"
+   }
+  ]
+ },
+ "log": []
+}

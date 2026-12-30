@@ -115,7 +115,7 @@
      "choices": [
       "Every page has times and sounds.",
       "Every page is empty.",
-      "It is full of phone numbers."
+      "It is full of old telephone numbers."
      ],
      "answer": "Every page has times and sounds.",
      "why": "كل صفحة فيها وقت وأصوات مثل ثلاث دقات ولا طيور."
@@ -258,7 +258,7 @@
      "q": "Why does Lina think something is wrong?",
      "choices": [
       "The cup is shaking.",
-      "The door is open.",
+      "The front door is open.",
       "The cake is cold."
      ],
      "answer": "The cup is shaking.",
@@ -537,7 +537,7 @@
      "choices": [
       "He says Lina's name wrong.",
       "He rings the bell twice.",
-      "He falls on the stairs."
+      "He falls on the stairs in the dark."
      ],
      "answer": "He says Lina's name wrong.",
      "why": "سمع اسمها تينا بدل لينا."
@@ -547,7 +547,7 @@
      "choices": [
       "He doesn't want to talk about it.",
       "He wants to buy it.",
-      "He thinks it is funny."
+      "He thinks it is the funniest thing in town."
      ],
      "answer": "He doesn't want to talk about it.",
      "why": "قال إنه مشغول وصعد مسرعًا، وعمر يقول إنه ليس مشغولًا أبدًا."

@@ -106,7 +106,7 @@
     "choices": [
      "Someone heard the wrong number.",
      "The chairs were broken.",
-     "The hotel paid too little."
+     "The hotel paid too late this time."
     ],
     "answer": "Someone heard the wrong number.",
     "why": "sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين."
@@ -126,7 +126,7 @@
     "choices": [
      "There is a wedding on Saturday.",
      "The hotel closes at six.",
-     "Mr. Dunn is leaving town."
+     "Mr. Dunn is leaving town tomorrow."
     ],
     "answer": "There is a wedding on Saturday.",
     "why": "الحفل يوم السبت والضيوف يحتاجون إلى كراسي."

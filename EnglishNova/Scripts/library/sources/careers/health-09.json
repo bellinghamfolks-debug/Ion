@@ -126,7 +126,7 @@
     "choices": [
      "No one had told him about the delay.",
      "She had given him the wrong time.",
-     "The plants were forgotten."
+     "The plants in the room had been forgotten."
     ],
     "answer": "No one had told him about the delay.",
     "why": "قالت Someone should have, and I'm sorry."
@@ -136,7 +136,7 @@
     "choices": [
      "to return in ten minutes, news or not",
      "to bring his brother in",
-     "to let him see his mother"
+     "to let him see his mother before the evening"
     ],
     "answer": "to return in ten minutes, news or not",
     "why": "وعدت بالعودة خلال عشر دقائق حتى من دون خبر."

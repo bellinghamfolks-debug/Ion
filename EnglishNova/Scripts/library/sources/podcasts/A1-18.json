@@ -1,0 +1,135 @@
+{
+ "doc": {
+  "title": "Mr. Stone",
+  "titleAr": "السيد ستون",
+  "lines": [
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "When I was nine, I was afraid of Mr. Stone.",
+    "ar": "حين كنت في التاسعة كنت أخاف من السيد ستون."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "He had a small shop next to our school.",
+    "ar": "كان له متجر صغير بجانب مدرستنا."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "He was big and quiet, and he never smiled.",
+    "ar": "كان ضخمًا وهادئًا ولا يبتسم أبدًا."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "One evening, I missed the last bus home.",
+    "ar": "ذات مساء فاتتني آخر حافلة إلى البيت."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "It was dark, and I started to cry.",
+    "ar": "كان الظلام قد حل فبدأت أبكي."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "Then a door opened. It was Mr. Stone.",
+    "ar": "ثم انفتح باب. كان السيد ستون."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "\"Come in,\" he said. \"It's cold out there.\"",
+    "ar": "قال: «ادخل. الجو بارد في الخارج»."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "He gave me hot milk and called my father.",
+    "ar": "أعطاني حليبًا ساخنًا واتصل بأبي."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "We waited for an hour. He taught me a card game.",
+    "ar": "انتظرنا ساعة وعلمني لعبة ورق."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "I won, and he said, \"Good boy.\"",
+    "ar": "فزت فقال: «أحسنت يا ولد»."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "He still didn't smile. But his eyes did.",
+    "ar": "لم يبتسم مع ذلك. لكن عينيه ابتسمتا."
+   },
+   {
+    "speaker": "Ivan",
+    "voice": "young-male",
+    "text": "After that day, I said hello to him every morning.",
+    "ar": "بعد ذلك اليوم صرت أحييه كل صباح."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Ivan cry?",
+    "choices": [
+     "He missed the bus.",
+     "He lost a game.",
+     "Mr. Stone shouted."
+    ],
+    "answer": "He missed the bus.",
+    "why": "فاتته آخر حافلة وحل الظلام."
+   },
+   {
+    "q": "What did Mr. Stone give him?",
+    "choices": [
+     "hot milk",
+     "some candy",
+     "a coat"
+    ],
+    "answer": "hot milk",
+    "why": "أعطاه حليبًا ساخنًا."
+   },
+   {
+    "q": "What did Ivan learn about Mr. Stone?",
+    "choices": [
+     "He was kind.",
+     "He was rich.",
+     "He was ill."
+    ],
+    "answer": "He was kind.",
+    "why": "كان يخاف منه ثم اكتشف لطفه."
+   }
+  ],
+  "words": [
+   {
+    "en": "afraid of",
+    "ar": "خائف من"
+   },
+   {
+    "en": "smiled",
+    "ar": "ابتسم"
+   },
+   {
+    "en": "last bus",
+    "ar": "آخر حافلة"
+   },
+   {
+    "en": "cry",
+    "ar": "يبكي"
+   },
+   {
+    "en": "card game",
+    "ar": "لعبة ورق"
+   }
+  ]
+ },
+ "log": []
+}

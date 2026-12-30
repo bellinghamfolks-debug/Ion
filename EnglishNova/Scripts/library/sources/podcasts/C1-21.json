@@ -1,0 +1,189 @@
+{
+ "doc": {
+  "title": "If I Were You",
+  "titleAr": "لو كنت مكانك",
+  "lines": [
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "I've told my sister that she ought to leave that job, and she hasn't rung me for a fortnight.",
+    "ar": "قلت لأختي إن عليها أن تترك تلك الوظيفة، ولم تتصل بي منذ أسبوعين."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "Had she asked what you thought?",
+    "ar": "هل كانت قد سألت عن رأيك؟"
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "She'd described it for an hour. If that isn't asking, what is?",
+    "ar": "وصفتها ساعة كاملة. إن لم يكن هذا سؤالًا فما هو؟"
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "It might be describing.",
+    "ar": "قد يكون وصفًا."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "Oh, come. If you saw a man walking toward a hole, would you wait until he'd put it in the form of a question?",
+    "ar": "هيا. لو رأيت رجلًا يمشي نحو حفرة، هل ستنتظر حتى يصوغها على شكل سؤال؟"
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "No, I'd shout. But a hole's a hole. She may have walked round this one every morning for years, and know its edges rather better than you do.",
+    "ar": "لا، كنت سأصرخ. لكن الحفرة حفرة. ربما كانت تدور حول هذه كل صباح منذ سنوات وتعرف حوافها أفضل منك."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "So one should simply nod?",
+    "ar": "إذن على المرء أن يومئ فحسب؟"
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "I wouldn't go that far. If she were in danger, I'd interfere without a second thought, and apologize afterwards.",
+    "ar": "لن أذهب إلى هذا الحد. لو كانت في خطر لتدخلت دون تردد واعتذرت لاحقًا."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "And if she's merely unhappy?",
+    "ar": "وإن كانت غير سعيدة فحسب؟"
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "Then it's hers. One can carry a person's bag; one can't very well carry her decision.",
+    "ar": "عندها يكون الأمر أمرها. يستطيع المرء أن يحمل حقيبة شخص، لكن لا يستطيع أن يحمل عنه قراره."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "That's elegantly put, and I'm not at all convinced. Had somebody interfered with me at thirty, I'd have been spared a very dull marriage.",
+    "ar": "صيغة أنيقة، ولست مقتنعة إطلاقًا. لو تدخل أحد في شأني في الثلاثين لأُعفيت من زواج ممل جدًا."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "Did nobody try?",
+    "ar": "ألم يحاول أحد؟"
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "Well, my sister did, as a matter of fact.",
+    "ar": "حسنًا، أختي حاولت في الواقع."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "And?",
+    "ar": "وماذا حدث؟"
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "I didn't ring her for a year.",
+    "ar": "لم أتصل بها سنة كاملة."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "Ah.",
+    "ar": "آه."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "You needn't say \"ah\" like that. She was right, you know. Being right was no use whatever.",
+    "ar": "لا داعي لأن تقول «آه» هكذا. كانت محقة كما تعلم. ولم ينفع كونها محقة في شيء."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "What would have been of use?",
+    "ar": "وما الذي كان سينفع؟"
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "If she'd asked me what I was afraid of, I suppose. I might have heard myself answer.",
+    "ar": "لو سألتني مم أخاف على ما أظن. ربما كنت سأسمع نفسي وأنا أجيب."
+   },
+   {
+    "speaker": "Angus",
+    "voice": "uk-male",
+    "text": "I shan't give you any advice, Beatrix.",
+    "ar": "لن أقدم لك أي نصيحة يا بياتريكس."
+   },
+   {
+    "speaker": "Beatrix",
+    "voice": "uk-female",
+    "text": "No. Pass me the telephone.",
+    "ar": "لا. ناولني الهاتف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What distinction does Angus draw?",
+    "choices": [
+     "between danger and mere unhappiness",
+     "between sisters and close friends",
+     "between spoken and written advice"
+    ],
+    "answer": "between danger and mere unhappiness",
+    "why": "يتدخل عند الخطر أما التعاسة فالقرار فيها لصاحبها."
+   },
+   {
+    "q": "What undermines Beatrix's own argument?",
+    "choices": [
+     "She once rejected good advice herself.",
+     "She has never been given any advice herself.",
+     "Her sister has already left the job."
+    ],
+    "answer": "She once rejected good advice herself.",
+    "why": "نصحتها أختها يومًا فلم تتصل بها سنة كاملة."
+   },
+   {
+    "q": "What will Beatrix probably do on the telephone?",
+    "choices": [
+     "ask her sister a question",
+     "repeat her earlier advice",
+     "cancel a family visit"
+    ],
+    "answer": "ask her sister a question",
+    "why": "أدركت أن السؤال عما يخيف المرء أنفع من النصيحة."
+   }
+  ],
+  "words": [
+   {
+    "en": "fortnight",
+    "ar": "أسبوعان"
+   },
+   {
+    "en": "interfere",
+    "ar": "يتدخل"
+   },
+   {
+    "en": "convinced",
+    "ar": "مقتنع"
+   },
+   {
+    "en": "as a matter of fact",
+    "ar": "في الواقع"
+   },
+   {
+    "en": "no use whatever",
+    "ar": "بلا أي نفع"
+   }
+  ]
+ },
+ "log": []
+}

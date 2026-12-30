@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Beautiful Silence",
+  "titleAr": "صمت جميل",
+  "lines": [
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "I'm rather nervous. We've won two prizes for this design.",
+    "ar": "أنا متوترة إلى حد ما. فزنا بجائزتين عن هذا التصميم."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "Congratulations. Let me tell you what it sounds like.",
+    "ar": "تهانينا. دعيني أخبرك كيف يبدو صوته."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "Please.",
+    "ar": "تفضل."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "I open the app. \"Button. Button. Image. Button.\" It's like being shown round a palace by someone who doesn't know the word \"door\".",
+    "ar": "أفتح التطبيق. «زر. زر. صورة. زر». كأن أحدًا يطوف بي في قصر وهو لا يعرف كلمة «باب»."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "Oh no. The icons are so clear that we never thought of naming them.",
+    "ar": "يا إلهي. الأيقونات واضحة جدًا حتى إننا لم نفكر قط في تسميتها."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "Clear to whom?",
+    "ar": "واضحة لمن؟"
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "Fair point. What else?",
+    "ar": "معك حق. ماذا أيضًا؟"
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "The order is lovely. Whoever arranged the screens was thinking. I got from the front page to a booking without getting lost.",
+    "ar": "الترتيب رائع. من رتب الشاشات كان يفكر. وصلت من الصفحة الأولى إلى الحجز دون أن أتوه."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "That was me!",
+    "ar": "كنت أنا!"
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "Then you'll enjoy the next part less. The payment button only appears when you slide your finger along a curve.",
+    "ar": "إذن سيعجبك الجزء التالي أقل. زر الدفع لا يظهر إلا حين تمررين إصبعك على منحنى."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "That's our signature movement. It's what the prize was for.",
+    "ar": "تلك حركتنا المميزة. نلنا الجائزة من أجلها."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "I'm not asking you to remove it. Keep the curve, and put an ordinary button beside it for the rest of us.",
+    "ar": "لا أطلب منك إزالتها. احتفظي بالمنحنى وضعي بجانبه زرًا عاديًا لبقيتنا."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "My colleagues will say that it spoils the page.",
+    "ar": "سيقول زملائي إنه يفسد الصفحة."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "Ask them how they pay with a baby on one arm. It won't be only blind people who thank you.",
+    "ar": "اسأليهم كيف يدفعون وعلى ذراعهم رضيع. لن يشكرك المكفوفون وحدهم."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "I hadn't looked at it that way.",
+    "ar": "لم أنظر إلى الأمر من هذه الزاوية."
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "Beauty isn't the enemy, you know. My grandmother's staircase was beautiful, and it had a handrail.",
+    "ar": "الجمال ليس العدو كما تعلمين. كان درج جدتي جميلًا وكان له درابزين."
+   },
+   {
+    "speaker": "Cleo",
+    "voice": "young-female",
+    "text": "May I quote that in the meeting?",
+    "ar": "هل لي أن أقتبس ذلك في الاجتماع؟"
+   },
+   {
+    "speaker": "Mr. Rahman",
+    "voice": "us-male",
+    "text": "You may. And bring me the next version before it wins anything.",
+    "ar": "لك ذلك. وأحضري لي النسخة التالية قبل أن تفوز بأي شيء."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the main problem with the icons?",
+    "choices": [
+     "They have no names for a screen reader.",
+     "They are too small to press.",
+     "They change color every time he touches one."
+    ],
+    "answer": "They have no names for a screen reader.",
+    "why": "لا يسمع إلا كلمة «زر» لأن الأيقونات بلا أسماء."
+   },
+   {
+    "q": "What does Mr. Rahman suggest about the curve?",
+    "choices": [
+     "Add a simple alternative next to it.",
+     "Remove it from every page.",
+     "Make it twice as large."
+    ],
+    "answer": "Add a simple alternative next to it.",
+    "why": "طلب إبقاء المنحنى مع زر عادي بجانبه."
+   },
+   {
+    "q": "What is the point of the staircase comparison?",
+    "choices": [
+     "Useful features and beauty can go together.",
+     "Old buildings are safer than new ones.",
+     "Design prizes are seldom given to the right people."
+    ],
+    "answer": "Useful features and beauty can go together.",
+    "why": "كان الدرج جميلًا وله درابزين في الوقت نفسه."
+   }
+  ],
+  "words": [
+   {
+    "en": "palace",
+    "ar": "قصر"
+   },
+   {
+    "en": "icons",
+    "ar": "أيقونات"
+   },
+   {
+    "en": "curve",
+    "ar": "منحنى"
+   },
+   {
+    "en": "spoils",
+    "ar": "يفسد"
+   },
+   {
+    "en": "handrail",
+    "ar": "درابزين"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "That's My Dentist!",
+  "titleAr": "هذا طبيب أسناني!",
+  "lines": [
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "This is my family. Look, it's from last summer.",
+    "ar": "هذه عائلتي. انظر، الصورة من الصيف الماضي."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "You have a big family!",
+    "ar": "لديك عائلة كبيرة!"
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "Yes. I have two sisters and one brother.",
+    "ar": "نعم. لدي أختان وأخ واحد."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "Who is she?",
+    "ar": "من هذه؟"
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "She's my aunt, Mona. She has a bakery.",
+    "ar": "هذه عمتي منى. لديها مخبز."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "And he's your grandfather?",
+    "ar": "وهذا جدك؟"
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "No! He's my dad. He has gray hair.",
+    "ar": "لا! هذا أبي. شعره رمادي."
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "Oh, sorry! Wait. I know him!",
+    "ar": "آه، آسف! مهلًا. أنا أعرفه!"
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "You know my dad?",
+    "ar": "تعرف أبي؟"
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "Yes! He's my dentist!",
+    "ar": "نعم! إنه طبيب أسناني!"
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "Really? Is he nice?",
+    "ar": "حقًا؟ هل هو لطيف؟"
+   },
+   {
+    "speaker": "Tom",
+    "voice": "young-male",
+    "text": "He's very nice. But he says I eat too much candy.",
+    "ar": "لطيف جدًا. لكنه يقول إنني آكل الكثير من الحلوى."
+   },
+   {
+    "speaker": "Aya",
+    "voice": "young-female",
+    "text": "He says that to me, too!",
+    "ar": "يقول لي ذلك أيضًا!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How many sisters does Aya have?",
+    "choices": [
+     "two",
+     "one",
+     "three"
+    ],
+    "answer": "two",
+    "why": "قالت two sisters and one brother."
+   },
+   {
+    "q": "Who does Tom know?",
+    "choices": [
+     "Aya's father",
+     "Aya's aunt",
+     "Aya's brother"
+    ],
+    "answer": "Aya's father",
+    "why": "والد آية هو طبيب أسنانه."
+   },
+   {
+    "q": "What mistake does Tom make?",
+    "choices": [
+     "He thinks her dad is her grandfather.",
+     "He forgets her name.",
+     "He calls her aunt her sister."
+    ],
+    "answer": "He thinks her dad is her grandfather.",
+    "why": "رأى الشعر الرمادي فظنه جدها."
+   }
+  ],
+  "words": [
+   {
+    "en": "last summer",
+    "ar": "الصيف الماضي"
+   },
+   {
+    "en": "aunt",
+    "ar": "عمة أو خالة"
+   },
+   {
+    "en": "grandfather",
+    "ar": "جد"
+   },
+   {
+    "en": "dentist",
+    "ar": "طبيب أسنان"
+   },
+   {
+    "en": "candy",
+    "ar": "حلوى"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,141 @@
+{
+ "doc": {
+  "title": "A Cat, a Dog or a Snake",
+  "titleAr": "قطة أم كلب أم أفعى",
+  "lines": [
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "One pet. Only one. What do you want?",
+    "ar": "حيوان واحد. واحد فقط. ماذا تريدان؟"
+   },
+   {
+    "speaker": "Zoe",
+    "voice": "young-female",
+    "text": "A dog! Dogs like to play.",
+    "ar": "كلبًا! الكلاب تحب اللعب."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "young-male",
+    "text": "I prefer a snake.",
+    "ar": "أنا أفضّل أفعى."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "A snake? In my house?",
+    "ar": "أفعى؟ في بيتي؟"
+   },
+   {
+    "speaker": "Ben",
+    "voice": "young-male",
+    "text": "Yes, because it's quiet.",
+    "ar": "نعم، لأنها هادئة."
+   },
+   {
+    "speaker": "Zoe",
+    "voice": "young-female",
+    "text": "I don't like snakes. They have no legs!",
+    "ar": "لا أحب الأفاعي. ليست لها أرجل!"
+   },
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "What about a cat? Cats are quiet, and they have legs.",
+    "ar": "ما رأيكما بقطة؟ القطط هادئة ولها أرجل."
+   },
+   {
+    "speaker": "Zoe",
+    "voice": "young-female",
+    "text": "Do cats play?",
+    "ar": "هل تلعب القطط؟"
+   },
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "They do, at three in the morning.",
+    "ar": "نعم، في الثالثة فجرًا."
+   },
+   {
+    "speaker": "Ben",
+    "voice": "young-male",
+    "text": "And who feeds the cat?",
+    "ar": "ومن يطعم القطة؟"
+   },
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "You two. Every day.",
+    "ar": "أنتما. كل يوم."
+   },
+   {
+    "speaker": "Zoe",
+    "voice": "young-female",
+    "text": "Every day? Then I prefer a fish.",
+    "ar": "كل يوم؟ إذن أفضّل سمكة."
+   },
+   {
+    "speaker": "Dad",
+    "voice": "us-male",
+    "text": "A fish! Quiet, no legs, and it plays. Perfect!",
+    "ar": "سمكة! هادئة وبلا أرجل وتلعب. ممتاز!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Ben want a snake?",
+    "choices": [
+     "It is quiet.",
+     "It is small and cheap.",
+     "It is green."
+    ],
+    "answer": "It is quiet.",
+    "why": "قال because it's quiet."
+   },
+   {
+    "q": "What is the problem with a cat?",
+    "choices": [
+     "It plays at night.",
+     "It sleeps on the sofa.",
+     "It eats fish."
+    ],
+    "answer": "It plays at night.",
+    "why": "قال الأب إنها تلعب في الثالثة فجرًا."
+   },
+   {
+    "q": "Which pet do they choose?",
+    "choices": [
+     "a fish",
+     "a dog",
+     "a cat"
+    ],
+    "answer": "a fish",
+    "why": "وافق الأب على السمكة في النهاية."
+   }
+  ],
+  "words": [
+   {
+    "en": "pet",
+    "ar": "حيوان أليف"
+   },
+   {
+    "en": "prefer",
+    "ar": "يفضّل"
+   },
+   {
+    "en": "quiet",
+    "ar": "هادئ"
+   },
+   {
+    "en": "feeds",
+    "ar": "يطعم"
+   },
+   {
+    "en": "legs",
+    "ar": "أرجل"
+   }
+  ]
+ },
+ "log": []
+}

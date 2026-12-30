@@ -106,7 +106,7 @@
     "choices": [
      "She had not been told what he needed.",
      "Majed had asked for one.",
-     "The gate was very far."
+     "The gate was very far from the entrance."
     ],
     "answer": "She had not been told what he needed.",
     "why": "لم يُذكر لها إلا أنه يحتاج إلى مساعدة."
@@ -126,7 +126,7 @@
     "choices": [
      "People speak to the helper about him.",
      "Helpers walk too slowly.",
-     "Nobody offers him a window seat."
+     "Nobody ever offers him a seat by the window."
     ],
     "answer": "People speak to the helper about him.",
     "why": "يسأل الناس المرافق عنه وهو واقف أمامهم."

@@ -106,7 +106,7 @@
     "choices": [
      "It began at the end of the month.",
      "It was too expensive.",
-     "It was for a different product."
+     "It was for a completely different product."
     ],
     "answer": "It began at the end of the month.",
     "why": "بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله."
@@ -126,7 +126,7 @@
     "choices": [
      "Sales would have dropped a little.",
      "Sales would have doubled.",
-     "Sales would have stayed equal."
+     "Sales would have stayed exactly the same."
     ],
     "answer": "Sales would have dropped a little.",
     "why": "من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة."

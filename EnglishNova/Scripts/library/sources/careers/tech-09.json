@@ -105,7 +105,7 @@
     "q": "Why does Aisha reject the offer of two more developers?",
     "choices": [
      "Training them would cost time.",
-     "They would be too expensive.",
+     "They would ask for more money.",
      "The office has no room."
     ],
     "answer": "Training them would cost time.",
@@ -136,7 +136,7 @@
     "choices": [
      "He must speak to the client soon.",
      "He must hire someone this month.",
-     "He must write the sentence down."
+     "He must write the whole sentence down."
     ],
     "answer": "He must speak to the client soon.",
     "why": "اشترطت أن يستعمل الجملة هذا الأسبوع وإلا احتاجت إلى خطة جديدة."

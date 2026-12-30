@@ -1,0 +1,147 @@
+{
+ "doc": {
+  "title": "Jon Without an H",
+  "titleAr": "جون بلا حرف الهاء",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "Your passport says Jon, J-O-N, but your ticket says John with an H.",
+    "ar": "جواز سفرك يقول Jon، لكن تذكرتك تقول John بحرف H."
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "My uncle bought the ticket. He's known me for thirty years.",
+    "ar": "خالي اشترى التذكرة. إنه يعرفني منذ ثلاثين سنة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "The two names have to be the same, sir.",
+    "ar": "يجب أن يتطابق الاسمان يا سيدي."
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "Does that mean I can't fly?",
+    "ar": "هل يعني هذا أنني لا أستطيع السفر؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "Not yet. I can correct one letter, but I need to call the office.",
+    "ar": "ليس بعد. أستطيع تصحيح حرف واحد، لكن عليّ أن أتصل بالمكتب."
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "My flight leaves in fifty minutes.",
+    "ar": "رحلتي تغادر بعد خمسين دقيقة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "Then please don't go anywhere. Is this your only bag?",
+    "ar": "إذن أرجوك لا تذهب إلى أي مكان. هل هذه حقيبتك الوحيدة؟"
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "Yes, and a cake. It's for my uncle, actually.",
+    "ar": "نعم، ومعها كعكة. إنها لخالي في الواقع."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "What does it say on the cake?",
+    "ar": "ماذا كُتب على الكعكة؟"
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "\"Happy birthday, Stephen.\" With a P-H.",
+    "ar": "«عيد ميلاد سعيد يا ستيفن». بحرفي PH."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "And how does he spell his name?",
+    "ar": "وكيف يكتب هو اسمه؟"
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "With a V. Now we're even.",
+    "ar": "بحرف V. الآن تعادلنا."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "uk-female",
+    "text": "Your new ticket, Mr. Jon. Gate twelve, and please run.",
+    "ar": "تذكرتك الجديدة يا سيد جون. البوابة الثانية عشرة، واركض من فضلك."
+   },
+   {
+    "speaker": "Jon",
+    "voice": "us-male",
+    "text": "Thank you! I owe you a slice!",
+    "ar": "شكرًا! أنا مدين لك بقطعة!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with the ticket?",
+    "choices": [
+     "one extra letter",
+     "a completely wrong date",
+     "the wrong city"
+    ],
+    "answer": "one extra letter",
+    "why": "فيه حرف H زائد."
+   },
+   {
+    "q": "Who made the mistake?",
+    "choices": [
+     "Jon's uncle",
+     "the agent",
+     "Jon"
+    ],
+    "answer": "Jon's uncle",
+    "why": "قال جون إن خاله اشترى التذكرة."
+   },
+   {
+    "q": "Why does Jon say \"Now we're even\"?",
+    "choices": [
+     "He spelled his uncle's name wrong.",
+     "He paid for the new ticket.",
+     "He took his uncle to the airport."
+    ],
+    "answer": "He spelled his uncle's name wrong.",
+    "why": "كتب اسم خاله على الكعكة خطأ كما أخطأ خاله في اسمه."
+   }
+  ],
+  "words": [
+   {
+    "en": "passport",
+    "ar": "جواز سفر"
+   },
+   {
+    "en": "ticket",
+    "ar": "تذكرة"
+   },
+   {
+    "en": "correct",
+    "ar": "يصحح"
+   },
+   {
+    "en": "spell",
+    "ar": "يتهجى"
+   },
+   {
+    "en": "gate",
+    "ar": "بوابة"
+   }
+  ]
+ },
+ "log": []
+}

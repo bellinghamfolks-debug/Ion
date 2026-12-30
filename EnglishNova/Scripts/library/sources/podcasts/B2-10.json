@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Swap Sides",
+  "titleAr": "تبادل المواقف",
+  "lines": [
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "I'd ban phones from the building tomorrow. Last week a boy tried to photograph his exam with one while I was holding it.",
+    "ar": "لو كان الأمر بيدي لحظرت الهواتف في المبنى غدًا. الأسبوع الماضي حاول ولد تصوير امتحانه بهاتف وأنا أمسك الورقة."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "And I'm the father who needs to know that his daughter got off the bus.",
+    "ar": "وأنا الأب الذي يحتاج إلى أن يعرف أن ابنته نزلت من الحافلة."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "We've been round this twice. Shall we try something? You argue my side, and I'll argue yours.",
+    "ar": "دُرنا في هذا مرتين. هل نجرب شيئًا؟ دافع أنت عن موقفي وأدافع أنا عن موقفك."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "All right. As a teacher, I'm competing with a machine built by thousands of engineers to be more interesting than I am.",
+    "ar": "حسنًا. بصفتي معلمة، أنا أنافس آلة بناها آلاف المهندسين لتكون أكثر إثارة مني."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "Ouch. That's better than my version.",
+    "ar": "مؤلم. هذه أفضل من نسختي."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "And it isn't a fair fight, because the machine never has a bad night's sleep. Your turn.",
+    "ar": "وليست معركة عادلة، لأن الآلة لا تعاني قلة النوم أبدًا. دورك."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "As a parent, I carry a fear that I can't switch off. The phone isn't for her. It's for me.",
+    "ar": "بصفتي ولي أمر، أحمل خوفًا لا أستطيع إطفاءه. الهاتف ليس لها، بل لي أنا."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "I wouldn't have admitted that.",
+    "ar": "ما كنت سأعترف بذلك."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "Is it true?",
+    "ar": "هل هو صحيح؟"
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "Mostly. She's fifteen, and she's never once missed the bus.",
+    "ar": "في الغالب. عمرها خمسة عشر عامًا ولم تفتها الحافلة مرة واحدة."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "So what you need is one message in the morning, not six hours of access.",
+    "ar": "إذن ما تحتاج إليه رسالة واحدة في الصباح، لا ست ساعات من الاستخدام."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "And what you need is for the thing to be out of reach, not out of the building.",
+    "ar": "وما تحتاجين إليه أن يكون الجهاز بعيدًا عن المتناول، لا خارج المبنى."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "Which would be a box at the classroom door.",
+    "ar": "أي صندوق عند باب الصف."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "There's one objection that neither of us has mentioned. Some students use a phone as a reading aid.",
+    "ar": "هناك اعتراض لم يذكره أي منا. بعض الطلاب يستعملون الهاتف أداة مساعدة على القراءة."
+   },
+   {
+    "speaker": "Ms. Farrow",
+    "voice": "uk-female",
+    "text": "Then the rule has to say so in its first line, not in a footnote.",
+    "ar": "إذن يجب أن تنص القاعدة على ذلك في سطرها الأول، لا في حاشية."
+   },
+   {
+    "speaker": "Mr. Bakker",
+    "voice": "us-male",
+    "text": "I still think that I'm right, you know. I'm just no longer sure which side I'm on.",
+    "ar": "ما زلت أظن أنني على حق كما تعلمين. لكني لم أعد متأكدًا في أي صف أنا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why do they exchange positions?",
+    "choices": [
+     "Their discussion was going in circles.",
+     "They had forgotten their arguments.",
+     "The school had asked them to do it."
+    ],
+    "answer": "Their discussion was going in circles.",
+    "why": "قالت إنهما دارا في الأمر مرتين."
+   },
+   {
+    "q": "What does the father realize about the phone?",
+    "choices": [
+     "It mainly calms his own worry.",
+     "His daughter hardly uses it.",
+     "It is too expensive to replace."
+    ],
+    "answer": "It mainly calms his own worry.",
+    "why": "قالت المعلمة بلسانه إن الهاتف له هو، فوافق."
+   },
+   {
+    "q": "What compromise do they reach?",
+    "choices": [
+     "phones kept in a box by the door",
+     "phones allowed only at lunchtime",
+     "phones left at home every day"
+    ],
+    "answer": "phones kept in a box by the door",
+    "why": "بعيدًا عن المتناول لا خارج المبنى، مع استثناء من يحتاجون إليه للقراءة."
+   }
+  ],
+  "words": [
+   {
+    "en": "ban",
+    "ar": "يحظر"
+   },
+   {
+    "en": "competing",
+    "ar": "ينافس"
+   },
+   {
+    "en": "admitted",
+    "ar": "اعترف"
+   },
+   {
+    "en": "out of reach",
+    "ar": "بعيد عن المتناول"
+   },
+   {
+    "en": "objection",
+    "ar": "اعتراض"
+   }
+  ]
+ },
+ "log": []
+}

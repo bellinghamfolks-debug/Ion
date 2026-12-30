@@ -149,7 +149,7 @@ struct UsageGuideView: View {
                 LE("يظهر أعلى الدرس «السؤال 3 من 20». بعد آخر سؤال تعود الأسئلة التي أخطأت فيها في «جولة التصحيح»، وهي لا تغيّر درجتك.",
                    "The top of a lesson shows Question 3 of 20. After the last one, items you missed return in a correction round that doesn't change your score."),
                 LE("في كل درس تمارين من كلماته: التوصيل، وصح أو خطأ، واستمع واكتب، والإملاء، وفهم جملة كاملة بالسمع، والترجمة إلى الإنجليزية، وخمسة تمارين تتكلم فيها.",
-                   "Each lesson adds exercises from its own words: matching, true or false, listen and type, dictation, understanding a full sentence by ear, translating into English, and four where you speak."),
+                   "Each lesson adds exercises from its own words: matching, true or false, listen and type, dictation, understanding a full sentence by ear, translating into English, and five where you speak."),
                 LE("درجة الدرس ليست نسبة الصحيح فقط؛ نوع المهمة ومستوى CEFR يؤثران في وزنها. الملخص يعرض كلمات الدرس وما صحّحته.",
                    "The lesson score isn't just percent correct; task type and CEFR level affect the weighting. The summary lists the lesson's words and what you fixed.")
             ]

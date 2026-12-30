@@ -48,9 +48,9 @@ When do you need it by?|متى آخر موعد تحتاجه فيه؟|B1|I can do
 I'm on it.|أعمل عليه الآن.|B1|The client is waiting? I'm on it.|العميل ينتظر؟ أعمل عليه الآن.|رد سريع يطمئن المدير.
 Let's move on.|لننتقل إلى التالي.|B1|If there are no questions, let's move on.|إن لم تكن هناك أسئلة فلننتقل إلى التالي.|لإدارة الاجتماع.
 Can I add something?|هل أضيف شيئًا؟|A2|Can I add something before we vote?|هل أضيف شيئًا قبل أن نصوّت؟|تدخل مهذب في الاجتماع.
-Please find attached|تجد مرفقًا|B1|Please find attached my CV and cover letter.|تجد مرفقًا سيرتي الذاتية وخطاب التقديم.|للبريد الرسمي؛ والأخف I've attached.
+Please find attached|تجد مرفقًا|B1|Please find attached my résumé and cover letter.|تجد مرفقًا سيرتي الذاتية وخطاب التقديم.|للبريد الرسمي؛ والأخف I've attached.
 I'm calling about|أتصل بخصوص|A2|I'm calling about the job you advertised.|أتصل بخصوص الوظيفة التي أعلنتم عنها.|جملتك الأولى بعد اسمك.
-We're short of staff.|لدينا نقص في الموظفين.|B1|We're short of staff, so the queue is long.|لدينا نقص في الموظفين، لذا الطابور طويل.|short of مع المال والوقت أيضًا.
+We're short of staff.|لدينا نقص في الموظفين.|B1|We're short of staff, so the line is long.|لدينا نقص في الموظفين، لذا الطابور طويل.|short of مع المال والوقت أيضًا.
 I'm off tomorrow.|أنا في إجازة غدًا.|A2|I'm off tomorrow, so call Rana.|أنا في إجازة غدًا، فاتصل برنا.|off هنا خارج الدوام.
 Let me get this straight.|دعني أفهم الأمر بوضوح.|B2|Let me get this straight. You want both?|دعني أفهم الأمر بوضوح. تريد الاثنين؟|قد تحمل استغرابًا بحسب النبرة.
 I take full responsibility.|أتحمل المسؤولية كاملة.|B2|The numbers were wrong, and I take full responsibility.|كانت الأرقام خاطئة، وأتحمل المسؤولية كاملة.|الفعل take لا carry.

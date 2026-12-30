@@ -275,7 +275,7 @@ Sahar: Everyone from my flight has gone home, and the belt has stopped. My suitc
 Clerk: I'm sorry to hear that. Do you still have the tag they gave you? | يؤسفني ذلك. هل ما زالت معك البطاقة التي أعطوك إياها؟
 Sahar: It's stuck to the back of my boarding pass. | ملصقة خلف بطاقة الصعود.
 Clerk: Lovely. Your bag was scanned in Madrid, but it didn't make the second plane. | رائع. مُسحت حقيبتك في مدريد لكنها لم تلحق بالطائرة الثانية.
-Sahar: It's having a holiday without me. | إنها في إجازة من دوني.
+Sahar: It's on vacation without me. | إنها في إجازة من دوني.
 Clerk: It looks that way. Can you describe it? | يبدو ذلك. هل تصفينها؟
 Sahar: Medium size, dark blue, four wheels, and one of them squeaks. | متوسطة الحجم، زرقاء داكنة، بأربع عجلات، وإحداها تصرّ.
 Clerk: Anything on the outside that would help us? | هل عليها من الخارج ما يساعدنا؟

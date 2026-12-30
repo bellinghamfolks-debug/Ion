@@ -30,7 +30,7 @@ P: When the six months ended, the shopkeepers voted. Of forty-one owners, thirty
 ?What can be inferred from the final vote?|Some owners were still unhappy.|Every owner had changed his mind.|The council ignored the result.|The street was opened again.|صوّت ثلاثة وثلاثون من واحد وأربعين، فبقي ثمانية معارضين.
 ?What did the last speaker mean?|He had measured the wrong thing.|He had made a mistake in his sales.|He had lost many of his best customers.|He had wanted more cars.|عدّ السيارات وظنها زبائن، وكان عليه أن يعد الزبائن.
 @f1-reading3|The Button Nobody Wanted
-P: In the summer of 1941, a Swiss engineer named George de Mestral went walking in the mountains with his dog. When they came home, both his trousers and the dog's coat were covered with small, round seeds. Most people would have pulled them off with annoyance and thought no more about it. De Mestral put one under a microscope.
+P: In the summer of 1941, a Swiss engineer named George de Mestral went walking in the mountains with his dog. When they came home, both his pants and the dog's coat were covered with small, round seeds. Most people would have pulled them off with annoyance and thought no more about it. De Mestral put one under a microscope.
 P: What he saw explained why the seeds held on so firmly. Each was covered with hundreds of tiny hooks, and the hooks had caught the loops in the cloth and the curls in the dog's hair. He began to wonder whether the same principle could be used to fasten clothes. If one strip of material had hooks and another had loops, the two could be joined with a touch and separated with a pull.
 P: The idea was simple, but making it was not. Many of the experts he visited did not take him seriously. A weaver in France finally produced the first strips by hand, in cotton, which soon wore out. De Mestral then turned to nylon and found that it formed strong hooks when it was sewn under heat. Developing a machine that could do this work took years more, and it was not until the 1950s that he was able to protect and sell his invention.
 P: He named it by joining parts of two French words, velours, meaning velvet, and crochet, meaning hook. At first the fashion world considered it ugly. Its reputation improved only after it was used in space travel, where astronauts needed to fasten objects that would otherwise float away. Skiers and divers followed, and then the makers of children's shoes.
@@ -126,12 +126,12 @@ Tenant: We did, but it only works when the kitchen light is off. | أصلحنا�
 Landlord: That sounds like the wiring, not the heater. Please don't use either until someone comes. | يبدو أن المشكلة في الأسلاك لا في المدفأة. لا تستعملي أيًا منهما حتى يأتي أحد من فضلك.
 Tenant: It's four degrees outside! | الحرارة في الخارج أربع درجات!
 Landlord: I'll bring you an electric one from my own house tonight, and the electrician can come at eight tomorrow. | سأحضر لك الليلة مدفأة كهربائية من بيتي، ويمكن للكهربائي أن يأتي غدًا في الثامنة.
-Tenant: I leave at half past seven. Could my neighbor let him in? | أغادر في السابعة والنصف. هل يمكن لجاري أن يفتح له؟
+Tenant: I leave at half past seven. Could my neighbor let him in? | أغادر في السابعة والنصف. هل يمكن لجارتي أن تفتح له؟
 Landlord: That's fine. Just tell her to ask for his card. | لا بأس. فقط اطلبي منها أن تسأله عن بطاقته.
 ?What does the landlord think is wrong?|the electrical wires|the age of the heater|the kitchen window|the neighbor's apartment|قال That sounds like the wiring.
 ?What does he ask Amy not to do?|use the heater or the light|open the window|leave home before eight|phone the electrician|طلب ألا تستعمل أيًا منهما حتى يأتي أحد.
 ?How will Amy stay warm tonight?|She will borrow a heater.|She will stay with a friend.|She will use the oven.|She will buy a blanket.|سيحضر لها مدفأة من بيته.
-?Who will open the door for the electrician?|a neighbor|Amy|Mr. Grant|Amy's sister|ستغادر إيمي في السابعة والنصف، فيفتح له الجار.
+?Who will open the door for the electrician?|a neighbor|Amy|Mr. Grant|Amy's sister|ستغادر إيمي في السابعة والنصف، فتفتح له جارتها.
 #A Message from the Library
 =Librarian:usf
 Librarian: Hello, this is a message for Mr. Salem from the Central Library. | مرحبًا، هذه رسالة للسيد سالم من المكتبة المركزية.

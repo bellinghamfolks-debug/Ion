@@ -353,7 +353,7 @@ Fiona: Ali! | علي!
 Ali: I was parking near a wall, and the wall came closer. | كنت أوقفها قرب جدار، فاقترب الجدار.
 Fiona: Walls don't move. | الجدران لا تتحرك.
 Ali: I know. It was my fault, and I'll pay for the repair. I promise. | أعرف. كان خطئي وسأدفع تكلفة الإصلاح. أعدك.
-Fiona: Thank you for telling me straight away. | شكرًا لأنك أخبرتني فورًا.
+Fiona: Thank you for telling me right away. | شكرًا لأنك أخبرتني فورًا.
 Ali: You're not angry? | ألستِ غاضبة؟
 Fiona: Have you looked at the other door? | هل نظرت إلى الباب الآخر؟
 Ali: No. Why? | لا. لماذا؟
@@ -365,7 +365,7 @@ Fiona: I met the same wall last month. | لقد قابلت الجدار نفسه
 +parking|يوقف السيارة
 +my fault|خطئي
 +repair|إصلاح
-+straight away|فورًا
++right away|فورًا
 @A2-25|No Rooms on Friday|لا غرف يوم الجمعة
 =Hotel:ukm, Mrs. Lind:usf
 Hotel: Harbor Hotel, good evening. | فندق الميناء، مساء الخير.
@@ -421,8 +421,8 @@ Teacher: And I'll stand up too. I lost mine on a bicycle. | وسأقف أنا أ
 Marta: I was cooking pasta when all the lights went out. | كنت أطبخ المعكرونة حين انطفأت الأضواء كلها.
 Marta: While I was looking for a candle, somebody knocked. | وبينما كنت أبحث عن شمعة طرق أحدهم الباب.
 Marta: It was the man from the third floor. I'd never spoken to him. | كان الرجل من الطابق الثالث. لم أكلمه قط من قبل.
-Marta: "I have a gas cooker and no food," he said. | قال: «لدي موقد غاز وليس لدي طعام».
-Marta: "I have food and no cooker," I said. | قلت: «لدي طعام وليس لدي موقد».
+Marta: "I have a gas stove and no food," he said. | قال: «لدي موقد غاز وليس لدي طعام».
+Marta: "I have food and no stove," I said. | قلت: «لدي طعام وليس لدي موقد».
 Marta: When we opened his door, two students were already there with a guitar. | حين فتحنا بابه كان هناك طالبان ومعهما غيتار.
 Marta: After an hour, there were fourteen of us in one kitchen. | بعد ساعة كنا أربعة عشر شخصًا في مطبخ واحد.
 Marta: Mrs. Bloom from the top floor brought ice cream. "It's dying," she said. "Eat!" | أحضرت السيدة بلوم من الطابق الأعلى المثلجات. قالت: «إنها تذوب. كلوا!».

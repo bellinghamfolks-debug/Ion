@@ -665,14 +665,14 @@
      {
       "speaker": "Noah",
       "voice": "young-male",
-      "text": "\"The boat is here at last. I'm coming to the church, Clara. I'll stand at the back.\"",
-      "ar": "«وصل القارب أخيرًا. أنا قادم إلى الكنيسة يا كلارا. سأقف في الخلف»."
+      "text": "\"The boat is here at last. I went to your house, Clara, but nobody will tell me where you are.\"",
+      "ar": "«وصل القارب أخيرًا. ذهبت إلى بيتك يا كلارا، لكن لا أحد يريد أن يخبرني أين أنتِ»."
      },
      {
       "speaker": "Clara",
       "voice": "uk-female",
-      "text": "But I wasn't there. I was already on the train, because I couldn't marry a man I didn't love.",
-      "ar": "لكني لم أكن هناك. كنت في القطار، لأني لم أستطع أن أتزوج رجلًا لا أحبه."
+      "text": "I was already far away. I took the train because I couldn't marry a man I didn't love.",
+      "ar": "كنت قد ابتعدت بالفعل. ركبت القطار لأني لم أستطع أن أتزوج رجلًا لا أحبه."
      },
      {
       "speaker": "Grandpa",
@@ -721,14 +721,14 @@
       "why": "الخط صغير وعيناها ضعيفتان."
      },
      {
-      "q": "What happened on the wedding day?",
+      "q": "Why didn't Edward find Clara in the spring?",
       "choices": [
-       "They missed each other.",
+       "She had already left.",
        "They got married.",
        "They had an argument."
       ],
-      "answer": "They missed each other.",
-      "why": "جاء إلى الكنيسة وهي كانت في القطار."
+      "answer": "She had already left.",
+      "why": "رحلت بالقطار في مارس، ووصل أول قارب في أبريل."
      }
     ],
     "words": [
@@ -809,8 +809,8 @@
      {
       "speaker": "Clara",
       "voice": "uk-female",
-      "text": "Our wedding day. The one we never had.",
-      "ar": "يوم عرسنا. العرس الذي لم يحدث قط."
+      "text": "The day of the wedding. The day I took the train.",
+      "ar": "يوم العرس. اليوم الذي ركبت فيه القطار."
      },
      {
       "speaker": "Narrator",

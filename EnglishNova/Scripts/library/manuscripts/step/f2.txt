@@ -163,5 +163,5 @@ Speaker: And if you still forget? Say so. "Tell me your name again" is a complim
 ?Which sentence is a complete sentence?|The shop near my house sells fresh bread.|Because the shop near my house.|Selling fresh bread near my house.|The shop that sells fresh bread near my house.|وحدها فيها فاعل وفعل ومعنى تام.
 ?Which is the best order? 1. As a result, she missed the bus. 2. Rana woke up late. 3. She had to take a taxi.|2, 1, 3|1, 2, 3|3, 2, 1|2, 3, 1|تأخرت في النوم، ففاتتها الحافلة، فركبت سيارة أجرة.
 ?Which sentence avoids repeating the same idea?|The free gift surprised us.|The free gift that cost nothing surprised us.|The gift, which was free, cost us nothing at all.|We were surprised by the unexpected surprise.|كلمة free تكفي، والبقية تكرر المعنى.
-?Where should the full stop go? "The rain stopped we went outside"|after "stopped"|after "rain"|after "we"|after "went"|تنتهي الجملة الأولى عند stopped وتبدأ بعدها جملة جديدة.
+?Where should the period go? "The rain stopped we went outside"|after "stopped"|after "rain"|after "we"|after "went"|تنتهي الجملة الأولى عند stopped وتبدأ بعدها جملة جديدة.
 ?Which sentence is the most polite way to refuse an invitation?|Thank you for asking me, but I'm afraid I can't come.|No, I don't want to.|I can't. Ask someone else.|Maybe, but probably not, I don't know.|الشكر ثم اعتذار واضح هو الأكثر لباقة.

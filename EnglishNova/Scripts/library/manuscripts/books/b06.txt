@@ -12,8 +12,8 @@ Karim: How much money do we need? | كم نحتاج من المال؟
 Joe: Eight thousand to open the doors. I've got two. | ثمانية آلاف لنفتح الأبواب. لدي ألفان.
 Karim: I've got three, but it's for the baby. | لدي ثلاثة، لكنها للطفل.
 Joe: Then keep it. I'm serious. I'd rather lose the garage than your wife's good opinion. | احتفظ بها إذن. أنا جاد. أفضّل أن أخسر الكراج على أن أخسر رأي زوجتك الحسن فيّ.
-Narrator: Karim walked around the old elevator. He pushed a button, expecting nothing. | دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا.
-Narrator: Slowly, with a long complaint, the elevator began to rise. | ببطء ومع أنين طويل بدأت الرافعة ترتفع.
+Narrator: Karim walked around the old car lift. He pushed a button, expecting nothing. | دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا.
+Narrator: Slowly, with a long complaint, the lift began to rise. | ببطء ومع أنين طويل بدأت الرافعة ترتفع.
 Joe: Six years without a drop of oil! | ست سنوات بلا قطرة زيت!
 Karim: It wants to work. Do you hear that? It's only thirsty. | إنها تريد أن تعمل. هل تسمع ذلك؟ إنها عطشى فحسب.
 Joe: You're talking to a machine, Karim. | أنت تكلم آلة يا كريم.
@@ -143,7 +143,7 @@ Joe: So am I. Do you want some bad coffee? | وأنا كذلك. هل تريد ب
 =Narrator:n, Karim:usm, Joe:ukm, Woman:usf, Customer:usf
 Narrator: On the ninth of January, a woman in a gray coat walked in without a car. | في التاسع من يناير دخلت امرأة في معطف رمادي بلا سيارة.
 Joe: If you're from the bank, the coffee's over there, and we're very sorry. | إن كنتِ من البنك فالقهوة هناك، ونحن آسفان جدًا.
-Woman: I'm not from the bank. I run a museum. My director nearly bought a silver sports car in December. | لست من البنك. أنا أدير متحفًا. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر.
+Woman: I'm not from the bank. I work for a museum. Our director nearly bought a silver sports car in December. | لست من البنك. أعمل في متحف. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر.
 Karim: Nearly? | كاد؟
 Woman: The seller mentioned that two mechanics on Mercer Street had refused to touch it. He thought it was a funny story. | ذكر البائع أن ميكانيكيين في شارع ميرسر رفضا لمسها. ظنها قصة مضحكة.
 Woman: We asked ourselves why anybody would refuse fifteen thousand dollars, and then we looked under the car. | سألنا أنفسنا لماذا يرفض أحد خمسة عشر ألف دولار، ثم نظرنا تحت السيارة.

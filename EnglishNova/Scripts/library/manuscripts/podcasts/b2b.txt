@@ -124,7 +124,7 @@ Dmitri: I gave a talk on bridges. I've built nine of them. The first question wa
 Coach: And you felt that nobody had heard the bridges. | وشعرت أن أحدًا لم يسمع عن الجسور.
 Dmitri: Yes. That is it exactly. | نعم. هذا هو بالضبط.
 Coach: There are two problems there, and only one of them is yours. Did anybody fail to understand you? | هنا مشكلتان، وواحدة منهما فقط تخصك. هل عجز أحد عن فهمك؟
-Dmitri: One word. I said "sheet" of steel, and some people laughed. | كلمة واحدة. قلت «لوح» من الفولاذ فضحك بعضهم.
+Dmitri: One word. I said "steel", and half the room heard "still". | كلمة واحدة. قلت «فولاذ» فسمعها نصف القاعة كلمة أخرى تعني «ما زال».
 Coach: That we can fix in a week. It's about clarity: vowels, stress, where you pause. The rest is music. | هذه نصلحها في أسبوع. إنها مسألة وضوح: حروف العلة والنبر ومواضع الوقف. والباقي موسيقى.
 Dmitri: But the music is what gives me away. | لكن الموسيقى هي التي تكشفني.
 Coach: It tells people that you learned to do something difficult in a second language. I wouldn't be in a hurry to delete that. | إنها تخبر الناس أنك تعلمت أن تفعل شيئًا صعبًا بلغة ثانية. ما كنت سأستعجل حذف ذلك.
@@ -322,7 +322,7 @@ Agnes: One man bought a single button every month for two years. He had no coat 
 Agnes: It wasn't the button that he needed, and neither of us ever mentioned it. | لم يكن الزر هو ما يحتاج إليه، ولم يذكر أي منا ذلك قط.
 Agnes: People have been asking me all week whether I'm sad. | يسألني الناس طوال الأسبوع هل أنا حزينة.
 Agnes: I tell them that a shop isn't a person. It's allowed to finish. | أقول لهم إن المتجر ليس إنسانًا. يُسمح له أن ينتهي.
-Agnes: This afternoon a girl of about sixteen came in with torn trousers, and she asked whether I could teach her instead of selling her something. | بعد ظهر اليوم دخلت فتاة في السادسة عشرة تقريبًا ببنطال ممزق، وسألت هل أستطيع أن أعلمها بدل أن أبيعها شيئًا.
+Agnes: This afternoon a girl of about sixteen came in with torn pants, and she asked whether I could teach her instead of selling her something. | بعد ظهر اليوم دخلت فتاة في السادسة عشرة تقريبًا ببنطال ممزق، وسألت هل أستطيع أن أعلمها بدل أن أبيعها شيئًا.
 Agnes: We sat in the window for an hour. Two more came in to watch, and they pulled up boxes to sit on. | جلسنا عند النافذة ساعة. ودخلت اثنتان أخريان لتشاهدا وسحبتا صناديق لتجلسا عليها.
 Agnes: By six, there were seven of them, and I'd run out of boxes. | بحلول السادسة كنّ سبعًا، وقد نفدت الصناديق.
 Agnes: I've turned the sign round now. It hangs by a piece of green thread, the strongest that I had. | قلبت اللافتة الآن. إنها معلقة بقطعة من الخيط الأخضر، أقوى ما كان لدي.

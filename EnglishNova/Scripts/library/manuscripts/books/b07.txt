@@ -152,14 +152,14 @@ Agata: I found out every one. It took me eleven years and a great many letters. 
 Narrator: And in the dark, without a pause, she recited them: seven names, seven ages, and the village each had come from. | وفي الظلام دون توقف راحت تتلوها: سبعة أسماء وسبعة أعمار والقرية التي جاء منها كل واحد.
 Agata: Write your book. But begin with the seven. The three hundred can look after themselves; most of them have grandchildren. | اكتبي كتابك. لكن ابدئي بالسبعة. الثلاثمئة يستطيعون تدبر أمرهم، فلمعظمهم أحفاد.
 Narrator: The following autumn, two buses climbed the mountain road, full of strangers who weren't quite strangers. | في الخريف التالي صعدت حافلتان الطريق الجبلي مليئتين بغرباء ليسوا غرباء تمامًا.
-Narrator: One of them, a tall man of eighty, went slowly along the passage with his hand on the wall until he found a small blue button. | أحدهم، رجل طويل في الثمانين، مشى ببطء في الممر ويده على الجدار حتى وجد زرًا أزرق صغيرًا.
+Narrator: One of them, a tall man of eighty-five, went slowly along the passage with his hand on the wall until he found a small blue button. | أحدهم، رجل طويل في الخامسة والثمانين، مشى ببطء في الممر ويده على الجدار حتى وجد زرًا أزرق صغيرًا.
 Marco: Is that yours, sir? | هل هذا لك يا سيدي؟
 Narrator: The man couldn't answer, but he nodded, and he left it where it was. | لم يستطع الرجل أن يجيب، لكنه أومأ وتركه حيث كان.
 Narrator: On her desk at home, Elena keeps a copy of the map. She has added only one thing to it. | على مكتبها في البيت تحتفظ إيلينا بنسخة من الخريطة، لم تضف إليها سوى شيء واحد.
 Narrator: On the mountain's far side, four hundred meters below the pass, there are seven names, in red ink. | على الجانب البعيد من الجبل، على بعد أربعمئة متر تحت المعبر، سبعة أسماء بالحبر الأحمر.
 ?What had been difficult for Agata?|Nobody would speak of the dead.|Everyone in town was angry with her.|She had forgotten what happened.|أرادت أن يقول أحد أسماءهم، ولم يقبل أحد ذلك.
 ?What condition does she give Elena?|to start with the seven|to leave out her own name|to wait until after her death|قالت Begin with the seven.
-?Why does the old man touch the button?|He had left it there as a child.|He wants to take it to a museum.|He believes that it brings luck.|زر تركه طفل من الناجين، وقد عاد رجلًا في الثمانين.
+?Why does the old man touch the button?|He had left it there as a child.|He wants to take it to a museum.|He believes that it brings luck.|زر تركه طفل من الناجين، وقد عاد رجلًا في الخامسة والثمانين.
 +handle|مقبض
 +kindness|لطف
 +recited|تلا

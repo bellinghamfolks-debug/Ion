@@ -18,13 +18,13 @@
    {
     "speaker": "Mr. Ross",
     "voice": "us-male",
-    "text": "Excellent! The new advert is working.",
+    "text": "Excellent! The new ad is working.",
     "ar": "ممتاز! الإعلان الجديد ناجح."
    },
    {
     "speaker": "Dina",
     "voice": "young-female",
-    "text": "I'd be careful there. The advert only started on the twenty-eighth.",
+    "text": "I'd be careful there. The ad only started on the twenty-eighth.",
     "ar": "سأكون حذرة هنا. لم يبدأ الإعلان إلا في الثامن والعشرين."
    },
    {
@@ -102,7 +102,7 @@
   ],
   "quiz": [
    {
-    "q": "Why can't the advert explain the rise?",
+    "q": "Why can't the ad explain the rise?",
     "choices": [
      "It began at the end of the month.",
      "It was too expensive.",
@@ -152,7 +152,7 @@
     "ar": "بالمئة"
    },
    {
-    "en": "advert",
+    "en": "ad",
     "ar": "إعلان"
    },
    {

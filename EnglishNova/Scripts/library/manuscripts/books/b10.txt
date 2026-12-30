@@ -68,7 +68,7 @@ Layla: There were four hundred villages along that river. My grandmother was bor
 Henrik: Go to bed, Layla. We've got the closing session at ten, and then we can all go home. | اذهبي إلى النوم يا ليلى. لدينا الجلسة الختامية في العاشرة ثم نعود كلنا إلى بيوتنا.
 Layla: I went up to my room, and I did something that I hadn't done since I was a student. | صعدت إلى غرفتي وفعلت شيئًا لم أفعله منذ كنت طالبة.
 Layla: I took a sheet of paper, drew a line down the middle, and wrote down what each of them had said. And beside it, what each of them had heard. | أخذت ورقة ورسمت خطًا في وسطها وكتبت ما قاله كل منهما. وبجانبه ما سمعه كل منهما.
-Layla: When I'd finished, I read down the left-hand column, and the hair rose on the back of my neck. | حين انتهيت قرأت العمود الأيسر من أعلاه إلى أسفله، فقشعر جلدي.
+Layla: When I'd finished, I read down the left-hand column, and the hair rose on the back of my neck. | حين انتهيت قرأت العمود الأيسر من أعلاه إلى أسفله، فاقشعر جلدي.
 Layla: They had agreed on everything on Tuesday, before lunch. | كانا قد اتفقا على كل شيء يوم الثلاثاء قبل الغداء.
 ?How do the two leaders view deadlines and penalties?|One sees respect, and the other sees suspicion.|Both see them as a waste of time.|Neither of them has mentioned them.|الموعد عنده احترام، والبدء بالغرامات عندها اتهام بالغش.
 ?Why does Layla have a personal interest in the talks?|Her family comes from the river.|Her salary depends on the result.|She once worked for Mr. Sorel.|وُلدت جدتها في إحدى قرى النهر.
@@ -80,7 +80,7 @@ Layla: They had agreed on everything on Tuesday, before lunch. | كانا قد �
 +common ground|أرضية مشتركة
 @b10-4|Two Columns|عمودان
 =Layla:ukf, Henrik:ukm
-Layla: I knocked on Henrik's door at one in the morning, in a hotel dressing gown, with the sheet of paper in my hand. | طرقت باب هنريك في الواحدة صباحًا بثوب الفندق والورقة في يدي.
+Layla: I knocked on Henrik's door at one in the morning, in a hotel robe, with the sheet of paper in my hand. | طرقت باب هنريك في الواحدة صباحًا بثوب الفندق والورقة في يدي.
 Henrik: If this is about the coffee machine, I've already complained. | إن كان الأمر عن آلة القهوة فقد اشتكيت بالفعل.
 Layla: Read it. Only the left side. | اقرأها. الجانب الأيسر فقط.
 Layla: He read standing up. Then he sat down on the end of the bed and read it again. | قرأها واقفًا. ثم جلس على طرف السرير وقرأها مرة أخرى.
@@ -94,7 +94,7 @@ Henrik: And if you're wrong? If you've read a kindness into it that isn't there?
 Layla: He wasn't being a coward. The rule exists because clever people like me, with grandmothers and convictions, have done terrible harm by helping. | لم يكن جبانًا. وُضعت القاعدة لأن أذكياء مثلي، لهم جدات وقناعات، ألحقوا أذى فظيعًا وهم يساعدون.
 Layla: What would you do? | ماذا كنت ستفعل؟
 Henrik: I'd go to bed, and I'd regret it for the rest of my life. I'm not recommending it. I'm only telling you what I'd do. | كنت سأنام، ثم أندم بقية حياتي. لست أنصح بذلك. أنا أقول لك فقط ما كنت سأفعله.
-Layla: I walked the corridors until the windows turned gray. There is, as it happens, a clause in our code that almost nobody reads. | مشيت في الممرات حتى رمادت النوافذ. ويوجد، بالمصادفة، بند في ميثاقنا لا يكاد يقرؤه أحد.
+Layla: I walked the corridors until the windows turned gray. There is, as it happens, a clause in our code that almost nobody reads. | مشيت في الممرات حتى صارت النوافذ رمادية. ويوجد، بالمصادفة، بند في ميثاقنا لا يكاد يقرؤه أحد.
 Layla: "Where the interpreter becomes aware that a term has been understood differently by the parties, he or she may so inform them both." | «إذا تنبه المترجم إلى أن الطرفين فهما مصطلحًا فهمًا مختلفًا جاز له أن يخبرهما بذلك معًا».
 Layla: Both. In the open, at the same time, and in the same words. No opinions, no advice, and not one syllable about my grandmother. | معًا. علنًا وفي الوقت نفسه وبالكلمات نفسها. بلا آراء ولا نصائح ولا مقطع واحد عن جدتي.
 Layla: It was a very narrow door. I practiced walking through it until breakfast. | كان بابًا ضيقًا جدًا. تدربت على عبوره حتى الإفطار.

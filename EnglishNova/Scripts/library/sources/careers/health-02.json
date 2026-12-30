@@ -36,7 +36,7 @@
    {
     "speaker": "Hassan",
     "voice": "young-male",
-    "text": "At night. My flatmate is not happy with me.",
+    "text": "At night. My roommate is not happy with me.",
     "ar": "في الليل. شريكي في السكن ليس راضيًا عني."
    },
    {
@@ -120,7 +120,7 @@
     "choices": [
      "The problem happens in one room.",
      "He has checked his temperature.",
-     "His flatmate is also ill."
+     "His roommate is also ill."
     ],
     "answer": "The problem happens in one room.",
     "why": "يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل."

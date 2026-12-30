@@ -72,7 +72,7 @@
    {
     "speaker": "Fiona",
     "voice": "uk-female",
-    "text": "Thank you for telling me straight away.",
+    "text": "Thank you for telling me right away.",
     "ar": "شكرًا لأنك أخبرتني فورًا."
    },
    {
@@ -150,7 +150,7 @@
     "ar": "إصلاح"
    },
    {
-    "en": "straight away",
+    "en": "right away",
     "ar": "فورًا"
    }
   ]

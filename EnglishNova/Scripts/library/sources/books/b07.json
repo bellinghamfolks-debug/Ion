@@ -917,8 +917,8 @@
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "One of them, a tall man of eighty, went slowly along the passage with his hand on the wall until he found a small blue button.",
-      "ar": "أحدهم، رجل طويل في الثمانين، مشى ببطء في الممر ويده على الجدار حتى وجد زرًا أزرق صغيرًا."
+      "text": "One of them, a tall man of eighty-five, went slowly along the passage with his hand on the wall until he found a small blue button.",
+      "ar": "أحدهم، رجل طويل في الخامسة والثمانين، مشى ببطء في الممر ويده على الجدار حتى وجد زرًا أزرق صغيرًا."
      },
      {
       "speaker": "Marco",
@@ -974,7 +974,7 @@
        "He believes that it brings luck."
       ],
       "answer": "He had left it there as a child.",
-      "why": "زر تركه طفل من الناجين، وقد عاد رجلًا في الثمانين."
+      "why": "زر تركه طفل من الناجين، وقد عاد رجلًا في الخامسة والثمانين."
      }
     ],
     "words": [

@@ -72,7 +72,7 @@ carry on|يواصل|B1|Carry on with your work; don't mind me.|واصل عملك
 carry out|ينفّذ|B2|The students carried out a survey in the market.|أجرى الطلاب استطلاعًا في السوق.|مع plan وresearch وorder في الكتابة الرسمية.
 catch up|يلحق بما فاته|B1|I missed two lessons, so I have to catch up.|فاتني درسان، لذا عليّ أن ألحق بما فاتني.|نقول catch up with شخص، وcatch up on عمل متأخر.
 fall behind|يتأخر عن الآخرين|B1|If you miss one week, you'll fall behind.|إذا غبت أسبوعًا فستتأخر عن الآخرين.|عكسها keep up.
-keep up|يجاري، يواصل بنفس المستوى|B1|He speaks so fast that I can't keep up.|يتحدث بسرعة حتى إنني لا أستطيع مجاراته.|Keep it up! عبارة تشجيع: واصل هكذا.
+keep up|يجاري، يواصل بالمستوى نفسه|B1|He speaks so fast that I can't keep up.|يتحدث بسرعة حتى إنني لا أستطيع مجاراته.|Keep it up! عبارة تشجيع: واصل هكذا.
 burn out|يُنهك تمامًا|B2|Take breaks, or you'll burn out.|خذ فترات راحة وإلا أُنهكت.|الاسم burnout أي الاحتراق الوظيفي.
 drop out|يترك الدراسة|B1|She dropped out of college to help her family.|تركت الكلية لتساعد عائلتها.|يأتي بعدها of ثم المكان.
 figure out|يكتشف، يفهم بعد تفكير|B1|I can't figure out how to open this box.|لا أستطيع أن أكتشف كيف يُفتح هذا الصندوق.|أمريكية شائعة جدًا، ومثلها work out.
@@ -117,7 +117,7 @@ stand by|يساند|B2|My friends stood by me when I lost my job.|ساندني �
 count on|يعتمد على|B1|You can count on me.|يمكنك الاعتماد عليّ.|لا نقول count of؛ الحرف هو on.
 open up|يفتح قلبه|B2|It took him years to open up about the accident.|استغرق سنوات ليتحدث بصراحة عن الحادث.|يأتي بعدها about ثم الموضوع.
 show off|يتباهى|B1|Stop showing off your new watch!|كفاك تباهيًا بساعتك الجديدة!|الاسم show-off أي المتباهي.
-tell off|يوبّخ|B1|Mum told me off for coming home late.|وبّختني أمي لأني عدت متأخرًا.|بريطانية غير رسمية، ويأتي بعدها for.
+tell off|يوبّخ|B1|Mom told me off for coming home late.|وبّختني أمي لأني عدت متأخرًا.|بريطانية غير رسمية، ويأتي بعدها for.
 pick on|يضايق شخصًا بعينه|B2|Older boys used to pick on him at school.|كان الأولاد الأكبر يضايقونه في المدرسة.|تكرار ظالم على شخص واحد.
 get together|يجتمع (أصدقاء أو أهل)|B1|Let's get together next weekend.|لنجتمع عطلة نهاية الأسبوع القادمة.|غير رسمية؛ أما العمل فـ meet.
 hang out|يقضي وقتًا مع أصدقائه|B1|We used to hang out at the harbor.|كنا نقضي الوقت معًا في الميناء.|شبابية غير رسمية.

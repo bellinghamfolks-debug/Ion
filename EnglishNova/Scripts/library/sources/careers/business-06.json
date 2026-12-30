@@ -18,7 +18,7 @@
    {
     "speaker": "Mr. Brandt",
     "voice": "uk-male",
-    "text": "Five. The factory in my catalogue sells them for four.",
+    "text": "Five. The factory in my catalog sells them for four.",
     "ar": "خمسة. المصنع الذي في دليلي يبيعها بأربعة."
    },
    {
@@ -125,7 +125,7 @@
     "q": "What does Leila get in return for the final price?",
     "choices": [
      "payment before each delivery",
-     "a full page in his new catalogue",
+     "a full page in his new catalog",
      "a longer contract"
     ],
     "answer": "payment before each delivery",
@@ -148,7 +148,7 @@
     "ar": "مصنع"
    },
    {
-    "en": "catalogue",
+    "en": "catalog",
     "ar": "دليل المنتجات"
    },
    {

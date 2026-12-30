@@ -110,15 +110,15 @@ Noah: He wrote eleven times. | كتب إحدى عشرة مرة.
 Narrator: She looks at the box as if it is hot. | تنظر إلى العلبة كأنها ساخنة.
 Clara: My eyes are too old for such small writing. Will you read them to me? | عيناي أضعف من أن تقرآ خطًا بهذا الصغر. هل تقرؤها لي؟
 Narrator: Noah reads for an hour. Outside, children wait for their lesson, and nobody calls them in. | يقرأ نوح ساعة كاملة. في الخارج ينتظر الأطفال درسهم ولا يناديهم أحد.
-Noah: "The boat is here at last. I'm coming to the church, Clara. I'll stand at the back." | «وصل القارب أخيرًا. أنا قادم إلى الكنيسة يا كلارا. سأقف في الخلف».
-Clara: But I wasn't there. I was already on the train, because I couldn't marry a man I didn't love. | لكني لم أكن هناك. كنت في القطار، لأني لم أستطع أن أتزوج رجلًا لا أحبه.
+Noah: "The boat is here at last. I went to your house, Clara, but nobody will tell me where you are." | «وصل القارب أخيرًا. ذهبت إلى بيتك يا كلارا، لكن لا أحد يريد أن يخبرني أين أنتِ».
+Clara: I was already far away. I took the train because I couldn't marry a man I didn't love. | كنت قد ابتعدت بالفعل. ركبت القطار لأني لم أستطع أن أتزوج رجلًا لا أحبه.
 Grandpa: He came back to the island alone, and he never said a word about it. | عاد إلى الجزيرة وحده ولم يقل كلمة عن ذلك قط.
 Clara: Is he... | هل هو...
 Grandpa: He died in 1994. I'm sorry. | توفي عام 1994. أنا آسف.
 Narrator: Clara closes her eyes, and then, very softly, she begins to play. | تغمض كلارا عينيها ثم تبدأ العزف بهدوء شديد.
 ?What did Clara believe all her life?|Edward never wrote to her.|Edward married someone else.|Edward left the country.|قالت إنه وعد أن يكتب ولم يفعل.
 ?Why does Noah read aloud?|Her eyes are weak.|She is angry with him.|The children want to listen.|الخط صغير وعيناها ضعيفتان.
-?What happened on the wedding day?|They missed each other.|They got married.|They had an argument.|جاء إلى الكنيسة وهي كانت في القطار.
+?Why didn't Edward find Clara in the spring?|She had already left.|They got married.|They had an argument.|رحلت بالقطار في مارس، ووصل أول قارب في أبريل.
 +wrong notes|نغمات خاطئة
 +promised|وعد
 +lesson|درس
@@ -134,7 +134,7 @@ Narrator: From the window, you can see the town, the railway and the roof of the
 Clara: He could see everything from here. | كان يستطيع أن يرى كل شيء من هنا.
 Noah: There's something else. I found it yesterday behind the lamp. | هناك شيء آخر. وجدته أمس خلف المصباح.
 Narrator: On the wall, somebody wrote a date every year, from 1959 to 1994. Always the same day in March. | على الجدار كتب أحدهم تاريخًا كل سنة من 1959 إلى 1994. اليوم نفسه من مارس دائمًا.
-Clara: Our wedding day. The one we never had. | يوم عرسنا. العرس الذي لم يحدث قط.
+Clara: The day of the wedding. The day I took the train. | يوم العرس. اليوم الذي ركبت فيه القطار.
 Narrator: She takes a pencil from her bag. Under the last date, she writes today's. | تأخذ قلم رصاص من حقيبتها. تحت آخر تاريخ تكتب تاريخ اليوم.
 Grandpa: It's getting dark. Would you like to turn on the light, Miss Hale? | بدأ الظلام يحل. هل تودين أن تشعلي الضوء يا آنسة هيل؟
 Narrator: She pushes the switch, and the great lamp wakes up and begins to turn. | تضغط المفتاح فيستيقظ المصباح الكبير ويبدأ بالدوران.

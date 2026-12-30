@@ -77,13 +77,13 @@
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "Karim walked around the old elevator. He pushed a button, expecting nothing.",
+      "text": "Karim walked around the old car lift. He pushed a button, expecting nothing.",
       "ar": "دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا."
      },
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "Slowly, with a long complaint, the elevator began to rise.",
+      "text": "Slowly, with a long complaint, the lift began to rise.",
       "ar": "ببطء ومع أنين طويل بدأت الرافعة ترتفع."
      },
      {
@@ -863,8 +863,8 @@
      {
       "speaker": "Woman",
       "voice": "us-female",
-      "text": "I'm not from the bank. I run a museum. My director nearly bought a silver sports car in December.",
-      "ar": "لست من البنك. أنا أدير متحفًا. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر."
+      "text": "I'm not from the bank. I work for a museum. Our director nearly bought a silver sports car in December.",
+      "ar": "لست من البنك. أعمل في متحف. كاد مديرنا يشتري سيارة رياضية فضية في ديسمبر."
      },
      {
       "speaker": "Karim",

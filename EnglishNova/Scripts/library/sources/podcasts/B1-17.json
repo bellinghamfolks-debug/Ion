@@ -72,7 +72,7 @@
    {
     "speaker": "Paolo",
     "voice": "us-male",
-    "text": "I thought about it. On a visit, everything's a holiday. I want to know what a wet Tuesday feels like there.",
+    "text": "I thought about it. On a visit, everything's a vacation. I want to know what a wet Tuesday feels like there.",
     "ar": "فكرت في ذلك. في الزيارة كل شيء إجازة. أريد أن أعرف كيف يكون يوم ثلاثاء ماطر هناك."
    },
    {
@@ -132,7 +132,7 @@
     "choices": [
      "by sharing a weekly call",
      "by writing letters",
-     "by travelling together"
+     "by traveling together"
     ],
     "answer": "by sharing a weekly call",
     "why": "سيفطران معًا عبر الهاتف كل أحد."

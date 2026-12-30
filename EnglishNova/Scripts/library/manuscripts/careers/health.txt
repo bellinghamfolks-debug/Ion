@@ -43,7 +43,7 @@ Hassan: I have a cough. It won't go away. | عندي سعال لا يذهب.
 Dr. Shaw: When did it start? | متى بدأ؟
 Hassan: About three weeks ago, after I moved to a new apartment. | قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة.
 Dr. Shaw: Is it worse at any time of day? | هل يشتد في وقت معين من اليوم؟
-Hassan: At night. My flatmate is not happy with me. | في الليل. شريكي في السكن ليس راضيًا عني.
+Hassan: At night. My roommate is not happy with me. | في الليل. شريكي في السكن ليس راضيًا عني.
 Dr. Shaw: Do you have a temperature? | هل عندك حرارة؟
 Hassan: No. I checked it twice. | لا. قستها مرتين.
 Dr. Shaw: Do you have any other symptoms? A sore throat, a runny nose? | هل لديك أعراض أخرى؟ التهاب في الحلق أو سيلان في الأنف؟
@@ -64,7 +64,7 @@ Dr. Shaw: I'd like to listen to your chest, and then we'll talk about that carpe
 >You are a doctor asking about a cough that started three weeks ago; the tutor is the patient.
 ?When did Hassan's cough begin?|after he changed homes|after he started a new job|after a long flight|بدأ بعد انتقاله إلى شقة جديدة قبل ثلاثة أسابيع.
 ?When is the cough worst?|at night|at work|in the morning|قال At night، وشريكه في السكن ليس راضيًا.
-?What seems to interest the doctor most?|The problem happens in one room.|He has checked his temperature.|His flatmate is also ill.|يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل.
+?What seems to interest the doctor most?|The problem happens in one room.|He has checked his temperature.|His roommate is also ill.|يسعل وتحكه عيناه في غرفته فقط، ولا يسعل في العمل.
 ?What will the doctor do first?|listen to his chest|take the carpet away|test his eyes|قالت إنها تود أن تستمع إلى صدره ثم يتحدثان عن السجادة.
 +cough|سعال
 +apartment|شقة
@@ -265,7 +265,7 @@ Tariq: I'm putting it in the notes right now. Go home, Beth. | سأضعه في �
 +usual|المعتاد
 +slightly|قليلًا
 +due|حان موعده
-+straight away|فورًا
++right away|فورًا
 +notes|ملف المريض
 +pen|قلم
 @health-08|Medication instructions as language practice|لغة تعليمات الدواء|تفهم جمل تعليمات الدواء وتسأل عنها. هذا تدريب لغوي؛ والمرجع دائمًا طبيبك أو الصيدلي.
@@ -322,7 +322,7 @@ Sister Joy: Someone should have, and I'm sorry. You've been imagining the worst 
 Daniel: She was joking when they took her in. She told me to water her plants. | كانت تمزح حين أدخلوها. أوصتني بأن أسقي نباتاتها.
 Sister Joy: Then you've got a job for tonight. Is there anyone who could sit with you? | لديك إذن مهمة الليلة. هل هناك من يمكنه أن يجلس معك؟
 Daniel: My brother is driving up. He'll be another hour. | أخي في الطريق. سيصل بعد ساعة.
-Sister Joy: In that case, here's what we'll do. I'll ring the team now and come back within ten minutes, even if there's no news. | إذن هذا ما سنفعله. سأتصل بالفريق الآن وأعود خلال عشر دقائق، حتى إن لم يكن هناك خبر.
+Sister Joy: In that case, here's what we'll do. I'll call the team now and come back within ten minutes, even if there's no news. | إذن هذا ما سنفعله. سأتصل بالفريق الآن وأعود خلال عشر دقائق، حتى إن لم يكن هناك خبر.
 Daniel: Even if there's no news? | حتى إن لم يكن هناك خبر؟
 Sister Joy: Even then. Waiting is easier when you know somebody is coming back. | حتى عندها. الانتظار أسهل حين تعلم أن أحدًا سيعود إليك.
 *I'd be frightened too.|لو كنت مكانك لخفت أيضًا.

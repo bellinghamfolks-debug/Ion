@@ -199,7 +199,7 @@ Mr. Cobb: On the Tuesday, yes. Or thereabouts. | يوم الثلاثاء، نع�
 Leigh: I'm sorry, "thereabouts"? In my recording, you say, "I'm certain, because it was my birthday." | عفوًا، «نحو ذلك»؟ في تسجيلي تقول: «أنا متأكد لأنه كان عيد ميلادي».
 Mr. Cobb: It might have been the day after my birthday. | ربما كان اليوم التالي لعيد ميلادي.
 Leigh: That would be Wednesday the fifth. Did you see the open gate yourself on that day? | سيكون ذلك الأربعاء الخامس. هل رأيت البوابة المفتوحة بنفسك في ذلك اليوم؟
-Mr. Cobb: Well, I was given to understand that it was open. | حسنًا، فُهم لي أنها كانت مفتوحة.
+Mr. Cobb: Well, I was given to understand that it was open. | حسنًا، قيل لي ما فهمت منه أنها كانت مفتوحة.
 Leigh: By whom? | ممن؟
 Mr. Cobb: People were talking. | كان الناس يتحدثون.
 Leigh: I need to be careful here. Last week you were a witness, and now you seem to be repeating what others said. | عليّ أن أكون دقيقة هنا. الأسبوع الماضي كنت شاهدًا، ويبدو الآن أنك تكرر ما قاله آخرون.
@@ -242,7 +242,7 @@ Tobias: And next time? | وفي المرة القادمة؟
 Renee: Next time I'll be the one who says, "Tobias, isn't this yours?" You'd do it for me. | في المرة القادمة سأكون أنا من يقول: «توبياس، أليست هذه لك؟». كنت ستفعلها من أجلي.
 ?What proved that the plan was Tobias's?|It contained his spelling mistake.|It was signed on every page.|It had been filmed the day before.|بقي خطؤه الإملائي في الخطة كما هو.
 ?Why did Renee keep quiet in the meeting?|She was afraid of embarrassing him.|She agreed with most of Colin's proposal.|She had arrived too late.|ظنت أن كلامها قد يحرجه.
-?Why should Tobias act the same day?|Later, everyone will accept the false version.|Colin is leaving the company.|The plan will be cancelled.|قالت إن الأمر سيصير حقيقة ثابتة بعد أسبوع.
+?Why should Tobias act the same day?|Later, everyone will accept the false version.|Colin is leaving the company.|The plan will be canceled.|قالت إن الأمر سيصير حقيقة ثابتة بعد أسبوع.
 +presented|عرض
 +opposite|قبالة
 +on purpose|عمدًا

@@ -218,7 +218,7 @@
       "speaker": "Tenant",
       "voice": "young-female",
       "text": "I leave at half past seven. Could my neighbor let him in?",
-      "ar": "أغادر في السابعة والنصف. هل يمكن لجاري أن يفتح له؟"
+      "ar": "أغادر في السابعة والنصف. هل يمكن لجارتي أن تفتح له؟"
      },
      {
       "speaker": "Landlord",
@@ -270,7 +270,7 @@
        "Amy's sister"
       ],
       "answer": "a neighbor",
-      "why": "ستغادر إيمي في السابعة والنصف، فيفتح له الجار."
+      "why": "ستغادر إيمي في السابعة والنصف، فتفتح له جارتها."
      }
     ]
    },

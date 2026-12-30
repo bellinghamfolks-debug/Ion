@@ -39,13 +39,13 @@ Priya: "The wood arrived damaged, and we refused to use it." | «وصل الخش
 Dean: I like "refused". It shows that we're on their side. | تعجبني كلمة «رفضنا». تظهر أننا في صفهم.
 Priya: They have forty guests on the fifteenth, Dean. It's her parents' anniversary. | لديهم أربعون ضيفًا في الخامس عشر يا دين. إنها ذكرى زواج والديها.
 Dean: Then "sorry" isn't enough. What can we actually do for them? | إذن لا يكفي أن نقول «آسفون». ماذا نستطيع أن نفعل لهم فعلًا؟
-Priya: We could lend them the cooker from our showroom. | يمكننا أن نعيرهم موقد صالة العرض.
+Priya: We could lend them the stove from our showroom. | يمكننا أن نعيرهم موقد صالة العرض.
 Dean: And I could put in the sink by the fourteenth, if I work on Sunday. | ويمكنني تركيب المغسلة قبل الرابع عشر إن عملت يوم الأحد.
 Priya: I'll dial. Who's going to talk? | سأتصل. من سيتكلم؟
 Dean: You are. When I'm nervous, I make jokes about wood. | أنتِ. حين أتوتر ألقي نكاتًا عن الخشب.
 ?What should they say first?|that the work will be late|that the wood is expensive|that they are very busy|قال دين إن الناس لا يسمعون شيئًا قبل الخبر السيئ.
 ?Why give only one reason?|Too many reasons sound like excuses.|The clients are in a hurry.|They do not know the others at the party.|قال إن خمسة أسباب تبدو أعذارًا.
-?How will they help the clients?|by lending a cooker and fitting a sink|by paying for a restaurant|by changing the date of the party|سيعيرونهم موقدًا ويركب دين المغسلة قبل الحفل.
+?How will they help the clients?|by lending a stove and fitting a sink|by paying for a restaurant|by changing the date of the party|سيعيرونهم موقدًا ويركب دين المغسلة قبل الحفل.
 +excuses|أعذار
 +damaged|تالف
 +refused|رفض
@@ -200,7 +200,7 @@ Paolo: Then I'll come home with a good winter coat. | سأعود إلى الوط
 Nadine: Aren't you scared? | ألست خائفًا؟
 Paolo: Terrified. But I'm more scared of being fifty and still wondering. | مرعوب. لكني أخاف أكثر من أن أبلغ الخمسين وأنا ما زلت أتساءل.
 Nadine: You could visit first, for a month. That would be less risky. | يمكنك أن تزورها أولًا شهرًا. سيكون ذلك أقل مخاطرة.
-Paolo: I thought about it. On a visit, everything's a holiday. I want to know what a wet Tuesday feels like there. | فكرت في ذلك. في الزيارة كل شيء إجازة. أريد أن أعرف كيف يكون يوم ثلاثاء ماطر هناك.
+Paolo: I thought about it. On a visit, everything's a vacation. I want to know what a wet Tuesday feels like there. | فكرت في ذلك. في الزيارة كل شيء إجازة. أريد أن أعرف كيف يكون يوم ثلاثاء ماطر هناك.
 Nadine: Hmm. That's annoyingly sensible. | همم. هذا منطقي بشكل مزعج.
 Paolo: What would you miss, if you went? | ماذا ستشتاقين إليه لو رحلتِ؟
 Nadine: Somebody who asks me questions like that. | شخص يسألني أسئلة كهذه.
@@ -208,7 +208,7 @@ Paolo: Then call me on Sundays. We'll have breakfast together, with six hours be
 Nadine: Your breakfast, my lunch. All right. But you're washing the dishes. | فطورك وغدائي. حسنًا. لكن غسل الأطباق عليك.
 ?How has Paolo prepared?|He has saved some money.|He has found a job.|He has rented a house.|لديه مدخرات خمسة أشهر وأريكة عند ابن عمه.
 ?Why doesn't he want to visit first?|A visit isn't real life.|Visits are expensive.|His cousin is away this month.|قال إن كل شيء في الزيارة يبدو إجازة.
-?How do they plan to stay close?|by sharing a weekly call|by writing letters|by travelling together|سيفطران معًا عبر الهاتف كل أحد.
+?How do they plan to stay close?|by sharing a weekly call|by writing letters|by traveling together|سيفطران معًا عبر الهاتف كل أحد.
 +savings|مدخرات
 +terrified|مرعوب
 +risky|محفوف بالمخاطر
@@ -232,8 +232,8 @@ Landlord: Two years? Most people leave after one. | سنتين؟ معظم الن
 Ms. Ortiz: I know. That costs you a month of empty rooms each time. It's on page four. | أعرف. ويكلفك ذلك شهرًا من الشقة الخالية كل مرة. إنه في الصفحة الرابعة.
 Landlord: You've made a page four? | أعددتِ صفحة رابعة؟
 Ms. Ortiz: There's a graph. | فيها رسم بياني.
-Landlord: Eight hundred and ten, and I'll do the kitchen tap as well. | ثمانمئة وعشرة، وسأصلح صنبور المطبخ أيضًا.
-Ms. Ortiz: Done. I had the tap on page five. | اتفقنا. كان الصنبور في الصفحة الخامسة.
+Landlord: Eight hundred and ten, and I'll fix the kitchen faucet as well. | ثمانمئة وعشرة، وسأصلح صنبور المطبخ أيضًا.
+Ms. Ortiz: Done. I had the faucet on page five. | اتفقنا. كان الصنبور في الصفحة الخامسة.
 ?How did Ms. Ortiz prepare?|She compared prices and kept records.|She asked a lawyer to come.|She found a new apartment.|قارنت أسعار الشارع وأحضرت نسخ رسائلها.
 ?What does she offer the landlord?|to stay for two years|to repair the window herself|to pay in cash|عرضت أن توقع لسنتين.
 ?What rent do they agree on?|810|900|750|قال Eight hundred and ten فوافقت.

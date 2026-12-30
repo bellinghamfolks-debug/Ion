@@ -78,7 +78,7 @@
    {
     "speaker": "Priya",
     "voice": "uk-female",
-    "text": "We could lend them the cooker from our showroom.",
+    "text": "We could lend them the stove from our showroom.",
     "ar": "يمكننا أن نعيرهم موقد صالة العرض."
    },
    {
@@ -124,11 +124,11 @@
    {
     "q": "How will they help the clients?",
     "choices": [
-     "by lending a cooker and fitting a sink",
+     "by lending a stove and fitting a sink",
      "by paying for a restaurant",
      "by changing the date of the party"
     ],
-    "answer": "by lending a cooker and fitting a sink",
+    "answer": "by lending a stove and fitting a sink",
     "why": "سيعيرونهم موقدًا ويركب دين المغسلة قبل الحفل."
    }
   ],

@@ -197,7 +197,7 @@ Mr. Cole: Three shops, one month. Then bring me the numbers again. | ثلاثة 
 =Leila:usf, Mr. Brandt:ukm
 Mr. Brandt: Your cups are lovely, Leila, but eight pounds each is more than I can pay. | أكوابك جميلة يا ليلى، لكن ثمانية جنيهات للكوب أكثر مما أستطيع دفعه.
 Leila: What price did you have in mind? | ما السعر الذي كنت تفكر فيه؟
-Mr. Brandt: Five. The factory in my catalogue sells them for four. | خمسة. المصنع الذي في دليلي يبيعها بأربعة.
+Mr. Brandt: Five. The factory in my catalog sells them for four. | خمسة. المصنع الذي في دليلي يبيعها بأربعة.
 Leila: Those are made by machine. Mine are made by hand, and no two are the same. | تلك تصنعها آلة. أكوابي مصنوعة يدويًا، ولا يتشابه منها اثنان.
 Mr. Brandt: My customers do like that. Still, five would make it easy. | زبائني يحبون ذلك فعلًا. ومع ذلك فالخمسة تسهّل الأمر.
 Leila: At five I'd lose money. How many would you take? | بخمسة سأخسر. كم كوبًا ستأخذ؟
@@ -222,10 +222,10 @@ Leila: By the tenth of December. I'll put it all in writing tonight. | قبل ا
 >You make something by hand and a shop owner wants a lower price; the tutor is the shop owner.
 ?Why does Leila ask how many cups he wants?|A larger order lets her lower the price.|She has only fifty cups left.|She wants to find out how big his shop is.|ربطت خفض السعر بزيادة الكمية بدل أن تخفضه مجانًا.
 ?What problem does Mr. Brandt have with two hundred cups?|He has no space for them.|They would break in the post.|His customers prefer glass.|متجره صغير لا يتسع لها.
-?What does Leila get in return for the final price?|payment before each delivery|a full page in his new catalogue|a longer contract|قبلت ستة ونصف بشرط الدفع مقدمًا.
+?What does Leila get in return for the final price?|payment before each delivery|a full page in his new catalog|a longer contract|قبلت ستة ونصف بشرط الدفع مقدمًا.
 ?Why does she repeat everything at the end?|to make sure both understand the deal|to ask for more money|to end the call politely|تلخيص الاتفاق ثم كتابته يمنعان سوء الفهم.
 +factory|مصنع
-+catalogue|دليل المنتجات
++catalog|دليل المنتجات
 +by hand|يدويًا
 +deliver|يوصل
 +delivery|توصيل
@@ -275,8 +275,8 @@ Omar: I'll call you myself at nine to make sure it's working. Now, about that wa
 =Dina:yf, Mr. Ross:usm
 Mr. Ross: You have the March figures? Give me the short version. | هل معك أرقام مارس؟ أعطيني النسخة المختصرة.
 Dina: Sales went up by twelve percent compared with February. | ارتفعت المبيعات اثني عشر بالمئة مقارنة بفبراير.
-Mr. Ross: Excellent! The new advert is working. | ممتاز! الإعلان الجديد ناجح.
-Dina: I'd be careful there. The advert only started on the twenty-eighth. | سأكون حذرة هنا. لم يبدأ الإعلان إلا في الثامن والعشرين.
+Mr. Ross: Excellent! The new ad is working. | ممتاز! الإعلان الجديد ناجح.
+Dina: I'd be careful there. The ad only started on the twenty-eighth. | سأكون حذرة هنا. لم يبدأ الإعلان إلا في الثامن والعشرين.
 Mr. Ross: Then where did the twelve percent come from? | فمن أين جاءت الاثنا عشر بالمئة إذن؟
 Dina: Mostly from one customer. A school bought three hundred desks. | معظمها من عميل واحد. اشترت مدرسة ثلاثمئة مكتب.
 Mr. Ross: And without the school? | ومن دون المدرسة؟
@@ -298,13 +298,13 @@ Dina: I already have. The new ones should arrive on Monday. | اتصلت بال�
 *Do we know why?|هل نعرف السبب؟
 *should arrive on Monday|من المفترض أن يصل يوم الاثنين
 >You report last month's sales to your manager, who jumps to conclusions; the tutor is the manager.
-?Why can't the advert explain the rise?|It began at the end of the month.|It was too expensive.|It was for a completely different product.|بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله.
+?Why can't the ad explain the rise?|It began at the end of the month.|It was too expensive.|It was for a completely different product.|بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله.
 ?What really caused the twelve percent?|one large order from a school|many small orders|a lower price|اشترت مدرسة واحدة ثلاثمئة مكتب.
 ?What would have happened without that order?|Sales would have dropped a little.|Sales would have doubled.|Sales would have stayed exactly the same.|من دون طلب المدرسة انخفضت المبيعات بنحو اثنين بالمئة.
 ?How did Dina find the fault in the chair?|She tried it herself.|A customer wrote to her.|The factory told her.|قالت إنها جلست عليه ووجدته يهتز.
 +figures|أرقام
 +percent|بالمئة
-+advert|إعلان
++ad|إعلان
 +slightly|قليلًا
 +returns|مرتجعات
 +doubled|تضاعف
@@ -312,7 +312,7 @@ Dina: I already have. The new ones should arrive on Monday. | اتصلت بال�
 +compared|بالمقارنة
 @business-09|Job interviews|مقابلات العمل|تجيب عن أسئلة المقابلة بمثال حقيقي، وتذكر ضعفك بصدق، وتسأل سؤالًا ذكيًا.
 =Ms. Okafor:ukf, Yusuf:usm
-Ms. Okafor: Thanks for coming in, Yusuf. Rather than walk me through your CV, tell me about a day that went badly. | شكرًا على حضورك يا يوسف. بدل أن تعرض عليّ سيرتك الذاتية، حدثني عن يوم سار بشكل سيئ.
+Ms. Okafor: Thanks for coming in, Yusuf. Rather than walk me through your résumé, tell me about a day that went badly. | شكرًا على حضورك يا يوسف. بدل أن تعرض عليّ سيرتك الذاتية، حدثني عن يوم سار بشكل سيئ.
 Yusuf: That's an unusual way to start. Let me think of an honest one. | بداية غير مألوفة. دعني أفكر في مثال صادق.
 Ms. Okafor: Take your time. | خذ وقتك.
 Yusuf: Two years ago, I sent a delivery of medicine to the wrong clinic, forty kilometers away. | قبل سنتين أرسلت شحنة أدوية إلى العيادة الخطأ، على بعد أربعين كيلومترًا.

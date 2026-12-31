@@ -95,7 +95,7 @@ final class DayRuleTests: XCTestCase {
     func testNoRuleBlocksAnother() {
         for minutes in [10, 15, 30, 45, 60, 90, 120, 240] {
             for quiet in [false, true] {
-                for (rule, days) in weeks(minutes, quiet: quiet).longest { XCTAssertLessThanOrEqual(days, 24, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
+                for (rule, days) in weeks(minutes, quiet: quiet).longest { XCTAssertLessThanOrEqual(days, 30, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
             }
             let result = weeks(minutes)
             let lessons = result.days.filter { $0.contains { $0.hasPrefix("lesson:") } }.count

@@ -336,7 +336,7 @@ final class EnglishNova34Tests: XCTestCase {
         value.coach = guide
         XCTAssertFalse(DayPlanner.plan(value).steps.contains { $0.item.kind == .made })
         // It has waited a few days, and its turn comes.
-        value.waited = [.made: 4]
+        value.waited = [.made: 10]
         let steps = DayPlanner.plan(value).steps
         XCTAssertTrue(steps.contains { $0.item.kind == .made })
         XCTAssertFalse(steps.contains { $0.item.kind == .lesson })

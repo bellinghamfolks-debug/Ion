@@ -51,12 +51,12 @@ enum DayRule: String, Codable, CaseIterable {
         // Nobody leaves a lesson in the middle for something new.
         case .halfLesson: return (150, 0)
         case .root: return (75, 10)
-        case .lesson: return (60, 45)
-        // On a ten-minute day all of these want the one main place. At this pace the lesson keeps at least every other day, and nobody waits
-        // longer than about two weeks.
-        case .target: return (54, 3)
-        case .openMistakes, .made, .secondCheck: return (48, 3)
-        case .lessonReview, .recheck, .unitTest: return (40, 3)
+        case .lesson: return (66, 45)
+        // On a ten-minute day all of these want the one main place. At this pace a beginner has a lesson on about seven days in ten, a learner
+        // with everything waiting at once on every other day, and nobody waits longer than about three weeks.
+        case .target: return (54, 2)
+        case .openMistakes, .made, .secondCheck: return (48, 2)
+        case .lessonReview, .recheck, .unitTest: return (40, 2)
         case .breadth: return (36, 5)
         case .surprise: return (30, 5)
         default: return (0, 0)

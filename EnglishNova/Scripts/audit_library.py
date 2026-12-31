@@ -11,7 +11,7 @@ ARABIC = re.compile(r"[\u0600-\u06FF]")
 LITERAL = re.compile(r"خاصتي|خاصتنا|خاصتك|القيام ب|(?<![\u0600-\u06FF])تم [\u0600-\u06FF]")
 FILLER = re.compile(r"^(welcome back|hello and welcome|today,? we (will|are going to)|in today's episode)|amazing journey|let us (begin|start|explore)|and remember,", re.I)
 SIGHT = re.compile(r"look at the (picture|image|photo)|shown (above|below)|in the (picture|image) (above|below)|انظر إلى الصورة|في الصورة", re.I)
-GLUED = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z][\u0600-\u06FF]")
+GLUED = re.compile(r"[\u0600-\u06FF][A-Za-z]|[A-Za-z](?![،؛؟])[\u0600-\u06FF]| [،؛؟]")
 faults, notes = [], []
 
 

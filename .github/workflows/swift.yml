@@ -3,7 +3,7 @@ name: Swift
 
 on:
   push:
-    branches: [main, master, develop, "claude/**", "codex/**", "englishnova-build50"]
+    branches: [main, master, develop, "claude/**", "codex/**", "englishnova-build50", "EnglishNova-new-2027"]
   pull_request:
 
 concurrency:

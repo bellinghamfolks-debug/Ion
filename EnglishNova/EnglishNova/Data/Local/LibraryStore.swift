@@ -7,6 +7,8 @@ actor LibraryStore {
     private struct File<Item: Decodable>: Decodable { let items: [Item] }
     private var cache: [String: Any] = [:]
     private var dictionary: [String: String]?
+    /// Built on the first search (see LibrarySearch.swift).
+    var index: [SearchEntry]?
 
     func podcasts() -> [LibraryPiece] { load("podcasts") }
     func books() -> [LibrarySeries] { load("books") }

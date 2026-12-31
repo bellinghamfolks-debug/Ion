@@ -20,7 +20,7 @@ struct OnboardingView: View {
     @State private var saving = false
 
     private let stepCount = 5
-    private let minuteOptions = [5, 10, 15, 20, 30]
+    private let minuteOptions = [5, 10, 15, 30, 60, 120, 240]
 
     var body: some View {
         NavigationStack {
@@ -168,7 +168,10 @@ struct OnboardingView: View {
         case ...5: return LE("خفيف: مراجعة ودرس قصير", "Light: a review and a short lesson")
         case ...10: return LE("منتظم: جلسة يومية كاملة", "Steady: a full daily session")
         case ...15: return LE("جاد: جلسة وتدريب إضافي", "Serious: a session plus extra practice")
-        default: return LE("مكثّف: تقدّم أسرع", "Intensive: faster progress")
+        case ...30: return LE("مكثّف: تقدّم أسرع", "Intensive: faster progress")
+        case ...60: return LE("قوي: أكثر المهارات في يوم واحد", "Strong: most skills in one day")
+        case ...120: return LE("طموح: المهارات الست كل يوم", "Ambitious: all six skills every day")
+        default: return LE("الأقصى: خطة أربع ساعات من كل محتوى التطبيق", "The most: a four-hour plan from everything in the app")
         }
     }
 
@@ -188,6 +191,7 @@ struct OnboardingView: View {
         Task {
             settings.selectedLearningPathway = pathway
             settings.dailyGoalMinutes = minutes
+            WhatsNew.markSeen()
             if reminderOn {
                 let parts = Calendar.current.dateComponents([.hour, .minute], from: reminderTime)
                 let hour = parts.hour ?? 19

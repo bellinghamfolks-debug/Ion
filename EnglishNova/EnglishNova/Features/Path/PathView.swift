@@ -49,7 +49,7 @@ struct PathView: View {
             NavigationLink { CourseSearchView() } label: {
                 Image(systemName: "magnifyingglass")
             }
-            .accessibilityLabel(L("البحث في الدروس"))
+            .accessibilityLabel(LE("البحث في كل المحتوى", "Search everything"))
         }
         .navigationDestination(for: Lesson.self) { LessonPlayerView(lesson: $0) }
         .task {

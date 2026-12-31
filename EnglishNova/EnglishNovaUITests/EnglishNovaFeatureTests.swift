@@ -49,6 +49,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("5 Lesson signed in") { playFirstLesson(expectCoach: paid) }
         step("5b Every new screen opens") { newScreens() }
         step("5b2 Courses and the daily plan") { courses() }
+        step("5b3 Search and course progress") { searchAndProgress() }
         step("5c Library: a full episode") { library() }
         step("5d Audio lesson") { audioLesson() }
         step("5e Friend group") { group() }
@@ -283,6 +284,35 @@ final class EnglishNovaFeatureTests: XCTestCase {
         if check(scrollTo(plan), "the full plan is on Today") { plan.tap() }
         check(btn("plan.next").waitForExistence(timeout: 20), "the plan is ready")
         shot("daily-plan")
+        backToRoot()
+    }
+
+    /// Finds a rule, an article and a word through one box, then reads the course progress and badges.
+    private func searchAndProgress() {
+        openTab("المسار")
+        tap("البحث في كل المحتوى", contains: true)
+        let field = app.searchFields.firstMatch
+        guard check(field.waitForExistence(timeout: 6), "the search box is there") else { return }
+        field.tap()
+        field.typeText("present")
+        let rule = app.staticTexts["قواعد"].firstMatch
+        check(rule.waitForExistence(timeout: 15), "search finds grammar rules")
+        shot("search-everything")
+        let result = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'present'")).firstMatch
+        if check(result.waitForExistence(timeout: 6), "a result can be opened") { result.tap() }
+        sleep(3)
+        shot("search-result")
+        backToRoot()
+        openTab("أنا")
+        tap("مهاراتي", contains: true)
+        let courses = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'دوراتك في المستوى'")).firstMatch
+        check(scrollTo(courses), "course progress is shown")
+        shot("course-progress")
+        backToRoot()
+        openTab("أنا")
+        tap("الإنجازات", contains: true)
+        check(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'أول قاعدة تثبت'")).firstMatch.waitForExistence(timeout: 6), "course badges are listed")
+        shot("badges")
         backToRoot()
     }
 

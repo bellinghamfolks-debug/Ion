@@ -5,7 +5,7 @@ import SwiftUI
 @MainActor
 final class AppRouter: ObservableObject {
     static let shared = AppRouter()
-    enum Route: String, Identifiable { case review, call, audio, word; var id: String { rawValue } }
+    enum Route: String, Identifiable { case review, call, audio, word, plan; var id: String { rawValue } }
     @Published var route: Route?
 
     func open(_ url: URL) { if url.scheme == "englishnova", let host = url.host { route = Route(rawValue: host) } }
@@ -22,6 +22,7 @@ struct RoutedScreen: View {
                 case .review, .word: ReviewView()
                 case .call: LiveTutorCallView()
                 case .audio: AudioLessonsView()
+                case .plan: DailyPlanView()
                 }
             }
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button(LE("إغلاق", "Close")) { dismiss() } } }
@@ -50,6 +51,13 @@ struct AudioLessonIntent: AppIntent {
     @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .audio; return .result() }
 }
 
+struct DailyPlanIntent: AppIntent {
+    static var title: LocalizedStringResource = "خطة اليوم"
+    static var description = IntentDescription("يفتح خطة اليوم المختارة من كل محتوى التطبيق.")
+    static var openAppWhenRun = true
+    @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .plan; return .result() }
+}
+
 struct WordOfDayIntent: AppIntent {
     static var title: LocalizedStringResource = "كلمة اليوم"
     static var description = IntentDescription("يقول كلمة اليوم ومعناها دون فتح التطبيق.")
@@ -64,6 +72,7 @@ struct EnglishNovaShortcuts: AppShortcutsProvider {
         AppShortcut(intent: StartReviewIntent(), phrases: ["ابدأ مراجعتي في \(.applicationName)", "Start my review in \(.applicationName)"], shortTitle: "ابدأ مراجعتي", systemImageName: "arrow.triangle.2.circlepath")
         AppShortcut(intent: CallTeacherIntent(), phrases: ["اتصل بمدرّسي في \(.applicationName)", "Call my teacher in \(.applicationName)"], shortTitle: "اتصل بمدرّسي", systemImageName: "phone.bubble.fill")
         AppShortcut(intent: AudioLessonIntent(), phrases: ["شغّل درسًا صوتيًا في \(.applicationName)", "Play an audio lesson in \(.applicationName)"], shortTitle: "درس صوتي", systemImageName: "headphones")
+        AppShortcut(intent: DailyPlanIntent(), phrases: ["افتح خطة اليوم في \(.applicationName)", "Open today's plan in \(.applicationName)"], shortTitle: "خطة اليوم", systemImageName: "list.bullet.clipboard")
         AppShortcut(intent: WordOfDayIntent(), phrases: ["كلمة اليوم في \(.applicationName)", "Word of the day in \(.applicationName)"], shortTitle: "كلمة اليوم", systemImageName: "textformat")
     }
 }

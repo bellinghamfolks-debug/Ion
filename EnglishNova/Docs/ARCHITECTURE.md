@@ -99,4 +99,7 @@
 - `DelayedMastery`: حالات العنصر: جديد، بدأ، ينتظر، حان، متقَن. نتيجة الاختبار الثاني تُحفظ بمعرّف `later:` + معرّف العنصر.
 - `StudyPlanEngine`: دالة نقية تأخذ الوقت والمستوى والتقدم والمحتوى وتعيد قائمة اليوم. `StudyPlanStore` يحفظها حتى نهاية اليوم. مسار IELTS يبقى على خطته.
 - `ProgressMeasure`: موعد القياس كل 56 يومًا ومقارنة آخر اختبارين.
+- `LibrarySearch`: فهرس يُبنى مرة عند أول بحث، ونتائجه `StudyItem` تفتحها `StudyItemScreen`. دروس المسار يبحث فيها `CourseSearchView` نفسه.
+- `CourseProgress`: ما أُنجز من كل دورة. القواعد والجمل تُحسب بحالة `mastered` فقط. `CourseBadge` يقرأ الأرقام نفسها.
+- `RemedialItem.written`: خطأ في جملة مكتوبة يُربط بتمرينه عبر `ProduceTask.mistakePrompt`، فيُصحَّح بـ `AnswerChecker`.
 - `LibraryStore.returning`: كلمات المراجعة الموجودة في نص، بأي صيغة لها.

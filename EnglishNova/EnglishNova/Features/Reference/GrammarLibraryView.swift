@@ -11,6 +11,9 @@ struct GrammarLibraryView: View {
     var body: some View {
         List {
             Section {
+                NavigationLink { GrammarCourseView() } label: {
+                    LibraryRow(title: LE("القواعد خطوة خطوة", "Grammar step by step"), detail: LE("لتتعلم القاعدة وتكتب بها. هذا المرجع للتذكير السريع.", "To learn a rule and write with it. This reference is for a quick reminder."), icon: "textformat")
+                }
                 Picker(L("المستوى"), selection: $selectedLevel) {
                     Text(L("الكل")).tag(nil as CEFRLevel?)
                     ForEach(CEFRLevel.allCases) { Text($0.rawValue).tag(Optional($0)) }

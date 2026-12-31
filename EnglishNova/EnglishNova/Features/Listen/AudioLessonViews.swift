@@ -36,6 +36,7 @@ struct AudioLessonsView: View {
     @AppStorage("audioLesson.spoken") private var spoken = false
     @State private var lessons: [Lesson] = []
     @State private var due: [VocabularyWord] = []
+    @State private var extra: [LibraryStore.WordSet] = []
     @State private var car = false
     @State private var problem: String?
 
@@ -55,6 +56,11 @@ struct AudioLessonsView: View {
                 if !due.isEmpty { button(LfE("كلمات المراجعة المستحقة: %@", "Words due for review: %@", "\(due.count)"), words: due, id: "audio-due") }
                 ForEach(lessons) { lesson in button(LE(lesson.titleAr, lesson.titleEn), words: lesson.vocabulary, id: "audio-" + lesson.id) }
             }
+            if !extra.isEmpty {
+                Section(LE("من المفردات الأكثر استخدامًا", "From the most-used words")) {
+                    ForEach(extra) { set in button(set.words.prefix(3).map(\.w).joined(separator: ", ") + "…", words: set.words.map(\.vocabulary), id: "audio-" + set.id) }
+                }
+            }
         }
         .diagnosticsScreen("AudioLessons")
         .navigationTitle(LE("دروس صوتية", "Audio lessons"))
@@ -66,6 +72,11 @@ struct AudioLessonsView: View {
             let all = (try? await container.courseRepository.catalog())?.levels.first { $0.level == session.selectedLevel }?.units.flatMap(\.lessons) ?? []
             // What comes next first, then what was learned, newest first.
             lessons = Array(all.filter { progress.lessons[$0.id]?.completedAt == nil }.prefix(5)) + all.filter { progress.lessons[$0.id]?.completedAt != nil }.reversed()
+            let level = session.selectedLevel == .a0 ? "A1" : session.selectedLevel.rawValue
+            // The next sets not yet studied or heard.
+            extra = Array(await LibraryStore.shared.wordSets().filter { set in
+                set.words[0].l == level && [set.id, "audio-" + set.id].allSatisfy { progress.knowledgeStates[LibraryBookmarks.knowledgeID($0)] == nil }
+            }.prefix(5))
         }
     }
 

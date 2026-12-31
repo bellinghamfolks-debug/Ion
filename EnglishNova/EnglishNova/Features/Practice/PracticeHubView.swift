@@ -209,8 +209,11 @@ struct PracticeHubView: View {
                             "Renews at midnight Riyadh time. Lessons, review and offline practice don't use it."))
                 }
             }
-            if filteredGroups.isEmpty {
-                ContentUnavailableView.search(text: searchText)
+            if !searchText.trimmingCharacters(in: .whitespaces).isEmpty {
+                NavigationLink { CourseSearchView(initialQuery: searchText) } label: {
+                    Label(LfE("ابحث عن «%@» داخل الدروس والمقالات والكلمات", "Search inside lessons, articles and words for “%@”", searchText), systemImage: "magnifyingglass").frame(minHeight: 44)
+                }
+                .accessibilityIdentifier("practice.searchAll")
             }
             ForEach(filteredGroups) { group in
                 Section(group.title) {

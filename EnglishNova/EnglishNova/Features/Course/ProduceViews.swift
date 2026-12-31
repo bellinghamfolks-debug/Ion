@@ -170,7 +170,7 @@ struct ProduceBlock: View {
         writing = false
         if !isRepeat {
             queue.append(task)
-            let mistake = LearningMistake(id: UUID().uuidString, category: LE("كتابة الجمل", "Writing sentences"), source: source, prompt: [task.ask, task.given].filter { !$0.isEmpty }.joined(separator: "\n"),
+            let mistake = LearningMistake(id: UUID().uuidString, category: LE("كتابة الجمل", "Writing sentences"), source: source, prompt: task.mistakePrompt,
                                           learnerAnswer: text, correction: full(task), explanationAr: task.why, createdAt: .now, reviewCount: 0, resolved: false)
             lastMistake = mistake.id
             Task { await container.learningMemoryRepository.recordMistake(mistake) }

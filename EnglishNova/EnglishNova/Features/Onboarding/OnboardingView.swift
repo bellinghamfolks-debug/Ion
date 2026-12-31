@@ -256,7 +256,7 @@ struct OnboardingView: View {
                 settings.reminderEnabled = await reminderService.requestAndSchedule(hour: hour, minute: minute)
             }
             // The first lesson opens by itself; without a level, the test does.
-            AppRouter.shared.route = level == nil ? .placement : .plan
+            AppRouter.shared.waiting = level == nil ? .placement : .plan
             await session.completeOnboarding(name: session.displayName, level: level ?? .a0)
             saving = false
         }

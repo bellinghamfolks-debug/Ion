@@ -7,6 +7,16 @@ final class AppRouter: ObservableObject {
     static let shared = AppRouter()
     enum Route: String, Identifiable { case review, call, audio, word, plan, placement; var id: String { rawValue } }
     @Published var route: Route?
+    /// Asked for before the main screen exists. A page can't open over a screen that isn't there yet, so it waits.
+    var waiting: Route?
+
+    func openWaiting() async {
+        guard let next = waiting else { return }
+        waiting = nil
+        // The first questions are still leaving the screen.
+        try? await Task.sleep(for: .milliseconds(600))
+        route = next
+    }
 
     func open(_ url: URL) { if url.scheme == "englishnova", let host = url.host { route = Route(rawValue: host) } }
 }

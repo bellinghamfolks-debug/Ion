@@ -69,6 +69,7 @@ struct MainTabView: View {
             Task { await store.refresh(container) }
         }
         .onChange(of: choices) { _, _ in Task { await store.refresh(container) } }
+        .task { await router.openWaiting() }
         .task { await DayService.shared.start(container) }
         .onChange(of: scenePhase) { _, phase in
             switch phase {

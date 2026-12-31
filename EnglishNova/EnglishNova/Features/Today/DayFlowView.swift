@@ -42,7 +42,9 @@ private struct DayBetweenView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                if let plan = store.plan {
+                if let plan = store.plan, plan.steps.isEmpty {
+                    RestDayCard()
+                } else if let plan = store.plan {
                     switch plan.place {
                     case .step(let step): next(step, plan)
                     case .rest(let minutes, let block): DayRestView(minutes: minutes) { store.endRest(block) }

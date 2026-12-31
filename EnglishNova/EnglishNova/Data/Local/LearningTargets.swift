@@ -285,7 +285,8 @@ enum LearningTargets {
     }
 
     private static func isRegularPast(_ past: String, of base: String) -> Bool {
-        guard past.hasSuffix("ed"), !base.hasSuffix("ed"), past.count > 3 else { return false }
+        // "need" and "needs" are not a past and its base.
+        guard past.hasSuffix("ed"), !base.hasSuffix("ed"), past.count > base.count else { return false }
         return past.prefix(3) == base.prefix(3)
     }
 

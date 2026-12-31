@@ -33,7 +33,7 @@ final class DayPlanStore: ObservableObject {
 
     private let defaults: UserDefaults
     private static let key = "day.plan"
-    private var working = false
+    private var running: Task<Void, Never>?
     private var again = false
 
     init(defaults: UserDefaults = .standard) {
@@ -71,6 +71,8 @@ final class DayPlanStore: ObservableObject {
     nonisolated static func kind(on now: Date, week: StudyWeek, memory: PlanMemory, hasBasics: Bool, calendar: Calendar = .current) -> DayPlan.Kind {
         let today = dayKey(now, calendar: calendar)
         let last = memory.days.last { $0.day < today && $0.done > 0 }?.day
+        // The first day ever begins with a lesson, whatever day of the week it is.
+        if last == nil { return .study }
         switch week.kind(of: now, calendar: calendar) {
         case .rest: return .rest
         case .review: return hasBasics ? .review : .study
@@ -81,14 +83,22 @@ final class DayPlanStore: ObservableObject {
     // MARK: - Looking at the day again
 
     /// Makes the plan when there is none, and marks what was finished anywhere in the app.
+    /// Whoever asks while it is working waits for the newest answer too.
     func refresh(_ container: AppContainer) async {
-        if working { again = true; return }
-        working = true
-        defer { working = false }
-        repeat {
-            again = false
-            await look(container, now: .now)
-        } while again
+        if let running {
+            again = true
+            await running.value
+            return
+        }
+        let task = Task {
+            repeat {
+                again = false
+                await look(container, now: .now)
+            } while again
+            running = nil
+        }
+        running = task
+        await task.value
     }
 
     private func look(_ container: AppContainer, now: Date) async {
@@ -168,7 +178,10 @@ final class DayPlanStore: ObservableObject {
         input.checks = await StudyPlanEngine.checks(progress: facts.progress, catalog: facts.catalog, now: now)
         input.library = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level)
         input.yesterday = Set(memory.days.last { $0.day < Self.dayKey(now) && $0.done > 0 }?.activities ?? [])
-        input.canCall = container.accountService.isAuthenticated && container.networkMonitor.isConnected && !PaidFeatures.areOff
+        let online = container.accountService.isAuthenticated && container.networkMonitor.isConnected && !PaidFeatures.areOff
+        input.canCall = online
+        // Only a call and the one-minute talk need the server; without it, other speaking takes their place.
+        if !online { input.library.removeAll { $0.kind == .talk } }
         return input
     }
 
@@ -310,6 +323,11 @@ final class DayPlanStore: ObservableObject {
 
     /// For steps that nothing measures, such as a full mock test.
     func finish(_ step: DayStep) { change { $0.done.insert(step.id); $0.skipped.remove(step.id) } }
+    /// A lesson that was finished counts for the day even below the pass mark. It stays next on the path, so it comes back.
+    func lessonEnded(_ id: String) {
+        guard let step = plan?.steps.first(where: { $0.item.kind == .lesson && $0.item.id == id && plan?.done.contains($0.id) == false }) else { return }
+        finish(step)
+    }
     func skip(_ step: DayStep) { change { $0.skipped.insert(step.id) } }
     func endRest(_ block: Int) { change { $0.rested.insert(block) } }
     func rate(_ feedback: DayFeedback) { change { $0.feedback = feedback } }

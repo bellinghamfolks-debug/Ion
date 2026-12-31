@@ -56,6 +56,30 @@ final class EnglishNova33Tests: XCTestCase {
         }
     }
 
+    /// The same with the app's own lessons, rules, episodes and articles, for someone who has just begun.
+    @MainActor
+    func testTheRealContentFillsEveryDayAtEveryLevel() async throws {
+        let catalog = try BundledContentLoader().loadCatalog()
+        for level in CEFRLevel.allCases {
+            let library = await StudyPlanEngine.library(progress: UserProgressSnapshot(), cards: [], level: level)
+            let lessons = DayPlanStore.nextLessons(catalog, UserProgressSnapshot(), level: level, limit: 5, places: [:])
+            XCTAssertEqual(lessons.count, 5, level.rawValue)
+            for minutes in [10, 15, 30, 45, 60, 90, 120, 240] {
+                var input = DayPlanner.Input(minutes: minutes, level: level, progress: UserProgressSnapshot(), dueWords: 12, library: library.filter { $0.kind != .talk })
+                input.lessons = lessons
+                let (steps, breaks) = DayPlanner.plan(input)
+                let name = "\(minutes) minutes, \(level.rawValue): " + steps.map { "\($0.item.kind.rawValue) \($0.item.minutes)" }.joined(separator: ", ")
+                let total = steps.reduce(0) { $0 + $1.item.minutes } + breaks.reduce(0, +)
+                XCTAssertLessThanOrEqual(total, minutes + max(4, minutes / 6), name)
+                XCTAssertGreaterThanOrEqual(total, minutes * 3 / 4, name)
+                XCTAssertTrue(steps.contains { $0.item.kind == .lesson }, name)
+                XCTAssertTrue(steps.contains { DayPlanner.speech.contains($0.item.kind) }, name)
+                if minutes >= 60 { XCTAssertGreaterThanOrEqual(Set(steps.map(\.item.skill)).count, 4, name) }
+                print("[plan] \(name)")
+            }
+        }
+    }
+
     func testTenMinutesIsReviewHalfALessonAndTwoSentences() {
         let (steps, breaks) = DayPlanner.plan(input(10))
         XCTAssertEqual(steps.map(\.item.kind), [.review, .lesson, .say])
@@ -192,6 +216,7 @@ final class EnglishNova33Tests: XCTestCase {
         XCTAssertEqual(kind(3), .study, "Sunday: the weekend was not missed")
         XCTAssertEqual(kind(6), .comeback, "Wednesday, after three study days without study")
         XCTAssertEqual(DayPlanStore.kind(on: day(2), week: week, memory: memory, hasBasics: false, calendar: calendar), .study, "Nothing to review yet")
+        XCTAssertEqual(DayPlanStore.kind(on: day(1), week: week, memory: PlanMemory(), hasBasics: false, calendar: calendar), .study, "The first day is never a day off")
     }
 
     func testEveryNumberOfDaysMakesAWeek() {
@@ -258,6 +283,8 @@ final class EnglishNova33Tests: XCTestCase {
         XCTAssertEqual(LearningTargets.compare(answer: "I am at home in Monday", correction: "I am at home on Monday"), .prepositions)
         XCTAssertEqual(LearningTargets.compare(answer: "I saw cat", correction: "I saw a cat"), .articles)
         XCTAssertEqual(LearningTargets.compare(answer: "Where you are going", correction: "Where are you going"), .wordOrder)
+        XCTAssertEqual(LearningTargets.compare(answer: "It need oil", correction: "It needs oil"), .thirdPerson, "Not a past, though it ends in -ed")
+        XCTAssertEqual(LearningTargets.compare(answer: "I play yesterday", correction: "I played yesterday"), .past)
         XCTAssertNil(LearningTargets.compare(answer: "I agree", correction: "I agree"))
     }
 

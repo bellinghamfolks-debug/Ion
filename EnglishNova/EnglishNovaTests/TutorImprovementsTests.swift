@@ -41,7 +41,7 @@ final class TutorImprovementsTests: XCTestCase {
     }
 
     func testSettingsProvidesExplicitLearnerLevelControl() throws {
-        let source = try sourceText("Features/Settings/SettingsView.swift")
+        let source = try sourceText("Features/Settings/WeekSettingsView.swift")
         XCTAssertTrue(source.contains("مستواي الحالي"))
         XCTAssertTrue(source.contains("selection: $session.selectedLevel"))
         XCTAssertTrue(source.contains("progressSync.push(showFeedback: false)"))

@@ -82,7 +82,7 @@ struct TodayView: View {
     @ViewBuilder
     private func day(_ plan: DayPlan) -> some View {
         if plan.steps.isEmpty {
-            restDay
+            RestDayCard()
         } else if plan.isFinished {
             DayEndCard(plan: plan) { flow = DayFlow(step: $0) }
         } else {
@@ -138,18 +138,6 @@ struct TodayView: View {
             Text(LE("خطوات اليوم", "Today's steps")).font(.headline).frame(minHeight: 44)
         }
         .accessibilityIdentifier("today.steps")
-    }
-
-    private var restDay: some View {
-        InfoCard(title: LE("اليوم راحة", "Today is a day off"), systemImage: "moon.zzz.fill", tint: AppTheme.accentTeal) {
-            Text(LE("الراحة جزء من التعلّم، وسلسلتك محفوظة.", "Rest is part of learning, and your streak is safe."))
-            if let tomorrow = store.tomorrow { Text(DayText.next(tomorrow)) }
-            Button(LE("أريد مراجعة خفيفة", "I'd like a light review")) { run { await store.study(container, light: true) } }.frame(minHeight: 44)
-                .accessibilityIdentifier("today.light")
-            Button(LE("أريد يومًا كاملًا", "I'd like a full day")) { run { await store.study(container, light: false) } }.frame(minHeight: 44)
-                .accessibilityIdentifier("today.full")
-        }
-        .disabled(busy)
     }
 
     private func run(_ work: @escaping @MainActor () async -> Void) {
@@ -325,5 +313,27 @@ struct DayEndCard: View {
         case .right: return LE("ممتاز، نستمر بهذا القدر.", "Good, we'll keep to this much.")
         case .hard: return LE("سنخفف أيامك القادمة قليلًا.", "We'll make your next days a little lighter.")
         }
+    }
+}
+
+/// A day the learner keeps free. Study is still one tap away.
+struct RestDayCard: View {
+    @EnvironmentObject private var container: AppContainer
+    @ObservedObject private var store = DayPlanStore.shared
+    @State private var busy = false
+
+    var body: some View {
+        InfoCard(title: LE("اليوم راحة", "Today is a day off"), systemImage: "moon.zzz.fill", tint: AppTheme.accentTeal) {
+            Text(LE("الراحة جزء من التعلّم، وسلسلتك محفوظة.", "Rest is part of learning, and your streak is safe."))
+            if let tomorrow = store.tomorrow { Text(DayText.next(tomorrow)) }
+            Button(LE("أريد مراجعة خفيفة", "I'd like a light review")) { study(light: true) }.frame(minHeight: 44).accessibilityIdentifier("today.light")
+            Button(LE("أريد يومًا كاملًا", "I'd like a full day")) { study(light: false) }.frame(minHeight: 44).accessibilityIdentifier("today.full")
+        }
+        .disabled(busy)
+    }
+
+    private func study(light: Bool) {
+        busy = true
+        Task { await store.study(container, light: light); busy = false }
     }
 }

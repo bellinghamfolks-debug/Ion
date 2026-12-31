@@ -277,6 +277,7 @@ struct LessonPlayerView: View {
             minutes: model.elapsedMinutes
         )
         await session.award(points: earned)
+        DayPlanStore.shared.lessonEnded(model.lesson.id)
         AccessibilityNotification.Announcement(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically")).post()
         if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
     }

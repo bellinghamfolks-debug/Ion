@@ -64,6 +64,7 @@ enum LibrarySearch {
 extension LibraryStore {
     /// Everything outside the path's own lessons, which the search screen already has.
     func searchEntries() -> [SearchEntry] {
+        forgetOldContent()
         if let index { return index }
         var all: [SearchEntry] = []
         func add(_ id: String, _ kind: StudyItem.Kind, _ skill: AdvancedSkillDomain, _ level: String, _ title: String, _ titleAr: String, _ text: [String] = [], key: String? = nil) {

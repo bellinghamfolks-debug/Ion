@@ -1,6 +1,6 @@
 import Foundation
 
-/// Loads the bundled library, each file once and only when a screen needs it.
+/// Loads the library, each file once and only when a screen needs it.
 actor LibraryStore {
     static let shared = LibraryStore()
 
@@ -31,17 +31,61 @@ actor LibraryStore {
     func drills() -> [SoundSentences] { load("drills") }
 
     private func load<Item: Decodable>(_ name: String) -> [Item] {
+        forgetOldContent()
         if let ready = cache[name] as? [Item] { return ready }
-        let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "Library")
-            ?? Bundle.main.url(forResource: name, withExtension: "json")
-        guard let url else { return [] }
         do {
-            let items = try JSONDecoder().decode(File<Item>.self, from: Data(contentsOf: url)).items
+            let items = try ContentFiles.shared.read(name) { try Self.items(Item.self, $0) }
             cache[name] = items
             return items
         } catch {
             DiagnosticsCenter.shared.log("library", "تعذر قراءة ملف من المكتبة", ["file": name, "error": String(describing: error).prefix(300).description])
             return []
+        }
+    }
+
+    private var revision = 0
+
+    /// After a content update, everything kept from the older files is read again.
+    func forgetOldContent() {
+        let current = ContentFiles.shared.revision
+        guard current != revision else { return }
+        revision = current
+        cache = [:]
+        dictionary = nil
+        index = nil
+        wordIndex = [:]
+    }
+
+    private static func items<Item: Decodable>(_ type: Item.Type, _ data: Data) throws -> [Item] {
+        let items = try JSONDecoder().decode(File<Item>.self, from: data).items
+        guard !items.isEmpty else { throw ContentFiles.ReadError.missing }
+        return items
+    }
+
+    /// Reads a downloaded file the way the app will, before it replaces the one in use.
+    static func check(_ name: String, _ data: Data) throws {
+        switch name {
+        case "podcasts", "careers", "situations": _ = try items(LibraryPiece.self, data)
+        case "books", "seasons": _ = try items(LibrarySeries.self, data)
+        case "foundation": _ = try items(FoundationLesson.self, data)
+        case "phrases": _ = try items(PhraseSet.self, data)
+        case "contrast": _ = try items(ContrastLesson.self, data)
+        case "sounds": _ = try items(SoundLesson.self, data)
+        case "stress": _ = try items(StressLesson.self, data)
+        case "fast": _ = try items(FastSpeechLesson.self, data)
+        case "step": _ = try items(STEPForm.self, data)
+        case "words": _ = try items(ExtraWord.self, data)
+        case "grammar": _ = try items(GrammarLesson.self, data)
+        case "writing": _ = try items(WritingLesson.self, data)
+        case "produce": _ = try items(ProduceSet.self, data)
+        case "articles": _ = try items(Article.self, data)
+        case "missions": _ = try items(SpeakingMission.self, data)
+        case "drills": _ = try items(SoundSentences.self, data)
+        case "curriculum": _ = try BundledContentLoader.decode(data)
+        case "translations": _ = try JSONDecoder().decode([String: String].self, from: data)
+        case "placement_bank": _ = try PlacementQuestionBank.decode(data)
+        case "ielts_bank": try IELTSObjectiveLibrary.check(data)
+        default: throw ContentFiles.ReadError.missing
         }
     }
 
@@ -65,6 +109,7 @@ actor LibraryStore {
 
     /// The words of a text, each with its likely dictionary forms. Kept, because the plan asks for them every day.
     func words(of piece: LibraryPiece) -> Set<String> {
+        forgetOldContent()
         if let ready = wordIndex[piece.id] { return ready }
         let text = piece.lines.map(\.text).joined(separator: " ")
         let found = Set(text.split(whereSeparator: { !$0.isLetter && $0 != "'" && $0 != "’" }).flatMap { Self.baseForms(String($0)) })
@@ -86,6 +131,7 @@ actor LibraryStore {
 
     /// The Arabic meaning of a word met anywhere, from the course, the extended vocabulary and the phrases.
     func meaning(of word: String, catalog: CourseCatalog?) -> String? {
+        forgetOldContent()
         if dictionary == nil {
             var map: [String: String] = [:]
             for word in extraWords() { map[word.w.lowercased()] = word.ar }

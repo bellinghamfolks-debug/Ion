@@ -214,6 +214,10 @@ _ielts_questions = sum(len(m["questions"]) for m in _ielts_bank["modules"])
 require(_ielts_questions == manifest.get("ieltsBankQuestions"),
         f"PROJECT_MANIFEST ieltsBankQuestions={manifest.get('ieltsBankQuestions')} but the bank has {_ielts_questions}")
 
+import content_version
+
+require(content_version.problem() is None, f"Content version: {content_version.problem()}")
+
 if errors:
     print("EnglishNova release validation: FAILED\n")
     for item in errors:

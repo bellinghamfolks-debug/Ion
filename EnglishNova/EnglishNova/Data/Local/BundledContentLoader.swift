@@ -36,21 +36,17 @@ struct BundledContentLoader {
         }
     }
 
+    static func decode(_ data: Data) throws -> CourseCatalog {
+        let catalog = try JSONDecoder().decode(CourseCatalog.self, from: data)
+        guard !catalog.levels.isEmpty else { throw LoaderError.missingResource }
+        return catalog
+    }
+
     func loadCatalog() throws -> CourseCatalog {
-        let bundledURL = Bundle.main.url(forResource: "curriculum", withExtension: "json", subdirectory: "Curriculum")
-            ?? Bundle.main.url(forResource: "curriculum", withExtension: "json")
-        let url: URL
-        if let active = ContentPaths.activeCurriculumURL, FileManager.default.fileExists(atPath: active.path) {
-            url = active
-        } else if let bundledURL {
-            url = bundledURL
-        } else {
-            throw LoaderError.missingResource
-        }
         do {
-            let data = try Data(contentsOf: url)
-            let decoded = try JSONDecoder().decode(CourseCatalog.self, from: data)
-            return CurriculumEnhancer.enhance(decoded)
+            return CurriculumEnhancer.enhance(try ContentFiles.shared.read("curriculum", Self.decode))
+        } catch ContentFiles.ReadError.missing {
+            throw LoaderError.missingResource
         } catch {
             throw LoaderError.decoding(error)
         }

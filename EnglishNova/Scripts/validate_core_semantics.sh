@@ -211,6 +211,7 @@ swiftc -parse-as-library -o "$TMP/validate" \
   EnglishNova/Domain/Models/TutorModels.swift \
   EnglishNova/Domain/Protocols/Repositories.swift \
   EnglishNova/Core/Persistence/FileStore.swift \
+  EnglishNova/Core/Persistence/ContentFiles.swift \
   EnglishNova/Data/Local/MasteryEngine.swift \
   EnglishNova/Data/Local/LessonReviewEngine.swift \
   EnglishNova/Data/Local/AdvancedSkillsLibrary.swift \

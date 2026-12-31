@@ -35,6 +35,10 @@ final class Localizer {
     }
 
     private func loadMap(named name: String) -> [String: String] {
+        // The translations of the content come with its updates, and are used the next time the app starts.
+        if name == "translations" {
+            return (try? ContentFiles.shared.read(name) { try JSONDecoder().decode([String: String].self, from: $0) }) ?? [:]
+        }
         let url = Bundle.main.url(forResource: name, withExtension: "json",
                                   subdirectory: "LocalizationData")
             ?? Bundle.main.url(forResource: name, withExtension: "json")

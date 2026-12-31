@@ -57,6 +57,9 @@ struct PathView: View {
             didLoad = true
             await model.load(container: container, initialLevel: session.selectedLevel)
         }
+        .onReceive(NotificationCenter.default.publisher(for: .contentDidChange)) { _ in
+            Task { await model.load(container: container, initialLevel: model.selectedLevel) }
+        }
         .onAppear {
             // Refresh states after returning from a lesson.
             guard didLoad else { return }

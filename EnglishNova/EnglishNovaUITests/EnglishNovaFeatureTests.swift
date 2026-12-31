@@ -22,6 +22,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
         continueAfterFailure = true
         app.launchArguments += ["-AppleLanguages", "(ar)", "-AppleLocale", "ar_SA"]
         app.launchEnvironment["ENGLISHNOVA_UITEST"] = "1"
+        // Acts as an app with old content, to download and install the published one.
+        app.launchEnvironment["ENGLISHNOVA_UITEST_OLD_CONTENT"] = "1"
         if !paid { app.launchEnvironment["ENGLISHNOVA_UITEST_FREE"] = "1" }
         addUIInterruptionMonitor(withDescription: "System alerts") { alert in
             for title in ["سماح", "السماح", "Allow", "السماح أثناء استخدام التطبيق", "Allow While Using App", "موافق", "OK", "حسنًا"] {
@@ -533,15 +535,23 @@ final class EnglishNovaFeatureTests: XCTestCase {
         shot("voice-settings")
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
-        let updates = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "تحديث محتوى المنهج")).firstMatch
-        if check(scrollTo(updates), "curriculum update link exists") {
+        let updates = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "تحديث المحتوى")).firstMatch
+        if check(scrollTo(updates), "content update link exists") {
             updates.tap()
             let checkButton = btn("التحقق من وجود تحديث")
-            if check(checkButton.waitForExistence(timeout: 6) && checkButton.isEnabled, "curriculum update button is enabled") {
+            if check(checkButton.waitForExistence(timeout: 6) && checkButton.isEnabled, "content update button is enabled") {
                 checkButton.tap()
-                check(waitUntil(timeout: 30) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "منهجك هو الأحدث")).firstMatch.exists },
-                      "curriculum update check answered")
-                shot("curriculum-update")
+                let download = btn("تنزيل التحديث")
+                if check(download.waitForExistence(timeout: 30), "the published content is offered") {
+                    shot("content-update")
+                    download.tap()
+                    let done = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "تم تثبيت الإصدار")).firstMatch
+                    check(done.waitForExistence(timeout: 180), "the whole content is downloaded and installed")
+                    shot("content-installed")
+                    checkButton.tap()
+                    check(waitUntil(timeout: 30) { self.app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "محتواك هو الأحدث")).firstMatch.exists },
+                          "after the update the content is the latest")
+                }
             }
             app.navigationBars.buttons.element(boundBy: 0).tap()
         }

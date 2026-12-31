@@ -67,6 +67,9 @@ final class AppContainer: ObservableObject {
         let settings = AppSettings(store: store)
         let session = UserSession(store: store)
         let progress = ProgressRepository(store: store)
+        ContentFiles.report = { name, error in
+            DiagnosticsCenter.shared.log("library", "ملف محتوى لا يُقرأ", ["file": name, "error": String(describing: error).prefix(300).description])
+        }
         let vocabulary = VocabularyRepository(store: store)
         let memory = LearningMemoryRepository(store: store)
         let client = APIClient(configuration: .init(baseURL: settings.serverURL))

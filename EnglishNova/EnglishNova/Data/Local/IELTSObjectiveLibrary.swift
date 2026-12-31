@@ -266,27 +266,29 @@ enum IELTSObjectiveLibrary {
         let checklistAr: [String]
     }
 
-    private static let file: BankFile? = {
-        var candidates = [Bundle.main.url(forResource: "ielts_bank", withExtension: "json"),
-                          Bundle(for: BundleToken.self).url(forResource: "ielts_bank", withExtension: "json")]
-        // Command-line validation outside the app bundle.
-        if let root = ProcessInfo.processInfo.environment["ENGLISHNOVA_ROOT"] {
-            candidates.append(URL(fileURLWithPath: root + "/EnglishNova/Resources/IELTS/ielts_bank.json"))
-        }
-        guard let url = candidates.compactMap({ $0 }).first, let data = try? Data(contentsOf: url) else { return nil }
-        return try? JSONDecoder().decode(BankFile.self, from: data)
-    }()
+    private static let keptFile = ContentCache<BankFile?> { try? ContentFiles.shared.read("ielts_bank", decode) }
+    private static var file: BankFile? { keptFile.value }
 
-    /// Every Writing task: the app's own twelve, then the bank's.
-    static let writingTasks: [IELTSWritingTask] = IELTSBandSixEngine.writingTasks + (file?.writing ?? []).map {
-        IELTSWritingTask(id: $0.id, type: $0.type, prompt: $0.prompt, accessibleSourceDescription: $0.accessibleSourceDescription,
-                         focusWords: $0.focusWords, checklistAr: $0.checklistAr)
+    private static func decode(_ data: Data) throws -> BankFile {
+        let file = try JSONDecoder().decode(BankFile.self, from: data)
+        guard !file.modules.isEmpty else { throw ContentFiles.ReadError.missing }
+        return file
     }
 
-    static let speakingSets: [IELTSSpeakingSet] = {
+    static func check(_ data: Data) throws { _ = try decode(data) }
+
+    /// Every Writing task: the app's own twelve, then the bank's.
+    static var writingTasks: [IELTSWritingTask] { keptWriting.value }
+
+    private static let keptWriting = ContentCache<[IELTSWritingTask]> { IELTSBandSixEngine.writingTasks + (file?.writing ?? []).map {
+        IELTSWritingTask(id: $0.id, type: $0.type, prompt: $0.prompt, accessibleSourceDescription: $0.accessibleSourceDescription,
+                         focusWords: $0.focusWords, checklistAr: $0.checklistAr)
+    } }
+
+    static var speakingSets: [IELTSSpeakingSet] {
         let sets = file?.speaking ?? []
         return sets.isEmpty ? [.fallback] : sets
-    }()
+    }
 
     private struct BankModule: Decodable {
         let id: String
@@ -303,7 +305,9 @@ enum IELTSObjectiveLibrary {
         let questions: [IELTSQuestion]
     }
 
-    static let bank: [IELTSObjectiveModule] = {
+    static var bank: [IELTSObjectiveModule] { keptBank.value }
+
+    private static let keptBank = ContentCache<[IELTSObjectiveModule]> {
         guard let file else { return [] }
         return file.modules.map { item in
             var module = IELTSObjectiveModule(id: item.id, section: item.section, titleAr: item.titleAr,
@@ -316,9 +320,7 @@ enum IELTSObjectiveLibrary {
             module.lines = item.lines ?? []
             return module
         }
-    }()
-
-    private final class BundleToken {}
+    }
 
     private static func listening(
         _ id: String,

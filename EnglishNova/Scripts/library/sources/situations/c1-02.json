@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "What a City Sounds Like",
+  "titleAr": "كيف يبدو صوت المدينة",
+  "lines": [
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "When we design a public square, we make drawings of how it will look at noon in June.",
+    "ar": "حين نصمم ساحة عامة نرسم كيف ستبدو في ظهيرة يوم من يونيو."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "Nobody makes a drawing of how it will sound at six in November, when you're tired and it's raining.",
+    "ar": "ولا يرسم أحد كيف سيكون صوتها في السادسة من نوفمبر وأنت متعب والمطر ينزل."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "And yet that is when you decide whether you like a place.",
+    "ar": "ومع ذلك فهذه هي اللحظة التي تقرر فيها هل تحب المكان."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "Consider water. Planners add a fountain because it's pretty. What it actually does is hide the traffic.",
+    "ar": "خذوا الماء مثلًا. يضيف المخططون نافورة لأنها جميلة. وما تفعله في الواقع أنها تخفي ضجيج السيارات."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "But if you overdo it, two people on a bench can't hear each other, and the bench stays empty.",
+    "ar": "لكن إن بالغت فيها لم يستطع اثنان على مقعد أن يسمع أحدهما الآخر، فيبقى المقعد فارغًا."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "For someone who doesn't see, that same fountain is a landmark. It says: you are in the middle, turn left for the library.",
+    "ar": "ولمن لا يبصر تكون النافورة نفسها علامة. تقول: أنت في الوسط، انعطف يسارًا إلى المكتبة."
+   },
+   {
+    "speaker": "Q",
+    "voice": "young-male",
+    "text": "So is louder better or worse?",
+    "ar": "فهل الأعلى أفضل أم أسوأ؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "Neither. The question is whether you can tell one sound from another.",
+    "ar": "لا هذا ولا ذاك. السؤال هو هل تستطيع أن تميز صوتًا من آخر."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "Imagine a page with every letter printed on top of the others. Plenty of ink, and nothing to read.",
+    "ar": "تخيل صفحة طُبعت حروفها كلها بعضها فوق بعض: حبر كثير ولا شيء يُقرأ."
+   },
+   {
+    "speaker": "Q",
+    "voice": "young-male",
+    "text": "How do you test that before it's built?",
+    "ar": "وكيف تختبرون ذلك قبل البناء؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "Badly, for the most part. We go to a square that people love, we close our eyes for ten minutes, and we take notes.",
+    "ar": "اختبارًا سيئًا في الغالب. نذهب إلى ساحة يحبها الناس، ونغمض أعيننا عشر دقائق، وندون الملاحظات."
+   },
+   {
+    "speaker": "L",
+    "voice": "us-female",
+    "text": "You'd be amazed how few architects have ever done it.",
+    "ar": "ستندهش من قلة المعماريين الذين فعلوا ذلك يومًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the speaker's main criticism of planners?",
+    "choices": [
+     "They design for the eyes only",
+     "They spend far too much on water",
+     "They avoid public squares"
+    ],
+    "answer": "They design for the eyes only",
+    "why": "يرسمون الشكل وينسون الصوت."
+   },
+   {
+    "q": "What does the image of the printed page illustrate?",
+    "choices": [
+     "Sounds that can't be separated",
+     "Books that nobody reads",
+     "Cities with too many signs"
+    ],
+    "answer": "Sounds that can't be separated",
+    "why": "أصوات متراكبة لا تتميز."
+   },
+   {
+    "q": "Why can a fountain empty a bench?",
+    "choices": [
+     "People can't talk over the noise",
+     "The seats become wet",
+     "It attracts too many children"
+    ],
+    "answer": "People can't talk over the noise",
+    "why": "لا يسمع أحدهما الآخر."
+   },
+   {
+    "q": "What does \"Badly, for the most part\" show about her?",
+    "choices": [
+     "She admits the limits of her field",
+     "She dislikes teaching her students",
+     "She has given up on testing"
+    ],
+    "answer": "She admits the limits of her field",
+    "why": "تعترف بضعف أدوات مهنتها."
+   }
+  ],
+  "words": [
+   {
+    "en": "landmark",
+    "ar": "علامة يُهتدى بها"
+   },
+   {
+    "en": "overdo it",
+    "ar": "يبالغ"
+   },
+   {
+    "en": "consider",
+    "ar": "تأمل"
+   },
+   {
+    "en": "amazed",
+    "ar": "مندهش"
+   },
+   {
+    "en": "for the most part",
+    "ar": "في الغالب"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "One Hundred Days Without Complaining",
+  "titleAr": "مئة يوم بلا شكوى",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "The rule was simple. For a hundred days I would not complain about anything, aloud or in writing. If I did, I had to start again from day one. I expected to finish in the spring. It took me until the following January.",
+    "ar": "كانت القاعدة بسيطة. مئة يوم لا أشتكي فيها من شيء، لا نطقًا ولا كتابة. وإن فعلت بدأت من اليوم الأول. توقعت أن أنتهي في الربيع، فاستغرقت حتى يناير التالي."
+   },
+   {
+    "text": "The first discovery was a shock: I had almost nothing to say. Complaining, it turned out, was how I began conversations, filled silences, and showed people that I was on their side. \"Terrible traffic, wasn't it?\" is not really about traffic. When I removed it, there was a hole where the friendliness used to be, and I had to look for something else to put in it.",
+    "ar": "كان الاكتشاف الأول صادمًا: لم يكن عندي تقريبًا ما أقوله. تبيّن أن الشكوى هي طريقتي في بدء الحديث وملء الصمت وإظهار أنني في صف الناس. فعبارة «زحام فظيع، أليس كذلك؟» ليست عن الزحام حقًا. وحين حذفتها بقي ثقب مكان الود، وكان عليّ أن أبحث عن شيء آخر أضعه فيه."
+   },
+   {
+    "text": "The second discovery was more complicated. In May my neighbor's builders began work at six every morning. On day thirty-one I knocked on his door and asked whether they could start at eight. Was that a complaint? I decided that it wasn't, and I still think so. A complaint tells everybody except the person who can change something. A request goes to the right door.",
+    "ar": "أما الاكتشاف الثاني فكان أعقد. في مايو بدأ عمال جاري يعملون في السادسة كل صباح. وفي اليوم الحادي والثلاثين طرقت بابه وسألته هل يمكنهم أن يبدؤوا في الثامنة. هل كانت تلك شكوى؟ قررت أنها ليست كذلك، وما زلت أرى هذا. الشكوى تخبر الجميع إلا من يستطيع أن يغير شيئًا، أما الطلب فيذهب إلى الباب الصحيح."
+   },
+   {
+    "text": "Some people find experiments like mine irritating, and they have a point. A person in real trouble needs to be able to say so, and a world in which nobody complains would be very comfortable for those who cause the trouble. I failed on day seventy-eight, when a friend received bad news from a hospital that had lost her file. I said several things about the hospital. I would say them again.",
+    "ar": "يجد بعض الناس تجارب كتجربتي مستفزة، ولهم بعض الحق. فمن هو في محنة حقيقية يحتاج إلى أن يقول ذلك، وعالم لا يشتكي فيه أحد سيكون مريحًا جدًا لمن يسبب المتاعب. فشلت في اليوم الثامن والسبعين، حين تلقت صديقة خبرًا سيئًا من مستشفى أضاع ملفها. قلت أشياء عديدة عن المستشفى، وسأقولها مرة أخرى."
+   },
+   {
+    "text": "Now the experiment is over, and I complain when I feel like it. But I hear myself doing it. There is usually a small pause, about the length of a breath, in which I ask whether I'm talking to the right door.",
+    "ar": "انتهت التجربة الآن، وأشتكي حين أشاء. لكنني أسمع نفسي وأنا أفعل. هناك في الغالب وقفة قصيرة بطول نفَس، أسأل فيها: هل أكلم الباب الصحيح؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In this text, \"the right door\" is ____.",
+    "choices": [
+     "the person who can change things",
+     "the main entrance to a hospital",
+     "the neighbor's garage"
+    ],
+    "answer": "the person who can change things",
+    "why": "من يستطيع أن يغير.",
+    "kind": "word"
+   },
+   {
+    "q": "How does the writer feel about failing on day seventy-eight?",
+    "choices": [
+     "He doesn't regret it",
+     "He is ashamed of it",
+     "He blames his friend"
+    ],
+    "answer": "He doesn't regret it",
+    "why": "سأقولها مرة أخرى.",
+    "kind": "infer"
+   },
+   {
+    "q": "What did complaining do for him before?",
+    "choices": [
+     "It helped him connect with people",
+     "It made him feel ill",
+     "It saved him time"
+    ],
+    "answer": "It helped him connect with people",
+    "why": "كان يبدأ به الأحاديث.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which sentence sums up the text?",
+    "choices": [
+     "Turn complaints into requests",
+     "Never say anything negative",
+     "Complain more often"
+    ],
+    "answer": "Turn complaints into requests",
+    "why": "حوّل الشكوى إلى طلب.",
+    "kind": "main"
+   },
+   {
+    "q": "Why did the experiment take so long?",
+    "choices": [
+     "Each complaint meant starting again",
+     "He was ill in the spring",
+     "The builders interrupted him"
+    ],
+    "answer": "Each complaint meant starting again",
+    "why": "يعود إلى اليوم الأول.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "aloud",
+    "ar": "بصوت مسموع"
+   },
+   {
+    "en": "shock",
+    "ar": "صدمة"
+   },
+   {
+    "en": "complicated",
+    "ar": "معقد"
+   },
+   {
+    "en": "irritating",
+    "ar": "مستفز"
+   },
+   {
+    "en": "cause",
+    "ar": "يسبب"
+   },
+   {
+    "en": "request",
+    "ar": "طلب"
+   }
+  ]
+ },
+ "log": []
+}

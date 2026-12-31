@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Present to a Hostile Room",
+  "titleAr": "قدّم أمام جمهور معترض",
+  "area": "work",
+  "goals": [
+   "اعترف بما يصح من الاتهام.",
+   "سمِّ الخوف الحقيقي وأجب عنه مباشرة.",
+   "ضع قرارًا حقيقيًا في يد الحضور."
+  ],
+  "phrases": [
+   {
+    "en": "You're entitled to",
+    "ar": "من حقكم أن"
+   },
+   {
+    "en": "Let me take",
+    "ar": "دعوني أتناول"
+   },
+   {
+    "en": "What hasn't been decided",
+    "ar": "ما لم يتقرر بعد"
+   },
+   {
+    "en": "I'd be misleading you if",
+    "ar": "سأكون مضللًا لكم لو"
+   }
+  ],
+  "model": [
+   {
+    "en": "You're entitled to think so. Two years ago you were invited to a meeting like this one, and nothing you said was used.",
+    "ar": "من حقكم أن تظنوا ذلك. دُعيتم قبل سنتين إلى اجتماع كهذا ولم يُستعمل شيء مما قلتموه."
+   },
+   {
+    "en": "I'd be misleading you if I said that everything is open. The council has voted for fewer cars. That part is settled.",
+    "ar": "سأكون مضللًا لكم لو قلت إن كل شيء مفتوح. صوّت المجلس على تقليل السيارات، وهذا الجزء محسوم."
+   },
+   {
+    "en": "What hasn't been decided is where, at what hours, and who is exempt, and that is what tonight is for.",
+    "ar": "ما لم يتقرر بعد هو أين وفي أي ساعات ومن يُستثنى، ولهذا نحن هنا الليلة."
+   },
+   {
+    "en": "Let me take the ambulance question first, because if I were you I'd have stopped listening until I heard it answered.",
+    "ar": "دعوني أتناول سؤال الإسعاف أولًا، فلو كنت مكانكم لتوقفت عن الاستماع حتى أسمع جوابه."
+   },
+   {
+    "en": "The posts fold down, the drivers have tested them, and it adds four seconds. Come and time it with me on Saturday.",
+    "ar": "الأعمدة تنطوي، وقد جرّبها السائقون، وتضيف أربع ثوانٍ. تعالوا وقيسوا الوقت معي يوم السبت."
+   }
+  ],
+  "situation": "تعرض على سكان حي خطة لإغلاق شارعهم أمام السيارات، وهم غاضبون.",
+  "role": "You represent angry residents. Interrupt once. Your real fear is that ambulances and elderly parents won't get through. Soften if this is addressed honestly.",
+  "opening": {
+   "en": "You people have already decided, haven't you? This meeting is a show!",
+   "ar": "لقد قررتم من قبل، أليس كذلك؟ هذا الاجتماع مسرحية!"
+  }
+ },
+ "log": []
+}

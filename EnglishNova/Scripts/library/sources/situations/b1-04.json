@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "How to Pack a Parachute",
+  "titleAr": "كيف تُطوى المظلة",
+  "lines": [
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "I'm going to teach you to pack this yourself, and then you're going to jump with it.",
+    "ar": "سأعلمك أن تطويها بنفسك، ثم ستقفز بها."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "With the one I packed?",
+    "ar": "بالمظلة التي طويتها أنا؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "You'd be surprised how carefully people listen after that sentence.",
+    "ar": "ستندهش كم ينصت الناس بعناية بعد هذه الجملة."
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "First, check every line with your fingers, from the top to the bottom.",
+    "ar": "أولًا تفقد كل حبل بأصابعك من الأعلى إلى الأسفل."
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "You're feeling for anything rough. If you find something, we stop.",
+    "ar": "تبحث باللمس عن أي خشونة. إن وجدت شيئًا نتوقف."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "This one feels a bit rough. Is that normal?",
+    "ar": "هذا خشن قليلًا. هل هذا طبيعي؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "Let me feel it. No. Good catch. That one goes to the workshop.",
+    "ar": "دعني ألمسه. لا. أحسنت الملاحظة. هذه تذهب إلى الورشة."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "What if I hadn't noticed?",
+    "ar": "ماذا لو لم أنتبه؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "Then I would have. Two people check every parachute, always.",
+    "ar": "لانتبهت أنا. شخصان يتفقدان كل مظلة، دائمًا."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "And if we both miss it?",
+    "ar": "وإن فاتنا نحن الاثنين؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "us-female",
+    "text": "There's a second parachute on your back, packed by somebody much fussier than me.",
+    "ar": "على ظهرك مظلة ثانية، طواها شخص أدق مني بكثير."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does she tell him that he will jump with it?",
+    "choices": [
+     "To make him pay attention",
+     "To frighten him away",
+     "To test his knowledge"
+    ],
+    "answer": "To make him pay attention",
+    "why": "ينصت الناس بعد هذه الجملة."
+   },
+   {
+    "q": "What are the students feeling for?",
+    "choices": [
+     "Damage in the lines",
+     "The right color",
+     "A label with a name"
+    ],
+    "answer": "Damage in the lines",
+    "why": "أي خشونة في الحبال."
+   },
+   {
+    "q": "How many safety steps are there after the student's own check?",
+    "choices": [
+     "Two",
+     "One",
+     "None"
+    ],
+    "answer": "Two",
+    "why": "شخص ثانٍ ثم مظلة احتياطية."
+   },
+   {
+    "q": "What does \"fussier\" mean here?",
+    "choices": [
+     "More careful about details",
+     "More nervous about flying",
+     "Less experienced"
+    ],
+    "answer": "More careful about details",
+    "why": "أدق في التفاصيل."
+   }
+  ],
+  "words": [
+   {
+    "en": "pack",
+    "ar": "يطوي ويحزم"
+   },
+   {
+    "en": "rough",
+    "ar": "خشن"
+   },
+   {
+    "en": "workshop",
+    "ar": "ورشة"
+   },
+   {
+    "en": "miss",
+    "ar": "يفوته"
+   },
+   {
+    "en": "noticed",
+    "ar": "لاحظ"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

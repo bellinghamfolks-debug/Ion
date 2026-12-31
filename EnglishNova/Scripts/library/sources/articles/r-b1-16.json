@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The Bridge That Hums",
+  "titleAr": "الجسر الذي يهمهم",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Two years ago our city opened a new footbridge over the river. It is thin, white, and very elegant. On windy days it also hums. The note is long and low, and when the wind is strong you can hear it two streets away.",
+    "ar": "افتتحت مدينتنا قبل سنتين جسرًا جديدًا للمشاة فوق النهر. هو رفيع وأبيض وأنيق جدًا. وفي الأيام العاصفة يهمهم أيضًا. النغمة طويلة منخفضة، وحين تشتد الريح يمكنك أن تسمعها على بعد شارعين."
+   },
+   {
+    "text": "The newspaper received ninety letters in a week. Someone said that it was like living inside a bottle. The engineers were embarrassed. They explained that wind passing the thin metal bars makes them vibrate, that the bridge was completely safe, and that the noise could be stopped by adding small pieces of rubber.",
+    "ar": "تلقت الصحيفة تسعين رسالة في أسبوع. قال أحدهم إن الأمر كالعيش داخل زجاجة. شعر المهندسون بالحرج، وشرحوا أن الريح التي تمر بالقضبان المعدنية الرفيعة تجعلها تهتز، وأن الجسر آمن تمامًا، وأنه يمكن إيقاف الصوت بإضافة قطع صغيرة من المطاط."
+   },
+   {
+    "text": "Then an unexpected letter arrived. It came from the school for blind children on the east bank. The students had been using the hum to find the bridge. On windy days, they wrote, it was the only thing in the city that called them instead of waiting to be found.",
+    "ar": "ثم وصلت رسالة غير متوقعة، من مدرسة الأطفال المكفوفين على الضفة الشرقية. كان الطلاب يستعملون الهمهمة ليجدوا الجسر. وكتبوا أنه في الأيام العاصفة هو الشيء الوحيد في المدينة الذي يناديهم، بدل أن ينتظر أن يجدوه."
+   },
+   {
+    "text": "The city didn't know what to do, so it did something sensible: it invited everybody to one room. Now most of the bars have rubber, and the bridge is quiet at night. One bar at each end has been left as it was, tuned by a man who makes flutes. It sings softly, just loudly enough for someone who is listening.",
+    "ar": "لم تعرف المدينة ماذا تفعل، ففعلت شيئًا حكيمًا: دعت الجميع إلى غرفة واحدة. والآن على معظم القضبان مطاط، والجسر هادئ ليلًا. وتُرك قضيب واحد عند كل طرف كما كان، بعد أن ضبط نغمته رجل يصنع النايات. وهو يغني بصوت خافت، يكفي بالضبط لمن يستمع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the students like the noise?",
+    "choices": [
+     "It told them where the bridge was",
+     "It sounded just like a flute",
+     "It kept cars away"
+    ],
+    "answer": "It told them where the bridge was",
+    "why": "يناديهم فيجدونه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What made the solution possible?",
+    "choices": [
+     "Listening to both sides",
+     "Building a second bridge",
+     "Closing the school"
+    ],
+    "answer": "Listening to both sides",
+    "why": "دُعي الجميع إلى غرفة واحدة.",
+    "kind": "infer"
+   },
+   {
+    "q": "When something \"vibrates,\" it ____.",
+    "choices": [
+     "shakes quickly",
+     "becomes warm",
+     "falls very slowly"
+    ],
+    "answer": "shakes quickly",
+    "why": "يهتز.",
+    "kind": "word"
+   },
+   {
+    "q": "What stops the noise?",
+    "choices": [
+     "Rubber",
+     "Paint",
+     "Water"
+    ],
+    "answer": "Rubber",
+    "why": "قطع مطاط صغيرة.",
+    "kind": "detail"
+   },
+   {
+    "q": "The story shows that ____.",
+    "choices": [
+     "a problem for one person may help another",
+     "engineers should write more letters",
+     "bridges must be silent"
+    ],
+    "answer": "a problem for one person may help another",
+    "why": "عيب عند بعض الناس نفع لغيرهم.",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "elegant",
+    "ar": "أنيق"
+   },
+   {
+    "en": "embarrassed",
+    "ar": "محرج"
+   },
+   {
+    "en": "unexpected",
+    "ar": "غير متوقع"
+   },
+   {
+    "en": "sensible",
+    "ar": "حكيم"
+   },
+   {
+    "en": "rubber",
+    "ar": "مطاط"
+   }
+  ]
+ },
+ "log": []
+}

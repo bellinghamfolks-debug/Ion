@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Pen or Pin",
+  "titleAr": "الصوتان pen و pin",
+  "sentences": [
+   {
+    "en": "Is it a pen or a pin?",
+    "ar": "هل هو قلم أم دبوس؟"
+   },
+   {
+    "en": "Bill rang the bell ten times.",
+    "ar": "قرع بيل الجرس عشر مرات."
+   },
+   {
+    "en": "I meant ten, not tin.",
+    "ar": "قصدت عشرة لا قصديرًا."
+   },
+   {
+    "en": "Let me lift the left one.",
+    "ar": "دعني أرفع التي على اليسار."
+   },
+   {
+    "en": "Ted hid his head in his hands.",
+    "ar": "أخفى تيد رأسه بين يديه."
+   },
+   {
+    "en": "Send it to the center in the city.",
+    "ar": "أرسله إلى المركز في المدينة."
+   },
+   {
+    "en": "She fell because the floor was still wet.",
+    "ar": "سقطت لأن الأرض كانت ما زالت مبللة."
+   },
+   {
+    "en": "The desk is next to the window.",
+    "ar": "المكتب بجانب النافذة."
+   }
+  ],
+  "adviceAr": "مع E افتح الفك قليلًا، ومع I القصيرة يكاد الفك لا ينفتح. ضع إصبعك تحت ذقنك وراقب الفرق."
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Explain a Technical Failure to the Public",
+  "titleAr": "اشرح عطلًا كبيرًا للناس",
+  "area": "work",
+  "goals": [
+   "تحمل المسؤولية بلا غموض.",
+   "اشرح السبب بصورة يفهمها الجميع.",
+   "لا تعد بما لا تستطيع، وقل ما ستفعله."
+  ],
+  "phrases": [
+   {
+    "en": "It was our mistake",
+    "ar": "كان خطأنا"
+   },
+   {
+    "en": "In plain terms",
+    "ar": "بكلام بسيط"
+   },
+   {
+    "en": "I can't promise",
+    "ar": "لا أستطيع أن أعد"
+   },
+   {
+    "en": "What I can tell you",
+    "ar": "ما أستطيع أن أخبركم به"
+   }
+  ],
+  "model": [
+   {
+    "en": "It was our mistake, and I want to say that before I explain anything.",
+    "ar": "كان خطأنا، وأريد أن أقول ذلك قبل أن أشرح شيئًا."
+   },
+   {
+    "en": "In plain terms, we replaced a lock while people were still walking through the door.",
+    "ar": "بكلام بسيط، غيّرنا قفلًا والناس ما زالوا يعبرون الباب."
+   },
+   {
+    "en": "The new one was tested at night, when it's quiet, and never in the middle of the day.",
+    "ar": "اختُبر القفل الجديد ليلًا حين يكون الهدوء، ولم يُختبر قط في وسط النهار."
+   },
+   {
+    "en": "I can't promise that nothing will ever fail again. Nobody who runs a system can.",
+    "ar": "لا أستطيع أن أعد بأن شيئًا لن يتعطل أبدًا. لا أحد يدير نظامًا يستطيع ذلك."
+   },
+   {
+    "en": "What I can tell you is that from tonight every change can be reversed in ten minutes, and that anyone who was charged a late fee today will get it back without asking.",
+    "ar": "ما أستطيع أن أخبركم به هو أن كل تغيير يمكن من الليلة التراجع عنه في عشر دقائق، وأن كل من خُصم منه رسم تأخير اليوم سيُعاد إليه دون أن يطلب."
+   }
+  ],
+  "situation": "توقفت خدمة الدفع في مدينتك خمس ساعات بسبب خطأ من فريقك، وأنت على الهواء.",
+  "role": "You are a live news presenter. You are polite but sharp. Ask \"So whose fault was it?\" and \"Can you promise it won't happen again?\"",
+  "opening": {
+   "en": "Five hours without payments. People couldn't buy food. What went wrong?",
+   "ar": "خمس ساعات بلا مدفوعات. لم يستطع الناس شراء الطعام. ما الذي حدث؟"
+  }
+ },
+ "log": []
+}

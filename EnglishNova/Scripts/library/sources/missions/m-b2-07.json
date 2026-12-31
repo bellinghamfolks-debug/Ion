@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Give Feedback to a Friend",
+  "titleAr": "قل رأيك الصريح لصديق",
+  "area": "friends",
+  "goals": [
+   "ابدأ بشيء محدد نجح فعلًا.",
+   "قل المشكلتين بوضوح ومع السبب.",
+   "اقترح تعديلًا يجعله يسمع نفسه كضيف."
+  ],
+  "phrases": [
+   {
+    "en": "The strongest part is",
+    "ar": "أقوى جزء هو"
+   },
+   {
+    "en": "I'd cut",
+    "ar": "كنت سأحذف"
+   },
+   {
+    "en": "Put yourself in",
+    "ar": "ضع نفسك مكان"
+   },
+   {
+    "en": "It would land better",
+    "ar": "سيكون وقعه أفضل"
+   }
+  ],
+  "model": [
+   {
+    "en": "The strongest part is the bicycle story. I could hear his voice. I nearly cried.",
+    "ar": "أقوى جزء هو قصة الدراجة. كدت أسمع صوته وكدت أبكي."
+   },
+   {
+    "en": "But it's eighteen minutes, and nobody will remember eighteen minutes.",
+    "ar": "لكنها ثماني عشرة دقيقة، ولن يتذكر أحد ثماني عشرة دقيقة."
+   },
+   {
+    "en": "And I'd cut the joke about his ex. Put yourself in the bride's chair for ten seconds.",
+    "ar": "وكنت سأحذف النكتة عن حبيبته السابقة. ضع نفسك مكان العروس عشر ثوانٍ."
+   },
+   {
+    "en": "It would land better if you went from the bicycle straight to the day he met her.",
+    "ar": "سيكون وقعه أفضل لو انتقلت من الدراجة مباشرة إلى يوم التقى بها."
+   },
+   {
+    "en": "Read it to me again without the middle, and I'll time you.",
+    "ar": "اقرأه لي مرة أخرى دون الوسط، وسأحسب لك الوقت."
+   }
+  ],
+  "situation": "صديقك كتب خطابًا سيلقيه في زفاف أخيه، ومدته ثماني عشرة دقيقة وفيه نكتة جارحة.",
+  "role": "You are proud of your eighteen-minute wedding speech. You love the joke about your brother's ex-girlfriend. Accept criticism only if you also hear what works.",
+  "opening": {
+   "en": "So? Be honest. Isn't it perfect?",
+   "ar": "ما رأيك؟ كن صريحًا. أليس مثاليًا؟"
+  }
+ },
+ "log": []
+}

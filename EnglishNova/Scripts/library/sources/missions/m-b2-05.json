@@ -1,0 +1,64 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Lead a Short Meeting",
+  "titleAr": "أدر اجتماعًا قصيرًا",
+  "area": "work",
+  "goals": [
+   "حدد هدف الاجتماع ووقته.",
+   "وزع الكلام بعدل، وادعُ الصامتة.",
+   "اختم بقرار ومسؤول وموعد."
+  ],
+  "phrases": [
+   {
+    "en": "By the end of this",
+    "ar": "في نهاية هذا"
+   },
+   {
+    "en": "Let's hear from",
+    "ar": "لنسمع من"
+   },
+   {
+    "en": "What would have to change",
+    "ar": "ما الذي يجب أن يتغير"
+   },
+   {
+    "en": "So we've agreed",
+    "ar": "إذن اتفقنا"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hold that story, Greg. By the end of this quarter of an hour we need one idea to test.",
+    "ar": "احتفظ بالقصة يا غريغ. في نهاية هذا الربع ساعة نحتاج إلى فكرة واحدة نختبرها."
+   },
+   {
+    "en": "One minute each, and then we choose. Let's hear from Amal first.",
+    "ar": "دقيقة لكل شخص ثم نختار. لنسمع من أمل أولًا."
+   },
+   {
+    "en": "So you'd call ten customers who left and ask them why. I like that it's cheap.",
+    "ar": "إذن ستتصلين بعشرة عملاء رحلوا وتسألينهم عن السبب. يعجبني أنها رخيصة."
+   },
+   {
+    "en": "Tim, you don't think it'll work. What would have to change for you to support it?",
+    "ar": "تيم، أنت لا تظن أنها ستنجح. ما الذي يجب أن يتغير كي تؤيدها؟"
+   },
+   {
+    "en": "A script with the same questions. Fair point.",
+    "ar": "نص بأسئلة موحدة. ملاحظة منصفة."
+   },
+   {
+    "en": "So we've agreed: Tim writes the questions today, Amal calls on Monday, and we meet again on Wednesday.",
+    "ar": "إذن اتفقنا: يكتب تيم الأسئلة اليوم، وتتصل أمل يوم الاثنين، ونجتمع مجددًا يوم الأربعاء."
+   }
+  ],
+  "situation": "عندك ربع ساعة وثلاثة أشخاص: واحد يتكلم كثيرًا، وواحدة لا تتكلم، وواحد يعترض على كل شيء.",
+  "role": "Play three people in turn: Greg, who talks too much; Amal, who is silent but has the best idea; and Tim, who says that nothing will work.",
+  "opening": {
+   "en": "Greg: Can I just start with a quick story about my last company?",
+   "ar": "غريغ: هل أبدأ بقصة سريعة عن شركتي السابقة؟"
+  }
+ },
+ "log": []
+}

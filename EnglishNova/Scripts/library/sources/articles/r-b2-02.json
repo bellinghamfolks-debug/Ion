@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Whose Job Is the Last Chair?",
+  "titleAr": "من يعيد الكرسي الأخير؟",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "After every meeting in our community hall, somebody has to put away forty chairs. For years this somebody was Mrs. Kaplan, who is seventy-three. Nobody asked her to do it. Nobody asked her not to, either.",
+    "ar": "بعد كل اجتماع في قاعة حينا لا بد أن يعيد أحد أربعين كرسيًا إلى مكانها. طوال سنوات كان هذا «الأحد» هو السيدة كابلان، وعمرها ثلاثة وسبعون عامًا. لم يطلب منها أحد أن تفعل ذلك، ولم يطلب منها أحد ألا تفعله أيضًا."
+   },
+   {
+    "text": "It is easy to conclude that the rest of us were lazy. I prefer to think that we were victims of arithmetic. In a room of forty, each person carries one fortieth of the responsibility, and one fortieth of a responsibility weighs nothing. You look around, you see thirty-nine capable adults, and you put on your coat. Psychologists have observed something similar in emergencies: a person who is alone often acts sooner than a person in a crowd.",
+    "ar": "من السهل أن نستنتج أننا كنا كسالى. أفضّل أن أظن أننا كنا ضحايا الحساب. ففي قاعة فيها أربعون يحمل كل شخص جزءًا من أربعين من المسؤولية، وهذا الجزء لا وزن له. تنظر حولك فترى تسعة وثلاثين بالغًا قادرًا، فتلبس معطفك. وقد لاحظ علماء النفس شيئًا شبيهًا في حالات الطوارئ: فالشخص وحده يتصرف غالبًا أسرع من الشخص وسط الحشد."
+   },
+   {
+    "text": "We tried appeals. \"Please help with the chairs,\" said a notice on the door, and everybody agreed with it warmly on the way out. We tried a list, which three people signed, one of them Mrs. Kaplan.",
+    "ar": "جربنا المناشدة. كُتب على لافتة عند الباب: «ساعدوا من فضلكم في ترتيب الكراسي»، فوافقها الجميع بحرارة وهم خارجون. وجربنا قائمة وقّعها ثلاثة أشخاص، أحدهم السيدة كابلان."
+   },
+   {
+    "text": "What finally worked was one sentence. At the end of a long evening about parking, the chairman said, \"Before you go, would you each hang up the chair you are sitting on?\" It took fifty seconds. The responsibility hadn't become smaller. It had simply been given an address.",
+    "ar": "ما نجح أخيرًا جملة واحدة. ففي نهاية أمسية طويلة عن مواقف السيارات قال الرئيس: «قبل أن تذهبوا، هل يعلّق كل منكم الكرسي الذي يجلس عليه؟» استغرق الأمر خمسين ثانية. لم تصغر المسؤولية، بل صار لها عنوان فحسب."
+   },
+   {
+    "text": "I have used the trick at home, at work, and once on a beach covered with bottles. \"Someone should call her\" has never made a phone ring. \"Will you call her before six?\" nearly always does. As for Mrs. Kaplan, she now spends the time drinking tea and telling people that they are doing it wrong.",
+    "ar": "استعملت الحيلة في البيت وفي العمل، ومرة على شاطئ مليء بالزجاجات. جملة «ينبغي أن يتصل بها أحد» لم تجعل هاتفًا يرن قط. أما «هل تتصل بها قبل السادسة؟» فتفعل ذلك في الغالب. وأما السيدة كابلان فتقضي الوقت الآن في شرب الشاي وإخبار الناس بأنهم يفعلون ذلك خطأ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"given an address\" mean here?",
+    "choices": [
+     "Each person knew exactly what to do",
+     "The chairs were sent to another hall",
+     "The meeting moved to a new building"
+    ],
+    "answer": "Each person knew exactly what to do",
+    "why": "صار لكل شخص مهمة محددة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why did the notice on the door fail?",
+    "choices": [
+     "It was speaking to no one in particular",
+     "People couldn't read it in the dark",
+     "Mrs. Kaplan had taken it down"
+    ],
+    "answer": "It was speaking to no one in particular",
+    "why": "كلام للجميع، فلم يخص أحدًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Capable adults\" are people who ____.",
+    "choices": [
+     "are able to do the job",
+     "refuse to help",
+     "have a lot of free time"
+    ],
+    "answer": "are able to do the job",
+    "why": "قادرون.",
+    "kind": "word"
+   },
+   {
+    "q": "Which request is most likely to work?",
+    "choices": [
+     "\"Rana, could you lock the window?\"",
+     "\"Someone should lock the window.\"",
+     "\"Windows ought to be locked.\""
+    ],
+    "answer": "\"Rana, could you lock the window?\"",
+    "why": "اسم وفعل محدد.",
+    "kind": "infer"
+   },
+   {
+    "q": "The writer's attitude to the neighbors is ____.",
+    "choices": [
+     "understanding and amused",
+     "bitter and disappointed",
+     "formal and distant"
+    ],
+    "answer": "understanding and amused",
+    "why": "يلتمس لهم العذر ويمزح.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "conclude",
+    "ar": "يستنتج"
+   },
+   {
+    "en": "responsibility",
+    "ar": "مسؤولية"
+   },
+   {
+    "en": "emergencies",
+    "ar": "حالات طوارئ"
+   },
+   {
+    "en": "appeals",
+    "ar": "مناشدات"
+   },
+   {
+    "en": "warmly",
+    "ar": "بحرارة"
+   },
+   {
+    "en": "capable",
+    "ar": "قادر"
+   }
+  ]
+ },
+ "log": []
+}

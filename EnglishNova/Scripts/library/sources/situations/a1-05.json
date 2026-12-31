@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "Welcome to the Pool",
+  "titleAr": "أهلًا بكم في المسبح",
+  "lines": [
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Hi everyone, I'm Dana, and this is your first class.",
+    "ar": "مرحبًا جميعًا، أنا دانا، وهذا درسكم الأول."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Before the water, three small rules.",
+    "ar": "قبل الماء، ثلاث قواعد صغيرة."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "One: walk, don't run. The floor is wet.",
+    "ar": "الأولى: امشوا ولا تركضوا. الأرض مبللة."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Two: stay near the wall today.",
+    "ar": "الثانية: ابقوا اليوم قرب الجدار."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Three: when you hear this sound, stop and listen to me.",
+    "ar": "الثالثة: حين تسمعون هذا الصوت توقفوا واستمعوا إليّ."
+   },
+   {
+    "speaker": "K",
+    "voice": "young-male",
+    "text": "Can we jump in?",
+    "ar": "هل نستطيع أن نقفز؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Next week. Today we sit first, then we go in slowly.",
+    "ar": "الأسبوع القادم. اليوم نجلس أولًا ثم ندخل ببطء."
+   },
+   {
+    "speaker": "K",
+    "voice": "young-male",
+    "text": "Is the water cold?",
+    "ar": "هل الماء بارد؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "For one minute, yes. Then you'll love it.",
+    "ar": "لدقيقة واحدة نعم. ثم ستحبونه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who is Dana?",
+    "choices": [
+     "A swimming teacher",
+     "A new student",
+     "A doctor"
+    ],
+    "answer": "A swimming teacher",
+    "why": "تشرح قواعد الدرس."
+   },
+   {
+    "q": "Why can't they run?",
+    "choices": [
+     "They can fall",
+     "They are tired",
+     "It is too early"
+    ],
+    "answer": "They can fall",
+    "why": "الأرض مبللة."
+   },
+   {
+    "q": "What will they do first today?",
+    "choices": [
+     "Sit",
+     "Jump",
+     "Swim to the middle"
+    ],
+    "answer": "Sit",
+    "why": "نجلس أولًا."
+   },
+   {
+    "q": "What does she think about the water?",
+    "choices": [
+     "It feels good after a short time",
+     "It is always too cold",
+     "It is too deep for her"
+    ],
+    "answer": "It feels good after a short time",
+    "why": "بعد دقيقة ستحبونه."
+   }
+  ],
+  "words": [
+   {
+    "en": "rules",
+    "ar": "قواعد"
+   },
+   {
+    "en": "wet",
+    "ar": "مبلل"
+   },
+   {
+    "en": "near",
+    "ar": "قرب"
+   },
+   {
+    "en": "slowly",
+    "ar": "ببطء"
+   }
+  ],
+  "level": "A1"
+ },
+ "log": []
+}

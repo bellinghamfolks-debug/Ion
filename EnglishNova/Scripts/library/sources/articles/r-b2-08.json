@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "The Apprentice",
+  "titleAr": "المتدربة",
+  "area": "work",
+  "paragraphs": [
+   {
+    "text": "On my first morning in the piano workshop, Mr. Halvorsen gave me a hammer the size of a thumb and told me not to use it. \"For a month,\" he said, \"you will only listen.\" I thought that he was joking. He was not a man who joked.",
+    "ar": "في صباحي الأول في ورشة البيانو أعطاني السيد هالفورسن مطرقة بحجم الإبهام وقال لي ألا أستعملها. قال: «شهرًا كاملًا ستستمعين فقط». ظننته يمزح، ولم يكن رجلًا يمزح."
+   },
+   {
+    "text": "So I listened. He would strike a key and look at me, and I would say that it sounded fine, and he would sigh and turn his tool by less than the width of a hair. For two weeks I honestly believed that he was inventing the differences to keep me humble. Then, on a Wednesday, he struck a note and I winced before I had time to think. He handed me the tool. \"Now you may ruin something,\" he said.",
+    "ar": "فاستمعت. كان يضرب مفتاحًا وينظر إليّ، فأقول إن الصوت جيد، فيتنهد ويدير أداته أقل من عرض شعرة. ظننت أسبوعين بصدق أنه يخترع الفروق ليعلمني التواضع. ثم في يوم أربعاء ضرب نغمة فانقبض وجهي قبل أن أجد وقتًا للتفكير. ناولني الأداة وقال: «الآن يمكنك أن تفسدي شيئًا»."
+   },
+   {
+    "text": "I ruined several things. He never raised his voice, but he had a way of saying \"again\" that I can still hear when I am in a hurry. He made me undo good work because it had been good by accident. \"If you don't know why it is right,\" he said, \"it's only a mistake that hasn't been noticed.\"",
+    "ar": "أفسدت أشياء كثيرة. لم يرفع صوته قط، لكن كانت له طريقة في قول «مرة أخرى» ما زلت أسمعها حين أستعجل. جعلني أفك عملًا جيدًا لأنه كان جيدًا بالمصادفة. قال: «إن كنتِ لا تعرفين لماذا هو صحيح، فهو مجرد خطأ لم ينتبه إليه أحد»."
+   },
+   {
+    "text": "After four years he went deaf in one ear, and then, slowly, in the other. He didn't announce it. He simply began to lay his hand on the wood while I worked and to nod, or not to nod. Customers assumed that it was a habit of old age. It was several weeks before I understood that he was listening with his palm, and that he was still, quite often, right.",
+    "ar": "بعد أربع سنوات فقد السمع في أذن، ثم ببطء في الأخرى. لم يعلن ذلك. بدأ فقط يضع يده على الخشب وأنا أعمل، فيومئ أو لا يومئ. ظن الزبائن أنها عادة من عادات الكِبر. ومرت أسابيع قبل أن أفهم أنه يستمع براحة يده، وأنه ما زال في كثير من الأحيان على حق."
+   },
+   {
+    "text": "I have an apprentice of my own now. She is quick, and she finds the first month insulting. Yesterday she asked me how long it takes to learn this. I told her the truth, which is that I would let her know.",
+    "ar": "عندي الآن متدربة. هي سريعة، وتجد الشهر الأول مهينًا. سألتني أمس كم يستغرق تعلم هذا. قلت لها الحقيقة، وهي أنني سأخبرها حين أعرف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What happened on that Wednesday?",
+    "choices": [
+     "She finally heard the difference",
+     "She broke an expensive piano",
+     "She decided to leave the workshop"
+    ],
+    "answer": "She finally heard the difference",
+    "why": "انقبض وجهها لأنها سمعت الخلل.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why did he make her undo good work?",
+    "choices": [
+     "She couldn't explain why it was good",
+     "The customer didn't like it",
+     "He wanted to keep her longer"
+    ],
+    "answer": "She couldn't explain why it was good",
+    "why": "كان جيدًا بالمصادفة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the final sentence suggest?",
+    "choices": [
+     "She is still learning too",
+     "She has forgotten the answer",
+     "She doesn't like questions"
+    ],
+    "answer": "She is still learning too",
+    "why": "ما زالت هي نفسها تتعلم.",
+    "kind": "infer"
+   },
+   {
+    "q": "To \"wince\" is to ____.",
+    "choices": [
+     "show pain or dislike in your face",
+     "laugh without a sound",
+     "write something down"
+    ],
+    "answer": "show pain or dislike in your face",
+    "why": "ينقبض وجهه.",
+    "kind": "word"
+   },
+   {
+    "q": "How did the old man listen in the end?",
+    "choices": [
+     "With his hand",
+     "With a machine",
+     "Through his apprentice"
+    ],
+    "answer": "With his hand",
+    "why": "براحة يده على الخشب.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "humble",
+    "ar": "متواضع"
+   },
+   {
+    "en": "by accident",
+    "ar": "بالمصادفة"
+   },
+   {
+    "en": "announce",
+    "ar": "يعلن"
+   },
+   {
+    "en": "palm",
+    "ar": "راحة اليد"
+   },
+   {
+    "en": "insulting",
+    "ar": "مهين"
+   },
+   {
+    "en": "ruin",
+    "ar": "يفسد"
+   }
+  ]
+ },
+ "log": []
+}

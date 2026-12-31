@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "The Village That Moved",
+  "titleAr": "القرية التي انتقلت",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "My grandmother's village is under a lake. Fifty years ago the government built a dam near it, and the water started to rise. Three hundred people had to leave. They had one year to pack.",
+    "ar": "قرية جدتي تحت بحيرة. قبل خمسين عامًا بنت الحكومة سدًا قربها، وبدأ الماء يرتفع. كان على ثلاثمئة شخص أن يرحلوا، وكان أمامهم عام واحد ليحزموا أمتعتهم."
+   },
+   {
+    "text": "They took their beds, their animals, and their doors. \"Why the doors?\" I asked. My grandmother looked at me as if it was a strange question. \"Because my father made them,\" she said.",
+    "ar": "أخذوا أسرّتهم وحيواناتهم وأبوابهم. سألتها: «ولماذا الأبواب؟» نظرت إليّ كأنه سؤال غريب، وقالت: «لأن أبي صنعها»."
+   },
+   {
+    "text": "They built a new village on the hill. The houses were modern, but people put the old doors on them. They also kept the same neighbors on the left and on the right, so nobody felt lost.",
+    "ar": "بنوا قرية جديدة على التل. كانت البيوت حديثة، لكن الناس ركّبوا عليها الأبواب القديمة. وأبقوا الجيران أنفسهم على اليسار واليمين، فلم يشعر أحد بالضياع."
+   },
+   {
+    "text": "In very dry summers the water goes down, and you can see the top of one stone wall. Then the old people walk to the lake with chairs. They sit there all afternoon, and they look at the wall, and they argue about whose kitchen it was.",
+    "ar": "في فصول الصيف الجافة جدًا ينخفض الماء، ويمكنك أن ترى أعلى جدار حجري واحد. عندئذ يمشي كبار السن إلى البحيرة ومعهم كراسي. يجلسون هناك طوال العصر، ينظرون إلى الجدار ويتجادلون: مطبخ من كان هذا؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did people keep the same neighbors?",
+    "choices": [
+     "To feel at home",
+     "To save money",
+     "To follow the law"
+    ],
+    "answer": "To feel at home",
+    "why": "فلم يشعر أحد بالضياع.",
+    "kind": "infer"
+   },
+   {
+    "q": "When can they see the wall?",
+    "choices": [
+     "When there is little rain",
+     "When the government opens the dam",
+     "Every winter"
+    ],
+    "answer": "When there is little rain",
+    "why": "في الصيف الجاف.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"dam\" is a wall that ____.",
+    "choices": [
+     "stops water",
+     "protects animals",
+     "holds up a house"
+    ],
+    "answer": "stops water",
+    "why": "سد يحجز الماء.",
+    "kind": "word"
+   },
+   {
+    "q": "What did the doors mean to the grandmother?",
+    "choices": [
+     "A memory of her father",
+     "A way to earn money",
+     "A sign of a modern house"
+    ],
+    "answer": "A memory of her father",
+    "why": "أبوها صنعها.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "rise",
+    "ar": "يرتفع"
+   },
+   {
+    "en": "to pack",
+    "ar": "يحزم أمتعته"
+   },
+   {
+    "en": "strange",
+    "ar": "غريب"
+   },
+   {
+    "en": "argue about",
+    "ar": "يتجادلون حول"
+   }
+  ]
+ },
+ "log": []
+}

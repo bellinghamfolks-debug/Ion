@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "Item Four on the Agenda",
+  "titleAr": "البند الرابع",
+  "lines": [
+   {
+    "speaker": "C",
+    "voice": "uk-female",
+    "text": "Item four, the elevator. The company wants eleven thousand to replace the motor.",
+    "ar": "البند الرابع، المصعد. تطلب الشركة أحد عشر ألفًا لاستبدال المحرك."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "I live on the ground floor. I don't see why I should pay for something I never use.",
+    "ar": "أسكن في الطابق الأرضي. لا أرى لماذا أدفع ثمن شيء لا أستعمله أبدًا."
+   },
+   {
+    "speaker": "L",
+    "voice": "young-male",
+    "text": "You pay for the roof as well, Ron. You've never used that either.",
+    "ar": "أنت تدفع للسقف أيضًا يا رون، ولم تستعمله قط."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "The roof keeps my bed dry.",
+    "ar": "السقف يبقي سريري جافًا."
+   },
+   {
+    "speaker": "L",
+    "voice": "young-male",
+    "text": "Only because five floors above you get wet first.",
+    "ar": "لأن خمسة طوابق فوقك تبتل أولًا فحسب."
+   },
+   {
+    "speaker": "C",
+    "voice": "uk-female",
+    "text": "Gentlemen, please. Ron has a point about cost. Could we divide it by floor?",
+    "ar": "أيها السادة، من فضلكم. عند رون حق في مسألة التكلفة. هل نقسمها بحسب الطابق؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Meaning what, exactly?",
+    "ar": "وما معنى ذلك بالضبط؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "uk-female",
+    "text": "The higher you live, the more you pay. The ground floor would pay a small share.",
+    "ar": "كلما علا طابقك دفعت أكثر، ويدفع الطابق الأرضي حصة صغيرة."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "How small?",
+    "ar": "كم صغيرة؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "uk-female",
+    "text": "Two hundred. And your mother visits you in a wheelchair, if I'm not mistaken. She used it to reach the roof garden in June.",
+    "ar": "مئتان. وأمك تزورك على كرسي متحرك إن لم أكن مخطئة. وقد استعملته لتصل إلى حديقة السطح في يونيو."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "She did love that garden.",
+    "ar": "لقد أحبت تلك الحديقة فعلًا."
+   },
+   {
+    "speaker": "C",
+    "voice": "uk-female",
+    "text": "So shall I write down that Ron has no objection?",
+    "ar": "فهل أكتب أن رون لا يعترض؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Write down that Ron has been outnumbered.",
+    "ar": "اكتبي أن رون غلبته الأغلبية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Lee's argument with the roof?",
+    "choices": [
+     "Shared things benefit everyone",
+     "The roof needs repairing too",
+     "Ron should move upstairs"
+    ],
+    "answer": "Shared things benefit everyone",
+    "why": "ما يُشترك فيه ينفع الجميع."
+   },
+   {
+    "q": "How does the chairwoman change Ron's mind?",
+    "choices": [
+     "She offers a fair share and a personal reason",
+     "She threatens to raise his share",
+     "She asks him to leave the meeting"
+    ],
+    "answer": "She offers a fair share and a personal reason",
+    "why": "حصة صغيرة، ثم ذكرته بأمه."
+   },
+   {
+    "q": "What does \"outnumbered\" suggest about Ron?",
+    "choices": [
+     "He gives in with good humor",
+     "He is still very angry",
+     "He has miscounted the votes"
+    ],
+    "answer": "He gives in with good humor",
+    "why": "يستسلم وهو يمزح."
+   },
+   {
+    "q": "Who pays the most under the new plan?",
+    "choices": [
+     "The top floor",
+     "The ground floor",
+     "Everyone pays the same"
+    ],
+    "answer": "The top floor",
+    "why": "كلما علا الطابق زاد المبلغ."
+   }
+  ],
+  "words": [
+   {
+    "en": "replace",
+    "ar": "يستبدل"
+   },
+   {
+    "en": "divide",
+    "ar": "يقسم"
+   },
+   {
+    "en": "share",
+    "ar": "حصة"
+   },
+   {
+    "en": "objection",
+    "ar": "اعتراض"
+   },
+   {
+    "en": "has a point",
+    "ar": "عنده حق"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

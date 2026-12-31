@@ -1,0 +1,237 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Feelings and reactions",
+  "titleAr": "المشاعر وردود الفعل",
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm boring. This class is too easy.",
+    "answers": [
+     "I'm bored. This class is too easy.",
+     "I am bored. This class is too easy."
+    ],
+    "why": "الشعور بـ ed، وboring تعني أنك ممل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أشتاق إليك.",
+    "given": "",
+    "answers": [
+     "I miss you."
+    ],
+    "why": "بلا to."
+   },
+   {
+    "kind": "say",
+    "ask": "رسب صديقك في امتحانه. واسه واعرض أن تدرسا معًا",
+    "given": "",
+    "answers": [
+     "I'm sorry to hear that. We can study together if you like.",
+     "I'm so sorry. Let's study together next time.",
+     "I'm sorry. Let's study together.",
+     "I'm sorry to hear that. Let's study together.",
+     "I'm so sorry to hear that. We can study together.",
+     "I'm sorry to hear that. We could study together.",
+     "I'm sorry to hear that. We can study together."
+    ],
+    "why": "مواساة ثم عرض."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "She's afraid ____ heights.",
+    "answers": [
+     "of"
+    ],
+    "why": "يأتي of بعد afraid."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ makes me",
+    "given": "I feel nervous when he drives.",
+    "answers": [
+     "His driving makes me nervous.",
+     "It makes me nervous when he drives.",
+     "He makes me nervous when he drives.",
+     "The way he drives makes me nervous."
+    ],
+    "why": "make ثم شخص ثم صفة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا فخور بك.",
+    "given": "",
+    "answers": [
+     "I'm proud of you.",
+     "I am proud of you."
+    ],
+    "why": "يأتي of بعد proud."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am looking forward to see them.",
+    "answers": [
+     "I am looking forward to seeing them.",
+     "I'm looking forward to seeing them."
+    ],
+    "why": "بعد to هنا ing."
+   },
+   {
+    "kind": "say",
+    "ask": "أغضبك تأخر صديقك المتكرر. قل شعورك بلا اتهام وابدأ بـ I feel",
+    "given": "",
+    "answers": [
+     "I feel upset when you're late.",
+     "I feel bad when I have to wait.",
+     "I feel annoyed when you're late.",
+     "I feel frustrated when I have to wait.",
+     "I feel angry when you're late.",
+     "I feel annoyed when I have to wait.",
+     "I feel hurt when you're late.",
+     "I feel frustrated when you're late."
+    ],
+    "why": "الشعور والموقف، لا «أنت دائمًا»."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة disappoint",
+    "given": "We were ____ with the service.",
+    "answers": [
+     "disappointed"
+    ],
+    "why": "شعورنا بـ ed."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بعكس الصفة",
+    "given": "I'm not worried at all.",
+    "answers": [
+     "I'm completely calm.",
+     "I'm calm.",
+     "I'm relaxed.",
+     "I am calm.",
+     "I'm totally calm.",
+     "I'm very calm.",
+     "I'm completely relaxed."
+    ],
+    "why": "المعنى نفسه بصفة موجبة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كدت أبكي.",
+    "given": "",
+    "answers": [
+     "I almost cried.",
+     "I nearly cried."
+    ],
+    "why": "almost قبل الفعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It's embarrassed when your phone rings in a meeting.",
+    "answers": [
+     "It's embarrassing when your phone rings in a meeting.",
+     "It is embarrassing when your phone rings in a meeting."
+    ],
+    "why": "الموقف بـ ing."
+   },
+   {
+    "kind": "say",
+    "ask": "تلقى زميلك خبرًا رائعًا. عبّر عن فرحك له",
+    "given": "",
+    "answers": [
+     "I'm so happy for you!",
+     "That's wonderful! I'm so happy for you.",
+     "That's great news!",
+     "Congratulations! I'm so happy for you.",
+     "I'm so happy for you.",
+     "That's great! I'm so happy for you.",
+     "That's wonderful news!",
+     "I'm really happy for you!"
+    ],
+    "why": "نفرح for الشخص."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Cheer ____! It's only a game.",
+    "answers": [
+     "up"
+    ],
+    "why": "ابتهج: cheer up."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ even though",
+    "given": "He was angry. He spoke quietly.",
+    "answers": [
+     "He spoke quietly even though he was angry.",
+     "Even though he was angry, he spoke quietly."
+    ],
+    "why": "تناقض."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أمانع أن أنتظر.",
+    "given": "",
+    "answers": [
+     "I don't mind waiting."
+    ],
+    "why": "mind ثم ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm agree, and I'm feel better now.",
+    "answers": [
+     "I agree, and I feel better now.",
+     "I agree, and I'm feeling better now.",
+     "I agree and I feel better now.",
+     "I agree, and I am feeling better now."
+    ],
+    "why": "agree وfeel فعلان."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة laugh",
+    "given": "I couldn't help ____.",
+    "answers": [
+     "laughing"
+    ],
+    "why": "لم أتمالك نفسي: can't help ثم ing."
+   },
+   {
+    "kind": "say",
+    "ask": "اعتذر لك أخوك عن كلام جرحك. اقبل اعتذاره بصدق",
+    "given": "",
+    "answers": [
+     "It's OK. Thank you for saying that.",
+     "Thank you for apologizing.",
+     "That's OK. Thanks for apologizing.",
+     "It hurt, but thank you for apologizing.",
+     "It's OK. Thank you for apologizing.",
+     "Thanks for apologizing.",
+     "It's OK. I forgive you.",
+     "That's OK. I forgive you."
+    ],
+    "why": "قبول بلا تقليل مما حدث."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن الندم بـ I wish",
+    "given": "I shouted at my son this morning.",
+    "answers": [
+     "I wish I hadn't shouted at my son this morning.",
+     "I wish I hadn't shouted at my son.",
+     "I wish I had not shouted at my son this morning."
+    ],
+    "why": "had بعد wish للماضي."
+   }
+  ]
+ },
+ "log": []
+}

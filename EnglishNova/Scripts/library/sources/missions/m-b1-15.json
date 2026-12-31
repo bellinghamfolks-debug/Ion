@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Calm a Nervous Friend",
+  "titleAr": "هدّئ صديقًا متوترًا",
+  "area": "friends",
+  "goals": [
+   "اعترف بخوفها، ولا تقل «لا تقلقي» فقط.",
+   "اسألها سؤالًا يذكرها بقوتها.",
+   "أعطها شيئًا واحدًا عمليًا تفعله الآن."
+  ],
+  "phrases": [
+   {
+    "en": "Of course you're nervous",
+    "ar": "طبيعي أن تكوني متوترة"
+   },
+   {
+    "en": "Tell me about",
+    "ar": "حدثيني عن"
+   },
+   {
+    "en": "You just",
+    "ar": "لقد … للتو"
+   },
+   {
+    "en": "Here's what",
+    "ar": "إليك ما"
+   }
+  ],
+  "model": [
+   {
+    "en": "Of course you're nervous. It matters to you.",
+    "ar": "طبيعي أن تكوني متوترة. الأمر مهم لك."
+   },
+   {
+    "en": "Tell me about the customer who came back to thank you. What did you do for him?",
+    "ar": "حدثيني عن الزبون الذي عاد ليشكرك. ماذا فعلتِ له؟"
+   },
+   {
+    "en": "You see? You just answered their first question, and you didn't stop once.",
+    "ar": "أرأيتِ؟ لقد أجبتِ للتو عن سؤالهم الأول، ولم تتوقفي مرة."
+   },
+   {
+    "en": "Here's what I'd do: get off one stop early and walk. Breathe out longer than you breathe in.",
+    "ar": "إليك ما كنت سأفعله: انزلي قبل المحطة بواحدة وامشي. واجعلي الزفير أطول من الشهيق."
+   },
+   {
+    "en": "And call me the second you come out.",
+    "ar": "واتصلي بي لحظة خروجك."
+   }
+  ],
+  "situation": "صديقتك عندها مقابلة عمل بعد ساعة، وتتصل بك وهي ترتجف.",
+  "role": "You have a job interview in one hour. You are sure that you will forget everything. Slowly become calmer if the person asks good questions.",
+  "opening": {
+   "en": "I can't do this. I've forgotten everything!",
+   "ar": "لا أستطيع. نسيت كل شيء!"
+  }
+ },
+ "log": []
+}

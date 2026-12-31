@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Why Maps Lie a Little",
+  "titleAr": "لماذا تكذب الخرائط قليلًا",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Peel an orange in one piece and try to press the skin flat on a table. It tears, or it stretches; it will not lie still. Every maker of world maps faces the same difficulty. The Earth is round, paper is flat, and something has to give.",
+    "ar": "قشّر برتقالة قطعة واحدة وحاول أن تبسط القشرة على طاولة. تتمزق أو تتمدد، ولن تستوي. يواجه كل صانع لخرائط العالم الصعوبة نفسها. الأرض كروية والورق مسطح، ولا بد من التضحية بشيء."
+   },
+   {
+    "text": "The map that hangs in many classrooms is based on a design from 1569 by Gerardus Mercator. He made it for sailors. On his map a straight line keeps the same compass direction from beginning to end, which is exactly what you want in the middle of an ocean. The price is size. The farther a place lies from the equator, the larger it is drawn. Greenland looks about as big as Africa. In reality Africa is roughly fourteen times larger.",
+    "ar": "الخريطة المعلقة في كثير من الفصول مبنية على تصميم وضعه جيراردوس مركاتور عام 1569. صنعها للبحارة. فالخط المستقيم على خريطته يحافظ على اتجاه البوصلة نفسه من أوله إلى آخره، وهذا ما تريده بالضبط وسط المحيط. والثمن هو الحجم. كلما ابتعد المكان عن خط الاستواء رُسم أكبر. تبدو غرينلاند في حجم إفريقيا تقريبًا، وإفريقيا في الواقع أكبر منها بنحو أربع عشرة مرة."
+   },
+   {
+    "text": "Other maps make other bargains. Some show areas correctly and pull the shapes until the continents look like washing on a line. Some try to be a little wrong about everything and very wrong about nothing. None of them is the true one, and a mapmaker who says otherwise is selling something.",
+    "ar": "وتعقد خرائط أخرى صفقات أخرى. فبعضها يظهر المساحات صحيحة ويمط الأشكال حتى تبدو القارات كغسيل على حبل. وبعضها يحاول أن يخطئ قليلًا في كل شيء وألا يخطئ كثيرًا في أي شيء. لا واحدة منها هي الصحيحة، ومن يقول غير ذلك من صانعي الخرائط يبيعك شيئًا."
+   },
+   {
+    "text": "My daughter's school has a globe with raised mountains, made for students who read with their fingers. The class was asked to compare it with the map on the wall. One boy put a hand on Greenland, then on Africa, then on Greenland again, and announced that the wall was wrong. He has never seen either of them. He was the first to notice.",
+    "ar": "في مدرسة ابنتي كرة أرضية بجبال بارزة، صُنعت للطلاب الذين يقرؤون بأصابعهم. طُلب من الصف أن يقارنها بالخريطة التي على الجدار. وضع ولد يده على غرينلاند ثم على إفريقيا ثم على غرينلاند مرة أخرى، وأعلن أن الجدار مخطئ. لم يرَ أيًا منهما قط، وكان أول من انتبه."
+   },
+   {
+    "text": "The lesson isn't that maps are useless. It is that every map answers one question well, and that you should find out which question before you ask it another.",
+    "ar": "ليس الدرس أن الخرائط بلا فائدة، بل أن كل خريطة تجيب جيدًا عن سؤال واحد، وأن عليك أن تعرف أي سؤال هو قبل أن تسألها غيره."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was Mercator's map designed to do well?",
+    "choices": [
+     "Help ships keep their direction",
+     "Show the real size of countries",
+     "Decorate classrooms"
+    ],
+    "answer": "Help ships keep their direction",
+    "why": "الخط المستقيم يحفظ الاتجاه.",
+    "kind": "infer"
+   },
+   {
+    "q": "How did the boy find the mistake?",
+    "choices": [
+     "By touching a globe",
+     "By reading a book",
+     "By asking his teacher"
+    ],
+    "answer": "By touching a globe",
+    "why": "قارن بيده على الكرة البارزة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Something has to give\" here means that ____.",
+    "choices": [
+     "a perfect result is impossible",
+     "someone must pay money",
+     "the paper must be thrown away"
+    ],
+    "answer": "a perfect result is impossible",
+    "why": "لا بد من التضحية بشيء.",
+    "kind": "word"
+   },
+   {
+    "q": "How much larger is Africa than Greenland?",
+    "choices": [
+     "About fourteen times",
+     "About twice",
+     "They are equal"
+    ],
+    "answer": "About fourteen times",
+    "why": "نحو أربع عشرة مرة.",
+    "kind": "detail"
+   },
+   {
+    "q": "What is the text's final message?",
+    "choices": [
+     "Know what a map is for",
+     "Never trust any map",
+     "Use only round maps"
+    ],
+    "answer": "Know what a map is for",
+    "why": "اعرف السؤال الذي تجيب عنه الخريطة.",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "stretches",
+    "ar": "يتمدد"
+   },
+   {
+    "en": "roughly",
+    "ar": "تقريبًا"
+   },
+   {
+    "en": "equator",
+    "ar": "خط الاستواء"
+   },
+   {
+    "en": "continents",
+    "ar": "قارات"
+   },
+   {
+    "en": "announced",
+    "ar": "أعلن"
+   },
+   {
+    "en": "difficulty",
+    "ar": "صعوبة"
+   }
+  ]
+ },
+ "log": []
+}

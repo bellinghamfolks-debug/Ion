@@ -1,0 +1,228 @@
+@r-a1-01|A1|The Clock on the Wall|الساعة التي على الجدار|short human stories
+P: Mr. Ode has a small shop. He sells tea, sugar, and bread. There is a big clock on the wall. The clock is wrong. It is always ten minutes fast.
+A: عند السيد أودي متجر صغير. يبيع الشاي والسكر والخبز. على الجدار ساعة كبيرة. الساعة غير صحيحة، فهي متقدمة دائمًا عشر دقائق.
+P: A new customer says, "Your clock is wrong!" Mr. Ode smiles. "I know," he says. "The school is on this street. Every morning the children look at my clock. Then they run."
+A: يقول زبون جديد: «ساعتك غير صحيحة!» يبتسم السيد أودي ويقول: «أعرف. المدرسة في هذا الشارع. كل صباح ينظر الأطفال إلى ساعتي، ثم يركضون».
+P: The customer looks at the clock again. He looks at his bag. "Oh no," he says. "I am a teacher at that school." And he runs too.
+A: ينظر الزبون إلى الساعة مرة أخرى، وينظر إلى حقيبته. يقول: «يا إلهي، أنا معلم في تلك المدرسة». ويركض هو أيضًا.
+?infer|Why doesn't Mr. Ode change the clock?|It helps the children|It is too high|He can't read it|الأطفال يركضون فلا يتأخرون.
+?infer|When the teacher runs, is he late?|No, he has ten minutes|Yes, the school is closed|Yes, by ten minutes|الساعة متقدمة عشر دقائق، فعنده وقت.
+?word|"Ten minutes fast" means the clock shows ____.|a later time|an earlier time|the right time|تسبق الوقت الحقيقي.
+?detail|What does the shop sell?|Bread and tea|Clocks and bags|Books and pens|في الفقرة الأولى.
++customer|زبون
++wrong|غير صحيح
++always|دائمًا
++again|مرة أخرى
+@r-a1-02|A1|Rules for the Swimming Pool|قواعد المسبح|everyday life
+P: Welcome to Green Park Pool! We open at seven in the morning and close at nine in the evening. On Fridays we open at two.
+A: أهلًا بكم في مسبح الحديقة الخضراء! نفتح في السابعة صباحًا ونغلق في التاسعة مساءً. ويوم الجمعة نفتح في الثانية.
+P: Please take a shower before you swim. Don't run near the water. The floor is wet. Children under eight need an adult in the water with them, not on a chair.
+A: من فضلك استحم قبل السباحة. لا تركض قرب الماء، فالأرض مبتلة. الأطفال دون الثامنة يحتاجون إلى شخص بالغ معهم في الماء، لا على كرسي.
+P: Lane one is for slow swimmers. Lane six is for fast swimmers. Are you not sure? Start in lane three. Our guards wear yellow shirts. Ask them for help. That is their job, and they like it.
+A: الممر الأول للسباحين البطيئين، والسادس للسريعين. لست متأكدًا؟ ابدأ في الثالث. حراسنا يلبسون قمصانًا صفراء. اطلب منهم المساعدة، فهذا عملهم وهم يحبونه.
+?purpose|Who is this text for?|People who come to swim|People who want a job|People who sell shirts|قواعد للزوار.
+?infer|A father brings his son, who is six. Where must the father be?|In the water|On a chair|At the door|الابن دون الثامنة.
+?word|A "lane" in this text is a ____.|part of the pool|small street|kind of shirt|ممر للسباحة داخل المسبح.
+?infer|It is Friday, one o'clock. Is the pool open?|No, not yet|Yes, until nine|Yes, until two|يفتح يوم الجمعة في الثانية.
++wet|مبتل
++adult|شخص بالغ
++guards|حراس
++slow|بطيء
+@r-a1-03|A1|Two Sisters, One Coat|أختان ومعطف واحد|short human stories
+P: Ana and Eva are sisters. They live in a cold city. They have one good coat. It is long and red. Ana works in the morning, and Eva works at night. So Ana wears the coat in the day, and Eva wears it after six.
+A: آنا وإيفا أختان. تعيشان في مدينة باردة. عندهما معطف جيد واحد، طويل وأحمر. تعمل آنا صباحًا وإيفا ليلًا. فتلبس آنا المعطف نهارًا وتلبسه إيفا بعد السادسة.
+P: They don't see each other a lot. But there is a pocket in the coat. On Monday Ana puts a chocolate in it. On Tuesday Eva puts a note in it: "Thank you! Bring milk."
+A: لا تريان بعضهما كثيرًا، لكن في المعطف جيبًا. يوم الاثنين تضع آنا فيه قطعة شوكولاتة. ويوم الثلاثاء تضع إيفا فيه ورقة: «شكرًا! أحضري حليبًا».
+P: Now Ana has a new job, and she can buy a coat. She goes to the shop, looks at ten coats, and goes home. She buys chocolate.
+A: الآن عند آنا عمل جديد، وتستطيع أن تشتري معطفًا. تذهب إلى المتجر، وتنظر إلى عشرة معاطف، ثم تعود إلى البيت. وتشتري شوكولاتة.
+?infer|Why doesn't Ana buy a coat?|She likes sharing with Eva|The coats are too small|She has no money|المعطف يصلها بأختها.
+?infer|How do the sisters talk during the week?|Through the pocket|By phone at night|At breakfast|أوراق وهدايا في الجيب.
+?detail|When does Eva wear the coat?|After six|In the morning|On Mondays|تعمل ليلًا.
+?tone|The end of the story feels ____.|warm|angry|frightening|نهاية دافئة عن أختين.
++pocket|جيب
++each other|بعضهما بعضًا
++a note|ورقة مكتوبة
++wears|تلبس
+@r-a1-04|A1|A Dog with a Job|كلب عنده عمل|everyday life
+P: This is Milo. He is a brown dog, and he works every day. Milo is a guide dog. He walks with Farah. Farah can't see, but she knows her city very well.
+A: هذا ميلو. هو كلب بني يعمل كل يوم. ميلو كلب مرشد يمشي مع فرح. فرح لا ترى، لكنها تعرف مدينتها جيدًا.
+P: Farah says "left" or "right." Milo walks around holes, chairs, and people. At the street, Milo stops. Farah listens to the cars. Then she says "go." Milo doesn't choose the road. Farah does.
+A: تقول فرح «يسار» أو «يمين». يدور ميلو حول الحفر والكراسي والناس. عند الشارع يتوقف ميلو. تستمع فرح إلى السيارات، ثم تقول «هيا». ميلو لا يختار الطريق، بل فرح تختاره.
+P: Please don't touch Milo in the street, and don't give him food. He is at work. At home he takes off his harness. Then he is a different dog. He runs, he jumps, and he steals socks.
+A: من فضلك لا تلمس ميلو في الشارع ولا تعطه طعامًا، فهو في العمل. في البيت ينزع طوق العمل، فيصير كلبًا آخر: يركض ويقفز ويسرق الجوارب.
+?infer|Who decides when to cross the street?|Farah|Milo|A driver|تستمع ثم تقول go.
+?infer|Why shouldn't you touch Milo in the street?|He needs to think about his work|He is a dangerous dog|He doesn't like people|هو في عمله.
+?word|A "harness" is something Milo ____.|wears|eats|hears|ينزعه في البيت.
+?detail|What does Milo do at home?|He takes socks|He opens doors|He cooks food|يسرق الجوارب.
++listens to|تستمع إلى
++holes|حفر
++touch|يلمس
++steals|يسرق
+@r-a1-05|A1|Messages on a Monday|رسائل يوم الاثنين|everyday English
+P: 8:05. Dad: Good morning! Where are my glasses?
+A: الثامنة وخمس دقائق. الأب: صباح الخير! أين نظارتي؟
+P: 8:07. Leen: I don't know. Look next to the bed.
+A: الثامنة وسبع دقائق. لين: لا أعرف. انظر بجانب السرير.
+P: 8:15. Dad: They are not there. They are not in the kitchen. They are not in the car. I am late for work!
+A: الثامنة والربع. الأب: ليست هناك. ليست في المطبخ، ولا في السيارة. لقد تأخرت عن العمل!
+P: 8:16. Leen: Send me a photo of the living room. I can look for you.
+A: الثامنة وست عشرة دقيقة. لين: أرسل لي صورة لغرفة الجلوس. أستطيع أن أبحث عنك.
+P: 8:18. Dad: OK. Here is a photo. I am in it too, sorry.
+A: الثامنة وثماني عشرة دقيقة. الأب: حسنًا. هذه صورة. وأنا فيها أيضًا، آسف.
+P: 8:19. Leen: Dad. Put your hand on your head.
+A: الثامنة وتسع عشرة دقيقة. لين: أبي. ضع يدك على رأسك.
+P: 8:20. Dad: Oh. Thank you. Don't tell your mother.
+A: الثامنة وعشرون دقيقة. الأب: أوه. شكرًا. لا تخبري أمك.
+?infer|Where are the glasses?|On Dad's head|Next to the bed|In the kitchen|ضع يدك على رأسك.
+?infer|How does Leen find them?|She sees them in the photo|She comes home early|She calls her mother|الأب ظاهر في الصورة.
+?tone|"Don't tell your mother" shows that Dad is ____.|a little embarrassed|very angry|afraid of Leen|يخجل قليلًا من الموقف.
+?detail|What is Dad late for?|Work|School|A train|في رسالة الثامنة والربع.
++glasses|نظارة
++next to|بجانب
++late for|متأخر عن
++look for|يبحث عن
+@r-a1-06|A1|My Street at Six|شارعي في السادسة|places heard and felt
+P: It is six in the morning. I open my window, and I listen. First I hear birds. Then I hear a bus. It stops, and the door opens. One person gets out. It is the baker. I know his shoes. They are heavy.
+A: الساعة السادسة صباحًا. أفتح نافذتي وأستمع. أسمع الطيور أولًا، ثم أسمع حافلة. تقف ويُفتح بابها. ينزل شخص واحد. إنه الخباز. أعرف حذاءه، فهو ثقيل.
+P: At half past six there is a new smell in the street. It is bread. Now I hear children, bags, and a small bicycle. Somebody says, "Hurry up!" Somebody says, "I am hurrying!"
+A: في السادسة والنصف تأتي رائحة جديدة إلى الشارع. إنه الخبز. الآن أسمع أطفالًا وحقائب ودراجة صغيرة. يقول أحد: «أسرع!» ويقول آخر: «أنا مسرع!»
+P: At seven I go down. The baker puts a warm loaf in my hand. "The same?" he asks. "The same," I say. The day can start.
+A: في السابعة أنزل. يضع الخباز رغيفًا دافئًا في يدي. يسأل: «كالعادة؟» أقول: «كالعادة». الآن يمكن أن يبدأ اليوم.
+?infer|How does the writer know it is the baker?|By the sound of his shoes|By the color of his hat|By his voice|أعرف حذاءه فهو ثقيل.
+?infer|"The same?" means the writer ____.|buys this bread often|doesn't like bread|is a new customer|يشتري الخبز نفسه كل يوم.
+?main|What is the text about?|A morning in sounds and smells|How to make good bread|A problem with a bus|صباح يُسمع ويُشم.
+?detail|What does the street smell of at half past six?|Bread|Coffee|Flowers|رائحة الخبز.
++heavy|ثقيل
++smell|رائحة
++hurry up|أسرع
++loaf|رغيف
+@r-a2-01|A2|Lost: One Gray Umbrella|مفقود: مظلة رمادية|short human stories
+P: LOST: One gray umbrella with a wooden handle. I left it on the number 9 bus last Tuesday, at about four o'clock. It is not expensive, and one side is broken. But my husband carried it for twenty years, and I would like it back. If you have it, please call Mrs. Dalia at the flower shop. Thank you.
+A: مفقود: مظلة رمادية بمقبض خشبي. تركتها في الحافلة رقم 9 يوم الثلاثاء الماضي، في الرابعة تقريبًا. ليست غالية، وأحد جانبيها مكسور. لكن زوجي حملها عشرين عامًا، وأود أن أستعيدها. إن كانت معك فاتصل بالسيدة داليا في متجر الزهور. شكرًا.
+P: FOUND: Dear Mrs. Dalia, I took your umbrella by mistake. Mine is gray too. I noticed the handle only when I got home, because mine is plastic. I am sorry it took me a week to see your note.
+A: موجود: عزيزتي السيدة داليا، أخذت مظلتك بالخطأ، فمظلتي رمادية أيضًا. لم أنتبه إلى المقبض إلا حين وصلت إلى البيت، لأن مقبض مظلتي بلاستيكي. آسف لأنني لم أرَ إعلانك إلا بعد أسبوع.
+P: I have to tell you something. I repair small things for a hobby. The broken side is not broken anymore. I hope you don't mind. If you do, I can break it again very carefully. I will come to the shop on Saturday morning. Omar, from the bus.
+A: عليّ أن أخبرك بشيء. هوايتي إصلاح الأشياء الصغيرة. الجانب المكسور لم يعد مكسورًا. أرجو ألا يزعجك ذلك. وإن أزعجك فيمكنني أن أكسره ثانية بعناية شديدة. سآتي إلى المتجر صباح السبت. عمر، من الحافلة.
+?infer|Why is the umbrella important to Mrs. Dalia?|It reminds her of her husband|It cost a lot of money|It is the only gray one|حملها زوجها عشرين عامًا.
+?tone|"I can break it again very carefully" is ____.|a gentle joke|a serious offer|an angry answer|مزحة لطيفة ليطمئنها.
+?infer|What probably happened to Omar's own umbrella?|He left it on the bus|He sold it to Dalia|He repaired it|أخذ مظلتها ظنًا أنها له، فبقيت مظلته هناك.
+?detail|How are the two umbrellas different?|The handles are different|The colors are different|One is much bigger|خشب وبلاستيك.
++by mistake|بالخطأ
++handle|مقبض
++noticed|انتبه إلى
++carefully|بعناية
+@r-a2-02|A2|Why Do Cats Bring You Things?|لماذا تجلب لك القطط الأشياء؟|how things work
+P: You are sitting on the sofa. Your cat walks in with something in its mouth. It puts a toy, or a dead mouse, at your feet. Then it looks at you. What does it want?
+A: أنت جالس على الأريكة. تدخل قطتك وفي فمها شيء. تضع لعبة أو فأرًا ميتًا عند قدميك، ثم تنظر إليك. ماذا تريد؟
+P: Nobody can ask a cat, so nobody is completely sure. But people who study cats have some ideas. Cats are hunters, even when their bowl is full. A home is a safe place, so a cat often carries its catch home. It is not always a present for you. Maybe you are just sitting in the cat's favorite place.
+A: لا أحد يستطيع أن يسأل القطة، فلا أحد متأكد تمامًا. لكن من يدرسون القطط لديهم بعض الأفكار. القطط صيادة حتى حين يكون وعاؤها ممتلئًا. والبيت مكان آمن، فكثيرًا ما تحمل القطة صيدها إليه. ليس دائمًا هدية لك، فربما كنت جالسًا في مكانها المفضل فحسب.
+P: What should you do? Don't shout, because the cat won't understand why. Take the mouse away quietly, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.
+A: ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بهدوء واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج.
+?infer|Why does the writer say "nobody is completely sure"?|Cats can't explain themselves|Nobody studies cats|Cats never hunt|لا أحد يستطيع أن يسأل القطة.
+?word|Here, a cat's "catch" is ____.|the animal it caught|a game with a ball|a part of the door|ما اصطادته.
+?purpose|The last paragraph gives ____.|advice|a story|a warning about toys|ماذا عليك أن تفعل.
+?detail|Why shouldn't you shout?|The cat won't know the reason|The mouse may wake up|The neighbors are asleep|القطة لن تفهم السبب.
++hunters|صيادة
++completely sure|متأكد تمامًا
++quietly|بهدوء
++may|قد
+@r-a2-03|A2|The Bus Driver Who Says Good Night|سائق الحافلة الذي يقول تصبحون على خير|short human stories
+P: Most bus drivers don't talk much. Petro is different. He drives the last bus in our town, the one that leaves the center at ten past midnight. When you get off, he says good night. He says it to everyone, by name, if he knows it.
+A: معظم سائقي الحافلات لا يتكلمون كثيرًا. بيترو مختلف. يقود آخر حافلة في بلدتنا، التي تغادر المركز في الثانية عشرة وعشر دقائق ليلًا. حين تنزل يقول لك تصبح على خير. يقولها للجميع بأسمائهم إن كان يعرفها.
+P: I asked him why. "Look at them," he said. "This man washes dishes in a hotel. This girl is a nurse. They worked all evening while other people were eating and sleeping. I'm the last person they see before they go home. Somebody should say it."
+A: سألته لماذا. قال: «انظر إليهم. هذا الرجل يغسل الصحون في فندق، وهذه الفتاة ممرضة. عملوا طوال المساء بينما كان الآخرون يأكلون وينامون. أنا آخر شخص يرونه قبل أن يعودوا إلى بيوتهم. لا بد أن يقولها أحد».
+P: Last winter Petro was ill for two weeks. The new driver was careful and friendly, but he said nothing. On the third night the nurse stood up at her stop and turned to the bus. "Good night, everybody," she said. And everybody answered.
+A: مرض بيترو أسبوعين في الشتاء الماضي. كان السائق الجديد حذرًا وودودًا، لكنه لم يقل شيئًا. في الليلة الثالثة وقفت الممرضة عند محطتها والتفتت إلى الركاب وقالت: «تصبحون على خير جميعًا». فأجابها الجميع.
+?infer|Why did the nurse say good night to everybody?|She missed Petro's habit|She knew all their names|The new driver asked her to|صارت العادة مهمة عندهم.
+?infer|Most people on this bus are ____.|going home from work|tourists|students on holiday|عملوا طوال المساء.
+?main|What does the story show?|A small kindness can spread|Night buses are dangerous|Nurses work too much|عادة صغيرة انتقلت إلى غيره.
+?detail|When does the bus leave the center?|At 12:10|At 10:12|At 12:00|عشر دقائق بعد منتصف الليل.
++get off|ينزل من الحافلة
++by name|باسمه
++ill|مريض
++careful|حذر
+@r-a2-04|A2|How to Sleep on a Night Train|كيف تنام في قطار ليلي|everyday life
+P: Night trains are slow, noisy, and wonderful. You go to bed in one city and have breakfast in another. But the first night can be difficult. Here is some help.
+A: القطارات الليلية بطيئة وصاخبة ورائعة. تنام في مدينة وتفطر في أخرى. لكن الليلة الأولى قد تكون صعبة. إليك بعض المساعدة.
+P: Choose a bed in the middle of the car if you can. The beds near the doors are cold, and people walk past them all night. Ask for the lower bed if you don't like ladders. The top bed is warmer and more private, but there is less room for your head.
+A: اختر سريرًا في وسط العربة إن استطعت. الأسرّة القريبة من الأبواب باردة، ويمر الناس بها طوال الليل. اطلب السرير السفلي إن كنت لا تحب السلالم. السرير العلوي أدفأ وأكثر خصوصية، لكن المساحة لرأسك أقل.
+P: Keep your ticket, your phone, and your shoes near you. Put your bag under your bed or at your feet, not in the corridor. Bring water and something for your ears.
+A: أبقِ تذكرتك وهاتفك وحذاءك قريبة منك. ضع حقيبتك تحت سريرك أو عند قدميك، لا في الممر. أحضر ماء وشيئًا لأذنيك.
+P: And tell the guard where you want to get off. He will knock on your door before the station. This is much better than waking up in the wrong country.
+A: وأخبر الموظف أين تريد أن تنزل، فسيطرق بابك قبل المحطة. وهذا أفضل بكثير من أن تستيقظ في البلد الخطأ.
+?infer|Who should choose the lower bed?|Someone who doesn't want to climb|Someone who is always cold|Someone who wants to be alone|السلالم لا تعجبه.
+?word|The "corridor" is where people ____.|walk through the train|buy their tickets|eat breakfast|الممر الذي يمشي فيه الناس.
+?infer|"Something for your ears" is for ____.|the noise|the cold|the music|القطار صاخب.
+?purpose|The text wants to ____.|help first-time travelers|sell train tickets|complain about trains|مساعدة لمن يجرب أول مرة.
++difficult|صعب
++ladders|سلالم
++knock on|يطرق
++private|فيه خصوصية
+@r-a2-05|A2|An Interview with a Window Cleaner|مقابلة مع منظف نوافذ|everyday life
+P: Nadir has cleaned windows for fifteen years. He works on the tallest building in the city. We talked to him during his lunch.
+A: ينظف نادر النوافذ منذ خمسة عشر عامًا، ويعمل في أعلى مبنى في المدينة. تكلمنا معه في أثناء غدائه.
+P: Are you afraid of heights? "Of course! People think we are not afraid. But a man who isn't afraid doesn't check his ropes. I check mine three times."
+A: هل تخاف من المرتفعات؟ «طبعًا! يظن الناس أننا لا نخاف. لكن من لا يخاف لا يتفقد حباله. أنا أتفقد حبالي ثلاث مرات».
+P: What is the worst part of the job? "The wind. When it is strong, we stop. And birds don't like us in spring, because their babies are near."
+A: ما أسوأ شيء في العمل؟ «الريح. حين تشتد نتوقف. والطيور لا تحبنا في الربيع، لأن صغارها قريبة».
+P: What do you see through the windows? "Meetings, mostly! Everybody looks tired. Once a little boy was sitting under his mother's desk. He waved at me. I drew a face for him with soap. Now I draw one on that window every month. The boy is probably fifteen by now, but nobody has asked me to stop."
+A: ماذا ترى عبر النوافذ؟ «اجتماعات غالبًا! يبدو الجميع متعبين. ذات مرة كان ولد صغير جالسًا تحت مكتب أمه. لوّح لي، فرسمت له وجهًا بالصابون. والآن أرسم وجهًا على تلك النافذة كل شهر. لعل الولد في الخامسة عشرة الآن، لكن لم يطلب مني أحد أن أتوقف».
+?infer|Nadir thinks fear is ____ in his job.|useful|a big problem|something to hide|الخوف يجعله يتفقد الحبال.
+?infer|Why does he still draw the face?|People seem to like it|The boy asks for it|It is part of his job|لم يطلب منه أحد أن يتوقف.
+?word|When you "check" your ropes, you ____ them.|look at them carefully before using|buy new ones instead of|wash with soap and water|يتأكد من سلامتها.
+?detail|When does the team stop working?|In strong wind|In spring|During meetings|حين تشتد الريح.
++heights|مرتفعات
++ropes|حبال
++waved at|لوّح لـ
++mostly|غالبًا
+@r-a2-06|A2|The Cake That Failed|الكعكة التي فشلت|short human stories
+P: For my son's birthday I wanted to make a chocolate cake. I followed the recipe on my phone. I put in the flour, the eggs, the sugar, and the chocolate. After forty minutes I opened the oven. The cake was as flat as a book.
+A: أردت أن أصنع كعكة شوكولاتة لعيد ميلاد ابني. اتبعت الوصفة على هاتفي. وضعت الدقيق والبيض والسكر والشوكولاتة. بعد أربعين دقيقة فتحت الفرن. كانت الكعكة مسطحة كأنها كتاب.
+P: I read the recipe again. "Add two teaspoons of baking powder." I looked at the table. The baking powder was still there, and it was still closed. The guests were coming in one hour.
+A: قرأت الوصفة مرة أخرى: «أضف ملعقتين صغيرتين من مسحوق الخبز». نظرت إلى الطاولة. كان مسحوق الخبز ما زال هناك، وما زال مغلقًا. والضيوف قادمون بعد ساعة.
+P: My mother didn't say anything. She cut the flat cake into small squares, put cold cream between them, and wrote a new name on a card: "Chocolate Sandwiches."
+A: لم تقل أمي شيئًا. قطعت الكعكة المسطحة مربعات صغيرة، ووضعت بينها قشدة باردة، وكتبت اسمًا جديدًا على بطاقة: «شطائر الشوكولاتة».
+P: The children ate all of them in five minutes. Two mothers asked me for the recipe. I told them the truth, but I think they didn't believe me.
+A: أكلها الأطفال كلها في خمس دقائق. طلبت مني أمّان الوصفة. أخبرتهما بالحقيقة، لكنني أظن أنهما لم تصدقاني.
+?infer|Why was the cake flat?|She forgot one thing|The oven was cold|She used too much sugar|مسحوق الخبز بقي مغلقًا.
+?infer|What did the grandmother do?|She changed a mistake into something new|She made another cake|She told the guests to wait|غيّرت الشكل والاسم.
+?word|A "recipe" tells you how to ____.|cook something|invite people|write a card|وصفة الطبخ.
+?infer|The "truth" that she told the mothers was that ____.|it was a mistake|her son made it|she bought it|الوصفة هي نسيان مسحوق الخبز.
++recipe|وصفة
++flat|مسطح
++guests|ضيوف
++the truth|الحقيقة
+@r-a2-07|A2|What Is in a First-Aid Box?|ماذا في صندوق الإسعافات؟|everyday life
+P: Most accidents at home are small: a cut in the kitchen, a hot pan, a child who falls. A first-aid box helps you act quickly. Do you have one? And do you know where it is?
+A: معظم حوادث البيت صغيرة: جرح في المطبخ، أو مقلاة ساخنة، أو طفل يقع. صندوق الإسعافات يساعدك على التصرف بسرعة. هل عندك واحد؟ وهل تعرف أين هو؟
+P: You don't need a lot. Put in clean bandages of different sizes, tape, scissors, gloves, and something to clean a cut. Add a list of telephone numbers: the emergency number, your doctor, and a neighbor.
+A: لا تحتاج إلى الكثير. ضع ضمادات نظيفة بمقاسات مختلفة، وشريطًا لاصقًا، ومقصًا، وقفازات، وشيئًا لتنظيف الجرح. وأضف قائمة أرقام: رقم الطوارئ، وطبيبك، وأحد الجيران.
+P: For a small burn, hold the skin under cool running water for about twenty minutes. Don't use ice, butter, or toothpaste, even if your aunt says it works. For a big burn, or a burn on the face, get medical help at once.
+A: للحرق الصغير أبقِ الجلد تحت ماء جارٍ معتدل البرودة نحو عشرين دقيقة. لا تستعمل الثلج ولا الزبدة ولا معجون الأسنان، حتى لو قالت خالتك إنها نافعة. وللحرق الكبير أو حرق الوجه اطلب المساعدة الطبية فورًا.
+P: Open the box twice a year. Things get old, and scissors have a way of walking to other rooms.
+A: افتح الصندوق مرتين في السنة. الأشياء تقدم، والمقص له عادة غريبة في التجول إلى الغرف الأخرى.
+?infer|"Scissors have a way of walking" means that ____.|people take them and don't return them|they are dangerous for children|you need two of them|مزحة: يأخذها الناس ولا يعيدونها.
+?infer|What does the writer think about butter on a burn?|It is a bad idea|It is good for the face|It works if it is cold|لا تستعمل الزبدة.
+?detail|How long should a small burn stay under water?|About twenty minutes|About two minutes|Half a day|نحو عشرين دقيقة.
+?purpose|This text is mainly ____.|practical advice|an advertisement for bandages|a story about an aunt|نصائح عملية.
++a cut|جرح
++bandages|ضمادات
++at once|فورًا
++burn|حرق
+@r-a2-08|A2|The Village That Moved|القرية التي انتقلت|short human stories
+P: My grandmother's village is under a lake. Fifty years ago the government built a dam near it, and the water started to rise. Three hundred people had to leave. They had one year to pack.
+A: قرية جدتي تحت بحيرة. قبل خمسين عامًا بنت الحكومة سدًا قربها، وبدأ الماء يرتفع. كان على ثلاثمئة شخص أن يرحلوا، وكان أمامهم عام واحد ليحزموا أمتعتهم.
+P: They took their beds, their animals, and their doors. "Why the doors?" I asked. My grandmother looked at me as if it was a strange question. "Because my father made them," she said.
+A: أخذوا أسرّتهم وحيواناتهم وأبوابهم. سألتها: «ولماذا الأبواب؟» نظرت إليّ كأنه سؤال غريب، وقالت: «لأن أبي صنعها».
+P: They built a new village on the hill. The houses were modern, but people put the old doors on them. They also kept the same neighbors on the left and on the right, so nobody felt lost.
+A: بنوا قرية جديدة على التل. كانت البيوت حديثة، لكن الناس ركّبوا عليها الأبواب القديمة. وأبقوا الجيران أنفسهم على اليسار واليمين، فلم يشعر أحد بالضياع.
+P: In very dry summers the water goes down, and you can see the top of one stone wall. Then the old people walk to the lake with chairs. They sit there all afternoon, and they look at the wall, and they argue about whose kitchen it was.
+A: في فصول الصيف الجافة جدًا ينخفض الماء، ويمكنك أن ترى أعلى جدار حجري واحد. عندئذ يمشي كبار السن إلى البحيرة ومعهم كراسي. يجلسون هناك طوال العصر، ينظرون إلى الجدار ويتجادلون: مطبخ من كان هذا؟
+?infer|Why did people keep the same neighbors?|To feel at home|To save money|To follow the law|فلم يشعر أحد بالضياع.
+?infer|When can they see the wall?|When there is little rain|When the government opens the dam|Every winter|في الصيف الجاف.
+?word|A "dam" is a wall that ____.|stops water|protects animals|holds up a house|سد يحجز الماء.
+?infer|What did the doors mean to the grandmother?|A memory of her father|A way to earn money|A sign of a modern house|أبوها صنعها.
++rise|يرتفع
++to pack|يحزم أمتعته
++strange|غريب
++argue about|يتجادلون حول

@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Dear Future Tenant",
+  "titleAr": "إلى الساكن القادم",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Welcome. If you are reading this, you have found the loose board under the window, which took me three years. I'm leaving on Friday, and there are some things that the owner won't mention.",
+    "ar": "أهلًا بك. إن كنت تقرأ هذا فقد وجدت اللوح المرتخي تحت النافذة، الذي احتجت ثلاث سنوات لأجده. سأرحل يوم الجمعة، وهناك أشياء لن يذكرها المالك."
+   },
+   {
+    "text": "The hot tap is on the right, not the left. The oven is twenty degrees hotter than it claims. The bang at night, at about half past two, is the pipe behind the wardrobe; it's not a ghost, although I named it Walter during my first winter, and you may find, as I did, that it is less frightening once it has a name.",
+    "ar": "صنبور الماء الساخن على اليمين لا على اليسار. والفرن أسخن مما يدّعي بعشرين درجة. والضربة التي تُسمع ليلًا في الثانية والنصف تقريبًا هي الأنبوب خلف خزانة الملابس، وليست شبحًا، وإن كنت سميته والتر في شتائي الأول، وقد تجد كما وجدت أنه أقل إخافة حين يصير له اسم."
+   },
+   {
+    "text": "The woman downstairs will knock on your ceiling, by which I mean her ceiling, if you walk around in shoes after ten. For a year I took this as an attack. Then I met her on the stairs with a heavy bag, carried it up, and learned that her husband works nights at the hospital and sleeps at odd hours. I bought slippers. She started leaving soup. I can't promise the soup, but I recommend the slippers.",
+    "ar": "ستطرق المرأة في الأسفل سقفك، وأعني سقفها، إن مشيت بالحذاء بعد العاشرة. عددت ذلك هجومًا طوال سنة. ثم التقيتها على الدرج ومعها حقيبة ثقيلة، فحملتها لها، وعرفت أن زوجها يعمل ليلًا في المستشفى وينام في ساعات غريبة. اشتريت خفّين، فبدأت تترك لي الحساء. لا أستطيع أن أعدك بالحساء، لكنني أوصي بالخفين."
+   },
+   {
+    "text": "I came here after a divorce, with two suitcases and a lamp. I hated the wallpaper, and I was going to change it as soon as I felt better. I noticed last week that I had never changed it. I also noticed that I no longer know when I stopped hating it.",
+    "ar": "جئت إلى هنا بعد طلاق، ومعي حقيبتان ومصباح. كرهت ورق الجدران، وكنت سأغيره حالما أتحسن. انتبهت الأسبوع الماضي إلى أنني لم أغيره قط، وإلى أنني لم أعد أعرف متى توقفت عن كرهه."
+   },
+   {
+    "text": "So change the wallpaper, or don't. Be patient with Walter. And when you leave, put a note back under this board. I wasn't the first, either. There is an older one behind mine; it's about the tap.",
+    "ar": "فغيّر ورق الجدران أو لا تغيره. وكن صبورًا مع والتر. وحين ترحل أعد ورقة تحت هذا اللوح. لم أكن الأول أيضًا، فخلف ورقتي ورقة أقدم، وهي عن الصنبور."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What changed the writer's view of the neighbor?",
+    "choices": [
+     "Learning the reason for the noise",
+     "Moving to another floor",
+     "Buying her some soup"
+    ],
+    "answer": "Learning the reason for the noise",
+    "why": "عرف أن زوجها ينام في ساعات غريبة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the wallpaper stand for?",
+    "choices": [
+     "How slowly the writer healed",
+     "How poor the owner is",
+     "How badly the walls were built"
+    ],
+    "answer": "How slowly the writer healed",
+    "why": "لم يعد يكرهه: شُفي دون أن ينتبه.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Odd hours\" are times that are ____.",
+    "choices": [
+     "unusual",
+     "very short",
+     "in the evening"
+    ],
+    "answer": "unusual",
+    "why": "غير معتادة.",
+    "kind": "word"
+   },
+   {
+    "q": "What is Walter?",
+    "choices": [
+     "A pipe",
+     "A cat",
+     "The owner"
+    ],
+    "answer": "A pipe",
+    "why": "الأنبوب خلف الخزانة.",
+    "kind": "detail"
+   },
+   {
+    "q": "What does the older note tell us?",
+    "choices": [
+     "Tenants have been helping each other for years",
+     "The owner writes the notes",
+     "The tap was repaired long ago"
+    ],
+    "answer": "Tenants have been helping each other for years",
+    "why": "سلسلة ساكنين يساعد بعضهم بعضًا.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "loose",
+    "ar": "مرتخٍ"
+   },
+   {
+    "en": "claims",
+    "ar": "يدّعي"
+   },
+   {
+    "en": "ceiling",
+    "ar": "سقف"
+   },
+   {
+    "en": "wardrobe",
+    "ar": "خزانة ملابس"
+   },
+   {
+    "en": "odd",
+    "ar": "غريب"
+   },
+   {
+    "en": "frightening",
+    "ar": "مخيف"
+   }
+  ]
+ },
+ "log": []
+}

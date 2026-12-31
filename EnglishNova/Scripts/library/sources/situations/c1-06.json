@@ -1,0 +1,158 @@
+{
+ "doc": {
+  "title": "The Announcement at Gate Forty",
+  "titleAr": "إعلان البوابة الأربعين",
+  "lines": [
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "Ladies and gentlemen, we find ourselves in the fortunate position of having more passengers than seats.",
+    "ar": "سيداتي سادتي، نجد أنفسنا في وضع سعيد: الركاب أكثر من المقاعد."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Fortunate for whom, I wonder.",
+    "ar": "سعيد لمن يا ترى؟"
+   },
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "We are looking for three volunteers to travel tomorrow morning, in return for a hotel and two hundred euros.",
+    "ar": "نبحث عن ثلاثة متطوعين يسافرون صباح الغد، مقابل فندق ومئتي يورو."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Two hundred? They must have been at this for a while. Watch: nobody will move.",
+    "ar": "مئتان؟ لا بد أنهم متمرسون في هذا. راقبي: لن يتحرك أحد."
+   },
+   {
+    "speaker": "E",
+    "voice": "uk-female",
+    "text": "I've got nowhere to be until Thursday.",
+    "ar": "ليس عندي ما أذهب إليه حتى الخميس."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Then sit down and wait. It'll be four hundred in ten minutes.",
+    "ar": "فاجلسي وانتظري. ستصبح أربعمئة بعد عشر دقائق."
+   },
+   {
+    "speaker": "E",
+    "voice": "uk-female",
+    "text": "And if somebody else gets up first?",
+    "ar": "وإن قام غيري أولًا؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "That's the game. They're counting on you to ask yourself that.",
+    "ar": "هذه هي اللعبة. هم يعولون على أن تسألي نفسك هذا السؤال."
+   },
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "We can now offer three hundred and fifty euros.",
+    "ar": "نستطيع الآن أن نعرض ثلاثمئة وخمسين يورو."
+   },
+   {
+    "speaker": "E",
+    "voice": "uk-female",
+    "text": "There's a woman over there crying into her phone. I think she's going to be the one they leave behind.",
+    "ar": "هناك امرأة تبكي في هاتفها. أظنها هي التي سيتركونها."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Statistically, somebody will be.",
+    "ar": "إحصائيًا، سيكون هناك أحد."
+   },
+   {
+    "speaker": "E",
+    "voice": "uk-female",
+    "text": "Excuse me! I'll take tomorrow. No, three hundred and fifty is fine.",
+    "ar": "عفوًا! سآخذ رحلة الغد. لا، ثلاثمئة وخمسون تكفي."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "You'd have had five hundred if you'd waited.",
+    "ar": "كنتِ ستحصلين على خمسمئة لو انتظرتِ."
+   },
+   {
+    "speaker": "E",
+    "voice": "uk-female",
+    "text": "I know. I heard you the first time.",
+    "ar": "أعرف. سمعتك من المرة الأولى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does the man see the situation?",
+    "choices": [
+     "As a game to be won",
+     "As a tragedy for the passengers",
+     "As a mistake by the pilot"
+    ],
+    "answer": "As a game to be won",
+    "why": "يراها لعبة ومساومة."
+   },
+   {
+    "q": "Why does the woman accept less than she could get?",
+    "choices": [
+     "Someone else needs the seat more",
+     "She misunderstood the offer",
+     "She is afraid of the hotel"
+    ],
+    "answer": "Someone else needs the seat more",
+    "why": "رأت امرأة تبكي."
+   },
+   {
+    "q": "What is ironic about \"the fortunate position\"?",
+    "choices": [
+     "It is bad news put cheerfully",
+     "It is said in a foreign language",
+     "It refers to the best seats"
+    ],
+    "answer": "It is bad news put cheerfully",
+    "why": "خبر سيئ بعبارة مرحة."
+   },
+   {
+    "q": "What does her last sentence convey?",
+    "choices": [
+     "His advice wasn't what mattered",
+     "She is hard of hearing",
+     "She regrets her decision"
+    ],
+    "answer": "His advice wasn't what mattered",
+    "why": "سمعت نصيحته ولم تكن هي المهمة."
+   }
+  ],
+  "words": [
+   {
+    "en": "fortunate",
+    "ar": "محظوظ"
+   },
+   {
+    "en": "in return for",
+    "ar": "مقابل"
+   },
+   {
+    "en": "counting on",
+    "ar": "يعول على"
+   },
+   {
+    "en": "volunteers",
+    "ar": "متطوعون"
+   },
+   {
+    "en": "statistically",
+    "ar": "إحصائيًا"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

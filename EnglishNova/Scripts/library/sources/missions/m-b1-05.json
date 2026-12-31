@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Give Bad News Gently",
+  "titleAr": "انقل خبرًا سيئًا بلطف",
+  "area": "work",
+  "goals": [
+   "قل الخبر بوضوح ومبكرًا.",
+   "اذكر السبب الحقيقي دون لوم.",
+   "اذكر ما سيبقى من عملها."
+  ],
+  "phrases": [
+   {
+    "en": "I'm afraid",
+    "ar": "يؤسفني أن"
+   },
+   {
+    "en": "The reason is",
+    "ar": "السبب هو"
+   },
+   {
+    "en": "It isn't because of",
+    "ar": "ليس بسبب"
+   },
+   {
+    "en": "What we can keep is",
+    "ar": "ما نستطيع أن نحتفظ به هو"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, it is, and I'm afraid it isn't good news. They've decided to stop it.",
+    "ar": "نعم، ويؤسفني أن الخبر ليس جيدًا. قرروا إيقافه."
+   },
+   {
+    "en": "I wanted you to hear it from me and not in the meeting.",
+    "ar": "أردت أن تسمعيه مني لا في الاجتماع."
+   },
+   {
+    "en": "The reason is money. The budget was cut last night. It isn't because of your work.",
+    "ar": "السبب هو المال. خُفضت الميزانية ليلة أمس. ليس بسبب عملك."
+   },
+   {
+    "en": "What we can keep is your list of customers. The sales team asked for it already.",
+    "ar": "ما نستطيع أن نحتفظ به هو قائمة العملاء. طلبها فريق المبيعات من قبل."
+   },
+   {
+    "en": "Take a break if you need one. I'll answer the emails this morning.",
+    "ar": "خذي استراحة إن احتجتِ. سأرد أنا على الرسائل هذا الصباح."
+   }
+  ],
+  "situation": "زميلتك عملت شهرًا على فكرة، والمدير قرر أن يوقفها. طلب منك أن تخبرها.",
+  "role": "You are the colleague. You worked on the idea for a month. Ask why, and then ask if any of the work can be saved.",
+  "opening": {
+   "en": "You look serious. Is it about my project?",
+   "ar": "تبدو جادًا. هل الأمر عن مشروعي؟"
+  }
+ },
+ "log": []
+}

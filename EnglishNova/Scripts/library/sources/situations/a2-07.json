@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "Pharmacy Instructions",
+  "titleAr": "تعليمات الصيدلية",
+  "lines": [
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "Mr. Nolan? This is for your cough, and this one is for the fever.",
+    "ar": "السيد نولان؟ هذا للسعال، وهذا للحمى."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "How often do I take them?",
+    "ar": "كم مرة آخذهما؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "The syrup, three times a day, after food. The tablets, only when you have a fever.",
+    "ar": "الشراب ثلاث مرات يوميًا بعد الطعام. والأقراص حين تكون عندك حمى فقط."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "Never more than four tablets in one day, please.",
+    "ar": "ولا تزد أبدًا على أربعة أقراص في اليوم من فضلك."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "I can't see the small letters on the bottle.",
+    "ar": "لا أستطيع أن أرى الحروف الصغيرة على الزجاجة."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "No problem. I'll put a rubber band on the syrup, and nothing on the tablets.",
+    "ar": "لا مشكلة. سأضع رباطًا مطاطيًا على الشراب، ولا شيء على الأقراص."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "That's clever. Can I drive after the syrup?",
+    "ar": "فكرة ذكية. هل أستطيع أن أقود بعد الشراب؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "Better not. It makes some people sleepy.",
+    "ar": "الأفضل ألا تفعل. فهو يسبب النعاس لبعض الناس."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-female",
+    "text": "If you still have the fever after three days, see your doctor.",
+    "ar": "إن بقيت الحمى بعد ثلاثة أيام فراجع طبيبك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Mr. Nolan has no fever today. What does he take?",
+    "choices": [
+     "Only the syrup",
+     "Only the tablets",
+     "Both of them"
+    ],
+    "answer": "Only the syrup",
+    "why": "الأقراص للحمى فقط."
+   },
+   {
+    "q": "What is the rubber band for?",
+    "choices": [
+     "To know the bottle by touch",
+     "To close the bottle well",
+     "To count the tablets"
+    ],
+    "answer": "To know the bottle by touch",
+    "why": "يميز الزجاجة باللمس."
+   },
+   {
+    "q": "Why shouldn't he drive?",
+    "choices": [
+     "He may feel sleepy",
+     "He can't see the road",
+     "He has a fever"
+    ],
+    "answer": "He may feel sleepy",
+    "why": "قد يسبب النعاس."
+   },
+   {
+    "q": "He took the medicine on Monday and still has a fever on Thursday. What does he do?",
+    "choices": [
+     "Goes to the doctor",
+     "Takes five tablets",
+     "Stops eating"
+    ],
+    "answer": "Goes to the doctor",
+    "why": "مرت ثلاثة أيام."
+   }
+  ],
+  "words": [
+   {
+    "en": "cough",
+    "ar": "سعال"
+   },
+   {
+    "en": "fever",
+    "ar": "حمى"
+   },
+   {
+    "en": "tablets",
+    "ar": "أقراص"
+   },
+   {
+    "en": "sleepy",
+    "ar": "ناعس"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

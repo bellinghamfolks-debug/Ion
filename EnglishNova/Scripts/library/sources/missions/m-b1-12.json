@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Plan a Trip on a Budget",
+  "titleAr": "خطط لرحلة بميزانية محدودة",
+  "area": "travel",
+  "goals": [
+   "اذكر ما يريده كل واحد والميزانية.",
+   "اقترح حلًا يجمع بين الرغبات.",
+   "وزع المهام."
+  ],
+  "phrases": [
+   {
+    "en": "The thing is",
+    "ar": "المسألة هي"
+   },
+   {
+    "en": "Why don't we",
+    "ar": "لماذا لا"
+   },
+   {
+    "en": "That leaves us",
+    "ar": "يبقى لنا"
+   },
+   {
+    "en": "I'll book",
+    "ar": "سأحجز"
+   }
+  ],
+  "model": [
+   {
+    "en": "I'd love that. The thing is, Dana wants museums, and we've got three hundred each.",
+    "ar": "أحب ذلك. المسألة هي أن دانا تريد متاحف، ومع كل منا ثلاثمئة."
+   },
+   {
+    "en": "Why don't we choose a city by the sea? Two days each.",
+    "ar": "لماذا لا نختار مدينة على البحر؟ يومان لكل رغبة."
+   },
+   {
+    "en": "The night bus costs forty, so that leaves us enough for a proper dinner.",
+    "ar": "حافلة الليل بأربعين، وهكذا يبقى لنا ما يكفي لعشاء محترم."
+   },
+   {
+    "en": "I'll book the bus if you find us a place to stay near the beach.",
+    "ar": "سأحجز الحافلة إن وجدت لنا سكنًا قرب الشاطئ."
+   },
+   {
+    "en": "And Dana can choose one museum. One!",
+    "ar": "وتستطيع دانا أن تختار متحفًا واحدًا. واحدًا!"
+   }
+  ],
+  "situation": "ثلاثة أصدقاء يريدون السفر أربعة أيام، والمال قليل، وكل واحد يريد شيئًا مختلفًا.",
+  "role": "You are a friend who wants the beach. Another friend, Dana, wants museums. You have three hundred dollars each. Disagree at first.",
+  "opening": {
+   "en": "The beach! Four days of doing nothing. Agreed?",
+   "ar": "الشاطئ! أربعة أيام بلا أي عمل. اتفقنا؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "The Weak Vowel Everywhere",
+  "titleAr": "الحركة الضعيفة في كل مكان",
+  "sentences": [
+   {
+    "en": "I'd like a cup of tea for the teacher.",
+    "ar": "أريد كوب شاي للمعلمة."
+   },
+   {
+    "en": "Come to the back of the bus.",
+    "ar": "تعال إلى آخر الحافلة."
+   },
+   {
+    "en": "It was a lot of fun for the family.",
+    "ar": "كان ممتعًا جدًا للعائلة."
+   },
+   {
+    "en": "Can you give a message to Amanda?",
+    "ar": "هل تعطي رسالة لأماندا؟"
+   },
+   {
+    "en": "He's from a town at the end of the line.",
+    "ar": "هو من بلدة في آخر الخط."
+   },
+   {
+    "en": "The number of people is about a hundred.",
+    "ar": "عدد الناس نحو مئة."
+   },
+   {
+    "en": "We were at the station as early as possible.",
+    "ar": "كنا في المحطة في أبكر وقت ممكن."
+   },
+   {
+    "en": "There are some bananas and a banana cake.",
+    "ar": "يوجد بعض الموز وكعكة موز."
+   }
+  ],
+  "adviceAr": "الكلمات الصغيرة مثل to و of و a و for تُنطق قصيرة رخوة، وكأنها همهمة. أعطِ القوة للكلمات المهمة فقط."
+ },
+ "log": []
+}

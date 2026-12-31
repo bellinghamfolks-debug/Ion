@@ -1,0 +1,200 @@
+@s-01|P at the Start of a Word|الصوت P في أول الكلمة
+I: ضع كفك أمام فمك. مع P تخرج نفخة هواء تشعر بها، ومع B لا تكاد تشعر بها. الحلق صامت مع P.
+E: Please pass the pepper. | من فضلك ناولني الفلفل.
+E: Peter paid for the parking. | دفع بيتر ثمن موقف السيارة.
+E: The post office opens at ten past eight. | يفتح مكتب البريد في الثامنة وعشر دقائق.
+E: I put the purple pen in my pocket. | وضعت القلم البنفسجي في جيبي.
+E: Can you park a little closer to the pump? | هل توقف السيارة أقرب قليلًا إلى المضخة؟
+E: My passport is in the pink pouch. | جواز سفري في الحقيبة الوردية الصغيرة.
+E: People usually pay by phone here. | يدفع الناس هنا بالهاتف عادة.
+E: Pack a pillow for the plane. | خذ معك وسادة للطائرة.
+@s-02|P and B in the Same Sentence|الصوتان P و B في جملة واحدة
+I: انتقل بين النفخة والاهتزاز ببطء أولًا. إن بدت الكلمتان متشابهتين فبالغ في النفخة مع P.
+E: The baker put the bread on a big plate. | وضع الخباز الخبز في طبق كبير.
+E: Is the bag in the back or on the park bench? | هل الحقيبة في الخلف أم على مقعد الحديقة؟
+E: Bill will pay the bill by post. | سيدفع بيل الفاتورة بالبريد.
+E: The puppy is behind the piano. | الجرو خلف البيانو.
+E: I bought a pair of brown boots and a purse. | اشتريت حذاء بنيًا طويلًا ومحفظة.
+E: Please bring back my blue pencil. | أعد إليّ قلمي الأزرق من فضلك.
+E: Both boxes are packed and paid for. | الصندوقان معبآن ومدفوع ثمنهما.
+E: The bus stops beside the police station. | تقف الحافلة بجانب مركز الشرطة.
+@s-03|V Is Not F|الصوت V ليس F
+I: الأسنان العليا على الشفة السفلى في الصوتين. مع V اجعل الحلق يهتز، والمس حنجرتك لتتأكد.
+E: The view from the village is very nice. | المنظر من القرية جميل جدًا.
+E: I have five fresh vegetables in the van. | معي خمسة أنواع من الخضار الطازجة في الشاحنة.
+E: Leave the van in front of my father-in-law's cave. | اترك الشاحنة أمام كهف حماي.
+E: We've never visited the valley. | لم نزر الوادي قط.
+E: She drives over the river every evening. | تعبر النهر بسيارتها كل مساء.
+E: Save your voice for the interview. | وفّر صوتك للمقابلة.
+E: Is it safe to leave the oven on? | هل من الآمن أن نترك الفرن مشتعلًا؟
+E: The first five visitors have arrived. | وصل أول خمسة زوار.
+@s-04|TH in Think|الصوت TH كما في think
+I: طرف اللسان بين الأسنان، والهواء يخرج بلا اهتزاز، مثل الثاء العربية تمامًا. احذر أن تقول S.
+E: I think the bath is on the third floor. | أظن أن الحمّام في الطابق الثالث.
+E: Thank you for the birthday card. | شكرًا على بطاقة عيد الميلاد.
+E: Both of my brothers have healthy teeth. | أسنان أخويّ كليهما سليمة.
+E: The path is three thousand steps long. | طول الممر ثلاثة آلاف خطوة.
+E: It's worth thinking about something else. | يستحق الأمر أن نفكر في شيء آخر.
+E: Thursday is the tenth of the month. | الخميس هو العاشر من الشهر.
+E: Beth is thirsty after the math test. | بيث عطشى بعد اختبار الرياضيات.
+E: He threw the thin book on the cloth. | رمى الكتاب الرفيع على القماش.
+@s-05|TH in This|الصوت TH كما في this
+I: طرف اللسان بين الأسنان مع اهتزاز الحلق، مثل الذال العربية. لا تقل Z ولا D.
+E: This is the weather that my mother loves. | هذا هو الطقس الذي تحبه أمي.
+E: They'd rather go there together. | يفضلون أن يذهبوا إلى هناك معًا.
+E: Put these with the others over there. | ضع هذه مع الأخرى هناك.
+E: My father breathes slowly before he answers. | يتنفس أبي ببطء قبل أن يجيب.
+E: Is that leather, or is it something other than leather? | هل هذا جلد أم شيء آخر غير الجلد؟
+E: Then the brothers changed their clothes. | ثم غيّر الإخوة ملابسهم.
+E: I don't want either of them. | لا أريد أيًا منهما.
+E: The baby can bathe in this. | يمكن للرضيع أن يستحم في هذا.
+@s-06|Short I and Long EE|الصوتان ship و sheep
+I: مع الصوت القصير أرخِ فمك وقصّر. ومع الطويل ابتسم وشد شفتيك وأطل الصوت. الفرق في شكل الفم لا في الطول وحده.
+E: Please sit in this seat. | من فضلك اجلس في هذا المقعد.
+E: The ship is full of sheep. | السفينة مليئة بالخراف.
+E: Did he leave or does he live here? | هل رحل أم يسكن هنا؟
+E: Fill this glass and feel how cold it is. | املأ هذه الكأس وتحسس كم هي باردة.
+E: These chips are cheap this week. | رقائق البطاطس هذه رخيصة هذا الأسبوع.
+E: She slipped while the baby was asleep. | انزلقت بينما كان الرضيع نائمًا.
+E: We need six clean sheets. | نحتاج إلى ست ملاءات نظيفة.
+E: The kid had to keep still. | كان على الطفل أن يبقى ساكنًا.
+@s-07|Pen or Pin|الصوتان pen و pin
+I: مع E افتح الفك قليلًا، ومع I القصيرة يكاد الفك لا ينفتح. ضع إصبعك تحت ذقنك وراقب الفرق.
+E: Is it a pen or a pin? | هل هو قلم أم دبوس؟
+E: Bill rang the bell ten times. | قرع بيل الجرس عشر مرات.
+E: I meant ten, not tin. | قصدت عشرة لا قصديرًا.
+E: Let me lift the left one. | دعني أرفع التي على اليسار.
+E: Ted hid his head in his hands. | أخفى تيد رأسه بين يديه.
+E: Send it to the center in the city. | أرسله إلى المركز في المدينة.
+E: She fell because the floor was still wet. | سقطت لأن الأرض كانت ما زالت مبللة.
+E: The desk is next to the window. | المكتب بجانب النافذة.
+@s-08|Cat, Cut, and Cot|الأصوات cat و cut و cot
+I: مع cat افتح فمك وابتسم، ومع cut أرخِ كل شيء وقصّر، ومع cot افتح فمك من الأسفل بلا ابتسامة.
+E: The cat cut its paw on a cot. | جرحت القطة مخلبها بسرير صغير.
+E: My uncle has a black truck. | عند عمي شاحنة سوداء.
+E: She ran much faster than I have ever run. | ركضت أسرع بكثير مما ركضت أنا في حياتي.
+E: I left my hat in the hut. | تركت قبعتي في الكوخ.
+E: Not much luck with the lock? | لم يحالفك الحظ مع القفل؟
+E: Stop at the bus stop, not at the bank. | توقف عند موقف الحافلات لا عند البنك.
+E: The lamp is on top of the box. | المصباح فوق الصندوق.
+E: Come and have some hot lunch. | تعال وتناول غداء ساخنًا.
+@s-09|The American R|الصوت R الأمريكي
+I: لا يضرب اللسان سقف الفم أبدًا كما في الراء العربية. ارفع وسط لسانك، وضم شفتيك قليلًا، وابدأ من صوت يشبه الواو.
+E: Rachel is reading in the other room. | راشيل تقرأ في الغرفة الأخرى.
+E: Turn right after the third red door. | انعطف يمينًا بعد الباب الأحمر الثالث.
+E: The river runs through the center. | يجري النهر عبر وسط المدينة.
+E: I'm very sorry that you're hurt. | آسف جدًا لأنك أصبت.
+E: Her purse is under the chair. | حقيبتها تحت الكرسي.
+E: We were there four hours early. | كنا هناك قبل الموعد بأربع ساعات.
+E: Every word she wrote was correct. | كل كلمة كتبتها كانت صحيحة.
+E: Harry works on a farm near the airport. | يعمل هاري في مزرعة قرب المطار.
+@s-10|NG Without a G|الصوت NG دون جيم
+I: الصوت كله من الأنف وأقصى اللسان مرفوع. في نهاية الكلمة لا تنطق كافًا ولا جيمًا قاهرية بعده.
+E: She's singing in the evening. | ستغني في المساء.
+E: The king is wearing the wrong ring. | يلبس الملك الخاتم الخطأ.
+E: Something is hanging from the ceiling. | هناك شيء يتدلى من السقف.
+E: Bring along everything you're selling. | أحضر معك كل ما تبيعه.
+E: He's hanging his coat on the wrong hook. | يعلق معطفه على الخطاف الخطأ.
+E: I was thinking of going swimming. | كنت أفكر في الذهاب للسباحة.
+E: Is anything missing this morning? | هل ينقص شيء هذا الصباح؟
+E: The young singer is feeling strong. | المغني الشاب يشعر بالقوة.
+@s-11|Three Consonants Together|ثلاثة سواكن متتالية
+I: لا تضف حركة بين السواكن ولا همزة قبلها. ابدأ بالسين طويلة ثم ادخل في الباقي: ssss-treet.
+E: The street is straight and strong. | الشارع مستقيم ومتين.
+E: Spread the butter with a small spoon. | افرد الزبدة بملعقة صغيرة.
+E: She asked for the next text. | طلبت النص التالي.
+E: Three students stopped at the stream. | توقف ثلاثة طلاب عند الجدول.
+E: He scratched the screen with a spring. | خدش الشاشة بنابض.
+E: My friend's desk is the smallest. | مكتب صديقي هو الأصغر.
+E: Split the price and spend less. | اقسم السعر وأنفق أقل.
+E: The strange sound starts at six. | يبدأ الصوت الغريب في السادسة.
+@s-12|Three Ways to Say -ed|ثلاث طرق لنطق ed
+I: بعد صوت صامت تُنطق T، وبعد صوت مهتز تُنطق D، وبعد T أو D تُنطق مقطعًا كاملًا. لا تضف حركة في الحالتين الأوليين.
+E: I washed the car and parked it. | غسلت السيارة وأوقفتها.
+E: She called me and played the message. | اتصلت بي وشغّلت الرسالة.
+E: We wanted a taxi, so we waited. | أردنا سيارة أجرة فانتظرنا.
+E: He laughed, stopped, and looked down. | ضحك وتوقف ونظر إلى الأسفل.
+E: They closed the shop and moved away. | أغلقوا المتجر وانتقلوا.
+E: I needed help, and she decided to stay. | احتجت إلى مساعدة فقررت أن تبقى.
+E: The rain stopped just as we arrived. | توقف المطر لحظة وصولنا.
+E: He fixed what I had started. | أصلح ما كنت قد بدأته.
+@s-13|Final S That Buzzes|حرف S الذي ينطق زايًا
+I: بعد صوت مهتز تُنطق S في آخر الكلمة زايًا، وبعد صوت صامت تُنطق سينًا. المس حنجرتك في آخر الكلمة.
+E: My friends' dogs live near the woods. | كلاب أصدقائي تعيش قرب الغابة.
+E: He needs keys for both rooms. | يحتاج إلى مفاتيح الغرفتين.
+E: The shops sell cups and books. | تبيع المتاجر أكوابًا وكتبًا.
+E: She washes the dishes and closes the boxes. | تغسل الصحون وتغلق الصناديق.
+E: These plays are always on Tuesdays. | هذه المسرحيات تُعرض دائمًا أيام الثلاثاء.
+E: Ana's bags are the green ones. | حقائب آنا هي الخضراء.
+E: It takes eight minutes and costs two dollars. | يستغرق ثماني دقائق ويكلف دولارين.
+E: The boys' shoes smell like wet leaves. | رائحة أحذية الأولاد كأوراق مبللة.
+@s-14|CH and SH|الصوتان CH و SH
+I: مع SH يجري الهواء بلا توقف كالشين. ومع CH تحبسه بتاء قصيرة ثم تطلقه. لا تخلط بين الاثنين في كلمة واحدة.
+E: She chose a cheap pair of shoes. | اختارت حذاء رخيصًا.
+E: Which dish does the chef wash first? | أي طبق يغسله الطاهي أولًا؟
+E: The children share a chair. | يتقاسم الأطفال كرسيًا.
+E: I should check the kitchen shelf. | ينبغي أن أتفقد رف المطبخ.
+E: Watch the fish near the beach. | راقب السمك قرب الشاطئ.
+E: Charlie shut the church door. | أغلق تشارلي باب الكنيسة.
+E: Such fresh cheese is rare. | جبن طازج كهذا نادر.
+E: The teacher should change the show. | ينبغي أن تغير المعلمة العرض.
+@s-15|The Weak Vowel Everywhere|الحركة الضعيفة في كل مكان
+I: الكلمات الصغيرة مثل to و of و a و for تُنطق قصيرة رخوة، وكأنها همهمة. أعطِ القوة للكلمات المهمة فقط.
+E: I'd like a cup of tea for the teacher. | أريد كوب شاي للمعلمة.
+E: Come to the back of the bus. | تعال إلى آخر الحافلة.
+E: It was a lot of fun for the family. | كان ممتعًا جدًا للعائلة.
+E: Can you give a message to Amanda? | هل تعطي رسالة لأماندا؟
+E: He's from a town at the end of the line. | هو من بلدة في آخر الخط.
+E: The number of people is about a hundred. | عدد الناس نحو مئة.
+E: We were at the station as early as possible. | كنا في المحطة في أبكر وقت ممكن.
+E: There are some bananas and a banana cake. | يوجد بعض الموز وكعكة موز.
+@s-16|W and V|الصوتان W و V
+I: مع W ضم الشفتين كقبلة ولا تلمس أسنانك شفتك. ومع V تلمس الأسنان الشفة ويهتز الحلق.
+E: We're very worried about the wet vest. | نحن قلقون جدًا بشأن السترة المبللة.
+E: Vera went west in a white van. | ذهبت فيرا غربًا في شاحنة بيضاء.
+E: Why is the vase on the wide window? | لماذا المزهرية على النافذة العريضة؟
+E: I want the vegetable one, with water. | أريد التي بالخضار، مع الماء.
+E: Will Victor visit us on Wednesday? | هل سيزورنا فيكتور يوم الأربعاء؟
+E: The voice on the wire was very weak. | كان الصوت على الخط ضعيفًا جدًا.
+E: Everyone waved as we drove away. | لوّح لنا الجميع ونحن نبتعد بالسيارة.
+E: The village well is very wide. | بئر القرية واسعة جدًا.
+@s-17|The Dark L at the End|اللام المفخمة في آخر الكلمة
+I: في آخر الكلمة ارفع مؤخرة اللسان فيبدو الصوت أعمق، أقرب إلى لام «والله» بعد الفتح. في أولها تبقى اللام خفيفة.
+E: Call me when the school bell rings. | اتصل بي حين يرن جرس المدرسة.
+E: The small table is full. | الطاولة الصغيرة ممتلئة.
+E: I'll fill the bottle at the well. | سأملأ الزجاجة من البئر.
+E: Tell Paul that the milk is cold. | قل لبول إن الحليب بارد.
+E: The little girl fell off the wall. | سقطت البنت الصغيرة من على الجدار.
+E: Our hotel is still a mile away. | ما زال فندقنا على بعد ميل.
+E: Help yourself to a bowl of noodles. | تفضل طبقًا من المعكرونة.
+E: Will the hospital mail the bill? | هل سيرسل المستشفى الفاتورة بالبريد؟
+@s-18|Not and Note: O and OH|الصوتان not و note
+I: في note يتحرك الفم: يبدأ مفتوحًا وينتهي بشفتين مضمومتين. وفي not يبقى ثابتًا مفتوحًا.
+E: I did not get the note. | لم تصلني الورقة.
+E: Tom's phone is in the other coat. | هاتف توم في المعطف الآخر.
+E: John's boat is close to the rocks. | قارب جون قريب من الصخور.
+E: Go home and lock the shop. | اذهب إلى البيت وأقفل المتجر.
+E: The road was blocked by snow. | أُغلق الطريق بالثلج.
+E: I hope the coffee isn't too cold. | أرجو ألا تكون القهوة باردة جدًا.
+E: Nobody knows what Rob wrote. | لا أحد يعرف ما كتبه روب.
+E: Both doctors spoke on the phone. | تكلم الطبيبان كلاهما في الهاتف.
+@s-19|Stress That Changes the Word|نبر يغير الكلمة
+I: كلمات مثل record و present تُنبر في أولها حين تكون اسمًا، وفي آخرها حين تكون فعلًا. أطل المقطع المنبور وارفع صوتك فيه.
+E: The band will record a new record. | ستسجل الفرقة أسطوانة جديدة.
+E: She'll present the present after dinner. | ستقدم الهدية بعد العشاء.
+E: They object to that strange object. | يعترضون على ذلك الشيء الغريب.
+E: Exports rose, so we'll export more. | ارتفعت الصادرات، فسنصدّر أكثر.
+E: Don't desert me in the desert. | لا تتركني في الصحراء.
+E: Read the contract before the pipes contract. | اقرأ العقد قبل أن تنكمش الأنابيب.
+E: His progress was slow, but we progress every day. | كان تقدمه بطيئًا، لكننا نتقدم كل يوم.
+E: Sign the permit, and they'll permit you to build. | وقّع التصريح وسيسمحون لك بالبناء.
+@s-20|Joining Words Together|وصل الكلمات بعضها ببعض
+I: إن انتهت كلمة بساكن وبدأت التالية بحركة فانقل الساكن إليها. لا تضع همزة بينهما. ابدأ بجزأين ثم قل الجملة كلها.
+E: Pick it up and put it on. | التقطه والبسه.
+E: Turn off all the lights at eight. | أطفئ كل الأضواء في الثامنة.
+E: An old aunt of ours is ill. | عمة لنا كبيرة في السن مريضة.
+E: I'll ask Anna in an hour. | سأسأل آنا بعد ساعة.
+E: Is it all over already? | هل انتهى كل شيء من الآن؟
+E: Hold on, I've lost an earring. | انتظر، فقدت قرطًا.
+E: Leave it open until Eric arrives. | اتركه مفتوحًا حتى يصل إريك.
+E: Half an orange is enough. | نصف برتقالة يكفي.

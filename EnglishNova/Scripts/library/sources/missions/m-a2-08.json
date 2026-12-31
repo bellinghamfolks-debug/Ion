@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Describe Your Neighborhood",
+  "titleAr": "صف حيّك",
+  "area": "home",
+  "goals": [
+   "اذكر شيئين تحبهما.",
+   "اذكر عيبًا بصدق.",
+   "قل هل يناسبها ولماذا."
+  ],
+  "phrases": [
+   {
+    "en": "The best thing is",
+    "ar": "أفضل ما فيه"
+   },
+   {
+    "en": "There's a … near",
+    "ar": "يوجد … قرب"
+   },
+   {
+    "en": "The only problem is",
+    "ar": "المشكلة الوحيدة"
+   },
+   {
+    "en": "It's good for",
+    "ar": "هو مناسب لـ"
+   }
+  ],
+  "model": [
+   {
+    "en": "The best thing is the park. You can hear birds in the morning.",
+    "ar": "أفضل ما فيه الحديقة. تسمعين الطيور في الصباح."
+   },
+   {
+    "en": "The bus stops at the corner, so you don't need a car.",
+    "ar": "تقف الحافلة عند الزاوية، فلا تحتاجين إلى سيارة."
+   },
+   {
+    "en": "The only problem is Friday night. The café plays loud music.",
+    "ar": "المشكلة الوحيدة ليلة الجمعة. المقهى يشغل موسيقى عالية."
+   },
+   {
+    "en": "It's good for a family, I think, but choose a room at the back.",
+    "ar": "أظنه مناسبًا للعائلة، لكن اختاري غرفة في الخلف."
+   }
+  ],
+  "situation": "صديقة تفكر في الانتقال إلى حيّك وتسألك عنه.",
+  "role": "You are thinking of moving to the learner's neighborhood. You have a small child and no car. Ask about noise at night.",
+  "opening": {
+   "en": "What's it like to live in your area?",
+   "ar": "كيف هو العيش في منطقتك؟"
+  }
+ },
+ "log": []
+}

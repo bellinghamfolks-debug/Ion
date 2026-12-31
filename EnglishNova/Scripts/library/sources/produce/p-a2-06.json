@@ -1,0 +1,223 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Food and cooking",
+  "titleAr": "الطبخ والطعام",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: قطّع البصل قطعًا صغيرة.",
+    "given": "",
+    "answers": [
+     "Cut the onion into small pieces.",
+     "Chop the onion into small pieces.",
+     "Cut the onions into small pieces.",
+     "Chop the onions into small pieces."
+    ],
+    "why": "النتيجة بعد into."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How ____ salt do you need?",
+    "answers": [
+     "much"
+    ],
+    "why": "salt لا تُعدّ."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The rice need twenty minutes.",
+    "answers": [
+     "The rice needs twenty minutes."
+    ],
+    "why": "مفرد غائب."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك مضيفك: Would you like some more? وأنت شبعان",
+    "given": "",
+    "answers": [
+     "No, thank you. I'm full.",
+     "No, thanks. I'm full.",
+     "It was delicious, but I'm full.",
+     "Thank you, but I'm full.",
+     "No, thank you. It was delicious."
+    ],
+    "why": "شكر ثم سبب."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ before",
+    "given": "Wash the grapes. Then eat them.",
+    "answers": [
+     "Wash the grapes before you eat them.",
+     "Before you eat the grapes, wash them.",
+     "Wash the grapes before eating them."
+    ],
+    "why": "ترتيب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: رائحته لذيذة!",
+    "given": "",
+    "answers": [
+     "It smells delicious!",
+     "It smells delicious.",
+     "That smells delicious!",
+     "It smells good!",
+     "It smells great!"
+    ],
+    "why": "بعد smell صفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Can you pass me the salt to me?",
+    "answers": [
+     "Can you pass me the salt?",
+     "Can you pass the salt to me?"
+    ],
+    "why": "الشخص مرة واحدة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة boil",
+    "given": "Add the pasta when the water is ____.",
+    "answers": [
+     "boiling"
+    ],
+    "why": "صفة للماء الآن."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل Don't use more than بـ only",
+    "given": "Don't use more than one egg.",
+    "answers": [
+     "Use only one egg.",
+     "Only use one egg."
+    ],
+    "why": "only فقط."
+   },
+   {
+    "kind": "say",
+    "ask": "ضيفك نباتي. اسأله هل يأكل البيض",
+    "given": "",
+    "answers": [
+     "Do you eat eggs?"
+    ],
+    "why": "سؤال مباشر ولطيف."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: نفد الخبز. وابدأ بـ We",
+    "given": "",
+    "answers": [
+     "We've run out of bread.",
+     "We're out of bread.",
+     "We ran out of bread.",
+     "We have run out of bread.",
+     "We are out of bread."
+    ],
+    "why": "نفد ما عندنا: run out of."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This soup has too many salt.",
+    "answers": [
+     "This soup has too much salt.",
+     "There is too much salt in this soup."
+    ],
+    "why": "too much مع ما لا يُعدّ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The cake tastes ____ lemon.",
+    "answers": [
+     "like",
+     "of"
+    ],
+    "why": "طعمه كطعم."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They make this cheese in Turkey.",
+    "answers": [
+     "This cheese is made in Turkey."
+    ],
+    "why": "المهم الجبن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أطبخ هذا من قبل قط.",
+    "given": "",
+    "answers": [
+     "I've never cooked this before.",
+     "I have never cooked this before.",
+     "I've never made this before.",
+     "I have never made this before."
+    ],
+    "why": "تجربة بـ never."
+   },
+   {
+    "kind": "say",
+    "ask": "احترق الأرز. اعترف لضيوفك",
+    "given": "",
+    "answers": [
+     "Sorry, I burned the rice.",
+     "I'm sorry, I burned the rice.",
+     "I'm afraid I burned the rice.",
+     "I burned the rice, sorry.",
+     "Sorry, the rice is burned.",
+     "Sorry, I've burned the rice."
+    ],
+    "why": "burn ثم burned."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My aunt cooks good.",
+    "answers": [
+     "My aunt cooks well.",
+     "My aunt is a good cook."
+    ],
+    "why": "well مع الفعل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Turn ____ the oven when you finish.",
+    "answers": [
+     "off"
+    ],
+    "why": "أطفئ."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف الترتيب بـ after",
+    "given": "I put the bread in the oven. First I washed my hands.",
+    "answers": [
+     "I put the bread in the oven after I washed my hands.",
+     "After I washed my hands, I put the bread in the oven.",
+     "I put the bread in the oven after washing my hands."
+    ],
+    "why": "الأسبق بعد after."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل هذا حار أم حلو؟ (الطعم)",
+    "given": "",
+    "answers": [
+     "Is this spicy or sweet?",
+     "Is it spicy or sweet?"
+    ],
+    "why": "spicy للطعم الحار وhot للسخونة."
+   }
+  ]
+ },
+ "log": []
+}

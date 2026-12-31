@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Tell a Funny Travel Story",
+  "titleAr": "احكِ موقفًا طريفًا في السفر",
+  "area": "stories",
+  "goals": [
+   "ابدأ بالمكان والزمان.",
+   "احكِ ما حدث بالترتيب.",
+   "اختم بما قاله الناس أو بما تعلمته."
+  ],
+  "phrases": [
+   {
+    "en": "Last summer",
+    "ar": "الصيف الماضي"
+   },
+   {
+    "en": "Suddenly",
+    "ar": "فجأة"
+   },
+   {
+    "en": "I thought",
+    "ar": "ظننت"
+   },
+   {
+    "en": "In the end",
+    "ar": "في النهاية"
+   }
+  ],
+  "model": [
+   {
+    "en": "Last summer I was in Istanbul, and I was very hungry.",
+    "ar": "كنت الصيف الماضي في إسطنبول، وكنت جائعًا جدًا."
+   },
+   {
+    "en": "I saw a table with food outside a house, so I sat down and ate.",
+    "ar": "رأيت طاولة عليها طعام أمام بيت، فجلست وأكلت."
+   },
+   {
+    "en": "I thought it was a restaurant!",
+    "ar": "ظننته مطعمًا!"
+   },
+   {
+    "en": "Suddenly a whole family came out and looked at me.",
+    "ar": "وفجأة خرجت عائلة كاملة ونظرت إليّ."
+   },
+   {
+    "en": "In the end they laughed, gave me tea, and didn't take any money.",
+    "ar": "في النهاية ضحكوا وقدموا لي الشاي ولم يأخذوا مالًا."
+   }
+  ],
+  "situation": "أصدقاؤك يحكون مواقف من السفر، وجاء دورك.",
+  "role": "You are a friend at dinner. React with surprise, and ask \"What did you do then?\" in the middle of the story.",
+  "opening": {
+   "en": "Your turn! What happened on your last trip?",
+   "ar": "دورك! ماذا حدث في رحلتك الأخيرة؟"
+  }
+ },
+ "log": []
+}

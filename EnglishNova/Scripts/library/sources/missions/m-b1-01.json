@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Complain Without Shouting",
+  "titleAr": "اشتكِ بهدوء",
+  "area": "shopping",
+  "goals": [
+   "اشرح ما حدث ومتى، دون غضب.",
+   "ارفض العرض الأول وقل لماذا لا يكفي.",
+   "قل بالضبط ماذا تريد ومتى."
+  ],
+  "phrases": [
+   {
+    "en": "This is the second time",
+    "ar": "هذه المرة الثانية"
+   },
+   {
+    "en": "I appreciate that, but",
+    "ar": "أقدّر ذلك، لكن"
+   },
+   {
+    "en": "What I'd like is",
+    "ar": "ما أريده هو"
+   },
+   {
+    "en": "by the end of the week",
+    "ar": "قبل نهاية الأسبوع"
+   }
+  ],
+  "model": [
+   {
+    "en": "Thank you, but let me explain first. I ordered a pair of shoes, and I got two left ones.",
+    "ar": "شكرًا، لكن دعني أشرح أولًا. طلبت حذاء فوصلتني فردتان لليسار."
+   },
+   {
+    "en": "I sent them back, and yesterday two more left shoes arrived. This is the second time.",
+    "ar": "أعدتهما، ووصلتني أمس فردتان أخريان لليسار. هذه المرة الثانية."
+   },
+   {
+    "en": "I appreciate that, but a discount doesn't help me walk.",
+    "ar": "أقدّر ذلك، لكن الخصم لا يساعدني على المشي."
+   },
+   {
+    "en": "What I'd like is one correct pair by the end of the week, and a label so I don't pay to return these.",
+    "ar": "ما أريده هو حذاء صحيح قبل نهاية الأسبوع، وملصق شحن كي لا أدفع لإعادة هذين."
+   },
+   {
+    "en": "If that isn't possible, please refund the full amount today.",
+    "ar": "وإن لم يكن ذلك ممكنًا فأعيدوا المبلغ كاملًا اليوم من فضلكم."
+   }
+  ],
+  "situation": "طلبت حذاء عبر الإنترنت، ووصلتك فردتان لليسار، وهذه المرة الثانية.",
+  "role": "You work in customer service. You begin by offering a ten percent coupon. Give a refund or a fast replacement only if the customer explains clearly what they want.",
+  "opening": {
+   "en": "Thanks for calling. I can offer you ten percent off your next order.",
+   "ar": "شكرًا لاتصالك. أستطيع أن أقدم لك خصم عشرة بالمئة على طلبك القادم."
+  }
+ },
+ "log": []
+}

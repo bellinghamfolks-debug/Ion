@@ -1,0 +1,110 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The Teacher Who Made Mistakes",
+  "titleAr": "المعلم الذي يخطئ",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Mr. Aslan was the only teacher in our school who made mistakes. He made them every day, on the board, in front of everyone. \"Seven times eight is fifty-four,\" he wrote, and then he waited.",
+    "ar": "كان السيد أصلان المعلم الوحيد في مدرستنا الذي يخطئ. كان يخطئ كل يوم على السبورة أمام الجميع. كتب: «سبعة في ثمانية تساوي أربعة وخمسين»، ثم انتظر."
+   },
+   {
+    "text": "At first nobody said anything. We thought that he was tired, or old. Then a girl called Mina put up her hand. \"It's fifty-six, sir.\" He looked at the board for a long time. \"How do you know?\" he asked. She explained. He thanked her and corrected it.",
+    "ar": "في البداية لم يقل أحد شيئًا. ظننا أنه متعب أو كبير في السن. ثم رفعت بنت اسمها مينا يدها: «إنها ستة وخمسون يا أستاذ». نظر إلى السبورة طويلًا وسأل: «كيف عرفتِ؟» فشرحت. شكرها وصحح الرقم."
+   },
+   {
+    "text": "After that we watched him like cats. We checked every date, every spelling, every sum. Sometimes there was a mistake, and sometimes there wasn't, and he always asked the same question: how do you know? It wasn't enough to say that the book said so.",
+    "ar": "بعد ذلك صرنا نراقبه كالقطط. تحققنا من كل تاريخ وكل تهجئة وكل عملية جمع. أحيانًا يكون هناك خطأ وأحيانًا لا، وكان يسأل دائمًا السؤال نفسه: كيف عرفتم؟ ولم يكن يكفي أن نقول إن الكتاب ذكر ذلك."
+   },
+   {
+    "text": "In June, on the last day, Mina asked him if he had done it on purpose. He seemed surprised. \"Done what?\" he said.",
+    "ar": "في يونيو، في اليوم الأخير، سألته مينا إن كان يفعل ذلك عمدًا. بدا مندهشًا وقال: «أفعل ماذا؟»"
+   },
+   {
+    "text": "Mina is a judge now. She says that she still doesn't know the answer, and that this was probably the last lesson.",
+    "ar": "مينا قاضية الآن. تقول إنها ما زالت لا تعرف الجواب، وإن هذا على الأرجح كان الدرس الأخير."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did the mistakes teach the students?",
+    "choices": [
+     "To check and to explain",
+     "To be afraid of numbers",
+     "To laugh at teachers"
+    ],
+    "answer": "To check and to explain",
+    "why": "يتحققون ويثبتون.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why is a judge a good job for Mina in this story?",
+    "choices": [
+     "She learned to ask for proof",
+     "She was good at sums",
+     "She liked the board"
+    ],
+    "answer": "She learned to ask for proof",
+    "why": "كيف عرفتِ؟ سؤال القاضي.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"We watched him like cats\" means very ____.",
+    "choices": [
+     "carefully",
+     "lazily",
+     "loudly"
+    ],
+    "answer": "carefully",
+    "why": "بانتباه شديد.",
+    "kind": "word"
+   },
+   {
+    "q": "\"Done what?\" is probably ____.",
+    "choices": [
+     "playful",
+     "rude",
+     "sad"
+    ],
+    "answer": "playful",
+    "why": "يترك الأمر لغزًا.",
+    "kind": "tone"
+   },
+   {
+    "q": "What answer did he not accept?",
+    "choices": [
+     "\"The book says so.\"",
+     "\"It's fifty-six.\"",
+     "\"I don't know.\""
+    ],
+    "answer": "\"The book says so.\"",
+    "why": "لا يكفي أن الكتاب ذكره.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "corrected",
+    "ar": "صحّح"
+   },
+   {
+    "en": "explained",
+    "ar": "شرح"
+   },
+   {
+    "en": "surprised",
+    "ar": "مندهش"
+   },
+   {
+    "en": "judge",
+    "ar": "قاضٍ"
+   },
+   {
+    "en": "on purpose",
+    "ar": "عمدًا"
+   }
+  ]
+ },
+ "log": []
+}

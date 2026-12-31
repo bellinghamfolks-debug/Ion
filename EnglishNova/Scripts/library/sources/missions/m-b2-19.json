@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Compare Two Offers",
+  "titleAr": "قارن بين عرضين",
+  "area": "work",
+  "goals": [
+   "قارن بينهما بمعيارين على الأقل.",
+   "قل ما الذي يجعلك مترددًا.",
+   "صل إلى قرار أو إلى خطوة تساعدك."
+  ],
+  "phrases": [
+   {
+    "en": "On paper",
+    "ar": "على الورق"
+   },
+   {
+    "en": "whereas",
+    "ar": "في حين أن"
+   },
+   {
+    "en": "I keep coming back to",
+    "ar": "أعود دائمًا إلى"
+   },
+   {
+    "en": "I'm leaning towards",
+    "ar": "أميل إلى"
+   }
+  ],
+  "model": [
+   {
+    "en": "On paper the first one wins. It pays a third more, whereas the second is close to what I earn now.",
+    "ar": "على الورق يفوز الأول. يدفع أكثر بالثلث، في حين أن الثاني قريب مما أكسبه الآن."
+   },
+   {
+    "en": "But the first is ninety minutes away. That's fifteen hours a week in a train.",
+    "ar": "لكن الأول على بعد تسعين دقيقة. أي خمس عشرة ساعة أسبوعيًا في القطار."
+   },
+   {
+    "en": "I keep coming back to the interviews. In the first one, nobody laughed.",
+    "ar": "أعود دائمًا إلى المقابلتين. في الأولى لم يضحك أحد."
+   },
+   {
+    "en": "When I left the second, I'd forgotten to ask about the money.",
+    "ar": "وحين غادرت الثانية كنت قد نسيت أن أسأل عن المال."
+   },
+   {
+    "en": "I'm leaning towards the second, but I'll ask to spend half a day with the team before I sign.",
+    "ar": "أميل إلى الثاني، لكنني سأطلب أن أقضي نصف يوم مع الفريق قبل أن أوقّع."
+   }
+  ],
+  "situation": "وصلك عرضا عمل: واحد براتب أعلى وبعيد، والآخر أقرب وأقل راتبًا.",
+  "role": "You are an older friend who has changed jobs five times. Don't give advice at first. Ask \"And how did you feel when you left the building?\"",
+  "opening": {
+   "en": "Two offers? That's a nice problem. Which way are you leaning?",
+   "ar": "عرضان؟ هذه مشكلة جميلة. إلى أيهما تميل؟"
+  }
+ },
+ "log": []
+}

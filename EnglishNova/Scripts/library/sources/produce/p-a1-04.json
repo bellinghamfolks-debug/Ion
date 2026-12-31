@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Lost and found in town",
+  "titleAr": "ضائع في المدينة",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "أوقف شخصًا واسأله عن المحطة",
+    "given": "",
+    "answers": [
+     "Excuse me, where is the station?",
+     "Excuse me, where's the station?",
+     "Excuse me, where is the station, please?"
+    ],
+    "why": "excuse me لبدء الكلام."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الصيدلية مقابل البنك.",
+    "given": "",
+    "answers": [
+     "The pharmacy is opposite the bank.",
+     "The pharmacy is across from the bank."
+    ],
+    "why": "كلتاهما بمعنى مقابل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Turn left ____ the corner.",
+    "answers": [
+     "at"
+    ],
+    "why": "نقطة محددة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It is far from here?",
+    "answers": [
+     "Is it far from here?"
+    ],
+    "why": "يتقدم is في السؤال."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلب التكرار بأدب بـ Could you",
+    "given": "Say that again.",
+    "answers": [
+     "Could you say that again, please?",
+     "Could you say that again?",
+     "Could you please say that again?"
+    ],
+    "why": "طلب لطيف."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا تائه.",
+    "given": "",
+    "answers": [
+     "I'm lost.",
+     "I am lost."
+    ],
+    "why": "lost صفة هنا."
+   },
+   {
+    "kind": "say",
+    "ask": "شرح لك شخص الطريق بسرعة ولم تفهم. اطلب منه أن يبطئ",
+    "given": "",
+    "answers": [
+     "Can you speak slowly, please?",
+     "Could you speak slowly, please?",
+     "Could you speak more slowly, please?",
+     "Can you speak more slowly, please?",
+     "Slowly, please.",
+     "Could you speak more slowly?"
+    ],
+    "why": "slowly تصف الكلام."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The school is ____ the park and the river.",
+    "answers": [
+     "between"
+    ],
+    "why": "بين شيئين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Go straight and turn on right.",
+    "answers": [
+     "Go straight and turn right."
+    ],
+    "why": "turn right بلا on."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنني أن أمشي إلى هناك؟",
+    "given": "",
+    "answers": [
+     "Can I walk there?"
+    ],
+    "why": "there بلا to."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن المكان بـ Where",
+    "given": "The bus stop is behind the hospital.",
+    "answers": [
+     "Where is the bus stop?",
+     "Where's the bus stop?"
+    ],
+    "why": "سؤال عن المكان."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك سائح عن الفندق، وأنت لست من هنا",
+    "given": "",
+    "answers": [
+     "Sorry, I'm not from here.",
+     "I'm sorry, I'm not from here.",
+     "Sorry, I don't know. I'm not from here.",
+     "Sorry, I'm not from around here.",
+     "I'm not from here, sorry."
+    ],
+    "why": "جواب صادق ومهذب."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Take the ____ door on the left. (1, 2, ...)",
+    "answers": [
+     "second"
+    ],
+    "why": "الثاني ترتيبًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There is no a bank here.",
+    "answers": [
+     "There is no bank here.",
+     "There isn't a bank here."
+    ],
+    "why": "no تكفي بلا a."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: إنه على بعد خمس دقائق.",
+    "given": "",
+    "answers": [
+     "It's five minutes away.",
+     "It is five minutes away.",
+     "It's five minutes from here."
+    ],
+    "why": "away للمسافة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ next to",
+    "given": "The café is here. The library is beside it.",
+    "answers": [
+     "The café is next to the library.",
+     "The library is next to the café."
+    ],
+    "why": "next to بجانب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أي حافلة تذهب إلى المطار؟",
+    "given": "",
+    "answers": [
+     "Which bus goes to the airport?"
+    ],
+    "why": "which فاعل، فلا does."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة cross",
+    "given": "Don't ____ the street here.",
+    "answers": [
+     "cross"
+    ],
+    "why": "بعد don't أصل الفعل."
+   },
+   {
+    "kind": "say",
+    "ask": "ساعدك شخص كثيرًا. اشكره بأكثر من كلمة thanks",
+    "given": "",
+    "answers": [
+     "Thank you so much.",
+     "Thank you very much.",
+     "Thanks a lot.",
+     "Thank you for your help.",
+     "Thank you so much for your help.",
+     "Thank you very much for your help."
+    ],
+    "why": "شكر أقوى."
+   },
+   {
+    "kind": "re",
+    "ask": "قل العكس",
+    "given": "The hotel is near.",
+    "answers": [
+     "The hotel is far.",
+     "The hotel isn't near.",
+     "The hotel is far away."
+    ],
+    "why": "near عكسها far."
+   }
+  ]
+ },
+ "log": []
+}

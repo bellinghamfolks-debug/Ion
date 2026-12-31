@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "An Open Letter to the Designer of My Washing Machine",
+  "titleAr": "رسالة مفتوحة إلى مصمم غسالتي",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Dear Sir or Madam, I have owned your machine for six days. It is quiet, economical, and handsome, I am told. I can't say that it washes well, because I have not yet been able to ask it to.",
+    "ar": "سيدي أو سيدتي، أملك غسالتكم منذ ستة أيام. هي هادئة وموفرة وجميلة كما قيل لي. ولا أستطيع أن أقول إنها تغسل جيدًا، لأنني لم أتمكن بعد من أن أطلب منها ذلك."
+   },
+   {
+    "text": "The old one had a dial. It clicked. Four clicks to the right was cotton, seven was wool, and in twenty-two years I never once shrank a sweater, although I have been blind for thirty. Yours has a sheet of glass. It is beautifully smooth. My finger can travel from one end of it to the other without meeting anything at all, and wherever my finger stops, something happens, and I don't know what.",
+    "ar": "كان للقديمة قرص يصدر نقرات. أربع نقرات إلى اليمين للقطن، وسبع للصوف، ولم أفسد كنزة واحدة في اثنين وعشرين عامًا، مع أنني كفيف منذ ثلاثين. أما غسالتكم فلها لوح زجاج أملس جميل. يستطيع إصبعي أن يسافر من أوله إلى آخره دون أن يلقى شيئًا، وحيثما يتوقف إصبعي يحدث شيء، ولا أعرف ما هو."
+   },
+   {
+    "text": "I telephoned your company. A courteous young woman suggested that I ask a neighbor. I pointed out that I am a grown man with a doctorate and that I did not wish to discuss my underwear with Mr. Fielding. She then mentioned the app. The app, I grant you, is clever. It tells me the temperature of the water in three languages. It does so by means of forty-one buttons, each of which is called, when my phone reads it aloud, \"button.\"",
+    "ar": "اتصلت بشركتكم. اقترحت شابة مهذبة أن أسأل جارًا. نبهتها إلى أنني رجل راشد أحمل الدكتوراه، ولا أرغب في مناقشة ملابسي الداخلية مع السيد فيلدينغ. ثم ذكرت التطبيق. وأسلّم لكم بأن التطبيق ذكي، يخبرني بحرارة الماء بثلاث لغات، بواسطة واحد وأربعين زرًا، كل واحد منها اسمه حين يقرؤه هاتفي: «زر»."
+   },
+   {
+    "text": "I don't believe that you meant any harm. I believe that you never pictured me, which is a different thing and, in the long run, a more expensive one. You will be older yourself someday. The light in your laundry room will fail, or your hands will be wet, or your glasses will be upstairs, and you will run your finger along that lovely glass and find nobody at home.",
+    "ar": "لا أظن أنكم قصدتم أي أذى. أظن أنكم لم تتخيلوني قط، وهذا شيء آخر، وهو على المدى البعيد أغلى ثمنًا. ستتقدم بك السن يومًا. سينطفئ الضوء في غرفة الغسيل، أو ستكون يداك مبتلتين، أو نظارتك في الطابق العلوي، فتمرر إصبعك على ذلك الزجاج الجميل فلا تجد أحدًا في البيت."
+   },
+   {
+    "text": "What I am asking for would cost you almost nothing: six raised dots, a beep that differs from the other beeps, and a name for each of your buttons. I should be glad to test the result. In the meantime I have solved the problem in my own way. The machine wears a strip of sticky tape with four small lentils glued to it. It is no longer handsome, I'm told. But we are on speaking terms. Yours faithfully, Dr. A. Mercer",
+    "ar": "ما أطلبه لا يكاد يكلفكم شيئًا: ست نقاط بارزة، وصفير يختلف عن غيره، واسم لكل زر من أزراركم. ويسعدني أن أختبر النتيجة. وحتى ذلك الحين حللت المشكلة بطريقتي. تلبس الغسالة شريطًا لاصقًا أُلصقت به أربع حبات عدس. لم تعد جميلة كما قيل لي، لكننا صرنا نتكلم. مع فائق الاحترام، الدكتور أ. ميرسر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the writer say the app is not really a solution?",
+    "choices": [
+     "Its buttons have no names",
+     "It is only in one language",
+     "It costs too much money"
+    ],
+    "answer": "Its buttons have no names",
+    "why": "كل زر يُقرأ «زر» بلا اسم.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is the writer's explanation for the bad design?",
+    "choices": [
+     "The designer didn't think of users like him",
+     "The designer wanted to save on materials",
+     "The designer dislikes older customers"
+    ],
+    "answer": "The designer didn't think of users like him",
+    "why": "لم تتخيلوني قط.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which words best describe the letter?",
+    "choices": [
+     "Witty but serious in purpose",
+     "Desperate and pleading",
+     "Rude and threatening"
+    ],
+    "answer": "Witty but serious in purpose",
+    "why": "ساخر وجاد في غرضه.",
+    "kind": "tone"
+   },
+   {
+    "q": "\"I grant you\" means ____.",
+    "choices": [
+     "I admit that this is true",
+     "I am giving you money",
+     "I give you permission"
+    ],
+    "answer": "I admit that this is true",
+    "why": "أسلّم لك بأن هذا صحيح.",
+    "kind": "word"
+   },
+   {
+    "q": "What do the lentils do?",
+    "choices": [
+     "They let him feel the controls",
+     "They keep the machine clean",
+     "They make the machine quieter"
+    ],
+    "answer": "They let him feel the controls",
+    "why": "علامات يلمسها.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "economical",
+    "ar": "موفر"
+   },
+   {
+    "en": "courteous",
+    "ar": "مهذب"
+   },
+   {
+    "en": "in the long run",
+    "ar": "على المدى البعيد"
+   },
+   {
+    "en": "meant",
+    "ar": "قصد"
+   },
+   {
+    "en": "raised",
+    "ar": "بارز"
+   },
+   {
+    "en": "on speaking terms",
+    "ar": "نتبادل الكلام"
+   }
+  ]
+ },
+ "log": []
+}

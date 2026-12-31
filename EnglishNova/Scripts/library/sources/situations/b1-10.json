@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "Second Interview",
+  "titleAr": "المقابلة الثانية",
+  "lines": [
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "You told us last week that you left your last job after four months.",
+    "ar": "أخبرتنا الأسبوع الماضي أنك تركت عملك الأخير بعد أربعة أشهر."
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "Yes. I'd like to say it wasn't my fault, but part of it was.",
+    "ar": "نعم. أود أن أقول إنه لم يكن خطئي، لكن جزءًا منه كان كذلك."
+   },
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "Which part?",
+    "ar": "أي جزء؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "I didn't ask enough questions before I said yes.",
+    "ar": "لم أسأل أسئلة كافية قبل أن أوافق."
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "The job was on the phone all day, and I need to work with my hands.",
+    "ar": "كان العمل على الهاتف طوال اليوم، وأنا أحتاج إلى العمل بيديّ."
+   },
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "And what would you like to ask us?",
+    "ar": "وماذا تود أن تسألنا؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "What does a bad day look like here?",
+    "ar": "كيف يكون اليوم السيئ هنا؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "Nobody has ever asked me that. A bad day is when three machines stop, and the customer is standing behind you.",
+    "ar": "لم يسألني أحد هذا قط. اليوم السيئ حين تتوقف ثلاث آلات والزبون واقف خلفك."
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "And who helps?",
+    "ar": "ومن يساعد؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "Everybody, including me. I still have a pair of old boots under my desk.",
+    "ar": "الجميع، وأنا منهم. ما زال عندي حذاء عمل قديم تحت مكتبي."
+   },
+   {
+    "speaker": "C",
+    "voice": "young-male",
+    "text": "Then I have one more question. What size are they?",
+    "ar": "إذن عندي سؤال أخير. ما مقاسه؟"
+   },
+   {
+    "speaker": "I",
+    "voice": "uk-female",
+    "text": "Forty-two. Can you start on Monday?",
+    "ar": "اثنان وأربعون. هل تستطيع أن تبدأ يوم الاثنين؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes his first answer strong?",
+    "choices": [
+     "He takes some of the blame",
+     "He blames his old manager",
+     "He hides the problem"
+    ],
+    "answer": "He takes some of the blame",
+    "why": "اعترف بجزء من الخطأ."
+   },
+   {
+    "q": "Why does he ask about a bad day?",
+    "choices": [
+     "To avoid his old mistake",
+     "To make her laugh",
+     "To ask for more money"
+    ],
+    "answer": "To avoid his old mistake",
+    "why": "لم يسأل كفاية في المرة السابقة."
+   },
+   {
+    "q": "What do the old boots tell us about the interviewer?",
+    "choices": [
+     "She does practical work too",
+     "She doesn't like her job",
+     "She needs new shoes"
+    ],
+    "answer": "She does practical work too",
+    "why": "تنزل وتساعد بنفسها."
+   },
+   {
+    "q": "What is the result of the interview?",
+    "choices": [
+     "He gets the job",
+     "He has to come again",
+     "He says no"
+    ],
+    "answer": "He gets the job",
+    "why": "هل تبدأ يوم الاثنين؟"
+   }
+  ],
+  "words": [
+   {
+    "en": "fault",
+    "ar": "خطأ ومسؤولية"
+   },
+   {
+    "en": "enough",
+    "ar": "كافٍ"
+   },
+   {
+    "en": "including",
+    "ar": "بما في ذلك"
+   },
+   {
+    "en": "customer",
+    "ar": "زبون"
+   },
+   {
+    "en": "machines",
+    "ar": "آلات"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

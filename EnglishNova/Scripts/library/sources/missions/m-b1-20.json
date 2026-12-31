@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Interrupt Politely",
+  "titleAr": "قاطع بأدب",
+  "area": "work",
+  "goals": [
+   "أوقف المتكلم بلطف.",
+   "قل آخر شيء فهمته.",
+   "أعد الخطوات لتتأكد."
+  ],
+  "phrases": [
+   {
+    "en": "Sorry to stop you",
+    "ar": "آسف على إيقافك"
+   },
+   {
+    "en": "I got as far as",
+    "ar": "وصلت إلى"
+   },
+   {
+    "en": "Could you slow down",
+    "ar": "هل تبطئ"
+   },
+   {
+    "en": "So, if I've understood",
+    "ar": "إذن، إن كنت قد فهمت"
+   }
+  ],
+  "model": [
+   {
+    "en": "Sorry to stop you. I got as far as the second menu.",
+    "ar": "آسف على إيقافك. وصلت إلى القائمة الثانية."
+   },
+   {
+    "en": "Could you slow down a little? I'm typing while you talk.",
+    "ar": "هل تبطئ قليلًا؟ أنا أكتب وأنت تتكلم."
+   },
+   {
+    "en": "And after that, was it nine-one-seven or nine-seven-one?",
+    "ar": "وبعد ذلك، هل كانت تسعة واحد سبعة أم تسعة سبعة واحد؟"
+   },
+   {
+    "en": "So, if I've understood: code four, second menu, nine-one-seven, and then I wait for the beep.",
+    "ar": "إذن، إن كنت قد فهمت: الرمز أربعة، القائمة الثانية، تسعة واحد سبعة، ثم أنتظر الصفير."
+   },
+   {
+    "en": "Great. I'll try it now, while you're still on the line.",
+    "ar": "رائع. سأجربه الآن وأنت ما زلت على الخط."
+   }
+  ],
+  "situation": "زميلك يشرح شيئًا بسرعة على الهاتف، وضاع منك الكلام بعد الجملة الثانية.",
+  "role": "You explain a new payment system, quickly and with many numbers. Slow down only when the person stops you. Say one wrong number by mistake, and correct it if the person checks.",
+  "opening": {
+   "en": "So it's really simple: code four, then the second menu, then nine-one-seven, and you're done!",
+   "ar": "الأمر بسيط جدًا: الرمز أربعة ثم القائمة الثانية ثم تسعة واحد سبعة وانتهيت!"
+  }
+ },
+ "log": []
+}

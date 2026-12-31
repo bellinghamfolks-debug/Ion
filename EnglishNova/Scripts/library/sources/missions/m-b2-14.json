@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Talk About a News Story",
+  "titleAr": "ناقش خبرًا",
+  "area": "meeting people",
+  "goals": [
+   "انقل ما قاله المقال بدقة وحذر.",
+   "وضّح الفرق بين العنوان والمحتوى.",
+   "لا تسخر من زميلك."
+  ],
+  "phrases": [
+   {
+    "en": "According to",
+    "ar": "بحسب"
+   },
+   {
+    "en": "It doesn't say that",
+    "ar": "لا يقول إن"
+   },
+   {
+    "en": "They only",
+    "ar": "هم فقط"
+   },
+   {
+    "en": "To be fair",
+    "ar": "للإنصاف"
+   }
+  ],
+  "model": [
+   {
+    "en": "I read that one. According to the article, they tested thirty students for one afternoon.",
+    "ar": "قرأت ذلك المقال. وبحسب المقال اختبروا ثلاثين طالبًا في عصر يوم واحد."
+   },
+   {
+    "en": "They only looked at people who'd slept badly, and the difference was small.",
+    "ar": "هم فقط درسوا من ناموا نومًا سيئًا، وكان الفرق صغيرًا."
+   },
+   {
+    "en": "It doesn't say that coffee destroys anything. \"Destroys\" is the headline's word.",
+    "ar": "لا يقول إن القهوة تدمر شيئًا. كلمة «تدمر» من العنوان."
+   },
+   {
+    "en": "To be fair, I believed it too until the fourth paragraph.",
+    "ar": "للإنصاف، صدقته أنا أيضًا حتى الفقرة الرابعة."
+   },
+   {
+    "en": "The researchers themselves say that it needs a bigger study. Another cup?",
+    "ar": "الباحثون أنفسهم يقولون إنه يحتاج إلى دراسة أكبر. فنجان آخر؟"
+   }
+  ],
+  "situation": "زميل يخبرك بخبر صادم قرأ عنوانه فقط، وأنت قرأت المقال كله.",
+  "role": "You read only a headline: \"Scientists: coffee is bad for memory.\" You are sure it is true. Defend it, then ask what the article really said.",
+  "opening": {
+   "en": "Did you hear? Coffee destroys your memory. Scientists proved it.",
+   "ar": "هل سمعت؟ القهوة تدمر الذاكرة. أثبت العلماء ذلك."
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Handle an Unfair Accusation",
+  "titleAr": "رد على اتهام غير عادل",
+  "area": "work",
+  "goals": [
+   "اذكر الحقائق دون سخرية.",
+   "اترك له مخرجًا يحفظ كرامته.",
+   "أعد التركيز إلى المهمة."
+  ],
+  "phrases": [
+   {
+    "en": "As far as I know",
+    "ar": "على حد علمي"
+   },
+   {
+    "en": "It may have",
+    "ar": "ربما"
+   },
+   {
+    "en": "I'll resend it",
+    "ar": "سأعيد إرساله"
+   },
+   {
+    "en": "That way",
+    "ar": "بهذه الطريقة"
+   }
+  ],
+  "model": [
+   {
+    "en": "As far as I know, it went out on Tuesday, a little after nine. I have it here.",
+    "ar": "على حد علمي أُرسل يوم الثلاثاء بعد التاسعة بقليل. إنه أمامي هنا."
+   },
+   {
+    "en": "It may have ended up in another folder. That happened to me last week.",
+    "ar": "ربما انتهى إلى مجلد آخر. حدث لي ذلك الأسبوع الماضي."
+   },
+   {
+    "en": "I'll resend it now, and I'll stay on the call until you've got it.",
+    "ar": "سأعيد إرساله الآن، وسأبقى معكم حتى يصلك."
+   },
+   {
+    "en": "While we wait, shall we go through page one together? That way we won't lose the morning.",
+    "ar": "وفي أثناء ذلك، هل نراجع الصفحة الأولى معًا؟ بهذه الطريقة لن نخسر الصباح."
+   },
+   {
+    "en": "And if anything's missing next time, just call me. I pick up.",
+    "ar": "وإن نقص شيء في المرة القادمة فاتصل بي فحسب. أنا أرد."
+   }
+  ],
+  "situation": "زميل يقول أمام الفريق إنك لم ترسل الملف، والملف وصله قبل يومين.",
+  "role": "You are a stressed colleague. You blame the learner in front of others. Your mailbox is full, and you didn't notice the message. Calm down when you hear facts.",
+  "opening": {
+   "en": "We'd be finished by now if somebody had sent me the file.",
+   "ar": "لكنا قد انتهينا الآن لو أن أحدًا أرسل إليّ الملف."
+  }
+ },
+ "log": []
+}

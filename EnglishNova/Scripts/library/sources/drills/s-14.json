@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "CH and SH",
+  "titleAr": "الصوتان CH و SH",
+  "sentences": [
+   {
+    "en": "She chose a cheap pair of shoes.",
+    "ar": "اختارت حذاء رخيصًا."
+   },
+   {
+    "en": "Which dish does the chef wash first?",
+    "ar": "أي طبق يغسله الطاهي أولًا؟"
+   },
+   {
+    "en": "The children share a chair.",
+    "ar": "يتقاسم الأطفال كرسيًا."
+   },
+   {
+    "en": "I should check the kitchen shelf.",
+    "ar": "ينبغي أن أتفقد رف المطبخ."
+   },
+   {
+    "en": "Watch the fish near the beach.",
+    "ar": "راقب السمك قرب الشاطئ."
+   },
+   {
+    "en": "Charlie shut the church door.",
+    "ar": "أغلق تشارلي باب الكنيسة."
+   },
+   {
+    "en": "Such fresh cheese is rare.",
+    "ar": "جبن طازج كهذا نادر."
+   },
+   {
+    "en": "The teacher should change the show.",
+    "ar": "ينبغي أن تغير المعلمة العرض."
+   }
+  ],
+  "adviceAr": "مع SH يجري الهواء بلا توقف كالشين. ومع CH تحبسه بتاء قصيرة ثم تطلقه. لا تخلط بين الاثنين في كلمة واحدة."
+ },
+ "log": []
+}

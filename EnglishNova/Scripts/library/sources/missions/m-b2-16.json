@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Report a Barrier to Access",
+  "titleAr": "بلّغ عن عائق أمام الوصول",
+  "area": "services",
+  "goals": [
+   "صف المشكلة بخطوات يستطيع المبرمج إعادتها.",
+   "وضّح لماذا لا يكفي أن يساعدك شخص.",
+   "اطلب خطوة تالية ووسيلة بديلة الآن."
+  ],
+  "phrases": [
+   {
+    "en": "Since the last update",
+    "ar": "منذ التحديث الأخير"
+   },
+   {
+    "en": "What it says is",
+    "ar": "ما يقوله هو"
+   },
+   {
+    "en": "on my own",
+    "ar": "وحدي"
+   },
+   {
+    "en": "In the meantime",
+    "ar": "وحتى ذلك الحين"
+   }
+  ],
+  "model": [
+   {
+    "en": "I could, but I'm traveling alone, and I'd like to buy my ticket on my own, as I did last month.",
+    "ar": "أستطيع، لكنني مسافر وحدي، وأود أن أشتري تذكرتي وحدي كما فعلت الشهر الماضي."
+   },
+   {
+    "en": "Since the last update, my phone can't read the payment button. What it says is just \"button,\" three times.",
+    "ar": "منذ التحديث الأخير لا يستطيع هاتفي أن يقرأ زر الدفع. ما يقوله هو «زر» فقط، ثلاث مرات."
+   },
+   {
+    "en": "To repeat it, turn on the screen reader, choose any train, and swipe to the bottom of the page.",
+    "ar": "لتكرار المشكلة شغّل قارئ الشاشة واختر أي قطار ومرر إلى أسفل الصفحة."
+   },
+   {
+    "en": "The three buttons need names. For a programmer that's a few minutes of work.",
+    "ar": "تحتاج الأزرار الثلاثة إلى أسماء. وهذا عمل دقائق قليلة لمبرمج."
+   },
+   {
+    "en": "In the meantime, can you sell me the ticket by phone, without the extra fee?",
+    "ar": "وحتى ذلك الحين، هل تبيعني التذكرة بالهاتف دون الرسم الإضافي؟"
+   }
+  ],
+  "situation": "تطبيق شركة القطارات لا يعمل مع قارئ الشاشة بعد التحديث الأخير، وتكلم الدعم.",
+  "role": "You work in support for a train company. You have never used a screen reader. First suggest that the person asks a friend for help. Ask how to repeat the problem.",
+  "opening": {
+   "en": "Hi! Have you tried asking someone near you to press it?",
+   "ar": "مرحبًا! هل جربت أن تطلب من أحد بجانبك أن يضغطه؟"
+  }
+ },
+ "log": []
+}

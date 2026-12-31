@@ -1,0 +1,221 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Say it more precisely",
+  "titleAr": "قلها بدقة أكبر",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "استبدل very tired بكلمة واحدة",
+    "given": "After the climb we were very tired.",
+    "answers": [
+     "After the climb we were exhausted.",
+     "After the climb, we were exhausted."
+    ],
+    "why": "كلمة قوية بدل very."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل very angry بكلمة واحدة",
+    "given": "My father was very angry.",
+    "answers": [
+     "My father was furious.",
+     "My father was livid."
+    ],
+    "why": "furious شديد الغضب."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل got بفعل أدق",
+    "given": "She got a letter from the bank.",
+    "answers": [
+     "She received a letter from the bank."
+    ],
+    "why": "receive يتلقى."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة: الكلمة القوية لا تأخذ very",
+    "given": "The view was very amazing.",
+    "answers": [
+     "The view was amazing.",
+     "The view was absolutely amazing."
+    ],
+    "why": "absolutely مع الصفات القوية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: affect أو effect",
+    "given": "The new light had no ____ on their sleep.",
+    "answers": [
+     "effect"
+    ],
+    "why": "اسم بعد no."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: lay أو lie",
+    "given": "I need to ____ down for ten minutes.",
+    "answers": [
+     "lie"
+    ],
+    "why": "أستلقي: lie down."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل a lot of people بـ the majority",
+    "given": "A lot of people, about 80 percent, voted yes.",
+    "answers": [
+     "The majority voted yes.",
+     "The majority of people voted yes.",
+     "The vast majority voted yes.",
+     "The majority, about 80 percent, voted yes.",
+     "The majority of people, about 80 percent, voted yes.",
+     "The vast majority, about 80 percent, voted yes.",
+     "The vast majority of people voted yes."
+    ],
+    "why": "رقم يدعم الكلمة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الكلمة",
+    "given": "He's very sensible. He cries at every film.",
+    "answers": [
+     "He's very sensitive. He cries at every film.",
+     "He is very sensitive. He cries at every film."
+    ],
+    "why": "sensible حكيم وsensitive حساس."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم بكلمة واحدة للصفة: كان الاختبار سهلًا جدًا جدًا",
+    "given": "",
+    "answers": [
+     "The test was a piece of cake.",
+     "The test was effortless.",
+     "The test was simple.",
+     "The exam was a piece of cake.",
+     "The exam was effortless."
+    ],
+    "why": "a piece of cake تعبير شائع عن السهولة."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل things بكلمة أدق: أدوات",
+    "given": "Bring your things for painting the wall.",
+    "answers": [
+     "Bring your tools for painting the wall.",
+     "Bring your equipment for painting the wall."
+    ],
+    "why": "things كلمة فارغة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: economic أو economical",
+    "given": "A small car is more ____: it uses less fuel.",
+    "answers": [
+     "economical"
+    ],
+    "why": "موفر: economical."
+   },
+   {
+    "kind": "fix",
+    "ask": "المقصود «حاليًا». صحح الكلمة",
+    "given": "Actually I live in Oman, but I plan to move.",
+    "answers": [
+     "Currently, I live in Oman, but I plan to move.",
+     "Currently I live in Oman, but I plan to move.",
+     "I currently live in Oman, but I plan to move.",
+     "At the moment, I live in Oman, but I plan to move."
+    ],
+    "why": "actually في الحقيقة، لا حاليًا."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بفعل واحد بدل go up",
+    "given": "Prices went up and then went down.",
+    "answers": [
+     "Prices rose and then fell.",
+     "Prices rose, then fell.",
+     "Prices increased and then decreased."
+    ],
+    "why": "أدق في الكتابة."
+   },
+   {
+    "kind": "say",
+    "ask": "صف لصديق صوتًا بدقة: باب قديم يصدر صريرًا",
+    "given": "",
+    "answers": [
+     "It sounds like an old door creaking.",
+     "It's like an old door creaking.",
+     "It sounds like a creaking door.",
+     "It sounds like an old creaking door.",
+     "It creaks like an old door."
+    ],
+    "why": "creak صرير."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: rise أو raise",
+    "given": "Please ____ your hand if you have a question.",
+    "answers": [
+     "raise"
+    ],
+    "why": "raise تأخذ مفعولًا."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف الكلمات التي لا تضيف",
+    "given": "Personally, I myself think it's basically quite good.",
+    "answers": [
+     "I think it's good.",
+     "I think it's quite good.",
+     "It's good.",
+     "It's quite good."
+    ],
+    "why": "الإيجاز ثقة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الكلمة",
+    "given": "We enjoyed the nature on our trip to the mountains.",
+    "answers": [
+     "We enjoyed the scenery on our trip to the mountains.",
+     "We enjoyed the countryside on our trip to the mountains.",
+     "We enjoyed nature on our trip to the mountains."
+    ],
+    "why": "المنظر الطبيعي scenery."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم بدقة: همس في أذنها.",
+    "given": "",
+    "answers": [
+     "He whispered in her ear.",
+     "He whispered into her ear."
+    ],
+    "why": "whisper أدق من said quietly."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: beside أو besides",
+    "given": "____ Arabic, she speaks Kurdish and Persian.",
+    "answers": [
+     "Besides"
+    ],
+    "why": "بالإضافة إلى: besides."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل said بفعل يصف الطريقة: تمتم",
+    "given": "\"I'm fine,\" he said unclearly.",
+    "answers": [
+     "\"I'm fine,\" he mumbled.",
+     "\"I'm fine,\" he muttered."
+    ],
+    "why": "فعل واحد بدل ظرف."
+   }
+  ]
+ },
+ "log": []
+}

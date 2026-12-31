@@ -1,0 +1,168 @@
+@p-b1-01|B1|At the airport|في المطار
+>say|تريد مقعدًا بجانب الممر. اطلبه من الموظف||Could I have an aisle seat, please? / Can I have an aisle seat, please? / I'd like an aisle seat, please. / Could I have an aisle seat? / Could I get an aisle seat, please?|الممر aisle ولا ننطق s.
+>tr|ترجم: أُلغيت رحلتي ولم يخبرني أحد.||My flight was canceled and nobody told me. / My flight was canceled, and nobody told me. / My flight has been canceled and nobody told me. / My flight has been canceled, and nobody told me.|الأول مبني للمجهول.
+>fix|صحح الجملة|They have announced our flight ten minutes ago.|They announced our flight ten minutes ago.|مع ago ماضٍ بسيط.
+>re|اسأل بأدب وابدأ بـ Could you tell me|How long is the delay?|Could you tell me how long the delay is? / Could you tell me how long the delay will be?|ترتيب الجملة.
+>fill|أكمل بكلمة واحدة|My suitcase is two kilos ____ the limit.|over / above|زيادة على الوزن المسموح.
+>tr|ترجم: كنت سأفوّت الرحلة لو لم تنتظرني.||I would have missed the flight if you hadn't waited for me. / I'd have missed the flight if you hadn't waited for me. / If you hadn't waited for me, I would have missed the flight. / I would have missed my flight if you hadn't waited for me.|شرط في الماضي.
+>say|سألك موظف الجوازات: What's the purpose of your visit? جئت لزيارة ابنتك||I'm visiting my daughter. / I'm here to visit my daughter. / To visit my daughter. / I've come to visit my daughter. / I came to visit my daughter.|جواب مباشر.
+>fix|صحح الجملة|I suggest you to arrive early.|I suggest that you arrive early. / I suggest you arrive early. / I suggest arriving early.|suggest بلا to.
+>fill|أكمل بكلمة واحدة|Passengers with children may ____ first.|board|صعود الطائرة board.
+>re|حولها إلى المبني للمجهول|They have changed the gate.|The gate has been changed.|has been مع التصريف الثالث.
+>tr|ترجم: حقيبتي لم تصل. وابدأ بـ My||My bag hasn't arrived. / My suitcase hasn't arrived. / My bag didn't arrive. / My suitcase didn't arrive. / My luggage hasn't arrived.|لم تصل إلى الآن.
+>say|طلب منك الموظف وصف حقيبتك: خضراء متوسطة، عليها شريط أصفر||It's a medium green suitcase with a yellow ribbon. / It's a medium-sized green suitcase with a yellow ribbon. / It's medium-sized and green, with a yellow ribbon. / It's a green medium-sized suitcase with a yellow ribbon. / It's green, medium-sized, and has a yellow ribbon. / It's a medium-sized green bag with a yellow ribbon.|الحجم قبل اللون.
+>fix|صحح الجملة|I've been waiting here since two hours.|I've been waiting here for two hours. / I have been waiting here for two hours.|مدة مع for.
+>fill|أكمل بصيغة land|By the time we ____, the last bus had gone.|landed|ماضٍ بعد by the time.
+>re|أعد كتابتها بـ too … to|The bag is so big that it won't fit under the seat.|The bag is too big to fit under the seat.|بلا it في الآخر.
+>tr|ترجم: هل يجب أن أستلم حقائبي في فرانكفورت؟||Do I have to pick up my bags in Frankfurt? / Do I have to collect my bags in Frankfurt? / Do I need to pick up my bags in Frankfurt? / Do I need to collect my bags in Frankfurt?|سؤال مهم عند تغيير الطائرة.
+>say|تحتاج إلى من يرافقك إلى البوابة. اطلب ذلك||Could someone walk me to the gate, please? / Could someone take me to the gate, please? / Could someone help me get to the gate, please? / Could someone show me to the gate, please? / Could someone walk me to the gate? / Could somebody take me to the gate, please? / Could someone help me to the gate, please?|طلب محدد وواضح.
+>fix|صحح الجملة|The flight which it goes to Rome is full.|The flight which goes to Rome is full. / The flight that goes to Rome is full. / The flight to Rome is full.|لا it مع which.
+>fill|أكمل بكلمة واحدة|The plane took ____ an hour late.|off|أقلعت: took off.
+>re|انقل كلامها وابدأ بـ She said|"The gate closes in five minutes."|She said the gate closed in five minutes. / She said that the gate closed in five minutes. / She said the gate would close in five minutes. / She said the gate was closing in five minutes. / She said that the gate would close in five minutes.|رجع الزمن خطوة.
+@p-b1-02|B1|New at work|جديد في العمل
+>say|قدّم نفسك في أول اجتماع: انضممت هذا الأسبوع وستعمل في التصميم||Hi, I'm new here. I joined this week, and I'll be working in design. / Hi everyone, I joined this week, and I'll be working in design. / Hello, I joined this week and I'll be working in design. / I joined this week, and I'll be working in design. / I joined this week and I'll be working in design.|will be working لدور قادم.
+>tr|ترجم: لم أعتد بعد على البرنامج الجديد.||I'm not used to the new software yet. / I haven't got used to the new software yet. / I haven't gotten used to the new software yet. / I'm not used to the new program yet.|used to بمعنى معتاد.
+>fix|صحح الجملة|My boss made me to write it again.|My boss made me write it again.|make بلا to.
+>re|اجعلها سؤالًا غير مباشر وابدأ بـ I was wondering|Can I leave early on Thursday?|I was wondering if I could leave early on Thursday. / I was wondering if I could leave early on Thursday? / I was wondering whether I could leave early on Thursday.|من ألطف صيغ الطلب.
+>fill|أكمل بكلمة واحدة|Who is in ____ of the budget?|charge|المسؤول عن الشيء.
+>tr|ترجم: هل يمكنك أن تريني كيف يعمل هذا؟||Could you show me how this works? / Can you show me how this works? / Could you show me how it works? / Can you show me how it works?|how ثم جملة عادية.
+>say|لم تفهم المهمة بعد شرحها. قل ذلك وتأكد من الموعد||Sorry, I'm not sure I understand. When do you need it by? / I'm not sure I understood. When is it due? / Sorry, I didn't quite understand. When do you need it by? / I didn't quite understand. When is it due? / Sorry, I'm not sure I understand. When is it due? / Sorry, I didn't quite understand. When is it due?|السؤال الآن أرخص من الخطأ لاحقًا.
+>fix|صحح الجملة|I have finished the report yesterday.|I finished the report yesterday.|وقت محدد.
+>fill|أكمل بصيغة ask|Don't be afraid of ____ questions.|asking|بعد of ing.
+>re|حولها إلى المبني للمجهول|Someone will train you next week.|You will be trained next week. / You'll be trained next week.|will be مع التصريف الثالث.
+>tr|ترجم: كلما سألت أكثر تعلمت أسرع.||The more you ask, the faster you learn. / The more I ask, the faster I learn.|تركيب the more … the faster.
+>say|مدح زميلك عملك. رد بتواضع واذكر أن ليلى ساعدتك||Thank you. Layla helped me a lot. / Thanks. Layla helped me a lot. / Thank you, but Layla helped me a lot. / Thanks, but Layla helped me a lot. / Thank you! Layla helped me a lot. / Thanks! Layla helped me a lot. / Thanks. Layla helped me.|شكر ثم إنصاف.
+>fix|صحح الجملة|We discussed about the schedule.|We discussed the schedule. / We talked about the schedule.|discuss بلا about.
+>fill|أكمل بكلمة واحدة|Can you fill ____ this form?|in / out|كلتاهما صحيحة: fill in وfill out.
+>re|اجمعهما بـ who|I have a colleague. She used to be a judge.|I have a colleague who used to be a judge.|who فاعل.
+>tr|ترجم: اجتماع اليوم أُجّل إلى الغد.||Today's meeting has been postponed until tomorrow. / Today's meeting was postponed until tomorrow. / Today's meeting has been put off until tomorrow. / Today's meeting has been moved to tomorrow. / Today's meeting was moved to tomorrow.|خبر مبني للمجهول.
+>say|اختلفت مع رأي زميلك في الاجتماع. خالفه بلطف وابدأ بـ I see your point||I see your point, but I'm not sure I agree. / I see your point, but I don't agree. / I see your point, but I disagree. / I see your point, but I think it's too expensive. / I see your point, but I'm not sure.|اعتراف ثم خلاف.
+>fix|صحح الجملة|She is responsible of the website.|She is responsible for the website. / She's responsible for the website.|يأتي for بعد responsible.
+>fill|أكمل بصيغة do|This is the first time I've ____ this.|done|بعد the first time مضارع تام.
+>re|أكد الكلام وابدأ بـ What I need|I need a second screen.|What I need is a second screen.|إبراز المطلوب.
+@p-b1-03|B1|Neighbors and renting|الجيران والإيجار
+>tr|ترجم: هل الفواتير مشمولة في الإيجار؟||Are bills included in the rent? / Are the bills included in the rent? / Are utilities included in the rent? / Are the utilities included in the rent?|أول سؤال قبل التوقيع.
+>say|اتصل بالمالك: السخان يسرّب الماء منذ أمس||The water heater has been leaking since yesterday. / Hello, the water heater has been leaking since yesterday. / Hi, the water heater has been leaking since yesterday. / The heater has been leaking since yesterday.|بدأ أمس ومستمر.
+>fix|صحح الجملة|The flat what we saw was too dark.|The flat that we saw was too dark. / The flat we saw was too dark. / The flat which we saw was too dark. / The apartment we saw was too dark.|that لا what.
+>re|أعد كتابتها بـ allowed|You can't smoke in the building.|You're not allowed to smoke in the building. / You aren't allowed to smoke in the building. / You are not allowed to smoke in the building. / Smoking isn't allowed in the building. / Smoking is not allowed in the building.|بعد allowed تأتي to.
+>fill|أكمل بكلمة واحدة|We pay one month's rent in ____.|advance|مقدمًا: in advance.
+>tr|ترجم: جيراننا الجدد أهدأ بكثير من السابقين.||Our new neighbors are much quieter than the old ones. / Our new neighbors are a lot quieter than the old ones. / Our new neighbors are much quieter than the previous ones. / Our new neighbors are much quieter than the last ones.|much قبل صفة المقارنة.
+>say|تقيم حفلًا يوم الخميس. نبّه جارك واطلب منه أن يخبرك إن علا الصوت||We're having a party on Thursday. Please tell me if it's too loud. / We're having a party on Thursday. Let me know if it's too loud. / I'm having a party on Thursday. Please let me know if it's too loud. / I'm having a party on Thursday. Let me know if it's too loud. / We're having a party on Thursday. Please let me know if it's too loud. / We're having a party on Thursday. Let me know if we're too loud.|تنبيه قبل الإزعاج.
+>fix|صحح الجملة|I'd rather to live near the center.|I'd rather live near the center. / I would rather live near the center.|بعد would rather أصل الفعل.
+>fill|أكمل بصيغة move|They've lived here ever since they ____ from Tunis.|moved|بعد since ماضٍ.
+>re|انقل السؤال وابدأ بـ He asked me|"Do you have any pets?"|He asked me if I had any pets. / He asked me whether I had any pets.|نعم أو لا مع if.
+>tr|ترجم: كان ينبغي أن نقرأ العقد.||We should have read the contract. / We should've read the contract.|ندم على ما فات.
+>say|رفض المالك إصلاح الباب. ذكّره بلطف بأن العقد ينص على ذلك||The contract says that you repair the doors. / The contract says you have to repair it. / The contract says that you have to repair it. / According to the contract, you have to repair it. / According to the contract, you have to fix it. / The contract says you have to fix it. / The contract says that you have to fix it.|الاستناد إلى العقد أهدأ من الجدال.
+>fix|صحح الجملة|There used to be a tree here, but they cut it off.|There used to be a tree here, but they cut it down.|قطع الشجرة cut down.
+>fill|أكمل بكلمة واحدة|I get ____ well with everyone in the building.|along / on|علاقتي طيبة بهم: get along with.
+>re|اجمعهما بـ so … that|The walls are thin. I can hear him sneeze.|The walls are so thin that I can hear him sneeze. / The walls are so thin I can hear him sneeze.|نتيجة بعد that.
+>tr|ترجم: متى يمكنني أن أعاين الشقة؟||When can I see the apartment? / When can I view the apartment? / When could I see the apartment? / When can I see the flat? / When can I come and see the apartment?|view فعل معاينة العقار.
+>fix|صحح الجملة|My landlord raised me the rent.|My landlord raised my rent. / My landlord raised the rent.|raise شيئًا مباشرة.
+>fill|أكمل بصيغة pay|She was late ____ the electricity bill.|paying|بعد late ing.
+>re|اقترحها بـ Why don't we|Let's share the internet.|Why don't we share the internet?|اقتراح بصيغة سؤال.
+>say|وجدت طردًا لجارك عند بابك. أخبره||Your package was left at my door. / I have a package for you. / Your package was at my door. / Hi, I have a package for you. / There was a package for you at my door. / Your package was delivered to me.|خبر سار قصير.
+@p-b1-04|B1|Telling what happened|رواية ما حدث
+>re|اجمعهما بـ while|I was waiting for the train. I met an old friend.|I met an old friend while I was waiting for the train. / While I was waiting for the train, I met an old friend. / I met an old friend while waiting for the train.|خلفية ثم حدث.
+>tr|ترجم: لن تصدق ما حدث!||You won't believe what happened! / You won't believe what happened. / You'll never believe what happened! / You'll never believe what happened.|افتتاح يشد السامع.
+>fix|صحح الجملة|He told that he had seen a ghost.|He said that he had seen a ghost. / He said he had seen a ghost. / He told me that he had seen a ghost. / He told me he had seen a ghost.|tell تحتاج إلى شخص.
+>fill|أكمل بكلمة واحدة|It ____ out that they were cousins!|turned|تبيّن: it turned out.
+>say|يحكي صديقك قصة مدهشة. أظهر اهتمامك واسأل ماذا حدث بعدها||Really? What happened next? / Wow! What happened next? / No way! What happened next? / Really? Then what happened? / Wow, what happened next? / Really? What happened then? / No way! Then what happened?|تشجيع على الإكمال.
+>re|رتب الحدثين بـ had|First she hid the letter. Then her brother came in.|She had hidden the letter before her brother came in. / When her brother came in, she had hidden the letter. / When her brother came in, she had already hidden the letter. / By the time her brother came in, she had hidden the letter. / Before her brother came in, she had hidden the letter. / She had already hidden the letter when her brother came in.|الأسبق بـ had.
+>tr|ترجم: فجأة سمعنا صرخة.||Suddenly, we heard a scream. / Suddenly we heard a scream. / All of a sudden, we heard a scream. / All of a sudden we heard a scream.|نقطة التحول.
+>fix|صحح الجملة|We were so surprise that we couldn't speak.|We were so surprised that we couldn't speak. / We were so surprised we couldn't speak.|شعور الشخص بـ ed.
+>fill|أكمل بصيغة steal|Someone had ____ the painting during the night.|stolen|steal ثم stolen.
+>re|حولها إلى كلام مباشر|He told me not to move.|"Don't move," he told me. / "Don't move," he said. / "Don't move!" he said. / "Don't move." / "Don't move!"|نعيد كلامه كما قاله.
+>tr|ترجم: كنت على وشك أن أغادر حين دخلت.||I was about to leave when she came in. / I was about to leave when you came in. / I was just about to leave when she came in.|about to على وشك.
+>say|نسيت كلمة وأنت تحكي. اكسب وقتًا||What's the word? / How do you say it? / What do you call it? / It's on the tip of my tongue. / Let me think. / What's it called?|لا تسكت، بل أشرك السامع.
+>fix|صحح الجملة|After he had ate, he fell asleep.|After he had eaten, he fell asleep. / After he ate, he fell asleep.|had مع eaten.
+>fill|أكمل بكلمة واحدة|To make matters ____, it started to snow.|worse|ازداد الأمر سوءًا.
+>re|أضف نتيجة بـ which|He laughed. That made her angrier.|He laughed, which made her angrier.|which تعود على الجملة كلها.
+>tr|ترجم: اتضح أن المفتاح كان في جيبي طوال الوقت.||It turned out that the key was in my pocket all the time. / It turned out that the key was in my pocket the whole time. / It turned out the key was in my pocket the whole time. / The key turned out to be in my pocket the whole time. / It turned out that the key had been in my pocket the whole time. / It turned out the key had been in my pocket the whole time. / It turned out the key was in my pocket all along. / It turned out that the key was in my pocket all along.|خاتمة طريفة.
+>fix|صحح الجملة|Nobody didn't believe me.|Nobody believed me.|نفي واحد.
+>fill|أكمل بصيغة run|As soon as he saw us, he ____ away.|ran|حدثان متتابعان.
+>say|انتهت قصتك. لخص نهايتها: الجميع بخير||In the end, everyone was fine. / Anyway, everyone was fine in the end. / In the end, everyone was OK. / Anyway, everyone was OK in the end. / Luckily, everyone was fine. / In the end, everybody was fine.|in the end لا at the end.
+>re|انقلها وابدأ بـ She asked him|"Why did you lie?"|She asked him why he had lied. / She asked him why he lied.|سؤال منقول بلا did.
+@p-b1-05|B1|Feelings and reactions|المشاعر وردود الفعل
+>fix|صحح الجملة|I'm boring. This class is too easy.|I'm bored. This class is too easy. / I am bored. This class is too easy.|الشعور بـ ed، وboring تعني أنك ممل.
+>tr|ترجم: أشتاق إليك.||I miss you.|بلا to.
+>say|رسب صديقك في امتحانه. واسه واعرض أن تدرسا معًا||I'm sorry to hear that. We can study together if you like. / I'm so sorry. Let's study together next time. / I'm sorry. Let's study together. / I'm sorry to hear that. Let's study together. / I'm so sorry to hear that. We can study together. / I'm sorry to hear that. We could study together. / I'm sorry to hear that. We can study together.|مواساة ثم عرض.
+>fill|أكمل بكلمة واحدة|She's afraid ____ heights.|of|يأتي of بعد afraid.
+>re|أعد كتابتها بـ makes me|I feel nervous when he drives.|His driving makes me nervous. / It makes me nervous when he drives. / He makes me nervous when he drives. / The way he drives makes me nervous.|make ثم شخص ثم صفة.
+>tr|ترجم: أنا فخور بك.||I'm proud of you. / I am proud of you.|يأتي of بعد proud.
+>fix|صحح الجملة|I am looking forward to see them.|I am looking forward to seeing them. / I'm looking forward to seeing them.|بعد to هنا ing.
+>say|أغضبك تأخر صديقك المتكرر. قل شعورك بلا اتهام وابدأ بـ I feel||I feel upset when you're late. / I feel bad when I have to wait. / I feel annoyed when you're late. / I feel frustrated when I have to wait. / I feel angry when you're late. / I feel annoyed when I have to wait. / I feel hurt when you're late. / I feel frustrated when you're late.|الشعور والموقف، لا «أنت دائمًا».
+>fill|أكمل بصيغة disappoint|We were ____ with the service.|disappointed|شعورنا بـ ed.
+>re|قلها بعكس الصفة|I'm not worried at all.|I'm completely calm. / I'm calm. / I'm relaxed. / I am calm. / I'm totally calm. / I'm very calm. / I'm completely relaxed.|المعنى نفسه بصفة موجبة.
+>tr|ترجم: كدت أبكي.||I almost cried. / I nearly cried.|almost قبل الفعل.
+>fix|صحح الجملة|It's embarrassed when your phone rings in a meeting.|It's embarrassing when your phone rings in a meeting. / It is embarrassing when your phone rings in a meeting.|الموقف بـ ing.
+>say|تلقى زميلك خبرًا رائعًا. عبّر عن فرحك له||I'm so happy for you! / That's wonderful! I'm so happy for you. / That's great news! / Congratulations! I'm so happy for you. / I'm so happy for you. / That's great! I'm so happy for you. / That's wonderful news! / I'm really happy for you!|نفرح for الشخص.
+>fill|أكمل بكلمة واحدة|Cheer ____! It's only a game.|up|ابتهج: cheer up.
+>re|اجمعهما بـ even though|He was angry. He spoke quietly.|He spoke quietly even though he was angry. / Even though he was angry, he spoke quietly.|تناقض.
+>tr|ترجم: لا أمانع أن أنتظر.||I don't mind waiting.|mind ثم ing.
+>fix|صحح الجملة|I'm agree, and I'm feel better now.|I agree, and I feel better now. / I agree, and I'm feeling better now. / I agree and I feel better now. / I agree, and I am feeling better now.|agree وfeel فعلان.
+>fill|أكمل بصيغة laugh|I couldn't help ____.|laughing|لم أتمالك نفسي: can't help ثم ing.
+>say|اعتذر لك أخوك عن كلام جرحك. اقبل اعتذاره بصدق||It's OK. Thank you for saying that. / Thank you for apologizing. / That's OK. Thanks for apologizing. / It hurt, but thank you for apologizing. / It's OK. Thank you for apologizing. / Thanks for apologizing. / It's OK. I forgive you. / That's OK. I forgive you.|قبول بلا تقليل مما حدث.
+>re|عبّر عن الندم بـ I wish|I shouted at my son this morning.|I wish I hadn't shouted at my son this morning. / I wish I hadn't shouted at my son. / I wish I had not shouted at my son this morning.|had بعد wish للماضي.
+@p-b1-06|B1|Giving and getting help online|طلب المساعدة في التقنية
+>say|اكتب إلى الدعم: نسيت كلمة المرور ولم تصلك رسالة الاستعادة||I forgot my password, and I haven't received the reset email. / I forgot my password and I haven't received the reset email. / I've forgotten my password, and I haven't received the reset email. / I forgot my password, and the reset email hasn't arrived. / I've forgotten my password and the reset email hasn't arrived. / I forgot my password, but the reset email hasn't arrived.|المشكلة وما جربته.
+>fix|صحح الجملة|I can't to open the attachment.|I can't open the attachment. / I cannot open the attachment.|لا to بعد can't.
+>tr|ترجم: لا أستطيع تسجيل الدخول إلى حسابي.||I can't log in to my account. / I can't log into my account. / I can't sign in to my account. / I cannot log in to my account. / I'm unable to log in to my account.|الدخول إلى حساب: log in to.
+>fill|أكمل بكلمة واحدة|Have you backed ____ your photos?|up|نسخة احتياطية: back up.
+>re|اجعلها خطوة واضحة بأصل الفعل|You should go to Settings and then you tap Sound.|Go to Settings and tap Sound. / Go to Settings, then tap Sound. / Go to Settings and then tap Sound. / Go to Settings, and then tap Sound.|التعليمات بصيغة الأمر.
+>tr|ترجم: التطبيق يغلق وحده كلما فتحته.||The app closes every time I open it. / The app crashes every time I open it. / The app closes by itself every time I open it. / The app closes whenever I open it. / The app crashes whenever I open it. / The app shuts down every time I open it.|every time كلما.
+>say|سألك الدعم: Which device are you using? هاتف عمره سنتان||A two-year-old phone. / I'm using a two-year-old phone. / It's a two-year-old phone. / My phone is two years old. / I'm using a phone that's two years old.|two-year-old صفة بلا s.
+>fix|صحح الجملة|The update has solve the problem.|The update has solved the problem. / The update solved the problem.|التصريف الثالث.
+>fill|أكمل بصيغة press|Try ____ the button for ten seconds.|pressing|try ثم ing: جرّب.
+>re|حولها إلى المبني للمجهول|We have deleted your account.|Your account has been deleted.|المهم الحساب لا من حذفه.
+>tr|ترجم: كيف أوقف الإشعارات؟||How do I turn off notifications? / How can I turn off notifications? / How do I turn off the notifications? / How do I turn notifications off? / How do I stop notifications?|الإيقاف: turn off.
+>fix|صحح السؤال|Do you know how does this app work?|Do you know how this app works?|ترتيب الجملة.
+>say|يشرح لك شخص وأنت تستعمل قارئ الشاشة. اطلب منه أن يذكر اسم الزر لا لونه||Could you tell me the name of the button, not the color? / Please tell me the name of the button, not its color. / Can you tell me the name of the button, not the color? / Could you tell me the name of the button, not its color? / What is the name of the button? / What's the button called? / What's the name of the button?|اسم الزر هو ما ينطقه القارئ.
+>fill|أكمل بكلمة واحدة|The screen went black, but the sound is ____ working.|still|استمرار.
+>re|أعد كتابتها بـ unless|If you don't save it, you'll lose it.|Unless you save it, you'll lose it. / You'll lose it unless you save it. / Unless you save it, you will lose it.|unless بلا نفي بعدها.
+>tr|ترجم: شكرًا، لقد حُلّت المشكلة.||Thanks, the problem is solved. / Thank you, the problem is solved. / Thanks, the problem has been solved. / Thank you, the problem has been solved. / Thanks, it's solved. / Thank you. The problem is solved.|إغلاق مهذب للمحادثة.
+>fix|صحح الجملة|I received an information about a payment.|I received some information about a payment. / I received information about a payment.|information لا تُعدّ.
+>fill|أكمل بصيغة share|Never ____ your code with anyone.|share|أمر بأصل الفعل.
+>say|وصلتك رسالة تطلب رقم بطاقتك. حذّر أمك||Don't click on it. It's a scam. / Don't open it. It's a scam. / Don't answer it. It's a scam. / Don't reply. It's a scam. / Be careful. It's a scam. / Mom, don't click on it. It's a scam. / Don't give them your card number. / Don't give them your card number. It's a scam.|scam احتيال.
+>re|اربطهما بـ as soon as|The download finishes. The app will open.|As soon as the download finishes, the app will open. / The app will open as soon as the download finishes.|مضارع بعد as soon as.
+@p-b1-07|B1|Agreeing, doubting, changing your mind|الموافقة والشك وتغيير الرأي
+>say|رأي صديقك يطابق رأيك تمامًا. وافقه بحماس||Exactly! / I totally agree. / Absolutely! / I completely agree. / I couldn't agree more. / That's exactly what I think. / Exactly. / Absolutely.|أقوى من yes.
+>fix|صحح الجملة|I am not agree with you.|I don't agree with you. / I disagree with you. / I do not agree with you.|agree فعل.
+>tr|ترجم: لست متأكدًا من ذلك.||I'm not sure about that. / I am not sure about that. / I'm not so sure about that.|شك لطيف.
+>re|خففها وابدأ بـ I'm not sure|That's a bad idea.|I'm not sure that's a good idea. / I'm not sure it's a good idea. / I'm not sure that is a good idea. / I'm not sure that it's a good idea.|ننفي الجيد بدل أن نقول سيئ.
+>fill|أكمل بكلمة واحدة|I've changed my ____. Let's go by train.|mind|غيرت رأيي.
+>tr|ترجم: أنت محق في نقطة واحدة.||You're right about one thing. / You are right about one thing. / You're right on one point. / You have a point.|موافقة جزئية.
+>say|سألك صديقك: Don't you think it's too expensive? وأنت توافقه إلى حد ما||Maybe a little. / I guess so. / A little, yes. / To some extent, yes. / Yes, a little. / I suppose so. / It is a little expensive. / Yes, maybe a little.|موافقة بلا حماس.
+>fix|صحح الجملة|According to my opinion, he is wrong.|In my opinion, he is wrong. / In my opinion, he's wrong. / I think he is wrong. / I think he's wrong.|according to لرأي غيرك.
+>fill|أكمل بكلمة واحدة|That's ____ I was going to say!|what / exactly what|الشيء الذي.
+>re|اعترف أنه أقنعك: استعمل convinced|You are right, I believe you now.|You've convinced me. / You have convinced me. / You convinced me. / I'm convinced. / OK, you've convinced me.|تغيير الرأي قوة لا ضعف.
+>tr|ترجم: يعتمد ذلك على السعر.||It depends on the price. / That depends on the price.|يأتي on بعد depend.
+>fix|صحح الجملة|I doubt about his story.|I doubt his story. / I have doubts about his story.|doubt شيئًا مباشرة.
+>say|يصر زميلك على رأيه وانتهى الوقت. أنهِ النقاش بود||Let's agree to disagree. / We'll have to agree to disagree. / I guess we'll have to agree to disagree. / Let's talk about it later. / Let's talk about it tomorrow. / OK, let's agree to disagree.|نختلف ونبقى أصدقاء.
+>fill|أكمل بصيغة think|I used to believe that, but now I ____ differently.|think|مضارع للرأي الحالي.
+>re|اسأل عن رأيه بـ How do you feel about|Do you like the new rules?|How do you feel about the new rules?|سؤال مفتوح.
+>tr|ترجم: لم أفكر في ذلك من قبل.||I've never thought about that before. / I hadn't thought of that. / I never thought of that before. / I've never thought of that before. / I hadn't thought about that. / I have never thought about that before.|اعتراف بفكرة جديدة.
+>fix|صحح الجملة|I think not it's true.|I don't think it's true. / I don't think it is true. / I don't think that it's true.|النفي عند think.
+>fill|أكمل بكلمة واحدة|You're right. I take it ____.|back|أسحب كلامي: take it back.
+>re|اجمعهما بـ but I still think|Your plan is cheaper. My plan is safer.|Your plan is cheaper, but I still think mine is safer. / Your plan is cheaper, but I still think my plan is safer.|اعتراف ثم ثبات.
+>say|سألوك عن رأيك ولم تسمع السؤال. اعترف واطلب إعادته||Sorry, I missed that. Could you repeat the question? / Sorry, I didn't hear the question. / Sorry, could you repeat the question? / Sorry, I didn't catch that. Could you repeat the question? / Sorry, I didn't catch the question. / Sorry, can you repeat the question? / Sorry, could you repeat the question, please?|أفضل من جواب عشوائي.
+@p-b1-08|B1|Money, bills, and choices|المال والفواتير
+>tr|ترجم: لا أستطيع أن أتحمل تكلفة ذلك.||I can't afford it. / I can't afford that. / I cannot afford it.|afford بلا تعقيد.
+>fix|صحح الجملة|I borrowed him twenty dollars.|I lent him twenty dollars.|lend تعطي وborrow تأخذ.
+>say|في فاتورتك مبلغ لا تعرفه. اسأل البنك عنه||I don't recognize this charge. / There's a charge I don't recognize. / I don't recognize this payment. / There is a charge I don't recognize. / What is this charge for? / What's this charge for?|charge مبلغ خُصم.
+>fill|أكمل بكلمة واحدة|We're saving ____ for a new roof.|up|ندخر لهدف: save up for.
+>re|قلها بـ worth|You should see it. The price is fair.|It's worth seeing. / It's worth the price. / It is worth seeing. / It's worth the money. / It is worth the price.|worth ثم ing أو اسم.
+>tr|ترجم: أنفق أكثر مما أكسب.||I spend more than I earn. / I spend more than I make.|earn أو make للدخل.
+>fix|صحح الجملة|She spends a lot of money for shoes.|She spends a lot of money on shoes.|يأتي on بعد spend.
+>say|سألك البائع: Would you like to pay in installments? تفضل الدفع مرة واحدة||No, thanks. I'd rather pay all at once. / I'd rather pay all at once. / I'd prefer to pay all at once. / No, thank you. I'd rather pay in full. / I'd rather pay in full. / I'd prefer to pay in full. / No, thanks. I'll pay in full. / I'll pay in full.|في دفعة واحدة: all at once أو in full.
+>fill|أكمل بصيغة charge|You were ____ twice for the same meal.|charged|مبني للمجهول.
+>re|أعد كتابتها بـ used to|Bread cost less in the past.|Bread used to cost less. / Bread used to be cheaper. / Bread used to cost less in the past.|حال تغير.
+>tr|ترجم: احتفظ بالباقي.||Keep the change.|change هنا الفكة.
+>fix|صحح الجملة|He owes to me fifty riyals.|He owes me fifty riyals.|owe شخصًا مباشرة.
+>fill|أكمل بكلمة واحدة|Dinner's ____ me tonight.|on|على حسابي.
+>say|حان وقت تقسيم الحساب مع أصدقائك. اقترح ذلك||Let's split the bill. / Shall we split the bill? / Why don't we split the bill? / Let's split the check. / Shall we split the check? / Can we split the bill?|split the bill نقسم الحساب.
+>re|اجمعهما بـ if وابدأ بالخيال|I don't earn enough. I can't move.|If I earned enough, I could move. / If I earned more, I could move. / If I earned enough, I would move. / If I earned more, I would move. / If I earned enough, I'd move. / If I earned more, I'd move.|خيال في الحاضر.
+>tr|ترجم: هل هذا أفضل سعر عندك؟||Is that your best price? / Is this your best price? / Is that the best price you have? / Is this the best price you have?|بداية التفاوض.
+>fix|صحح الجملة|The price has rised again.|The price has risen again.|rise ثم risen.
+>fill|أكمل بكلمة واحدة|It was a complete ____ of money.|waste|إهدار للمال.
+>re|حولها إلى سؤال غير مباشر وابدأ بـ Could you tell me|When will I get my refund?|Could you tell me when I will get my refund? / Could you tell me when I'll get my refund?|ترتيب الجملة.
+>say|اشترى أخوك هاتفًا ثانيًا بلا حاجة. انصحه بلطف||Do you really need another phone? / Maybe you should save your money. / If I were you, I'd save the money. / Do you really need it? / If I were you, I would save the money. / Maybe you should save the money.|سؤال ألطف من لوم.

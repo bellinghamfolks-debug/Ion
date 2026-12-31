@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Does Music Help You Study?",
+  "titleAr": "هل تساعدك الموسيقى على الدراسة؟",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Half of my students study with music, and the other half can't imagine how. Both halves are sure that they are right. The research, as so often, gives a slightly annoying answer: it depends on the music, on the task, and on you.",
+    "ar": "نصف طلابي يدرسون مع الموسيقى، والنصف الآخر لا يتصور كيف يمكن ذلك. وكل نصف متأكد أنه على حق. والبحث، كما يحدث كثيرًا، يقدم جوابًا مزعجًا قليلًا: يعتمد الأمر على الموسيقى والمهمة وعليك أنت."
+   },
+   {
+    "text": "Let's begin with the words. When you read or write, you are using language, and a song with words is using it too. Studies fairly consistently find that singing in a language you understand makes reading harder. Listeners often don't notice. They feel that the time passes pleasantly, and they mistake this for learning.",
+    "ar": "لنبدأ بالكلمات. حين تقرأ أو تكتب فأنت تستعمل اللغة، والأغنية ذات الكلمات تستعملها أيضًا. تجد الدراسات باطراد إلى حد كبير أن الغناء بلغة تفهمها يصعّب القراءة. وكثيرًا ما لا ينتبه المستمعون. يشعرون بأن الوقت يمر ممتعًا، فيظنون ذلك تعلمًا."
+   },
+   {
+    "text": "For simple and repetitive work the picture changes. Sorting papers, doing exercises that you have already understood, cleaning a kitchen: here music can lift your mood and keep you going, and a person who keeps going gets more done. The gain comes from the mood, not from any magic in the notes. You may have heard that listening to Mozart makes people more intelligent. The original study was much more modest than that. It found a small improvement in one kind of task, lasting a matter of minutes, and later research suggests that anything you enjoy can have a similar effect.",
+    "ar": "في الأعمال البسيطة المتكررة تتغير الصورة. ترتيب الأوراق، أو حل تمارين فهمتها من قبل، أو تنظيف المطبخ: هنا يمكن للموسيقى أن ترفع مزاجك وتبقيك مستمرًا، ومن يستمر ينجز أكثر. المكسب من المزاج لا من سحر في النغمات. لعلك سمعت أن الاستماع إلى موتسارت يجعل الناس أذكى. كانت الدراسة الأصلية أكثر تواضعًا بكثير. وجدت تحسنًا صغيرًا في نوع واحد من المهام دام دقائق، وتوحي أبحاث لاحقة بأن أي شيء تستمتع به قد يكون له أثر مشابه."
+   },
+   {
+    "text": "Silence isn't always the perfect alternative. If your only choices are a noisy office and quiet music without words, the music may win, because sudden speech is what disturbs us most.",
+    "ar": "وليس الصمت دائمًا البديل المثالي. إن كان خياراك الوحيدان مكتبًا صاخبًا أو موسيقى هادئة بلا كلمات، فقد تفوز الموسيقى، لأن الكلام المفاجئ هو أكثر ما يزعجنا."
+   },
+   {
+    "text": "So test yourself, honestly. Learn twenty words with your favorite singer and twenty without, and check both lists the next day. Don't ask which evening was nicer. Ask which list is still there.",
+    "ar": "فاختبر نفسك بصدق. تعلم عشرين كلمة مع مغنيك المفضل وعشرين دونه، وراجع القائمتين في اليوم التالي. لا تسأل أي المساءين كان أجمل، بل أي القائمتين ما زالت باقية."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which choice fits the research best for reading a difficult article?",
+    "choices": [
+     "Quiet music without words",
+     "Your favorite songs in English",
+     "A radio talk show"
+    ],
+    "answer": "Quiet music without words",
+    "why": "الكلمات تنافس القراءة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What mistake do some listeners make?",
+    "choices": [
+     "They confuse enjoyment with learning",
+     "They choose music that is too quiet",
+     "They study for too long"
+    ],
+    "answer": "They confuse enjoyment with learning",
+    "why": "يشعرون بالمتعة فيحسبونها تعلمًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"More modest,\" about the Mozart study, means that it claimed ____.",
+    "choices": [
+     "less than people think",
+     "more than it found",
+     "the same as other studies"
+    ],
+    "answer": "less than people think",
+    "why": "ادعت أقل مما يُشاع.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does the writer suggest a test with two lists?",
+    "choices": [
+     "To give you your own evidence",
+     "To make you stop listening to music",
+     "To advertise a singer"
+    ],
+    "answer": "To give you your own evidence",
+    "why": "دليلك أنت لا ظنك.",
+    "kind": "purpose"
+   },
+   {
+    "q": "What disturbs people most in an office?",
+    "choices": [
+     "Sudden speech",
+     "Soft music",
+     "Complete silence"
+    ],
+    "answer": "Sudden speech",
+    "why": "في الفقرة الرابعة.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "consistently",
+    "ar": "باطراد"
+   },
+   {
+    "en": "repetitive",
+    "ar": "متكرر"
+   },
+   {
+    "en": "improvement",
+    "ar": "تحسن"
+   },
+   {
+    "en": "alternative",
+    "ar": "بديل"
+   },
+   {
+    "en": "disturbs",
+    "ar": "يزعج"
+   },
+   {
+    "en": "task",
+    "ar": "مهمة"
+   }
+  ]
+ },
+ "log": []
+}

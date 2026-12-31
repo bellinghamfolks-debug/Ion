@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Tyranny of the Average",
+  "titleAr": "طغيان المتوسط",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "In the early 1950s the American air force had a problem: its pilots kept losing control of their planes. The cockpit had been built around the average pilot of 1926, and it was assumed that men had simply grown. A young researcher, Gilbert Daniels, was asked to help measure more than four thousand pilots so that a new average could be calculated.",
+    "ar": "في مطلع خمسينيات القرن الماضي واجه سلاح الجو الأمريكي مشكلة: كان طياروه يفقدون السيطرة على طائراتهم مرة بعد مرة. كانت قمرة القيادة قد بُنيت على مقاس الطيار المتوسط في عام 1926، وافتُرض أن الرجال كبرت أجسامهم فحسب. طُلب من باحث شاب اسمه غيلبرت دانيلز أن يساعد في قياس أكثر من أربعة آلاف طيار لحساب متوسط جديد."
+   },
+   {
+    "text": "Daniels asked a question that nobody had thought worth asking. How many of these men were actually average? He took ten measurements, height, chest, sleeve, and so on, and counted those who fell within the middle range on all of them. The answer was none. Not a single pilot out of more than four thousand fitted the cockpit that had been designed to fit everybody.",
+    "ar": "طرح دانيلز سؤالًا لم يخطر لأحد أنه يستحق أن يُطرح: كم من هؤلاء الرجال متوسط فعلًا؟ أخذ عشرة قياسات، الطول والصدر والكم وغيرها، وعدّ من وقعوا في المدى الأوسط فيها جميعًا. كان الجواب: لا أحد. لم يناسب طيار واحد من بين أكثر من أربعة آلاف تلك القمرة التي صُممت لتناسب الجميع."
+   },
+   {
+    "text": "The solution now looks obvious, which is usually the sign of a good one. The air force demanded that seats, pedals, and straps be adjustable. Manufacturers protested that it would be ruinously expensive; it turned out to be neither expensive nor difficult. We sit in the consequences every time we slide a car seat forward.",
+    "ar": "يبدو الحل الآن بديهيًا، وهذه عادة علامة الحل الجيد. طالب سلاح الجو بأن تكون المقاعد والدواسات والأحزمة قابلة للتعديل. احتج المصنّعون بأن ذلك سيكلف ثروة، ثم تبيّن أنه ليس غاليًا ولا صعبًا. ونحن نجلس في ثمار ذلك كلما حركنا مقعد سيارة إلى الأمام."
+   },
+   {
+    "text": "The story is often told as a triumph of engineering. I would rather read it as a warning about a habit of mind. An average is an excellent description of a crowd and a poor description of any person in it. The average family with 1.7 children has never sat down to dinner. Yet we go on writing textbooks for the average pupil, planning shifts for the average nurse, and then treating those who don't fit as though the fault lay in them.",
+    "ar": "كثيرًا ما تُروى القصة على أنها انتصار للهندسة. وأفضّل أن أقرأها تحذيرًا من عادة ذهنية. المتوسط وصف ممتاز للحشد ووصف رديء لأي فرد فيه. فالأسرة المتوسطة التي عندها 1.7 طفل لم تجلس إلى العشاء قط. ومع ذلك نواصل كتابة كتب مدرسية للتلميذ المتوسط، ونخطط المناوبات للممرضة المتوسطة، ثم نعامل من لا يناسبهم ذلك كأن العيب فيهم."
+   },
+   {
+    "text": "It is no accident that the people who first demanded adjustable things were so often those whom the average had left out altogether. The curb that slopes down to the street was fought for by wheelchair users; it is now used, without a thought, by everyone with a suitcase. Design for the edges, and the middle tends to look after itself. The reverse, as four thousand pilots could testify, has never been true.",
+    "ar": "وليس مصادفة أن أول من طالبوا بأشياء قابلة للتعديل كانوا كثيرًا ممن أسقطهم المتوسط من حسابه تمامًا. فالرصيف المنحدر إلى الشارع ناضل من أجله مستعملو الكراسي المتحركة، واليوم يستعمله دون تفكير كل من يجر حقيبة. صمّم للأطراف، والوسط يتدبر أمره غالبًا. أما العكس، كما يشهد أربعة آلاف طيار، فلم يصح قط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was wrong with the original assumption about the pilots?",
+    "choices": [
+     "It looked for a better average",
+     "It ignored how heavy planes were",
+     "It trusted the pilots too much"
+    ],
+    "answer": "It looked for a better average",
+    "why": "حسبوا أن المشكلة في قِدم المتوسط، لا في فكرة المتوسط.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which statement best expresses the argument?",
+    "choices": [
+     "Things built for the average may fit nobody",
+     "Pilots should be chosen by their size",
+     "Averages should never be calculated"
+    ],
+    "answer": "Things built for the average may fit nobody",
+    "why": "ما صُمم للمتوسط لم يناسب أحدًا.",
+    "kind": "main"
+   },
+   {
+    "q": "Why does the writer mention the family with 1.7 children?",
+    "choices": [
+     "To show that an average can't be a real person",
+     "To criticize the size of modern families",
+     "To give a fact about dinner habits"
+    ],
+    "answer": "To show that an average can't be a real person",
+    "why": "لا توجد أسرة حقيقية كهذه.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Ruinously expensive\" means so expensive that it ____.",
+    "choices": [
+     "could destroy a business",
+     "is worth paying for",
+     "must be kept secret"
+    ],
+    "answer": "could destroy a business",
+    "why": "مكلف إلى حد الإفلاس.",
+    "kind": "word"
+   },
+   {
+    "q": "What does the example of the curb add?",
+    "choices": [
+     "Design for a few can help many",
+     "Streets were safer in the past",
+     "Suitcases have become heavier"
+    ],
+    "answer": "Design for a few can help many",
+    "why": "تصميم للأطراف نفع الجميع.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "assumed",
+    "ar": "مفترض"
+   },
+   {
+    "en": "adjustable",
+    "ar": "قابل للتعديل"
+   },
+   {
+    "en": "consequences",
+    "ar": "عواقب"
+   },
+   {
+    "en": "testify",
+    "ar": "يشهد"
+   },
+   {
+    "en": "altogether",
+    "ar": "تمامًا"
+   },
+   {
+    "en": "obvious",
+    "ar": "بديهي"
+   }
+  ]
+ },
+ "log": []
+}

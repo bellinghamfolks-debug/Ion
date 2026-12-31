@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Agreeing, doubting, changing your mind",
+  "titleAr": "الموافقة والشك وتغيير الرأي",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "رأي صديقك يطابق رأيك تمامًا. وافقه بحماس",
+    "given": "",
+    "answers": [
+     "Exactly!",
+     "I totally agree.",
+     "Absolutely!",
+     "I completely agree.",
+     "I couldn't agree more.",
+     "That's exactly what I think.",
+     "Exactly.",
+     "Absolutely."
+    ],
+    "why": "أقوى من yes."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am not agree with you.",
+    "answers": [
+     "I don't agree with you.",
+     "I disagree with you.",
+     "I do not agree with you."
+    ],
+    "why": "agree فعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لست متأكدًا من ذلك.",
+    "given": "",
+    "answers": [
+     "I'm not sure about that.",
+     "I am not sure about that.",
+     "I'm not so sure about that."
+    ],
+    "why": "شك لطيف."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها وابدأ بـ I'm not sure",
+    "given": "That's a bad idea.",
+    "answers": [
+     "I'm not sure that's a good idea.",
+     "I'm not sure it's a good idea.",
+     "I'm not sure that is a good idea.",
+     "I'm not sure that it's a good idea."
+    ],
+    "why": "ننفي الجيد بدل أن نقول سيئ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I've changed my ____. Let's go by train.",
+    "answers": [
+     "mind"
+    ],
+    "why": "غيرت رأيي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنت محق في نقطة واحدة.",
+    "given": "",
+    "answers": [
+     "You're right about one thing.",
+     "You are right about one thing.",
+     "You're right on one point.",
+     "You have a point."
+    ],
+    "why": "موافقة جزئية."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديقك: Don't you think it's too expensive? وأنت توافقه إلى حد ما",
+    "given": "",
+    "answers": [
+     "Maybe a little.",
+     "I guess so.",
+     "A little, yes.",
+     "To some extent, yes.",
+     "Yes, a little.",
+     "I suppose so.",
+     "It is a little expensive.",
+     "Yes, maybe a little."
+    ],
+    "why": "موافقة بلا حماس."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "According to my opinion, he is wrong.",
+    "answers": [
+     "In my opinion, he is wrong.",
+     "In my opinion, he's wrong.",
+     "I think he is wrong.",
+     "I think he's wrong."
+    ],
+    "why": "according to لرأي غيرك."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "That's ____ I was going to say!",
+    "answers": [
+     "what",
+     "exactly what"
+    ],
+    "why": "الشيء الذي."
+   },
+   {
+    "kind": "re",
+    "ask": "اعترف أنه أقنعك: استعمل convinced",
+    "given": "You are right, I believe you now.",
+    "answers": [
+     "You've convinced me.",
+     "You have convinced me.",
+     "You convinced me.",
+     "I'm convinced.",
+     "OK, you've convinced me."
+    ],
+    "why": "تغيير الرأي قوة لا ضعف."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يعتمد ذلك على السعر.",
+    "given": "",
+    "answers": [
+     "It depends on the price.",
+     "That depends on the price."
+    ],
+    "why": "يأتي on بعد depend."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I doubt about his story.",
+    "answers": [
+     "I doubt his story.",
+     "I have doubts about his story."
+    ],
+    "why": "doubt شيئًا مباشرة."
+   },
+   {
+    "kind": "say",
+    "ask": "يصر زميلك على رأيه وانتهى الوقت. أنهِ النقاش بود",
+    "given": "",
+    "answers": [
+     "Let's agree to disagree.",
+     "We'll have to agree to disagree.",
+     "I guess we'll have to agree to disagree.",
+     "Let's talk about it later.",
+     "Let's talk about it tomorrow.",
+     "OK, let's agree to disagree."
+    ],
+    "why": "نختلف ونبقى أصدقاء."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة think",
+    "given": "I used to believe that, but now I ____ differently.",
+    "answers": [
+     "think"
+    ],
+    "why": "مضارع للرأي الحالي."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن رأيه بـ How do you feel about",
+    "given": "Do you like the new rules?",
+    "answers": [
+     "How do you feel about the new rules?"
+    ],
+    "why": "سؤال مفتوح."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أفكر في ذلك من قبل.",
+    "given": "",
+    "answers": [
+     "I've never thought about that before.",
+     "I hadn't thought of that.",
+     "I never thought of that before.",
+     "I've never thought of that before.",
+     "I hadn't thought about that.",
+     "I have never thought about that before."
+    ],
+    "why": "اعتراف بفكرة جديدة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I think not it's true.",
+    "answers": [
+     "I don't think it's true.",
+     "I don't think it is true.",
+     "I don't think that it's true."
+    ],
+    "why": "النفي عند think."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "You're right. I take it ____.",
+    "answers": [
+     "back"
+    ],
+    "why": "أسحب كلامي: take it back."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ but I still think",
+    "given": "Your plan is cheaper. My plan is safer.",
+    "answers": [
+     "Your plan is cheaper, but I still think mine is safer.",
+     "Your plan is cheaper, but I still think my plan is safer."
+    ],
+    "why": "اعتراف ثم ثبات."
+   },
+   {
+    "kind": "say",
+    "ask": "سألوك عن رأيك ولم تسمع السؤال. اعترف واطلب إعادته",
+    "given": "",
+    "answers": [
+     "Sorry, I missed that. Could you repeat the question?",
+     "Sorry, I didn't hear the question.",
+     "Sorry, could you repeat the question?",
+     "Sorry, I didn't catch that. Could you repeat the question?",
+     "Sorry, I didn't catch the question.",
+     "Sorry, can you repeat the question?",
+     "Sorry, could you repeat the question, please?"
+    ],
+    "why": "أفضل من جواب عشوائي."
+   }
+  ]
+ },
+ "log": []
+}

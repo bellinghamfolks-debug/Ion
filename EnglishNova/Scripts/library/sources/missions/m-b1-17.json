@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Describe an Accident You Saw",
+  "titleAr": "صف حادثًا شهدته",
+  "area": "services",
+  "goals": [
+   "حدد أين كنت وماذا كنت تفعل.",
+   "احكِ بالترتيب وافصل ما رأيته عما سمعته.",
+   "قل ما لست متأكدًا منه."
+  ],
+  "phrases": [
+   {
+    "en": "I was standing",
+    "ar": "كنت واقفًا"
+   },
+   {
+    "en": "Just as",
+    "ar": "وفي اللحظة التي"
+   },
+   {
+    "en": "I didn't see it, but I heard",
+    "ar": "لم أره، لكنني سمعت"
+   },
+   {
+    "en": "I couldn't say for sure",
+    "ar": "لا أستطيع أن أجزم"
+   }
+  ],
+  "model": [
+   {
+    "en": "I was standing at the bus stop, about ten meters away.",
+    "ar": "كنت واقفًا عند موقف الحافلات، على بعد عشرة أمتار تقريبًا."
+   },
+   {
+    "en": "Just as the bike passed, somebody opened the door of the parked car.",
+    "ar": "وفي اللحظة التي مرت فيها الدراجة فتح أحد باب السيارة الواقفة."
+   },
+   {
+    "en": "I didn't see it, but I heard the bell first, twice, and then the crash.",
+    "ar": "لم أره، لكنني سمعت الجرس أولًا مرتين، ثم الاصطدام."
+   },
+   {
+    "en": "So the cyclist did warn them.",
+    "ar": "إذن الدراج نبّههم فعلًا."
+   },
+   {
+    "en": "How fast was he going? I couldn't say for sure. Not very fast, I think.",
+    "ar": "كم كانت سرعته؟ لا أستطيع أن أجزم. لم تكن كبيرة فيما أظن."
+   }
+  ],
+  "situation": "رأيت أو سمعت دراجة تصطدم بباب سيارة، والشرطية تأخذ أقوال الشهود.",
+  "role": "You are a police officer taking notes. Ask what the person saw and what they only heard. Ask how sure they are about one detail.",
+  "opening": {
+   "en": "You were here when it happened. What can you tell me?",
+   "ar": "كنت هنا حين حدث ذلك. ماذا تستطيع أن تخبرني؟"
+  }
+ },
+ "log": []
+}

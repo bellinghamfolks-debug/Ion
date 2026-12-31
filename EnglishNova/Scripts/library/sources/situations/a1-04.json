@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "The Wrong Bus",
+  "titleAr": "الحافلة الخطأ",
+  "lines": [
+   {
+    "speaker": "P",
+    "voice": "young-female",
+    "text": "Hello. Does this bus go to the museum?",
+    "ar": "مرحبًا. هل تذهب هذه الحافلة إلى المتحف؟"
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "No, this is the nine. You want the nineteen.",
+    "ar": "لا، هذه رقم تسعة. أنتِ تريدين تسعة عشر."
+   },
+   {
+    "speaker": "P",
+    "voice": "young-female",
+    "text": "Oh! Nine, nineteen. I didn't hear it well.",
+    "ar": "آه! تسعة، تسعة عشر. لم أسمعها جيدًا."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "It's okay. Get off at the next stop.",
+    "ar": "لا بأس. انزلي في المحطة القادمة."
+   },
+   {
+    "speaker": "P",
+    "voice": "young-female",
+    "text": "And then?",
+    "ar": "ثم ماذا؟"
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Cross the street and wait there.",
+    "ar": "اعبري الشارع وانتظري هناك."
+   },
+   {
+    "speaker": "R",
+    "voice": "uk-female",
+    "text": "I'm going to the museum too. Come with me.",
+    "ar": "أنا أيضًا ذاهبة إلى المتحف. تعالي معي."
+   },
+   {
+    "speaker": "P",
+    "voice": "young-female",
+    "text": "That's very kind. Do I pay again?",
+    "ar": "هذا لطف كبير. هل أدفع مرة أخرى؟"
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "No, your ticket is good for one hour.",
+    "ar": "لا، تذكرتك صالحة ساعة واحدة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which bus does she need?",
+    "choices": [
+     "Nineteen",
+     "Nine",
+     "Ninety"
+    ],
+    "answer": "Nineteen",
+    "why": "تسعة عشر."
+   },
+   {
+    "q": "Why did she take the wrong bus?",
+    "choices": [
+     "Two numbers sound the same to her",
+     "She didn't have a ticket",
+     "The driver was wrong"
+    ],
+    "answer": "Two numbers sound the same to her",
+    "why": "تشابه الرقمان في السمع."
+   },
+   {
+    "q": "Where is the other bus stop?",
+    "choices": [
+     "Across the street",
+     "Behind the museum",
+     "At this stop"
+    ],
+    "answer": "Across the street",
+    "why": "اعبري الشارع."
+   },
+   {
+    "q": "What is true about her ticket?",
+    "choices": [
+     "She can use it again",
+     "It is only for small children",
+     "She lost it"
+    ],
+    "answer": "She can use it again",
+    "why": "صالحة ساعة كاملة."
+   }
+  ],
+  "words": [
+   {
+    "en": "get off",
+    "ar": "ينزل من الحافلة"
+   },
+   {
+    "en": "cross",
+    "ar": "يعبر"
+   },
+   {
+    "en": "ticket",
+    "ar": "تذكرة"
+   },
+   {
+    "en": "kind",
+    "ar": "لطيف"
+   }
+  ],
+  "level": "A1"
+ },
+ "log": []
+}

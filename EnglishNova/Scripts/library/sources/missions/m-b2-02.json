@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Refuse a Favor You Can't Do",
+  "titleAr": "اعتذر عن خدمة لا تقدر عليها",
+  "area": "friends",
+  "goals": [
+   "ارفض بوضوح دون تبرير طويل.",
+   "افصل بين الرفض والصداقة.",
+   "اعرض مساعدة أخرى حقيقية."
+  ],
+  "phrases": [
+   {
+    "en": "I'm not going to be able to",
+    "ar": "لن أستطيع أن"
+   },
+   {
+    "en": "It isn't about",
+    "ar": "الأمر لا يتعلق بـ"
+   },
+   {
+    "en": "What I can do is",
+    "ar": "ما أستطيعه هو"
+   },
+   {
+    "en": "I hope you",
+    "ar": "أرجو أن"
+   }
+  ],
+  "model": [
+   {
+    "en": "I'm not going to be able to sign, and I wanted to say so straight away.",
+    "ar": "لن أستطيع أن أوقّع، وأردت أن أقول ذلك فورًا."
+   },
+   {
+    "en": "It isn't about trust. I made a rule for myself after my uncle lost his house this way.",
+    "ar": "الأمر لا يتعلق بالثقة. وضعت لنفسي قاعدة بعد أن خسر عمي بيته بهذه الطريقة."
+   },
+   {
+    "en": "He had signed for someone he trusted, too.",
+    "ar": "وكان هو أيضًا قد وقّع لمن يثق به."
+   },
+   {
+    "en": "What I can do is sit down with you on Saturday and go through the numbers, line by line.",
+    "ar": "ما أستطيعه هو أن أجلس معك يوم السبت ونراجع الأرقام سطرًا سطرًا."
+   },
+   {
+    "en": "There may be a smaller loan that doesn't need a second name. I hope you can live with that answer.",
+    "ar": "ربما يوجد قرض أصغر لا يحتاج إلى اسم ثانٍ. أرجو أن تتقبل هذا الجواب."
+   }
+  ],
+  "situation": "صديق يطلب أن تكفله في قرض، وأنت غير مرتاح لذلك.",
+  "role": "You are a close friend. You need someone to guarantee a loan. You are embarrassed. Ask \"Don't you trust me?\" once.",
+  "opening": {
+   "en": "It's only a signature. The bank just wants a second name.",
+   "ar": "إنه مجرد توقيع. البنك يريد اسمًا ثانيًا فقط."
+  }
+ },
+ "log": []
+}

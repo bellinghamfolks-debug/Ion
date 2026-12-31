@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "The Cake That Failed",
+  "titleAr": "الكعكة التي فشلت",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "For my son's birthday I wanted to make a chocolate cake. I followed the recipe on my phone. I put in the flour, the eggs, the sugar, and the chocolate. After forty minutes I opened the oven. The cake was as flat as a book.",
+    "ar": "أردت أن أصنع كعكة شوكولاتة لعيد ميلاد ابني. اتبعت الوصفة على هاتفي. وضعت الدقيق والبيض والسكر والشوكولاتة. بعد أربعين دقيقة فتحت الفرن. كانت الكعكة مسطحة كأنها كتاب."
+   },
+   {
+    "text": "I read the recipe again. \"Add two teaspoons of baking powder.\" I looked at the table. The baking powder was still there, and it was still closed. The guests were coming in one hour.",
+    "ar": "قرأت الوصفة مرة أخرى: «أضف ملعقتين صغيرتين من مسحوق الخبز». نظرت إلى الطاولة. كان مسحوق الخبز ما زال هناك، وما زال مغلقًا. والضيوف قادمون بعد ساعة."
+   },
+   {
+    "text": "My mother didn't say anything. She cut the flat cake into small squares, put cold cream between them, and wrote a new name on a card: \"Chocolate Sandwiches.\"",
+    "ar": "لم تقل أمي شيئًا. قطعت الكعكة المسطحة مربعات صغيرة، ووضعت بينها قشدة باردة، وكتبت اسمًا جديدًا على بطاقة: «شطائر الشوكولاتة»."
+   },
+   {
+    "text": "The children ate all of them in five minutes. Two mothers asked me for the recipe. I told them the truth, but I think they didn't believe me.",
+    "ar": "أكلها الأطفال كلها في خمس دقائق. طلبت مني أمّان الوصفة. أخبرتهما بالحقيقة، لكنني أظن أنهما لم تصدقاني."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was the cake flat?",
+    "choices": [
+     "She forgot one thing",
+     "The oven was cold",
+     "She used too much sugar"
+    ],
+    "answer": "She forgot one thing",
+    "why": "مسحوق الخبز بقي مغلقًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "What did the grandmother do?",
+    "choices": [
+     "She changed a mistake into something new",
+     "She made another cake",
+     "She told the guests to wait"
+    ],
+    "answer": "She changed a mistake into something new",
+    "why": "غيّرت الشكل والاسم.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"recipe\" tells you how to ____.",
+    "choices": [
+     "cook something",
+     "invite people",
+     "write a card"
+    ],
+    "answer": "cook something",
+    "why": "وصفة الطبخ.",
+    "kind": "word"
+   },
+   {
+    "q": "The \"truth\" that she told the mothers was that ____.",
+    "choices": [
+     "it was a mistake",
+     "her son made it",
+     "she bought it"
+    ],
+    "answer": "it was a mistake",
+    "why": "الوصفة هي نسيان مسحوق الخبز.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "recipe",
+    "ar": "وصفة"
+   },
+   {
+    "en": "flat",
+    "ar": "مسطح"
+   },
+   {
+    "en": "guests",
+    "ar": "ضيوف"
+   },
+   {
+    "en": "the truth",
+    "ar": "الحقيقة"
+   }
+  ]
+ },
+ "log": []
+}

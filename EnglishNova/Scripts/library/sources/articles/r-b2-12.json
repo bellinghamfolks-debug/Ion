@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Translating a Joke",
+  "titleAr": "ترجمة نكتة",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "I interpret at conferences, which means that I say in English what somebody is saying in Arabic, about three seconds later. Medicine is hard. Law is harder. But the moment that every interpreter dreads begins with a smile and the words, \"That reminds me of a joke.\"",
+    "ar": "أعمل مترجمة فورية في المؤتمرات، أي أقول بالإنجليزية ما يقوله شخص بالعربية بعد نحو ثلاث ثوانٍ. الطب صعب، والقانون أصعب. لكن اللحظة التي يخشاها كل مترجم فوري تبدأ بابتسامة وعبارة: «هذا يذكرني بنكتة»."
+   },
+   {
+    "text": "Most jokes depend on something that doesn't travel: a word with two meanings, an accent, a politician whom nobody outside the country has heard of. You have three seconds to decide what to save. If you save the words, you lose the laugh. If you save the laugh, you may have to throw away every single word.",
+    "ar": "معظم النكات يعتمد على شيء لا يسافر: كلمة لها معنيان، أو لهجة، أو سياسي لم يسمع به أحد خارج البلد. أمامك ثلاث ثوانٍ لتقرر ماذا تنقذ. إن أنقذت الكلمات خسرت الضحكة، وإن أنقذت الضحكة فقد تضطر إلى رمي كل كلمة."
+   },
+   {
+    "text": "There is a story, told about many different interpreters, in which one of them simply said, \"He is telling a joke that can't be translated. Please laugh now.\" The audience roared, and the speaker was delighted. I have never dared to do it. I have, however, replaced a joke about a donkey and a tax collector with one about an umbrella. The laughter arrived exactly on time. Afterwards the speaker congratulated me on my accuracy.",
+    "ar": "تُروى عن مترجمين كثيرين قصة قال فيها أحدهم ببساطة: «إنه يحكي نكتة لا تُترجم. اضحكوا الآن من فضلكم». انفجر الجمهور ضحكًا وسُر المتحدث. لم أجرؤ على ذلك قط. لكنني وضعت مرة مكان نكتة عن حمار وجابي ضرائب نكتة عن مظلة. وصل الضحك في موعده تمامًا، وبعدها هنأني المتحدث على دقتي."
+   },
+   {
+    "text": "Was it accurate? I have thought about this more than is healthy. A dictionary would say no. But he hadn't told that joke in order to inform three hundred engineers about donkeys. He had told it because the room was cold and he was nervous, and he needed them on his side. That, I translated.",
+    "ar": "هل كانت ترجمة دقيقة؟ فكرت في هذا أكثر مما ينبغي. سيقول القاموس لا. لكنه لم يحكِ النكتة ليعلّم ثلاثمئة مهندس شيئًا عن الحمير، بل لأن القاعة كانت باردة وكان متوترًا ويحتاج إلى أن يكونوا في صفه. وهذا ما ترجمته."
+   },
+   {
+    "text": "My advice to learners is related. When someone tells you a joke in English and you don't understand it, don't laugh a second late and hope. Ask. An explained joke is never funny, but a person who is willing to explain one is usually a friend.",
+    "ar": "ونصيحتي للمتعلمين قريبة من هذا. حين يحكي لك أحد نكتة بالإنجليزية ولا تفهمها، فلا تضحك متأخرًا ثانية وأنت ترجو أن يمر الأمر. اسأل. النكتة المشروحة لا تُضحك أبدًا، لكن من يقبل أن يشرحها لك صديق في الغالب."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did the interpreter believe she had translated?",
+    "choices": [
+     "The purpose of the joke",
+     "The exact words of the joke",
+     "The rules of the tax office"
+    ],
+    "answer": "The purpose of the joke",
+    "why": "غرض النكتة: كسب القاعة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why is the speaker's praise amusing?",
+    "choices": [
+     "She had changed the joke completely",
+     "He hadn't heard any of the laughter",
+     "She had refused to translate"
+    ],
+    "answer": "She had changed the joke completely",
+    "why": "هنأها على الدقة وقد بدلت النكتة.",
+    "kind": "infer"
+   },
+   {
+    "q": "To \"dread\" something is to ____.",
+    "choices": [
+     "think of it with fear",
+     "hope for it",
+     "forget about it"
+    ],
+    "answer": "think of it with fear",
+    "why": "يخشاه.",
+    "kind": "word"
+   },
+   {
+    "q": "What does the last paragraph give?",
+    "choices": [
+     "Advice for language learners",
+     "A rule for interpreters",
+     "A joke about friends"
+    ],
+    "answer": "Advice for language learners",
+    "why": "نصيحة للمتعلمين.",
+    "kind": "purpose"
+   },
+   {
+    "q": "How long does she have before she speaks?",
+    "choices": [
+     "About three seconds",
+     "About one minute",
+     "No time at all"
+    ],
+    "answer": "About three seconds",
+    "why": "ثلاث ثوانٍ تقريبًا.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "depend on",
+    "ar": "يعتمد على"
+   },
+   {
+    "en": "audience",
+    "ar": "جمهور"
+   },
+   {
+    "en": "dared",
+    "ar": "تجرأ"
+   },
+   {
+    "en": "replaced",
+    "ar": "استبدل"
+   },
+   {
+    "en": "willing to",
+    "ar": "مستعد لـ"
+   },
+   {
+    "en": "accuracy",
+    "ar": "دقة"
+   }
+  ]
+ },
+ "log": []
+}

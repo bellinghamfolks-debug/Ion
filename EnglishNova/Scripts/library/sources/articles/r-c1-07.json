@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Should We Trust Our Gut?",
+  "titleAr": "هل نثق بحدسنا؟",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "A fire officer orders his men out of a burning kitchen without knowing why. Seconds later the floor collapses. The story, which was collected by the psychologist Gary Klein, is a favorite of those who believe in intuition, and one can see its charm. The officer felt; the officer was right; let us therefore feel more.",
+    "ar": "يأمر ضابط إطفاء رجاله بالخروج من مطبخ محترق وهو لا يعرف لماذا. بعد ثوانٍ تنهار الأرضية. هذه القصة، التي جمعها عالم النفس غاري كلاين، مفضلة عند من يؤمنون بالحدس، ومن السهل أن نرى سحرها. شعر الضابط، وكان الضابط على حق، فلنشعر إذن أكثر."
+   },
+   {
+    "text": "What tends to be left out is the officer's explanation, once he had been given time to find it. The fire had been too hot and too quiet for its size, and it hadn't reacted to the water. It was burning beneath them. His feeling wasn't a message from nowhere. It was twenty years of fires, summarized faster than he could put into words.",
+    "ar": "ما يُسقط عادة هو تفسير الضابط بعد أن أُعطي وقتًا ليجده. كانت النار أشد حرارة وأهدأ صوتًا مما يناسب حجمها، ولم تستجب للماء. كانت تشتعل تحتهم. لم يكن شعوره رسالة من لا مكان، بل عشرين سنة من الحرائق لُخّصت أسرع مما يستطيع أن يصوغه كلامًا."
+   },
+   {
+    "text": "Klein later worked with Daniel Kahneman, a famous skeptic about expert judgment, on a paper whose subtitle was \"A Failure to Disagree.\" They concluded that intuition deserves trust under two conditions. The world in question must be regular enough to be learned, and the person must have had the chance to learn it, with quick and honest feedback. Firefighting qualifies. So does chess. Predicting the long-term price of a company does not, however expensive the suit of the person who is predicting it.",
+    "ar": "عمل كلاين لاحقًا مع دانيال كانمان، المتشكك الشهير في أحكام الخبراء، على بحث عنوانه الفرعي «فشل في الاختلاف». وخلصا إلى أن الحدس يستحق الثقة بشرطين: أن يكون المجال منتظمًا بما يكفي لأن يُتعلم، وأن تكون قد أتيحت للشخص فرصة تعلمه مع نتائج سريعة وصادقة. الإطفاء يستوفي الشرطين، وكذلك الشطرنج. أما توقع سعر شركة على المدى البعيد فلا، مهما غلت بدلة من يتوقع."
+   },
+   {
+    "text": "There is an uncomfortable corollary. The feeling of certainty is the same in both cases. The fire officer and the fortune-teller are equally sure, and nothing inside either of them says which one he is. Job interviews are a good example: many managers swear that they \"just know\" within minutes, and because the candidates whom they reject are never seen again, no one is in a position to tell them how often they are wrong.",
+    "ar": "ولهذا نتيجة غير مريحة. فالإحساس باليقين واحد في الحالتين. ضابط الإطفاء وقارئة الطالع متساويان في الثقة، ولا شيء في داخل أي منهما يخبره أيهما هو. ومقابلات العمل مثال جيد: كثير من المديرين يقسمون إنهم «يعرفون فحسب» خلال دقائق، ولأن المرشحين الذين يرفضونهم لا يُرَون بعد ذلك أبدًا، فلا أحد في موضع يسمح له بأن يخبرهم كم مرة أخطؤوا."
+   },
+   {
+    "text": "So the sensible question isn't \"What does my gut say?\" but \"Where did my gut go to school?\" If it has seen a thousand cases like this one and was told each time how things turned out, listen to it, and listen quickly. If not, it may still be right. But it is guessing, in a very confident voice.",
+    "ar": "فالسؤال الحكيم ليس «ماذا يقول حدسي؟» بل «أين تعلم حدسي؟» إن كان قد رأى ألف حالة كهذه وقيل له في كل مرة كيف انتهى الأمر، فاستمع إليه، واستمع بسرعة. وإلا فقد يكون على حق أيضًا، لكنه يخمن بصوت شديد الثقة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When, according to the text, is intuition reliable?",
+    "choices": [
+     "After long practice with clear feedback",
+     "Whenever a person feels certain",
+     "Only in matters of life and death"
+    ],
+    "answer": "After long practice with clear feedback",
+    "why": "عالم منتظم وخبرة ونتائج سريعة.",
+    "kind": "main"
+   },
+   {
+    "q": "Why can't managers learn from bad interview decisions?",
+    "choices": [
+     "They never see how rejected people do",
+     "They write no notes in the interview",
+     "They are too busy to read them"
+    ],
+    "answer": "They never see how rejected people do",
+    "why": "المرفوضون لا يُرَون بعدها.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does \"Where did my gut go to school?\" mean?",
+    "choices": [
+     "What experience is my feeling based on?",
+     "Did I study biology at university?",
+     "Who taught me to be so confident?"
+    ],
+    "answer": "What experience is my feeling based on?",
+    "why": "على أي خبرة يقوم حدسي؟",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"corollary\" is something that ____.",
+    "choices": [
+     "follows from what was said",
+     "contradicts the evidence",
+     "is known to everyone"
+    ],
+    "answer": "follows from what was said",
+    "why": "نتيجة تلزم مما سبق.",
+    "kind": "word"
+   },
+   {
+    "q": "What had the fire officer noticed without realizing it?",
+    "choices": [
+     "The fire was strangely quiet",
+     "The door was locked",
+     "His men were tired"
+    ],
+    "answer": "The fire was strangely quiet",
+    "why": "أهدأ مما يناسب حجمها.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "intuition",
+    "ar": "حدس"
+   },
+   {
+    "en": "collapses",
+    "ar": "ينهار"
+   },
+   {
+    "en": "skeptic",
+    "ar": "متشكك"
+   },
+   {
+    "en": "regular",
+    "ar": "منتظم"
+   },
+   {
+    "en": "feedback",
+    "ar": "تغذية راجعة"
+   },
+   {
+    "en": "candidates",
+    "ar": "مرشحون"
+   }
+  ]
+ },
+ "log": []
+}

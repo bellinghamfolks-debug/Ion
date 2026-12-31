@@ -1,0 +1,401 @@
+@m-a1-01|A1|Tell a Taxi Where to Go|أخبر سائق الأجرة إلى أين تريد|getting around
+S: ركبت سيارة أجرة أمام المطار، والسائق لا يعرف فندقك.
+R: You are a friendly taxi driver at the airport. You don't know the hotel. Ask for the street, and ask if the person is in a hurry.
+Q: Hello! Where are you going? | مرحبًا! إلى أين تذهب؟
+N: قل اسم الفندق واسم الشارع.
+N: اسأل عن السعر.
+N: اطلب منه أن يقود ببطء أو أن ينتظر لحظة.
+*I'm going to|أنا ذاهب إلى
+*It's on|إنه في شارع
+*How much is it?|كم السعر؟
+*Can you … please?|هل يمكنك … من فضلك؟
+M: Hello. I'm going to the Park Hotel. | مرحبًا. أنا ذاهب إلى فندق بارك.
+M: It's on King Street, near the big bank. | إنه في شارع كينغ، قرب البنك الكبير.
+M: How much is it? | كم السعر؟
+M: Okay. Can you drive slowly, please? I feel a little sick. | حسنًا. هل يمكنك أن تقود ببطء من فضلك؟ أشعر بتعب بسيط.
+@m-a1-02|A1|Order Breakfast|اطلب فطورك|food
+S: أنت في مقهى صغير صباحًا، والنادل يقف أمامك. لا تحب الحليب.
+R: You are a waiter in a small café. Offer coffee with milk first. There are no eggs left today.
+Q: Good morning! Coffee with milk? | صباح الخير! قهوة بالحليب؟
+N: اطلب مشروبًا بلا حليب.
+N: اطلب طعامًا، وغيّر طلبك إن لم يكن موجودًا.
+N: اطلب الحساب بأدب.
+*No milk, please|بلا حليب من فضلك
+*I'd like|أريد
+*Do you have|هل عندكم
+*Can I pay, please?|هل أستطيع أن أدفع من فضلك؟
+M: Good morning. Black coffee. No milk, please. | صباح الخير. قهوة سوداء. بلا حليب من فضلك.
+M: Do you have eggs? No? That's okay. | هل عندكم بيض؟ لا؟ لا بأس.
+M: I'd like bread and cheese, then, and a glass of water. | أريد إذن خبزًا وجبنًا وكأس ماء.
+M: It was very good. Can I pay, please? | كان لذيذًا جدًا. هل أستطيع أن أدفع من فضلك؟
+@m-a1-03|A1|Introduce Yourself in Class|عرّف بنفسك في الصف|meeting people
+S: أول يوم في صف اللغة، والمعلمة تطلب من كل شخص أن يتكلم نصف دقيقة.
+R: You are a language teacher on the first day. Ask one short question about the learner's family or job after they speak.
+Q: Please tell us about you. Who are you? | حدثنا عن نفسك من فضلك. من أنت؟
+N: قل اسمك وبلدك.
+N: قل ماذا تعمل أو ماذا تدرس.
+N: قل شيئًا تحبه ولماذا تتعلم الإنجليزية.
+*My name is|اسمي
+*I'm from|أنا من
+*I like|أحب
+*I want to|أريد أن
+M: Hi, everyone. My name is Salem, and I'm from Riyadh. | مرحبًا جميعًا. اسمي سالم، وأنا من الرياض.
+M: I work in a school. I answer the phone. | أعمل في مدرسة. أرد على الهاتف.
+M: I like football and old songs. | أحب كرة القدم والأغاني القديمة.
+M: I want to talk to people when I travel. | أريد أن أتكلم مع الناس حين أسافر.
+@m-a1-04|A1|Buy a Shirt|اشترِ قميصًا|shopping
+S: تريد قميصًا أزرق هدية لأخيك، ولا ترى البائع يعرض إلا الأحمر.
+R: You are a shop assistant. First show a red shirt, size small. You have a blue one in large, and it costs twenty dollars.
+Q: Can I help you? This red shirt is nice. | هل أساعدك؟ هذا القميص الأحمر جميل.
+N: قل لمن القميص وما اللون الذي تريده.
+N: قل المقاس.
+N: اسأل عن السعر، ثم اشترِ أو اعتذر.
+*It's for|إنه لـ
+*Do you have it in|هل هو عندكم بـ
+*He is|هو
+*I'll take it|سآخذه
+M: Yes, please. It's for my brother. | نعم من فضلك. إنه لأخي.
+M: He doesn't like red. Do you have it in blue? | لا يحب الأحمر. هل هو عندكم بالأزرق؟
+M: He is tall, so a large, please. | هو طويل، فأريد مقاسًا كبيرًا من فضلك.
+M: Twenty dollars? Good. I'll take it. | عشرون دولارًا؟ جيد. سآخذه.
+@m-a1-05|A1|Say Where It Hurts|قل أين الألم|health
+S: أنت عند الطبيب، وعندك ألم منذ يومين.
+R: You are a kind doctor. Ask where it hurts, since when, and what the person ate. Speak in very short sentences.
+Q: Come in. What's the problem? | تفضل. ما المشكلة؟
+N: قل أين الألم.
+N: قل منذ متى.
+N: اسأل ماذا يجب أن تفعل.
+*My stomach hurts|معدتي تؤلمني
+*for two days|منذ يومين
+*I can't|لا أستطيع
+*What do I do?|ماذا أفعل؟
+M: Good morning, doctor. My stomach hurts, here. | صباح الخير يا دكتور. معدتي تؤلمني، هنا.
+M: It hurts at night, for two days now. | تؤلمني ليلًا، منذ يومين.
+M: I can't eat much. I only drink tea. | لا أستطيع أن آكل كثيرًا. أشرب الشاي فقط.
+M: What do I do? Can I go to work? | ماذا أفعل؟ هل أستطيع أن أذهب إلى العمل؟
+@m-a1-06|A1|Find the Right Room|اعثر على الغرفة الصحيحة|getting around
+S: عندك موعد في الغرفة 12، والمبنى كبير وأنت عند المدخل.
+R: You work at the front desk of a big building. Room 12 is on the second floor, on the left, next to the elevator. Speak slowly.
+Q: Good afternoon. Are you lost? | مساء الخير. هل أنت تائه؟
+N: قل أي غرفة تريد.
+N: كرر الاتجاهات لتتأكد.
+N: اطلب المساعدة إن احتجت إليها، واشكره.
+*I'm looking for|أبحث عن
+*Is it on|هل هي في
+*on the left|على اليسار
+*Can you come with me?|هل تأتي معي؟
+M: Yes, a little. I'm looking for room twelve. | نعم، قليلًا. أبحث عن الغرفة اثنتي عشرة.
+M: Is it on this floor? No? The second floor, okay. | هل هي في هذا الطابق؟ لا؟ الطابق الثاني، حسنًا.
+M: So, the elevator, and then on the left. | إذن المصعد، ثم على اليسار.
+M: I don't see well. Can you come with me? Thank you! | نظري ضعيف. هل تأتي معي؟ شكرًا!
+@m-a1-07|A1|Talk About Your Family Photo|تكلم عن صورة عائلتك|family
+S: زميل جديد يسألك عن صورة العائلة على هاتفك.
+R: You are a new coworker. You are curious about the family. Ask about one person's age or job.
+Q: Is this your family? Who are they? | هل هذه عائلتك؟ من هؤلاء؟
+N: عرّف بثلاثة أشخاص.
+N: قل شيئًا عن واحد منهم.
+N: اسأل زميلك عن عائلته.
+*This is my|هذه أو هذا
+*She is|هي
+*They live in|يعيشون في
+*And you?|وأنت؟
+M: Yes! This is my mother. She is a teacher. | نعم! هذه أمي. هي معلمة.
+M: These two are my brothers, Ali and Omar. | هذان أخواي علي وعمر.
+M: Omar is very funny. He sings all day. | عمر مضحك جدًا. يغني طوال اليوم.
+M: They live in Jeddah. And you? Do you have brothers? | يعيشون في جدة. وأنت؟ هل عندك إخوة؟
+@m-a1-08|A1|Make a Simple Plan|اتفق على موعد بسيط|friends
+S: صديقك يريد أن يراك، وأنت مشغول يوم الخميس.
+R: You are a friend. You want to meet on Thursday at seven. You can also meet on Friday, but only in the morning.
+Q: Hi! Are you free on Thursday at seven? | مرحبًا! هل أنت متفرغ يوم الخميس في السابعة؟
+N: قل إنك مشغول يوم الخميس، ولماذا.
+N: اقترح يومًا آخر ووقتًا.
+N: اتفق على المكان.
+*I'm busy on|أنا مشغول يوم
+*How about|ما رأيك في
+*Let's meet at|لنلتقِ عند
+*See you on|أراك يوم
+M: Hi! Sorry, I'm busy on Thursday. I have a class. | مرحبًا! آسف، أنا مشغول يوم الخميس. عندي درس.
+M: How about Friday, at ten in the morning? | ما رأيك في الجمعة، العاشرة صباحًا؟
+M: Great. Let's meet at the park, near the gate. | رائع. لنلتقِ عند الحديقة، قرب البوابة.
+M: See you on Friday! | أراك يوم الجمعة!
+@m-a1-09|A1|Return a Broken Lamp|أرجع مصباحًا معطلًا|shopping
+S: اشتريت مصباحًا أمس، ولا يعمل في البيت.
+R: You work in a lamp shop. Ask when the person bought it and if they have the receipt. Offer a new lamp.
+Q: Hello again! Is everything okay with the lamp? | مرحبًا مرة أخرى! هل كل شيء جيد مع المصباح؟
+N: قل ما المشكلة.
+N: قل متى اشتريته وأعطه الإيصال.
+N: قل ماذا تريد: مصباحًا آخر أم مالك.
+*It doesn't work|إنه لا يعمل
+*I bought it|اشتريته
+*Here is|تفضل
+*I want|أريد
+M: No, sorry. It doesn't work. There's no light. | لا، للأسف. إنه لا يعمل. لا يوجد ضوء.
+M: I bought it here yesterday, at five o'clock. | اشتريته من هنا أمس في الخامسة.
+M: Here is the receipt. | تفضل الإيصال.
+M: I want a new lamp, please, not the money. | أريد مصباحًا جديدًا من فضلك، لا المال.
+@m-a1-10|A1|Call In: "I'm Late"|اتصل لتقول إنك متأخر|work
+S: الحافلة لم تأتِ، وعملك يبدأ بعد عشر دقائق.
+R: You are the manager. You are calm. Ask how many minutes late the person will be, and what you should tell the first customer.
+Q: Good morning. Where are you? | صباح الخير. أين أنت؟
+N: قل إنك متأخر، ولماذا.
+N: قل متى تصل.
+N: اعتذر واقترح حلًا بسيطًا.
+*I'm sorry, I'm late|آسف، أنا متأخر
+*There is no bus|لا توجد حافلة
+*I can be there at|أستطيع أن أصل في
+*Please tell|من فضلك أخبر
+M: Good morning. I'm sorry, I'm late today. | صباح الخير. آسف، أنا متأخر اليوم.
+M: There is no bus, and it's raining. | لا توجد حافلة، والمطر ينزل.
+M: I'm walking now. I can be there at half past eight. | أنا أمشي الآن. أستطيع أن أصل في الثامنة والنصف.
+M: Please tell Mr. Khan. He comes at eight. | من فضلك أخبر السيد خان. إنه يأتي في الثامنة.
+@m-a2-01|A2|Check In with a Problem|مشكلة عند تسجيل الدخول|travel
+S: وصلت إلى الفندق متأخرًا. حجزت غرفة هادئة، وأعطوك غرفة بجانب المصعد.
+R: You are a hotel receptionist at night. The guest's room is next to the elevator. There is one quiet room, but it is on the first floor and smaller.
+Q: Welcome! You're in room 201, right by the elevator. | أهلًا! غرفتك 201 بجانب المصعد تمامًا.
+N: اشرح أنك طلبت غرفة هادئة.
+N: اسأل عن الغرف الأخرى وقارن بينها.
+N: اختر واسأل عن وقت الفطور.
+*I asked for|طلبت
+*Is there another room|هل توجد غرفة أخرى
+*I don't mind|لا مانع عندي
+*What time is|في أي ساعة
+M: Thank you, but I asked for a quiet room when I booked. | شكرًا، لكنني طلبت غرفة هادئة حين حجزت.
+M: Elevators are noisy, and I have a meeting early tomorrow. | المصاعد مزعجة، وعندي اجتماع مبكر غدًا.
+M: Is there another room, maybe on a different floor? | هل توجد غرفة أخرى، ربما في طابق آخر؟
+M: Smaller is fine. I don't mind that. I only need to sleep. | الأصغر مناسبة. لا مانع عندي. أحتاج إلى النوم فقط.
+M: Great. What time is breakfast? | رائع. في أي ساعة الفطور؟
+@m-a2-02|A2|Describe a Lost Bag|صف حقيبة ضائعة|travel
+S: نزلت من القطار ونسيت حقيبتك فيه. أنت الآن في مكتب المفقودات.
+R: You work in a lost-property office. You have three black bags. Ask questions until you are sure which bag belongs to the person.
+Q: Lost property. What did you lose? | المفقودات. ماذا فقدت؟
+N: صف الحقيبة: اللون والحجم.
+N: قل أين ومتى تركتها.
+N: اذكر شيئًا داخلها لا يعرفه غيرك.
+*I left it on|تركتها على
+*It's about this size|حجمها هكذا تقريبًا
+*There's a|فيها أو عليها
+*Inside, you'll find|ستجد في داخلها
+M: My backpack. I left it on the ten o'clock train from Leeds. | حقيبة ظهري. تركتها على قطار العاشرة القادم من ليدز.
+M: It's black, and it's about this size, like a big book. | سوداء، وحجمها هكذا تقريبًا، مثل كتاب كبير.
+M: There's a small bell on the zip. My daughter put it there. | على السحّاب جرس صغير. وضعته ابنتي هناك.
+M: Inside, you'll find a blue sweater and half a sandwich. | ستجد في داخلها كنزة زرقاء ونصف شطيرة.
+M: Sorry about the sandwich! | آسف بشأن الشطيرة!
+@m-a2-03|A2|Invite Someone and Handle a No|ادعُ شخصًا وتقبّل اعتذاره|friends
+S: تدعو جارك إلى العشاء يوم السبت، وهو لا يستطيع.
+R: You are a neighbor. You like the person, but you work on Saturday evenings. You don't eat meat. Say yes to a different day.
+Q: Hi, neighbor! How are things? | مرحبًا يا جاري! كيف الأحوال؟
+N: ادعه وقل ما المناسبة.
+N: تقبّل الاعتذار بلطف واقترح يومًا آخر.
+N: اسأله عما لا يأكله.
+*Would you like to|هل تود أن
+*That's a shame|يا خسارة
+*What about|ما رأيك في
+*Is there anything you don't eat?|هل هناك شيء لا تأكله؟
+M: Very well, thanks. Would you like to come to dinner on Saturday? | بخير جدًا، شكرًا. هل تود أن تأتي إلى العشاء يوم السبت؟
+M: My sister is visiting, and she's a wonderful cook. | أختي في زيارتنا، وهي طباخة رائعة.
+M: Oh, you're working? That's a shame. What about Sunday lunch? | آه، عندك عمل؟ يا خسارة. ما رأيك في غداء الأحد؟
+M: Perfect. Is there anything you don't eat? | ممتاز. هل هناك شيء لا تأكله؟
+M: No meat, no problem. She makes great lentils. | بلا لحم، لا مشكلة. تصنع عدسًا رائعًا.
+@m-a2-04|A2|Explain a Recipe by Phone|اشرح وصفة بالهاتف|food
+S: ابن عمك في الخارج يريد أن يطبخ الأرز كما تطبخه أمك، ويتصل بك من المطبخ.
+R: You are a cousin who has never cooked. You are in the kitchen now. Ask "how much?" and "how long?" after the steps.
+Q: Okay, I'm in the kitchen. What do I do first? | حسنًا، أنا في المطبخ. ماذا أفعل أولًا؟
+N: اشرح ثلاث خطوات بالترتيب.
+N: أعطِ كمية ووقتًا.
+N: حذره من خطأ شائع.
+*First,|أولًا
+*Then|ثم
+*Don't forget to|لا تنسَ أن
+*It takes about|يستغرق نحو
+M: First, wash two cups of rice until the water is clear. | أولًا، اغسل كوبين من الأرز حتى يصفو الماء.
+M: Then put it in a pot with three cups of water and some salt. | ثم ضعه في قدر مع ثلاثة أكواب ماء وقليل من الملح.
+M: When you hear it boil, turn the heat down and cover it. | حين تسمع الغليان خفف النار وغطه.
+M: It takes about fifteen minutes. | يستغرق نحو خمس عشرة دقيقة.
+M: And don't open it! Everyone opens it. Don't forget to wait. | ولا تفتحه! الكل يفتحه. لا تنسَ أن تنتظر.
+@m-a2-05|A2|Tell a Funny Travel Story|احكِ موقفًا طريفًا في السفر|stories
+S: أصدقاؤك يحكون مواقف من السفر، وجاء دورك.
+R: You are a friend at dinner. React with surprise, and ask "What did you do then?" in the middle of the story.
+Q: Your turn! What happened on your last trip? | دورك! ماذا حدث في رحلتك الأخيرة؟
+N: ابدأ بالمكان والزمان.
+N: احكِ ما حدث بالترتيب.
+N: اختم بما قاله الناس أو بما تعلمته.
+*Last summer|الصيف الماضي
+*Suddenly|فجأة
+*I thought|ظننت
+*In the end|في النهاية
+M: Last summer I was in Istanbul, and I was very hungry. | كنت الصيف الماضي في إسطنبول، وكنت جائعًا جدًا.
+M: I saw a table with food outside a house, so I sat down and ate. | رأيت طاولة عليها طعام أمام بيت، فجلست وأكلت.
+M: I thought it was a restaurant! | ظننته مطعمًا!
+M: Suddenly a whole family came out and looked at me. | وفجأة خرجت عائلة كاملة ونظرت إليّ.
+M: In the end they laughed, gave me tea, and didn't take any money. | في النهاية ضحكوا وقدموا لي الشاي ولم يأخذوا مالًا.
+@m-a2-06|A2|Ask Neighbors to Be Quieter|اطلب الهدوء من جيرانك|home
+S: جيرانك يحركون الأثاث كل ليلة عند منتصف الليل، وابنتك عندها مدرسة.
+R: You are a neighbor who didn't know about the noise. You are moving a sofa bed every night because your father is staying with you. Be friendly.
+Q: Oh, hello. Is something wrong? | آه، مرحبًا. هل هناك مشكلة؟
+N: ابدأ بلطف واشرح ما تسمعه.
+N: قل كيف يؤثر ذلك في بيتك.
+N: اقترح حلًا سهلًا.
+*I'm sorry to bother you|آسف على الإزعاج
+*We can hear|نسمع
+*Could you|هل يمكنك أن
+*That would help a lot|هذا سيساعد كثيرًا
+M: Hi. I'm sorry to bother you. I live downstairs. | مرحبًا. آسف على الإزعاج. أنا أسكن في الأسفل.
+M: We can hear furniture moving at midnight, and my daughter wakes up. | نسمع أثاثًا يتحرك عند منتصف الليل، فتستيقظ ابنتي.
+M: Oh, your father is here? I hope he's enjoying it. | آه، والدك هنا؟ أرجو أن يكون مستمتعًا.
+M: Could you move the sofa a little earlier, maybe before ten? | هل يمكنكم تحريك الأريكة أبكر قليلًا، ربما قبل العاشرة؟
+M: That would help a lot. Thank you, and welcome to him! | هذا سيساعد كثيرًا. شكرًا، وأهلًا به!
+@m-a2-07|A2|Choose a Phone Plan|اختر باقة هاتف|shopping
+S: تريد باقة رخيصة، والبائع يقترح أغلى واحدة.
+R: You sell phone plans. Start with the most expensive one, forty dollars. There is also a fifteen-dollar plan with less data. Ask how the person uses the phone.
+Q: Our best plan is forty dollars. Shall we start it today? | أفضل باقاتنا بأربعين دولارًا. هل نبدأها اليوم؟
+N: قل كيف تستعمل هاتفك.
+N: اسأل عن خيار أرخص وما الذي ينقصه.
+N: اسأل هل تستطيع أن تغيّر لاحقًا.
+*too expensive for me|غالية عليّ
+*I mostly use it for|أستعمله غالبًا لـ
+*What's the difference?|ما الفرق؟
+*Can I change it later?|هل أستطيع أن أغيرها لاحقًا؟
+M: Thanks, but that's too expensive for me. | شكرًا، لكنها غالية عليّ.
+M: I mostly use it for messages and calls. I have internet at home. | أستعمله غالبًا للرسائل والمكالمات. عندي إنترنت في البيت.
+M: Is there a cheaper one? What's the difference? | هل توجد أرخص؟ ما الفرق؟
+M: Less data is fine. Can I change it later? | بيانات أقل لا بأس بها. هل أستطيع أن أغيرها لاحقًا؟
+M: Then I'll take the one for fifteen, please. | إذن سآخذ التي بخمسة عشر من فضلك.
+@m-a2-08|A2|Describe Your Neighborhood|صف حيّك|home
+S: صديقة تفكر في الانتقال إلى حيّك وتسألك عنه.
+R: You are thinking of moving to the learner's neighborhood. You have a small child and no car. Ask about noise at night.
+Q: What's it like to live in your area? | كيف هو العيش في منطقتك؟
+N: اذكر شيئين تحبهما.
+N: اذكر عيبًا بصدق.
+N: قل هل يناسبها ولماذا.
+*The best thing is|أفضل ما فيه
+*There's a … near|يوجد … قرب
+*The only problem is|المشكلة الوحيدة
+*It's good for|هو مناسب لـ
+M: The best thing is the park. You can hear birds in the morning. | أفضل ما فيه الحديقة. تسمعين الطيور في الصباح.
+M: The bus stops at the corner, so you don't need a car. | تقف الحافلة عند الزاوية، فلا تحتاجين إلى سيارة.
+M: The only problem is Friday night. The café plays loud music. | المشكلة الوحيدة ليلة الجمعة. المقهى يشغل موسيقى عالية.
+M: It's good for a family, I think, but choose a room at the back. | أظنه مناسبًا للعائلة، لكن اختاري غرفة في الخلف.
+@m-a2-09|A2|Change a Doctor's Appointment|غيّر موعد الطبيب|health
+S: عندك موعد يوم الاثنين، وصار عندك سفر. تتصل بالعيادة.
+R: You answer the phone at a clinic. The next free times are Wednesday at eight in the morning or next month. Ask for the person's date of birth.
+Q: City Clinic, how can I help? | عيادة المدينة، كيف أساعدك؟
+N: قل اسمك وموعدك الحالي.
+N: اشرح لماذا تريد التغيير.
+N: اختر موعدًا جديدًا وكرره.
+*I have an appointment on|عندي موعد يوم
+*I need to change it|أحتاج إلى تغييره
+*Do you have anything|هل عندكم أي موعد
+*Let me repeat that|دعني أكرر ذلك
+M: Hello, my name is Noura Saleh. I have an appointment on Monday at two. | مرحبًا، اسمي نورة صالح. عندي موعد يوم الاثنين في الثانية.
+M: I need to change it because I'm traveling for work. | أحتاج إلى تغييره لأنني مسافرة للعمل.
+M: Do you have anything after Tuesday? | هل عندكم أي موعد بعد الثلاثاء؟
+M: Eight in the morning is early, but it's okay. | الثامنة صباحًا مبكرة، لكن لا بأس.
+M: Let me repeat that: Wednesday, eight o'clock, with Dr. Hill. | دعني أكرر ذلك: الأربعاء، الثامنة، مع الدكتورة هيل.
+@m-a2-10|A2|Compare Two Weekends|قارن بين عطلتين|stories
+S: زميلك يسألك كيف كانت عطلتك، وكانت مختلفة عن التي قبلها.
+R: You are a coworker making coffee on Sunday morning. You had a boring weekend. Ask which weekend was better and why.
+Q: So, how was your weekend? | كيف كانت عطلتك؟
+N: قل ماذا فعلت في هذه العطلة.
+N: قارنها بالعطلة السابقة.
+N: قل أيهما أفضل واسأله.
+*better than|أفضل من
+*the week before|الأسبوع الذي قبله
+*It was so|كانت جدًا
+*What did you do?|ماذا فعلت؟
+M: It was quiet. I slept late, and then I fixed my bike. | كانت هادئة. نمت حتى وقت متأخر ثم أصلحت دراجتي.
+M: The week before, we had twelve people in our apartment. It was so loud! | في الأسبوع الذي قبله كان في شقتنا اثنا عشر شخصًا. كانت صاخبة جدًا!
+M: Honestly, this weekend was better than that one. | بصراحة، كانت هذه العطلة أفضل من تلك.
+M: I love my family, but I love my sofa too. What did you do? | أحب عائلتي، لكنني أحب أريكتي أيضًا. ماذا فعلت أنت؟
+@m-a2-11|A2|Help a Tourist|ساعد سائحًا|getting around
+S: سائح يوقفك في مدينتك ويسأل عن مكان يستحق الزيارة وعنده ساعتان فقط.
+R: You are a tourist with only two hours before your train. You love food and history. Ask how to get there.
+Q: Excuse me, are you from here? I only have two hours! | عفوًا، هل أنت من هنا؟ عندي ساعتان فقط!
+N: اقترح مكانًا واحدًا ولماذا.
+N: اشرح كيف يصل إليه.
+N: حذره من الوقت أو من شيء آخر.
+*You should|ينبغي أن
+*It's only|إنه على بعد … فقط
+*Take the|خذ
+*Be back by|عد قبل
+M: Yes, I am. Then you should see the old market. | نعم. إذن ينبغي أن ترى السوق القديم.
+M: It's only ten minutes from here, and the building is very old. | إنه على بعد عشر دقائق فقط من هنا، والمبنى قديم جدًا.
+M: Take the green tram for two stops. You'll smell the bread first! | خذ الترام الأخضر محطتين. ستشم الخبز أولًا!
+M: Try the cheese pies, and be back by four. The trams are full after that. | جرّب فطائر الجبن، وعد قبل الرابعة. الترام يزدحم بعد ذلك.
+@m-a2-12|A2|Ask for a Day Off|اطلب يوم إجازة|work
+S: أختك ستتزوج يوم الخميس القادم، وفريقك صغير.
+R: You are a manager. Thursday is a busy day. Ask who can do the person's work, and say yes if they have a plan.
+Q: Come in. You wanted to talk to me? | تفضل. أردت أن تكلمني؟
+N: اطلب اليوم واذكر السبب.
+N: قل من سيقوم بعملك.
+N: اعرض شيئًا في المقابل.
+*Could I have|هل أستطيع أن آخذ
+*I've already asked|سألت من قبل
+*I'll finish|سأنهي
+*instead|بدلًا من ذلك
+M: Yes, thank you. Could I have next Thursday off? My sister's getting married. | نعم، شكرًا. هل أستطيع أن آخذ الخميس القادم إجازة؟ أختي ستتزوج.
+M: I know it's a busy day. | أعرف أنه يوم مزدحم.
+M: I've already asked Lina, and she can answer my calls. | سألت لينا من قبل، وهي تستطيع أن ترد على مكالماتي.
+M: I'll finish the report on Wednesday, and I can work on Saturday instead. | سأنهي التقرير يوم الأربعاء، وأستطيع أن أعمل السبت بدلًا من ذلك.
+@m-a2-13|A2|Talk About a Hobby|تكلم عن هوايتك|meeting people
+S: في حفلة، يسألك شخص لا تعرفه ماذا تفعل في وقت فراغك.
+R: You are a guest at a party. You think you have no hobbies. Ask how the person started, and if it is expensive.
+Q: What do you do for fun? | ماذا تفعل للمتعة؟
+N: قل ما هوايتك ومتى بدأت.
+N: اشرح لماذا تحبها.
+N: شجعه على أن يجربها.
+*I started when|بدأت حين
+*What I like is|ما أحبه هو
+*It doesn't cost much|لا تكلف كثيرًا
+*You should try it|ينبغي أن تجربها
+M: I bake bread. I started when our bakery closed. | أخبز الخبز. بدأت حين أُغلق مخبزنا.
+M: My first bread was like a stone. My brother still has it! | كان خبزي الأول كالحجر. ما زال أخي يحتفظ به!
+M: What I like is the smell, and I don't think about work. | ما أحبه هو الرائحة، ولا أفكر في العمل.
+M: It doesn't cost much: flour, water, and time. You should try it. | لا تكلف كثيرًا: طحين وماء ووقت. ينبغي أن تجربها.
+@m-a2-14|A2|Report a Problem at Home|بلّغ عن عطل في البيت|home
+S: الماء ينزل من سقف مطبخك، وتتصل بصاحب البيت.
+R: You own the apartment. You are at a wedding and it is loud. Ask if it is an emergency, and say that you can send someone tomorrow. Send someone today if the person explains well.
+Q: Hello? It's a bit loud here. What's happened? | ألو؟ المكان صاخب قليلًا. ماذا حدث؟
+N: صف المشكلة ومتى بدأت.
+N: قل ماذا فعلت حتى الآن.
+N: وضّح لماذا لا يحتمل الأمر الانتظار.
+*There's water coming|هناك ماء ينزل
+*It started|بدأ
+*I've turned off|أطفأت
+*It can't wait|لا يحتمل الانتظار
+M: There's water coming from the kitchen ceiling. | هناك ماء ينزل من سقف المطبخ.
+M: It started an hour ago, and it's getting faster. | بدأ قبل ساعة، وهو يزداد سرعة.
+M: I've turned off the lights in that room, and I've put a bucket there. | أطفأت الأضواء في تلك الغرفة ووضعت هناك دلوًا.
+M: The bucket is full every ten minutes, so it can't wait until tomorrow. | يمتلئ الدلو كل عشر دقائق، فلا يحتمل الانتظار حتى الغد.
+M: Can you send somebody now, please? | هل ترسل أحدًا الآن من فضلك؟
+@m-a2-15|A2|Say No to a Seller|ارفض عرض بائع|shopping
+S: بائع في السوق يصر على أن تشتري سجادة، وأنت تريد هدية صغيرة فقط.
+R: You sell carpets in a market. You are charming and you don't give up easily. Lower the price twice. In the end, show a small cushion.
+Q: My friend! This carpet is waiting for you! | يا صديقي! هذه السجادة تنتظرك!
+N: امدح البضاعة لكن ارفض بوضوح.
+N: قل ماذا تريد فعلًا.
+N: اتفق على شيء صغير أو غادر بلطف.
+*It's beautiful, but|إنها جميلة، لكن
+*I'm just looking for|أبحث فقط عن
+*I really can't|لا أستطيع حقًا
+*Thank you for your time|شكرًا على وقتك
+M: It's beautiful, but I live in one small room! | إنها جميلة، لكنني أسكن في غرفة صغيرة واحدة!
+M: No, I really can't. The price isn't the problem. | لا، لا أستطيع حقًا. ليست المشكلة في السعر.
+M: I'm just looking for something small for my mother. | أبحث فقط عن شيء صغير لأمي.
+M: Oh, that cushion is nice. It feels soft. How much is it? | آه، هذه الوسادة لطيفة. ملمسها ناعم. كم سعرها؟
+M: Good. One cushion, no carpet. Thank you for your time! | جيد. وسادة واحدة بلا سجادة. شكرًا على وقتك!
+@m-a2-16|A2|Leave a Voice Message|اترك رسالة صوتية|friends
+S: صديقك لا يرد. تريد أن تغيّر مكان اللقاء اليوم، وعليه أن يحضر شيئًا.
+R: You are a voicemail machine at first: say only "Please leave a message." Then become the friend who calls back and asks one thing that was not clear.
+Q: Hi, it's Karim. I can't talk now, so leave a message! | مرحبًا، أنا كريم. لا أستطيع الكلام الآن، فاترك رسالة!
+N: قل من أنت ولماذا تتصل.
+N: أعطِ المكان الجديد والوقت، وكررهما.
+N: اطلب منه أن يحضر شيئًا.
+*It's me|أنا فلان
+*We're not meeting at|لن نلتقي عند
+*Again, that's|أكرر: 
+*Could you bring|هل تحضر معك
+M: Hi, Karim, it's me, Yusuf. It's about tonight. | مرحبًا كريم، أنا يوسف. الأمر بخصوص الليلة.
+M: We're not meeting at the café, because it's closed. | لن نلتقي عند المقهى لأنه مغلق.
+M: Come to the station at seven. Again, that's the station, at seven. | تعال إلى المحطة في السابعة. أكرر: المحطة، السابعة.
+M: Could you bring my gray jacket? I left it at your house. | هل تحضر معك سترتي الرمادية؟ تركتها في بيتك.
+M: Call me when you hear this. Bye! | اتصل بي حين تسمع هذا. مع السلامة!

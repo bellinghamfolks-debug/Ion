@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Difficult conversations",
+  "titleAr": "محادثات صعبة",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "تريد أن تنهي عملك مع شريك دون إهانة. ابدأ الجملة بـ I've decided",
+    "given": "",
+    "answers": [
+     "I've decided to leave the business.",
+     "I've decided to work on my own.",
+     "I've decided that it's time to work on my own.",
+     "I've decided to end our partnership.",
+     "I've decided it's time to work on my own.",
+     "I've decided to go in a different direction."
+    ],
+    "why": "القرار واضح ومنسوب إليك."
+   },
+   {
+    "kind": "re",
+    "ask": "صف الفعل بدل الشخص",
+    "given": "You're so rude in meetings.",
+    "answers": [
+     "You interrupted me twice in the meeting.",
+     "You interrupt people in meetings.",
+     "You interrupted me in the meeting.",
+     "You often interrupt people in meetings.",
+     "You interrupt me in meetings.",
+     "You often interrupt me in meetings."
+    ],
+    "why": "فعل محدد يمكن تغييره."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أقصد أن أجرحك.",
+    "given": "",
+    "answers": [
+     "I didn't mean to hurt you.",
+     "I didn't mean to hurt your feelings.",
+     "I did not mean to hurt you."
+    ],
+    "why": "mean to أقصد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I wish you will tell me the truth.",
+    "answers": [
+     "I wish you would tell me the truth.",
+     "I wish you'd tell me the truth."
+    ],
+    "why": "بعد wish would."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Can we clear the ____ about what happened on Friday?",
+    "answers": [
+     "air"
+    ],
+    "why": "نزيل سوء الفهم: clear the air."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ I understand that you",
+    "given": "You're angry, and you have a reason.",
+    "answers": [
+     "I understand that you're angry.",
+     "I understand that you are angry.",
+     "I understand that you're angry, and you have a reason.",
+     "I understand that you're upset."
+    ],
+    "why": "اعتراف قبل الشرح."
+   },
+   {
+    "kind": "say",
+    "ask": "يرفع صديقك صوته. اطلب منه أن تكملا حين يهدأ كلاكما",
+    "given": "",
+    "answers": [
+     "Let's talk when we're both calm.",
+     "Let's talk about this when we're both calmer.",
+     "Let's continue when we're both calm.",
+     "Can we talk when we're both calm?",
+     "Can we talk about this when we're both calmer?",
+     "Let's talk about it later when we're both calm.",
+     "Let's talk about this when we've both calmed down.",
+     "Let's talk when we've both calmed down."
+    ],
+    "why": "we لا you."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "You should have to told me before.",
+    "answers": [
+     "You should have told me before.",
+     "You should have told me earlier."
+    ],
+    "why": "should have ثم التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة blame",
+    "given": "There's no point in ____ each other.",
+    "answers": [
+     "blaming"
+    ],
+    "why": "بعد in ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما الذي كان يمكنني أن أفعله بشكل مختلف؟",
+    "given": "",
+    "answers": [
+     "What could I have done differently?"
+    ],
+    "why": "could have مع التصريف الثالث."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها من لوم إلى طلب مستقبلي بـ Next time",
+    "given": "You didn't call me.",
+    "answers": [
+     "Next time, please call me.",
+     "Next time, could you call me?",
+     "Next time, call me.",
+     "Next time please call me.",
+     "Next time, please call me first.",
+     "Next time, can you call me?"
+    ],
+    "why": "الماضي لا يتغير، والمرة القادمة تتغير."
+   },
+   {
+    "kind": "say",
+    "ask": "اعترف بأنك كنت مخطئًا وأنه كان محقًا",
+    "given": "",
+    "answers": [
+     "I was wrong, and you were right.",
+     "You were right, and I was wrong.",
+     "I was wrong and you were right.",
+     "You were right and I was wrong.",
+     "I admit I was wrong. You were right.",
+     "You were right. I was wrong.",
+     "I was wrong. You were right."
+    ],
+    "why": "جملة قصيرة لا تحتاج إلى but."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Let's agree in a time that suits both of us.",
+    "answers": [
+     "Let's agree on a time that suits both of us.",
+     "Let's agree on a time that suits us both."
+    ],
+    "why": "يأتي on بعد agree مع الشيء."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'd rather you ____ mention this to anyone.",
+    "answers": [
+     "didn't"
+    ],
+    "why": "بعد I'd rather you صيغة الماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها وابدأ بـ It might be better",
+    "given": "Don't bring your brother.",
+    "answers": [
+     "It might be better not to bring your brother.",
+     "It might be better if you didn't bring your brother.",
+     "It might be better if you don't bring your brother."
+    ],
+    "why": "نهي بلطف."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: دعنا لا نجعل الأمر شخصيًا.",
+    "given": "",
+    "answers": [
+     "Let's not make it personal.",
+     "Let's not make this personal."
+    ],
+    "why": "نفي let's بـ not."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He apologized me for his words.",
+    "answers": [
+     "He apologized to me for his words."
+    ],
+    "why": "يأتي to مع الشخص بعد apologize."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة hear",
+    "given": "Before I answer, I want to make sure I've ____ you correctly.",
+    "answers": [
+     "heard"
+    ],
+    "why": "تأكد قبل الرد."
+   },
+   {
+    "kind": "say",
+    "ask": "اعرض مساعدة عملية على صديق فقد عمله",
+    "given": "",
+    "answers": [
+     "I can help you with your résumé if you like.",
+     "Would you like me to help you with your résumé?",
+     "Would you like some help with your résumé?",
+     "Would you like some help with your resume?",
+     "Would you like me to help you with your resume?",
+     "I can help you with your resume if you like.",
+     "Let me know if I can help you find a new job.",
+     "I can help you look for a new job.",
+     "Can I help you look for a new job?",
+     "Would you like some help finding a new job?"
+    ],
+    "why": "عرض محدد أنفع من let me know."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلب منه ما يفعله لا ما يتركه",
+    "given": "Don't shout.",
+    "answers": [
+     "Please speak quietly.",
+     "Could you speak more quietly, please?",
+     "Please speak more quietly.",
+     "Could you lower your voice, please?",
+     "Please lower your voice.",
+     "Could you speak more quietly?"
+    ],
+    "why": "طلب موجب أسهل تنفيذًا."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Two Sisters, One Coat",
+  "titleAr": "أختان ومعطف واحد",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Ana and Eva are sisters. They live in a cold city. They have one good coat. It is long and red. Ana works in the morning, and Eva works at night. So Ana wears the coat in the day, and Eva wears it after six.",
+    "ar": "آنا وإيفا أختان. تعيشان في مدينة باردة. عندهما معطف جيد واحد، طويل وأحمر. تعمل آنا صباحًا وإيفا ليلًا. فتلبس آنا المعطف نهارًا وتلبسه إيفا بعد السادسة."
+   },
+   {
+    "text": "They don't see each other a lot. But there is a pocket in the coat. On Monday Ana puts a chocolate in it. On Tuesday Eva puts a note in it: \"Thank you! Bring milk.\"",
+    "ar": "لا تريان بعضهما كثيرًا، لكن في المعطف جيبًا. يوم الاثنين تضع آنا فيه قطعة شوكولاتة. ويوم الثلاثاء تضع إيفا فيه ورقة: «شكرًا! أحضري حليبًا»."
+   },
+   {
+    "text": "Now Ana has a new job, and she can buy a coat. She goes to the shop, looks at ten coats, and goes home. She buys chocolate.",
+    "ar": "الآن عند آنا عمل جديد، وتستطيع أن تشتري معطفًا. تذهب إلى المتجر، وتنظر إلى عشرة معاطف، ثم تعود إلى البيت. وتشتري شوكولاتة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why doesn't Ana buy a coat?",
+    "choices": [
+     "She likes sharing with Eva",
+     "The coats are too small",
+     "She has no money"
+    ],
+    "answer": "She likes sharing with Eva",
+    "why": "المعطف يصلها بأختها.",
+    "kind": "infer"
+   },
+   {
+    "q": "How do the sisters talk during the week?",
+    "choices": [
+     "Through the pocket",
+     "By phone at night",
+     "At breakfast"
+    ],
+    "answer": "Through the pocket",
+    "why": "أوراق وهدايا في الجيب.",
+    "kind": "infer"
+   },
+   {
+    "q": "When does Eva wear the coat?",
+    "choices": [
+     "After six",
+     "In the morning",
+     "On Mondays"
+    ],
+    "answer": "After six",
+    "why": "تعمل ليلًا.",
+    "kind": "detail"
+   },
+   {
+    "q": "The end of the story feels ____.",
+    "choices": [
+     "warm",
+     "angry",
+     "frightening"
+    ],
+    "answer": "warm",
+    "why": "نهاية دافئة عن أختين.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "pocket",
+    "ar": "جيب"
+   },
+   {
+    "en": "each other",
+    "ar": "بعضهما بعضًا"
+   },
+   {
+    "en": "a note",
+    "ar": "ورقة مكتوبة"
+   },
+   {
+    "en": "wears",
+    "ar": "تلبس"
+   }
+  ]
+ },
+ "log": []
+}

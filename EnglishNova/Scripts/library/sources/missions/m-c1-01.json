@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Negotiate a Contract",
+  "titleAr": "تفاوض على عقد",
+  "area": "work",
+  "goals": [
+   "لا ترفض ولا تقبل: اسأل عما وراء الرقم.",
+   "اربط كل تنازل بمقابل.",
+   "لخّص الاتفاق بدقة قبل أن تنهي المكالمة."
+  ],
+  "phrases": [
+   {
+    "en": "Help me understand",
+    "ar": "ساعدني على أن أفهم"
+   },
+   {
+    "en": "In return for",
+    "ar": "مقابل"
+   },
+   {
+    "en": "I could see my way to",
+    "ar": "يمكنني أن أقبل بـ"
+   },
+   {
+    "en": "Subject to",
+    "ar": "رهنًا بـ"
+   }
+  ],
+  "model": [
+   {
+    "en": "Help me understand the twenty. How much of it is your costs, and how much is the risk that we disappear next year?",
+    "ar": "ساعدني على أن أفهم العشرين. كم منها تكاليفكم، وكم منها خوفكم من أن نختفي العام القادم؟"
+   },
+   {
+    "en": "So your costs are up by eight, and what keeps you awake is not knowing how much we'll order.",
+    "ar": "إذن ارتفعت تكاليفكم ثمانية، وما يقلقكم هو أنكم لا تعرفون كم سنطلب."
+   },
+   {
+    "en": "That I can do something about. In return for a two-year contract with a fixed minimum, I could see my way to nine percent.",
+    "ar": "هذا أستطيع أن أفعل فيه شيئًا. مقابل عقد لسنتين بحد أدنى ثابت، يمكنني أن أقبل بتسعة بالمئة."
+   },
+   {
+    "en": "And if we paid within ten days rather than sixty, what would that be worth to you?",
+    "ar": "ولو دفعنا في غضون عشرة أيام بدل ستين، فكم يساوي ذلك عندكم؟"
+   },
+   {
+    "en": "Let me read it back: seven percent, two years, payment in ten days, subject to my director's signature on Thursday.",
+    "ar": "دعني أعيده: سبعة بالمئة، سنتان، الدفع في عشرة أيام، رهنًا بتوقيع مديري يوم الخميس."
+   }
+  ],
+  "situation": "مورّد مهم يريد رفع سعره عشرين بالمئة، وأنت لا تستطيع أن تخسره ولا أن تقبل.",
+  "role": "You are a supplier. Your costs really went up by eight percent, but you ask for twenty. You value long contracts and early payment more than price. Reveal this only if asked what matters most.",
+  "opening": {
+   "en": "I'll be blunt. From January it's twenty percent more, or we part ways.",
+   "ar": "سأكون صريحًا. من يناير زيادة عشرين بالمئة أو نفترق."
+  }
+ },
+ "log": []
+}

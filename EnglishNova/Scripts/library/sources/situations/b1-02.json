@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "Traffic on the Coast Road",
+  "titleAr": "زحام على طريق الساحل",
+  "lines": [
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "It's twenty to eight, and here's Ed with the roads. How bad is it, Ed?",
+    "ar": "إنها الثامنة إلا ثلثًا، ومعنا إد وأخبار الطرق. ما مدى سوئها يا إد؟"
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Bad, if you're on the coast road. A truck has lost its load near the bridge.",
+    "ar": "سيئة إن كنت على طريق الساحل. شاحنة أسقطت حمولتها قرب الجسر."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "What was it carrying?",
+    "ar": "ماذا كانت تحمل؟"
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Oranges. About nine tons of them.",
+    "ar": "برتقالًا، نحو تسعة أطنان."
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Nobody is hurt, but only one lane is open, and people are stopping to help themselves.",
+    "ar": "لم يصب أحد، لكن مسارًا واحدًا فقط مفتوح، والناس يتوقفون ليأخذوا لأنفسهم."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Any advice for drivers?",
+    "ar": "هل من نصيحة للسائقين؟"
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Take the old road through Milton. It's longer, but you'll save half an hour.",
+    "ar": "خذوا الطريق القديم عبر ميلتون. هو أطول، لكنكم ستوفرون نصف ساعة."
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "And if you've got a meeting at eight, I'd make that phone call now.",
+    "ar": "وإن كان عندكم اجتماع في الثامنة فأنصحكم بأن تتصلوا الآن."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Trains?",
+    "ar": "والقطارات؟"
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Running normally, for once.",
+    "ar": "تسير بانتظام، على غير العادة."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Thanks, Ed. And please don't pick up the oranges. The police are asking nicely.",
+    "ar": "شكرًا يا إد. ومن فضلكم لا تلتقطوا البرتقال. الشرطة ترجوكم بلطف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is the traffic so slow?",
+    "choices": [
+     "Fruit is covering part of the road",
+     "A bridge has fallen",
+     "There has been a serious accident with injuries"
+    ],
+    "answer": "Fruit is covering part of the road",
+    "why": "تسعة أطنان من البرتقال."
+   },
+   {
+    "q": "What does \"I'd make that phone call now\" mean?",
+    "choices": [
+     "You are going to be late",
+     "The phones aren't working",
+     "The meeting is important"
+    ],
+    "answer": "You are going to be late",
+    "why": "ستتأخر فأبلغهم."
+   },
+   {
+    "q": "What does \"for once\" tell us about the trains?",
+    "choices": [
+     "They often have problems",
+     "They run once a day",
+     "They are free today"
+    ],
+    "answer": "They often have problems",
+    "why": "على غير العادة."
+   },
+   {
+    "q": "Which road does Ed recommend?",
+    "choices": [
+     "The one through Milton",
+     "The coast road",
+     "The bridge"
+    ],
+    "answer": "The one through Milton",
+    "why": "الطريق القديم عبر ميلتون."
+   }
+  ],
+  "words": [
+   {
+    "en": "load",
+    "ar": "حمولة"
+   },
+   {
+    "en": "lane",
+    "ar": "مسار"
+   },
+   {
+    "en": "hurt",
+    "ar": "مصاب"
+   },
+   {
+    "en": "save",
+    "ar": "يوفر"
+   },
+   {
+    "en": "normally",
+    "ar": "بانتظام"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

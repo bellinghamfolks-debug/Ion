@@ -1,0 +1,219 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "People at home",
+  "titleAr": "أهل البيت",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أختي أكبر مني.",
+    "given": "",
+    "answers": [
+     "My sister is older than me.",
+     "My sister is older than I am."
+    ],
+    "why": "المقارنة بـ than."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "My father's brother is my ____.",
+    "answers": [
+     "uncle"
+    ],
+    "why": "العم والخال كلاهما uncle."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I have two brother.",
+    "answers": [
+     "I have two brothers."
+    ],
+    "why": "جمع بعد two."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: How many children do you have? عندك ثلاثة",
+    "given": "",
+    "answers": [
+     "Three.",
+     "I have three.",
+     "I have three children.",
+     "I have three kids."
+    ],
+    "why": "رقم أو جملة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها عن أمي بـ my mother's",
+    "given": "This is the bag of my mother.",
+    "answers": [
+     "This is my mother's bag."
+    ],
+    "why": "الملكية بـ 's."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: جدي يعيش معنا.",
+    "given": "",
+    "answers": [
+     "My grandfather lives with us.",
+     "My grandpa lives with us.",
+     "My granddad lives with us."
+    ],
+    "why": "s مع المفرد الغائب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My parents is in the garden.",
+    "answers": [
+     "My parents are in the garden."
+    ],
+    "why": "جمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة cry",
+    "given": "Why is the baby ____?",
+    "answers": [
+     "crying"
+    ],
+    "why": "يحدث الآن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: من هذا الرجل الذي في الصورة؟ بخمس كلمات أو ست",
+    "given": "",
+    "answers": [
+     "Who is the man in the picture?",
+     "Who's the man in the picture?",
+     "Who is that man in the picture?",
+     "Who's that man in the picture?",
+     "Who is this man in the picture?",
+     "Who is the man in the photo?"
+    ],
+    "why": "لا حاجة إلى who مرة ثانية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ and",
+    "given": "My son is six. My daughter is nine.",
+    "answers": [
+     "My son is six and my daughter is nine.",
+     "My son is six, and my daughter is nine."
+    ],
+    "why": "وصل جملتين."
+   },
+   {
+    "kind": "say",
+    "ask": "قدّم زوجتك أو زوجك سارة إلى ضيف. ابدأ بـ This is",
+    "given": "",
+    "answers": [
+     "This is my wife, Sara.",
+     "This is Sara, my wife.",
+     "This is my husband, Sara.",
+     "This is Sara."
+    ],
+    "why": "this is للتقديم."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Where your brother lives?",
+    "answers": [
+     "Where does your brother live?"
+    ],
+    "why": "does ثم أصل الفعل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "They have a dog. ____ name is Max.",
+    "answers": [
+     "Its",
+     "His"
+    ],
+    "why": "its للحيوان، وhis شائعة مع حيوان البيت."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليس عندي إخوة.",
+    "given": "",
+    "answers": [
+     "I don't have any brothers.",
+     "I don't have brothers.",
+     "I have no brothers.",
+     "I don't have any siblings.",
+     "I don't have any brothers or sisters."
+    ],
+    "why": "نفي have بـ don't."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "Your cousin speaks English.",
+    "answers": [
+     "Does your cousin speak English?"
+    ],
+    "why": "تذهب s إلى does."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Every people in my family is tall.",
+    "answers": [
+     "Everyone in my family is tall.",
+     "Everybody in my family is tall.",
+     "All the people in my family are tall."
+    ],
+    "why": "everyone مفرد."
+   },
+   {
+    "kind": "say",
+    "ask": "اتصل أحد يسأل عن أخيك وهو نائم. أخبره",
+    "given": "",
+    "answers": [
+     "He's sleeping.",
+     "He's asleep.",
+     "Sorry, he's sleeping.",
+     "Sorry, he's asleep.",
+     "He is sleeping.",
+     "My brother is sleeping.",
+     "He's sleeping now."
+    ],
+    "why": "يحدث الآن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أمي ممرضة.",
+    "given": "",
+    "answers": [
+     "My mother is a nurse.",
+     "My mom is a nurse."
+    ],
+    "why": "a قبل المهنة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "My aunt is married ____ a pilot.",
+    "answers": [
+     "to"
+    ],
+    "why": "married to لا with."
+   },
+   {
+    "kind": "re",
+    "ask": "انفِ الجملة",
+    "given": "He looks like his father.",
+    "answers": [
+     "He doesn't look like his father."
+    ],
+    "why": "doesn't ثم أصل الفعل."
+   }
+  ]
+ },
+ "log": []
+}

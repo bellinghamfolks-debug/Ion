@@ -1,0 +1,234 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Work under pressure",
+  "titleAr": "العمل تحت الضغط",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: لن ننتهي في الموعد ما لم نحصل على مساعدة.",
+    "given": "",
+    "answers": [
+     "We won't finish on time unless we get help.",
+     "We won't finish on time unless we get some help.",
+     "Unless we get help, we won't finish on time.",
+     "Unless we get some help, we won't finish on time."
+    ],
+    "why": "unless إلا إذا."
+   },
+   {
+    "kind": "say",
+    "ask": "أعطاك مديرك مهمة رابعة اليوم. اسأله أيها أهم",
+    "given": "",
+    "answers": [
+     "Which one should I do first?",
+     "Which of these is the most important?",
+     "Which one is the most important?",
+     "Which one should come first?",
+     "Which should I do first?",
+     "Which of these should I do first?",
+     "Which task should I do first?"
+    ],
+    "why": "بدل I can't، اطلب ترتيبًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "By Friday we will finished the first part.",
+    "answers": [
+     "By Friday we will have finished the first part.",
+     "By Friday we'll have finished the first part.",
+     "By Friday, we will have finished the first part."
+    ],
+    "why": "مع by المستقبل التام."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى أسلوب رسمي بـ regret",
+    "given": "Sorry we can't make the deadline.",
+    "answers": [
+     "We regret that we cannot meet the deadline.",
+     "We regret that we are unable to meet the deadline.",
+     "We regret that we will not be able to meet the deadline.",
+     "We regret that we can't meet the deadline."
+    ],
+    "why": "الالتزام بالموعد: meet the deadline."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We're running ____ schedule: two days late.",
+    "answers": [
+     "behind"
+    ],
+    "why": "متأخرون عن الجدول."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كلما أسرعنا في إخبارهم كان أفضل.",
+    "given": "",
+    "answers": [
+     "The sooner we tell them, the better."
+    ],
+    "why": "تركيب the … the."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am having a hard time to concentrate.",
+    "answers": [
+     "I am having a hard time concentrating.",
+     "I'm having a hard time concentrating."
+    ],
+    "why": "have a hard time ثم ing."
+   },
+   {
+    "kind": "say",
+    "ask": "طلب منك زميل مساعدة وأنت مشغول ساعة. اعرض وقتًا آخر",
+    "given": "",
+    "answers": [
+     "I'm busy right now, but I can help you in an hour.",
+     "I'm a little busy now. Can I help you in an hour?",
+     "Can it wait an hour?",
+     "I'm busy now, but I can help you in an hour.",
+     "Can I help you in an hour?",
+     "Can it wait for an hour?",
+     "I'm in the middle of something. Can it wait an hour?"
+    ],
+    "why": "رفض مؤقت لا رفض."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة do",
+    "given": "It needs to be ____ again from the beginning.",
+    "answers": [
+     "done"
+    ],
+    "why": "مبني للمجهول بعد need to."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Not only",
+    "given": "The printer was slow and it was also noisy.",
+    "answers": [
+     "Not only was the printer slow, but it was also noisy.",
+     "Not only was the printer slow, it was also noisy."
+    ],
+    "why": "ينقلب الترتيب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان بإمكاننا أن نتجنب هذا.",
+    "given": "",
+    "answers": [
+     "We could have avoided this.",
+     "This could have been avoided.",
+     "We could've avoided this."
+    ],
+    "why": "ممكن لم يحدث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The client insisted to see the draft.",
+    "answers": [
+     "The client insisted on seeing the draft."
+    ],
+    "why": "insist on ثم ing."
+   },
+   {
+    "kind": "say",
+    "ask": "اكتشفت خطأ كبيرًا قبل التسليم بساعة. أخبر المديرة واعرض الحل",
+    "given": "",
+    "answers": [
+     "There's a mistake in the report, but I can fix it in time.",
+     "I found a mistake, but I can fix it in time.",
+     "I've found a serious mistake, but I can fix it in time.",
+     "I found a mistake in the report, but I can fix it in time.",
+     "I've found a mistake, but I can fix it in time.",
+     "I found a serious mistake, but I can fix it in time."
+    ],
+    "why": "الخبر السيئ ومعه الحل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Let's not cut ____ just to save an hour.",
+    "answers": [
+     "corners"
+    ],
+    "why": "نختصر على حساب الجودة: cut corners."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها من عذر إلى خطة: قبل ظهر الغد",
+    "given": "I was too busy to finish it.",
+    "answers": [
+     "I'll finish it by noon tomorrow.",
+     "I'll have it ready by noon tomorrow.",
+     "I will finish it by noon tomorrow.",
+     "I'll finish it by tomorrow noon.",
+     "I'll finish it before noon tomorrow."
+    ],
+    "why": "القارئ يريد الموعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أُعطينا أسبوعًا إضافيًا.",
+    "given": "",
+    "answers": [
+     "We were given an extra week.",
+     "We've been given an extra week.",
+     "We have been given an extra week.",
+     "We were given another week."
+    ],
+    "why": "مبني للمجهول مع شخصين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The more we wait, more expensive it gets.",
+    "answers": [
+     "The more we wait, the more expensive it gets.",
+     "The longer we wait, the more expensive it gets."
+    ],
+    "why": "the في الطرفين."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة choose",
+    "given": "Had I known, I would have ____ the other supplier.",
+    "answers": [
+     "chosen"
+    ],
+    "why": "choose ثم chosen."
+   },
+   {
+    "kind": "say",
+    "ask": "انتهى المشروع أخيرًا. اشكر الفريق على عمل محدد",
+    "given": "",
+    "answers": [
+     "Thank you for staying late last week.",
+     "Thank you all for staying late last week.",
+     "Thanks for staying late this week.",
+     "Thank you for working so hard this week.",
+     "Thank you all for working over the weekend.",
+     "Thank you all for working so hard this week.",
+     "Thanks, everyone, for staying late last week."
+    ],
+    "why": "شكر على فعل، لا كلام عام."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ in case",
+    "given": "Save a copy. The system may crash.",
+    "answers": [
+     "Save a copy in case the system crashes.",
+     "Save a copy in case the system should crash."
+    ],
+    "why": "in case ثم المضارع."
+   }
+  ]
+ },
+ "log": []
+}

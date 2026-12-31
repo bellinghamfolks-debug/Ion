@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Think Aloud About a Hard Choice",
+  "titleAr": "فكّر بصوت عالٍ في خيار صعب",
+  "area": "study",
+  "goals": [
+   "ميّز بين معاني السؤال قبل أن تجيب.",
+   "تبنَّ موقفًا ودافع عنه بمثال.",
+   "عدّل موقفك أمام الحالة الصعبة دون أن تهرب."
+  ],
+  "phrases": [
+   {
+    "en": "It depends on what we mean by",
+    "ar": "يعتمد على ما نعنيه بـ"
+   },
+   {
+    "en": "There's a difference between",
+    "ar": "هناك فرق بين"
+   },
+   {
+    "en": "I'd still argue",
+    "ar": "ما زلت أرى"
+   },
+   {
+    "en": "That does complicate",
+    "ar": "هذا يعقّد فعلًا"
+   }
+  ],
+  "model": [
+   {
+    "en": "It depends on what we mean by lying. There's a difference between saying something false and choosing what to say first.",
+    "ar": "يعتمد على ما نعنيه بالكذب. هناك فرق بين أن تقول شيئًا غير صحيح وأن تختار ما تقوله أولًا."
+   },
+   {
+    "en": "I'd say no to the first, always. A comfort that depends on my not asking questions isn't really a comfort.",
+    "ar": "أقول لا للأول دائمًا. فالراحة التي تعتمد على ألا أسأل ليست راحة في الحقيقة."
+   },
+   {
+    "en": "Besides, once a patient discovers one lie, she has to doubt the good news as well.",
+    "ar": "ثم إن المريضة إذا اكتشفت كذبة واحدة صار عليها أن تشك في الأخبار الجيدة أيضًا."
+   },
+   {
+    "en": "Your example, \"Don't tell me,\" does change things. That does complicate my position.",
+    "ar": "مثالك «لا تخبريني» يغير الأمور. هذا يعقّد فعلًا موقفي."
+   },
+   {
+    "en": "But there, silence is something that he chose. I'd still argue that he may say no to the truth, and that nobody else may say no for him.",
+    "ar": "لكن الصمت هناك شيء اختاره هو. ما زلت أرى أن له أن يرفض الحقيقة، وأن لا أحد غيره يرفضها عنه."
+   }
+  ],
+  "situation": "في ندوة يسألونك: هل يجوز أن تكذب طبيبة على مريض ليبقى متفائلًا؟",
+  "role": "You are a seminar leader. You never agree quickly. Give one difficult example: the patient has said, \"If it's bad, don't tell me.\"",
+  "opening": {
+   "en": "So, should a doctor ever lie to keep a patient hopeful?",
+   "ar": "إذن هل يجوز للطبيبة أن تكذب أحيانًا لتبقي المريض متفائلًا؟"
+  }
+ },
+ "log": []
+}

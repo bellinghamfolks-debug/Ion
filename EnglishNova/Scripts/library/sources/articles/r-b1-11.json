@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The Night Shift at the Zoo",
+  "titleAr": "المناوبة الليلية في حديقة الحيوان",
+  "area": "places heard and felt",
+  "paragraphs": [
+   {
+    "text": "The visitors leave at six, and the real day begins. Dorota has worked nights at the zoo for eight years, and she knows the animals mostly by sound. She carries a flashlight, but she rarely turns it on, because light upsets them.",
+    "ar": "يغادر الزوار في السادسة، فيبدأ اليوم الحقيقي. تعمل دوروتا ليلًا في حديقة الحيوان منذ ثماني سنوات، وتعرف الحيوانات بالصوت غالبًا. تحمل مصباحًا، لكنها نادرًا ما تشعله، لأن الضوء يزعجها."
+   },
+   {
+    "text": "The elephants are first. When everything is fine, they make a sound so low that you feel it in your chest more than you hear it. The monkeys argue about beds until nine. At eleven the wolves start, one voice, then another, and the hair stands up on her neck every single time.",
+    "ar": "الفيلة أولًا. حين يكون كل شيء على ما يرام تصدر صوتًا منخفضًا جدًا تشعر به في صدرك أكثر مما تسمعه. وتتجادل القرود على أماكن النوم حتى التاسعة. وفي الحادية عشرة تبدأ الذئاب، صوت ثم آخر، فيقف شعر رقبتها في كل مرة."
+   },
+   {
+    "text": "\"People think that noise means trouble,\" she says. \"Here it's the opposite. I worry when somebody is quiet.\" One night last March the old giraffe made no sound at all. Giraffes are quiet animals anyway, so nobody else would have noticed, but Dorota missed the soft noise of chewing. She called the vet at two in the morning. By sunrise the giraffe was standing again.",
+    "ar": "تقول: «يظن الناس أن الضجيج يعني مشكلة. هنا العكس. أنا أقلق حين يسكت أحد». ذات ليلة في مارس الماضي لم تصدر الزرافة العجوز أي صوت. الزرافات هادئة أصلًا، فما كان أحد غيرها لينتبه، لكن دوروتا افتقدت صوت المضغ الخافت. اتصلت بالطبيب البيطري في الثانية فجرًا. وعند الشروق كانت الزرافة واقفة من جديد."
+   },
+   {
+    "text": "At half past five the birds take over, and there is no point in talking. Dorota drinks the last of her tea by the gate and listens to the whole zoo waking up. Then she goes home to a building full of people, where, she says, she can't sleep for the noise.",
+    "ar": "في الخامسة والنصف تتولى الطيور الأمر، ولا فائدة من الكلام. تشرب دوروتا آخر شايها عند البوابة وتستمع إلى الحديقة كلها وهي تصحو. ثم تعود إلى بيتها في مبنى مليء بالناس، حيث تقول إنها لا تستطيع أن تنام من الضجيج."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Dorota call the vet?",
+    "choices": [
+     "She didn't hear the giraffe eating",
+     "The giraffe was crying",
+     "The wolves were too loud"
+    ],
+    "answer": "She didn't hear the giraffe eating",
+    "why": "افتقدت صوت المضغ.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is surprising about the ending?",
+    "choices": [
+     "People keep her awake, not animals",
+     "She doesn't like tea",
+     "She sleeps at the zoo"
+    ],
+    "answer": "People keep her awake, not animals",
+    "why": "تنام بصعوبة بسبب البشر.",
+    "kind": "infer"
+   },
+   {
+    "q": "When the birds \"take over,\" they ____.",
+    "choices": [
+     "become the loudest",
+     "fly away",
+     "attack the others"
+    ],
+    "answer": "become the loudest",
+    "why": "يصير صوتهم هو الغالب.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does she rarely use her flashlight?",
+    "choices": [
+     "It disturbs the animals",
+     "It is broken",
+     "She is afraid of the dark"
+    ],
+    "answer": "It disturbs the animals",
+    "why": "الضوء يزعجها.",
+    "kind": "detail"
+   },
+   {
+    "q": "Dorota's skill is that she ____.",
+    "choices": [
+     "listens for what is missing",
+     "trains wild animals",
+     "walks without getting tired"
+    ],
+    "answer": "listens for what is missing",
+    "why": "تنتبه إلى الصوت الغائب.",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "rarely",
+    "ar": "نادرًا"
+   },
+   {
+    "en": "upsets",
+    "ar": "يزعج"
+   },
+   {
+    "en": "the opposite",
+    "ar": "العكس"
+   },
+   {
+    "en": "chewing",
+    "ar": "المضغ"
+   },
+   {
+    "en": "vet",
+    "ar": "طبيب بيطري"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "P at the Start of a Word",
+  "titleAr": "الصوت P في أول الكلمة",
+  "sentences": [
+   {
+    "en": "Please pass the pepper.",
+    "ar": "من فضلك ناولني الفلفل."
+   },
+   {
+    "en": "Peter paid for the parking.",
+    "ar": "دفع بيتر ثمن موقف السيارة."
+   },
+   {
+    "en": "The post office opens at ten past eight.",
+    "ar": "يفتح مكتب البريد في الثامنة وعشر دقائق."
+   },
+   {
+    "en": "I put the purple pen in my pocket.",
+    "ar": "وضعت القلم البنفسجي في جيبي."
+   },
+   {
+    "en": "Can you park a little closer to the pump?",
+    "ar": "هل توقف السيارة أقرب قليلًا إلى المضخة؟"
+   },
+   {
+    "en": "My passport is in the pink pouch.",
+    "ar": "جواز سفري في الحقيبة الوردية الصغيرة."
+   },
+   {
+    "en": "People usually pay by phone here.",
+    "ar": "يدفع الناس هنا بالهاتف عادة."
+   },
+   {
+    "en": "Pack a pillow for the plane.",
+    "ar": "خذ معك وسادة للطائرة."
+   }
+  ],
+  "adviceAr": "ضع كفك أمام فمك. مع P تخرج نفخة هواء تشعر بها، ومع B لا تكاد تشعر بها. الحلق صامت مع P."
+ },
+ "log": []
+}

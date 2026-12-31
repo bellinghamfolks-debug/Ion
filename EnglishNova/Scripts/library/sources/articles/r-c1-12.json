@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Smell of Rain in a Bottle",
+  "titleAr": "رائحة المطر في زجاجة",
+  "area": "places heard and felt",
+  "paragraphs": [
+   {
+    "text": "In Kannauj, a small city in northern India, they make a perfume that smells of the first rain on dry earth. It is called mitti attar; mitti means earth. I had read about it for years, and I had assumed that somebody in a white coat had copied the smell in a laboratory. I was wrong about everything except the smell.",
+    "ar": "في كاناوج، وهي مدينة صغيرة في شمال الهند، يصنعون عطرًا رائحته رائحة أول مطر على أرض جافة. اسمه «ميتي عطر»، و«ميتي» تعني التراب. قرأت عنه سنوات، وافترضت أن شخصًا بمعطف أبيض قلّد الرائحة في مختبر. كنت مخطئًا في كل شيء إلا الرائحة."
+   },
+   {
+    "text": "They bake the ground. Clay is dug up, shaped into rough little cups that no one will ever drink from, and fired. The cups are packed into a copper pot with water, the lid is sealed with mud, and a fire of wood is lit underneath. The steam rises through a bamboo pipe into a long-necked vessel, sitting in cool water, where a little sandalwood oil is waiting to receive it. Then it's done again, day after day, until the oil has taken in as much earth as it can carry.",
+    "ar": "إنهم يخبزون الأرض. يُحفر الطين ويُشكّل أكوابًا صغيرة خشنة لن يشرب منها أحد، ثم يُحرق. تُصف الأكواب في قدر نحاسية مع الماء، ويُختم الغطاء بالطين، وتُشعل تحتها نار من خشب. يصعد البخار عبر أنبوب من الخيزران إلى إناء طويل العنق يجلس في ماء بارد، حيث ينتظره قليل من زيت الصندل ليستقبله. ثم يُعاد ذلك يومًا بعد يوم حتى يأخذ الزيت من الأرض ما يطيق حمله."
+   },
+   {
+    "text": "There were no thermometers in the shed that I visited. The man in charge, whose family has done this for longer than anyone has kept a record, laid his palm on the copper and told his nephew to pull out one log. He listened to the pot. He cooled the neck of the vessel with a wet cloth and changed the cloth when, he said, it began to sound different, and I nodded as though I had heard it.",
+    "ar": "لم تكن في السقيفة التي زرتها موازين حرارة. وضع الرجل المسؤول، الذي تمارس عائلته هذا منذ زمن أطول من أي سجل، راحة يده على النحاس وقال لابن أخيه أن يسحب قطعة حطب. استمع إلى القدر. وبرّد عنق الإناء بخرقة مبللة، وغيّرها حين بدأ الصوت، كما قال، يختلف، فأومأت كأنني سمعته."
+   },
+   {
+    "text": "He was not sentimental about it. The young men go to the phone factories, he said; real sandalwood has become so expensive that many people use substitutes; and most customers can't tell the difference. I asked whether he could. He seemed to find this the only stupid question of the day.",
+    "ar": "لم يكن عاطفيًا في ذلك. قال إن الشباب يذهبون إلى مصانع الهواتف، وإن الصندل الحقيقي غلا كثيرًا حتى صار كثيرون يستعملون البدائل، وإن معظم الزبائن لا يميزون الفرق. سألته هل يميزه هو. بدا أنه رآه السؤال الغبي الوحيد في ذلك اليوم."
+   },
+   {
+    "text": "I have the bottle on my desk in Rotterdam, where it rains two days out of three and where the ground is never dry enough to smell of anything. When I take out the stopper, it isn't the rain that reaches me. It is the waiting: a whole hot season, holding its breath. I hadn't known that one could bottle that. I use it very seldom, and always in the wet.",
+    "ar": "الزجاجة على مكتبي في روتردام، حيث تمطر يومين من كل ثلاثة، ولا تجف الأرض بما يكفي لتكون لها رائحة. حين أنزع السدادة لا يصلني المطر، بل الانتظار: موسم حار كامل يحبس أنفاسه. لم أكن أعرف أن هذا يمكن أن يُعبأ في زجاجة. أستعمله نادرًا جدًا، ودائمًا في المطر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the maker rely on instead of instruments?",
+    "choices": [
+     "Touch and hearing",
+     "Written records",
+     "A computer"
+    ],
+    "answer": "Touch and hearing",
+    "why": "يلمس النحاس ويستمع إلى القدر.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why did the maker find the question stupid?",
+    "choices": [
+     "The answer was obvious to him",
+     "He didn't speak the language",
+     "He had never smelled real sandalwood"
+    ],
+    "answer": "The answer was obvious to him",
+    "why": "من البديهي أنه يميز.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the perfume mean to the writer in the end?",
+    "choices": [
+     "A feeling of longing before the rain",
+     "A way to dry his room",
+     "A reminder of a bad journey"
+    ],
+    "answer": "A feeling of longing before the rain",
+    "why": "الانتظار لا المطر.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"substitute\" is something that ____.",
+    "choices": [
+     "is used instead of another",
+     "slowly improves with age",
+     "has no smell at all"
+    ],
+    "answer": "is used instead of another",
+    "why": "بديل.",
+    "kind": "word"
+   },
+   {
+    "q": "How does the writer present himself?",
+    "choices": [
+     "As an ignorant but respectful visitor",
+     "As an expert on chemistry",
+     "As a disappointed customer"
+    ],
+    "answer": "As an ignorant but respectful visitor",
+    "why": "زائر يعترف بجهله باحترام.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "assumed",
+    "ar": "افترض"
+   },
+   {
+    "en": "sealed",
+    "ar": "مختوم"
+   },
+   {
+    "en": "vessel",
+    "ar": "إناء"
+   },
+   {
+    "en": "sentimental",
+    "ar": "عاطفي"
+   },
+   {
+    "en": "seldom",
+    "ar": "نادرًا"
+   },
+   {
+    "en": "rough",
+    "ar": "خشن"
+   }
+  ]
+ },
+ "log": []
+}

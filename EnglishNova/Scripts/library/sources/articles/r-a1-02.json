@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Rules for the Swimming Pool",
+  "titleAr": "قواعد المسبح",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Welcome to Green Park Pool! We open at seven in the morning and close at nine in the evening. On Fridays we open at two.",
+    "ar": "أهلًا بكم في مسبح الحديقة الخضراء! نفتح في السابعة صباحًا ونغلق في التاسعة مساءً. ويوم الجمعة نفتح في الثانية."
+   },
+   {
+    "text": "Please take a shower before you swim. Don't run near the water. The floor is wet. Children under eight need an adult in the water with them, not on a chair.",
+    "ar": "من فضلك استحم قبل السباحة. لا تركض قرب الماء، فالأرض مبتلة. الأطفال دون الثامنة يحتاجون إلى شخص بالغ معهم في الماء، لا على كرسي."
+   },
+   {
+    "text": "Lane one is for slow swimmers. Lane six is for fast swimmers. Are you not sure? Start in lane three. Our guards wear yellow shirts. Ask them for help. That is their job, and they like it.",
+    "ar": "الممر الأول للسباحين البطيئين، والسادس للسريعين. لست متأكدًا؟ ابدأ في الثالث. حراسنا يلبسون قمصانًا صفراء. اطلب منهم المساعدة، فهذا عملهم وهم يحبونه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who is this text for?",
+    "choices": [
+     "People who come to swim",
+     "People who want a job",
+     "People who sell shirts"
+    ],
+    "answer": "People who come to swim",
+    "why": "قواعد للزوار.",
+    "kind": "purpose"
+   },
+   {
+    "q": "A father brings his son, who is six. Where must the father be?",
+    "choices": [
+     "In the water",
+     "On a chair",
+     "At the door"
+    ],
+    "answer": "In the water",
+    "why": "الابن دون الثامنة.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"lane\" in this text is a ____.",
+    "choices": [
+     "part of the pool",
+     "small street",
+     "kind of shirt"
+    ],
+    "answer": "part of the pool",
+    "why": "ممر للسباحة داخل المسبح.",
+    "kind": "word"
+   },
+   {
+    "q": "It is Friday, one o'clock. Is the pool open?",
+    "choices": [
+     "No, not yet",
+     "Yes, until nine",
+     "Yes, until two"
+    ],
+    "answer": "No, not yet",
+    "why": "يفتح يوم الجمعة في الثانية.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "wet",
+    "ar": "مبتل"
+   },
+   {
+    "en": "adult",
+    "ar": "شخص بالغ"
+   },
+   {
+    "en": "guards",
+    "ar": "حراس"
+   },
+   {
+    "en": "slow",
+    "ar": "بطيء"
+   }
+  ]
+ },
+ "log": []
+}

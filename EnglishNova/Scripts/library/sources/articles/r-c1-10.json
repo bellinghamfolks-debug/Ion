@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "On Being Corrected",
+  "titleAr": "عن أن يصحح لك أحد",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "I had been living in English for eleven years when a child of five put me right. I had said that I was \"looking forward to see\" her drawing. \"Seeing,\" she said, without lifting her eyes from the crayon. Nobody had ever told me. I went back in my mind through eleven years of emails, each of them looking forward to meet someone, and felt the heat climb up my neck.",
+    "ar": "كنت قد عشت في الإنجليزية إحدى عشرة سنة حين صححت لي طفلة في الخامسة. أخطأت في صيغة فعل وأنا أقول إنني أتطلع إلى رؤية رسمتها، فقالت الصيغة الصحيحة دون أن ترفع عينيها عن قلم التلوين. لم يخبرني أحد قط. عدت بذهني عبر إحدى عشرة سنة من الرسائل، وكلها تحمل الخطأ نفسه، وشعرت بالحرارة تصعد في رقبتي."
+   },
+   {
+    "text": "Afterwards I asked my friends, and they shifted in their chairs. Yes, they had noticed. No, they hadn't liked to say. One of them, a man who had told me frankly that my marriage was a mistake, had for a decade been unable to mention a missing \"ing.\" I understood, and I was touched, and I was furious.",
+    "ar": "سألت أصدقائي بعد ذلك فتململوا في كراسيهم. نعم، لاحظوا. لا، لم يحبوا أن يقولوا. أحدهم، وهو رجل أخبرني بصراحة أن زواجي كان خطأ، عجز عشر سنوات عن أن يذكر مقطعًا ناقصًا من فعل. تفهمت، وتأثرت، واشتطت غضبًا."
+   },
+   {
+    "text": "There is a kindness that protects you and a kindness that protects the person who is being kind, and from the outside they look alike. To correct someone's language is awkward. It interrupts; it suggests a teacher where there had been a friend. So people smile, and the mistake settles in and unpacks its bags. Fossils, the linguists call them: errors that have gone unmentioned for so long that they have turned to stone.",
+    "ar": "هناك لطف يحميك، ولطف يحمي من يتلطف، وهما من الخارج متشابهان. تصحيح لغة إنسان أمر محرج. يقطع الكلام ويوحي بمعلم حيث كان صديق. فيبتسم الناس، ويستقر الخطأ ويفرغ حقائبه. يسميها علماء اللغة «متحجرات»: أخطاء سُكت عنها طويلًا حتى صارت حجرًا."
+   },
+   {
+    "text": "I don't want to be corrected all the time. In the middle of a story about my father I don't need a preposition. But there are ways of doing it that leave everybody's dignity where it was. My neighbor simply says the thing back to me properly, as though she were agreeing: \"Oh, you're looking forward to seeing him?\" A colleague saves up three and hands them to me on Friday like a small bill. And I have learned to ask, which turns out to be the shortest road. \"If you hear me say something odd, will you tell me? I promise not to explain why I said it.\"",
+    "ar": "لا أريد أن أُصحح طوال الوقت. ففي وسط حكاية عن أبي لا أحتاج إلى حرف جر. لكن هناك طرقًا تترك كرامة الجميع حيث كانت. جارتي تعيد الجملة عليّ صحيحة كأنها توافقني. وزميل يجمع لي ثلاثة أخطاء ويناولني إياها يوم الجمعة كفاتورة صغيرة. وتعلمت أن أطلب ذلك، وتبيّن أنه أقصر الطرق: «إن سمعتني أقول شيئًا غريبًا فهل تخبرني؟ أعدك بألا أشرح لماذا قلته»."
+   },
+   {
+    "text": "As for the child, she is nineteen now, and last week she wrote to ask me about a poem. She had used \"whom\" where \"who\" belonged. I looked at it for some time. Then I told her.",
+    "ar": "وأما الطفلة فهي في التاسعة عشرة الآن، وكتبت إليّ الأسبوع الماضي تسألني عن قصيدة، وفي سؤالها خطأ في ضمير الوصل. نظرت إليه بعض الوقت. ثم أخبرتها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was the writer angry with his friends?",
+    "choices": [
+     "They had hidden something he needed",
+     "They had laughed at his emails",
+     "They had criticized his marriage"
+    ],
+    "answer": "They had hidden something he needed",
+    "why": "سكتوا عشر سنوات عما ينفعه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What do the two kinds of kindness have in common?",
+    "choices": [
+     "How they look from the outside",
+     "Who gains from them",
+     "How much they cost"
+    ],
+    "answer": "How they look from the outside",
+    "why": "متشابهان من الخارج.",
+    "kind": "infer"
+   },
+   {
+    "q": "In language learning, a \"fossil\" is a mistake that ____.",
+    "choices": [
+     "has become fixed over time",
+     "was made by ancient people",
+     "disappears after a week"
+    ],
+    "answer": "has become fixed over time",
+    "why": "تحجر مع الزمن.",
+    "kind": "word"
+   },
+   {
+    "q": "What does the ending show?",
+    "choices": [
+     "He gives her the honesty he once lacked",
+     "He is taking revenge for the crayon",
+     "He dislikes the poem that she chose"
+    ],
+    "answer": "He gives her the honesty he once lacked",
+    "why": "أهداها الصراحة التي حُرم منها.",
+    "kind": "infer"
+   },
+   {
+    "q": "How does the neighbor correct him?",
+    "choices": [
+     "She repeats it correctly",
+     "She writes him a list",
+     "She interrupts his stories"
+    ],
+    "answer": "She repeats it correctly",
+    "why": "تعيد الجملة صحيحة كأنها توافقه.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "awkward",
+    "ar": "محرج"
+   },
+   {
+    "en": "frankly",
+    "ar": "بصراحة"
+   },
+   {
+    "en": "dignity",
+    "ar": "كرامة"
+   },
+   {
+    "en": "furious",
+    "ar": "غاضب جدًا"
+   },
+   {
+    "en": "settles in",
+    "ar": "يستقر"
+   },
+   {
+    "en": "properly",
+    "ar": "على الوجه الصحيح"
+   }
+  ]
+ },
+ "log": []
+}

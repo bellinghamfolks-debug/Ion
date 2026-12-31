@@ -1,0 +1,134 @@
+{
+ "doc": {
+  "title": "A Short Talk About Bees",
+  "titleAr": "حديث قصير عن النحل",
+  "lines": [
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Thank you for coming. I keep bees on the roof of a bank, which surprises the bank.",
+    "ar": "شكرًا لحضوركم. أربي النحل على سطح بنك، وهذا يدهش البنك."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "People usually ask me about honey, but today I want to talk about dancing.",
+    "ar": "يسألني الناس عادة عن العسل، لكنني اليوم أريد أن أتحدث عن الرقص."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "When a bee finds good flowers, she flies home and dances in the dark.",
+    "ar": "حين تجد نحلة أزهارًا جيدة تعود إلى الخلية وترقص في الظلام."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "The direction of the dance tells the others where to fly, compared with the sun.",
+    "ar": "يخبر اتجاه الرقصة غيرها إلى أين تطير بالنسبة إلى الشمس."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "The longer she dances in that direction, the farther away the flowers are.",
+    "ar": "وكلما طال رقصها في ذلك الاتجاه كانت الأزهار أبعد."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Remember, it's dark in there. The others can't watch. They follow her with their bodies and feel it.",
+    "ar": "تذكروا أن الداخل مظلم. لا تستطيع الأخريات المشاهدة، بل يتبعنها بأجسامهن ويشعرن بالرقصة."
+   },
+   {
+    "speaker": "Q",
+    "voice": "us-female",
+    "text": "Does it work, or do some of them get lost?",
+    "ar": "هل ينجح ذلك، أم يضيع بعضهن؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Many don't find the place the first time. So they come home and follow the dance again.",
+    "ar": "كثيرات لا يجدن المكان في المرة الأولى، فيعدن ويتبعن الرقصة مرة أخرى."
+   },
+   {
+    "speaker": "Q",
+    "voice": "us-female",
+    "text": "They ask for directions twice?",
+    "ar": "يسألن عن الطريق مرتين؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Yes. In that way, they are cleverer than my husband.",
+    "ar": "نعم. وهن في ذلك أذكى من زوجي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the talk mainly about?",
+    "choices": [
+     "How bees share information",
+     "How honey is made",
+     "Why banks keep bees"
+    ],
+    "answer": "How bees share information",
+    "why": "رقصة تخبر بمكان الأزهار."
+   },
+   {
+    "q": "A bee dances for a long time in one direction. What does it mean?",
+    "choices": [
+     "The flowers are far away",
+     "The flowers are bad",
+     "She is lost"
+    ],
+    "answer": "The flowers are far away",
+    "why": "كلما طال الرقص بعدت الأزهار."
+   },
+   {
+    "q": "How do the other bees receive the message?",
+    "choices": [
+     "By touch",
+     "By watching",
+     "By smell only"
+    ],
+    "answer": "By touch",
+    "why": "الداخل مظلم فيشعرن بها."
+   },
+   {
+    "q": "What is the final joke about?",
+    "choices": [
+     "Someone who won't ask for directions",
+     "Someone who can't dance",
+     "Someone who is afraid of bees"
+    ],
+    "answer": "Someone who won't ask for directions",
+    "why": "زوجها لا يسأل عن الطريق مرتين."
+   }
+  ],
+  "words": [
+   {
+    "en": "direction",
+    "ar": "اتجاه"
+   },
+   {
+    "en": "compared with",
+    "ar": "مقارنة بـ"
+   },
+   {
+    "en": "farther",
+    "ar": "أبعد"
+   },
+   {
+    "en": "follow",
+    "ar": "يتبع"
+   },
+   {
+    "en": "roof",
+    "ar": "سطح"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

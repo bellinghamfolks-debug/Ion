@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "title": "Your Package Is Almost There",
+  "titleAr": "طردك في الطريق",
+  "lines": [
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Hello, this is Marco with your package. I'm outside number 40, but nobody's answering.",
+    "ar": "مرحبًا، معك ماركو ومعي طردك. أنا أمام رقم 40 ولا أحد يفتح."
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "Forty? I live at number 14.",
+    "ar": "أربعون؟ أنا أسكن في رقم 14."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Oh, sorry. The rain got on the paper. Fourteen, okay.",
+    "ar": "آه، آسف. وصل المطر إلى الورقة. أربعة عشر، حسنًا."
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "I'm not at home now. I'm back at five.",
+    "ar": "لست في البيت الآن. أعود في الخامسة."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Can I leave it at the door?",
+    "ar": "هل أتركه عند الباب؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "Not in this rain. It's a book.",
+    "ar": "ليس في هذا المطر. إنه كتاب."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Is there a neighbor who can take it?",
+    "ar": "هل يوجد جار يستطيع أن يأخذه؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "Yes, Mr. Costa in number 12. Ring twice, because he doesn't hear very well.",
+    "ar": "نعم، السيد كوستا في رقم 12. اقرع الجرس مرتين لأن سمعه ضعيف."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-male",
+    "text": "Number 12, ring twice. Got it.",
+    "ar": "رقم 12، أقرع مرتين. فهمت."
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "And tell him not to read it before me!",
+    "ar": "وقل له ألا يقرأه قبلي!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did Marco go to the wrong house?",
+    "choices": [
+     "The paper was wet",
+     "He was in a hurry",
+     "The woman moved"
+    ],
+    "answer": "The paper was wet",
+    "why": "وصل المطر إلى الورقة."
+   },
+   {
+    "q": "Where will the package go?",
+    "choices": [
+     "To number 12",
+     "To number 14",
+     "To number 40"
+    ],
+    "answer": "To number 12",
+    "why": "إلى السيد كوستا."
+   },
+   {
+    "q": "Why shouldn't he leave it at the door?",
+    "choices": [
+     "A book can get wet",
+     "Someone can steal it",
+     "The door is broken"
+    ],
+    "answer": "A book can get wet",
+    "why": "ليس في هذا المطر."
+   },
+   {
+    "q": "What does the last line tell us about Mr. Costa?",
+    "choices": [
+     "He probably likes books",
+     "He is a bad neighbor",
+     "He can't read well"
+    ],
+    "answer": "He probably likes books",
+    "why": "تمزح لأنه يحب القراءة."
+   }
+  ],
+  "words": [
+   {
+    "en": "package",
+    "ar": "طرد"
+   },
+   {
+    "en": "outside",
+    "ar": "في الخارج"
+   },
+   {
+    "en": "neighbor",
+    "ar": "جار"
+   },
+   {
+    "en": "twice",
+    "ar": "مرتين"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

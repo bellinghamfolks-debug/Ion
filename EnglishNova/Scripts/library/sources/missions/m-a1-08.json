@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Make a Simple Plan",
+  "titleAr": "اتفق على موعد بسيط",
+  "area": "friends",
+  "goals": [
+   "قل إنك مشغول يوم الخميس، ولماذا.",
+   "اقترح يومًا آخر ووقتًا.",
+   "اتفق على المكان."
+  ],
+  "phrases": [
+   {
+    "en": "I'm busy on",
+    "ar": "أنا مشغول يوم"
+   },
+   {
+    "en": "How about",
+    "ar": "ما رأيك في"
+   },
+   {
+    "en": "Let's meet at",
+    "ar": "لنلتقِ عند"
+   },
+   {
+    "en": "See you on",
+    "ar": "أراك يوم"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hi! Sorry, I'm busy on Thursday. I have a class.",
+    "ar": "مرحبًا! آسف، أنا مشغول يوم الخميس. عندي درس."
+   },
+   {
+    "en": "How about Friday, at ten in the morning?",
+    "ar": "ما رأيك في الجمعة، العاشرة صباحًا؟"
+   },
+   {
+    "en": "Great. Let's meet at the park, near the gate.",
+    "ar": "رائع. لنلتقِ عند الحديقة، قرب البوابة."
+   },
+   {
+    "en": "See you on Friday!",
+    "ar": "أراك يوم الجمعة!"
+   }
+  ],
+  "situation": "صديقك يريد أن يراك، وأنت مشغول يوم الخميس.",
+  "role": "You are a friend. You want to meet on Thursday at seven. You can also meet on Friday, but only in the morning.",
+  "opening": {
+   "en": "Hi! Are you free on Thursday at seven?",
+   "ar": "مرحبًا! هل أنت متفرغ يوم الخميس في السابعة؟"
+  }
+ },
+ "log": []
+}

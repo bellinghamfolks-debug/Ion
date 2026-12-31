@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A Letter to My Former Landlord",
+  "titleAr": "رسالة إلى مالك بيتي السابق",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Dear Mr. Benali, I'm writing to you because yesterday, while I was unpacking the last box in my new apartment, I found your spoon. It is the big wooden one that was in the kitchen drawer when I arrived nine years ago. I promise that I didn't take it on purpose.",
+    "ar": "عزيزي السيد بن علي، أكتب إليك لأنني أمس، وأنا أفرغ آخر صندوق في شقتي الجديدة، وجدت ملعقتك. إنها الملعقة الخشبية الكبيرة التي كانت في درج المطبخ حين وصلت قبل تسع سنوات. أعدك بأنني لم آخذها عمدًا."
+   },
+   {
+    "text": "I should have sent it back this morning. Instead I made soup with it, and the soup tasted of your kitchen, if that makes sense. I remembered the winter when the heating broke and you climbed four floors at midnight, in your pajamas, carrying two electric heaters and a pot of lentils. I remembered that you never once raised the rent without coming up to explain why. I also remembered your trumpet, but I will say no more about that.",
+    "ar": "كان ينبغي أن أعيدها هذا الصباح. لكنني أعددت بها حساء، وكان فيه طعم مطبخك، إن كان لهذا الكلام معنى. تذكرت الشتاء الذي تعطلت فيه التدفئة، فصعدت أربعة طوابق في منتصف الليل بملابس النوم، تحمل مدفأتين كهربائيتين وقدر عدس. وتذكرت أنك لم ترفع الإيجار مرة واحدة دون أن تصعد لتشرح السبب. وتذكرت بوقك أيضًا، لكنني لن أقول أكثر من ذلك."
+   },
+   {
+    "text": "My new landlord is a company. When something breaks, I fill in a form, and a polite person I have never met sends me a number. My number today is 40771. The tap is still dripping.",
+    "ar": "مالك شقتي الجديد شركة. حين يتعطل شيء أملأ استمارة، فيرسل إليّ شخص مهذب لم ألتقِ به قط رقمًا. رقمي اليوم 40771. والصنبور ما زال يقطر."
+   },
+   {
+    "text": "So here is my question. May I keep the spoon? I will gladly pay for it, or exchange it for a jar of my mother's lemons. Please don't send me a form. Your old tenant from the fourth floor, Samira",
+    "ar": "فهذا سؤالي: هل أستطيع أن أحتفظ بالملعقة؟ سأدفع ثمنها بكل سرور، أو أبادلها بمرطبان من ليمون أمي. أرجو ألا ترسل إليّ استمارة. مستأجرتك القديمة من الطابق الرابع، سميرة"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Samira miss most?",
+    "choices": [
+     "Being treated as a person",
+     "The low rent",
+     "The view from the fourth floor"
+    ],
+    "answer": "Being treated as a person",
+    "why": "تقارن الرجل الذي يصعد بالرقم والاستمارة.",
+    "kind": "infer"
+   },
+   {
+    "q": "How did Samira feel about the trumpet?",
+    "choices": [
+     "She didn't enjoy it",
+     "She wanted to learn it",
+     "She never heard it"
+    ],
+    "answer": "She didn't enjoy it",
+    "why": "لن أقول أكثر: تلميح مهذب.",
+    "kind": "infer"
+   },
+   {
+    "q": "The tone of the letter is ____.",
+    "choices": [
+     "grateful and playful",
+     "cold and formal",
+     "angry and worried"
+    ],
+    "answer": "grateful and playful",
+    "why": "امتنان ومزاح.",
+    "kind": "tone"
+   },
+   {
+    "q": "What does Samira want from Mr. Benali?",
+    "choices": [
+     "Permission to keep the spoon",
+     "Help with her tap",
+     "Her old apartment back"
+    ],
+    "answer": "Permission to keep the spoon",
+    "why": "سؤالها في الفقرة الأخيرة.",
+    "kind": "purpose"
+   },
+   {
+    "q": "\"On purpose\" means ____.",
+    "choices": [
+     "because you planned it",
+     "by mistake",
+     "for a good price"
+    ],
+    "answer": "because you planned it",
+    "why": "عن قصد.",
+    "kind": "word"
+   }
+  ],
+  "words": [
+   {
+    "en": "unpacking",
+    "ar": "تفريغ الأمتعة"
+   },
+   {
+    "en": "on purpose",
+    "ar": "عمدًا"
+   },
+   {
+    "en": "exchange",
+    "ar": "يبادل"
+   },
+   {
+    "en": "tenant",
+    "ar": "مستأجر"
+   },
+   {
+    "en": "dripping",
+    "ar": "يقطر"
+   }
+  ]
+ },
+ "log": []
+}

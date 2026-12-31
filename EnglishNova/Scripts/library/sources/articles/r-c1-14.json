@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "What We Owe to Strangers' Maintenance",
+  "titleAr": "ما ندين به لأعمال الصيانة",
+  "area": "work",
+  "paragraphs": [
+   {
+    "text": "We build statues to people who open things: bridges, tunnels, hospitals. There is a ribbon, a pair of large scissors, a minister. I have never seen a statue of a woman tightening a bolt on a Tuesday, although it's thanks to her that the bridge is still open.",
+    "ar": "ننصب التماثيل لمن يفتتحون الأشياء: الجسور والأنفاق والمستشفيات. هناك شريط ومقص كبير ووزير. ولم أرَ قط تمثالًا لامرأة تشد مسمارًا يوم ثلاثاء، مع أن الفضل يعود إليها في أن الجسر ما زال مفتوحًا."
+   },
+   {
+    "text": "The reason is partly one of storytelling. Invention has a beginning, a hero, and a date. Maintenance has none of these. Its greatest success is an ordinary day, and nobody has yet found a way to photograph an accident that didn't take place. The better the work is done, the more completely it disappears, until someone looking for savings concludes that nothing would happen if it stopped. For a while, that person is right. That is what makes it dangerous.",
+    "ar": "يعود السبب جزئيًا إلى طبيعة الحكايات. للاختراع بداية وبطل وتاريخ، وليس للصيانة شيء من ذلك. أعظم نجاح لها يوم عادي، ولم يجد أحد بعد طريقة لتصوير حادث لم يقع. وكلما أُتقن العمل زاد اختفاؤه، حتى يستنتج من يبحث عن التوفير أن شيئًا لن يحدث لو توقف. وهو على حق لفترة. وهذا ما يجعل الأمر خطرًا."
+   },
+   {
+    "text": "I spent a night with a crew under one of our stations. They walk the tunnel between the last train and the first, seven kilometers, with a long-handled hammer. Every few meters one of them strikes the rail and listens. A good rail rings; a cracked one answers dully, like a cup with a hairline break. There is a machine that does this too, and the crew speak of it with respect. It finds what it has been told to look for. Last spring Joana, who has walked this line for nineteen years, stopped where the machine had passed and said that she didn't like the smell. It was a cable, warm behind a wall.",
+    "ar": "قضيت ليلة مع فريق تحت إحدى محطاتنا. يمشون النفق بين آخر قطار وأول قطار، سبعة كيلومترات، ومعهم مطرقة طويلة المقبض. كل بضعة أمتار يضرب أحدهم السكة ويستمع. السكة السليمة ترن، والمشروخة تجيب بصوت باهت ككوب فيه شرخ بعرض شعرة. هناك آلة تفعل هذا أيضًا، ويتكلم عنها الفريق باحترام. إنها تجد ما قيل لها أن تبحث عنه. في الربيع الماضي توقفت جوانا، التي تمشي هذا الخط منذ تسع عشرة سنة، حيث مرت الآلة، وقالت إن الرائحة لا تعجبها. كان سلكًا يسخن خلف جدار."
+   },
+   {
+    "text": "The report recorded it as \"minor electrical fault, corrected.\" Four words, and in them, perhaps, the lives of several hundred people whose morning was in no way remarkable.",
+    "ar": "سجّله التقرير هكذا: «عطل كهربائي بسيط، أُصلح». أربع كلمات، وفيها ربما حياة مئات من الناس لم يكن في صباحهم ما يلفت النظر."
+   },
+   {
+    "text": "I don't know what we should do about the statues. A plaque reading \"Nothing happened here, thanks to these people\" would puzzle the tourists. But we might at least learn to be suspicious of the phrase \"It just works.\" Nothing just works. If the light came on this morning, and the water ran clear, and the bridge was dull, then somebody was up before you.",
+    "ar": "لا أعرف ماذا نفعل بشأن التماثيل. لوحة كُتب عليها «لم يحدث شيء هنا بفضل هؤلاء» ستحيّر السياح. لكن يمكننا على الأقل أن نتعلم الشك في عبارة «إنه يعمل من نفسه». لا شيء يعمل من نفسه. إن أضاء المصباح هذا الصباح، وجرى الماء صافيًا، وكان الجسر مملًا، فقد صحا أحد قبلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is it dangerous that the cost-cutter is right \"for a while\"?",
+    "choices": [
+     "The harm appears only later",
+     "The savings are spent too quickly",
+     "Workers will find other jobs"
+    ],
+    "answer": "The harm appears only later",
+    "why": "الضرر يتأخر فيبدو القرار صائبًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "What did Joana's discovery show?",
+    "choices": [
+     "Experience can notice the unexpected",
+     "The machine was badly repaired",
+     "The tunnel should be closed at night"
+    ],
+    "answer": "Experience can notice the unexpected",
+    "why": "الآلة تجد ما قيل لها، والخبرة تلتقط غيره.",
+    "kind": "infer"
+   },
+   {
+    "q": "If a rail \"answers dully,\" its sound is ____.",
+    "choices": [
+     "flat, without a clear ring",
+     "loud and high",
+     "repeated many times"
+    ],
+    "answer": "flat, without a clear ring",
+    "why": "باهت بلا رنين.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does the writer call the bridge \"dull\"?",
+    "choices": [
+     "A boring bridge is a safe one",
+     "It needs a coat of bright paint",
+     "It was opened without a ceremony"
+    ],
+    "answer": "A boring bridge is a safe one",
+    "why": "الملل دليل على أن شيئًا لم يتعطل.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the text ask us to value?",
+    "choices": [
+     "Work that prevents problems",
+     "New inventions and their heroes",
+     "Machines that replace people"
+    ],
+    "answer": "Work that prevents problems",
+    "why": "عمل يمنع المشكلات فلا يُرى.",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "maintenance",
+    "ar": "صيانة"
+   },
+   {
+    "en": "thanks to",
+    "ar": "بفضل"
+   },
+   {
+    "en": "cracked",
+    "ar": "مشروخ"
+   },
+   {
+    "en": "remarkable",
+    "ar": "لافت للنظر"
+   },
+   {
+    "en": "minor",
+    "ar": "بسيط"
+   },
+   {
+    "en": "puzzle",
+    "ar": "يحيّر"
+   }
+  ]
+ },
+ "log": []
+}

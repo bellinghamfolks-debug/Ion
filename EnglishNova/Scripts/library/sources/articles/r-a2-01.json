@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Lost: One Gray Umbrella",
+  "titleAr": "مفقود: مظلة رمادية",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "LOST: One gray umbrella with a wooden handle. I left it on the number 9 bus last Tuesday, at about four o'clock. It is not expensive, and one side is broken. But my husband carried it for twenty years, and I would like it back. If you have it, please call Mrs. Dalia at the flower shop. Thank you.",
+    "ar": "مفقود: مظلة رمادية بمقبض خشبي. تركتها في الحافلة رقم 9 يوم الثلاثاء الماضي، في الرابعة تقريبًا. ليست غالية، وأحد جانبيها مكسور. لكن زوجي حملها عشرين عامًا، وأود أن أستعيدها. إن كانت معك فاتصل بالسيدة داليا في متجر الزهور. شكرًا."
+   },
+   {
+    "text": "FOUND: Dear Mrs. Dalia, I took your umbrella by mistake. Mine is gray too. I noticed the handle only when I got home, because mine is plastic. I am sorry it took me a week to see your note.",
+    "ar": "موجود: عزيزتي السيدة داليا، أخذت مظلتك بالخطأ، فمظلتي رمادية أيضًا. لم أنتبه إلى المقبض إلا حين وصلت إلى البيت، لأن مقبض مظلتي بلاستيكي. آسف لأنني لم أرَ إعلانك إلا بعد أسبوع."
+   },
+   {
+    "text": "I have to tell you something. I repair small things for a hobby. The broken side is not broken anymore. I hope you don't mind. If you do, I can break it again very carefully. I will come to the shop on Saturday morning. Omar, from the bus.",
+    "ar": "عليّ أن أخبرك بشيء. هوايتي إصلاح الأشياء الصغيرة. الجانب المكسور لم يعد مكسورًا. أرجو ألا يزعجك ذلك. وإن أزعجك فيمكنني أن أكسره ثانية بعناية شديدة. سآتي إلى المتجر صباح السبت. عمر، من الحافلة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is the umbrella important to Mrs. Dalia?",
+    "choices": [
+     "It reminds her of her husband",
+     "It cost a lot of money",
+     "It is the only gray one"
+    ],
+    "answer": "It reminds her of her husband",
+    "why": "حملها زوجها عشرين عامًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"I can break it again very carefully\" is ____.",
+    "choices": [
+     "a gentle joke",
+     "a serious offer",
+     "an angry answer"
+    ],
+    "answer": "a gentle joke",
+    "why": "مزحة لطيفة ليطمئنها.",
+    "kind": "tone"
+   },
+   {
+    "q": "What probably happened to Omar's own umbrella?",
+    "choices": [
+     "He left it on the bus",
+     "He sold it to Dalia",
+     "He repaired it"
+    ],
+    "answer": "He left it on the bus",
+    "why": "أخذ مظلتها ظنًا أنها له، فبقيت مظلته هناك.",
+    "kind": "infer"
+   },
+   {
+    "q": "How are the two umbrellas different?",
+    "choices": [
+     "The handles are different",
+     "The colors are different",
+     "One is much bigger"
+    ],
+    "answer": "The handles are different",
+    "why": "خشب وبلاستيك.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "by mistake",
+    "ar": "بالخطأ"
+   },
+   {
+    "en": "handle",
+    "ar": "مقبض"
+   },
+   {
+    "en": "noticed",
+    "ar": "انتبه إلى"
+   },
+   {
+    "en": "carefully",
+    "ar": "بعناية"
+   }
+  ]
+ },
+ "log": []
+}

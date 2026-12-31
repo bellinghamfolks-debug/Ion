@@ -1,0 +1,234 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Health, habits, and advice",
+  "titleAr": "العادات والصحة",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انصح بـ had better",
+    "given": "You must see a dentist soon, or it will get worse.",
+    "answers": [
+     "You'd better see a dentist soon, or it will get worse.",
+     "You had better see a dentist soon, or it will get worse.",
+     "You'd better see a dentist soon.",
+     "You had better see a dentist soon."
+    ],
+    "why": "نصيحة فيها تحذير، وبعدها أصل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحاول أن أقلل من السكر.",
+    "given": "",
+    "answers": [
+     "I'm trying to cut down on sugar.",
+     "I'm trying to eat less sugar.",
+     "I am trying to cut down on sugar.",
+     "I'm trying to reduce my sugar.",
+     "I'm trying to cut back on sugar."
+    ],
+    "why": "التقليل من شيء: cut down on."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He gave up to smoke last year.",
+    "answers": [
+     "He gave up smoking last year."
+    ],
+    "why": "give up ثم ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It took me months to get ____ the flu completely.",
+    "answers": [
+     "over"
+    ],
+    "why": "أتعافى: get over."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق كيف تنام جيدًا. انصحه بترك الهاتف خارج الغرفة",
+    "given": "",
+    "answers": [
+     "Try leaving your phone outside the bedroom.",
+     "Try keeping your phone outside the bedroom.",
+     "Leave your phone outside the bedroom.",
+     "Try leaving your phone in another room.",
+     "Try to leave your phone outside the bedroom.",
+     "You could leave your phone outside the bedroom.",
+     "You should leave your phone outside the bedroom.",
+     "Keep your phone outside the bedroom."
+    ],
+    "why": "try ثم ing للتجربة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ The less",
+    "given": "If you sit less, you feel better.",
+    "answers": [
+     "The less you sit, the better you feel."
+    ],
+    "why": "تركيب the … the."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لو كنت قد نمت أبكر لما كنت متعبًا الآن.",
+    "given": "",
+    "answers": [
+     "If I had slept earlier, I wouldn't be tired now.",
+     "If I'd slept earlier, I wouldn't be tired now.",
+     "If I had gone to bed earlier, I wouldn't be tired now.",
+     "If I'd gone to bed earlier, I wouldn't be tired now."
+    ],
+    "why": "سبب ماضٍ ونتيجة حاضرة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm used to drink water before breakfast.",
+    "answers": [
+     "I'm used to drinking water before breakfast.",
+     "I am used to drinking water before breakfast."
+    ],
+    "why": "معتاد على: ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة walk",
+    "given": "My doctor suggested ____ for half an hour a day.",
+    "answers": [
+     "walking"
+    ],
+    "why": "suggest ثم ing."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى حقيقة حذرة بـ may",
+    "given": "Too much screen time damages sleep.",
+    "answers": [
+     "Too much screen time may damage sleep."
+    ],
+    "why": "لا تقطع بلا دليل."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد أن تعرف الآثار الجانبية لدواء. اسأل الصيدلي",
+    "given": "",
+    "answers": [
+     "Are there any side effects?",
+     "What are the side effects?",
+     "Does it have any side effects?",
+     "Does this have any side effects?",
+     "Does this medicine have any side effects?"
+    ],
+    "why": "الآثار الجانبية side effects، وغالبًا بالجمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: من الأسهل أن تبدأ عادة جديدة من أن تترك عادة قديمة.",
+    "given": "",
+    "answers": [
+     "It's easier to start a new habit than to break an old one.",
+     "It is easier to start a new habit than to break an old one.",
+     "It's easier to start a new habit than to give up an old one.",
+     "It's easier to start a new habit than break an old one."
+    ],
+    "why": "نكسر العادة: break."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She recommended me to try yoga.",
+    "answers": [
+     "She recommended that I try yoga.",
+     "She recommended trying yoga.",
+     "She recommended I try yoga.",
+     "She recommended yoga to me."
+    ],
+    "why": "recommend بلا شخص مباشرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I've been feeling a bit ____ the weather lately.",
+    "answers": [
+     "under"
+    ],
+    "why": "متوعك: under the weather."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن العادة المزعجة بـ always",
+    "given": "He leaves his cup on my desk every day!",
+    "answers": [
+     "He's always leaving his cup on my desk!",
+     "He's always leaving his cup on my desk.",
+     "He is always leaving his cup on my desk!",
+     "He is always leaving his cup on my desk."
+    ],
+    "why": "always مع ing للانزعاج."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا ينبغي أن تأخذ هذا الدواء على معدة فارغة.",
+    "given": "",
+    "answers": [
+     "You shouldn't take this medicine on an empty stomach.",
+     "This medicine shouldn't be taken on an empty stomach.",
+     "You should not take this medicine on an empty stomach."
+    ],
+    "why": "حرف الجر هنا on."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My back pain has became worse.",
+    "answers": [
+     "My back pain has become worse.",
+     "My back pain has got worse.",
+     "My back pain has gotten worse."
+    ],
+    "why": "become ثم become."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة exercise",
+    "given": "He's in good shape because he's been ____ regularly.",
+    "answers": [
+     "exercising"
+    ],
+    "why": "مضارع تام مستمر."
+   },
+   {
+    "kind": "say",
+    "ask": "عرض عليك مضيفك قطعة حلوى ثانية وأنت تقلل السكر. اعتذر",
+    "given": "",
+    "answers": [
+     "It looks delicious, but I'm trying to cut down on sugar.",
+     "No, thank you. I'm trying to cut down on sugar.",
+     "Thank you, but I'm trying to cut down on sugar.",
+     "It was delicious, but I'm trying to cut down on sugar.",
+     "Thanks, but I'm trying to eat less sugar.",
+     "It was delicious, but I'm trying to eat less sugar.",
+     "No, thanks. I'm trying to cut down on sugar.",
+     "No, thank you. I'm trying to eat less sugar."
+    ],
+    "why": "مجاملة ثم سبب."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ prevent … from",
+    "given": "The mask stops dust. You don't breathe it.",
+    "answers": [
+     "The mask prevents you from breathing dust.",
+     "The mask prevents you from breathing in dust.",
+     "The mask prevents you from breathing the dust."
+    ],
+    "why": "prevent شخصًا from ثم ing."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Explain a Recipe by Phone",
+  "titleAr": "اشرح وصفة بالهاتف",
+  "area": "food",
+  "goals": [
+   "اشرح ثلاث خطوات بالترتيب.",
+   "أعطِ كمية ووقتًا.",
+   "حذره من خطأ شائع."
+  ],
+  "phrases": [
+   {
+    "en": "First,",
+    "ar": "أولًا"
+   },
+   {
+    "en": "Then",
+    "ar": "ثم"
+   },
+   {
+    "en": "Don't forget to",
+    "ar": "لا تنسَ أن"
+   },
+   {
+    "en": "It takes about",
+    "ar": "يستغرق نحو"
+   }
+  ],
+  "model": [
+   {
+    "en": "First, wash two cups of rice until the water is clear.",
+    "ar": "أولًا، اغسل كوبين من الأرز حتى يصفو الماء."
+   },
+   {
+    "en": "Then put it in a pot with three cups of water and some salt.",
+    "ar": "ثم ضعه في قدر مع ثلاثة أكواب ماء وقليل من الملح."
+   },
+   {
+    "en": "When you hear it boil, turn the heat down and cover it.",
+    "ar": "حين تسمع الغليان خفف النار وغطه."
+   },
+   {
+    "en": "It takes about fifteen minutes.",
+    "ar": "يستغرق نحو خمس عشرة دقيقة."
+   },
+   {
+    "en": "And don't open it! Everyone opens it. Don't forget to wait.",
+    "ar": "ولا تفتحه! الكل يفتحه. لا تنسَ أن تنتظر."
+   }
+  ],
+  "situation": "ابن عمك في الخارج يريد أن يطبخ الأرز كما تطبخه أمك، ويتصل بك من المطبخ.",
+  "role": "You are a cousin who has never cooked. You are in the kitchen now. Ask \"how much?\" and \"how long?\" after the steps.",
+  "opening": {
+   "en": "Okay, I'm in the kitchen. What do I do first?",
+   "ar": "حسنًا، أنا في المطبخ. ماذا أفعل أولًا؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,228 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "At the doctor's",
+  "titleAr": "عند الطبيب",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "سألك الطبيب: What seems to be the problem? عندك صداع منذ يومين",
+    "given": "",
+    "answers": [
+     "I've had a headache for two days.",
+     "I have had a headache for two days.",
+     "I have a headache. It started two days ago.",
+     "I've had a headache since two days ago."
+    ],
+    "why": "مدة مع for."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يؤلمني ظهري حين أنحني.",
+    "given": "",
+    "answers": [
+     "My back hurts when I bend.",
+     "My back hurts when I bend down.",
+     "My back hurts when I bend over."
+    ],
+    "why": "العضو هو الفاعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I feel sick since yesterday.",
+    "answers": [
+     "I have felt sick since yesterday.",
+     "I've felt sick since yesterday.",
+     "I've been sick since yesterday.",
+     "I have been sick since yesterday.",
+     "I've been feeling sick since yesterday."
+    ],
+    "why": "بدأ في الماضي ومستمر."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Take this medicine twice a ____.",
+    "answers": [
+     "day"
+    ],
+    "why": "مرتين في اليوم."
+   },
+   {
+    "kind": "re",
+    "ask": "انقل النصيحة وابدأ بـ You should",
+    "given": "Drink more water.",
+    "answers": [
+     "You should drink more water."
+    ],
+    "why": "نصيحة لا أمر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: عندي حساسية من الفول السوداني.",
+    "given": "",
+    "answers": [
+     "I'm allergic to peanuts.",
+     "I am allergic to peanuts.",
+     "I have a peanut allergy."
+    ],
+    "why": "يأتي to بعد allergic."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الطبيب: Are you taking any medicine? لا تأخذ شيئًا",
+    "given": "",
+    "answers": [
+     "No, I'm not.",
+     "No, I'm not taking anything.",
+     "No, nothing.",
+     "No, I'm not taking any medicine."
+    ],
+    "why": "any مع النفي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "How many times I must take it?",
+    "answers": [
+     "How many times must I take it?",
+     "How many times do I have to take it?",
+     "How often must I take it?",
+     "How often do I have to take it?"
+    ],
+    "why": "ترتيب السؤال."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة break",
+    "given": "He has ____ his finger.",
+    "answers": [
+     "broken"
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن السماح بـ Can I",
+    "given": "Is it OK if I exercise?",
+    "answers": [
+     "Can I exercise?"
+    ],
+    "why": "can للسماح."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يجب أن أبقى في السرير؟",
+    "given": "",
+    "answers": [
+     "Do I have to stay in bed?",
+     "Should I stay in bed?",
+     "Must I stay in bed?"
+    ],
+    "why": "in bed بلا the."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My daughter has a pain in her stomach since morning.",
+    "answers": [
+     "My daughter has had a pain in her stomach since morning.",
+     "My daughter has had a pain in her stomach since this morning.",
+     "My daughter has had pain in her stomach since this morning.",
+     "My daughter has had a stomachache since this morning."
+    ],
+    "why": "مضارع تام مع since."
+   },
+   {
+    "kind": "say",
+    "ask": "يتكلم الطبيب بمصطلحات صعبة. اطلب شرحًا أبسط",
+    "given": "",
+    "answers": [
+     "Could you explain that in simple words?",
+     "Could you explain that more simply?",
+     "Could you explain it in simple words, please?",
+     "Can you explain that in simple words?",
+     "Can you explain that more simply?",
+     "Could you say that in simple words, please?"
+    ],
+    "why": "حقك أن تفهم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'd like to ____ an appointment for Tuesday.",
+    "answers": [
+     "make",
+     "book"
+    ],
+    "why": "الفعل مع appointment هو make أو book."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ if",
+    "given": "Maybe the pain comes back. Then call me.",
+    "answers": [
+     "If the pain comes back, call me.",
+     "Call me if the pain comes back."
+    ],
+    "why": "شرط وأمر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أشعر بتحسن اليوم.",
+    "given": "",
+    "answers": [
+     "I feel better today.",
+     "I'm feeling better today."
+    ],
+    "why": "good ثم better."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The nurse gave me an advice.",
+    "answers": [
+     "The nurse gave me some advice.",
+     "The nurse gave me advice.",
+     "The nurse gave me a piece of advice."
+    ],
+    "why": "advice لا تُعدّ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Don't eat anything ____ the blood test.",
+    "answers": [
+     "before"
+    ],
+    "why": "قبل الفحص."
+   },
+   {
+    "kind": "say",
+    "ask": "طلب منك الموظف تاريخ ميلادك، ولم تسمعه. اسأله مرة أخرى",
+    "given": "",
+    "answers": [
+     "Sorry, could you repeat that?",
+     "Sorry, could you say that again?",
+     "Sorry, I didn't hear you.",
+     "Sorry, can you repeat that?",
+     "Sorry, can you say that again, please?",
+     "Sorry, could you repeat that, please?",
+     "Sorry, could you say that again, please?"
+    ],
+    "why": "طلب التكرار."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى الماضي",
+    "given": "The doctor tells me to rest.",
+    "answers": [
+     "The doctor told me to rest."
+    ],
+    "why": "tell ثم told."
+   }
+  ]
+ },
+ "log": []
+}

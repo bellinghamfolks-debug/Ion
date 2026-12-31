@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Give Your Opinion on a Plan",
+  "titleAr": "أبدِ رأيك في خطة",
+  "area": "home",
+  "goals": [
+   "قل رأيك وسببًا واحدًا قويًا.",
+   "اعترف بمشكلة حقيقية في رأيك.",
+   "رد على الرأي المخالف باقتراح."
+  ],
+  "phrases": [
+   {
+    "en": "I'm in favor of it",
+    "ar": "أنا أؤيده"
+   },
+   {
+    "en": "Mainly because",
+    "ar": "والسبب الأساسي أن"
+   },
+   {
+    "en": "I do see the problem",
+    "ar": "أدرك المشكلة فعلًا"
+   },
+   {
+    "en": "Maybe they could",
+    "ar": "ربما يستطيعون"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes. I'm in favor of it, mainly because there's nowhere to sit in this part of town.",
+    "ar": "نعم. أنا أؤيده، والسبب الأساسي أن لا مكان للجلوس في هذا الجزء من المدينة."
+   },
+   {
+    "en": "In summer the ground is so hot that you can feel it through your shoes.",
+    "ar": "في الصيف تكون الأرض ساخنة إلى حد أنك تشعر بها عبر حذائك."
+   },
+   {
+    "en": "I do see the problem for the shops. People need to carry heavy things.",
+    "ar": "أدرك المشكلة فعلًا بالنسبة إلى المتاجر. يحتاج الناس إلى حمل أشياء ثقيلة."
+   },
+   {
+    "en": "Maybe they could keep ten places for loading and for disabled drivers, and plant the rest.",
+    "ar": "ربما يستطيعون إبقاء عشرة أماكن للتحميل وللسائقين ذوي الإعاقة، وزراعة الباقي."
+   }
+  ],
+  "situation": "بلديتك تريد أن تحوّل موقف السيارات إلى حديقة، وتسألك مذيعة في الشارع.",
+  "role": "You are a radio reporter in the street. Ask for the person's opinion, then give one strong argument from the other side.",
+  "opening": {
+   "en": "Hi, we're live! A park instead of a parking lot: yes or no?",
+   "ar": "مرحبًا، نحن على الهواء! حديقة بدل موقف السيارات: نعم أم لا؟"
+  }
+ },
+ "log": []
+}

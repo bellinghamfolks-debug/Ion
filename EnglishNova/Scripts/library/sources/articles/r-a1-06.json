@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My Street at Six",
+  "titleAr": "شارعي في السادسة",
+  "area": "places heard and felt",
+  "paragraphs": [
+   {
+    "text": "It is six in the morning. I open my window, and I listen. First I hear birds. Then I hear a bus. It stops, and the door opens. One person gets out. It is the baker. I know his shoes. They are heavy.",
+    "ar": "الساعة السادسة صباحًا. أفتح نافذتي وأستمع. أسمع الطيور أولًا، ثم أسمع حافلة. تقف ويُفتح بابها. ينزل شخص واحد. إنه الخباز. أعرف حذاءه، فهو ثقيل."
+   },
+   {
+    "text": "At half past six there is a new smell in the street. It is bread. Now I hear children, bags, and a small bicycle. Somebody says, \"Hurry up!\" Somebody says, \"I am hurrying!\"",
+    "ar": "في السادسة والنصف تأتي رائحة جديدة إلى الشارع. إنه الخبز. الآن أسمع أطفالًا وحقائب ودراجة صغيرة. يقول أحد: «أسرع!» ويقول آخر: «أنا مسرع!»"
+   },
+   {
+    "text": "At seven I go down. The baker puts a warm loaf in my hand. \"The same?\" he asks. \"The same,\" I say. The day can start.",
+    "ar": "في السابعة أنزل. يضع الخباز رغيفًا دافئًا في يدي. يسأل: «كالعادة؟» أقول: «كالعادة». الآن يمكن أن يبدأ اليوم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does the writer know it is the baker?",
+    "choices": [
+     "By the sound of his shoes",
+     "By the color of his hat",
+     "By his voice"
+    ],
+    "answer": "By the sound of his shoes",
+    "why": "أعرف حذاءه فهو ثقيل.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"The same?\" means the writer ____.",
+    "choices": [
+     "buys this bread often",
+     "doesn't like bread",
+     "is a new customer"
+    ],
+    "answer": "buys this bread often",
+    "why": "يشتري الخبز نفسه كل يوم.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is the text about?",
+    "choices": [
+     "A morning in sounds and smells",
+     "How to make good bread",
+     "A problem with a bus"
+    ],
+    "answer": "A morning in sounds and smells",
+    "why": "صباح يُسمع ويُشم.",
+    "kind": "main"
+   },
+   {
+    "q": "What does the street smell of at half past six?",
+    "choices": [
+     "Bread",
+     "Coffee",
+     "Flowers"
+    ],
+    "answer": "Bread",
+    "why": "رائحة الخبز.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "heavy",
+    "ar": "ثقيل"
+   },
+   {
+    "en": "smell",
+    "ar": "رائحة"
+   },
+   {
+    "en": "hurry up",
+    "ar": "أسرع"
+   },
+   {
+    "en": "loaf",
+    "ar": "رغيف"
+   }
+  ]
+ },
+ "log": []
+}

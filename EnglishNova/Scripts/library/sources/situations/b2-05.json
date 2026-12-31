@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "Radio Phone-in: Homework",
+  "titleAr": "برنامج إذاعي عن الواجبات",
+  "lines": [
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "Today we're asking whether children should have homework at all. Teresa is on the line.",
+    "ar": "نسأل اليوم هل ينبغي أن تكون للأطفال واجبات أصلًا. معنا تيريزا على الخط."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "I've taught nine-year-olds for twenty years, and I stopped giving it six years ago.",
+    "ar": "درّست أطفال التاسعة عشرين سنة، وتوقفت عن إعطائها قبل ست سنوات."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "And did the sky fall?",
+    "ar": "وهل سقطت السماء؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "Not that I noticed. Their results stayed the same. What changed was Monday mornings.",
+    "ar": "لم ألاحظ ذلك. بقيت نتائجهم كما هي. ما تغير هو صباح الاثنين."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "I used to spend an hour finding out whose parents had time to help.",
+    "ar": "كنت أقضي ساعة أكتشف فيها أي الآباء كان عنده وقت ليساعد."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "Interesting. Dawn, you disagree.",
+    "ar": "مثير للاهتمام. دون، أنتِ تخالفينها."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Partly. My son is fourteen. If he doesn't learn to work alone now, who's going to teach him at eighteen?",
+    "ar": "جزئيًا. ابني في الرابعة عشرة. إن لم يتعلم العمل وحده الآن فمن سيعلمه في الثامنة عشرة؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "Fourteen is a different animal. I'd agree with you there.",
+    "ar": "الرابعة عشرة شأن آخر. أوافقك في هذا."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "You're not supposed to agree. It's bad for the program.",
+    "ar": "ليس من المفترض أن تتفقا. هذا يضر البرنامج."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "What I can't stand is the poster. Three hours on glue and glitter, and I'm the one with the glitter in my hair.",
+    "ar": "ما لا أطيقه هو الملصق. ثلاث ساعات من الصمغ والبريق، وأنا التي ينتهي البريق في شعري."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "Every teacher in the country has just gone quiet, Dawn. We know.",
+    "ar": "سكت الآن كل معلم في البلاد يا دون. نحن نعرف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Teresa discover from homework?",
+    "choices": [
+     "How much help each child got at home",
+     "How intelligent each child was",
+     "Which children liked Mondays"
+    ],
+    "answer": "How much help each child got at home",
+    "why": "عرفت أي الآباء عنده وقت."
+   },
+   {
+    "q": "What do the two women agree on?",
+    "choices": [
+     "Older students need to work alone",
+     "Nobody should have homework",
+     "Posters teach useful skills"
+    ],
+    "answer": "Older students need to work alone",
+    "why": "العمل المستقل في الرابعة عشرة."
+   },
+   {
+    "q": "Why does the host say \"It's bad for the program\"?",
+    "choices": [
+     "Radio debates need conflict",
+     "The phone line is weak",
+     "They are speaking too long"
+    ],
+    "answer": "Radio debates need conflict",
+    "why": "يمزح: الخلاف يجذب المستمعين."
+   },
+   {
+    "q": "Who really makes the poster?",
+    "choices": [
+     "The mother",
+     "The son",
+     "The teacher"
+    ],
+    "answer": "The mother",
+    "why": "البريق في شعرها هي."
+   }
+  ],
+  "words": [
+   {
+    "en": "results",
+    "ar": "نتائج"
+   },
+   {
+    "en": "disagree",
+    "ar": "يخالف الرأي"
+   },
+   {
+    "en": "partly",
+    "ar": "جزئيًا"
+   },
+   {
+    "en": "supposed to",
+    "ar": "من المفترض أن"
+   },
+   {
+    "en": "can't stand",
+    "ar": "لا يطيق"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

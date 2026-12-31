@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "title": "A Tour of the Old Kitchen",
+  "titleAr": "جولة في المطبخ القديم",
+  "lines": [
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "Come in, please, and be careful of the step.",
+    "ar": "ادخلوا من فضلكم وانتبهوا للعتبة."
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "This kitchen is three hundred years old. Twenty people worked here every day.",
+    "ar": "عمر هذا المطبخ ثلاثمئة سنة. كان يعمل فيه عشرون شخصًا كل يوم."
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "You may touch everything on this table. Pick up the big pot.",
+    "ar": "يمكنكم لمس كل ما على هذه الطاولة. ارفعوا القدر الكبيرة."
+   },
+   {
+    "speaker": "V",
+    "voice": "young-female",
+    "text": "I can't. It's too heavy!",
+    "ar": "لا أستطيع. إنها ثقيلة جدًا!"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "A girl of twelve carried it, full of water, forty times a day.",
+    "ar": "كانت بنت في الثانية عشرة تحملها مليئة بالماء أربعين مرة في اليوم."
+   },
+   {
+    "speaker": "V",
+    "voice": "young-female",
+    "text": "Forty? Where did the water come from?",
+    "ar": "أربعين؟ من أين كان يأتي الماء؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "From the river. Listen, you can hear it through this window.",
+    "ar": "من النهر. استمعوا، يمكنكم أن تسمعوه من هذه النافذة."
+   },
+   {
+    "speaker": "V",
+    "voice": "young-female",
+    "text": "What happened to her?",
+    "ar": "ماذا حدث لها؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "She learned to cook. Thirty years later, she was the head of this kitchen.",
+    "ar": "تعلمت الطبخ. وبعد ثلاثين سنة كانت رئيسة هذا المطبخ."
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "And the first thing she bought was a smaller pot.",
+    "ar": "وأول شيء اشترته كان قدرًا أصغر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where are the people?",
+    "choices": [
+     "In an old house",
+     "In a restaurant",
+     "In a pot shop"
+    ],
+    "answer": "In an old house",
+    "why": "جولة في مطبخ عمره ثلاثمئة سنة."
+   },
+   {
+    "q": "Why did the head of the kitchen buy a smaller pot?",
+    "choices": [
+     "She remembered the hard work",
+     "The old one was broken",
+     "She cooked for fewer people"
+    ],
+    "answer": "She remembered the hard work",
+    "why": "حملته صغيرة فعرفت التعب."
+   },
+   {
+    "q": "How did the water get to the kitchen?",
+    "choices": [
+     "A girl carried it",
+     "It came through a window",
+     "It came by train"
+    ],
+    "answer": "A girl carried it",
+    "why": "كانت البنت تحمله."
+   },
+   {
+    "q": "What can visitors do here?",
+    "choices": [
+     "Touch some things",
+     "Cook their lunch",
+     "Swim in the river"
+    ],
+    "answer": "Touch some things",
+    "why": "يمكنكم لمس ما على الطاولة."
+   }
+  ],
+  "words": [
+   {
+    "en": "careful",
+    "ar": "منتبه"
+   },
+   {
+    "en": "touch",
+    "ar": "يلمس"
+   },
+   {
+    "en": "carried",
+    "ar": "حمل"
+   },
+   {
+    "en": "pot",
+    "ar": "قدر"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

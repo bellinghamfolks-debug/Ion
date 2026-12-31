@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Return Food Without a Scene",
+  "titleAr": "أعد طبقًا دون إحراج",
+  "area": "food",
+  "goals": [
+   "نبّه بهدوء وبسرعة.",
+   "وضّح لماذا لا تكفي إزالة المكسرات.",
+   "أعد الحديث إلى ضيفك بخفة."
+  ],
+  "phrases": [
+   {
+    "en": "I mentioned",
+    "ar": "ذكرت"
+   },
+   {
+    "en": "I'm afraid that isn't enough",
+    "ar": "يؤسفني أن هذا لا يكفي"
+   },
+   {
+    "en": "Could you check with",
+    "ar": "هل تتأكد مع"
+   },
+   {
+    "en": "Please, go ahead",
+    "ar": "تفضل أنت"
+   }
+  ],
+  "model": [
+   {
+    "en": "Thank you. I can smell almonds, and I mentioned a nut allergy when we ordered.",
+    "ar": "شكرًا. أشم رائحة اللوز، وقد ذكرت حساسية المكسرات حين طلبنا."
+   },
+   {
+    "en": "I'm afraid that isn't enough. Even a trace could put me in the hospital.",
+    "ar": "يؤسفني أن هذا لا يكفي. حتى أثر بسيط قد يدخلني المستشفى."
+   },
+   {
+    "en": "Could you check with the kitchen and make a fresh one, in a clean pan?",
+    "ar": "هل تتأكد مع المطبخ ويُعد طبق جديد في مقلاة نظيفة؟"
+   },
+   {
+    "en": "No harm done. I noticed in time.",
+    "ar": "لم يحدث ضرر. انتبهت في الوقت المناسب."
+   },
+   {
+    "en": "Please, go ahead, yours will get cold. You were telling me about the ship.",
+    "ar": "تفضل أنت، سيبرد طبقك. كنت تحدثني عن السفينة."
+   }
+  ],
+  "situation": "تتناول عشاء مع عميل مهم، ووصلك طبق فيه مكسرات، وعندك حساسية ذكرتها عند الطلب.",
+  "role": "You are a waiter on a very busy night. The dish has almonds on top. First suggest that the guest removes them. Take the dish back when you understand the danger.",
+  "opening": {
+   "en": "Here we are, the chicken for you. Enjoy!",
+   "ar": "تفضل، الدجاج لك. بالهناء!"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Explain a Graph Without Showing It",
+  "titleAr": "اشرح رسمًا بيانيًا بالكلام",
+  "area": "work",
+  "goals": [
+   "ابدأ بالصورة العامة قبل التفاصيل.",
+   "صف التغيرات بأفعال دقيقة وأسبابها.",
+   "لخّص في جملة واحدة."
+  ],
+  "phrases": [
+   {
+    "en": "Overall",
+    "ar": "إجمالًا"
+   },
+   {
+    "en": "rose steadily",
+    "ar": "ارتفعت باطراد"
+   },
+   {
+    "en": "fell sharply",
+    "ar": "هبطت بحدة"
+   },
+   {
+    "en": "If you remember one thing",
+    "ar": "إن تذكرت شيئًا واحدًا"
+   }
+  ],
+  "model": [
+   {
+    "en": "Overall it's a good year with one deep hole in the middle.",
+    "ar": "إجمالًا هي سنة جيدة في وسطها حفرة عميقة."
+   },
+   {
+    "en": "Sales rose steadily from January to May, by about two percent a month.",
+    "ar": "ارتفعت المبيعات باطراد من يناير إلى مايو بنحو اثنين بالمئة شهريًا."
+   },
+   {
+    "en": "In June they fell sharply, by almost a third, because the warehouse flooded and we couldn't deliver.",
+    "ar": "وفي يونيو هبطت بحدة، بنحو الثلث، لأن الماء غمر المستودع فلم نستطع التسليم."
+   },
+   {
+    "en": "They recovered by September, and December was the best month we've ever had.",
+    "ar": "ثم تعافت قبل سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا."
+   },
+   {
+    "en": "If you remember one thing: people didn't stop wanting the product. We stopped sending it.",
+    "ar": "إن تذكرت شيئًا واحدًا: لم يتوقف الناس عن طلب المنتج، بل توقفنا نحن عن إرساله."
+   }
+  ],
+  "situation": "تتصل بزميلة تقود سيارتها، وعليك أن تشرح لها رسم المبيعات لسنة كاملة.",
+  "role": "You are driving and can't look at anything. Ask what happened in the summer, and ask for one sentence to remember.",
+  "opening": {
+   "en": "I can't open the file, I'm driving. Just talk me through it.",
+   "ar": "لا أستطيع أن أفتح الملف، أنا أقود. اشرحه لي بالكلام."
+  }
+ },
+ "log": []
+}

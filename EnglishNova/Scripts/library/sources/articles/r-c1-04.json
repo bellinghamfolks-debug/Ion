@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "What the Statistics Leave Out",
+  "titleAr": "ما تسقطه الإحصاءات",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "During the Second World War, military officers examined the bombers that came back from missions and marked the places where they had been hit. The wings and the body were full of holes; the engines had few. It seemed natural to add armor where the damage was. A statistician called Abraham Wald pointed out that they had it the wrong way round. The planes in front of them were the ones that had survived. The missing holes were on the missing planes.",
+    "ar": "في أثناء الحرب العالمية الثانية فحص ضباط القاذفات العائدة من المهمات، وعلّموا المواضع التي أصيبت فيها. كانت الأجنحة والهيكل مليئة بالثقوب، والمحركات قليلة الثقوب. بدا طبيعيًا أن يضاف الدرع حيث الضرر. نبّه إحصائي اسمه أبراهام فالد إلى أنهم عكسوا الأمر. فالطائرات التي أمامهم هي التي نجت، أما الثقوب الغائبة فعلى الطائرات الغائبة."
+   },
+   {
+    "text": "The error has a name, survivorship bias, and once you have learned it you will meet it everywhere. We read the memoirs of founders who left university and became rich, and conclude that leaving is a strategy; the ones who left and became poor weren't offered a publisher. We admire old houses and say that people used to build better, forgetting that the bad ones fell down. My neighbor, who is ninety-one, credits his health to a daily cigar.",
+    "ar": "لهذا الخطأ اسم هو «انحياز الناجين»، وما إن تتعلمه حتى تلقاه في كل مكان. نقرأ مذكرات مؤسسين تركوا الجامعة وصاروا أغنياء، فنستنتج أن تركها خطة ناجحة، أما من تركوها وصاروا فقراء فلم يعرض عليهم ناشر شيئًا. ونعجب بالبيوت القديمة ونقول إن الناس كانوا يبنون أفضل، وننسى أن الرديء منها انهار. وجاري الذي بلغ الحادية والتسعين ينسب صحته إلى سيجار كل يوم."
+   },
+   {
+    "text": "What makes the mistake so persistent is that nothing in front of us is false. Every founder did leave; every house does stand. The evidence is perfectly good. It has merely been filtered before it reached us, by failure, by silence, or by death, and filters don't announce themselves.",
+    "ar": "ما يجعل هذا الخطأ عنيدًا هو أن لا شيء مما أمامنا كاذب. كل مؤسس ترك الجامعة فعلًا، وكل بيت قائم فعلًا. الدليل سليم تمامًا، لكنه مر بمصفاة قبل أن يصل إلينا: مصفاة الفشل أو الصمت أو الموت، والمصافي لا تعلن عن نفسها."
+   },
+   {
+    "text": "The remedy is a question that is easy to state and tiresome to answer: who isn't here? A school proud of its results might ask what became of the pupils who left in the second year. A company whose surveys are glowing might reflect that the unhappy had already resigned. An app praised by all its users has, by definition, not heard from the people who couldn't use it.",
+    "ar": "العلاج سؤال يسهل طرحه ويُتعب جوابه: من الغائب؟ مدرسة تفخر بنتائجها قد تسأل ماذا حل بالتلاميذ الذين تركوها في السنة الثانية. وشركة استطلاعاتها مشرقة قد تتأمل أن غير السعداء استقالوا من قبل. وتطبيق يمدحه كل مستعمليه لم يسمع، بحكم التعريف، ممن لم يستطيعوا استعماله."
+   },
+   {
+    "text": "Wald's officers were lucky. Their absent planes at least left an empty space on the runway. Most absences are tidier than that. They leave the room so quietly that those who remain look around, count one another, and declare that everyone is present.",
+    "ar": "كان ضباط فالد محظوظين. فطائراتهم الغائبة تركت على الأقل مكانًا فارغًا على المدرج. ومعظم الغياب أرتب من ذلك. يغادر الغائبون الغرفة بهدوء شديد، حتى إن الباقين ينظرون حولهم ويعدّ بعضهم بعضًا ويعلنون أن الجميع حاضرون."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why should the armor have gone on the engines?",
+    "choices": [
+     "Planes hit there didn't come back",
+     "Engines were the cheapest part",
+     "The wings had been repaired already"
+    ],
+    "answer": "Planes hit there didn't come back",
+    "why": "الطائرات التي أصيبت محركاتها لم تعد.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is the writer implying about his neighbor?",
+    "choices": [
+     "He is healthy in spite of the cigar",
+     "He is not telling us his real age",
+     "He should advise other people"
+    ],
+    "answer": "He is healthy in spite of the cigar",
+    "why": "نرى الناجي ولا نرى غيره.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which case is another example of the same error?",
+    "choices": [
+     "Asking only current customers for opinions",
+     "Counting the same person twice",
+     "Using a map that is out of date"
+    ],
+    "answer": "Asking only current customers for opinions",
+    "why": "من رحلوا لا يُسألون.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"persistent\" mistake is one that ____.",
+    "choices": [
+     "keeps coming back",
+     "is easily corrected",
+     "only experts make"
+    ],
+    "answer": "keeps coming back",
+    "why": "عنيد يتكرر.",
+    "kind": "word"
+   },
+   {
+    "q": "Which question does the writer want us to ask?",
+    "choices": [
+     "Who is missing from the evidence?",
+     "Who collected the evidence?",
+     "How old is the evidence?"
+    ],
+    "answer": "Who is missing from the evidence?",
+    "why": "من الغائب؟",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "survived",
+    "ar": "نجا"
+   },
+   {
+    "en": "conclude",
+    "ar": "يستنتج"
+   },
+   {
+    "en": "filtered",
+    "ar": "مُصفّى"
+   },
+   {
+    "en": "remedy",
+    "ar": "علاج"
+   },
+   {
+    "en": "resigned",
+    "ar": "استقال"
+   },
+   {
+    "en": "by definition",
+    "ar": "بحكم التعريف"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Mediate Between Two Neighbors",
+  "titleAr": "أصلح بين جارين",
+  "area": "home",
+  "goals": [
+   "لخّص موقف كل طرف بإنصاف حتى يوافق عليه.",
+   "ابحث عن الحاجة وراء الطلب.",
+   "اقترح اتفاقًا مؤقتًا محددًا."
+  ],
+  "phrases": [
+   {
+    "en": "If I've got this right",
+    "ar": "إن كنت قد فهمت"
+   },
+   {
+    "en": "What matters to you is",
+    "ar": "ما يهمك هو"
+   },
+   {
+    "en": "Would it help if",
+    "ar": "هل يساعد لو"
+   },
+   {
+    "en": "until the concert",
+    "ar": "حتى الحفل"
+   }
+  ],
+  "model": [
+   {
+    "en": "If I've got this right, Marcus, you're up at half past four, so eleven at night is the middle of your sleep.",
+    "ar": "إن كنت قد فهمت يا ماركوس، تستيقظ في الرابعة والنصف، فالحادية عشرة ليلًا منتصف نومك."
+   },
+   {
+    "en": "And Lena, you work all day, so the evening is your only time before May.",
+    "ar": "وأنتِ يا لينا تعملين طوال اليوم، فالمساء وقتك الوحيد قبل مايو."
+   },
+   {
+    "en": "So nobody here is being selfish. What matters to you is sleep, and what matters to you is two hours.",
+    "ar": "فلا أحد هنا أناني. ما يهمك هو النوم، وما يهمك أنتِ هو ساعتان."
+   },
+   {
+    "en": "Would it help if Lena played from seven to nine, in the room on the street side?",
+    "ar": "هل يساعد لو عزفت لينا من السابعة إلى التاسعة في الغرفة المطلة على الشارع؟"
+   },
+   {
+    "en": "Let's do that until the concert and then talk again. Marcus, I hear there's a free ticket.",
+    "ar": "لنفعل ذلك حتى الحفل ثم نتكلم مجددًا. ماركوس، سمعت أن هناك تذكرة مجانية."
+   }
+  ],
+  "situation": "جارة تعزف التشيلو مساءً، وجار يعمل من الفجر. طلبا منك أن تحكم بينهما.",
+  "role": "Play both neighbors in turn: Lena, who plays the cello and has a concert in May; and Marcus, who starts work at five in the morning. Each says that the other is selfish.",
+  "opening": {
+   "en": "Marcus: She plays until eleven at night. Tell her!",
+   "ar": "ماركوس: إنها تعزف حتى الحادية عشرة ليلًا. قل لها!"
+  }
+ },
+ "log": []
+}

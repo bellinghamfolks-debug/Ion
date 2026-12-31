@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "How Rumors Travel",
+  "titleAr": "كيف تنتقل الشائعات",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "On Monday someone at our school said that the cook might be leaving. On Tuesday the cook was leaving. By Thursday he had been dismissed for stealing, and on Friday a parent phoned to ask whether the police had been called. The cook, who had taken two days off to visit his mother, came back to find people being unusually kind to him.",
+    "ar": "يوم الاثنين قال أحد في مدرستنا إن الطباخ قد يرحل. ويوم الثلاثاء كان الطباخ راحلًا. وبحلول الخميس كان قد فُصل بسبب السرقة، ويوم الجمعة اتصل أحد الآباء ليسأل هل استُدعيت الشرطة. أما الطباخ، الذي أخذ إجازة يومين ليزور أمه، فعاد ليجد الناس لطفاء معه على غير العادة."
+   },
+   {
+    "text": "Nobody had lied. That is the interesting part. Each person passed on roughly what they had heard, but every retelling did three small things. It lost a detail: \"might\" disappeared first, because doubt is hard to carry. It sharpened what was left. And it made the story fit what the teller already believed, namely that people who leave suddenly have a reason to.",
+    "ar": "لم يكذب أحد، وهذا هو الجزء المثير. نقل كل شخص تقريبًا ما سمعه، لكن كل إعادة فعلت ثلاثة أشياء صغيرة. أسقطت تفصيلًا: فقد اختفت «قد» أولًا، لأن الشك صعب الحمل. وزادت ما بقي حدة. وجعلت القصة توافق ما يؤمن به الراوي أصلًا، وهو أن من يرحل فجأة لديه سبب."
+   },
+   {
+    "text": "This isn't a modern problem, although a phone can now do in an hour what our corridor needed a week to do. Psychologists described the same pattern in the 1940s, when they asked people to look at a picture and describe it to the next person, and so on down a line. After a few steps the description was short, clear, and wrong.",
+    "ar": "ليست هذه مشكلة حديثة، وإن كان الهاتف يستطيع الآن أن يفعل في ساعة ما احتاج ممرنا إلى أسبوع لفعله. وصف علماء النفس النمط نفسه في أربعينيات القرن الماضي، حين طلبوا من أشخاص أن ينظروا إلى صورة ويصفوها لمن يليهم، وهكذا على امتداد صف. وبعد خطوات قليلة كان الوصف قصيرًا واضحًا وخاطئًا."
+   },
+   {
+    "text": "What can you do about it? You can't check everything. But you can put the doubt back. \"I heard, from someone who heard\" is an ugly sentence, and it stops more rumors than any denial. You can also ask the most useful question in any language: who was actually there?",
+    "ar": "ماذا يمكنك أن تفعل؟ لا تستطيع أن تتحقق من كل شيء، لكنك تستطيع أن تعيد الشك إلى مكانه. عبارة «سمعت ممن سمع» جملة قبيحة، لكنها توقف من الشائعات أكثر مما يوقفه أي نفي. ويمكنك أيضًا أن تسأل أنفع سؤال في أي لغة: من كان هناك فعلًا؟"
+   },
+   {
+    "text": "As for the cook, he did leave in the end, two years later, for a hotel by the sea. When he told us, nobody passed it on. We all assumed that it was a rumor.",
+    "ar": "وأما الطباخ فقد رحل في النهاية فعلًا، بعد سنتين، إلى فندق على البحر. وحين أخبرنا لم ينقل أحد الخبر، فقد ظننا جميعًا أنه شائعة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did people treat the cook kindly?",
+    "choices": [
+     "They believed he was in trouble",
+     "It was his birthday",
+     "He had brought them presents"
+    ],
+    "answer": "They believed he was in trouble",
+    "why": "صدقوا الشائعة فأشفقوا عليه.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which word is likely to be lost first in a rumor?",
+    "choices": [
+     "\"Perhaps\"",
+     "\"Police\"",
+     "\"Yesterday\""
+    ],
+    "answer": "\"Perhaps\"",
+    "why": "كلمات الشك تسقط أولًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why is \"I heard, from someone who heard\" useful?",
+    "choices": [
+     "It shows how weak the source is",
+     "It sounds polite and friendly",
+     "It proves that the story is false"
+    ],
+    "answer": "It shows how weak the source is",
+    "why": "يكشف ضعف المصدر.",
+    "kind": "infer"
+   },
+   {
+    "q": "To \"sharpen\" a story is to make it ____.",
+    "choices": [
+     "clearer and more extreme",
+     "shorter and kinder",
+     "older and sadder"
+    ],
+    "answer": "clearer and more extreme",
+    "why": "أكثر حدة.",
+    "kind": "word"
+   },
+   {
+    "q": "The last paragraph is ____.",
+    "choices": [
+     "humorous",
+     "tragic",
+     "scientific"
+    ],
+    "answer": "humorous",
+    "why": "مفارقة طريفة.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "dismissed",
+    "ar": "مفصول من العمل"
+   },
+   {
+    "en": "passed on",
+    "ar": "نقل"
+   },
+   {
+    "en": "roughly",
+    "ar": "تقريبًا"
+   },
+   {
+    "en": "namely",
+    "ar": "وهو"
+   },
+   {
+    "en": "denial",
+    "ar": "نفي"
+   },
+   {
+    "en": "pattern",
+    "ar": "نمط"
+   }
+  ]
+ },
+ "log": []
+}

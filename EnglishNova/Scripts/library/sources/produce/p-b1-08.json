@@ -1,0 +1,230 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Money, bills, and choices",
+  "titleAr": "المال والفواتير",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أستطيع أن أتحمل تكلفة ذلك.",
+    "given": "",
+    "answers": [
+     "I can't afford it.",
+     "I can't afford that.",
+     "I cannot afford it."
+    ],
+    "why": "afford بلا تعقيد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I borrowed him twenty dollars.",
+    "answers": [
+     "I lent him twenty dollars."
+    ],
+    "why": "lend تعطي وborrow تأخذ."
+   },
+   {
+    "kind": "say",
+    "ask": "في فاتورتك مبلغ لا تعرفه. اسأل البنك عنه",
+    "given": "",
+    "answers": [
+     "I don't recognize this charge.",
+     "There's a charge I don't recognize.",
+     "I don't recognize this payment.",
+     "There is a charge I don't recognize.",
+     "What is this charge for?",
+     "What's this charge for?"
+    ],
+    "why": "charge مبلغ خُصم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We're saving ____ for a new roof.",
+    "answers": [
+     "up"
+    ],
+    "why": "ندخر لهدف: save up for."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بـ worth",
+    "given": "You should see it. The price is fair.",
+    "answers": [
+     "It's worth seeing.",
+     "It's worth the price.",
+     "It is worth seeing.",
+     "It's worth the money.",
+     "It is worth the price."
+    ],
+    "why": "worth ثم ing أو اسم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنفق أكثر مما أكسب.",
+    "given": "",
+    "answers": [
+     "I spend more than I earn.",
+     "I spend more than I make."
+    ],
+    "why": "earn أو make للدخل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She spends a lot of money for shoes.",
+    "answers": [
+     "She spends a lot of money on shoes."
+    ],
+    "why": "يأتي on بعد spend."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك البائع: Would you like to pay in installments? تفضل الدفع مرة واحدة",
+    "given": "",
+    "answers": [
+     "No, thanks. I'd rather pay all at once.",
+     "I'd rather pay all at once.",
+     "I'd prefer to pay all at once.",
+     "No, thank you. I'd rather pay in full.",
+     "I'd rather pay in full.",
+     "I'd prefer to pay in full.",
+     "No, thanks. I'll pay in full.",
+     "I'll pay in full."
+    ],
+    "why": "في دفعة واحدة: all at once أو in full."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة charge",
+    "given": "You were ____ twice for the same meal.",
+    "answers": [
+     "charged"
+    ],
+    "why": "مبني للمجهول."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ used to",
+    "given": "Bread cost less in the past.",
+    "answers": [
+     "Bread used to cost less.",
+     "Bread used to be cheaper.",
+     "Bread used to cost less in the past."
+    ],
+    "why": "حال تغير."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: احتفظ بالباقي.",
+    "given": "",
+    "answers": [
+     "Keep the change."
+    ],
+    "why": "change هنا الفكة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He owes to me fifty riyals.",
+    "answers": [
+     "He owes me fifty riyals."
+    ],
+    "why": "owe شخصًا مباشرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Dinner's ____ me tonight.",
+    "answers": [
+     "on"
+    ],
+    "why": "على حسابي."
+   },
+   {
+    "kind": "say",
+    "ask": "حان وقت تقسيم الحساب مع أصدقائك. اقترح ذلك",
+    "given": "",
+    "answers": [
+     "Let's split the bill.",
+     "Shall we split the bill?",
+     "Why don't we split the bill?",
+     "Let's split the check.",
+     "Shall we split the check?",
+     "Can we split the bill?"
+    ],
+    "why": "split the bill نقسم الحساب."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ if وابدأ بالخيال",
+    "given": "I don't earn enough. I can't move.",
+    "answers": [
+     "If I earned enough, I could move.",
+     "If I earned more, I could move.",
+     "If I earned enough, I would move.",
+     "If I earned more, I would move.",
+     "If I earned enough, I'd move.",
+     "If I earned more, I'd move."
+    ],
+    "why": "خيال في الحاضر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل هذا أفضل سعر عندك؟",
+    "given": "",
+    "answers": [
+     "Is that your best price?",
+     "Is this your best price?",
+     "Is that the best price you have?",
+     "Is this the best price you have?"
+    ],
+    "why": "بداية التفاوض."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The price has rised again.",
+    "answers": [
+     "The price has risen again."
+    ],
+    "why": "rise ثم risen."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It was a complete ____ of money.",
+    "answers": [
+     "waste"
+    ],
+    "why": "إهدار للمال."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال غير مباشر وابدأ بـ Could you tell me",
+    "given": "When will I get my refund?",
+    "answers": [
+     "Could you tell me when I will get my refund?",
+     "Could you tell me when I'll get my refund?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "say",
+    "ask": "اشترى أخوك هاتفًا ثانيًا بلا حاجة. انصحه بلطف",
+    "given": "",
+    "answers": [
+     "Do you really need another phone?",
+     "Maybe you should save your money.",
+     "If I were you, I'd save the money.",
+     "Do you really need it?",
+     "If I were you, I would save the money.",
+     "Maybe you should save the money."
+    ],
+    "why": "سؤال ألطف من لوم."
+   }
+  ]
+ },
+ "log": []
+}

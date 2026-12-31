@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Explain a Rule You Follow",
+  "titleAr": "اشرح عادة أو قاعدة تتبعها",
+  "area": "meeting people",
+  "goals": [
+   "اشرح العادة ومعناها.",
+   "صحح الفكرة الخاطئة بلطف.",
+   "ادعه ليجربها أو يسأل أكثر."
+  ],
+  "phrases": [
+   {
+    "en": "It's a way of",
+    "ar": "إنها طريقة لـ"
+   },
+   {
+    "en": "People often think",
+    "ar": "يظن الناس غالبًا"
+   },
+   {
+    "en": "In fact",
+    "ar": "في الحقيقة"
+   },
+   {
+    "en": "You're welcome to",
+    "ar": "أهلًا بك أن"
+   }
+  ],
+  "model": [
+   {
+    "en": "Good question. It's a way of saying that you're really welcome.",
+    "ar": "سؤال جيد. إنها طريقة للقول إنك مرحب بك حقًا."
+   },
+   {
+    "en": "The first time, a guest often says no to be polite, so we ask again.",
+    "ar": "في المرة الأولى يعتذر الضيف غالبًا تأدبًا، فنسأل مرة أخرى."
+   },
+   {
+    "en": "People often think that we're not listening.",
+    "ar": "يظن الناس غالبًا أننا لا نستمع."
+   },
+   {
+    "en": "In fact, after the third no, we stop. If you shake your cup a little, that means \"enough.\"",
+    "ar": "في الحقيقة، بعد الرفض الثالث نتوقف. وإن هززت فنجانك قليلًا فمعناه «يكفي»."
+   },
+   {
+    "en": "You're welcome to come on Friday and practice.",
+    "ar": "أهلًا بك أن تأتي يوم الجمعة وتتدرب."
+   }
+  ],
+  "situation": "زميل من بلد آخر يسألك باحترام عن عادة في ثقافتك، ككرم الضيافة أو الصيام.",
+  "role": "You are a coworker from another country. You are respectful but you have a wrong idea about the custom. Ask one honest question.",
+  "opening": {
+   "en": "Can I ask you something? Why do you always offer coffee three times?",
+   "ar": "هل لي بسؤال؟ لماذا تعرضون القهوة ثلاث مرات دائمًا؟"
+  }
+ },
+ "log": []
+}

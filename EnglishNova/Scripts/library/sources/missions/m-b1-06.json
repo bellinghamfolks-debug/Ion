@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Recommend a Book or Film",
+  "titleAr": "رشّح كتابًا أو فيلمًا",
+  "area": "stories",
+  "goals": [
+   "عرّف بالقصة دون أن تكشف نهايتها.",
+   "قل ما الذي أعجبك فيها.",
+   "إن رفض فاقترح شيئًا آخر يناسبه أكثر."
+  ],
+  "phrases": [
+   {
+    "en": "It's about",
+    "ar": "تدور حول"
+   },
+   {
+    "en": "without giving away the ending",
+    "ar": "دون أن أكشف النهاية"
+   },
+   {
+    "en": "What I loved was",
+    "ar": "ما أحببته هو"
+   },
+   {
+    "en": "If you'd rather have",
+    "ar": "إن كنت تفضل"
+   }
+  ],
+  "model": [
+   {
+    "en": "Try one about a man who inherits a lighthouse and doesn't know how it works.",
+    "ar": "جرّب قصة عن رجل يرث منارة ولا يعرف كيف تعمل."
+   },
+   {
+    "en": "It's about the people who turn up at his door, one each night.",
+    "ar": "تدور حول الناس الذين يظهرون عند بابه، واحد كل ليلة."
+   },
+   {
+    "en": "I can say this without giving away the ending: you'll laugh.",
+    "ar": "أستطيع أن أقول هذا دون أن أكشف النهاية: ستضحك."
+   },
+   {
+    "en": "What I loved was the way they talk. Nobody finishes a sentence.",
+    "ar": "ما أحببته هو طريقة كلامهم. لا أحد يكمل جملة."
+   },
+   {
+    "en": "If you'd rather have something short, there's a book of letters between two gardeners.",
+    "ar": "إن كنت تفضل شيئًا قصيرًا فهناك كتاب رسائل بين بستانيين."
+   }
+  ],
+  "situation": "صديقك مريض في البيت ويريد شيئًا يقرؤه أو يستمع إليه.",
+  "role": "You are at home with a cold. You don't like sad stories. Ask if the ending is happy, and refuse the first idea.",
+  "opening": {
+   "en": "I'm so bored. What should I read? Nothing sad!",
+   "ar": "أشعر بملل شديد. ماذا أقرأ؟ لا شيء حزين!"
+  }
+ },
+ "log": []
+}

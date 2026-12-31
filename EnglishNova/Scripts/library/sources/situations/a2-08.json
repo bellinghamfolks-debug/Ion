@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "The New Library Card",
+  "titleAr": "بطاقة المكتبة الجديدة",
+  "lines": [
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "So that's your card. You can take six books for three weeks.",
+    "ar": "هذه بطاقتك. يمكنك أن تأخذ ستة كتب لثلاثة أسابيع."
+   },
+   {
+    "speaker": "N",
+    "voice": "young-male",
+    "text": "And if I'm late?",
+    "ar": "وإن تأخرت؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Nothing for books. Movies are different: one dollar a day.",
+    "ar": "لا شيء على الكتب. الأفلام مختلفة: دولار عن كل يوم."
+   },
+   {
+    "speaker": "N",
+    "voice": "young-male",
+    "text": "Do you have audiobooks? My dad drives all day.",
+    "ar": "هل عندكم كتب صوتية؟ أبي يقود طوال اليوم."
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Thousands. They're free, and they come back by themselves.",
+    "ar": "آلاف. وهي مجانية، وتعود من نفسها."
+   },
+   {
+    "speaker": "N",
+    "voice": "young-male",
+    "text": "By themselves?",
+    "ar": "من نفسها؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "After three weeks they just disappear from your phone.",
+    "ar": "بعد ثلاثة أسابيع تختفي من هاتفك ببساطة."
+   },
+   {
+    "speaker": "N",
+    "voice": "young-male",
+    "text": "I wish my homework did that.",
+    "ar": "ليت واجباتي تفعل ذلك."
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Ask me about the homework club. Tuesdays at four, with cookies.",
+    "ar": "اسألني عن نادي الواجبات. الثلاثاء في الرابعة، ومعه بسكويت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The boy returns a movie two days late. What does he pay?",
+    "choices": [
+     "Two dollars",
+     "Nothing",
+     "Six dollars"
+    ],
+    "answer": "Two dollars",
+    "why": "دولار عن كل يوم."
+   },
+   {
+    "q": "Why are audiobooks good for his father?",
+    "choices": [
+     "He can listen while he drives",
+     "He can't find his glasses",
+     "He has a lot of free time"
+    ],
+    "answer": "He can listen while he drives",
+    "why": "يقود طوال اليوم."
+   },
+   {
+    "q": "What does the boy think about homework?",
+    "choices": [
+     "He doesn't enjoy it",
+     "It is too easy for him",
+     "It is too short"
+    ],
+    "answer": "He doesn't enjoy it",
+    "why": "يتمنى أن تختفي."
+   },
+   {
+    "q": "How does the librarian try to help him?",
+    "choices": [
+     "She tells him about a club",
+     "She does his homework",
+     "She gives him a movie"
+    ],
+    "answer": "She tells him about a club",
+    "why": "نادي الواجبات."
+   }
+  ],
+  "words": [
+   {
+    "en": "free",
+    "ar": "مجاني"
+   },
+   {
+    "en": "disappear",
+    "ar": "يختفي"
+   },
+   {
+    "en": "different",
+    "ar": "مختلف"
+   },
+   {
+    "en": "homework",
+    "ar": "واجبات مدرسية"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

@@ -1,0 +1,226 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "New at work",
+  "titleAr": "جديد في العمل",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "قدّم نفسك في أول اجتماع: انضممت هذا الأسبوع وستعمل في التصميم",
+    "given": "",
+    "answers": [
+     "Hi, I'm new here. I joined this week, and I'll be working in design.",
+     "Hi everyone, I joined this week, and I'll be working in design.",
+     "Hello, I joined this week and I'll be working in design.",
+     "I joined this week, and I'll be working in design.",
+     "I joined this week and I'll be working in design."
+    ],
+    "why": "will be working لدور قادم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أعتد بعد على البرنامج الجديد.",
+    "given": "",
+    "answers": [
+     "I'm not used to the new software yet.",
+     "I haven't got used to the new software yet.",
+     "I haven't gotten used to the new software yet.",
+     "I'm not used to the new program yet."
+    ],
+    "why": "used to بمعنى معتاد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My boss made me to write it again.",
+    "answers": [
+     "My boss made me write it again."
+    ],
+    "why": "make بلا to."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها سؤالًا غير مباشر وابدأ بـ I was wondering",
+    "given": "Can I leave early on Thursday?",
+    "answers": [
+     "I was wondering if I could leave early on Thursday.",
+     "I was wondering if I could leave early on Thursday?",
+     "I was wondering whether I could leave early on Thursday."
+    ],
+    "why": "من ألطف صيغ الطلب."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Who is in ____ of the budget?",
+    "answers": [
+     "charge"
+    ],
+    "why": "المسؤول عن الشيء."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنك أن تريني كيف يعمل هذا؟",
+    "given": "",
+    "answers": [
+     "Could you show me how this works?",
+     "Can you show me how this works?",
+     "Could you show me how it works?",
+     "Can you show me how it works?"
+    ],
+    "why": "how ثم جملة عادية."
+   },
+   {
+    "kind": "say",
+    "ask": "لم تفهم المهمة بعد شرحها. قل ذلك وتأكد من الموعد",
+    "given": "",
+    "answers": [
+     "Sorry, I'm not sure I understand. When do you need it by?",
+     "I'm not sure I understood. When is it due?",
+     "Sorry, I didn't quite understand. When do you need it by?",
+     "I didn't quite understand. When is it due?",
+     "Sorry, I'm not sure I understand. When is it due?",
+     "Sorry, I didn't quite understand. When is it due?"
+    ],
+    "why": "السؤال الآن أرخص من الخطأ لاحقًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I have finished the report yesterday.",
+    "answers": [
+     "I finished the report yesterday."
+    ],
+    "why": "وقت محدد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة ask",
+    "given": "Don't be afraid of ____ questions.",
+    "answers": [
+     "asking"
+    ],
+    "why": "بعد of ing."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "Someone will train you next week.",
+    "answers": [
+     "You will be trained next week.",
+     "You'll be trained next week."
+    ],
+    "why": "will be مع التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كلما سألت أكثر تعلمت أسرع.",
+    "given": "",
+    "answers": [
+     "The more you ask, the faster you learn.",
+     "The more I ask, the faster I learn."
+    ],
+    "why": "تركيب the more … the faster."
+   },
+   {
+    "kind": "say",
+    "ask": "مدح زميلك عملك. رد بتواضع واذكر أن ليلى ساعدتك",
+    "given": "",
+    "answers": [
+     "Thank you. Layla helped me a lot.",
+     "Thanks. Layla helped me a lot.",
+     "Thank you, but Layla helped me a lot.",
+     "Thanks, but Layla helped me a lot.",
+     "Thank you! Layla helped me a lot.",
+     "Thanks! Layla helped me a lot.",
+     "Thanks. Layla helped me."
+    ],
+    "why": "شكر ثم إنصاف."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We discussed about the schedule.",
+    "answers": [
+     "We discussed the schedule.",
+     "We talked about the schedule."
+    ],
+    "why": "discuss بلا about."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Can you fill ____ this form?",
+    "answers": [
+     "in",
+     "out"
+    ],
+    "why": "كلتاهما صحيحة: fill in وfill out."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ who",
+    "given": "I have a colleague. She used to be a judge.",
+    "answers": [
+     "I have a colleague who used to be a judge."
+    ],
+    "why": "who فاعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اجتماع اليوم أُجّل إلى الغد.",
+    "given": "",
+    "answers": [
+     "Today's meeting has been postponed until tomorrow.",
+     "Today's meeting was postponed until tomorrow.",
+     "Today's meeting has been put off until tomorrow.",
+     "Today's meeting has been moved to tomorrow.",
+     "Today's meeting was moved to tomorrow."
+    ],
+    "why": "خبر مبني للمجهول."
+   },
+   {
+    "kind": "say",
+    "ask": "اختلفت مع رأي زميلك في الاجتماع. خالفه بلطف وابدأ بـ I see your point",
+    "given": "",
+    "answers": [
+     "I see your point, but I'm not sure I agree.",
+     "I see your point, but I don't agree.",
+     "I see your point, but I disagree.",
+     "I see your point, but I think it's too expensive.",
+     "I see your point, but I'm not sure."
+    ],
+    "why": "اعتراف ثم خلاف."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She is responsible of the website.",
+    "answers": [
+     "She is responsible for the website.",
+     "She's responsible for the website."
+    ],
+    "why": "يأتي for بعد responsible."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة do",
+    "given": "This is the first time I've ____ this.",
+    "answers": [
+     "done"
+    ],
+    "why": "بعد the first time مضارع تام."
+   },
+   {
+    "kind": "re",
+    "ask": "أكد الكلام وابدأ بـ What I need",
+    "given": "I need a second screen.",
+    "answers": [
+     "What I need is a second screen."
+    ],
+    "why": "إبراز المطلوب."
+   }
+  ]
+ },
+ "log": []
+}

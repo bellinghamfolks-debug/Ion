@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Speculate About a Mystery",
+  "titleAr": "خمّن سر حدث غريب",
+  "area": "stories",
+  "goals": [
+   "صف ما وجدته بدقة.",
+   "قدّم احتمالين واذكر دليل كل منهما.",
+   "قرر ماذا ستفعل أولًا."
+  ],
+  "phrases": [
+   {
+    "en": "It could have been",
+    "ar": "ربما كان"
+   },
+   {
+    "en": "It can't be",
+    "ar": "لا يمكن أن يكون"
+   },
+   {
+    "en": "judging by",
+    "ar": "بالحكم من"
+   },
+   {
+    "en": "The first thing I'd do",
+    "ar": "أول شيء كنت سأفعله"
+   }
+  ],
+  "model": [
+   {
+    "en": "The key is old and heavy, and there's a number scratched on it: fourteen.",
+    "ar": "المفتاح قديم وثقيل، وعليه رقم محفور: أربعة عشر."
+   },
+   {
+    "en": "It can't be a mistake, because my full name is on the envelope, spelled correctly.",
+    "ar": "لا يمكن أن يكون خطأ، لأن اسمي الكامل على الظرف بتهجئة صحيحة."
+   },
+   {
+    "en": "It could have been my grandfather's. He worked abroad for years and never talked about it.",
+    "ar": "ربما كان لجدي. عمل في الخارج سنوات ولم يتكلم عن ذلك قط."
+   },
+   {
+    "en": "Or, judging by the new stamp, somebody is clearing out a house and found it.",
+    "ar": "أو، بالحكم من الطابع الجديد، هناك من يفرغ بيتًا فوجده."
+   },
+   {
+    "en": "The first thing I'd do is ask my mother whether she recognizes the door.",
+    "ar": "أول شيء كنت سأفعله هو أن أسأل أمي هل تعرف هذا الباب."
+   }
+  ],
+  "situation": "وصلتك رسالة ورقية من الخارج، بلا اسم، وفيها مفتاح وصورة بيت لا تعرفه.",
+  "role": "You are a friend who loves mysteries. Suggest wild theories. Ask for the evidence each time the learner guesses.",
+  "opening": {
+   "en": "A key and a photo? And no name? Open it again! What else is there?",
+   "ar": "مفتاح وصورة؟ وبلا اسم؟ افتحها مرة أخرى! ماذا فيها أيضًا؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Commons at the End of the Road",
+  "titleAr": "المرعى المشترك في آخر الطريق",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Imagine a meadow open to all. Each herdsman gains the full value of every extra cow that he sends there, while the damage to the grass is shared by everyone. So each of them, acting quite reasonably, adds another cow, and another, until there is no grass. In 1968 the biologist Garrett Hardin called this the tragedy of the commons, and the phrase entered the language as though it were a law of nature.",
+    "ar": "تخيل مرعى مفتوحًا للجميع. يكسب كل راعٍ القيمة الكاملة لكل بقرة إضافية يرسلها إليه، بينما يتقاسم الجميع الضرر الذي يلحق بالعشب. فيضيف كل منهم، وهو يتصرف بعقل، بقرة ثم أخرى، حتى لا يبقى عشب. في عام 1968 سمى عالم الأحياء غاريت هاردن هذا «مأساة المشاع»، ودخلت العبارة اللغة كأنها قانون من قوانين الطبيعة."
+   },
+   {
+    "text": "It is a powerful story, and its conclusion was bleak: either sell the meadow to an owner or put it under the control of the state. What it didn't include was a visit to any actual meadow. That was left to people like the political scientist Elinor Ostrom, who spent decades studying places where the tragedy had inconveniently failed to occur: Swiss mountain pastures, Japanese forests, Spanish irrigation systems, some of them shared for centuries.",
+    "ar": "إنها قصة قوية وخاتمتها قاتمة: إما أن تبيع المرعى لمالك أو تضعه تحت سيطرة الدولة. وما لم تتضمنه هو زيارة لأي مرعى حقيقي. تُرك ذلك لأناس مثل عالمة السياسة إلينور أوستروم، التي قضت عقودًا تدرس أماكن لم تقع فيها المأساة، على غير المتوقع: مراعي الجبال السويسرية، وغابات يابانية، وأنظمة ري إسبانية، بعضها مشترك منذ قرون."
+   },
+   {
+    "text": "She found neither angels nor police states. She found rules, usually made by the users themselves and usually rather dull. Who may cut wood, and in which month. How many cows a family may keep, often no more than it could feed through the winter. Those who watched the forest were answerable to those who used it. A first offense cost a small fine and some embarrassment; only stubborn offenders paid dearly. And there was somewhere cheap and close by to settle a quarrel.",
+    "ar": "لم تجد ملائكة ولا دولًا بوليسية. وجدت قواعد وضعها المستعملون أنفسهم في الغالب، وهي مملة في الغالب. من يحق له قطع الخشب وفي أي شهر. كم بقرة تملك الأسرة، وهي غالبًا لا تزيد على ما تستطيع إطعامه في الشتاء. ومن يحرسون الغابة مسؤولون أمام من يستعملونها. والمخالفة الأولى تكلف غرامة صغيرة وبعض الحرج، ولا يدفع الثمن غاليًا إلا العنيد. وكان هناك مكان قريب رخيص لحل الخلاف."
+   },
+   {
+    "text": "In 2009 Ostrom shared the Nobel prize in economics, the first woman to receive it. Her work doesn't prove that sharing always succeeds. Plenty of fisheries have been emptied, and nobody has yet found a village hall large enough for the atmosphere. What it does prove is that Hardin's herdsmen lacked something that real ones generally possess. They never spoke to one another.",
+    "ar": "في عام 2009 تقاسمت أوستروم جائزة نوبل في الاقتصاد، وكانت أول امرأة تنالها. لا يثبت عملها أن المشاركة تنجح دائمًا. فكثير من مصائد الأسماك أُفرغت، ولم يجد أحد بعد قاعة قرية تتسع للغلاف الجوي. لكنه يثبت أن رعاة هاردن كان ينقصهم شيء يملكه الرعاة الحقيقيون عمومًا: لم يكلم أحدهم الآخر قط."
+   },
+   {
+    "text": "Our building has a shared washing room. For years it was a small tragedy of its own, with abandoned socks and accusations on the door. Then somebody hung up a sheet of paper with a pencil on a string. It has eleven rules on it now, in six different hands. The socks have gone. The pencil, admittedly, has been stolen twice.",
+    "ar": "في مبنانا غرفة غسيل مشتركة. ظلت سنوات مأساة صغيرة، بجوارب مهجورة واتهامات على الباب. ثم علّق أحد ورقة ومعها قلم رصاص بخيط. فيها الآن إحدى عشرة قاعدة بستة خطوط مختلفة. اختفت الجوارب. أما القلم، للأمانة، فقد سُرق مرتين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the writer's criticism of Hardin?",
+    "choices": [
+     "He argued without looking at real cases",
+     "He disliked farmers and their animals",
+     "He invented the word \"commons\""
+    ],
+    "answer": "He argued without looking at real cases",
+    "why": "لم يزر مرعى حقيقيًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which feature did Ostrom's successful cases share?",
+    "choices": [
+     "Users helped to make the rules",
+     "Every member was very generous",
+     "The state owned all the land"
+    ],
+    "answer": "Users helped to make the rules",
+    "why": "وضع المستعملون القواعد بأنفسهم.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the joke about the village hall admit?",
+    "choices": [
+     "Global problems are harder to share",
+     "Villages should build larger halls",
+     "The air belongs to rich countries"
+    ],
+    "answer": "Global problems are harder to share",
+    "why": "المشكلات العالمية لا تحل بالطريقة نفسها بسهولة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Inconveniently,\" in the second paragraph, suggests that the facts ____.",
+    "choices": [
+     "didn't suit the theory",
+     "were hard to reach",
+     "came too late"
+    ],
+    "answer": "didn't suit the theory",
+    "why": "لم توافق النظرية.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does the text end in a washing room?",
+    "choices": [
+     "To show the idea at a small scale",
+     "To complain about the neighbors",
+     "To prove that rules are useless"
+    ],
+    "answer": "To show the idea at a small scale",
+    "why": "مثال صغير على الفكرة نفسها.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "bleak",
+    "ar": "قاتم"
+   },
+   {
+    "en": "offense",
+    "ar": "مخالفة"
+   },
+   {
+    "en": "fine",
+    "ar": "غرامة"
+   },
+   {
+    "en": "abandoned",
+    "ar": "مهجور"
+   },
+   {
+    "en": "accusations",
+    "ar": "اتهامات"
+   },
+   {
+    "en": "generally",
+    "ar": "عمومًا"
+   }
+  ]
+ },
+ "log": []
+}

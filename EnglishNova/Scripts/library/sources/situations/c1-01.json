@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "The Quarterly Call",
+  "titleAr": "المكالمة الفصلية",
+  "lines": [
+   {
+    "speaker": "V",
+    "voice": "us-male",
+    "text": "Turning to revenue, we saw a modest softening in the second half, largely driven by timing.",
+    "ar": "بالانتقال إلى الإيرادات، شهدنا تراجعًا طفيفًا في النصف الثاني، يعود في معظمه إلى التوقيت."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Could you put a number on \"modest\"?",
+    "ar": "هل يمكنك أن تعطينا رقمًا لكلمة «طفيف»؟"
+   },
+   {
+    "speaker": "V",
+    "voice": "us-male",
+    "text": "In the region of nineteen percent.",
+    "ar": "في حدود تسعة عشر بالمئة."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "And by timing, do you mean that the orders have moved to next quarter?",
+    "ar": "وبكلمة «التوقيت» هل تعني أن الطلبات انتقلت إلى الربع القادم؟"
+   },
+   {
+    "speaker": "V",
+    "voice": "us-male",
+    "text": "Some have. Others have been, let's say, reconsidered by the customer.",
+    "ar": "بعضها نعم. وبعضها، لنقل، أعاد العميل النظر فيه."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Canceled, then.",
+    "ar": "أي أُلغي."
+   },
+   {
+    "speaker": "V",
+    "voice": "us-male",
+    "text": "I'd prefer not to use that word while conversations are ongoing.",
+    "ar": "أفضّل ألا أستعمل هذه الكلمة ما دامت المحادثات جارية."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "If I may, Victor. Two of our five largest customers have left us. They left because we were late, three times in a row.",
+    "ar": "اسمح لي يا فيكتور. رحل عنا اثنان من أكبر خمسة عملاء. رحلا لأننا تأخرنا ثلاث مرات متتالية."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "We know why it happened, we've replaced the supplier, and I flew out to see both of them last week.",
+    "ar": "نعرف لماذا حدث ذلك، وقد استبدلنا المورّد، وسافرت لمقابلتهما الأسبوع الماضي."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "One may come back. The other won't, and I wouldn't either in their place.",
+    "ar": "قد يعود أحدهما، ولن يعود الآخر، ولو كنت مكانه لما عدت أنا أيضًا."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Thank you. That's the first thing I've been able to write down.",
+    "ar": "شكرًا. هذا أول شيء استطعت أن أكتبه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"reconsidered by the customer\" really mean?",
+    "choices": [
+     "The orders were canceled",
+     "The orders became larger",
+     "The customer asked for a new design"
+    ],
+    "answer": "The orders were canceled",
+    "why": "أُلغيت الطلبات."
+   },
+   {
+    "q": "What is the effect of the second executive's honesty?",
+    "choices": [
+     "It wins back some trust",
+     "It makes the analyst angrier",
+     "It surprises the customers"
+    ],
+    "answer": "It wins back some trust",
+    "why": "كتبت المحللة أول شيء مفيد."
+   },
+   {
+    "q": "What does the analyst imply in her last line?",
+    "choices": [
+     "Nothing before was clear enough to use",
+     "She had lost her pen",
+     "She agrees with the first speaker"
+    ],
+    "answer": "Nothing before was clear enough to use",
+    "why": "ما سبق كلام لا يُكتب."
+   },
+   {
+    "q": "Why did the two customers leave?",
+    "choices": [
+     "Repeated late deliveries",
+     "A sudden rise in prices",
+     "A dispute about quality"
+    ],
+    "answer": "Repeated late deliveries",
+    "why": "تأخرنا ثلاث مرات متتالية."
+   }
+  ],
+  "words": [
+   {
+    "en": "revenue",
+    "ar": "إيرادات"
+   },
+   {
+    "en": "modest",
+    "ar": "طفيف"
+   },
+   {
+    "en": "ongoing",
+    "ar": "جارٍ"
+   },
+   {
+    "en": "in a row",
+    "ar": "على التوالي"
+   },
+   {
+    "en": "supplier",
+    "ar": "مورّد"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

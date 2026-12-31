@@ -1,0 +1,236 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "News and the wider world",
+  "titleAr": "الأخبار والعالم",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "People expect the government to announce new taxes.",
+    "answers": [
+     "The government is expected to announce new taxes.",
+     "New taxes are expected to be announced.",
+     "New taxes are expected to be announced by the government."
+    ],
+    "why": "توقع غير منسوب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وفقًا للتقرير، لم يُصب أحد.",
+    "given": "",
+    "answers": [
+     "According to the report, nobody was hurt.",
+     "According to the report, no one was hurt.",
+     "According to the report, nobody was injured.",
+     "According to the report, no one was injured."
+    ],
+    "why": "مصدر ثم خبر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The news are bad today.",
+    "answers": [
+     "The news is bad today."
+    ],
+    "why": "news مفرد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The storm caused a great deal ____ damage.",
+    "answers": [
+     "of"
+    ],
+    "why": "damage لا تُعدّ."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق عن خبر قرأته ولا تثق بمصدره. نبهه",
+    "given": "",
+    "answers": [
+     "I'm not sure it's true. Where did you read it?",
+     "I'm not sure that's true. Where did you read it?",
+     "Where did you read that? I'm not sure it's true.",
+     "I wouldn't trust that source.",
+     "I don't trust that source.",
+     "Are you sure that's true? Where did you read it?"
+    ],
+    "why": "سؤال عن المصدر."
+   },
+   {
+    "kind": "re",
+    "ask": "انسبها إلى مصدر وابدأ بـ It is reported that",
+    "given": "The factory will close.",
+    "answers": [
+     "It is reported that the factory will close.",
+     "It is reported that the factory is going to close."
+    ],
+    "why": "لغة الأخبار."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ارتفع عدد السكان إلى الضعف في عشرين سنة.",
+    "given": "",
+    "answers": [
+     "The population has doubled in twenty years.",
+     "The population doubled in twenty years.",
+     "The population has doubled in the last twenty years.",
+     "The population doubled in 20 years.",
+     "The population has doubled in 20 years."
+    ],
+    "why": "doubled يكفي عن to the double."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The number of homeless people have increased.",
+    "answers": [
+     "The number of homeless people has increased."
+    ],
+    "why": "the number مفرد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة arrest",
+    "given": "Three men have been ____ in connection with the fire.",
+    "answers": [
+     "arrested"
+    ],
+    "why": "مبني للمجهول."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الموصولة",
+    "given": "The people who were injured in the crash are recovering.",
+    "answers": [
+     "The people injured in the crash are recovering."
+    ],
+    "why": "تحذف who were."
+   },
+   {
+    "kind": "say",
+    "ask": "شاركت خبرًا ثم اكتشفت أنه غير صحيح. صحح لأصدقائك",
+    "given": "",
+    "answers": [
+     "I was wrong. That story wasn't true.",
+     "Sorry, the story I shared wasn't true.",
+     "Sorry, that story wasn't true.",
+     "Correction: the story I shared wasn't true.",
+     "The story I shared turned out to be false.",
+     "Sorry, the story I shared was false.",
+     "Sorry, the story I shared turned out to be false."
+    ],
+    "why": "تصحيح سريع وصريح."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أحد يعرف سبب الحريق حتى الآن.",
+    "given": "",
+    "answers": [
+     "Nobody knows what caused the fire yet.",
+     "No one knows what caused the fire yet.",
+     "Nobody knows the cause of the fire yet.",
+     "No one knows the cause of the fire yet.",
+     "Nobody knows yet what caused the fire.",
+     "The cause of the fire is still unknown."
+    ],
+    "why": "ترتيب الجملة بعد what."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Despite the prices rose, people kept buying.",
+    "answers": [
+     "Although the prices rose, people kept buying.",
+     "Although prices rose, people kept buying.",
+     "Even though the prices rose, people kept buying.",
+     "Despite the rise in prices, people kept buying."
+    ],
+    "why": "بعد despite اسم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The talks broke ____ after only an hour.",
+    "answers": [
+     "down"
+    ],
+    "why": "انهارت المحادثات."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل الفعل العام بفعل دقيق: حذّر",
+    "given": "\"The dam may fail,\" the engineer said.",
+    "answers": [
+     "The engineer warned that the dam might fail.",
+     "The engineer warned that the dam may fail.",
+     "The engineer warned that the dam could fail."
+    ],
+    "why": "warned يحمل المعنى."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يُعتقد أن اللوحة مسروقة.",
+    "given": "",
+    "answers": [
+     "The painting is believed to be stolen.",
+     "It is believed that the painting is stolen.",
+     "The painting is believed to have been stolen.",
+     "The painting is thought to be stolen.",
+     "It is thought that the painting is stolen.",
+     "It is believed that the painting was stolen."
+    ],
+    "why": "رأي غير مؤكد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The police is searching for a witness.",
+    "answers": [
+     "The police are searching for a witness.",
+     "Police are searching for a witness."
+    ],
+    "why": "police جمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة affect",
+    "given": "Millions of people were ____ by the drought.",
+    "answers": [
+     "affected"
+    ],
+    "why": "affect فعل وeffect اسم."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ whereas",
+    "given": "In the north it rained for weeks. The south had no rain.",
+    "answers": [
+     "In the north it rained for weeks, whereas the south had no rain.",
+     "In the north, it rained for weeks, whereas the south had no rain.",
+     "It rained for weeks in the north, whereas the south had no rain.",
+     "Whereas it rained for weeks in the north, the south had no rain."
+    ],
+    "why": "مقابلة."
+   },
+   {
+    "kind": "say",
+    "ask": "لخص لصديقك خبرًا في جملة: افتتاح جسر جديد بعد ست سنوات من العمل",
+    "given": "",
+    "answers": [
+     "A new bridge has opened after six years of work.",
+     "The new bridge has opened after six years of work.",
+     "A new bridge opened after six years of work.",
+     "They've opened a new bridge after six years of work.",
+     "A new bridge has been opened after six years of work.",
+     "They opened a new bridge after six years of work.",
+     "The new bridge has finally opened after six years of work."
+    ],
+    "why": "الخبر الجديد بالمضارع التام."
+   }
+  ]
+ },
+ "log": []
+}

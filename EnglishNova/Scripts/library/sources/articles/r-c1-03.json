@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Interpreter in the Operating Room",
+  "titleAr": "المترجمة في غرفة العمليات",
+  "area": "work",
+  "paragraphs": [
+   {
+    "text": "The patient was a fisherman of sixty-eight, and he spoke a dialect that perhaps four thousand people still use. The surgeon spoke German. Between them stood Ilse Marku, who had learned the dialect from her grandmother and had never expected it to be of use to anyone.",
+    "ar": "كان المريض صيادًا في الثامنة والستين يتكلم لهجة ربما لا يزال يستعملها أربعة آلاف شخص. وكان الجراح يتكلم الألمانية. ووقفت بينهما إلزه ماركو، التي تعلمت اللهجة من جدتها ولم تتوقع قط أن تنفع أحدًا."
+   },
+   {
+    "text": "\"The rules are strict,\" she tells me. \"You say everything, you add nothing, and you have no opinion. You are a window.\" It is a good rule, and she has broken it, by her own account, three times in twenty years. The fisherman was the first.",
+    "ar": "تقول لي: «القواعد صارمة. تقول كل شيء ولا تضيف شيئًا وليس لك رأي. أنت نافذة». إنها قاعدة جيدة، وقد كسرتها باعترافها ثلاث مرات في عشرين سنة. كان الصياد أولها."
+   },
+   {
+    "text": "The surgeon explained the operation clearly and kindly, and then asked whether he agreed to it. The old man replied with a phrase that means, word for word, \"The sea decides.\" Ilse translated it. The surgeon looked relieved and reached for the form. In German it had sounded like calm acceptance, the wisdom of a man at peace. Where she came from, it was what you said when somebody in a stronger position had left you no choice.",
+    "ar": "شرح الجراح العملية بوضوح ولطف، ثم سأله هل يوافق عليها. رد العجوز بعبارة معناها الحرفي «البحر هو الذي يقرر». ترجمتها إلزه. بدا الارتياح على الجراح ومد يده إلى الاستمارة. فقد بدت العبارة بالألمانية قبولًا هادئًا، حكمة رجل في سلام مع نفسه. أما في بلدتها فهي ما تقوله حين لا يترك لك من هو أقوى منك خيارًا."
+   },
+   {
+    "text": "She had perhaps four seconds. She had been accurate, and the accuracy was about to do harm. So she did something for which she could have been dismissed. \"The interpreter would like to point out,\" she said, using the formula which her profession allows for spelling and dates, \"that this expression doesn't mean yes.\"",
+    "ar": "كان أمامها ربما أربع ثوانٍ. لقد كانت دقيقة، وكانت الدقة على وشك أن تسبب ضررًا. ففعلت شيئًا كان يمكن أن تُفصل بسببه. قالت، مستعملة الصيغة التي تسمح بها مهنتها للتهجئة والتواريخ: «تود المترجمة أن تنبه إلى أن هذه العبارة لا تعني نعم»."
+   },
+   {
+    "text": "It took another forty minutes. It emerged that the man wasn't afraid of the operation at all; he was afraid of being buried so far from the coast. A cousin was telephoned, a promise was made, and he signed. He lived for eleven more years and sent her dried fish every Christmas, wrapped in newspaper, which she couldn't bring herself to eat and couldn't bring herself to throw away.",
+    "ar": "استغرق الأمر أربعين دقيقة أخرى. تبيّن أن الرجل لم يكن خائفًا من العملية أصلًا، بل كان يخاف أن يُدفن بعيدًا كل هذا البعد عن الساحل. اتصلوا بابن عم له، وقُطع وعد، فوقّع. عاش إحدى عشرة سنة أخرى، وكان يرسل إليها كل عيد ميلاد سمكًا مجففًا ملفوفًا بورق الجرائد، لم تطاوعها نفسها أن تأكله ولا أن ترميه."
+   },
+   {
+    "text": "I ask her about the window. She considers it. \"A window is still made of glass,\" she says eventually. \"If there's a crack in it, somebody has to mention the crack.\"",
+    "ar": "أسألها عن النافذة. تفكر، ثم تقول أخيرًا: «النافذة أيضًا مصنوعة من زجاج. وإن كان فيها شرخ فلا بد أن يذكره أحد»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why was her first translation a problem even though it was accurate?",
+    "choices": [
+     "The words carried a different meaning",
+     "She had left out half of the phrase",
+     "The surgeon didn't understand German"
+    ],
+    "answer": "The words carried a different meaning",
+    "why": "المعنى الحرفي أخفى معنى الإكراه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What was the fisherman really worried about?",
+    "choices": [
+     "Dying far from home",
+     "Losing his boat",
+     "The cost of surgery"
+    ],
+    "answer": "Dying far from home",
+    "why": "أن يُدفن بعيدًا عن الساحل.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"By her own account\" means ____.",
+    "choices": [
+     "as she herself says",
+     "with her own money",
+     "in her private notes"
+    ],
+    "answer": "as she herself says",
+    "why": "باعترافها هي.",
+    "kind": "word"
+   },
+   {
+    "q": "What does she mean by \"the crack\"?",
+    "choices": [
+     "A place where meaning is being lost",
+     "A mistake made by the surgeon",
+     "A weakness in her character"
+    ],
+    "answer": "A place where meaning is being lost",
+    "why": "موضع يضيع فيه المعنى.",
+    "kind": "infer"
+   },
+   {
+    "q": "What question does the text raise?",
+    "choices": [
+     "When does being accurate become misleading?",
+     "Why do dialects disappear so quickly?",
+     "Who should pay for interpreters?"
+    ],
+    "answer": "When does being accurate become misleading?",
+    "why": "متى تصبح الدقة مضللة؟",
+    "kind": "main"
+   }
+  ],
+  "words": [
+   {
+    "en": "dialect",
+    "ar": "لهجة"
+   },
+   {
+    "en": "relieved",
+    "ar": "مرتاح بعد قلق"
+   },
+   {
+    "en": "dismissed",
+    "ar": "مفصول من العمل"
+   },
+   {
+    "en": "emerged",
+    "ar": "تبيّن"
+   },
+   {
+    "en": "eventually",
+    "ar": "أخيرًا"
+   },
+   {
+    "en": "acceptance",
+    "ar": "قبول"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Stress That Changes the Word",
+  "titleAr": "نبر يغير الكلمة",
+  "sentences": [
+   {
+    "en": "The band will record a new record.",
+    "ar": "ستسجل الفرقة أسطوانة جديدة."
+   },
+   {
+    "en": "She'll present the present after dinner.",
+    "ar": "ستقدم الهدية بعد العشاء."
+   },
+   {
+    "en": "They object to that strange object.",
+    "ar": "يعترضون على ذلك الشيء الغريب."
+   },
+   {
+    "en": "Exports rose, so we'll export more.",
+    "ar": "ارتفعت الصادرات، فسنصدّر أكثر."
+   },
+   {
+    "en": "Don't desert me in the desert.",
+    "ar": "لا تتركني في الصحراء."
+   },
+   {
+    "en": "Read the contract before the pipes contract.",
+    "ar": "اقرأ العقد قبل أن تنكمش الأنابيب."
+   },
+   {
+    "en": "His progress was slow, but we progress every day.",
+    "ar": "كان تقدمه بطيئًا، لكننا نتقدم كل يوم."
+   },
+   {
+    "en": "Sign the permit, and they'll permit you to build.",
+    "ar": "وقّع التصريح وسيسمحون لك بالبناء."
+   }
+  ],
+  "adviceAr": "كلمات مثل record و present تُنبر في أولها حين تكون اسمًا، وفي آخرها حين تكون فعلًا. أطل المقطع المنبور وارفع صوتك فيه."
+ },
+ "log": []
+}

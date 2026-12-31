@@ -1,0 +1,220 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Buying clothes",
+  "titleAr": "شراء الملابس",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنني أن أجربه؟ (قميص)",
+    "given": "",
+    "answers": [
+     "Can I try it on?",
+     "Could I try it on?",
+     "May I try it on?"
+    ],
+    "why": "try on والضمير في الوسط."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك البائع: Can I help you? وأنت تتفرج فقط",
+    "given": "",
+    "answers": [
+     "No, thanks. I'm just looking.",
+     "I'm just looking, thanks.",
+     "I'm just looking, thank you.",
+     "Just looking, thanks.",
+     "No, thank you. I'm just looking."
+    ],
+    "why": "عبارة ثابتة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "These pants is too long.",
+    "answers": [
+     "These pants are too long."
+    ],
+    "why": "pants جمع دائمًا."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الأرخص بـ Do you have",
+    "given": "This one is expensive.",
+    "answers": [
+     "Do you have a cheaper one?",
+     "Do you have something cheaper?",
+     "Do you have anything cheaper?"
+    ],
+    "why": "cheaper من cheap."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "What ____ do you wear? Medium?",
+    "answers": [
+     "size"
+    ],
+    "why": "المقاس."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اللون يناسبك.",
+    "given": "",
+    "answers": [
+     "The color suits you.",
+     "That color suits you.",
+     "This color suits you."
+    ],
+    "why": "suit للون والطراز، وfit للمقاس."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm looking a jacket for my son.",
+    "answers": [
+     "I'm looking for a jacket for my son.",
+     "I am looking for a jacket for my son."
+    ],
+    "why": "look for يبحث عن."
+   },
+   {
+    "kind": "say",
+    "ask": "الحذاء لا يناسب مقاسك. أخبر البائع واطلب الأكبر",
+    "given": "",
+    "answers": [
+     "These are too small. Do you have a bigger size?",
+     "They're too small. Do you have a bigger size?",
+     "These are too small. Do you have a larger size?",
+     "They're too small. Do you have a larger size?",
+     "These shoes are too small. Do you have a bigger size?"
+    ],
+    "why": "مشكلة ثم طلب."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة sell",
+    "given": "This shop ____ handmade belts.",
+    "answers": [
+     "sells"
+    ],
+    "why": "مفرد غائب."
+   },
+   {
+    "kind": "re",
+    "ask": "قارن بـ not as … as",
+    "given": "The blue shirt is nicer than the green one.",
+    "answers": [
+     "The green shirt isn't as nice as the blue one.",
+     "The green one isn't as nice as the blue one.",
+     "The green shirt is not as nice as the blue one.",
+     "The green shirt isn't as nice as the blue shirt."
+    ],
+    "why": "نقلب الطرفين."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أريد أن أرجع هذا. ومعك الفاتورة",
+    "given": "",
+    "answers": [
+     "I'd like to return this. I have the receipt.",
+     "I want to return this. I have the receipt.",
+     "I'd like to return this. Here's the receipt.",
+     "I would like to return this. I have the receipt."
+    ],
+    "why": "receipt الفاتورة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "How much cost this scarf?",
+    "answers": [
+     "How much does this scarf cost?",
+     "How much is this scarf?"
+    ],
+    "why": "does ثم cost."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Pay ____ cash and get ten percent off.",
+    "answers": [
+     "in"
+    ],
+    "why": "نقدًا: in cash."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى الماضي",
+    "given": "She buys the first dress she tries on.",
+    "answers": [
+     "She bought the first dress she tried on."
+    ],
+    "why": "الفعلان معًا."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك البائع: Cash or card? ستدفع بالبطاقة",
+    "given": "",
+    "answers": [
+     "Card, please.",
+     "By card, please.",
+     "By card.",
+     "I'll pay by card.",
+     "I'll pay by card, please."
+    ],
+    "why": "وسيلة الدفع بـ by."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل هو مصنوع من القطن؟",
+    "given": "",
+    "answers": [
+     "Is it made of cotton?",
+     "Is this made of cotton?",
+     "Is it cotton?"
+    ],
+    "why": "made of للمادة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I don't need nothing.",
+    "answers": [
+     "I don't need anything.",
+     "I need nothing."
+    ],
+    "why": "نفي واحد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The coat is on ____ this week: half price!",
+    "answers": [
+     "sale"
+    ],
+    "why": "on sale بسعر مخفض."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر بـ ones",
+    "given": "I like the black shoes more than the brown shoes.",
+    "answers": [
+     "I like the black shoes more than the brown ones."
+    ],
+    "why": "ones للجمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: سآخذه. (قررت الآن)",
+    "given": "",
+    "answers": [
+     "I'll take it.",
+     "I will take it."
+    ],
+    "why": "قرار لحظي بـ will."
+   }
+  ]
+ },
+ "log": []
+}

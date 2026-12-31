@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Three Consonants Together",
+  "titleAr": "ثلاثة سواكن متتالية",
+  "sentences": [
+   {
+    "en": "The street is straight and strong.",
+    "ar": "الشارع مستقيم ومتين."
+   },
+   {
+    "en": "Spread the butter with a small spoon.",
+    "ar": "افرد الزبدة بملعقة صغيرة."
+   },
+   {
+    "en": "She asked for the next text.",
+    "ar": "طلبت النص التالي."
+   },
+   {
+    "en": "Three students stopped at the stream.",
+    "ar": "توقف ثلاثة طلاب عند الجدول."
+   },
+   {
+    "en": "He scratched the screen with a spring.",
+    "ar": "خدش الشاشة بنابض."
+   },
+   {
+    "en": "My friend's desk is the smallest.",
+    "ar": "مكتب صديقي هو الأصغر."
+   },
+   {
+    "en": "Split the price and spend less.",
+    "ar": "اقسم السعر وأنفق أقل."
+   },
+   {
+    "en": "The strange sound starts at six.",
+    "ar": "يبدأ الصوت الغريب في السادسة."
+   }
+  ],
+  "adviceAr": "لا تضف حركة بين السواكن ولا همزة قبلها. ابدأ بالسين طويلة ثم ادخل في الباقي: ssss-treet."
+ },
+ "log": []
+}

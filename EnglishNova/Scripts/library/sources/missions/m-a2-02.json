@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Describe a Lost Bag",
+  "titleAr": "صف حقيبة ضائعة",
+  "area": "travel",
+  "goals": [
+   "صف الحقيبة: اللون والحجم.",
+   "قل أين ومتى تركتها.",
+   "اذكر شيئًا داخلها لا يعرفه غيرك."
+  ],
+  "phrases": [
+   {
+    "en": "I left it on",
+    "ar": "تركتها على"
+   },
+   {
+    "en": "It's about this size",
+    "ar": "حجمها هكذا تقريبًا"
+   },
+   {
+    "en": "There's a",
+    "ar": "فيها أو عليها"
+   },
+   {
+    "en": "Inside, you'll find",
+    "ar": "ستجد في داخلها"
+   }
+  ],
+  "model": [
+   {
+    "en": "My backpack. I left it on the ten o'clock train from Leeds.",
+    "ar": "حقيبة ظهري. تركتها على قطار العاشرة القادم من ليدز."
+   },
+   {
+    "en": "It's black, and it's about this size, like a big book.",
+    "ar": "سوداء، وحجمها هكذا تقريبًا، مثل كتاب كبير."
+   },
+   {
+    "en": "There's a small bell on the zip. My daughter put it there.",
+    "ar": "على السحّاب جرس صغير. وضعته ابنتي هناك."
+   },
+   {
+    "en": "Inside, you'll find a blue sweater and half a sandwich.",
+    "ar": "ستجد في داخلها كنزة زرقاء ونصف شطيرة."
+   },
+   {
+    "en": "Sorry about the sandwich!",
+    "ar": "آسف بشأن الشطيرة!"
+   }
+  ],
+  "situation": "نزلت من القطار ونسيت حقيبتك فيه. أنت الآن في مكتب المفقودات.",
+  "role": "You work in a lost-property office. You have three black bags. Ask questions until you are sure which bag belongs to the person.",
+  "opening": {
+   "en": "Lost property. What did you lose?",
+   "ar": "المفقودات. ماذا فقدت؟"
+  }
+ },
+ "log": []
+}

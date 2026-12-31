@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "Platform Five",
+  "titleAr": "الرصيف الخامس",
+  "lines": [
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "The next train to Brighton leaves at ten fifteen.",
+    "ar": "القطار التالي إلى برايتون ينطلق في العاشرة والربع."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Please go to platform five, not platform two.",
+    "ar": "من فضلكم اذهبوا إلى الرصيف الخامس، لا الثاني."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "This train has eight cars. The last two cars are closed.",
+    "ar": "في هذا القطار ثماني عربات. العربتان الأخيرتان مغلقتان."
+   },
+   {
+    "speaker": "M",
+    "voice": "young-male",
+    "text": "Excuse me, did she say platform two?",
+    "ar": "عفوًا، هل قالت الرصيف الثاني؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "No, it's five now. They changed it.",
+    "ar": "لا، إنه الخامس الآن. لقد غيّروه."
+   },
+   {
+    "speaker": "M",
+    "voice": "young-male",
+    "text": "Oh no. How many minutes do I have?",
+    "ar": "يا إلهي. كم دقيقة عندي؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "Four. The stairs are on your left.",
+    "ar": "أربع. الدرج على يسارك."
+   },
+   {
+    "speaker": "M",
+    "voice": "young-male",
+    "text": "And the elevator? My bag is very heavy.",
+    "ar": "والمصعد؟ حقيبتي ثقيلة جدًا."
+   },
+   {
+    "speaker": "W",
+    "voice": "us-female",
+    "text": "It's behind the coffee shop. Go now!",
+    "ar": "خلف المقهى. اذهب الآن!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where does the Brighton train leave from?",
+    "choices": [
+     "Platform five",
+     "Platform two",
+     "Platform eight"
+    ],
+    "answer": "Platform five",
+    "why": "تغيّر الرصيف إلى الخامس."
+   },
+   {
+    "q": "What time is it now?",
+    "choices": [
+     "Eleven minutes past ten",
+     "A quarter past ten",
+     "Four o'clock"
+    ],
+    "answer": "Eleven minutes past ten",
+    "why": "بقي أربع دقائق على العاشرة والربع."
+   },
+   {
+    "q": "Which cars can people not use?",
+    "choices": [
+     "The last two",
+     "The first two",
+     "Number five"
+    ],
+    "answer": "The last two",
+    "why": "العربتان الأخيرتان مغلقتان."
+   },
+   {
+    "q": "Why does the man want the elevator?",
+    "choices": [
+     "His bag is heavy",
+     "His leg hurts",
+     "He wants coffee"
+    ],
+    "answer": "His bag is heavy",
+    "why": "حقيبته ثقيلة."
+   }
+  ],
+  "words": [
+   {
+    "en": "leaves",
+    "ar": "يغادر"
+   },
+   {
+    "en": "closed",
+    "ar": "مغلق"
+   },
+   {
+    "en": "stairs",
+    "ar": "درج"
+   },
+   {
+    "en": "heavy",
+    "ar": "ثقيل"
+   }
+  ],
+  "level": "A1"
+ },
+ "log": []
+}

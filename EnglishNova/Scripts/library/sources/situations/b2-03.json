@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "Calling the Landline",
+  "titleAr": "مكالمة على الهاتف الأرضي",
+  "lines": [
+   {
+    "speaker": "J",
+    "voice": "uk-male",
+    "text": "Good afternoon, madam. I'm calling from the security department of your bank.",
+    "ar": "مساء الخير يا سيدتي. أتصل من قسم الأمن في بنكك."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "How nice. Which bank would that be?",
+    "ar": "ما ألطف ذلك. وأي بنك يكون؟"
+   },
+   {
+    "speaker": "J",
+    "voice": "uk-male",
+    "text": "Your main bank, madam. Someone is trying to take money from your account as we speak.",
+    "ar": "بنكك الرئيسي يا سيدتي. هناك من يحاول أخذ المال من حسابك ونحن نتكلم."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Goodness. What should I do?",
+    "ar": "يا للهول. ماذا أفعل؟"
+   },
+   {
+    "speaker": "J",
+    "voice": "uk-male",
+    "text": "You must move it to a safe account immediately. And please don't tell anyone, not even the staff at your branch.",
+    "ar": "يجب أن تنقليه إلى حساب آمن فورًا. ومن فضلك لا تخبري أحدًا، ولا حتى موظفي فرعك."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Not even them? They must be terribly dishonest.",
+    "ar": "ولا هم؟ لا بد أنهم غير أمناء إلى حد فظيع."
+   },
+   {
+    "speaker": "J",
+    "voice": "uk-male",
+    "text": "We are investigating them, madam. Do you have your card there?",
+    "ar": "نحن نحقق معهم يا سيدتي. هل بطاقتك عندك؟"
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "I'll need to find my glasses. Would you hold on?",
+    "ar": "عليّ أن أجد نظارتي. هل تنتظر؟"
+   },
+   {
+    "speaker": "J",
+    "voice": "uk-male",
+    "text": "Of course.",
+    "ar": "بالطبع."
+   },
+   {
+    "speaker": "G",
+    "voice": "narrator",
+    "text": "This is a recording from the police. For twenty-six minutes the caller heard a kettle, a cat, and a radio play.",
+    "ar": "هذا تسجيل من الشرطة. طوال ست وعشرين دقيقة سمع المتصل غلاية وقطة وتمثيلية إذاعية."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-female",
+    "text": "Are you still there? I've found them. I was a bank manager for thirty years, you know.",
+    "ar": "أما زلت هناك؟ وجدتها. كنت مديرة بنك ثلاثين سنة كما تعلم."
+   },
+   {
+    "speaker": "G",
+    "voice": "narrator",
+    "text": "A real bank never asks you to move money to keep it safe. If anyone does, hang up and call the number on your card.",
+    "ar": "البنك الحقيقي لا يطلب منك أبدًا نقل مالك لحمايته. إن طلب أحد ذلك فأغلق الخط واتصل بالرقم المكتوب على بطاقتك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When does the woman begin to suspect him?",
+    "choices": [
+     "From the start",
+     "After twenty-six minutes",
+     "When she finds her glasses"
+    ],
+    "answer": "From the start",
+    "why": "سؤالها الأول: أي بنك؟"
+   },
+   {
+    "q": "Why does the caller say \"don't tell anyone\"?",
+    "choices": [
+     "Another person might recognize the trick",
+     "He wants to protect her privacy",
+     "The staff are too busy"
+    ],
+    "answer": "Another person might recognize the trick",
+    "why": "شخص آخر قد يكشف الحيلة."
+   },
+   {
+    "q": "Why does she keep him waiting?",
+    "choices": [
+     "To waste his time",
+     "To find her card",
+     "To call her branch"
+    ],
+    "answer": "To waste his time",
+    "why": "تشغله كي لا يخدع غيرها."
+   },
+   {
+    "q": "What should you do if you get a call like this?",
+    "choices": [
+     "End it and use the number on your card",
+     "Ask the caller for his number",
+     "Move only half of the money"
+    ],
+    "answer": "End it and use the number on your card",
+    "why": "أغلق واتصل برقم البطاقة."
+   }
+  ],
+  "words": [
+   {
+    "en": "immediately",
+    "ar": "فورًا"
+   },
+   {
+    "en": "branch",
+    "ar": "فرع"
+   },
+   {
+    "en": "dishonest",
+    "ar": "غير أمين"
+   },
+   {
+    "en": "investigating",
+    "ar": "يحقق مع"
+   },
+   {
+    "en": "hang up",
+    "ar": "يغلق الخط"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

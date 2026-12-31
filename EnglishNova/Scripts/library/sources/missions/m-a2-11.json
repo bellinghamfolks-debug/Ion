@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Help a Tourist",
+  "titleAr": "ساعد سائحًا",
+  "area": "getting around",
+  "goals": [
+   "اقترح مكانًا واحدًا ولماذا.",
+   "اشرح كيف يصل إليه.",
+   "حذره من الوقت أو من شيء آخر."
+  ],
+  "phrases": [
+   {
+    "en": "You should",
+    "ar": "ينبغي أن"
+   },
+   {
+    "en": "It's only",
+    "ar": "إنه على بعد … فقط"
+   },
+   {
+    "en": "Take the",
+    "ar": "خذ"
+   },
+   {
+    "en": "Be back by",
+    "ar": "عد قبل"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, I am. Then you should see the old market.",
+    "ar": "نعم. إذن ينبغي أن ترى السوق القديم."
+   },
+   {
+    "en": "It's only ten minutes from here, and the building is very old.",
+    "ar": "إنه على بعد عشر دقائق فقط من هنا، والمبنى قديم جدًا."
+   },
+   {
+    "en": "Take the green tram for two stops. You'll smell the bread first!",
+    "ar": "خذ الترام الأخضر محطتين. ستشم الخبز أولًا!"
+   },
+   {
+    "en": "Try the cheese pies, and be back by four. The trams are full after that.",
+    "ar": "جرّب فطائر الجبن، وعد قبل الرابعة. الترام يزدحم بعد ذلك."
+   }
+  ],
+  "situation": "سائح يوقفك في مدينتك ويسأل عن مكان يستحق الزيارة وعنده ساعتان فقط.",
+  "role": "You are a tourist with only two hours before your train. You love food and history. Ask how to get there.",
+  "opening": {
+   "en": "Excuse me, are you from here? I only have two hours!",
+   "ar": "عفوًا، هل أنت من هنا؟ عندي ساعتان فقط!"
+  }
+ },
+ "log": []
+}

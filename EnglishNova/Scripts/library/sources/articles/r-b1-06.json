@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Second Prize",
+  "titleAr": "الجائزة الثانية",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "When I was eleven, our school had a writing competition. The first prize was a bicycle. The second prize was a dictionary. I had wanted a bicycle for three years, so I wrote the best story I could, about a girl who crosses a desert to return a borrowed book.",
+    "ar": "حين كنت في الحادية عشرة أقامت مدرستنا مسابقة كتابة. كانت الجائزة الأولى دراجة، والثانية قاموسًا. كنت أتمنى دراجة منذ ثلاث سنوات، فكتبت أفضل قصة أستطيعها، عن بنت تعبر صحراء لتعيد كتابًا استعارته."
+   },
+   {
+    "text": "On the day of the prizes the head teacher read out the names. A boy called Faris won the bicycle. I went up on the stage, shook her hand, and took the dictionary. It was heavy and gray, and I hated it all the way home.",
+    "ar": "في يوم الجوائز قرأت المديرة الأسماء. فاز ولد اسمه فارس بالدراجة. صعدت إلى المسرح وصافحتها وأخذت القاموس. كان ثقيلًا رماديًا، وكرهته طوال الطريق إلى البيت."
+   },
+   {
+    "text": "That evening it rained, and there was nothing to do. I opened the dictionary in the middle and found a word I didn't know. The explanation contained another word I didn't know, so I turned to that one. At midnight my mother took the lamp away. By spring I had filled a notebook with words that I was planning to use one day.",
+    "ar": "أمطرت ذلك المساء ولم يكن هناك ما أفعله. فتحت القاموس من وسطه فوجدت كلمة لا أعرفها. وكان في شرحها كلمة أخرى لا أعرفها، فذهبت إليها. وعند منتصف الليل أخذت أمي المصباح. وحين جاء الربيع كنت قد ملأت دفترًا بكلمات أنوي أن أستعملها يومًا."
+   },
+   {
+    "text": "I met Faris again last year at a wedding. He is an engineer, and he had read my third novel. I told him about the dictionary. He laughed and told me about the bicycle. It was stolen in the first week. \"For years,\" he said, \"I thought that you had won.\"",
+    "ar": "التقيت بفارس مرة أخرى العام الماضي في حفل زفاف. هو مهندس، وكان قد قرأ روايتي الثالثة. أخبرته عن القاموس، فضحك وأخبرني عن الدراجة. لقد سُرقت في الأسبوع الأول. قال: «ظللت سنوات أظن أنك أنتِ التي فازت»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the writer's job now?",
+    "choices": [
+     "She is a novelist",
+     "She is an engineer",
+     "She is a teacher"
+    ],
+    "answer": "She is a novelist",
+    "why": "قرأ روايتي الثالثة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does Faris mean by his last words?",
+    "choices": [
+     "The dictionary was the better prize",
+     "The judges made a mistake",
+     "He never entered the competition"
+    ],
+    "answer": "The dictionary was the better prize",
+    "why": "بقي القاموس ونفعها، وذهبت الدراجة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why did the writer hate the dictionary at first?",
+    "choices": [
+     "It wasn't what she wanted",
+     "It was in another language",
+     "It was too old to use"
+    ],
+    "answer": "It wasn't what she wanted",
+    "why": "كانت تريد الدراجة.",
+    "kind": "infer"
+   },
+   {
+    "q": "A good moral for this story is that ____.",
+    "choices": [
+     "a disappointment can turn into a gift",
+     "you should lock your bicycle",
+     "children shouldn't read at night"
+    ],
+    "answer": "a disappointment can turn into a gift",
+    "why": "الخيبة صارت هدية.",
+    "kind": "main"
+   },
+   {
+    "q": "What was her story about?",
+    "choices": [
+     "Returning a book",
+     "Winning a race",
+     "Losing a lamp"
+    ],
+    "answer": "Returning a book",
+    "why": "بنت تعبر صحراء لتعيد كتابًا.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "competition",
+    "ar": "مسابقة"
+   },
+   {
+    "en": "stage",
+    "ar": "مسرح"
+   },
+   {
+    "en": "explanation",
+    "ar": "شرح"
+   },
+   {
+    "en": "stolen",
+    "ar": "مسروق"
+   },
+   {
+    "en": "all the way home",
+    "ar": "طوال الطريق إلى البيت"
+   }
+  ]
+ },
+ "log": []
+}

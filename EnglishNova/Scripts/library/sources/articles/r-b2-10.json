@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Cooking by Ear",
+  "titleAr": "الطبخ بالأذن",
+  "area": "places heard and felt",
+  "paragraphs": [
+   {
+    "text": "When my sight began to go, well-meaning friends gave me advice about the kitchen. Buy a microwave, they said. Eat salads. One of them, a man who can't boil an egg, offered to order all my meals for me. I thanked them and took a course with a woman called Ines, who had been cooking blind for thirty years and had, she told us, fewer burns than her husband.",
+    "ar": "حين بدأ بصري يضعف نصحني أصدقاء طيبو النية بشأن المطبخ. قالوا: اشترِ فرن ميكروويف، وكُل السلطات. وعرض أحدهم، وهو رجل لا يعرف أن يسلق بيضة، أن يطلب لي كل وجباتي. شكرتهم والتحقت بدورة مع امرأة اسمها إينيس، تطبخ وهي كفيفة منذ ثلاثين سنة، وحروقها كما أخبرتنا أقل من حروق زوجها."
+   },
+   {
+    "text": "The first lesson was silence. Ines dropped a slice of onion into a pan and made us wait. Wet food hisses; when the hiss turns into a slow crackle, the water has gone and the browning begins. \"People with good eyes look at the clock,\" she said, \"and then they look at the smoke.\"",
+    "ar": "كان الدرس الأول هو الصمت. ألقت إينيس شريحة بصل في مقلاة وجعلتنا ننتظر. الطعام الرطب يصدر هسيسًا، وحين يتحول الهسيس إلى طقطقة بطيئة يكون الماء قد ذهب وبدأ التحمير. قالت: «أصحاب العيون السليمة ينظرون إلى الساعة، ثم ينظرون إلى الدخان»."
+   },
+   {
+    "text": "Then came order. In her kitchen a knife has one home, with the blade facing the wall, and it is never, ever left in the sink. Pan handles point the same way. Salt lives in a wide bowl, not a shaker, because fingers can measure and a shaker can't. None of this is special equipment. It is simply what professional kitchens do, for the same reason: nobody there has time to look.",
+    "ar": "ثم جاء النظام. للسكين في مطبخها بيت واحد، ونصلها نحو الجدار، ولا تُترك في المغسلة أبدًا أبدًا. مقابض المقالي تتجه الاتجاه نفسه. والملح في وعاء واسع لا في رشاشة، لأن الأصابع تقيس والرشاشة لا تقيس. ليس في هذا أدوات خاصة، بل هو ما تفعله المطابخ المحترفة للسبب نفسه: لا أحد هناك يملك وقتًا لينظر."
+   },
+   {
+    "text": "What surprised me most was how much I had been missing. Bread that is done sounds hollow when you knock on its base. Cake whispers until it is ready and then goes quiet. A ripe melon gives slightly at one end. I had cooked for forty years with my eyes, and I had been cooking, it turned out, with the sound off.",
+    "ar": "أكثر ما أدهشني هو كم كان يفوتني. الخبز الناضج يصدر صوتًا أجوف حين تطرق قاعه. والكعكة تهمس حتى تنضج ثم تسكت. والشمامة الناضجة تلين قليلًا عند أحد طرفيها. طبخت أربعين سنة بعينيّ، وتبيّن أنني كنت أطبخ والصوت مغلق."
+   },
+   {
+    "text": "Last Sunday I made dinner for the friend who can't boil an egg. He sat at my table and watched, and once he shouted, \"Careful, it's hot!\" It was a pan that I had put there myself. I gave him the potatoes to peel. He cut his thumb.",
+    "ar": "أعددت العشاء يوم الأحد الماضي لصديقي الذي لا يعرف أن يسلق بيضة. جلس إلى طاولتي يراقب، وصاح مرة: «انتبه، إنها ساخنة!» كانت مقلاة وضعتها هناك بنفسي. أعطيته البطاطا ليقشرها، فجرح إبهامه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the writer end with the friend's cut thumb?",
+    "choices": [
+     "To show who really needed help",
+     "To warn readers about potatoes",
+     "To explain why he stopped cooking"
+    ],
+    "answer": "To show who really needed help",
+    "why": "مفارقة: الناصح هو الذي جُرح.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why does Ines keep salt in a bowl?",
+    "choices": [
+     "She can feel how much she takes",
+     "It stays dry for longer",
+     "It looks more professional"
+    ],
+    "answer": "She can feel how much she takes",
+    "why": "الأصابع تقيس.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Well-meaning\" friends ____.",
+    "choices": [
+     "want to help but may be wrong",
+     "say one thing and do another",
+     "know a great deal about food"
+    ],
+    "answer": "want to help but may be wrong",
+    "why": "نيتهم طيبة وقد يخطئون.",
+    "kind": "word"
+   },
+   {
+    "q": "What did the writer discover?",
+    "choices": [
+     "Senses he had been ignoring",
+     "A cheaper way to shop",
+     "A cure for his eyes"
+    ],
+    "answer": "Senses he had been ignoring",
+    "why": "كان يطبخ والصوت مغلق.",
+    "kind": "main"
+   },
+   {
+    "q": "How can you tell that bread is done?",
+    "choices": [
+     "It sounds hollow",
+     "It begins to whisper",
+     "It becomes soft at one end"
+    ],
+    "answer": "It sounds hollow",
+    "why": "صوت أجوف عند طرق قاعه.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "slightly",
+    "ar": "قليلًا"
+   },
+   {
+    "en": "hollow",
+    "ar": "أجوف"
+   },
+   {
+    "en": "measure",
+    "ar": "يقيس"
+   },
+   {
+    "en": "ripe",
+    "ar": "ناضج"
+   },
+   {
+    "en": "blade",
+    "ar": "نصل"
+   },
+   {
+    "en": "peel",
+    "ar": "يقشر"
+   }
+  ]
+ },
+ "log": []
+}

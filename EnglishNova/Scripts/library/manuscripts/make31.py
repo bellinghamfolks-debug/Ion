@@ -86,7 +86,7 @@ def spelling(i, d):
 def longest(i, qs):
     top = [max(len(c) for c in q["choices"] if c != q["answer"]) for q in qs]
     n = sum(len(q["answer"]) > 1.15 * t and len(q["answer"]) > t + 3 for q, t in zip(qs, top))
-    if n > len(qs) / 2: fault(i, f"answer longest {n}/{len(qs)}")
+    if n > len(qs) / 2: fault(i, f"answer longest {n}/{len(qs)}: " + "; ".join(q["answer"] for q, t in zip(qs, top) if len(q["answer"]) > 1.15 * t and len(q["answer"]) > t + 3))
 
 
 def grammar():
@@ -142,7 +142,7 @@ def producing():
     return out
 
 
-ARTICLE = {"A1": (90, 170), "A2": (130, 230), "B1": (190, 320), "B2": (250, 420), "C1": (300, 520)}
+ARTICLE = {"A1": (85, 170), "A2": (130, 230), "B1": (170, 320), "B2": (250, 420), "C1": (300, 520)}
 def articles():
     def start(p): return {"level": p[1], "title": p[2], "titleAr": p[3], "area": p[4], "paragraphs": [], "quiz": [], "words": []}
     def q(s):

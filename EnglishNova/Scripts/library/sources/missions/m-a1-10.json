@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Call In: \"I'm Late\"",
+  "titleAr": "اتصل لتقول إنك متأخر",
+  "area": "work",
+  "goals": [
+   "قل إنك متأخر، ولماذا.",
+   "قل متى تصل.",
+   "اعتذر واقترح حلًا بسيطًا."
+  ],
+  "phrases": [
+   {
+    "en": "I'm sorry, I'm late",
+    "ar": "آسف، أنا متأخر"
+   },
+   {
+    "en": "There is no bus",
+    "ar": "لا توجد حافلة"
+   },
+   {
+    "en": "I can be there at",
+    "ar": "أستطيع أن أصل في"
+   },
+   {
+    "en": "Please tell",
+    "ar": "من فضلك أخبر"
+   }
+  ],
+  "model": [
+   {
+    "en": "Good morning. I'm sorry, I'm late today.",
+    "ar": "صباح الخير. آسف، أنا متأخر اليوم."
+   },
+   {
+    "en": "There is no bus, and it's raining.",
+    "ar": "لا توجد حافلة، والمطر ينزل."
+   },
+   {
+    "en": "I'm walking now. I can be there at half past eight.",
+    "ar": "أنا أمشي الآن. أستطيع أن أصل في الثامنة والنصف."
+   },
+   {
+    "en": "Please tell Mr. Khan. He comes at eight.",
+    "ar": "من فضلك أخبر السيد خان. إنه يأتي في الثامنة."
+   }
+  ],
+  "situation": "الحافلة لم تأتِ، وعملك يبدأ بعد عشر دقائق.",
+  "role": "You are the manager. You are calm. Ask how many minutes late the person will be, and what you should tell the first customer.",
+  "opening": {
+   "en": "Good morning. Where are you?",
+   "ar": "صباح الخير. أين أنت؟"
+  }
+ },
+ "log": []
+}

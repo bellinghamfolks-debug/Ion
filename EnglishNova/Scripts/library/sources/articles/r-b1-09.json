@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Notice to All Residents",
+  "titleAr": "إعلان إلى جميع السكان",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "Dear residents, From Monday 4 to Friday 8 November, the main water pipe in our building will be replaced. The work is necessary: the old pipe is forty years old and has leaked three times since January.",
+    "ar": "السكان الأعزاء، من الاثنين 4 إلى الجمعة 8 نوفمبر سيُستبدل أنبوب المياه الرئيسي في مبنانا. العمل ضروري، فعمر الأنبوب القديم أربعون عامًا، وقد تسرب منه الماء ثلاث مرات منذ يناير."
+   },
+   {
+    "text": "Water will be turned off every day between nine and three. If you are at home during these hours, please fill some bottles in the morning. After three, let the cold tap run for two minutes before you drink. The water may look brown at first; this is harmless, but please don't wash white clothes that day.",
+    "ar": "سيُقطع الماء كل يوم بين التاسعة والثالثة. إن كنتم في البيت في هذه الساعات فاملؤوا بعض الزجاجات صباحًا. وبعد الثالثة اتركوا صنبور الماء البارد يجري دقيقتين قبل الشرب. قد يبدو الماء بنيًا في البداية، وهذا غير ضار، لكن لا تغسلوا الملابس البيضاء في ذلك اليوم."
+   },
+   {
+    "text": "The workers need to enter apartments on the left side of the building (numbers ending in 1 or 3) on Wednesday morning. If you can't be there, leave a key with Ms. Haddad in number 2. She will stay with the workers the whole time.",
+    "ar": "يحتاج العمال إلى دخول الشقق في الجهة اليسرى من المبنى (الأرقام المنتهية بـ 1 أو 3) صباح الأربعاء. إن لم تستطيعوا الحضور فاتركوا مفتاحًا عند السيدة حداد في الشقة رقم 2، وستبقى مع العمال طوال الوقت."
+   },
+   {
+    "text": "The elevator will work normally, but its door will be noisy on Tuesday. If anyone in your home sleeps during the day, works nights, or needs water for medical equipment, call me before Sunday, and we will find a solution. Tomas Reyes, building manager, 555-0170. A large-print copy and an audio version of this notice are available at the entrance.",
+    "ar": "سيعمل المصعد بصورة عادية، لكن بابه سيكون مزعجًا يوم الثلاثاء. إن كان في بيتكم من ينام نهارًا أو يعمل ليلًا أو يحتاج إلى الماء لجهاز طبي، فاتصلوا بي قبل يوم الأحد وسنجد حلًا. توماس رييس، مدير المبنى، 0170-555. توجد عند المدخل نسخة بحروف كبيرة وأخرى صوتية من هذا الإعلان."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "You live in apartment 21 and work on Wednesday. What should you do?",
+    "choices": [
+     "Give Ms. Haddad a key",
+     "Fill some bottles",
+     "Call the workers"
+    ],
+    "answer": "Give Ms. Haddad a key",
+    "why": "ينتهي الرقم بـ 1، فالعمال سيدخلون.",
+    "kind": "infer"
+   },
+   {
+    "q": "Someone in the building uses a medical machine with water. When should they call?",
+    "choices": [
+     "Before Sunday",
+     "On Wednesday",
+     "After three o'clock"
+    ],
+    "answer": "Before Sunday",
+    "why": "قبل بدء العمل.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Harmless\" means that the water ____.",
+    "choices": [
+     "won't hurt you",
+     "tastes good",
+     "is very cold"
+    ],
+    "answer": "won't hurt you",
+    "why": "غير ضار.",
+    "kind": "word"
+   },
+   {
+    "q": "Why is the pipe being replaced?",
+    "choices": [
+     "It is old and leaks",
+     "It is too small now",
+     "It makes noise"
+    ],
+    "answer": "It is old and leaks",
+    "why": "تسرب ثلاث مرات.",
+    "kind": "detail"
+   },
+   {
+    "q": "Why does the notice say Ms. Haddad will stay with the workers?",
+    "choices": [
+     "So people feel safe leaving a key",
+     "So she can learn to repair the pipe",
+     "So the workers can rest"
+    ],
+    "answer": "So people feel safe leaving a key",
+    "why": "ليطمئن السكان.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "residents",
+    "ar": "سكان"
+   },
+   {
+    "en": "leaked",
+    "ar": "تسرّب"
+   },
+   {
+    "en": "necessary",
+    "ar": "ضروري"
+   },
+   {
+    "en": "equipment",
+    "ar": "معدات"
+   },
+   {
+    "en": "entrance",
+    "ar": "مدخل"
+   }
+  ]
+ },
+ "log": []
+}

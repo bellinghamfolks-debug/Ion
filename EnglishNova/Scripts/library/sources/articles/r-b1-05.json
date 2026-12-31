@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "How Glass Is Recycled",
+  "titleAr": "كيف يُعاد تدوير الزجاج",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Glass has an advantage that most materials don't have: it can be melted and used again many times without losing its quality. A jar that held your olives may become part of a bottle, and that bottle may become a jar again.",
+    "ar": "للزجاج ميزة لا تملكها معظم المواد: يمكن صهره واستعماله مرات كثيرة دون أن يفقد جودته. فالمرطبان الذي كان فيه زيتونك قد يصير جزءًا من زجاجة، وتلك الزجاجة قد تعود مرطبانًا."
+   },
+   {
+    "text": "First the glass is collected and sorted by color, because green and clear glass can't be mixed if you want a clear bottle. Metal lids, paper, and stones are taken out. Then the glass is broken into small pieces, which are called cullet. The cullet is added to sand and other materials in a very hot furnace. It melts at a lower temperature than the new materials do, so the factory uses less energy.",
+    "ar": "يُجمع الزجاج أولًا ويُفرز بحسب اللون، لأن الأخضر والشفاف لا يُخلطان إذا أردت زجاجة شفافة. وتُزال الأغطية المعدنية والورق والحجارة. ثم يُكسر الزجاج قطعًا صغيرة تسمى «الكسارة». تُضاف الكسارة إلى الرمل ومواد أخرى في فرن شديد الحرارة. وهي تنصهر عند حرارة أقل من المواد الجديدة، فيستهلك المصنع طاقة أقل."
+   },
+   {
+    "text": "Not all glass belongs in the same bin. Oven dishes, drinking glasses, and window glass are often made differently, and they melt at different temperatures. One oven dish in the wrong place can leave hard spots in new bottles. If you are not sure, check the rules of your city, because they are not the same everywhere.",
+    "ar": "ليس كل الزجاج يصلح للحاوية نفسها. فأطباق الفرن وأكواب الشرب وزجاج النوافذ تُصنع غالبًا بطريقة مختلفة، وتنصهر عند درجات مختلفة. وقد يترك طبق فرن واحد في غير مكانه بقعًا صلبة في الزجاجات الجديدة. وإن لم تكن متأكدًا فراجع قواعد مدينتك، لأنها ليست واحدة في كل مكان."
+   },
+   {
+    "text": "The cheapest way to save energy, however, doesn't need a furnace at all. Wash the jar, and use it again.",
+    "ar": "لكن أرخص طريقة لتوفير الطاقة لا تحتاج إلى فرن أصلًا: اغسل المرطبان واستعمله مرة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Cullet\" is ____.",
+    "choices": [
+     "broken glass for melting",
+     "a kind of furnace",
+     "clean sand"
+    ],
+    "answer": "broken glass for melting",
+    "why": "شُرح في الفقرة الثانية.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does adding old glass save energy?",
+    "choices": [
+     "It melts more easily",
+     "It is already hot",
+     "It weighs less than sand"
+    ],
+    "answer": "It melts more easily",
+    "why": "تنصهر عند حرارة أقل.",
+    "kind": "infer"
+   },
+   {
+    "q": "What would the writer do first with an empty jam jar?",
+    "choices": [
+     "Use it again at home",
+     "Break it carefully",
+     "Take it to a factory"
+    ],
+    "answer": "Use it again at home",
+    "why": "الجملة الأخيرة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why is glass sorted by color?",
+    "choices": [
+     "Mixed colors spoil clear glass",
+     "Green glass is more expensive",
+     "The machine can't see green"
+    ],
+    "answer": "Mixed colors spoil clear glass",
+    "why": "لا تُخلط الألوان لصنع زجاج شفاف.",
+    "kind": "detail"
+   },
+   {
+    "q": "What is the third paragraph for?",
+    "choices": [
+     "Warning about common mistakes",
+     "Praising a factory",
+     "Describing oven dishes"
+    ],
+    "answer": "Warning about common mistakes",
+    "why": "ليس كل الزجاج يصلح.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "advantage",
+    "ar": "ميزة"
+   },
+   {
+    "en": "melted",
+    "ar": "مصهور"
+   },
+   {
+    "en": "sorted by",
+    "ar": "مفروز بحسب"
+   },
+   {
+    "en": "quality",
+    "ar": "جودة"
+   },
+   {
+    "en": "lids",
+    "ar": "أغطية"
+   }
+  ]
+ },
+ "log": []
+}

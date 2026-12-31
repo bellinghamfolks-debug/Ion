@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Not and Note: O and OH",
+  "titleAr": "الصوتان not و note",
+  "sentences": [
+   {
+    "en": "I did not get the note.",
+    "ar": "لم تصلني الورقة."
+   },
+   {
+    "en": "Tom's phone is in the other coat.",
+    "ar": "هاتف توم في المعطف الآخر."
+   },
+   {
+    "en": "John's boat is close to the rocks.",
+    "ar": "قارب جون قريب من الصخور."
+   },
+   {
+    "en": "Go home and lock the shop.",
+    "ar": "اذهب إلى البيت وأقفل المتجر."
+   },
+   {
+    "en": "The road was blocked by snow.",
+    "ar": "أُغلق الطريق بالثلج."
+   },
+   {
+    "en": "I hope the coffee isn't too cold.",
+    "ar": "أرجو ألا تكون القهوة باردة جدًا."
+   },
+   {
+    "en": "Nobody knows what Rob wrote.",
+    "ar": "لا أحد يعرف ما كتبه روب."
+   },
+   {
+    "en": "Both doctors spoke on the phone.",
+    "ar": "تكلم الطبيبان كلاهما في الهاتف."
+   }
+  ],
+  "adviceAr": "في note يتحرك الفم: يبدأ مفتوحًا وينتهي بشفتين مضمومتين. وفي not يبقى ثابتًا مفتوحًا."
+ },
+ "log": []
+}

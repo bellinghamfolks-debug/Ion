@@ -1,0 +1,110 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "My First Year Without a Car",
+  "titleAr": "عامي الأول بلا سيارة",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "I didn't sell my car to save the planet. I sold it because the repair would have cost more than the car. I told everyone it was an experiment. In fact, I had no money.",
+    "ar": "لم أبع سيارتي لأنقذ الكوكب، بل لأن إصلاحها كان سيكلف أكثر من ثمنها. قلت للجميع إنها تجربة. والحقيقة أنه لم يكن معي مال."
+   },
+   {
+    "text": "The first month was terrible. I missed buses, I got wet, and I arrived everywhere either too early or with an apology. I also discovered that I had been driving to a gym in order to walk on a machine.",
+    "ar": "كان الشهر الأول فظيعًا. فاتتني حافلات، وابتللت، وكنت أصل إلى كل مكان إما مبكرًا جدًا أو معتذرًا. واكتشفت أيضًا أنني كنت أقود سيارتي إلى نادٍ رياضي لأمشي على آلة."
+   },
+   {
+    "text": "By the fourth month I had learned a few things. A bus that comes every ten minutes changes your life; a bus that comes every hour changes your mood. Heavy shopping is easier on Tuesday, when the market delivers. And distances are shorter than we think: the hospital, which I had always driven to, was a pleasant twenty-minute walk.",
+    "ar": "بحلول الشهر الرابع كنت قد تعلمت أشياء. حافلة كل عشر دقائق تغير حياتك، وحافلة كل ساعة تغير مزاجك. والتسوق الثقيل أسهل يوم الثلاثاء حين يوصّل السوق الطلبات. والمسافات أقصر مما نظن: فالمستشفى الذي كنت أذهب إليه بالسيارة دائمًا كان على بعد عشرين دقيقة ممتعة مشيًا."
+   },
+   {
+    "text": "I won't pretend it was perfect. Visiting my parents in the village takes half a day, and twice I had to ask a friend to take me to the airport at four in the morning. People with small children, or with jobs outside the city, may not have a choice.",
+    "ar": "لن أدّعي أن الأمر كان مثاليًا. فزيارة والديّ في القرية تستغرق نصف يوم، واضطررت مرتين أن أطلب من صديق أن يوصلني إلى المطار في الرابعة فجرًا. ومن عندهم أطفال صغار أو أعمال خارج المدينة قد لا يملكون الخيار."
+   },
+   {
+    "text": "Now I have enough money to buy another car. I've been looking at them for two months. I keep finding something wrong with each one, and I'm beginning to suspect that the problem isn't the cars.",
+    "ar": "الآن معي مال يكفي لشراء سيارة أخرى. أنظر إلى السيارات منذ شهرين. وفي كل مرة أجد عيبًا في السيارة، وبدأت أشك في أن المشكلة ليست في السيارات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the last sentence suggest?",
+    "choices": [
+     "He doesn't really want a car now",
+     "Modern cars are badly made",
+     "He can't choose a color"
+    ],
+    "answer": "He doesn't really want a car now",
+    "why": "اعتاد الحياة بلا سيارة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why does he mention the gym?",
+    "choices": [
+     "To laugh at his old habit",
+     "To recommend it",
+     "To explain why he was wet"
+    ],
+    "answer": "To laugh at his old habit",
+    "why": "كان يقود لكي يمشي!",
+    "kind": "infer"
+   },
+   {
+    "q": "How does the writer talk about his reasons?",
+    "choices": [
+     "Honestly, against himself",
+     "Proudly, as a hero",
+     "Bitterly, against the bus company"
+    ],
+    "answer": "Honestly, against himself",
+    "why": "يعترف بأنه لم يكن معه مال.",
+    "kind": "tone"
+   },
+   {
+    "q": "What did the car repair cost?",
+    "choices": [
+     "More than the car",
+     "As much as a bus ticket",
+     "Less than he expected"
+    ],
+    "answer": "More than the car",
+    "why": "كان سيكلف أكثر من ثمنها.",
+    "kind": "detail"
+   },
+   {
+    "q": "Why does he include the fourth paragraph?",
+    "choices": [
+     "To be fair about the difficulties",
+     "To complain about his friend",
+     "To describe the village"
+    ],
+    "answer": "To be fair about the difficulties",
+    "why": "إنصاف: الأمر لا يناسب الجميع.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "experiment",
+    "ar": "تجربة"
+   },
+   {
+    "en": "in fact",
+    "ar": "في الحقيقة"
+   },
+   {
+    "en": "mood",
+    "ar": "مزاج"
+   },
+   {
+    "en": "pretend",
+    "ar": "يدّعي"
+   },
+   {
+    "en": "delivers",
+    "ar": "يوصّل"
+   }
+  ]
+ },
+ "log": []
+}

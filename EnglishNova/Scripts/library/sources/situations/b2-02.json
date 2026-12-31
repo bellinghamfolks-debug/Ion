@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "A Lecture on Forgetting",
+  "titleAr": "محاضرة عن النسيان",
+  "lines": [
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Before I begin, I'd like you to remember three words: lamp, river, button.",
+    "ar": "قبل أن أبدأ أود أن تتذكروا ثلاث كلمات: مصباح، نهر، زر."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "In the 1880s a German psychologist called Hermann Ebbinghaus did something rather unsociable.",
+    "ar": "في ثمانينيات القرن التاسع عشر فعل عالم نفس ألماني اسمه هرمان إبنغهاوس شيئًا غير اجتماعي إلى حد ما."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "He learned long lists of meaningless syllables, alone, and tested himself after an hour, a day, a month.",
+    "ar": "حفظ وحده قوائم طويلة من مقاطع بلا معنى، واختبر نفسه بعد ساعة ويوم وشهر."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Most of what he lost, he lost at the very beginning, within the first hours.",
+    "ar": "ومعظم ما فقده فقده في البداية تمامًا، في الساعات الأولى."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "After that the forgetting slowed down, which is more hopeful than it sounds.",
+    "ar": "وبعد ذلك تباطأ النسيان، وفي هذا من الأمل أكثر مما يبدو."
+   },
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "Why hopeful?",
+    "ar": "ولماذا الأمل؟"
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Because every time he learned the same list again, it took him less time. Something had stayed.",
+    "ar": "لأنه كلما حفظ القائمة نفسها من جديد احتاج إلى وقت أقل. لقد بقي شيء."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "And if he spread his practice over several days, he needed far fewer repetitions than if he did it all at once.",
+    "ar": "وإذا وزع تدريبه على أيام عدة احتاج إلى تكرار أقل بكثير مما لو فعله دفعة واحدة."
+   },
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "So the night before the exam is the worst time?",
+    "ar": "إذن الليلة السابقة للامتحان أسوأ وقت؟"
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "It's a fine time, provided that it isn't the first time.",
+    "ar": "إنه وقت جيد، بشرط ألا يكون المرة الأولى."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Now, without looking at your neighbor. What were the three words?",
+    "ar": "والآن، دون أن تنظروا إلى من بجانبكم: ما الكلمات الثلاث؟"
+   },
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "Lamp, river, and something small.",
+    "ar": "مصباح ونهر وشيء صغير."
+   },
+   {
+    "speaker": "D",
+    "voice": "us-female",
+    "text": "Thank you. You have just given the rest of my lecture.",
+    "ar": "شكرًا. لقد ألقيت للتو بقية محاضرتي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the student's answer show?",
+    "choices": [
+     "We forget part of what we learn quickly",
+     "He wasn't in the room at the start",
+     "The words were too difficult"
+    ],
+    "answer": "We forget part of what we learn quickly",
+    "why": "نسي كلمة بعد دقائق."
+   },
+   {
+    "q": "Which plan would Ebbinghaus recommend?",
+    "choices": [
+     "Fifteen minutes a day for four days",
+     "One hour the night before",
+     "One hour with loud music"
+    ],
+    "answer": "Fifteen minutes a day for four days",
+    "why": "توزيع التدريب على أيام."
+   },
+   {
+    "q": "What does \"provided that it isn't the first time\" mean?",
+    "choices": [
+     "You should have studied earlier too",
+     "You should always have a teacher with you",
+     "You can only take the exam once"
+    ],
+    "answer": "You should have studied earlier too",
+    "why": "تنفع إن سبقتها دراسة."
+   },
+   {
+    "q": "Why did he use meaningless syllables, most likely?",
+    "choices": [
+     "So that no word was easier than another",
+     "Because he didn't know real words",
+     "To make his friends laugh"
+    ],
+    "answer": "So that no word was easier than another",
+    "why": "كي لا يساعد المعنى على الحفظ."
+   }
+  ],
+  "words": [
+   {
+    "en": "meaningless",
+    "ar": "بلا معنى"
+   },
+   {
+    "en": "slowed down",
+    "ar": "تباطأ"
+   },
+   {
+    "en": "repetitions",
+    "ar": "تكرارات"
+   },
+   {
+    "en": "provided that",
+    "ar": "بشرط أن"
+   },
+   {
+    "en": "hopeful",
+    "ar": "مبشر"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

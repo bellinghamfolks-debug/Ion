@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "title": "For Heating, Press Two",
+  "titleAr": "للتدفئة اضغط اثنين",
+  "lines": [
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "Thank you for calling Northside Housing. Please listen to the following choices.",
+    "ar": "شكرًا لاتصالك بإسكان نورثسايد. استمع من فضلك إلى الخيارات التالية."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "To pay your rent, press one. For repairs, press two. For anything else, press three.",
+    "ar": "لدفع الإيجار اضغط واحدًا. للإصلاحات اضغط اثنين. لأي شيء آخر اضغط ثلاثة."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "You pressed two. If there is water on your floor, press one now. For other repairs, please wait.",
+    "ar": "ضغطت اثنين. إذا كان على أرضيتك ماء فاضغط واحدًا الآن. للإصلاحات الأخرى انتظر من فضلك."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Repairs, Colin speaking. No, sorry, Celia speaking. Colin is at lunch.",
+    "ar": "قسم الإصلاحات، معك كولن. لا، عفوًا، معك سيليا. كولن في الغداء."
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "Hi, the heating in my apartment stopped last night.",
+    "ar": "مرحبًا، توقفت التدفئة في شقتي الليلة الماضية."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "I'm sorry to hear that. Do you have any small children at home?",
+    "ar": "يؤسفني ذلك. هل عندك أطفال صغار في البيت؟"
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "A baby. She's three months old.",
+    "ar": "رضيعة عمرها ثلاثة أشهر."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Then you go to the top of the list. Someone will come before six.",
+    "ar": "إذن تنتقل إلى أول القائمة. سيأتي أحد قبل السادسة."
+   },
+   {
+    "speaker": "E",
+    "voice": "us-male",
+    "text": "That's great. The website said three days.",
+    "ar": "رائع. الموقع قال ثلاثة أيام."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "The website doesn't know about your baby.",
+    "ar": "الموقع لا يعرف شيئًا عن طفلتك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the man press for repairs?",
+    "choices": [
+     "Two",
+     "One",
+     "Three"
+    ],
+    "answer": "Two",
+    "why": "للإصلاحات اضغط اثنين."
+   },
+   {
+    "q": "Why will someone come today?",
+    "choices": [
+     "There is a baby in the home",
+     "There is water on the floor",
+     "He paid his rent early"
+    ],
+    "answer": "There is a baby in the home",
+    "why": "الرضيعة جعلته أول القائمة."
+   },
+   {
+    "q": "What does Celia mean at the end?",
+    "choices": [
+     "His case is special",
+     "The website is closed",
+     "She wants to see the baby"
+    ],
+    "answer": "His case is special",
+    "why": "الموقع لا يعرف حالته الخاصة."
+   },
+   {
+    "q": "What stopped last night?",
+    "choices": [
+     "The heating",
+     "The water",
+     "The phone"
+    ],
+    "answer": "The heating",
+    "why": "توقفت التدفئة."
+   }
+  ],
+  "words": [
+   {
+    "en": "rent",
+    "ar": "إيجار"
+   },
+   {
+    "en": "repairs",
+    "ar": "إصلاحات"
+   },
+   {
+    "en": "heating",
+    "ar": "تدفئة"
+   },
+   {
+    "en": "choices",
+    "ar": "خيارات"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

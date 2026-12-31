@@ -1,0 +1,314 @@
+@r-c1-01|C1|The Tyranny of the Average|طغيان المتوسط|how things work
+P: In the early 1950s the American air force had a problem: its pilots kept losing control of their planes. The cockpit had been built around the average pilot of 1926, and it was assumed that men had simply grown. A young researcher, Gilbert Daniels, was asked to help measure more than four thousand pilots so that a new average could be calculated.
+A: في مطلع خمسينيات القرن الماضي واجه سلاح الجو الأمريكي مشكلة: كان طياروه يفقدون السيطرة على طائراتهم مرة بعد مرة. كانت قمرة القيادة قد بُنيت على مقاس الطيار المتوسط في عام 1926، وافتُرض أن الرجال كبرت أجسامهم فحسب. طُلب من باحث شاب اسمه غيلبرت دانيلز أن يساعد في قياس أكثر من أربعة آلاف طيار لحساب متوسط جديد.
+P: Daniels asked a question that nobody had thought worth asking. How many of these men were actually average? He took ten measurements, height, chest, sleeve, and so on, and counted those who fell within the middle range on all of them. The answer was none. Not a single pilot out of more than four thousand fitted the cockpit that had been designed to fit everybody.
+A: طرح دانيلز سؤالًا لم يخطر لأحد أنه يستحق أن يُطرح: كم من هؤلاء الرجال متوسط فعلًا؟ أخذ عشرة قياسات، الطول والصدر والكم وغيرها، وعدّ من وقعوا في المدى الأوسط فيها جميعًا. كان الجواب: لا أحد. لم يناسب طيار واحد من بين أكثر من أربعة آلاف تلك القمرة التي صُممت لتناسب الجميع.
+P: The solution now looks obvious, which is usually the sign of a good one. The air force demanded that seats, pedals, and straps be adjustable. Manufacturers protested that it would be ruinously expensive; it turned out to be neither expensive nor difficult. We sit in the consequences every time we slide a car seat forward.
+A: يبدو الحل الآن بديهيًا، وهذه عادة علامة الحل الجيد. طالب سلاح الجو بأن تكون المقاعد والدواسات والأحزمة قابلة للتعديل. احتج المصنّعون بأن ذلك سيكلف ثروة، ثم تبيّن أنه ليس غاليًا ولا صعبًا. ونحن نجلس في ثمار ذلك كلما حركنا مقعد سيارة إلى الأمام.
+P: The story is often told as a triumph of engineering. I would rather read it as a warning about a habit of mind. An average is an excellent description of a crowd and a poor description of any person in it. The average family with 1.7 children has never sat down to dinner. Yet we go on writing textbooks for the average pupil, planning shifts for the average nurse, and then treating those who don't fit as though the fault lay in them.
+A: كثيرًا ما تُروى القصة على أنها انتصار للهندسة. وأفضّل أن أقرأها تحذيرًا من عادة ذهنية. المتوسط وصف ممتاز للحشد ووصف رديء لأي فرد فيه. فالأسرة المتوسطة التي عندها 1.7 طفل لم تجلس إلى العشاء قط. ومع ذلك نواصل كتابة كتب مدرسية للتلميذ المتوسط، ونخطط المناوبات للممرضة المتوسطة، ثم نعامل من لا يناسبهم ذلك كأن العيب فيهم.
+P: It is no accident that the people who first demanded adjustable things were so often those whom the average had left out altogether. The curb that slopes down to the street was fought for by wheelchair users; it is now used, without a thought, by everyone with a suitcase. Design for the edges, and the middle tends to look after itself. The reverse, as four thousand pilots could testify, has never been true.
+A: وليس مصادفة أن أول من طالبوا بأشياء قابلة للتعديل كانوا كثيرًا ممن أسقطهم المتوسط من حسابه تمامًا. فالرصيف المنحدر إلى الشارع ناضل من أجله مستعملو الكراسي المتحركة، واليوم يستعمله دون تفكير كل من يجر حقيبة. صمّم للأطراف، والوسط يتدبر أمره غالبًا. أما العكس، كما يشهد أربعة آلاف طيار، فلم يصح قط.
+?infer|What was wrong with the original assumption about the pilots?|It looked for a better average|It ignored how heavy planes were|It trusted the pilots too much|حسبوا أن المشكلة في قِدم المتوسط، لا في فكرة المتوسط.
+?main|Which statement best expresses the argument?|Things built for the average may fit nobody|Pilots should be chosen by their size|Averages should never be calculated|ما صُمم للمتوسط لم يناسب أحدًا.
+?infer|Why does the writer mention the family with 1.7 children?|To show that an average can't be a real person|To criticize the size of modern families|To give a fact about dinner habits|لا توجد أسرة حقيقية كهذه.
+?word|"Ruinously expensive" means so expensive that it ____.|could destroy a business|is worth paying for|must be kept secret|مكلف إلى حد الإفلاس.
+?purpose|What does the example of the curb add?|Design for a few can help many|Streets were safer in the past|Suitcases have become heavier|تصميم للأطراف نفع الجميع.
++assumed|مفترض
++adjustable|قابل للتعديل
++consequences|عواقب
++testify|يشهد
++altogether|تمامًا
++obvious|بديهي
+@r-c1-02|C1|In Praise of the Footnote|في مديح الحاشية|everyday life
+P: Nobody has ever been kept awake by a footnote. It sits at the bottom of the page in small type, like a relative at a wedding whom no one has introduced, and most readers step over it on their way to the next paragraph. I should like to say a word on its behalf.
+A: لم تُسهر حاشيةٌ أحدًا قط. تجلس في أسفل الصفحة بحروف صغيرة كقريب في حفل زفاف لم يعرّف به أحد، ومعظم القراء يتخطونها في طريقهم إلى الفقرة التالية. أود أن أقول كلمة نيابة عنها.
+P: A footnote is, first of all, an act of trust that looks like an act of suspicion. The writer who tells you where a figure comes from is not showing off, or not only. He is handing you the means to prove him wrong. "Go and look," says the little number. "Don't take it from me." There are politicians who have spoken for forty years without once making that offer.
+A: الحاشية أولًا فعل ثقة يبدو كأنه فعل شك. فالكاتب الذي يخبرك من أين جاء الرقم لا يتباهى، أو لا يتباهى فقط. إنه يسلمك الوسيلة التي تثبت بها خطأه. يقول لك الرقم الصغير: «اذهب وانظر، لا تأخذها مني». وهناك سياسيون تكلموا أربعين عامًا ولم يقدموا هذا العرض مرة.
+P: Secondly, it is where honest writers keep their doubts. The sentence above strides forward; the note below admits that two of the witnesses disagreed, that the letter is lost, that a colleague in Lisbon sees the matter differently. Take the notes away and the prose becomes smoother and the truth a little thinner. I have learned to be wary of books in which everything is certain and nothing is numbered.
+A: وثانيًا، هي المكان الذي يحفظ فيه الكتّاب النزهاء شكوكهم. الجملة في الأعلى تمضي بخطى واثقة، والحاشية في الأسفل تعترف بأن شاهدين اختلفا، وأن الرسالة مفقودة، وأن زميلًا في لشبونة يرى الأمر رأيًا آخر. انزع الحواشي يصبح النثر أنعم والحقيقة أرق قليلًا. لقد تعلمت أن أحذر من الكتب التي كل شيء فيها يقيني ولا شيء فيها مرقّم.
+P: I admit that the form can be abused. There are scholars who quarrel with their rivals at the foot of the page because they lack the courage to do so in the middle of it, and there are texts so heavily armored with references that no living idea can get out. Nor do I pretend that a note guarantees anything: a false claim with a source is still false, and the source may never have said it.
+A: أعترف بأن هذا الشكل يمكن أن يُساء استعماله. فهناك علماء يتشاجرون مع خصومهم في أسفل الصفحة لأنهم لا يجرؤون على ذلك في وسطها، وهناك نصوص مدرّعة بالمراجع إلى حد لا تستطيع معه فكرة حية أن تخرج. ولا أدّعي أن الحاشية تضمن شيئًا: فالادعاء الكاذب المنسوب إلى مصدر يبقى كاذبًا، وربما لم يقله المصدر أصلًا.
+P: But consider the alternative, which we now read all day. A sentence arrives on a screen, confident, well lit, and without a past. Who says so? Since when? Compared with what? There is nowhere to look. It has no bottom of the page. Whatever the footnote's faults, it belongs to an age which assumed that a reader might want to go downstairs and check the foundations.
+A: لكن تأمل البديل الذي نقرؤه الآن طوال اليوم. تصل جملة على شاشة، واثقة حسنة الإضاءة بلا ماضٍ. من قال هذا؟ منذ متى؟ مقارنة بماذا؟ لا مكان تنظر فيه، فليس لها أسفل صفحة. ومهما كانت عيوب الحاشية فهي تنتمي إلى عصر افترض أن القارئ قد يريد أن ينزل إلى القبو ليتفقد الأساس.
+?infer|In what sense is a footnote "an act of trust"?|It lets readers check the writer|It hides the writer's mistakes|It proves that every fact is true|يسلمك وسيلة إثبات خطئه.
+?infer|What does the writer fear about sentences on a screen?|We can't trace where they come from|They are too short to be useful|They contain spelling mistakes|بلا ماضٍ ولا مصدر.
+?word|To be "wary of" something is to be ____.|cautious about it|very tired of it|rather fond of it|حذر منه.
+?tone|The comparison with a relative at a wedding is ____.|affectionate and humorous|bitter and accusing|solemn and respectful|تشبيه ودود ومرح.
+?purpose|Why does the writer include the fourth paragraph?|To concede the limits of his case|To attack scholars in Lisbon|To introduce a new subject|يسلّم بعيوب الحاشية فيزداد إقناعًا.
++on its behalf|نيابة عنها
++suspicion|شك
++showing off|تباهٍ
++abused|أُسيء استعماله
++guarantees|يضمن
++foundations|أساس البناء
+@r-c1-03|C1|The Interpreter in the Operating Room|المترجمة في غرفة العمليات|work
+P: The patient was a fisherman of sixty-eight, and he spoke a dialect that perhaps four thousand people still use. The surgeon spoke German. Between them stood Ilse Marku, who had learned the dialect from her grandmother and had never expected it to be of use to anyone.
+A: كان المريض صيادًا في الثامنة والستين يتكلم لهجة ربما لا يزال يستعملها أربعة آلاف شخص. وكان الجراح يتكلم الألمانية. ووقفت بينهما إلزه ماركو، التي تعلمت اللهجة من جدتها ولم تتوقع قط أن تنفع أحدًا.
+P: "The rules are strict," she tells me. "You say everything, you add nothing, and you have no opinion. You are a window." It is a good rule, and she has broken it, by her own account, three times in twenty years. The fisherman was the first.
+A: تقول لي: «القواعد صارمة. تقول كل شيء ولا تضيف شيئًا وليس لك رأي. أنت نافذة». إنها قاعدة جيدة، وقد كسرتها باعترافها ثلاث مرات في عشرين سنة. كان الصياد أولها.
+P: The surgeon explained the operation clearly and kindly, and then asked whether he agreed to it. The old man replied with a phrase that means, word for word, "The sea decides." Ilse translated it. The surgeon looked relieved and reached for the form. In German it had sounded like calm acceptance, the wisdom of a man at peace. Where she came from, it was what you said when somebody in a stronger position had left you no choice.
+A: شرح الجراح العملية بوضوح ولطف، ثم سأله هل يوافق عليها. رد العجوز بعبارة معناها الحرفي «البحر هو الذي يقرر». ترجمتها إلزه. بدا الارتياح على الجراح ومد يده إلى الاستمارة. فقد بدت العبارة بالألمانية قبولًا هادئًا، حكمة رجل في سلام مع نفسه. أما في بلدتها فهي ما تقوله حين لا يترك لك من هو أقوى منك خيارًا.
+P: She had perhaps four seconds. She had been accurate, and the accuracy was about to do harm. So she did something for which she could have been dismissed. "The interpreter would like to point out," she said, using the formula which her profession allows for spelling and dates, "that this expression doesn't mean yes."
+A: كان أمامها ربما أربع ثوانٍ. لقد كانت دقيقة، وكانت الدقة على وشك أن تسبب ضررًا. ففعلت شيئًا كان يمكن أن تُفصل بسببه. قالت، مستعملة الصيغة التي تسمح بها مهنتها للتهجئة والتواريخ: «تود المترجمة أن تنبه إلى أن هذه العبارة لا تعني نعم».
+P: It took another forty minutes. It emerged that the man wasn't afraid of the operation at all; he was afraid of being buried so far from the coast. A cousin was telephoned, a promise was made, and he signed. He lived for eleven more years and sent her dried fish every Christmas, wrapped in newspaper, which she couldn't bring herself to eat and couldn't bring herself to throw away.
+A: استغرق الأمر أربعين دقيقة أخرى. تبيّن أن الرجل لم يكن خائفًا من العملية أصلًا، بل كان يخاف أن يُدفن بعيدًا كل هذا البعد عن الساحل. اتصلوا بابن عم له، وقُطع وعد، فوقّع. عاش إحدى عشرة سنة أخرى، وكان يرسل إليها كل عيد ميلاد سمكًا مجففًا ملفوفًا بورق الجرائد، لم تطاوعها نفسها أن تأكله ولا أن ترميه.
+P: I ask her about the window. She considers it. "A window is still made of glass," she says eventually. "If there's a crack in it, somebody has to mention the crack."
+A: أسألها عن النافذة. تفكر، ثم تقول أخيرًا: «النافذة أيضًا مصنوعة من زجاج. وإن كان فيها شرخ فلا بد أن يذكره أحد».
+?infer|Why was her first translation a problem even though it was accurate?|The words carried a different meaning|She had left out half of the phrase|The surgeon didn't understand German|المعنى الحرفي أخفى معنى الإكراه.
+?infer|What was the fisherman really worried about?|Dying far from home|Losing his boat|The cost of surgery|أن يُدفن بعيدًا عن الساحل.
+?word|"By her own account" means ____.|as she herself says|with her own money|in her private notes|باعترافها هي.
+?infer|What does she mean by "the crack"?|A place where meaning is being lost|A mistake made by the surgeon|A weakness in her character|موضع يضيع فيه المعنى.
+?main|What question does the text raise?|When does being accurate become misleading?|Why do dialects disappear so quickly?|Who should pay for interpreters?|متى تصبح الدقة مضللة؟
++dialect|لهجة
++relieved|مرتاح بعد قلق
++dismissed|مفصول من العمل
++emerged|تبيّن
++eventually|أخيرًا
++acceptance|قبول
+@r-c1-04|C1|What the Statistics Leave Out|ما تسقطه الإحصاءات|how things work
+P: During the Second World War, military officers examined the bombers that came back from missions and marked the places where they had been hit. The wings and the body were full of holes; the engines had few. It seemed natural to add armor where the damage was. A statistician called Abraham Wald pointed out that they had it the wrong way round. The planes in front of them were the ones that had survived. The missing holes were on the missing planes.
+A: في أثناء الحرب العالمية الثانية فحص ضباط القاذفات العائدة من المهمات، وعلّموا المواضع التي أصيبت فيها. كانت الأجنحة والهيكل مليئة بالثقوب، والمحركات قليلة الثقوب. بدا طبيعيًا أن يضاف الدرع حيث الضرر. نبّه إحصائي اسمه أبراهام فالد إلى أنهم عكسوا الأمر. فالطائرات التي أمامهم هي التي نجت، أما الثقوب الغائبة فعلى الطائرات الغائبة.
+P: The error has a name, survivorship bias, and once you have learned it you will meet it everywhere. We read the memoirs of founders who left university and became rich, and conclude that leaving is a strategy; the ones who left and became poor weren't offered a publisher. We admire old houses and say that people used to build better, forgetting that the bad ones fell down. My neighbor, who is ninety-one, credits his health to a daily cigar.
+A: لهذا الخطأ اسم هو «انحياز الناجين»، وما إن تتعلمه حتى تلقاه في كل مكان. نقرأ مذكرات مؤسسين تركوا الجامعة وصاروا أغنياء، فنستنتج أن تركها خطة ناجحة، أما من تركوها وصاروا فقراء فلم يعرض عليهم ناشر شيئًا. ونعجب بالبيوت القديمة ونقول إن الناس كانوا يبنون أفضل، وننسى أن الرديء منها انهار. وجاري الذي بلغ الحادية والتسعين ينسب صحته إلى سيجار كل يوم.
+P: What makes the mistake so persistent is that nothing in front of us is false. Every founder did leave; every house does stand. The evidence is perfectly good. It has merely been filtered before it reached us, by failure, by silence, or by death, and filters don't announce themselves.
+A: ما يجعل هذا الخطأ عنيدًا هو أن لا شيء مما أمامنا كاذب. كل مؤسس ترك الجامعة فعلًا، وكل بيت قائم فعلًا. الدليل سليم تمامًا، لكنه مر بمصفاة قبل أن يصل إلينا: مصفاة الفشل أو الصمت أو الموت، والمصافي لا تعلن عن نفسها.
+P: The remedy is a question that is easy to state and tiresome to answer: who isn't here? A school proud of its results might ask what became of the pupils who left in the second year. A company whose surveys are glowing might reflect that the unhappy had already resigned. An app praised by all its users has, by definition, not heard from the people who couldn't use it.
+A: العلاج سؤال يسهل طرحه ويُتعب جوابه: من الغائب؟ مدرسة تفخر بنتائجها قد تسأل ماذا حل بالتلاميذ الذين تركوها في السنة الثانية. وشركة استطلاعاتها مشرقة قد تتأمل أن غير السعداء استقالوا من قبل. وتطبيق يمدحه كل مستعمليه لم يسمع، بحكم التعريف، ممن لم يستطيعوا استعماله.
+P: Wald's officers were lucky. Their absent planes at least left an empty space on the runway. Most absences are tidier than that. They leave the room so quietly that those who remain look around, count one another, and declare that everyone is present.
+A: كان ضباط فالد محظوظين. فطائراتهم الغائبة تركت على الأقل مكانًا فارغًا على المدرج. ومعظم الغياب أرتب من ذلك. يغادر الغائبون الغرفة بهدوء شديد، حتى إن الباقين ينظرون حولهم ويعدّ بعضهم بعضًا ويعلنون أن الجميع حاضرون.
+?infer|Why should the armor have gone on the engines?|Planes hit there didn't come back|Engines were the cheapest part|The wings had been repaired already|الطائرات التي أصيبت محركاتها لم تعد.
+?infer|What is the writer implying about his neighbor?|He is healthy in spite of the cigar|He is not telling us his real age|He should advise other people|نرى الناجي ولا نرى غيره.
+?infer|Which case is another example of the same error?|Asking only current customers for opinions|Counting the same person twice|Using a map that is out of date|من رحلوا لا يُسألون.
+?word|A "persistent" mistake is one that ____.|keeps coming back|is easily corrected|only experts make|عنيد يتكرر.
+?main|Which question does the writer want us to ask?|Who is missing from the evidence?|Who collected the evidence?|How old is the evidence?|من الغائب؟
++survived|نجا
++conclude|يستنتج
++filtered|مُصفّى
++remedy|علاج
++resigned|استقال
++by definition|بحكم التعريف
+@r-c1-05|C1|The Department of Good Intentions|قسم النوايا الحسنة|work
+P: From: Office of Internal Communications. To: All staff. Subject: Update to the update. Dear colleagues, You will remember that in March we wrote to announce a reduction in the number of announcements. We are delighted to report that this message was opened by 11 percent of you, a figure which exceeds all our previous figures combined.
+A: من: مكتب الاتصال الداخلي. إلى: جميع الموظفين. الموضوع: تحديث على التحديث. الزملاء الأعزاء، تذكرون أننا كتبنا إليكم في مارس لنعلن تقليل عدد الإعلانات. يسرنا أن نفيدكم بأن 11 بالمئة منكم فتحوا تلك الرسالة، وهو رقم يفوق مجموع أرقامنا السابقة كلها.
+P: Building on this success, we have formed a working group on brevity, whose members were chosen from every department so that nobody would feel left out. It has met fourteen times. Its interim report runs to sixty pages and will be summarized shortly in a longer document.
+A: وبناءً على هذا النجاح شكّلنا فريق عمل للإيجاز، اختير أعضاؤه من كل الأقسام حتى لا يشعر أحد بأنه مستبعد. اجتمع أربع عشرة مرة. ويقع تقريره المرحلي في ستين صفحة، وسيُلخص قريبًا في وثيقة أطول.
+P: Some of you have asked why the kitchen on the third floor has been closed since June. We hear you. We would like to thank you for your question, which has been logged, and to reassure you that a survey about surveys is now being prepared. In the meantime, staff who require water are encouraged to be resilient.
+A: سأل بعضكم لماذا أُغلق مطبخ الطابق الثالث منذ يونيو. نحن نسمعكم. نود أن نشكركم على سؤالكم الذي سُجل، ونطمئنكم إلى أن استطلاعًا عن الاستطلاعات قيد الإعداد. وحتى ذلك الحين نشجع الموظفين الذين يحتاجون إلى الماء على التحلي بالصمود.
+P: We are also excited to introduce Quiet Fridays, an initiative that emerged from your feedback that there are too many meetings. Every Friday from ten to twelve, all staff will gather in the main hall in order not to hold a meeting. Attendance is voluntary and will be recorded.
+A: ويسعدنا أيضًا أن نقدم «الجمعة الهادئة»، وهي مبادرة نشأت من ملاحظتكم أن الاجتماعات كثيرة جدًا. كل يوم جمعة من العاشرة إلى الثانية عشرة يجتمع جميع الموظفين في القاعة الرئيسية لكي لا يعقدوا اجتماعًا. الحضور طوعي وسيُسجل.
+P: Finally, a personal note. When I joined this department in 2009, a colleague on the point of retirement gave me a piece of advice that I have never forgotten and have never been permitted to follow. "If you have something to say," she told me, "walk over and say it. If you haven't, you're in the right office." I have thought of her often this week, while approving this message. Warm regards, G. Pell, Deputy Head (Acting)
+A: وأخيرًا ملاحظة شخصية. حين التحقت بهذا القسم عام 2009 أعطتني زميلة على وشك التقاعد نصيحة لم أنسها قط ولم يُسمح لي قط أن أتبعها. قالت: «إن كان عندك ما تقوله فامشِ إلى صاحبه وقله. وإن لم يكن عندك فأنت في المكتب المناسب». فكرت فيها كثيرًا هذا الأسبوع وأنا أعتمد هذه الرسالة. مع أطيب التحيات، ج. بيل، نائب الرئيس بالإنابة.
+P: P.S. The kitchen will reopen on Monday. A pipe burst. I went up and looked.
+A: ملحوظة: سيُعاد افتتاح المطبخ يوم الاثنين. انفجر أنبوب. صعدت بنفسي ونظرت.
+?tone|The message as a whole is best described as ____.|satirical|threatening|sentimental|سخرية من لغة المؤسسات.
+?infer|What is the joke in "Attendance is voluntary and will be recorded"?|It isn't voluntary at all|Nobody is able to write|The hall has no microphone|التسجيل ينفي أنها طوعية.
+?infer|How does the P.S. differ from the rest?|It gives a fact plainly|It thanks the readers again|It is longer and more formal|حقيقة صريحة بعد أن ذهب بنفسه.
+?infer|What does "encouraged to be resilient" really mean here?|There is no water, so put up with it|Exercise classes will begin soon|Bottles are available on request|لا ماء، فاصبروا.
+?word|An "interim" report is one that is ____.|written before the final one|kept secret from staff|about internal matters|مرحلي قبل النهائي.
++brevity|إيجاز
++reassure|يطمئن
++initiative|مبادرة
++voluntary|طوعي
++exceeds|يفوق
++in the meantime|وحتى ذلك الحين
+@r-c1-06|C1|The Last Speaker|المتحدثة الأخيرة|short human stories
+P: When the linguists found her, Marja Tuul was eighty-six and somewhat irritated. They told her, with great tenderness, that she was the last fluent speaker of her language. She said that she had suspected as much, since nobody had interrupted her in it for nine years.
+A: حين عثر عليها علماء اللغة كانت ماريا تول في السادسة والثمانين، وكانت منزعجة بعض الشيء. أخبروها بحنان بالغ أنها آخر من يتقن لغتها. قالت إنها كانت تشك في ذلك، إذ لم يقاطعها أحد بها منذ تسع سنوات.
+P: They came with microphones and lists. How do you say river? How do you say brother, if he is older, and how if he is younger? She answered patiently. On the fourth day a young man named Pekka asked for the past tense of a verb that means to look for something you have hidden yourself, and she laughed until she had to sit down. It was a word, she explained, that you could only say to a husband.
+A: جاؤوا بمكبرات صوت وقوائم. كيف تقولين نهر؟ كيف تقولين أخ إن كان أكبر، وإن كان أصغر؟ أجابت بصبر. وفي اليوم الرابع سألها شاب اسمه بيكا عن ماضي فعل معناه أن تبحث عن شيء خبأته بنفسك، فضحكت حتى اضطرت إلى الجلوس. قالت إنها كلمة لا يمكنك أن تقولها إلا لزوج.
+P: That evening Pekka played back the recordings and noticed something that wasn't in his training. He had eleven hours of nouns and verbs, beautifully pronounced, and not one quarrel. There was no gossip, no nagging, no one being told to shut the door. He had, he wrote later, a complete skeleton and nothing that could have walked across a room.
+A: في ذلك المساء أعاد بيكا تشغيل التسجيلات، ولاحظ شيئًا لم يكن في تدريبه. عنده إحدى عشرة ساعة من الأسماء والأفعال بنطق جميل، وليس فيها شجار واحد. لا نميمة ولا تذمر، ولا أحد يُطلب منه أن يغلق الباب. كتب لاحقًا أن عنده هيكلًا عظميًا كاملًا وليس عنده شيء يستطيع أن يعبر غرفة.
+P: So he put down the list and began to learn. He was slow, and she was merciless. By the end of the summer he could complain about the weather, and by winter he could complain about her. He burned the soup in her language. He lost an argument in it about whether he had burned the soup.
+A: فوضع القائمة جانبًا وبدأ يتعلم. كان بطيئًا وكانت بلا رحمة. وبحلول نهاية الصيف صار يستطيع أن يشتكي من الطقس، وبحلول الشتاء صار يستطيع أن يشتكي منها. أحرق الحساء بلغتها، وخسر بها جدالًا حول ما إذا كان قد أحرق الحساء.
+P: Marja died in the third year. At the funeral Pekka spoke for two minutes in a language that nobody else in the church could follow, and an old man at the back began to weep. Afterwards he came forward. He didn't understand a word, he said, but his mother used to use that tune when she was cross.
+A: ماتت ماريا في السنة الثالثة. وفي الجنازة تكلم بيكا دقيقتين بلغة لا يستطيع أحد غيره في الكنيسة أن يتابعها، فبدأ رجل عجوز في الخلف يبكي. ثم تقدم إليه بعد ذلك وقال إنه لم يفهم كلمة، لكن أمه كانت تستعمل ذلك اللحن حين تغضب.
+P: They meet on Thursdays now. The old man has found that he knows eleven words, all of them orders.
+A: يلتقيان الآن كل خميس. وقد اكتشف العجوز أنه يعرف إحدى عشرة كلمة، كلها أوامر.
+?infer|What did Pekka find lacking in the recordings?|Ordinary life between people|Correct pronunciation|The names of rivers|لا شجار ولا نميمة ولا حياة يومية.
+?infer|What does the "complete skeleton" stand for?|Words without living use|An animal he had studied|His own poor health|كلمات بلا حياة.
+?infer|Why did the old man weep?|The sound brought back his mother|He understood the whole speech|He had been in love with Marja|عرف اللحن لا الكلمات.
+?word|A "merciless" teacher ____.|allows no mistakes to pass|forgets her students|speaks in a whisper|لا تتسامح مع الخطأ.
+?tone|The final line is ____.|gently comic|coldly factual|deeply bitter|طرافة رقيقة.
++fluent|متقن للغة
++irritated|منزعج
++gossip|نميمة
++quarrel|شجار
++interrupted|قاطع
++tune|لحن
+@r-c1-07|C1|Should We Trust Our Gut?|هل نثق بحدسنا؟|how things work
+P: A fire officer orders his men out of a burning kitchen without knowing why. Seconds later the floor collapses. The story, which was collected by the psychologist Gary Klein, is a favorite of those who believe in intuition, and one can see its charm. The officer felt; the officer was right; let us therefore feel more.
+A: يأمر ضابط إطفاء رجاله بالخروج من مطبخ محترق وهو لا يعرف لماذا. بعد ثوانٍ تنهار الأرضية. هذه القصة، التي جمعها عالم النفس غاري كلاين، مفضلة عند من يؤمنون بالحدس، ومن السهل أن نرى سحرها. شعر الضابط، وكان الضابط على حق، فلنشعر إذن أكثر.
+P: What tends to be left out is the officer's explanation, once he had been given time to find it. The fire had been too hot and too quiet for its size, and it hadn't reacted to the water. It was burning beneath them. His feeling wasn't a message from nowhere. It was twenty years of fires, summarized faster than he could put into words.
+A: ما يُسقط عادة هو تفسير الضابط بعد أن أُعطي وقتًا ليجده. كانت النار أشد حرارة وأهدأ صوتًا مما يناسب حجمها، ولم تستجب للماء. كانت تشتعل تحتهم. لم يكن شعوره رسالة من لا مكان، بل عشرين سنة من الحرائق لُخّصت أسرع مما يستطيع أن يصوغه كلامًا.
+P: Klein later worked with Daniel Kahneman, a famous skeptic about expert judgment, on a paper whose subtitle was "A Failure to Disagree." They concluded that intuition deserves trust under two conditions. The world in question must be regular enough to be learned, and the person must have had the chance to learn it, with quick and honest feedback. Firefighting qualifies. So does chess. Predicting the long-term price of a company does not, however expensive the suit of the person who is predicting it.
+A: عمل كلاين لاحقًا مع دانيال كانمان، المتشكك الشهير في أحكام الخبراء، على بحث عنوانه الفرعي «فشل في الاختلاف». وخلصا إلى أن الحدس يستحق الثقة بشرطين: أن يكون المجال منتظمًا بما يكفي لأن يُتعلم، وأن تكون قد أتيحت للشخص فرصة تعلمه مع نتائج سريعة وصادقة. الإطفاء يستوفي الشرطين، وكذلك الشطرنج. أما توقع سعر شركة على المدى البعيد فلا، مهما غلت بدلة من يتوقع.
+P: There is an uncomfortable corollary. The feeling of certainty is the same in both cases. The fire officer and the fortune-teller are equally sure, and nothing inside either of them says which one he is. Job interviews are a good example: many managers swear that they "just know" within minutes, and because the candidates whom they reject are never seen again, no one is in a position to tell them how often they are wrong.
+A: ولهذا نتيجة غير مريحة. فالإحساس باليقين واحد في الحالتين. ضابط الإطفاء وقارئة الطالع متساويان في الثقة، ولا شيء في داخل أي منهما يخبره أيهما هو. ومقابلات العمل مثال جيد: كثير من المديرين يقسمون إنهم «يعرفون فحسب» خلال دقائق، ولأن المرشحين الذين يرفضونهم لا يُرَون بعد ذلك أبدًا، فلا أحد في موضع يسمح له بأن يخبرهم كم مرة أخطؤوا.
+P: So the sensible question isn't "What does my gut say?" but "Where did my gut go to school?" If it has seen a thousand cases like this one and was told each time how things turned out, listen to it, and listen quickly. If not, it may still be right. But it is guessing, in a very confident voice.
+A: فالسؤال الحكيم ليس «ماذا يقول حدسي؟» بل «أين تعلم حدسي؟» إن كان قد رأى ألف حالة كهذه وقيل له في كل مرة كيف انتهى الأمر، فاستمع إليه، واستمع بسرعة. وإلا فقد يكون على حق أيضًا، لكنه يخمن بصوت شديد الثقة.
+?main|When, according to the text, is intuition reliable?|After long practice with clear feedback|Whenever a person feels certain|Only in matters of life and death|عالم منتظم وخبرة ونتائج سريعة.
+?infer|Why can't managers learn from bad interview decisions?|They never see how rejected people do|They write no notes in the interview|They are too busy to read them|المرفوضون لا يُرَون بعدها.
+?infer|What does "Where did my gut go to school?" mean?|What experience is my feeling based on?|Did I study biology at university?|Who taught me to be so confident?|على أي خبرة يقوم حدسي؟
+?word|A "corollary" is something that ____.|follows from what was said|contradicts the evidence|is known to everyone|نتيجة تلزم مما سبق.
+?detail|What had the fire officer noticed without realizing it?|The fire was strangely quiet|The door was locked|His men were tired|أهدأ مما يناسب حجمها.
++intuition|حدس
++collapses|ينهار
++skeptic|متشكك
++regular|منتظم
++feedback|تغذية راجعة
++candidates|مرشحون
+@r-c1-08|C1|An Open Letter to the Designer of My Washing Machine|رسالة مفتوحة إلى مصمم غسالتي|everyday life
+P: Dear Sir or Madam, I have owned your machine for six days. It is quiet, economical, and handsome, I am told. I can't say that it washes well, because I have not yet been able to ask it to.
+A: سيدي أو سيدتي، أملك غسالتكم منذ ستة أيام. هي هادئة وموفرة وجميلة كما قيل لي. ولا أستطيع أن أقول إنها تغسل جيدًا، لأنني لم أتمكن بعد من أن أطلب منها ذلك.
+P: The old one had a dial. It clicked. Four clicks to the right was cotton, seven was wool, and in twenty-two years I never once shrank a sweater, although I have been blind for thirty. Yours has a sheet of glass. It is beautifully smooth. My finger can travel from one end of it to the other without meeting anything at all, and wherever my finger stops, something happens, and I don't know what.
+A: كان للقديمة قرص يصدر نقرات. أربع نقرات إلى اليمين للقطن، وسبع للصوف، ولم أفسد كنزة واحدة في اثنين وعشرين عامًا، مع أنني كفيف منذ ثلاثين. أما غسالتكم فلها لوح زجاج أملس جميل. يستطيع إصبعي أن يسافر من أوله إلى آخره دون أن يلقى شيئًا، وحيثما يتوقف إصبعي يحدث شيء، ولا أعرف ما هو.
+P: I telephoned your company. A courteous young woman suggested that I ask a neighbor. I pointed out that I am a grown man with a doctorate and that I did not wish to discuss my underwear with Mr. Fielding. She then mentioned the app. The app, I grant you, is clever. It tells me the temperature of the water in three languages. It does so by means of forty-one buttons, each of which is called, when my phone reads it aloud, "button."
+A: اتصلت بشركتكم. اقترحت شابة مهذبة أن أسأل جارًا. نبهتها إلى أنني رجل راشد أحمل الدكتوراه، ولا أرغب في مناقشة ملابسي الداخلية مع السيد فيلدينغ. ثم ذكرت التطبيق. وأسلّم لكم بأن التطبيق ذكي، يخبرني بحرارة الماء بثلاث لغات، بواسطة واحد وأربعين زرًا، كل واحد منها اسمه حين يقرؤه هاتفي: «زر».
+P: I don't believe that you meant any harm. I believe that you never pictured me, which is a different thing and, in the long run, a more expensive one. You will be older yourself someday. The light in your laundry room will fail, or your hands will be wet, or your glasses will be upstairs, and you will run your finger along that lovely glass and find nobody at home.
+A: لا أظن أنكم قصدتم أي أذى. أظن أنكم لم تتخيلوني قط، وهذا شيء آخر، وهو على المدى البعيد أغلى ثمنًا. ستتقدم بك السن يومًا. سينطفئ الضوء في غرفة الغسيل، أو ستكون يداك مبتلتين، أو نظارتك في الطابق العلوي، فتمرر إصبعك على ذلك الزجاج الجميل فلا تجد أحدًا في البيت.
+P: What I am asking for would cost you almost nothing: six raised dots, a beep that differs from the other beeps, and a name for each of your buttons. I should be glad to test the result. In the meantime I have solved the problem in my own way. The machine wears a strip of sticky tape with four small lentils glued to it. It is no longer handsome, I'm told. But we are on speaking terms. Yours faithfully, Dr. A. Mercer
+A: ما أطلبه لا يكاد يكلفكم شيئًا: ست نقاط بارزة، وصفير يختلف عن غيره، واسم لكل زر من أزراركم. ويسعدني أن أختبر النتيجة. وحتى ذلك الحين حللت المشكلة بطريقتي. تلبس الغسالة شريطًا لاصقًا أُلصقت به أربع حبات عدس. لم تعد جميلة كما قيل لي، لكننا صرنا نتكلم. مع فائق الاحترام، الدكتور أ. ميرسر.
+?infer|Why does the writer say the app is not really a solution?|Its buttons have no names|It is only in one language|It costs too much money|كل زر يُقرأ «زر» بلا اسم.
+?infer|What is the writer's explanation for the bad design?|The designer didn't think of users like him|The designer wanted to save on materials|The designer dislikes older customers|لم تتخيلوني قط.
+?tone|Which words best describe the letter?|Witty but serious in purpose|Desperate and pleading|Rude and threatening|ساخر وجاد في غرضه.
+?word|"I grant you" means ____.|I admit that this is true|I am giving you money|I give you permission|أسلّم لك بأن هذا صحيح.
+?infer|What do the lentils do?|They let him feel the controls|They keep the machine clean|They make the machine quieter|علامات يلمسها.
++economical|موفر
++courteous|مهذب
++in the long run|على المدى البعيد
++meant|قصد
++raised|بارز
++on speaking terms|نتبادل الكلام
+@r-c1-09|C1|Slow News|أخبار بطيئة|everyday life
+P: For a year I read the newspaper one month late. I had found a stack of them in a dentist's waiting room, and it struck me that everything in them had already happened, including the things that were going to. A minister was "expected to resign." He hadn't. A storm "could be the worst in decades." It had rained.
+A: قرأت الصحيفة متأخرًا شهرًا طوال سنة. كنت قد وجدت كومة منها في غرفة انتظار طبيب أسنان، وخطر لي أن كل ما فيها قد حدث، بما في ذلك ما كان سيحدث. وزير «يُتوقع أن يستقيل»، ولم يستقل. وعاصفة «قد تكون الأسوأ منذ عقود»، وقد أمطرت.
+P: Reading late is like listening to someone who is still shouting after the other person has left. You notice the shape of the thing. Perhaps two stories in ten turned out to matter; three were predictions that had failed; the rest had been, in the strict sense, nothing, and I had been upset about them at the time. What I had taken for being informed had been closer to being kept in a state of readiness for something that never came.
+A: القراءة المتأخرة تشبه الاستماع إلى من ما زال يصرخ بعد أن غادر الطرف الآخر. تنتبه إلى شكل الأمر. ربما خبران من كل عشرة تبيّن أنهما مهمان، وثلاثة كانت توقعات خابت، والباقي كان بالمعنى الدقيق لا شيء، وكنت قد انزعجت منه في حينه. ما حسبته اطلاعًا كان أقرب إلى إبقائي في حالة استعداد لشيء لا يأتي أبدًا.
+P: There was a surprise in the other direction, too. The stories that did matter had often been small. On page fourteen, between an advertisement for sofas and the chess column, four lines mentioned that a certain medicine was becoming hard to find in three provinces. A month later I knew, as the editor couldn't have, that this had been the most important sentence in the paper.
+A: وكانت هناك مفاجأة في الاتجاه الآخر أيضًا. فالأخبار المهمة فعلًا كانت صغيرة في الغالب. في الصفحة الرابعة عشرة، بين إعلان أرائك وزاوية الشطرنج، ذكرت أربعة أسطر أن دواء ما صار يصعب إيجاده في ثلاث محافظات. وبعد شهر عرفت، وما كان للمحرر أن يعرف، أن هذه كانت أهم جملة في الصحيفة.
+P: I know the objection. If everybody read a month late, nobody would come to the demonstration, leave before the flood, or vote. Quite so. Some news is an alarm, and an alarm that rings in thirty days is a curiosity. My experiment was a luxury, paid for by neighbors who read theirs on time and knocked on my door when it was necessary, which happened, in a whole year, twice.
+A: أعرف الاعتراض. لو قرأ الجميع متأخرين شهرًا لما جاء أحد إلى المظاهرة، ولا غادر قبل الفيضان، ولا صوّت. صحيح تمامًا. بعض الأخبار جرس إنذار، والجرس الذي يرن بعد ثلاثين يومًا مجرد طرفة. كانت تجربتي ترفًا دفع ثمنه جيران يقرؤون في الوقت ويطرقون بابي عند الضرورة، وقد حدث ذلك في سنة كاملة مرتين.
+P: I read the paper on the day again now. But I have kept one habit from that year. When a headline makes my heart beat faster, I ask it, politely, where it expects to be in a month. Most of them have no plans.
+A: عدت الآن أقرأ الصحيفة في يومها. لكنني احتفظت بعادة واحدة من تلك السنة. حين يجعل عنوان قلبي يخفق أسرع، أسأله بأدب أين يتوقع أن يكون بعد شهر. ومعظمها بلا خطط.
+?infer|What did reading late reveal about most news?|It had little lasting importance|It was printed with many errors|It was better than he remembered|معظمها لم يبقَ له أثر.
+?infer|Why were the four lines on page fourteen significant?|They pointed to a problem that grew|They advertised a cheaper medicine|They had been written by the editor|صارت المشكلة كبيرة بعد شهر.
+?purpose|What does the fourth paragraph do?|It accepts a fair criticism|It describes a flood in detail|It praises the newspaper's staff|يعترف بأن بعض الأخبار إنذار.
+?word|A "luxury" here is something that ____.|not everyone can afford to do|is made of fine materials|causes harm to others|ترف لا يقدر عليه الجميع.
+?infer|"Most of them have no plans" means that most headlines ____.|will soon be forgotten|are badly organized|are about politics|لن تبقى بعد شهر.
++expected to|متوقع أن
++predictions|توقعات
++objection|اعتراض
++headline|عنوان رئيسي
++provinces|محافظات
++in the strict sense|بالمعنى الدقيق
+@r-c1-10|C1|On Being Corrected|عن أن يصحح لك أحد|everyday English
+P: I had been living in English for eleven years when a child of five put me right. I had said that I was "looking forward to see" her drawing. "Seeing," she said, without lifting her eyes from the crayon. Nobody had ever told me. I went back in my mind through eleven years of emails, each of them looking forward to meet someone, and felt the heat climb up my neck.
+A: كنت قد عشت في الإنجليزية إحدى عشرة سنة حين صححت لي طفلة في الخامسة. أخطأت في صيغة فعل وأنا أقول إنني أتطلع إلى رؤية رسمتها، فقالت الصيغة الصحيحة دون أن ترفع عينيها عن قلم التلوين. لم يخبرني أحد قط. عدت بذهني عبر إحدى عشرة سنة من الرسائل، وكلها تحمل الخطأ نفسه، وشعرت بالحرارة تصعد في رقبتي.
+P: Afterwards I asked my friends, and they shifted in their chairs. Yes, they had noticed. No, they hadn't liked to say. One of them, a man who had told me frankly that my marriage was a mistake, had for a decade been unable to mention a missing "ing." I understood, and I was touched, and I was furious.
+A: سألت أصدقائي بعد ذلك فتململوا في كراسيهم. نعم، لاحظوا. لا، لم يحبوا أن يقولوا. أحدهم، وهو رجل أخبرني بصراحة أن زواجي كان خطأ، عجز عشر سنوات عن أن يذكر مقطعًا ناقصًا من فعل. تفهمت، وتأثرت، واشتطت غضبًا.
+P: There is a kindness that protects you and a kindness that protects the person who is being kind, and from the outside they look alike. To correct someone's language is awkward. It interrupts; it suggests a teacher where there had been a friend. So people smile, and the mistake settles in and unpacks its bags. Fossils, the linguists call them: errors that have gone unmentioned for so long that they have turned to stone.
+A: هناك لطف يحميك، ولطف يحمي من يتلطف، وهما من الخارج متشابهان. تصحيح لغة إنسان أمر محرج. يقطع الكلام ويوحي بمعلم حيث كان صديق. فيبتسم الناس، ويستقر الخطأ ويفرغ حقائبه. يسميها علماء اللغة «متحجرات»: أخطاء سُكت عنها طويلًا حتى صارت حجرًا.
+P: I don't want to be corrected all the time. In the middle of a story about my father I don't need a preposition. But there are ways of doing it that leave everybody's dignity where it was. My neighbor simply says the thing back to me properly, as though she were agreeing: "Oh, you're looking forward to seeing him?" A colleague saves up three and hands them to me on Friday like a small bill. And I have learned to ask, which turns out to be the shortest road. "If you hear me say something odd, will you tell me? I promise not to explain why I said it."
+A: لا أريد أن أُصحح طوال الوقت. ففي وسط حكاية عن أبي لا أحتاج إلى حرف جر. لكن هناك طرقًا تترك كرامة الجميع حيث كانت. جارتي تعيد الجملة عليّ صحيحة كأنها توافقني. وزميل يجمع لي ثلاثة أخطاء ويناولني إياها يوم الجمعة كفاتورة صغيرة. وتعلمت أن أطلب ذلك، وتبيّن أنه أقصر الطرق: «إن سمعتني أقول شيئًا غريبًا فهل تخبرني؟ أعدك بألا أشرح لماذا قلته».
+P: As for the child, she is nineteen now, and last week she wrote to ask me about a poem. She had used "whom" where "who" belonged. I looked at it for some time. Then I told her.
+A: وأما الطفلة فهي في التاسعة عشرة الآن، وكتبت إليّ الأسبوع الماضي تسألني عن قصيدة، وفي سؤالها خطأ في ضمير الوصل. نظرت إليه بعض الوقت. ثم أخبرتها.
+?infer|Why was the writer angry with his friends?|They had hidden something he needed|They had laughed at his emails|They had criticized his marriage|سكتوا عشر سنوات عما ينفعه.
+?infer|What do the two kinds of kindness have in common?|How they look from the outside|Who gains from them|How much they cost|متشابهان من الخارج.
+?word|In language learning, a "fossil" is a mistake that ____.|has become fixed over time|was made by ancient people|disappears after a week|تحجر مع الزمن.
+?infer|What does the ending show?|He gives her the honesty he once lacked|He is taking revenge for the crayon|He dislikes the poem that she chose|أهداها الصراحة التي حُرم منها.
+?detail|How does the neighbor correct him?|She repeats it correctly|She writes him a list|She interrupts his stories|تعيد الجملة صحيحة كأنها توافقه.
++awkward|محرج
++frankly|بصراحة
++dignity|كرامة
++furious|غاضب جدًا
++settles in|يستقر
++properly|على الوجه الصحيح
+@r-c1-11|C1|The Commons at the End of the Road|المرعى المشترك في آخر الطريق|how things work
+P: Imagine a meadow open to all. Each herdsman gains the full value of every extra cow that he sends there, while the damage to the grass is shared by everyone. So each of them, acting quite reasonably, adds another cow, and another, until there is no grass. In 1968 the biologist Garrett Hardin called this the tragedy of the commons, and the phrase entered the language as though it were a law of nature.
+A: تخيل مرعى مفتوحًا للجميع. يكسب كل راعٍ القيمة الكاملة لكل بقرة إضافية يرسلها إليه، بينما يتقاسم الجميع الضرر الذي يلحق بالعشب. فيضيف كل منهم، وهو يتصرف بعقل، بقرة ثم أخرى، حتى لا يبقى عشب. في عام 1968 سمى عالم الأحياء غاريت هاردن هذا «مأساة المشاع»، ودخلت العبارة اللغة كأنها قانون من قوانين الطبيعة.
+P: It is a powerful story, and its conclusion was bleak: either sell the meadow to an owner or put it under the control of the state. What it didn't include was a visit to any actual meadow. That was left to people like the political scientist Elinor Ostrom, who spent decades studying places where the tragedy had inconveniently failed to occur: Swiss mountain pastures, Japanese forests, Spanish irrigation systems, some of them shared for centuries.
+A: إنها قصة قوية وخاتمتها قاتمة: إما أن تبيع المرعى لمالك أو تضعه تحت سيطرة الدولة. وما لم تتضمنه هو زيارة لأي مرعى حقيقي. تُرك ذلك لأناس مثل عالمة السياسة إلينور أوستروم، التي قضت عقودًا تدرس أماكن لم تقع فيها المأساة، على غير المتوقع: مراعي الجبال السويسرية، وغابات يابانية، وأنظمة ري إسبانية، بعضها مشترك منذ قرون.
+P: She found neither angels nor police states. She found rules, usually made by the users themselves and usually rather dull. Who may cut wood, and in which month. How many cows a family may keep, often no more than it could feed through the winter. Those who watched the forest were answerable to those who used it. A first offense cost a small fine and some embarrassment; only stubborn offenders paid dearly. And there was somewhere cheap and close by to settle a quarrel.
+A: لم تجد ملائكة ولا دولًا بوليسية. وجدت قواعد وضعها المستعملون أنفسهم في الغالب، وهي مملة في الغالب. من يحق له قطع الخشب وفي أي شهر. كم بقرة تملك الأسرة، وهي غالبًا لا تزيد على ما تستطيع إطعامه في الشتاء. ومن يحرسون الغابة مسؤولون أمام من يستعملونها. والمخالفة الأولى تكلف غرامة صغيرة وبعض الحرج، ولا يدفع الثمن غاليًا إلا العنيد. وكان هناك مكان قريب رخيص لحل الخلاف.
+P: In 2009 Ostrom shared the Nobel prize in economics, the first woman to receive it. Her work doesn't prove that sharing always succeeds. Plenty of fisheries have been emptied, and nobody has yet found a village hall large enough for the atmosphere. What it does prove is that Hardin's herdsmen lacked something that real ones generally possess. They never spoke to one another.
+A: في عام 2009 تقاسمت أوستروم جائزة نوبل في الاقتصاد، وكانت أول امرأة تنالها. لا يثبت عملها أن المشاركة تنجح دائمًا. فكثير من مصائد الأسماك أُفرغت، ولم يجد أحد بعد قاعة قرية تتسع للغلاف الجوي. لكنه يثبت أن رعاة هاردن كان ينقصهم شيء يملكه الرعاة الحقيقيون عمومًا: لم يكلم أحدهم الآخر قط.
+P: Our building has a shared washing room. For years it was a small tragedy of its own, with abandoned socks and accusations on the door. Then somebody hung up a sheet of paper with a pencil on a string. It has eleven rules on it now, in six different hands. The socks have gone. The pencil, admittedly, has been stolen twice.
+A: في مبنانا غرفة غسيل مشتركة. ظلت سنوات مأساة صغيرة، بجوارب مهجورة واتهامات على الباب. ثم علّق أحد ورقة ومعها قلم رصاص بخيط. فيها الآن إحدى عشرة قاعدة بستة خطوط مختلفة. اختفت الجوارب. أما القلم، للأمانة، فقد سُرق مرتين.
+?infer|What is the writer's criticism of Hardin?|He argued without looking at real cases|He disliked farmers and their animals|He invented the word "commons"|لم يزر مرعى حقيقيًا.
+?infer|Which feature did Ostrom's successful cases share?|Users helped to make the rules|Every member was very generous|The state owned all the land|وضع المستعملون القواعد بأنفسهم.
+?infer|What does the joke about the village hall admit?|Global problems are harder to share|Villages should build larger halls|The air belongs to rich countries|المشكلات العالمية لا تحل بالطريقة نفسها بسهولة.
+?word|"Inconveniently," in the second paragraph, suggests that the facts ____.|didn't suit the theory|were hard to reach|came too late|لم توافق النظرية.
+?purpose|Why does the text end in a washing room?|To show the idea at a small scale|To complain about the neighbors|To prove that rules are useless|مثال صغير على الفكرة نفسها.
++bleak|قاتم
++offense|مخالفة
++fine|غرامة
++abandoned|مهجور
++accusations|اتهامات
++generally|عمومًا
+@r-c1-12|C1|The Smell of Rain in a Bottle|رائحة المطر في زجاجة|places heard and felt
+P: In Kannauj, a small city in northern India, they make a perfume that smells of the first rain on dry earth. It is called mitti attar; mitti means earth. I had read about it for years, and I had assumed that somebody in a white coat had copied the smell in a laboratory. I was wrong about everything except the smell.
+A: في كاناوج، وهي مدينة صغيرة في شمال الهند، يصنعون عطرًا رائحته رائحة أول مطر على أرض جافة. اسمه «ميتي عطر»، و«ميتي» تعني التراب. قرأت عنه سنوات، وافترضت أن شخصًا بمعطف أبيض قلّد الرائحة في مختبر. كنت مخطئًا في كل شيء إلا الرائحة.
+P: They bake the ground. Clay is dug up, shaped into rough little cups that no one will ever drink from, and fired. The cups are packed into a copper pot with water, the lid is sealed with mud, and a fire of wood is lit underneath. The steam rises through a bamboo pipe into a long-necked vessel, sitting in cool water, where a little sandalwood oil is waiting to receive it. Then it's done again, day after day, until the oil has taken in as much earth as it can carry.
+A: إنهم يخبزون الأرض. يُحفر الطين ويُشكّل أكوابًا صغيرة خشنة لن يشرب منها أحد، ثم يُحرق. تُصف الأكواب في قدر نحاسية مع الماء، ويُختم الغطاء بالطين، وتُشعل تحتها نار من خشب. يصعد البخار عبر أنبوب من الخيزران إلى إناء طويل العنق يجلس في ماء بارد، حيث ينتظره قليل من زيت الصندل ليستقبله. ثم يُعاد ذلك يومًا بعد يوم حتى يأخذ الزيت من الأرض ما يطيق حمله.
+P: There were no thermometers in the shed that I visited. The man in charge, whose family has done this for longer than anyone has kept a record, laid his palm on the copper and told his nephew to pull out one log. He listened to the pot. He cooled the neck of the vessel with a wet cloth and changed the cloth when, he said, it began to sound different, and I nodded as though I had heard it.
+A: لم تكن في السقيفة التي زرتها موازين حرارة. وضع الرجل المسؤول، الذي تمارس عائلته هذا منذ زمن أطول من أي سجل، راحة يده على النحاس وقال لابن أخيه أن يسحب قطعة حطب. استمع إلى القدر. وبرّد عنق الإناء بخرقة مبللة، وغيّرها حين بدأ الصوت، كما قال، يختلف، فأومأت كأنني سمعته.
+P: He was not sentimental about it. The young men go to the phone factories, he said; real sandalwood has become so expensive that many people use substitutes; and most customers can't tell the difference. I asked whether he could. He seemed to find this the only stupid question of the day.
+A: لم يكن عاطفيًا في ذلك. قال إن الشباب يذهبون إلى مصانع الهواتف، وإن الصندل الحقيقي غلا كثيرًا حتى صار كثيرون يستعملون البدائل، وإن معظم الزبائن لا يميزون الفرق. سألته هل يميزه هو. بدا أنه رآه السؤال الغبي الوحيد في ذلك اليوم.
+P: I have the bottle on my desk in Rotterdam, where it rains two days out of three and where the ground is never dry enough to smell of anything. When I take out the stopper, it isn't the rain that reaches me. It is the waiting: a whole hot season, holding its breath. I hadn't known that one could bottle that. I use it very seldom, and always in the wet.
+A: الزجاجة على مكتبي في روتردام، حيث تمطر يومين من كل ثلاثة، ولا تجف الأرض بما يكفي لتكون لها رائحة. حين أنزع السدادة لا يصلني المطر، بل الانتظار: موسم حار كامل يحبس أنفاسه. لم أكن أعرف أن هذا يمكن أن يُعبأ في زجاجة. أستعمله نادرًا جدًا، ودائمًا في المطر.
+?infer|What does the maker rely on instead of instruments?|Touch and hearing|Written records|A computer|يلمس النحاس ويستمع إلى القدر.
+?infer|Why did the maker find the question stupid?|The answer was obvious to him|He didn't speak the language|He had never smelled real sandalwood|من البديهي أنه يميز.
+?infer|What does the perfume mean to the writer in the end?|A feeling of longing before the rain|A way to dry his room|A reminder of a bad journey|الانتظار لا المطر.
+?word|A "substitute" is something that ____.|is used instead of another|slowly improves with age|has no smell at all|بديل.
+?tone|How does the writer present himself?|As an ignorant but respectful visitor|As an expert on chemistry|As a disappointed customer|زائر يعترف بجهله باحترام.
++assumed|افترض
++sealed|مختوم
++vessel|إناء
++sentimental|عاطفي
++seldom|نادرًا
++rough|خشن
+@r-c1-13|C1|Why Good Arguments Fail|لماذا تفشل الحجج الجيدة|everyday English
+P: My uncle believes that the moon affects the price of wheat. For three summers I brought him evidence. I brought him tables. He received them courteously, found an error on page two, and has believed it more firmly ever since.
+A: يؤمن خالي بأن القمر يؤثر في سعر القمح. جئته بالأدلة ثلاثة فصول صيف. جئته بالجداول. استقبلها بلطف، ووجد خطأ في الصفحة الثانية، وصار يؤمن بفكرته منذ ذلك الحين بثبات أكبر.
+P: It would be comforting to say that he is a fool, but he taught me to play chess and has beaten me at it for thirty years. The mistake, I have come to think, was mine. I had treated a belief as if it were a parcel that he happened to be carrying and could simply put down. In fact it was holding up part of the roof. His own father had watched the moon and sold at the right time, once, in 1958, and had saved the farm. To give up the moon was to say something about his father, and I hadn't noticed that I was asking him to say it.
+A: سيكون مريحًا أن أقول إنه أحمق، لكنه علّمني الشطرنج ويغلبني فيه منذ ثلاثين سنة. وصرت أرى أن الخطأ كان خطئي. عاملت المعتقد كأنه طرد يحمله صدفة ويستطيع أن يضعه ببساطة. وهو في الحقيقة يسند جزءًا من السقف. فقد راقب أبوه القمر وباع في الوقت المناسب، مرة واحدة عام 1958، فأنقذ المزرعة. والتخلي عن القمر يعني أن يقول شيئًا عن أبيه، ولم أنتبه إلى أنني أطلب منه أن يقوله.
+P: We like to imagine that people weigh the evidence first and choose their side afterwards. Often it is the other way round; and the cleverer we are, the better we become at finding page two. This is as true of me as it is of him. I can't recall the last time that a table changed my mind about something I loved.
+A: نحب أن نتخيل أن الناس يزنون الأدلة أولًا ثم يختارون موقفهم. والأمر معكوس في كثير من الأحيان، وكلما ازددنا ذكاء ازددنا مهارة في إيجاد الصفحة الثانية. وهذا يصدق عليّ كما يصدق عليه. لا أذكر آخر مرة غيّر فيها جدول رأيي في شيء أحبه.
+P: What does work, when anything does, is slower and less glorious. You ask what would have to be true for the other person to be right, and you mean it. You find out what the belief is for. You leave a door through which someone can walk out without being watched. People do change their minds, all the time; they simply prefer not to do it in front of the person who was right.
+A: وما ينجح، حين ينجح شيء، أبطأ وأقل مجدًا. تسأل ما الذي يجب أن يصح لكي يكون الطرف الآخر على حق، وتعني سؤالك. وتكتشف لأي شيء يخدمه معتقده. وتترك بابًا يستطيع أن يخرج منه دون أن يراقبه أحد. الناس يغيرون آراءهم طوال الوقت، لكنهم يفضلون ألا يفعلوا ذلك أمام من كان على حق.
+P: Last summer I left the tables at home. I asked my uncle about 1958. He talked until it was dark. At the end he said that, naturally, the old man had also read three newspapers a day and had a cousin at the port. Then he looked at me sideways and set up the chessboard. Neither of us mentioned the moon.
+A: في الصيف الماضي تركت الجداول في البيت وسألت خالي عن عام 1958. تكلم حتى أظلم المساء. وفي النهاية قال إن العجوز، طبعًا، كان يقرأ أيضًا ثلاث صحف في اليوم، وله ابن عم في الميناء. ثم نظر إليّ بطرف عينه ورتّب رقعة الشطرنج. ولم يذكر أي منا القمر.
+?infer|What does "holding up part of the roof" suggest about the belief?|It supported something precious to him|It was about to fall down on him|It had been useful to the farm lately|يرتبط بذكرى أبيه.
+?infer|What does the uncle quietly admit at the end?|His father had better information than the moon|The tables were correct from the beginning|He has never really liked playing chess|صحف وابن عم في الميناء.
+?infer|What does "finding page two" stand for?|Looking for reasons to reject evidence|Reading documents very carefully|Turning quickly to the next topic|البحث عن أي ثغرة لرفض الدليل.
+?main|What approach does the writer recommend?|Understand what a belief does for someone|Present stronger evidence more often|Avoid all disagreement in the family|افهم وظيفة المعتقد أولًا.
+?word|To do something "courteously" is to do it ____.|politely|secretly|quickly|بلطف وأدب.
++affects|يؤثر في
++firmly|بثبات
++weigh the evidence|يزن الأدلة
++naturally|طبعًا
++recall|يتذكر
++glorious|مجيد
+@r-c1-14|C1|What We Owe to Strangers' Maintenance|ما ندين به لأعمال الصيانة|work
+P: We build statues to people who open things: bridges, tunnels, hospitals. There is a ribbon, a pair of large scissors, a minister. I have never seen a statue of a woman tightening a bolt on a Tuesday, although it's thanks to her that the bridge is still open.
+A: ننصب التماثيل لمن يفتتحون الأشياء: الجسور والأنفاق والمستشفيات. هناك شريط ومقص كبير ووزير. ولم أرَ قط تمثالًا لامرأة تشد مسمارًا يوم ثلاثاء، مع أن الفضل يعود إليها في أن الجسر ما زال مفتوحًا.
+P: The reason is partly one of storytelling. Invention has a beginning, a hero, and a date. Maintenance has none of these. Its greatest success is an ordinary day, and nobody has yet found a way to photograph an accident that didn't take place. The better the work is done, the more completely it disappears, until someone looking for savings concludes that nothing would happen if it stopped. For a while, that person is right. That is what makes it dangerous.
+A: يعود السبب جزئيًا إلى طبيعة الحكايات. للاختراع بداية وبطل وتاريخ، وليس للصيانة شيء من ذلك. أعظم نجاح لها يوم عادي، ولم يجد أحد بعد طريقة لتصوير حادث لم يقع. وكلما أُتقن العمل زاد اختفاؤه، حتى يستنتج من يبحث عن التوفير أن شيئًا لن يحدث لو توقف. وهو على حق لفترة. وهذا ما يجعل الأمر خطرًا.
+P: I spent a night with a crew under one of our stations. They walk the tunnel between the last train and the first, seven kilometers, with a long-handled hammer. Every few meters one of them strikes the rail and listens. A good rail rings; a cracked one answers dully, like a cup with a hairline break. There is a machine that does this too, and the crew speak of it with respect. It finds what it has been told to look for. Last spring Joana, who has walked this line for nineteen years, stopped where the machine had passed and said that she didn't like the smell. It was a cable, warm behind a wall.
+A: قضيت ليلة مع فريق تحت إحدى محطاتنا. يمشون النفق بين آخر قطار وأول قطار، سبعة كيلومترات، ومعهم مطرقة طويلة المقبض. كل بضعة أمتار يضرب أحدهم السكة ويستمع. السكة السليمة ترن، والمشروخة تجيب بصوت باهت ككوب فيه شرخ بعرض شعرة. هناك آلة تفعل هذا أيضًا، ويتكلم عنها الفريق باحترام. إنها تجد ما قيل لها أن تبحث عنه. في الربيع الماضي توقفت جوانا، التي تمشي هذا الخط منذ تسع عشرة سنة، حيث مرت الآلة، وقالت إن الرائحة لا تعجبها. كان سلكًا يسخن خلف جدار.
+P: The report recorded it as "minor electrical fault, corrected." Four words, and in them, perhaps, the lives of several hundred people whose morning was in no way remarkable.
+A: سجّله التقرير هكذا: «عطل كهربائي بسيط، أُصلح». أربع كلمات، وفيها ربما حياة مئات من الناس لم يكن في صباحهم ما يلفت النظر.
+P: I don't know what we should do about the statues. A plaque reading "Nothing happened here, thanks to these people" would puzzle the tourists. But we might at least learn to be suspicious of the phrase "It just works." Nothing just works. If the light came on this morning, and the water ran clear, and the bridge was dull, then somebody was up before you.
+A: لا أعرف ماذا نفعل بشأن التماثيل. لوحة كُتب عليها «لم يحدث شيء هنا بفضل هؤلاء» ستحيّر السياح. لكن يمكننا على الأقل أن نتعلم الشك في عبارة «إنه يعمل من نفسه». لا شيء يعمل من نفسه. إن أضاء المصباح هذا الصباح، وجرى الماء صافيًا، وكان الجسر مملًا، فقد صحا أحد قبلك.
+?infer|Why is it dangerous that the cost-cutter is right "for a while"?|The harm appears only later|The savings are spent too quickly|Workers will find other jobs|الضرر يتأخر فيبدو القرار صائبًا.
+?infer|What did Joana's discovery show?|Experience can notice the unexpected|The machine was badly repaired|The tunnel should be closed at night|الآلة تجد ما قيل لها، والخبرة تلتقط غيره.
+?word|If a rail "answers dully," its sound is ____.|flat, without a clear ring|loud and high|repeated many times|باهت بلا رنين.
+?infer|Why does the writer call the bridge "dull"?|A boring bridge is a safe one|It needs a coat of bright paint|It was opened without a ceremony|الملل دليل على أن شيئًا لم يتعطل.
+?main|What does the text ask us to value?|Work that prevents problems|New inventions and their heroes|Machines that replace people|عمل يمنع المشكلات فلا يُرى.
++maintenance|صيانة
++thanks to|بفضل
++cracked|مشروخ
++remarkable|لافت للنظر
++minor|بسيط
++puzzle|يحيّر

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Pitch an Idea in One Minute",
+  "titleAr": "اعرض فكرة في دقيقة",
+  "area": "work",
+  "goals": [
+   "ابدأ بالمشكلة لا بالحل.",
+   "قل الفكرة في جملة واحدة.",
+   "اطلب شيئًا صغيرًا ومحددًا."
+  ],
+  "phrases": [
+   {
+    "en": "Every week",
+    "ar": "كل أسبوع"
+   },
+   {
+    "en": "The idea is to",
+    "ar": "الفكرة هي أن"
+   },
+   {
+    "en": "because nobody",
+    "ar": "لأن لا أحد"
+   },
+   {
+    "en": "All I need is",
+    "ar": "كل ما أحتاج إليه هو"
+   }
+  ],
+  "model": [
+   {
+    "en": "Every week our shops throw away about three hundred loaves, and we pay to have them collected.",
+    "ar": "كل أسبوع ترمي متاجرنا نحو ثلاثمئة رغيف، وندفع لمن يجمعها."
+   },
+   {
+    "en": "The idea is to sell them after six at half price, through a message to people within walking distance.",
+    "ar": "الفكرة هي أن نبيعها بعد السادسة بنصف السعر، برسالة إلى من يسكنون على مسافة مشي."
+   },
+   {
+    "en": "It hasn't been done because nobody sees both numbers. The shop sees the bread, and the office sees the bill.",
+    "ar": "لم يُفعل ذلك لأن لا أحد يرى الرقمين معًا. المتجر يرى الخبز، والمكتب يرى الفاتورة."
+   },
+   {
+    "en": "All I need is one shop for four weeks.",
+    "ar": "كل ما أحتاج إليه هو متجر واحد لأربعة أسابيع."
+   },
+   {
+    "en": "This is your floor. May I send you half a page this afternoon?",
+    "ar": "هذا طابقك. هل أرسل إليك نصف صفحة بعد ظهر اليوم؟"
+   }
+  ],
+  "situation": "صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك.",
+  "role": "You are the head of the company, in an elevator. You have one minute. Ask one hard question: \"Why hasn't anyone done this already?\"",
+  "opening": {
+   "en": "Ninth floor? Me too. What are you working on?",
+   "ar": "الطابق التاسع؟ وأنا أيضًا. على ماذا تعمل؟"
+  }
+ },
+ "log": []
+}

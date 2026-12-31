@@ -1,0 +1,239 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "A phone call",
+  "titleAr": "مكالمة هاتفية",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "اتصلت بمكتب وتريد أن تكلم السيدة هدى",
+    "given": "",
+    "answers": [
+     "Can I speak to Ms. Huda, please?",
+     "Could I speak to Ms. Huda, please?",
+     "May I speak to Ms. Huda, please?",
+     "Hello, can I speak to Ms. Huda, please?",
+     "Hello, could I speak to Ms. Huda, please?"
+    ],
+    "why": "نكلم شخصًا: speak to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: من المتكلم؟ (على الهاتف)",
+    "given": "",
+    "answers": [
+     "Who's calling?",
+     "Who is calling?",
+     "Who's calling, please?",
+     "Who is calling, please?",
+     "Who is this?",
+     "Who's this?"
+    ],
+    "why": "لا نقول who are you."
+   },
+   {
+    "kind": "fix",
+    "ask": "عرّف بنفسك كما يقال على الهاتف",
+    "given": "I am Sami.",
+    "answers": [
+     "This is Sami.",
+     "It's Sami.",
+     "Hi, this is Sami.",
+     "Hello, this is Sami."
+    ],
+    "why": "على الهاتف نقول this is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Can you hold ____ a moment?",
+    "answers": [
+     "on",
+     "for"
+    ],
+    "why": "hold on انتظر على الخط."
+   },
+   {
+    "kind": "re",
+    "ask": "اترك رسالة باسم Sami وابدأ بـ Please tell her",
+    "given": "I'll be late.",
+    "answers": [
+     "Please tell her Sami will be late.",
+     "Please tell her that Sami will be late."
+    ],
+    "why": "رسالة عن طريق شخص."
+   },
+   {
+    "kind": "say",
+    "ask": "انقطع الصوت ولم تسمع. أخبره",
+    "given": "",
+    "answers": [
+     "Sorry, I can't hear you.",
+     "I can't hear you.",
+     "Sorry, I can't hear you very well.",
+     "Sorry, I can't hear you well.",
+     "Sorry, you're breaking up.",
+     "You're breaking up."
+    ],
+    "why": "you're breaking up صوتك يتقطع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنك أن تتصل بي لاحقًا؟",
+    "given": "",
+    "answers": [
+     "Can you call me later?",
+     "Could you call me later?",
+     "Can you call me back later?",
+     "Could you call me back later?"
+    ],
+    "why": "call me بلا to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'll call to you tonight.",
+    "answers": [
+     "I'll call you tonight.",
+     "I will call you tonight."
+    ],
+    "why": "call بلا to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm sorry, you have the wrong ____.",
+    "answers": [
+     "number"
+    ],
+    "why": "اتصال خاطئ."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلبها بأدب",
+    "given": "Give me your number.",
+    "answers": [
+     "Can I have your number?",
+     "Can I have your number, please?",
+     "Could I have your number?",
+     "Could I have your number, please?",
+     "Could you give me your number?",
+     "Can you give me your number, please?",
+     "Could you give me your number, please?"
+    ],
+    "why": "سؤال بدل أمر."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد أن تترك رسالة. اسأل الموظف",
+    "given": "",
+    "answers": [
+     "Can I leave a message?",
+     "Could I leave a message?",
+     "Can I leave a message, please?",
+     "Could I leave a message, please?",
+     "May I leave a message?"
+    ],
+    "why": "الفعل مع message هو leave."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليست موجودة الآن. (هي)",
+    "given": "",
+    "answers": [
+     "She isn't here right now.",
+     "She's not here right now.",
+     "She's not here at the moment.",
+     "She isn't here at the moment.",
+     "She isn't here now.",
+     "She's not here now."
+    ],
+    "why": "رد على المتصل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Who you want to speak to?",
+    "answers": [
+     "Who do you want to speak to?"
+    ],
+    "why": "do ضرورية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة try",
+    "given": "I ____ to call you three times yesterday.",
+    "answers": [
+     "tried"
+    ],
+    "why": "y تصير i."
+   },
+   {
+    "kind": "re",
+    "ask": "تهجَّ اسمك للموظف: قل له أن يكتب B ثم A",
+    "given": "My name is Badr.",
+    "answers": [
+     "My name is Badr. B as in book, A as in apple.",
+     "It's Badr, B as in book, A as in apple.",
+     "Badr. B as in book, A as in apple."
+    ],
+    "why": "as in تمنع الخطأ في السمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: بطارية هاتفي على وشك النفاد.",
+    "given": "",
+    "answers": [
+     "My phone is about to die.",
+     "My battery is about to die.",
+     "My phone's about to die.",
+     "My battery is almost dead.",
+     "My phone is almost dead.",
+     "My phone battery is about to die."
+    ],
+    "why": "die شائعة مع البطارية."
+   },
+   {
+    "kind": "say",
+    "ask": "انتهت المكالمة. اشكره على اتصاله وودعه",
+    "given": "",
+    "answers": [
+     "Thanks for calling. Bye.",
+     "Thank you for calling. Goodbye.",
+     "Thanks for calling. Goodbye.",
+     "Thank you for calling. Bye."
+    ],
+    "why": "for ثم ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I was in shower when you called.",
+    "answers": [
+     "I was in the shower when you called."
+    ],
+    "why": "نضع the مع shower."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'll ____ you know as soon as I hear something.",
+    "answers": [
+     "let"
+    ],
+    "why": "let you know أخبرك."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ when",
+    "given": "I'll arrive. I'll call you then.",
+    "answers": [
+     "I'll call you when I arrive.",
+     "When I arrive, I'll call you."
+    ],
+    "why": "مضارع بعد when."
+   }
+  ]
+ },
+ "log": []
+}

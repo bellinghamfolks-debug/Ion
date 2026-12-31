@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Correct Misinformation in the Family",
+  "titleAr": "صحح معلومة صحية خاطئة",
+  "area": "health",
+  "goals": [
+   "اشكره على نيته.",
+   "وضّح الخطر بجملة بسيطة.",
+   "اقترح من يُسأل، واطلب منه خطوة."
+  ],
+  "phrases": [
+   {
+    "en": "I know you sent it because",
+    "ar": "أعرف أنك أرسلته لأنك"
+   },
+   {
+    "en": "The trouble is",
+    "ar": "المشكلة هي"
+   },
+   {
+    "en": "You can't feel",
+    "ar": "لا يمكنك أن تشعر بـ"
+   },
+   {
+    "en": "Before anyone",
+    "ar": "قبل أن … أي أحد"
+   }
+  ],
+  "model": [
+   {
+    "en": "I did, and I know you sent it because you care about us.",
+    "ar": "رأيته، وأعرف أنك أرسلته لأنك تهتم بنا."
+   },
+   {
+    "en": "The trouble is that you can't feel high blood pressure. He may feel wonderful and be in danger.",
+    "ar": "المشكلة هي أنك لا يمكنك أن تشعر بضغط الدم المرتفع. قد يشعر بأنه رائع وهو في خطر."
+   },
+   {
+    "en": "The juice may be fine as juice. It isn't a replacement for the pills.",
+    "ar": "قد يكون العصير جيدًا كعصير، لكنه ليس بديلًا عن الحبوب."
+   },
+   {
+    "en": "Before anyone in the family stops anything, let's ask the doctor. I'll call with you, if you like.",
+    "ar": "قبل أن يتوقف أي أحد في العائلة عن شيء، لنسأل الطبيبة. سأتصل معك إن أحببت."
+   },
+   {
+    "en": "Could you write that in the group? They'll listen to you more than to me.",
+    "ar": "هل تكتب ذلك في المجموعة؟ سيستمعون إليك أكثر مني."
+   }
+  ],
+  "situation": "عمك أرسل للعائلة أن يتوقفوا عن دواء الضغط ويشربوا عصيرًا بدله.",
+  "role": "You are an uncle who loves the family. A friend sent you a video. You feel insulted if you are called stupid. Agree to ask a doctor if the person is respectful.",
+  "opening": {
+   "en": "Did you see what I sent? My friend stopped his pills and he feels wonderful!",
+   "ar": "هل رأيت ما أرسلته؟ صديقي ترك حبوبه ويشعر بأنه رائع!"
+  }
+ },
+ "log": []
+}

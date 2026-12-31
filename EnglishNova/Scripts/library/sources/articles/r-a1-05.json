@@ -1,0 +1,103 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Messages on a Monday",
+  "titleAr": "رسائل يوم الاثنين",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "8:05. Dad: Good morning! Where are my glasses?",
+    "ar": "الثامنة وخمس دقائق. الأب: صباح الخير! أين نظارتي؟"
+   },
+   {
+    "text": "8:07. Leen: I don't know. Look next to the bed.",
+    "ar": "الثامنة وسبع دقائق. لين: لا أعرف. انظر بجانب السرير."
+   },
+   {
+    "text": "8:15. Dad: They are not there. They are not in the kitchen. They are not in the car. I am late for work!",
+    "ar": "الثامنة والربع. الأب: ليست هناك. ليست في المطبخ، ولا في السيارة. لقد تأخرت عن العمل!"
+   },
+   {
+    "text": "8:16. Leen: Send me a photo of the living room. I can look for you.",
+    "ar": "الثامنة وست عشرة دقيقة. لين: أرسل لي صورة لغرفة الجلوس. أستطيع أن أبحث عنك."
+   },
+   {
+    "text": "8:18. Dad: OK. Here is a photo. I am in it too, sorry.",
+    "ar": "الثامنة وثماني عشرة دقيقة. الأب: حسنًا. هذه صورة. وأنا فيها أيضًا، آسف."
+   },
+   {
+    "text": "8:19. Leen: Dad. Put your hand on your head.",
+    "ar": "الثامنة وتسع عشرة دقيقة. لين: أبي. ضع يدك على رأسك."
+   },
+   {
+    "text": "8:20. Dad: Oh. Thank you. Don't tell your mother.",
+    "ar": "الثامنة وعشرون دقيقة. الأب: أوه. شكرًا. لا تخبري أمك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where are the glasses?",
+    "choices": [
+     "On Dad's head",
+     "Next to the bed",
+     "In the kitchen"
+    ],
+    "answer": "On Dad's head",
+    "why": "ضع يدك على رأسك.",
+    "kind": "infer"
+   },
+   {
+    "q": "How does Leen find them?",
+    "choices": [
+     "She sees them in the photo",
+     "She comes home early",
+     "She calls her mother"
+    ],
+    "answer": "She sees them in the photo",
+    "why": "الأب ظاهر في الصورة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Don't tell your mother\" shows that Dad is ____.",
+    "choices": [
+     "a little embarrassed",
+     "very angry",
+     "afraid of Leen"
+    ],
+    "answer": "a little embarrassed",
+    "why": "يخجل قليلًا من الموقف.",
+    "kind": "tone"
+   },
+   {
+    "q": "What is Dad late for?",
+    "choices": [
+     "Work",
+     "School",
+     "A train"
+    ],
+    "answer": "Work",
+    "why": "في رسالة الثامنة والربع.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "glasses",
+    "ar": "نظارة"
+   },
+   {
+    "en": "next to",
+    "ar": "بجانب"
+   },
+   {
+    "en": "late for",
+    "ar": "متأخر عن"
+   },
+   {
+    "en": "look for",
+    "ar": "يبحث عن"
+   }
+  ]
+ },
+ "log": []
+}

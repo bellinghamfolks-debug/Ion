@@ -39,6 +39,7 @@ final class DayPlanStore: ObservableObject {
     private static let key = "day.plan"
     private var running: Task<Void, Never>?
     private var again = false
+    private var cards: [ReviewCard] = []
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
@@ -135,6 +136,8 @@ final class DayPlanStore: ObservableObject {
         await ease(container, facts, now: now)
         preview(container, facts, now: now)
         save()
+        cards = facts.cards
+        journal()
         if await advance(container, facts, now: now) { again = true }
     }
 
@@ -172,6 +175,12 @@ final class DayPlanStore: ObservableObject {
             plan.passedOver = decision.passedOver.map(\.rawValue)
         }
         plan.coach = CoachGuideStore.shared.current?.stamp
+        func round(_ value: Double) -> Double { (value * 100).rounded() / 100 }
+        plan.facts = DayFacts(minutes: input.minutes, load: input.load, due: input.dueWords, newWords: input.newWords, openMistakes: input.openMistakes, checks: input.checks.count,
+                              memory: round(Forgetting.current(defaults)), targets: input.targets.map(\.topic.rawValue),
+                              levels: Dictionary(uniqueKeysWithValues: input.levels.map { ($0.key.rawValue, $0.value.rawValue) }),
+                              weights: Dictionary(uniqueKeysWithValues: StudyPlanEngine.weights(input.weighing).map { ($0.key.rawValue, round($0.value)) }),
+                              waited: Dictionary(uniqueKeysWithValues: input.waited.map { ($0.key.rawValue, $0.value) }), coach: input.coach != nil)
         return plan
     }
 
@@ -346,9 +355,10 @@ final class DayPlanStore: ObservableObject {
             rest.append(step)
             left -= step.item.minutes
         }
-        result.steps = finished.map { DayStep(item: $0.item, reason: $0.reason, block: 0) } + rest
+        result.steps = finished.map { DayStep(item: $0.item, reason: $0.reason, block: 0, rule: $0.rule) } + rest
         result.done = ids
         result.rejected = old.rejected
+        result.took = old.took
         result.asked = old.asked
         return result
     }
@@ -430,12 +440,19 @@ final class DayPlanStore: ObservableObject {
 
     // MARK: - What the learner does with it
 
+    /// The day as it stands, for whoever has to explain or repair it later.
+    private func journal() {
+        guard let plan, !plan.steps.isEmpty else { return }
+        DayJournal.write(plan, progress: progress, cards: cards, minutes: minutesToday, defaults: defaults)
+    }
+
     private func change(_ edit: (inout DayPlan) -> Void) {
         guard var value = plan else { return }
         edit(&value)
         value.updatedAt = .now
         plan = value
         save()
+        journal()
     }
 
     /// For steps that nothing measures, such as a full mock test.
@@ -452,7 +469,7 @@ final class DayPlanStore: ObservableObject {
     /// How long a step really took, so that the next days are measured by the learner's own speed.
     func timed(_ step: DayStep, minutes: Double) {
         memory.timed(step.item.kind, planned: step.item.minutes, actual: minutes)
-        save()
+        change { $0.took = ($0.took ?? [:]).merging([step.id: (minutes * 10).rounded() / 10]) { old, new in old + new } }
     }
     func endRest(_ block: Int) { change { $0.rested.insert(block) } }
     func rate(_ feedback: DayFeedback) { change { $0.feedback = feedback } }

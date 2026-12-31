@@ -14,7 +14,7 @@ struct LegalSection: Identifiable {
 }
 
 enum LegalDocuments {
-    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.5.", "Effective date: 31 December 2026. Version 3.5.") }
+    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.6.", "Effective date: 31 December 2026. Version 3.6.") }
     private static let contact = "ubdallahalrashdee@gmail.com"
 
     // MARK: - Privacy
@@ -46,6 +46,8 @@ enum LegalDocuments {
              "Operational data: the type, time, size and status of an operation; the number of AI units used in a day; and the length of a call and the amount of audio exchanged. Connection data such as the network address passes through the hosting infrastructure."),
             ("تقارير التشخيص: تُرسل بطلب المستخدم، أو تلقائيًا إذا فعّل ذلك. وهي تصف الشاشات ومدد التحميل والأعطال، ولا تتضمن الإجابات أو الكلام أو كلمة المرور.",
              "Diagnostic reports: sent at the user's request, or automatically if the user enables this. They describe screens, loading times and faults, and do not include answers, speech or passwords."),
+            ("سجل قرارات الخطة: سجل يومي يبيّن الخطوات التي اختارها النظام وسبب اختيارها ومدتها ونتيجتها، وتقديراته لما يعرفه المستخدم. ولا يتضمن نص الإجابات أو الكلام أو الاسم.",
+             "Plan decision log: a daily record of the steps the system chose, the reason for each, its duration and result, and the system's estimates of what the user knows. It does not include the text of answers, speech or the name."),
             ("إحصاء الأسئلة: لا يُرسل إلا بموافقة المستخدم، ويقتصر على عدد الإجابات الصحيحة والخاطئة لكل سؤال دون هوية.",
              "Question statistics: sent only with the user's consent, and limited to the number of right and wrong answers for each question without identity.")
         ]),
@@ -68,14 +70,16 @@ enum LegalDocuments {
              "If “Personalise from my progress” is enabled, the system analyses synchronised learning data, call notes, what the user asked to have explained, and what the user told the coach, in order to identify the causes of mistakes, suggest activities and a level, and prepare practice."),
             ("هذه النتائج، ومنها تقدير الإتقان والمستوى المثبت وتوقع المواعيد القادمة، آلية وذات غرض تعليمي، وقد تكون غير دقيقة. ولا يترتب عليها قرار يمس حقوق المستخدم أو أهليته.",
              "These results, including the estimates of mastery, the proven level and forecast dates, are automated, serve an educational purpose and may be inaccurate. They do not produce any decision affecting the user's rights or eligibility."),
-            ("للمستخدم أن يطّلع على هذه النتائج في صفحة «مدرّبك»، وأن يحذف ما ذكره فيها، وأن يوقف التخصيص من «الإعدادات ثم الخصوصية». ويترتب على إيقافه حذف ما استُخلص، ويستمر التطبيق في العمل بقواعد عامة.",
-             "The user may view these results on the Your coach page, delete what the user stated there, and disable personalisation in Settings › Privacy. Disabling it deletes what was concluded, and the app continues to work under general rules.")
+            ("للمستخدم أن يطّلع على هذه النتائج في صفحة «مدرّبك»، وأن يحذف ما ذكره فيها، وأن يوقف التخصيص من «الإعدادات ثم الخصوصية». ويترتب على إيقافه حذف ما استُخلص وسجل قرارات الخطة، ويستمر التطبيق في العمل بقواعد عامة.",
+             "The user may view these results on the Your coach page, delete what the user stated there, and disable personalisation in Settings › Privacy. Disabling it deletes what was concluded and the plan decision log, and the app continues to work under general rules.")
         ]),
         LegalSection("5. أغراض المعالجة وأسسها النظامية", "5. Purposes and legal bases", [
             ("تُعالج بيانات الحساب والتعلّم ومدخلات الخدمات لتقديم الخدمة التي يطلبها المستخدم، ومنها حفظ تقدّمه واستعادته على أجهزته وتصحيح إجاباته.",
              "Account data, learning data and service inputs are processed to provide the service the user requests, including storing progress, restoring it on the user's devices and correcting answers."),
             ("يستند التخصيص، وإحصاء الأسئلة، والإرسال التلقائي للتشخيص، وحفظ ذاكرة المكالمات إلى اختيار المستخدم، وله العدول عنه في أي وقت.",
              "Personalisation, question statistics, automatic diagnostics and call memory rest on the user's choice, which may be withdrawn at any time."),
+            ("يُستخدم سجل قرارات الخطة لتخصيص الأيام، ولاكتشاف أخطاء النظام وإصلاحه وقياس أثر تحسينه.",
+             "The plan decision log is used to personalise the days, to find and repair faults in the system, and to measure the effect of improvements."),
             ("تُعالج بيانات التشغيل لحماية الخدمة من إساءة الاستخدام، وتشخيص الأعطال، وضبط التكلفة، وفي حدود الالتزامات النظامية.",
              "Operational data is processed to protect the service from abuse, diagnose faults, control cost, and within the limits of legal obligations.")
         ]),
@@ -106,8 +110,8 @@ enum LegalDocuments {
         LegalSection("9. مدد الاحتفاظ", "9. Retention periods", [
             ("بيانات الحساب والتعلّم، وذاكرة المكالمات، ونتائج «مدرّبك»: إلى أن يحذفها المستخدم أو يحذف حسابه.",
              "Account and learning data, call memory and the results of Your coach: until the user deletes them or deletes the account."),
-            ("جلسة تسجيل الدخول: 30 يومًا. وسجل العمليات المرتبط بالحساب: 180 يومًا. وعدّاد وحدات الذكاء الاصطناعي: 3 أيام. وسجلات الدوري الأسبوعي: 42 يومًا.",
-             "Sign-in session: 30 days. Operations log linked to the account: 180 days. AI unit counter: 3 days. Weekly league records: 42 days."),
+            ("جلسة تسجيل الدخول: 30 يومًا. وسجل العمليات المرتبط بالحساب: 180 يومًا. وعدّاد وحدات الذكاء الاصطناعي: 3 أيام. وسجلات الدوري الأسبوعي: 42 يومًا. وسجل قرارات الخطة: سنة واحدة.",
+             "Sign-in session: 30 days. Operations log linked to the account: 180 days. AI unit counter: 3 days. Weekly league records: 42 days. Plan decision log: one year."),
             ("تقارير التشخيص: 30 يومًا، ثم تُحذف في أول مراجعة لاحقة.",
              "Diagnostic reports: 30 days, then deleted at the next review."),
             ("سجل التكلفة: يُحتفظ بنوع العملية ووقتها وحجمها وتكلفتها لمدة 12 شهرًا على الأقل، دون نصوص المستخدم ودون معرّف حسابه.",
@@ -116,8 +120,8 @@ enum LegalDocuments {
              "Deletion of expired data may be delayed briefly until the next periodic review.")
         ]),
         LegalSection("10. حذف الحساب والبيانات", "10. Deleting the account and data", [
-            ("للمستخدم حذف حسابه من صفحة الحساب. ويشمل الحذف بيانات الحساب والتعلّم، وذاكرة المكالمات، ونتائج «مدرّبك»، والشهادات، وعضوية المجموعات، وسجلات الدوري والعمليات المرتبطة بالحساب. وهو نهائي ولا يمكن التراجع عنه.",
-             "The user may delete the account from the Account page. Deletion covers account and learning data, call memory, the results of Your coach, certificates, group memberships, and league and operations records linked to the account. It is final and cannot be undone."),
+            ("للمستخدم حذف حسابه من صفحة الحساب. ويشمل الحذف بيانات الحساب والتعلّم، وذاكرة المكالمات، ونتائج «مدرّبك»، والشهادات، وعضوية المجموعات، وسجل قرارات الخطة، وسجلات الدوري والعمليات المرتبطة بالحساب. وهو نهائي ولا يمكن التراجع عنه.",
+             "The user may delete the account from the Account page. Deletion covers account and learning data, call memory, the results of Your coach, certificates, group memberships, the plan decision log, and league and operations records linked to the account. It is final and cannot be undone."),
             ("لا يشمل الحذف تقارير التشخيص التي سبق إرسالها، ولا المقاطع الصوتية غير المرتبطة بحساب، ولا سجل التكلفة، وتسري عليها المدد المبينة أعلاه. ولا يشمل النسخ المحفوظة على الجهاز، وتُزال بحذف التطبيق.",
              "Deletion does not cover diagnostic reports already sent, audio clips not linked to an account, or the cost ledger, to which the periods above apply. It does not cover copies stored on the device, which are removed by deleting the app."),
             ("للمستخدم حذف ذاكرة المكالمات ونتائج «مدرّبك» دون حذف الحساب من «الإعدادات ثم الخصوصية».",

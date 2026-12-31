@@ -136,4 +136,58 @@ final class DayRuleTests: XCTestCase {
         XCTAssertEqual(memory.waited(before: "2027-01-02"), [.recheck: 1, .made: 1])
         XCTAssertTrue(PlanMemory().waited(before: "2027-01-02").isEmpty)
     }
+
+    // MARK: - The record of the day
+
+    func testTheRecordExplainsTheDayWithoutSayingWhatTheLearnerWrote() throws {
+        let now = Date.now, key = DayPlanStore.dayKey(now)
+        var input = DayPlanner.Input(minutes: 60, level: .a2, progress: UserProgressSnapshot(), dueWords: 12, library: kinds.flatMap { kind, skill, length in (0..<4).map { item("\(kind.rawValue)-\($0)", kind, skill, length) } })
+        input.lessons = [item("lesson-1", .lesson, .grammar, 12)]
+        input.checks = [item("g-a1-05", .check, .grammar, 4)]
+        let decision = DayPlanner.decide(input)
+        XCTAssertEqual(decision.steps.first { $0.item.kind == .lesson }?.rule, "lesson")
+        XCTAssertEqual(decision.steps.first { $0.item.kind == .check }?.rule, "secondCheck")
+        XCTAssertNil(decision.steps.first { $0.item.kind == .episode || $0.item.kind == .article }?.rule, "chosen from the library")
+        var plan = DayPlan(day: key, kind: .study, goal: 60, level: "A2", steps: decision.steps)
+        let check = try XCTUnwrap(plan.steps.first { $0.item.kind == .check })
+        plan.done = [check.id]
+        plan.skipped = [try XCTUnwrap(plan.steps.last).id]
+        plan.rejected = ["episode:gone"]
+        plan.took = [check.id: 6.5]
+        plan.feedback = .hard
+        plan.passedOver = ["unitTest"]
+        var progress = UserProgressSnapshot()
+        progress.practiceSessions = [PracticeSessionRecord(id: "1", domain: .grammar, sourceID: check.item.resultID, titleAr: "سر", level: .a2, score: 0.876, minutes: 4, createdAt: now, details: ["a private sentence"])]
+        let record = DayJournal.make(plan, progress: progress, cards: [], minutes: 31, version: "3.6.0 (79)")
+        let step = try XCTUnwrap(record.steps.first { $0.key == check.id })
+        XCTAssertEqual(step, DayJournal.Step(key: check.id, skill: "grammar", reason: step.reason, rule: "secondCheck", minutes: 4, took: 6.5, state: .done, score: 0.88))
+        XCTAssertEqual(record.steps.filter { $0.state == .skipped }.count, 1)
+        XCTAssertEqual(record.steps.last, DayJournal.Step(key: "episode:gone", state: .changed))
+        XCTAssertEqual(record.feedback, "hard")
+        XCTAssertNotNil(record.beliefs["g-a1-05"])
+        XCTAssertEqual(record.kept.count, 3)
+        let text = String(decoding: try JSONEncoder().encode(record), as: UTF8.self)
+        XCTAssertFalse(text.contains("private"))
+        XCTAssertFalse(text.contains("سر"))
+        XCTAssertLessThan(text.utf8.count, 12_000)
+    }
+
+    func testDaysWaitForTheInternetAndAreSentOnceEach() throws {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: "journal-\(UUID().uuidString)"))
+        func write(_ day: String, _ feedback: DayFeedback? = nil) {
+            var plan = DayPlan(day: day, kind: .study, goal: 30, level: "A1", steps: [DayStep(item: item("x", .lesson, .grammar, 12), reason: StepReason(kind: .nextLesson), block: 0)])
+            plan.feedback = feedback
+            DayJournal.write(plan, progress: UserProgressSnapshot(), cards: [], minutes: 0, defaults: defaults)
+        }
+        for number in 1...40 { write(String(format: "2027-%02d-%02d", number > 28 ? 2 : 1, number > 28 ? number - 28 : number)) }
+        XCTAssertEqual(DayJournal.all(defaults).count, 31, "a month without the internet is kept, and no more")
+        let waiting = DayJournal.waiting(defaults)
+        XCTAssertEqual(waiting.count, 31)
+        DayJournal.sent(waiting, defaults)
+        XCTAssertTrue(DayJournal.waiting(defaults).isEmpty)
+        write("2027-02-12", .easy)
+        XCTAssertEqual(Array(DayJournal.waiting(defaults).keys), ["2027-02-12"], "a day that changed goes again")
+        DayJournal.forget(defaults)
+        XCTAssertTrue(DayJournal.all(defaults).isEmpty)
+    }
 }

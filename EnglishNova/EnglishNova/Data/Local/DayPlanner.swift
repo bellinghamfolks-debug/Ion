@@ -80,7 +80,10 @@ enum DayPlanner {
 
     static func decide(_ input: Input) -> Decision {
         // A short day can't hold a long test and anything else.
-        if let milestone = input.milestone, input.kind == .study, input.minutes < 25, milestone.item.minutes * 3 > input.minutes * 2, !input.off.contains(.milestone) { return Decision(steps: [milestone], breaks: []) }
+        if var milestone = input.milestone, input.kind == .study, input.minutes < 25, milestone.item.minutes * 3 > input.minutes * 2, !input.off.contains(.milestone) {
+            milestone.rule = DayRule.milestone.rawValue
+            return Decision(steps: [milestone], breaks: [])
+        }
         let (slots, breaks) = Self.slots(input)
         var builder = Builder(input, goal: max(5, input.minutes) - breaks.reduce(0, +))
         for slot in slots { builder.fill(slot) }
@@ -88,7 +91,7 @@ enum DayPlanner {
         var steps = builder.ordered()
         // After the first step: by then the learner is awake, and nothing of today has been taught yet.
         if let first = steps.first, let surprise = builder.judge.take(.surprise)?.step {
-            steps.insert(DayStep(item: surprise.item, reason: surprise.reason, block: first.block), at: 1)
+            steps.insert(DayStep(item: surprise.item, reason: surprise.reason, block: first.block, rule: surprise.rule), at: 1)
         }
         return Decision(steps: steps, breaks: breaks, passedOver: builder.judge.passedOver)
     }
@@ -205,6 +208,8 @@ enum DayPlanner {
             var result: [DayClaim] = []
             func ask(_ rule: DayRule, _ step: DayStep, _ places: Set<PlanRules.Role>, whole: Bool = false) {
                 guard !input.rejected.contains(step.id), !taken.contains(step.id) else { return }
+                var step = step
+                step.rule = rule.rawValue
                 result.append(DayClaim(rule: rule, step: step, places: places, isWhole: whole))
             }
             if isStudy {
@@ -260,13 +265,13 @@ enum DayPlanner {
         var total: Int { steps.reduce(0) { $0 + $1.item.minutes } }
         private var light: Bool { input.kind == .review }
 
-        mutating func add(_ item: StudyItem, _ reason: StepReason, block: Int) {
+        mutating func add(_ item: StudyItem, _ reason: StepReason, block: Int, rule: DayRule? = nil) {
             guard !taken.contains(item.key) else { return }
             taken.insert(item.key)
             kinds[item.kind, default: 0] += 1
             // A lesson on the path teaches every skill, so it takes no one's share: rules and writing still take turns.
             if item.kind != .lesson { given[item.skill, default: 0] += Double(item.minutes) }
-            steps.append(DayStep(item: item, reason: reason, block: block))
+            steps.append(DayStep(item: item, reason: reason, block: block, rule: rule?.rawValue))
         }
 
         mutating func fill(_ slot: PlanRules.Slot) {
@@ -282,7 +287,7 @@ enum DayPlanner {
             case .recheck:
                 var left = slot.minutes
                 while left >= 3, let claim = judge.next(for: .recheck, where: { $0.step.item.minutes <= max(5, left + 2) }) {
-                    add(claim.step.item, claim.step.reason, block: slot.block)
+                    add(claim.step.item, claim.step.reason, block: slot.block, rule: claim.rule)
                     left -= claim.step.item.minutes
                 }
             case .words:
@@ -330,7 +335,7 @@ enum DayPlanner {
             while let claim = judge.next(for: slot.role, where: { claim in
                 claim.rule == .root ? claim.step.item.minutes <= left + 4 : more > 0 && claim.step.item.minutes * 2 <= left + 2
             }) {
-                add(claim.step.item, claim.step.reason, block: slot.block)
+                add(claim.step.item, claim.step.reason, block: slot.block, rule: claim.rule)
                 left -= claim.step.item.minutes
                 if claim.rule == .root { break }
                 more -= 1
@@ -356,7 +361,7 @@ enum DayPlanner {
                 [.milestone, .halfLesson, .lesson, .root, .made].contains(claim.rule) || claim.step.item.minutes <= slot.minutes + 4
             }) else { takeLessons(slot, slot.minutes); return }
             if [.lesson, .halfLesson].contains(claim.rule) { takeLessons(slot, slot.minutes); return }
-            add(claim.step.item, claim.step.reason, block: slot.block)
+            add(claim.step.item, claim.step.reason, block: slot.block, rule: claim.rule)
             // Today is already something else than a lesson.
             judge.satisfy(.breadth)
             // If the unit turns out to be known, its lessons are not needed.
@@ -371,10 +376,10 @@ enum DayPlanner {
             while let lesson = lessons.first, first || left >= lesson.minutes * 3 / 4 {
                 lessons.removeFirst()
                 if first, lesson.part == nil, slot.minutes < lesson.minutes * 3 / 4 {
-                    add(lesson.firstHalf, StepReason(kind: .firstHalf), block: slot.block)
+                    add(lesson.firstHalf, StepReason(kind: .firstHalf), block: slot.block, rule: .lesson)
                     return
                 }
-                add(lesson, StepReason(kind: lesson.part == 2 ? .secondHalf : .nextLesson), block: slot.block)
+                add(lesson, StepReason(kind: lesson.part == 2 ? .secondHalf : .nextLesson), block: slot.block, rule: lesson.part == 2 ? .halfLesson : .lesson)
                 left -= lesson.minutes
                 first = false
             }
@@ -387,7 +392,7 @@ enum DayPlanner {
             while left >= 3, let claim = judge.next(for: .mistakes, where: { $0.rule != .root || $0.step.item.minutes <= left + 4 }) {
                 var item = claim.step.item
                 if claim.rule != .root { item.minutes = min(8, max(4, left)) }
-                add(item, claim.step.reason, block: slot.block)
+                add(item, claim.step.reason, block: slot.block, rule: claim.rule)
                 left -= item.minutes
             }
         }
@@ -488,7 +493,7 @@ enum DayPlanner {
             let limit = goal + max(2, goal / 10)
             if total > limit, goal <= 40, let index = steps.firstIndex(where: { $0.item.kind == .lesson && $0.item.part == nil && $0.item.minutes >= 8 }) {
                 let lesson = steps[index].item
-                steps[index] = DayStep(item: lesson.firstHalf, reason: StepReason(kind: .firstHalf), block: steps[index].block)
+                steps[index] = DayStep(item: lesson.firstHalf, reason: StepReason(kind: .firstHalf), block: steps[index].block, rule: steps[index].rule)
             }
             while total > limit {
                 let floor = goal * 4 / 5
@@ -634,7 +639,7 @@ enum DayPlanner {
         let kinds = Set(finished.map(\.item.kind))
         let spoke = !kinds.isDisjoint(with: speech)
         let rest = left < 2 ? [] : self.plan(input).steps.filter { !kinds.contains($0.item.kind) && !(spoke && $0.item.kind == .say) }
-        result.steps = (finished + rest).map { DayStep(item: $0.item, reason: $0.reason, block: 0) }
+        result.steps = (finished + rest).map { DayStep(item: $0.item, reason: $0.reason, block: 0, rule: $0.rule) }
         result.updatedAt = .now
         return result
     }

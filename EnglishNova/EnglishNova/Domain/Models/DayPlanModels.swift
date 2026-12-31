@@ -66,6 +66,8 @@ struct DayStep: Codable, Hashable, Identifiable {
     var reason: StepReason
     /// Long days are divided, with a rest between one block and the next.
     var block: Int
+    /// The rule that gave it its place (`DayRule`). Nil: chosen from the library.
+    var rule: String?
     var id: String { item.key }
 }
 
@@ -117,6 +119,10 @@ struct DayPlan: Codable, Equatable {
     var eased: Bool?
     /// Rules that wanted a place in it and got none (`DayRule`).
     var passedOver: [String]?
+    /// Minutes that steps really took, by their id.
+    var took: [String: Double]?
+    /// What the planner knew when it made the day.
+    var facts: DayFacts?
     var updatedAt = Date.now
 
     var isExam: Bool { steps.contains { $0.item.kind == .exam } }
@@ -152,10 +158,29 @@ struct DayPlan: Codable, Equatable {
         result.rested = rested.union(other.rested)
         result.rejected = rejected.union(other.rejected)
         result.feedback = result.feedback ?? feedback ?? other.feedback
+        result.took = (other.took ?? [:]).merging(took ?? [:]) { max($0, $1) }
+        if result.took?.isEmpty == true { result.took = nil }
         result.eased = eased == true || other.eased == true ? true : nil
         result.updatedAt = max(updatedAt, other.updatedAt)
         return result
     }
+}
+
+/// The numbers a day was made from. Kept with it, so that a strange day can be explained later instead of guessed at.
+struct DayFacts: Codable, Equatable {
+    var minutes: Int
+    var load: Int
+    var due: Int
+    var newWords: Int
+    var openMistakes: Int
+    var checks: Int
+    /// The learner's forgetting against the usual one.
+    var memory: Double
+    var targets: [String]
+    var levels: [String: String]
+    var weights: [String: Double]
+    var waited: [String: Int]
+    var coach: Bool
 }
 
 /// How the last weeks went. The days ahead follow it.

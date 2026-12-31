@@ -325,7 +325,7 @@ struct EchoShadowingView: View {
         busy = true
         let clip = await NaturalVoiceStore.shared.clipForPlayback(text: line.text, voice: line.voice, style: "dialogue")
         busy = false
-        guard let clip, let audio = try? AVAudioPlayer(contentsOf: clip.file) else {
+        guard let clip, let audio = try? AVAudioPlayer(contentsOf: clip) else {
             problem = LE("يحتاج الصوت إلى الإنترنت أول مرة. حاول والاتصال متاح.", "The voice needs the internet the first time. Try again when online.")
             return
         }

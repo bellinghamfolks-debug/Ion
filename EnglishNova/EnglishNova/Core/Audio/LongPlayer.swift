@@ -46,7 +46,7 @@ final class LongPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, AVSpe
     /// Identifies what is loaded, so a screen knows whether the player is playing *its* piece.
     @Published private(set) var sourceID = ""
     @Published private(set) var lastAnswer: (right: Bool, heard: String)?
-    @Published var rate: Float = 1 { didSet { clip?.rate = rate * clipSpeed; UserDefaults.standard.set(rate, forKey: "long.rate"); updateNowPlaying() } }
+    @Published var rate: Float = 1 { didSet { clip?.rate = rate; UserDefaults.standard.set(rate, forKey: "long.rate"); updateNowPlaying() } }
     @Published var noise: Noise = .off { didSet { if isPlaying { startBackground() } } }
 
     private(set) var steps: [Step] = []
@@ -54,11 +54,7 @@ final class LongPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, AVSpe
     /// Called when everything was heard to the end.
     var onFinish: (() -> Void)?
 
-    /// True while the phone's own voice reads, because no recording could be had.
-    @Published private(set) var usesPhoneVoice = false
-
     private var clip: AVAudioPlayer?
-    private var clipSpeed: Float = 1
     private var background: [AVAudioPlayer] = []
     private let synthesizer = AVSpeechSynthesizer()
     private let ears = VoiceAnswer()
@@ -92,7 +88,6 @@ final class LongPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, AVSpe
         self.sourceID = sourceID
         usesMicrophone = steps.contains { if case .answer = $0.kind { return true } else { return false } }
         lastAnswer = nil
-        usesPhoneVoice = false
         guard takeAudio() else { return }
         isPlaying = true
         isPaused = false
@@ -233,7 +228,7 @@ final class LongPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, AVSpe
     }
 
     private func speak(_ text: String, voice: String, style: String) async {
-        var file: NaturalClip?
+        var file: URL?
         if NaturalVoicePreferences.isEnabled {
             file = await NaturalVoiceStore.shared.clipForPlayback(text: text, voice: voice, style: style)
         }
@@ -241,19 +236,16 @@ final class LongPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, AVSpe
         let speed = slowOnce ? min(rate, 0.75) : rate
         await withCheckedContinuation { (waiting: CheckedContinuation<Void, Never>) in
             continuation = waiting
-            if let file, let audio = try? AVAudioPlayer(contentsOf: file.file) {
-                usesPhoneVoice = false
-                clipSpeed = file.speed
+            if let file, let audio = try? AVAudioPlayer(contentsOf: file) {
                 audio.delegate = self
                 audio.enableRate = true
-                audio.rate = speed * file.speed
+                audio.rate = speed
                 clip = audio
                 if isPaused { audio.prepareToPlay() } else if !audio.play() { finishStep() }
             } else {
                 clip = nil
-                if NaturalVoicePreferences.isEnabled { usesPhoneVoice = true }
                 let utterance = AVSpeechUtterance(string: text)
-                utterance.voice = TextToSpeechService.phoneVoice(forServerVoice: voice)
+                utterance.voice = TextToSpeechService.preferredVoice(for: NaturalVoicePreferences.locale(forVoice: voice))
                 utterance.rate = min(0.6, max(0.3, (style == "slow" ? 0.38 : 0.47) * speed))
                 synthesizer.speak(utterance)
                 if isPaused { synthesizer.pauseSpeaking(at: .immediate) }

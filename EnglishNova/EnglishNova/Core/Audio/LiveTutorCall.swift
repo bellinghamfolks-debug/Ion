@@ -573,8 +573,6 @@ final class LiveTutorCall: ObservableObject {
         case "invalid_session": return LE("سجّل الدخول من صفحة الحساب لتتصل بالمدرّس.", "Sign in on the Account page to call your tutor.")
         case "call_in_progress": return LE("لديك مكالمة جارية بالفعل.", "You already have a call in progress.")
         case "ai_daily_limit": return LE("انتهى رصيد اليوم من مكالمات المدرّس. يتجدد غدًا.", "Today's tutor calls are used up. They renew tomorrow.")
-        case "ai_paused": return LE("المدرّس متوقف مؤقتًا من جهة الخادم. دروسك وتمارينك تعمل كلها، وتستطيع التدرب على الكلام من تبويب «التدريب».",
-                                    "The tutor is paused on the server for now. All your lessons and exercises work, and you can practise speaking from the Practice tab.")
         default: return LE("تعذر بدء المكالمة الآن. حاول بعد قليل.", "The call could not start right now. Please try again shortly.")
         }
     }

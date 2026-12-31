@@ -10,7 +10,6 @@ struct VoiceSettingsView: View {
     @AppStorage(NaturalVoicePreferences.enabledKey) private var naturalEnabled = true
     @AppStorage(NaturalVoicePreferences.genderKey) private var naturalGender = "female"
     @State private var cacheSize: Int64 = 0
-    @State private var serverPaused = false
 
     private var language: String { settings.accentVariant.localeIdentifier }
 
@@ -26,12 +25,6 @@ struct VoiceSettingsView: View {
 
             Section {
                 Toggle(LE("الأصوات الطبيعية", "Natural voices"), isOn: $naturalEnabled)
-                if naturalEnabled, serverPaused {
-                    Label(LE("تسجيل أصوات جديدة متوقف مؤقتًا في الخادم. ما سُجّل من قبل يعمل كالعادة، وما لم يُسجّل تسمعه بصوت جوالك حتى يعود.",
-                             "Making new voices is paused on the server for now. Everything recorded before works as usual; the rest uses your phone's voice until it is back."),
-                          systemImage: "pause.circle.fill")
-                        .font(.subheadline)
-                }
                 if naturalEnabled {
                     Picker(LE("نوع الصوت", "Voice type"), selection: $naturalGender) {
                         Text(LE("نسائي", "Female")).tag("female")
@@ -56,13 +49,10 @@ struct VoiceSettingsView: View {
             } header: {
                 Text(LE("صوت بشري طبيعي", "Natural human voice"))
             } footer: {
-                Text(LE("تُنطق الكلمات والجمل بصوت بشري طبيعي عالي الجودة، وتُحفظ على جهازك بعد أول تشغيل فتعمل بدون إنترنت. إذا لم يتوفر الصوت المطلوب نستخدم أقرب صوت بشري مسجّل للجملة نفسها، وإن لم يوجد فصوت جهازك المختار بالأسفل.",
-                        "Words and sentences are spoken by a high-quality natural human voice and saved on your device after the first play, so they work offline. When the exact one is not available, the closest human recording of the same sentence is used, and only then your device voice below."))
+                Text(LE("تُنطق الكلمات والجمل بصوت بشري طبيعي عالي الجودة، وتُحفظ على جهازك بعد أول تشغيل فتعمل بدون إنترنت. إذا لم يتوفر الصوت الطبيعي يُستخدم صوت جهازك المختار بالأسفل.",
+                        "Words and sentences are spoken by a high-quality natural human voice and saved on your device after the first play, so they work offline. When it is not available, your device voice below is used."))
             }
-            .task {
-                cacheSize = await NaturalVoiceStore.shared.cacheSize()
-                serverPaused = await NaturalVoiceStore.shared.serverPaused
-            }
+            .task { cacheSize = await NaturalVoiceStore.shared.cacheSize() }
 
             if TextToSpeechService.hasOnlyBasicVoices(for: language) {
                 Section {

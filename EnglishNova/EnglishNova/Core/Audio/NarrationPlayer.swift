@@ -93,22 +93,20 @@ final class NarrationPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate, 
     }
 
     private func speak(_ line: Line) async {
-        var file: NaturalClip?
+        var file: URL?
         if NaturalVoicePreferences.isEnabled {
             // Waits long enough for a new clip to be made; the phone's voice is only a last resort.
             file = await NaturalVoiceStore.shared.clipForPlayback(text: line.text, voice: line.voice, style: line.style)
         }
         await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
             finishLine = continuation
-            if let file, let audio = try? AVAudioPlayer(contentsOf: file.file) {
+            if let file, let audio = try? AVAudioPlayer(contentsOf: file) {
                 audio.delegate = self
-                audio.enableRate = true
-                audio.rate = file.speed
                 player = audio
                 if !audio.play() { resumeLine() }
             } else {
                 let utterance = AVSpeechUtterance(string: line.text)
-                utterance.voice = TextToSpeechService.phoneVoice(forServerVoice: line.voice)
+                utterance.voice = TextToSpeechService.preferredVoice(for: NaturalVoicePreferences.locale(forVoice: line.voice))
                 utterance.rate = line.style == "slow" ? 0.38 : 0.47
                 synthesizer.speak(utterance)
             }

@@ -49,14 +49,12 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
         }
     }
 
-    private func playNatural(_ clip: NaturalClip) -> Bool {
+    private func playNatural(_ file: URL) -> Bool {
         let session = AVAudioSession.sharedInstance()
         try? session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
         try? session.setActive(true, options: [])
-        guard let player = try? AVAudioPlayer(contentsOf: clip.file) else { return false }
+        guard let player = try? AVAudioPlayer(contentsOf: file) else { return false }
         player.delegate = self
-        player.enableRate = true
-        player.rate = clip.speed
         player.prepareToPlay()
         guard player.play() else { return false }
         self.player = player
@@ -104,7 +102,6 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
         let name: String
         let language: String
         let quality: AVSpeechSynthesisVoiceQuality
-        var gender: AVSpeechSynthesisVoiceGender = .unspecified
 
         var qualityRank: Int {
             switch quality {
@@ -117,10 +114,13 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
 
     nonisolated static func preferenceKey(for language: String) -> String { "tts.voice.\(language)" }
 
-    /// English voices for a locale, best quality first.
+    /// English voices for a locale, best quality first. Novelty and Personal
+    /// Voices are excluded: they are hard to understand for learners.
     nonisolated static func voices(for language: String) -> [VoiceOption] {
-        InstalledVoices.shared.all
+        AVSpeechSynthesisVoice.speechVoices()
             .filter { $0.language == language }
+            .filter { !$0.voiceTraits.contains(.isNoveltyVoice) && !$0.voiceTraits.contains(.isPersonalVoice) }
+            .map { VoiceOption(id: $0.identifier, name: $0.name, language: $0.language, quality: $0.quality) }
             .sorted { lhs, rhs in
                 lhs.qualityRank != rhs.qualityRank ? lhs.qualityRank > rhs.qualityRank : lhs.name < rhs.name
             }
@@ -136,34 +136,6 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
             return voice
         }
         return AVSpeechSynthesisVoice(language: language)
-    }
-
-    /// The phone's voice that stands in for a speaker when no recording can be had: a man stays a man, a woman a woman,
-    /// and two speakers in one conversation get two voices when the phone has them.
-    nonisolated static func stand(in options: [VoiceOption], for serverVoice: String) -> VoiceOption? {
-        let women = ["us-female", "uk-female", "young-female", "au-female", "sc-female"]
-        let men = ["us-male", "uk-male", "young-male", "narrator", "au-male", "in-male"]
-        let speakers = men.contains(serverVoice) ? men : women
-        let locale = NaturalVoicePreferences.locale(forVoice: serverVoice)
-        let gender: AVSpeechSynthesisVoiceGender = men.contains(serverVoice) ? .male : .female
-        let same = options.filter { $0.gender == gender && $0.language.hasPrefix("en") }
-        // A clear voice in another accent is better than a robotic one in the right accent.
-        let best = same.map(\.qualityRank).max() ?? 0
-        let clear = same.filter { $0.qualityRank == best || ($0.qualityRank > 1 && best > 1) }.sorted { ($0.qualityRank, $1.id) > ($1.qualityRank, $0.id) }
-        let local = clear.filter { $0.language == locale }
-        let choices = local.isEmpty ? clear : local
-        guard !choices.isEmpty else { return nil }
-        // Speakers who share an accent take different voices.
-        let rivals = local.isEmpty ? speakers : speakers.filter { NaturalVoicePreferences.locale(forVoice: $0) == locale }
-        return choices[(rivals.firstIndex(of: serverVoice) ?? 0) % choices.count]
-    }
-
-    nonisolated static func phoneVoice(forServerVoice voice: String) -> AVSpeechSynthesisVoice? {
-        let locale = NaturalVoicePreferences.locale(forVoice: voice)
-        // The learner's own voice follows their choice in Settings.
-        if voice != NaturalVoicePreferences.voice(for: locale), voice != "arabic-guide",
-           let option = stand(in: InstalledVoices.shared.all, for: voice), let found = AVSpeechSynthesisVoice(identifier: option.id) { return found }
-        return preferredVoice(for: locale)
     }
 
     /// True when only the basic compact voice is installed for the locale.
@@ -208,34 +180,5 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
         Task { @MainActor in self.isSpeaking = false }
-    }
-}
-
-/// The phone's voices, read once: asking iOS for the list takes long enough to stop the screen for a moment.
-/// Novelty and Personal Voices are excluded: they are hard to understand for learners.
-final class InstalledVoices: @unchecked Sendable {
-    static let shared = InstalledVoices()
-    private let lock = NSLock()
-    private var saved: [TextToSpeechService.VoiceOption]?
-
-    private init() {
-        NotificationCenter.default.addObserver(forName: AVSpeechSynthesizer.availableVoicesDidChangeNotification, object: nil, queue: nil) { [weak self] _ in
-            guard let self else { return }
-            self.lock.lock()
-            self.saved = nil
-            self.lock.unlock()
-        }
-    }
-
-    var all: [TextToSpeechService.VoiceOption] {
-        lock.lock()
-        defer { lock.unlock() }
-        if let saved { return saved }
-        let list = AVSpeechSynthesisVoice.speechVoices()
-            .filter { !$0.voiceTraits.contains(.isNoveltyVoice) && !$0.voiceTraits.contains(.isPersonalVoice) }
-            .map { TextToSpeechService.VoiceOption(id: $0.identifier, name: $0.name, language: $0.language, quality: $0.quality, gender: $0.gender) }
-        // An empty list right after the phone starts is not kept.
-        if !list.isEmpty { saved = list }
-        return list
     }
 }

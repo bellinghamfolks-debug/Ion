@@ -124,10 +124,6 @@ struct PieceView: View {
                     .accessibilityLabel(LE("موضع الاستماع", "Position"))
                     .accessibilityValue(LfE("الجملة %@ من %@", "Sentence %@ of %@", "\(line + 1)", "\(piece.lines.count)"))
             }
-            if isMine, player.usesPhoneVoice {
-                Text(LE("تسمع الآن صوت جوالك، لأن الصوت البشري لهذا المقطع غير متاح في هذه اللحظة.", "You are hearing your phone's voice: the human voice for this piece isn't available right now."))
-                    .font(.footnote).foregroundStyle(.secondary)
-            }
             Picker(LE("السرعة", "Speed"), selection: $player.rate) {
                 Text(LE("بطيئة جدًا", "Very slow")).tag(Float(0.7))
                 Text(LE("بطيئة", "Slow")).tag(Float(0.85))

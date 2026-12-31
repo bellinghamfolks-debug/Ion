@@ -122,7 +122,7 @@ struct CertificateLevel: Decodable, Equatable, Identifiable {
 }
 
 enum LearningServiceError: Error, Equatable {
-    case signedOut, limit, notFound, full, tooMany, notReady, tooShort, paused, unavailable
+    case signedOut, limit, notFound, full, tooMany, notReady, tooShort, unavailable
 
     var message: String {
         switch self {
@@ -133,7 +133,6 @@ enum LearningServiceError: Error, Equatable {
         case .tooMany: return LE("أنت في خمس مجموعات، وهو الحد الأعلى.", "You are already in five groups, the maximum.")
         case .notReady: return LE("لم تكتمل دروس هذا المستوى بعد، أو لم تُزامن تقدّمك.", "This level isn't finished yet, or your progress hasn't been synced.")
         case .tooShort: return LE("النص أو التسجيل قصير جدًا.", "The text or recording is too short.")
-        case .paused: return LE("هذه الميزة متوقفة مؤقتًا من جهة الخادم، وليست المشكلة من جهازك. بقية التطبيق يعمل كالعادة.", "This feature is paused on the server for now; nothing is wrong with your phone. The rest of the app works as usual.")
         case .unavailable: return LE("تعذر الوصول إلى الخدمة الآن. تحقق من الإنترنت ثم حاول.", "The service can't be reached right now. Check your connection and try again.")
         }
     }
@@ -233,7 +232,6 @@ final class LearningService {
         case 409:
             if message.contains("group_full") { return .full }
             return message.contains("too_many") ? .tooMany : .notReady
-        case 503 where message.contains("ai_paused"): return .paused
         case 400 where message.contains("too_short"): return .tooShort
         default: return .unavailable
         }

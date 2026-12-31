@@ -192,7 +192,6 @@ enum AIStudioError: LocalizedError {
     case dailyLimit
     case dailyCapacity
     case unavailable
-    case paused
     case progressNotSynced
     case underlying(String)
 
@@ -205,8 +204,6 @@ enum AIStudioError: LocalizedError {
         case .dailyCapacity: return LE("المساعد الذكي مشغول جدًا اليوم. جرّب لاحقًا، والتعلّم المحلي متاح دائمًا.",
                                         "The AI assistant is at today's capacity. Try again later; offline learning is always available.")
         case .unavailable: return "المدرّب الذكي غير متاح حاليًا، ويمكنك متابعة التعلّم محليًا."
-        case .paused: return LE("المساعد الذكي متوقف مؤقتًا من جهة الخادم، وليست المشكلة من جهازك. دروسك وتمارينك تعمل كلها.",
-                                "The AI assistant is paused on the server for now; nothing is wrong with your phone. All your lessons and exercises work.")
         case .progressNotSynced: return "يحتاج الموجز الذكي إلى مزامنة تقدّمك أولًا."
         case .underlying(let message): return message
         }
@@ -327,7 +324,6 @@ struct AIStudioService {
             case 429 where message.contains("ai_daily_limit"): return .dailyLimit
             case 503 where message.contains("ai_daily_capacity"): return .dailyCapacity
             case 429: return .rateLimited
-            case 503 where message.contains("ai_paused"): return .paused
             case 502, 503, 504: return .unavailable
             default: break
             }

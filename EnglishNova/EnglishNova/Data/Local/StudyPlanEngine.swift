@@ -61,6 +61,7 @@ enum StudyPlanEngine {
         var push: [AdvancedSkillDomain: Double] = [:]
         /// Skills whose practice is above or below the learner's level.
         var levels: [AdvancedSkillDomain: CEFRLevel] = [:]
+        var off: Set<DayRule> = []
     }
 
     static let skills: [AdvancedSkillDomain] = [.listening, .speaking, .reading, .writing, .grammar, .vocabulary]
@@ -99,8 +100,10 @@ enum StudyPlanEngine {
             let own = input.levels[item.skill] ?? input.level
             let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > own.rawValue } ?? own : own
             let started = DelayedMastery.stage(item.resultID, in: states, now: input.now) == .learning
-            return [wanted[item.key] ?? (first.contains(item.id) ? 20 : 99), distance(item.level, aim), tired.contains(item.kind.rawValue) ? 1 : 0, kinds[item.kind] ?? 0,
-                    ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count, started ? 0 : 1, -min(item.returning, 9), position]
+            func on(_ rule: DayRule, _ value: Int) -> Int { input.off.contains(rule) ? 0 : value }
+            // In the order of `DayRule`: the first one that tells two candidates apart decides.
+            return [wanted[item.key] ?? (first.contains(item.id) ? 20 : 99), on(.level, distance(item.level, aim)), tired.contains(item.kind.rawValue) ? 1 : 0, on(.balance, kinds[item.kind] ?? 0),
+                    on(.rotation, ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count), on(.continuing, started ? 0 : 1), on(.ownWords, -min(item.returning, 9)), position]
         }
         return open.enumerated().map { (key: key($0.offset, $0.element), item: $0.element) }.min { $0.key.lexicographicallyPrecedes($1.key) }?.item
     }
@@ -241,19 +244,7 @@ enum StudyPlanEngine {
                 items.append(StudyItem(id: unit.id, kind: .unitTest, skill: .vocabulary, level: level.level.rawValue, title: unit.titleEn, titleAr: unit.titleAr, minutes: 8))
             }
         }
-        return inTurns(items, states: progress.knowledgeStates, now: now)
-    }
-
-    /// Finished lessons come back so often that, first in the line, they would leave no day for anything else. So second checks, old rules,
-    /// lesson reviews and unit tests take turns, and another of them leads every day.
-    static func inTurns(_ items: [StudyItem], states: [String: KnowledgeState], now: Date) -> [StudyItem] {
-        func isOld(_ item: StudyItem) -> Bool { DelayedMastery.stage(item.checkedID, in: states, now: now) == .recheck }
-        let checks = items.filter { [.check, .unitCheck].contains($0.kind) }
-        var lines = [checks.filter { !isOld($0) }, items.filter { $0.kind == .lessonReview }, checks.filter(isOld), items.filter { $0.kind == .unitTest }].filter { !$0.isEmpty }
-        guard !lines.isEmpty else { return [] }
-        let start = (Calendar.current.ordinality(of: .day, in: .era, for: now) ?? 0) % lines.count
-        lines = Array(lines[start...] + lines[..<start])
-        return (0..<(lines.map(\.count).max() ?? 0)).flatMap { place in lines.compactMap { $0.indices.contains(place) ? $0[place] : nil } }
+        return items
     }
 }
 

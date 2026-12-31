@@ -163,9 +163,13 @@ final class DayPlanStore: ObservableObject {
             let exam = LearningPlanner.makePlan(catalog: facts.catalog, progress: facts.progress, dueCards: facts.due, level: level, targetMinutes: goal,
                                                 reducePressure: false, studyMode: .exam, pathway: .academicIELTS, date: now)
             (plan.steps, plan.breaks) = Self.examSteps(exam, input: input)
-            plan.steps = DayPlanner.joined(plan.steps, input)
+            let decision = DayPlanner.exam(plan.steps, input)
+            plan.steps = decision.steps
+            plan.passedOver = decision.passedOver.map(\.rawValue)
         } else {
-            (plan.steps, plan.breaks) = DayPlanner.plan(input)
+            let decision = DayPlanner.decide(input)
+            (plan.steps, plan.breaks) = (decision.steps, decision.breaks)
+            plan.passedOver = decision.passedOver.map(\.rawValue)
         }
         plan.coach = CoachGuideStore.shared.current?.stamp
         return plan
@@ -182,6 +186,7 @@ final class DayPlanStore: ObservableObject {
         input.goal = container.settings.selectedLearningPathway
         input.rules = PlanRulesStore.current(defaults)
         input.load = memory.load
+        input.waited = memory.waited(before: Self.dayKey(now))
         input.coach = CoachGuideStore.shared.current
         if kind == .study { input.milestone = place(container, facts, now: now).step }
         let words = reviewLoad(facts, minutes: Self.reviewMinutes(input), goal: minutes, kind: kind, now: now)
@@ -515,7 +520,7 @@ final class DayPlanStore: ObservableObject {
         let results = progress.practiceSessions.filter { Self.dayKey($0.createdAt) == plan.day }.map(\.score)
         let done = plan.steps.filter { plan.done.contains($0.id) }
         return PlanMemory.Day(day: plan.day, kind: plan.kind, steps: plan.steps.count, done: done.count, feedback: plan.feedback,
-                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted())
+                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted(), passedOver: plan.passedOver)
     }
 
     /// What the learner's other devices need in order to show the same day.

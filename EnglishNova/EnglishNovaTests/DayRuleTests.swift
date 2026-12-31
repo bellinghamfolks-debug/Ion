@@ -1,0 +1,130 @@
+import XCTest
+@testable import EnglishNova
+
+/// Keeps the rules of the day few, alive and out of each other's way. Read `DayRules.swift` before changing a number here.
+final class DayRuleTests: XCTestCase {
+    private func day(_ offset: Int) -> Date { Date(timeIntervalSince1970: 1_790_000_000 + Double(offset) * 86_400) }
+
+    private func item(_ id: String, _ kind: StudyItem.Kind, _ skill: AdvancedSkillDomain, _ minutes: Int, level: String = "A2") -> StudyItem {
+        StudyItem(id: id, kind: kind, skill: skill, level: level, title: id, titleAr: id, minutes: minutes)
+    }
+
+    private let kinds: [(StudyItem.Kind, AdvancedSkillDomain, Int)] = [
+        (.episode, .listening, 9), (.situation, .listening, 7), (.article, .reading, 9), (.story, .reading, 8), (.mission, .speaking, 12), (.drill, .speaking, 8), (.career, .speaking, 10),
+        (.talk, .speaking, 4), (.writing, .writing, 15), (.produce, .writing, 14), (.grammar, .grammar, 15), (.contrast, .grammar, 7), (.words, .vocabulary, 6)]
+
+    /// A learner about whom every rule has something to say, for eight weeks.
+    private func weeks(_ minutes: Int, off: Set<DayRule> = []) -> (days: [[String]], longest: [DayRule: Int], asked: Set<DayRule>) {
+        var used: [String: Int] = [:], waited: [DayRule: Int] = [:], longest: [DayRule: Int] = [:], asked = Set<DayRule>(), days: [[String]] = [], yesterday = Set<String>()
+        var progress = UserProgressSnapshot()
+        for number in 0..<56 {
+            var input = DayPlanner.Input(minutes: minutes, level: .a2, progress: progress, dueWords: 20)
+            input.now = day(number)
+            input.off = off
+            input.waited = waited
+            input.goal = .careerEnglish
+            input.yesterday = yesterday
+            input.canCall = true
+            input.openMistakes = 5
+            input.weary = number % 14 < 7 ? ["episode", "contrast"] : []
+            input.targets = [LearningTarget(topic: .past, count: 4, since: day(0), successes: 0)]
+            input.lessons = (0..<5).map { index in
+                var lesson = item("lesson-\(number)-\(index)", .lesson, .grammar, 12)
+                if index == 0, number % 5 == 1 { lesson.part = 2; lesson.minutes = 6 }
+                return lesson
+            }
+            var library: [StudyItem] = []
+            for (kind, skill, length) in kinds {
+                for level in ["A1", "A2", "B1"] {
+                    for index in 0..<4 {
+                        var one = item("\(kind.rawValue)-\(level)-\(index)", kind, skill, length, level: level)
+                        if index == 2 { one.returning = 5 }
+                        if number - (used[one.key] ?? -99) > 12 { library.append(one) }
+                    }
+                }
+            }
+            library += ["g-a2-02", "g-a2-03"].map { item($0, .grammar, .grammar, 15) }.filter { number - (used[$0.key] ?? -99) > 12 }
+            library.append(item("made-1", .made, .grammar, 8))
+            input.library = library
+            input.coach = CoachGuide(studiedAt: ISO8601DateFormatter().string(from: day(number)), day: "", message: "", picks: [.init(key: "story:story-A2-3", reason: "r"), .init(key: "produce:produce-A2-3", reason: "r")])
+            // One of each kind of check stands in line every day.
+            let done = LibraryBookmarks.knowledgeID("old")
+            progress.knowledgeStates[done] = KnowledgeState(itemID: done, successes: 1, lastReviewedAt: day(-90))
+            progress.knowledgeStates[DelayedMastery.laterID(done)] = KnowledgeState(itemID: done, successes: 1, lastReviewedAt: day(-60))
+            for index in [1, 3] { let id = LibraryBookmarks.knowledgeID("article-A2-\(index)"); progress.knowledgeStates[id] = KnowledgeState(itemID: id, lapses: 1, lastReviewedAt: day(-9)) }
+            input.progress = progress
+            input.checks = [item("review-1", .lessonReview, .vocabulary, 5), item("new", .check, .grammar, 4), item("old", .check, .grammar, 4), item("unit", .unitTest, .vocabulary, 7)]
+            if number % 9 == 4 { input.root = DayStep(item: item("g-a1-01", .probe, .grammar, 4), reason: StepReason(kind: .probe), block: 0) }
+            if number % 10 == 6 { input.surprise = DayStep(item: item("surprise", .surprise, .vocabulary, 4), reason: StepReason(kind: .surprise), block: 0) }
+            if number % 28 == 20 { input.milestone = DayStep(item: item("A2", .project, .speaking, 10), reason: StepReason(kind: .project, count: 1), block: 0) }
+            let decision = DayPlanner.decide(input)
+            XCTAssertEqual(Set(decision.steps.map(\.id)).count, decision.steps.count, "\(minutes), day \(number)")
+            for step in decision.steps { used[step.id] = number }
+            yesterday = Set(decision.steps.map(\.item.kind.rawValue))
+            waited = Dictionary(uniqueKeysWithValues: decision.passedOver.map { ($0, (waited[$0] ?? 0) + 1) })
+            longest.merge(waited) { max($0, $1) }
+            asked.formUnion(decision.passedOver)
+            days.append(decision.steps.map(\.id))
+        }
+        return (days, longest, asked)
+    }
+
+    /// One in, one out. If this fails because of a new rule, look first for the rule it can replace or join.
+    func testTheRulesStayFew() {
+        XCTAssertLessThanOrEqual(DayRule.allCases.count, DayRule.limit)
+        for rule in DayRule.allCases { XCTAssertEqual(rule.power == .claim, rule.urgency.first > 0, "\(rule.rawValue): only what asks for a place has an urgency") }
+        XCTAssertEqual(DayRule.allCases.map(\.power.rawValue), DayRule.allCases.map(\.power.rawValue).sorted { a, b in ["claim", "order", "size"].firstIndex(of: a)! < ["claim", "order", "size"].firstIndex(of: b)! })
+    }
+
+    /// A rule that can be switched off without anybody noticing is only weight.
+    func testEveryRuleChangesSomething() {
+        let lengths = [10, 45, 60, 120, 240], usual = Dictionary(uniqueKeysWithValues: lengths.map { ($0, weeks($0).days) })
+        for rule in DayRule.allCases {
+            XCTAssertTrue(lengths.contains { weeks($0, off: [rule]).days != usual[$0] }, "\(rule.rawValue) changes nothing: remove it")
+        }
+    }
+
+    /// The fault that nobody saw for two versions: one rule always first, and another never heard.
+    func testNoRuleBlocksAnother() {
+        for minutes in [10, 15, 30, 45, 60, 90, 120, 240] {
+            let result = weeks(minutes)
+            for (rule, days) in result.longest { XCTAssertLessThanOrEqual(days, 24, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
+            let lessons = result.days.filter { $0.contains { $0.hasPrefix("lesson:") } }.count
+            XCTAssertGreaterThanOrEqual(lessons, 24, "\(minutes) minutes: the lessons still lead")
+        }
+    }
+
+    func testTheJudgeGivesPlacesByUrgencyAndPatience() {
+        func claim(_ rule: DayRule, _ id: String, _ places: Set<PlanRules.Role> = [.language]) -> DayClaim {
+            DayClaim(rule: rule, step: DayStep(item: item(id, .check, .grammar, 4), reason: StepReason(kind: .check), block: 0), places: places)
+        }
+        let claims = [claim(.lessonReview, "a"), claim(.lessonReview, "b"), claim(.recheck, "c"), claim(.secondCheck, "d"), claim(.root, "e", [.mistakes])]
+        var fresh = Judge(claims, waited: [:])
+        XCTAssertEqual(fresh.next(for: .language)?.rule, .secondCheck)
+        XCTAssertEqual(fresh.next(for: .language)?.rule, .lessonReview, "a tie is decided by the list")
+        XCTAssertEqual(fresh.next(for: .language)?.rule, .recheck, "a second step of the same rule waits for the others")
+        XCTAssertEqual(fresh.next(for: .language)?.step.item.id, "b")
+        XCTAssertNil(fresh.next(for: .language))
+        XCTAssertEqual(fresh.passedOver, [.root])
+        var patient = Judge(claims, waited: [.recheck: 3])
+        XCTAssertEqual(patient.next(for: .language)?.rule, .recheck)
+        var off = Judge(claims, waited: [:], off: [.secondCheck])
+        XCTAssertEqual(off.next(for: .language)?.rule, .lessonReview)
+        // The order in which engines were written makes no difference.
+        var turned = Judge(claims.reversed(), waited: [:])
+        XCTAssertEqual(turned.next(for: .language)?.rule, .secondCheck)
+        XCTAssertEqual(turned.next(for: .language)?.rule, .lessonReview)
+    }
+
+    func testWaitingIsCountedFromTheDaysThemselves() {
+        var memory = PlanMemory()
+        func add(_ key: String, _ passed: [DayRule], done: Int = 2) { memory.record(.init(day: key, kind: .study, steps: 3, done: done, passedOver: passed.map(\.rawValue))) }
+        add("2027-01-01", [.recheck, .made])
+        add("2027-01-02", [.recheck])
+        add("2027-01-03", [.recheck, .made])
+        add("2027-01-04", [], done: 0)
+        XCTAssertEqual(memory.waited(before: "2027-01-05"), [.recheck: 3, .made: 1])
+        XCTAssertEqual(memory.waited(before: "2027-01-02"), [.recheck: 1, .made: 1])
+        XCTAssertTrue(PlanMemory().waited(before: "2027-01-02").isEmpty)
+    }
+}

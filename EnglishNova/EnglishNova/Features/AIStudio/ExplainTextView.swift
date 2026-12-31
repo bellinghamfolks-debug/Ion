@@ -252,7 +252,7 @@ struct ExplainTextView: View {
 
 /// On-device text recognition with Vision (no network).
 enum TextRecognizer {
-    static func recognize(_ image: UIImage) async -> String {
+    static func recognize(_ image: UIImage, languages: [String] = ["en-US"]) async -> String {
         guard let cgImage = image.cgImage else { return "" }
         let orientation = CGImagePropertyOrientation(image.imageOrientation)
         return await Task.detached(priority: .userInitiated) {
@@ -261,7 +261,11 @@ enum TextRecognizer {
             let request = VNRecognizeTextRequest()
             request.recognitionLevel = .accurate
             request.usesLanguageCorrection = true
-            request.recognitionLanguages = ["en-US"]
+            // Arabic is read only by the newer systems.
+            let known = Set((try? request.supportedRecognitionLanguages()) ?? [])
+            let usable = languages.filter(known.contains)
+            request.recognitionLanguages = usable.isEmpty ? ["en-US"] : usable
+            if usable.count > 1 { request.automaticallyDetectsLanguage = true }
             do {
                 try VNImageRequestHandler(cgImage: cgImage, orientation: orientation).perform([request])
             } catch {

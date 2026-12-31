@@ -110,6 +110,7 @@ final class DayPlanStore: ObservableObject {
         guard let facts = await self.facts(container, now: now) else { failed = plan == nil; return }
         failed = false
         progress = facts.progress
+        Forgetting.save(Forgetting.factor(facts.cards.flatMap { $0.recalls ?? [] }), defaults)
         minutesToday = facts.progress.activity.filter { Calendar.current.isDate($0.date, inSameDayAs: now) }.reduce(0) { $0 + max(0, $1.minutes) }
         self.level = container.session.selectedLevel
         let settings = container.settings, today = Self.dayKey(now), goal = Self.goal(settings), level = container.session.selectedLevel.rawValue

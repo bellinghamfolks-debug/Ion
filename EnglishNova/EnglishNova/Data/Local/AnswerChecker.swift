@@ -182,7 +182,8 @@ enum WritingCheck {
 enum DelayedMastery {
     static let wait: TimeInterval = 3 * 86_400
     static let passMark = 0.7
-    /// After the second check the same thing is asked again after two weeks, six weeks, four months, then twice a year.
+    /// After the second check the same thing is asked again after two weeks, six weeks, four months, then twice a year: sooner for a learner
+    /// whose own results show that they forget faster, later for one who forgets more slowly.
     static let repeats: [Double] = [14, 45, 120, 180]
 
     enum Stage: Equatable {
@@ -199,11 +200,11 @@ enum DelayedMastery {
     /// A surprise question about it went wrong.
     static func slipID(_ id: String) -> String { "slip:" + id }
 
-    static func stage(_ id: String, in states: [String: KnowledgeState], now: Date = .now) -> Stage {
+    static func stage(_ id: String, in states: [String: KnowledgeState], now: Date = .now, factor: Double = Forgetting.current()) -> Stage {
         let later = states[laterID(id)]
         if let later, later.kept > 0, let last = later.lastReviewedAt {
             if let slip = states[slipID(id)]?.lastReviewedAt, slip > last { return .recheck }
-            return now.timeIntervalSince(last) >= repeats[min(later.kept, repeats.count) - 1] * 86_400 ? .recheck : .mastered
+            return now.timeIntervalSince(last) >= repeats[min(later.kept, repeats.count) - 1] * factor * 86_400 ? .recheck : .mastered
         }
         guard let first = states[id] else { return .new }
         guard first.successes > 0, let studied = first.lastReviewedAt else { return .learning }

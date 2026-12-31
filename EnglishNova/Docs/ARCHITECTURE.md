@@ -129,3 +129,4 @@
 - **التخطيط والحمل:** `DayPlanner` و`DayPlanStore` و`PlanMemory` (`pace` و`refused` و`share`)، و`RoadAhead` للأشهر.
 - **الانتقال:** `Journey.Place.isProven`.
 - **التقييم:** `AdaptivePlacementEngine` مع `PlacementSeen`، و`Surprise` (مفتاح `slip:` يقدّم موعد التأكد)، و`Proof`.
+- **الحساب:** `Estimation.swift` دوال نقية بلا اعتماد على غيرها، لذلك تُفحص أيضًا في `validate_core_semantics.sh`. `Belief` (BKT بتخمين 0.08 وزلّة 0.14)، و`Forgetting.factor` (الاحتمال الأعظم مع سحب نحو 1 عند قلة البيانات، بين 0.6 و1.6)، و`Recency` (نصف عمر عشرة أيام)، و`Budget` (حقيبة ظهر: خطوة واحدة من كل نوع). لم يُستعمل التعلّم المعزز: يحتاج بيانات لا يملكها متعلّم واحد.

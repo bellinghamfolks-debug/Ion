@@ -84,7 +84,7 @@ enum PracticeCatalog {
                      detail: LE("مكالمة صوتية أو محادثة مكتوبة، وتمارين مصنوعة لك", "A voice call or a written chat, and exercises made for you"),
                      icon: "phone.bubble.fill", tint: AppTheme.brand, kinds: [.mission, .talk, .career, .scenario, .activity], options: [
             option("live-call", LE("اتصل بمدرّسك", "Call your tutor"), LE("مكالمة مباشرة: يعرف مستواك ويتذكّرك، ويمكنك مقاطعته", "A live call: your tutor knows your level, remembers you, and you can interrupt"), "phone.bubble.fill", covers: ["me.call"]) { LiveTutorCallView() },
-            option("voice", LE("محادثة بالصوت", "Speak with the coach"), LE("جملة بعد جملة، مع ملاحظة على كل رد", "One sentence after another, with a note on each reply"), "waveform.badge.mic") { VoiceCoachView() },
+            option("voice", LE("محادثة بالصوت", "Voice conversation"), LE("جملة بعد جملة، مع ملاحظة على كل رد", "One sentence after another, with a note on each reply"), "waveform.badge.mic") { VoiceCoachView() },
             option("tutor", LE("محادثة مكتوبة", "Written chat"), LE("اكتب واسأل، والتصحيح فوري", "Write, ask, and get corrections at once"), "bubble.left.and.bubble.right.fill") { TutorView() },
             option("scenarios", L("مواقف محادثة"), LE("مطعم، مطار، عمل، وغيرها", "Restaurant, airport, work and more"), "person.2.wave.2.fill") { ConversationStudioView() },
             option("custom", LE("تمارين في موضوع تختاره", "Exercises on your own topic"), LE("اكتب الموضوع، أو خذها من أخطائك الأخيرة", "Type a topic, or take them from your latest mistakes"), "wand.and.stars") { AIExerciseView() },

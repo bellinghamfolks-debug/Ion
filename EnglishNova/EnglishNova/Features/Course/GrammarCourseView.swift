@@ -20,7 +20,8 @@ struct GrammarLessonView: View {
     @State private var quizScore: Double?
     @State private var stage: DelayedMastery.Stage = .new
     @State private var grade: KnowledgeGrade = .unseen
-    @State private var isUnsure = false
+    @State private var belief = 0.0
+    @State private var certainty = 0.0
 
     var body: some View {
         ScrollView {
@@ -28,7 +29,10 @@ struct GrammarLessonView: View {
                 CourseHeader(title: lesson.title, titleAr: lesson.titleAr, level: lesson.level)
                 if let label = DelayedMastery.label(stage) { Text(label).font(.subheadline.weight(.semibold)).foregroundStyle(AppTheme.accentTeal) }
                 if grade > .unseen {
-                    Text(LfE("درجة إتقانك %@ من 6: %@.", "Your mastery is %@ of 6: %@.", "\(grade.rawValue)", grade.title) + (isUnsure ? " " + LE("ما زلنا غير متأكدين، ونحتاج إجابات أكثر.", "We are not sure yet and need more answers.") : ""))
+                    Text(LfE("درجة إتقانك %@ من 6: %@.", "Your mastery is %@ of 6: %@.", "\(grade.rawValue)", grade.title) + " " + (certainty < 0.5
+                         ? LE("إجاباتك فيها قليلة، فلا نحكم بعد بثقة.", "There are few answers so far, so we can't judge with confidence yet.")
+                         : LfE("احتمال أنك تعرفها الآن %@٪، وثقتنا في هذا الحكم %@٪.", "The chance that you know it now is %@%, and we are %@% sure of that.",
+                               "\(Int((belief * 100).rounded()))", "\(Int((certainty * 100).rounded()))")))
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 if stage.isAsked {
@@ -84,7 +88,8 @@ struct GrammarLessonView: View {
         let states = await container.progressRepository.snapshot().knowledgeStates, id = LibraryBookmarks.knowledgeID(lesson.id)
         stage = DelayedMastery.stage(id, in: states)
         grade = KnowledgeGrade.of(id, in: states)
-        isUnsure = Certainty.of(states[DelayedMastery.laterID(id)] ?? states[id]).isLow
+        belief = Belief.ofRule(lesson.id, in: states)
+        certainty = Certainty.of(asked: [id, DelayedMastery.laterID(id), Diagnosis.probeID(lesson.id)].compactMap { states[$0] }).share
     }
 
     /// Writing the rule counts far more than recognising it.

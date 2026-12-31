@@ -20,6 +20,8 @@ struct RoadAhead: Equatable {
         let span: Span
         let kind: Kind
         let date: Date?
+        /// Under a pace somewhat slower than now. A single date would promise more than anyone can know.
+        var latest: Date?
         var id: String { "\(span.rawValue)-\(kind)" }
     }
 
@@ -43,10 +45,12 @@ struct RoadAhead: Equatable {
         let pace = isMeasured ? Double(recent) / weeks : planned(minutes: minutes, days: studied)
         var stops: [Stop] = []
         func after(_ days: Double) -> Date { now.addingTimeInterval(days * 86_400) }
-        func add(_ kind: Stop.Kind, in days: Double) {
+        // The pace itself is uncertain, the more so the fewer lessons it is taken from.
+        let doubt = 1 / max(1, Double(isMeasured ? recent : 4).squareRoot())
+        func add(_ kind: Stop.Kind, in days: Double, uncertain: Bool = true) {
             let span: Span = days <= 7 ? .week : (days <= 31 ? .month : .quarter)
             guard days <= 92 else { return }
-            stops.append(Stop(span: span, kind: kind, date: after(days)))
+            stops.append(Stop(span: span, kind: kind, date: after(days), latest: uncertain && days * doubt >= 4 ? after(days * (1 + min(0.6, doubt))) : nil))
         }
 
         let units = course?.units ?? [], left = units.flatMap(\.lessons).filter { !Journey.isOver($0, progress) }
@@ -83,7 +87,7 @@ struct RoadAhead: Equatable {
             }.count
             if count > 0 { stops.append(Stop(span: span, kind: .rules(count), date: nil)) }
         }
-        if let since = ProgressMeasure.daysSinceLast(progress, now: now) { add(.measure, in: Double(max(0, ProgressMeasure.interval - since))) }
+        if let since = ProgressMeasure.daysSinceLast(progress, now: now) { add(.measure, in: Double(max(0, ProgressMeasure.interval - since)), uncertain: false) }
         return RoadAhead(lessonsPerWeek: pace, isMeasured: isMeasured,
                          stops: stops.enumerated().sorted { ($0.element.span.rawValue, $0.element.date ?? .distantPast, $0.offset) < ($1.element.span.rawValue, $1.element.date ?? .distantPast, $1.offset) }.map(\.element))
     }

@@ -55,6 +55,12 @@ struct Certainty: Equatable {
         return make(right: state.successes, wrong: state.lapses, last: last, now: now)
     }
 
+    /// Everything that asked about the same thing, together.
+    static func of(asked states: [KnowledgeState], now: Date = .now) -> Certainty {
+        guard let last = states.compactMap(\.lastReviewedAt).max() else { return Certainty(share: 0) }
+        return make(right: states.reduce(0) { $0 + $1.successes }, wrong: states.reduce(0) { $0 + $1.lapses }, last: last, now: now)
+    }
+
     static func make(right: Int, wrong: Int, last: Date, now: Date) -> Certainty {
         let total = Double(right + wrong), agree = total == 0 ? 0 : Double(max(right, wrong)) / total
         let age = max(0, now.timeIntervalSince(last) / 86_400)
@@ -118,9 +124,9 @@ enum WordCheck {
     }
 
     /// The card after one side of it was asked. Not being able to write a word doesn't mean that reading it was forgotten.
-    static func reviewed(_ card: ReviewCard, facet: WordFacet, grade: ReviewGrade, right: Bool, now: Date = .now) -> ReviewCard {
+    static func reviewed(_ card: ReviewCard, facet: WordFacet, grade: ReviewGrade, right: Bool, now: Date = .now, factor: Double = 1) -> ReviewCard {
         let production = facet == .written || facet == .used
-        var result = AdaptiveReviewEngine.reviewed(card, grade: production && grade == .again ? .hard : grade, now: now)
+        var result = AdaptiveReviewEngine.reviewed(card, grade: production && grade == .again ? .hard : grade, now: now, factor: factor)
         if production, grade == .again {
             result.stabilityDays = max(0.5, card.stabilityDays * 0.7)
             result.repetitions = card.repetitions
@@ -161,6 +167,8 @@ struct Proof: Equatable {
     /// Words that can be recognised, and those that were also written or used.
     let recognised: Int
     let produced: Int
+    /// The learner's own memory against the usual one, once there is enough to say. 1.2: forgets a fifth more slowly.
+    var memory: Double?
 
     static func make(cards: [ReviewCard], progress: UserProgressSnapshot, mistakes: [LearningMistake], now: Date = .now) -> Proof {
         let recalls = cards.flatMap { $0.recalls ?? [] } + progress.knowledgeStates.values.flatMap { $0.recalls ?? [] }
@@ -175,7 +183,8 @@ struct Proof: Equatable {
                      fresh: Share(id: 0, right: checks.filter { $0.score >= DelayedMastery.passMark }.count, total: checks.count),
                      mistakesFound: history.found, mistakesSolved: history.solved,
                      hours: progress.activity.reduce(0) { $0 + max(0, $1.minutes) } / 60,
-                     recognised: grades.filter { $0 >= .understood }.count, produced: grades.filter { $0 >= .alone }.count)
+                     recognised: grades.filter { $0 >= .understood }.count, produced: grades.filter { $0 >= .alone }.count,
+                     memory: cards.reduce(0) { $0 + ($1.recalls ?? []).filter { $0.expected != nil }.count } >= Forgetting.enough ? Forgetting.factor(cards.flatMap { $0.recalls ?? [] }) : nil)
     }
 }
 
@@ -213,7 +222,7 @@ enum SkillLevels {
             var index = min(here + 1, max(here - 1, proven[skill].map(AdaptivePlacementEngine.index(of:)) ?? here))
             // What was done since the test says more than the test.
             let recent = progress.practiceSessions.filter { $0.domain == skill && now.timeIntervalSince($0.createdAt) < 45 * 86_400 }.prefix(6)
-            let average = recent.isEmpty ? 0 : recent.map(\.score).reduce(0, +) / Double(recent.count)
+            let average = Recency.average(recent.map { ($0.score, $0.createdAt) }, now: now) ?? 0
             let hard = recent.filter { AdaptivePlacementEngine.index(of: $0.level) >= index }.count
             if recent.count >= 5, average >= 0.88, hard >= 4 { index += 1 } else if recent.count >= 4, average <= 0.5 { index -= 1 }
             index = min(here + 1, max(1, max(here - 1, index)))

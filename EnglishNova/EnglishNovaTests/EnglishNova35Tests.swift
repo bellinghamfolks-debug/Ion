@@ -157,6 +157,67 @@ final class EnglishNova35Tests: XCTestCase {
         XCTAssertEqual(LearningTargets.history(mistakes: list, sessions: []).solved, 0)
     }
 
+    // MARK: - The arithmetic
+
+    func testBeliefFollowsTheEvidence() {
+        let once = Belief.updated(Belief.prior, score: 1), wrong = Belief.updated(0.9, score: 0)
+        XCTAssertGreaterThan(once, 0.9, "several sentences right, typed, are hard to guess")
+        XCTAssertLessThan(wrong, 0.4)
+        XCTAssertGreaterThan(wrong, 0.005, "but a bad day is not proof of nothing")
+        XCTAssertEqual(Belief.updated(0.5, score: 0.5), 0.5, accuracy: 0.25, "half right says little")
+        XCTAssertGreaterThan(Belief.doubt(0.5), Belief.doubt(0.8))
+        var states: [String: KnowledgeState] = [:]
+        XCTAssertEqual(Belief.ofRule("g-a2-03", in: states, now: day(0)), Belief.prior, accuracy: 0.001)
+        // The present perfect was mastered, so its past participles are there too, although nobody asked.
+        states[DelayedMastery.laterID(LibraryBookmarks.knowledgeID("g-b1-01"))] = MasteryEngine.updatedState(current: nil, itemID: "x", score: 1, now: day(-1))
+        XCTAssertGreaterThan(Belief.ofRule("g-a2-03", in: states, now: day(0)), 0.35)
+        states[Diagnosis.probeID("g-a2-03")] = MasteryEngine.updatedState(current: nil, itemID: "x", score: 0.2, now: day(-1))
+        XCTAssertLessThan(Belief.ofRule("g-a2-03", in: states, now: day(0)), 0.35)
+    }
+
+    func testTheScheduleLearnsHowThisPersonForgets() {
+        // Asked when nine in ten should be remembered.
+        func recalls(_ right: Int, of total: Int) -> [Recall] { (0..<total).map { Recall(at: day(Double($0)), days: 10, right: $0 < right, expected: 0.9) } }
+        XCTAssertEqual(Forgetting.factor(recalls(5, of: 10)), 1, "too little to say")
+        XCTAssertEqual(Forgetting.factor(recalls(108, of: 120)), 1, accuracy: 0.08)
+        XCTAssertLessThan(Forgetting.factor(recalls(80, of: 120)), 0.75)
+        XCTAssertGreaterThan(Forgetting.factor(recalls(118, of: 120)), 1.25)
+        let card = ReviewCard(word: word("calm"), repetitions: 3, lastReviewedAt: day(-10), stabilityDays: 10)
+        let usual = AdaptiveReviewEngine.reviewed(card, grade: .good, now: day(0)), slow = AdaptiveReviewEngine.reviewed(card, grade: .good, now: day(0), factor: 1.4)
+        XCTAssertEqual(slow.dueDate.timeIntervalSince(day(0)) / usual.dueDate.timeIntervalSince(day(0)), 1.4, accuracy: 0.01)
+        XCTAssertEqual(try XCTUnwrap(usual.recalls?.last?.expected), 0.9, accuracy: 0.01)
+        let id = "library:x", states = [id: KnowledgeState(itemID: id, successes: 1, lastReviewedAt: day(-20)), DelayedMastery.laterID(id): KnowledgeState(itemID: id, successes: 1, lastReviewedAt: day(-12))]
+        XCTAssertEqual(DelayedMastery.stage(id, in: states, now: day(0), factor: 1), .mastered)
+        XCTAssertEqual(DelayedMastery.stage(id, in: states, now: day(0), factor: 0.7), .recheck)
+    }
+
+    func testYesterdayCountsMoreThanLastMonth() throws {
+        let average = try XCTUnwrap(Recency.average([(1, day(0)), (0, day(-10))], now: day(0)))
+        XCTAssertEqual(average, 2.0 / 3, accuracy: 0.001)
+        XCTAssertNil(Recency.average([], now: day(0)))
+    }
+
+    func testTheTimeIsSpentOnTheBestSet() {
+        func option(_ index: Int, _ minutes: Int, _ value: Double, _ group: String) -> Budget.Option { .init(index: index, minutes: minutes, value: value, group: group) }
+        // The best single step would leave ten minutes empty.
+        let options = [option(0, 15, 16, "grammar"), option(1, 14, 13, "produce"), option(2, 11, 12, "contrast"), option(3, 25, 20, "writing")]
+        XCTAssertEqual(Set(Budget.best(options, minutes: 25, limit: 3)), [1, 2])
+        XCTAssertEqual(Budget.best(options, minutes: 25, limit: 1), [3])
+        XCTAssertEqual(Budget.best([option(0, 5, 3, "a"), option(1, 6, 4, "a")], minutes: 20, limit: 3), [1], "one of each kind")
+        XCTAssertTrue(Budget.best(options, minutes: 5, limit: 3).isEmpty)
+        // Against every combination there is.
+        var generator = SeededGenerator(seed: 11)
+        for _ in 0..<40 {
+            let list = (0..<7).map { option($0, Int.random(in: 4...16, using: &generator), Double.random(in: 1...20, using: &generator), "g\($0 % 5)") }
+            var most = 0.0
+            for mask in 0..<(1 << list.count) {
+                let set = list.indices.filter { mask & (1 << $0) != 0 }.map { list[$0] }
+                if set.count <= 3, Set(set.map(\.group)).count == set.count, set.reduce(0, { $0 + $1.minutes }) <= 28 { most = max(most, set.reduce(0) { $0 + $1.value }) }
+            }
+            XCTAssertEqual(Budget.best(list, minutes: 28, limit: 3).reduce(0) { $0 + list[$1].value }, most, accuracy: 0.0001)
+        }
+    }
+
     // MARK: - The day changes with the learner
 
     private func item(_ id: String, _ kind: StudyItem.Kind, _ skill: AdvancedSkillDomain, _ minutes: Int = 10, level: String = "A2") -> StudyItem {
@@ -189,6 +250,23 @@ final class EnglishNova35Tests: XCTestCase {
             value.root = DayStep(item: item("g-a1-01", .grammar, .grammar, 15), reason: StepReason(kind: .root), block: 0)
             XCTAssertTrue(DayPlanner.plan(value).steps.contains { $0.reason.kind == .root }, "\(minutes)")
         }
+    }
+
+    func testChecksTakeTurns() {
+        var states: [String: KnowledgeState] = [:]
+        let old = item("old", .check, .grammar, 4), new = item("new", .check, .grammar, 4), reviews = (0..<6).map { item("r\($0)", .lessonReview, .vocabulary, 5) }
+        states[old.checkedID] = KnowledgeState(itemID: "old", successes: 1, lastReviewedAt: day(-60))
+        states[DelayedMastery.laterID(old.checkedID)] = KnowledgeState(itemID: "old", successes: 1, lastReviewedAt: day(-40))
+        states[new.checkedID] = KnowledgeState(itemID: "new", successes: 1, lastReviewedAt: day(-5))
+        var firsts = Set<String>()
+        for number in 0..<3 {
+            let list = StudyPlanEngine.inTurns(reviews + [old, new], states: states, now: day(Double(number)))
+            XCTAssertEqual(list.count, 8)
+            XCTAssertEqual(Set(list.prefix(3).map(\.id)), ["old", "new", "r0"])
+            firsts.insert(list[0].id)
+        }
+        XCTAssertEqual(firsts.count, 3, "each of them leads one day in three")
+        XCTAssertTrue(StudyPlanEngine.inTurns([], states: states, now: day(0)).isEmpty)
     }
 
     func testAHardDayBecomesLighterInTheMiddle() throws {
@@ -470,6 +548,8 @@ final class EnglishNova35Tests: XCTestCase {
         XCTAssertEqual(result.problems, [])
         XCTAssertGreaterThanOrEqual(result.levels.count, 3, "\(result.levels.map(\.rawValue)), \(result.lessons) lessons")
         XCTAssertGreaterThan(result.reasons[.recheck] ?? 0, 10, "old rules are asked about for the whole year")
+        XCTAssertGreaterThan(result.reasons[.check] ?? 0, 15, "and new ones get their second check")
+        XCTAssertGreaterThan(result.kinds[.lessonReview] ?? 0, 15, "without pushing out the lessons")
         XCTAssertGreaterThanOrEqual(result.kinds[.levelTest] ?? 0, 2)
         // Nothing starves: every skill has its share in every four weeks.
         for (index, share) in result.share.dropLast().enumerated() {

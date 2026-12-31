@@ -232,16 +232,23 @@ private struct ProofSection: View {
             LabeledContent(LE("قواعد استعملتها في جمل لم ترها من قبل", "Rules used in sentences you had never seen"), value: value(proof.fresh))
             LabeledContent(LE("كلمات تعرفها حين تراها أو تسمعها", "Words you know when you see or hear them"), value: "\(proof.recognised)")
             LabeledContent(LE("كلمات كتبتها أو استعملتها وحدك", "Words you wrote or used by yourself"), value: "\(proof.produced)")
-            LabeledContent(LE("أخطاء متكررة انتهت", "Repeated mistakes that ended"), value: LfE("%@ من %@", "%@ of %@", "\(proof.mistakesSolved)", "\(proof.mistakesFound)"))
+            if proof.mistakesFound > 0 { LabeledContent(LE("أخطاء متكررة انتهت", "Repeated mistakes that ended"), value: LfE("%@ من %@", "%@ of %@", "\(proof.mistakesSolved)", "\(proof.mistakesFound)")) }
             if let record = coach.guide?.record, record.closed + record.open > 0 {
                 LabeledContent(LE("أسباب عالجها مدرّبك", "Causes your coach has dealt with"), value: LfE("%@ من %@", "%@ of %@", "\(record.closed)", "\(record.closed + record.open)"))
             }
+            if let memory = proof.memory { Text(memoryText(memory)) }
             LabeledContent(LE("ساعات الدراسة", "Hours of study"), value: "\(proof.hours)")
         } header: {
             Text(LE("هل يثبت ما تتعلمه؟", "Does what you learn stay?"))
         } footer: {
             Text(LE("تُحسب من أسئلة عادت إليك بعد أيام، لا من يوم التعلّم نفسه. ولا نعرض نسبة قبل ثماني إجابات.", "Worked out from questions that came back days later, not from the day of learning. No percentage is shown before eight answers."))
         }
+    }
+
+    private func memoryText(_ factor: Double) -> String {
+        if factor >= 1.08 { return LfE("تنسى أبطأ من المتوقع، فباعدنا مراجعاتك %@٪.", "You forget more slowly than expected, so your reviews are %@% further apart.", "\(Int(((factor - 1) * 100).rounded()))") }
+        if factor <= 0.93 { return LfE("تنسى أسرع من المتوقع، فقرّبنا مراجعاتك %@٪.", "You forget faster than expected, so your reviews are %@% closer together.", "\(Int(((1 - factor) * 100).rounded()))") }
+        return LE("ذاكرتك قريبة من المتوقع، ومواعيد مراجعتك مناسبة لك.", "Your memory is close to what was expected, and your review dates suit you.")
     }
 
     private func value(_ share: Proof.Share) -> String { share.isEnough ? "\(share.percent)%" : LE("بيانات قليلة", "Not enough data") }

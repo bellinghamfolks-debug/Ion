@@ -5,7 +5,7 @@ struct ConversationStudioView: View {
 
     var body: some View {
         List {
-            Section(LE("محادثة بالصوت", "Speak with the coach")) {
+            Section(LE("محادثة بالصوت", "Voice conversation")) {
                 NavigationLink {
                     VoiceCoachView()
                 } label: {
@@ -323,7 +323,7 @@ struct VoiceCoachView: View {
                 }
             }
         }
-        .navigationTitle(LE("محادثة بالصوت", "Speak with the coach"))
+        .navigationTitle(LE("محادثة بالصوت", "Voice conversation"))
     }
 }
 

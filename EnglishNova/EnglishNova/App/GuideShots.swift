@@ -21,6 +21,9 @@ enum GuideShots {
     }
 
     static func fill(_ container: AppContainer) async {
+        guard isOn else { return }
+        // What an earlier run saved is read first, or it would come back over what is set here.
+        await container.settings.ready()
         guard isOn, ProcessInfo.processInfo.environment["ENGLISHNOVA_GUIDE_NEW"] != "1" else {
             if isOn {
                 container.settings.interfaceLanguage = english ? .english : .arabic
@@ -28,7 +31,6 @@ enum GuideShots {
             }
             return
         }
-        await container.settings.ready()
         let settings = container.settings
         settings.interfaceLanguage = english ? .english : .arabic
         settings.dailyGoalMinutes = 45

@@ -73,7 +73,7 @@ jobs:
             -resultBundlePath ui.xcresult \
             CODE_SIGNING_ALLOWED=NO \
             COMPILER_INDEX_STORE_ENABLE=NO 2>&1 | tee ui-test.log | grep -E "feature-test|feature-tree|error:|Test Case|passed|failed" || true
-          grep -q "Test Suite 'All tests' passed" ui-test.log
+          grep -Eq "Test Suite '(All|Selected) tests' passed" ui-test.log
       - name: Export screenshots and report
         if: always()
         run: |

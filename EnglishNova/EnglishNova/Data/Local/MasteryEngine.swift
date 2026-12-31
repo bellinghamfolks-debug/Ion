@@ -10,9 +10,9 @@ enum AdaptiveReviewEngine {
         return exp(log(targetRetention) * elapsedDays / stability)
     }
 
-    static func reviewed(_ original: ReviewCard, grade: ReviewGrade, now: Date = .now) -> ReviewCard {
+    static func reviewed(_ original: ReviewCard, grade: ReviewGrade, now: Date = .now, factor: Double = 1) -> ReviewCard {
         var card = original
-        card.recalls = Recall.add(card.recalls, since: card.lastReviewedAt, right: grade != .again, now: now)
+        card.recalls = Recall.add(card.recalls, since: card.lastReviewedAt, right: grade != .again, expected: retrievability(for: card, at: now), now: now)
         let priorRetrievability = retrievability(for: card, at: now)
         let gradeAdjustment: Double
         switch grade {
@@ -44,9 +44,9 @@ enum AdaptiveReviewEngine {
         let interval: Double
         switch grade {
         case .again: interval = 10.0 / 1_440.0
-        case .hard: interval = max(0.5, card.stabilityDays * 0.72)
-        case .good: interval = max(1, card.stabilityDays)
-        case .easy: interval = max(3, card.stabilityDays * 1.32)
+        case .hard: interval = max(0.5, card.stabilityDays * 0.72 * factor)
+        case .good: interval = max(1, card.stabilityDays * factor)
+        case .easy: interval = max(3, card.stabilityDays * 1.32 * factor)
         }
 
         card.scheduledIntervalDays = min(365, interval)
@@ -70,6 +70,7 @@ enum MasteryEngine {
         var state = current ?? KnowledgeState(itemID: itemID)
         let normalized = min(1, max(0, score)), isRight = normalized >= 0.70, last = state.lastReviewedAt, kept = state.kept
         state.recalls = Recall.add(state.recalls, since: last, right: isRight, now: now)
+        state.belief = Belief.updated(current.map(Belief.of) ?? Belief.prior, score: normalized)
         // Twice in one evening is one time.
         state.streak = !isRight ? 0 : (last.map { now.timeIntervalSince($0) >= 0.8 * 86_400 } ?? true ? kept + 1 : max(1, kept))
         state.failures = isRight ? 0 : (state.failures ?? 0) + 1

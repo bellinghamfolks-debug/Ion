@@ -156,8 +156,8 @@ enum DayPlanner {
         var newWords: Int
         var milestone: DayStep?
         var root: DayStep?
-        /// One check of old knowledge joins the grammar or writing of an ordinary day.
-        var hasChecked = false
+        /// Checks of old knowledge that may still join the grammar and writing of an ordinary day.
+        var checksLeft: Int
         let wishes: [String: (rank: Int, reason: String)]
         let wanted: [String: Int]
         let topics: [String: LearningTarget]
@@ -171,6 +171,7 @@ enum DayPlanner {
             checks = input.checks.filter { !input.rejected.contains($0.key) }
             targets = input.targets
             newWords = input.newWords
+            checksLeft = input.minutes >= 90 ? 3 : 1
             milestone = input.kind == .study ? input.milestone.flatMap { input.rejected.contains($0.id) ? nil : $0 } : nil
             root = input.kind == .study ? input.root.flatMap { input.rejected.contains($0.id) ? nil : $0 } : nil
             wishes = input.coach?.wishes ?? [:]
@@ -219,7 +220,9 @@ enum DayPlanner {
             case .language:
                 let left = first(slot)
                 if left >= 5 { choose([.grammar, .writing], nil, minutes: left, block: slot.block) }
-            case .sentences: choose([.writing], [.produce], minutes: slot.minutes, block: slot.block)
+            case .sentences:
+                let left = first(slot)
+                if left >= 5 { choose([.writing], [.produce], minutes: left, block: slot.block) }
             case .input: choose([.listening, .reading], nil, minutes: slot.minutes, block: slot.block, limit: 1)
             case .turn:
                 let used = input.yesterday.compactMap(StudyItem.Kind.init(rawValue:))
@@ -257,11 +260,14 @@ enum DayPlanner {
                 add(step.item, step.reason, block: slot.block)
                 return slot.minutes - step.item.minutes
             }
-            guard !hasChecked, let index = checks.firstIndex(where: { $0.minutes * 2 <= slot.minutes + 2 }) else { return slot.minutes }
-            hasChecked = true
-            let check = checks.remove(at: index)
-            add(check, reason(checking: check), block: slot.block)
-            return slot.minutes - check.minutes
+            var left = slot.minutes
+            while checksLeft > 0, let index = checks.firstIndex(where: { $0.minutes * 2 <= left + 2 }) {
+                checksLeft -= 1
+                let check = checks.remove(at: index)
+                add(check, reason(checking: check), block: slot.block)
+                left -= check.minutes
+            }
+            return left
         }
 
         func reason(checking item: StudyItem) -> StepReason {
@@ -343,6 +349,10 @@ enum DayPlanner {
         // MARK: Choosing from the library
 
         private mutating func choose(_ skills: [AdvancedSkillDomain], _ allowed: Set<StudyItem.Kind>?, minutes: Int, block: Int, limit: Int = 4, reason: StepReason? = nil) {
+            if limit > 1, minutes >= 12, allowed == nil, reason == nil, let set = together(skills, minutes: minutes, limit: limit) {
+                for item in set { add(item, self.reason(for: item), block: block) }
+                return
+            }
             var left = minutes, count = 0
             while count < limit, count == 0 || left >= 5 {
                 guard let item = pick(skills, allowed, room: left, stretch: count == 0) else { return }
@@ -350,6 +360,33 @@ enum DayPlanner {
                 left -= item.minutes
                 count += 1
             }
+        }
+
+        /// The best step for the skill that needs it most is certain; what goes beside it is chosen so that the whole time is worth the most.
+        private func together(_ skills: [AdvancedSkillDomain], minutes: Int, limit: Int) -> [StudyItem]? {
+            guard let first = pick(skills, nil, room: minutes, stretch: true) else { return nil }
+            let left = minutes - first.minutes
+            guard left >= 4 else { return [first] }
+            let total = weights.values.reduce(0, +), day = Double(goal)
+            var items: [StudyItem] = [], options: [Budget.Option] = []
+            for skill in skills {
+                // What each skill is still owed today, and less for a second step of the same skill or kind.
+                let share: Double = day * (weights[skill] ?? 0) / total, had: Double = (given[skill] ?? 0) + (skill == first.skill ? Double(first.minutes) : 0)
+                let owed: Double = max(0.15, (share - had) / max(1, day))
+                var used = kinds
+                used[first.kind, default: 0] += 1
+                var open = input.library.filter { $0.skill == skill && $0.minutes <= left && $0.key != first.key && $0.kind != first.kind && !taken.contains($0.key) && !taken.contains($0.id) }
+                for place in 0..<4 {
+                    guard let next = StudyPlanEngine.best(open, input: input.weighing, kinds: used, first: Set(topics.keys), tired: input.yesterday.union(input.weary), wanted: wanted) else { break }
+                    open.removeAll { $0.kind == next.kind }
+                    // Minutes are worth more on a weak skill, on what the coach asked for, and on what suits the learner best.
+                    let wish = wanted[next.key] == nil ? 1.0 : 1.5
+                    let value: Double = Double(next.minutes) * (0.5 + owed) * wish, order: Double = 1 - 0.12 * Double(place)
+                    options.append(.init(index: items.count, minutes: next.minutes, value: value * order, group: next.kind.rawValue))
+                    items.append(next)
+                }
+            }
+            return [first] + Budget.best(options, minutes: left, limit: limit - 1).map { items[$0] }
         }
 
         /// The skill furthest behind its share first; inside it, a target's content, then what suits the level and wasn't done yesterday.

@@ -79,7 +79,7 @@ enum StudyPlanEngine {
         }
         return Dictionary(uniqueKeysWithValues: skills.map { skill in
             let sessions = recent.filter { $0.domain == skill }
-            let score = sessions.isEmpty ? 0.5 : sessions.map(\.score).reduce(0, +) / Double(sessions.count)
+            let score = Recency.average(sessions.map { ($0.score, $0.createdAt) }, now: input.now) ?? 0.5
             var weight = max(0.35, 1.35 - score)
             if sessions.contains(where: { calendar.isDate($0.createdAt, inSameDayAs: yesterday) }) { weight *= 0.8 }
             if !sessions.contains(where: { input.now.timeIntervalSince($0.createdAt) < 7 * 86_400 }) { weight *= 1.25 }
@@ -241,12 +241,19 @@ enum StudyPlanEngine {
                 items.append(StudyItem(id: unit.id, kind: .unitTest, skill: .vocabulary, level: level.level.rawValue, title: unit.titleEn, titleAr: unit.titleAr, minutes: 8))
             }
         }
-        // What waits for its second check comes before what is only asked again.
-        func isOld(_ item: StudyItem) -> Bool {
-            guard [.check, .unitCheck].contains(item.kind) else { return false }
-            return DelayedMastery.stage(item.checkedID, in: progress.knowledgeStates, now: now) == .recheck
-        }
-        return items.filter { !isOld($0) } + items.filter(isOld)
+        return inTurns(items, states: progress.knowledgeStates, now: now)
+    }
+
+    /// Finished lessons come back so often that, first in the line, they would leave no day for anything else. So second checks, old rules,
+    /// lesson reviews and unit tests take turns, and another of them leads every day.
+    static func inTurns(_ items: [StudyItem], states: [String: KnowledgeState], now: Date) -> [StudyItem] {
+        func isOld(_ item: StudyItem) -> Bool { DelayedMastery.stage(item.checkedID, in: states, now: now) == .recheck }
+        let checks = items.filter { [.check, .unitCheck].contains($0.kind) }
+        var lines = [checks.filter { !isOld($0) }, items.filter { $0.kind == .lessonReview }, checks.filter(isOld), items.filter { $0.kind == .unitTest }].filter { !$0.isEmpty }
+        guard !lines.isEmpty else { return [] }
+        let start = (Calendar.current.ordinality(of: .day, in: .era, for: now) ?? 0) % lines.count
+        lines = Array(lines[start...] + lines[..<start])
+        return (0..<(lines.map(\.count).max() ?? 0)).flatMap { place in lines.compactMap { $0.indices.contains(place) ? $0[place] : nil } }
     }
 }
 

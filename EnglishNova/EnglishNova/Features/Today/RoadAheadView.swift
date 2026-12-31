@@ -23,7 +23,7 @@ struct RoadAheadView: View {
                             ForEach(stops) { stop in
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(stop.text)
-                                    if let date = stop.date { Text(LfE("قرابة %@", "Around %@", date.formatted(date: .abbreviated, time: .omitted))).font(.caption).foregroundStyle(.secondary) }
+                                    if let when = stop.when { Text(when).font(.caption).foregroundStyle(.secondary) }
                                 }
                                 .accessibilityElement(children: .combine)
                             }
@@ -60,6 +60,13 @@ extension RoadAhead.Span {
 }
 
 extension RoadAhead.Stop {
+    var when: String? {
+        guard let date else { return nil }
+        func day(_ date: Date) -> String { date.formatted(date: .abbreviated, time: .omitted) }
+        guard let latest else { return LfE("قرابة %@", "Around %@", day(date)) }
+        return LfE("بين %@ و%@", "Between %@ and %@", day(date), day(latest))
+    }
+
     var text: String {
         switch kind {
         case .lessons(let count): return LfE("دروس جديدة: %@", "New lessons: %@", "\(count)")

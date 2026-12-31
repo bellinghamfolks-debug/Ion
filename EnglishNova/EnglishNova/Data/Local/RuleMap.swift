@@ -30,6 +30,27 @@ enum RuleMap {
     }
 }
 
+extension RuleMap {
+    /// The rules that stand on this one, at any height.
+    static func above(_ rule: String) -> [String] { base.keys.sorted().filter { under($0).contains(rule) } }
+}
+
+extension Belief {
+    /// A rule, from everything that asked about it: its lesson, the later checks, the look at the base, a surprise question; and from the rules
+    /// that stand on it, because nobody writes "it was made" without "was".
+    static func ofRule(_ rule: String, in states: [String: KnowledgeState], now: Date = .now) -> Double {
+        let id = LibraryBookmarks.knowledgeID(rule)
+        var sum = logit(prior)
+        for (key, share) in [(id, 0.7), (DelayedMastery.laterID(id), 1.0), (Diagnosis.probeID(rule), 1.0), (DelayedMastery.slipID(id), 0.4)] {
+            guard let state = states[key], let last = state.lastReviewedAt else { continue }
+            let days = max(0, now.timeIntervalSince(last) / 86_400)
+            sum += share * exp(-days / 240) * (logit(of(state)) - logit(prior))
+        }
+        let above = RuleMap.above(rule).filter { (states[DelayedMastery.laterID(LibraryBookmarks.knowledgeID($0))]?.kept ?? 0) > 0 }.count
+        return min(0.99, max(0.01, chance(sum + min(2, Double(above)) * 0.9)))
+    }
+}
+
 /// Finds what is really missing under a mistake that keeps coming back, and makes sure of it before treating it.
 enum Diagnosis {
     enum Next: Equatable {
@@ -46,6 +67,8 @@ enum Diagnosis {
     static func next(for rules: [String], in states: [String: KnowledgeState], now: Date = .now) -> Next? {
         var seen = Set<String>()
         for rule in rules {
+            // What is not known yet, the deepest first, each with how much a question about it would tell.
+            var open: [(rule: String, doubt: Double)] = []
             for below in RuleMap.under(rule) where seen.insert(below).inserted {
                 let id = LibraryBookmarks.knowledgeID(below), probe = states[probeID(below)]
                 if let probe, let last = probe.lastReviewedAt, now.timeIntervalSince(last) < probeDays * 86_400 {
@@ -57,9 +80,14 @@ enum Diagnosis {
                 switch DelayedMastery.stage(id, in: states, now: now) {
                 case .mastered, .recheck: continue
                 case .learning: return .relearn(below)
-                case .new, .waiting, .due: return .probe(below)
+                case .new, .waiting, .due:
+                    let chance = Belief.ofRule(below, in: states, now: now)
+                    // Whoever writes what stands on it has already shown it.
+                    if chance < 0.9 { open.append((below, (Belief.doubt(chance) * 100).rounded())) }
                 }
             }
+            let most = open.map(\.doubt).max() ?? 0
+            if let best = open.first(where: { $0.doubt == most }) { return .probe(best.rule) }
         }
         return nil
     }

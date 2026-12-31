@@ -124,14 +124,16 @@ struct Recall: Codable, Hashable {
     /// Days since the time before.
     var days: Double
     var right: Bool
+    /// How likely it was to be remembered, by the usual curve, when it was asked.
+    var expected: Double?
 
     static let least = 5.0, most = 6
 
-    static func add(_ list: [Recall]?, since last: Date?, right: Bool, now: Date) -> [Recall]? {
+    static func add(_ list: [Recall]?, since last: Date?, right: Bool, expected: Double? = nil, now: Date) -> [Recall]? {
         guard let last else { return list }
         let days = now.timeIntervalSince(last) / 86_400
         guard days >= least else { return list }
-        return Array(((list ?? []) + [Recall(at: now, days: (days * 10).rounded() / 10, right: right)]).suffix(most))
+        return Array(((list ?? []) + [Recall(at: now, days: (days * 10).rounded() / 10, right: right, expected: expected.map { ($0 * 1_000).rounded() / 1_000 })]).suffix(most))
     }
 }
 
@@ -148,6 +150,8 @@ struct KnowledgeState: Codable, Hashable, Identifiable {
     var streak: Int?
     var failures: Int?
     var recalls: [Recall]?
+    /// The probability that it is known, after every result so far.
+    var belief: Double?
 
     /// What still stands: one mistake takes it back to nothing, and it is built again.
     var kept: Int { streak ?? (successes > 0 ? 1 : 0) }

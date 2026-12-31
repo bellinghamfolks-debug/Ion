@@ -117,6 +117,7 @@ final class APIClient {
         guard let http = urlResponse as? HTTPURLResponse else { throw APIError.invalidResponse }
         guard (200..<300).contains(http.statusCode) else {
             let rawMessage = String(data: data.prefix(1_000), encoding: .utf8) ?? "Unknown"
+            if rawMessage.contains("monthly_budget") { UserDefaults.standard.set(true, forKey: PaidFeatures.key) }
             throw APIError.server(status: http.statusCode, message: rawMessage)
         }
         do { return try decoder.decode(Response.self, from: data) }

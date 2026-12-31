@@ -199,7 +199,7 @@ extension StudyItem.Kind {
         case .situation: SituationsView()
         case .mission: MissionsView()
         case .drill: SoundDrillsView()
-        default: DailyPlanView()
+        default: PracticeView()
         }
     }
 }

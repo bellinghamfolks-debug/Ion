@@ -168,60 +168,6 @@ final class EnglishNova2Tests: XCTestCase {
         XCTAssertEqual(LessonPlayerViewModel.choiceCount(for: exercise("t", .trueFalse)), 2)
     }
 
-    // MARK: - Daily session
-
-    private func input(next: Bool = true, doneToday: Bool = false, due: Int = 0, mistakes: Int = 0,
-                       planned: Set<DailyStepKind> = [], completed: Set<DailyStepKind> = [], goal: Int = 15) -> DailySessionInput {
-        DailySessionInput(hasNextLesson: next, lessonMinutes: 8, lessonCompletedToday: doneToday,
-                          dueReviewCount: due, openMistakeCount: mistakes, plannedToday: planned,
-                          completedToday: completed, dailyGoalMinutes: goal)
-    }
-
-    func testDailySessionOrdersStepsAndSkipsEmptyOnes() {
-        let full = DailySessionEngine.makeSession(input(due: 6, mistakes: 3))
-        XCTAssertEqual(full.steps.map(\.kind), [.review, .lesson, .mistakes, .speaking])
-        XCTAssertEqual(full.nextStep?.kind, .review)
-        XCTAssertFalse(full.isComplete)
-
-        let light = DailySessionEngine.makeSession(input())
-        XCTAssertEqual(light.steps.map(\.kind), [.lesson, .speaking])
-    }
-
-    func testPlannedStepStaysVisibleAndCompletesWhenItsWorkIsDone() {
-        let session = DailySessionEngine.makeSession(input(due: 0, mistakes: 0, planned: [.review, .mistakes]))
-        XCTAssertEqual(session.steps.map(\.kind), [.review, .lesson, .mistakes, .speaking])
-        XCTAssertTrue(session.steps[0].isDone)
-        XCTAssertTrue(session.steps[2].isDone)
-        XCTAssertEqual(session.nextStep?.kind, .lesson)
-    }
-
-    func testSessionCompletesWhenEveryStepIsDone() {
-        let session = DailySessionEngine.makeSession(input(doneToday: true, completed: [.speaking]))
-        XCTAssertTrue(session.isComplete)
-        XCTAssertEqual(session.progress, 1)
-        XCTAssertNil(session.nextStep)
-        XCTAssertEqual(session.remainingMinutes, 0)
-    }
-
-    func testFiveMinuteGoalDropsSpeakingOnFullDays() {
-        let session = DailySessionEngine.makeSession(input(due: 4, mistakes: 2, goal: 5))
-        XCTAssertEqual(session.steps.map(\.kind), [.review, .lesson, .mistakes])
-    }
-
-    func testDailyStoreResetsOnANewDay() {
-        let defaults = UserDefaults(suiteName: "EnglishNova2Tests-\(UUID().uuidString)")!
-        var clock = Date(timeIntervalSince1970: 1_800_000_000)
-        let store = DailySessionStore(defaults: defaults, now: { clock })
-        store.markDone(.lesson)
-        XCTAssertEqual(store.completed, [.lesson])
-        XCTAssertTrue(store.planned.contains(.lesson))
-
-        clock = clock.addingTimeInterval(86_400 * 2)
-        store.reload()
-        XCTAssertTrue(store.completed.isEmpty)
-        XCTAssertTrue(store.planned.isEmpty)
-    }
-
     // MARK: - Remedial practice
 
     func testLessonMistakeReferenceRoundTrips() {

@@ -4,6 +4,7 @@ import SwiftUI
 struct PrivacyControlsView: View {
     @EnvironmentObject private var account: AccountService
     @AppStorage(DiagnosticsCenter.enabledKey) private var diagnosticsOn = true
+    @AppStorage(ItemStats.agreedKey) private var qualityAgreed = false
     @State private var settings: [String: Bool] = [:]
     @State private var required: [String] = []
     @State private var loading = true
@@ -54,6 +55,14 @@ struct PrivacyControlsView: View {
                     toggle("diagnosticsAutoSend", LE("إرسال التشخيص تلقائيًا عند حدوث مشكلة", "Send diagnostics automatically when a problem happens"),
                            LE("بيانات وصفية فقط، بدون إجاباتك أو كلامك.", "Metadata only, never your answers or what you say."))
                 }
+                Toggle(isOn: $qualityAgreed) {
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(LE("المساعدة في اكتشاف الأسئلة الخطأ", "Help find questions with mistakes"))
+                        Text(LE("عدد الإجابات الصحيحة والخاطئة لكل سؤال، دون اسمك أو إجابتك.", "How many times each question was right or wrong, without your name or answer."))
+                            .font(.footnote).foregroundStyle(.secondary)
+                    }
+                }
+                .onChange(of: qualityAgreed) { _, on in if !on { ItemStats.forget() } }
                 NavigationLink(LE("التشخيص والدعم", "Diagnostics and support")) { DiagnosticsView() }
             } header: {
                 Text(LE("التشخيص", "Diagnostics"))

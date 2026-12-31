@@ -22,6 +22,9 @@ final class UserSession: ObservableObject {
     @Published private(set) var lastStudyDate: Date?
     @Published private(set) var streakFreezes = 0
 
+    /// Knows which days are days off.
+    weak var settings: AppSettings?
+
     private let store: FileStore
     private let key = "session.json"
     private var loaded = false
@@ -54,9 +57,11 @@ final class UserSession: ObservableObject {
     }
 
     private func updateStreak(for date: Date) {
+        let week = settings?.week
         let outcome = StreakCalculator.recordStudy(
             .init(streak: streak, freezes: streakFreezes, lastStudyDate: lastStudyDate),
-            on: date
+            on: date,
+            isPlannedRest: { week?.isFree($0) ?? false }
         )
         streak = outcome.state.streak
         streakFreezes = outcome.state.freezes

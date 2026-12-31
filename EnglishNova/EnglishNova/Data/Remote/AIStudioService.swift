@@ -203,6 +203,7 @@ enum AIStudioError: LocalizedError {
                                      "You have used today's AI allowance. It renews at midnight Riyadh time; lessons and offline practice are always available.")
         case .dailyCapacity: return LE("المساعد الذكي مشغول جدًا اليوم. جرّب لاحقًا، والتعلّم المحلي متاح دائمًا.",
                                         "The AI assistant is at today's capacity. Try again later; offline learning is always available.")
+        case .unavailable where PaidFeatures.areOff: return PaidFeatures.message
         case .unavailable: return "المدرّب الذكي غير متاح حاليًا، ويمكنك متابعة التعلّم محليًا."
         case .progressNotSynced: return "يحتاج الموجز الذكي إلى مزامنة تقدّمك أولًا."
         case .underlying(let message): return message

@@ -9,6 +9,8 @@ struct LessonPlayerView: View {
     @State private var showExitConfirm = false
     /// The lesson is saved as soon as its result appears, so leaving with Back never loses it.
     @State private var resultSaved = false
+    @State private var halfSaved = false
+    @State private var saidResumed = false
     @State private var explainConcept: ExplainConcept?
 
     private struct ExplainConcept: Identifiable {
@@ -16,8 +18,9 @@ struct LessonPlayerView: View {
         let text: String
     }
 
-    init(lesson: Lesson) {
-        _model = StateObject(wrappedValue: LessonPlayerViewModel(lesson: lesson))
+    /// `part` 1 stops in the middle of the lesson; anything else goes on to the end. Either way it starts from where it was left.
+    init(lesson: Lesson, part: Int? = nil) {
+        _model = StateObject(wrappedValue: LessonPlayerViewModel(lesson: lesson, place: LessonPlaces.place(lesson.id), keepsPlace: true, stopsAtHalf: part == 1))
     }
 
     var body: some View {
@@ -49,6 +52,9 @@ struct LessonPlayerView: View {
                     .padding(AppTheme.screenPadding)
                 }
                 actionButton
+            } else if model.phase == .half {
+                halfway
+                    .task { await saveHalf() }
             } else {
                 result
                     .task { await saveResult() }
@@ -71,7 +77,7 @@ struct LessonPlayerView: View {
             Button(L("أكمل الدرس"), role: .cancel) {}
             Button(L("خروج"), role: .destructive) { dismiss() }
         } message: {
-            Text(L("لن يُسجَّل الدرس كمكتمل إذا خرجت قبل شاشة النتيجة."))
+            Text(LE("مكانك محفوظ. حين تعود تكمل من السؤال نفسه.", "Your place is saved. When you come back you go on from the same question."))
         }
         .sheet(item: $explainConcept) { concept in
             NavigationStack {
@@ -112,7 +118,10 @@ struct LessonPlayerView: View {
             if !Task.isCancelled, model.phase == .lesson { model.noteStall() }
         }
         .task(id: model.currentIndex) {
-            if model.phase == .lesson, model.isFirstRetryStep {
+            if model.phase == .lesson, model.resumed, !saidResumed {
+                saidResumed = true
+                AccessibilityNotification.Announcement(LE("نكمل من حيث توقفت.", "Going on from where you stopped.")).post()
+            } else if model.phase == .lesson, model.isFirstRetryStep {
                 AccessibilityNotification.Announcement(LE("جولة التصحيح: أعد الأسئلة التي أخطأت فيها.", "Correction round: try the items you missed again.")).post()
             }
             guard model.phase == .lesson, settings.autoPlayLessonAudio else { return }
@@ -185,6 +194,7 @@ struct LessonPlayerView: View {
                 if exercise.type == .arrangeWords { model.submitArranged() } else { model.submit() }
                 AccessibilityNotification.Announcement(feedbackAccessibilityLabel).post()
                 guard !wasRetry else { return }
+                if exercise.type.isGraded { ItemStats.add(model.lesson.id + "|" + exercise.id, right: model.lastWasCorrect) }
                 Task {
                     await container.progressRepository.recordSkill(skill(for: exercise), correct: model.lastWasCorrect, at: .now)
                 }
@@ -205,6 +215,14 @@ struct LessonPlayerView: View {
             }
             if !model.current.explanationAr.isEmpty && !(model.current.isSynthesized && !model.lastWasCorrect && model.current.type == .matchPairs) {
                 Text(model.current.display(model.current.explanationAr))
+            }
+            if !model.lastWasCorrect, !model.isRetry {
+                Button(LE("في السؤال خطأ؟ أخبرنا", "Something wrong with the question? Tell us"), systemImage: "flag") {
+                    ItemStats.report(model.lesson.id + "|" + model.current.id)
+                    ToastCenter.shared.show(LE("شكرًا، وصلنا بلاغك دون اسمك.", "Thank you. We got it, without your name."), style: .info)
+                }
+                .font(.subheadline)
+                .frame(minHeight: 44)
             }
             if !explainSeed.isEmpty {
                 Button { explainConcept = ExplainConcept(text: explainSeed) } label: {
@@ -261,6 +279,33 @@ struct LessonPlayerView: View {
         await session.award(points: earned)
         AccessibilityNotification.Announcement(LE("حُفظت نتيجتك تلقائيًا", "Your result was saved automatically")).post()
         if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+    }
+
+    private func saveHalf() async {
+        guard !halfSaved else { return }
+        halfSaved = true
+        let minutes = model.elapsedMinutes
+        model.countedHalf()
+        await container.progressRepository.recordStudyTime(minutes: minutes, points: 5)
+        await session.award(points: 5)
+    }
+
+    private var halfway: some View {
+        ScrollView {
+            VStack(spacing: 20) {
+                CelebrationView(systemImage: "circle.lefthalf.filled", tint: AppTheme.success, size: 96)
+                Text(LE("أنهيت نصف الدرس", "Half of the lesson is done"))
+                    .font(.title2.bold())
+                    .accessibilityAddTraits(.isHeader)
+                Text(LE("النصف الثاني أول ما ينتظرك في يومك القادم، ومكانك محفوظ.", "The other half is the first thing on your next day, and your place is saved."))
+                    .multilineTextAlignment(.center)
+                Button(LE("عندي وقت، أكمل الدرس الآن", "I have time, finish it now")) { model.goOnAfterHalf() }
+                    .buttonStyle(.bordered)
+                    .frame(minHeight: AppTheme.minimumTapHeight)
+                PrimaryButton(title: LE("يكفي اليوم", "Enough for today"), systemImage: "checkmark") { dismiss() }
+            }
+            .padding(AppTheme.screenPadding)
+        }
     }
 
     private var result: some View {

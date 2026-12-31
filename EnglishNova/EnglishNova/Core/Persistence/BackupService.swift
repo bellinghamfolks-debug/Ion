@@ -58,7 +58,8 @@ final class BackupService {
             settings: settings.exportSnapshot(),
             progress: await progress,
             vocabulary: await vocabulary,
-            learningMemory: await memory
+            learningMemory: await memory,
+            day: DayPlanStore.shared.shared
         )
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
@@ -103,5 +104,6 @@ final class BackupService {
         if let memory = backup.learningMemory {
             await learningMemoryRepository.replace(with: memory)
         }
+        DayPlanStore.shared.replace(with: backup.day)
     }
 }

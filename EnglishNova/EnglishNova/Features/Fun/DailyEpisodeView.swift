@@ -1,7 +1,6 @@
 import SwiftUI
 
-/// Today's personal audio episode: two hosts, a short scene with the learner's
-/// own words, their recent mistakes fixed kindly, a fun fact and a quick quiz.
+/// Today's audio episode for the learner's level: two hosts, a short scene, a fun fact and a quick quiz.
 struct DailyEpisodeView: View {
     @EnvironmentObject private var container: AppContainer
     @StateObject private var narrator = NarrationPlayer()
@@ -13,8 +12,8 @@ struct DailyEpisodeView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                Text(LE("بودكاست قصير يُكتب لك كل يوم من كلماتك وأخطائك، بأصوات طبيعية، وينتهي باختبار سريع.",
-                        "A short podcast written for you every day from your words and mistakes, in natural voices, ending with a quick quiz."))
+                Text(LE("بودكاست قصير جديد كل يوم لمستواك، بأصوات طبيعية، وينتهي باختبار سريع.",
+                        "A short new podcast every day for your level, in natural voices, ending with a quick quiz."))
                     .foregroundStyle(.secondary)
 
                 if loading {
@@ -126,7 +125,7 @@ struct DailyEpisodeView: View {
         loading = true
         problem = nil
         let words = await container.vocabularyRepository.allCards().suffix(20).map(\.word.english)
-        let result = await FunService.shared.episode(words: Array(words), refresh: refresh)
+        let result = await FunService.shared.episode(words: Array(words), level: container.session.selectedLevel.rawValue, refresh: refresh)
         loading = false
         switch result {
         case .success(let value):

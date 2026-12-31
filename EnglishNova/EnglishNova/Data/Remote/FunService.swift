@@ -69,6 +69,9 @@ final class FunService {
         let words: [String]
         let language: String
         let refresh: Bool
+        /// One episode a day for each level, written once and heard by everyone at it.
+        let shared = true
+        let level: String
     }
 
     func storyScene(theme: String, level: String, history: [(scene: String, choice: String)],
@@ -84,11 +87,11 @@ final class FunService {
         }
     }
 
-    func episode(words: [String], refresh: Bool = false) async -> Result<DailyEpisode, CoachError> {
+    func episode(words: [String], level: String, refresh: Bool = false) async -> Result<DailyEpisode, CoachError> {
         guard let token = keychain.string(for: "server.authToken") else { return .failure(.signedOut) }
         do {
             return .success(try await api.send(path: "fun/episode", method: "POST",
-                                               body: EpisodeBody(words: words, language: language, refresh: refresh),
+                                               body: EpisodeBody(words: words, language: language, refresh: refresh, level: level),
                                                response: DailyEpisode.self, bearerToken: token))
         } catch {
             return .failure(Self.map(error))

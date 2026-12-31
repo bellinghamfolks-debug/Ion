@@ -3,7 +3,8 @@ import Combine
 
 @MainActor
 final class LessonPlayerViewModel: ObservableObject {
-    enum Phase { case lesson, result }
+    /// `half`: a long lesson divided between two days stops in the middle.
+    enum Phase { case lesson, half, result }
 
     /// One step in the player. Retry steps replay an item the learner missed;
     /// they teach, but never change the score (evidence is first-attempt only).
@@ -40,10 +41,57 @@ final class LessonPlayerViewModel: ObservableObject {
     /// Called once per first-attempt mistake so it can feed remedial practice.
     var onMistake: ((Exercise, String) -> Void)?
 
-    init(lesson: Lesson, includeSynthesized: Bool = true) {
+    /// Steps without the correction round.
+    private let baseCount: Int
+    private let keepsPlace: Bool
+    private var stopsAtHalf: Bool
+    /// It went on from where it was left, not from the start.
+    private(set) var resumed = false
+
+    init(lesson: Lesson, includeSynthesized: Bool = true, place: LessonPlace? = nil, keepsPlace: Bool = false, stopsAtHalf: Bool = false) {
         self.lesson = lesson
+        self.keepsPlace = keepsPlace
         let exercises = includeSynthesized ? ExerciseSynthesizer.sequence(for: lesson) : lesson.exercises
         self.steps = exercises.map { Step(exercise: $0, isRetry: false) }
+        baseCount = exercises.count
+        self.stopsAtHalf = stopsAtHalf && (place?.index ?? 0) < LessonPlace.half(of: exercises.count)
+        if let place, place.count == exercises.count, (1...place.count).contains(place.index) { resume(place) }
+    }
+
+    private func resume(_ place: LessonPlace) {
+        let left = Set(place.missed)
+        missed = steps.map(\.exercise).filter { left.contains($0.id) }
+        // Finished, with nothing to correct: nothing to go back to.
+        guard place.index < baseCount || !missed.isEmpty else { missed = []; return }
+        evidence = place.evidence
+        correctCount = place.correct
+        startedAt = Date().addingTimeInterval(-min(7_200, max(0, place.seconds)))
+        if place.index >= baseCount {
+            retryRoundStarted = true
+            steps.append(contentsOf: missed.map { Step(exercise: $0, isRetry: true) })
+        }
+        currentIndex = place.index
+        resumed = true
+    }
+
+    /// Kept after every answer, so a call or a closed app loses nothing.
+    private func savePlace() {
+        guard keepsPlace, phase != .result else { return }
+        let next = min(baseCount, currentIndex + (answered ? 1 : 0))
+        guard next > 0 else { return }
+        LessonPlaces.save(lesson.id, LessonPlace(index: next, count: baseCount, evidence: evidence, missed: missed.map(\.id), correct: correctCount,
+                                                 seconds: Date().timeIntervalSince(startedAt)))
+    }
+
+    /// The first half's time is counted on its own day.
+    func countedHalf() {
+        startedAt = Date()
+        savePlace()
+    }
+
+    func goOnAfterHalf() {
+        stopsAtHalf = false
+        phase = .lesson
     }
 
     var currentStep: Step { steps[currentIndex] }
@@ -103,6 +151,7 @@ final class LessonPlayerViewModel: ObservableObject {
             lastWasCorrect = true
         }
         answered = true
+        savePlace()
     }
 
     /// Three quick wrong answers in a row usually mean guessing out of boredom or tiredness.
@@ -138,8 +187,13 @@ final class LessonPlayerViewModel: ObservableObject {
             arrangedTokens = []
             answered = false
             lastWasCorrect = false
+            if stopsAtHalf, currentIndex == LessonPlace.half(of: baseCount) {
+                phase = .half
+                FeedbackSoundEngine.shared.play(.success)
+            }
         } else {
             phase = .result
+            if keepsPlace { LessonPlaces.clear(lesson.id) }
             FeedbackSoundEngine.shared.play(assessment.passed ? .lessonComplete : .failure)
         }
     }

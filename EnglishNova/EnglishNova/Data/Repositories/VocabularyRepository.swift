@@ -30,6 +30,7 @@ actor VocabularyRepository: VocabularyRepositoryProtocol {
         guard let index = cards.firstIndex(where: { $0.id == cardID }) else { return }
         cards[index] = AdaptiveReviewEngine.reviewed(cards[index], grade: grade, now: now)
         await persist(cards)
+        NotificationCenter.default.post(name: .learningDidChange, object: nil)
     }
 
     func updateMetadata(cardID: String, isFavorite: Bool, tags: [String], note: String) async {

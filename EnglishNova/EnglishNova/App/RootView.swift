@@ -37,25 +37,25 @@ struct RootView: View {
 }
 
 struct MainTabView: View {
-    enum Tab: Hashable { case today, path, tutor, practice, me }
+    enum Tab: Hashable { case today, lessons, practice, me }
     @EnvironmentObject private var container: AppContainer
+    @EnvironmentObject private var session: UserSession
+    @EnvironmentObject private var settings: AppSettings
     @Environment(\.scenePhase) private var scenePhase
     @State private var selection: Tab = .today
     @ObservedObject private var router = AppRouter.shared
+    @ObservedObject private var store = DayPlanStore.shared
 
     var body: some View {
         TabView(selection: $selection) {
-            NavigationStack { LearningHomeView() }
+            NavigationStack { TodayView() }
                 .tabItem { Label(LE("اليوم", "Today"), systemImage: "sun.max.fill") }
                 .tag(Tab.today)
             NavigationStack { PathView() }
-                .tabItem { Label(LE("المسار", "Path"), systemImage: "map.fill") }
-                .tag(Tab.path)
-            NavigationStack { TutorHubView() }
-                .tabItem { Label(LE("المدرّس", "Tutor"), systemImage: "phone.bubble.fill") }
-                .tag(Tab.tutor)
-            NavigationStack { PracticeHubView() }
-                .tabItem { Label(L("التدريب"), systemImage: "waveform.badge.mic") }
+                .tabItem { Label(LE("الدروس", "Lessons"), systemImage: "map.fill") }
+                .tag(Tab.lessons)
+            NavigationStack { PracticeView() }
+                .tabItem { Label(LE("تدرّب", "Practice"), systemImage: "waveform.badge.mic") }
                 .tag(Tab.practice)
             NavigationStack { MeView() }
                 .tabItem { Label(LE("أنا", "Me"), systemImage: "person.crop.circle.fill") }
@@ -64,10 +64,26 @@ struct MainTabView: View {
         .tint(AppTheme.brand)
         .fullScreenCover(item: $router.route) { RoutedScreen(route: $0) }
         .onOpenURL { router.open($0) }
-        .onChange(of: scenePhase) { _, phase in
-            // Re-plan reminders with fresh numbers whenever the app leaves the screen.
-            if phase == .background { Task { await refreshSmartReminders() } }
+        // Whatever is finished anywhere in the app is finished in the day too.
+        .onReceive(NotificationCenter.default.publisher(for: .learningDidChange).debounce(for: .milliseconds(300), scheduler: RunLoop.main)) { _ in
+            Task { await store.refresh(container) }
         }
+        .onChange(of: choices) { _, _ in Task { await store.refresh(container) } }
+        .task { await DayService.shared.start(container) }
+        .onChange(of: scenePhase) { _, phase in
+            switch phase {
+            case .active: Task { await DayService.shared.start(container) }
+            // Re-plan reminders with fresh numbers whenever the app leaves the screen.
+            case .background: Task { await DayService.shared.share(container); await refreshSmartReminders() }
+            default: break
+            }
+        }
+    }
+
+    /// Everything in the settings that changes the day.
+    private var choices: String {
+        let week = settings.week
+        return "\(settings.dailyGoalMinutes) \(settings.reduceLearningPressure) \(week.days.sorted()) \(week.review ?? 0) \(settings.selectedLearningPathway.rawValue) \(session.selectedLevel.rawValue)"
     }
 
     private func refreshSmartReminders() async {
@@ -93,7 +109,8 @@ struct MainTabView: View {
             dueReviews: dueCount,
             openMistakes: RemedialPracticeEngine.items(mistakes: loadedMemory.mistakes, catalog: catalog).count,
             nextLessonTitle: next.map { LE($0.titleAr, $0.titleEn) },
-            measureDue: ProgressMeasure.isDue(loadedProgress) && (ProgressMeasure.daysSinceLast(loadedProgress) ?? 0) % 7 == 0
+            measureDue: ProgressMeasure.isDue(loadedProgress) && (ProgressMeasure.daysSinceLast(loadedProgress) ?? 0) % 7 == 0,
+            freeDays: Set((1...7).filter { day in !settings.week.days.contains(day) && settings.week.review != day })
         )
         await container.reminderService.scheduleSmart(context)
     }

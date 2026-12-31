@@ -5,7 +5,7 @@ import SwiftUI
 @MainActor
 final class AppRouter: ObservableObject {
     static let shared = AppRouter()
-    enum Route: String, Identifiable { case review, call, audio, word, plan; var id: String { rawValue } }
+    enum Route: String, Identifiable { case review, call, audio, word, plan, placement; var id: String { rawValue } }
     @Published var route: Route?
 
     func open(_ url: URL) { if url.scheme == "englishnova", let host = url.host { route = Route(rawValue: host) } }
@@ -14,18 +14,23 @@ final class AppRouter: ObservableObject {
 struct RoutedScreen: View {
     let route: AppRouter.Route
     @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var session: UserSession
 
     var body: some View {
-        NavigationStack {
-            Group {
-                switch route {
-                case .review, .word: ReviewView()
-                case .call: LiveTutorCallView()
-                case .audio: AudioLessonsView()
-                case .plan: DailyPlanView()
+        if route == .plan {
+            DayFlowView(first: nil)
+        } else {
+            NavigationStack {
+                Group {
+                    switch route {
+                    case .review, .word, .plan: ReviewView()
+                    case .call: LiveTutorCallView()
+                    case .audio: AudioLessonsView()
+                    case .placement: PlacementTestView(startingLevel: session.selectedLevel)
+                    }
                 }
+                .toolbar { ToolbarItem(placement: .cancellationAction) { Button(LE("إغلاق", "Close")) { dismiss() } } }
             }
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button(LE("إغلاق", "Close")) { dismiss() } } }
         }
     }
 }
@@ -52,8 +57,8 @@ struct AudioLessonIntent: AppIntent {
 }
 
 struct DailyPlanIntent: AppIntent {
-    static var title: LocalizedStringResource = "خطة اليوم"
-    static var description = IntentDescription("يفتح خطة اليوم المختارة من كل محتوى التطبيق.")
+    static var title: LocalizedStringResource = "ابدأ يومي"
+    static var description = IntentDescription("يبدأ يومك من الخطوة التي توقفت عندها.")
     static var openAppWhenRun = true
     @MainActor func perform() async throws -> some IntentResult { AppRouter.shared.route = .plan; return .result() }
 }
@@ -72,7 +77,7 @@ struct EnglishNovaShortcuts: AppShortcutsProvider {
         AppShortcut(intent: StartReviewIntent(), phrases: ["ابدأ مراجعتي في \(.applicationName)", "Start my review in \(.applicationName)"], shortTitle: "ابدأ مراجعتي", systemImageName: "arrow.triangle.2.circlepath")
         AppShortcut(intent: CallTeacherIntent(), phrases: ["اتصل بمدرّسي في \(.applicationName)", "Call my teacher in \(.applicationName)"], shortTitle: "اتصل بمدرّسي", systemImageName: "phone.bubble.fill")
         AppShortcut(intent: AudioLessonIntent(), phrases: ["شغّل درسًا صوتيًا في \(.applicationName)", "Play an audio lesson in \(.applicationName)"], shortTitle: "درس صوتي", systemImageName: "headphones")
-        AppShortcut(intent: DailyPlanIntent(), phrases: ["افتح خطة اليوم في \(.applicationName)", "Open today's plan in \(.applicationName)"], shortTitle: "خطة اليوم", systemImageName: "list.bullet.clipboard")
+        AppShortcut(intent: DailyPlanIntent(), phrases: ["ابدأ يومي في \(.applicationName)", "افتح خطة اليوم في \(.applicationName)", "Start my day in \(.applicationName)"], shortTitle: "ابدأ يومي", systemImageName: "list.bullet.clipboard")
         AppShortcut(intent: WordOfDayIntent(), phrases: ["كلمة اليوم في \(.applicationName)", "Word of the day in \(.applicationName)"], shortTitle: "كلمة اليوم", systemImageName: "textformat")
     }
 }

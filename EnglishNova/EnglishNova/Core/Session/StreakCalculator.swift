@@ -18,14 +18,18 @@ enum StreakCalculator {
         var freezeEarned: Bool
     }
 
-    static func recordStudy(_ state: State, on date: Date, calendar: Calendar = .current) -> Outcome {
+    static func recordStudy(_ state: State, on date: Date, calendar: Calendar = .current, isPlannedRest: (Date) -> Bool = { _ in false }) -> Outcome {
         var next = state
         var used = 0
 
         if let last = state.lastStudyDate {
             let days = calendar.dateComponents([.day], from: calendar.startOfDay(for: last), to: calendar.startOfDay(for: date)).day ?? 0
             if days <= 0 { return Outcome(state: state, freezesUsed: 0, freezeEarned: false) }
-            let missed = days - 1
+            // A day off that the learner chose is not a missed day.
+            let missed = days > 400 ? days - 1 : (1..<days).filter { offset in
+                guard let day = calendar.date(byAdding: .day, value: offset, to: calendar.startOfDay(for: last)) else { return true }
+                return !isPlannedRest(day)
+            }.count
             if missed == 0 {
                 next.streak += 1
             } else if missed <= state.freezes {

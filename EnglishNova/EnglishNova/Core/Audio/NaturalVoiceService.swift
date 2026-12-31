@@ -99,6 +99,12 @@ actor NaturalVoiceStore {
         }
     }
 
+    /// Saves a clip only if the server already has it. Never asks for a new one, so it costs nothing.
+    func savePrepared(text: String, voice: String, style: String) async {
+        guard localFile(text: text, voice: voice, style: style) == nil, let data = await Self.prepared(text: text, voice: voice, style: style) else { return }
+        try? data.write(to: folder.appendingPathComponent(Self.key(text: text, voice: voice, style: style) + ".m4a"), options: .atomic)
+    }
+
     func cacheSize() -> Int64 {
         let files = (try? FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: [.fileSizeKey])) ?? []
         return files.reduce(0) { $0 + Int64((try? $1.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? 0) }
@@ -120,9 +126,9 @@ actor NaturalVoiceStore {
         return result.data
     }
 
-    private static func fetch(text: String, voice: String, style: String) async -> (data: Data?, source: String) {
-        guard let base = ServerEndpoint.currentURL else { return (nil, "no-server") }
-        // 1. A clip prepared on the server (no account needed).
+    /// A clip prepared on the server (no account needed).
+    private static func prepared(text: String, voice: String, style: String) async -> Data? {
+        guard let base = ServerEndpoint.currentURL else { return nil }
         var components = URLComponents(url: base.appendingPathComponent("voice/clip"), resolvingAgainstBaseURL: false)
         components?.queryItems = [.init(name: "text", value: text), .init(name: "voice", value: voice),
                                   .init(name: "style", value: style)]
@@ -131,9 +137,16 @@ actor NaturalVoiceStore {
             request.cachePolicy = .returnCacheDataElseLoad
             if let (data, response) = try? await URLSession.shared.data(for: request),
                (response as? HTTPURLResponse)?.statusCode == 200, !data.isEmpty {
-                return (data, "prepared")
+                return data
             }
         }
+        return nil
+    }
+
+    private static func fetch(text: String, voice: String, style: String) async -> (data: Data?, source: String) {
+        guard let base = ServerEndpoint.currentURL else { return (nil, "no-server") }
+        // 1. What the server already has.
+        if let data = await prepared(text: text, voice: voice, style: style) { return (data, "prepared") }
         // 2. Ask the server to generate it (signed-in learners).
         if PaidRequestGuard.blocks("voice/speak") { return (nil, "free-test") }
         guard let token = KeychainStore().string(for: "server.authToken"), !token.isEmpty else { return (nil, "signed-out") }

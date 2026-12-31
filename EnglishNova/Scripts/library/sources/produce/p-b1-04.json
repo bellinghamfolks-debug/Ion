@@ -1,0 +1,238 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Telling what happened",
+  "titleAr": "رواية ما حدث",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ while",
+    "given": "I was waiting for the train. I met an old friend.",
+    "answers": [
+     "I met an old friend while I was waiting for the train.",
+     "While I was waiting for the train, I met an old friend.",
+     "I met an old friend while waiting for the train."
+    ],
+    "why": "خلفية ثم حدث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لن تصدق ما حدث!",
+    "given": "",
+    "answers": [
+     "You won't believe what happened!",
+     "You won't believe what happened.",
+     "You'll never believe what happened!",
+     "You'll never believe what happened."
+    ],
+    "why": "افتتاح يشد السامع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He told that he had seen a ghost.",
+    "answers": [
+     "He said that he had seen a ghost.",
+     "He said he had seen a ghost.",
+     "He told me that he had seen a ghost.",
+     "He told me he had seen a ghost."
+    ],
+    "why": "tell تحتاج إلى شخص."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It ____ out that they were cousins!",
+    "answers": [
+     "turned"
+    ],
+    "why": "تبيّن: it turned out."
+   },
+   {
+    "kind": "say",
+    "ask": "يحكي صديقك قصة مدهشة. أظهر اهتمامك واسأل ماذا حدث بعدها",
+    "given": "",
+    "answers": [
+     "Really? What happened next?",
+     "Wow! What happened next?",
+     "No way! What happened next?",
+     "Really? Then what happened?",
+     "Wow, what happened next?",
+     "Really? What happened then?",
+     "No way! Then what happened?"
+    ],
+    "why": "تشجيع على الإكمال."
+   },
+   {
+    "kind": "re",
+    "ask": "رتب الحدثين بـ had",
+    "given": "First she hid the letter. Then her brother came in.",
+    "answers": [
+     "She had hidden the letter before her brother came in.",
+     "When her brother came in, she had hidden the letter.",
+     "When her brother came in, she had already hidden the letter.",
+     "By the time her brother came in, she had hidden the letter.",
+     "Before her brother came in, she had hidden the letter.",
+     "She had already hidden the letter when her brother came in."
+    ],
+    "why": "الأسبق بـ had."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: فجأة سمعنا صرخة.",
+    "given": "",
+    "answers": [
+     "Suddenly, we heard a scream.",
+     "Suddenly we heard a scream.",
+     "All of a sudden, we heard a scream.",
+     "All of a sudden we heard a scream."
+    ],
+    "why": "نقطة التحول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We were so surprise that we couldn't speak.",
+    "answers": [
+     "We were so surprised that we couldn't speak.",
+     "We were so surprised we couldn't speak."
+    ],
+    "why": "شعور الشخص بـ ed."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة steal",
+    "given": "Someone had ____ the painting during the night.",
+    "answers": [
+     "stolen"
+    ],
+    "why": "steal ثم stolen."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى كلام مباشر",
+    "given": "He told me not to move.",
+    "answers": [
+     "\"Don't move,\" he told me.",
+     "\"Don't move,\" he said.",
+     "\"Don't move!\" he said.",
+     "\"Don't move.\"",
+     "\"Don't move!\""
+    ],
+    "why": "نعيد كلامه كما قاله."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كنت على وشك أن أغادر حين دخلت.",
+    "given": "",
+    "answers": [
+     "I was about to leave when she came in.",
+     "I was about to leave when you came in.",
+     "I was just about to leave when she came in."
+    ],
+    "why": "about to على وشك."
+   },
+   {
+    "kind": "say",
+    "ask": "نسيت كلمة وأنت تحكي. اكسب وقتًا",
+    "given": "",
+    "answers": [
+     "What's the word?",
+     "How do you say it?",
+     "What do you call it?",
+     "It's on the tip of my tongue.",
+     "Let me think.",
+     "What's it called?"
+    ],
+    "why": "لا تسكت، بل أشرك السامع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "After he had ate, he fell asleep.",
+    "answers": [
+     "After he had eaten, he fell asleep.",
+     "After he ate, he fell asleep."
+    ],
+    "why": "had مع eaten."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "To make matters ____, it started to snow.",
+    "answers": [
+     "worse"
+    ],
+    "why": "ازداد الأمر سوءًا."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف نتيجة بـ which",
+    "given": "He laughed. That made her angrier.",
+    "answers": [
+     "He laughed, which made her angrier."
+    ],
+    "why": "which تعود على الجملة كلها."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اتضح أن المفتاح كان في جيبي طوال الوقت.",
+    "given": "",
+    "answers": [
+     "It turned out that the key was in my pocket all the time.",
+     "It turned out that the key was in my pocket the whole time.",
+     "It turned out the key was in my pocket the whole time.",
+     "The key turned out to be in my pocket the whole time.",
+     "It turned out that the key had been in my pocket the whole time.",
+     "It turned out the key had been in my pocket the whole time.",
+     "It turned out the key was in my pocket all along.",
+     "It turned out that the key was in my pocket all along."
+    ],
+    "why": "خاتمة طريفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Nobody didn't believe me.",
+    "answers": [
+     "Nobody believed me."
+    ],
+    "why": "نفي واحد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة run",
+    "given": "As soon as he saw us, he ____ away.",
+    "answers": [
+     "ran"
+    ],
+    "why": "حدثان متتابعان."
+   },
+   {
+    "kind": "say",
+    "ask": "انتهت قصتك. لخص نهايتها: الجميع بخير",
+    "given": "",
+    "answers": [
+     "In the end, everyone was fine.",
+     "Anyway, everyone was fine in the end.",
+     "In the end, everyone was OK.",
+     "Anyway, everyone was OK in the end.",
+     "Luckily, everyone was fine.",
+     "In the end, everybody was fine."
+    ],
+    "why": "in the end لا at the end."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ She asked him",
+    "given": "\"Why did you lie?\"",
+    "answers": [
+     "She asked him why he had lied.",
+     "She asked him why he lied."
+    ],
+    "why": "سؤال منقول بلا did."
+   }
+  ]
+ },
+ "log": []
+}

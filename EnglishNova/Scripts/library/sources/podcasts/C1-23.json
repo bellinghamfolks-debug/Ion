@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "Thirty Percent",
+  "titleAr": "ثلاثون بالمئة",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Delphine, you've forecast the weather for a quarter of a century. What's the most common complaint?",
+    "ar": "دلفين، تتنبئين بالطقس منذ ربع قرن. ما أكثر شكوى تسمعينها؟"
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "\"You said thirty percent, and I got soaked.\" As though I'd broken a promise.",
+    "ar": "«قلتِ ثلاثون بالمئة وابتللت تمامًا». كأنني أخلفت وعدًا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Had you, in a sense?",
+    "ar": "أما أخلفته بمعنى ما؟"
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "On the contrary. If I say thirty percent on ten different days, it ought to rain on about three of them. If it never rained, I'd be a very bad forecaster.",
+    "ar": "على العكس. إن قلت ثلاثين بالمئة في عشرة أيام مختلفة فينبغي أن تمطر في نحو ثلاثة منها. ولو لم تمطر أبدًا لكنت متنبئة سيئة جدًا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "So you can't be judged on a single afternoon.",
+    "ar": "إذن لا يمكن الحكم عليك من عصر يوم واحد."
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "That's the maddening part. The one afternoon that people remember is the only thing that proves nothing.",
+    "ar": "هذا هو الجزء المثير للجنون. العصر الوحيد الذي يتذكره الناس هو الشيء الوحيد الذي لا يثبت شيئًا."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Why not simply tell us whether to take an umbrella?",
+    "ar": "لماذا لا تقولين لنا ببساطة هل نأخذ مظلة؟"
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "Because I don't know what you'd lose. A man walking to the store and a couple getting married in a garden shouldn't make the same decision about the same cloud.",
+    "ar": "لأنني لا أعرف ماذا ستخسر. الرجل الذاهب إلى المتجر والعروسان اللذان يتزوجان في حديقة لا ينبغي أن يتخذا القرار نفسه بشأن الغيمة نفسها."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "You supply the odds, and we supply the stakes.",
+    "ar": "أنتِ تقدمين الاحتمال، ونحن نقدم حجم الخسارة."
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "I may steal that.",
+    "ar": "قد أسرق هذه العبارة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "Have you ever been tempted to exaggerate, to be on the safe side?",
+    "ar": "هل أغراك يومًا أن تبالغي احتياطًا؟"
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "Once, early on. I doubled the risk of a storm that was merely possible. Everyone stayed in, and the sun shone all day.",
+    "ar": "مرة في بداياتي. ضاعفت احتمال عاصفة كانت ممكنة لا أكثر. بقي الجميع في بيوتهم وأشرقت الشمس طوال اليوم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "No harm done, surely.",
+    "ar": "لم يقع ضرر بالتأكيد."
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "Not that day. But I'd spent something that I needed the following winter, when it was ninety percent and half of them went sailing.",
+    "ar": "ليس في ذلك اليوم. لكنني أنفقت شيئًا احتجت إليه في الشتاء التالي، حين كان الاحتمال تسعين بالمئة وخرج نصفهم للإبحار."
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-male",
+    "text": "What had you spent?",
+    "ar": "ماذا أنفقت؟"
+   },
+   {
+    "speaker": "Delphine",
+    "voice": "us-female",
+    "text": "The right to be believed. You only get issued with it once.",
+    "ar": "الحق في أن أُصدَّق. لا يُصرف لك إلا مرة واحدة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does rain on a \"thirty percent\" day prove nothing?",
+    "choices": [
+     "Such forecasts are tested over many days.",
+     "The forecast was given too late that day.",
+     "Rain is impossible to measure exactly."
+    ],
+    "answer": "Such forecasts are tested over many days.",
+    "why": "الحكم على التنبؤ بأيام كثيرة لا بيوم واحد."
+   },
+   {
+    "q": "Why won't Delphine tell people what to do?",
+    "choices": [
+     "People risk different things on the same day.",
+     "She is afraid of being taken to court.",
+     "Her employers have always forbidden her to do so."
+    ],
+    "answer": "People risk different things on the same day.",
+    "why": "المتجر ليس كالعرس في حديقة."
+   },
+   {
+    "q": "What did her exaggeration cost?",
+    "choices": [
+     "People's trust when it really mattered",
+     "Her position at the weather service",
+     "The lives of several careless sailors"
+    ],
+    "answer": "People's trust when it really mattered",
+    "why": "حين حذّرت بصدق في الشتاء خرج نصفهم للإبحار."
+   }
+  ],
+  "words": [
+   {
+    "en": "soaked",
+    "ar": "مبتل تمامًا"
+   },
+   {
+    "en": "on the contrary",
+    "ar": "على العكس"
+   },
+   {
+    "en": "odds",
+    "ar": "احتمالات"
+   },
+   {
+    "en": "stakes",
+    "ar": "ما هو معرض للخسارة"
+   },
+   {
+    "en": "exaggerate",
+    "ar": "يبالغ"
+   }
+  ]
+ },
+ "log": []
+}

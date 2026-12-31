@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Word for Tomorrow",
+  "titleAr": "كلمة الغد",
+  "lines": [
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "The recorder's on, Mirela. Whenever you're ready.",
+    "ar": "المسجل يعمل يا ميريلا. متى ما كنت مستعدة."
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "You people always say that, and then you look at your watches.",
+    "ar": "أنتم تقولون ذلك دائمًا ثم تنظرون إلى ساعاتكم."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "How many of you still speak it?",
+    "ar": "كم منكم ما زال يتكلمها؟"
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "Two. Me and my cousin in the valley, and we're not on speaking terms.",
+    "ar": "اثنان. أنا وابن عمي في الوادي، ونحن متخاصمان لا نتكلم."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "You're telling me that an entire language has gone silent because of a quarrel?",
+    "ar": "تقولين لي إن لغة كاملة صمتت بسبب شجار؟"
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "Because of a cow, strictly speaking.",
+    "ar": "بسبب بقرة، على وجه الدقة."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "Last week you gave me the words for snow and for bread. I wondered about \"tomorrow.\"",
+    "ar": "في الأسبوع الماضي أعطيتني كلمتي الثلج والخبز. وكنت أتساءل عن «الغد»."
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "We haven't got one. We say \"the day that is looking at us.\"",
+    "ar": "ليست عندنا كلمة له. نقول «اليوم الذي ينظر إلينا»."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "That's extraordinary. Your people must have had a profoundly different idea of time.",
+    "ar": "هذا مدهش. لا بد أن قومك كانت لديهم فكرة مختلفة جدًا عن الزمن."
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "You said that about the bread, too. We just had a grandmother who talked like that, and it caught on.",
+    "ar": "قلت هذا عن الخبز أيضًا. كانت لنا جدة تتكلم هكذا فحسب، فانتشر التعبير."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "Forgive me. We do rather fall in love with our examples.",
+    "ar": "اعذريني. نحن نميل إلى أن نقع في غرام أمثلتنا."
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "Do you know what I miss? Not the pretty words. I miss being interrupted.",
+    "ar": "هل تعرف ما أفتقده؟ ليست الكلمات الجميلة. أفتقد أن يقاطعني أحد."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "Interrupted?",
+    "ar": "أن يقاطعك؟"
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "You sit there so politely. In my language nobody ever let me finish a sentence. That's how I knew that they'd understood it.",
+    "ar": "تجلس أنت هناك بكل أدب. في لغتي لم يدعني أحد أنهي جملة قط. وهكذا كنت أعرف أنهم فهموها."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "A recording can't do that for you.",
+    "ar": "التسجيل لا يستطيع أن يفعل ذلك لك."
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "No. So turn that thing off, and fetch my coat.",
+    "ar": "لا. فأطفئ ذلك الشيء وأحضر معطفي."
+   },
+   {
+    "speaker": "Ansel",
+    "voice": "us-male",
+    "text": "Where are we going?",
+    "ar": "إلى أين نذهب؟"
+   },
+   {
+    "speaker": "Mirela",
+    "voice": "uk-female",
+    "text": "To the valley. I've thought of something unforgivable to say about that cow, and he's the only man alive who would laugh.",
+    "ar": "إلى الوادي. خطر لي شيء لا يُغتفر أقوله عن تلك البقرة، وهو الرجل الوحيد على قيد الحياة الذي سيضحك له."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Mirela gently mock in Ansel?",
+    "choices": [
+     "his habit of seeing deep meaning everywhere",
+     "his poor pronunciation of her language",
+     "his lack of interest in ordinary words"
+    ],
+    "answer": "his habit of seeing deep meaning everywhere",
+    "why": "قال الكلام نفسه عن الخبز، والأمر مجرد جدة."
+   },
+   {
+    "q": "Why does she miss being interrupted?",
+    "choices": [
+     "It showed that people were following her.",
+     "It gave her time to choose better words.",
+     "It reminded her of her schooldays."
+    ],
+    "answer": "It showed that people were following her.",
+    "why": "هكذا كنت أعرف أنهم فهموها."
+   },
+   {
+    "q": "Why does she decide to visit her cousin?",
+    "choices": [
+     "A language needs someone to share it with.",
+     "She wants to buy back the family cow.",
+     "Ansel has offered to pay for the whole trip."
+    ],
+    "answer": "A language needs someone to share it with.",
+    "why": "هو الوحيد الذي سيضحك لنكتتها بلغتهما."
+   }
+  ],
+  "words": [
+   {
+    "en": "on speaking terms",
+    "ar": "على وفاق يسمح بالكلام"
+   },
+   {
+    "en": "strictly speaking",
+    "ar": "على وجه الدقة"
+   },
+   {
+    "en": "profoundly",
+    "ar": "بعمق"
+   },
+   {
+    "en": "caught on",
+    "ar": "انتشر"
+   },
+   {
+    "en": "unforgivable",
+    "ar": "لا يُغتفر"
+   }
+  ]
+ },
+ "log": []
+}

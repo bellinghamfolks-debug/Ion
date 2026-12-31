@@ -92,7 +92,8 @@ struct MainTabView: View {
             streak: session.streak,
             dueReviews: dueCount,
             openMistakes: RemedialPracticeEngine.items(mistakes: loadedMemory.mistakes, catalog: catalog).count,
-            nextLessonTitle: next.map { LE($0.titleAr, $0.titleEn) }
+            nextLessonTitle: next.map { LE($0.titleAr, $0.titleEn) },
+            measureDue: ProgressMeasure.isDue(loadedProgress) && (ProgressMeasure.daysSinceLast(loadedProgress) ?? 0) % 7 == 0
         )
         await container.reminderService.scheduleSmart(context)
     }

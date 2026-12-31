@@ -1,0 +1,1042 @@
+{
+ "doc": {
+  "title": "The Summer the Water Went",
+  "titleAr": "صيف انحسار الماء",
+  "blurbAr": "في سنة الجفاف ينخفض ماء السد فتظهر القرية التي غرقت قبل خمسين عامًا. يعود ثلاثة إخوة إلى باب بيتهم، ومعهم سؤال لم يجرؤ أحد على طرحه على أبيهم.",
+  "chapters": [
+   {
+    "title": "The Steeple",
+    "titleAr": "برج الكنيسة",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "It was my brother who rang, which was in itself alarming, because Conrad regards the telephone as a device for reporting deaths.",
+      "ar": "كان أخي هو من اتصل، وهذا في حد ذاته مقلق، لأن كونراد يعد الهاتف جهازًا للإبلاغ عن الوفيات."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "The steeple's out.",
+      "ar": "لقد ظهر البرج."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I asked him to repeat it, although I had understood perfectly well.",
+      "ar": "طلبت منه أن يعيدها، مع أنني فهمت تمامًا."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "Two meters of it. It's on the news. They're saying that we'll have the whole street by August if it doesn't rain.",
+      "ar": "متران منه. الخبر في الأخبار. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I should explain that I was born at the bottom of a lake.",
+      "ar": "ينبغي أن أوضح أنني ولدت في قاع بحيرة."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "It wasn't a lake at the time. It was a village called Harrow Down, with forty houses, a school and a bad-tempered goose. When I was seven, they closed the dam, and the river came up the high street at about the pace of a man looking for his keys.",
+      "ar": "لم تكن بحيرة حينها. كانت قرية اسمها هارو داون، فيها أربعون بيتًا ومدرسة وإوزة سيئة الطباع. حين كنت في السابعة أغلقوا السد، وصعد النهر الشارع الرئيسي بسرعة رجل يبحث عن مفاتيحه."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "We were given new houses on the hill, with electric light and proper drains. People came from the ministry to photograph us being grateful.",
+      "ar": "أُعطينا بيوتًا جديدة على التل، بضوء كهربائي ومجارٍ سليمة. وجاء أناس من الوزارة ليصورونا ونحن ممتنون."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "My mother never once looked out of the window on that side. She put a wardrobe in front of it.",
+      "ar": "لم تنظر أمي مرة واحدة من النافذة في تلك الجهة. وضعت خزانة أمامها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "And now, after three winters without rain, the thing that we didn't talk about was coming up to have a look at us.",
+      "ar": "والآن، بعد ثلاثة شتاءات بلا مطر، كان الشيء الذي لا نتكلم عنه يصعد ليلقي علينا نظرة."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "I've told Iris. She's flying in on Friday.",
+      "ar": "أخبرت آيريس. ستصل بالطائرة يوم الجمعة."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Iris hasn't been home for eleven years!",
+      "ar": "لم تعد آيريس إلى البيت منذ إحدى عشرة سنة!"
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "She said that she wouldn't miss it for the world. Then she said something about Father, and I told her that it was a bad line.",
+      "ar": "قالت إنها لن تفوّته مهما كان. ثم قالت شيئًا عن أبي، فقلت لها إن الخط سيئ."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Was it a bad line?",
+      "ar": "هل كان الخط سيئًا؟"
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "It was perfectly clear.",
+      "ar": "كان واضحًا تمامًا."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I drove up that same evening. The water was the color of tea, and out in the middle stood a small black point, like a pencil that somebody has pushed up through a tablecloth.",
+      "ar": "قدت السيارة إلى هناك في المساء نفسه. كان الماء بلون الشاي، وفي وسطه نقطة سوداء صغيرة كقلم دفعه أحدهم من تحت مفرش."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "There was a man sitting on the wall, eating a sandwich, and he nodded at it as if it were an acquaintance. He told me that they were selling ice cream at the weekend.",
+      "ar": "كان رجل جالسًا على الجدار يأكل شطيرة، فأومأ إليها كأنها من معارفه. وقال لي إنهم سيبيعون المثلجات في عطلة نهاية الأسبوع."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I found that I was counting along from the steeple, left to right. School. Forge. The Bells. And then a gap, where nothing was showing yet, and I knew to the centimeter what was underneath.",
+      "ar": "وجدتني أعد من البرج من اليسار إلى اليمين. المدرسة. ورشة الحدادة. بيت آل بيل. ثم فراغ لم يظهر فيه شيء بعد، وكنت أعرف بالسنتيمتر ما الذي تحته."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What has caused the village to reappear?",
+      "choices": [
+       "a drought lasting several years",
+       "the deliberate opening of the dam",
+       "repair work ordered by the ministry"
+      ],
+      "answer": "a drought lasting several years",
+      "why": "ثلاثة شتاءات بلا مطر."
+     },
+     {
+      "q": "What does the wardrobe show about the mother?",
+      "choices": [
+       "She couldn't bear to see the lake.",
+       "She was afraid of burglars.",
+       "She thought the new house was ugly."
+      ],
+      "answer": "She couldn't bear to see the lake.",
+      "why": "وضعته أمام النافذة المطلة على الماء."
+     },
+     {
+      "q": "What is suggested by \"It was perfectly clear\"?",
+      "choices": [
+       "Conrad had avoided a painful subject.",
+       "Conrad's telephone had been repaired.",
+       "Conrad hadn't recognized his sister."
+      ],
+      "answer": "Conrad had avoided a painful subject.",
+      "why": "تهرّب من الحديث عن الأب بحجة الخط."
+     }
+    ],
+    "words": [
+     {
+      "en": "steeple",
+      "ar": "برج الكنيسة"
+     },
+     {
+      "en": "alarming",
+      "ar": "مقلق"
+     },
+     {
+      "en": "drains",
+      "ar": "مجارٍ"
+     },
+     {
+      "en": "wardrobe",
+      "ar": "خزانة ملابس"
+     },
+     {
+      "en": "acquaintance",
+      "ar": "معرفة"
+     }
+    ]
+   },
+   {
+    "title": "Ice Cream at the Funeral",
+    "titleAr": "مثلجات في الجنازة",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "By July, there was a car park.",
+      "ar": "بحلول يوليو صار هناك موقف سيارات."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "The roofs had gone long ago, so what rose out of the water was a village drawn in outline: walls to the height of a man's waist, doorsteps, the stone rim of the well.",
+      "ar": "كانت السقوف قد زالت منذ زمن، فما خرج من الماء كان قرية مرسومة بالخطوط: جدران بارتفاع خصر رجل، وعتبات، وحافة البئر الحجرية."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Visitors walked up and down the high street taking pictures of each other in what had been the butcher's.",
+      "ar": "كان الزوار يمشون في الشارع الرئيسي ذهابًا وإيابًا، ويصور بعضهم بعضًا في ما كان دكان الجزار."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "It's like a funeral with an ice-cream van.",
+      "ar": "كأنها جنازة فيها عربة مثلجات."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "My sister had arrived with one small bag and a great deal of perfume. She's the eldest. She was fourteen when we left, which means that she lost a good deal more than I did.",
+      "ar": "وصلت أختي بحقيبة صغيرة واحدة وكثير من العطر. هي الكبرى. كانت في الرابعة عشرة حين رحلنا، وهذا يعني أنها فقدت أكثر مني كثيرًا."
+     },
+     {
+      "speaker": "Vendor",
+      "voice": "us-male",
+      "text": "Vanilla or strawberry, ladies? Are you from round here?",
+      "ar": "فانيليا أم فراولة يا سيدات؟ هل أنتما من هذه الناحية؟"
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "You're standing in my piano lesson.",
+      "ar": "أنت واقف في درس البيانو الخاص بي."
+     },
+     {
+      "speaker": "Vendor",
+      "voice": "us-male",
+      "text": "I beg your pardon?",
+      "ar": "عفوًا؟"
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Miss Tarrant's front room. The piano was just where you've put the cones.",
+      "ar": "غرفة الآنسة تارانت الأمامية. كان البيانو حيث وضعت أقماع المثلجات تمامًا."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "To his credit, he moved the van. It took him twenty minutes, and he wouldn't let us pay for the strawberry.",
+      "ar": "يُحسب له أنه حرّك العربة. احتاج إلى عشرين دقيقة، ولم يدعنا ندفع ثمن مثلجات الفراولة."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "Ours will be the week after next, if it keeps falling at this rate.",
+      "ar": "سيظهر بيتنا بعد أسبوعين إن استمر الماء في الانخفاض بهذا المعدل."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Conrad had made a chart. He had been measuring the level every evening with a stick, as he would have measured a patient's temperature.",
+      "ar": "كان كونراد قد أعد جدولًا. وكان يقيس المستوى كل مساء بعصا كما يقيس حرارة مريض."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "And will he come down and see it?",
+      "ar": "وهل سينزل هو ليراه؟"
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "He's eighty-eight, Iris. He doesn't care to be driven.",
+      "ar": "إنه في الثامنة والثمانين يا آيريس. ولا يحب أن يقود به أحد."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "He doesn't care to be asked, you mean.",
+      "ar": "تقصد أنه لا يحب أن يُسأل."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Nobody answered her. A child had found the goose's trough, and was sailing a paper cup in it.",
+      "ar": "لم يجبها أحد. كان طفل قد وجد حوض الإوزة وراح يبحر فيه بكأس ورقية."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Everybody on that hill had fifty years to say it, and they've all just been terribly polite. Someone in this village signed first. And after he'd signed, the others had no choice.",
+      "ar": "كان أمام كل من على ذلك التل خمسون سنة ليقولها، لكنهم جميعًا كانوا مهذبين جدًا. هناك من وقّع أولًا في هذه القرية. وبعد أن وقّع لم يبقَ للآخرين خيار."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I remember that my ice cream had begun to run down my wrist, and that I didn't do anything about it.",
+      "ar": "أذكر أن المثلجات بدأت تسيل على معصمي وأنني لم أفعل شيئًا حيال ذلك."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "There's no evidence for that whatsoever.",
+      "ar": "لا دليل على ذلك إطلاقًا."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "No. There's only the fact that we were given the house with the garden.",
+      "ar": "لا. ليس هناك سوى أننا أُعطينا البيت ذا الحديقة."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Iris find offensive?",
+      "choices": [
+       "People treat a place of loss as an attraction.",
+       "The ice cream costs more than it should.",
+       "The visitors have damaged the walls."
+      ],
+      "answer": "People treat a place of loss as an attraction.",
+      "why": "جنازة فيها عربة مثلجات."
+     },
+     {
+      "q": "How does the vendor respond to Iris?",
+      "choices": [
+       "with quiet respect",
+       "with a rude joke",
+       "with a demand for money"
+      ],
+      "answer": "with quiet respect",
+      "why": "حرّك العربة ولم يقبل الثمن."
+     },
+     {
+      "q": "What does Iris suspect?",
+      "choices": [
+       "Their father was the first to accept the dam.",
+       "Conrad has always hidden an important letter.",
+       "Miss Tarrant was forced to leave alone."
+      ],
+      "answer": "Their father was the first to accept the dam.",
+      "why": "هناك من وقّع أولًا، ونحن أُعطينا البيت ذا الحديقة."
+     }
+    ],
+    "words": [
+     {
+      "en": "in outline",
+      "ar": "بالخطوط العامة"
+     },
+     {
+      "en": "rim",
+      "ar": "حافة"
+     },
+     {
+      "en": "rate",
+      "ar": "معدل"
+     },
+     {
+      "en": "trough",
+      "ar": "حوض"
+     },
+     {
+      "en": "evidence",
+      "ar": "دليل"
+     }
+    ]
+   },
+   {
+    "title": "The House With the Garden",
+    "titleAr": "البيت ذو الحديقة",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "My father was shelling peas when we came in, and he went on shelling them.",
+      "ar": "كان أبي يقشر البازلاء حين دخلنا، وواصل تقشيرها."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "You'll have been down there, then.",
+      "ar": "كنتم هناك إذن."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "We have. You can see the step.",
+      "ar": "نعم. يمكنك أن ترى العتبة."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Is it cracked?",
+      "ar": "هل هي مشروخة؟"
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "It was such a strange thing to ask that we both looked at him.",
+      "ar": "كان سؤالًا غريبًا إلى حد أننا نظرنا إليه معًا."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Your mother dropped an iron pan on it the day that Conrad was born. I always meant to see to it.",
+      "ar": "أسقطت أمكم عليها مقلاة حديدية يوم ولد كونراد. وكنت أنوي دائمًا أن أصلحها."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Father, who signed first?",
+      "ar": "أبي، من وقّع أولًا؟"
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "She said it just like that, with her coat still on. Eleven years and an ocean, and she couldn't wait until the kettle had boiled.",
+      "ar": "قالتها هكذا، ومعطفها ما زال عليها. إحدى عشرة سنة ومحيط، ولم تستطع أن تنتظر حتى تغلي الغلاية."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "A pea rolled across the table. He stopped it with one finger, and considered it.",
+      "ar": "تدحرجت حبة بازلاء على الطاولة. أوقفها بإصبع واحد وتأملها."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "What have they been saying?",
+      "ar": "ماذا يقولون؟"
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Nothing. That's what I've come about.",
+      "ar": "لا شيء. وهذا ما جئت من أجله."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Then it seems to me that you have your answer, and you've had it for some time.",
+      "ar": "إذن يبدو لي أن جوابك عندك، وأنه عندك منذ مدة."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "He tipped the empty pods into the bucket and carried the bowl to the sink. His back was very straight. I remember thinking that he had been holding it like that for fifty years, and that it must hurt.",
+      "ar": "أفرغ القشور في الدلو وحمل الوعاء إلى المغسلة. كان ظهره مستقيمًا جدًا. وأذكر أنني فكرت أنه يحمله هكذا منذ خمسين سنة، ولا بد أن ذلك يؤلمه."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Is that all that you're going to say?",
+      "ar": "هل هذا كل ما ستقوله؟"
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Your sister will show you where the towels are.",
+      "ar": "ستريك أختك مكان المناشف."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Iris went out by the back door, and we heard the gate. She has always been able to make a gate speak for her.",
+      "ar": "خرجت آيريس من الباب الخلفي وسمعنا البوابة. كانت دائمًا قادرة على أن تجعل البوابة تتكلم عنها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "\"You might have denied it,\" I told him. \"I'd have believed you.\"",
+      "ar": "قلت له: «كان بإمكانك أن تنكر. وكنت سأصدقك»."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "I know that you would, Nell. That's why I never told you. You'd have had to choose between two things to believe, and you were only seven.",
+      "ar": "أعرف ذلك يا نيل. ولهذا لم أخبرك قط. كنت ستضطرين إلى الاختيار بين أمرين تصدقينهما، ولم تكوني إلا في السابعة."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I'm fifty-seven.",
+      "ar": "أنا في السابعة والخمسين."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Are you? Good heavens.",
+      "ar": "حقًا؟ يا إلهي."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Then he dried his hands, one finger at a time, and asked me whether the pear tree had left a stump.",
+      "ar": "ثم جفف يديه إصبعًا إصبعًا، وسألني هل بقي من شجرة الكمثرى جذع."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How does the father respond to the accusation?",
+      "choices": [
+       "He neither admits nor denies it.",
+       "He denies it with great anger.",
+       "He blames his neighbors for it."
+      ],
+      "answer": "He neither admits nor denies it.",
+      "why": "«جوابك عندك منذ مدة»."
+     },
+     {
+      "q": "What does Nell notice about his back?",
+      "choices": [
+       "It seems to carry an old burden.",
+       "It was injured while building the dam.",
+       "It has bent with age and hard work."
+      ],
+      "answer": "It seems to carry an old burden.",
+      "why": "مستقيم كأنه يحمله منذ خمسين سنة."
+     },
+     {
+      "q": "Why had he never told Nell?",
+      "choices": [
+       "He didn't want to force a choice on a child.",
+       "He thought that she would repeat it in school.",
+       "He believed that she already knew."
+      ],
+      "answer": "He didn't want to force a choice on a child.",
+      "why": "كانت ستختار بين أمرين وهي في السابعة."
+     }
+    ],
+    "words": [
+     {
+      "en": "shelling",
+      "ar": "يقشر البازلاء"
+     },
+     {
+      "en": "considered",
+      "ar": "تأمل"
+     },
+     {
+      "en": "tipped",
+      "ar": "أفرغ بالإمالة"
+     },
+     {
+      "en": "denied",
+      "ar": "أنكر"
+     },
+     {
+      "en": "stump",
+      "ar": "جذع مقطوع"
+     }
+    ]
+   },
+   {
+    "title": "Minutes of the Meeting",
+    "titleAr": "محضر الاجتماع",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Conrad has never believed in anything that wasn't written down, so he took me to the county archive.",
+      "ar": "لم يؤمن كونراد قط بشيء غير مكتوب، فأخذني إلى أرشيف المقاطعة."
+     },
+     {
+      "speaker": "Archivist",
+      "voice": "us-male",
+      "text": "Harrow Down. You're the fourth this week. It's in demand now that it's dry.",
+      "ar": "هارو داون. أنتما رابع من يأتي هذا الأسبوع. صار مطلوبًا الآن بعد أن جف."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "He brought us a gray box, and left us alone with it, which I thought was delicate of him.",
+      "ar": "أحضر لنا صندوقًا رماديًا وتركنا وحدنا معه، ورأيت في ذلك لباقة منه."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "\"Public meeting, the ninth of October. Present: thirty-eight householders.\" Here. \"Mr. T. Ashby addressed the meeting.\"",
+      "ar": "«اجتماع عام، التاسع من أكتوبر. الحاضرون: ثمانية وثلاثون رب أسرة». هنا. «خاطب السيد ت. أشبي الاجتماع»."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "That's Father.",
+      "ar": "هذا أبي."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "\"Mr. Ashby stated that he had walked to the ministry and back, and had been shown the plans. The valley would be flooded whether or not the village agreed.\"",
+      "ar": "«ذكر السيد أشبي أنه ذهب ماشيًا إلى الوزارة وعاد، وأنهم أروه المخططات. سيُغمر الوادي سواء وافقت القرية أم لم توافق»."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Walked? It was sixty kilometers.",
+      "ar": "ماشيًا؟ إنها ستون كيلومترًا."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "\"The offer of new houses would be withdrawn from any village that resisted. He had asked for this in writing, and had been laughed at.\"",
+      "ar": "«سيُسحب عرض البيوت الجديدة من أي قرية تقاوم. وقد طلب ذلك كتابة فضحكوا منه»."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I noticed that my brother was reading in the voice he uses for bad results.",
+      "ar": "لاحظت أن أخي يقرأ بالصوت الذي يستعمله للنتائج السيئة."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "\"Mr. Bell called him a coward. Mr. Ashby said that this might be so, but that Mr. Bell had five children, and it would be winter in eight weeks.\"",
+      "ar": "«وصفه السيد بيل بالجبان. فقال السيد أشبي إن هذا قد يكون صحيحًا، لكن للسيد بيل خمسة أطفال، والشتاء بعد ثمانية أسابيع»."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "And did they vote?",
+      "ar": "وهل صوّتوا؟"
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "No. They couldn't bring themselves to. Listen. \"It was agreed that nobody wished to be the first to sign. Mr. Ashby then said that, in that case, somebody had better be hated, and that he would prefer it to be done quickly.\"",
+      "ar": "لا. لم يستطيعوا. اسمعي. «اتُّفق على أن أحدًا لا يرغب في أن يكون أول من يوقّع. فقال السيد أشبي إنه في هذه الحالة يحسن أن يُكره أحدهم، وإنه يفضل أن يتم ذلك بسرعة»."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "There was a drawing of a goose in the margin. Whoever was taking the minutes had needed to look at something else for a while.",
+      "ar": "كان في الهامش رسم إوزة. لقد احتاج كاتب المحضر إلى أن ينظر إلى شيء آخر لبعض الوقت."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "Thirty-eight people heard him say that, Nell. They knew. Every one of them knew why he'd done it.",
+      "ar": "سمعه ثمانية وثلاثون شخصًا يقول ذلك يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "And let us grow up without a word.",
+      "ar": "وتركونا نكبر دون كلمة."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "What would they have said? \"Your father took the blame because we asked him to, and it has been a great convenience\"?",
+      "ar": "ماذا كانوا سيقولون؟ «تحمّل أبوكم اللوم لأننا طلبنا منه ذلك، وكان في هذا راحة كبيرة لنا»؟"
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "The archivist asked if we'd like a copy. Conrad, who photographs his own parking tickets, said that he didn't think he'd need one.",
+      "ar": "سألنا أمين الأرشيف هل نريد نسخة. فقال كونراد، الذي يصور حتى مخالفات وقوفه، إنه لا يظن أنه سيحتاج إليها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "In the car, he sat for a long time without starting the engine.",
+      "ar": "وفي السيارة جلس طويلًا دون أن يشغل المحرك."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What had the ministry made clear?",
+      "choices": [
+       "The village would be flooded in any case.",
+       "The village could refuse if it wished.",
+       "The village would be moved after a vote."
+      ],
+      "answer": "The village would be flooded in any case.",
+      "why": "سواء وافقت القرية أم لا."
+     },
+     {
+      "q": "Why did Ashby sign first?",
+      "choices": [
+       "so that others wouldn't have to bear the shame",
+       "because the ministry had promised him a bigger house",
+       "because he wanted to defeat Mr. Bell"
+      ],
+      "answer": "so that others wouldn't have to bear the shame",
+      "why": "«يحسن أن يُكره أحدهم»."
+     },
+     {
+      "q": "What shocks Conrad most?",
+      "choices": [
+       "The neighbors had always known the truth.",
+       "The meeting had never been recorded.",
+       "His father had walked sixty kilometers."
+      ],
+      "answer": "The neighbors had always known the truth.",
+      "why": "ثمانية وثلاثون شخصًا سمعوه وسكتوا."
+     }
+    ],
+    "words": [
+     {
+      "en": "in demand",
+      "ar": "مطلوب"
+     },
+     {
+      "en": "withdrawn",
+      "ar": "مسحوب"
+     },
+     {
+      "en": "resisted",
+      "ar": "قاوم"
+     },
+     {
+      "en": "coward",
+      "ar": "جبان"
+     },
+     {
+      "en": "convenience",
+      "ar": "راحة ومنفعة"
+     }
+    ]
+   },
+   {
+    "title": "The Step",
+    "titleAr": "العتبة",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Our house came out on the eleventh of August, a little before breakfast.",
+      "ar": "ظهر بيتنا في الحادي عشر من أغسطس قبل الفطور بقليل."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "There was less of it than of the others. The river had always run faster on that side. Four low walls, a hearth, and the doorstep.",
+      "ar": "بقي منه أقل مما بقي من غيره. كان النهر دائمًا أسرع في تلك الجهة. أربعة جدران منخفضة وموقد وعتبة الباب."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "It's so small. I've been homesick for a mansion.",
+      "ar": "إنه صغير جدًا. كنت أحن إلى قصر."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "And then I heard an engine, and turned round, and there was Conrad's car coming down the old road over the dried mud, at a walking pace, with Father sitting bolt upright beside him in his funeral suit.",
+      "ar": "ثم سمعت محركًا فالتفت، فإذا بسيارة كونراد نازلة على الطريق القديم فوق الطين الجاف بسرعة المشي، وأبي جالس بجانبه منتصبًا ببدلة الجنازات."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "He wouldn't take an arm. He walked up what had been the path, stopped in front of the step, and wiped his feet.",
+      "ar": "لم يقبل أن يتكئ على ذراع. مشى على ما كان الممر، ووقف أمام العتبة، ومسح قدميه."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "Cracked. I told you.",
+      "ar": "مشروخة. قلت لكم."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Conrad telephoned me last night. He read me the minutes.",
+      "ar": "اتصل بي كونراد ليلة أمس. وقرأ لي المحضر."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "He'd no business to.",
+      "ar": "لم يكن ذلك من شأنه."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "Why didn't you say? I've called you things, in my head, in two countries. You let me.",
+      "ar": "لماذا لم تقل؟ لقد وصفتك في رأسي بأوصاف في بلدين. وتركتني أفعل."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "It wouldn't have been any use if I'd gone about explaining it. The whole point of a person to blame is that he keeps still.",
+      "ar": "ما كان لينفع شيء لو أنني رحت أشرحه. قيمة من يُلام كلها في أن يثبت مكانه."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "People had begun to gather. Not the visitors, who had the decency to stay by the well, but the others, from the hill. The young ones had brought chairs for the old ones.",
+      "ar": "بدأ الناس يتجمعون. لا الزوار، فقد كان عندهم من الذوق ما أبقاهم عند البئر، بل الآخرون من التل. وأحضر الشباب كراسي للكبار."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Old Mrs. Bell came right up to the wall. She must have been ninety. She looked at the place where our front door had been, and she knocked on the air.",
+      "ar": "تقدمت السيدة بيل العجوز حتى الجدار. لا بد أنها في التسعين. نظرت إلى المكان الذي كان فيه باب بيتنا وطرقت الهواء."
+     },
+     {
+      "speaker": "Mrs. Bell",
+      "voice": "uk-female",
+      "text": "Thomas Ashby. My husband called you a coward.",
+      "ar": "توماس أشبي. لقد وصفك زوجي بالجبان."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "He did, Annie. I remember the evening.",
+      "ar": "نعم يا آني. أذكر تلك الأمسية."
+     },
+     {
+      "speaker": "Mrs. Bell",
+      "voice": "uk-female",
+      "text": "He cried when we got home, and he made me swear never to tell you. I've kept that promise for fifty years, and he's been dead for thirty of them, and I'm sick of it.",
+      "ar": "بكى حين عدنا إلى البيت، وجعلني أقسم ألا أخبرك أبدًا. حفظت ذلك الوعد خمسين سنة، وهو ميت منذ ثلاثين منها، وقد سئمته."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "My father opened his mouth, and for once there was no remark about a pan or a pear tree.",
+      "ar": "فتح أبي فمه، ولأول مرة لم تكن هناك ملاحظة عن مقلاة أو شجرة كمثرى."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "You'd better come in. There's nowhere to sit.",
+      "ar": "الأفضل أن تدخلي. لا يوجد مكان للجلوس."
+     },
+     {
+      "speaker": "Mrs. Bell",
+      "voice": "uk-female",
+      "text": "I've brought my own chair.",
+      "ar": "أحضرت كرسيي معي."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Iris mean by \"homesick for a mansion\"?",
+      "choices": [
+       "Memory had made the house much grander.",
+       "Her house abroad is larger than this one.",
+       "She regrets that the walls have collapsed."
+      ],
+      "answer": "Memory had made the house much grander.",
+      "why": "البيت أصغر بكثير مما في ذاكرتها."
+     },
+     {
+      "q": "According to the father, why did he keep silent?",
+      "choices": [
+       "His silence was what made the blame useful.",
+       "He was ordered to keep silent by the ministry.",
+       "He had forgotten what was said that evening."
+      ],
+      "answer": "His silence was what made the blame useful.",
+      "why": "قيمة من يُلام أن يثبت مكانه."
+     },
+     {
+      "q": "What had Mr. Bell really felt?",
+      "choices": [
+       "shame at how he had spoken",
+       "pride in having resisted",
+       "relief at leaving the valley"
+      ],
+      "answer": "shame at how he had spoken",
+      "why": "بكى حين عاد إلى البيت."
+     }
+    ],
+    "words": [
+     {
+      "en": "hearth",
+      "ar": "موقد"
+     },
+     {
+      "en": "homesick",
+      "ar": "يحن إلى الوطن"
+     },
+     {
+      "en": "bolt upright",
+      "ar": "منتصب تمامًا"
+     },
+     {
+      "en": "decency",
+      "ar": "لياقة"
+     },
+     {
+      "en": "swear",
+      "ar": "يقسم"
+     }
+    ]
+   },
+   {
+    "title": "Rain",
+    "titleAr": "المطر",
+    "lines": [
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "It broke on the second of September, at night. I woke up because the roof was talking.",
+      "ar": "انكسر الجفاف في الثاني من سبتمبر ليلًا. استيقظت لأن السقف كان يتكلم."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "You'd suppose that we would have been sorry. The farmers had been praying for it since spring, and there were children on the hill who had never properly jumped in a puddle.",
+      "ar": "قد تظنون أننا حزنّا. لكن المزارعين كانوا يدعون به منذ الربيع، وفي التل أطفال لم يقفزوا قط في بركة ماء كما ينبغي."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Conrad put away his stick. He'd drawn a line under the last figure on his chart, and beside it, in his terrible handwriting, \"Discharged.\"",
+      "ar": "خبأ كونراد عصاه. كان قد رسم خطًا تحت آخر رقم في جدوله، وكتب بجانبه بخطه الرهيب: «خرج المريض»."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "It'll be over the step by Tuesday.",
+      "ar": "سيغطي الماء العتبة بحلول الثلاثاء."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "Iris had changed her flight twice. She'd stopped wearing perfume at some point, and she'd learned to shell peas without looking.",
+      "ar": "كانت آيريس قد غيرت موعد رحلتها مرتين. وكفت في وقت ما عن وضع العطر، وتعلمت أن تقشر البازلاء دون أن تنظر."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "He wants to go down once more. He won't say why. He's got something wrapped in newspaper.",
+      "ar": "يريد أن ينزل مرة أخيرة. ولا يقول لماذا. ومعه شيء ملفوف بورق الجرائد."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "It was a trowel, and a tin of cement.",
+      "ar": "كان مسطرينًا وعلبة إسمنت."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "So there we were, three people drawing their pensions, or near enough, holding umbrellas over an old man on his knees in the mud, while he mended a doorstep that would be under water by the end of the week.",
+      "ar": "وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء قبل نهاية الأسبوع."
+     },
+     {
+      "speaker": "Conrad",
+      "voice": "uk-male",
+      "text": "It won't have time to set, Father.",
+      "ar": "لن يجد وقتًا ليجف يا أبي."
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "It sets under water. That's the beauty of it. Didn't they teach you anything?",
+      "ar": "إنه يتصلب تحت الماء. وهذا أجمل ما فيه. ألم يعلموكم شيئًا؟"
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "He smoothed it with his thumb. Then he looked at it for a while, with his head on one side, and scratched something into the corner with a nail.",
+      "ar": "سوّاه بإبهامه. ثم نظر إليه مدة ورأسه مائل، وخدش شيئًا في الزاوية بمسمار."
+     },
+     {
+      "speaker": "Iris",
+      "voice": "us-female",
+      "text": "What does it say?",
+      "ar": "ماذا كُتب؟"
+     },
+     {
+      "speaker": "Father",
+      "voice": "uk-male",
+      "text": "It says that I've seen to it.",
+      "ar": "كُتب أنني أصلحتها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "We stood on the hill on Tuesday and watched the street go, house by house, no faster than the first time. The steeple held out until October.",
+      "ar": "وقفنا على التل يوم الثلاثاء وشاهدنا الشارع يختفي بيتًا بيتًا، ليس أسرع من المرة الأولى. وصمد البرج حتى أكتوبر."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "My father lived for two more winters. After he died, I went up to the house to see about the furniture, and I found that the wardrobe had been moved.",
+      "ar": "عاش أبي شتاءين آخرين. وبعد وفاته صعدت إلى البيت لأرتب أمر الأثاث، فوجدت أن الخزانة نُقلت من مكانها."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "He must have done it by himself, a few centimeters at a time. There were marks all along the floor. And in front of the window, where it had stood for half a century, he'd put a chair.",
+      "ar": "لا بد أنه فعل ذلك وحده، بضعة سنتيمترات في كل مرة. كانت الآثار على طول الأرضية. وأمام النافذة، حيث وقفت نصف قرن، وضع كرسيًا."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "I sat down in it. It's a fine view. There's nothing there, of course, only water, with the light going over it.",
+      "ar": "جلست عليه. المنظر جميل. لا شيء هناك طبعًا سوى الماء والضوء يمر فوقه."
+     },
+     {
+      "speaker": "Nell",
+      "voice": "uk-female",
+      "text": "But I count along from the left, and I know exactly which part of nothing is ours.",
+      "ar": "لكنني أعد من اليسار، وأعرف بالضبط أي جزء من ذلك اللاشيء لنا."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does the father mend a step that will soon be flooded?",
+      "choices": [
+       "It settles something he had left unfinished.",
+       "He expects the water to go down again soon.",
+       "His children have asked him to repair it."
+      ],
+      "answer": "It settles something he had left unfinished.",
+      "why": "«كنت أنوي دائمًا أن أصلحها»."
+     },
+     {
+      "q": "What does the moved wardrobe show?",
+      "choices": [
+       "He was finally able to face the lake.",
+       "He needed more room for his furniture.",
+       "He wanted to sell the house quickly."
+      ],
+      "answer": "He was finally able to face the lake.",
+      "why": "وضع كرسيًا أمام النافذة المطلة على الماء."
+     },
+     {
+      "q": "What is the tone of the last line?",
+      "choices": [
+       "a quiet sense of belonging",
+       "a bitter sense of defeat",
+       "a sudden fear of the future"
+      ],
+      "answer": "a quiet sense of belonging",
+      "why": "«أعرف أي جزء من ذلك اللاشيء لنا»."
+     }
+    ],
+    "words": [
+     {
+      "en": "puddle",
+      "ar": "بركة ماء صغيرة"
+     },
+     {
+      "en": "discharged",
+      "ar": "خرج من المستشفى"
+     },
+     {
+      "en": "cement",
+      "ar": "إسمنت"
+     },
+     {
+      "en": "smoothed",
+      "ar": "سوّى"
+     },
+     {
+      "en": "held out",
+      "ar": "صمد"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

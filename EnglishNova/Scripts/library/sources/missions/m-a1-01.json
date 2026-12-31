@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Tell a Taxi Where to Go",
+  "titleAr": "أخبر سائق الأجرة إلى أين تريد",
+  "area": "getting around",
+  "goals": [
+   "قل اسم الفندق واسم الشارع.",
+   "اسأل عن السعر.",
+   "اطلب منه أن يقود ببطء أو أن ينتظر لحظة."
+  ],
+  "phrases": [
+   {
+    "en": "I'm going to",
+    "ar": "أنا ذاهب إلى"
+   },
+   {
+    "en": "It's on",
+    "ar": "إنه في شارع"
+   },
+   {
+    "en": "How much is it?",
+    "ar": "كم السعر؟"
+   },
+   {
+    "en": "Can you … please?",
+    "ar": "هل يمكنك … من فضلك؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hello. I'm going to the Park Hotel.",
+    "ar": "مرحبًا. أنا ذاهب إلى فندق بارك."
+   },
+   {
+    "en": "It's on King Street, near the big bank.",
+    "ar": "إنه في شارع كينغ، قرب البنك الكبير."
+   },
+   {
+    "en": "How much is it?",
+    "ar": "كم السعر؟"
+   },
+   {
+    "en": "Okay. Can you drive slowly, please? I feel a little sick.",
+    "ar": "حسنًا. هل يمكنك أن تقود ببطء من فضلك؟ أشعر بتعب بسيط."
+   }
+  ],
+  "situation": "ركبت سيارة أجرة أمام المطار، والسائق لا يعرف فندقك.",
+  "role": "You are a friendly taxi driver at the airport. You don't know the hotel. Ask for the street, and ask if the person is in a hurry.",
+  "opening": {
+   "en": "Hello! Where are you going?",
+   "ar": "مرحبًا! إلى أين تذهب؟"
+  }
+ },
+ "log": []
+}

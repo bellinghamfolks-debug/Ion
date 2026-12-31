@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "What We Owe the Dark",
+  "titleAr": "ما ندين به للظلام",
+  "lines": [
+   {
+    "speaker": "Chair",
+    "voice": "us-male",
+    "text": "The motion is to switch off half the streetlights between midnight and five. Dr. Leonie Marsh will speak for it.",
+    "ar": "الاقتراح هو إطفاء نصف أضواء الشوارع بين منتصف الليل والخامسة. تتحدث الدكتورة ليوني مارش مؤيدة."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "I'm an astronomer, so you'll expect me to talk about stars. I'd like to talk about moths and sleep and money instead.",
+    "ar": "أنا فلكية، فستتوقعون أن أتحدث عن النجوم. لكنني أود أن أتحدث عن العث والنوم والمال."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "We're lighting empty roads for five hours a night. The insects circle until they drop, and the bill would keep our library open on Saturdays.",
+    "ar": "نحن نضيء طرقًا خالية خمس ساعات كل ليلة. تدور الحشرات حتى تسقط، والفاتورة تكفي لإبقاء مكتبتنا مفتوحة أيام السبت."
+   },
+   {
+    "speaker": "Grant",
+    "voice": "uk-male",
+    "text": "They're not empty at two o'clock when my daughter finishes work.",
+    "ar": "ليست خالية في الثانية حين تنهي ابنتي عملها."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "I grant you that.",
+    "ar": "أسلّم لك بذلك."
+   },
+   {
+    "speaker": "Grant",
+    "voice": "uk-male",
+    "text": "She walks eleven minutes. I count them.",
+    "ar": "تمشي إحدى عشرة دقيقة. أنا أعدها."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "Then those eleven minutes should stay lit. I'm not in favor of darkness, Mr. Grant. I'm against light that nobody is using.",
+    "ar": "إذن ينبغي أن تبقى تلك الدقائق مضاءة. لست مع الظلام يا سيد غرانت، بل ضد ضوء لا يستعمله أحد."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-male",
+    "text": "Sadia, you asked for the floor.",
+    "ar": "سادية، طلبت الكلمة."
+   },
+   {
+    "speaker": "Sadia",
+    "voice": "young-female",
+    "text": "I have about ten percent of my sight left. For me, a street with every second lamp out isn't half as bright. It's a row of holes.",
+    "ar": "بقي لي نحو عشرة بالمئة من بصري. والشارع الذي أُطفئ مصباح من كل اثنين فيه ليس عندي نصف مضاء، بل صف من الحفر."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "I hadn't considered that. Would dimming all of them be better than losing half?",
+    "ar": "لم أفكر في ذلك. هل خفض إضاءتها كلها أفضل من فقدان نصفها؟"
+   },
+   {
+    "speaker": "Sadia",
+    "voice": "young-female",
+    "text": "Very much so. It's the edges that I fall into.",
+    "ar": "أفضل كثيرًا. فأنا أقع عند الحواف."
+   },
+   {
+    "speaker": "Grant",
+    "voice": "uk-male",
+    "text": "How dim is dim?",
+    "ar": "ما مقدار الخفوت؟"
+   },
+   {
+    "speaker": "Sadia",
+    "voice": "young-female",
+    "text": "Bright enough to see a face. If I can't tell who's coming, it might as well be off.",
+    "ar": "ما يكفي لرؤية وجه. إن لم أستطع أن أعرف من القادم فلا فرق بينه وبين المطفأ."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-male",
+    "text": "We appear to be debating a motion that nobody proposed.",
+    "ar": "يبدو أننا نناقش اقتراحًا لم يقدمه أحد."
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "I'd like to withdraw mine and second theirs. Even light, half as strong, on the streets that people walk. And off entirely behind the warehouse.",
+    "ar": "أود أن أسحب اقتراحي وأؤيد اقتراحهما. ضوء متساوٍ بنصف القوة في الشوارع التي يمشي فيها الناس. وإطفاء تام خلف المستودع."
+   },
+   {
+    "speaker": "Grant",
+    "voice": "uk-male",
+    "text": "I'd vote for that, on condition that we ask the night shift before we choose the streets.",
+    "ar": "سأصوت لذلك، بشرط أن نسأل عمال الليل قبل أن نختار الشوارع."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "us-male",
+    "text": "Then I'll adjourn for two weeks. And Dr. Marsh, since you've come all this way, what would we see?",
+    "ar": "إذن أؤجل الجلسة أسبوعين. ودكتورة مارش، بما أنك قطعت كل هذه المسافة، ماذا سنرى؟"
+   },
+   {
+    "speaker": "Leonie",
+    "voice": "uk-female",
+    "text": "From behind the warehouse, on a clear night? The Milky Way, Mr. Chairman. It's been over the bins the whole time.",
+    "ar": "من خلف المستودع في ليلة صافية؟ درب التبانة يا سيادة الرئيس. إنه فوق الحاويات طوال الوقت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What changes Leonie's original proposal?",
+    "choices": [
+     "learning how gaps in the light affect others",
+     "learning that the library is about to close",
+     "learning that her figures were out of date"
+    ],
+    "answer": "learning how gaps in the light affect others",
+    "why": "صف من الحفر عند سادية، وإحدى عشرة دقيقة لابنة غرانت."
+   },
+   {
+    "q": "Why does Sadia prefer dim lights to fewer lights?",
+    "choices": [
+     "Sudden changes are what make her fall.",
+     "Bright light has always hurt her eyes.",
+     "They would cost the town far less money."
+    ],
+    "answer": "Sudden changes are what make her fall.",
+    "why": "تقع عند الحواف بين الضوء والظلام."
+   },
+   {
+    "q": "What kind of agreement do they reach?",
+    "choices": [
+     "one that none of them had suggested at first",
+     "one that keeps everything as it was before",
+     "one that the chairman imposes on them"
+    ],
+    "answer": "one that none of them had suggested at first",
+    "why": "نناقش اقتراحًا لم يقدمه أحد."
+   }
+  ],
+  "words": [
+   {
+    "en": "motion",
+    "ar": "اقتراح للتصويت"
+   },
+   {
+    "en": "in favor of",
+    "ar": "مؤيد لـ"
+   },
+   {
+    "en": "withdraw",
+    "ar": "يسحب"
+   },
+   {
+    "en": "dimming",
+    "ar": "خفض الإضاءة"
+   },
+   {
+    "en": "adjourn",
+    "ar": "يؤجل الجلسة"
+   }
+  ]
+ },
+ "log": []
+}

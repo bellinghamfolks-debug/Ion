@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "Terms and Conditions",
+  "titleAr": "الشروط والأحكام",
+  "lines": [
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "So the gym is twenty-nine a month, and I can cancel whenever I like?",
+    "ar": "إذن النادي بتسعة وعشرين في الشهر، وأستطيع أن ألغي متى شئت؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Yes, whenever you like. After the first year.",
+    "ar": "نعم، متى شئت. بعد السنة الأولى."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "Ah. That's not quite whenever, is it?",
+    "ar": "آه. هذا ليس «متى شئت» تمامًا، أليس كذلك؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "It's flexible within the terms. Most people find that a commitment helps them.",
+    "ar": "إنه مرن ضمن الشروط. ومعظم الناس يجدون أن الالتزام يساعدهم."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "What happens if I move to another city in March?",
+    "ar": "ماذا يحدث إذا انتقلت إلى مدينة أخرى في مارس؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Then you'd simply pay the remaining months, or find a friend to take over.",
+    "ar": "تدفع حينها الأشهر المتبقية ببساطة، أو تجد صديقًا يحل محلك."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "And the joining fee? It isn't on the poster.",
+    "ar": "ورسم الاشتراك؟ ليس على الملصق."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "It's on the back of the poster. Forty-five. But if you sign today, I can bring it down to twenty.",
+    "ar": "هو على ظهر الملصق. خمسة وأربعون. لكن إن وقّعت اليوم أستطيع أن أخفضه إلى عشرين."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "The poster is stuck to the wall.",
+    "ar": "الملصق ملتصق بالجدار."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "That does make it harder to read, yes.",
+    "ar": "هذا يصعّب قراءته فعلًا، نعم."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "Could I take the contract home and read it tonight?",
+    "ar": "هل أستطيع أن آخذ العقد إلى البيت وأقرأه الليلة؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "You could, but the offer is only for today.",
+    "ar": "تستطيع، لكن العرض لليوم فقط."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-male",
+    "text": "Then it was never really an offer. It was a hurry.",
+    "ar": "إذن لم يكن عرضًا في الحقيقة، بل كان استعجالًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "He signs and leaves after three months. What does he pay?",
+    "choices": [
+     "The rest of the year",
+     "Nothing more",
+     "Only the joining fee"
+    ],
+    "answer": "The rest of the year",
+    "why": "يدفع الأشهر المتبقية."
+   },
+   {
+    "q": "Why is the poster misleading?",
+    "choices": [
+     "A cost is hidden where nobody can see it",
+     "The price is printed in another currency",
+     "The photograph is of a different gym"
+    ],
+    "answer": "A cost is hidden where nobody can see it",
+    "why": "الرسم على ظهر ملصق ملتصق بالجدار."
+   },
+   {
+    "q": "What does he mean by \"It was a hurry\"?",
+    "choices": [
+     "The discount is there to stop him thinking",
+     "The gym is about to close",
+     "The woman speaks too fast"
+    ],
+    "answer": "The discount is there to stop him thinking",
+    "why": "الخصم ليمنعه من التفكير."
+   },
+   {
+    "q": "How does the woman handle hard questions?",
+    "choices": [
+     "She makes bad news sound pleasant",
+     "She refuses to answer him directly",
+     "She calls the manager"
+    ],
+    "answer": "She makes bad news sound pleasant",
+    "why": "تغلف الخبر السيئ بكلام لطيف."
+   }
+  ],
+  "words": [
+   {
+    "en": "cancel",
+    "ar": "يلغي"
+   },
+   {
+    "en": "commitment",
+    "ar": "التزام"
+   },
+   {
+    "en": "remaining",
+    "ar": "متبقٍ"
+   },
+   {
+    "en": "fee",
+    "ar": "رسم"
+   },
+   {
+    "en": "flexible",
+    "ar": "مرن"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

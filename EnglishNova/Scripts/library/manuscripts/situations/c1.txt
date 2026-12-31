@@ -1,0 +1,165 @@
+@c1-01|The Quarterly Call|المكالمة الفصلية
+=V:usm, A:ukf, H:usf
+V: Turning to revenue, we saw a modest softening in the second half, largely driven by timing. | بالانتقال إلى الإيرادات، شهدنا تراجعًا طفيفًا في النصف الثاني، يعود في معظمه إلى التوقيت.
+A: Could you put a number on "modest"? | هل يمكنك أن تعطينا رقمًا لكلمة «طفيف»؟
+V: In the region of nineteen percent. | في حدود تسعة عشر بالمئة.
+A: And by timing, do you mean that the orders have moved to next quarter? | وبكلمة «التوقيت» هل تعني أن الطلبات انتقلت إلى الربع القادم؟
+V: Some have. Others have been, let's say, reconsidered by the customer. | بعضها نعم. وبعضها، لنقل، أعاد العميل النظر فيه.
+A: Canceled, then. | أي أُلغي.
+V: I'd prefer not to use that word while conversations are ongoing. | أفضّل ألا أستعمل هذه الكلمة ما دامت المحادثات جارية.
+H: If I may, Victor. Two of our five largest customers have left us. They left because we were late, three times in a row. | اسمح لي يا فيكتور. رحل عنا اثنان من أكبر خمسة عملاء. رحلا لأننا تأخرنا ثلاث مرات متتالية.
+H: We know why it happened, we've replaced the supplier, and I flew out to see both of them last week. | نعرف لماذا حدث ذلك، وقد استبدلنا المورّد، وسافرت لمقابلتهما الأسبوع الماضي.
+H: One may come back. The other won't, and I wouldn't either in their place. | قد يعود أحدهما، ولن يعود الآخر، ولو كنت مكانه لما عدت أنا أيضًا.
+A: Thank you. That's the first thing I've been able to write down. | شكرًا. هذا أول شيء استطعت أن أكتبه.
+?What does "reconsidered by the customer" really mean?|The orders were canceled|The orders became larger|The customer asked for a new design|أُلغيت الطلبات.
+?What is the effect of the second executive's honesty?|It wins back some trust|It makes the analyst angrier|It surprises the customers|كتبت المحللة أول شيء مفيد.
+?What does the analyst imply in her last line?|Nothing before was clear enough to use|She had lost her pen|She agrees with the first speaker|ما سبق كلام لا يُكتب.
+?Why did the two customers leave?|Repeated late deliveries|A sudden rise in prices|A dispute about quality|تأخرنا ثلاث مرات متتالية.
++revenue|إيرادات
++modest|طفيف
++ongoing|جارٍ
++in a row|على التوالي
++supplier|مورّد
+@c1-02|What a City Sounds Like|كيف يبدو صوت المدينة
+=L:usf, Q:ym
+L: When we design a public square, we make drawings of how it will look at noon in June. | حين نصمم ساحة عامة نرسم كيف ستبدو في ظهيرة يوم من يونيو.
+L: Nobody makes a drawing of how it will sound at six in November, when you're tired and it's raining. | ولا يرسم أحد كيف سيكون صوتها في السادسة من نوفمبر وأنت متعب والمطر ينزل.
+L: And yet that is when you decide whether you like a place. | ومع ذلك فهذه هي اللحظة التي تقرر فيها هل تحب المكان.
+L: Consider water. Planners add a fountain because it's pretty. What it actually does is hide the traffic. | خذوا الماء مثلًا. يضيف المخططون نافورة لأنها جميلة. وما تفعله في الواقع أنها تخفي ضجيج السيارات.
+L: But if you overdo it, two people on a bench can't hear each other, and the bench stays empty. | لكن إن بالغت فيها لم يستطع اثنان على مقعد أن يسمع أحدهما الآخر، فيبقى المقعد فارغًا.
+L: For someone who doesn't see, that same fountain is a landmark. It says: you are in the middle, turn left for the library. | ولمن لا يبصر تكون النافورة نفسها علامة. تقول: أنت في الوسط، انعطف يسارًا إلى المكتبة.
+Q: So is louder better or worse? | فهل الأعلى أفضل أم أسوأ؟
+L: Neither. The question is whether you can tell one sound from another. | لا هذا ولا ذاك. السؤال هو هل تستطيع أن تميز صوتًا من آخر.
+L: Imagine a page with every letter printed on top of the others. Plenty of ink, and nothing to read. | تخيل صفحة طُبعت حروفها كلها بعضها فوق بعض: حبر كثير ولا شيء يُقرأ.
+Q: How do you test that before it's built? | وكيف تختبرون ذلك قبل البناء؟
+L: Badly, for the most part. We go to a square that people love, we close our eyes for ten minutes, and we take notes. | اختبارًا سيئًا في الغالب. نذهب إلى ساحة يحبها الناس، ونغمض أعيننا عشر دقائق، وندون الملاحظات.
+L: You'd be amazed how few architects have ever done it. | ستندهش من قلة المعماريين الذين فعلوا ذلك يومًا.
+?What is the speaker's main criticism of planners?|They design for the eyes only|They spend far too much on water|They avoid public squares|يرسمون الشكل وينسون الصوت.
+?What does the image of the printed page illustrate?|Sounds that can't be separated|Books that nobody reads|Cities with too many signs|أصوات متراكبة لا تتميز.
+?Why can a fountain empty a bench?|People can't talk over the noise|The seats become wet|It attracts too many children|لا يسمع أحدهما الآخر.
+?What does "Badly, for the most part" show about her?|She admits the limits of her field|She dislikes teaching her students|She has given up on testing|تعترف بضعف أدوات مهنتها.
++landmark|علامة يُهتدى بها
++overdo it|يبالغ
++consider|تأمل
++amazed|مندهش
++for the most part|في الغالب
+@c1-03|The Witness from Number Nine|الشاهدة من رقم تسعة
+=B:ukm, W:ukf, J:usf
+B: You told the police that you saw my client leave the building at eleven. | قلتِ للشرطة إنك رأيتِ موكلي يغادر المبنى في الحادية عشرة.
+W: I told them that I heard him leave. They wrote "saw." | قلت لهم إنني سمعته يغادر. هم كتبوا «رأيت».
+B: Heard him. Through a closed door, two floors up. | سمعته. عبر باب مغلق، من ارتفاع طابقين.
+W: I've lived there for thirty-one years. I know every pair of feet in that house. | أسكن هناك منذ إحدى وثلاثين سنة. أعرف كل قدمين في ذلك البيت.
+B: With respect, madam, one pair of feet is very much like another. | مع احترامي يا سيدتي، الأقدام متشابهة جدًا.
+W: Yours aren't. You've got a loose heel on the left, and you've been standing on the right to spare it. | قدماك ليستا كذلك. كعب حذائك الأيسر مرتخٍ، وأنت تقف على اليمنى لتريحه.
+B: I... That may be. Could he have been wearing somebody else's shoes? | أنا... ربما. هل يمكن أنه كان يلبس حذاء شخص آخر؟
+W: He could. But he couldn't have been wearing somebody else's knee. He comes down on the third step twice. | يمكن. لكن لا يمكن أن تكون له ركبة شخص آخر. إنه ينزل على الدرجة الثالثة مرتين.
+J: Mr. Bowen, do you wish to continue? | السيد بوين، هل ترغب في المتابعة؟
+B: One last question. How can you be certain of the time? | سؤال أخير. كيف تتأكدين من الوقت؟
+W: I can't. The news was starting. The news is certain of the time. | لا أتأكد. كانت نشرة الأخبار تبدأ. النشرة هي المتأكدة من الوقت.
+B: No further questions. | لا أسئلة أخرى.
+?What was wrong with the police statement?|It changed the word she had used|It gave the wrong address|It was written a month late|كتبوا «رأيت» وهي قالت «سمعت».
+?How does she defend her evidence?|By showing her skill in the courtroom|By calling a second witness|By raising her voice|كشفت كعب حذاء المحامي.
+?What does the remark about the knee mean?|His way of walking can't be borrowed|He has recently had an operation|He was running from the house|المشية لا تُستعار.
+?Why does the lawyer stop?|Each question is helping her|The judge orders him to stop|He has run out of time that day|كل سؤال يقوي شهادتها.
++client|موكّل
++with respect|مع احترامي
++loose|مرتخٍ
++certain|متأكد
++further|إضافي
+@c1-04|A Lecture on Borrowed Words|محاضرة عن الكلمات المستعارة
+=P:ukm, S:yf
+P: English is sometimes described as a pure and ancient language, chiefly by people who haven't opened a dictionary. | توصف الإنجليزية أحيانًا بأنها لغة نقية قديمة، ومعظم من يصفها بذلك لم يفتح قاموسًا.
+P: Take a quiet breakfast. The coffee, the sugar, and the lemon in your tea all came to English from Arabic, by way of several other ports. | خذوا فطورًا هادئًا. فالقهوة والسكر والليمون في شايك جاءت كلها إلى الإنجليزية من العربية، مرورًا بموانئ أخرى.
+P: The tea itself is Chinese. The jacket you're spilling it on is probably French. | والشاي نفسه صيني، والسترة التي تسكبه عليها فرنسية على الأرجح.
+P: Now, borrowing is a curious word, because we never give them back. | والاستعارة كلمة غريبة، لأننا لا نعيدها أبدًا.
+S: Isn't it more like stealing? | أليست أقرب إلى السرقة؟
+P: Except that nobody loses anything. When you take my word for coffee, I still have it. | إلا أن أحدًا لا يخسر شيئًا. حين تأخذين كلمتي للقهوة تبقى عندي.
+P: What does change is the word. It arrives with an accent, and within a century it has forgotten its parents. | ما يتغير هو الكلمة. تصل بلكنة، وفي غضون قرن تنسى والديها.
+P: "Alcohol" began life as a fine powder for the eyes. It has come down in the world, or up, depending on your evening. | كلمة alcohol بدأت حياتها اسمًا لمسحوق ناعم للعين هو الكحل. وقد نزلت منزلتها أو علت، بحسب نظرتك.
+S: So which words are really English? | فأي الكلمات إنجليزية حقًا؟
+P: The short ones you'd use in the dark. Hand, bread, water, house, night. | القصيرة التي تستعملينها في الظلام: يد، خبز، ماء، بيت، ليل.
+P: When people are frightened they don't say "I require illumination." They say "light!" | حين يخاف الناس لا يقولون: «أحتاج إلى إنارة»، بل يصيحون: «ضوء!»
+P: For next week, find ten borrowed words in your own kitchen, and please don't bring me the kitchen. | للأسبوع القادم ابحثوا عن عشر كلمات مستعارة في مطابخكم، ولا تحضروا لي المطبخ من فضلكم.
+?What is the professor's attitude to "pure" English?|He finds the idea laughable|He wants to protect it|He thinks it is lost forever|ينسبها إلى من لم يفتح قاموسًا.
+?Why isn't borrowing like stealing, according to him?|The first language keeps the word|The word is paid for later|Nobody notices the difference|تبقى الكلمة عند أهلها.
+?What do the "words in the dark" have in common?|They are old, short, and basic|They describe the night|They came from Arabic|قصيرة أصيلة أساسية.
+?What happened to "alcohol"?|Its meaning changed completely|It was returned to Arabic|It is no longer used|من الكحل إلى معنى آخر.
++ancient|قديم
++chiefly|في المقام الأول
++spilling|يسكب
++depending on|بحسب
++by way of|مرورًا بـ
+@c1-05|Asking for the Extension|طلب التمديد
+=K:usf, P:ukm
+K: I'd like to talk about the delivery date before it becomes a problem. | أود أن أتحدث عن موعد التسليم قبل أن يصبح مشكلة.
+P: I take it that it's about to become one. | أفهم من هذا أنه على وشك أن يصبح مشكلة.
+K: If we deliver on the first, you'll get something that works in our office and might not work in yours. | إن سلّمنا في أول الشهر فستحصل على شيء يعمل في مكتبنا وقد لا يعمل في مكتبك.
+K: If you give us until the fifteenth, I'll put my name to it. | وإن أعطيتنا مهلة حتى الخامس عشر فسأضع اسمي عليه.
+P: I've got four hundred people starting on the third, Kate. | عندي أربعمئة شخص يبدؤون في الثالث يا كيت.
+K: How many of them need all of it on the first day? | كم منهم يحتاج إليه كله في اليوم الأول؟
+P: All of... well. They'd need to log in. They'd need the schedule. | كلهم... حسنًا. سيحتاجون إلى تسجيل الدخول، وإلى الجدول.
+K: Suppose we give you those two on the first, tested, and the reports on the fifteenth. | لنفترض أننا سلمناك هذين في أول الشهر بعد اختبارهما، والتقارير في الخامس عشر.
+P: Nobody reads the reports in the first fortnight anyway. | لا أحد يقرأ التقارير في أول أسبوعين على أي حال.
+K: I wasn't going to say so. | لم أكن لأقول ذلك.
+P: And if the first slips as well? | وإن تأخر موعد أول الشهر أيضًا؟
+K: You'll know on the twenty-fifth, from me, by phone. Not on the first, from your staff. | ستعرف في الخامس والعشرين، مني، بالهاتف، لا في أول الشهر من موظفيك.
+P: That sentence is worth more to me than the two weeks. | هذه الجملة تساوي عندي أكثر من الأسبوعين.
+?How does Kate move the discussion forward?|She separates what is urgent from what isn't|She offers a lower price|She asks for a different manager|فصلت العاجل عما يحتمل التأخير.
+?What does "I'll put my name to it" mean?|I'll take responsibility for its quality|I'll sign a new contract|I'll rename the product|أتحمل مسؤولية جودته.
+?What does the client value most in the end?|Early and honest warning|Extra features at no cost|A formal apology|إنذار مبكر وصريح.
+?What does "I wasn't going to say so" imply?|She had thought the same thing|She disagrees with him|She had forgotten the reports|كانت تفكر في الأمر نفسه.
++suppose|لنفترض
++I take it|أفهم من ذلك
++fortnight|أسبوعان
++schedule|جدول
++slips|يتأخر عن موعده
+@c1-06|The Announcement at Gate Forty|إعلان البوابة الأربعين
+=A:usf, R:usm, E:ukf
+A: Ladies and gentlemen, we find ourselves in the fortunate position of having more passengers than seats. | سيداتي سادتي، نجد أنفسنا في وضع سعيد: الركاب أكثر من المقاعد.
+R: Fortunate for whom, I wonder. | سعيد لمن يا ترى؟
+A: We are looking for three volunteers to travel tomorrow morning, in return for a hotel and two hundred euros. | نبحث عن ثلاثة متطوعين يسافرون صباح الغد، مقابل فندق ومئتي يورو.
+R: Two hundred? They must have been at this for a while. Watch: nobody will move. | مئتان؟ لا بد أنهم متمرسون في هذا. راقبي: لن يتحرك أحد.
+E: I've got nowhere to be until Thursday. | ليس عندي ما أذهب إليه حتى الخميس.
+R: Then sit down and wait. It'll be four hundred in ten minutes. | فاجلسي وانتظري. ستصبح أربعمئة بعد عشر دقائق.
+E: And if somebody else gets up first? | وإن قام غيري أولًا؟
+R: That's the game. They're counting on you to ask yourself that. | هذه هي اللعبة. هم يعولون على أن تسألي نفسك هذا السؤال.
+A: We can now offer three hundred and fifty euros. | نستطيع الآن أن نعرض ثلاثمئة وخمسين يورو.
+E: There's a woman over there crying into her phone. I think she's going to be the one they leave behind. | هناك امرأة تبكي في هاتفها. أظنها هي التي سيتركونها.
+R: Statistically, somebody will be. | إحصائيًا، سيكون هناك أحد.
+E: Excuse me! I'll take tomorrow. No, three hundred and fifty is fine. | عفوًا! سآخذ رحلة الغد. لا، ثلاثمئة وخمسون تكفي.
+R: You'd have had five hundred if you'd waited. | كنتِ ستحصلين على خمسمئة لو انتظرتِ.
+E: I know. I heard you the first time. | أعرف. سمعتك من المرة الأولى.
+?How does the man see the situation?|As a game to be won|As a tragedy for the passengers|As a mistake by the pilot|يراها لعبة ومساومة.
+?Why does the woman accept less than she could get?|Someone else needs the seat more|She misunderstood the offer|She is afraid of the hotel|رأت امرأة تبكي.
+?What is ironic about "the fortunate position"?|It is bad news put cheerfully|It is said in a foreign language|It refers to the best seats|خبر سيئ بعبارة مرحة.
+?What does her last sentence convey?|His advice wasn't what mattered|She is hard of hearing|She regrets her decision|سمعت نصيحته ولم تكن هي المهمة.
++fortunate|محظوظ
++in return for|مقابل
++counting on|يعول على
++volunteers|متطوعون
++statistically|إحصائيًا
+@c1-07|Notes from a Long Experiment|من تجربة طويلة
+=R:usf, H:usm
+H: You've been following the same seven hundred families since 1994. What have you learned? | تتابعين الأسر السبعمئة نفسها منذ عام 1994. ماذا تعلمتِ؟
+R: Mainly that people are poor historians of themselves. | أساسًا أن الناس مؤرخون سيئون لأنفسهم.
+R: We asked a man at thirty whether he was happy, and he said not particularly. | سألنا رجلًا في الثلاثين هل هو سعيد، فقال: ليس كثيرًا.
+R: At fifty he told us that his thirties had been the best years of his life. | وفي الخمسين قال لنا إن ثلاثينياته كانت أجمل سنوات عمره.
+H: Which of them was lying? | أيهما كان يكذب؟
+R: Neither, I think. The first one had a bad back and two small children. The second one had a photograph. | لا أحد منهما فيما أظن. الأول كان عنده ألم في الظهر وطفلان صغيران، والثاني كانت عنده صورة.
+H: That sounds rather gloomy. | يبدو هذا قاتمًا بعض الشيء.
+R: I find it cheering. It suggests that what you're complaining about today may be under construction. | أجده مبهجًا. فهو يوحي بأن ما تشتكي منه اليوم ربما يكون قيد الإنشاء.
+H: Can you say what makes the difference between those who do well and those who don't? | هل تستطيعين أن تقولي ما الفرق بين من تحسنت حياتهم ومن لم تتحسن؟
+R: I can say what goes together, which isn't the same as what causes what. | أستطيع أن أقول ما الذي يجتمع معًا، وهذا غير القول بما يسبب ماذا.
+R: The ones who are doing well at seventy tend to have somebody they could call at three in the morning. | من أحوالهم جيدة في السبعين لديهم غالبًا من يستطيعون الاتصال به في الثالثة فجرًا.
+R: Whether the friends made them well, or being well made it easier to keep friends, I can't tell you. Ask me in another thirty years. | هل الأصدقاء هم من جعلوهم بخير، أم أن كونهم بخير سهّل الاحتفاظ بالأصدقاء؟ لا أستطيع أن أخبرك. اسألني بعد ثلاثين سنة أخرى.
+H: Have you got someone to call? | وهل عندك من تتصلين به؟
+R: Family four hundred and twelve. Strictly against the rules. | الأسرة رقم أربعمئة واثني عشر. وهذا مخالف للقواعد تمامًا.
+?What explains the man's two answers?|Memory rewrites how life felt|He lied to the researchers at thirty|His life got worse after fifty|الصورة أعادت كتابة الماضي.
+?What does "under construction" suggest about today's troubles?|They may become good memories|They are caused by builders|They will take thirty years to end|قد تصير ذكريات جميلة.
+?What caution does she express about friendship?|A link doesn't prove a cause|Friends can't be counted exactly|Old people exaggerate their friendships|التلازم لا يعني السببية.
+?What does she confess at the end?|She became close to one of the families|She has lost some of the records|She never followed any rules|صارت صديقة لأسرة تدرسها.
++particularly|على نحو خاص
++gloomy|قاتم
++tend to|يميل إلى
++strictly|تمامًا
++causes|يسبب

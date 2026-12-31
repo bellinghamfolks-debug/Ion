@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "The Apprentice's Hands",
+  "titleAr": "يدا المتدرب",
+  "lines": [
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "Close your eyes. Tell me what's wrong with this one.",
+    "ar": "أغمضي عينيك. أخبريني ما عيب هذه الساعة."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "It's ticking. I'd have thought that was right.",
+    "ar": "إنها تدق. كنت أظن أن هذا هو الصواب."
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "It's limping. Tick, tock. Tick, tock. It leans on one foot.",
+    "ar": "إنها تعرج. تك، توك. تك، توك. تميل على قدم واحدة."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "How long did it take you to hear that?",
+    "ar": "كم احتجت حتى صرت تسمع ذلك؟"
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "Six years. You'll do it in two. You haven't got so much noise in your head.",
+    "ar": "ست سنوات. ستفعلينها في سنتين. ليس في رأسك كل هذا الضجيج."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "You've never seen inside my head.",
+    "ar": "لم تر ما في رأسي قط."
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "Give me your thumb. There, against the case. That is the balance. It ought to swing as far to the left as it does to the right.",
+    "ar": "أعطيني إبهامك. هنا على الغلاف. هذا هو الميزان. ينبغي أن يتأرجح يسارًا بقدر ما يتأرجح يمينًا."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "Couldn't we just measure it?",
+    "ar": "ألا نستطيع أن نقيسه ببساطة؟"
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "We shall. The machine will tell you by how much. It won't tell you that somebody dropped this on a stone floor and didn't care to admit it.",
+    "ar": "سنقيسه. ستخبرك الآلة بالمقدار. لكنها لن تخبرك أن أحدًا أسقطها على أرضية حجرية ولم يرد أن يعترف."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "The dent is on the inside of the lid. He told us that it had simply stopped.",
+    "ar": "الانبعاج في داخل الغطاء. قال لنا إنها توقفت ببساطة."
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "They all simply stop. It's a very sudden illness.",
+    "ar": "كلها تتوقف ببساطة. إنه مرض مفاجئ جدًا."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "Will you tell him that you know?",
+    "ar": "هل ستخبره بأنك تعرف؟"
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "I'll tell him that it's mended. It was his father's. He's been punishing himself all the way here on the train.",
+    "ar": "سأخبره بأنها أُصلحت. كانت لأبيه. وقد ظل يعاقب نفسه طوال الطريق إلى هنا في القطار."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "You got all that from a dent?",
+    "ar": "هل عرفت كل هذا من انبعاج؟"
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "From his handkerchief. He'd wrapped it in three.",
+    "ar": "من منديله. لقد لفها بثلاثة مناديل."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "My hands are shaking. I can't hold the screw.",
+    "ar": "يداي ترتجفان. لا أستطيع أن أمسك المسمار."
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "Good. Mine shook for a year. Hands that don't shake haven't understood what they're holding. Breathe out, and turn it on the way down.",
+    "ar": "جيد. ارتجفت يداي سنة كاملة. اليد التي لا ترتجف لم تفهم ماذا تمسك. ازفري، وأديريه وأنت تزفرين."
+   },
+   {
+    "speaker": "Ada",
+    "voice": "young-female",
+    "text": "There. It's stopped limping.",
+    "ar": "تم. توقفت عن العرج."
+   },
+   {
+    "speaker": "Wilhelm",
+    "voice": "uk-male",
+    "text": "Open your eyes, then, and write your name in the book.",
+    "ar": "افتحي عينيك إذن واكتبي اسمك في السجل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"limping\" describe?",
+    "choices": [
+     "a rhythm that is slightly uneven",
+     "a watch that has lost a part",
+     "a customer with an injured leg"
+    ],
+    "answer": "a rhythm that is slightly uneven",
+    "why": "تميل على قدم واحدة."
+   },
+   {
+    "q": "What can the old man learn that the machine can't?",
+    "choices": [
+     "how the damage happened, and to whom it matters",
+     "how many seconds the watch loses in one day",
+     "how much the customer is prepared to pay"
+    ],
+    "answer": "how the damage happened, and to whom it matters",
+    "why": "الآلة تخبر بالمقدار لا بالقصة."
+   },
+   {
+    "q": "How does he see Ada's shaking hands?",
+    "choices": [
+     "as a sign that she respects the work",
+     "as a proof that she started too young",
+     "as a reason to finish the job himself"
+    ],
+    "answer": "as a sign that she respects the work",
+    "why": "اليد التي لا ترتجف لم تفهم ما تمسك."
+   }
+  ],
+  "words": [
+   {
+    "en": "limping",
+    "ar": "يعرج"
+   },
+   {
+    "en": "dent",
+    "ar": "انبعاج"
+   },
+   {
+    "en": "wrapped",
+    "ar": "لفّ"
+   },
+   {
+    "en": "punishing",
+    "ar": "يعاقب"
+   },
+   {
+    "en": "screw",
+    "ar": "مسمار ملولب"
+   }
+  ]
+ },
+ "log": []
+}

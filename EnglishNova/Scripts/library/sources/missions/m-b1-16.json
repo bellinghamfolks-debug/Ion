@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Teach Someone a Skill",
+  "titleAr": "علّم شخصًا مهارة",
+  "area": "study",
+  "goals": [
+   "قسّم المهمة خطوات قصيرة.",
+   "تأكد من كل خطوة قبل التالية.",
+   "طمئنه حين يخطئ ودعه يعيد وحده."
+  ],
+  "phrases": [
+   {
+    "en": "One thing at a time",
+    "ar": "خطوة خطوة"
+   },
+   {
+    "en": "Can you feel",
+    "ar": "هل تشعر بـ"
+   },
+   {
+    "en": "Nothing's broken",
+    "ar": "لم ينكسر شيء"
+   },
+   {
+    "en": "Now you try",
+    "ar": "جرّب أنت الآن"
+   }
+  ],
+  "model": [
+   {
+    "en": "It's easier than it sounds. One thing at a time.",
+    "ar": "إنه أسهل مما يبدو. خطوة خطوة."
+   },
+   {
+    "en": "First, open the message from her. Good. Now hold your finger on the microphone, and don't let go.",
+    "ar": "أولًا، افتح رسالتها. جيد. الآن ضع إصبعك على الميكروفون ولا ترفعه."
+   },
+   {
+    "en": "Can you feel it buzz? That means it's listening.",
+    "ar": "هل تشعر بالاهتزاز؟ هذا يعني أنه يستمع."
+   },
+   {
+    "en": "You let go early, so it sent half a word. Nothing's broken. She'll laugh.",
+    "ar": "رفعت إصبعك مبكرًا فأرسل نصف كلمة. لم ينكسر شيء. ستضحك."
+   },
+   {
+    "en": "Now you try, and I won't touch anything.",
+    "ar": "جرّب أنت الآن، ولن ألمس شيئًا."
+   }
+  ],
+  "situation": "جارك الكبير في السن يريد أن يرسل رسالة صوتية لحفيدته لأول مرة.",
+  "role": "You are an elderly neighbor with your first smartphone. You press things too early. Ask \"Did I break it?\" once.",
+  "opening": {
+   "en": "My granddaughter says I can send her my voice. How?",
+   "ar": "تقول حفيدتي إنني أستطيع أن أرسل إليها صوتي. كيف؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The Case for Being Bored",
+  "titleAr": "دفاعًا عن الملل",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Last summer I waited three hours in a small airport. My phone was dead, the shop was closed, and I had already read the safety instructions in two languages. For the first half hour I was annoyed. Then something odd happened: I started to think.",
+    "ar": "انتظرت الصيف الماضي ثلاث ساعات في مطار صغير. كان هاتفي مطفأ والمتجر مغلقًا، وكنت قد قرأت تعليمات السلامة بلغتين. انزعجت نصف الساعة الأول. ثم حدث شيء غريب: بدأت أفكر."
+   },
+   {
+    "text": "I don't mean that I had great ideas. I remembered a promise I had made to my brother. I worked out why my last job had made me unhappy. I noticed that the woman opposite me was doing a crossword with a pen, never a pencil, and I decided that I wanted to be that kind of person.",
+    "ar": "لا أعني أنني خرجت بأفكار عظيمة. تذكرت وعدًا قطعته لأخي. وفهمت لماذا جعلتني وظيفتي الأخيرة تعيسًا. ولاحظت أن المرأة المقابلة لي تحل الكلمات المتقاطعة بالقلم الحبر، لا بالرصاص أبدًا، فقررت أنني أريد أن أكون من هذا النوع من الناس."
+   },
+   {
+    "text": "We usually treat boredom as an illness and the phone as the medicine. A bus is late, and thirty hands go into thirty pockets. But boredom is also a signal. It tells you that what you are doing is not enough, and it leaves you alone with the question of what would be.",
+    "ar": "نعامل الملل عادة كأنه مرض والهاتف كأنه دواء. تتأخر حافلة فتدخل ثلاثون يدًا في ثلاثين جيبًا. لكن الملل إشارة أيضًا: يخبرك بأن ما تفعله لا يكفي، ويتركك وحدك مع السؤال: ما الذي يكفي؟"
+   },
+   {
+    "text": "I am not going to throw my phone into a lake. I like my phone. But once a week I now take the long way home without it, and I let myself be bored. Usually nothing happens. My brother, however, has noticed a difference: I finally called him.",
+    "ar": "لن أرمي هاتفي في بحيرة، فأنا أحبه. لكنني صرت مرة في الأسبوع آخذ الطريق الطويل إلى البيت دونه، وأترك نفسي للملل. في الغالب لا يحدث شيء. لكن أخي لاحظ فرقًا: لقد اتصلت به أخيرًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the writer's main idea?",
+    "choices": [
+     "A little boredom can be useful",
+     "Phones should be banned",
+     "Airports are badly run"
+    ],
+    "answer": "A little boredom can be useful",
+    "why": "قليل من الملل يفتح باب التفكير.",
+    "kind": "main"
+   },
+   {
+    "q": "What does doing a crossword in pen suggest about the woman?",
+    "choices": [
+     "She is sure of herself",
+     "She has lost her pencil",
+     "She is new to crosswords"
+    ],
+    "answer": "She is sure of herself",
+    "why": "القلم الحبر لا يُمحى، فهي واثقة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What was the promise probably about?",
+    "choices": [
+     "Calling his brother",
+     "Buying a new phone",
+     "Finding a job"
+    ],
+    "answer": "Calling his brother",
+    "why": "الخاتمة ترجع إلى الوعد.",
+    "kind": "infer"
+   },
+   {
+    "q": "To \"work out\" why means to ____.",
+    "choices": [
+     "find the reason by thinking",
+     "do exercise",
+     "forget slowly"
+    ],
+    "answer": "find the reason by thinking",
+    "why": "يصل إلى السبب بالتفكير.",
+    "kind": "word"
+   },
+   {
+    "q": "How often does the writer go home without his phone?",
+    "choices": [
+     "Once a week",
+     "Every day",
+     "Once a summer"
+    ],
+    "answer": "Once a week",
+    "why": "مرة في الأسبوع.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "annoyed",
+    "ar": "منزعج"
+   },
+   {
+    "en": "odd",
+    "ar": "غريب"
+   },
+   {
+    "en": "signal",
+    "ar": "إشارة"
+   },
+   {
+    "en": "the long way home",
+    "ar": "الطريق الطويل إلى البيت"
+   },
+   {
+    "en": "opposite",
+    "ar": "مقابل"
+   }
+  ]
+ },
+ "log": []
+}

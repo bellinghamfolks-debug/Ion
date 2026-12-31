@@ -1,0 +1,64 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Resolve a Conflict Between Colleagues",
+  "titleAr": "حل نزاعًا بين زميلين",
+  "area": "work",
+  "goals": [
+   "افصل ما حدث فعلًا عن تفسيره.",
+   "سمِّ المشاعر دون أن تفرضها.",
+   "اتفق على صيغة لقاء يقبله الطرف الآخر."
+  ],
+  "phrases": [
+   {
+    "en": "I may be wrong, but",
+    "ar": "قد أكون مخطئًا، لكن"
+   },
+   {
+    "en": "What did you take that to mean",
+    "ar": "ماذا فهمتِ من ذلك"
+   },
+   {
+    "en": "Is there any chance that",
+    "ar": "هل هناك احتمال أن"
+   },
+   {
+    "en": "What would you need from him",
+    "ar": "ماذا تحتاجين منه"
+   }
+  ],
+  "model": [
+   {
+    "en": "That's true, and you're doing it well. I may be wrong, but I don't think that you're fine.",
+    "ar": "هذا صحيح، وأنت تقومين به جيدًا. قد أكون مخطئًا، لكن لا أظن أنك بخير."
+   },
+   {
+    "en": "He wrote, \"Another masterpiece from Sana.\" What did you take that to mean?",
+    "ar": "كتب: «تحفة أخرى من سناء». ماذا فهمتِ من ذلك؟"
+   },
+   {
+    "en": "With everybody copied in, I can see why it stung.",
+    "ar": "ومع إرسالها إلى الجميع أفهم لماذا آلمتك."
+   },
+   {
+    "en": "Is there any chance that he meant it as praise and has no idea? He asked me last week why you'd stopped having lunch with him.",
+    "ar": "هل هناك احتمال أن يكون قصدها مدحًا ولا يعرف شيئًا؟ سألني الأسبوع الماضي لماذا توقفتِ عن تناول الغداء معه."
+   },
+   {
+    "en": "I'm not asking you to forgive anything. What would you need from him in order to work on this for three more weeks?",
+    "ar": "لا أطلب منك أن تسامحي في شيء. ماذا تحتاجين منه كي تعملي على هذا ثلاثة أسابيع أخرى؟"
+   },
+   {
+    "en": "Then tell him exactly that, in those words. I'll be in the room, and I won't speak unless you ask me to.",
+    "ar": "فقولي له هذا بالضبط، بهذه الكلمات. سأكون في الغرفة ولن أتكلم إلا إن طلبتِ مني."
+   }
+  ],
+  "situation": "زميلان لا يتكلمان منذ أسبوعين بسبب رسالة، والمشروع متوقف. تجتمع بأحدهما أولًا.",
+  "role": "You are Sana. You think that Leo made fun of your report in an email to everyone. You haven't told anyone how hurt you are. Open up slowly, only if the person listens.",
+  "opening": {
+   "en": "There's nothing to discuss. I do my job, he does his.",
+   "ar": "لا يوجد ما نناقشه. أنا أقوم بعملي وهو يقوم بعمله."
+  }
+ },
+ "log": []
+}

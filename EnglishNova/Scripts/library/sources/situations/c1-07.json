@@ -1,0 +1,158 @@
+{
+ "doc": {
+  "title": "Notes from a Long Experiment",
+  "titleAr": "من تجربة طويلة",
+  "lines": [
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "You've been following the same seven hundred families since 1994. What have you learned?",
+    "ar": "تتابعين الأسر السبعمئة نفسها منذ عام 1994. ماذا تعلمتِ؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "Mainly that people are poor historians of themselves.",
+    "ar": "أساسًا أن الناس مؤرخون سيئون لأنفسهم."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "We asked a man at thirty whether he was happy, and he said not particularly.",
+    "ar": "سألنا رجلًا في الثلاثين هل هو سعيد، فقال: ليس كثيرًا."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "At fifty he told us that his thirties had been the best years of his life.",
+    "ar": "وفي الخمسين قال لنا إن ثلاثينياته كانت أجمل سنوات عمره."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "Which of them was lying?",
+    "ar": "أيهما كان يكذب؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "Neither, I think. The first one had a bad back and two small children. The second one had a photograph.",
+    "ar": "لا أحد منهما فيما أظن. الأول كان عنده ألم في الظهر وطفلان صغيران، والثاني كانت عنده صورة."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "That sounds rather gloomy.",
+    "ar": "يبدو هذا قاتمًا بعض الشيء."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "I find it cheering. It suggests that what you're complaining about today may be under construction.",
+    "ar": "أجده مبهجًا. فهو يوحي بأن ما تشتكي منه اليوم ربما يكون قيد الإنشاء."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "Can you say what makes the difference between those who do well and those who don't?",
+    "ar": "هل تستطيعين أن تقولي ما الفرق بين من تحسنت حياتهم ومن لم تتحسن؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "I can say what goes together, which isn't the same as what causes what.",
+    "ar": "أستطيع أن أقول ما الذي يجتمع معًا، وهذا غير القول بما يسبب ماذا."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "The ones who are doing well at seventy tend to have somebody they could call at three in the morning.",
+    "ar": "من أحوالهم جيدة في السبعين لديهم غالبًا من يستطيعون الاتصال به في الثالثة فجرًا."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "Whether the friends made them well, or being well made it easier to keep friends, I can't tell you. Ask me in another thirty years.",
+    "ar": "هل الأصدقاء هم من جعلوهم بخير، أم أن كونهم بخير سهّل الاحتفاظ بالأصدقاء؟ لا أستطيع أن أخبرك. اسألني بعد ثلاثين سنة أخرى."
+   },
+   {
+    "speaker": "H",
+    "voice": "us-male",
+    "text": "Have you got someone to call?",
+    "ar": "وهل عندك من تتصلين به؟"
+   },
+   {
+    "speaker": "R",
+    "voice": "us-female",
+    "text": "Family four hundred and twelve. Strictly against the rules.",
+    "ar": "الأسرة رقم أربعمئة واثني عشر. وهذا مخالف للقواعد تمامًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What explains the man's two answers?",
+    "choices": [
+     "Memory rewrites how life felt",
+     "He lied to the researchers at thirty",
+     "His life got worse after fifty"
+    ],
+    "answer": "Memory rewrites how life felt",
+    "why": "الصورة أعادت كتابة الماضي."
+   },
+   {
+    "q": "What does \"under construction\" suggest about today's troubles?",
+    "choices": [
+     "They may become good memories",
+     "They are caused by builders",
+     "They will take thirty years to end"
+    ],
+    "answer": "They may become good memories",
+    "why": "قد تصير ذكريات جميلة."
+   },
+   {
+    "q": "What caution does she express about friendship?",
+    "choices": [
+     "A link doesn't prove a cause",
+     "Friends can't be counted exactly",
+     "Old people exaggerate their friendships"
+    ],
+    "answer": "A link doesn't prove a cause",
+    "why": "التلازم لا يعني السببية."
+   },
+   {
+    "q": "What does she confess at the end?",
+    "choices": [
+     "She became close to one of the families",
+     "She has lost some of the records",
+     "She never followed any rules"
+    ],
+    "answer": "She became close to one of the families",
+    "why": "صارت صديقة لأسرة تدرسها."
+   }
+  ],
+  "words": [
+   {
+    "en": "particularly",
+    "ar": "على نحو خاص"
+   },
+   {
+    "en": "gloomy",
+    "ar": "قاتم"
+   },
+   {
+    "en": "tend to",
+    "ar": "يميل إلى"
+   },
+   {
+    "en": "strictly",
+    "ar": "تمامًا"
+   },
+   {
+    "en": "causes",
+    "ar": "يسبب"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

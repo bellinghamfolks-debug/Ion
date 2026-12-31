@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Read Between the Lines",
+  "titleAr": "اقرأ ما وراء الكلام",
+  "area": "friends",
+  "goals": [
+   "التقط التردد دون أن تتهمه.",
+   "افتح بابًا سهلًا للصراحة.",
+   "اقترح بديلًا يحفظ كرامته."
+  ],
+  "phrases": [
+   {
+    "en": "I get the feeling",
+    "ar": "أشعر بأن"
+   },
+   {
+    "en": "No is a perfectly good answer",
+    "ar": "«لا» جواب مقبول تمامًا"
+   },
+   {
+    "en": "The point was",
+    "ar": "المقصود كان"
+   },
+   {
+    "en": "to be honest",
+    "ar": "بصراحة"
+   }
+  ],
+  "model": [
+   {
+    "en": "I get the feeling that \"let's see\" is doing a lot of work in that sentence.",
+    "ar": "أشعر بأن عبارة «لنرَ» تحمل الكثير في تلك الجملة."
+   },
+   {
+    "en": "No is a perfectly good answer, by the way. You don't owe me a reason.",
+    "ar": "«لا» جواب مقبول تمامًا بالمناسبة. لست مدينًا لي بسبب."
+   },
+   {
+    "en": "I looked at the prices again last night, and to be honest they made me sit down.",
+    "ar": "نظرت إلى الأسعار مرة أخرى ليلة أمس، وبصراحة اضطررت إلى الجلوس."
+   },
+   {
+    "en": "The point was never the hotel. The point was four days of you being wrong about music.",
+    "ar": "لم يكن المقصود الفندق قط. المقصود كان أربعة أيام تخطئ فيها في الموسيقى."
+   },
+   {
+    "en": "My cousin has a cabin with a leaking roof and a very good stove. We'd bring the food. How does that sound?",
+    "ar": "عند ابن عمي كوخ سقفه يقطر وفيه موقد ممتاز. نحضر نحن الطعام. ما رأيك؟"
+   }
+  ],
+  "situation": "دعوت صديقًا قديمًا إلى رحلة، فرد: «تبدو فكرة رائعة، دعنا نرى»، وتشعر أن وراءها شيئًا.",
+  "role": "You are an old friend. You can't afford the trip, but you are ashamed to say so. Give vague answers. Tell the truth only if the person makes it easy.",
+  "opening": {
+   "en": "It sounds great, honestly. Let's see how the summer goes.",
+   "ar": "تبدو رائعة بصدق. لنرَ كيف يسير الصيف."
+  }
+ },
+ "log": []
+}

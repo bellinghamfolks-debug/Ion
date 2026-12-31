@@ -154,8 +154,8 @@ O: تفصيل قد يفاجئ القارئ
 G: Rose water is made from flowers that are picked before sunrise, while the oil is still inside them. The petals are weighed, and then they are poured into a large copper pot with clean water. The pot is closed and heated slowly for several hours. The steam travels through a pipe, where it is cooled, and it turns back into water with the smell of the flowers in it.
 G: Once the bottles are filled, they are left in the dark for a few weeks. What surprises most visitors is the arithmetic: a bag of petals as heavy as a small child gives only a few bottles.
 B: They take the flowers and they put them in the pot and they put water and they heat it. Then they put it in bottles. They sell it. It smells good.
-D: they تتكرر سبع مرات ولا تعني أحدًا محددًا. المبني للمجهول يبقي الضوء على الورد.
-D: أفعال دقيقة: picked, weighed, poured, cooled بدل put أربع مرات.
+D: they تتكرر ست مرات ولا تعني أحدًا محددًا. المبني للمجهول يبقي الضوء على الورد.
+D: أفعال دقيقة: picked, weighed, poured, cooled بدل put ثلاث مرات.
 D: التفصيل الأخير يعطي القارئ شيئًا يحكيه لغيره.
 >re|حولها إلى المبني للمجهول|They wash the dates by hand.|The dates are washed by hand.|الضوء على التمر.
 >re|حولها إلى المبني للمجهول|Workers cut the wool in spring.|The wool is cut in spring.|لا يهم من.
@@ -177,7 +177,7 @@ O: راجع: هل تسلل رأيي؟
 *According to the writer|وفقًا للكاتب
 *The writer gives the example of|يضرب الكاتب مثالًا بـ
 *concludes that|يخلص إلى أن
-G: The article explains why many cities are planting trees along their busiest streets. According to the writer, a row of trees can lower the temperature of a pavement by several degrees, and drivers also tend to slow down when a street looks narrower. The writer gives the example of a neighborhood where residents chose the trees themselves and watered them in the first summer. Most of those trees survived, while half of the ones planted by the city did not. The article concludes that people look after what they have helped to choose.
+G: The article explains why many cities are planting trees along their busiest streets. According to the writer, a row of trees can lower the temperature of a sidewalk by several degrees, and drivers also tend to slow down when a street looks narrower. The writer gives the example of a neighborhood where residents chose the trees themselves and watered them in the first summer. Most of those trees survived, while half of the ones planted by the city did not. The article concludes that people look after what they have helped to choose.
 B: The article is about trees. I like trees very much and I think cities need them. Trees are important for our life. The article was interesting and I learned many things from it.
 D: بعد قراءة الضعيف لا نعرف ماذا قالت المقالة، بل نعرف أن الكاتب يحب الأشجار.
 D: عبارات مثل According to the writer تنسب الفكرة إلى صاحبها.
@@ -347,13 +347,13 @@ O: اقرأ بصوت عالٍ: أين تتنفس؟
 *which|وهو ما
 *so|لذلك
 *As soon as|ما إن
-G: The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a queue of trucks. We arrived after midnight. I had missed the dinner, the speech, and my patience.
+G: The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a line of trucks. We arrived after midnight. I had missed the dinner, the speech, and my patience.
 B: The bus left at six, I got up at four, it was June, the driver turned on the heating, nobody could stop it, the man beside me was eating onions the woman was singing and we arrived late and I was angry.
 D: وضع فاصلة بين جملتين كاملتين خطأ مشهور في الإنجليزية. النقطة أو الرابط يصلحه.
 D: الفاصلة المنقوطة تجمع جملتين متوازيتين: رجل يأكل وامرأة تغني.
 D: «We arrived after midnight» جملة قصيرة بعد جمل طويلة، فتقع بثقل.
 >pt|أصلحها بنقطة وحرف كبير|The shop was closed, we went home.|The shop was closed. We went home.|جملتان كاملتان.
->re|أصلحها بـ so|The lift was broken, we took the stairs.|The lift was broken, so we took the stairs.|رابط بعد الفاصلة.
+>re|أصلحها بـ so|The elevator was broken, we took the stairs.|The elevator was broken, so we took the stairs.|رابط بعد الفاصلة.
 >re|ابدأها بـ Although|It was expensive, we bought it.|Although it was expensive, we bought it.|تناقض.
 >pt|اربطهما بفاصلة منقوطة|Some people save money. Others spend it.|Some people save money; others spend it.|جملتان متوازيتان، والثانية بحرف صغير.
 >pt|أصلح النقطة التي قطعت الجملة|Because I was late. I took a taxi.|Because I was late, I took a taxi.|جملة because وحدها ناقصة، فتتبعها فاصلة.

@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "Leave It with Me",
+  "titleAr": "دع الأمر لي",
+  "lines": [
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Hi, I'm calling about a coat I returned three weeks ago. I still haven't got my money back.",
+    "ar": "مرحبًا، أتصل بشأن معطف أرجعته قبل ثلاثة أسابيع. لم أستعد مالي بعد."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "I'm sorry about that. Do you have the order number?",
+    "ar": "آسف لذلك. هل معك رقم الطلب؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "It's 6-0-double-3-1.",
+    "ar": "إنه 60331."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "Six, zero, three, three, one. Thank you. I can see that the coat arrived here on the second.",
+    "ar": "ستة، صفر، ثلاثة، ثلاثة، واحد. شكرًا. أرى أن المعطف وصل إلينا في الثاني من الشهر."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Then why is it taking so long?",
+    "ar": "فلماذا كل هذا التأخير؟"
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "It was sent to the wrong department. Somebody thought that it was for cleaning.",
+    "ar": "أُرسل إلى القسم الخطأ. ظن أحدهم أنه للتنظيف."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "The last person I spoke to said, \"Leave it with me.\" That was ten days ago.",
+    "ar": "آخر من كلمته قال: «دعي الأمر لي». وكان ذلك قبل عشرة أيام."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "I understand. I won't say that. I'm going to do it while you're on the phone.",
+    "ar": "أفهم ذلك. لن أقولها. سأنجزه وأنتِ على الخط."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Oh. All right.",
+    "ar": "آه. حسنًا."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "Done. You'll have a message with a number in a moment. Has it arrived?",
+    "ar": "تم. ستصلك رسالة برقم بعد لحظة. هل وصلت؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Yes, just now. It says two working days.",
+    "ar": "نعم، الآن. تقول يومي عمل."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-male",
+    "text": "If it isn't there by Wednesday, use that number and ask for me. My name is Desmond.",
+    "ar": "إن لم يصل قبل الأربعاء فاستعملي هذا الرقم واطلبيني. اسمي ديزموند."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the refund take so long?",
+    "choices": [
+     "The coat went to the wrong place",
+     "The order number was wrong",
+     "The coat arrived late"
+    ],
+    "answer": "The coat went to the wrong place",
+    "why": "أُرسل إلى قسم التنظيف."
+   },
+   {
+    "q": "Why doesn't Desmond say \"Leave it with me\"?",
+    "choices": [
+     "That promise was broken before",
+     "It is against the rules",
+     "He is going on vacation"
+    ],
+    "answer": "That promise was broken before",
+    "why": "قيلت لها ولم يحدث شيء."
+   },
+   {
+    "q": "How does he win her trust?",
+    "choices": [
+     "He acts at once and gives proof",
+     "He offers her another coat",
+     "He blames his colleague"
+    ],
+    "answer": "He acts at once and gives proof",
+    "why": "أنجزه وأرسل رقمًا."
+   },
+   {
+    "q": "What day is it probably?",
+    "choices": [
+     "Monday",
+     "Wednesday",
+     "Saturday"
+    ],
+    "answer": "Monday",
+    "why": "يوما عمل ينتهيان الأربعاء."
+   }
+  ],
+  "words": [
+   {
+    "en": "returned",
+    "ar": "أرجع"
+   },
+   {
+    "en": "order",
+    "ar": "طلب"
+   },
+   {
+    "en": "department",
+    "ar": "قسم"
+   },
+   {
+    "en": "arrived",
+    "ar": "وصل"
+   },
+   {
+    "en": "in a moment",
+    "ar": "بعد لحظة"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

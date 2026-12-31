@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "NG Without a G",
+  "titleAr": "الصوت NG دون جيم",
+  "sentences": [
+   {
+    "en": "She's singing in the evening.",
+    "ar": "ستغني في المساء."
+   },
+   {
+    "en": "The king is wearing the wrong ring.",
+    "ar": "يلبس الملك الخاتم الخطأ."
+   },
+   {
+    "en": "Something is hanging from the ceiling.",
+    "ar": "هناك شيء يتدلى من السقف."
+   },
+   {
+    "en": "Bring along everything you're selling.",
+    "ar": "أحضر معك كل ما تبيعه."
+   },
+   {
+    "en": "He's hanging his coat on the wrong hook.",
+    "ar": "يعلق معطفه على الخطاف الخطأ."
+   },
+   {
+    "en": "I was thinking of going swimming.",
+    "ar": "كنت أفكر في الذهاب للسباحة."
+   },
+   {
+    "en": "Is anything missing this morning?",
+    "ar": "هل ينقص شيء هذا الصباح؟"
+   },
+   {
+    "en": "The young singer is feeling strong.",
+    "ar": "المغني الشاب يشعر بالقوة."
+   }
+  ],
+  "adviceAr": "الصوت كله من الأنف وأقصى اللسان مرفوع. في نهاية الكلمة لا تنطق كافًا ولا جيمًا قاهرية بعده."
+ },
+ "log": []
+}

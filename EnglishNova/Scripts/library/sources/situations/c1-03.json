@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "The Witness from Number Nine",
+  "titleAr": "الشاهدة من رقم تسعة",
+  "lines": [
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "You told the police that you saw my client leave the building at eleven.",
+    "ar": "قلتِ للشرطة إنك رأيتِ موكلي يغادر المبنى في الحادية عشرة."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "I told them that I heard him leave. They wrote \"saw.\"",
+    "ar": "قلت لهم إنني سمعته يغادر. هم كتبوا «رأيت»."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "Heard him. Through a closed door, two floors up.",
+    "ar": "سمعته. عبر باب مغلق، من ارتفاع طابقين."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "I've lived there for thirty-one years. I know every pair of feet in that house.",
+    "ar": "أسكن هناك منذ إحدى وثلاثين سنة. أعرف كل قدمين في ذلك البيت."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "With respect, madam, one pair of feet is very much like another.",
+    "ar": "مع احترامي يا سيدتي، الأقدام متشابهة جدًا."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "Yours aren't. You've got a loose heel on the left, and you've been standing on the right to spare it.",
+    "ar": "قدماك ليستا كذلك. كعب حذائك الأيسر مرتخٍ، وأنت تقف على اليمنى لتريحه."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "I... That may be. Could he have been wearing somebody else's shoes?",
+    "ar": "أنا... ربما. هل يمكن أنه كان يلبس حذاء شخص آخر؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "He could. But he couldn't have been wearing somebody else's knee. He comes down on the third step twice.",
+    "ar": "يمكن. لكن لا يمكن أن تكون له ركبة شخص آخر. إنه ينزل على الدرجة الثالثة مرتين."
+   },
+   {
+    "speaker": "J",
+    "voice": "us-female",
+    "text": "Mr. Bowen, do you wish to continue?",
+    "ar": "السيد بوين، هل ترغب في المتابعة؟"
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "One last question. How can you be certain of the time?",
+    "ar": "سؤال أخير. كيف تتأكدين من الوقت؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "I can't. The news was starting. The news is certain of the time.",
+    "ar": "لا أتأكد. كانت نشرة الأخبار تبدأ. النشرة هي المتأكدة من الوقت."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-male",
+    "text": "No further questions.",
+    "ar": "لا أسئلة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was wrong with the police statement?",
+    "choices": [
+     "It changed the word she had used",
+     "It gave the wrong address",
+     "It was written a month late"
+    ],
+    "answer": "It changed the word she had used",
+    "why": "كتبوا «رأيت» وهي قالت «سمعت»."
+   },
+   {
+    "q": "How does she defend her evidence?",
+    "choices": [
+     "By showing her skill in the courtroom",
+     "By calling a second witness",
+     "By raising her voice"
+    ],
+    "answer": "By showing her skill in the courtroom",
+    "why": "كشفت كعب حذاء المحامي."
+   },
+   {
+    "q": "What does the remark about the knee mean?",
+    "choices": [
+     "His way of walking can't be borrowed",
+     "He has recently had an operation",
+     "He was running from the house"
+    ],
+    "answer": "His way of walking can't be borrowed",
+    "why": "المشية لا تُستعار."
+   },
+   {
+    "q": "Why does the lawyer stop?",
+    "choices": [
+     "Each question is helping her",
+     "The judge orders him to stop",
+     "He has run out of time that day"
+    ],
+    "answer": "Each question is helping her",
+    "why": "كل سؤال يقوي شهادتها."
+   }
+  ],
+  "words": [
+   {
+    "en": "client",
+    "ar": "موكّل"
+   },
+   {
+    "en": "with respect",
+    "ar": "مع احترامي"
+   },
+   {
+    "en": "loose",
+    "ar": "مرتخٍ"
+   },
+   {
+    "en": "certain",
+    "ar": "متأكد"
+   },
+   {
+    "en": "further",
+    "ar": "إضافي"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

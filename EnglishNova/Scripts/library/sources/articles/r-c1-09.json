@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Slow News",
+  "titleAr": "أخبار بطيئة",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "For a year I read the newspaper one month late. I had found a stack of them in a dentist's waiting room, and it struck me that everything in them had already happened, including the things that were going to. A minister was \"expected to resign.\" He hadn't. A storm \"could be the worst in decades.\" It had rained.",
+    "ar": "قرأت الصحيفة متأخرًا شهرًا طوال سنة. كنت قد وجدت كومة منها في غرفة انتظار طبيب أسنان، وخطر لي أن كل ما فيها قد حدث، بما في ذلك ما كان سيحدث. وزير «يُتوقع أن يستقيل»، ولم يستقل. وعاصفة «قد تكون الأسوأ منذ عقود»، وقد أمطرت."
+   },
+   {
+    "text": "Reading late is like listening to someone who is still shouting after the other person has left. You notice the shape of the thing. Perhaps two stories in ten turned out to matter; three were predictions that had failed; the rest had been, in the strict sense, nothing, and I had been upset about them at the time. What I had taken for being informed had been closer to being kept in a state of readiness for something that never came.",
+    "ar": "القراءة المتأخرة تشبه الاستماع إلى من ما زال يصرخ بعد أن غادر الطرف الآخر. تنتبه إلى شكل الأمر. ربما خبران من كل عشرة تبيّن أنهما مهمان، وثلاثة كانت توقعات خابت، والباقي كان بالمعنى الدقيق لا شيء، وكنت قد انزعجت منه في حينه. ما حسبته اطلاعًا كان أقرب إلى إبقائي في حالة استعداد لشيء لا يأتي أبدًا."
+   },
+   {
+    "text": "There was a surprise in the other direction, too. The stories that did matter had often been small. On page fourteen, between an advertisement for sofas and the chess column, four lines mentioned that a certain medicine was becoming hard to find in three provinces. A month later I knew, as the editor couldn't have, that this had been the most important sentence in the paper.",
+    "ar": "وكانت هناك مفاجأة في الاتجاه الآخر أيضًا. فالأخبار المهمة فعلًا كانت صغيرة في الغالب. في الصفحة الرابعة عشرة، بين إعلان أرائك وزاوية الشطرنج، ذكرت أربعة أسطر أن دواء ما صار يصعب إيجاده في ثلاث محافظات. وبعد شهر عرفت، وما كان للمحرر أن يعرف، أن هذه كانت أهم جملة في الصحيفة."
+   },
+   {
+    "text": "I know the objection. If everybody read a month late, nobody would come to the demonstration, leave before the flood, or vote. Quite so. Some news is an alarm, and an alarm that rings in thirty days is a curiosity. My experiment was a luxury, paid for by neighbors who read theirs on time and knocked on my door when it was necessary, which happened, in a whole year, twice.",
+    "ar": "أعرف الاعتراض. لو قرأ الجميع متأخرين شهرًا لما جاء أحد إلى المظاهرة، ولا غادر قبل الفيضان، ولا صوّت. صحيح تمامًا. بعض الأخبار جرس إنذار، والجرس الذي يرن بعد ثلاثين يومًا مجرد طرفة. كانت تجربتي ترفًا دفع ثمنه جيران يقرؤون في الوقت ويطرقون بابي عند الضرورة، وقد حدث ذلك في سنة كاملة مرتين."
+   },
+   {
+    "text": "I read the paper on the day again now. But I have kept one habit from that year. When a headline makes my heart beat faster, I ask it, politely, where it expects to be in a month. Most of them have no plans.",
+    "ar": "عدت الآن أقرأ الصحيفة في يومها. لكنني احتفظت بعادة واحدة من تلك السنة. حين يجعل عنوان قلبي يخفق أسرع، أسأله بأدب أين يتوقع أن يكون بعد شهر. ومعظمها بلا خطط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did reading late reveal about most news?",
+    "choices": [
+     "It had little lasting importance",
+     "It was printed with many errors",
+     "It was better than he remembered"
+    ],
+    "answer": "It had little lasting importance",
+    "why": "معظمها لم يبقَ له أثر.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why were the four lines on page fourteen significant?",
+    "choices": [
+     "They pointed to a problem that grew",
+     "They advertised a cheaper medicine",
+     "They had been written by the editor"
+    ],
+    "answer": "They pointed to a problem that grew",
+    "why": "صارت المشكلة كبيرة بعد شهر.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the fourth paragraph do?",
+    "choices": [
+     "It accepts a fair criticism",
+     "It describes a flood in detail",
+     "It praises the newspaper's staff"
+    ],
+    "answer": "It accepts a fair criticism",
+    "why": "يعترف بأن بعض الأخبار إنذار.",
+    "kind": "purpose"
+   },
+   {
+    "q": "A \"luxury\" here is something that ____.",
+    "choices": [
+     "not everyone can afford to do",
+     "is made of fine materials",
+     "causes harm to others"
+    ],
+    "answer": "not everyone can afford to do",
+    "why": "ترف لا يقدر عليه الجميع.",
+    "kind": "word"
+   },
+   {
+    "q": "\"Most of them have no plans\" means that most headlines ____.",
+    "choices": [
+     "will soon be forgotten",
+     "are badly organized",
+     "are about politics"
+    ],
+    "answer": "will soon be forgotten",
+    "why": "لن تبقى بعد شهر.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "expected to",
+    "ar": "متوقع أن"
+   },
+   {
+    "en": "predictions",
+    "ar": "توقعات"
+   },
+   {
+    "en": "objection",
+    "ar": "اعتراض"
+   },
+   {
+    "en": "headline",
+    "ar": "عنوان رئيسي"
+   },
+   {
+    "en": "provinces",
+    "ar": "محافظات"
+   },
+   {
+    "en": "in the strict sense",
+    "ar": "بالمعنى الدقيق"
+   }
+  ]
+ },
+ "log": []
+}

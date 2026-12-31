@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "What Is in a First-Aid Box?",
+  "titleAr": "ماذا في صندوق الإسعافات؟",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Most accidents at home are small: a cut in the kitchen, a hot pan, a child who falls. A first-aid box helps you act quickly. Do you have one? And do you know where it is?",
+    "ar": "معظم حوادث البيت صغيرة: جرح في المطبخ، أو مقلاة ساخنة، أو طفل يقع. صندوق الإسعافات يساعدك على التصرف بسرعة. هل عندك واحد؟ وهل تعرف أين هو؟"
+   },
+   {
+    "text": "You don't need a lot. Put in clean bandages of different sizes, tape, scissors, gloves, and something to clean a cut. Add a list of telephone numbers: the emergency number, your doctor, and a neighbor.",
+    "ar": "لا تحتاج إلى الكثير. ضع ضمادات نظيفة بمقاسات مختلفة، وشريطًا لاصقًا، ومقصًا، وقفازات، وشيئًا لتنظيف الجرح. وأضف قائمة أرقام: رقم الطوارئ، وطبيبك، وأحد الجيران."
+   },
+   {
+    "text": "For a small burn, hold the skin under cool running water for about twenty minutes. Don't use ice, butter, or toothpaste, even if your aunt says it works. For a big burn, or a burn on the face, get medical help at once.",
+    "ar": "للحرق الصغير أبقِ الجلد تحت ماء جارٍ معتدل البرودة نحو عشرين دقيقة. لا تستعمل الثلج ولا الزبدة ولا معجون الأسنان، حتى لو قالت خالتك إنها نافعة. وللحرق الكبير أو حرق الوجه اطلب المساعدة الطبية فورًا."
+   },
+   {
+    "text": "Open the box twice a year. Things get old, and scissors have a way of walking to other rooms.",
+    "ar": "افتح الصندوق مرتين في السنة. الأشياء تقدم، والمقص له عادة غريبة في التجول إلى الغرف الأخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Scissors have a way of walking\" means that ____.",
+    "choices": [
+     "people take them and don't return them",
+     "they are dangerous for children",
+     "you need two of them"
+    ],
+    "answer": "people take them and don't return them",
+    "why": "مزحة: يأخذها الناس ولا يعيدونها.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the writer think about butter on a burn?",
+    "choices": [
+     "It is a bad idea",
+     "It is good for the face",
+     "It works if it is cold"
+    ],
+    "answer": "It is a bad idea",
+    "why": "لا تستعمل الزبدة.",
+    "kind": "infer"
+   },
+   {
+    "q": "How long should a small burn stay under water?",
+    "choices": [
+     "About twenty minutes",
+     "About two minutes",
+     "Half a day"
+    ],
+    "answer": "About twenty minutes",
+    "why": "نحو عشرين دقيقة.",
+    "kind": "detail"
+   },
+   {
+    "q": "This text is mainly ____.",
+    "choices": [
+     "practical advice",
+     "an advertisement for bandages",
+     "a story about an aunt"
+    ],
+    "answer": "practical advice",
+    "why": "نصائح عملية.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "a cut",
+    "ar": "جرح"
+   },
+   {
+    "en": "bandages",
+    "ar": "ضمادات"
+   },
+   {
+    "en": "at once",
+    "ar": "فورًا"
+   },
+   {
+    "en": "burn",
+    "ar": "حرق"
+   }
+  ]
+ },
+ "log": []
+}

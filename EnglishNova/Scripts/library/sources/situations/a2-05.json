@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "title": "Lost in Pet Food",
+  "titleAr": "ضائع قرب طعام الحيوانات",
+  "lines": [
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "Attention, please. We have a little boy here at the information desk.",
+    "ar": "انتباه من فضلكم. عندنا ولد صغير هنا عند مكتب المعلومات."
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "He is about four, and he is wearing one red shoe.",
+    "ar": "عمره نحو أربع سنوات، ويلبس فردة حذاء حمراء واحدة."
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "He says that his name is Batman.",
+    "ar": "يقول إن اسمه باتمان."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "That's Oliver! Lucy, stay with the cart.",
+    "ar": "هذا أوليفر! لوسي، ابقي مع العربة."
+   },
+   {
+    "speaker": "L",
+    "voice": "young-female",
+    "text": "Dad, I found the other shoe. It was in the pet food.",
+    "ar": "أبي، وجدت الفردة الأخرى. كانت بين طعام الحيوانات."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "Bring it. How long was he gone?",
+    "ar": "أحضريها. كم غاب؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "young-female",
+    "text": "Two minutes. I was looking at the rabbits.",
+    "ar": "دقيقتين. كنت أنظر إلى الأرانب."
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "Batman would like his father to hurry. He has eaten three cookies.",
+    "ar": "يرجو باتمان من أبيه أن يسرع. لقد أكل ثلاث قطع من البسكويت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How did the father know that it was his son?",
+    "choices": [
+     "From the details in the message",
+     "He saw him at the desk",
+     "The boy said \"Oliver\""
+    ],
+    "answer": "From the details in the message",
+    "why": "الحذاء الواحد واسم باتمان."
+   },
+   {
+    "q": "What did Lucy find?",
+    "choices": [
+     "A shoe",
+     "A rabbit",
+     "Some cookies"
+    ],
+    "answer": "A shoe",
+    "why": "الفردة الأخرى."
+   },
+   {
+    "q": "How is the boy feeling?",
+    "choices": [
+     "He is fine",
+     "He is very sad",
+     "He is angry with Lucy"
+    ],
+    "answer": "He is fine",
+    "why": "يأكل البسكويت."
+   },
+   {
+    "q": "Who was with Oliver before he got lost?",
+    "choices": [
+     "His sister",
+     "The woman at the desk",
+     "His mother"
+    ],
+    "answer": "His sister",
+    "why": "كانت لوسي تنظر إلى الأرانب."
+   }
+  ],
+  "words": [
+   {
+    "en": "attention",
+    "ar": "انتباه"
+   },
+   {
+    "en": "information",
+    "ar": "معلومات"
+   },
+   {
+    "en": "wearing",
+    "ar": "يلبس"
+   },
+   {
+    "en": "hurry",
+    "ar": "يسرع"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

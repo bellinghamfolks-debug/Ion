@@ -1,0 +1,222 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Transform and tighten",
+  "titleAr": "أعد البناء واختصر",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Only then",
+    "given": "He read the last line, and at that moment he understood.",
+    "answers": [
+     "Only then did he understand.",
+     "He read the last line. Only then did he understand.",
+     "Only then, when he read the last line, did he understand."
+    ],
+    "why": "ينقلب الترتيب."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف if",
+    "given": "If I were to resign, who would take over?",
+    "answers": [
+     "Were I to resign, who would take over?"
+    ],
+    "why": "were تتقدم."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الأولى بـ Having",
+    "given": "Because she had lived in Cairo, she knew the shortcut.",
+    "answers": [
+     "Having lived in Cairo, she knew the shortcut."
+    ],
+    "why": "فاعل واحد."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل العبارة بكلمة واحدة",
+    "given": "He speaks in a way that is hard to understand.",
+    "answers": [
+     "He speaks unclearly.",
+     "He mumbles.",
+     "He is unclear.",
+     "He speaks incoherently."
+    ],
+    "why": "كلمة بدل جملة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التوازي",
+    "given": "She likes painting, to swim, and music.",
+    "answers": [
+     "She likes painting, swimming, and music.",
+     "She likes painting, swimming and music.",
+     "She likes painting, swimming, and listening to music."
+    ],
+    "why": "عناصر القائمة بشكل واحد."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز الزمن وابدأ بـ It wasn't until",
+    "given": "They discovered the mistake in March, not earlier.",
+    "answers": [
+     "It wasn't until March that they discovered the mistake.",
+     "It was not until March that they discovered the mistake."
+    ],
+    "why": "تأخر الاكتشاف."
+   },
+   {
+    "kind": "re",
+    "ask": "انفِ المبالغة بـ by no means",
+    "given": "The problem is not solved at all.",
+    "answers": [
+     "The problem is by no means solved."
+    ],
+    "why": "أقوى من not في الرسمي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "He speaks as ____ he had written the law himself.",
+    "answers": [
+     "if",
+     "though"
+    ],
+    "why": "تشبيه متخيل."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمع الثلاث في جملة واحدة بفاعل واحد",
+    "given": "The door opened. It was slow. It made a groan.",
+    "answers": [
+     "The door opened slowly with a groan.",
+     "The door slowly opened with a groan.",
+     "The door groaned as it slowly opened.",
+     "Slowly, the door opened with a groan.",
+     "The door opened slowly, groaning.",
+     "The door opened slowly and groaned."
+    ],
+    "why": "دمج بلا and المتكررة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الفاعل الضائع",
+    "given": "Running for the bus, my hat blew off.",
+    "answers": [
+     "As I was running for the bus, my hat blew off.",
+     "While I was running for the bus, my hat blew off.",
+     "Running for the bus, I lost my hat.",
+     "When I was running for the bus, my hat blew off.",
+     "As I ran for the bus, my hat blew off.",
+     "While I was running for the bus, I lost my hat."
+    ],
+    "why": "القبعة لا تركض."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ So … was",
+    "given": "The noise was so loud that we covered our ears.",
+    "answers": [
+     "So loud was the noise that we covered our ears."
+    ],
+    "why": "تقديم للتوكيد."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل الجملة الموصولة بصفة مركبة",
+    "given": "It's a decision that will change your life.",
+    "answers": [
+     "It's a life-changing decision.",
+     "It is a life-changing decision."
+    ],
+    "why": "صفة مركبة بشرطة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها أقصر بـ whom",
+    "given": "She has three advisers, and she trusts none of them.",
+    "answers": [
+     "She has three advisers, none of whom she trusts."
+    ],
+    "why": "بعد of مع الأشخاص whom."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Be that as it ____, we still have to decide today.",
+    "answers": [
+     "may"
+    ],
+    "why": "مهما يكن من أمر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التوازي في المقارنة",
+    "given": "Living in a city is more tiring than a village.",
+    "answers": [
+     "Living in a city is more tiring than living in a village.",
+     "Living in a city is more tiring than living in one village."
+    ],
+    "why": "نقارن عيشًا بعيش."
+   },
+   {
+    "kind": "re",
+    "ask": "حوّلها إلى المبني للمجهول بفعلين",
+    "given": "People say he was offered a bribe.",
+    "answers": [
+     "He is said to have been offered a bribe."
+    ],
+    "why": "العرض سبق الكلام، فنستعمل to have been."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف التكرار بـ do so",
+    "given": "She was asked to apologize, but she refused to apologize.",
+    "answers": [
+     "She was asked to apologize, but she refused to do so.",
+     "She was asked to apologize but refused to do so.",
+     "She was asked to apologize, but she refused to.",
+     "She was asked to apologize, but refused to do so."
+    ],
+    "why": "do so تنوب عن الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم وابدأ بـ However hard: مهما حاول لا يستطيع أن يتذكر الأسماء.",
+    "given": "",
+    "answers": [
+     "However hard he tries, he can't remember names.",
+     "However hard he tries, he cannot remember names."
+    ],
+    "why": "مهما حاول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The reason why he left is because of the noise.",
+    "answers": [
+     "The reason he left is the noise.",
+     "The reason why he left is the noise.",
+     "The reason he left was the noise.",
+     "He left because of the noise.",
+     "The reason why he left was the noise."
+    ],
+    "why": "لا يجتمع reason مع because."
+   },
+   {
+    "kind": "re",
+    "ask": "اختم بجملة قصيرة: قسّمها ليقع الخبر وحده",
+    "given": "After four hours of argument, during which nobody drank any water, they finally agreed.",
+    "answers": [
+     "They argued for four hours, and nobody drank any water. They finally agreed.",
+     "They argued for four hours. Nobody drank any water. They finally agreed.",
+     "They argued for four hours. Nobody drank any water. Finally, they agreed.",
+     "They argued for four hours. Nobody drank any water. Then they agreed."
+    ],
+    "why": "قصر الجملة الأخيرة يعطيها ثقلًا."
+   }
+  ]
+ },
+ "log": []
+}

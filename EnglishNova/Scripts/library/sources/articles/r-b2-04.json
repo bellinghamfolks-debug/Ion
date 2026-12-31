@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Letters from a Stopped Watch",
+  "titleAr": "رسائل من ساعة متوقفة",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "The watch had belonged to my grandfather, and it had stopped at twenty to five. When he died, everyone in the family wanted to know what had happened at that moment. My aunt was certain that it was the hour of his birth. My father thought it had been dropped on the day of the earthquake. I was nine, and I believed them both.",
+    "ar": "كانت الساعة لجدي، وكانت قد توقفت عند الرابعة وأربعين دقيقة. حين مات أراد كل من في العائلة أن يعرف ماذا حدث في تلك اللحظة. كانت عمتي متأكدة أنها ساعة ميلاده، وظن أبي أنها سقطت يوم الزلزال. كنت في التاسعة وصدقتهما معًا."
+   },
+   {
+    "text": "Last month I took it to Mr. Osei, who repairs watches in a shop hardly wider than his arms. He opened the back, looked through his glass for a while, and laughed. Under the cover, scratched into the metal in letters smaller than sand, were four dates and four sets of initials. \"Each repairer signs,\" he explained. \"We write to each other like this. It's the slowest post in the world.\"",
+    "ar": "في الشهر الماضي أخذتها إلى السيد أوسي، الذي يصلح الساعات في متجر لا يكاد يكون أوسع من ذراعيه. فتح ظهرها ونظر عبر عدسته برهة ثم ضحك. تحت الغطاء كانت أربعة تواريخ وأربعة أزواج من الحروف الأولى محفورة في المعدن بحروف أصغر من الرمل. قال: «كل مصلح يوقّع. هكذا نكتب بعضنا إلى بعض. إنه أبطأ بريد في العالم»."
+   },
+   {
+    "text": "The last date was 1974. Beside it the repairer had added two words: \"No fault.\" Mr. Osei read them aloud twice. Then he wound the watch, held it to his ear, and passed it to me. It was ticking.",
+    "ar": "كان آخر تاريخ 1974، وبجانبه أضاف المصلح كلمتين: «لا عطل». قرأهما السيد أوسي بصوت عالٍ مرتين. ثم أدار زر التعبئة ورفع الساعة إلى أذنه وناولني إياها. كانت تتكّ."
+   },
+   {
+    "text": "\"There is nothing wrong with it,\" he said. \"There was nothing wrong in 1974 either. Somebody brought it in, was told that it worked, and took it home. And then didn't wind it.\"",
+    "ar": "قال: «لا عيب فيها، ولم يكن فيها عيب عام 1974 أيضًا. أحضرها أحد، وقيل له إنها تعمل، فأخذها إلى البيت، ثم لم يعبئها»."
+   },
+   {
+    "text": "My grandmother died in the spring of 1974. I had known that date all my life, and I had never put it next to the watch. I didn't tell my aunt what I had learned; she is ninety, and she is fond of her theory. I wind it every morning now, at twenty to eight, and I have scratched nothing inside it. Mr. Osei did that. He wrote the year, his initials, and \"Still no fault.\"",
+    "ar": "ماتت جدتي في ربيع 1974. عرفت هذا التاريخ طوال عمري، ولم أضعه قط بجانب الساعة. لم أخبر عمتي بما عرفته، فهي في التسعين، وتحب نظريتها. أعبئها الآن كل صباح في الثامنة إلا ثلثًا، ولم أحفر في داخلها شيئًا. السيد أوسي هو الذي فعل: كتب السنة وحرفيه الأولين، و«ما زال لا عطل»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why had the watch stopped?",
+    "choices": [
+     "Nobody wound it after his wife's death",
+     "It was damaged in an earthquake",
+     "A repairer had made a mistake"
+    ],
+    "answer": "Nobody wound it after his wife's death",
+    "why": "ماتت الجدة في ربيع 1974 فلم يعبئها.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why doesn't the narrator tell the aunt?",
+    "choices": [
+     "To let her keep a belief she loves",
+     "To keep the watch for himself",
+     "To punish her for lying"
+    ],
+    "answer": "To let her keep a belief she loves",
+    "why": "هي في التسعين وتحب نظريتها.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"The slowest post in the world\" refers to ____.",
+    "choices": [
+     "messages scratched inside watches",
+     "letters sent by ship",
+     "the late delivery of a parcel"
+    ],
+    "answer": "messages scratched inside watches",
+    "why": "رسائل المصلحين داخل الساعة.",
+    "kind": "word"
+   },
+   {
+    "q": "What did the repairer add in 1974?",
+    "choices": [
+     "Two words",
+     "A new part",
+     "His full name"
+    ],
+    "answer": "Two words",
+    "why": "لا عطل: كلمتان.",
+    "kind": "detail"
+   },
+   {
+    "q": "The story is told with ____.",
+    "choices": [
+     "quiet tenderness",
+     "loud excitement",
+     "cold anger"
+    ],
+    "answer": "quiet tenderness",
+    "why": "حنان هادئ.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "belonged to",
+    "ar": "كان ملكًا لـ"
+   },
+   {
+    "en": "hardly",
+    "ar": "لا يكاد"
+   },
+   {
+    "en": "scratched",
+    "ar": "محفور"
+   },
+   {
+    "en": "initials",
+    "ar": "الحروف الأولى من الاسم"
+   },
+   {
+    "en": "fond of",
+    "ar": "مولع بـ"
+   },
+   {
+    "en": "wind",
+    "ar": "يعبئ الساعة"
+   }
+  ]
+ },
+ "log": []
+}

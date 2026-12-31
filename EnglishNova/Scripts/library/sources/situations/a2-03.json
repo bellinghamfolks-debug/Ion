@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "The Weather for the Weekend",
+  "titleAr": "طقس نهاية الأسبوع",
+  "lines": [
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "And now the weather. Saturday will start dry and sunny.",
+    "ar": "والآن الطقس. سيبدأ السبت جافًا مشمسًا."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "In the afternoon, clouds will move in from the west, and it will rain after four.",
+    "ar": "وبعد الظهر ستأتي الغيوم من الغرب، وستمطر بعد الرابعة."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Sunday will be wet all day, with strong winds near the coast.",
+    "ar": "وسيكون الأحد ممطرًا طوال اليوم مع رياح قوية قرب الساحل."
+   },
+   {
+    "speaker": "R",
+    "voice": "us-male",
+    "text": "Monday looks lovely, but most of us will be at work.",
+    "ar": "ويبدو الاثنين جميلًا، لكن معظمنا سيكون في العمل."
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "So when do we have the picnic?",
+    "ar": "فمتى نقيم النزهة؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "young-male",
+    "text": "Not Sunday. My kite will fly to France.",
+    "ar": "ليس الأحد. ستطير طائرتي الورقية إلى فرنسا."
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "Saturday, then, but early. We need to be home by four.",
+    "ar": "السبت إذن، لكن مبكرًا. يجب أن نكون في البيت قبل الرابعة."
+   },
+   {
+    "speaker": "T",
+    "voice": "young-male",
+    "text": "Can we have breakfast in the park?",
+    "ar": "هل يمكننا أن نفطر في الحديقة؟"
+   },
+   {
+    "speaker": "S",
+    "voice": "us-female",
+    "text": "Eggs and tea on the grass? Why not!",
+    "ar": "بيض وشاي على العشب؟ ولمَ لا!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When is the best time for the picnic?",
+    "choices": [
+     "Saturday morning",
+     "Saturday evening",
+     "Sunday afternoon"
+    ],
+    "answer": "Saturday morning",
+    "why": "جاف حتى بعد الظهر."
+   },
+   {
+    "q": "Why is Monday not a good choice?",
+    "choices": [
+     "People are working",
+     "It will rain",
+     "It will be windy"
+    ],
+    "answer": "People are working",
+    "why": "معظمنا سيكون في العمل."
+   },
+   {
+    "q": "What does the boy mean about France?",
+    "choices": [
+     "The wind will be too strong",
+     "He has a ticket to France",
+     "He wants a new kite"
+    ],
+    "answer": "The wind will be too strong",
+    "why": "الريح القوية ستحمل الطائرة."
+   },
+   {
+    "q": "What will they eat?",
+    "choices": [
+     "Breakfast food",
+     "A hot lunch at home",
+     "Only cake"
+    ],
+    "answer": "Breakfast food",
+    "why": "بيض وشاي."
+   }
+  ],
+  "words": [
+   {
+    "en": "dry",
+    "ar": "جاف"
+   },
+   {
+    "en": "clouds",
+    "ar": "غيوم"
+   },
+   {
+    "en": "coast",
+    "ar": "ساحل"
+   },
+   {
+    "en": "picnic",
+    "ar": "نزهة مع طعام"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

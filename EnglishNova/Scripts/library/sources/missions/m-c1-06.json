@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Withdraw Politely from a Commitment",
+  "titleAr": "انسحب من التزام بلباقة",
+  "area": "work",
+  "goals": [
+   "قل القرار في أول جملتين.",
+   "قاوم الحل الوسط السيئ بلطف وحزم.",
+   "خفف الضرر باقتراح عملي."
+  ],
+  "phrases": [
+   {
+    "en": "Before that goes out",
+    "ar": "قبل أن يصدر ذلك"
+   },
+   {
+    "en": "I've come to the conclusion",
+    "ar": "وصلت إلى قناعة"
+   },
+   {
+    "en": "It would be tempting to",
+    "ar": "من المغري أن"
+   },
+   {
+    "en": "What I can offer",
+    "ar": "ما أستطيع أن أقدمه"
+   }
+  ],
+  "model": [
+   {
+    "en": "Before that goes out, I have to tell you something that I should have told you last week. I can't chair it.",
+    "ar": "قبل أن يصدر ذلك، عليّ أن أخبرك بشيء كان ينبغي أن أخبرك به الأسبوع الماضي. لا أستطيع أن أرأسها."
+   },
+   {
+    "en": "I said yes too fast, and when I sat down with my calendar, I came up nine hours short every week.",
+    "ar": "وافقت بسرعة أكبر مما ينبغي، وحين راجعت تقويمي وجدت أنني أحتاج إلى تسع ساعات إضافية كل أسبوع."
+   },
+   {
+    "en": "It would be tempting to do three months, but you'd lose your chair just as the work got serious.",
+    "ar": "من المغري أن أقوم بثلاثة أشهر، لكنك ستفقدين الرئيس في اللحظة التي يصبح فيها العمل جادًا."
+   },
+   {
+    "en": "I've come to the conclusion that a clear no today is worth more to you than a weak yes.",
+    "ar": "وصلت إلى قناعة بأن رفضًا واضحًا اليوم أنفع لك من موافقة ضعيفة."
+   },
+   {
+    "en": "What I can offer is to talk to Ingrid this afternoon. She's better at this than I am, and I'll hand over my notes in person.",
+    "ar": "ما أستطيع أن أقدمه هو أن أكلم إنغريد بعد ظهر اليوم. هي أفضل مني في هذا، وسأسلمها ملاحظاتي بنفسي."
+   }
+  ],
+  "situation": "وافقت على رئاسة لجنة، ثم اكتشفت أنك لا تستطيع أن تفي بها. تكلم المديرة قبل الإعلان.",
+  "role": "You are the director. The announcement goes out tomorrow. You are disappointed and ask, \"Couldn't you do just the first three months?\" Ask who could replace the person.",
+  "opening": {
+   "en": "I've just finished the announcement. You look wonderful in the photograph.",
+   "ar": "انتهيت للتو من الإعلان. تبدو رائعًا في الصورة."
+  }
+ },
+ "log": []
+}

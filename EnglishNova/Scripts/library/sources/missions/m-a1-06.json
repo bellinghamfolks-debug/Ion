@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Find the Right Room",
+  "titleAr": "اعثر على الغرفة الصحيحة",
+  "area": "getting around",
+  "goals": [
+   "قل أي غرفة تريد.",
+   "كرر الاتجاهات لتتأكد.",
+   "اطلب المساعدة إن احتجت إليها، واشكره."
+  ],
+  "phrases": [
+   {
+    "en": "I'm looking for",
+    "ar": "أبحث عن"
+   },
+   {
+    "en": "Is it on",
+    "ar": "هل هي في"
+   },
+   {
+    "en": "on the left",
+    "ar": "على اليسار"
+   },
+   {
+    "en": "Can you come with me?",
+    "ar": "هل تأتي معي؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, a little. I'm looking for room twelve.",
+    "ar": "نعم، قليلًا. أبحث عن الغرفة اثنتي عشرة."
+   },
+   {
+    "en": "Is it on this floor? No? The second floor, okay.",
+    "ar": "هل هي في هذا الطابق؟ لا؟ الطابق الثاني، حسنًا."
+   },
+   {
+    "en": "So, the elevator, and then on the left.",
+    "ar": "إذن المصعد، ثم على اليسار."
+   },
+   {
+    "en": "I don't see well. Can you come with me? Thank you!",
+    "ar": "نظري ضعيف. هل تأتي معي؟ شكرًا!"
+   }
+  ],
+  "situation": "عندك موعد في الغرفة 12، والمبنى كبير وأنت عند المدخل.",
+  "role": "You work at the front desk of a big building. Room 12 is on the second floor, on the left, next to the elevator. Speak slowly.",
+  "opening": {
+   "en": "Good afternoon. Are you lost?",
+   "ar": "مساء الخير. هل أنت تائه؟"
+  }
+ },
+ "log": []
+}

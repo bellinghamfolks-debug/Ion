@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Explain Why You're Late with Work",
+  "titleAr": "اشرح تأخر عملك",
+  "area": "work",
+  "goals": [
+   "قل الوضع الحقيقي في أول جملة.",
+   "اذكر السبب باختصار.",
+   "اعرض خيارين وموعدًا مؤكدًا."
+  ],
+  "phrases": [
+   {
+    "en": "I'm about halfway through",
+    "ar": "وصلت إلى النصف تقريبًا"
+   },
+   {
+    "en": "It took longer than",
+    "ar": "استغرق أطول مما"
+   },
+   {
+    "en": "I can either",
+    "ar": "أستطيع إما أن"
+   },
+   {
+    "en": "You'll have it by",
+    "ar": "ستصلك قبل"
+   }
+  ],
+  "model": [
+   {
+    "en": "Not yet. I'm about halfway through, and I should have told you this morning.",
+    "ar": "ليس بعد. وصلت إلى النصف تقريبًا، وكان ينبغي أن أخبرك هذا الصباح."
+   },
+   {
+    "en": "It took longer than I expected, because of the legal part.",
+    "ar": "استغرق أطول مما توقعت بسبب الجزء القانوني."
+   },
+   {
+    "en": "I can either send you the first ten pages now or everything tomorrow at noon.",
+    "ar": "أستطيع إما أن أرسل إليك الصفحات العشر الأولى الآن أو كل شيء غدًا ظهرًا."
+   },
+   {
+    "en": "You only need the first part tonight? That's a relief. It's already checked.",
+    "ar": "تحتاج إلى الجزء الأول فقط الليلة؟ يا للراحة. لقد راجعته من قبل."
+   },
+   {
+    "en": "You'll have it by six, and the rest tomorrow.",
+    "ar": "ستصلك قبل السادسة، والباقي غدًا."
+   }
+  ],
+  "situation": "عدت بأن تسلّم الترجمة اليوم، وأنجزت نصفها فقط.",
+  "role": "You are a client who needs a translation by tonight. You are worried. Ask which half is finished, because you only need the first part tonight.",
+  "opening": {
+   "en": "Hi! I'm just waiting for the translation. Is it ready?",
+   "ar": "مرحبًا! أنا أنتظر الترجمة. هل هي جاهزة؟"
+  }
+ },
+ "log": []
+}

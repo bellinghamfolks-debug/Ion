@@ -1,0 +1,222 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "At the café counter",
+  "titleAr": "عند طاولة المقهى",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: كوب شاي من فضلك.",
+    "given": "",
+    "answers": [
+     "A cup of tea, please."
+    ],
+    "why": "a cup of قبل المشروب."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك العامل: Small or large? اختر الكبير بأدب",
+    "given": "",
+    "answers": [
+     "Large, please.",
+     "A large one, please."
+    ],
+    "why": "كلمة ومعها please."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I want one coffee without sugar the milk.",
+    "answers": [
+     "I want one coffee without sugar or milk.",
+     "I want a coffee without sugar or milk.",
+     "I'd like a coffee without sugar or milk."
+    ],
+    "why": "مع without نصل بـ or."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها ألطف بـ Can I have",
+    "given": "I want water.",
+    "answers": [
+     "Can I have some water, please?",
+     "Can I have some water?",
+     "Can I have water, please?",
+     "Can I have a water, please?"
+    ],
+    "why": "طلب لا أمر."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How much ____ these sandwiches?",
+    "answers": [
+     "are"
+    ],
+    "why": "sandwiches جمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل هذا المقعد فارغ؟",
+    "given": "",
+    "answers": [
+     "Is this seat free?",
+     "Is this seat taken?",
+     "Is this chair free?",
+     "Is this seat empty?"
+    ],
+    "why": "سؤال قبل الجلوس."
+   },
+   {
+    "kind": "say",
+    "ask": "أعطاك العامل قهوة ليست قهوتك. نبهه بلطف",
+    "given": "",
+    "answers": [
+     "Sorry, this isn't my coffee.",
+     "Excuse me, this isn't my coffee.",
+     "Sorry, this is not my coffee.",
+     "Excuse me, this is not my coffee.",
+     "I think this isn't my coffee.",
+     "Sorry, I think this isn't mine."
+    ],
+    "why": "sorry أولًا تخفف التنبيه."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The soup is hot very.",
+    "answers": [
+     "The soup is very hot."
+    ],
+    "why": "very قبل الصفة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الشاي بارد.",
+    "given": "",
+    "answers": [
+     "The tea is cold."
+    ],
+    "why": "is قبل الصفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Is there milk ____ this coffee?",
+    "answers": [
+     "in"
+    ],
+    "why": "داخل المشروب."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "You have fresh juice.",
+    "answers": [
+     "Do you have fresh juice?"
+    ],
+    "why": "do في أول السؤال."
+   },
+   {
+    "kind": "say",
+    "ask": "انتهيت وتريد أن تدفع. اطلب الحساب",
+    "given": "",
+    "answers": [
+     "The check, please.",
+     "Can I have the check, please?",
+     "The bill, please.",
+     "Can I have the bill, please?",
+     "Can I pay, please?"
+    ],
+    "why": "check في أمريكا وbill في بريطانيا."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: معي بطاقة فقط، ليس معي نقود. ابدأ بـ I only have",
+    "given": "",
+    "answers": [
+     "I only have a card.",
+     "I only have a card, no cash.",
+     "I only have a card. I don't have cash.",
+     "I only have a card, not cash."
+    ],
+    "why": "a قبل card."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She don't like coffee.",
+    "answers": [
+     "She doesn't like coffee."
+    ],
+    "why": "مع she نقول doesn't."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Two ____ of orange juice, please.",
+    "answers": [
+     "glasses"
+    ],
+    "why": "كأسان: جمع glass."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّرها إلى الجمع: كعكتان",
+    "given": "One cake, please.",
+    "answers": [
+     "Two cakes, please."
+    ],
+    "why": "s للجمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا تنصحني أن أشرب؟",
+    "given": "",
+    "answers": [
+     "What do you recommend?",
+     "What should I drink?"
+    ],
+    "why": "بكلمات قليلة."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك العامل: Anything else? لا تريد شيئًا آخر",
+    "given": "",
+    "answers": [
+     "No, thank you.",
+     "No, thanks.",
+     "That's all, thank you.",
+     "That's all, thanks.",
+     "No, that's all.",
+     "No, that's all, thank you."
+    ],
+    "why": "رد قصير ومهذب."
+   },
+   {
+    "kind": "re",
+    "ask": "انفِ الجملة",
+    "given": "There is sugar on the table.",
+    "answers": [
+     "There isn't sugar on the table.",
+     "There isn't any sugar on the table.",
+     "There is no sugar on the table."
+    ],
+    "why": "any مع النفي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: القهوة هنا أرخص.",
+    "given": "",
+    "answers": [
+     "The coffee here is cheaper.",
+     "Coffee here is cheaper.",
+     "Coffee is cheaper here.",
+     "The coffee is cheaper here."
+    ],
+    "why": "cheap ثم cheaper."
+   }
+  ]
+ },
+ "log": []
+}

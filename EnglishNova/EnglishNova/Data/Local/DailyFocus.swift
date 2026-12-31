@@ -26,9 +26,9 @@ enum DailyFocus: String, CaseIterable {
         switch self {
         case .fadingWords: return LE("كلمات على وشك أن تُنسى", "Words about to be forgotten")
         case .listening: return LE("حلقة استماع بمستواك", "A listening episode at your level")
-        case .grammar: return LE("قاعدة بالمقارنة مع العربية", "A grammar point compared with Arabic")
+        case .grammar: return LE("درس قواعد تكتب فيه الجمل بنفسك", "A grammar lesson where you write the sentences")
         case .fluency: return LE("دقيقة بلا توقف", "One minute non-stop")
-        case .reading: return LE("أخبار اليوم بمستواك", "Today's news at your level")
+        case .reading: return LE("مقال بمستواك", "An article at your level")
         case .vocabulary: return LE("عشر كلمات من الأكثر استخدامًا", "Ten of the most-used words")
         }
     }

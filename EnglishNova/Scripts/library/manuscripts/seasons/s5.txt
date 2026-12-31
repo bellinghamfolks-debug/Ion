@@ -1,0 +1,264 @@
+@s5-1|The Locked Tower|البرج المقفل
+=Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
+Narrator: Ben turned the key twice, as he had done every Tuesday for eleven years, and the tower door gave its usual groan. | أدار بن المفتاح مرتين كما يفعل كل ثلاثاء منذ إحدى عشرة سنة، وأنّ باب البرج أنينه المعتاد.
+Ben: You heard that. Nobody could have come through here without half the town knowing. | سمعتم ذلك. ما كان لأحد أن يمر من هنا دون أن يعرف نصف البلدة.
+Omar: Unless he came by the roof. | إلا إذا جاء من السطح.
+Ben: In which case he's a pigeon. Mind the third step. | في هذه الحالة هو حمامة. انتبهوا للدرجة الثالثة.
+Narrator: They climbed in single file, Lina counting under her breath, Mrs. Reed refusing three separate offers of an arm. | صعدوا واحدًا خلف آخر، ولينا تعد همسًا، والسيدة ريد ترفض ثلاثة عروض متتالية بأن تتكئ على ذراع.
+Lina: Stop a moment. If a bell this size had just been rung, wouldn't we feel it? The air ought to be humming. | توقفوا لحظة. لو أن جرسًا بهذا الحجم دُق للتو، ألم نكن لنشعر به؟ ينبغي أن يكون الهواء يهمهم.
+Narrator: She laid her palm against the bronze. It was as cold and as still as a gravestone. | وضعت راحة يدها على البرونز. كان باردًا ساكنًا كشاهد قبر.
+Ben: Give me your other hand, and feel inside. | أعطيني يدك الأخرى وتحسسي من الداخل.
+Lina: There's cloth on it. Somebody has wrapped the clapper. | عليه قماش. لقد لفّ أحدهم لسان الجرس.
+Ben: I did. I wrap it every Tuesday night, so that the wind won't ring it. That's my own scarf, and that's my own knot. | أنا فعلت. ألفّه كل ليلة ثلاثاء كي لا تدقه الريح. هذا وشاحي، وهذه عقدتي.
+Omar: So the bell we all heard can't have been this bell. | إذن الجرس الذي سمعناه جميعًا لا يمكن أن يكون هذا الجرس.
+Mrs. Reed: There isn't another one, Omar. The church sold theirs in the war. | لا يوجد غيره يا عمر. باعت الكنيسة جرسها أيام الحرب.
+Lina: Then either four people imagined the same thing at the same second, or there's a bell in this town that nobody has told us about. | إذن إما أن أربعة أشخاص توهموا الشيء نفسه في الثانية نفسها، أو أن في هذه البلدة جرسًا لم يخبرنا به أحد.
+Ben: Three strokes, evenly spaced, about two seconds apart. That's not the wind, and it's not a child. That's how Ellen taught me. | ثلاث دقات متساوية البعد، بينها نحو ثانيتين. ليست هذه الريح ولا طفلًا. هكذا علمتني إلين.
+Narrator: Nobody cared to answer that. Far below, a car horn sounded twice. | لم يرغب أحد في أن يجيب عن ذلك. وفي الأسفل البعيد سُمع بوق سيارة مرتين.
+Omar: That's my cousin. Lina, your train leaves in thirty-five minutes. | هذا ابن عمي. لينا، قطارك يغادر بعد خمس وثلاثين دقيقة.
+Lina: I can't possibly leave now. | لا يمكنني أن أرحل الآن إطلاقًا.
+Mrs. Reed: You can, and you will. I once gave up a voice for a mystery I was too frightened to look into. I won't have you give up yours for one that will keep. | تستطيعين، وستفعلين. تخليت مرة عن صوت بسبب لغز خفت أن أنظر فيه. ولن أدعك تتخلين عن صوتك من أجل لغز يستطيع أن ينتظر.
+Lina: Promise me that you'll record it if it comes again. All of it, and the silence afterwards as well. | عدوني بأن تسجلوه إن عاد. كله، والصمت الذي بعده أيضًا.
+Ben: Why the silence? | ولماذا الصمت؟
+Lina: Because that's where a room gives itself away. You taught me that. | لأن المكان يفضح نفسه هناك. أنت علمتني ذلك.
+Narrator: She was halfway down the stairs before she realized that, for the first time, she had said goodbye to all of them at once. | كانت قد نزلت نصف الدرج حين أدركت أنها لأول مرة ودّعتهم جميعًا دفعة واحدة.
+?How do they know that the tower bell didn't ring?|Its clapper was wrapped in cloth.|The door had been broken open.|The rope was missing.|القماش بعقدة بن ما زال ملفوفًا حول لسان الجرس.
+?What strikes Ben about the three strokes?|They match his sister's way of ringing.|They were rung by a frightened child.|They came exactly on time.|متساوية كما علمته إلين.
+?Why does Mrs. Reed insist that Lina go?|She once lost her own career to fear.|She is tired of having a guest.|She already knows who has been ringing the bell.|تخلت عن صوتها يومًا ولا تريد ذلك للينا.
++groan|أنين
++under her breath|همسًا
++gives itself away|يفضح نفسه
++evenly|بالتساوي
++look into|يحقق في
+@s5-2|Something You Can't Explain|شيء لا تستطيع تفسيره
+=Lina:yf, Vale:usm, Priya:usf
+Lina: Dear all, London is very large, and nobody in it has said good morning to me on purpose. | أعزائي جميعًا، لندن كبيرة جدًا، ولم يقل لي فيها أحد صباح الخير عمدًا.
+Lina: There are eleven of us in the class. They all seem to have been making documentaries since they were in their cradles. | نحن أحد عشر في الصف. يبدو أنهم جميعًا يصنعون الأفلام الوثائقية منذ كانوا في المهد.
+Vale: Five minutes, by the end of term. One sound that you can't explain. If you can explain it, choose another. | خمس دقائق قبل نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره.
+Priya: What if we find the explanation halfway through? | وماذا لو وجدنا التفسير في منتصف الطريق؟
+Vale: Then you'll have a much better five minutes, and a much worse month. | عندها ستحصلين على خمس دقائق أفضل بكثير وشهر أسوأ بكثير.
+Lina: I thought of the bell at once, and I said nothing, which I've noticed is what I do here. | فكرت في الجرس فورًا ولم أقل شيئًا، وقد لاحظت أن هذا ما أفعله هنا.
+Lina: On Wednesday a message arrived from Ben. It had come again, at ten past six in the morning, in thick fog, and he had caught it. | وصلت يوم الأربعاء رسالة من بن. لقد عاد الصوت في السادسة وعشر دقائق صباحًا في ضباب كثيف، وتمكن من تسجيله.
+Priya: You've been listening to the same nine seconds since lunch. Is it a boy? | تستمعين إلى الثواني التسع نفسها منذ الغداء. هل هو فتى؟
+Lina: It's a bell. Would you mind telling me what you hear? Don't try to be clever. Just say. | إنه جرس. هل لك أن تخبريني بما تسمعين؟ لا تحاولي أن تكوني ذكية. قولي فحسب.
+Priya: It's lovely. It's very clean. And there's a sort of slap underneath it, wet, like somebody shaking out a towel. | إنه جميل ونقي جدًا. وتحته ما يشبه صفعة رطبة، كمن ينفض منشفة.
+Lina: Clean. That's it. That's what has been bothering me. | نقي. هذا هو. هذا ما كان يزعجني.
+Lina: The school bell has a crack in it. It has buzzed at the end of every note since 1962, when a nine-year-old boy hit it with a hammer to see what would happen. | في جرس المدرسة شرخ. وهو يطن في نهاية كل دقة منذ عام 1962، حين ضربه ولد في التاسعة بمطرقة ليرى ماذا يحدث.
+Priya: Anyone you know? | هل هو أحد تعرفينه؟
+Lina: Ben, naturally. He has been apologizing to it every Tuesday since. | بن طبعًا. وهو يعتذر إليه كل ثلاثاء منذ ذلك الحين.
+Vale: May I? Play me the last two seconds again. Not the bell. The tail. | هل تسمحين؟ أعيدي عليّ آخر ثانيتين. لا الجرس، بل ذيله.
+Vale: That isn't a street, and it isn't a building. There's nothing for the sound to come back from. Whatever that is, it's standing in the open, next to water. | ليس هذا شارعًا ولا مبنى. لا شيء يرتد عنه الصوت. أيًا كان هذا فهو قائم في العراء بجانب الماء.
+Lina: But the harbor wall would send it back. We'd hear an echo. | لكن جدار الميناء كان سيرده. كنا سنسمع صدى.
+Vale: Then it's on the far side of the harbor wall, isn't it? | فهو إذن على الجانب البعيد من جدار الميناء، أليس كذلك؟
+Lina: I called Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen. | اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا.
+Lina: "It isn't in the town," I told him. "It never was. Ben, it's coming from the sea." | قلت له: «ليس في البلدة، ولم يكن فيها قط. بن، إنه يأتي من البحر».
+Lina: There was such a long pause that I thought the line had gone dead. | ساد صمت طويل حتى ظننت أن الخط انقطع.
+Lina: Then he said, very quietly, "There's nothing out there but the light." | ثم قال بصوت خافت جدًا: «لا يوجد هناك شيء سوى المنارة».
+?What does the word "clean" help Lina realize?|The recorded bell isn't the school's.|The recording was edited by a professional.|Ben has repaired the crack.|جرس المدرسة مشروخ ويطن في آخره.
+?How does Vale work out where the bell is?|There is no echo in the recording.|He recognizes the lighthouse.|He has visited the harbor before.|لا شيء يرتد عنه الصوت، فهو في العراء قرب الماء.
+?How does Lina feel in London at first?|out of place and quiet|proud and talkative|bored and superior|تسكت ولا أحد يحييها.
++on purpose|عمدًا
++term|فصل دراسي
++echo|صدى
++corridor|ممر
++gone dead|انقطع الخط
+@s5-3|Fog on the Water|ضباب فوق الماء
+=Narrator:n, Omar:ym, Ben:ukm, Mrs. Reed:ukf, Jack:usm
+Narrator: By the middle of October they had a chart on the studio wall, and Omar had become insufferable about it. | بحلول منتصف أكتوبر كان على جدار الاستوديو جدول، وصار عمر لا يطاق بسببه.
+Omar: Nine times in five weeks. Never when it's clear, never when it's windy, and always at ten past six, morning or evening. | تسع مرات في خمسة أسابيع. لا يحدث أبدًا في الصحو ولا في الريح، ودائمًا في السادسة وعشر دقائق، صباحًا أو مساءً.
+Ben: Fog. It rings in fog. | الضباب. إنه يدق في الضباب.
+Mrs. Reed: The lighthouse did have a fog bell, before they put in the electric horn. I'd forgotten all about it. | كان للمنارة جرس ضباب فعلًا قبل أن يركّبوا البوق الكهربائي. كنت قد نسيته تمامًا.
+Omar: But there hasn't been a keeper on Gull Island since before I was born. It's all automatic now. | لكن لم يكن على جزيرة النورس حارس منذ ما قبل ولادتي. كل شيء آلي الآن.
+Jack: The light's automatic. The kettle isn't. | المنارة آلية، أما الغلاية فلا.
+Ben: I beg your pardon? | عفوًا؟
+Jack: My grandson passes close to the rocks when he's setting his pots. He says that he smelled toast. | يمر حفيدي قريبًا من الصخور حين يضع سلاله. يقول إنه شم رائحة خبز محمص.
+Mrs. Reed: And neither of you thought to mention it? | ولم يخطر لأي منكما أن يذكر ذلك؟
+Jack: I'm mentioning it. A person's entitled to toast. I took it for one of those bird counters. | ها أنا أذكره. من حق المرء أن يأكل خبزًا محمصًا. ظننته واحدًا من عدّادي الطيور.
+Narrator: Ben had gone to the window, though there was nothing beyond it that evening but a soft gray blank. | كان بن قد ذهب إلى النافذة، مع أنه لم يكن خلفها ذلك المساء سوى فراغ رمادي ناعم.
+Ben: Somebody is living in Ellen's lighthouse, and ringing Ellen's signal at the hour when I used to ring back. | هناك من يسكن منارة إلين ويدق إشارة إلين في الساعة التي كنت أرد فيها.
+Omar: Ring back? You never told us that it was a conversation. | ترد؟ لم تخبرنا قط أنها كانت محادثة.
+Ben: The summer she worked there, three bells from her meant "I'm safe," and three from me meant "So are we." After she went away, I kept up my half. | في الصيف الذي عملت فيه هناك كانت ثلاث دقات منها تعني «أنا بخير»، وثلاث مني تعني «ونحن أيضًا». وبعد رحيلها واصلت نصيبي منها.
+Mrs. Reed: For more than thirty years, Ben? To an empty rock? | أكثر من ثلاثين سنة يا بن؟ لصخرة خالية؟
+Ben: It didn't feel empty. It felt like someone being late. | لم أشعر بأنها خالية، بل شعرت كأن أحدًا تأخر.
+Narrator: Nobody laughed. Out beyond the wall, muffled and perfectly distinct, came three strokes of a bell. | لم يضحك أحد. ومن وراء الجدار جاءت ثلاث دقات جرس، مكتومة وواضحة تمامًا.
+Omar: Ten past six. | السادسة وعشر دقائق.
+Jack: Well, don't stand there, man. Answer it. | حسنًا، لا تقف هكذا يا رجل. أجبه.
+Narrator: He went up the tower faster than a man of his age has any business going, and they heard him struggling with the knot in his own scarf. | صعد البرج أسرع مما يليق برجل في سنه، وسمعوه يصارع العقدة في وشاحه.
+Narrator: One. Two. Three. The cracked old bell buzzed out over the roofs and was swallowed by the fog. | واحدة. اثنتان. ثلاث. طنّ الجرس القديم المشروخ فوق السطوح وابتلعه الضباب.
+Narrator: They waited. For a full minute there was nothing at all. | انتظروا. دقيقة كاملة ولا شيء على الإطلاق.
+Narrator: Then it began again from the sea, but not three this time. It went on and on, wildly, as if whoever held the rope had forgotten how to count. | ثم بدأ مجددًا من البحر، لكن ليس ثلاثًا هذه المرة. استمر واستمر بجنون، كأن من يمسك الحبل نسي كيف يعد.
+?What pattern does Omar discover?|The bell rings only in fog.|The bell rings only on Tuesdays.|The bell rings before every storm.|لا صحو ولا ريح، بل ضباب.
+?What had the three bells meant between Ben and Ellen?|a daily message that all was well|a warning to the fishing boats|a secret about the radio station|أنا بخير، ونحن أيضًا.
+?How does the unknown ringer react to Ben's answer?|with overwhelming emotion|with complete silence|with anger at being discovered|دق بجنون كأنه نسي العد.
++insufferable|لا يطاق
++I beg your pardon|عفوًا
++entitled to|من حقه
++muffled|مكتوم
++distinct|واضح
+@s5-4|The Offer|العرض
+=Lina:yf, Vale:usm, Carver:ukm, Priya:usf
+Lina: I should explain about Mr. Carver, because for about four days I thought that he was the best thing that had ever happened to me. | ينبغي أن أحدثكم عن السيد كارفر، لأنني ظننت نحو أربعة أيام أنه أفضل ما حدث لي في حياتي.
+Vale: Lina, this is Dominic Carver. He makes the kind of series that people listen to on trains and miss their stops. | لينا، هذا دومينيك كارفر. ينتج المسلسلات الصوتية التي يستمع إليها الناس في القطارات فتفوتهم محطاتهم.
+Carver: I've heard your rough version. A silenced warning, a disgraced announcer, a bell from an empty rock. You're sitting on gold, my dear. | سمعت نسختك الأولية. تحذير أُسكت، ومذيعة فقدت سمعتها، وجرس من صخرة خالية. أنتِ تجلسين على ذهب يا عزيزتي.
+Lina: I'm not sure that it's mine to dig up. | لست متأكدة من أن لي حق التنقيب عنه.
+Carver: Eight episodes, a proper budget, your name on it. There's just one thing missing, and that's Ellen. | ثماني حلقات، وميزانية حقيقية، واسمك عليها. ينقصها شيء واحد فقط: إلين.
+Lina: Ellen's dead. | إلين ماتت.
+Carver: Her voice isn't. You've got twenty seconds of her on that tape, and these days twenty seconds is plenty. | صوتها لم يمت. عندك منها عشرون ثانية على ذلك الشريط، وعشرون ثانية تكفي هذه الأيام وزيادة.
+Lina: Plenty for what? | تكفي لماذا؟
+Carver: Let me play you something. We made it this morning, purely as an illustration. | دعيني أسمعك شيئًا. صنعناه هذا الصباح للتوضيح فحسب.
+Lina: I won't write down everything it said. It said, "Ben, my love, I never blamed you for not asking." | لن أكتب كل ما قاله الصوت. قال: «بن يا حبيبي، لم ألُمك قط على أنك لم تسأل».
+Lina: It even had the little catch in her breath. My hair stood up. For two seconds I was simply glad. | بل كانت فيه تلك الشهقة الصغيرة في نفسها. وقف شعري. ولثانيتين كنت سعيدة ببساطة.
+Priya: That's horrible. That's horrible, and I want to hear it again. | هذا فظيع. فظيع، وأريد أن أسمعه مرة أخرى.
+Carver: You see? That's what an audience feels. And we'd tell them, of course. There'd be a line about it at the end. | أرأيتِ؟ هذا ما يشعر به الجمهور. وسنخبرهم طبعًا. سيكون هناك سطر عن ذلك في النهاية.
+Lina: At the end. After they'd believed it. | في النهاية. بعد أن يكونوا قد صدقوه.
+Carver: Everything she'd say would be true to her character. We have the four letters. | كل ما ستقوله سيكون وفيًا لشخصيتها. عندنا الرسائل الأربع.
+Lina: You don't have the letters. Mrs. Reed has the letters, and they took thirty-six years to reach her. | ليست الرسائل عندك. هي عند السيدة ريد، وقد احتاجت ستة وثلاثين عامًا لتصل إليها.
+Carver: Then ask her. Ask the brother. I think you may find that he wants it more than I do. | فاسأليها. واسألي الأخ. أظن أنك قد تجدين أنه يريد ذلك أكثر مني.
+Vale: He may be right about that, Lina. It's the reason I'd be careful, and not the reason I'd go ahead. | قد يكون محقًا في ذلك يا لينا. وهذا سبب يدعوني إلى الحذر لا إلى المضي.
+Lina: He gave me until Friday, and a small card with gold letters. I've put it inside my shoe, where I can feel it with every step. | أمهلني حتى الجمعة، وأعطاني بطاقة صغيرة بحروف ذهبية. وضعتها في حذائي حيث أشعر بها مع كل خطوة.
+Lina: I've spent a year telling people how to recognize a voice that was never spoken. Nobody told me what to do when it's the one you miss. | قضيت سنة أعلّم الناس كيف يميزون صوتًا لم يُنطق قط. ولم يخبرني أحد ماذا أفعل حين يكون الصوت الذي نشتاق إليه.
+Lina: Tomorrow I'm taking the early train home. I haven't decided what I'll say. I've only decided to say it to his face. | سآخذ غدًا القطار المبكر إلى البيت. لم أقرر ماذا سأقول. قررت فقط أن أقوله له وجهًا لوجه.
+?What does Carver want to add to the series?|an artificial version of Ellen's voice|an interview with Ben and Mrs. Reed|a recording of the lighthouse bell|يصنع بالآلة كلامًا لم تقله إلين.
+?What is Lina's objection to "a line at the end"?|By then people would have believed it.|It would make the episode too long.|Nobody listens as far as the end.|بعد أن يكونوا قد صدقوه.
+?How does Vale treat Ben's possible wish?|as a reason for caution|as proof that the plan is right|as something that can be ignored|رغبته سبب للحذر لا للمضي.
++disgraced|فاقد السمعة
++purely|فحسب
++illustration|توضيح
++plenty|كثير
++go ahead|يمضي قدمًا
+@s5-5|What Ben Wanted|ما أراده بن
+=Narrator:n, Lina:yf, Ben:ukm, Mrs. Reed:ukf, Omar:ym
+Narrator: She told him in the studio, with the door shut and nothing switched on. | أخبرته في الاستوديو والباب مغلق ولا شيء يعمل.
+Ben: Have you got it with you? | هل هو معك؟
+Lina: Yes. | نعم.
+Ben: Then I should like to hear it. | إذن أود أن أسمعه.
+Narrator: It lasted eleven seconds. When it was over, he asked for it again, and after that he took out both his hearing aids and laid them side by side on the desk. | استمر إحدى عشرة ثانية. وحين انتهى طلبه مرة أخرى، ثم نزع سماعتي أذنيه ووضعهما جنبًا إلى جنب على المكتب.
+Omar: Ben? Are you all right? | بن؟ هل أنت بخير؟
+Mrs. Reed: He can't hear you, dear. That's the idea. | لا يسمعك يا عزيزي. هذا هو المقصود.
+Narrator: It was some time before he put them back. | مر بعض الوقت قبل أن يعيدهما.
+Ben: I have been trying to remember her voice for years, you know. I've got the words, but the sound went, like everything else. | أحاول أن أتذكر صوتها منذ سنوات كما تعلمون. الكلمات عندي، لكن الصوت ذهب كغيره.
+Ben: And there it was. My sister, saying the one thing that I'd have given my good ear to hear. | وإذا به هنا. أختي تقول الشيء الوحيد الذي كنت سأدفع أذني السليمة لأسمعه.
+Lina: I'm so sorry. I should never have brought it. | أنا آسفة جدًا. ما كان ينبغي أن أحضره.
+Ben: You'd have been wrong not to. It's my sister. It was for me to refuse. | كنتِ ستخطئين لو لم تفعلي. إنها أختي، والرفض من حقي أنا.
+Omar: So you're refusing? | إذن أنت ترفض؟
+Ben: Do you know what she'd really have said? She'd have said, "You great lump, why didn't you ask?" | هل تعرف ماذا كانت ستقول حقًا؟ كانت ستقول: «أيها الأبله الكبير، لماذا لم تسأل؟»
+Mrs. Reed: She would. In exactly those words. | نعم، بهذه الكلمات تمامًا.
+Ben: That machine is kinder than Ellen ever was. If I listened to it for a month, I'd lose the real one altogether, and I'd be grateful, which is worse. | تلك الآلة ألطف مما كانت إلين يومًا. لو استمعت إليها شهرًا لفقدت الحقيقية تمامًا، ولكنت ممتنًا، وهذا أسوأ.
+Lina: He said that it would be true to her character. | قال إنه سيكون وفيًا لشخصيتها.
+Mrs. Reed: Walter Crane never told a lie about me, either. He merely let people hear something that hadn't happened. | ووالتر كرين أيضًا لم يقل كذبة عني قط. ترك الناس فقط يسمعون شيئًا لم يحدث.
+Narrator: Lina bent down, took off her shoe, and handed him a small card with gold letters. | انحنت لينا وخلعت حذاءها وناولته بطاقة صغيرة بحروف ذهبية.
+Ben: What am I to do with this? | ماذا أفعل بهذه؟
+Lina: Whatever you like. I'm going to call him and say no, and I'd like to be standing next to you when I do it. | ما تشاء. سأتصل به وأقول لا، وأود أن أكون واقفة بجانبك حين أفعل.
+Narrator: The call was short. Mr. Carver was gracious, and a little sad for her, and he told her that somebody else would do it if she didn't. | كانت المكالمة قصيرة. كان السيد كارفر لطيفًا وحزينًا قليلًا من أجلها، وقال لها إن غيرها سيفعل ذلك إن لم تفعله هي.
+Lina: Then it will be somebody else. | إذن سيكون غيري.
+Ben: Good. That's settled. Now, there is a perfectly real person ringing a bell on that rock, and the forecast for the morning is fog. | جيد. انتهى الأمر. والآن هناك شخص حقيقي تمامًا يدق جرسًا على تلك الصخرة، والتوقعات تقول إن الصباح ضباب.
+Omar: Oh no. Not the boat. | لا. ليس القارب.
+?Why does Ben refuse the artificial voice?|It would replace his true memory of her.|Its quality isn't good enough.|He is afraid of Mr. Carver.|سيفقد الحقيقية ويكون ممتنًا، وهذا أسوأ.
+?Why did Ben say that Lina was right to bring it?|The decision belonged to him.|He had asked her for it.|It might have paid for the studio.|إنها أخته والرفض من حقه.
+?What does Mrs. Reed compare the voice to?|Crane's silence about the warning|Toby's first message|her own broadcast on the last night|ترك الناس يسمعون شيئًا لم يحدث.
++refuse|يرفض
++altogether|تمامًا
++merely|فقط
++gracious|لطيف كريم
++settled|محسوم
+@s5-6|Steering by Sound|الإبحار بالصوت
+=Narrator:n, Omar:ym, Lina:yf, Ben:ukm, Jack:usm
+Narrator: At half past five the harbor had disappeared, and Jack Moran was standing in it up to his knees. | في الخامسة والنصف كان الميناء قد اختفى، وجاك موران واقف فيه والماء إلى ركبتيه.
+Jack: I've been out in worse, but never on purpose. | خرجت في أسوأ من هذا، لكن ليس عمدًا قط.
+Omar: Couldn't we go on a day when there's something to see? | ألا يمكننا أن نذهب في يوم يكون فيه ما يُرى؟
+Ben: On a clear day there's no bell, and without the bell we shan't know whether we're welcome. | في اليوم الصافي لا يوجد جرس، ودون الجرس لن نعرف هل نحن موضع ترحيب.
+Narrator: They crept out past the wall with the engine barely turning. After fifty meters the shore was gone, and after a hundred it was hard to believe in. | تسللوا متجاوزين الجدار والمحرك يكاد لا يدور. بعد خمسين مترًا اختفى الشاطئ، وبعد مئة صار من الصعب تصديق وجوده.
+Lina: Jack, how do you steer when you can't see your own hands? | جاك، كيف توجّه القارب وأنت لا ترى يديك؟
+Jack: I haven't got my own hands. I've got one. And you steer by what you've got left. Hush, now. | ليس عندي يدان، عندي واحدة. وتوجّهين بما بقي لك. اسكتي الآن.
+Narrator: He cut the engine. The silence came down on them like a blanket. | أطفأ المحرك، فهبط عليهم الصمت كبطانية.
+Jack: Water slapping on our left, that's the Teeth. If it begins to suck instead of slap, you shout. | الماء الذي يصفع عن يسارنا هو صخور الأسنان. وإن بدأ يمتص بدل أن يصفع فاصرخوا.
+Omar: What happens if it sucks? | ماذا يحدث إن امتص؟
+Jack: Then we're where the Kestrel was. | نكون حينها حيث كانت الكستريل.
+Narrator: They drifted. Lina held the microphone out over the side, more for something to hold than for the recording. | انجرفوا. ومدّت لينا الميكروفون من فوق الحافة، لتتمسك بشيء أكثر منه للتسجيل.
+Lina: It's nine minutes past. | مضت تسع دقائق بعد السادسة.
+Ben: I can't hear a thing with these. It's all wind and buttons. | لا أسمع شيئًا بهاتين. كله ريح وأزرار.
+Lina: Then take my hand. I'll press when it comes. | إذن خذ يدي. سأضغط حين يأتي.
+Narrator: One. She pressed. Two. Three. It was astonishingly near, and high up, and slightly to the right. | واحدة. ضغطت. اثنتان. ثلاث. كان قريبًا على نحو مدهش، وعاليًا، ومائلًا قليلًا إلى اليمين.
+Jack: There she is. I'd have put us on the north side and drowned the lot of you. | ها هي. كنت سآخذنا إلى الجهة الشمالية وأغرقكم جميعًا.
+Omar: Jack, it's sucking. On the left, it's sucking! | جاك، إنه يمتص. عن اليسار، يمتص!
+Jack: So it is. Good lad. Hold on to something that isn't me. | فعلًا. أحسنت يا فتى. تمسك بشيء غيري.
+Narrator: The engine roared, the boat leaned over, and something long and black slid by within reach of Omar's arm. | زأر المحرك ومال القارب، وانزلق شيء طويل أسود على مدى ذراع عمر.
+Narrator: Nobody spoke until the keel touched sand. | لم يتكلم أحد حتى لامس قاع القارب الرمل.
+Omar: I'd like it to be known that I noticed that first. | أود أن يُعرف أنني أول من انتبه إلى ذلك.
+Ben: It'll be in the notebook. | سيُكتب في الدفتر.
+Narrator: Above them a door opened, letting out warm air, a smell of toast, and a voice that none of them had ever heard. | فُتح فوقهم باب، فخرج منه هواء دافئ ورائحة خبز محمص وصوت لم يسمعه أي منهم من قبل.
+?Why do they choose a foggy day?|Only then does the bell ring.|Jack wants to hide from the police.|The sea is calmer in fog.|في الصحو لا يوجد جرس.
+?How does Lina help Ben to hear the bell?|She presses his hand at each stroke.|She lends him her headphones.|She plays him the recording.|تضغط على يده مع كل دقة.
+?What does the change from "slap" to "suck" mean?|They are dangerously close to rocks.|The tide has begun to rise.|The engine is taking in water.|حيث غرقت الكستريل.
++barely|بالكاد
++drifted|انجرف
++astonishingly|على نحو مدهش
++within reach of|على مدى
++steer|يوجّه القارب
+@s5-7|The Neighbor's Daughter|ابنة الجيران
+=Narrator:n, Ruth:usf, Ben:ukm, Lina:yf, Omar:ym
+Ruth: You'd better come in. I've only got two chairs, and one of them's a bucket. | الأفضل أن تدخلوا. ليس عندي سوى كرسيين، وأحدهما دلو.
+Narrator: She was about forty, in a man's sweater, with a Canadian voice and flour up to her elbows. | كانت في نحو الأربعين، ترتدي كنزة رجل، بلكنة كندية وطحين يغطي ذراعيها إلى المرفقين.
+Ruth: My name's Ruth Lindqvist. I'm the neighbor. I sent you the parcel. | اسمي روث ليندكفست. أنا الجارة. أنا من أرسل إليكم الطرد.
+Ben: Ellen's neighbor. But you wrote such a short note. We thought that you hardly knew her. | جارة إلين. لكنك كتبت ورقة قصيرة جدًا. ظننا أنك لا تكادين تعرفينها.
+Ruth: I tried a longer one eleven times. How do you put it? "You don't know me, but your sister brought me up"? | حاولت أن أكتب أطول منها إحدى عشرة مرة. كيف تصاغ؟ «أنت لا تعرفني، لكن أختك ربتني»؟
+Narrator: Ben sat down. Fortunately it was on the chair. | جلس بن. ولحسن الحظ كان ذلك على الكرسي.
+Ruth: My mother worked nights, and then she got sick, and then she died. I was six. Ellen came over with soup on the first evening, and she never really went home. | كانت أمي تعمل ليلًا، ثم مرضت، ثم ماتت. كنت في السادسة. جاءت إلين بالحساء في أول مساء ولم ترجع إلى بيتها حقًا بعد ذلك.
+Lina: She never mentioned you in the letters. | لم تذكرك في الرسائل قط.
+Ruth: The letters came back, remember? After the fourth, she said that people who've closed a door are entitled to a quiet house. | الرسائل عادت، أتذكرون؟ بعد الرابعة قالت إن من أغلقوا بابًا من حقهم أن ينعموا ببيت هادئ.
+Ben: It wasn't I who closed it. | لست أنا من أغلقه.
+Ruth: She knew that. But she'd left you without saying why, and she thought that you'd never written because you were angry. | كانت تعرف ذلك. لكنها تركتك دون أن تقول السبب، وظنت أنك لم تكتب قط لأنك غاضب.
+Ben: And I thought that she'd never written because she had forgotten us. | وظننت أنا أنها لم تكتب لأنها نسيتنا.
+Narrator: The kettle came to the boil and was ignored. | غلت الغلاية ولم يلتفت إليها أحد.
+Omar: Forgive me, but why didn't you just come to the café? Why a rock, and a bell? | اسمحي لي، لكن لماذا لم تأتي إلى المقهى ببساطة؟ لماذا صخرة وجرس؟
+Ruth: I did come. Last fall, on the bus. There was a public meeting that night, and I stood at the back. | لقد جئت. في الخريف الماضي، بالحافلة. كان هناك اجتماع عام تلك الليلة، ووقفت في الخلف.
+Ruth: I heard a woman tell a girl with an accent to go back where she came from. | سمعت امرأة تقول لفتاة لها لكنة أن تعود من حيث أتت.
+Lina: That girl was me. | تلك الفتاة أنا.
+Ruth: I know that now. That night I just thought, not here, then. But I'd promised Ellen that I'd ring it for her once, and this September they needed somebody to look after the bird station. | أعرف ذلك الآن. في تلك الليلة قلت لنفسي: ليس هنا إذن. لكنني كنت قد وعدت إلين بأن أدقه لها مرة، وفي سبتمبر هذا احتاجوا إلى من يعتني بمحطة الطيور.
+Ruth: I meant to ring it once. And the next Tuesday, a cracked old bell on the shore rang back. | كنت أنوي أن أدقه مرة واحدة. وفي الثلاثاء التالي رد عليّ جرس قديم مشروخ من الشاطئ.
+Ben: I wasn't answering you. I was only doing what I always do. | لم أكن أرد عليك. كنت أفعل ما أفعله دائمًا فحسب.
+Ruth: I figured that. I decided not to mind. | خمنت ذلك. وقررت ألا أهتم.
+Narrator: She wiped her hands, reached up to a shelf, and set a flat tin box in front of him. | مسحت يديها ومدتهما إلى رف ووضعت أمامه علبة صفيح مسطحة.
+Ruth: She made one more tape. It isn't an apology, and it isn't very nice. She said you'd know that it was really her. | سجلت شريطًا آخر. ليس اعتذارًا وليس لطيفًا جدًا. قالت إنك ستعرف أنها هي حقًا.
+?Who is Ruth?|a girl Ellen raised as her own|Ellen's younger sister|a scientist who knew Ellen briefly|ماتت أمها فربتها إلين.
+?Why did the brother and sister lose touch?|Each believed the other didn't care.|They had quarreled about money.|The post office lost their letters.|ظن كل منهما أن الآخر غاضب أو ناسٍ.
+?What kept Ruth from introducing herself?|the way a newcomer was treated|the bad weather that fall|a promise she had made to Crane|سمعت ما قيل للينا في الاجتماع.
++brought me up|ربّاني
++hardly|بالكاد
++figured|خمّن
++look after|يعتني بـ
++wiped|مسح
+@s5-8|Five Minutes|خمس دقائق
+=Narrator:n, Lina:yf, Ben:ukm, Ruth:usf, Omar:ym, Mrs. Reed:ukf, Ellen:usf
+Narrator: On the last day of term, eleven people in London put on their headphones, and so did an entire town on the coast. | في آخر يوم من الفصل وضع أحد عشر شخصًا في لندن سماعاتهم، وفعلت ذلك بلدة كاملة على الساحل.
+Lina: This is five minutes about a sound that I couldn't explain. I should warn you that I can explain it now, and it hasn't helped. | هذه خمس دقائق عن صوت لم أستطع تفسيره. وينبغي أن أنبهكم إلى أنني أستطيع تفسيره الآن، ولم ينفع ذلك.
+Narrator: Three strokes, clean, in fog. Then three more, from a bell with a crack in it. | ثلاث دقات نقية في الضباب. ثم ثلاث أخرى من جرس فيه شرخ.
+Lina: The first bell is saying, "I'm safe." The second is saying, "So are we." For more than thirty years, only one of them was speaking. | الجرس الأول يقول: «أنا بخير». والثاني يقول: «ونحن أيضًا». وأكثر من ثلاثين سنة كان واحد منهما فقط يتكلم.
+Lina: I was offered a voice for this program. It was a beautiful voice, and it said exactly what everyone was longing to hear. | عُرض عليّ صوت لهذا البرنامج. كان صوتًا جميلًا، وقال بالضبط ما كان الجميع يتوقون إلى سماعه.
+Lina: Here, instead, is what she actually left. We haven't cleaned it. That noise is a refrigerator in Halifax. | وإليكم بدلًا منه ما تركته حقًا. لم ننظف التسجيل. ذلك الضجيج ثلاجة في هاليفاكس.
+Ellen: Is it going? Right. Ben, you great lump. Why didn't you ask? | هل يعمل؟ حسنًا. بن، أيها الأبله الكبير. لماذا لم تسأل؟
+Ellen: I waited for you to ask, and I expect that you waited for me to say. There's the pair of us. It's a stupid way to spend a life, and I can't recommend it. | انتظرت أن تسأل، وأظن أنك انتظرت أن أقول. هكذا نحن الاثنان. إنها طريقة غبية لقضاء العمر، ولا أنصح بها.
+Ellen: There's a girl here who burns toast and argues. I'm going to send her over. Give her something to eat, and mend that bell. | هنا فتاة تحرق الخبز وتجادل. سأرسلها إليك. أعطها شيئًا تأكله، وأصلح ذلك الجرس.
+Narrator: The refrigerator hummed for a few seconds, and there was the sound of a chair. | همهمت الثلاجة بضع ثوانٍ، وسُمع صوت كرسي.
+Ellen: That's all. I never know how to finish these. | هذا كل شيء. لا أعرف أبدًا كيف أختم هذه الأشياء.
+Lina: She didn't say that she forgave anybody. I've played it for people who find that disappointing. | لم تقل إنها سامحت أحدًا. أسمعته لأناس وجدوا ذلك مخيبًا.
+Lina: Her brother laughed so hard that he had to be given a glass of water. He says that it's the kindest thing he has ever been told. | ضحك أخوها حتى اضطروا إلى أن يعطوه كأس ماء. يقول إن هذا ألطف ما قيل له في حياته.
+Narrator: In the old music room, a dozen people had stopped pretending not to cry. | في غرفة الموسيقى القديمة كان نحو اثني عشر شخصًا قد كفوا عن التظاهر بأنهم لا يبكون.
+Mrs. Reed: She's still got a minute left. What on earth is she going to do with it? | ما زالت لديها دقيقة. ماذا عساها أن تفعل بها؟
+Omar: Knowing Lina, absolutely nothing. | أعرف لينا: لا شيء على الإطلاق.
+Lina: I was told to fill five minutes. I'm going to give the last one back. Open a window, wherever you are, and tell me afterwards what was there. | طُلب مني أن أملأ خمس دقائق. وسأعيد إليكم الأخيرة. افتحوا نافذة أينما كنتم، وأخبروني بعدها بما كان هناك.
+Narrator: Up and down Mill Road, the windows opened. A faucet dripped. Somebody's toast was burning. | على طول شارع ميل فُتحت النوافذ. قطر صنبور. وكان خبز أحدهم يحترق.
+Ruth: That's mine. | هذا خبزي.
+Ben: Leave it. Listen. | اتركيه. استمعي.
+Narrator: And because it was Tuesday, and ten past six, he took the rope in one hand and hers in the other. | ولأنه كان الثلاثاء، والساعة السادسة وعشر دقائق، أمسك الحبل بيد ويدها بالأخرى.
+Ruth: Shouldn't we mend it first? | ألا ينبغي أن نصلحه أولًا؟
+Ben: In the spring. I've got rather used to the crack. | في الربيع. لقد اعتدت الشرخ نوعًا ما.
+Narrator: In the notebook, on the inside of the back cover, where there was no room left for anything, somebody has written: "Three bells. Answered." | في الدفتر، على باطن الغلاف الأخير حيث لم يبقَ مكان لشيء، كتب أحدهم: «ثلاث دقات. وصل الرد».
+?Why did Ellen's real message please Ben more than the artificial one?|It sounded exactly like her.|It forgave him for everything.|It was much longer and clearer.|بخشونتها ومزاحها عرف أنها هي.
+?What does Ellen regret?|that both waited for the other to speak|that she had sent Ruth away|that she never repaired the bell|انتظر كل منهما الآخر.
+?Why does Lina leave the last minute empty?|to make people listen to their own world|to hide a technical mistake|to protest against her teacher|افتحوا نافذة وأخبروني بما كان هناك.
++longing to|يتوق إلى
++instead|بدلًا من ذلك
++disappointing|مخيب للأمل
++pretending|يتظاهر
++mend|يصلح

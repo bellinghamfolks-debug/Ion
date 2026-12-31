@@ -1,0 +1,377 @@
+@advanced-01|Opening a negotiation|افتتاح التفاوض|تفتتح تفاوضًا فتعرف ما يهم الطرف الآخر قبل أن تذكر رقمًا.
+=Salma:usf, Viktor:ukm
+Viktor: Shall we save ourselves an hour? Give me your figure, and I'll tell you whether we have a deal. | هل نوفر على أنفسنا ساعة؟ أعطيني رقمك وسأقول لك هل اتفقنا.
+Salma: I could, but it would be a guess, and you'd be right to throw it out. May I ask what's behind the tender first? | أستطيع، لكنه سيكون تخمينًا، وستكون محقًا إن رفضته. هل لي أن أسأل أولًا عما وراء المناقصة؟
+Viktor: What's behind it is that our present caterer is expensive. | ما وراءها أن متعهد الطعام الحالي غالٍ.
+Salma: Expensive compared with what you'd planned, or compared with what you get? | غالٍ مقارنة بما خططتم له، أم مقارنة بما تحصلون عليه؟
+Viktor: Compared with what we throw away, to be frank. A third of it goes in the bin. | مقارنة بما نرميه، بصراحة. ثلثه يذهب إلى القمامة.
+Salma: That's a different problem from price. Who sees those bins, apart from you? | هذه مشكلة مختلفة عن السعر. من يرى تلك الحاويات غيرك؟
+Viktor: The staff. They photograph them. It's becoming embarrassing. | الموظفون. إنهم يصورونها. صار الأمر محرجًا.
+Salma: So if I've understood, a lower price with the same waste wouldn't really solve anything for you. | إذن إن كنت قد فهمت، فسعر أقل مع الهدر نفسه لن يحل لك شيئًا حقًا.
+Viktor: I didn't say that. A lower price is always welcome. | لم أقل ذلك. السعر الأقل مرحب به دائمًا.
+Salma: Naturally. I'm trying to work out what else is on the table besides price. | طبعًا. أحاول أن أعرف ما المطروح على الطاولة غير السعر.
+Viktor: Flexibility, I suppose. We never know until nine o'clock how many are coming in. | المرونة، على ما أظن. لا نعرف قبل التاسعة كم شخصًا سيحضر.
+Salma: Suppose we charged you for the meals people actually ate, and carried the risk ourselves. What would that be worth? | لنفترض أننا حاسبناكم على الوجبات التي أُكلت فعلًا وتحملنا نحن المخاطرة. كم يساوي ذلك عندكم؟
+Viktor: I'd have to think. More than I was going to offer you when I walked in. | عليّ أن أفكر. أكثر مما كنت سأعرضه عليك حين دخلت.
+Salma: Then let's not spoil it with a number today. I'll bring you two versions on Thursday. | فلا نفسد ذلك برقم اليوم. سأحضر لك نسختين يوم الخميس.
+*what's behind|ما وراء
+*to be frank|بصراحة
+*So if I've understood|إذن إن كنت قد فهمت
+*what else is on the table|ما المطروح أيضًا
+*Suppose we charged you for|لنفترض أننا حاسبناكم على
+*What would that be worth?|كم يساوي ذلك؟
+*I'd have to think.|عليّ أن أفكر.
+*two versions|نسختان
+>You are bidding for a contract and the client demands a price in the first minute; the tutor is the impatient client, who will reveal his real problem only if you ask good questions.
+?Why does Salma avoid giving a figure?|She doesn't yet know the client's real need.|Her manager hasn't approved a figure for this contract.|She thinks the client can't afford her.|قالت إن الرقم سيكون تخمينًا، ثم سألت عما وراء المناقصة.
+?What turns out to be the real problem?|Waste that people can see|The taste of the food|A quarrel with the staff|ثلث الطعام في القمامة والموظفون يصورون.
+?What risk does Salma offer to take on?|Not knowing how many people will eat|Paying what is left of the old caterer's bill|Losing the contract after a year|يدفع العميل ثمن ما يؤكل فعلًا فقط.
+?How has Viktor's position changed by the end?|He is willing to pay more than he had planned.|He has decided to stay with his caterer.|He wants the lowest price even more.|أكثر مما كنت سأعرضه حين دخلت.
++figure|رقم
++deal|صفقة
++tender|مناقصة
++caterer|متعهد طعام
++embarrassing|محرج
++flexibility|مرونة
++risk|مخاطرة
++guess|تخمين
+@advanced-02|Trading concessions|تبادل التنازلات|تتنازل عن شيء مقابل شيء، ولا تعطي شيئًا بلا مقابل.
+=Dalia:ukf, Owen:usm
+Owen: We're almost there. Just drop the price by another five percent, and I'll sign. | نحن على وشك الاتفاق. خفّضي السعر خمسة بالمئة أخرى فقط وسأوقّع.
+Dalia: I can look at five percent. What could you do for me in return? | أستطيع أن أنظر في الخمسة بالمئة. ماذا تستطيع أن تقدم لي في المقابل؟
+Owen: In return? You'd be getting the contract. | في المقابل؟ ستحصلين على العقد.
+Dalia: I'd be getting a smaller contract than the one on this table a minute ago. | سأحصل على عقد أصغر من الذي كان على هذه الطاولة قبل دقيقة.
+Owen: Fair enough. What did you have in mind? | هذا منصف. ماذا كان في بالك؟
+Dalia: Either a second year, or payment in fifteen days. I'm not asking for both. | إما سنة ثانية، أو الدفع في خمسة عشر يومًا. لا أطلب الاثنين معًا.
+Owen: Finance will never agree to fifteen days. | لن يوافق القسم المالي أبدًا على خمسة عشر يومًا.
+Dalia: And the second year? | والسنة الثانية؟
+Owen: I'd want a way out if the service slips. | أريد مخرجًا إن تراجعت الخدمة.
+Dalia: That's reasonable. If we miss the agreed standard two months running, you may leave without a penalty. | هذا معقول. إن أخفقنا في المستوى المتفق عليه شهرين متتاليين فلكم أن تنسحبوا بلا غرامة.
+Owen: And you'd put that in writing? | وهل تكتبين ذلك؟
+Dalia: On condition that the standard is one we've both defined. I don't want to argue later about what "good" means. | بشرط أن يكون المستوى قد حددناه معًا. لا أريد أن نتجادل لاحقًا في معنى «جيد».
+Owen: Five percent, two years, and an exit clause. | خمسة بالمئة، وسنتان، وبند خروج.
+Dalia: Then we've each given something up, and neither of us will have to explain it twice at home. | إذن تنازل كل منا عن شيء، ولن يضطر أي منا إلى تبريره مرتين في مكتبه.
+*I can look at|أستطيع أن أنظر في
+*What could you do for me in return?|ماذا تقدم لي في المقابل؟
+*What did you have in mind?|ماذا في بالك؟
+*Either a second year, or|إما سنة ثانية أو
+*a way out|مخرج
+*That's reasonable.|هذا معقول.
+*On condition that|بشرط أن
+*put that in writing|يكتب ذلك
+>A buyer asks for one last discount before signing; the tutor is the buyer, who will accept a trade but will take a free discount if you offer it.
+?What is Dalia's rule in this conversation?|She never gives something for nothing.|She never lowers her price.|She always asks for faster payment.|تسأل دائمًا: ماذا في المقابل؟
+?Why does she offer two options?|So that Owen can choose the easier one|So that she can win both of them|So that the meeting will take longer|إما هذا أو ذاك، ولا تطلب الاثنين.
+?What protects Owen if the service becomes poor?|He may leave without paying a penalty.|He receives five percent of his money back.|He can ask for a different manager.|بعد شهرين متتاليين دون المستوى.
+?Why does Dalia insist on defining the standard?|To prevent arguments about its meaning|To make the contract look longer|To avoid promising anything at all|حتى لا يختلفا في معنى «جيد».
++contract|عقد
++in return|في المقابل
++penalty|غرامة
++standard|مستوى متفق عليه
++clause|بند
++condition|شرط
++running|متتالية
++reasonable|معقول
+@advanced-03|Saying no to an important client|رفض طلب عميل مهم|ترفض طلبًا خارج الاتفاق دون أن تخسر العميل.
+=Karim:ym, Beatrice:usf
+Beatrice: It's a tiny change. You'd hardly notice it. Could your people add it by Monday? | إنه تغيير صغير جدًا. لن تلاحظوه تقريبًا. هل يستطيع فريقك إضافته قبل الاثنين؟
+Karim: I'm glad you raised it with me first. By Monday, no. I'd be setting you up for a bad week. | يسرني أنك طرحتِه عليّ أولًا. قبل الاثنين، لا. سأكون سببًا في أسبوع سيئ لك.
+Beatrice: We are your largest client, Karim. | نحن أكبر عملائك يا كريم.
+Karim: You are, which is why I won't tell you what you'd like to hear. | نعم، ولهذا لن أقول لك ما تودين سماعه.
+Beatrice: Your predecessor would have done it. | سلفك كان سيفعله.
+Karim: He did, in April. That's the weekend the payments stopped working. | لقد فعل ذلك في أبريل. وهي عطلة نهاية الأسبوع التي توقفت فيها المدفوعات.
+Beatrice: Ah. I'd forgotten that those two things were connected. | آه. نسيت أن الأمرين مرتبطان.
+Karim: Every change has to be tested against all the others. This one touches the part that handles refunds. | كل تغيير يجب أن يُختبر مع غيره. وهذا يمس الجزء الذي يعالج استرداد الأموال.
+Beatrice: So what am I supposed to tell my director? | فماذا أقول لمديري؟
+Karim: That it's coming on the nineteenth, tested. And that in the meantime there's a way to do it by hand, which takes about two minutes. | قولي إنه قادم في التاسع عشر بعد اختباره، وإن هناك حتى ذلك الحين طريقة يدوية تستغرق نحو دقيقتين.
+Beatrice: Two minutes each time? How often would we need it? | دقيقتان في كل مرة؟ كم مرة سنحتاج إليها؟
+Karim: Looking at last month, eleven times. I'll have someone sit with your team on Monday morning and show them. | بالنظر إلى الشهر الماضي، إحدى عشرة مرة. سأجعل أحدًا يجلس مع فريقك صباح الاثنين ليريهم.
+Beatrice: So I do get something on Monday. | إذن سأحصل على شيء يوم الاثنين.
+Karim: You get a person on Monday and a feature on the nineteenth. What you don't get is a surprise. | تحصلين على شخص يوم الاثنين وعلى ميزة في التاسع عشر. وما لن تحصلي عليه هو مفاجأة.
+*I'm glad you raised it|يسرني أنك طرحته
+*setting you up for|أكون سببًا لك في
+*what you'd like to hear|ما تود سماعه
+*what am I supposed to|ماذا يفترض أن
+*in the meantime|حتى ذلك الحين
+*by hand|يدويًا
+*I'll have someone|سأجعل أحدًا
+*Looking at last month|بالنظر إلى الشهر الماضي
+>Your biggest client wants an extra feature by Monday, outside the agreement; the tutor is the client, who reminds you of her importance and will calm down if you offer a safe alternative.
+?What is Karim's main reason for refusing?|A hurried change could break things.|His team has never worked at the weekend.|The client hasn't paid for April.|التعجل في أبريل أوقف المدفوعات.
+?How does he answer the remark about his predecessor?|With a fact that ends the argument|With an apology for the past|With a joke about his salary|ذكّرها بما حدث في أبريل.
+?What does Beatrice get on Monday?|Training in a temporary method|The finished feature|A discount for the delay|شخص يعلّم الفريق الطريقة اليدوية.
+?Why does Karim mention "eleven times"?|To show that the delay costs little|To complain about his team's workload|To ask for eleven more days|دقيقتان إحدى عشرة مرة في الشهر عبء صغير.
++predecessor|السلف في المنصب
++connected|مرتبط
++refunds|استرداد الأموال
++feature|ميزة
++tested|مختبَر
++director|مدير
++surprise|مفاجأة
++handles|يعالج
+@advanced-04|Presenting to skeptics|العرض أمام المتشككين|تعرض فكرة أمام جمهور لا يصدقك، فتبدأ بما يقلقه.
+=Hana:ukf, Marcus:usm
+Marcus: You've got the board in an hour. Run your opening past me. | أمامك مجلس الإدارة بعد ساعة. أسمعيني افتتاحيتك.
+Hana: "Good morning. Today I'm going to talk you through our digital strategy." | «صباح الخير. سأستعرض معكم اليوم استراتيجيتنا الرقمية».
+Marcus: I've stopped listening. What are they worried about? | لقد توقفت عن الاستماع. ما الذي يقلقهم؟
+Hana: That we'll spend two million and close it quietly, as we did last time. | أننا سننفق مليونين ثم نغلق المشروع بهدوء كما فعلنا في المرة السابقة.
+Marcus: Then say so before they do. | فقولي ذلك قبل أن يقولوه.
+Hana: "Three years ago this company spent two million on a project that nobody used. I've read every page of the report, and I'd like to show you what's different." | «قبل ثلاث سنوات أنفقت هذه الشركة مليونين على مشروع لم يستعمله أحد. قرأت كل صفحة من التقرير، وأود أن أريكم ما الذي اختلف».
+Marcus: Now I'm awake. How many slides have you got? | الآن استيقظت. كم شريحة عندك؟
+Hana: Forty-four. | أربع وأربعون.
+Marcus: And if the projector died, which three would you miss? | ولو تعطل جهاز العرض فأي ثلاث ستفتقدين؟
+Hana: The one with the customer's phone call, the cost by month, and the date when we'd stop if it isn't working. | مكالمة العميل، والتكلفة الشهرية، والتاريخ الذي سنتوقف فيه إن لم ينجح الأمر.
+Marcus: You've got a date for stopping? Lead with that. No one ever brings them a date for stopping. | عندك تاريخ للتوقف؟ ابدئي به. لا أحد يأتيهم أبدًا بتاريخ للتوقف.
+Hana: Doesn't it sound as though I expect to fail? | ألا يبدو ذلك كأنني أتوقع الفشل؟
+Marcus: It sounds as though you're spending their money and not your own dreams. Say every number aloud, too. Mrs. Orr can't see the screen. | يبدو كأنك تنفقين مالهم لا أحلامك. وانطقي كل رقم بصوت مسموع أيضًا، فالسيدة أور لا ترى الشاشة.
+Hana: Three slides, one phone call, and a date. It feels terribly short. | ثلاث شرائح ومكالمة وتاريخ. يبدو قصيرًا إلى حد مخيف.
+Marcus: They'll fill the rest with questions, and that's where you win it. | سيملؤون الباقي بالأسئلة، وهناك تفوزين.
+*Run your opening past me.|أسمعني افتتاحيتك.
+*talk you through|أستعرض معكم
+*what's different|ما الذي اختلف
+*Lead with that.|ابدأ بذلك.
+*It sounds as though|يبدو كأن
+*Say every number aloud|انطق كل رقم بصوت مسموع
+*say so before they do|قل ذلك قبل أن يقولوه
+*that's where you win it|هناك تفوز
+>You have two minutes to open a presentation to a board that remembers a costly failure; the tutor is a board member who interrupts as soon as you sound vague.
+?Why should Hana mention the failed project first?|The board is already thinking about it.|It cost less than people remember.|Marcus was responsible for it.|يقلقهم، فالأفضل أن تقوله قبلهم.
+?What is unusual about her plan?|It includes a date for giving up.|It costs two million.|It has never been tried anywhere.|لا أحد يأتيهم بتاريخ للتوقف.
+?Why must she say the numbers aloud?|One board member can't see the slides.|The projector is broken.|Numbers are easier to remember in English.|السيدة أور لا ترى الشاشة.
+?What does Marcus think of a short presentation?|It leaves room for persuasive answers.|It shows a lack of preparation.|It will bore the board less, but fail.|الأسئلة هي موضع الفوز.
++board|مجلس إدارة
++strategy|استراتيجية
++slides|شرائح العرض
++projector|جهاز العرض
++opening|افتتاحية
++report|تقرير
++cost|تكلفة
++fail|يفشل
+@advanced-05|Handling hostile questions|الرد على الأسئلة العدائية|تجيب عن سؤال حاد دون دفاع ولا تهرب.
+=Reem:usf, Colin:ukm, Host:ukf
+Host: We've time for a few questions. The gentleman in the second row. | عندنا وقت لبضعة أسئلة. السيد في الصف الثاني.
+Colin: Isn't it true that your factory has poisoned the river, and that you've known it since last year? | أليس صحيحًا أن مصنعكم سمم النهر وأنكم تعرفون ذلك منذ العام الماضي؟
+Reem: There are two things in that question, so let me separate them. | في هذا السؤال شيئان، فدعني أفصل بينهما.
+Reem: Did something reach the river that shouldn't have? Yes, on the fourth of May, for about six hours. | هل وصل إلى النهر شيء ما كان ينبغي أن يصل؟ نعم، في الرابع من مايو، نحو ست ساعات.
+Reem: Did we know last year? No. We found out the same afternoon, and we reported it before five. | هل كنا نعرف العام الماضي؟ لا. عرفنا في عصر اليوم نفسه وأبلغنا عنه قبل الخامسة.
+Colin: Reported it to whom? My neighbors read about it in the newspaper! | أبلغتم من؟ جيراني قرؤوا عنه في الصحيفة!
+Reem: To the water authority. We didn't tell your street, and we should have. That was a bad decision, and it was mine. | هيئة المياه. لم نخبر شارعكم، وكان ينبغي أن نخبره. كان قرارًا سيئًا، وكان قراري.
+Colin: So you admit that you covered it up. | إذن تعترفين بأنكم تسترتم عليه.
+Reem: I wouldn't use that word, and I understand why you would. What I can offer you is every measurement we took, with the bad ones included. | لا أستعمل هذه الكلمة، وأفهم لماذا تستعملها أنت. ما أستطيع أن أقدمه لك هو كل قياس أخذناه، بما فيه السيئ.
+Colin: Measured by your own people. | قاسه موظفوكم أنتم.
+Reem: By ours in May. From this month by the university, and they'll publish without asking us. | موظفونا في مايو. ومن هذا الشهر الجامعة، وستنشر دون أن تستأذننا.
+Colin: Is it safe for my grandchildren to swim there or not? | هل السباحة هناك آمنة لأحفادي أم لا؟
+Reem: I'm not the right person to promise you that, and you'd be right not to believe me. Dr. Abbas from the authority is here. May I pass that one to her? | لست الشخص المناسب لأعدك بذلك، وستكون محقًا إن لم تصدقني. الدكتورة عباس من الهيئة هنا. هل لي أن أحيل السؤال إليها؟
+Host: Thank you. Dr. Abbas, would you come up? | شكرًا. دكتورة عباس، هل تتفضلين؟
+Colin: At least that's an answer. | هذا جواب على الأقل.
+*let me separate them|دعني أفصل بينهما
+*and we should have|وكان ينبغي أن نفعل
+*I wouldn't use that word|لا أستعمل هذه الكلمة
+*What I can offer you is|ما أستطيع أن أقدمه هو
+*with the bad ones included|بما فيها السيئة
+*I'm not the right person to|لست الشخص المناسب لـ
+*May I pass that one to|هل لي أن أحيل ذلك إلى
+*Isn't it true that|أليس صحيحًا أن
+>You represent a company at a public meeting after a serious mistake; the tutor is an angry resident whose questions mix true and false claims.
+?How does Reem deal with a question that mixes claims?|She answers each part separately.|She refuses to answer it until he calms down.|She corrects the man's grammar.|فصلت بين ما حدث ومتى عرفوا.
+?What does she take personal blame for?|Not informing the residents|Causing the accident|Hiding the measurements|لم يخبروا الشارع، وكان قرارها.
+?Why should people trust the new measurements?|An independent body publishes them.|They are taken twice a day.|They are better than last year's.|الجامعة تنشر دون استئذان.
+?Why does she pass on the last question?|An expert's answer is more trustworthy.|The host has told her to stop.|She doesn't like the way he speaks to her.|من حقه ألا يصدقها، والمختصة حاضرة.
++poisoned|سمّم
++reported|أبلغ عن
++authority|هيئة
++measurement|قياس
++admit|يعترف
++covered it up|تستر عليه
++publish|ينشر
++decision|قرار
+@advanced-06|Mediating between colleagues|الوساطة بين زميلين|تدير جلسة بين زميلين مختلفين حتى يسمع كل منهما الآخر.
+=Nadia:ukf, Joel:usm, Mina:yf
+Nadia: Thank you both for coming. Nobody's on trial here. I'd like each of you to have three minutes, without interruption. | شكرًا لحضوركما. لا أحد يُحاكم هنا. أود أن يأخذ كل منكما ثلاث دقائق دون مقاطعة.
+Joel: She went over my head. She took my design to the director without a word to me. | لقد تجاوزتني. أخذت تصميمي إلى المدير دون أن تقول لي كلمة.
+Mina: I'd asked you four times... | كنت قد سألتك أربع مرات...
+Nadia: Hold on to that, Mina. You'll have your turn. Go on, Joel. | احتفظي بذلك يا مينا. سيأتي دورك. تابع يا جويل.
+Joel: I looked like someone who can't meet a deadline. In front of everybody. | بدوت كمن لا يستطيع أن يفي بموعد. أمام الجميع.
+Nadia: Mina, before you answer, could you tell Joel what you've just heard him say? | مينا، قبل أن تجيبي، هل تقولين لجويل ما سمعته يقوله الآن؟
+Mina: That I made him look bad. That it was humiliating, I suppose. | أنني أظهرته بصورة سيئة، وأن ذلك كان مهينًا على ما أظن.
+Joel: Yes. That's it, actually. | نعم. هذا هو بالضبط في الواقع.
+Mina: I didn't mean it to be. The client was going to cancel at noon, and your phone was off. | لم أقصد ذلك. كان العميل سيلغي عند الظهر، وكان هاتفك مغلقًا.
+Joel: My phone was off because I was at the hospital with my son. | كان هاتفي مغلقًا لأنني كنت في المستشفى مع ابني.
+Mina: I had no idea. Joel, why didn't you say? | لم أكن أعرف إطلاقًا. جويل، لماذا لم تقل؟
+Joel: I thought it would sound like an excuse. | ظننت أنه سيبدو عذرًا.
+Nadia: So you each filled the silence with the worst explanation available. What would you want to happen next time? | إذن ملأ كل منكما الصمت بأسوأ تفسير متاح. ماذا تريدان أن يحدث في المرة القادمة؟
+Mina: One line. "I'm out until three, ask Tom." I don't need the reason. | سطر واحد. «أنا غائب حتى الثالثة، اسألوا توم». لا أحتاج إلى السبب.
+Joel: And if it can't wait, you put my name on it when you send it. | وإن لم يحتمل الأمر الانتظار فضعي اسمي عليه حين ترسلينه.
+Nadia: I'll write those two sentences down, and we'll look at them again in a month. How's your son? | سأكتب هاتين الجملتين، وسنراجعهما بعد شهر. كيف حال ابنك؟
+*Nobody's on trial here.|لا أحد يُحاكم هنا.
+*without interruption|دون مقاطعة
+*She went over my head.|لقد تجاوزتني.
+*Hold on to that|احتفظ بذلك
+*what you've just heard|ما سمعته الآن
+*I had no idea.|لم أكن أعرف إطلاقًا.
+*What would you want to happen next time?|ماذا تريد أن يحدث في المرة القادمة؟
+*sound like an excuse|يبدو عذرًا
+>Two members of your team have stopped speaking after a public embarrassment; the tutor plays both of them in turn, and each holds back one important fact.
+?What is the purpose of asking Mina to repeat what she heard?|To make sure Joel feels understood|To test how good her memory is|To give Joel a moment to calm down|حتى يعرف أنه سُمع قبل الرد.
+?What fact changes the conversation?|Joel had been at the hospital.|The client canceled at noon.|Tom had the design all along.|كان هاتفه مغلقًا لأنه مع ابنه في المستشفى.
+?What mistake did both of them make?|Each assumed the worst about the other.|Each complained to the director in secret.|Each forgot the client's name.|ملأ كل منهما الصمت بأسوأ تفسير.
+?What kind of solution do they reach?|Two small, specific habits|A formal written warning|A change of teams|سطر واحد، ووضع الاسم.
++deadline|موعد نهائي
++interruption|مقاطعة
++humiliating|مهين
++cancel|يلغي
++excuse|عذر
++explanation|تفسير
++trial|محاكمة
++client|عميل
+@advanced-07|Giving difficult feedback|تقديم ملاحظات صعبة|تقول لموظف جيد ما يضعف عمله، بمثال وأثر وطلب واضح.
+=Laura:usf, Fahad:ym
+Laura: Have you got ten minutes? I'd like to talk about yesterday's meeting, and it isn't all praise. | هل عندك عشر دقائق؟ أود أن أتكلم عن اجتماع أمس، وليس كله مديحًا.
+Fahad: That sounds ominous. | هذا يبدو منذرًا بالسوء.
+Laura: It isn't. You're one of the best analysts I've worked with, and I'm not saying that to soften you up. | ليس كذلك. أنت من أفضل المحللين الذين عملت معهم، ولا أقول ذلك لأمهد لما بعده.
+Fahad: But. | لكن.
+Laura: But when Yara presented her numbers, you corrected her three times before she'd reached her second page. | لكن حين عرضت يارا أرقامها صححت لها ثلاث مرات قبل أن تصل إلى صفحتها الثانية.
+Fahad: They were wrong. Somebody would have used them. | كانت خاطئة. كان أحدهم سيستعملها.
+Laura: Two of them were wrong. After the third time she stopped talking, and she hadn't got to the part about the supplier. | اثنان منها كانا خاطئين. وبعد المرة الثالثة توقفت عن الكلام، ولم تكن قد وصلت إلى الجزء الخاص بالمورّد.
+Fahad: What about the supplier? | ما أمر المورّد؟
+Laura: They're raising prices in June. She told me afterwards, in the corridor. We nearly missed it. | سيرفعون الأسعار في يونيو. أخبرتني لاحقًا في الممر. كاد الأمر يفوتنا.
+Fahad: I honestly thought I was helping. | ظننت بصدق أنني أساعد.
+Laura: I'm sure you did. How do you think it came across? | لا أشك في ذلك. كيف تظن أنه بدا للآخرين؟
+Fahad: As if I were marking her homework. | كأنني أصحح واجبها المدرسي.
+Laura: You put that better than I would have. What could you do instead, next time? | صغت ذلك أفضل مما كنت سأفعل. ماذا تستطيع أن تفعل بدلًا من ذلك في المرة القادمة؟
+Fahad: Write it down, and give it to her at the end. Or ask her a question, so that she finds it herself. | أكتبه وأعطيه إياها في النهاية. أو أسألها سؤالًا لتجده بنفسها.
+Laura: Either would do. And would you have a word with her today? Not a big apology. Just ask about the supplier. | أي منهما يكفي. وهل تكلمها اليوم؟ لا اعتذارًا كبيرًا. اسألها فقط عن المورّد.
+*it isn't all praise|ليس كله مديحًا
+*soften you up|أمهد لك
+*We nearly missed it.|كاد الأمر يفوتنا.
+*How do you think it came across?|كيف تظن أنه بدا؟
+*You put that better than I would have.|صغت ذلك أفضل مني.
+*What could you do instead|ماذا تفعل بدلًا من ذلك
+*Either would do.|أي منهما يكفي.
+*have a word with|يكلّم
+>You must tell a talented colleague that he silences others in meetings; the tutor is the colleague, who defends himself until you describe a concrete effect.
+?What makes Laura's criticism hard to dismiss?|She describes one event and its result.|She repeats it three times.|She has the support of the team.|ثلاث مقاطعات، ثم سكتت يارا وكاد خبر المورد يفوتهم.
+?What did the interruptions nearly cost the team?|News about rising prices|A valuable supplier|The trust of the director|المورد سيرفع الأسعار في يونيو.
+?How does Laura help Fahad to see the problem?|She asks him to judge his own behavior.|She plays him a recording.|She compares him with Yara.|سألته كيف بدا الأمر، فأجاب بنفسه.
+?Why does she suggest asking about the supplier?|It repairs things without a scene.|It tests what Yara really knows.|It proves that Fahad was right.|لا اعتذار كبير، بل اهتمام بما كانت ستقوله.
++praise|مديح
++ominous|منذر بالسوء
++analysts|محللون
++corrected|صحّح
++supplier|مورّد
++corridor|ممر
++came across|بدا للآخرين
++marking|يصحح درجات
+@advanced-08|Disagreeing with a decision from above|مخالفة قرار الإدارة|تعترض على قرار المدير بالأدلة، ثم تلتزم بما يُتفق عليه.
+=Ingrid:ukf, Tarek:usm
+Ingrid: The decision's been made, Tarek. We're moving support to the new site in August. | صدر القرار يا طارق. سننقل الدعم إلى الموقع الجديد في أغسطس.
+Tarek: I'm not here to reopen whether. I'd like ten minutes on when. | لست هنا لأعيد فتح سؤال «هل». أريد عشر دقائق عن «متى».
+Ingrid: Go ahead. I'm listening, with some suspicion. | تفضل. أنا أستمع، بشيء من الريبة.
+Tarek: August is when a third of our calls come in for the whole year. School fees, new contracts, everything. | في أغسطس يصلنا ثلث مكالمات السنة كلها. رسوم المدارس والعقود الجديدة وكل شيء.
+Ingrid: We knew it would be a rough month. | كنا نعرف أنه سيكون شهرًا صعبًا.
+Tarek: Rough I can manage. My concern is that eleven of my twenty people can't make the journey, and they're the ones who've been here longest. | الصعب أستطيع أن أتدبره. ما يقلقني أن أحد عشر من موظفيّ العشرين لا يستطيعون قطع تلك المسافة، وهم الأقدم.
+Ingrid: Eleven? The report said three. | أحد عشر؟ التقرير قال ثلاثة.
+Tarek: The report asked who would complain. I asked who could catch a bus. | التقرير سأل من سيشتكي. وأنا سألت من يستطيع أن يلحق بحافلة.
+Ingrid: That's a rather different question. What are you proposing? | هذا سؤال مختلف إلى حد ما. ماذا تقترح؟
+Tarek: Move on the first of October, in two groups, and let six people work from home for good. It costs less than hiring six. | أن ننتقل في أول أكتوبر على دفعتين، وأن يعمل ستة من بيوتهم بصفة دائمة. هذا أرخص من توظيف ستة.
+Ingrid: And if I say that August stands? | وإن قلت إن أغسطس باقٍ؟
+Tarek: Then I'll make August work as well as it can, and I'll tell my team that it's our decision. But I wanted you to have the number first. | حينها سأنجح أغسطس قدر المستطاع، وسأقول لفريقي إنه قرارنا. لكنني أردت أن يكون الرقم عندك أولًا.
+Ingrid: Send me that number in one page. I can't promise you October. | أرسل إليّ ذلك الرقم في صفحة واحدة. لا أستطيع أن أعدك بأكتوبر.
+Tarek: I'm not asking for a promise. I'm asking you to look at a bus timetable. | لا أطلب وعدًا. أطلب منك أن تنظري في جدول حافلات.
+*I'm not here to reopen|لست هنا لأعيد فتح
+*My concern is that|ما يقلقني هو
+*What are you proposing?|ماذا تقترح؟
+*for good|بصفة دائمة
+*if I say that August stands|إن قلت إن أغسطس باقٍ
+*I'll make August work|سأنجح أغسطس
+*in one page|في صفحة واحدة
+*with some suspicion|بشيء من الريبة
+>Your director has made a decision that will hurt your team; the tutor is the director, who dislikes reopened debates but respects new facts and practical proposals.
+?How does Tarek make the director willing to listen?|He accepts the decision but questions its timing.|He warns that his whole team is going to resign.|He asks for a larger salary.|لا يعيد فتح «هل» بل «متى».
+?Why were the two numbers so different?|The report had asked the wrong question.|Some of the workers had changed their minds.|The new site had moved.|سأل التقرير من سيشتكي لا من يستطيع الوصول.
+?What will he do if the answer is no?|Carry out the plan loyally|Look for another job|Complain to the press|سأنجح أغسطس وأقول إنه قرارنا.
+?What does the last line suggest?|One simple fact makes his case.|The director is often late.|He has no more arguments.|جدول الحافلات وحده يكفي.
++support|دعم
++suspicion|ريبة
++rough|صعب
++journey|رحلة
++proposing|يقترح
++timetable|جدول مواعيد
++hiring|توظيف
++site|موقع
+@advanced-09|Speaking in a crisis|الكلام وقت الأزمة|تخبر الناس بما تعرفه وما لا تعرفه، وبموعد الخبر التالي.
+=Amira:usf, Jonas:ukm
+Jonas: The phones are melting. We need a statement. How about "We are aware of a minor issue"? | الهواتف لا تتوقف. نحتاج إلى بيان. ما رأيك في: «نحن على علم بمشكلة بسيطة»؟
+Amira: Is it minor? Nine thousand people can't get into their accounts. | هل هي بسيطة؟ تسعة آلاف شخص لا يستطيعون الدخول إلى حساباتهم.
+Jonas: It's minor compared with what it could have been. | بسيطة مقارنة بما كان يمكن أن يحدث.
+Amira: They don't know what it could have been. They know that their rent is due. | هم لا يعرفون ما كان يمكن أن يحدث. يعرفون أن إيجارهم مستحق.
+Jonas: So what do we actually say? We don't even know the cause yet. | فماذا نقول فعلًا؟ لا نعرف حتى السبب بعد.
+Amira: Then that goes in. What we know, what we don't, what we're doing, and when they'll hear from us again. | إذن نكتب ذلك. ما نعرفه، وما لا نعرفه، وما نفعله، ومتى سيسمعون منا مجددًا.
+Jonas: The lawyers won't like "we don't know." | لن يعجب المحامين قولنا «لا نعرف».
+Amira: They'd like it even less if we guessed and had to take it back at six o'clock. | سيعجبهم أقل لو خمّنا ثم اضطررنا إلى التراجع في السادسة.
+Jonas: All right. "Since seven this morning, some customers have been unable to log in. Your money is safe." Are we sure about that? | حسنًا. «منذ السابعة صباح اليوم لم يتمكن بعض العملاء من تسجيل الدخول. أموالكم آمنة». هل نحن متأكدون من ذلك؟
+Amira: I've had it confirmed twice, by two different people. Leave it in. But not "some." Say nine thousand. | تأكدت منه مرتين من شخصين مختلفين. أبقه. لكن لا تقل «بعض»، قل تسعة آلاف.
+Jonas: "We don't yet know the cause. The next update will be at ten, even if there's nothing new." | «لا نعرف السبب بعد. التحديث التالي في العاشرة حتى لو لم يكن هناك جديد».
+Amira: That last part is the most important sentence on the page. | هذا الجزء الأخير أهم جملة في الصفحة.
+Jonas: And people who need cash today? | ومن يحتاج إلى نقد اليوم؟
+Amira: Any branch, with identification, up to three hundred. Put that at the top. It's the only thing they can use. | أي فرع مع إثبات هوية، حتى ثلاثمئة. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم.
+Jonas: And make sure it isn't just a picture of text, or half of them won't be able to read it. | وتأكدي من أنه ليس مجرد صورة لنص، وإلا فلن يستطيع كثيرون قراءته.
+*We are aware of|نحن على علم بـ
+*What we know, what we don't|ما نعرفه وما لا نعرفه
+*take it back|يتراجع عنه
+*I've had it confirmed|تأكدت منه
+*The next update will be at|التحديث التالي في
+*even if there's nothing new|حتى لو لم يكن هناك جديد
+*Put that at the top.|ضع ذلك في الأعلى.
+*Your money is safe.|أموالكم آمنة.
+>Your company's service has failed and customers are calling in anger; the tutor plays a nervous colleague who wants to hide behind vague words, and then a customer.
+?What is wrong with "a minor issue"?|It ignores how serious it is for customers.|It admits too much too early.|It is grammatically incorrect.|تسعة آلاف وإيجارهم مستحق.
+?Why does Amira want to admit that the cause is unknown?|A wrong guess would do more damage.|The lawyers have asked for it.|It makes the message shorter.|التخمين ثم التراجع أسوأ.
+?Why is the promised time so valuable?|People can stop waiting anxiously.|It gives the engineers a deadline.|It is required by law.|يعرفون متى يسمعون الخبر التالي.
+?What should come first in the statement?|What customers can do today|An apology from the director|The history of the problem|السحب من أي فرع هو ما يفيدهم الآن.
++statement|بيان
++minor|بسيط
++due|مستحق
++cause|سبب
++confirmed|مؤكد
++update|تحديث
++branch|فرع
++identification|إثبات هوية
+@advanced-10|Closing and confirming in writing|الختام والتأكيد كتابة|تختم اتفاقًا شفهيًا برسالة تمنع سوء الفهم.
+=Samir:ukm, Elena:usf
+Samir: Splendid. So we're agreed. I'll let you get back to your day. | رائع. إذن اتفقنا. سأدعك تعودين إلى يومك.
+Elena: Before you go, could we each say what we think we've agreed? It's a habit of mine. | قبل أن تذهب، هل يقول كل منا ما يظن أننا اتفقنا عليه؟ هذه عادة عندي.
+Samir: If you like. We deliver the two hundred chairs by the tenth, and you pay half in advance. | كما تحبين. نسلّم المئتي كرسي قبل العاشر، وتدفعون النصف مقدمًا.
+Elena: Deliver to the door, or deliver and set them up? | التسليم عند الباب، أم التسليم والتركيب؟
+Samir: To the door. Setting up would be extra. | عند الباب. التركيب بتكلفة إضافية.
+Elena: There it is. I'd understood that it was included. | ها هو ذا. كنت قد فهمت أنه مشمول.
+Samir: Ah. I may have said "ready to use." I meant that they don't need painting. | آه. ربما قلت «جاهزة للاستعمال». قصدت أنها لا تحتاج إلى طلاء.
+Elena: I've got nobody to set up two hundred chairs, and the guests arrive on the eleventh. | ليس عندي من يركب مئتي كرسي، والضيوف يصلون في الحادي عشر.
+Samir: Two of my people could do it in a morning. Would you meet me halfway on the cost? | يستطيع اثنان من عمالي أن ينجزا ذلك في صباح واحد. هل نتقاسم التكلفة؟
+Elena: Gladly, as long as it's the ninth and not the tenth. I'd like a day in hand. | بكل سرور، ما دام ذلك في التاسع لا العاشر. أريد يومًا احتياطيًا.
+Samir: The ninth it is. Shall I send you a contract? | في التاسع إذن. هل أرسل إليك عقدًا؟
+Elena: In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon. | في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني قبل ظهر الغد.
+Samir: And if I don't reply? | وإن لم أرد؟
+Elena: Then I'll call you. I never take silence for a yes. | سأتصل بك. لا أعد الصمت موافقة أبدًا.
+Samir: I've been doing this for thirty years, and that question has just saved us both a lawsuit. | أعمل في هذا منذ ثلاثين سنة، وهذا السؤال وفّر علينا نحن الاثنين قضية في المحكمة.
+*So we're agreed.|إذن اتفقنا.
+*It's a habit of mine.|هذه عادة عندي.
+*half in advance|النصف مقدمًا
+*I'd understood that|كنت قد فهمت أن
+*meet me halfway|نتقاسم الفرق
+*as long as|ما دام
+*a day in hand|يوم احتياطي
+*In due course.|في وقته المناسب.
+>You have just reached a verbal agreement on the phone; the tutor is the supplier, who has understood one important detail differently and will say so only if you check.
+?What did Elena's habit reveal?|They had understood the deal differently.|Samir had raised his price.|The chairs were the wrong color.|ظنت أن التركيب مشمول.
+?What caused the misunderstanding?|An expression with two meanings|A mistake in the contract|A bad telephone line|«جاهزة للاستعمال» فُهمت بمعنيين.
+?How is the extra cost settled?|They share it.|Samir pays all of it.|Elena sets up the chairs herself.|يتقاسمان التكلفة.
+?What does Elena think about an unanswered message?|It doesn't count as agreement.|It means that all is well.|It is a sign of bad manners.|لا تعد الصمت موافقة.
++deliver|يسلّم
++in advance|مقدمًا
++included|مشمول
++extra|إضافي
++guests|ضيوف
++set up|يركّب ويجهز
++silence|صمت
++lawsuit|قضية في المحكمة

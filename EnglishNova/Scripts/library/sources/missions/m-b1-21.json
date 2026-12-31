@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Return After a Long Break",
+  "titleAr": "عد إلى نادٍ بعد انقطاع",
+  "area": "meeting people",
+  "goals": [
+   "رد على المزحة بخفة.",
+   "قل سبب الغياب بالقدر الذي يريحك.",
+   "اسأل عما فاتك وكيف تلحق."
+  ],
+  "phrases": [
+   {
+    "en": "It feels good to",
+    "ar": "من الجميل أن"
+   },
+   {
+    "en": "I had a lot going on",
+    "ar": "كانت عندي أمور كثيرة"
+   },
+   {
+    "en": "What have I missed?",
+    "ar": "ماذا فاتني؟"
+   },
+   {
+    "en": "Where are you up to",
+    "ar": "إلى أين وصلتم"
+   }
+  ],
+  "model": [
+   {
+    "en": "The rent on the moon was too high. It feels good to be back.",
+    "ar": "كان الإيجار على القمر مرتفعًا جدًا. من الجميل أن أعود."
+   },
+   {
+    "en": "I had a lot going on at home. It's better now, thank you.",
+    "ar": "كانت عندي أمور كثيرة في البيت. الوضع أفضل الآن، شكرًا."
+   },
+   {
+    "en": "What have I missed? Please say you didn't read the long one without me.",
+    "ar": "ماذا فاتني؟ قولوا من فضلكم إنكم لم تقرؤوا الكتاب الطويل دوني."
+   },
+   {
+    "en": "Where are you up to in this one? I can read three chapters by Tuesday.",
+    "ar": "إلى أين وصلتم في هذا؟ أستطيع أن أقرأ ثلاثة فصول قبل الثلاثاء."
+   }
+  ],
+  "situation": "انقطعت عن نادي الكتاب سبعة أشهر، ودخلت القاعة الآن، والكل ينظر إليك.",
+  "role": "You lead a book club. You are happy but surprised. Ask what kept the person away, and don't push if they don't want to say.",
+  "opening": {
+   "en": "Well, look who's here! We thought you'd moved to the moon.",
+   "ar": "انظروا من هنا! ظننا أنك انتقلت إلى القمر."
+  }
+ },
+ "log": []
+}

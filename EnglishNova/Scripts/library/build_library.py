@@ -95,6 +95,12 @@ def main(source):
     write("stress", [{"id": k, **speech[k]} for k in order("speech", speech) if k.startswith("stress")])
     write("fast", [{"id": k, **speech[k]} for k in order("speech", speech) if k.startswith("fast")])
 
+    # 3.1: written in Scripts/library/manuscripts, one file for each lesson, article, conversation, mission and drill.
+    for kind, prefix in (("grammar", ""), ("writing", ""), ("produce", ""), ("articles", ""), ("situations", "sit-"), ("missions", ""), ("drills", "drill-")):
+        found = docs(source, kind)
+        rows = [{"id": prefix + k, **found[k]} for k in sorted(found)]
+        write(kind, sorted(rows, key=lambda x: LEVELS.index(x.get("level", "A1"))))
+
     step = docs(source, "step")
     forms = []
     for f in "1234":

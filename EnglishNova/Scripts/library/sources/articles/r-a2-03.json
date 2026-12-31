@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "The Bus Driver Who Says Good Night",
+  "titleAr": "سائق الحافلة الذي يقول تصبحون على خير",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Most bus drivers don't talk much. Petro is different. He drives the last bus in our town, the one that leaves the center at ten past midnight. When you get off, he says good night. He says it to everyone, by name, if he knows it.",
+    "ar": "معظم سائقي الحافلات لا يتكلمون كثيرًا. بيترو مختلف. يقود آخر حافلة في بلدتنا، التي تغادر المركز في الثانية عشرة وعشر دقائق ليلًا. حين تنزل يقول لك تصبح على خير. يقولها للجميع بأسمائهم إن كان يعرفها."
+   },
+   {
+    "text": "I asked him why. \"Look at them,\" he said. \"This man washes dishes in a hotel. This girl is a nurse. They worked all evening while other people were eating and sleeping. I'm the last person they see before they go home. Somebody should say it.\"",
+    "ar": "سألته لماذا. قال: «انظر إليهم. هذا الرجل يغسل الصحون في فندق، وهذه الفتاة ممرضة. عملوا طوال المساء بينما كان الآخرون يأكلون وينامون. أنا آخر شخص يرونه قبل أن يعودوا إلى بيوتهم. لا بد أن يقولها أحد»."
+   },
+   {
+    "text": "Last winter Petro was ill for two weeks. The new driver was careful and friendly, but he said nothing. On the third night the nurse stood up at her stop and turned to the bus. \"Good night, everybody,\" she said. And everybody answered.",
+    "ar": "مرض بيترو أسبوعين في الشتاء الماضي. كان السائق الجديد حذرًا وودودًا، لكنه لم يقل شيئًا. في الليلة الثالثة وقفت الممرضة عند محطتها والتفتت إلى الركاب وقالت: «تصبحون على خير جميعًا». فأجابها الجميع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the nurse say good night to everybody?",
+    "choices": [
+     "She missed Petro's habit",
+     "She knew all their names",
+     "The new driver asked her to"
+    ],
+    "answer": "She missed Petro's habit",
+    "why": "صارت العادة مهمة عندهم.",
+    "kind": "infer"
+   },
+   {
+    "q": "Most people on this bus are ____.",
+    "choices": [
+     "going home from work",
+     "tourists",
+     "students on vacation"
+    ],
+    "answer": "going home from work",
+    "why": "عملوا طوال المساء.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the story show?",
+    "choices": [
+     "A small kindness can spread",
+     "Night buses are dangerous",
+     "Nurses work too much"
+    ],
+    "answer": "A small kindness can spread",
+    "why": "عادة صغيرة انتقلت إلى غيره.",
+    "kind": "main"
+   },
+   {
+    "q": "When does the bus leave the center?",
+    "choices": [
+     "At 12:10",
+     "At 10:12",
+     "At 12:00"
+    ],
+    "answer": "At 12:10",
+    "why": "عشر دقائق بعد منتصف الليل.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "get off",
+    "ar": "ينزل من الحافلة"
+   },
+   {
+    "en": "by name",
+    "ar": "باسمه"
+   },
+   {
+    "en": "ill",
+    "ar": "مريض"
+   },
+   {
+    "en": "careful",
+    "ar": "حذر"
+   }
+  ]
+ },
+ "log": []
+}

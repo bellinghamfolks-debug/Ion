@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "TH in This",
+  "titleAr": "الصوت TH كما في this",
+  "sentences": [
+   {
+    "en": "This is the weather that my mother loves.",
+    "ar": "هذا هو الطقس الذي تحبه أمي."
+   },
+   {
+    "en": "They'd rather go there together.",
+    "ar": "يفضلون أن يذهبوا إلى هناك معًا."
+   },
+   {
+    "en": "Put these with the others over there.",
+    "ar": "ضع هذه مع الأخرى هناك."
+   },
+   {
+    "en": "My father breathes slowly before he answers.",
+    "ar": "يتنفس أبي ببطء قبل أن يجيب."
+   },
+   {
+    "en": "Is that leather, or is it something other than leather?",
+    "ar": "هل هذا جلد أم شيء آخر غير الجلد؟"
+   },
+   {
+    "en": "Then the brothers changed their clothes.",
+    "ar": "ثم غيّر الإخوة ملابسهم."
+   },
+   {
+    "en": "I don't want either of them.",
+    "ar": "لا أريد أيًا منهما."
+   },
+   {
+    "en": "The baby can bathe in this.",
+    "ar": "يمكن للرضيع أن يستحم في هذا."
+   }
+  ],
+  "adviceAr": "طرف اللسان بين الأسنان مع اهتزاز الحلق، مثل الذال العربية. لا تقل Z ولا D."
+ },
+ "log": []
+}

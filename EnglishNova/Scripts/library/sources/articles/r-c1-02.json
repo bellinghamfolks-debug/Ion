@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "In Praise of the Footnote",
+  "titleAr": "في مديح الحاشية",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Nobody has ever been kept awake by a footnote. It sits at the bottom of the page in small type, like a relative at a wedding whom no one has introduced, and most readers step over it on their way to the next paragraph. I should like to say a word on its behalf.",
+    "ar": "لم تُسهر حاشيةٌ أحدًا قط. تجلس في أسفل الصفحة بحروف صغيرة كقريب في حفل زفاف لم يعرّف به أحد، ومعظم القراء يتخطونها في طريقهم إلى الفقرة التالية. أود أن أقول كلمة نيابة عنها."
+   },
+   {
+    "text": "A footnote is, first of all, an act of trust that looks like an act of suspicion. The writer who tells you where a figure comes from is not showing off, or not only. He is handing you the means to prove him wrong. \"Go and look,\" says the little number. \"Don't take it from me.\" There are politicians who have spoken for forty years without once making that offer.",
+    "ar": "الحاشية أولًا فعل ثقة يبدو كأنه فعل شك. فالكاتب الذي يخبرك من أين جاء الرقم لا يتباهى، أو لا يتباهى فقط. إنه يسلمك الوسيلة التي تثبت بها خطأه. يقول لك الرقم الصغير: «اذهب وانظر، لا تأخذها مني». وهناك سياسيون تكلموا أربعين عامًا ولم يقدموا هذا العرض مرة."
+   },
+   {
+    "text": "Secondly, it is where honest writers keep their doubts. The sentence above strides forward; the note below admits that two of the witnesses disagreed, that the letter is lost, that a colleague in Lisbon sees the matter differently. Take the notes away and the prose becomes smoother and the truth a little thinner. I have learned to be wary of books in which everything is certain and nothing is numbered.",
+    "ar": "وثانيًا، هي المكان الذي يحفظ فيه الكتّاب النزهاء شكوكهم. الجملة في الأعلى تمضي بخطى واثقة، والحاشية في الأسفل تعترف بأن شاهدين اختلفا، وأن الرسالة مفقودة، وأن زميلًا في لشبونة يرى الأمر رأيًا آخر. انزع الحواشي يصبح النثر أنعم والحقيقة أرق قليلًا. لقد تعلمت أن أحذر من الكتب التي كل شيء فيها يقيني ولا شيء فيها مرقّم."
+   },
+   {
+    "text": "I admit that the form can be abused. There are scholars who quarrel with their rivals at the foot of the page because they lack the courage to do so in the middle of it, and there are texts so heavily armored with references that no living idea can get out. Nor do I pretend that a note guarantees anything: a false claim with a source is still false, and the source may never have said it.",
+    "ar": "أعترف بأن هذا الشكل يمكن أن يُساء استعماله. فهناك علماء يتشاجرون مع خصومهم في أسفل الصفحة لأنهم لا يجرؤون على ذلك في وسطها، وهناك نصوص مدرّعة بالمراجع إلى حد لا تستطيع معه فكرة حية أن تخرج. ولا أدّعي أن الحاشية تضمن شيئًا: فالادعاء الكاذب المنسوب إلى مصدر يبقى كاذبًا، وربما لم يقله المصدر أصلًا."
+   },
+   {
+    "text": "But consider the alternative, which we now read all day. A sentence arrives on a screen, confident, well lit, and without a past. Who says so? Since when? Compared with what? There is nowhere to look. It has no bottom of the page. Whatever the footnote's faults, it belongs to an age which assumed that a reader might want to go downstairs and check the foundations.",
+    "ar": "لكن تأمل البديل الذي نقرؤه الآن طوال اليوم. تصل جملة على شاشة، واثقة حسنة الإضاءة بلا ماضٍ. من قال هذا؟ منذ متى؟ مقارنة بماذا؟ لا مكان تنظر فيه، فليس لها أسفل صفحة. ومهما كانت عيوب الحاشية فهي تنتمي إلى عصر افترض أن القارئ قد يريد أن ينزل إلى القبو ليتفقد الأساس."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In what sense is a footnote \"an act of trust\"?",
+    "choices": [
+     "It lets readers check the writer",
+     "It hides the writer's mistakes",
+     "It proves that every fact is true"
+    ],
+    "answer": "It lets readers check the writer",
+    "why": "يسلمك وسيلة إثبات خطئه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the writer fear about sentences on a screen?",
+    "choices": [
+     "We can't trace where they come from",
+     "They are too short to be useful",
+     "They contain spelling mistakes"
+    ],
+    "answer": "We can't trace where they come from",
+    "why": "بلا ماضٍ ولا مصدر.",
+    "kind": "infer"
+   },
+   {
+    "q": "To be \"wary of\" something is to be ____.",
+    "choices": [
+     "cautious about it",
+     "very tired of it",
+     "rather fond of it"
+    ],
+    "answer": "cautious about it",
+    "why": "حذر منه.",
+    "kind": "word"
+   },
+   {
+    "q": "The comparison with a relative at a wedding is ____.",
+    "choices": [
+     "affectionate and humorous",
+     "bitter and accusing",
+     "solemn and respectful"
+    ],
+    "answer": "affectionate and humorous",
+    "why": "تشبيه ودود ومرح.",
+    "kind": "tone"
+   },
+   {
+    "q": "Why does the writer include the fourth paragraph?",
+    "choices": [
+     "To concede the limits of his case",
+     "To attack scholars in Lisbon",
+     "To introduce a new subject"
+    ],
+    "answer": "To concede the limits of his case",
+    "why": "يسلّم بعيوب الحاشية فيزداد إقناعًا.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "on its behalf",
+    "ar": "نيابة عنها"
+   },
+   {
+    "en": "suspicion",
+    "ar": "شك"
+   },
+   {
+    "en": "showing off",
+    "ar": "تباهٍ"
+   },
+   {
+    "en": "abused",
+    "ar": "أُسيء استعماله"
+   },
+   {
+    "en": "guarantees",
+    "ar": "يضمن"
+   },
+   {
+    "en": "foundations",
+    "ar": "أساس البناء"
+   }
+  ]
+ },
+ "log": []
+}

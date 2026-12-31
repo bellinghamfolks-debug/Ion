@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Rent a Room",
+  "titleAr": "استأجر غرفة",
+  "area": "home",
+  "goals": [
+   "اسأل ثلاثة أسئلة مهمة عن التكلفة والقواعد.",
+   "اذكر شيئًا عن نفسك يطمئن صاحب البيت.",
+   "قل متى سترد."
+  ],
+  "phrases": [
+   {
+    "en": "Does the rent include",
+    "ar": "هل يشمل الإيجار"
+   },
+   {
+    "en": "Is there anything I should know",
+    "ar": "هل هناك ما ينبغي أن أعرفه"
+   },
+   {
+    "en": "I usually",
+    "ar": "أنا عادة"
+   },
+   {
+    "en": "I'll let you know",
+    "ar": "سأخبرك"
+   }
+  ],
+  "model": [
+   {
+    "en": "It's lovely, and it's quieter than I expected.",
+    "ar": "إنها جميلة، وأهدأ مما توقعت."
+   },
+   {
+    "en": "Does the rent include water and electricity? No? About how much are they in winter?",
+    "ar": "هل يشمل الإيجار الماء والكهرباء؟ لا؟ كم يبلغان تقريبًا في الشتاء؟"
+   },
+   {
+    "en": "Is there anything I should know about the house, like pets or rules for guests?",
+    "ar": "هل هناك ما ينبغي أن أعرفه عن البيت، كالحيوانات أو قواعد الضيوف؟"
+   },
+   {
+    "en": "A cat is fine. I usually work from home, so she'd have company.",
+    "ar": "القطة لا بأس بها. أنا عادة أعمل من البيت، فستجد من يؤنسها."
+   },
+   {
+    "en": "I have one more room to see. I'll let you know by noon tomorrow.",
+    "ar": "عندي غرفة أخرى أراها. سأخبرك قبل ظهر الغد."
+   }
+  ],
+  "situation": "تشاهد غرفة للإيجار، والإعلان لم يذكر كل شيء.",
+  "role": "You are renting out a room. Bills are not included, and there is a cat. Mention these only if the person asks.",
+  "opening": {
+   "en": "So this is the room. What do you think?",
+   "ar": "هذه هي الغرفة. ما رأيك؟"
+  }
+ },
+ "log": []
+}

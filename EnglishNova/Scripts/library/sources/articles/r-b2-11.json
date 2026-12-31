@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "The Argument for Repairing Things",
+  "titleAr": "لماذا نصلح الأشياء",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "My kettle died last winter. The company told me, very politely, that a repair would cost more than a new one. I asked whether they could sell me the part. They could not. I asked what was wrong with it. They said that nobody had ever asked them that before.",
+    "ar": "ماتت غلايتي الشتاء الماضي. أخبرتني الشركة بأدب شديد أن الإصلاح سيكلف أكثر من غلاية جديدة. سألت هل يمكنهم أن يبيعوني القطعة. لم يكن ذلك ممكنًا. سألت ما العيب فيها، فقالوا إن أحدًا لم يسألهم هذا من قبل."
+   },
+   {
+    "text": "It is tempting to blame greedy manufacturers, and some of them do deserve it: there are phones whose batteries are glued in place and machines that can only be opened with a tool that isn't for sale. But we customers have played our part. We compare prices, not lifetimes. A shop that displayed how long each kettle would live, next to what it cost, would change more habits than a hundred speeches.",
+    "ar": "من المغري أن نلوم المصنّعين الجشعين، وبعضهم يستحق ذلك: فهناك هواتف بطارياتها ملصقة في مكانها، وآلات لا تُفتح إلا بأداة لا تُباع. لكننا نحن الزبائن شاركنا في ذلك. نقارن الأسعار لا الأعمار. ومتجر يعرض عمر كل غلاية بجانب ثمنها سيغير من العادات أكثر مما تغيره مئة خطبة."
+   },
+   {
+    "text": "Some governments have started to act. Several now require manufacturers to supply spare parts for years after a product is sold, and in France certain goods must carry a score showing how easily they can be repaired. These rules are recent, and it is too early to say how much they will achieve. Still, they have already changed the question, from \"Is it broken?\" to \"Was it built to be mended?\"",
+    "ar": "بدأت بعض الحكومات تتحرك. فعدد منها يلزم المصنّعين الآن بتوفير قطع الغيار سنوات بعد بيع المنتج، وفي فرنسا يجب أن تحمل بعض السلع درجة تبين سهولة إصلاحها. هذه القواعد حديثة، ومن المبكر أن نقول كم ستحقق. لكنها غيرت السؤال من «هل هو مكسور؟» إلى «هل صُنع ليُصلح؟»"
+   },
+   {
+    "text": "There is a limit, of course. An old refrigerator may use so much electricity that replacing it is the greener choice, and nobody should open a microwave with a kitchen knife, because it can hold a dangerous charge even when it is unplugged. Repairing isn't a religion. It is a question worth asking before the bin.",
+    "ar": "هناك حد طبعًا. فقد تستهلك ثلاجة قديمة من الكهرباء ما يجعل استبدالها الخيار الأفضل للبيئة، ولا ينبغي لأحد أن يفتح فرن ميكروويف بسكين مطبخ، لأنه قد يحتفظ بشحنة خطرة حتى وهو مفصول. الإصلاح ليس دينًا، بل سؤال يستحق أن يُطرح قبل سلة المهملات."
+   },
+   {
+    "text": "In the end I found a woman at the market who mends radios. She opened my kettle, removed a small burned switch, and replaced it with one from a dead toaster. It cost me the price of a sandwich. She wouldn't take more. \"It was nice,\" she said, \"to be asked.\"",
+    "ar": "وجدت في النهاية امرأة في السوق تصلح أجهزة الراديو. فتحت غلايتي، ونزعت مفتاحًا صغيرًا محترقًا، ووضعت مكانه واحدًا من محمصة خبز ميتة. كلفني ذلك ثمن شطيرة، ولم تقبل أكثر. قالت: «كان لطيفًا أن يسألني أحد»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What would change customers' habits, according to the writer?",
+    "choices": [
+     "Seeing how long products last",
+     "Hearing many more speeches",
+     "Paying higher taxes"
+    ],
+    "answer": "Seeing how long products last",
+    "why": "عرض العمر بجانب السعر.",
+    "kind": "infer"
+   },
+   {
+    "q": "How does the writer show balance?",
+    "choices": [
+     "By saying when not to repair",
+     "By praising every company",
+     "By refusing to buy anything"
+    ],
+    "answer": "By saying when not to repair",
+    "why": "يذكر الثلاجة والميكروويف.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Tempting\" means that something is ____.",
+    "choices": [
+     "attractive but perhaps unwise",
+     "completely true",
+     "difficult to explain"
+    ],
+    "answer": "attractive but perhaps unwise",
+    "why": "مغرٍ وقد لا يكون حكيمًا.",
+    "kind": "word"
+   },
+   {
+    "q": "Where did the new switch come from?",
+    "choices": [
+     "A dead toaster",
+     "The company",
+     "A radio"
+    ],
+    "answer": "A dead toaster",
+    "why": "من محمصة ميتة.",
+    "kind": "detail"
+   },
+   {
+    "q": "What links the beginning and the end of the text?",
+    "choices": [
+     "Hardly anyone asks about repair",
+     "The kettle was a present",
+     "The company sells radios"
+    ],
+    "answer": "Hardly anyone asks about repair",
+    "why": "لم يسألهم أحد، وفرحت أن يسألها أحد.",
+    "kind": "infer"
+   }
+  ],
+  "words": [
+   {
+    "en": "manufacturers",
+    "ar": "مصنّعون"
+   },
+   {
+    "en": "spare parts",
+    "ar": "قطع غيار"
+   },
+   {
+    "en": "require",
+    "ar": "يلزم"
+   },
+   {
+    "en": "achieve",
+    "ar": "يحقق"
+   },
+   {
+    "en": "unplugged",
+    "ar": "مفصول عن الكهرباء"
+   },
+   {
+    "en": "mended",
+    "ar": "مُصلَح"
+   }
+  ]
+ },
+ "log": []
+}

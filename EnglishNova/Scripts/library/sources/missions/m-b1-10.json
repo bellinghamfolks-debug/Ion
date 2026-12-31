@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Ask a Teacher for Help",
+  "titleAr": "اطلب مساعدة من معلمك",
+  "area": "study",
+  "goals": [
+   "قل ماذا لم تفهم في النتيجة.",
+   "اسأل سؤالًا محددًا لا عامًا.",
+   "اتفق على خطة وموعد متابعة."
+  ],
+  "phrases": [
+   {
+    "en": "I'm not sure why",
+    "ar": "لست متأكدًا لماذا"
+   },
+   {
+    "en": "What exactly",
+    "ar": "ما الذي بالضبط"
+   },
+   {
+    "en": "If I",
+    "ar": "إذا"
+   },
+   {
+    "en": "Could we check again",
+    "ar": "هل نراجع مرة أخرى"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, thank you. I'm not sure why I lost so many points. I made few grammar mistakes.",
+    "ar": "نعم، شكرًا. لست متأكدًا لماذا خسرت هذا العدد من الدرجات. أخطائي النحوية قليلة."
+   },
+   {
+    "en": "What exactly was missing in the second essay?",
+    "ar": "ما الذي كان ينقص بالضبط في المقال الثاني؟"
+   },
+   {
+    "en": "So the ideas were good, but nobody could follow them. That makes sense.",
+    "ar": "إذن كانت الأفكار جيدة لكن لا أحد يستطيع تتبعها. هذا منطقي."
+   },
+   {
+    "en": "If I write a plan of five lines before each essay, would that be enough?",
+    "ar": "إذا كتبت خطة من خمسة أسطر قبل كل مقال، فهل يكفي ذلك؟"
+   },
+   {
+    "en": "Great. Could we check again in two weeks, with a new text?",
+    "ar": "رائع. هل نراجع مرة أخرى بعد أسبوعين بنص جديد؟"
+   }
+  ],
+  "situation": "رسبت في اختبار الكتابة، وتريد أن تعرف كيف تتحسن خلال شهر.",
+  "role": "You are a writing teacher. You think the student writes well but never plans. Give the advice only when the student asks a specific question.",
+  "opening": {
+   "en": "You wanted to see me about your test?",
+   "ar": "أردت أن تراني بشأن اختبارك؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "The Voicemail from Unit Seven",
+  "titleAr": "رسالة صوتية من الوحدة السابعة",
+  "lines": [
+   {
+    "speaker": "B",
+    "voice": "us-male",
+    "text": "Did you listen to the message from the storage company?",
+    "ar": "هل استمعتِ إلى رسالة شركة التخزين؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Twice, and I still don't get it. Play it again.",
+    "ar": "مرتين، وما زلت لا أفهم. شغّلها مرة أخرى."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "Hello, this is Tina at Safe Space Storage, calling about unit seven.",
+    "ar": "مرحبًا، معكم تينا من شركة التخزين الآمن بخصوص الوحدة السابعة."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "Your payment came through, so there's nothing to worry about there.",
+    "ar": "وصلت دفعتكم، فلا داعي للقلق من هذه الناحية."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "However, one of our staff has heard a sound from inside.",
+    "ar": "لكن أحد موظفينا سمع صوتًا من الداخل."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "It seems to be a clock, and it rings every night at three.",
+    "ar": "يبدو أنه ساعة منبهة ترن كل ليلة في الثالثة."
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "We aren't allowed to open your door, so could you come by when you have a moment?",
+    "ar": "غير مسموح لنا أن نفتح بابكم، فهل يمكنكم المرور حين يتيسر لكم؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "uk-female",
+    "text": "The night guard would be especially grateful.",
+    "ar": "وسيكون الحارس الليلي ممتنًا بصفة خاصة."
+   },
+   {
+    "speaker": "B",
+    "voice": "us-male",
+    "text": "Grandpa's alarm clock! It's been in that box since March.",
+    "ar": "منبه جدي! إنه في ذلك الصندوق منذ مارس."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Nine months, every night. That poor man.",
+    "ar": "تسعة أشهر، كل ليلة. يا لذلك المسكين."
+   },
+   {
+    "speaker": "B",
+    "voice": "us-male",
+    "text": "We should bring him something.",
+    "ar": "ينبغي أن نحضر له شيئًا."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Like what? Coffee?",
+    "ar": "مثل ماذا؟ قهوة؟"
+   },
+   {
+    "speaker": "B",
+    "voice": "us-male",
+    "text": "I was thinking of an apology. And then coffee.",
+    "ar": "كنت أفكر في اعتذار، ثم قهوة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the problem?",
+    "choices": [
+     "A clock is waking someone up",
+     "A payment is missing",
+     "Something has been stolen"
+    ],
+    "answer": "A clock is waking someone up",
+    "why": "منبه يرن كل ليلة."
+   },
+   {
+    "q": "Why didn't the company fix it?",
+    "choices": [
+     "They can't open the unit",
+     "They can't find the sound",
+     "They don't work at night"
+    ],
+    "answer": "They can't open the unit",
+    "why": "غير مسموح لهم بفتح الباب."
+   },
+   {
+    "q": "What does \"especially grateful\" really mean here?",
+    "choices": [
+     "He has had enough of the noise",
+     "He wants to be paid more",
+     "He has never heard the clock"
+    ],
+    "answer": "He has had enough of the noise",
+    "why": "طريقة مهذبة للقول إنه ضاق به."
+   },
+   {
+    "q": "What month is it now?",
+    "choices": [
+     "December",
+     "March",
+     "September"
+    ],
+    "answer": "December",
+    "why": "تسعة أشهر منذ مارس."
+   }
+  ],
+  "words": [
+   {
+    "en": "storage",
+    "ar": "تخزين"
+   },
+   {
+    "en": "payment",
+    "ar": "دفعة مالية"
+   },
+   {
+    "en": "especially",
+    "ar": "بصفة خاصة"
+   },
+   {
+    "en": "allowed",
+    "ar": "مسموح"
+   },
+   {
+    "en": "grateful",
+    "ar": "ممتن"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

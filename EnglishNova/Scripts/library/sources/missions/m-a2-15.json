@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Say No to a Seller",
+  "titleAr": "ارفض عرض بائع",
+  "area": "shopping",
+  "goals": [
+   "امدح البضاعة لكن ارفض بوضوح.",
+   "قل ماذا تريد فعلًا.",
+   "اتفق على شيء صغير أو غادر بلطف."
+  ],
+  "phrases": [
+   {
+    "en": "It's beautiful, but",
+    "ar": "إنها جميلة، لكن"
+   },
+   {
+    "en": "I'm just looking for",
+    "ar": "أبحث فقط عن"
+   },
+   {
+    "en": "I really can't",
+    "ar": "لا أستطيع حقًا"
+   },
+   {
+    "en": "Thank you for your time",
+    "ar": "شكرًا على وقتك"
+   }
+  ],
+  "model": [
+   {
+    "en": "It's beautiful, but I live in one small room!",
+    "ar": "إنها جميلة، لكنني أسكن في غرفة صغيرة واحدة!"
+   },
+   {
+    "en": "No, I really can't. The price isn't the problem.",
+    "ar": "لا، لا أستطيع حقًا. ليست المشكلة في السعر."
+   },
+   {
+    "en": "I'm just looking for something small for my mother.",
+    "ar": "أبحث فقط عن شيء صغير لأمي."
+   },
+   {
+    "en": "Oh, that cushion is nice. It feels soft. How much is it?",
+    "ar": "آه، هذه الوسادة لطيفة. ملمسها ناعم. كم سعرها؟"
+   },
+   {
+    "en": "Good. One cushion, no carpet. Thank you for your time!",
+    "ar": "جيد. وسادة واحدة بلا سجادة. شكرًا على وقتك!"
+   }
+  ],
+  "situation": "بائع في السوق يصر على أن تشتري سجادة، وأنت تريد هدية صغيرة فقط.",
+  "role": "You sell carpets in a market. You are charming and you don't give up easily. Lower the price twice. In the end, show a small cushion.",
+  "opening": {
+   "en": "My friend! This carpet is waiting for you!",
+   "ar": "يا صديقي! هذه السجادة تنتظرك!"
+  }
+ },
+ "log": []
+}

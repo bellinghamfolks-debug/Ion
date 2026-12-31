@@ -9,7 +9,7 @@ O: اختم بما يلزم من يتبنى رأيك
 *It does not follow that|لا يلزم من ذلك أن
 *rather than|بدلًا من
 G: The strongest objection to free buses is not that they are expensive but that they may help the wrong people. In several cities that abolished fares, many of the new passengers turned out to be former pedestrians and cyclists, while drivers stayed in their cars. If the aim is cleaner air, that is a poor return.
-G: To the extent that free travel is sold as a climate policy, then, its critics are right. It does not follow that fares should stay. A fare is also a small, daily tax on looking for work, visiting a parent in the hospital, or attending an evening class, and it falls most heavily on those for whom the sum is not small. Nobody asks whether a pavement has persuaded drivers to walk; we provide it because a city in which people cannot move is not one.
+G: To the extent that free travel is sold as a climate policy, then, its critics are right. It does not follow that fares should stay. A fare is also a small, daily tax on looking for work, visiting a parent in the hospital, or attending an evening class, and it falls most heavily on those for whom the sum is not small. Nobody asks whether a sidewalk has persuaded drivers to walk; we provide it because a city in which people cannot move is not one.
 G: The honest case for free buses is therefore about access rather than air. Those who accept it must accept its price as well: fares cannot be replaced by good intentions, and a free bus that comes once an hour is worth less than a cheap one that comes every six minutes. Frequency first, then, and the ticket machines after.
 B: Public transport should be free because it is good for the environment and helps the poor. Some people say it is expensive, but this is not true because the government has a lot of money. Free transport has many benefits, so all countries should apply it immediately.
 D: الضعيف يختار أضعف اعتراض ثم يرده بادعاء. الجيد يختار أقوى اعتراض ويسلّم بجزء منه.
@@ -124,7 +124,7 @@ O: اترك للقارئ مساحة
 *What I had taken for|ما حسبته
 *It has occurred to me|خطر لي
 G: For six years I corrected my father's English. He would say "I am agree," and I would say "I agree," and he would nod and thank me, and the next day he would be agree again. At the time I thought he was stubborn, and I thought I was being patient.
-G: He ran a small repair shop, and one afternoon I waited there for a lift home. A woman was shouting about a radio. My father listened until she had finished, and then he said, "You are right, and I am agree, and tomorrow it will sing." She laughed. She stayed for tea. She came back for eleven years.
+G: He ran a small repair shop, and one afternoon I waited there for a ride home. A woman was shouting about a radio. My father listened until she had finished, and then he said, "You are right, and I am agree, and tomorrow it will sing." She laughed. She stayed for tea. She came back for eleven years.
 G: Looking back, I don't think he had failed to learn the verb. What I had taken for deafness was closer to a decision: the sentence worked, and he had other things to repair. It has occurred to me since that in six years I had never once told him what his English could do.
 G: I teach now. I still correct "I am agree." But I have learned to wait until the radio is singing.
 B: Last year I made a mistake in my work. I was very sad. But I learned that we should learn from our mistakes, because mistakes are the way to success. Everybody makes mistakes and we should never give up. This experience made me a stronger person.
@@ -159,7 +159,7 @@ G: I have worked with clever people. I have worked with brave people. In thirty 
 G: So, Ingrid, on Monday the diary will be somebody else's problem. We will manage. We will be on time, more or less. But I promise you this: when the lights go out, and they will, one of us is going to stand on those stairs and ask the right question.
 G: Please join me in thanking her.
 B: Ladies and gentlemen, it is my great honor and privilege to stand here before you today on this special occasion in order to say a few words about our dear colleague Ingrid, who has been working in our company for a period of thirty years, during which she demonstrated dedication, commitment, professionalism, and loyalty.
-D: الضعيف جملة واحدة من خمسين كلمة. الأذن لا تستطيع أن ترجع إلى أولها.
+D: الضعيف جملة واحدة تزيد على خمسين كلمة. الأذن لا تستطيع أن ترجع إلى أولها.
 D: أربعة أسماء مجردة في آخره لا تُرى. وعاء الحساء يُرى.
 D: سؤال «Has everybody eaten?» يفتتح القصة ويعود في الخاتمة: the right question.
 D: التكرار مقصود: I have worked with… ثلاث مرات، والثالثة تكسر النمط.
@@ -186,9 +186,9 @@ O: التوصية وما الذي يغيرها
 G: The question before the council is how to spend 90,000 on one project this year. We judged each option by three tests: how many people it would serve, how soon, and what happens if it is postponed.
 G: Lighting the park would please the largest number of residents and could be finished by June. It could also wait: the park is used in daylight, and no accidents have been recorded there.
 G: A mobile library would reach the four villages that have none. Its benefit is real but slow, and the running costs, which the grant does not cover, would begin in the second year.
-G: A pavement along School Road would serve only 300 children and their parents. It is, however, the one project whose delay carries a danger. Two children were hit there last winter, and the new housing will bring more traffic by autumn.
-G: On balance we recommend the pavement. It scores lowest on numbers and highest on urgency, and we believe urgency should decide. This advice would change if the developer of the new housing agreed to build the pavement, a possibility the council should raise with them before it votes.
-B: There are three projects. The park lighting is nice. The library is good for culture. The pavement is important for children. All projects are important for the city. We think the council should choose the best project for the people.
+G: A sidewalk along School Road would serve only 300 children and their parents. It is, however, the one project whose delay carries a danger. Two children were hit there last winter, and the new housing will bring more traffic by autumn.
+G: On balance we recommend the sidewalk. It scores lowest on numbers and highest on urgency, and we believe urgency should decide. This advice would change if the developer of the new housing agreed to build the sidewalk, a possibility the council should raise with them before it votes.
+B: There are three projects. The park lighting is nice. The library is good for culture. The sidewalk is important for children. All projects are important for the city. We think the council should choose the best project for the people.
 D: الضعيف أعاد السؤال إلى المجلس: «choose the best project».
 D: المعايير الثلاثة ذُكرت قبل الخيارات، فلا تبدو التوصية ميلًا شخصيًا.
 D: الجيد يعترف بأن الخيار الموصى به يخدم أقل عدد.
@@ -217,7 +217,7 @@ G: Nobody tells you that an olive tree is noisy. On a dry afternoon in October i
 G: You do not pick olives; you comb them. The wooden rake moves down the branch, and they fall on the net with the sound of slow rain. By noon your neck hurts. By three you have stopped noticing your neck. Someone always brings the kind of tea that can hold a spoon upright.
 G: At the press, strangers ask what you got, and there is only one polite answer, whatever the year was like: "Less than last time, thank God, and better." I have heard it in good years and in terrible ones. It took me a long time to realize that it is not information. It is more or less a handshake.
 B: Olive trees are a symbol of peace and they play an important role in our culture. Since the dawn of time, people have picked olives. It is a labor of love and family members come together to make unforgettable memories. At the end of the day, hard work pays off.
-D: ست عبارات جاهزة في الضعيف: play an important role، since the dawn of time، a labor of love وغيرها. لا يبقى شيء إن حُذفت.
+D: سبع عبارات جاهزة في الضعيف: play an important role، since the dawn of time، a labor of love وغيرها. لا يبقى شيء إن حُذفت.
 D: الجيد يبدأ بصوت لا يعرفه إلا من جلس تحت الشجرة.
 D: جملة من خمس كلمات بعد جملة طويلة: By noon your neck hurts.
 D: «He says only about most things» تعرّفنا بالعم أكثر من صفحة صفات.

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Describe Something Without Its Name",
+  "titleAr": "صف شيئًا لا تعرف اسمه",
+  "area": "shopping",
+  "goals": [
+   "صف شكلها ومادتها.",
+   "قل فيمَ تُستعمل.",
+   "صحح التخمين الخاطئ وأضف تفصيلًا."
+  ],
+  "phrases": [
+   {
+    "en": "I don't know the word, but",
+    "ar": "لا أعرف الكلمة، لكن"
+   },
+   {
+    "en": "It's made of",
+    "ar": "مصنوعة من"
+   },
+   {
+    "en": "You use it to",
+    "ar": "تستعملها لـ"
+   },
+   {
+    "en": "Not that one",
+    "ar": "ليست هذه"
+   }
+  ],
+  "model": [
+   {
+    "en": "I don't know the word, but it's a small metal thing with a ring at one end.",
+    "ar": "لا أعرف الكلمة، لكنها شيء معدني صغير في أحد طرفيه حلقة."
+   },
+   {
+    "en": "It's made of steel, and it's shaped like a screw.",
+    "ar": "مصنوعة من الفولاذ، وشكلها كالبرغي."
+   },
+   {
+    "en": "You use it to hang something heavy from the ceiling, like a plant.",
+    "ar": "تستعملها لتعلق شيئًا ثقيلًا في السقف، كنبتة."
+   },
+   {
+    "en": "Not that one. That's a hook. It's open, and mine is closed, like a circle.",
+    "ar": "ليست هذه. هذا خطاف مفتوح، والتي أريدها مغلقة كالدائرة."
+   },
+   {
+    "en": "Yes, that's it! What do you call it in English?",
+    "ar": "نعم، هذه هي! ماذا تسمونها بالإنجليزية؟"
+   }
+  ],
+  "situation": "تحتاج إلى أداة من متجر العدد، ولا تعرف اسمها بالإنجليزية.",
+  "role": "You work in a hardware store. Guess wrong twice before you guess right. Offer two sizes at the end.",
+  "opening": {
+   "en": "What are you looking for today?",
+   "ar": "عمّ تبحث اليوم؟"
+  }
+ },
+ "log": []
+}

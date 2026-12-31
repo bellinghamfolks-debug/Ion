@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Leave a Voice Message",
+  "titleAr": "اترك رسالة صوتية",
+  "area": "friends",
+  "goals": [
+   "قل من أنت ولماذا تتصل.",
+   "أعطِ المكان الجديد والوقت، وكررهما.",
+   "اطلب منه أن يحضر شيئًا."
+  ],
+  "phrases": [
+   {
+    "en": "It's me",
+    "ar": "أنا فلان"
+   },
+   {
+    "en": "We're not meeting at",
+    "ar": "لن نلتقي عند"
+   },
+   {
+    "en": "Again, that's",
+    "ar": "أكرر:"
+   },
+   {
+    "en": "Could you bring",
+    "ar": "هل تحضر معك"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hi, Karim, it's me, Yusuf. It's about tonight.",
+    "ar": "مرحبًا كريم، أنا يوسف. الأمر بخصوص الليلة."
+   },
+   {
+    "en": "We're not meeting at the café, because it's closed.",
+    "ar": "لن نلتقي عند المقهى لأنه مغلق."
+   },
+   {
+    "en": "Come to the station at seven. Again, that's the station, at seven.",
+    "ar": "تعال إلى المحطة في السابعة. أكرر: المحطة، السابعة."
+   },
+   {
+    "en": "Could you bring my gray jacket? I left it at your house.",
+    "ar": "هل تحضر معك سترتي الرمادية؟ تركتها في بيتك."
+   },
+   {
+    "en": "Call me when you hear this. Bye!",
+    "ar": "اتصل بي حين تسمع هذا. مع السلامة!"
+   }
+  ],
+  "situation": "صديقك لا يرد. تريد أن تغيّر مكان اللقاء اليوم، وعليه أن يحضر شيئًا.",
+  "role": "You are a voicemail machine at first: say only \"Please leave a message.\" Then become the friend who calls back and asks one thing that was not clear.",
+  "opening": {
+   "en": "Hi, it's Karim. I can't talk now, so leave a message!",
+   "ar": "مرحبًا، أنا كريم. لا أستطيع الكلام الآن، فاترك رسالة!"
+  }
+ },
+ "log": []
+}

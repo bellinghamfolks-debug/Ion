@@ -1,0 +1,310 @@
+@r-b1-01|B1|The Library of Borrowed Tools|مكتبة الأدوات المعارة|everyday life
+P: The average electric drill is used for only a few minutes in its whole life. The rest of the time it lies in a box. In our street there were at least thirty drills in thirty boxes, and nobody could remember which neighbor had the long ladder.
+A: المثقاب الكهربائي العادي لا يُستعمل إلا دقائق قليلة طوال عمره. وبقية الوقت يرقد في صندوق. كان في شارعنا ثلاثون مثقابًا على الأقل في ثلاثين صندوقًا، ولم يكن أحد يتذكر أي جار عنده السلّم الطويل.
+P: So two years ago a retired carpenter called Bram emptied his garage and opened a library. You can't borrow books there. You can borrow a drill, a saw, a tent, or a machine for making pasta. Members pay a small amount every year and promise to bring things back clean.
+A: فقبل سنتين أفرغ نجار متقاعد اسمه برام مرآبه وافتتح مكتبة. لا يمكنك أن تستعير منها كتبًا، بل مثقابًا أو منشارًا أو خيمة أو آلة لصنع المعكرونة. يدفع الأعضاء مبلغًا صغيرًا كل سنة، ويعدون بإعادة الأشياء نظيفة.
+P: At first Bram worried about theft. In two years only one hammer has disappeared, and he suspects himself. The real problem was different: people were bringing things back broken and saying nothing. Bram didn't put up a warning. He put up a shelf with a sign: "Tired tools. Please tell me what hurts." Now people write a note, and most of the tools are repaired by Saturday.
+A: كان برام قلقًا من السرقة في البداية. لكن في سنتين لم تختفِ إلا مطرقة واحدة، وهو يشك في نفسه. كانت المشكلة الحقيقية مختلفة: كان الناس يعيدون الأشياء مكسورة ولا يقولون شيئًا. لم يعلّق برام تحذيرًا، بل وضع رفًا عليه لافتة: «أدوات متعبة. أخبرني من فضلك ما الذي يؤلمها». والآن يكتب الناس ورقة، ومعظم الأدوات تُصلح قبل السبت.
+P: He says that the tools are not really the point. "A man comes in for a drill," he told me, "and he stays for an hour because he is afraid of his own wall."
+A: يقول إن الأدوات ليست هي المقصودة في الحقيقة. قال لي: «يأتي رجل من أجل مثقاب، ثم يبقى ساعة لأنه خائف من جداره».
+?infer|Why did the sign on the shelf work?|It made it easy to be honest|It threatened to fine people|It offered them money|اللافتة لطيفة، فصار الاعتراف سهلًا.
+?infer|What does Bram mean by "afraid of his own wall"?|The man isn't sure how to do the job|The wall is about to fall|The man has very angry neighbors|يحتاج إلى نصيحة وثقة لا إلى أداة فقط.
+?tone|"He suspects himself" is meant to be ____.|funny|sad|serious|يمزح بأنه هو من أضاع المطرقة.
+?detail|What do members promise?|To return things clean|To repair broken tools|To pay for lost books|في الفقرة الثانية.
+?main|What is the text mainly about?|Sharing things and helping people|How to choose a good drill|Stopping theft in a street|المشاركة والمساعدة.
++retired|متقاعد
++borrow|يستعير
++suspects|يشك في
++at least|على الأقل
++the point|المقصود
+@r-b1-02|B1|Why We Yawn When Others Yawn|لماذا نتثاءب حين يتثاءب غيرنا؟|how things work
+P: Read this sentence slowly: a man at the back of the room opens his mouth, closes his eyes, and yawns for a long time. Did you feel something in your jaw? Many people do. Yawning spreads from one person to another, and it can spread through a picture, a sound, or even a sentence.
+A: اقرأ هذه الجملة ببطء: رجل في آخر الغرفة يفتح فمه ويغمض عينيه ويتثاءب طويلًا. هل شعرت بشيء في فكك؟ كثيرون يشعرون. ينتقل التثاؤب من شخص إلى آخر، وقد ينتقل عن طريق صورة أو صوت أو حتى جملة.
+P: For a long time people thought that we yawn to get more oxygen. When scientists tested this idea, it didn't hold up well: people who breathed air with extra oxygen didn't yawn less. Today there are several other explanations, and none of them is accepted by everybody.
+A: ظن الناس طويلًا أننا نتثاءب لنحصل على مزيد من الأكسجين. لكن حين اختبر العلماء هذه الفكرة لم تصمد: فمن تنفسوا هواء فيه أكسجين إضافي لم يقل تثاؤبهم. واليوم توجد تفسيرات أخرى، ولا يقبل الجميع أيًا منها.
+P: What we do know is interesting enough. Very young children yawn, of course, but they usually don't catch a yawn from others. That begins at around the age of four or five. Some dogs seem to catch yawns from people. And several studies have found that we catch them more easily from people we are close to, although others haven't found this.
+A: ما نعرفه مثير بما يكفي. الأطفال الصغار جدًا يتثاءبون طبعًا، لكن العدوى لا تنتقل إليهم عادة من غيرهم. يبدأ ذلك في سن الرابعة أو الخامسة تقريبًا. ويبدو أن بعض الكلاب تلتقط التثاؤب من الناس. ووجدت دراسات أننا نلتقطه بسهولة أكبر من المقربين منا، وإن لم تجد دراسات أخرى ذلك.
+P: So if a friend yawns while you are telling a story, don't be offended too quickly. And if you have yawned while reading this, the writer will try to feel the same way.
+A: فإذا تثاءب صديقك وأنت تحكي قصة فلا تستعجل الغضب. وإذا كنت قد تثاءبت وأنت تقرأ هذا، فسيحاول الكاتب أن يشعر بالشيء نفسه.
+?infer|What does the last sentence mean?|The writer will try not to be offended|The writer is also tired|The writer wants you to stop reading|لن يغضب الكاتب، كما نصحك ألا تغضب.
+?word|An idea that "didn't hold up well" ____.|was not supported by tests|was too heavy to carry|was forgotten by scientists|لم تصمد أمام الاختبار.
+?infer|Which sentence is the writer most careful about?|Closeness makes yawns spread|Small children yawn|Yawning can spread by sound|دراسات تؤيد وأخرى لم تجد ذلك.
+?detail|When do children usually start to catch yawns?|At about four or five|In the first year|When they start to talk|في الفقرة الثالثة.
+?purpose|Why does the text begin with a man yawning?|To make the reader feel the effect|To introduce the main character|To show that he is ill|تجربة على القارئ نفسه.
++spreads|ينتقل
++jaw|فك
++accepted by|مقبول عند
++offended|مستاء
++catch|يلتقط
+@r-b1-03|B1|A Letter to My Former Landlord|رسالة إلى مالك بيتي السابق|short human stories
+P: Dear Mr. Benali, I'm writing to you because yesterday, while I was unpacking the last box in my new apartment, I found your spoon. It is the big wooden one that was in the kitchen drawer when I arrived nine years ago. I promise that I didn't take it on purpose.
+A: عزيزي السيد بن علي، أكتب إليك لأنني أمس، وأنا أفرغ آخر صندوق في شقتي الجديدة، وجدت ملعقتك. إنها الملعقة الخشبية الكبيرة التي كانت في درج المطبخ حين وصلت قبل تسع سنوات. أعدك بأنني لم آخذها عمدًا.
+P: I should have sent it back this morning. Instead I made soup with it, and the soup tasted of your kitchen, if that makes sense. I remembered the winter when the heating broke and you climbed four floors at midnight, in your pajamas, carrying two electric heaters and a pot of lentils. I remembered that you never once raised the rent without coming up to explain why. I also remembered your trumpet, but I will say no more about that.
+A: كان ينبغي أن أعيدها هذا الصباح. لكنني أعددت بها حساء، وكان فيه طعم مطبخك، إن كان لهذا الكلام معنى. تذكرت الشتاء الذي تعطلت فيه التدفئة، فصعدت أربعة طوابق في منتصف الليل بملابس النوم، تحمل مدفأتين كهربائيتين وقدر عدس. وتذكرت أنك لم ترفع الإيجار مرة واحدة دون أن تصعد لتشرح السبب. وتذكرت بوقك أيضًا، لكنني لن أقول أكثر من ذلك.
+P: My new landlord is a company. When something breaks, I fill in a form, and a polite person I have never met sends me a number. My number today is 40771. The tap is still dripping.
+A: مالك شقتي الجديد شركة. حين يتعطل شيء أملأ استمارة، فيرسل إليّ شخص مهذب لم ألتقِ به قط رقمًا. رقمي اليوم 40771. والصنبور ما زال يقطر.
+P: So here is my question. May I keep the spoon? I will gladly pay for it, or exchange it for a jar of my mother's lemons. Please don't send me a form. Your old tenant from the fourth floor, Samira
+A: فهذا سؤالي: هل أستطيع أن أحتفظ بالملعقة؟ سأدفع ثمنها بكل سرور، أو أبادلها بمرطبان من ليمون أمي. أرجو ألا ترسل إليّ استمارة. مستأجرتك القديمة من الطابق الرابع، سميرة
+?infer|What does Samira miss most?|Being treated as a person|The low rent|The view from the fourth floor|تقارن الرجل الذي يصعد بالرقم والاستمارة.
+?infer|How did Samira feel about the trumpet?|She didn't enjoy it|She wanted to learn it|She never heard it|لن أقول أكثر: تلميح مهذب.
+?tone|The tone of the letter is ____.|grateful and playful|cold and formal|angry and worried|امتنان ومزاح.
+?purpose|What does Samira want from Mr. Benali?|Permission to keep the spoon|Help with her tap|Her old apartment back|سؤالها في الفقرة الأخيرة.
+?word|"On purpose" means ____.|because you planned it|by mistake|for a good price|عن قصد.
++unpacking|تفريغ الأمتعة
++on purpose|عمدًا
++exchange|يبادل
++tenant|مستأجر
++dripping|يقطر
+@r-b1-04|B1|The Case for Being Bored|دفاعًا عن الملل|everyday life
+P: Last summer I waited three hours in a small airport. My phone was dead, the shop was closed, and I had already read the safety instructions in two languages. For the first half hour I was annoyed. Then something odd happened: I started to think.
+A: انتظرت الصيف الماضي ثلاث ساعات في مطار صغير. كان هاتفي مطفأ والمتجر مغلقًا، وكنت قد قرأت تعليمات السلامة بلغتين. انزعجت نصف الساعة الأول. ثم حدث شيء غريب: بدأت أفكر.
+P: I don't mean that I had great ideas. I remembered a promise I had made to my brother. I worked out why my last job had made me unhappy. I noticed that the woman opposite me was doing a crossword with a pen, never a pencil, and I decided that I wanted to be that kind of person.
+A: لا أعني أنني خرجت بأفكار عظيمة. تذكرت وعدًا قطعته لأخي. وفهمت لماذا جعلتني وظيفتي الأخيرة تعيسًا. ولاحظت أن المرأة المقابلة لي تحل الكلمات المتقاطعة بالقلم الحبر، لا بالرصاص أبدًا، فقررت أنني أريد أن أكون من هذا النوع من الناس.
+P: We usually treat boredom as an illness and the phone as the medicine. A bus is late, and thirty hands go into thirty pockets. But boredom is also a signal. It tells you that what you are doing is not enough, and it leaves you alone with the question of what would be.
+A: نعامل الملل عادة كأنه مرض والهاتف كأنه دواء. تتأخر حافلة فتدخل ثلاثون يدًا في ثلاثين جيبًا. لكن الملل إشارة أيضًا: يخبرك بأن ما تفعله لا يكفي، ويتركك وحدك مع السؤال: ما الذي يكفي؟
+P: I am not going to throw my phone into a lake. I like my phone. But once a week I now take the long way home without it, and I let myself be bored. Usually nothing happens. My brother, however, has noticed a difference: I finally called him.
+A: لن أرمي هاتفي في بحيرة، فأنا أحبه. لكنني صرت مرة في الأسبوع آخذ الطريق الطويل إلى البيت دونه، وأترك نفسي للملل. في الغالب لا يحدث شيء. لكن أخي لاحظ فرقًا: لقد اتصلت به أخيرًا.
+?main|What is the writer's main idea?|A little boredom can be useful|Phones should be banned|Airports are badly run|قليل من الملل يفتح باب التفكير.
+?infer|What does doing a crossword in pen suggest about the woman?|She is sure of herself|She has lost her pencil|She is new to crosswords|القلم الحبر لا يُمحى، فهي واثقة.
+?infer|What was the promise probably about?|Calling his brother|Buying a new phone|Finding a job|الخاتمة ترجع إلى الوعد.
+?word|To "work out" why means to ____.|find the reason by thinking|do exercise|forget slowly|يصل إلى السبب بالتفكير.
+?detail|How often does the writer go home without his phone?|Once a week|Every day|Once a summer|مرة في الأسبوع.
++annoyed|منزعج
++odd|غريب
++signal|إشارة
++the long way home|الطريق الطويل إلى البيت
++opposite|مقابل
+@r-b1-05|B1|How Glass Is Recycled|كيف يُعاد تدوير الزجاج|how things work
+P: Glass has an advantage that most materials don't have: it can be melted and used again many times without losing its quality. A jar that held your olives may become part of a bottle, and that bottle may become a jar again.
+A: للزجاج ميزة لا تملكها معظم المواد: يمكن صهره واستعماله مرات كثيرة دون أن يفقد جودته. فالمرطبان الذي كان فيه زيتونك قد يصير جزءًا من زجاجة، وتلك الزجاجة قد تعود مرطبانًا.
+P: First the glass is collected and sorted by color, because green and clear glass can't be mixed if you want a clear bottle. Metal lids, paper, and stones are taken out. Then the glass is broken into small pieces, which are called cullet. The cullet is added to sand and other materials in a very hot furnace. It melts at a lower temperature than the new materials do, so the factory uses less energy.
+A: يُجمع الزجاج أولًا ويُفرز بحسب اللون، لأن الأخضر والشفاف لا يُخلطان إذا أردت زجاجة شفافة. وتُزال الأغطية المعدنية والورق والحجارة. ثم يُكسر الزجاج قطعًا صغيرة تسمى «الكسارة». تُضاف الكسارة إلى الرمل ومواد أخرى في فرن شديد الحرارة. وهي تنصهر عند حرارة أقل من المواد الجديدة، فيستهلك المصنع طاقة أقل.
+P: Not all glass belongs in the same bin. Oven dishes, drinking glasses, and window glass are often made differently, and they melt at different temperatures. One oven dish in the wrong place can leave hard spots in new bottles. If you are not sure, check the rules of your city, because they are not the same everywhere.
+A: ليس كل الزجاج يصلح للحاوية نفسها. فأطباق الفرن وأكواب الشرب وزجاج النوافذ تُصنع غالبًا بطريقة مختلفة، وتنصهر عند درجات مختلفة. وقد يترك طبق فرن واحد في غير مكانه بقعًا صلبة في الزجاجات الجديدة. وإن لم تكن متأكدًا فراجع قواعد مدينتك، لأنها ليست واحدة في كل مكان.
+P: The cheapest way to save energy, however, doesn't need a furnace at all. Wash the jar, and use it again.
+A: لكن أرخص طريقة لتوفير الطاقة لا تحتاج إلى فرن أصلًا: اغسل المرطبان واستعمله مرة أخرى.
+?word|"Cullet" is ____.|broken glass for melting|a kind of furnace|clean sand|شُرح في الفقرة الثانية.
+?infer|Why does adding old glass save energy?|It melts more easily|It is already hot|It weighs less than sand|تنصهر عند حرارة أقل.
+?infer|What would the writer do first with an empty jam jar?|Use it again at home|Break it carefully|Take it to a factory|الجملة الأخيرة.
+?detail|Why is glass sorted by color?|Mixed colors spoil clear glass|Green glass is more expensive|The machine can't see green|لا تُخلط الألوان لصنع زجاج شفاف.
+?purpose|What is the third paragraph for?|Warning about common mistakes|Praising a factory|Describing oven dishes|ليس كل الزجاج يصلح.
++advantage|ميزة
++melted|مصهور
++sorted by|مفروز بحسب
++quality|جودة
++lids|أغطية
+@r-b1-06|B1|Second Prize|الجائزة الثانية|short human stories
+P: When I was eleven, our school had a writing competition. The first prize was a bicycle. The second prize was a dictionary. I had wanted a bicycle for three years, so I wrote the best story I could, about a girl who crosses a desert to return a borrowed book.
+A: حين كنت في الحادية عشرة أقامت مدرستنا مسابقة كتابة. كانت الجائزة الأولى دراجة، والثانية قاموسًا. كنت أتمنى دراجة منذ ثلاث سنوات، فكتبت أفضل قصة أستطيعها، عن بنت تعبر صحراء لتعيد كتابًا استعارته.
+P: On the day of the prizes the head teacher read out the names. A boy called Faris won the bicycle. I went up on the stage, shook her hand, and took the dictionary. It was heavy and gray, and I hated it all the way home.
+A: في يوم الجوائز قرأت المديرة الأسماء. فاز ولد اسمه فارس بالدراجة. صعدت إلى المسرح وصافحتها وأخذت القاموس. كان ثقيلًا رماديًا، وكرهته طوال الطريق إلى البيت.
+P: That evening it rained, and there was nothing to do. I opened the dictionary in the middle and found a word I didn't know. The explanation contained another word I didn't know, so I turned to that one. At midnight my mother took the lamp away. By spring I had filled a notebook with words that I was planning to use one day.
+A: أمطرت ذلك المساء ولم يكن هناك ما أفعله. فتحت القاموس من وسطه فوجدت كلمة لا أعرفها. وكان في شرحها كلمة أخرى لا أعرفها، فذهبت إليها. وعند منتصف الليل أخذت أمي المصباح. وحين جاء الربيع كنت قد ملأت دفترًا بكلمات أنوي أن أستعملها يومًا.
+P: I met Faris again last year at a wedding. He is an engineer, and he had read my third novel. I told him about the dictionary. He laughed and told me about the bicycle. It was stolen in the first week. "For years," he said, "I thought that you had won."
+A: التقيت بفارس مرة أخرى العام الماضي في حفل زفاف. هو مهندس، وكان قد قرأ روايتي الثالثة. أخبرته عن القاموس، فضحك وأخبرني عن الدراجة. لقد سُرقت في الأسبوع الأول. قال: «ظللت سنوات أظن أنك أنتِ التي فازت».
+?infer|What is the writer's job now?|She is a novelist|She is an engineer|She is a teacher|قرأ روايتي الثالثة.
+?infer|What does Faris mean by his last words?|The dictionary was the better prize|The judges made a mistake|He never entered the competition|بقي القاموس ونفعها، وذهبت الدراجة.
+?infer|Why did the writer hate the dictionary at first?|It wasn't what she wanted|It was in another language|It was too old to use|كانت تريد الدراجة.
+?main|A good moral for this story is that ____.|a disappointment can turn into a gift|you should lock your bicycle|children shouldn't read at night|الخيبة صارت هدية.
+?detail|What was her story about?|Returning a book|Winning a race|Losing a lamp|بنت تعبر صحراء لتعيد كتابًا.
++competition|مسابقة
++stage|مسرح
++explanation|شرح
++stolen|مسروق
++all the way home|طوال الطريق إلى البيت
+@r-b1-07|B1|How to Read a Weather Map with Your Ears|كيف تقرأ الطقس بأذنيك|everyday life
+P: Long before phones told us about tomorrow, sailors and farmers listened, smelled, and touched. Some of their rules were nonsense. Others make sense, and you can still use them on your way to work.
+A: قبل أن تخبرنا الهواتف عن الغد بزمن طويل، كان البحارة والمزارعون يسمعون ويشمون ويلمسون. كان بعض قواعدهم كلامًا فارغًا، وبعضها منطقي، وما زلت تستطيع أن تستعمله في طريقك إلى العمل.
+P: Start with the wind. Turn your face until you feel it equally on both cheeks and hear it in both ears. Now you know where it is coming from. If you learn where your city's rain usually comes from, a change in the wind is news.
+A: ابدأ بالريح. أدر وجهك حتى تشعر بها بالتساوي على خديك وتسمعها في أذنيك. الآن تعرف من أين تأتي. وإذا عرفت من أين يأتي المطر عادة إلى مدينتك، صار تغير الريح خبرًا.
+P: Next, use your nose. Before rain, the air often carries smells from drains, soil, and plants more strongly. After the first drops fall on dry ground, there is that famous fresh smell. It even has its own name in English: petrichor.
+A: ثم استعمل أنفك. قبل المطر يحمل الهواء غالبًا روائح المجاري والتربة والنباتات بقوة أكبر. وبعد أن تسقط القطرات الأولى على أرض جافة تأتي تلك الرائحة المنعشة المشهورة. ولها حتى اسم خاص بالإنجليزية: petrichor.
+P: Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. After the next flash, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.
+A: وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل.
+?infer|You count nine seconds. How far is the storm?|About three kilometers|About nine kilometers|About one kilometer|تسعة على ثلاثة.
+?infer|What does a smaller number tell you?|The storm is closer|The storm is over|You counted wrongly|قصر الزمن يعني قرب العاصفة.
+?word|"Nonsense" is something ____.|that isn't true or sensible|that only sailors know|that smells bad|كلام لا أساس له.
+?infer|Who can use all this advice?|Also people who can't see|Only people with phones|Only sailors|اللمس والشم والسمع، ومن يخبرك بالبرق.
+?detail|What is "petrichor"?|The smell of rain on dry ground|A kind of wind|The sound of thunder|في الفقرة الثالثة.
++nonsense|كلام فارغ
++equally|بالتساوي
++soil|تربة
++lightning|برق
++thunder|رعد
+@r-b1-08|B1|My First Year Without a Car|عامي الأول بلا سيارة|everyday life
+P: I didn't sell my car to save the planet. I sold it because the repair would have cost more than the car. I told everyone it was an experiment. In fact, I had no money.
+A: لم أبع سيارتي لأنقذ الكوكب، بل لأن إصلاحها كان سيكلف أكثر من ثمنها. قلت للجميع إنها تجربة. والحقيقة أنه لم يكن معي مال.
+P: The first month was terrible. I missed buses, I got wet, and I arrived everywhere either too early or with an apology. I also discovered that I had been driving to a gym in order to walk on a machine.
+A: كان الشهر الأول فظيعًا. فاتتني حافلات، وابتللت، وكنت أصل إلى كل مكان إما مبكرًا جدًا أو معتذرًا. واكتشفت أيضًا أنني كنت أقود سيارتي إلى نادٍ رياضي لأمشي على آلة.
+P: By the fourth month I had learned a few things. A bus that comes every ten minutes changes your life; a bus that comes every hour changes your mood. Heavy shopping is easier on Tuesday, when the market delivers. And distances are shorter than we think: the hospital, which I had always driven to, was a pleasant twenty-minute walk.
+A: بحلول الشهر الرابع كنت قد تعلمت أشياء. حافلة كل عشر دقائق تغير حياتك، وحافلة كل ساعة تغير مزاجك. والتسوق الثقيل أسهل يوم الثلاثاء حين يوصّل السوق الطلبات. والمسافات أقصر مما نظن: فالمستشفى الذي كنت أذهب إليه بالسيارة دائمًا كان على بعد عشرين دقيقة ممتعة مشيًا.
+P: I won't pretend it was perfect. Visiting my parents in the village takes half a day, and twice I had to ask a friend to take me to the airport at four in the morning. People with small children, or with jobs outside the city, may not have a choice.
+A: لن أدّعي أن الأمر كان مثاليًا. فزيارة والديّ في القرية تستغرق نصف يوم، واضطررت مرتين أن أطلب من صديق أن يوصلني إلى المطار في الرابعة فجرًا. ومن عندهم أطفال صغار أو أعمال خارج المدينة قد لا يملكون الخيار.
+P: Now I have enough money to buy another car. I've been looking at them for two months. I keep finding something wrong with each one, and I'm beginning to suspect that the problem isn't the cars.
+A: الآن معي مال يكفي لشراء سيارة أخرى. أنظر إلى السيارات منذ شهرين. وفي كل مرة أجد عيبًا في السيارة، وبدأت أشك في أن المشكلة ليست في السيارات.
+?infer|What does the last sentence suggest?|He doesn't really want a car now|Modern cars are badly made|He can't choose a color|اعتاد الحياة بلا سيارة.
+?infer|Why does he mention the gym?|To laugh at his old habit|To recommend it|To explain why he was wet|كان يقود لكي يمشي!
+?tone|How does the writer talk about his reasons?|Honestly, against himself|Proudly, as a hero|Bitterly, against the bus company|يعترف بأنه لم يكن معه مال.
+?detail|What did the car repair cost?|More than the car|As much as a bus ticket|Less than he expected|كان سيكلف أكثر من ثمنها.
+?purpose|Why does he include the fourth paragraph?|To be fair about the difficulties|To complain about his friend|To describe the village|إنصاف: الأمر لا يناسب الجميع.
++experiment|تجربة
++in fact|في الحقيقة
++mood|مزاج
++pretend|يدّعي
++delivers|يوصّل
+@r-b1-09|B1|Notice to All Residents|إعلان إلى جميع السكان|everyday English
+P: Dear residents, From Monday 4 to Friday 8 November, the main water pipe in our building will be replaced. The work is necessary: the old pipe is forty years old and has leaked three times since January.
+A: السكان الأعزاء، من الاثنين 4 إلى الجمعة 8 نوفمبر سيُستبدل أنبوب المياه الرئيسي في مبنانا. العمل ضروري، فعمر الأنبوب القديم أربعون عامًا، وقد تسرب منه الماء ثلاث مرات منذ يناير.
+P: Water will be turned off every day between nine and three. If you are at home during these hours, please fill some bottles in the morning. After three, let the cold tap run for two minutes before you drink. The water may look brown at first; this is harmless, but please don't wash white clothes that day.
+A: سيُقطع الماء كل يوم بين التاسعة والثالثة. إن كنتم في البيت في هذه الساعات فاملؤوا بعض الزجاجات صباحًا. وبعد الثالثة اتركوا صنبور الماء البارد يجري دقيقتين قبل الشرب. قد يبدو الماء بنيًا في البداية، وهذا غير ضار، لكن لا تغسلوا الملابس البيضاء في ذلك اليوم.
+P: The workers need to enter apartments on the left side of the building (numbers ending in 1 or 3) on Wednesday morning. If you can't be there, leave a key with Ms. Haddad in number 2. She will stay with the workers the whole time.
+A: يحتاج العمال إلى دخول الشقق في الجهة اليسرى من المبنى (الأرقام المنتهية بـ 1 أو 3) صباح الأربعاء. إن لم تستطيعوا الحضور فاتركوا مفتاحًا عند السيدة حداد في الشقة رقم 2، وستبقى مع العمال طوال الوقت.
+P: The elevator will work normally, but its door will be noisy on Tuesday. If anyone in your home sleeps during the day, works nights, or needs water for medical equipment, call me before Sunday, and we will find a solution. Tomas Reyes, building manager, 555-0170. A large-print copy and an audio version of this notice are available at the entrance.
+A: سيعمل المصعد بصورة عادية، لكن بابه سيكون مزعجًا يوم الثلاثاء. إن كان في بيتكم من ينام نهارًا أو يعمل ليلًا أو يحتاج إلى الماء لجهاز طبي، فاتصلوا بي قبل يوم الأحد وسنجد حلًا. توماس رييس، مدير المبنى، 0170-555. توجد عند المدخل نسخة بحروف كبيرة وأخرى صوتية من هذا الإعلان.
+?infer|You live in apartment 21 and work on Wednesday. What should you do?|Give Ms. Haddad a key|Fill some bottles|Call the workers|ينتهي الرقم بـ 1، فالعمال سيدخلون.
+?infer|Someone in the building uses a medical machine with water. When should they call?|Before Sunday|On Wednesday|After three o'clock|قبل بدء العمل.
+?word|"Harmless" means that the water ____.|won't hurt you|tastes good|is very cold|غير ضار.
+?detail|Why is the pipe being replaced?|It is old and leaks|It is too small now|It makes noise|تسرب ثلاث مرات.
+?purpose|Why does the notice say Ms. Haddad will stay with the workers?|So people feel safe leaving a key|So she can learn to repair the pipe|So the workers can rest|ليطمئن السكان.
++residents|سكان
++leaked|تسرّب
++necessary|ضروري
++equipment|معدات
++entrance|مدخل
+@r-b1-10|B1|The Word That Isn't There|الكلمة غير الموجودة|everyday English
+P: Every language has holes. English has no single word for the day after tomorrow, while German and Japanese, among others, do. English speakers just say four words and don't feel that anything is missing.
+A: في كل لغة ثقوب. فليس في الإنجليزية كلمة واحدة بمعنى «بعد غد»، بينما توجد في الألمانية واليابانية وغيرهما. ومتحدثو الإنجليزية يقولون أربع كلمات ولا يشعرون بأن شيئًا ينقصهم.
+P: Learners notice the holes first. My student Hala wanted to tell an English friend "na'iman," the thing you say to someone who has just had a shower or a haircut. She asked me for the translation. I thought about it for a week. There isn't one. You can say "nice haircut," but that is about the hair. "Na'iman" is about the person.
+A: المتعلمون أول من ينتبه إلى الثقوب. أرادت طالبتي هالة أن تقول لصديقة إنجليزية «نعيمًا»، وهي ما نقوله لمن استحم أو حلق للتو. سألتني عن الترجمة، ففكرت أسبوعًا. لا توجد. يمكنك أن تقول nice haircut، لكن هذا عن الشعر، أما «نعيمًا» فعن الشخص.
+P: So what do you do when there is no word? You have three choices. You can explain: "In my language we wish you comfort after a bath." You can stay silent, which is what the English do. Or you can do what Hala did. She said the word in Arabic, smiled, and let her friend ask.
+A: فماذا تفعل حين لا توجد كلمة؟ أمامك ثلاثة خيارات. يمكنك أن تشرح: «في لغتي نتمنى لك الراحة بعد الحمام». ويمكنك أن تسكت، وهذا ما يفعله الإنجليز. أو تفعل ما فعلته هالة: قالت الكلمة بالعربية وابتسمت وتركت صديقتها تسأل.
+P: Now there is an office in Manchester where people say "na'iman" to each other after lunchtime haircuts. Most of them pronounce it badly. The hole, however, is a little smaller.
+A: والآن يوجد مكتب في مانشستر يقول فيه الناس بعضهم لبعض «نعيمًا» بعد حلاقة وقت الغداء. معظمهم ينطقها نطقًا سيئًا. لكن الثقب صار أصغر قليلًا.
+?word|In this text, a "hole" in a language is ____.|an idea without its own word|a grammar mistake|a word that is hard to say|فكرة لا كلمة لها.
+?infer|What happened after Hala used the Arabic word?|Her colleagues started to use it|Her friend was deeply offended|She stopped speaking Arabic|انتشرت في المكتب.
+?infer|Why isn't "nice haircut" a good translation?|It talks about the hair only|It is too long|It is impolite|نعيمًا موجهة إلى الشخص.
+?main|What does the writer suggest?|You can share words that don't translate|Learners should avoid their own language|English is better than Arabic|شارك الكلمة ولا تخفها.
+?tone|"Most of them pronounce it badly" is said ____.|with affection|with anger|with fear|ملاحظة ودودة.
++missing|ناقص
++notice|ينتبه إلى
++wish|يتمنى
++pronounce|ينطق
++however|لكن
+@r-b1-11|B1|The Night Shift at the Zoo|المناوبة الليلية في حديقة الحيوان|places heard and felt
+P: The visitors leave at six, and the real day begins. Dorota has worked nights at the zoo for eight years, and she knows the animals mostly by sound. She carries a flashlight, but she rarely turns it on, because light upsets them.
+A: يغادر الزوار في السادسة، فيبدأ اليوم الحقيقي. تعمل دوروتا ليلًا في حديقة الحيوان منذ ثماني سنوات، وتعرف الحيوانات بالصوت غالبًا. تحمل مصباحًا، لكنها نادرًا ما تشعله، لأن الضوء يزعجها.
+P: The elephants are first. When everything is fine, they make a sound so low that you feel it in your chest more than you hear it. The monkeys argue about beds until nine. At eleven the wolves start, one voice, then another, and the hair stands up on her neck every single time.
+A: الفيلة أولًا. حين يكون كل شيء على ما يرام تصدر صوتًا منخفضًا جدًا تشعر به في صدرك أكثر مما تسمعه. وتتجادل القرود على أماكن النوم حتى التاسعة. وفي الحادية عشرة تبدأ الذئاب، صوت ثم آخر، فيقف شعر رقبتها في كل مرة.
+P: "People think that noise means trouble," she says. "Here it's the opposite. I worry when somebody is quiet." One night last March the old giraffe made no sound at all. Giraffes are quiet animals anyway, so nobody else would have noticed, but Dorota missed the soft noise of chewing. She called the vet at two in the morning. By sunrise the giraffe was standing again.
+A: تقول: «يظن الناس أن الضجيج يعني مشكلة. هنا العكس. أنا أقلق حين يسكت أحد». ذات ليلة في مارس الماضي لم تصدر الزرافة العجوز أي صوت. الزرافات هادئة أصلًا، فما كان أحد غيرها لينتبه، لكن دوروتا افتقدت صوت المضغ الخافت. اتصلت بالطبيب البيطري في الثانية فجرًا. وعند الشروق كانت الزرافة واقفة من جديد.
+P: At half past five the birds take over, and there is no point in talking. Dorota drinks the last of her tea by the gate and listens to the whole zoo waking up. Then she goes home to a building full of people, where, she says, she can't sleep for the noise.
+A: في الخامسة والنصف تتولى الطيور الأمر، ولا فائدة من الكلام. تشرب دوروتا آخر شايها عند البوابة وتستمع إلى الحديقة كلها وهي تصحو. ثم تعود إلى بيتها في مبنى مليء بالناس، حيث تقول إنها لا تستطيع أن تنام من الضجيج.
+?infer|Why did Dorota call the vet?|She didn't hear the giraffe eating|The giraffe was crying|The wolves were too loud|افتقدت صوت المضغ.
+?infer|What is surprising about the ending?|People keep her awake, not animals|She doesn't like tea|She sleeps at the zoo|تنام بصعوبة بسبب البشر.
+?word|When the birds "take over," they ____.|become the loudest|fly away|attack the others|يصير صوتهم هو الغالب.
+?detail|Why does she rarely use her flashlight?|It disturbs the animals|It is broken|She is afraid of the dark|الضوء يزعجها.
+?main|Dorota's skill is that she ____.|listens for what is missing|trains wild animals|walks without getting tired|تنتبه إلى الصوت الغائب.
++rarely|نادرًا
++upsets|يزعج
++the opposite|العكس
++chewing|المضغ
++vet|طبيب بيطري
+@r-b1-12|B1|Three Small Lies in Advertising|ثلاث حيل صغيرة في الإعلانات|everyday life
+P: Advertisements are not allowed to lie, at least in most countries. So the clever ones don't lie. They help you to lie to yourself. Here are three examples from my kitchen.
+A: لا يُسمح للإعلانات بالكذب، في معظم البلدان على الأقل. لذلك لا تكذب الإعلانات الذكية، بل تساعدك على أن تكذب على نفسك. إليك ثلاثة أمثلة من مطبخي.
+P: The first is on a box of cookies: "Now with 30% less sugar." Less than what? In small letters it says "than our previous recipe," which was mostly sugar. A smaller number is not always a small number.
+A: الأول على علبة بسكويت: «الآن بسكر أقل بنسبة 30%». أقل من ماذا؟ مكتوب بحروف صغيرة «من وصفتنا السابقة»، التي كان معظمها سكرًا. الرقم الأصغر ليس دائمًا رقمًا صغيرًا.
+P: The second is on a bottle of cooking oil: "Contains no cholesterol." This is perfectly true. It is also true of every other plant oil on the shelf, because cholesterol comes from animals. The bottle is proud of something that it could never have.
+A: والثاني على زجاجة زيت طبخ: «خالٍ من الكوليسترول». وهذا صحيح تمامًا. لكنه صحيح عن كل زيت نباتي آخر على الرف، لأن الكوليسترول مصدره الحيوان. فالزجاجة تفخر بشيء لا يمكن أن يكون فيها أصلًا.
+P: The third is my favorite. A pan promises to last "up to ten years." A pan that breaks after a week also keeps this promise. "Up to" means "not more than," and it says nothing about the least you will get.
+A: والثالث هو المفضل عندي. مقلاة تعد بأن تدوم «حتى عشر سنوات». المقلاة التي تنكسر بعد أسبوع تفي بهذا الوعد أيضًا! فعبارة up to تعني «لا أكثر من»، ولا تقول شيئًا عن أقل ما ستحصل عليه.
+P: I still buy the cookies. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?
+A: ما زلت أشتري البسكويت. لكن قبل أن أصدق جملة على علبة أسألها سؤالين قصيرين: مقارنة بماذا؟ ومن غيرك يستطيع أن يقول الشيء نفسه؟
+?infer|"Up to 50% off" in a shop means some things may ____.|cost only 5% less|be free|cost more than half|حد أعلى لا حد أدنى.
+?infer|Which question fits the oil bottle best?|Who else could say the same?|Compared with what?|How long will it last?|كل الزيوت النباتية تستطيع أن تقوله.
+?word|"Previous" means the one ____.|before this one|with more letters|from another company|السابق.
+?main|The writer believes that ____.|true sentences can still mislead|all advertisements lie|cookies should be banned|الجملة الصحيحة قد تضلل.
+?detail|Where does cholesterol come from?|Animals|Plants|Pans|في الفقرة الثالثة.
++previous|سابق
++contains|يحتوي على
++promises|يعد
++compared with|مقارنة بـ
++at least|على الأقل
+@r-b1-13|B1|The Teacher Who Made Mistakes|المعلم الذي يخطئ|short human stories
+P: Mr. Aslan was the only teacher in our school who made mistakes. He made them every day, on the board, in front of everyone. "Seven times eight is fifty-four," he wrote, and then he waited.
+A: كان السيد أصلان المعلم الوحيد في مدرستنا الذي يخطئ. كان يخطئ كل يوم على السبورة أمام الجميع. كتب: «سبعة في ثمانية تساوي أربعة وخمسين»، ثم انتظر.
+P: At first nobody said anything. We thought that he was tired, or old. Then a girl called Mina put up her hand. "It's fifty-six, sir." He looked at the board for a long time. "How do you know?" he asked. She explained. He thanked her and corrected it.
+A: في البداية لم يقل أحد شيئًا. ظننا أنه متعب أو كبير في السن. ثم رفعت بنت اسمها مينا يدها: «إنها ستة وخمسون يا أستاذ». نظر إلى السبورة طويلًا وسأل: «كيف عرفتِ؟» فشرحت. شكرها وصحح الرقم.
+P: After that we watched him like cats. We checked every date, every spelling, every sum. Sometimes there was a mistake, and sometimes there wasn't, and he always asked the same question: how do you know? It wasn't enough to say that the book said so.
+A: بعد ذلك صرنا نراقبه كالقطط. تحققنا من كل تاريخ وكل تهجئة وكل عملية جمع. أحيانًا يكون هناك خطأ وأحيانًا لا، وكان يسأل دائمًا السؤال نفسه: كيف عرفتم؟ ولم يكن يكفي أن نقول إن الكتاب ذكر ذلك.
+P: In June, on the last day, Mina asked him if he had done it on purpose. He seemed surprised. "Done what?" he said.
+A: في يونيو، في اليوم الأخير، سألته مينا إن كان يفعل ذلك عمدًا. بدا مندهشًا وقال: «أفعل ماذا؟»
+P: Mina is a judge now. She says that she still doesn't know the answer, and that this was probably the last lesson.
+A: مينا قاضية الآن. تقول إنها ما زالت لا تعرف الجواب، وإن هذا على الأرجح كان الدرس الأخير.
+?infer|What did the mistakes teach the students?|To check and to explain|To be afraid of numbers|To laugh at teachers|يتحققون ويثبتون.
+?infer|Why is a judge a good job for Mina in this story?|She learned to ask for proof|She was good at sums|She liked the board|كيف عرفتِ؟ سؤال القاضي.
+?word|"We watched him like cats" means very ____.|carefully|lazily|loudly|بانتباه شديد.
+?tone|"Done what?" is probably ____.|playful|rude|sad|يترك الأمر لغزًا.
+?detail|What answer did he not accept?|"The book says so."|"It's fifty-six."|"I don't know."|لا يكفي أن الكتاب ذكره.
++corrected|صحّح
++explained|شرح
++surprised|مندهش
++judge|قاضٍ
++on purpose|عمدًا
+@r-b1-14|B1|Eating with Strangers|الأكل مع الغرباء|everyday life
+P: Every Thursday at one o'clock, a long table appears outside the old post office in our town. There are twenty chairs. There is no menu, no price, and no host. The only rule is written on a card: you may not sit next to someone you know.
+A: كل خميس في الواحدة تظهر طاولة طويلة أمام مكتب البريد القديم في بلدتنا. عليها عشرون كرسيًا. لا قائمة طعام ولا سعر ولا مضيف. والقاعدة الوحيدة مكتوبة على بطاقة: لا تجلس بجانب شخص تعرفه.
+P: I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his potato chips. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.
+A: وجدت الفكرة سخيفة، فذهبت طبعًا. كان على يساري رجل يصلح آلات الأرغن في الكنائس، وعلى يميني مراهق جاء بالخطأ ومنعه أدبه من المغادرة. تقاسمنا أرزي ورقائقه. وبعد عشر دقائق عن الطقس سأل رجل الأرغن الفتى ممَّ يخاف، فأخبره الفتى، وفاجأنا جميعًا.
+P: I have been eleven times now. Not every lunch is like that. Once I spent an hour with a man who described his roof. But I've noticed that people tell strangers things they don't tell their friends, perhaps because a stranger has no old picture of you to protect.
+A: ذهبت حتى الآن إحدى عشرة مرة. ليس كل غداء كذلك. مرة قضيت ساعة مع رجل يصف سقف بيته. لكنني لاحظت أن الناس يخبرون الغرباء بأشياء لا يخبرون بها أصدقاءهم، ربما لأن الغريب لا يملك عنك صورة قديمة عليك أن تحميها.
+P: The table has one weakness. After a year of Thursdays, many of us know each other, and the rule is getting difficult to follow. Last week a woman suggested a second table, in the next town.
+A: للطاولة نقطة ضعف واحدة. فبعد عام من أيام الخميس صار كثيرون منا يعرف بعضهم بعضًا، وصارت القاعدة صعبة التطبيق. وفي الأسبوع الماضي اقترحت امرأة طاولة ثانية في البلدة المجاورة.
+?infer|Why is the rule getting difficult to follow?|The strangers have become friends|There are not enough chairs|Nobody comes anymore|بعد عام صاروا معارف.
+?infer|"I found the idea ridiculous, so of course I went" shows that the writer is ____.|curious|careless|hungry|دفعها الفضول.
+?infer|According to the writer, why do people open up to strangers?|A stranger doesn't expect anything|Strangers usually give better advice|Friends don't listen|لا صورة قديمة نحميها.
+?detail|What did the teenager bring?|Potato chips|A bowl of rice|A card|تقاسمنا أرزي ورقائقه.
+?word|A "host" is the person who ____.|invites and welcomes guests|pays for the chairs|writes the menu|المضيف.
++ridiculous|سخيف
++strangers|غرباء
++weakness|نقطة ضعف
++to everyone's surprise|فاجأ الجميع
++suggested|اقترح
+@r-b1-15|B1|What Your Handwriting Doesn't Say|ما لا يقوله خطك|how things work
+P: You have probably seen a book or a website which explains that people with large handwriting love attention, and that people who press hard on the paper are full of anger. It is an attractive idea. Your secrets are in your shopping list!
+A: لعلك رأيت كتابًا أو موقعًا يشرح أن أصحاب الخط الكبير يحبون الاهتمام، وأن من يضغط بقوة على الورق مليء بالغضب. فكرة جذابة: أسرارك في قائمة مشترياتك!
+P: Unfortunately, when researchers have tested it, the idea has not done well. In one kind of test, handwriting experts and ordinary people read the same texts and guess the character or the work success of the writers. The experts have generally not been better than the others. And when the texts tell a story about the writer's life, both groups guess better, which suggests that they are reading the words and not the letters.
+A: للأسف، حين اختبر الباحثون الفكرة لم تنجح. في أحد أنواع الاختبار يقرأ خبراء الخط وأشخاص عاديون النصوص نفسها، ويخمنون شخصيات كاتبيها أو نجاحهم في العمل. ولم يكن الخبراء عمومًا أفضل من غيرهم. وحين يحكي النص قصة عن حياة الكاتب يتحسن تخمين الفريقين، وهذا يوحي بأنهم يقرؤون الكلمات لا الحروف.
+P: Handwriting does tell us some things. A specialist can compare two signatures and say whether they were probably written by the same hand. A doctor may notice that a patient's writing is becoming smaller and more shaky. But these are questions about hands, not about souls.
+A: يخبرنا الخط ببعض الأشياء فعلًا. يستطيع المختص أن يقارن توقيعين ويقول هل كتبتهما اليد نفسها على الأرجح. وقد يلاحظ الطبيب أن خط المريض يصغر ويرتجف. لكن هذه أسئلة عن الأيدي لا عن النفوس.
+P: Why do we want to believe the rest? Perhaps because it feels like being read, carefully, by someone. If that is what you want, there is an older method. Write a letter and send it.
+A: فلماذا نريد أن نصدق الباقي؟ ربما لأنه يشعرنا بأن أحدًا يقرؤنا بعناية. إن كان هذا ما تريده فهناك طريقة أقدم: اكتب رسالة وأرسلها.
+?main|What is the writer's view?|Handwriting doesn't show character|Doctors shouldn't look at handwriting|Everyone should write by hand|لا يكشف الشخصية.
+?infer|Why did both groups guess better with life stories?|The words gave them information|The letters were larger|They knew the writers|المعنى هو الدليل لا شكل الحروف.
+?infer|"Questions about hands, not about souls" separates ____.|physical facts from character|men from women|writing from drawing|حقيقة جسدية لا حكم على الشخصية.
+?word|"Shaky" writing is ____.|not steady|very fast|easy to read|مرتجف.
+?tone|The ending is ____.|warm advice|a scientific result|a complaint|نصيحة دافئة.
++attractive|جذاب
++ordinary people|أشخاص عاديون
++signatures|توقيعات
++compare|يقارن
++generally|عمومًا
+@r-b1-16|B1|The Bridge That Hums|الجسر الذي يهمهم|short human stories
+P: Two years ago our city opened a new footbridge over the river. It is thin, white, and very elegant. On windy days it also hums. The note is long and low, and when the wind is strong you can hear it two streets away.
+A: افتتحت مدينتنا قبل سنتين جسرًا جديدًا للمشاة فوق النهر. هو رفيع وأبيض وأنيق جدًا. وفي الأيام العاصفة يهمهم أيضًا. النغمة طويلة منخفضة، وحين تشتد الريح يمكنك أن تسمعها على بعد شارعين.
+P: The newspaper received ninety letters in a week. Someone said that it was like living inside a bottle. The engineers were embarrassed. They explained that wind passing the thin metal bars makes them vibrate, that the bridge was completely safe, and that the noise could be stopped by adding small pieces of rubber.
+A: تلقت الصحيفة تسعين رسالة في أسبوع. قال أحدهم إن الأمر كالعيش داخل زجاجة. شعر المهندسون بالحرج، وشرحوا أن الريح التي تمر بالقضبان المعدنية الرفيعة تجعلها تهتز، وأن الجسر آمن تمامًا، وأنه يمكن إيقاف الصوت بإضافة قطع صغيرة من المطاط.
+P: Then an unexpected letter arrived. It came from the school for blind children on the east bank. The students had been using the hum to find the bridge. On windy days, they wrote, it was the only thing in the city that called them instead of waiting to be found.
+A: ثم وصلت رسالة غير متوقعة، من مدرسة الأطفال المكفوفين على الضفة الشرقية. كان الطلاب يستعملون الهمهمة ليجدوا الجسر. وكتبوا أنه في الأيام العاصفة هو الشيء الوحيد في المدينة الذي يناديهم، بدل أن ينتظر أن يجدوه.
+P: The city didn't know what to do, so it did something sensible: it invited everybody to one room. Now most of the bars have rubber, and the bridge is quiet at night. One bar at each end has been left as it was, tuned by a man who makes flutes. It sings softly, just loudly enough for someone who is listening.
+A: لم تعرف المدينة ماذا تفعل، ففعلت شيئًا حكيمًا: دعت الجميع إلى غرفة واحدة. والآن على معظم القضبان مطاط، والجسر هادئ ليلًا. وتُرك قضيب واحد عند كل طرف كما كان، بعد أن ضبط نغمته رجل يصنع النايات. وهو يغني بصوت خافت، يكفي بالضبط لمن يستمع.
+?infer|Why did the students like the noise?|It told them where the bridge was|It sounded just like a flute|It kept cars away|يناديهم فيجدونه.
+?infer|What made the solution possible?|Listening to both sides|Building a second bridge|Closing the school|دُعي الجميع إلى غرفة واحدة.
+?word|When something "vibrates," it ____.|shakes quickly|becomes warm|falls very slowly|يهتز.
+?detail|What stops the noise?|Rubber|Paint|Water|قطع مطاط صغيرة.
+?main|The story shows that ____.|a problem for one person may help another|engineers should write more letters|bridges must be silent|عيب عند بعض الناس نفع لغيرهم.
++elegant|أنيق
++embarrassed|محرج
++unexpected|غير متوقع
++sensible|حكيم
++rubber|مطاط

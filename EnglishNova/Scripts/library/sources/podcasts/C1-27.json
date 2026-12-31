@@ -1,0 +1,159 @@
+{
+ "doc": {
+  "title": "The Street That Isn't There",
+  "titleAr": "الشارع غير الموجود",
+  "lines": [
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "I'd like you to imagine a map the size of the city it describes. Every brick is on it, and every weed.",
+    "ar": "أود أن تتخيلوا خريطة بحجم المدينة التي تصفها. عليها كل طوبة وكل عشبة."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "It would be perfectly accurate, and you could use it only for keeping the rain off.",
+    "ar": "ستكون دقيقة تمامًا، ولن تنفعكم إلا في اتقاء المطر."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "To make a map, then, is to leave things out. The interesting question is who does the leaving.",
+    "ar": "فصنع الخريطة إذن هو ترك الأشياء. والسؤال المثير هو: من الذي يترك؟"
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "Take the plan of the underground railway on your phone. The stations are evenly spaced, and the lines run beautifully straight.",
+    "ar": "خذوا مخطط قطار الأنفاق في هواتفكم. المحطات متساوية البعد، والخطوط مستقيمة استقامة جميلة."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "In reality some of those stations are a short walk apart, and visitors regularly change trains twice to travel three hundred meters.",
+    "ar": "وفي الواقع بعض تلك المحطات لا يفصل بينها سوى مشي قصير، والزوار يبدلون القطار مرتين بانتظام ليقطعوا ثلاثمئة متر."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "The map isn't lying to them. It answers the question \"Where do I change?\" and stays silent on \"Should I walk?\"",
+    "ar": "الخريطة لا تكذب عليهم. إنها تجيب عن سؤال «أين أبدل؟» وتسكت عن سؤال «هل أمشي؟»."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "Some omissions are less innocent. There are settlements housing many thousands of people that appear, on official plans, as an empty gray area.",
+    "ar": "وبعض الحذف أقل براءة. هناك تجمعات يسكنها آلاف كثيرة من الناس تظهر على المخططات الرسمية مساحة رمادية فارغة."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "If your street has no name on the map, the ambulance has nowhere to be sent.",
+    "ar": "إن لم يكن لشارعك اسم على الخريطة فلا مكان تُرسل إليه سيارة الإسعاف."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "Occasionally, the opposite happens. Mapmakers have been known to invent a street, a small one that harms nobody.",
+    "ar": "وأحيانًا يحدث العكس. عُرف عن صانعي الخرائط أنهم يخترعون شارعًا صغيرًا لا يضر أحدًا."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "They did it to catch thieves. If your invented street turned up on a rival's map, you knew that he had copied yours.",
+    "ar": "فعلوا ذلك ليمسكوا باللصوص. إن ظهر شارعك المخترع على خريطة منافسك عرفت أنه نسخ خريطتك."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "My own favorite map was drawn for me by a student who has been blind since birth.",
+    "ar": "أما خريطتي المفضلة فرسمها لي طالب كفيف منذ ولادته."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "It showed our campus, and there were no buildings on it. There was gravel, then grass, then a warm wind from a kitchen, then an echo.",
+    "ar": "كانت تصور حرم جامعتنا، ولم يكن عليها أي مبنى. كان فيها حصى ثم عشب ثم ريح دافئة من مطبخ ثم صدى."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "I followed it with my eyes shut, and I arrived. Then I opened them, and realized that I'd never noticed the kitchen.",
+    "ar": "تبعتها وعيناي مغمضتان ووصلت. ثم فتحتهما وأدركت أنني لم ألاحظ المطبخ قط."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "So here is your assignment. Draw the way from your bed to this room for a person who isn't you.",
+    "ar": "هذا واجبكم إذن. ارسموا الطريق من سريركم إلى هذه القاعة لشخص غيركم."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "You'll be marked on what you leave out, and on whether you can tell me why.",
+    "ar": "ستُقيَّمون على ما تتركونه، وعلى قدرتكم على إخباري بالسبب."
+   },
+   {
+    "speaker": "Lecturer",
+    "voice": "uk-female",
+    "text": "And if anyone hands in a map of the entire city, I shall assume that it's raining.",
+    "ar": "وإن سلّمني أحد خريطة للمدينة كلها فسأفترض أن المطر ينهمر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the lecturer's central claim?",
+    "choices": [
+     "Every map is a choice about what to omit.",
+     "Modern maps are more honest than old ones.",
+     "A good map must show every detail."
+    ],
+    "answer": "Every map is a choice about what to omit.",
+    "why": "صنع الخريطة هو ترك الأشياء."
+   },
+   {
+    "q": "Why did some mapmakers invent streets?",
+    "choices": [
+     "to prove that others had copied their work",
+     "to make a dull district look attractive",
+     "to confuse the armies of their enemies"
+    ],
+    "answer": "to prove that others had copied their work",
+    "why": "إن ظهر الشارع المخترع عند المنافس فقد نسخ."
+   },
+   {
+    "q": "What did the blind student's map teach her?",
+    "choices": [
+     "There are other valid ways to know a place.",
+     "Campus buildings are poorly designed.",
+     "Sighted people walk faster than others."
+    ],
+    "answer": "There are other valid ways to know a place.",
+    "why": "حصى وعشب وريح دافئة وصدى، ووصلت بها."
+   }
+  ],
+  "words": [
+   {
+    "en": "accurate",
+    "ar": "دقيق"
+   },
+   {
+    "en": "evenly spaced",
+    "ar": "متساوية البعد"
+   },
+   {
+    "en": "settlements",
+    "ar": "تجمعات سكنية"
+   },
+   {
+    "en": "occasionally",
+    "ar": "أحيانًا"
+   },
+   {
+    "en": "gravel",
+    "ar": "حصى"
+   }
+  ]
+ },
+ "log": []
+}

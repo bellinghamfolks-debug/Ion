@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "The Museum in Your Hands",
+  "titleAr": "المتحف بين يديك",
+  "lines": [
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "Welcome to the touch tour. Everything you'll hold today is real, except one thing.",
+    "ar": "أهلًا بكم في جولة اللمس. كل ما ستمسكونه اليوم حقيقي، إلا شيئًا واحدًا."
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "I'm not going to tell you which one until the end.",
+    "ar": "لن أخبركم أيها هو إلا في النهاية."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "That's not fair!",
+    "ar": "هذا ليس عدلًا!"
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "Start with this. It's a Roman oil lamp. Can you feel the mark near the handle?",
+    "ar": "ابدأ بهذا. إنه مصباح زيت روماني. هل تشعر بالأثر قرب المقبض؟"
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "Like a small hollow. My thumb fits in it.",
+    "ar": "كأنه تجويف صغير. إبهامي يناسبه."
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "That's the potter's thumb. He pressed it there almost two thousand years ago.",
+    "ar": "هذا إبهام صانع الفخار. ضغطه هنا قبل ألفي عام تقريبًا."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "So we're almost shaking hands.",
+    "ar": "فكأننا نتصافح."
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "That's exactly how I think of it. Now, this coin. Be gentle.",
+    "ar": "هذا بالضبط ما أراه. والآن هذه العملة. كن لطيفًا معها."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "It's very light, and the edge is perfect. Too perfect, maybe?",
+    "ar": "خفيفة جدًا وحافتها كاملة. ربما أكمل مما ينبغي؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "Go on.",
+    "ar": "تابع."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "Old coins were made by hand. This one feels like a machine made it.",
+    "ar": "كانت العملات القديمة تُصنع باليد. هذه كأن آلة صنعتها."
+   },
+   {
+    "speaker": "G",
+    "voice": "us-female",
+    "text": "Well, there goes my surprise.",
+    "ar": "حسنًا، ضاعت مفاجأتي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the coin?",
+    "choices": [
+     "The one modern copy",
+     "The oldest object",
+     "A gift for visitors"
+    ],
+    "answer": "The one modern copy",
+    "why": "كشفت حافتها الكاملة أنها نسخة."
+   },
+   {
+    "q": "What does he mean by \"almost shaking hands\"?",
+    "choices": [
+     "He feels close to the man who made it",
+     "He wants to thank the guide",
+     "The lamp looks like a hand"
+    ],
+    "answer": "He feels close to the man who made it",
+    "why": "إبهامه في مكان إبهام الصانع."
+   },
+   {
+    "q": "What gave the coin away?",
+    "choices": [
+     "Its edge and its weight",
+     "Its strange smell of oil",
+     "The date on it"
+    ],
+    "answer": "Its edge and its weight",
+    "why": "خفيفة وحافتها كاملة."
+   },
+   {
+    "q": "What does \"there goes my surprise\" mean?",
+    "choices": [
+     "You have already guessed it",
+     "The surprise is outside",
+     "I forgot the surprise"
+    ],
+    "answer": "You have already guessed it",
+    "why": "عرفتَ السر قبل النهاية."
+   }
+  ],
+  "words": [
+   {
+    "en": "except",
+    "ar": "إلا"
+   },
+   {
+    "en": "hollow",
+    "ar": "تجويف"
+   },
+   {
+    "en": "pressed",
+    "ar": "ضغط"
+   },
+   {
+    "en": "gentle",
+    "ar": "لطيف"
+   },
+   {
+    "en": "edge",
+    "ar": "حافة"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

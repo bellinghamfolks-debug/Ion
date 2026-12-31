@@ -1,0 +1,228 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Plans and changes",
+  "titleAr": "الخطط وتغييرها",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا ستفعل هذا المساء؟",
+    "given": "",
+    "answers": [
+     "What are you doing this evening?",
+     "What are you going to do this evening?",
+     "What are you doing tonight?",
+     "What are you going to do tonight?"
+    ],
+    "why": "خطة بـ ing أو going to."
+   },
+   {
+    "kind": "say",
+    "ask": "اقترح على صديقك أن تأكلا في الخارج وابدأ بـ How about",
+    "given": "",
+    "answers": [
+     "How about eating out?",
+     "How about eating out tonight?",
+     "How about going out to eat?",
+     "How about going out for dinner?"
+    ],
+    "why": "about ثم ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm going to the cinema if it will rain.",
+    "answers": [
+     "I'm going to the cinema if it rains."
+    ],
+    "why": "مضارع بعد if."
+   },
+   {
+    "kind": "re",
+    "ask": "قررت الآن أن تشتري الحليب. أضف جملتك بـ I'll",
+    "given": "There's no milk.",
+    "answers": [
+     "I'll go and buy some.",
+     "I'll get some.",
+     "I'll buy some.",
+     "I'll go and get some.",
+     "There's no milk. I'll go and buy some.",
+     "There's no milk. I'll buy some."
+    ],
+    "why": "قرار لحظي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm looking ____ to the holiday.",
+    "answers": [
+     "forward"
+    ],
+    "why": "أتطلع إلى: look forward to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أستطيع يوم الخميس، ولكنني متفرغ يوم الجمعة.",
+    "given": "",
+    "answers": [
+     "I can't on Thursday, but I'm free on Friday.",
+     "I can't make it on Thursday, but I'm free on Friday.",
+     "I can't do Thursday, but I'm free on Friday.",
+     "I'm not free on Thursday, but I'm free on Friday.",
+     "I can't come on Thursday, but I'm free on Friday."
+    ],
+    "why": "اعتذار وبديل."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: Shall we meet at six? السادسة مبكرة عليك. اقترح السابعة",
+    "given": "",
+    "answers": [
+     "Six is too early. How about seven?",
+     "That's too early. How about seven?",
+     "Could we meet at seven?",
+     "Can we meet at seven?",
+     "Can we make it seven?",
+     "Six is too early for me. How about seven?",
+     "That's a bit early. How about seven?"
+    ],
+    "why": "رفض مع بديل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We are planning visit Turkey.",
+    "answers": [
+     "We are planning to visit Turkey.",
+     "We're planning to visit Turkey."
+    ],
+    "why": "بعد plan تأتي to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة cancel",
+    "given": "They ____ the match because of the storm last night.",
+    "answers": [
+     "canceled"
+    ],
+    "why": "ماضٍ."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن عدم التأكد بـ might",
+    "given": "Maybe I'll come.",
+    "answers": [
+     "I might come."
+    ],
+    "why": "might وحدها تكفي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل ما زلنا على موعدنا الليلة؟",
+    "given": "",
+    "answers": [
+     "Are we still on for tonight?",
+     "Are we still meeting tonight?"
+    ],
+    "why": "on بمعنى قائم."
+   },
+   {
+    "kind": "say",
+    "ask": "نسيت موعدك مع صديقك أمس. اعتذر",
+    "given": "",
+    "answers": [
+     "I'm so sorry I forgot.",
+     "I'm so sorry. I forgot.",
+     "I'm so sorry, I forgot.",
+     "I'm really sorry I forgot about yesterday.",
+     "Sorry I forgot about yesterday.",
+     "I'm sorry I forgot about yesterday."
+    ],
+    "why": "اعتراف بلا أعذار."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I will to help you tomorrow.",
+    "answers": [
+     "I will help you tomorrow.",
+     "I'll help you tomorrow."
+    ],
+    "why": "لا to بعد will."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Something came ____, so I can't come.",
+    "answers": [
+     "up"
+    ],
+    "why": "come up طرأ."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال عن النية",
+    "given": "You are going to sell the car.",
+    "answers": [
+     "Are you going to sell the car?"
+    ],
+    "why": "يتقدم are."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: سأخبرك غدًا.",
+    "given": "",
+    "answers": [
+     "I'll let you know tomorrow.",
+     "I'll tell you tomorrow.",
+     "I will let you know tomorrow.",
+     "I will tell you tomorrow."
+    ],
+    "why": "وعد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Let's to meet at the entrance.",
+    "answers": [
+     "Let's meet at the entrance."
+    ],
+    "why": "let's بلا to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We put ____ the picnic until next week.",
+    "answers": [
+     "off"
+    ],
+    "why": "put off أجّل."
+   },
+   {
+    "kind": "say",
+    "ask": "ألغى صديقك اللقاء لأنه مريض. رد بلطف",
+    "given": "",
+    "answers": [
+     "No problem. Get well soon.",
+     "Don't worry. Get well soon.",
+     "That's OK. Get well soon.",
+     "No problem. I hope you feel better soon.",
+     "Don't worry. I hope you feel better soon.",
+     "That's OK. I hope you feel better soon."
+    ],
+    "why": "تخفيف ثم أمنية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ unless",
+    "given": "I'll come. But if I have to work, I won't.",
+    "answers": [
+     "I'll come unless I have to work.",
+     "Unless I have to work, I'll come."
+    ],
+    "why": "unless إلا إذا."
+   }
+  ]
+ },
+ "log": []
+}

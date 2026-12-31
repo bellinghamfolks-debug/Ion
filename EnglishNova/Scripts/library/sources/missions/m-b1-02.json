@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Tell Them What You Do",
+  "titleAr": "اشرح عملك لمن لا يعرفه",
+  "area": "work",
+  "goals": [
+   "اشرح عملك أو دراستك بلا مصطلحات.",
+   "شبّهه بشيء تعرفه.",
+   "احكِ موقفًا صغيرًا حدث لك فيه."
+  ],
+  "phrases": [
+   {
+    "en": "Basically",
+    "ar": "باختصار"
+   },
+   {
+    "en": "It's a bit like",
+    "ar": "يشبه قليلًا"
+   },
+   {
+    "en": "For example",
+    "ar": "مثلًا"
+   },
+   {
+    "en": "The part I enjoy is",
+    "ar": "الجزء الذي أستمتع به هو"
+   }
+  ],
+  "model": [
+   {
+    "en": "Basically, I make sure that a website doesn't confuse people.",
+    "ar": "باختصار، أحرص على ألا يربك موقع الإنترنت الناس."
+   },
+   {
+    "en": "It's a bit like being a host who moves the chairs so that nobody falls over them.",
+    "ar": "يشبه قليلًا مضيفًا يزيح الكراسي كي لا يتعثر بها أحد."
+   },
+   {
+    "en": "For example, last week people couldn't find the button to pay, so they left angry.",
+    "ar": "مثلًا، لم يجد الناس الأسبوع الماضي زر الدفع فغادروا غاضبين."
+   },
+   {
+    "en": "I moved it, and the next day the phone was silent.",
+    "ar": "نقلته، وفي اليوم التالي سكت الهاتف."
+   },
+   {
+    "en": "The part I enjoy is watching somebody use it without asking for help.",
+    "ar": "الجزء الذي أستمتع به هو أن أشاهد أحدًا يستعمله دون أن يطلب مساعدة."
+   }
+  ],
+  "situation": "عمة صديقك، وعمرها ثمانون عامًا، تسألك ماذا تعمل، ولا تعرف شيئًا عن مجالك.",
+  "role": "You are eighty years old and curious. You don't know any technical words. If you hear one, say \"What's that, dear?\"",
+  "opening": {
+   "en": "And what do you do all day, dear?",
+   "ar": "وماذا تفعل طوال اليوم يا عزيزي؟"
+  }
+ },
+ "log": []
+}

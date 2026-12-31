@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A Town Meeting About a Tree",
+  "titleAr": "اجتماع بلدة من أجل شجرة",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "The tree was a plane, about a hundred and forty years old, and it was standing exactly where the new cycle path was supposed to go. The meeting began at seven. By a quarter past, two people had stopped speaking to each other for life.",
+    "ar": "كانت شجرة دلب عمرها نحو مئة وأربعين عامًا، وكانت واقفة تمامًا حيث يُفترض أن يمر مسار الدراجات الجديد. بدأ الاجتماع في السابعة. وعند السابعة والربع كان شخصان قد قررا ألا يكلم أحدهما الآخر مدى الحياة."
+   },
+   {
+    "text": "The arguments were good on both sides, which is what made it unbearable. A doctor said that three cyclists had been injured on that road in two years and that a tree can't be more valuable than a child. A retired gardener said that nobody had proposed exchanging one for the other. A shopkeeper wanted to know who would sweep the leaves, and was ignored, as she had been at every meeting since 2011.",
+    "ar": "كانت الحجج جيدة عند الطرفين، وهذا ما جعل الأمر لا يطاق. قال طبيب إن ثلاثة دراجين أصيبوا في ذلك الطريق خلال سنتين، وإن شجرة لا يمكن أن تكون أغلى من طفل. وقال بستاني متقاعد إن أحدًا لم يقترح مبادلة هذا بتلك. وأرادت صاحبة متجر أن تعرف من سيكنس الأوراق، فتجاهلوها كما فعلوا في كل اجتماع منذ 2011."
+   },
+   {
+    "text": "At nine, when everybody was hoarse, a girl of about sixteen asked to see the map. She looked at it for a moment and put her finger on the parking places opposite the tree. \"What are these for?\" she said. There were six of them. It was explained to her that they were for cars. \"Whose?\" she asked.",
+    "ar": "في التاسعة، وقد بُحّت أصوات الجميع، طلبت فتاة في السادسة عشرة تقريبًا أن ترى الخريطة. نظرت إليها لحظة ثم وضعت إصبعها على مواقف السيارات المقابلة للشجرة وقالت: «لمَ هذه؟» كانت ستة. شُرح لها أنها للسيارات. فسألت: «سيارات من؟»"
+   },
+   {
+    "text": "Nobody answered at once. It turned out that four belonged to people in the room, including the doctor and the gardener. The path could pass on the other side of the road if six cars were kept somewhere else. In two hours of passionate debate about safety and nature, no one had mentioned that there was a third thing on the map, and that it was ours.",
+    "ar": "لم يجب أحد فورًا. تبيّن أن أربعة منها لأشخاص في القاعة، منهم الطبيب والبستاني. كان يمكن للمسار أن يمر في الجانب الآخر من الطريق إذا وُضعت ست سيارات في مكان آخر. وفي ساعتين من النقاش الحار عن السلامة والطبيعة لم يذكر أحد أن على الخريطة شيئًا ثالثًا، وأنه يخصنا نحن."
+   },
+   {
+    "text": "The path was finished in May. The tree is still there, and so are the leaves. I walk to my car now; it takes four minutes, and I complain about it often.",
+    "ar": "اكتمل المسار في مايو. ما زالت الشجرة هناك، وكذلك الأوراق. أمشي الآن إلى سيارتي أربع دقائق، وأشتكي من ذلك كثيرًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why had no one mentioned the parking places?",
+    "choices": [
+     "They were protecting their own interest",
+     "They couldn't find the right map",
+     "They thought the girl would do it"
+    ],
+    "answer": "They were protecting their own interest",
+    "why": "كانت المواقف لهم هم.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the last sentence show about the narrator?",
+    "choices": [
+     "He admits that he isn't a saint",
+     "He is sorry that the tree was saved",
+     "He wants to cut the path"
+    ],
+    "answer": "He admits that he isn't a saint",
+    "why": "يعترف بأنه يشتكي أيضًا.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is the story really about?",
+    "choices": [
+     "What people leave out of a debate",
+     "The right age to cut down a tree",
+     "The dangers of cycling"
+    ],
+    "answer": "What people leave out of a debate",
+    "why": "الخيار الذي سكتوا عنه.",
+    "kind": "main"
+   },
+   {
+    "q": "Someone who is \"hoarse\" has ____.",
+    "choices": [
+     "lost their voice from talking",
+     "fallen asleep in a chair",
+     "become very angry"
+    ],
+    "answer": "lost their voice from talking",
+    "why": "بُحّ صوته.",
+    "kind": "word"
+   },
+   {
+    "q": "\"As she had been at every meeting since 2011\" is ____.",
+    "choices": [
+     "ironic",
+     "admiring",
+     "frightened"
+    ],
+    "answer": "ironic",
+    "why": "سخرية لطيفة.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "unbearable",
+    "ar": "لا يطاق"
+   },
+   {
+    "en": "injured",
+    "ar": "مصاب"
+   },
+   {
+    "en": "proposed",
+    "ar": "اقترح"
+   },
+   {
+    "en": "passionate",
+    "ar": "حار ومتحمس"
+   },
+   {
+    "en": "including",
+    "ar": "بما في ذلك"
+   },
+   {
+    "en": "turned out",
+    "ar": "تبيّن"
+   }
+  ]
+ },
+ "log": []
+}

@@ -21,7 +21,7 @@ struct GroupsView: View {
                     }
                     ForEach(group.members) { member in
                         HStack {
-                            Text("\(member.rank). \u{2068}\(member.name)\u{2069}" + (member.isMe ? LE(" (أنت)", " (you)") : ""))
+                            Text(verbatim: "\(member.rank). \u{2068}\(member.name)\u{2069}" + (member.isMe ? LE(" (أنت)", " (you)") : ""))
                             Spacer()
                             Text(LfE("%@ نقطة", "%@ points", "\(member.weeklyPoints)")).foregroundStyle(.secondary)
                         }

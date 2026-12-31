@@ -1,0 +1,233 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "At the airport",
+  "titleAr": "في المطار",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "تريد مقعدًا بجانب الممر. اطلبه من الموظف",
+    "given": "",
+    "answers": [
+     "Could I have an aisle seat, please?",
+     "Can I have an aisle seat, please?",
+     "I'd like an aisle seat, please.",
+     "Could I have an aisle seat?",
+     "Could I get an aisle seat, please?"
+    ],
+    "why": "الممر aisle ولا ننطق s."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أُلغيت رحلتي ولم يخبرني أحد.",
+    "given": "",
+    "answers": [
+     "My flight was canceled and nobody told me.",
+     "My flight was canceled, and nobody told me.",
+     "My flight has been canceled and nobody told me.",
+     "My flight has been canceled, and nobody told me."
+    ],
+    "why": "الأول مبني للمجهول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They have announced our flight ten minutes ago.",
+    "answers": [
+     "They announced our flight ten minutes ago."
+    ],
+    "why": "مع ago ماضٍ بسيط."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل بأدب وابدأ بـ Could you tell me",
+    "given": "How long is the delay?",
+    "answers": [
+     "Could you tell me how long the delay is?",
+     "Could you tell me how long the delay will be?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "My suitcase is two kilos ____ the limit.",
+    "answers": [
+     "over",
+     "above"
+    ],
+    "why": "زيادة على الوزن المسموح."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كنت سأفوّت الرحلة لو لم تنتظرني.",
+    "given": "",
+    "answers": [
+     "I would have missed the flight if you hadn't waited for me.",
+     "I'd have missed the flight if you hadn't waited for me.",
+     "If you hadn't waited for me, I would have missed the flight.",
+     "I would have missed my flight if you hadn't waited for me."
+    ],
+    "why": "شرط في الماضي."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك موظف الجوازات: What's the purpose of your visit? جئت لزيارة ابنتك",
+    "given": "",
+    "answers": [
+     "I'm visiting my daughter.",
+     "I'm here to visit my daughter.",
+     "To visit my daughter.",
+     "I've come to visit my daughter.",
+     "I came to visit my daughter."
+    ],
+    "why": "جواب مباشر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I suggest you to arrive early.",
+    "answers": [
+     "I suggest that you arrive early.",
+     "I suggest you arrive early.",
+     "I suggest arriving early."
+    ],
+    "why": "suggest بلا to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Passengers with children may ____ first.",
+    "answers": [
+     "board"
+    ],
+    "why": "صعود الطائرة board."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They have changed the gate.",
+    "answers": [
+     "The gate has been changed."
+    ],
+    "why": "has been مع التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: حقيبتي لم تصل. وابدأ بـ My",
+    "given": "",
+    "answers": [
+     "My bag hasn't arrived.",
+     "My suitcase hasn't arrived.",
+     "My bag didn't arrive.",
+     "My suitcase didn't arrive.",
+     "My luggage hasn't arrived."
+    ],
+    "why": "لم تصل إلى الآن."
+   },
+   {
+    "kind": "say",
+    "ask": "طلب منك الموظف وصف حقيبتك: خضراء متوسطة، عليها شريط أصفر",
+    "given": "",
+    "answers": [
+     "It's a medium green suitcase with a yellow ribbon.",
+     "It's a medium-sized green suitcase with a yellow ribbon.",
+     "It's medium-sized and green, with a yellow ribbon.",
+     "It's a green medium-sized suitcase with a yellow ribbon.",
+     "It's green, medium-sized, and has a yellow ribbon.",
+     "It's a medium-sized green bag with a yellow ribbon."
+    ],
+    "why": "الحجم قبل اللون."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I've been waiting here since two hours.",
+    "answers": [
+     "I've been waiting here for two hours.",
+     "I have been waiting here for two hours."
+    ],
+    "why": "مدة مع for."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة land",
+    "given": "By the time we ____, the last bus had gone.",
+    "answers": [
+     "landed"
+    ],
+    "why": "ماضٍ بعد by the time."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ too … to",
+    "given": "The bag is so big that it won't fit under the seat.",
+    "answers": [
+     "The bag is too big to fit under the seat."
+    ],
+    "why": "بلا it في الآخر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يجب أن أستلم حقائبي في فرانكفورت؟",
+    "given": "",
+    "answers": [
+     "Do I have to pick up my bags in Frankfurt?",
+     "Do I have to collect my bags in Frankfurt?",
+     "Do I need to pick up my bags in Frankfurt?",
+     "Do I need to collect my bags in Frankfurt?"
+    ],
+    "why": "سؤال مهم عند تغيير الطائرة."
+   },
+   {
+    "kind": "say",
+    "ask": "تحتاج إلى من يرافقك إلى البوابة. اطلب ذلك",
+    "given": "",
+    "answers": [
+     "Could someone walk me to the gate, please?",
+     "Could someone take me to the gate, please?",
+     "Could someone help me get to the gate, please?",
+     "Could someone show me to the gate, please?",
+     "Could someone walk me to the gate?",
+     "Could somebody take me to the gate, please?",
+     "Could someone help me to the gate, please?"
+    ],
+    "why": "طلب محدد وواضح."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The flight which it goes to Rome is full.",
+    "answers": [
+     "The flight which goes to Rome is full.",
+     "The flight that goes to Rome is full.",
+     "The flight to Rome is full."
+    ],
+    "why": "لا it مع which."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The plane took ____ an hour late.",
+    "answers": [
+     "off"
+    ],
+    "why": "أقلعت: took off."
+   },
+   {
+    "kind": "re",
+    "ask": "انقل كلامها وابدأ بـ She said",
+    "given": "\"The gate closes in five minutes.\"",
+    "answers": [
+     "She said the gate closed in five minutes.",
+     "She said that the gate closed in five minutes.",
+     "She said the gate would close in five minutes.",
+     "She said the gate was closing in five minutes.",
+     "She said that the gate would close in five minutes."
+    ],
+    "why": "رجع الزمن خطوة."
+   }
+  ]
+ },
+ "log": []
+}

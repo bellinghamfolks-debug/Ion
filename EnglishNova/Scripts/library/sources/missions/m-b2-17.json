@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Answer a Sensitive Question",
+  "titleAr": "أجب عن سؤال حساس",
+  "area": "meeting people",
+  "goals": [
+   "لا تجب إن لم ترد، ودون إساءة.",
+   "استعمل خفة الظل.",
+   "حوّل الحديث إلى شيء يحبه السائل."
+  ],
+  "phrases": [
+   {
+    "en": "You'll be the first to know",
+    "ar": "ستكون أول من يعلم"
+   },
+   {
+    "en": "I'd rather not",
+    "ar": "أفضّل ألا"
+   },
+   {
+    "en": "Speaking of",
+    "ar": "بالحديث عن"
+   },
+   {
+    "en": "How is your",
+    "ar": "كيف حال"
+   }
+  ],
+  "model": [
+   {
+    "en": "A good cake! When I find one, you'll be the first to know.",
+    "ar": "كعكة جيدة! حين أجدها ستكون أول من يعلم."
+   },
+   {
+    "en": "My salary? I'd rather not say. It's shy in front of family.",
+    "ar": "راتبي؟ أفضّل ألا أقول. إنه خجول أمام العائلة."
+   },
+   {
+    "en": "Speaking of money, is it true that you sold the old car? I loved that car.",
+    "ar": "بالحديث عن المال، هل صحيح أنك بعت السيارة القديمة؟ كنت أحبها."
+   },
+   {
+    "en": "You drove us to the sea in it, with the doors tied shut.",
+    "ar": "أخذتنا بها إلى البحر وأبوابها مربوطة بحبل."
+   },
+   {
+    "en": "And how is your garden? My mother still talks about your figs.",
+    "ar": "وكيف حال حديقتك؟ ما زالت أمي تتحدث عن تينك."
+   }
+  ],
+  "situation": "قريب بعيد يسألك في مناسبة عائلية: لماذا لم تتزوج حتى الآن؟ أو كم راتبك؟",
+  "role": "You are a distant relative at a family party. You are not evil, only curious. Ask one more personal question. Change the subject if the person helps you do it.",
+  "opening": {
+   "en": "So, still no wedding? What are you waiting for?",
+   "ar": "لم تتزوج بعد؟ ماذا تنتظر؟"
+  }
+ },
+ "log": []
+}

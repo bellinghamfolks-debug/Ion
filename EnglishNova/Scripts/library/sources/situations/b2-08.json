@@ -1,0 +1,164 @@
+{
+ "doc": {
+  "title": "Where the River Used to Be",
+  "titleAr": "حيث كان النهر",
+  "lines": [
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "If you'll stop here a moment. What can you hear?",
+    "ar": "توقفوا هنا لحظة من فضلكم. ماذا تسمعون؟"
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Traffic. A bus. Something under the road?",
+    "ar": "زحام السيارات. حافلة. شيء تحت الطريق؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "Put your hand on the iron grate.",
+    "ar": "ضعي يدك على الشبكة الحديدية."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "It's cold. There's air coming up. And water!",
+    "ar": "باردة. يصعد منها هواء. وماء!"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "That's the river Fell. It gave the town its name, and in 1890 the town buried it.",
+    "ar": "هذا نهر فِل. أعطى البلدة اسمها، وفي عام 1890 دفنته البلدة."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Why would anyone bury a river?",
+    "ar": "ولماذا يدفن أحد نهرًا؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "By then it was carrying everything that people threw away, and it smelled accordingly.",
+    "ar": "كان حينها يحمل كل ما يرميه الناس، وكانت رائحته تناسب ذلك."
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "Doctors blamed the smell for the fevers. They were wrong about the smell and right about the river.",
+    "ar": "لام الأطباء الرائحة على الحميات. أخطؤوا في الرائحة وأصابوا في النهر."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "Because it was in the drinking water?",
+    "ar": "لأنه كان في ماء الشرب؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "Just so. They covered it for the wrong reason, and people stopped dying.",
+    "ar": "تمامًا. غطوه لسبب خاطئ، فتوقف الناس عن الموت."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "And now?",
+    "ar": "والآن؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "Now it's clean again, and there's a plan to open two hundred meters of it.",
+    "ar": "الآن عاد نظيفًا، وهناك خطة لفتح مئتي متر منه."
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "The people who live on this street are against it. They're worried about the noise.",
+    "ar": "سكان هذا الشارع يعارضون ذلك. هم قلقون من الضجيج."
+   },
+   {
+    "speaker": "T",
+    "voice": "us-female",
+    "text": "The noise of a river?",
+    "ar": "ضجيج نهر؟"
+   },
+   {
+    "speaker": "G",
+    "voice": "uk-male",
+    "text": "With six lanes of traffic between them and it.",
+    "ar": "وبينهم وبينه ستة مسارات من السيارات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was the doctors' mistake?",
+    "choices": [
+     "They blamed the smell, not the water",
+     "They told people to leave the town",
+     "They ignored the fevers"
+    ],
+    "answer": "They blamed the smell, not the water",
+    "why": "الماء هو السبب لا الرائحة."
+   },
+   {
+    "q": "How does the woman first notice the river?",
+    "choices": [
+     "Through sound and touch",
+     "From an old map",
+     "By its smell"
+    ],
+    "answer": "Through sound and touch",
+    "why": "سمعت شيئًا، ثم لمست الشبكة."
+   },
+   {
+    "q": "What does the guide think of the residents' worry?",
+    "choices": [
+     "It is a little absurd",
+     "It is very reasonable",
+     "It is based on science"
+    ],
+    "answer": "It is a little absurd",
+    "why": "ضجيج نهر بجانب ستة مسارات!"
+   },
+   {
+    "q": "What does \"it smelled accordingly\" mean?",
+    "choices": [
+     "It smelled as bad as you would expect",
+     "It had no smell at all",
+     "It smelled of the sea"
+    ],
+    "answer": "It smelled as bad as you would expect",
+    "why": "كانت رائحته سيئة كما يُتوقع."
+   }
+  ],
+  "words": [
+   {
+    "en": "grate",
+    "ar": "شبكة حديدية"
+   },
+   {
+    "en": "buried",
+    "ar": "دفن"
+   },
+   {
+    "en": "blamed",
+    "ar": "لام"
+   },
+   {
+    "en": "covered",
+    "ar": "غطى"
+   },
+   {
+    "en": "lanes",
+    "ar": "مسارات"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

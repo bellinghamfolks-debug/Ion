@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "The Handover at Seven",
+  "titleAr": "تسليم المناوبة في السابعة",
+  "lines": [
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Bed four, Mrs. Adeyemi, seventy-eight, hip operation yesterday. She had a good night.",
+    "ar": "السرير الرابع، السيدة أديمي، ثمانية وسبعون عامًا، عملية ورك أمس. نامت ليلة جيدة."
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Any pain?",
+    "ar": "أي ألم؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "She says no. I don't believe her. She says no and holds the side of the bed.",
+    "ar": "تقول لا، ولا أصدقها. تقول لا وتمسك بحافة السرير."
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Has she had anything for it?",
+    "ar": "هل أخذت شيئًا له؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "At two. She can have the next dose from eight. Ask her to give you a number from one to ten. Don't ask, \"Are you okay?\"",
+    "ar": "في الثانية. يمكنها أخذ الجرعة التالية من الثامنة. اطلب منها رقمًا من واحد إلى عشرة، ولا تسألها: «هل أنتِ بخير؟»"
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Because she'll say yes.",
+    "ar": "لأنها ستقول نعم."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "She was a headmistress. She'd say yes if the ceiling came down.",
+    "ar": "كانت مديرة مدرسة. ستقول نعم ولو سقط السقف."
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Noted. What about bed five?",
+    "ar": "سجلت ذلك. وماذا عن السرير الخامس؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Mr. Haas. He's allergic to penicillin, and it's on the red band. His daughter's flight lands at nine, and he's been awake since three.",
+    "ar": "السيد هاس. عنده حساسية من البنسلين، وهذا على السوار الأحمر. تهبط طائرة ابنته في التاسعة، وهو مستيقظ منذ الثالثة."
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Nerves?",
+    "ar": "توتر؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Fourteen years. That's how long since they last spoke.",
+    "ar": "أربع عشرة سنة. هذه المدة منذ آخر كلام بينهما."
+   },
+   {
+    "speaker": "M",
+    "voice": "us-male",
+    "text": "Right. I'll find him a comb.",
+    "ar": "حسنًا. سأبحث له عن مشط."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "It's in his hand already. Go gently.",
+    "ar": "إنه في يده من قبل. كن لطيفًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why should he ask Mrs. Adeyemi for a number?",
+    "choices": [
+     "She hides how much it hurts",
+     "She has trouble hearing words",
+     "She used to teach mathematics"
+    ],
+    "answer": "She hides how much it hurts",
+    "why": "تقول لا وتخفي الألم."
+   },
+   {
+    "q": "What time was her last dose?",
+    "choices": [
+     "Two o'clock",
+     "Eight o'clock",
+     "Three o'clock"
+    ],
+    "answer": "Two o'clock",
+    "why": "في الثانية."
+   },
+   {
+    "q": "Why has Mr. Haas been awake since three?",
+    "choices": [
+     "He is anxious about seeing his daughter",
+     "His medicine keeps him awake",
+     "The bed next to him is noisy"
+    ],
+    "answer": "He is anxious about seeing his daughter",
+    "why": "لم يتكلما منذ أربع عشرة سنة."
+   },
+   {
+    "q": "What does the comb tell us?",
+    "choices": [
+     "He wants to look his best for her",
+     "He has lost his glasses",
+     "He is leaving the hospital"
+    ],
+    "answer": "He wants to look his best for her",
+    "why": "يستعد للقاء ابنته."
+   }
+  ],
+  "words": [
+   {
+    "en": "dose",
+    "ar": "جرعة"
+   },
+   {
+    "en": "allergic to",
+    "ar": "عنده حساسية من"
+   },
+   {
+    "en": "awake",
+    "ar": "مستيقظ"
+   },
+   {
+    "en": "lands",
+    "ar": "تهبط"
+   },
+   {
+    "en": "operation",
+    "ar": "عملية جراحية"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

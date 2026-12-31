@@ -1,0 +1,224 @@
+@b1-01|The Fire Drill Nobody Expected|تدريب الإخلاء
+=M:ukm, A:usf, J:ym
+M: Can I have your attention? This is a drill. There is no fire. | انتباهكم من فضلكم. هذا تدريب، ولا يوجد حريق.
+M: When the alarm rings again, leave your bags and walk to the nearest stairs. | حين يرن الإنذار مرة أخرى اتركوا حقائبكم وامشوا إلى أقرب درج.
+M: Do not use the elevators, even if they are standing open. | لا تستعملوا المصاعد حتى لو كانت مفتوحة أمامكم.
+M: We meet in the parking lot, by the tall tree, and your team leader counts you. | نجتمع في موقف السيارات عند الشجرة العالية، ويعدّكم رئيس الفريق.
+J: Do we have to? I've got a report to finish. | هل يجب ذلك؟ عندي تقرير يجب أن أنهيه.
+A: Last year someone stayed at his desk to finish an email. | في العام الماضي بقي أحدهم في مكتبه لينهي رسالة.
+A: Two of us walked back up nine floors to look for him. | فصعد اثنان منا تسعة طوابق للبحث عنه.
+J: Was he all right? | هل كان بخير؟
+A: He was fine. We weren't. If the fire had been real, there would have been three people inside. | كان بخير. أما نحن فلا. لو كان الحريق حقيقيًا لكان في الداخل ثلاثة أشخاص.
+J: Okay, okay. The report can burn. | حسنًا، حسنًا. فليحترق التقرير.
+M: One more thing. Anyone who needs help on the stairs has a partner. If you're a partner, go to them first. | شيء أخير. من يحتاج إلى مساعدة على الدرج له مرافق. إن كنت مرافقًا فاذهب إليه أولًا.
+?Why does the woman tell the story about last year?|To show that staying puts others in danger|To make fun of a colleague|To explain how the alarm works|عاد اثنان للبحث عنه.
+?What should people do with their bags?|Leave them|Carry them down|Put them by the tree|اتركوا حقائبكم.
+?How does the young man's attitude change?|He takes the drill seriously|He becomes angry|He decides to stay|فليحترق التقرير.
+?You are someone's partner. What do you do first?|Go to that person|Count your team|Call the elevator|اذهب إليه أولًا.
++drill|تدريب
++nearest|الأقرب
++alarm|إنذار
++even if|حتى لو
++counts|يعدّ
+@b1-02|Traffic on the Coast Road|زحام على طريق الساحل
+=H:usf, E:usm
+H: It's twenty to eight, and here's Ed with the roads. How bad is it, Ed? | إنها الثامنة إلا ثلثًا، ومعنا إد وأخبار الطرق. ما مدى سوئها يا إد؟
+E: Bad, if you're on the coast road. A truck has lost its load near the bridge. | سيئة إن كنت على طريق الساحل. شاحنة أسقطت حمولتها قرب الجسر.
+H: What was it carrying? | ماذا كانت تحمل؟
+E: Oranges. About nine tons of them. | برتقالًا، نحو تسعة أطنان.
+E: Nobody is hurt, but only one lane is open, and people are stopping to help themselves. | لم يصب أحد، لكن مسارًا واحدًا فقط مفتوح، والناس يتوقفون ليأخذوا لأنفسهم.
+H: Any advice for drivers? | هل من نصيحة للسائقين؟
+E: Take the old road through Milton. It's longer, but you'll save half an hour. | خذوا الطريق القديم عبر ميلتون. هو أطول، لكنكم ستوفرون نصف ساعة.
+E: And if you've got a meeting at eight, I'd make that phone call now. | وإن كان عندكم اجتماع في الثامنة فأنصحكم بأن تتصلوا الآن.
+H: Trains? | والقطارات؟
+E: Running normally, for once. | تسير بانتظام، على غير العادة.
+H: Thanks, Ed. And please don't pick up the oranges. The police are asking nicely. | شكرًا يا إد. ومن فضلكم لا تلتقطوا البرتقال. الشرطة ترجوكم بلطف.
+?Why is the traffic so slow?|Fruit is covering part of the road|A bridge has fallen|There has been a serious accident with injuries|تسعة أطنان من البرتقال.
+?What does "I'd make that phone call now" mean?|You are going to be late|The phones aren't working|The meeting is important|ستتأخر فأبلغهم.
+?What does "for once" tell us about the trains?|They often have problems|They run once a day|They are free today|على غير العادة.
+?Which road does Ed recommend?|The one through Milton|The coast road|The bridge|الطريق القديم عبر ميلتون.
++load|حمولة
++lane|مسار
++hurt|مصاب
++save|يوفر
++normally|بانتظام
+@b1-03|The Voicemail from Unit Seven|رسالة صوتية من الوحدة السابعة
+=T:ukf, B:usm, N:usf
+B: Did you listen to the message from the storage company? | هل استمعتِ إلى رسالة شركة التخزين؟
+N: Twice, and I still don't get it. Play it again. | مرتين، وما زلت لا أفهم. شغّلها مرة أخرى.
+T: Hello, this is Tina at Safe Space Storage, calling about unit seven. | مرحبًا، معكم تينا من شركة التخزين الآمن بخصوص الوحدة السابعة.
+T: Your payment came through, so there's nothing to worry about there. | وصلت دفعتكم، فلا داعي للقلق من هذه الناحية.
+T: However, one of our staff has heard a sound from inside. | لكن أحد موظفينا سمع صوتًا من الداخل.
+T: It seems to be a clock, and it rings every night at three. | يبدو أنه ساعة منبهة ترن كل ليلة في الثالثة.
+T: We aren't allowed to open your door, so could you come by when you have a moment? | غير مسموح لنا أن نفتح بابكم، فهل يمكنكم المرور حين يتيسر لكم؟
+T: The night guard would be especially grateful. | وسيكون الحارس الليلي ممتنًا بصفة خاصة.
+B: Grandpa's alarm clock! It's been in that box since March. | منبه جدي! إنه في ذلك الصندوق منذ مارس.
+N: Nine months, every night. That poor man. | تسعة أشهر، كل ليلة. يا لذلك المسكين.
+B: We should bring him something. | ينبغي أن نحضر له شيئًا.
+N: Like what? Coffee? | مثل ماذا؟ قهوة؟
+B: I was thinking of an apology. And then coffee. | كنت أفكر في اعتذار، ثم قهوة.
+?What is the problem?|A clock is waking someone up|A payment is missing|Something has been stolen|منبه يرن كل ليلة.
+?Why didn't the company fix it?|They can't open the unit|They can't find the sound|They don't work at night|غير مسموح لهم بفتح الباب.
+?What does "especially grateful" really mean here?|He has had enough of the noise|He wants to be paid more|He has never heard the clock|طريقة مهذبة للقول إنه ضاق به.
+?What month is it now?|December|March|September|تسعة أشهر منذ مارس.
++storage|تخزين
++payment|دفعة مالية
++especially|بصفة خاصة
++allowed|مسموح
++grateful|ممتن
+@b1-04|How to Pack a Parachute|كيف تُطوى المظلة
+=I:usf, S:ym
+I: I'm going to teach you to pack this yourself, and then you're going to jump with it. | سأعلمك أن تطويها بنفسك، ثم ستقفز بها.
+S: With the one I packed? | بالمظلة التي طويتها أنا؟
+I: You'd be surprised how carefully people listen after that sentence. | ستندهش كم ينصت الناس بعناية بعد هذه الجملة.
+I: First, check every line with your fingers, from the top to the bottom. | أولًا تفقد كل حبل بأصابعك من الأعلى إلى الأسفل.
+I: You're feeling for anything rough. If you find something, we stop. | تبحث باللمس عن أي خشونة. إن وجدت شيئًا نتوقف.
+S: This one feels a bit rough. Is that normal? | هذا خشن قليلًا. هل هذا طبيعي؟
+I: Let me feel it. No. Good catch. That one goes to the workshop. | دعني ألمسه. لا. أحسنت الملاحظة. هذه تذهب إلى الورشة.
+S: What if I hadn't noticed? | ماذا لو لم أنتبه؟
+I: Then I would have. Two people check every parachute, always. | لانتبهت أنا. شخصان يتفقدان كل مظلة، دائمًا.
+S: And if we both miss it? | وإن فاتنا نحن الاثنين؟
+I: There's a second parachute on your back, packed by somebody much fussier than me. | على ظهرك مظلة ثانية، طواها شخص أدق مني بكثير.
+?Why does she tell him that he will jump with it?|To make him pay attention|To frighten him away|To test his knowledge|ينصت الناس بعد هذه الجملة.
+?What are the students feeling for?|Damage in the lines|The right color|A label with a name|أي خشونة في الحبال.
+?How many safety steps are there after the student's own check?|Two|One|None|شخص ثانٍ ثم مظلة احتياطية.
+?What does "fussier" mean here?|More careful about details|More nervous about flying|Less experienced|أدق في التفاصيل.
++pack|يطوي ويحزم
++rough|خشن
++workshop|ورشة
++miss|يفوته
++noticed|لاحظ
+@b1-05|A Short Talk About Bees|حديث قصير عن النحل
+=P:ukm, Q:usf
+P: Thank you for coming. I keep bees on the roof of a bank, which surprises the bank. | شكرًا لحضوركم. أربي النحل على سطح بنك، وهذا يدهش البنك.
+P: People usually ask me about honey, but today I want to talk about dancing. | يسألني الناس عادة عن العسل، لكنني اليوم أريد أن أتحدث عن الرقص.
+P: When a bee finds good flowers, she flies home and dances in the dark. | حين تجد نحلة أزهارًا جيدة تعود إلى الخلية وترقص في الظلام.
+P: The direction of the dance tells the others where to fly, compared with the sun. | يخبر اتجاه الرقصة غيرها إلى أين تطير بالنسبة إلى الشمس.
+P: The longer she dances in that direction, the farther away the flowers are. | وكلما طال رقصها في ذلك الاتجاه كانت الأزهار أبعد.
+P: Remember, it's dark in there. The others can't watch. They follow her with their bodies and feel it. | تذكروا أن الداخل مظلم. لا تستطيع الأخريات المشاهدة، بل يتبعنها بأجسامهن ويشعرن بالرقصة.
+Q: Does it work, or do some of them get lost? | هل ينجح ذلك، أم يضيع بعضهن؟
+P: Many don't find the place the first time. So they come home and follow the dance again. | كثيرات لا يجدن المكان في المرة الأولى، فيعدن ويتبعن الرقصة مرة أخرى.
+Q: They ask for directions twice? | يسألن عن الطريق مرتين؟
+P: Yes. In that way, they are cleverer than my husband. | نعم. وهن في ذلك أذكى من زوجي.
+?What is the talk mainly about?|How bees share information|How honey is made|Why banks keep bees|رقصة تخبر بمكان الأزهار.
+?A bee dances for a long time in one direction. What does it mean?|The flowers are far away|The flowers are bad|She is lost|كلما طال الرقص بعدت الأزهار.
+?How do the other bees receive the message?|By touch|By watching|By smell only|الداخل مظلم فيشعرن بها.
+?What is the final joke about?|Someone who won't ask for directions|Someone who can't dance|Someone who is afraid of bees|زوجها لا يسأل عن الطريق مرتين.
++direction|اتجاه
++compared with|مقارنة بـ
++farther|أبعد
++follow|يتبع
++roof|سطح
+@b1-06|Leave It with Me|دع الأمر لي
+=C:usf, A:ukm
+C: Hi, I'm calling about a coat I returned three weeks ago. I still haven't got my money back. | مرحبًا، أتصل بشأن معطف أرجعته قبل ثلاثة أسابيع. لم أستعد مالي بعد.
+A: I'm sorry about that. Do you have the order number? | آسف لذلك. هل معك رقم الطلب؟
+C: It's 6-0-double-3-1. | إنه 60331.
+A: Six, zero, three, three, one. Thank you. I can see that the coat arrived here on the second. | ستة، صفر، ثلاثة، ثلاثة، واحد. شكرًا. أرى أن المعطف وصل إلينا في الثاني من الشهر.
+C: Then why is it taking so long? | فلماذا كل هذا التأخير؟
+A: It was sent to the wrong department. Somebody thought that it was for cleaning. | أُرسل إلى القسم الخطأ. ظن أحدهم أنه للتنظيف.
+C: The last person I spoke to said, "Leave it with me." That was ten days ago. | آخر من كلمته قال: «دعي الأمر لي». وكان ذلك قبل عشرة أيام.
+A: I understand. I won't say that. I'm going to do it while you're on the phone. | أفهم ذلك. لن أقولها. سأنجزه وأنتِ على الخط.
+C: Oh. All right. | آه. حسنًا.
+A: Done. You'll have a message with a number in a moment. Has it arrived? | تم. ستصلك رسالة برقم بعد لحظة. هل وصلت؟
+C: Yes, just now. It says two working days. | نعم، الآن. تقول يومي عمل.
+A: If it isn't there by Wednesday, use that number and ask for me. My name is Desmond. | إن لم يصل قبل الأربعاء فاستعملي هذا الرقم واطلبيني. اسمي ديزموند.
+?Why did the refund take so long?|The coat went to the wrong place|The order number was wrong|The coat arrived late|أُرسل إلى قسم التنظيف.
+?Why doesn't Desmond say "Leave it with me"?|That promise was broken before|It is against the rules|He is going on vacation|قيلت لها ولم يحدث شيء.
+?How does he win her trust?|He acts at once and gives proof|He offers her another coat|He blames his colleague|أنجزه وأرسل رقمًا.
+?What day is it probably?|Monday|Wednesday|Saturday|يوما عمل ينتهيان الأربعاء.
++returned|أرجع
++order|طلب
++department|قسم
++arrived|وصل
++in a moment|بعد لحظة
+@b1-07|The Museum in Your Hands|المتحف بين يديك
+=G:usf, M:ukm
+G: Welcome to the touch tour. Everything you'll hold today is real, except one thing. | أهلًا بكم في جولة اللمس. كل ما ستمسكونه اليوم حقيقي، إلا شيئًا واحدًا.
+G: I'm not going to tell you which one until the end. | لن أخبركم أيها هو إلا في النهاية.
+M: That's not fair! | هذا ليس عدلًا!
+G: Start with this. It's a Roman oil lamp. Can you feel the mark near the handle? | ابدأ بهذا. إنه مصباح زيت روماني. هل تشعر بالأثر قرب المقبض؟
+M: Like a small hollow. My thumb fits in it. | كأنه تجويف صغير. إبهامي يناسبه.
+G: That's the potter's thumb. He pressed it there almost two thousand years ago. | هذا إبهام صانع الفخار. ضغطه هنا قبل ألفي عام تقريبًا.
+M: So we're almost shaking hands. | فكأننا نتصافح.
+G: That's exactly how I think of it. Now, this coin. Be gentle. | هذا بالضبط ما أراه. والآن هذه العملة. كن لطيفًا معها.
+M: It's very light, and the edge is perfect. Too perfect, maybe? | خفيفة جدًا وحافتها كاملة. ربما أكمل مما ينبغي؟
+G: Go on. | تابع.
+M: Old coins were made by hand. This one feels like a machine made it. | كانت العملات القديمة تُصنع باليد. هذه كأن آلة صنعتها.
+G: Well, there goes my surprise. | حسنًا، ضاعت مفاجأتي.
+?What is the coin?|The one modern copy|The oldest object|A gift for visitors|كشفت حافتها الكاملة أنها نسخة.
+?What does he mean by "almost shaking hands"?|He feels close to the man who made it|He wants to thank the guide|The lamp looks like a hand|إبهامه في مكان إبهام الصانع.
+?What gave the coin away?|Its edge and its weight|Its strange smell of oil|The date on it|خفيفة وحافتها كاملة.
+?What does "there goes my surprise" mean?|You have already guessed it|The surprise is outside|I forgot the surprise|عرفتَ السر قبل النهاية.
++except|إلا
++hollow|تجويف
++pressed|ضغط
++gentle|لطيف
++edge|حافة
+@b1-08|Changes to the Afternoon|تغييرات بعد الظهر
+=O:ukf, X:usm, Y:usf
+O: Good morning, and welcome to day two. Did everyone find the coffee? | صباح الخير، وأهلًا بكم في اليوم الثاني. هل وجد الجميع القهوة؟
+O: I have two changes. The talk on sleep moves from Room B to the main hall, because so many of you signed up. | عندي تغييران. محاضرة النوم تنتقل من القاعة «ب» إلى القاعة الرئيسية، لأن كثيرين منكم سجلوا فيها.
+O: The time is the same: a quarter past two. | والوقت نفسه: الثانية والربع.
+O: The writing workshop is full, but it will be repeated tomorrow at eleven. | ورشة الكتابة ممتلئة، لكنها ستُعاد غدًا في الحادية عشرة.
+X: I wanted both. When does the workshop end today? | أردت الاثنتين. متى تنتهي الورشة اليوم؟
+Y: Half past two. You'd miss the beginning of the sleep talk. | الثانية والنصف. ستفوتك بداية محاضرة النوم.
+X: And tomorrow at eleven I'm on a train. | وغدًا في الحادية عشرة سأكون في القطار.
+Y: Go to the talk, then. They're recording the workshop but not the talk. | اذهب إلى المحاضرة إذن. إنهم يسجلون الورشة ولا يسجلون المحاضرة.
+X: How do you know? | كيف عرفتِ؟
+Y: It's on the back of your badge. You've been wearing it since yesterday. | مكتوب على ظهر بطاقتك. وأنت تلبسها منذ أمس.
+?Why did the sleep talk move?|The first room was too small|The speaker was late|The main hall was closed|سجل فيها كثيرون.
+?What should the man do, according to his colleague?|Go to the talk and watch the workshop later|Go to the workshop and leave early|Take a later train|الورشة مسجلة والمحاضرة لا.
+?What is funny at the end?|He had the information all the time|His badge has the wrong name|He slept during the talk|كانت المعلومة على بطاقته.
+?What does "sign up" mean?|To put your name on a list|To write your name on a wall|To stand up in class|يسجل اسمه.
++signed up|سجّل اسمه
++repeated|مُعاد
++workshop|ورشة عمل
++recording|يسجّل
++badge|بطاقة تعريف
+@b1-09|What the Vet Heard|ما سمعه الطبيب البيطري
+=V:ukf, O:usm
+V: So, tell me about Biscuit. When did he stop eating? | حدثني عن بسكوت. متى توقف عن الأكل؟
+O: On Sunday. He doesn't touch his bowl, but he still wants to go for walks. | يوم الأحد. لا يلمس وعاءه، لكنه ما زال يريد أن يخرج للمشي.
+V: That's a good sign. Has anything changed at home? New food, new furniture? | هذه علامة جيدة. هل تغير شيء في البيت؟ طعام جديد، أثاث جديد؟
+O: Nothing. Well, we bought a new bowl. A metal one. | لا شيء. حسنًا، اشترينا وعاء جديدًا، معدنيًا.
+V: And does he wear this name tag when he eats? | وهل يلبس بطاقة الاسم هذه حين يأكل؟
+O: Always. Why? | دائمًا. لماذا؟
+V: Listen. I'll tap the tag on this metal tray. | استمع. سأنقر بالبطاقة على هذه الصينية المعدنية.
+O: Oh! That's loud. | آه! هذا عالٍ.
+V: Imagine that next to your ears with every bite. Dogs hear far more than we do. | تخيل هذا بجانب أذنيك مع كل لقمة. الكلاب تسمع أكثر منا بكثير.
+O: So he's not ill? | إذن ليس مريضًا؟
+V: His teeth and his stomach seem fine. Go back to the old bowl tonight. | أسنانه ومعدته تبدو سليمة. ارجع إلى الوعاء القديم الليلة.
+V: If he isn't eating by tomorrow evening, bring him back, and we'll look again. | إن لم يأكل قبل مساء الغد فأحضره وسنفحصه مرة أخرى.
+?What was probably wrong?|The noise of the new bowl|The taste of the new dog food|A pain in his teeth|البطاقة تطرق المعدن.
+?How did the vet explain her idea?|She let the owner hear it|She drew a picture|She read from a book|نقرت البطاقة على الصينية.
+?Why was "he still wants to go for walks" a good sign?|A very sick dog usually won't|He can find food outside|He likes the owner|الكلب المريض جدًا لا يريد الخروج.
+?Is the vet completely sure?|No, she wants to see if it works|Yes, the case is closed|No, she thinks he is very ill|إن لم يأكل فأحضره.
++bowl|وعاء
++sign|علامة
++tray|صينية
++furniture|أثاث
++imagine|تخيّل
+@b1-10|Second Interview|المقابلة الثانية
+=I:ukf, C:ym
+I: You told us last week that you left your last job after four months. | أخبرتنا الأسبوع الماضي أنك تركت عملك الأخير بعد أربعة أشهر.
+C: Yes. I'd like to say it wasn't my fault, but part of it was. | نعم. أود أن أقول إنه لم يكن خطئي، لكن جزءًا منه كان كذلك.
+I: Which part? | أي جزء؟
+C: I didn't ask enough questions before I said yes. | لم أسأل أسئلة كافية قبل أن أوافق.
+C: The job was on the phone all day, and I need to work with my hands. | كان العمل على الهاتف طوال اليوم، وأنا أحتاج إلى العمل بيديّ.
+I: And what would you like to ask us? | وماذا تود أن تسألنا؟
+C: What does a bad day look like here? | كيف يكون اليوم السيئ هنا؟
+I: Nobody has ever asked me that. A bad day is when three machines stop, and the customer is standing behind you. | لم يسألني أحد هذا قط. اليوم السيئ حين تتوقف ثلاث آلات والزبون واقف خلفك.
+C: And who helps? | ومن يساعد؟
+I: Everybody, including me. I still have a pair of old boots under my desk. | الجميع، وأنا منهم. ما زال عندي حذاء عمل قديم تحت مكتبي.
+C: Then I have one more question. What size are they? | إذن عندي سؤال أخير. ما مقاسه؟
+I: Forty-two. Can you start on Monday? | اثنان وأربعون. هل تستطيع أن تبدأ يوم الاثنين؟
+?What makes his first answer strong?|He takes some of the blame|He blames his old manager|He hides the problem|اعترف بجزء من الخطأ.
+?Why does he ask about a bad day?|To avoid his old mistake|To make her laugh|To ask for more money|لم يسأل كفاية في المرة السابقة.
+?What do the old boots tell us about the interviewer?|She does practical work too|She doesn't like her job|She needs new shoes|تنزل وتساعد بنفسها.
+?What is the result of the interview?|He gets the job|He has to come again|He says no|هل تبدأ يوم الاثنين؟
++fault|خطأ ومسؤولية
++enough|كافٍ
++including|بما في ذلك
++customer|زبون
++machines|آلات

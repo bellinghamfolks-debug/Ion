@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Mistakes Were Made",
+  "titleAr": "ارتُكبت أخطاء",
+  "lines": [
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "Let's draft the summary. \"During the launch, certain difficulties were encountered.\"",
+    "ar": "لنكتب الخلاصة. «أثناء الإطلاق ووجهت بعض الصعوبات»."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "Encountered by whom?",
+    "ar": "من الذي واجهها؟"
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "By the project.",
+    "ar": "المشروع."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "young-male",
+    "text": "\"Emails were sent out containing an incorrect link.\"",
+    "ar": "«أُرسلت رسائل تتضمن رابطًا غير صحيح»."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "Fascinating. Did they send themselves?",
+    "ar": "هذا مدهش. هل أرسلت نفسها؟"
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "Paula, we agreed that this wouldn't be about blame.",
+    "ar": "باولا، اتفقنا على ألا يكون الأمر عن اللوم."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "It isn't. I'd just like there to be a person in it somewhere. I've read four sentences, and I haven't met anybody.",
+    "ar": "ليس عن اللوم. أود فقط أن يكون فيها إنسان في مكان ما. قرأت أربع جمل ولم أقابل أحدًا."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "young-male",
+    "text": "There's no need to go looking for one. It was me.",
+    "ar": "لا داعي إلى البحث عنه. كنت أنا."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "Now, Yusuf, nobody's asking you to...",
+    "ar": "يوسف، لا أحد يطلب منك أن..."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "young-male",
+    "text": "I sent the link at two in the morning. I hadn't checked it, because the person who normally checks it had been moved to another team.",
+    "ar": "أرسلت الرابط في الثانية صباحًا. لم أتحقق منه لأن من يتحقق منه عادة نُقل إلى فريق آخر."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "Moved by whom?",
+    "ar": "من نقله؟"
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "Ah.",
+    "ar": "آه."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "That would have been me. In September. To save money, as I recall.",
+    "ar": "أظنه أنا. في سبتمبر. لتوفير المال على ما أذكر."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "There. Now we have two people and a reason. That's a story we can do something about.",
+    "ar": "ها قد صار عندنا شخصان وسبب. هذه قصة نستطيع أن نفعل حيالها شيئًا."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "It does read rather differently. \"I moved the checker. Yusuf, working alone at two in the morning, sent a wrong link.\"",
+    "ar": "إنها تُقرأ على نحو مختلف فعلًا. «نقلتُ المدقق. وأرسل يوسف رابطًا خاطئًا وهو يعمل وحده في الثانية صباحًا»."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "young-male",
+    "text": "I look better in that one than in the vague one.",
+    "ar": "أبدو في هذه أفضل مما أبدو في الغامضة."
+   },
+   {
+    "speaker": "Paula",
+    "voice": "us-female",
+    "text": "You do. \"Mistakes were made\" sounds like a conspiracy. \"We made this one\" sounds like people who could fix it.",
+    "ar": "نعم. «ارتُكبت أخطاء» تبدو كمؤامرة. و«نحن ارتكبنا هذا الخطأ» تبدو كلام أناس يستطيعون إصلاحه."
+   },
+   {
+    "speaker": "Chair",
+    "voice": "uk-male",
+    "text": "The board won't be accustomed to it.",
+    "ar": "لن يكون مجلس الإدارة معتادًا على ذلك."
+   },
+   {
+    "speaker": "Yusuf",
+    "voice": "young-male",
+    "text": "Then difficulties may be encountered.",
+    "ar": "إذن قد تُواجَه صعوبات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Paula's objection to the first draft?",
+    "choices": [
+     "It hides who did what.",
+     "It is far too long.",
+     "It puts the blame on Yusuf alone."
+    ],
+    "answer": "It hides who did what.",
+    "why": "أفعال مبنية للمجهول بلا أشخاص."
+   },
+   {
+    "q": "What did naming Yusuf lead to?",
+    "choices": [
+     "discovering the deeper cause",
+     "punishing him in public",
+     "canceling the entire report"
+    ],
+    "answer": "discovering the deeper cause",
+    "why": "كشف أن المدقق نُقل لتوفير المال."
+   },
+   {
+    "q": "What makes Yusuf's last line funny?",
+    "choices": [
+     "He uses the style they have just rejected.",
+     "He admits that he has made another error.",
+     "He repeats what the board told him."
+    ],
+    "answer": "He uses the style they have just rejected.",
+    "why": "«قد تُواجَه صعوبات» بصيغة المجهول نفسها."
+   }
+  ],
+  "words": [
+   {
+    "en": "encountered",
+    "ar": "واجه"
+   },
+   {
+    "en": "incorrect",
+    "ar": "غير صحيح"
+   },
+   {
+    "en": "vague",
+    "ar": "غامض"
+   },
+   {
+    "en": "conspiracy",
+    "ar": "مؤامرة"
+   },
+   {
+    "en": "accustomed to",
+    "ar": "معتاد على"
+   }
+  ]
+ },
+ "log": []
+}

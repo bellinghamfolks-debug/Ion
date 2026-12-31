@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "An Interview with a Window Cleaner",
+  "titleAr": "مقابلة مع منظف نوافذ",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Nadir has cleaned windows for fifteen years. He works on the tallest building in the city. We talked to him during his lunch.",
+    "ar": "ينظف نادر النوافذ منذ خمسة عشر عامًا، ويعمل في أعلى مبنى في المدينة. تكلمنا معه في أثناء غدائه."
+   },
+   {
+    "text": "Are you afraid of heights? \"Of course! People think we are not afraid. But a man who isn't afraid doesn't check his ropes. I check mine three times.\"",
+    "ar": "هل تخاف من المرتفعات؟ «طبعًا! يظن الناس أننا لا نخاف. لكن من لا يخاف لا يتفقد حباله. أنا أتفقد حبالي ثلاث مرات»."
+   },
+   {
+    "text": "What is the worst part of the job? \"The wind. When it is strong, we stop. And birds don't like us in spring, because their babies are near.\"",
+    "ar": "ما أسوأ شيء في العمل؟ «الريح. حين تشتد نتوقف. والطيور لا تحبنا في الربيع، لأن صغارها قريبة»."
+   },
+   {
+    "text": "What do you see through the windows? \"Meetings, mostly! Everybody looks tired. Once a little boy was sitting under his mother's desk. He waved at me. I drew a face for him with soap. Now I draw one on that window every month. The boy is probably fifteen by now, but nobody has asked me to stop.\"",
+    "ar": "ماذا ترى عبر النوافذ؟ «اجتماعات غالبًا! يبدو الجميع متعبين. ذات مرة كان ولد صغير جالسًا تحت مكتب أمه. لوّح لي، فرسمت له وجهًا بالصابون. والآن أرسم وجهًا على تلك النافذة كل شهر. لعل الولد في الخامسة عشرة الآن، لكن لم يطلب مني أحد أن أتوقف»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nadir thinks fear is ____ in his job.",
+    "choices": [
+     "useful",
+     "a big problem",
+     "something to hide"
+    ],
+    "answer": "useful",
+    "why": "الخوف يجعله يتفقد الحبال.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why does he still draw the face?",
+    "choices": [
+     "People seem to like it",
+     "The boy asks for it",
+     "It is part of his job"
+    ],
+    "answer": "People seem to like it",
+    "why": "لم يطلب منه أحد أن يتوقف.",
+    "kind": "infer"
+   },
+   {
+    "q": "When you \"check\" your ropes, you ____ them.",
+    "choices": [
+     "look at them carefully before using",
+     "buy new ones instead of",
+     "wash with soap and water"
+    ],
+    "answer": "look at them carefully before using",
+    "why": "يتأكد من سلامتها.",
+    "kind": "word"
+   },
+   {
+    "q": "When does the team stop working?",
+    "choices": [
+     "In strong wind",
+     "In spring",
+     "During meetings"
+    ],
+    "answer": "In strong wind",
+    "why": "حين تشتد الريح.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "heights",
+    "ar": "مرتفعات"
+   },
+   {
+    "en": "ropes",
+    "ar": "حبال"
+   },
+   {
+    "en": "waved at",
+    "ar": "لوّح لـ"
+   },
+   {
+    "en": "mostly",
+    "ar": "غالبًا"
+   }
+  ]
+ },
+ "log": []
+}

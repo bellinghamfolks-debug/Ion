@@ -1,0 +1,224 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "What time and what day",
+  "titleAr": "الوقت واليوم",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "سألك أحد: What time is it? والساعة الثالثة والنصف",
+    "given": "",
+    "answers": [
+     "It's half past three.",
+     "It's three thirty.",
+     "It is three thirty.",
+     "Half past three.",
+     "Three thirty.",
+     "It is half past three."
+    ],
+    "why": "طريقتان صحيحتان."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المتجر يفتح في التاسعة.",
+    "given": "",
+    "answers": [
+     "The shop opens at nine.",
+     "The store opens at nine.",
+     "The shop opens at nine o'clock.",
+     "The store opens at nine o'clock."
+    ],
+    "why": "جدول ثابت بالمضارع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I was born ____ April.",
+    "answers": [
+     "in"
+    ],
+    "why": "in مع الشهر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We meet in Monday.",
+    "answers": [
+     "We meet on Monday.",
+     "We meet on Mondays."
+    ],
+    "why": "on مع اليوم."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الجزء الأخير بـ When",
+    "given": "The film starts at eight.",
+    "answers": [
+     "When does the film start?"
+    ],
+    "why": "does ثم أصل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اليوم الأربعاء.",
+    "given": "",
+    "answers": [
+     "Today is Wednesday.",
+     "It's Wednesday today.",
+     "It's Wednesday."
+    ],
+    "why": "الأيام بحرف كبير."
+   },
+   {
+    "kind": "say",
+    "ask": "موعدك غدًا في العاشرة صباحًا. أخبر الموظف",
+    "given": "",
+    "answers": [
+     "My appointment is tomorrow at ten.",
+     "My appointment is at ten tomorrow.",
+     "My appointment is tomorrow at ten in the morning.",
+     "I have an appointment tomorrow at ten.",
+     "I have an appointment at ten tomorrow.",
+     "It's tomorrow at ten."
+    ],
+    "why": "اليوم والساعة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The bus comes every twenty ____.",
+    "answers": [
+     "minutes"
+    ],
+    "why": "جمع بعد twenty."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I sleep at the night.",
+    "answers": [
+     "I sleep at night."
+    ],
+    "why": "at night بلا the."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بالأرقام المنطوقة",
+    "given": "7:15",
+    "answers": [
+     "a quarter past seven",
+     "seven fifteen",
+     "It's a quarter past seven.",
+     "It's seven fifteen.",
+     "quarter past seven"
+    ],
+    "why": "ربع ساعة quarter."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وصلتَ مبكرًا.",
+    "given": "",
+    "answers": [
+     "You're early.",
+     "You are early.",
+     "You came early.",
+     "You arrived early."
+    ],
+    "why": "early صفة بعد are."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "What's the ____ today? It's the fifth of May.",
+    "answers": [
+     "date"
+    ],
+    "why": "السؤال عن التاريخ."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The lesson is two hour.",
+    "answers": [
+     "The lesson is two hours.",
+     "The lesson is two hours long."
+    ],
+    "why": "جمع."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر today إلى yesterday وما يلزم",
+    "given": "Today is Sunday.",
+    "answers": [
+     "Yesterday was Sunday."
+    ],
+    "why": "is تصير was."
+   },
+   {
+    "kind": "say",
+    "ask": "تأخرت خمس دقائق. اعتذر",
+    "given": "",
+    "answers": [
+     "Sorry I'm late.",
+     "I'm sorry I'm late.",
+     "Sorry, I'm late.",
+     "I'm sorry, I'm late.",
+     "Sorry I'm five minutes late."
+    ],
+    "why": "اعتذار شائع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أراك في عطلة نهاية الأسبوع.",
+    "given": "",
+    "answers": [
+     "See you on the weekend.",
+     "See you this weekend.",
+     "See you at the weekend."
+    ],
+    "why": "on أمريكية وat بريطانية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I work ____ nine to five.",
+    "answers": [
+     "from"
+    ],
+    "why": "من … إلى: from … to."
+   },
+   {
+    "kind": "re",
+    "ask": "انفِ الجملة",
+    "given": "The museum opens on Fridays.",
+    "answers": [
+     "The museum doesn't open on Fridays.",
+     "The museum does not open on Fridays."
+    ],
+    "why": "بعد doesn't أصل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كم تستغرق الرحلة؟",
+    "given": "",
+    "answers": [
+     "How long is the trip?",
+     "How long does the trip take?",
+     "How long is the flight?",
+     "How long is the journey?"
+    ],
+    "why": "how long للمدة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "What time you wake up?",
+    "answers": [
+     "What time do you wake up?"
+    ],
+    "why": "do ضرورية."
+   }
+  ]
+ },
+ "log": []
+}

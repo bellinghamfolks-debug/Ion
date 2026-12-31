@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Say Where It Hurts",
+  "titleAr": "قل أين الألم",
+  "area": "health",
+  "goals": [
+   "قل أين الألم.",
+   "قل منذ متى.",
+   "اسأل ماذا يجب أن تفعل."
+  ],
+  "phrases": [
+   {
+    "en": "My stomach hurts",
+    "ar": "معدتي تؤلمني"
+   },
+   {
+    "en": "for two days",
+    "ar": "منذ يومين"
+   },
+   {
+    "en": "I can't",
+    "ar": "لا أستطيع"
+   },
+   {
+    "en": "What do I do?",
+    "ar": "ماذا أفعل؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Good morning, doctor. My stomach hurts, here.",
+    "ar": "صباح الخير يا دكتور. معدتي تؤلمني، هنا."
+   },
+   {
+    "en": "It hurts at night, for two days now.",
+    "ar": "تؤلمني ليلًا، منذ يومين."
+   },
+   {
+    "en": "I can't eat much. I only drink tea.",
+    "ar": "لا أستطيع أن آكل كثيرًا. أشرب الشاي فقط."
+   },
+   {
+    "en": "What do I do? Can I go to work?",
+    "ar": "ماذا أفعل؟ هل أستطيع أن أذهب إلى العمل؟"
+   }
+  ],
+  "situation": "أنت عند الطبيب، وعندك ألم منذ يومين.",
+  "role": "You are a kind doctor. Ask where it hurts, since when, and what the person ate. Speak in very short sentences.",
+  "opening": {
+   "en": "Come in. What's the problem?",
+   "ar": "تفضل. ما المشكلة؟"
+  }
+ },
+ "log": []
+}

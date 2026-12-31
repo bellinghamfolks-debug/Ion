@@ -1,0 +1,218 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My day off",
+  "titleAr": "يوم إجازتي",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: اليوم لا أعمل.",
+    "given": "",
+    "answers": [
+     "I don't work today.",
+     "I'm not working today.",
+     "I am not working today.",
+     "Today I don't work.",
+     "Today I'm not working."
+    ],
+    "why": "نفي يوم واحد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة watch",
+    "given": "She ____ cartoons on Saturday mornings.",
+    "answers": [
+     "watches"
+    ],
+    "why": "es بعد ch."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am like swimming.",
+    "answers": [
+     "I like swimming."
+    ],
+    "why": "like فعل بلا am."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي",
+    "given": "I sleep until ten.",
+    "answers": [
+     "I slept until ten."
+    ],
+    "why": "sleep ثم slept."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك زميل: What are you doing tomorrow? ستزور صديقًا",
+    "given": "",
+    "answers": [
+     "I'm visiting a friend.",
+     "I'm going to visit a friend.",
+     "I'm visiting a friend tomorrow.",
+     "I am visiting a friend.",
+     "I will visit a friend.",
+     "I'll visit a friend."
+    ],
+    "why": "خطة قريبة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ذهبنا إلى الشاطئ.",
+    "given": "",
+    "answers": [
+     "We went to the beach."
+    ],
+    "why": "go ثم went."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Yesterday I cook fish.",
+    "answers": [
+     "Yesterday I cooked fish.",
+     "Yesterday, I cooked fish."
+    ],
+    "why": "وقت مضى."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Let's ____ for a walk.",
+    "answers": [
+     "go"
+    ],
+    "why": "let's ثم أصل الفعل."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "I went shopping.",
+    "answers": [
+     "I didn't go shopping.",
+     "I did not go shopping."
+    ],
+    "why": "didn't ثم go."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل تريد أن تلعب؟",
+    "given": "",
+    "answers": [
+     "Do you want to play?"
+    ],
+    "why": "want to ثم الفعل."
+   },
+   {
+    "kind": "say",
+    "ask": "دعاك صديق إلى السينما وأنت متعب. اعتذر",
+    "given": "",
+    "answers": [
+     "Sorry, I'm tired.",
+     "I'm sorry, I'm tired.",
+     "Sorry, I'm too tired.",
+     "Sorry, I'm tired today.",
+     "No, thanks. I'm tired.",
+     "Thanks, but I'm tired."
+    ],
+    "why": "سبب قصير."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة take",
+    "given": "My brother is ____ photos of birds.",
+    "answers": [
+     "taking"
+    ],
+    "why": "نحذف e."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Did you went to the gym?",
+    "answers": [
+     "Did you go to the gym?"
+    ],
+    "why": "بعد did أصل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان الفيلم طويلًا.",
+    "given": "",
+    "answers": [
+     "The film was long.",
+     "The movie was long."
+    ],
+    "why": "was للماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ before",
+    "given": "I eat breakfast. Then I read.",
+    "answers": [
+     "I eat breakfast before I read.",
+     "Before I read, I eat breakfast.",
+     "I eat breakfast before reading."
+    ],
+    "why": "الأول قبل الثاني."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: Did you have fun? نعم، كثيرًا",
+    "given": "",
+    "answers": [
+     "Yes, a lot!",
+     "Yes, a lot.",
+     "Yes, I had a lot of fun.",
+     "Yes, I had a great time.",
+     "Yes, it was great.",
+     "Yes, I did."
+    ],
+    "why": "جواب بجملة ماضية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm good ____ chess.",
+    "answers": [
+     "at"
+    ],
+    "why": "يأتي at بعد good."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحب أن أقرأ في الحديقة.",
+    "given": "",
+    "answers": [
+     "I like to read in the park.",
+     "I like reading in the park.",
+     "I like to read in the garden.",
+     "I like reading in the garden."
+    ],
+    "why": "like تأخذ الصيغتين."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن السبب بـ Why",
+    "given": "You were late yesterday.",
+    "answers": [
+     "Why were you late yesterday?"
+    ],
+    "why": "يتقدم were."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We had a good weather.",
+    "answers": [
+     "We had good weather.",
+     "The weather was good."
+    ],
+    "why": "weather لا تُعدّ، فلا a."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,235 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Meetings that go somewhere",
+  "titleAr": "اجتماعات مثمرة",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "ابتعد النقاش عن الموضوع. أعده بلطف",
+    "given": "",
+    "answers": [
+     "Can we get back to the main point?",
+     "Let's get back to the main point.",
+     "Could we get back to the main topic?",
+     "Shall we get back to the agenda?",
+     "Let's get back to the topic.",
+     "Can we get back to the topic?",
+     "Could we get back to the main point?"
+    ],
+    "why": "إدارة النقاش بصيغة سؤال."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلب التوضيح بـ What do you mean by",
+    "given": "\"Soon\" is not clear to me.",
+    "answers": [
+     "What do you mean by \"soon\"?",
+     "What exactly do you mean by \"soon\"?"
+    ],
+    "why": "سؤال عن كلمة بعينها."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We need to discuss about who does what.",
+    "answers": [
+     "We need to discuss who does what.",
+     "We need to talk about who does what."
+    ],
+    "why": "discuss بلا about."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: دعوني ألخص ما اتفقنا عليه.",
+    "given": "",
+    "answers": [
+     "Let me summarize what we agreed on.",
+     "Let me sum up what we agreed on.",
+     "Let me sum up what we've agreed on.",
+     "Let me summarize what we've agreed on.",
+     "Let me summarize what we agreed.",
+     "Let me sum up what we've agreed.",
+     "Let me sum up what we agreed."
+    ],
+    "why": "خاتمة كل اجتماع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Let's put that question ____ hold until Omar arrives.",
+    "answers": [
+     "on"
+    ],
+    "why": "نؤجل: put on hold."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى قرار مكتوب بالمبني للمجهول",
+    "given": "We agreed that we should hire a designer.",
+    "answers": [
+     "It was agreed that a designer should be hired.",
+     "It was agreed that a designer be hired.",
+     "It was agreed that a designer would be hired."
+    ],
+    "why": "أسلوب محاضر الاجتماعات."
+   },
+   {
+    "kind": "say",
+    "ask": "قاطعك زميل. أكمل كلامك بأدب",
+    "given": "",
+    "answers": [
+     "Sorry, can I just finish?",
+     "Let me just finish my point.",
+     "If I could just finish.",
+     "Could I just finish my point?",
+     "Sorry, let me just finish.",
+     "Can I just finish my point?",
+     "Sorry, may I finish?"
+    ],
+    "why": "حزم بلا غضب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I look forward to hear your ideas.",
+    "answers": [
+     "I look forward to hearing your ideas."
+    ],
+    "why": "بعد to هنا ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة take",
+    "given": "Who will be ____ the notes today?",
+    "answers": [
+     "taking"
+    ],
+    "why": "دور جارٍ في المستقبل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما الخطوة التالية؟",
+    "given": "",
+    "answers": [
+     "What's the next step?",
+     "What is the next step?"
+    ],
+    "why": "سؤال يخرج الاجتماع من الكلام إلى العمل."
+   },
+   {
+    "kind": "re",
+    "ask": "اقترحها بـ What if",
+    "given": "Maybe we could launch in two stages.",
+    "answers": [
+     "What if we launched in two stages?",
+     "What if we launch in two stages?"
+    ],
+    "why": "اقتراح افتراضي."
+   },
+   {
+    "kind": "say",
+    "ask": "سُئلت سؤالًا لا تعرف جوابه. اعترف وعد بالرد غدًا",
+    "given": "",
+    "answers": [
+     "I don't know, but I'll find out and let you know tomorrow.",
+     "I'm not sure. I'll check and let you know tomorrow.",
+     "I don't know, but I'll let you know tomorrow.",
+     "Let me check and get back to you tomorrow.",
+     "I'll check and get back to you tomorrow.",
+     "I'm not sure, but I'll get back to you tomorrow.",
+     "I don't have the answer now, but I'll get back to you tomorrow."
+    ],
+    "why": "get back to you أعود إليك بالجواب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The meeting was longer than it needed to.",
+    "answers": [
+     "The meeting was longer than it needed to be."
+    ],
+    "why": "to be في آخر الجملة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We've run out ____ time, so let's stop here.",
+    "answers": [
+     "of"
+    ],
+    "why": "نفد الوقت."
+   },
+   {
+    "kind": "re",
+    "ask": "انقل الاعتراض وابدأ بـ Lena pointed out that",
+    "given": "\"The figures are from last year,\" said Lena.",
+    "answers": [
+     "Lena pointed out that the figures were from last year."
+    ],
+    "why": "فعل نقل دقيق."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: من يؤيد هذا الاقتراح؟",
+    "given": "",
+    "answers": [
+     "Who is in favor of this proposal?",
+     "Who's in favor of this proposal?",
+     "Who supports this proposal?",
+     "Who is in favor of this suggestion?",
+     "Who supports this suggestion?"
+    ],
+    "why": "مؤيد للشيء: in favor of."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Can everyone hear me good?",
+    "answers": [
+     "Can everyone hear me well?",
+     "Can everyone hear me clearly?",
+     "Can everyone hear me OK?"
+    ],
+    "why": "ظرف مع الفعل."
+   },
+   {
+    "kind": "say",
+    "ask": "في مكالمة جماعية تتكلم ولا أحد يعرف من أنت. عرّف بنفسك قبل الكلام",
+    "given": "",
+    "answers": [
+     "This is Karim speaking.",
+     "It's Karim here.",
+     "Karim here.",
+     "Hi, it's Karim.",
+     "Hi, this is Karim.",
+     "This is Karim."
+    ],
+    "why": "عادة مفيدة لكل من لا يرى الشاشة."
+   },
+   {
+    "kind": "re",
+    "ask": "اختم الجملة بمسؤول وموعد: Dina، قبل الأربعاء",
+    "given": "The budget needs to be checked.",
+    "answers": [
+     "Dina will check the budget by Wednesday.",
+     "Dina, could you check the budget by Wednesday?",
+     "The budget needs to be checked by Dina by Wednesday.",
+     "Dina will check the budget before Wednesday.",
+     "Dina, can you check the budget by Wednesday?"
+    ],
+    "why": "مهمة بلا اسم لا ينفذها أحد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة raise",
+    "given": "Before we finish, I'd like to ____ one more issue.",
+    "answers": [
+     "raise"
+    ],
+    "why": "نطرح موضوعًا: raise an issue."
+   }
+  ]
+ },
+ "log": []
+}

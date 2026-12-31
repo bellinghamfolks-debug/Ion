@@ -1,0 +1,352 @@
+@r-b2-01|B2|The Expert's Blind Spot|النقطة العمياء عند الخبير|everyday life
+P: Ask someone who has been driving for twenty years how to change gear, and you will get a strange answer. They will move their hands in the air, frown, and say, "Well, you just feel it." They aren't hiding anything. The knowledge has sunk so deep that they can no longer see it.
+A: اسأل من يقود منذ عشرين سنة كيف يغير ناقل الحركة، وستحصل على جواب غريب. سيحرك يديه في الهواء ويقطّب جبينه ويقول: «حسنًا، تشعر به فحسب». إنه لا يخفي شيئًا. لقد غاصت المعرفة عميقًا حتى لم يعد يراها.
+P: Teachers call this the curse of knowledge. Once you understand something, it is remarkably difficult to remember what it was like not to. The expert leaves out a step, not because it is a secret but because it no longer feels like a step. The beginner, meanwhile, assumes that everyone else understood and stays silent.
+A: يسمي المعلمون هذا «لعنة المعرفة». فبمجرد أن تفهم شيئًا يصعب جدًا أن تتذكر كيف كان الأمر قبل الفهم. يسقط الخبير خطوة، لا لأنها سر، بل لأنها لم تعد تبدو له خطوة. أما المبتدئ فيفترض أن الجميع فهموا، فيسكت.
+P: There is a cheap cure. When our clinic bought a new telephone system, the company offered to send its best engineer to train us. Our manager declined. Instead she asked for the person who had learned the system most recently. A nervous young man arrived with a page of notes headed "Things that confused me last week." It was the best training any of us had ever had.
+A: هناك علاج رخيص. حين اشترت عيادتنا نظام هاتف جديدًا عرضت الشركة أن ترسل أفضل مهندسيها لتدريبنا. اعتذرت مديرتنا، وطلبت بدلًا منه أحدث شخص تعلم النظام. جاء شاب متوتر ومعه صفحة ملاحظات عنوانها «أشياء حيرتني الأسبوع الماضي». وكان أفضل تدريب حصل عليه أي منا.
+P: That doesn't mean that experts are useless as teachers. They know which mistakes are dangerous and which are merely annoying, and no beginner can tell you that. But the good ones have a habit in common: they keep a record of their own confusion. A surgeon I know still has the notebook from her first year. She reads it every September, before the new students arrive, to remind herself how frightening an ordinary Tuesday can be.
+A: لا يعني هذا أن الخبراء معلمون لا فائدة منهم. فهم يعرفون أي الأخطاء خطر وأيها مزعج فحسب، ولا يستطيع مبتدئ أن يخبرك بذلك. لكن الجيدين منهم تجمعهم عادة: يحتفظون بسجل لحيرتهم. أعرف جراحة ما زالت تحتفظ بدفتر سنتها الأولى. تقرؤه كل سبتمبر قبل وصول الطلاب الجدد، لتذكر نفسها كم يمكن أن يكون يوم ثلاثاء عادي مخيفًا.
+P: If you are learning something at the moment, write down what confuses you today. In a year you will find the notes embarrassing. Somebody else will find them priceless.
+A: إن كنت تتعلم شيئًا الآن فاكتب ما يحيرك اليوم. بعد عام ستجد الملاحظات محرجة، وسيجدها غيرك لا تقدر بثمن.
+?main|What is the "curse of knowledge"?|Forgetting what it is like not to know|Knowing too many secrets|Being too proud to teach|لا يتذكر الخبير حال المبتدئ.
+?infer|Why did the manager refuse the best engineer?|He might skip what beginners need|He was too expensive for the clinic|He had been rude to the staff|أرادت من يتذكر الحيرة.
+?infer|What can experts do that beginners can't?|Tell serious mistakes from small ones|Explain every step in detail|Remember their first week clearly|في الفقرة الرابعة.
+?word|"Merely annoying" means ____.|annoying and nothing worse|extremely annoying|not annoying at all|مزعج لا أكثر.
+?purpose|Why does the surgeon reread her notebook?|To understand how new students feel|To check old facts before operating|To prepare questions for an exam|تذكر نفسها بخوف البداية.
++remarkably|على نحو لافت
++leaves out|يسقط
++declined|اعتذر رافضًا
++merely|مجرد
++priceless|لا يقدر بثمن
++assumes|يفترض
+@r-b2-02|B2|Whose Job Is the Last Chair?|من يعيد الكرسي الأخير؟|everyday life
+P: After every meeting in our community hall, somebody has to put away forty chairs. For years this somebody was Mrs. Kaplan, who is seventy-three. Nobody asked her to do it. Nobody asked her not to, either.
+A: بعد كل اجتماع في قاعة حينا لا بد أن يعيد أحد أربعين كرسيًا إلى مكانها. طوال سنوات كان هذا «الأحد» هو السيدة كابلان، وعمرها ثلاثة وسبعون عامًا. لم يطلب منها أحد أن تفعل ذلك، ولم يطلب منها أحد ألا تفعله أيضًا.
+P: It is easy to conclude that the rest of us were lazy. I prefer to think that we were victims of arithmetic. In a room of forty, each person carries one fortieth of the responsibility, and one fortieth of a responsibility weighs nothing. You look around, you see thirty-nine capable adults, and you put on your coat. Psychologists have observed something similar in emergencies: a person who is alone often acts sooner than a person in a crowd.
+A: من السهل أن نستنتج أننا كنا كسالى. أفضّل أن أظن أننا كنا ضحايا الحساب. ففي قاعة فيها أربعون يحمل كل شخص جزءًا من أربعين من المسؤولية، وهذا الجزء لا وزن له. تنظر حولك فترى تسعة وثلاثين بالغًا قادرًا، فتلبس معطفك. وقد لاحظ علماء النفس شيئًا شبيهًا في حالات الطوارئ: فالشخص وحده يتصرف غالبًا أسرع من الشخص وسط الحشد.
+P: We tried appeals. "Please help with the chairs," said a notice on the door, and everybody agreed with it warmly on the way out. We tried a list, which three people signed, one of them Mrs. Kaplan.
+A: جربنا المناشدة. كُتب على لافتة عند الباب: «ساعدوا من فضلكم في ترتيب الكراسي»، فوافقها الجميع بحرارة وهم خارجون. وجربنا قائمة وقّعها ثلاثة أشخاص، أحدهم السيدة كابلان.
+P: What finally worked was one sentence. At the end of a long evening about parking, the chairman said, "Before you go, would you each hang up the chair you are sitting on?" It took fifty seconds. The responsibility hadn't become smaller. It had simply been given an address.
+A: ما نجح أخيرًا جملة واحدة. ففي نهاية أمسية طويلة عن مواقف السيارات قال الرئيس: «قبل أن تذهبوا، هل يعلّق كل منكم الكرسي الذي يجلس عليه؟» استغرق الأمر خمسين ثانية. لم تصغر المسؤولية، بل صار لها عنوان فحسب.
+P: I have used the trick at home, at work, and once on a beach covered with bottles. "Someone should call her" has never made a phone ring. "Will you call her before six?" nearly always does. As for Mrs. Kaplan, she now spends the time drinking tea and telling people that they are doing it wrong.
+A: استعملت الحيلة في البيت وفي العمل، ومرة على شاطئ مليء بالزجاجات. جملة «ينبغي أن يتصل بها أحد» لم تجعل هاتفًا يرن قط. أما «هل تتصل بها قبل السادسة؟» فتفعل ذلك في الغالب. وأما السيدة كابلان فتقضي الوقت الآن في شرب الشاي وإخبار الناس بأنهم يفعلون ذلك خطأ.
+?infer|What does "given an address" mean here?|Each person knew exactly what to do|The chairs were sent to another hall|The meeting moved to a new building|صار لكل شخص مهمة محددة.
+?infer|Why did the notice on the door fail?|It was speaking to no one in particular|People couldn't read it in the dark|Mrs. Kaplan had taken it down|كلام للجميع، فلم يخص أحدًا.
+?word|"Capable adults" are people who ____.|are able to do the job|refuse to help|have a lot of free time|قادرون.
+?infer|Which request is most likely to work?|"Rana, could you lock the window?"|"Someone should lock the window."|"Windows ought to be locked."|اسم وفعل محدد.
+?tone|The writer's attitude to the neighbors is ____.|understanding and amused|bitter and disappointed|formal and distant|يلتمس لهم العذر ويمزح.
++conclude|يستنتج
++responsibility|مسؤولية
++emergencies|حالات طوارئ
++appeals|مناشدات
++warmly|بحرارة
++capable|قادر
+@r-b2-03|B2|The Price of a Free App|ثمن التطبيق المجاني|how things work
+P: A friend of mine refuses to pay for anything on his phone. He has a free weather app, a free flashlight, and a free keyboard that suggests small pictures. "Why should I pay," he asks, "when somebody is giving it away?" It's a fair question, and it deserves a better answer than "because."
+A: لي صديق يرفض أن يدفع ثمن أي شيء على هاتفه. عنده تطبيق طقس مجاني ومصباح مجاني ولوحة مفاتيح مجانية تقترح صورًا صغيرة. يسأل: «لماذا أدفع ما دام أحد يقدمه مجانًا؟» سؤال منصف يستحق جوابًا أفضل من «لأن».
+P: Somebody wrote that weather app, and somebody pays for the computers it talks to. If the money doesn't come from the user, it comes from somewhere else. Sometimes the answer is innocent: a public institute wants its forecasts to be used, or the maker sells a larger version. Often the answer is advertising. And advertising is worth more when the advertiser knows something about you.
+A: كتب أحد ذلك التطبيق، ويدفع أحد تكلفة الحواسيب التي يتصل بها. فإن لم يأتِ المال من المستعمل جاء من مكان آخر. أحيانًا يكون الجواب بريئًا: معهد عام يريد أن تُستعمل توقعاته، أو صانع يبيع نسخة أكبر. وكثيرًا ما يكون الجواب هو الإعلانات. والإعلان أعلى قيمة حين يعرف المعلن شيئًا عنك.
+P: This is where the permissions screen becomes interesting. A weather app has a good reason to ask for your location. It has no reason at all to ask for your contacts. A flashlight needs the camera light and nothing else in this world. You don't have to be an engineer to notice when a question doesn't fit the job.
+A: هنا تصبح شاشة الأذونات مثيرة. لتطبيق الطقس سبب وجيه ليسأل عن موقعك، ولا سبب عنده إطلاقًا ليسأل عن جهات اتصالك. والمصباح يحتاج إلى ضوء الكاميرا ولا شيء غيره في هذا العالم. لا يلزم أن تكون مهندسًا لتلاحظ أن السؤال لا يناسب العمل.
+P: I am not arguing that free is bad or that paid is safe. There are honest free programs, written by volunteers, that I trust more than some expensive ones, and paying for something doesn't prevent its owner from being careless with your data. My point is narrower: "free" describes the price, not the deal.
+A: لا أقول إن المجاني سيئ أو إن المدفوع آمن. هناك برامج مجانية نزيهة كتبها متطوعون أثق بها أكثر من بعض البرامج الغالية، والدفع لا يمنع صاحب البرنامج من إهمال بياناتك. فكرتي أضيق: كلمة «مجاني» تصف السعر لا الصفقة.
+P: My friend listened politely and then checked his keyboard. It had asked for "full access" two years earlier, and he had said yes, because he liked a picture of a dancing potato. He still doesn't pay for apps. But he reads the questions now.
+A: استمع صديقي بأدب ثم تفقد لوحة مفاتيحه. كانت قد طلبت «وصولًا كاملًا» قبل سنتين فوافق، لأنه أعجب بصورة بطاطا ترقص. ما زال لا يدفع ثمن التطبيقات، لكنه صار يقرأ الأسئلة.
+?main|What does "free describes the price, not the deal" mean?|You may give something other than money|Free apps are always dangerous|You should never accept a deal|قد تدفع ببياناتك أو انتباهك.
+?infer|Which request should make you suspicious?|A calculator asking for your contacts|A map asking for your location|A camera app asking for the camera|لا علاقة للحاسبة بجهات الاتصال.
+?infer|What does the dancing potato show?|How easily we say yes|How good free apps are|How little keyboards cost|وافق على كل شيء من أجل صورة.
+?word|"Innocent," used about an answer, means ____.|with no bad purpose|very young|difficult to understand|لا قصد سيئًا وراءه.
+?detail|Who writes the honest free programs that the author mentions?|Volunteers|Advertisers|His friend|كتبها متطوعون.
++deserves|يستحق
++forecasts|توقعات
++permissions|أذونات
++volunteers|متطوعون
++careless with|مهمل في
++suggests|يقترح
+@r-b2-04|B2|Letters from a Stopped Watch|رسائل من ساعة متوقفة|short human stories
+P: The watch had belonged to my grandfather, and it had stopped at twenty to five. When he died, everyone in the family wanted to know what had happened at that moment. My aunt was certain that it was the hour of his birth. My father thought it had been dropped on the day of the earthquake. I was nine, and I believed them both.
+A: كانت الساعة لجدي، وكانت قد توقفت عند الرابعة وأربعين دقيقة. حين مات أراد كل من في العائلة أن يعرف ماذا حدث في تلك اللحظة. كانت عمتي متأكدة أنها ساعة ميلاده، وظن أبي أنها سقطت يوم الزلزال. كنت في التاسعة وصدقتهما معًا.
+P: Last month I took it to Mr. Osei, who repairs watches in a shop hardly wider than his arms. He opened the back, looked through his glass for a while, and laughed. Under the cover, scratched into the metal in letters smaller than sand, were four dates and four sets of initials. "Each repairer signs," he explained. "We write to each other like this. It's the slowest post in the world."
+A: في الشهر الماضي أخذتها إلى السيد أوسي، الذي يصلح الساعات في متجر لا يكاد يكون أوسع من ذراعيه. فتح ظهرها ونظر عبر عدسته برهة ثم ضحك. تحت الغطاء كانت أربعة تواريخ وأربعة أزواج من الحروف الأولى محفورة في المعدن بحروف أصغر من الرمل. قال: «كل مصلح يوقّع. هكذا نكتب بعضنا إلى بعض. إنه أبطأ بريد في العالم».
+P: The last date was 1974. Beside it the repairer had added two words: "No fault." Mr. Osei read them aloud twice. Then he wound the watch, held it to his ear, and passed it to me. It was ticking.
+A: كان آخر تاريخ 1974، وبجانبه أضاف المصلح كلمتين: «لا عطل». قرأهما السيد أوسي بصوت عالٍ مرتين. ثم أدار زر التعبئة ورفع الساعة إلى أذنه وناولني إياها. كانت تتكّ.
+P: "There is nothing wrong with it," he said. "There was nothing wrong in 1974 either. Somebody brought it in, was told that it worked, and took it home. And then didn't wind it."
+A: قال: «لا عيب فيها، ولم يكن فيها عيب عام 1974 أيضًا. أحضرها أحد، وقيل له إنها تعمل، فأخذها إلى البيت، ثم لم يعبئها».
+P: My grandmother died in the spring of 1974. I had known that date all my life, and I had never put it next to the watch. I didn't tell my aunt what I had learned; she is ninety, and she is fond of her theory. I wind it every morning now, at twenty to eight, and I have scratched nothing inside it. Mr. Osei did that. He wrote the year, his initials, and "Still no fault."
+A: ماتت جدتي في ربيع 1974. عرفت هذا التاريخ طوال عمري، ولم أضعه قط بجانب الساعة. لم أخبر عمتي بما عرفته، فهي في التسعين، وتحب نظريتها. أعبئها الآن كل صباح في الثامنة إلا ثلثًا، ولم أحفر في داخلها شيئًا. السيد أوسي هو الذي فعل: كتب السنة وحرفيه الأولين، و«ما زال لا عطل».
+?infer|Why had the watch stopped?|Nobody wound it after his wife's death|It was damaged in an earthquake|A repairer had made a mistake|ماتت الجدة في ربيع 1974 فلم يعبئها.
+?infer|Why doesn't the narrator tell the aunt?|To let her keep a belief she loves|To keep the watch for himself|To punish her for lying|هي في التسعين وتحب نظريتها.
+?word|"The slowest post in the world" refers to ____.|messages scratched inside watches|letters sent by ship|the late delivery of a parcel|رسائل المصلحين داخل الساعة.
+?detail|What did the repairer add in 1974?|Two words|A new part|His full name|لا عطل: كلمتان.
+?tone|The story is told with ____.|quiet tenderness|loud excitement|cold anger|حنان هادئ.
++belonged to|كان ملكًا لـ
++hardly|لا يكاد
++scratched|محفور
++initials|الحروف الأولى من الاسم
++fond of|مولع بـ
++wind|يعبئ الساعة
+@r-b2-05|B2|Does Music Help You Study?|هل تساعدك الموسيقى على الدراسة؟|how things work
+P: Half of my students study with music, and the other half can't imagine how. Both halves are sure that they are right. The research, as so often, gives a slightly annoying answer: it depends on the music, on the task, and on you.
+A: نصف طلابي يدرسون مع الموسيقى، والنصف الآخر لا يتصور كيف يمكن ذلك. وكل نصف متأكد أنه على حق. والبحث، كما يحدث كثيرًا، يقدم جوابًا مزعجًا قليلًا: يعتمد الأمر على الموسيقى والمهمة وعليك أنت.
+P: Let's begin with the words. When you read or write, you are using language, and a song with words is using it too. Studies fairly consistently find that singing in a language you understand makes reading harder. Listeners often don't notice. They feel that the time passes pleasantly, and they mistake this for learning.
+A: لنبدأ بالكلمات. حين تقرأ أو تكتب فأنت تستعمل اللغة، والأغنية ذات الكلمات تستعملها أيضًا. تجد الدراسات باطراد إلى حد كبير أن الغناء بلغة تفهمها يصعّب القراءة. وكثيرًا ما لا ينتبه المستمعون. يشعرون بأن الوقت يمر ممتعًا، فيظنون ذلك تعلمًا.
+P: For simple and repetitive work the picture changes. Sorting papers, doing exercises that you have already understood, cleaning a kitchen: here music can lift your mood and keep you going, and a person who keeps going gets more done. The gain comes from the mood, not from any magic in the notes. You may have heard that listening to Mozart makes people more intelligent. The original study was much more modest than that. It found a small improvement in one kind of task, lasting a matter of minutes, and later research suggests that anything you enjoy can have a similar effect.
+A: في الأعمال البسيطة المتكررة تتغير الصورة. ترتيب الأوراق، أو حل تمارين فهمتها من قبل، أو تنظيف المطبخ: هنا يمكن للموسيقى أن ترفع مزاجك وتبقيك مستمرًا، ومن يستمر ينجز أكثر. المكسب من المزاج لا من سحر في النغمات. لعلك سمعت أن الاستماع إلى موتسارت يجعل الناس أذكى. كانت الدراسة الأصلية أكثر تواضعًا بكثير. وجدت تحسنًا صغيرًا في نوع واحد من المهام دام دقائق، وتوحي أبحاث لاحقة بأن أي شيء تستمتع به قد يكون له أثر مشابه.
+P: Silence isn't always the perfect alternative. If your only choices are a noisy office and quiet music without words, the music may win, because sudden speech is what disturbs us most.
+A: وليس الصمت دائمًا البديل المثالي. إن كان خياراك الوحيدان مكتبًا صاخبًا أو موسيقى هادئة بلا كلمات، فقد تفوز الموسيقى، لأن الكلام المفاجئ هو أكثر ما يزعجنا.
+P: So test yourself, honestly. Learn twenty words with your favorite singer and twenty without, and check both lists the next day. Don't ask which evening was nicer. Ask which list is still there.
+A: فاختبر نفسك بصدق. تعلم عشرين كلمة مع مغنيك المفضل وعشرين دونه، وراجع القائمتين في اليوم التالي. لا تسأل أي المساءين كان أجمل، بل أي القائمتين ما زالت باقية.
+?infer|Which choice fits the research best for reading a difficult article?|Quiet music without words|Your favorite songs in English|A radio talk show|الكلمات تنافس القراءة.
+?infer|What mistake do some listeners make?|They confuse enjoyment with learning|They choose music that is too quiet|They study for too long|يشعرون بالمتعة فيحسبونها تعلمًا.
+?word|"More modest," about the Mozart study, means that it claimed ____.|less than people think|more than it found|the same as other studies|ادعت أقل مما يُشاع.
+?purpose|Why does the writer suggest a test with two lists?|To give you your own evidence|To make you stop listening to music|To advertise a singer|دليلك أنت لا ظنك.
+?detail|What disturbs people most in an office?|Sudden speech|Soft music|Complete silence|في الفقرة الرابعة.
++consistently|باطراد
++repetitive|متكرر
++improvement|تحسن
++alternative|بديل
++disturbs|يزعج
++task|مهمة
+@r-b2-06|B2|A Town Meeting About a Tree|اجتماع بلدة من أجل شجرة|short human stories
+P: The tree was a plane, about a hundred and forty years old, and it was standing exactly where the new cycle path was supposed to go. The meeting began at seven. By a quarter past, two people had stopped speaking to each other for life.
+A: كانت شجرة دلب عمرها نحو مئة وأربعين عامًا، وكانت واقفة تمامًا حيث يُفترض أن يمر مسار الدراجات الجديد. بدأ الاجتماع في السابعة. وعند السابعة والربع كان شخصان قد قررا ألا يكلم أحدهما الآخر مدى الحياة.
+P: The arguments were good on both sides, which is what made it unbearable. A doctor said that three cyclists had been injured on that road in two years and that a tree can't be more valuable than a child. A retired gardener said that nobody had proposed exchanging one for the other. A shopkeeper wanted to know who would sweep the leaves, and was ignored, as she had been at every meeting since 2011.
+A: كانت الحجج جيدة عند الطرفين، وهذا ما جعل الأمر لا يطاق. قال طبيب إن ثلاثة دراجين أصيبوا في ذلك الطريق خلال سنتين، وإن شجرة لا يمكن أن تكون أغلى من طفل. وقال بستاني متقاعد إن أحدًا لم يقترح مبادلة هذا بتلك. وأرادت صاحبة متجر أن تعرف من سيكنس الأوراق، فتجاهلوها كما فعلوا في كل اجتماع منذ 2011.
+P: At nine, when everybody was hoarse, a girl of about sixteen asked to see the map. She looked at it for a moment and put her finger on the parking places opposite the tree. "What are these for?" she said. There were six of them. It was explained to her that they were for cars. "Whose?" she asked.
+A: في التاسعة، وقد بُحّت أصوات الجميع، طلبت فتاة في السادسة عشرة تقريبًا أن ترى الخريطة. نظرت إليها لحظة ثم وضعت إصبعها على مواقف السيارات المقابلة للشجرة وقالت: «لمَ هذه؟» كانت ستة. شُرح لها أنها للسيارات. فسألت: «سيارات من؟»
+P: Nobody answered at once. It turned out that four belonged to people in the room, including the doctor and the gardener. The path could pass on the other side of the road if six cars were kept somewhere else. In two hours of passionate debate about safety and nature, no one had mentioned that there was a third thing on the map, and that it was ours.
+A: لم يجب أحد فورًا. تبيّن أن أربعة منها لأشخاص في القاعة، منهم الطبيب والبستاني. كان يمكن للمسار أن يمر في الجانب الآخر من الطريق إذا وُضعت ست سيارات في مكان آخر. وفي ساعتين من النقاش الحار عن السلامة والطبيعة لم يذكر أحد أن على الخريطة شيئًا ثالثًا، وأنه يخصنا نحن.
+P: The path was finished in May. The tree is still there, and so are the leaves. I walk to my car now; it takes four minutes, and I complain about it often.
+A: اكتمل المسار في مايو. ما زالت الشجرة هناك، وكذلك الأوراق. أمشي الآن إلى سيارتي أربع دقائق، وأشتكي من ذلك كثيرًا.
+?infer|Why had no one mentioned the parking places?|They were protecting their own interest|They couldn't find the right map|They thought the girl would do it|كانت المواقف لهم هم.
+?infer|What does the last sentence show about the narrator?|He admits that he isn't a saint|He is sorry that the tree was saved|He wants to cut the path|يعترف بأنه يشتكي أيضًا.
+?main|What is the story really about?|What people leave out of a debate|The right age to cut down a tree|The dangers of cycling|الخيار الذي سكتوا عنه.
+?word|Someone who is "hoarse" has ____.|lost their voice from talking|fallen asleep in a chair|become very angry|بُحّ صوته.
+?tone|"As she had been at every meeting since 2011" is ____.|ironic|admiring|frightened|سخرية لطيفة.
++unbearable|لا يطاق
++injured|مصاب
++proposed|اقترح
++passionate|حار ومتحمس
++including|بما في ذلك
++turned out|تبيّن
+@r-b2-07|B2|Why Waiting in Line Drives Us Crazy|لماذا يثير الانتظار في الطابور جنوننا؟|how things work
+P: Passengers at an airport, so a well-known story goes, once complained about the long wait for their bags. The managers hired more staff, and the wait fell to eight minutes. The complaints continued. So the managers moved the arrival gate farther away and sent the bags to the most distant belt. Now people walked for six minutes and waited for two. The complaints stopped.
+A: تقول قصة مشهورة إن مسافرين في أحد المطارات اشتكوا من طول انتظار حقائبهم. وظّف المديرون عمالًا أكثر فانخفض الانتظار إلى ثماني دقائق، واستمرت الشكاوى. فأبعد المديرون بوابة الوصول وأرسلوا الحقائب إلى أبعد سير. صار الناس يمشون ست دقائق وينتظرون دقيقتين، فتوقفت الشكاوى.
+P: Whether or not every detail is accurate, the principle is well established. Time that is empty feels longer than time that is filled. That is why there are mirrors beside elevators and why a restaurant hands you a menu before it has a table. You aren't being served. You are being occupied.
+A: سواء صحت كل التفاصيل أم لا، فالمبدأ راسخ. الوقت الفارغ يبدو أطول من الوقت المشغول. ولهذا توجد مرايا بجانب المصاعد، ولهذا يعطيك المطعم قائمة الطعام قبل أن تتوفر عنده طاولة. إنهم لا يخدمونك، بل يشغلونك.
+P: Not knowing is worse still. Ten minutes with a sign that says "ten minutes" is a short rest. Ten minutes without a sign is a small insult. A bus company that installs a screen, or a voice that reads the times aloud, changes nothing about its buses and yet receives fewer angry calls.
+A: وعدم المعرفة أسوأ. عشر دقائق مع لافتة تقول «عشر دقائق» راحة قصيرة، وعشر دقائق بلا لافتة إهانة صغيرة. وشركة الحافلات التي تركب شاشة، أو صوتًا يقرأ الأوقات، لا تغير شيئًا في حافلاتها، ومع ذلك تتلقى مكالمات غاضبة أقل.
+P: But nothing hurts like unfairness. Most of us will stand for half an hour without a word if the line is straight, and will boil after one minute if someone slips in at the front. This explains the single snake-shaped line that you find in many banks and airports. It isn't faster than several short lines on average, or not by much; its real gift is that nobody who came after you can be served before you.
+A: لكن لا شيء يؤلم كالظلم. معظمنا يقف نصف ساعة دون كلمة إن كان الصف مستقيمًا، ويغلي بعد دقيقة واحدة إن تسلل أحد إلى المقدمة. وهذا يفسر الصف الواحد الملتوي كالأفعى الذي تجده في كثير من البنوك والمطارات. فهو في المتوسط ليس أسرع بكثير من عدة صفوف قصيرة، وميزته الحقيقية أن من جاء بعدك لا يمكن أن يُخدم قبلك.
+P: Think of this the next time you are stuck. You are probably not angry about seven minutes. You are angry because nobody told you, nobody asked you, or somebody with one item said that he was in a hurry.
+A: فكر في هذا حين تعلق في المرة القادمة. الأرجح أنك لست غاضبًا من سبع دقائق. أنت غاضب لأن أحدًا لم يخبرك، أو لم يستأذنك، أو لأن شخصًا معه غرض واحد قال إنه مستعجل.
+?infer|Why did the complaints at the airport stop?|People spent the time walking|The bags arrived much sooner|The passengers were given money|امتلأ الوقت بالمشي.
+?infer|What is the main advantage of a single snake-shaped line?|It feels fair|It looks shorter|It needs less staff|لا يسبقك من جاء بعدك.
+?word|"The principle is well established" means that it is ____.|accepted by those who study it|written on a sign|impossible to understand|راسخ ومقبول.
+?infer|Why does the writer say "whether or not every detail is accurate"?|He isn't sure that the story is exact|He invented the story himself|He was at the airport that day|يتحفظ على دقة القصة.
+?detail|What does a mirror beside an elevator do?|It keeps people busy|It makes the elevator faster|It saves electricity|يشغل الناس.
++complained about|اشتكى من
++accurate|دقيق
++insult|إهانة
++unfairness|ظلم
++on average|في المتوسط
++occupied|مشغول
+@r-b2-08|B2|The Apprentice|المتدربة|work
+P: On my first morning in the piano workshop, Mr. Halvorsen gave me a hammer the size of a thumb and told me not to use it. "For a month," he said, "you will only listen." I thought that he was joking. He was not a man who joked.
+A: في صباحي الأول في ورشة البيانو أعطاني السيد هالفورسن مطرقة بحجم الإبهام وقال لي ألا أستعملها. قال: «شهرًا كاملًا ستستمعين فقط». ظننته يمزح، ولم يكن رجلًا يمزح.
+P: So I listened. He would strike a key and look at me, and I would say that it sounded fine, and he would sigh and turn his tool by less than the width of a hair. For two weeks I honestly believed that he was inventing the differences to keep me humble. Then, on a Wednesday, he struck a note and I winced before I had time to think. He handed me the tool. "Now you may ruin something," he said.
+A: فاستمعت. كان يضرب مفتاحًا وينظر إليّ، فأقول إن الصوت جيد، فيتنهد ويدير أداته أقل من عرض شعرة. ظننت أسبوعين بصدق أنه يخترع الفروق ليعلمني التواضع. ثم في يوم أربعاء ضرب نغمة فانقبض وجهي قبل أن أجد وقتًا للتفكير. ناولني الأداة وقال: «الآن يمكنك أن تفسدي شيئًا».
+P: I ruined several things. He never raised his voice, but he had a way of saying "again" that I can still hear when I am in a hurry. He made me undo good work because it had been good by accident. "If you don't know why it is right," he said, "it's only a mistake that hasn't been noticed."
+A: أفسدت أشياء كثيرة. لم يرفع صوته قط، لكن كانت له طريقة في قول «مرة أخرى» ما زلت أسمعها حين أستعجل. جعلني أفك عملًا جيدًا لأنه كان جيدًا بالمصادفة. قال: «إن كنتِ لا تعرفين لماذا هو صحيح، فهو مجرد خطأ لم ينتبه إليه أحد».
+P: After four years he went deaf in one ear, and then, slowly, in the other. He didn't announce it. He simply began to lay his hand on the wood while I worked and to nod, or not to nod. Customers assumed that it was a habit of old age. It was several weeks before I understood that he was listening with his palm, and that he was still, quite often, right.
+A: بعد أربع سنوات فقد السمع في أذن، ثم ببطء في الأخرى. لم يعلن ذلك. بدأ فقط يضع يده على الخشب وأنا أعمل، فيومئ أو لا يومئ. ظن الزبائن أنها عادة من عادات الكِبر. ومرت أسابيع قبل أن أفهم أنه يستمع براحة يده، وأنه ما زال في كثير من الأحيان على حق.
+P: I have an apprentice of my own now. She is quick, and she finds the first month insulting. Yesterday she asked me how long it takes to learn this. I told her the truth, which is that I would let her know.
+A: عندي الآن متدربة. هي سريعة، وتجد الشهر الأول مهينًا. سألتني أمس كم يستغرق تعلم هذا. قلت لها الحقيقة، وهي أنني سأخبرها حين أعرف.
+?infer|What happened on that Wednesday?|She finally heard the difference|She broke an expensive piano|She decided to leave the workshop|انقبض وجهها لأنها سمعت الخلل.
+?infer|Why did he make her undo good work?|She couldn't explain why it was good|The customer didn't like it|He wanted to keep her longer|كان جيدًا بالمصادفة.
+?infer|What does the final sentence suggest?|She is still learning too|She has forgotten the answer|She doesn't like questions|ما زالت هي نفسها تتعلم.
+?word|To "wince" is to ____.|show pain or dislike in your face|laugh without a sound|write something down|ينقبض وجهه.
+?detail|How did the old man listen in the end?|With his hand|With a machine|Through his apprentice|براحة يده على الخشب.
++humble|متواضع
++by accident|بالمصادفة
++announce|يعلن
++palm|راحة اليد
++insulting|مهين
++ruin|يفسد
+@r-b2-09|B2|How Rumors Travel|كيف تنتقل الشائعات|how things work
+P: On Monday someone at our school said that the cook might be leaving. On Tuesday the cook was leaving. By Thursday he had been dismissed for stealing, and on Friday a parent phoned to ask whether the police had been called. The cook, who had taken two days off to visit his mother, came back to find people being unusually kind to him.
+A: يوم الاثنين قال أحد في مدرستنا إن الطباخ قد يرحل. ويوم الثلاثاء كان الطباخ راحلًا. وبحلول الخميس كان قد فُصل بسبب السرقة، ويوم الجمعة اتصل أحد الآباء ليسأل هل استُدعيت الشرطة. أما الطباخ، الذي أخذ إجازة يومين ليزور أمه، فعاد ليجد الناس لطفاء معه على غير العادة.
+P: Nobody had lied. That is the interesting part. Each person passed on roughly what they had heard, but every retelling did three small things. It lost a detail: "might" disappeared first, because doubt is hard to carry. It sharpened what was left. And it made the story fit what the teller already believed, namely that people who leave suddenly have a reason to.
+A: لم يكذب أحد، وهذا هو الجزء المثير. نقل كل شخص تقريبًا ما سمعه، لكن كل إعادة فعلت ثلاثة أشياء صغيرة. أسقطت تفصيلًا: فقد اختفت «قد» أولًا، لأن الشك صعب الحمل. وزادت ما بقي حدة. وجعلت القصة توافق ما يؤمن به الراوي أصلًا، وهو أن من يرحل فجأة لديه سبب.
+P: This isn't a modern problem, although a phone can now do in an hour what our corridor needed a week to do. Psychologists described the same pattern in the 1940s, when they asked people to look at a picture and describe it to the next person, and so on down a line. After a few steps the description was short, clear, and wrong.
+A: ليست هذه مشكلة حديثة، وإن كان الهاتف يستطيع الآن أن يفعل في ساعة ما احتاج ممرنا إلى أسبوع لفعله. وصف علماء النفس النمط نفسه في أربعينيات القرن الماضي، حين طلبوا من أشخاص أن ينظروا إلى صورة ويصفوها لمن يليهم، وهكذا على امتداد صف. وبعد خطوات قليلة كان الوصف قصيرًا واضحًا وخاطئًا.
+P: What can you do about it? You can't check everything. But you can put the doubt back. "I heard, from someone who heard" is an ugly sentence, and it stops more rumors than any denial. You can also ask the most useful question in any language: who was actually there?
+A: ماذا يمكنك أن تفعل؟ لا تستطيع أن تتحقق من كل شيء، لكنك تستطيع أن تعيد الشك إلى مكانه. عبارة «سمعت ممن سمع» جملة قبيحة، لكنها توقف من الشائعات أكثر مما يوقفه أي نفي. ويمكنك أيضًا أن تسأل أنفع سؤال في أي لغة: من كان هناك فعلًا؟
+P: As for the cook, he did leave in the end, two years later, for a hotel by the sea. When he told us, nobody passed it on. We all assumed that it was a rumor.
+A: وأما الطباخ فقد رحل في النهاية فعلًا، بعد سنتين، إلى فندق على البحر. وحين أخبرنا لم ينقل أحد الخبر، فقد ظننا جميعًا أنه شائعة.
+?infer|Why did people treat the cook kindly?|They believed he was in trouble|It was his birthday|He had brought them presents|صدقوا الشائعة فأشفقوا عليه.
+?infer|Which word is likely to be lost first in a rumor?|"Perhaps"|"Police"|"Yesterday"|كلمات الشك تسقط أولًا.
+?infer|Why is "I heard, from someone who heard" useful?|It shows how weak the source is|It sounds polite and friendly|It proves that the story is false|يكشف ضعف المصدر.
+?word|To "sharpen" a story is to make it ____.|clearer and more extreme|shorter and kinder|older and sadder|أكثر حدة.
+?tone|The last paragraph is ____.|humorous|tragic|scientific|مفارقة طريفة.
++dismissed|مفصول من العمل
++passed on|نقل
++roughly|تقريبًا
++namely|وهو
++denial|نفي
++pattern|نمط
+@r-b2-10|B2|Cooking by Ear|الطبخ بالأذن|places heard and felt
+P: When my sight began to go, well-meaning friends gave me advice about the kitchen. Buy a microwave, they said. Eat salads. One of them, a man who can't boil an egg, offered to order all my meals for me. I thanked them and took a course with a woman called Ines, who had been cooking blind for thirty years and had, she told us, fewer burns than her husband.
+A: حين بدأ بصري يضعف نصحني أصدقاء طيبو النية بشأن المطبخ. قالوا: اشترِ فرن ميكروويف، وكُل السلطات. وعرض أحدهم، وهو رجل لا يعرف أن يسلق بيضة، أن يطلب لي كل وجباتي. شكرتهم والتحقت بدورة مع امرأة اسمها إينيس، تطبخ وهي كفيفة منذ ثلاثين سنة، وحروقها كما أخبرتنا أقل من حروق زوجها.
+P: The first lesson was silence. Ines dropped a slice of onion into a pan and made us wait. Wet food hisses; when the hiss turns into a slow crackle, the water has gone and the browning begins. "People with good eyes look at the clock," she said, "and then they look at the smoke."
+A: كان الدرس الأول هو الصمت. ألقت إينيس شريحة بصل في مقلاة وجعلتنا ننتظر. الطعام الرطب يصدر هسيسًا، وحين يتحول الهسيس إلى طقطقة بطيئة يكون الماء قد ذهب وبدأ التحمير. قالت: «أصحاب العيون السليمة ينظرون إلى الساعة، ثم ينظرون إلى الدخان».
+P: Then came order. In her kitchen a knife has one home, with the blade facing the wall, and it is never, ever left in the sink. Pan handles point the same way. Salt lives in a wide bowl, not a shaker, because fingers can measure and a shaker can't. None of this is special equipment. It is simply what professional kitchens do, for the same reason: nobody there has time to look.
+A: ثم جاء النظام. للسكين في مطبخها بيت واحد، ونصلها نحو الجدار، ولا تُترك في المغسلة أبدًا أبدًا. مقابض المقالي تتجه الاتجاه نفسه. والملح في وعاء واسع لا في رشاشة، لأن الأصابع تقيس والرشاشة لا تقيس. ليس في هذا أدوات خاصة، بل هو ما تفعله المطابخ المحترفة للسبب نفسه: لا أحد هناك يملك وقتًا لينظر.
+P: What surprised me most was how much I had been missing. Bread that is done sounds hollow when you knock on its base. Cake whispers until it is ready and then goes quiet. A ripe melon gives slightly at one end. I had cooked for forty years with my eyes, and I had been cooking, it turned out, with the sound off.
+A: أكثر ما أدهشني هو كم كان يفوتني. الخبز الناضج يصدر صوتًا أجوف حين تطرق قاعه. والكعكة تهمس حتى تنضج ثم تسكت. والشمامة الناضجة تلين قليلًا عند أحد طرفيها. طبخت أربعين سنة بعينيّ، وتبيّن أنني كنت أطبخ والصوت مغلق.
+P: Last Sunday I made dinner for the friend who can't boil an egg. He sat at my table and watched, and once he shouted, "Careful, it's hot!" It was a pan that I had put there myself. I gave him the potatoes to peel. He cut his thumb.
+A: أعددت العشاء يوم الأحد الماضي لصديقي الذي لا يعرف أن يسلق بيضة. جلس إلى طاولتي يراقب، وصاح مرة: «انتبه، إنها ساخنة!» كانت مقلاة وضعتها هناك بنفسي. أعطيته البطاطا ليقشرها، فجرح إبهامه.
+?infer|Why does the writer end with the friend's cut thumb?|To show who really needed help|To warn readers about potatoes|To explain why he stopped cooking|مفارقة: الناصح هو الذي جُرح.
+?infer|Why does Ines keep salt in a bowl?|She can feel how much she takes|It stays dry for longer|It looks more professional|الأصابع تقيس.
+?word|"Well-meaning" friends ____.|want to help but may be wrong|say one thing and do another|know a great deal about food|نيتهم طيبة وقد يخطئون.
+?main|What did the writer discover?|Senses he had been ignoring|A cheaper way to shop|A cure for his eyes|كان يطبخ والصوت مغلق.
+?detail|How can you tell that bread is done?|It sounds hollow|It begins to whisper|It becomes soft at one end|صوت أجوف عند طرق قاعه.
++slightly|قليلًا
++hollow|أجوف
++measure|يقيس
++ripe|ناضج
++blade|نصل
++peel|يقشر
+@r-b2-11|B2|The Argument for Repairing Things|لماذا نصلح الأشياء|everyday life
+P: My kettle died last winter. The company told me, very politely, that a repair would cost more than a new one. I asked whether they could sell me the part. They could not. I asked what was wrong with it. They said that nobody had ever asked them that before.
+A: ماتت غلايتي الشتاء الماضي. أخبرتني الشركة بأدب شديد أن الإصلاح سيكلف أكثر من غلاية جديدة. سألت هل يمكنهم أن يبيعوني القطعة. لم يكن ذلك ممكنًا. سألت ما العيب فيها، فقالوا إن أحدًا لم يسألهم هذا من قبل.
+P: It is tempting to blame greedy manufacturers, and some of them do deserve it: there are phones whose batteries are glued in place and machines that can only be opened with a tool that isn't for sale. But we customers have played our part. We compare prices, not lifetimes. A shop that displayed how long each kettle would live, next to what it cost, would change more habits than a hundred speeches.
+A: من المغري أن نلوم المصنّعين الجشعين، وبعضهم يستحق ذلك: فهناك هواتف بطارياتها ملصقة في مكانها، وآلات لا تُفتح إلا بأداة لا تُباع. لكننا نحن الزبائن شاركنا في ذلك. نقارن الأسعار لا الأعمار. ومتجر يعرض عمر كل غلاية بجانب ثمنها سيغير من العادات أكثر مما تغيره مئة خطبة.
+P: Some governments have started to act. Several now require manufacturers to supply spare parts for years after a product is sold, and in France certain goods must carry a score showing how easily they can be repaired. These rules are recent, and it is too early to say how much they will achieve. Still, they have already changed the question, from "Is it broken?" to "Was it built to be mended?"
+A: بدأت بعض الحكومات تتحرك. فعدد منها يلزم المصنّعين الآن بتوفير قطع الغيار سنوات بعد بيع المنتج، وفي فرنسا يجب أن تحمل بعض السلع درجة تبين سهولة إصلاحها. هذه القواعد حديثة، ومن المبكر أن نقول كم ستحقق. لكنها غيرت السؤال من «هل هو مكسور؟» إلى «هل صُنع ليُصلح؟»
+P: There is a limit, of course. An old refrigerator may use so much electricity that replacing it is the greener choice, and nobody should open a microwave with a kitchen knife, because it can hold a dangerous charge even when it is unplugged. Repairing isn't a religion. It is a question worth asking before the bin.
+A: هناك حد طبعًا. فقد تستهلك ثلاجة قديمة من الكهرباء ما يجعل استبدالها الخيار الأفضل للبيئة، ولا ينبغي لأحد أن يفتح فرن ميكروويف بسكين مطبخ، لأنه قد يحتفظ بشحنة خطرة حتى وهو مفصول. الإصلاح ليس دينًا، بل سؤال يستحق أن يُطرح قبل سلة المهملات.
+P: In the end I found a woman at the market who mends radios. She opened my kettle, removed a small burned switch, and replaced it with one from a dead toaster. It cost me the price of a sandwich. She wouldn't take more. "It was nice," she said, "to be asked."
+A: وجدت في النهاية امرأة في السوق تصلح أجهزة الراديو. فتحت غلايتي، ونزعت مفتاحًا صغيرًا محترقًا، ووضعت مكانه واحدًا من محمصة خبز ميتة. كلفني ذلك ثمن شطيرة، ولم تقبل أكثر. قالت: «كان لطيفًا أن يسألني أحد».
+?infer|What would change customers' habits, according to the writer?|Seeing how long products last|Hearing many more speeches|Paying higher taxes|عرض العمر بجانب السعر.
+?infer|How does the writer show balance?|By saying when not to repair|By praising every company|By refusing to buy anything|يذكر الثلاجة والميكروويف.
+?word|"Tempting" means that something is ____.|attractive but perhaps unwise|completely true|difficult to explain|مغرٍ وقد لا يكون حكيمًا.
+?detail|Where did the new switch come from?|A dead toaster|The company|A radio|من محمصة ميتة.
+?infer|What links the beginning and the end of the text?|Hardly anyone asks about repair|The kettle was a present|The company sells radios|لم يسألهم أحد، وفرحت أن يسألها أحد.
++manufacturers|مصنّعون
++spare parts|قطع غيار
++require|يلزم
++achieve|يحقق
++unplugged|مفصول عن الكهرباء
++mended|مُصلَح
+@r-b2-12|B2|Translating a Joke|ترجمة نكتة|everyday English
+P: I interpret at conferences, which means that I say in English what somebody is saying in Arabic, about three seconds later. Medicine is hard. Law is harder. But the moment that every interpreter dreads begins with a smile and the words, "That reminds me of a joke."
+A: أعمل مترجمة فورية في المؤتمرات، أي أقول بالإنجليزية ما يقوله شخص بالعربية بعد نحو ثلاث ثوانٍ. الطب صعب، والقانون أصعب. لكن اللحظة التي يخشاها كل مترجم فوري تبدأ بابتسامة وعبارة: «هذا يذكرني بنكتة».
+P: Most jokes depend on something that doesn't travel: a word with two meanings, an accent, a politician whom nobody outside the country has heard of. You have three seconds to decide what to save. If you save the words, you lose the laugh. If you save the laugh, you may have to throw away every single word.
+A: معظم النكات يعتمد على شيء لا يسافر: كلمة لها معنيان، أو لهجة، أو سياسي لم يسمع به أحد خارج البلد. أمامك ثلاث ثوانٍ لتقرر ماذا تنقذ. إن أنقذت الكلمات خسرت الضحكة، وإن أنقذت الضحكة فقد تضطر إلى رمي كل كلمة.
+P: There is a story, told about many different interpreters, in which one of them simply said, "He is telling a joke that can't be translated. Please laugh now." The audience roared, and the speaker was delighted. I have never dared to do it. I have, however, replaced a joke about a donkey and a tax collector with one about an umbrella. The laughter arrived exactly on time. Afterwards the speaker congratulated me on my accuracy.
+A: تُروى عن مترجمين كثيرين قصة قال فيها أحدهم ببساطة: «إنه يحكي نكتة لا تُترجم. اضحكوا الآن من فضلكم». انفجر الجمهور ضحكًا وسُر المتحدث. لم أجرؤ على ذلك قط. لكنني وضعت مرة مكان نكتة عن حمار وجابي ضرائب نكتة عن مظلة. وصل الضحك في موعده تمامًا، وبعدها هنأني المتحدث على دقتي.
+P: Was it accurate? I have thought about this more than is healthy. A dictionary would say no. But he hadn't told that joke in order to inform three hundred engineers about donkeys. He had told it because the room was cold and he was nervous, and he needed them on his side. That, I translated.
+A: هل كانت ترجمة دقيقة؟ فكرت في هذا أكثر مما ينبغي. سيقول القاموس لا. لكنه لم يحكِ النكتة ليعلّم ثلاثمئة مهندس شيئًا عن الحمير، بل لأن القاعة كانت باردة وكان متوترًا ويحتاج إلى أن يكونوا في صفه. وهذا ما ترجمته.
+P: My advice to learners is related. When someone tells you a joke in English and you don't understand it, don't laugh a second late and hope. Ask. An explained joke is never funny, but a person who is willing to explain one is usually a friend.
+A: ونصيحتي للمتعلمين قريبة من هذا. حين يحكي لك أحد نكتة بالإنجليزية ولا تفهمها، فلا تضحك متأخرًا ثانية وأنت ترجو أن يمر الأمر. اسأل. النكتة المشروحة لا تُضحك أبدًا، لكن من يقبل أن يشرحها لك صديق في الغالب.
+?infer|What did the interpreter believe she had translated?|The purpose of the joke|The exact words of the joke|The rules of the tax office|غرض النكتة: كسب القاعة.
+?infer|Why is the speaker's praise amusing?|She had changed the joke completely|He hadn't heard any of the laughter|She had refused to translate|هنأها على الدقة وقد بدلت النكتة.
+?word|To "dread" something is to ____.|think of it with fear|hope for it|forget about it|يخشاه.
+?purpose|What does the last paragraph give?|Advice for language learners|A rule for interpreters|A joke about friends|نصيحة للمتعلمين.
+?detail|How long does she have before she speaks?|About three seconds|About one minute|No time at all|ثلاث ثوانٍ تقريبًا.
++depend on|يعتمد على
++audience|جمهور
++dared|تجرأ
++replaced|استبدل
++willing to|مستعد لـ
++accuracy|دقة
+@r-b2-13|B2|One Hundred Days Without Complaining|مئة يوم بلا شكوى|everyday life
+P: The rule was simple. For a hundred days I would not complain about anything, aloud or in writing. If I did, I had to start again from day one. I expected to finish in the spring. It took me until the following January.
+A: كانت القاعدة بسيطة. مئة يوم لا أشتكي فيها من شيء، لا نطقًا ولا كتابة. وإن فعلت بدأت من اليوم الأول. توقعت أن أنتهي في الربيع، فاستغرقت حتى يناير التالي.
+P: The first discovery was a shock: I had almost nothing to say. Complaining, it turned out, was how I began conversations, filled silences, and showed people that I was on their side. "Terrible traffic, wasn't it?" is not really about traffic. When I removed it, there was a hole where the friendliness used to be, and I had to look for something else to put in it.
+A: كان الاكتشاف الأول صادمًا: لم يكن عندي تقريبًا ما أقوله. تبيّن أن الشكوى هي طريقتي في بدء الحديث وملء الصمت وإظهار أنني في صف الناس. فعبارة «زحام فظيع، أليس كذلك؟» ليست عن الزحام حقًا. وحين حذفتها بقي ثقب مكان الود، وكان عليّ أن أبحث عن شيء آخر أضعه فيه.
+P: The second discovery was more complicated. In May my neighbor's builders began work at six every morning. On day thirty-one I knocked on his door and asked whether they could start at eight. Was that a complaint? I decided that it wasn't, and I still think so. A complaint tells everybody except the person who can change something. A request goes to the right door.
+A: أما الاكتشاف الثاني فكان أعقد. في مايو بدأ عمال جاري يعملون في السادسة كل صباح. وفي اليوم الحادي والثلاثين طرقت بابه وسألته هل يمكنهم أن يبدؤوا في الثامنة. هل كانت تلك شكوى؟ قررت أنها ليست كذلك، وما زلت أرى هذا. الشكوى تخبر الجميع إلا من يستطيع أن يغير شيئًا، أما الطلب فيذهب إلى الباب الصحيح.
+P: Some people find experiments like mine irritating, and they have a point. A person in real trouble needs to be able to say so, and a world in which nobody complains would be very comfortable for those who cause the trouble. I failed on day seventy-eight, when a friend received bad news from a hospital that had lost her file. I said several things about the hospital. I would say them again.
+A: يجد بعض الناس تجارب كتجربتي مستفزة، ولهم بعض الحق. فمن هو في محنة حقيقية يحتاج إلى أن يقول ذلك، وعالم لا يشتكي فيه أحد سيكون مريحًا جدًا لمن يسبب المتاعب. فشلت في اليوم الثامن والسبعين، حين تلقت صديقة خبرًا سيئًا من مستشفى أضاع ملفها. قلت أشياء عديدة عن المستشفى، وسأقولها مرة أخرى.
+P: Now the experiment is over, and I complain when I feel like it. But I hear myself doing it. There is usually a small pause, about the length of a breath, in which I ask whether I'm talking to the right door.
+A: انتهت التجربة الآن، وأشتكي حين أشاء. لكنني أسمع نفسي وأنا أفعل. هناك في الغالب وقفة قصيرة بطول نفَس، أسأل فيها: هل أكلم الباب الصحيح؟
+?word|In this text, "the right door" is ____.|the person who can change things|the main entrance to a hospital|the neighbor's garage|من يستطيع أن يغير.
+?infer|How does the writer feel about failing on day seventy-eight?|He doesn't regret it|He is ashamed of it|He blames his friend|سأقولها مرة أخرى.
+?infer|What did complaining do for him before?|It helped him connect with people|It made him feel ill|It saved him time|كان يبدأ به الأحاديث.
+?main|Which sentence sums up the text?|Turn complaints into requests|Never say anything negative|Complain more often|حوّل الشكوى إلى طلب.
+?detail|Why did the experiment take so long?|Each complaint meant starting again|He was ill in the spring|The builders interrupted him|يعود إلى اليوم الأول.
++aloud|بصوت مسموع
++shock|صدمة
++complicated|معقد
++irritating|مستفز
++cause|يسبب
++request|طلب
+@r-b2-14|B2|Why Maps Lie a Little|لماذا تكذب الخرائط قليلًا|how things work
+P: Peel an orange in one piece and try to press the skin flat on a table. It tears, or it stretches; it will not lie still. Every maker of world maps faces the same difficulty. The Earth is round, paper is flat, and something has to give.
+A: قشّر برتقالة قطعة واحدة وحاول أن تبسط القشرة على طاولة. تتمزق أو تتمدد، ولن تستوي. يواجه كل صانع لخرائط العالم الصعوبة نفسها. الأرض كروية والورق مسطح، ولا بد من التضحية بشيء.
+P: The map that hangs in many classrooms is based on a design from 1569 by Gerardus Mercator. He made it for sailors. On his map a straight line keeps the same compass direction from beginning to end, which is exactly what you want in the middle of an ocean. The price is size. The farther a place lies from the equator, the larger it is drawn. Greenland looks about as big as Africa. In reality Africa is roughly fourteen times larger.
+A: الخريطة المعلقة في كثير من الفصول مبنية على تصميم وضعه جيراردوس مركاتور عام 1569. صنعها للبحارة. فالخط المستقيم على خريطته يحافظ على اتجاه البوصلة نفسه من أوله إلى آخره، وهذا ما تريده بالضبط وسط المحيط. والثمن هو الحجم. كلما ابتعد المكان عن خط الاستواء رُسم أكبر. تبدو غرينلاند في حجم إفريقيا تقريبًا، وإفريقيا في الواقع أكبر منها بنحو أربع عشرة مرة.
+P: Other maps make other bargains. Some show areas correctly and pull the shapes until the continents look like washing on a line. Some try to be a little wrong about everything and very wrong about nothing. None of them is the true one, and a mapmaker who says otherwise is selling something.
+A: وتعقد خرائط أخرى صفقات أخرى. فبعضها يظهر المساحات صحيحة ويمط الأشكال حتى تبدو القارات كغسيل على حبل. وبعضها يحاول أن يخطئ قليلًا في كل شيء وألا يخطئ كثيرًا في أي شيء. لا واحدة منها هي الصحيحة، ومن يقول غير ذلك من صانعي الخرائط يبيعك شيئًا.
+P: My daughter's school has a globe with raised mountains, made for students who read with their fingers. The class was asked to compare it with the map on the wall. One boy put a hand on Greenland, then on Africa, then on Greenland again, and announced that the wall was wrong. He has never seen either of them. He was the first to notice.
+A: في مدرسة ابنتي كرة أرضية بجبال بارزة، صُنعت للطلاب الذين يقرؤون بأصابعهم. طُلب من الصف أن يقارنها بالخريطة التي على الجدار. وضع ولد يده على غرينلاند ثم على إفريقيا ثم على غرينلاند مرة أخرى، وأعلن أن الجدار مخطئ. لم يرَ أيًا منهما قط، وكان أول من انتبه.
+P: The lesson isn't that maps are useless. It is that every map answers one question well, and that you should find out which question before you ask it another.
+A: ليس الدرس أن الخرائط بلا فائدة، بل أن كل خريطة تجيب جيدًا عن سؤال واحد، وأن عليك أن تعرف أي سؤال هو قبل أن تسألها غيره.
+?infer|What was Mercator's map designed to do well?|Help ships keep their direction|Show the real size of countries|Decorate classrooms|الخط المستقيم يحفظ الاتجاه.
+?infer|How did the boy find the mistake?|By touching a globe|By reading a book|By asking his teacher|قارن بيده على الكرة البارزة.
+?word|"Something has to give" here means that ____.|a perfect result is impossible|someone must pay money|the paper must be thrown away|لا بد من التضحية بشيء.
+?detail|How much larger is Africa than Greenland?|About fourteen times|About twice|They are equal|نحو أربع عشرة مرة.
+?main|What is the text's final message?|Know what a map is for|Never trust any map|Use only round maps|اعرف السؤال الذي تجيب عنه الخريطة.
++stretches|يتمدد
++roughly|تقريبًا
++equator|خط الاستواء
++continents|قارات
++announced|أعلن
++difficulty|صعوبة
+@r-b2-15|B2|Dear Future Tenant|إلى الساكن القادم|short human stories
+P: Welcome. If you are reading this, you have found the loose board under the window, which took me three years. I'm leaving on Friday, and there are some things that the owner won't mention.
+A: أهلًا بك. إن كنت تقرأ هذا فقد وجدت اللوح المرتخي تحت النافذة، الذي احتجت ثلاث سنوات لأجده. سأرحل يوم الجمعة، وهناك أشياء لن يذكرها المالك.
+P: The hot tap is on the right, not the left. The oven is twenty degrees hotter than it claims. The bang at night, at about half past two, is the pipe behind the wardrobe; it's not a ghost, although I named it Walter during my first winter, and you may find, as I did, that it is less frightening once it has a name.
+A: صنبور الماء الساخن على اليمين لا على اليسار. والفرن أسخن مما يدّعي بعشرين درجة. والضربة التي تُسمع ليلًا في الثانية والنصف تقريبًا هي الأنبوب خلف خزانة الملابس، وليست شبحًا، وإن كنت سميته والتر في شتائي الأول، وقد تجد كما وجدت أنه أقل إخافة حين يصير له اسم.
+P: The woman downstairs will knock on your ceiling, by which I mean her ceiling, if you walk around in shoes after ten. For a year I took this as an attack. Then I met her on the stairs with a heavy bag, carried it up, and learned that her husband works nights at the hospital and sleeps at odd hours. I bought slippers. She started leaving soup. I can't promise the soup, but I recommend the slippers.
+A: ستطرق المرأة في الأسفل سقفك، وأعني سقفها، إن مشيت بالحذاء بعد العاشرة. عددت ذلك هجومًا طوال سنة. ثم التقيتها على الدرج ومعها حقيبة ثقيلة، فحملتها لها، وعرفت أن زوجها يعمل ليلًا في المستشفى وينام في ساعات غريبة. اشتريت خفّين، فبدأت تترك لي الحساء. لا أستطيع أن أعدك بالحساء، لكنني أوصي بالخفين.
+P: I came here after a divorce, with two suitcases and a lamp. I hated the wallpaper, and I was going to change it as soon as I felt better. I noticed last week that I had never changed it. I also noticed that I no longer know when I stopped hating it.
+A: جئت إلى هنا بعد طلاق، ومعي حقيبتان ومصباح. كرهت ورق الجدران، وكنت سأغيره حالما أتحسن. انتبهت الأسبوع الماضي إلى أنني لم أغيره قط، وإلى أنني لم أعد أعرف متى توقفت عن كرهه.
+P: So change the wallpaper, or don't. Be patient with Walter. And when you leave, put a note back under this board. I wasn't the first, either. There is an older one behind mine; it's about the tap.
+A: فغيّر ورق الجدران أو لا تغيره. وكن صبورًا مع والتر. وحين ترحل أعد ورقة تحت هذا اللوح. لم أكن الأول أيضًا، فخلف ورقتي ورقة أقدم، وهي عن الصنبور.
+?infer|What changed the writer's view of the neighbor?|Learning the reason for the noise|Moving to another floor|Buying her some soup|عرف أن زوجها ينام في ساعات غريبة.
+?infer|What does the wallpaper stand for?|How slowly the writer healed|How poor the owner is|How badly the walls were built|لم يعد يكرهه: شُفي دون أن ينتبه.
+?word|"Odd hours" are times that are ____.|unusual|very short|in the evening|غير معتادة.
+?detail|What is Walter?|A pipe|A cat|The owner|الأنبوب خلف الخزانة.
+?infer|What does the older note tell us?|Tenants have been helping each other for years|The owner writes the notes|The tap was repaired long ago|سلسلة ساكنين يساعد بعضهم بعضًا.
++loose|مرتخٍ
++claims|يدّعي
++ceiling|سقف
++wardrobe|خزانة ملابس
++odd|غريب
++frightening|مخيف
+@r-b2-16|B2|The Science of Second Languages at Fifty|تعلم لغة في الخمسين|how things work
+P: "I'm too old for this," says at least one person in every first lesson. They have usually heard that there is a window for learning languages, that it closes in childhood, and that whoever arrives late must stand outside in the cold.
+A: «أنا أكبر من أن أتعلم هذا». يقولها شخص واحد على الأقل في كل درس أول. وغالبًا ما يكون قد سمع أن لتعلم اللغات نافذة تُغلق في الطفولة، وأن من يتأخر عليه أن يقف خارجًا في البرد.
+P: There is some truth in it. People who begin as young children are far more likely to end up sounding like native speakers. Accent is the part of a language that gives most trouble to adults, and very few lose theirs completely. But an accent isn't a mistake. It is a sign that you know at least one more language than the person who has noticed it.
+A: في ذلك بعض الصواب. فمن يبدأ طفلًا صغيرًا أقرب بكثير إلى أن يتكلم كأهل اللغة. واللكنة هي أكثر أجزاء اللغة إتعابًا للكبار، وقليلون جدًا يفقدون لكنتهم تمامًا. لكن اللكنة ليست خطأ، بل علامة على أنك تعرف لغة أكثر ممن لاحظها على الأقل.
+P: In other areas adults do surprisingly well. In the first months they generally learn faster than children do, because they already know how to study, how to guess from context, and what a past tense is for. What they lack is less ability than time. A child who moves abroad is surrounded by the new language for ten hours a day, and nobody laughs when he says "two foots." A fifty-year-old gets forty minutes after work and feels foolish for thirty of them.
+A: وفي جوانب أخرى يبلي الكبار بلاء مفاجئًا. ففي الأشهر الأولى يتعلمون عمومًا أسرع من الأطفال، لأنهم يعرفون كيف يدرسون وكيف يخمنون من السياق وما فائدة الفعل الماضي. ما ينقصهم هو الوقت أكثر من القدرة. فالطفل الذي ينتقل إلى الخارج تحيط به اللغة الجديدة عشر ساعات في اليوم، ولا يضحك أحد حين يخطئ في الجمع. أما ابن الخمسين فله أربعون دقيقة بعد العمل، يشعر بالحرج في ثلاثين منها.
+P: So the useful advice isn't "be younger." It is to copy the parts of childhood that can be copied. Hear the language every day, even while you wash the dishes. Say things before they are perfect. Repeat the same story ten times, as children demand. And sleep, because memories seem to settle during the night.
+A: فالنصيحة المفيدة ليست «كن أصغر»، بل أن تقلد ما يمكن تقليده من الطفولة. اسمع اللغة كل يوم، ولو وأنت تغسل الصحون. قل الأشياء قبل أن تكتمل. أعد القصة نفسها عشر مرات كما يطلب الأطفال. ونم، لأن الذكريات تستقر في الليل على ما يبدو.
+P: My oldest student began at seventy-one in order to speak to a granddaughter in Toronto. He still says "I am agree." Last month the girl phoned him, crying, because she had failed an exam, and they talked for an hour. He tells me that he didn't notice which language it was in.
+A: بدأ أكبر طلابي وهو في الحادية والسبعين ليتكلم مع حفيدته في تورونتو. ما زال يخطئ في فعل «أوافق». اتصلت به البنت الشهر الماضي باكية لأنها رسبت في امتحان، وتكلما ساعة. يقول لي إنه لم ينتبه بأي لغة كان الحديث.
+?main|What is the writer's main point?|Adults lack time more than ability|Children learn grammar better at first|Accents should be corrected early|ينقصهم الوقت لا القدرة.
+?infer|What does the grandfather's story show?|Real communication matters more than perfection|He should repeat the course|His granddaughter speaks no English|تكلما ساعة رغم الخطأ.
+?word|"Context" helps you to guess a word from ____.|the words and situation around it|its first letter|its sound alone|السياق المحيط به.
+?infer|According to the text, a foreign accent shows that someone ____.|speaks more than one language|has not studied enough|started before the age of ten|علامة على لغة إضافية.
+?detail|What is hardest for adults?|Accent|Past tenses|Studying|اللكنة أكثر ما يتعبهم.
++childhood|طفولة
++surprisingly|على نحو مفاجئ
++surrounded by|محاط بـ
++foolish|أحمق
++ability|قدرة
++context|سياق

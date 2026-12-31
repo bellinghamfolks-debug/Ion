@@ -1,0 +1,773 @@
+{
+ "doc": [
+  {
+   "title": "The Locked Tower",
+   "titleAr": "البرج المقفل",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben turned the key twice, as he had done every Tuesday for eleven years, and the tower door gave its usual groan.",
+     "ar": "أدار بن المفتاح مرتين كما يفعل كل ثلاثاء منذ إحدى عشرة سنة، وأنّ باب البرج أنينه المعتاد."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "You heard that. Nobody could have come through here without half the town knowing.",
+     "ar": "سمعتم ذلك. ما كان لأحد أن يمر من هنا دون أن يعرف نصف البلدة."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Unless he came by the roof.",
+     "ar": "إلا إذا جاء من السطح."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "In which case he's a pigeon. Mind the third step.",
+     "ar": "في هذه الحالة هو حمامة. انتبهوا للدرجة الثالثة."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They climbed in single file, Lina counting under her breath, Mrs. Reed refusing three separate offers of an arm.",
+     "ar": "صعدوا واحدًا خلف آخر، ولينا تعد همسًا، والسيدة ريد ترفض ثلاثة عروض متتالية بأن تتكئ على ذراع."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Stop a moment. If a bell this size had just been rung, wouldn't we feel it? The air ought to be humming.",
+     "ar": "توقفوا لحظة. لو أن جرسًا بهذا الحجم دُق للتو، ألم نكن لنشعر به؟ ينبغي أن يكون الهواء يهمهم."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She laid her palm against the bronze. It was as cold and as still as a gravestone.",
+     "ar": "وضعت راحة يدها على البرونز. كان باردًا ساكنًا كشاهد قبر."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Give me your other hand, and feel inside.",
+     "ar": "أعطيني يدك الأخرى وتحسسي من الداخل."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "There's cloth on it. Somebody has wrapped the clapper.",
+     "ar": "عليه قماش. لقد لفّ أحدهم لسان الجرس."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I did. I wrap it every Tuesday night, so that the wind won't ring it. That's my own scarf, and that's my own knot.",
+     "ar": "أنا فعلت. ألفّه كل ليلة ثلاثاء كي لا تدقه الريح. هذا وشاحي، وهذه عقدتي."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "So the bell we all heard can't have been this bell.",
+     "ar": "إذن الجرس الذي سمعناه جميعًا لا يمكن أن يكون هذا الجرس."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "There isn't another one, Omar. The church sold theirs in the war.",
+     "ar": "لا يوجد غيره يا عمر. باعت الكنيسة جرسها أيام الحرب."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then either four people imagined the same thing at the same second, or there's a bell in this town that nobody has told us about.",
+     "ar": "إذن إما أن أربعة أشخاص توهموا الشيء نفسه في الثانية نفسها، أو أن في هذه البلدة جرسًا لم يخبرنا به أحد."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Three strokes, evenly spaced, about two seconds apart. That's not the wind, and it's not a child. That's how Ellen taught me.",
+     "ar": "ثلاث دقات متساوية البعد، بينها نحو ثانيتين. ليست هذه الريح ولا طفلًا. هكذا علمتني إلين."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Nobody cared to answer that. Far below, a car horn sounded twice.",
+     "ar": "لم يرغب أحد في أن يجيب عن ذلك. وفي الأسفل البعيد سُمع بوق سيارة مرتين."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "That's my cousin. Lina, your train leaves in thirty-five minutes.",
+     "ar": "هذا ابن عمي. لينا، قطارك يغادر بعد خمس وثلاثين دقيقة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I can't possibly leave now.",
+     "ar": "لا يمكنني أن أرحل الآن إطلاقًا."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "You can, and you will. I once gave up a voice for a mystery I was too frightened to look into. I won't have you give up yours for one that will keep.",
+     "ar": "تستطيعين، وستفعلين. تخليت مرة عن صوت بسبب لغز خفت أن أنظر فيه. ولن أدعك تتخلين عن صوتك من أجل لغز يستطيع أن ينتظر."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Promise me that you'll record it if it comes again. All of it, and the silence afterwards as well.",
+     "ar": "عدوني بأن تسجلوه إن عاد. كله، والصمت الذي بعده أيضًا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Why the silence?",
+     "ar": "ولماذا الصمت؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Because that's where a room gives itself away. You taught me that.",
+     "ar": "لأن المكان يفضح نفسه هناك. أنت علمتني ذلك."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "She was halfway down the stairs before she realized that, for the first time, she had said goodbye to all of them at once.",
+     "ar": "كانت قد نزلت نصف الدرج حين أدركت أنها لأول مرة ودّعتهم جميعًا دفعة واحدة."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How do they know that the tower bell didn't ring?",
+     "choices": [
+      "Its clapper was wrapped in cloth.",
+      "The door had been broken open.",
+      "The rope was missing."
+     ],
+     "answer": "Its clapper was wrapped in cloth.",
+     "why": "القماش بعقدة بن ما زال ملفوفًا حول لسان الجرس."
+    },
+    {
+     "q": "What strikes Ben about the three strokes?",
+     "choices": [
+      "They match his sister's way of ringing.",
+      "They were rung by a frightened child.",
+      "They came exactly on time."
+     ],
+     "answer": "They match his sister's way of ringing.",
+     "why": "متساوية كما علمته إلين."
+    },
+    {
+     "q": "Why does Mrs. Reed insist that Lina go?",
+     "choices": [
+      "She once lost her own career to fear.",
+      "She is tired of having a guest.",
+      "She already knows who has been ringing the bell."
+     ],
+     "answer": "She once lost her own career to fear.",
+     "why": "تخلت عن صوتها يومًا ولا تريد ذلك للينا."
+    }
+   ],
+   "words": [
+    {
+     "en": "groan",
+     "ar": "أنين"
+    },
+    {
+     "en": "under her breath",
+     "ar": "همسًا"
+    },
+    {
+     "en": "gives itself away",
+     "ar": "يفضح نفسه"
+    },
+    {
+     "en": "evenly",
+     "ar": "بالتساوي"
+    },
+    {
+     "en": "look into",
+     "ar": "يحقق في"
+    }
+   ]
+  },
+  {
+   "title": "Something You Can't Explain",
+   "titleAr": "شيء لا تستطيع تفسيره",
+   "lines": [
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Dear all, London is very large, and nobody in it has said good morning to me on purpose.",
+     "ar": "أعزائي جميعًا، لندن كبيرة جدًا، ولم يقل لي فيها أحد صباح الخير عمدًا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "There are eleven of us in the class. They all seem to have been making documentaries since they were in their cradles.",
+     "ar": "نحن أحد عشر في الصف. يبدو أنهم جميعًا يصنعون الأفلام الوثائقية منذ كانوا في المهد."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "Five minutes, by the end of term. One sound that you can't explain. If you can explain it, choose another.",
+     "ar": "خمس دقائق قبل نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "us-female",
+     "text": "What if we find the explanation halfway through?",
+     "ar": "وماذا لو وجدنا التفسير في منتصف الطريق؟"
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "Then you'll have a much better five minutes, and a much worse month.",
+     "ar": "عندها ستحصلين على خمس دقائق أفضل بكثير وشهر أسوأ بكثير."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I thought of the bell at once, and I said nothing, which I've noticed is what I do here.",
+     "ar": "فكرت في الجرس فورًا ولم أقل شيئًا، وقد لاحظت أن هذا ما أفعله هنا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "On Wednesday a message arrived from Ben. It had come again, at ten past six in the morning, in thick fog, and he had caught it.",
+     "ar": "وصلت يوم الأربعاء رسالة من بن. لقد عاد الصوت في السادسة وعشر دقائق صباحًا في ضباب كثيف، وتمكن من تسجيله."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "us-female",
+     "text": "You've been listening to the same nine seconds since lunch. Is it a boy?",
+     "ar": "تستمعين إلى الثواني التسع نفسها منذ الغداء. هل هو فتى؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It's a bell. Would you mind telling me what you hear? Don't try to be clever. Just say.",
+     "ar": "إنه جرس. هل لك أن تخبريني بما تسمعين؟ لا تحاولي أن تكوني ذكية. قولي فحسب."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "us-female",
+     "text": "It's lovely. It's very clean. And there's a sort of slap underneath it, wet, like somebody shaking out a towel.",
+     "ar": "إنه جميل ونقي جدًا. وتحته ما يشبه صفعة رطبة، كمن ينفض منشفة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Clean. That's it. That's what has been bothering me.",
+     "ar": "نقي. هذا هو. هذا ما كان يزعجني."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "The school bell has a crack in it. It has buzzed at the end of every note since 1962, when a nine-year-old boy hit it with a hammer to see what would happen.",
+     "ar": "في جرس المدرسة شرخ. وهو يطن في نهاية كل دقة منذ عام 1962، حين ضربه ولد في التاسعة بمطرقة ليرى ماذا يحدث."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "us-female",
+     "text": "Anyone you know?",
+     "ar": "هل هو أحد تعرفينه؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Ben, naturally. He has been apologizing to it every Tuesday since.",
+     "ar": "بن طبعًا. وهو يعتذر إليه كل ثلاثاء منذ ذلك الحين."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "May I? Play me the last two seconds again. Not the bell. The tail.",
+     "ar": "هل تسمحين؟ أعيدي عليّ آخر ثانيتين. لا الجرس، بل ذيله."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "That isn't a street, and it isn't a building. There's nothing for the sound to come back from. Whatever that is, it's standing in the open, next to water.",
+     "ar": "ليس هذا شارعًا ولا مبنى. لا شيء يرتد عنه الصوت. أيًا كان هذا فهو قائم في العراء بجانب الماء."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "But the harbor wall would send it back. We'd hear an echo.",
+     "ar": "لكن جدار الميناء كان سيرده. كنا سنسمع صدى."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "Then it's on the far side of the harbor wall, isn't it?",
+     "ar": "فهو إذن على الجانب البعيد من جدار الميناء، أليس كذلك؟"
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I called Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen.",
+     "ar": "اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "\"It isn't in the town,\" I told him. \"It never was. Ben, it's coming from the sea.\"",
+     "ar": "قلت له: «ليس في البلدة، ولم يكن فيها قط. بن، إنه يأتي من البحر»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "There was such a long pause that I thought the line had gone dead.",
+     "ar": "ساد صمت طويل حتى ظننت أن الخط انقطع."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Then he said, very quietly, \"There's nothing out there but the light.\"",
+     "ar": "ثم قال بصوت خافت جدًا: «لا يوجد هناك شيء سوى المنارة»."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does the word \"clean\" help Lina realize?",
+     "choices": [
+      "The recorded bell isn't the school's.",
+      "The recording was edited by a professional.",
+      "Ben has repaired the crack."
+     ],
+     "answer": "The recorded bell isn't the school's.",
+     "why": "جرس المدرسة مشروخ ويطن في آخره."
+    },
+    {
+     "q": "How does Vale work out where the bell is?",
+     "choices": [
+      "There is no echo in the recording.",
+      "He recognizes the lighthouse.",
+      "He has visited the harbor before."
+     ],
+     "answer": "There is no echo in the recording.",
+     "why": "لا شيء يرتد عنه الصوت، فهو في العراء قرب الماء."
+    },
+    {
+     "q": "How does Lina feel in London at first?",
+     "choices": [
+      "out of place and quiet",
+      "proud and talkative",
+      "bored and superior"
+     ],
+     "answer": "out of place and quiet",
+     "why": "تسكت ولا أحد يحييها."
+    }
+   ],
+   "words": [
+    {
+     "en": "on purpose",
+     "ar": "عمدًا"
+    },
+    {
+     "en": "term",
+     "ar": "فصل دراسي"
+    },
+    {
+     "en": "echo",
+     "ar": "صدى"
+    },
+    {
+     "en": "corridor",
+     "ar": "ممر"
+    },
+    {
+     "en": "gone dead",
+     "ar": "انقطع الخط"
+    }
+   ]
+  },
+  {
+   "title": "Fog on the Water",
+   "titleAr": "ضباب فوق الماء",
+   "lines": [
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "By the middle of October they had a chart on the studio wall, and Omar had become insufferable about it.",
+     "ar": "بحلول منتصف أكتوبر كان على جدار الاستوديو جدول، وصار عمر لا يطاق بسببه."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Nine times in five weeks. Never when it's clear, never when it's windy, and always at ten past six, morning or evening.",
+     "ar": "تسع مرات في خمسة أسابيع. لا يحدث أبدًا في الصحو ولا في الريح، ودائمًا في السادسة وعشر دقائق، صباحًا أو مساءً."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Fog. It rings in fog.",
+     "ar": "الضباب. إنه يدق في الضباب."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "The lighthouse did have a fog bell, before they put in the electric horn. I'd forgotten all about it.",
+     "ar": "كان للمنارة جرس ضباب فعلًا قبل أن يركّبوا البوق الكهربائي. كنت قد نسيته تمامًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "But there hasn't been a keeper on Gull Island since before I was born. It's all automatic now.",
+     "ar": "لكن لم يكن على جزيرة النورس حارس منذ ما قبل ولادتي. كل شيء آلي الآن."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "The light's automatic. The kettle isn't.",
+     "ar": "المنارة آلية، أما الغلاية فلا."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "I beg your pardon?",
+     "ar": "عفوًا؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "My grandson passes close to the rocks when he's setting his pots. He says that he smelled toast.",
+     "ar": "يمر حفيدي قريبًا من الصخور حين يضع سلاله. يقول إنه شم رائحة خبز محمص."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "And neither of you thought to mention it?",
+     "ar": "ولم يخطر لأي منكما أن يذكر ذلك؟"
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "I'm mentioning it. A person's entitled to toast. I took it for one of those bird counters.",
+     "ar": "ها أنا أذكره. من حق المرء أن يأكل خبزًا محمصًا. ظننته واحدًا من عدّادي الطيور."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Ben had gone to the window, though there was nothing beyond it that evening but a soft gray blank.",
+     "ar": "كان بن قد ذهب إلى النافذة، مع أنه لم يكن خلفها ذلك المساء سوى فراغ رمادي ناعم."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "Somebody is living in Ellen's lighthouse, and ringing Ellen's signal at the hour when I used to ring back.",
+     "ar": "هناك من يسكن منارة إلين ويدق إشارة إلين في الساعة التي كنت أرد فيها."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Ring back? You never told us that it was a conversation.",
+     "ar": "ترد؟ لم تخبرنا قط أنها كانت محادثة."
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "The summer she worked there, three bells from her meant \"I'm safe,\" and three from me meant \"So are we.\" After she went away, I kept up my half.",
+     "ar": "في الصيف الذي عملت فيه هناك كانت ثلاث دقات منها تعني «أنا بخير»، وثلاث مني تعني «ونحن أيضًا». وبعد رحيلها واصلت نصيبي منها."
+    },
+    {
+     "speaker": "Mrs. Reed",
+     "voice": "uk-female",
+     "text": "For more than thirty years, Ben? To an empty rock?",
+     "ar": "أكثر من ثلاثين سنة يا بن؟ لصخرة خالية؟"
+    },
+    {
+     "speaker": "Ben",
+     "voice": "uk-male",
+     "text": "It didn't feel empty. It felt like someone being late.",
+     "ar": "لم أشعر بأنها خالية، بل شعرت كأن أحدًا تأخر."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Nobody laughed. Out beyond the wall, muffled and perfectly distinct, came three strokes of a bell.",
+     "ar": "لم يضحك أحد. ومن وراء الجدار جاءت ثلاث دقات جرس، مكتومة وواضحة تمامًا."
+    },
+    {
+     "speaker": "Omar",
+     "voice": "young-male",
+     "text": "Ten past six.",
+     "ar": "السادسة وعشر دقائق."
+    },
+    {
+     "speaker": "Jack",
+     "voice": "us-male",
+     "text": "Well, don't stand there, man. Answer it.",
+     "ar": "حسنًا، لا تقف هكذا يا رجل. أجبه."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "He went up the tower faster than a man of his age has any business going, and they heard him struggling with the knot in his own scarf.",
+     "ar": "صعد البرج أسرع مما يليق برجل في سنه، وسمعوه يصارع العقدة في وشاحه."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "One. Two. Three. The cracked old bell buzzed out over the roofs and was swallowed by the fog.",
+     "ar": "واحدة. اثنتان. ثلاث. طنّ الجرس القديم المشروخ فوق السطوح وابتلعه الضباب."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "They waited. For a full minute there was nothing at all.",
+     "ar": "انتظروا. دقيقة كاملة ولا شيء على الإطلاق."
+    },
+    {
+     "speaker": "Narrator",
+     "voice": "narrator",
+     "text": "Then it began again from the sea, but not three this time. It went on and on, wildly, as if whoever held the rope had forgotten how to count.",
+     "ar": "ثم بدأ مجددًا من البحر، لكن ليس ثلاثًا هذه المرة. استمر واستمر بجنون، كأن من يمسك الحبل نسي كيف يعد."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What pattern does Omar discover?",
+     "choices": [
+      "The bell rings only in fog.",
+      "The bell rings only on Tuesdays.",
+      "The bell rings before every storm."
+     ],
+     "answer": "The bell rings only in fog.",
+     "why": "لا صحو ولا ريح، بل ضباب."
+    },
+    {
+     "q": "What had the three bells meant between Ben and Ellen?",
+     "choices": [
+      "a daily message that all was well",
+      "a warning to the fishing boats",
+      "a secret about the radio station"
+     ],
+     "answer": "a daily message that all was well",
+     "why": "أنا بخير، ونحن أيضًا."
+    },
+    {
+     "q": "How does the unknown ringer react to Ben's answer?",
+     "choices": [
+      "with overwhelming emotion",
+      "with complete silence",
+      "with anger at being discovered"
+     ],
+     "answer": "with overwhelming emotion",
+     "why": "دق بجنون كأنه نسي العد."
+    }
+   ],
+   "words": [
+    {
+     "en": "insufferable",
+     "ar": "لا يطاق"
+    },
+    {
+     "en": "I beg your pardon",
+     "ar": "عفوًا"
+    },
+    {
+     "en": "entitled to",
+     "ar": "من حقه"
+    },
+    {
+     "en": "muffled",
+     "ar": "مكتوم"
+    },
+    {
+     "en": "distinct",
+     "ar": "واضح"
+    }
+   ]
+  },
+  {
+   "title": "The Offer",
+   "titleAr": "العرض",
+   "lines": [
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I should explain about Mr. Carver, because for about four days I thought that he was the best thing that had ever happened to me.",
+     "ar": "ينبغي أن أحدثكم عن السيد كارفر، لأنني ظننت نحو أربعة أيام أنه أفضل ما حدث لي في حياتي."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "Lina, this is Dominic Carver. He makes the kind of series that people listen to on trains and miss their stops.",
+     "ar": "لينا، هذا دومينيك كارفر. ينتج المسلسلات الصوتية التي يستمع إليها الناس في القطارات فتفوتهم محطاتهم."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "I've heard your rough version. A silenced warning, a disgraced announcer, a bell from an empty rock. You're sitting on gold, my dear.",
+     "ar": "سمعت نسختك الأولية. تحذير أُسكت، ومذيعة فقدت سمعتها، وجرس من صخرة خالية. أنتِ تجلسين على ذهب يا عزيزتي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I'm not sure that it's mine to dig up.",
+     "ar": "لست متأكدة من أن لي حق التنقيب عنه."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "Eight episodes, a proper budget, your name on it. There's just one thing missing, and that's Ellen.",
+     "ar": "ثماني حلقات، وميزانية حقيقية، واسمك عليها. ينقصها شيء واحد فقط: إلين."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Ellen's dead.",
+     "ar": "إلين ماتت."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "Her voice isn't. You've got twenty seconds of her on that tape, and these days twenty seconds is plenty.",
+     "ar": "صوتها لم يمت. عندك منها عشرون ثانية على ذلك الشريط، وعشرون ثانية تكفي هذه الأيام وزيادة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Plenty for what?",
+     "ar": "تكفي لماذا؟"
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "Let me play you something. We made it this morning, purely as an illustration.",
+     "ar": "دعيني أسمعك شيئًا. صنعناه هذا الصباح للتوضيح فحسب."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I won't write down everything it said. It said, \"Ben, my love, I never blamed you for not asking.\"",
+     "ar": "لن أكتب كل ما قاله الصوت. قال: «بن يا حبيبي، لم ألُمك قط على أنك لم تسأل»."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "It even had the little catch in her breath. My hair stood up. For two seconds I was simply glad.",
+     "ar": "بل كانت فيه تلك الشهقة الصغيرة في نفسها. وقف شعري. ولثانيتين كنت سعيدة ببساطة."
+    },
+    {
+     "speaker": "Priya",
+     "voice": "us-female",
+     "text": "That's horrible. That's horrible, and I want to hear it again.",
+     "ar": "هذا فظيع. فظيع، وأريد أن أسمعه مرة أخرى."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "You see? That's what an audience feels. And we'd tell them, of course. There'd be a line about it at the end.",
+     "ar": "أرأيتِ؟ هذا ما يشعر به الجمهور. وسنخبرهم طبعًا. سيكون هناك سطر عن ذلك في النهاية."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "At the end. After they'd believed it.",
+     "ar": "في النهاية. بعد أن يكونوا قد صدقوه."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "Everything she'd say would be true to her character. We have the four letters.",
+     "ar": "كل ما ستقوله سيكون وفيًا لشخصيتها. عندنا الرسائل الأربع."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "You don't have the letters. Mrs. Reed has the letters, and they took thirty-six years to reach her.",
+     "ar": "ليست الرسائل عندك. هي عند السيدة ريد، وقد احتاجت ستة وثلاثين عامًا لتصل إليها."
+    },
+    {
+     "speaker": "Carver",
+     "voice": "uk-male",
+     "text": "Then ask her. Ask the brother. I think you may find that he wants it more than I do.",
+     "ar": "فاسأليها. واسألي الأخ. أظن أنك قد تجدين أنه يريد ذلك أكثر مني."
+    },
+    {
+     "speaker": "Vale",
+     "voice": "us-male",
+     "text": "He may be right about that, Lina. It's the reason I'd be careful, and not the reason I'd go ahead.",
+     "ar": "قد يكون محقًا في ذلك يا لينا. وهذا سبب يدعوني إلى الحذر لا إلى المضي."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "He gave me until Friday, and a small card with gold letters. I've put it inside my shoe, where I can feel it with every step.",
+     "ar": "أمهلني حتى الجمعة، وأعطاني بطاقة صغيرة بحروف ذهبية. وضعتها في حذائي حيث أشعر بها مع كل خطوة."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "I've spent a year telling people how to recognize a voice that was never spoken. Nobody told me what to do when it's the one you miss.",
+     "ar": "قضيت سنة أعلّم الناس كيف يميزون صوتًا لم يُنطق قط. ولم يخبرني أحد ماذا أفعل حين يكون الصوت الذي نشتاق إليه."
+    },
+    {
+     "speaker": "Lina",
+     "voice": "young-female",
+     "text": "Tomorrow I'm taking the early train home. I haven't decided what I'll say. I've only decided to say it to his face.",
+     "ar": "سآخذ غدًا القطار المبكر إلى البيت. لم أقرر ماذا سأقول. قررت فقط أن أقوله له وجهًا لوجه."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does Carver want to add to the series?",
+     "choices": [
+      "an artificial version of Ellen's voice",
+      "an interview with Ben and Mrs. Reed",
+      "a recording of the lighthouse bell"
+     ],
+     "answer": "an artificial version of Ellen's voice",
+     "why": "يصنع بالآلة كلامًا لم تقله إلين."
+    },
+    {
+     "q": "What is Lina's objection to \"a line at the end\"?",
+     "choices": [
+      "By then people would have believed it.",
+      "It would make the episode too long.",
+      "Nobody listens as far as the end."
+     ],
+     "answer": "By then people would have believed it.",
+     "why": "بعد أن يكونوا قد صدقوه."
+    },
+    {
+     "q": "How does Vale treat Ben's possible wish?",
+     "choices": [
+      "as a reason for caution",
+      "as proof that the plan is right",
+      "as something that can be ignored"
+     ],
+     "answer": "as a reason for caution",
+     "why": "رغبته سبب للحذر لا للمضي."
+    }
+   ],
+   "words": [
+    {
+     "en": "disgraced",
+     "ar": "فاقد السمعة"
+    },
+    {
+     "en": "purely",
+     "ar": "فحسب"
+    },
+    {
+     "en": "illustration",
+     "ar": "توضيح"
+    },
+    {
+     "en": "plenty",
+     "ar": "كثير"
+    },
+    {
+     "en": "go ahead",
+     "ar": "يمضي قدمًا"
+    }
+   ]
+  }
+ ],
+ "log": []
+}

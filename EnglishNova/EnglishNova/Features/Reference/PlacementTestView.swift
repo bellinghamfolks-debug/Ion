@@ -262,6 +262,7 @@ struct PlacementTestView: View {
     @StateObject private var model: AdaptivePlacementViewModel
     @StateObject private var narrator = NarrationPlayer()
     @State private var history: [PlacementHistoryEntry] = []
+    @State private var comparison: ProgressMeasure.Comparison?
     @State private var applied = false
 
     init(startingLevel: CEFRLevel = .a1) {
@@ -587,6 +588,7 @@ struct PlacementTestView: View {
                     }
                 }
 
+                comparisonCard
                 historyCard
 
                 Text(LE("هذا تقدير تعليمي يعتمد على إجاباتك، وليس شهادة رسمية لمستواك.", "This is a learning estimate based on your answers, not an official certificate."))
@@ -596,7 +598,9 @@ struct PlacementTestView: View {
         }
         .task {
             await model.save(using: container)
-            history = await container.progressRepository.snapshot().placementHistory
+            let progress = await container.progressRepository.snapshot()
+            history = progress.placementHistory
+            comparison = ProgressMeasure.compare(progress, cards: await container.vocabularyRepository.allCards())
             await model.loadReport(goal: settings.selectedLearningPathway.rawValue)
         }
     }
@@ -666,6 +670,34 @@ struct PlacementTestView: View {
             .accessibilityIdentifier("placement.apply")
             Button(LE("ارجع دون تغيير مستواي", "Go back without changing my level")) { dismiss() }
                 .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+        }
+    }
+
+    private func skillTitle(_ id: String) -> String {
+        switch id {
+        case "speaking": return AdvancedSkillDomain.speaking.titleAr
+        case "writing": return AdvancedSkillDomain.writing.titleAr
+        default: return LanguageSkill(rawValue: id).map { L($0.titleAr) } ?? id
+        }
+    }
+
+    /// This test against the one before it, and the study between the two.
+    @ViewBuilder
+    private var comparisonCard: some View {
+        if let value = comparison {
+            InfoCard(title: LE("ماذا تغيّر منذ آخر قياس؟", "What changed since your last test?"), systemImage: "arrow.left.arrow.right", tint: AppTheme.gold) {
+                Text(value.before.level == value.after.level
+                     ? LfE("مستواك العام ما زال %@.", "Your overall level is still %@.", value.after.level.rawValue)
+                     : LfE("مستواك العام من %@ إلى %@.", "Your overall level went from %@ to %@.", value.before.level.rawValue, value.after.level.rawValue)).font(.headline)
+                ForEach(value.skills) { skill in
+                    Text(skillTitle(skill.id) + ": " + (skill.before == skill.after ? LfE("ثابتة عند %@", "steady at %@", skill.after) : LfE("من %@ إلى %@", "from %@ to %@", skill.before, skill.after)))
+                }
+                Text(LfE("بين الاختبارين: %@ دقيقة دراسة، و%@ من الدروس، و%@ من الكلمات الجديدة التي ثبتت.", "Between the tests: %@ minutes of study, %@ lessons and %@ new words that stuck.",
+                         "\(value.minutes)", "\(value.lessons)", "\(value.newWords)"))
+                if value.after.ability <= value.before.ability {
+                    Text(LE("لم يرتفع القياس هذه المرة. أكثر ما يرفعه الكتابة من الذاكرة والكلام؛ زد حصتهما في خطتك.", "The result didn't rise this time. Writing from memory and speaking raise it most: give them more of your plan."))
+                }
+            }
         }
     }
 

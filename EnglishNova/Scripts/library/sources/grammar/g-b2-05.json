@@ -151,11 +151,12 @@
    {
     "kind": "fix",
     "ask": "صحح الجملة",
-    "given": "The meeting has been canceled is.",
+    "given": "The meeting has canceled because of the storm.",
     "answers": [
-     "The meeting has been canceled."
+     "The meeting has been canceled because of the storm.",
+     "The meeting was canceled because of the storm."
     ],
-    "why": "been تكفي."
+    "why": "الاجتماع لا يلغي نفسه، فلا بد من been."
    },
    {
     "kind": "fill",

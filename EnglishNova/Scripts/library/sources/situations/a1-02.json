@@ -1,0 +1,112 @@
+{
+ "doc": {
+  "title": "A Message from the Dentist",
+  "titleAr": "رسالة من عيادة الأسنان",
+  "lines": [
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Hello, this is a message for Mr. Adam Lee.",
+    "ar": "مرحبًا، هذه رسالة للسيد آدم لي."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "This is Rosa from Green Street Dental.",
+    "ar": "معك روزا من عيادة غرين ستريت للأسنان."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "You have an appointment tomorrow at three, but the doctor is sick.",
+    "ar": "عندك موعد غدًا في الثالثة، لكن الطبيبة مريضة."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Can you come on Thursday at three, or on Friday at nine?",
+    "ar": "هل تستطيع أن تأتي يوم الخميس في الثالثة أو الجمعة في التاسعة؟"
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "Please call me before five today.",
+    "ar": "من فضلك اتصل بي قبل الخامسة اليوم."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "My number is 555-0142. That's 555-0142.",
+    "ar": "رقمي 0142-555. أكرر: 0142-555."
+   },
+   {
+    "speaker": "N",
+    "voice": "us-female",
+    "text": "And please don't eat for two hours before you come. Thank you!",
+    "ar": "ومن فضلك لا تأكل قبل مجيئك بساعتين. شكرًا!"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is Rosa calling?",
+    "choices": [
+     "To change a day",
+     "To ask for money",
+     "To give a price"
+    ],
+    "answer": "To change a day",
+    "why": "الطبيبة مريضة فيتغير الموعد."
+   },
+   {
+    "q": "Adam works every morning. Which day is good for him?",
+    "choices": [
+     "Thursday",
+     "Friday",
+     "Tomorrow"
+    ],
+    "answer": "Thursday",
+    "why": "الخميس في الثالثة، أما الجمعة فصباحًا."
+   },
+   {
+    "q": "What does Adam need to do today?",
+    "choices": [
+     "Call Rosa",
+     "Visit the doctor",
+     "Buy some food"
+    ],
+    "answer": "Call Rosa",
+    "why": "قبل الخامسة اليوم."
+   },
+   {
+    "q": "He goes at three. When does he stop eating?",
+    "choices": [
+     "At one",
+     "At two",
+     "At five"
+    ],
+    "answer": "At one",
+    "why": "قبل الموعد بساعتين."
+   }
+  ],
+  "words": [
+   {
+    "en": "appointment",
+    "ar": "موعد"
+   },
+   {
+    "en": "sick",
+    "ar": "مريض"
+   },
+   {
+    "en": "before",
+    "ar": "قبل"
+   },
+   {
+    "en": "number",
+    "ar": "رقم"
+   }
+  ],
+  "level": "A1"
+ },
+ "log": []
+}

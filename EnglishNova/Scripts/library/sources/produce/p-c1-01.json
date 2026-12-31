@@ -1,0 +1,247 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Diplomacy in a sentence",
+  "titleAr": "الدبلوماسية في جملة",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "خففها بصيغة الماضي وابدأ بـ I was hoping",
+    "given": "Give me an answer today.",
+    "answers": [
+     "I was hoping you could give me an answer today.",
+     "I was hoping that you could give me an answer today.",
+     "I was hoping to get an answer today.",
+     "I was hoping you might give me an answer today."
+    ],
+    "why": "البعد الزمني يصنع اللطف."
+   },
+   {
+    "kind": "re",
+    "ask": "حوّل الاعتراض إلى سؤال وابدأ بـ Have we considered",
+    "given": "This plan ignores part-time staff.",
+    "answers": [
+     "Have we considered part-time staff?",
+     "Have we considered the part-time staff?",
+     "Have we considered how this affects part-time staff?",
+     "Have we considered how this plan affects part-time staff?"
+    ],
+    "why": "سؤال يكشف الثغرة بلا هجوم."
+   },
+   {
+    "kind": "say",
+    "ask": "قدّم شريكك في التفاوض عرضًا ضعيفًا جدًا. ارفضه واترك الباب مفتوحًا",
+    "given": "",
+    "answers": [
+     "I appreciate the offer, but it's lower than we had expected.",
+     "Thank you for the offer, but it's some way below what we had in mind.",
+     "I appreciate the offer, but it's lower than we expected.",
+     "Thank you, but that's lower than we were expecting.",
+     "Thank you for the offer, but it's lower than we expected.",
+     "I'm afraid that's lower than we were hoping for.",
+     "Thank you for the offer, but it's lower than we were hoping for."
+    ],
+    "why": "رفض الرقم لا الشخص."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I would be grateful if you will confirm by Monday.",
+    "answers": [
+     "I would be grateful if you would confirm by Monday.",
+     "I would be grateful if you could confirm by Monday.",
+     "I'd be grateful if you could confirm by Monday."
+    ],
+    "why": "would في الطرفين هنا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "With all due ____, I think the figures say otherwise.",
+    "answers": [
+     "respect"
+    ],
+    "why": "خلاف رسمي مهذب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ربما أسأت فهمك.",
+    "given": "",
+    "answers": [
+     "I may have misunderstood you.",
+     "I might have misunderstood you.",
+     "Perhaps I misunderstood you.",
+     "Maybe I misunderstood you."
+    ],
+    "why": "تتحمل أنت الخطأ فيهدأ الطرف الآخر."
+   },
+   {
+    "kind": "re",
+    "ask": "انسب المشكلة إلى الظرف لا إلى الشخص وابدأ بـ There seems to be",
+    "given": "You sent the wrong invoice.",
+    "answers": [
+     "There seems to be a mistake in the invoice.",
+     "There seems to be a problem with the invoice.",
+     "There seems to be an error in the invoice.",
+     "There seems to be a mistake with the invoice."
+    ],
+    "why": "لا فاعل ولا اتهام."
+   },
+   {
+    "kind": "say",
+    "ask": "سألوك عن سر لا يمكنك كشفه. اعتذر دون كذب",
+    "given": "",
+    "answers": [
+     "I'm afraid I'm not able to discuss that.",
+     "I'm afraid I can't discuss that.",
+     "I'm not in a position to discuss that.",
+     "I'm sorry, but I can't discuss that.",
+     "I'm afraid that's confidential.",
+     "I'm not able to discuss that.",
+     "I'm afraid I can't comment on that."
+    ],
+    "why": "صادق ومغلق."
+   },
+   {
+    "kind": "fix",
+    "ask": "المقصود موافقة تامة. صحح الجملة",
+    "given": "I couldn't agree less! This is the best idea I've heard.",
+    "answers": [
+     "I couldn't agree more! This is the best idea I've heard.",
+     "I couldn't agree more. This is the best idea I've heard."
+    ],
+    "why": "couldn't agree more موافقة تامة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة put",
+    "given": "Let me ____ it another way.",
+    "answers": [
+     "put"
+    ],
+    "why": "أصوغها بطريقة أخرى."
+   },
+   {
+    "kind": "re",
+    "ask": "قدّم النقد بعد إقرار حقيقي: اربطهما بـ although",
+    "given": "The introduction is strong. The conclusion needs work.",
+    "answers": [
+     "Although the introduction is strong, the conclusion needs work.",
+     "The conclusion needs work, although the introduction is strong."
+    ],
+    "why": "إقرار محدد لا مجاملة عامة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لنتفق على أن نتحدث ثانية بعد أن تصدر الأرقام.",
+    "given": "",
+    "answers": [
+     "Let's agree to talk again once the figures are out.",
+     "Let's agree to talk again after the figures are out.",
+     "Let's agree to talk again when the figures come out.",
+     "Let's agree to speak again once the figures are out.",
+     "Let's agree to talk again once the numbers are out.",
+     "Let's agree to talk again after the figures come out."
+    ],
+    "why": "مضارع بعد once."
+   },
+   {
+    "kind": "say",
+    "ask": "يضغط عليك بائع لتوقع الآن. اطلب وقتًا بحزم",
+    "given": "",
+    "answers": [
+     "I'd like to think about it before I sign anything.",
+     "I never sign anything on the same day.",
+     "I need time to read it before I sign.",
+     "I'd like some time to think about it.",
+     "I need some time to think about it.",
+     "I'd like to read it carefully before I sign.",
+     "I need time to think about it."
+    ],
+    "why": "طلب لا يحتاج إلى تبرير."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It's high time we talk about pay.",
+    "answers": [
+     "It's high time we talked about pay.",
+     "It is high time we talked about pay."
+    ],
+    "why": "بعد high time صيغة الماضي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I take your ____, but the deadline can't move.",
+    "answers": [
+     "point"
+    ],
+    "why": "فهمت ما تعنيه."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلب التنازل المتبادل بـ provided that",
+    "given": "We'll lower the price. You must order by June.",
+    "answers": [
+     "We'll lower the price provided that you order by June.",
+     "We will lower the price provided that you order by June.",
+     "We'll lower the price, provided that you order by June.",
+     "We'll lower the price provided you order by June."
+    ],
+    "why": "لا تعطِ شيئًا بلا مقابل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: بصراحة، كنت أتوقع أفضل من هذا.",
+    "given": "",
+    "answers": [
+     "Frankly, I expected better.",
+     "To be honest, I expected better.",
+     "Frankly, I expected better than this.",
+     "To be honest, I expected better than this.",
+     "Frankly, I was expecting better than this.",
+     "To be honest, I was expecting better than this.",
+     "Honestly, I expected better than this."
+    ],
+    "why": "صراحة تُستعمل بحذر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Would you mind if I will open the window?",
+    "answers": [
+     "Would you mind if I opened the window?",
+     "Do you mind if I open the window?"
+    ],
+    "why": "would مع الماضي، وdo مع المضارع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة occur",
+    "given": "It didn't ____ to me that you might be waiting.",
+    "answers": [
+     "occur"
+    ],
+    "why": "لم يخطر لي."
+   },
+   {
+    "kind": "say",
+    "ask": "انتهى خلاف طويل. اقترح أن تبدآ من جديد",
+    "given": "",
+    "answers": [
+     "Shall we start again?",
+     "Let's start again.",
+     "Why don't we start over?",
+     "Let's put this behind us.",
+     "Shall we start over?",
+     "Let's start over.",
+     "Why don't we start again?",
+     "Let's put it behind us."
+    ],
+    "why": "put it behind us نتجاوزه."
+   }
+  ]
+ },
+ "log": []
+}

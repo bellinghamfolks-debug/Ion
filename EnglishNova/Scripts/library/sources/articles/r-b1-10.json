@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The Word That Isn't There",
+  "titleAr": "الكلمة غير الموجودة",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "Every language has holes. English has no single word for the day after tomorrow, while German and Japanese, among others, do. English speakers just say four words and don't feel that anything is missing.",
+    "ar": "في كل لغة ثقوب. فليس في الإنجليزية كلمة واحدة بمعنى «بعد غد»، بينما توجد في الألمانية واليابانية وغيرهما. ومتحدثو الإنجليزية يقولون أربع كلمات ولا يشعرون بأن شيئًا ينقصهم."
+   },
+   {
+    "text": "Learners notice the holes first. My student Hala wanted to tell an English friend \"na'iman,\" the thing you say to someone who has just had a shower or a haircut. She asked me for the translation. I thought about it for a week. There isn't one. You can say \"nice haircut,\" but that is about the hair. \"Na'iman\" is about the person.",
+    "ar": "المتعلمون أول من ينتبه إلى الثقوب. أرادت طالبتي هالة أن تقول لصديقة إنجليزية «نعيمًا»، وهي ما نقوله لمن استحم أو حلق للتو. سألتني عن الترجمة، ففكرت أسبوعًا. لا توجد. يمكنك أن تقول nice haircut، لكن هذا عن الشعر، أما «نعيمًا» فعن الشخص."
+   },
+   {
+    "text": "So what do you do when there is no word? You have three choices. You can explain: \"In my language we wish you comfort after a bath.\" You can stay silent, which is what the English do. Or you can do what Hala did. She said the word in Arabic, smiled, and let her friend ask.",
+    "ar": "فماذا تفعل حين لا توجد كلمة؟ أمامك ثلاثة خيارات. يمكنك أن تشرح: «في لغتي نتمنى لك الراحة بعد الحمام». ويمكنك أن تسكت، وهذا ما يفعله الإنجليز. أو تفعل ما فعلته هالة: قالت الكلمة بالعربية وابتسمت وتركت صديقتها تسأل."
+   },
+   {
+    "text": "Now there is an office in Manchester where people say \"na'iman\" to each other after lunchtime haircuts. Most of them pronounce it badly. The hole, however, is a little smaller.",
+    "ar": "والآن يوجد مكتب في مانشستر يقول فيه الناس بعضهم لبعض «نعيمًا» بعد حلاقة وقت الغداء. معظمهم ينطقها نطقًا سيئًا. لكن الثقب صار أصغر قليلًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "In this text, a \"hole\" in a language is ____.",
+    "choices": [
+     "an idea without its own word",
+     "a grammar mistake",
+     "a word that is hard to say"
+    ],
+    "answer": "an idea without its own word",
+    "why": "فكرة لا كلمة لها.",
+    "kind": "word"
+   },
+   {
+    "q": "What happened after Hala used the Arabic word?",
+    "choices": [
+     "Her colleagues started to use it",
+     "Her friend was deeply offended",
+     "She stopped speaking Arabic"
+    ],
+    "answer": "Her colleagues started to use it",
+    "why": "انتشرت في المكتب.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why isn't \"nice haircut\" a good translation?",
+    "choices": [
+     "It talks about the hair only",
+     "It is too long",
+     "It is impolite"
+    ],
+    "answer": "It talks about the hair only",
+    "why": "نعيمًا موجهة إلى الشخص.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the writer suggest?",
+    "choices": [
+     "You can share words that don't translate",
+     "Learners should avoid their own language",
+     "English is better than Arabic"
+    ],
+    "answer": "You can share words that don't translate",
+    "why": "شارك الكلمة ولا تخفها.",
+    "kind": "main"
+   },
+   {
+    "q": "\"Most of them pronounce it badly\" is said ____.",
+    "choices": [
+     "with affection",
+     "with anger",
+     "with fear"
+    ],
+    "answer": "with affection",
+    "why": "ملاحظة ودودة.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "missing",
+    "ar": "ناقص"
+   },
+   {
+    "en": "notice",
+    "ar": "ينتبه إلى"
+   },
+   {
+    "en": "wish",
+    "ar": "يتمنى"
+   },
+   {
+    "en": "pronounce",
+    "ar": "ينطق"
+   },
+   {
+    "en": "however",
+    "ar": "لكن"
+   }
+  ]
+ },
+ "log": []
+}

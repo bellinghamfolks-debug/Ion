@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Defend an Unpopular View",
+  "titleAr": "دافع عن رأي غير شائع",
+  "area": "study",
+  "goals": [
+   "اعرض أقوى صيغة لرأي خصمك أولًا.",
+   "قدّم حجتين مختلفتين لا تكرارًا.",
+   "اختم بصياغة أضيق وأصدق لرأيك."
+  ],
+  "phrases": [
+   {
+    "en": "The strongest case against me",
+    "ar": "أقوى حجة ضدي"
+   },
+   {
+    "en": "Granted",
+    "ar": "أسلّم بأن"
+   },
+   {
+    "en": "What gets overlooked",
+    "ar": "ما يُغفل عنه"
+   },
+   {
+    "en": "All I'm claiming",
+    "ar": "كل ما أدّعيه"
+   }
+  ],
+  "model": [
+   {
+    "en": "The strongest case against me is simple: eight people for an hour is a whole working day, and somebody is always eating.",
+    "ar": "أقوى حجة ضدي بسيطة: ثمانية أشخاص في ساعة يساوون يوم عمل كاملًا، وهناك دائمًا من يأكل."
+   },
+   {
+    "en": "Granted. But what gets overlooked is the cost of the email that we send instead. It has no off switch.",
+    "ar": "أسلّم بذلك. لكن ما يُغفل عنه هو تكلفة البريد الذي نرسله بدلًا منها. فلا زر لإيقافه."
+   },
+   {
+    "en": "Nineteen replies, four of them to the wrong question, and two people who are now not speaking.",
+    "ar": "تسعة عشر ردًا، أربعة منها عن السؤال الخطأ، واثنان لم يعودا يتكلمان."
+   },
+   {
+    "en": "And tone doesn't survive typing. In a room I can hear that your \"fine\" isn't fine.",
+    "ar": "والنبرة لا تنجو من الكتابة. في الغرفة أستطيع أن أسمع أن قولك «لا بأس» يعني أن هناك بأسًا."
+   },
+   {
+    "en": "All I'm claiming is this: if it needs more than three replies, stand up and find each other.",
+    "ar": "كل ما أدّعيه هو هذا: إن احتاج الأمر إلى أكثر من ثلاثة ردود فقوموا وليبحث بعضكم عن بعض."
+   }
+  ],
+  "situation": "في نقاش ودي تدافع عن رأي يرفضه الجميع: الاجتماعات أفضل من الرسائل الإلكترونية.",
+  "role": "You are in a friendly debate. You hate meetings. Use strong examples of wasted hours. Admit one point if the person's argument is fair.",
+  "opening": {
+   "en": "Nobody can seriously prefer meetings to email. Go on, try.",
+   "ar": "لا أحد يستطيع بجد أن يفضل الاجتماعات على البريد. هيا، حاول."
+  }
+ },
+ "log": []
+}

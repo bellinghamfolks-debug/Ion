@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Why Good Arguments Fail",
+  "titleAr": "لماذا تفشل الحجج الجيدة",
+  "area": "everyday English",
+  "paragraphs": [
+   {
+    "text": "My uncle believes that the moon affects the price of wheat. For three summers I brought him evidence. I brought him tables. He received them courteously, found an error on page two, and has believed it more firmly ever since.",
+    "ar": "يؤمن خالي بأن القمر يؤثر في سعر القمح. جئته بالأدلة ثلاثة فصول صيف. جئته بالجداول. استقبلها بلطف، ووجد خطأ في الصفحة الثانية، وصار يؤمن بفكرته منذ ذلك الحين بثبات أكبر."
+   },
+   {
+    "text": "It would be comforting to say that he is a fool, but he taught me to play chess and has beaten me at it for thirty years. The mistake, I have come to think, was mine. I had treated a belief as if it were a parcel that he happened to be carrying and could simply put down. In fact it was holding up part of the roof. His own father had watched the moon and sold at the right time, once, in 1958, and had saved the farm. To give up the moon was to say something about his father, and I hadn't noticed that I was asking him to say it.",
+    "ar": "سيكون مريحًا أن أقول إنه أحمق، لكنه علّمني الشطرنج ويغلبني فيه منذ ثلاثين سنة. وصرت أرى أن الخطأ كان خطئي. عاملت المعتقد كأنه طرد يحمله صدفة ويستطيع أن يضعه ببساطة. وهو في الحقيقة يسند جزءًا من السقف. فقد راقب أبوه القمر وباع في الوقت المناسب، مرة واحدة عام 1958، فأنقذ المزرعة. والتخلي عن القمر يعني أن يقول شيئًا عن أبيه، ولم أنتبه إلى أنني أطلب منه أن يقوله."
+   },
+   {
+    "text": "We like to imagine that people weigh the evidence first and choose their side afterwards. Often it is the other way round; and the cleverer we are, the better we become at finding page two. This is as true of me as it is of him. I can't recall the last time that a table changed my mind about something I loved.",
+    "ar": "نحب أن نتخيل أن الناس يزنون الأدلة أولًا ثم يختارون موقفهم. والأمر معكوس في كثير من الأحيان، وكلما ازددنا ذكاء ازددنا مهارة في إيجاد الصفحة الثانية. وهذا يصدق عليّ كما يصدق عليه. لا أذكر آخر مرة غيّر فيها جدول رأيي في شيء أحبه."
+   },
+   {
+    "text": "What does work, when anything does, is slower and less glorious. You ask what would have to be true for the other person to be right, and you mean it. You find out what the belief is for. You leave a door through which someone can walk out without being watched. People do change their minds, all the time; they simply prefer not to do it in front of the person who was right.",
+    "ar": "وما ينجح، حين ينجح شيء، أبطأ وأقل مجدًا. تسأل ما الذي يجب أن يصح لكي يكون الطرف الآخر على حق، وتعني سؤالك. وتكتشف لأي شيء يخدمه معتقده. وتترك بابًا يستطيع أن يخرج منه دون أن يراقبه أحد. الناس يغيرون آراءهم طوال الوقت، لكنهم يفضلون ألا يفعلوا ذلك أمام من كان على حق."
+   },
+   {
+    "text": "Last summer I left the tables at home. I asked my uncle about 1958. He talked until it was dark. At the end he said that, naturally, the old man had also read three newspapers a day and had a cousin at the port. Then he looked at me sideways and set up the chessboard. Neither of us mentioned the moon.",
+    "ar": "في الصيف الماضي تركت الجداول في البيت وسألت خالي عن عام 1958. تكلم حتى أظلم المساء. وفي النهاية قال إن العجوز، طبعًا، كان يقرأ أيضًا ثلاث صحف في اليوم، وله ابن عم في الميناء. ثم نظر إليّ بطرف عينه ورتّب رقعة الشطرنج. ولم يذكر أي منا القمر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"holding up part of the roof\" suggest about the belief?",
+    "choices": [
+     "It supported something precious to him",
+     "It was about to fall down on him",
+     "It had been useful to the farm lately"
+    ],
+    "answer": "It supported something precious to him",
+    "why": "يرتبط بذكرى أبيه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the uncle quietly admit at the end?",
+    "choices": [
+     "His father had better information than the moon",
+     "The tables were correct from the beginning",
+     "He has never really liked playing chess"
+    ],
+    "answer": "His father had better information than the moon",
+    "why": "صحف وابن عم في الميناء.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does \"finding page two\" stand for?",
+    "choices": [
+     "Looking for reasons to reject evidence",
+     "Reading documents very carefully",
+     "Turning quickly to the next topic"
+    ],
+    "answer": "Looking for reasons to reject evidence",
+    "why": "البحث عن أي ثغرة لرفض الدليل.",
+    "kind": "infer"
+   },
+   {
+    "q": "What approach does the writer recommend?",
+    "choices": [
+     "Understand what a belief does for someone",
+     "Present stronger evidence more often",
+     "Avoid all disagreement in the family"
+    ],
+    "answer": "Understand what a belief does for someone",
+    "why": "افهم وظيفة المعتقد أولًا.",
+    "kind": "main"
+   },
+   {
+    "q": "To do something \"courteously\" is to do it ____.",
+    "choices": [
+     "politely",
+     "secretly",
+     "quickly"
+    ],
+    "answer": "politely",
+    "why": "بلطف وأدب.",
+    "kind": "word"
+   }
+  ],
+  "words": [
+   {
+    "en": "affects",
+    "ar": "يؤثر في"
+   },
+   {
+    "en": "firmly",
+    "ar": "بثبات"
+   },
+   {
+    "en": "weigh the evidence",
+    "ar": "يزن الأدلة"
+   },
+   {
+    "en": "naturally",
+    "ar": "طبعًا"
+   },
+   {
+    "en": "recall",
+    "ar": "يتذكر"
+   },
+   {
+    "en": "glorious",
+    "ar": "مجيد"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "The Expert's Blind Spot",
+  "titleAr": "النقطة العمياء عند الخبير",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Ask someone who has been driving for twenty years how to change gear, and you will get a strange answer. They will move their hands in the air, frown, and say, \"Well, you just feel it.\" They aren't hiding anything. The knowledge has sunk so deep that they can no longer see it.",
+    "ar": "اسأل من يقود منذ عشرين سنة كيف يغير ناقل الحركة، وستحصل على جواب غريب. سيحرك يديه في الهواء ويقطّب جبينه ويقول: «حسنًا، تشعر به فحسب». إنه لا يخفي شيئًا. لقد غاصت المعرفة عميقًا حتى لم يعد يراها."
+   },
+   {
+    "text": "Teachers call this the curse of knowledge. Once you understand something, it is remarkably difficult to remember what it was like not to. The expert leaves out a step, not because it is a secret but because it no longer feels like a step. The beginner, meanwhile, assumes that everyone else understood and stays silent.",
+    "ar": "يسمي المعلمون هذا «لعنة المعرفة». فبمجرد أن تفهم شيئًا يصعب جدًا أن تتذكر كيف كان الأمر قبل الفهم. يسقط الخبير خطوة، لا لأنها سر، بل لأنها لم تعد تبدو له خطوة. أما المبتدئ فيفترض أن الجميع فهموا، فيسكت."
+   },
+   {
+    "text": "There is a cheap cure. When our clinic bought a new telephone system, the company offered to send its best engineer to train us. Our manager declined. Instead she asked for the person who had learned the system most recently. A nervous young man arrived with a page of notes headed \"Things that confused me last week.\" It was the best training any of us had ever had.",
+    "ar": "هناك علاج رخيص. حين اشترت عيادتنا نظام هاتف جديدًا عرضت الشركة أن ترسل أفضل مهندسيها لتدريبنا. اعتذرت مديرتنا، وطلبت بدلًا منه أحدث شخص تعلم النظام. جاء شاب متوتر ومعه صفحة ملاحظات عنوانها «أشياء حيرتني الأسبوع الماضي». وكان أفضل تدريب حصل عليه أي منا."
+   },
+   {
+    "text": "That doesn't mean that experts are useless as teachers. They know which mistakes are dangerous and which are merely annoying, and no beginner can tell you that. But the good ones have a habit in common: they keep a record of their own confusion. A surgeon I know still has the notebook from her first year. She reads it every September, before the new students arrive, to remind herself how frightening an ordinary Tuesday can be.",
+    "ar": "لا يعني هذا أن الخبراء معلمون لا فائدة منهم. فهم يعرفون أي الأخطاء خطر وأيها مزعج فحسب، ولا يستطيع مبتدئ أن يخبرك بذلك. لكن الجيدين منهم تجمعهم عادة: يحتفظون بسجل لحيرتهم. أعرف جراحة ما زالت تحتفظ بدفتر سنتها الأولى. تقرؤه كل سبتمبر قبل وصول الطلاب الجدد، لتذكر نفسها كم يمكن أن يكون يوم ثلاثاء عادي مخيفًا."
+   },
+   {
+    "text": "If you are learning something at the moment, write down what confuses you today. In a year you will find the notes embarrassing. Somebody else will find them priceless.",
+    "ar": "إن كنت تتعلم شيئًا الآن فاكتب ما يحيرك اليوم. بعد عام ستجد الملاحظات محرجة، وسيجدها غيرك لا تقدر بثمن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the \"curse of knowledge\"?",
+    "choices": [
+     "Forgetting what it is like not to know",
+     "Knowing too many secrets",
+     "Being too proud to teach"
+    ],
+    "answer": "Forgetting what it is like not to know",
+    "why": "لا يتذكر الخبير حال المبتدئ.",
+    "kind": "main"
+   },
+   {
+    "q": "Why did the manager refuse the best engineer?",
+    "choices": [
+     "He might skip what beginners need",
+     "He was too expensive for the clinic",
+     "He had been rude to the staff"
+    ],
+    "answer": "He might skip what beginners need",
+    "why": "أرادت من يتذكر الحيرة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What can experts do that beginners can't?",
+    "choices": [
+     "Tell serious mistakes from small ones",
+     "Explain every step in detail",
+     "Remember their first week clearly"
+    ],
+    "answer": "Tell serious mistakes from small ones",
+    "why": "في الفقرة الرابعة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Merely annoying\" means ____.",
+    "choices": [
+     "annoying and nothing worse",
+     "extremely annoying",
+     "not annoying at all"
+    ],
+    "answer": "annoying and nothing worse",
+    "why": "مزعج لا أكثر.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does the surgeon reread her notebook?",
+    "choices": [
+     "To understand how new students feel",
+     "To check old facts before operating",
+     "To prepare questions for an exam"
+    ],
+    "answer": "To understand how new students feel",
+    "why": "تذكر نفسها بخوف البداية.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "remarkably",
+    "ar": "على نحو لافت"
+   },
+   {
+    "en": "leaves out",
+    "ar": "يسقط"
+   },
+   {
+    "en": "declined",
+    "ar": "اعتذر رافضًا"
+   },
+   {
+    "en": "merely",
+    "ar": "مجرد"
+   },
+   {
+    "en": "priceless",
+    "ar": "لا يقدر بثمن"
+   },
+   {
+    "en": "assumes",
+    "ar": "يفترض"
+   }
+  ]
+ },
+ "log": []
+}

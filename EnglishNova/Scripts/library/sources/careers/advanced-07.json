@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Giving difficult feedback",
+  "titleAr": "تقديم ملاحظات صعبة",
+  "lines": [
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "Have you got ten minutes? I'd like to talk about yesterday's meeting, and it isn't all praise.",
+    "ar": "هل عندك عشر دقائق؟ أود أن أتكلم عن اجتماع أمس، وليس كله مديحًا."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "That sounds ominous.",
+    "ar": "هذا يبدو منذرًا بالسوء."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "It isn't. You're one of the best analysts I've worked with, and I'm not saying that to soften you up.",
+    "ar": "ليس كذلك. أنت من أفضل المحللين الذين عملت معهم، ولا أقول ذلك لأمهد لما بعده."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "But.",
+    "ar": "لكن."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "But when Yara presented her numbers, you corrected her three times before she'd reached her second page.",
+    "ar": "لكن حين عرضت يارا أرقامها صححت لها ثلاث مرات قبل أن تصل إلى صفحتها الثانية."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "They were wrong. Somebody would have used them.",
+    "ar": "كانت خاطئة. كان أحدهم سيستعملها."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "Two of them were wrong. After the third time she stopped talking, and she hadn't got to the part about the supplier.",
+    "ar": "اثنان منها كانا خاطئين. وبعد المرة الثالثة توقفت عن الكلام، ولم تكن قد وصلت إلى الجزء الخاص بالمورّد."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "What about the supplier?",
+    "ar": "ما أمر المورّد؟"
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "They're raising prices in June. She told me afterwards, in the corridor. We nearly missed it.",
+    "ar": "سيرفعون الأسعار في يونيو. أخبرتني لاحقًا في الممر. كاد الأمر يفوتنا."
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "I honestly thought I was helping.",
+    "ar": "ظننت بصدق أنني أساعد."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "I'm sure you did. How do you think it came across?",
+    "ar": "لا أشك في ذلك. كيف تظن أنه بدا للآخرين؟"
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "As if I were marking her homework.",
+    "ar": "كأنني أصحح واجبها المدرسي."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "You put that better than I would have. What could you do instead, next time?",
+    "ar": "صغت ذلك أفضل مما كنت سأفعل. ماذا تستطيع أن تفعل بدلًا من ذلك في المرة القادمة؟"
+   },
+   {
+    "speaker": "Fahad",
+    "voice": "young-male",
+    "text": "Write it down, and give it to her at the end. Or ask her a question, so that she finds it herself.",
+    "ar": "أكتبه وأعطيه إياها في النهاية. أو أسألها سؤالًا لتجده بنفسها."
+   },
+   {
+    "speaker": "Laura",
+    "voice": "us-female",
+    "text": "Either would do. And would you have a word with her today? Not a big apology. Just ask about the supplier.",
+    "ar": "أي منهما يكفي. وهل تكلمها اليوم؟ لا اعتذارًا كبيرًا. اسألها فقط عن المورّد."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes Laura's criticism hard to dismiss?",
+    "choices": [
+     "She describes one event and its result.",
+     "She repeats it three times.",
+     "She has the support of the team."
+    ],
+    "answer": "She describes one event and its result.",
+    "why": "ثلاث مقاطعات، ثم سكتت يارا وكاد خبر المورد يفوتهم."
+   },
+   {
+    "q": "What did the interruptions nearly cost the team?",
+    "choices": [
+     "News about rising prices",
+     "A valuable supplier",
+     "The trust of the director"
+    ],
+    "answer": "News about rising prices",
+    "why": "المورد سيرفع الأسعار في يونيو."
+   },
+   {
+    "q": "How does Laura help Fahad to see the problem?",
+    "choices": [
+     "She asks him to judge his own behavior.",
+     "She plays him a recording.",
+     "She compares him with Yara."
+    ],
+    "answer": "She asks him to judge his own behavior.",
+    "why": "سألته كيف بدا الأمر، فأجاب بنفسه."
+   },
+   {
+    "q": "Why does she suggest asking about the supplier?",
+    "choices": [
+     "It repairs things without a scene.",
+     "It tests what Yara really knows.",
+     "It proves that Fahad was right."
+    ],
+    "answer": "It repairs things without a scene.",
+    "why": "لا اعتذار كبير، بل اهتمام بما كانت ستقوله."
+   }
+  ],
+  "words": [
+   {
+    "en": "praise",
+    "ar": "مديح"
+   },
+   {
+    "en": "ominous",
+    "ar": "منذر بالسوء"
+   },
+   {
+    "en": "analysts",
+    "ar": "محللون"
+   },
+   {
+    "en": "corrected",
+    "ar": "صحّح"
+   },
+   {
+    "en": "supplier",
+    "ar": "مورّد"
+   },
+   {
+    "en": "corridor",
+    "ar": "ممر"
+   },
+   {
+    "en": "came across",
+    "ar": "بدا للآخرين"
+   },
+   {
+    "en": "marking",
+    "ar": "يصحح درجات"
+   }
+  ],
+  "goalAr": "تقول لموظف جيد ما يضعف عمله، بمثال وأثر وطلب واضح.",
+  "phrases": [
+   {
+    "en": "it isn't all praise",
+    "ar": "ليس كله مديحًا"
+   },
+   {
+    "en": "soften you up",
+    "ar": "أمهد لك"
+   },
+   {
+    "en": "We nearly missed it.",
+    "ar": "كاد الأمر يفوتنا."
+   },
+   {
+    "en": "How do you think it came across?",
+    "ar": "كيف تظن أنه بدا؟"
+   },
+   {
+    "en": "You put that better than I would have.",
+    "ar": "صغت ذلك أفضل مني."
+   },
+   {
+    "en": "What could you do instead",
+    "ar": "ماذا تفعل بدلًا من ذلك"
+   },
+   {
+    "en": "Either would do.",
+    "ar": "أي منهما يكفي."
+   },
+   {
+    "en": "have a word with",
+    "ar": "يكلّم"
+   }
+  ],
+  "roleplay": "You must tell a talented colleague that he silences others in meetings; the tutor is the colleague, who defends himself until you describe a concrete effect."
+ },
+ "log": []
+}

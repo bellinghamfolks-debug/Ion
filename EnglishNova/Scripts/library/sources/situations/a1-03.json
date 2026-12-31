@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "title": "Closing Time",
+  "titleAr": "وقت الإغلاق",
+  "lines": [
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "Good evening. The store closes in ten minutes.",
+    "ar": "مساء الخير. يُغلق المتجر بعد عشر دقائق."
+   },
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "Please take your things to the front.",
+    "ar": "من فضلكم خذوا أغراضكم إلى الأمام."
+   },
+   {
+    "speaker": "S",
+    "voice": "uk-male",
+    "text": "Bread and fruit are half price tonight.",
+    "ar": "الخبز والفاكهة بنصف السعر الليلة."
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Half price! Let's get some apples.",
+    "ar": "نصف السعر! هيا نأخذ بعض التفاح."
+   },
+   {
+    "speaker": "B",
+    "voice": "young-male",
+    "text": "We have apples at home, Mom.",
+    "ar": "عندنا تفاح في البيت يا أمي."
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Then bread. We need it for breakfast.",
+    "ar": "إذن الخبز. نحتاجه للفطور."
+   },
+   {
+    "speaker": "B",
+    "voice": "young-male",
+    "text": "White or brown?",
+    "ar": "أبيض أم أسمر؟"
+   },
+   {
+    "speaker": "L",
+    "voice": "uk-female",
+    "text": "Brown. And run, please. I'll wait here with the bags.",
+    "ar": "أسمر. واركض من فضلك. سأنتظر هنا مع الأكياس."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What are they going to buy?",
+    "choices": [
+     "Brown bread",
+     "White bread",
+     "Red apples"
+    ],
+    "answer": "Brown bread",
+    "why": "عندهم تفاح، ويحتاجون إلى الخبز."
+   },
+   {
+    "q": "Why does she say \"run\"?",
+    "choices": [
+     "The store is closing",
+     "The boy is late for school",
+     "The bags are heavy"
+    ],
+    "answer": "The store is closing",
+    "why": "بقيت عشر دقائق."
+   },
+   {
+    "q": "Bread is usually two dollars. How much is it tonight?",
+    "choices": [
+     "One dollar",
+     "Two dollars",
+     "Half a dollar"
+    ],
+    "answer": "One dollar",
+    "why": "نصف السعر."
+   },
+   {
+    "q": "When will they eat the bread?",
+    "choices": [
+     "In the morning",
+     "At night",
+     "In the store"
+    ],
+    "answer": "In the morning",
+    "why": "للفطور."
+   }
+  ],
+  "words": [
+   {
+    "en": "closes",
+    "ar": "يغلق"
+   },
+   {
+    "en": "half price",
+    "ar": "نصف السعر"
+   },
+   {
+    "en": "need",
+    "ar": "يحتاج"
+   },
+   {
+    "en": "wait",
+    "ar": "ينتظر"
+   }
+  ],
+  "level": "A1"
+ },
+ "log": []
+}

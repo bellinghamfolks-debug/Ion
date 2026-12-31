@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Ask for a Raise",
+  "titleAr": "اطلب زيادة في راتبك",
+  "area": "work",
+  "goals": [
+   "اذكر ما تغير في عملك بأدلة وأرقام.",
+   "قل المبلغ الذي تطلبه.",
+   "تعامل مع الرفض الأول بسؤال لا بانسحاب."
+  ],
+  "phrases": [
+   {
+    "en": "Since … left",
+    "ar": "منذ رحيل"
+   },
+   {
+    "en": "As a result",
+    "ar": "ونتيجة لذلك"
+   },
+   {
+    "en": "I'd like us to",
+    "ar": "أود أن"
+   },
+   {
+    "en": "What would need to happen",
+    "ar": "ما الذي يجب أن يحدث"
+   }
+  ],
+  "model": [
+   {
+    "en": "Since Peter left in March, I've been doing his work as well as mine.",
+    "ar": "منذ رحيل بيتر في مارس أقوم بعمله إلى جانب عملي."
+   },
+   {
+    "en": "I've taken on eleven of his customers, and as a result we've kept ten of them.",
+    "ar": "توليت أحد عشر من عملائه، ونتيجة لذلك احتفظنا بعشرة منهم."
+   },
+   {
+    "en": "I'd like us to bring my pay into line with that. I'm asking for twelve percent.",
+    "ar": "أود أن يتناسب راتبي مع ذلك. أطلب اثني عشر بالمئة."
+   },
+   {
+    "en": "I understand that it's a bad moment. What would need to happen for this to be possible?",
+    "ar": "أفهم أن الوقت غير مناسب. ما الذي يجب أن يحدث كي يصبح ذلك ممكنًا؟"
+   },
+   {
+    "en": "Half now and half in October works for me, if we can put it in writing.",
+    "ar": "النصف الآن والنصف في أكتوبر يناسبني، إن استطعنا أن نكتب ذلك."
+   }
+  ],
+  "situation": "صرت تقوم بعمل زميل رحل منذ ستة أشهر، وراتبك لم يتغير.",
+  "role": "You are a manager with a limited budget. You value the employee. First say that this is a bad time. You can offer half now and half in six months.",
+  "opening": {
+   "en": "You asked for twenty minutes. What's on your mind?",
+   "ar": "طلبت عشرين دقيقة. ما الذي يشغلك؟"
+  }
+ },
+ "log": []
+}

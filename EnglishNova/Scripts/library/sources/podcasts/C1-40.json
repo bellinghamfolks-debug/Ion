@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Recipe With a Hole in It",
+  "titleAr": "الوصفة الناقصة",
+  "lines": [
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "Aunt Pilar, I followed Grandmother's recipe to the letter, and it tastes like wet cardboard.",
+    "ar": "خالتي بيلار، اتبعت وصفة جدتي بالحرف، وطعمها ككرتون مبلل."
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "Naturally it does. She left something out. She did it to everybody.",
+    "ar": "طبعًا. لقد أسقطت منها شيئًا. فعلت ذلك مع الجميع."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "On purpose?",
+    "ar": "عمدًا؟"
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "She used to say, \"If they want it to taste like mine, let them come and ask.\"",
+    "ar": "كانت تقول: «إن أرادوا أن يكون طعمها كطعم أكلتي فليأتوا وليسألوا»."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "That's outrageous. I wrote to her from Boston for years, asking what I was doing wrong.",
+    "ar": "هذا أمر شنيع. كتبت إليها من بوسطن سنوات أسألها ما خطئي."
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "And what did she answer?",
+    "ar": "وبماذا أجابت؟"
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "That I should come home in the summer.",
+    "ar": "أن أعود إلى البيت في الصيف."
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "Well, then. She did answer you.",
+    "ar": "إذن فقد أجابتك."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "What did she leave out of yours?",
+    "ar": "ماذا أسقطت من وصفتك أنت؟"
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "The vinegar. It took me two years of Sundays to get it out of her. Your cousin's copy has no cinnamon, and he thinks it's better without.",
+    "ar": "الخل. احتجت إلى سنتين من أيام الأحد لأنتزعه منها. ونسخة ابن خالتك بلا قرفة، وهو يظن أنها أفضل دونها."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "So if each of us has a different hole...",
+    "ar": "إذن إن كان عند كل منا نقص مختلف..."
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "Then the whole recipe exists only when the family is in the same kitchen. She thought that was very clever. She told me so when she could hardly speak.",
+    "ar": "فالوصفة الكاملة لا توجد إلا حين تكون الأسرة في المطبخ نفسه. كانت تظن أن ذلك ذكي جدًا. أخبرتني به حين كانت لا تكاد تستطيع الكلام."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "It is clever. It's also blackmail.",
+    "ar": "إنه ذكي. وهو ابتزاز أيضًا."
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "The two were never far apart in that woman.",
+    "ar": "لم يكن الأمران متباعدين قط عند تلك المرأة."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "What's missing from mine, then?",
+    "ar": "فما الناقص من وصفتي إذن؟"
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "I could tell you over the telephone.",
+    "ar": "أستطيع أن أخبرك بالهاتف."
+   },
+   {
+    "speaker": "Lucia",
+    "voice": "us-female",
+    "text": "But?",
+    "ar": "لكن؟"
+   },
+   {
+    "speaker": "Aunt Pilar",
+    "voice": "uk-female",
+    "text": "But the line is so bad, dear. And it's nearly summer.",
+    "ar": "لكن الخط سيئ جدًا يا عزيزتي. وقد اقترب الصيف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the grandmother leave out ingredients?",
+    "choices": [
+     "to make her relatives come to see her",
+     "to protect a secret from strangers",
+     "because her memory was failing her"
+    ],
+    "answer": "to make her relatives come to see her",
+    "why": "فليأتوا وليسألوا."
+   },
+   {
+    "q": "What had Lucia failed to understand in the letters?",
+    "choices": [
+     "The invitation was itself the answer.",
+     "The recipe had been translated badly.",
+     "Her grandmother was angry with her."
+    ],
+    "answer": "The invitation was itself the answer.",
+    "why": "«تعالي في الصيف» كان الجواب."
+   },
+   {
+    "q": "What is Aunt Pilar doing at the end?",
+    "choices": [
+     "using the grandmother's own trick",
+     "admitting that she has forgotten",
+     "complaining about the telephone bill"
+    ],
+    "answer": "using the grandmother's own trick",
+    "why": "تتعلل بالخط لتأتي لوسيا."
+   }
+  ],
+  "words": [
+   {
+    "en": "to the letter",
+    "ar": "بالحرف"
+   },
+   {
+    "en": "outrageous",
+    "ar": "شنيع"
+   },
+   {
+    "en": "vinegar",
+    "ar": "خل"
+   },
+   {
+    "en": "blackmail",
+    "ar": "ابتزاز"
+   },
+   {
+    "en": "left something out",
+    "ar": "أسقط شيئًا"
+   }
+  ]
+ },
+ "log": []
+}

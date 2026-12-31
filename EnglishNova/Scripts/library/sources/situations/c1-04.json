@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "A Lecture on Borrowed Words",
+  "titleAr": "محاضرة عن الكلمات المستعارة",
+  "lines": [
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "English is sometimes described as a pure and ancient language, chiefly by people who haven't opened a dictionary.",
+    "ar": "توصف الإنجليزية أحيانًا بأنها لغة نقية قديمة، ومعظم من يصفها بذلك لم يفتح قاموسًا."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Take a quiet breakfast. The coffee, the sugar, and the lemon in your tea all came to English from Arabic, by way of several other ports.",
+    "ar": "خذوا فطورًا هادئًا. فالقهوة والسكر والليمون في شايك جاءت كلها إلى الإنجليزية من العربية، مرورًا بموانئ أخرى."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "The tea itself is Chinese. The jacket you're spilling it on is probably French.",
+    "ar": "والشاي نفسه صيني، والسترة التي تسكبه عليها فرنسية على الأرجح."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Now, borrowing is a curious word, because we never give them back.",
+    "ar": "والاستعارة كلمة غريبة، لأننا لا نعيدها أبدًا."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-female",
+    "text": "Isn't it more like stealing?",
+    "ar": "أليست أقرب إلى السرقة؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Except that nobody loses anything. When you take my word for coffee, I still have it.",
+    "ar": "إلا أن أحدًا لا يخسر شيئًا. حين تأخذين كلمتي للقهوة تبقى عندي."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "What does change is the word. It arrives with an accent, and within a century it has forgotten its parents.",
+    "ar": "ما يتغير هو الكلمة. تصل بلكنة، وفي غضون قرن تنسى والديها."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "\"Alcohol\" began life as a fine powder for the eyes. It has come down in the world, or up, depending on your evening.",
+    "ar": "كلمة alcohol بدأت حياتها اسمًا لمسحوق ناعم للعين هو الكحل. وقد نزلت منزلتها أو علت، بحسب نظرتك."
+   },
+   {
+    "speaker": "S",
+    "voice": "young-female",
+    "text": "So which words are really English?",
+    "ar": "فأي الكلمات إنجليزية حقًا؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "The short ones you'd use in the dark. Hand, bread, water, house, night.",
+    "ar": "القصيرة التي تستعملينها في الظلام: يد، خبز، ماء، بيت، ليل."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "When people are frightened they don't say \"I require illumination.\" They say \"light!\"",
+    "ar": "حين يخاف الناس لا يقولون: «أحتاج إلى إنارة»، بل يصيحون: «ضوء!»"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "For next week, find ten borrowed words in your own kitchen, and please don't bring me the kitchen.",
+    "ar": "للأسبوع القادم ابحثوا عن عشر كلمات مستعارة في مطابخكم، ولا تحضروا لي المطبخ من فضلكم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the professor's attitude to \"pure\" English?",
+    "choices": [
+     "He finds the idea laughable",
+     "He wants to protect it",
+     "He thinks it is lost forever"
+    ],
+    "answer": "He finds the idea laughable",
+    "why": "ينسبها إلى من لم يفتح قاموسًا."
+   },
+   {
+    "q": "Why isn't borrowing like stealing, according to him?",
+    "choices": [
+     "The first language keeps the word",
+     "The word is paid for later",
+     "Nobody notices the difference"
+    ],
+    "answer": "The first language keeps the word",
+    "why": "تبقى الكلمة عند أهلها."
+   },
+   {
+    "q": "What do the \"words in the dark\" have in common?",
+    "choices": [
+     "They are old, short, and basic",
+     "They describe the night",
+     "They came from Arabic"
+    ],
+    "answer": "They are old, short, and basic",
+    "why": "قصيرة أصيلة أساسية."
+   },
+   {
+    "q": "What happened to \"alcohol\"?",
+    "choices": [
+     "Its meaning changed completely",
+     "It was returned to Arabic",
+     "It is no longer used"
+    ],
+    "answer": "Its meaning changed completely",
+    "why": "من الكحل إلى معنى آخر."
+   }
+  ],
+  "words": [
+   {
+    "en": "ancient",
+    "ar": "قديم"
+   },
+   {
+    "en": "chiefly",
+    "ar": "في المقام الأول"
+   },
+   {
+    "en": "spilling",
+    "ar": "يسكب"
+   },
+   {
+    "en": "depending on",
+    "ar": "بحسب"
+   },
+   {
+    "en": "by way of",
+    "ar": "مرورًا بـ"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

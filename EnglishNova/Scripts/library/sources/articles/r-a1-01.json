@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "The Clock on the Wall",
+  "titleAr": "الساعة التي على الجدار",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "Mr. Ode has a small shop. He sells tea, sugar, and bread. There is a big clock on the wall. The clock is wrong. It is always ten minutes fast.",
+    "ar": "عند السيد أودي متجر صغير. يبيع الشاي والسكر والخبز. على الجدار ساعة كبيرة. الساعة غير صحيحة، فهي متقدمة دائمًا عشر دقائق."
+   },
+   {
+    "text": "A new customer says, \"Your clock is wrong!\" Mr. Ode smiles. \"I know,\" he says. \"The school is on this street. Every morning the children look at my clock. Then they run.\"",
+    "ar": "يقول زبون جديد: «ساعتك غير صحيحة!» يبتسم السيد أودي ويقول: «أعرف. المدرسة في هذا الشارع. كل صباح ينظر الأطفال إلى ساعتي، ثم يركضون»."
+   },
+   {
+    "text": "The customer looks at the clock again. He looks at his bag. \"Oh no,\" he says. \"I am a teacher at that school.\" And he runs too.",
+    "ar": "ينظر الزبون إلى الساعة مرة أخرى، وينظر إلى حقيبته. يقول: «يا إلهي، أنا معلم في تلك المدرسة». ويركض هو أيضًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why doesn't Mr. Ode change the clock?",
+    "choices": [
+     "It helps the children",
+     "It is too high",
+     "He can't read it"
+    ],
+    "answer": "It helps the children",
+    "why": "الأطفال يركضون فلا يتأخرون.",
+    "kind": "infer"
+   },
+   {
+    "q": "When the teacher runs, is he late?",
+    "choices": [
+     "No, he has ten minutes",
+     "Yes, the school is closed",
+     "Yes, by ten minutes"
+    ],
+    "answer": "No, he has ten minutes",
+    "why": "الساعة متقدمة عشر دقائق، فعنده وقت.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Ten minutes fast\" means the clock shows ____.",
+    "choices": [
+     "a later time",
+     "an earlier time",
+     "the right time"
+    ],
+    "answer": "a later time",
+    "why": "تسبق الوقت الحقيقي.",
+    "kind": "word"
+   },
+   {
+    "q": "What does the shop sell?",
+    "choices": [
+     "Bread and tea",
+     "Clocks and bags",
+     "Books and pens"
+    ],
+    "answer": "Bread and tea",
+    "why": "في الفقرة الأولى.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "customer",
+    "ar": "زبون"
+   },
+   {
+    "en": "wrong",
+    "ar": "غير صحيح"
+   },
+   {
+    "en": "always",
+    "ar": "دائمًا"
+   },
+   {
+    "en": "again",
+    "ar": "مرة أخرى"
+   }
+  ]
+ },
+ "log": []
+}

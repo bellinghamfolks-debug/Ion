@@ -483,6 +483,102 @@
   "C1-21": {
    "level": "C1",
    "area": "everyday English"
+  },
+  "C1-22": {
+   "level": "C1",
+   "area": "everyday life"
+  },
+  "C1-23": {
+   "level": "C1",
+   "area": "how things work"
+  },
+  "C1-24": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-25": {
+   "level": "C1",
+   "area": "work"
+  },
+  "C1-26": {
+   "level": "C1",
+   "area": "everyday life"
+  },
+  "C1-27": {
+   "level": "C1",
+   "area": "how things work"
+  },
+  "C1-28": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-29": {
+   "level": "C1",
+   "area": "everyday life"
+  },
+  "C1-30": {
+   "level": "C1",
+   "area": "work"
+  },
+  "C1-31": {
+   "level": "C1",
+   "area": "places heard and felt"
+  },
+  "C1-32": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-33": {
+   "level": "C1",
+   "area": "places heard and felt"
+  },
+  "C1-34": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-35": {
+   "level": "C1",
+   "area": "work"
+  },
+  "C1-36": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-37": {
+   "level": "C1",
+   "area": "places heard and felt"
+  },
+  "C1-38": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-39": {
+   "level": "C1",
+   "area": "how things work"
+  },
+  "C1-40": {
+   "level": "C1",
+   "area": "short human stories"
+  },
+  "C1-41": {
+   "level": "C1",
+   "area": "work"
+  },
+  "C1-42": {
+   "level": "C1",
+   "area": "everyday English"
+  },
+  "C1-43": {
+   "level": "C1",
+   "area": "places heard and felt"
+  },
+  "C1-44": {
+   "level": "C1",
+   "area": "work"
+  },
+  "C1-45": {
+   "level": "C1",
+   "area": "everyday life"
   }
  },
  "books": {
@@ -515,6 +611,12 @@
   },
   "b10": {
    "level": "C1"
+  },
+  "b11": {
+   "level": "C1"
+  },
+  "b12": {
+   "level": "C1"
   }
  },
  "seasonInfo": {
@@ -541,6 +643,12 @@
    "title": "Open Line",
    "titleAr": "خط مفتوح",
    "blurbAr": "رسائل كاذبة تفرّق أهل البلدة، والأصدقاء يبحثون عن مصدرها ويصلحون ما أفسدته."
+  },
+  "s5": {
+   "level": "C1",
+   "title": "Three Bells",
+   "titleAr": "ثلاث دقات",
+   "blurbAr": "يدق جرس من مكان لا أحد فيه، بإشارة لا يعرفها إلا بن وأخته الراحلة. لينا في لندن تتعلم صناعة الإذاعة، والأصدقاء يصغون إلى البحر."
   }
  },
  "careers": {
@@ -663,6 +771,36 @@
   },
   "travel-10": {
    "level": "B2"
+  },
+  "advanced-01": {
+   "level": "C1"
+  },
+  "advanced-02": {
+   "level": "C1"
+  },
+  "advanced-03": {
+   "level": "C1"
+  },
+  "advanced-04": {
+   "level": "C1"
+  },
+  "advanced-05": {
+   "level": "C1"
+  },
+  "advanced-06": {
+   "level": "C1"
+  },
+  "advanced-07": {
+   "level": "C1"
+  },
+  "advanced-08": {
+   "level": "C1"
+  },
+  "advanced-09": {
+   "level": "C1"
+  },
+  "advanced-10": {
+   "level": "C1"
   }
  },
  "foundation": {

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Check In with a Problem",
+  "titleAr": "مشكلة عند تسجيل الدخول",
+  "area": "travel",
+  "goals": [
+   "اشرح أنك طلبت غرفة هادئة.",
+   "اسأل عن الغرف الأخرى وقارن بينها.",
+   "اختر واسأل عن وقت الفطور."
+  ],
+  "phrases": [
+   {
+    "en": "I asked for",
+    "ar": "طلبت"
+   },
+   {
+    "en": "Is there another room",
+    "ar": "هل توجد غرفة أخرى"
+   },
+   {
+    "en": "I don't mind",
+    "ar": "لا مانع عندي"
+   },
+   {
+    "en": "What time is",
+    "ar": "في أي ساعة"
+   }
+  ],
+  "model": [
+   {
+    "en": "Thank you, but I asked for a quiet room when I booked.",
+    "ar": "شكرًا، لكنني طلبت غرفة هادئة حين حجزت."
+   },
+   {
+    "en": "Elevators are noisy, and I have a meeting early tomorrow.",
+    "ar": "المصاعد مزعجة، وعندي اجتماع مبكر غدًا."
+   },
+   {
+    "en": "Is there another room, maybe on a different floor?",
+    "ar": "هل توجد غرفة أخرى، ربما في طابق آخر؟"
+   },
+   {
+    "en": "Smaller is fine. I don't mind that. I only need to sleep.",
+    "ar": "الأصغر مناسبة. لا مانع عندي. أحتاج إلى النوم فقط."
+   },
+   {
+    "en": "Great. What time is breakfast?",
+    "ar": "رائع. في أي ساعة الفطور؟"
+   }
+  ],
+  "situation": "وصلت إلى الفندق متأخرًا. حجزت غرفة هادئة، وأعطوك غرفة بجانب المصعد.",
+  "role": "You are a hotel receptionist at night. The guest's room is next to the elevator. There is one quiet room, but it is on the first floor and smaller.",
+  "opening": {
+   "en": "Welcome! You're in room 201, right by the elevator.",
+   "ar": "أهلًا! غرفتك 201 بجانب المصعد تمامًا."
+  }
+ },
+ "log": []
+}

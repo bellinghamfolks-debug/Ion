@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Draft Seven",
+  "titleAr": "المسودة السابعة",
+  "lines": [
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "\"Dear Clara, I was somewhat surprised to learn from a stranger that our mother's house is for sale.\" How does that strike you?",
+    "ar": "«عزيزتي كلارا، فوجئت إلى حد ما بأن أعلم من شخص غريب أن بيت أمنا معروض للبيع». كيف تجدها؟"
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "\"Somewhat surprised.\" You threw a cushion at the wall.",
+    "ar": "«فوجئت إلى حد ما». لقد رميت وسادة على الجدار."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "That's what \"somewhat surprised\" means.",
+    "ar": "هذا هو معنى «فوجئت إلى حد ما»."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "Will Clara know that?",
+    "ar": "وهل ستعرف كلارا ذلك؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "She'll know it to the last decimal place. We were raised by the same woman.",
+    "ar": "ستعرفه بدقة متناهية. ربتنا المرأة نفسها."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "And what do you want her to do when she's read it?",
+    "ar": "وماذا تريدين منها أن تفعل بعد أن تقرأها؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Feel dreadful.",
+    "ar": "أن تشعر بالسوء."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "For how long?",
+    "ar": "إلى متى؟"
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "That's an odd question.",
+    "ar": "هذا سؤال غريب."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "I only ask because draft two was going to make her feel dreadful until Christmas, and by draft six she was invited for lunch.",
+    "ar": "أسأل فقط لأن المسودة الثانية كانت ستجعلها تشعر بالسوء حتى آخر السنة، وفي المسودة السادسة صارت مدعوة إلى الغداء."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "I took the lunch out. It weakened the ending.",
+    "ar": "حذفت الغداء. كان يضعف الخاتمة."
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "Read me what's left when you cross out everything that's there to be admired.",
+    "ar": "اقرئي لي ما يبقى حين تشطبين كل ما كُتب ليُعجب به."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "\"Dear Clara. Is it true? I'd have liked to hear it from you. Is there anything I could keep from the kitchen?\"",
+    "ar": "«عزيزتي كلارا. هل هذا صحيح؟ كنت أود أن أسمعه منك. هل هناك شيء أستطيع أن أحتفظ به من المطبخ؟»"
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "That one frightens me, and the others didn't.",
+    "ar": "هذه تخيفني، أما الأخريات فلم تخفني."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Why should it frighten you?",
+    "ar": "ولماذا تخيفك؟"
+   },
+   {
+    "speaker": "Paul",
+    "voice": "young-male",
+    "text": "Because she could say no to it. Nobody can say no to \"somewhat surprised.\"",
+    "ar": "لأنها تستطيع أن تقول لها لا. أما «فوجئت إلى حد ما» فلا أحد يستطيع أن يقول لها لا."
+   },
+   {
+    "speaker": "Ines",
+    "voice": "us-female",
+    "text": "Give me the telephone. If I'm going to be refused, I'd rather hear her voice doing it.",
+    "ar": "أعطني الهاتف. إن كنت سأُرفض فأفضل أن أسمع صوتها وهي ترفض."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is ironic about \"somewhat surprised\"?",
+    "choices": [
+     "It hides real fury behind mild words.",
+     "It is grammatically incorrect in a letter.",
+     "Clara won't be able to understand it."
+    ],
+    "answer": "It hides real fury behind mild words.",
+    "why": "رمت الوسادة على الجدار ثم كتبت كلمة هادئة."
+   },
+   {
+    "q": "Why does the shortest draft seem risky?",
+    "choices": [
+     "It asks for something that can be refused.",
+     "It accuses Clara of having told a lie.",
+     "It contains a painful family secret."
+    ],
+    "answer": "It asks for something that can be refused.",
+    "why": "لأنها تستطيع أن تقول لا."
+   },
+   {
+    "q": "What does Paul's question \"For how long?\" achieve?",
+    "choices": [
+     "It makes Ines examine what she really wants.",
+     "It makes Ines angrier with her sister.",
+     "It persuades Ines to stay silent."
+    ],
+    "answer": "It makes Ines examine what she really wants.",
+    "why": "سؤاله يكشف أنها تريد أختها لا عقابها."
+   }
+  ],
+  "words": [
+   {
+    "en": "strike",
+    "ar": "يبدو لـ"
+   },
+   {
+    "en": "dreadful",
+    "ar": "سيئ للغاية"
+   },
+   {
+    "en": "cross out",
+    "ar": "يشطب"
+   },
+   {
+    "en": "admired",
+    "ar": "يُعجب به"
+   },
+   {
+    "en": "draft",
+    "ar": "مسودة"
+   }
+  ]
+ },
+ "log": []
+}

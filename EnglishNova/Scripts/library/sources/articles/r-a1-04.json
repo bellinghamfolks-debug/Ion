@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A Dog with a Job",
+  "titleAr": "كلب عنده عمل",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "This is Milo. He is a brown dog, and he works every day. Milo is a guide dog. He walks with Farah. Farah can't see, but she knows her city very well.",
+    "ar": "هذا ميلو. هو كلب بني يعمل كل يوم. ميلو كلب مرشد يمشي مع فرح. فرح لا ترى، لكنها تعرف مدينتها جيدًا."
+   },
+   {
+    "text": "Farah says \"left\" or \"right.\" Milo walks around holes, chairs, and people. At the street, Milo stops. Farah listens to the cars. Then she says \"go.\" Milo doesn't choose the road. Farah does.",
+    "ar": "تقول فرح «يسار» أو «يمين». يدور ميلو حول الحفر والكراسي والناس. عند الشارع يتوقف ميلو. تستمع فرح إلى السيارات، ثم تقول «هيا». ميلو لا يختار الطريق، بل فرح تختاره."
+   },
+   {
+    "text": "Please don't touch Milo in the street, and don't give him food. He is at work. At home he takes off his harness. Then he is a different dog. He runs, he jumps, and he steals socks.",
+    "ar": "من فضلك لا تلمس ميلو في الشارع ولا تعطه طعامًا، فهو في العمل. في البيت ينزع طوق العمل، فيصير كلبًا آخر: يركض ويقفز ويسرق الجوارب."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who decides when to cross the street?",
+    "choices": [
+     "Farah",
+     "Milo",
+     "A driver"
+    ],
+    "answer": "Farah",
+    "why": "تستمع ثم تقول go.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why shouldn't you touch Milo in the street?",
+    "choices": [
+     "He needs to think about his work",
+     "He is a dangerous dog",
+     "He doesn't like people"
+    ],
+    "answer": "He needs to think about his work",
+    "why": "هو في عمله.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"harness\" is something Milo ____.",
+    "choices": [
+     "wears",
+     "eats",
+     "hears"
+    ],
+    "answer": "wears",
+    "why": "ينزعه في البيت.",
+    "kind": "word"
+   },
+   {
+    "q": "What does Milo do at home?",
+    "choices": [
+     "He takes socks",
+     "He opens doors",
+     "He cooks food"
+    ],
+    "answer": "He takes socks",
+    "why": "يسرق الجوارب.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "listens to",
+    "ar": "تستمع إلى"
+   },
+   {
+    "en": "holes",
+    "ar": "حفر"
+   },
+   {
+    "en": "touch",
+    "ar": "يلمس"
+   },
+   {
+    "en": "steals",
+    "ar": "يسرق"
+   }
+  ]
+ },
+ "log": []
+}

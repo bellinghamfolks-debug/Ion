@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "The American R",
+  "titleAr": "الصوت R الأمريكي",
+  "sentences": [
+   {
+    "en": "Rachel is reading in the other room.",
+    "ar": "راشيل تقرأ في الغرفة الأخرى."
+   },
+   {
+    "en": "Turn right after the third red door.",
+    "ar": "انعطف يمينًا بعد الباب الأحمر الثالث."
+   },
+   {
+    "en": "The river runs through the center.",
+    "ar": "يجري النهر عبر وسط المدينة."
+   },
+   {
+    "en": "I'm very sorry that you're hurt.",
+    "ar": "آسف جدًا لأنك أصبت."
+   },
+   {
+    "en": "Her purse is under the chair.",
+    "ar": "حقيبتها تحت الكرسي."
+   },
+   {
+    "en": "We were there four hours early.",
+    "ar": "كنا هناك قبل الموعد بأربع ساعات."
+   },
+   {
+    "en": "Every word she wrote was correct.",
+    "ar": "كل كلمة كتبتها كانت صحيحة."
+   },
+   {
+    "en": "Harry works on a farm near the airport.",
+    "ar": "يعمل هاري في مزرعة قرب المطار."
+   }
+  ],
+  "adviceAr": "لا يضرب اللسان سقف الفم أبدًا كما في الراء العربية. ارفع وسط لسانك، وضم شفتيك قليلًا، وابدأ من صوت يشبه الواو."
+ },
+ "log": []
+}

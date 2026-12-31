@@ -1,0 +1,220 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Things that go wrong",
+  "titleAr": "أشياء تتعطل",
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هاتفي لا يشحن.",
+    "given": "",
+    "answers": [
+     "My phone isn't charging.",
+     "My phone doesn't charge.",
+     "My phone won't charge."
+    ],
+    "why": "ثلاث صيغ، والأولى للآن."
+   },
+   {
+    "kind": "say",
+    "ask": "علقت البطاقة في الصراف. اتصل بالبنك وأخبرهم",
+    "given": "",
+    "answers": [
+     "The machine took my card.",
+     "My card is stuck in the machine.",
+     "The ATM took my card.",
+     "My card is stuck in the ATM.",
+     "The machine has taken my card.",
+     "The ATM has taken my card."
+    ],
+    "why": "جملة واحدة واضحة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I forgot my umbrella in the bus.",
+    "answers": [
+     "I left my umbrella on the bus."
+    ],
+    "why": "leave لشيء تركته في مكان، وon the bus."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن السبب بـ What's wrong with",
+    "given": "The door doesn't close.",
+    "answers": [
+     "What's wrong with the door?",
+     "What is wrong with the door?"
+    ],
+    "why": "سؤال عن العطل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة lose",
+    "given": "I think I've ____ my wallet.",
+    "answers": [
+     "lost"
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكن إصلاحه؟",
+    "given": "",
+    "answers": [
+     "Can it be fixed?",
+     "Can it be repaired?"
+    ],
+    "why": "مبني للمجهول."
+   },
+   {
+    "kind": "say",
+    "ask": "انسكب عصيرك على معطف شخص. اعتذر واعرض أن تدفع",
+    "given": "",
+    "answers": [
+     "I'm so sorry! Let me pay for the cleaning.",
+     "I'm so sorry. Let me pay for the cleaning.",
+     "I'm so sorry! I'll pay for the cleaning.",
+     "I'm so sorry. I'll pay for the cleaning.",
+     "I'm really sorry. Let me pay for the cleaning."
+    ],
+    "why": "اعتذار ثم حل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The elevator is out from order.",
+    "answers": [
+     "The elevator is out of order."
+    ],
+    "why": "out of order معطل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Have you tried turning it off and ____ again?",
+    "answers": [
+     "on"
+    ],
+    "why": "أطفئه وشغله."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن الاستمرار بـ keeps",
+    "given": "The alarm rings again and again.",
+    "answers": [
+     "The alarm keeps ringing."
+    ],
+    "why": "keep ثم ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: انقطعت الكهرباء ونحن نأكل.",
+    "given": "",
+    "answers": [
+     "The power went out while we were eating.",
+     "The power went out when we were eating.",
+     "The electricity went out while we were eating.",
+     "The lights went out while we were eating."
+    ],
+    "why": "حدث فوق خلفية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My computer is so slow, I need new.",
+    "answers": [
+     "My computer is so slow. I need a new one.",
+     "My computer is so slow, so I need a new one.",
+     "My computer is so slow that I need a new one."
+    ],
+    "why": "one بدل computer."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "There's something wrong ____ the brakes.",
+    "answers": [
+     "with"
+    ],
+    "why": "يأتي with بعد wrong."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الفني: Is it still under warranty? نعم، اشتريته الشهر الماضي",
+    "given": "",
+    "answers": [
+     "Yes, I bought it last month.",
+     "Yes, it is. I bought it last month."
+    ],
+    "why": "ماضٍ محدد."
+   },
+   {
+    "kind": "re",
+    "ask": "انقل السبب وابدأ بـ It stopped",
+    "given": "I dropped it, and then it didn't work.",
+    "answers": [
+     "It stopped working when I dropped it.",
+     "It stopped working after I dropped it.",
+     "It stopped working because I dropped it."
+    ],
+    "why": "stop ثم ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا تقلق، سنجد حلًا.",
+    "given": "",
+    "answers": [
+     "Don't worry, we'll find a solution.",
+     "Don't worry. We'll find a solution.",
+     "Don't worry, we'll find a way.",
+     "Don't worry. We'll find a way."
+    ],
+    "why": "طمأنة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The key is broke.",
+    "answers": [
+     "The key is broken."
+    ],
+    "why": "التصريف الثالث صفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة fall",
+    "given": "The shelf ____ down while we were asleep.",
+    "answers": [
+     "fell"
+    ],
+    "why": "fall ثم fell."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى طلب مهذب",
+    "given": "Send someone today.",
+    "answers": [
+     "Could you send someone today?",
+     "Could you send someone today, please?",
+     "Can you send someone today, please?",
+     "Could you please send someone today?"
+    ],
+    "why": "سؤال."
+   },
+   {
+    "kind": "say",
+    "ask": "أصلح الفني كل شيء. اسأله عن المبلغ",
+    "given": "",
+    "answers": [
+     "How much is it?",
+     "How much do I owe you?",
+     "How much is that?",
+     "How much does it cost?"
+    ],
+    "why": "how much do I owe you شائعة مع الفنيين."
+   }
+  ]
+ },
+ "log": []
+}

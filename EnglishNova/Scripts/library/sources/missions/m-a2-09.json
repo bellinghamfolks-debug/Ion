@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Change a Doctor's Appointment",
+  "titleAr": "غيّر موعد الطبيب",
+  "area": "health",
+  "goals": [
+   "قل اسمك وموعدك الحالي.",
+   "اشرح لماذا تريد التغيير.",
+   "اختر موعدًا جديدًا وكرره."
+  ],
+  "phrases": [
+   {
+    "en": "I have an appointment on",
+    "ar": "عندي موعد يوم"
+   },
+   {
+    "en": "I need to change it",
+    "ar": "أحتاج إلى تغييره"
+   },
+   {
+    "en": "Do you have anything",
+    "ar": "هل عندكم أي موعد"
+   },
+   {
+    "en": "Let me repeat that",
+    "ar": "دعني أكرر ذلك"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hello, my name is Noura Saleh. I have an appointment on Monday at two.",
+    "ar": "مرحبًا، اسمي نورة صالح. عندي موعد يوم الاثنين في الثانية."
+   },
+   {
+    "en": "I need to change it because I'm traveling for work.",
+    "ar": "أحتاج إلى تغييره لأنني مسافرة للعمل."
+   },
+   {
+    "en": "Do you have anything after Tuesday?",
+    "ar": "هل عندكم أي موعد بعد الثلاثاء؟"
+   },
+   {
+    "en": "Eight in the morning is early, but it's okay.",
+    "ar": "الثامنة صباحًا مبكرة، لكن لا بأس."
+   },
+   {
+    "en": "Let me repeat that: Wednesday, eight o'clock, with Dr. Hill.",
+    "ar": "دعني أكرر ذلك: الأربعاء، الثامنة، مع الدكتورة هيل."
+   }
+  ],
+  "situation": "عندك موعد يوم الاثنين، وصار عندك سفر. تتصل بالعيادة.",
+  "role": "You answer the phone at a clinic. The next free times are Wednesday at eight in the morning or next month. Ask for the person's date of birth.",
+  "opening": {
+   "en": "City Clinic, how can I help?",
+   "ar": "عيادة المدينة، كيف أساعدك؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,237 @@
+@b2-01|Item Four on the Agenda|البند الرابع
+=C:ukf, R:usm, L:ym
+C: Item four, the elevator. The company wants eleven thousand to replace the motor. | البند الرابع، المصعد. تطلب الشركة أحد عشر ألفًا لاستبدال المحرك.
+R: I live on the ground floor. I don't see why I should pay for something I never use. | أسكن في الطابق الأرضي. لا أرى لماذا أدفع ثمن شيء لا أستعمله أبدًا.
+L: You pay for the roof as well, Ron. You've never used that either. | أنت تدفع للسقف أيضًا يا رون، ولم تستعمله قط.
+R: The roof keeps my bed dry. | السقف يبقي سريري جافًا.
+L: Only because five floors above you get wet first. | لأن خمسة طوابق فوقك تبتل أولًا فحسب.
+C: Gentlemen, please. Ron has a point about cost. Could we divide it by floor? | أيها السادة، من فضلكم. عند رون حق في مسألة التكلفة. هل نقسمها بحسب الطابق؟
+R: Meaning what, exactly? | وما معنى ذلك بالضبط؟
+C: The higher you live, the more you pay. The ground floor would pay a small share. | كلما علا طابقك دفعت أكثر، ويدفع الطابق الأرضي حصة صغيرة.
+R: How small? | كم صغيرة؟
+C: Two hundred. And your mother visits you in a wheelchair, if I'm not mistaken. She used it to reach the roof garden in June. | مئتان. وأمك تزورك على كرسي متحرك إن لم أكن مخطئة. وقد استعملته لتصل إلى حديقة السطح في يونيو.
+R: She did love that garden. | لقد أحبت تلك الحديقة فعلًا.
+C: So shall I write down that Ron has no objection? | فهل أكتب أن رون لا يعترض؟
+R: Write down that Ron has been outnumbered. | اكتبي أن رون غلبته الأغلبية.
+?What is Lee's argument with the roof?|Shared things benefit everyone|The roof needs repairing too|Ron should move upstairs|ما يُشترك فيه ينفع الجميع.
+?How does the chairwoman change Ron's mind?|She offers a fair share and a personal reason|She threatens to raise his share|She asks him to leave the meeting|حصة صغيرة، ثم ذكرته بأمه.
+?What does "outnumbered" suggest about Ron?|He gives in with good humor|He is still very angry|He has miscounted the votes|يستسلم وهو يمزح.
+?Who pays the most under the new plan?|The top floor|The ground floor|Everyone pays the same|كلما علا الطابق زاد المبلغ.
++replace|يستبدل
++divide|يقسم
++share|حصة
++objection|اعتراض
++has a point|عنده حق
+@b2-02|A Lecture on Forgetting|محاضرة عن النسيان
+=D:usf, S:ukm
+D: Before I begin, I'd like you to remember three words: lamp, river, button. | قبل أن أبدأ أود أن تتذكروا ثلاث كلمات: مصباح، نهر، زر.
+D: In the 1880s a German psychologist called Hermann Ebbinghaus did something rather unsociable. | في ثمانينيات القرن التاسع عشر فعل عالم نفس ألماني اسمه هرمان إبنغهاوس شيئًا غير اجتماعي إلى حد ما.
+D: He learned long lists of meaningless syllables, alone, and tested himself after an hour, a day, a month. | حفظ وحده قوائم طويلة من مقاطع بلا معنى، واختبر نفسه بعد ساعة ويوم وشهر.
+D: Most of what he lost, he lost at the very beginning, within the first hours. | ومعظم ما فقده فقده في البداية تمامًا، في الساعات الأولى.
+D: After that the forgetting slowed down, which is more hopeful than it sounds. | وبعد ذلك تباطأ النسيان، وفي هذا من الأمل أكثر مما يبدو.
+S: Why hopeful? | ولماذا الأمل؟
+D: Because every time he learned the same list again, it took him less time. Something had stayed. | لأنه كلما حفظ القائمة نفسها من جديد احتاج إلى وقت أقل. لقد بقي شيء.
+D: And if he spread his practice over several days, he needed far fewer repetitions than if he did it all at once. | وإذا وزع تدريبه على أيام عدة احتاج إلى تكرار أقل بكثير مما لو فعله دفعة واحدة.
+S: So the night before the exam is the worst time? | إذن الليلة السابقة للامتحان أسوأ وقت؟
+D: It's a fine time, provided that it isn't the first time. | إنه وقت جيد، بشرط ألا يكون المرة الأولى.
+D: Now, without looking at your neighbor. What were the three words? | والآن، دون أن تنظروا إلى من بجانبكم: ما الكلمات الثلاث؟
+S: Lamp, river, and something small. | مصباح ونهر وشيء صغير.
+D: Thank you. You have just given the rest of my lecture. | شكرًا. لقد ألقيت للتو بقية محاضرتي.
+?What does the student's answer show?|We forget part of what we learn quickly|He wasn't in the room at the start|The words were too difficult|نسي كلمة بعد دقائق.
+?Which plan would Ebbinghaus recommend?|Fifteen minutes a day for four days|One hour the night before|One hour with loud music|توزيع التدريب على أيام.
+?What does "provided that it isn't the first time" mean?|You should have studied earlier too|You should always have a teacher with you|You can only take the exam once|تنفع إن سبقتها دراسة.
+?Why did he use meaningless syllables, most likely?|So that no word was easier than another|Because he didn't know real words|To make his friends laugh|كي لا يساعد المعنى على الحفظ.
++meaningless|بلا معنى
++slowed down|تباطأ
++repetitions|تكرارات
++provided that|بشرط أن
++hopeful|مبشر
+@b2-03|Calling the Landline|مكالمة على الهاتف الأرضي
+=H:usf, G:n, J:ukm
+J: Good afternoon, madam. I'm calling from the security department of your bank. | مساء الخير يا سيدتي. أتصل من قسم الأمن في بنكك.
+H: How nice. Which bank would that be? | ما ألطف ذلك. وأي بنك يكون؟
+J: Your main bank, madam. Someone is trying to take money from your account as we speak. | بنكك الرئيسي يا سيدتي. هناك من يحاول أخذ المال من حسابك ونحن نتكلم.
+H: Goodness. What should I do? | يا للهول. ماذا أفعل؟
+J: You must move it to a safe account immediately. And please don't tell anyone, not even the staff at your branch. | يجب أن تنقليه إلى حساب آمن فورًا. ومن فضلك لا تخبري أحدًا، ولا حتى موظفي فرعك.
+H: Not even them? They must be terribly dishonest. | ولا هم؟ لا بد أنهم غير أمناء إلى حد فظيع.
+J: We are investigating them, madam. Do you have your card there? | نحن نحقق معهم يا سيدتي. هل بطاقتك عندك؟
+H: I'll need to find my glasses. Would you hold on? | عليّ أن أجد نظارتي. هل تنتظر؟
+J: Of course. | بالطبع.
+G: This is a recording from the police. For twenty-six minutes the caller heard a kettle, a cat, and a radio play. | هذا تسجيل من الشرطة. طوال ست وعشرين دقيقة سمع المتصل غلاية وقطة وتمثيلية إذاعية.
+H: Are you still there? I've found them. I was a bank manager for thirty years, you know. | أما زلت هناك؟ وجدتها. كنت مديرة بنك ثلاثين سنة كما تعلم.
+G: A real bank never asks you to move money to keep it safe. If anyone does, hang up and call the number on your card. | البنك الحقيقي لا يطلب منك أبدًا نقل مالك لحمايته. إن طلب أحد ذلك فأغلق الخط واتصل بالرقم المكتوب على بطاقتك.
+?When does the woman begin to suspect him?|From the start|After twenty-six minutes|When she finds her glasses|سؤالها الأول: أي بنك؟
+?Why does the caller say "don't tell anyone"?|Another person might recognize the trick|He wants to protect her privacy|The staff are too busy|شخص آخر قد يكشف الحيلة.
+?Why does she keep him waiting?|To waste his time|To find her card|To call her branch|تشغله كي لا يخدع غيرها.
+?What should you do if you get a call like this?|End it and use the number on your card|Ask the caller for his number|Move only half of the money|أغلق واتصل برقم البطاقة.
++immediately|فورًا
++branch|فرع
++dishonest|غير أمين
++investigating|يحقق مع
++hang up|يغلق الخط
+@b2-04|The Safety Briefing on the Boat|تعليمات السلامة على القارب
+=C:usf, P:ym, W:ukf
+C: Before we go out, a few words that might save your vacation, and possibly your life. | قبل أن نبحر، كلمات قليلة قد تنقذ إجازتكم، وربما حياتكم.
+C: Life jackets are under your seats. Put yours on now, not when you think that you need it. | سترات النجاة تحت مقاعدكم. البسوها الآن، لا حين تظنون أنكم تحتاجون إليها.
+P: I'm a very good swimmer, actually. | في الواقع أنا سباح ماهر جدًا.
+C: I'm sure you are. The water is nine degrees. In the first minute you'll be gasping, not swimming. | لا أشك في ذلك. الماء تسع درجات. في الدقيقة الأولى ستلهث ولن تسبح.
+C: If someone falls in, shout, point at them, and don't stop pointing. | إن سقط أحد فاصرخوا وأشيروا إليه ولا تتوقفوا عن الإشارة.
+W: Why pointing? | لماذا الإشارة؟
+C: A head is the size of a football, and the waves are higher than you think. Look away for a second and you've lost it. | الرأس في حجم كرة، والأمواج أعلى مما تظنون. انظر بعيدًا ثانية وستفقده.
+W: I don't see well enough to point. What can I do? | لا أرى بما يكفي لأشير. ماذا أستطيع أن أفعل؟
+C: You're next to the engine switch, the red lever by your right hand. Feel it? If you hear a shout, push it down. | أنتِ بجانب مفتاح المحرك، الذراع الحمراء قرب يدك اليمنى. هل تشعرين بها؟ إن سمعت صراخًا فادفعيها إلى الأسفل.
+W: Got it. That's rather an important job. | فهمت. هذه مهمة لا بأس بأهميتها.
+C: It's the most important one on the boat. Right, jackets on? You too, champion. | بل هي أهم مهمة على القارب. السترات ملبوسة؟ وأنت أيضًا يا بطل.
+?Why won't the young man's swimming help him at first?|Cold water makes you lose control of your breath|The waves carry swimmers away from land|His jacket is under the seat|سيلهث ولن يسبح.
+?How does the captain treat the woman who can't see well?|She gives her a real responsibility|She asks her to stay on land|She tells the others to watch her|أعطتها أهم مهمة.
+?Why must you keep pointing?|A person is easy to lose in the waves|The swimmer needs encouragement|The captain can't hear shouting|الرأس صغير والأمواج عالية.
+?What is the tone of "You too, champion"?|Teasing|Furious|Admiring|مداعبة لمن تباهى بالسباحة.
++life jackets|سترات نجاة
++gasping|يلهث
++pointing|يشير بإصبعه
++waves|أمواج
++lever|ذراع التشغيل
+@b2-05|Radio Phone-in: Homework|برنامج إذاعي عن الواجبات
+=H:usm, T:ukf, D:usf
+H: Today we're asking whether children should have homework at all. Teresa is on the line. | نسأل اليوم هل ينبغي أن تكون للأطفال واجبات أصلًا. معنا تيريزا على الخط.
+T: I've taught nine-year-olds for twenty years, and I stopped giving it six years ago. | درّست أطفال التاسعة عشرين سنة، وتوقفت عن إعطائها قبل ست سنوات.
+H: And did the sky fall? | وهل سقطت السماء؟
+T: Not that I noticed. Their results stayed the same. What changed was Monday mornings. | لم ألاحظ ذلك. بقيت نتائجهم كما هي. ما تغير هو صباح الاثنين.
+T: I used to spend an hour finding out whose parents had time to help. | كنت أقضي ساعة أكتشف فيها أي الآباء كان عنده وقت ليساعد.
+H: Interesting. Dawn, you disagree. | مثير للاهتمام. دون، أنتِ تخالفينها.
+D: Partly. My son is fourteen. If he doesn't learn to work alone now, who's going to teach him at eighteen? | جزئيًا. ابني في الرابعة عشرة. إن لم يتعلم العمل وحده الآن فمن سيعلمه في الثامنة عشرة؟
+T: Fourteen is a different animal. I'd agree with you there. | الرابعة عشرة شأن آخر. أوافقك في هذا.
+H: You're not supposed to agree. It's bad for the program. | ليس من المفترض أن تتفقا. هذا يضر البرنامج.
+D: What I can't stand is the poster. Three hours on glue and glitter, and I'm the one with the glitter in my hair. | ما لا أطيقه هو الملصق. ثلاث ساعات من الصمغ والبريق، وأنا التي ينتهي البريق في شعري.
+T: Every teacher in the country has just gone quiet, Dawn. We know. | سكت الآن كل معلم في البلاد يا دون. نحن نعرف.
+?What did Teresa discover from homework?|How much help each child got at home|How intelligent each child was|Which children liked Mondays|عرفت أي الآباء عنده وقت.
+?What do the two women agree on?|Older students need to work alone|Nobody should have homework|Posters teach useful skills|العمل المستقل في الرابعة عشرة.
+?Why does the host say "It's bad for the program"?|Radio debates need conflict|The phone line is weak|They are speaking too long|يمزح: الخلاف يجذب المستمعين.
+?Who really makes the poster?|The mother|The son|The teacher|البريق في شعرها هي.
++results|نتائج
++disagree|يخالف الرأي
++partly|جزئيًا
++supposed to|من المفترض أن
++can't stand|لا يطيق
+@b2-06|The Handover at Seven|تسليم المناوبة في السابعة
+=N:usf, M:usm
+N: Bed four, Mrs. Adeyemi, seventy-eight, hip operation yesterday. She had a good night. | السرير الرابع، السيدة أديمي، ثمانية وسبعون عامًا، عملية ورك أمس. نامت ليلة جيدة.
+M: Any pain? | أي ألم؟
+N: She says no. I don't believe her. She says no and holds the side of the bed. | تقول لا، ولا أصدقها. تقول لا وتمسك بحافة السرير.
+M: Has she had anything for it? | هل أخذت شيئًا له؟
+N: At two. She can have the next dose from eight. Ask her to give you a number from one to ten. Don't ask, "Are you okay?" | في الثانية. يمكنها أخذ الجرعة التالية من الثامنة. اطلب منها رقمًا من واحد إلى عشرة، ولا تسألها: «هل أنتِ بخير؟»
+M: Because she'll say yes. | لأنها ستقول نعم.
+N: She was a headmistress. She'd say yes if the ceiling came down. | كانت مديرة مدرسة. ستقول نعم ولو سقط السقف.
+M: Noted. What about bed five? | سجلت ذلك. وماذا عن السرير الخامس؟
+N: Mr. Haas. He's allergic to penicillin, and it's on the red band. His daughter's flight lands at nine, and he's been awake since three. | السيد هاس. عنده حساسية من البنسلين، وهذا على السوار الأحمر. تهبط طائرة ابنته في التاسعة، وهو مستيقظ منذ الثالثة.
+M: Nerves? | توتر؟
+N: Fourteen years. That's how long since they last spoke. | أربع عشرة سنة. هذه المدة منذ آخر كلام بينهما.
+M: Right. I'll find him a comb. | حسنًا. سأبحث له عن مشط.
+N: It's in his hand already. Go gently. | إنه في يده من قبل. كن لطيفًا.
+?Why should he ask Mrs. Adeyemi for a number?|She hides how much it hurts|She has trouble hearing words|She used to teach mathematics|تقول لا وتخفي الألم.
+?What time was her last dose?|Two o'clock|Eight o'clock|Three o'clock|في الثانية.
+?Why has Mr. Haas been awake since three?|He is anxious about seeing his daughter|His medicine keeps him awake|The bed next to him is noisy|لم يتكلما منذ أربع عشرة سنة.
+?What does the comb tell us?|He wants to look his best for her|He has lost his glasses|He is leaving the hospital|يستعد للقاء ابنته.
++dose|جرعة
++allergic to|عنده حساسية من
++awake|مستيقظ
++lands|تهبط
++operation|عملية جراحية
+@b2-07|Terms and Conditions|الشروط والأحكام
+=S:ym, C:usf
+S: So the gym is twenty-nine a month, and I can cancel whenever I like? | إذن النادي بتسعة وعشرين في الشهر، وأستطيع أن ألغي متى شئت؟
+C: Yes, whenever you like. After the first year. | نعم، متى شئت. بعد السنة الأولى.
+S: Ah. That's not quite whenever, is it? | آه. هذا ليس «متى شئت» تمامًا، أليس كذلك؟
+C: It's flexible within the terms. Most people find that a commitment helps them. | إنه مرن ضمن الشروط. ومعظم الناس يجدون أن الالتزام يساعدهم.
+S: What happens if I move to another city in March? | ماذا يحدث إذا انتقلت إلى مدينة أخرى في مارس؟
+C: Then you'd simply pay the remaining months, or find a friend to take over. | تدفع حينها الأشهر المتبقية ببساطة، أو تجد صديقًا يحل محلك.
+S: And the joining fee? It isn't on the poster. | ورسم الاشتراك؟ ليس على الملصق.
+C: It's on the back of the poster. Forty-five. But if you sign today, I can bring it down to twenty. | هو على ظهر الملصق. خمسة وأربعون. لكن إن وقّعت اليوم أستطيع أن أخفضه إلى عشرين.
+S: The poster is stuck to the wall. | الملصق ملتصق بالجدار.
+C: That does make it harder to read, yes. | هذا يصعّب قراءته فعلًا، نعم.
+S: Could I take the contract home and read it tonight? | هل أستطيع أن آخذ العقد إلى البيت وأقرأه الليلة؟
+C: You could, but the offer is only for today. | تستطيع، لكن العرض لليوم فقط.
+S: Then it was never really an offer. It was a hurry. | إذن لم يكن عرضًا في الحقيقة، بل كان استعجالًا.
+?He signs and leaves after three months. What does he pay?|The rest of the year|Nothing more|Only the joining fee|يدفع الأشهر المتبقية.
+?Why is the poster misleading?|A cost is hidden where nobody can see it|The price is printed in another currency|The photograph is of a different gym|الرسم على ظهر ملصق ملتصق بالجدار.
+?What does he mean by "It was a hurry"?|The discount is there to stop him thinking|The gym is about to close|The woman speaks too fast|الخصم ليمنعه من التفكير.
+?How does the woman handle hard questions?|She makes bad news sound pleasant|She refuses to answer him directly|She calls the manager|تغلف الخبر السيئ بكلام لطيف.
++cancel|يلغي
++commitment|التزام
++remaining|متبقٍ
++fee|رسم
++flexible|مرن
+@b2-08|Where the River Used to Be|حيث كان النهر
+=G:ukm, T:usf
+G: If you'll stop here a moment. What can you hear? | توقفوا هنا لحظة من فضلكم. ماذا تسمعون؟
+T: Traffic. A bus. Something under the road? | زحام السيارات. حافلة. شيء تحت الطريق؟
+G: Put your hand on the iron grate. | ضعي يدك على الشبكة الحديدية.
+T: It's cold. There's air coming up. And water! | باردة. يصعد منها هواء. وماء!
+G: That's the river Fell. It gave the town its name, and in 1890 the town buried it. | هذا نهر فِل. أعطى البلدة اسمها، وفي عام 1890 دفنته البلدة.
+T: Why would anyone bury a river? | ولماذا يدفن أحد نهرًا؟
+G: By then it was carrying everything that people threw away, and it smelled accordingly. | كان حينها يحمل كل ما يرميه الناس، وكانت رائحته تناسب ذلك.
+G: Doctors blamed the smell for the fevers. They were wrong about the smell and right about the river. | لام الأطباء الرائحة على الحميات. أخطؤوا في الرائحة وأصابوا في النهر.
+T: Because it was in the drinking water? | لأنه كان في ماء الشرب؟
+G: Just so. They covered it for the wrong reason, and people stopped dying. | تمامًا. غطوه لسبب خاطئ، فتوقف الناس عن الموت.
+T: And now? | والآن؟
+G: Now it's clean again, and there's a plan to open two hundred meters of it. | الآن عاد نظيفًا، وهناك خطة لفتح مئتي متر منه.
+G: The people who live on this street are against it. They're worried about the noise. | سكان هذا الشارع يعارضون ذلك. هم قلقون من الضجيج.
+T: The noise of a river? | ضجيج نهر؟
+G: With six lanes of traffic between them and it. | وبينهم وبينه ستة مسارات من السيارات.
+?What was the doctors' mistake?|They blamed the smell, not the water|They told people to leave the town|They ignored the fevers|الماء هو السبب لا الرائحة.
+?How does the woman first notice the river?|Through sound and touch|From an old map|By its smell|سمعت شيئًا، ثم لمست الشبكة.
+?What does the guide think of the residents' worry?|It is a little absurd|It is very reasonable|It is based on science|ضجيج نهر بجانب ستة مسارات!
+?What does "it smelled accordingly" mean?|It smelled as bad as you would expect|It had no smell at all|It smelled of the sea|كانت رائحته سيئة كما يُتوقع.
++grate|شبكة حديدية
++buried|دفن
++blamed|لام
++covered|غطى
++lanes|مسارات
+@b2-09|One Reference, Please|تزكية من فضلك
+=B:ukf, F:usm
+B: Mr. Farrow? I'm ringing about a former employee of yours, Daniel Quill. He's given us your name. | السيد فارو؟ أتصل بشأن موظف سابق عندك، دانيال كويل. أعطانا اسمك.
+F: Has he? Well. What would you like to know? | حقًا؟ حسنًا. ماذا تودين أن تعرفي؟
+B: How would you describe his work? | كيف تصف عمله؟
+F: His work was always finished. | كان عمله مكتملًا دائمًا.
+B: On time? | في موعده؟
+F: It was always finished. | كان مكتملًا دائمًا.
+B: I see. And how did he get on with his colleagues? | فهمت. وكيف كانت علاقته بزملائه؟
+F: They still talk about him. | ما زالوا يتحدثون عنه.
+B: In a good way? | بخير؟
+F: We gave him a very large card when he left. Everybody signed it, quite quickly. | أعطيناه بطاقة كبيرة جدًا حين رحل. وقّعها الجميع بسرعة لافتة.
+B: Mr. Farrow, may I ask one direct question? Would you hire him again? | السيد فارو، هل لي بسؤال مباشر؟ هل توظفه مرة أخرى؟
+F: For a job where he works alone, with his own deadlines, I'd hire him tomorrow. He's the best draftsman I've ever met. | لعمل ينفرد به ويحدد مواعيده بنفسه أوظفه غدًا. هو أفضل رسام هندسي قابلته.
+B: And for a team of twelve in one room? | ولفريق من اثني عشر في غرفة واحدة؟
+F: How thick are your walls? | ما سُمك جدرانكم؟
+?Why does Mr. Farrow repeat "always finished"?|He avoids saying that it was late|He didn't hear the question correctly|He is proud of his company|يتجنب القول إنه يتأخر.
+?What does "Everybody signed it, quite quickly" suggest?|They were glad to see him go|They were very busy that day|They admired his drawings|فرحوا برحيله.
+?What kind of job would suit Daniel?|Independent work with flexible dates|Leading a large team|Selling to customers by phone|يعمل وحده وبمواعيده.
+?What is the answer to the last real question?|He would be a poor choice for that room|He would be perfect for that room|He would need a higher salary|سؤال الجدران جواب مهذب بالنفي.
++former|سابق
++employee|موظف
++hire|يوظف
++deadlines|مواعيد نهائية
++direct|مباشر
+@b2-10|This Is Your Captain|معكم قائد الطائرة
+=C:usm, W:ukf, Y:ym
+C: Good evening from the flight deck. We're number eleven in the line for takeoff, so we'll be on the ground a while longer. | مساء الخير من قمرة القيادة. نحن الحادي عشر في صف الإقلاع، لذا سنبقى على الأرض وقتًا أطول.
+C: The reason is a thunderstorm to the north, which I'd rather go around than through. | والسبب عاصفة رعدية في الشمال، أفضّل أن ألتف حولها على أن أعبرها.
+Y: Did he say thunderstorm? | هل قال عاصفة رعدية؟
+W: He said he'd go around it. That's the sentence I'd hold on to. | قال إنه سيلتف حولها. هذه هي الجملة التي أتمسك بها لو كنت مكانك.
+C: It may get a little bumpy during the first twenty minutes. Think of a car on a bad road: uncomfortable, but the road isn't going anywhere. | قد تهتز الطائرة قليلًا في الدقائق العشرين الأولى. تخيلوا سيارة على طريق سيئ: غير مريح، لكن الطريق باقٍ مكانه.
+Y: I know the statistics. I've read all of them. They don't help. | أعرف الإحصاءات. قرأتها كلها. لا تساعدني.
+W: They never helped my husband either. He used to describe his kitchen to me, drawer by drawer. | ولم تساعد زوجي قط. كان يصف لي مطبخه درجًا درجًا.
+Y: Did it work? | وهل نفع ذلك؟
+W: By the time he reached the spoons, we were usually above the clouds. What's in your top drawer? | حين يصل إلى الملاعق نكون عادة فوق الغيوم. ماذا في درجك العلوي؟
+Y: Batteries. Tape. A key that doesn't open anything. | بطاريات. شريط لاصق. مفتاح لا يفتح شيئًا.
+W: Go on. I'm interested in the key. | تابع. يهمني المفتاح.
+C: Cabin crew, please take your seats for takeoff. | طاقم المقصورة، اجلسوا من فضلكم للإقلاع.
+?Why does the captain compare the flight to a car on a bad road?|To make the shaking feel less dangerous|To explain why they are late|To complain about the airport|غير مريح لكنه غير خطر.
+?What is the woman really doing with her questions?|Keeping his mind busy|Looking for a lost key|Testing his memory|تشغله عن خوفه.
+?What does "That's the sentence I'd hold on to" mean?|Remember the reassuring part|Hold the seat in front of you|Write down what he said|تمسك بالجزء المطمئن.
+?Why don't the statistics help him?|Fear doesn't listen to numbers|He has never read any|They are out of date|الخوف لا تهزمه الأرقام.
++takeoff|إقلاع
++bumpy|كثير الاهتزاز
++uncomfortable|غير مريح
++drawer|درج
++thunderstorm|عاصفة رعدية

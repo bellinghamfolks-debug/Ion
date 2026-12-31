@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Joining Words Together",
+  "titleAr": "وصل الكلمات بعضها ببعض",
+  "sentences": [
+   {
+    "en": "Pick it up and put it on.",
+    "ar": "التقطه والبسه."
+   },
+   {
+    "en": "Turn off all the lights at eight.",
+    "ar": "أطفئ كل الأضواء في الثامنة."
+   },
+   {
+    "en": "An old aunt of ours is ill.",
+    "ar": "عمة لنا كبيرة في السن مريضة."
+   },
+   {
+    "en": "I'll ask Anna in an hour.",
+    "ar": "سأسأل آنا بعد ساعة."
+   },
+   {
+    "en": "Is it all over already?",
+    "ar": "هل انتهى كل شيء من الآن؟"
+   },
+   {
+    "en": "Hold on, I've lost an earring.",
+    "ar": "انتظر، فقدت قرطًا."
+   },
+   {
+    "en": "Leave it open until Eric arrives.",
+    "ar": "اتركه مفتوحًا حتى يصل إريك."
+   },
+   {
+    "en": "Half an orange is enough.",
+    "ar": "نصف برتقالة يكفي."
+   }
+  ],
+  "adviceAr": "إن انتهت كلمة بساكن وبدأت التالية بحركة فانقل الساكن إليها. لا تضع همزة بينهما. ابدأ بجزأين ثم قل الجملة كلها."
+ },
+ "log": []
+}

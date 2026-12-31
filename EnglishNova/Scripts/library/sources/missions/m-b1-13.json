@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Talk to the Bank",
+  "titleAr": "كلم البنك",
+  "area": "services",
+  "goals": [
+   "اشرح العملية بالمبلغ والتاريخ.",
+   "اسأل عن معنى أي كلمة لا تعرفها.",
+   "تأكد مما سيحدث وماذا تفعل إن لم يحدث."
+  ],
+  "phrases": [
+   {
+    "en": "I was charged twice",
+    "ar": "خُصم مني مرتين"
+   },
+   {
+    "en": "What does … mean?",
+    "ar": "ما معنى …؟"
+   },
+   {
+    "en": "Just to be sure",
+    "ar": "للتأكد فقط"
+   },
+   {
+    "en": "Can I have a reference number?",
+    "ar": "هل تعطيني رقمًا مرجعيًا؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "It's Huda Karim. I was charged twice for the same train ticket.",
+    "ar": "هدى كريم. خُصم مني مرتين ثمن تذكرة القطار نفسها."
+   },
+   {
+    "en": "It was sixty-two dollars, on the ninth, both at eleven in the morning.",
+    "ar": "كان المبلغ اثنين وستين دولارًا، في التاسع، وكلاهما في الحادية عشرة صباحًا."
+   },
+   {
+    "en": "Sorry, I don't know that word. Does \"pending\" mean that it isn't finished yet?",
+    "ar": "عفوًا، لا أعرف هذه الكلمة. هل تعني pending أنها لم تكتمل بعد؟"
+   },
+   {
+    "en": "Just to be sure: one of them will disappear by Friday, and I don't have to do anything.",
+    "ar": "للتأكد فقط: ستختفي إحداهما قبل الجمعة، وليس عليّ أن أفعل شيئًا."
+   },
+   {
+    "en": "Can I have a reference number, in case it's still there on Saturday?",
+    "ar": "هل تعطيني رقمًا مرجعيًا، تحسبًا لبقائها يوم السبت؟"
+   }
+  ],
+  "situation": "خُصم من حسابك مبلغ مرتين لعملية واحدة.",
+  "role": "You work in a bank. First ask security questions, but never ask for a password. One payment is still \"pending\" and will disappear in three days.",
+  "opening": {
+   "en": "Good morning. Before we start, can you confirm your full name?",
+   "ar": "صباح الخير. قبل أن نبدأ، هل تؤكد لي اسمك الكامل؟"
+  }
+ },
+ "log": []
+}

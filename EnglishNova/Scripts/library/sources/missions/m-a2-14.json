@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Report a Problem at Home",
+  "titleAr": "بلّغ عن عطل في البيت",
+  "area": "home",
+  "goals": [
+   "صف المشكلة ومتى بدأت.",
+   "قل ماذا فعلت حتى الآن.",
+   "وضّح لماذا لا يحتمل الأمر الانتظار."
+  ],
+  "phrases": [
+   {
+    "en": "There's water coming",
+    "ar": "هناك ماء ينزل"
+   },
+   {
+    "en": "It started",
+    "ar": "بدأ"
+   },
+   {
+    "en": "I've turned off",
+    "ar": "أطفأت"
+   },
+   {
+    "en": "It can't wait",
+    "ar": "لا يحتمل الانتظار"
+   }
+  ],
+  "model": [
+   {
+    "en": "There's water coming from the kitchen ceiling.",
+    "ar": "هناك ماء ينزل من سقف المطبخ."
+   },
+   {
+    "en": "It started an hour ago, and it's getting faster.",
+    "ar": "بدأ قبل ساعة، وهو يزداد سرعة."
+   },
+   {
+    "en": "I've turned off the lights in that room, and I've put a bucket there.",
+    "ar": "أطفأت الأضواء في تلك الغرفة ووضعت هناك دلوًا."
+   },
+   {
+    "en": "The bucket is full every ten minutes, so it can't wait until tomorrow.",
+    "ar": "يمتلئ الدلو كل عشر دقائق، فلا يحتمل الانتظار حتى الغد."
+   },
+   {
+    "en": "Can you send somebody now, please?",
+    "ar": "هل ترسل أحدًا الآن من فضلك؟"
+   }
+  ],
+  "situation": "الماء ينزل من سقف مطبخك، وتتصل بصاحب البيت.",
+  "role": "You own the apartment. You are at a wedding and it is loud. Ask if it is an emergency, and say that you can send someone tomorrow. Send someone today if the person explains well.",
+  "opening": {
+   "en": "Hello? It's a bit loud here. What's happened?",
+   "ar": "ألو؟ المكان صاخب قليلًا. ماذا حدث؟"
+  }
+ },
+ "log": []
+}

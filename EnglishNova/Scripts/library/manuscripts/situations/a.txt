@@ -1,0 +1,246 @@
+@a1-01|Platform Five|الرصيف الخامس
+=A:ukf, M:ym, W:usf
+A: The next train to Brighton leaves at ten fifteen. | القطار التالي إلى برايتون ينطلق في العاشرة والربع.
+A: Please go to platform five, not platform two. | من فضلكم اذهبوا إلى الرصيف الخامس، لا الثاني.
+A: This train has eight cars. The last two cars are closed. | في هذا القطار ثماني عربات. العربتان الأخيرتان مغلقتان.
+M: Excuse me, did she say platform two? | عفوًا، هل قالت الرصيف الثاني؟
+W: No, it's five now. They changed it. | لا، إنه الخامس الآن. لقد غيّروه.
+M: Oh no. How many minutes do I have? | يا إلهي. كم دقيقة عندي؟
+W: Four. The stairs are on your left. | أربع. الدرج على يسارك.
+M: And the elevator? My bag is very heavy. | والمصعد؟ حقيبتي ثقيلة جدًا.
+W: It's behind the coffee shop. Go now! | خلف المقهى. اذهب الآن!
+?Where does the Brighton train leave from?|Platform five|Platform two|Platform eight|تغيّر الرصيف إلى الخامس.
+?What time is it now?|Eleven minutes past ten|A quarter past ten|Four o'clock|بقي أربع دقائق على العاشرة والربع.
+?Which cars can people not use?|The last two|The first two|Number five|العربتان الأخيرتان مغلقتان.
+?Why does the man want the elevator?|His bag is heavy|His leg hurts|He wants coffee|حقيبته ثقيلة.
++leaves|يغادر
++closed|مغلق
++stairs|درج
++heavy|ثقيل
+@a1-02|A Message from the Dentist|رسالة من عيادة الأسنان
+=N:usf
+N: Hello, this is a message for Mr. Adam Lee. | مرحبًا، هذه رسالة للسيد آدم لي.
+N: This is Rosa from Green Street Dental. | معك روزا من عيادة غرين ستريت للأسنان.
+N: You have an appointment tomorrow at three, but the doctor is sick. | عندك موعد غدًا في الثالثة، لكن الطبيبة مريضة.
+N: Can you come on Thursday at three, or on Friday at nine? | هل تستطيع أن تأتي يوم الخميس في الثالثة أو الجمعة في التاسعة؟
+N: Please call me before five today. | من فضلك اتصل بي قبل الخامسة اليوم.
+N: My number is 555-0142. That's 555-0142. | رقمي 0142-555. أكرر: 0142-555.
+N: And please don't eat for two hours before you come. Thank you! | ومن فضلك لا تأكل قبل مجيئك بساعتين. شكرًا!
+?Why is Rosa calling?|To change a day|To ask for money|To give a price|الطبيبة مريضة فيتغير الموعد.
+?Adam works every morning. Which day is good for him?|Thursday|Friday|Tomorrow|الخميس في الثالثة، أما الجمعة فصباحًا.
+?What does Adam need to do today?|Call Rosa|Visit the doctor|Buy some food|قبل الخامسة اليوم.
+?He goes at three. When does he stop eating?|At one|At two|At five|قبل الموعد بساعتين.
++appointment|موعد
++sick|مريض
++before|قبل
++number|رقم
+@a1-03|Closing Time|وقت الإغلاق
+=S:ukm, L:ukf, B:ym
+S: Good evening. The store closes in ten minutes. | مساء الخير. يُغلق المتجر بعد عشر دقائق.
+S: Please take your things to the front. | من فضلكم خذوا أغراضكم إلى الأمام.
+S: Bread and fruit are half price tonight. | الخبز والفاكهة بنصف السعر الليلة.
+L: Half price! Let's get some apples. | نصف السعر! هيا نأخذ بعض التفاح.
+B: We have apples at home, Mom. | عندنا تفاح في البيت يا أمي.
+L: Then bread. We need it for breakfast. | إذن الخبز. نحتاجه للفطور.
+B: White or brown? | أبيض أم أسمر؟
+L: Brown. And run, please. I'll wait here with the bags. | أسمر. واركض من فضلك. سأنتظر هنا مع الأكياس.
+?What are they going to buy?|Brown bread|White bread|Red apples|عندهم تفاح، ويحتاجون إلى الخبز.
+?Why does she say "run"?|The store is closing|The boy is late for school|The bags are heavy|بقيت عشر دقائق.
+?Bread is usually two dollars. How much is it tonight?|One dollar|Two dollars|Half a dollar|نصف السعر.
+?When will they eat the bread?|In the morning|At night|In the store|للفطور.
++closes|يغلق
++half price|نصف السعر
++need|يحتاج
++wait|ينتظر
+@a1-04|Get Off at the Next Stop|انزلي في المحطة القادمة
+=P:yf, D:usm, R:ukf
+P: Hello. Does this bus go to the museum? | مرحبًا. هل تذهب هذه الحافلة إلى المتحف؟
+D: No, this is the nine. You want the nineteen. | لا، هذه رقم تسعة. أنتِ تريدين تسعة عشر.
+P: Oh! Nine, nineteen. I didn't hear it well. | آه! تسعة، تسعة عشر. لم أسمعها جيدًا.
+D: It's okay. Get off at the next stop. | لا بأس. انزلي في المحطة القادمة.
+P: And then? | ثم ماذا؟
+D: Cross the street and wait there. | اعبري الشارع وانتظري هناك.
+R: I'm going to the museum too. Come with me. | أنا أيضًا ذاهبة إلى المتحف. تعالي معي.
+P: That's very kind. Do I pay again? | هذا لطف كبير. هل أدفع مرة أخرى؟
+D: No, your ticket is good for one hour. | لا، تذكرتك صالحة ساعة واحدة.
+?Which bus does she need?|Nineteen|Nine|Ninety|تسعة عشر.
+?Why did she take the wrong bus?|Two numbers sound the same to her|She didn't have a ticket|The driver was wrong|تشابه الرقمان في السمع.
+?Where is the other bus stop?|Across the street|Behind the museum|At this stop|اعبري الشارع.
+?What is true about her ticket?|She can use it again|It is only for small children|She lost it|صالحة ساعة كاملة.
++get off|ينزل من الحافلة
++cross|يعبر
++ticket|تذكرة
++kind|لطيف
+@a1-05|Welcome to the Pool|أهلًا بكم في المسبح
+=T:usf, K:ym
+T: Hi everyone, I'm Dana, and this is your first class. | مرحبًا جميعًا، أنا دانا، وهذا درسكم الأول.
+T: Before the water, three small rules. | قبل الماء، ثلاث قواعد صغيرة.
+T: One: walk, don't run. The floor is wet. | الأولى: امشوا ولا تركضوا. الأرض مبللة.
+T: Two: stay near the wall today. | الثانية: ابقوا اليوم قرب الجدار.
+T: Three: when you hear this sound, stop and listen to me. | الثالثة: حين تسمعون هذا الصوت توقفوا واستمعوا إليّ.
+K: Can we jump in? | هل نستطيع أن نقفز؟
+T: Next week. Today we sit first, then we go in slowly. | الأسبوع القادم. اليوم نجلس أولًا ثم ندخل ببطء.
+K: Is the water cold? | هل الماء بارد؟
+T: For one minute, yes. Then you'll love it. | لدقيقة واحدة نعم. ثم ستحبونه.
+?Who is Dana?|A swimming teacher|A new student|A doctor|تشرح قواعد الدرس.
+?Why can't they run?|They can fall|They are tired|It is too early|الأرض مبللة.
+?What will they do first today?|Sit|Jump|Swim to the middle|نجلس أولًا.
+?What does she think about the water?|It feels good after a short time|It is always too cold|It is too deep for her|بعد دقيقة ستحبونه.
++rules|قواعد
++wet|مبلل
++near|قرب
++slowly|ببطء
+@a2-01|Gate Change|تغيير البوابة
+=A:ukf, J:usm, K:usf
+A: This is an announcement for passengers on flight 218 to Lisbon. | إعلان لركاب الرحلة 218 إلى لشبونة.
+A: Your gate has changed. Please go to gate 31, not gate 13. | تغيرت بوابتكم. من فضلكم توجهوا إلى البوابة 31 لا 13.
+A: The flight is delayed by forty minutes because of fog in Lisbon. | تأخرت الرحلة أربعين دقيقة بسبب الضباب في لشبونة.
+J: Forty minutes. That's enough time for lunch. | أربعون دقيقة. هذا وقت يكفي للغداء.
+K: Is it? Gate 31 is at the other end of the airport. | حقًا؟ البوابة 31 في الطرف الآخر من المطار.
+J: I haven't eaten since six, Karen. | لم آكل منذ السادسة يا كارين.
+K: Then buy a sandwich and eat it while we walk. | اشترِ شطيرة إذن وكُلها ونحن نمشي.
+A: Passengers who need help getting to the gate should go to the desk near gate 10. | من يحتاج إلى مساعدة للوصول إلى البوابة فليتوجه إلى المكتب قرب البوابة 10.
+J: Can they carry my sandwich? | هل يستطيعون أن يحملوا شطيرتي؟
+?What is the problem in Lisbon?|The weather|A broken plane|A closed gate|ضباب في لشبونة.
+?The flight was at two o'clock. When will it leave?|At two forty|At two fourteen|At two thirteen|تأخرت أربعين دقيقة.
+?Why does Karen want to walk now?|The gate is far away|She is hungry too|The shop is closed|في الطرف الآخر من المطار.
+?What kind of person is the man?|He likes to joke|He is often afraid|He never listens|مزحته الأخيرة عن الشطيرة.
++passengers|ركاب
++delayed|متأخر
++fog|ضباب
++enough|كافٍ
+@a2-02|For Heating, Press Two|للتدفئة اضغط اثنين
+=V:ukf, E:usm, C:usf
+V: Thank you for calling Northside Housing. Please listen to the following choices. | شكرًا لاتصالك بإسكان نورثسايد. استمع من فضلك إلى الخيارات التالية.
+V: To pay your rent, press one. For repairs, press two. For anything else, press three. | لدفع الإيجار اضغط واحدًا. للإصلاحات اضغط اثنين. لأي شيء آخر اضغط ثلاثة.
+V: You pressed two. If there is water on your floor, press one now. For other repairs, please wait. | ضغطت اثنين. إذا كان على أرضيتك ماء فاضغط واحدًا الآن. للإصلاحات الأخرى انتظر من فضلك.
+C: Repairs, Colin speaking. No, sorry, Celia speaking. Colin is at lunch. | قسم الإصلاحات، معك كولن. لا، عفوًا، معك سيليا. كولن في الغداء.
+E: Hi, the heating in my apartment stopped last night. | مرحبًا، توقفت التدفئة في شقتي الليلة الماضية.
+C: I'm sorry to hear that. Do you have any small children at home? | يؤسفني ذلك. هل عندك أطفال صغار في البيت؟
+E: A baby. She's three months old. | رضيعة عمرها ثلاثة أشهر.
+C: Then you go to the top of the list. Someone will come before six. | إذن تنتقل إلى أول القائمة. سيأتي أحد قبل السادسة.
+E: That's great. The website said three days. | رائع. الموقع قال ثلاثة أيام.
+C: The website doesn't know about your baby. | الموقع لا يعرف شيئًا عن طفلتك.
+?What does the man press for repairs?|Two|One|Three|للإصلاحات اضغط اثنين.
+?Why will someone come today?|There is a baby in the home|There is water on the floor|He paid his rent early|الرضيعة جعلته أول القائمة.
+?What does Celia mean at the end?|His case is special|The website is closed|She wants to see the baby|الموقع لا يعرف حالته الخاصة.
+?What stopped last night?|The heating|The water|The phone|توقفت التدفئة.
++rent|إيجار
++repairs|إصلاحات
++heating|تدفئة
++choices|خيارات
+@a2-03|The Weather for the Weekend|طقس نهاية الأسبوع
+=R:usm, S:usf, T:ym
+R: And now the weather. Saturday will start dry and sunny. | والآن الطقس. سيبدأ السبت جافًا مشمسًا.
+R: In the afternoon, clouds will move in from the west, and it will rain after four. | وبعد الظهر ستأتي الغيوم من الغرب، وستمطر بعد الرابعة.
+R: Sunday will be wet all day, with strong winds near the coast. | وسيكون الأحد ممطرًا طوال اليوم مع رياح قوية قرب الساحل.
+R: Monday looks lovely, but most of us will be at work. | ويبدو الاثنين جميلًا، لكن معظمنا سيكون في العمل.
+S: So when do we have the picnic? | فمتى نقيم النزهة؟
+T: Not Sunday. My kite will fly to France. | ليس الأحد. ستطير طائرتي الورقية إلى فرنسا.
+S: Saturday, then, but early. We need to be home by four. | السبت إذن، لكن مبكرًا. يجب أن نكون في البيت قبل الرابعة.
+T: Can we have breakfast in the park? | هل يمكننا أن نفطر في الحديقة؟
+S: Eggs and tea on the grass? Why not! | بيض وشاي على العشب؟ ولمَ لا!
+?When is the best time for the picnic?|Saturday morning|Saturday evening|Sunday afternoon|جاف حتى بعد الظهر.
+?Why is Monday not a good choice?|People are working|It will rain|It will be windy|معظمنا سيكون في العمل.
+?What does the boy mean about France?|The wind will be too strong|He has a ticket to France|He wants a new kite|الريح القوية ستحمل الطائرة.
+?What will they eat?|Breakfast food|A hot lunch at home|Only cake|بيض وشاي.
++dry|جاف
++clouds|غيوم
++coast|ساحل
++picnic|نزهة مع طعام
+@a2-04|A Tour of the Old Kitchen|جولة في المطبخ القديم
+=G:ukm, V:yf
+G: Come in, please, and be careful of the step. | ادخلوا من فضلكم وانتبهوا للعتبة.
+G: This kitchen is three hundred years old. Twenty people worked here every day. | عمر هذا المطبخ ثلاثمئة سنة. كان يعمل فيه عشرون شخصًا كل يوم.
+G: You may touch everything on this table. Pick up the big pot. | يمكنكم لمس كل ما على هذه الطاولة. ارفعوا القدر الكبيرة.
+V: I can't. It's too heavy! | لا أستطيع. إنها ثقيلة جدًا!
+G: A girl of twelve carried it, full of water, forty times a day. | كانت بنت في الثانية عشرة تحملها مليئة بالماء أربعين مرة في اليوم.
+V: Forty? Where did the water come from? | أربعين؟ من أين كان يأتي الماء؟
+G: From the river. Listen, you can hear it through this window. | من النهر. استمعوا، يمكنكم أن تسمعوه من هذه النافذة.
+V: What happened to her? | ماذا حدث لها؟
+G: She learned to cook. Thirty years later, she was the head of this kitchen. | تعلمت الطبخ. وبعد ثلاثين سنة كانت رئيسة هذا المطبخ.
+G: And the first thing she bought was a smaller pot. | وأول شيء اشترته كان قدرًا أصغر.
+?Where are the people?|In an old house|In a restaurant|In a pot shop|جولة في مطبخ عمره ثلاثمئة سنة.
+?Why did the head of the kitchen buy a smaller pot?|She remembered the hard work|The old one was broken|She cooked for fewer people|حملته صغيرة فعرفت التعب.
+?How did the water get to the kitchen?|A girl carried it|It came through a window|It came by train|كانت البنت تحمله.
+?What can visitors do here?|Touch some things|Cook their lunch|Swim in the river|يمكنكم لمس ما على الطاولة.
++careful|منتبه
++touch|يلمس
++carried|حمل
++pot|قدر
+@a2-05|Lost in Pet Food|ضائع قرب طعام الحيوانات
+=S:usf, M:ukm, L:yf
+S: Attention, please. We have a little boy here at the information desk. | انتباه من فضلكم. عندنا ولد صغير هنا عند مكتب المعلومات.
+S: He is about four, and he is wearing one red shoe. | عمره نحو أربع سنوات، ويلبس فردة حذاء حمراء واحدة.
+S: He says that his name is Batman. | يقول إن اسمه باتمان.
+M: That's Oliver! Lucy, stay with the cart. | هذا أوليفر! لوسي، ابقي مع العربة.
+L: Dad, I found the other shoe. It was in the pet food. | أبي، وجدت الفردة الأخرى. كانت بين طعام الحيوانات.
+M: Bring it. How long was he gone? | أحضريها. كم غاب؟
+L: Two minutes. I was looking at the rabbits. | دقيقتين. كنت أنظر إلى الأرانب.
+S: Batman would like his father to hurry. He has eaten three cookies. | يرجو باتمان من أبيه أن يسرع. لقد أكل ثلاث قطع من البسكويت.
+?How did the father know that it was his son?|From the details in the message|He saw him at the desk|The boy said "Oliver"|الحذاء الواحد واسم باتمان.
+?What did Lucy find?|A shoe|A rabbit|Some cookies|الفردة الأخرى.
+?How is the boy feeling?|He is fine|He is very sad|He is angry with Lucy|يأكل البسكويت.
+?Who was with Oliver before he got lost?|His sister|The woman at the desk|His mother|كانت لوسي تنظر إلى الأرانب.
++attention|انتباه
++information|معلومات
++wearing|يلبس
++hurry|يسرع
+@a2-06|Your Package Is Almost There|طردك في الطريق
+=D:usm, W:usf
+D: Hello, this is Marco with your package. I'm outside number 40, but nobody's answering. | مرحبًا، معك ماركو ومعي طردك. أنا أمام رقم 40 ولا أحد يفتح.
+W: Forty? I live at number 14. | أربعون؟ أنا أسكن في رقم 14.
+D: Oh, sorry. The rain got on the paper. Fourteen, okay. | آه، آسف. وصل المطر إلى الورقة. أربعة عشر، حسنًا.
+W: I'm not at home now. I'm back at five. | لست في البيت الآن. أعود في الخامسة.
+D: Can I leave it at the door? | هل أتركه عند الباب؟
+W: Not in this rain. It's a book. | ليس في هذا المطر. إنه كتاب.
+D: Is there a neighbor who can take it? | هل يوجد جار يستطيع أن يأخذه؟
+W: Yes, Mr. Costa in number 12. Ring twice, because he doesn't hear very well. | نعم، السيد كوستا في رقم 12. اقرع الجرس مرتين لأن سمعه ضعيف.
+D: Number 12, ring twice. Got it. | رقم 12، أقرع مرتين. فهمت.
+W: And tell him not to read it before me! | وقل له ألا يقرأه قبلي!
+?Why did Marco go to the wrong house?|The paper was wet|He was in a hurry|The woman moved|وصل المطر إلى الورقة.
+?Where will the package go?|To number 12|To number 14|To number 40|إلى السيد كوستا.
+?Why shouldn't he leave it at the door?|A book can get wet|Someone can steal it|The door is broken|ليس في هذا المطر.
+?What does the last line tell us about Mr. Costa?|He probably likes books|He is a bad neighbor|He can't read well|تمزح لأنه يحب القراءة.
++package|طرد
++outside|في الخارج
++neighbor|جار
++twice|مرتين
+@a2-07|Pharmacy Instructions|تعليمات الصيدلية
+=P:ukf, C:usm
+P: Mr. Nolan? This is for your cough, and this one is for the fever. | السيد نولان؟ هذا للسعال، وهذا للحمى.
+C: How often do I take them? | كم مرة آخذهما؟
+P: The syrup, three times a day, after food. The tablets, only when you have a fever. | الشراب ثلاث مرات يوميًا بعد الطعام. والأقراص حين تكون عندك حمى فقط.
+P: Never more than four tablets in one day, please. | ولا تزد أبدًا على أربعة أقراص في اليوم من فضلك.
+C: I can't see the small letters on the bottle. | لا أستطيع أن أرى الحروف الصغيرة على الزجاجة.
+P: No problem. I'll put a rubber band on the syrup, and nothing on the tablets. | لا مشكلة. سأضع رباطًا مطاطيًا على الشراب، ولا شيء على الأقراص.
+C: That's clever. Can I drive after the syrup? | فكرة ذكية. هل أستطيع أن أقود بعد الشراب؟
+P: Better not. It makes some people sleepy. | الأفضل ألا تفعل. فهو يسبب النعاس لبعض الناس.
+P: If you still have the fever after three days, see your doctor. | إن بقيت الحمى بعد ثلاثة أيام فراجع طبيبك.
+?Mr. Nolan has no fever today. What does he take?|Only the syrup|Only the tablets|Both of them|الأقراص للحمى فقط.
+?What is the rubber band for?|To know the bottle by touch|To close the bottle well|To count the tablets|يميز الزجاجة باللمس.
+?Why shouldn't he drive?|He may feel sleepy|He can't see the road|He has a fever|قد يسبب النعاس.
+?He took the medicine on Monday and still has a fever on Thursday. What does he do?|Goes to the doctor|Takes five tablets|Stops eating|مرت ثلاثة أيام.
++cough|سعال
++fever|حمى
++tablets|أقراص
++sleepy|ناعس
+@a2-08|The New Library Card|بطاقة المكتبة الجديدة
+=L:ukf, N:ym
+L: So that's your card. You can take six books for three weeks. | هذه بطاقتك. يمكنك أن تأخذ ستة كتب لثلاثة أسابيع.
+N: And if I'm late? | وإن تأخرت؟
+L: Nothing for books. Movies are different: one dollar a day. | لا شيء على الكتب. الأفلام مختلفة: دولار عن كل يوم.
+N: Do you have audiobooks? My dad drives all day. | هل عندكم كتب صوتية؟ أبي يقود طوال اليوم.
+L: Thousands. They're free, and they come back by themselves. | آلاف. وهي مجانية، وتعود من نفسها.
+N: By themselves? | من نفسها؟
+L: After three weeks they just disappear from your phone. | بعد ثلاثة أسابيع تختفي من هاتفك ببساطة.
+N: I wish my homework did that. | ليت واجباتي تفعل ذلك.
+L: Ask me about the homework club. Tuesdays at four, with cookies. | اسألني عن نادي الواجبات. الثلاثاء في الرابعة، ومعه بسكويت.
+?The boy returns a movie two days late. What does he pay?|Two dollars|Nothing|Six dollars|دولار عن كل يوم.
+?Why are audiobooks good for his father?|He can listen while he drives|He can't find his glasses|He has a lot of free time|يقود طوال اليوم.
+?What does the boy think about homework?|He doesn't enjoy it|It is too easy for him|It is too short|يتمنى أن تختفي.
+?How does the librarian try to help him?|She tells him about a club|She does his homework|She gives him a movie|نادي الواجبات.
++free|مجاني
++disappear|يختفي
++different|مختلف
++homework|واجبات مدرسية

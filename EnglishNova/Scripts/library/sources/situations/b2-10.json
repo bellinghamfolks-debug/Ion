@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "This Is Your Captain",
+  "titleAr": "معكم قائد الطائرة",
+  "lines": [
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "Good evening from the flight deck. We're number eleven in the line for takeoff, so we'll be on the ground a while longer.",
+    "ar": "مساء الخير من قمرة القيادة. نحن الحادي عشر في صف الإقلاع، لذا سنبقى على الأرض وقتًا أطول."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "The reason is a thunderstorm to the north, which I'd rather go around than through.",
+    "ar": "والسبب عاصفة رعدية في الشمال، أفضّل أن ألتف حولها على أن أعبرها."
+   },
+   {
+    "speaker": "Y",
+    "voice": "young-male",
+    "text": "Did he say thunderstorm?",
+    "ar": "هل قال عاصفة رعدية؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "He said he'd go around it. That's the sentence I'd hold on to.",
+    "ar": "قال إنه سيلتف حولها. هذه هي الجملة التي أتمسك بها لو كنت مكانك."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "It may get a little bumpy during the first twenty minutes. Think of a car on a bad road: uncomfortable, but the road isn't going anywhere.",
+    "ar": "قد تهتز الطائرة قليلًا في الدقائق العشرين الأولى. تخيلوا سيارة على طريق سيئ: غير مريح، لكن الطريق باقٍ مكانه."
+   },
+   {
+    "speaker": "Y",
+    "voice": "young-male",
+    "text": "I know the statistics. I've read all of them. They don't help.",
+    "ar": "أعرف الإحصاءات. قرأتها كلها. لا تساعدني."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "They never helped my husband either. He used to describe his kitchen to me, drawer by drawer.",
+    "ar": "ولم تساعد زوجي قط. كان يصف لي مطبخه درجًا درجًا."
+   },
+   {
+    "speaker": "Y",
+    "voice": "young-male",
+    "text": "Did it work?",
+    "ar": "وهل نفع ذلك؟"
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "By the time he reached the spoons, we were usually above the clouds. What's in your top drawer?",
+    "ar": "حين يصل إلى الملاعق نكون عادة فوق الغيوم. ماذا في درجك العلوي؟"
+   },
+   {
+    "speaker": "Y",
+    "voice": "young-male",
+    "text": "Batteries. Tape. A key that doesn't open anything.",
+    "ar": "بطاريات. شريط لاصق. مفتاح لا يفتح شيئًا."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "Go on. I'm interested in the key.",
+    "ar": "تابع. يهمني المفتاح."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-male",
+    "text": "Cabin crew, please take your seats for takeoff.",
+    "ar": "طاقم المقصورة، اجلسوا من فضلكم للإقلاع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the captain compare the flight to a car on a bad road?",
+    "choices": [
+     "To make the shaking feel less dangerous",
+     "To explain why they are late",
+     "To complain about the airport"
+    ],
+    "answer": "To make the shaking feel less dangerous",
+    "why": "غير مريح لكنه غير خطر."
+   },
+   {
+    "q": "What is the woman really doing with her questions?",
+    "choices": [
+     "Keeping his mind busy",
+     "Looking for a lost key",
+     "Testing his memory"
+    ],
+    "answer": "Keeping his mind busy",
+    "why": "تشغله عن خوفه."
+   },
+   {
+    "q": "What does \"That's the sentence I'd hold on to\" mean?",
+    "choices": [
+     "Remember the reassuring part",
+     "Hold the seat in front of you",
+     "Write down what he said"
+    ],
+    "answer": "Remember the reassuring part",
+    "why": "تمسك بالجزء المطمئن."
+   },
+   {
+    "q": "Why don't the statistics help him?",
+    "choices": [
+     "Fear doesn't listen to numbers",
+     "He has never read any",
+     "They are out of date"
+    ],
+    "answer": "Fear doesn't listen to numbers",
+    "why": "الخوف لا تهزمه الأرقام."
+   }
+  ],
+  "words": [
+   {
+    "en": "takeoff",
+    "ar": "إقلاع"
+   },
+   {
+    "en": "bumpy",
+    "ar": "كثير الاهتزاز"
+   },
+   {
+    "en": "uncomfortable",
+    "ar": "غير مريح"
+   },
+   {
+    "en": "drawer",
+    "ar": "درج"
+   },
+   {
+    "en": "thunderstorm",
+    "ar": "عاصفة رعدية"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

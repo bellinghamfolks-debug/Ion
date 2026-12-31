@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "The Fire Drill Nobody Expected",
+  "titleAr": "تدريب الإخلاء",
+  "lines": [
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "Can I have your attention? This is a drill. There is no fire.",
+    "ar": "انتباهكم من فضلكم. هذا تدريب، ولا يوجد حريق."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "When the alarm rings again, leave your bags and walk to the nearest stairs.",
+    "ar": "حين يرن الإنذار مرة أخرى اتركوا حقائبكم وامشوا إلى أقرب درج."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "Do not use the elevators, even if they are standing open.",
+    "ar": "لا تستعملوا المصاعد حتى لو كانت مفتوحة أمامكم."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "We meet in the parking lot, by the tall tree, and your team leader counts you.",
+    "ar": "نجتمع في موقف السيارات عند الشجرة العالية، ويعدّكم رئيس الفريق."
+   },
+   {
+    "speaker": "J",
+    "voice": "young-male",
+    "text": "Do we have to? I've got a report to finish.",
+    "ar": "هل يجب ذلك؟ عندي تقرير يجب أن أنهيه."
+   },
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "Last year someone stayed at his desk to finish an email.",
+    "ar": "في العام الماضي بقي أحدهم في مكتبه لينهي رسالة."
+   },
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "Two of us walked back up nine floors to look for him.",
+    "ar": "فصعد اثنان منا تسعة طوابق للبحث عنه."
+   },
+   {
+    "speaker": "J",
+    "voice": "young-male",
+    "text": "Was he all right?",
+    "ar": "هل كان بخير؟"
+   },
+   {
+    "speaker": "A",
+    "voice": "us-female",
+    "text": "He was fine. We weren't. If the fire had been real, there would have been three people inside.",
+    "ar": "كان بخير. أما نحن فلا. لو كان الحريق حقيقيًا لكان في الداخل ثلاثة أشخاص."
+   },
+   {
+    "speaker": "J",
+    "voice": "young-male",
+    "text": "Okay, okay. The report can burn.",
+    "ar": "حسنًا، حسنًا. فليحترق التقرير."
+   },
+   {
+    "speaker": "M",
+    "voice": "uk-male",
+    "text": "One more thing. Anyone who needs help on the stairs has a partner. If you're a partner, go to them first.",
+    "ar": "شيء أخير. من يحتاج إلى مساعدة على الدرج له مرافق. إن كنت مرافقًا فاذهب إليه أولًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the woman tell the story about last year?",
+    "choices": [
+     "To show that staying puts others in danger",
+     "To make fun of a colleague",
+     "To explain how the alarm works"
+    ],
+    "answer": "To show that staying puts others in danger",
+    "why": "عاد اثنان للبحث عنه."
+   },
+   {
+    "q": "What should people do with their bags?",
+    "choices": [
+     "Leave them",
+     "Carry them down",
+     "Put them by the tree"
+    ],
+    "answer": "Leave them",
+    "why": "اتركوا حقائبكم."
+   },
+   {
+    "q": "How does the young man's attitude change?",
+    "choices": [
+     "He takes the drill seriously",
+     "He becomes angry",
+     "He decides to stay"
+    ],
+    "answer": "He takes the drill seriously",
+    "why": "فليحترق التقرير."
+   },
+   {
+    "q": "You are someone's partner. What do you do first?",
+    "choices": [
+     "Go to that person",
+     "Count your team",
+     "Call the elevator"
+    ],
+    "answer": "Go to that person",
+    "why": "اذهب إليه أولًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "drill",
+    "ar": "تدريب"
+   },
+   {
+    "en": "nearest",
+    "ar": "الأقرب"
+   },
+   {
+    "en": "alarm",
+    "ar": "إنذار"
+   },
+   {
+    "en": "even if",
+    "ar": "حتى لو"
+   },
+   {
+    "en": "counts",
+    "ar": "يعدّ"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

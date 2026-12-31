@@ -164,7 +164,8 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "____ your hands before you eat.",
     "answers": [
-     "Wash"
+     "Wash",
+     "Clean"
     ],
     "why": "تعليمات تبدأ بالفعل."
    },

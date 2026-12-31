@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Say Goodbye to a Team",
+  "titleAr": "ودّع فريقك",
+  "area": "work",
+  "goals": [
+   "اذكر موقفًا محددًا لا كلامًا عامًا.",
+   "اشكر شخصًا أو اثنين على شيء بعينه.",
+   "اختم قبل أن تطول الكلمة."
+  ],
+  "phrases": [
+   {
+    "en": "I'd planned to",
+    "ar": "كنت أنوي أن"
+   },
+   {
+    "en": "What I'll remember is",
+    "ar": "ما سأتذكره هو"
+   },
+   {
+    "en": "I owe",
+    "ar": "أدين"
+   },
+   {
+    "en": "Look after",
+    "ar": "اعتنوا بـ"
+   }
+  ],
+  "model": [
+   {
+    "en": "I'd planned to slip out quietly at four, so thank you for ruining that.",
+    "ar": "كنت أنوي أن أتسلل بهدوء في الرابعة، فشكرًا على إفساد ذلك."
+   },
+   {
+    "en": "What I'll remember is the night the server died and Joan ordered nine pizzas for five people.",
+    "ar": "ما سأتذكره هو ليلة تعطل الخادم حين طلبت جوان تسع فطائر بيتزا لخمسة أشخاص."
+   },
+   {
+    "en": "I owe Mehmet every report I've ever finished on time. He knows which ones.",
+    "ar": "أدين لمِحمِت بكل تقرير أنهيته في موعده. وهو يعرف أيها."
+   },
+   {
+    "en": "When I started here, I counted the days. This week I've been counting them again, for the opposite reason.",
+    "ar": "حين بدأت هنا كنت أعد الأيام. وهذا الأسبوع عدت أعدها، للسبب المعاكس."
+   },
+   {
+    "en": "Look after each other, and please, somebody, water the plant.",
+    "ar": "اعتنوا ببعضكم، ومن فضلكم ليسقِ أحد النبتة."
+   }
+  ],
+  "situation": "آخر يوم لك بعد ست سنوات، ويطلبون منك كلمة قصيرة بلا تحضير.",
+  "role": "You are a colleague at a farewell party. Shout \"Speech!\" and then ask for one funny memory.",
+  "opening": {
+   "en": "Speech! Speech! You're not leaving without saying something.",
+   "ar": "كلمة! كلمة! لن ترحل دون أن تقول شيئًا."
+  }
+ },
+ "log": []
+}

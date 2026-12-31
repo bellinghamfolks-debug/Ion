@@ -221,7 +221,7 @@ D: الخاتمة تغير فهمنا للقصة. «I am happy. The end.» لا 
 K: words 45-130|من 45 إلى 130 كلمة
 K: has was / were|رسمت الخلفية بـ was أو were
 K: has suddenly / when / then|فيها لحظة تغير
-K: none the end / is / give / say|لا مضارع ولا the end
+K: none the end / give / say|لا مضارع في السرد ولا the end
 K: self|الجملة الأخيرة تستحق الانتظار
 @w-a2-10|A2|For and against|مع وضد|تعرض وجهي مسألة قبل رأيك
 T: هل الأفضل أن تدرس في البيت أم في مقهى أو مكتبة؟ اذكر حجة لكل طرف ثم رأيك.
@@ -247,7 +247,7 @@ K: has on the one hand / some people|الوجه الأول
 K: has on the other hand / others / however|الوجه الثاني
 K: has in my opinion / i think / i believe / for me|رأيك
 K: has because|سبب الرأي
-@w-a2-11|A2|A job message|رسالة عن وظيفة|تعبر عن اهتمامك بعمل في خمس جمل
+@w-a2-11|A2|A job message|رسالة عن وظيفة|تعبر عن اهتمامك بعمل في رسالة قصيرة
 T: قرأت إعلانًا: مخبز يطلب موظفًا للعمل صباحًا. اكتب رسالة قصيرة: من أنت، ولماذا تناسبك الوظيفة، ومتى تستطيع أن تبدأ.
 O: أي وظيفة وأين رأيت الإعلان
 O: خبرتان أو صفتان مع دليل

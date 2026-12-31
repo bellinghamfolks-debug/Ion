@@ -1,0 +1,217 @@
+{
+ "doc": {
+  "title": "Mediating between colleagues",
+  "titleAr": "الوساطة بين زميلين",
+  "lines": [
+   {
+    "speaker": "Nadia",
+    "voice": "uk-female",
+    "text": "Thank you both for coming. Nobody's on trial here. I'd like each of you to have three minutes, without interruption.",
+    "ar": "شكرًا لحضوركما. لا أحد يُحاكم هنا. أود أن يأخذ كل منكما ثلاث دقائق دون مقاطعة."
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "She went over my head. She took my design to the director without a word to me.",
+    "ar": "لقد تجاوزتني. أخذت تصميمي إلى المدير دون أن تقول لي كلمة."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "I'd asked you four times...",
+    "ar": "كنت قد سألتك أربع مرات..."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "uk-female",
+    "text": "Hold on to that, Mina. You'll have your turn. Go on, Joel.",
+    "ar": "احتفظي بذلك يا مينا. سيأتي دورك. تابع يا جويل."
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "I looked like someone who can't meet a deadline. In front of everybody.",
+    "ar": "بدوت كمن لا يستطيع أن يفي بموعد. أمام الجميع."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "uk-female",
+    "text": "Mina, before you answer, could you tell Joel what you've just heard him say?",
+    "ar": "مينا، قبل أن تجيبي، هل تقولين لجويل ما سمعته يقوله الآن؟"
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "That I made him look bad. That it was humiliating, I suppose.",
+    "ar": "أنني أظهرته بصورة سيئة، وأن ذلك كان مهينًا على ما أظن."
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "Yes. That's it, actually.",
+    "ar": "نعم. هذا هو بالضبط في الواقع."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "I didn't mean it to be. The client was going to cancel at noon, and your phone was off.",
+    "ar": "لم أقصد ذلك. كان العميل سيلغي عند الظهر، وكان هاتفك مغلقًا."
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "My phone was off because I was at the hospital with my son.",
+    "ar": "كان هاتفي مغلقًا لأنني كنت في المستشفى مع ابني."
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "I had no idea. Joel, why didn't you say?",
+    "ar": "لم أكن أعرف إطلاقًا. جويل، لماذا لم تقل؟"
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "I thought it would sound like an excuse.",
+    "ar": "ظننت أنه سيبدو عذرًا."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "uk-female",
+    "text": "So you each filled the silence with the worst explanation available. What would you want to happen next time?",
+    "ar": "إذن ملأ كل منكما الصمت بأسوأ تفسير متاح. ماذا تريدان أن يحدث في المرة القادمة؟"
+   },
+   {
+    "speaker": "Mina",
+    "voice": "young-female",
+    "text": "One line. \"I'm out until three, ask Tom.\" I don't need the reason.",
+    "ar": "سطر واحد. «أنا غائب حتى الثالثة، اسألوا توم». لا أحتاج إلى السبب."
+   },
+   {
+    "speaker": "Joel",
+    "voice": "us-male",
+    "text": "And if it can't wait, you put my name on it when you send it.",
+    "ar": "وإن لم يحتمل الأمر الانتظار فضعي اسمي عليه حين ترسلينه."
+   },
+   {
+    "speaker": "Nadia",
+    "voice": "uk-female",
+    "text": "I'll write those two sentences down, and we'll look at them again in a month. How's your son?",
+    "ar": "سأكتب هاتين الجملتين، وسنراجعهما بعد شهر. كيف حال ابنك؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the purpose of asking Mina to repeat what she heard?",
+    "choices": [
+     "To make sure Joel feels understood",
+     "To test how good her memory is",
+     "To give Joel a moment to calm down"
+    ],
+    "answer": "To make sure Joel feels understood",
+    "why": "حتى يعرف أنه سُمع قبل الرد."
+   },
+   {
+    "q": "What fact changes the conversation?",
+    "choices": [
+     "Joel had been at the hospital.",
+     "The client canceled at noon.",
+     "Tom had the design all along."
+    ],
+    "answer": "Joel had been at the hospital.",
+    "why": "كان هاتفه مغلقًا لأنه مع ابنه في المستشفى."
+   },
+   {
+    "q": "What mistake did both of them make?",
+    "choices": [
+     "Each assumed the worst about the other.",
+     "Each complained to the director in secret.",
+     "Each forgot the client's name."
+    ],
+    "answer": "Each assumed the worst about the other.",
+    "why": "ملأ كل منهما الصمت بأسوأ تفسير."
+   },
+   {
+    "q": "What kind of solution do they reach?",
+    "choices": [
+     "Two small, specific habits",
+     "A formal written warning",
+     "A change of teams"
+    ],
+    "answer": "Two small, specific habits",
+    "why": "سطر واحد، ووضع الاسم."
+   }
+  ],
+  "words": [
+   {
+    "en": "deadline",
+    "ar": "موعد نهائي"
+   },
+   {
+    "en": "interruption",
+    "ar": "مقاطعة"
+   },
+   {
+    "en": "humiliating",
+    "ar": "مهين"
+   },
+   {
+    "en": "cancel",
+    "ar": "يلغي"
+   },
+   {
+    "en": "excuse",
+    "ar": "عذر"
+   },
+   {
+    "en": "explanation",
+    "ar": "تفسير"
+   },
+   {
+    "en": "trial",
+    "ar": "محاكمة"
+   },
+   {
+    "en": "client",
+    "ar": "عميل"
+   }
+  ],
+  "goalAr": "تدير جلسة بين زميلين مختلفين حتى يسمع كل منهما الآخر.",
+  "phrases": [
+   {
+    "en": "Nobody's on trial here.",
+    "ar": "لا أحد يُحاكم هنا."
+   },
+   {
+    "en": "without interruption",
+    "ar": "دون مقاطعة"
+   },
+   {
+    "en": "She went over my head.",
+    "ar": "لقد تجاوزتني."
+   },
+   {
+    "en": "Hold on to that",
+    "ar": "احتفظ بذلك"
+   },
+   {
+    "en": "what you've just heard",
+    "ar": "ما سمعته الآن"
+   },
+   {
+    "en": "I had no idea.",
+    "ar": "لم أكن أعرف إطلاقًا."
+   },
+   {
+    "en": "What would you want to happen next time?",
+    "ar": "ماذا تريد أن يحدث في المرة القادمة؟"
+   },
+   {
+    "en": "sound like an excuse",
+    "ar": "يبدو عذرًا"
+   }
+  ],
+  "roleplay": "Two members of your team have stopped speaking after a public embarrassment; the tutor plays both of them in turn, and each holds back one important fact."
+ },
+ "log": []
+}

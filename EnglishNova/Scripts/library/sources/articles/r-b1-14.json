@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Eating with Strangers",
+  "titleAr": "الأكل مع الغرباء",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Every Thursday at one o'clock, a long table appears outside the old post office in our town. There are twenty chairs. There is no menu, no price, and no host. The only rule is written on a card: you may not sit next to someone you know.",
+    "ar": "كل خميس في الواحدة تظهر طاولة طويلة أمام مكتب البريد القديم في بلدتنا. عليها عشرون كرسيًا. لا قائمة طعام ولا سعر ولا مضيف. والقاعدة الوحيدة مكتوبة على بطاقة: لا تجلس بجانب شخص تعرفه."
+   },
+   {
+    "text": "I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his potato chips. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.",
+    "ar": "وجدت الفكرة سخيفة، فذهبت طبعًا. كان على يساري رجل يصلح آلات الأرغن في الكنائس، وعلى يميني مراهق جاء بالخطأ ومنعه أدبه من المغادرة. تقاسمنا أرزي ورقائقه. وبعد عشر دقائق عن الطقس سأل رجل الأرغن الفتى ممَّ يخاف، فأخبره الفتى، وفاجأنا جميعًا."
+   },
+   {
+    "text": "I have been eleven times now. Not every lunch is like that. Once I spent an hour with a man who described his roof. But I've noticed that people tell strangers things they don't tell their friends, perhaps because a stranger has no old picture of you to protect.",
+    "ar": "ذهبت حتى الآن إحدى عشرة مرة. ليس كل غداء كذلك. مرة قضيت ساعة مع رجل يصف سقف بيته. لكنني لاحظت أن الناس يخبرون الغرباء بأشياء لا يخبرون بها أصدقاءهم، ربما لأن الغريب لا يملك عنك صورة قديمة عليك أن تحميها."
+   },
+   {
+    "text": "The table has one weakness. After a year of Thursdays, many of us know each other, and the rule is getting difficult to follow. Last week a woman suggested a second table, in the next town.",
+    "ar": "للطاولة نقطة ضعف واحدة. فبعد عام من أيام الخميس صار كثيرون منا يعرف بعضهم بعضًا، وصارت القاعدة صعبة التطبيق. وفي الأسبوع الماضي اقترحت امرأة طاولة ثانية في البلدة المجاورة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is the rule getting difficult to follow?",
+    "choices": [
+     "The strangers have become friends",
+     "There are not enough chairs",
+     "Nobody comes anymore"
+    ],
+    "answer": "The strangers have become friends",
+    "why": "بعد عام صاروا معارف.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"I found the idea ridiculous, so of course I went\" shows that the writer is ____.",
+    "choices": [
+     "curious",
+     "careless",
+     "hungry"
+    ],
+    "answer": "curious",
+    "why": "دفعها الفضول.",
+    "kind": "infer"
+   },
+   {
+    "q": "According to the writer, why do people open up to strangers?",
+    "choices": [
+     "A stranger doesn't expect anything",
+     "Strangers usually give better advice",
+     "Friends don't listen"
+    ],
+    "answer": "A stranger doesn't expect anything",
+    "why": "لا صورة قديمة نحميها.",
+    "kind": "infer"
+   },
+   {
+    "q": "What did the teenager bring?",
+    "choices": [
+     "Potato chips",
+     "A bowl of rice",
+     "A card"
+    ],
+    "answer": "Potato chips",
+    "why": "تقاسمنا أرزي ورقائقه.",
+    "kind": "detail"
+   },
+   {
+    "q": "A \"host\" is the person who ____.",
+    "choices": [
+     "invites and welcomes guests",
+     "pays for the chairs",
+     "writes the menu"
+    ],
+    "answer": "invites and welcomes guests",
+    "why": "المضيف.",
+    "kind": "word"
+   }
+  ],
+  "words": [
+   {
+    "en": "ridiculous",
+    "ar": "سخيف"
+   },
+   {
+    "en": "strangers",
+    "ar": "غرباء"
+   },
+   {
+    "en": "weakness",
+    "ar": "نقطة ضعف"
+   },
+   {
+    "en": "to everyone's surprise",
+    "ar": "فاجأ الجميع"
+   },
+   {
+    "en": "suggested",
+    "ar": "اقترح"
+   }
+  ]
+ },
+ "log": []
+}

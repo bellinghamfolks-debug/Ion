@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Last Speaker",
+  "titleAr": "المتحدثة الأخيرة",
+  "area": "short human stories",
+  "paragraphs": [
+   {
+    "text": "When the linguists found her, Marja Tuul was eighty-six and somewhat irritated. They told her, with great tenderness, that she was the last fluent speaker of her language. She said that she had suspected as much, since nobody had interrupted her in it for nine years.",
+    "ar": "حين عثر عليها علماء اللغة كانت ماريا تول في السادسة والثمانين، وكانت منزعجة بعض الشيء. أخبروها بحنان بالغ أنها آخر من يتقن لغتها. قالت إنها كانت تشك في ذلك، إذ لم يقاطعها أحد بها منذ تسع سنوات."
+   },
+   {
+    "text": "They came with microphones and lists. How do you say river? How do you say brother, if he is older, and how if he is younger? She answered patiently. On the fourth day a young man named Pekka asked for the past tense of a verb that means to look for something you have hidden yourself, and she laughed until she had to sit down. It was a word, she explained, that you could only say to a husband.",
+    "ar": "جاؤوا بمكبرات صوت وقوائم. كيف تقولين نهر؟ كيف تقولين أخ إن كان أكبر، وإن كان أصغر؟ أجابت بصبر. وفي اليوم الرابع سألها شاب اسمه بيكا عن ماضي فعل معناه أن تبحث عن شيء خبأته بنفسك، فضحكت حتى اضطرت إلى الجلوس. قالت إنها كلمة لا يمكنك أن تقولها إلا لزوج."
+   },
+   {
+    "text": "That evening Pekka played back the recordings and noticed something that wasn't in his training. He had eleven hours of nouns and verbs, beautifully pronounced, and not one quarrel. There was no gossip, no nagging, no one being told to shut the door. He had, he wrote later, a complete skeleton and nothing that could have walked across a room.",
+    "ar": "في ذلك المساء أعاد بيكا تشغيل التسجيلات، ولاحظ شيئًا لم يكن في تدريبه. عنده إحدى عشرة ساعة من الأسماء والأفعال بنطق جميل، وليس فيها شجار واحد. لا نميمة ولا تذمر، ولا أحد يُطلب منه أن يغلق الباب. كتب لاحقًا أن عنده هيكلًا عظميًا كاملًا وليس عنده شيء يستطيع أن يعبر غرفة."
+   },
+   {
+    "text": "So he put down the list and began to learn. He was slow, and she was merciless. By the end of the summer he could complain about the weather, and by winter he could complain about her. He burned the soup in her language. He lost an argument in it about whether he had burned the soup.",
+    "ar": "فوضع القائمة جانبًا وبدأ يتعلم. كان بطيئًا وكانت بلا رحمة. وبحلول نهاية الصيف صار يستطيع أن يشتكي من الطقس، وبحلول الشتاء صار يستطيع أن يشتكي منها. أحرق الحساء بلغتها، وخسر بها جدالًا حول ما إذا كان قد أحرق الحساء."
+   },
+   {
+    "text": "Marja died in the third year. At the funeral Pekka spoke for two minutes in a language that nobody else in the church could follow, and an old man at the back began to weep. Afterwards he came forward. He didn't understand a word, he said, but his mother used to use that tune when she was cross.",
+    "ar": "ماتت ماريا في السنة الثالثة. وفي الجنازة تكلم بيكا دقيقتين بلغة لا يستطيع أحد غيره في الكنيسة أن يتابعها، فبدأ رجل عجوز في الخلف يبكي. ثم تقدم إليه بعد ذلك وقال إنه لم يفهم كلمة، لكن أمه كانت تستعمل ذلك اللحن حين تغضب."
+   },
+   {
+    "text": "They meet on Thursdays now. The old man has found that he knows eleven words, all of them orders.",
+    "ar": "يلتقيان الآن كل خميس. وقد اكتشف العجوز أنه يعرف إحدى عشرة كلمة، كلها أوامر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Pekka find lacking in the recordings?",
+    "choices": [
+     "Ordinary life between people",
+     "Correct pronunciation",
+     "The names of rivers"
+    ],
+    "answer": "Ordinary life between people",
+    "why": "لا شجار ولا نميمة ولا حياة يومية.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the \"complete skeleton\" stand for?",
+    "choices": [
+     "Words without living use",
+     "An animal he had studied",
+     "His own poor health"
+    ],
+    "answer": "Words without living use",
+    "why": "كلمات بلا حياة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Why did the old man weep?",
+    "choices": [
+     "The sound brought back his mother",
+     "He understood the whole speech",
+     "He had been in love with Marja"
+    ],
+    "answer": "The sound brought back his mother",
+    "why": "عرف اللحن لا الكلمات.",
+    "kind": "infer"
+   },
+   {
+    "q": "A \"merciless\" teacher ____.",
+    "choices": [
+     "allows no mistakes to pass",
+     "forgets her students",
+     "speaks in a whisper"
+    ],
+    "answer": "allows no mistakes to pass",
+    "why": "لا تتسامح مع الخطأ.",
+    "kind": "word"
+   },
+   {
+    "q": "The final line is ____.",
+    "choices": [
+     "gently comic",
+     "coldly factual",
+     "deeply bitter"
+    ],
+    "answer": "gently comic",
+    "why": "طرافة رقيقة.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "fluent",
+    "ar": "متقن للغة"
+   },
+   {
+    "en": "irritated",
+    "ar": "منزعج"
+   },
+   {
+    "en": "gossip",
+    "ar": "نميمة"
+   },
+   {
+    "en": "quarrel",
+    "ar": "شجار"
+   },
+   {
+    "en": "interrupted",
+    "ar": "قاطع"
+   },
+   {
+    "en": "tune",
+    "ar": "لحن"
+   }
+  ]
+ },
+ "log": []
+}

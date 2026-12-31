@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Stand Up for Someone",
+  "titleAr": "دافع عن شخص أمام الناس",
+  "area": "friends",
+  "goals": [
+   "وجّه الكلام إلى صديقك بلطف.",
+   "اشرح للنادل دون إحراج.",
+   "اطلب ما يساعد فعلًا، كقراءة القائمة."
+  ],
+  "phrases": [
+   {
+    "en": "You can ask him",
+    "ar": "يمكنك أن تسأله"
+   },
+   {
+    "en": "He'll tell you",
+    "ar": "سيخبرك"
+   },
+   {
+    "en": "Could you read",
+    "ar": "هل تقرأ"
+   },
+   {
+    "en": "Thanks for",
+    "ar": "شكرًا على"
+   }
+  ],
+  "model": [
+   {
+    "en": "You can ask him directly. He'll tell you, and he's much fussier than I am.",
+    "ar": "يمكنك أن تسأله مباشرة. سيخبرك، وهو أدق مني بكثير في الاختيار."
+   },
+   {
+    "en": "Don't worry, it happens a lot.",
+    "ar": "لا تقلق، هذا يحدث كثيرًا."
+   },
+   {
+    "en": "Could you read us today's specials? The menu is only in print.",
+    "ar": "هل تقرأ لنا أطباق اليوم؟ القائمة مطبوعة فقط."
+   },
+   {
+    "en": "Adam, did you hear that? There's fish, and there's the pasta you like.",
+    "ar": "آدم، هل سمعت؟ يوجد سمك، وتوجد المعكرونة التي تحبها."
+   },
+   {
+    "en": "Thanks for asking about the plates. Just say where you put them down.",
+    "ar": "شكرًا على سؤالك عن الأطباق. قل فقط أين تضعها."
+   }
+  ],
+  "situation": "في مطعم، يكلم النادل صديقك الكفيف عن طريقك ويسألك أنت: ماذا يريد أن يأكل؟",
+  "role": "You are a waiter. You are not rude, just unsure. You speak to the learner and not to their blind friend. Change when you are told politely.",
+  "opening": {
+   "en": "And what would your friend like to eat?",
+   "ar": "وماذا يحب صديقك أن يأكل؟"
+  }
+ },
+ "log": []
+}

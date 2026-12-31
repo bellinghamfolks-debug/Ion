@@ -31,7 +31,7 @@ struct QuizBlock: View {
     private var correct: Int { questions.filter { answers[$0.id] == $0.answer }.count }
 
     private func question(_ item: LibraryQuiz, number: Int) -> some View {
-        InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)"), systemImage: "questionmark.circle.fill") {
+        InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)") + (Self.kindTitle(item.kind).map { ": " + $0 } ?? ""), systemImage: "questionmark.circle.fill") {
             SpokenEnglish(item.q.replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) ")))
                 .font(.body.weight(.semibold))
             ForEach(item.choices, id: \.self) { choice in
@@ -56,6 +56,19 @@ struct QuizBlock: View {
     }
 
     @Namespace private var rotor
+
+    /// What the question trains, so the learner knows where to look for the answer.
+    static func kindTitle(_ kind: String?) -> String? {
+        switch kind {
+        case "infer": return LE("استنتاج", "Reading between the lines")
+        case "purpose": return LE("قصد الكاتب", "The writer's purpose")
+        case "word": return LE("معنى من السياق", "Meaning from context")
+        case "main": return LE("الفكرة الرئيسة", "The main idea")
+        case "tone": return LE("نبرة الكاتب", "The writer's tone")
+        case "detail": return LE("تفصيل", "A detail")
+        default: return nil
+        }
+    }
 
     private func pick(_ choice: String, for item: LibraryQuiz) {
         let first = answers[item.id] == nil

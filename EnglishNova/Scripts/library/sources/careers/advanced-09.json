@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Speaking in a crisis",
+  "titleAr": "الكلام وقت الأزمة",
+  "lines": [
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "The phones are melting. We need a statement. How about \"We are aware of a minor issue\"?",
+    "ar": "الهواتف لا تتوقف. نحتاج إلى بيان. ما رأيك في: «نحن على علم بمشكلة بسيطة»؟"
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "Is it minor? Nine thousand people can't get into their accounts.",
+    "ar": "هل هي بسيطة؟ تسعة آلاف شخص لا يستطيعون الدخول إلى حساباتهم."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "It's minor compared with what it could have been.",
+    "ar": "بسيطة مقارنة بما كان يمكن أن يحدث."
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "They don't know what it could have been. They know that their rent is due.",
+    "ar": "هم لا يعرفون ما كان يمكن أن يحدث. يعرفون أن إيجارهم مستحق."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "So what do we actually say? We don't even know the cause yet.",
+    "ar": "فماذا نقول فعلًا؟ لا نعرف حتى السبب بعد."
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "Then that goes in. What we know, what we don't, what we're doing, and when they'll hear from us again.",
+    "ar": "إذن نكتب ذلك. ما نعرفه، وما لا نعرفه، وما نفعله، ومتى سيسمعون منا مجددًا."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "The lawyers won't like \"we don't know.\"",
+    "ar": "لن يعجب المحامين قولنا «لا نعرف»."
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "They'd like it even less if we guessed and had to take it back at six o'clock.",
+    "ar": "سيعجبهم أقل لو خمّنا ثم اضطررنا إلى التراجع في السادسة."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "All right. \"Since seven this morning, some customers have been unable to log in. Your money is safe.\" Are we sure about that?",
+    "ar": "حسنًا. «منذ السابعة صباح اليوم لم يتمكن بعض العملاء من تسجيل الدخول. أموالكم آمنة». هل نحن متأكدون من ذلك؟"
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "I've had it confirmed twice, by two different people. Leave it in. But not \"some.\" Say nine thousand.",
+    "ar": "تأكدت منه مرتين من شخصين مختلفين. أبقه. لكن لا تقل «بعض»، قل تسعة آلاف."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "\"We don't yet know the cause. The next update will be at ten, even if there's nothing new.\"",
+    "ar": "«لا نعرف السبب بعد. التحديث التالي في العاشرة حتى لو لم يكن هناك جديد»."
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "That last part is the most important sentence on the page.",
+    "ar": "هذا الجزء الأخير أهم جملة في الصفحة."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "And people who need cash today?",
+    "ar": "ومن يحتاج إلى نقد اليوم؟"
+   },
+   {
+    "speaker": "Amira",
+    "voice": "us-female",
+    "text": "Any branch, with identification, up to three hundred. Put that at the top. It's the only thing they can use.",
+    "ar": "أي فرع مع إثبات هوية، حتى ثلاثمئة. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم."
+   },
+   {
+    "speaker": "Jonas",
+    "voice": "uk-male",
+    "text": "And make sure it isn't just a picture of text, or half of them won't be able to read it.",
+    "ar": "وتأكدي من أنه ليس مجرد صورة لنص، وإلا فلن يستطيع كثيرون قراءته."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is wrong with \"a minor issue\"?",
+    "choices": [
+     "It ignores how serious it is for customers.",
+     "It admits too much too early.",
+     "It is grammatically incorrect."
+    ],
+    "answer": "It ignores how serious it is for customers.",
+    "why": "تسعة آلاف وإيجارهم مستحق."
+   },
+   {
+    "q": "Why does Amira want to admit that the cause is unknown?",
+    "choices": [
+     "A wrong guess would do more damage.",
+     "The lawyers have asked for it.",
+     "It makes the message shorter."
+    ],
+    "answer": "A wrong guess would do more damage.",
+    "why": "التخمين ثم التراجع أسوأ."
+   },
+   {
+    "q": "Why is the promised time so valuable?",
+    "choices": [
+     "People can stop waiting anxiously.",
+     "It gives the engineers a deadline.",
+     "It is required by law."
+    ],
+    "answer": "People can stop waiting anxiously.",
+    "why": "يعرفون متى يسمعون الخبر التالي."
+   },
+   {
+    "q": "What should come first in the statement?",
+    "choices": [
+     "What customers can do today",
+     "An apology from the director",
+     "The history of the problem"
+    ],
+    "answer": "What customers can do today",
+    "why": "السحب من أي فرع هو ما يفيدهم الآن."
+   }
+  ],
+  "words": [
+   {
+    "en": "statement",
+    "ar": "بيان"
+   },
+   {
+    "en": "minor",
+    "ar": "بسيط"
+   },
+   {
+    "en": "due",
+    "ar": "مستحق"
+   },
+   {
+    "en": "cause",
+    "ar": "سبب"
+   },
+   {
+    "en": "confirmed",
+    "ar": "مؤكد"
+   },
+   {
+    "en": "update",
+    "ar": "تحديث"
+   },
+   {
+    "en": "branch",
+    "ar": "فرع"
+   },
+   {
+    "en": "identification",
+    "ar": "إثبات هوية"
+   }
+  ],
+  "goalAr": "تخبر الناس بما تعرفه وما لا تعرفه، وبموعد الخبر التالي.",
+  "phrases": [
+   {
+    "en": "We are aware of",
+    "ar": "نحن على علم بـ"
+   },
+   {
+    "en": "What we know, what we don't",
+    "ar": "ما نعرفه وما لا نعرفه"
+   },
+   {
+    "en": "take it back",
+    "ar": "يتراجع عنه"
+   },
+   {
+    "en": "I've had it confirmed",
+    "ar": "تأكدت منه"
+   },
+   {
+    "en": "The next update will be at",
+    "ar": "التحديث التالي في"
+   },
+   {
+    "en": "even if there's nothing new",
+    "ar": "حتى لو لم يكن هناك جديد"
+   },
+   {
+    "en": "Put that at the top.",
+    "ar": "ضع ذلك في الأعلى."
+   },
+   {
+    "en": "Your money is safe.",
+    "ar": "أموالكم آمنة."
+   }
+  ],
+  "roleplay": "Your company's service has failed and customers are calling in anger; the tutor plays a nervous colleague who wants to hide behind vague words, and then a customer."
+ },
+ "log": []
+}

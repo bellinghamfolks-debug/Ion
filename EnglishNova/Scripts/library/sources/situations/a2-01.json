@@ -1,0 +1,124 @@
+{
+ "doc": {
+  "title": "Gate Change",
+  "titleAr": "تغيير البوابة",
+  "lines": [
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "This is an announcement for passengers on flight 218 to Lisbon.",
+    "ar": "إعلان لركاب الرحلة 218 إلى لشبونة."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Your gate has changed. Please go to gate 31, not gate 13.",
+    "ar": "تغيرت بوابتكم. من فضلكم توجهوا إلى البوابة 31 لا 13."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "The flight is delayed by forty minutes because of fog in Lisbon.",
+    "ar": "تأخرت الرحلة أربعين دقيقة بسبب الضباب في لشبونة."
+   },
+   {
+    "speaker": "J",
+    "voice": "us-male",
+    "text": "Forty minutes. That's enough time for lunch.",
+    "ar": "أربعون دقيقة. هذا وقت يكفي للغداء."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "Is it? Gate 31 is at the other end of the airport.",
+    "ar": "حقًا؟ البوابة 31 في الطرف الآخر من المطار."
+   },
+   {
+    "speaker": "J",
+    "voice": "us-male",
+    "text": "I haven't eaten since six, Karen.",
+    "ar": "لم آكل منذ السادسة يا كارين."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "Then buy a sandwich and eat it while we walk.",
+    "ar": "اشترِ شطيرة إذن وكُلها ونحن نمشي."
+   },
+   {
+    "speaker": "A",
+    "voice": "uk-female",
+    "text": "Passengers who need help getting to the gate should go to the desk near gate 10.",
+    "ar": "من يحتاج إلى مساعدة للوصول إلى البوابة فليتوجه إلى المكتب قرب البوابة 10."
+   },
+   {
+    "speaker": "J",
+    "voice": "us-male",
+    "text": "Can they carry my sandwich?",
+    "ar": "هل يستطيعون أن يحملوا شطيرتي؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the problem in Lisbon?",
+    "choices": [
+     "The weather",
+     "A broken plane",
+     "A closed gate"
+    ],
+    "answer": "The weather",
+    "why": "ضباب في لشبونة."
+   },
+   {
+    "q": "The flight was at two o'clock. When will it leave?",
+    "choices": [
+     "At two forty",
+     "At two fourteen",
+     "At two thirteen"
+    ],
+    "answer": "At two forty",
+    "why": "تأخرت أربعين دقيقة."
+   },
+   {
+    "q": "Why does Karen want to walk now?",
+    "choices": [
+     "The gate is far away",
+     "She is hungry too",
+     "The shop is closed"
+    ],
+    "answer": "The gate is far away",
+    "why": "في الطرف الآخر من المطار."
+   },
+   {
+    "q": "What kind of person is the man?",
+    "choices": [
+     "He likes to joke",
+     "He is often afraid",
+     "He never listens"
+    ],
+    "answer": "He likes to joke",
+    "why": "مزحته الأخيرة عن الشطيرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "passengers",
+    "ar": "ركاب"
+   },
+   {
+    "en": "delayed",
+    "ar": "متأخر"
+   },
+   {
+    "en": "fog",
+    "ar": "ضباب"
+   },
+   {
+    "en": "enough",
+    "ar": "كافٍ"
+   }
+  ],
+  "level": "A2"
+ },
+ "log": []
+}

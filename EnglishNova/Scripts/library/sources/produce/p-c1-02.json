@@ -1,0 +1,218 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Academic sentences",
+  "titleAr": "جمل أكاديمية",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حوّل السؤال إلى موضوع بحث وابدأ بـ This paper examines",
+    "given": "Why do some languages die?",
+    "answers": [
+     "This paper examines why some languages die."
+    ],
+    "why": "سؤال غير مباشر بلا do."
+   },
+   {
+    "kind": "re",
+    "ask": "خفف القطع بـ appear to",
+    "given": "Bilingual children switch tasks faster.",
+    "answers": [
+     "Bilingual children appear to switch tasks faster."
+    ],
+    "why": "مسافة علمية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Few researches have been done on this topic.",
+    "answers": [
+     "Little research has been done on this topic.",
+     "Few studies have been done on this topic."
+    ],
+    "why": "research لا تُجمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The findings are consistent ____ earlier work.",
+    "answers": [
+     "with"
+    ],
+    "why": "يأتي with بعد consistent."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: تبقى أسباب هذا التراجع غير واضحة.",
+    "given": "",
+    "answers": [
+     "The reasons for this decline remain unclear.",
+     "The causes of this decline remain unclear.",
+     "The reasons for this decline are still unclear.",
+     "The causes of this decline are still unclear."
+    ],
+    "why": "remain بمعنى تبقى."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها غير شخصية",
+    "given": "I collected the data in 2024.",
+    "answers": [
+     "The data were collected in 2024.",
+     "The data was collected in 2024."
+    ],
+    "why": "data تقبل الجمع والمفرد."
+   },
+   {
+    "kind": "re",
+    "ask": "ادمج المصدر في الجملة بـ argues",
+    "given": "Hassan (2021): \"Libraries build trust.\"",
+    "answers": [
+     "Hassan (2021) argues that libraries build trust.",
+     "Hassan argues that libraries build trust."
+    ],
+    "why": "فعل ينقل الموقف."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The study was lack of a control group.",
+    "answers": [
+     "The study lacked a control group."
+    ],
+    "why": "lack فعل بلا was."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The sample was small; ____, the results should be read with care.",
+    "answers": [
+     "therefore",
+     "consequently",
+     "thus",
+     "hence"
+    ],
+    "why": "نتيجة منطقية."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ It is worth noting that",
+    "given": "The survey was carried out in winter.",
+    "answers": [
+     "It is worth noting that the survey was carried out in winter."
+    ],
+    "why": "لفت النظر إلى قيد مهم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: على عكس الاعتقاد الشائع، تنام النحلة.",
+    "given": "",
+    "answers": [
+     "Contrary to popular belief, bees sleep.",
+     "Contrary to popular belief, bees do sleep.",
+     "Contrary to common belief, bees sleep.",
+     "Contrary to popular belief, bees also sleep."
+    ],
+    "why": "افتتاح يصحح فكرة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The more older participants took longer.",
+    "answers": [
+     "The older participants took longer."
+    ],
+    "why": "أداة مقارنة واحدة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة base",
+    "given": "Their estimate is ____ on only two villages.",
+    "answers": [
+     "based"
+    ],
+    "why": "يأتي on بعد based."
+   },
+   {
+    "kind": "re",
+    "ask": "قيّد النتيجة بـ at least",
+    "given": "The method works in small classes. We don't know about large ones.",
+    "answers": [
+     "The method works, at least in small classes.",
+     "The method works, at least in small classes; we don't know about large ones."
+    ],
+    "why": "حد صريح للنتيجة."
+   },
+   {
+    "kind": "re",
+    "ask": "حوّل الفعلين إلى اسمين وابدأ بـ The introduction of",
+    "given": "They introduced the tax, and smoking fell.",
+    "answers": [
+     "The introduction of the tax led to a fall in smoking.",
+     "The introduction of the tax reduced smoking.",
+     "The introduction of the tax was followed by a fall in smoking.",
+     "The introduction of the tax led to a decline in smoking.",
+     "The introduction of the tax caused smoking to fall."
+    ],
+    "why": "أسماء تحمل السبب والنتيجة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا تدعم الأدلة هذا الادعاء.",
+    "given": "",
+    "answers": [
+     "The evidence does not support this claim.",
+     "The evidence doesn't support this claim.",
+     "The evidence does not support the claim.",
+     "This claim is not supported by the evidence."
+    ],
+    "why": "evidence مفرد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This phenomena is rare.",
+    "answers": [
+     "This phenomenon is rare.",
+     "These phenomena are rare."
+    ],
+    "why": "المفرد phenomenon."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The two groups differed ____ only one respect.",
+    "answers": [
+     "in"
+    ],
+    "why": "في وجه واحد: in one respect."
+   },
+   {
+    "kind": "re",
+    "ask": "اذكر الفجوة البحثية وابدأ بـ However, little is known about",
+    "given": "Many studies look at how children learn. Older adults are rarely studied.",
+    "answers": [
+     "However, little is known about how older adults learn.",
+     "However, little is known about older adults.",
+     "However, little is known about learning in older adults."
+    ],
+    "why": "تبرر بحثك."
+   },
+   {
+    "kind": "re",
+    "ask": "اختم بحذر بـ further research is needed",
+    "given": "We don't know if this lasts.",
+    "answers": [
+     "Further research is needed to establish whether this lasts.",
+     "Further research is needed to find out whether this lasts.",
+     "Further research is needed to find out if this lasts.",
+     "Further research is needed to determine whether this lasts.",
+     "Further research is needed to see whether this lasts.",
+     "Further research is needed to see if this lasts."
+    ],
+    "why": "حدد ما الذي يجب بحثه."
+   }
+  ]
+ },
+ "log": []
+}

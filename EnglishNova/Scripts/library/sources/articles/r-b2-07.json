@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Why Waiting in Line Drives Us Crazy",
+  "titleAr": "لماذا يثير الانتظار في الطابور جنوننا؟",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Passengers at an airport, so a well-known story goes, once complained about the long wait for their bags. The managers hired more staff, and the wait fell to eight minutes. The complaints continued. So the managers moved the arrival gate farther away and sent the bags to the most distant belt. Now people walked for six minutes and waited for two. The complaints stopped.",
+    "ar": "تقول قصة مشهورة إن مسافرين في أحد المطارات اشتكوا من طول انتظار حقائبهم. وظّف المديرون عمالًا أكثر فانخفض الانتظار إلى ثماني دقائق، واستمرت الشكاوى. فأبعد المديرون بوابة الوصول وأرسلوا الحقائب إلى أبعد سير. صار الناس يمشون ست دقائق وينتظرون دقيقتين، فتوقفت الشكاوى."
+   },
+   {
+    "text": "Whether or not every detail is accurate, the principle is well established. Time that is empty feels longer than time that is filled. That is why there are mirrors beside elevators and why a restaurant hands you a menu before it has a table. You aren't being served. You are being occupied.",
+    "ar": "سواء صحت كل التفاصيل أم لا، فالمبدأ راسخ. الوقت الفارغ يبدو أطول من الوقت المشغول. ولهذا توجد مرايا بجانب المصاعد، ولهذا يعطيك المطعم قائمة الطعام قبل أن تتوفر عنده طاولة. إنهم لا يخدمونك، بل يشغلونك."
+   },
+   {
+    "text": "Not knowing is worse still. Ten minutes with a sign that says \"ten minutes\" is a short rest. Ten minutes without a sign is a small insult. A bus company that installs a screen, or a voice that reads the times aloud, changes nothing about its buses and yet receives fewer angry calls.",
+    "ar": "وعدم المعرفة أسوأ. عشر دقائق مع لافتة تقول «عشر دقائق» راحة قصيرة، وعشر دقائق بلا لافتة إهانة صغيرة. وشركة الحافلات التي تركب شاشة، أو صوتًا يقرأ الأوقات، لا تغير شيئًا في حافلاتها، ومع ذلك تتلقى مكالمات غاضبة أقل."
+   },
+   {
+    "text": "But nothing hurts like unfairness. Most of us will stand for half an hour without a word if the line is straight, and will boil after one minute if someone slips in at the front. This explains the single snake-shaped line that you find in many banks and airports. It isn't faster than several short lines on average, or not by much; its real gift is that nobody who came after you can be served before you.",
+    "ar": "لكن لا شيء يؤلم كالظلم. معظمنا يقف نصف ساعة دون كلمة إن كان الصف مستقيمًا، ويغلي بعد دقيقة واحدة إن تسلل أحد إلى المقدمة. وهذا يفسر الصف الواحد الملتوي كالأفعى الذي تجده في كثير من البنوك والمطارات. فهو في المتوسط ليس أسرع بكثير من عدة صفوف قصيرة، وميزته الحقيقية أن من جاء بعدك لا يمكن أن يُخدم قبلك."
+   },
+   {
+    "text": "Think of this the next time you are stuck. You are probably not angry about seven minutes. You are angry because nobody told you, nobody asked you, or somebody with one item said that he was in a hurry.",
+    "ar": "فكر في هذا حين تعلق في المرة القادمة. الأرجح أنك لست غاضبًا من سبع دقائق. أنت غاضب لأن أحدًا لم يخبرك، أو لم يستأذنك، أو لأن شخصًا معه غرض واحد قال إنه مستعجل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the complaints at the airport stop?",
+    "choices": [
+     "People spent the time walking",
+     "The bags arrived much sooner",
+     "The passengers were given money"
+    ],
+    "answer": "People spent the time walking",
+    "why": "امتلأ الوقت بالمشي.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is the main advantage of a single snake-shaped line?",
+    "choices": [
+     "It feels fair",
+     "It looks shorter",
+     "It needs less staff"
+    ],
+    "answer": "It feels fair",
+    "why": "لا يسبقك من جاء بعدك.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"The principle is well established\" means that it is ____.",
+    "choices": [
+     "accepted by those who study it",
+     "written on a sign",
+     "impossible to understand"
+    ],
+    "answer": "accepted by those who study it",
+    "why": "راسخ ومقبول.",
+    "kind": "word"
+   },
+   {
+    "q": "Why does the writer say \"whether or not every detail is accurate\"?",
+    "choices": [
+     "He isn't sure that the story is exact",
+     "He invented the story himself",
+     "He was at the airport that day"
+    ],
+    "answer": "He isn't sure that the story is exact",
+    "why": "يتحفظ على دقة القصة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does a mirror beside an elevator do?",
+    "choices": [
+     "It keeps people busy",
+     "It makes the elevator faster",
+     "It saves electricity"
+    ],
+    "answer": "It keeps people busy",
+    "why": "يشغل الناس.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "complained about",
+    "ar": "اشتكى من"
+   },
+   {
+    "en": "accurate",
+    "ar": "دقيق"
+   },
+   {
+    "en": "insult",
+    "ar": "إهانة"
+   },
+   {
+    "en": "unfairness",
+    "ar": "ظلم"
+   },
+   {
+    "en": "on average",
+    "ar": "في المتوسط"
+   },
+   {
+    "en": "occupied",
+    "ar": "مشغول"
+   }
+  ]
+ },
+ "log": []
+}

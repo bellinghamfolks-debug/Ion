@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Comfort Someone Who Is Grieving",
+  "titleAr": "واسِ شخصًا فقد عزيزًا",
+  "area": "friends",
+  "goals": [
+   "تجنب العبارات الجاهزة.",
+   "اسأل عن الشخص نفسه لا عن الحزن فقط.",
+   "اعرض مساعدة محددة لا «إن احتجت شيئًا»."
+  ],
+  "phrases": [
+   {
+    "en": "I was so sorry to hear",
+    "ar": "أحزنني كثيرًا أن أسمع"
+   },
+   {
+    "en": "I don't really know what to say",
+    "ar": "لا أعرف حقًا ماذا أقول"
+   },
+   {
+    "en": "What was he like",
+    "ar": "كيف كان"
+   },
+   {
+    "en": "You don't have to",
+    "ar": "لست مضطرة إلى أن"
+   }
+  ],
+  "model": [
+   {
+    "en": "I'm not. I was so sorry to hear about your father.",
+    "ar": "أنا لست ذاهبًا. أحزنني كثيرًا أن أسمع عن والدك."
+   },
+   {
+    "en": "I don't really know what to say, and I'd rather say that than nothing.",
+    "ar": "لا أعرف حقًا ماذا أقول، وأفضّل أن أقول هذا على أن أسكت."
+   },
+   {
+    "en": "You once told me that he repaired radios at the dinner table. What was he like when he got one working?",
+    "ar": "أخبرتني مرة أنه كان يصلح أجهزة الراديو على طاولة العشاء. كيف كان حين ينجح في تشغيل واحد؟"
+   },
+   {
+    "en": "I'd have liked him.",
+    "ar": "كنت سأحبه."
+   },
+   {
+    "en": "You don't have to come to the two o'clock meeting. I'll take notes, and I'll bring them by with a coffee at three.",
+    "ar": "لست مضطرة إلى أن تحضري اجتماع الثانية. سأدون الملاحظات وأحضرها إليك مع قهوة في الثالثة."
+   }
+  ],
+  "situation": "زميلة عادت إلى العمل بعد وفاة والدها، والجميع يتجنبها لأنهم لا يعرفون ماذا يقولون.",
+  "role": "You are a colleague whose father died two weeks ago. You are tired of the phrase \"He's in a better place.\" You would love to talk about him, if someone asks.",
+  "opening": {
+   "en": "Oh, hi. Everybody seems to be on their way somewhere else today.",
+   "ar": "آه، مرحبًا. يبدو أن الجميع ذاهبون إلى مكان آخر اليوم."
+  }
+ },
+ "log": []
+}

@@ -140,12 +140,10 @@ struct PathView: View {
     }
 
     private func unitTestLink(_ unit: CourseUnit, course: CourseLevel) -> some View {
-        let last = model.progress.knowledgeStates[UnitMastery.knowledgeID(unit)]
-        let mastered = (last?.successes ?? 0) > 0 && (last?.nextReviewAt ?? .distantPast) > .now
+        let stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: model.progress.knowledgeStates)
+        let title = LE("اختبار إتقان الوحدة", "Unit mastery test")
         return NavigationLink { UnitTestView(unit: unit, level: course.level) } label: {
-            Label(mastered ? LE("اختبار إتقان الوحدة: أتقنتها", "Unit mastery test: mastered")
-                           : (last == nil ? LE("اختبار إتقان الوحدة", "Unit mastery test") : LE("اختبار إتقان الوحدة: حان وقت إعادته", "Unit mastery test: time to retake it")),
-                  systemImage: mastered ? "checkmark.seal.fill" : "seal")
+            Label(DelayedMastery.label(stage).map { title + ": " + $0 } ?? title, systemImage: stage == .mastered ? "checkmark.seal.fill" : "seal")
                 .frame(maxWidth: .infinity, minHeight: 48)
         }
         .buttonStyle(.bordered)

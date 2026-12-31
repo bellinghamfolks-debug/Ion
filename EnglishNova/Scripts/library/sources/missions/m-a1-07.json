@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Talk About Your Family Photo",
+  "titleAr": "تكلم عن صورة عائلتك",
+  "area": "family",
+  "goals": [
+   "عرّف بثلاثة أشخاص.",
+   "قل شيئًا عن واحد منهم.",
+   "اسأل زميلك عن عائلته."
+  ],
+  "phrases": [
+   {
+    "en": "This is my",
+    "ar": "هذه أو هذا"
+   },
+   {
+    "en": "She is",
+    "ar": "هي"
+   },
+   {
+    "en": "They live in",
+    "ar": "يعيشون في"
+   },
+   {
+    "en": "And you?",
+    "ar": "وأنت؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes! This is my mother. She is a teacher.",
+    "ar": "نعم! هذه أمي. هي معلمة."
+   },
+   {
+    "en": "These two are my brothers, Ali and Omar.",
+    "ar": "هذان أخواي علي وعمر."
+   },
+   {
+    "en": "Omar is very funny. He sings all day.",
+    "ar": "عمر مضحك جدًا. يغني طوال اليوم."
+   },
+   {
+    "en": "They live in Jeddah. And you? Do you have brothers?",
+    "ar": "يعيشون في جدة. وأنت؟ هل عندك إخوة؟"
+   }
+  ],
+  "situation": "زميل جديد يسألك عن صورة العائلة على هاتفك.",
+  "role": "You are a new coworker. You are curious about the family. Ask about one person's age or job.",
+  "opening": {
+   "en": "Is this your family? Who are they?",
+   "ar": "هل هذه عائلتك؟ من هؤلاء؟"
+  }
+ },
+ "log": []
+}

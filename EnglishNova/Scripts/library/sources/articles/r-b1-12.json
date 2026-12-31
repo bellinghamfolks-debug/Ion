@@ -1,0 +1,110 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Three Small Lies in Advertising",
+  "titleAr": "ثلاث حيل صغيرة في الإعلانات",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Advertisements are not allowed to lie, at least in most countries. So the clever ones don't lie. They help you to lie to yourself. Here are three examples from my kitchen.",
+    "ar": "لا يُسمح للإعلانات بالكذب، في معظم البلدان على الأقل. لذلك لا تكذب الإعلانات الذكية، بل تساعدك على أن تكذب على نفسك. إليك ثلاثة أمثلة من مطبخي."
+   },
+   {
+    "text": "The first is on a box of cookies: \"Now with 30% less sugar.\" Less than what? In small letters it says \"than our previous recipe,\" which was mostly sugar. A smaller number is not always a small number.",
+    "ar": "الأول على علبة بسكويت: «الآن بسكر أقل بنسبة 30%». أقل من ماذا؟ مكتوب بحروف صغيرة «من وصفتنا السابقة»، التي كان معظمها سكرًا. الرقم الأصغر ليس دائمًا رقمًا صغيرًا."
+   },
+   {
+    "text": "The second is on a bottle of cooking oil: \"Contains no cholesterol.\" This is perfectly true. It is also true of every other plant oil on the shelf, because cholesterol comes from animals. The bottle is proud of something that it could never have.",
+    "ar": "والثاني على زجاجة زيت طبخ: «خالٍ من الكوليسترول». وهذا صحيح تمامًا. لكنه صحيح عن كل زيت نباتي آخر على الرف، لأن الكوليسترول مصدره الحيوان. فالزجاجة تفخر بشيء لا يمكن أن يكون فيها أصلًا."
+   },
+   {
+    "text": "The third is my favorite. A pan promises to last \"up to ten years.\" A pan that breaks after a week also keeps this promise. \"Up to\" means \"not more than,\" and it says nothing about the least you will get.",
+    "ar": "والثالث هو المفضل عندي. مقلاة تعد بأن تدوم «حتى عشر سنوات». المقلاة التي تنكسر بعد أسبوع تفي بهذا الوعد أيضًا! فعبارة up to تعني «لا أكثر من»، ولا تقول شيئًا عن أقل ما ستحصل عليه."
+   },
+   {
+    "text": "I still buy the cookies. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?",
+    "ar": "ما زلت أشتري البسكويت. لكن قبل أن أصدق جملة على علبة أسألها سؤالين قصيرين: مقارنة بماذا؟ ومن غيرك يستطيع أن يقول الشيء نفسه؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Up to 50% off\" in a shop means some things may ____.",
+    "choices": [
+     "cost only 5% less",
+     "be free",
+     "cost more than half"
+    ],
+    "answer": "cost only 5% less",
+    "why": "حد أعلى لا حد أدنى.",
+    "kind": "infer"
+   },
+   {
+    "q": "Which question fits the oil bottle best?",
+    "choices": [
+     "Who else could say the same?",
+     "Compared with what?",
+     "How long will it last?"
+    ],
+    "answer": "Who else could say the same?",
+    "why": "كل الزيوت النباتية تستطيع أن تقوله.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Previous\" means the one ____.",
+    "choices": [
+     "before this one",
+     "with more letters",
+     "from another company"
+    ],
+    "answer": "before this one",
+    "why": "السابق.",
+    "kind": "word"
+   },
+   {
+    "q": "The writer believes that ____.",
+    "choices": [
+     "true sentences can still mislead",
+     "all advertisements lie",
+     "cookies should be banned"
+    ],
+    "answer": "true sentences can still mislead",
+    "why": "الجملة الصحيحة قد تضلل.",
+    "kind": "main"
+   },
+   {
+    "q": "Where does cholesterol come from?",
+    "choices": [
+     "Animals",
+     "Plants",
+     "Pans"
+    ],
+    "answer": "Animals",
+    "why": "في الفقرة الثالثة.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "previous",
+    "ar": "سابق"
+   },
+   {
+    "en": "contains",
+    "ar": "يحتوي على"
+   },
+   {
+    "en": "promises",
+    "ar": "يعد"
+   },
+   {
+    "en": "compared with",
+    "ar": "مقارنة بـ"
+   },
+   {
+    "en": "at least",
+    "ar": "على الأقل"
+   }
+  ]
+ },
+ "log": []
+}

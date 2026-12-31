@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Introduce Yourself in Class",
+  "titleAr": "عرّف بنفسك في الصف",
+  "area": "meeting people",
+  "goals": [
+   "قل اسمك وبلدك.",
+   "قل ماذا تعمل أو ماذا تدرس.",
+   "قل شيئًا تحبه ولماذا تتعلم الإنجليزية."
+  ],
+  "phrases": [
+   {
+    "en": "My name is",
+    "ar": "اسمي"
+   },
+   {
+    "en": "I'm from",
+    "ar": "أنا من"
+   },
+   {
+    "en": "I like",
+    "ar": "أحب"
+   },
+   {
+    "en": "I want to",
+    "ar": "أريد أن"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hi, everyone. My name is Salem, and I'm from Riyadh.",
+    "ar": "مرحبًا جميعًا. اسمي سالم، وأنا من الرياض."
+   },
+   {
+    "en": "I work in a school. I answer the phone.",
+    "ar": "أعمل في مدرسة. أرد على الهاتف."
+   },
+   {
+    "en": "I like football and old songs.",
+    "ar": "أحب كرة القدم والأغاني القديمة."
+   },
+   {
+    "en": "I want to talk to people when I travel.",
+    "ar": "أريد أن أتكلم مع الناس حين أسافر."
+   }
+  ],
+  "situation": "أول يوم في صف اللغة، والمعلمة تطلب من كل شخص أن يتكلم نصف دقيقة.",
+  "role": "You are a language teacher on the first day. Ask one short question about the learner's family or job after they speak.",
+  "opening": {
+   "en": "Please tell us about yourself. Who are you?",
+   "ar": "حدثنا عن نفسك من فضلك. من أنت؟"
+  }
+ },
+ "log": []
+}

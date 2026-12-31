@@ -19,6 +19,8 @@ struct LearningHomeView: View {
                     sessionHero
                     newExperiences
                     stepsList
+                    planLink
+                    if ProgressMeasure.isDue(model.progress) { measureLink }
                     wordOfTheDay
                 }
                 aiLearningBrief
@@ -270,9 +272,9 @@ struct LearningHomeView: View {
         switch model.focus ?? .listening {
         case .fadingWords: HonestBoardView()
         case .listening: LibraryView()
-        case .grammar: ContrastView()
+        case .grammar: GrammarCourseView()
         case .fluency: OneMinuteTalkView()
-        case .reading: NewsView()
+        case .reading: ArticlesView()
         case .vocabulary: ExtraWordsView()
         }
     }
@@ -295,6 +297,23 @@ struct LearningHomeView: View {
     }
 
     // MARK: - Secondary cards
+
+    private var planLink: some View {
+        NavigationLink { DailyPlanView() } label: {
+            Label(LfE("خطة اليوم كاملة: %@ دقيقة بحسب نقاط ضعفك", "Today's full plan: %@ minutes, by your weak spots", "\(settings.effectiveDailyGoalMinutes)"), systemImage: "list.bullet.clipboard.fill")
+                .font(.headline).frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+        }
+        .buttonStyle(.bordered)
+        .accessibilityIdentifier("home.plan")
+    }
+
+    /// Eight weeks after the last placement test.
+    private var measureLink: some View {
+        InfoCard(title: LE("قس تقدمك", "Measure your progress"), systemImage: "ruler.fill", tint: AppTheme.gold) {
+            Text(LfE("مرّ %@ يومًا على آخر اختبار لمستواك. أعده الآن وستسمع ما الذي تغيّر.", "%@ days since your last level test. Take it again now and hear what changed.", "\(ProgressMeasure.daysSinceLast(model.progress) ?? 0)"))
+            NavigationLink(LE("ابدأ الاختبار", "Start the test")) { PlacementTestView(startingLevel: session.selectedLevel) }.frame(minHeight: 44)
+        }
+    }
 
     @ViewBuilder
     private var wordOfTheDay: some View {

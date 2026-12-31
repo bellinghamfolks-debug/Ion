@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Choose a Phone Plan",
+  "titleAr": "اختر باقة هاتف",
+  "area": "shopping",
+  "goals": [
+   "قل كيف تستعمل هاتفك.",
+   "اسأل عن خيار أرخص وما الذي ينقصه.",
+   "اسأل هل تستطيع أن تغيّر لاحقًا."
+  ],
+  "phrases": [
+   {
+    "en": "too expensive for me",
+    "ar": "غالية عليّ"
+   },
+   {
+    "en": "I mostly use it for",
+    "ar": "أستعمله غالبًا لـ"
+   },
+   {
+    "en": "What's the difference?",
+    "ar": "ما الفرق؟"
+   },
+   {
+    "en": "Can I change it later?",
+    "ar": "هل أستطيع أن أغيرها لاحقًا؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Thanks, but that's too expensive for me.",
+    "ar": "شكرًا، لكنها غالية عليّ."
+   },
+   {
+    "en": "I mostly use it for messages and calls. I have internet at home.",
+    "ar": "أستعمله غالبًا للرسائل والمكالمات. عندي إنترنت في البيت."
+   },
+   {
+    "en": "Is there a cheaper one? What's the difference?",
+    "ar": "هل توجد أرخص؟ ما الفرق؟"
+   },
+   {
+    "en": "Less data is fine. Can I change it later?",
+    "ar": "بيانات أقل لا بأس بها. هل أستطيع أن أغيرها لاحقًا؟"
+   },
+   {
+    "en": "Then I'll take the one for fifteen, please.",
+    "ar": "إذن سآخذ التي بخمسة عشر من فضلك."
+   }
+  ],
+  "situation": "تريد باقة رخيصة، والبائع يقترح أغلى واحدة.",
+  "role": "You sell phone plans. Start with the most expensive one, forty dollars. There is also a fifteen-dollar plan with less data. Ask how the person uses the phone.",
+  "opening": {
+   "en": "Our best plan is forty dollars. Shall we start it today?",
+   "ar": "أفضل باقاتنا بأربعين دولارًا. هل نبدأها اليوم؟"
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Invite Someone and Handle a No",
+  "titleAr": "ادعُ شخصًا وتقبّل اعتذاره",
+  "area": "friends",
+  "goals": [
+   "ادعه وقل ما المناسبة.",
+   "تقبّل الاعتذار بلطف واقترح يومًا آخر.",
+   "اسأله عما لا يأكله."
+  ],
+  "phrases": [
+   {
+    "en": "Would you like to",
+    "ar": "هل تود أن"
+   },
+   {
+    "en": "That's a shame",
+    "ar": "يا خسارة"
+   },
+   {
+    "en": "What about",
+    "ar": "ما رأيك في"
+   },
+   {
+    "en": "Is there anything you don't eat?",
+    "ar": "هل هناك شيء لا تأكله؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Very well, thanks. Would you like to come to dinner on Saturday?",
+    "ar": "بخير جدًا، شكرًا. هل تود أن تأتي إلى العشاء يوم السبت؟"
+   },
+   {
+    "en": "My sister is visiting, and she's a wonderful cook.",
+    "ar": "أختي في زيارتنا، وهي طباخة رائعة."
+   },
+   {
+    "en": "Oh, you're working? That's a shame. What about Sunday lunch?",
+    "ar": "آه، عندك عمل؟ يا خسارة. ما رأيك في غداء الأحد؟"
+   },
+   {
+    "en": "Perfect. Is there anything you don't eat?",
+    "ar": "ممتاز. هل هناك شيء لا تأكله؟"
+   },
+   {
+    "en": "No meat, no problem. She makes great lentils.",
+    "ar": "بلا لحم، لا مشكلة. تصنع عدسًا رائعًا."
+   }
+  ],
+  "situation": "تدعو جارك إلى العشاء يوم السبت، وهو لا يستطيع.",
+  "role": "You are a neighbor. You like the person, but you work on Saturday evenings. You don't eat meat. Say yes to a different day.",
+  "opening": {
+   "en": "Hi, neighbor! How are things?",
+   "ar": "مرحبًا يا جاري! كيف الأحوال؟"
+  }
+ },
+ "log": []
+}

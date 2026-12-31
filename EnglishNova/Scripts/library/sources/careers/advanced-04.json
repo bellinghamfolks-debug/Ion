@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Presenting to skeptics",
+  "titleAr": "العرض أمام المتشككين",
+  "lines": [
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "You've got the board in an hour. Run your opening past me.",
+    "ar": "أمامك مجلس الإدارة بعد ساعة. أسمعيني افتتاحيتك."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "\"Good morning. Today I'm going to talk you through our digital strategy.\"",
+    "ar": "«صباح الخير. سأستعرض معكم اليوم استراتيجيتنا الرقمية»."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "I've stopped listening. What are they worried about?",
+    "ar": "لقد توقفت عن الاستماع. ما الذي يقلقهم؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "That we'll spend two million and close it quietly, as we did last time.",
+    "ar": "أننا سننفق مليونين ثم نغلق المشروع بهدوء كما فعلنا في المرة السابقة."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "Then say so before they do.",
+    "ar": "فقولي ذلك قبل أن يقولوه."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "\"Three years ago this company spent two million on a project that nobody used. I've read every page of the report, and I'd like to show you what's different.\"",
+    "ar": "«قبل ثلاث سنوات أنفقت هذه الشركة مليونين على مشروع لم يستعمله أحد. قرأت كل صفحة من التقرير، وأود أن أريكم ما الذي اختلف»."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "Now I'm awake. How many slides have you got?",
+    "ar": "الآن استيقظت. كم شريحة عندك؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "Forty-four.",
+    "ar": "أربع وأربعون."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "And if the projector died, which three would you miss?",
+    "ar": "ولو تعطل جهاز العرض فأي ثلاث ستفتقدين؟"
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "The one with the customer's phone call, the cost by month, and the date when we'd stop if it isn't working.",
+    "ar": "مكالمة العميل، والتكلفة الشهرية، والتاريخ الذي سنتوقف فيه إن لم ينجح الأمر."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "You've got a date for stopping? Lead with that. No one ever brings them a date for stopping.",
+    "ar": "عندك تاريخ للتوقف؟ ابدئي به. لا أحد يأتيهم أبدًا بتاريخ للتوقف."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "Doesn't it sound as though I expect to fail?",
+    "ar": "ألا يبدو ذلك كأنني أتوقع الفشل؟"
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "It sounds as though you're spending their money and not your own dreams. Say every number aloud, too. Mrs. Orr can't see the screen.",
+    "ar": "يبدو كأنك تنفقين مالهم لا أحلامك. وانطقي كل رقم بصوت مسموع أيضًا، فالسيدة أور لا ترى الشاشة."
+   },
+   {
+    "speaker": "Hana",
+    "voice": "uk-female",
+    "text": "Three slides, one phone call, and a date. It feels terribly short.",
+    "ar": "ثلاث شرائح ومكالمة وتاريخ. يبدو قصيرًا إلى حد مخيف."
+   },
+   {
+    "speaker": "Marcus",
+    "voice": "us-male",
+    "text": "They'll fill the rest with questions, and that's where you win it.",
+    "ar": "سيملؤون الباقي بالأسئلة، وهناك تفوزين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why should Hana mention the failed project first?",
+    "choices": [
+     "The board is already thinking about it.",
+     "It cost less than people remember.",
+     "Marcus was responsible for it."
+    ],
+    "answer": "The board is already thinking about it.",
+    "why": "يقلقهم، فالأفضل أن تقوله قبلهم."
+   },
+   {
+    "q": "What is unusual about her plan?",
+    "choices": [
+     "It includes a date for giving up.",
+     "It costs two million.",
+     "It has never been tried anywhere."
+    ],
+    "answer": "It includes a date for giving up.",
+    "why": "لا أحد يأتيهم بتاريخ للتوقف."
+   },
+   {
+    "q": "Why must she say the numbers aloud?",
+    "choices": [
+     "One board member can't see the slides.",
+     "The projector is broken.",
+     "Numbers are easier to remember in English."
+    ],
+    "answer": "One board member can't see the slides.",
+    "why": "السيدة أور لا ترى الشاشة."
+   },
+   {
+    "q": "What does Marcus think of a short presentation?",
+    "choices": [
+     "It leaves room for persuasive answers.",
+     "It shows a lack of preparation.",
+     "It will bore the board less, but fail."
+    ],
+    "answer": "It leaves room for persuasive answers.",
+    "why": "الأسئلة هي موضع الفوز."
+   }
+  ],
+  "words": [
+   {
+    "en": "board",
+    "ar": "مجلس إدارة"
+   },
+   {
+    "en": "strategy",
+    "ar": "استراتيجية"
+   },
+   {
+    "en": "slides",
+    "ar": "شرائح العرض"
+   },
+   {
+    "en": "projector",
+    "ar": "جهاز العرض"
+   },
+   {
+    "en": "opening",
+    "ar": "افتتاحية"
+   },
+   {
+    "en": "report",
+    "ar": "تقرير"
+   },
+   {
+    "en": "cost",
+    "ar": "تكلفة"
+   },
+   {
+    "en": "fail",
+    "ar": "يفشل"
+   }
+  ],
+  "goalAr": "تعرض فكرة أمام جمهور لا يصدقك، فتبدأ بما يقلقه.",
+  "phrases": [
+   {
+    "en": "Run your opening past me.",
+    "ar": "أسمعني افتتاحيتك."
+   },
+   {
+    "en": "talk you through",
+    "ar": "أستعرض معكم"
+   },
+   {
+    "en": "what's different",
+    "ar": "ما الذي اختلف"
+   },
+   {
+    "en": "Lead with that.",
+    "ar": "ابدأ بذلك."
+   },
+   {
+    "en": "It sounds as though",
+    "ar": "يبدو كأن"
+   },
+   {
+    "en": "Say every number aloud",
+    "ar": "انطق كل رقم بصوت مسموع"
+   },
+   {
+    "en": "say so before they do",
+    "ar": "قل ذلك قبل أن يقولوه"
+   },
+   {
+    "en": "that's where you win it",
+    "ar": "هناك تفوز"
+   }
+  ],
+  "roleplay": "You have two minutes to open a presentation to a board that remembers a costly failure; the tutor is a board member who interrupts as soon as you sound vague."
+ },
+ "log": []
+}

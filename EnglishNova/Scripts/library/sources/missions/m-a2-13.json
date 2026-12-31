@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Talk About a Hobby",
+  "titleAr": "تكلم عن هوايتك",
+  "area": "meeting people",
+  "goals": [
+   "قل ما هوايتك ومتى بدأت.",
+   "اشرح لماذا تحبها.",
+   "شجعه على أن يجربها."
+  ],
+  "phrases": [
+   {
+    "en": "I started when",
+    "ar": "بدأت حين"
+   },
+   {
+    "en": "What I like is",
+    "ar": "ما أحبه هو"
+   },
+   {
+    "en": "It doesn't cost much",
+    "ar": "لا تكلف كثيرًا"
+   },
+   {
+    "en": "You should try it",
+    "ar": "ينبغي أن تجربها"
+   }
+  ],
+  "model": [
+   {
+    "en": "I bake bread. I started when our bakery closed.",
+    "ar": "أخبز الخبز. بدأت حين أُغلق مخبزنا."
+   },
+   {
+    "en": "My first bread was like a stone. My brother still has it!",
+    "ar": "كان خبزي الأول كالحجر. ما زال أخي يحتفظ به!"
+   },
+   {
+    "en": "What I like is the smell, and I don't think about work.",
+    "ar": "ما أحبه هو الرائحة، ولا أفكر في العمل."
+   },
+   {
+    "en": "It doesn't cost much: flour, water, and time. You should try it.",
+    "ar": "لا تكلف كثيرًا: طحين وماء ووقت. ينبغي أن تجربها."
+   }
+  ],
+  "situation": "في حفلة، يسألك شخص لا تعرفه ماذا تفعل في وقت فراغك.",
+  "role": "You are a guest at a party. You think you have no hobbies. Ask how the person started, and if it is expensive.",
+  "opening": {
+   "en": "What do you do for fun?",
+   "ar": "ماذا تفعل للمتعة؟"
+  }
+ },
+ "log": []
+}

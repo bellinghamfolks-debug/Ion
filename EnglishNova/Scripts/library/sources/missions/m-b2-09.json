@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Describe a Turning Point",
+  "titleAr": "تكلم عن نقطة تحول",
+  "area": "stories",
+  "goals": [
+   "صف حياتك قبل القرار.",
+   "اشرح لحظة القرار وما الذي كدت تختاره.",
+   "قل ماذا كان سيحدث لو لم تفعل."
+  ],
+  "phrases": [
+   {
+    "en": "At the time",
+    "ar": "في ذلك الوقت"
+   },
+   {
+    "en": "I was on the point of",
+    "ar": "كنت على وشك أن"
+   },
+   {
+    "en": "Looking back",
+    "ar": "حين أنظر إلى الوراء"
+   },
+   {
+    "en": "If I hadn't",
+    "ar": "لو لم أكن"
+   }
+  ],
+  "model": [
+   {
+    "en": "At the time I had a safe job that I described to people very quickly, so that they wouldn't ask.",
+    "ar": "في ذلك الوقت كانت لي وظيفة آمنة أصفها للناس بسرعة كبيرة كي لا يسألوا."
+   },
+   {
+    "en": "I was on the point of signing for another five years. The pen was in my hand.",
+    "ar": "كنت على وشك أن أوقّع لخمس سنوات أخرى. كان القلم في يدي."
+   },
+   {
+    "en": "Then my manager said, \"Congratulations, nothing's going to change,\" and I heard it as a warning.",
+    "ar": "ثم قال مديري: «مبروك، لن يتغير شيء»، فسمعتها تحذيرًا."
+   },
+   {
+    "en": "Looking back, I wasn't brave. I was more afraid of that sentence than of being poor.",
+    "ar": "حين أنظر إلى الوراء لم أكن شجاعًا. كنت أخاف تلك الجملة أكثر من الفقر."
+   },
+   {
+    "en": "If I hadn't put the pen down, I'd never have opened the workshop, and we wouldn't be talking now.",
+    "ar": "لو لم أكن وضعت القلم لما فتحت الورشة قط، ولما كنا نتكلم الآن."
+   }
+  ],
+  "situation": "في برنامج صوتي يسألونك: ما القرار الذي غيّر حياتك؟",
+  "role": "You are a podcast host. Ask what the person was afraid of, and what they would say to someone in the same place.",
+  "opening": {
+   "en": "Was there one decision that changed everything for you?",
+   "ar": "هل كان هناك قرار واحد غيّر كل شيء عندك؟"
+  }
+ },
+ "log": []
+}

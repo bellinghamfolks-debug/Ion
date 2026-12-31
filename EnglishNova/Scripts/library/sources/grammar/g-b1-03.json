@@ -229,7 +229,8 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "\"Do you want to see the menu?\" \"No, we've ____ ordered.\"",
     "answers": [
-     "already"
+     "already",
+     "just"
     ],
     "why": "انتهى الطلب."
    },

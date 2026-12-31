@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Cat, Cut, and Cot",
+  "titleAr": "الأصوات cat و cut و cot",
+  "sentences": [
+   {
+    "en": "The cat cut its paw on a cot.",
+    "ar": "جرحت القطة قدمها بسرير صغير."
+   },
+   {
+    "en": "My uncle has a black truck.",
+    "ar": "عند عمي شاحنة سوداء."
+   },
+   {
+    "en": "She ran much faster than I have ever run.",
+    "ar": "ركضت أسرع بكثير مما ركضت أنا في حياتي."
+   },
+   {
+    "en": "I left my hat in the hut.",
+    "ar": "تركت قبعتي في الكوخ."
+   },
+   {
+    "en": "Not much luck with the lock?",
+    "ar": "لم يحالفك الحظ مع القفل؟"
+   },
+   {
+    "en": "Stop at the bus stop, not at the bank.",
+    "ar": "توقف عند موقف الحافلات لا عند البنك."
+   },
+   {
+    "en": "The lamp is on top of the box.",
+    "ar": "المصباح فوق الصندوق."
+   },
+   {
+    "en": "Come and have some hot lunch.",
+    "ar": "تعال وتناول غداء ساخنًا."
+   }
+  ],
+  "adviceAr": "مع cat افتح فمك وابتسم، ومع cut أرخِ كل شيء وقصّر، ومع cot افتح فمك من الأسفل بلا ابتسامة."
+ },
+ "log": []
+}

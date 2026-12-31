@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "title": "Trading concessions",
+  "titleAr": "تبادل التنازلات",
+  "lines": [
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "We're almost there. Just drop the price by another five percent, and I'll sign.",
+    "ar": "نحن على وشك الاتفاق. خفّضي السعر خمسة بالمئة أخرى فقط وسأوقّع."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "I can look at five percent. What could you do for me in return?",
+    "ar": "أستطيع أن أنظر في الخمسة بالمئة. ماذا تستطيع أن تقدم لي في المقابل؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "In return? You'd be getting the contract.",
+    "ar": "في المقابل؟ ستحصلين على العقد."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "I'd be getting a smaller contract than the one on this table a minute ago.",
+    "ar": "سأحصل على عقد أصغر من الذي كان على هذه الطاولة قبل دقيقة."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "Fair enough. What did you have in mind?",
+    "ar": "هذا منصف. ماذا كان في بالك؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "Either a second year, or payment in fifteen days. I'm not asking for both.",
+    "ar": "إما سنة ثانية، أو الدفع في خمسة عشر يومًا. لا أطلب الاثنين معًا."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "Finance will never agree to fifteen days.",
+    "ar": "لن يوافق القسم المالي أبدًا على خمسة عشر يومًا."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "And the second year?",
+    "ar": "والسنة الثانية؟"
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "I'd want a way out if the service slips.",
+    "ar": "أريد مخرجًا إن تراجعت الخدمة."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "That's reasonable. If we miss the agreed standard two months running, you may leave without a penalty.",
+    "ar": "هذا معقول. إن أخفقنا في المستوى المتفق عليه شهرين متتاليين فلكم أن تنسحبوا بلا غرامة."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "And you'd put that in writing?",
+    "ar": "وهل تكتبين ذلك؟"
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "On condition that the standard is one we've both defined. I don't want to argue later about what \"good\" means.",
+    "ar": "بشرط أن يكون المستوى قد حددناه معًا. لا أريد أن نتجادل لاحقًا في معنى «جيد»."
+   },
+   {
+    "speaker": "Owen",
+    "voice": "us-male",
+    "text": "Five percent, two years, and an exit clause.",
+    "ar": "خمسة بالمئة، وسنتان، وبند خروج."
+   },
+   {
+    "speaker": "Dalia",
+    "voice": "uk-female",
+    "text": "Then we've each given something up, and neither of us will have to explain it twice at home.",
+    "ar": "إذن تنازل كل منا عن شيء، ولن يضطر أي منا إلى تبريره مرتين في مكتبه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Dalia's rule in this conversation?",
+    "choices": [
+     "She never gives something for nothing.",
+     "She never lowers her price.",
+     "She always asks for faster payment."
+    ],
+    "answer": "She never gives something for nothing.",
+    "why": "تسأل دائمًا: ماذا في المقابل؟"
+   },
+   {
+    "q": "Why does she offer two options?",
+    "choices": [
+     "So that Owen can choose the easier one",
+     "So that she can win both of them",
+     "So that the meeting will take longer"
+    ],
+    "answer": "So that Owen can choose the easier one",
+    "why": "إما هذا أو ذاك، ولا تطلب الاثنين."
+   },
+   {
+    "q": "What protects Owen if the service becomes poor?",
+    "choices": [
+     "He may leave without paying a penalty.",
+     "He receives five percent of his money back.",
+     "He can ask for a different manager."
+    ],
+    "answer": "He may leave without paying a penalty.",
+    "why": "بعد شهرين متتاليين دون المستوى."
+   },
+   {
+    "q": "Why does Dalia insist on defining the standard?",
+    "choices": [
+     "To prevent arguments about its meaning",
+     "To make the contract look longer",
+     "To avoid promising anything at all"
+    ],
+    "answer": "To prevent arguments about its meaning",
+    "why": "حتى لا يختلفا في معنى «جيد»."
+   }
+  ],
+  "words": [
+   {
+    "en": "contract",
+    "ar": "عقد"
+   },
+   {
+    "en": "in return",
+    "ar": "في المقابل"
+   },
+   {
+    "en": "penalty",
+    "ar": "غرامة"
+   },
+   {
+    "en": "standard",
+    "ar": "مستوى متفق عليه"
+   },
+   {
+    "en": "clause",
+    "ar": "بند"
+   },
+   {
+    "en": "condition",
+    "ar": "شرط"
+   },
+   {
+    "en": "running",
+    "ar": "متتالية"
+   },
+   {
+    "en": "reasonable",
+    "ar": "معقول"
+   }
+  ],
+  "goalAr": "تتنازل عن شيء مقابل شيء، ولا تعطي شيئًا بلا مقابل.",
+  "phrases": [
+   {
+    "en": "I can look at",
+    "ar": "أستطيع أن أنظر في"
+   },
+   {
+    "en": "What could you do for me in return?",
+    "ar": "ماذا تقدم لي في المقابل؟"
+   },
+   {
+    "en": "What did you have in mind?",
+    "ar": "ماذا في بالك؟"
+   },
+   {
+    "en": "Either a second year, or",
+    "ar": "إما سنة ثانية أو"
+   },
+   {
+    "en": "a way out",
+    "ar": "مخرج"
+   },
+   {
+    "en": "That's reasonable.",
+    "ar": "هذا معقول."
+   },
+   {
+    "en": "On condition that",
+    "ar": "بشرط أن"
+   },
+   {
+    "en": "put that in writing",
+    "ar": "يكتب ذلك"
+   }
+  ],
+  "roleplay": "A buyer asks for one last discount before signing; the tutor is the buyer, who will accept a trade but will take a free discount if you offer it."
+ },
+ "log": []
+}

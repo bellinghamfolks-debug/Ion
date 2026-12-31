@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Buy a Shirt",
+  "titleAr": "اشترِ قميصًا",
+  "area": "shopping",
+  "goals": [
+   "قل لمن القميص وما اللون الذي تريده.",
+   "قل المقاس.",
+   "اسأل عن السعر، ثم اشترِ أو اعتذر."
+  ],
+  "phrases": [
+   {
+    "en": "It's for",
+    "ar": "إنه لـ"
+   },
+   {
+    "en": "Do you have it in",
+    "ar": "هل هو عندكم بـ"
+   },
+   {
+    "en": "He is",
+    "ar": "هو"
+   },
+   {
+    "en": "I'll take it",
+    "ar": "سآخذه"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, please. It's for my brother.",
+    "ar": "نعم من فضلك. إنه لأخي."
+   },
+   {
+    "en": "He doesn't like red. Do you have it in blue?",
+    "ar": "لا يحب الأحمر. هل هو عندكم بالأزرق؟"
+   },
+   {
+    "en": "He is tall, so a large, please.",
+    "ar": "هو طويل، فأريد مقاسًا كبيرًا من فضلك."
+   },
+   {
+    "en": "Twenty dollars? Good. I'll take it.",
+    "ar": "عشرون دولارًا؟ جيد. سآخذه."
+   }
+  ],
+  "situation": "تريد قميصًا أزرق هدية لأخيك، ولا ترى البائع يعرض إلا الأحمر.",
+  "role": "You are a shop assistant. First show a red shirt, size small. You have a blue one in large, and it costs twenty dollars.",
+  "opening": {
+   "en": "Can I help you? This red shirt is nice.",
+   "ar": "هل أساعدك؟ هذا القميص الأحمر جميل."
+  }
+ },
+ "log": []
+}

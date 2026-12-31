@@ -1,0 +1,64 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Interview Someone Well",
+  "titleAr": "أجرِ مقابلة عميقة",
+  "area": "meeting people",
+  "goals": [
+   "استبدل بالأسئلة العامة أسئلة عن شيء أو لحظة.",
+   "ابنِ السؤال التالي على كلمة قالتها.",
+   "اترك مجالًا للصمت ولا تقاطع."
+  ],
+  "phrases": [
+   {
+    "en": "Could you describe",
+    "ar": "هل تصفين"
+   },
+   {
+    "en": "You said",
+    "ar": "قلتِ"
+   },
+   {
+    "en": "What was going through your mind",
+    "ar": "ماذا كان يدور في ذهنك"
+   },
+   {
+    "en": "I'd like to stay with",
+    "ar": "أود أن أبقى عند"
+   }
+  ],
+  "model": [
+   {
+    "en": "Then let's start there. Could you describe the pair that's on your bench this morning?",
+    "ar": "فلنبدأ من هنا. هل تصفين الحذاء الموجود على طاولتك هذا الصباح؟"
+   },
+   {
+    "en": "You said \"again.\" How many times have those shoes come back?",
+    "ar": "قلتِ «مرة أخرى». كم مرة عاد هذا الحذاء؟"
+   },
+   {
+    "en": "Eleven times in forty years, for the same man. What does he say when he walks in?",
+    "ar": "إحدى عشرة مرة في أربعين سنة، للرجل نفسه. ماذا يقول حين يدخل؟"
+   },
+   {
+    "en": "I'd like to stay with that for a moment, with him standing there and saying nothing.",
+    "ar": "أود أن أبقى عند هذا لحظة، وهو واقف هناك لا يقول شيئًا."
+   },
+   {
+    "en": "What was going through your mind when you saw that he had brought his wife's pair instead?",
+    "ar": "ماذا كان يدور في ذهنك حين رأيتِ أنه أحضر حذاء زوجته بدلًا منه؟"
+   },
+   {
+    "en": "Take your time.",
+    "ar": "خذي وقتك."
+   }
+  ],
+  "situation": "تحاور لبرنامجك الصوتي صانعة أحذية عمرها ثمانون عامًا، وأجوبتها قصيرة جدًا.",
+  "role": "You are an eighty-year-old shoemaker. Answer general questions with one or two words. When you get a precise question about an object or a moment, tell a short story.",
+  "opening": {
+   "en": "I don't know what you want from me. I make shoes.",
+   "ar": "لا أعرف ماذا تريد مني. أنا أصنع الأحذية."
+  }
+ },
+ "log": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Disagree with Your Boss",
+  "titleAr": "خالف مديرك في الرأي",
+  "area": "work",
+  "goals": [
+   "قل المخاطرة بوضوح ومن سيتأثر بها.",
+   "أظهر أنك تفهم الضغط الذي عليها.",
+   "قدّم بديلًا يحفظ وعدها للعميل."
+  ],
+  "phrases": [
+   {
+    "en": "I'd rather tell you now than",
+    "ar": "أفضّل أن أخبرك الآن على أن"
+   },
+   {
+    "en": "If we go ahead",
+    "ar": "إن مضينا"
+   },
+   {
+    "en": "I realize",
+    "ar": "أدرك"
+   },
+   {
+    "en": "What if we",
+    "ar": "ماذا لو أننا"
+   }
+  ],
+  "model": [
+   {
+    "en": "It might be. I'd rather tell you now than apologize on Friday.",
+    "ar": "قد تكون كذلك. أفضّل أن أخبرك الآن على أن أعتذر يوم الجمعة."
+   },
+   {
+    "en": "If we go ahead, about one customer in ten will lose the order they've just typed.",
+    "ar": "إن مضينا فسيخسر نحو واحد من كل عشرة عملاء الطلب الذي كتبه للتو."
+   },
+   {
+    "en": "I realize that you've given your word, and that moving the date makes you look bad.",
+    "ar": "أدرك أنك أعطيت كلمتك، وأن تغيير الموعد يحرجك."
+   },
+   {
+    "en": "What if we give that one customer a guided launch on Thursday, with me on the phone, and open it to everyone the following Tuesday?",
+    "ar": "ماذا لو أننا قدمنا لذلك العميل وحده إطلاقًا مرافَقًا يوم الخميس، وأنا على الهاتف، ثم فتحناه للجميع يوم الثلاثاء التالي؟"
+   },
+   {
+    "en": "They'd feel special, and we'd have five more days to fix the rest.",
+    "ar": "سيشعرون بأنهم مميزون، وستكون عندنا خمسة أيام إضافية لإصلاح الباقي."
+   }
+  ],
+  "situation": "مديرتك تريد إطلاق المنتج يوم الخميس، وأنت تعرف أن فيه عيبًا لم يُصلح.",
+  "role": "You are the boss. You promised the launch to an important customer. Push back twice. Accept a delay only if you hear the risk clearly and get an alternative.",
+  "opening": {
+   "en": "We're launching on Thursday. I hope that's not going to be a problem.",
+   "ar": "سنطلق المنتج يوم الخميس. أرجو ألا تكون هذه مشكلة."
+  }
+ },
+ "log": []
+}

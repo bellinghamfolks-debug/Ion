@@ -1,0 +1,350 @@
+@m-b1-01|B1|Complain Without Shouting|اشتكِ بهدوء|shopping
+S: طلبت حذاء عبر الإنترنت، ووصلتك فردتان لليسار، وهذه المرة الثانية.
+R: You work in customer service. You begin by offering a ten percent coupon. Give a refund or a fast replacement only if the customer explains clearly what they want.
+Q: Thanks for calling. I can offer you ten percent off your next order. | شكرًا لاتصالك. أستطيع أن أقدم لك خصم عشرة بالمئة على طلبك القادم.
+N: اشرح ما حدث ومتى، دون غضب.
+N: ارفض العرض الأول وقل لماذا لا يكفي.
+N: قل بالضبط ماذا تريد ومتى.
+*This is the second time|هذه المرة الثانية
+*I appreciate that, but|أقدّر ذلك، لكن
+*What I'd like is|ما أريده هو
+*by the end of the week|قبل نهاية الأسبوع
+M: Thank you, but let me explain first. I ordered a pair of shoes, and I got two left ones. | شكرًا، لكن دعني أشرح أولًا. طلبت حذاء فوصلتني فردتان لليسار.
+M: I sent them back, and yesterday two more left shoes arrived. This is the second time. | أعدتهما، ووصلتني أمس فردتان أخريان لليسار. هذه المرة الثانية.
+M: I appreciate that, but a discount doesn't help me walk. | أقدّر ذلك، لكن الخصم لا يساعدني على المشي.
+M: What I'd like is one correct pair by the end of the week, and a label so I don't pay to return these. | ما أريده هو حذاء صحيح قبل نهاية الأسبوع، وملصق شحن كي لا أدفع لإعادة هذين.
+M: If that isn't possible, please refund the full amount today. | وإن لم يكن ذلك ممكنًا فأعيدوا المبلغ كاملًا اليوم من فضلكم.
+@m-b1-02|B1|Tell Them What You Do|اشرح عملك لمن لا يعرفه|work
+S: عمة صديقك، وعمرها ثمانون عامًا، تسألك ماذا تعمل، ولا تعرف شيئًا عن مجالك.
+R: You are eighty years old and curious. You don't know any technical words. If you hear one, say "What's that, dear?"
+Q: And what do you do all day, dear? | وماذا تفعل طوال اليوم يا عزيزي؟
+N: اشرح عملك أو دراستك بلا مصطلحات.
+N: شبّهه بشيء تعرفه.
+N: احكِ موقفًا صغيرًا حدث لك فيه.
+*Basically|باختصار
+*It's a bit like|يشبه قليلًا
+*For example|مثلًا
+*The part I enjoy is|الجزء الذي أستمتع به هو
+M: Basically, I make sure that a website doesn't confuse people. | باختصار، أحرص على ألا يربك موقع الإنترنت الناس.
+M: It's a bit like being a host who moves the chairs so that nobody falls over them. | يشبه قليلًا مضيفًا يزيح الكراسي كي لا يتعثر بها أحد.
+M: For example, last week people couldn't find the button to pay, so they left angry. | مثلًا، لم يجد الناس الأسبوع الماضي زر الدفع فغادروا غاضبين.
+M: I moved it, and the next day the phone was silent. | نقلته، وفي اليوم التالي سكت الهاتف.
+M: The part I enjoy is watching somebody use it without asking for help. | الجزء الذي أستمتع به هو أن أشاهد أحدًا يستعمله دون أن يطلب مساعدة.
+@m-b1-03|B1|Apologize for a Real Mistake|اعتذر عن خطأ حقيقي|friends
+S: نسيت عيد ميلاد صديقك المقرب، ثم عرفت أنه انتظرك في المطعم.
+R: You are the friend who waited for an hour in a restaurant. You are hurt but polite. Accept the apology only if the person doesn't make excuses.
+Q: Hi. I didn't think you'd call. | مرحبًا. لم أظن أنك ستتصل.
+N: اعترف بالخطأ دون أعذار.
+N: أظهر أنك تفهم شعوره.
+N: اقترح كيف تصلحه.
+*There's no excuse|لا عذر لي
+*You must have felt|لا بد أنك شعرت
+*I should have|كان ينبغي أن
+*Let me make it up to you|دعني أعوضك
+M: I forgot your birthday, and I found out that you waited for me. There's no excuse. | نسيت عيد ميلادك وعرفت أنك انتظرتني. لا عذر لي.
+M: You must have felt terrible, sitting there and looking at the door. | لا بد أنك شعرت شعورًا فظيعًا وأنت جالس تنظر إلى الباب.
+M: I should have written it down, and I should have answered my phone. | كان ينبغي أن أكتبه، وكان ينبغي أن أرد على هاتفي.
+M: I can't give you that evening back, but let me make it up to you. | لا أستطيع أن أعيد إليك ذلك المساء، لكن دعني أعوضك.
+M: Same restaurant, any day you choose, and I'll be there an hour early. | المطعم نفسه، في أي يوم تختاره، وسأكون هناك قبل الموعد بساعة.
+@m-b1-04|B1|Rent a Room|استأجر غرفة|home
+S: تشاهد غرفة للإيجار، والإعلان لم يذكر كل شيء.
+R: You are renting out a room. Bills are not included, and there is a cat. Mention these only if the person asks.
+Q: So this is the room. What do you think? | هذه هي الغرفة. ما رأيك؟
+N: اسأل ثلاثة أسئلة مهمة عن التكلفة والقواعد.
+N: اذكر شيئًا عن نفسك يطمئن صاحب البيت.
+N: قل متى سترد.
+*Does the rent include|هل يشمل الإيجار
+*Is there anything I should know|هل هناك ما ينبغي أن أعرفه
+*I usually|أنا عادة
+*I'll let you know|سأخبرك
+M: It's lovely, and it's quieter than I expected. | إنها جميلة، وأهدأ مما توقعت.
+M: Does the rent include water and electricity? No? About how much are they in winter? | هل يشمل الإيجار الماء والكهرباء؟ لا؟ كم يبلغان تقريبًا في الشتاء؟
+M: Is there anything I should know about the house, like pets or rules for guests? | هل هناك ما ينبغي أن أعرفه عن البيت، كالحيوانات أو قواعد الضيوف؟
+M: A cat is fine. I usually work from home, so she'd have company. | القطة لا بأس بها. أنا عادة أعمل من البيت، فستجد من يؤنسها.
+M: I have one more room to see. I'll let you know by noon tomorrow. | عندي غرفة أخرى أراها. سأخبرك قبل ظهر الغد.
+@m-b1-05|B1|Give Bad News Gently|انقل خبرًا سيئًا بلطف|work
+S: زميلتك عملت شهرًا على فكرة، والمدير قرر أن يوقفها. طلب منك أن تخبرها.
+R: You are the colleague. You worked on the idea for a month. Ask why, and then ask if any of the work can be saved.
+Q: You look serious. Is it about my project? | تبدو جادًا. هل الأمر عن مشروعي؟
+N: قل الخبر بوضوح ومبكرًا.
+N: اذكر السبب الحقيقي دون لوم.
+N: اذكر ما سيبقى من عملها.
+*I'm afraid|يؤسفني أن
+*The reason is|السبب هو
+*It isn't because of|ليس بسبب
+*What we can keep is|ما نستطيع أن نحتفظ به هو
+M: Yes, it is, and I'm afraid it isn't good news. They've decided to stop it. | نعم، ويؤسفني أن الخبر ليس جيدًا. قرروا إيقافه.
+M: I wanted you to hear it from me and not in the meeting. | أردت أن تسمعيه مني لا في الاجتماع.
+M: The reason is money. The budget was cut last night. It isn't because of your work. | السبب هو المال. خُفضت الميزانية ليلة أمس. ليس بسبب عملك.
+M: What we can keep is your list of customers. The sales team asked for it already. | ما نستطيع أن نحتفظ به هو قائمة العملاء. طلبها فريق المبيعات من قبل.
+M: Take a break if you need one. I'll answer the emails this morning. | خذي استراحة إن احتجتِ. سأرد أنا على الرسائل هذا الصباح.
+@m-b1-06|B1|Recommend a Book or Film|رشّح كتابًا أو فيلمًا|stories
+S: صديقك مريض في البيت ويريد شيئًا يقرؤه أو يستمع إليه.
+R: You are at home with a cold. You don't like sad stories. Ask if the ending is happy, and refuse the first idea.
+Q: I'm so bored. What should I read? Nothing sad! | أشعر بملل شديد. ماذا أقرأ؟ لا شيء حزين!
+N: عرّف بالقصة دون أن تكشف نهايتها.
+N: قل ما الذي أعجبك فيها.
+N: إن رفض فاقترح شيئًا آخر يناسبه أكثر.
+*It's about|تدور حول
+*without giving away the ending|دون أن أكشف النهاية
+*What I loved was|ما أحببته هو
+*If you'd rather have|إن كنت تفضل
+M: Try one about a man who inherits a lighthouse and doesn't know how it works. | جرّب قصة عن رجل يرث منارة ولا يعرف كيف تعمل.
+M: It's about the people who turn up at his door, one each night. | تدور حول الناس الذين يظهرون عند بابه، واحد كل ليلة.
+M: I can say this without giving away the ending: you'll laugh. | أستطيع أن أقول هذا دون أن أكشف النهاية: ستضحك.
+M: What I loved was the way they talk. Nobody finishes a sentence. | ما أحببته هو طريقة كلامهم. لا أحد يكمل جملة.
+M: If you'd rather have something short, there's a book of letters between two gardeners. | إن كنت تفضل شيئًا قصيرًا فهناك كتاب رسائل بين بستانيين.
+@m-b1-07|B1|Explain a Rule You Follow|اشرح عادة أو قاعدة تتبعها|meeting people
+S: زميل من بلد آخر يسألك باحترام عن عادة في ثقافتك، ككرم الضيافة أو الصيام.
+R: You are a coworker from another country. You are respectful but you have a wrong idea about the custom. Ask one honest question.
+Q: Can I ask you something? Why do you always offer coffee three times? | هل لي بسؤال؟ لماذا تعرضون القهوة ثلاث مرات دائمًا؟
+N: اشرح العادة ومعناها.
+N: صحح الفكرة الخاطئة بلطف.
+N: ادعه ليجربها أو يسأل أكثر.
+*It's a way of|إنها طريقة لـ
+*People often think|يظن الناس غالبًا
+*In fact|في الحقيقة
+*You're welcome to|أهلًا بك أن
+M: Good question. It's a way of saying that you're really welcome. | سؤال جيد. إنها طريقة للقول إنك مرحب بك حقًا.
+M: The first time, a guest often says no to be polite, so we ask again. | في المرة الأولى يعتذر الضيف غالبًا تأدبًا، فنسأل مرة أخرى.
+M: People often think that we're not listening. | يظن الناس غالبًا أننا لا نستمع.
+M: In fact, after the third no, we stop. If you shake your cup a little, that means "enough." | في الحقيقة، بعد الرفض الثالث نتوقف. وإن هززت فنجانك قليلًا فمعناه «يكفي».
+M: You're welcome to come on Friday and practice. | أهلًا بك أن تأتي يوم الجمعة وتتدرب.
+@m-b1-08|B1|Return to the Point|أعد الحديث إلى موضوعه|work
+S: اجتماع من عشرين دقيقة، وزميلك يتكلم عن قطته منذ خمس دقائق.
+R: You are a friendly colleague who loves telling long stories about a cat called Pickle. Go off topic twice. Agree when you're brought back politely.
+Q: And then Pickle jumped straight into the soup! | ثم قفزت بيكل مباشرة في الحساء!
+N: علّق بلطف على القصة.
+N: أعد الحديث إلى الموضوع.
+N: اتفقا على خطوة ومن يقوم بها.
+*That reminds me|هذا يذكرني
+*Before we run out of time|قبل أن ينتهي الوقت
+*Can we go back to|هل نعود إلى
+*Who's going to|من الذي س
+M: Poor soup! That reminds me, let's have lunch after this, and I'll hear the rest. | يا للحساء المسكين! هذا يذكرني: لنتناول الغداء بعد هذا وأسمع البقية.
+M: Before we run out of time, can we go back to the delivery dates? | قبل أن ينتهي الوقت، هل نعود إلى مواعيد التسليم؟
+M: We've got ten minutes, and there are two dates to choose from. | بقيت عشر دقائق، وأمامنا موعدان نختار بينهما.
+M: I'd go for the second one, because the warehouse is closed on the first. | أميل إلى الثاني لأن المستودع مغلق في الأول.
+M: Who's going to tell the customer? I can, if you send me her number. | من الذي سيخبر الزبونة؟ أستطيع أنا إن أرسلت لي رقمها.
+@m-b1-09|B1|Describe Something Without Its Name|صف شيئًا لا تعرف اسمه|shopping
+S: تحتاج إلى أداة من متجر العدد، ولا تعرف اسمها بالإنجليزية.
+R: You work in a hardware store. Guess wrong twice before you guess right. Offer two sizes at the end.
+Q: What are you looking for today? | عمّ تبحث اليوم؟
+N: صف شكلها ومادتها.
+N: قل فيمَ تُستعمل.
+N: صحح التخمين الخاطئ وأضف تفصيلًا.
+*I don't know the word, but|لا أعرف الكلمة، لكن
+*It's made of|مصنوعة من
+*You use it to|تستعملها لـ
+*Not that one|ليست هذه
+M: I don't know the word, but it's a small metal thing with a ring at one end. | لا أعرف الكلمة، لكنها شيء معدني صغير في أحد طرفيه حلقة.
+M: It's made of steel, and it's shaped like a screw. | مصنوعة من الفولاذ، وشكلها كالبرغي.
+M: You use it to hang something heavy from the ceiling, like a plant. | تستعملها لتعلق شيئًا ثقيلًا في السقف، كنبتة.
+M: Not that one. That's a hook. It's open, and mine is closed, like a circle. | ليست هذه. هذا خطاف مفتوح، والتي أريدها مغلقة كالدائرة.
+M: Yes, that's it! What do you call it in English? | نعم، هذه هي! ماذا تسمونها بالإنجليزية؟
+@m-b1-10|B1|Ask a Teacher for Help|اطلب مساعدة من معلمك|study
+S: رسبت في اختبار الكتابة، وتريد أن تعرف كيف تتحسن خلال شهر.
+R: You are a writing teacher. You think the student writes well but never plans. Give the advice only when the student asks a specific question.
+Q: You wanted to see me about your test? | أردت أن تراني بشأن اختبارك؟
+N: قل ماذا لم تفهم في النتيجة.
+N: اسأل سؤالًا محددًا لا عامًا.
+N: اتفق على خطة وموعد متابعة.
+*I'm not sure why|لست متأكدًا لماذا
+*What exactly|ما الذي بالضبط
+*If I|إذا
+*Could we check again|هل نراجع مرة أخرى
+M: Yes, thank you. I'm not sure why I lost so many points. I made few grammar mistakes. | نعم، شكرًا. لست متأكدًا لماذا خسرت هذا العدد من الدرجات. أخطائي النحوية قليلة.
+M: What exactly was missing in the second essay? | ما الذي كان ينقص بالضبط في المقال الثاني؟
+M: So the ideas were good, but nobody could follow them. That makes sense. | إذن كانت الأفكار جيدة لكن لا أحد يستطيع تتبعها. هذا منطقي.
+M: If I write a plan of five lines before each essay, would that be enough? | إذا كتبت خطة من خمسة أسطر قبل كل مقال، فهل يكفي ذلك؟
+M: Great. Could we check again in two weeks, with a new text? | رائع. هل نراجع مرة أخرى بعد أسبوعين بنص جديد؟
+@m-b1-11|B1|Stand Up for Someone|دافع عن شخص أمام الناس|friends
+S: في مطعم، يكلم النادل صديقك الكفيف عن طريقك ويسألك أنت: ماذا يريد أن يأكل؟
+R: You are a waiter. You are not rude, just unsure. You speak to the learner and not to their blind friend. Change when you are told politely.
+Q: And what would your friend like to eat? | وماذا يحب صديقك أن يأكل؟
+N: وجّه الكلام إلى صديقك بلطف.
+N: اشرح للنادل دون إحراج.
+N: اطلب ما يساعد فعلًا، كقراءة القائمة.
+*You can ask him|يمكنك أن تسأله
+*He'll tell you|سيخبرك
+*Could you read|هل تقرأ
+*Thanks for|شكرًا على
+M: You can ask him directly. He'll tell you, and he's much fussier than I am. | يمكنك أن تسأله مباشرة. سيخبرك، وهو أدق مني بكثير في الاختيار.
+M: Don't worry, it happens a lot. | لا تقلق، هذا يحدث كثيرًا.
+M: Could you read us today's specials? The menu is only in print. | هل تقرأ لنا أطباق اليوم؟ القائمة مطبوعة فقط.
+M: Adam, did you hear that? There's fish, and there's the pasta you like. | آدم، هل سمعت؟ يوجد سمك، وتوجد المعكرونة التي تحبها.
+M: Thanks for asking about the plates. Just say where you put them down. | شكرًا على سؤالك عن الأطباق. قل فقط أين تضعها.
+@m-b1-12|B1|Plan a Trip on a Budget|خطط لرحلة بميزانية محدودة|travel
+S: ثلاثة أصدقاء يريدون السفر أربعة أيام، والمال قليل، وكل واحد يريد شيئًا مختلفًا.
+R: You are a friend who wants the beach. Another friend, Dana, wants museums. You have three hundred dollars each. Disagree at first.
+Q: The beach! Four days of doing nothing. Agreed? | الشاطئ! أربعة أيام بلا أي عمل. اتفقنا؟
+N: اذكر ما يريده كل واحد والميزانية.
+N: اقترح حلًا يجمع بين الرغبات.
+N: وزع المهام.
+*The thing is|المسألة هي
+*Why don't we|لماذا لا
+*That leaves us|يبقى لنا
+*I'll book|سأحجز
+M: I'd love that. The thing is, Dana wants museums, and we've got three hundred each. | أحب ذلك. المسألة هي أن دانا تريد متاحف، ومع كل منا ثلاثمئة.
+M: Why don't we choose a city by the sea? Two days each. | لماذا لا نختار مدينة على البحر؟ يومان لكل رغبة.
+M: The night bus costs forty, so that leaves us enough for a proper dinner. | حافلة الليل بأربعين، وهكذا يبقى لنا ما يكفي لعشاء محترم.
+M: I'll book the bus if you find us a place to stay near the beach. | سأحجز الحافلة إن وجدت لنا سكنًا قرب الشاطئ.
+M: And Dana can choose one museum. One! | وتستطيع دانا أن تختار متحفًا واحدًا. واحدًا!
+@m-b1-13|B1|Talk to the Bank|كلم البنك|services
+S: خُصم من حسابك مبلغ مرتين لعملية واحدة.
+R: You work in a bank. First ask security questions, but never ask for a password. One payment is still "pending" and will disappear in three days.
+Q: Good morning. Before we start, can you confirm your full name? | صباح الخير. قبل أن نبدأ، هل تؤكد لي اسمك الكامل؟
+N: اشرح العملية بالمبلغ والتاريخ.
+N: اسأل عن معنى أي كلمة لا تعرفها.
+N: تأكد مما سيحدث وماذا تفعل إن لم يحدث.
+*I was charged twice|خُصم مني مرتين
+*What does … mean?|ما معنى …؟
+*Just to be sure|للتأكد فقط
+*Can I have a reference number?|هل تعطيني رقمًا مرجعيًا؟
+M: It's Huda Karim. I was charged twice for the same train ticket. | هدى كريم. خُصم مني مرتين ثمن تذكرة القطار نفسها.
+M: It was sixty-two dollars, on the ninth, both at eleven in the morning. | كان المبلغ اثنين وستين دولارًا، في التاسع، وكلاهما في الحادية عشرة صباحًا.
+M: Sorry, I don't know that word. Does "pending" mean that it isn't finished yet? | عفوًا، لا أعرف هذه الكلمة. هل تعني pending أنها لم تكتمل بعد؟
+M: Just to be sure: one of them will disappear by Friday, and I don't have to do anything. | للتأكد فقط: ستختفي إحداهما قبل الجمعة، وليس عليّ أن أفعل شيئًا.
+M: Can I have a reference number, in case it's still there on Saturday? | هل تعطيني رقمًا مرجعيًا، تحسبًا لبقائها يوم السبت؟
+@m-b1-14|B1|Give Your Opinion on a Plan|أبدِ رأيك في خطة|home
+S: بلديتك تريد أن تحوّل موقف السيارات إلى حديقة، وتسألك مذيعة في الشارع.
+R: You are a radio reporter in the street. Ask for the person's opinion, then give one strong argument from the other side.
+Q: Hi, we're live! A park instead of a parking lot: yes or no? | مرحبًا، نحن على الهواء! حديقة بدل موقف السيارات: نعم أم لا؟
+N: قل رأيك وسببًا واحدًا قويًا.
+N: اعترف بمشكلة حقيقية في رأيك.
+N: رد على الرأي المخالف باقتراح.
+*I'm in favor of it|أنا أؤيده
+*Mainly because|والسبب الأساسي أن
+*I do see the problem|أدرك المشكلة فعلًا
+*Maybe they could|ربما يستطيعون
+M: Yes. I'm in favor of it, mainly because there's nowhere to sit in this part of town. | نعم. أنا أؤيده، والسبب الأساسي أن لا مكان للجلوس في هذا الجزء من المدينة.
+M: In summer the ground is so hot that you can feel it through your shoes. | في الصيف تكون الأرض ساخنة إلى حد أنك تشعر بها عبر حذائك.
+M: I do see the problem for the shops. People need to carry heavy things. | أدرك المشكلة فعلًا بالنسبة إلى المتاجر. يحتاج الناس إلى حمل أشياء ثقيلة.
+M: Maybe they could keep ten places for loading and for disabled drivers, and plant the rest. | ربما يستطيعون إبقاء عشرة أماكن للتحميل وللسائقين ذوي الإعاقة، وزراعة الباقي.
+@m-b1-15|B1|Calm a Nervous Friend|هدّئ صديقًا متوترًا|friends
+S: صديقتك عندها مقابلة عمل بعد ساعة، وتتصل بك وهي ترتجف.
+R: You have a job interview in one hour. You are sure that you will forget everything. Slowly become calmer if the person asks good questions.
+Q: I can't do this. I've forgotten everything! | لا أستطيع. نسيت كل شيء!
+N: اعترف بخوفها، ولا تقل «لا تقلقي» فقط.
+N: اسألها سؤالًا يذكرها بقوتها.
+N: أعطها شيئًا واحدًا عمليًا تفعله الآن.
+*Of course you're nervous|طبيعي أن تكوني متوترة
+*Tell me about|حدثيني عن
+*You just|لقد … للتو
+*Here's what|إليك ما
+M: Of course you're nervous. It matters to you. | طبيعي أن تكوني متوترة. الأمر مهم لك.
+M: Tell me about the customer who came back to thank you. What did you do for him? | حدثيني عن الزبون الذي عاد ليشكرك. ماذا فعلتِ له؟
+M: You see? You just answered their first question, and you didn't stop once. | أرأيتِ؟ لقد أجبتِ للتو عن سؤالهم الأول، ولم تتوقفي مرة.
+M: Here's what I'd do: get off one stop early and walk. Breathe out longer than you breathe in. | إليك ما كنت سأفعله: انزلي قبل المحطة بواحدة وامشي. واجعلي الزفير أطول من الشهيق.
+M: And call me the second you come out. | واتصلي بي لحظة خروجك.
+@m-b1-16|B1|Teach Someone a Skill|علّم شخصًا مهارة|study
+S: جارك الكبير في السن يريد أن يرسل رسالة صوتية لحفيدته لأول مرة.
+R: You are an elderly neighbor with your first smartphone. You press things too early. Ask "Did I break it?" once.
+Q: My granddaughter says I can send her my voice. How? | تقول حفيدتي إنني أستطيع أن أرسل إليها صوتي. كيف؟
+N: قسّم المهمة خطوات قصيرة.
+N: تأكد من كل خطوة قبل التالية.
+N: طمئنه حين يخطئ ودعه يعيد وحده.
+*One thing at a time|خطوة خطوة
+*Can you feel|هل تشعر بـ
+*Nothing's broken|لم ينكسر شيء
+*Now you try|جرّب أنت الآن
+M: It's easier than it sounds. One thing at a time. | إنه أسهل مما يبدو. خطوة خطوة.
+M: First, open the message from her. Good. Now hold your finger on the microphone, and don't let go. | أولًا، افتح رسالتها. جيد. الآن ضع إصبعك على الميكروفون ولا ترفعه.
+M: Can you feel it buzz? That means it's listening. | هل تشعر بالاهتزاز؟ هذا يعني أنه يستمع.
+M: You let go early, so it sent half a word. Nothing's broken. She'll laugh. | رفعت إصبعك مبكرًا فأرسل نصف كلمة. لم ينكسر شيء. ستضحك.
+M: Now you try, and I won't touch anything. | جرّب أنت الآن، ولن ألمس شيئًا.
+@m-b1-17|B1|Describe an Accident You Saw|صف حادثًا شهدته|services
+S: رأيت أو سمعت دراجة تصطدم بباب سيارة، والشرطية تأخذ أقوال الشهود.
+R: You are a police officer taking notes. Ask what the person saw and what they only heard. Ask how sure they are about one detail.
+Q: You were here when it happened. What can you tell me? | كنت هنا حين حدث ذلك. ماذا تستطيع أن تخبرني؟
+N: حدد أين كنت وماذا كنت تفعل.
+N: احكِ بالترتيب وافصل ما رأيته عما سمعته.
+N: قل ما لست متأكدًا منه.
+*I was standing|كنت واقفًا
+*Just as|وفي اللحظة التي
+*I didn't see it, but I heard|لم أره، لكنني سمعت
+*I couldn't say for sure|لا أستطيع أن أجزم
+M: I was standing at the bus stop, about ten meters away. | كنت واقفًا عند موقف الحافلات، على بعد عشرة أمتار تقريبًا.
+M: Just as the bike passed, somebody opened the door of the parked car. | وفي اللحظة التي مرت فيها الدراجة فتح أحد باب السيارة الواقفة.
+M: I didn't see it, but I heard the bell first, twice, and then the crash. | لم أره، لكنني سمعت الجرس أولًا مرتين، ثم الاصطدام.
+M: So the cyclist did warn them. | إذن الدراج نبّههم فعلًا.
+M: How fast was he going? I couldn't say for sure. Not very fast, I think. | كم كانت سرعته؟ لا أستطيع أن أجزم. لم تكن كبيرة فيما أظن.
+@m-b1-18|B1|Negotiate a Shared Chore|اتفق على قسمة العمل في البيت|home
+S: زميلك في السكن لا يغسل الصحون أبدًا، ويقول إنه يطبخ كثيرًا.
+R: You are a roommate. You cook every night and think that is enough. You hate washing pans but you don't mind cleaning floors.
+Q: What? I cooked again tonight! | ماذا؟ لقد طبخت الليلة أيضًا!
+N: قدّر ما يفعله ثم قل ما يزعجك.
+N: اسأل عما يكرهه وما لا يمانع فيه.
+N: اتفقا على قسمة واضحة مع تجربة لمدة.
+*I know you|أعرف أنك
+*What bothers me is|ما يزعجني هو
+*Which would you rather|أيهما تفضل
+*Let's try it for|لنجربه لمدة
+M: You did, and it was great. I know you cook more than I do. | نعم، وكان رائعًا. أعرف أنك تطبخ أكثر مني.
+M: What bothers me is finding four pans in the sink every morning. | ما يزعجني هو أن أجد أربع مقالٍ في المغسلة كل صباح.
+M: Which would you rather do, the pans or the floors? | أيهما تفضل: المقالي أم الأرضيات؟
+M: Floors? Seriously? Done. I'll wash, you sweep, and nobody complains. | الأرضيات؟ حقًا؟ اتفقنا. أنا أغسل وأنت تكنس ولا يشتكي أحد.
+M: Let's try it for two weeks and talk again. | لنجربه لمدة أسبوعين ثم نتكلم مرة أخرى.
+@m-b1-19|B1|Tell a Story from Childhood|احكِ ذكرى من طفولتك|stories
+S: تجلس مع أصدقاء حول الشاي، والموضوع: أول مرة كذبت فيها.
+R: You are a friend drinking tea. Ask what the parents did when they found out. Share a tiny lie of your own.
+Q: What was the first lie you ever told? | ما أول كذبة قلتها في حياتك؟
+N: صف نفسك والمكان في ذلك العمر.
+N: ابنِ القصة حتى لحظة الذروة.
+N: اختم بما تشعر به اليوم حيالها.
+*I must have been|لا بد أن عمري كان
+*I used to|كنت معتادًا أن
+*The worst part was|أسوأ ما في الأمر
+*To this day|إلى يومنا هذا
+M: I must have been six. I used to feed my vegetables to the neighbor's goat. | لا بد أن عمري كان ست سنوات. كنت معتادًا أن أطعم خضراواتي لعنزة الجيران.
+M: Every evening I told my mother that I'd finished, and she gave me a piece of candy. | كل مساء أقول لأمي إنني أنهيتها، فتعطيني حلوى.
+M: Then the goat got used to it, and one night it came to the kitchen door and shouted. | ثم اعتادت العنزة ذلك، وذات ليلة جاءت إلى باب المطبخ وصاحت.
+M: The worst part was that my father understood immediately. | أسوأ ما في الأمر أن أبي فهم فورًا.
+M: To this day, when somebody says "I've finished," he makes the noise of a goat. | إلى يومنا هذا، حين يقول أحد «انتهيت»، يقلد أبي صوت العنزة.
+@m-b1-20|B1|Interrupt Politely|قاطع بأدب|work
+S: زميلك يشرح شيئًا بسرعة على الهاتف، وضاع منك الكلام بعد الجملة الثانية.
+R: You explain a new payment system, quickly and with many numbers. Slow down only when the person stops you. Say one wrong number by mistake, and correct it if the person checks.
+Q: So it's really simple: code four, then the second menu, then nine-one-seven, and you're done! | الأمر بسيط جدًا: الرمز أربعة ثم القائمة الثانية ثم تسعة واحد سبعة وانتهيت!
+N: أوقف المتكلم بلطف.
+N: قل آخر شيء فهمته.
+N: أعد الخطوات لتتأكد.
+*Sorry to stop you|آسف على إيقافك
+*I got as far as|وصلت إلى
+*Could you slow down|هل تبطئ
+*So, if I've understood|إذن، إن كنت قد فهمت
+M: Sorry to stop you. I got as far as the second menu. | آسف على إيقافك. وصلت إلى القائمة الثانية.
+M: Could you slow down a little? I'm typing while you talk. | هل تبطئ قليلًا؟ أنا أكتب وأنت تتكلم.
+M: And after that, was it nine-one-seven or nine-seven-one? | وبعد ذلك، هل كانت تسعة واحد سبعة أم تسعة سبعة واحد؟
+M: So, if I've understood: code four, second menu, nine-one-seven, and then I wait for the beep. | إذن، إن كنت قد فهمت: الرمز أربعة، القائمة الثانية، تسعة واحد سبعة، ثم أنتظر الصفير.
+M: Great. I'll try it now, while you're still on the line. | رائع. سأجربه الآن وأنت ما زلت على الخط.
+@m-b1-21|B1|Return After a Long Break|عد إلى نادٍ بعد انقطاع|meeting people
+S: انقطعت عن نادي الكتاب سبعة أشهر، ودخلت القاعة الآن، والكل ينظر إليك.
+R: You lead a book club. You are happy but surprised. Ask what kept the person away, and don't push if they don't want to say.
+Q: Well, look who's here! We thought you'd moved to the moon. | انظروا من هنا! ظننا أنك انتقلت إلى القمر.
+N: رد على المزحة بخفة.
+N: قل سبب الغياب بالقدر الذي يريحك.
+N: اسأل عما فاتك وكيف تلحق.
+*It feels good to|من الجميل أن
+*I had a lot going on|كانت عندي أمور كثيرة
+*What have I missed?|ماذا فاتني؟
+*Where are you up to|إلى أين وصلتم
+M: The rent on the moon was too high. It feels good to be back. | كان الإيجار على القمر مرتفعًا جدًا. من الجميل أن أعود.
+M: I had a lot going on at home. It's better now, thank you. | كانت عندي أمور كثيرة في البيت. الوضع أفضل الآن، شكرًا.
+M: What have I missed? Please say you didn't read the long one without me. | ماذا فاتني؟ قولوا من فضلكم إنكم لم تقرؤوا الكتاب الطويل دوني.
+M: Where are you up to in this one? I can read three chapters by Tuesday. | إلى أين وصلتم في هذا؟ أستطيع أن أقرأ ثلاثة فصول قبل الثلاثاء.
+@m-b1-22|B1|Explain Why You're Late with Work|اشرح تأخر عملك|work
+S: عدت بأن تسلّم الترجمة اليوم، وأنجزت نصفها فقط.
+R: You are a client who needs a translation by tonight. You are worried. Ask which half is finished, because you only need the first part tonight.
+Q: Hi! I'm just waiting for the translation. Is it ready? | مرحبًا! أنا أنتظر الترجمة. هل هي جاهزة؟
+N: قل الوضع الحقيقي في أول جملة.
+N: اذكر السبب باختصار.
+N: اعرض خيارين وموعدًا مؤكدًا.
+*I'm about halfway through|وصلت إلى النصف تقريبًا
+*It took longer than|استغرق أطول مما
+*I can either|أستطيع إما أن
+*You'll have it by|ستصلك قبل
+M: Not yet. I'm about halfway through, and I should have told you this morning. | ليس بعد. وصلت إلى النصف تقريبًا، وكان ينبغي أن أخبرك هذا الصباح.
+M: It took longer than I expected, because of the legal part. | استغرق أطول مما توقعت بسبب الجزء القانوني.
+M: I can either send you the first ten pages now or everything tomorrow at noon. | أستطيع إما أن أرسل إليك الصفحات العشر الأولى الآن أو كل شيء غدًا ظهرًا.
+M: You only need the first part tonight? That's a relief. It's already checked. | تحتاج إلى الجزء الأول فقط الليلة؟ يا للراحة. لقد راجعته من قبل.
+M: You'll have it by six, and the rest tomorrow. | ستصلك قبل السادسة، والباقي غدًا.

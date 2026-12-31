@@ -17,6 +17,12 @@ struct WritingCoachView: View {
 
     private let service = AIStudioService()
 
+    /// `startText` and `startTask` come from a writing lesson.
+    init(startText: String = "", startTask: String = "") {
+        _text = State(initialValue: startText)
+        _task = State(initialValue: startTask)
+    }
+
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {

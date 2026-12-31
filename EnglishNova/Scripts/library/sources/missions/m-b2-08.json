@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Persuade a Skeptic",
+  "titleAr": "أقنع متشككًا",
+  "area": "study",
+  "goals": [
+   "وافقه على ما هو صحيح في كلامه.",
+   "اربط الفائدة بشيء يهمه هو.",
+   "اقترح تجربة صغيرة لها نهاية."
+  ],
+  "phrases": [
+   {
+    "en": "You're right that",
+    "ar": "أنت محق في أن"
+   },
+   {
+    "en": "You wouldn't need to",
+    "ar": "لن تحتاج إلى أن"
+   },
+   {
+    "en": "Think of",
+    "ar": "فكّر في"
+   },
+   {
+    "en": "What have you got to lose",
+    "ar": "ماذا ستخسر"
+   }
+  ],
+  "model": [
+   {
+    "en": "You're right that children pick up the accent more easily. I'll give you that.",
+    "ar": "أنت محق في أن الأطفال يلتقطون اللكنة بسهولة أكبر. أسلّم لك بهذا."
+   },
+   {
+    "en": "But you wouldn't need to sound like a native. You'd need to talk to your son's in-laws.",
+    "ar": "لكنك لن تحتاج إلى أن تتكلم كأهل اللغة، بل إلى أن تكلم أهل زوجة ابنك."
+   },
+   {
+    "en": "Think of the wedding. You smiled for six hours because you couldn't ask one question.",
+    "ar": "فكّر في الزفاف. ابتسمت ست ساعات لأنك لم تستطع أن تسأل سؤالًا واحدًا."
+   },
+   {
+    "en": "Twenty minutes in the car, for thirty days. Then you can stop, and I won't mention it again.",
+    "ar": "عشرون دقيقة في السيارة لثلاثين يومًا. ثم يمكنك أن تتوقف، ولن أذكر الأمر مرة أخرى."
+   },
+   {
+    "en": "What have you got to lose, apart from the traffic news?",
+    "ar": "ماذا ستخسر سوى أخبار الزحام؟"
+   }
+  ],
+  "situation": "أخوك يرى أن تعلم لغة بعد الأربعين مضيعة للوقت.",
+  "role": "You are a brother or sister who thinks that languages are only for children. You are busy, not lazy. Ask, \"What would I even use it for?\"",
+  "opening": {
+   "en": "Me, learn a language now? I'm forty-three. Be serious.",
+   "ar": "أنا أتعلم لغة الآن؟ عمري ثلاثة وأربعون. كن جادًا."
+  }
+ },
+ "log": []
+}

@@ -164,7 +164,8 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "Little ____ they know that the cameras were on.",
     "answers": [
-     "did"
+     "did",
+     "do"
     ],
     "why": "تعبير ثابت: ما كانوا يعلمون."
    },

@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Tell a Story from Childhood",
+  "titleAr": "احكِ ذكرى من طفولتك",
+  "area": "stories",
+  "goals": [
+   "صف نفسك والمكان في ذلك العمر.",
+   "ابنِ القصة حتى لحظة الذروة.",
+   "اختم بما تشعر به اليوم حيالها."
+  ],
+  "phrases": [
+   {
+    "en": "I must have been",
+    "ar": "لا بد أن عمري كان"
+   },
+   {
+    "en": "I used to",
+    "ar": "كنت معتادًا أن"
+   },
+   {
+    "en": "The worst part was",
+    "ar": "أسوأ ما في الأمر"
+   },
+   {
+    "en": "To this day",
+    "ar": "إلى يومنا هذا"
+   }
+  ],
+  "model": [
+   {
+    "en": "I must have been six. I used to feed my vegetables to the neighbor's goat.",
+    "ar": "لا بد أن عمري كان ست سنوات. كنت معتادًا أن أطعم خضراواتي لعنزة الجيران."
+   },
+   {
+    "en": "Every evening I told my mother that I'd finished, and she gave me a piece of candy.",
+    "ar": "كل مساء أقول لأمي إنني أنهيتها، فتعطيني حلوى."
+   },
+   {
+    "en": "Then the goat got used to it, and one night it came to the kitchen door and shouted.",
+    "ar": "ثم اعتادت العنزة ذلك، وذات ليلة جاءت إلى باب المطبخ وصاحت."
+   },
+   {
+    "en": "The worst part was that my father understood immediately.",
+    "ar": "أسوأ ما في الأمر أن أبي فهم فورًا."
+   },
+   {
+    "en": "To this day, when somebody says \"I've finished,\" he makes the noise of a goat.",
+    "ar": "إلى يومنا هذا، حين يقول أحد «انتهيت»، يقلد أبي صوت العنزة."
+   }
+  ],
+  "situation": "تجلس مع أصدقاء حول الشاي، والموضوع: أول مرة كذبت فيها.",
+  "role": "You are a friend drinking tea. Ask what the parents did when they found out. Share a tiny lie of your own.",
+  "opening": {
+   "en": "What was the first lie you ever told?",
+   "ar": "ما أول كذبة قلتها في حياتك؟"
+  }
+ },
+ "log": []
+}

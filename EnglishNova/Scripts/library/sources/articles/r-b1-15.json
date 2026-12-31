@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "What Your Handwriting Doesn't Say",
+  "titleAr": "ما لا يقوله خطك",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "You have probably seen a book or a website which explains that people with large handwriting love attention, and that people who press hard on the paper are full of anger. It is an attractive idea. Your secrets are in your shopping list!",
+    "ar": "لعلك رأيت كتابًا أو موقعًا يشرح أن أصحاب الخط الكبير يحبون الاهتمام، وأن من يضغط بقوة على الورق مليء بالغضب. فكرة جذابة: أسرارك في قائمة مشترياتك!"
+   },
+   {
+    "text": "Unfortunately, when researchers have tested it, the idea has not done well. In one kind of test, handwriting experts and ordinary people read the same texts and guess the character or the work success of the writers. The experts have generally not been better than the others. And when the texts tell a story about the writer's life, both groups guess better, which suggests that they are reading the words and not the letters.",
+    "ar": "للأسف، حين اختبر الباحثون الفكرة لم تنجح. في أحد أنواع الاختبار يقرأ خبراء الخط وأشخاص عاديون النصوص نفسها، ويخمنون شخصيات كاتبيها أو نجاحهم في العمل. ولم يكن الخبراء عمومًا أفضل من غيرهم. وحين يحكي النص قصة عن حياة الكاتب يتحسن تخمين الفريقين، وهذا يوحي بأنهم يقرؤون الكلمات لا الحروف."
+   },
+   {
+    "text": "Handwriting does tell us some things. A specialist can compare two signatures and say whether they were probably written by the same hand. A doctor may notice that a patient's writing is becoming smaller and more shaky. But these are questions about hands, not about souls.",
+    "ar": "يخبرنا الخط ببعض الأشياء فعلًا. يستطيع المختص أن يقارن توقيعين ويقول هل كتبتهما اليد نفسها على الأرجح. وقد يلاحظ الطبيب أن خط المريض يصغر ويرتجف. لكن هذه أسئلة عن الأيدي لا عن النفوس."
+   },
+   {
+    "text": "Why do we want to believe the rest? Perhaps because it feels like being read, carefully, by someone. If that is what you want, there is an older method. Write a letter and send it.",
+    "ar": "فلماذا نريد أن نصدق الباقي؟ ربما لأنه يشعرنا بأن أحدًا يقرؤنا بعناية. إن كان هذا ما تريده فهناك طريقة أقدم: اكتب رسالة وأرسلها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the writer's view?",
+    "choices": [
+     "Handwriting doesn't show character",
+     "Doctors shouldn't look at handwriting",
+     "Everyone should write by hand"
+    ],
+    "answer": "Handwriting doesn't show character",
+    "why": "لا يكشف الشخصية.",
+    "kind": "main"
+   },
+   {
+    "q": "Why did both groups guess better with life stories?",
+    "choices": [
+     "The words gave them information",
+     "The letters were larger",
+     "They knew the writers"
+    ],
+    "answer": "The words gave them information",
+    "why": "المعنى هو الدليل لا شكل الحروف.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Questions about hands, not about souls\" separates ____.",
+    "choices": [
+     "physical facts from character",
+     "men from women",
+     "writing from drawing"
+    ],
+    "answer": "physical facts from character",
+    "why": "حقيقة جسدية لا حكم على الشخصية.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Shaky\" writing is ____.",
+    "choices": [
+     "not steady",
+     "very fast",
+     "easy to read"
+    ],
+    "answer": "not steady",
+    "why": "مرتجف.",
+    "kind": "word"
+   },
+   {
+    "q": "The ending is ____.",
+    "choices": [
+     "warm advice",
+     "a scientific result",
+     "a complaint"
+    ],
+    "answer": "warm advice",
+    "why": "نصيحة دافئة.",
+    "kind": "tone"
+   }
+  ],
+  "words": [
+   {
+    "en": "attractive",
+    "ar": "جذاب"
+   },
+   {
+    "en": "ordinary people",
+    "ar": "أشخاص عاديون"
+   },
+   {
+    "en": "signatures",
+    "ar": "توقيعات"
+   },
+   {
+    "en": "compare",
+    "ar": "يقارن"
+   },
+   {
+    "en": "generally",
+    "ar": "عمومًا"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,230 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Idioms in their place",
+  "titleAr": "التعابير في مواضعها",
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "استبدل المعنى بتعبير فيه ice",
+    "given": "He told a joke so that everyone would relax.",
+    "answers": [
+     "He told a joke to break the ice."
+    ],
+    "why": "يكسر الجمود."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Let's not beat around the ____: we need money.",
+    "answers": [
+     "bush"
+    ],
+    "why": "لنتكلم مباشرة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التعبير",
+    "given": "It costs an arm and a foot.",
+    "answers": [
+     "It costs an arm and a leg."
+    ],
+    "why": "غالٍ جدًا."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق عن خطتك للترقية وأنت لا تريد أن تتكلم قبل أوانها",
+    "given": "",
+    "answers": [
+     "I don't want to jinx it.",
+     "Let's not count our chickens before they hatch.",
+     "I don't want to count my chickens before they hatch.",
+     "I don't want to say anything yet.",
+     "Let's wait and see.",
+     "I don't want to jinx it, so let's wait and see."
+    ],
+    "why": "لا نحتفل قبل الوقت."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل المعنى بتعبير فيه eye",
+    "given": "We don't agree about money.",
+    "answers": [
+     "We don't see eye to eye about money.",
+     "We don't see eye to eye on money."
+    ],
+    "why": "رأينا مختلف."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'll keep my ____ crossed for you.",
+    "answers": [
+     "fingers"
+    ],
+    "why": "أتمنى لك التوفيق."
+   },
+   {
+    "kind": "re",
+    "ask": "قل المعنى المباشر بلا تعبير",
+    "given": "She's sitting on the fence.",
+    "answers": [
+     "She hasn't decided.",
+     "She hasn't decided yet.",
+     "She can't decide.",
+     "She hasn't taken a side.",
+     "She has not decided yet.",
+     "She is undecided.",
+     "She's undecided."
+    ],
+    "why": "لم تتخذ موقفًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التعبير",
+    "given": "Don't put all your eggs in one box.",
+    "answers": [
+     "Don't put all your eggs in one basket."
+    ],
+    "why": "لا تراهن على شيء واحد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم بتعبير إنجليزي: ضربت عصفورين بحجر.",
+    "given": "",
+    "answers": [
+     "I killed two birds with one stone."
+    ],
+    "why": "تعبير متطابق في اللغتين."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "That's a different ____ of fish altogether.",
+    "answers": [
+     "kettle"
+    ],
+    "why": "أمر مختلف تمامًا."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل المعنى بتعبير فيه page",
+    "given": "Let's make sure we all understand the same thing.",
+    "answers": [
+     "Let's make sure we're all on the same page.",
+     "Let's make sure we are all on the same page.",
+     "Let's make sure that we're all on the same page."
+    ],
+    "why": "شائع في العمل."
+   },
+   {
+    "kind": "say",
+    "ask": "كشف زميلك المفاجأة أمام صاحبة الحفل. صف ما فعله بتعبير",
+    "given": "",
+    "answers": [
+     "He let the cat out of the bag.",
+     "He spilled the beans.",
+     "He's let the cat out of the bag.",
+     "You let the cat out of the bag.",
+     "You spilled the beans."
+    ],
+    "why": "أفشى السر."
+   },
+   {
+    "kind": "fix",
+    "ask": "هذا التعبير غير مناسب لرسالة تعزية. اكتبها بأسلوب لائق",
+    "given": "I'm sorry your grandfather kicked the bucket.",
+    "answers": [
+     "I'm sorry for the loss of your grandfather.",
+     "I'm so sorry for the loss of your grandfather.",
+     "I'm sorry for your loss.",
+     "I'm so sorry for your loss.",
+     "I'm very sorry for your loss.",
+     "I'm so sorry about your grandfather."
+    ],
+    "why": "kick the bucket ساخر."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We got off on the wrong ____, but now we're friends.",
+    "answers": [
+     "foot"
+    ],
+    "why": "بداية سيئة بيننا."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل المعنى بتعبير فيه rain",
+    "given": "I can't come tonight, but invite me another time.",
+    "answers": [
+     "Can I take a rain check?",
+     "I'll take a rain check.",
+     "I'll have to take a rain check.",
+     "I can't come tonight, but can I take a rain check?",
+     "Can I take a rain check on tonight?"
+    ],
+    "why": "تأجيل دعوة."
+   },
+   {
+    "kind": "re",
+    "ask": "قل المعنى المباشر بلا تعبير",
+    "given": "He finally bit the bullet and called her.",
+    "answers": [
+     "He finally called her, although it was hard.",
+     "He finally found the courage to call her.",
+     "He finally had the courage to call her.",
+     "He finally called her.",
+     "He finally got the courage to call her.",
+     "He finally forced himself to call her."
+    ],
+    "why": "واجه أمرًا يكرهه."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم بتعبير إنجليزي فيه tip: الكلمة على طرف لساني.",
+    "given": "",
+    "answers": [
+     "It's on the tip of my tongue.",
+     "The word is on the tip of my tongue.",
+     "The word's on the tip of my tongue."
+    ],
+    "why": "تعبير متطابق."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التعبير",
+    "given": "Speak about the devil! Here she is.",
+    "answers": [
+     "Speak of the devil! Here she is.",
+     "Talk of the devil! Here she is."
+    ],
+    "why": "يقال عند ظهور شخص كنا نتكلم عنه."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "After the scandal, he wanted to turn over a new ____.",
+    "answers": [
+     "leaf"
+    ],
+    "why": "يبدأ صفحة جديدة."
+   },
+   {
+    "kind": "say",
+    "ask": "طلب صديقك رأيك، وتشك في عرض مغرٍ جدًا. حذره بتعبير",
+    "given": "",
+    "answers": [
+     "It sounds too good to be true.",
+     "That sounds too good to be true.",
+     "I smell a rat.",
+     "There must be a catch.",
+     "There's got to be a catch.",
+     "It's too good to be true."
+    ],
+    "why": "catch شرط خفي."
+   }
+  ]
+ },
+ "log": []
+}

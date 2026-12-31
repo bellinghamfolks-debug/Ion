@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Return to the Point",
+  "titleAr": "أعد الحديث إلى موضوعه",
+  "area": "work",
+  "goals": [
+   "علّق بلطف على القصة.",
+   "أعد الحديث إلى الموضوع.",
+   "اتفقا على خطوة ومن يقوم بها."
+  ],
+  "phrases": [
+   {
+    "en": "That reminds me",
+    "ar": "هذا يذكرني"
+   },
+   {
+    "en": "Before we run out of time",
+    "ar": "قبل أن ينتهي الوقت"
+   },
+   {
+    "en": "Can we go back to",
+    "ar": "هل نعود إلى"
+   },
+   {
+    "en": "Who's going to",
+    "ar": "من الذي س"
+   }
+  ],
+  "model": [
+   {
+    "en": "Poor soup! That reminds me, let's have lunch after this, and I'll hear the rest.",
+    "ar": "يا للحساء المسكين! هذا يذكرني: لنتناول الغداء بعد هذا وأسمع البقية."
+   },
+   {
+    "en": "Before we run out of time, can we go back to the delivery dates?",
+    "ar": "قبل أن ينتهي الوقت، هل نعود إلى مواعيد التسليم؟"
+   },
+   {
+    "en": "We've got ten minutes, and there are two dates to choose from.",
+    "ar": "بقيت عشر دقائق، وأمامنا موعدان نختار بينهما."
+   },
+   {
+    "en": "I'd go for the second one, because the warehouse is closed on the first.",
+    "ar": "أميل إلى الثاني لأن المستودع مغلق في الأول."
+   },
+   {
+    "en": "Who's going to tell the customer? I can, if you send me her number.",
+    "ar": "من الذي سيخبر الزبونة؟ أستطيع أنا إن أرسلت لي رقمها."
+   }
+  ],
+  "situation": "اجتماع من عشرين دقيقة، وزميلك يتكلم عن قطته منذ خمس دقائق.",
+  "role": "You are a friendly colleague who loves telling long stories about a cat called Pickle. Go off topic twice. Agree when you're brought back politely.",
+  "opening": {
+   "en": "And then Pickle jumped straight into the soup!",
+   "ar": "ثم قفزت بيكل مباشرة في الحساء!"
+  }
+ },
+ "log": []
+}

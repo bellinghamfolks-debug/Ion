@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Explain a Decision You Regret",
+  "titleAr": "تكلم عن قرار ندمت عليه",
+  "area": "meeting people",
+  "goals": [
+   "اختر خطأ حقيقيًا له نتيجة.",
+   "اشرح لماذا بدا القرار صحيحًا وقتها.",
+   "قل ماذا تفعل اليوم بصورة مختلفة."
+  ],
+  "phrases": [
+   {
+    "en": "It seemed",
+    "ar": "بدا"
+   },
+   {
+    "en": "What I failed to",
+    "ar": "ما لم أفعله هو"
+   },
+   {
+    "en": "It cost us",
+    "ar": "كلّفنا"
+   },
+   {
+    "en": "Ever since, I've",
+    "ar": "ومنذ ذلك الحين وأنا"
+   }
+  ],
+  "model": [
+   {
+    "en": "I hired a friend. It seemed kind, and he was honestly good at the work.",
+    "ar": "وظفت صديقًا. بدا ذلك لطفًا، وكان بصدق جيدًا في العمل."
+   },
+   {
+    "en": "What I failed to do was tell the others that I knew him. They found out in a week.",
+    "ar": "ما لم أفعله هو أن أخبر الآخرين بأنني أعرفه. اكتشفوا ذلك في أسبوع."
+   },
+   {
+    "en": "After that, every time I praised him, it sounded like a favor.",
+    "ar": "بعد ذلك صار كل مدح مني له يبدو مجاملة."
+   },
+   {
+    "en": "It cost us a very good designer, who left, and in the end it cost me the friend.",
+    "ar": "كلّفنا ذلك مصممة ممتازة رحلت، وكلفني في النهاية الصديق."
+   },
+   {
+    "en": "Ever since, I've said the awkward thing on the first day. It takes one minute.",
+    "ar": "ومنذ ذلك الحين وأنا أقول الشيء المحرج في اليوم الأول. يستغرق دقيقة واحدة."
+   }
+  ],
+  "situation": "في مقابلة، يسألونك عن قرار سيئ اتخذته وماذا تعلمت منه.",
+  "role": "You are an interviewer. You don't like perfect answers. If the person gives a fake weakness, ask again. Ask what they do differently now.",
+  "opening": {
+   "en": "Tell me about a decision you got wrong. A real one, please.",
+   "ar": "حدثني عن قرار أخطأت فيه. قرار حقيقي من فضلك."
+  }
+ },
+ "log": []
+}

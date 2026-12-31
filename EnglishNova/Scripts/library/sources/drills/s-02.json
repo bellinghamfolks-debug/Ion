@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "P and B in the Same Sentence",
+  "titleAr": "الصوتان P و B في جملة واحدة",
+  "sentences": [
+   {
+    "en": "The baker put the bread on a big plate.",
+    "ar": "وضع الخباز الخبز في طبق كبير."
+   },
+   {
+    "en": "Is the bag in the back or on the park bench?",
+    "ar": "هل الحقيبة في الخلف أم على مقعد الحديقة؟"
+   },
+   {
+    "en": "Bill will pay the bill by post.",
+    "ar": "سيدفع بيل الفاتورة بالبريد."
+   },
+   {
+    "en": "The puppy is behind the piano.",
+    "ar": "الجرو خلف البيانو."
+   },
+   {
+    "en": "I bought a pair of brown boots and a purse.",
+    "ar": "اشتريت حذاء بنيًا طويلًا ومحفظة."
+   },
+   {
+    "en": "Please bring back my blue pencil.",
+    "ar": "أعد إليّ قلمي الأزرق من فضلك."
+   },
+   {
+    "en": "Both boxes are packed and paid for.",
+    "ar": "الصندوقان معبآن ومدفوع ثمنهما."
+   },
+   {
+    "en": "The bus stops beside the police station.",
+    "ar": "تقف الحافلة بجانب مركز الشرطة."
+   }
+  ],
+  "adviceAr": "انتقل بين النفخة والاهتزاز ببطء أولًا. إن بدت الكلمتان متشابهتين فبالغ في النفخة مع P."
+ },
+ "log": []
+}

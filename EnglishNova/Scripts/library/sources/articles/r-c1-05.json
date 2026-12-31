@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The Department of Good Intentions",
+  "titleAr": "قسم النوايا الحسنة",
+  "area": "work",
+  "paragraphs": [
+   {
+    "text": "From: Office of Internal Communications. To: All staff. Subject: Update to the update. Dear colleagues, You will remember that in March we wrote to announce a reduction in the number of announcements. We are delighted to report that this message was opened by 11 percent of you, a figure which exceeds all our previous figures combined.",
+    "ar": "من: مكتب الاتصال الداخلي. إلى: جميع الموظفين. الموضوع: تحديث على التحديث. الزملاء الأعزاء، تذكرون أننا كتبنا إليكم في مارس لنعلن تقليل عدد الإعلانات. يسرنا أن نفيدكم بأن 11 بالمئة منكم فتحوا تلك الرسالة، وهو رقم يفوق مجموع أرقامنا السابقة كلها."
+   },
+   {
+    "text": "Building on this success, we have formed a working group on brevity, whose members were chosen from every department so that nobody would feel left out. It has met fourteen times. Its interim report runs to sixty pages and will be summarized shortly in a longer document.",
+    "ar": "وبناءً على هذا النجاح شكّلنا فريق عمل للإيجاز، اختير أعضاؤه من كل الأقسام حتى لا يشعر أحد بأنه مستبعد. اجتمع أربع عشرة مرة. ويقع تقريره المرحلي في ستين صفحة، وسيُلخص قريبًا في وثيقة أطول."
+   },
+   {
+    "text": "Some of you have asked why the kitchen on the third floor has been closed since June. We hear you. We would like to thank you for your question, which has been logged, and to reassure you that a survey about surveys is now being prepared. In the meantime, staff who require water are encouraged to be resilient.",
+    "ar": "سأل بعضكم لماذا أُغلق مطبخ الطابق الثالث منذ يونيو. نحن نسمعكم. نود أن نشكركم على سؤالكم الذي سُجل، ونطمئنكم إلى أن استطلاعًا عن الاستطلاعات قيد الإعداد. وحتى ذلك الحين نشجع الموظفين الذين يحتاجون إلى الماء على التحلي بالصمود."
+   },
+   {
+    "text": "We are also excited to introduce Quiet Fridays, an initiative that emerged from your feedback that there are too many meetings. Every Friday from ten to twelve, all staff will gather in the main hall in order not to hold a meeting. Attendance is voluntary and will be recorded.",
+    "ar": "ويسعدنا أيضًا أن نقدم «الجمعة الهادئة»، وهي مبادرة نشأت من ملاحظتكم أن الاجتماعات كثيرة جدًا. كل يوم جمعة من العاشرة إلى الثانية عشرة يجتمع جميع الموظفين في القاعة الرئيسية لكي لا يعقدوا اجتماعًا. الحضور طوعي وسيُسجل."
+   },
+   {
+    "text": "Finally, a personal note. When I joined this department in 2009, a colleague on the point of retirement gave me a piece of advice that I have never forgotten and have never been permitted to follow. \"If you have something to say,\" she told me, \"walk over and say it. If you haven't, you're in the right office.\" I have thought of her often this week, while approving this message. Warm regards, G. Pell, Deputy Head (Acting)",
+    "ar": "وأخيرًا ملاحظة شخصية. حين التحقت بهذا القسم عام 2009 أعطتني زميلة على وشك التقاعد نصيحة لم أنسها قط ولم يُسمح لي قط أن أتبعها. قالت: «إن كان عندك ما تقوله فامشِ إلى صاحبه وقله. وإن لم يكن عندك فأنت في المكتب المناسب». فكرت فيها كثيرًا هذا الأسبوع وأنا أعتمد هذه الرسالة. مع أطيب التحيات، ج. بيل، نائب الرئيس بالإنابة."
+   },
+   {
+    "text": "P.S. The kitchen will reopen on Monday. A pipe burst. I went up and looked.",
+    "ar": "ملحوظة: سيُعاد افتتاح المطبخ يوم الاثنين. انفجر أنبوب. صعدت بنفسي ونظرت."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The message as a whole is best described as ____.",
+    "choices": [
+     "satirical",
+     "threatening",
+     "sentimental"
+    ],
+    "answer": "satirical",
+    "why": "سخرية من لغة المؤسسات.",
+    "kind": "tone"
+   },
+   {
+    "q": "What is the joke in \"Attendance is voluntary and will be recorded\"?",
+    "choices": [
+     "It isn't voluntary at all",
+     "Nobody is able to write",
+     "The hall has no microphone"
+    ],
+    "answer": "It isn't voluntary at all",
+    "why": "التسجيل ينفي أنها طوعية.",
+    "kind": "infer"
+   },
+   {
+    "q": "How does the P.S. differ from the rest?",
+    "choices": [
+     "It gives a fact plainly",
+     "It thanks the readers again",
+     "It is longer and more formal"
+    ],
+    "answer": "It gives a fact plainly",
+    "why": "حقيقة صريحة بعد أن ذهب بنفسه.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does \"encouraged to be resilient\" really mean here?",
+    "choices": [
+     "There is no water, so put up with it",
+     "Exercise classes will begin soon",
+     "Bottles are available on request"
+    ],
+    "answer": "There is no water, so put up with it",
+    "why": "لا ماء، فاصبروا.",
+    "kind": "infer"
+   },
+   {
+    "q": "An \"interim\" report is one that is ____.",
+    "choices": [
+     "written before the final one",
+     "kept secret from staff",
+     "about internal matters"
+    ],
+    "answer": "written before the final one",
+    "why": "مرحلي قبل النهائي.",
+    "kind": "word"
+   }
+  ],
+  "words": [
+   {
+    "en": "brevity",
+    "ar": "إيجاز"
+   },
+   {
+    "en": "reassure",
+    "ar": "يطمئن"
+   },
+   {
+    "en": "initiative",
+    "ar": "مبادرة"
+   },
+   {
+    "en": "voluntary",
+    "ar": "طوعي"
+   },
+   {
+    "en": "exceeds",
+    "ar": "يفوق"
+   },
+   {
+    "en": "in the meantime",
+    "ar": "وحتى ذلك الحين"
+   }
+  ]
+ },
+ "log": []
+}

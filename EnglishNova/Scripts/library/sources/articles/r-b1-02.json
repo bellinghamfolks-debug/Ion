@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Why We Yawn When Others Yawn",
+  "titleAr": "لماذا نتثاءب حين يتثاءب غيرنا؟",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "Read this sentence slowly: a man at the back of the room opens his mouth, closes his eyes, and yawns for a long time. Did you feel something in your jaw? Many people do. Yawning spreads from one person to another, and it can spread through a picture, a sound, or even a sentence.",
+    "ar": "اقرأ هذه الجملة ببطء: رجل في آخر الغرفة يفتح فمه ويغمض عينيه ويتثاءب طويلًا. هل شعرت بشيء في فكك؟ كثيرون يشعرون. ينتقل التثاؤب من شخص إلى آخر، وقد ينتقل عن طريق صورة أو صوت أو حتى جملة."
+   },
+   {
+    "text": "For a long time people thought that we yawn to get more oxygen. When scientists tested this idea, it didn't hold up well: people who breathed air with extra oxygen didn't yawn less. Today there are several other explanations, and none of them is accepted by everybody.",
+    "ar": "ظن الناس طويلًا أننا نتثاءب لنحصل على مزيد من الأكسجين. لكن حين اختبر العلماء هذه الفكرة لم تصمد: فمن تنفسوا هواء فيه أكسجين إضافي لم يقل تثاؤبهم. واليوم توجد تفسيرات أخرى، ولا يقبل الجميع أيًا منها."
+   },
+   {
+    "text": "What we do know is interesting enough. Very young children yawn, of course, but they usually don't catch a yawn from others. That begins at around the age of four or five. Some dogs seem to catch yawns from people. And several studies have found that we catch them more easily from people we are close to, although others haven't found this.",
+    "ar": "ما نعرفه مثير بما يكفي. الأطفال الصغار جدًا يتثاءبون طبعًا، لكن العدوى لا تنتقل إليهم عادة من غيرهم. يبدأ ذلك في سن الرابعة أو الخامسة تقريبًا. ويبدو أن بعض الكلاب تلتقط التثاؤب من الناس. ووجدت دراسات أننا نلتقطه بسهولة أكبر من المقربين منا، وإن لم تجد دراسات أخرى ذلك."
+   },
+   {
+    "text": "So if a friend yawns while you are telling a story, don't be offended too quickly. And if you have yawned while reading this, the writer will try to feel the same way.",
+    "ar": "فإذا تثاءب صديقك وأنت تحكي قصة فلا تستعجل الغضب. وإذا كنت قد تثاءبت وأنت تقرأ هذا، فسيحاول الكاتب أن يشعر بالشيء نفسه."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does the last sentence mean?",
+    "choices": [
+     "The writer will try not to be offended",
+     "The writer is also tired",
+     "The writer wants you to stop reading"
+    ],
+    "answer": "The writer will try not to be offended",
+    "why": "لن يغضب الكاتب، كما نصحك ألا تغضب.",
+    "kind": "infer"
+   },
+   {
+    "q": "An idea that \"didn't hold up well\" ____.",
+    "choices": [
+     "was not supported by tests",
+     "was too heavy to carry",
+     "was forgotten by scientists"
+    ],
+    "answer": "was not supported by tests",
+    "why": "لم تصمد أمام الاختبار.",
+    "kind": "word"
+   },
+   {
+    "q": "Which sentence is the writer most careful about?",
+    "choices": [
+     "Closeness makes yawns spread",
+     "Small children yawn",
+     "Yawning can spread by sound"
+    ],
+    "answer": "Closeness makes yawns spread",
+    "why": "دراسات تؤيد وأخرى لم تجد ذلك.",
+    "kind": "infer"
+   },
+   {
+    "q": "When do children usually start to catch yawns?",
+    "choices": [
+     "At about four or five",
+     "In the first year",
+     "When they start to talk"
+    ],
+    "answer": "At about four or five",
+    "why": "في الفقرة الثالثة.",
+    "kind": "detail"
+   },
+   {
+    "q": "Why does the text begin with a man yawning?",
+    "choices": [
+     "To make the reader feel the effect",
+     "To introduce the main character",
+     "To show that he is ill"
+    ],
+    "answer": "To make the reader feel the effect",
+    "why": "تجربة على القارئ نفسه.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "spreads",
+    "ar": "ينتقل"
+   },
+   {
+    "en": "jaw",
+    "ar": "فك"
+   },
+   {
+    "en": "accepted by",
+    "ar": "مقبول عند"
+   },
+   {
+    "en": "offended",
+    "ar": "مستاء"
+   },
+   {
+    "en": "catch",
+    "ar": "يلتقط"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,91 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "How to Sleep on a Night Train",
+  "titleAr": "كيف تنام في قطار ليلي",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Night trains are slow, noisy, and wonderful. You go to bed in one city and have breakfast in another. But the first night can be difficult. Here is some help.",
+    "ar": "القطارات الليلية بطيئة وصاخبة ورائعة. تنام في مدينة وتفطر في أخرى. لكن الليلة الأولى قد تكون صعبة. إليك بعض المساعدة."
+   },
+   {
+    "text": "Choose a bed in the middle of the car if you can. The beds near the doors are cold, and people walk past them all night. Ask for the lower bed if you don't like ladders. The top bed is warmer and more private, but there is less room for your head.",
+    "ar": "اختر سريرًا في وسط العربة إن استطعت. الأسرّة القريبة من الأبواب باردة، ويمر الناس بها طوال الليل. اطلب السرير السفلي إن كنت لا تحب السلالم. السرير العلوي أدفأ وأكثر خصوصية، لكن المساحة لرأسك أقل."
+   },
+   {
+    "text": "Keep your ticket, your phone, and your shoes near you. Put your bag under your bed or at your feet, not in the corridor. Bring water and something for your ears.",
+    "ar": "أبقِ تذكرتك وهاتفك وحذاءك قريبة منك. ضع حقيبتك تحت سريرك أو عند قدميك، لا في الممر. أحضر ماء وشيئًا لأذنيك."
+   },
+   {
+    "text": "And tell the guard where you want to get off. He will knock on your door before the station. This is much better than waking up in the wrong country.",
+    "ar": "وأخبر الموظف أين تريد أن تنزل، فسيطرق بابك قبل المحطة. وهذا أفضل بكثير من أن تستيقظ في البلد الخطأ."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Who should choose the lower bed?",
+    "choices": [
+     "Someone who doesn't want to climb",
+     "Someone who is always cold",
+     "Someone who wants to be alone"
+    ],
+    "answer": "Someone who doesn't want to climb",
+    "why": "السلالم لا تعجبه.",
+    "kind": "infer"
+   },
+   {
+    "q": "The \"corridor\" is where people ____.",
+    "choices": [
+     "walk through the train",
+     "buy their tickets",
+     "eat breakfast"
+    ],
+    "answer": "walk through the train",
+    "why": "الممر الذي يمشي فيه الناس.",
+    "kind": "word"
+   },
+   {
+    "q": "\"Something for your ears\" is for ____.",
+    "choices": [
+     "the noise",
+     "the cold",
+     "the music"
+    ],
+    "answer": "the noise",
+    "why": "القطار صاخب.",
+    "kind": "infer"
+   },
+   {
+    "q": "The text wants to ____.",
+    "choices": [
+     "help first-time travelers",
+     "sell train tickets",
+     "complain about trains"
+    ],
+    "answer": "help first-time travelers",
+    "why": "مساعدة لمن يجرب أول مرة.",
+    "kind": "purpose"
+   }
+  ],
+  "words": [
+   {
+    "en": "difficult",
+    "ar": "صعب"
+   },
+   {
+    "en": "ladders",
+    "ar": "سلالم"
+   },
+   {
+    "en": "knock on",
+    "ar": "يطرق"
+   },
+   {
+    "en": "private",
+    "ar": "فيه خصوصية"
+   }
+  ]
+ },
+ "log": []
+}

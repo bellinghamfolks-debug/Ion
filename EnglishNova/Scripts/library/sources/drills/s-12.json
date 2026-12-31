@@ -1,0 +1,42 @@
+{
+ "doc": {
+  "title": "Three Ways to Say -ed",
+  "titleAr": "ثلاث طرق لنطق ed",
+  "sentences": [
+   {
+    "en": "I washed the car and parked it.",
+    "ar": "غسلت السيارة وأوقفتها."
+   },
+   {
+    "en": "She called me and played the message.",
+    "ar": "اتصلت بي وشغّلت الرسالة."
+   },
+   {
+    "en": "We wanted a taxi, so we waited.",
+    "ar": "أردنا سيارة أجرة فانتظرنا."
+   },
+   {
+    "en": "He laughed, stopped, and looked down.",
+    "ar": "ضحك وتوقف ونظر إلى الأسفل."
+   },
+   {
+    "en": "They closed the shop and moved away.",
+    "ar": "أغلقوا المتجر وانتقلوا."
+   },
+   {
+    "en": "I needed help, and she decided to stay.",
+    "ar": "احتجت إلى مساعدة فقررت أن تبقى."
+   },
+   {
+    "en": "The rain stopped just as we arrived.",
+    "ar": "توقف المطر لحظة وصولنا."
+   },
+   {
+    "en": "He fixed what I had started.",
+    "ar": "أصلح ما كنت قد بدأته."
+   }
+  ],
+  "adviceAr": "بعد صوت صامت تُنطق T، وبعد صوت مهتز تُنطق D، وبعد T أو D تُنطق مقطعًا كاملًا. لا تضف حركة في الحالتين الأوليين."
+ },
+ "log": []
+}

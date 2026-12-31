@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Ask Neighbors to Be Quieter",
+  "titleAr": "اطلب الهدوء من جيرانك",
+  "area": "home",
+  "goals": [
+   "ابدأ بلطف واشرح ما تسمعه.",
+   "قل كيف يؤثر ذلك في بيتك.",
+   "اقترح حلًا سهلًا."
+  ],
+  "phrases": [
+   {
+    "en": "I'm sorry to bother you",
+    "ar": "آسف على الإزعاج"
+   },
+   {
+    "en": "We can hear",
+    "ar": "نسمع"
+   },
+   {
+    "en": "Could you",
+    "ar": "هل يمكنك أن"
+   },
+   {
+    "en": "That would help a lot",
+    "ar": "هذا سيساعد كثيرًا"
+   }
+  ],
+  "model": [
+   {
+    "en": "Hi. I'm sorry to bother you. I live downstairs.",
+    "ar": "مرحبًا. آسف على الإزعاج. أنا أسكن في الأسفل."
+   },
+   {
+    "en": "We can hear furniture moving at midnight, and my daughter wakes up.",
+    "ar": "نسمع أثاثًا يتحرك عند منتصف الليل، فتستيقظ ابنتي."
+   },
+   {
+    "en": "Oh, your father is here? I hope he's enjoying it.",
+    "ar": "آه، والدك هنا؟ أرجو أن يكون مستمتعًا."
+   },
+   {
+    "en": "Could you move the sofa a little earlier, maybe before ten?",
+    "ar": "هل يمكنكم تحريك الأريكة أبكر قليلًا، ربما قبل العاشرة؟"
+   },
+   {
+    "en": "That would help a lot. Thank you, and welcome to him!",
+    "ar": "هذا سيساعد كثيرًا. شكرًا، وأهلًا به!"
+   }
+  ],
+  "situation": "جيرانك يحركون الأثاث كل ليلة عند منتصف الليل، وابنتك عندها مدرسة.",
+  "role": "You are a neighbor who didn't know about the noise. You are moving a sofa bed every night because your father is staying with you. Be friendly.",
+  "opening": {
+   "en": "Oh, hello. Is something wrong?",
+   "ar": "آه، مرحبًا. هل هناك مشكلة؟"
+  }
+ },
+ "log": []
+}

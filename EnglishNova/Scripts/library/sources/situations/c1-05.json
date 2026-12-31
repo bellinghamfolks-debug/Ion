@@ -1,0 +1,152 @@
+{
+ "doc": {
+  "title": "Asking for the Extension",
+  "titleAr": "طلب التمديد",
+  "lines": [
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "I'd like to talk about the delivery date before it becomes a problem.",
+    "ar": "أود أن أتحدث عن موعد التسليم قبل أن يصبح مشكلة."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "I take it that it's about to become one.",
+    "ar": "أفهم من هذا أنه على وشك أن يصبح مشكلة."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "If we deliver on the first, you'll get something that works in our office and might not work in yours.",
+    "ar": "إن سلّمنا في أول الشهر فستحصل على شيء يعمل في مكتبنا وقد لا يعمل في مكتبك."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "If you give us until the fifteenth, I'll put my name to it.",
+    "ar": "وإن أعطيتنا مهلة حتى الخامس عشر فسأضع اسمي عليه."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "I've got four hundred people starting on the third, Kate.",
+    "ar": "عندي أربعمئة شخص يبدؤون في الثالث يا كيت."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "How many of them need all of it on the first day?",
+    "ar": "كم منهم يحتاج إليه كله في اليوم الأول؟"
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "All of... well. They'd need to log in. They'd need the schedule.",
+    "ar": "كلهم... حسنًا. سيحتاجون إلى تسجيل الدخول، وإلى الجدول."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "Suppose we give you those two on the first, tested, and the reports on the fifteenth.",
+    "ar": "لنفترض أننا سلمناك هذين في أول الشهر بعد اختبارهما، والتقارير في الخامس عشر."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "Nobody reads the reports in the first fortnight anyway.",
+    "ar": "لا أحد يقرأ التقارير في أول أسبوعين على أي حال."
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "I wasn't going to say so.",
+    "ar": "لم أكن لأقول ذلك."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "And if the first slips as well?",
+    "ar": "وإن تأخر موعد أول الشهر أيضًا؟"
+   },
+   {
+    "speaker": "K",
+    "voice": "us-female",
+    "text": "You'll know on the twenty-fifth, from me, by phone. Not on the first, from your staff.",
+    "ar": "ستعرف في الخامس والعشرين، مني، بالهاتف، لا في أول الشهر من موظفيك."
+   },
+   {
+    "speaker": "P",
+    "voice": "uk-male",
+    "text": "That sentence is worth more to me than the two weeks.",
+    "ar": "هذه الجملة تساوي عندي أكثر من الأسبوعين."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Kate move the discussion forward?",
+    "choices": [
+     "She separates what is urgent from what isn't",
+     "She offers a lower price",
+     "She asks for a different manager"
+    ],
+    "answer": "She separates what is urgent from what isn't",
+    "why": "فصلت العاجل عما يحتمل التأخير."
+   },
+   {
+    "q": "What does \"I'll put my name to it\" mean?",
+    "choices": [
+     "I'll take responsibility for its quality",
+     "I'll sign a new contract",
+     "I'll rename the product"
+    ],
+    "answer": "I'll take responsibility for its quality",
+    "why": "أتحمل مسؤولية جودته."
+   },
+   {
+    "q": "What does the client value most in the end?",
+    "choices": [
+     "Early and honest warning",
+     "Extra features at no cost",
+     "A formal apology"
+    ],
+    "answer": "Early and honest warning",
+    "why": "إنذار مبكر وصريح."
+   },
+   {
+    "q": "What does \"I wasn't going to say so\" imply?",
+    "choices": [
+     "She had thought the same thing",
+     "She disagrees with him",
+     "She had forgotten the reports"
+    ],
+    "answer": "She had thought the same thing",
+    "why": "كانت تفكر في الأمر نفسه."
+   }
+  ],
+  "words": [
+   {
+    "en": "suppose",
+    "ar": "لنفترض"
+   },
+   {
+    "en": "I take it",
+    "ar": "أفهم من ذلك"
+   },
+   {
+    "en": "fortnight",
+    "ar": "أسبوعان"
+   },
+   {
+    "en": "schedule",
+    "ar": "جدول"
+   },
+   {
+    "en": "slips",
+    "ar": "يتأخر عن موعده"
+   }
+  ],
+  "level": "C1"
+ },
+ "log": []
+}

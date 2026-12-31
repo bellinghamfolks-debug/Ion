@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "A Committee of One",
+  "titleAr": "لجنة من شخص واحد",
+  "lines": [
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The meeting will come to order. Present: myself. Apologies: none, though several are owed.",
+    "ar": "لتبدأ الجلسة. الحاضرون: أنا. الاعتذارات: لا يوجد، مع أن بعضها مستحق."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "Item one. My father can no longer manage the stairs, and he has told everyone but me.",
+    "ar": "البند الأول. لم يعد أبي يستطيع صعود الدرج، وقد أخبر الجميع إلا أنا."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The member for Duty proposes that I give up the apartment, resign, and move home by the end of the month.",
+    "ar": "يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت قبل نهاية الشهر."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The member for Good Sense asks what I intend to live on.",
+    "ar": "ويسأل العضو الممثل للعقل: من أي شيء أنوي أن أعيش؟"
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "Duty calls this a shabby question. Good Sense replies that shabby questions are generally the ones with answers.",
+    "ar": "يصف الواجب هذا السؤال بأنه وضيع. ويرد العقل بأن الأسئلة الوضيعة هي عادة التي لها أجوبة."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "A quiet voice at the back wishes to know whether anybody has asked my father.",
+    "ar": "ويود صوت خافت في الخلف أن يعرف هل سأل أحد أبي."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "There is some embarrassment. It appears that nobody has.",
+    "ar": "يسود بعض الحرج. يبدو أن أحدًا لم يسأله."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The meeting is suspended while I telephone.",
+    "ar": "تُعلَّق الجلسة ريثما أتصل."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The meeting resumes at ten past nine. The chair is somewhat shaken.",
+    "ar": "تُستأنف الجلسة في التاسعة وعشر دقائق. ورئيسها مضطرب إلى حد ما."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "My father says that if I move back into my old room he will change the locks.",
+    "ar": "يقول أبي إنني إن عدت إلى غرفتي القديمة فسيبدل الأقفال."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "He says he has just got used to having somewhere to put his fishing rods.",
+    "ar": "يقول إنه لم يكد يعتاد أن يكون عنده مكان يضع فيه صنانير الصيد."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "What he would like is a rail on the stairs, and somebody to play chess with who doesn't let him win.",
+    "ar": "ما يريده هو مقبض على الدرج، وشخص يلاعبه الشطرنج ولا يدعه يفوز."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "Duty protests that this can't possibly be enough. Duty has been packing since Tuesday.",
+    "ar": "يحتج الواجب بأن هذا لا يمكن أن يكفي. فالواجب يحزم الحقائب منذ الثلاثاء."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The quiet voice observes that Duty may have been planning a sacrifice where a visit was wanted.",
+    "ar": "ويلاحظ الصوت الخافت أن الواجب ربما كان يخطط لتضحية حيث كان المطلوب زيارة."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "It is resolved, by one vote to none, that I shall go every Thursday, with a drill the first time and a chessboard thereafter.",
+    "ar": "تقرر بصوت واحد مقابل لا شيء أن أذهب كل خميس، بمثقاب في المرة الأولى وبرقعة شطرنج بعد ذلك."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The question will be raised again when the answer changes. It will change. The minutes should show that we knew that.",
+    "ar": "سيُطرح السؤال مجددًا حين يتغير الجواب. وسيتغير. ولْيُثبت المحضر أننا كنا نعرف ذلك."
+   },
+   {
+    "speaker": "Farid",
+    "voice": "young-male",
+    "text": "The meeting closed at half past nine. Nobody thanked the chair, so he made himself some tea.",
+    "ar": "انتهت الجلسة في التاسعة والنصف. لم يشكر أحد الرئيس، فأعد لنفسه شايًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the effect of describing his thoughts as a meeting?",
+    "choices": [
+     "It turns a painful conflict into gentle comedy.",
+     "It proves that his work has taken over his life.",
+     "It shows that he has several people to help him."
+    ],
+    "answer": "It turns a painful conflict into gentle comedy.",
+    "why": "يتخيل واجبه وعقله أعضاء يتجادلون."
+   },
+   {
+    "q": "What had everyone overlooked?",
+    "choices": [
+     "asking the father what he wanted",
+     "the price of renting an apartment",
+     "the date of the father's operation"
+    ],
+    "answer": "asking the father what he wanted",
+    "why": "لم يسأله أحد حتى اتصل به."
+   },
+   {
+    "q": "What does \"planning a sacrifice where a visit was wanted\" suggest?",
+    "choices": [
+     "His plan was more about himself than his father.",
+     "His father doesn't wish to see him any more.",
+     "His job matters more to him than his family."
+    ],
+    "answer": "His plan was more about himself than his father.",
+    "why": "أراد تضحية كبيرة والمطلوب زيارة."
+   }
+  ],
+  "words": [
+   {
+    "en": "suspended",
+    "ar": "معلّق"
+   },
+   {
+    "en": "resumes",
+    "ar": "يُستأنف"
+   },
+   {
+    "en": "shabby",
+    "ar": "وضيع"
+   },
+   {
+    "en": "sacrifice",
+    "ar": "تضحية"
+   },
+   {
+    "en": "raised",
+    "ar": "طُرح"
+   }
+  ]
+ },
+ "log": []
+}

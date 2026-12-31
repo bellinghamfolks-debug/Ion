@@ -1,0 +1,146 @@
+{
+ "doc": {
+  "title": "What the Vet Heard",
+  "titleAr": "ما سمعه الطبيب البيطري",
+  "lines": [
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "So, tell me about Biscuit. When did he stop eating?",
+    "ar": "حدثني عن بسكوت. متى توقف عن الأكل؟"
+   },
+   {
+    "speaker": "O",
+    "voice": "us-male",
+    "text": "On Sunday. He doesn't touch his bowl, but he still wants to go for walks.",
+    "ar": "يوم الأحد. لا يلمس وعاءه، لكنه ما زال يريد أن يخرج للمشي."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "That's a good sign. Has anything changed at home? New food, new furniture?",
+    "ar": "هذه علامة جيدة. هل تغير شيء في البيت؟ طعام جديد، أثاث جديد؟"
+   },
+   {
+    "speaker": "O",
+    "voice": "us-male",
+    "text": "Nothing. Well, we bought a new bowl. A metal one.",
+    "ar": "لا شيء. حسنًا، اشترينا وعاء جديدًا، معدنيًا."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "And does he wear this name tag when he eats?",
+    "ar": "وهل يلبس بطاقة الاسم هذه حين يأكل؟"
+   },
+   {
+    "speaker": "O",
+    "voice": "us-male",
+    "text": "Always. Why?",
+    "ar": "دائمًا. لماذا؟"
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "Listen. I'll tap the tag on this metal tray.",
+    "ar": "استمع. سأنقر بالبطاقة على هذه الصينية المعدنية."
+   },
+   {
+    "speaker": "O",
+    "voice": "us-male",
+    "text": "Oh! That's loud.",
+    "ar": "آه! هذا عالٍ."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "Imagine that next to your ears with every bite. Dogs hear far more than we do.",
+    "ar": "تخيل هذا بجانب أذنيك مع كل لقمة. الكلاب تسمع أكثر منا بكثير."
+   },
+   {
+    "speaker": "O",
+    "voice": "us-male",
+    "text": "So he's not ill?",
+    "ar": "إذن ليس مريضًا؟"
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "His teeth and his stomach seem fine. Go back to the old bowl tonight.",
+    "ar": "أسنانه ومعدته تبدو سليمة. ارجع إلى الوعاء القديم الليلة."
+   },
+   {
+    "speaker": "V",
+    "voice": "uk-female",
+    "text": "If he isn't eating by tomorrow evening, bring him back, and we'll look again.",
+    "ar": "إن لم يأكل قبل مساء الغد فأحضره وسنفحصه مرة أخرى."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was probably wrong?",
+    "choices": [
+     "The noise of the new bowl",
+     "The taste of the new dog food",
+     "A pain in his teeth"
+    ],
+    "answer": "The noise of the new bowl",
+    "why": "البطاقة تطرق المعدن."
+   },
+   {
+    "q": "How did the vet explain her idea?",
+    "choices": [
+     "She let the owner hear it",
+     "She drew a picture",
+     "She read from a book"
+    ],
+    "answer": "She let the owner hear it",
+    "why": "نقرت البطاقة على الصينية."
+   },
+   {
+    "q": "Why was \"he still wants to go for walks\" a good sign?",
+    "choices": [
+     "A very sick dog usually won't",
+     "He can find food outside",
+     "He likes the owner"
+    ],
+    "answer": "A very sick dog usually won't",
+    "why": "الكلب المريض جدًا لا يريد الخروج."
+   },
+   {
+    "q": "Is the vet completely sure?",
+    "choices": [
+     "No, she wants to see if it works",
+     "Yes, the case is closed",
+     "No, she thinks he is very ill"
+    ],
+    "answer": "No, she wants to see if it works",
+    "why": "إن لم يأكل فأحضره."
+   }
+  ],
+  "words": [
+   {
+    "en": "bowl",
+    "ar": "وعاء"
+   },
+   {
+    "en": "sign",
+    "ar": "علامة"
+   },
+   {
+    "en": "tray",
+    "ar": "صينية"
+   },
+   {
+    "en": "furniture",
+    "ar": "أثاث"
+   },
+   {
+    "en": "imagine",
+    "ar": "تخيّل"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

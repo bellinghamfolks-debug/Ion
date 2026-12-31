@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Return a Broken Lamp",
+  "titleAr": "أرجع مصباحًا معطلًا",
+  "area": "shopping",
+  "goals": [
+   "قل ما المشكلة.",
+   "قل متى اشتريته وأعطه الإيصال.",
+   "قل ماذا تريد: مصباحًا آخر أم مالك."
+  ],
+  "phrases": [
+   {
+    "en": "It doesn't work",
+    "ar": "إنه لا يعمل"
+   },
+   {
+    "en": "I bought it",
+    "ar": "اشتريته"
+   },
+   {
+    "en": "Here is",
+    "ar": "تفضل"
+   },
+   {
+    "en": "I want",
+    "ar": "أريد"
+   }
+  ],
+  "model": [
+   {
+    "en": "No, sorry. It doesn't work. There's no light.",
+    "ar": "لا، للأسف. إنه لا يعمل. لا يوجد ضوء."
+   },
+   {
+    "en": "I bought it here yesterday, at five o'clock.",
+    "ar": "اشتريته من هنا أمس في الخامسة."
+   },
+   {
+    "en": "Here is the receipt.",
+    "ar": "تفضل الإيصال."
+   },
+   {
+    "en": "I want a new lamp, please, not the money.",
+    "ar": "أريد مصباحًا جديدًا من فضلك، لا المال."
+   }
+  ],
+  "situation": "اشتريت مصباحًا أمس، ولا يعمل في البيت.",
+  "role": "You work in a lamp shop. Ask when the person bought it and if they have the receipt. Offer a new lamp.",
+  "opening": {
+   "en": "Hello again! Is everything okay with the lamp?",
+   "ar": "مرحبًا مرة أخرى! هل كل شيء جيد مع المصباح؟"
+  }
+ },
+ "log": []
+}

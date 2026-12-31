@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Compare Two Weekends",
+  "titleAr": "قارن بين عطلتين",
+  "area": "stories",
+  "goals": [
+   "قل ماذا فعلت في هذه العطلة.",
+   "قارنها بالعطلة السابقة.",
+   "قل أيهما أفضل واسأله."
+  ],
+  "phrases": [
+   {
+    "en": "better than",
+    "ar": "أفضل من"
+   },
+   {
+    "en": "the week before",
+    "ar": "الأسبوع الذي قبله"
+   },
+   {
+    "en": "It was so",
+    "ar": "كانت جدًا"
+   },
+   {
+    "en": "What did you do?",
+    "ar": "ماذا فعلت؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "It was quiet. I slept late, and then I fixed my bike.",
+    "ar": "كانت هادئة. نمت حتى وقت متأخر ثم أصلحت دراجتي."
+   },
+   {
+    "en": "The week before, we had twelve people in our apartment. It was so loud!",
+    "ar": "في الأسبوع الذي قبله كان في شقتنا اثنا عشر شخصًا. كانت صاخبة جدًا!"
+   },
+   {
+    "en": "Honestly, this weekend was better than that one.",
+    "ar": "بصراحة، كانت هذه العطلة أفضل من تلك."
+   },
+   {
+    "en": "I love my family, but I love my sofa too. What did you do?",
+    "ar": "أحب عائلتي، لكنني أحب أريكتي أيضًا. ماذا فعلت أنت؟"
+   }
+  ],
+  "situation": "زميلك يسألك كيف كانت عطلتك، وكانت مختلفة عن التي قبلها.",
+  "role": "You are a coworker making coffee on Sunday morning. You had a boring weekend. Ask which weekend was better and why.",
+  "opening": {
+   "en": "So, how was your weekend?",
+   "ar": "كيف كانت عطلتك؟"
+  }
+ },
+ "log": []
+}

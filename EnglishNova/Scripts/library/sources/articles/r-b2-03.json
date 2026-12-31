@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "The Price of a Free App",
+  "titleAr": "ثمن التطبيق المجاني",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "A friend of mine refuses to pay for anything on his phone. He has a free weather app, a free flashlight, and a free keyboard that suggests small pictures. \"Why should I pay,\" he asks, \"when somebody is giving it away?\" It's a fair question, and it deserves a better answer than \"because.\"",
+    "ar": "لي صديق يرفض أن يدفع ثمن أي شيء على هاتفه. عنده تطبيق طقس مجاني ومصباح مجاني ولوحة مفاتيح مجانية تقترح صورًا صغيرة. يسأل: «لماذا أدفع ما دام أحد يقدمه مجانًا؟» سؤال منصف يستحق جوابًا أفضل من «لأن»."
+   },
+   {
+    "text": "Somebody wrote that weather app, and somebody pays for the computers it talks to. If the money doesn't come from the user, it comes from somewhere else. Sometimes the answer is innocent: a public institute wants its forecasts to be used, or the maker sells a larger version. Often the answer is advertising. And advertising is worth more when the advertiser knows something about you.",
+    "ar": "كتب أحد ذلك التطبيق، ويدفع أحد تكلفة الحواسيب التي يتصل بها. فإن لم يأتِ المال من المستعمل جاء من مكان آخر. أحيانًا يكون الجواب بريئًا: معهد عام يريد أن تُستعمل توقعاته، أو صانع يبيع نسخة أكبر. وكثيرًا ما يكون الجواب هو الإعلانات. والإعلان أعلى قيمة حين يعرف المعلن شيئًا عنك."
+   },
+   {
+    "text": "This is where the permissions screen becomes interesting. A weather app has a good reason to ask for your location. It has no reason at all to ask for your contacts. A flashlight needs the camera light and nothing else in this world. You don't have to be an engineer to notice when a question doesn't fit the job.",
+    "ar": "هنا تصبح شاشة الأذونات مثيرة. لتطبيق الطقس سبب وجيه ليسأل عن موقعك، ولا سبب عنده إطلاقًا ليسأل عن جهات اتصالك. والمصباح يحتاج إلى ضوء الكاميرا ولا شيء غيره في هذا العالم. لا يلزم أن تكون مهندسًا لتلاحظ أن السؤال لا يناسب العمل."
+   },
+   {
+    "text": "I am not arguing that free is bad or that paid is safe. There are honest free programs, written by volunteers, that I trust more than some expensive ones, and paying for something doesn't prevent its owner from being careless with your data. My point is narrower: \"free\" describes the price, not the deal.",
+    "ar": "لا أقول إن المجاني سيئ أو إن المدفوع آمن. هناك برامج مجانية نزيهة كتبها متطوعون أثق بها أكثر من بعض البرامج الغالية، والدفع لا يمنع صاحب البرنامج من إهمال بياناتك. فكرتي أضيق: كلمة «مجاني» تصف السعر لا الصفقة."
+   },
+   {
+    "text": "My friend listened politely and then checked his keyboard. It had asked for \"full access\" two years earlier, and he had said yes, because he liked a picture of a dancing potato. He still doesn't pay for apps. But he reads the questions now.",
+    "ar": "استمع صديقي بأدب ثم تفقد لوحة مفاتيحه. كانت قد طلبت «وصولًا كاملًا» قبل سنتين فوافق، لأنه أعجب بصورة بطاطا ترقص. ما زال لا يدفع ثمن التطبيقات، لكنه صار يقرأ الأسئلة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does \"free describes the price, not the deal\" mean?",
+    "choices": [
+     "You may give something other than money",
+     "Free apps are always dangerous",
+     "You should never accept a deal"
+    ],
+    "answer": "You may give something other than money",
+    "why": "قد تدفع ببياناتك أو انتباهك.",
+    "kind": "main"
+   },
+   {
+    "q": "Which request should make you suspicious?",
+    "choices": [
+     "A calculator asking for your contacts",
+     "A map asking for your location",
+     "A camera app asking for the camera"
+    ],
+    "answer": "A calculator asking for your contacts",
+    "why": "لا علاقة للحاسبة بجهات الاتصال.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does the dancing potato show?",
+    "choices": [
+     "How easily we say yes",
+     "How good free apps are",
+     "How little keyboards cost"
+    ],
+    "answer": "How easily we say yes",
+    "why": "وافق على كل شيء من أجل صورة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Innocent,\" used about an answer, means ____.",
+    "choices": [
+     "with no bad purpose",
+     "very young",
+     "difficult to understand"
+    ],
+    "answer": "with no bad purpose",
+    "why": "لا قصد سيئًا وراءه.",
+    "kind": "word"
+   },
+   {
+    "q": "Who writes the honest free programs that the author mentions?",
+    "choices": [
+     "Volunteers",
+     "Advertisers",
+     "His friend"
+    ],
+    "answer": "Volunteers",
+    "why": "كتبها متطوعون.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "deserves",
+    "ar": "يستحق"
+   },
+   {
+    "en": "forecasts",
+    "ar": "توقعات"
+   },
+   {
+    "en": "permissions",
+    "ar": "أذونات"
+   },
+   {
+    "en": "volunteers",
+    "ar": "متطوعون"
+   },
+   {
+    "en": "careless with",
+    "ar": "مهمل في"
+   },
+   {
+    "en": "suggests",
+    "ar": "يقترح"
+   }
+  ]
+ },
+ "log": []
+}

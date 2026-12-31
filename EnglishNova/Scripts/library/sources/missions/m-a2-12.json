@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Ask for a Day Off",
+  "titleAr": "اطلب يوم إجازة",
+  "area": "work",
+  "goals": [
+   "اطلب اليوم واذكر السبب.",
+   "قل من سيقوم بعملك.",
+   "اعرض شيئًا في المقابل."
+  ],
+  "phrases": [
+   {
+    "en": "Could I have",
+    "ar": "هل أستطيع أن آخذ"
+   },
+   {
+    "en": "I've already asked",
+    "ar": "سألت من قبل"
+   },
+   {
+    "en": "I'll finish",
+    "ar": "سأنهي"
+   },
+   {
+    "en": "instead",
+    "ar": "بدلًا من ذلك"
+   }
+  ],
+  "model": [
+   {
+    "en": "Yes, thank you. Could I have next Thursday off? My sister's getting married.",
+    "ar": "نعم، شكرًا. هل أستطيع أن آخذ الخميس القادم إجازة؟ أختي ستتزوج."
+   },
+   {
+    "en": "I know it's a busy day.",
+    "ar": "أعرف أنه يوم مزدحم."
+   },
+   {
+    "en": "I've already asked Lina, and she can answer my calls.",
+    "ar": "سألت لينا من قبل، وهي تستطيع أن ترد على مكالماتي."
+   },
+   {
+    "en": "I'll finish the report on Wednesday, and I can work on Saturday instead.",
+    "ar": "سأنهي التقرير يوم الأربعاء، وأستطيع أن أعمل السبت بدلًا من ذلك."
+   }
+  ],
+  "situation": "أختك ستتزوج يوم الخميس القادم، وفريقك صغير.",
+  "role": "You are a manager. Thursday is a busy day. Ask who can do the person's work, and say yes if they have a plan.",
+  "opening": {
+   "en": "Come in. You wanted to talk to me?",
+   "ar": "تفضل. أردت أن تكلمني؟"
+  }
+ },
+ "log": []
+}

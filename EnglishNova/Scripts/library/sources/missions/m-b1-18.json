@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Negotiate a Shared Chore",
+  "titleAr": "اتفق على قسمة العمل في البيت",
+  "area": "home",
+  "goals": [
+   "قدّر ما يفعله ثم قل ما يزعجك.",
+   "اسأل عما يكرهه وما لا يمانع فيه.",
+   "اتفقا على قسمة واضحة مع تجربة لمدة."
+  ],
+  "phrases": [
+   {
+    "en": "I know you",
+    "ar": "أعرف أنك"
+   },
+   {
+    "en": "What bothers me is",
+    "ar": "ما يزعجني هو"
+   },
+   {
+    "en": "Which would you rather",
+    "ar": "أيهما تفضل"
+   },
+   {
+    "en": "Let's try it for",
+    "ar": "لنجربه لمدة"
+   }
+  ],
+  "model": [
+   {
+    "en": "You did, and it was great. I know you cook more than I do.",
+    "ar": "نعم، وكان رائعًا. أعرف أنك تطبخ أكثر مني."
+   },
+   {
+    "en": "What bothers me is finding four pans in the sink every morning.",
+    "ar": "ما يزعجني هو أن أجد أربع مقالٍ في المغسلة كل صباح."
+   },
+   {
+    "en": "Which would you rather do, the pans or the floors?",
+    "ar": "أيهما تفضل: المقالي أم الأرضيات؟"
+   },
+   {
+    "en": "Floors? Seriously? Done. I'll wash, you sweep, and nobody complains.",
+    "ar": "الأرضيات؟ حقًا؟ اتفقنا. أنا أغسل وأنت تكنس ولا يشتكي أحد."
+   },
+   {
+    "en": "Let's try it for two weeks and talk again.",
+    "ar": "لنجربه لمدة أسبوعين ثم نتكلم مرة أخرى."
+   }
+  ],
+  "situation": "زميلك في السكن لا يغسل الصحون أبدًا، ويقول إنه يطبخ كثيرًا.",
+  "role": "You are a roommate. You cook every night and think that is enough. You hate washing pans but you don't mind cleaning floors.",
+  "opening": {
+   "en": "What? I cooked again tonight!",
+   "ar": "ماذا؟ لقد طبخت الليلة أيضًا!"
+  }
+ },
+ "log": []
+}

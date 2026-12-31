@@ -1,0 +1,134 @@
+{
+ "doc": {
+  "title": "Changes to the Afternoon",
+  "titleAr": "تغييرات بعد الظهر",
+  "lines": [
+   {
+    "speaker": "O",
+    "voice": "uk-female",
+    "text": "Good morning, and welcome to day two. Did everyone find the coffee?",
+    "ar": "صباح الخير، وأهلًا بكم في اليوم الثاني. هل وجد الجميع القهوة؟"
+   },
+   {
+    "speaker": "O",
+    "voice": "uk-female",
+    "text": "I have two changes. The talk on sleep moves from Room B to the main hall, because so many of you signed up.",
+    "ar": "عندي تغييران. محاضرة النوم تنتقل من القاعة «ب» إلى القاعة الرئيسية، لأن كثيرين منكم سجلوا فيها."
+   },
+   {
+    "speaker": "O",
+    "voice": "uk-female",
+    "text": "The time is the same: a quarter past two.",
+    "ar": "والوقت نفسه: الثانية والربع."
+   },
+   {
+    "speaker": "O",
+    "voice": "uk-female",
+    "text": "The writing workshop is full, but it will be repeated tomorrow at eleven.",
+    "ar": "ورشة الكتابة ممتلئة، لكنها ستُعاد غدًا في الحادية عشرة."
+   },
+   {
+    "speaker": "X",
+    "voice": "us-male",
+    "text": "I wanted both. When does the workshop end today?",
+    "ar": "أردت الاثنتين. متى تنتهي الورشة اليوم؟"
+   },
+   {
+    "speaker": "Y",
+    "voice": "us-female",
+    "text": "Half past two. You'd miss the beginning of the sleep talk.",
+    "ar": "الثانية والنصف. ستفوتك بداية محاضرة النوم."
+   },
+   {
+    "speaker": "X",
+    "voice": "us-male",
+    "text": "And tomorrow at eleven I'm on a train.",
+    "ar": "وغدًا في الحادية عشرة سأكون في القطار."
+   },
+   {
+    "speaker": "Y",
+    "voice": "us-female",
+    "text": "Go to the talk, then. They're recording the workshop but not the talk.",
+    "ar": "اذهب إلى المحاضرة إذن. إنهم يسجلون الورشة ولا يسجلون المحاضرة."
+   },
+   {
+    "speaker": "X",
+    "voice": "us-male",
+    "text": "How do you know?",
+    "ar": "كيف عرفتِ؟"
+   },
+   {
+    "speaker": "Y",
+    "voice": "us-female",
+    "text": "It's on the back of your badge. You've been wearing it since yesterday.",
+    "ar": "مكتوب على ظهر بطاقتك. وأنت تلبسها منذ أمس."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why did the sleep talk move?",
+    "choices": [
+     "The first room was too small",
+     "The speaker was late",
+     "The main hall was closed"
+    ],
+    "answer": "The first room was too small",
+    "why": "سجل فيها كثيرون."
+   },
+   {
+    "q": "What should the man do, according to his colleague?",
+    "choices": [
+     "Go to the talk and watch the workshop later",
+     "Go to the workshop and leave early",
+     "Take a later train"
+    ],
+    "answer": "Go to the talk and watch the workshop later",
+    "why": "الورشة مسجلة والمحاضرة لا."
+   },
+   {
+    "q": "What is funny at the end?",
+    "choices": [
+     "He had the information all the time",
+     "His badge has the wrong name",
+     "He slept during the talk"
+    ],
+    "answer": "He had the information all the time",
+    "why": "كانت المعلومة على بطاقته."
+   },
+   {
+    "q": "What does \"sign up\" mean?",
+    "choices": [
+     "To put your name on a list",
+     "To write your name on a wall",
+     "To stand up in class"
+    ],
+    "answer": "To put your name on a list",
+    "why": "يسجل اسمه."
+   }
+  ],
+  "words": [
+   {
+    "en": "signed up",
+    "ar": "سجّل اسمه"
+   },
+   {
+    "en": "repeated",
+    "ar": "مُعاد"
+   },
+   {
+    "en": "workshop",
+    "ar": "ورشة عمل"
+   },
+   {
+    "en": "recording",
+    "ar": "يسجّل"
+   },
+   {
+    "en": "badge",
+    "ar": "بطاقة تعريف"
+   }
+  ],
+  "level": "B1"
+ },
+ "log": []
+}

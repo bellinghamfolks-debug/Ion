@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "The Science of Second Languages at Fifty",
+  "titleAr": "تعلم لغة في الخمسين",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "\"I'm too old for this,\" says at least one person in every first lesson. They have usually heard that there is a window for learning languages, that it closes in childhood, and that whoever arrives late must stand outside in the cold.",
+    "ar": "«أنا أكبر من أن أتعلم هذا». يقولها شخص واحد على الأقل في كل درس أول. وغالبًا ما يكون قد سمع أن لتعلم اللغات نافذة تُغلق في الطفولة، وأن من يتأخر عليه أن يقف خارجًا في البرد."
+   },
+   {
+    "text": "There is some truth in it. People who begin as young children are far more likely to end up sounding like native speakers. Accent is the part of a language that gives most trouble to adults, and very few lose theirs completely. But an accent isn't a mistake. It is a sign that you know at least one more language than the person who has noticed it.",
+    "ar": "في ذلك بعض الصواب. فمن يبدأ طفلًا صغيرًا أقرب بكثير إلى أن يتكلم كأهل اللغة. واللكنة هي أكثر أجزاء اللغة إتعابًا للكبار، وقليلون جدًا يفقدون لكنتهم تمامًا. لكن اللكنة ليست خطأ، بل علامة على أنك تعرف لغة أكثر ممن لاحظها على الأقل."
+   },
+   {
+    "text": "In other areas adults do surprisingly well. In the first months they generally learn faster than children do, because they already know how to study, how to guess from context, and what a past tense is for. What they lack is less ability than time. A child who moves abroad is surrounded by the new language for ten hours a day, and nobody laughs when he says \"two foots.\" A fifty-year-old gets forty minutes after work and feels foolish for thirty of them.",
+    "ar": "وفي جوانب أخرى يبلي الكبار بلاء مفاجئًا. ففي الأشهر الأولى يتعلمون عمومًا أسرع من الأطفال، لأنهم يعرفون كيف يدرسون وكيف يخمنون من السياق وما فائدة الفعل الماضي. ما ينقصهم هو الوقت أكثر من القدرة. فالطفل الذي ينتقل إلى الخارج تحيط به اللغة الجديدة عشر ساعات في اليوم، ولا يضحك أحد حين يخطئ في الجمع. أما ابن الخمسين فله أربعون دقيقة بعد العمل، يشعر بالحرج في ثلاثين منها."
+   },
+   {
+    "text": "So the useful advice isn't \"be younger.\" It is to copy the parts of childhood that can be copied. Hear the language every day, even while you wash the dishes. Say things before they are perfect. Repeat the same story ten times, as children demand. And sleep, because memories seem to settle during the night.",
+    "ar": "فالنصيحة المفيدة ليست «كن أصغر»، بل أن تقلد ما يمكن تقليده من الطفولة. اسمع اللغة كل يوم، ولو وأنت تغسل الصحون. قل الأشياء قبل أن تكتمل. أعد القصة نفسها عشر مرات كما يطلب الأطفال. ونم، لأن الذكريات تستقر في الليل على ما يبدو."
+   },
+   {
+    "text": "My oldest student began at seventy-one in order to speak to a granddaughter in Toronto. He still says \"I am agree.\" Last month the girl phoned him, crying, because she had failed an exam, and they talked for an hour. He tells me that he didn't notice which language it was in.",
+    "ar": "بدأ أكبر طلابي وهو في الحادية والسبعين ليتكلم مع حفيدته في تورونتو. ما زال يخطئ في فعل «أوافق». اتصلت به البنت الشهر الماضي باكية لأنها رسبت في امتحان، وتكلما ساعة. يقول لي إنه لم ينتبه بأي لغة كان الحديث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is the writer's main point?",
+    "choices": [
+     "Adults lack time more than ability",
+     "Children learn grammar better at first",
+     "Accents should be corrected early"
+    ],
+    "answer": "Adults lack time more than ability",
+    "why": "ينقصهم الوقت لا القدرة.",
+    "kind": "main"
+   },
+   {
+    "q": "What does the grandfather's story show?",
+    "choices": [
+     "Real communication matters more than perfection",
+     "He should repeat the course",
+     "His granddaughter speaks no English"
+    ],
+    "answer": "Real communication matters more than perfection",
+    "why": "تكلما ساعة رغم الخطأ.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Context\" helps you to guess a word from ____.",
+    "choices": [
+     "the words and situation around it",
+     "its first letter",
+     "its sound alone"
+    ],
+    "answer": "the words and situation around it",
+    "why": "السياق المحيط به.",
+    "kind": "word"
+   },
+   {
+    "q": "According to the text, a foreign accent shows that someone ____.",
+    "choices": [
+     "speaks more than one language",
+     "has not studied enough",
+     "started before the age of ten"
+    ],
+    "answer": "speaks more than one language",
+    "why": "علامة على لغة إضافية.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is hardest for adults?",
+    "choices": [
+     "Accent",
+     "Past tenses",
+     "Studying"
+    ],
+    "answer": "Accent",
+    "why": "اللكنة أكثر ما يتعبهم.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "childhood",
+    "ar": "طفولة"
+   },
+   {
+    "en": "surprisingly",
+    "ar": "على نحو مفاجئ"
+   },
+   {
+    "en": "surrounded by",
+    "ar": "محاط بـ"
+   },
+   {
+    "en": "foolish",
+    "ar": "أحمق"
+   },
+   {
+    "en": "ability",
+    "ar": "قدرة"
+   },
+   {
+    "en": "context",
+    "ar": "سياق"
+   }
+  ]
+ },
+ "log": []
+}

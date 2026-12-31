@@ -1,0 +1,106 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "How to Read a Weather Map with Your Ears",
+  "titleAr": "كيف تقرأ الطقس بأذنيك",
+  "area": "everyday life",
+  "paragraphs": [
+   {
+    "text": "Long before phones told us about tomorrow, sailors and farmers listened, smelled, and touched. Some of their rules were nonsense. Others make sense, and you can still use them on your way to work.",
+    "ar": "قبل أن تخبرنا الهواتف عن الغد بزمن طويل، كان البحارة والمزارعون يسمعون ويشمون ويلمسون. كان بعض قواعدهم كلامًا فارغًا، وبعضها منطقي، وما زلت تستطيع أن تستعمله في طريقك إلى العمل."
+   },
+   {
+    "text": "Start with the wind. Turn your face until you feel it equally on both cheeks and hear it in both ears. Now you know where it is coming from. If you learn where your city's rain usually comes from, a change in the wind is news.",
+    "ar": "ابدأ بالريح. أدر وجهك حتى تشعر بها بالتساوي على خديك وتسمعها في أذنيك. الآن تعرف من أين تأتي. وإذا عرفت من أين يأتي المطر عادة إلى مدينتك، صار تغير الريح خبرًا."
+   },
+   {
+    "text": "Next, use your nose. Before rain, the air often carries smells from drains, soil, and plants more strongly. After the first drops fall on dry ground, there is that famous fresh smell. It even has its own name in English: petrichor.",
+    "ar": "ثم استعمل أنفك. قبل المطر يحمل الهواء غالبًا روائح المجاري والتربة والنباتات بقوة أكبر. وبعد أن تسقط القطرات الأولى على أرض جافة تأتي تلك الرائحة المنعشة المشهورة. ولها حتى اسم خاص بالإنجليزية: petrichor."
+   },
+   {
+    "text": "Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. After the next flash, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.",
+    "ar": "وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "You count nine seconds. How far is the storm?",
+    "choices": [
+     "About three kilometers",
+     "About nine kilometers",
+     "About one kilometer"
+    ],
+    "answer": "About three kilometers",
+    "why": "تسعة على ثلاثة.",
+    "kind": "infer"
+   },
+   {
+    "q": "What does a smaller number tell you?",
+    "choices": [
+     "The storm is closer",
+     "The storm is over",
+     "You counted wrongly"
+    ],
+    "answer": "The storm is closer",
+    "why": "قصر الزمن يعني قرب العاصفة.",
+    "kind": "infer"
+   },
+   {
+    "q": "\"Nonsense\" is something ____.",
+    "choices": [
+     "that isn't true or sensible",
+     "that only sailors know",
+     "that smells bad"
+    ],
+    "answer": "that isn't true or sensible",
+    "why": "كلام لا أساس له.",
+    "kind": "word"
+   },
+   {
+    "q": "Who can use all this advice?",
+    "choices": [
+     "Also people who can't see",
+     "Only people with phones",
+     "Only sailors"
+    ],
+    "answer": "Also people who can't see",
+    "why": "اللمس والشم والسمع، ومن يخبرك بالبرق.",
+    "kind": "infer"
+   },
+   {
+    "q": "What is \"petrichor\"?",
+    "choices": [
+     "The smell of rain on dry ground",
+     "A kind of wind",
+     "The sound of thunder"
+    ],
+    "answer": "The smell of rain on dry ground",
+    "why": "في الفقرة الثالثة.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "nonsense",
+    "ar": "كلام فارغ"
+   },
+   {
+    "en": "equally",
+    "ar": "بالتساوي"
+   },
+   {
+    "en": "soil",
+    "ar": "تربة"
+   },
+   {
+    "en": "lightning",
+    "ar": "برق"
+   },
+   {
+    "en": "thunder",
+    "ar": "رعد"
+   }
+  ]
+ },
+ "log": []
+}

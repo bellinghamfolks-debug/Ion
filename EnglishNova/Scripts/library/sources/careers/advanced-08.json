@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "title": "Disagreeing with a decision from above",
+  "titleAr": "مخالفة قرار الإدارة",
+  "lines": [
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "The decision's been made, Tarek. We're moving support to the new site in August.",
+    "ar": "صدر القرار يا طارق. سننقل الدعم إلى الموقع الجديد في أغسطس."
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "I'm not here to reopen whether. I'd like ten minutes on when.",
+    "ar": "لست هنا لأعيد فتح سؤال «هل». أريد عشر دقائق عن «متى»."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "Go ahead. I'm listening, with some suspicion.",
+    "ar": "تفضل. أنا أستمع، بشيء من الريبة."
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "August is when a third of our calls come in for the whole year. School fees, new contracts, everything.",
+    "ar": "في أغسطس يصلنا ثلث مكالمات السنة كلها. رسوم المدارس والعقود الجديدة وكل شيء."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "We knew it would be a rough month.",
+    "ar": "كنا نعرف أنه سيكون شهرًا صعبًا."
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "Rough I can manage. My concern is that eleven of my twenty people can't make the journey, and they're the ones who've been here longest.",
+    "ar": "الصعب أستطيع أن أتدبره. ما يقلقني أن أحد عشر من موظفيّ العشرين لا يستطيعون قطع تلك المسافة، وهم الأقدم."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "Eleven? The report said three.",
+    "ar": "أحد عشر؟ التقرير قال ثلاثة."
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "The report asked who would complain. I asked who could catch a bus.",
+    "ar": "التقرير سأل من سيشتكي. وأنا سألت من يستطيع أن يلحق بحافلة."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "That's a rather different question. What are you proposing?",
+    "ar": "هذا سؤال مختلف إلى حد ما. ماذا تقترح؟"
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "Move on the first of October, in two groups, and let six people work from home for good. It costs less than hiring six.",
+    "ar": "أن ننتقل في أول أكتوبر على دفعتين، وأن يعمل ستة من بيوتهم بصفة دائمة. هذا أرخص من توظيف ستة."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "And if I say that August stands?",
+    "ar": "وإن قلت إن أغسطس باقٍ؟"
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "Then I'll make August work as well as it can, and I'll tell my team that it's our decision. But I wanted you to have the number first.",
+    "ar": "حينها سأنجح أغسطس قدر المستطاع، وسأقول لفريقي إنه قرارنا. لكنني أردت أن يكون الرقم عندك أولًا."
+   },
+   {
+    "speaker": "Ingrid",
+    "voice": "uk-female",
+    "text": "Send me that number in one page. I can't promise you October.",
+    "ar": "أرسل إليّ ذلك الرقم في صفحة واحدة. لا أستطيع أن أعدك بأكتوبر."
+   },
+   {
+    "speaker": "Tarek",
+    "voice": "us-male",
+    "text": "I'm not asking for a promise. I'm asking you to look at a bus timetable.",
+    "ar": "لا أطلب وعدًا. أطلب منك أن تنظري في جدول حافلات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Tarek make the director willing to listen?",
+    "choices": [
+     "He accepts the decision but questions its timing.",
+     "He warns that his whole team is going to resign.",
+     "He asks for a larger salary."
+    ],
+    "answer": "He accepts the decision but questions its timing.",
+    "why": "لا يعيد فتح «هل» بل «متى»."
+   },
+   {
+    "q": "Why were the two numbers so different?",
+    "choices": [
+     "The report had asked the wrong question.",
+     "Some of the workers had changed their minds.",
+     "The new site had moved."
+    ],
+    "answer": "The report had asked the wrong question.",
+    "why": "سأل التقرير من سيشتكي لا من يستطيع الوصول."
+   },
+   {
+    "q": "What will he do if the answer is no?",
+    "choices": [
+     "Carry out the plan loyally",
+     "Look for another job",
+     "Complain to the press"
+    ],
+    "answer": "Carry out the plan loyally",
+    "why": "سأنجح أغسطس وأقول إنه قرارنا."
+   },
+   {
+    "q": "What does the last line suggest?",
+    "choices": [
+     "One simple fact makes his case.",
+     "The director is often late.",
+     "He has no more arguments."
+    ],
+    "answer": "One simple fact makes his case.",
+    "why": "جدول الحافلات وحده يكفي."
+   }
+  ],
+  "words": [
+   {
+    "en": "support",
+    "ar": "دعم"
+   },
+   {
+    "en": "suspicion",
+    "ar": "ريبة"
+   },
+   {
+    "en": "rough",
+    "ar": "صعب"
+   },
+   {
+    "en": "journey",
+    "ar": "رحلة"
+   },
+   {
+    "en": "proposing",
+    "ar": "يقترح"
+   },
+   {
+    "en": "timetable",
+    "ar": "جدول مواعيد"
+   },
+   {
+    "en": "hiring",
+    "ar": "توظيف"
+   },
+   {
+    "en": "site",
+    "ar": "موقع"
+   }
+  ],
+  "goalAr": "تعترض على قرار المدير بالأدلة، ثم تلتزم بما يُتفق عليه.",
+  "phrases": [
+   {
+    "en": "I'm not here to reopen",
+    "ar": "لست هنا لأعيد فتح"
+   },
+   {
+    "en": "My concern is that",
+    "ar": "ما يقلقني هو"
+   },
+   {
+    "en": "What are you proposing?",
+    "ar": "ماذا تقترح؟"
+   },
+   {
+    "en": "for good",
+    "ar": "بصفة دائمة"
+   },
+   {
+    "en": "if I say that August stands",
+    "ar": "إن قلت إن أغسطس باقٍ"
+   },
+   {
+    "en": "I'll make August work",
+    "ar": "سأنجح أغسطس"
+   },
+   {
+    "en": "in one page",
+    "ar": "في صفحة واحدة"
+   },
+   {
+    "en": "with some suspicion",
+    "ar": "بشيء من الريبة"
+   }
+  ],
+  "roleplay": "Your director has made a decision that will hurt your team; the tutor is the director, who dislikes reopened debates but respects new facts and practical proposals."
+ },
+ "log": []
+}

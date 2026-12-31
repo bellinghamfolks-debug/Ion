@@ -40,7 +40,7 @@ struct PrivacyView: View {
     var body: some View {
         LegalDocumentView(
             title: L("سياسة الخصوصية"),
-            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
             intro: privacyIntro,
             sections: privacySections
         )
@@ -95,7 +95,7 @@ struct PrivacyView: View {
                 "في تدريب النطق والمحادثة النصية يحفظ EnglishNova النتائج التعليمية المشتقة فقط، مثل النص المتعرّف إليه والدرجات والكلمات التي تحتاج إلى مراجعة، ولا يرفع ملف التسجيل الصوتي الخام إلى خادمه. المكالمة المباشرة وتقييم النطق من صوتك استثناءان موضّحان في قسميهما."
             ]),
             .init(title: "تقييم النطق والطلاقة من صوتك", paragraphs: [
-                "في «أصوات يصعب نطقها» و«النبر والنغمة» وتمارين التحدّث التي تطلب فيها تقييمًا دقيقًا، وفي «دقيقة بلا توقف»، يُرسل تسجيلك القصير إلى خادم EnglishNova ومنه إلى خدمة الذكاء الاصطناعي ليُحلَّل، ثم لا يُحفظ على الخادم. تُحفظ في تقدّمك النتيجة والكلمات التي تحتاج إلى تدريب.",
+                "في «أصوات يصعب نطقها» و«النبر والنغمة» وتمارين التحدّث التي تطلب فيها تقييمًا دقيقًا، وفي «دقيقة بلا توقف»، وفي المحاولتين الأولى والثالثة من «مهمات تكلّم»، يُرسل تسجيلك القصير إلى خادم EnglishNova ومنه إلى خدمة الذكاء الاصطناعي ليُحلَّل، ثم لا يُحفظ على الخادم. تُحفظ في تقدّمك النتيجة والكلمات التي تحتاج إلى تدريب.",
                 "تسجيلات «صوتي كل شهر» تبقى على جهازك، ويمكنك حذف أي تسجيل منها. الأنشطة التي لا تطلب فيها تقييمًا لا ترسل صوتك.",
                 "في الدرس بلا لمس يتعرّف جهازك على إجابتك بخدمة Apple، ولا يُرسل الصوت إلى خادم EnglishNova."
             ]),
@@ -132,7 +132,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "بيانات تبقى على جهازك", paragraphs: [
                 "صورة الملف الشخصي المختارة داخل التطبيق تبقى على الجهاز ولا تُرفع إلى خادم EnglishNova.",
-                "تبقى على جهازك أيضًا: جلسة اليوم وما أنجزته فيها، وحماية السلسلة، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة، وتسجيلات «صوتي كل شهر»، والدروس التي صنعتها من نصوصك، والأصوات التي نزّلتها.",
+                "تبقى على جهازك أيضًا: جلسة اليوم وما أنجزته فيها، وحماية السلسلة، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة، وتسجيلات «صوتي كل شهر»، والدروس التي صنعتها من نصوصك، ومسودات دروس الكتابة ما لم تطلب تصحيحها، وخطة اليوم، والأصوات التي نزّلتها.",
                 "رمز جلسة تسجيل الدخول يُحفظ في Keychain على الجهاز. كما قد تبقى محادثات المدرّب وملفات النسخ المحلية داخل مساحة التطبيق إلى أن تحذفها أو تحذف التطبيق."
             ]),
             .init(title: "التشخيص", paragraphs: [
@@ -235,7 +235,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "Data on your device", paragraphs: [
                 "Your in-app profile photo remains on your device. The sign-in session token is stored in Keychain. Tutor history and local backup files may also remain in the app's local storage until removed.",
-                "Today's session progress, streak freezes, your voice choice, mock-test results before sync, My voice each month recordings, lessons made from your texts and downloaded voices also stay on your device."
+                "Today's session progress, streak freezes, your voice choice, mock-test results before sync, My voice each month recordings, lessons made from your texts, drafts in writing lessons unless you ask for a correction, today's plan and downloaded voices also stay on your device."
             ]),
             .init(title: "Diagnostics", paragraphs: [
                 "The app keeps a technical log on your device to find faults: screens opened, how long they took to load, network and audio errors, hangs and crashes. It never contains your answers, what you say or your password, and emails and tokens are removed automatically.",
@@ -268,7 +268,7 @@ struct TermsOfUseView: View {
     var body: some View {
         LegalDocumentView(
             title: L("شروط الاستخدام"),
-            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
             intro: termsIntro,
             sections: termsSections
         )
@@ -387,7 +387,7 @@ struct AccessibilityStatementView: View {
     var body: some View {
         LegalDocumentView(
             title: L("بيان الوصولية"),
-            updated: LE("آخر تحديث: 30 ديسمبر 2026 (الإصدار 3.0)", "Last updated: December 30, 2026 (version 3.0)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
             intro: LE("نريد أن يتعلّم الجميع الإنجليزية في EnglishNova، ومنهم من يستخدم VoiceOver أو التحكم بالمفاتيح أو الخط الكبير. نسعى إلى مطابقة إرشادات WCAG 2.2 بمستوى AA وإرشادات Apple للوصولية، ونصلح ما يُبلَّغ عنه بأولوية.",
                       "We want everyone to learn English with EnglishNova, including people who use VoiceOver, Switch Control or large text. We aim to meet WCAG 2.2 Level AA and Apple's accessibility guidelines, and we fix reported issues as a priority."),
             sections: sections

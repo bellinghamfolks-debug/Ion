@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Alas, I Cannot",
+  "titleAr": "يؤسفني أنني لا أستطيع",
+  "lines": [
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "You've had eleven invitations this week, and you've accepted nine. When are you planning to write the book?",
+    "ar": "وصلتك إحدى عشرة دعوة هذا الأسبوع وقبلت تسعًا. متى تنوين كتابة الكتاب؟"
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "I can't bear to disappoint people.",
+    "ar": "لا أطيق أن أخيب آمال الناس."
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "You disappoint your publisher daily.",
+    "ar": "أنت تخيبين أمل ناشرك كل يوم."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "He's used to it. Very well, teach me. What do I say to the Flower Society?",
+    "ar": "لقد اعتاد ذلك. حسنًا، علّمني. ماذا أقول لجمعية الزهور؟"
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "What would you like to say?",
+    "ar": "ماذا تودين أن تقولي؟"
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "\"I'd be delighted, although unfortunately my schedule is rather full at present, but perhaps later in the year.\"",
+    "ar": "«سيسرني ذلك، لكن جدولي مزدحم حاليًا للأسف، وربما في وقت لاحق من السنة»."
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "You've just agreed to October.",
+    "ar": "لقد وافقت للتو على أكتوبر."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "I did nothing of the kind!",
+    "ar": "لم أفعل شيئًا من هذا!"
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "You gave a reason. A reason is an invitation to solve it. They'll write back and offer you the fall, and a driver.",
+    "ar": "قدمتِ سببًا. والسبب دعوة إلى حله. سيردون ويعرضون عليك الخريف وسائقًا."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "Then I should be rude?",
+    "ar": "هل أكون فظة إذن؟"
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "You should be finished. Thank them, decline, wish them well. Three sentences, and no door left open that you don't intend to walk through.",
+    "ar": "بل كوني حاسمة. اشكريهم واعتذري وتمني لهم التوفيق. ثلاث جمل، ولا باب مفتوح لا تنوين دخوله."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "\"Thank you for thinking of me. I'm not able to accept. I hope that the day is a great success.\" It looks naked.",
+    "ar": "«شكرًا لتفكيركم فيّ. لا أستطيع القبول. أتمنى لليوم كل النجاح». تبدو عارية."
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "It looks like a woman who's writing a book.",
+    "ar": "تبدو كامرأة تؤلف كتابًا."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "There was a novelist who used to reply, \"Alas, I cannot.\" Nothing else. I thought him terribly grand.",
+    "ar": "كان هناك روائي يرد بقوله «يؤسفني أنني لا أستطيع» ولا شيء غير ذلك. كنت أظنه متعاليًا جدًا."
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "And now?",
+    "ar": "والآن؟"
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "Now I notice that he wrote thirty novels. Pass me the Flower Society.",
+    "ar": "الآن ألاحظ أنه كتب ثلاثين رواية. ناولني رسالة جمعية الزهور."
+   },
+   {
+    "speaker": "Noel",
+    "voice": "young-male",
+    "text": "While you're at it, there's a message here from your sister, about Sunday.",
+    "ar": "وبالمناسبة، هنا رسالة من أختك عن يوم الأحد."
+   },
+   {
+    "speaker": "Harriet",
+    "voice": "uk-female",
+    "text": "Ah. For her, I think, I'll keep the reasons in. And the door.",
+    "ar": "آه. أما هي فأظن أنني سأبقي لها الأسباب. والباب أيضًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why is giving a reason a mistake, according to Noel?",
+    "choices": [
+     "People will try to remove the obstacle.",
+     "People will think that it's a lie.",
+     "People will feel sorry for the writer."
+    ],
+    "answer": "People will try to remove the obstacle.",
+    "why": "السبب دعوة إلى حله."
+   },
+   {
+    "q": "What makes her new reply effective?",
+    "choices": [
+     "It is kind and leaves nothing to negotiate.",
+     "It explains her situation in full detail.",
+     "It promises an answer later in the year."
+    ],
+    "answer": "It is kind and leaves nothing to negotiate.",
+    "why": "شكر واعتذار وتمنيات، بلا باب مفتوح."
+   },
+   {
+    "q": "Why does she treat her sister differently?",
+    "choices": [
+     "With her, she wants the relationship open.",
+     "With her, she is afraid of starting a quarrel.",
+     "With her, she has already said yes."
+    ],
+    "answer": "With her, she wants the relationship open.",
+    "why": "تبقي الأسباب والباب لأختها."
+   }
+  ],
+  "words": [
+   {
+    "en": "disappoint",
+    "ar": "يخيب الأمل"
+   },
+   {
+    "en": "delighted",
+    "ar": "مسرور جدًا"
+   },
+   {
+    "en": "at present",
+    "ar": "حاليًا"
+   },
+   {
+    "en": "decline",
+    "ar": "يعتذر عن"
+   },
+   {
+    "en": "intend",
+    "ar": "ينوي"
+   }
+  ]
+ },
+ "log": []
+}

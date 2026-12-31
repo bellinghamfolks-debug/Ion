@@ -1,0 +1,158 @@
+{
+ "doc": {
+  "title": "One Reference, Please",
+  "titleAr": "تزكية من فضلك",
+  "lines": [
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "Mr. Farrow? I'm ringing about a former employee of yours, Daniel Quill. He's given us your name.",
+    "ar": "السيد فارو؟ أتصل بشأن موظف سابق عندك، دانيال كويل. أعطانا اسمك."
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "Has he? Well. What would you like to know?",
+    "ar": "حقًا؟ حسنًا. ماذا تودين أن تعرفي؟"
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "How would you describe his work?",
+    "ar": "كيف تصف عمله؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "His work was always finished.",
+    "ar": "كان عمله مكتملًا دائمًا."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "On time?",
+    "ar": "في موعده؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "It was always finished.",
+    "ar": "كان مكتملًا دائمًا."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "I see. And how did he get on with his colleagues?",
+    "ar": "فهمت. وكيف كانت علاقته بزملائه؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "They still talk about him.",
+    "ar": "ما زالوا يتحدثون عنه."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "In a good way?",
+    "ar": "بخير؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "We gave him a very large card when he left. Everybody signed it, quite quickly.",
+    "ar": "أعطيناه بطاقة كبيرة جدًا حين رحل. وقّعها الجميع بسرعة لافتة."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "Mr. Farrow, may I ask one direct question? Would you hire him again?",
+    "ar": "السيد فارو، هل لي بسؤال مباشر؟ هل توظفه مرة أخرى؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "For a job where he works alone, with his own deadlines, I'd hire him tomorrow. He's the best draftsman I've ever met.",
+    "ar": "لعمل ينفرد به ويحدد مواعيده بنفسه أوظفه غدًا. هو أفضل رسام هندسي قابلته."
+   },
+   {
+    "speaker": "B",
+    "voice": "uk-female",
+    "text": "And for a team of twelve in one room?",
+    "ar": "ولفريق من اثني عشر في غرفة واحدة؟"
+   },
+   {
+    "speaker": "F",
+    "voice": "us-male",
+    "text": "How thick are your walls?",
+    "ar": "ما سُمك جدرانكم؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Mr. Farrow repeat \"always finished\"?",
+    "choices": [
+     "He avoids saying that it was late",
+     "He didn't hear the question correctly",
+     "He is proud of his company"
+    ],
+    "answer": "He avoids saying that it was late",
+    "why": "يتجنب القول إنه يتأخر."
+   },
+   {
+    "q": "What does \"Everybody signed it, quite quickly\" suggest?",
+    "choices": [
+     "They were glad to see him go",
+     "They were very busy that day",
+     "They admired his drawings"
+    ],
+    "answer": "They were glad to see him go",
+    "why": "فرحوا برحيله."
+   },
+   {
+    "q": "What kind of job would suit Daniel?",
+    "choices": [
+     "Independent work with flexible dates",
+     "Leading a large team",
+     "Selling to customers by phone"
+    ],
+    "answer": "Independent work with flexible dates",
+    "why": "يعمل وحده وبمواعيده."
+   },
+   {
+    "q": "What is the answer to the last real question?",
+    "choices": [
+     "He would be a poor choice for that room",
+     "He would be perfect for that room",
+     "He would need a higher salary"
+    ],
+    "answer": "He would be a poor choice for that room",
+    "why": "سؤال الجدران جواب مهذب بالنفي."
+   }
+  ],
+  "words": [
+   {
+    "en": "former",
+    "ar": "سابق"
+   },
+   {
+    "en": "employee",
+    "ar": "موظف"
+   },
+   {
+    "en": "hire",
+    "ar": "يوظف"
+   },
+   {
+    "en": "deadlines",
+    "ar": "مواعيد نهائية"
+   },
+   {
+    "en": "direct",
+    "ar": "مباشر"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

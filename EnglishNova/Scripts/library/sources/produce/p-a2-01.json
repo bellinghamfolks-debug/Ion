@@ -1,0 +1,229 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Checking in and checking out",
+  "titleAr": "في الفندق",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "وصلت إلى الاستقبال ولك حجز باسم سالم",
+    "given": "",
+    "answers": [
+     "Hello, I have a reservation. My name is Salem.",
+     "Hi, I have a reservation under Salem.",
+     "Hello, I have a reservation under the name Salem.",
+     "I have a reservation under Salem.",
+     "I have a reservation under the name Salem.",
+     "Hi, I have a reservation under the name Salem.",
+     "Hello, I have a reservation under Salem."
+    ],
+    "why": "under مع اسم الحجز."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل الإفطار مشمول؟",
+    "given": "",
+    "answers": [
+     "Is breakfast included?"
+    ],
+    "why": "included صفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The room is more small than the picture.",
+    "answers": [
+     "The room is smaller than the picture."
+    ],
+    "why": "صفة قصيرة: smaller."
+   },
+   {
+    "kind": "re",
+    "ask": "اشتكِ بلطف وابدأ بـ I'm afraid",
+    "given": "The shower doesn't work.",
+    "answers": [
+     "I'm afraid the shower doesn't work.",
+     "I'm afraid the shower isn't working.",
+     "I'm afraid that the shower doesn't work."
+    ],
+    "why": "تخفيف للشكوى."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "What time do we have to check ____?",
+    "answers": [
+     "out"
+    ],
+    "why": "مغادرة الفندق."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنني أن أترك حقيبتي هنا حتى المساء؟",
+    "given": "",
+    "answers": [
+     "Can I leave my bag here until the evening?",
+     "Can I leave my bag here until evening?",
+     "Could I leave my bag here until the evening?",
+     "Can I leave my suitcase here until the evening?",
+     "Can I leave my bag here until this evening?"
+    ],
+    "why": "until حتى."
+   },
+   {
+    "kind": "say",
+    "ask": "لا يوجد ماء ساخن. اتصل بالاستقبال وأخبرهم برقم الغرفة 12",
+    "given": "",
+    "answers": [
+     "Hello, this is room 12. There's no hot water.",
+     "Hi, this is room 12. There's no hot water.",
+     "Hello, this is room 12. There is no hot water.",
+     "There's no hot water in room 12.",
+     "There is no hot water in room 12."
+    ],
+    "why": "عرّف بنفسك برقم الغرفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We stayed there since three nights.",
+    "answers": [
+     "We stayed there for three nights."
+    ],
+    "why": "مدة مع for."
+   },
+   {
+    "kind": "re",
+    "ask": "اطلب غرفة أهدأ بـ Could I have",
+    "given": "This room is noisy.",
+    "answers": [
+     "Could I have a quieter room, please?",
+     "Could I have a quieter room?",
+     "Could I have a quiet room, please?"
+    ],
+    "why": "طلب بدل شكوى."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة clean",
+    "given": "The room hasn't been ____ yet.",
+    "answers": [
+     "cleaned"
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المفتاح لا يفتح الباب.",
+    "given": "",
+    "answers": [
+     "The key doesn't open the door.",
+     "The key won't open the door."
+    ],
+    "why": "won't هنا بمعنى يأبى."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ because",
+    "given": "We changed hotels. The Wi-Fi was terrible.",
+    "answers": [
+     "We changed hotels because the Wi-Fi was terrible."
+    ],
+    "why": "سبب."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الموظف: How was your stay? أعجبك كل شيء إلا الضجيج",
+    "given": "",
+    "answers": [
+     "It was good, but it was noisy.",
+     "Everything was good except the noise.",
+     "It was nice, but a little noisy.",
+     "Everything was great except the noise.",
+     "It was great, but it was a little noisy.",
+     "It was good, but a little noisy."
+    ],
+    "why": "مدح ثم ملاحظة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There isn't enough towels.",
+    "answers": [
+     "There aren't enough towels."
+    ],
+    "why": "towels جمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: نود أن نبقى ليلة أخرى.",
+    "given": "",
+    "answers": [
+     "We'd like to stay another night.",
+     "We would like to stay another night.",
+     "We'd like to stay one more night.",
+     "We would like to stay one more night."
+    ],
+    "why": "another مع المفرد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Our room looks ____ onto the sea.",
+    "answers": [
+     "out"
+    ],
+    "why": "look out onto يطل على."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال مهذب وابدأ بـ Do you know",
+    "given": "Where is the elevator?",
+    "answers": [
+     "Do you know where the elevator is?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كم سعر الليلة الواحدة؟",
+    "given": "",
+    "answers": [
+     "How much is it per night?",
+     "How much is one night?",
+     "How much does it cost per night?",
+     "How much is a night?",
+     "How much is the room per night?"
+    ],
+    "why": "per night لليلة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The staff was very friendly and helped us with the baggages.",
+    "answers": [
+     "The staff was very friendly and helped us with the baggage.",
+     "The staff were very friendly and helped us with the baggage.",
+     "The staff was very friendly and helped us with the bags.",
+     "The staff was very friendly and helped us with our bags."
+    ],
+    "why": "baggage لا تُجمع."
+   },
+   {
+    "kind": "say",
+    "ask": "دفعوا منك ليلتين وأنت بقيت ليلة. صحح لهم",
+    "given": "",
+    "answers": [
+     "Sorry, I only stayed one night.",
+     "I'm sorry, but I only stayed one night.",
+     "Excuse me, I only stayed one night.",
+     "I think there's a mistake. I only stayed one night.",
+     "There's a mistake. I only stayed one night.",
+     "I only stayed one night."
+    ],
+    "why": "حقيقة بلا غضب."
+   }
+  ]
+ },
+ "log": []
+}

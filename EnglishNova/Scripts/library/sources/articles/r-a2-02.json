@@ -1,0 +1,87 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Why Do Cats Bring You Things?",
+  "titleAr": "لماذا تجلب لك القطط الأشياء؟",
+  "area": "how things work",
+  "paragraphs": [
+   {
+    "text": "You are sitting on the sofa. Your cat walks in with something in its mouth. It puts a toy, or a dead mouse, at your feet. Then it looks at you. What does it want?",
+    "ar": "أنت جالس على الأريكة. تدخل قطتك وفي فمها شيء. تضع لعبة أو فأرًا ميتًا عند قدميك، ثم تنظر إليك. ماذا تريد؟"
+   },
+   {
+    "text": "Nobody can ask a cat, so nobody is completely sure. But people who study cats have some ideas. Cats are hunters, even when their bowl is full. A home is a safe place, so a cat often carries its catch home. It is not always a present for you. Maybe you are just sitting in the cat's favorite place.",
+    "ar": "لا أحد يستطيع أن يسأل القطة، فلا أحد متأكد تمامًا. لكن من يدرسون القطط لديهم بعض الأفكار. القطط صيادة حتى حين يكون وعاؤها ممتلئًا. والبيت مكان آمن، فكثيرًا ما تحمل القطة صيدها إليه. ليس دائمًا هدية لك، فربما كنت جالسًا في مكانها المفضل فحسب."
+   },
+   {
+    "text": "What should you do? Don't shout, because the cat won't understand why. Take the mouse away quietly, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.",
+    "ar": "ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بهدوء واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the writer say \"nobody is completely sure\"?",
+    "choices": [
+     "Cats can't explain themselves",
+     "Nobody studies cats",
+     "Cats never hunt"
+    ],
+    "answer": "Cats can't explain themselves",
+    "why": "لا أحد يستطيع أن يسأل القطة.",
+    "kind": "infer"
+   },
+   {
+    "q": "Here, a cat's \"catch\" is ____.",
+    "choices": [
+     "the animal it caught",
+     "a game with a ball",
+     "a part of the door"
+    ],
+    "answer": "the animal it caught",
+    "why": "ما اصطادته.",
+    "kind": "word"
+   },
+   {
+    "q": "The last paragraph gives ____.",
+    "choices": [
+     "advice",
+     "a story",
+     "a warning about toys"
+    ],
+    "answer": "advice",
+    "why": "ماذا عليك أن تفعل.",
+    "kind": "purpose"
+   },
+   {
+    "q": "Why shouldn't you shout?",
+    "choices": [
+     "The cat won't know the reason",
+     "The mouse may wake up",
+     "The neighbors are asleep"
+    ],
+    "answer": "The cat won't know the reason",
+    "why": "القطة لن تفهم السبب.",
+    "kind": "detail"
+   }
+  ],
+  "words": [
+   {
+    "en": "hunters",
+    "ar": "صيادة"
+   },
+   {
+    "en": "completely sure",
+    "ar": "متأكد تمامًا"
+   },
+   {
+    "en": "quietly",
+    "ar": "بهدوء"
+   },
+   {
+    "en": "may",
+    "ar": "قد"
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Any Questions for Us?",
+  "titleAr": "هل عندك أسئلة لنا؟",
+  "lines": [
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "That concludes our questions. Is there anything that you'd like to ask us?",
+    "ar": "بهذا تنتهي أسئلتنا. هل هناك ما تودين أن تسألينا عنه؟"
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "Yes, thank you. Who had this job before, and why did they leave it?",
+    "ar": "نعم، شكرًا. من كان يشغل هذه الوظيفة قبل ذلك، ولماذا تركها؟"
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "A very capable colleague. She moved on to pursue other opportunities.",
+    "ar": "زميلة قديرة جدًا. انتقلت سعيًا وراء فرص أخرى."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "And the person before her?",
+    "ar": "ومن سبقها؟"
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "He also... pursued opportunities.",
+    "ar": "هو أيضًا... سعى وراء فرص."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "How long did each of them stay, if you don't mind my asking?",
+    "ar": "كم بقي كل منهما، إن لم يكن لديك مانع من السؤال؟"
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "Eight months. And, let me see, seven.",
+    "ar": "ثمانية أشهر. ودعيني أرى، سبعة."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "I see that the post reports to two directors. When they disagree, whose word is final?",
+    "ar": "ألاحظ أن الوظيفة تتبع مديرين اثنين. حين يختلفان، لمن الكلمة الأخيرة؟"
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "They have an excellent relationship.",
+    "ar": "علاقتهما ممتازة."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "I'm sure they do. Could you tell me about the last time that they disagreed?",
+    "ar": "لا أشك في ذلك. هل تخبرني عن آخر مرة اختلفا فيها؟"
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "You're rather thorough, aren't you?",
+    "ar": "أنت دقيقة جدًا، أليس كذلك؟"
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "The advertisement asked for it. \"Meticulous, unafraid of difficult conversations.\"",
+    "ar": "الإعلان طلب ذلك. «دقيقة لا تخشى المحادثات الصعبة»."
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "So it did. Very well. This morning, as it happens. Over whether to advertise the post at all.",
+    "ar": "هكذا كان فعلًا. حسنًا. هذا الصباح، كما حدث. بشأن الإعلان عن الوظيفة أصلًا."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "Thank you. That's the first answer I've been able to use.",
+    "ar": "شكرًا. هذا أول جواب أستطيع أن أستفيد منه."
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "I suppose we've put you off.",
+    "ar": "أظن أننا نفّرناك."
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "On the contrary. I could do this work well, provided that one of them, and only one, decides what it is. If you can put a name in the contract, I'd be glad to talk again.",
+    "ar": "على العكس. أستطيع أن أؤدي هذا العمل جيدًا بشرط أن يقرر أحدهما، وواحد فقط، ما هو. إن استطعتم أن تضعوا اسمًا في العقد يسرني أن نتحدث مجددًا."
+   },
+   {
+    "speaker": "Panel",
+    "voice": "uk-male",
+    "text": "And if we can't?",
+    "ar": "وإن لم نستطع؟"
+   },
+   {
+    "speaker": "Shirin",
+    "voice": "us-female",
+    "text": "Then I've saved you seven months.",
+    "ar": "أكون قد وفرت عليكم سبعة أشهر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What do Shirin's first questions uncover?",
+    "choices": [
+     "People don't stay long in the post.",
+     "The salary has been cut twice.",
+     "The company is about to close."
+    ],
+    "answer": "People don't stay long in the post.",
+    "why": "ثمانية أشهر ثم سبعة."
+   },
+   {
+    "q": "How does she keep the interviewer from avoiding the point?",
+    "choices": [
+     "by asking for a specific recent example",
+     "by threatening to walk out of the room",
+     "by quoting what a former worker told her"
+    ],
+    "answer": "by asking for a specific recent example",
+    "why": "«آخر مرة اختلفا فيها»."
+   },
+   {
+    "q": "What condition does she set?",
+    "choices": [
+     "One person must have clear authority.",
+     "She must be able to work from home.",
+     "Both directors must interview her again."
+    ],
+    "answer": "One person must have clear authority.",
+    "why": "اسم واحد في العقد."
+   }
+  ],
+  "words": [
+   {
+    "en": "capable",
+    "ar": "قدير"
+   },
+   {
+    "en": "pursue",
+    "ar": "يسعى وراء"
+   },
+   {
+    "en": "thorough",
+    "ar": "دقيق شامل"
+   },
+   {
+    "en": "meticulous",
+    "ar": "شديد الدقة"
+   },
+   {
+    "en": "provided that",
+    "ar": "بشرط أن"
+   }
+  ]
+ },
+ "log": []
+}

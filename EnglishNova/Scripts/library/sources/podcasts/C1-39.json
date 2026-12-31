@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Twice as Likely",
+  "titleAr": "ضعف الاحتمال",
+  "lines": [
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "I'll come straight to it, Doctor. I read that these tablets double the risk of a clot.",
+    "ar": "سأدخل في الموضوع مباشرة يا دكتورة. قرأت أن هذه الأقراص تضاعف خطر الجلطة."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "I'm glad you brought it instead of simply stopping them. Have you still been taking them?",
+    "ar": "يسرني أنك جئت بالموضوع ولم تتوقف عنها ببساطة. هل ما زلت تتناولها؟"
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "With my teeth clenched.",
+    "ar": "وأنا أصر على أسناني."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "Let's look at the word \"double.\" Double what?",
+    "ar": "لننظر إلى كلمة «تضاعف». تضاعف ماذا؟"
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "It didn't say.",
+    "ar": "لم تذكر المقالة ذلك."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "They very often don't. In the study I think you mean, it was one person in ten thousand without the tablets, and two with them.",
+    "ar": "كثيرًا ما لا يذكرون. في الدراسة التي أظنك تقصدها كان الأمر شخصًا واحدًا من كل عشرة آلاف دون الأقراص، واثنين معها."
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "So it has doubled.",
+    "ar": "إذن فقد تضاعف."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "It has. The headline was perfectly true. It was also one extra person in ten thousand, and that's true as well.",
+    "ar": "نعم. كان العنوان صحيحًا تمامًا. وهو أيضًا شخص واحد إضافي من عشرة آلاف، وهذا صحيح كذلك."
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "One of those sentences ruined my week.",
+    "ar": "إحدى هاتين الجملتين أفسدت أسبوعي."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "Whenever anyone tells you that something is twice, or half, or forty percent up, ask them, \"Out of how many?\"",
+    "ar": "كلما قال لك أحد إن شيئًا تضاعف أو انخفض إلى النصف أو ارتفع أربعين بالمئة فاسأله: «من كم؟»"
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "And what would happen if I did stop?",
+    "ar": "وماذا يحدث لو توقفت فعلًا؟"
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "That's the other half of the scales, and the article left it out. For somebody with your history, that risk is a good deal larger than one in ten thousand.",
+    "ar": "هذه هي الكفة الأخرى من الميزان، والمقالة أغفلتها. لمن له تاريخك المرضي ذلك الخطر أكبر كثيرًا من واحد في عشرة آلاف."
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "You're not telling me that there's nothing to worry about.",
+    "ar": "أنت لا تقولين لي إنه لا داعي للقلق."
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "No, because it wouldn't be true, and you'd stop believing me about the rest. There are signs that I'd want you to act on at once. I'll go through them, and you'll take them home in writing.",
+    "ar": "لا، لأنه لن يكون صحيحًا، ولأنك ستكف عن تصديقي في الباقي. هناك علامات أريدك أن تتصرف فورًا إن ظهرت. سأمر عليها معك وتأخذها مكتوبة."
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "My daughter will want to know which it is, then. Safe or dangerous?",
+    "ar": "ستريد ابنتي أن تعرف أيهما إذن. آمنة أم خطرة؟"
+   },
+   {
+    "speaker": "Dr. Quill",
+    "voice": "uk-female",
+    "text": "Tell her that it's a small risk taken in order to avoid a bigger one. If she'd like better odds than that, she'll have to stay out of cars.",
+    "ar": "قل لها إنها مخاطرة صغيرة نقبلها لتجنب أكبر منها. وإن أرادت احتمالات أفضل من ذلك فعليها أن تبتعد عن السيارات."
+   },
+   {
+    "speaker": "Mr. Haddad",
+    "voice": "us-male",
+    "text": "I may leave out the part about the cars.",
+    "ar": "قد أحذف الجزء الخاص بالسيارات."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How could the headline be both true and misleading?",
+    "choices": [
+     "It gave a ratio without the actual numbers.",
+     "It described a different kind of tablet.",
+     "It used a study that nobody had checked."
+    ],
+    "answer": "It gave a ratio without the actual numbers.",
+    "why": "«تضاعف» دون ذكر من كم."
+   },
+   {
+    "q": "Why won't Dr. Quill say that there is no risk?",
+    "choices": [
+     "It would be untrue and would damage his trust.",
+     "It would make him forget to take the tablets.",
+     "It would be against the wishes of his daughter."
+    ],
+    "answer": "It would be untrue and would damage his trust.",
+    "why": "لن يكون صحيحًا وسيكف عن تصديقها."
+   },
+   {
+    "q": "What had the article failed to consider?",
+    "choices": [
+     "the danger of not taking the medicine",
+     "the price of the medicine abroad",
+     "the names of the patients in the study"
+    ],
+    "answer": "the danger of not taking the medicine",
+    "why": "الكفة الأخرى من الميزان."
+   }
+  ],
+  "words": [
+   {
+    "en": "clenched",
+    "ar": "مطبق بشدة"
+   },
+   {
+    "en": "headline",
+    "ar": "عنوان رئيسي"
+   },
+   {
+    "en": "scales",
+    "ar": "ميزان"
+   },
+   {
+    "en": "in writing",
+    "ar": "كتابة"
+   },
+   {
+    "en": "out of how many",
+    "ar": "من كم"
+   }
+  ]
+ },
+ "log": []
+}

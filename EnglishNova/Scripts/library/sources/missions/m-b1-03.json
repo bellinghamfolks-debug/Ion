@@ -1,0 +1,60 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Apologize for a Real Mistake",
+  "titleAr": "اعتذر عن خطأ حقيقي",
+  "area": "friends",
+  "goals": [
+   "اعترف بالخطأ دون أعذار.",
+   "أظهر أنك تفهم شعوره.",
+   "اقترح كيف تصلحه."
+  ],
+  "phrases": [
+   {
+    "en": "There's no excuse",
+    "ar": "لا عذر لي"
+   },
+   {
+    "en": "You must have felt",
+    "ar": "لا بد أنك شعرت"
+   },
+   {
+    "en": "I should have",
+    "ar": "كان ينبغي أن"
+   },
+   {
+    "en": "Let me make it up to you",
+    "ar": "دعني أعوضك"
+   }
+  ],
+  "model": [
+   {
+    "en": "I forgot your birthday, and I found out that you waited for me. There's no excuse.",
+    "ar": "نسيت عيد ميلادك وعرفت أنك انتظرتني. لا عذر لي."
+   },
+   {
+    "en": "You must have felt terrible, sitting there and looking at the door.",
+    "ar": "لا بد أنك شعرت شعورًا فظيعًا وأنت جالس تنظر إلى الباب."
+   },
+   {
+    "en": "I should have written it down, and I should have answered my phone.",
+    "ar": "كان ينبغي أن أكتبه، وكان ينبغي أن أرد على هاتفي."
+   },
+   {
+    "en": "I can't give you that evening back, but let me make it up to you.",
+    "ar": "لا أستطيع أن أعيد إليك ذلك المساء، لكن دعني أعوضك."
+   },
+   {
+    "en": "Same restaurant, any day you choose, and I'll be there an hour early.",
+    "ar": "المطعم نفسه، في أي يوم تختاره، وسأكون هناك قبل الموعد بساعة."
+   }
+  ],
+  "situation": "نسيت عيد ميلاد صديقك المقرب، ثم عرفت أنه انتظرك في المطعم.",
+  "role": "You are the friend who waited for an hour in a restaurant. You are hurt but polite. Accept the apology only if the person doesn't make excuses.",
+  "opening": {
+   "en": "Hi. I didn't think you'd call.",
+   "ar": "مرحبًا. لم أظن أنك ستتصل."
+  }
+ },
+ "log": []
+}

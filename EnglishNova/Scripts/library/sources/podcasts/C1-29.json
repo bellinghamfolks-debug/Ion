@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Proof of Life",
+  "titleAr": "إثبات الحياة",
+  "lines": [
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "I'm sorry, sir, but according to our records, you passed away in March.",
+    "ar": "آسفة يا سيدي، لكن وفقًا لسجلاتنا توفيت في مارس."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "I did wonder why the letters had become so respectful.",
+    "ar": "كنت أتساءل لماذا صارت الرسائل محترمة إلى هذا الحد."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "To restore the pension, I'd need to see proof of life.",
+    "ar": "لإعادة المعاش أحتاج إلى أن أرى إثبات حياة."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "I'm breathing on your glass.",
+    "ar": "أنا أتنفس على زجاجك."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "It has to be a document issued within the last three months.",
+    "ar": "لا بد أن يكون وثيقة صادرة خلال الأشهر الثلاثة الأخيرة."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "Since I've been dead for five, no office will issue me one. I've tried four of them.",
+    "ar": "بما أنني ميت منذ خمسة أشهر فلن يصدر لي أي مكتب وثيقة. جربت أربعة."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Do you have a relative who could testify that you're alive?",
+    "ar": "هل لك قريب يستطيع أن يشهد بأنك حي؟"
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "My sister could. She'd need to bring her proof that I'm her brother, and that's kept in this building, in the file of a dead man.",
+    "ar": "أختي تستطيع. لكنها ستحتاج إلى إثبات أنني أخوها، وهو محفوظ في هذا المبنى، في ملف رجل ميت."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "I do see the difficulty.",
+    "ar": "أرى الصعوبة فعلًا."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "You see it more clearly than the last young man did. He offered me his condolences.",
+    "ar": "ترينها أوضح من الشاب السابق. لقد قدم لي تعازيه."
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "The trouble is that the system won't let me change a date of death. It assumes that nobody would ask.",
+    "ar": "المشكلة أن النظام لا يسمح لي بتغيير تاريخ وفاة. إنه يفترض أن أحدًا لن يطلب ذلك."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "What does it let you do?",
+    "ar": "وبماذا يسمح لك؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "I can report a change of address.",
+    "ar": "أستطيع أن أسجل تغيير عنوان."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "From where?",
+    "ar": "من أين؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Well, that's the thing. If a dead person moves house, it goes to a human being upstairs. It's the only form that does.",
+    "ar": "هذه هي المسألة. إن انتقل شخص ميت إلى بيت جديد يصل الأمر إلى إنسان في الطابق العلوي. إنه النموذج الوحيد الذي يفعل ذلك."
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "Young lady, how long have you been waiting to use that?",
+    "ar": "يا ابنتي، منذ متى وأنت تنتظرين أن تستعملي هذا؟"
+   },
+   {
+    "speaker": "Clerk",
+    "voice": "us-female",
+    "text": "Since April. You're my ninth. Would you say you'd moved recently, sir?",
+    "ar": "منذ أبريل. أنت التاسع عندي. هل تقول إنك انتقلت مؤخرًا يا سيدي؟"
+   },
+   {
+    "speaker": "Mr. Abel",
+    "voice": "uk-male",
+    "text": "Only to the front of the queue. Put that.",
+    "ar": "إلى أول الطابور فقط. اكتبي ذلك."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What makes Mr. Abel's situation absurd?",
+    "choices": [
+     "He needs papers that only the living can get.",
+     "He has forgotten where he used to live.",
+     "His sister refuses to recognize him."
+    ],
+    "answer": "He needs papers that only the living can get.",
+    "why": "لا أحد يصدر وثيقة لميت، ولا يعود حيًا إلا بها."
+   },
+   {
+    "q": "Why does the clerk suggest a change of address?",
+    "choices": [
+     "It is the one form that a person will read.",
+     "It is the quickest way to pay a pension.",
+     "It proves that his sister is telling the truth."
+    ],
+    "answer": "It is the one form that a person will read.",
+    "why": "يصل إلى إنسان في الطابق العلوي."
+   },
+   {
+    "q": "What does \"You're my ninth\" reveal?",
+    "choices": [
+     "The same mistake has happened to others.",
+     "She has only served nine people that day.",
+     "Mr. Abel has come to the office before."
+    ],
+    "answer": "The same mistake has happened to others.",
+    "why": "هناك ثمانية قبله سُجلوا أمواتًا."
+   }
+  ],
+  "words": [
+   {
+    "en": "passed away",
+    "ar": "توفي"
+   },
+   {
+    "en": "issued",
+    "ar": "صادر"
+   },
+   {
+    "en": "testify",
+    "ar": "يشهد"
+   },
+   {
+    "en": "condolences",
+    "ar": "تعازٍ"
+   },
+   {
+    "en": "assumes",
+    "ar": "يفترض"
+   }
+  ]
+ },
+ "log": []
+}

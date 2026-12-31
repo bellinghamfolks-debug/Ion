@@ -1,0 +1,56 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Order Breakfast",
+  "titleAr": "اطلب فطورك",
+  "area": "food",
+  "goals": [
+   "اطلب مشروبًا بلا حليب.",
+   "اطلب طعامًا، وغيّر طلبك إن لم يكن موجودًا.",
+   "اطلب الحساب بأدب."
+  ],
+  "phrases": [
+   {
+    "en": "No milk, please",
+    "ar": "بلا حليب من فضلك"
+   },
+   {
+    "en": "I'd like",
+    "ar": "أريد"
+   },
+   {
+    "en": "Do you have",
+    "ar": "هل عندكم"
+   },
+   {
+    "en": "Can I pay, please?",
+    "ar": "هل أستطيع أن أدفع من فضلك؟"
+   }
+  ],
+  "model": [
+   {
+    "en": "Good morning. Black coffee. No milk, please.",
+    "ar": "صباح الخير. قهوة سوداء. بلا حليب من فضلك."
+   },
+   {
+    "en": "Do you have eggs? No? That's okay.",
+    "ar": "هل عندكم بيض؟ لا؟ لا بأس."
+   },
+   {
+    "en": "I'd like bread and cheese, then, and a glass of water.",
+    "ar": "أريد إذن خبزًا وجبنًا وكأس ماء."
+   },
+   {
+    "en": "It was very good. Can I pay, please?",
+    "ar": "كان لذيذًا جدًا. هل أستطيع أن أدفع من فضلك؟"
+   }
+  ],
+  "situation": "أنت في مقهى صغير صباحًا، والنادل يقف أمامك. لا تحب الحليب.",
+  "role": "You are a waiter in a small café. Offer coffee with milk first. There are no eggs left today.",
+  "opening": {
+   "en": "Good morning! Coffee with milk?",
+   "ar": "صباح الخير! قهوة بالحليب؟"
+  }
+ },
+ "log": []
+}

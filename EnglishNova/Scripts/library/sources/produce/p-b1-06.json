@@ -1,0 +1,239 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Giving and getting help online",
+  "titleAr": "طلب المساعدة في التقنية",
+  "produce": [
+   {
+    "kind": "say",
+    "ask": "اكتب إلى الدعم: نسيت كلمة المرور ولم تصلك رسالة الاستعادة",
+    "given": "",
+    "answers": [
+     "I forgot my password, and I haven't received the reset email.",
+     "I forgot my password and I haven't received the reset email.",
+     "I've forgotten my password, and I haven't received the reset email.",
+     "I forgot my password, and the reset email hasn't arrived.",
+     "I've forgotten my password and the reset email hasn't arrived.",
+     "I forgot my password, but the reset email hasn't arrived."
+    ],
+    "why": "المشكلة وما جربته."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I can't to open the attachment.",
+    "answers": [
+     "I can't open the attachment.",
+     "I cannot open the attachment."
+    ],
+    "why": "لا to بعد can't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أستطيع تسجيل الدخول إلى حسابي.",
+    "given": "",
+    "answers": [
+     "I can't log in to my account.",
+     "I can't log into my account.",
+     "I can't sign in to my account.",
+     "I cannot log in to my account.",
+     "I'm unable to log in to my account."
+    ],
+    "why": "الدخول إلى حساب: log in to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Have you backed ____ your photos?",
+    "answers": [
+     "up"
+    ],
+    "why": "نسخة احتياطية: back up."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها خطوة واضحة بأصل الفعل",
+    "given": "You should go to Settings and then you tap Sound.",
+    "answers": [
+     "Go to Settings and tap Sound.",
+     "Go to Settings, then tap Sound.",
+     "Go to Settings and then tap Sound.",
+     "Go to Settings, and then tap Sound."
+    ],
+    "why": "التعليمات بصيغة الأمر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: التطبيق يغلق وحده كلما فتحته.",
+    "given": "",
+    "answers": [
+     "The app closes every time I open it.",
+     "The app crashes every time I open it.",
+     "The app closes by itself every time I open it.",
+     "The app closes whenever I open it.",
+     "The app crashes whenever I open it.",
+     "The app shuts down every time I open it."
+    ],
+    "why": "every time كلما."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الدعم: Which device are you using? هاتف عمره سنتان",
+    "given": "",
+    "answers": [
+     "A two-year-old phone.",
+     "I'm using a two-year-old phone.",
+     "It's a two-year-old phone.",
+     "My phone is two years old.",
+     "I'm using a phone that's two years old."
+    ],
+    "why": "two-year-old صفة بلا s."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The update has solve the problem.",
+    "answers": [
+     "The update has solved the problem.",
+     "The update solved the problem."
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة press",
+    "given": "Try ____ the button for ten seconds.",
+    "answers": [
+     "pressing"
+    ],
+    "why": "try ثم ing: جرّب."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "We have deleted your account.",
+    "answers": [
+     "Your account has been deleted."
+    ],
+    "why": "المهم الحساب لا من حذفه."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كيف أوقف الإشعارات؟",
+    "given": "",
+    "answers": [
+     "How do I turn off notifications?",
+     "How can I turn off notifications?",
+     "How do I turn off the notifications?",
+     "How do I turn notifications off?",
+     "How do I stop notifications?"
+    ],
+    "why": "الإيقاف: turn off."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Do you know how does this app work?",
+    "answers": [
+     "Do you know how this app works?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "say",
+    "ask": "يشرح لك شخص وأنت تستعمل قارئ الشاشة. اطلب منه أن يذكر اسم الزر لا لونه",
+    "given": "",
+    "answers": [
+     "Could you tell me the name of the button, not the color?",
+     "Please tell me the name of the button, not its color.",
+     "Can you tell me the name of the button, not the color?",
+     "Could you tell me the name of the button, not its color?",
+     "What is the name of the button?",
+     "What's the button called?",
+     "What's the name of the button?"
+    ],
+    "why": "اسم الزر هو ما ينطقه القارئ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The screen went black, but the sound is ____ working.",
+    "answers": [
+     "still"
+    ],
+    "why": "استمرار."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ unless",
+    "given": "If you don't save it, you'll lose it.",
+    "answers": [
+     "Unless you save it, you'll lose it.",
+     "You'll lose it unless you save it.",
+     "Unless you save it, you will lose it."
+    ],
+    "why": "unless بلا نفي بعدها."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: شكرًا، لقد حُلّت المشكلة.",
+    "given": "",
+    "answers": [
+     "Thanks, the problem is solved.",
+     "Thank you, the problem is solved.",
+     "Thanks, the problem has been solved.",
+     "Thank you, the problem has been solved.",
+     "Thanks, it's solved.",
+     "Thank you. The problem is solved."
+    ],
+    "why": "إغلاق مهذب للمحادثة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I received an information about a payment.",
+    "answers": [
+     "I received some information about a payment.",
+     "I received information about a payment."
+    ],
+    "why": "information لا تُعدّ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة share",
+    "given": "Never ____ your code with anyone.",
+    "answers": [
+     "share"
+    ],
+    "why": "أمر بأصل الفعل."
+   },
+   {
+    "kind": "say",
+    "ask": "وصلتك رسالة تطلب رقم بطاقتك. حذّر أمك",
+    "given": "",
+    "answers": [
+     "Don't click on it. It's a scam.",
+     "Don't open it. It's a scam.",
+     "Don't answer it. It's a scam.",
+     "Don't reply. It's a scam.",
+     "Be careful. It's a scam.",
+     "Mom, don't click on it. It's a scam.",
+     "Don't give them your card number.",
+     "Don't give them your card number. It's a scam."
+    ],
+    "why": "scam احتيال."
+   },
+   {
+    "kind": "re",
+    "ask": "اربطهما بـ as soon as",
+    "given": "The download finishes. The app will open.",
+    "answers": [
+     "As soon as the download finishes, the app will open.",
+     "The app will open as soon as the download finishes."
+    ],
+    "why": "مضارع بعد as soon as."
+   }
+  ]
+ },
+ "log": []
+}

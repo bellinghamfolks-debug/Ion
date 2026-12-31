@@ -1,0 +1,140 @@
+{
+ "doc": {
+  "title": "The Safety Briefing on the Boat",
+  "titleAr": "تعليمات السلامة على القارب",
+  "lines": [
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Before we go out, a few words that might save your vacation, and possibly your life.",
+    "ar": "قبل أن نبحر، كلمات قليلة قد تنقذ إجازتكم، وربما حياتكم."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "Life jackets are under your seats. Put yours on now, not when you think that you need it.",
+    "ar": "سترات النجاة تحت مقاعدكم. البسوها الآن، لا حين تظنون أنكم تحتاجون إليها."
+   },
+   {
+    "speaker": "P",
+    "voice": "young-male",
+    "text": "I'm a very good swimmer, actually.",
+    "ar": "في الواقع أنا سباح ماهر جدًا."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "I'm sure you are. The water is nine degrees. In the first minute you'll be gasping, not swimming.",
+    "ar": "لا أشك في ذلك. الماء تسع درجات. في الدقيقة الأولى ستلهث ولن تسبح."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "If someone falls in, shout, point at them, and don't stop pointing.",
+    "ar": "إن سقط أحد فاصرخوا وأشيروا إليه ولا تتوقفوا عن الإشارة."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "Why pointing?",
+    "ar": "لماذا الإشارة؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "A head is the size of a football, and the waves are higher than you think. Look away for a second and you've lost it.",
+    "ar": "الرأس في حجم كرة، والأمواج أعلى مما تظنون. انظر بعيدًا ثانية وستفقده."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "I don't see well enough to point. What can I do?",
+    "ar": "لا أرى بما يكفي لأشير. ماذا أستطيع أن أفعل؟"
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "You're next to the engine switch, the red lever by your right hand. Feel it? If you hear a shout, push it down.",
+    "ar": "أنتِ بجانب مفتاح المحرك، الذراع الحمراء قرب يدك اليمنى. هل تشعرين بها؟ إن سمعت صراخًا فادفعيها إلى الأسفل."
+   },
+   {
+    "speaker": "W",
+    "voice": "uk-female",
+    "text": "Got it. That's rather an important job.",
+    "ar": "فهمت. هذه مهمة لا بأس بأهميتها."
+   },
+   {
+    "speaker": "C",
+    "voice": "us-female",
+    "text": "It's the most important one on the boat. Right, jackets on? You too, champion.",
+    "ar": "بل هي أهم مهمة على القارب. السترات ملبوسة؟ وأنت أيضًا يا بطل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why won't the young man's swimming help him at first?",
+    "choices": [
+     "Cold water makes you lose control of your breath",
+     "The waves carry swimmers away from land",
+     "His jacket is under the seat"
+    ],
+    "answer": "Cold water makes you lose control of your breath",
+    "why": "سيلهث ولن يسبح."
+   },
+   {
+    "q": "How does the captain treat the woman who can't see well?",
+    "choices": [
+     "She gives her a real responsibility",
+     "She asks her to stay on land",
+     "She tells the others to watch her"
+    ],
+    "answer": "She gives her a real responsibility",
+    "why": "أعطتها أهم مهمة."
+   },
+   {
+    "q": "Why must you keep pointing?",
+    "choices": [
+     "A person is easy to lose in the waves",
+     "The swimmer needs encouragement",
+     "The captain can't hear shouting"
+    ],
+    "answer": "A person is easy to lose in the waves",
+    "why": "الرأس صغير والأمواج عالية."
+   },
+   {
+    "q": "What is the tone of \"You too, champion\"?",
+    "choices": [
+     "Teasing",
+     "Furious",
+     "Admiring"
+    ],
+    "answer": "Teasing",
+    "why": "مداعبة لمن تباهى بالسباحة."
+   }
+  ],
+  "words": [
+   {
+    "en": "life jackets",
+    "ar": "سترات نجاة"
+   },
+   {
+    "en": "gasping",
+    "ar": "يلهث"
+   },
+   {
+    "en": "pointing",
+    "ar": "يشير بإصبعه"
+   },
+   {
+    "en": "waves",
+    "ar": "أمواج"
+   },
+   {
+    "en": "lever",
+    "ar": "ذراع التشغيل"
+   }
+  ],
+  "level": "B2"
+ },
+ "log": []
+}

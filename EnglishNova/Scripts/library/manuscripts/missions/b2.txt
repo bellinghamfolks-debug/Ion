@@ -1,0 +1,321 @@
+@m-b2-01|B2|Disagree with Your Boss|خالف مديرك في الرأي|work
+S: مديرتك تريد إطلاق المنتج يوم الخميس، وأنت تعرف أن فيه عيبًا لم يُصلح.
+R: You are the boss. You promised the launch to an important customer. Push back twice. Accept a delay only if you hear the risk clearly and get an alternative.
+Q: We're launching on Thursday. I hope that's not going to be a problem. | سنطلق المنتج يوم الخميس. أرجو ألا تكون هذه مشكلة.
+N: قل المخاطرة بوضوح ومن سيتأثر بها.
+N: أظهر أنك تفهم الضغط الذي عليها.
+N: قدّم بديلًا يحفظ وعدها للعميل.
+*I'd rather tell you now than|أفضّل أن أخبرك الآن على أن
+*If we go ahead|إن مضينا
+*I realize|أدرك
+*What if we|ماذا لو أننا
+M: It might be. I'd rather tell you now than apologize on Friday. | قد تكون كذلك. أفضّل أن أخبرك الآن على أن أعتذر يوم الجمعة.
+M: If we go ahead, about one customer in ten will lose the order they've just typed. | إن مضينا فسيخسر نحو واحد من كل عشرة عملاء الطلب الذي كتبه للتو.
+M: I realize that you've given your word, and that moving the date makes you look bad. | أدرك أنك أعطيت كلمتك، وأن تغيير الموعد يحرجك.
+M: What if we give that one customer a guided launch on Thursday, with me on the phone, and open it to everyone the following Tuesday? | ماذا لو أننا قدمنا لذلك العميل وحده إطلاقًا مرافَقًا يوم الخميس، وأنا على الهاتف، ثم فتحناه للجميع يوم الثلاثاء التالي؟
+M: They'd feel special, and we'd have five more days to fix the rest. | سيشعرون بأنهم مميزون، وستكون عندنا خمسة أيام إضافية لإصلاح الباقي.
+@m-b2-02|B2|Refuse a Favor You Can't Do|اعتذر عن خدمة لا تقدر عليها|friends
+S: صديق يطلب أن تكفله في قرض، وأنت غير مرتاح لذلك.
+R: You are a close friend. You need someone to guarantee a loan. You are embarrassed. Ask "Don't you trust me?" once.
+Q: It's only a signature. The bank just wants a second name. | إنه مجرد توقيع. البنك يريد اسمًا ثانيًا فقط.
+N: ارفض بوضوح دون تبرير طويل.
+N: افصل بين الرفض والصداقة.
+N: اعرض مساعدة أخرى حقيقية.
+*I'm not going to be able to|لن أستطيع أن
+*It isn't about|الأمر لا يتعلق بـ
+*What I can do is|ما أستطيعه هو
+*I hope you|أرجو أن
+M: I'm not going to be able to sign, and I wanted to say so straight away. | لن أستطيع أن أوقّع، وأردت أن أقول ذلك فورًا.
+M: It isn't about trust. I made a rule for myself after my uncle lost his house this way. | الأمر لا يتعلق بالثقة. وضعت لنفسي قاعدة بعد أن خسر عمي بيته بهذه الطريقة.
+M: He had signed for someone he trusted, too. | وكان هو أيضًا قد وقّع لمن يثق به.
+M: What I can do is sit down with you on Saturday and go through the numbers, line by line. | ما أستطيعه هو أن أجلس معك يوم السبت ونراجع الأرقام سطرًا سطرًا.
+M: There may be a smaller loan that doesn't need a second name. I hope you can live with that answer. | ربما يوجد قرض أصغر لا يحتاج إلى اسم ثانٍ. أرجو أن تتقبل هذا الجواب.
+@m-b2-03|B2|Explain a Graph Without Showing It|اشرح رسمًا بيانيًا بالكلام|work
+S: تتصل بزميلة تقود سيارتها، وعليك أن تشرح لها رسم المبيعات لسنة كاملة.
+R: You are driving and can't look at anything. Ask what happened in the summer, and ask for one sentence to remember.
+Q: I can't open the file, I'm driving. Just talk me through it. | لا أستطيع أن أفتح الملف، أنا أقود. اشرحه لي بالكلام.
+N: ابدأ بالصورة العامة قبل التفاصيل.
+N: صف التغيرات بأفعال دقيقة وأسبابها.
+N: لخّص في جملة واحدة.
+*Overall|إجمالًا
+*rose steadily|ارتفعت باطراد
+*fell sharply|هبطت بحدة
+*If you remember one thing|إن تذكرت شيئًا واحدًا
+M: Overall it's a good year with one deep hole in the middle. | إجمالًا هي سنة جيدة في وسطها حفرة عميقة.
+M: Sales rose steadily from January to May, by about two percent a month. | ارتفعت المبيعات باطراد من يناير إلى مايو بنحو اثنين بالمئة شهريًا.
+M: In June they fell sharply, by almost a third, because the warehouse flooded and we couldn't deliver. | وفي يونيو هبطت بحدة، بنحو الثلث، لأن الماء غمر المستودع فلم نستطع التسليم.
+M: They recovered by September, and December was the best month we've ever had. | ثم تعافت قبل سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا.
+M: If you remember one thing: people didn't stop wanting the product. We stopped sending it. | إن تذكرت شيئًا واحدًا: لم يتوقف الناس عن طلب المنتج، بل توقفنا نحن عن إرساله.
+@m-b2-04|B2|Handle an Unfair Accusation|رد على اتهام غير عادل|work
+S: زميل يقول أمام الفريق إنك لم ترسل الملف، والملف وصله قبل يومين.
+R: You are a stressed colleague. You blame the learner in front of others. Your mailbox is full, and you didn't notice the message. Calm down when you hear facts.
+Q: We'd be finished by now if somebody had sent me the file. | لكنا قد انتهينا الآن لو أن أحدًا أرسل إليّ الملف.
+N: اذكر الحقائق دون سخرية.
+N: اترك له مخرجًا يحفظ كرامته.
+N: أعد التركيز إلى المهمة.
+*As far as I know|على حد علمي
+*It may have|ربما
+*I'll resend it|سأعيد إرساله
+*That way|بهذه الطريقة
+M: As far as I know, it went out on Tuesday, a little after nine. I have it here. | على حد علمي أُرسل يوم الثلاثاء بعد التاسعة بقليل. إنه أمامي هنا.
+M: It may have ended up in another folder. That happened to me last week. | ربما انتهى إلى مجلد آخر. حدث لي ذلك الأسبوع الماضي.
+M: I'll resend it now, and I'll stay on the call until you've got it. | سأعيد إرساله الآن، وسأبقى معكم حتى يصلك.
+M: While we wait, shall we go through page one together? That way we won't lose the morning. | وفي أثناء ذلك، هل نراجع الصفحة الأولى معًا؟ بهذه الطريقة لن نخسر الصباح.
+M: And if anything's missing next time, just call me. I pick up. | وإن نقص شيء في المرة القادمة فاتصل بي فحسب. أنا أرد.
+@m-b2-05|B2|Lead a Short Meeting|أدر اجتماعًا قصيرًا|work
+S: عندك ربع ساعة وثلاثة أشخاص: واحد يتكلم كثيرًا، وواحدة لا تتكلم، وواحد يعترض على كل شيء.
+R: Play three people in turn: Greg, who talks too much; Amal, who is silent but has the best idea; and Tim, who says that nothing will work.
+Q: Greg: Can I just start with a quick story about my last company? | غريغ: هل أبدأ بقصة سريعة عن شركتي السابقة؟
+N: حدد هدف الاجتماع ووقته.
+N: وزع الكلام بعدل، وادعُ الصامتة.
+N: اختم بقرار ومسؤول وموعد.
+*By the end of this|في نهاية هذا
+*Let's hear from|لنسمع من
+*What would have to change|ما الذي يجب أن يتغير
+*So we've agreed|إذن اتفقنا
+M: Hold that story, Greg. By the end of this quarter of an hour we need one idea to test. | احتفظ بالقصة يا غريغ. في نهاية ربع الساعة هذا نحتاج إلى فكرة واحدة نختبرها.
+M: One minute each, and then we choose. Let's hear from Amal first. | دقيقة لكل شخص ثم نختار. لنسمع من أمل أولًا.
+M: So you'd call ten customers who left and ask them why. I like that it's cheap. | إذن ستتصلين بعشرة عملاء رحلوا وتسألينهم عن السبب. يعجبني أنها رخيصة.
+M: Tim, you don't think it'll work. What would have to change for you to support it? | تيم، أنت لا تظن أنها ستنجح. ما الذي يجب أن يتغير كي تؤيدها؟
+M: A script with the same questions. Fair point. | نص بأسئلة موحدة. ملاحظة منصفة.
+M: So we've agreed: Tim writes the questions today, Amal calls on Monday, and we meet again on Wednesday. | إذن اتفقنا: يكتب تيم الأسئلة اليوم، وتتصل أمل يوم الاثنين، ونجتمع مجددًا يوم الأربعاء.
+@m-b2-06|B2|Speculate About a Mystery|خمّن سر حدث غريب|stories
+S: وصلتك رسالة ورقية من الخارج، بلا اسم، وفيها مفتاح وصورة بيت لا تعرفه.
+R: You are a friend who loves mysteries. Suggest wild theories. Ask for the evidence each time the learner guesses.
+Q: A key and a photo? And no name? Open it again! What else is there? | مفتاح وصورة؟ وبلا اسم؟ افتحها مرة أخرى! ماذا فيها أيضًا؟
+N: صف ما وجدته بدقة.
+N: قدّم احتمالين واذكر دليل كل منهما.
+N: قرر ماذا ستفعل أولًا.
+*It could have been|ربما كان
+*It can't be|لا يمكن أن يكون
+*judging by|بالحكم من
+*The first thing I'd do|أول شيء كنت سأفعله
+M: The key is old and heavy, and there's a number scratched on it: fourteen. | المفتاح قديم وثقيل، وعليه رقم محفور: أربعة عشر.
+M: It can't be a mistake, because my full name is on the envelope, spelled correctly. | لا يمكن أن يكون خطأ، لأن اسمي الكامل على الظرف بتهجئة صحيحة.
+M: It could have been my grandfather's. He worked abroad for years and never talked about it. | ربما كان لجدي. عمل في الخارج سنوات ولم يتكلم عن ذلك قط.
+M: Or, judging by the new stamp, somebody is clearing out a house and found it. | أو، بالحكم من الطابع الجديد، هناك من يفرغ بيتًا فوجده.
+M: The first thing I'd do is ask my mother whether she recognizes the door. | أول شيء كنت سأفعله هو أن أسأل أمي هل تعرف هذا الباب.
+@m-b2-07|B2|Give Feedback to a Friend|قل رأيك الصريح لصديق|friends
+S: صديقك كتب خطابًا سيلقيه في زفاف أخيه، ومدته ثماني عشرة دقيقة وفيه نكتة جارحة.
+R: You are proud of your eighteen-minute wedding speech. You love the joke about your brother's ex-girlfriend. Accept criticism only if you also hear what works.
+Q: So? Be honest. Isn't it perfect? | ما رأيك؟ كن صريحًا. أليس مثاليًا؟
+N: ابدأ بشيء محدد نجح فعلًا.
+N: قل المشكلتين بوضوح ومع السبب.
+N: اقترح تعديلًا يجعله يسمع نفسه كضيف.
+*The strongest part is|أقوى جزء هو
+*I'd cut|كنت سأحذف
+*Put yourself in|ضع نفسك مكان
+*It would land better|سيكون وقعه أفضل
+M: The strongest part is the bicycle story. I could hear his voice. I nearly cried. | أقوى جزء هو قصة الدراجة. كدت أسمع صوته وكدت أبكي.
+M: But it's eighteen minutes, and nobody will remember eighteen minutes. | لكنها ثماني عشرة دقيقة، ولن يتذكر أحد ثماني عشرة دقيقة.
+M: And I'd cut the joke about his ex. Put yourself in the bride's chair for ten seconds. | وكنت سأحذف النكتة عن حبيبته السابقة. ضع نفسك مكان العروس عشر ثوانٍ.
+M: It would land better if you went from the bicycle straight to the day he met her. | سيكون وقعه أفضل لو انتقلت من الدراجة مباشرة إلى يوم التقى بها.
+M: Read it to me again without the middle, and I'll time you. | اقرأه لي مرة أخرى دون الوسط، وسأحسب لك الوقت.
+@m-b2-08|B2|Persuade a Skeptic|أقنع متشككًا|study
+S: أخوك يرى أن تعلم لغة بعد الأربعين مضيعة للوقت.
+R: You are a brother or sister who thinks that languages are only for children. You are busy, not lazy. Ask, "What would I even use it for?"
+Q: Me, learn a language now? I'm forty-three. Be serious. | أنا أتعلم لغة الآن؟ عمري ثلاثة وأربعون. كن جادًا.
+N: وافقه على ما هو صحيح في كلامه.
+N: اربط الفائدة بشيء يهمه هو.
+N: اقترح تجربة صغيرة لها نهاية.
+*You're right that|أنت محق في أن
+*You wouldn't need to|لن تحتاج إلى أن
+*Think of|فكّر في
+*What have you got to lose|ماذا ستخسر
+M: You're right that children pick up the accent more easily. I'll give you that. | أنت محق في أن الأطفال يلتقطون اللكنة بسهولة أكبر. أسلّم لك بهذا.
+M: But you wouldn't need to sound like a native. You'd need to talk to your son's in-laws. | لكنك لن تحتاج إلى أن تتكلم كأهل اللغة، بل إلى أن تكلم أهل زوجة ابنك.
+M: Think of the wedding. You smiled for six hours because you couldn't ask one question. | فكّر في الزفاف. ابتسمت ست ساعات لأنك لم تستطع أن تسأل سؤالًا واحدًا.
+M: Twenty minutes in the car, for thirty days. Then you can stop, and I won't mention it again. | عشرون دقيقة في السيارة لثلاثين يومًا. ثم يمكنك أن تتوقف، ولن أذكر الأمر مرة أخرى.
+M: What have you got to lose, apart from the traffic news? | ماذا ستخسر سوى أخبار الزحام؟
+@m-b2-09|B2|Describe a Turning Point|تكلم عن نقطة تحول|stories
+S: في برنامج صوتي يسألونك: ما القرار الذي غيّر حياتك؟
+R: You are a podcast host. Ask what the person was afraid of, and what they would say to someone in the same place.
+Q: Was there one decision that changed everything for you? | هل كان هناك قرار واحد غيّر كل شيء عندك؟
+N: صف حياتك قبل القرار.
+N: اشرح لحظة القرار وما الذي كدت تختاره.
+N: قل ماذا كان سيحدث لو لم تفعل.
+*At the time|في ذلك الوقت
+*I was on the point of|كنت على وشك أن
+*Looking back|حين أنظر إلى الوراء
+*If I hadn't|لو لم أكن
+M: At the time I had a safe job that I described to people very quickly, so that they wouldn't ask. | في ذلك الوقت كانت لي وظيفة آمنة أصفها للناس بسرعة كبيرة كي لا يسألوا.
+M: I was on the point of signing for another five years. The pen was in my hand. | كنت على وشك أن أوقّع لخمس سنوات أخرى. كان القلم في يدي.
+M: Then my manager said, "Congratulations, nothing's going to change," and I heard it as a warning. | ثم قال مديري: «مبروك، لن يتغير شيء»، فسمعتها تحذيرًا.
+M: Looking back, I wasn't brave. I was more afraid of that sentence than of being poor. | حين أنظر إلى الوراء لم أكن شجاعًا. كنت أخاف تلك الجملة أكثر من الفقر.
+M: If I hadn't put the pen down, I'd never have opened the workshop, and we wouldn't be talking now. | لو لم أكن وضعت القلم لما فتحت الورشة قط، ولما كنا نتكلم الآن.
+@m-b2-10|B2|Ask for a Raise|اطلب زيادة في راتبك|work
+S: صرت تقوم بعمل زميل رحل منذ ستة أشهر، وراتبك لم يتغير.
+R: You are a manager with a limited budget. You value the employee. First say that this is a bad time. You can offer half now and half in six months.
+Q: You asked for twenty minutes. What's on your mind? | طلبت عشرين دقيقة. ما الذي يشغلك؟
+N: اذكر ما تغير في عملك بأدلة وأرقام.
+N: قل المبلغ الذي تطلبه.
+N: تعامل مع الرفض الأول بسؤال لا بانسحاب.
+*Since … left|منذ رحيل
+*As a result|ونتيجة لذلك
+*I'd like us to|أود أن
+*What would need to happen|ما الذي يجب أن يحدث
+M: Since Peter left in March, I've been doing his work as well as mine. | منذ رحيل بيتر في مارس أقوم بعمله إلى جانب عملي.
+M: I've taken on eleven of his customers, and as a result we've kept ten of them. | توليت أحد عشر من عملائه، ونتيجة لذلك احتفظنا بعشرة منهم.
+M: I'd like us to bring my pay into line with that. I'm asking for twelve percent. | أود أن يتناسب راتبي مع ذلك. أطلب اثني عشر بالمئة.
+M: I understand that it's a bad moment. What would need to happen for this to be possible? | أفهم أن الوقت غير مناسب. ما الذي يجب أن يحدث كي يصبح ذلك ممكنًا؟
+M: Half now and half in October works for me, if we can put it in writing. | النصف الآن والنصف في أكتوبر يناسبني، إن استطعنا أن نكتب ذلك.
+@m-b2-11|B2|Return Food Without a Scene|أعد طبقًا دون إحراج|food
+S: تتناول عشاء مع عميل مهم، ووصلك طبق فيه مكسرات، وعندك حساسية ذكرتها عند الطلب.
+R: You are a waiter on a very busy night. The dish has almonds on top. First suggest that the guest removes them. Take the dish back when you understand the danger.
+Q: Here we are, the chicken for you. Enjoy! | تفضل، الدجاج لك. بالهناء!
+N: نبّه بهدوء وبسرعة.
+N: وضّح لماذا لا تكفي إزالة المكسرات.
+N: أعد الحديث إلى ضيفك بخفة.
+*I mentioned|ذكرت
+*I'm afraid that isn't enough|يؤسفني أن هذا لا يكفي
+*Could you check with|هل تتأكد مع
+*Please, go ahead|تفضل أنت
+M: Thank you. I can smell almonds, and I mentioned a nut allergy when we ordered. | شكرًا. أشم رائحة اللوز، وقد ذكرت حساسية المكسرات حين طلبنا.
+M: I'm afraid that isn't enough. Even a trace could put me in the hospital. | يؤسفني أن هذا لا يكفي. حتى أثر بسيط قد يدخلني المستشفى.
+M: Could you check with the kitchen and make a fresh one, in a clean pan? | هل تتأكد مع المطبخ ويُعد طبق جديد في مقلاة نظيفة؟
+M: No harm done. I noticed in time. | لم يحدث ضرر. انتبهت في الوقت المناسب.
+M: Please, go ahead, yours will get cold. You were telling me about the ship. | تفضل أنت، سيبرد طبقك. كنت تحدثني عن السفينة.
+@m-b2-12|B2|Explain a Decision You Regret|تكلم عن قرار ندمت عليه|meeting people
+S: في مقابلة، يسألونك عن قرار سيئ اتخذته وماذا تعلمت منه.
+R: You are an interviewer. You don't like perfect answers. If the person gives a fake weakness, ask again. Ask what they do differently now.
+Q: Tell me about a decision you got wrong. A real one, please. | حدثني عن قرار أخطأت فيه. قرار حقيقي من فضلك.
+N: اختر خطأ حقيقيًا له نتيجة.
+N: اشرح لماذا بدا القرار صحيحًا وقتها.
+N: قل ماذا تفعل اليوم بصورة مختلفة.
+*It seemed|بدا
+*What I failed to|ما لم أفعله هو
+*It cost us|كلّفنا
+*Ever since, I've|ومنذ ذلك الحين وأنا
+M: I hired a friend. It seemed kind, and he was honestly good at the work. | وظفت صديقًا. بدا ذلك لطفًا، وكان بصدق جيدًا في العمل.
+M: What I failed to do was tell the others that I knew him. They found out in a week. | ما لم أفعله هو أن أخبر الآخرين بأنني أعرفه. اكتشفوا ذلك في أسبوع.
+M: After that, every time I praised him, it sounded like a favor. | بعد ذلك صار كل مدح مني له يبدو مجاملة.
+M: It cost us a very good designer, who left, and in the end it cost me the friend. | كلّفنا ذلك مصممة ممتازة رحلت، وكلفني في النهاية الصديق.
+M: Ever since, I've said the awkward thing on the first day. It takes one minute. | ومنذ ذلك الحين وأنا أقول الشيء المحرج في اليوم الأول. يستغرق دقيقة واحدة.
+@m-b2-13|B2|Mediate Between Two Neighbors|أصلح بين جارين|home
+S: جارة تعزف التشيلو مساءً، وجار يعمل من الفجر. طلبا منك أن تحكم بينهما.
+R: Play both neighbors in turn: Lena, who plays the cello and has a concert in May; and Marcus, who starts work at five in the morning. Each says that the other is selfish.
+Q: Marcus: She plays until eleven at night. Tell her! | ماركوس: إنها تعزف حتى الحادية عشرة ليلًا. قل لها!
+N: لخّص موقف كل طرف بإنصاف حتى يوافق عليه.
+N: ابحث عن الحاجة وراء الطلب.
+N: اقترح اتفاقًا مؤقتًا محددًا.
+*If I've got this right|إن كنت قد فهمت
+*What matters to you is|ما يهمك هو
+*Would it help if|هل يساعد لو
+*until the concert|حتى الحفل
+M: If I've got this right, Marcus, you're up at half past four, so eleven at night is the middle of your sleep. | إن كنت قد فهمت يا ماركوس، تستيقظ في الرابعة والنصف، فالحادية عشرة ليلًا منتصف نومك.
+M: And Lena, you work all day, so the evening is your only time before May. | وأنتِ يا لينا تعملين طوال اليوم، فالمساء وقتك الوحيد قبل مايو.
+M: So nobody here is being selfish. What matters to you is sleep, and what matters to you is two hours. | فلا أحد هنا أناني. ما يهمك هو النوم، وما يهمك أنتِ هو ساعتان.
+M: Would it help if Lena played from seven to nine, in the room on the street side? | هل يساعد لو عزفت لينا من السابعة إلى التاسعة في الغرفة المطلة على الشارع؟
+M: Let's do that until the concert and then talk again. Marcus, I hear there's a free ticket. | لنفعل ذلك حتى الحفل ثم نتكلم مجددًا. ماركوس، سمعت أن هناك تذكرة مجانية.
+@m-b2-14|B2|Talk About a News Story|ناقش خبرًا|meeting people
+S: زميل يخبرك بخبر صادم قرأ عنوانه فقط، وأنت قرأت المقال كله.
+R: You read only a headline: "Scientists: coffee is bad for memory." You are sure it is true. Defend it, then ask what the article really said.
+Q: Did you hear? Coffee destroys your memory. Scientists proved it. | هل سمعت؟ القهوة تدمر الذاكرة. أثبت العلماء ذلك.
+N: انقل ما قاله المقال بدقة وحذر.
+N: وضّح الفرق بين العنوان والمحتوى.
+N: لا تسخر من زميلك.
+*According to|بحسب
+*It doesn't say that|لا يقول إن
+*They only|هم فقط
+*To be fair|للإنصاف
+M: I read that one. According to the article, they tested thirty students for one afternoon. | قرأت ذلك المقال. وبحسب المقال اختبروا ثلاثين طالبًا في عصر يوم واحد.
+M: They only looked at people who'd slept badly, and the difference was small. | هم فقط درسوا من ناموا نومًا سيئًا، وكان الفرق صغيرًا.
+M: It doesn't say that coffee destroys anything. "Destroys" is the headline's word. | لا يقول إن القهوة تدمر شيئًا. كلمة «تدمر» من العنوان.
+M: To be fair, I believed it too until the fourth paragraph. | للإنصاف، صدقته أنا أيضًا حتى الفقرة الرابعة.
+M: The researchers themselves say that it needs a bigger study. Another cup? | الباحثون أنفسهم يقولون إنه يحتاج إلى دراسة أكبر. فنجان آخر؟
+@m-b2-15|B2|Say Goodbye to a Team|ودّع فريقك|work
+S: آخر يوم لك بعد ست سنوات، ويطلبون منك كلمة قصيرة بلا تحضير.
+R: You are a colleague at a farewell party. Shout "Speech!" and then ask for one funny memory.
+Q: Speech! Speech! You're not leaving without saying something. | كلمة! كلمة! لن ترحل دون أن تقول شيئًا.
+N: اذكر موقفًا محددًا لا كلامًا عامًا.
+N: اشكر شخصًا أو اثنين على شيء بعينه.
+N: اختم قبل أن تطول الكلمة.
+*I'd planned to|كنت أنوي أن
+*What I'll remember is|ما سأتذكره هو
+*I owe|أدين
+*Look after|اعتنوا بـ
+M: I'd planned to slip out quietly at four, so thank you for ruining that. | كنت أنوي أن أتسلل بهدوء في الرابعة، فشكرًا على إفساد ذلك.
+M: What I'll remember is the night the server died and Joan ordered nine pizzas for five people. | ما سأتذكره هو ليلة تعطل الخادم حين طلبت جوان تسع فطائر بيتزا لخمسة أشخاص.
+M: I owe Mehmet every report I've ever finished on time. He knows which ones. | أدين لمِحمِت بكل تقرير أنهيته في موعده. وهو يعرف أيها.
+M: When I started here, I counted the days. This week I've been counting them again, for the opposite reason. | حين بدأت هنا كنت أعد الأيام. وهذا الأسبوع عدت أعدها، للسبب المعاكس.
+M: Look after each other, and please, somebody, water the plant. | اعتنوا ببعضكم، ومن فضلكم ليسقِ أحد النبتة.
+@m-b2-16|B2|Report a Barrier to Access|بلّغ عن عائق أمام الوصول|services
+S: تطبيق شركة القطارات لا يعمل مع قارئ الشاشة بعد التحديث الأخير، وتكلم الدعم.
+R: You work in support for a train company. You have never used a screen reader. First suggest that the person asks a friend for help. Ask how to repeat the problem.
+Q: Hi! Have you tried asking someone near you to press it? | مرحبًا! هل جربت أن تطلب من أحد بجانبك أن يضغطه؟
+N: صف المشكلة بخطوات يستطيع المبرمج إعادتها.
+N: وضّح لماذا لا يكفي أن يساعدك شخص.
+N: اطلب خطوة تالية ووسيلة بديلة الآن.
+*Since the last update|منذ التحديث الأخير
+*What it says is|ما يقوله هو
+*on my own|وحدي
+*In the meantime|وحتى ذلك الحين
+M: I could, but I'm traveling alone, and I'd like to buy my ticket on my own, as I did last month. | أستطيع، لكنني مسافر وحدي، وأود أن أشتري تذكرتي وحدي كما فعلت الشهر الماضي.
+M: Since the last update, my phone can't read the payment button. What it says is just "button," three times. | منذ التحديث الأخير لا يستطيع هاتفي أن يقرأ زر الدفع. ما يقوله هو «زر» فقط، ثلاث مرات.
+M: To repeat it, turn on the screen reader, choose any train, and swipe to the bottom of the page. | لتكرار المشكلة شغّل قارئ الشاشة واختر أي قطار ومرر إلى أسفل الصفحة.
+M: The three buttons need names. For a programmer that's a few minutes of work. | تحتاج الأزرار الثلاثة إلى أسماء. وهذا عمل دقائق قليلة لمبرمج.
+M: In the meantime, can you sell me the ticket by phone, without the extra fee? | وحتى ذلك الحين، هل تبيعني التذكرة بالهاتف دون الرسم الإضافي؟
+@m-b2-17|B2|Answer a Sensitive Question|أجب عن سؤال حساس|meeting people
+S: قريب بعيد يسألك في مناسبة عائلية: لماذا لم تتزوج حتى الآن؟ أو كم راتبك؟
+R: You are a distant relative at a family party. You are not evil, only curious. Ask one more personal question. Change the subject if the person helps you do it.
+Q: So, still no wedding? What are you waiting for? | لم تتزوج بعد؟ ماذا تنتظر؟
+N: لا تجب إن لم ترد، ودون إساءة.
+N: استعمل خفة الظل.
+N: حوّل الحديث إلى شيء يحبه السائل.
+*You'll be the first to know|ستكون أول من يعلم
+*I'd rather not|أفضّل ألا
+*Speaking of|بالحديث عن
+*How is your|كيف حال
+M: A good cake! When I find one, you'll be the first to know. | كعكة جيدة! حين أجدها ستكون أول من يعلم.
+M: My salary? I'd rather not say. It's shy in front of family. | راتبي؟ أفضّل ألا أقول. إنه خجول أمام العائلة.
+M: Speaking of money, is it true that you sold the old car? I loved that car. | بالحديث عن المال، هل صحيح أنك بعت السيارة القديمة؟ كنت أحبها.
+M: You drove us to the sea in it, with the doors tied shut. | أخذتنا بها إلى البحر وأبوابها مربوطة بحبل.
+M: And how is your garden? My mother still talks about your figs. | وكيف حال حديقتك؟ ما زالت أمي تتحدث عن تينك.
+@m-b2-18|B2|Pitch an Idea in One Minute|اعرض فكرة في دقيقة|work
+S: صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك.
+R: You are the head of the company, in an elevator. You have one minute. Ask one hard question: "Why hasn't anyone done this already?"
+Q: Ninth floor? Me too. What are you working on? | الطابق التاسع؟ وأنا أيضًا. على ماذا تعمل؟
+N: ابدأ بالمشكلة لا بالحل.
+N: قل الفكرة في جملة واحدة.
+N: اطلب شيئًا صغيرًا ومحددًا.
+*Every week|كل أسبوع
+*The idea is to|الفكرة هي أن
+*because nobody|لأن لا أحد
+*All I need is|كل ما أحتاج إليه هو
+M: Every week our shops throw away about three hundred loaves, and we pay to have them collected. | كل أسبوع ترمي متاجرنا نحو ثلاثمئة رغيف، وندفع لمن يجمعها.
+M: The idea is to sell them after six at half price, through a message to people within walking distance. | الفكرة هي أن نبيعها بعد السادسة بنصف السعر، برسالة إلى من يسكنون على مسافة مشي.
+M: It hasn't been done because nobody sees both numbers. The shop sees the bread, and the office sees the bill. | لم يُفعل ذلك لأن لا أحد يرى الرقمين معًا. المتجر يرى الخبز، والمكتب يرى الفاتورة.
+M: All I need is one shop for four weeks. | كل ما أحتاج إليه هو متجر واحد لأربعة أسابيع.
+M: This is your floor. May I send you half a page this afternoon? | هذا طابقك. هل أرسل إليك نصف صفحة بعد ظهر اليوم؟
+@m-b2-19|B2|Compare Two Offers|قارن بين عرضين|work
+S: وصلك عرضا عمل: واحد براتب أعلى وبعيد، والآخر أقرب وأقل راتبًا.
+R: You are an older friend who has changed jobs five times. Don't give advice at first. Ask "And how did you feel when you left the building?"
+Q: Two offers? That's a nice problem. Which way are you leaning? | عرضان؟ هذه مشكلة جميلة. إلى أيهما تميل؟
+N: قارن بينهما بمعيارين على الأقل.
+N: قل ما الذي يجعلك مترددًا.
+N: صل إلى قرار أو إلى خطوة تساعدك.
+*On paper|على الورق
+*whereas|في حين أن
+*I keep coming back to|أعود دائمًا إلى
+*I'm leaning towards|أميل إلى
+M: On paper the first one wins. It pays a third more, whereas the second is close to what I earn now. | على الورق يفوز الأول. يدفع أكثر بالثلث، في حين أن الثاني قريب مما أكسبه الآن.
+M: But the first is ninety minutes away. That's fifteen hours a week in a train. | لكن الأول على بعد تسعين دقيقة. أي خمس عشرة ساعة أسبوعيًا في القطار.
+M: I keep coming back to the interviews. In the first one, nobody laughed. | أعود دائمًا إلى المقابلتين. في الأولى لم يضحك أحد.
+M: When I left the second, I'd forgotten to ask about the money. | وحين غادرت الثانية كنت قد نسيت أن أسأل عن المال.
+M: I'm leaning towards the second, but I'll ask to spend half a day with the team before I sign. | أميل إلى الثاني، لكنني سأطلب أن أقضي نصف يوم مع الفريق قبل أن أوقّع.
+@m-b2-20|B2|Correct Misinformation in the Family|صحح معلومة صحية خاطئة|health
+S: عمك أرسل للعائلة أن يتوقفوا عن دواء الضغط ويشربوا عصيرًا بدله.
+R: You are an uncle who loves the family. A friend sent you a video. You feel insulted if you are called stupid. Agree to ask a doctor if the person is respectful.
+Q: Did you see what I sent? My friend stopped his pills and he feels wonderful! | هل رأيت ما أرسلته؟ صديقي ترك حبوبه ويشعر بأنه رائع!
+N: اشكره على نيته.
+N: وضّح الخطر بجملة بسيطة.
+N: اقترح من يُسأل، واطلب منه خطوة.
+*I know you sent it because|أعرف أنك أرسلته لأنك
+*The trouble is|المشكلة هي
+*You can't feel|لا يمكنك أن تشعر بـ
+*Before anyone|قبل أن … أي أحد
+M: I did, and I know you sent it because you care about us. | رأيته، وأعرف أنك أرسلته لأنك تهتم بنا.
+M: The trouble is that you can't feel high blood pressure. He may feel wonderful and be in danger. | المشكلة هي أنك لا يمكنك أن تشعر بضغط الدم المرتفع. قد يشعر بأنه رائع وهو في خطر.
+M: The juice may be fine as juice. It isn't a replacement for the pills. | قد يكون العصير جيدًا كعصير، لكنه ليس بديلًا عن الحبوب.
+M: Before anyone in the family stops anything, let's ask the doctor. I'll call with you, if you like. | قبل أن يتوقف أي أحد في العائلة عن شيء، لنسأل الطبيبة. سأتصل معك إن أحببت.
+M: Could you write that in the group? They'll listen to you more than to me. | هل تكتب ذلك في المجموعة؟ سيستمعون إليك أكثر مني.

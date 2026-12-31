@@ -133,6 +133,20 @@ final class EnglishNova33Tests: XCTestCase {
         XCTAssertGreaterThanOrEqual(reading(progress), reading(UserProgressSnapshot()))
     }
 
+    func testGrammarAndWritingTakeTurns() {
+        func language(after yesterday: AdvancedSkillDomain?) -> AdvancedSkillDomain? {
+            var value = input(60)
+            if let yesterday {
+                value.yesterday = [yesterday == .grammar ? "grammar" : "produce"]
+                value.progress.practiceSessions = [PracticeSessionRecord(id: "y", domain: yesterday, sourceID: "t", titleAr: "", level: .a2, score: 0.8, minutes: 15,
+                                                                         createdAt: Date.now.addingTimeInterval(-86_400), details: [])]
+            }
+            return DayPlanner.plan(value).steps.map(\.item).first { [.grammar, .contrast, .writing, .produce].contains($0.kind) }?.skill
+        }
+        XCTAssertEqual(language(after: .writing), .grammar)
+        XCTAssertEqual(language(after: .grammar), .writing)
+    }
+
     // MARK: - Changing the day
 
     private func plan(_ minutes: Int) -> DayPlan {

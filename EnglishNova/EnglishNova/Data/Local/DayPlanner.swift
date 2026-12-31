@@ -156,7 +156,8 @@ enum DayPlanner {
             guard !taken.contains(item.key) else { return }
             taken.insert(item.key)
             kinds[item.kind, default: 0] += 1
-            given[item.skill, default: 0] += Double(item.minutes)
+            // A lesson on the path teaches every skill, so it takes no one's share: rules and writing still take turns.
+            if item.kind != .lesson { given[item.skill, default: 0] += Double(item.minutes) }
             steps.append(DayStep(item: item, reason: reason, block: block))
         }
 

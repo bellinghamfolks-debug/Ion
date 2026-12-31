@@ -223,7 +223,7 @@ struct PracticeHubView: View {
                 }
             }
         }
-        .searchable(text: $searchText, prompt: LE("ابحث عن تدريب", "Search practice"))
+        .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: LE("ابحث عن تدريب", "Search practice"))
         .diagnosticsScreen("Practice")
         .navigationTitle(L("التدريب"))
         .task {

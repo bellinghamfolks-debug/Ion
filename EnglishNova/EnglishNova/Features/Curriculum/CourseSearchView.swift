@@ -82,7 +82,7 @@ struct CourseSearchView: View {
                 }
             }
         }
-        .searchable(text: $model.query, prompt: LE("درس، قاعدة، موقف، أو كلمة", "A lesson, rule, situation or word"))
+        .searchable(text: $model.query, placement: .navigationBarDrawer(displayMode: .always), prompt: LE("درس، قاعدة، موقف، أو كلمة", "A lesson, rule, situation or word"))
         .diagnosticsScreen("Search")
         .navigationTitle(LE("البحث في كل المحتوى", "Search everything"))
         .task {

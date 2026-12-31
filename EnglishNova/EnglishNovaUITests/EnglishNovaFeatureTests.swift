@@ -295,10 +295,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
         guard check(field.waitForExistence(timeout: 6), "the search box is there") else { return }
         field.tap()
         field.typeText("present")
-        let rule = app.staticTexts["قواعد"].firstMatch
-        check(rule.waitForExistence(timeout: 15), "search finds grammar rules")
+        // The heading adds how many of the matches are listed when there are more of them.
+        let rule = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'قواعد'")).firstMatch
+        check(rule.waitForExistence(timeout: 15) || scrollTo(rule), "search finds grammar rules")
         shot("search-everything")
-        let result = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'present'")).firstMatch
+        let result = app.collectionViews.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'present'")).firstMatch
         if check(result.waitForExistence(timeout: 6), "a result can be opened") { result.tap() }
         sleep(3)
         shot("search-result")

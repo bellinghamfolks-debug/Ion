@@ -100,7 +100,7 @@ Physio: Good. Let me see how far you can bend. Stop if it hurts. | جيد. دع�
 *It helps me if I know.|معرفتي بذلك تساعدني.
 *Stop if it hurts.|توقف إن آلمك.
 >You have a pain in your back or your knee and must describe it clearly; the tutor is a physiotherapist who asks questions.
-?When is Mr. Diaz's pain sharp?|when he stands up|when he lies down|all day long|قال إنه خفيف معظم اليوم وحاد عند الوقوف.
+?When is Mr. Diaz's pain sharp?|when he stands up|when he lies down|all day long|قال إنه ثقيل معظم اليوم وحاد عند الوقوف.
 ?How was the pain last night?|worse than now|the same as now|better than now|كان ثمانية من عشرة، وهو الآن ثلاثة.
 ?Why doesn't he want to say how it started?|He feels a little embarrassed.|He has forgotten.|He is angry with his grandson.|كان يرقص ليعلم حفيده فشعر بالحرج.
 ?What does the therapist ask him to do at the end?|bend and stop if it hurts|walk to the door|lift a chair|تريد أن ترى إلى أي حد يمكنه الانحناء.

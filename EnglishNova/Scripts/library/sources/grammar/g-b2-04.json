@@ -5,7 +5,7 @@
   "titleAr": "كان ينبغي وكان يمكن ولم يكن داعٍ",
   "explain": [
    "لوم أو ندم على ما فات: should have done كان ينبغي ولم يحدث، وshouldn't have done حدث وكان خطأ.",
-   "could have done كان ممكنًا ولم يحدث. وneedn't have done فعلت شيئًا ثم ظهر أنه لم يكن لازمًا. في الكلام السريع تُسمع should've لا should of."
+   "في سياق الفرصة الضائعة، could have done تعني أن الفعل كان ممكنًا ولم يحدث. وقد تعني في سياق آخر أنه ربما حدث. وneedn't have done فعلت شيئًا ثم ظهر أنه لم يكن لازمًا. في الكلام السريع تُسمع should've لا should of."
   ],
   "forms": [
    {
@@ -153,7 +153,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة study",
+    "ask": "أكمل للندم بـ should وصيغة study",
     "given": "I failed. I ____ harder.",
     "answers": [
      "should have studied",
@@ -235,7 +235,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة worry",
+    "ask": "أكمل بنفي need أو should، ثم صيغة worry",
     "given": "You ____ have ____. Everything went well.",
     "answers": [
      "needn't worried",

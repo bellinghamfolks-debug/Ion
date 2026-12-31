@@ -155,7 +155,10 @@
     "given": "",
     "answers": [
      "I think so.",
-     "Yes, I think so."
+     "Yes, I think so.",
+     "I believe so.",
+     "I think it is.",
+     "Probably."
     ],
     "why": "so تنوب عن الجملة."
    },
@@ -164,7 +167,9 @@
     "ask": "صحح الجملة",
     "given": "\"He's not ready.\" \"So am I.\"",
     "answers": [
-     "\"He's not ready.\" \"Neither am I.\""
+     "\"He's not ready.\" \"Neither am I.\"",
+     "\"He's not ready.\" \"Nor am I.\"",
+     "\"He's not ready.\" \"I'm not either.\""
     ],
     "why": "الأولى منفية."
    },

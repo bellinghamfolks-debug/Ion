@@ -49,7 +49,7 @@
     "ar": "أول شيء كنت سأفعله هو أن أسأل أمي هل تعرف هذا الباب."
    }
   ],
-  "situation": "وصلتك رسالة ورقية من الخارج، بلا اسم، وفيها مفتاح وصورة بيت لا تعرفه.",
+  "situation": "وصلك ظرف من الخارج عليه اسمك الصحيح بلا اسم مرسل. فيه مفتاح قديم ثقيل يحمل الرقم 14 وصورة بيت مجهول. افترض تفسيرين واستند إلى تفصيل لكل منهما.",
   "role": "You are a friend who loves mysteries. Suggest wild theories. Ask for the evidence each time the learner guesses.",
   "opening": {
    "en": "A key and a photo? And no name? Open it again! What else is there?",

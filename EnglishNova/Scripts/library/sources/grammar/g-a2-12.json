@@ -5,7 +5,7 @@
   "titleAr": "حروف الجر مع المكان والحركة",
   "explain": [
    "in داخل شيء، وon على سطحه أو ملاصق له، وat عند نقطة تقصدها لغرض: at the bus stop.",
-   "للحركة: to نحو مكان، وinto إلى الداخل، وthrough من جانب إلى جانب، وpast بمحاذاة شيء وتجاوزه. ومع home لا حرف جر: go home."
+   "للحركة: to نحو مكان، وinto إلى الداخل، وthrough من جانب إلى جانب، وpast بمحاذاة شيء وتجاوزه. ومع home بمعنى «إلى البيت» نقول go home، أما «في البيت» فيمكن أن تكون at home."
   ],
   "forms": [
    {
@@ -137,7 +137,9 @@
      "It's next to the school.",
      "It's beside the school.",
      "The pharmacy is next to the school.",
-     "Next to the school."
+     "Next to the school.",
+     "It's right next to the school.",
+     "The pharmacy is beside the school."
     ],
     "why": "next to أو beside."
    },

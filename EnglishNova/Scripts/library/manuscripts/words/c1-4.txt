@@ -15,7 +15,7 @@ revere|verb|يبجّل|a revered teacher|معلم مبجل|He is revered in his 
 revert|verb|يرتد إلى حال سابقة|revert to old habits|يرتد إلى العادات القديمة|Under stress, we all revert to old habits.|تحت الضغط نرتد جميعًا إلى عاداتنا القديمة.
 revoke|verb|يسحب رخصة أو قرارًا|revoke his license|يسحب رخصته|The city revoked his license after the third complaint.|سحبت المدينة رخصته بعد الشكوى الثالثة.
 rhetoric|noun|كلام منمق للتأثير|empty rhetoric|كلام منمق فارغ|Voters are tired of rhetoric and want buses that run.|سئم الناخبون الكلام المنمق ويريدون حافلات تعمل.
-rife|adjective|منتشر بكثرة سيئة|rumors were rife|كانت الشائعات منتشرة|With no official statement, speculation was rife.|في غياب بيان رسمي كانت التكهنات منتشرة.
+rife|adjective|متفشٍّ، ويقال في السلبي غالبًا|rumors were rife|كانت الشائعات منتشرة|With no official statement, speculation was rife.|في غياب بيان رسمي كانت التكهنات منتشرة.
 rudimentary|adjective|بدائي أولي|a rudimentary knowledge|معرفة أولية|With only a rudimentary knowledge of Greek, he ordered soap for lunch.|بمعرفته الأولية باليونانية طلب صابونًا على الغداء.
 ruthless|adjective|لا يرحم|a ruthless editor|محرر لا يرحم|Be ruthless with your first draft; cut half of it.|لا ترحم مسودتك الأولى، احذف نصفها.
 salient|adjective|الأبرز والأهم|the salient points|أبرز النقاط|Could you summarize the salient points in one minute?|هل لك أن تلخص أبرز النقاط في دقيقة؟
@@ -71,7 +71,7 @@ supplant|verb|يزيح ويأخذ مكانه|supplant traditional shops|يزيح
 surmise|verb|يخمّن مستنتجًا|surmise that he had left|يخمن أنه رحل|From the cold teapot, she surmised that he had left early.|خمنت من إبريق الشاي البارد أنه غادر مبكرًا.
 surmount|verb|يتغلب على ويجتاز|surmount a difficulty|يتغلب على صعوبة|They surmounted every difficulty except the paperwork.|تغلبوا على كل صعوبة ما عدا الأوراق.
 surpass|verb|يفوق|surpass all expectations|يفوق كل التوقعات|Ticket sales have surpassed all expectations.|فاقت مبيعات التذاكر كل التوقعات.
-surreptitious|adjective|خلسة|a surreptitious photo|صورة بالخلسة|He made a surreptitious recording of the meeting.|سجل الاجتماع خلسة.
+surreptitious|adjective|خفيّ يُفعل في السر|a surreptitious photo|صورة بالخلسة|He made a surreptitious recording of the meeting.|سجل الاجتماع خلسة.
 swift|adjective|سريع فوري|a swift reply|رد سريع|Thank you for your swift reply to my complaint.|شكرًا لردك السريع على شكواي.
 synthesis|noun|توليف بين عناصر|a synthesis of ideas|توليف بين أفكار|Her music is a synthesis of flamenco and electronic sound.|موسيقاها توليف بين الفلامنكو والأصوات الإلكترونية.
 taciturn|adjective|صموت بطبعه|a taciturn farmer|مزارع صموت|The taciturn farmer said four words all evening.|قال المزارع الصموت أربع كلمات طوال المساء.
@@ -96,7 +96,7 @@ turbulent|adjective|مضطرب عاصف|a turbulent decade|عقد مضطرب|It 
 turmoil|noun|اضطراب شديد|in turmoil|في اضطراب شديد|Her resignation left the department in turmoil.|تركت استقالتها القسم في اضطراب شديد.
 ubiquitous|adjective|موجود في كل مكان|ubiquitous screens|شاشات في كل مكان|Coffee shops are now as ubiquitous as streetlights.|صارت المقاهي موجودة في كل مكان كأعمدة الإنارة.
 ulterior|adjective|خفي مبيّت|an ulterior motive|دافع خفي|He washed the dishes, so I suspected an ulterior motive.|غسل الصحون، فاشتبهت في دافع خفي.
-unanimous|adjective|بالإجماع|a unanimous decision|قرار بالإجماع|By a unanimous decision, the class canceled the exam.|ألغى الصف الامتحان بقرار بالإجماع.
+unanimous|adjective|مُجمَع عليه|a unanimous decision|قرار بالإجماع|By a unanimous decision, the class canceled the exam.|ألغى الصف الامتحان بقرار بالإجماع.
 unassuming|adjective|متواضع لا يلفت النظر|an unassuming man|رجل متواضع|Nobody guessed that this unassuming man had won a Nobel Prize.|لم يخمن أحد أن هذا الرجل المتواضع فاز بجائزة نوبل.
 uncanny|adjective|غريب يكاد لا يصدق|an uncanny resemblance|شبه غريب|She bears an uncanny resemblance to my late aunt.|بينها وبين عمتي الراحلة شبه غريب.
 unequivocal|adjective|قاطع لا لبس فيه|an unequivocal no|رفض قاطع|I asked for a raise and got an unequivocal no.|طلبت زيادة فجاءني رفض قاطع.
@@ -128,7 +128,7 @@ ward off|verb|يدرأ|ward off a cold|يدرأ الزكام|She drinks ginger t
 watershed|noun|نقطة تحول كبرى|a watershed moment|لحظة فاصلة|That trial was a watershed in the history of women's rights.|كانت تلك المحاكمة نقطة تحول كبرى في تاريخ حقوق المرأة.
 whim|noun|نزوة|on a whim|لنزوة عابرة|He bought the piano on a whim and learned to play it by spring.|اشترى البيانو لنزوة عابرة وتعلم العزف عليه قبل الربيع.
 wield|verb|يمسك سلطة أو سلاحًا|wield power|يمارس السلطة|In that office, the receptionist wields the real power.|موظفة الاستقبال هي من يمارس السلطة الحقيقية في ذلك المكتب.
-wistful|adjective|حزين في حنين|a wistful smile|ابتسامة فيها حنين|With a wistful smile, he closed the piano for the last time.|أغلق البيانو للمرة الأخيرة بابتسامة فيها حنين.
+wistful|adjective|فيه حنين وأسى|a wistful smile|ابتسامة فيها حنين|With a wistful smile, he closed the piano for the last time.|أغلق البيانو للمرة الأخيرة بابتسامة فيها حنين.
 withhold|verb|يحجب ويمتنع عن إعطاء|withhold information|يحجب المعلومات|You have no right to withhold information from a patient.|لا يحق لك أن تحجب المعلومات عن مريض.
 woe|noun|ويلات وهموم|financial woes|هموم مالية|He told the taxi driver all his financial woes.|حكى لسائق سيارة الأجرة كل همومه المالية.
 wrath|noun|سخط وغضب شديد|face her wrath|يواجه غضبها|Whoever broke the vase will have to face Grandma's wrath.|من كسر المزهرية سيواجه غضب جدتي العارم.

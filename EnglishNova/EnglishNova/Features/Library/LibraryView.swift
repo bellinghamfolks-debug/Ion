@@ -50,7 +50,7 @@ struct LibraryView: View {
                 Text(LfE("بودكاست: %@ حلقة", "Podcasts: %@ episodes", "\(podcasts.count)"))
             }
         }
-        .searchable(text: $query, prompt: LE("ابحث في الحلقات", "Search episodes"))
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: LE("ابحث في الحلقات", "Search episodes"))
         .diagnosticsScreen("Library")
         .navigationTitle(LE("مكتبة الاستماع", "Listening library"))
         .task {

@@ -4,7 +4,7 @@
   "title": "Do, does, don't, doesn't",
   "titleAr": "السؤال والنفي بـ do وdoes",
   "explain": [
-   "في المضارع البسيط لا يكفي رفع الصوت لتسأل. نضع do أو does أول السؤال، ويعود الفعل إلى أصله.",
+   "لسؤال نعم أو لا مع فعل عادي في المضارع البسيط، ضع do أو does قبل الفاعل ثم أصل الفعل. مع be قدّمه مباشرةً، مثل Are you ready?",
    "حرف s يظهر مرة واحدة فقط: إما في does وإما في الفعل. لذلك نقول Does he work? لا Does he works?"
   ],
   "forms": [
@@ -181,7 +181,8 @@
     "ask": "تريد أن تعرف هل يتكلم الموظف العربية. اسأله",
     "given": "",
     "answers": [
-     "Do you speak Arabic?"
+     "Do you speak Arabic?",
+     "Can you speak Arabic?"
     ],
     "why": "سؤال بـ do."
    },

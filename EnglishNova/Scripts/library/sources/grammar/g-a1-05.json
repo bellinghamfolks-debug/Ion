@@ -5,7 +5,7 @@
   "titleAr": "كل يوم: المضارع البسيط",
   "explain": [
    "نستعمل المضارع البسيط للعادات والحقائق: ما تفعله كل يوم، أو ما هو صحيح دائمًا.",
-   "الفعل لا يتغير إلا مع he وshe وit، فيأخذ s. هذا الحرف صغير لكن غيابه من أكثر أخطاء العرب شيوعًا."
+   "مع he وshe وit والاسم المفرد مثل My sister نضيف غالبًا s إلى الفعل في الإثبات. انتبه إلى have التي تصبح has، وإلى صيغ be."
   ],
   "forms": [
    {
@@ -39,7 +39,7 @@
     "ar": "تأتي الحافلة كل عشر دقائق."
    },
    {
-    "en": "He watches football on Fridays.",
+    "en": "He watches soccer on Fridays.",
     "ar": "يشاهد كرة القدم أيام الجمعة."
    },
    {
@@ -47,8 +47,8 @@
     "ar": "يعيشون قرب البحر."
    },
    {
-    "en": "Water boils at 100 degrees.",
-    "ar": "يغلي الماء عند مئة درجة."
+    "en": "At sea level, pure water boils at about 100 degrees Celsius.",
+    "ar": "عند مستوى سطح البحر يغلي الماء النقي عند نحو مئة درجة مئوية."
    }
   ],
   "mistakes": [
@@ -106,7 +106,9 @@
     "ask": "ترجم: أشرب القهوة كل صباح.",
     "given": "",
     "answers": [
-     "I drink coffee every morning."
+     "I drink coffee every morning.",
+     "I have coffee every morning.",
+     "Every morning I drink coffee."
     ],
     "why": "عادة متكررة."
    },
@@ -171,7 +173,8 @@
     "given": "",
     "answers": [
      "The train leaves at nine.",
-     "The train leaves at 9."
+     "The train leaves at 9.",
+     "The train leaves at nine o'clock."
     ],
     "why": "الجداول الثابتة بالمضارع البسيط."
    },
@@ -213,7 +216,8 @@
     "ask": "صحح الجملة",
     "given": "The shop open at nine.",
     "answers": [
-     "The shop opens at nine."
+     "The shop opens at nine.",
+     "The shop is open at nine."
     ],
     "why": "المتجر it، فيأخذ الفعل s."
    },

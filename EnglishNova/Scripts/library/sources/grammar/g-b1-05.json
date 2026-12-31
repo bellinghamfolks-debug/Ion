@@ -164,7 +164,8 @@
     "given": "This street used to be noisy.",
     "answers": [
      "This street didn't use to be noisy.",
-     "This street did not use to be noisy."
+     "This street did not use to be noisy.",
+     "This street never used to be noisy."
     ],
     "why": "في النفي didn't use to بلا d."
    },
@@ -205,7 +206,9 @@
     "ask": "أعد كتابتها بـ used to",
     "given": "He was a teacher. He is a farmer now.",
     "answers": [
-     "He used to be a teacher."
+     "He used to be a teacher.",
+     "He used to be a teacher, but now he's a farmer.",
+     "He used to be a teacher and now he's a farmer."
     ],
     "why": "حالة انتهت."
    },
@@ -224,7 +227,8 @@
     "given": "",
     "answers": [
      "I didn't use to like coffee.",
-     "I did not use to like coffee."
+     "I did not use to like coffee.",
+     "I didn't like coffee."
     ],
     "why": "حالة تغيرت."
    },

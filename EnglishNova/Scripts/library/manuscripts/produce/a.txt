@@ -1,19 +1,19 @@
 @p-a1-01|A1|At the café counter|عند طاولة المقهى
->tr|ترجم: كوب شاي من فضلك.||A cup of tea, please.|a cup of قبل المشروب.
+>tr|ترجم: كوب شاي من فضلك.||A cup of tea, please. / One cup of tea, please. / Can I have a cup of tea, please?|a cup of قبل المشروب.
 >say|سألك العامل: Small or large? اختر الكبير بأدب||Large, please. / A large one, please.|كلمة ومعها please.
 >fix|صحح الجملة|I want one coffee without sugar the milk.|I want one coffee without sugar or milk. / I want a coffee without sugar or milk. / I'd like a coffee without sugar or milk.|مع without نصل بـ or.
->re|اجعلها ألطف بـ Can I have|I want water.|Can I have some water, please? / Can I have some water? / Can I have water, please? / Can I have a water, please?|طلب لا أمر.
+>re|اجعلها ألطف بـ Can I have|I want water.|Can I have some water, please? / Can I have some water? / Can I have water, please? / Can I have a water, please? / Can I have water? / Can I have a glass of water, please?|طلب لا أمر.
 >fill|أكمل بكلمة واحدة|How much ____ these sandwiches?|are|sandwiches جمع.
->tr|ترجم: هل هذا المقعد فارغ؟||Is this seat free? / Is this seat taken? / Is this chair free? / Is this seat empty?|سؤال قبل الجلوس.
+>say|في القطار، اسأل قبل أن تجلس هل المقعد متاح||Is this seat free? / Is this seat taken? / Is this chair free? / Is this seat empty?|سؤال قبل الجلوس.
 >say|أعطاك العامل قهوة ليست قهوتك. نبهه بلطف||Sorry, this isn't my coffee. / Excuse me, this isn't my coffee. / Sorry, this is not my coffee. / Excuse me, this is not my coffee. / I think this isn't my coffee. / Sorry, I think this isn't mine.|sorry أولًا تخفف التنبيه.
 >fix|صحح الجملة|The soup is hot very.|The soup is very hot.|very قبل الصفة.
 >tr|ترجم: الشاي بارد.||The tea is cold.|is قبل الصفة.
 >fill|أكمل بكلمة واحدة|Is there milk ____ this coffee?|in|داخل المشروب.
->re|حولها إلى سؤال|You have fresh juice.|Do you have fresh juice?|do في أول السؤال.
+>re|حولها إلى سؤال|You have fresh juice.|Do you have fresh juice? / Have you got fresh juice?|do في أول السؤال.
 >say|انتهيت وتريد أن تدفع. اطلب الحساب||The check, please. / Can I have the check, please? / The bill, please. / Can I have the bill, please? / Can I pay, please?|check في أمريكا وbill في بريطانيا.
 >tr|ترجم: معي بطاقة فقط، ليس معي نقود. ابدأ بـ I only have||I only have a card. / I only have a card, no cash. / I only have a card. I don't have cash. / I only have a card, not cash.|a قبل card.
 >fix|صحح الجملة|She don't like coffee.|She doesn't like coffee.|مع she نقول doesn't.
->fill|أكمل بكلمة واحدة|Two ____ of orange juice, please.|glasses|كأسان: جمع glass.
+>fill|أكمل بجمع glass|Two ____ of orange juice, please.|glasses|كأسان: جمع glass.
 >re|غيّرها إلى الجمع: كعكتان|One cake, please.|Two cakes, please.|s للجمع.
 >tr|ترجم: ماذا تنصحني أن أشرب؟||What do you recommend? / What should I drink?|بكلمات قليلة.
 >say|سألك العامل: Anything else? لا تريد شيئًا آخر||No, thank you. / No, thanks. / That's all, thank you. / That's all, thanks. / No, that's all. / No, that's all, thank you.|رد قصير ومهذب.
@@ -28,7 +28,7 @@
 >tr|ترجم: جدي يعيش معنا.||My grandfather lives with us. / My grandpa lives with us. / My granddad lives with us.|s مع المفرد الغائب.
 >fix|صحح الجملة|My parents is in the garden.|My parents are in the garden.|جمع.
 >fill|أكمل بصيغة cry|Why is the baby ____?|crying|يحدث الآن.
->tr|ترجم: من هذا الرجل الذي في الصورة؟ بخمس كلمات أو ست||Who is the man in the picture? / Who's the man in the picture? / Who is that man in the picture? / Who's that man in the picture? / Who is this man in the picture? / Who is the man in the photo?|لا حاجة إلى who مرة ثانية.
+>tr|ترجم: من هذا الرجل الذي في الصورة؟ بست كلمات أو سبع||Who is the man in the picture? / Who's the man in the picture? / Who is that man in the picture? / Who's that man in the picture? / Who is this man in the picture? / Who is the man in the photo?|لا حاجة إلى who مرة ثانية.
 >re|اجمعهما بـ and|My son is six. My daughter is nine.|My son is six and my daughter is nine. / My son is six, and my daughter is nine.|وصل جملتين.
 >say|قدّم أختك سارة إلى ضيف. ابدأ بـ This is||This is my sister, Sara. / This is my sister Sara. / This is Sara, my sister. / This is Sara.|this is للتقديم.
 >fix|صحح السؤال|Where your brother lives?|Where does your brother live?|does ثم أصل الفعل.
@@ -48,7 +48,7 @@
 >re|اسأل عن الجزء الأخير بـ When|The film starts at eight.|When does the film start?|does ثم أصل الفعل.
 >tr|ترجم: اليوم الأربعاء.||Today is Wednesday. / It's Wednesday today. / It's Wednesday.|الأيام بحرف كبير.
 >say|موعدك غدًا في العاشرة صباحًا. أخبر الموظف||My appointment is tomorrow at ten. / My appointment is at ten tomorrow. / My appointment is tomorrow at ten in the morning. / I have an appointment tomorrow at ten. / I have an appointment at ten tomorrow. / It's tomorrow at ten.|اليوم والساعة.
->fill|أكمل بكلمة واحدة|The bus comes every twenty ____.|minutes|جمع بعد twenty.
+>fill|أكمل بوحدة الوقت: ستون ثانية|The bus comes every twenty ____.|minutes|جمع بعد twenty.
 >fix|صحح الجملة|I sleep at the night.|I sleep at night.|at night بلا the.
 >re|قلها بالأرقام المنطوقة|7:15|a quarter past seven / seven fifteen / It's a quarter past seven. / It's seven fifteen. / quarter past seven|ربع ساعة quarter.
 >tr|ترجم: وصلتَ مبكرًا.||You're early. / You are early. / You came early. / You arrived early.|early صفة بعد are.
@@ -71,14 +71,14 @@
 >say|شرح لك شخص الطريق بسرعة ولم تفهم. اطلب منه أن يبطئ||Can you speak slowly, please? / Could you speak slowly, please? / Could you speak more slowly, please? / Can you speak more slowly, please? / Slowly, please. / Could you speak more slowly?|slowly تصف الكلام.
 >fill|أكمل بكلمة واحدة|The school is ____ the park and the river.|between|بين شيئين.
 >fix|صحح الجملة|Go straight and turn on right.|Go straight and turn right.|turn right بلا on.
->tr|ترجم: هل يمكنني أن أمشي إلى هناك؟||Can I walk there?|there بلا to.
+>tr|ترجم: هل يمكنني أن أمشي إلى هناك؟||Can I walk there? / Could I walk there? / Can I get there on foot?|there بلا to.
 >re|اسأل عن المكان بـ Where|The bus stop is behind the hospital.|Where is the bus stop? / Where's the bus stop?|سؤال عن المكان.
 >say|سألك سائح عن الفندق، وأنت لست من هنا||Sorry, I'm not from here. / I'm sorry, I'm not from here. / Sorry, I don't know. I'm not from here. / Sorry, I'm not from around here. / I'm not from here, sorry.|جواب صادق ومهذب.
 >fill|أكمل بكلمة واحدة: الباب رقم 2|Take the ____ door on the left.|second|الثاني ترتيبًا.
 >fix|صحح الجملة|There is no a bank here.|There is no bank here. / There isn't a bank here.|no تكفي بلا a.
 >tr|ترجم: إنه على بعد خمس دقائق.||It's five minutes away. / It is five minutes away. / It's five minutes from here.|away للمسافة.
 >re|اجمعهما بـ next to|The café is here. The library is beside it.|The café is next to the library. / The library is next to the café.|next to بجانب.
->tr|ترجم: أي حافلة تذهب إلى المطار؟||Which bus goes to the airport?|which فاعل، فلا does.
+>tr|ترجم: أي حافلة تذهب إلى المطار؟||Which bus goes to the airport? / Which bus takes me to the airport? / What bus goes to the airport?|which فاعل، فلا does.
 >fill|أكمل بصيغة cross|Don't ____ the street here.|cross|بعد don't أصل الفعل.
 >say|ساعدك شخص كثيرًا. اشكره بأكثر من كلمة thanks||Thank you so much. / Thank you very much. / Thanks a lot. / Thank you for your help. / Thank you so much for your help. / Thank you very much for your help.|شكر أقوى.
 >re|قل العكس|The hotel is near.|The hotel is far. / The hotel isn't near. / The hotel is far away.|near عكسها far.
@@ -92,7 +92,7 @@
 >fix|صحح الجملة|Yesterday I cook fish.|Yesterday I cooked fish. / Yesterday, I cooked fish.|وقت مضى.
 >fill|أكمل بكلمة واحدة|Let's ____ for a walk.|go|let's ثم أصل الفعل.
 >re|حولها إلى نفي|I went shopping.|I didn't go shopping. / I did not go shopping.|didn't ثم go.
->tr|ترجم: هل تريد أن تلعب؟||Do you want to play?|want to ثم الفعل.
+>tr|ترجم: هل تريد أن تلعب؟||Do you want to play? / Would you like to play?|want to ثم الفعل.
 >say|دعاك صديق إلى السينما وأنت متعب. اعتذر||Sorry, I'm tired. / I'm sorry, I'm tired. / Sorry, I'm too tired. / Sorry, I'm tired today. / No, thanks. I'm tired. / Thanks, but I'm tired.|سبب قصير.
 >fill|أكمل بصيغة take|My brother is ____ photos of birds.|taking|نحذف e.
 >fix|صحح السؤال|Did you went to the gym?|Did you go to the gym?|بعد did أصل الفعل.
@@ -105,17 +105,17 @@
 >fix|صحح الجملة|We had a good weather.|We had good weather. / The weather was good.|weather لا تُعدّ، فلا a.
 @p-a2-01|A2|Checking in and checking out|في الفندق
 >say|وصلت إلى الاستقبال ولك حجز باسم سالم||Hello, I have a reservation. My name is Salem. / Hi, I have a reservation under Salem. / Hello, I have a reservation under the name Salem. / I have a reservation under Salem. / I have a reservation under the name Salem. / Hi, I have a reservation under the name Salem. / Hello, I have a reservation under Salem.|under مع اسم الحجز.
->tr|ترجم: هل الإفطار مشمول؟||Is breakfast included?|included صفة.
->fix|صحح الجملة|The room is more small than the picture.|The room is smaller than the picture.|صفة قصيرة: smaller.
+>tr|ترجم: هل الإفطار مشمول؟||Is breakfast included? / Is breakfast included in the price? / Does that include breakfast?|included صفة.
+>fix|صحح الجملة|The room is more small than it looks in the picture.|The room is smaller than it looks in the picture. / The room is smaller than it appears in the photo.|صفة قصيرة: smaller.
 >re|اشتكِ بلطف وابدأ بـ I'm afraid|The shower doesn't work.|I'm afraid the shower doesn't work. / I'm afraid the shower isn't working. / I'm afraid that the shower doesn't work.|تخفيف للشكوى.
->fill|أكمل بكلمة واحدة|What time do we have to check ____?|out|مغادرة الفندق.
+>fill|أكمل بكلمة واحدة: تسأل عن موعد مغادرة الفندق|What time do we have to check ____?|out|مغادرة الفندق.
 >tr|ترجم: هل يمكنني أن أترك حقيبتي هنا حتى المساء؟||Can I leave my bag here until the evening? / Can I leave my bag here until evening? / Could I leave my bag here until the evening? / Can I leave my suitcase here until the evening? / Can I leave my bag here until this evening?|until حتى.
 >say|لا يوجد ماء ساخن. اتصل بالاستقبال وأخبرهم برقم الغرفة 12||Hello, this is room 12. There's no hot water. / Hi, this is room 12. There's no hot water. / Hello, this is room 12. There is no hot water. / There's no hot water in room 12. / There is no hot water in room 12.|عرّف بنفسك برقم الغرفة.
 >fix|صحح الجملة|We stayed there since three nights.|We stayed there for three nights.|مدة مع for.
 >re|اطلب غرفة أهدأ بـ Could I have|This room is noisy.|Could I have a quieter room, please? / Could I have a quieter room? / Could I have a quiet room, please?|طلب بدل شكوى.
 >fill|أكمل بصيغة clean|The room hasn't been ____ yet.|cleaned|التصريف الثالث.
 >tr|ترجم: المفتاح لا يفتح الباب.||The key doesn't open the door. / The key won't open the door.|won't هنا بمعنى يأبى.
->re|اجمعهما بـ because|We changed hotels. The Wi-Fi was terrible.|We changed hotels because the Wi-Fi was terrible.|سبب.
+>re|اجمعهما بـ because|We changed hotels. The Wi-Fi was terrible.|We changed hotels because the Wi-Fi was terrible. / Because the Wi-Fi was terrible, we changed hotels.|سبب.
 >say|سألك الموظف: How was your stay? أعجبك كل شيء إلا الضجيج||It was good, but it was noisy. / Everything was good except the noise. / It was nice, but a little noisy. / Everything was great except the noise. / It was great, but it was a little noisy. / It was good, but a little noisy.|مدح ثم ملاحظة.
 >fix|صحح الجملة|There isn't enough towels.|There aren't enough towels.|towels جمع.
 >tr|ترجم: نود أن نبقى ليلة أخرى.||We'd like to stay another night. / We would like to stay another night. / We'd like to stay one more night. / We would like to stay one more night.|another مع المفرد.
@@ -128,7 +128,7 @@
 >say|سألك الطبيب: What seems to be the problem? عندك صداع منذ يومين||I've had a headache for two days. / I have had a headache for two days. / I have a headache. It started two days ago.|مدة مع for.
 >tr|ترجم: يؤلمني ظهري حين أنحني.||My back hurts when I bend. / My back hurts when I bend down. / My back hurts when I bend over.|العضو هو الفاعل.
 >fix|صحح الجملة|I feel sick since yesterday.|I have felt sick since yesterday. / I've felt sick since yesterday. / I've been sick since yesterday. / I have been sick since yesterday. / I've been feeling sick since yesterday.|بدأ في الماضي ومستمر.
->fill|أكمل بكلمة واحدة|Take this medicine twice a ____.|day|مرتين في اليوم.
+>fill|أكمل بكلمة واحدة: مرتين كل يوم|Take this medicine twice a ____.|day|مرتين في اليوم.
 >re|انقل النصيحة وابدأ بـ You should|Drink more water.|You should drink more water.|نصيحة لا أمر.
 >tr|ترجم: عندي حساسية من الفول السوداني.||I'm allergic to peanuts. / I am allergic to peanuts. / I have a peanut allergy.|يأتي to بعد allergic.
 >say|سألك الطبيب: Are you taking any medicine? لا تأخذ شيئًا||No, I'm not. / No, I'm not taking anything. / No, nothing. / No, I'm not taking any medicine.|any مع النفي.
@@ -142,7 +142,7 @@
 >re|اجمعهما بـ if|Maybe the pain comes back. Then call me.|If the pain comes back, call me. / Call me if the pain comes back.|شرط وأمر.
 >tr|ترجم: أشعر بتحسن اليوم.||I feel better today. / I'm feeling better today.|good ثم better.
 >fix|صحح الجملة|The nurse gave me an advice.|The nurse gave me some advice. / The nurse gave me advice. / The nurse gave me a piece of advice.|advice لا تُعدّ.
->fill|أكمل بكلمة واحدة|Don't eat anything ____ the blood test.|before|قبل الفحص.
+>fill|أكمل بكلمة واحدة: قبل الفحص|Don't eat anything ____ the blood test.|before|قبل الفحص.
 >say|طلب منك الموظف تاريخ ميلادك، ولم تسمعه. اسأله مرة أخرى||Sorry, could you repeat that? / Sorry, could you say that again? / Sorry, I didn't hear you. / Sorry, can you repeat that? / Sorry, can you say that again, please? / Sorry, could you repeat that, please? / Sorry, could you say that again, please?|طلب التكرار.
 >re|حولها إلى الماضي|The doctor tells me to rest.|The doctor told me to rest.|tell ثم told.
 @p-a2-03|A2|Buying clothes|شراء الملابس
@@ -179,7 +179,7 @@
 >re|اطلبها بأدب|Give me your number.|Can I have your number? / Can I have your number, please? / Could I have your number? / Could I have your number, please? / Could you give me your number? / Can you give me your number, please? / Could you give me your number, please?|سؤال بدل أمر.
 >say|تريد أن تترك رسالة. اسأل الموظف||Can I leave a message? / Could I leave a message? / Can I leave a message, please? / Could I leave a message, please? / May I leave a message?|الفعل مع message هو leave.
 >tr|ترجم: ليست موجودة الآن. (هي)||She isn't here right now. / She's not here right now. / She's not here at the moment. / She isn't here at the moment. / She isn't here now. / She's not here now.|رد على المتصل.
->fix|صحح السؤال|Who you want to speak to?|Who do you want to speak to?|do ضرورية.
+>fix|صحح السؤال|Who you want to speak to?|Who do you want to speak to? / Whom do you want to speak to? / To whom do you want to speak?|do ضرورية.
 >fill|أكمل بصيغة try|I ____ to call you three times yesterday.|tried|y تصير i.
 >re|تهجَّ اسمك للموظف: قل له أن يكتب B ثم A|My name is Badr.|My name is Badr. B as in book, A as in apple. / It's Badr, B as in book, A as in apple. / Badr. B as in book, A as in apple.|as in تمنع الخطأ في السمع.
 >tr|ترجم: بطارية هاتفي على وشك النفاد.||My phone is about to die. / My battery is about to die. / My phone's about to die. / My battery is almost dead. / My phone is almost dead. / My phone battery is about to die.|die شائعة مع البطارية.
@@ -218,7 +218,7 @@
 >fix|صحح الجملة|Can you pass me the salt to me?|Can you pass me the salt? / Can you pass the salt to me?|الشخص مرة واحدة.
 >fill|أكمل بصيغة boil|Add the pasta when the water is ____.|boiling|صفة للماء الآن.
 >re|استبدل Don't use more than بـ only|Don't use more than one egg.|Use only one egg. / Only use one egg.|only فقط.
->say|ضيفك نباتي. اسأله هل يأكل البيض||Do you eat eggs?|سؤال مباشر ولطيف.
+>say|ضيفك نباتي. اسأله هل يأكل البيض||Do you eat eggs? / Do you eat eggs at all? / Are eggs OK for you?|سؤال مباشر ولطيف.
 >tr|ترجم: نفد الخبز. وابدأ بـ We||We've run out of bread. / We're out of bread. / We ran out of bread. / We have run out of bread. / We are out of bread.|نفد ما عندنا: run out of.
 >fix|صحح الجملة|This soup has too many salt.|This soup has too much salt. / There is too much salt in this soup.|too much مع ما لا يُعدّ.
 >fill|أكمل بكلمة واحدة|The cake tastes ____ lemon.|like / of|طعمه كطعم.
@@ -232,7 +232,7 @@
 @p-a2-07|A2|Things that go wrong|أشياء تتعطل
 >tr|ترجم: هاتفي لا يشحن.||My phone isn't charging. / My phone doesn't charge. / My phone won't charge.|ثلاث صيغ، والأولى للآن.
 >say|علقت البطاقة في الصراف. اتصل بالبنك وأخبرهم||The machine took my card. / My card is stuck in the machine. / The ATM took my card. / My card is stuck in the ATM. / The machine has taken my card. / The ATM has taken my card.|جملة واحدة واضحة.
->fix|صحح الجملة|I forgot my umbrella in the bus.|I left my umbrella on the bus.|leave لشيء تركته في مكان، وon the bus.
+>fix|صحح الجملة|I forgot my umbrella in the bus.|I left my umbrella on the bus. / I forgot my umbrella on the bus.|leave لشيء تركته في مكان، وon the bus.
 >re|اسأل عن السبب بـ What's wrong with|The door doesn't close.|What's wrong with the door? / What is wrong with the door?|سؤال عن العطل.
 >fill|أكمل بصيغة lose|I think I've ____ my wallet.|lost|التصريف الثالث.
 >tr|ترجم: هل يمكن إصلاحه؟||Can it be fixed? / Can it be repaired?|مبني للمجهول.

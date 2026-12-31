@@ -140,7 +140,7 @@
    },
    {
     "kind": "re",
-    "ask": "أعد كتابتها بـ provided that",
+    "ask": "أعد كتابتها بـ provided that أو provided",
     "given": "You can go if you finish your work first.",
     "answers": [
      "You can go provided that you finish your work first.",
@@ -196,7 +196,9 @@
      "Should you require further information, please contact me.",
      "Should you require any further information, please contact me.",
      "Should you need any more information, please contact me.",
-     "Should you need more information, please contact me."
+     "Should you need more information, please contact me.",
+     "Should you need additional information, please contact me.",
+     "Should you require any further information, please do not hesitate to contact me."
     ],
     "why": "خاتمة شائعة في رسائل العمل."
    }

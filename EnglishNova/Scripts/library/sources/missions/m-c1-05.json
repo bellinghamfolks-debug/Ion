@@ -54,7 +54,7 @@
    }
   ],
   "situation": "تحاور لبرنامجك الصوتي صانعة أحذية عمرها ثمانون عامًا، وأجوبتها قصيرة جدًا.",
-  "role": "You are an eighty-year-old shoemaker. Answer general questions with one or two words. When you get a precise question about an object or a moment, tell a short story.",
+  "role": "You are an eighty-year-old shoemaker. Give short answers to general questions. If asked about the pair on your bench, say it is back again. If asked how often, say eleven times in forty years. Pause. Only if asked about the customer, explain that this time he brought his wife's shoes and stood there in silence.",
   "opening": {
    "en": "I don't know what you want from me. I make shoes.",
    "ar": "لا أعرف ماذا تريد مني. أنا أصنع الأحذية."

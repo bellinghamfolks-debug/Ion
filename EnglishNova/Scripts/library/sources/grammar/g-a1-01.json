@@ -4,7 +4,7 @@
   "title": "Am, is, are",
   "titleAr": "أكون: am وis وare",
   "explain": [
-   "كل جملة إنجليزية تحتاج إلى فعل، حتى الجملة التي تخلو من الفعل في العربية. «أنا متعب» تصبح I am tired.",
+   "في الجملة الخبرية الكاملة نحتاج عادةً إلى فعل. «أنا متعب» تصبح I am tired.",
    "اختر الصيغة حسب الفاعل، ثم اختصرها عند الكلام: I'm وyou're وshe's."
   ],
   "forms": [
@@ -108,7 +108,7 @@
     "answers": [
      "I'm on the bus."
     ],
-    "why": "نقول on the bus لأنك تقف وتمشي داخلها."
+    "why": "نقول on the bus سواء كنت واقفًا أو جالسًا."
    },
    {
     "kind": "tr",
@@ -117,7 +117,9 @@
     "answers": [
      "My mother isn't angry.",
      "My mom isn't angry.",
-     "My mother is not angry."
+     "My mother is not angry.",
+     "My mom isn't mad.",
+     "My mother isn't mad."
     ],
     "why": "النفي يأتي بعد is مباشرة."
    },

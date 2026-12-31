@@ -11,7 +11,7 @@ annotate|verb|يعلّق على النص بحواشٍ|annotate the text|يعلّ
 antagonist|noun|الشخصية المضادة للبطل|the story's antagonist|خصم بطل القصة|In this novel, the antagonist is a perfectly polite banker.|خصم البطل في هذه الرواية مصرفي مهذب تمامًا.
 appendix|noun|ملحق في آخر الكتاب|see the appendix|انظر الملحق|Full results are given in the appendix.|ترد النتائج الكاملة في الملحق.
 arbitration|noun|تحكيم لفض النزاع|go to arbitration|يلجأ إلى التحكيم|Both sides agreed to go to arbitration instead of court.|اتفق الطرفان على اللجوء إلى التحكيم بدلًا من المحكمة.
-assertion|noun|تأكيد دون برهان كافٍ|a bold assertion|تأكيد جريء|That's a bold assertion for a man without a source.|هذا تأكيد جريء من رجل لا مصدر لديه.
+assertion|noun|قول يُطرح بثقة|a bold assertion|تأكيد جريء|That's a bold assertion for a man without a source.|هذا تأكيد جريء من رجل لا مصدر لديه.
 attrition|noun|استنزاف وتناقص تدريجي|a war of attrition|حرب استنزاف|Bedtime with twins is a war of attrition.|وقت النوم مع توأمين حرب استنزاف.
 auditory|adjective|سمعي|an auditory signal|إشارة سمعية|Every crossing should have an auditory signal.|ينبغي أن يكون في كل معبر إشارة سمعية.
 authenticity|noun|أصالة وصحة النسبة|doubt its authenticity|يشك في أصالته|Two experts doubted the authenticity of the signature.|شك خبيران في صحة نسبة التوقيع.
@@ -28,7 +28,7 @@ collateral|noun|ضمان للقرض|use the house as collateral|يجعل الب�
 commentary|noun|تعليق صوتي أو كتابي على حدث|live commentary|تعليق مباشر|I follow every match through the radio commentary.|أتابع كل مباراة عبر التعليق الإذاعي.
 compile|verb|يجمع ويصنف في مرجع|compile a list|يعد قائمة مجمعة|It took her six years to compile the dictionary.|احتاجت إلى ست سنوات لتجمع القاموس.
 complicity|noun|تواطؤ|deny complicity|ينكر التواطؤ|He denied any complicity in the cover-up.|أنكر أي تواطؤ في التستر.
-confound|verb|يخالف التوقعات فيربكها|confound the critics|يخيّب ظن النقاد|She confounded her doctors by walking out unaided.|أربكت توقعات أطبائها حين خرجت ماشية دون مساعدة.
+confound|verb|يحيّر شخصًا أو يخالف توقعاته|confound the critics|يخيّب ظن النقاد|She confounded her doctors by walking out unaided.|فاجأت أطبّاءها حين خرجت تمشي دون مساعدة.
 conglomerate|noun|مجموعة شركات ضخمة|a media conglomerate|مجموعة إعلامية ضخمة|A media conglomerate owns both of the "rival" newspapers.|تملك مجموعة إعلامية ضخمة الصحيفتين «المتنافستين» كلتيهما.
 contraband|noun|بضائع مهربة|smuggle contraband|يهرّب الممنوعات|Customs officers found the contraband inside a coffin.|عثر رجال الجمارك على البضائع المهربة داخل تابوت.
 correlate|verb|يترابط إحصائيًا|correlate with income|يترابط مع الدخل|Height at age two correlates with adult height.|يترابط الطول في سن الثانية مع الطول عند البلوغ.
@@ -78,13 +78,13 @@ levy|verb|يفرض ضريبة|levy a tax|يفرض ضريبة|The city plans to l
 lineage|noun|سلالة|a royal lineage|سلالة ملكية|His camels have a longer recorded lineage than he does.|لإبله سلالة مسجلة أطول من سلالته.
 linguistic|adjective|لغوي|linguistic diversity|تنوع لغوي|This valley is famous for its linguistic diversity.|يشتهر هذا الوادي بتنوعه اللغوي.
 livelihood|noun|مصدر رزق|lose their livelihood|يفقدون مصدر رزقهم|When the lake dried, a whole village lost its livelihood.|حين جفت البحيرة فقدت قرية كاملة مصدر رزقها.
-lobbyist|noun|صاحب ضغط على المشرعين|a tobacco lobbyist|ممثل ضغط لشركات التبغ|A former health minister now works as a tobacco lobbyist.|يعمل وزير صحة سابق الآن ممثل ضغط لشركات التبغ.
+lobbyist|noun|من يسعى للتأثير في المشرّعين لمصلحة جهة|a tobacco lobbyist|ممثّل لمصالح شركات التبغ لدى المشرّعين|A former health minister now works as a tobacco lobbyist.|يعمل وزير صحة سابق الآن في الدفاع عن مصالح شركات التبغ لدى المشرّعين.
 malfunction|noun|خلل في آلة|a technical malfunction|خلل تقني|A minor malfunction in the brakes delayed takeoff.|أخّر خلل بسيط في المكابح الإقلاع.
 malpractice|noun|إهمال مهني|medical malpractice|إهمال طبي|He was accused of malpractice for ignoring the scan.|اتُّهم بالإهمال الطبي لأنه تجاهل صورة الأشعة.
 manifesto|noun|بيان مبادئ حزب|the party's manifesto|بيان الحزب الانتخابي|Few voters read a manifesto to the last page.|قليل من الناخبين يقرأ بيان الحزب إلى آخر صفحة.
 manuscript|noun|مخطوطة|the original manuscript|المخطوطة الأصلية|Coffee stains cover the original manuscript.|تغطي بقع القهوة المخطوطة الأصلية.
 mediation|noun|وساطة|family mediation|وساطة أسرية|Mediation is cheaper than a lawyer and usually kinder.|الوساطة أرخص من المحامي وألطف عادة.
-memoir|noun|مذكرات شخصية منشورة|publish a memoir|ينشر مذكراته|Her memoir begins on the day she lost her sight.|تبدأ مذكراتها باليوم الذي فقدت فيه بصرها.
+memoir|noun|مذكرات شخصية عن تجربة|publish a memoir|ينشر مذكراته|Her memoir begins on the day she lost her sight.|تبدأ مذكراتها باليوم الذي فقدت فيه بصرها.
 metropolis|noun|حاضرة كبرى|a modern metropolis|حاضرة حديثة|In forty years, a fishing village became a metropolis.|صارت قرية صيد حاضرة كبرى في أربعين سنة.
 moratorium|noun|تعليق مؤقت لنشاط|a moratorium on building|تعليق مؤقت للبناء|Residents are demanding a moratorium on new hotels.|يطالب السكان بتعليق مؤقت لبناء الفنادق الجديدة.
 mortality|noun|معدل الوفيات|infant mortality|وفيات الرضع|Clean water did more to cut infant mortality than any drug.|خفض الماء النظيف وفيات الرضع أكثر من أي دواء.
@@ -111,7 +111,7 @@ ransom|noun|فدية|demand a ransom|يطلب فدية|Hackers demanded a ransom
 rebellion|noun|تمرد|an open rebellion|تمرد صريح|Dyeing his hair was his one act of rebellion.|كان صبغ شعره فعل التمرد الوحيد في حياته.
 reconciliation|noun|مصالحة|a tearful reconciliation|مصالحة باكية|Their reconciliation took place over a plate of dates.|تمت مصالحتهما حول طبق من التمر.
 referendum|noun|استفتاء شعبي|hold a referendum|يُجري استفتاءً|Switzerland often holds a referendum on local questions.|كثيرًا ما تُجري سويسرا استفتاءً في مسائل محلية.
-refurbish|verb|يجدد أثاث مكان|refurbish the hotel|يجدد الفندق|They refurbished the hotel without closing a single floor.|جددوا الفندق دون إغلاق طابق واحد.
+refurbish|verb|يجدّد مبنى أو جهازًا|refurbish the hotel|يجدد الفندق|They refurbished the hotel without closing a single floor.|جددوا الفندق دون إغلاق طابق واحد.
 rehabilitate|verb|يعيد تأهيل|rehabilitate offenders|يعيد تأهيل المخالفين|This farm rehabilitates offenders by teaching them to breed horses.|تعيد هذه المزرعة تأهيل المخالفين بتعليمهم تربية الخيل.
 remission|noun|خمود أعراض المرض|in remission|في مرحلة خمود المرض|Her cancer has been in remission for five years.|السرطان عندها خامد منذ خمس سنوات.
 replica|noun|نسخة مطابقة|an exact replica|نسخة مطابقة تمامًا|You can explore a replica of the cave by touch.|يمكنك أن تستكشف نسخة مطابقة من الكهف باللمس.
@@ -122,7 +122,7 @@ sediment|noun|رواسب|a layer of sediment|طبقة رواسب|Let the coffee 
 segregation|noun|فصل بين فئات الناس|racial segregation|الفصل العنصري|Segregation on the city's buses ended after a year of protest.|انتهى الفصل العنصري في حافلات المدينة بعد سنة من الاحتجاج.
 serendipity|noun|مصادفة سعيدة|pure serendipity|محض مصادفة سعيدة|By pure serendipity, my seat was next to my old teacher.|بمحض مصادفة سعيدة كان مقعدي بجانب معلمي القديم.
 simulation|noun|محاكاة|a computer simulation|محاكاة حاسوبية|Pilots practice engine failure in a simulation.|يتدرب الطيارون على تعطل المحرك في محاكاة.
-skepticism|noun|تشكك صحي|healthy skepticism|تشكك صحي نافع|Read miracle diets with healthy skepticism.|اقرأ عن الحميات العجيبة بتشكك صحي نافع.
+skepticism|noun|تشكّك وطلب للدليل|healthy skepticism|تشكك صحي نافع|Read claims about miracle diets with healthy skepticism.|اقرأ ما يُقال عن الحميات السحرية بشيء من الشكّ المحمود.
 smuggle|verb|يهرّب بضاعة أو شخصًا سرًا|smuggle it out|يهربه إلى الخارج|She smuggled the letters out inside a loaf of bread.|هرّبت الرسائل داخل رغيف خبز.
 speculation|noun|تكهنات|wild speculation|تكهنات جامحة|His absence led to wild speculation in the staff room.|أدى غيابه إلى تكهنات جامحة في غرفة الموظفين.
 stereotype|noun|صورة نمطية|challenge a stereotype|يتحدى صورة نمطية|A blind photographer challenges every stereotype we have.|يتحدى مصور كفيف كل صورة نمطية لدينا.
@@ -156,7 +156,7 @@ a fly in the ointment|phrase|منغّص صغير يفسد الكل|there's alway
 a leap of faith|phrase|مجازفة تقوم على الثقة|take a leap of faith|يجازف واثقًا|Marrying after three weeks was a leap of faith.|كان الزواج بعد ثلاثة أسابيع مجازفة تقوم على الثقة.
 a level playing field|phrase|تكافؤ الفرص|create a level playing field|يوفر تكافؤ الفرص|Extra exam time creates a level playing field for Braille readers.|الوقت الإضافي في الامتحان يوفر تكافؤ الفرص لقراء برايل.
 a moot point|phrase|مسألة لم تعد تهم|it's a moot point now|لم تعد المسألة تهم الآن|Whether to repaint is a moot point; the building's been sold.|لم تعد مسألة إعادة الطلاء تهم، فقد بيع المبنى.
-a recipe for disaster|phrase|وصفة مؤكدة لكارثة|sound like a recipe for disaster|يبدو وصفة لكارثة|Two chefs in one small kitchen is a recipe for disaster.|طاهيان في مطبخ صغير واحد وصفة مؤكدة لكارثة.
+a recipe for disaster|phrase|وصفة مؤكدة لكارثة|sound like a recipe for disaster|يبدو وصفة لكارثة|Having two chefs in one small kitchen is a recipe for disaster.|طاهيان في مطبخ صغير واحد وصفة مؤكدة لكارثة.
 a sore point|phrase|موضوع مؤلم يُتجنب ذكره|money is a sore point|المال موضوع مؤلم|Don't ask about the car; it's a sore point.|لا تسأل عن السيارة، فهو موضوع مؤلم.
 a stumbling block|phrase|عائق يوقف التقدم|prove a stumbling block|يصبح عائقًا|Price was never a stumbling block; trust was.|لم يكن السعر عائقًا قط، بل كانت الثقة هي العائق.
 at first glance|phrase|للوهلة الأولى|at first glance, it looks easy|للوهلة الأولى يبدو سهلًا|At first glance, the two contracts seem identical.|للوهلة الأولى يبدو العقدان متطابقين.

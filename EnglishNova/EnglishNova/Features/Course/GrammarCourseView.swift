@@ -55,6 +55,10 @@ struct GrammarLessonView: View {
                 }
                 QuizBlock(questions: lesson.quiz, title: LE("تأكد أنك فهمت", "Make sure you got it")) { quizScore = $0 }
                 ProduceBlock(tasks: lesson.produce, source: lesson.titleAr) { finish($0) }
+                InfoCard(title: LE("استخدمها في حديث", "Use it in a conversation"), systemImage: "phone.bubble.fill") {
+                    Text(LE("يسألك المدرّس عن حياتك أسئلة تحتاج هذه القاعدة، ويصحح لك فيها.", "Your teacher asks about your life in ways that need this rule, and corrects you on it."))
+                    NavigationLink(LE("اتصل بمدرّسك", "Call your tutor")) { LiveTutorCallView(customScenario: Self.scenario(lesson)) }.frame(minHeight: 44)
+                }
             }
             .padding(AppTheme.screenPadding)
         }
@@ -62,6 +66,12 @@ struct GrammarLessonView: View {
         .diagnosticsScreen("GrammarLesson")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Task { await refresh() } }
+    }
+
+    /// At most 500 characters reach the teacher.
+    static func scenario(_ lesson: GrammarLesson) -> String {
+        let models = lesson.examples.prefix(2).map { "\"\($0.en)\"" }.joined(separator: " ")
+        return String("A relaxed chat to practice one grammar rule: \(lesson.title). The tutor asks about the learner's real life so that every answer needs this rule, and corrects this rule first. Model sentences: \(models)".prefix(490))
     }
 
     private func refresh() async {

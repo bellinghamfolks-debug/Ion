@@ -164,7 +164,9 @@
     "answers": [
      "Could you tell me where the nearest pharmacy is?",
      "Can you tell me where the nearest pharmacy is?",
-     "Could you tell me where the nearest pharmacy is, please?"
+     "Could you tell me where the nearest pharmacy is, please?",
+     "Could you tell me where the closest pharmacy is?",
+     "Can you tell me where the closest pharmacy is?"
     ],
     "why": "is في الآخر."
    },
@@ -186,7 +188,8 @@
     "given": "",
     "answers": [
      "I don't know why he's angry.",
-     "I don't know why he is angry."
+     "I don't know why he is angry.",
+     "I don't know why he's mad."
     ],
     "why": "ترتيب الجملة بعد why."
    },

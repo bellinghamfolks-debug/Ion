@@ -11,8 +11,8 @@
   ],
   "phrases": [
    {
-    "en": "The thing is",
-    "ar": "المسألة هي"
+    "en": "I want to try",
+    "ar": "أريد أن أجرّب"
    },
    {
     "en": "Why don't we",
@@ -29,8 +29,8 @@
   ],
   "model": [
    {
-    "en": "I'd love that. The thing is, Dana wants museums, and we've got three hundred each.",
-    "ar": "أحب ذلك. المسألة هي أن دانا تريد متاحف، ومع كل منا ثلاثمئة."
+    "en": "You want the beach, Dana wants museums, and I want to try the local food. We have three hundred dollars each.",
+    "ar": "أنت تريد الشاطئ، ودانا تريد المتاحف، وأنا أريد تجربة الطعام المحلي. مع كل واحد منا ثلاثمئة دولار."
    },
    {
     "en": "Why don't we choose a city by the sea? Two days each.",
@@ -49,7 +49,7 @@
     "ar": "وتستطيع دانا أن تختار متحفًا واحدًا. واحدًا!"
    }
   ],
-  "situation": "ثلاثة أصدقاء يريدون السفر أربعة أيام، والمال قليل، وكل واحد يريد شيئًا مختلفًا.",
+  "situation": "ستسافرون أربعة أيام. صديقك يريد الشاطئ، ودانا تريد المتاحف، وأنت تحب تجربة الطعام المحلي. ميزانية كل واحد ثلاثمئة دولار.",
   "role": "You are a friend who wants the beach. Another friend, Dana, wants museums. You have three hundred dollars each. Disagree at first.",
   "opening": {
    "en": "The beach! Four days of doing nothing. Agreed?",

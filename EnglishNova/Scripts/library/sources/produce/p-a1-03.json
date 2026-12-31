@@ -85,7 +85,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بوحدة الوقت: ستون ثانية",
     "given": "The bus comes every twenty ____.",
     "answers": [
      "minutes"

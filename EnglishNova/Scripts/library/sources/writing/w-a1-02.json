@@ -88,7 +88,8 @@
     "ask": "ترجم: المفتاح تحت الحصيرة.",
     "given": "",
     "answers": [
-     "The key is under the mat."
+     "The key is under the mat.",
+     "The key is under the doormat."
     ],
     "why": "is بين المفتاح والمكان."
    }

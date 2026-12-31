@@ -101,7 +101,9 @@
     "ask": "ترجم: هل يمكنني أن أمشي إلى هناك؟",
     "given": "",
     "answers": [
-     "Can I walk there?"
+     "Can I walk there?",
+     "Could I walk there?",
+     "Can I get there on foot?"
     ],
     "why": "there بلا to."
    },
@@ -173,7 +175,9 @@
     "ask": "ترجم: أي حافلة تذهب إلى المطار؟",
     "given": "",
     "answers": [
-     "Which bus goes to the airport?"
+     "Which bus goes to the airport?",
+     "Which bus takes me to the airport?",
+     "What bus goes to the airport?"
     ],
     "why": "which فاعل، فلا does."
    },

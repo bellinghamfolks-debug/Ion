@@ -4,7 +4,7 @@
   "title": "If it rains: real conditions",
   "titleAr": "الشرط الممكن",
   "explain": [
-   "شرط ممكن ونتيجة في المستقبل: بعد if مضارع بسيط، وفي النتيجة will. لا نضع will بعد if.",
+   "في الشرط المستقبلي العادي نستخدم غالبًا المضارع بعد if، وفي النتيجة يمكن استعمال will أو أمر مثل If you need help, call me. لا نستعمل will لمجرد الدلالة على المستقبل في جملة الشرط.",
    "وللحقائق الدائمة نستعمل المضارع في الطرفين: If you heat ice, it melts. وكلمة unless تعني «إلا إذا»."
   ],
   "forms": [
@@ -90,7 +90,7 @@
     "why": "إلا إذا."
    },
    {
-    "q": "If you ____ water to 100 degrees, it boils.",
+    "q": "If you ____ water to its boiling point, it boils.",
     "choices": [
      "heat",
      "will heat",
@@ -129,7 +129,9 @@
     "answers": [
      "If you need help, call me.",
      "Call me if you need help.",
-     "If you need any help, call me."
+     "If you need any help, call me.",
+     "Call me if you need any help.",
+     "If you need assistance, call me."
     ],
     "why": "تعليمات."
    },
@@ -178,12 +180,12 @@
    },
    {
     "kind": "fix",
-    "ask": "صحح الجملة",
+    "ask": "صحح الجملة. المقصود: إن لم تمطر فستموت النباتات",
     "given": "Unless it doesn't rain, the plants will die.",
     "answers": [
      "Unless it rains, the plants will die."
     ],
-    "why": "unless تكفي للنفي."
+    "why": "المطر هو الاستثناء، فلا نفي بعد unless هنا."
    },
    {
     "kind": "fill",
@@ -201,7 +203,9 @@
     "answers": [
      "I won't go unless you go.",
      "I won't go unless you do.",
-     "I will not go unless you go."
+     "I will not go unless you go.",
+     "I'll only go if you go.",
+     "I'll go only if you do."
     ],
     "why": "unless فيها معنى النفي."
    }

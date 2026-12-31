@@ -44,7 +44,9 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "I don't eat fish ____ I don't like the smell.",
     "answers": [
-     "because"
+     "because",
+     "since",
+     "as"
     ],
     "why": "سبب."
    },
@@ -82,7 +84,8 @@
     "ask": "اجمعهما بـ because",
     "given": "I drink tea at night. It helps me relax.",
     "answers": [
-     "I drink tea at night because it helps me relax."
+     "I drink tea at night because it helps me relax.",
+     "Because it helps me relax, I drink tea at night."
     ],
     "why": "سبب."
    }

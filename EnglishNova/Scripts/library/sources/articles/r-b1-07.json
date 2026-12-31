@@ -1,7 +1,7 @@
 {
  "doc": {
   "level": "B1",
-  "title": "How to Read a Weather Map with Your Ears",
+  "title": "How to Read the Weather with Your Ears",
   "titleAr": "كيف تقرأ الطقس بأذنيك",
   "area": "everyday life",
   "paragraphs": [
@@ -18,13 +18,13 @@
     "ar": "ثم استعمل أنفك. قبل المطر يحمل الهواء غالبًا روائح المجاري والتربة والنباتات بقوة أكبر. وبعد أن تسقط القطرات الأولى على أرض جافة تأتي تلك الرائحة المنعشة المشهورة. ولها حتى اسم خاص بالإنجليزية: petrichor."
    },
    {
-    "text": "Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. After the next flash, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.",
-    "ar": "وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل."
+    "text": "Finally, the storm. If you hear thunder, go inside a safe building right away, and do the rest of your listening from there. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. Ask someone to say \"now\" when the lightning flashes, count until you hear the thunder, and divide by three. That is how many kilometers away the flash was. After the next flash, count again. A smaller number means that this flash was closer.",
+    "ar": "وأخيرًا العاصفة. إذا سمعت الرعد فادخل مبنى آمنًا فورًا، وأكمل الاستماع من هناك. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. اطلب من شخص أن يقول «الآن» عند البرق، وعُدّ حتى تسمع الرعد، ثم اقسم على ثلاثة. هذا بُعد البرقة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا صغر العدد فهذه البرقة أقرب."
    }
   ],
   "quiz": [
    {
-    "q": "You count nine seconds. How far is the storm?",
+    "q": "You count nine seconds indoors. How far away was the flash?",
     "choices": [
      "About three kilometers",
      "About nine kilometers",
@@ -37,12 +37,12 @@
    {
     "q": "What does a smaller number tell you?",
     "choices": [
-     "The storm is closer",
-     "The storm is over",
+     "The second flash was closer",
+     "The storm is already over",
      "You counted wrongly"
     ],
-    "answer": "The storm is closer",
-    "why": "قصر الزمن يعني قرب العاصفة.",
+    "answer": "The second flash was closer",
+    "why": "قِصر الفاصل بين الوميض والرعد يعني أن موضع الوميض أقرب.",
     "kind": "infer"
    },
    {
@@ -57,14 +57,14 @@
     "kind": "word"
    },
    {
-    "q": "Who can use all this advice?",
+    "q": "What extra help does a listener who can't see lightning need for the calculation?",
     "choices": [
-     "Also people who can't see",
-     "Only people with phones",
-     "Only sailors"
+     "Someone to say when the lightning flashes",
+     "A phone that reads the temperature aloud",
+     "Someone to tell them when the rain stops"
     ],
-    "answer": "Also people who can't see",
-    "why": "اللمس والشم والسمع، ومن يخبرك بالبرق.",
+    "answer": "Someone to say when the lightning flashes",
+    "why": "يبدأ العدّ عند الإشارة الصوتية إلى الوميض وينتهي عند سماع الرعد.",
     "kind": "infer"
    },
    {

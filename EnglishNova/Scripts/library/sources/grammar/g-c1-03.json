@@ -5,7 +5,7 @@
   "titleAr": "التحفظ العلمي: لا تقطع بما لا تعرف",
   "explain": [
    "في الكتابة الأكاديمية والمهنية تُحسب عليك الجملة القاطعة. قارن: Coffee causes insomnia وCoffee may contribute to insomnia. الثانية أدق ويصعب نقضها.",
-   "للتحفظ أدوات: أفعال مثل tend to وappear to، وكلمات مثل largely وpossibly، وعبارات مثل The evidence suggests that. واحدة في الجملة تكفي، وتكديسها يضعف كلامك."
+   "للتحفظ أدوات: أفعال مثل tend to وappear to، وكلمات مثل largely وpossibly، وعبارات مثل The evidence suggests that. تجنب جمع أدوات تؤدي الوظيفة نفسها، ويمكن الجمع بين أداتين إذا دلّت إحداهما على قوة الدليل والأخرى على الاحتمال."
   ],
   "forms": [
    {
@@ -22,7 +22,7 @@
    },
    {
     "form": "in most cases, to some extent, largely",
-    "when": "في الغالب، إلى حد ما"
+    "when": "في معظم الحالات، إلى حد ما، إلى حد كبير"
    }
   ],
   "examples": [
@@ -206,7 +206,10 @@
      "There may be a delay.",
      "There might be a delay.",
      "There could be a delay.",
-     "It may be delayed, but it's too early to say."
+     "It may be delayed, but it's too early to say.",
+     "The project might be delayed.",
+     "We may need more time.",
+     "It's too early to tell."
     ],
     "why": "احتمال بلا قطع."
    }
@@ -247,7 +250,9 @@
      "largely",
      "mainly",
      "mostly",
-     "chiefly"
+     "chiefly",
+     "primarily",
+     "predominantly"
     ],
     "why": "معظمه لا كله."
    }

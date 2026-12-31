@@ -200,7 +200,8 @@
     "ask": "أكمل بصيغة laugh",
     "given": "I couldn't help ____.",
     "answers": [
-     "laughing"
+     "laughing",
+     "but laugh"
     ],
     "why": "لم أتمالك نفسي: can't help ثم ing."
    },

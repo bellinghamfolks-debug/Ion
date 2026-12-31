@@ -103,7 +103,7 @@
   "produce": [
    {
     "kind": "re",
-    "ask": "اجمعهما بـ so … that",
+    "ask": "اجمعهما بـ so … that، ويجوز حذف that",
     "given": "The coffee was very hot. I couldn't drink it.",
     "answers": [
      "The coffee was so hot that I couldn't drink it.",
@@ -198,7 +198,10 @@
      "They're too small.",
      "These shoes are too small for me.",
      "They are too small for me.",
-     "These are too small."
+     "These are too small.",
+     "It's too small for me.",
+     "This shoe is too small.",
+     "These shoes are too small."
     ],
     "why": "أصغر من اللازم."
    }
@@ -206,7 +209,7 @@
   "later": [
    {
     "kind": "re",
-    "ask": "اجمعهما بـ such … that",
+    "ask": "اجمعهما بـ such … that، ويجوز حذف that",
     "given": "It was a beautiful day. We ate outside.",
     "answers": [
      "It was such a beautiful day that we ate outside.",

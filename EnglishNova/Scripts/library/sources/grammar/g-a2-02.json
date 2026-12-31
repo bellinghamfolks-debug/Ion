@@ -166,7 +166,9 @@
     "given": "",
     "answers": [
      "I watched a movie.",
-     "I watched a film."
+     "I watched a film.",
+     "I saw a movie.",
+     "I watched a movie last night."
     ],
     "why": "ماضٍ منتظم."
    },
@@ -196,7 +198,9 @@
      "The boys played football.",
      "The boys played soccer.",
      "The children played football.",
-     "The kids played football."
+     "The kids played football.",
+     "The kids played soccer.",
+     "The children played soccer."
     ],
     "why": "قبل y حرف متحرك، فلا تتغير."
    }

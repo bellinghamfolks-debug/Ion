@@ -6,7 +6,7 @@ A: يقول زبون جديد: «ساعتك غير صحيحة!» يبتسم ال
 P: The customer looks at the clock again. He looks at his bag. "Oh no," he says. "I am a teacher at that school." And he runs too.
 A: ينظر الزبون إلى الساعة مرة أخرى، وينظر إلى حقيبته. يقول: «يا إلهي، أنا معلم في تلك المدرسة». ويركض هو أيضًا.
 ?infer|Why doesn't Mr. Ode change the clock?|It helps the children|It is too high|He can't read it|الأطفال يركضون فلا يتأخرون.
-?infer|When the teacher runs, is he late?|No, he has ten minutes|Yes, the school is closed|Yes, by ten minutes|الساعة متقدمة عشر دقائق، فعنده وقت.
+?infer|Can we tell whether the teacher is late?|No, we don't know when school starts|Yes, because he is running|Yes, because the clock is fast|نعرف مقدار تقدّم الساعة فقط، ولا نعرف موعد بدء المدرسة.
 ?word|"Ten minutes fast" means the clock shows ____.|a later time|an earlier time|the right time|تسبق الوقت الحقيقي.
 ?detail|What does the shop sell?|Bread and tea|Clocks and bags|Books and pens|في الفقرة الأولى.
 +customer|زبون
@@ -48,8 +48,8 @@ P: This is Milo. He is a brown dog, and he works every day. Milo is a guide dog.
 A: هذا ميلو. هو كلب بني يعمل كل يوم. ميلو كلب مرشد يمشي مع فرح. فرح لا ترى، لكنها تعرف مدينتها جيدًا.
 P: Farah says "left" or "right." Milo walks around holes, chairs, and people. At the street, Milo stops. Farah listens to the cars. Then she says "go." Milo doesn't choose the road. Farah does.
 A: تقول فرح «يسار» أو «يمين». يدور ميلو حول الحفر والكراسي والناس. عند الشارع يتوقف ميلو. تستمع فرح إلى السيارات، ثم تقول «هيا». ميلو لا يختار الطريق، بل فرح تختاره.
-P: Please don't touch Milo in the street, and don't give him food. He is at work. At home he takes off his harness. Then he is a different dog. He runs, he jumps, and he steals socks.
-A: من فضلك لا تلمس ميلو في الشارع ولا تعطه طعامًا، فهو في العمل. في البيت ينزع طوق العمل، فيصير كلبًا آخر: يركض ويقفز ويسرق الجوارب.
+P: Please don't touch Milo in the street, and don't give him food. He is at work. At home Farah takes off his harness. Then he is a different dog. He runs, he jumps, and he steals socks.
+A: من فضلك لا تلمس ميلو في الشارع ولا تعطه طعامًا، فهو في العمل. في البيت تفكّ فرح حزام الإرشاد عنه، فيصير كلبًا آخر: يركض ويقفز ويسرق الجوارب.
 ?infer|Who decides when to cross the street?|Farah|Milo|A driver|تستمع ثم تقول go.
 ?infer|Why shouldn't you touch Milo in the street?|He needs to think about his work|He is a dangerous dog|He doesn't like people|هو في عمله.
 ?word|A "harness" is something Milo ____.|wears|eats|hears|ينزعه في البيت.
@@ -116,15 +116,15 @@ P: You are sitting on the sofa. Your cat walks in with something in its mouth. I
 A: أنت جالس على الأريكة. تدخل قطتك وفي فمها شيء. تضع لعبة أو فأرًا ميتًا عند قدميك، ثم تنظر إليك. ماذا تريد؟
 P: Nobody can ask a cat, so nobody is completely sure. But people who study cats have some ideas. Cats are hunters, even when their bowl is full. A home is a safe place, so a cat often carries its catch home. It is not always a present for you. Maybe you are just sitting in the cat's favorite place.
 A: لا أحد يستطيع أن يسأل القطة، فلا أحد متأكد تمامًا. لكن من يدرسون القطط لديهم بعض الأفكار. القطط صيادة حتى حين يكون وعاؤها ممتلئًا. والبيت مكان آمن، فكثيرًا ما تحمل القطة صيدها إليه. ليس دائمًا هدية لك، فربما كنت جالسًا في مكانها المفضل فحسب.
-P: What should you do? Don't shout, because the cat won't understand why. Take the mouse away quietly, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.
-A: ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بهدوء واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج.
+P: What should you do? Don't shout, because the cat won't understand why. Take the mouse away with gloves, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.
+A: ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بقفازات واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج.
 ?infer|Why does the writer say "nobody is completely sure"?|Cats can't explain themselves|Nobody studies cats|Cats never hunt|لا أحد يستطيع أن يسأل القطة.
 ?word|Here, a cat's "catch" is ____.|the animal it caught|a game with a ball|a part of the door|ما اصطادته.
 ?purpose|The last paragraph gives ____.|advice|a story|a warning about toys|ماذا عليك أن تفعل.
 ?detail|Why shouldn't you shout?|The cat won't know the reason|The mouse may wake up|The neighbors are asleep|القطة لن تفهم السبب.
 +hunters|صيادة
 +completely sure|متأكد تمامًا
-+quietly|بهدوء
++toy|لعبة
 +may|قد
 @r-a2-03|A2|The Bus Driver Who Says Good Night|سائق الحافلة الذي يقول تصبحون على خير|short human stories
 P: Most bus drivers don't talk much. Petro is different. He drives the last bus in our town, the one that leaves the center at ten past midnight. When you get off, he says good night. He says it to everyone, by name, if he knows it.
@@ -134,9 +134,9 @@ A: سألته لماذا. قال: «انظر إليهم. هذا الرجل يغ�
 P: Last winter Petro was ill for two weeks. The new driver was careful and friendly, but he said nothing. On the third night the nurse stood up at her stop and turned to the bus. "Good night, everybody," she said. And everybody answered.
 A: مرض بيترو أسبوعين في الشتاء الماضي. كان السائق الجديد حذرًا وودودًا، لكنه لم يقل شيئًا. في الليلة الثالثة وقفت الممرضة عند محطتها والتفتت إلى الركاب وقالت: «تصبحون على خير جميعًا». فأجابها الجميع.
 ?infer|Why did the nurse say good night to everybody?|She missed Petro's habit|She knew all their names|The new driver asked her to|صارت العادة مهمة عندهم.
-?infer|Most people on this bus are ____.|going home from work|tourists|students on vacation|عملوا طوال المساء.
+?infer|The hotel worker and the nurse are ____.|going home from work|tourists|students on vacation|عملوا طوال المساء.
 ?main|What does the story show?|A small kindness can spread|Night buses are dangerous|Nurses work too much|عادة صغيرة انتقلت إلى غيره.
-?detail|When does the bus leave the center?|At 12:10|At 10:12|At 12:00|عشر دقائق بعد منتصف الليل.
+?detail|When does the bus leave the center?|At 12:10 a.m.|At 10:12|At 12:00|عشر دقائق بعد منتصف الليل.
 +get off|ينزل من الحافلة
 +by name|باسمه
 +ill|مريض
@@ -148,8 +148,8 @@ P: Choose a bed in the middle of the car if you can. The beds near the doors are
 A: اختر سريرًا في وسط العربة إن استطعت. الأسرّة القريبة من الأبواب باردة، ويمر الناس بها طوال الليل. اطلب السرير السفلي إن كنت لا تحب السلالم. السرير العلوي أدفأ وأكثر خصوصية، لكن المساحة لرأسك أقل.
 P: Keep your ticket, your phone, and your shoes near you. Put your bag under your bed or at your feet, not in the corridor. Bring water and something for your ears.
 A: أبقِ تذكرتك وهاتفك وحذاءك قريبة منك. ضع حقيبتك تحت سريرك أو عند قدميك، لا في الممر. أحضر ماء وشيئًا لأذنيك.
-P: And tell the guard where you want to get off. He will knock on your door before the station. This is much better than waking up in the wrong country.
-A: وأخبر الموظف أين تريد أن تنزل، فسيطرق بابك قبل المحطة. وهذا أفضل بكثير من أن تستيقظ في البلد الخطأ.
+P: And tell the guard where you want to get off. Ask if he can knock on your door before the station. This is much better than waking up in the wrong country.
+A: وأخبر الموظف أين تريد أن تنزل، واسأله إن كان يستطيع أن يطرق بابك قبل المحطة. وهذا أفضل بكثير من أن تستيقظ في البلد الخطأ.
 ?infer|Who should choose the lower bed?|Someone who doesn't want to climb|Someone who is always cold|Someone who wants to be alone|السلالم لا تعجبه.
 ?word|The "corridor" is where people ____.|walk through the train|buy their tickets|eat breakfast|الممر الذي يمشي فيه الناس.
 ?infer|"Something for your ears" is for ____.|the noise|the cold|the music|القطار صاخب.
@@ -169,7 +169,7 @@ P: What do you see through the windows? "Meetings, mostly! Everybody looks tired
 A: ماذا ترى عبر النوافذ؟ «اجتماعات غالبًا! يبدو الجميع متعبين. ذات مرة كان ولد صغير جالسًا تحت مكتب أمه. لوّح لي، فرسمت له وجهًا بالصابون. والآن أرسم وجهًا على تلك النافذة كل شهر. لعل الولد في الخامسة عشرة الآن، لكن لم يطلب مني أحد أن أتوقف».
 ?infer|Nadir thinks fear is ____ in his job.|useful|a big problem|something to hide|الخوف يجعله يتفقد الحبال.
 ?infer|Why does he still draw the face?|People seem to like it|The boy asks for it|It is part of his job|لم يطلب منه أحد أن يتوقف.
-?word|When you "check" your ropes, you ____ them.|look at them carefully before using|buy new ones instead of|wash with soap and water|يتأكد من سلامتها.
+?word|What do you do when you "check" your ropes?|Examine them carefully|Replace them with new ones|Wash them with soap and water|يتأكد من سلامتها.
 ?detail|When does the team stop working?|In strong wind|In spring|During meetings|حين تشتد الريح.
 +heights|مرتفعات
 +ropes|حبال

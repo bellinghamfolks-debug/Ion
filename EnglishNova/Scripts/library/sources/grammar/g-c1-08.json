@@ -154,7 +154,7 @@
    },
    {
     "kind": "re",
-    "ask": "استبدل So بكلمة رسمية واحدة",
+    "ask": "استبدل So برابط رسمي",
     "given": "The road was flooded. So the school closed.",
     "answers": [
      "The road was flooded. Therefore, the school closed.",
@@ -183,7 +183,9 @@
      "Anyway,",
      "So, as I was saying,",
      "Where was I?",
-     "Anyway, where was I?"
+     "Anyway, where was I?",
+     "Now, where was I?",
+     "To get back to my story,"
     ],
     "why": "رجوع إلى الموضوع."
    },
@@ -230,7 +232,7 @@
    },
    {
     "kind": "re",
-    "ask": "استبدل Also بكلمة رسمية واحدة",
+    "ask": "استبدل Also برابط رسمي",
     "given": "The device is cheap. Also, it uses little power.",
     "answers": [
      "The device is cheap. Furthermore, it uses little power.",

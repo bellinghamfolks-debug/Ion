@@ -15,7 +15,7 @@ D: الخاتمة لم تكرر الجملة الأولى، بل أضافت ال
 >re|احذف الجملة الدخيلة واكتب الباقي|The park is cheap. My brother is tall. It costs nothing to enter.|The park is cheap. It costs nothing to enter.|طول الأخ لا علاقة له بالفكرة.
 >fill|أكمل بكلمة واحدة|Another ____ I like it is the garden.|reason|سبب ثانٍ.
 >tr|ترجم: ولهذا أذهب إلى هناك كل أسبوع.||That's why I go there every week. / That is why I go there every week.|نتيجة.
->re|اكتب جملة رئيسية للفكرتين وابدأ بـ Buses|Buses are cheap. Buses are safe.|Buses are cheap and safe.|جملة واحدة تعد بالفكرتين.
+>re|اكتب جملة رئيسية للفكرتين وابدأ بـ Buses|Buses are cheap. Buses are safe.|Buses are cheap and safe. / Buses are safe and cheap. / Buses are both cheap and safe.|جملة واحدة تعد بالفكرتين.
 >fix|صحح الجملة|First of all, is quiet.|First of all, it is quiet. / First of all, it's quiet.|لا بد من فاعل.
 K: words 40-110|من 40 إلى 110 كلمات
 K: sentences 4|أربع جمل على الأقل
@@ -81,7 +81,7 @@ O: اشكره
 *I'm not sure if you know|لا أدري إن كنت تعلم
 *Could you please|هل يمكنك من فضلك
 *Thank you for understanding|شكرًا لتفهمك
-G: Hi, I'm your neighbor from apartment 9. I'm not sure if you know, but the bags outside your door sometimes block mine in the morning. My mother uses a white cane, and yesterday she almost fell. Could you please leave them next to the stairs? I'm happy to take them down with mine when I go out. Thank you for understanding, Rami
+G: Hi, I'm your neighbor from apartment 9. I'm not sure if you know, but the bags outside your door sometimes block mine in the morning. My mother uses a white cane, and yesterday she almost fell. Could you please keep the bags inside your apartment until you take them down? I'm happy to take them down with mine when I go out. Thank you for understanding, Rami
 B: Your bags are always at my door! This is very bad. You don't respect people. Stop this now or I tell the manager.
 D: الضعيف يحكم على الشخص: You don't respect people. الجيد يصف ما حدث.
 D: مثال واحد له أثر، تعثر الأم، أقوى من very bad.
@@ -105,7 +105,7 @@ O: علامة يعرف بها أن الخطوة نجحت
 *First|أولًا
 *Meanwhile|في أثناء ذلك
 *Don't|لا
-G: You need two eggs, one tomato, and a little oil. First, cut the tomato into small pieces and cook it slowly. Meanwhile, beat the eggs with some salt. When the tomato smells sweet and looks soft, pour the eggs in. Don't stir for one minute. Then fold everything gently and turn off the heat. The eggs should still be a little wet, because they keep cooking on the plate.
+G: You need two eggs, one tomato, and a little oil. First, cut the tomato into small pieces and cook it slowly. Meanwhile, beat the eggs with some salt. When the tomato smells sweet and looks soft, pour the eggs in. Don't stir for one minute. Then fold everything gently and cook until no liquid egg is left, because eggs are safe only when they are set. Turn off the heat and serve.
 B: Bring eggs and tomato and oil and salt and cook them. You must cook good. Not too much and not too little. Then eat.
 D: «Not too much» لا يخبر أحدًا متى يتوقف. «smells sweet and looks soft» علامة واضحة، والرائحة تفيد من لا يرى.
 D: فعل دقيق لكل خطوة: cut, beat, pour, stir, fold.
@@ -167,7 +167,7 @@ D: Ms. واسم العائلة بدل hi teacher. في الإنجليزية لا
 >fix|صحح التحية: اسم المعلم David Lee|Dear Mr. David,|Dear Mr. Lee, / Dear Mr. Lee|Mr. مع اسم العائلة.
 >tr|ترجم: أكتب لأخبرك بأنني سأتأخر.||I'm writing to let you know that I will be late. / I'm writing to let you know that I'll be late. / I am writing to let you know that I will be late. / I'm writing to tell you that I will be late. / I'm writing to tell you that I'll be late.|افتتاح رسمي.
 >fill|أكمل بكلمة واحدة|Would it be ____ to change the date?|possible / OK / okay|طلب رسمي لطيف.
->re|اكتب سطر موضوع من كلمتين إلى أربع يبدأ بـ Question|You want to ask about Monday's exam.|Question about Monday's exam / Question about the exam / Question about Monday's exam. / Question about the exam on Monday|الموضوع يقول المطلوب.
+>re|اكتب سطر موضوع من كلمتين إلى ست يبدأ بـ Question|You want to ask about Monday's exam.|Question about Monday's exam / Question about the exam / Question about Monday's exam. / Question about the exam on Monday|الموضوع يقول المطلوب.
 K: words 40-120|من 40 إلى 120 كلمة
 K: has dear|بدأت بـ Dear
 K: has could you / would it be possible / i would be grateful|طلبت بلطف
@@ -191,7 +191,7 @@ D: الخاتمة تعطي نصيحة عملية: table at the back.
 >fix|صحح الجملة|The food was so good and the staff was so friendly that.|The food was so good, and the staff was so friendly. / The food was so good and the staff was so friendly.|that تحتاج إلى نتيجة بعدها.
 >re|افصل الجملتين بـ However|The room was clean, but the bed was hard.|The room was clean. However, the bed was hard.|نقطة ثم فاصلة.
 >tr|ترجم: أنصح به لمن يحب الهدوء.||I recommend it for people who like quiet. / I recommend it to people who like quiet. / I recommend it to anyone who likes quiet. / I recommend it for anyone who likes quiet.|recommend شيئًا لشخص.
->re|استبدل good بنتيجة وابدأ بـ The soup was so|The soup was good. I ordered it twice.|The soup was so good that I ordered it twice. / The soup was so good I ordered it twice.|النتيجة تثبت المدح.
+>re|أكمل وصف good بنتيجة وابدأ بـ The soup was so|The soup was good. I ordered it twice.|The soup was so good that I ordered it twice. / The soup was so good I ordered it twice.|النتيجة تثبت المدح.
 >fill|أكمل بكلمة واحدة|The only bad ____ was the noise.|thing / part|عيب واحد.
 K: words 40-120|من 40 إلى 120 كلمة
 K: has however / but|ذكرت عيبًا
@@ -224,7 +224,7 @@ K: has suddenly / when / then|فيها لحظة تغير
 K: none the end / give / say|لا مضارع في السرد ولا the end
 K: self|الجملة الأخيرة تستحق الانتظار
 @w-a2-10|A2|For and against|مع وضد|تعرض وجهي مسألة قبل رأيك
-T: هل الأفضل أن تدرس في البيت أم في مقهى أو مكتبة؟ اذكر حجة لكل طرف ثم رأيك.
+T: هل الأفضل أن تدرس في البيت أم في المكتبة؟ اذكر حجة لكل طرف ثم رأيك وسببه.
 O: السؤال في جملة
 O: حجة للأول وحجة للثاني
 O: رأيك وسببه
@@ -232,10 +232,10 @@ O: رأيك وسببه
 *On the other hand|من جهة أخرى
 *In my opinion|في رأيي
 *It depends on|يعتمد على
-G: Is it better to study at home or in a café? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed is only two steps away, and so is the fridge. In my opinion, the best place is the library, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes.
-B: I think home is better than café because café is bad and home is better. Many people think home is better. So home is better.
+G: Is it better to study at home or in a library? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed and the fridge are only two steps away, while in a library nothing distracts you. In my opinion, the library is better for reading, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes.
+B: I think home is better than library because library is bad and home is better. Many people think home is better. So home is better.
 D: الضعيف يكرر رأيه ثلاث مرات بلا سبب.
-D: في الجيد لكل مكان ميزة وعيب ملموسان: قراءة بصوت عالٍ، والثلاجة القريبة.
+D: في الجيد لكل مكان حجة ملموسة: القراءة بصوت عالٍ في البيت، ومن حولك يعملون في المكتبة.
 D: On the one hand تعد القارئ بـ On the other hand. لا تكتب الأولى وحدها.
 >fix|صحح الجملة|In my opinion I think cars are dangerous.|In my opinion, cars are dangerous. / I think cars are dangerous.|عبارة رأي واحدة تكفي.
 >fill|أكمل بكلمة واحدة|It depends ____ the weather.|on|يأتي on بعد depend.
@@ -312,7 +312,7 @@ D: ذكر ما جربته يوفر على الفني البداية من الص�
 D: الأوقات محددة، فيمكن حجز موعد من أول رد.
 >fix|صحح الجملة|I don't know what is the problem.|I don't know what the problem is.|ترتيب الجملة.
 >re|اجعلها أدق: يطفئ نفسه بعد خمس دقائق|My laptop has a problem.|My laptop turns itself off after five minutes. / My laptop turns off after five minutes. / My laptop shuts down after five minutes. / My laptop switches itself off after five minutes.|وصف ما يحدث.
->fill|أكمل بصيغة clean|I have tried ____ the filter, but it didn't help.|cleaning|try ثم ing بمعنى جرّب.
+>fill|أكمل بصيغة clean|I have tried ____ the filter, but it didn't help.|cleaning / to clean|try ثم ing بمعنى جرّب.
 >tr|ترجم: يصدر صوتًا غريبًا.||It makes a strange noise. / It makes a strange sound. / It's making a strange noise.|الصوت يأتي مع make.
 >say|سألك الفني: When did it start? قل إن المشكلة بدأت أمس صباحًا||It started yesterday morning. / Yesterday morning. / The problem started yesterday morning.|ماضٍ.
 K: words 40-120|من 40 إلى 120 كلمة

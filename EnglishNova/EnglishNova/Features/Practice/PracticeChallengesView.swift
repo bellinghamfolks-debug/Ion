@@ -488,7 +488,7 @@ struct MistakeNotebookView: View {
                 }
             }
         }
-        .searchable(text: $searchText, prompt: L("ابحث في الأخطاء"))
+        .searchable(text: $searchText, placement: .navigationBarDrawer(displayMode: .always), prompt: L("ابحث في الأخطاء"))
         .navigationTitle(L("دفتر الأخطاء"))
         .task { await load() }
         .refreshable { await load() }

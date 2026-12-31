@@ -158,7 +158,7 @@ D: they تتكرر ست مرات ولا تعني أحدًا محددًا. الم
 D: أفعال دقيقة: picked, weighed, poured, cooled بدل put ثلاث مرات.
 D: التفصيل الأخير يعطي القارئ شيئًا يحكيه لغيره.
 >re|حولها إلى المبني للمجهول|They wash the dates by hand.|The dates are washed by hand.|الضوء على التمر.
->re|حولها إلى المبني للمجهول|Workers cut the wool in spring.|The wool is cut in spring.|لا يهم من.
+>re|حولها إلى المبني للمجهول|Workers cut the wool in spring.|The wool is cut in spring. / The wool is cut by workers in spring. / In spring, the wool is cut.|لا يهم من.
 >fix|صحح الجملة|The bread is bake for ten minutes.|The bread is baked for ten minutes.|التصريف الثالث.
 >fill|أكمل بصيغة leave|The clay pots are ____ in the sun for two days.|left|leave ثم left.
 >re|ابدأها بـ Once|The water boils. Then the tea is added.|Once the water boils, the tea is added. / Once the water has boiled, the tea is added.|تتابع مباشر.
@@ -185,7 +185,7 @@ D: المثال محفوظ في جملتين لأنه يحمل الفكرة، و
 >re|انسبها إلى الكاتبة وابدأ بـ According to|Cities are getting louder. (the writer)|According to the writer, cities are getting louder.|تنسب الفكرة ولا تتبناها.
 >re|احذف الرأي وأبقِ المعلومة|The amazing report says that rents rose by five percent.|The report says that rents rose by five percent. / The report says rents rose by five percent.|amazing رأيك أنت.
 >fix|صحح الجملة|The article is talking about that people sleep less.|The article says that people sleep less. / The article explains that people sleep less. / The article says people sleep less. / The article is about people sleeping less.|say that أو about مع ing.
->re|قلها بكلماتك في أقل من ثماني كلمات|A large number of the people who were interviewed did not have access to a car.|Many of the people interviewed had no car. / Many people interviewed did not have a car. / Many of the people interviewed didn't have a car. / Many interviewees did not have a car. / Many interviewees had no car.|الإيجاز بلا تغيير المعنى.
+>re|قلها بكلماتك في أقل من ثماني كلمات|A large number of the people who were interviewed did not have access to a car.|Many interviewees lacked access to a car. / Many interviewees had no access to cars. / Many interviewees had no car access.|الإيجاز بلا تغيير المعنى.
 >fill|أكمل بكلمة واحدة|The study ____ that naps improve memory.|concludes / suggests / shows / finds / found / concluded / suggested / showed|فعل ينقل النتيجة.
 K: words 60-150|من 60 إلى 150 كلمة
 K: has the article / the writer / the author / the report / according to|نسبت الأفكار إلى مصدرها
@@ -204,12 +204,12 @@ O: أين يسألون
 G: Subject: Team meeting moved to Tuesday, 10:00
 G: Hi all,
 G: This week's meeting has been moved to Tuesday at ten because the client can only join then. The room and the link are the same.
-G: Before then, I need two things. Petra: could you send everyone the March figures by Monday noon? Adel: could you check whether the projector works? We had trouble with it last time.
+G: Before then, I need two things. Petra: could you send everyone the March figures by Monday noon? Adel: could you check whether the projector works? Please do it before 4 p.m. on Monday. We had trouble with it last time.
 G: If the new time is impossible for you, tell me today so that I can record the meeting.
 G: Thanks,
 G: Samia
 B: Hi, I hope you are all fine and enjoying the nice weather. As you know we have a meeting every week. There were some changes and the client called and we discussed it and it will not be Sunday maybe Tuesday. We also need some figures and the projector should be checked. Regards
-D: في الضعيف الخبر مدفون في السطر الثالث ومعه maybe. الجيد يضعه في سطر الموضوع.
+D: في الضعيف يتأخر الخبر ويأتي معه maybe. الجيد يضعه في سطر الموضوع.
 D: «the projector should be checked» لن يفحصه أحد. اسم الشخص يجعل المهمة مهمته.
 D: حُذف الكلام عن الطقس. الرسالة القصيرة احترام لوقت القارئ.
 >re|حدد المسؤول: Adel|The door should be locked at six.|Adel, could you lock the door at six? / Adel, please lock the door at six. / Adel: could you lock the door at six? / Adel, can you lock the door at six?|اسم وفعل ووقت.
@@ -289,8 +289,8 @@ O: عرض للمساعدة
 *This means that|وهذا يعني أن
 *I'm happy to|يسعدني أن
 G: Dear organizers,
-G: I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and ordinary PDFs, but not with pictures of pages. The sample handout on your site is a picture.
-G: Could you send me the slides as text files two days before each session? If a slide contains a chart, one sentence that says what it shows is enough.
+G: I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and with PDFs that contain real text, but not with pictures of pages. The sample handout on your site is a picture.
+G: Could you send me the slides as text files two days before each session? If a slide contains a chart, please add its main point and any numbers we need for the exercises.
 G: I would also like someone to meet me at the entrance on the first morning and show me the room. After that I'll find my own way. I'm happy to test a file with you before the course begins.
 G: Best regards,
 G: Sultan Al-Harthi
@@ -300,7 +300,7 @@ D: الجيد يشرح الأداة في نصف جملة، ثم يحدد الص�
 D: «After that I'll find my own way» تحدد حجم المساعدة، فلا يخمن المنظمون.
 D: طلب النسخة الميسّرة حق عادي، فلا يحتاج إلى sorry.
 >re|احذف الاعتذار واطلب بـ Could you|I'm sorry to disturb you, but maybe you can send me a text file.|Could you send me a text file? / Could you please send me a text file?|طلب عادي وواضح.
->re|ابدأ الجملة الثانية بـ This means that|I use a screen reader. I can't read photos of text.|I use a screen reader. This means that I can't read photos of text. / I use a screen reader. This means I can't read photos of text.|تشرح الأثر.
+>re|ابدأ الجملة الثانية بـ This means، ويجوز بعدها that|I use a screen reader. I can't read photos of text.|I use a screen reader. This means that I can't read photos of text. / I use a screen reader. This means I can't read photos of text.|تشرح الأثر.
 >fix|صحح الجملة|I have registered in the course since last week.|I registered for the course last week. / I have been registered for the course since last week.|register for، والوقت المحدد بالماضي.
 >tr|ترجم: جملة واحدة تكفي.||One sentence is enough.|تصغير الطلب يسهله.
 >fill|أكمل بكلمة واحدة|Could you describe the chart ____ one sentence?|in|«في جملة واحدة» in one sentence.
@@ -321,7 +321,7 @@ O: دعوة أخيرة
 *Why not|لمَ لا
 G: One Hour Without a Phone
 G: When was the last time you waited for something and simply waited? Last Saturday I left my phone in a kitchen drawer and went to the barber.
-G: The first ten minutes were uncomfortable. My hand kept going to my pocket like a dog to an empty bowl. Then I started to listen. The barber was explaining to a boy why his grandfather had closed the family's cinema. To my surprise, he knew mine.
+G: The first ten minutes were uncomfortable. My hand kept going to my pocket like a dog to an empty bowl. Then I started to listen. The barber was explaining to a boy why his grandfather had closed the family's cinema. To my surprise, the man had known my grandfather, too.
 G: I didn't become a wiser person. I missed two calls and an offer on tires. But I came home with a story, and I can't say that about most hours of my week. Why not try it on Saturday? Choose a drawer. Close it. Go out.
 B: Phones are very important in our life nowadays. Everybody uses phones. But phones have advantages and disadvantages. In this article I will talk about one hour without phone. It is good to leave your phone sometimes.
 D: «nowadays» و«advantages and disadvantages» افتتاح محفوظ يجعل القارئ يقلب الصفحة.
@@ -347,7 +347,7 @@ O: اقرأ بصوت عالٍ: أين تتنفس؟
 *which|وهو ما
 *so|لذلك
 *As soon as|ما إن
-G: The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a line of trucks. We arrived after midnight. I had missed the dinner, the speech, and my patience.
+G: The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a line of trucks. We arrived after midnight. I had missed the dinner and the speech, and I had lost my patience.
 B: The bus left at six, I got up at four, it was June, the driver turned on the heating, nobody could stop it, the man beside me was eating onions the woman was singing and we arrived late and I was angry.
 D: وضع فاصلة بين جملتين كاملتين خطأ مشهور في الإنجليزية. النقطة أو الرابط يصلحه.
 D: الفاصلة المنقوطة تجمع جملتين متوازيتين: رجل يأكل وامرأة تغني.
@@ -372,7 +372,7 @@ O: خاتمة ترجع إلى الموقف الأول
 *The second reason|السبب الثاني
 *For example|مثلًا
 *should be taught|يجب أن تُعلَّم
-G: When my brother received his first salary, it disappeared in eleven days. He could solve equations, but nobody had ever shown him a rent contract. I think that managing money should be taught in every school.
+G: When my brother received his first salary, it disappeared in eleven days. He could solve equations, but nobody had ever shown him a lease. I think that managing money should be taught in every school.
 G: The first reason is that mistakes with money are expensive and slow to repair. For example, a phone bought with borrowed money can cost twice its price, and a seventeen-year-old signs without reading the last page.
 G: The second reason is less obvious: money causes silence. In many families nobody says how much things cost, so children imagine that adults always know what they are doing. A classroom is a good place to break that silence, because the numbers belong to nobody.
 G: My brother still keeps the receipt for that phone on his wall. He calls it his only useful certificate.

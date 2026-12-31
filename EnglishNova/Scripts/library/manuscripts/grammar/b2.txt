@@ -17,20 +17,20 @@ E: By midnight everyone had gone home. | بحلول منتصف الليل كان
 ?When I opened the box, someone ____ the cookies.|had eaten|has eaten|was eaten|الأكل سبق الفتح.
 ?"When she came in, we stopped talking." What happened first?|She came in.|They stopped talking.|Both happened a day before.|ترتيب عادي بالماضي البسيط.
 ?The road was wet because it ____ all morning.|had been raining|has been raining|is raining|نشاط استمر حتى تلك اللحظة.
->re|اجمعهما بـ because واستعمل had|I forgot my wallet. So I couldn't pay.|I couldn't pay because I had forgotten my wallet. / I couldn't pay because I'd forgotten my wallet.|النسيان سبق.
+>re|اجمعهما بـ because واستعمل had|I forgot my wallet. So I couldn't pay.|I couldn't pay because I had forgotten my wallet. / I couldn't pay because I'd forgotten my wallet. / Because I had forgotten my wallet, I couldn't pay.|النسيان سبق.
 >re|اجمعهما بـ by the time وابدأ بها|We arrived at eight. The film started at half past seven.|By the time we arrived, the film had started. / By the time we arrived, the film had already started. / By the time we arrived, the movie had started.|البداية سبقت وصولنا.
 >tr|ترجم: لم أكن قد رأيته من قبل.||I had never seen him before. / I'd never seen him before. / I hadn't seen him before.|قبل لحظة في الماضي.
 >fix|صحح الجملة|She was sad because her cat has died.|She was sad because her cat had died.|الموت سبق الحزن.
->fill|أكمل بصيغة leave|I called his office, but he ____ already ____.|had left|had قبل already وleft بعدها.
->re|غيّر المعنى: كان قد غادر قبل وصولي|When I arrived, he left.|When I arrived, he had left. / When I arrived, he'd left. / When I arrived, he had already left. / When I arrived, he'd already left.|had تعيد الحدث إلى الوراء.
+>fill|أكمل بالماضي التام من leave. اكتب الكلمتين الناقصتين|I called his office, but he ____ already ____.|had left|had قبل already وleft بعدها.
+>re|غيّر المعنى: كان قد غادر قبل وصولي|When I arrived, he left.|When I arrived, he had left. / When I arrived, he'd left. / When I arrived, he had already left. / When I arrived, he'd already left. / He had left before I arrived. / He had already left when I arrived.|had تعيد الحدث إلى الوراء.
 >tr|ترجم: كنا ننتظر منذ ساعتين حين وصلت الحافلة.||We had been waiting for two hours when the bus came. / We had been waiting for two hours when the bus arrived. / We'd been waiting for two hours when the bus arrived. / We'd been waiting for two hours when the bus came.|نشاط مستمر حتى نقطة في الماضي.
 >fix|صحح الجملة|After I had woke up, I checked my messages.|After I had woken up, I checked my messages. / After I woke up, I checked my messages.|التصريف الثالث woken، ومع after يكفي الماضي البسيط.
 >say|سألك المدير: Why didn't you answer my call? قل إنك كنت قد أطفأت هاتفك||I had turned off my phone. / I'd turned off my phone. / I had turned my phone off. / I'd turned my phone off. / Because I had turned off my phone. / I had switched off my phone. / I had switched my phone off.|الإطفاء سبق الاتصال.
 >fill|أكمل بكلمة واحدة|It was the best meal I ____ ever eaten.|had|تفضيل في سياق ماضٍ.
-<re|اجمعهما بـ because واستعمل had|I didn't sleep. So I was tired.|I was tired because I hadn't slept. / I was tired because I had not slept.|قلة النوم سبقت التعب.
+<re|اجمعهما بـ because واستعمل had|I didn't sleep. So I was tired.|I was tired because I hadn't slept. / I was tired because I had not slept. / Because I hadn't slept, I was tired.|قلة النوم سبقت التعب.
 <tr|ترجم: أدركت أنني فقدت المفتاح.||I realized I had lost the key. / I realized that I had lost the key. / I realized I'd lost the key.|الفقدان سبق الإدراك.
 <fix|صحح الجملة|By the time the police came, the thief has escaped.|By the time the police came, the thief had escaped.|قصة ماضية.
-<fill|أكمل بصيغة never try|I ____ never ____ coffee until I moved to Ethiopia.|had tried|had قبل never وtried بعدها.
+<fill|أكمل بالماضي التام من try. اكتب الكلمتين الناقصتين|I ____ never ____ coffee until I moved to Ethiopia.|had tried|had قبل never وtried بعدها.
 @g-b2-02|B2|If I had known: past regrets|لو كنت أعلم: الشرط الماضي
 P: لا يمكن تغيير الماضي، لكن يمكن تخيل غيره: If I had known, I would have called. النتيجة would have مع التصريف الثالث.
 P: وإذا امتدت النتيجة إلى الحاضر خلطنا الزمنين: If I had studied medicine, I would be a doctor now.
@@ -47,7 +47,7 @@ E: Without the map we would have got lost. | لولا الخريطة لضعنا.
 !If I would have known, I would have come.|If I had known, I would have come.|لا would بعد if.
 !If he had asked me, I would helped him.|If he had asked me, I would have helped him.|النتيجة تحتاج إلى have.
 !If I took the job then, I would have been rich.|If I had taken the job then, I would have been rich.|زمن ماضٍ في الشرط.
-?If they had checked the weather, they ____ the boat out.|wouldn't have taken|wouldn't take|hadn't taken|نتيجة ماضية.
+?If they had checked the weather, they ____ the boat out yesterday.|wouldn't have taken|wouldn't take|hadn't taken|نتيجة ماضية.
 ?"If I hadn't moved to Berlin, I wouldn't speak German." The speaker ____ German now.|speaks|has forgotten|never learned|نتيجة حاضرة منفية في الخيال.
 ?____ your advice, I would have made a big mistake.|Without|Unless|If|بديل من if it hadn't been for.
 >re|تخيل العكس وابدأ بـ If I|I didn't know, so I didn't call.|If I had known, I would have called. / If I'd known, I would have called. / If I'd known, I'd have called.|نقلب الواقع الماضي.
@@ -55,11 +55,11 @@ E: Without the map we would have got lost. | لولا الخريطة لضعنا.
 >tr|ترجم: لو كنت أعلم لأخبرتك.||If I had known, I would have told you. / If I'd known, I would have told you. / If I'd known, I'd have told you. / I would have told you if I had known.|ماضٍ لم يحدث.
 >fix|صحح الجملة|If you would have asked, I would have said yes.|If you had asked, I would have said yes. / If you'd asked, I would have said yes.|لا would بعد if.
 >re|سبب ماضٍ ونتيجة حاضرة، وابدأ بـ If I|I slept badly last night, so I'm tired now.|If I had slept well last night, I wouldn't be tired now. / If I'd slept well last night, I wouldn't be tired now. / If I had slept better last night, I wouldn't be tired now. / If I hadn't slept badly last night, I wouldn't be tired now. / If I'd slept better last night, I wouldn't be tired now.|شرط ماضٍ ونتيجة would وحدها.
->fill|أكمل بصيغة tell|You ____ have ____ me earlier. I could have helped.|should told|should have told لوم على ما فات.
+>fill|أكمل للوم بـ should وصيغة tell. اكتب الكلمتين الناقصتين|You ____ have ____ me earlier. I could have helped.|should told|should have told لوم على ما فات.
 >fix|صحح الجملة|We would have win if he had played.|We would have won if he had played.|التصريف الثالث won.
 >say|فاتك عشاء أصدقائك لأنك لم ترَ الرسالة. قل إنك كنت ستأتي لو رأيتها||If I had seen the message, I would have come. / I would have come if I had seen the message. / If I'd seen the message, I would have come. / I would have come if I'd seen the message. / I would have come if I had seen it. / If I had seen it, I would have come.|اعتذار شائع.
 >re|أعد كتابتها بـ Without وابدأ بها|If you hadn't helped me, I would have failed.|Without your help, I would have failed. / Without your help I would have failed. / Without you, I would have failed.|اسم بعد without.
->tr|ترجم: ماذا كنت ستفعل لو كنت مكاني؟ عن موقف مضى||What would you have done in my place? / What would you have done if you had been me? / What would you have done if you'd been me? / What would you have done if you were me?|would have done للماضي.
+>tr|ترجم: ماذا كنت ستفعل لو كنت مكاني؟ عن موقف مضى||What would you have done in my place? / What would you have done if you had been me? / What would you have done if you'd been me? / What would you have done if you were me? / What would you have done in my shoes?|would have done للماضي.
 <re|تخيل العكس وابدأ بـ If we|We took the wrong road, so we arrived late.|If we hadn't taken the wrong road, we wouldn't have arrived late. / If we had taken the right road, we wouldn't have arrived late. / If we hadn't taken the wrong road, we would have arrived on time. / If we had taken the right road, we would have arrived on time.|نقلب الطرفين.
 <fix|صحح الجملة|If she had left on time, she would caught the plane.|If she had left on time, she would have caught the plane.|have ضرورية.
 <fill|أكمل بصيغة listen|If you ____ to me, you wouldn't be in this mess now.|had listened / 'd listened|شرط ماضٍ.
@@ -90,16 +90,16 @@ E: Somebody must be cooking. Smell that! | لا بد أن أحدًا يطبخ. �
 >tr|ترجم: لا بد أنك جائع.||You must be hungry.|دليل حاضر.
 >tr|ترجم: لا بد أنني تركت مفاتيحي في السيارة.||I must have left my keys in the car.|استنتاج عن الماضي.
 >fix|صحح الجملة|They must went home early.|They must have gone home early.|have مع التصريف الثالث.
->fill|أكمل بكلمة واحدة|He ____ be her father! He's only twenty.|can't / cannot|استنتاج بالنفي: مستحيل.
->say|طرق أحد الباب، وأنت تنتظر البيتزا. استنتج||That must be the pizza. / It must be the pizza. / That must be the pizza guy. / That must be our pizza. / That must be my pizza.|استنتاج قوي.
+>fill|أكمل بكلمة واحدة|He ____ be her father! She's thirty, and he's only twenty.|can't / cannot|استنتاج بالنفي: مستحيل.
+>say|طرق أحد الباب، وأنت تنتظر البيتزا. استنتج||That must be the pizza. / It must be the pizza. / That must be the pizza guy. / That must be our pizza. / That must be my pizza. / That must be the delivery driver. / That must be the pizza delivery guy. / It must be our pizza.|استنتاج قوي.
 >fix|صحح الجملة|She can't have hear you. Say it louder.|She can't have heard you. Say it louder.|التصريف الثالث heard.
 <re|أعد كتابتها بـ can't|I'm sure she didn't write this.|She can't have written this.|نفي عن الماضي.
 <re|أعد كتابتها بـ might|Maybe he's sleeping.|He might be sleeping.|احتمال الآن.
 <fix|صحح الجملة|It must to be expensive.|It must be expensive.|لا to بعد must.
-<tr|ترجم: ربما نسي الموعد.||He might have forgotten the appointment. / He may have forgotten the appointment. / He could have forgotten the appointment.|احتمال في الماضي.
+<tr|ترجم: ربما نسي الموعد.||He might have forgotten the appointment. / He may have forgotten the appointment. / He could have forgotten the appointment. / Maybe he forgot the appointment. / Perhaps he forgot about the appointment.|احتمال في الماضي.
 @g-b2-04|B2|Should have, could have, needn't have|كان ينبغي وكان يمكن ولم يكن داعٍ
 P: لوم أو ندم على ما فات: should have done كان ينبغي ولم يحدث، وshouldn't have done حدث وكان خطأ.
-P: could have done كان ممكنًا ولم يحدث. وneedn't have done فعلت شيئًا ثم ظهر أنه لم يكن لازمًا. في الكلام السريع تُسمع should've لا should of.
+P: في سياق الفرصة الضائعة، could have done تعني أن الفعل كان ممكنًا ولم يحدث. وقد تعني في سياق آخر أنه ربما حدث. وneedn't have done فعلت شيئًا ثم ظهر أنه لم يكن لازمًا. في الكلام السريع تُسمع should've لا should of.
 F: should have + ت3|كان ينبغي
 F: shouldn't have + ت3|ما كان ينبغي
 F: could have + ت3|كان يمكن
@@ -121,7 +121,7 @@ E: Should I have called first? | هل كان ينبغي أن أتصل أولًا
 >re|أعد كتابتها بـ needn't have|You bought milk, but we already had some.|You needn't have bought milk.|حدث بلا داعٍ.
 >tr|ترجم: كان بإمكانك أن تتصل بي!||You could have called me! / You could've called me! / You could have called me.|لوم لطيف.
 >fix|صحح الجملة|We should of left earlier.|We should have left earlier. / We should've left earlier.|الكتابة have.
->fill|أكمل بصيغة study|I failed. I ____ harder.|should have studied / should've studied|ندم.
+>fill|أكمل للندم بـ should وصيغة study|I failed. I ____ harder.|should have studied / should've studied|ندم.
 >tr|ترجم: ما كان ينبغي أن أقول ذلك.||I shouldn't have said that. / I should not have said that. / I shouldn't have said it.|حدث وكان خطأ.
 >say|أحضر ضيفك هدية ثمينة. قل المجاملة المعتادة بـ shouldn't have||You shouldn't have! / You shouldn't have. / Oh, you shouldn't have!|مجاملة ثابتة عند استلام هدية.
 >fix|صحح السؤال|Should I had waited?|Should I have waited?|have بعد الفاعل.
@@ -129,7 +129,7 @@ E: Should I have called first? | هل كان ينبغي أن أتصل أولًا
 <re|عبّر عن الندم بـ should have|We didn't book a table. The restaurant is full.|We should have booked a table. / We should've booked a table.|شيء لم يحدث.
 <fix|صحح الجملة|You shouldn't have went there alone.|You shouldn't have gone there alone.|التصريف الثالث gone.
 <tr|ترجم: كان ينبغي أن تخبرني.||You should have told me. / You should've told me.|لوم.
-<fill|أكمل بصيغة worry|You ____ have ____. Everything went well.|needn't worried / shouldn't worried|قلق بلا داعٍ.
+<fill|أكمل بنفي need أو should، ثم صيغة worry|You ____ have ____. Everything went well.|needn't worried / shouldn't worried|قلق بلا داعٍ.
 @g-b2-05|B2|It is being repaired: more passives|المبني للمجهول: كل الأزمنة
 P: احفظ فكرة واحدة: be تحمل الزمن، والتصريف الثالث لا يتغير. is being done الآن، has been done انتهى، will be done مستقبل، must be done واجب.
 P: وفي الأخبار نبدأ بـ It is said that أو He is said to «يقال إن»، فلا ننسب الخبر إلى أحد.
@@ -148,7 +148,7 @@ E: The road was being cleaned when we arrived. | كان الطريق يُنظَ�
 !Tickets can buy online.|Tickets can be bought online.|be مع التصريف الثالث.
 ?Please wait. Your room ____ now.|is being cleaned|is cleaning|has cleaned|يُنظَّف الآن.
 ?The old bridge ____ next year.|will be replaced|will replace|is been replaced|مستقبل.
-?"The tower is believed to be 800 years old." Who believes this?|people in general|the speaker's friend|nobody|لا ننسب الرأي إلى أحد.
+?"The tower is believed to be 800 years old." Who believes this?|The sentence doesn't say who.|Only the speaker believes it.|Nobody believes it.|لا ننسب الرأي إلى أحد.
 >re|حولها إلى المبني للمجهول|They are painting the hall.|The hall is being painted.|الدهان جارٍ الآن: is being.
 >re|حولها إلى المبني للمجهول|Someone has stolen my bike.|My bike has been stolen. / My bicycle has been stolen.|حدث انتهى: has been.
 >re|حولها إلى المبني للمجهول|You must keep this door closed.|This door must be kept closed.|واجب: must be.
@@ -159,10 +159,10 @@ E: The road was being cleaned when we arrived. | كان الطريق يُنظَ�
 >tr|ترجم: يمكن استعمال هذه البطاقة مرة واحدة فقط.||This card can only be used once. / This card can be used only once.|إمكان: can be.
 >say|أين هاتفك؟ قل إنه قيد الإصلاح||It's being repaired. / It is being repaired. / It's being fixed. / My phone is being repaired. / My phone is being fixed.|يُصلح الآن.
 >fix|صحح الجملة|The letters will be send tomorrow.|The letters will be sent tomorrow.|التصريف الثالث sent.
-<re|حولها إلى المبني للمجهول|They will open the new library in May.|The new library will be opened in May. / The new library will open in May.|will be، ومع open يجوز الأصل أيضًا.
+<re|حولها إلى المبني للمجهول|They will open the new library in May.|The new library will be opened in May. / In May, the new library will be opened.|will be مع التصريف الثالث.
 <fix|صحح الجملة|Dinner is being serve now.|Dinner is being served now.|التصريف الثالث.
 <re|أعد كتابتها وابدأ بـ He is believed|People believe that he lives in Spain.|He is believed to live in Spain. / He is believed to be living in Spain.|رأي عام غير منسوب: is believed to.
-<fill|أكمل بصيغة tell|We ____ just ____ that the flight is late.|have been told|have been مع التصريف الثالث.
+<fill|أكمل بالمضارع التام المبني للمجهول من tell. اكتب الكلمات الناقصة|We ____ just ____ that the flight is late.|have been told|have been مع التصريف الثالث.
 @g-b2-06|B2|Have it done, get someone to do it|جعلت غيري يفعله
 P: حين يقوم مختص بالعمل لأجلك لا تقل I cut my hair إلا إذا قصصته بنفسك. قل I had my hair cut.
 P: وعند تحريك شخص: make someone do إجبار، وlet someone do سماح، وhave someone do تكليف، وget someone to do إقناع. الأخيرة وحدها تأخذ to.
@@ -182,12 +182,12 @@ E: How did you get her to agree? | كيف أقنعتها بالموافقة؟
 ?We ____ our kitchen painted last month.|had|did|made|شيء ثم تصريف ثالث.
 ?My boss doesn't ____ us leave early.|let|allow|permit|allow وpermit تحتاجان إلى to.
 ?"I got him to sign." The speaker ____.|persuaded him|forbade him|signed for him|إقناع.
->re|أعد كتابتها بـ have … done|A mechanic checked my brakes.|I had my brakes checked. / I had my brakes checked by a mechanic. / I had a mechanic check my brakes.|غيري قام بالعمل.
+>re|أعد كتابتها بـ have … done|A mechanic checked my brakes.|I had my brakes checked. / I had my brakes checked by a mechanic.|غيري قام بالعمل.
 >re|أعد كتابتها بـ make|My father forced me to say sorry.|My father made me say sorry.|بلا to.
 >re|أعد كتابتها بـ let|The guard allowed us to enter.|The guard let us enter. / The guard let us in.|بلا to.
 >re|أعد كتابتها بـ get|I persuaded my sister to lend me her car.|I got my sister to lend me her car.|مع to.
 >fix|صحح الجملة|Where can I have my watch repair?|Where can I have my watch repaired? / Where can I get my watch repaired?|التصريف الثالث.
->tr|ترجم: أريد أن أقص شعري. عند الحلاق||I want to have my hair cut. / I want to get my hair cut. / I want to get a haircut. / I'd like to have my hair cut.|غيرك يقصه.
+>tr|ترجم: أريد أن أقص شعري. عند الحلاق||I want to have my hair cut. / I want to get my hair cut. / I want to get a haircut. / I'd like to have my hair cut. / I'd like a haircut. / I'd like to get a haircut.|غيرك يقصه.
 >fix|صحح الجملة|The movie made me to cry.|The movie made me cry.|بلا to.
 >fill|أكمل بكلمة واحدة|Don't let him ____ alone at night. (drive)|drive|بعد let الفعل في أصله.
 >say|سألك صديق عن بقعة على بدلتك الثمينة. قل إنك ستنظفها عند المختص||I'll have it cleaned. / I'll get it cleaned. / I'm going to have it cleaned. / I'm going to get it cleaned. / I'll have it dry-cleaned.|شيء ثم تصريف ثالث.
@@ -218,13 +218,13 @@ E: Do you ever wish you were older? | هل تتمنى أحيانًا لو كنت
 >re|عبّر عنها بـ I wish|I don't speak French. That's a pity.|I wish I spoke French. / I wish I could speak French.|أمنية عن الآن.
 >re|عبّر عنها بـ I wish|I didn't take his advice. I'm sorry now.|I wish I had taken his advice. / I wish I'd taken his advice.|ندم على الماضي.
 >re|عبّر عنها بـ I wish|You never answer my messages!|I wish you would answer my messages. / I wish you'd answer my messages. / I wish you answered my messages.|انزعاج.
->tr|ترجم: ليتك هنا.||I wish you were here.|جملة شائعة في الرسائل.
+>tr|ترجم: ليتك هنا.||I wish you were here. / If only you were here!|جملة شائعة في الرسائل.
 >fix|صحح الجملة|I wish I can fly.|I wish I could fly.|تراجع الزمن.
 >fix|صحح الجملة|I wish you have a nice trip.|I hope you have a nice trip. / I wish you a nice trip.|شيء ممكن مع hope، أو wish بلا فعل.
 >fill|أكمل بصيغة eat|I feel sick. I wish I ____ so much.|hadn't eaten|ندم.
 >re|أعد كتابتها بـ If only|I wish I knew the answer.|If only I knew the answer! / If only I knew the answer.|أقوى من wish.
 >say|صديقك ذاهب إلى امتحانه. تمنَّ له النجاح بـ I hope||I hope you pass. / I hope you do well. / I hope it goes well. / I hope the exam goes well. / I hope you pass your exam. / I hope you pass the exam.|شيء ممكن.
->tr|ترجم: ليتني لم أبع ذلك البيت.||I wish I hadn't sold that house. / I wish I had not sold that house.|ندم.
+>tr|ترجم: ليتني لم أبع ذلك البيت.||I wish I hadn't sold that house. / I wish I had not sold that house. / If only I hadn't sold that house!|ندم.
 <re|عبّر عنها بـ I wish|I'm not tall. I'd like to be.|I wish I were tall. / I wish I was tall. / I wish I were taller. / I wish I was taller.|were أفصح.
 <fix|صحح الجملة|She wishes she didn't leave school at sixteen.|She wishes she hadn't left school at sixteen.|ندم على الماضي.
 <fill|أكمل بكلمة واحدة|I wish the bus ____ come. We've been here for an hour.|would|شيء لا نتحكم فيه.
@@ -245,7 +245,7 @@ E: My sister who lives in Rome is older than the one here. | أختي التي �
 !Cairo, that I love, is crowded.|Cairo, which I love, is crowded.|لا that بين فاصلتين.
 !He never calls, what makes me sad.|He never calls, which makes me sad.|نعود على الجملة كلها بـ which.
 !I have two cars, both of them are old.|I have two cars, both of which are old.|لربط الجملتين نحتاج إلى which.
-?"My brother, who lives in Oslo, is a chef." How many brothers are suggested?|one|at least two|none|معلومة إضافية عن أخ معروف.
+?"My brother, who lives in Oslo, is a chef." What does the clause about Oslo do?|It adds information about a brother the listener can identify.|It tells us where the speaker works.|It tells us exactly how many brothers the speaker has.|معلومة إضافية عن أخ معروف.
 ?The train was canceled, ____ meant we had to drive.|which|that|what|تعود على الجملة كلها.
 ?There were forty guests, most of ____ I didn't know.|whom|who|them|بعد of نستعمل whom.
 >re|اجمعهما بـ who بين فاصلتين|My aunt is a pilot. She lives next door.|My aunt, who lives next door, is a pilot. / My aunt, who is a pilot, lives next door.|معلومة إضافية.
@@ -256,15 +256,15 @@ E: My sister who lives in Rome is older than the one here. | أختي التي �
 >re|اجمعهما بـ where بين فاصلتين|Salalah is green in summer. We spend our holidays there.|Salalah, where we spend our holidays, is green in summer.|مكان، ويختفي there.
 >tr|ترجم: وصل متأخرًا، وهذا أغضب المدير.||He arrived late, which made the manager angry. / He arrived late, which angered the manager. / He came late, which made the manager angry. / He was late, which made the manager angry. / He arrived late, which made the boss angry.|which تعود على الجملة كلها.
 >fix|صحح الجملة|The museum which it opened last year is free.|The museum which opened last year is free. / The museum that opened last year is free. / The museum, which opened last year, is free.|لا it مع which.
->pt|أضف الفاصلتين اللازمتين|Dr. Salem who treated my father is moving to London.|Dr. Salem, who treated my father, is moving to London.|الاسم يحدد الشخص، فالباقي إضافة.
+>pt|أضف فاصلتين لعزل المعلومة الإضافية عن الدكتور سالم|Dr. Salem who treated my father is moving to London.|Dr. Salem, who treated my father, is moving to London.|الاسم يحدد الشخص، فالباقي إضافة.
 >fill|أكمل بكلمة واحدة|Mr. Yusuf, ____ son is in my class, is a judge.|whose|ملكية.
 <re|اجمعهما بـ which تعود على الجملة كلها|The elevator was broken. That was a problem for my grandmother.|The elevator was broken, which was a problem for my grandmother.|which بدل that.
-<fix|صحح الجملة|I met her parents, both of them are teachers.|I met her parents, both of whom are teachers.|whom بعد of.
+<fix|صحح الربط بـ both of whom|I met her parents, both of them are teachers.|I met her parents, both of whom are teachers.|whom بعد of.
 <re|اجمعهما بـ who بين فاصلتين|Omar speaks Russian. He studied in Moscow.|Omar, who studied in Moscow, speaks Russian. / Omar, who speaks Russian, studied in Moscow.|معلومة إضافية.
-<pt|أضف الفاصلة اللازمة|She said nothing which was strange.|She said nothing, which was strange.|which هنا تعود على صمتها كله.
+<pt|ضع فاصلة ليصير المعنى: سكوتها هو الغريب|She said nothing which was strange.|She said nothing, which was strange.|which هنا تعود على صمتها كله.
 @g-b2-09|B2|Although, despite, whereas|الربط والتناقض
 P: although وeven though بعدهما جملة كاملة، أما despite وin spite of فبعدهما اسم أو فعل بـ ing. المعنى واحد والتركيب مختلف.
-P: however تبدأ جملة جديدة وبعدها فاصلة، ولا تصل جملتين بفاصلة وحدها. وwhereas تقارن بين اثنين.
+P: يمكن أن تبدأ however جملة جديدة تتبعها فاصلة، أو تأتي اعتراضية مثل The cost, however, is high. لا تربط جملتين مستقلتين بفاصلة وحدها. وwhereas تقارن بين اثنين.
 F: although + جملة|Although it was late, …
 F: despite + اسم / ing|Despite the rain, …
 F: … . However, …|نقطة قبلها وفاصلة بعدها
@@ -282,19 +282,19 @@ E: I'll go even if nobody comes with me. | سأذهب حتى لو لم يأتِ 
 ?____ I had never met her, I knew her voice.|Although|In spite|Despite|بعدها جملة.
 ?My sister is very organized, ____ my desk is a mess.|whereas|despite|in spite of|مقارنة بين اثنين.
 >re|اجمعهما بـ although وابدأ بها|He is eighty. He runs every day.|Although he is eighty, he runs every day. / Although he's eighty, he runs every day.|بلا but.
->re|أعد كتابتها بـ despite وابدأ بها|Although the traffic was bad, we arrived on time.|Despite the bad traffic, we arrived on time. / Despite the traffic, we arrived on time. / Despite the traffic being bad, we arrived on time.|جملة تصبح اسمًا.
->re|أعد كتابتها بـ in spite of وابدأ بها|Although she was tired, she kept working.|In spite of being tired, she kept working. / In spite of her tiredness, she kept working.|being أو اسم.
+>re|أعد كتابتها بـ despite وابدأ بها|Although the traffic was bad, we arrived on time.|Despite the bad traffic, we arrived on time. / Despite the traffic, we arrived on time. / Despite the traffic being bad, we arrived on time. / Despite the fact that the traffic was bad, we arrived on time.|جملة تصبح اسمًا.
+>re|أعد كتابتها بـ in spite of وابدأ بها|Although she was tired, she kept working.|In spite of being tired, she kept working. / In spite of her tiredness, she kept working. / In spite of the fact that she was tired, she kept working.|being أو اسم.
 >re|افصل الجملتين بـ However|The job pays well, but the hours are long.|The job pays well. However, the hours are long.|نقطة ثم فاصلة.
 >fix|صحح الجملة|Although I called three times but nobody answered.|Although I called three times, nobody answered. / I called three times, but nobody answered.|رابط واحد.
 >fix|صحح الجملة|Despite of the cold, they swam.|Despite the cold, they swam. / In spite of the cold, they swam.|لا of بعد despite.
 >tr|ترجم: خرجت مع أنني كنت متعبًا.||I went out although I was tired. / I went out even though I was tired. / Although I was tired, I went out. / Even though I was tired, I went out.|جملة بعد although.
 >fill|أكمل بكلمة واحدة|I'll finish this tonight even ____ it takes until morning.|if|احتمال لم يقع بعد.
 >re|اجمعهما بـ whereas|My old phone was heavy. This one is light.|My old phone was heavy, whereas this one is light. / Whereas my old phone was heavy, this one is light.|مقارنة.
->tr|ترجم: رغم كل شيء، ما زلنا أصدقاء.||Despite everything, we are still friends. / Despite everything, we're still friends. / In spite of everything, we're still friends. / In spite of everything, we are still friends.|despite مع اسم.
-<re|أعد كتابتها بـ although وابدأ بها|Despite his age, he learned to drive.|Although he was old, he learned to drive.|اسم يصبح جملة.
-<fix|صحح الجملة|In spite of she was afraid, she jumped.|Although she was afraid, she jumped. / In spite of being afraid, she jumped. / In spite of her fear, she jumped.|اسم أو ing بعد of.
+>tr|ترجم: رغم كل شيء، ما زلنا أصدقاء.||Despite everything, we are still friends. / Despite everything, we're still friends. / In spite of everything, we're still friends. / In spite of everything, we are still friends. / We're still friends despite everything. / We're still friends in spite of everything.|despite مع اسم.
+<re|أعد كتابتها بـ although وابدأ بها|Despite his advanced age, he learned to drive.|Although he was old, he learned to drive.|اسم يصبح جملة.
+<fix|صحح الجملة|In spite of she was afraid, she jumped.|Although she was afraid, she jumped. / In spite of being afraid, she jumped. / In spite of her fear, she jumped. / In spite of the fact that she was afraid, she jumped.|اسم أو ing بعد of.
 <fill|أكمل بكلمة واحدة|The plan is good. ____, it needs more money.|However / Nevertheless / Still|تبدأ جملة جديدة.
-<re|أعد كتابتها بـ despite وابدأ بها|Although it was late, she called him.|Despite the late hour, she called him. / Despite the time, she called him. / Despite it being late, she called him.|اسم بعد despite.
+<re|أعد كتابتها بـ despite وابدأ بها|Although it was late, she called him.|Despite the late hour, she called him. / Despite the time, she called him. / Despite it being late, she called him. / Despite the fact that it was late, she called him.|اسم بعد despite.
 @g-b2-10|B2|By this time next year: future perfect and continuous|المستقبل التام والمستمر
 P: المستقبل المستمر يصف ما سيكون جاريًا عند لحظة قادمة: This time tomorrow I'll be flying. ويصلح لسؤال مهذب عن خطط شخص: Will you be using the car?
 P: المستقبل التام ينظر إلى الوراء من نقطة قادمة: By June I'll have finished. كلمة by هي الإشارة: «بحلول».
@@ -314,17 +314,17 @@ E: This time next week I'll be lying on a beach. | في مثل هذا الوقت
 ?Don't come before nine. I ____ yet.|won't have woken up|won't be waking|don't wake|لن يكون قد حدث.
 ?This time tomorrow we ____ over the Atlantic.|will be flying|will have flown|fly|جارٍ عند لحظة.
 ?"Will you be using the printer?" The speaker is ____.|asking about your plans|ordering you to print|offering to print for you|سؤال مهذب.
->re|أعد كتابتها بـ by six|I'll finish the painting at five thirty.|I'll have finished the painting by six. / I will have finished the painting by six.|ننظر إلى الوراء من السادسة.
+>re|أعد كتابتها بـ by six|I'll finish the painting at five thirty.|I'll have finished the painting by six. / I will have finished the painting by six. / By six, I'll have finished the painting.|ننظر إلى الوراء من السادسة.
 >re|أجب: What will you be doing at noon tomorrow?|(have lunch with Sara)|I'll be having lunch with Sara. / I will be having lunch with Sara. / At noon tomorrow I'll be having lunch with Sara.|جارٍ عند لحظة.
->tr|ترجم: بحلول نهاية السنة سأكون قد وفرت ألف دولار.||By the end of the year I'll have saved a thousand dollars. / By the end of the year, I'll have saved a thousand dollars. / By the end of the year, I will have saved a thousand dollars. / I'll have saved a thousand dollars by the end of the year.|مع by ننظر إلى الوراء.
+>tr|ترجم: بحلول نهاية السنة سأكون قد وفرت ألف دولار.||By the end of the year I'll have saved a thousand dollars. / By the end of the year, I'll have saved a thousand dollars. / By the end of the year, I will have saved a thousand dollars. / I'll have saved a thousand dollars by the end of the year. / By the end of the year, I'll have saved one thousand dollars. / By the end of the year, I'll have saved $1,000.|مع by ننظر إلى الوراء.
 >fix|صحح الجملة|By the time you arrive, we will left.|By the time you arrive, we will have left. / By the time you arrive, we'll have left.|have ضرورية.
 >fill|أكمل بصيغة wait|I ____ for you at the main gate at seven.|'ll be waiting / will be waiting|جارٍ عند السابعة.
->say|تحتاج إلى سيارة أخيك الليلة. اسأله بأدب إن كان سيستعملها||Will you be using the car tonight? / Will you be using your car tonight? / Will you be needing the car tonight? / Will you be needing your car tonight?|سؤال غير مباشر عن الخطط.
+>say|تحتاج إلى سيارة أخيك الليلة. اسأله بأدب إن كان سيستعملها||Will you be using the car tonight? / Will you be using your car tonight? / Will you be needing the car tonight? / Will you be needing your car tonight? / Are you going to use your car tonight? / Do you need your car tonight?|سؤال غير مباشر عن الخطط.
 >fix|صحح الجملة|This time next month I will have living in Canada.|This time next month I will be living in Canada. / This time next month I'll be living in Canada.|حالة جارية.
 >fill|أكمل بصيغة forget|By tomorrow he ____ all about it.|will have forgotten / 'll have forgotten|بحلول الغد.
 >re|حولها إلى نفي|She will have arrived by then.|She won't have arrived by then. / She will not have arrived by then.|نفي will هو won't.
 >tr|ترجم: لا تتصل بعد العاشرة، سنكون نائمين.||Don't call after ten. We'll be sleeping. / Don't call after ten; we'll be sleeping. / Don't call after ten, we'll be sleeping. / Don't call after ten. We'll be asleep. / Don't call after ten, we'll be asleep.|حالة عند لحظة قادمة.
-<re|أعد كتابتها بـ by Sunday|We will sell all the tickets on Saturday.|We'll have sold all the tickets by Sunday. / We will have sold all the tickets by Sunday.|ننظر إلى الوراء.
+<re|أعد كتابتها بـ by Sunday|We will sell all the tickets on Saturday.|We'll have sold all the tickets by Sunday. / We will have sold all the tickets by Sunday. / By Sunday, we'll have sold all the tickets.|ننظر إلى الوراء.
 <fix|صحح السؤال|Will you have finish by lunchtime?|Will you have finished by lunchtime?|التصريف الثالث.
 <fill|أكمل بصيغة work|Don't visit me on Friday morning. I ____ then.|'ll be working / will be working|جارٍ عند ذلك الوقت.
 <tr|ترجم: هل ستكون قد انتهيت بحلول الثالثة؟||Will you have finished by three? / Will you have finished by three o'clock? / Will you be finished by three? / Will you have finished by 3?|by three تعني قبل الثالثة أو عندها.
@@ -351,7 +351,7 @@ E: He left the room, slamming the door. | غادر الغرفة وهو يصفق 
 >re|اختصرها بـ Having|After he had locked the door, he went to bed.|Having locked the door, he went to bed.|حدث سابق.
 >re|اختصر الجملة الموصولة|The people who live upstairs are very quiet.|The people living upstairs are very quiet.|who live تصبح living.
 >re|اختصر الجملة الموصولة|The windows that were broken in the storm have been replaced.|The windows broken in the storm have been replaced.|that were تختفي.
->fix|صحح الجملة: من الذي يقرأ؟|Reading in bed, the phone rang.|Reading in bed, I heard the phone ring. / While I was reading in bed, the phone rang. / I was reading in bed when the phone rang.|الهاتف لا يقرأ.
+>fix|صحح الجملة: من الذي يقرأ؟|Reading in bed, the phone rang.|Reading in bed, I heard the phone ring. / While I was reading in bed, the phone rang. / I was reading in bed when the phone rang. / I was reading in bed when my phone rang. / The phone rang while I was reading in bed.|الهاتف لا يقرأ.
 >fill|أكمل بصيغة surround|____ by mountains, the village gets little sun.|Surrounded|مبني للمجهول.
 >re|اختصر الجملة الأولى بـ ing|Because he was a doctor, he knew what to do.|Being a doctor, he knew what to do.|was تصبح being.
 >fix|صحح الجملة|Having lose his job, he moved back home.|Having lost his job, he moved back home.|التصريف الثالث.
@@ -380,8 +380,8 @@ E: She insisted on paying. | أصرّت على الدفع.
 ?"Don't forget your appointment." → She ____ me to go to my appointment.|reminded|suggested|remembered|تذكير شخص.
 ?"I won't sign it." → He ____ to sign it.|refused|denied|avoided|الرفض مع to.
 ?He admitted ____ the window.|breaking|to break|break|admit مع ing.
->re|انقلها بفعل offered|"I'll carry your bags," he said.|He offered to carry my bags.|عرض مع to.
->re|انقلها بفعل denied|"I didn't copy the answers," she said.|She denied copying the answers. / She denied having copied the answers. / She denied that she had copied the answers.|deny مع ing.
+>re|قال لك هذا الكلام. انقله بفعل offered|"I'll carry your bags," he said.|He offered to carry my bags.|عرض مع to.
+>re|انقلها بفعل denied|"I didn't copy the answers," she said.|She denied copying the answers. / She denied having copied the answers. / She denied that she had copied the answers. / She denied that she copied the answers.|deny مع ing.
 >re|انقلها بفعل suggested|"Let's take a break," he said.|He suggested taking a break. / He suggested that we take a break. / He suggested we take a break.|suggest مع ing أو جملة.
 >re|انقلها بفعل warned|"Don't open that email," she told me.|She warned me not to open that email. / She warned me not to open the email. / She warned me against opening that email.|تحذير بـ not to.
 >re|انقلها بفعل apologized|"I'm sorry I'm late," he said.|He apologized for being late.|for مع ing.
@@ -390,7 +390,7 @@ E: She insisted on paying. | أصرّت على الدفع.
 >fill|أكمل بصيغة steal|They accused her of ____ a bracelet.|stealing|بعد of ing.
 >tr|ترجم: رفض أن يخبرني الحقيقة.||He refused to tell me the truth.|refuse مع to.
 >re|انقلها بفعل reminded|"Remember to lock the gate," my father said to me.|My father reminded me to lock the gate.|شخص ثم to.
-<re|انقلها بفعل admitted|"Yes, I broke your cup," he said.|He admitted breaking my cup. / He admitted that he had broken my cup. / He admitted he had broken my cup. / He admitted having broken my cup.|admit مع ing.
+<re|قال لك هذا الكلام. انقله بفعل admitted|"Yes, I broke your cup," he said.|He admitted breaking my cup. / He admitted that he had broken my cup. / He admitted he had broken my cup. / He admitted having broken my cup.|admit مع ing.
 <fix|صحح الجملة|My doctor suggested me a new diet.|My doctor suggested a new diet to me. / My doctor suggested a new diet.|الشخص بعد to.
 <re|انقلها بفعل promised|"I'll never do it again," she said.|She promised never to do it again. / She promised to never do it again. / She promised not to do it again. / She promised she would never do it again.|promise مع to.
-<fill|أكمل بصيغة invite|She apologized for not ____ us.|inviting|not قبل ing.
+<fill|أكمل بصيغة invite|She apologized for not ____ us.|inviting / having invited|not قبل ing.

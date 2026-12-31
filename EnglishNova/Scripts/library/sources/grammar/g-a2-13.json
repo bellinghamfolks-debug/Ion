@@ -5,7 +5,7 @@
   "titleAr": "دائمًا وعادة وأبدًا: موضع الظرف",
   "explain": [
    "كلمات التكرار تأتي قبل الفعل الأساسي: I always lock the door. لكنها تأتي بعد am وis وare: He is always late.",
-   "كلمة never نفي كامل، فلا نضع معها don't. أما العبارات الطويلة مثل twice a week فتأتي في آخر الجملة."
+   "كلمة never نفي كامل، فلا نضع معها don't. أما عبارات مثل twice a week فتأتي غالبًا في آخر الجملة ويمكن تقديمها."
   ],
   "forms": [
    {
@@ -80,7 +80,7 @@
     "why": "الظرف قبل الفعل."
    },
    {
-    "q": "The bus ____ on time.",
+    "q": "In a neutral sentence: \"The bus ____ on time.\"",
     "choices": [
      "is usually",
      "usually is",
@@ -151,7 +151,8 @@
     "ask": "أضف twice a month في مكانها",
     "given": "We visit our village.",
     "answers": [
-     "We visit our village twice a month."
+     "We visit our village twice a month.",
+     "Twice a month we visit our village."
     ],
     "why": "في آخر الجملة."
    },
@@ -222,7 +223,8 @@
     "answers": [
      "I sometimes forget my keys.",
      "Sometimes I forget my keys.",
-     "Sometimes, I forget my keys."
+     "Sometimes, I forget my keys.",
+     "I forget my keys sometimes."
     ],
     "why": "يجوز أن تبدأ الجملة بـ sometimes."
    },

@@ -28,13 +28,13 @@
    }
   ],
   "good": [
-   "Hello, I like the travel bag on your website. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer"
+   "Hello, I like the travel bag on your website, item 42. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer"
   ],
   "weak": [
    "hello i want bag black how much days please fast"
   ],
   "differences": [
-   "يعرف المتجر أي حقيبة: the travel bag on your website.",
+   "يعرف المتجر أي حقيبة تقصد لأنك ذكرت رقمها، item 42.",
    "سؤالان كاملان بعلامتي استفهام أسهل في الرد من كلمات متتابعة.",
    "كلمة fast وحدها تبدو أمرًا، أما Thank you فتكفي."
   ],
@@ -82,7 +82,9 @@
     "ask": "أصلح الحروف الكبيرة والعلامات",
     "given": "hello do you ship to qatar",
     "answers": [
-     "Hello, do you ship to Qatar?"
+     "Hello, do you ship to Qatar?",
+     "Hello! Do you ship to Qatar?",
+     "Hello. Do you ship to Qatar?"
     ],
     "why": "اسم البلد بحرف كبير."
    }

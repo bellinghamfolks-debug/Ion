@@ -30,7 +30,7 @@
   "model": [
    {
     "en": "Overall it's a good year with one deep hole in the middle.",
-    "ar": "إجمالًا هي سنة جيدة في وسطها حفرة عميقة."
+    "ar": "كان العام جيدًا إجمالًا، رغم هبوط حاد في منتصفه."
    },
    {
     "en": "Sales rose steadily from January to May, by about two percent a month.",
@@ -42,17 +42,17 @@
    },
    {
     "en": "They recovered by September, and December was the best month we've ever had.",
-    "ar": "ثم تعافت قبل سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا."
+    "ar": "ثم تعافت بحلول سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا."
    },
    {
     "en": "If you remember one thing: people didn't stop wanting the product. We stopped sending it.",
     "ar": "إن تذكرت شيئًا واحدًا: لم يتوقف الناس عن طلب المنتج، بل توقفنا نحن عن إرساله."
    }
   ],
-  "situation": "تتصل بزميلة تقود سيارتها، وعليك أن تشرح لها رسم المبيعات لسنة كاملة.",
+  "situation": "اشرح المبيعات لزميلة لا تستطيع فتح الرسم. ارتفعت بنحو 2 بالمئة شهريًا من يناير إلى مايو، ثم انخفضت بنحو الثلث في يونيو بسبب غرق المستودع وتعطل الشحنات. تعافت بحلول سبتمبر وسجل ديسمبر أعلى مبيعات في تاريخ الشركة.",
   "role": "You are driving and can't look at anything. Ask what happened in the summer, and ask for one sentence to remember.",
   "opening": {
-   "en": "I can't open the file, I'm driving. Just talk me through it.",
+   "en": "I can't open the file while I'm driving. Just talk me through it.",
    "ar": "لا أستطيع أن أفتح الملف، أنا أقود. اشرحه لي بالكلام."
   }
  },

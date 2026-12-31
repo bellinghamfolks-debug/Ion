@@ -144,7 +144,9 @@
     "answers": [
      "Reading in bed, I heard the phone ring.",
      "While I was reading in bed, the phone rang.",
-     "I was reading in bed when the phone rang."
+     "I was reading in bed when the phone rang.",
+     "I was reading in bed when my phone rang.",
+     "The phone rang while I was reading in bed."
     ],
     "why": "الهاتف لا يقرأ."
    },

@@ -3,6 +3,8 @@ import SwiftUI
 @MainActor
 final class WeeklyProgressReportViewModel: ObservableObject {
     @Published var report: WeeklyLearningReport?
+    /// Rules, sentence sets and units that passed their second check this week.
+    @Published var kept = 0
     @Published var isLoading = true
 
     func load(container: AppContainer) async {
@@ -15,6 +17,7 @@ final class WeeklyProgressReportViewModel: ObservableObject {
             progress: progress,
             dueReviewCount: dueCards.count
         )
+        if let report { kept = CourseProgress.kept(progress.practiceSessions, from: report.startDate, to: report.endDate.addingTimeInterval(86_400)) }
         isLoading = false
     }
 }
@@ -46,6 +49,7 @@ struct WeeklyProgressReportView: View {
                         LabeledContent(L("وقت التعلّم"), value: Lf("%@ دقيقة", "\(report.totalMinutes)"))
                         LabeledContent(L("الدروس المكتملة"), value: "\(report.completedLessons)")
                         LabeledContent(L("جلسات التدريب"), value: "\(report.practiceSessions)")
+                        LabeledContent(LE("ثبت بعد أيام من تعلّمه", "Stayed, days after you learned it"), value: "\(model.kept)")
                         LabeledContent(L("متوسط نتائج التدريب"), value: "\(Int(report.averagePracticeScore * 100))%")
                         LabeledContent(L("مراجعات مستحقة"), value: "\(report.dueReviewCount)")
                     }
@@ -144,6 +148,7 @@ struct WeeklyProgressReportView: View {
             LfE("وقت التعلّم: %@ دقيقة", "Learning time: %@ min", "\(report.totalMinutes)"),
             LfE("الدروس المكتملة: %@", "Completed lessons: %@", "\(report.completedLessons)"),
             LfE("جلسات المهارات: %@", "Practice sessions: %@", "\(report.practiceSessions)"),
+            LfE("ثبت بعد أيام من تعلّمه: %@", "Stayed, days after learning: %@", "\(model.kept)"),
             LfE("متوسط جلسات المهارات: %@٪", "Average practice score: %@%", "\(Int(report.averagePracticeScore * 100))"),
             localizedNarrative(report),
             LE("خطوات الأسبوع القادم:", "Next-week actions:")

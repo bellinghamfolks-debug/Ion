@@ -1,5 +1,11 @@
 import SwiftUI
 
+/// The card that tells returning learners about a large update.
+enum WhatsNew {
+    static let key = "whatsNew.seen", version = "3.1"
+    static func markSeen(_ defaults: UserDefaults = .standard) { defaults.set(version, forKey: key) }
+}
+
 /// The "Today" tab: one clear daily session instead of a wall of cards.
 struct LearningHomeView: View {
     @EnvironmentObject private var container: AppContainer
@@ -7,6 +13,10 @@ struct LearningHomeView: View {
     @EnvironmentObject private var settings: AppSettings
     @StateObject private var model = HomeViewModel()
     @ObservedObject private var store = DailySessionStore.shared
+    @AppStorage(WhatsNew.key) private var seenVersion = ""
+
+    /// Once, and only for someone who used the app before the update.
+    private var showsWhatsNew: Bool { seenVersion != WhatsNew.version && !model.progress.lessons.isEmpty }
 
     var body: some View {
         ScrollView {
@@ -16,6 +26,7 @@ struct LearningHomeView: View {
                     ProgressView(LE("جارٍ تجهيز جلسة اليوم", "Preparing today's session"))
                         .frame(maxWidth: .infinity, minHeight: 120)
                 } else {
+                    if showsWhatsNew { whatsNew }
                     sessionHero
                     newExperiences
                     stepsList
@@ -307,6 +318,17 @@ struct LearningHomeView: View {
         .accessibilityIdentifier("home.plan")
     }
 
+    private var whatsNew: some View {
+        InfoCard(title: LE("الجديد في التطبيق", "What's new"), systemImage: "sparkles", tint: AppTheme.gold) {
+            Text(LE("دورات كاملة من A1 إلى C1: قواعد وكتابة ومقالات واستماع ومهمات تكلم. تكتب الجملة بنفسك، ويعود إليك ما تعلمته بعد أيام حتى يثبت.",
+                    "Full courses from A1 to C1: grammar, writing, articles, listening and speaking missions. You write the sentences yourself, and what you learn comes back days later until it stays."))
+            Text(LE("تجدها أول تبويب «التدريب»، وتختار منها «خطة اليوم» ما يناسبك.", "They are at the top of the Practice tab, and Today's plan picks what suits you."))
+            NavigationLink(LE("افتح خطة اليوم", "Open today's plan")) { DailyPlanView() }.frame(minHeight: 44)
+            NavigationLink(LE("اقرأ دليل الاستخدام", "Read the guide")) { UsageGuideView() }.frame(minHeight: 44)
+            Button(LE("فهمت، أخفِ هذه البطاقة", "Got it, hide this card")) { seenVersion = WhatsNew.version }.frame(minHeight: 44)
+        }
+    }
+
     /// Eight weeks after the last placement test.
     private var measureLink: some View {
         InfoCard(title: LE("قس تقدمك", "Measure your progress"), systemImage: "ruler.fill", tint: AppTheme.gold) {
@@ -436,6 +458,14 @@ extension LearningHomeView {
                     NavigationLink { LibraryView() } label: {
                         ExperienceTile(title: LE("مكتبة الاستماع", "Listening library"), systemImage: "books.vertical.fill",
                                        colors: [AppTheme.accentTeal, AppTheme.brandSecondary])
+                    }
+                    NavigationLink { MissionsView() } label: {
+                        ExperienceTile(title: LE("مهمة تكلّم", "Speaking mission"), systemImage: "person.wave.2.fill",
+                                       colors: [AppTheme.streak, AppTheme.brandSecondary])
+                    }
+                    NavigationLink { ProduceSetsView() } label: {
+                        ExperienceTile(title: LE("اكتب الجملة بنفسك", "Write it yourself"), systemImage: "square.and.pencil",
+                                       colors: [AppTheme.brand, AppTheme.accentTeal])
                     }
                     NavigationLink { AudioLessonsView() } label: {
                         ExperienceTile(title: LE("درس والهاتف مقفل", "Lesson, phone locked"), systemImage: "lock.fill",

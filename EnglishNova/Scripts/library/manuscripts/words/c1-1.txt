@@ -118,7 +118,7 @@ conducive|adjective|مهيئ لـ|conducive to learning|مهيئ للتعلم|A 
 confide|verb|يبوح بسره|confide in a friend|يبوح لصديق|She confided in her sister before telling anyone else.|باحت لأختها قبل أن تخبر أي أحد آخر.
 confine|verb|يحصر ويحبس|be confined to bed|يلزم الفراش|He was confined to bed for a month with a broken hip.|لزم الفراش شهرًا بسبب كسر في الورك.
 conform|verb|يمتثل ويساير|conform to the standard|يطابق المعيار|All toys sold here must conform to the safety standard.|يجب أن تطابق كل الألعاب المبيعة هنا معيار السلامة.
-conjecture|noun|تخمين بلا دليل|pure conjecture|تخمين محض|Everything written about his childhood is pure conjecture.|كل ما كُتب عن طفولته تخمين محض.
+conjecture|noun|تخمين بلا دليل كافٍ|pure conjecture|تخمين محض|Everything written about his childhood is pure conjecture.|كل ما كُتب عن طفولته تخمين محض.
 conscientious|adjective|ذو ضمير مجتهد|a conscientious worker|عامل ذو ضمير|A conscientious worker, she checked every label twice.|كانت عاملة ذات ضمير تتحقق من كل ملصق مرتين.
 conspicuous|adjective|لافت للنظر|conspicuous by its absence|لافت بغيابه|The word "sorry" was conspicuous by its absence.|كانت كلمة «آسف» لافتة بغيابها.
 constituency|noun|دائرة انتخابية|a rural constituency|دائرة انتخابية ريفية|She represents a rural constituency with one train a day.|تمثل دائرة انتخابية ريفية يمر بها قطار واحد يوميًا.

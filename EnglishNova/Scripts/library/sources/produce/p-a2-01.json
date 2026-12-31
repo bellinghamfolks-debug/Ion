@@ -24,16 +24,19 @@
     "ask": "ترجم: هل الإفطار مشمول؟",
     "given": "",
     "answers": [
-     "Is breakfast included?"
+     "Is breakfast included?",
+     "Is breakfast included in the price?",
+     "Does that include breakfast?"
     ],
     "why": "included صفة."
    },
    {
     "kind": "fix",
     "ask": "صحح الجملة",
-    "given": "The room is more small than the picture.",
+    "given": "The room is more small than it looks in the picture.",
     "answers": [
-     "The room is smaller than the picture."
+     "The room is smaller than it looks in the picture.",
+     "The room is smaller than it appears in the photo."
     ],
     "why": "صفة قصيرة: smaller."
    },
@@ -50,7 +53,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بكلمة واحدة: تسأل عن موعد مغادرة الفندق",
     "given": "What time do we have to check ____?",
     "answers": [
      "out"
@@ -127,7 +130,8 @@
     "ask": "اجمعهما بـ because",
     "given": "We changed hotels. The Wi-Fi was terrible.",
     "answers": [
-     "We changed hotels because the Wi-Fi was terrible."
+     "We changed hotels because the Wi-Fi was terrible.",
+     "Because the Wi-Fi was terrible, we changed hotels."
     ],
     "why": "سبب."
    },

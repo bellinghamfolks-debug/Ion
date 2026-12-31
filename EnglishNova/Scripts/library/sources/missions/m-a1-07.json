@@ -45,7 +45,7 @@
     "ar": "يعيشون في جدة. وأنت؟ هل عندك إخوة؟"
    }
   ],
-  "situation": "زميل جديد يسألك عن صورة العائلة على هاتفك.",
+  "situation": "زميل جديد يسألك عن صورة عائلية. تخيّل أنها تجمع أمك وأخويك، أو اختر ثلاثة أشخاص تعرفهم.",
   "role": "You are a new coworker. You are curious about the family. Ask about one person's age or job.",
   "opening": {
    "en": "Is this your family? Who are they?",

@@ -34,7 +34,7 @@
    "my name huda, I from yemen and I live in jeddah and nurse I like"
   ],
   "differences": [
-   "كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork. في الضعيف «my name huda» بلا فعل.",
+   "كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork وlike. في الضعيف «my name huda» بلا فعل.",
    "أسماء الأشخاص والبلدان والمدن تبدأ بحرف كبير: Huda, Yemen, Jeddah.",
    "النقطة تفصل بين الأفكار. النموذج الضعيف سلسلة واحدة طويلة."
   ],
@@ -71,7 +71,7 @@
    },
    {
     "kind": "pt",
-    "ask": "ضع النقطة والحرف الكبير",
+    "ask": "ضع نقطة بعد كل جملة",
     "given": "I live in Oman I am a student",
     "answers": [
      "I live in Oman. I am a student."

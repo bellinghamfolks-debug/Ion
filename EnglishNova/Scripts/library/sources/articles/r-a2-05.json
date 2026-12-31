@@ -46,13 +46,13 @@
     "kind": "infer"
    },
    {
-    "q": "When you \"check\" your ropes, you ____ them.",
+    "q": "What do you do when you \"check\" your ropes?",
     "choices": [
-     "look at them carefully before using",
-     "buy new ones instead of",
-     "wash with soap and water"
+     "Examine them carefully",
+     "Replace them with new ones",
+     "Wash them with soap and water"
     ],
-    "answer": "look at them carefully before using",
+    "answer": "Examine them carefully",
     "why": "يتأكد من سلامتها.",
     "kind": "word"
    },

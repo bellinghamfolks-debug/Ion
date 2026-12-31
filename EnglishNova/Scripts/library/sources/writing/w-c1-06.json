@@ -31,7 +31,7 @@
   "good": [
    "Good evening. Some of you will remember the flood of 2009. The phones were dead, the lights were off, and forty people were standing on the stairs waiting for somebody to say something.",
    "Ingrid said, \"Has everybody eaten?\"",
-   "Not \"Who is in charge?\" Not \"Where are the files?\" Has everybody eaten. By midnight there was soup, there was a list of names, and there was a plan, in that order.",
+   "Not \"Who is in charge?\" Not \"Where are the files?\" \"Has everybody eaten?\" By midnight there was soup, there was a list of names, and there was a plan, in that order.",
    "I have worked with clever people. I have worked with brave people. In thirty years I have worked with only one person who counts the bowls first. And yet if you ask her what she did here, she will tell you that she kept the diary.",
    "So, Ingrid, on Monday the diary will be somebody else's problem. We will manage. We will be on time, more or less. But I promise you this: when the lights go out, and they will, one of us is going to stand on those stairs and ask the right question.",
    "Please join me in thanking her."
@@ -72,7 +72,9 @@
     "ask": "ابنِ ثلاثية تكسر الثالثة نمطها: أضف جملة ثالثة عن الاستماع وابدأ بـ Few people",
     "given": "Many people talk. Some people shout.",
     "answers": [
-     "Many people talk. Some people shout. Few people listen."
+     "Many people talk. Some people shout. Few people listen.",
+     "Few people listen.",
+     "Many people talk. Some people shout. Few people really listen."
     ],
     "why": "إيقاع ثلاثي."
    },

@@ -39,7 +39,16 @@ enum LessonMistakeFactory {
 struct RemedialItem: Identifiable, Hashable {
     let mistakeID: String
     let exercise: Exercise
+    /// A sentence from the courses, marked as it was marked there: every right wording counts.
+    var written: ProduceTask?
     var id: String { mistakeID }
+
+    func isCorrect(_ response: String) -> Bool {
+        guard let written else { return exercise.isCorrect(response) }
+        return AnswerChecker.check(response, for: written) == .right
+            // The whole sentence instead of the missing words only.
+            || (written.kind == .fill && AnswerChecker.plain(response) == AnswerChecker.plain(exercise.answer))
+    }
 }
 
 /// Builds a short practice set from unresolved mistakes, newest and most
@@ -49,7 +58,7 @@ struct RemedialItem: Identifiable, Hashable {
 enum RemedialPracticeEngine {
     static let defaultLimit = 8
 
-    static func items(mistakes: [LearningMistake], catalog: CourseCatalog?, limit: Int = defaultLimit) -> [RemedialItem] {
+    static func items(mistakes: [LearningMistake], catalog: CourseCatalog?, written: [String: ProduceTask] = [:], limit: Int = defaultLimit) -> [RemedialItem] {
         let lessons: [String: Lesson] = Dictionary(
             (catalog?.levels ?? []).flatMap { $0.units.flatMap(\.lessons) }.map { ($0.id, $0) },
             uniquingKeysWith: { first, _ in first }
@@ -73,24 +82,28 @@ enum RemedialPracticeEngine {
                     continue
                 }
             }
-            if let typed = typedItem(for: mistake) {
-                result.append(RemedialItem(mistakeID: mistake.id, exercise: typed))
+            let task = written[mistake.prompt]
+            // The same sentence missed twice is practised once.
+            if let task, !seenExercises.insert("written:" + task.id).inserted { continue }
+            if let typed = typedItem(for: mistake, task: task) {
+                result.append(RemedialItem(mistakeID: mistake.id, exercise: typed, written: task))
             }
         }
         return result
     }
 
-    private static func typedItem(for mistake: LearningMistake) -> Exercise? {
+    private static func typedItem(for mistake: LearningMistake, task: ProduceTask?) -> Exercise? {
         let correction = mistake.correction.trimmingCharacters(in: .whitespacesAndNewlines)
         // Only Latin-script corrections can be checked by typing in English.
         guard !correction.isEmpty,
               correction.range(of: #"[A-Za-z]"#, options: .regularExpression) != nil,
-              correction.count <= 160 else { return nil }
-        let prompt = mistake.prompt.trimmingCharacters(in: .whitespacesAndNewlines)
+              correction.count <= (task == nil ? 160 : 400) else { return nil }
+        let prompt = mistake.prompt.trimmingCharacters(in: .whitespacesAndNewlines).spokenGaps
         return Exercise(
             id: "syn-remedial-\(mistake.id)",
             type: .fillBlank,
-            promptAr: LE("اكتب الصيغة الصحيحة", "Write the correct form"),
+            promptAr: task?.kind == .fill ? LE("اكتب ما ينقص فقط", "Write only what is missing")
+                : (task == nil ? LE("اكتب الصيغة الصحيحة", "Write the correct form") : LE("اكتب الجملة بنفسك", "Write the sentence yourself")),
             promptEn: prompt.isEmpty ? nil : prompt,
             answer: correction,
             choices: nil,

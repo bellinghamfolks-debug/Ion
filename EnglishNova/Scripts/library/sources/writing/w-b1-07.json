@@ -76,11 +76,9 @@
     "ask": "قلها بكلماتك في أقل من ثماني كلمات",
     "given": "A large number of the people who were interviewed did not have access to a car.",
     "answers": [
-     "Many of the people interviewed had no car.",
-     "Many people interviewed did not have a car.",
-     "Many of the people interviewed didn't have a car.",
-     "Many interviewees did not have a car.",
-     "Many interviewees had no car."
+     "Many interviewees lacked access to a car.",
+     "Many interviewees had no access to cars.",
+     "Many interviewees had no car access."
     ],
     "why": "الإيجاز بلا تغيير المعنى."
    },

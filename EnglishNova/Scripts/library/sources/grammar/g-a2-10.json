@@ -114,7 +114,7 @@
    {
     "kind": "re",
     "ask": "أعد كتابتها بـ the وابدأ بـ This is",
-    "given": "No room in the hotel is bigger.",
+    "given": "No other room in the hotel is as big as this one.",
     "answers": [
      "This is the biggest room in the hotel."
     ],
@@ -176,7 +176,8 @@
     "given": "I've never read a better book.",
     "answers": [
      "It's the best book I've ever read.",
-     "It's the best book I have ever read."
+     "It's the best book I have ever read.",
+     "It's the best book I've read."
     ],
     "why": "تركيب best مع ever."
    },
@@ -224,7 +225,7 @@
    {
     "kind": "re",
     "ask": "أعد كتابتها بـ the وابدأ بـ Sara is",
-    "given": "No one in the team is faster.",
+    "given": "No one else on the team is as fast as Sara.",
     "answers": [
      "Sara is the fastest in the team.",
      "Sara is the fastest on the team.",

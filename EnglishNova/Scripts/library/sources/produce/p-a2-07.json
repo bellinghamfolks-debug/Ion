@@ -34,7 +34,8 @@
     "ask": "صحح الجملة",
     "given": "I forgot my umbrella in the bus.",
     "answers": [
-     "I left my umbrella on the bus."
+     "I left my umbrella on the bus.",
+     "I forgot my umbrella on the bus."
     ],
     "why": "leave لشيء تركته في مكان، وon the bus."
    },

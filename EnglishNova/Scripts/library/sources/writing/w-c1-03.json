@@ -6,7 +6,7 @@
   "goalAr": "تكتب صفحة تغني صاحب القرار عن التقرير",
   "plan": [
    "القرار المطلوب أولًا",
-   "السبب في ثلاثة أرقام على الأكثر",
+   "السبب بالأرقام: التكلفة السنوية والوفر السنوي، ثم ما يُدفع مرة واحدة",
    "المخاطرة وكيف تُحتوى",
    "ما يحدث إذا لم يُتخذ القرار"
   ],
@@ -17,7 +17,7 @@
    },
    {
     "en": "The decision is needed by",
-    "ar": "يلزم القرار قبل"
+    "ar": "يلزم اتخاذ القرار في موعد أقصاه"
    },
    {
     "en": "The main risk",
@@ -30,8 +30,8 @@
   ],
   "good": [
    "We recommend moving the warehouse from Dock Road to the Eastgate site in February. The decision is needed by 15 October, when the owner's offer expires.",
-   "Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. The move would therefore pay for itself within the first year.",
-   "The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the figures above.",
+   "Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. That saves 25,000 a year against a one-time cost of 37,500, so the move would pay for itself in eighteen months.",
+   "The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the one-time cost above.",
    "If we do nothing, the Dock Road lease renews automatically for five years.",
    "Full costs are in section 4, and the four sites we rejected are described in section 6."
   ],
@@ -122,7 +122,7 @@
     "ar": "لا وصف للتقرير"
    }
   ],
-  "task": "لديك تقرير من ثلاثين صفحة عن نقل مخزن الشركة. اكتب ملخصه لمديرة ستقرأ هذه الصفحة وحدها."
+  "task": "لخّص تقريرًا عن نقل مخزن الشركة لمديرة ستقرأ هذه الصفحة وحدها. الحقائق: ينتهي عرض مالك المبنى الجديد في 15 أكتوبر. إيجاره السنوي 240 ألفًا، أي أعلى من الحالي بثلاثين ألفًا، لكن النقل يغني عن المخزن الثاني وإيجاره 55 ألفًا في السنة. ينخفض زمن التوصيل من يومين إلى يوم. تكلفة النقل 20 ألفًا مرة واحدة، وإبقاء المخزن القديم شهرًا للاحتياط 17500. الموعد المقترح فبراير، وخطره الإضراب أو الثلج. وإن لم يُتخذ قرار تجدد العقد الحالي خمس سنوات."
  },
  "log": []
 }

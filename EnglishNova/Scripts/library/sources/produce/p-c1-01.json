@@ -39,7 +39,9 @@
      "Thank you, but that's lower than we were expecting.",
      "Thank you for the offer, but it's lower than we expected.",
      "I'm afraid that's lower than we were hoping for.",
-     "Thank you for the offer, but it's lower than we were hoping for."
+     "Thank you for the offer, but it's lower than we were hoping for.",
+     "Thank you for the offer. We can't accept it as it stands, but we'd be happy to discuss a revised figure.",
+     "I'm afraid we can't agree to that price. Could you improve your offer?"
     ],
     "why": "رفض الرقم لا الشخص."
    },
@@ -83,7 +85,9 @@
      "There seems to be a mistake in the invoice.",
      "There seems to be a problem with the invoice.",
      "There seems to be an error in the invoice.",
-     "There seems to be a mistake with the invoice."
+     "There seems to be a mistake with the invoice.",
+     "There seems to be a mix-up. We received the wrong invoice.",
+     "There seems to be a mix-up with the invoices."
     ],
     "why": "لا فاعل ولا اتهام."
    },
@@ -181,7 +185,7 @@
    },
    {
     "kind": "re",
-    "ask": "اطلب التنازل المتبادل بـ provided that",
+    "ask": "اطلب التنازل المتبادل بـ provided that أو provided",
     "given": "We'll lower the price. You must order by June.",
     "answers": [
      "We'll lower the price provided that you order by June.",

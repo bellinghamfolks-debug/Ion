@@ -67,6 +67,8 @@ enum ReminderPlanner {
             (LE("موعد إنجليزيتك اليوم", "Your English time"), LE("خمس دقائق تكفي لخطوة جديدة.", "Five minutes is enough for a new step.")),
             (LE("جلسة اليوم جاهزة", "Today's session is ready"), LE("مراجعة ودرس وتدريب قصير.", "A review, a lesson and a short practice.")),
             (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جرّب مدرّب النطق لدقيقتين.", "Try the pronunciation coach for two minutes.")),
+            (LE("خطة اليوم تنتظرك", "Today's plan is waiting"), LE("اختيرت خطواتها من نقاط ضعفك.", "Its steps were chosen from your weak spots.")),
+            (LE("اكتب ثلاث جمل من ذاكرتك", "Write three sentences from memory"), LE("دون خيارات جاهزة، وسترى الجواب وسببه.", "Nothing to choose from, and you see the answer and the reason.")),
             (LE("كلمة اليوم بانتظارك", "Your word of the day"), LE("تعلّم كلمة واحدة واستخدمها في جملة.", "Learn one word and use it in a sentence."))
         ]
         let item = options[abs(index) % options.count]

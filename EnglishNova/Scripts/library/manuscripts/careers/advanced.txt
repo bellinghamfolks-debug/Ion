@@ -22,7 +22,7 @@ Salma: Then let's not spoil it with a number today. I'll bring you two versions 
 *What would that be worth?|كم يساوي ذلك؟
 *I'd have to think.|عليّ أن أفكر.
 *two versions|نسختان
->You are bidding for a contract and the client demands a price in the first minute; the tutor is the impatient client, who will reveal his real problem only if you ask good questions.
+>You are bidding for a catering contract. Ask questions before quoting. The tutor plays the impatient client. If asked about value, reveal that a third of the meals go to waste. If asked about attendance, reveal that headcounts arrive at nine. Ask the bidder to propose a next step.
 ?Why does Salma avoid giving a figure?|She doesn't yet know the client's real need.|Her manager hasn't approved a figure for this contract.|She thinks the client can't afford her.|قالت إن الرقم سيكون تخمينًا، ثم سألت عما وراء المناقصة.
 ?What turns out to be the real problem?|Waste that people can see|The taste of the food|A quarrel with the staff|ثلث الطعام في القمامة والموظفون يصورون.
 ?What risk does Salma offer to take on?|Not knowing how many people will eat|Paying what is left of the old caterer's bill|Losing the contract after a year|يدفع العميل ثمن ما يؤكل فعلًا فقط.
@@ -59,7 +59,7 @@ Dalia: Then we've each given something up, and neither of us will have to explai
 *That's reasonable.|هذا معقول.
 *On condition that|بشرط أن
 *put that in writing|يكتب ذلك
->A buyer asks for one last discount before signing; the tutor is the buyer, who will accept a trade but will take a free discount if you offer it.
+>The buyer asks for five percent off. As the supplier, request something in return. The tutor rejects payment in fifteen days but will consider a second year if the learner defines an exit clause. End by confirming the exchange.
 ?What is Dalia's rule in this conversation?|She never gives something for nothing.|She never lowers her price.|She always asks for faster payment.|تسأل دائمًا: ماذا في المقابل؟
 ?Why does she offer two options?|So that Owen can choose the easier one|So that she can win both of them|So that the meeting will take longer|إما هذا أو ذاك، ولا تطلب الاثنين.
 ?What protects Owen if the service becomes poor?|He may leave without paying a penalty.|He receives five percent of his money back.|He can ask for a different manager.|بعد شهرين متتاليين دون المستوى.
@@ -74,7 +74,7 @@ Dalia: Then we've each given something up, and neither of us will have to explai
 +reasonable|معقول
 @advanced-03|Saying no to an important client|رفض طلب عميل مهم|ترفض طلبًا خارج الاتفاق دون أن تخسر العميل.
 =Karim:ym, Beatrice:usf
-Beatrice: It's a tiny change. You'd hardly notice it. Could your people add it by Monday? | إنه تغيير صغير جدًا. لن تلاحظوه تقريبًا. هل يستطيع فريقك إضافته قبل الاثنين؟
+Beatrice: It's a tiny change. You'd hardly notice it. Could your people add it by Monday? | إنه تغيير صغير جدًا. لن تلاحظوه تقريبًا. هل يستطيع فريقك إضافته بحلول يوم الاثنين؟
 Karim: I'm glad you raised it with me first. By Monday, no. I'd be setting you up for a bad week. | يسرني أنك طرحتِه عليّ أولًا. قبل الاثنين، لا. سأكون سببًا في أسبوع سيئ لك.
 Beatrice: We are your largest client, Karim. | نحن أكبر عملائك يا كريم.
 Karim: You are, which is why I won't tell you what you'd like to hear. | نعم، ولهذا لن أقول لك ما تودين سماعه.
@@ -155,7 +155,7 @@ Reem: There are two things in that question, so let me separate them. | في ه�
 Reem: Did something reach the river that shouldn't have? Yes, on the fourth of May, for about six hours. | هل وصل إلى النهر شيء ما كان ينبغي أن يصل؟ نعم، في الرابع من مايو، نحو ست ساعات.
 Reem: Did we know last year? No. We found out the same afternoon, and we reported it before five. | هل كنا نعرف العام الماضي؟ لا. عرفنا في عصر اليوم نفسه وأبلغنا عنه قبل الخامسة.
 Colin: Reported it to whom? My neighbors read about it in the newspaper! | أبلغتم من؟ جيراني قرؤوا عنه في الصحيفة!
-Reem: To the water authority. We didn't tell your street, and we should have. That was a bad decision, and it was mine. | هيئة المياه. لم نخبر شارعكم، وكان ينبغي أن نخبره. كان قرارًا سيئًا، وكان قراري.
+Reem: To the water authority. We didn't tell your street, and we should have. That was a bad decision, and it was mine. | هيئة المياه. لم نخبر سكان شارعكم، وكان ينبغي أن نخبرهم. كان قرارًا سيئًا، وكان قراري.
 Colin: So you admit that you covered it up. | إذن تعترفين بأنكم تسترتم عليه.
 Reem: I wouldn't use that word, and I understand why you would. What I can offer you is every measurement we took, with the bad ones included. | لا أستعمل هذه الكلمة، وأفهم لماذا تستعملها أنت. ما أستطيع أن أقدمه لك هو كل قياس أخذناه، بما فيه السيئ.
 Colin: Measured by your own people. | قاسه موظفوكم أنتم.
@@ -172,7 +172,7 @@ Colin: At least that's an answer. | هذا جواب على الأقل.
 *I'm not the right person to|لست الشخص المناسب لـ
 *May I pass that one to|هل لي أن أحيل ذلك إلى
 *Isn't it true that|أليس صحيحًا أن
->You represent a company at a public meeting after a serious mistake; the tutor is an angry resident whose questions mix true and false claims.
+>You speak for the factory. A discharge lasted six hours on May 4. You learned of it that afternoon and notified the water authority before five, but residents were not informed. The tutor accuses you of knowing last year. Separate the claims, own the missed notice and offer evidence.
 ?How does Reem deal with a question that mixes claims?|She answers each part separately.|She refuses to answer it until he calms down.|She corrects the man's grammar.|فصلت بين ما حدث ومتى عرفوا.
 ?What does she take personal blame for?|Not informing the residents|Causing the accident|Hiding the measurements|لم يخبروا الشارع، وكان قرارها.
 ?Why should people trust the new measurements?|An independent body publishes them.|They are taken twice a day.|They are better than last year's.|الجامعة تنشر دون استئذان.
@@ -211,7 +211,7 @@ Nadia: I'll write those two sentences down, and we'll look at them again in a mo
 *I had no idea.|لم أكن أعرف إطلاقًا.
 *What would you want to happen next time?|ماذا تريد أن يحدث في المرة القادمة؟
 *sound like an excuse|يبدو عذرًا
->Two members of your team have stopped speaking after a public embarrassment; the tutor plays both of them in turn, and each holds back one important fact.
+>Mediate a dispute over a design sent to the director. The tutor must name the speaker at each switch. As Joel, mention the hospital visit only when asked why your phone was off. As Mina, reveal the noon deadline only when asked why you escalated. Let the learner agree on a rule with both of you.
 ?What is the purpose of asking Mina to repeat what she heard?|To make sure Joel feels understood|To test how good her memory is|To give Joel a moment to calm down|حتى يعرف أنه سُمع قبل الرد.
 ?What fact changes the conversation?|Joel had been at the hospital.|The client canceled at noon.|Tom had the design all along.|كان هاتفه مغلقًا لأنه مع ابنه في المستشفى.
 ?What mistake did both of them make?|Each assumed the worst about the other.|Each complained to the director in secret.|Each forgot the client's name.|ملأ كل منهما الصمت بأسوأ تفسير.
@@ -314,8 +314,8 @@ Amira: I've had it confirmed twice, by two different people. Leave it in. But no
 Jonas: "We don't yet know the cause. The next update will be at ten, even if there's nothing new." | «لا نعرف السبب بعد. التحديث التالي في العاشرة حتى لو لم يكن هناك جديد».
 Amira: That last part is the most important sentence on the page. | هذا الجزء الأخير أهم جملة في الصفحة.
 Jonas: And people who need cash today? | ومن يحتاج إلى نقد اليوم؟
-Amira: Any branch, with identification, up to three hundred. Put that at the top. It's the only thing they can use. | أي فرع مع إثبات هوية، حتى ثلاثمئة. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم.
-Jonas: And make sure it isn't just a picture of text, or half of them won't be able to read it. | وتأكدي من أنه ليس مجرد صورة لنص، وإلا فلن يستطيع كثيرون قراءته.
+Amira: Any branch, with identification, up to three hundred dollars. Put that at the top. It's the only thing they can use. | أي فرع مع إثبات هوية، حتى ثلاثمئة دولار. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم.
+Jonas: And make sure it isn't just a picture of text, or half of them won't be able to read it. | وتأكدي من إتاحته نصًا مقروءًا، فلو كان مجرد صورة لنص فلن يتمكن نصفهم من قراءته.
 *We are aware of|نحن على علم بـ
 *What we know, what we don't|ما نعرفه وما لا نعرفه
 *take it back|يتراجع عنه
@@ -324,7 +324,7 @@ Jonas: And make sure it isn't just a picture of text, or half of them won't be a
 *even if there's nothing new|حتى لو لم يكن هناك جديد
 *Put that at the top.|ضع ذلك في الأعلى.
 *Your money is safe.|أموالكم آمنة.
->Your company's service has failed and customers are calling in anger; the tutor plays a nervous colleague who wants to hide behind vague words, and then a customer.
+>Since 7 a.m., 9,000 customers have been unable to log in. Funds are confirmed safe. The cause is unknown. Branches can provide up to $300 with ID. The next update is at 10 a.m. The tutor starts as a colleague who wants to downplay the outage, then announces a switch to a customer. Give a clear spoken update and a readable text version.
 ?What is wrong with "a minor issue"?|It ignores how serious it is for customers.|It admits too much too early.|It is grammatically incorrect.|تسعة آلاف وإيجارهم مستحق.
 ?Why does Amira want to admit that the cause is unknown?|A wrong guess would do more damage.|The lawyers have asked for it.|It makes the message shorter.|التخمين ثم التراجع أسوأ.
 ?Why is the promised time so valuable?|People can stop waiting anxiously.|It gives the engineers a deadline.|It is required by law.|يعرفون متى يسمعون الخبر التالي.
@@ -341,7 +341,7 @@ Jonas: And make sure it isn't just a picture of text, or half of them won't be a
 =Samir:ukm, Elena:usf
 Samir: Splendid. So we're agreed. I'll let you get back to your day. | رائع. إذن اتفقنا. سأدعك تعودين إلى يومك.
 Elena: Before you go, could we each say what we think we've agreed? It's a habit of mine. | قبل أن تذهب، هل يقول كل منا ما يظن أننا اتفقنا عليه؟ هذه عادة عندي.
-Samir: If you like. We deliver the two hundred chairs by the tenth, and you pay half in advance. | كما تحبين. نسلّم المئتي كرسي قبل العاشر، وتدفعون النصف مقدمًا.
+Samir: If you like. We deliver the two hundred chairs by the tenth, and you pay half in advance. | كما تحبين. نسلّم المئتي كرسي في موعد أقصاه العاشر، وتدفعون النصف مقدمًا.
 Elena: Deliver to the door, or deliver and set them up? | التسليم عند الباب، أم التسليم والتركيب؟
 Samir: To the door. Setting up would be extra. | عند الباب. التركيب بتكلفة إضافية.
 Elena: There it is. I'd understood that it was included. | ها هو ذا. كنت قد فهمت أنه مشمول.
@@ -350,7 +350,7 @@ Elena: I've got nobody to set up two hundred chairs, and the guests arrive on th
 Samir: Two of my people could do it in a morning. Would you meet me halfway on the cost? | يستطيع اثنان من عمالي أن ينجزا ذلك في صباح واحد. هل نتقاسم التكلفة؟
 Elena: Gladly, as long as it's the ninth and not the tenth. I'd like a day in hand. | بكل سرور، ما دام ذلك في التاسع لا العاشر. أريد يومًا احتياطيًا.
 Samir: The ninth it is. Shall I send you a contract? | في التاسع إذن. هل أرسل إليك عقدًا؟
-Elena: In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon. | في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني قبل ظهر الغد.
+Elena: In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon. | في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني في موعد أقصاه ظهر الغد.
 Samir: And if I don't reply? | وإن لم أرد؟
 Elena: Then I'll call you. I never take silence for a yes. | سأتصل بك. لا أعد الصمت موافقة أبدًا.
 Samir: I've been doing this for thirty years, and that question has just saved us both a lawsuit. | أعمل في هذا منذ ثلاثين سنة، وهذا السؤال وفّر علينا نحن الاثنين قضية في المحكمة.
@@ -362,7 +362,7 @@ Samir: I've been doing this for thirty years, and that question has just saved u
 *as long as|ما دام
 *a day in hand|يوم احتياطي
 *In due course.|في وقته المناسب.
->You have just reached a verbal agreement on the phone; the tutor is the supplier, who has understood one important detail differently and will say so only if you check.
+>You ordered 200 chairs and expect setup to be included. The tutor is the supplier and assumes delivery to the door only. Check scope, timing, payment and setup costs. After the call, write a five-line confirmation and ask for an explicit reply.
 ?What did Elena's habit reveal?|They had understood the deal differently.|Samir had raised his price.|The chairs were the wrong color.|ظنت أن التركيب مشمول.
 ?What caused the misunderstanding?|An expression with two meanings|A mistake in the contract|A bad telephone line|«جاهزة للاستعمال» فُهمت بمعنيين.
 ?How is the extra cost settled?|They share it.|Samir pays all of it.|Elena sets up the chairs herself.|يتقاسمان التكلفة.

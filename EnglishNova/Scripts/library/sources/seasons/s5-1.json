@@ -212,7 +212,7 @@
      "speaker": "Vale",
      "voice": "us-male",
      "text": "Five minutes, by the end of term. One sound that you can't explain. If you can explain it, choose another.",
-     "ar": "خمس دقائق قبل نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره."
+     "ar": "مطلوب تسجيل مدته خمس دقائق، وموعد التسليم نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره."
     },
     {
      "speaker": "Priya",
@@ -307,8 +307,8 @@
     {
      "speaker": "Lina",
      "voice": "young-female",
-     "text": "I called Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen.",
-     "ar": "اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا."
+     "text": "I called Ben from the corridor. I'm afraid I shouted, and the rest of the class came out to listen.",
+     "ar": "اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج بقية زملائي ليستمعوا."
     },
     {
      "speaker": "Lina",
@@ -541,11 +541,11 @@
     {
      "q": "What had the three bells meant between Ben and Ellen?",
      "choices": [
-      "a daily message that all was well",
+      "a signal that both sides were safe",
       "a warning to the fishing boats",
       "a secret about the radio station"
      ],
-     "answer": "a daily message that all was well",
+     "answer": "a signal that both sides were safe",
      "why": "أنا بخير، ونحن أيضًا."
     },
     {

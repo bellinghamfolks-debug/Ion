@@ -31,7 +31,7 @@
     "kind": "infer"
    },
    {
-    "q": "Most people on this bus are ____.",
+    "q": "The hotel worker and the nurse are ____.",
     "choices": [
      "going home from work",
      "tourists",
@@ -55,11 +55,11 @@
    {
     "q": "When does the bus leave the center?",
     "choices": [
-     "At 12:10",
+     "At 12:10 a.m.",
      "At 10:12",
      "At 12:00"
     ],
-    "answer": "At 12:10",
+    "answer": "At 12:10 a.m.",
     "why": "عشر دقائق بعد منتصف الليل.",
     "kind": "detail"
    }

@@ -165,7 +165,9 @@
     "ask": "انقل الاعتراض وابدأ بـ Lena pointed out that",
     "given": "\"The figures are from last year,\" said Lena.",
     "answers": [
-     "Lena pointed out that the figures were from last year."
+     "Lena pointed out that the figures were from last year.",
+     "Lena pointed out that the figures are from last year.",
+     "Lena pointed out that the figures were from the previous year."
     ],
     "why": "فعل نقل دقيق."
    },
@@ -209,7 +211,7 @@
    },
    {
     "kind": "re",
-    "ask": "اختم الجملة بمسؤول وموعد: Dina، قبل الأربعاء",
+    "ask": "اختم الجملة بمسؤول وموعد: Dina، بحلول الأربعاء",
     "given": "The budget needs to be checked.",
     "answers": [
      "Dina will check the budget by Wednesday.",

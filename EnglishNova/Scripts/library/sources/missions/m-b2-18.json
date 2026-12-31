@@ -49,7 +49,7 @@
     "ar": "هذا طابقك. هل أرسل إليك نصف صفحة بعد ظهر اليوم؟"
    }
   ],
-  "situation": "صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك.",
+  "situation": "صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك. اختر فكرة تعرفها، أو استعمل هذه: متاجركم ترمي 300 رغيف كل أسبوع وتدفع لمن يأخذها، وتقترح بيعها بنصف السعر بعد السادسة.",
   "role": "You are the head of the company, in an elevator. You have one minute. Ask one hard question: \"Why hasn't anyone done this already?\"",
   "opening": {
    "en": "Ninth floor? Me too. What are you working on?",

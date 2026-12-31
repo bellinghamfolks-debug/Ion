@@ -4,13 +4,13 @@
   "title": "There is and there are",
   "titleAr": "يوجد: there is وthere are",
   "explain": [
-   "حين تخبر عن وجود شيء لأول مرة ابدأ بـ There is أو There are، لا باسم المكان.",
+   "من الطرق الشائعة لذكر وجود شيء أن تقول There is أو There are. ويمكن تقديم المكان، مثل In the room, there are two beds.",
    "انظر إلى الاسم الذي يأتي بعدها: مفرد أو لا يُعد مع is، وجمع مع are."
   ],
   "forms": [
    {
-    "form": "There's a…",
-    "when": "شيء واحد أو ما لا يُعد"
+    "form": "There's a chair / There's water",
+    "when": "شيء واحد مع a، وما لا يُعد بلا a"
    },
    {
     "form": "There are two…",
@@ -177,7 +177,9 @@
     "answers": [
      "Is there Wi-Fi in the room?",
      "Is there WiFi in the room?",
-     "Is there any Wi-Fi in the room?"
+     "Is there any Wi-Fi in the room?",
+     "Does the room have Wi-Fi?",
+     "Do you have Wi-Fi in the room?"
     ],
     "why": "كلمة Wi-Fi لا تُعد."
    },
@@ -186,13 +188,14 @@
     "ask": "ترجم: توجد ثلاث رسائل لك.",
     "given": "",
     "answers": [
-     "There are three messages for you."
+     "There are three messages for you.",
+     "There are three letters for you."
     ],
     "why": "الجمع مع are."
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمتين",
+    "ask": "أكمل بكلمتين، أو بكلمة مختصرة",
     "given": "____ a letter for you on the table.",
     "answers": [
      "There's",

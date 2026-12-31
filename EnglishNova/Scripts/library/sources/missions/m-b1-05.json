@@ -49,7 +49,7 @@
     "ar": "خذي استراحة إن احتجتِ. سأرد أنا على الرسائل هذا الصباح."
    }
   ],
-  "situation": "زميلتك عملت شهرًا على فكرة، والمدير قرر أن يوقفها. طلب منك أن تخبرها.",
+  "situation": "زميلتك عملت شهرًا على فكرة، والإدارة قررت أن توقفها لأن الميزانية خُفضت، لا لعيب في عملها. فريق المبيعات يريد قائمة العملاء التي أعدّتها. طلب منك المدير أن تخبرها.",
   "role": "You are the colleague. You worked on the idea for a month. Ask why, and then ask if any of the work can be saved.",
   "opening": {
    "en": "You look serious. Is it about my project?",

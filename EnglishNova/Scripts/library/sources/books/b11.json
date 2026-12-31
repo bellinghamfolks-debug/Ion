@@ -30,7 +30,7 @@
       "speaker": "Conrad",
       "voice": "uk-male",
       "text": "Two meters of it. It's on the news. They're saying that we'll have the whole street by August if it doesn't rain.",
-      "ar": "متران منه. الخبر في الأخبار. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر."
+      "ar": "متران منه. أذاعوا الخبر. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر."
      },
      {
       "speaker": "Nell",
@@ -365,8 +365,8 @@
      {
       "speaker": "Iris",
       "voice": "us-female",
-      "text": "We have. You can see the step.",
-      "ar": "نعم. يمكنك أن ترى العتبة."
+      "text": "We have. We can see the outline of the step through the water.",
+      "ar": "نعم. يمكننا تمييز حدود العتبة من خلال الماء."
      },
      {
       "speaker": "Father",
@@ -617,8 +617,8 @@
      {
       "speaker": "Conrad",
       "voice": "uk-male",
-      "text": "Thirty-eight people heard him say that, Nell. They knew. Every one of them knew why he'd done it.",
-      "ar": "سمعه ثمانية وثلاثون شخصًا يقول ذلك يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها."
+      "text": "Everyone in that room heard him say it, Nell. They knew. Every one of them knew why he'd done it.",
+      "ar": "سمعه كل من في القاعة يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها."
      },
      {
       "speaker": "Nell",
@@ -674,7 +674,7 @@
        "His father had walked sixty kilometers."
       ],
       "answer": "The neighbors had always known the truth.",
-      "why": "ثمانية وثلاثون شخصًا سمعوه وسكتوا."
+      "why": "سمع الحاضرون كلام الأب وسكتوا عن حقيقة ما جرى."
      }
     ],
     "words": [
@@ -743,8 +743,8 @@
      {
       "speaker": "Iris",
       "voice": "us-female",
-      "text": "Conrad telephoned me last night. He read me the minutes.",
-      "ar": "اتصل بي كونراد ليلة أمس. وقرأ لي المحضر."
+      "text": "Conrad telephoned me last night. He told me what the minutes said.",
+      "ar": "اتصل بي كونراد ليلة أمس. وأخبرني بما ورد في المحضر."
      },
      {
       "speaker": "Father",
@@ -756,13 +756,13 @@
       "speaker": "Iris",
       "voice": "us-female",
       "text": "Why didn't you say? I've called you things, in my head, in two countries. You let me.",
-      "ar": "لماذا لم تقل؟ لقد وصفتك في رأسي بأوصاف في بلدين. وتركتني أفعل."
+      "ar": "لماذا لم تقل شيئًا؟ شتمتك في سرّي وأنا أعيش في بلدين مختلفين، وتركتني أفعل ذلك."
      },
      {
       "speaker": "Father",
       "voice": "uk-male",
       "text": "It wouldn't have been any use if I'd gone about explaining it. The whole point of a person to blame is that he keeps still.",
-      "ar": "ما كان لينفع شيء لو أنني رحت أشرحه. قيمة من يُلام كلها في أن يثبت مكانه."
+      "ar": "ما كان لينفع شيء لو أنني رحت أشرحه. فمن يقبل أن يتحمّل اللوم عليه أن يصمت."
      },
      {
       "speaker": "Nell",
@@ -918,7 +918,7 @@
       "speaker": "Nell",
       "voice": "uk-female",
       "text": "So there we were, three people drawing their pensions, or near enough, holding umbrellas over an old man on his knees in the mud, while he mended a doorstep that would be under water by the end of the week.",
-      "ar": "وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء قبل نهاية الأسبوع."
+      "ar": "وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء بحلول نهاية الأسبوع."
      },
      {
       "speaker": "Conrad",

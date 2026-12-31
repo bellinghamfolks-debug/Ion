@@ -17,7 +17,7 @@
    },
    {
     "kind": "fix",
-    "ask": "صحح الجملة",
+    "ask": "صحح الجملة. المال مالي أنا، وهو أخذه مني",
     "given": "I borrowed him twenty dollars.",
     "answers": [
      "I lent him twenty dollars."
@@ -57,7 +57,8 @@
      "It's worth the price.",
      "It is worth seeing.",
      "It's worth the money.",
-     "It is worth the price."
+     "It is worth the price.",
+     "It's worth seeing at that price."
     ],
     "why": "worth ثم ing أو اسم."
    },
@@ -130,7 +131,8 @@
     "ask": "صحح الجملة",
     "given": "He owes to me fifty riyals.",
     "answers": [
-     "He owes me fifty riyals."
+     "He owes me fifty riyals.",
+     "He owes fifty riyals to me."
     ],
     "why": "owe شخصًا مباشرة."
    },

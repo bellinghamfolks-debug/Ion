@@ -32,7 +32,7 @@
    "The authors claim that coffee makes office workers more productive, on the grounds that those who drank three cups a day finished more tasks than those who drank none. The claim is modest, the writing is clear, and the headline that newspapers gave it is not the authors' fault.",
    "To their credit, they counted tasks rather than asking people how productive they felt. The sample, however, consists of forty employees of a single company, and we are not told what they do. A programmer who closes ten small tickets has not necessarily achieved more than one who solves a single hard problem.",
    "A more serious problem is the direction of the arrow. People with a heavy workload may drink coffee because they have a great deal to finish. The study shows that two things occur together; it does not establish a causal link, and the word \"makes\" in the conclusion quietly assumes one.",
-   "I would be more persuaded by a simple exchange: give half of the drinkers decaffeinated coffee for a month without telling them, and count again."
+   "I would be more persuaded by a simple exchange: ask volunteers to drink either regular or decaffeinated coffee for a month without being told which, and count again."
   ],
   "weak": [
    "This study is not good because the sample is small. I drink coffee and I am not productive, so the result is wrong. The authors should do more research. In general the study is weak and I don't agree with it."
@@ -41,7 +41,7 @@
    "«I drink coffee and I am not productive» حالة واحدة لا تنقض دراسة ولا تثبتها.",
    "الجيد يفرق بين مشكلتين: صغر العينة، وأخطر منها السببية.",
    "كلمة واحدة في الخاتمة «makes» كشفت القفزة. النقد الجيد قراءة قريبة.",
-   "الجيد لا يكتفي بطلب more research، بل يصف التجربة التي تحسم."
+   "الجيد لا يكتفي بطلب more research، بل يصف مقارنة محددة تختبر التفسير."
   ],
   "produce": [
    {
@@ -56,7 +56,7 @@
    },
    {
     "kind": "re",
-    "ask": "حوّلها من سببية إلى تزامن بـ are associated with",
+    "ask": "حوّلها من سببية إلى ارتباط بـ are associated with",
     "given": "Long commutes cause divorce.",
     "answers": [
      "Long commutes are associated with divorce."
@@ -87,10 +87,8 @@
     "given": "More research is needed.",
     "answers": [
      "The results should be compared with those from smaller cities.",
-     "The study should be repeated in smaller cities.",
-     "The results should be compared with smaller cities.",
-     "Future research should include smaller cities.",
-     "A comparison with smaller cities is needed."
+     "A comparison with smaller cities is needed.",
+     "Future studies should compare these findings with results from smaller cities."
     ],
     "why": "طلب محدد."
    }
@@ -117,7 +115,7 @@
     "ar": "لا حكم من تجربة شخصية"
    }
   ],
-  "task": "قرأت دراسة تقول إن من يشربون القهوة أكثر إنتاجًا، وعدد المشاركين أربعون موظفًا في شركة واحدة. اكتب نقدًا منصفًا."
+  "task": "تقول دراسة إن القهوة تجعل الموظفين أكثر إنتاجًا. عدّ الباحثون المهام التي أنجزها أربعون موظفًا في شركة واحدة، فوجدوا أن من يشربون ثلاثة فناجين في اليوم أنجزوا أكثر ممن لا يشربونها. لم تذكر الدراسة طبيعة عملهم. اكتب نقدًا منصفًا."
  },
  "log": []
 }

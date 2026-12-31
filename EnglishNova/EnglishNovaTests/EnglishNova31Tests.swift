@@ -210,4 +210,82 @@ final class EnglishNova31Tests: XCTestCase {
         XCTAssertEqual(value.minutes, 90)
         XCTAssertEqual(value.skills, [.init(id: "reading", before: "A2", after: "B1")])
     }
+
+    // MARK: - The whole app knows the courses
+
+    func testSearchFindsEveryKindOfContent() async {
+        let store = LibraryStore.shared
+        let entries = await store.searchEntries()
+        XCTAssertEqual(Set(entries.map(\.id)).count, entries.count)
+        XCTAssertGreaterThan(entries.count, 3000)
+        for (title, id) in [(await store.grammar()[3].title, await store.grammar()[3].id), (await store.missions()[5].titleAr, await store.missions()[5].id),
+                            (await store.articles()[7].title, await store.articles()[7].id), (await store.situations()[2].titleAr, await store.situations()[2].id)] {
+            let found = await store.search(title)
+            XCTAssertTrue(found.contains { $0.entries.contains { $0.item.id == id } }, title)
+        }
+        let word = await store.extraWords()[40]
+        let sets = await store.search(word.w.uppercased())
+        XCTAssertTrue(sets.contains { $0.kind == .words && $0.entries.contains { $0.item.title == word.w } }, word.w)
+        let nothing = await store.search("zzqqxx")
+        XCTAssertTrue(nothing.isEmpty)
+        XCTAssertEqual(LibrarySearch.fold("إِلى المَدرسة"), LibrarySearch.fold("الي المدرسه"))
+    }
+
+    func testAMissedSentenceAcceptsEveryRightAnswer() async throws {
+        let store = LibraryStore.shared
+        let written = await store.writtenTasks()
+        let all = await store.grammar().flatMap(\.produce)
+        let task = try XCTUnwrap(all.first { $0.kind == .tr && Set($0.answers.map { AnswerChecker.plain($0) }).count > 1 })
+        let mistake = LearningMistake(id: "produce|1", category: "", source: "", prompt: task.mistakePrompt, learnerAnswer: "x", correction: task.answers[0],
+                                      explanationAr: "", createdAt: now, reviewCount: 0, resolved: false)
+        let items = RemedialPracticeEngine.items(mistakes: [mistake], catalog: nil, written: written)
+        let item = try XCTUnwrap(items.first)
+        for answer in task.answers { XCTAssertTrue(item.isCorrect(answer), answer) }
+        XCTAssertFalse(item.isCorrect("something else entirely"))
+    }
+
+    func testCourseProgressCountsRulesOnlyAfterTheSecondCheck() {
+        func state(_ id: String, daysAgo: Double) -> KnowledgeState {
+            MasteryEngine.updatedState(current: nil, itemID: id, score: 1, now: now.addingTimeInterval(-daysAgo * 86_400))
+        }
+        var states: [String: KnowledgeState] = [:]
+        for id in ["library:a", "library:b", DelayedMastery.laterID("library:a")] { states[id] = state(id, daysAgo: 4) }
+        let rules = CourseProgress.make(.grammar, ids: ["a", "b", "c"], states: states, now: now)
+        XCTAssertEqual([rules.total, rules.done, rules.waiting], [3, 1, 1])
+        let articles = CourseProgress.make(.article, ids: ["a", "b", "c"], states: states, now: now)
+        XCTAssertEqual([articles.total, articles.done, articles.waiting], [3, 2, 0])
+        XCTAssertEqual(Set(CourseBadge.all.map(\.id)).count, CourseBadge.all.count)
+        XCTAssertEqual(Set(CourseBadge.all.map(\.title)).count, CourseBadge.all.count)
+    }
+
+    func testEveryBadgeCanBeEarned() async {
+        let courses = await CourseProgress.all(level: nil, states: [:])
+        for badge in CourseBadge.all { XCTAssertLessThanOrEqual(badge.goal, courses.first { $0.kind == badge.kind }?.total ?? 0, badge.id) }
+    }
+
+    func testTheTutorGetsTheWholeRule() async {
+        for lesson in await LibraryStore.shared.grammar() {
+            let text = GrammarLessonView.scenario(lesson)
+            XCTAssertLessThan(text.count, 490, lesson.id)
+            XCTAssertTrue(text.contains(lesson.title), lesson.id)
+        }
+    }
+
+    func testGapsAreSaidAndNumbered() {
+        XCTAssertFalse("The door ____ locked.".spokenGaps.contains("____"))
+        XCTAssertFalse("The door ____ locked.".spokenGaps.contains("1"))
+        let two = "I ____ never ____ coffee.".spokenGaps
+        XCTAssertTrue(two.contains("1") && two.contains("2") && !two.contains("____"), two)
+    }
+
+    /// The learner is told what to write: a task that asks for a number of words has answers of that length.
+    func testAnswersKeepTheLengthTheTaskAsksFor() async {
+        let store = LibraryStore.shared
+        let grammar = await store.grammar(), sets = await store.produceSets()
+        for task in grammar.flatMap({ $0.produce + $0.later }) + sets.flatMap(\.produce) where task.kind == .fill {
+            for (words, count) in [("بكلمة واحدة", 1), ("الكلمتين الناقصتين", 2)] where task.ask.contains(words) {
+                for answer in task.answers { XCTAssertEqual(answer.split(separator: " ").count, count, "\(task.ask): \(answer)") }
+            }
+        }
+    }
 }

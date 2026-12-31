@@ -24,9 +24,9 @@ N: This is Rosa from Green Street Dental. | معك روزا من عيادة غر
 N: You have an appointment tomorrow at three, but the doctor is sick. | عندك موعد غدًا في الثالثة، لكن الطبيبة مريضة.
 N: Can you come on Thursday at three, or on Friday at nine? | هل تستطيع أن تأتي يوم الخميس في الثالثة أو الجمعة في التاسعة؟
 N: Please call me before five today. | من فضلك اتصل بي قبل الخامسة اليوم.
-N: My number is 555-0142. That's 555-0142. | رقمي 0142-555. أكرر: 0142-555.
+N: My number is 555-0142. That's 555-0142. | رقمي ⁦555-0142⁩. أكرر: ⁦555-0142⁩.
 N: And please don't eat for two hours before you come. Thank you! | ومن فضلك لا تأكل قبل مجيئك بساعتين. شكرًا!
-?Why is Rosa calling?|To change a day|To ask for money|To give a price|الطبيبة مريضة فيتغير الموعد.
+?Why is Rosa calling?|To change the appointment|To ask for money|To give a price|الطبيبة مريضة فيتغير الموعد.
 ?Adam works every morning. Which day is good for him?|Thursday|Friday|Tomorrow|الخميس في الثالثة، أما الجمعة فصباحًا.
 ?What does Adam need to do today?|Call Rosa|Visit the doctor|Buy some food|قبل الخامسة اليوم.
 ?He goes at three. When does he stop eating?|At one|At two|At five|قبل الموعد بساعتين.
@@ -74,10 +74,10 @@ D: No, your ticket is good for one hour. | لا، تذكرتك صالحة ساع
 @a1-05|Welcome to the Pool|أهلًا بكم في المسبح
 =T:usf, K:ym
 T: Hi everyone, I'm Dana, and this is your first class. | مرحبًا جميعًا، أنا دانا، وهذا درسكم الأول.
-T: Before the water, three small rules. | قبل الماء، ثلاث قواعد صغيرة.
+T: Before we get in, here are three simple rules. | قبل أن ندخل الماء، إليكم ثلاث قواعد بسيطة.
 T: One: walk, don't run. The floor is wet. | الأولى: امشوا ولا تركضوا. الأرض مبللة.
 T: Two: stay near the wall today. | الثانية: ابقوا اليوم قرب الجدار.
-T: Three: when you hear this sound, stop and listen to me. | الثالثة: حين تسمعون هذا الصوت توقفوا واستمعوا إليّ.
+T: Three: when you hear my whistle, stop and listen to me. | الثالثة: حين تسمعون صفّارتي توقفوا واستمعوا إليّ.
 K: Can we jump in? | هل نستطيع أن نقفز؟
 T: Next week. Today we sit first, then we go in slowly. | الأسبوع القادم. اليوم نجلس أولًا ثم ندخل ببطء.
 K: Is the water cold? | هل الماء بارد؟
@@ -137,7 +137,7 @@ R: Sunday will be wet all day, with strong winds near the coast. | وسيكون 
 R: Monday looks lovely, but most of us will be at work. | ويبدو الاثنين جميلًا، لكن معظمنا سيكون في العمل.
 S: So when do we have the picnic? | فمتى نقيم النزهة؟
 T: Not Sunday. My kite will fly to France. | ليس الأحد. ستطير طائرتي الورقية إلى فرنسا.
-S: Saturday, then, but early. We need to be home by four. | السبت إذن، لكن مبكرًا. يجب أن نكون في البيت قبل الرابعة.
+S: Saturday, then, but early. We need to be home by four. | السبت إذن، لكن مبكرًا. يجب أن نكون في البيت بحلول الرابعة.
 T: Can we have breakfast in the park? | هل يمكننا أن نفطر في الحديقة؟
 S: Eggs and tea on the grass? Why not! | بيض وشاي على العشب؟ ولمَ لا!
 ?When is the best time for the picnic?|Saturday morning|Saturday evening|Sunday afternoon|جاف حتى بعد الظهر.
@@ -208,12 +208,12 @@ W: And tell him not to read it before me! | وقل له ألا يقرأه قبل
 +twice|مرتين
 @a2-07|Pharmacy Instructions|تعليمات الصيدلية
 =P:ukf, C:usm
-P: Mr. Nolan? This is for your cough, and this one is for the fever. | السيد نولان؟ هذا للسعال، وهذا للحمى.
+P: Mr. Nolan? The syrup is for your cough, and the tablets are for your fever. | السيد نولان؟ هذا الشراب للسعال وهذه الأقراص للحمّى.
 C: How often do I take them? | كم مرة آخذهما؟
 P: The syrup, three times a day, after food. The tablets, only when you have a fever. | الشراب ثلاث مرات يوميًا بعد الطعام. والأقراص حين تكون عندك حمى فقط.
 P: Never more than four tablets in one day, please. | ولا تزد أبدًا على أربعة أقراص في اليوم من فضلك.
 C: I can't see the small letters on the bottle. | لا أستطيع أن أرى الحروف الصغيرة على الزجاجة.
-P: No problem. I'll put a rubber band on the syrup, and nothing on the tablets. | لا مشكلة. سأضع رباطًا مطاطيًا على الشراب، ولا شيء على الأقراص.
+P: No problem. I'll read the directions aloud and send you a text copy. I'll also put a rubber band around the syrup bottle. | لا مشكلة. سأقرأ التعليمات بصوت عالٍ وأرسل لك نسخة نصية، وسأضع أيضًا رباطًا مطاطيًا حول زجاجة الشراب.
 C: That's clever. Can I drive after the syrup? | فكرة ذكية. هل أستطيع أن أقود بعد الشراب؟
 P: Better not. It makes some people sleepy. | الأفضل ألا تفعل. فهو يسبب النعاس لبعض الناس.
 P: If you still have the fever after three days, see your doctor. | إن بقيت الحمى بعد ثلاثة أيام فراجع طبيبك.

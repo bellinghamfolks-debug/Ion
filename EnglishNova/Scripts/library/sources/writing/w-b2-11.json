@@ -94,7 +94,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بكلمة واحدة غير If",
     "given": "____ you require further details, please contact me.",
     "answers": [
      "Should"

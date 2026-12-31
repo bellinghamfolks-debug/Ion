@@ -32,7 +32,7 @@ M: It was very good. Can I pay, please? | كان لذيذًا جدًا. هل أ�
 S: أول يوم في صف اللغة، والمعلمة تطلب من كل شخص أن يتكلم نصف دقيقة.
 R: You are a language teacher on the first day. Ask one short question about the learner's family or job after they speak.
 Q: Please tell us about yourself. Who are you? | حدثنا عن نفسك من فضلك. من أنت؟
-N: قل اسمك وبلدك.
+N: قل اسمك والمدينة أو البلد الذي جئت منه.
 N: قل ماذا تعمل أو ماذا تدرس.
 N: قل شيئًا تحبه ولماذا تتعلم الإنجليزية.
 *My name is|اسمي
@@ -52,11 +52,11 @@ N: قل المقاس.
 N: اسأل عن السعر، ثم اشترِ أو اعتذر.
 *It's for|إنه لـ
 *Do you have it in|هل هو عندكم بـ
-*He is|هو
+*He wears a|يلبس مقاس
 *I'll take it|سآخذه
 M: Yes, please. It's for my brother. | نعم من فضلك. إنه لأخي.
 M: He doesn't like red. Do you have it in blue? | لا يحب الأحمر. هل هو عندكم بالأزرق؟
-M: He is tall, so a large, please. | هو طويل، فأريد مقاسًا كبيرًا من فضلك.
+M: He wears a large. How much is it? | يلبس المقاس الكبير. كم ثمنه؟
 M: Twenty dollars? Good. I'll take it. | عشرون دولارًا؟ جيد. سآخذه.
 @m-a1-05|A1|Say Where It Hurts|قل أين الألم|health
 S: أنت عند الطبيب، وعندك ألم منذ يومين.
@@ -66,11 +66,11 @@ N: قل أين الألم.
 N: قل منذ متى.
 N: اسأل ماذا يجب أن تفعل.
 *My stomach hurts|معدتي تؤلمني
-*for two days|منذ يومين
+*It started|بدأ
 *I can't|لا أستطيع
 *What do I do?|ماذا أفعل؟
 M: Good morning, doctor. My stomach hurts, here. | صباح الخير يا دكتور. معدتي تؤلمني، هنا.
-M: It hurts at night, for two days now. | تؤلمني ليلًا، منذ يومين.
+M: It started two days ago. It hurts at night. | بدأ الألم قبل يومين. يؤلمني بطني ليلًا.
 M: I can't eat much. I only drink tea. | لا أستطيع أن آكل كثيرًا. أشرب الشاي فقط.
 M: What do I do? Can I go to work? | ماذا أفعل؟ هل أستطيع أن أذهب إلى العمل؟
 @m-a1-06|A1|Find the Right Room|اعثر على الغرفة الصحيحة|getting around
@@ -89,7 +89,7 @@ M: Is it on this floor? No? The second floor, okay. | هل هي في هذا ال
 M: So, the elevator, and then on the left. | إذن المصعد، ثم على اليسار.
 M: I don't see well. Can you come with me? Thank you! | نظري ضعيف. هل تأتي معي؟ شكرًا!
 @m-a1-07|A1|Talk About Your Family Photo|تكلم عن صورة عائلتك|family
-S: زميل جديد يسألك عن صورة العائلة على هاتفك.
+S: زميل جديد يسألك عن صورة عائلية. تخيّل أنها تجمع أمك وأخويك، أو اختر ثلاثة أشخاص تعرفهم.
 R: You are a new coworker. You are curious about the family. Ask about one person's age or job.
 Q: Is this your family? Who are they? | هل هذه عائلتك؟ من هؤلاء؟
 N: عرّف بثلاثة أشخاص.
@@ -157,12 +157,12 @@ N: اسأل عن الغرف الأخرى وقارن بينها.
 N: اختر واسأل عن وقت الفطور.
 *I asked for|طلبت
 *Is there another room|هل توجد غرفة أخرى
-*I don't mind|لا مانع عندي
+*If it is|إذا كانت كذلك
 *What time is|في أي ساعة
 M: Thank you, but I asked for a quiet room when I booked. | شكرًا، لكنني طلبت غرفة هادئة حين حجزت.
 M: Elevators are noisy, and I have a meeting early tomorrow. | المصاعد مزعجة، وعندي اجتماع مبكر غدًا.
 M: Is there another room, maybe on a different floor? | هل توجد غرفة أخرى، ربما في طابق آخر؟
-M: Smaller is fine. I don't mind that. I only need to sleep. | الأصغر مناسبة. لا مانع عندي. أحتاج إلى النوم فقط.
+M: Is the smaller room quieter than this one? If it is, I'll take it. | هل الغرفة الأصغر أهدأ من هذه؟ إذا كانت كذلك فسآخذها.
 M: Great. What time is breakfast? | رائع. في أي ساعة الفطور؟
 @m-a2-02|A2|Describe a Lost Bag|صف حقيبة ضائعة|travel
 S: نزلت من القطار ونسيت حقيبتك فيه. أنت الآن في مكتب المفقودات.
@@ -207,7 +207,7 @@ N: حذره من خطأ شائع.
 *Then|ثم
 *Don't forget to|لا تنسَ أن
 *It takes about|يستغرق نحو
-M: First, wash two cups of rice until the water is clear. | أولًا، اغسل كوبين من الأرز حتى يصفو الماء.
+M: First, rinse two cups of rice three times. | أولًا، اغسل كوبين من الأرز ثلاث مرات.
 M: Then put it in a pot with three cups of water and some salt. | ثم ضعه في قدر مع ثلاثة أكواب ماء وقليل من الملح.
 M: When you hear it boil, turn the heat down and cover it. | حين تسمع الغليان خفف النار وغطه.
 M: It takes about fifteen minutes. | يستغرق نحو خمس عشرة دقيقة.
@@ -227,7 +227,7 @@ M: Last summer I was in Istanbul, and I was very hungry. | كنت الصيف ا�
 M: I saw a table with food outside a house, so I sat down and ate. | رأيت طاولة عليها طعام أمام بيت، فجلست وأكلت.
 M: I thought it was a restaurant! | ظننته مطعمًا!
 M: Suddenly a whole family came out and looked at me. | وفجأة خرجت عائلة كاملة ونظرت إليّ.
-M: In the end they laughed, gave me tea, and didn't take any money. | في النهاية ضحكوا وقدموا لي الشاي ولم يأخذوا مالًا.
+M: In the end they laughed and gave me tea. One of them said, "Come back tomorrow!" | في النهاية ضحكوا وقدموا لي الشاي. وقال أحدهم «عُد غدًا!»
 @m-a2-06|A2|Ask Neighbors to Be Quieter|اطلب الهدوء من جيرانك|home
 S: جيرانك يحركون الأثاث كل ليلة عند منتصف الليل، وابنتك عندها مدرسة.
 R: You are a neighbor who didn't know about the noise. You are moving a sofa bed every night because your father is staying with you. Be friendly.
@@ -243,7 +243,7 @@ M: Hi. I'm sorry to bother you. I live downstairs. | مرحبًا. آسف على
 M: We can hear furniture moving at midnight, and my daughter wakes up. | نسمع أثاثًا يتحرك عند منتصف الليل، فتستيقظ ابنتي.
 M: Oh, your father is here? I hope he's enjoying it. | آه، والدك هنا؟ أرجو أن يكون مستمتعًا.
 M: Could you move the sofa a little earlier, maybe before ten? | هل يمكنكم تحريك الأريكة أبكر قليلًا، ربما قبل العاشرة؟
-M: That would help a lot. Thank you, and welcome to him! | هذا سيساعد كثيرًا. شكرًا، وأهلًا به!
+M: That would help a lot. Thank you, and please give him my best! | هذا سيساعد كثيرًا. شكرًا، وبلّغه سلامي من فضلك!
 @m-a2-07|A2|Choose a Phone Plan|اختر باقة هاتف|shopping
 S: تريد باقة رخيصة، والبائع يقترح أغلى واحدة.
 R: You sell phone plans. Start with the most expensive one, forty dollars. There is also a fifteen-dollar plan with less data. Ask how the person uses the phone.
@@ -320,7 +320,7 @@ N: حذره من الوقت أو من شيء آخر.
 M: Yes, I am. Then you should see the old market. | نعم. إذن ينبغي أن ترى السوق القديم.
 M: It's only ten minutes from here, and the building is very old. | إنه على بعد عشر دقائق فقط من هنا، والمبنى قديم جدًا.
 M: Take the green tram for two stops. You'll smell the bread first! | خذ الترام الأخضر محطتين. ستشم الخبز أولًا!
-M: Try the cheese pies, and be back by four. The trams are full after that. | جرّب فطائر الجبن، وعد قبل الرابعة. الترام يزدحم بعد ذلك.
+M: Try the cheese pies, and be back by four. The trams are full after that. | جرّب فطائر الجبن، وعد بحلول الرابعة. الترام يزدحم بعد ذلك.
 @m-a2-12|A2|Ask for a Day Off|اطلب يوم إجازة|work
 S: أختك ستتزوج يوم الخميس القادم، وفريقك صغير.
 R: You are a manager. Thursday is a busy day. Ask who can do the person's work, and say yes if they have a plan.

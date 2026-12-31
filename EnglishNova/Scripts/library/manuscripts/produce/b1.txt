@@ -55,7 +55,7 @@
 >say|رفض المالك إصلاح الباب. ذكّره بلطف بأن العقد ينص على ذلك||The contract says that you repair the doors. / The contract says you have to repair it. / The contract says that you have to repair it. / According to the contract, you have to repair it. / According to the contract, you have to fix it. / The contract says you have to fix it. / The contract says that you have to fix it.|الاستناد إلى العقد أهدأ من الجدال.
 >fix|صحح الجملة|There used to be a tree here, but they cut it off.|There used to be a tree here, but they cut it down.|قطع الشجرة cut down.
 >fill|أكمل بكلمة واحدة|I get ____ well with everyone in the building.|along / on|علاقتي طيبة بهم: get along with.
->re|اجمعهما بـ so … that|The walls are thin. I can hear him sneeze.|The walls are so thin that I can hear him sneeze. / The walls are so thin I can hear him sneeze.|نتيجة بعد that.
+>re|اجمعهما بـ so … that، ويجوز حذف that|The walls are thin. I can hear him sneeze.|The walls are so thin that I can hear him sneeze. / The walls are so thin I can hear him sneeze.|نتيجة بعد that.
 >tr|ترجم: متى يمكنني أن أعاين الشقة؟||When can I see the apartment? / When can I view the apartment? / When could I see the apartment? / When can I see the flat? / When can I come and see the apartment?|view فعل معاينة العقار.
 >fix|صحح الجملة|My landlord raised me the rent.|My landlord raised my rent. / My landlord raised the rent.|raise شيئًا مباشرة.
 >fill|أكمل بصيغة pay|She was late ____ the electricity bill.|paying|بعد late ing.
@@ -78,7 +78,7 @@
 >fill|أكمل بكلمة واحدة|To make matters ____, it started to snow.|worse|ازداد الأمر سوءًا.
 >re|أضف نتيجة بـ which|He laughed. That made her angrier.|He laughed, which made her angrier.|which تعود على الجملة كلها.
 >tr|ترجم: اتضح أن المفتاح كان في جيبي طوال الوقت.||It turned out that the key was in my pocket all the time. / It turned out that the key was in my pocket the whole time. / It turned out the key was in my pocket the whole time. / The key turned out to be in my pocket the whole time. / It turned out that the key had been in my pocket the whole time. / It turned out the key had been in my pocket the whole time. / It turned out the key was in my pocket all along. / It turned out that the key was in my pocket all along.|خاتمة طريفة.
->fix|صحح الجملة|Nobody didn't believe me.|Nobody believed me.|نفي واحد.
+>fix|صحح الجملة|Nobody didn't believe me.|Nobody believed me. / No one believed me.|نفي واحد.
 >fill|أكمل بصيغة run|As soon as he saw us, he ____ away.|ran|حدثان متتابعان.
 >say|انتهت قصتك. لخص نهايتها: الجميع بخير||In the end, everyone was fine. / Anyway, everyone was fine in the end. / In the end, everyone was OK. / Anyway, everyone was OK in the end. / Luckily, everyone was fine. / In the end, everybody was fine.|in the end لا at the end.
 >re|انقلها وابدأ بـ She asked him|"Why did you lie?"|She asked him why he had lied. / She asked him why he lied.|سؤال منقول بلا did.
@@ -100,7 +100,7 @@
 >re|اجمعهما بـ even though|He was angry. He spoke quietly.|He spoke quietly even though he was angry. / Even though he was angry, he spoke quietly.|تناقض.
 >tr|ترجم: لا أمانع أن أنتظر.||I don't mind waiting.|mind ثم ing.
 >fix|صحح الجملة|I'm agree, and I'm feel better now.|I agree, and I feel better now. / I agree, and I'm feeling better now. / I agree and I feel better now. / I agree, and I am feeling better now.|agree وfeel فعلان.
->fill|أكمل بصيغة laugh|I couldn't help ____.|laughing|لم أتمالك نفسي: can't help ثم ing.
+>fill|أكمل بصيغة laugh|I couldn't help ____.|laughing / but laugh|لم أتمالك نفسي: can't help ثم ing.
 >say|اعتذر لك أخوك عن كلام جرحك. اقبل اعتذاره بصدق||It's OK. Thank you for saying that. / Thank you for apologizing. / That's OK. Thanks for apologizing. / It hurt, but thank you for apologizing. / It's OK. Thank you for apologizing. / Thanks for apologizing. / It's OK. I forgive you. / That's OK. I forgive you.|قبول بلا تقليل مما حدث.
 >re|عبّر عن الندم بـ I wish|I shouted at my son this morning.|I wish I hadn't shouted at my son this morning. / I wish I hadn't shouted at my son. / I wish I had not shouted at my son this morning.|had بعد wish للماضي.
 @p-b1-06|B1|Giving and getting help online|طلب المساعدة في التقنية
@@ -133,7 +133,7 @@
 >tr|ترجم: أنت محق في نقطة واحدة.||You're right about one thing. / You are right about one thing. / You're right on one point. / You have a point.|موافقة جزئية.
 >say|سألك صديقك: Don't you think it's too expensive? وأنت توافقه إلى حد ما||Maybe a little. / I guess so. / A little, yes. / To some extent, yes. / Yes, a little. / I suppose so. / It is a little expensive. / Yes, maybe a little.|موافقة بلا حماس.
 >fix|صحح الجملة|According to my opinion, he is wrong.|In my opinion, he is wrong. / In my opinion, he's wrong. / I think he is wrong. / I think he's wrong.|according to لرأي غيرك.
->fill|أكمل بكلمة واحدة|That's ____ I was going to say!|what / exactly what|الشيء الذي.
+>fill|أكمل بكلمة واحدة|That's ____ I was going to say!|what|الشيء الذي.
 >re|اعترف أنه أقنعك: استعمل convinced|You are right, I believe you now.|You've convinced me. / You have convinced me. / You convinced me. / I'm convinced. / OK, you've convinced me.|تغيير الرأي قوة لا ضعف.
 >tr|ترجم: يعتمد ذلك على السعر.||It depends on the price. / That depends on the price.|يأتي on بعد depend.
 >fix|صحح الجملة|I doubt about his story.|I doubt his story. / I have doubts about his story.|doubt شيئًا مباشرة.
@@ -147,17 +147,17 @@
 >say|سألوك عن رأيك ولم تسمع السؤال. اعترف واطلب إعادته||Sorry, I missed that. Could you repeat the question? / Sorry, I didn't hear the question. / Sorry, could you repeat the question? / Sorry, I didn't catch that. Could you repeat the question? / Sorry, I didn't catch the question. / Sorry, can you repeat the question? / Sorry, could you repeat the question, please?|أفضل من جواب عشوائي.
 @p-b1-08|B1|Money, bills, and choices|المال والفواتير
 >tr|ترجم: لا أستطيع أن أتحمل تكلفة ذلك.||I can't afford it. / I can't afford that. / I cannot afford it.|afford بلا تعقيد.
->fix|صحح الجملة|I borrowed him twenty dollars.|I lent him twenty dollars.|lend تعطي وborrow تأخذ.
+>fix|صحح الجملة. المال مالي أنا، وهو أخذه مني|I borrowed him twenty dollars.|I lent him twenty dollars.|lend تعطي وborrow تأخذ.
 >say|في فاتورتك مبلغ لا تعرفه. اسأل البنك عنه||I don't recognize this charge. / There's a charge I don't recognize. / I don't recognize this payment. / There is a charge I don't recognize. / What is this charge for? / What's this charge for?|charge مبلغ خُصم.
 >fill|أكمل بكلمة واحدة|We're saving ____ for a new roof.|up / money|ندخر لهدف: save up for.
->re|قلها بـ worth|You should see it. The price is fair.|It's worth seeing. / It's worth the price. / It is worth seeing. / It's worth the money. / It is worth the price.|worth ثم ing أو اسم.
+>re|قلها بـ worth|You should see it. The price is fair.|It's worth seeing. / It's worth the price. / It is worth seeing. / It's worth the money. / It is worth the price. / It's worth seeing at that price.|worth ثم ing أو اسم.
 >tr|ترجم: أنفق أكثر مما أكسب.||I spend more than I earn. / I spend more than I make.|earn أو make للدخل.
 >fix|صحح الجملة|She spends a lot of money for shoes.|She spends a lot of money on shoes.|يأتي on بعد spend.
 >say|سألك البائع: Would you like to pay in installments? تفضل الدفع مرة واحدة||No, thanks. I'd rather pay all at once. / I'd rather pay all at once. / I'd prefer to pay all at once. / No, thank you. I'd rather pay in full. / I'd rather pay in full. / I'd prefer to pay in full. / No, thanks. I'll pay in full. / I'll pay in full.|في دفعة واحدة: all at once أو in full.
 >fill|أكمل بصيغة charge|You were ____ twice for the same meal.|charged|مبني للمجهول.
 >re|أعد كتابتها بـ used to|Bread cost less in the past.|Bread used to cost less. / Bread used to be cheaper. / Bread used to cost less in the past.|حال تغير.
 >tr|ترجم: احتفظ بالباقي.||Keep the change.|change هنا الفكة.
->fix|صحح الجملة|He owes to me fifty riyals.|He owes me fifty riyals.|owe شخصًا مباشرة.
+>fix|صحح الجملة|He owes to me fifty riyals.|He owes me fifty riyals. / He owes fifty riyals to me.|owe شخصًا مباشرة.
 >fill|أكمل بكلمة واحدة|Dinner's ____ me tonight.|on|على حسابي.
 >say|حان وقت تقسيم الحساب مع أصدقائك. اقترح ذلك||Let's split the bill. / Shall we split the bill? / Why don't we split the bill? / Let's split the check. / Shall we split the check? / Can we split the bill?|split the bill نقسم الحساب.
 >re|اجمعهما بـ if وابدأ بالخيال|I don't earn enough. I can't move.|If I earned enough, I could move. / If I earned more, I could move. / If I earned enough, I would move. / If I earned more, I would move. / If I earned enough, I'd move. / If I earned more, I'd move.|خيال في الحاضر.

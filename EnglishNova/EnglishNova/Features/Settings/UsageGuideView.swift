@@ -129,6 +129,8 @@ struct UsageGuideView: View {
                    "Under the steps is Today's full plan: it fills your whole daily time, up to four hours, from everything in the app. Weaker skills get more time, and texts that use your own words come first."),
                 LE("تتغير الجلسة يوميًا بحسب ما حان وقت مراجعته وما أخطأت فيه. في الأيام الخفيفة تكون أقصر.",
                    "The session changes daily with what is due and what you missed. It is shorter on light days."),
+                LE("البحث في «المسار» أو «التدريب» يبحث في كل محتوى التطبيق: الدروس والقواعد والمقالات والمواقف والمهمات والحلقات والكلمات. اكتب بالعربية أو الإنجليزية، والهمزات والتشكيل لا تؤثر.",
+                   "Search in the Path or Practice tab looks through everything: lessons, rules, articles, conversations, missions, episodes and words. Type in Arabic or English; hamzas and vowel marks don't matter."),
                 LE("«كلمة اليوم» تعطيك كلمة من مستواك مع مثال ونطق، ويمكنك إضافتها إلى مراجعتك.",
                    "Word of the day gives you a word from your level with an example and audio, and you can add it to your review."),
                 LE("السلسلة تزيد كل يوم تدرس فيه. كل 7 أيام تربح «حماية سلسلة» تحفظها إذا فاتك يوم، وتحتفظ بحمايتين كحد أقصى.",
@@ -193,8 +195,8 @@ struct UsageGuideView: View {
             points: [
                 LE("شاشة «المراجعة» تجمع مراجعة الدروس المجتازة وبطاقات الكلمات في مكان واحد، وتصل إليها من «اليوم» أو «أنا».",
                    "The Review screen brings completed-lesson reviews and word cards together; open it from Today or Me."),
-                LE("«تدرّب على أخطائك» يعيد عليك السؤال الأصلي الذي أخطأت فيه. إذا أجبت صحيحًا يُعلَّم الخطأ كمحسوم.",
-                   "Practise your mistakes replays the original item you missed. A right answer marks the mistake resolved."),
+                LE("«تدرّب على أخطائك» يعيد عليك السؤال الأصلي الذي أخطأت فيه. إذا أجبت صحيحًا يُعلَّم الخطأ كمحسوم. وأخطاء الجمل التي كتبتها تعود أيضًا، وتُقبل كل صيغة صحيحة لها.",
+                   "Practise your mistakes replays the original item you missed. A right answer marks the mistake resolved. Sentences you wrote wrongly come back too, and any right wording is accepted."),
                 LE("«دفتر الأخطاء» يعرض كل الملاحظات من الدروس والكتابة والنطق والمحادثة مع البحث.",
                    "The mistake notebook lists every note from lessons, writing, pronunciation and conversation, with search.")
             ]
@@ -259,8 +261,10 @@ struct UsageGuideView: View {
                    "In Listening each speaker has their own natural British or American voice, and you type completion answers within the word limit, as in the test."),
                 LE("في Writing وSpeaking يقيّم المصحح إجابتك على المعايير الأربعة ويعطيك Band لكل معيار وتصحيحات وإجابة بمستوى أعلى. اختبار Speaking كامل بأجزائه الثلاثة: أسئلة قصيرة، ثم بطاقة بدقيقة تحضير ودقيقتين حديث، ثم نقاش.",
                    "In Writing and Speaking the examiner marks your answer on the four criteria, with a band for each, corrections and a higher-band version. The Speaking test has all three parts: short questions, a cue card with one minute to prepare and two minutes to talk, then a discussion."),
-                LE("في «أنا ثم مهاراتي ومستواي» ترى ست مهارات ومستواك التقريبي في CEFR واقتراحًا لما تركّز عليه. هذه تقديرات تعليمية وليست شهادات.",
-                   "In Me › My skills and level you see six skills, your estimated CEFR level and a suggested focus. These are learning estimates, not certificates."),
+                LE("في «أنا ثم مهاراتي ومستواي» ترى ست مهارات ومستواك التقريبي في CEFR واقتراحًا لما تركّز عليه، وكم أنهيت من كل دورة في مستواك. القواعد والجمل لا تُحسب متقنة إلا بعد اختبار التثبيت. هذه تقديرات تعليمية وليست شهادات.",
+                   "In Me › My skills and level you see six skills, your estimated CEFR level, a suggested focus, and how much of each course at your level you have done. Rules and sentences count as mastered only after their second check. These are learning estimates, not certificates."),
+                LE("في «أنا ثم الإنجازات» أوسمة للدورات لا تُنال بالنقاط، مثل إتقان القواعد الستين. والتقرير الأسبوعي يذكر كم شيئًا ثبت بعد أيام من تعلّمه.",
+                   "In Me › Achievements there are course badges that points can't buy, such as mastering all sixty rules. The weekly report says how many things stayed, days after you learned them."),
                 LE("«الدوري الأسبوعي» في «أنا» يضعك مع حتى 30 متعلّمًا في دوريك. تُحسب نقاط الأسبوع من الأحد إلى السبت بتوقيت الرياض؛ أول خمسة يصعدون، وفي المجموعات الكبيرة ينزل آخر خمسة.",
                    "The weekly league in Me places you with up to 30 learners in your tier. Points count from Sunday to Saturday, Riyadh time; the top five move up, and in bigger groups the bottom five move down.")
             ]
@@ -382,6 +386,8 @@ struct UsageGuideView: View {
                    "Hands-free: you hear a word and a short tone, say it, and are told whether you got it. You never need the screen. If it doesn't hear you with the phone locked, leave it unlocked."),
                 LE("«وضع السيارة»: ثلاثة أزرار كبيرة فقط. ابدأ الدرس قبل أن تتحرك.",
                    "Car mode: just three large buttons. Start the lesson before you drive."),
+                LE("تجد أيضًا مجموعات من المفردات الأكثر استخدامًا في مستواك، عشر كلمات في كل درس صوتي.",
+                   "You also find sets of the most-used words at your level, ten to an audio lesson."),
                 LE("«مستوى كامل دون إنترنت» في «أنا»: ينزّل أصوات الدروس والحلقات لمستوى كامل.",
                    "A full level offline, in Me: downloads the voices of a whole level's lessons and episodes.")
             ]
@@ -438,8 +444,8 @@ struct UsageGuideView: View {
                 .init(icon: "applewatch", title: LE("الساعة", "Watch"))
             ],
             points: [
-                LE("قل لسيري: «ابدأ مراجعتي في EnglishNova»، أو «اتصل بمدرّسي»، أو «شغّل درسًا صوتيًا»، أو «كلمة اليوم».",
-                   "Tell Siri “Start my review in EnglishNova”, “Call my teacher”, “Play an audio lesson” or “Word of the day”."),
+                LE("قل لسيري: «ابدأ مراجعتي في EnglishNova»، أو «اتصل بمدرّسي»، أو «شغّل درسًا صوتيًا»، أو «خطة اليوم»، أو «كلمة اليوم».",
+                   "Tell Siri “Start my review in EnglishNova”, “Call my teacher”, “Play an audio lesson”, “Today's plan” or “Word of the day”."),
                 LE("أداة «كلمة اليوم» للشاشة الرئيسية وشاشة القفل تعرض كلمة جديدة كل يوم وعدد مراجعاتك المستحقة.",
                    "The Word of the day widget, for the Home and Lock Screen, shows a new word each day and how many reviews are due."),
                 LE("تطبيق الساعة مستقل ويُثبَّت وحده: كلمة اليوم، وجولة سريعة من عشر كلمات.",

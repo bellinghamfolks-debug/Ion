@@ -1,6 +1,6 @@
 @r-b1-01|B1|The Library of Borrowed Tools|مكتبة الأدوات المعارة|everyday life
-P: The average electric drill is used for only a few minutes in its whole life. The rest of the time it lies in a box. In our street there were at least thirty drills in thirty boxes, and nobody could remember which neighbor had the long ladder.
-A: المثقاب الكهربائي العادي لا يُستعمل إلا دقائق قليلة طوال عمره. وبقية الوقت يرقد في صندوق. كان في شارعنا ثلاثون مثقابًا على الأقل في ثلاثين صندوقًا، ولم يكن أحد يتذكر أي جار عنده السلّم الطويل.
+P: On our street, most electric drills spent years in a box between jobs. There were at least thirty drills in thirty boxes, and nobody could remember which neighbor had the long ladder.
+A: في شارعنا تبقى معظم المثاقب الكهربائية في صناديقها سنوات بين استعمال وآخر. وكان عندنا ثلاثون مثقابًا على الأقل في ثلاثين صندوقًا، ولم يتذكر أحد أي جار يملك السلّم الطويل.
 P: So two years ago a retired carpenter called Bram emptied his garage and opened a library. You can't borrow books there. You can borrow a drill, a saw, a tent, or a machine for making pasta. Members pay a small amount every year and promise to bring things back clean.
 A: فقبل سنتين أفرغ نجار متقاعد اسمه برام مرآبه وافتتح مكتبة. لا يمكنك أن تستعير منها كتبًا، بل مثقابًا أو منشارًا أو خيمة أو آلة لصنع المعكرونة. يدفع الأعضاء مبلغًا صغيرًا كل سنة، ويعدون بإعادة الأشياء نظيفة.
 P: At first Bram worried about theft. In two years only one hammer has disappeared, and he suspects himself. The real problem was different: people were bringing things back broken and saying nothing. Bram didn't put up a warning. He put up a shelf with a sign: "Tired tools. Please tell me what hurts." Now people write a note, and most of the tools are repaired by Saturday.
@@ -112,19 +112,19 @@ A: التقيت بفارس مرة أخرى العام الماضي في حفل �
 +explanation|شرح
 +stolen|مسروق
 +all the way home|طوال الطريق إلى البيت
-@r-b1-07|B1|How to Read a Weather Map with Your Ears|كيف تقرأ الطقس بأذنيك|everyday life
+@r-b1-07|B1|How to Read the Weather with Your Ears|كيف تقرأ الطقس بأذنيك|everyday life
 P: Long before phones told us about tomorrow, sailors and farmers listened, smelled, and touched. Some of their rules were nonsense. Others make sense, and you can still use them on your way to work.
 A: قبل أن تخبرنا الهواتف عن الغد بزمن طويل، كان البحارة والمزارعون يسمعون ويشمون ويلمسون. كان بعض قواعدهم كلامًا فارغًا، وبعضها منطقي، وما زلت تستطيع أن تستعمله في طريقك إلى العمل.
 P: Start with the wind. Turn your face until you feel it equally on both cheeks and hear it in both ears. Now you know where it is coming from. If you learn where your city's rain usually comes from, a change in the wind is news.
 A: ابدأ بالريح. أدر وجهك حتى تشعر بها بالتساوي على خديك وتسمعها في أذنيك. الآن تعرف من أين تأتي. وإذا عرفت من أين يأتي المطر عادة إلى مدينتك، صار تغير الريح خبرًا.
 P: Next, use your nose. Before rain, the air often carries smells from drains, soil, and plants more strongly. After the first drops fall on dry ground, there is that famous fresh smell. It even has its own name in English: petrichor.
 A: ثم استعمل أنفك. قبل المطر يحمل الهواء غالبًا روائح المجاري والتربة والنباتات بقوة أكبر. وبعد أن تسقط القطرات الأولى على أرض جافة تأتي تلك الرائحة المنعشة المشهورة. ولها حتى اسم خاص بالإنجليزية: petrichor.
-P: Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. After the next flash, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.
-A: وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل.
-?infer|You count nine seconds. How far is the storm?|About three kilometers|About nine kilometers|About one kilometer|تسعة على ثلاثة.
-?infer|What does a smaller number tell you?|The storm is closer|The storm is over|You counted wrongly|قصر الزمن يعني قرب العاصفة.
+P: Finally, the storm. If you hear thunder, go inside a safe building right away, and do the rest of your listening from there. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. Ask someone to say "now" when the lightning flashes, count until you hear the thunder, and divide by three. That is how many kilometers away the flash was. After the next flash, count again. A smaller number means that this flash was closer.
+A: وأخيرًا العاصفة. إذا سمعت الرعد فادخل مبنى آمنًا فورًا، وأكمل الاستماع من هناك. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. اطلب من شخص أن يقول «الآن» عند البرق، وعُدّ حتى تسمع الرعد، ثم اقسم على ثلاثة. هذا بُعد البرقة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا صغر العدد فهذه البرقة أقرب.
+?infer|You count nine seconds indoors. How far away was the flash?|About three kilometers|About nine kilometers|About one kilometer|تسعة على ثلاثة.
+?infer|What does a smaller number tell you?|The second flash was closer|The storm is already over|You counted wrongly|قِصر الفاصل بين الوميض والرعد يعني أن موضع الوميض أقرب.
 ?word|"Nonsense" is something ____.|that isn't true or sensible|that only sailors know|that smells bad|كلام لا أساس له.
-?infer|Who can use all this advice?|Also people who can't see|Only people with phones|Only sailors|اللمس والشم والسمع، ومن يخبرك بالبرق.
+?infer|What extra help does a listener who can't see lightning need for the calculation?|Someone to say when the lightning flashes|A phone that reads the temperature aloud|Someone to tell them when the rain stops|يبدأ العدّ عند الإشارة الصوتية إلى الوميض وينتهي عند سماع الرعد.
 ?detail|What is "petrichor"?|The smell of rain on dry ground|A kind of wind|The sound of thunder|في الفقرة الثالثة.
 +nonsense|كلام فارغ
 +equally|بالتساوي
@@ -155,15 +155,15 @@ A: الآن معي مال يكفي لشراء سيارة أخرى. أنظر إل
 @r-b1-09|B1|Notice to All Residents|إعلان إلى جميع السكان|everyday English
 P: Dear residents, From Monday 4 to Friday 8 November, the main water pipe in our building will be replaced. The work is necessary: the old pipe is forty years old and has leaked three times since January.
 A: السكان الأعزاء، من الاثنين 4 إلى الجمعة 8 نوفمبر سيُستبدل أنبوب المياه الرئيسي في مبنانا. العمل ضروري، فعمر الأنبوب القديم أربعون عامًا، وقد تسرب منه الماء ثلاث مرات منذ يناير.
-P: Water will be turned off every day between nine and three. If you are at home during these hours, please fill some bottles in the morning. After three, let the cold tap run for two minutes before you drink. The water may look brown at first; this is harmless, but please don't wash white clothes that day.
-A: سيُقطع الماء كل يوم بين التاسعة والثالثة. إن كنتم في البيت في هذه الساعات فاملؤوا بعض الزجاجات صباحًا. وبعد الثالثة اتركوا صنبور الماء البارد يجري دقيقتين قبل الشرب. قد يبدو الماء بنيًا في البداية، وهذا غير ضار، لكن لا تغسلوا الملابس البيضاء في ذلك اليوم.
+P: Water will be turned off every day between nine and three. If you are at home during these hours, please fill some bottles in the morning. After three, follow the water provider's instructions. If the water looks brown, don't drink it. Contact the provider and ask when it is safe to use.
+A: سيُقطع الماء كل يوم بين التاسعة والثالثة. إن كنتم في البيت في هذه الساعات فاملؤوا بعض الزجاجات صباحًا. وبعد الثالثة اتبعوا تعليمات مزوّد المياه. إذا بدا الماء بنيًا فلا تشربوه، وتواصلوا مع المزوّد لمعرفة متى يمكن استعماله بأمان.
 P: The workers need to enter apartments on the left side of the building (numbers ending in 1 or 3) on Wednesday morning. If you can't be there, leave a key with Ms. Haddad in number 2. She will stay with the workers the whole time.
 A: يحتاج العمال إلى دخول الشقق في الجهة اليسرى من المبنى (الأرقام المنتهية بـ 1 أو 3) صباح الأربعاء. إن لم تستطيعوا الحضور فاتركوا مفتاحًا عند السيدة حداد في الشقة رقم 2، وستبقى مع العمال طوال الوقت.
 P: The elevator will work normally, but its door will be noisy on Tuesday. If anyone in your home sleeps during the day, works nights, or needs water for medical equipment, call me before Sunday, and we will find a solution. Tomas Reyes, building manager, 555-0170. A large-print copy and an audio version of this notice are available at the entrance.
-A: سيعمل المصعد بصورة عادية، لكن بابه سيكون مزعجًا يوم الثلاثاء. إن كان في بيتكم من ينام نهارًا أو يعمل ليلًا أو يحتاج إلى الماء لجهاز طبي، فاتصلوا بي قبل يوم الأحد وسنجد حلًا. توماس رييس، مدير المبنى، 0170-555. توجد عند المدخل نسخة بحروف كبيرة وأخرى صوتية من هذا الإعلان.
-?infer|You live in apartment 21 and work on Wednesday. What should you do?|Give Ms. Haddad a key|Fill some bottles|Call the workers|ينتهي الرقم بـ 1، فالعمال سيدخلون.
+A: سيعمل المصعد بصورة عادية، لكن بابه سيكون مزعجًا يوم الثلاثاء. إن كان في بيتكم من ينام نهارًا أو يعمل ليلًا أو يحتاج إلى الماء لجهاز طبي، فاتصلوا بي قبل يوم الأحد وسنجد حلًا. توماس رييس، مدير المبنى، ⁦555-0170⁩. توجد عند المدخل نسخة بحروف كبيرة وأخرى صوتية من هذا الإعلان.
+?infer|You live in apartment 21 and will be away all Wednesday morning. What should you do about access?|Give Ms. Haddad a key|Fill some bottles|Call the workers|ينتهي الرقم بـ 1، فالعمال سيدخلون.
 ?infer|Someone in the building uses a medical machine with water. When should they call?|Before Sunday|On Wednesday|After three o'clock|قبل بدء العمل.
-?word|"Harmless" means that the water ____.|won't hurt you|tastes good|is very cold|غير ضار.
+?word|What does the notice tell you to do if the water looks brown?|Avoid drinking it and contact the provider|Ask Ms. Haddad to taste it|Wait exactly two minutes and drink it|تطلب الفقرة الثانية تجنّب شرب الماء المتغيّر اللون والتواصل مع المزوّد.
 ?detail|Why is the pipe being replaced?|It is old and leaks|It is too small now|It makes noise|تسرب ثلاث مرات.
 ?purpose|Why does the notice say Ms. Haddad will stay with the workers?|So people feel safe leaving a key|So she can learn to repair the pipe|So the workers can rest|ليطمئن السكان.
 +residents|سكان
@@ -262,7 +262,7 @@ P: The table has one weakness. After a year of Thursdays, many of us know each o
 A: للطاولة نقطة ضعف واحدة. فبعد عام من أيام الخميس صار كثيرون منا يعرف بعضهم بعضًا، وصارت القاعدة صعبة التطبيق. وفي الأسبوع الماضي اقترحت امرأة طاولة ثانية في البلدة المجاورة.
 ?infer|Why is the rule getting difficult to follow?|The strangers have become friends|There are not enough chairs|Nobody comes anymore|بعد عام صاروا معارف.
 ?infer|"I found the idea ridiculous, so of course I went" shows that the writer is ____.|curious|careless|hungry|دفعها الفضول.
-?infer|According to the writer, why do people open up to strangers?|A stranger doesn't expect anything|Strangers usually give better advice|Friends don't listen|لا صورة قديمة نحميها.
+?infer|According to the writer, why do people open up to strangers?|A stranger has no fixed idea of who you are|A stranger usually gives you better advice|Your friends don't have time to listen|لا صورة قديمة نحميها.
 ?detail|What did the teenager bring?|Potato chips|A bowl of rice|A card|تقاسمنا أرزي ورقائقه.
 ?word|A "host" is the person who ____.|invites and welcomes guests|pays for the chairs|writes the menu|المضيف.
 +ridiculous|سخيف

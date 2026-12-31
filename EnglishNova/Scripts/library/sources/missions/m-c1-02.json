@@ -49,7 +49,7 @@
     "ar": "الأعمدة تنطوي، وقد جرّبها السائقون، وتضيف أربع ثوانٍ. تعالوا وقيسوا الوقت معي يوم السبت."
    }
   ],
-  "situation": "تعرض على سكان حي خطة لإغلاق شارعهم أمام السيارات، وهم غاضبون.",
+  "situation": "تعرض على سكان حي خطة لإغلاق شارعهم أمام السيارات، وهم غاضبون. حسم المجلس تقليل السيارات، ولم يحسم المكان ولا الساعات ولا من يُستثنى. جُرّبت أعمدة تُطوى لسيارات الإسعاف، وتؤخرها أربع ثوانٍ.",
   "role": "You represent angry residents. Interrupt once. Your real fear is that ambulances and elderly parents won't get through. Soften if this is addressed honestly.",
   "opening": {
    "en": "You people have already decided, haven't you? This meeting is a show!",

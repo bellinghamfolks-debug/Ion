@@ -149,13 +149,13 @@
     "why": "بعد was الفعل في أصله."
    },
    {
-    "kind": "fix",
-    "ask": "صحح الجملة",
+    "kind": "re",
+    "ask": "أعد كتابتها بلا توكيد did",
     "given": "What did surprise us was his age.",
     "answers": [
      "What surprised us was his age."
     ],
-    "why": "ليست سؤالًا."
+    "why": "ما بعد what جملة عادية: what surprised us."
    },
    {
     "kind": "fill",
@@ -185,7 +185,9 @@
      "It was the manager who canceled it.",
      "It was the manager, not me.",
      "It was the boss who canceled it.",
-     "It was the boss who canceled the meeting."
+     "It was the boss who canceled the meeting.",
+     "It was the manager that canceled the meeting.",
+     "It was the manager that canceled it."
     ],
     "why": "إبراز الفاعل للتصحيح."
    },

@@ -6,7 +6,9 @@ struct SkillsDashboardView: View {
     @EnvironmentObject private var session: UserSession
     @State private var scores: [SkillScore] = []
     @State private var estimate: CEFREstimate?
+    @State private var courses: [CourseProgress] = []
     @State private var isLoading = true
+    private var courseLevel: String { session.selectedLevel == .a0 ? "A1" : session.selectedLevel.rawValue }
 
     var body: some View {
         ScrollView {
@@ -18,6 +20,7 @@ struct SkillsDashboardView: View {
                     if let estimate { estimateCard(estimate) }
                     skillsCard
                     if let focus = SkillsDashboardEngine.focus(scores) { focusCard(focus) }
+                    coursesCard
                 }
             }
             .padding(AppTheme.screenPadding)
@@ -111,10 +114,30 @@ struct SkillsDashboardView: View {
     private func destination(for skill: DashboardSkill) -> some View {
         switch skill {
         case .vocabulary: ReviewView()
-        case .grammar: RemedialPracticeView()
-        case .reading, .listening: AdvancedSkillsHubView()
-        case .speaking: ShadowingCoachView()
-        case .writing: WritingCoachView()
+        case .grammar: GrammarCourseView()
+        case .reading: ArticlesView()
+        case .listening: SituationsView()
+        case .speaking: MissionsView()
+        case .writing: WritingCourseView()
+        }
+    }
+
+    /// The courses at the learner's level. Rules and sentence sets count only after their second check.
+    private var coursesCard: some View {
+        InfoCard(title: LfE("دوراتك في المستوى %@", "Your courses at level %@", courseLevel), systemImage: "square.stack.3d.up.fill", tint: AppTheme.accentTeal) {
+            ForEach(courses) { course in
+                NavigationLink { course.kind.course } label: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(course.kind.courseTitle).font(.subheadline.weight(.semibold))
+                        ProgressView(value: course.share).tint(AppTheme.accentTeal).accessibilityHidden(true)
+                        Text(course.summary).font(.caption).foregroundStyle(.secondary)
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                }
+                .buttonStyle(.plain)
+                .accessibilityElement(children: .combine)
+                .accessibilityAddTraits(.isButton)
+            }
         }
     }
 
@@ -138,6 +161,45 @@ struct SkillsDashboardView: View {
         let progress = await container.progressRepository.snapshot()
         scores = SkillsDashboardEngine.scores(progress: progress)
         estimate = SkillsDashboardEngine.estimate(catalog: catalog, progress: progress, selectedLevel: session.selectedLevel)
+        courses = await CourseProgress.all(level: courseLevel, states: progress.knowledgeStates)
         isLoading = false
+    }
+}
+
+extension CourseProgress {
+    var summary: String {
+        guard Self.checked.contains(kind) else { return LfE("أنهيت %@ من %@", "%@ of %@ finished", "\(done)", "\(total)") }
+        let mastered = LfE("أتقنت %@ من %@", "%@ of %@ mastered", "\(done)", "\(total)")
+        return waiting == 0 ? mastered : mastered + LfE("، و%@ في انتظار اختبار التثبيت", ", %@ waiting for a second check", "\(waiting)")
+    }
+}
+
+extension StudyItem.Kind {
+    /// The whole course, as it is named in the Practice tab.
+    var courseTitle: String {
+        switch self {
+        case .grammar: return LE("القواعد خطوة خطوة", "Grammar step by step")
+        case .produce: return LE("اكتب الجملة بنفسك", "Write the sentence yourself")
+        case .writing: return LE("تعلّم الكتابة", "Learn to write")
+        case .article: return LE("مقالات بمستواك", "Articles at your level")
+        case .situation: return LE("مواقف واقعية للاستماع", "Real-life listening")
+        case .mission: return LE("مهمات تكلّم", "Speaking missions")
+        case .drill: return LE("الأصوات الصعبة داخل الجمل", "Hard sounds in sentences")
+        default: return title
+        }
+    }
+
+    @MainActor @ViewBuilder
+    var course: some View {
+        switch self {
+        case .grammar: GrammarCourseView()
+        case .produce: ProduceSetsView()
+        case .writing: WritingCourseView()
+        case .article: ArticlesView()
+        case .situation: SituationsView()
+        case .mission: MissionsView()
+        case .drill: SoundDrillsView()
+        default: DailyPlanView()
+        }
     }
 }

@@ -43,7 +43,7 @@
     "speaker": "Reem",
     "voice": "us-female",
     "text": "To the water authority. We didn't tell your street, and we should have. That was a bad decision, and it was mine.",
-    "ar": "هيئة المياه. لم نخبر شارعكم، وكان ينبغي أن نخبره. كان قرارًا سيئًا، وكان قراري."
+    "ar": "هيئة المياه. لم نخبر سكان شارعكم، وكان ينبغي أن نخبرهم. كان قرارًا سيئًا، وكان قراري."
    },
    {
     "speaker": "Colin",
@@ -205,7 +205,7 @@
     "ar": "أليس صحيحًا أن"
    }
   ],
-  "roleplay": "You represent a company at a public meeting after a serious mistake; the tutor is an angry resident whose questions mix true and false claims."
+  "roleplay": "You speak for the factory. A discharge lasted six hours on May 4. You learned of it that afternoon and notified the water authority before five, but residents were not informed. The tutor accuses you of knowing last year. Separate the claims, own the missed notice and offer evidence."
  },
  "log": []
 }

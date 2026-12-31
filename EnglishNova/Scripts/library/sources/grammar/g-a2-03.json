@@ -165,7 +165,10 @@
     "given": "",
     "answers": [
      "I took a taxi.",
-     "I took a cab."
+     "I took a cab.",
+     "I came by taxi.",
+     "I came by cab.",
+     "I took a taxi here."
     ],
     "why": "ماضي take هو took."
    },

@@ -26,7 +26,7 @@ def shuffled(quiz):
 def spaced(text):
     """A space where Arabic touches English letters ("وsun"), so a screen reader changes voice cleanly."""
     text = text.replace("\u0627\u064b", "\u064b\u0627")   # one spelling of tanween everywhere
-    return re.sub(r"(?<=[\u0600-\u06FF])(?=[A-Za-z])|(?<=[A-Za-z])(?=[\u0600-\u06FF])", " ", text)
+    return re.sub(r"(?<=[\u0600-\u06FF])(?=[A-Za-z])|(?<=[A-Za-z])(?=[\u0600-\u06FF])(?![،؛؟])", " ", text)
 
 
 def walk(value):

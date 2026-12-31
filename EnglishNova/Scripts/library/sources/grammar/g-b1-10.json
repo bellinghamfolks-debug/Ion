@@ -4,7 +4,7 @@
   "title": "Enjoy doing, want to do",
   "titleAr": "أفعال تأخذ ing وأفعال تأخذ to",
   "explain": [
-   "الفعل الأول يحدد شكل الثاني. فكرة تساعدك: to تنظر غالبًا إلى الأمام (want, plan, decide)، وing إلى شيء حدث أو يُعاش (enjoy, finish, avoid).",
+   "احفظ الفعل مع ما يليه، مثل want to leave وenjoy reading وavoid making mistakes. صيغة الفعل الثاني لا تكفي لتحديد زمنه.",
    "بعد كل حرف جر الفعل بـ ing: good at cooking. ومع stop وremember يتغير المعنى: stopped smoking ترك التدخين، وstopped to smoke توقف كي يدخن."
   ],
   "forms": [
@@ -82,11 +82,11 @@
    {
     "q": "\"I stopped to buy bread.\" What did the speaker do?",
     "choices": [
-     "bought bread",
+     "stopped in order to buy bread",
      "gave up bread",
      "refused to buy bread"
     ],
-    "answer": "bought bread",
+    "answer": "stopped in order to buy bread",
     "why": "توقف لكي يشتري."
    },
    {
@@ -223,7 +223,9 @@
     "given": "",
     "answers": [
      "Have you finished eating?",
-     "Did you finish eating?"
+     "Did you finish eating?",
+     "Are you done eating?",
+     "Are you finished eating?"
     ],
     "why": "بعد finish ing."
    },

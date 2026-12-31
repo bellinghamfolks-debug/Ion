@@ -147,6 +147,7 @@ struct HonestBoardView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession
     @State private var board: ProgressForecast.Board?
+    @State private var courses: [CourseProgress] = []
     @State private var fading: [ReviewCard] = []
 
     var body: some View {
@@ -156,6 +157,9 @@ struct HonestBoardView: View {
                     LabeledContent(LE("متقنة: تتذكرها بعد ثلاثة أسابيع", "Mastered: remembered after three weeks"), value: "\(board.mastered)")
                     LabeledContent(LE("قيد التعلّم", "Still learning"), value: "\(board.learning)")
                     LabeledContent(LE("متعثرة: نسيتها مرتين أو أكثر", "Shaky: forgotten twice or more"), value: "\(board.shaky)")
+                }
+                Section(LE("ما ثبت من الدورات", "What stayed from the courses")) {
+                    ForEach(courses.filter { CourseProgress.checked.contains($0.kind) }) { course in LabeledContent(course.kind.courseTitle, value: course.summary) }
                 }
                 Section(LE("المستوى التالي", "Next level")) {
                     LabeledContent(LE("دروس باقية في مستواك", "Lessons left at your level"), value: "\(board.lessonsLeft)")
@@ -195,6 +199,7 @@ struct HonestBoardView: View {
         let course = (try? await container.courseRepository.catalog())?.levels.first { $0.level == session.selectedLevel }
         board = ProgressForecast.board(cards: cards, course: course, progress: progress)
         fading = ProgressForecast.fading(cards)
+        courses = await CourseProgress.all(level: nil, states: progress.knowledgeStates)
     }
 }
 

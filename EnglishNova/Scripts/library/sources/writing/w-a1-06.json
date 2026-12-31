@@ -109,7 +109,7 @@
    },
    {
     "test": "has tomorrow / on sunday / on monday / on tuesday / on wednesday / on thursday / on friday / on saturday / next",
-    "ar": "حددت يومًا بديلًا"
+    "ar": "اقترحت موعدًا بديلًا محددًا، ولو في اليوم نفسه"
    },
    {
     "test": "self",

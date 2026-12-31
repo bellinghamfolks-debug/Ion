@@ -4,7 +4,7 @@
 Nell: It was my brother who rang, which was in itself alarming, because Conrad regards the telephone as a device for reporting deaths. | كان أخي هو من اتصل، وهذا في حد ذاته مقلق، لأن كونراد يعد الهاتف جهازًا للإبلاغ عن الوفيات.
 Conrad: The steeple's out. | لقد ظهر البرج.
 Nell: I asked him to repeat it, although I had understood perfectly well. | طلبت منه أن يعيدها، مع أنني فهمت تمامًا.
-Conrad: Two meters of it. It's on the news. They're saying that we'll have the whole street by August if it doesn't rain. | متران منه. الخبر في الأخبار. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر.
+Conrad: Two meters of it. It's on the news. They're saying that we'll have the whole street by August if it doesn't rain. | متران منه. أذاعوا الخبر. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر.
 Nell: I should explain that I was born at the bottom of a lake. | ينبغي أن أوضح أنني ولدت في قاع بحيرة.
 Nell: It wasn't a lake at the time. It was a village called Harrow Down, with forty houses, a school and a bad-tempered goose. When I was seven, they closed the dam, and the river came up the high street at about the pace of a man looking for his keys. | لم تكن بحيرة حينها. كانت قرية اسمها هارو داون، فيها أربعون بيتًا ومدرسة وإوزة سيئة الطباع. حين كنت في السابعة أغلقوا السد، وصعد النهر الشارع الرئيسي بسرعة رجل يبحث عن مفاتيحه.
 Nell: We were given new houses on the hill, with electric light and proper drains. People came from the ministry to photograph us being grateful. | أُعطينا بيوتًا جديدة على التل، بضوء كهربائي ومجارٍ سليمة. وجاء أناس من الوزارة ليصورونا ونحن ممتنون.
@@ -60,7 +60,7 @@ Iris: No. There's only the fact that we were given the house with the garden. | 
 =Nell:ukf, Father:ukm, Iris:usf
 Nell: My father was shelling peas when we came in, and he went on shelling them. | كان أبي يقشر البازلاء حين دخلنا، وواصل تقشيرها.
 Father: You'll have been down there, then. | كنتم هناك إذن.
-Iris: We have. You can see the step. | نعم. يمكنك أن ترى العتبة.
+Iris: We have. We can see the outline of the step through the water. | نعم. يمكننا تمييز حدود العتبة من خلال الماء.
 Father: Is it cracked? | هل هي مشروخة؟
 Nell: It was such a strange thing to ask that we both looked at him. | كان سؤالًا غريبًا إلى حد أننا نظرنا إليه معًا.
 Father: Your mother dropped an iron pan on it the day that Conrad was born. I always meant to see to it. | أسقطت أمكم عليها مقلاة حديدية يوم ولد كونراد. وكنت أنوي دائمًا أن أصلحها.
@@ -102,14 +102,14 @@ Conrad: "Mr. Bell called him a coward. Mr. Ashby said that this might be so, but
 Nell: And did they vote? | وهل صوّتوا؟
 Conrad: No. They couldn't bring themselves to. Listen. "It was agreed that nobody wished to be the first to sign. Mr. Ashby then said that, in that case, somebody had better be hated, and that he would prefer it to be done quickly." | لا. لم يستطيعوا. اسمعي. «اتُّفق على أن أحدًا لا يرغب في أن يكون أول من يوقّع. فقال السيد أشبي إنه في هذه الحالة يحسن أن يُكره أحدهم، وإنه يفضل أن يتم ذلك بسرعة».
 Nell: There was a drawing of a goose in the margin. Whoever was taking the minutes had needed to look at something else for a while. | كان في الهامش رسم إوزة. لقد احتاج كاتب المحضر إلى أن ينظر إلى شيء آخر لبعض الوقت.
-Conrad: Thirty-eight people heard him say that, Nell. They knew. Every one of them knew why he'd done it. | سمعه ثمانية وثلاثون شخصًا يقول ذلك يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها.
+Conrad: Everyone in that room heard him say it, Nell. They knew. Every one of them knew why he'd done it. | سمعه كل من في القاعة يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها.
 Nell: And let us grow up without a word. | وتركونا نكبر دون كلمة.
 Conrad: What would they have said? "Your father took the blame because we asked him to, and it has been a great convenience"? | ماذا كانوا سيقولون؟ «تحمّل أبوكم اللوم لأننا طلبنا منه ذلك، وكان في هذا راحة كبيرة لنا»؟
 Nell: The archivist asked if we'd like a copy. Conrad, who photographs his own parking tickets, said that he didn't think he'd need one. | سألنا أمين الأرشيف هل نريد نسخة. فقال كونراد، الذي يصور حتى مخالفات وقوفه، إنه لا يظن أنه سيحتاج إليها.
 Nell: In the car, he sat for a long time without starting the engine. | وفي السيارة جلس طويلًا دون أن يشغل المحرك.
 ?What had the ministry made clear?|The village would be flooded in any case.|The village could refuse if it wished.|The village would be moved after a vote.|سواء وافقت القرية أم لا.
 ?Why did Ashby sign first?|so that others wouldn't have to bear the shame|because the ministry had promised him a bigger house|because he wanted to defeat Mr. Bell|«يحسن أن يُكره أحدهم».
-?What shocks Conrad most?|The neighbors had always known the truth.|The meeting had never been recorded.|His father had walked sixty kilometers.|ثمانية وثلاثون شخصًا سمعوه وسكتوا.
+?What shocks Conrad most?|The neighbors had always known the truth.|The meeting had never been recorded.|His father had walked sixty kilometers.|سمع الحاضرون كلام الأب وسكتوا عن حقيقة ما جرى.
 +in demand|مطلوب
 +withdrawn|مسحوب
 +resisted|قاوم
@@ -123,10 +123,10 @@ Iris: It's so small. I've been homesick for a mansion. | إنه صغير جدً�
 Nell: And then I heard an engine, and turned round, and there was Conrad's car coming down the old road over the dried mud, at a walking pace, with Father sitting bolt upright beside him in his funeral suit. | ثم سمعت محركًا فالتفت، فإذا بسيارة كونراد نازلة على الطريق القديم فوق الطين الجاف بسرعة المشي، وأبي جالس بجانبه منتصبًا ببدلة الجنازات.
 Nell: He wouldn't take an arm. He walked up what had been the path, stopped in front of the step, and wiped his feet. | لم يقبل أن يتكئ على ذراع. مشى على ما كان الممر، ووقف أمام العتبة، ومسح قدميه.
 Father: Cracked. I told you. | مشروخة. قلت لكم.
-Iris: Conrad telephoned me last night. He read me the minutes. | اتصل بي كونراد ليلة أمس. وقرأ لي المحضر.
+Iris: Conrad telephoned me last night. He told me what the minutes said. | اتصل بي كونراد ليلة أمس. وأخبرني بما ورد في المحضر.
 Father: He'd no business to. | لم يكن ذلك من شأنه.
-Iris: Why didn't you say? I've called you things, in my head, in two countries. You let me. | لماذا لم تقل؟ لقد وصفتك في رأسي بأوصاف في بلدين. وتركتني أفعل.
-Father: It wouldn't have been any use if I'd gone about explaining it. The whole point of a person to blame is that he keeps still. | ما كان لينفع شيء لو أنني رحت أشرحه. قيمة من يُلام كلها في أن يثبت مكانه.
+Iris: Why didn't you say? I've called you things, in my head, in two countries. You let me. | لماذا لم تقل شيئًا؟ شتمتك في سرّي وأنا أعيش في بلدين مختلفين، وتركتني أفعل ذلك.
+Father: It wouldn't have been any use if I'd gone about explaining it. The whole point of a person to blame is that he keeps still. | ما كان لينفع شيء لو أنني رحت أشرحه. فمن يقبل أن يتحمّل اللوم عليه أن يصمت.
 Nell: People had begun to gather. Not the visitors, who had the decency to stay by the well, but the others, from the hill. The young ones had brought chairs for the old ones. | بدأ الناس يتجمعون. لا الزوار، فقد كان عندهم من الذوق ما أبقاهم عند البئر، بل الآخرون من التل. وأحضر الشباب كراسي للكبار.
 Nell: Old Mrs. Bell came right up to the wall. She must have been ninety. She looked at the place where our front door had been, and she knocked on the air. | تقدمت السيدة بيل العجوز حتى الجدار. لا بد أنها في التسعين. نظرت إلى المكان الذي كان فيه باب بيتنا وطرقت الهواء.
 Mrs. Bell: Thomas Ashby. My husband called you a coward. | توماس أشبي. لقد وصفك زوجي بالجبان.
@@ -152,7 +152,7 @@ Conrad: It'll be over the step by Tuesday. | سيغطي الماء العتبة 
 Nell: Iris had changed her flight twice. She'd stopped wearing perfume at some point, and she'd learned to shell peas without looking. | كانت آيريس قد غيرت موعد رحلتها مرتين. وكفت في وقت ما عن وضع العطر، وتعلمت أن تقشر البازلاء دون أن تنظر.
 Iris: He wants to go down once more. He won't say why. He's got something wrapped in newspaper. | يريد أن ينزل مرة أخيرة. ولا يقول لماذا. ومعه شيء ملفوف بورق الجرائد.
 Nell: It was a trowel, and a tin of cement. | كان مسطرينًا وعلبة إسمنت.
-Nell: So there we were, three people drawing their pensions, or near enough, holding umbrellas over an old man on his knees in the mud, while he mended a doorstep that would be under water by the end of the week. | وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء قبل نهاية الأسبوع.
+Nell: So there we were, three people drawing their pensions, or near enough, holding umbrellas over an old man on his knees in the mud, while he mended a doorstep that would be under water by the end of the week. | وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء بحلول نهاية الأسبوع.
 Conrad: It won't have time to set, Father. | لن يجد وقتًا ليجف يا أبي.
 Father: It sets under water. That's the beauty of it. Didn't they teach you anything? | إنه يتصلب تحت الماء. وهذا أجمل ما فيه. ألم يعلموكم شيئًا؟
 Nell: He smoothed it with his thumb. Then he looked at it for a while, with his head on one side, and scratched something into the corner with a nail. | سوّاه بإبهامه. ثم نظر إليه مدة ورأسه مائل، وخدش شيئًا في الزاوية بمسمار.

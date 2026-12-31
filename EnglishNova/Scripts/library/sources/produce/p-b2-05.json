@@ -68,7 +68,9 @@
     "ask": "ترجم: كلما أسرعنا في إخبارهم كان أفضل.",
     "given": "",
     "answers": [
-     "The sooner we tell them, the better."
+     "The sooner we tell them, the better.",
+     "The earlier we tell them, the better.",
+     "The sooner we let them know, the better."
     ],
     "why": "تركيب the … the."
    },
@@ -161,7 +163,7 @@
    },
    {
     "kind": "re",
-    "ask": "حولها من عذر إلى خطة: قبل ظهر الغد",
+    "ask": "حولها من عذر إلى خطة: بحلول ظهر الغد",
     "given": "I was too busy to finish it.",
     "answers": [
      "I'll finish it by noon tomorrow.",

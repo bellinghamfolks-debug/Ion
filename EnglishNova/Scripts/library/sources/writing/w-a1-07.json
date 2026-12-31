@@ -41,7 +41,7 @@
   "produce": [
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة see",
+    "ask": "أكمل بماضي see",
     "given": "We ____ a fox near the river.",
     "answers": [
      "saw"

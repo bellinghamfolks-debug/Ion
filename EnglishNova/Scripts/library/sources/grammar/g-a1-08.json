@@ -58,9 +58,9 @@
     "whyAr": "المالك سارة، فنقول her."
    },
    {
-    "wrong": "The car of Ali is new.",
+    "wrong": "Ali car is new.",
     "right": "Ali's car is new.",
-    "whyAr": "مع الأشخاص نستعمل 's."
+    "whyAr": "ضع علامة الملكية بعد اسم علي."
    },
    {
     "wrong": "It's you're bag.",
@@ -191,7 +191,9 @@
      "Is this bag yours?",
      "Is this your bag?",
      "Is it yours?",
-     "Is this yours?"
+     "Is this yours?",
+     "Is that your bag?",
+     "Is the bag yours?"
     ],
     "why": "yours بلا اسم، وyour قبل الاسم."
    },
@@ -207,8 +209,8 @@
   ],
   "later": [
    {
-    "kind": "fix",
-    "ask": "صحح الجملة",
+    "kind": "re",
+    "ask": "أعد كتابتها بصيغة الملكية القصيرة: اسم Omar وبعده 's",
     "given": "This is the house of my friend Omar.",
     "answers": [
      "This is my friend Omar's house."

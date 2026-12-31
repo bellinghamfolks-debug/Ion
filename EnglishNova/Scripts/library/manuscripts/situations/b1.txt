@@ -122,7 +122,7 @@ A: I understand. I won't say that. I'm going to do it while you're on the phone.
 C: Oh. All right. | آه. حسنًا.
 A: Done. You'll have a message with a number in a moment. Has it arrived? | تم. ستصلك رسالة برقم بعد لحظة. هل وصلت؟
 C: Yes, just now. It says two working days. | نعم، الآن. تقول يومي عمل.
-A: If it isn't there by Wednesday, use that number and ask for me. My name is Desmond. | إن لم يصل قبل الأربعاء فاستعملي هذا الرقم واطلبيني. اسمي ديزموند.
+A: If it isn't there by Wednesday, use that number and ask for me. My name is Desmond. | إن لم يصل بحلول الأربعاء فاستعملي هذا الرقم واطلبيني. اسمي ديزموند.
 ?Why did the refund take so long?|The coat went to the wrong place|The order number was wrong|The coat arrived late|أُرسل إلى قسم التنظيف.
 ?Why doesn't Desmond say "Leave it with me"?|That promise was broken before|It is against the rules|He is going on vacation|قيلت لها ولم يحدث شيء.
 ?How does he win her trust?|He acts at once and gives proof|He offers her another coat|He blames his colleague|أنجزه وأرسل رقمًا.
@@ -189,7 +189,7 @@ O: Oh! That's loud. | آه! هذا عالٍ.
 V: Imagine that next to your ears with every bite. Dogs hear far more than we do. | تخيل هذا بجانب أذنيك مع كل لقمة. الكلاب تسمع أكثر منا بكثير.
 O: So he's not ill? | إذن ليس مريضًا؟
 V: His teeth and his stomach seem fine. Go back to the old bowl tonight. | أسنانه ومعدته تبدو سليمة. ارجع إلى الوعاء القديم الليلة.
-V: If he isn't eating by tomorrow evening, bring him back, and we'll look again. | إن لم يأكل قبل مساء الغد فأحضره وسنفحصه مرة أخرى.
+V: If he isn't eating by tomorrow evening, bring him back, and we'll look again. | إن لم يأكل بحلول مساء الغد فأحضره وسنفحصه مرة أخرى.
 ?What was probably wrong?|The noise of the new bowl|The taste of the new dog food|A pain in his teeth|البطاقة تطرق المعدن.
 ?How did the vet explain her idea?|She let the owner hear it|She drew a picture|She read from a book|نقرت البطاقة على الصينية.
 ?Why was "he still wants to go for walks" a good sign?|A very sick dog usually won't|He can find food outside|He likes the owner|الكلب المريض جدًا لا يريد الخروج.

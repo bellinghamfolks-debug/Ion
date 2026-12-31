@@ -70,7 +70,7 @@
   ],
   "quiz": [
    {
-    "q": "If they had checked the weather, they ____ the boat out.",
+    "q": "If they had checked the weather, they ____ the boat out yesterday.",
     "choices": [
      "wouldn't have taken",
      "wouldn't take",
@@ -162,7 +162,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة tell",
+    "ask": "أكمل للوم بـ should وصيغة tell. اكتب الكلمتين الناقصتين",
     "given": "You ____ have ____ me earlier. I could have helped.",
     "answers": [
      "should told"
@@ -211,7 +211,8 @@
      "What would you have done in my place?",
      "What would you have done if you had been me?",
      "What would you have done if you'd been me?",
-     "What would you have done if you were me?"
+     "What would you have done if you were me?",
+     "What would you have done in my shoes?"
     ],
     "why": "would have done للماضي."
    }

@@ -108,8 +108,7 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "That's ____ I was going to say!",
     "answers": [
-     "what",
-     "exactly what"
+     "what"
     ],
     "why": "الشيء الذي."
    },

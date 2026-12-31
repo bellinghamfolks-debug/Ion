@@ -121,7 +121,10 @@
      "I'll carry those for you.",
      "I'll carry them for you.",
      "I'll help you with those.",
-     "I'll help you with that."
+     "I'll help you with that.",
+     "Can I help you with those?",
+     "Let me help you.",
+     "I'll help you carry those bags."
     ],
     "why": "عرض مساعدة بـ I'll."
    },
@@ -174,7 +177,9 @@
      "I'll have the fish, please.",
      "I'll have the fish.",
      "I'll take the fish, please.",
-     "I'll take the fish."
+     "I'll take the fish.",
+     "I'd like the fish, please.",
+     "I'll order the fish, please."
     ],
     "why": "نستعمل I'll have عند الطلب."
    },
@@ -219,7 +224,10 @@
      "I'll pay.",
      "I'll pay for you.",
      "I'll pay this time.",
-     "Don't worry, I'll pay."
+     "Don't worry, I'll pay.",
+     "I'll cover it.",
+     "Let me pay.",
+     "I'll pay for it."
     ],
     "why": "عرض لحظة الكلام."
    },

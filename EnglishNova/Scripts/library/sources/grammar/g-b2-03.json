@@ -167,7 +167,7 @@
    {
     "kind": "fill",
     "ask": "أكمل بكلمة واحدة",
-    "given": "He ____ be her father! He's only twenty.",
+    "given": "He ____ be her father! She's thirty, and he's only twenty.",
     "answers": [
      "can't",
      "cannot"
@@ -183,7 +183,10 @@
      "It must be the pizza.",
      "That must be the pizza guy.",
      "That must be our pizza.",
-     "That must be my pizza."
+     "That must be my pizza.",
+     "That must be the delivery driver.",
+     "That must be the pizza delivery guy.",
+     "It must be our pizza."
     ],
     "why": "استنتاج قوي."
    },
@@ -232,7 +235,9 @@
     "answers": [
      "He might have forgotten the appointment.",
      "He may have forgotten the appointment.",
-     "He could have forgotten the appointment."
+     "He could have forgotten the appointment.",
+     "Maybe he forgot the appointment.",
+     "Perhaps he forgot about the appointment."
     ],
     "why": "احتمال في الماضي."
    }

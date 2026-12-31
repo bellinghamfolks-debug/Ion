@@ -70,13 +70,13 @@
   ],
   "quiz": [
    {
-    "q": "\"My brother, who lives in Oslo, is a chef.\" How many brothers are suggested?",
+    "q": "\"My brother, who lives in Oslo, is a chef.\" What does the clause about Oslo do?",
     "choices": [
-     "one",
-     "at least two",
-     "none"
+     "It adds information about a brother the listener can identify.",
+     "It tells us where the speaker works.",
+     "It tells us exactly how many brothers the speaker has."
     ],
-    "answer": "one",
+    "answer": "It adds information about a brother the listener can identify.",
     "why": "معلومة إضافية عن أخ معروف."
    },
    {
@@ -182,7 +182,7 @@
    },
    {
     "kind": "pt",
-    "ask": "أضف الفاصلتين اللازمتين",
+    "ask": "أضف فاصلتين لعزل المعلومة الإضافية عن الدكتور سالم",
     "given": "Dr. Salem who treated my father is moving to London.",
     "answers": [
      "Dr. Salem, who treated my father, is moving to London."
@@ -211,7 +211,7 @@
    },
    {
     "kind": "fix",
-    "ask": "صحح الجملة",
+    "ask": "صحح الربط بـ both of whom",
     "given": "I met her parents, both of them are teachers.",
     "answers": [
      "I met her parents, both of whom are teachers."
@@ -230,7 +230,7 @@
    },
    {
     "kind": "pt",
-    "ask": "أضف الفاصلة اللازمة",
+    "ask": "ضع فاصلة ليصير المعنى: سكوتها هو الغريب",
     "given": "She said nothing which was strange.",
     "answers": [
      "She said nothing, which was strange."

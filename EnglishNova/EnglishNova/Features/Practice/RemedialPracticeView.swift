@@ -62,7 +62,7 @@ struct RemedialPracticeView: View {
                         .font(.title2.bold())
                         .accessibilityAddTraits(.isHeader)
                     if let prompt = current.promptEn, !prompt.isEmpty {
-                        Text(prompt).font(.title3).environment(\.layoutDirection, .leftToRight)
+                        SpokenEnglish(prompt).font(.title3)
                     }
                     ExerciseRenderer(exercise: current, selectedAnswer: $selectedAnswer, arrangedTokens: $arrangedTokens)
                     if answered { feedback }
@@ -92,6 +92,10 @@ struct RemedialPracticeView: View {
             if !lastWasCorrect {
                 Text(LE("الإجابة الصحيحة", "Correct answer")).font(.caption.bold()).foregroundStyle(.secondary)
                 Text(current.displayAnswer).font(.headline).environment(\.layoutDirection, .leftToRight)
+                // A translation or a reply can be right in more ways than any list holds.
+                if let kind = items[index].written?.kind, [.tr, .say].contains(kind) {
+                    Button(LE("جوابي بالمعنى نفسه", "Mine means the same")) { acceptOwn() }.buttonStyle(.bordered)
+                }
             }
             if !current.explanationAr.isEmpty, current.type != .matchPairs {
                 Text(current.display(current.explanationAr))
@@ -122,14 +126,14 @@ struct RemedialPracticeView: View {
         async let memoryValue = container.learningMemoryRepository.snapshot()
         let catalog = try? await container.courseRepository.catalog()
         let memory = await memoryValue
-        items = RemedialPracticeEngine.items(mistakes: memory.mistakes, catalog: catalog)
+        items = RemedialPracticeEngine.items(mistakes: memory.mistakes, catalog: catalog, written: await LibraryStore.shared.writtenTasks())
         startedAt = .now
         isLoading = false
     }
 
     private func check() {
         let response = current.type == .arrangeWords ? arrangedTokens.joined(separator: " ") : selectedAnswer
-        lastWasCorrect = current.isCorrect(response)
+        lastWasCorrect = items[index].isCorrect(response)
         answered = true
         FeedbackSoundEngine.shared.play(lastWasCorrect ? .correct : .incorrect)
         AccessibilityNotification.Announcement(
@@ -142,6 +146,14 @@ struct RemedialPracticeView: View {
             await container.progressRepository.recordSkill(item.exercise.type.practicedSkill, correct: correct, at: .now)
             if correct { await container.learningMemoryRepository.markMistakeResolved(id: item.mistakeID, resolved: true) }
         }
+    }
+
+    private func acceptOwn() {
+        lastWasCorrect = true
+        resolvedCount += 1
+        let id = items[index].mistakeID
+        AccessibilityNotification.Announcement(LE("حُسبت صحيحة", "Counted as right")).post()
+        Task { await container.learningMemoryRepository.markMistakeResolved(id: id, resolved: true) }
     }
 
     private func next() {

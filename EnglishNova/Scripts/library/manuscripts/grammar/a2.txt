@@ -14,7 +14,7 @@ E: It was cold, so we stayed inside. | كان الجو باردًا فبقينا
 !Yesterday I am sick.|Yesterday I was sick.|كلمة yesterday تحتاج إلى الماضي.
 !Did you were tired?|Were you tired?|لا نستعمل did مع were.
 !I born in 1990.|I was born in 1990.|لا بد من was قبل born.
-?The streets ____ empty this morning.|were|was|are|جمع في وقت مضى.
+?The streets ____ empty yesterday morning.|were|was|are|جمع في وقت مضى.
 ?"____ the movie good?" "No, it was too long."|Was|Did|Were|فيلم واحد وصفة بعده.
 ?We ____ late, but the doctor waited for us.|were|was|did|مع we نستعمل were.
 >tr|ترجم: كنت متعبًا أمس.||I was tired yesterday. / Yesterday I was tired.|ماضي am هو was.
@@ -25,11 +25,11 @@ E: It was cold, so we stayed inside. | كان الجو باردًا فبقينا
 >say|سألك شخص: Where were you born? قل إنك ولدت في مسقط||I was born in Muscat. / In Muscat.|was born ثابتة.
 >tr|ترجم: لماذا كنت حزينًا؟||Why were you sad?|كلمة السؤال ثم were.
 >fix|صحح الجملة|We was at the same school.|We were at the same school.|مع we نستعمل were.
->fill|أكمل بكلمة واحدة|It ____ my fault. I'm sorry.|was|شيء مفرد مضى.
+>fill|أكمل بماضي be|It ____ my fault. I'm sorry.|was|شيء مفرد مضى.
 >tr|ترجم: لم يكن أحد في المكتب. ابدأ بـ There||There was nobody in the office. / There was no one in the office. / There wasn't anybody in the office. / There wasn't anyone in the office.|كلمة nobody تحمل معنى النفي.
 <re|انقلها إلى الماضي وابدأ بـ Yesterday|I am at the dentist's.|Yesterday I was at the dentist's. / Yesterday, I was at the dentist's.|ماضي am هو was.
 <fix|صحح السؤال|Why you were angry?|Why were you angry?|يتقدم were على الفاعل.
-<tr|ترجم: كان الشاي ساخنًا جدًا.||The tea was very hot.|شيء مفرد.
+<tr|ترجم: كان الشاي ساخنًا جدًا.||The tea was very hot. / The tea was really hot.|شيء مفرد.
 <fill|أكمل بكلمة واحدة|Your friends ____ very kind to me last night.|were|جمع.
 @g-a2-02|A2|Regular past: worked, stopped, tried|الماضي المنتظم بـ ed
 P: أغلب الأفعال تأخذ ed في الماضي، مع كل الأشخاص بلا استثناء: I worked, she worked.
@@ -56,10 +56,10 @@ E: They moved to a new house last month. | انتقلوا إلى بيت جديد
 >fill|اكتب ماضي cry|The little girl ____ all night.|cried|تصير y ied.
 >fix|صحح الجملة|They arrive late last night.|They arrived late last night.|last night وقت مضى.
 >tr|ترجم: انتهى الدرس قبل ساعة.||The lesson ended an hour ago. / The class ended an hour ago. / The lesson finished an hour ago. / The class finished an hour ago.|كلمة ago تأتي بعد المدة.
->say|سألك زميل: What did you do last night? قل إنك شاهدت فيلمًا||I watched a movie. / I watched a film.|ماضٍ منتظم.
+>say|سألك زميل: What did you do last night? قل إنك شاهدت فيلمًا||I watched a movie. / I watched a film. / I saw a movie. / I watched a movie last night.|ماضٍ منتظم.
 >fix|صحح الجملة|I was enjoyed the party.|I enjoyed the party.|احذف was.
 >re|غيّر now إلى last year وما يلزم|She lives in Beirut now.|She lived in Beirut last year.|الفعل ينتهي بـ e فنضيف d.
->tr|ترجم: لعب الأولاد كرة القدم.||The boys played football. / The boys played soccer. / The children played football. / The kids played football.|قبل y حرف متحرك، فلا تتغير.
+>tr|ترجم: لعب الأولاد كرة القدم.||The boys played football. / The boys played soccer. / The children played football. / The kids played football. / The kids played soccer. / The children played soccer.|قبل y حرف متحرك، فلا تتغير.
 <re|انقلها إلى الماضي وابدأ بـ Last night|He cooks dinner for us.|Last night he cooked dinner for us. / Last night, he cooked dinner for us.|ماضٍ منتظم مع كل الأشخاص.
 <fill|اكتب ماضي drop|I ____ my phone in the water.|dropped|يتكرر حرف p.
 <fix|صحح الجملة|My uncle visit us two days ago.|My uncle visited us two days ago.|كلمة ago تدل على الماضي.
@@ -89,7 +89,7 @@ E: The tickets cost fifty dollars. | كلفت التذاكر خمسين دولا
 >fix|صحح الجملة|She buyed a new bag.|She bought a new bag.|ماضي buy هو bought.
 >tr|ترجم: نسيت اسمه.||I forgot his name.|ماضي forget هو forgot.
 >fill|اكتب ماضي drink|We ____ tea and talked for hours.|drank|تتغير الحركة إلى a.
->say|سألك صديق: How did you come? قل إنك أخذت سيارة أجرة||I took a taxi. / I took a cab.|ماضي take هو took.
+>say|سألك صديق: How did you come? قل إنك أخذت سيارة أجرة||I took a taxi. / I took a cab. / I came by taxi. / I came by cab. / I took a taxi here.|ماضي take هو took.
 >re|غيّر every day إلى yesterday وما يلزم|My father reads the paper every day.|My father read the paper yesterday.|الكتابة نفسها، وتُنطق read في الماضي مثل اللون الأحمر red.
 >fix|صحح الجملة|They was come at midnight.|They came at midnight.|احذف was واستعمل ماضي come.
 >tr|ترجم: وجدت مفاتيحي تحت السرير.||I found my keys under the bed.|ماضي find هو found.
@@ -112,7 +112,7 @@ E: They didn't have a map. | لم تكن معهم خريطة.
 E: Who told you that? | من أخبرك بذلك؟
 !Did you went home?|Did you go home?|ذهب الماضي إلى did.
 !I didn't saw him.|I didn't see him.|بعد didn't الفعل في أصله.
-!Who did call me?|Who called me?|السؤال عن الفاعل لا يحتاج إلى did.
+!Who did called me?|Who called me?|في السؤال المحايد عن الفاعل لا نحتاج إلى did. وقد تأتي للتوكيد مع أصل الفعل.
 ?Where ____ your shoes?|did you buy|did you bought|you bought|بعد did الفعل الأصلي.
 ?She ____ to my message.|didn't reply|didn't replied|wasn't reply|بعد didn't الفعل الأصلي.
 ?Which question asks about the person who did it?|Who broke the window?|Who did you break?|What did he break?|سؤال عن الفاعل بلا did.
@@ -124,12 +124,12 @@ E: Who told you that? | من أخبرك بذلك؟
 >fix|صحح السؤال|When you arrived?|When did you arrive?|السؤال يحتاج إلى did.
 >re|اسأل عن الكلمة الأخيرة وابدأ بـ Where|They went to Oman.|Where did they go?|يعود went إلى go.
 >re|اسأل عن الفاعل وابدأ بـ Who|Sami made the coffee.|Who made the coffee?|لا did عند السؤال عن الفاعل.
->say|عاد صديقك من السفر. اسأله هل استمتع برحلته||Did you enjoy your trip? / Did you enjoy the trip? / Did you have a good trip? / Did you have a nice trip?|سؤال بـ did.
->fill|أكمل بكلمتين|I ____ any bread because the bakery was closed.|didn't buy / didn't get / didn't have|نفي في الماضي ثم الفعل الأصلي.
+>say|عاد صديقك من السفر. اسأله هل استمتع برحلته||Did you enjoy your trip? / Did you enjoy the trip? / Did you have a good trip? / Did you have a nice trip? / Did you have fun on your trip?|سؤال بـ did.
+>fill|أكمل بكلمتين|I ____ any bread because the bakery was closed.|didn't buy / didn't get / didn't have / couldn't buy / couldn't get|نفي في الماضي ثم الفعل الأصلي.
 <re|حولها إلى سؤال|She spoke to the manager.|Did she speak to the manager?|يعود spoke إلى speak.
 <fix|صحح الجملة|We didn't knew the answer.|We didn't know the answer.|بعد didn't الفعل الأصلي.
-<tr|ترجم: متى بدأ الفيلم؟||When did the movie start? / When did the film start? / What time did the movie start? / When did the movie begin?|بعد did الفعل الأصلي.
-<re|اسأل عن الفاعل وابدأ بـ Who|Your sister called me.|Who called you?|لا did، وتتغير me إلى you.
+<tr|ترجم: متى بدأ الفيلم؟||When did the movie start? / When did the film start? / What time did the movie start? / When did the movie begin? / When did the film begin? / What time did the film start?|بعد did الفعل الأصلي.
+<re|قال لك صديقك هذه الجملة. اسأله من اتصل به، وابدأ بـ Who|Your sister called me.|Who called you?|لا did، وتتغير me إلى you.
 @g-a2-05|A2|Going to: plans and signs|سوف: be going to
 P: نستعمل be going to لأمرين: خطة قررتها قبل الكلام، وشيء ترى علاماته الآن.
 P: لا تنسَ am أو is أو are. وفي الكلام السريع تُسمع gonna، لكنها لا تُكتب في رسالة رسمية.
@@ -149,18 +149,18 @@ E: They're going to open a new branch. | سيفتحون فرعًا جديدًا.
 ?The bottle is too close to the edge. It ____.|is going to fall|going to fall|goes to fall|علامة حاضرة على ما سيحدث.
 ?____ to sell the car?|Are they going|Do they going|They are going|السؤال بـ are.
 ?"I'm not going to eat there again." What does it mean?|The speaker has decided.|The speaker is eating now.|The speaker eats there often.|خطة قررها المتكلم.
->tr|ترجم: سأتعلم الطبخ هذا الصيف.||I'm going to learn to cook this summer. / I'm going to learn how to cook this summer. / I'm going to learn cooking this summer. / This summer I'm going to learn to cook.|خطة مقررة.
+>tr|ترجم باستعمال be going to: سأتعلم الطبخ هذا الصيف.||I'm going to learn to cook this summer. / I'm going to learn how to cook this summer. / I'm going to learn cooking this summer. / This summer I'm going to learn to cook. / This summer I'm going to learn how to cook.|خطة مقررة.
 >re|حولها إلى سؤال|They are going to move to Dubai.|Are they going to move to Dubai?|يتقدم are.
 >re|حولها إلى نفي|He is going to accept the job.|He isn't going to accept the job. / He's not going to accept the job. / He is not going to accept the job.|النفي بعد is.
 >fix|صحح الجملة|We going to be late!|We're going to be late! / We are going to be late!|لا بد من are.
 >re|غيّر yesterday إلى tomorrow بصيغة going to|I cleaned the garage yesterday.|I'm going to clean the garage tomorrow. / I am going to clean the garage tomorrow.|خطة لوقت قادم.
 >say|سألك زميل: What are you going to do this weekend? قل إنك سترتاح في البيت||I'm going to rest at home. / I'm going to relax at home. / I'm going to stay home and rest. / I'm going to stay at home and rest.|خطة.
->tr|ترجم: ماذا ستشتري؟||What are you going to buy?|كلمة السؤال ثم are.
+>tr|ترجم: ماذا ستشتري؟||What are you going to buy? / What will you buy?|كلمة السؤال ثم are.
 >fix|صحح الجملة|It's going to raining.|It's going to rain.|الفعل بعد to بلا ing.
->fill|أكمل بكلمتين|Hurry! The train ____ to leave.|is going|علامة حاضرة.
->tr|ترجم: لن أبيع بيتي.||I'm not going to sell my house. / I am not going to sell my house.|قرار.
+>fill|أكمل بكلمتين|Hurry! The train ____ to leave.|is going / is about|علامة حاضرة.
+>tr|ترجم: لن أبيع بيتي.||I'm not going to sell my house. / I am not going to sell my house. / I won't sell my house. / I won't sell my home.|قرار.
 <fix|صحح السؤال|What you are going to wear?|What are you going to wear?|يتقدم are على الفاعل.
-<tr|ترجم: ستنجب أختي طفلًا في مايو.||My sister is going to have a baby in May. / My sister's going to have a baby in May.|حدث منتظر، والعبارة have a baby.
+<tr|ترجم: ستنجب أختي طفلًا في مايو.||My sister is going to have a baby in May. / My sister's going to have a baby in May. / My sister is having a baby in May. / My sister will have a baby in May.|حدث منتظر، والعبارة have a baby.
 <re|حولها إلى سؤال|She is going to tell him.|Is she going to tell him?|يتقدم is.
 <fill|أكمل بكلمة واحدة|I'm ____ going to argue with you. Do what you like.|not|نفي الخطة.
 @g-a2-06|A2|Will: decisions, promises, offers|سوف: will
@@ -183,16 +183,16 @@ E: We'll be there by six. | سنكون هناك بحلول السادسة.
 ?I promise I ____ late again.|won't be|don't be|will be not|وعد بعدم الفعل.
 ?The car ____ start. What can we do?|won't|isn't|wasn't|رفض أو تعطل.
 >tr|ترجم: سأتصل بك لاحقًا.||I'll call you later. / I will call you later.|وعد.
->say|جارتك تحمل حقائب ثقيلة. اعرض أن تساعدها||I'll help you. / I'll carry that for you. / I'll carry those for you. / I'll carry them for you. / I'll help you with those. / I'll help you with that.|عرض مساعدة بـ I'll.
+>say|جارتك تحمل حقائب ثقيلة. اعرض أن تساعدها||I'll help you. / I'll carry that for you. / I'll carry those for you. / I'll carry them for you. / I'll help you with those. / I'll help you with that. / Can I help you with those? / Let me help you. / I'll help you carry those bags.|عرض مساعدة بـ I'll.
 >fix|صحح الجملة|He will comes tomorrow.|He will come tomorrow. / He'll come tomorrow.|الفعل بلا s بعد will.
 >re|حولها إلى نفي|They will agree.|They won't agree. / They will not agree.|نفي will هو won't.
 >tr|ترجم: أظن أنه سينجح.||I think he will succeed. / I think he'll succeed. / I think he will pass. / I think he'll pass.|توقع بعد I think.
 >fill|أكمل بكلمة واحدة|I'm sorry. It ____ happen again.|won't|وعد بعدم التكرار.
->say|في المطعم قررت الآن أن تطلب السمك. قلها للنادل||I'll have the fish, please. / I'll have the fish. / I'll take the fish, please. / I'll take the fish.|نستعمل I'll have عند الطلب.
+>say|في المطعم قررت الآن أن تطلب السمك. قلها للنادل||I'll have the fish, please. / I'll have the fish. / I'll take the fish, please. / I'll take the fish. / I'd like the fish, please. / I'll order the fish, please.|نستعمل I'll have عند الطلب.
 >re|حولها إلى سؤال|You will be at home tonight.|Will you be at home tonight?|يتقدم will.
 >fix|صحح الجملة|I think it will rains.|I think it will rain. / I think it'll rain.|الفعل في أصله.
 >tr|ترجم: لن أنسى هذا اليوم.||I won't forget this day. / I will not forget this day. / I'll never forget this day. / I will never forget this day.|نفي في المستقبل.
-<say|نسي صديقك محفظته. اعرض أن تدفع أنت||I'll pay. / I'll pay for you. / I'll pay this time. / Don't worry, I'll pay.|عرض لحظة الكلام.
+<say|نسي صديقك محفظته. اعرض أن تدفع أنت||I'll pay. / I'll pay for you. / I'll pay this time. / Don't worry, I'll pay. / I'll cover it. / Let me pay. / I'll pay for it.|عرض لحظة الكلام.
 <fix|صحح الجملة|She won't to eat.|She won't eat.|لا to بعد won't.
 <tr|ترجم: هل ستكون هناك؟||Will you be there?|سؤال بـ will.
 <fill|أكمل بكلمة واحدة مختصرة|Leave the dishes. ____ wash them.|I'll|عرض مساعدة.
@@ -217,21 +217,21 @@ E: Nobody knows his real name. | لا أحد يعرف اسمه الحقيقي.
 ?She didn't say ____.|anything|nothing|something|النفي موجود في didn't.
 >tr|ترجم: ليس عندي أي أصدقاء هنا.||I don't have any friends here. / I have no friends here.|any مع النفي، أو no وحدها.
 >re|أعد كتابتها بكلمة no|There isn't any time.|There is no time. / There's no time.|تحل no محل isn't any.
->fix|صحح الجملة|I didn't see nobody.|I didn't see anybody. / I didn't see anyone. / I saw nobody.|نفي واحد فقط.
+>fix|صحح الجملة|I didn't see nobody.|I didn't see anybody. / I didn't see anyone. / I saw nobody. / I saw no one.|نفي واحد فقط.
 >tr|ترجم: هل تريد شيئًا؟ عرض على ضيف||Do you want something? / Would you like something? / Do you want anything? / Would you like anything?|something ألطف في العرض.
 >re|حولها إلى نفي|I bought some fruit.|I didn't buy any fruit. / I bought no fruit. / I did not buy any fruit.|تتحول some إلى any.
 >re|حولها إلى سؤال عام|They have some free rooms.|Do they have any free rooms?|تتحول some إلى any.
 >fill|أكمل بكلمة واحدة|The fridge is empty. There's ____ in it.|nothing|معنى النفي داخل nothing.
 >say|أمام ضيفك طبق تمر. اعرض عليه||Would you like some dates? / Do you want some dates? / Have some dates. / Please have some dates.|some في العرض.
 >fix|صحح الجملة|There aren't some chairs.|There aren't any chairs. / There are no chairs.|مع النفي any.
->fill|أكمل بكلمة واحدة|Is there ____ sugar in this tea?|any|سؤال عام.
+>fill|أكمل بـ some أو any في سؤال محايد|Is there ____ sugar in this tea?|any|سؤال عام.
 <re|أعد كتابتها بكلمة no|We don't have any news.|We have no news.|نحذف don't مع no.
 <tr|ترجم: لم آكل شيئًا اليوم.||I didn't eat anything today. / I haven't eaten anything today. / I ate nothing today.|anything مع النفي.
-<fix|صحح الجملة|Nobody didn't help me.|Nobody helped me.|كلمة nobody نفي كامل.
+<fix|صحح الجملة|Nobody didn't help me.|Nobody helped me. / No one helped me.|كلمة nobody نفي كامل.
 <fill|أكمل بكلمة واحدة|I'm thirsty. Can I have ____ juice?|some|طلب.
 @g-a2-08|A2|How much, how many, a little, a few|كم؟ القليل والكثير
 P: قبل أن تختار الكلمة اسأل: هل أستطيع أن أعد هذا الشيء؟ نعم: many وa few. لا: much وa little.
-P: في الإثبات يفضّل المتكلمون a lot of مع الاثنين. وانتبه: a few تعني «بعض، وهذا يكفي»، أما few وحدها فتعني «قليل جدًا».
+P: يشيع a lot of في الإثبات مع النوعين. تعني a few «بضعة» وتبرز وجود بعض الشيء، أما few فتبرز قلّته. والسياق يحدد هل يكفي.
 F: How many + جمع|How many people?
 F: How much + ما لا يُعد|How much time?
 F: a few + جمع|a few minutes
@@ -247,23 +247,23 @@ E: She drinks a lot of water. | تشرب ماءً كثيرًا.
 !He has much friends.|He has a lot of friends.|الأصدقاء يُعدون، وفي الإثبات a lot of.
 ?How ____ sugar do you take?|much|many|few|السكر لا يُعد.
 ?Wait ____ minutes, please.|a few|a little|much|الدقائق تُعد.
-?"Few people came to the show." The show was ____.|nearly empty|full|canceled|كلمة few بلا a تعني عددًا قليلًا جدًا.
+?"Few people came to the show." The theater was ____.|nearly empty|full|canceled|كلمة few بلا a تعني عددًا قليلًا جدًا.
 >tr|ترجم: كم مرة تسافر في السنة؟ ابدأ بـ How many||How many times do you travel a year? / How many times a year do you travel? / How many times do you travel in a year?|المرات تُعد.
 >tr|ترجم: كم من الوقت عندنا؟||How much time do we have? / How much time have we got?|الوقت لا يُعد.
 >re|اسأل عن العدد وابدأ بـ How many|There are ten rooms in the hotel.|How many rooms are there in the hotel? / How many rooms are in the hotel?|الغرف تُعد.
 >fix|صحح السؤال|How many money do you need?|How much money do you need?|النقود لا تُعد في الإنجليزية.
 >fill|أكمل: few أو little|I speak a ____ English.|little|اللغة لا تُعد.
 >fill|أكمل: few أو little|I have a ____ questions for you.|few|الأسئلة تُعد.
->say|تريد أن تعرف سعر هذا القميص. اسأل||How much is this shirt? / How much is the shirt? / How much does this shirt cost? / How much is it?|السعر دائمًا بـ how much.
+>say|تريد أن تعرف سعر هذا القميص. اسأل||How much is this shirt? / How much is the shirt? / How much does this shirt cost? / How much is it? / How much does the shirt cost? / What's the price of this shirt?|أشهر سؤال عن السعر: How much is…?
 >re|أعد كتابتها بـ a lot of بدل many|Many tourists visit this island.|A lot of tourists visit this island.|كلا التعبيرين صحيح مع الجمع.
->fix|صحح الجملة|There isn't many space here.|There isn't much space here.|المساحة لا تُعد هنا.
+>fix|صحح الجملة|There isn't many space here.|There isn't much space here. / There isn't a lot of space here.|المساحة لا تُعد هنا.
 >tr|ترجم: ليس معي مال كثير.||I don't have much money. / I don't have a lot of money. / I haven't got much money.|مع النفي much.
 <fill|أكمل بكلمة واحدة|How ____ eggs do you need for the cake?|many|البيض يُعد.
 <fix|صحح الجملة|Can you give me a few help?|Can you give me a little help? / Can you give me some help?|كلمة help لا تُعد.
-<tr|ترجم: بقيت بضعة أيام فقط. ابدأ بـ There||There are only a few days left. / There's only a few days left.|الأيام تُعد، وleft تعني المتبقي.
-<re|اسأل عن الكمية وابدأ بـ How much|You drink two liters of water a day.|How much water do you drink a day? / How much water do you drink?|الماء لا يُعد.
+<tr|ترجم: بقيت بضعة أيام فقط. ابدأ بـ There||There are only a few days left. / There are just a few days left.|الأيام تُعد، وleft تعني المتبقي.
+<re|اسأل عن الكمية وابدأ بـ How much|You drink two liters of water a day.|How much water do you drink a day? / How much water do you drink? / How much water do you drink each day? / How much water do you drink per day?|الماء لا يُعد.
 @g-a2-09|A2|Bigger, more expensive, better|المقارنة بين اثنين
-P: الكلمات القصيرة تأخذ er: cheap, cheaper. والطويلة تأخذ more قبلها: more expensive. لا نجمع الطريقتين.
+P: تأخذ معظم الصفات ذات المقطع الواحد er، ونستعمل more مع معظم الصفات الطويلة. وبعض صفات المقطعين تقبل الوجهين، مثل quieter وmore quiet. لا نجمع الطريقتين في صفة واحدة.
 P: كلمة المقارنة than لا then. وثلاث كلمات شاذة: good better، bad worse، far farther.
 F: قصيرة + er|old → older
 F: y → ier|easy → easier
@@ -315,18 +315,18 @@ E: That's the best soup I've ever had. | هذه أفضل شوربة ذقتها.
 ?February is the ____ month of the year.|shortest|shorter|most short|واحد من اثني عشر.
 ?Who is the ____ player on the team?|best|better|goodest|تفضيل good شاذ.
 >tr|ترجم: هو أطول رجل في العائلة.||He's the tallest man in the family. / He is the tallest man in the family.|صفة قصيرة مع the.
->re|أعد كتابتها بـ the وابدأ بـ This is|No room in the hotel is bigger.|This is the biggest room in the hotel.|يتكرر حرف g.
+>re|أعد كتابتها بـ the وابدأ بـ This is|No other room in the hotel is as big as this one.|This is the biggest room in the hotel.|يتكرر حرف g.
 >fix|صحح الجملة|This is the most easy question.|This is the easiest question.|تتحول y إلى iest.
 >tr|ترجم: ما أرخص تذكرة؟||What's the cheapest ticket? / What is the cheapest ticket? / Which is the cheapest ticket?|صفة قصيرة.
 >fill|اكتب تفضيل bad|That was the ____ movie of the year.|worst|تفضيل bad شاذ.
 >say|في متجر، اسأل البائع عن أفضل هاتف عندهم||What's the best phone you have? / What is the best phone you have? / Which is the best phone you have? / What's your best phone?|تفضيل good.
 >fix|صحح الجملة|London is one of the most expensive city.|London is one of the most expensive cities.|جمع بعد one of the.
->re|أكمل المعنى نفسه وابدأ بـ It's the best|I've never read a better book.|It's the best book I've ever read. / It's the best book I have ever read.|تركيب best مع ever.
+>re|أكمل المعنى نفسه وابدأ بـ It's the best|I've never read a better book.|It's the best book I've ever read. / It's the best book I have ever read. / It's the best book I've read.|تركيب best مع ever.
 >tr|ترجم: أمي أهم شخص في حياتي.||My mother is the most important person in my life. / My mom is the most important person in my life.|صفة طويلة.
 >fill|اكتب تفضيل noisy|We live on the ____ street in town.|noisiest|تتحول y إلى iest.
 <fix|صحح الجملة|It's the more famous restaurant in town.|It's the most famous restaurant in town.|واحد من مجموعة كاملة.
 <tr|ترجم: ما أسهل طريقة؟||What's the easiest way? / What is the easiest way? / Which is the easiest way?|تتحول y إلى iest.
-<re|أعد كتابتها بـ the وابدأ بـ Sara is|No one in the team is faster.|Sara is the fastest in the team. / Sara is the fastest on the team. / Sara is the fastest person in the team. / Sara is the fastest person on the team.|صفة قصيرة.
+<re|أعد كتابتها بـ the وابدأ بـ Sara is|No one else on the team is as fast as Sara.|Sara is the fastest in the team. / Sara is the fastest on the team. / Sara is the fastest person in the team. / Sara is the fastest person on the team.|صفة قصيرة.
 <fill|أكمل بكلمة واحدة|It was one of ____ happiest days of my life.|the|التفضيل يحتاج إلى the.
 @g-a2-11|A2|At seven, on Monday, in June|حروف الجر مع الزمن
 P: من الأدق إلى الأوسع: at لساعة محددة، وon ليوم، وin لشهر أو سنة أو جزء من اليوم.
@@ -353,7 +353,7 @@ E: See you next week. | أراك الأسبوع القادم.
 >fix|صحح الجملة|The flight leaves on 7:15.|The flight leaves at 7:15.|ساعة محددة.
 >fix|صحح الجملة|I'll call you in tomorrow morning.|I'll call you tomorrow morning.|لا حرف جر قبل tomorrow.
 >say|سألك موظف: When is your birthday? قل 4 يوليو||It's on July 4th. / On July 4th. / It's July 4th. / It's on July fourth. / July 4th. / It's on the fourth of July. / My birthday is on July 4th.|التاريخ الكامل مع on.
->tr|ترجم: أعمل من الثامنة إلى الرابعة.||I work from eight to four. / I work from 8 to 4. / I work from eight until four.|من… إلى… مع from وto.
+>tr|ترجم: أعمل من الثامنة إلى الرابعة.||I work from eight to four. / I work from 8 to 4. / I work from eight until four. / I work eight to four. / I work from eight till four.|من… إلى… مع from وto.
 >re|غيّر Friday إلى the evening وما يلزم|They arrive on Friday.|They arrive in the evening.|جزء من اليوم مع in.
 >fill|أكمل بكلمة واحدة|Wait here ____ I come back.|until / till|معنى حتى.
 >tr|ترجم: في الشتاء تغلق المدرسة باكرًا.||In winter, the school closes early. / In the winter, the school closes early. / The school closes early in winter. / The school closes early in the winter.|فصل من السنة.
@@ -363,7 +363,7 @@ E: See you next week. | أراك الأسبوع القادم.
 <fill|أكمل بحرف جر|Let's meet ____ noon.|at|نقطة محددة من اليوم.
 @g-a2-12|A2|In, on, at, next to, through|حروف الجر مع المكان والحركة
 P: in داخل شيء، وon على سطحه أو ملاصق له، وat عند نقطة تقصدها لغرض: at the bus stop.
-P: للحركة: to نحو مكان، وinto إلى الداخل، وthrough من جانب إلى جانب، وpast بمحاذاة شيء وتجاوزه. ومع home لا حرف جر: go home.
+P: للحركة: to نحو مكان، وinto إلى الداخل، وthrough من جانب إلى جانب، وpast بمحاذاة شيء وتجاوزه. ومع home بمعنى «إلى البيت» نقول go home، أما «في البيت» فيمكن أن تكون at home.
 F: in|in a box, in Oman
 F: on|on the table, on the second floor
 F: at|at the door, at work
@@ -383,7 +383,7 @@ E: Go past the school and turn right. | تجاوز المدرسة وانعطف �
 >tr|ترجم: أنا في العمل.||I'm at work. / I am at work.|عبارة تُحفظ.
 >tr|ترجم: المفاتيح على الطاولة.||The keys are on the table.|على سطح.
 >fix|صحح الجملة|She lives at Lebanon.|She lives in Lebanon.|البلد مع in.
->say|سألك شخص عن موقع الصيدلية. قل إنها بجانب المدرسة||It's next to the school. / It's beside the school. / The pharmacy is next to the school. / Next to the school.|next to أو beside.
+>say|سألك شخص عن موقع الصيدلية. قل إنها بجانب المدرسة||It's next to the school. / It's beside the school. / The pharmacy is next to the school. / Next to the school. / It's right next to the school. / The pharmacy is beside the school.|next to أو beside.
 >fill|أكمل بحرف جر|There's a mirror ____ the wall.|on|ملاصق للسطح.
 >fill|أكمل بحرف جر|Sit here, ____ me and your sister.|between|بين اثنين.
 >fix|صحح الجملة|Let's go to home now.|Let's go home now.|لا to قبل home.
@@ -396,7 +396,7 @@ E: Go past the school and turn right. | تجاوز المدرسة وانعطف �
 <tr|ترجم: امشِ عبر السوق.||Walk through the market. / Go through the market.|من جانب إلى جانب.
 @g-a2-13|A2|Always, usually, never|دائمًا وعادة وأبدًا: موضع الظرف
 P: كلمات التكرار تأتي قبل الفعل الأساسي: I always lock the door. لكنها تأتي بعد am وis وare: He is always late.
-P: كلمة never نفي كامل، فلا نضع معها don't. أما العبارات الطويلة مثل twice a week فتأتي في آخر الجملة.
+P: كلمة never نفي كامل، فلا نضع معها don't. أما عبارات مثل twice a week فتأتي غالبًا في آخر الجملة ويمكن تقديمها.
 F: always, usually, often|100٪، 80٪، 60٪ تقريبًا
 F: sometimes, rarely, never|40٪، 10٪، 0٪ تقريبًا
 F: once / twice / three times a week|في آخر الجملة
@@ -411,24 +411,24 @@ E: How often do you see your parents? | كم مرة ترى والديك؟
 !He always is tired.|He is always tired.|الظرف بعد is.
 !I don't never smoke.|I never smoke.|نفي واحد.
 ?Choose the natural sentence.|They sometimes eat out.|They eat sometimes out.|Sometimes they out eat.|الظرف قبل الفعل.
-?The bus ____ on time.|is usually|usually is|usually|بعد is في الجملة العادية.
+?In a neutral sentence: "The bus ____ on time."|is usually|usually is|usually|بعد is في الجملة العادية.
 ?"____ do you check your messages?" "Every hour."|How often|How long|How many|سؤال عن التكرار.
 >re|أضف always في مكانها|I read before bed.|I always read before bed.|قبل الفعل.
 >re|أضف often في مكانها|My son is late for school.|My son is often late for school.|بعد is.
 >tr|ترجم: لا أشرب القهوة أبدًا.||I never drink coffee.|بلا don't.
 >tr|ترجم: كم مرة تسافر؟||How often do you travel?|سؤال عن التكرار.
 >fix|صحح الجملة|She doesn't never eat fish.|She never eats fish.|نحذف doesn't فتعود s.
->re|أضف twice a month في مكانها|We visit our village.|We visit our village twice a month.|في آخر الجملة.
+>re|أضف twice a month في مكانها|We visit our village.|We visit our village twice a month. / Twice a month we visit our village.|في آخر الجملة.
 >say|سألك الطبيب: How often do you exercise? قل ثلاث مرات في الأسبوع||Three times a week. / I exercise three times a week.|العبارة في آخر الجملة.
 >fix|صحح الجملة|Usually I am at home in the evening usually.|I am usually at home in the evening. / I'm usually at home in the evening. / Usually I am at home in the evening.|يكفي ظرف واحد.
 >tr|ترجم: هو دائمًا مشغول.||He is always busy. / He's always busy.|بعد is.
 >fill|أكمل بكلمة واحدة: مرة في السنة|I see the dentist ____ a year.|once|once تعني مرة واحدة.
 <re|أضف never في مكانها|My father is at home on Mondays.|My father is never at home on Mondays.|بعد is.
 <fix|صحح الجملة|They go rarely to the cinema.|They rarely go to the cinema.|قبل الفعل.
-<tr|ترجم: أحيانًا أنسى مفاتيحي.||I sometimes forget my keys. / Sometimes I forget my keys. / Sometimes, I forget my keys.|يجوز أن تبدأ الجملة بـ sometimes.
+<tr|ترجم: أحيانًا أنسى مفاتيحي.||I sometimes forget my keys. / Sometimes I forget my keys. / Sometimes, I forget my keys. / I forget my keys sometimes.|يجوز أن تبدأ الجملة بـ sometimes.
 <fill|أكمل بكلمة واحدة|How ____ do you wash your car?|often|سؤال عن التكرار.
 @g-a2-14|A2|Have to, must, should|يجب وينبغي
-P: have to واجب من الخارج كقانون أو عمل، وmust أقوى وتأتي في اللافتات والقواعد، وshould نصيحة لا واجب.
+P: يفيد كل من have to وmust الإلزام. يشيع have to في المحادثة لوصف ما تفرضه الظروف، وتشيع must في القواعد والتعليمات. أما should فللنصيحة هنا.
 P: الفرق المهم في النفي: mustn't تعني ممنوع، أما don't have to فتعني لا داعي، والخيار لك.
 F: have to / has to + فعل|واجب
 F: must + فعل|قاعدة قوية
@@ -454,9 +454,9 @@ E: We had to walk home. | اضطررنا إلى المشي إلى البيت.
 >say|صديقك عنده صداع شديد. انصحه أن يرتاح||You should rest. / You should get some rest. / You should take a rest. / You should have a rest.|نصيحة بـ should.
 >re|عبّر عن أنه لا داعي للأمر|You must bring a gift.|You don't have to bring a gift. / You do not have to bring a gift. / You don't need to bring a gift.|لا داعي لا تعني ممنوع.
 >fix|صحح السؤال|Do she has to leave?|Does she have to leave?|تنتقل العلامة إلى does.
->tr|ترجم: لا ينبغي أن تقود وأنت متعب.||You shouldn't drive when you're tired. / You shouldn't drive when you are tired. / You should not drive when you're tired.|نصيحة بعدم الفعل.
+>tr|ترجم: لا ينبغي أن تقود وأنت متعب.||You shouldn't drive when you're tired. / You shouldn't drive when you are tired. / You should not drive when you're tired. / You shouldn't drive while you're tired. / You shouldn't drive if you're tired.|نصيحة بعدم الفعل.
 >fill|أكمل بكلمتين|It's a secret. You ____ anyone.|mustn't tell / can't tell / shouldn't tell|منع.
 <fix|صحح الجملة|My mother have to take two pills a day.|My mother has to take two pills a day.|مفرد غائب.
-<tr|ترجم: لا داعي أن تنتظرني.||You don't have to wait for me. / You don't need to wait for me.|لا داعي.
+<tr|ترجم: لا داعي أن تنتظرني.||You don't have to wait for me. / You don't need to wait for me. / There's no need to wait for me. / You needn't wait for me.|لا داعي.
 <re|انقلها إلى الماضي وابدأ بـ Last year|I have to sell my car.|Last year I had to sell my car. / Last year, I had to sell my car.|ماضي have to.
 <say|سألك سائح: What should I visit? انصحه بزيارة السوق القديم||You should visit the old market. / You should see the old market. / You should go to the old market.|نصيحة.

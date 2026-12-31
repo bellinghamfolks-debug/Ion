@@ -31,14 +31,14 @@
     "kind": "infer"
    },
    {
-    "q": "When the teacher runs, is he late?",
+    "q": "Can we tell whether the teacher is late?",
     "choices": [
-     "No, he has ten minutes",
-     "Yes, the school is closed",
-     "Yes, by ten minutes"
+     "No, we don't know when school starts",
+     "Yes, because he is running",
+     "Yes, because the clock is fast"
     ],
-    "answer": "No, he has ten minutes",
-    "why": "الساعة متقدمة عشر دقائق، فعنده وقت.",
+    "answer": "No, we don't know when school starts",
+    "why": "نعرف مقدار تقدّم الساعة فقط، ولا نعرف موعد بدء المدرسة.",
     "kind": "infer"
    },
    {

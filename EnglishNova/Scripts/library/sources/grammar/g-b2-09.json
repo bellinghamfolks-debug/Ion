@@ -5,7 +5,7 @@
   "titleAr": "الربط والتناقض",
   "explain": [
    "although وeven though بعدهما جملة كاملة، أما despite وin spite of فبعدهما اسم أو فعل بـ ing. المعنى واحد والتركيب مختلف.",
-   "however تبدأ جملة جديدة وبعدها فاصلة، ولا تصل جملتين بفاصلة وحدها. وwhereas تقارن بين اثنين."
+   "يمكن أن تبدأ however جملة جديدة تتبعها فاصلة، أو تأتي اعتراضية مثل The cost, however, is high. لا تربط جملتين مستقلتين بفاصلة وحدها. وwhereas تقارن بين اثنين."
   ],
   "forms": [
    {
@@ -118,7 +118,8 @@
     "answers": [
      "Despite the bad traffic, we arrived on time.",
      "Despite the traffic, we arrived on time.",
-     "Despite the traffic being bad, we arrived on time."
+     "Despite the traffic being bad, we arrived on time.",
+     "Despite the fact that the traffic was bad, we arrived on time."
     ],
     "why": "جملة تصبح اسمًا."
    },
@@ -128,7 +129,8 @@
     "given": "Although she was tired, she kept working.",
     "answers": [
      "In spite of being tired, she kept working.",
-     "In spite of her tiredness, she kept working."
+     "In spite of her tiredness, she kept working.",
+     "In spite of the fact that she was tired, she kept working."
     ],
     "why": "being أو اسم."
    },
@@ -200,7 +202,9 @@
      "Despite everything, we are still friends.",
      "Despite everything, we're still friends.",
      "In spite of everything, we're still friends.",
-     "In spite of everything, we are still friends."
+     "In spite of everything, we are still friends.",
+     "We're still friends despite everything.",
+     "We're still friends in spite of everything."
     ],
     "why": "despite مع اسم."
    }
@@ -209,7 +213,7 @@
    {
     "kind": "re",
     "ask": "أعد كتابتها بـ although وابدأ بها",
-    "given": "Despite his age, he learned to drive.",
+    "given": "Despite his advanced age, he learned to drive.",
     "answers": [
      "Although he was old, he learned to drive."
     ],
@@ -222,7 +226,8 @@
     "answers": [
      "Although she was afraid, she jumped.",
      "In spite of being afraid, she jumped.",
-     "In spite of her fear, she jumped."
+     "In spite of her fear, she jumped.",
+     "In spite of the fact that she was afraid, she jumped."
     ],
     "why": "اسم أو ing بعد of."
    },
@@ -244,7 +249,8 @@
     "answers": [
      "Despite the late hour, she called him.",
      "Despite the time, she called him.",
-     "Despite it being late, she called him."
+     "Despite it being late, she called him.",
+     "Despite the fact that it was late, she called him."
     ],
     "why": "اسم بعد despite."
    }

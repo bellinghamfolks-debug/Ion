@@ -14,8 +14,8 @@
     "ar": "لا أحد يستطيع أن يسأل القطة، فلا أحد متأكد تمامًا. لكن من يدرسون القطط لديهم بعض الأفكار. القطط صيادة حتى حين يكون وعاؤها ممتلئًا. والبيت مكان آمن، فكثيرًا ما تحمل القطة صيدها إليه. ليس دائمًا هدية لك، فربما كنت جالسًا في مكانها المفضل فحسب."
    },
    {
-    "text": "What should you do? Don't shout, because the cat won't understand why. Take the mouse away quietly, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.",
-    "ar": "ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بهدوء واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج."
+    "text": "What should you do? Don't shout, because the cat won't understand why. Take the mouse away with gloves, and wash your hands. Then play with the cat for ten minutes with a toy on a string. A cat that hunts a toy at home may hunt less outside.",
+    "ar": "ماذا عليك أن تفعل؟ لا تصرخ، فالقطة لن تفهم السبب. أبعد الفأر بقفازات واغسل يديك. ثم العب مع القطة عشر دقائق بلعبة مربوطة بخيط. القطة التي تصطاد لعبة في البيت قد تصطاد أقل في الخارج."
    }
   ],
   "quiz": [
@@ -74,8 +74,8 @@
     "ar": "متأكد تمامًا"
    },
    {
-    "en": "quietly",
-    "ar": "بهدوء"
+    "en": "toy",
+    "ar": "لعبة"
    },
    {
     "en": "may",

@@ -146,7 +146,7 @@ struct WordbookView: View {
                 }
             }
         }
-        .searchable(text: $model.query, prompt: L("ابحث بالكلمة أو المعنى أو الملاحظة"))
+        .searchable(text: $model.query, placement: .navigationBarDrawer(displayMode: .always), prompt: L("ابحث بالكلمة أو المعنى أو الملاحظة"))
         .navigationTitle(L("دفتر المفردات"))
         .task { await model.load(repository: container.vocabularyRepository) }
         .refreshable { await model.load(repository: container.vocabularyRepository) }

@@ -195,7 +195,8 @@
     "ask": "صحح الجملة",
     "given": "Nobody didn't believe me.",
     "answers": [
-     "Nobody believed me."
+     "Nobody believed me.",
+     "No one believed me."
     ],
     "why": "نفي واحد."
    },

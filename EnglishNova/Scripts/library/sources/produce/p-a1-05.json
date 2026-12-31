@@ -101,7 +101,8 @@
     "ask": "ترجم: هل تريد أن تلعب؟",
     "given": "",
     "answers": [
-     "Do you want to play?"
+     "Do you want to play?",
+     "Would you like to play?"
     ],
     "why": "want to ثم الفعل."
    },

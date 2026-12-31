@@ -137,7 +137,8 @@
     "ask": "ترجم: ليتك هنا.",
     "given": "",
     "answers": [
-     "I wish you were here."
+     "I wish you were here.",
+     "If only you were here!"
     ],
     "why": "جملة شائعة في الرسائل."
    },
@@ -199,7 +200,8 @@
     "given": "",
     "answers": [
      "I wish I hadn't sold that house.",
-     "I wish I had not sold that house."
+     "I wish I had not sold that house.",
+     "If only I hadn't sold that house!"
     ],
     "why": "ندم."
    }

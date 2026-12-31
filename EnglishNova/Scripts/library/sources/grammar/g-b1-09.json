@@ -4,7 +4,7 @@
   "title": "The man who called: relative clauses",
   "titleAr": "الجملة الموصولة",
   "explain": [
-   "تصل الجملة الموصولة معلومتين في جملة واحدة: The man called. He is my boss → The man who called is my boss. الضمير he يختفي، بخلاف العربية.",
+   "تصل الجملة الموصولة معلومتين في جملة واحدة: The man called. He is my boss → The man who called is my boss. في الإنجليزية تقوم who هنا بدور الفاعل فلا نضيف he، وفي العربية نقول «الرجل الذي اتصل هو مديري».",
    "who للأشخاص، وwhich للأشياء، وthat للاثنين. وإذا كانت الكلمة مفعولًا به جاز حذفها: the book (that) I bought."
   ],
   "forms": [
@@ -103,7 +103,7 @@
   "produce": [
    {
     "kind": "re",
-    "ask": "اجمعهما بـ who",
+    "ask": "اجمعهما بـ who أو that",
     "given": "I met a man. He speaks seven languages.",
     "answers": [
      "I met a man who speaks seven languages.",
@@ -113,7 +113,7 @@
    },
    {
     "kind": "re",
-    "ask": "اجمعهما بـ that أو بلا شيء",
+    "ask": "اجمعهما بـ that أو which أو بلا شيء",
     "given": "She lent me a book. I lost it.",
     "answers": [
      "I lost the book that she lent me.",
@@ -210,13 +210,14 @@
   "later": [
    {
     "kind": "re",
-    "ask": "اجمعهما بـ that أو which",
+    "ask": "اجمعهما بـ that أو which، ويجوز حذفهما حين يصح المعنى",
     "given": "I bought a radio. It doesn't work.",
     "answers": [
      "I bought a radio that doesn't work.",
      "I bought a radio which doesn't work.",
      "The radio that I bought doesn't work.",
-     "The radio I bought doesn't work."
+     "The radio I bought doesn't work.",
+     "The radio which I bought doesn't work."
     ],
     "why": "يختفي it."
    },
@@ -226,7 +227,8 @@
     "given": "The food that we ordered it is cold.",
     "answers": [
      "The food that we ordered is cold.",
-     "The food we ordered is cold."
+     "The food we ordered is cold.",
+     "The food which we ordered is cold."
     ],
     "why": "لا ضمير عائد."
    },

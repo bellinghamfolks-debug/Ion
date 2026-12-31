@@ -42,14 +42,14 @@
    },
    {
     "en": "Just to be sure: one of them will disappear by Friday, and I don't have to do anything.",
-    "ar": "للتأكد فقط: ستختفي إحداهما قبل الجمعة، وليس عليّ أن أفعل شيئًا."
+    "ar": "للتأكد فقط: ستختفي إحداهما بحلول الجمعة، وليس عليّ أن أفعل شيئًا."
    },
    {
     "en": "Can I have a reference number, in case it's still there on Saturday?",
     "ar": "هل تعطيني رقمًا مرجعيًا، تحسبًا لبقائها يوم السبت؟"
    }
   ],
-  "situation": "خُصم من حسابك مبلغ مرتين لعملية واحدة.",
+  "situation": "خُصم من حسابك 62 دولارًا مرتين لتذكرة قطار واحدة، في اليوم التاسع من الشهر. تتصل بالبنك.",
   "role": "You work in a bank. First ask security questions, but never ask for a password. One payment is still \"pending\" and will disappear in three days.",
   "opening": {
    "en": "Good morning. Before we start, can you confirm your full name?",

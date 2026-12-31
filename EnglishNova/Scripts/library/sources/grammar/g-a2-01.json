@@ -70,7 +70,7 @@
   ],
   "quiz": [
    {
-    "q": "The streets ____ empty this morning.",
+    "q": "The streets ____ empty yesterday morning.",
     "choices": [
      "were",
      "was",
@@ -179,7 +179,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بماضي be",
     "given": "It ____ my fault. I'm sorry.",
     "answers": [
      "was"
@@ -224,7 +224,8 @@
     "ask": "ترجم: كان الشاي ساخنًا جدًا.",
     "given": "",
     "answers": [
-     "The tea was very hot."
+     "The tea was very hot.",
+     "The tea was really hot."
     ],
     "why": "شيء مفرد."
    },

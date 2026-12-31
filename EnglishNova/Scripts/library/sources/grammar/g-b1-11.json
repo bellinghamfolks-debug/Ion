@@ -232,12 +232,14 @@
    },
    {
     "kind": "tr",
-    "ask": "ترجم: هل تعرف كم الساعة؟",
+    "ask": "ترجم: هل تعرف متى يصل القطار؟",
     "given": "",
     "answers": [
-     "Do you know what time it is?"
+     "Do you know when the train arrives?",
+     "Do you know when the train gets in?",
+     "Do you know what time the train arrives?"
     ],
-    "why": "ترتيب الجملة."
+    "why": "بعد Do you know يأتي الفاعل ثم الفعل."
    }
   ]
  },

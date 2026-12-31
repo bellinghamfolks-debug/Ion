@@ -54,7 +54,7 @@ def ipa(text):
     v = "[ɑæɛɪiouaeɔʊʌə]"
     out = re.sub("ˌ(ɪ[nmŋlr]?)ˈ", r"\1ˈ", out)                    # ˌɪnˈsaɪt → ɪnˈsaɪt
     out = re.sub("ɚ([ˈˌ])(?=" + v + ")", r"ə\1r", out)            # kɚˈɪzmə → kəˈrɪzmə
-    if text.startswith(("un", "up")): out = re.sub("^/ə(?=[np]ˈ)", "/ʌ", out)
+    if text.startswith(("un", "up")) and not text.startswith("until"): out = re.sub("^/ə(?=[np]ˈ)", "/ʌ", out)
     w = out.strip("/").split(" ")
     if len(w) > 1 and w[-1] in STRONG: w[-1] = STRONG[w[-1]]
     return "/" + " ".join(w) + "/"

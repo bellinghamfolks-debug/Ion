@@ -72,7 +72,7 @@ def openings(what, texts, share):
 
 
 QUIZ, lines = [], []
-pieces = load("podcasts") + load("careers") + [p for s in load("books") + load("seasons") for p in s["parts"]]
+pieces = load("podcasts") + load("careers") + load("situations") + [p for s in load("books") + load("seasons") for p in s["parts"]]
 for p in pieces: piece(p, lines)
 once("same sentence twice", lines)
 once("same title", [(norm(p["title"]), p["id"]) for p in pieces])
@@ -104,6 +104,54 @@ for s in load("sounds"):
         if x["a"].lower() == x["b"].lower(): fault(s["id"], "pair")
 for s in load("stress") + load("fast"):
     for x in s["items"]: arabic(s["id"], x["ar"]); arabic(s["id"], x["tipAr"])
+
+# 3.1: production, grammar, writing, articles, missions and drills
+KINDS = {"tr", "re", "fix", "fill", "say", "pt"}
+TESTS = {"words", "has", "none", "paragraphs", "sentences", "capitals", "self"}
+exercises = []
+def produce(where, items):
+    for x in items:
+        exercises.append((x, where))
+        if x["kind"] not in KINDS or not x["answers"]: fault(where, "exercise kind or answers: " + x["ask"])
+        arabic(where, x["ask"]); arabic(where, x["why"])
+        for a in x["answers"] + [x["given"]]: english(where, a)
+        if x["kind"] == "fill" and ("____" not in x["given"] or any(len(a.split()) > 5 for a in x["answers"])): fault(where, "blank: " + x["given"])
+        if x["kind"] == "tr" and not re.search(r"[:：]", x["ask"]): fault(where, "nothing to translate: " + x["ask"])
+        if x["kind"] not in ("fill", "say") and not where.startswith("w-") and re.search(r"\w$", x["answers"][0]) and re.search(r"[.?!]$", x["given"]) and len(x["answers"][0].split()) > 3: fault(where, "no end mark: " + x["answers"][0])
+for g in load("grammar"):
+    quiz(g["id"], g["quiz"]); produce(g["id"], g["produce"]); produce(g["id"] + " later", g["later"])
+    for text in g["explain"]: arabic(g["id"], text)
+    for x in g["examples"]: english(g["id"], x["en"]); arabic(g["id"], x["ar"])
+    for m in g["mistakes"]:
+        arabic(g["id"], m["whyAr"])
+        if m["wrong"] == m["right"]: fault(g["id"], "wrong = right")
+    taught = {norm(x["given"]) + "|" + norm(" ".join(x["answers"])) for x in g["produce"]}
+    if any(norm(x["given"]) + "|" + norm(" ".join(x["answers"])) in taught for x in g["later"]): fault(g["id"], "the later check repeats an exercise")
+for w in load("writing"):
+    produce(w["id"], w["produce"]); arabic(w["id"], w["task"]); arabic(w["id"], w["goalAr"])
+    for c in w["checks"]:
+        arabic(w["id"], c["ar"])
+        if c["test"].split()[0] not in TESTS: fault(w["id"], "check " + c["test"])
+for x in load("produce"): produce(x["id"], x["produce"])
+once("same exercise", [(x["kind"] + "|" + norm(x["given"]) + "|" + norm(x["answers"][0]), w) for x, w in exercises])
+once("same translation asked twice", [(x["ask"], w) for x, w in exercises if x["kind"] == "tr"])
+for r in load("articles"):
+    arabic(r["id"], r["titleAr"]); quiz(r["id"], r["quiz"])
+    for q in r["paragraphs"]: english(r["id"], q["text"]); arabic(r["id"], q["ar"])
+once("same article sentence", [(norm(s), r["id"]) for r in load("articles") for q in r["paragraphs"] for s in re.split(r"(?<=[.!?]) ", q["text"]) if len(s.split()) >= 6])
+for m in load("missions"):
+    for text in [m["titleAr"], m["situation"]] + m["goals"] + [x["ar"] for x in m["phrases"] + m["model"]]: arabic(m["id"], text)
+    for text in [m["role"]] + [x["en"] for x in m["phrases"] + m["model"]]: english(m["id"], text)
+for s in load("drills"):
+    arabic(s["id"], s["adviceAr"])
+    for x in s["sentences"]: english(s["id"], x["en"]); arabic(s["id"], x["ar"])
+once("same drill sentence", [(norm(x["en"]), s["id"]) for s in load("drills") for x in s["sentences"]])
+for kind in ("grammar", "writing", "produce", "articles", "missions", "situations", "drills"):
+    once("same title in " + kind, [(norm(x["title"]), x["id"]) for x in load(kind)])
+ids = collections.Counter(x["id"] for kind in ("podcasts", "books", "seasons", "careers", "foundation", "phrases", "contrast", "sounds", "stress", "fast", "step", "grammar", "writing", "produce", "articles", "situations", "missions", "drills")
+                          for x in [x for y in load(kind) for x in [y] + y.get("parts", [])])
+for i, n in ids.items():
+    if n > 1: fault("ids", i)
 
 words = load("words")
 course = {w["english"].lower() for level in json.load(open(os.path.join(ROOT, "EnglishNova/Resources/Curriculum/curriculum.json"), encoding="utf-8"))["levels"]
@@ -140,8 +188,9 @@ if len(QUIZ) >= 60:
     first = collections.Counter(q["choices"].index(q["answer"]) for _, q in QUIZ if len(q["choices"]) == 3)
     if first and max(first.values()) > 0.42 * sum(first.values()): fault("quizzes", f"answers sit in one place: {dict(first)}")
 
-counts = {n: len(load(n)) for n in ("podcasts", "books", "seasons", "careers", "foundation", "phrases", "contrast", "sounds", "stress", "fast", "step", "words")}
-print(counts, "questions:", len(QUIZ))
+counts = {n: len(load(n)) for n in ("podcasts", "books", "seasons", "careers", "foundation", "phrases", "contrast", "sounds", "stress", "fast", "step", "words",
+                                    "grammar", "writing", "produce", "articles", "situations", "missions", "drills")}
+print(counts, "questions:", len(QUIZ), "exercises:", len(exercises))
 for line in faults[:80]: print(" -", line)
 print("Library audit:", "PASS" if not faults else f"{len(faults)} FAULTS")
 sys.exit(bool(faults))

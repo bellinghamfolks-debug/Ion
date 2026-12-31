@@ -52,7 +52,7 @@ L: Brown. And run, please. I'll wait here with the bags. | أسمر. واركض 
 +half price|نصف السعر
 +need|يحتاج
 +wait|ينتظر
-@a1-04|The Wrong Bus|الحافلة الخطأ
+@a1-04|Get Off at the Next Stop|انزلي في المحطة القادمة
 =P:yf, D:usm, R:ukf
 P: Hello. Does this bus go to the museum? | مرحبًا. هل تذهب هذه الحافلة إلى المتحف؟
 D: No, this is the nine. You want the nineteen. | لا، هذه رقم تسعة. أنتِ تريدين تسعة عشر.

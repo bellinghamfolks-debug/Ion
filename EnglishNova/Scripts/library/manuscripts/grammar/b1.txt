@@ -360,7 +360,7 @@ E: I'd like to know when it will be ready. | أود أن أعرف متى سيك�
 <re|ابدأها بـ Do you remember|What did she say?|Do you remember what she said?|يختفي did ويعود الماضي.
 <fix|صحح السؤال|Could you tell me what is your address?|Could you tell me what your address is?|is في الآخر.
 <re|ابدأها بـ I'd like to know|Is breakfast included?|I'd like to know if breakfast is included. / I'd like to know whether breakfast is included.|نعم أو لا مع if.
-<tr|ترجم: هل تعرف كم الساعة؟||Do you know what time it is?|ترتيب الجملة.
+<tr|ترجم: هل تعرف متى يصل القطار؟||Do you know when the train arrives? / Do you know when the train gets in? / Do you know what time the train arrives?|بعد Do you know يأتي الفاعل ثم الفعل.
 @g-b1-12|B1|She said that…|نقل الكلام: الجمل الخبرية
 P: حين ننقل كلام شخص بعد مدة نرجع الزمن خطوة إلى الوراء: "I'm tired" → He said he was tired. وتتغير الضمائر معه.
 P: say لا تأخذ شخصًا مباشرة، وtell لا بد لها من شخص: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن.

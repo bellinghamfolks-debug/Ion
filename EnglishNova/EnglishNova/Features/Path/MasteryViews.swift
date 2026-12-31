@@ -107,7 +107,7 @@ struct UnitTestView: View {
                 level: level, score: counted, minutes: 8, createdAt: .now, details: []))
             if value >= Journey.skipMark {
                 let progress = await container.progressRepository.snapshot(), known = unit.lessons.filter { !Journey.isOver($0, progress) }
-                for lesson in known { await container.progressRepository.recordKnowledge(itemID: Journey.skipID(lesson.id), score: value) }
+                for lesson in known { await container.progressRepository.recordKnowledge(itemID: Journey.skipID(lesson.id), score: value, at: .now) }
                 skipped = !known.isEmpty
             }
             await refresh()

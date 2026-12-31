@@ -126,6 +126,7 @@ struct ReadingComprehensionLabView: View {
         )
         Task {
             await container.progressRepository.recordPracticeSession(sessionRecord)
+            await container.didPractise("skills-reading")
             for question in passage.questions where answers[question.id] != question.answer {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
@@ -243,6 +244,7 @@ struct ListeningComprehensionLabView: View {
                 createdAt: .now,
                 details: [Lf("عدد مرات التشغيل: %@", "\(replayCount)")]
             ))
+            await container.didPractise("skills-listening")
             for question in item.questions where answers[question.id] != question.answer {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
@@ -380,6 +382,7 @@ struct WritingStudioView: View {
                 createdAt: .now,
                 details: value.improvementsAr
             ))
+            await container.didPractise("writing-studio")
             if value.overall < 0.72 {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,

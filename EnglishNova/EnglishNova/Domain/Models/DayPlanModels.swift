@@ -6,7 +6,7 @@ struct StepReason: Codable, Hashable {
         case due, nextLesson, firstHalf, secondHalf, target, mistakes, check, lessonReview
         case weakest, rested, untried, balance, returning, words, daily, recall, tutor, light, added, chosen, exam
         /// The way through the course, and what the learner's coach decided (`detail` is the coach's own sentence).
-        case challenge, project, levelTest, measure, coach
+        case challenge, project, levelTest, measure, coach, stepTest
     }
     var kind: Kind
     var count = 0
@@ -49,6 +49,7 @@ struct StepReason: Codable, Hashable {
         case .levelTest: return LfE("أنهيت دروس %@. هذا الاختبار يقرر انتقالك إلى المستوى التالي.", "You finished the lessons of %@. This test decides whether you move up.", detail)
         case .measure: return LfE("مرّ %@ يومًا على آخر قياس لمستواك. نقيس من جديد لتعرف ما تغيّر، ولتبقى أيامك مناسبة لك.", "It has been %@ days since your level was measured. We measure again so you hear what changed and your days still suit you.", number)
         case .coach: return detail
+        case .stepTest: return LE("نموذج كامل كل ثلاثة أسابيع يخبرك أين وصلت في STEP.", "A full test every three weeks tells you how far you are in STEP.")
         }
     }
 }

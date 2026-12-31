@@ -152,6 +152,8 @@ struct RhythmCourseView: View {
 
 struct StressLessonView: View {
     let lesson: StressLesson
+    @EnvironmentObject private var container: AppContainer
+    @State private var finished = false
 
     var body: some View {
         List {
@@ -166,6 +168,13 @@ struct StressLessonView: View {
                     NavigationLink(LE("قلها وقيّم نطقي", "Say it and check me")) { SpeechDrillView(text: item.text) }
                 }
             }
+            Section {
+                Button(finished ? LE("أنهيت هذا الدرس", "You finished this lesson") : LE("أنهيت الدرس", "I finished the lesson"), systemImage: "checkmark.circle") {
+                    finished = true
+                    Task { await container.finishedRhythm(lesson.id, minutes: 6) }
+                }
+                .disabled(finished)
+            } footer: { Text(LE("قل جملتين منه على الأقل قبل أن تنهيه.", "Say at least two of its sentences before you finish.")) }
         }
         .navigationTitle(lesson.titleAr)
         .navigationBarTitleDisplayMode(.inline)
@@ -174,6 +183,8 @@ struct StressLessonView: View {
 
 struct FastSpeechView: View {
     let lesson: FastSpeechLesson
+    @EnvironmentObject private var container: AppContainer
+    @State private var heard = 0
     @EnvironmentObject private var settings: AppSettings
     @EnvironmentObject private var textToSpeech: TextToSpeechService
     @State private var shown: Set<String> = []
@@ -209,9 +220,14 @@ struct FastSpeechView: View {
 
     private func reveal(_ item: FastSpeechLesson.Item) {
         let answer = typed[item.id] ?? ""
-        shown.insert(item.id)
-        guard !answer.isEmpty else { return }
         let right = StringSimilarity.normalized(answer) == StringSimilarity.normalized(item.full)
+        guard shown.insert(item.id).inserted else { return }
+        if right { heard += 1 }
+        if shown.count == lesson.items.count {
+            let score = Double(heard) / Double(max(1, lesson.items.count))
+            Task { await container.finishedLibrary(lesson.id, title: lesson.titleAr, domain: .listening, level: container.session.selectedLevel.rawValue, score: score, minutes: 6) }
+        }
+        guard !answer.isEmpty else { return }
         FeedbackSoundEngine.shared.play(right ? .correct : .incorrect)
         AccessibilityNotification.Announcement(right ? LE("صحيح", "Correct") : LfE("الجملة: %@", "The sentence: %@", item.full)).post()
     }

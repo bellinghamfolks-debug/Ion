@@ -134,6 +134,7 @@ enum TalkHistory {
 
 /// The same short text once a month, kept on the phone, so the learner hears their own progress.
 struct VoiceDiaryView: View {
+    @EnvironmentObject private var container: AppContainer
     static let text = "Every Thursday, my brother and I drive three hours to visit our parents. We usually stop for coffee, share a big sandwich, and talk about work. Last week, the bridge was closed, so we took a longer road through the village. Would you like to come with us next time?"
 
     @StateObject private var recorder = VoiceRecorder()
@@ -199,6 +200,7 @@ struct VoiceDiaryView: View {
         case .failure(let error): problem = LfE("حُفظ التسجيل دون نتيجة. %@", "Saved without a score. %@", error.message)
         }
         VoiceDiary.save(recording.data, score: score)
+        await container.practiced("voice-diary", title: LE("صوتي كل شهر", "My voice each month"), domain: .speaking, score: score.map { Double($0) / 100 }, minutes: 3)
         entries = VoiceDiary.all()
         FeedbackSoundEngine.shared.play(.saved)
         AccessibilityNotification.Announcement(problem ?? LE("حُفظ تسجيل هذا الشهر", "This month's recording is saved")).post()
@@ -268,6 +270,7 @@ final class ClipPlayback: NSObject, ObservableObject, AVAudioPlayerDelegate {
 
 /// Speak along with the model at the same moment. Needs earphones, so the microphone hears only the learner.
 struct EchoShadowingView: View {
+    @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession
     @StateObject private var recorder = VoiceRecorder()
     @State private var lines: [LibraryLine] = []
@@ -346,6 +349,7 @@ struct EchoShadowingView: View {
         switch await LearningService.shared.assess(recording, text: line.text) {
         case .success(let value):
             assessment = value
+            if let score = value.score { await container.practiced("echo", title: LE("ترديد في اللحظة نفسها", "Speak along"), domain: .speaking, score: Double(score) / 100, minutes: 2) }
             AccessibilityNotification.Announcement(value.score.map { LfE("النتيجة %@ من 100", "Score %@ of 100", "\($0)") } ?? LE("لم يكن الصوت واضحًا", "The sound wasn't clear")).post()
         case .failure(let error): problem = error.message
         }

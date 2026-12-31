@@ -45,13 +45,14 @@ enum DayPlanner {
         /// The next big step on the way: a unit to test out of, a level's project or its test.
         var milestone: DayStep?
         var coach: CoachGuide?
+        var goal = LearningPathwayID.foundations
         var rules = PlanRules.standard
         var now = Date.now
 
-        var weighing: StudyPlanEngine.Input { StudyPlanEngine.Input(level: level, mode: mode, progress: progress, now: now, push: coach?.skillWeights ?? [:]) }
+        var weighing: StudyPlanEngine.Input { StudyPlanEngine.Input(level: level, mode: mode, progress: progress, now: now, push: GoalFocus.weights(goal).merging(coach?.skillWeights ?? [:], uniquingKeysWith: *)) }
     }
 
-    static let speech: Set<StudyItem.Kind> = [.mission, .drill, .talk, .say, .tutor, .career]
+    static let speech: Set<StudyItem.Kind> = [.mission, .drill, .talk, .say, .tutor, .career, .scenario, .interview]
 
     static func plan(_ input: Input) -> (steps: [DayStep], breaks: [Int]) {
         // A short day can't hold a long test and anything else.
@@ -142,6 +143,7 @@ enum DayPlanner {
         var newWords: Int
         var milestone: DayStep?
         let wishes: [String: (rank: Int, reason: String)]
+        let wanted: [String: Int]
         let topics: [String: LearningTarget]
 
         init(_ input: Input, goal: Int) {
@@ -155,6 +157,13 @@ enum DayPlanner {
             newWords = input.newWords
             milestone = input.kind == .study ? input.milestone.flatMap { input.rejected.contains($0.id) ? nil : $0 } : nil
             wishes = input.coach?.wishes ?? [:]
+            // The goal's own content goes first every other day, behind what the coach asked for.
+            var wanted = wishes.mapValues(\.rank)
+            let own = GoalFocus.kinds(input.goal), day = Calendar.current.ordinality(of: .day, in: .era, for: input.now) ?? 0
+            if !own.isEmpty, day % 2 == 0 {
+                for item in input.library where own.contains(item.kind) && !input.yesterday.contains(item.kind.rawValue) && wanted[item.key] == nil { wanted[item.key] = 15 }
+            }
+            self.wanted = wanted
             topics = Dictionary(input.targets.flatMap { target in target.topic.content.map { ($0, target) } }, uniquingKeysWith: { first, _ in first })
         }
 
@@ -195,14 +204,14 @@ enum DayPlanner {
             case .input: choose([.listening, .reading], nil, minutes: slot.minutes, block: slot.block, limit: 1)
             case .turn:
                 let used = input.yesterday.compactMap(StudyItem.Kind.init(rawValue:))
-                let heard = !Set(used).isDisjoint(with: [.situation, .episode, .part, .article, .foundation])
-                let wrote = !Set(used).isDisjoint(with: [.grammar, .contrast, .produce, .writing])
+                let heard = !Set(used).isDisjoint(with: [.situation, .episode, .part, .article, .foundation, .story, .own, .mytext])
+                let wrote = !Set(used).isDisjoint(with: [.grammar, .contrast, .produce, .writing, .made])
                 choose(heard && !wrote ? [.grammar, .writing] : (wrote && !heard ? [.listening, .reading] : [.listening, .reading, .grammar, .writing]), nil,
                        minutes: slot.minutes, block: slot.block, limit: 1)
             case .listen: choose([.listening], nil, minutes: slot.minutes, block: slot.block)
             case .read: choose([.reading], nil, minutes: slot.minutes, block: slot.block)
-            case .fun: choose([.listening], [.part, .episode], minutes: slot.minutes, block: slot.block, reason: StepReason(kind: .light))
-            case .pronounce: choose([.speaking], [.drill], minutes: slot.minutes, block: slot.block, limit: 1)
+            case .fun: choose([.listening, .reading, .vocabulary], [.part, .episode, .story, .game], minutes: slot.minutes, block: slot.block, reason: StepReason(kind: .light))
+            case .pronounce: choose([.speaking], [.drill, .sound, .rhythm], minutes: slot.minutes, block: slot.block, limit: 1)
             case .speak:
                 if slot.minutes < 5 { say(slot) } else { choose([.speaking], nil, minutes: slot.minutes, block: slot.block) }
             case .say: say(slot)
@@ -215,7 +224,7 @@ enum DayPlanner {
                 guard steps.contains(where: { $0.item.kind == .lesson }) else { choose([.writing], [.produce], minutes: slot.minutes, block: slot.block, limit: 1); return }
                 add(StudyItem(id: "today", kind: .recall, skill: .writing, level: input.level.rawValue, title: "Today's lesson from memory", titleAr: "درس اليوم من ذاكرتك", minutes: slot.minutes),
                     StepReason(kind: .recall), block: slot.block)
-            case .apply: choose([.speaking, .vocabulary], newWords > 0 ? [.career, .talk, .phrases, .mission] : [.career, .talk, .mission], minutes: slot.minutes, block: slot.block, limit: 1)
+            case .apply: choose([.speaking, .vocabulary], newWords > 0 ? [.career, .talk, .phrases, .mission, .scenario, .interview] : [.career, .talk, .mission, .scenario, .interview], minutes: slot.minutes, block: slot.block, limit: 1)
             }
         }
 
@@ -294,7 +303,7 @@ enum DayPlanner {
             for skill in order {
                 if let item = StudyPlanEngine.best(open(skill, room + (stretch ? room / 2 + 2 : 3)), input: input.weighing, kinds: kinds,
                                                    first: Set(topics.keys), tired: input.yesterday, harder: input.load > 0 && [.listening, .reading].contains(skill),
-                                                   wanted: wishes.mapValues(\.rank)) { return item }
+                                                   wanted: wanted) { return item }
             }
             guard stretch else { return nil }
             // Nothing that short is left: the shortest of what there is.
@@ -320,7 +329,7 @@ enum DayPlanner {
         // MARK: Making it fit
 
         mutating func balance() {
-            let calm: Set<StudyItem.Kind> = [.part, .episode, .situation, .talk, .mission, .drill]
+            let calm: Set<StudyItem.Kind> = [.part, .episode, .situation, .talk, .mission, .drill, .story, .scenario, .activity]
             let last = steps.map(\.block).max() ?? 0
             while goal - total >= 4 {
                 let block = (0...last).min { minutes(in: $0) < minutes(in: $1) } ?? 0
@@ -338,7 +347,7 @@ enum DayPlanner {
                 let speaking = steps.filter { DayPlanner.speech.contains($0.item.kind) }
                 let extra = steps.indices.filter { index in
                     let step = steps[index]
-                    guard ![.review, .lesson, .target, .project, .levelTest].contains(step.item.kind), step.reason.kind != .challenge, total - step.item.minutes >= floor else { return false }
+                    guard ![.review, .lesson, .target, .project, .levelTest, .stepForm].contains(step.item.kind), step.reason.kind != .challenge, total - step.item.minutes >= floor else { return false }
                     return !(speaking.count == 1 && speaking[0].id == step.id)
                 }
                 guard let index = extra.max(by: { steps[$0].item.minutes < steps[$1].item.minutes }) else { break }
@@ -356,8 +365,8 @@ enum DayPlanner {
             func rank(_ step: DayStep) -> Int {
                 switch step.item.kind {
                 case .review: return 0
-                case .lesson, .project, .levelTest: return 1
-                case .talk, .say, .mission, .career: return 3
+                case .lesson, .project, .levelTest, .stepForm: return 1
+                case .talk, .say, .mission, .career, .scenario, .interview: return 3
                 case .tutor: return 4
                 case .recall: return 5
                 default: return 2
@@ -416,7 +425,10 @@ enum DayPlanner {
     }
 
     /// The best thing to do now among these kinds.
-    static func suggestion(kinds: Set<StudyItem.Kind>, _ input: Input) -> DayStep? {
+    /// `among`: the rows of the door that asked, for the kinds that are screens.
+    static func suggestion(kinds: Set<StudyItem.Kind>, among rows: Set<String>? = nil, _ input: Input) -> DayStep? {
+        var input = input
+        input.library.removeAll { !kinds.contains($0.kind) || ([.activity, .game].contains($0.kind) && rows?.contains($0.id) == false) }
         let builder = Builder(input, goal: 60)
         let skills = Set(input.library.filter { kinds.contains($0.kind) }.map(\.skill)).sorted { $0.rawValue < $1.rawValue }
         guard !skills.isEmpty, let item = builder.pick(skills, kinds, room: 20, stretch: true) else { return nil }
@@ -457,7 +469,7 @@ extension StudyItem {
 
     var isFromLibrary: Bool {
         switch kind {
-        case .review, .lesson, .check, .unitTest, .unitCheck, .lessonReview, .target, .mistakes, .say, .tutor, .recall, .exam, .project, .levelTest: return false
+        case .review, .lesson, .check, .unitTest, .unitCheck, .lessonReview, .target, .mistakes, .say, .tutor, .recall, .exam, .project, .levelTest, .stepForm: return false
         default: return true
         }
     }

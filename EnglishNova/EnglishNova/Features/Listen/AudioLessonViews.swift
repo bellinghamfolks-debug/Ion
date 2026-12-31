@@ -100,7 +100,11 @@ struct AudioLessonsView: View {
             }
             let voice = NaturalVoicePreferences.voice(for: settings.accentVariant == .british ? "en-GB" : "en-US")
             player.onFinish = {
-                Task { await container.finishedLibrary(id, title: title, domain: .listening, level: session.selectedLevel.rawValue, score: 1, minutes: max(2, words.count / 2)) }
+                Task {
+                    // Hearing words isn't a result, so it doesn't count as a perfect score.
+                    await container.progressRepository.recordKnowledge(itemID: LibraryBookmarks.knowledgeID(id), score: 1, at: .now)
+                    await container.practiced("audio-lessons", title: title, domain: .listening, score: nil, minutes: max(2, words.count / 2))
+                }
             }
             player.play(AudioLesson.steps(words: words, english: voice, spoken: spoken), title: title, sourceID: id)
         }

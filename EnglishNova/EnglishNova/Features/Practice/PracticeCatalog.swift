@@ -41,6 +41,24 @@ enum PracticeCatalog {
         PracticeOption(id: id, title: title, detail: detail, icon: icon, parts: parts) { AnyView(PracticeGroupView(title: title, options: parts)) }
     }
 
+    /// Every row, by its id.
+    static func names() -> [String: String] {
+        var names = Dictionary(doors(.standard).flatMap(\.options).flatMap(\.all).map { ($0.id, $0.title) }, uniquingKeysWith: { first, _ in first })
+        names["news"] = LE("أخبار اليوم بمستواك", "Today's news at your level")
+        names["step-practice"] = LE("عشرة أسئلة STEP", "Ten STEP questions")
+        return names
+    }
+
+    static func screen(_ id: String) -> AnyView? {
+        switch id {
+        case "news": return AnyView(NewsView())
+        case "step-practice": return AnyView(STEPPracticeView())
+        // The day opens today's challenge itself, not the list of games.
+        case "games": return AnyView(AudioGameView(kind: GameKind.today()))
+        default: return doors(.standard).flatMap(\.options).flatMap(\.all).first { $0.id == id }?.screen()
+        }
+    }
+
     static func door(_ id: PracticeDoor.ID) -> PracticeDoor {
         switch id {
         case .talk: return talk
@@ -64,7 +82,7 @@ enum PracticeCatalog {
     private static var talk: PracticeDoor {
         PracticeDoor(id: .talk, title: LE("تكلّم مع المدرّس", "Talk with the tutor"),
                      detail: LE("مكالمة صوتية أو محادثة مكتوبة، وتمارين مصنوعة لك", "A voice call or a written chat, and exercises made for you"),
-                     icon: "phone.bubble.fill", tint: AppTheme.brand, kinds: [.mission, .talk, .career], options: [
+                     icon: "phone.bubble.fill", tint: AppTheme.brand, kinds: [.mission, .talk, .career, .scenario, .activity], options: [
             option("live-call", LE("اتصل بمدرّسك", "Call your tutor"), LE("مكالمة مباشرة: يعرف مستواك ويتذكّرك، ويمكنك مقاطعته", "A live call: your tutor knows your level, remembers you, and you can interrupt"), "phone.bubble.fill", covers: ["me.call"]) { LiveTutorCallView() },
             option("voice", LE("محادثة بالصوت", "Speak with the coach"), LE("جملة بعد جملة، مع ملاحظة على كل رد", "One sentence after another, with a note on each reply"), "waveform.badge.mic") { VoiceCoachView() },
             option("tutor", LE("محادثة مكتوبة", "Written chat"), LE("اكتب واسأل، والتصحيح فوري", "Write, ask, and get corrections at once"), "bubble.left.and.bubble.right.fill") { TutorView() },
@@ -76,7 +94,7 @@ enum PracticeCatalog {
 
     private static var listening: PracticeDoor {
         PracticeDoor(id: .listening, title: LE("الاستماع", "Listening"), detail: LE("حلقات وكتب ومواقف حقيقية بمستواك", "Episodes, books and real situations at your level"),
-                     icon: "headphones", tint: AppTheme.accentTeal, kinds: [.situation, .episode, .part], options: [
+                     icon: "headphones", tint: AppTheme.accentTeal, kinds: [.situation, .episode, .part, .activity], options: [
             option("library", LE("مكتبة الاستماع", "Listening library"), LE("بودكاست وكتب ومسلسل وأخبار اليوم", "Podcasts, books, a drama series and today's news"), "books.vertical.fill") { LibraryView() },
             option("situations", LE("مواقف واقعية", "Real-life listening"), LE("أربعون حوارًا تسمعها أولًا دون النص", "Forty conversations, heard first without the text"), "ear.and.waveform") { SituationsView() },
             option("audio-lessons", LE("دروس والهاتف مقفل", "Lessons with the phone locked"), LE("في السيارة أو المشي، وبصوتك فقط إن أردت", "In the car or walking, by voice alone if you like"), "lock.fill") { AudioLessonsView() },
@@ -91,7 +109,7 @@ enum PracticeCatalog {
 
     private static var reading: PracticeDoor {
         PracticeDoor(id: .reading, title: LE("القراءة", "Reading"), detail: LE("مقالات وقصص، وشرح أي نص عندك", "Articles and stories, and help with any text of yours"),
-                     icon: "book.fill", tint: AppTheme.brandSecondary, kinds: [.article, .foundation], options: [
+                     icon: "book.fill", tint: AppTheme.brandSecondary, kinds: [.article, .foundation, .story, .own, .mytext, .activity], options: [
             option("articles", LE("مقالات بمستواك", "Articles at your level"), LE("ستون مقالًا بأسئلتها", "Sixty articles with their questions"), "doc.richtext") { ArticlesView() },
             option("stories", LE("قصص تختار نهايتها", "Stories whose ending you choose"), LE("قصص متدرجة", "Graded stories"), "book.pages.fill") { StoryLibraryView() },
             option("own-text", LE("حوّل نصك إلى درس", "Turn your text into a lesson"), LE("مقال تلصقه أو ملف تختاره", "An article you paste or a file you choose"), "doc.text.fill") { ImportTextView() },
@@ -106,7 +124,7 @@ enum PracticeCatalog {
 
     private static var speaking: PracticeDoor {
         PracticeDoor(id: .speaking, title: LE("النطق والتكلم", "Pronunciation and speaking"), detail: LE("أصوات ونغمة ومواقف تتكلم فيها", "Sounds, tune, and situations to speak in"),
-                     icon: "waveform.and.mic", tint: AppTheme.streak, kinds: [.drill, .mission, .talk], options: [
+                     icon: "waveform.and.mic", tint: AppTheme.streak, kinds: [.drill, .mission, .talk, .sound, .rhythm, .activity], options: [
             option("missions", LE("مهمات تكلّم", "Speaking missions"), LE("ثمانون موقفًا، كل موقف ثلاث مرات بوقت أقصر", "Eighty situations, each three times with less time"), "person.wave.2.fill") { MissionsView() },
             group("hard-sounds", LE("أصوات يصعب نطقها", "Hard sounds"), LE("p وb، وth، وغيرها: وحدها ثم داخل الجمل", "p and b, th and more: alone, then inside sentences"), "mouth.fill", [
                 option("sounds", LE("كيف يُنطق كل صوت", "How each sound is made"), LE("الفم والأذن ثم صوتك", "Mouth, ear, then your voice"), "mouth.fill") { SoundCourseView() },
@@ -125,7 +143,7 @@ enum PracticeCatalog {
 
     private static var writing: PracticeDoor {
         PracticeDoor(id: .writing, title: LE("الكتابة", "Writing"), detail: LE("من الجملة إلى المقال، مع تصحيح", "From a sentence to an essay, with corrections"),
-                     icon: "pencil.line", tint: AppTheme.brand, kinds: [.writing, .produce], options: [
+                     icon: "pencil.line", tint: AppTheme.brand, kinds: [.writing, .produce, .activity], options: [
             option("writing-course", LE("تعلّم الكتابة", "Learn to write"), LE("ستون درسًا: خطة ونموذج ومسودة وقائمة تحقق", "Sixty lessons: plan, model, draft and checklist"), "pencil.line") { WritingCourseView() },
             option("produce", LE("اكتب الجملة بنفسك", "Write the sentence yourself"), LE("ترجمة وتصحيح وردود، دون خيارات جاهزة", "Translate, correct and reply, with nothing to choose from"), "square.and.pencil") { ProduceSetsView() },
             option("writing", LE("صحّح ما كتبته", "Correct what I wrote"), LE("اكتب فقرة واحصل على تقييم وتصحيح", "Write a paragraph and get feedback"), "pencil.and.scribble") { WritingCoachView() },
@@ -136,7 +154,7 @@ enum PracticeCatalog {
 
     private static var grammar: PracticeDoor {
         PracticeDoor(id: .grammar, title: LE("القواعد والكلمات", "Grammar and words"), detail: LE("قواعد خطوة خطوة، والكلمات الأكثر استخدامًا", "Rules step by step, and the most-used words"),
-                     icon: "textformat", tint: AppTheme.accentTeal, kinds: [.grammar, .contrast, .words, .phrases], options: [
+                     icon: "textformat", tint: AppTheme.accentTeal, kinds: [.grammar, .contrast, .words, .phrases, .made], options: [
             group("grammar-all", LE("القواعد خطوة خطوة", "Grammar step by step"), LE("ستون درسًا، ومقارنة مع العربية، ومرجع سريع", "Sixty lessons, a comparison with Arabic and a quick reference"), "textformat", [
                 option("grammar-course", LE("دروس القواعد", "Grammar lessons"), LE("تكتب القاعدة بنفسك، ثم تُختبر بها بعد أيام", "Write each rule yourself, then be tested on it days later"), "textformat") { GrammarCourseView() },
                 option("contrast", LE("قواعد بالمقارنة مع العربية", "Grammar compared with Arabic"), LE("لماذا نخطئ هنا، وكيف نتجنب الخطأ", "Why we slip here, and how to avoid it"), "arrow.left.arrow.right", covers: ["tracks"]) { ContrastView() },

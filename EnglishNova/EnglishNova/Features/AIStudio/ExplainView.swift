@@ -96,6 +96,7 @@ struct ExplainView: View {
     private func run() {
         let query = trimmed
         guard !query.isEmpty, !loading else { return }
+        AskedAbout.add(query)
         loading = true
         errorMessage = nil
 

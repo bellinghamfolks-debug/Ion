@@ -8,6 +8,9 @@ struct DictationChallengeView: View {
     @State private var answer = ""
     @State private var checked = false
     @State private var score = 0
+    /// Sentences checked in this round. Five make a result.
+    @State private var count = 0
+    static let round = 5
 
     private var prompts: [DictationPrompt] {
         let exact = ConversationLibrary.dictationPrompts.filter { $0.level == session.selectedLevel }
@@ -46,7 +49,16 @@ struct DictationChallengeView: View {
                     checked = true
                     let correct = StringSimilarity.score(prompt.sentence, answer) >= 0.86
                     if correct { score += 1 }
-                    Task { await container.progressRepository.recordSkill(.listening, correct: correct, at: .now) }
+                    count += 1
+                    let written = answer, sentence = prompt, result = count == Self.round ? Double(score) / Double(Self.round) : nil
+                    if result != nil { count = 0; score = 0 }
+                    Task {
+                        if !correct {
+                            await container.keep(L("الاستماع"), source: L("تحدي الإملاء"), prompt: sentence.translationAr, answer: written, right: sentence.sentence,
+                                                 why: LE("قارن ما كتبته بما قيل، كلمة كلمة.", "Compare what you wrote with what was said, word by word."))
+                        }
+                        if let result { await container.practiced("dictation", title: L("إملاء"), domain: .listening, score: result, minutes: 5) }
+                    }
                 }
             }
             .disabled(answer.isEmpty)
@@ -134,7 +146,11 @@ struct FiveMinuteChallengeView: View {
         let question = questions[index]
         let wasCorrect = selected == question.answer
         if wasCorrect { correct += 1 }
-        Task { await container.progressRepository.recordSkill(question.skill, correct: wasCorrect, at: .now) }
+        let given = selected
+        Task {
+            await container.progressRepository.recordSkill(question.skill, correct: wasCorrect, at: .now)
+            if !wasCorrect { await container.keep(L(question.skill.titleAr), source: L("خمس دقائق"), prompt: question.prompt, answer: given, right: question.answer, why: question.explanationAr) }
+        }
         if index + 1 >= questions.count { finish() }
         else {
             index += 1
@@ -145,6 +161,8 @@ struct FiveMinuteChallengeView: View {
     private func finish() {
         isRunning = false
         isFinished = true
+        let score = Double(correct) / Double(max(1, questions.count)), minutes = max(1, (300 - remainingSeconds) / 60)
+        Task { await container.practiced("five", title: L("خمس دقائق"), domain: .grammar, score: score, minutes: minutes) }
     }
 }
 
@@ -286,6 +304,7 @@ struct STEPPracticeView: View {
         if index + 1 >= questions.count {
             isFinished = true
             Task {
+                await container.practiced("step-practice", title: L("تدريب STEP"), domain: .grammar, score: Double(correct) / Double(max(1, questions.count)), minutes: 8)
                 await container.learningMemoryRepository.recordExamAttempt(.init(
                     id: UUID().uuidString,
                     track: .step,
@@ -330,7 +349,7 @@ struct InterviewCoachView: View {
     }
 }
 
-private struct InterviewQuestionView: View {
+struct InterviewQuestionView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var settings: AppSettings
     @EnvironmentObject private var speechService: SpeechService
@@ -408,6 +427,7 @@ private struct InterviewQuestionView: View {
         let result = SpeakingResponseAnalyzer.evaluateInterview(answer: answer, question: question)
         evaluation = result
         Task {
+            await container.finishedLibrary(question.id, title: question.questionAr, domain: .speaking, level: container.session.selectedLevel.rawValue, score: result.overall, minutes: 6)
             await container.learningMemoryRepository.recordInterviewAttempt(.init(
                 id: UUID().uuidString,
                 track: .workplace,

@@ -176,6 +176,7 @@ final class DayPlanStore: ObservableObject {
         targets = LearningTargets.active(mistakes: mistakes, sessions: facts.progress.practiceSessions, titles: titles, server: LearnerFile.counts(defaults), now: now)
         var input = DayPlanner.Input(minutes: minutes, level: level, kind: kind == .review ? .review : .study, mode: container.settings.studyMode, progress: facts.progress)
         input.now = now
+        input.goal = container.settings.selectedLearningPathway
         input.rules = PlanRulesStore.current(defaults)
         input.load = memory.load
         input.coach = CoachGuideStore.shared.current
@@ -187,13 +188,25 @@ final class DayPlanStore: ObservableObject {
         input.targets = targets
         input.lessons = Self.nextLessons(facts.catalog, facts.progress, level: level, limit: input.load < 0 ? 1 : 5)
         input.checks = await StudyPlanEngine.checks(progress: facts.progress, catalog: facts.catalog, now: now)
-        input.library = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level) + (input.coach?.items(facts.progress, now: now) ?? [])
+        input.library = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level, goal: input.goal, now: now) + (input.coach?.items(facts.progress, now: now) ?? [])
         input.yesterday = Set(memory.days.last { $0.day < Self.dayKey(now) && $0.done > 0 }?.activities ?? [])
         let online = container.accountService.isAuthenticated && container.networkMonitor.isConnected && !PaidFeatures.areOff
         input.canCall = online
-        // Only a call and the one-minute talk need the server; without it, other speaking takes their place.
-        if !online { input.library.removeAll { $0.kind == .talk } }
+        // A call and some activities need the server; without it, other speaking takes their place.
+        if !online { input.library.removeAll(where: Activity.needsServer) }
+        if kind == .study, input.milestone == nil { input.milestone = await stepTest(input) }
         return input
+    }
+
+    /// For the STEP goal: a full test every three weeks, on a day long enough to hold it.
+    private func stepTest(_ input: DayPlanner.Input) async -> DayStep? {
+        guard input.goal == .stepMastery, input.minutes >= 120 else { return nil }
+        let states = input.progress.knowledgeStates, forms = await LibraryStore.shared.stepForms()
+        let dates = forms.map { ($0, states[LibraryBookmarks.knowledgeID($0.id)]?.lastReviewedAt) }
+        if let last = dates.compactMap(\.1).max(), input.now.timeIntervalSince(last) < 21 * 86_400 { return nil }
+        guard input.progress.lessons.values.filter({ $0.completedAt != nil }).count >= 10, let form = dates.min(by: { ($0.1 ?? .distantPast) < ($1.1 ?? .distantPast) })?.0 else { return nil }
+        return DayStep(item: StudyItem(id: form.id, kind: .stepForm, skill: .reading, level: input.level.rawValue, title: "A full STEP test", titleAr: "نموذج STEP كامل", minutes: 75),
+                       reason: StepReason(kind: .stepTest), block: 0)
     }
 
     private static func reviewMinutes(_ input: DayPlanner.Input) -> Int { DayPlanner.slots(input).slots.first { $0.role == .review }?.minutes ?? 3 }
@@ -346,7 +359,7 @@ final class DayPlanStore: ObservableObject {
         guard let facts = await self.facts(container, now: .now) else { return [] }
         let level = container.session.selectedLevel, here = max(1, AdaptivePlacementEngine.index(of: level))
         func distance(_ item: StudyItem) -> Int { abs((CEFRLevel(rawValue: item.level).map(AdaptivePlacementEngine.index(of:)) ?? here) - here) }
-        let items = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level).filter { distance($0) <= 1 && $0.kind != .words }
+        let items = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level, goal: container.settings.selectedLearningPathway).filter { distance($0) <= 1 && $0.kind != .words }
         return Array(items.enumerated().sorted { (distance($0.element), $0.offset) < (distance($1.element), $1.offset) }.map(\.element).prefix(140))
     }
 
@@ -426,9 +439,9 @@ final class DayPlanStore: ObservableObject {
     }
 
     /// The best thing to do now inside one door.
-    func suggestion(_ container: AppContainer, kinds: Set<StudyItem.Kind>) async -> DayStep? {
+    func suggestion(_ container: AppContainer, kinds: Set<StudyItem.Kind>, among rows: Set<String>? = nil) async -> DayStep? {
         guard let facts = await self.facts(container, now: .now) else { return nil }
-        return DayPlanner.suggestion(kinds: kinds, await self.input(container, facts, minutes: 60, kind: .study, now: .now))
+        return DayPlanner.suggestion(kinds: kinds, among: rows, await self.input(container, facts, minutes: 60, kind: .study, now: .now))
     }
 
     // MARK: - Keeping it

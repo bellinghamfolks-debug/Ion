@@ -379,4 +379,113 @@ final class EnglishNova34Tests: XCTestCase {
         // A memory saved by 3.3 has no such field.
         XCTAssertNil(try JSONDecoder().decode(PlanMemory.self, from: Data(#"{"days":[]}"#.utf8)).moved)
     }
+
+    // MARK: - The whole app, not only its lessons
+
+    /// A row added to Practice without saying how it joins the day fails here.
+    @MainActor
+    func testEveryRowInPracticeTakesPart() {
+        let rows = PracticeCatalog.doors(.standard).flatMap(\.options).flatMap(\.all).filter(\.parts.isEmpty)
+        XCTAssertGreaterThan(rows.count, 45)
+        for row in rows { XCTAssertNotNil(PlanReach.of(row.id), "\(row.id) is outside the plan") }
+        let ids = Set(rows.map(\.id)).union(["news", "step-practice"])
+        for activity in Activity.all {
+            XCTAssertTrue(ids.contains(activity.id), activity.id)
+            XCTAssertNotNil(PracticeCatalog.screen(activity.id), activity.id)
+            XCTAssertNotNil(PracticeCatalog.names()[activity.id], activity.id)
+        }
+    }
+
+    /// Study a season of long days with the real content, finishing every step, and see what was met.
+    @MainActor
+    private func season(_ goal: LearningPathwayID, _ level: CEFRLevel, days: Int, begun: [String] = []) async throws -> (kinds: Set<StudyItem.Kind>, activities: Set<String>) {
+        let catalog = try BundledContentLoader().loadCatalog()
+        var progress = UserProgressSnapshot(), kinds = Set<StudyItem.Kind>(), activities = Set<String>(), yesterday = Set<String>()
+        for id in begun { progress.knowledgeStates[Activity.resultID(id)] = KnowledgeState(itemID: id, successes: 1, lastReviewedAt: day(-10)) }
+        for number in 0..<days {
+            let now = day(Double(number)), light = number % 7 == 6
+            var input = DayPlanner.Input(minutes: 180, level: level, kind: light ? .review : .study, progress: progress, dueWords: 20)
+            input.now = now
+            input.goal = goal
+            input.canCall = true
+            input.yesterday = yesterday
+            input.openMistakes = 4
+            input.lessons = DayPlanStore.nextLessons(catalog, progress, level: level, limit: 5, places: [:])
+            input.library = await StudyPlanEngine.library(progress: progress, cards: [], level: level, goal: goal, now: now)
+            let steps = DayPlanner.plan(input).steps
+            for step in steps {
+                kinds.insert(step.item.kind)
+                if [.activity, .game].contains(step.item.kind) { activities.insert(step.item.id) }
+                if step.item.kind == .lesson { progress.lessons[step.item.id] = lesson(step.item.id, on: now) }
+                progress.knowledgeStates[step.item.resultID] = KnowledgeState(itemID: step.item.resultID, successes: 1, lastReviewedAt: now)
+                if step.item.isFromLibrary {
+                    progress.practiceSessions.insert(PracticeSessionRecord(id: UUID().uuidString, domain: step.item.skill, sourceID: step.item.resultID, titleAr: "", level: level, score: 0.8,
+                                                                           minutes: step.item.minutes, createdAt: now, details: []), at: 0)
+                }
+            }
+            yesterday = Set(steps.map(\.item.kind.rawValue))
+        }
+        return (kinds, activities)
+    }
+
+    @MainActor
+    func testASeasonOfDaysMeetsTheWholeApp() async throws {
+        let met = try await season(.careerEnglish, .a2, days: 56, begun: ["echo", "braille"])
+        let expected: Set<StudyItem.Kind> = [.review, .lesson, .mistakes, .tutor, .recall, .grammar, .contrast, .produce, .writing, .article, .situation, .episode, .part, .career, .mission,
+                                             .drill, .talk, .words, .phrases, .scenario, .story, .sound, .rhythm, .interview, .activity, .game]
+        XCTAssertTrue(met.kinds.isSuperset(of: expected), "never chosen: \(expected.subtracting(met.kinds).map(\.rawValue).sorted())")
+        let wanted = Set(Activity.all.map(\.id)).subtracting(["step-practice"])
+        XCTAssertTrue(met.activities.isSuperset(of: wanted), "never chosen: \(wanted.subtracting(met.activities).sorted())")
+    }
+
+    @MainActor
+    func testTheGoalBringsItsOwnPractice() async throws {
+        let step = try await season(.stepMastery, .b1, days: 14)
+        XCTAssertTrue(step.activities.contains("step-practice"))
+        XCTAssertFalse(step.kinds.contains(.interview))
+        let plain = try await season(.foundations, .b1, days: 14)
+        XCTAssertFalse(plain.activities.contains("step-practice"))
+        XCTAssertFalse(plain.activities.contains("braille"), "offered only after the learner has tried it")
+        XCTAssertGreaterThan(GoalFocus.weights(.dailyFluency)[.speaking] ?? 0, 1)
+    }
+
+    @MainActor
+    func testWhatNeedsTheServerIsLeftOutWithoutIt() async throws {
+        let names = PracticeCatalog.names()
+        let items = Activity.open(progress: UserProgressSnapshot(), level: .b1, goal: .foundations, names: names, now: .now)
+        XCTAssertTrue(items.contains { $0.id == "news" })
+        let offline = items.filter { !Activity.needsServer($0) }
+        XCTAssertTrue(offline.contains { $0.id == "dictation" })
+        XCTAssertFalse(offline.contains { ["news", "voice", "tutor", "writing", "daily-episode", "story-adventure"].contains($0.id) })
+        XCTAssertFalse(Activity.open(progress: UserProgressSnapshot(), level: .a0, goal: .foundations, names: names, now: .now).contains { $0.id == "writing" })
+    }
+
+    func testAnActivityComesBackAfterItsOwnRest() {
+        var progress = UserProgressSnapshot()
+        let now = Date.now
+        progress.knowledgeStates[Activity.resultID("dictation")] = KnowledgeState(itemID: "x", successes: 1, lastReviewedAt: now)
+        func open(_ days: Double) -> Bool {
+            Activity.open(progress: progress, level: .a2, goal: .foundations, names: [:], now: now.addingTimeInterval(days * 86_400)).contains { $0.id == "dictation" }
+        }
+        XCTAssertFalse(open(1))
+        XCTAssertTrue(open(4))
+        let item = item("dictation", .activity, .listening, 5)
+        XCTAssertTrue(StudyPlanEngine.isDone(item, progress: progress, dueWords: 0, reviewedToday: 0, now: now))
+        XCTAssertFalse(StudyPlanEngine.isDone(item, progress: progress, dueWords: 0, reviewedToday: 0, now: now.addingTimeInterval(2 * 86_400)))
+    }
+
+    func testWhatIsLookedUpIsRememberedOnce() throws {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: "asked-\(UUID().uuidString)"))
+        for word in ["used to", "although", "Used to", " "] { AskedAbout.add(word, defaults) }
+        XCTAssertEqual(AskedAbout.all(defaults), ["Used to", "although"])
+    }
+
+    func testAHalfFinishedDayIsWhatTheReminderSpeaksOf() {
+        var context = ReminderPlanner.Context(hour: 23, minute: 59, studiedToday: false, streak: 5, dueReviews: 0, openMistakes: 0, nextLessonTitle: nil)
+        context.minutesLeft = 12
+        let morning = Calendar.current.startOfDay(for: .now).addingTimeInterval(8 * 3_600)
+        let plan = ReminderPlanner.plan(context, now: morning)
+        XCTAssertEqual(plan.first?.body.contains("12"), true)
+        XCTAssertNotEqual(plan.dropFirst().first?.body.contains("12"), true)
+    }
 }

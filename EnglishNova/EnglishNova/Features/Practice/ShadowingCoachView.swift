@@ -272,6 +272,7 @@ struct ShadowingCoachView: View {
                     createdAt: .now,
                     details: sentences
                 ))
+                await container.didPractise("shadowing")
             }
         }
     }

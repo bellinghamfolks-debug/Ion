@@ -114,6 +114,7 @@ struct PronunciationLabView: View {
 
         Task {
             await container.learningMemoryRepository.recordPronunciation(value)
+            await container.practiced("pronunciation", title: LE("قل جملة من عندك", "Say a sentence of your own"), domain: .speaking, score: value.overall, minutes: 3)
             await container.progressRepository.recordSkill(
                 .practicalCommunication,
                 correct: value.overall >= 0.72,
@@ -134,80 +135,5 @@ struct PronunciationLabView: View {
                 ))
             }
         }
-    }
-}
-
-struct ListeningLabView: View {
-    @EnvironmentObject private var container: AppContainer
-    @EnvironmentObject private var settings: AppSettings
-    @EnvironmentObject private var textToSpeech: TextToSpeechService
-    @State private var sentence = "The meeting starts at nine in the morning."
-    @State private var answer = ""
-    @State private var didRecord = false
-    @State private var checked = false
-
-    var body: some View {
-        Form {
-            Section {
-                Text(L("استمع إلى الجملة، ثم اكتب ما سمعته بالإنجليزية."))
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                Button(L("تشغيل الجملة")) {
-                    textToSpeech.speak(
-                        sentence,
-                        accent: settings.accentVariant,
-                        rate: Float(settings.speechRate)
-                    )
-                }
-                TextField(L("اكتب ما سمعت"), text: $answer, axis: .vertical)
-                    .environment(\.layoutDirection, .leftToRight)
-                    .onChange(of: answer) { _, _ in checked = false }
-                Button(LE("تحقق من إجابتي", "Check my answer")) { check() }
-                    .disabled(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-            }
-
-            if checked {
-                Section(L("النتيجة")) {
-                    AccessibleProgressView(title: L("التطابق"), value: StringSimilarity.score(sentence, answer))
-                    Label(LE("حُفظت النتيجة تلقائيًا", "Saved automatically"), systemImage: "checkmark.icloud.fill")
-                        .font(.footnote).foregroundStyle(.secondary)
-                }
-            }
-        }
-        .navigationTitle(L("تدريب الاستماع"))
-    }
-
-    /// Checking records the attempt straight away (once), so nothing depends on a save button.
-    private func check() {
-        checked = true
-        let score = StringSimilarity.score(sentence, answer)
-        AccessibilityNotification.Announcement(LfE("التطابق %@٪", "Match %@%", "\(Int((score * 100).rounded()))")).post()
-        guard !didRecord else { return }
-        didRecord = true
-        Task {
-            await container.progressRepository.recordSkill(.listening, correct: score >= 0.82, at: .now)
-        }
-    }
-}
-
-struct SentenceBuilderView: View {
-    @State private var subject = "I"
-    @State private var verb = "study"
-    @State private var complement = "English every day"
-
-    var body: some View {
-        Form {
-            Section(L("اكتب أجزاء الجملة")) {
-                TextField(L("الفاعل"), text: $subject)
-                TextField(L("الفعل"), text: $verb)
-                TextField(L("بقية الجملة"), text: $complement)
-            }
-            Section(L("الجملة")) {
-                Text("\(subject) \(verb) \(complement).")
-                    .font(.title2.bold())
-                    .environment(\.layoutDirection, .leftToRight)
-            }
-        }
-        .navigationTitle(L("بناء الجمل"))
     }
 }

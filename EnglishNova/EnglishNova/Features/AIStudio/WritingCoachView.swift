@@ -277,6 +277,7 @@ struct WritingCoachView: View {
                 details: Array((result.strengthsAr + result.improvementsAr).prefix(6))
             )
             await container.progressRepository.recordPracticeSession(record)
+            await container.didPractise("writing")
         }
 
         if container.accountService.isAuthenticated {

@@ -56,6 +56,8 @@ final class TutorViewModel: ObservableObject {
             )
             messages.append(reply)
             FeedbackSoundEngine.shared.play(.received)
+            // Five messages of the learner's own are a conversation.
+            if messages.filter({ $0.role == .user }).count == 5 { await container.practiced("tutor", title: LE("محادثة مكتوبة", "Written chat"), domain: .writing, score: nil, minutes: 8) }
             await persist(container: container)
 
             if container.settings.autoSpeakTutorReplies {

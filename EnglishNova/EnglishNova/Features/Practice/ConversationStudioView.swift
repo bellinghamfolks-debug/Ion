@@ -48,7 +48,7 @@ struct ConversationStudioView: View {
     }
 }
 
-private struct ConversationSessionView: View {
+struct ConversationSessionView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var speechService: SpeechService
     @EnvironmentObject private var settings: AppSettings
@@ -260,6 +260,8 @@ private struct ConversationSessionView: View {
         completedScores.append(evaluation.score)
         if turnIndex + 1 >= scenario.turns.count {
             isFinished = true
+            let score = completedScores.reduce(0, +) / Double(completedScores.count)
+            Task { await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 8) }
         } else {
             turnIndex += 1
             response = ""
@@ -739,6 +741,11 @@ private struct VoiceCoachSessionView: View {
     private func advance(forceSpeak: Bool = false) {
         if turnIndex + 1 >= scenario.turns.count {
             isFinished = true
+            let score = scores.isEmpty ? 0.7 : scores.reduce(0, +) / Double(scores.count)
+            Task {
+                await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 10)
+                await container.didPractise("voice")
+            }
             if forceSpeak { handsFree = false }
             if settings.autoSpeakCoachPrompts || forceSpeak { speakPartnerLine() }
             return

@@ -98,6 +98,11 @@ struct DailyEpisodeView: View {
                         Button {
                             answers[item.id] = choice
                             let right = choice == item.answer
+                            if !right { Task { await container.keep(L("الاستماع"), source: LE("حلقتك اليومية", "Your daily episode"), prompt: item.question, answer: choice, right: item.answer, why: LE("استمع إلى المقطع مرة أخرى، وانتبه إلى الجملة التي فيها الجواب.", "Listen again and notice the sentence that holds the answer.")) } }
+                            if answers.count == episode.quiz.count {
+                                let good = episode.quiz.filter { answers[$0.id] == $0.answer }.count
+                                Task { await container.practiced("daily-episode", title: LE("حلقتك اليومية", "Your daily episode"), domain: .listening, score: Double(good) / Double(episode.quiz.count), minutes: 9) }
+                            }
                             FeedbackSoundEngine.shared.play(right ? .correct : .incorrect)
                             AccessibilityNotification.Announcement(right ? LE("صحيح", "Correct")
                                                                          : LfE("الإجابة: %@", "Answer: %@", item.answer)).post()

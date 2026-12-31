@@ -8,6 +8,9 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case project, levelTest
         /// Written by the coach for this learner: practice on the cause of their mistakes, and a text about something they care about.
         case made, mytext
+        /// The rest of the app: a conversation, a story, one hard sound, stress and fast speech, a text the learner brought, an interview question,
+        /// a full STEP test, and the screens in `Activity`.
+        case scenario, story, sound, rhythm, own, interview, stepForm, activity, game
         /// A finished lesson that is due again, practice on a target, open mistakes, two sentences aloud, a call, today's lesson from memory, a part of the IELTS plan.
         case lessonReview, target, mistakes, say, tutor, recall, exam
         case foundation, grammar, contrast, produce, writing, article, situation, episode, part, career, mission, drill, talk, words, phrases
@@ -36,6 +39,7 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case .talk: return LibraryBookmarks.knowledgeID("one-minute")
         case .target: return LibraryBookmarks.knowledgeID("target-" + id)
         case .mistakes: return "remedial-mistakes"
+        case .activity, .game: return Activity.resultID(id)
         case .say, .recall, .tutor: return LibraryBookmarks.knowledgeID("day-" + kind.rawValue)
         default: return LibraryBookmarks.knowledgeID(id)
         }
@@ -124,7 +128,7 @@ enum StudyPlanEngine {
 
     // MARK: - Everything there is to choose from
 
-    static func library(progress: UserProgressSnapshot, cards: [ReviewCard], level: CEFRLevel) async -> [StudyItem] {
+    static func library(progress: UserProgressSnapshot, cards: [ReviewCard], level: CEFRLevel, goal: LearningPathwayID = .foundations, now: Date = .now) async -> [StudyItem] {
         let store = LibraryStore.shared
         let states = progress.knowledgeStates
         let near = Set(CEFRLevel.allCases.map(\.rawValue).enumerated().filter { abs($0.offset - max(1, CEFRLevel.allCases.firstIndex(of: level) ?? 1)) <= 1 }.map(\.element))
@@ -178,7 +182,28 @@ enum StudyPlanEngine {
             items.append(StudyItem(id: set.id, kind: .words, skill: .vocabulary, level: set.words[0].l, title: set.words.prefix(4).map(\.w).joined(separator: ", ") + "…",
                                    titleAr: "عشر كلمات جديدة", minutes: 6))
         }
-        return items
+        // The rest of the app.
+        for x in ConversationLibrary.scenarios where open(x.id) {
+            items.append(StudyItem(id: x.id, kind: .scenario, skill: .speaking, level: x.level.rawValue, title: x.titleEn, titleAr: x.titleAr, minutes: 8))
+        }
+        for (id, level, title, titleAr) in InteractiveStoryLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) }) + ReferenceLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) })
+        where progress.stories[id]?.completedAt == nil && open(id) {
+            items.append(StudyItem(id: id, kind: .story, skill: .reading, level: level.rawValue, title: title, titleAr: titleAr, minutes: 8))
+        }
+        for x in await store.sounds() where open(x.id) {
+            items.append(StudyItem(id: x.id, kind: .sound, skill: .speaking, level: shown, title: x.title, titleAr: x.titleAr, minutes: 6))
+        }
+        for (id, title, titleAr) in await store.stress().map({ ($0.id, $0.title, $0.titleAr) }) + store.fastSpeech().map({ ($0.id, $0.title, $0.titleAr) }) where level != .a0 && open(id) {
+            items.append(StudyItem(id: id, kind: .rhythm, skill: .speaking, level: shown, title: title, titleAr: titleAr, minutes: 6))
+        }
+        // What the learner brought is what they want to read.
+        for x in ImportedPieces.all() where open(x.id) { items.append(await piece(x, .own, .reading, extra: 6)) }
+        if [.careerEnglish, .legalGovernance].contains(goal) {
+            for x in AdvancedPracticeLibrary.interviewQuestions where open(x.id) && (goal == .legalGovernance || x.category != .legalGovernance) {
+                items.append(StudyItem(id: x.id, kind: .interview, skill: .speaking, level: x.level.rawValue, title: x.question, titleAr: x.questionAr, minutes: 6))
+            }
+        }
+        return items + Activity.open(progress: progress, level: level, goal: goal, names: await PracticeCatalog.names(), now: now)
     }
 
     /// Grammar rules, sentence sets and unit tests that were passed at least three days ago, then finished units not yet tested.

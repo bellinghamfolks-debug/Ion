@@ -26,7 +26,7 @@ final class CoachGuideStore: ObservableObject {
         var needs: Needs?
     }
     private struct Candidate: Encodable { let key: String; let level: String; let minutes: Int; let title: String }
-    private struct StudyBody: Encodable { let day: String; let days: [PlanMemory.Day]; let candidates: [Candidate]; let language: String }
+    private struct StudyBody: Encodable { let day: String; let days: [PlanMemory.Day]; let candidates: [Candidate]; let asked: [String]; let language: String }
     private struct TextBody: Encodable { let text: String }
     private struct ResultBody: Codable, Equatable { let id: String; let score: Double }
     private struct Saved: Decodable { let saved: Bool }
@@ -88,7 +88,7 @@ final class CoachGuideStore: ObservableObject {
         defer { isStudying = false }
         let day = DayPlanStore.shared
         let candidates = await day.candidates(container).map { Candidate(key: $0.key, level: $0.level, minutes: $0.minutes, title: $0.title) }
-        let body = StudyBody(day: DayPlanStore.dayKey(.now), days: Array(day.memory.days.suffix(14)), candidates: candidates, language: Localizer.shared.isEnglish ? "en" : "ar")
+        let body = StudyBody(day: DayPlanStore.dayKey(.now), days: Array(day.memory.days.suffix(14)), candidates: candidates, asked: AskedAbout.all(), language: Localizer.shared.isEnglish ? "en" : "ar")
         do {
             let answer = try await api.send(path: "guide/study", method: "POST", body: body, response: Answer.self, bearerToken: token)
             if let guide = answer.guide { set(guide) }

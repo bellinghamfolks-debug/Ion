@@ -58,7 +58,7 @@ struct TodayView: View {
         guard let catalog = try? await container.courseRepository.catalog() else { return }
         let word = DailyContentEngine.wordOfTheDay(catalog: catalog, level: session.selectedLevel)
         DailyWord.share(word.map { DailyWord(w: $0.english, ar: $0.arabic, ex: $0.example, exAr: $0.exampleArabic) },
-                        due: await container.vocabularyRepository.dueCards(on: .now).count)
+                        due: await container.vocabularyRepository.dueCards(on: .now).count, left: store.plan.flatMap { $0.steps.isEmpty ? nil : $0.minutesLeft })
         WidgetCenter.shared.reloadAllTimelines()
     }
 

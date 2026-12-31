@@ -6,6 +6,8 @@ struct PieceView: View {
     var domain: AdvancedSkillDomain = .listening
     /// The rest of the series, to go on to the next chapter or episode.
     var following: [LibraryPiece] = []
+    /// Real-life listening starts without the text.
+    var hearFirst = false
 
     @EnvironmentObject private var container: AppContainer
     @ObservedObject private var player = LongPlayer.shared
@@ -13,13 +15,16 @@ struct PieceView: View {
     @AppStorage("library.accent") private var accent = "original"
     @State private var wordsLine: IndexedLine?
     @State private var heard = false
-    @State private var showsText = true
+    @State private var textChoice: Bool?
+    @State private var comeback: [ReviewCard] = []
+    @State private var added = false
     @State private var downloading = false
     @State private var downloaded = false
     @State private var practising: SpeechDrillText?
 
     struct IndexedLine: Identifiable { let id: Int; let line: LibraryLine }
 
+    private var showsText: Bool { textChoice ?? !hearFirst }
     private var isMine: Bool { player.isPlaying && player.sourceID == piece.id }
 
     var body: some View {
@@ -34,11 +39,20 @@ struct PieceView: View {
                 }
                 playerCard
                 if !piece.words.isEmpty {
-                    DisclosureGroup(LE("كلمات تساعدك قبل الاستماع", "Words to know first")) {
+                    DisclosureGroup(LE("كلمات تساعدك قبل أن تبدأ", "Words to know first")) {
                         VStack(alignment: .leading, spacing: 8) {
                             ForEach(piece.words) { WordRow(english: $0.en, arabic: $0.ar, example: $0.example ?? "") }
+                            Button(added ? LE("أُضيفت إلى مراجعتك", "Added to your review") : LE("أضف هذه الكلمات إلى مراجعتي", "Add these words to my review"),
+                                   systemImage: added ? "checkmark.circle.fill" : "plus.circle.fill") { addWords() }
+                                .disabled(added)
                         }
                         .padding(.top, 8)
+                    }
+                }
+                if !comeback.isEmpty {
+                    InfoCard(title: LE("كلمات من مراجعتك ستلقاها هنا", "Words from your review you'll meet here"), systemImage: "arrow.triangle.2.circlepath", tint: AppTheme.accentTeal) {
+                        SpokenEnglish(comeback.prefix(8).map(\.word.english).joined(separator: ", ")).fontWeight(.semibold)
+                        Text(LE("حاول أن تتذكر معنى كل كلمة حين تصل إليها، قبل أن تفتح الترجمة.", "When you reach each one, try to recall its meaning before opening the translation."))
                     }
                 }
                 if let phrases = piece.phrases {
@@ -69,7 +83,11 @@ struct PieceView: View {
         .screenBackground()
         .diagnosticsScreen("LibraryPiece")
         .navigationBarTitleDisplayMode(.inline)
-        .navigationTitle(LE("استماع", "Listening"))
+        .navigationTitle(domain == .reading ? LE("قراءة", "Reading") : LE("استماع", "Listening"))
+        .task {
+            let cards = await container.vocabularyRepository.allCards().filter { $0.lastReviewedAt != nil && !ProgressForecast.isMastered($0) }
+            comeback = await LibraryStore.shared.returning(cards, in: piece)
+        }
         .sheet(item: $wordsLine) { SentenceWordsView(line: $0.line) }
         .sheet(item: $practising) { item in NavigationStack { SpeechDrillView(text: item.text) } }
         .accessibilityAction(.magicTap) { isMine ? player.toggle() : start() }
@@ -140,8 +158,9 @@ struct PieceView: View {
             HStack {
                 Text(LE("النص", "Text")).font(.title3.bold()).accessibilityAddTraits(.isHeader)
                 Spacer()
-                Button(showsText ? LE("إخفاء النص", "Hide text") : LE("إظهار النص", "Show text")) { showsText.toggle() }
+                Button(showsText ? LE("إخفاء النص", "Hide text") : LE("إظهار النص", "Show text")) { textChoice = !showsText }
             }
+            if !showsText, hearFirst { Text(LE("اسمع المقطع مرتين دون النص، ثم أجب عن الأسئلة، وبعدها افتح النص لتتأكد.", "Listen twice without the text, answer the questions, then open the text to check.")) }
             Toggle(LE("الترجمة العربية", "Arabic translation"), isOn: $showsTranslation)
             if showsText {
                 ForEach(Array(piece.lines.enumerated()), id: \.offset) { index, line in row(line, index: index) }
@@ -175,6 +194,17 @@ struct PieceView: View {
     }
 
     // MARK: - Actions
+
+    private func addWords() {
+        added = true
+        Task {
+            await container.vocabularyRepository.add(words: piece.words.map { word in
+                let line = piece.lines.first { $0.text.range(of: word.en, options: .caseInsensitive) != nil }
+                return VocabularyWord(id: "saved-" + word.en.lowercased(), english: word.en, arabic: word.ar, example: line?.text ?? "", exampleArabic: line?.ar ?? "", partOfSpeech: "", phonetic: nil)
+            })
+            FeedbackSoundEngine.shared.play(.saved)
+        }
+    }
 
     private var steps: [LongPlayer.Step] {
         piece.lines.enumerated().map { index, line in

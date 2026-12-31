@@ -310,7 +310,8 @@ struct CareerTracksView: View {
     @EnvironmentObject private var container: AppContainer
     @State private var lessons: [LibraryPiece] = []
     @State private var finished: Set<String> = []
-    private let areas = [("business", LE("الأعمال", "Business")), ("health", LE("الصحة", "Health")), ("tech", LE("التقنية", "Technology")), ("travel", LE("السفر والضيافة", "Travel and hospitality"))]
+    private let areas = [("business", LE("الأعمال", "Business")), ("health", LE("الصحة", "Health")), ("tech", LE("التقنية", "Technology")), ("travel", LE("السفر والضيافة", "Travel and hospitality")),
+                         ("advanced", LE("مواقف مهنية متقدمة", "Advanced professional situations"))]
 
     var body: some View {
         List {

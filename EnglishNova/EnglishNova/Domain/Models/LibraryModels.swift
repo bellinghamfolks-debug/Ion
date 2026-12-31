@@ -15,6 +15,8 @@ struct LibraryQuiz: Codable, Hashable, Identifiable {
     let choices: [String]
     let answer: String
     let why: String
+    /// What a reading question asks for: infer, purpose, word, detail, main or tone.
+    var kind: String?
     var id: String { q + answer }
 }
 

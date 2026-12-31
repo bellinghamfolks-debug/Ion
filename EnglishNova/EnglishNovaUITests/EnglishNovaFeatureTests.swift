@@ -48,6 +48,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("4 Create account") { createAccount() }
         step("5 Lesson signed in") { playFirstLesson(expectCoach: paid) }
         step("5b Every new screen opens") { newScreens() }
+        step("5b2 Courses and the daily plan") { courses() }
         step("5c Library: a full episode") { library() }
         step("5d Audio lesson") { audioLesson() }
         step("5e Friend group") { group() }
@@ -245,6 +246,43 @@ final class EnglishNovaFeatureTests: XCTestCase {
             shot("new-\(name)")
             check(app.navigationBars.buttons.firstMatch.exists, "screen \(name) opened")
         }
+        backToRoot()
+    }
+
+    private func courses() {
+        for name in ["تعلّم الكتابة", "اكتب الجملة بنفسك", "مقالات بمستواك", "مواقف واقعية للاستماع", "مهمات تكلّم", "الأصوات الصعبة داخل الجمل"] {
+            openTab("التدريب")
+            tap(name, contains: true)
+            sleep(2)
+            shot("course-\(name)")
+            // Open the first item too: each kind has its own screen.
+            let first = app.collectionViews.cells.element(boundBy: name.hasPrefix("الأصوات") ? 0 : 1)
+            if check(first.waitForExistence(timeout: 6), "\(name) lists its content") { first.tap() }
+            sleep(2)
+            shot("item-\(name)")
+        }
+        openTab("التدريب")
+        tap("القواعد خطوة خطوة", contains: true)
+        let lesson = app.collectionViews.cells.element(boundBy: 1)
+        guard check(lesson.waitForExistence(timeout: 6), "grammar lessons are listed") else { return }
+        lesson.tap()
+        let answer = app.descendants(matching: .any)["produce.answer"].firstMatch
+        if check(scrollTo(answer, maxSwipes: 25), "a written exercise exists") {
+            answer.tap()
+            answer.typeText("I dont know")
+            btn("produce.check").tap()
+            sleep(1)
+            shot("produce-hint")
+            check(btn("produce.reveal").exists, "a wrong answer gets a second try")
+            btn("produce.reveal").tap()
+            check(btn("produce.next").waitForExistence(timeout: 4), "the answer is shown with its reason")
+            shot("produce-answer")
+        }
+        openTab("اليوم")
+        let plan = btn("home.plan")
+        if check(scrollTo(plan), "the full plan is on Today") { plan.tap() }
+        check(btn("plan.next").waitForExistence(timeout: 20), "the plan is ready")
+        shot("daily-plan")
         backToRoot()
     }
 
@@ -571,7 +609,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         var found = element.waitForExistence(timeout: timeout)
         // Long lists load lazily: scroll down to look further before giving up.
         var swipes = 0
-        while (!found || !element.isHittable) && swipes < 6 {
+        while (!found || !element.isHittable) && swipes < 10 {
             app.swipeUp()
             swipes += 1
             found = element.waitForExistence(timeout: 1.5)

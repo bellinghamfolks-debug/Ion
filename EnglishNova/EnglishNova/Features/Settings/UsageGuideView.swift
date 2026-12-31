@@ -125,6 +125,8 @@ struct UsageGuideView: View {
                    "Today's focus is a step that changes daily: the app picks it from your weakest recent skill, or from words you are about to forget."),
                 LE("زر «ابدأ الجلسة» يفتح الخطوة التالية مباشرة. الخطوة المنتهية تبقى ظاهرة بعلامة صح.",
                    "The Start session button opens the next step. Finished steps stay visible with a check mark."),
+                LE("تحت الخطوات «خطة اليوم كاملة»: تملأ وقتك اليومي كله، حتى أربع ساعات، من كل محتوى التطبيق. المهارة الأضعف تأخذ وقتًا أكثر، والنصوص التي فيها كلماتك تأتي أولًا.",
+                   "Under the steps is Today's full plan: it fills your whole daily time, up to four hours, from everything in the app. Weaker skills get more time, and texts that use your own words come first."),
                 LE("تتغير الجلسة يوميًا بحسب ما حان وقت مراجعته وما أخطأت فيه. في الأيام الخفيفة تكون أقصر.",
                    "The session changes daily with what is due and what you missed. It is shorter on light days."),
                 LE("«كلمة اليوم» تعطيك كلمة من مستواك مع مثال ونطق، ويمكنك إضافتها إلى مراجعتك.",
@@ -152,6 +154,31 @@ struct UsageGuideView: View {
                    "Each lesson adds exercises from its own words: matching, true or false, listen and type, dictation, understanding a full sentence by ear, translating into English, and five where you speak."),
                 LE("درجة الدرس ليست نسبة الصحيح فقط؛ نوع المهمة ومستوى CEFR يؤثران في وزنها. الملخص يعرض كلمات الدرس وما صحّحته.",
                    "The lesson score isn't just percent correct; task type and CEFR level affect the weighting. The summary lists the lesson's words and what you fixed.")
+            ]
+        ),
+        .init(
+            title: LE("دورات من A1 إلى C1", "Courses from A1 to C1"),
+            icon: "square.and.pencil",
+            tint: AppTheme.brandSecondary,
+            steps: [
+                .init(icon: "book.fill", title: LE("افهم", "Understand")),
+                .init(icon: "square.and.pencil", title: LE("اكتب من ذاكرتك", "Write from memory")),
+                .init(icon: "calendar", title: LE("بعد أيام", "Days later")),
+                .init(icon: "checkmark.seal.fill", title: LE("أتقنت", "Mastered"))
+            ],
+            points: [
+                LE("تجدها أول تبويب «التدريب»: القواعد، والكتابة، والجمل، والمقالات، والمواقف الواقعية، ومهمات التكلم، والأصوات داخل الجمل.",
+                   "You find them at the top of Practice: grammar, writing, sentences, articles, real-life listening, speaking missions and sounds in sentences."),
+                LE("تكتب الجملة بنفسك دون خيارات. لا يهم إن كتبت I am أو I'm. لك محاولتان، ثم ترى الجواب وسببه، وتعود الجملة في آخر الدرس.",
+                   "You write each sentence yourself, with nothing to choose from. I am and I'm are both fine. You get two tries, then the answer and the reason, and the sentence comes back at the end of the lesson."),
+                LE("النجاح مرة لا يعني الإتقان. بعد ثلاثة أيام على الأقل يأتيك «اختبار التثبيت» بجمل أخرى على القاعدة نفسها، وعندها فقط تُحسب متقنة. وكذلك اختبار كل وحدة.",
+                   "Passing once is not mastery. At least three days later comes a second check with other sentences on the same rule; only then does it count as mastered. Unit tests work the same way."),
+                LE("درس الكتابة: خطة، ونموذج جيد وآخر ضعيف، ثم مسودتك وقائمة تتحقق وأنت تكتب. تصحيح المدرّب اختياري، والمسودة تبقى في جهازك.",
+                   "A writing lesson has a plan, a good and a weak model, then your draft with a checklist that updates as you type. The coach's correction is optional, and the draft stays on your device."),
+                LE("مهمة التكلم: الموقف نفسه ثلاث مرات بوقت أقصر كل مرة. تُرسل المحاولة الأولى والثالثة للتقييم، والثانية لك وحدك.",
+                   "A speaking mission repeats one situation three times with less time each time. The first and third tries are sent for feedback; the second is just for you."),
+                LE("في «مواقف واقعية للاستماع» يبدأ المقطع دون نص. اسمعه مرتين وأجب، ثم افتح النص.",
+                   "Real-life listening starts without the text. Listen twice, answer, then open the text.")
             ]
         ),
         .init(
@@ -224,8 +251,8 @@ struct UsageGuideView: View {
             points: [
                 LE("«اختبار تحديد المستوى» في «التدريب» يتكيّف مع إجاباتك ويحدد مستواك ومستوى كل مهارة في 10 إلى 15 دقيقة. اختر «لا أعرف» بدل التخمين لنتيجة أدق، ويمكنك إضافة قسمي التحدّث والكتابة. بعده تختار أن تبدأ من مستواك، فتُعلَّم المستويات الأقل في المسار على أنك تجاوزتها، ويكتب لك المدرّب تقريرًا وخطة لأسبوعين.",
                    "The placement test in Practice adapts to your answers and finds your level and each skill's level in 10 to 15 minutes. Choose “I don't know” instead of guessing for a more accurate result, and add the speaking and writing parts if you like. Afterwards you can start at your level, the lower levels are marked as passed in your path, and your coach writes a report and a two-week plan."),
-                LE("أعد الاختبار كل شهر تقريبًا لترى تقدّمك في رسم يقارن نتائجك.",
-                   "Retake it about once a month to see your progress on a chart of your results."),
+                LE("كل ثمانية أسابيع يذكّرك التطبيق بإعادة الاختبار، ثم يقارن النتيجة بالسابقة: مستواك، وكل مهارة، وكم درست بينهما.",
+                   "Every eight weeks the app reminds you to retake it, then compares the result with the last one: your level, each skill, and how much you studied in between."),
                 LE("«اختبار تجريبي كامل» يقدّم اختبارين كاملين لكل من IELTS Listening وReading بالشكل الحقيقي: أربعة أجزاء أو ثلاثة نصوص وأربعون سؤالًا ووقت حقيقي، بلا تصحيح حتى التسليم، مع خيار وقت إضافي 25٪. أسئلته لا تظهر في التدريب، وأول محاولة لكل اختبار هي التي تُحتسب.",
                    "The full mock test offers two complete IELTS Listening and Reading tests in the real format: four parts or three passages, 40 questions and real timing, no marking until you submit, and an optional 25% extra time. Its questions never appear in practice, and only your first attempt at each test counts."),
                 LE("في Listening يتكلم كل متحدث بصوت طبيعي خاص بلهجة بريطانية أو أمريكية، وتكتب إجابات الإكمال بنفسك مع الالتزام بحد الكلمات كما في الاختبار.",
@@ -391,8 +418,8 @@ struct UsageGuideView: View {
             points: [
                 LE("في «التدريب ثم مسارات إضافية»: القراءة من الصفر، وآلاف الكلمات الشائعة داخل عبارات جاهزة، والأفعال المركبة والتعابير، والقواعد بالمقارنة مع العربية.",
                    "In Practice › More tracks: reading from zero, thousands of common words inside ready phrases, phrasal verbs and idioms, and grammar compared with Arabic."),
-                LE("مسارات مهنية: الأعمال والصحة والتقنية والسفر. كل درس فيه حوار وعبارات وتمثيل موقف مع المدرّس.",
-                   "Career tracks: business, health care, technology and travel. Each lesson has a dialogue, phrases and a role-play with the tutor."),
+                LE("مسارات مهنية: الأعمال والصحة والتقنية والسفر، ومواقف متقدمة مثل التفاوض والعروض. كل درس فيه حوار وعبارات وتمثيل موقف مع المدرّس.",
+                   "Career tracks: business, health care, technology, travel, and advanced situations such as negotiating and presenting. Each lesson has a dialogue, phrases and a role-play with the tutor."),
                 LE("نماذج STEP كاملة للتدريب كتبناها نحن على شكل الاختبار، وليست أسئلة من اختبارات سابقة.",
                    "Full STEP practice forms, written by us in the test's format; they are not questions from past tests."),
                 LE("«الإنجليزية ببرايل» يشرح الاختصارات في برايل الإنجليزي الموحد نقطة نقطة.",

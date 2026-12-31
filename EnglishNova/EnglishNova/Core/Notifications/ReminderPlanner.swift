@@ -14,6 +14,8 @@ enum ReminderPlanner {
         var dueReviews: Int
         var openMistakes: Int
         var nextLessonTitle: String?
+        /// Eight weeks since the last level test. Said once a week, not every day.
+        var measureDue = false
     }
 
     struct Reminder: Equatable {
@@ -38,6 +40,10 @@ enum ReminderPlanner {
     }
 
     static func personalized(_ context: Context) -> (title: String, body: String) {
+        if context.measureDue {
+            return (LE("قس تقدمك", "Measure your progress"),
+                    LE("مرت أسابيع على آخر اختبار لمستواك. أعده لتعرف ما الذي تغيّر.", "It has been weeks since your last level test. Take it again to see what changed."))
+        }
         if context.streak >= 2 {
             return (LfE("سلسلتك %@ أيام", "Your %@-day streak", "\(context.streak)"),
                     LE("جلسة قصيرة اليوم تحافظ عليها.", "A short session today keeps it going."))

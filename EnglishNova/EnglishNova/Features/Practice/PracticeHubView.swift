@@ -8,11 +8,11 @@ struct PracticeHubView: View {
     @State private var quota: AIQuota?
     @State private var lastPlacement: Date?
 
-    /// "Find your level", or a reminder to measure progress when the last test is over a month old.
+    /// "Find your level", or a reminder to measure progress when the last test is over eight weeks old.
     private var placementDetail: String {
         guard let lastPlacement else { return LE("اعرف مستواك الحالي في 10 إلى 15 دقيقة", "Find your current level in 10 to 15 minutes") }
         let days = Calendar.current.dateComponents([.day], from: lastPlacement, to: .now).day ?? 0
-        if days >= 30 {
+        if days >= ProgressMeasure.interval {
             return LfE("مرّ %@ يومًا على آخر اختبار: أعده لتقيس تقدّمك", "%@ days since your last test: retake it to measure your progress", "\(days)")
         }
         return LfE("آخر اختبار قبل %@ يومًا", "Last taken %@ days ago", "\(days)")
@@ -45,6 +45,32 @@ struct PracticeHubView: View {
                 Entry(id: "daily-episode", title: LE("حلقتك اليومية", "Your daily episode"),
                       detail: LE("بودكاست قصير من كلماتك وأخطائك كل يوم", "A short daily podcast from your words and mistakes"),
                       systemImage: "headphones", tint: AppTheme.brandSecondary) { AnyView(DailyEpisodeView()) },
+            ]),
+            PracticeGroup(id: "courses", title: LE("دورات من A1 إلى C1", "Courses from A1 to C1"), entries: [
+                Entry(id: "plan", title: LE("خطة اليوم كاملة", "Today's full plan"),
+                      detail: LE("تختار من كل المحتوى بحسب نقاط ضعفك ووقتك", "Chosen from everything here, by your weak spots and your time"),
+                      systemImage: "list.bullet.clipboard.fill", tint: AppTheme.brand) { AnyView(DailyPlanView()) },
+                Entry(id: "grammar-course", title: LE("القواعد خطوة خطوة", "Grammar step by step"),
+                      detail: LE("ستون درسًا تكتب فيها القاعدة بنفسك، ثم تُختبر بها بعد أيام", "Sixty lessons: write each rule yourself, then be tested on it days later"),
+                      systemImage: "textformat", tint: AppTheme.brandSecondary) { AnyView(GrammarCourseView()) },
+                Entry(id: "writing-course", title: LE("تعلّم الكتابة", "Learn to write"),
+                      detail: LE("ستون درسًا من الجملة إلى المقال: خطة ونموذج ومسودة وقائمة تحقق", "Sixty lessons from a sentence to an essay: plan, model, draft and checklist"),
+                      systemImage: "pencil.line", tint: AppTheme.brand) { AnyView(WritingCourseView()) },
+                Entry(id: "produce", title: LE("اكتب الجملة بنفسك", "Write the sentence yourself"),
+                      detail: LE("ترجمة وتصحيح وإعادة صياغة وردود، دون خيارات جاهزة", "Translate, correct, rewrite and reply, with nothing to choose from"),
+                      systemImage: "square.and.pencil", tint: AppTheme.streak) { AnyView(ProduceSetsView()) },
+                Entry(id: "articles", title: LE("مقالات بمستواك", "Articles at your level"),
+                      detail: LE("ستون مقالًا، وأسئلة عن قصد الكاتب وما لم يقله صراحة", "Sixty articles with questions about what the writer means"),
+                      systemImage: "doc.richtext", tint: AppTheme.accentTeal) { AnyView(ArticlesView()) },
+                Entry(id: "situations", title: LE("مواقف واقعية للاستماع", "Real-life listening"),
+                      detail: LE("أربعون حوارًا كما يتكلم الناس فعلًا، تسمعها أولًا دون النص", "Forty conversations as people really talk, heard first without the text"),
+                      systemImage: "ear.and.waveform", tint: AppTheme.accentTeal) { AnyView(SituationsView()) },
+                Entry(id: "missions", title: LE("مهمات تكلّم", "Speaking missions"),
+                      detail: LE("ثمانون موقفًا، كل موقف ثلاث مرات بوقت أقصر", "Eighty situations, each three times with less time"),
+                      systemImage: "person.wave.2.fill", tint: AppTheme.warning) { AnyView(MissionsView()) },
+                Entry(id: "sound-drills", title: LE("الأصوات الصعبة داخل الجمل", "Hard sounds in sentences"),
+                      detail: LE("عشرون تدريبًا على أصعب الأصوات على المتحدث بالعربية", "Twenty drills on the sounds hardest for Arabic speakers"),
+                      systemImage: "waveform.and.mic", tint: AppTheme.streak) { AnyView(SoundDrillsView()) }
             ]),
             PracticeGroup(id: "library", title: LE("استمع واقرأ", "Listen and read"), entries: [
                 Entry(id: "library", title: LE("مكتبة الاستماع", "Listening library"),

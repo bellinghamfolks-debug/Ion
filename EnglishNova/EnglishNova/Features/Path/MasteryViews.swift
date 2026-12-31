@@ -11,6 +11,7 @@ struct UnitTestView: View {
     @State private var typed: [String: String] = [:]
     @State private var score: Double?
     @State private var missed: Set<String> = []
+    @State private var stage: DelayedMastery.Stage = .new
 
     private var paper: UnitMastery.Paper { UnitMastery.paper(for: unit, attempt: attempt) }
 
@@ -19,6 +20,7 @@ struct UnitTestView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 Text(LE("اختبار إتقان الوحدة", "Unit mastery test")).font(.title.bold()).accessibilityAddTraits(.isHeader)
+                if let label = DelayedMastery.label(stage) { Text(label).font(.subheadline.weight(.semibold)).foregroundStyle(AppTheme.accentTeal) }
                 if let score { result(score) } else {
                     Text(LE("النجاح من ٨٠٪. ما لا تتقنه يعود إلى مراجعتك مع الدرس الذي يشرحه.", "The pass mark is 80%. What you miss goes back to your review, with the lesson that teaches it."))
                 }
@@ -32,6 +34,11 @@ struct UnitTestView: View {
         .diagnosticsScreen("UnitTest")
         .navigationTitle(LE(unit.titleAr, unit.titleEn))
         .navigationBarTitleDisplayMode(.inline)
+        .task { await refresh() }
+    }
+
+    private func refresh() async {
+        stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: await container.progressRepository.snapshot().knowledgeStates)
     }
 
     private func choice(_ item: LibraryQuiz, number: Int) -> some View {
@@ -65,7 +72,9 @@ struct UnitTestView: View {
     private func result(_ score: Double) -> some View {
         let passed = score >= UnitMastery.passMark
         return InfoCard(title: LfE("نتيجتك %@٪", "Your score: %@%", "\(Int((score * 100).rounded()))"), systemImage: passed ? "checkmark.seal.fill" : "arrow.uturn.backward.circle.fill", tint: passed ? AppTheme.success : AppTheme.warning) {
-            Text(passed ? LE("أتقنت هذه الوحدة.", "You have mastered this unit.") : LE("لم تُتقن بعد. راجع هذه الدروس ثم أعد الاختبار بأسئلة أخرى.", "Not yet. Go over these lessons, then take it again with other questions."))
+            Text(passed ? (stage == .mastered ? LE("أتقنت هذه الوحدة: نجحت فيها مرتين تفصل بينهما أيام.", "You have mastered this unit: you passed it twice, days apart.")
+                                              : LE("نجحت. نعيد اختبارها بأسئلة أخرى بعد ثلاثة أيام، فإن نجحت حُسبت متقنة.", "Passed. In three days we test it again with other questions; pass that and it counts as mastered."))
+                        : LE("لم تُتقن بعد. راجع هذه الدروس ثم أعد الاختبار بأسئلة أخرى.", "Not yet. Go over these lessons, then take it again with other questions."))
             ForEach(UnitMastery.lessons(teaching: missed, in: unit)) { lesson in NavigationLink(LE(lesson.titleAr, lesson.titleEn)) { LessonPlayerView(lesson: lesson) } }
             Button(LE("اختبار جديد", "New test")) { attempt += 1; answers = [:]; typed = [:]; missed = []; self.score = nil }.buttonStyle(.bordered)
         }
@@ -85,7 +94,13 @@ struct UnitTestView: View {
             let words = unit.lessons.flatMap(\.vocabulary).filter { missed.contains($0.english) }
             await container.vocabularyRepository.add(words: words)
             for word in words { await container.vocabularyRepository.grade(cardID: word.id, grade: .again, now: .now) }
-            await container.progressRepository.recordKnowledge(itemID: UnitMastery.knowledgeID(unit), score: value, at: .now)
+            // Days after the first pass, this is the second check. A score under the pass mark never counts as a success.
+            let id = UnitMastery.knowledgeID(unit)
+            let counted = value >= UnitMastery.passMark ? value : min(value, DelayedMastery.passMark - 0.01)
+            await container.progressRepository.recordPracticeSession(.init(
+                id: UUID().uuidString, domain: .vocabulary, sourceID: stage == .due ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
+                level: level, score: counted, minutes: 8, createdAt: .now, details: []))
+            await refresh()
             await container.session.award(points: 10 + Int(value * 20))
         }
     }

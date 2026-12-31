@@ -20,6 +20,13 @@ actor LibraryStore {
     func fastSpeech() -> [FastSpeechLesson] { load("fast") }
     func stepForms() -> [STEPForm] { load("step") }
     func extraWords() -> [ExtraWord] { load("words") }
+    func grammar() -> [GrammarLesson] { load("grammar") }
+    func writing() -> [WritingLesson] { load("writing") }
+    func produceSets() -> [ProduceSet] { load("produce") }
+    func articles() -> [Article] { load("articles") }
+    func situations() -> [LibraryPiece] { load("situations") }
+    func missions() -> [SpeakingMission] { load("missions") }
+    func drills() -> [SoundSentences] { load("drills") }
 
     private func load<Item: Decodable>(_ name: String) -> [Item] {
         if let ready = cache[name] as? [Item] { return ready }
@@ -33,6 +40,43 @@ actor LibraryStore {
         } catch {
             DiagnosticsCenter.shared.log("library", "تعذر قراءة ملف من المكتبة", ["file": name, "error": String(describing: error).prefix(300).description])
             return []
+        }
+    }
+
+    /// The extended vocabulary, ten at a time, in order of use inside each level.
+    struct WordSet: Hashable, Identifiable { let id: String; let words: [ExtraWord] }
+
+    func wordSets() -> [WordSet] {
+        let words = extraWords()
+        return ["A1", "A2", "B1", "B2", "C1"].flatMap { level -> [WordSet] in
+            let list = words.filter { $0.l == level }
+            return stride(from: 0, to: list.count, by: 10).map { start in
+                let set = Array(list[start..<min(start + 10, list.count)])
+                return WordSet(id: "words-" + set[0].w, words: set)
+            }
+        }
+    }
+
+    // MARK: - Meeting a word again
+
+    private var wordIndex: [String: Set<String>] = [:]
+
+    /// The words of a text, each with its likely dictionary forms. Kept, because the plan asks for them every day.
+    func words(of piece: LibraryPiece) -> Set<String> {
+        if let ready = wordIndex[piece.id] { return ready }
+        let text = piece.lines.map(\.text).joined(separator: " ")
+        let found = Set(text.split(whereSeparator: { !$0.isLetter && $0 != "'" && $0 != "’" }).flatMap { Self.baseForms(String($0)) })
+        wordIndex[piece.id] = found
+        return found
+    }
+
+    /// Which of the learner's own words this piece uses, so they are met again in real sentences.
+    func returning(_ cards: [ReviewCard], in piece: LibraryPiece) -> [ReviewCard] {
+        let words = words(of: piece)
+        return cards.filter { card in
+            let parts = card.word.english.lowercased().split(separator: " ").map(String.init)
+            if parts.count > 1 { return piece.lines.contains { $0.text.range(of: card.word.english, options: .caseInsensitive) != nil } }
+            return parts.first.map(words.contains) ?? false
         }
     }
 

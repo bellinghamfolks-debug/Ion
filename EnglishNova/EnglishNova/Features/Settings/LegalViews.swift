@@ -40,7 +40,7 @@ struct PrivacyView: View {
     var body: some View {
         LegalDocumentView(
             title: L("سياسة الخصوصية"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
             intro: privacyIntro,
             sections: privacySections
         )
@@ -66,7 +66,9 @@ struct PrivacyView: View {
             ]),
             .init(title: "تقدّمك في التعلّم", paragraphs: [
                 "عند استخدام المزامنة، يرفع التطبيق نسخة من بيانات تعلّمك إلى حسابك. قد تشمل الدروس والنتائج والنقاط والمراجعات والمفردات والإعدادات وسجل التدريب والأخطاء التعليمية وتقارير النطق المبنية على النص الذي تعرّف إليه النظام.",
-                "تُستخدم هذه البيانات لاستعادة تقدّمك على أجهزتك ولتخصيص بعض ميزات التعلّم."
+                "تُستخدم هذه البيانات لاستعادة تقدّمك على أجهزتك ولتخصيص بعض ميزات التعلّم.",
+                "إذا كان لديك حساب، تُحفظ خطة يومك وما أنهيته منها لتجد اليوم نفسه على أجهزتك. ويعدّ الخادم الأخطاء التي تتكرر معك، من أجهزتك ومن مكالماتك، لتدخل في أيامك. وتقف هذه الأعداد إذا أوقفت «التخصيص من تقدّمي».",
+                "إذا وافقت على المساعدة في اكتشاف الأسئلة الخطأ، يُرسل عدد الإجابات الصحيحة والخاطئة لكل سؤال، دون اسمك أو حسابك أو إجابتك. الخيار متوقف حتى تختاره، وتوقفه من «الخصوصية» متى شئت. وزر «في السؤال خطأ؟» يرسل بلاغًا عن السؤال وحده، دون اسمك."
             ]),
             .init(title: "الذكاء الاصطناعي", paragraphs: [
                 "عند استخدام ميزة تعمل بالذكاء الاصطناعي عبر الإنترنت (المدرّب، الكتابة، الشرح، المدرّب الفوري ونصائحه، القصص التفاعلية، حلقة اليوم)، يُرسل المحتوى اللازم لتنفيذ طلبك إلى خادم EnglishNova، ثم إلى مزوّد ذكاء اصطناعي سحابي يتعامل معه الخادم لإنشاء الرد. لا يُستخدم محتواك لإعلانات.",
@@ -132,7 +134,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "بيانات تبقى على جهازك", paragraphs: [
                 "صورة الملف الشخصي المختارة داخل التطبيق تبقى على الجهاز ولا تُرفع إلى خادم EnglishNova.",
-                "تبقى على جهازك أيضًا: جلسة اليوم وما أنجزته فيها، وحماية السلسلة، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة، وتسجيلات «صوتي كل شهر»، والدروس التي صنعتها من نصوصك، ومسودات دروس الكتابة ما لم تطلب تصحيحها، وخطة اليوم، والأصوات التي نزّلتها.",
+                "تبقى على جهازك أيضًا إن لم يكن لديك حساب: خطة يومك وما أنجزته فيها. ويبقى عليه دائمًا: حماية السلسلة قبل المزامنة، ومكانك داخل الدرس، واختيارك للصوت، ونتائج الاختبارات التجريبية قبل المزامنة، وتسجيلات «صوتي كل شهر»، والدروس التي صنعتها من نصوصك، ومسودات دروس الكتابة ما لم تطلب تصحيحها، والأصوات التي نزّلتها.",
                 "رمز جلسة تسجيل الدخول يُحفظ في Keychain على الجهاز. كما قد تبقى محادثات المدرّب وملفات النسخ المحلية داخل مساحة التطبيق إلى أن تحذفها أو تحذف التطبيق."
             ]),
             .init(title: "التشخيص", paragraphs: [
@@ -169,7 +171,9 @@ struct PrivacyView: View {
             ]),
             .init(title: "Learning progress", paragraphs: [
                 "When sync is used, the app uploads a copy of your learning data to your account. This can include lessons, scores, points, reviews, vocabulary, settings, practice history, learning mistakes, and text-based pronunciation reports.",
-                "This data is used to restore progress across devices and personalize learning features."
+                "This data is used to restore progress across devices and personalize learning features.",
+                "If you have an account, your day's plan and what you finished of it are kept so you find the same day on your devices. The server also counts mistakes that keep coming back, from your devices and your calls, so they can join your days. These counts stop if you turn off Personalise from my progress.",
+                "If you agree to help find questions with mistakes, we receive how many times each question was right or wrong, without your name, account or answer. It is off until you choose it, and you can turn it off in Privacy at any time. The “Something wrong with the question?” button reports that one question, without your name."
             ]),
             .init(title: "Artificial intelligence", paragraphs: [
                 "When you use an online AI feature (tutor, writing, explanations, the instant coach and its tips, interactive stories, the daily episode), the content needed for your request is sent to the EnglishNova server and then to a cloud AI provider the server works with to generate a response. Your content is not used for advertising.",
@@ -235,7 +239,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "Data on your device", paragraphs: [
                 "Your in-app profile photo remains on your device. The sign-in session token is stored in Keychain. Tutor history and local backup files may also remain in the app's local storage until removed.",
-                "Today's session progress, streak freezes, your voice choice, mock-test results before sync, My voice each month recordings, lessons made from your texts, drafts in writing lessons unless you ask for a correction, today's plan and downloaded voices also stay on your device."
+                "Without an account, your day's plan and progress stay on your device too. Always on your device: streak freezes before sync, your place inside a lesson, your voice choice, mock-test results before sync, My voice each month recordings, lessons made from your texts, drafts in writing lessons unless you ask for a correction, and downloaded voices."
             ]),
             .init(title: "Diagnostics", paragraphs: [
                 "The app keeps a technical log on your device to find faults: screens opened, how long they took to load, network and audio errors, hangs and crashes. It never contains your answers, what you say or your password, and emails and tokens are removed automatically.",
@@ -268,7 +272,7 @@ struct TermsOfUseView: View {
     var body: some View {
         LegalDocumentView(
             title: L("شروط الاستخدام"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
             intro: termsIntro,
             sections: termsSections
         )
@@ -387,7 +391,7 @@ struct AccessibilityStatementView: View {
     var body: some View {
         LegalDocumentView(
             title: L("بيان الوصولية"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.1)", "Last updated: December 31, 2026 (version 3.1)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
             intro: LE("نريد أن يتعلّم الجميع الإنجليزية في EnglishNova، ومنهم من يستخدم VoiceOver أو التحكم بالمفاتيح أو الخط الكبير. نسعى إلى مطابقة إرشادات WCAG 2.2 بمستوى AA وإرشادات Apple للوصولية، ونصلح ما يُبلَّغ عنه بأولوية.",
                       "We want everyone to learn English with EnglishNova, including people who use VoiceOver, Switch Control or large text. We aim to meet WCAG 2.2 Level AA and Apple's accessibility guidelines, and we fix reported issues as a priority."),
             sections: sections
@@ -401,12 +405,12 @@ struct AccessibilityStatementView: View {
                    "Every button and control has a clear name, and headings are marked so you can move between them with the rotor. Decorative images are hidden from the screen reader."),
                 LE("النقر المزدوج بإصبعين (Magic Tap) يعيد صوت السؤال في الدروس، ويبدأ التسجيل أو يوقفه في مدرّب النطق.",
                    "A two-finger double-tap (Magic Tap) replays the question audio in lessons and starts or stops recording in the pronunciation coach."),
-                LE("إيماءة الرجوع (حرف Z بإصبعين) تسأل قبل الخروج من درس أو اختبار حتى لا تضيع إجاباتك.",
+                LE("إيماءة الرجوع (حرف Z بإصبعين) تسأل قبل الخروج من درس أو اختبار. ومكانك في الدرس محفوظ.",
                    "The escape gesture (two-finger Z) asks before leaving a lesson or test so answers aren't lost."),
                 LE("تُعلن نتيجة كل إجابة تلقائيًا مع الإجابة الصحيحة وشرحها، وتُعلن بداية جولة التصحيح، والوقت المتبقي في الاختبار عند 10 و5 ودقيقة واحدة.",
                    "Each answer's result is announced automatically with the correct answer and explanation, as are the start of the correction round and the time left in a test at 10, 5 and 1 minutes."),
-                LE("خطوات جلسة اليوم ودروس المسار تُقرأ كعنصر واحد يذكر الاسم والحالة والمدة، مثل: «الخطوة 2: الدرس التالي، لم تكتمل، قرابة 8 دقائق».",
-                   "Today's steps and Path lessons are read as one element with name, state and duration, for example: Step 2, Next lesson, not done, about 8 minutes.")
+                LE("زر واحد يقود يومك من خطوة إلى أخرى دون قوائم. أعلى كل خطوة مكانها وسببها، ويُعلَن انتهاؤها، ويظهر زر «التالي» في المكان نفسه أسفل الشاشة. وكل خطوة أو درس يُقرأ كعنصر واحد يذكر الاسم والحالة والمدة.",
+                   "One button leads your day from step to step without menus. Each step begins with its place and its reason, its end is announced, and the Next button is always in the same place at the bottom. Every step or lesson is read as one element with its name, state and duration.")
             ]),
             .init(title: LE("بلا سحب ولا لون وحده", "No dragging, not colour alone"), paragraphs: [
                 LE("لا يحتاج أي تمرين إلى السحب الدقيق. تمرين التوصيل يعمل بقائمة معانٍ بجانب كل كلمة، وترتيب الكلمات بأزرار.",
@@ -435,7 +439,7 @@ struct AccessibilityStatementView: View {
                    "Live tutor calls are fully spoken: one button to start, one to end and one to mute, and the call state (connecting, listening, speaking) is announced to the screen reader. Without microphone permission the call still works for listening, and you can type."),
                 LE("في الألعاب والقصص تُقرأ كل جولة بصوت طبيعي، وإذا تأخر الصوت يُستخدم صوت الجهاز فورًا حتى لا تنتظر. يمكن اختيار تعليمات بالعربية.",
                    "In games and stories each round is read in a natural voice; if it is slow, the device voice is used at once so you never wait. Instructions can be in Arabic."),
-                LE("يمكنك اختيار صوت أوضح وتغيير سرعة النطق من «الإعدادات ثم الأصوات الطبيعية»، وإيقاف نغمات الواجهة والاهتزاز. النغمات لا توقف الموسيقى أو الأصوات الأخرى على جهازك.",
+                LE("يمكنك اختيار صوت أوضح وتغيير سرعة النطق من «الإعدادات ثم الصوت»، وإيقاف نغمات الواجهة والاهتزاز من «إعدادات متقدمة». النغمات لا توقف الموسيقى أو الأصوات الأخرى على جهازك.",
                    "You can choose a clearer voice and change speech speed in Settings › Natural voices, and turn off interface sounds and haptics. Interface tones never stop music or other audio on your device."),
                 LE("الاختبار التجريبي يقدّم وقتًا إضافيًا بنسبة 25٪، وهو ترتيب شائع لذوي الإعاقة في الاختبارات الرسمية.",
                    "The mock test offers 25% extra time, a common access arrangement in official exams.")
@@ -455,7 +459,7 @@ struct AccessibilityStatementView: View {
             .init(title: LE("أبلغنا", "Tell us"), paragraphs: [
                 LE("إذا وجدت عنصرًا يصعب استخدامه، راسلنا على ubdallahalrashdee@gmail.com أو @x_Abdulla0 على X، واذكر الشاشة وما كنت تحاول فعله والتقنية المساعدة التي تستخدمها.",
                    "If something is hard to use, email ubdallahalrashdee@gmail.com or message @x_Abdulla0 on X, telling us the screen, what you were trying to do and the assistive technology you use."),
-                LE("أسرع طريقة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل لنا رمز التقرير. يصلنا ما حدث تقنيًا دون إجاباتك أو كلامك.",
+                LE("أسرع طريقة: «الإعدادات ثم الدليل والمساعدة ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل لنا رمز التقرير. يصلنا ما حدث تقنيًا دون إجاباتك أو كلامك.",
                    "Fastest: Settings › Diagnostics and support › Send the diagnostics report, then send us the report code. It tells us what happened technically, never your answers or speech.")
             ])
         ]

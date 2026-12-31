@@ -45,7 +45,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
     func testEveryFeature() throws {
         app.launch()
         step("1 Onboarding") { onboarding() }
-        step("2 Tabs") { visitTabs() }
+        step("1b The first day, step by step") { guidedDay() }
+        step("2 Tabs and doors") { visitTabs() }
         step("3 Lesson (signed out)") { playFirstLesson(expectCoach: false) }
         step("4 Create account") { createAccount() }
         step("5 Lesson signed in") { playFirstLesson(expectCoach: paid) }
@@ -71,29 +72,95 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func onboarding() {
         tap("لنبدأ", timeout: 15)
-        for _ in 0..<3 { tap("متابعة") }
+        tap("متابعة")
+        check(btn("لا أعرف مستواي").exists || app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "لا أعرف مستواي")).firstMatch.exists, "the level can be left to the test")
+        tap("متابعة")
+        tap("10 دقائق", contains: true)
+        tap("متابعة")
+        tap("7 أيام", contains: true)
+        tap("متابعة")
+        check(app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "يومك 10 دقائق")).firstMatch.waitForExistence(timeout: 5), "the day is shown before it starts")
         shot("onboarding-last")
         tap("ابدأ أول درس")
         dismissSystemAlerts()
-        sleep(2)
-        // The first lesson may open straight away: leave it for the lesson step.
-        if btn("إغلاق").exists { btn("إغلاق").tap() }
-        backToRoot()
-        shot("after-onboarding")
+    }
+
+    /// The whole first day, led from step to step by one button: half a lesson, two sentences aloud, the end.
+    private func guidedDay() {
+        guard check(btn("الخروج من الدرس").waitForExistence(timeout: 25), "the first lesson opened by itself") else {
+            shot("day-not-open"); printTree("day-not-open")
+            if btn("إغلاق").exists { btn("إغلاق").tap() }
+            return
+        }
+        check(app.staticTexts.matching(NSPredicate(format: "identifier == 'step.reason'")).firstMatch.exists, "the step says why it was chosen")
+        shot("day-first-step")
+        // Leaving and coming back goes on from the same place.
+        answerCurrentItem()
+        if btn("التالي").waitForExistence(timeout: 3) { btn("التالي").tap() }
+        exitLesson(toRoot: false)
+        if check(btn("day.next").waitForExistence(timeout: 6), "the page between steps") { shot("day-between"); btn("day.next").tap() }
+        check(btn("الخروج من الدرس").waitForExistence(timeout: 15), "the lesson opened again")
+        for _ in 0..<80 {
+            if btn("يكفي اليوم").exists { break }
+            answerCurrentItem()
+            if btn("تحقق").exists && btn("تحقق").isEnabled { btn("تحقق").tap() }
+            if btn("التالي").waitForExistence(timeout: 2) { btn("التالي").tap() }
+        }
+        check(btn("يكفي اليوم").exists, "half of the lesson is a whole step")
+        shot("day-half")
+        let next = btn("step.next")
+        if check(next.waitForExistence(timeout: 10), "Next appears when the step is done") { next.tap() }
+        for _ in 0..<2 where btn("say.done").waitForExistence(timeout: 10) { scrollTo(btn("say.done")); btn("say.done").tap() }
+        shot("day-say")
+        if check(btn("step.next").waitForExistence(timeout: 10), "Next after speaking") { btn("step.next").tap() }
+        check(app.staticTexts.matching(NSPredicate(format: "label == %@", "انتهى يومك")).firstMatch.waitForExistence(timeout: 10), "the day ends")
+        shot("day-end")
+        let feel = btn("today.feel.right")
+        if check(scrollTo(feel), "the question at the end") { feel.tap() }
+        let close = btn("day.close")
+        if check(scrollTo(close), "the day can be closed") { close.tap() }
+        check(btn("today.more").waitForExistence(timeout: 10), "Today shows that the day is done")
+        shot("today-done")
     }
 
     private func visitTabs() {
-        for tab in ["اليوم", "المسار", "المدرّس", "التدريب", "أنا"] {
+        for tab in ["اليوم", "الدروس", "تدرّب", "أنا"] {
             let button = app.tabBars.buttons.matching(NSPredicate(format: "label == %@", tab)).firstMatch
             check(button.waitForExistence(timeout: 10), "tab \(tab) exists")
             button.tap()
             sleep(1)
             shot("tab-\(tab)")
         }
+        // The first day shows two doors; the rest are one tap away.
+        openTab("تدرّب")
+        check(!btn("door.tests").exists, "the first day is simple")
+        if check(scrollTo(btn("practice.all")), "everything can be shown") { btn("practice.all").tap() }
+        for door in ["talk", "listening", "reading", "speaking", "writing", "grammar", "tests", "games"] {
+            openTab("تدرّب")
+            guard check(scrollTo(btn("door.\(door)")), "door \(door) exists") else { continue }
+            btn("door.\(door)").tap()
+            check(btn("door.best").waitForExistence(timeout: 15), "door \(door) suggests something")
+            shot("door-\(door)")
+        }
+        backToRoot()
+    }
+
+    /// Practice, a door, a row, and sometimes a row inside it.
+    private func open(_ door: String, _ options: String...) { open(door, options) }
+
+    private func open(_ door: String, _ options: [String]) {
+        openTab("تدرّب")
+        if btn("practice.all").exists { btn("practice.all").tap() }
+        let first = btn("door.\(door)")
+        if scrollTo(first) { first.tap() }
+        for option in options {
+            let row = btn("practice.\(option)")
+            if check(scrollTo(row), "\(option) is behind the door \(door)") { row.tap() }
+        }
     }
 
     private func playFirstLesson(expectCoach: Bool) {
-        openTab("المسار")
+        openTab("الدروس")
         let lesson = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'path.lesson.'")).firstMatch
         guard check(lesson.waitForExistence(timeout: 15), "a lesson is listed in the path") else { return }
         lesson.tap()
@@ -232,18 +299,20 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     /// Opens every screen added in 3.0 and checks it has content, not just a title.
     private func newScreens() {
-        for name in ["مكتبة الاستماع", "دروس صوتية", "مسارات إضافية", "أصوات يصعب نطقها", "النبر والنغمة والكلام السريع", "ترديد في اللحظة نفسها", "دقيقة بلا توقف", "صوتي كل شهر"] {
-            openTab("التدريب")
-            tap(name, contains: true)
-            check(waitUntil(timeout: 10) { self.app.staticTexts.count > 2 && !self.app.tabBars.buttons["التدريب"].isSelected || self.app.navigationBars.buttons.count > 0 }, "screen \(name) opened")
+        let screens = [("listening", ["library"]), ("listening", ["audio-lessons"]), ("listening", ["hear-write", "dictation"]), ("reading", ["braille"]), ("reading", ["skills-reading"]),
+                       ("speaking", ["hard-sounds", "sounds"]), ("speaking", ["rhythm"]), ("speaking", ["repeat", "echo"]), ("speaking", ["one-minute"]), ("speaking", ["voice-diary"]),
+                       ("grammar", ["grammar-all", "contrast"]), ("grammar", ["top-words"]), ("grammar", ["phrases"]), ("grammar", ["letters"]), ("grammar", ["careers"]),
+                       ("tests", ["step-forms"]), ("tests", ["mock"]), ("tests", ["pathways"])]
+        for (door, options) in screens {
+            openTab("تدرّب")
+            open(door, options)
             sleep(1)
-            shot("new-\(name)")
+            shot("new-\(options.last ?? door)")
+            check(app.navigationBars.buttons.count > 0 && app.staticTexts.count > 1, "screen \(options.last ?? door) opened")
         }
-        openTab("التدريب")
-        tap("مسارات إضافية", contains: true)
-        shot("tracks")
-        for name in ["أين أنا بصدق", "شهاداتي", "مجموعات الأصدقاء", "مستوى كامل دون إنترنت"] {
+        for (row, name) in [("me.progress", "أين أنا بصدق"), ("me.progress", "شهاداتي"), ("me.friends", "مجموعات الأصدقاء"), ("me.words", "دفتر المفردات")] {
             openTab("أنا")
+            btn(row).tap()
             tap(name, contains: true)
             sleep(3)
             shot("new-\(name)")
@@ -253,19 +322,18 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func courses() {
-        for name in ["تعلّم الكتابة", "اكتب الجملة بنفسك", "مقالات بمستواك", "مواقف واقعية للاستماع", "مهمات تكلّم", "الأصوات الصعبة داخل الجمل"] {
-            openTab("التدريب")
-            tap(name, contains: true)
+        for (door, options) in [("writing", ["writing-course"]), ("writing", ["produce"]), ("reading", ["articles"]), ("listening", ["situations"]), ("speaking", ["missions"]), ("speaking", ["hard-sounds", "sound-drills"])] {
+            let name = options.last ?? door
+            open(door, options)
             sleep(2)
             shot("course-\(name)")
             // Open the first item too: each kind has its own screen.
-            let first = app.collectionViews.cells.element(boundBy: name.hasPrefix("الأصوات") ? 0 : 1)
+            let first = app.collectionViews.cells.element(boundBy: name == "sound-drills" ? 0 : 1)
             if check(first.waitForExistence(timeout: 6), "\(name) lists its content") { first.tap() }
             sleep(2)
             shot("item-\(name)")
         }
-        openTab("التدريب")
-        tap("القواعد خطوة خطوة", contains: true)
+        open("grammar", "grammar-all", "grammar-course")
         let lesson = app.collectionViews.cells.element(boundBy: 1)
         guard check(lesson.waitForExistence(timeout: 6), "grammar lessons are listed") else { return }
         lesson.tap()
@@ -281,17 +349,12 @@ final class EnglishNovaFeatureTests: XCTestCase {
             check(btn("produce.next").waitForExistence(timeout: 4), "the answer is shown with its reason")
             shot("produce-answer")
         }
-        openTab("اليوم")
-        let plan = btn("home.plan")
-        if check(scrollTo(plan), "the full plan is on Today") { plan.tap() }
-        check(btn("plan.next").waitForExistence(timeout: 20), "the plan is ready")
-        shot("daily-plan")
         backToRoot()
     }
 
     /// Finds a rule, an article and a word through one box, then reads the course progress and badges.
     private func searchAndProgress() {
-        openTab("المسار")
+        openTab("الدروس")
         tap("البحث في كل المحتوى", contains: true)
         let field = app.searchFields.firstMatch
         guard check(field.waitForExistence(timeout: 6), "the search box is there") else { return }
@@ -308,12 +371,14 @@ final class EnglishNovaFeatureTests: XCTestCase {
         shot("search-result")
         backToRoot()
         openTab("أنا")
+        btn("me.progress").tap()
         tap("مهاراتي", contains: true)
         let courses = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'دوراتك في المستوى'")).firstMatch
         check(scrollTo(courses), "course progress is shown")
         shot("course-progress")
         backToRoot()
         openTab("أنا")
+        btn("me.progress").tap()
         tap("الإنجازات", contains: true)
         check(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'أول قاعدة تثبت'")).firstMatch.waitForExistence(timeout: 6), "course badges are listed")
         shot("badges")
@@ -321,8 +386,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func library() {
-        openTab("التدريب")
-        tap("مكتبة الاستماع", contains: true)
+        open("listening", "library")
         let episode = app.buttons.matching(NSPredicate(format: "label CONTAINS ' • A1 • '")).firstMatch
         guard check(scrollTo(episode), "an A1 episode is listed") else { return }
         episode.tap()
@@ -340,8 +404,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func audioLesson() {
-        openTab("التدريب")
-        tap("دروس صوتية", contains: true)
+        open("listening", "audio-lessons")
         let lesson = app.buttons.matching(NSPredicate(format: "label CONTAINS ' كلمات'")).firstMatch
         guard check(scrollTo(lesson), "an audio lesson is listed") else { return }
         lesson.tap()
@@ -354,6 +417,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func group() {
         openTab("أنا")
+        btn("me.friends").tap()
         tap("مجموعات الأصدقاء", contains: true)
         let field = app.textFields["اسم المجموعة"]
         guard check(scrollTo(field), "group name field") else { return }
@@ -366,8 +430,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func news() {
-        openTab("التدريب")
-        tap("مكتبة الاستماع", contains: true)
+        open("listening", "library")
         tap("أخبار اليوم", contains: true)
         check(waitUntil(timeout: 90) { self.app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH 'الأخبار من مصدر'")).firstMatch.exists }, "today's news loaded")
         shot("news")
@@ -375,8 +438,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func coachAnalysis() {
-        openTab("المدرّس")
-        tap("تحليل مدرّبك وخطة أسبوعك", contains: true)
+        open("talk", "coach")
         let done = waitUntil(timeout: 90) {
             self.text("أين أنت الآن").exists || self.text("تعذّر التحليل الآن").exists
         }
@@ -386,8 +448,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func liveCall() {
-        openTab("المدرّس")
-        tap("اتصل بمدرّسك الآن", contains: true)
+        open("talk", "live-call")
         tap("ابدأ مع ", contains: true, timeout: 10)
         dismissSystemAlerts()
         let tutorSpoke = app.descendants(matching: .any).matching(identifier: "call.tutorLine").firstMatch
@@ -418,8 +479,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func dailyEpisode() {
-        openTab("التدريب")
-        tap("حلقتك اليومية", contains: true)
+        open("listening", "daily-episode")
         tap("حضّر حلقة اليوم", timeout: 8)
         let quiz = text("اختبار سريع")
         check(quiz.waitForExistence(timeout: 120), "episode written with a quiz")
@@ -430,8 +490,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func story() {
-        openTab("التدريب")
-        tap("قصة تفاعلية", contains: true)
+        open("games", "story-adventure")
         tap("ابدأ القصة", timeout: 8)
         let choice = app.buttons.matching(identifier: "story.choice").firstMatch
         let ready = check(choice.waitForExistence(timeout: 90), "first scene with choices")
@@ -447,8 +506,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     private func games() {
         let titles = ["تحدّي اليوم", "التقط الكلمة", "قنبلة المعاني", "خمّن اللهجة", "الأصوات المتشابهة", "ذاكرة الأصوات", "المسابقة الكبرى"]
         for title in titles {
-            openTab("التدريب")
-            tap("ألعاب صوتية", contains: true)
+            open("games", "games")
             tap(title, contains: true, timeout: 8)
             var finished = false
             for _ in 0..<40 {
@@ -472,8 +530,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
     }
 
     private func placement() {
-        openTab("التدريب")
-        tap("اختبار تحديد المستوى", contains: true, timeout: 8)
+        open("tests", "placement")
         // The simulator has no microphone input: run the multiple-choice and writing parts.
         let speaking = app.switches.matching(NSPredicate(format: "label CONTAINS %@", "قسم التحدّث")).firstMatch
         if speaking.waitForExistence(timeout: 6), (speaking.value as? String) == "1" { speaking.tap() }
@@ -524,17 +581,24 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func settings() {
         openTab("أنا")
-        tap("الإعدادات", contains: true)
-        let arabic = app.switches.matching(NSPredicate(format: "identifier == %@ OR label == %@", "التعليمات بالعربية دائمًا", "التعليمات بالعربية دائمًا")).firstMatch
-        if check(scrollTo(arabic), "Arabic instructions option exists") { arabic.tap(); arabic.tap() }
-        let voices = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "الأصوات الطبيعية")).firstMatch
-        if scrollTo(voices) { voices.tap() }
+        btn("me.settings").tap()
+        // The learner's week: choose days, and the day follows.
+        if check(scrollTo(btn("settings.week")), "my day and week") { btn("settings.week").tap() }
+        let friday = app.switches.matching(NSPredicate(format: "label == %@", "الجمعة")).firstMatch
+        if check(scrollTo(friday), "the days of the week") { friday.tap() }
+        shot("week")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
+        if check(scrollTo(btn("settings.voice")), "voice settings") { btn("settings.voice").tap() }
         let sample = btn("استمع إلى عيّنة")
         if check(scrollTo(sample), "natural voice settings shown") { sample.tap() }
         sleep(4)
         shot("voice-settings")
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
+        if check(scrollTo(btn("settings.advanced")), "advanced settings") { btn("settings.advanced").tap() }
+        let arabic = app.switches.matching(NSPredicate(format: "identifier == %@ OR label == %@", "التعليمات بالعربية دائمًا", "التعليمات بالعربية دائمًا")).firstMatch
+        if check(scrollTo(arabic), "Arabic instructions option exists") { arabic.tap(); arabic.tap() }
         let updates = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "تحديث المحتوى")).firstMatch
         if check(scrollTo(updates), "content update link exists") {
             updates.tap()
@@ -555,8 +619,9 @@ final class EnglishNovaFeatureTests: XCTestCase {
             }
             app.navigationBars.buttons.element(boundBy: 0).tap()
         }
+        app.navigationBars.buttons.element(boundBy: 0).tap()
 
-        let privacy = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "التحكم في الخصوصية")).firstMatch
+        let privacy = btn("settings.privacy")
         if check(scrollTo(privacy), "privacy controls link exists") {
             privacy.tap()
             let memory = app.switches.matching(NSPredicate(format: "label CONTAINS %@", "المدرّس يتذكّر")).firstMatch
@@ -590,7 +655,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
 
     private func deleteAccount() {
         openTab("أنا")
-        tap("حسابي", contains: true, timeout: 8)
+        btn("me.account").tap()
         let delete = btn("حذف الحساب")
         if scrollTo(delete) { delete.tap() }
         // The confirmation sheet's button, not the one underneath it.
@@ -693,7 +758,8 @@ final class EnglishNovaFeatureTests: XCTestCase {
         }
         for _ in 0..<6 {
             let back = app.navigationBars.buttons.element(boundBy: 0)
-            guard back.exists, back.isHittable, !back.label.isEmpty else { break }
+            // The search button of a tab is not a way back.
+            guard back.exists, back.isHittable, !back.label.isEmpty, back.label != "البحث في كل المحتوى" else { break }
             back.tap()
             sleep(1)
         }
@@ -735,7 +801,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         lines.forEach { print("[feature-tree] \($0)") }
     }
 
-    private func exitLesson() {
+    private func exitLesson(toRoot: Bool = true) {
         let exit = app.buttons.matching(NSPredicate(format: "label == %@", "الخروج من الدرس")).firstMatch
         if exit.exists {
             exit.tap()
@@ -743,7 +809,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
             if confirm.waitForExistence(timeout: 4) { confirm.tap() }
         }
         sleep(1)
-        backToRoot()
+        if toRoot { backToRoot() }
     }
 
     private func attachTree(_ name: String) {

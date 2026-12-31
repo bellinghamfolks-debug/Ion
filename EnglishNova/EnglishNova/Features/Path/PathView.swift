@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The "Path" tab: units as a vertical trail of lessons with clear states —
+/// The "Lessons" tab: units as a vertical trail of lessons with clear states —
 /// finished, up next, and still ahead. Every lesson stays open; the path
 /// guides rather than locks.
 struct PathView: View {
@@ -44,7 +44,7 @@ struct PathView: View {
         }
         .screenBackground()
         .diagnosticsScreen("Path")
-        .navigationTitle(LE("المسار", "Path"))
+        .navigationTitle(LE("الدروس", "Lessons"))
         .toolbar {
             NavigationLink { CourseSearchView() } label: {
                 Image(systemName: "magnifyingglass")

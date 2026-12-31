@@ -18,7 +18,7 @@ struct RoutedScreen: View {
 
     var body: some View {
         if route == .plan {
-            DayFlowView(first: nil)
+            DayFlowView(first: nil, opensAtOnce: true)
         } else {
             NavigationStack {
                 Group {

@@ -11,11 +11,17 @@ struct DayFlowView: View {
     @State private var path: [DayStep]
     @Environment(\.dismiss) private var dismiss
 
-    init(first: DayStep?) { _path = State(initialValue: first.map { [$0] } ?? []) }
+    /// Opened from a shortcut or right after the first questions: the step opens by itself once the day is ready.
+    private let opensAtOnce: Bool
+
+    init(first: DayStep?, opensAtOnce: Bool = false) {
+        _path = State(initialValue: first.map { [$0] } ?? [])
+        self.opensAtOnce = opensAtOnce
+    }
 
     var body: some View {
         NavigationStack(path: $path) {
-            DayBetweenView(open: { path = [$0] }, close: { dismiss() })
+            DayBetweenView(opensAtOnce: opensAtOnce, open: { path = [$0] }, close: { dismiss() })
                 .navigationDestination(for: DayStep.self) { step in
                     DayStepScreen(step: step) { next in path = next.map { [$0] } ?? [] }.id(step.id)
                 }
@@ -25,12 +31,13 @@ struct DayFlowView: View {
 
 /// Between two steps: what comes next and why, a rest, or the end of the day.
 private struct DayBetweenView: View {
+    let opensAtOnce: Bool
     let open: (DayStep) -> Void
     let close: () -> Void
     @EnvironmentObject private var container: AppContainer
     @ObservedObject private var store = DayPlanStore.shared
     @State private var busy = false
-    @AccessibilityFocusState private var heading: Bool
+    @State private var opened = false
 
     var body: some View {
         ScrollView {
@@ -55,7 +62,14 @@ private struct DayBetweenView: View {
         .navigationTitle(LE("يومك", "Your day"))
         .navigationBarTitleDisplayMode(.inline)
         .toolbar { ToolbarItem(placement: .cancellationAction) { Button(LE("إغلاق", "Close"), action: close) } }
-        .onAppear { Task { await store.refresh(container) } }
+        .onAppear {
+            Task {
+                await store.refresh(container)
+                guard opensAtOnce, !opened, case .step(let step) = store.plan?.place else { return }
+                opened = true
+                open(step)
+            }
+        }
         .accessibilityAction(.escape, close)
     }
 

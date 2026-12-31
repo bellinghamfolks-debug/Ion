@@ -12,8 +12,8 @@ struct CoachAnalysisView: View {
             VStack(alignment: .leading, spacing: 18) {
                 Text(LE("مدرّبك الشخصي", "Your personal coach")).font(.largeTitle.bold())
                     .accessibilityAddTraits(.isHeader)
-                Text(LE("تحليل يكتبه مدرّبك من بيانات تعلّمك الحقيقية، ويتجدد كلما تقدّمت.",
-                        "An analysis your coach writes from your real learning data, renewed as you progress."))
+                Text(LE("تحليل يكتبه مدرّبك من بيانات تعلّمك الحقيقية، مرة في الأسبوع أو حين تطلبه.",
+                        "An analysis your coach writes from your real learning data, once a week or when you ask."))
                     .foregroundStyle(.secondary)
 
                 if loading {

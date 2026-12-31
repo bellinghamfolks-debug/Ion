@@ -1,0 +1,245 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Was doing when it happened",
+  "titleAr": "الماضي المستمر",
+  "explain": [
+   "الماضي المستمر يرسم الخلفية: ما كان يجري. والماضي البسيط يضع الحدث فوقها: I was cooking when the lights went out.",
+   "نربط بـ when قبل الحدث القصير، وبـ while قبل النشاط الطويل. وإذا وقع حدثان واحدًا بعد الآخر فكلاهما ماضٍ بسيط."
+  ],
+  "forms": [
+   {
+    "form": "was / were + ing",
+    "when": "كان يفعل"
+   },
+   {
+    "form": "while + طويل، قصير",
+    "when": "While I was driving, he called."
+   },
+   {
+    "form": "قصير when طويل",
+    "when": "He called when I was driving."
+   },
+   {
+    "form": "What were you doing at…?",
+    "when": "ماذا كنت تفعل عند…؟"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I was having a shower when you rang.",
+    "ar": "كنت أستحم حين اتصلت."
+   },
+   {
+    "en": "They were arguing, so I left.",
+    "ar": "كانوا يتجادلون فغادرت."
+   },
+   {
+    "en": "While she was reading, the baby woke up.",
+    "ar": "بينما كانت تقرأ استيقظ الطفل."
+   },
+   {
+    "en": "What were you doing at nine last night?",
+    "ar": "ماذا كنت تفعل في التاسعة ليلة أمس؟"
+   },
+   {
+    "en": "It was snowing and people were hurrying home.",
+    "ar": "كان الثلج يتساقط والناس يسرعون إلى بيوتهم."
+   },
+   {
+    "en": "He wasn't listening.",
+    "ar": "لم يكن يستمع."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "When I was slept, the phone rang.",
+    "right": "While I was sleeping, the phone rang.",
+    "whyAr": "النشاط الطويل بـ ing."
+   },
+   {
+    "wrong": "I was break my glass.",
+    "right": "I broke my glass.",
+    "whyAr": "حدث قصير بالماضي البسيط."
+   },
+   {
+    "wrong": "While I cooked, he was arriving.",
+    "right": "While I was cooking, he arrived.",
+    "whyAr": "الطويل مستمر والقصير بسيط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I ____ along the beach when I found this ring.",
+    "choices": [
+     "was walking",
+     "walked",
+     "walk"
+    ],
+    "answer": "was walking",
+    "why": "نشاط طويل قطعه حدث."
+   },
+   {
+    "q": "When the alarm rang, everyone ____ the building.",
+    "choices": [
+     "left",
+     "was leaving already",
+     "were left"
+    ],
+    "answer": "left",
+    "why": "حدث وقع بعد حدث."
+   },
+   {
+    "q": "\"We ____ dinner when you called.\" The call came ____ dinner.",
+    "choices": [
+     "were having … during",
+     "had … before",
+     "were having … after"
+    ],
+    "answer": "were having … during",
+    "why": "كان العشاء جاريًا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمع الجملتين بـ when",
+    "given": "I was waiting for the bus. I saw an accident.",
+    "answers": [
+     "I was waiting for the bus when I saw an accident.",
+     "When I was waiting for the bus, I saw an accident."
+    ],
+    "why": "when قبل الحدث القصير أو قبل الخلفية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمع الجملتين بـ while وابدأ بها",
+    "given": "She was cutting onions. She cut her finger.",
+    "answers": [
+     "While she was cutting onions, she cut her finger.",
+     "While she was cutting onions she cut her finger."
+    ],
+    "why": "while قبل النشاط الطويل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا كنت تفعل حين اتصلت بك؟",
+    "given": "",
+    "answers": [
+     "What were you doing when I called you?",
+     "What were you doing when I called?"
+    ],
+    "why": "سؤال عن الخلفية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I was drove home when it started to rain.",
+    "answers": [
+     "I was driving home when it started to rain."
+    ],
+    "why": "بعد was الفعل بـ ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة watch",
+    "given": "We ____ TV when the power went out.",
+    "answers": [
+     "were watching"
+    ],
+    "why": "نشاط طويل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أكن أنظر.",
+    "given": "",
+    "answers": [
+     "I wasn't looking.",
+     "I was not looking."
+    ],
+    "why": "نفي was."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك محقق: What were you doing at ten? قل إنك كنت نائمًا",
+    "given": "",
+    "answers": [
+     "I was sleeping.",
+     "I was asleep.",
+     "At ten I was sleeping."
+    ],
+    "why": "نشاط جارٍ في وقت محدد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "While he was fall asleep, he heard a noise.",
+    "answers": [
+     "While he was falling asleep, he heard a noise."
+    ],
+    "why": "بعد was الفعل بـ ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة drop",
+    "given": "I ____ the tray when someone pushed the door.",
+    "answers": [
+     "dropped"
+    ],
+    "why": "حدث قصير وقع بعد دفع الباب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كانت تمطر فأخذنا سيارة أجرة.",
+    "given": "",
+    "answers": [
+     "It was raining, so we took a taxi.",
+     "It was raining so we took a taxi.",
+     "It was raining, so we took a cab."
+    ],
+    "why": "خلفية ثم حدث."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمع الجملتين بـ when",
+    "given": "We were eating. The guests arrived.",
+    "answers": [
+     "We were eating when the guests arrived.",
+     "When the guests arrived, we were eating."
+    ],
+    "why": "when قبل الحدث القصير."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة study",
+    "given": "She met her husband while she ____ in Jordan.",
+    "answers": [
+     "was studying"
+    ],
+    "why": "خلفية طويلة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I was hearing a loud bang.",
+    "answers": [
+     "I heard a loud bang."
+    ],
+    "why": "الفعل hear لا يستعمل عادة بصيغة ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان الأطفال يلعبون بينما كنا نطبخ.",
+    "given": "",
+    "answers": [
+     "The children were playing while we were cooking.",
+     "The kids were playing while we were cooking."
+    ],
+    "why": "نشاطان متزامنان."
+   }
+  ]
+ },
+ "log": []
+}

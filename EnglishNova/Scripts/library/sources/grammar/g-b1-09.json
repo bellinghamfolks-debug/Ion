@@ -1,0 +1,259 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "The man who called: relative clauses",
+  "titleAr": "الجملة الموصولة",
+  "explain": [
+   "تصل الجملة الموصولة معلومتين في جملة واحدة: The man called. He is my boss → The man who called is my boss. الضمير he يختفي، بخلاف العربية.",
+   "who للأشخاص، وwhich للأشياء، وthat للاثنين. وإذا كانت الكلمة مفعولًا به جاز حذفها: the book (that) I bought."
+  ],
+  "forms": [
+   {
+    "form": "who / that",
+    "when": "أشخاص"
+   },
+   {
+    "form": "which / that",
+    "when": "أشياء"
+   },
+   {
+    "form": "where",
+    "when": "مكان وقع فيه شيء"
+   },
+   {
+    "form": "whose",
+    "when": "ملكية"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The woman who lives upstairs is a pilot.",
+    "ar": "المرأة التي تسكن في الأعلى طيارة."
+   },
+   {
+    "en": "This is the key that opens the garage.",
+    "ar": "هذا المفتاح الذي يفتح المرآب."
+   },
+   {
+    "en": "The film we saw was too long.",
+    "ar": "الفيلم الذي شاهدناه كان طويلًا جدًا."
+   },
+   {
+    "en": "I know a café where you can study.",
+    "ar": "أعرف مقهى يمكنك أن تدرس فيه."
+   },
+   {
+    "en": "He's the boy whose father is a judge.",
+    "ar": "هو الولد الذي أبوه قاضٍ."
+   },
+   {
+    "en": "Is there anything that I can do?",
+    "ar": "هل هناك شيء أستطيع فعله؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The book that I read it was good.",
+    "right": "The book that I read was good.",
+    "whyAr": "لا ضمير عائد في الإنجليزية."
+   },
+   {
+    "wrong": "The man which helped me was kind.",
+    "right": "The man who helped me was kind.",
+    "whyAr": "الأشخاص مع who."
+   },
+   {
+    "wrong": "I have a friend his name is Omar works there.",
+    "right": "I have a friend named Omar who works there.",
+    "whyAr": "نصل الجملتين بـ who."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "That's the hotel ____ we stayed.",
+    "choices": [
+     "where",
+     "which",
+     "that"
+    ],
+    "answer": "where",
+    "why": "مكان وقع فيه الفعل بلا حرف جر."
+   },
+   {
+    "q": "In which sentence can you leave out \"that\"?",
+    "choices": [
+     "The bus that we took was late.",
+     "The bus that goes downtown is late.",
+     "The bus that broke down is here."
+    ],
+    "answer": "The bus that we took was late.",
+    "why": "هنا that مفعول به، والفاعل we."
+   },
+   {
+    "q": "The girl ____ bag was stolen is crying.",
+    "choices": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "answer": "whose",
+    "why": "ملكية."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ who",
+    "given": "I met a man. He speaks seven languages.",
+    "answers": [
+     "I met a man who speaks seven languages.",
+     "I met a man that speaks seven languages."
+    ],
+    "why": "يختفي he."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ that أو بلا شيء",
+    "given": "She lent me a book. I lost it.",
+    "answers": [
+     "I lost the book that she lent me.",
+     "I lost the book she lent me.",
+     "I lost the book which she lent me."
+    ],
+    "why": "يختفي it."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This is the house that I grew up in it.",
+    "answers": [
+     "This is the house that I grew up in.",
+     "This is the house I grew up in.",
+     "This is the house where I grew up."
+    ],
+    "why": "لا ضمير عائد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المرأة التي ساعدتني طبيبة.",
+    "given": "",
+    "answers": [
+     "The woman who helped me is a doctor.",
+     "The woman that helped me is a doctor."
+    ],
+    "why": "who فاعل فلا تُحذف."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هذا هو الهاتف الذي أريده.",
+    "given": "",
+    "answers": [
+     "This is the phone I want.",
+     "This is the phone that I want.",
+     "This is the phone which I want."
+    ],
+    "why": "بلا it في الآخر."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ whose",
+    "given": "That's my neighbor. His dog barks all night.",
+    "answers": [
+     "That's my neighbor whose dog barks all night.",
+     "That's the neighbor whose dog barks all night."
+    ],
+    "why": "تحل whose محل his."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The people which work here are friendly.",
+    "answers": [
+     "The people who work here are friendly.",
+     "The people that work here are friendly."
+    ],
+    "why": "أشخاص."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Do you know a shop ____ I can get this repaired?",
+    "answers": [
+     "where"
+    ],
+    "why": "مكان."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The email who you sent was empty.",
+    "answers": [
+     "The email that you sent was empty.",
+     "The email which you sent was empty.",
+     "The email you sent was empty."
+    ],
+    "why": "شيء لا شخص."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك زميل عن شخص في الغرفة. قل إنه الرجل الذي أصلح حاسوبي",
+    "given": "",
+    "answers": [
+     "He's the man who fixed my computer.",
+     "That's the man who fixed my computer.",
+     "He's the man that fixed my computer.",
+     "He is the man who fixed my computer."
+    ],
+    "why": "who فاعل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ that أو which",
+    "given": "I bought a radio. It doesn't work.",
+    "answers": [
+     "I bought a radio that doesn't work.",
+     "I bought a radio which doesn't work.",
+     "The radio that I bought doesn't work.",
+     "The radio I bought doesn't work."
+    ],
+    "why": "يختفي it."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The food that we ordered it is cold.",
+    "answers": [
+     "The food that we ordered is cold.",
+     "The food we ordered is cold."
+    ],
+    "why": "لا ضمير عائد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'd like to thank everyone ____ came tonight.",
+    "answers": [
+     "who",
+     "that"
+    ],
+    "why": "فاعل من الأشخاص."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الأغنية التي تغنيها قديمة. تخاطب صديقك",
+    "given": "",
+    "answers": [
+     "The song you're singing is old.",
+     "The song that you're singing is old.",
+     "The song you are singing is old.",
+     "The song that you are singing is old.",
+     "The song you sing is old."
+    ],
+    "why": "بلا it."
+   }
+  ]
+ },
+ "log": []
+}

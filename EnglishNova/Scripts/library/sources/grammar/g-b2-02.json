@@ -1,0 +1,266 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "If I had known: past regrets",
+  "titleAr": "لو كنت أعلم: الشرط الماضي",
+  "explain": [
+   "لا يمكن تغيير الماضي، لكن يمكن تخيل غيره: If I had known, I would have called. النتيجة would have مع التصريف الثالث.",
+   "وإذا امتدت النتيجة إلى الحاضر خلطنا الزمنين: If I had studied medicine, I would be a doctor now."
+  ],
+  "forms": [
+   {
+    "form": "If + had + ت3، would have + ت3",
+    "when": "ماضٍ لم يحدث"
+   },
+   {
+    "form": "If + had + ت3، would + فعل",
+    "when": "سبب ماضٍ ونتيجة حاضرة"
+   },
+   {
+    "form": "could have / might have",
+    "when": "كان يمكن / ربما"
+   },
+   {
+    "form": "Without your help, I would have…",
+    "when": "بديل من جملة if"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If I had seen you, I would have stopped.",
+    "ar": "لو رأيتك لتوقفت."
+   },
+   {
+    "en": "We wouldn't have missed it if we'd left earlier.",
+    "ar": "ما كان ليفوتنا لو خرجنا أبكر."
+   },
+   {
+    "en": "If she hadn't told me, I might have signed.",
+    "ar": "لو لم تخبرني لربما وقّعت."
+   },
+   {
+    "en": "What would you have done?",
+    "ar": "ماذا كنت ستفعل؟"
+   },
+   {
+    "en": "If you'd eaten breakfast, you wouldn't be hungry now.",
+    "ar": "لو أفطرت لما كنت جائعًا الآن."
+   },
+   {
+    "en": "Without the map we would have got lost.",
+    "ar": "لولا الخريطة لضعنا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I would have known, I would have come.",
+    "right": "If I had known, I would have come.",
+    "whyAr": "لا would بعد if."
+   },
+   {
+    "wrong": "If he had asked me, I would helped him.",
+    "right": "If he had asked me, I would have helped him.",
+    "whyAr": "النتيجة تحتاج إلى have."
+   },
+   {
+    "wrong": "If I took the job then, I would have been rich.",
+    "right": "If I had taken the job then, I would have been rich.",
+    "whyAr": "زمن ماضٍ في الشرط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If they had checked the weather, they ____ the boat out.",
+    "choices": [
+     "wouldn't have taken",
+     "wouldn't take",
+     "hadn't taken"
+    ],
+    "answer": "wouldn't have taken",
+    "why": "نتيجة ماضية."
+   },
+   {
+    "q": "\"If I hadn't moved to Berlin, I wouldn't speak German.\" The speaker ____ German now.",
+    "choices": [
+     "speaks",
+     "has forgotten",
+     "never learned"
+    ],
+    "answer": "speaks",
+    "why": "نتيجة حاضرة منفية في الخيال."
+   },
+   {
+    "q": "____ your advice, I would have made a big mistake.",
+    "choices": [
+     "Without",
+     "Unless",
+     "If"
+    ],
+    "answer": "Without",
+    "why": "بديل من if it hadn't been for."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If I",
+    "given": "I didn't know, so I didn't call.",
+    "answers": [
+     "If I had known, I would have called.",
+     "If I'd known, I would have called.",
+     "If I'd known, I'd have called."
+    ],
+    "why": "نقلب الواقع الماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If he",
+    "given": "He drove too fast, so he had an accident.",
+    "answers": [
+     "If he hadn't driven too fast, he wouldn't have had an accident.",
+     "If he hadn't driven so fast, he wouldn't have had an accident.",
+     "If he had not driven too fast, he would not have had an accident.",
+     "If he had driven more slowly, he wouldn't have had an accident.",
+     "If he'd driven more slowly, he wouldn't have had an accident."
+    ],
+    "why": "نقلب الطرفين."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لو كنت أعلم لأخبرتك.",
+    "given": "",
+    "answers": [
+     "If I had known, I would have told you.",
+     "If I'd known, I would have told you.",
+     "If I'd known, I'd have told you.",
+     "I would have told you if I had known."
+    ],
+    "why": "ماضٍ لم يحدث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If you would have asked, I would have said yes.",
+    "answers": [
+     "If you had asked, I would have said yes.",
+     "If you'd asked, I would have said yes."
+    ],
+    "why": "لا would بعد if."
+   },
+   {
+    "kind": "re",
+    "ask": "سبب ماضٍ ونتيجة حاضرة، وابدأ بـ If I",
+    "given": "I slept badly last night, so I'm tired now.",
+    "answers": [
+     "If I had slept well last night, I wouldn't be tired now.",
+     "If I'd slept well last night, I wouldn't be tired now.",
+     "If I had slept better last night, I wouldn't be tired now.",
+     "If I hadn't slept badly last night, I wouldn't be tired now.",
+     "If I'd slept better last night, I wouldn't be tired now."
+    ],
+    "why": "شرط ماضٍ ونتيجة would وحدها."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة tell",
+    "given": "You ____ have ____ me earlier. I could have helped.",
+    "answers": [
+     "should told"
+    ],
+    "why": "should have told لوم على ما فات."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We would have win if he had played.",
+    "answers": [
+     "We would have won if he had played."
+    ],
+    "why": "التصريف الثالث won."
+   },
+   {
+    "kind": "say",
+    "ask": "فاتك عشاء أصدقائك لأنك لم ترَ الرسالة. قل إنك كنت ستأتي لو رأيتها",
+    "given": "",
+    "answers": [
+     "If I had seen the message, I would have come.",
+     "I would have come if I had seen the message.",
+     "If I'd seen the message, I would have come.",
+     "I would have come if I'd seen the message.",
+     "I would have come if I had seen it.",
+     "If I had seen it, I would have come."
+    ],
+    "why": "اعتذار شائع."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ Without وابدأ بها",
+    "given": "If you hadn't helped me, I would have failed.",
+    "answers": [
+     "Without your help, I would have failed.",
+     "Without your help I would have failed.",
+     "Without you, I would have failed."
+    ],
+    "why": "اسم بعد without."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا كنت ستفعل لو كنت مكاني؟ عن موقف مضى",
+    "given": "",
+    "answers": [
+     "What would you have done in my place?",
+     "What would you have done if you had been me?",
+     "What would you have done if you'd been me?",
+     "What would you have done if you were me?"
+    ],
+    "why": "would have done للماضي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If we",
+    "given": "We took the wrong road, so we arrived late.",
+    "answers": [
+     "If we hadn't taken the wrong road, we wouldn't have arrived late.",
+     "If we had taken the right road, we wouldn't have arrived late.",
+     "If we hadn't taken the wrong road, we would have arrived on time.",
+     "If we had taken the right road, we would have arrived on time."
+    ],
+    "why": "نقلب الطرفين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If she had left on time, she would caught the plane.",
+    "answers": [
+     "If she had left on time, she would have caught the plane."
+    ],
+    "why": "have ضرورية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة listen",
+    "given": "If you ____ to me, you wouldn't be in this mess now.",
+    "answers": [
+     "had listened",
+     "'d listened"
+    ],
+    "why": "شرط ماضٍ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لولا مساعدتك لضعنا. ابدأ بـ Without",
+    "given": "",
+    "answers": [
+     "Without your help, we would have got lost.",
+     "Without your help, we would have gotten lost.",
+     "Without your help, we'd have gotten lost.",
+     "Without your help, we would have been lost."
+    ],
+    "why": "بديل من جملة if."
+   }
+  ]
+ },
+ "log": []
+}

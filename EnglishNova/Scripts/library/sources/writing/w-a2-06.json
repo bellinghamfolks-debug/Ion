@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Then and now",
+  "titleAr": "بين الماضي والحاضر",
+  "goalAr": "تقارن بين زمنين باستعمال used to",
+  "plan": [
+   "جملة افتتاح فيها الزمن",
+   "ثلاث مقارنات، كل واحدة ماضٍ ثم حاضر",
+   "خاتمة: ما الذي لم يتغير"
+  ],
+  "phrases": [
+   {
+    "en": "Ten years ago",
+    "ar": "قبل عشر سنوات"
+   },
+   {
+    "en": "I used to",
+    "ar": "كنت معتادًا أن"
+   },
+   {
+    "en": "These days",
+    "ar": "هذه الأيام"
+   },
+   {
+    "en": "still",
+    "ar": "ما زال"
+   }
+  ],
+  "good": [
+   "Ten years ago I shared a room with two brothers. I used to dream of silence. These days I have my own apartment, and it is so quiet that I play the radio just to hear a voice. I used to spend my money on games; now I spend it on plants. One thing hasn't changed: we still argue about football every Thursday night."
+  ],
+  "weak": [
+   "Ten years ago I was young and now I am old. I used to go to school but now I am going to work. Life is change. Technology is change too."
+  ],
+  "differences": [
+   "«Technology is change» كلام يصلح لأي أحد. الراديو والنباتات تخص هذا الكاتب.",
+   "كل مقارنة في الجيد لها طرفان واضحان: used to ثم now.",
+   "ذكر ما لم يتغير خاتمة أذكى من «Life changes»."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ used to",
+    "given": "I walked to school when I was a child.",
+    "answers": [
+     "I used to walk to school when I was a child.",
+     "I used to walk to school."
+    ],
+    "why": "عادة قديمة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Life is change a lot.",
+    "answers": [
+     "Life has changed a lot.",
+     "Life changes a lot."
+    ],
+    "why": "change فعل هنا."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما زلنا أصدقاء.",
+    "given": "",
+    "answers": [
+     "We are still friends.",
+     "We're still friends."
+    ],
+    "why": "still بعد are."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I ____ to hate mornings, but now I love them.",
+    "answers": [
+     "used"
+    ],
+    "why": "عادة انتهت."
+   },
+   {
+    "kind": "re",
+    "ask": "اربطهما بـ but now",
+    "given": "I lived with my parents. I live alone.",
+    "answers": [
+     "I used to live with my parents, but now I live alone.",
+     "I lived with my parents, but now I live alone."
+    ],
+    "why": "ماضٍ ثم حاضر."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 45-120",
+    "ar": "من 45 إلى 120 كلمة"
+   },
+   {
+    "test": "has used to",
+    "ar": "استعملت used to"
+   },
+   {
+    "test": "has now / these days / today",
+    "ar": "ذكرت الحاضر"
+   },
+   {
+    "test": "none technology / life is",
+    "ar": "لا جمل عامة تصلح لكل الناس"
+   },
+   {
+    "test": "self",
+    "ar": "في كل مقارنة طرفان"
+   }
+  ],
+  "task": "قارن حياتك اليوم بحياتك قبل خمس سنوات أو عشر في ثلاثة أشياء."
+ },
+ "log": []
+}

@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Someone I love",
+  "titleAr": "شخص أحبه",
+  "goalAr": "تصف شخصًا بشكله وطبعه مع he أو she",
+  "plan": [
+   "ابدأ بمن هو",
+   "صفة للشكل أو الصوت وصفة للطبع",
+   "مثال صغير يثبت الطبع"
+  ],
+  "phrases": [
+   {
+    "en": "She never forgets",
+    "ar": "لا تنسى أبدًا"
+   },
+   {
+    "en": "She has",
+    "ar": "عندها"
+   },
+   {
+    "en": "She likes",
+    "ar": "تحب"
+   },
+   {
+    "en": "Every",
+    "ar": "كل"
+   }
+  ],
+  "good": [
+   "My grandmother is eighty. She has a soft voice and strong hands. She likes old songs and hot tea. Every Friday she calls me and asks one question: \"Did you eat?\" She never forgets."
+  ],
+  "weak": [
+   "My grandmother is good. He is old. He is kind and he is good and I love he very much."
+  ],
+  "differences": [
+   "الجدة she لا he. اختر الضمير وابقَ عليه.",
+   "good كلمة عامة. اتصالها كل جمعة يُري القارئ أنها حنون دون أن تقول ذلك.",
+   "مع she نضيف s: likes, calls, asks."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My aunt have long hair.",
+    "answers": [
+     "My aunt has long hair."
+    ],
+    "why": "مفرد غائب."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر my father إلى my mother وما يلزم",
+    "given": "My father is tall. He works in his shop.",
+    "answers": [
+     "My mother is tall. She works in her shop."
+    ],
+    "why": "she وher."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: له صوت جميل.",
+    "given": "",
+    "answers": [
+     "He has a beautiful voice.",
+     "He has a nice voice.",
+     "He has a lovely voice."
+    ],
+    "why": "has للصفات الجسدية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I love he very much.",
+    "answers": [
+     "I love him very much."
+    ],
+    "why": "بعد الفعل him."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة ask",
+    "given": "Every evening she ____ me about my day.",
+    "answers": [
+     "asks"
+    ],
+    "why": "عادة مع she."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-70",
+    "ar": "من 25 إلى 70 كلمة"
+   },
+   {
+    "test": "has he / she",
+    "ar": "استعملت he أو she"
+   },
+   {
+    "test": "has likes / loves / calls / works / helps / always / never / every",
+    "ar": "ذكرت عادة تدل على طبعه"
+   },
+   {
+    "test": "none good",
+    "ar": "لم تستعمل good، واخترت دليلًا بدلها"
+   },
+   {
+    "test": "self",
+    "ar": "بقي الضمير واحدًا من البداية إلى النهاية"
+   }
+  ],
+  "task": "صف شخصًا قريبًا منك: من هو، وكيف شكله أو صوته، وماذا يحب، ولماذا هو مهم عندك."
+ },
+ "log": []
+}

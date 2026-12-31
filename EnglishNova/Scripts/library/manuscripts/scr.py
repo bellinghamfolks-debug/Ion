@@ -45,7 +45,7 @@ def check(d,lo,hi,nq,nw,wmax):
     if b: print(i,b)
     return d
 UK=re.compile(r"\b(\w*(?:colour|favour|neighbour|honour|labour|behaviour|humour|rumour|flavour|harbour)\w*|centre|theatre|metres?|\w+metres?|litres?|grey|travell\w+|cancell(?:ed|ing)|\w+(?:ise|ised|ising|isation)|programme|cheque|tyre|pyjamas|jewellery|practise\w*|licence|defence|kerb|plough|storey|mum|per cent|learnt|dreamt|burnt|spelt)\b",re.I)
-OK={"rise","wise","noise","promise","promised","surprise","surprised","surprising","exercise","advise","advised","raise","raised","raising","otherwise","rising","praise","praised","praising","precise","disguise","disguised","cruise","revise","revised","advertise","advertising","advertised","franchise","likewise","concise","compromise","compromised","poised","arise","demise","expertise","supervise","supervised","improvise","improvised","televised","promising","exercising","advising","improvising","compromising","cruising","bruise","bruised","merchandise"}
+OK={"sunrise","likewise","otherwise","rise","wise","noise","promise","promised","surprise","surprised","surprising","exercise","advise","advised","raise","raised","raising","otherwise","rising","praise","praised","praising","precise","disguise","disguised","cruise","revise","revised","advertise","advertising","advertised","franchise","likewise","concise","compromise","compromised","poised","arise","demise","expertise","supervise","supervised","improvise","improvised","televised","promising","exercising","advising","improvising","compromising","cruising","bruise","bruised","merchandise"}
 def uk(d):
     for x in d["lines"]:
         for m in UK.findall(x["text"]):

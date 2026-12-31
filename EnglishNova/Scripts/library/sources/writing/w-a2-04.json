@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "A small complaint to a neighbor",
+  "titleAr": "شكوى لطيفة للجار",
+  "goalAr": "تذكر المشكلة بلا هجوم وتقترح حلًا",
+  "plan": [
+   "ابدأ بتحية وعرّف بنفسك",
+   "صف ما يحدث لا طبع الجار",
+   "اقترح حلًا",
+   "اشكره"
+  ],
+  "phrases": [
+   {
+    "en": "I'm your neighbor",
+    "ar": "أنا جارك"
+   },
+   {
+    "en": "I'm not sure if you know",
+    "ar": "لا أدري إن كنت تعلم"
+   },
+   {
+    "en": "Could you please",
+    "ar": "هل يمكنك من فضلك"
+   },
+   {
+    "en": "Thank you for understanding",
+    "ar": "شكرًا لتفهمك"
+   }
+  ],
+  "good": [
+   "Hi, I'm your neighbor from apartment 9. I'm not sure if you know, but the bags outside your door sometimes block mine in the morning. My mother uses a white cane, and yesterday she almost fell. Could you please leave them next to the stairs? I'm happy to take them down with mine when I go out. Thank you for understanding, Rami"
+  ],
+  "weak": [
+   "Your bags are always at my door! This is very bad. You don't respect people. Stop this now or I tell the manager."
+  ],
+  "differences": [
+   "الضعيف يحكم على الشخص: You don't respect people. الجيد يصف ما حدث.",
+   "مثال واحد له أثر، تعثر الأم، أقوى من very bad.",
+   "الجيد يعرض مساعدة، فيسهل على الجار أن يوافق."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجعلها طلبًا لطيفًا بـ Could you please",
+    "given": "Turn the music down.",
+    "answers": [
+     "Could you please turn the music down?",
+     "Could you please turn down the music?"
+    ],
+    "why": "سؤال بدل أمر."
+   },
+   {
+    "kind": "re",
+    "ask": "صف ما يحدث بدل الحكم وابدأ بـ The music",
+    "given": "You are so noisy at night!",
+    "answers": [
+     "The music is loud at night.",
+     "The music is very loud at night.",
+     "The music is too loud at night."
+    ],
+    "why": "وصف الفعل لا الشخص."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Could you please to move your car?",
+    "answers": [
+     "Could you please move your car?"
+    ],
+    "why": "بعد could الفعل في أصله."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: شكرًا لتفهمك.",
+    "given": "",
+    "answers": [
+     "Thank you for understanding.",
+     "Thanks for understanding.",
+     "Thank you for your understanding."
+    ],
+    "why": "خاتمة لطيفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm not sure ____ you know, but your light is on all night.",
+    "answers": [
+     "if",
+     "whether"
+    ],
+    "why": "نعم أو لا."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 35-110",
+    "ar": "من 35 إلى 110 كلمات"
+   },
+   {
+    "test": "has could you / would you / would it be possible",
+    "ar": "الطلب بصيغة سؤال"
+   },
+   {
+    "test": "none always / stop / respect",
+    "ar": "لا اتهام ولا أوامر"
+   },
+   {
+    "test": "has thank you / thanks",
+    "ar": "ختمت بالشكر"
+   },
+   {
+    "test": "self",
+    "ar": "لو وصلتني هذه الورقة لما غضبت"
+   }
+  ],
+  "task": "جارك يضع أكياسه أمام بابك كل ليلة. اكتب له ورقة تحل المشكلة وتبقي الود."
+ },
+ "log": []
+}

@@ -1,0 +1,247 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "He asked me if…",
+  "titleAr": "نقل الأسئلة والطلبات",
+  "explain": [
+   "عند نقل السؤال يتحول إلى جملة عادية: لا do ولا علامة استفهام، والفاعل قبل الفعل: He asked where I lived.",
+   "سؤال نعم أو لا ننقله بـ if. والطلب ننقله بـ asked شخص to فعل، والنهي بـ not to."
+  ],
+  "forms": [
+   {
+    "form": "asked (me) where / why…",
+    "when": "سؤال بكلمة"
+   },
+   {
+    "form": "asked (me) if…",
+    "when": "نعم أو لا"
+   },
+   {
+    "form": "asked / told me to…",
+    "when": "طلب أو أمر"
+   },
+   {
+    "form": "asked / told me not to…",
+    "when": "نهي"
+   }
+  ],
+  "examples": [
+   {
+    "en": "She asked me what I wanted.",
+    "ar": "سألتني ماذا أريد."
+   },
+   {
+    "en": "He asked if I was married.",
+    "ar": "سأل إن كنت متزوجًا."
+   },
+   {
+    "en": "They asked us to wait outside.",
+    "ar": "طلبوا منا الانتظار في الخارج."
+   },
+   {
+    "en": "The doctor told him not to smoke.",
+    "ar": "قال له الطبيب ألا يدخن."
+   },
+   {
+    "en": "I asked her why she was crying.",
+    "ar": "سألتها لماذا تبكي."
+   },
+   {
+    "en": "Nobody asked me if I agreed.",
+    "ar": "لم يسألني أحد إن كنت موافقًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He asked me where did I live.",
+    "right": "He asked me where I lived.",
+    "whyAr": "لا did عند النقل."
+   },
+   {
+    "wrong": "She asked me that I was hungry.",
+    "right": "She asked me if I was hungry.",
+    "whyAr": "نعم أو لا مع if."
+   },
+   {
+    "wrong": "He told me to don't worry.",
+    "right": "He told me not to worry.",
+    "whyAr": "النهي بـ not to."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The officer asked me what ____.",
+    "choices": [
+     "my name was",
+     "was my name",
+     "is my name was"
+    ],
+    "answer": "my name was",
+    "why": "فاعل ثم فعل."
+   },
+   {
+    "q": "\"Don't touch it!\" → She told me ____ it.",
+    "choices": [
+     "not to touch",
+     "to not touching",
+     "don't touch"
+    ],
+    "answer": "not to touch",
+    "why": "نهي منقول."
+   },
+   {
+    "q": "\"Are you free?\" → He asked ____ free.",
+    "choices": [
+     "if I was",
+     "was I",
+     "that I was"
+    ],
+    "answer": "if I was",
+    "why": "نعم أو لا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ He asked me",
+    "given": "\"Where do you work?\"",
+    "answers": [
+     "He asked me where I worked."
+    ],
+    "why": "يختفي do."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ She asked me",
+    "given": "\"Do you like the city?\"",
+    "answers": [
+     "She asked me if I liked the city.",
+     "She asked me whether I liked the city."
+    ],
+    "why": "نعم أو لا."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ She asked me",
+    "given": "\"Please close the window.\"",
+    "answers": [
+     "She asked me to close the window."
+    ],
+    "why": "طلب."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ He told us",
+    "given": "\"Don't be late.\"",
+    "answers": [
+     "He told us not to be late."
+    ],
+    "why": "نهي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They asked how old was I.",
+    "answers": [
+     "They asked how old I was."
+    ],
+    "why": "فاعل ثم فعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: سألني إن كنت أستطيع مساعدته.",
+    "given": "",
+    "answers": [
+     "He asked me if I could help him.",
+     "He asked if I could help him.",
+     "He asked me whether I could help him."
+    ],
+    "why": "can تصير could."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: طلبت منه أن يتكلم ببطء.",
+    "given": "",
+    "answers": [
+     "I asked him to speak slowly.",
+     "I asked him to talk slowly.",
+     "I asked him to speak more slowly."
+    ],
+    "why": "asked شخص to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My wife asked me what time I will come home.",
+    "answers": [
+     "My wife asked me what time I would come home."
+    ],
+    "why": "will تصير would."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "The nurse told me ____ eat anything before the test.",
+    "answers": [
+     "not to"
+    ],
+    "why": "نهي منقول."
+   },
+   {
+    "kind": "say",
+    "ask": "سألتك أختك ماذا أراد الموظف. قال لك: Can I see your passport? انقلها وابدأ بـ He asked",
+    "given": "",
+    "answers": [
+     "He asked to see my passport.",
+     "He asked if he could see my passport.",
+     "He asked me if he could see my passport.",
+     "He asked me to show him my passport."
+    ],
+    "why": "طلب يُنقل بأكثر من طريقة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ They asked me",
+    "given": "\"Why are you leaving?\"",
+    "answers": [
+     "They asked me why I was leaving."
+    ],
+    "why": "are تصير was."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He asked me to not to tell anyone.",
+    "answers": [
+     "He asked me not to tell anyone."
+    ],
+    "why": "not to مرة واحدة."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ I asked him",
+    "given": "\"Did you lock the door?\"",
+    "answers": [
+     "I asked him if he had locked the door.",
+     "I asked him if he'd locked the door.",
+     "I asked him if he locked the door.",
+     "I asked him whether he had locked the door."
+    ],
+    "why": "ماضٍ أقدم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "She wanted to know ____ the hotel had an elevator.",
+    "answers": [
+     "if",
+     "whether"
+    ],
+    "why": "نعم أو لا."
+   }
+  ]
+ },
+ "log": []
+}

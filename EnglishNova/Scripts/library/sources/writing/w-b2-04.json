@@ -1,0 +1,126 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Problem and solution",
+  "titleAr": "مشكلة وحل",
+  "goalAr": "تقنع بأن حلك يعالج السبب لا العَرَض",
+  "plan": [
+   "المشكلة وأثرها على شخص بعينه",
+   "السبب الحقيقي",
+   "الحل وكيف يعمل",
+   "التكلفة أو العيب ولماذا يستحق"
+  ],
+  "phrases": [
+   {
+    "en": "At first glance",
+    "ar": "للوهلة الأولى"
+   },
+   {
+    "en": "The real cause",
+    "ar": "السبب الحقيقي"
+   },
+   {
+    "en": "One way to",
+    "ar": "إحدى الطرق لـ"
+   },
+   {
+    "en": "It would cost",
+    "ar": "سيكلف"
+   }
+  ],
+  "good": [
+   "Every morning the entrance of our clinic is blocked by people who arrived at six for appointments at ten. At first glance they are simply impatient. In fact, they are being sensible, because the clinic calls patients in the order in which they arrive, whatever their appointment card says.",
+   "The real cause, then, is a rule, not a habit. One way to change it is to call people by appointment time and to announce each name and time aloud, so that everybody can hear that the order is fair. Anyone who comes without an appointment would be seen in the last hour.",
+   "It would cost a small loudspeaker and one difficult week, during which some people would certainly complain. After that, an old man with a painful knee could stay in bed until nine, which is what the card promised him in the first place."
+  ],
+  "weak": [
+   "The clinic is always crowded and this is a big problem. People should be patient and organized. The government should solve this problem and build more clinics. If everyone cooperates, the problem will be solved."
+  ],
+  "differences": [
+   "الضعيف يلوم الناس ثم يحيل الأمر إلى الحكومة. لا يستطيع أحد أن يبدأ غدًا.",
+   "الجيد يسأل: لماذا يتصرفون هكذا؟ فيجد أن القاعدة هي السبب.",
+   "ذكر أسبوع صعب وشكاوى يجعل الحل صادقًا.",
+   "المشهد الأخير، رجل نائم حتى التاسعة، يبين النجاح بلا كلمة success."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انتقل من الظاهر إلى السبب: ابدأ بـ At first glance ثم In fact",
+    "given": "The students seem lazy. They work at night.",
+    "answers": [
+     "At first glance the students seem lazy. In fact, they work at night.",
+     "At first glance, the students seem lazy. In fact, they work at night."
+    ],
+    "why": "تعمق في السبب."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعل الحل ممكنًا: صندوق واحد عند الباب",
+    "given": "People should be more careful with batteries.",
+    "answers": [
+     "We should put a box for batteries by the door.",
+     "We could put a box for batteries by the door.",
+     "We could put a battery box by the door.",
+     "We should put one box for batteries by the door.",
+     "We could put one box for batteries by the door.",
+     "We should put a battery box by the door."
+    ],
+    "why": "شيء يُنفذ غدًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "One way to reducing noise is to close the road at night.",
+    "answers": [
+     "One way to reduce noise is to close the road at night.",
+     "One way of reducing noise is to close the road at night."
+    ],
+    "why": "way to ثم أصل الفعل، أو way of ثم ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The real ____ of the delay was a broken printer.",
+    "answers": [
+     "cause",
+     "reason"
+    ],
+    "why": "السبب لا العرض."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: سيكلف أقل مما تظن.",
+    "given": "",
+    "answers": [
+     "It would cost less than you think.",
+     "It will cost less than you think."
+    ],
+    "why": "التكلفة صراحة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 110-230",
+    "ar": "من 110 إلى 230 كلمة"
+   },
+   {
+    "test": "has cause / because / reason",
+    "ar": "شرحت السبب"
+   },
+   {
+    "test": "has cost / price / risk / disadvantage / difficult",
+    "ar": "ذكرت التكلفة أو العيب"
+   },
+   {
+    "test": "none government should / everyone cooperates / big problem",
+    "ar": "لا إحالة على غيرك"
+   },
+   {
+    "test": "self",
+    "ar": "أستطيع أن أبدأ بالخطوة الأولى هذا الأسبوع"
+   }
+  ],
+  "task": "مشكلة في حيك أو عملك: نفايات، انتظار، ضجيج. اكتب عنها وعن حل واحد مدروس، واذكر تكلفته."
+ },
+ "log": []
+}

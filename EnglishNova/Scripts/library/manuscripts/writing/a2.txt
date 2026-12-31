@@ -1,0 +1,348 @@
+@w-a2-01|A2|One paragraph, one idea|فقرة واحدة بفكرة واحدة|تبني فقرة: جملة رئيسية ثم دليلان ثم خاتمة
+T: اكتب فقرة عن مكان هادئ تحب الذهاب إليه. كل جملة يجب أن تخدم فكرة واحدة: لماذا هو مريح لك.
+O: الجملة الأولى تقول الفكرة كلها
+O: سببان أو مثالان
+O: خاتمة تعود إلى الفكرة بكلمات أخرى
+*The best place to|أفضل مكان لـ
+*First of all|أولًا
+*Another reason is|سبب آخر هو
+*That's why|ولهذا
+G: The best place to relax in my town is the old library. First of all, it is quiet, because phones are not allowed on the second floor. Another reason is the light: the windows are huge, and in winter the sun reaches the last table. I always bring one book and no homework. That's why I leave feeling lighter than when I came.
+B: I like the library. My sister goes to university. The library is near the bank and the bank closes at two. There are books. I like books and also I like swimming.
+D: في الضعيف أربع أفكار: الأخت والبنك والكتب والسباحة. القارئ لا يعرف عمّ الفقرة.
+D: الجملة الأولى في الجيد وعدٌ، وكل جملة بعدها تفي به.
+D: الخاتمة لم تكرر الجملة الأولى، بل أضافت النتيجة: feeling lighter.
+>re|احذف الجملة الدخيلة واكتب الباقي|The park is cheap. My brother is tall. It costs nothing to enter.|The park is cheap. It costs nothing to enter.|طول الأخ لا علاقة له بالفكرة.
+>fill|أكمل بكلمة واحدة|Another ____ I like it is the garden.|reason|سبب ثانٍ.
+>tr|ترجم: ولهذا أذهب إلى هناك كل أسبوع.||That's why I go there every week. / That is why I go there every week.|نتيجة.
+>re|اكتب جملة رئيسية للفكرتين وابدأ بـ Buses|Buses are cheap. Buses are safe.|Buses are cheap and safe.|جملة واحدة تعد بالفكرتين.
+>fix|صحح الجملة|First of all, is quiet.|First of all, it is quiet. / First of all, it's quiet.|لا بد من فاعل.
+K: words 40-110|من 40 إلى 110 كلمات
+K: sentences 4|أربع جمل على الأقل
+K: has first / first of all / another / also / second|ربطت الأسباب بكلمات ترتيب
+K: has that's why / so / for me / this is why|ختمت بنتيجة
+K: self|لو حذفت أي جملة لنقص المعنى
+@w-a2-02|A2|Linking with so, because, but|الربط: السبب والنتيجة والتناقض|تصل الجمل القصيرة في كلام طبيعي
+T: اكتب عن قرار صغير اتخذته هذا الشهر: ماذا حدث، ولماذا، وماذا كانت النتيجة.
+O: الموقف قبل القرار
+O: السبب بـ because
+O: النتيجة بـ so، والمفاجأة بـ but
+*because|لأن
+*so|لذلك
+*but|لكن
+*In the end|في النهاية
+G: Last month I stopped taking the elevator because it was always crowded in the morning. My office is on the sixth floor, so the first week was terrible. I arrived with a red face every day, but nobody laughed. In the end, I started to enjoy it. Now I reach my desk before the people who wait downstairs.
+B: Last month I stopped elevator. It was crowded. I walk stairs. It was hard. I am happy now. It is good for health.
+D: في الضعيف ست جمل منفصلة، والقارئ يخمن العلاقة بينها.
+D: because للسبب وso للنتيجة. لا تجتمعان في جملة واحدة لمعنى واحد.
+D: الجملة الأخيرة في الجيد نتيجة طريفة ومحددة، وليست نصيحة عامة عن الصحة.
+>re|اجمعهما بـ so|The road was closed. We took the train.|The road was closed, so we took the train. / The road was closed so we took the train.|النتيجة بعد so.
+>re|اقلب الجملة وابدأ بالنتيجة|It was late, so I went to bed.|I went to bed because it was late.|السبب بعد because.
+>fix|صحح الجملة|Because I was hungry, so I made a sandwich.|Because I was hungry, I made a sandwich. / I was hungry, so I made a sandwich.|رابط واحد يكفي.
+>fill|أكمل بكلمة واحدة|The jacket was expensive, ____ I bought it anyway.|but / yet|تناقض.
+>tr|ترجم: كنت متعبًا لكنني لم أستطع النوم.||I was tired, but I couldn't sleep. / I was tired but I couldn't sleep. / I was tired, but I could not sleep.|تناقض.
+K: words 40-110|من 40 إلى 110 كلمات
+K: has because|سبب بـ because
+K: has so|نتيجة بـ so
+K: has but / however / although|تناقض بـ but
+K: self|قرأت النص بصوت عالٍ ولم أسمع جملًا متقطعة
+@w-a2-03|A2|Directions to my home|كيف تصل إلى بيتي|تكتب خطوات واضحة يتبعها غريب
+T: سيزورك ضيف لا يعرف الحي ولا يستعمل الخرائط. اكتب له الطريق من أقرب محطة أو شارع معروف إلى بابك.
+O: نقطة البداية
+O: خطوات بالترتيب، في كل خطوة علامة يراها أو يسأل عنها
+O: ماذا يفعل إذا تجاوز المكان
+O: رقمك
+*Go straight|امشِ مستقيمًا
+*Turn left|انعطف يسارًا
+*until you|حتى
+*If you see|إذا رأيت
+G: Take the metro to Green Square and use exit B. Go straight for about five minutes until you reach a small mosque. Turn left there, just before the bakery. My building is the third one on the right, and the door is blue. If you see a gas station, you have gone too far. Call me when you arrive, and I'll come down.
+B: Go from metro and go and then left and then you find mosque and my home is near. It is easy.
+D: near وeasy لا تساعدان من ضل الطريق. «الثالث على اليمين» تساعده.
+D: كل خطوة أمر بأصل الفعل: Take, Go, Turn.
+D: جملة If you see a gas station تنقذ الضيف حين يخطئ.
+>fill|أكمل بكلمة واحدة|Keep walking ____ you see the bridge.|until / till|حتى نقطة معينة.
+>tr|ترجم: انعطف يمينًا عند الإشارة.||Turn right at the traffic light. / Turn right at the traffic lights. / Turn right at the light. / Turn right at the lights.|at مع نقطة محددة.
+>fix|صحح الجملة|The bank is in the right side.|The bank is on the right side. / The bank is on the right. / The bank is on the right-hand side.|حرف الجر مع الجهات on.
+>re|اجعل الوصف أدق بـ second|The house is on the left. There is one house before it.|The house is the second one on the left. / It's the second house on the left. / The house is the second on the left. / It is the second house on the left.|الترتيب أدق من on the left وحدها.
+>tr|ترجم: إذا وصلت إلى المدرسة فقد تجاوزت المكان.||If you reach the school, you have gone too far. / If you reach the school, you've gone too far. / If you get to the school, you've gone too far. / If you get to the school, you have gone too far.|جملة إنقاذ.
+K: words 35-110|من 35 إلى 110 كلمات
+K: has turn|فيها turn مع اتجاه
+K: has until / past / before / after / next to / opposite|في الخطوات علامات
+K: has if|ذكرت ماذا يفعل إذا أخطأ
+K: none easy|لم تكتب it is easy
+@w-a2-04|A2|A small complaint to a neighbor|شكوى لطيفة للجار|تذكر المشكلة بلا هجوم وتقترح حلًا
+T: جارك يضع أكياسه أمام بابك كل ليلة. اكتب له ورقة تحل المشكلة وتبقي الود.
+O: ابدأ بتحية وعرّف بنفسك
+O: صف ما يحدث لا طبع الجار
+O: اقترح حلًا
+O: اشكره
+*I'm your neighbor|أنا جارك
+*I'm not sure if you know|لا أدري إن كنت تعلم
+*Could you please|هل يمكنك من فضلك
+*Thank you for understanding|شكرًا لتفهمك
+G: Hi, I'm your neighbor from apartment 9. I'm not sure if you know, but the bags outside your door sometimes block mine in the morning. My mother uses a white cane, and yesterday she almost fell. Could you please leave them next to the stairs? I'm happy to take them down with mine when I go out. Thank you for understanding, Rami
+B: Your bags are always at my door! This is very bad. You don't respect people. Stop this now or I tell the manager.
+D: الضعيف يحكم على الشخص: You don't respect people. الجيد يصف ما حدث.
+D: مثال واحد له أثر، تعثر الأم، أقوى من very bad.
+D: الجيد يعرض مساعدة، فيسهل على الجار أن يوافق.
+>re|اجعلها طلبًا لطيفًا بـ Could you please|Turn the music down.|Could you please turn the music down? / Could you please turn down the music?|سؤال بدل أمر.
+>re|صف ما يحدث بدل الحكم وابدأ بـ The music|You are so noisy at night!|The music is loud at night. / The music is very loud at night. / The music is too loud at night.|وصف الفعل لا الشخص.
+>fix|صحح الجملة|Could you please to move your car?|Could you please move your car?|بعد could الفعل في أصله.
+>tr|ترجم: شكرًا لتفهمك.||Thank you for understanding. / Thanks for understanding. / Thank you for your understanding.|خاتمة لطيفة.
+>fill|أكمل بكلمة واحدة|I'm not sure ____ you know, but your light is on all night.|if / whether|نعم أو لا.
+K: words 35-110|من 35 إلى 110 كلمات
+K: has could you / would you / would it be possible|الطلب بصيغة سؤال
+K: none always / stop / respect|لا اتهام ولا أوامر
+K: has thank you / thanks|ختمت بالشكر
+K: self|لو وصلتني هذه الورقة لما غضبت
+@w-a2-05|A2|How to make something|طريقة عمل شيء|تكتب تعليمات بخطوات دقيقة
+T: اشرح لشخص كيف يحضّر شيئًا تتقنه: قهوة أو طبقًا أو ربطة شعر. لا يزيد الشرح على ثماني خطوات.
+O: ماذا يحتاج
+O: كل خطوة فعل أمر واحد
+O: علامة يعرف بها أن الخطوة نجحت
+*You need|تحتاج إلى
+*First|أولًا
+*Meanwhile|في أثناء ذلك
+*Don't|لا
+G: You need two eggs, one tomato, and a little oil. First, cut the tomato into small pieces and cook it slowly. Meanwhile, beat the eggs with some salt. When the tomato smells sweet and looks soft, pour the eggs in. Don't stir for one minute. Then fold everything gently and turn off the heat. The eggs should still be a little wet, because they keep cooking on the plate.
+B: Bring eggs and tomato and oil and salt and cook them. You must cook good. Not too much and not too little. Then eat.
+D: «Not too much» لا يخبر أحدًا متى يتوقف. «smells sweet and looks soft» علامة واضحة، والرائحة تفيد من لا يرى.
+D: فعل دقيق لكل خطوة: cut, beat, pour, stir, fold.
+D: الجيد يشرح السبب في النهاية، فيتعلم القارئ لا ينفذ فقط.
+>fill|أكمل بفعل الأمر من pour|____ the milk into the bowl slowly.|Pour|تبدأ الخطوة بأصل الفعل.
+>tr|ترجم: لا تفتح الفرن.||Don't open the oven. / Do not open the oven.|نهي.
+>re|أضف علامة النضج واربطها بـ until|Cook the onions. They should be golden.|Cook the onions until they are golden. / Cook the onions until they're golden. / Cook the onions until golden.|until تحدد متى تتوقف.
+>fix|صحح الجملة|First you cutting the bread.|First, cut the bread. / First cut the bread. / First, you cut the bread. / First you cut the bread.|أصل الفعل في التعليمات.
+>tr|ترجم: اتركه يبرد عشر دقائق.||Let it cool for ten minutes. / Leave it to cool for ten minutes.|بعد let الفعل في أصله.
+K: words 40-120|من 40 إلى 120 كلمة
+K: has first / then / next / after that|رتبت الخطوات
+K: has until / when / for one minute / minutes|ذكرت متى تنتهي الخطوة
+K: none good|لم تكتب cook good أو ما يشبهها
+K: self|يستطيع مبتدئ أن ينجح من المرة الأولى
+@w-a2-06|A2|Then and now|بين الماضي والحاضر|تقارن بين زمنين باستعمال used to
+T: قارن حياتك اليوم بحياتك قبل خمس سنوات أو عشر في ثلاثة أشياء.
+O: جملة افتتاح فيها الزمن
+O: ثلاث مقارنات، كل واحدة ماضٍ ثم حاضر
+O: خاتمة: ما الذي لم يتغير
+*Ten years ago|قبل عشر سنوات
+*I used to|كنت معتادًا أن
+*These days|هذه الأيام
+*still|ما زال
+G: Ten years ago I shared a room with two brothers. I used to dream of silence. These days I have my own apartment, and it is so quiet that I play the radio just to hear a voice. I used to spend my money on games; now I spend it on plants. One thing hasn't changed: we still argue about football every Thursday night.
+B: Ten years ago I was young and now I am old. I used to go to school but now I am going to work. Life is change. Technology is change too.
+D: «Technology is change» كلام يصلح لأي أحد. الراديو والنباتات تخص هذا الكاتب.
+D: كل مقارنة في الجيد لها طرفان واضحان: used to ثم now.
+D: ذكر ما لم يتغير خاتمة أذكى من «Life changes».
+>re|أعد كتابتها بـ used to|I walked to school when I was a child.|I used to walk to school when I was a child. / I used to walk to school.|عادة قديمة.
+>fix|صحح الجملة|Life is change a lot.|Life has changed a lot. / Life changes a lot.|change فعل هنا.
+>tr|ترجم: ما زلنا أصدقاء.||We are still friends. / We're still friends.|still بعد are.
+>fill|أكمل بكلمة واحدة|I ____ to hate mornings, but now I love them.|used|عادة انتهت.
+>re|اربطهما بـ but now|I lived with my parents. I live alone.|I used to live with my parents, but now I live alone. / I lived with my parents, but now I live alone.|ماضٍ ثم حاضر.
+K: words 45-120|من 45 إلى 120 كلمة
+K: has used to|استعملت used to
+K: has now / these days / today|ذكرت الحاضر
+K: none technology / life is|لا جمل عامة تصلح لكل الناس
+K: self|في كل مقارنة طرفان
+@w-a2-07|A2|An email to a teacher|رسالة إلى معلم|تكتب رسالة رسمية قصيرة لها موضوع واضح
+T: ستغيب عن درس الأربعاء. اكتب إلى معلمك: أخبره بالسبب، واسأله عن الواجب، واطلب إرسال الأوراق بصيغة يقرؤها هاتفك.
+O: سطر الموضوع
+O: Dear مع اللقب والاسم
+O: الغياب والسبب ثم السؤال ثم الطلب
+O: Best regards واسمك
+*Dear Ms.|الأستاذة العزيزة
+*I'm writing to|أكتب إليك لكي
+*Would it be possible to|هل يمكن أن
+*Best regards|مع أطيب التحيات
+G: Subject: Absence on Wednesday
+G: Dear Ms. Collins,
+G: I'm writing to let you know that I will miss Wednesday's class because I have a hospital appointment. Could you tell me what the homework is? Would it be possible to send the handout as a text file? My phone can read text aloud, but it can't read photos of pages well.
+G: Best regards,
+G: Yazan Haddad
+B: hi teacher i will not come wednesday i am sick send me homework and papers thanks bye
+D: سطر الموضوع يجعل المعلمة تعرف الخبر قبل أن تفتح الرسالة.
+D: الطلب معه سببه: الهاتف يقرأ النص ولا يقرأ الصور. لا حاجة إلى اعتذار عن ذلك.
+D: Ms. واسم العائلة بدل hi teacher. في الإنجليزية لا ننادي أحدًا بكلمة teacher.
+>re|ابدأها بـ Could you tell me|What is the homework?|Could you tell me what the homework is?|ترتيب الجملة بعد what.
+>fix|صحح التحية: اسم المعلم David Lee|Dear Mr. David,|Dear Mr. Lee, / Dear Mr. Lee|Mr. مع اسم العائلة.
+>tr|ترجم: أكتب لأخبرك بأنني سأتأخر.||I'm writing to let you know that I will be late. / I'm writing to let you know that I'll be late. / I am writing to let you know that I will be late. / I'm writing to tell you that I will be late. / I'm writing to tell you that I'll be late.|افتتاح رسمي.
+>fill|أكمل بكلمة واحدة|Would it be ____ to change the date?|possible / OK / okay|طلب رسمي لطيف.
+>re|اكتب سطر موضوع من كلمتين إلى أربع يبدأ بـ Question|You want to ask about Monday's exam.|Question about Monday's exam / Question about the exam / Question about Monday's exam. / Question about the exam on Monday|الموضوع يقول المطلوب.
+K: words 40-120|من 40 إلى 120 كلمة
+K: has dear|بدأت بـ Dear
+K: has could you / would it be possible / i would be grateful|طلبت بلطف
+K: has regards / sincerely / best wishes|ختمت ختامًا رسميًا
+K: none hi teacher / bye|لا عبارات عامية
+@w-a2-08|A2|A review of a place|تقييم مكان|تكتب رأيًا مفيدًا فيه ما لك وما عليك
+T: اكتب تقييمًا لمقهى أو مطعم أو فندق زرته: ما أعجبك، وما لم يعجبك، ولمن تنصح به.
+O: متى زرته ولماذا
+O: شيء ممتاز مع مثال
+O: شيء سيئ مع مثال
+O: لمن يناسب
+*I went there|ذهبت إلى هناك
+*The best thing was|أفضل شيء كان
+*However|لكن
+*I recommend it|أنصح به
+G: I went there on a Tuesday evening with my parents. The best thing was the staff: our waiter read the whole menu to my father without being asked and never rushed him. The lentil soup was excellent. However, the music near the door was so loud that we had to change tables. I recommend it for families, but ask for a table at the back.
+B: Very good restaurant!!! Food is very good and staff is very good and price is good. I recommend it 100%.
+D: very good ثلاث مرات لا تساعد من يريد أن يختار. موقف النادل يساعده.
+D: ذكر عيب واحد يجعل المدح مصدَّقًا.
+D: الخاتمة تعطي نصيحة عملية: table at the back.
+>fix|صحح الجملة|The food was so good and the staff was so friendly that.|The food was so good, and the staff was so friendly. / The food was so good and the staff was so friendly.|that تحتاج إلى نتيجة بعدها.
+>re|افصل الجملتين بـ However|The room was clean, but the bed was hard.|The room was clean. However, the bed was hard.|نقطة ثم فاصلة.
+>tr|ترجم: أنصح به لمن يحب الهدوء.||I recommend it for people who like quiet. / I recommend it to people who like quiet. / I recommend it to anyone who likes quiet. / I recommend it for anyone who likes quiet.|recommend شيئًا لشخص.
+>re|استبدل good بنتيجة وابدأ بـ The soup was so|The soup was good. I ordered it twice.|The soup was so good that I ordered it twice. / The soup was so good I ordered it twice.|النتيجة تثبت المدح.
+>fill|أكمل بكلمة واحدة|The only bad ____ was the noise.|thing / part|عيب واحد.
+K: words 40-120|من 40 إلى 120 كلمة
+K: has however / but|ذكرت عيبًا
+K: has recommend|قلت لمن تنصح به
+K: none very good|لا very good، بل أمثلة
+K: self|يستطيع القارئ أن يقرر بعد قراءته
+@w-a2-09|A2|A small story|قصة قصيرة|تحكي حدثًا له بداية ومشكلة ونهاية
+T: احكِ موقفًا صغيرًا حدث لك في الطريق أو في السوق. اجعل فيه مشكلة وحلًا.
+O: أين كنت وماذا كنت تفعل، بالماضي المستمر
+O: Suddenly ثم ماذا حدث
+O: ماذا فعلت
+O: آخر جملة مفاجأة أو ابتسامة
+*was walking|كنت أمشي
+*Suddenly|فجأة
+*when|حين
+*Finally|أخيرًا
+G: I was walking home with a bag of eggs when it started to rain. I ran under a small roof. Suddenly a boy on a bicycle stopped, gave me his umbrella, and rode away without a word. I shouted "Thank you!" but he was too fast. The next day I stood in the same place with the umbrella. Finally he came. He laughed and said, "Keep it. I found it yesterday."
+B: One day I walk in street and it is rain. A boy give me umbrella. I say thank you. He go. I am happy. The end.
+D: الماضي في القصة كلها: started, ran, stopped, gave.
+D: الحوار القصير بين علامتي تنصيص يُسمعنا صوت الولد.
+D: الخاتمة تغير فهمنا للقصة. «I am happy. The end.» لا تضيف شيئًا.
+>re|اجمعهما بـ when|I was reading. The lights went out.|I was reading when the lights went out. / When the lights went out, I was reading.|خلفية ثم حدث.
+>pt|أضف الفاصلة وعلامتي التنصيص والنقطة|She said I'm lost|She said, "I'm lost."|فاصلة قبل الكلام والنقطة داخل العلامتين.
+>fix|صحح الجملة|Suddenly the door was open and a man enter.|Suddenly the door opened and a man entered. / Suddenly, the door opened and a man entered. / Suddenly the door opened, and a man entered. / Suddenly the door opened and a man came in.|حدثان متتابعان بالماضي البسيط.
+>fill|أكمل بصيغة ride|The girl got on her bike and ____ away.|rode|rode ماضي ride.
+>tr|ترجم: أخيرًا وصلت الحافلة.||Finally, the bus came. / Finally the bus came. / Finally, the bus arrived. / Finally the bus arrived. / The bus finally came. / The bus finally arrived.|ماضٍ بسيط.
+K: words 45-130|من 45 إلى 130 كلمة
+K: has was / were|رسمت الخلفية بـ was أو were
+K: has suddenly / when / then|فيها لحظة تغير
+K: none the end / is / give / say|لا مضارع ولا the end
+K: self|الجملة الأخيرة تستحق الانتظار
+@w-a2-10|A2|For and against|مع وضد|تعرض وجهي مسألة قبل رأيك
+T: هل الأفضل أن تدرس في البيت أم في مقهى أو مكتبة؟ اذكر حجة لكل طرف ثم رأيك.
+O: السؤال في جملة
+O: حجة للأول وحجة للثاني
+O: رأيك وسببه
+*On the one hand|من جهة
+*On the other hand|من جهة أخرى
+*In my opinion|في رأيي
+*It depends on|يعتمد على
+G: Is it better to study at home or in a café? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed is only two steps away, and so is the fridge. In my opinion, the best place is the library, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes.
+B: I think home is better than café because café is bad and home is better. Many people think home is better. So home is better.
+D: الضعيف يكرر رأيه ثلاث مرات بلا سبب.
+D: في الجيد لكل مكان ميزة وعيب ملموسان: قراءة بصوت عالٍ، والثلاجة القريبة.
+D: On the one hand تعد القارئ بـ On the other hand. لا تكتب الأولى وحدها.
+>fix|صحح الجملة|In my opinion I think cars are dangerous.|In my opinion, cars are dangerous. / I think cars are dangerous.|عبارة رأي واحدة تكفي.
+>fill|أكمل بكلمة واحدة|It depends ____ the weather.|on|يأتي on بعد depend.
+>re|اربطهما بـ On the other hand|Trains are fast. Trains are expensive.|Trains are fast. On the other hand, they are expensive. / Trains are fast. On the other hand, they're expensive.|الوجه الآخر.
+>tr|ترجم: في رأيي السفر وحدك أفضل.||In my opinion, traveling alone is better. / In my opinion, it is better to travel alone. / In my opinion, it's better to travel alone.|traveling اسم هنا.
+>re|أضف سببًا بـ because|I prefer paper books. My eyes don't get tired.|I prefer paper books because my eyes don't get tired.|رأي بلا سبب لا يقنع.
+K: words 45-130|من 45 إلى 130 كلمة
+K: has on the one hand / some people|الوجه الأول
+K: has on the other hand / others / however|الوجه الثاني
+K: has in my opinion / i think / i believe / for me|رأيك
+K: has because|سبب الرأي
+@w-a2-11|A2|A job message|رسالة عن وظيفة|تعبر عن اهتمامك بعمل في خمس جمل
+T: قرأت إعلانًا: مخبز يطلب موظفًا للعمل صباحًا. اكتب رسالة قصيرة: من أنت، ولماذا تناسبك الوظيفة، ومتى تستطيع أن تبدأ.
+O: أي وظيفة وأين رأيت الإعلان
+O: خبرتان أو صفتان مع دليل
+O: متى تبدأ وكيف يتواصلون معك
+*I saw your ad|رأيت إعلانكم
+*I have worked|عملت
+*I'm available|أنا متاح
+*I look forward to|أتطلع إلى
+G: Dear Manager, I saw your ad for a morning assistant in the window of your bakery. I have worked in my family's shop for two years, so I am used to getting up at four and talking to customers. I can count money quickly without a machine. I'm available from the first of June. You can reach me at 555-0142. I look forward to hearing from you. Lina Aziz
+B: I want job. I am good worker and I need money. I can do everything. Call me.
+D: «I can do everything» لا يصدقها أحد. «two years» و«at four» يصدقهما صاحب المخبز.
+D: اختر ما يحتاجه المخبز: الاستيقاظ المبكر والتعامل مع الزبائن.
+D: بعد I look forward to يأتي الفعل بـ ing: hearing.
+>fix|صحح الجملة|I look forward to meet you.|I look forward to meeting you.|بعد to هنا ing.
+>re|اجعلها أقوى برقم: ثلاث سنوات في مكتبة|I have experience.|I have worked in a library for three years. / I have three years of experience in a library. / I worked in a library for three years. / I've worked in a library for three years.|الرقم يقنع.
+>tr|ترجم: أنا متاح في المساء.||I'm available in the evening. / I am available in the evening. / I'm available in the evenings. / I am available in the evenings.|in مع أوقات اليوم.
+>fill|أكمل بحرف الجر|I'm writing about your ad ____ a driver.|for|إعلان عن وظيفة: ad for.
+>fix|صحح الجملة|I am work in a shop since two years.|I have worked in a shop for two years. / I've worked in a shop for two years. / I have been working in a shop for two years. / I've been working in a shop for two years.|بدأ في الماضي ومستمر.
+K: words 40-120|من 40 إلى 120 كلمة
+K: has ad / job / position|ذكرت أي وظيفة
+K: has worked / experience / years|دليل على خبرتك
+K: has available / start|متى تستطيع أن تبدأ
+K: none everything / need money|لا مبالغة ولا كلام عن حاجتك
+@w-a2-12|A2|Congratulations and sympathy|تهنئة ومواساة|تكتب في المناسبات بكلمات صادقة
+T: زميلتك نجحت في امتحان القيادة بعد أن رسبت مرتين. هنئها.
+O: التهنئة أولًا
+O: تفصيل يدل على أنك تعرف قصتها
+O: أمنية أو نكتة لطيفة
+*Congratulations on|مبارك لك
+*I know how|أعرف كم
+*You deserve|تستحقين
+*Good luck with|حظًا موفقًا في
+G: Dear Aya, congratulations on passing your driving test! I know how much you practiced, even in the rain, and I remember how you felt after the second time. You didn't give up, and you deserve this. Good luck with the traffic on Airport Road. If you ever need someone to sit next to you and stay calm, call me. Love, Reem
+B: Congratulations. I am happy for you. I wish you success in your life. Good luck. Best wishes.
+D: الضعيف يصلح لأي شخص وأي مناسبة، فيبدو منسوخًا.
+D: ذكر التدريب في المطر يثبت أن الكاتبة كانت منتبهة.
+D: congratulations تُكتب دائمًا بحرف s، وبعدها on.
+>fix|صحح الجملة|Congratulation for your new job!|Congratulations on your new job!|جمع مع on.
+>fill|أكمل بصيغة finish|Congratulations on ____ your degree!|finishing|بعد on ing.
+>say|توفيت جدة صديقك. قل جملتين تواسيه بهما||I'm so sorry for your loss. I'm here if you need anything. / I'm sorry for your loss. I'm here if you need anything. / I'm so sorry for your loss. I'm here if you need me. / I'm very sorry for your loss. Call me if you need anything. / I'm so sorry about your grandmother. I'm here if you need anything.|قصيرة وصادقة.
+>tr|ترجم: تستحق هذا.||You deserve it. / You deserve this.|تهنئة قوية.
+>re|اجعلها شخصية بذكر السهر|Congratulations on your exam!|Congratulations on your exam! I know how late you stayed up. / Congratulations on your exam! I know how many nights you stayed up. / Congratulations on your exam! I know you stayed up late every night.|تفصيل يخص هذا الشخص.
+K: words 35-110|من 35 إلى 110 كلمات
+K: has congratulations on / congratulations|فيها تهنئة
+K: has i know / i remember / i saw|فيها تفصيل شخصي
+K: none in your life|لا عبارات منسوخة
+K: self|لا تصلح الرسالة لشخص آخر
+@w-a2-13|A2|Describing a problem to a repair service|وصف عطل لخدمة الصيانة|تصف المشكلة بحيث يأتي الفني جاهزًا
+T: غسالتك تعطلت. اكتب إلى الشركة: ماذا يحدث بالضبط، ومتى بدأ، وماذا جربت، ومتى تكون في البيت.
+O: الجهاز وعمره
+O: ماذا يحدث وماذا لا يحدث
+O: ماذا جربت
+O: أوقات وجودك
+*It started|بدأ
+*It makes a|يصدر
+*I have tried|جربت
+*I'm at home|أكون في البيت
+G: My washing machine is four years old. It started having problems on Sunday. It fills with water, but it doesn't turn, and it makes a loud clicking noise for about ten seconds. Then it stops and beeps three times. I have tried turning it off and on, and I have cleaned the filter. I'm at home every day after four. Could someone come this week?
+B: My washing machine is broken. It has a problem. I don't know what is the problem. Please come fast, it is very important.
+D: broken تقول إن هناك مشكلة ولا تصفها. fills, doesn't turn, clicks, beeps تصفها.
+D: ذكر ما جربته يوفر على الفني البداية من الصفر.
+D: الأوقات محددة، فيمكن حجز موعد من أول رد.
+>fix|صحح الجملة|I don't know what is the problem.|I don't know what the problem is.|ترتيب الجملة.
+>re|اجعلها أدق: يطفئ نفسه بعد خمس دقائق|My laptop has a problem.|My laptop turns itself off after five minutes. / My laptop turns off after five minutes. / My laptop shuts down after five minutes. / My laptop switches itself off after five minutes.|وصف ما يحدث.
+>fill|أكمل بصيغة clean|I have tried ____ the filter, but it didn't help.|cleaning|try ثم ing بمعنى جرّب.
+>tr|ترجم: يصدر صوتًا غريبًا.||It makes a strange noise. / It makes a strange sound. / It's making a strange noise.|الصوت يأتي مع make.
+>say|سألك الفني: When did it start? قل إن المشكلة بدأت أمس صباحًا||It started yesterday morning. / Yesterday morning. / The problem started yesterday morning.|ماضٍ.
+K: words 40-120|من 40 إلى 120 كلمة
+K: has started / began / since|متى بدأت المشكلة
+K: has tried / checked|ماذا جربت
+K: has doesn't / does not / won't|ماذا لا يحدث
+K: has could / can|طلبت زيارة أو ردًا
+@w-a2-14|A2|Revise a paragraph|مراجعة فقرة|تعيد كتابة فقرتك وتحسنها في ثلاث جولات
+T: اكتب فقرة عن شخص أثر فيك. ثم راجعها ثلاث مرات: مرة للمعنى، ومرة للأفعال، ومرة للنقاط والحروف الكبيرة.
+O: مسودة سريعة بلا توقف
+O: جولة المعنى: احذف جملة لا تخدم الفكرة، وأضف مثالًا
+O: جولة الأفعال: هل الزمن واحد؟
+O: جولة العلامات
+*The person who|الشخص الذي
+*One day|ذات يوم
+*I still remember|ما زلت أتذكر
+*Because of|بسبب
+G: The person who changed me was my first boss, Mr. Tan. He never raised his voice. One day I sent an important letter to the wrong city, and I waited for him to shout. He only said, "Now you will never do it again. Let's call them." I still remember my hands on the phone. Because of him, when someone makes a mistake in my team, I begin with "Let's call them."
+B: The person who changed me was my boss. He is good man. he teach me many thing. He work hard and he was kind and he is kind for everyone. I will not forget him never
+D: في الضعيف تتنقل الأفعال بين is وteach وwas. القصة الماضية تبقى في الماضي.
+D: بعد المراجعة صار «He was kind» مشهدًا: الرسالة والهاتف وجملته.
+D: الجملة نفسها في آخر الفقرة تربط الماضي بالحاضر.
+D: never وnot معًا نفيان. اختر واحدًا.
+>fix|صحح الجملة|I will not forget him never.|I will never forget him. / I'll never forget him. / I will not forget him. / I won't forget him.|نفي واحد.
+>pt|أصلح الحروف والعلامات|he taught me to wait he was always calm|He taught me to wait. He was always calm.|جملتان.
+>re|وحّد الزمن في الماضي|She was my teacher. She helps me and gives me books.|She was my teacher. She helped me and gave me books.|زمن واحد للقصة.
+>fix|صحح الجملة|He teached me many thing.|He taught me many things.|taught، وmany مع الجمع.
+>re|احذف الكلمات الزائدة|In my opinion I personally think that he was really very kind.|I think he was very kind. / In my opinion, he was very kind. / He was very kind. / I think he was kind. / I think that he was very kind.|المعنى نفسه بكلمات أقل.
+K: words 45-130|من 45 إلى 130 كلمة
+K: has one day / once / i remember / i still remember|فيها موقف واحد محدد
+K: none good man / many thing / teach|لا أخطاء من المسودة
+K: capitals|كل جملة تبدأ بحرف كبير
+K: self|حذفت جملة واحدة على الأقل من المسودة

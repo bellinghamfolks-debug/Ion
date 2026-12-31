@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Cutting a third",
+  "titleAr": "احذف الثلث",
+  "goalAr": "تختصر نصك دون أن يفقد معنى",
+  "plan": [
+   "احذف المقدمات والمكرر",
+   "حوّل العبارة إلى كلمة",
+   "أرجع الأسماء الثقيلة أفعالًا",
+   "عُدّ الكلمات قبل وبعد"
+  ],
+  "phrases": [
+   {
+    "en": "because",
+    "ar": "لأن"
+   },
+   {
+    "en": "now",
+    "ar": "الآن"
+   },
+   {
+    "en": "decided",
+    "ar": "قرر"
+   },
+   {
+    "en": "Most",
+    "ar": "معظم"
+   }
+  ],
+  "good": [
+   "Our office is moving to Harbor Street because the current building is too small. We decided in May, after visiting nine sites. Most of the staff will save time on the way to work; six people will travel longer, and we will pay for their parking.",
+   "The move starts on 12 August and takes three days. Pack your desk by the evening of the 11th. If you now work near a window or need a quiet corner, tell Priya before the end of July."
+  ],
+  "weak": [
+   "I am writing this message in order to inform all of you about the fact that our office is going to be moving to a new location, which is located on Harbor Street, due to the fact that the building that we are in at the present time is too small in size. The decision was made by us in the month of May."
+  ],
+  "differences": [
+   "due to the fact that = because. at the present time = now. small in size = small.",
+   "The decision was made by us = We decided. الفعل أقصر وأوضح.",
+   "«I am writing this message in order to inform» تُحذف كلها. القارئ يرى أنك تكتب.",
+   "الجيد أقصر، ومع ذلك فيه معلومات أكثر."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اختصرها إلى خمس كلمات أو أقل",
+    "given": "Due to the fact that it was raining, we left.",
+    "answers": [
+     "Because it was raining, we left.",
+     "We left because it was raining.",
+     "It was raining, so we left.",
+     "We left because of the rain."
+    ],
+    "why": "because بدل due to the fact that."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل العبارة بفعل واحد",
+    "given": "We carried out an inspection of the bridge.",
+    "answers": [
+     "We inspected the bridge."
+    ],
+    "why": "الفعل بدل الاسم."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف المكرر",
+    "given": "The round table is large in size and blue in color.",
+    "answers": [
+     "The round table is large and blue.",
+     "The round table is big and blue."
+    ],
+    "why": "الحجم واللون مفهومان من الصفتين."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف ما لا يضيف شيئًا",
+    "given": "It should be noted that the pool is closed.",
+    "answers": [
+     "The pool is closed."
+    ],
+    "why": "ابدأ بالمعلومة."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصرها بكلمة now",
+    "given": "At this moment in time we have no rooms.",
+    "answers": [
+     "We have no rooms now.",
+     "We have no rooms right now.",
+     "Now we have no rooms.",
+     "We now have no rooms."
+    ],
+    "why": "كلمة بدل خمس."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 50-150",
+    "ar": "من 50 إلى 150 كلمة"
+   },
+   {
+    "test": "none due to the fact / in order to / at the present time / the fact that",
+    "ar": "لا عبارات محشوة"
+   },
+   {
+    "test": "none i am writing this",
+    "ar": "لا مقدمة عن الكتابة نفسها"
+   },
+   {
+    "test": "sentences 4",
+    "ar": "أربع جمل على الأقل"
+   },
+   {
+    "test": "self",
+    "ar": "عددت الكلمات قبل الحذف وبعده"
+   }
+  ],
+  "task": "خذ نصًا كتبته في درس سابق، واحذف ثلث كلماته. احتفظ بكل معلومة."
+ },
+ "log": []
+}

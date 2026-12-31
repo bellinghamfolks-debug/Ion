@@ -1,0 +1,241 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Me, him, her, them",
+  "titleAr": "ضمائر المفعول",
+  "explain": [
+   "الضمير الذي يفعل يختلف عن الضمير الذي يقع عليه الفعل: I call him, he calls me.",
+   "بعد حروف الجر نستعمل ضمير المفعول أيضًا: with me, for them."
+  ],
+  "forms": [
+   {
+    "form": "I → me / we → us",
+    "when": "المتكلم"
+   },
+   {
+    "form": "he → him / she → her",
+    "when": "المفرد الغائب"
+   },
+   {
+    "form": "they → them",
+    "when": "الجمع"
+   },
+   {
+    "form": "it → it / you → you",
+    "when": "لا يتغيران"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you hear me?",
+    "ar": "هل تسمعني؟"
+   },
+   {
+    "en": "I know him well.",
+    "ar": "أعرفه جيدًا."
+   },
+   {
+    "en": "This letter is for her.",
+    "ar": "هذه الرسالة لها."
+   },
+   {
+    "en": "Come with us.",
+    "ar": "تعال معنا."
+   },
+   {
+    "en": "I like these shoes. I want them.",
+    "ar": "يعجبني هذا الحذاء. أريده."
+   },
+   {
+    "en": "Tell me everything.",
+    "ar": "أخبرني بكل شيء."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Give it to he.",
+    "right": "Give it to him.",
+    "whyAr": "بعد to نستعمل him."
+   },
+   {
+    "wrong": "I bought the book and read.",
+    "right": "I bought the book and read it.",
+    "whyAr": "لا بد من ذكر المفعول it."
+   },
+   {
+    "wrong": "Me like it.",
+    "right": "I like it.",
+    "whyAr": "الفاعل هو I."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My parents live far away. I call ____ every night.",
+    "choices": [
+     "them",
+     "they",
+     "him"
+    ],
+    "answer": "them",
+    "why": "والدان، وقع عليهما الفعل."
+   },
+   {
+    "q": "This is Rana. Do you know ____?",
+    "choices": [
+     "her",
+     "she",
+     "hers"
+    ],
+    "answer": "her",
+    "why": "مفعول به لامرأة."
+   },
+   {
+    "q": "Wait for ____!",
+    "choices": [
+     "us",
+     "we",
+     "our"
+    ],
+    "answer": "us",
+    "why": "بعد حرف الجر for."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحبها.",
+    "given": "",
+    "answers": [
+     "I love her."
+    ],
+    "why": "مفعول به لامرأة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ساعدني من فضلك.",
+    "given": "",
+    "answers": [
+     "Please help me.",
+     "Help me, please.",
+     "Help me please."
+    ],
+    "why": "المفعول me."
+   },
+   {
+    "kind": "re",
+    "ask": "ضع ضميرًا بدل الأسماء الثلاثة",
+    "given": "Ali sees Mona and Huda.",
+    "answers": [
+     "He sees them."
+    ],
+    "why": "علي فاعل، ومنى وهدى مفعول به."
+   },
+   {
+    "kind": "re",
+    "ask": "ضع ضميرين بدل الاسمين",
+    "given": "My sister calls my father.",
+    "answers": [
+     "She calls him."
+    ],
+    "why": "الأخت فاعل والأب مفعول به."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My friend waits for I.",
+    "answers": [
+     "My friend waits for me."
+    ],
+    "why": "بعد for نستعمل me."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "These are good dates. Try it.",
+    "answers": [
+     "These are good dates. Try them."
+    ],
+    "why": "التمر هنا جمع dates."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بضمير",
+    "given": "Where is my phone? I can't find ____.",
+    "answers": [
+     "it"
+    ],
+    "why": "شيء واحد."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: Do you know Mr. Hassan? قل نعم، أعرفه",
+    "given": "",
+    "answers": [
+     "Yes, I know him.",
+     "Yes, I do. I know him.",
+     "Yes, I know him well."
+    ],
+    "why": "مفعول به لرجل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: تعال معي.",
+    "given": "",
+    "answers": [
+     "Come with me."
+    ],
+    "why": "بعد with نستعمل me."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بضمير",
+    "given": "We're lost. Can you help ____?",
+    "answers": [
+     "us"
+    ],
+    "why": "المتكلمون."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "ضع ضميرين بدل الاسمين",
+    "given": "The teacher likes the students.",
+    "answers": [
+     "She likes them.",
+     "He likes them."
+    ],
+    "why": "الطلاب مفعول به وجمع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This gift is for she.",
+    "answers": [
+     "This gift is for her."
+    ],
+    "why": "بعد for."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أعرفهم.",
+    "given": "",
+    "answers": [
+     "I don't know them.",
+     "I do not know them."
+    ],
+    "why": "مفعول به جمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بضمير",
+    "given": "Your brother is outside. Call ____.",
+    "answers": [
+     "him"
+    ],
+    "why": "مفعول به لرجل."
+   }
+  ]
+ },
+ "log": []
+}

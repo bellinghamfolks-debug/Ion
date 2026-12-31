@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Went, saw, took",
+  "titleAr": "الماضي الشاذ",
+  "explain": [
+   "الأفعال الأكثر استعمالًا شاذة، فلا تأخذ ed: go تصبح went، وsee تصبح saw. احفظها داخل جملة لا في قائمة.",
+   "بعضها يتشابه في التغيير فاحفظه مجموعات: buy bought, bring brought, think thought. وبعضها لا يتغير: put, cut, cost."
+  ],
+  "forms": [
+   {
+    "form": "go → went, come → came",
+    "when": "حركة"
+   },
+   {
+    "form": "buy → bought, bring → brought, teach → taught",
+    "when": "تنتهي بصوت واحد"
+   },
+   {
+    "form": "take → took, write → wrote, speak → spoke",
+    "when": "تتغير الحركة"
+   },
+   {
+    "form": "put, cut, cost, hit",
+    "when": "لا تتغير"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I went to the market this morning.",
+    "ar": "ذهبت إلى السوق هذا الصباح."
+   },
+   {
+    "en": "She took the wrong train.",
+    "ar": "ركبت القطار الخطأ."
+   },
+   {
+    "en": "We ate at seven.",
+    "ar": "أكلنا في السابعة."
+   },
+   {
+    "en": "He told me a secret.",
+    "ar": "أخبرني بسر."
+   },
+   {
+    "en": "They found my wallet.",
+    "ar": "وجدوا محفظتي."
+   },
+   {
+    "en": "The tickets cost fifty dollars.",
+    "ar": "كلفت التذاكر خمسين دولارًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I goed to the bank.",
+    "right": "I went to the bank.",
+    "whyAr": "فعل go شاذ."
+   },
+   {
+    "wrong": "She teached me to swim.",
+    "right": "She taught me to swim.",
+    "whyAr": "فعل teach شاذ."
+   },
+   {
+    "wrong": "He putted the keys here.",
+    "right": "He put the keys here.",
+    "whyAr": "لا يتغير put."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The past of \"bring\" is ____.",
+    "choices": [
+     "brought",
+     "bought",
+     "bringed"
+    ],
+    "answer": "brought",
+    "why": "أما bought فماضي buy."
+   },
+   {
+    "q": "Someone ____ the last piece of cake.",
+    "choices": [
+     "ate",
+     "eated",
+     "eat"
+    ],
+    "answer": "ate",
+    "why": "فعل eat شاذ."
+   },
+   {
+    "q": "I ____ my old teacher at the airport yesterday.",
+    "choices": [
+     "saw",
+     "seen",
+     "see"
+    ],
+    "answer": "saw",
+    "why": "كلمة seen تحتاج إلى have قبلها."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: ذهبنا إلى البحر أمس.",
+    "given": "",
+    "answers": [
+     "We went to the sea yesterday.",
+     "We went to the beach yesterday.",
+     "Yesterday we went to the sea.",
+     "Yesterday we went to the beach."
+    ],
+    "why": "ماضي go هو went."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Last night",
+    "given": "I write a letter.",
+    "answers": [
+     "Last night I wrote a letter.",
+     "Last night, I wrote a letter."
+    ],
+    "why": "تتغير الحركة إلى wrote."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي leave",
+    "given": "He ____ without a word.",
+    "answers": [
+     "left"
+    ],
+    "why": "فعل شاذ."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She buyed a new bag.",
+    "answers": [
+     "She bought a new bag."
+    ],
+    "why": "ماضي buy هو bought."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: نسيت اسمه.",
+    "given": "",
+    "answers": [
+     "I forgot his name."
+    ],
+    "why": "ماضي forget هو forgot."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي drink",
+    "given": "We ____ tea and talked for hours.",
+    "answers": [
+     "drank"
+    ],
+    "why": "تتغير الحركة إلى a."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: How did you come? قل إنك أخذت سيارة أجرة",
+    "given": "",
+    "answers": [
+     "I took a taxi.",
+     "I took a cab."
+    ],
+    "why": "ماضي take هو took."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر every day إلى yesterday وما يلزم",
+    "given": "My father reads the paper every day.",
+    "answers": [
+     "My father read the paper yesterday."
+    ],
+    "why": "الكتابة نفسها، وتُنطق read في الماضي مثل اللون الأحمر red."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They was come at midnight.",
+    "answers": [
+     "They came at midnight."
+    ],
+    "why": "احذف was واستعمل ماضي come."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وجدت مفاتيحي تحت السرير.",
+    "given": "",
+    "answers": [
+     "I found my keys under the bed."
+    ],
+    "why": "ماضي find هو found."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي speak",
+    "given": "I ____ to the manager this morning.",
+    "answers": [
+     "spoke"
+    ],
+    "why": "تتغير الحركة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He gived me his number.",
+    "answers": [
+     "He gave me his number."
+    ],
+    "why": "ماضي give هو gave."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كسر الطفل الكوب.",
+    "given": "",
+    "answers": [
+     "The child broke the cup.",
+     "The boy broke the cup.",
+     "The kid broke the cup."
+    ],
+    "why": "ماضي break هو broke."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Last summer",
+    "given": "We sleep on the roof.",
+    "answers": [
+     "Last summer we slept on the roof.",
+     "Last summer, we slept on the roof."
+    ],
+    "why": "ماضي sleep هو slept."
+   }
+  ]
+ },
+ "log": []
+}

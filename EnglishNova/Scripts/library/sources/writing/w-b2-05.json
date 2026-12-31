@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A persuasive letter",
+  "titleAr": "رسالة إقناع",
+  "goalAr": "تقنع صاحب قرار بلغة مصالحه هو",
+  "plan": [
+   "افتتح بما يفخر به المكان",
+   "المشكلة من تجربتك في سطرين",
+   "الفائدة له",
+   "خطوة صغيرة أولى"
+  ],
+  "phrases": [
+   {
+    "en": "As a regular customer",
+    "ar": "بصفتي زبونًا دائمًا"
+   },
+   {
+    "en": "You may not be aware",
+    "ar": "قد لا تعلم"
+   },
+   {
+    "en": "not only … but",
+    "ar": "ليس فقط بل"
+   },
+   {
+    "en": "A simple first step",
+    "ar": "خطوة أولى بسيطة"
+   }
+  ],
+  "good": [
+   "Dear Mr. Rossi,",
+   "Your staff know my name and how I take my coffee, which is why I walk past two other cafés to reach yours. As a regular customer, I would like to suggest a small change that could bring you more people like me.",
+   "You may not be aware that your new menu is a photograph on a wall. My phone can read text aloud, but not that picture, so every week a waiter reads it to me while the line grows behind us. He is very kind about it. It still costs you three minutes at the busiest hour of the day.",
+   "A menu on a plain web page would not only save that time, but also help tourists, who could translate it, and anyone who has forgotten their glasses. A simple first step would be to put today's menu online and print the address on the receipt.",
+   "I'd be glad to test it for you, preferably with a cappuccino.",
+   "Kind regards,",
+   "Farida N."
+  ],
+  "weak": [
+   "You must make a digital menu. It is the law in many countries and it is shameful that you don't have it. Blind people have rights. If you don't do it I will not come again and I will tell everybody."
+  ],
+  "differences": [
+   "الحقوق صحيحة، لكن من يُهاجَم يدافع عن نفسه. الجيد يجعل المدير يرى مكسبه: ثلاث دقائق في ساعة الذروة.",
+   "وسّع الجيد الفائدة إلى السياح ومن نسي نظارته، فلم تعد خدمة لشخص واحد.",
+   "الخطوة الأولى صغيرة، فيصعب رفضها."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجعلها عن مصلحة القارئ بدل مصلحتك، وابدأ بـ You",
+    "given": "I want you to open earlier because I start work at seven.",
+    "answers": [
+     "You would get more customers if you opened earlier.",
+     "You could sell more coffee if you opened earlier.",
+     "You would sell more if you opened earlier.",
+     "You would have more customers if you opened earlier.",
+     "You could get more customers if you opened earlier."
+    ],
+    "why": "ما الذي سيكسبه هو؟"
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ not only … but also",
+    "given": "It saves time. It saves paper.",
+    "answers": [
+     "It not only saves time but also saves paper.",
+     "It saves not only time but also paper.",
+     "It not only saves time, but also saves paper.",
+     "Not only does it save time, but it also saves paper.",
+     "It not only saves time, but it also saves paper."
+    ],
+    "why": "فائدتان بنفس القوة."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها وابدأ بـ You may not be aware that",
+    "given": "You ignore the fact that the door is too heavy.",
+    "answers": [
+     "You may not be aware that the door is too heavy."
+    ],
+    "why": "تفترض حسن النية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I would like to suggest you a small change.",
+    "answers": [
+     "I would like to suggest a small change.",
+     "I would like to suggest a small change to you."
+    ],
+    "why": "suggest شيئًا، والشخص بعد to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "A simple first ____ would be to add a sign.",
+    "answers": [
+     "step",
+     "move"
+    ],
+    "why": "خطوة صغيرة أسهل قبولًا."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 120-240",
+    "ar": "من 120 إلى 240 كلمة"
+   },
+   {
+    "test": "has you / your",
+    "ar": "الكلام عن القارئ"
+   },
+   {
+    "test": "has would / could",
+    "ar": "لغة اقتراح"
+   },
+   {
+    "test": "has first step / start with / begin with / start by",
+    "ar": "خطوة أولى صغيرة"
+   },
+   {
+    "test": "none you must / shameful",
+    "ar": "لا أوامر ولا لوم"
+   }
+  ],
+  "task": "اكتب إلى مدير مقهى تطلب منه أن يضيف قائمة إلكترونية يقرؤها الهاتف. لا تحدثه عن الواجب، بل عما سيكسبه."
+ },
+ "log": []
+}

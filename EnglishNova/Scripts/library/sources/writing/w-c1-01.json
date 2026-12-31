@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "An argument that concedes",
+  "titleAr": "حجة تعترف قبل أن ترد",
+  "goalAr": "تبني حجة دقيقة تعترف بأقوى ما عند الخصم",
+  "plan": [
+   "افتح بالحجة التي تخالفك في أقوى صورها",
+   "بيّن أين تصح وأين تتوقف",
+   "قدّم حجتك على هذا الأساس",
+   "اختم بما يلزم من يتبنى رأيك"
+  ],
+  "phrases": [
+   {
+    "en": "The strongest objection",
+    "ar": "أقوى اعتراض"
+   },
+   {
+    "en": "To the extent that",
+    "ar": "بقدر ما"
+   },
+   {
+    "en": "It does not follow that",
+    "ar": "لا يلزم من ذلك أن"
+   },
+   {
+    "en": "rather than",
+    "ar": "بدلًا من"
+   }
+  ],
+  "good": [
+   "The strongest objection to free buses is not that they are expensive but that they may help the wrong people. In several cities that abolished fares, many of the new passengers turned out to be former pedestrians and cyclists, while drivers stayed in their cars. If the aim is cleaner air, that is a poor return.",
+   "To the extent that free travel is sold as a climate policy, then, its critics are right. It does not follow that fares should stay. A fare is also a small, daily tax on looking for work, visiting a parent in the hospital, or attending an evening class, and it falls most heavily on those for whom the sum is not small. Nobody asks whether a pavement has persuaded drivers to walk; we provide it because a city in which people cannot move is not one.",
+   "The honest case for free buses is therefore about access rather than air. Those who accept it must accept its price as well: fares cannot be replaced by good intentions, and a free bus that comes once an hour is worth less than a cheap one that comes every six minutes. Frequency first, then, and the ticket machines after."
+  ],
+  "weak": [
+   "Public transport should be free because it is good for the environment and helps the poor. Some people say it is expensive, but this is not true because the government has a lot of money. Free transport has many benefits, so all countries should apply it immediately."
+  ],
+  "differences": [
+   "الضعيف يختار أضعف اعتراض ثم يرده بادعاء. الجيد يختار أقوى اعتراض ويسلّم بجزء منه.",
+   "بعد التسليم تغير أساس الحجة: من البيئة إلى الوصول. هكذا تنمو الحجة ولا تتكرر.",
+   "القياس على الرصيف يجعل فكرة مجردة مألوفة.",
+   "الخاتمة تضع شرطًا على صاحب الرأي نفسه، وهذا ما يكسبه الثقة."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "سلّم بجزء وقيّده بـ To the extent that",
+    "given": "Critics are right if the plan is about saving money.",
+    "answers": [
+     "To the extent that the plan is about saving money, critics are right.",
+     "To the extent that the plan is about saving money, its critics are right."
+    ],
+    "why": "تسليم محدود."
+   },
+   {
+    "kind": "re",
+    "ask": "ارفض النتيجة بـ It does not follow that",
+    "given": "The method is old. So it is useless.",
+    "answers": [
+     "The method is old. It does not follow that it is useless."
+    ],
+    "why": "المقدمة صحيحة والنتيجة لا تلزم."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز البديل بـ not … but",
+    "given": "The real problem is trust, not money.",
+    "answers": [
+     "The problem is not money but trust.",
+     "The real problem is not money but trust.",
+     "The real problem is not money, but trust."
+    ],
+    "why": "نفي ثم إثبات."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The strongest objection for this plan is its cost.",
+    "answers": [
+     "The strongest objection to this plan is its cost."
+    ],
+    "why": "يأتي to بعد objection."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The case is about fairness ____ than speed.",
+    "answers": [
+     "rather"
+    ],
+    "why": "تفضيل أمر على آخر: rather than."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 160-320",
+    "ar": "من 160 إلى 320 كلمة"
+   },
+   {
+    "test": "has objection / critics / opponents / it is true that",
+    "ar": "أقوى ما عند الطرف الآخر"
+   },
+   {
+    "test": "has it does not follow / nevertheless / even so / yet / but",
+    "ar": "بينت حدود الاعتراض"
+   },
+   {
+    "test": "none this is not true / all countries / immediately / many benefits",
+    "ar": "لا قطع بلا دليل"
+   },
+   {
+    "test": "self",
+    "ar": "يعترف خصمي بأنني عرضت حجته بأمانة"
+   }
+  ],
+  "task": "«ينبغي أن تكون المواصلات العامة مجانية». اكتب مقالًا يعترف بأقوى حجة مضادة ثم يبين لماذا تبقى فكرتك أرجح، أو العكس."
+ },
+ "log": []
+}

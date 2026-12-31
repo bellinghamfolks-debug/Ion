@@ -1,0 +1,248 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "There is and there are",
+  "titleAr": "يوجد: there is وthere are",
+  "explain": [
+   "حين تخبر عن وجود شيء لأول مرة ابدأ بـ There is أو There are، لا باسم المكان.",
+   "انظر إلى الاسم الذي يأتي بعدها: مفرد أو لا يُعد مع is، وجمع مع are."
+  ],
+  "forms": [
+   {
+    "form": "There's a…",
+    "when": "شيء واحد أو ما لا يُعد"
+   },
+   {
+    "form": "There are two…",
+    "when": "أكثر من واحد"
+   },
+   {
+    "form": "Is there…? / Are there…?",
+    "when": "سؤال"
+   },
+   {
+    "form": "There isn't any… / There aren't any…",
+    "when": "نفي"
+   }
+  ],
+  "examples": [
+   {
+    "en": "There's a pharmacy on this street.",
+    "ar": "توجد صيدلية في هذا الشارع."
+   },
+   {
+    "en": "There are six chairs at the table.",
+    "ar": "توجد ستة كراسي حول الطاولة."
+   },
+   {
+    "en": "Is there a restroom here?",
+    "ar": "هل يوجد حمام هنا؟"
+   },
+   {
+    "en": "There isn't any milk.",
+    "ar": "لا يوجد حليب."
+   },
+   {
+    "en": "There are no buses after midnight.",
+    "ar": "لا توجد حافلات بعد منتصف الليل."
+   },
+   {
+    "en": "Are there any questions?",
+    "ar": "هل توجد أسئلة؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "In the room there two beds.",
+    "right": "There are two beds in the room.",
+    "whyAr": "لا بد من are بعد there."
+   },
+   {
+    "wrong": "It is a problem with my ticket.",
+    "right": "There is a problem with my ticket.",
+    "whyAr": "للوجود نستعمل there، لا it."
+   },
+   {
+    "wrong": "There is many people outside.",
+    "right": "There are many people outside.",
+    "whyAr": "كلمة people جمع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ an elevator in this building?",
+    "choices": [
+     "Is there",
+     "Are there",
+     "Is it"
+    ],
+    "answer": "Is there",
+    "why": "اسم مفرد وسؤال عن الوجود."
+   },
+   {
+    "q": "There ____ some sugar in the jar.",
+    "choices": [
+     "is",
+     "are",
+     "have"
+    ],
+    "answer": "is",
+    "why": "السكر لا يُعد."
+   },
+   {
+    "q": "Which is right?",
+    "choices": [
+     "There aren't any seats.",
+     "There isn't any seats.",
+     "It aren't any seats."
+    ],
+    "answer": "There aren't any seats.",
+    "why": "كلمة seats جمع."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: يوجد مطعم قرب الفندق.",
+    "given": "",
+    "answers": [
+     "There is a restaurant near the hotel.",
+     "There's a restaurant near the hotel."
+    ],
+    "why": "شيء واحد يُذكر لأول مرة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يوجد بنك هنا؟",
+    "given": "",
+    "answers": [
+     "Is there a bank here?",
+     "Is there a bank near here?",
+     "Is there a bank around here?"
+    ],
+    "why": "يتقدم is على there."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "There is some bread in the bag.",
+    "answers": [
+     "There isn't any bread in the bag.",
+     "There is no bread in the bag.",
+     "There's no bread in the bag."
+    ],
+    "why": "تتغير some إلى any مع النفي، أو نستعمل no."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر a إلى three وما يلزم",
+    "given": "There is a dog in the garden.",
+    "answers": [
+     "There are three dogs in the garden."
+    ],
+    "why": "يتغير is إلى are."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There is two windows in my room.",
+    "answers": [
+     "There are two windows in my room."
+    ],
+    "why": "نافذتان جمع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Have a hospital in this town.",
+    "answers": [
+     "There is a hospital in this town.",
+     "There's a hospital in this town."
+    ],
+    "why": "لا نستعمل have للوجود."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "Excuse me, ____ any free tables?",
+    "answers": [
+     "are there"
+    ],
+    "why": "كلمة tables جمع."
+   },
+   {
+    "kind": "say",
+    "ask": "في الفندق، اسأل عن وجود واي فاي في الغرفة",
+    "given": "",
+    "answers": [
+     "Is there Wi-Fi in the room?",
+     "Is there WiFi in the room?",
+     "Is there any Wi-Fi in the room?"
+    ],
+    "why": "كلمة Wi-Fi لا تُعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: توجد ثلاث رسائل لك.",
+    "given": "",
+    "answers": [
+     "There are three messages for you."
+    ],
+    "why": "الجمع مع are."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "____ a letter for you on the table.",
+    "answers": [
+     "There's",
+     "There is"
+    ],
+    "why": "رسالة واحدة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There are a mistake in the bill.",
+    "answers": [
+     "There is a mistake in the bill.",
+     "There's a mistake in the bill."
+    ],
+    "why": "خطأ واحد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا يوجد وقت.",
+    "given": "",
+    "answers": [
+     "There isn't time.",
+     "There's no time.",
+     "There is no time.",
+     "There isn't any time."
+    ],
+    "why": "الوقت لا يُعد."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "There are stairs at the entrance.",
+    "answers": [
+     "Are there stairs at the entrance?"
+    ],
+    "why": "يتقدم are على there."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How many rooms ____ there?",
+    "answers": [
+     "are"
+    ],
+    "why": "كلمة rooms جمع."
+   }
+  ]
+ },
+ "log": []
+}

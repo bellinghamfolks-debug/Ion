@@ -1,0 +1,245 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Did you…? I didn't…",
+  "titleAr": "السؤال والنفي في الماضي",
+  "explain": [
+   "did تحمل معنى الماضي وحدها، فيعود الفعل بعدها إلى أصله: Did you see it? وليس Did you saw it?",
+   "did واحدة لكل الأشخاص، فلا تتغير مع he أو they."
+  ],
+  "forms": [
+   {
+    "form": "Did + فاعل + فعل أصلي",
+    "when": "سؤال"
+   },
+   {
+    "form": "didn't + فعل أصلي",
+    "when": "نفي"
+   },
+   {
+    "form": "When / Where / Why did…?",
+    "when": "كلمة السؤال أولًا"
+   },
+   {
+    "form": "Who called?",
+    "when": "إن سألت عن الفاعل فلا did"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Did you sleep well?",
+    "ar": "هل نمت جيدًا؟"
+   },
+   {
+    "en": "I didn't hear the bell.",
+    "ar": "لم أسمع الجرس."
+   },
+   {
+    "en": "When did he leave?",
+    "ar": "متى غادر؟"
+   },
+   {
+    "en": "What did she say?",
+    "ar": "ماذا قالت؟"
+   },
+   {
+    "en": "They didn't have a map.",
+    "ar": "لم تكن معهم خريطة."
+   },
+   {
+    "en": "Who told you that?",
+    "ar": "من أخبرك بذلك؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Did you went home?",
+    "right": "Did you go home?",
+    "whyAr": "ذهب الماضي إلى did."
+   },
+   {
+    "wrong": "I didn't saw him.",
+    "right": "I didn't see him.",
+    "whyAr": "بعد didn't الفعل في أصله."
+   },
+   {
+    "wrong": "Who did call me?",
+    "right": "Who called me?",
+    "whyAr": "السؤال عن الفاعل لا يحتاج إلى did."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Where ____ your shoes?",
+    "choices": [
+     "did you buy",
+     "did you bought",
+     "you bought"
+    ],
+    "answer": "did you buy",
+    "why": "بعد did الفعل الأصلي."
+   },
+   {
+    "q": "She ____ to my message.",
+    "choices": [
+     "didn't reply",
+     "didn't replied",
+     "wasn't reply"
+    ],
+    "answer": "didn't reply",
+    "why": "بعد didn't الفعل الأصلي."
+   },
+   {
+    "q": "Which question asks about the person who did it?",
+    "choices": [
+     "Who broke the window?",
+     "Who did you break?",
+     "What did he break?"
+    ],
+    "answer": "Who broke the window?",
+    "why": "سؤال عن الفاعل بلا did."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "He paid the bill.",
+    "answers": [
+     "Did he pay the bill?"
+    ],
+    "why": "يعود paid إلى pay."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "I found my card.",
+    "answers": [
+     "I didn't find my card.",
+     "I did not find my card."
+    ],
+    "why": "يعود found إلى find."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا قال الطبيب؟",
+    "given": "",
+    "answers": [
+     "What did the doctor say?"
+    ],
+    "why": "بعد did الفعل الأصلي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أنم جيدًا.",
+    "given": "",
+    "answers": [
+     "I didn't sleep well.",
+     "I did not sleep well."
+    ],
+    "why": "بعد didn't الفعل الأصلي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Why did she cried?",
+    "answers": [
+     "Why did she cry?"
+    ],
+    "why": "الفعل بلا ed بعد did."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "When you arrived?",
+    "answers": [
+     "When did you arrive?"
+    ],
+    "why": "السؤال يحتاج إلى did."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الكلمة الأخيرة وابدأ بـ Where",
+    "given": "They went to Oman.",
+    "answers": [
+     "Where did they go?"
+    ],
+    "why": "يعود went إلى go."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الفاعل وابدأ بـ Who",
+    "given": "Sami made the coffee.",
+    "answers": [
+     "Who made the coffee?"
+    ],
+    "why": "لا did عند السؤال عن الفاعل."
+   },
+   {
+    "kind": "say",
+    "ask": "عاد صديقك من السفر. اسأله هل استمتع برحلته",
+    "given": "",
+    "answers": [
+     "Did you enjoy your trip?",
+     "Did you enjoy the trip?",
+     "Did you have a good trip?",
+     "Did you have a nice trip?"
+    ],
+    "why": "سؤال بـ did."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "I ____ any bread because the bakery was closed.",
+    "answers": [
+     "didn't buy",
+     "didn't get",
+     "didn't have"
+    ],
+    "why": "نفي في الماضي ثم الفعل الأصلي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "She spoke to the manager.",
+    "answers": [
+     "Did she speak to the manager?"
+    ],
+    "why": "يعود spoke إلى speak."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We didn't knew the answer.",
+    "answers": [
+     "We didn't know the answer."
+    ],
+    "why": "بعد didn't الفعل الأصلي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: متى بدأ الفيلم؟",
+    "given": "",
+    "answers": [
+     "When did the movie start?",
+     "When did the film start?",
+     "What time did the movie start?",
+     "When did the movie begin?"
+    ],
+    "why": "بعد did الفعل الأصلي."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الفاعل وابدأ بـ Who",
+    "given": "Your sister called me.",
+    "answers": [
+     "Who called you?"
+    ],
+    "why": "لا did، وتتغير me إلى you."
+   }
+  ]
+ },
+ "log": []
+}

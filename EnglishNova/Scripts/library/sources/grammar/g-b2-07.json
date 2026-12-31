@@ -1,0 +1,253 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "I wish, if only",
+  "titleAr": "ليت: التمني",
+  "explain": [
+   "بعد wish يتراجع الزمن خطوة كما في الخيال: أمنية عن الحاضر بالماضي I wish I knew، وعن الماضي بـ had: I wish I had known.",
+   "وللانزعاج من سلوك غيرك أو من شيء لا تتحكم فيه: I wish you would listen. ولا تقل I wish I would عن نفسك. أما الأمنية الممكنة فـ I hope."
+  ],
+  "forms": [
+   {
+    "form": "wish + ماضٍ",
+    "when": "أمنية عن الآن"
+   },
+   {
+    "form": "wish + had + ت3",
+    "when": "ندم على الماضي"
+   },
+   {
+    "form": "wish someone would",
+    "when": "انزعاج أو طلب"
+   },
+   {
+    "form": "hope + مضارع",
+    "when": "شيء ممكن"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I wish I had more patience.",
+    "ar": "ليت عندي صبرًا أكثر."
+   },
+   {
+    "en": "She wishes she hadn't sold it.",
+    "ar": "تتمنى لو لم تبعه."
+   },
+   {
+    "en": "I wish it would stop raining.",
+    "ar": "ليت المطر يتوقف."
+   },
+   {
+    "en": "If only I could remember his name!",
+    "ar": "ليتني أتذكر اسمه!"
+   },
+   {
+    "en": "I hope you feel better soon.",
+    "ar": "أرجو أن تتحسن قريبًا."
+   },
+   {
+    "en": "Do you ever wish you were older?",
+    "ar": "هل تتمنى أحيانًا لو كنت أكبر سنًا؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I wish I have a car.",
+    "right": "I wish I had a car.",
+    "whyAr": "أمنية عن الآن بصيغة الماضي."
+   },
+   {
+    "wrong": "I wish you will be happy.",
+    "right": "I hope you will be happy.",
+    "whyAr": "شيء ممكن مع hope."
+   },
+   {
+    "wrong": "I wish I didn't said that.",
+    "right": "I wish I hadn't said that.",
+    "whyAr": "ندم على الماضي بـ had."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I can't swim. I wish I ____.",
+    "choices": [
+     "could",
+     "can",
+     "would"
+    ],
+    "answer": "could",
+    "why": "أمنية عن قدرة."
+   },
+   {
+    "q": "I wish I ____ to university when I was young.",
+    "choices": [
+     "had gone",
+     "went",
+     "would go"
+    ],
+    "answer": "had gone",
+    "why": "ندم على الماضي."
+   },
+   {
+    "q": "Your neighbor plays loud music every night. You say: I wish he ____.",
+    "choices": [
+     "would stop",
+     "stops",
+     "had stopped"
+    ],
+    "answer": "would stop",
+    "why": "انزعاج من سلوك."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "عبّر عنها بـ I wish",
+    "given": "I don't speak French. That's a pity.",
+    "answers": [
+     "I wish I spoke French.",
+     "I wish I could speak French."
+    ],
+    "why": "أمنية عن الآن."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عنها بـ I wish",
+    "given": "I didn't take his advice. I'm sorry now.",
+    "answers": [
+     "I wish I had taken his advice.",
+     "I wish I'd taken his advice."
+    ],
+    "why": "ندم على الماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عنها بـ I wish",
+    "given": "You never answer my messages!",
+    "answers": [
+     "I wish you would answer my messages.",
+     "I wish you'd answer my messages.",
+     "I wish you answered my messages."
+    ],
+    "why": "انزعاج."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليتك هنا.",
+    "given": "",
+    "answers": [
+     "I wish you were here."
+    ],
+    "why": "جملة شائعة في الرسائل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I wish I can fly.",
+    "answers": [
+     "I wish I could fly."
+    ],
+    "why": "تراجع الزمن."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I wish you have a nice trip.",
+    "answers": [
+     "I hope you have a nice trip.",
+     "I wish you a nice trip."
+    ],
+    "why": "شيء ممكن مع hope، أو wish بلا فعل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة eat",
+    "given": "I feel sick. I wish I ____ so much.",
+    "answers": [
+     "hadn't eaten"
+    ],
+    "why": "ندم."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ If only",
+    "given": "I wish I knew the answer.",
+    "answers": [
+     "If only I knew the answer!",
+     "If only I knew the answer."
+    ],
+    "why": "أقوى من wish."
+   },
+   {
+    "kind": "say",
+    "ask": "صديقك ذاهب إلى امتحانه. تمنَّ له النجاح بـ I hope",
+    "given": "",
+    "answers": [
+     "I hope you pass.",
+     "I hope you do well.",
+     "I hope it goes well.",
+     "I hope the exam goes well.",
+     "I hope you pass your exam.",
+     "I hope you pass the exam."
+    ],
+    "why": "شيء ممكن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليتني لم أبع ذلك البيت.",
+    "given": "",
+    "answers": [
+     "I wish I hadn't sold that house.",
+     "I wish I had not sold that house."
+    ],
+    "why": "ندم."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "عبّر عنها بـ I wish",
+    "given": "I'm not tall. I'd like to be.",
+    "answers": [
+     "I wish I were tall.",
+     "I wish I was tall.",
+     "I wish I were taller.",
+     "I wish I was taller."
+    ],
+    "why": "were أفصح."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She wishes she didn't leave school at sixteen.",
+    "answers": [
+     "She wishes she hadn't left school at sixteen."
+    ],
+    "why": "ندم على الماضي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I wish the bus ____ come. We've been here for an hour.",
+    "answers": [
+     "would"
+    ],
+    "why": "شيء لا نتحكم فيه."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أرجو أن تعجبك الهدية.",
+    "given": "",
+    "answers": [
+     "I hope you like the gift.",
+     "I hope you like the present.",
+     "I hope you'll like the gift.",
+     "I hope you'll like the present."
+    ],
+    "why": "شيء ممكن."
+   }
+  ]
+ },
+ "log": []
+}

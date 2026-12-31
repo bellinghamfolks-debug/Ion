@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A postcard from a trip",
+  "titleAr": "بطاقة من رحلة",
+  "goalAr": "تجمع في نص واحد ما تراه وما فعلته وما ستفعله",
+  "plan": [
+   "Dear مع الاسم",
+   "الآن بالمضارع، وأمس بالماضي، وغدًا بـ going to",
+   "See you soon ثم اسمك"
+  ],
+  "phrases": [
+   {
+    "en": "Dear",
+    "ar": "عزيزي"
+   },
+   {
+    "en": "Yesterday",
+    "ar": "أمس"
+   },
+   {
+    "en": "Tomorrow",
+    "ar": "غدًا"
+   },
+   {
+    "en": "See you soon",
+    "ar": "أراك قريبًا"
+   }
+  ],
+  "good": [
+   "Dear Nour,",
+   "I'm in Muscat, and the sea is outside my window. Yesterday I visited the old market and bought you a present. I got lost twice! Tomorrow we are going to see the turtles at night.",
+   "See you soon,",
+   "Tala"
+  ],
+  "weak": [
+   "Dear Nour, I am in Muscat. Yesterday I visit market. Tomorrow I visit turtle. Muscat is beautiful city. Bye."
+  ],
+  "differences": [
+   "ثلاثة أزمنة لثلاثة أوقات: am، visited، are going to see.",
+   "«I got lost twice» موقف صغير ممتع يخص هذه الرحلة وحدها.",
+   "beautiful city تصلح لأي مدينة، فلا تقول شيئًا عن مسقط."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "غيّر Tomorrow إلى Yesterday وما يلزم",
+    "given": "Tomorrow we're going to swim.",
+    "answers": [
+     "Yesterday we swam.",
+     "Yesterday, we swam."
+    ],
+    "why": "swim ثم swam."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Tomorrow I going to visit the museum.",
+    "answers": [
+     "Tomorrow I'm going to visit the museum.",
+     "Tomorrow I am going to visit the museum."
+    ],
+    "why": "am ضرورية."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اشتريت لك هدية.",
+    "given": "",
+    "answers": [
+     "I bought you a present.",
+     "I bought you a gift.",
+     "I bought a present for you.",
+     "I bought a gift for you."
+    ],
+    "why": "bought ماضي buy."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة take",
+    "given": "Yesterday we ____ a boat to a small island.",
+    "answers": [
+     "took"
+    ],
+    "why": "took ماضي take."
+   },
+   {
+    "kind": "pt",
+    "ask": "أصلح بداية البطاقة",
+    "given": "dear salma i am in rome",
+    "answers": [
+     "Dear Salma, I am in Rome.",
+     "Dear Salma, I am in Rome"
+    ],
+    "why": "فاصلة بعد الاسم وحروف كبيرة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-75",
+    "ar": "من 25 إلى 75 كلمة"
+   },
+   {
+    "test": "has yesterday",
+    "ar": "كتبت ماذا فعلت أمس"
+   },
+   {
+    "test": "has going to / will",
+    "ar": "كتبت عن الغد بـ going to أو will"
+   },
+   {
+    "test": "has see you / love / best wishes / miss you",
+    "ar": "ختمت البطاقة"
+   },
+   {
+    "test": "self",
+    "ar": "فيها تفصيل لا يصلح إلا لهذه الرحلة"
+   }
+  ],
+  "task": "أنت في رحلة. اكتب بطاقة إلى صديق: أين أنت، وماذا فعلت أمس، وماذا ستفعل غدًا."
+ },
+ "log": []
+}

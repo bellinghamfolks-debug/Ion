@@ -1,0 +1,125 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A personal statement",
+  "titleAr": "بيان شخصي",
+  "goalAr": "تحكي عن نفسك بما يخدم الهدف",
+  "plan": [
+   "موقف واحد أدخلك المجال",
+   "ماذا فعلت بعده، بأرقام",
+   "ما الذي تحتاجه من هذا البرنامج بالذات",
+   "ماذا ستفعل به"
+  ],
+  "phrases": [
+   {
+    "en": "It was … that",
+    "ar": "هو الذي"
+   },
+   {
+    "en": "Since then",
+    "ar": "منذ ذلك الحين"
+   },
+   {
+    "en": "What I lack is",
+    "ar": "ما ينقصني هو"
+   },
+   {
+    "en": "I intend to",
+    "ar": "أنوي أن"
+   }
+  ],
+  "good": [
+   "It was a wrong bus that made me an engineer. I was fifteen, the stop announcements had failed, and I found myself on the far side of the city with no idea where I was. That night I started reading about how buses know where they are.",
+   "Since then I have built three small devices that speak the name of the next stop. The first one was wrong half the time. The third has been used on two school buses for a year, and the drivers now complain when it is taken away for repair.",
+   "What I lack is formal knowledge of radio systems, and I have reached the point where guessing is slow. Your program is the only one I found that puts students in a transport company for a full term.",
+   "I intend to return to my city, which is replacing its buses in 2028, with something better than a third attempt."
+  ],
+  "weak": [
+   "Since I was a child I have always been passionate about engineering. I am a hard worker and I like challenges. Your university is one of the best universities in the world. I will do my best and I will not let you down."
+  ],
+  "differences": [
+   "«Since I was a child I have always been passionate» تبدأ بها آلاف الطلبات. الحافلة الخطأ لا يملكها غير صاحبها.",
+   "الاعتراف بأن الجهاز الأول كان مخطئًا نصف الوقت يدل على صدق وتعلم.",
+   "سبب اختيار البرنامج محدد: فصل كامل في شركة نقل، لا «one of the best»."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "استبدل الادعاء بفعل: قرأت كل كتاب عن الجسور في مكتبة مدينتي",
+    "given": "I am passionate about bridges.",
+    "answers": [
+     "I have read every book about bridges in my city's library.",
+     "I read every book about bridges in my city's library.",
+     "I've read every book about bridges in my city's library.",
+     "I have read every book on bridges in my city's library.",
+     "I read every book on bridges in my city's library."
+    ],
+    "why": "الفعل يثبت الشغف."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز السبب بـ It was … that",
+    "given": "A broken radio taught me patience.",
+    "answers": [
+     "It was a broken radio that taught me patience."
+    ],
+    "why": "افتتاح يثير الفضول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Since then I built two more.",
+    "answers": [
+     "Since then I have built two more.",
+     "Since then, I have built two more.",
+     "Since then I've built two more."
+    ],
+    "why": "since then مع المضارع التام."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "What I ____ is experience with large teams.",
+    "answers": [
+     "lack",
+     "need"
+    ],
+    "why": "اعتراف يفسر الحاجة إلى البرنامج."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنوي أن أعود إلى مدينتي.",
+    "given": "",
+    "answers": [
+     "I intend to return to my city.",
+     "I intend to go back to my city."
+    ],
+    "why": "هدف واضح."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 110-240",
+    "ar": "من 110 إلى 240 كلمة"
+   },
+   {
+    "test": "has since then / after that / in the years",
+    "ar": "ماذا فعلت بعد البداية"
+   },
+   {
+    "test": "has i intend / i plan / i hope to",
+    "ar": "ماذا ستفعل"
+   },
+   {
+    "test": "none passionate / since i was a child / hard worker / best universities",
+    "ar": "لا عبارات محفوظة"
+   },
+   {
+    "test": "self",
+    "ar": "لا يستطيع متقدم آخر أن يوقع هذا النص باسمه"
+   }
+  ],
+  "task": "تتقدم إلى برنامج تدريبي أو منحة. اكتب بيانًا يجيب: لماذا هذا المجال، ولماذا أنت، ولماذا الآن."
+ },
+ "log": []
+}

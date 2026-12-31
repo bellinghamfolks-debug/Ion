@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "A speech to be heard",
+  "titleAr": "كلمة تُسمع لا تُقرأ",
+  "goalAr": "تكتب للأذن: جمل قصيرة وتكرار مقصود",
+  "plan": [
+   "قصة واحدة عنها",
+   "عبارة تتكرر ثلاث مرات",
+   "خاتمة ينهض عليها الناس",
+   "اقرأها بصوت عالٍ وقِس الوقت"
+  ],
+  "phrases": [
+   {
+    "en": "Some of you will remember",
+    "ar": "سيتذكر بعضكم"
+   },
+   {
+    "en": "more or less",
+    "ar": "تقريبًا"
+   },
+   {
+    "en": "And yet",
+    "ar": "ومع ذلك"
+   },
+   {
+    "en": "Please join me",
+    "ar": "شاركوني"
+   }
+  ],
+  "good": [
+   "Good evening. Some of you will remember the flood of 2009. The phones were dead, the lights were off, and forty people were standing on the stairs waiting for somebody to say something.",
+   "Ingrid said, \"Has everybody eaten?\"",
+   "Not \"Who is in charge?\" Not \"Where are the files?\" Has everybody eaten. By midnight there was soup, there was a list of names, and there was a plan, in that order.",
+   "I have worked with clever people. I have worked with brave people. In thirty years I have worked with only one person who counts the bowls first. And yet if you ask her what she did here, she will tell you that she kept the diary.",
+   "So, Ingrid, on Monday the diary will be somebody else's problem. We will manage. We will be on time, more or less. But I promise you this: when the lights go out, and they will, one of us is going to stand on those stairs and ask the right question.",
+   "Please join me in thanking her."
+  ],
+  "weak": [
+   "Ladies and gentlemen, it is my great honor and privilege to stand here before you today on this special occasion in order to say a few words about our dear colleague Ingrid, who has been working in our company for a period of thirty years, during which she demonstrated dedication, commitment, professionalism, and loyalty."
+  ],
+  "differences": [
+   "الضعيف جملة واحدة من خمسين كلمة. الأذن لا تستطيع أن ترجع إلى أولها.",
+   "أربعة أسماء مجردة في آخره لا تُرى. وعاء الحساء يُرى.",
+   "سؤال «Has everybody eaten?» يفتتح القصة ويعود في الخاتمة: the right question.",
+   "التكرار مقصود: I have worked with… ثلاث مرات، والثالثة تكسر النمط."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "قطّعها إلى جملتين قصيرتين للأذن",
+    "given": "When the train stopped in the middle of the desert, nobody spoke for a long time.",
+    "answers": [
+     "The train stopped in the middle of the desert. Nobody spoke for a long time."
+    ],
+    "why": "جمل تُحفظ عند السماع."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل الصفة بمشهد: بقي حتى الفجر يصلح الباب",
+    "given": "He was very dedicated.",
+    "answers": [
+     "He stayed until dawn fixing the door.",
+     "He stayed until dawn to fix the door.",
+     "He stayed until dawn repairing the door.",
+     "He stayed until dawn to repair the door."
+    ],
+    "why": "مشهد بدل صفة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابنِ ثلاثية تكسر الثالثة نمطها: أضف جملة ثالثة عن الاستماع وابدأ بـ Few people",
+    "given": "Many people talk. Some people shout.",
+    "answers": [
+     "Many people talk. Some people shout. Few people listen."
+    ],
+    "why": "إيقاع ثلاثي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Please join me to thank him.",
+    "answers": [
+     "Please join me in thanking him."
+    ],
+    "why": "join me in ثم ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "She had no title. And ____, everyone asked her first.",
+    "answers": [
+     "yet"
+    ],
+    "why": "وقفة ثم مفارقة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 130-280",
+    "ar": "من 130 إلى 280 كلمة"
+   },
+   {
+    "test": "sentences 10",
+    "ar": "عشر جمل قصيرة على الأقل"
+   },
+   {
+    "test": "none great honor / dedication / commitment / professionalism / ladies and gentlemen",
+    "ar": "لا قوالب خطابية"
+   },
+   {
+    "test": "has thank / thanking / raise / join me",
+    "ar": "خاتمة تدعو الناس إلى شيء"
+   },
+   {
+    "test": "self",
+    "ar": "قرأتها بصوت عالٍ وضبطت وقتها"
+   }
+  ],
+  "task": "زميلة تتقاعد بعد ثلاثين سنة. اكتب كلمة من دقيقتين تلقيها أمام الجميع."
+ },
+ "log": []
+}

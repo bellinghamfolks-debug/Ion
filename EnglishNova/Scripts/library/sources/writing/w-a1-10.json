@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "An invitation",
+  "titleAr": "دعوة",
+  "goalAr": "تدعو شخصًا وتذكر المناسبة واليوم والساعة والمكان",
+  "plan": [
+   "المناسبة أولًا",
+   "اليوم والساعة والمكان",
+   "اطلب منه أن يخبرك إن كان سيأتي"
+  ],
+  "phrases": [
+   {
+    "en": "We're having",
+    "ar": "سنقيم"
+   },
+   {
+    "en": "on Saturday",
+    "ar": "يوم السبت"
+   },
+   {
+    "en": "Can you come",
+    "ar": "هل تستطيع أن تأتي"
+   },
+   {
+    "en": "let me know",
+    "ar": "أخبرني"
+   }
+  ],
+  "good": [
+   "Hi Paul, we have a new apartment! We're having a small dinner on Saturday at eight. It's at 14 Palm Street, on the second floor. Can you come? Please let me know by Thursday. You can bring your wife too."
+  ],
+  "weak": [
+   "Hi Paul. Come to my house for dinner Saturday. It will be great. Bye."
+  ],
+  "differences": [
+   "في الضعيف لا ساعة ولا عنوان. سيضطر Paul إلى أن يسأل.",
+   "let me know by Thursday يحدد موعد الرد بلطف.",
+   "ذكر الزوجة يزيل سؤالًا محرجًا قبل أن يُسأل."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "The party is ____ Sunday.",
+    "answers": [
+     "on"
+    ],
+    "why": "on مع الأيام."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل تستطيع أن تأتي يوم الخميس؟",
+    "given": "",
+    "answers": [
+     "Can you come on Thursday?",
+     "Can you come Thursday?"
+    ],
+    "why": "on مع اليوم."
+   },
+   {
+    "kind": "say",
+    "ask": "اعتذر عن دعوة لأنك ستعمل يوم السبت، واشكره",
+    "given": "",
+    "answers": [
+     "Thank you, but I can't come. I'm working on Saturday.",
+     "Thanks, but I can't. I'm working on Saturday.",
+     "Thank you, but I can't. I have to work on Saturday.",
+     "Thanks for inviting me, but I have to work on Saturday.",
+     "Thank you, but I'm working on Saturday.",
+     "Thanks, but I have to work on Saturday."
+    ],
+    "why": "شكر ثم سبب."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمع المعلومتين في جملة واحدة",
+    "given": "Dinner is on Friday. It starts at seven.",
+    "answers": [
+     "Dinner is at seven on Friday.",
+     "Dinner is on Friday at seven.",
+     "Dinner starts at seven on Friday.",
+     "Dinner starts on Friday at seven."
+    ],
+    "why": "كلا الترتيبين صحيح."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We have dinner in Saturday in eight.",
+    "answers": [
+     "We have dinner on Saturday at eight.",
+     "We're having dinner on Saturday at eight."
+    ],
+    "why": "on لليوم وat للساعة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 20-60",
+    "ar": "من 20 إلى 60 كلمة"
+   },
+   {
+    "test": "has at",
+    "ar": "ذكرت الساعة أو العنوان"
+   },
+   {
+    "test": "has can you / would you / please come",
+    "ar": "فيها دعوة صريحة"
+   },
+   {
+    "test": "has let me know / tell me / call me",
+    "ar": "طلبت منه الرد"
+   },
+   {
+    "test": "self",
+    "ar": "فيها المناسبة واليوم والساعة والمكان"
+   }
+  ],
+  "task": "تقيم عشاء صغيرًا بمناسبة بيتك الجديد. ادعُ زميلك في العمل."
+ },
+ "log": []
+}

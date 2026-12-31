@@ -1,0 +1,249 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Should have, could have, needn't have",
+  "titleAr": "كان ينبغي وكان يمكن ولم يكن داعٍ",
+  "explain": [
+   "لوم أو ندم على ما فات: should have done كان ينبغي ولم يحدث، وshouldn't have done حدث وكان خطأ.",
+   "could have done كان ممكنًا ولم يحدث. وneedn't have done فعلت شيئًا ثم ظهر أنه لم يكن لازمًا. في الكلام السريع تُسمع should've لا should of."
+  ],
+  "forms": [
+   {
+    "form": "should have + ت3",
+    "when": "كان ينبغي"
+   },
+   {
+    "form": "shouldn't have + ت3",
+    "when": "ما كان ينبغي"
+   },
+   {
+    "form": "could have + ت3",
+    "when": "كان يمكن"
+   },
+   {
+    "form": "needn't have / didn't need to",
+    "when": "فعلت بلا داعٍ / لم يلزم"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I should have listened to you.",
+    "ar": "كان ينبغي أن أستمع إليك."
+   },
+   {
+    "en": "You shouldn't have paid. It was free.",
+    "ar": "ما كان ينبغي أن تدفع. كان مجانًا."
+   },
+   {
+    "en": "She could have won, but she stopped to help.",
+    "ar": "كان بإمكانها أن تفوز، لكنها توقفت لتساعد."
+   },
+   {
+    "en": "We needn't have hurried. The flight was late.",
+    "ar": "لم يكن هناك داعٍ للعجلة، فالرحلة تأخرت."
+   },
+   {
+    "en": "You could have told me!",
+    "ar": "كان بإمكانك أن تخبرني!"
+   },
+   {
+    "en": "Should I have called first?",
+    "ar": "هل كان ينبغي أن أتصل أولًا؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I should told her.",
+    "right": "I should have told her.",
+    "whyAr": "have ضرورية للماضي."
+   },
+   {
+    "wrong": "You should of asked.",
+    "right": "You should have asked.",
+    "whyAr": "الصوت متشابه والكتابة have."
+   },
+   {
+    "wrong": "You mustn't have shouted at him yesterday. (لوم)",
+    "right": "You shouldn't have shouted at him yesterday.",
+    "whyAr": "اللوم بـ shouldn't have."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The soup is awful. I ____ so much salt.",
+    "choices": [
+     "shouldn't have added",
+     "should have added",
+     "needn't add"
+    ],
+    "answer": "shouldn't have added",
+    "why": "حدث وكان خطأ."
+   },
+   {
+    "q": "\"You needn't have cooked.\" The person ____.",
+    "choices": [
+     "cooked",
+     "didn't cook",
+     "was forbidden to cook"
+    ],
+    "answer": "cooked",
+    "why": "طبخ ثم ظهر أنه لم يلزم."
+   },
+   {
+    "q": "He ____ been hurt! Why did he jump?",
+    "choices": [
+     "could have",
+     "should have",
+     "must"
+    ],
+    "answer": "could have",
+    "why": "خطر كان ممكنًا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "عبّر عن الندم بـ should have",
+    "given": "I didn't bring a coat. That was a mistake.",
+    "answers": [
+     "I should have brought a coat.",
+     "I should've brought a coat."
+    ],
+    "why": "شيء لم يحدث."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن الندم بـ shouldn't have",
+    "given": "I told him the secret. That was a mistake.",
+    "answers": [
+     "I shouldn't have told him the secret.",
+     "I should not have told him the secret."
+    ],
+    "why": "شيء حدث."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ needn't have",
+    "given": "You bought milk, but we already had some.",
+    "answers": [
+     "You needn't have bought milk."
+    ],
+    "why": "حدث بلا داعٍ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان بإمكانك أن تتصل بي!",
+    "given": "",
+    "answers": [
+     "You could have called me!",
+     "You could've called me!",
+     "You could have called me."
+    ],
+    "why": "لوم لطيف."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We should of left earlier.",
+    "answers": [
+     "We should have left earlier.",
+     "We should've left earlier."
+    ],
+    "why": "الكتابة have."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة study",
+    "given": "I failed. I ____ harder.",
+    "answers": [
+     "should have studied",
+     "should've studied"
+    ],
+    "why": "ندم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما كان ينبغي أن أقول ذلك.",
+    "given": "",
+    "answers": [
+     "I shouldn't have said that.",
+     "I should not have said that.",
+     "I shouldn't have said it."
+    ],
+    "why": "حدث وكان خطأ."
+   },
+   {
+    "kind": "say",
+    "ask": "أحضر ضيفك هدية ثمينة. قل المجاملة المعتادة بـ shouldn't have",
+    "given": "",
+    "answers": [
+     "You shouldn't have!",
+     "You shouldn't have.",
+     "Oh, you shouldn't have!"
+    ],
+    "why": "مجاملة ثابتة عند استلام هدية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Should I had waited?",
+    "answers": [
+     "Should I have waited?"
+    ],
+    "why": "have بعد الفاعل."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ could have",
+    "given": "It was possible for them to win, but they didn't.",
+    "answers": [
+     "They could have won.",
+     "They could've won."
+    ],
+    "why": "ممكن ولم يحدث."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "عبّر عن الندم بـ should have",
+    "given": "We didn't book a table. The restaurant is full.",
+    "answers": [
+     "We should have booked a table.",
+     "We should've booked a table."
+    ],
+    "why": "شيء لم يحدث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "You shouldn't have went there alone.",
+    "answers": [
+     "You shouldn't have gone there alone."
+    ],
+    "why": "التصريف الثالث gone."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان ينبغي أن تخبرني.",
+    "given": "",
+    "answers": [
+     "You should have told me.",
+     "You should've told me."
+    ],
+    "why": "لوم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة worry",
+    "given": "You ____ have ____. Everything went well.",
+    "answers": [
+     "needn't worried",
+     "shouldn't worried"
+    ],
+    "why": "قلق بلا داعٍ."
+   }
+  ]
+ },
+ "log": []
+}

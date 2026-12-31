@@ -1,0 +1,264 @@
+@g-c1-01|C1|Never have I seen: inversion|التقديم للتوكيد
+P: إذا بدأت الجملة بعبارة فيها معنى النفي أو الندرة مثل never وrarely وnot only وunder no circumstances، انقلب ترتيبها كأنها سؤال: Never have I seen such a crowd.
+P: هذا أسلوب خطابي ومكتوب، يعطي الجملة ثقلًا. مرة واحدة في النص تكفي. لا ينقلب الترتيب إذا جاءت العبارة في وسط الجملة.
+F: Never / Rarely + فعل مساعد + فاعل|Rarely do we agree.
+F: Not only did he…, but he also…|لم يكتفِ بـ… بل
+F: No sooner had I… than…|ما إن… حتى
+F: Only when / Only after … + مساعد + فاعل|لم… إلا حين
+E: Never have I felt so welcome. | لم أشعر قط بمثل هذا الترحيب.
+E: Rarely does she raise her voice. | نادرًا ما ترفع صوتها.
+E: Not only did they apologize, but they also refunded us. | لم يعتذروا فحسب، بل أعادوا إلينا المال أيضًا.
+E: No sooner had we sat down than the bell rang. | ما إن جلسنا حتى رن الجرس.
+E: Only when he spoke did I recognize him. | لم أعرفه إلا حين تكلم.
+E: Under no circumstances should you open this door. | لا تفتح هذا الباب تحت أي ظرف.
+!Never I have seen such a mess.|Never have I seen such a mess.|ينقلب الترتيب بعد never في أول الجملة.
+!Only after did I read it I understood.|Only after I read it did I understand.|الانقلاب في الجملة الرئيسية لا في جملة after.
+!Not only he sings, but he also dances.|Not only does he sing, but he also dances.|نحتاج إلى does كما في السؤال.
+?Hardly ____ the house when it started to hail.|had we left|we had left|did we left|hardly في أول الجملة تقلب الترتيب.
+?Which sentence is correct?|I have rarely heard a better speech.|I rarely have heard a better speech, have I rarely?|Rarely I have heard a better speech.|العبارة في الوسط فلا انقلاب.
+?Only by working together ____ this.|can we solve|we can solve|we solve|بعد only by ينقلب الترتيب.
+>re|ابدأها بـ Never|I have never been so embarrassed.|Never have I been so embarrassed.|ترتيب السؤال.
+>re|ابدأها بـ Not only|She wrote the song and she also produced it.|Not only did she write the song, but she also produced it. / Not only did she write the song but she also produced it. / Not only did she write the song, she also produced it.|did ثم الفعل في أصله.
+>re|ابدأها بـ Under no circumstances|You must not share this password.|Under no circumstances must you share this password. / Under no circumstances should you share this password. / Under no circumstances are you to share this password.|العبارة تحمل النفي، فنحذف not.
+>re|ابدأها بـ Only when|I realized how late it was when the lights went out.|Only when the lights went out did I realize how late it was.|الانقلاب في الجملة الرئيسية.
+>re|ابدأها بـ No sooner|As soon as I had closed the window, a bird hit it.|No sooner had I closed the window than a bird hit it.|بعد no sooner تأتي than.
+>fix|صحح الجملة|Rarely the committee agrees on anything.|Rarely does the committee agree on anything.|does تأخذ s من الفعل.
+>fill|أكمل بكلمة واحدة|Little ____ they know that the cameras were on.|did|تعبير ثابت: ما كانوا يعلمون.
+>re|أعد كتابتها بأسلوب عادي وابدأ بـ I had|Seldom had I met anyone so patient.|I had seldom met anyone so patient.|ترجع العبارة إلى وسط الجملة.
+>fix|صحح الجملة|No sooner had he arrived when he started complaining.|No sooner had he arrived than he started complaining.|than مع no sooner، وwhen مع hardly.
+>tr|ترجم وابدأ بـ Never before: لم يحضر هذا العدد من الناس من قبل قط.||Never before have so many people attended. / Never before have so many people come. / Never before had so many people attended. / Never before have this many people attended.|ينقلب have مع الفاعل.
+<re|ابدأها بـ Rarely|We rarely get a second chance.|Rarely do we get a second chance.|do مع المضارع.
+<fix|صحح الجملة|Only then I understood the joke.|Only then did I understand the joke.|بعد only then ينقلب الترتيب.
+<re|ابدأها بـ Not only|The hotel was expensive and it was also dirty.|Not only was the hotel expensive, but it was also dirty. / Not only was the hotel expensive, it was also dirty. / Not only was the hotel expensive but it was also dirty.|was تتقدم بنفسها بلا did.
+<fill|أكمل بكلمة واحدة|At no time ____ the passengers in danger.|were|جمع في الماضي وترتيب السؤال.
+@g-c1-02|C1|What I need is…: cleft sentences|الجملة المشطورة: إبراز كلمة واحدة
+P: في الكلام نشدد بالصوت، وفي الكتابة نشطر الجملة لنضع الضوء على جزء منها: Sara paid → It was Sara who paid «سارة هي التي دفعت».
+P: ولإبراز فعل أو فكرة نبدأ بـ What: What I need is sleep. وبـ All بمعنى «كل ما… هو» لتقليل الشيء.
+F: It was … who / that|إبراز شخص أو شيء أو وقت
+F: What … is / was|إبراز المطلوب
+F: All I want is…|كل ما أريده
+F: The reason why … is that|السبب
+E: It was the driver who called for help. | السائق هو الذي طلب النجدة.
+E: It was in Granada that they met. | في غرناطة التقيا.
+E: What worries me is the cost. | ما يقلقني هو التكلفة.
+E: All I did was ask a question. | كل ما فعلته أنني سألت سؤالًا.
+E: What she did was sell the house. | الذي فعلته أنها باعت البيت.
+E: It wasn't until midnight that we heard the news. | لم نسمع الخبر حتى منتصف الليل.
+!It was Tom he broke it.|It was Tom who broke it.|لا بد من who أو that.
+!What do I need is time.|What I need is time.|ليس سؤالًا، فلا do.
+!It was because of him that why I left.|It was because of him that I left.|that تكفي.
+?"It was yesterday that Lena resigned." Which question does this answer best?|When did Lena resign?|Who resigned?|What did Lena do?|الضوء على الوقت.
+?____ annoys me most is the waiting.|What|That|Which|«الشيء الذي» في أول الجملة هو what.
+?It was not until 1990 ____ the bridge was finished.|that|when it|than|مع it was … that.
+>re|أبرز my brother وابدأ بـ It was|My brother found the ring.|It was my brother who found the ring. / It was my brother that found the ring.|who بعد الشخص.
+>re|أبرز ما أريده وابدأ بـ What|I want an honest answer.|What I want is an honest answer.|فكرة واحدة بعد is.
+>re|ابدأها بـ All|I only asked for a glass of water.|All I asked for was a glass of water.|all تغني عن only.
+>re|أبرز المكان وابدأ بـ It was|They signed the agreement in this room.|It was in this room that they signed the agreement.|that مع المكان بحرف الجر.
+>re|أبرز الفعل وابدأ بـ What he did|He called the police.|What he did was call the police. / What he did was to call the police.|بعد was الفعل في أصله.
+>fix|صحح الجملة|What did surprise us was his age.|What surprised us was his age.|ليست سؤالًا.
+>fill|أكمل بكلمة واحدة|It was only after the storm ____ we saw the damage.|that|شطر الجملة بـ it was … that.
+>re|ابدأها بـ It wasn't until|She learned to swim when she was forty, not before.|It wasn't until she was forty that she learned to swim. / It was not until she was forty that she learned to swim.|تأخر الحدث إلى ذلك الوقت.
+>say|اتهمك زميل بأنك ألغيت الاجتماع، والمدير هو الذي ألغاه. صحح له وابدأ بـ It was||It was the manager who canceled the meeting. / It was the manager who canceled it. / It was the manager, not me. / It was the boss who canceled it. / It was the boss who canceled the meeting.|إبراز الفاعل للتصحيح.
+>tr|ترجم: ما نحتاجه هو خطة أفضل.||What we need is a better plan.|what بلا do.
+<re|أبرز the noise وابدأ بـ It was|The noise woke me up.|It was the noise that woke me up. / It was the noise which woke me up.|that مع الشيء.
+<fix|صحح الجملة|All what I need is a chance.|All I need is a chance. / All that I need is a chance.|لا what بعد all.
+<re|أبرز ما أعجبني وابدأ بـ What|I liked the ending.|What I liked was the ending.|فكرة واحدة بعد was.
+<fill|أكمل بكلمة واحدة|The reason why we failed was ____ nobody was in charge.|that|بعد the reason … was نستعمل that.
+@g-c1-03|C1|It tends to, it would seem: hedging|التحفظ العلمي: لا تقطع بما لا تعرف
+P: في الكتابة الأكاديمية والمهنية تُحسب عليك الجملة القاطعة. قارن: Coffee causes insomnia وCoffee may contribute to insomnia. الثانية أدق ويصعب نقضها.
+P: للتحفظ أدوات: أفعال مثل tend to وappear to، وكلمات مثل largely وpossibly، وعبارات مثل The evidence suggests that. واحدة في الجملة تكفي، وتكديسها يضعف كلامك.
+F: tend to / appear to / seem to|يميل إلى، يبدو أنه
+F: may / might / could|ربما
+F: The data suggest that…|تشير البيانات إلى
+F: in most cases, to some extent, largely|في الغالب، إلى حد ما
+E: Children who read early tend to do well at school. | الأطفال الذين يقرؤون مبكرًا يميلون إلى التفوق في المدرسة.
+E: The drug appears to reduce pain. | يبدو أن الدواء يخفف الألم.
+E: This may partly explain the delay. | قد يفسر هذا جزءًا من التأخر.
+E: The results suggest that sleep matters more than diet. | تشير النتائج إلى أن النوم أهم من الغذاء.
+E: It would be a mistake to draw firm conclusions from one survey. | من الخطأ استخلاص نتائج قاطعة من استطلاع واحد.
+E: To some extent, both sides are right. | إلى حد ما، الطرفان على حق.
+!This study proves that phones destroy sleep. (دراسة واحدة صغيرة)|This study suggests that phones may disrupt sleep.|دراسة صغيرة تشير ولا تثبت.
+!It may possibly perhaps be true.|It may be true.|أداة تحفظ واحدة تكفي.
+!Everyone knows that tourism is good.|Tourism is generally seen as beneficial.|تعميم بلا دليل.
+?Which claim is the easiest to defend?|Exercise tends to improve mood.|Exercise always cures sadness.|Exercise is the only answer to stress.|tend to تترك مجالًا للاستثناء.
+?The two events ____ to be connected, but we need more evidence.|appear|prove|know|يحتاج إلى دليل بعد.
+?"The plan was largely successful." This means ____.|mostly, but not completely|on a big scale|better than any other|largely تعني في معظمه.
+>re|خففها بـ tend to|People who live alone eat out more.|People who live alone tend to eat out more.|ميل لا قاعدة.
+>re|خففها بـ may|Stress causes headaches.|Stress may cause headaches.|احتمال.
+>re|خففها وابدأ بـ The figures suggest|Sales are recovering.|The figures suggest that sales are recovering. / The figures suggest sales are recovering. / The figures suggest that sales may be recovering.|الدليل هو الذي يتكلم.
+>re|خففها بـ appears to|The new law works.|The new law appears to work. / The new law appears to be working.|حكم أولي.
+>fix|صحح الجملة: تحفظ زائد|It seems that it could perhaps be a mistake.|It seems to be a mistake. / It could be a mistake. / It seems that it is a mistake. / It may be a mistake. / Perhaps it is a mistake.|أداة واحدة.
+>fix|صحح الجملة|Older drivers are tend to be more careful.|Older drivers tend to be more careful.|tend فعل، فلا are.
+>re|خففها بـ in most cases وابدأ بها|The treatment works within a week.|In most cases, the treatment works within a week. / In most cases the treatment works within a week.|تحدد مدى الحكم.
+>fill|أكمل بكلمة واحدة|To some ____, I share your concerns.|extent / degree|عبارة ثابتة بمعنى إلى حد ما.
+>tr|ترجم: يبدو أن المشكلة أكبر مما توقعنا.||The problem appears to be bigger than we expected. / The problem seems to be bigger than we expected. / It seems that the problem is bigger than we expected. / The problem seems bigger than we expected. / It appears that the problem is bigger than we expected.|seem أو appear.
+>say|في اجتماع سألوك إن كان المشروع سيتأخر، ولست متأكدًا. أجب بحذر||It may be delayed. / It might be delayed. / It could be delayed. / There may be a delay. / There might be a delay. / There could be a delay. / It may be delayed, but it's too early to say.|احتمال بلا قطع.
+<re|خففها بـ tend to|Small companies react faster.|Small companies tend to react faster.|ميل لا قاعدة.
+<fix|صحح الجملة|The evidence suggest that prices will fall.|The evidence suggests that prices will fall.|evidence لا تُجمع وفعلها مفرد.
+<re|خففها بـ might|The noise is the reason he left.|The noise might be the reason he left.|احتمال.
+<fill|أكمل بكلمة واحدة|The project was ____ funded by donations: about ninety percent.|largely / mainly / mostly / chiefly|معظمه لا كله.
+@g-c1-04|C1|The rise in prices: nominalization|تحويل الفعل إلى اسم
+P: تعتمد اللغة الرسمية على الأسماء: Prices rose sharply, and this worried people → The sharp rise in prices worried people. جملتان صارتا واحدة، والاسم الجديد صار موضوعًا يمكن مناقشته.
+P: انتبه إلى حرف الجر بعد الاسم: rise in، decision to، failure to، lack of. ولا تبالغ، فكثرة الأسماء تجعل النص ثقيلًا. الفعل أوضح في الرسائل والمحادثة.
+F: فعل → اسم|decide → decision, fail → failure
+F: ظرف → صفة|rose sharply → a sharp rise
+F: اسم + حرف جر|an increase in, a need for
+F: make / give / take + اسم|make a decision, give a response
+E: The arrival of the railway changed the town. | غيّر وصول السكة الحديدية البلدة.
+E: Her refusal to comment made things worse. | زاد رفضها التعليق الأمور سوءًا.
+E: There has been a slight improvement in air quality. | حدث تحسن طفيف في جودة الهواء.
+E: His failure to reply cost us the contract. | كلفنا عدم رده العقد.
+E: A lack of sleep affects judgment. | قلة النوم تؤثر في الحكم على الأمور.
+E: The discovery of the letters surprised historians. | فاجأ اكتشاف الرسائل المؤرخين.
+!The rise of prices worried people.|The rise in prices worried people.|rise in لما يزيد مقداره.
+!They made a decision of leaving.|They made a decision to leave.|بعد decision تأتي to مع الفعل.
+!There was sharply increase.|There was a sharp increase.|مع الاسم صفة لا ظرف.
+?Which version suits a formal report?|The closure of the factory led to 200 job losses.|They shut the factory and 200 people got fired.|Closing factory made 200 people jobless, sadly.|أسماء بدل الأفعال وبلا عامية.
+?a dramatic fall ____ temperature|in|of the|on|الهبوط في مقدار الشيء: fall in.
+?The noun from "refuse" is ____.|refusal|refusement|refusion|refuse ثم refusal.
+>re|حول الفعل إلى اسم وابدأ بـ There was|The number of visitors dropped suddenly.|There was a sudden drop in the number of visitors. / There was a sudden drop in visitors. / There was a sudden drop in visitor numbers.|الظرف يصبح صفة.
+>re|اجمعهما وابدأ بـ The discovery|Oil was discovered. It changed the country.|The discovery of oil changed the country.|discover ثم discovery.
+>re|اجمعهما وابدأ بـ His refusal|He refused to sign. This delayed the project.|His refusal to sign delayed the project.|بعد refusal تأتي to.
+>re|أعد كتابتها بـ made a decision|They decided to close early.|They made a decision to close early.|بعد decision تأتي to.
+>re|اجمعهما وابدأ بـ The company's failure|The company failed to respond. This angered customers.|The company's failure to respond angered customers.|بعد failure تأتي to.
+>fix|صحح الجملة|There is a growing need of cheap housing.|There is a growing need for cheap housing.|الحاجة إلى شيء: need for.
+>fix|صحح الجملة|We saw a gradually improvement in sales.|We saw a gradual improvement in sales.|صفة قبل الاسم.
+>fill|أكمل باسم من lose|The ____ of his job hit him hard.|loss|lose ثم loss.
+>re|اكتبها بفعل بدل الاسم لتصير أوضح، وابدأ بـ Please|Please make an assessment of the damage.|Please assess the damage.|الفعل أقصر وأوضح في الرسائل.
+>fill|أكمل بكلمة واحدة|The report blames a lack ____ training.|of|نقص شيء: lack of.
+<re|حول الفعل إلى اسم وابدأ بـ There has been|Demand has increased slightly.|There has been a slight increase in demand.|الزيادة في مقدار الشيء: increase in.
+<re|اجمعهما وابدأ بـ Her sudden departure|She departed suddenly. It shocked everyone.|Her sudden departure shocked everyone.|depart ثم departure.
+<fix|صحح الجملة|The analyze of the data took a month.|The analysis of the data took a month. / Analyzing the data took a month.|analyze فعل وanalysis اسم.
+<fill|أكمل باسم من grow|The city has seen rapid ____ since 2010.|growth|grow ثم growth.
+@g-c1-05|C1|I suggest that he be told: the subjunctive|صيغة الطلب الرسمية بعد that
+P: بعد أفعال الطلب والتوصية مثل insist وrecommend وdemand وسواها، وبعد it is essential that، يبقى الفعل في أصله مع كل الأشخاص: We recommend that he see a doctor. لا s ولا ماضٍ.
+P: النفي بـ not قبل الفعل مباشرة: that she not travel. والمبني للمجهول بـ be: that it be delayed. وفي الكلام اليومي يضع كثيرون should: that he should see.
+F: insist / demand / recommend that + فعل بأصله|that she leave
+F: it is vital / essential that + فعل بأصله|that he know
+F: that … not + فعل|النفي
+F: that … be + ت3|المجهول
+E: The judge ordered that he pay a fine. | أمر القاضي أن يدفع غرامة.
+E: I suggest that she take a few days off. | أقترح أن تأخذ بضعة أيام إجازة.
+E: It is essential that everyone be on time. | من الضروري أن يحضر الجميع في الموعد.
+E: They asked that their names not be published. | طلبوا ألا تُنشر أسماؤهم.
+E: He insisted that the door remain open. | أصر على أن يبقى الباب مفتوحًا.
+E: We propose that the vote be postponed. | نقترح تأجيل التصويت.
+!I insist that he goes now. (أطالبه بالذهاب)|I insist that he go now.|طلب، فالفعل في أصله بلا s.
+!It's vital that she doesn't be late.|It's vital that she not be late.|النفي بـ not وحدها.
+!They demanded that he left.|They demanded that he leave.|الفعل في أصله ولو كان الكلام في الماضي.
+?The doctor recommended that my father ____ less salt.|eat|eats|ate|توصية، فالفعل في أصله.
+?It is important that the form ____ before Friday.|be signed|is sign|signs|مبني للمجهول بـ be.
+?"He insists that she lives in Rome." Here the speaker ____.|is sure it is a fact|wants her to move to Rome|forbids her to live in Rome|lives بحرف s خبر، لا طلب.
+>re|أعد كتابتها وابدأ بـ I recommend that|He should wait.|I recommend that he wait.|بلا s.
+>re|أعد كتابتها وابدأ بـ They demanded that|"You must return the money," they told her.|They demanded that she return the money.|بلا s ولا ماضٍ.
+>re|أعد كتابتها وابدأ بـ It is essential that|He must not be told.|It is essential that he not be told.|not قبل be.
+>re|حولها إلى المبني للمجهول وابدأ بـ We propose that|We propose cutting the budget.|We propose that the budget be cut.|be مع التصريف الثالث.
+>fix|صحح الجملة|My lawyer insisted that I should to read every page.|My lawyer insisted that I read every page. / My lawyer insisted that I should read every page.|لا to بعد should.
+>fix|صحح الجملة|The manager requested that each employee submits a plan.|The manager requested that each employee submit a plan.|طلب، فلا s.
+>fill|أكمل بصيغة be|It is vital that she ____ present at the hearing.|be|be في أصلها مع كل الأشخاص.
+>tr|ترجم وابدأ بـ I suggest that: أقترح أن يتصل بها.||I suggest that he call her. / I suggest that he should call her.|بلا s.
+>re|أعد كتابتها بأسلوب عادي مستعملًا want|The owner demands that we leave.|The owner wants us to leave.|في الكلام اليومي want شخص to.
+>fix|صحح الجملة|The neighbors asked that he doesn't play the drums at night.|The neighbors asked that he not play the drums at night. / The neighbors asked him not to play the drums at night.|not قبل الفعل.
+<re|أعد كتابتها وابدأ بـ The teacher insisted that|"Rewrite the essay," the teacher told him.|The teacher insisted that he rewrite the essay.|الفعل في أصله.
+<re|اكتبها بالأسلوب الرسمي|It is crucial that the water is boiled first.|It is crucial that the water be boiled first.|be مع التصريف الثالث.
+<fill|أكمل بصيغة have|I recommend that she ____ the car checked before the trip.|have|بلا s، فلا نقول has.
+<re|أعد كتابتها وابدأ بـ He asked that|"Don't record the call," he said.|He asked that the call not be recorded. / He asked that we not record the call. / He asked that I not record the call.|not قبل الفعل.
+@g-c1-06|C1|So do I, I hope not: leaving words out|الحذف والاستبدال
+P: يتجنب المتحدث المتمكن تكرار ما فُهم: "Will it rain?" "I hope not." كلمة not هنا تنوب عن جملة كاملة، وso تنوب عن المثبتة.
+P: ونحذف الفعل ونبقي المساعد: She can drive but I can't. ونستعمل one وones بدل الاسم، وdo so بدل الفعل في الأسلوب الرسمي.
+F: So + مساعد + فاعل|So do I وأنا أيضًا
+F: Neither + مساعد + فاعل|Neither can we ولا نحن
+F: I think so / I hope not / I'm afraid so|جواب بدل جملة
+F: to وحدها في الآخر|I'd love to.
+E: "I'm exhausted." "So am I." | «أنا منهك». «وأنا أيضًا».
+E: He hasn't replied, and neither has she. | لم يرد هو ولا هي.
+E: "Is it broken?" "I'm afraid so." | «هل هو مكسور؟» «للأسف نعم».
+E: You can stay if you want to. | يمكنك البقاء إذا أردت.
+E: I ordered the blue mug, not the green one. | طلبت الكوب الأزرق لا الأخضر.
+E: She asked me to resign, and I did so. | طلبت مني الاستقالة ففعلت.
+!"I like it." "So I do."|"I like it." "So do I."|الموافقة بترتيب السؤال.
+!"Is she coming?" "I don't hope so."|"Is she coming?" "I hope not."|مع hope نقول I hope not.
+!I wanted to go but he didn't want.|I wanted to go, but he didn't want to.|نبقي to بعد want.
+?"I've never tried it." "____"|Neither have I.|So have I.|Neither do I.|نفي مع have.
+?"Will we be late?" "____" (أتمنى العكس)|I hope not.|I hope so.|I don't hope.|أتمنى ألا نتأخر.
+?My brother speaks Greek, but I ____.|don't|am not|haven't|المساعد يتبع speaks.
+>re|اختصر الجواب بـ So|"I work nights." "I work nights too."|So do I.|ترتيب السؤال.
+>re|اختصر الجواب بـ Neither|"I can't sleep." "I can't sleep either."|Neither can I.|نفي.
+>re|احذف التكرار|She promised to call, but she didn't call.|She promised to call, but she didn't.|المساعد يكفي.
+>re|استبدل الاسم المكرر|These shoes are too tight. Do you have bigger shoes?|These shoes are too tight. Do you have bigger ones?|ones للجمع.
+>say|دعاك صديق إلى العشاء وتريد القبول. لا تكرر الفعل وابدأ بـ I'd love||I'd love to. / I'd love to, thanks. / I'd love to. Thank you. / I'd love to, thank you.|to تنوب عن بقية الجملة.
+>say|سألك أحد: Is the bank open today? وأنت تظن أنه مفتوح. أجب بكلمات قليلة||I think so. / Yes, I think so.|so تنوب عن الجملة.
+>fix|صحح الجملة|"He's not ready." "So am I."|"He's not ready." "Neither am I."|الأولى منفية.
+>fix|صحح الجملة|You don't have to come if you don't want.|You don't have to come if you don't want to.|نبقي to.
+>fill|أكمل بكلمة واحدة|I didn't see the sign, and neither ____ the driver behind me.|did|ماضٍ بسيط.
+>re|اجمعهما بـ neither|My phone isn't working. My laptop isn't working.|My phone isn't working, and neither is my laptop. / Neither my phone nor my laptop is working. / My phone isn't working and neither is my laptop.|is تتبع laptop.
+<re|اختصر الجواب بـ So|"She was there." "I was there too."|So was I.|was مع was.
+<fix|صحح الجملة|"Did we win?" "I'm afraid no."|"Did we win?" "I'm afraid not."|not تنوب عن الجملة.
+<fill|أكمل بكلمة واحدة|This key doesn't fit. Try the other ____.|one|مفرد.
+<re|احذف التكرار|I'd like to help you, but I can't help you.|I'd like to help you, but I can't.|المساعد يكفي.
+@g-c1-07|C1|Should you need help: conditionals without if|شروط بلا if
+P: في الأسلوب الرسمي تختفي if ويتقدم المساعد مكانها: Should you need… للمستقبل، Were he to… للخيال، Had I known… للماضي.
+P: وهناك بدائل أخرى: provided that بشرط أن، otherwise وإلا، but for لولا. اختر الصيغة حسب القارئ: Should you have any questions جملة رسائل عمل، لا كلام مع صديق.
+F: Should + فاعل + فعل|إذا احتجت
+F: Were + فاعل + to + فعل|لو حدث
+F: Had + فاعل + ت3|لو كان قد
+F: provided (that), otherwise, but for|بشرط، وإلا، لولا
+E: Should you have any questions, please contact us. | إذا كانت لديكم أي أسئلة فتواصلوا معنا.
+E: Were the bank to fail, thousands would lose their savings. | لو انهار البنك لفقد الآلاف مدخراتهم.
+E: Had we booked earlier, we would have paid half. | لو حجزنا أبكر لدفعنا النصف.
+E: You can borrow it provided that you return it. | يمكنك استعارته بشرط أن تعيده.
+E: But for the rain, the match would have been perfect. | لولا المطر لكانت المباراة مثالية.
+E: Write it down; otherwise, you'll forget. | اكتبه وإلا نسيت.
+!If should you need help, call me.|Should you need help, call me.|should تحل محل if.
+!Had I knew, I would have come.|Had I known, I would have come.|التصريف الثالث بعد had.
+!Had not he helped us, we would have failed.|Had he not helped us, we would have failed.|not بعد الفاعل.
+?____ the situation change, we will inform you.|Should|Would|Were|احتمال في المستقبل.
+?____ to resign, who would replace her?|Were she|Should she|Had she|تركيب were … to.
+?____ his quick thinking, the child would have drowned.|But for|Provided|Otherwise|لولا.
+>re|احذف if وابدأ بـ Had|If I had seen the sign, I would have stopped.|Had I seen the sign, I would have stopped.|had تتقدم.
+>re|احذف if وابدأ بـ Should|If you change your mind, let us know.|Should you change your mind, let us know. / Should you change your mind, please let us know.|الفعل بعدها في أصله.
+>re|احذف if وابدأ بـ Were|If the company moved abroad, we would lose our jobs.|Were the company to move abroad, we would lose our jobs.|التركيب were ثم الفاعل ثم to.
+>re|أعد كتابتها بـ But for|If it hadn't been for the seat belt, he would have died.|But for the seat belt, he would have died.|اسم بعد but for.
+>re|أعد كتابتها بـ provided that|You can go if you finish your work first.|You can go provided that you finish your work first. / You can go provided you finish your work first.|شرط صريح.
+>fix|صحح الجملة|Had they not listen, it would have ended badly.|Had they not listened, it would have ended badly.|التصريف الثالث.
+>fix|صحح الجملة|Should you will arrive late, use the side entrance.|Should you arrive late, use the side entrance.|should تكفي للمستقبل.
+>re|أعد كتابتها بأسلوب يومي وابدأ بـ If|Had I known, I would have waited.|If I had known, I would have waited. / If I'd known, I would have waited. / If I'd known, I'd have waited.|العكس من الرسمي إلى اليومي.
+>fill|أكمل بكلمة واحدة|Leave now; ____, you'll be stuck in traffic.|otherwise|وإلا.
+>say|اختم رسالة رسمية إلى عميل: إن احتاج إلى معلومات أخرى فليتصل بك. ابدأ بـ Should you||Should you need any further information, please contact me. / Should you need further information, please contact me. / Should you require further information, please contact me. / Should you require any further information, please contact me. / Should you need any more information, please contact me. / Should you need more information, please contact me.|خاتمة شائعة في رسائل العمل.
+<re|احذف if وابدأ بـ Had|If she hadn't warned me, I would have fallen.|Had she not warned me, I would have fallen.|not بعد الفاعل.
+<fix|صحح الجملة|Were he win the election, taxes would rise.|Were he to win the election, taxes would rise.|to ضرورية.
+<re|أعد كتابتها بـ But for|Without her support, I would have given up.|But for her support, I would have given up.|لولا.
+<fill|أكمل بكلمة واحدة|____ the flight be delayed, you will be offered a hotel room.|Should|be في أصلها بعد should.
+@g-c1-08|C1|Mind you, as for, or rather: signposts|علامات الطريق في الكلام والنص
+P: كلمات قصيرة تخبر السامع بما سيأتي قبل أن يأتي: استدراك، تصحيح، رجوع إلى الموضوع، تغيير للنقطة. من دونها يضيع السامع وإن كانت كل جملة صحيحة.
+P: اعرف طبقة كل كلمة: Mind you وBy the way وAnyway للكلام، وFurthermore وNevertheless وConversely للنص الرسمي. ومن أشهر الأخطاء استعمال on the contrary لمجرد المقارنة، ومعناها «بل العكس هو الصحيح».
+F: As for… / When it comes to…|أما بالنسبة إلى
+F: or rather… / I mean…|أصحح ما قلت
+F: Mind you, … / That said, …|استدراك
+F: Anyway, … / As I was saying, …|أرجع إلى الموضوع
+E: The room was tiny. Mind you, it was cheap. | كانت الغرفة ضيقة جدًا. لكنها للإنصاف كانت رخيصة.
+E: My parents loved it. As for me, I fell asleep. | أعجب والديّ. أما أنا فنمت.
+E: He's my cousin, or rather, my father's cousin. | هو ابن عمي، أو بالأصح ابن عم أبي.
+E: The plan has weaknesses. That said, it's our best option. | للخطة نقاط ضعف. ومع ذلك فهي أفضل خيار لدينا.
+E: Anyway, as I was saying, the car wouldn't start. | على كل حال، كما كنت أقول، لم تشتغل السيارة.
+E: "You must be bored." "On the contrary, I'm fascinated." | «لا بد أنك مللت». «بل العكس، أنا منبهر».
+!My sister is tall. On the contrary, I am short.|My sister is tall. I, on the other hand, am short.|مقارنة بين اثنين، لا نفي لكلام سابق.
+!Regarding to your question, the answer is no.|Regarding your question, the answer is no. / With regard to your question, the answer is no.|regarding بلا to.
+!At the end, I think you're right. (بعد تفكير طويل)|In the end, I think you're right.|at the end تعني نهاية شيء محدد مثل الفيلم.
+?"We could drive. ____, we could take the train." (خيار آخر)|Alternatively|Consequently|Likewise|خيار بديل.
+?"The lecture was long, or ____, it felt long."|rather|instead|either|تصحيح للكلام.
+?Which one belongs in an academic essay?|Nevertheless|Mind you|By the way|الاثنتان الأخريان للكلام.
+>fix|صحح أداة الربط|"Are you tired?" "In the contrary, I feel great."|"Are you tired?" "On the contrary, I feel great."|حرف الجر الصحيح on.
+>fill|أكمل بكلمة واحدة|As ____ the cost, we can discuss it later.|for|as for لفتح نقطة أخرى.
+>re|استبدل But بـ That said|The film is slow. But the acting is superb.|The film is slow. That said, the acting is superb.|فاصلة بعدها.
+>fix|صحح الجملة|According to me, the price is too high.|In my opinion, the price is too high. / In my view, the price is too high. / I think the price is too high.|according to لنقل رأي غيرك.
+>say|قلت لصديقك إن الموعد الثلاثاء، ثم انتبهت أنه الأربعاء. صحح كلامك وابدأ بـ It's on Tuesday||It's on Tuesday, or rather, Wednesday. / It's on Tuesday, I mean Wednesday. / It's on Tuesday, or rather Wednesday. / It's on Tuesday. I mean, Wednesday. / It's on Tuesday, sorry, I mean Wednesday.|or rather للتصحيح.
+>re|استبدل So بكلمة رسمية واحدة|The road was flooded. So the school closed.|The road was flooded. Therefore, the school closed. / The road was flooded. Consequently, the school closed. / The road was flooded. As a result, the school closed. / The road was flooded. Thus, the school closed.|طبقة رسمية.
+>fill|أكمل بكلمة واحدة|When it ____ to cooking, nobody beats my aunt.|comes|عبارة ثابتة بمعنى في مجال كذا.
+>say|قاطعك هاتف وأنت تحكي قصة. ارجع إلى قصتك بعبارة واحدة||Anyway, as I was saying, / As I was saying, / Anyway, / So, as I was saying, / Where was I? / Anyway, where was I?|رجوع إلى الموضوع.
+>tr|ترجم وابدأ بـ In the end: في النهاية قررنا البقاء.||In the end, we decided to stay. / In the end we decided to stay.|بعد أخذ ورد.
+>fix|صحح الجملة|Despite of the risks; furthermore, investors stayed.|Despite the risks, investors stayed. / In spite of the risks, investors stayed.|رابط واحد يناسب المعنى.
+<fill|أكمل بكلمة واحدة|I haven't finished. ____ fact, I haven't even started.|In|in fact لتقوية ما سبق.
+<fix|صحح أداة الربط|Regarding to the delay, we are very sorry.|Regarding the delay, we are very sorry. / With regard to the delay, we are very sorry.|regarding بلا to.
+<re|استبدل Also بكلمة رسمية واحدة|The device is cheap. Also, it uses little power.|The device is cheap. Furthermore, it uses little power. / The device is cheap. Moreover, it uses little power. / The device is cheap. In addition, it uses little power.|طبقة رسمية.
+<fill|أكمل بكلمة واحدة|He's a painter, or ____, he used to be one.|rather|تصحيح للكلام.

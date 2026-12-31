@@ -1,0 +1,252 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Have you ever…? Life experiences",
+  "titleAr": "المضارع التام: تجارب الحياة",
+  "explain": [
+   "حين تتكلم عن تجربة حدثت في وقت ما من حياتك ولا يهم متى، استعمل have أو has مع التصريف الثالث: I've visited Japan.",
+   "إذا ذكرت الوقت أو سألت عنه انتقل إلى الماضي البسيط: I visited Japan in 2018. ولذلك تبدأ المحادثة كثيرًا بـ Have you ever ثم تكمل بالماضي."
+  ],
+  "forms": [
+   {
+    "form": "have / has + التصريف الثالث",
+    "when": "I've eaten, she's eaten"
+   },
+   {
+    "form": "Have you ever…?",
+    "when": "هل سبق أن…؟"
+   },
+   {
+    "form": "I've never…",
+    "when": "لم يسبق لي أن…"
+   },
+   {
+    "form": "been to / gone to",
+    "when": "زار وعاد / ذهب ولم يعد بعد"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Have you ever ridden a camel?",
+    "ar": "هل سبق أن ركبت جملًا؟"
+   },
+   {
+    "en": "I've never seen snow.",
+    "ar": "لم أرَ الثلج قط."
+   },
+   {
+    "en": "She's written three novels.",
+    "ar": "كتبت ثلاث روايات."
+   },
+   {
+    "en": "We've been to Morocco twice.",
+    "ar": "زرنا المغرب مرتين."
+   },
+   {
+    "en": "He's gone to the bank. He'll be back soon.",
+    "ar": "ذهب إلى البنك وسيعود قريبًا."
+   },
+   {
+    "en": "It's the strangest story I've ever heard.",
+    "ar": "إنها أغرب قصة سمعتها."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have visited Paris last year.",
+    "right": "I visited Paris last year.",
+    "whyAr": "مع وقت محدد نستعمل الماضي البسيط."
+   },
+   {
+    "wrong": "Did you ever been to India?",
+    "right": "Have you ever been to India?",
+    "whyAr": "تجربة الحياة بـ have."
+   },
+   {
+    "wrong": "I have saw this movie.",
+    "right": "I have seen this movie.",
+    "whyAr": "بعد have نحتاج إلى التصريف الثالث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Where's Dad?\" \"He's ____ to the mosque. He'll be home at eight.\"",
+    "choices": [
+     "gone",
+     "been",
+     "went"
+    ],
+    "answer": "gone",
+    "why": "ذهب ولم يعد بعد."
+   },
+   {
+    "q": "Which sentence needs the past simple?",
+    "choices": [
+     "I ____ him in 2015. (meet)",
+     "I ____ him many times. (meet)",
+     "I ____ him before. (meet)"
+    ],
+    "answer": "I ____ him in 2015. (meet)",
+    "why": "سنة محددة."
+   },
+   {
+    "q": "She has never ____ a car.",
+    "choices": [
+     "driven",
+     "drove",
+     "drive"
+    ],
+    "answer": "driven",
+    "why": "التصريف الثالث."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل سبق أن أكلت السوشي؟",
+    "given": "",
+    "answers": [
+     "Have you ever eaten sushi?",
+     "Have you ever had sushi?",
+     "Have you ever tried sushi?"
+    ],
+    "why": "سؤال عن تجربة."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ never",
+    "given": "This is my first flight.",
+    "answers": [
+     "I've never flown before.",
+     "I have never flown before.",
+     "I've never flown.",
+     "I've never been on a plane before."
+    ],
+    "why": "كلمة never مع have."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I have lost my keys yesterday.",
+    "answers": [
+     "I lost my keys yesterday."
+    ],
+    "why": "كلمة yesterday وقت محدد."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب التصريف الثالث من break",
+    "given": "He has ____ his arm twice.",
+    "answers": [
+     "broken"
+    ],
+    "why": "broke ثم broken."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: زرنا إسطنبول ثلاث مرات.",
+    "given": "",
+    "answers": [
+     "We've been to Istanbul three times.",
+     "We have been to Istanbul three times.",
+     "We've visited Istanbul three times.",
+     "We have visited Istanbul three times."
+    ],
+    "why": "لم نذكر متى."
+   },
+   {
+    "kind": "re",
+    "ask": "أكملها بمعنى الجملة الأولى وابدأ بـ It's the best",
+    "given": "I've never drunk better coffee.",
+    "answers": [
+     "It's the best coffee I've ever drunk.",
+     "It's the best coffee I have ever drunk.",
+     "It's the best coffee I've ever had."
+    ],
+    "why": "تفضيل مع ever."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: Have you ever been to London? قل لا، لم أزرها قط",
+    "given": "",
+    "answers": [
+     "No, I haven't.",
+     "No, never.",
+     "No, I've never been to London.",
+     "No, I've never been there.",
+     "No, I have never been there."
+    ],
+    "why": "الجواب القصير بـ haven't."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She has went home.",
+    "answers": [
+     "She has gone home.",
+     "She went home."
+    ],
+    "why": "بعد has التصريف الثالث gone."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Have you ____ met a famous person?",
+    "answers": [
+     "ever"
+    ],
+    "why": "كلمة السؤال عن التجربة."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر in 2010 إلى before وما يلزم",
+    "given": "I read this book in 2010.",
+    "answers": [
+     "I've read this book before.",
+     "I have read this book before."
+    ],
+    "why": "ذهب الوقت المحدد فجاء المضارع التام."
+   }
+  ],
+  "later": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أكسر عظمًا قط.",
+    "given": "",
+    "answers": [
+     "I've never broken a bone.",
+     "I have never broken a bone."
+    ],
+    "why": "تجربة لم تحدث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Have you ever drove a truck?",
+    "answers": [
+     "Have you ever driven a truck?"
+    ],
+    "why": "التصريف الثالث driven."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: been أو gone",
+    "given": "I've ____ to Rome. The food was wonderful.",
+    "answers": [
+     "been"
+    ],
+    "why": "زار وعاد."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر before إلى last week وما يلزم",
+    "given": "We've met before.",
+    "answers": [
+     "We met last week."
+    ],
+    "why": "وقت محدد."
+   }
+  ]
+ },
+ "log": []
+}

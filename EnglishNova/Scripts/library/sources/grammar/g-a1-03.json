@@ -1,0 +1,239 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "One and many",
+  "titleAr": "المفرد والجمع",
+  "explain": [
+   "أغلب الأسماء تأخذ s في الجمع: book, books. وبعد s وsh وch وx نضيف es ونسمع مقطعًا جديدًا: box, boxes.",
+   "بعض الكلمات الشائعة شاذة، واحفظها كما هي: man, men / woman, women / child, children / foot, feet. ولا يوجد مثنى: اثنان جمع مثل غيرهما."
+  ],
+  "forms": [
+   {
+    "form": "+ s",
+    "when": "car, cars"
+   },
+   {
+    "form": "+ es",
+    "when": "bus, buses / dish, dishes"
+   },
+   {
+    "form": "y → ies",
+    "when": "بعد حرف ساكن: city, cities"
+   },
+   {
+    "form": "جمع شاذ",
+    "when": "person, people / tooth, teeth"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I have two brothers.",
+    "ar": "عندي أخوان."
+   },
+   {
+    "en": "The buses are full.",
+    "ar": "الحافلات ممتلئة."
+   },
+   {
+    "en": "Four children live here.",
+    "ar": "يعيش هنا أربعة أطفال."
+   },
+   {
+    "en": "My feet hurt.",
+    "ar": "قدماي تؤلمانني."
+   },
+   {
+    "en": "These cities are old.",
+    "ar": "هذه المدن قديمة."
+   },
+   {
+    "en": "People are kind here.",
+    "ar": "الناس لطفاء هنا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have two brother.",
+    "right": "I have two brothers.",
+    "whyAr": "بعد أي عدد أكبر من واحد يأتي الجمع."
+   },
+   {
+    "wrong": "There are three womans.",
+    "right": "There are three women.",
+    "whyAr": "جمع woman شاذ."
+   },
+   {
+    "wrong": "The peoples are friendly.",
+    "right": "The people are friendly.",
+    "whyAr": "كلمة people جمع أصلًا، فلا تأخذ s بمعنى «الناس»."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Wash the ____, please.",
+    "choices": [
+     "dishes",
+     "dishs",
+     "dish's"
+    ],
+    "answer": "dishes",
+    "why": "بعد sh نضيف es."
+   },
+   {
+    "q": "How many ____ are in your class?",
+    "choices": [
+     "children",
+     "childs",
+     "childrens"
+    ],
+    "answer": "children",
+    "why": "الجمع شاذ ولا يأخذ s."
+   },
+   {
+    "q": "Which pair is right?",
+    "choices": [
+     "one city, two cities",
+     "one city, two citys",
+     "one cities, two city"
+    ],
+    "answer": "one city, two cities",
+    "why": "تتحول y إلى ies بعد حرف ساكن."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: عندي قطتان.",
+    "given": "",
+    "answers": [
+     "I have two cats.",
+     "I've got two cats."
+    ],
+    "why": "لا مثنى في الإنجليزية."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب جمع tooth",
+    "given": "Brush your ____ twice a day.",
+    "answers": [
+     "teeth"
+    ],
+    "why": "جمع شاذ يتغير فيه وسط الكلمة."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر a إلى three وما يلزم",
+    "given": "I see a man at the door.",
+    "answers": [
+     "I see three men at the door."
+    ],
+    "why": "جمع man هو men."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We need five box.",
+    "answers": [
+     "We need five boxes."
+    ],
+    "why": "بعد x نضيف es."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: السيارات غالية.",
+    "given": "",
+    "answers": [
+     "Cars are expensive.",
+     "The cars are expensive."
+    ],
+    "why": "الاسم الجمع يأخذ are."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر one إلى ten وما يلزم",
+    "given": "One person is in the room.",
+    "answers": [
+     "Ten people are in the room."
+    ],
+    "why": "يتغير الفعل مع الجمع أيضًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The childrens are asleep.",
+    "answers": [
+     "The children are asleep."
+    ],
+    "why": "لا نضيف s إلى جمع شاذ."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب جمع baby",
+    "given": "Both ____ are awake now.",
+    "answers": [
+     "babies"
+    ],
+    "why": "تتحول y إلى ies."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحتاج إلى ساعتين.",
+    "given": "",
+    "answers": [
+     "I need two hours."
+    ],
+    "why": "ساعتان جمع عادي بعد two."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك البائع: How many tickets? اطلب أربع تذاكر بأدب",
+    "given": "",
+    "answers": [
+     "Four tickets, please.",
+     "Four, please."
+    ],
+    "why": "بعد four يأتي الجمع."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She has two watch.",
+    "answers": [
+     "She has two watches."
+    ],
+    "why": "بعد ch نضيف es."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر a إلى six وما يلزم",
+    "given": "There is a woman in the office.",
+    "answers": [
+     "There are six women in the office."
+    ],
+    "why": "يتغير الفعل والاسم معًا."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب جمع country",
+    "given": "He speaks about many ____.",
+    "answers": [
+     "countries"
+    ],
+    "why": "تتحول y إلى ies."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الناس هنا.",
+    "given": "",
+    "answers": [
+     "The people are here.",
+     "People are here."
+    ],
+    "why": "كلمة people تأخذ are."
+   }
+  ]
+ },
+ "log": []
+}

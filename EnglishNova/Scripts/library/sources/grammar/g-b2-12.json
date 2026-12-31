@@ -1,0 +1,248 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Advise, suggest, accuse, deny",
+  "titleAr": "نقل الكلام بأفعال دقيقة",
+  "explain": [
+   "بدل said استعمل فعلًا يحمل المعنى: admitted اعترف، denied أنكر، refused رفض، warned حذّر. جملة واحدة تغني عن شرح طويل.",
+   "لكل فعل تركيبه: suggest وadmit وdeny مع ing، وrefuse وoffer وpromise مع to، وadvise وwarn وremind مع شخص ثم to، وaccuse someone of ing."
+  ],
+  "forms": [
+   {
+    "form": "suggest / admit / deny + ing",
+    "when": "اقترح، اعترف، أنكر"
+   },
+   {
+    "form": "offer / refuse / agree + to",
+    "when": "عرض، رفض، وافق"
+   },
+   {
+    "form": "advise / warn / remind + شخص + to",
+    "when": "نصح، حذّر، ذكّر"
+   },
+   {
+    "form": "accuse of / apologize for / insist on + ing",
+    "when": "حرف جر ثم ing"
+   }
+  ],
+  "examples": [
+   {
+    "en": "He denied taking the money.",
+    "ar": "أنكر أنه أخذ المال."
+   },
+   {
+    "en": "She offered to drive us home.",
+    "ar": "عرضت أن توصلنا."
+   },
+   {
+    "en": "They warned us not to swim there.",
+    "ar": "حذرونا من السباحة هناك."
+   },
+   {
+    "en": "I suggested meeting earlier.",
+    "ar": "اقترحت أن نلتقي أبكر."
+   },
+   {
+    "en": "He apologized for shouting.",
+    "ar": "اعتذر عن صراخه."
+   },
+   {
+    "en": "She insisted on paying.",
+    "ar": "أصرّت على الدفع."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He suggested me to go.",
+    "right": "He suggested that I go.",
+    "whyAr": "suggest لا تأخذ شخصًا مباشرة."
+   },
+   {
+    "wrong": "She denied to break it.",
+    "right": "She denied breaking it.",
+    "whyAr": "deny مع ing."
+   },
+   {
+    "wrong": "They accused him to lie.",
+    "right": "They accused him of lying.",
+    "whyAr": "accuse تأخذ of ثم ing."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Don't forget your appointment.\" → She ____ me to go to my appointment.",
+    "choices": [
+     "reminded",
+     "suggested",
+     "remembered"
+    ],
+    "answer": "reminded",
+    "why": "تذكير شخص."
+   },
+   {
+    "q": "\"I won't sign it.\" → He ____ to sign it.",
+    "choices": [
+     "refused",
+     "denied",
+     "avoided"
+    ],
+    "answer": "refused",
+    "why": "الرفض مع to."
+   },
+   {
+    "q": "He admitted ____ the window.",
+    "choices": [
+     "breaking",
+     "to break",
+     "break"
+    ],
+    "answer": "breaking",
+    "why": "admit مع ing."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل offered",
+    "given": "\"I'll carry your bags,\" he said.",
+    "answers": [
+     "He offered to carry my bags."
+    ],
+    "why": "عرض مع to."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل denied",
+    "given": "\"I didn't copy the answers,\" she said.",
+    "answers": [
+     "She denied copying the answers.",
+     "She denied having copied the answers.",
+     "She denied that she had copied the answers."
+    ],
+    "why": "deny مع ing."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل suggested",
+    "given": "\"Let's take a break,\" he said.",
+    "answers": [
+     "He suggested taking a break.",
+     "He suggested that we take a break.",
+     "He suggested we take a break."
+    ],
+    "why": "suggest مع ing أو جملة."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل warned",
+    "given": "\"Don't open that email,\" she told me.",
+    "answers": [
+     "She warned me not to open that email.",
+     "She warned me not to open the email.",
+     "She warned me against opening that email."
+    ],
+    "why": "تحذير بـ not to."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل apologized",
+    "given": "\"I'm sorry I'm late,\" he said.",
+    "answers": [
+     "He apologized for being late."
+    ],
+    "why": "for مع ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The lawyer advised to me to wait.",
+    "answers": [
+     "The lawyer advised me to wait."
+    ],
+    "why": "شخص مباشرة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She insisted to walk.",
+    "answers": [
+     "She insisted on walking."
+    ],
+    "why": "insist تأخذ on ثم ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة steal",
+    "given": "They accused her of ____ a bracelet.",
+    "answers": [
+     "stealing"
+    ],
+    "why": "بعد of ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: رفض أن يخبرني الحقيقة.",
+    "given": "",
+    "answers": [
+     "He refused to tell me the truth."
+    ],
+    "why": "refuse مع to."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل reminded",
+    "given": "\"Remember to lock the gate,\" my father said to me.",
+    "answers": [
+     "My father reminded me to lock the gate."
+    ],
+    "why": "شخص ثم to."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل admitted",
+    "given": "\"Yes, I broke your cup,\" he said.",
+    "answers": [
+     "He admitted breaking my cup.",
+     "He admitted that he had broken my cup.",
+     "He admitted he had broken my cup.",
+     "He admitted having broken my cup."
+    ],
+    "why": "admit مع ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My doctor suggested me a new diet.",
+    "answers": [
+     "My doctor suggested a new diet to me.",
+     "My doctor suggested a new diet."
+    ],
+    "why": "الشخص بعد to."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها بفعل promised",
+    "given": "\"I'll never do it again,\" she said.",
+    "answers": [
+     "She promised never to do it again.",
+     "She promised to never do it again.",
+     "She promised not to do it again.",
+     "She promised she would never do it again."
+    ],
+    "why": "promise مع to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة invite",
+    "given": "She apologized for not ____ us.",
+    "answers": [
+     "inviting"
+    ],
+    "why": "not قبل ing."
+   }
+  ]
+ },
+ "log": []
+}

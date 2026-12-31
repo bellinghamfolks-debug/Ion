@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Owning a mistake at work",
+  "titleAr": "الاعتراف بالخطأ في العمل",
+  "goalAr": "تعتذر وتصلح دون أعذار",
+  "plan": [
+   "ما الخطأ، في أول سطر",
+   "الصحيح",
+   "ماذا فعلت كي لا يتكرر",
+   "لا تطل الاعتذار"
+  ],
+  "phrases": [
+   {
+    "en": "There was a mistake in",
+    "ar": "كان هناك خطأ في"
+   },
+   {
+    "en": "The correct",
+    "ar": "الصحيح"
+   },
+   {
+    "en": "I apologize for",
+    "ar": "أعتذر عن"
+   },
+   {
+    "en": "To make sure",
+    "ar": "لكي أتأكد"
+   }
+  ],
+  "good": [
+   "Dear Mr. Lindqvist,",
+   "There was a mistake in the price list I sent you this morning. The figures on page two were last year's. The correct list is attached, and the three prices that have changed are marked in the first column.",
+   "I apologize for the confusion. If you have already used the old figures in an offer to your own customer, please tell me, and we will honor them for that order.",
+   "To make sure this doesn't happen again, I have deleted the old file from our shared folder.",
+   "Kind regards,",
+   "Tarek Mansour"
+  ],
+  "weak": [
+   "Dear Mr. Lindqvist, I am so so sorry, I am really very sorry about the file. We were very busy and the computer was slow and my colleague gave me the wrong file. Please forgive me. It will not happen again I promise."
+  ],
+  "differences": [
+   "بعد الضعيف لا يعرف العميل ما الخطأ ولا ما السعر الصحيح.",
+   "الانشغال والحاسوب والزميل أعذار. الجيد لا يذكر أيًا منها.",
+   "أهم جملة في الجيد: «we will honor them for that order». تصلح الضرر قبل أن يطلب العميل."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "احذف العذر",
+    "given": "I sent the wrong date because my colleague was talking to me.",
+    "answers": [
+     "I sent the wrong date."
+    ],
+    "why": "الاعتراف وحده أقوى."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I apologize about to be late.",
+    "answers": [
+     "I apologize for being late."
+    ],
+    "why": "apologize for ثم ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: القائمة الصحيحة مرفقة.",
+    "given": "",
+    "answers": [
+     "The correct list is attached."
+    ],
+    "why": "المرفق: is attached."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "To make ____ it doesn't happen again, I've added a reminder.",
+    "answers": [
+     "sure",
+     "certain"
+    ],
+    "why": "خطوة للمنع."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بهدوء مرة واحدة",
+    "given": "I'm so so sorry, I'm really very sorry for the delay!",
+    "answers": [
+     "I'm sorry for the delay.",
+     "I apologize for the delay.",
+     "I am sorry for the delay."
+    ],
+    "why": "مرة واحدة تكفي."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 60-150",
+    "ar": "من 60 إلى 150 كلمة"
+   },
+   {
+    "test": "has mistake / error / wrong / incorrect",
+    "ar": "سميت الخطأ"
+   },
+   {
+    "test": "has apologize / sorry",
+    "ar": "اعتذار واحد"
+   },
+   {
+    "test": "has correct / attached",
+    "ar": "الصحيح موجود"
+   },
+   {
+    "test": "none busy / colleague / forgive me / promise",
+    "ar": "لا أعذار ولا توسل"
+   }
+  ],
+  "task": "أرسلت ملفًا فيه أسعار خاطئة إلى عميل. اكتب له رسالة."
+ },
+ "log": []
+}

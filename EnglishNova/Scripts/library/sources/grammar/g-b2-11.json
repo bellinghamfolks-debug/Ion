@@ -1,0 +1,238 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Having finished, seen from above: participle clauses",
+  "titleAr": "اختصار الجملة: ing والتصريف الثالث",
+  "explain": [
+   "إذا كان الفاعل واحدًا في الجملتين أمكن اختصار الأولى: Because she felt tired, she… → Feeling tired, she… هذا الأسلوب كتابي أكثر منه محادثة.",
+   "ing للمعنى المبني للمعلوم، والتصريف الثالث للمبني للمجهول، وhaving مع التصريف الثالث لما وقع أولًا. الفاعل بعد الفاصلة يجب أن يكون هو صاحب الفعل الأول."
+  ],
+  "forms": [
+   {
+    "form": "ing…, + جملة",
+    "when": "معلوم: Walking home, I…"
+   },
+   {
+    "form": "ت3…, + جملة",
+    "when": "مجهول: Built in 1900, the house…"
+   },
+   {
+    "form": "Having + ت3, + جملة",
+    "when": "حدث سابق"
+   },
+   {
+    "form": "the man sitting…, the car parked…",
+    "when": "اختصار الموصول"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Not knowing what to say, he smiled.",
+    "ar": "لم يعرف ماذا يقول فابتسم."
+   },
+   {
+    "en": "Having missed the last bus, we walked.",
+    "ar": "فاتتنا آخر حافلة فمشينا."
+   },
+   {
+    "en": "Written in simple English, the book is easy to follow.",
+    "ar": "الكتاب مكتوب بإنجليزية بسيطة فيسهل فهمه."
+   },
+   {
+    "en": "The girl waiting outside is my niece.",
+    "ar": "البنت المنتظرة في الخارج ابنة أختي."
+   },
+   {
+    "en": "Anyone caught smoking will be fined.",
+    "ar": "كل من يُضبط مدخنًا سيُغرَّم."
+   },
+   {
+    "en": "He left the room, slamming the door.",
+    "ar": "غادر الغرفة وهو يصفق الباب."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Walking to school, the rain started.",
+    "right": "Walking to school, I got caught in the rain.",
+    "whyAr": "المطر لا يمشي إلى المدرسة. فاعل walking هو I."
+   },
+   {
+    "wrong": "Having ate, we left.",
+    "right": "Having eaten, we left.",
+    "whyAr": "التصريف الثالث."
+   },
+   {
+    "wrong": "The man stands there is my uncle.",
+    "right": "The man standing there is my uncle.",
+    "whyAr": "الاختصار بـ ing."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ by the noise, the cat hid under the bed.",
+    "choices": [
+     "Frightened",
+     "Frightening",
+     "Having frightened"
+    ],
+    "answer": "Frightened",
+    "why": "القطة هي التي خافت."
+   },
+   {
+    "q": "____ the letter twice, she still didn't understand it.",
+    "choices": [
+     "Having read",
+     "Reading",
+     "Been read"
+    ],
+    "answer": "Having read",
+    "why": "القراءة سبقت."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "choices": [
+     "Opening the door, I heard a scream.",
+     "Opening the door, a scream was heard.",
+     "Opening the door, there was a scream."
+    ],
+    "answer": "Opening the door, I heard a scream.",
+    "why": "فاعل الفتح هو I."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الأولى بـ ing",
+    "given": "Because I didn't want to wake her, I took off my shoes.",
+    "answers": [
+     "Not wanting to wake her, I took off my shoes."
+    ],
+    "why": "النفي قبل ing."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصرها بـ Having",
+    "given": "After he had locked the door, he went to bed.",
+    "answers": [
+     "Having locked the door, he went to bed."
+    ],
+    "why": "حدث سابق."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الموصولة",
+    "given": "The people who live upstairs are very quiet.",
+    "answers": [
+     "The people living upstairs are very quiet."
+    ],
+    "why": "who live تصبح living."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الموصولة",
+    "given": "The windows that were broken in the storm have been replaced.",
+    "answers": [
+     "The windows broken in the storm have been replaced."
+    ],
+    "why": "that were تختفي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة: من الذي يقرأ؟",
+    "given": "Reading in bed, the phone rang.",
+    "answers": [
+     "Reading in bed, I heard the phone ring.",
+     "While I was reading in bed, the phone rang.",
+     "I was reading in bed when the phone rang."
+    ],
+    "why": "الهاتف لا يقرأ."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة surround",
+    "given": "____ by mountains, the village gets little sun.",
+    "answers": [
+     "Surrounded"
+    ],
+    "why": "مبني للمجهول."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الأولى بـ ing",
+    "given": "Because he was a doctor, he knew what to do.",
+    "answers": [
+     "Being a doctor, he knew what to do."
+    ],
+    "why": "was تصبح being."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Having lose his job, he moved back home.",
+    "answers": [
+     "Having lost his job, he moved back home."
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة carry",
+    "given": "A woman ____ two suitcases asked me the time.",
+    "answers": [
+     "carrying"
+    ],
+    "why": "معلوم."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ ing في الآخر",
+    "given": "She walked away. She was laughing.",
+    "answers": [
+     "She walked away laughing.",
+     "She walked away, laughing."
+    ],
+    "why": "حدثان متزامنان."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اختصرها بـ Having",
+    "given": "After we had eaten, we went for a walk.",
+    "answers": [
+     "Having eaten, we went for a walk."
+    ],
+    "why": "حدث سابق."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجملة الموصولة",
+    "given": "The boy who is sitting by the door is my son.",
+    "answers": [
+     "The boy sitting by the door is my son."
+    ],
+    "why": "who is تختفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة make",
+    "given": "Bags ____ by hand cost more.",
+    "answers": [
+     "made"
+    ],
+    "why": "مبني للمجهول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The car parking outside your door is mine.",
+    "answers": [
+     "The car parked outside your door is mine."
+    ],
+    "why": "غيرها أوقفها، فالتصريف الثالث."
+   }
+  ]
+ },
+ "log": []
+}

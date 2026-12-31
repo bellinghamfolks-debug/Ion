@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Congratulations and sympathy",
+  "titleAr": "تهنئة ومواساة",
+  "goalAr": "تكتب في المناسبات بكلمات صادقة",
+  "plan": [
+   "التهنئة أولًا",
+   "تفصيل يدل على أنك تعرف قصتها",
+   "أمنية أو نكتة لطيفة"
+  ],
+  "phrases": [
+   {
+    "en": "Congratulations on",
+    "ar": "مبارك لك"
+   },
+   {
+    "en": "I know how",
+    "ar": "أعرف كم"
+   },
+   {
+    "en": "You deserve",
+    "ar": "تستحقين"
+   },
+   {
+    "en": "Good luck with",
+    "ar": "حظًا موفقًا في"
+   }
+  ],
+  "good": [
+   "Dear Aya, congratulations on passing your driving test! I know how much you practiced, even in the rain, and I remember how you felt after the second time. You didn't give up, and you deserve this. Good luck with the traffic on Airport Road. If you ever need someone to sit next to you and stay calm, call me. Love, Reem"
+  ],
+  "weak": [
+   "Congratulations. I am happy for you. I wish you success in your life. Good luck. Best wishes."
+  ],
+  "differences": [
+   "الضعيف يصلح لأي شخص وأي مناسبة، فيبدو منسوخًا.",
+   "ذكر التدريب في المطر يثبت أن الكاتبة كانت منتبهة.",
+   "congratulations تُكتب دائمًا بحرف s، وبعدها on."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Congratulation for your new job!",
+    "answers": [
+     "Congratulations on your new job!"
+    ],
+    "why": "جمع مع on."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة finish",
+    "given": "Congratulations on ____ your degree!",
+    "answers": [
+     "finishing"
+    ],
+    "why": "بعد on ing."
+   },
+   {
+    "kind": "say",
+    "ask": "توفيت جدة صديقك. قل جملتين تواسيه بهما",
+    "given": "",
+    "answers": [
+     "I'm so sorry for your loss. I'm here if you need anything.",
+     "I'm sorry for your loss. I'm here if you need anything.",
+     "I'm so sorry for your loss. I'm here if you need me.",
+     "I'm very sorry for your loss. Call me if you need anything.",
+     "I'm so sorry about your grandmother. I'm here if you need anything."
+    ],
+    "why": "قصيرة وصادقة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: تستحق هذا.",
+    "given": "",
+    "answers": [
+     "You deserve it.",
+     "You deserve this."
+    ],
+    "why": "تهنئة قوية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها شخصية بذكر السهر",
+    "given": "Congratulations on your exam!",
+    "answers": [
+     "Congratulations on your exam! I know how late you stayed up.",
+     "Congratulations on your exam! I know how many nights you stayed up.",
+     "Congratulations on your exam! I know you stayed up late every night."
+    ],
+    "why": "تفصيل يخص هذا الشخص."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 35-110",
+    "ar": "من 35 إلى 110 كلمات"
+   },
+   {
+    "test": "has congratulations on / congratulations",
+    "ar": "فيها تهنئة"
+   },
+   {
+    "test": "has i know / i remember / i saw",
+    "ar": "فيها تفصيل شخصي"
+   },
+   {
+    "test": "none in your life",
+    "ar": "لا عبارات منسوخة"
+   },
+   {
+    "test": "self",
+    "ar": "لا تصلح الرسالة لشخص آخر"
+   }
+  ],
+  "task": "زميلتك نجحت في امتحان القيادة بعد أن رسبت مرتين. هنئها."
+ },
+ "log": []
+}

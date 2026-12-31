@@ -1,0 +1,128 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The executive summary",
+  "titleAr": "الملخص التنفيذي",
+  "goalAr": "تكتب صفحة تغني صاحب القرار عن التقرير",
+  "plan": [
+   "القرار المطلوب أولًا",
+   "السبب في ثلاثة أرقام على الأكثر",
+   "المخاطرة وكيف تُحتوى",
+   "ما يحدث إذا لم يُتخذ القرار"
+  ],
+  "phrases": [
+   {
+    "en": "We recommend",
+    "ar": "نوصي بـ"
+   },
+   {
+    "en": "The decision is needed by",
+    "ar": "يلزم القرار قبل"
+   },
+   {
+    "en": "The main risk",
+    "ar": "الخطر الأساسي"
+   },
+   {
+    "en": "If we do nothing",
+    "ar": "إذا لم نفعل شيئًا"
+   }
+  ],
+  "good": [
+   "We recommend moving the warehouse from Dock Road to the Eastgate site in February. The decision is needed by 15 October, when the owner's offer expires.",
+   "Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. The move would therefore pay for itself within the first year.",
+   "The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the figures above.",
+   "If we do nothing, the Dock Road lease renews automatically for five years.",
+   "Full costs are in section 4, and the four sites we rejected are described in section 6."
+  ],
+  "weak": [
+   "This report talks about the warehouse. First, it gives an introduction about the history of the company. Then it discusses the locations. After that it presents the costs. Finally there is a conclusion. The topic is very important and there are many factors that must be considered."
+  ],
+  "differences": [
+   "الضعيف يصف التقرير، والجيد يغني عنه.",
+   "القرار وموعده في السطرين الأولين، فلو توقفت المديرة هناك لعرفت ما يلزم.",
+   "كل رقم في الجيد يقارَن بغيره، فله معنى.",
+   "ثمن عدم القرار مكتوب صراحة: خمس سنوات."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حوّل وصف التقرير إلى نتيجته: تكلفة الموقع الجديد أقل بالعُشر",
+    "given": "This section discusses the cost of the new site.",
+    "answers": [
+     "The new site costs ten percent less.",
+     "The new site would cost ten percent less.",
+     "The new site is ten percent cheaper.",
+     "The new site would be ten percent cheaper.",
+     "The new site costs 10 percent less."
+    ],
+    "why": "النتيجة لا الموضوع."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ If we do nothing",
+    "given": "Our license will end in June.",
+    "answers": [
+     "If we do nothing, our license will end in June.",
+     "If we do nothing, our license will expire in June."
+    ],
+    "why": "ثمن الانتظار."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The decision is needed until Friday.",
+    "answers": [
+     "The decision is needed by Friday."
+    ],
+    "why": "by لآخر موعد."
+   },
+   {
+    "kind": "re",
+    "ask": "أعطِ الرقم معنى بالمقارنة: كنا ندفع 40,000",
+    "given": "The rent is 50,000.",
+    "answers": [
+     "The rent is 50,000, which is 10,000 more than we pay now.",
+     "The rent is 50,000, 10,000 more than we pay now.",
+     "The rent is 50,000, which is 10,000 more than before.",
+     "The rent is 50,000, up from 40,000.",
+     "The rent is 50,000, compared with 40,000 now."
+    ],
+    "why": "رقم بلا مقارنة لا يقول شيئًا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The move would pay ____ itself in a year.",
+    "answers": [
+     "for"
+    ],
+    "why": "يغطي تكلفته: pay for itself."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 120-260",
+    "ar": "من 120 إلى 260 كلمة"
+   },
+   {
+    "test": "has recommend / propose",
+    "ar": "التوصية في البداية"
+   },
+   {
+    "test": "has risk / risks",
+    "ar": "ذكرت الخطر"
+   },
+   {
+    "test": "has if we do nothing / otherwise / without",
+    "ar": "ثمن عدم القرار"
+   },
+   {
+    "test": "none this report / introduction / many factors / very important",
+    "ar": "لا وصف للتقرير"
+   }
+  ],
+  "task": "لديك تقرير من ثلاثين صفحة عن نقل مخزن الشركة. اكتب ملخصه لمديرة ستقرأ هذه الصفحة وحدها."
+ },
+ "log": []
+}

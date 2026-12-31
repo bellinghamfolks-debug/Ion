@@ -1,0 +1,257 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "If I had: imagined conditions",
+  "titleAr": "الشرط المتخيل",
+  "explain": [
+   "لتتخيل شيئًا غير حقيقي الآن ضع بعد if فعلًا ماضيًا، وفي النتيجة would. الماضي هنا يعني «البعد عن الواقع» لا الزمن.",
+   "مع be نستعمل were لكل الأشخاص في الأسلوب المعتنى به: If I were you. وهذه أشهر جملة للنصيحة."
+  ],
+  "forms": [
+   {
+    "form": "If + ماضٍ، would + فعل",
+    "when": "خيال في الحاضر"
+   },
+   {
+    "form": "If I were you, I'd…",
+    "when": "نصيحة"
+   },
+   {
+    "form": "could / might بدل would",
+    "when": "قدرة أو احتمال"
+   },
+   {
+    "form": "What would you do if…?",
+    "when": "سؤال"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If I had more time, I'd learn Turkish.",
+    "ar": "لو كان عندي وقت أكثر لتعلمت التركية."
+   },
+   {
+    "en": "If I were you, I'd say nothing.",
+    "ar": "لو كنت مكانك لما قلت شيئًا."
+   },
+   {
+    "en": "What would you do if you lost your phone?",
+    "ar": "ماذا كنت ستفعل لو فقدت هاتفك؟"
+   },
+   {
+    "en": "We could go if you had a car.",
+    "ar": "كان بإمكاننا الذهاب لو كانت عندك سيارة."
+   },
+   {
+    "en": "She wouldn't say that if it weren't true.",
+    "ar": "ما كانت لتقول ذلك لو لم يكن صحيحًا."
+   },
+   {
+    "en": "If they paid more, more people would apply.",
+    "ar": "لو دفعوا أكثر لتقدم عدد أكبر."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I would be rich, I would travel.",
+    "right": "If I were rich, I would travel.",
+    "whyAr": "لا would بعد if."
+   },
+   {
+    "wrong": "If I have wings, I would fly.",
+    "right": "If I had wings, I would fly.",
+    "whyAr": "الخيال يحتاج إلى صيغة الماضي."
+   },
+   {
+    "wrong": "If I were you, I will wait.",
+    "right": "If I were you, I would wait.",
+    "whyAr": "النتيجة would."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If we ____ closer to the city, I'd walk to work.",
+    "choices": [
+     "lived",
+     "live",
+     "would live"
+    ],
+    "answer": "lived",
+    "why": "خيال في الحاضر."
+   },
+   {
+    "q": "\"If I won the prize, …\" The speaker thinks winning is ____.",
+    "choices": [
+     "unlikely",
+     "certain",
+     "already done"
+    ],
+    "answer": "unlikely",
+    "why": "الصيغة تدل على البعد."
+   },
+   {
+    "q": "I'd help you if I ____ the answer.",
+    "choices": [
+     "knew",
+     "know",
+     "have known"
+    ],
+    "answer": "knew",
+    "why": "صيغة الماضي بعد if."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If I",
+    "given": "I don't have a car, so I don't drive to work.",
+    "answers": [
+     "If I had a car, I'd drive to work.",
+     "If I had a car, I would drive to work."
+    ],
+    "why": "خيال في الحاضر."
+   },
+   {
+    "kind": "say",
+    "ask": "يفكر صديقك في ترك عمله قبل أن يجد غيره. انصحه أن ينتظر وابدأ بـ If I were you",
+    "given": "",
+    "answers": [
+     "If I were you, I'd wait.",
+     "If I were you, I would wait.",
+     "If I were you, I'd wait until I found another job.",
+     "If I were you, I wouldn't quit yet."
+    ],
+    "why": "نصيحة لطيفة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا كنت ستفعل لو كنت مكاني؟",
+    "given": "",
+    "answers": [
+     "What would you do if you were me?",
+     "What would you do in my place?",
+     "If you were me, what would you do?"
+    ],
+    "why": "were مع كل الأشخاص."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If he would study, he would pass.",
+    "answers": [
+     "If he studied, he would pass.",
+     "If he studied, he'd pass."
+    ],
+    "why": "لا would بعد if."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة not be",
+    "given": "If it ____ so hot, we could walk.",
+    "answers": [
+     "weren't",
+     "wasn't"
+    ],
+    "why": "weren't أفصح، وwasn't شائعة في الكلام."
+   },
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If she",
+    "given": "She lives far away, so we don't see her often.",
+    "answers": [
+     "If she lived closer, we'd see her often.",
+     "If she lived nearby, we'd see her often.",
+     "If she didn't live far away, we'd see her often.",
+     "If she lived closer, we would see her more often.",
+     "If she lived closer, we'd see her more often.",
+     "If she didn't live so far away, we'd see her more often."
+    ],
+    "why": "نقلب الواقع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لو كان عندي مال كافٍ لاشتريت بيتًا. الكلام عن الآن",
+    "given": "",
+    "answers": [
+     "If I had enough money, I'd buy a house.",
+     "If I had enough money, I would buy a house.",
+     "I'd buy a house if I had enough money."
+    ],
+    "why": "خيال في الحاضر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I would call her if I have her number.",
+    "answers": [
+     "I would call her if I had her number.",
+     "I'd call her if I had her number."
+    ],
+    "why": "صيغة الماضي بعد if."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "If you ____ choose any country, where would you live?",
+    "answers": [
+     "could"
+    ],
+    "why": "قدرة متخيلة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If I am you, I'd take the job.",
+    "answers": [
+     "If I were you, I'd take the job."
+    ],
+    "why": "تعبير ثابت."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "تخيل العكس وابدأ بـ If I",
+    "given": "I'm tired, so I won't cook.",
+    "answers": [
+     "If I weren't tired, I'd cook.",
+     "If I weren't tired, I would cook.",
+     "If I wasn't tired, I'd cook.",
+     "If I were not tired, I would cook.",
+     "If I weren't so tired, I'd cook."
+    ],
+    "why": "نقلب الواقع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لو كنت مكانك لاعتذرت.",
+    "given": "",
+    "answers": [
+     "If I were you, I'd apologize.",
+     "If I were you, I would apologize.",
+     "If I were you, I'd say sorry."
+    ],
+    "why": "نصيحة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "What would you do if you will see a snake?",
+    "answers": [
+     "What would you do if you saw a snake?"
+    ],
+    "why": "صيغة الماضي بعد if."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة speak",
+    "given": "If I ____ Chinese, I'd apply for that job.",
+    "answers": [
+     "spoke"
+    ],
+    "why": "خيال."
+   }
+  ]
+ },
+ "log": []
+}

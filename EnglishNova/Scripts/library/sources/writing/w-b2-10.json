@@ -1,0 +1,126 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A difficult email",
+  "titleAr": "رسالة صعبة",
+  "goalAr": "ترفض أو تختلف وتبقي العلاقة",
+  "plan": [
+   "قدّر الطلب دون وعد كاذب",
+   "الرفض في جملة واضحة",
+   "السبب مرة واحدة",
+   "بديل حقيقي"
+  ],
+  "phrases": [
+   {
+    "en": "I appreciate your",
+    "ar": "أقدّر لك"
+   },
+   {
+    "en": "I'm not able to",
+    "ar": "لا أستطيع أن"
+   },
+   {
+    "en": "What I can do is",
+    "ar": "ما أستطيع فعله هو"
+   },
+   {
+    "en": "I hope this",
+    "ar": "أرجو أن"
+   }
+  ],
+  "good": [
+   "Hi Julian,",
+   "I appreciate your asking me directly instead of going around me. I've thought about it, and I'm not able to add your name to the report. The names on the cover tell people whom to call when something goes wrong, and it wouldn't be fair to you or to Mei, who worked on it for six weeks.",
+   "What I can do is thank you in the notes for the data you sent in May, because that did help. And the second part starts in October. If you'd like to take one chapter, tell me this week and I'll put you in the plan from the first day, name and all.",
+   "I hope this doesn't make Monday awkward. Coffee is on me.",
+   "Rana"
+  ],
+  "weak": [
+   "Hi Julian, sorry sorry, I really want to but maybe the manager will not agree and maybe there is no space on the cover. I will try but I don't promise. Let's see later. Sorry again."
+  ],
+  "differences": [
+   "الضعيف لم يرفض. سينتظر جوليان ثم يغضب مرتين.",
+   "اختراع سبب «no space on the cover» يُكشف بسهولة.",
+   "البديل في الجيد حقيقي وله موعد، لا مجاملة.",
+   "جملة الرفض واحدة وواضحة، ولا يتبعها sorry خمس مرات."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجعلها رفضًا واضحًا ومهذبًا، وابدأ بـ I'm not able to",
+    "given": "Maybe I can't come, I'll see, I don't know.",
+    "answers": [
+     "I'm not able to come.",
+     "I'm not able to come, but thank you for asking.",
+     "I'm not able to come, but thank you."
+    ],
+    "why": "وضوح مع لطف."
+   },
+   {
+    "kind": "re",
+    "ask": "قدم بديلًا بـ What I can do is",
+    "given": "I can't lend you the car. I can drive you there.",
+    "answers": [
+     "What I can do is drive you there."
+    ],
+    "why": "إبراز البديل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I appreciate if you could reply soon.",
+    "answers": [
+     "I'd appreciate it if you could reply soon.",
+     "I would appreciate it if you could reply soon."
+    ],
+    "why": "appreciate تحتاج إلى it قبل if."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أقدّر صراحتك.",
+    "given": "",
+    "answers": [
+     "I appreciate your honesty."
+    ],
+    "why": "افتتاح صادق."
+   },
+   {
+    "kind": "say",
+    "ask": "طلب منك جارك مالًا ولا تستطيع. ارفض في جملة واحدة واعرض مساعدة أخرى",
+    "given": "",
+    "answers": [
+     "I can't lend you money, but I can help you find work.",
+     "I'm not able to lend you money, but I can help you in another way.",
+     "I can't lend you money, but I can help you with something else.",
+     "I can't lend you any money, but I can bring you food.",
+     "I'm sorry, I can't lend you money, but I can help in another way."
+    ],
+    "why": "رفض وبديل."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-200",
+    "ar": "من 90 إلى 200 كلمة"
+   },
+   {
+    "test": "has i'm not able to / i can't / i cannot / i won't be able to",
+    "ar": "الرفض صريح"
+   },
+   {
+    "test": "has what i can do / instead / i can / i could",
+    "ar": "بديل"
+   },
+   {
+    "test": "none maybe / let's see / i will try",
+    "ar": "لا وعود معلقة"
+   },
+   {
+    "test": "self",
+    "ar": "لو قرأها بعد سنة لوجدها عادلة"
+   }
+  ],
+  "task": "طلب منك زميل أن تضع اسمه على مشروع لم يشارك فيه. ارفض كتابةً دون أن تخسره."
+ },
+ "log": []
+}

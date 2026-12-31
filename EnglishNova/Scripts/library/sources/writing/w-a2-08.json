@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "A review of a place",
+  "titleAr": "تقييم مكان",
+  "goalAr": "تكتب رأيًا مفيدًا فيه ما لك وما عليك",
+  "plan": [
+   "متى زرته ولماذا",
+   "شيء ممتاز مع مثال",
+   "شيء سيئ مع مثال",
+   "لمن يناسب"
+  ],
+  "phrases": [
+   {
+    "en": "I went there",
+    "ar": "ذهبت إلى هناك"
+   },
+   {
+    "en": "The best thing was",
+    "ar": "أفضل شيء كان"
+   },
+   {
+    "en": "However",
+    "ar": "لكن"
+   },
+   {
+    "en": "I recommend it",
+    "ar": "أنصح به"
+   }
+  ],
+  "good": [
+   "I went there on a Tuesday evening with my parents. The best thing was the staff: our waiter read the whole menu to my father without being asked and never rushed him. The lentil soup was excellent. However, the music near the door was so loud that we had to change tables. I recommend it for families, but ask for a table at the back."
+  ],
+  "weak": [
+   "Very good restaurant!!! Food is very good and staff is very good and price is good. I recommend it 100%."
+  ],
+  "differences": [
+   "very good ثلاث مرات لا تساعد من يريد أن يختار. موقف النادل يساعده.",
+   "ذكر عيب واحد يجعل المدح مصدَّقًا.",
+   "الخاتمة تعطي نصيحة عملية: table at the back."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The food was so good and the staff was so friendly that.",
+    "answers": [
+     "The food was so good, and the staff was so friendly.",
+     "The food was so good and the staff was so friendly."
+    ],
+    "why": "that تحتاج إلى نتيجة بعدها."
+   },
+   {
+    "kind": "re",
+    "ask": "افصل الجملتين بـ However",
+    "given": "The room was clean, but the bed was hard.",
+    "answers": [
+     "The room was clean. However, the bed was hard."
+    ],
+    "why": "نقطة ثم فاصلة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنصح به لمن يحب الهدوء.",
+    "given": "",
+    "answers": [
+     "I recommend it for people who like quiet.",
+     "I recommend it to people who like quiet.",
+     "I recommend it to anyone who likes quiet.",
+     "I recommend it for anyone who likes quiet."
+    ],
+    "why": "recommend شيئًا لشخص."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل good بنتيجة وابدأ بـ The soup was so",
+    "given": "The soup was good. I ordered it twice.",
+    "answers": [
+     "The soup was so good that I ordered it twice.",
+     "The soup was so good I ordered it twice."
+    ],
+    "why": "النتيجة تثبت المدح."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The only bad ____ was the noise.",
+    "answers": [
+     "thing",
+     "part"
+    ],
+    "why": "عيب واحد."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-120",
+    "ar": "من 40 إلى 120 كلمة"
+   },
+   {
+    "test": "has however / but",
+    "ar": "ذكرت عيبًا"
+   },
+   {
+    "test": "has recommend",
+    "ar": "قلت لمن تنصح به"
+   },
+   {
+    "test": "none very good",
+    "ar": "لا very good، بل أمثلة"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع القارئ أن يقرر بعد قراءته"
+   }
+  ],
+  "task": "اكتب تقييمًا لمقهى أو مطعم أو فندق زرته: ما أعجبك، وما لم يعجبك، ولمن تنصح به."
+ },
+ "log": []
+}

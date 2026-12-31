@@ -1,0 +1,125 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A proposal",
+  "titleAr": "مقترح",
+  "goalAr": "تطلب موافقة وميزانية في صفحة",
+  "plan": [
+   "الطلب في أول جملة",
+   "الفائدة بأرقام",
+   "المخاوف وكيف ستُعالج",
+   "تجربة محدودة وطريقة قياسها"
+  ],
+  "phrases": [
+   {
+    "en": "I propose that",
+    "ar": "أقترح أن"
+   },
+   {
+    "en": "The main benefit",
+    "ar": "الفائدة الأساسية"
+   },
+   {
+    "en": "You may be concerned that",
+    "ar": "قد يقلقك أن"
+   },
+   {
+    "en": "a three-month trial",
+    "ar": "تجربة لثلاثة أشهر"
+   }
+  ],
+  "good": [
+   "I propose that our team work from home on Mondays and Wednesdays, beginning with a three-month trial in September.",
+   "The main benefit would be quiet time. Our last survey showed that writing a single report takes four hours in the office, of which almost ninety minutes are lost to interruptions. The change would also free eleven desks, which the sales team has been asking for since spring.",
+   "You may be concerned that customers will wait longer. Calls would be sent to our laptops, and two people would remain in the office every day. If the average answer time rose above one minute, we would stop the trial that same week.",
+   "In December I would send you three figures: reports completed, answer time, and sick days. You could then decide on evidence rather than on my enthusiasm."
+  ],
+  "weak": [
+   "I think it would be great if we could work from home. Everyone wants this. It is more comfortable and we save time and petrol. Many companies do this now. Please think about it. Thank you."
+  ],
+  "differences": [
+   "comfortable وsave petrol فوائد للموظف. المديرة تسأل: ماذا يكسب العمل؟",
+   "الجيد يقول مخاوفها قبل أن تقولها، ويضع شرط الإيقاف بنفسه.",
+   "تجربة ثلاثة أشهر قرار صغير، والموافقة على القرار الصغير أسهل."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ I propose that",
+    "given": "Let's meet once a month.",
+    "answers": [
+     "I propose that we meet once a month."
+    ],
+    "why": "الفعل في أصله."
+   },
+   {
+    "kind": "re",
+    "ask": "استبق الاعتراض بـ You may be concerned that",
+    "given": "\"It will cost too much,\" the director will say.",
+    "answers": [
+     "You may be concerned that it will cost too much."
+    ],
+    "why": "تقولها قبله."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف مقياسًا: عدد الشكاوى",
+    "given": "We will see if it works.",
+    "answers": [
+     "We will count the number of complaints.",
+     "We will measure the number of complaints.",
+     "We will compare the number of complaints before and after.",
+     "We'll count the complaints.",
+     "We will count the complaints."
+    ],
+    "why": "نجاح يمكن قياسه."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I propose to we start in May.",
+    "answers": [
+     "I propose that we start in May.",
+     "I propose starting in May.",
+     "I propose we start in May."
+    ],
+    "why": "propose that أو ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "We suggest a six-week ____ before any final decision.",
+    "answers": [
+     "trial",
+     "test",
+     "pilot"
+    ],
+    "why": "قرار صغير أولًا."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 110-230",
+    "ar": "من 110 إلى 230 كلمة"
+   },
+   {
+    "test": "has i propose / i am proposing / i suggest",
+    "ar": "الطلب صريح"
+   },
+   {
+    "test": "has concerned / worried / worry / risk",
+    "ar": "عالجت المخاوف"
+   },
+   {
+    "test": "has trial / pilot / test",
+    "ar": "اقترحت تجربة"
+   },
+   {
+    "test": "none everyone wants / comfortable / please think",
+    "ar": "الفائدة للعمل"
+   }
+  ],
+  "task": "تريد أن يعمل فريقك من البيت يومين في الأسبوع. اكتب مقترحًا إلى المديرة تبدد فيه مخاوفها."
+ },
+ "log": []
+}

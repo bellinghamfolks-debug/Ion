@@ -1,0 +1,241 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Do this, don't do that, let's go",
+  "titleAr": "افعل، لا تفعل، هيا بنا",
+  "explain": [
+   "للأمر والتعليمات ابدأ بالفعل مباشرة، بلا فاعل: Turn left. وللنهي ضع Don't قبله.",
+   "لاقتراح شيء تشارك فيه غيرك قل Let's مع الفعل. وكلمة please تجعل الأمر طلبًا."
+  ],
+  "forms": [
+   {
+    "form": "Turn left.",
+    "when": "أمر أو تعليمات"
+   },
+   {
+    "form": "Don't touch it.",
+    "when": "نهي"
+   },
+   {
+    "form": "Let's eat.",
+    "when": "اقتراح للجميع"
+   },
+   {
+    "form": "Let's not wait.",
+    "when": "اقتراح بعدم الفعل"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Take the second street on the right.",
+    "ar": "خذ الشارع الثاني على اليمين."
+   },
+   {
+    "en": "Don't forget your passport.",
+    "ar": "لا تنسَ جوازك."
+   },
+   {
+    "en": "Please sit down.",
+    "ar": "تفضل بالجلوس."
+   },
+   {
+    "en": "Let's start again.",
+    "ar": "لنبدأ من جديد."
+   },
+   {
+    "en": "Be careful, the floor is wet.",
+    "ar": "انتبه، الأرض مبللة."
+   },
+   {
+    "en": "Don't be late.",
+    "ar": "لا تتأخر."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You go straight and you turn right. Please!",
+    "right": "Go straight and turn right, please.",
+    "whyAr": "التعليمات تبدأ بالفعل بلا you."
+   },
+   {
+    "wrong": "Not open the window.",
+    "right": "Don't open the window.",
+    "whyAr": "النهي بـ Don't."
+   },
+   {
+    "wrong": "Let's to go.",
+    "right": "Let's go.",
+    "whyAr": "لا to بعد let's."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The plate is very hot. \"____ it!\"",
+    "choices": [
+     "Don't touch",
+     "Not touch",
+     "Doesn't touch"
+    ],
+    "answer": "Don't touch",
+    "why": "نهي."
+   },
+   {
+    "q": "You and your friend are hungry. You say:",
+    "choices": [
+     "Let's order pizza.",
+     "Order you pizza.",
+     "Let's ordering pizza."
+    ],
+    "answer": "Let's order pizza.",
+    "why": "اقتراح يشملكما."
+   },
+   {
+    "q": "____ quiet, please. The baby is asleep.",
+    "choices": [
+     "Be",
+     "Are",
+     "Is"
+    ],
+    "answer": "Be",
+    "why": "الأمر من is هو be."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا تقلق.",
+    "given": "",
+    "answers": [
+     "Don't worry.",
+     "Do not worry."
+    ],
+    "why": "نهي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هيا نذهب إلى الشاطئ.",
+    "given": "",
+    "answers": [
+     "Let's go to the beach."
+    ],
+    "why": "اقتراح."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نهي",
+    "given": "Open the box.",
+    "answers": [
+     "Don't open the box.",
+     "Do not open the box."
+    ],
+    "why": "نضع Don't قبل الفعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Let's to watch a movie.",
+    "answers": [
+     "Let's watch a movie."
+    ],
+    "why": "احذف to."
+   },
+   {
+    "kind": "say",
+    "ask": "أعطِ سائق التاكسي تعليمات: انعطف يسارًا هنا من فضلك",
+    "given": "",
+    "answers": [
+     "Turn left here, please.",
+     "Please turn left here.",
+     "Turn left here please."
+    ],
+    "why": "ابدأ بالفعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Don't to be shy.",
+    "answers": [
+     "Don't be shy."
+    ],
+    "why": "بعد Don't الفعل بلا to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "____ your hands before you eat.",
+    "answers": [
+     "Wash"
+    ],
+    "why": "تعليمات تبدأ بالفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كن حذرًا.",
+    "given": "",
+    "answers": [
+     "Be careful."
+    ],
+    "why": "الأمر من is هو be."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها اقتراحًا لك ولصديقك",
+    "given": "We can walk to the hotel.",
+    "answers": [
+     "Let's walk to the hotel."
+    ],
+    "why": "نبدأ بـ Let's."
+   },
+   {
+    "kind": "say",
+    "ask": "صديقك يخرج وهاتفه على الطاولة. نبهه ألا ينساه",
+    "given": "",
+    "answers": [
+     "Don't forget your phone!",
+     "Don't forget your phone."
+    ],
+    "why": "نهي للتنبيه."
+   }
+  ],
+  "later": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: اتصل بي غدًا.",
+    "given": "",
+    "answers": [
+     "Call me tomorrow."
+    ],
+    "why": "أمر بلا فاعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Let's not to argue.",
+    "answers": [
+     "Let's not argue."
+    ],
+    "why": "لا to بعد let's not."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نهي",
+    "given": "Wait for me.",
+    "answers": [
+     "Don't wait for me.",
+     "Do not wait for me."
+    ],
+    "why": "نضع Don't."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "____ take a break. We're both tired.",
+    "answers": [
+     "Let's"
+    ],
+    "why": "اقتراح يشمل المتكلم."
+   }
+  ]
+ },
+ "log": []
+}

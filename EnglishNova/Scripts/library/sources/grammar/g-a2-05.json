@@ -1,0 +1,247 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Going to: plans and signs",
+  "titleAr": "سوف: be going to",
+  "explain": [
+   "نستعمل be going to لأمرين: خطة قررتها قبل الكلام، وشيء ترى علاماته الآن.",
+   "لا تنسَ am أو is أو are. وفي الكلام السريع تُسمع gonna، لكنها لا تُكتب في رسالة رسمية."
+  ],
+  "forms": [
+   {
+    "form": "I'm going to + فعل",
+    "when": "خطة"
+   },
+   {
+    "form": "It's going to + فعل",
+    "when": "توقع من علامة حاضرة"
+   },
+   {
+    "form": "isn't / aren't going to",
+    "when": "نفي"
+   },
+   {
+    "form": "Are you going to…?",
+    "when": "سؤال"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm going to visit my aunt tomorrow.",
+    "ar": "سأزور خالتي غدًا."
+   },
+   {
+    "en": "She's going to study medicine.",
+    "ar": "ستدرس الطب."
+   },
+   {
+    "en": "Listen to that wind. It's going to rain.",
+    "ar": "اسمع هذه الريح. ستمطر."
+   },
+   {
+    "en": "We aren't going to stay long.",
+    "ar": "لن نبقى طويلًا."
+   },
+   {
+    "en": "What are you going to do?",
+    "ar": "ماذا ستفعل؟"
+   },
+   {
+    "en": "They're going to open a new branch.",
+    "ar": "سيفتحون فرعًا جديدًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I going to call you tonight.",
+    "right": "I'm going to call you tonight.",
+    "whyAr": "لا بد من am."
+   },
+   {
+    "wrong": "She is going to visits us.",
+    "right": "She is going to visit us.",
+    "whyAr": "بعد to الفعل في أصله."
+   },
+   {
+    "wrong": "Are you going to coming?",
+    "right": "Are you going to come?",
+    "whyAr": "بعد to الفعل في أصله."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The bottle is too close to the edge. It ____.",
+    "choices": [
+     "is going to fall",
+     "going to fall",
+     "goes to fall"
+    ],
+    "answer": "is going to fall",
+    "why": "علامة حاضرة على ما سيحدث."
+   },
+   {
+    "q": "____ to sell the car?",
+    "choices": [
+     "Are they going",
+     "Do they going",
+     "They are going"
+    ],
+    "answer": "Are they going",
+    "why": "السؤال بـ are."
+   },
+   {
+    "q": "\"I'm not going to eat there again.\" What does it mean?",
+    "choices": [
+     "The speaker has decided.",
+     "The speaker is eating now.",
+     "The speaker eats there often."
+    ],
+    "answer": "The speaker has decided.",
+    "why": "خطة قررها المتكلم."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: سأتعلم الطبخ هذا الصيف.",
+    "given": "",
+    "answers": [
+     "I'm going to learn to cook this summer.",
+     "I'm going to learn how to cook this summer.",
+     "I'm going to learn cooking this summer.",
+     "This summer I'm going to learn to cook."
+    ],
+    "why": "خطة مقررة."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "They are going to move to Dubai.",
+    "answers": [
+     "Are they going to move to Dubai?"
+    ],
+    "why": "يتقدم are."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "He is going to accept the job.",
+    "answers": [
+     "He isn't going to accept the job.",
+     "He's not going to accept the job.",
+     "He is not going to accept the job."
+    ],
+    "why": "النفي بعد is."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We going to be late!",
+    "answers": [
+     "We're going to be late!",
+     "We are going to be late!"
+    ],
+    "why": "لا بد من are."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر yesterday إلى tomorrow بصيغة going to",
+    "given": "I cleaned the garage yesterday.",
+    "answers": [
+     "I'm going to clean the garage tomorrow.",
+     "I am going to clean the garage tomorrow."
+    ],
+    "why": "خطة لوقت قادم."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك زميل: What are you going to do this weekend? قل إنك سترتاح في البيت",
+    "given": "",
+    "answers": [
+     "I'm going to rest at home.",
+     "I'm going to relax at home.",
+     "I'm going to stay home and rest.",
+     "I'm going to stay at home and rest."
+    ],
+    "why": "خطة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا ستشتري؟",
+    "given": "",
+    "answers": [
+     "What are you going to buy?"
+    ],
+    "why": "كلمة السؤال ثم are."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It's going to raining.",
+    "answers": [
+     "It's going to rain."
+    ],
+    "why": "الفعل بعد to بلا ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "Hurry! The train ____ to leave.",
+    "answers": [
+     "is going"
+    ],
+    "why": "علامة حاضرة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لن أبيع بيتي.",
+    "given": "",
+    "answers": [
+     "I'm not going to sell my house.",
+     "I am not going to sell my house."
+    ],
+    "why": "قرار."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "What you are going to wear?",
+    "answers": [
+     "What are you going to wear?"
+    ],
+    "why": "يتقدم are على الفاعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ستنجب أختي طفلًا في مايو.",
+    "given": "",
+    "answers": [
+     "My sister is going to have a baby in May.",
+     "My sister's going to have a baby in May."
+    ],
+    "why": "حدث منتظر، والعبارة have a baby."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "She is going to tell him.",
+    "answers": [
+     "Is she going to tell him?"
+    ],
+    "why": "يتقدم is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm ____ going to argue with you. Do what you like.",
+    "answers": [
+     "not"
+    ],
+    "why": "نفي الخطة."
+   }
+  ]
+ },
+ "log": []
+}

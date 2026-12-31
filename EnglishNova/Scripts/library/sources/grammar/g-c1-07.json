@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Should you need help: conditionals without if",
+  "titleAr": "شروط بلا if",
+  "explain": [
+   "في الأسلوب الرسمي تختفي if ويتقدم المساعد مكانها: Should you need… للمستقبل، Were he to… للخيال، Had I known… للماضي.",
+   "وهناك بدائل أخرى: provided that بشرط أن، otherwise وإلا، but for لولا. اختر الصيغة حسب القارئ: Should you have any questions جملة رسائل عمل، لا كلام مع صديق."
+  ],
+  "forms": [
+   {
+    "form": "Should + فاعل + فعل",
+    "when": "إذا احتجت"
+   },
+   {
+    "form": "Were + فاعل + to + فعل",
+    "when": "لو حدث"
+   },
+   {
+    "form": "Had + فاعل + ت3",
+    "when": "لو كان قد"
+   },
+   {
+    "form": "provided (that), otherwise, but for",
+    "when": "بشرط، وإلا، لولا"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Should you have any questions, please contact us.",
+    "ar": "إذا كانت لديكم أي أسئلة فتواصلوا معنا."
+   },
+   {
+    "en": "Were the bank to fail, thousands would lose their savings.",
+    "ar": "لو انهار البنك لفقد الآلاف مدخراتهم."
+   },
+   {
+    "en": "Had we booked earlier, we would have paid half.",
+    "ar": "لو حجزنا أبكر لدفعنا النصف."
+   },
+   {
+    "en": "You can borrow it provided that you return it.",
+    "ar": "يمكنك استعارته بشرط أن تعيده."
+   },
+   {
+    "en": "But for the rain, the match would have been perfect.",
+    "ar": "لولا المطر لكانت المباراة مثالية."
+   },
+   {
+    "en": "Write it down; otherwise, you'll forget.",
+    "ar": "اكتبه وإلا نسيت."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If should you need help, call me.",
+    "right": "Should you need help, call me.",
+    "whyAr": "should تحل محل if."
+   },
+   {
+    "wrong": "Had I knew, I would have come.",
+    "right": "Had I known, I would have come.",
+    "whyAr": "التصريف الثالث بعد had."
+   },
+   {
+    "wrong": "Had not he helped us, we would have failed.",
+    "right": "Had he not helped us, we would have failed.",
+    "whyAr": "not بعد الفاعل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ the situation change, we will inform you.",
+    "choices": [
+     "Should",
+     "Would",
+     "Were"
+    ],
+    "answer": "Should",
+    "why": "احتمال في المستقبل."
+   },
+   {
+    "q": "____ to resign, who would replace her?",
+    "choices": [
+     "Were she",
+     "Should she",
+     "Had she"
+    ],
+    "answer": "Were she",
+    "why": "تركيب were … to."
+   },
+   {
+    "q": "____ his quick thinking, the child would have drowned.",
+    "choices": [
+     "But for",
+     "Provided",
+     "Otherwise"
+    ],
+    "answer": "But for",
+    "why": "لولا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "احذف if وابدأ بـ Had",
+    "given": "If I had seen the sign, I would have stopped.",
+    "answers": [
+     "Had I seen the sign, I would have stopped."
+    ],
+    "why": "had تتقدم."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف if وابدأ بـ Should",
+    "given": "If you change your mind, let us know.",
+    "answers": [
+     "Should you change your mind, let us know.",
+     "Should you change your mind, please let us know."
+    ],
+    "why": "الفعل بعدها في أصله."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف if وابدأ بـ Were",
+    "given": "If the company moved abroad, we would lose our jobs.",
+    "answers": [
+     "Were the company to move abroad, we would lose our jobs."
+    ],
+    "why": "التركيب were ثم الفاعل ثم to."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ But for",
+    "given": "If it hadn't been for the seat belt, he would have died.",
+    "answers": [
+     "But for the seat belt, he would have died."
+    ],
+    "why": "اسم بعد but for."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ provided that",
+    "given": "You can go if you finish your work first.",
+    "answers": [
+     "You can go provided that you finish your work first.",
+     "You can go provided you finish your work first."
+    ],
+    "why": "شرط صريح."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Had they not listen, it would have ended badly.",
+    "answers": [
+     "Had they not listened, it would have ended badly."
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Should you will arrive late, use the side entrance.",
+    "answers": [
+     "Should you arrive late, use the side entrance."
+    ],
+    "why": "should تكفي للمستقبل."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بأسلوب يومي وابدأ بـ If",
+    "given": "Had I known, I would have waited.",
+    "answers": [
+     "If I had known, I would have waited.",
+     "If I'd known, I would have waited.",
+     "If I'd known, I'd have waited."
+    ],
+    "why": "العكس من الرسمي إلى اليومي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Leave now; ____, you'll be stuck in traffic.",
+    "answers": [
+     "otherwise"
+    ],
+    "why": "وإلا."
+   },
+   {
+    "kind": "say",
+    "ask": "اختم رسالة رسمية إلى عميل: إن احتاج إلى معلومات أخرى فليتصل بك. ابدأ بـ Should you",
+    "given": "",
+    "answers": [
+     "Should you need any further information, please contact me.",
+     "Should you need further information, please contact me.",
+     "Should you require further information, please contact me.",
+     "Should you require any further information, please contact me.",
+     "Should you need any more information, please contact me.",
+     "Should you need more information, please contact me."
+    ],
+    "why": "خاتمة شائعة في رسائل العمل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "احذف if وابدأ بـ Had",
+    "given": "If she hadn't warned me, I would have fallen.",
+    "answers": [
+     "Had she not warned me, I would have fallen."
+    ],
+    "why": "not بعد الفاعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Were he win the election, taxes would rise.",
+    "answers": [
+     "Were he to win the election, taxes would rise."
+    ],
+    "why": "to ضرورية."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ But for",
+    "given": "Without her support, I would have given up.",
+    "answers": [
+     "But for her support, I would have given up."
+    ],
+    "why": "لولا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "____ the flight be delayed, you will be offered a hotel room.",
+    "answers": [
+     "Should"
+    ],
+    "why": "be في أصلها بعد should."
+   }
+  ]
+ },
+ "log": []
+}

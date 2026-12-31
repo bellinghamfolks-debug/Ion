@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "It was made in Italy: the passive",
+  "titleAr": "المبني للمجهول: الحاضر والماضي",
+  "explain": [
+   "نستعمل المبني للمجهول حين يهم ما حدث أكثر ممن فعله، أو حين لا نعرف الفاعل: My car was stolen.",
+   "الصيغة دائمًا be مع التصريف الثالث، والزمن كله في be. وإذا أردت ذكر الفاعل فضعه بعد by."
+  ],
+  "forms": [
+   {
+    "form": "is / are + التصريف الثالث",
+    "when": "Coffee is grown here."
+   },
+   {
+    "form": "was / were + التصريف الثالث",
+    "when": "It was built in 1920."
+   },
+   {
+    "form": "… by + فاعل",
+    "when": "by an engineer"
+   },
+   {
+    "form": "Is it…? / It isn't…",
+    "when": "سؤال ونفي بـ be"
+   }
+  ],
+  "examples": [
+   {
+    "en": "These shoes are made by hand.",
+    "ar": "هذا الحذاء يُصنع يدويًا."
+   },
+   {
+    "en": "My wallet was found in the park.",
+    "ar": "عُثر على محفظتي في الحديقة."
+   },
+   {
+    "en": "The letters are delivered at noon.",
+    "ar": "تُوصّل الرسائل ظهرًا."
+   },
+   {
+    "en": "Was anyone hurt?",
+    "ar": "هل أصيب أحد؟"
+   },
+   {
+    "en": "The song was written by a teacher.",
+    "ar": "كتب الأغنية معلم."
+   },
+   {
+    "en": "Breakfast isn't included.",
+    "ar": "الإفطار غير مشمول."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "My phone stolen yesterday.",
+    "right": "My phone was stolen yesterday.",
+    "whyAr": "لا بد من was."
+   },
+   {
+    "wrong": "This bread is make in the morning.",
+    "right": "This bread is made in the morning.",
+    "whyAr": "التصريف الثالث."
+   },
+   {
+    "wrong": "The accident was happened at night.",
+    "right": "The accident happened at night.",
+    "whyAr": "الفعل happen لا مفعول له، فلا يُبنى للمجهول."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "English ____ in many countries.",
+    "choices": [
+     "is spoken",
+     "is speaking",
+     "speaks"
+    ],
+    "answer": "is spoken",
+    "why": "لا يهم من يتكلم."
+   },
+   {
+    "q": "The windows ____ last week.",
+    "choices": [
+     "were cleaned",
+     "was cleaned",
+     "cleaned"
+    ],
+    "answer": "were cleaned",
+    "why": "جمع في الماضي."
+   },
+   {
+    "q": "Which sentence can't be passive?",
+    "choices": [
+     "He arrived late.",
+     "They painted the door.",
+     "She wrote the report."
+    ],
+    "answer": "He arrived late.",
+    "why": "الفعل arrive لا مفعول له."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They built this bridge in 1965.",
+    "answers": [
+     "This bridge was built in 1965."
+    ],
+    "why": "لا يهم من بناه."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "People grow rice in Egypt.",
+    "answers": [
+     "Rice is grown in Egypt."
+    ],
+    "why": "حاضر عام."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول واذكر الفاعل",
+    "given": "A dog bit the postman.",
+    "answers": [
+     "The postman was bitten by a dog."
+    ],
+    "why": "الفاعل بعد by."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كُسرت النافذة ليلة أمس.",
+    "given": "",
+    "answers": [
+     "The window was broken last night.",
+     "Last night the window was broken."
+    ],
+    "why": "ماضٍ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أين صُنعت هذه الساعة؟",
+    "given": "",
+    "answers": [
+     "Where was this watch made?",
+     "Where was this clock made?",
+     "Where is this watch made?"
+    ],
+    "why": "سؤال بـ was."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The museum is close on Mondays by the owners.",
+    "answers": [
+     "The museum is closed on Mondays by the owners.",
+     "The museum is closed on Mondays."
+    ],
+    "why": "التصريف الثالث closed."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة tell",
+    "given": "I ____ to wait here. Nobody has come.",
+    "answers": [
+     "was told"
+    ],
+    "why": "لا يهم من قال لي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "What was happened here?",
+    "answers": [
+     "What happened here?"
+    ],
+    "why": "الفعل happen لا يُبنى للمجهول."
+   },
+   {
+    "kind": "say",
+    "ask": "يسألك صديقك في المطعم هل بقي شيء تدفعانه. قل إن الفاتورة دُفعت",
+    "given": "",
+    "answers": [
+     "The bill was paid.",
+     "The bill has been paid.",
+     "It was paid.",
+     "It's been paid.",
+     "The bill is paid."
+    ],
+    "why": "المهم أنها دُفعت."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "The flight was canceled.",
+    "answers": [
+     "Was the flight canceled?"
+    ],
+    "why": "يتقدم was."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "Somebody stole her bag at the station.",
+    "answers": [
+     "Her bag was stolen at the station."
+    ],
+    "why": "الفاعل مجهول."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The email sent on Tuesday.",
+    "answers": [
+     "The email was sent on Tuesday."
+    ],
+    "why": "الرسالة لا ترسل نفسها."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة sell",
+    "given": "Fresh fish ____ here every morning.",
+    "answers": [
+     "is sold"
+    ],
+    "why": "حاضر عام."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وُلد أبي في قرية صغيرة.",
+    "given": "",
+    "answers": [
+     "My father was born in a small village.",
+     "My dad was born in a small village."
+    ],
+    "why": "was born مبني للمجهول."
+   }
+  ]
+ },
+ "log": []
+}

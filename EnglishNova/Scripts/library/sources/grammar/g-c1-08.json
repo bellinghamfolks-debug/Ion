@@ -1,0 +1,254 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Mind you, as for, or rather: signposts",
+  "titleAr": "علامات الطريق في الكلام والنص",
+  "explain": [
+   "كلمات قصيرة تخبر السامع بما سيأتي قبل أن يأتي: استدراك، تصحيح، رجوع إلى الموضوع، تغيير للنقطة. من دونها يضيع السامع وإن كانت كل جملة صحيحة.",
+   "اعرف طبقة كل كلمة: Mind you وBy the way وAnyway للكلام، وFurthermore وNevertheless وConversely للنص الرسمي. ومن أشهر الأخطاء استعمال on the contrary لمجرد المقارنة، ومعناها «بل العكس هو الصحيح»."
+  ],
+  "forms": [
+   {
+    "form": "As for… / When it comes to…",
+    "when": "أما بالنسبة إلى"
+   },
+   {
+    "form": "or rather… / I mean…",
+    "when": "أصحح ما قلت"
+   },
+   {
+    "form": "Mind you, … / That said, …",
+    "when": "استدراك"
+   },
+   {
+    "form": "Anyway, … / As I was saying, …",
+    "when": "أرجع إلى الموضوع"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The room was tiny. Mind you, it was cheap.",
+    "ar": "كانت الغرفة ضيقة جدًا. لكنها للإنصاف كانت رخيصة."
+   },
+   {
+    "en": "My parents loved it. As for me, I fell asleep.",
+    "ar": "أعجب والديّ. أما أنا فنمت."
+   },
+   {
+    "en": "He's my cousin, or rather, my father's cousin.",
+    "ar": "هو ابن عمي، أو بالأصح ابن عم أبي."
+   },
+   {
+    "en": "The plan has weaknesses. That said, it's our best option.",
+    "ar": "للخطة نقاط ضعف. ومع ذلك فهي أفضل خيار لدينا."
+   },
+   {
+    "en": "Anyway, as I was saying, the car wouldn't start.",
+    "ar": "على كل حال، كما كنت أقول، لم تشتغل السيارة."
+   },
+   {
+    "en": "\"You must be bored.\" \"On the contrary, I'm fascinated.\"",
+    "ar": "«لا بد أنك مللت». «بل العكس، أنا منبهر»."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "My sister is tall. On the contrary, I am short.",
+    "right": "My sister is tall. I, on the other hand, am short.",
+    "whyAr": "مقارنة بين اثنين، لا نفي لكلام سابق."
+   },
+   {
+    "wrong": "Regarding to your question, the answer is no.",
+    "right": "Regarding your question, the answer is no. / With regard to your question, the answer is no.",
+    "whyAr": "regarding بلا to."
+   },
+   {
+    "wrong": "At the end, I think you're right. (بعد تفكير طويل)",
+    "right": "In the end, I think you're right.",
+    "whyAr": "at the end تعني نهاية شيء محدد مثل الفيلم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"We could drive. ____, we could take the train.\" (خيار آخر)",
+    "choices": [
+     "Alternatively",
+     "Consequently",
+     "Likewise"
+    ],
+    "answer": "Alternatively",
+    "why": "خيار بديل."
+   },
+   {
+    "q": "\"The lecture was long, or ____, it felt long.\"",
+    "choices": [
+     "rather",
+     "instead",
+     "either"
+    ],
+    "answer": "rather",
+    "why": "تصحيح للكلام."
+   },
+   {
+    "q": "Which one belongs in an academic essay?",
+    "choices": [
+     "Nevertheless",
+     "Mind you",
+     "By the way"
+    ],
+    "answer": "Nevertheless",
+    "why": "الاثنتان الأخريان للكلام."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح أداة الربط",
+    "given": "\"Are you tired?\" \"In the contrary, I feel great.\"",
+    "answers": [
+     "\"Are you tired?\" \"On the contrary, I feel great.\""
+    ],
+    "why": "حرف الجر الصحيح on."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "As ____ the cost, we can discuss it later.",
+    "answers": [
+     "for"
+    ],
+    "why": "as for لفتح نقطة أخرى."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل But بـ That said",
+    "given": "The film is slow. But the acting is superb.",
+    "answers": [
+     "The film is slow. That said, the acting is superb."
+    ],
+    "why": "فاصلة بعدها."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "According to me, the price is too high.",
+    "answers": [
+     "In my opinion, the price is too high.",
+     "In my view, the price is too high.",
+     "I think the price is too high."
+    ],
+    "why": "according to لنقل رأي غيرك."
+   },
+   {
+    "kind": "say",
+    "ask": "قلت لصديقك إن الموعد الثلاثاء، ثم انتبهت أنه الأربعاء. صحح كلامك وابدأ بـ It's on Tuesday",
+    "given": "",
+    "answers": [
+     "It's on Tuesday, or rather, Wednesday.",
+     "It's on Tuesday, I mean Wednesday.",
+     "It's on Tuesday, or rather Wednesday.",
+     "It's on Tuesday. I mean, Wednesday.",
+     "It's on Tuesday, sorry, I mean Wednesday."
+    ],
+    "why": "or rather للتصحيح."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل So بكلمة رسمية واحدة",
+    "given": "The road was flooded. So the school closed.",
+    "answers": [
+     "The road was flooded. Therefore, the school closed.",
+     "The road was flooded. Consequently, the school closed.",
+     "The road was flooded. As a result, the school closed.",
+     "The road was flooded. Thus, the school closed."
+    ],
+    "why": "طبقة رسمية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "When it ____ to cooking, nobody beats my aunt.",
+    "answers": [
+     "comes"
+    ],
+    "why": "عبارة ثابتة بمعنى في مجال كذا."
+   },
+   {
+    "kind": "say",
+    "ask": "قاطعك هاتف وأنت تحكي قصة. ارجع إلى قصتك بعبارة واحدة",
+    "given": "",
+    "answers": [
+     "Anyway, as I was saying,",
+     "As I was saying,",
+     "Anyway,",
+     "So, as I was saying,",
+     "Where was I?",
+     "Anyway, where was I?"
+    ],
+    "why": "رجوع إلى الموضوع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم وابدأ بـ In the end: في النهاية قررنا البقاء.",
+    "given": "",
+    "answers": [
+     "In the end, we decided to stay.",
+     "In the end we decided to stay."
+    ],
+    "why": "بعد أخذ ورد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Despite of the risks; furthermore, investors stayed.",
+    "answers": [
+     "Despite the risks, investors stayed.",
+     "In spite of the risks, investors stayed."
+    ],
+    "why": "رابط واحد يناسب المعنى."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I haven't finished. ____ fact, I haven't even started.",
+    "answers": [
+     "In"
+    ],
+    "why": "in fact لتقوية ما سبق."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح أداة الربط",
+    "given": "Regarding to the delay, we are very sorry.",
+    "answers": [
+     "Regarding the delay, we are very sorry.",
+     "With regard to the delay, we are very sorry."
+    ],
+    "why": "regarding بلا to."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل Also بكلمة رسمية واحدة",
+    "given": "The device is cheap. Also, it uses little power.",
+    "answers": [
+     "The device is cheap. Furthermore, it uses little power.",
+     "The device is cheap. Moreover, it uses little power.",
+     "The device is cheap. In addition, it uses little power."
+    ],
+    "why": "طبقة رسمية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "He's a painter, or ____, he used to be one.",
+    "answers": [
+     "rather"
+    ],
+    "why": "تصحيح للكلام."
+   }
+  ]
+ },
+ "log": []
+}

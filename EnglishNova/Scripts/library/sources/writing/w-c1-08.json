@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Editing for voice",
+  "titleAr": "تحرير الأسلوب",
+  "goalAr": "تجعل النص صوتك لا صوت القوالب",
+  "plan": [
+   "مسودة سريعة",
+   "ضع علامة على كل عبارة جاهزة",
+   "استبدلها بشيء رأيته أو سمعته أنت",
+   "نوّع طول الجمل"
+  ],
+  "phrases": [
+   {
+    "en": "Nobody tells you",
+    "ar": "لا يخبرك أحد"
+   },
+   {
+    "en": "as if",
+    "ar": "كأن"
+   },
+   {
+    "en": "the kind of",
+    "ar": "من ذلك النوع الذي"
+   },
+   {
+    "en": "more or less",
+    "ar": "تقريبًا"
+   }
+  ],
+  "good": [
+   "Nobody tells you that an olive tree is noisy. On a dry afternoon in October it clicks, as if someone inside were typing. My uncle, who has eleven hundred of them, says it is only the leaves letting go of the heat. He says \"only\" about most things.",
+   "You do not pick olives; you comb them. The wooden rake moves down the branch, and they fall on the net with the sound of slow rain. By noon your neck hurts. By three you have stopped noticing your neck. Someone always brings the kind of tea that can hold a spoon upright.",
+   "At the press, strangers ask what you got, and there is only one polite answer, whatever the year was like: \"Less than last time, thank God, and better.\" I have heard it in good years and in terrible ones. It took me a long time to realize that it is not information. It is more or less a handshake."
+  ],
+  "weak": [
+   "Olive trees are a symbol of peace and they play an important role in our culture. Since the dawn of time, people have picked olives. It is a labor of love and family members come together to make unforgettable memories. At the end of the day, hard work pays off."
+  ],
+  "differences": [
+   "ست عبارات جاهزة في الضعيف: play an important role، since the dawn of time، a labor of love وغيرها. لا يبقى شيء إن حُذفت.",
+   "الجيد يبدأ بصوت لا يعرفه إلا من جلس تحت الشجرة.",
+   "جملة من خمس كلمات بعد جملة طويلة: By noon your neck hurts.",
+   "«He says only about most things» تعرّفنا بالعم أكثر من صفحة صفات."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "استبدل العبارة الجاهزة بفعل بسيط",
+    "given": "Music plays an important role in my life.",
+    "answers": [
+     "I listen to music every day.",
+     "I play music every day.",
+     "I listen to music all day.",
+     "I listen to music every morning."
+    ],
+    "why": "قل ما تفعله أنت."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف العبارة الجاهزة",
+    "given": "At the end of the day, the shop has to make money.",
+    "answers": [
+     "The shop has to make money."
+    ],
+    "why": "العبارة لا تضيف شيئًا."
+   },
+   {
+    "kind": "re",
+    "ask": "شبّه بـ as if، والفعل بعدها were",
+    "given": "The house was silent. It seemed to be listening.",
+    "answers": [
+     "The house was silent, as if it were listening.",
+     "The house was silent, as if it was listening."
+    ],
+    "why": "تشبيه خاص."
+   },
+   {
+    "kind": "re",
+    "ask": "قصّر الجملة الأخيرة لتقع بثقل: كلمتان",
+    "given": "He knocked for ten minutes, and after all of that knocking there was nobody who answered him.",
+    "answers": [
+     "He knocked for ten minutes. Nobody answered."
+    ],
+    "why": "تنويع طول الجمل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "She is the ____ of person who reads the instructions twice.",
+    "answers": [
+     "kind",
+     "sort",
+     "type"
+    ],
+    "why": "وصف بعادة صغيرة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 130-280",
+    "ar": "من 130 إلى 280 كلمة"
+   },
+   {
+    "test": "none dawn of time / important role / at the end of the day / hard work pays off / unforgettable",
+    "ar": "لا عبارات جاهزة"
+   },
+   {
+    "test": "sentences 8",
+    "ar": "ثماني جمل على الأقل بأطوال مختلفة"
+   },
+   {
+    "test": "self",
+    "ar": "في النص تفصيل لا يعرفه إلا من عاشه"
+   },
+   {
+    "test": "self",
+    "ar": "قرأته بصوت عالٍ فسمعت صوتي"
+   }
+  ],
+  "task": "اكتب نصًا من مئة وخمسين كلمة عن شيء تعرفه أكثر من غيرك. ثم حرره: احذف كل عبارة سمعتها من قبل."
+ },
+ "log": []
+}

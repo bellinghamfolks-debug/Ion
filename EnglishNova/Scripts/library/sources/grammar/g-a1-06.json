@@ -1,0 +1,239 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Do, does, don't, doesn't",
+  "titleAr": "السؤال والنفي بـ do وdoes",
+  "explain": [
+   "في المضارع البسيط لا يكفي رفع الصوت لتسأل. نضع do أو does أول السؤال، ويعود الفعل إلى أصله.",
+   "حرف s يظهر مرة واحدة فقط: إما في does وإما في الفعل. لذلك نقول Does he work? لا Does he works?"
+  ],
+  "forms": [
+   {
+    "form": "Do you / we / they work?",
+    "when": "سؤال"
+   },
+   {
+    "form": "Does he / she / it work?",
+    "when": "سؤال مع المفرد الغائب"
+   },
+   {
+    "form": "I don't know / she doesn't know",
+    "when": "نفي"
+   },
+   {
+    "form": "Where do you live?",
+    "when": "كلمة السؤال أولًا، ثم do"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Do you speak Arabic?",
+    "ar": "هل تتكلم العربية؟"
+   },
+   {
+    "en": "Does this bus stop at the market?",
+    "ar": "هل تقف هذه الحافلة عند السوق؟"
+   },
+   {
+    "en": "I don't eat meat.",
+    "ar": "لا آكل اللحم."
+   },
+   {
+    "en": "He doesn't like mornings.",
+    "ar": "لا يحب الصباح."
+   },
+   {
+    "en": "Where does she work?",
+    "ar": "أين تعمل؟"
+   },
+   {
+    "en": "What time do they open?",
+    "ar": "متى يفتحون؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Does he works here?",
+    "right": "Does he work here?",
+    "whyAr": "ذهبت s إلى does."
+   },
+   {
+    "wrong": "I am not like fish.",
+    "right": "I don't like fish.",
+    "whyAr": "ننفي الفعل بـ don't، لا بـ am not."
+   },
+   {
+    "wrong": "Where you live?",
+    "right": "Where do you live?",
+    "whyAr": "السؤال يحتاج إلى do."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "____ your brother drive?",
+    "choices": [
+     "Does",
+     "Do",
+     "Is"
+    ],
+    "answer": "Does",
+    "why": "الأخ مفرد غائب، وdrive فعل."
+   },
+   {
+    "q": "She ____ want any help.",
+    "choices": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": "doesn't",
+    "why": "مع she نستعمل doesn't."
+   },
+   {
+    "q": "What ____ this word mean?",
+    "choices": [
+     "does",
+     "do",
+     "is"
+    ],
+    "answer": "does",
+    "why": "كلمة word مفرد."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "You like spicy food.",
+    "answers": [
+     "Do you like spicy food?"
+    ],
+    "why": "نضيف do فقط."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "He plays the piano.",
+    "answers": [
+     "Does he play the piano?"
+    ],
+    "why": "تختفي s من الفعل."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "She eats eggs.",
+    "answers": [
+     "She doesn't eat eggs.",
+     "She does not eat eggs."
+    ],
+    "why": "يعود الفعل إلى أصله."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "They know the answer.",
+    "answers": [
+     "They don't know the answer.",
+     "They do not know the answer."
+    ],
+    "why": "مع they نستعمل don't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أين تسكن؟",
+    "given": "",
+    "answers": [
+     "Where do you live?"
+    ],
+    "why": "كلمة السؤال ثم do ثم الفاعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أفهم.",
+    "given": "",
+    "answers": [
+     "I don't understand.",
+     "I do not understand."
+    ],
+    "why": "جملة ستحتاج إليها كثيرًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My car don't start.",
+    "answers": [
+     "My car doesn't start."
+    ],
+    "why": "السيارة it."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "How much it costs?",
+    "answers": [
+     "How much does it cost?"
+    ],
+    "why": "نضيف does ونحذف s."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد أن تعرف هل يتكلم الموظف العربية. اسأله",
+    "given": "",
+    "answers": [
+     "Do you speak Arabic?"
+    ],
+    "why": "سؤال بـ do."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "When ____ the bank close?",
+    "answers": [
+     "does"
+    ],
+    "why": "البنك مفرد."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "Your sister works at night.",
+    "answers": [
+     "Does your sister work at night?"
+    ],
+    "why": "تنتقل علامة المفرد إلى does."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هو لا يشرب القهوة.",
+    "given": "",
+    "answers": [
+     "He doesn't drink coffee.",
+     "He does not drink coffee."
+    ],
+    "why": "بعد doesn't الفعل بلا s."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She doesn't likes the color.",
+    "answers": [
+     "She doesn't like the color."
+    ],
+    "why": "s مرة واحدة فقط."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا تعني هذه الكلمة؟",
+    "given": "",
+    "answers": [
+     "What does this word mean?"
+    ],
+    "why": "كلمة word مفرد."
+   }
+  ]
+ },
+ "log": []
+}

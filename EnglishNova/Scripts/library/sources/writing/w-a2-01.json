@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "One paragraph, one idea",
+  "titleAr": "فقرة واحدة بفكرة واحدة",
+  "goalAr": "تبني فقرة: جملة رئيسية ثم دليلان ثم خاتمة",
+  "plan": [
+   "الجملة الأولى تقول الفكرة كلها",
+   "سببان أو مثالان",
+   "خاتمة تعود إلى الفكرة بكلمات أخرى"
+  ],
+  "phrases": [
+   {
+    "en": "The best place to",
+    "ar": "أفضل مكان لـ"
+   },
+   {
+    "en": "First of all",
+    "ar": "أولًا"
+   },
+   {
+    "en": "Another reason is",
+    "ar": "سبب آخر هو"
+   },
+   {
+    "en": "That's why",
+    "ar": "ولهذا"
+   }
+  ],
+  "good": [
+   "The best place to relax in my town is the old library. First of all, it is quiet, because phones are not allowed on the second floor. Another reason is the light: the windows are huge, and in winter the sun reaches the last table. I always bring one book and no homework. That's why I leave feeling lighter than when I came."
+  ],
+  "weak": [
+   "I like the library. My sister goes to university. The library is near the bank and the bank closes at two. There are books. I like books and also I like swimming."
+  ],
+  "differences": [
+   "في الضعيف أربع أفكار: الأخت والبنك والكتب والسباحة. القارئ لا يعرف عمّ الفقرة.",
+   "الجملة الأولى في الجيد وعدٌ، وكل جملة بعدها تفي به.",
+   "الخاتمة لم تكرر الجملة الأولى، بل أضافت النتيجة: feeling lighter."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "احذف الجملة الدخيلة واكتب الباقي",
+    "given": "The park is cheap. My brother is tall. It costs nothing to enter.",
+    "answers": [
+     "The park is cheap. It costs nothing to enter."
+    ],
+    "why": "طول الأخ لا علاقة له بالفكرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Another ____ I like it is the garden.",
+    "answers": [
+     "reason"
+    ],
+    "why": "سبب ثانٍ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ولهذا أذهب إلى هناك كل أسبوع.",
+    "given": "",
+    "answers": [
+     "That's why I go there every week.",
+     "That is why I go there every week."
+    ],
+    "why": "نتيجة."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتب جملة رئيسية للفكرتين وابدأ بـ Buses",
+    "given": "Buses are cheap. Buses are safe.",
+    "answers": [
+     "Buses are cheap and safe."
+    ],
+    "why": "جملة واحدة تعد بالفكرتين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "First of all, is quiet.",
+    "answers": [
+     "First of all, it is quiet.",
+     "First of all, it's quiet."
+    ],
+    "why": "لا بد من فاعل."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-110",
+    "ar": "من 40 إلى 110 كلمات"
+   },
+   {
+    "test": "sentences 4",
+    "ar": "أربع جمل على الأقل"
+   },
+   {
+    "test": "has first / first of all / another / also / second",
+    "ar": "ربطت الأسباب بكلمات ترتيب"
+   },
+   {
+    "test": "has that's why / so / for me / this is why",
+    "ar": "ختمت بنتيجة"
+   },
+   {
+    "test": "self",
+    "ar": "لو حذفت أي جملة لنقص المعنى"
+   }
+  ],
+  "task": "اكتب فقرة عن مكان هادئ تحب الذهاب إليه. كل جملة يجب أن تخدم فكرة واحدة: لماذا هو مريح لك."
+ },
+ "log": []
+}

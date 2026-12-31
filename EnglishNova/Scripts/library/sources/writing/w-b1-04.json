@@ -1,0 +1,129 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A short cover letter",
+  "titleAr": "رسالة تقديم لوظيفة",
+  "goalAr": "تربط خبرتك بما يطلبه الإعلان",
+  "plan": [
+   "الوظيفة ومصدر الإعلان",
+   "مطلب من الإعلان ودليلك عليه، مرتين",
+   "لماذا هذه الشركة",
+   "الخطوة التالية"
+  ],
+  "phrases": [
+   {
+    "en": "I'm applying for",
+    "ar": "أتقدم إلى"
+   },
+   {
+    "en": "In my current job",
+    "ar": "في عملي الحالي"
+   },
+   {
+    "en": "I am comfortable with",
+    "ar": "أجيد"
+   },
+   {
+    "en": "I would welcome the chance",
+    "ar": "يسعدني أن تتاح لي الفرصة"
+   }
+  ],
+  "good": [
+   "Dear Ms. Okafor,",
+   "I'm applying for the bilingual support position on your website. In my current job at a travel agency, I answer about forty calls a day in Arabic and English, and last year I trained three new colleagues.",
+   "Your ad asks for people who can work alone. For two years I have worked from home on Fridays, and my average answer time is the same as in the office. I am comfortable with a screen reader and with typing while I listen, so I don't keep customers waiting.",
+   "I use your app myself, and I like how quickly your team replies. I would welcome the chance to discuss the job, and I can start in June.",
+   "Yours sincerely,",
+   "Maha Farouk"
+  ],
+  "weak": [
+   "Dear Sir, I want to work in your company because it is a famous company. I am hardworking, honest, smart, friendly and I learn fast. I speak two languages. I hope you accept me. Thank you."
+  ],
+  "differences": [
+   "خمس صفات متتابعة بلا دليل لا قيمة لها. رقم واحد مثل forty calls يكفي.",
+   "الجيد يقرأ الإعلان ويجيب عنه نقطة بنقطة.",
+   "ذكر قارئ الشاشة هنا معلومة مهنية تدل على مهارة، لا اعتذار.",
+   "Yours sincerely مع اسم معروف، وYours faithfully مع Dear Sir or Madam."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "استبدل الصفة بدليل: دربت خمسة متطوعين",
+    "given": "I am a good leader.",
+    "answers": [
+     "I trained five volunteers.",
+     "I have trained five volunteers.",
+     "I've trained five volunteers."
+    ],
+    "why": "الدليل بدل الصفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm applying to the job of driver.",
+    "answers": [
+     "I'm applying for the job of driver.",
+     "I'm applying for the driver job.",
+     "I am applying for the job of driver."
+    ],
+    "why": "apply for وظيفة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: في عملي الحالي أساعد العملاء بالهاتف.",
+    "given": "",
+    "answers": [
+     "In my current job, I help customers by phone.",
+     "In my current job I help customers by phone.",
+     "In my current job, I help customers on the phone.",
+     "In my current job, I help customers over the phone."
+    ],
+    "why": "دليل من الواقع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "I am comfortable ____ numbers.",
+    "answers": [
+     "with"
+    ],
+    "why": "يأتي with بعد comfortable."
+   },
+   {
+    "kind": "re",
+    "ask": "اختم بجملة رسمية بدل هذه، وابدأ بـ I look forward",
+    "given": "I hope you accept me.",
+    "answers": [
+     "I look forward to hearing from you.",
+     "I look forward to meeting you.",
+     "I look forward to your reply."
+    ],
+    "why": "ثقة لا رجاء."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-190",
+    "ar": "من 90 إلى 190 كلمة"
+   },
+   {
+    "test": "has applying for / apply for",
+    "ar": "حددت الوظيفة"
+   },
+   {
+    "test": "has years / year / day / customers / clients",
+    "ar": "فيها دليل ملموس"
+   },
+   {
+    "test": "none hardworking / famous / accept me / dear sir",
+    "ar": "لا عبارات محفوظة"
+   },
+   {
+    "test": "has sincerely / faithfully / regards",
+    "ar": "ختام رسمي"
+   }
+  ],
+  "task": "إعلان: مركز خدمة عملاء يطلب موظفين يجيدون لغتين ويعملون من البيت. اكتب رسالة تقديم."
+ },
+ "log": []
+}

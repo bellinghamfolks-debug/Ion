@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Formal and informal",
+  "titleAr": "الرسمي والعامي",
+  "goalAr": "تكتب الخبر نفسه لقارئين مختلفين",
+  "plan": [
+   "لزميلك: ما حدث وماذا تريد منه",
+   "للعميل: الخبر، والأثر، والحل، ومن يتابع",
+   "قارن: ماذا تغير غير الكلمات؟"
+  ],
+  "phrases": [
+   {
+    "en": "Heads up",
+    "ar": "تنبيه"
+   },
+   {
+    "en": "We regret to inform you",
+    "ar": "يؤسفنا أن نخبركم"
+   },
+   {
+    "en": "In the meantime",
+    "ar": "وحتى ذلك الحين"
+   },
+   {
+    "en": "Should you require",
+    "ar": "إذا احتجتم إلى"
+   }
+  ],
+  "good": [
+   "To a colleague:",
+   "Hey Omar, heads up: the Lisbon boxes are stuck at the port and won't get here till Thursday. Can you ring the driver and cancel tomorrow? I'll deal with the customer. Thanks!",
+   "To the customer:",
+   "Dear Ms. Almeida,",
+   "We regret to inform you that your order, expected on Monday, has been held at the port and will now arrive on Thursday, 9 October. The contents are not affected.",
+   "In the meantime, we can send forty units from our local stock at no extra cost, so that your opening is not delayed. Should you require this, please reply by noon tomorrow.",
+   "I will follow the shipment personally and write to you again on Wednesday.",
+   "Yours sincerely,",
+   "Lamia Rashid"
+  ],
+  "weak": [
+   "Hey Ms. Almeida, bad news, your stuff is stuck lol. It'll get there Thursday or something. We regret to inform you that we are sorry. Cheers"
+  ],
+  "differences": [
+   "الضعيف يخلط stuff مع We regret to inform you. الطبقتان لا تجتمعان.",
+   "الرسمية ليست كلمات طويلة فقط: رسالة العميل فيها أثر التأخر وحل وموعد متابعة.",
+   "رسالة الزميل قصيرة ومباشرة، ولو كانت رسمية لبدت باردة."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى أسلوب رسمي وابدأ بـ We regret",
+    "given": "Sorry, the event's off.",
+    "answers": [
+     "We regret to inform you that the event has been canceled.",
+     "We regret that the event has been canceled.",
+     "We regret to inform you that the event is canceled."
+    ],
+    "why": "خبر سيئ لعميل."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى كلام لصديق",
+    "given": "I would be grateful if you could contact me at your earliest convenience.",
+    "answers": [
+     "Call me when you can.",
+     "Can you call me soon?",
+     "Call me when you get a chance.",
+     "Can you call me when you can?",
+     "Can you call me when you get a chance?",
+     "Give me a call when you can."
+    ],
+    "why": "المعنى نفسه بلا رسمية."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل get بفعل رسمي",
+    "given": "You will get a reply within two days.",
+    "answers": [
+     "You will receive a reply within two days."
+    ],
+    "why": "receive بدل get."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح خلط الطبقات",
+    "given": "Dear Sir or Madam, I wanna ask about the course.",
+    "answers": [
+     "Dear Sir or Madam, I would like to ask about the course.",
+     "Dear Sir or Madam, I am writing to ask about the course.",
+     "Dear Sir or Madam, I'd like to ask about the course."
+    ],
+    "why": "wanna للكلام فقط."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "____ you require further details, please contact me.",
+    "answers": [
+     "Should"
+    ],
+    "why": "شرط رسمي بلا if."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-210",
+    "ar": "من 90 إلى 210 كلمات"
+   },
+   {
+    "test": "has dear",
+    "ar": "الرسالة الرسمية بـ Dear"
+   },
+   {
+    "test": "has regret / unfortunately / apologize",
+    "ar": "الخبر السيئ بأسلوب رسمي"
+   },
+   {
+    "test": "has can you / could you / please",
+    "ar": "في كل رسالة طلب أو عرض"
+   },
+   {
+    "test": "none lol / stuff",
+    "ar": "لا خلط بين الطبقتين"
+   }
+  ],
+  "task": "ستتأخر شحنة ثلاثة أيام. اكتب رسالتين: واحدة لزميلك، وواحدة لعميل كبير."
+ },
+ "log": []
+}

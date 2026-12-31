@@ -1,0 +1,121 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A note on the fridge",
+  "titleAr": "ورقة على الثلاجة",
+  "goalAr": "تكتب رسالة قصيرة جدًا فيها المطلوب والوقت",
+  "plan": [
+   "ابدأ باسمه",
+   "قل أين أنت ومتى تعود",
+   "اطلب شيئًا واحدًا بـ Please",
+   "اختم باسمك"
+  ],
+  "phrases": [
+   {
+    "en": "I am at",
+    "ar": "أنا في"
+   },
+   {
+    "en": "I'll be back at",
+    "ar": "سأعود في"
+   },
+   {
+    "en": "Please",
+    "ar": "من فضلك"
+   },
+   {
+    "en": "Thanks",
+    "ar": "شكرًا"
+   }
+  ],
+  "good": [
+   "Sami,",
+   "I am at the dentist. I'll be back at eleven. Please feed the cat. Her food is under the sink.",
+   "Thanks!",
+   "Dana"
+  ],
+  "weak": [
+   "Sami I go dentist and come back later and you feed cat ok"
+  ],
+  "differences": [
+   "الوقت الدقيق at eleven أنفع من later.",
+   "كلمة Please تجعل الأمر طلبًا لطيفًا.",
+   "الجيد يقول أين الطعام، فلا يحتاج سامي إلى الاتصال ليسأل."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "I'll be back ____ noon.",
+    "answers": [
+     "at"
+    ],
+    "why": "at مع الساعة وnoon."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: من فضلك أغلق النوافذ.",
+    "given": "",
+    "answers": [
+     "Please close the windows.",
+     "Close the windows, please.",
+     "Please shut the windows."
+    ],
+    "why": "الأمر بأصل الفعل."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها ألطف بـ Please",
+    "given": "Call Dad.",
+    "answers": [
+     "Please call Dad.",
+     "Call Dad, please."
+    ],
+    "why": "please في الأول أو الآخر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'll be back in five o'clock.",
+    "answers": [
+     "I'll be back at five o'clock.",
+     "I'll be back at five."
+    ],
+    "why": "at مع الساعة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المفتاح تحت الحصيرة.",
+    "given": "",
+    "answers": [
+     "The key is under the mat."
+    ],
+    "why": "is بين المفتاح والمكان."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 12-45",
+    "ar": "من 12 إلى 45 كلمة"
+   },
+   {
+    "test": "has please",
+    "ar": "فيها كلمة please"
+   },
+   {
+    "test": "has at",
+    "ar": "ذكرت وقت العودة أو المكان بـ at"
+   },
+   {
+    "test": "none later",
+    "ar": "لم تكتب later بدل الوقت الدقيق"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع القارئ أن ينفذ الطلب دون أن يسألك"
+   }
+  ],
+  "task": "ستخرج من البيت قبل أن يصحو أخوك. اكتب له ورقة: أين ذهبت، ومتى تعود، وشيء واحد تريده منه."
+ },
+ "log": []
+}

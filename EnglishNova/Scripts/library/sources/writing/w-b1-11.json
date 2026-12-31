@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Asking for an accessible version",
+  "titleAr": "طلب نسخة ميسّرة",
+  "goalAr": "تطلب حقك في الوصول بوضوح وثقة",
+  "plan": [
+   "من أنت وأي دورة",
+   "ما الذي تحتاجه بالضبط ولماذا يفيد",
+   "حل سهل يمكنهم تنفيذه",
+   "عرض للمساعدة"
+  ],
+  "phrases": [
+   {
+    "en": "I have registered for",
+    "ar": "سجلت في"
+   },
+   {
+    "en": "I use a screen reader",
+    "ar": "أستعمل قارئ شاشة"
+   },
+   {
+    "en": "This means that",
+    "ar": "وهذا يعني أن"
+   },
+   {
+    "en": "I'm happy to",
+    "ar": "يسعدني أن"
+   }
+  ],
+  "good": [
+   "Dear organizers,",
+   "I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and ordinary PDFs, but not with pictures of pages. The sample handout on your site is a picture.",
+   "Could you send me the slides as text files two days before each session? If a slide contains a chart, one sentence that says what it shows is enough.",
+   "I would also like someone to meet me at the entrance on the first morning and show me the room. After that I'll find my own way. I'm happy to test a file with you before the course begins.",
+   "Best regards,",
+   "Sultan Al-Harthi"
+  ],
+  "weak": [
+   "Dear Sir, I am sorry to disturb you but I am blind and I have many problems with files. I know it is difficult for you. Please help me if you can. Thank you so much and sorry again."
+  ],
+  "differences": [
+   "الضعيف يعتذر مرتين ولا يقول ما الملف المطلوب. لا يستطيع أحد أن يساعده.",
+   "الجيد يشرح الأداة في نصف جملة، ثم يحدد الصيغة والموعد.",
+   "«After that I'll find my own way» تحدد حجم المساعدة، فلا يخمن المنظمون.",
+   "طلب النسخة الميسّرة حق عادي، فلا يحتاج إلى sorry."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "احذف الاعتذار واطلب بـ Could you",
+    "given": "I'm sorry to disturb you, but maybe you can send me a text file.",
+    "answers": [
+     "Could you send me a text file?",
+     "Could you please send me a text file?"
+    ],
+    "why": "طلب عادي وواضح."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأ الجملة الثانية بـ This means that",
+    "given": "I use a screen reader. I can't read photos of text.",
+    "answers": [
+     "I use a screen reader. This means that I can't read photos of text.",
+     "I use a screen reader. This means I can't read photos of text."
+    ],
+    "why": "تشرح الأثر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I have registered in the course since last week.",
+    "answers": [
+     "I registered for the course last week.",
+     "I have been registered for the course since last week."
+    ],
+    "why": "register for، والوقت المحدد بالماضي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: جملة واحدة تكفي.",
+    "given": "",
+    "answers": [
+     "One sentence is enough."
+    ],
+    "why": "تصغير الطلب يسهله."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Could you describe the chart ____ one sentence?",
+    "answers": [
+     "in"
+    ],
+    "why": "«في جملة واحدة» in one sentence."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 80-180",
+    "ar": "من 80 إلى 180 كلمة"
+   },
+   {
+    "test": "has could you / i would like / i'd like / please",
+    "ar": "طلب صريح"
+   },
+   {
+    "test": "has text / file / files / braille / large print / audio",
+    "ar": "حددت الصيغة"
+   },
+   {
+    "test": "none sorry / disturb / problem / problems",
+    "ar": "لا اعتذار عن حق عادي"
+   },
+   {
+    "test": "self",
+    "ar": "يعرف المنظم ماذا يفعل غدًا"
+   }
+  ],
+  "task": "ستحضر دورة تدريبية، والملفات صور لا يقرؤها قارئ الشاشة، والمبنى جديد عليك. اكتب إلى المنظمين بما تحتاج."
+ },
+ "log": []
+}

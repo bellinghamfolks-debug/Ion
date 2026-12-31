@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "How it is made",
+  "titleAr": "كيف يُصنع؟",
+  "goalAr": "تصف عملية بالمبني للمجهول",
+  "plan": [
+   "ما الشيء ومن أين يبدأ",
+   "أربع خطوات بالمبني للمجهول",
+   "تفصيل قد يفاجئ القارئ"
+  ],
+  "phrases": [
+   {
+    "en": "is made from",
+    "ar": "يُصنع من"
+   },
+   {
+    "en": "are left in the dark",
+    "ar": "تُترك في الظلام"
+   },
+   {
+    "en": "turns back into",
+    "ar": "يعود إلى"
+   },
+   {
+    "en": "Once",
+    "ar": "ما إن"
+   }
+  ],
+  "good": [
+   "Rose water is made from flowers that are picked before sunrise, while the oil is still inside them. The petals are weighed, and then they are poured into a large copper pot with clean water. The pot is closed and heated slowly for several hours. The steam travels through a pipe, where it is cooled, and it turns back into water with the smell of the flowers in it.",
+   "Once the bottles are filled, they are left in the dark for a few weeks. What surprises most visitors is the arithmetic: a bag of petals as heavy as a small child gives only a few bottles."
+  ],
+  "weak": [
+   "They take the flowers and they put them in the pot and they put water and they heat it. Then they put it in bottles. They sell it. It smells good."
+  ],
+  "differences": [
+   "they تتكرر سبع مرات ولا تعني أحدًا محددًا. المبني للمجهول يبقي الضوء على الورد.",
+   "أفعال دقيقة: picked, weighed, poured, cooled بدل put أربع مرات.",
+   "التفصيل الأخير يعطي القارئ شيئًا يحكيه لغيره."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They wash the dates by hand.",
+    "answers": [
+     "The dates are washed by hand."
+    ],
+    "why": "الضوء على التمر."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "Workers cut the wool in spring.",
+    "answers": [
+     "The wool is cut in spring."
+    ],
+    "why": "لا يهم من."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The bread is bake for ten minutes.",
+    "answers": [
+     "The bread is baked for ten minutes."
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة leave",
+    "given": "The clay pots are ____ in the sun for two days.",
+    "answers": [
+     "left"
+    ],
+    "why": "leave ثم left."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Once",
+    "given": "The water boils. Then the tea is added.",
+    "answers": [
+     "Once the water boils, the tea is added.",
+     "Once the water has boiled, the tea is added."
+    ],
+    "why": "تتابع مباشر."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 70-170",
+    "ar": "من 70 إلى 170 كلمة"
+   },
+   {
+    "test": "has is made / are made / is produced / are produced / is prepared",
+    "ar": "بدأت بما يُصنع منه"
+   },
+   {
+    "test": "has then / once / after / before / finally",
+    "ar": "رتبت الخطوات"
+   },
+   {
+    "test": "none they take / they put",
+    "ar": "لا they مبهمة"
+   },
+   {
+    "test": "self",
+    "ar": "فيه تفصيل يفاجئ من لا يعرف"
+   }
+  ],
+  "task": "صف كيف يُصنع شيء من بلدك: خبز أو عطر أو سجاد أو تمر معلب. ركز على الخطوات لا على العامل."
+ },
+ "log": []
+}

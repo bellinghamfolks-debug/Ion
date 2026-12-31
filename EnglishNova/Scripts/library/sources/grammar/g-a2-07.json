@@ -1,0 +1,250 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Some, any, no",
+  "titleAr": "بعض وأي ولا شيء",
+  "explain": [
+   "نستعمل some في الإثبات وفي السؤال الذي ننتظر جوابه بنعم، كالعرض والطلب: Would you like some tea?",
+   "نستعمل any في النفي وفي السؤال العام. وno تنفي وحدها، فلا نجمعها مع don't."
+  ],
+  "forms": [
+   {
+    "form": "some",
+    "when": "إثبات، عرض، طلب"
+   },
+   {
+    "form": "any",
+    "when": "نفي وسؤال"
+   },
+   {
+    "form": "no + اسم",
+    "when": "نفي بلا not"
+   },
+   {
+    "form": "something / anything / nothing",
+    "when": "شيء، أي شيء، لا شيء"
+   }
+  ],
+  "examples": [
+   {
+    "en": "There's some rice in the pot.",
+    "ar": "في القدر بعض الأرز."
+   },
+   {
+    "en": "I don't have any change.",
+    "ar": "ليس معي أي فكة."
+   },
+   {
+    "en": "Do you have any questions?",
+    "ar": "هل عندك أسئلة؟"
+   },
+   {
+    "en": "Can I have some water?",
+    "ar": "هل لي ببعض الماء؟"
+   },
+   {
+    "en": "There's no signal here.",
+    "ar": "لا توجد إشارة هنا."
+   },
+   {
+    "en": "Nobody knows his real name.",
+    "ar": "لا أحد يعرف اسمه الحقيقي."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I don't have some money.",
+    "right": "I don't have any money.",
+    "whyAr": "مع النفي نستعمل any."
+   },
+   {
+    "wrong": "I don't know nothing.",
+    "right": "I don't know anything.",
+    "whyAr": "نفي واحد يكفي."
+   },
+   {
+    "wrong": "There isn't no bread.",
+    "right": "There is no bread.",
+    "whyAr": "لا نجمع isn't وno."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "We have ____ eggs, but no milk.",
+    "choices": [
+     "some",
+     "any",
+     "a"
+    ],
+    "answer": "some",
+    "why": "إثبات مع جمع."
+   },
+   {
+    "q": "Would you like ____ coffee?",
+    "choices": [
+     "some",
+     "any one",
+     "a some"
+    ],
+    "answer": "some",
+    "why": "عرض ننتظر قبوله."
+   },
+   {
+    "q": "She didn't say ____.",
+    "choices": [
+     "anything",
+     "nothing",
+     "something"
+    ],
+    "answer": "anything",
+    "why": "النفي موجود في didn't."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليس عندي أي أصدقاء هنا.",
+    "given": "",
+    "answers": [
+     "I don't have any friends here.",
+     "I have no friends here."
+    ],
+    "why": "any مع النفي، أو no وحدها."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بكلمة no",
+    "given": "There isn't any time.",
+    "answers": [
+     "There is no time.",
+     "There's no time."
+    ],
+    "why": "تحل no محل isn't any."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I didn't see nobody.",
+    "answers": [
+     "I didn't see anybody.",
+     "I didn't see anyone.",
+     "I saw nobody."
+    ],
+    "why": "نفي واحد فقط."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل تريد شيئًا؟ عرض على ضيف",
+    "given": "",
+    "answers": [
+     "Do you want something?",
+     "Would you like something?",
+     "Do you want anything?",
+     "Would you like anything?"
+    ],
+    "why": "something ألطف في العرض."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "I bought some fruit.",
+    "answers": [
+     "I didn't buy any fruit.",
+     "I bought no fruit.",
+     "I did not buy any fruit."
+    ],
+    "why": "تتحول some إلى any."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال عام",
+    "given": "They have some free rooms.",
+    "answers": [
+     "Do they have any free rooms?"
+    ],
+    "why": "تتحول some إلى any."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The fridge is empty. There's ____ in it.",
+    "answers": [
+     "nothing"
+    ],
+    "why": "معنى النفي داخل nothing."
+   },
+   {
+    "kind": "say",
+    "ask": "أمام ضيفك طبق تمر. اعرض عليه",
+    "given": "",
+    "answers": [
+     "Would you like some dates?",
+     "Do you want some dates?",
+     "Have some dates.",
+     "Please have some dates."
+    ],
+    "why": "some في العرض."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There aren't some chairs.",
+    "answers": [
+     "There aren't any chairs.",
+     "There are no chairs."
+    ],
+    "why": "مع النفي any."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Is there ____ sugar in this tea?",
+    "answers": [
+     "any"
+    ],
+    "why": "سؤال عام."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بكلمة no",
+    "given": "We don't have any news.",
+    "answers": [
+     "We have no news."
+    ],
+    "why": "نحذف don't مع no."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم آكل شيئًا اليوم.",
+    "given": "",
+    "answers": [
+     "I didn't eat anything today.",
+     "I haven't eaten anything today.",
+     "I ate nothing today."
+    ],
+    "why": "anything مع النفي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Nobody didn't help me.",
+    "answers": [
+     "Nobody helped me."
+    ],
+    "why": "كلمة nobody نفي كامل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm thirsty. Can I have ____ juice?",
+    "answers": [
+     "some"
+    ],
+    "why": "طلب."
+   }
+  ]
+ },
+ "log": []
+}

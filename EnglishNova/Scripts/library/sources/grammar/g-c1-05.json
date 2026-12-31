@@ -1,0 +1,240 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "I suggest that he be told: the subjunctive",
+  "titleAr": "صيغة الطلب الرسمية بعد that",
+  "explain": [
+   "بعد أفعال الطلب والتوصية مثل insist وrecommend وdemand وسواها، وبعد it is essential that، يبقى الفعل في أصله مع كل الأشخاص: We recommend that he see a doctor. لا s ولا ماضٍ.",
+   "النفي بـ not قبل الفعل مباشرة: that she not travel. والمبني للمجهول بـ be: that it be delayed. وفي الكلام اليومي يضع كثيرون should: that he should see."
+  ],
+  "forms": [
+   {
+    "form": "insist / demand / recommend that + فعل بأصله",
+    "when": "that she leave"
+   },
+   {
+    "form": "it is vital / essential that + فعل بأصله",
+    "when": "that he know"
+   },
+   {
+    "form": "that … not + فعل",
+    "when": "النفي"
+   },
+   {
+    "form": "that … be + ت3",
+    "when": "المجهول"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The judge ordered that he pay a fine.",
+    "ar": "أمر القاضي أن يدفع غرامة."
+   },
+   {
+    "en": "I suggest that she take a few days off.",
+    "ar": "أقترح أن تأخذ بضعة أيام إجازة."
+   },
+   {
+    "en": "It is essential that everyone be on time.",
+    "ar": "من الضروري أن يحضر الجميع في الموعد."
+   },
+   {
+    "en": "They asked that their names not be published.",
+    "ar": "طلبوا ألا تُنشر أسماؤهم."
+   },
+   {
+    "en": "He insisted that the door remain open.",
+    "ar": "أصر على أن يبقى الباب مفتوحًا."
+   },
+   {
+    "en": "We propose that the vote be postponed.",
+    "ar": "نقترح تأجيل التصويت."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I insist that he goes now. (أطالبه بالذهاب)",
+    "right": "I insist that he go now.",
+    "whyAr": "طلب، فالفعل في أصله بلا s."
+   },
+   {
+    "wrong": "It's vital that she doesn't be late.",
+    "right": "It's vital that she not be late.",
+    "whyAr": "النفي بـ not وحدها."
+   },
+   {
+    "wrong": "They demanded that he left.",
+    "right": "They demanded that he leave.",
+    "whyAr": "الفعل في أصله ولو كان الكلام في الماضي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The doctor recommended that my father ____ less salt.",
+    "choices": [
+     "eat",
+     "eats",
+     "ate"
+    ],
+    "answer": "eat",
+    "why": "توصية، فالفعل في أصله."
+   },
+   {
+    "q": "It is important that the form ____ before Friday.",
+    "choices": [
+     "be signed",
+     "is sign",
+     "signs"
+    ],
+    "answer": "be signed",
+    "why": "مبني للمجهول بـ be."
+   },
+   {
+    "q": "\"He insists that she lives in Rome.\" Here the speaker ____.",
+    "choices": [
+     "is sure it is a fact",
+     "wants her to move to Rome",
+     "forbids her to live in Rome"
+    ],
+    "answer": "is sure it is a fact",
+    "why": "lives بحرف s خبر، لا طلب."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ I recommend that",
+    "given": "He should wait.",
+    "answers": [
+     "I recommend that he wait."
+    ],
+    "why": "بلا s."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ They demanded that",
+    "given": "\"You must return the money,\" they told her.",
+    "answers": [
+     "They demanded that she return the money."
+    ],
+    "why": "بلا s ولا ماضٍ."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ It is essential that",
+    "given": "He must not be told.",
+    "answers": [
+     "It is essential that he not be told."
+    ],
+    "why": "not قبل be."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول وابدأ بـ We propose that",
+    "given": "We propose cutting the budget.",
+    "answers": [
+     "We propose that the budget be cut."
+    ],
+    "why": "be مع التصريف الثالث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My lawyer insisted that I should to read every page.",
+    "answers": [
+     "My lawyer insisted that I read every page.",
+     "My lawyer insisted that I should read every page."
+    ],
+    "why": "لا to بعد should."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The manager requested that each employee submits a plan.",
+    "answers": [
+     "The manager requested that each employee submit a plan."
+    ],
+    "why": "طلب، فلا s."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة be",
+    "given": "It is vital that she ____ present at the hearing.",
+    "answers": [
+     "be"
+    ],
+    "why": "be في أصلها مع كل الأشخاص."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم وابدأ بـ I suggest that: أقترح أن يتصل بها.",
+    "given": "",
+    "answers": [
+     "I suggest that he call her.",
+     "I suggest that he should call her."
+    ],
+    "why": "بلا s."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بأسلوب عادي مستعملًا want",
+    "given": "The owner demands that we leave.",
+    "answers": [
+     "The owner wants us to leave."
+    ],
+    "why": "في الكلام اليومي want شخص to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The neighbors asked that he doesn't play the drums at night.",
+    "answers": [
+     "The neighbors asked that he not play the drums at night.",
+     "The neighbors asked him not to play the drums at night."
+    ],
+    "why": "not قبل الفعل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ The teacher insisted that",
+    "given": "\"Rewrite the essay,\" the teacher told him.",
+    "answers": [
+     "The teacher insisted that he rewrite the essay."
+    ],
+    "why": "الفعل في أصله."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتبها بالأسلوب الرسمي",
+    "given": "It is crucial that the water is boiled first.",
+    "answers": [
+     "It is crucial that the water be boiled first."
+    ],
+    "why": "be مع التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة have",
+    "given": "I recommend that she ____ the car checked before the trip.",
+    "answers": [
+     "have"
+    ],
+    "why": "بلا s، فلا نقول has."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ He asked that",
+    "given": "\"Don't record the call,\" he said.",
+    "answers": [
+     "He asked that the call not be recorded.",
+     "He asked that we not record the call.",
+     "He asked that I not record the call."
+    ],
+    "why": "not قبل الفعل."
+   }
+  ]
+ },
+ "log": []
+}

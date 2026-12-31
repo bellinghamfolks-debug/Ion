@@ -1,0 +1,128 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "An email to a teacher",
+  "titleAr": "رسالة إلى معلم",
+  "goalAr": "تكتب رسالة رسمية قصيرة لها موضوع واضح",
+  "plan": [
+   "سطر الموضوع",
+   "Dear مع اللقب والاسم",
+   "الغياب والسبب ثم السؤال ثم الطلب",
+   "Best regards واسمك"
+  ],
+  "phrases": [
+   {
+    "en": "Dear Ms.",
+    "ar": "الأستاذة العزيزة"
+   },
+   {
+    "en": "I'm writing to",
+    "ar": "أكتب إليك لكي"
+   },
+   {
+    "en": "Would it be possible to",
+    "ar": "هل يمكن أن"
+   },
+   {
+    "en": "Best regards",
+    "ar": "مع أطيب التحيات"
+   }
+  ],
+  "good": [
+   "Subject: Absence on Wednesday",
+   "Dear Ms. Collins,",
+   "I'm writing to let you know that I will miss Wednesday's class because I have a hospital appointment. Could you tell me what the homework is? Would it be possible to send the handout as a text file? My phone can read text aloud, but it can't read photos of pages well.",
+   "Best regards,",
+   "Yazan Haddad"
+  ],
+  "weak": [
+   "hi teacher i will not come wednesday i am sick send me homework and papers thanks bye"
+  ],
+  "differences": [
+   "سطر الموضوع يجعل المعلمة تعرف الخبر قبل أن تفتح الرسالة.",
+   "الطلب معه سببه: الهاتف يقرأ النص ولا يقرأ الصور. لا حاجة إلى اعتذار عن ذلك.",
+   "Ms. واسم العائلة بدل hi teacher. في الإنجليزية لا ننادي أحدًا بكلمة teacher."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Could you tell me",
+    "given": "What is the homework?",
+    "answers": [
+     "Could you tell me what the homework is?"
+    ],
+    "why": "ترتيب الجملة بعد what."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح التحية: اسم المعلم David Lee",
+    "given": "Dear Mr. David,",
+    "answers": [
+     "Dear Mr. Lee,",
+     "Dear Mr. Lee"
+    ],
+    "why": "Mr. مع اسم العائلة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أكتب لأخبرك بأنني سأتأخر.",
+    "given": "",
+    "answers": [
+     "I'm writing to let you know that I will be late.",
+     "I'm writing to let you know that I'll be late.",
+     "I am writing to let you know that I will be late.",
+     "I'm writing to tell you that I will be late.",
+     "I'm writing to tell you that I'll be late."
+    ],
+    "why": "افتتاح رسمي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Would it be ____ to change the date?",
+    "answers": [
+     "possible",
+     "OK",
+     "okay"
+    ],
+    "why": "طلب رسمي لطيف."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتب سطر موضوع من كلمتين إلى أربع يبدأ بـ Question",
+    "given": "You want to ask about Monday's exam.",
+    "answers": [
+     "Question about Monday's exam",
+     "Question about the exam",
+     "Question about Monday's exam.",
+     "Question about the exam on Monday"
+    ],
+    "why": "الموضوع يقول المطلوب."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-120",
+    "ar": "من 40 إلى 120 كلمة"
+   },
+   {
+    "test": "has dear",
+    "ar": "بدأت بـ Dear"
+   },
+   {
+    "test": "has could you / would it be possible / i would be grateful",
+    "ar": "طلبت بلطف"
+   },
+   {
+    "test": "has regards / sincerely / best wishes",
+    "ar": "ختمت ختامًا رسميًا"
+   },
+   {
+    "test": "none hi teacher / bye",
+    "ar": "لا عبارات عامية"
+   }
+  ],
+  "task": "ستغيب عن درس الأربعاء. اكتب إلى معلمك: أخبره بالسبب، واسأله عن الواجب، واطلب إرسال الأوراق بصيغة يقرؤها هاتفك."
+ },
+ "log": []
+}

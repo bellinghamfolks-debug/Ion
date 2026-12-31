@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "This, that, these, those",
+  "titleAr": "هذا وذلك وهؤلاء",
+  "explain": [
+   "اختر الكلمة بسؤالين: هل الشيء قريب أم بعيد؟ وهل هو واحد أم أكثر؟",
+   "على الهاتف نستعمل this للتعريف بأنفسنا: This is Sara. ونسأل عن المتصل بـ Is that أو Is this."
+  ],
+  "forms": [
+   {
+    "form": "this",
+    "when": "واحد قريب"
+   },
+   {
+    "form": "these",
+    "when": "أكثر من واحد، قريب"
+   },
+   {
+    "form": "that",
+    "when": "واحد بعيد، أو شيء قيل قبل لحظة"
+   },
+   {
+    "form": "those",
+    "when": "أكثر من واحد، بعيد"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This bread is fresh.",
+    "ar": "هذا الخبز طازج."
+   },
+   {
+    "en": "These stairs are wet.",
+    "ar": "هذه الدرجات مبللة."
+   },
+   {
+    "en": "That noise is from the street.",
+    "ar": "ذلك الضجيج من الشارع."
+   },
+   {
+    "en": "Those people are from Spain.",
+    "ar": "أولئك الناس من إسبانيا."
+   },
+   {
+    "en": "Hello, this is Omar.",
+    "ar": "مرحبًا، معك عمر."
+   },
+   {
+    "en": "That's a good idea.",
+    "ar": "هذه فكرة جيدة."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "This shoes are small.",
+    "right": "These shoes are small.",
+    "whyAr": "كلمة shoes جمع."
+   },
+   {
+    "wrong": "Those is my bags.",
+    "right": "Those are my bags.",
+    "whyAr": "مع those نستعمل are."
+   },
+   {
+    "wrong": "Hello, I am Mona calling.",
+    "right": "Hello, this is Mona.",
+    "whyAr": "على الهاتف نعرّف بأنفسنا بـ this is."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The keys in my hand are Ali's. \"____ keys are Ali's.\"",
+    "choices": [
+     "These",
+     "This",
+     "Those"
+    ],
+    "answer": "These",
+    "why": "قريبة منك وجمع."
+   },
+   {
+    "q": "You hear a bus far away. \"Is ____ our bus?\"",
+    "choices": [
+     "that",
+     "these",
+     "this"
+    ],
+    "answer": "that",
+    "why": "واحدة وبعيدة."
+   },
+   {
+    "q": "A friend says, \"Let's eat at home.\" You agree: \"____ a good idea.\"",
+    "choices": [
+     "That's",
+     "These are",
+     "Those are"
+    ],
+    "answer": "That's",
+    "why": "نشير بـ that إلى كلام قيل للتو."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هذه الغرفة هادئة.",
+    "given": "",
+    "answers": [
+     "This room is quiet."
+    ],
+    "why": "غرفة واحدة قريبة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هذه الكتب لي. ابدأ بـ These",
+    "given": "",
+    "answers": [
+     "These books are mine.",
+     "These are my books."
+    ],
+    "why": "جمع قريب."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى الجمع",
+    "given": "This chair is broken.",
+    "answers": [
+     "These chairs are broken."
+    ],
+    "why": "تتغير ثلاث كلمات: these وchairs وare."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المفرد",
+    "given": "Those boxes are empty.",
+    "answers": [
+     "That box is empty."
+    ],
+    "why": "مفرد those هو that."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "These is my son.",
+    "answers": [
+     "This is my son."
+    ],
+    "why": "شخص واحد قريب."
+   },
+   {
+    "kind": "say",
+    "ask": "اتصلت بصديقك. عرّفه باسمك: خالد",
+    "given": "",
+    "answers": [
+     "Hi, this is Khalid.",
+     "Hello, this is Khalid.",
+     "This is Khalid.",
+     "It's Khalid.",
+     "Hi, it's Khalid."
+    ],
+    "why": "على الهاتف this is أو it's."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: الأطباق بعيدة عنك",
+    "given": "Can you bring me ____ plates over there?",
+    "answers": [
+     "those"
+    ],
+    "why": "جمع بعيد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما هذا الصوت؟ وهو بعيد",
+    "given": "",
+    "answers": [
+     "What is that sound?",
+     "What's that sound?",
+     "What is that noise?",
+     "What's that noise?"
+    ],
+    "why": "صوت واحد بعيد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "That apples are green.",
+    "answers": [
+     "Those apples are green."
+    ],
+    "why": "كلمة apples جمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: الهاتف في يدك",
+    "given": "Is ____ your phone?",
+    "answers": [
+     "this"
+    ],
+    "why": "واحد قريب."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى الجمع",
+    "given": "That woman is a doctor.",
+    "answers": [
+     "Those women are doctors."
+    ],
+    "why": "يتغير كل شيء، وتختفي a."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This pants are too long.",
+    "answers": [
+     "These pants are too long."
+    ],
+    "why": "كلمة pants جمع دائمًا."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: تلك السيارة سريعة.",
+    "given": "",
+    "answers": [
+     "That car is fast."
+    ],
+    "why": "سيارة واحدة بعيدة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: الأوراق أمامك",
+    "given": "____ papers are important. Keep them.",
+    "answers": [
+     "These"
+    ],
+    "why": "جمع قريب."
+   }
+  ]
+ },
+ "log": []
+}

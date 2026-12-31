@@ -1,0 +1,246 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Regular past: worked, stopped, tried",
+  "titleAr": "الماضي المنتظم بـ ed",
+  "explain": [
+   "أغلب الأفعال تأخذ ed في الماضي، مع كل الأشخاص بلا استثناء: I worked, she worked.",
+   "للنهاية ثلاثة أصوات. بعد صوت بلا اهتزاز في الحلق تُنطق تاء: worked. وبعد صوت مهتز تُنطق دالًا: called. وبعد t أو d فقط نضيف مقطعًا: wanted."
+  ],
+  "forms": [
+   {
+    "form": "+ ed",
+    "when": "open → opened"
+   },
+   {
+    "form": "+ d",
+    "when": "like → liked"
+   },
+   {
+    "form": "يتكرر الحرف",
+    "when": "stop → stopped"
+   },
+   {
+    "form": "y → ied",
+    "when": "try → tried، ولكن play → played"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I called you twice.",
+    "ar": "اتصلت بك مرتين."
+   },
+   {
+    "en": "She opened the window.",
+    "ar": "فتحت النافذة."
+   },
+   {
+    "en": "We waited for an hour.",
+    "ar": "انتظرنا ساعة."
+   },
+   {
+    "en": "He studied law in Kuwait.",
+    "ar": "درس القانون في الكويت."
+   },
+   {
+    "en": "The rain stopped at noon.",
+    "ar": "توقف المطر ظهرًا."
+   },
+   {
+    "en": "They moved to a new house last month.",
+    "ar": "انتقلوا إلى بيت جديد الشهر الماضي."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Yesterday I call my friend.",
+    "right": "Yesterday I called my friend.",
+    "whyAr": "وجود yesterday لا يغني عن ed."
+   },
+   {
+    "wrong": "She was finish her work.",
+    "right": "She finished her work.",
+    "whyAr": "لا نضع was قبل فعل ماضٍ بسيط."
+   },
+   {
+    "wrong": "He stoped the car.",
+    "right": "He stopped the car.",
+    "whyAr": "يتكرر الحرف بعد حركة قصيرة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which verb has an extra syllable in the past?",
+    "choices": [
+     "wanted",
+     "walked",
+     "cleaned"
+    ],
+    "answer": "wanted",
+    "why": "المقطع الزائد بعد t وd فقط."
+   },
+   {
+    "q": "We ____ the kitchen before dinner.",
+    "choices": [
+     "cleaned",
+     "were clean",
+     "cleanning"
+    ],
+    "answer": "cleaned",
+    "why": "فعل تم في الماضي."
+   },
+   {
+    "q": "The past of \"carry\" is ____.",
+    "choices": [
+     "carried",
+     "carryed",
+     "carred"
+    ],
+    "answer": "carried",
+    "why": "بعد حرف ساكن تصير y ied."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Yesterday",
+    "given": "I walk to work.",
+    "answers": [
+     "Yesterday I walked to work.",
+     "Yesterday, I walked to work."
+    ],
+    "why": "نضيف ed."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ساعدت أمي في المطبخ.",
+    "given": "",
+    "answers": [
+     "I helped my mother in the kitchen.",
+     "I helped my mom in the kitchen."
+    ],
+    "why": "ماضي help هو helped."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي plan",
+    "given": "We ____ the trip together.",
+    "answers": [
+     "planned"
+    ],
+    "why": "يتكرر حرف n."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي cry",
+    "given": "The little girl ____ all night.",
+    "answers": [
+     "cried"
+    ],
+    "why": "تصير y ied."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They arrive late last night.",
+    "answers": [
+     "They arrived late last night."
+    ],
+    "why": "last night وقت مضى."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: انتهى الدرس قبل ساعة.",
+    "given": "",
+    "answers": [
+     "The lesson ended an hour ago.",
+     "The class ended an hour ago.",
+     "The lesson finished an hour ago.",
+     "The class finished an hour ago."
+    ],
+    "why": "كلمة ago تأتي بعد المدة."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك زميل: What did you do last night? قل إنك شاهدت فيلمًا",
+    "given": "",
+    "answers": [
+     "I watched a movie.",
+     "I watched a film."
+    ],
+    "why": "ماضٍ منتظم."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I was enjoyed the party.",
+    "answers": [
+     "I enjoyed the party."
+    ],
+    "why": "احذف was."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر now إلى last year وما يلزم",
+    "given": "She lives in Beirut now.",
+    "answers": [
+     "She lived in Beirut last year."
+    ],
+    "why": "الفعل ينتهي بـ e فنضيف d."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لعب الأولاد كرة القدم.",
+    "given": "",
+    "answers": [
+     "The boys played football.",
+     "The boys played soccer.",
+     "The children played football.",
+     "The kids played football."
+    ],
+    "why": "قبل y حرف متحرك، فلا تتغير."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Last night",
+    "given": "He cooks dinner for us.",
+    "answers": [
+     "Last night he cooked dinner for us.",
+     "Last night, he cooked dinner for us."
+    ],
+    "why": "ماضٍ منتظم مع كل الأشخاص."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب ماضي drop",
+    "given": "I ____ my phone in the water.",
+    "answers": [
+     "dropped"
+    ],
+    "why": "يتكرر حرف p."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My uncle visit us two days ago.",
+    "answers": [
+     "My uncle visited us two days ago."
+    ],
+    "why": "كلمة ago تدل على الماضي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: غسلت السيارة أمس.",
+    "given": "",
+    "answers": [
+     "I washed the car yesterday.",
+     "Yesterday I washed the car."
+    ],
+    "why": "نضيف ed."
+   }
+  ]
+ },
+ "log": []
+}

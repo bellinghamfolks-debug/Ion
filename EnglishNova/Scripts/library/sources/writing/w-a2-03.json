@@ -1,0 +1,126 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Directions to my home",
+  "titleAr": "كيف تصل إلى بيتي",
+  "goalAr": "تكتب خطوات واضحة يتبعها غريب",
+  "plan": [
+   "نقطة البداية",
+   "خطوات بالترتيب، في كل خطوة علامة يراها أو يسأل عنها",
+   "ماذا يفعل إذا تجاوز المكان",
+   "رقمك"
+  ],
+  "phrases": [
+   {
+    "en": "Go straight",
+    "ar": "امشِ مستقيمًا"
+   },
+   {
+    "en": "Turn left",
+    "ar": "انعطف يسارًا"
+   },
+   {
+    "en": "until you",
+    "ar": "حتى"
+   },
+   {
+    "en": "If you see",
+    "ar": "إذا رأيت"
+   }
+  ],
+  "good": [
+   "Take the metro to Green Square and use exit B. Go straight for about five minutes until you reach a small mosque. Turn left there, just before the bakery. My building is the third one on the right, and the door is blue. If you see a gas station, you have gone too far. Call me when you arrive, and I'll come down."
+  ],
+  "weak": [
+   "Go from metro and go and then left and then you find mosque and my home is near. It is easy."
+  ],
+  "differences": [
+   "near وeasy لا تساعدان من ضل الطريق. «الثالث على اليمين» تساعده.",
+   "كل خطوة أمر بأصل الفعل: Take, Go, Turn.",
+   "جملة If you see a gas station تنقذ الضيف حين يخطئ."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Keep walking ____ you see the bridge.",
+    "answers": [
+     "until",
+     "till"
+    ],
+    "why": "حتى نقطة معينة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: انعطف يمينًا عند الإشارة.",
+    "given": "",
+    "answers": [
+     "Turn right at the traffic light.",
+     "Turn right at the traffic lights.",
+     "Turn right at the light.",
+     "Turn right at the lights."
+    ],
+    "why": "at مع نقطة محددة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The bank is in the right side.",
+    "answers": [
+     "The bank is on the right side.",
+     "The bank is on the right.",
+     "The bank is on the right-hand side."
+    ],
+    "why": "حرف الجر مع الجهات on."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعل الوصف أدق بـ second",
+    "given": "The house is on the left. There is one house before it.",
+    "answers": [
+     "The house is the second one on the left.",
+     "It's the second house on the left.",
+     "The house is the second on the left.",
+     "It is the second house on the left."
+    ],
+    "why": "الترتيب أدق من on the left وحدها."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: إذا وصلت إلى المدرسة فقد تجاوزت المكان.",
+    "given": "",
+    "answers": [
+     "If you reach the school, you have gone too far.",
+     "If you reach the school, you've gone too far.",
+     "If you get to the school, you've gone too far.",
+     "If you get to the school, you have gone too far."
+    ],
+    "why": "جملة إنقاذ."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 35-110",
+    "ar": "من 35 إلى 110 كلمات"
+   },
+   {
+    "test": "has turn",
+    "ar": "فيها turn مع اتجاه"
+   },
+   {
+    "test": "has until / past / before / after / next to / opposite",
+    "ar": "في الخطوات علامات"
+   },
+   {
+    "test": "has if",
+    "ar": "ذكرت ماذا يفعل إذا أخطأ"
+   },
+   {
+    "test": "none easy",
+    "ar": "لم تكتب it is easy"
+   }
+  ],
+  "task": "سيزورك ضيف لا يعرف الحي ولا يستعمل الخرائط. اكتب له الطريق من أقرب محطة أو شارع معروف إلى بابك."
+ },
+ "log": []
+}

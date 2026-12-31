@@ -1,0 +1,121 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My morning",
+  "titleAr": "صباحي",
+  "goalAr": "ترتب أفعال يومك بكلمات الترتيب",
+  "plan": [
+   "اكتب خمسة أفعال بالترتيب",
+   "ضع الساعة مع فعلين",
+   "اربط بينها بـ then وafter that"
+  ],
+  "phrases": [
+   {
+    "en": "I get up at",
+    "ar": "أستيقظ في"
+   },
+   {
+    "en": "Then",
+    "ar": "ثم"
+   },
+   {
+    "en": "After that",
+    "ar": "بعد ذلك"
+   },
+   {
+    "en": "I leave home at",
+    "ar": "أخرج من البيت في"
+   }
+  ],
+  "good": [
+   "I get up at half past five. First, I pray and make coffee. Then I read the news on my phone. After that, I wake my children up. We eat together. I leave home at seven."
+  ],
+  "weak": [
+   "I get up and pray and make coffee and read and wake children and eat and leave."
+  ],
+  "differences": [
+   "كلمات الترتيب First وThen وAfter that تقود القارئ، أما and المكررة فتتعبه.",
+   "ساعتان فقط تكفيان ليعرف القارئ طول الصباح.",
+   "جمل قصيرة ومتوسطة معًا: «We eat together» قصيرة وتريح."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "I start work ____ eight.",
+    "answers": [
+     "at"
+    ],
+    "why": "at مع الساعة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ then",
+    "given": "I wash my face. I get dressed.",
+    "answers": [
+     "I wash my face, then I get dressed.",
+     "I wash my face, and then I get dressed.",
+     "I wash my face. Then I get dressed.",
+     "I wash my face and then I get dressed.",
+     "I wash my face, then get dressed."
+    ],
+    "why": "then للترتيب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "After that I am go to work.",
+    "answers": [
+     "After that I go to work.",
+     "After that, I go to work."
+    ],
+    "why": "عادة يومية بالمضارع البسيط."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أشرب القهوة في السادسة.",
+    "given": "",
+    "answers": [
+     "I drink coffee at six.",
+     "I drink coffee at six o'clock.",
+     "I have coffee at six."
+    ],
+    "why": "عادة."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتبها عن أختك",
+    "given": "I get up early and make tea.",
+    "answers": [
+     "My sister gets up early and makes tea.",
+     "She gets up early and makes tea."
+    ],
+    "why": "مع المفرد الغائب s للفعلين."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-70",
+    "ar": "من 25 إلى 70 كلمة"
+   },
+   {
+    "test": "sentences 4",
+    "ar": "أربع جمل على الأقل"
+   },
+   {
+    "test": "has then / after that / first",
+    "ar": "استعملت كلمة ترتيب"
+   },
+   {
+    "test": "has at",
+    "ar": "ذكرت ساعة بـ at"
+   },
+   {
+    "test": "self",
+    "ar": "الأفعال بترتيبها الحقيقي"
+   }
+  ],
+  "task": "اكتب ماذا تفعل كل صباح من الاستيقاظ إلى الخروج."
+ },
+ "log": []
+}

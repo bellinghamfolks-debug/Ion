@@ -1,0 +1,245 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Could you tell me where…? Polite questions",
+  "titleAr": "السؤال المهذب غير المباشر",
+  "explain": [
+   "السؤال المباشر Where is the station? قد يبدو جافًا مع الغرباء. ابدأه بعبارة لطيفة مثل Could you tell me.",
+   "بعد هذه العبارة يعود ترتيب الجملة العادية: فاعل ثم فعل، ويختفي do. ومع سؤال نعم أو لا نستعمل if."
+  ],
+  "forms": [
+   {
+    "form": "Could you tell me where … is?",
+    "when": "مكان"
+   },
+   {
+    "form": "Do you know what time … starts?",
+    "when": "يختفي do"
+   },
+   {
+    "form": "Do you know if…?",
+    "when": "سؤال نعم أو لا"
+   },
+   {
+    "form": "I wonder why…",
+    "when": "تساؤل بلا علامة استفهام"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you tell me where the exit is?",
+    "ar": "هل يمكنك أن تخبرني أين المخرج؟"
+   },
+   {
+    "en": "Do you know how much this costs?",
+    "ar": "هل تعرف كم ثمن هذا؟"
+   },
+   {
+    "en": "Do you know if the bank is open?",
+    "ar": "هل تعرف إن كان البنك مفتوحًا؟"
+   },
+   {
+    "en": "I wonder why she left.",
+    "ar": "أتساءل لماذا غادرت."
+   },
+   {
+    "en": "Can you remember what he said?",
+    "ar": "هل تتذكر ماذا قال؟"
+   },
+   {
+    "en": "I'd like to know when it will be ready.",
+    "ar": "أود أن أعرف متى سيكون جاهزًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Do you know where is my bag?",
+    "right": "Do you know where my bag is?",
+    "whyAr": "ترتيب الجملة العادية."
+   },
+   {
+    "wrong": "Can you tell me what does it mean?",
+    "right": "Can you tell me what it means?",
+    "whyAr": "تختفي does وتعود s."
+   },
+   {
+    "wrong": "Do you know that he is coming? (أسأل إن كان سيأتي)",
+    "right": "Do you know if he's coming?",
+    "whyAr": "سؤال نعم أو لا مع if."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Could you tell me what time ____?",
+    "choices": [
+     "the museum closes",
+     "does the museum close",
+     "closes the museum"
+    ],
+    "answer": "the museum closes",
+    "why": "فاعل ثم فعل."
+   },
+   {
+    "q": "Which question is best for a stranger?",
+    "choices": [
+     "Could you tell me where platform nine is?",
+     "Where platform nine is?",
+     "You know platform nine where?"
+    ],
+    "answer": "Could you tell me where platform nine is?",
+    "why": "بداية لطيفة وترتيب صحيح."
+   },
+   {
+    "q": "I'm not sure ____ this seat is free.",
+    "choices": [
+     "if",
+     "that it",
+     "does"
+    ],
+    "answer": "if",
+    "why": "نعم أو لا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Do you know",
+    "given": "What time is it?",
+    "answers": [
+     "Do you know what time it is?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Could you tell me",
+    "given": "Where is the restroom?",
+    "answers": [
+     "Could you tell me where the restroom is?"
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Do you know",
+    "given": "Does this bus go to the airport?",
+    "answers": [
+     "Do you know if this bus goes to the airport?",
+     "Do you know whether this bus goes to the airport?"
+    ],
+    "why": "نعم أو لا مع if."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ I wonder",
+    "given": "Who sent this?",
+    "answers": [
+     "I wonder who sent this."
+    ],
+    "why": "who فاعل، فلا يتغير شيء."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Can you tell me how do I get to the station?",
+    "answers": [
+     "Can you tell me how I get to the station?",
+     "Can you tell me how to get to the station?"
+    ],
+    "why": "يختفي do."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Do you know where does he live?",
+    "answers": [
+     "Do you know where he lives?"
+    ],
+    "why": "تعود s إلى الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنك أن تخبرني أين أقرب صيدلية؟",
+    "given": "",
+    "answers": [
+     "Could you tell me where the nearest pharmacy is?",
+     "Can you tell me where the nearest pharmacy is?",
+     "Could you tell me where the nearest pharmacy is, please?"
+    ],
+    "why": "is في الآخر."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد أن تعرف متى يغادر القطار التالي. اسأل موظفًا بأدب وابدأ بـ Could you tell me",
+    "given": "",
+    "answers": [
+     "Could you tell me when the next train leaves?",
+     "Could you tell me what time the next train leaves?",
+     "Could you tell me when the next train leaves, please?",
+     "Could you tell me when the next train is?"
+    ],
+    "why": "بلا does."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أعرف لماذا هو غاضب.",
+    "given": "",
+    "answers": [
+     "I don't know why he's angry.",
+     "I don't know why he is angry."
+    ],
+    "why": "ترتيب الجملة بعد why."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Do you know ____ they accept credit cards?",
+    "answers": [
+     "if",
+     "whether"
+    ],
+    "why": "نعم أو لا."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Do you remember",
+    "given": "What did she say?",
+    "answers": [
+     "Do you remember what she said?"
+    ],
+    "why": "يختفي did ويعود الماضي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Could you tell me what is your address?",
+    "answers": [
+     "Could you tell me what your address is?"
+    ],
+    "why": "is في الآخر."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ I'd like to know",
+    "given": "Is breakfast included?",
+    "answers": [
+     "I'd like to know if breakfast is included.",
+     "I'd like to know whether breakfast is included."
+    ],
+    "why": "نعم أو لا مع if."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل تعرف كم الساعة؟",
+    "given": "",
+    "answers": [
+     "Do you know what time it is?"
+    ],
+    "why": "ترتيب الجملة."
+   }
+  ]
+ },
+ "log": []
+}

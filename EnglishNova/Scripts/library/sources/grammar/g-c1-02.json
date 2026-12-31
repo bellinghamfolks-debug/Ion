@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "What I need is…: cleft sentences",
+  "titleAr": "الجملة المشطورة: إبراز كلمة واحدة",
+  "explain": [
+   "في الكلام نشدد بالصوت، وفي الكتابة نشطر الجملة لنضع الضوء على جزء منها: Sara paid → It was Sara who paid «سارة هي التي دفعت».",
+   "ولإبراز فعل أو فكرة نبدأ بـ What: What I need is sleep. وبـ All بمعنى «كل ما… هو» لتقليل الشيء."
+  ],
+  "forms": [
+   {
+    "form": "It was … who / that",
+    "when": "إبراز شخص أو شيء أو وقت"
+   },
+   {
+    "form": "What … is / was",
+    "when": "إبراز المطلوب"
+   },
+   {
+    "form": "All I want is…",
+    "when": "كل ما أريده"
+   },
+   {
+    "form": "The reason why … is that",
+    "when": "السبب"
+   }
+  ],
+  "examples": [
+   {
+    "en": "It was the driver who called for help.",
+    "ar": "السائق هو الذي طلب النجدة."
+   },
+   {
+    "en": "It was in Granada that they met.",
+    "ar": "في غرناطة التقيا."
+   },
+   {
+    "en": "What worries me is the cost.",
+    "ar": "ما يقلقني هو التكلفة."
+   },
+   {
+    "en": "All I did was ask a question.",
+    "ar": "كل ما فعلته أنني سألت سؤالًا."
+   },
+   {
+    "en": "What she did was sell the house.",
+    "ar": "الذي فعلته أنها باعت البيت."
+   },
+   {
+    "en": "It wasn't until midnight that we heard the news.",
+    "ar": "لم نسمع الخبر حتى منتصف الليل."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It was Tom he broke it.",
+    "right": "It was Tom who broke it.",
+    "whyAr": "لا بد من who أو that."
+   },
+   {
+    "wrong": "What do I need is time.",
+    "right": "What I need is time.",
+    "whyAr": "ليس سؤالًا، فلا do."
+   },
+   {
+    "wrong": "It was because of him that why I left.",
+    "right": "It was because of him that I left.",
+    "whyAr": "that تكفي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"It was yesterday that Lena resigned.\" Which question does this answer best?",
+    "choices": [
+     "When did Lena resign?",
+     "Who resigned?",
+     "What did Lena do?"
+    ],
+    "answer": "When did Lena resign?",
+    "why": "الضوء على الوقت."
+   },
+   {
+    "q": "____ annoys me most is the waiting.",
+    "choices": [
+     "What",
+     "That",
+     "Which"
+    ],
+    "answer": "What",
+    "why": "«الشيء الذي» في أول الجملة هو what."
+   },
+   {
+    "q": "It was not until 1990 ____ the bridge was finished.",
+    "choices": [
+     "that",
+     "when it",
+     "than"
+    ],
+    "answer": "that",
+    "why": "مع it was … that."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أبرز my brother وابدأ بـ It was",
+    "given": "My brother found the ring.",
+    "answers": [
+     "It was my brother who found the ring.",
+     "It was my brother that found the ring."
+    ],
+    "why": "who بعد الشخص."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز ما أريده وابدأ بـ What",
+    "given": "I want an honest answer.",
+    "answers": [
+     "What I want is an honest answer."
+    ],
+    "why": "فكرة واحدة بعد is."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ All",
+    "given": "I only asked for a glass of water.",
+    "answers": [
+     "All I asked for was a glass of water."
+    ],
+    "why": "all تغني عن only."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز المكان وابدأ بـ It was",
+    "given": "They signed the agreement in this room.",
+    "answers": [
+     "It was in this room that they signed the agreement."
+    ],
+    "why": "that مع المكان بحرف الجر."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز الفعل وابدأ بـ What he did",
+    "given": "He called the police.",
+    "answers": [
+     "What he did was call the police.",
+     "What he did was to call the police."
+    ],
+    "why": "بعد was الفعل في أصله."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "What did surprise us was his age.",
+    "answers": [
+     "What surprised us was his age."
+    ],
+    "why": "ليست سؤالًا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It was only after the storm ____ we saw the damage.",
+    "answers": [
+     "that"
+    ],
+    "why": "شطر الجملة بـ it was … that."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ It wasn't until",
+    "given": "She learned to swim when she was forty, not before.",
+    "answers": [
+     "It wasn't until she was forty that she learned to swim.",
+     "It was not until she was forty that she learned to swim."
+    ],
+    "why": "تأخر الحدث إلى ذلك الوقت."
+   },
+   {
+    "kind": "say",
+    "ask": "اتهمك زميل بأنك ألغيت الاجتماع، والمدير هو الذي ألغاه. صحح له وابدأ بـ It was",
+    "given": "",
+    "answers": [
+     "It was the manager who canceled the meeting.",
+     "It was the manager who canceled it.",
+     "It was the manager, not me.",
+     "It was the boss who canceled it.",
+     "It was the boss who canceled the meeting."
+    ],
+    "why": "إبراز الفاعل للتصحيح."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما نحتاجه هو خطة أفضل.",
+    "given": "",
+    "answers": [
+     "What we need is a better plan."
+    ],
+    "why": "what بلا do."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أبرز the noise وابدأ بـ It was",
+    "given": "The noise woke me up.",
+    "answers": [
+     "It was the noise that woke me up.",
+     "It was the noise which woke me up."
+    ],
+    "why": "that مع الشيء."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "All what I need is a chance.",
+    "answers": [
+     "All I need is a chance.",
+     "All that I need is a chance."
+    ],
+    "why": "لا what بعد all."
+   },
+   {
+    "kind": "re",
+    "ask": "أبرز ما أعجبني وابدأ بـ What",
+    "given": "I liked the ending.",
+    "answers": [
+     "What I liked was the ending."
+    ],
+    "why": "فكرة واحدة بعد was."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The reason why we failed was ____ nobody was in charge.",
+    "answers": [
+     "that"
+    ],
+    "why": "بعد the reason … was نستعمل that."
+   }
+  ]
+ },
+ "log": []
+}

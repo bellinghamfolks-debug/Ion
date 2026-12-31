@@ -1,0 +1,258 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "By this time next year: future perfect and continuous",
+  "titleAr": "المستقبل التام والمستمر",
+  "explain": [
+   "المستقبل المستمر يصف ما سيكون جاريًا عند لحظة قادمة: This time tomorrow I'll be flying. ويصلح لسؤال مهذب عن خطط شخص: Will you be using the car?",
+   "المستقبل التام ينظر إلى الوراء من نقطة قادمة: By June I'll have finished. كلمة by هي الإشارة: «بحلول»."
+  ],
+  "forms": [
+   {
+    "form": "will be + ing",
+    "when": "سيكون يفعل"
+   },
+   {
+    "form": "will have + ت3",
+    "when": "سيكون قد فعل"
+   },
+   {
+    "form": "by + وقت",
+    "when": "by Friday, by then"
+   },
+   {
+    "form": "in + مدة",
+    "when": "in two hours' time"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Don't call at eight. We'll be having dinner.",
+    "ar": "لا تتصل في الثامنة. سنكون نتعشى."
+   },
+   {
+    "en": "By Friday I'll have read the whole report.",
+    "ar": "بحلول الجمعة سأكون قد قرأت التقرير كله."
+   },
+   {
+    "en": "Will you be passing the pharmacy?",
+    "ar": "هل ستمر بالصيدلية؟"
+   },
+   {
+    "en": "They won't have finished by then.",
+    "ar": "لن يكونوا قد انتهوا بحلول ذلك الوقت."
+   },
+   {
+    "en": "In May we'll have been married for ten years.",
+    "ar": "في مايو نكون قد أكملنا عشر سنوات زواج."
+   },
+   {
+    "en": "This time next week I'll be lying on a beach.",
+    "ar": "في مثل هذا الوقت من الأسبوع القادم سأكون مستلقيًا على شاطئ."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "By 2030 they will finish the metro. (المقصود: قبل حلوله)",
+    "right": "By 2030 they will have finished the metro.",
+    "whyAr": "مع by ننظر إلى الوراء."
+   },
+   {
+    "wrong": "At ten tomorrow I will drive to work. (سأكون في الطريق)",
+    "right": "At ten tomorrow I will be driving to work.",
+    "whyAr": "نشاط جارٍ عند لحظة."
+   },
+   {
+    "wrong": "I will have finish it by noon.",
+    "right": "I will have finished it by noon.",
+    "whyAr": "التصريف الثالث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Don't come before nine. I ____ yet.",
+    "choices": [
+     "won't have woken up",
+     "won't be waking",
+     "don't wake"
+    ],
+    "answer": "won't have woken up",
+    "why": "لن يكون قد حدث."
+   },
+   {
+    "q": "This time tomorrow we ____ over the Atlantic.",
+    "choices": [
+     "will be flying",
+     "will have flown",
+     "fly"
+    ],
+    "answer": "will be flying",
+    "why": "جارٍ عند لحظة."
+   },
+   {
+    "q": "\"Will you be using the printer?\" The speaker is ____.",
+    "choices": [
+     "asking about your plans",
+     "ordering you to print",
+     "offering to print for you"
+    ],
+    "answer": "asking about your plans",
+    "why": "سؤال مهذب."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ by six",
+    "given": "I'll finish the painting at five thirty.",
+    "answers": [
+     "I'll have finished the painting by six.",
+     "I will have finished the painting by six."
+    ],
+    "why": "ننظر إلى الوراء من السادسة."
+   },
+   {
+    "kind": "re",
+    "ask": "أجب: What will you be doing at noon tomorrow?",
+    "given": "(have lunch with Sara)",
+    "answers": [
+     "I'll be having lunch with Sara.",
+     "I will be having lunch with Sara.",
+     "At noon tomorrow I'll be having lunch with Sara."
+    ],
+    "why": "جارٍ عند لحظة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: بحلول نهاية السنة سأكون قد وفرت ألف دولار.",
+    "given": "",
+    "answers": [
+     "By the end of the year I'll have saved a thousand dollars.",
+     "By the end of the year, I'll have saved a thousand dollars.",
+     "By the end of the year, I will have saved a thousand dollars.",
+     "I'll have saved a thousand dollars by the end of the year."
+    ],
+    "why": "مع by ننظر إلى الوراء."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "By the time you arrive, we will left.",
+    "answers": [
+     "By the time you arrive, we will have left.",
+     "By the time you arrive, we'll have left."
+    ],
+    "why": "have ضرورية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة wait",
+    "given": "I ____ for you at the main gate at seven.",
+    "answers": [
+     "'ll be waiting",
+     "will be waiting"
+    ],
+    "why": "جارٍ عند السابعة."
+   },
+   {
+    "kind": "say",
+    "ask": "تحتاج إلى سيارة أخيك الليلة. اسأله بأدب إن كان سيستعملها",
+    "given": "",
+    "answers": [
+     "Will you be using the car tonight?",
+     "Will you be using your car tonight?",
+     "Will you be needing the car tonight?",
+     "Will you be needing your car tonight?"
+    ],
+    "why": "سؤال غير مباشر عن الخطط."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This time next month I will have living in Canada.",
+    "answers": [
+     "This time next month I will be living in Canada.",
+     "This time next month I'll be living in Canada."
+    ],
+    "why": "حالة جارية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة forget",
+    "given": "By tomorrow he ____ all about it.",
+    "answers": [
+     "will have forgotten",
+     "'ll have forgotten"
+    ],
+    "why": "بحلول الغد."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "She will have arrived by then.",
+    "answers": [
+     "She won't have arrived by then.",
+     "She will not have arrived by then."
+    ],
+    "why": "نفي will هو won't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا تتصل بعد العاشرة، سنكون نائمين.",
+    "given": "",
+    "answers": [
+     "Don't call after ten. We'll be sleeping.",
+     "Don't call after ten; we'll be sleeping.",
+     "Don't call after ten, we'll be sleeping.",
+     "Don't call after ten. We'll be asleep.",
+     "Don't call after ten, we'll be asleep."
+    ],
+    "why": "حالة عند لحظة قادمة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ by Sunday",
+    "given": "We will sell all the tickets on Saturday.",
+    "answers": [
+     "We'll have sold all the tickets by Sunday.",
+     "We will have sold all the tickets by Sunday."
+    ],
+    "why": "ننظر إلى الوراء."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Will you have finish by lunchtime?",
+    "answers": [
+     "Will you have finished by lunchtime?"
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة work",
+    "given": "Don't visit me on Friday morning. I ____ then.",
+    "answers": [
+     "'ll be working",
+     "will be working"
+    ],
+    "why": "جارٍ عند ذلك الوقت."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل ستكون قد انتهيت بحلول الثالثة؟",
+    "given": "",
+    "answers": [
+     "Will you have finished by three?",
+     "Will you have finished by three o'clock?",
+     "Will you be finished by three?",
+     "Will you have finished by 3?"
+    ],
+    "why": "by three تعني قبل الثالثة أو عندها."
+   }
+  ]
+ },
+ "log": []
+}

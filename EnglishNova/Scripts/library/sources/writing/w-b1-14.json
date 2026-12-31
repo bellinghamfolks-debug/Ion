@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A paragraph becomes an essay",
+  "titleAr": "من الفقرة إلى المقال",
+  "goalAr": "تبني مقالًا من أربع فقرات",
+  "plan": [
+   "المقدمة: موقف ثم رأيك في جملة",
+   "فقرة للسبب الأول ومثاله",
+   "فقرة للسبب الثاني ومثاله",
+   "خاتمة ترجع إلى الموقف الأول"
+  ],
+  "phrases": [
+   {
+    "en": "The first reason is",
+    "ar": "السبب الأول هو"
+   },
+   {
+    "en": "The second reason",
+    "ar": "السبب الثاني"
+   },
+   {
+    "en": "For example",
+    "ar": "مثلًا"
+   },
+   {
+    "en": "should be taught",
+    "ar": "يجب أن تُعلَّم"
+   }
+  ],
+  "good": [
+   "When my brother received his first salary, it disappeared in eleven days. He could solve equations, but nobody had ever shown him a rent contract. I think that managing money should be taught in every school.",
+   "The first reason is that mistakes with money are expensive and slow to repair. For example, a phone bought with borrowed money can cost twice its price, and a seventeen-year-old signs without reading the last page.",
+   "The second reason is less obvious: money causes silence. In many families nobody says how much things cost, so children imagine that adults always know what they are doing. A classroom is a good place to break that silence, because the numbers belong to nobody.",
+   "My brother still keeps the receipt for that phone on his wall. He calls it his only useful certificate."
+  ],
+  "weak": [
+   "There are many skills. Money is a skill and cooking is a skill and driving is a skill. Schools don't teach them. Money is important. Cooking is also important. Driving is important too. In conclusion, all skills are important and schools should teach all of them."
+  ],
+  "differences": [
+   "الضعيف يذكر ثلاث مهارات ولا يشرح واحدة. المقال يحتاج إلى فكرة واحدة عميقة.",
+   "لكل فقرة في الجيد وظيفة، وجملتها الأولى تعلنها.",
+   "الخاتمة ترجع إلى الأخ، فيشعر القارئ أن الدائرة أُغلقت."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اكتب جملة رأي وابدأ بـ I think that، واستعمل should be taught",
+    "given": "First aid in schools.",
+    "answers": [
+     "I think that first aid should be taught in schools.",
+     "I think that first aid should be taught in every school.",
+     "I think that first aid should be taught in all schools."
+    ],
+    "why": "جملة الرأي تقود المقال."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "For ____, many adults cannot read a contract.",
+    "answers": [
+     "example",
+     "instance"
+    ],
+    "why": "تقديم المثال."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The first reason is because it saves time.",
+    "answers": [
+     "The first reason is that it saves time."
+    ],
+    "why": "بعد the reason is تأتي that."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: السبب الثاني أقل وضوحًا.",
+    "given": "",
+    "answers": [
+     "The second reason is less obvious.",
+     "The second reason is less clear."
+    ],
+    "why": "انتقال إلى فقرة جديدة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما في جملة فيها but",
+    "given": "He could play chess. He couldn't boil an egg.",
+    "answers": [
+     "He could play chess, but he couldn't boil an egg.",
+     "He could play chess but he couldn't boil an egg."
+    ],
+    "why": "مفارقة تشد القارئ."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 110-240",
+    "ar": "من 110 إلى 240 كلمة"
+   },
+   {
+    "test": "paragraphs 4",
+    "ar": "أربع فقرات"
+   },
+   {
+    "test": "has the first / first / firstly / one reason",
+    "ar": "السبب الأول"
+   },
+   {
+    "test": "has the second / second / secondly / another reason",
+    "ar": "السبب الثاني"
+   },
+   {
+    "test": "has for example / for instance",
+    "ar": "مثال واحد على الأقل"
+   }
+  ],
+  "task": "ما أهم مهارة لا تعلمها المدارس؟ اكتب مقالًا من أربع فقرات: مقدمة، وسببان، وخاتمة."
+ },
+ "log": []
+}

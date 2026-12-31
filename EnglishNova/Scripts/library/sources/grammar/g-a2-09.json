@@ -1,0 +1,246 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Bigger, more expensive, better",
+  "titleAr": "المقارنة بين اثنين",
+  "explain": [
+   "الكلمات القصيرة تأخذ er: cheap, cheaper. والطويلة تأخذ more قبلها: more expensive. لا نجمع الطريقتين.",
+   "كلمة المقارنة than لا then. وثلاث كلمات شاذة: good better، bad worse، far farther."
+  ],
+  "forms": [
+   {
+    "form": "قصيرة + er",
+    "when": "old → older"
+   },
+   {
+    "form": "y → ier",
+    "when": "easy → easier"
+   },
+   {
+    "form": "حرف مكرر + er",
+    "when": "big → bigger"
+   },
+   {
+    "form": "more + طويلة",
+    "when": "more comfortable than"
+   }
+  ],
+  "examples": [
+   {
+    "en": "My new phone is lighter than the old one.",
+    "ar": "هاتفي الجديد أخف من القديم."
+   },
+   {
+    "en": "This chair is more comfortable.",
+    "ar": "هذا الكرسي مريح أكثر."
+   },
+   {
+    "en": "The weather is worse today.",
+    "ar": "الجو أسوأ اليوم."
+   },
+   {
+    "en": "Is the bus faster than the train?",
+    "ar": "هل الحافلة أسرع من القطار؟"
+   },
+   {
+    "en": "Her English is better than mine.",
+    "ar": "إنجليزيتها أفضل من إنجليزيتي."
+   },
+   {
+    "en": "This street is noisier at night.",
+    "ar": "هذا الشارع أكثر ضجيجًا ليلًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She is more taller than me.",
+    "right": "She is taller than me.",
+    "whyAr": "طريقة واحدة فقط."
+   },
+   {
+    "wrong": "My car is good than yours.",
+    "right": "My car is better than yours.",
+    "whyAr": "مقارنة good هي better."
+   },
+   {
+    "wrong": "It's cheaper that the other one.",
+    "right": "It's cheaper than the other one.",
+    "whyAr": "كلمة المقارنة than."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The stairs are ____ than the elevator, but healthier.",
+    "choices": [
+     "slower",
+     "more slow",
+     "slowest"
+    ],
+    "answer": "slower",
+    "why": "صفة قصيرة."
+   },
+   {
+    "q": "My second interview was ____ than the first.",
+    "choices": [
+     "easier",
+     "more easy",
+     "easyer"
+    ],
+    "answer": "easier",
+    "why": "تتحول y إلى ier."
+   },
+   {
+    "q": "This road is bad, but that one is even ____.",
+    "choices": [
+     "worse",
+     "badder",
+     "more bad"
+    ],
+    "answer": "worse",
+    "why": "مقارنة bad شاذة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "قارن بكلمة than وابدأ بـ The red bag",
+    "given": "The red bag costs $20. The blue bag costs $30. (cheap)",
+    "answers": [
+     "The red bag is cheaper than the blue bag.",
+     "The red bag is cheaper than the blue one."
+    ],
+    "why": "صفة قصيرة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هذا الفندق أغلى.",
+    "given": "",
+    "answers": [
+     "This hotel is more expensive."
+    ],
+    "why": "صفة طويلة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Today is more hot than yesterday.",
+    "answers": [
+     "Today is hotter than yesterday."
+    ],
+    "why": "يتكرر حرف t."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب مقارنة heavy",
+    "given": "Your suitcase is ____ than mine.",
+    "answers": [
+     "heavier"
+    ],
+    "why": "تتحول y إلى ier."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أخي أصغر مني.",
+    "given": "",
+    "answers": [
+     "My brother is younger than me.",
+     "My brother is younger than I am."
+    ],
+    "why": "بعد than نقول me في الكلام اليومي."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق: Tea or coffee? قل إن الشاي أفضل",
+    "given": "",
+    "answers": [
+     "Tea is better.",
+     "Tea is better than coffee."
+    ],
+    "why": "مقارنة good."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This exercise is difficulter.",
+    "answers": [
+     "This exercise is more difficult."
+    ],
+    "why": "صفة طويلة."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ Cars",
+    "given": "Bikes are slower than cars.",
+    "answers": [
+     "Cars are faster than bikes.",
+     "Cars are quicker than bikes."
+    ],
+    "why": "نعكس الصفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب مقارنة far",
+    "given": "The airport is ____ than I thought.",
+    "answers": [
+     "farther",
+     "further"
+    ],
+    "why": "الصيغتان مستعملتان."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل هذا الطريق أقصر؟",
+    "given": "",
+    "answers": [
+     "Is this road shorter?",
+     "Is this way shorter?",
+     "Is this route shorter?"
+    ],
+    "why": "صفة قصيرة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Health is importanter than money.",
+    "answers": [
+     "Health is more important than money."
+    ],
+    "why": "صفة طويلة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الصيف هنا أسوأ من الشتاء.",
+    "given": "",
+    "answers": [
+     "Summer here is worse than winter.",
+     "Summer is worse than winter here.",
+     "The summer here is worse than the winter."
+    ],
+    "why": "مقارنة bad."
+   },
+   {
+    "kind": "re",
+    "ask": "قارن بكلمة than وابدأ بـ Room 5",
+    "given": "Room 4 is small. Room 5 is large. (big)",
+    "answers": [
+     "Room 5 is bigger than Room 4.",
+     "Room 5 is bigger than room 4."
+    ],
+    "why": "يتكرر حرف g."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب مقارنة quiet",
+    "given": "The library is ____ than the café.",
+    "answers": [
+     "quieter",
+     "more quiet"
+    ],
+    "why": "الشائع quieter."
+   }
+  ]
+ },
+ "log": []
+}

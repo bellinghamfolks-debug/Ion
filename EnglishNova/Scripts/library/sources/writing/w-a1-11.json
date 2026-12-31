@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "What is happening in the picture",
+  "titleAr": "ماذا يحدث في الصورة؟",
+  "goalAr": "تصف مشهدًا يحدث الآن بـ ing",
+  "plan": [
+   "المكان في جملة",
+   "شخص واحد في كل جملة مع am أو is أو are",
+   "صوت تسمعه"
+  ],
+  "phrases": [
+   {
+    "en": "is waiting",
+    "ar": "ينتظر"
+   },
+   {
+    "en": "are running",
+    "ar": "يركضون"
+   },
+   {
+    "en": "is selling",
+    "ar": "يبيع"
+   },
+   {
+    "en": "I can hear",
+    "ar": "أستطيع أن أسمع"
+   }
+  ],
+  "good": [
+   "The station is full of people. An old man is waiting with a red suitcase. Two girls are running to platform four. A boy is selling water in the heat. I can hear a baby and three different phones."
+  ],
+  "weak": [
+   "The station have many people. Old man wait. Girls run. Boy sell water. They are happy."
+  ],
+  "differences": [
+   "يحدث الآن، فالصيغة is waiting وare running.",
+   "عدد ولون ورقم رصيف تجعل المشهد حقيقيًا.",
+   "«They are happy» ادعاء لا نراه في المشهد. أما الأصوات فيسمعها الكاتب فعلًا."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "A woman buying a ticket.",
+    "answers": [
+     "A woman is buying a ticket."
+    ],
+    "why": "is ضرورية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها تحدث الآن",
+    "given": "The guard opens the gate.",
+    "answers": [
+     "The guard is opening the gate."
+    ],
+    "why": "is مع ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: رجلان يحملان صندوقًا.",
+    "given": "",
+    "answers": [
+     "Two men are carrying a box."
+    ],
+    "why": "men جمع."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة sit",
+    "given": "A cat is ____ on the bench.",
+    "answers": [
+     "sitting"
+    ],
+    "why": "نضاعف t."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أستطيع أن أسمع موسيقى.",
+    "given": "",
+    "answers": [
+     "I can hear music.",
+     "I can hear some music."
+    ],
+    "why": "can ثم أصل الفعل."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 20-65",
+    "ar": "من 20 إلى 65 كلمة"
+   },
+   {
+    "test": "has is / are",
+    "ar": "استعملت is أو are قبل ing"
+   },
+   {
+    "test": "sentences 4",
+    "ar": "أربع جمل على الأقل"
+   },
+   {
+    "test": "none happy / many",
+    "ar": "بدل الكلمات العامة ذكرت تفصيلًا يُرى أو يُسمع"
+   },
+   {
+    "test": "self",
+    "ar": "كل شخص له فعل مختلف"
+   }
+  ],
+  "task": "تخيل محطة قطار مزدحمة الآن، أو اختر مكانًا تسمعه حولك. اكتب ماذا يفعل ثلاثة أشخاص."
+ },
+ "log": []
+}

@@ -1,0 +1,295 @@
+@w-a1-01|A1|Three sentences about me|ثلاث جمل عني|تكتب جملًا كاملة، فيها فعل وتنتهي بنقطة
+T: عرّف بنفسك في ثلاث جمل أو أربع: اسمك، ومن أين أنت، وماذا تعمل أو تدرس.
+O: اكتب اسمك وبلدك وعملك كلمات فقط
+O: حوّل كل كلمة إلى جملة تبدأ بـ My أو I
+O: راجع: حرف كبير في البداية ونقطة في النهاية
+*My name is|اسمي
+*I am from|أنا من
+*I live in|أسكن في
+*I work as|أعمل كـ
+G: My name is Huda. I am from Yemen, but I live in Jeddah. I work as a nurse. I like my job.
+B: my name huda, I from yemen and I live in jeddah and nurse I like
+D: كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork. في الضعيف «my name huda» بلا فعل.
+D: أسماء الأشخاص والبلدان والمدن تبدأ بحرف كبير: Huda, Yemen, Jeddah.
+D: النقطة تفصل بين الأفكار. النموذج الضعيف سلسلة واحدة طويلة.
+>fix|صحح الجملة|I from Egypt.|I am from Egypt. / I'm from Egypt.|لا جملة بلا فعل.
+>pt|أصلح الحروف الكبيرة|my name is omar.|My name is Omar.|أول الجملة واسم الشخص.
+>tr|ترجم: أعمل معلمًا.||I work as a teacher. / I am a teacher. / I'm a teacher.|المهنة المفردة تحتاج إلى a.
+>pt|ضع النقطة والحرف الكبير|I live in Oman I am a student|I live in Oman. I am a student.|فكرتان في جملتين.
+>re|اجمعهما بـ but|I am from Syria. I live in Germany.|I am from Syria, but I live in Germany. / I am from Syria but I live in Germany. / I'm from Syria, but I live in Germany.|but تصل بين أمرين مختلفين.
+K: words 12-40|من 12 إلى 40 كلمة
+K: sentences 3|ثلاث جمل على الأقل، كل واحدة تنتهي بنقطة
+K: capitals|كل جملة تبدأ بحرف كبير
+K: self|قرأت كل جملة وتأكدت أن فيها فعلًا
+@w-a1-02|A1|A note on the fridge|ورقة على الثلاجة|تكتب رسالة قصيرة جدًا فيها المطلوب والوقت
+T: ستخرج من البيت قبل أن يصحو أخوك. اكتب له ورقة: أين ذهبت، ومتى تعود، وشيء واحد تريده منه.
+O: ابدأ باسمه
+O: قل أين أنت ومتى تعود
+O: اطلب شيئًا واحدًا بـ Please
+O: اختم باسمك
+*I am at|أنا في
+*I'll be back at|سأعود في
+*Please|من فضلك
+*Thanks|شكرًا
+G: Sami,
+G: I am at the dentist. I'll be back at eleven. Please feed the cat. Her food is under the sink.
+G: Thanks!
+G: Dana
+B: Sami I go dentist and come back later and you feed cat ok
+D: الوقت الدقيق at eleven أنفع من later.
+D: كلمة Please تجعل الأمر طلبًا لطيفًا.
+D: الجيد يقول أين الطعام، فلا يحتاج سامي إلى الاتصال ليسأل.
+>fill|أكمل بحرف الجر|I'll be back ____ noon.|at|at مع الساعة وnoon.
+>tr|ترجم: من فضلك أغلق النوافذ.||Please close the windows. / Close the windows, please. / Please shut the windows.|الأمر بأصل الفعل.
+>re|اجعلها ألطف بـ Please|Call Dad.|Please call Dad. / Call Dad, please.|please في الأول أو الآخر.
+>fix|صحح الجملة|I'll be back in five o'clock.|I'll be back at five o'clock. / I'll be back at five.|at مع الساعة.
+>tr|ترجم: المفتاح تحت الحصيرة.||The key is under the mat.|is بين المفتاح والمكان.
+K: words 12-45|من 12 إلى 45 كلمة
+K: has please|فيها كلمة please
+K: has at|ذكرت وقت العودة أو المكان بـ at
+K: none later|لم تكتب later بدل الوقت الدقيق
+K: self|يستطيع القارئ أن ينفذ الطلب دون أن يسألك
+@w-a1-03|A1|My room|غرفتي|تصف مكانًا بـ there is وthere are وحروف المكان
+T: صف غرفتك أو المكان الذي تجلس فيه الآن لشخص لم يره.
+O: اختر أربعة أشياء في المكان
+O: ابدأ بأكبرها
+O: قل أين كل شيء بالنسبة إلى غيره
+*There is|يوجد
+*There are|توجد
+*next to|بجانب
+*in front of|أمام
+G: My room is small and quiet. There is a bed next to the door. There are two pillows on it, and one is very old. My desk is in front of the window. I can hear the birds from there.
+B: My room is nice. It have bed. It have desk. It have window. It have two pillow. It is nice.
+D: لوصف الموجودات نقول There is / There are، لا It have.
+D: الجيد يحدد المكان: next to the door، in front of the window. فيتخيله القارئ.
+D: تفصيل واحد حقيقي مثل صوت الطيور أقوى من تكرار nice.
+>fix|صحح الجملة|There is three chairs in the kitchen.|There are three chairs in the kitchen.|جمع.
+>tr|ترجم: يوجد مصباح بجانب السرير.||There is a lamp next to the bed. / There's a lamp next to the bed. / There is a lamp beside the bed. / There's a lamp beside the bed.|شيء واحد.
+>re|حولها إلى سؤال|There is a mirror in the bathroom.|Is there a mirror in the bathroom?|يتقدم is.
+>fill|أكمل بكلمة واحدة|The shoes are ____ front of the door.|in|العبارة in front of.
+>fix|صحح الجملة|It have a big window.|It has a big window. / There is a big window.|مع it نقول has.
+K: words 25-70|من 25 إلى 70 كلمة
+K: has there is / there are / there's|استعملت there is أو there are
+K: has next to / in front of / behind / under / between / on|حددت المكان بحرف جر
+K: none nice|لم تستعمل nice، واخترت وصفًا أدق
+K: self|يستطيع شخص لم يرَ الغرفة أن يرسمها
+@w-a1-04|A1|My morning|صباحي|ترتب أفعال يومك بكلمات الترتيب
+T: اكتب ماذا تفعل كل صباح من الاستيقاظ إلى الخروج.
+O: اكتب خمسة أفعال بالترتيب
+O: ضع الساعة مع فعلين
+O: اربط بينها بـ then وafter that
+*I get up at|أستيقظ في
+*Then|ثم
+*After that|بعد ذلك
+*I leave home at|أخرج من البيت في
+G: I get up at half past five. First, I pray and make coffee. Then I read the news on my phone. After that, I wake my children up. We eat together. I leave home at seven.
+B: I get up and pray and make coffee and read and wake children and eat and leave.
+D: كلمات الترتيب First وThen وAfter that تقود القارئ، أما and المكررة فتتعبه.
+D: ساعتان فقط تكفيان ليعرف القارئ طول الصباح.
+D: جمل قصيرة ومتوسطة معًا: «We eat together» قصيرة وتريح.
+>fill|أكمل بحرف الجر|I start work ____ eight.|at|at مع الساعة.
+>re|اجمعهما بـ then|I wash my face. I get dressed.|I wash my face, then I get dressed. / I wash my face, and then I get dressed. / I wash my face. Then I get dressed. / I wash my face and then I get dressed. / I wash my face, then get dressed.|then للترتيب.
+>fix|صحح الجملة|After that I am go to work.|After that I go to work. / After that, I go to work.|عادة يومية بالمضارع البسيط.
+>tr|ترجم: أشرب القهوة في السادسة.||I drink coffee at six. / I drink coffee at six o'clock. / I have coffee at six.|عادة.
+>re|اكتبها عن أختك|I get up early and make tea.|My sister gets up early and makes tea. / She gets up early and makes tea.|مع المفرد الغائب s للفعلين.
+K: words 25-70|من 25 إلى 70 كلمة
+K: sentences 4|أربع جمل على الأقل
+K: has then / after that / first|استعملت كلمة ترتيب
+K: has at|ذكرت ساعة بـ at
+K: self|الأفعال بترتيبها الحقيقي
+@w-a1-05|A1|Someone I love|شخص أحبه|تصف شخصًا بشكله وطبعه مع he أو she
+T: صف شخصًا قريبًا منك: من هو، وكيف شكله أو صوته، وماذا يحب، ولماذا هو مهم عندك.
+O: ابدأ بمن هو
+O: صفة للشكل أو الصوت وصفة للطبع
+O: مثال صغير يثبت الطبع
+*She never forgets|لا تنسى أبدًا
+*She has|عندها
+*She likes|تحب
+*Every|كل
+G: My grandmother is eighty. She has a soft voice and strong hands. She likes old songs and hot tea. Every Friday she calls me and asks one question: "Did you eat?" She never forgets.
+B: My grandmother is good. He is old. He is kind and he is good and I love he very much.
+D: الجدة she لا he. اختر الضمير وابقَ عليه.
+D: good كلمة عامة. اتصالها كل جمعة يُري القارئ أنها حنون دون أن تقول ذلك.
+D: مع she نضيف s: likes, calls, asks.
+>fix|صحح الجملة|My aunt have long hair.|My aunt has long hair.|مفرد غائب.
+>re|غيّر my father إلى my mother وما يلزم|My father is tall. He works in his shop.|My mother is tall. She works in her shop.|she وher.
+>tr|ترجم: له صوت جميل.||He has a beautiful voice. / He has a nice voice. / He has a lovely voice.|has للصفات الجسدية.
+>fix|صحح الجملة|I love he very much.|I love him very much.|بعد الفعل him.
+>fill|أكمل بصيغة ask|Every evening she ____ me about my day.|asks|عادة مع she.
+K: words 25-70|من 25 إلى 70 كلمة
+K: has he / she|استعملت he أو she
+K: has likes / loves / calls / works / helps / always / never / every|ذكرت عادة تدل على طبعه
+K: none good|لم تستعمل good، واخترت دليلًا بدلها
+K: self|بقي الضمير واحدًا من البداية إلى النهاية
+@w-a1-06|A1|A message to change a time|رسالة لتغيير الموعد|تعتذر وتقترح وقتًا آخر في أربع جمل
+T: اتفقت مع صديقك على اللقاء اليوم في السادسة، ولن تستطيع. اكتب له رسالة: اعتذر، واذكر السبب، واقترح وقتًا آخر، واسأله إن كان يناسبه.
+O: Hi مع الاسم ثم الاعتذار
+O: سبب قصير في جملة
+O: اقتراح محدد باليوم والساعة
+O: سؤال في النهاية
+*I'm sorry|أنا آسف
+*I can't come|لا أستطيع المجيء
+*Can we meet|هل يمكن أن نلتقي
+*Is that OK|هل هذا مناسب
+G: Hi Karim, I'm sorry, but I can't come at six today. My son is sick. Can we meet tomorrow at the same time? Is that OK with you?
+B: Hi Karim. No come today. Sorry. Another day.
+D: الجيد يقترح وقتًا محددًا، فيكفي كريمًا أن يقول نعم.
+D: «No come» ليست إنجليزية. النفي بـ I can't.
+D: السؤال في الآخر يترك القرار للطرف الآخر، وهذا لطف.
+>fix|صحح الجملة|I no can come today.|I can't come today. / I cannot come today.|النفي بـ can't.
+>re|حولها إلى سؤال|We can meet on Sunday.|Can we meet on Sunday?|يتقدم can.
+>tr|ترجم: هل يمكن أن نلتقي غدًا في الرابعة؟||Can we meet tomorrow at four? / Can we meet at four tomorrow? / Can we meet tomorrow at four o'clock? / Could we meet tomorrow at four?|اليوم والساعة.
+>say|رد على كريم بأن الوقت يناسبك وتمنَّ الشفاء لابنه||That's fine. I hope he feels better soon. / That's OK. I hope he feels better soon. / That's fine. I hope your son feels better soon. / OK. I hope your son feels better soon. / That works for me. I hope he feels better soon.|موافقة ثم اهتمام بالسبب.
+>pt|أضف الفاصلة وعلامة الاستفهام|Hi Mona can we talk tonight|Hi Mona, can we talk tonight?|فاصلة بعد الاسم في النداء.
+K: words 15-50|من 15 إلى 50 كلمة
+K: has sorry|فيها اعتذار
+K: has can we / could we / how about|فيها اقتراح
+K: has tomorrow / on sunday / on monday / on tuesday / on wednesday / on thursday / on friday / on saturday / next|حددت يومًا بديلًا
+K: self|سألته إن كان الوقت يناسبه
+@w-a1-07|A1|My weekend|عطلتي الأسبوعية|تكتب عن حدث مضى بالأفعال الماضية
+T: اكتب ماذا فعلت في عطلة نهاية الأسبوع الماضية.
+O: أين كنت ومع من
+O: ثلاثة أفعال ماضية
+O: جملة أخيرة عن شعورك
+*Last weekend|العطلة الماضية
+*I went to|ذهبت إلى
+*We ate|أكلنا
+*It was|كان
+G: Last weekend I went to my uncle's farm with my cousins. We picked oranges and played football between the trees. My aunt cooked fish, and we ate outside. It was cold, but nobody wanted to go home.
+B: Last weekend I go to farm with cousins. We pick orange and play and eat. It is nice.
+D: الحدث مضى، فالأفعال went وpicked وate، لا go وpick وeat.
+D: جمع oranges وفاعل محدد My aunt cooked يجعلان المشهد واضحًا.
+D: الخاتمة «nobody wanted to go home» تقول إنه كان يومًا سعيدًا دون كلمة nice.
+>fill|أكمل بصيغة see|We ____ a fox near the river.|saw|saw ماضي see.
+>re|انقلها إلى الماضي|I eat with my friends and we play cards.|I ate with my friends and we played cards. / I ate with my friends, and we played cards.|الفعلان معًا.
+>fix|صحح الجملة|Last Friday I go to the beach.|Last Friday I went to the beach. / Last Friday, I went to the beach.|وقت مضى.
+>tr|ترجم: كان الجو حارًا.||It was hot.|was مع الطقس.
+>tr|ترجم: لم أخرج.||I didn't go out. / I did not go out. / I stayed in.|didn't وأصل الفعل.
+K: words 25-70|من 25 إلى 70 كلمة
+K: has went / was / were / had / saw / ate|الأفعال في الماضي
+K: none nice / is|لم يتسرب المضارع إلى القصة
+K: sentences 3|ثلاث جمل على الأقل
+K: self|الجملة الأخيرة تقول كيف كان اليوم
+@w-a1-08|A1|A polite request to a shop|سؤال لمتجر|تسأل عن منتج بجملة تحية وسؤالين
+T: رأيت حقيبة في متجر على الإنترنت. اكتب للمتجر رسالة تسأل فيها عن شيئين: هل اللون الأسود متوفر، وكم يستغرق التوصيل.
+O: Hello ثم قل ماذا رأيت
+O: سؤالان، كل واحد في جملة
+O: شكر في الآخر
+*Hello|مرحبًا
+*Do you have|هل عندكم
+*How long|كم من الوقت
+*Thank you|شكرًا
+G: Hello, I like the travel bag on your website. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer
+B: hello i want bag black how much days please fast
+D: يعرف المتجر أي حقيبة: the travel bag on your website.
+D: سؤالان كاملان بعلامتي استفهام أسهل في الرد من كلمات متتابعة.
+D: كلمة fast وحدها تبدو أمرًا، أما Thank you فتكفي.
+>re|رتب الكلمات سؤالًا|you / have / it / in / do / blue|Do you have it in blue?|do ثم الفاعل.
+>fix|صحح السؤال|How much days does it take?|How many days does it take?|الأيام تُعدّ.
+>tr|ترجم: هل عندكم مقاس أكبر؟||Do you have a bigger size? / Do you have a larger size? / Do you have this in a bigger size?|اسم مفرد مع a.
+>fill|أكمل بكلمة واحدة|How ____ does the shirt cost?|much|السعر.
+>pt|أصلح الحروف الكبيرة والعلامات|hello do you ship to qatar|Hello, do you ship to Qatar?|اسم البلد بحرف كبير.
+K: words 15-50|من 15 إلى 50 كلمة
+K: has do you / does / how long / can you|فيها سؤال كامل
+K: has thank you / thanks|ختمت بالشكر
+K: capitals|كل جملة تبدأ بحرف كبير
+K: self|يستطيع المتجر أن يجيب دون أن يسألك أي حقيبة تقصد
+@w-a1-09|A1|My favorite meal|وجبتي المفضلة|تصف طعامًا بمكوناته وسبب حبك له
+T: اكتب عن وجبة تحبها: ما هي، ومم تتكون، ومتى تأكلها، ولماذا تحبها.
+O: اسم الوجبة وشرح قصير لمن لا يعرفها
+O: ثلاثة مكونات
+O: سبب واحد بـ because
+*It is made with|يُحضّر بـ
+*We eat it|نأكلها
+*because|لأن
+*My favorite|المفضل عندي
+G: My favorite meal is kabsa. It is rice with chicken, and it is made with onions, tomatoes, and black lemon. We eat it on Fridays from one big plate. I love it because everyone sits together and nobody looks at a phone.
+B: I like kabsa. It is good food. Kabsa is very very good. I eat kabsa. Everybody like it.
+D: من لا يعرف الكبسة عرف من الجملة الثانية ما هي.
+D: السبب في النموذج الجيد عن الناس لا عن الطعم وحده، ولذلك لا يُنسى.
+D: النموذج الضعيف يعيد كلمة kabsa وgood ولا يضيف معلومة.
+>fill|أكمل بكلمة واحدة|I don't eat fish ____ I don't like the smell.|because|سبب.
+>pt|أضف الفواصل|I need eggs milk and bread.|I need eggs, milk, and bread. / I need eggs, milk and bread.|فاصلة بين عناصر القائمة.
+>fix|صحح الجملة|Everybody like my mother's soup.|Everybody likes my mother's soup.|everybody مفرد.
+>tr|ترجم: نأكلها في رمضان.||We eat it in Ramadan. / We eat it during Ramadan.|in مع الشهر.
+>re|اجمعهما بـ because|I drink tea at night. It helps me relax.|I drink tea at night because it helps me relax.|سبب.
+K: words 25-75|من 25 إلى 75 كلمة
+K: has because|ذكرت سببًا بـ because
+K: none very very / good|لم تكتب good أو very very
+K: sentences 3|ثلاث جمل على الأقل
+K: self|سيفهم الوجبة شخص لم يذقها
+@w-a1-10|A1|An invitation|دعوة|تدعو شخصًا وتذكر المناسبة واليوم والساعة والمكان
+T: تقيم عشاء صغيرًا بمناسبة بيتك الجديد. ادعُ زميلك في العمل.
+O: المناسبة أولًا
+O: اليوم والساعة والمكان
+O: اطلب منه أن يخبرك إن كان سيأتي
+*We're having|سنقيم
+*on Saturday|يوم السبت
+*Can you come|هل تستطيع أن تأتي
+*let me know|أخبرني
+G: Hi Paul, we have a new apartment! We're having a small dinner on Saturday at eight. It's at 14 Palm Street, on the second floor. Can you come? Please let me know by Thursday. You can bring your wife too.
+B: Hi Paul. Come to my house for dinner Saturday. It will be great. Bye.
+D: في الضعيف لا ساعة ولا عنوان. سيضطر Paul إلى أن يسأل.
+D: let me know by Thursday يحدد موعد الرد بلطف.
+D: ذكر الزوجة يزيل سؤالًا محرجًا قبل أن يُسأل.
+>fill|أكمل بحرف الجر|The party is ____ Sunday.|on|on مع الأيام.
+>tr|ترجم: هل تستطيع أن تأتي يوم الخميس؟||Can you come on Thursday? / Can you come Thursday?|on مع اليوم.
+>say|اعتذر عن دعوة لأنك ستعمل يوم السبت، واشكره||Thank you, but I can't come. I'm working on Saturday. / Thanks, but I can't. I'm working on Saturday. / Thank you, but I can't. I have to work on Saturday. / Thanks for inviting me, but I have to work on Saturday. / Thank you, but I'm working on Saturday. / Thanks, but I have to work on Saturday.|شكر ثم سبب.
+>re|اجمع المعلومتين في جملة واحدة|Dinner is on Friday. It starts at seven.|Dinner is at seven on Friday. / Dinner is on Friday at seven. / Dinner starts at seven on Friday. / Dinner starts on Friday at seven.|كلا الترتيبين صحيح.
+>fix|صحح الجملة|We have dinner in Saturday in eight.|We have dinner on Saturday at eight. / We're having dinner on Saturday at eight.|on لليوم وat للساعة.
+K: words 20-60|من 20 إلى 60 كلمة
+K: has at|ذكرت الساعة أو العنوان
+K: has can you / would you / please come|فيها دعوة صريحة
+K: has let me know / tell me / call me|طلبت منه الرد
+K: self|فيها المناسبة واليوم والساعة والمكان
+@w-a1-11|A1|What is happening in the picture|ماذا يحدث في الصورة؟|تصف مشهدًا يحدث الآن بـ ing
+T: تخيل محطة قطار مزدحمة الآن، أو اختر مكانًا تسمعه حولك. اكتب ماذا يفعل ثلاثة أشخاص.
+O: المكان في جملة
+O: شخص واحد في كل جملة مع am أو is أو are
+O: صوت تسمعه
+*is waiting|ينتظر
+*are running|يركضون
+*is selling|يبيع
+*I can hear|أستطيع أن أسمع
+G: The station is full of people. An old man is waiting with a red suitcase. Two girls are running to platform four. A boy is selling water in the heat. I can hear a baby and three different phones.
+B: The station have many people. Old man wait. Girls run. Boy sell water. They are happy.
+D: يحدث الآن، فالصيغة is waiting وare running.
+D: عدد ولون ورقم رصيف تجعل المشهد حقيقيًا.
+D: «They are happy» ادعاء لا نراه في المشهد. أما الأصوات فيسمعها الكاتب فعلًا.
+>fix|صحح الجملة|A woman buying a ticket.|A woman is buying a ticket.|is ضرورية.
+>re|اجعلها تحدث الآن|The guard opens the gate.|The guard is opening the gate.|is مع ing.
+>tr|ترجم: رجلان يحملان صندوقًا.||Two men are carrying a box.|men جمع.
+>fill|أكمل بصيغة sit|A cat is ____ on the bench.|sitting|نضاعف t.
+>tr|ترجم: أستطيع أن أسمع موسيقى.||I can hear music. / I can hear some music.|can ثم أصل الفعل.
+K: words 20-65|من 20 إلى 65 كلمة
+K: has is / are|استعملت is أو are قبل ing
+K: sentences 4|أربع جمل على الأقل
+K: none happy / many|بدل الكلمات العامة ذكرت تفصيلًا يُرى أو يُسمع
+K: self|كل شخص له فعل مختلف
+@w-a1-12|A1|A postcard from a trip|بطاقة من رحلة|تجمع في نص واحد ما تراه وما فعلته وما ستفعله
+T: أنت في رحلة. اكتب بطاقة إلى صديق: أين أنت، وماذا فعلت أمس، وماذا ستفعل غدًا.
+O: Dear مع الاسم
+O: الآن بالمضارع، وأمس بالماضي، وغدًا بـ going to
+O: See you soon ثم اسمك
+*Dear|عزيزي
+*Yesterday|أمس
+*Tomorrow|غدًا
+*See you soon|أراك قريبًا
+G: Dear Nour,
+G: I'm in Muscat, and the sea is outside my window. Yesterday I visited the old market and bought you a present. I got lost twice! Tomorrow we are going to see the turtles at night.
+G: See you soon,
+G: Tala
+B: Dear Nour, I am in Muscat. Yesterday I visit market. Tomorrow I visit turtle. Muscat is beautiful city. Bye.
+D: ثلاثة أزمنة لثلاثة أوقات: am، visited، are going to see.
+D: «I got lost twice» موقف صغير ممتع يخص هذه الرحلة وحدها.
+D: beautiful city تصلح لأي مدينة، فلا تقول شيئًا عن مسقط.
+>re|غيّر Tomorrow إلى Yesterday وما يلزم|Tomorrow we're going to swim.|Yesterday we swam. / Yesterday, we swam.|swim ثم swam.
+>fix|صحح الجملة|Tomorrow I going to visit the museum.|Tomorrow I'm going to visit the museum. / Tomorrow I am going to visit the museum.|am ضرورية.
+>tr|ترجم: اشتريت لك هدية.||I bought you a present. / I bought you a gift. / I bought a present for you. / I bought a gift for you.|bought ماضي buy.
+>fill|أكمل بصيغة take|Yesterday we ____ a boat to a small island.|took|took ماضي take.
+>pt|أصلح بداية البطاقة|dear salma i am in rome|Dear Salma, I am in Rome. / Dear Salma, I am in Rome|فاصلة بعد الاسم وحروف كبيرة.
+K: words 25-75|من 25 إلى 75 كلمة
+K: has yesterday|كتبت ماذا فعلت أمس
+K: has going to / will|كتبت عن الغد بـ going to أو will
+K: has see you / love / best wishes / miss you|ختمت البطاقة
+K: self|فيها تفصيل لا يصلح إلا لهذه الرحلة

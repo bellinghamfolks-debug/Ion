@@ -1,0 +1,345 @@
+@w-b2-01|B2|An opinion essay with a real thesis|مقال رأي بأطروحة حقيقية|تكتب جملة رأي يمكن الاختلاف معها وتدافع عنها
+T: «ينبغي أن يكون العمل أربعة أيام في الأسبوع». أتوافق؟ اكتب مقالًا برأي محدد، لا رأيًا يرضي الجميع.
+O: أطروحة محددة: مَن، ومتى، وبأي شرط
+O: أقوى حجتين، لكل منهما دليل
+O: اعتراض جاد وردك
+O: ماذا يترتب على رأيك
+*The case for|الحجة المؤيدة لـ
+*It is often assumed that|يُفترض غالبًا أن
+*Admittedly|صحيح أن
+*What matters is|المهم هو
+G: The case for a four-day week is usually made in the name of happiness. I would rather make it in the name of honesty: many offices already do four days of work and spread it over five.
+G: It is often assumed that fewer hours mean less output. That is true of a bakery, where every hour produces bread. It is far less true of a design office, where the last meeting on Thursday exists mainly to plan the first meeting on Sunday. When time is short, people cancel what they never needed.
+G: Admittedly, nurses, drivers, and shop assistants cannot squeeze their work into four days, and a reform that rewards only those with desks would deepen an existing unfairness. For them, the same principle should mean more staff, not longer shifts.
+G: What matters is not the number four. It is the question that the number forces every manager to answer: which part of this week would nobody miss?
+B: Nowadays many people talk about working four days. This has advantages and disadvantages. On the one hand people can rest. On the other hand companies can lose money. In my opinion both sides are right and it depends on the situation of each person.
+D: «both sides are right» ليست أطروحة. لا أحد يمكنه أن يخالفها، فلا يبقى ما يُناقش.
+D: الجيد يضيّق الرأي: يصدق على المكتب ولا يصدق على المخبز.
+D: الاعتراض يغيّر الرأي قليلًا «more staff, not longer shifts»، وهذا دليل على جديته.
+D: الخاتمة سؤال جديد نشأ من المقال، لا تلخيص له.
+>re|حولها إلى أطروحة محددة بهذا الشرط: للأطفال دون الثانية عشرة|Social media can be bad.|Social media should be banned for children under twelve. / Children under twelve should not use social media. / Social media is bad for children under twelve. / Social media should be banned for children under 12. / Children under 12 should not use social media.|رأي يمكن الاختلاف معه.
+>re|ابدأها بـ Admittedly|The new system is expensive. It saves time.|Admittedly, the new system is expensive, but it saves time. / Admittedly, the new system is expensive. However, it saves time.|اعتراف ثم رد.
+>re|ابدأها بـ It is often assumed that|Older workers learn slowly.|It is often assumed that older workers learn slowly.|تعرض الفكرة لكي تناقشها.
+>fix|صحح الجملة|In my opinion, both sides are right and it is depend.|In my opinion, it depends. / In my opinion, both sides are right, and it depends. / In my opinion, both sides are right and it depends.|depend فعل بلا is.
+>fill|أكمل بكلمة واحدة|What ____ is not the price but the quality.|matters / counts|إبراز الفكرة.
+K: words 130-260|من 130 إلى 260 كلمة
+K: has admittedly / it is true that / of course / critics|اعتراض جاد
+K: none nowadays / advantages and disadvantages / it depends on / both sides|لا حياد فارغ
+K: paragraphs 3|ثلاث فقرات على الأقل
+K: self|يستطيع عاقل أن يخالف جملتي الأولى
+@w-b2-02|B2|A report with recommendations|تقرير بتوصيات|تكتب تقريرًا يُقرأ من عناوينه
+T: طلب منك مدير النادي تقريرًا عن سبب تراجع عدد الأعضاء. اكتبه بأقسام: الغرض، النتائج، التوصيات.
+O: الغرض ومصدر المعلومات
+O: نتائج مرتبة من الأهم
+O: توصية مقابل كل نتيجة
+O: لغة محايدة بلا I قدر الإمكان
+*The purpose of this report|الغرض من هذا التقرير
+*It was found that|تبيّن أن
+*The majority of|أغلبية
+*It is recommended that|يُوصى بأن
+G: Purpose
+G: The purpose of this report is to explain the fall in membership since January and to suggest ways of reversing it. It is based on a survey of 120 former members and on entry records.
+G: Findings
+G: It was found that price was not the main reason. The majority of those who left mentioned crowding between six and eight in the evening, when waiting times reached twenty minutes. A smaller group had stopped after an injury and had not been contacted by the club.
+G: Recommendations
+G: It is recommended that a cheaper off-peak membership be offered, so that some members move to quieter hours. It is also recommended that a trainer phone anyone who has been absent for three weeks. Both measures can begin next month without new equipment.
+B: I think members left because the club is not good. Many people told me it is crowded. Also some people had injuries. The club should be better and should do something about the crowding and be nice to the members.
+D: «should do something» لا يمكن تنفيذها يوم الأحد. «a trainer phone anyone absent for three weeks» يمكن.
+D: مصدر المعلومات، 120 عضوًا وسجلات الدخول، يجعل النتائج موثوقة.
+D: لكل نتيجة توصية تقابلها، بالترتيب نفسه.
+>re|حولها إلى صيغة تقرير وابدأ بـ It was found that|Most customers prefer cash.|It was found that most customers prefer cash. / It was found that most customers preferred cash.|لغة محايدة.
+>re|حولها إلى توصية وابدأ بـ It is recommended that|You should install a second door.|It is recommended that a second door be installed. / It is recommended that a second door is installed.|be في الأسلوب الرسمي.
+>fix|صحح الجملة|The majority of the members was unhappy.|The majority of the members were unhappy.|المقصود الأعضاء، وهم جمع.
+>re|اجعلها قابلة للتنفيذ: مرتين في الأسبوع|The pool should be cleaner.|The pool should be cleaned twice a week. / The pool should be cleaned two times a week.|فعل ومقدار.
+>fill|أكمل بكلمة واحدة|This report is ____ on interviews with staff.|based|مصدر المعلومات: based on.
+K: words 100-230|من 100 إلى 230 كلمة
+K: has purpose / aim|قسم الغرض
+K: has findings / it was found / results|قسم النتائج
+K: has recommended / recommendations / recommendation|قسم التوصيات
+K: none i think / not good / nice|لغة محايدة ومحددة
+@w-b2-03|B2|Describing figures|وصف الأرقام|تختار من الأرقام ما يستحق وتقارن
+T: عدد زوار مكتبة: يناير 400، مارس 420، مايو 900، يوليو 880، سبتمبر 450. افتُتحت قاعة مكيفة في أبريل. صف الأرقام وفسرها بحذر.
+O: الصورة العامة في جملة
+O: أهم تغير ومقداره
+O: ما الذي بقي ثابتًا
+O: تفسير بلغة حذرة
+*Overall|عمومًا
+*more than doubled|تضاعف وزاد
+*remained stable|بقي مستقرًا
+*This may be due to|قد يعود ذلك إلى
+G: Overall, visits to the library rose sharply in the middle of the year and then returned almost to where they had started.
+G: Between January and March the figure remained stable at around 400 a month. By May it had more than doubled, to 900, and it stayed close to that level in July. In September, however, it fell by almost half, to 450.
+G: This may be due to the air-conditioned hall that opened in April, since the busiest months were also the hottest. If that is right, many of the new visitors came for the cool air rather than the books. A short survey next summer would show whether they borrowed anything while they were there.
+B: In January there were 400 visitors. In March there were 420 visitors. In May there were 900 visitors. In July there were 880 visitors. In September there were 450 visitors. The library is successful because of the hall.
+D: الضعيف يقرأ الجدول رقمًا رقمًا. القارئ يستطيع أن يفعل ذلك وحده.
+D: الجيد يجمع الأرقام في ثلاث حركات: ثبات، ارتفاع، هبوط.
+D: because of the hall حكم قاطع بلا دليل. may be due to أدق، ومعها طريقة للتأكد.
+>re|صفها بـ doubled|Sales went from 50 to 100.|Sales doubled.|فعل واحد يكفي.
+>re|خففها بـ may be due to|The fall is because of the weather.|The fall may be due to the weather.|تفسير لا حقيقة.
+>fix|صحح الجملة|The number of accidents have fell.|The number of accidents has fallen.|the number مفرد، وfall ثم fallen.
+>fill|أكمل بحرف الجر|Prices rose ____ ten percent in one year.|by|مقدار التغير بـ by.
+>tr|ترجم: بقي العدد مستقرًا.||The number remained stable. / The figure remained stable. / The number stayed stable. / The number remained steady.|لا تغير.
+K: words 80-190|من 80 إلى 190 كلمة
+K: has overall / in general|الصورة العامة أولًا
+K: has rose / fell / doubled / increased / dropped / halved|أفعال التغير
+K: has may / might / could / suggests / possibly|تفسير حذر
+K: self|لم أذكر كل رقم، بل اخترت
+@w-b2-04|B2|Problem and solution|مشكلة وحل|تقنع بأن حلك يعالج السبب لا العَرَض
+T: مشكلة في حيك أو عملك: نفايات، انتظار، ضجيج. اكتب عنها وعن حل واحد مدروس، واذكر تكلفته.
+O: المشكلة وأثرها على شخص بعينه
+O: السبب الحقيقي
+O: الحل وكيف يعمل
+O: التكلفة أو العيب ولماذا يستحق
+*At first glance|للوهلة الأولى
+*The real cause|السبب الحقيقي
+*One way to|إحدى الطرق لـ
+*It would cost|سيكلف
+G: Every morning the entrance of our clinic is blocked by people who arrived at six for appointments at ten. At first glance they are simply impatient. In fact, they are being sensible, because the clinic calls patients in the order in which they arrive, whatever their appointment card says.
+G: The real cause, then, is a rule, not a habit. One way to change it is to call people by appointment time and to announce each name and time aloud, so that everybody can hear that the order is fair. Anyone who comes without an appointment would be seen in the last hour.
+G: It would cost a small loudspeaker and one difficult week, during which some people would certainly complain. After that, an old man with a painful knee could stay in bed until nine, which is what the card promised him in the first place.
+B: The clinic is always crowded and this is a big problem. People should be patient and organized. The government should solve this problem and build more clinics. If everyone cooperates, the problem will be solved.
+D: الضعيف يلوم الناس ثم يحيل الأمر إلى الحكومة. لا يستطيع أحد أن يبدأ غدًا.
+D: الجيد يسأل: لماذا يتصرفون هكذا؟ فيجد أن القاعدة هي السبب.
+D: ذكر أسبوع صعب وشكاوى يجعل الحل صادقًا.
+D: المشهد الأخير، رجل نائم حتى التاسعة، يبين النجاح بلا كلمة success.
+>re|انتقل من الظاهر إلى السبب: ابدأ بـ At first glance ثم In fact|The students seem lazy. They work at night.|At first glance the students seem lazy. In fact, they work at night. / At first glance, the students seem lazy. In fact, they work at night.|تعمق في السبب.
+>re|اجعل الحل ممكنًا: صندوق واحد عند الباب|People should be more careful with batteries.|We should put a box for batteries by the door. / We could put a box for batteries by the door. / We could put a battery box by the door. / We should put one box for batteries by the door. / We could put one box for batteries by the door. / We should put a battery box by the door.|شيء يُنفذ غدًا.
+>fix|صحح الجملة|One way to reducing noise is to close the road at night.|One way to reduce noise is to close the road at night. / One way of reducing noise is to close the road at night.|way to ثم أصل الفعل، أو way of ثم ing.
+>fill|أكمل بكلمة واحدة|The real ____ of the delay was a broken printer.|cause / reason|السبب لا العرض.
+>tr|ترجم: سيكلف أقل مما تظن.||It would cost less than you think. / It will cost less than you think.|التكلفة صراحة.
+K: words 110-230|من 110 إلى 230 كلمة
+K: has cause / because / reason|شرحت السبب
+K: has cost / price / risk / disadvantage / difficult|ذكرت التكلفة أو العيب
+K: none government should / everyone cooperates / big problem|لا إحالة على غيرك
+K: self|أستطيع أن أبدأ بالخطوة الأولى هذا الأسبوع
+@w-b2-05|B2|A persuasive letter|رسالة إقناع|تقنع صاحب قرار بلغة مصالحه هو
+T: اكتب إلى مدير مقهى تطلب منه أن يضيف قائمة إلكترونية يقرؤها الهاتف. لا تحدثه عن الواجب، بل عما سيكسبه.
+O: افتتح بما يفخر به المكان
+O: المشكلة من تجربتك في سطرين
+O: الفائدة له
+O: خطوة صغيرة أولى
+*As a regular customer|بصفتي زبونًا دائمًا
+*You may not be aware|قد لا تعلم
+*not only … but|ليس فقط بل
+*A simple first step|خطوة أولى بسيطة
+G: Dear Mr. Rossi,
+G: Your staff know my name and how I take my coffee, which is why I walk past two other cafés to reach yours. As a regular customer, I would like to suggest a small change that could bring you more people like me.
+G: You may not be aware that your new menu is a photograph on a wall. My phone can read text aloud, but not that picture, so every week a waiter reads it to me while the line grows behind us. He is very kind about it. It still costs you three minutes at the busiest hour of the day.
+G: A menu on a plain web page would not only save that time, but also help tourists, who could translate it, and anyone who has forgotten their glasses. A simple first step would be to put today's menu online and print the address on the receipt.
+G: I'd be glad to test it for you, preferably with a cappuccino.
+G: Kind regards,
+G: Farida N.
+B: You must make a digital menu. It is the law in many countries and it is shameful that you don't have it. Blind people have rights. If you don't do it I will not come again and I will tell everybody.
+D: الحقوق صحيحة، لكن من يُهاجَم يدافع عن نفسه. الجيد يجعل المدير يرى مكسبه: ثلاث دقائق في ساعة الذروة.
+D: وسّع الجيد الفائدة إلى السياح ومن نسي نظارته، فلم تعد خدمة لشخص واحد.
+D: الخطوة الأولى صغيرة، فيصعب رفضها.
+>re|اجعلها عن مصلحة القارئ بدل مصلحتك، وابدأ بـ You|I want you to open earlier because I start work at seven.|You would get more customers if you opened earlier. / You could sell more coffee if you opened earlier. / You would sell more if you opened earlier. / You would have more customers if you opened earlier. / You could get more customers if you opened earlier.|ما الذي سيكسبه هو؟
+>re|اجمعهما بـ not only … but also|It saves time. It saves paper.|It not only saves time but also saves paper. / It saves not only time but also paper. / It not only saves time, but also saves paper. / Not only does it save time, but it also saves paper. / It not only saves time, but it also saves paper.|فائدتان بنفس القوة.
+>re|خففها وابدأ بـ You may not be aware that|You ignore the fact that the door is too heavy.|You may not be aware that the door is too heavy.|تفترض حسن النية.
+>fix|صحح الجملة|I would like to suggest you a small change.|I would like to suggest a small change. / I would like to suggest a small change to you.|suggest شيئًا، والشخص بعد to.
+>fill|أكمل بكلمة واحدة|A simple first ____ would be to add a sign.|step / move|خطوة صغيرة أسهل قبولًا.
+K: words 120-240|من 120 إلى 240 كلمة
+K: has you / your|الكلام عن القارئ
+K: has would / could|لغة اقتراح
+K: has first step / start with / begin with / start by|خطوة أولى صغيرة
+K: none you must / shameful|لا أوامر ولا لوم
+@w-b2-06|B2|Reviewing a book|مراجعة كتاب|تحكم على كتاب بدليل دون أن تفسد القصة
+T: راجع كتابًا أو قصة قرأتها، ولو من كتب هذا التطبيق. لا تكشف النهاية، وادعم حكمك بمثال.
+O: ما الكتاب وعن ماذا، في جملتين
+O: ما ينجح فيه مع مثال
+O: ما لا ينجح
+O: من سيحبه
+*tells the story of|يحكي قصة
+*What sets it apart|ما يميزه
+*is less convincing|أقل إقناعًا
+*will appeal to|سيعجب
+G: The Night Ferry tells the story of two strangers who are given the same cabin by mistake and must share it for eleven hours. Nothing explodes. Nobody falls in love. I read it in one evening.
+G: What sets it apart is the listening. Each chapter begins with a sound (an engine, a spoon in a glass, a door that will not close), and we understand the characters through what they notice. The scene in which one man recognizes the other's town from the way he says "bread" is worth the price on its own.
+G: The ending is less convincing. For two hundred pages the author trusts us to understand silence, and then, in the last three, she explains it.
+G: It will appeal to readers who enjoy conversation more than events, and it would make a fine companion for a long journey, though perhaps not one by sea.
+B: This is a very interesting book. I liked it a lot. The characters are good and the story is exciting. In the end the two men find out they are brothers. The writer is great. I recommend everyone to read this book.
+D: الضعيف كشف النهاية، وهذا لا يُغتفر في مراجعة كتاب.
+D: interesting وexciting وgreat لا تميز كتابًا عن آخر. مشهد كلمة bread يميزه.
+D: النقد في الجيد دقيق: المشكلة في ثلاث صفحات ولماذا.
+D: recommend everyone to read ليست صحيحة. قل I recommend it to everyone.
+>fix|صحح الجملة|I recommend everyone to read this book.|I recommend this book to everyone. / I recommend that everyone read this book. / I recommend this book to everybody. / I'd recommend this book to everyone.|recommend شيئًا لشخص.
+>re|حدد الحكم: الفصل الأخير طويل|The book has some problems.|The last chapter is too long. / The final chapter is too long.|نقد يمكن مناقشته.
+>re|ابدأها بـ What sets it apart is|Its humor makes it different.|What sets it apart is its humor.|إبراز الميزة.
+>tr|ترجم: يحكي قصة طبيب في قرية نائية.||It tells the story of a doctor in a remote village.|المضارع في وصف القصص.
+>fill|أكمل بحرف الجر|This novel will appeal ____ anyone who loves the sea.|to|يأتي to بعد appeal.
+K: words 110-230|من 110 إلى 230 كلمة
+K: has tells the story / is about / follows / is set in|عن ماذا الكتاب
+K: has however / less / but / although|ذكرت ما لا ينجح
+K: none very interesting / in the end / great / exciting|لا صفات فارغة ولا كشف للنهاية
+K: self|كل حكم معه مثال
+@w-b2-07|B2|A personal statement|بيان شخصي|تحكي عن نفسك بما يخدم الهدف
+T: تتقدم إلى برنامج تدريبي أو منحة. اكتب بيانًا يجيب: لماذا هذا المجال، ولماذا أنت، ولماذا الآن.
+O: موقف واحد أدخلك المجال
+O: ماذا فعلت بعده، بأرقام
+O: ما الذي تحتاجه من هذا البرنامج بالذات
+O: ماذا ستفعل به
+*It was … that|هو الذي
+*Since then|منذ ذلك الحين
+*What I lack is|ما ينقصني هو
+*I intend to|أنوي أن
+G: It was a wrong bus that made me an engineer. I was fifteen, the stop announcements had failed, and I found myself on the far side of the city with no idea where I was. That night I started reading about how buses know where they are.
+G: Since then I have built three small devices that speak the name of the next stop. The first one was wrong half the time. The third has been used on two school buses for a year, and the drivers now complain when it is taken away for repair.
+G: What I lack is formal knowledge of radio systems, and I have reached the point where guessing is slow. Your program is the only one I found that puts students in a transport company for a full term.
+G: I intend to return to my city, which is replacing its buses in 2028, with something better than a third attempt.
+B: Since I was a child I have always been passionate about engineering. I am a hard worker and I like challenges. Your university is one of the best universities in the world. I will do my best and I will not let you down.
+D: «Since I was a child I have always been passionate» تبدأ بها آلاف الطلبات. الحافلة الخطأ لا يملكها غير صاحبها.
+D: الاعتراف بأن الجهاز الأول كان مخطئًا نصف الوقت يدل على صدق وتعلم.
+D: سبب اختيار البرنامج محدد: فصل كامل في شركة نقل، لا «one of the best».
+>re|استبدل الادعاء بفعل: قرأت كل كتاب عن الجسور في مكتبة مدينتي|I am passionate about bridges.|I have read every book about bridges in my city's library. / I read every book about bridges in my city's library. / I've read every book about bridges in my city's library. / I have read every book on bridges in my city's library. / I read every book on bridges in my city's library.|الفعل يثبت الشغف.
+>re|أبرز السبب بـ It was … that|A broken radio taught me patience.|It was a broken radio that taught me patience.|افتتاح يثير الفضول.
+>fix|صحح الجملة|Since then I built two more.|Since then I have built two more. / Since then, I have built two more. / Since then I've built two more.|since then مع المضارع التام.
+>fill|أكمل بكلمة واحدة|What I ____ is experience with large teams.|lack / need|اعتراف يفسر الحاجة إلى البرنامج.
+>tr|ترجم: أنوي أن أعود إلى مدينتي.||I intend to return to my city. / I intend to go back to my city.|هدف واضح.
+K: words 110-240|من 110 إلى 240 كلمة
+K: has since then / after that / in the years|ماذا فعلت بعد البداية
+K: has i intend / i plan / i hope to|ماذا ستفعل
+K: none passionate / since i was a child / hard worker / best universities|لا عبارات محفوظة
+K: self|لا يستطيع متقدم آخر أن يوقع هذا النص باسمه
+@w-b2-08|B2|Putting it in your own words|إعادة الصياغة|تعيد صياغة جملة صعبة دون نسخ أو تحريف
+T: خذ هذه الفكرة: «الأشخاص الذين يتوقعون أن يُقاطَعوا يفكرون بعمق أقل، حتى لو لم يقاطعهم أحد». اشرحها بالإنجليزية بثلاث طرق: جملة رسمية، وجملة لصديق، ومثال.
+O: افهم الفكرة وأغلق النص
+O: غيّر البناء أولًا ثم الكلمات
+O: قارن بالأصل: هل بقي المعنى كاملًا؟
+*In other words|بعبارة أخرى
+*To put it simply|بعبارة بسيطة
+*the mere expectation of|مجرد توقع
+*Think of|فكّر في
+G: The mere expectation of being interrupted seems to reduce the depth of people's thinking, whether or not an interruption actually comes.
+G: To put it simply, if you think the phone might ring, half your brain is already answering it.
+G: Think of a parent working beside a sleeping baby. The house is silent, the baby does not wake, and yet at the end of the hour the page is almost empty. In other words, the waiting itself costs something.
+B: People who expect that they will be interrupted think less deeply, even if nobody interrupts them. People who are waiting to be interrupted don't think deeply. Interruption is bad for thinking.
+D: الجملة الأولى في الضعيف نسخة مترجمة حرفيًا، والثالثة غيرت المعنى: المشكلة في التوقع لا في المقاطعة.
+D: الجيد غيّر البناء: صار التوقع فاعلًا للجملة.
+D: المثال الجيد يحافظ على شرط الفكرة: لم يستيقظ الطفل.
+>re|غيّر البناء: ابدأ بـ The mere|Just thinking about food makes me hungry.|The mere thought of food makes me hungry.|the mere مع اسم.
+>re|قلها بكلمات أبسط وابدأ بـ In other words|The proposal was met with considerable resistance.|In other words, many people were against the proposal. / In other words, many people were against it. / In other words, a lot of people were against it. / In other words, many people didn't like the proposal. / In other words, many people opposed the proposal. / In other words, many people did not like it. / In other words, a lot of people didn't like the proposal.|المعنى بكلام يومي.
+>re|قل المعنى نفسه بلا نفي|It isn't impossible.|It is possible. / It's possible.|نفيان يساويان إثباتًا.
+>fix|هذه الصياغة غيرت معنى Few students attended. صححها|Many students stayed away, but some attended.|Not many students attended. / Only a few students attended. / Not many students came. / Only a few students came.|few تعني عددًا قليلًا.
+>fill|أكمل بكلمة واحدة|To ____ it simply, we ran out of money.|put|التعبير الثابت to put it simply.
+K: words 60-160|من 60 إلى 160 كلمة
+K: has in other words / to put it simply / that is|أداة إعادة الصياغة
+K: has think of / imagine / for example / take|فيها مثال
+K: none is bad for|لم يتغير المعنى إلى حكم عام
+K: self|كتبت من الفهم والنص مغلق
+@w-b2-09|B2|A proposal|مقترح|تطلب موافقة وميزانية في صفحة
+T: تريد أن يعمل فريقك من البيت يومين في الأسبوع. اكتب مقترحًا إلى المديرة تبدد فيه مخاوفها.
+O: الطلب في أول جملة
+O: الفائدة بأرقام
+O: المخاوف وكيف ستُعالج
+O: تجربة محدودة وطريقة قياسها
+*I propose that|أقترح أن
+*The main benefit|الفائدة الأساسية
+*You may be concerned that|قد يقلقك أن
+*a three-month trial|تجربة لثلاثة أشهر
+G: I propose that our team work from home on Mondays and Wednesdays, beginning with a three-month trial in September.
+G: The main benefit would be quiet time. Our last survey showed that writing a single report takes four hours in the office, of which almost ninety minutes are lost to interruptions. The change would also free eleven desks, which the sales team has been asking for since spring.
+G: You may be concerned that customers will wait longer. Calls would be sent to our laptops, and two people would remain in the office every day. If the average answer time rose above one minute, we would stop the trial that same week.
+G: In December I would send you three figures: reports completed, answer time, and sick days. You could then decide on evidence rather than on my enthusiasm.
+B: I think it would be great if we could work from home. Everyone wants this. It is more comfortable and we save time and petrol. Many companies do this now. Please think about it. Thank you.
+D: comfortable وsave petrol فوائد للموظف. المديرة تسأل: ماذا يكسب العمل؟
+D: الجيد يقول مخاوفها قبل أن تقولها، ويضع شرط الإيقاف بنفسه.
+D: تجربة ثلاثة أشهر قرار صغير، والموافقة على القرار الصغير أسهل.
+>re|ابدأها بـ I propose that|Let's meet once a month.|I propose that we meet once a month.|الفعل في أصله.
+>re|استبق الاعتراض بـ You may be concerned that|"It will cost too much," the director will say.|You may be concerned that it will cost too much.|تقولها قبله.
+>re|أضف مقياسًا: عدد الشكاوى|We will see if it works.|We will count the number of complaints. / We will measure the number of complaints. / We will compare the number of complaints before and after. / We'll count the complaints. / We will count the complaints.|نجاح يمكن قياسه.
+>fix|صحح الجملة|I propose to we start in May.|I propose that we start in May. / I propose starting in May. / I propose we start in May.|propose that أو ing.
+>fill|أكمل بكلمة واحدة|We suggest a six-week ____ before any final decision.|trial / test / pilot|قرار صغير أولًا.
+K: words 110-230|من 110 إلى 230 كلمة
+K: has i propose / i am proposing / i suggest|الطلب صريح
+K: has concerned / worried / worry / risk|عالجت المخاوف
+K: has trial / pilot / test|اقترحت تجربة
+K: none everyone wants / comfortable / please think|الفائدة للعمل
+@w-b2-10|B2|A difficult email|رسالة صعبة|ترفض أو تختلف وتبقي العلاقة
+T: طلب منك زميل أن تضع اسمه على مشروع لم يشارك فيه. ارفض كتابةً دون أن تخسره.
+O: قدّر الطلب دون وعد كاذب
+O: الرفض في جملة واضحة
+O: السبب مرة واحدة
+O: بديل حقيقي
+*I appreciate your|أقدّر لك
+*I'm not able to|لا أستطيع أن
+*What I can do is|ما أستطيع فعله هو
+*I hope this|أرجو أن
+G: Hi Julian,
+G: I appreciate your asking me directly instead of going around me. I've thought about it, and I'm not able to add your name to the report. The names on the cover tell people whom to call when something goes wrong, and it wouldn't be fair to you or to Mei, who worked on it for six weeks.
+G: What I can do is thank you in the notes for the data you sent in May, because that did help. And the second part starts in October. If you'd like to take one chapter, tell me this week and I'll put you in the plan from the first day, name and all.
+G: I hope this doesn't make Monday awkward. Coffee is on me.
+G: Rana
+B: Hi Julian, sorry sorry, I really want to but maybe the manager will not agree and maybe there is no space on the cover. I will try but I don't promise. Let's see later. Sorry again.
+D: الضعيف لم يرفض. سينتظر جوليان ثم يغضب مرتين.
+D: اختراع سبب «no space on the cover» يُكشف بسهولة.
+D: البديل في الجيد حقيقي وله موعد، لا مجاملة.
+D: جملة الرفض واحدة وواضحة، ولا يتبعها sorry خمس مرات.
+>re|اجعلها رفضًا واضحًا ومهذبًا، وابدأ بـ I'm not able to|Maybe I can't come, I'll see, I don't know.|I'm not able to come. / I'm not able to come, but thank you for asking. / I'm not able to come, but thank you.|وضوح مع لطف.
+>re|قدم بديلًا بـ What I can do is|I can't lend you the car. I can drive you there.|What I can do is drive you there.|إبراز البديل.
+>fix|صحح الجملة|I appreciate if you could reply soon.|I'd appreciate it if you could reply soon. / I would appreciate it if you could reply soon.|appreciate تحتاج إلى it قبل if.
+>tr|ترجم: أقدّر صراحتك.||I appreciate your honesty.|افتتاح صادق.
+>say|طلب منك جارك مالًا ولا تستطيع. ارفض في جملة واحدة واعرض مساعدة أخرى||I can't lend you money, but I can help you find work. / I'm not able to lend you money, but I can help you in another way. / I can't lend you money, but I can help you with something else. / I can't lend you any money, but I can bring you food. / I'm sorry, I can't lend you money, but I can help in another way.|رفض وبديل.
+K: words 90-200|من 90 إلى 200 كلمة
+K: has i'm not able to / i can't / i cannot / i won't be able to|الرفض صريح
+K: has what i can do / instead / i can / i could|بديل
+K: none maybe / let's see / i will try|لا وعود معلقة
+K: self|لو قرأها بعد سنة لوجدها عادلة
+@w-b2-11|B2|Formal and informal|الرسمي والعامي|تكتب الخبر نفسه لقارئين مختلفين
+T: ستتأخر شحنة ثلاثة أيام. اكتب رسالتين: واحدة لزميلك، وواحدة لعميل كبير.
+O: لزميلك: ما حدث وماذا تريد منه
+O: للعميل: الخبر، والأثر، والحل، ومن يتابع
+O: قارن: ماذا تغير غير الكلمات؟
+*Heads up|تنبيه
+*We regret to inform you|يؤسفنا أن نخبركم
+*In the meantime|وحتى ذلك الحين
+*Should you require|إذا احتجتم إلى
+G: To a colleague:
+G: Hey Omar, heads up: the Lisbon boxes are stuck at the port and won't get here till Thursday. Can you ring the driver and cancel tomorrow? I'll deal with the customer. Thanks!
+G: To the customer:
+G: Dear Ms. Almeida,
+G: We regret to inform you that your order, expected on Monday, has been held at the port and will now arrive on Thursday, 9 October. The contents are not affected.
+G: In the meantime, we can send forty units from our local stock at no extra cost, so that your opening is not delayed. Should you require this, please reply by noon tomorrow.
+G: I will follow the shipment personally and write to you again on Wednesday.
+G: Yours sincerely,
+G: Lamia Rashid
+B: Hey Ms. Almeida, bad news, your stuff is stuck lol. It'll get there Thursday or something. We regret to inform you that we are sorry. Cheers
+D: الضعيف يخلط stuff مع We regret to inform you. الطبقتان لا تجتمعان.
+D: الرسمية ليست كلمات طويلة فقط: رسالة العميل فيها أثر التأخر وحل وموعد متابعة.
+D: رسالة الزميل قصيرة ومباشرة، ولو كانت رسمية لبدت باردة.
+>re|حولها إلى أسلوب رسمي وابدأ بـ We regret|Sorry, the event's off.|We regret to inform you that the event has been canceled. / We regret that the event has been canceled. / We regret to inform you that the event is canceled.|خبر سيئ لعميل.
+>re|حولها إلى كلام لصديق|I would be grateful if you could contact me at your earliest convenience.|Call me when you can. / Can you call me soon? / Call me when you get a chance. / Can you call me when you can? / Can you call me when you get a chance? / Give me a call when you can.|المعنى نفسه بلا رسمية.
+>re|استبدل get بفعل رسمي|You will get a reply within two days.|You will receive a reply within two days.|receive بدل get.
+>fix|صحح خلط الطبقات|Dear Sir or Madam, I wanna ask about the course.|Dear Sir or Madam, I would like to ask about the course. / Dear Sir or Madam, I am writing to ask about the course. / Dear Sir or Madam, I'd like to ask about the course.|wanna للكلام فقط.
+>fill|أكمل بكلمة واحدة|____ you require further details, please contact me.|Should|شرط رسمي بلا if.
+K: words 90-210|من 90 إلى 210 كلمات
+K: has dear|الرسالة الرسمية بـ Dear
+K: has regret / unfortunately / apologize|الخبر السيئ بأسلوب رسمي
+K: has can you / could you / please|في كل رسالة طلب أو عرض
+K: none lol / stuff|لا خلط بين الطبقتين
+@w-b2-12|B2|Cutting a third|احذف الثلث|تختصر نصك دون أن يفقد معنى
+T: خذ نصًا كتبته في درس سابق، واحذف ثلث كلماته. احتفظ بكل معلومة.
+O: احذف المقدمات والمكرر
+O: حوّل العبارة إلى كلمة
+O: أرجع الأسماء الثقيلة أفعالًا
+O: عُدّ الكلمات قبل وبعد
+*because|لأن
+*now|الآن
+*decided|قرر
+*Most|معظم
+G: Our office is moving to Harbor Street because the current building is too small. We decided in May, after visiting nine sites. Most of the staff will save time on the way to work; six people will travel longer, and we will pay for their parking.
+G: The move starts on 12 August and takes three days. Pack your desk by the evening of the 11th. If you now work near a window or need a quiet corner, tell Priya before the end of July.
+B: I am writing this message in order to inform all of you about the fact that our office is going to be moving to a new location, which is located on Harbor Street, due to the fact that the building that we are in at the present time is too small in size. The decision was made by us in the month of May.
+D: due to the fact that = because. at the present time = now. small in size = small.
+D: The decision was made by us = We decided. الفعل أقصر وأوضح.
+D: «I am writing this message in order to inform» تُحذف كلها. القارئ يرى أنك تكتب.
+D: الجيد أقصر، ومع ذلك فيه معلومات أكثر.
+>re|اختصرها إلى خمس كلمات أو أقل|Due to the fact that it was raining, we left.|Because it was raining, we left. / We left because it was raining. / It was raining, so we left. / We left because of the rain.|because بدل due to the fact that.
+>re|استبدل العبارة بفعل واحد|We carried out an inspection of the bridge.|We inspected the bridge.|الفعل بدل الاسم.
+>re|احذف المكرر|The round table is large in size and blue in color.|The round table is large and blue. / The round table is big and blue.|الحجم واللون مفهومان من الصفتين.
+>re|احذف ما لا يضيف شيئًا|It should be noted that the pool is closed.|The pool is closed.|ابدأ بالمعلومة.
+>re|اختصرها بكلمة now|At this moment in time we have no rooms.|We have no rooms now. / We have no rooms right now. / Now we have no rooms. / We now have no rooms.|كلمة بدل خمس.
+K: words 50-150|من 50 إلى 150 كلمة
+K: none due to the fact / in order to / at the present time / the fact that|لا عبارات محشوة
+K: none i am writing this|لا مقدمة عن الكتابة نفسها
+K: sentences 4|أربع جمل على الأقل
+K: self|عددت الكلمات قبل الحذف وبعده

@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "A critical review",
+  "titleAr": "مراجعة نقدية",
+  "goalAr": "تقيّم دراسة أو حجة في منهجها لا في رأيها",
+  "plan": [
+   "ماذا تدّعي وكيف توصلت إليه",
+   "ما الذي أحسنته",
+   "أين القفزة بين الدليل والنتيجة",
+   "ما الذي يقنعك"
+  ],
+  "phrases": [
+   {
+    "en": "The authors claim that",
+    "ar": "يدّعي المؤلفون أن"
+   },
+   {
+    "en": "To their credit",
+    "ar": "يُحسب لهم"
+   },
+   {
+    "en": "A more serious problem",
+    "ar": "مشكلة أخطر"
+   },
+   {
+    "en": "a causal link",
+    "ar": "علاقة سببية"
+   }
+  ],
+  "good": [
+   "The authors claim that coffee makes office workers more productive, on the grounds that those who drank three cups a day finished more tasks than those who drank none. The claim is modest, the writing is clear, and the headline that newspapers gave it is not the authors' fault.",
+   "To their credit, they counted tasks rather than asking people how productive they felt. The sample, however, consists of forty employees of a single company, and we are not told what they do. A programmer who closes ten small tickets has not necessarily achieved more than one who solves a single hard problem.",
+   "A more serious problem is the direction of the arrow. People with a heavy workload may drink coffee because they have a great deal to finish. The study shows that two things occur together; it does not establish a causal link, and the word \"makes\" in the conclusion quietly assumes one.",
+   "I would be more persuaded by a simple exchange: give half of the drinkers decaffeinated coffee for a month without telling them, and count again."
+  ],
+  "weak": [
+   "This study is not good because the sample is small. I drink coffee and I am not productive, so the result is wrong. The authors should do more research. In general the study is weak and I don't agree with it."
+  ],
+  "differences": [
+   "«I drink coffee and I am not productive» حالة واحدة لا تنقض دراسة ولا تثبتها.",
+   "الجيد يفرق بين مشكلتين: صغر العينة، وأخطر منها السببية.",
+   "كلمة واحدة في الخاتمة «makes» كشفت القفزة. النقد الجيد قراءة قريبة.",
+   "الجيد لا يكتفي بطلب more research، بل يصف التجربة التي تحسم."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انقل الادعاء دون أن تتبناه: The authors claim",
+    "given": "Naps cure stress.",
+    "answers": [
+     "The authors claim that naps cure stress.",
+     "The authors claim naps cure stress."
+    ],
+    "why": "مسافة بينك وبين الادعاء."
+   },
+   {
+    "kind": "re",
+    "ask": "حوّلها من سببية إلى تزامن بـ are associated with",
+    "given": "Long commutes cause divorce.",
+    "answers": [
+     "Long commutes are associated with divorce."
+    ],
+    "why": "الدليل يثبت التزامن فقط."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The sample is consists of students.",
+    "answers": [
+     "The sample consists of students."
+    ],
+    "why": "consist فعل بلا is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "To their ____, the authors published all of their data.",
+    "answers": [
+     "credit"
+    ],
+    "why": "إنصاف قبل النقد."
+   },
+   {
+    "kind": "re",
+    "ask": "حدد البحث المطلوب: مقارنة مع مدن أصغر",
+    "given": "More research is needed.",
+    "answers": [
+     "The results should be compared with those from smaller cities.",
+     "The study should be repeated in smaller cities.",
+     "The results should be compared with smaller cities.",
+     "Future research should include smaller cities.",
+     "A comparison with smaller cities is needed."
+    ],
+    "why": "طلب محدد."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 150-300",
+    "ar": "من 150 إلى 300 كلمة"
+   },
+   {
+    "test": "has claim / claims / argue / argues / conclude / conclusion",
+    "ar": "عرضت الادعاء"
+   },
+   {
+    "test": "has to their credit / strength / rightly / carefully",
+    "ar": "أنصفت"
+   },
+   {
+    "test": "has sample / causal / evidence / measure / method",
+    "ar": "ناقشت المنهج"
+   },
+   {
+    "test": "none i drink / not good / is wrong / don't agree",
+    "ar": "لا حكم من تجربة شخصية"
+   }
+  ],
+  "task": "قرأت دراسة تقول إن من يشربون القهوة أكثر إنتاجًا، وعدد المشاركين أربعون موظفًا في شركة واحدة. اكتب نقدًا منصفًا."
+ },
+ "log": []
+}

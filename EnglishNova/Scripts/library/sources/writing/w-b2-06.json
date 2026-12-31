@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Reviewing a book",
+  "titleAr": "مراجعة كتاب",
+  "goalAr": "تحكم على كتاب بدليل دون أن تفسد القصة",
+  "plan": [
+   "ما الكتاب وعن ماذا، في جملتين",
+   "ما ينجح فيه مع مثال",
+   "ما لا ينجح",
+   "من سيحبه"
+  ],
+  "phrases": [
+   {
+    "en": "tells the story of",
+    "ar": "يحكي قصة"
+   },
+   {
+    "en": "What sets it apart",
+    "ar": "ما يميزه"
+   },
+   {
+    "en": "is less convincing",
+    "ar": "أقل إقناعًا"
+   },
+   {
+    "en": "will appeal to",
+    "ar": "سيعجب"
+   }
+  ],
+  "good": [
+   "The Night Ferry tells the story of two strangers who are given the same cabin by mistake and must share it for eleven hours. Nothing explodes. Nobody falls in love. I read it in one evening.",
+   "What sets it apart is the listening. Each chapter begins with a sound (an engine, a spoon in a glass, a door that will not close), and we understand the characters through what they notice. The scene in which one man recognizes the other's town from the way he says \"bread\" is worth the price on its own.",
+   "The ending is less convincing. For two hundred pages the author trusts us to understand silence, and then, in the last three, she explains it.",
+   "It will appeal to readers who enjoy conversation more than events, and it would make a fine companion for a long journey, though perhaps not one by sea."
+  ],
+  "weak": [
+   "This is a very interesting book. I liked it a lot. The characters are good and the story is exciting. In the end the two men find out they are brothers. The writer is great. I recommend everyone to read this book."
+  ],
+  "differences": [
+   "الضعيف كشف النهاية، وهذا لا يُغتفر في مراجعة كتاب.",
+   "interesting وexciting وgreat لا تميز كتابًا عن آخر. مشهد كلمة bread يميزه.",
+   "النقد في الجيد دقيق: المشكلة في ثلاث صفحات ولماذا.",
+   "recommend everyone to read ليست صحيحة. قل I recommend it to everyone."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I recommend everyone to read this book.",
+    "answers": [
+     "I recommend this book to everyone.",
+     "I recommend that everyone read this book.",
+     "I recommend this book to everybody.",
+     "I'd recommend this book to everyone."
+    ],
+    "why": "recommend شيئًا لشخص."
+   },
+   {
+    "kind": "re",
+    "ask": "حدد الحكم: الفصل الأخير طويل",
+    "given": "The book has some problems.",
+    "answers": [
+     "The last chapter is too long.",
+     "The final chapter is too long."
+    ],
+    "why": "نقد يمكن مناقشته."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ What sets it apart is",
+    "given": "Its humor makes it different.",
+    "answers": [
+     "What sets it apart is its humor."
+    ],
+    "why": "إبراز الميزة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يحكي قصة طبيب في قرية نائية.",
+    "given": "",
+    "answers": [
+     "It tells the story of a doctor in a remote village."
+    ],
+    "why": "المضارع في وصف القصص."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "This novel will appeal ____ anyone who loves the sea.",
+    "answers": [
+     "to"
+    ],
+    "why": "يأتي to بعد appeal."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 110-230",
+    "ar": "من 110 إلى 230 كلمة"
+   },
+   {
+    "test": "has tells the story / is about / follows / is set in",
+    "ar": "عن ماذا الكتاب"
+   },
+   {
+    "test": "has however / less / but / although",
+    "ar": "ذكرت ما لا ينجح"
+   },
+   {
+    "test": "none very interesting / in the end / great / exciting",
+    "ar": "لا صفات فارغة ولا كشف للنهاية"
+   },
+   {
+    "test": "self",
+    "ar": "كل حكم معه مثال"
+   }
+  ],
+  "task": "راجع كتابًا أو قصة قرأتها، ولو من كتب هذا التطبيق. لا تكشف النهاية، وادعم حكمك بمثال."
+ },
+ "log": []
+}

@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "It is being repaired: more passives",
+  "titleAr": "المبني للمجهول: كل الأزمنة",
+  "explain": [
+   "احفظ فكرة واحدة: be تحمل الزمن، والتصريف الثالث لا يتغير. is being done الآن، has been done انتهى، will be done مستقبل، must be done واجب.",
+   "وفي الأخبار نبدأ بـ It is said that أو He is said to «يقال إن»، فلا ننسب الخبر إلى أحد."
+  ],
+  "forms": [
+   {
+    "form": "is being + ت3",
+    "when": "يُفعل الآن"
+   },
+   {
+    "form": "has been + ت3",
+    "when": "فُعل"
+   },
+   {
+    "form": "will / must / can be + ت3",
+    "when": "سيُفعل / يجب / يمكن"
+   },
+   {
+    "form": "is said to be",
+    "when": "يقال إنه"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The elevator is being repaired.",
+    "ar": "المصعد قيد الإصلاح."
+   },
+   {
+    "en": "Your order has been sent.",
+    "ar": "أُرسل طلبك."
+   },
+   {
+    "en": "The results will be announced on Monday.",
+    "ar": "ستُعلن النتائج يوم الاثنين."
+   },
+   {
+    "en": "This form must be signed in ink.",
+    "ar": "يجب توقيع هذه الاستمارة بالحبر."
+   },
+   {
+    "en": "He is said to be a billionaire.",
+    "ar": "يقال إنه ملياردير."
+   },
+   {
+    "en": "The road was being cleaned when we arrived.",
+    "ar": "كان الطريق يُنظَّف حين وصلنا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "My car is repairing now.",
+    "right": "My car is being repaired now.",
+    "whyAr": "السيارة لا تُصلح نفسها."
+   },
+   {
+    "wrong": "The report has finished by Sara.",
+    "right": "The report has been finished by Sara.",
+    "whyAr": "لا بد من been."
+   },
+   {
+    "wrong": "Tickets can buy online.",
+    "right": "Tickets can be bought online.",
+    "whyAr": "be مع التصريف الثالث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Please wait. Your room ____ now.",
+    "choices": [
+     "is being cleaned",
+     "is cleaning",
+     "has cleaned"
+    ],
+    "answer": "is being cleaned",
+    "why": "يُنظَّف الآن."
+   },
+   {
+    "q": "The old bridge ____ next year.",
+    "choices": [
+     "will be replaced",
+     "will replace",
+     "is been replaced"
+    ],
+    "answer": "will be replaced",
+    "why": "مستقبل."
+   },
+   {
+    "q": "\"The tower is believed to be 800 years old.\" Who believes this?",
+    "choices": [
+     "people in general",
+     "the speaker's friend",
+     "nobody"
+    ],
+    "answer": "people in general",
+    "why": "لا ننسب الرأي إلى أحد."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They are painting the hall.",
+    "answers": [
+     "The hall is being painted."
+    ],
+    "why": "الدهان جارٍ الآن: is being."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "Someone has stolen my bike.",
+    "answers": [
+     "My bike has been stolen.",
+     "My bicycle has been stolen."
+    ],
+    "why": "حدث انتهى: has been."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "You must keep this door closed.",
+    "answers": [
+     "This door must be kept closed."
+    ],
+    "why": "واجب: must be."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ She is said",
+    "given": "People say that she speaks nine languages.",
+    "answers": [
+     "She is said to speak nine languages."
+    ],
+    "why": "is said to مع الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم يُدفع لي بعد.",
+    "given": "",
+    "answers": [
+     "I haven't been paid yet.",
+     "I have not been paid yet."
+    ],
+    "why": "لم ينتهِ بعد: haven't been."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The meeting has been canceled is.",
+    "answers": [
+     "The meeting has been canceled."
+    ],
+    "why": "been تكفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة build",
+    "given": "A new hospital ____ here at the moment.",
+    "answers": [
+     "is being built"
+    ],
+    "why": "الآن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يمكن استعمال هذه البطاقة مرة واحدة فقط.",
+    "given": "",
+    "answers": [
+     "This card can only be used once.",
+     "This card can be used only once."
+    ],
+    "why": "إمكان: can be."
+   },
+   {
+    "kind": "say",
+    "ask": "أين هاتفك؟ قل إنه قيد الإصلاح",
+    "given": "",
+    "answers": [
+     "It's being repaired.",
+     "It is being repaired.",
+     "It's being fixed.",
+     "My phone is being repaired.",
+     "My phone is being fixed."
+    ],
+    "why": "يُصلح الآن."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The letters will be send tomorrow.",
+    "answers": [
+     "The letters will be sent tomorrow."
+    ],
+    "why": "التصريف الثالث sent."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They will open the new library in May.",
+    "answers": [
+     "The new library will be opened in May.",
+     "The new library will open in May."
+    ],
+    "why": "will be، ومع open يجوز الأصل أيضًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Dinner is being serve now.",
+    "answers": [
+     "Dinner is being served now."
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها وابدأ بـ He is believed",
+    "given": "People believe that he lives in Spain.",
+    "answers": [
+     "He is believed to live in Spain.",
+     "He is believed to be living in Spain."
+    ],
+    "why": "رأي عام غير منسوب: is believed to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة tell",
+    "given": "We ____ just ____ that the flight is late.",
+    "answers": [
+     "have been told"
+    ],
+    "why": "have been مع التصريف الثالث."
+   }
+  ]
+ },
+ "log": []
+}

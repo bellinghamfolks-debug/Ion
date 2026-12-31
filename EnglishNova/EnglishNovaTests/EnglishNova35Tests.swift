@@ -252,23 +252,6 @@ final class EnglishNova35Tests: XCTestCase {
         }
     }
 
-    func testChecksTakeTurns() {
-        var states: [String: KnowledgeState] = [:]
-        let old = item("old", .check, .grammar, 4), new = item("new", .check, .grammar, 4), reviews = (0..<6).map { item("r\($0)", .lessonReview, .vocabulary, 5) }
-        states[old.checkedID] = KnowledgeState(itemID: "old", successes: 1, lastReviewedAt: day(-60))
-        states[DelayedMastery.laterID(old.checkedID)] = KnowledgeState(itemID: "old", successes: 1, lastReviewedAt: day(-40))
-        states[new.checkedID] = KnowledgeState(itemID: "new", successes: 1, lastReviewedAt: day(-5))
-        var firsts = Set<String>()
-        for number in 0..<3 {
-            let list = StudyPlanEngine.inTurns(reviews + [old, new], states: states, now: day(Double(number)))
-            XCTAssertEqual(list.count, 8)
-            XCTAssertEqual(Set(list.prefix(3).map(\.id)), ["old", "new", "r0"])
-            firsts.insert(list[0].id)
-        }
-        XCTAssertEqual(firsts.count, 3, "each of them leads one day in three")
-        XCTAssertTrue(StudyPlanEngine.inTurns([], states: states, now: day(0)).isEmpty)
-    }
-
     func testAHardDayBecomesLighterInTheMiddle() throws {
         XCTAssertTrue(DayPlanStore.isStruggling([0.4, 0.5]))
         XCTAssertTrue(DayPlanStore.isStruggling([0.55, 0.6, 0.5]))
@@ -451,6 +434,8 @@ final class EnglishNova35Tests: XCTestCase {
         /// Minutes of each skill in every four weeks.
         var share: [[AdvancedSkillDomain: Int]] = []
         var problems: [String] = []
+        /// The longest that each rule had to wait for a place.
+        var waited: [DayRule: Int] = [:]
     }
 
     /// Three hundred and sixty-five days with the app's real content and its real rules, and a learner who is right only as often as their skill allows.
@@ -484,13 +469,15 @@ final class EnglishNova35Tests: XCTestCase {
             input.levels = SkillLevels.map(progress, level: level, now: now)
             input.yesterday = Set(memory.days.last?.activities ?? [])
             input.milestone = place.move == nil ? place.step : nil
+            input.waited = memory.waited(before: DayPlanStore.dayKey(now))
+            result.waited.merge(input.waited) { max($0, $1) }
             if kind == .study, let next = Diagnosis.next(for: Diagnosis.suspects(targets: input.targets, states: progress.knowledgeStates, level: level), in: progress.knowledgeStates, now: now) {
                 switch next {
                 case .probe(let id): input.root = rules.first { $0.id == id }.map { DayStep(item: Diagnosis.item($0, probe: true), reason: StepReason(kind: .probe), block: 0) }
                 case .relearn(let id): input.root = rules.first { $0.id == id }.map { DayStep(item: Diagnosis.item($0, probe: false), reason: StepReason(kind: .root), block: 0) }
                 }
             }
-            let (steps, breaks) = DayPlanner.plan(input), total = steps.reduce(0) { $0 + $1.item.minutes } + breaks.reduce(0, +)
+            let decision = DayPlanner.decide(input), steps = decision.steps, breaks = decision.breaks, total = steps.reduce(0) { $0 + $1.item.minutes } + breaks.reduce(0, +)
             if steps.isEmpty { result.problems.append("day \(number) is empty") }
             let big = steps.map(\.item.minutes).max() ?? 0
             if total > max(minutes + max(10, minutes / 5), big + 8) { result.problems.append("day \(number): \(total) minutes instead of \(minutes): \(steps.map(\.item.kind.rawValue))") }
@@ -537,8 +524,9 @@ final class EnglishNova35Tests: XCTestCase {
             progress.practiceSessions = Array(progress.practiceSessions.prefix(1_000))
             result.progress = progress
             memory.record(.init(day: DayPlanStore.dayKey(now), kind: kind, steps: steps.count, done: steps.count, feedback: nil, score: scores.isEmpty ? nil : scores.reduce(0, +) / Double(scores.count),
-                                activities: Array(Set(steps.map(\.item.kind.rawValue))).sorted()))
+                                activities: Array(Set(steps.map(\.item.kind.rawValue))).sorted(), passedOver: decision.passedOver.map(\.rawValue)))
         }
+        for (rule, days) in result.waited where days > 30 { result.problems.append("\(rule.rawValue) waited \(days) study days") }
         return result
     }
 

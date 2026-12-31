@@ -202,6 +202,7 @@ struct SoundDrillsView: View {
         }
         .diagnosticsScreen("SoundDrills")
         .navigationTitle(LE("الأصوات الصعبة داخل الجمل", "Hard sounds in sentences"))
+        .navigationBarTitleDisplayMode(.inline)
         .onAppear { Task { drills = await LibraryStore.shared.drills(); finished = await container.finishedLibraryIDs() } }
     }
 }

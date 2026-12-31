@@ -85,16 +85,25 @@ struct DailyPlanView: View {
         .onAppear { Task { await model.load(container: container) } }
     }
 
+    /// `left`: minutes of the steps not done yet. Practice outside the plan never counts as part of it.
     @ViewBuilder
-    private func header(minutes: Int, progress: Double, logged: Int) -> some View {
+    private func header(minutes: Int, progress: Double, logged: Int, left: Int? = nil) -> some View {
         Text(Lf("خطة اليوم • %@ دقيقة", "\(minutes)")).font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
         AccessibleProgressView(title: L("ما أنجزته من الخطة"), value: progress)
-        Text(Lf("سُجلت %@ دقيقة، والمتبقي %@ دقيقة.", "\(logged)", "\(max(0, minutes - logged))")).font(.subheadline).foregroundStyle(.secondary)
+        Group {
+            if let left {
+                Text(LfE("بقي من الخطة %@ دقيقة.", "%@ minutes of the plan are left.", "\(left)") + " " + LfE("مجموع تدريبك اليوم %@ دقيقة.", "You have practiced %@ minutes today.", "\(logged)"))
+            } else {
+                Text(Lf("سُجلت %@ دقيقة، والمتبقي %@ دقيقة.", "\(logged)", "\(max(0, minutes - logged))"))
+            }
+        }
+        .font(.subheadline).foregroundStyle(.secondary)
     }
 
     @ViewBuilder
     private var studyPlan: some View {
-        header(minutes: model.minutes, progress: Double(model.done.count) / Double(max(1, model.items.count)), logged: model.loggedMinutes)
+        header(minutes: model.minutes, progress: Double(model.done.count) / Double(max(1, model.items.count)), logged: model.loggedMinutes,
+               left: model.items.filter { !model.done.contains($0.key) }.reduce(0) { $0 + $1.minutes })
         if let next = model.items.first(where: { !model.done.contains($0.key) }) {
             NavigationLink { StudyItemScreen(item: next, lesson: model.lessonByID[next.id]) } label: {
                 Label(LfE("تابع: %@", "Go on: %@", LE(next.titleAr, next.title)), systemImage: "play.fill").font(.headline).frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
@@ -125,7 +134,7 @@ struct DailyPlanView: View {
         return HStack(spacing: 12) {
             Image(systemName: done ? "checkmark.circle.fill" : item.kind.icon).foregroundStyle(done ? AppTheme.success : AppTheme.brand).frame(width: 32)
             VStack(alignment: .leading, spacing: 2) {
-                Text("\(number). \(item.kind.title)").font(.caption.bold()).foregroundStyle(.secondary)
+                Text(verbatim: "\(number). \(item.kind.title)").font(.caption.bold()).foregroundStyle(.secondary)
                 Text(LE(item.titleAr, item.title)).font(.headline)
                 Text(LfE("%@ دقيقة", "%@ minutes", "\(item.minutes)")).font(.caption).foregroundStyle(.secondary)
                 if item.returning > 0 { Text(LfE("تلقى فيه %@ من كلمات مراجعتك", "Meets %@ of your review words", "\(item.returning)")).font(.caption) }

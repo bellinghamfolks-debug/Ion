@@ -65,7 +65,7 @@ struct WeeklyProgressReportView: View {
 
                     InfoCard(title: L("خطوات الأسبوع القادم"), systemImage: "list.bullet.clipboard.fill") {
                         ForEach(Array(localizedActions(report).enumerated()), id: \.offset) { index, action in
-                            Text("\(index + 1). \(action)")
+                            Text(verbatim: "\(index + 1). \(action)")
                         }
                     }
 

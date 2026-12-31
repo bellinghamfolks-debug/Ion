@@ -109,7 +109,7 @@ struct ProduceBlock: View {
     @ViewBuilder
     private func answer(_ task: ProduceTask, right: Bool) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            SpokenEnglish(right ? LE("صحيح", "Correct") : LfE("الجواب: %@", "Answer: %@", full(task))).font(.headline)
+            SpokenEnglish(right ? LE("صحيح", "Correct") : LfE("الجواب: %@", "Answer: %@", "\u{2068}\(full(task))\u{2069}")).font(.headline)
             SpokenEnglish(task.why)
             let others = task.answers.filter { AnswerChecker.plain($0) != AnswerChecker.plain(right ? text : task.answers[0]) }
             if !others.isEmpty, task.kind != .pt { SpokenEnglish(LfE("يصح أيضًا: %@", "Also right: %@", others.prefix(3).joined(separator: " / "))).font(.subheadline) }

@@ -133,6 +133,7 @@ enum LearningServiceError: Error, Equatable {
         case .tooMany: return LE("أنت في خمس مجموعات، وهو الحد الأعلى.", "You are already in five groups, the maximum.")
         case .notReady: return LE("لم تكتمل دروس هذا المستوى بعد، أو لم تُزامن تقدّمك.", "This level isn't finished yet, or your progress hasn't been synced.")
         case .tooShort: return LE("النص أو التسجيل قصير جدًا.", "The text or recording is too short.")
+        case .unavailable where PaidFeatures.areOff: return PaidFeatures.message
         case .unavailable: return LE("تعذر الوصول إلى الخدمة الآن. تحقق من الإنترنت ثم حاول.", "The service can't be reached right now. Check your connection and try again.")
         }
     }

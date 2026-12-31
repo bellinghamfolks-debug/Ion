@@ -1,6 +1,4 @@
 import SwiftUI
-import UniformTypeIdentifiers
-import PDFKit
 
 /// The listening library: podcasts, books, the drama series, news at your level, and your own texts.
 struct LibraryView: View {
@@ -189,23 +187,28 @@ struct ImportTextView: View {
     @State private var text = ""
     @State private var choosing = false
     @State private var working = false
+    @State private var reading = false
     @State private var problem: String?
     @State private var saved: [LibraryPiece] = ImportedPieces.all()
     @State private var opened: LibraryPiece?
 
     var body: some View {
         Form {
-            Section(LE("النص", "Text")) {
+            Section {
                 TextEditor(text: $text).frame(minHeight: 160).accessibilityLabel(LE("ألصق النص هنا", "Paste the text here"))
                 PasteButton(payloadType: String.self) { items in Task { @MainActor in text = items.joined(separator: "\n") } }
-                Button(LE("اختر ملفًا", "Choose a file"), systemImage: "folder") { choosing = true }
+                Button(LE("اختر ملفًا", "Choose a file"), systemImage: "folder") { choosing = true }.disabled(reading)
+                if reading { ProgressView(LE("يُقرأ الملف…", "Reading the file…")) }
+            } footer: {
+                Text(LE("PDF أو Word أو نص أو صورة لصفحة، حتى الصفحات الممسوحة. يُقرأ الملف على جهازك.", "PDF, Word, text or a picture of a page, scanned pages included. The file is read on your device."))
             }
             Section {
                 Button { Task { await make() } } label: {
                     if working { ProgressView(LE("يُحضَّر الدرس…", "Preparing the lesson…")) } else { Text(LE("حوّله إلى درس", "Turn it into a lesson")) }
                 }
-                .disabled(working || text.split(separator: " ").count < 25)
+                .disabled(working || reading || ImportedFile.wordCount(text) < ImportedFile.leastWords)
                 if let problem { Text(problem) }
+                if !text.isEmpty, ImportedFile.wordCount(text) < ImportedFile.leastWords { Text(LE("النص قصير. نحتاج إلى 25 كلمة على الأقل.", "The text is short. At least 25 words are needed.")) }
             } footer: {
                 Text(LE("يُرسل النص إلى الخادم ليُعاد بمستواك، ولا يُحفظ هناك. الدرس نفسه يبقى في جهازك.",
                         "The text is sent to the server to be rewritten at your level and isn't kept there. The lesson stays on your device."))
@@ -224,27 +227,32 @@ struct ImportTextView: View {
         }
         .diagnosticsScreen("Import")
         .navigationTitle(LE("درس من نصك", "Lesson from your text"))
-        .fileImporter(isPresented: $choosing, allowedContentTypes: [.pdf, .plainText, .rtf, .html]) { result in
-            if case .success(let url) = result { read(url) }
+        .sheet(isPresented: $choosing) {
+            FileChooser(types: ImportedFile.types) { url in
+                choosing = false
+                if let url { Task { await read(url) } }
+            }
+            .ignoresSafeArea()
         }
         .navigationDestination(item: $opened) { PieceView(piece: $0, domain: .reading) }
     }
 
-    private func read(_ url: URL) {
-        let scoped = url.startAccessingSecurityScopedResource()
-        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
-        var found: String?
-        if url.pathExtension.lowercased() == "pdf" {
-            found = PDFDocument(url: url)?.string
-        } else if let data = try? Data(contentsOf: url) {
-            found = (try? NSAttributedString(data: data, options: [:], documentAttributes: nil))?.string ?? String(data: data, encoding: .utf8)
-        }
-        if let found, found.split(separator: " ").count >= 25 {
-            text = String(found.prefix(12_000))
-            problem = nil
-            AccessibilityNotification.Announcement(LE("قُرئ الملف", "File read")).post()
-        } else {
-            problem = LE("لا يوجد نص يمكن قراءته في هذا الملف. إن كان صورًا ممسوحة فحوّله أولًا إلى نص.", "There is no readable text in this file. If it is scanned images, convert it to text first.")
+    private func read(_ url: URL) async {
+        reading = true
+        problem = nil
+        defer { reading = false }
+        AccessibilityNotification.Announcement(LE("يُقرأ الملف", "Reading the file")).post()
+        do {
+            text = try await ImportedFile.text(of: url)
+            AccessibilityNotification.Announcement(LfE("قُرئ الملف: %@. اضغط «حوّله إلى درس».", "File read: %@. Press Turn it into a lesson.",
+                                                        LE(ArabicCount.words(ImportedFile.wordCount(text)), "\(ImportedFile.wordCount(text)) words"))).post()
+        } catch {
+            let failure = error as? ImportedFile.Failure ?? .unreadable
+            problem = failure.message
+            FeedbackSoundEngine.shared.play(.failure)
+            AccessibilityNotification.Announcement(failure.message).post()
+            // The kind of file and what went wrong; never its name or its text.
+            DiagnosticsCenter.shared.log("library", "تعذر إدراج ملف", ["kind": url.pathExtension.lowercased(), "reason": String(describing: failure)])
         }
     }
 

@@ -108,30 +108,6 @@ final class EnglishNova3Tests: XCTestCase {
         XCTAssertTrue(ProgressForecast.isMastered(card))
     }
 
-    func testDailyFocusFollowsResultsAndRests() {
-        let now = Date(timeIntervalSince1970: 1_790_000_000)
-        func session(_ domain: AdvancedSkillDomain, _ score: Double, daysAgo: Double) -> PracticeSessionRecord {
-            PracticeSessionRecord(id: UUID().uuidString, domain: domain, sourceID: "t", titleAr: "", level: .a2, score: score, minutes: 5,
-                                  createdAt: now.addingTimeInterval(-daysAgo * 86_400), details: [])
-        }
-        var progress = UserProgressSnapshot()
-        progress.practiceSessions = [session(.listening, 0.9, daysAgo: 4), session(.grammar, 0.3, daysAgo: 4), session(.speaking, 0.8, daysAgo: 4),
-                                     session(.reading, 0.9, daysAgo: 5), session(.vocabulary, 0.9, daysAgo: 5)]
-        XCTAssertEqual(DailyFocus.pick(progress: progress, fading: 0, now: now), .grammar)
-        XCTAssertEqual(DailyFocus.pick(progress: progress, fading: 9, now: now), .fadingWords)
-        progress.practiceSessions += [session(.grammar, 0.75, daysAgo: 1)]
-        XCTAssertNotEqual(DailyFocus.pick(progress: progress, fading: 0, now: now), .fadingWords)
-    }
-
-    func testFocusStepIsPlannedOnlyWhenGiven() {
-        func kinds(_ focus: DailyFocus?) -> [DailyStepKind] {
-            DailySessionEngine.makeSession(DailySessionInput(hasNextLesson: true, lessonMinutes: 10, lessonCompletedToday: false, dueReviewCount: 0,
-                                                             openMistakeCount: 0, plannedToday: [], completedToday: [], dailyGoalMinutes: 20, focus: focus)).steps.map(\.kind)
-        }
-        XCTAssertTrue(kinds(.listening).contains(.focus))
-        XCTAssertFalse(kinds(nil).contains(.focus))
-    }
-
     // MARK: - Audio
 
     func testAudioLessonLeavesTimeToThinkAndAsksForAnAnswerWhenHandsFree() {

@@ -110,52 +110,7 @@ final class EnglishNova31Tests: XCTestCase {
         XCTAssertEqual(stage(5), .mastered)
     }
 
-    // MARK: - The daily plan
-
-    private func item(_ id: String, _ kind: StudyItem.Kind, _ skill: AdvancedSkillDomain, _ level: String = "A2", _ minutes: Int = 10) -> StudyItem {
-        StudyItem(id: id, kind: kind, skill: skill, level: level, title: id, titleAr: id, minutes: minutes)
-    }
-
-    private func library() -> [StudyItem] {
-        let kinds: [(StudyItem.Kind, AdvancedSkillDomain)] = [(.episode, .listening), (.mission, .speaking), (.article, .reading), (.writing, .writing), (.grammar, .grammar), (.words, .vocabulary)]
-        return kinds.flatMap { kind, skill in ["A1", "A2", "B1"].flatMap { level in (0..<12).map { item("\(kind.rawValue)-\(level)-\($0)", kind, skill, level) } } }
-    }
-
-    private func session(_ domain: AdvancedSkillDomain, _ score: Double, daysAgo: Double) -> PracticeSessionRecord {
-        PracticeSessionRecord(id: UUID().uuidString, domain: domain, sourceID: "t-\(domain.rawValue)", titleAr: "", level: .a2, score: score, minutes: 5,
-                              createdAt: now.addingTimeInterval(-daysAgo * 86_400), details: [])
-    }
-
-    func testPlanFillsFourHoursWithoutRepeatingAndCoversEverySkill() {
-        var input = StudyPlanEngine.Input(minutes: 240, level: .a2, progress: UserProgressSnapshot(), dueWords: 30, library: library(), now: now)
-        input.lessons = [item("lesson-1", .lesson, .grammar), item("lesson-2", .lesson, .grammar)]
-        input.checks = [item("g-1", .check, .grammar, "A2", 4)]
-        let plan = StudyPlanEngine.plan(input)
-        let total = plan.reduce(0) { $0 + $1.minutes }
-        XCTAssertGreaterThanOrEqual(total, 237)
-        XCTAssertLessThanOrEqual(total, 246)
-        XCTAssertEqual(Set(plan.map(\.key)).count, plan.count)
-        XCTAssertEqual(Set(plan.map(\.skill)).count, 6)
-        XCTAssertEqual(Array(plan.prefix(3).map(\.kind)), [.review, .check, .lesson])
-        XCTAssertTrue(plan.allSatisfy { $0.level == "A2" }, "Enough at the learner's level, so nothing from another")
-    }
-
-    func testPlanGivesTheWeakestSkillMostTime() {
-        var progress = UserProgressSnapshot()
-        progress.practiceSessions = [session(.listening, 0.95, daysAgo: 3), session(.speaking, 0.95, daysAgo: 3), session(.reading, 0.95, daysAgo: 3),
-                                     session(.writing, 0.2, daysAgo: 3), session(.grammar, 0.95, daysAgo: 3), session(.vocabulary, 0.95, daysAgo: 3)]
-        let plan = StudyPlanEngine.plan(StudyPlanEngine.Input(minutes: 120, level: .a2, progress: progress, library: library(), now: now))
-        func minutes(_ skill: AdvancedSkillDomain) -> Int { plan.filter { $0.skill == skill }.reduce(0) { $0 + $1.minutes } }
-        for skill in StudyPlanEngine.skills where skill != .writing { XCTAssertGreaterThan(minutes(.writing), minutes(skill), skill.rawValue) }
-    }
-
-    func testShortPlanStaysShort() {
-        var input = StudyPlanEngine.Input(minutes: 10, level: .a2, progress: UserProgressSnapshot(), dueWords: 40, library: library(), now: now)
-        input.lessons = [item("lesson-1", .lesson, .grammar, "A2", 8)]
-        let plan = StudyPlanEngine.plan(input)
-        XCTAssertLessThanOrEqual(plan.reduce(0) { $0 + $1.minutes }, 16)
-        XCTAssertTrue(plan.contains { $0.kind == .lesson })
-    }
+    // MARK: - What the plan chooses from
 
     func testTheRealLibraryOffersNothingFinished() async {
         var progress = UserProgressSnapshot()
@@ -169,15 +124,6 @@ final class EnglishNova31Tests: XCTestCase {
         let checks = await StudyPlanEngine.checks(progress: progress, catalog: nil)
         XCTAssertEqual(checks.map(\.id), [grammar[0].id])
         XCTAssertFalse(items.contains { $0.kind == .foundation })
-    }
-
-    func testPlanIsKeptForTheDay() {
-        let defaults = UserDefaults(suiteName: "plan-test-\(UUID().uuidString)")!
-        let items = [item("a", .article, .reading)]
-        StudyPlanStore.save(items, minutes: 60, level: .a2, defaults: defaults)
-        XCTAssertEqual(StudyPlanStore.today(minutes: 60, level: .a2, defaults: defaults), items)
-        XCTAssertNil(StudyPlanStore.today(minutes: 90, level: .a2, defaults: defaults))
-        XCTAssertNil(StudyPlanStore.today(minutes: 60, level: .b1, defaults: defaults))
     }
 
     // MARK: - Meeting words again

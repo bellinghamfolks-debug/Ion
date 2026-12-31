@@ -24,6 +24,10 @@ struct SettingsSnapshot: Codable {
     var tutorProvider: TutorProvider
     var autoSpeakTutorReplies: Bool
     var geminiModel: String
+    /// Calendar weekdays (1 is Sunday). Missing in older settings: every day, as it was.
+    var studyDays: [Int]?
+    var reviewDay: Int?
+    var weeklyReview: Bool?
 
     enum CodingKeys: String, CodingKey {
         case interfaceLanguage, dailyGoalMinutes, speechRate, hapticsEnabled, soundEffectsEnabled, serverURLString
@@ -31,6 +35,7 @@ struct SettingsSnapshot: Codable {
         case accentVariant, adaptiveCoachEnabled, autoSpeakCoachPrompts, showArabicCoachHints
         case studyMode, selectedLearningPathway, weeklyTargetDays, revealListeningTranscriptAfterAnswer
         case tutorProvider, autoSpeakTutorReplies, geminiModel
+        case studyDays, reviewDay, weeklyReview
     }
 
     init(
@@ -55,7 +60,10 @@ struct SettingsSnapshot: Codable {
         revealListeningTranscriptAfterAnswer: Bool,
         tutorProvider: TutorProvider,
         autoSpeakTutorReplies: Bool,
-        geminiModel: String
+        geminiModel: String,
+        studyDays: [Int]? = nil,
+        reviewDay: Int? = nil,
+        weeklyReview: Bool? = nil
     ) {
         self.interfaceLanguage = interfaceLanguage
         self.dailyGoalMinutes = dailyGoalMinutes
@@ -79,6 +87,9 @@ struct SettingsSnapshot: Codable {
         self.tutorProvider = tutorProvider
         self.autoSpeakTutorReplies = autoSpeakTutorReplies
         self.geminiModel = geminiModel
+        self.studyDays = studyDays
+        self.reviewDay = reviewDay
+        self.weeklyReview = weeklyReview
     }
 
     init(from decoder: Decoder) throws {
@@ -106,6 +117,9 @@ struct SettingsSnapshot: Codable {
         autoSpeakTutorReplies = try container.decodeIfPresent(Bool.self, forKey: .autoSpeakTutorReplies) ?? true
         let model = (try container.decodeIfPresent(String.self, forKey: .geminiModel) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         geminiModel = model.isEmpty ? "gemini-1.5-flash" : model
+        studyDays = try container.decodeIfPresent([Int].self, forKey: .studyDays)
+        reviewDay = try container.decodeIfPresent(Int.self, forKey: .reviewDay)
+        weeklyReview = try container.decodeIfPresent(Bool.self, forKey: .weeklyReview)
     }
 }
 
@@ -154,6 +168,11 @@ final class AppSettings: ObservableObject {
     @Published var studyMode: StudyMode = .balanced { didSet { persist() } }
     @Published var selectedLearningPathway: LearningPathwayID = .foundations { didSet { persist() } }
     @Published var weeklyTargetDays = 5 { didSet { persist() } }
+    /// The days of the week with study in them, chosen by the learner. Nil until chosen: every day.
+    @Published private(set) var studyDays: Set<Int>? { didSet { persist() } }
+    /// The light day of the week. Nil: a sensible one is chosen.
+    @Published var reviewDay: Int? { didSet { persist() } }
+    @Published var weeklyReview = true { didSet { persist() } }
     @Published var revealListeningTranscriptAfterAnswer = true { didSet { persist() } }
     @Published var tutorProvider: TutorProvider = .smart { didSet { persist() } }
     @Published var autoSpeakTutorReplies = true { didSet { persist() } }
@@ -167,13 +186,14 @@ final class AppSettings: ObservableObject {
     private let geminiKeyAccount = "gemini.apiKey"
     private let key = "settings.json"
     private var isLoading = false
+    private var loading: Task<Void, Never>?
 
     init(store: FileStore, keychain: KeychainStore = KeychainStore()) {
         self.store = store
         self.keychain = keychain
         self.hasGeminiAPIKey = keychain.exists(geminiKeyAccount)
         syncFeedbackEngine()
-        Task { await load() }
+        loading = Task { await load() }
     }
 
     // MARK: - Gemini API key (encrypted, on-device only)
@@ -209,11 +229,28 @@ final class AppSettings: ObservableObject {
             : dailyGoalMinutes
     }
 
+    /// Waits for the saved settings to be read.
+    func ready() async { await loading?.value }
+
+    var week: StudyWeek {
+        let days = studyDays ?? Set(1...7)
+        return StudyWeek(days: days, review: weeklyReview ? (reviewDay ?? StudyWeek.standardReview(days)) : nil)
+    }
+
+    func chooseDays(_ days: Set<Int>) {
+        let valid = days.intersection(1...7)
+        guard !valid.isEmpty else { return }
+        studyDays = valid
+        weeklyTargetDays = max(2, valid.count)
+        if let reviewDay, valid.count < 5, !valid.contains(reviewDay) { self.reviewDay = nil }
+    }
+
     func selectLearningPathway(_ pathway: LearningPathwayID) {
         selectedLearningPathway = pathway
         guard pathway == .academicIELTS else { return }
         dailyGoalMinutes = max(IELTSBandSixEngine.minimumDailyMinutes, dailyGoalMinutes)
         weeklyTargetDays = max(6, weeklyTargetDays)
+        if let studyDays, studyDays.count < 6 { chooseDays(StudyWeek.standardDays(6)) }
         studyMode = .exam
         reduceLearningPressure = false
     }
@@ -252,7 +289,10 @@ final class AppSettings: ObservableObject {
             revealListeningTranscriptAfterAnswer: revealListeningTranscriptAfterAnswer,
             tutorProvider: tutorProvider,
             autoSpeakTutorReplies: autoSpeakTutorReplies,
-            geminiModel: geminiModel
+            geminiModel: geminiModel,
+            studyDays: studyDays?.sorted(),
+            reviewDay: reviewDay,
+            weeklyReview: weeklyReview
         )
     }
 
@@ -282,6 +322,10 @@ final class AppSettings: ObservableObject {
         studyMode = snapshot.studyMode
         selectedLearningPathway = snapshot.selectedLearningPathway
         weeklyTargetDays = min(7, max(2, snapshot.weeklyTargetDays))
+        let days = Set(snapshot.studyDays ?? []).intersection(1...7)
+        studyDays = days.isEmpty ? nil : days
+        reviewDay = snapshot.reviewDay.flatMap { (1...7).contains($0) ? $0 : nil }
+        weeklyReview = snapshot.weeklyReview ?? true
         if selectedLearningPathway == .academicIELTS {
             dailyGoalMinutes = max(IELTSBandSixEngine.minimumDailyMinutes, dailyGoalMinutes)
             weeklyTargetDays = max(6, weeklyTargetDays)

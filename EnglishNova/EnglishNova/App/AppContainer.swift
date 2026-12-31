@@ -66,6 +66,7 @@ final class AppContainer: ObservableObject {
         let store = FileStore()
         let settings = AppSettings(store: store)
         let session = UserSession(store: store)
+        session.settings = settings
         let progress = ProgressRepository(store: store)
         ContentFiles.report = { name, error in
             DiagnosticsCenter.shared.log("library", "ملف محتوى لا يُقرأ", ["file": name, "error": String(describing: error).prefix(300).description])

@@ -77,6 +77,13 @@ actor ProgressRepository: ProgressRepositoryProtocol {
         return updated
     }
 
+    /// Study that isn't a result by itself, like the first half of a lesson.
+    func recordStudyTime(minutes: Int, points: Int) async {
+        var value = await snapshot()
+        recordActivity(in: &value, minutes: minutes, exercises: 0, points: points)
+        await persist(value)
+    }
+
     func recordSkill(_ skill: LanguageSkill, correct: Bool, at date: Date = .now) async {
         var value = await snapshot()
         var metric = value.skills[skill] ?? SkillProgress(skill: skill)
@@ -206,7 +213,13 @@ actor ProgressRepository: ProgressRepositoryProtocol {
     private func persist(_ value: UserProgressSnapshot) async {
         cached = value
         try? await store.write(value, to: key)
+        NotificationCenter.default.post(name: .learningDidChange, object: nil)
     }
+}
+
+extension Notification.Name {
+    /// A result was saved. The day's plan looks again at what is done.
+    static let learningDidChange = Notification.Name("learningDidChange")
 }
 
 actor LearningMemoryRepository: LearningMemoryRepositoryProtocol {

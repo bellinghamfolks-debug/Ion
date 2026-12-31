@@ -125,6 +125,7 @@ final class CoachService {
         case .signedOut: return LE("سجّل الدخول ليكتب لك مدرّبك نصائح وتحليلًا خاصًا بك.", "Sign in so your coach can write tips and an analysis just for you.")
         case .notSynced: return LE("زامن تقدّمك أولًا من صفحة الحساب، ثم عد هنا.", "Sync your progress on the Account page first, then come back.")
         case .limit: return LE("انتهى رصيد المدرّب لهذا اليوم، ويتجدد غدًا.", "Your coach's allowance for today is used up. It renews tomorrow.")
+        case .unavailable where PaidFeatures.areOff: return PaidFeatures.message
         case .unavailable: return LE("المدرّب غير متاح الآن. حاول بعد قليل.", "Your coach is not available right now. Try again shortly.")
         }
     }

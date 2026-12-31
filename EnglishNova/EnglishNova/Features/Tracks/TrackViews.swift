@@ -1,32 +1,5 @@
 import SwiftUI
 
-/// Every track outside the main course, one row each.
-struct TracksView: View {
-    var body: some View {
-        List {
-            Section(LE("من البداية", "From the very start")) {
-                link(LE("الحروف والأصوات والتهجئة", "Letters, sounds and spelling"), LE("لمن يبدأ القراءة بالإنجليزية من الصفر", "For anyone starting to read English from zero"), "textformat.abc") { FoundationTrackView() }
-                link(LE("القراءة بنقاط برايل الإنجليزية", "English braille"), LE("الحروف والاختصارات الشائعة على السطر الإلكتروني", "Letters and common wordsigns, on a braille display"), "circle.grid.2x2.fill") { BrailleTrackView() }
-            }
-            Section(LE("مفردات وتعابير", "Words and expressions")) {
-                link(LE("المفردات الأكثر استخدامًا", "Most-used words"), LE("مجموعات من عشر كلمات داخل عبارات حقيقية", "Sets of ten, each word inside a real phrase"), "text.book.closed.fill") { ExtraWordsView() }
-                link(LE("أفعال مركبة وتعابير وعبارات جاهزة", "Phrasal verbs, idioms and ready phrases"), LE("بمعانيها الحقيقية ومواقف استخدامها", "With real meanings and when to use them"), "quote.bubble.fill") { PhraseSetsView() }
-                link(LE("قواعد بالمقارنة مع العربية", "Grammar compared with Arabic"), LE("لماذا يخطئ المتحدث بالعربية هنا، وكيف يتجنب الخطأ", "Why Arabic speakers slip here, and how to avoid it"), "arrow.left.arrow.right") { ContrastView() }
-            }
-            Section(LE("لهدف محدد", "For a goal")) {
-                link(LE("الإنجليزية لمهنتك", "English for your job"), LE("أعمال وصحة وتقنية وسفر", "Business, health, technology and travel"), "briefcase.fill") { CareerTracksView() }
-                link(LE("نماذج STEP كاملة", "Full STEP mock tests"), LE("مئة سؤال موزعة كالاختبار الحقيقي", "A hundred questions, divided like the real test"), "doc.text.fill") { STEPFormsView() }
-            }
-        }
-        .diagnosticsScreen("Tracks")
-        .navigationTitle(LE("مسارات إضافية", "More tracks"))
-    }
-
-    private func link<Destination: View>(_ title: String, _ detail: String, _ icon: String, @ViewBuilder destination: @escaping () -> Destination) -> some View {
-        NavigationLink { destination() } label: { LibraryRow(title: title, detail: detail, icon: icon) }
-    }
-}
-
 // MARK: - Foundation
 
 struct FoundationTrackView: View {

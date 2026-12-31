@@ -347,7 +347,11 @@ struct LiveTutorCallView: View {
             for mistake in report.mistakes() { await container.learningMemoryRepository.recordMistake(mistake) }
             await container.vocabularyRepository.add(words: report.vocabulary())
             if call.seconds >= 60 {
-                await container.progressRepository.recordSkill(.practicalCommunication, correct: true, at: .now)
+                // Real talk is speaking practice, whatever its marks: nobody is failed for a call.
+                let marks = report.scores.values.map { min(100, max(0, $0)) }
+                let score = marks.isEmpty ? 0.75 : max(0.5, Double(marks.reduce(0, +)) / Double(marks.count) / 100)
+                await container.finishedLibrary("day-tutor", title: LE("مكالمة مع المدرّس", "A call with the tutor"), domain: .speaking,
+                                                level: session.selectedLevel.rawValue, score: score, minutes: call.seconds / 60)
             }
             saved = true
         }

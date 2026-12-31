@@ -304,6 +304,17 @@ enum ArabicCount {
         }
     }
 
+    /// A number with its noun: خطوة واحدة، خطوتان، ٥ خطوات، ١٢ خطوة.
+    static func phrase(_ number: Int, one: String, two: String, few: String, many: String) -> String {
+        if number == 1 { return one }
+        if number == 2 { return two }
+        return "\(number) " + ((3...10).contains(number % 100) ? few : many)
+    }
+
+    static func steps(_ number: Int) -> String { phrase(number, one: "خطوة واحدة", two: "خطوتان", few: "خطوات", many: "خطوة") }
+    static func minutes(_ number: Int) -> String { phrase(number, one: "دقيقة واحدة", two: "دقيقتان", few: "دقائق", many: "دقيقة") }
+    static func words(_ number: Int) -> String { phrase(number, one: "كلمة واحدة", two: "كلمتان", few: "كلمات", many: "كلمة") }
+
     static func dayUnit(_ number: Int) -> String {
         if number == 0 { return "أيام" }
         return String(agree("\(number) يوم").drop { $0 != " " }.dropFirst())

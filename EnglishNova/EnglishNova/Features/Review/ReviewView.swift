@@ -218,58 +218,8 @@ struct ReviewView: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
 
-                VStack(spacing: 18) {
-                    SpokenEnglish(card.word.english)
-                        .font(.system(size: 44, weight: .bold, design: .rounded))
-                        .environment(\.layoutDirection, .leftToRight)
-
-                    if let phonetic = card.word.phonetic {
-                        Text(phonetic).foregroundStyle(.secondary)
-                    }
-
-                    Button {
-                        container.textToSpeech.speak(card.word.english)
-                    } label: {
-                        Label(L("سماع الكلمة"), systemImage: "speaker.wave.2.fill")
-                    }
-
-                    if model.showingAnswer {
-                        Divider()
-                        Text(L(card.word.arabic)).font(.title.bold())
-                        SpokenEnglish(card.word.example)
-                            .environment(\.layoutDirection, .leftToRight)
-                        Text(L(card.word.exampleArabic))
-                            .foregroundStyle(.secondary)
-                    }
-                }
-                .frame(maxWidth: .infinity)
-                .padding(24)
-                .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 20))
-                .accessibilityElement(children: .contain)
-
-                if model.showingAnswer {
-                    VStack(spacing: 10) {
-                        Text(L("كيف كان تذكرك للكلمة؟"))
-                            .font(.headline)
-                        Text(L("اختر التقييم الأقرب لما حدث فعلًا؛ سيستخدمه التطبيق لتحديد موعد المراجعة التالية."))
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-
-                        HStack {
-                            ForEach(ReviewGrade.allCases, id: \.rawValue) { grade in
-                                Button(grade.titleAr) {
-                                    Task {
-                                        await model.grade(grade, repository: container.vocabularyRepository)
-                                    }
-                                }
-                                .buttonStyle(.bordered)
-                            }
-                        }
-                    }
-                } else {
-                    PrimaryButton(title: L("إظهار المعنى"), systemImage: "eye.fill") {
-                        model.showingAnswer = true
-                    }
+                WordReviewCard(card: card, showingAnswer: $model.showingAnswer) { grade in
+                    Task { await model.grade(grade, repository: container.vocabularyRepository) }
                 }
             } else {
                 ContentUnavailableView(
@@ -321,5 +271,63 @@ struct ReviewView: View {
             progressRepository: container.progressRepository,
             courseRepository: container.courseRepository
         )
+    }
+}
+
+/// One word: say it, show its meaning, and how well it was remembered.
+struct WordReviewCard: View {
+    let card: ReviewCard
+    @Binding var showingAnswer: Bool
+    let onGrade: (ReviewGrade) -> Void
+    @EnvironmentObject private var textToSpeech: TextToSpeechService
+
+    var body: some View {
+        VStack(spacing: 18) {
+            SpokenEnglish(card.word.english)
+                .font(.system(size: 44, weight: .bold, design: .rounded))
+                .environment(\.layoutDirection, .leftToRight)
+
+            if let phonetic = card.word.phonetic {
+                Text(phonetic).foregroundStyle(.secondary)
+            }
+
+            Button {
+                textToSpeech.speak(card.word.english)
+            } label: {
+                Label(L("سماع الكلمة"), systemImage: "speaker.wave.2.fill")
+            }
+
+            if showingAnswer {
+                Divider()
+                Text(L(card.word.arabic)).font(.title.bold())
+                SpokenEnglish(card.word.example)
+                    .environment(\.layoutDirection, .leftToRight)
+                Text(L(card.word.exampleArabic))
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding(24)
+        .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 20))
+        .accessibilityElement(children: .contain)
+
+        if showingAnswer {
+            VStack(spacing: 10) {
+                Text(L("كيف كان تذكرك للكلمة؟"))
+                    .font(.headline)
+                Text(L("اختر التقييم الأقرب لما حدث فعلًا؛ سيستخدمه التطبيق لتحديد موعد المراجعة التالية."))
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+
+                HStack {
+                    ForEach(ReviewGrade.allCases, id: \.rawValue) { grade in
+                        Button(grade.titleAr) { onGrade(grade) }
+                            .buttonStyle(.bordered)
+                    }
+                }
+            }
+        } else {
+            PrimaryButton(title: L("إظهار المعنى"), systemImage: "eye.fill") { showingAnswer = true }
+        }
     }
 }

@@ -1,59 +1,5 @@
 import SwiftUI
 
-struct AdvancedSkillsHubView: View {
-    @EnvironmentObject private var settings: AppSettings
-
-    var body: some View {
-        List {
-            Section {
-                NavigationLink { ReadingComprehensionLabView() } label: {
-                    skillRow(L("مختبر القراءة"), L("نصوص متدرجة مع أسئلة الفكرة والتفاصيل والسياق."), "book.fill", AdvancedSkillsLibrary.readingPassages.count)
-                }
-                NavigationLink { ListeningComprehensionLabView() } label: {
-                    skillRow(L("فهم الاستماع"), L("مقاطع محلية تُنطق بصوت iOS وتُحل دون إظهار النص أولًا."), "headphones", AdvancedSkillsLibrary.listeningPassages.count)
-                }
-                NavigationLink { WritingStudioView() } label: {
-                    skillRow(L("استوديو الكتابة"), L("رسائل وفقرات وتقارير مع تقييم محلي متعدد المعايير."), "pencil.line", AdvancedSkillsLibrary.writingPrompts.count)
-                }
-            } header: {
-                Text(L("المهارات المتقدمة"))
-            } footer: {
-                Text(L("تعمل المكتبات والتقييمات الأساسية محليًا. يمكن تطويرها لاحقًا بتغذية راجعة من الخادم دون تعطيل الوضع غير المتصل."))
-            }
-
-            Section(L("المسار والتحليل")) {
-                NavigationLink { LearningPathwaysView() } label: {
-                    Label(Lf("مساري: %@", "\(settings.selectedLearningPathway.titleAr)"), systemImage: settings.selectedLearningPathway.systemImage)
-                }
-                NavigationLink { WeeklyProgressReportView() } label: {
-                    Label(L("تقرير الأسبوع القابل للمشاركة"), systemImage: "doc.text.image.fill")
-                }
-            }
-
-            Section(L("كيف يعمل التقييم؟")) {
-                Label(L("القراءة والاستماع: صحة الإجابات مع تسجيل الإتقان المتناقص بمرور الوقت."), systemImage: "checkmark.circle")
-                Label(L("الكتابة: إنجاز المهمة، والتنظيم، والتنوع، والأساسيات الكتابية."), systemImage: "text.badge.checkmark")
-                Label(L("لا يزعم التقييم المحلي أنه درجة IELTS رسمية أو تدقيق لغوي بشري."), systemImage: "info.circle")
-            }
-        }
-        .navigationTitle(L("مختبرات اللغة"))
-    }
-
-    private func skillRow(_ title: String, _ detail: String, _ icon: String, _ count: Int) -> some View {
-        HStack(alignment: .top, spacing: 12) {
-            Image(systemName: icon)
-                .frame(width: 28)
-                .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(title).font(.headline)
-                Text(detail).font(.caption).foregroundStyle(.secondary)
-                Text(Lf("%@ نشاطًا محليًا", "\(count)")).font(.caption.bold())
-            }
-        }
-        .accessibilityElement(children: .combine)
-    }
-}
-
 struct ReadingComprehensionLabView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession

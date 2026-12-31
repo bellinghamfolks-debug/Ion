@@ -4,6 +4,8 @@ import Foundation
 struct StudyItem: Codable, Hashable, Identifiable {
     enum Kind: String, Codable, CaseIterable {
         case review, check, unitTest, unitCheck, lesson
+        /// A finished lesson that is due again, practice on a target, open mistakes, two sentences aloud, a call, today's lesson from memory, a part of the IELTS plan.
+        case lessonReview, target, mistakes, say, tutor, recall, exam
         case foundation, grammar, contrast, produce, writing, article, situation, episode, part, career, mission, drill, talk, words, phrases
     }
     /// The content's own id ("g-a1-01", "pod-A1-01"…).
@@ -15,9 +17,11 @@ struct StudyItem: Codable, Hashable, Identifiable {
     let titleAr: String
     var minutes: Int
     /// The same lesson can be there twice: to learn, and to check again.
-    var key: String { kind.rawValue + ":" + id }
+    var key: String { kind.rawValue + ":" + id + (part.map { "#\($0)" } ?? "") }
     /// Words from the learner's review that this text uses.
     var returning = 0
+    /// Of a lesson divided between two days: 1 or 2.
+    var part: Int?
 
     /// Where its result is kept in the learner's progress.
     var resultID: String {
@@ -26,69 +30,24 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case .unitTest: return "unit-test:" + id
         case .unitCheck: return DelayedMastery.laterID("unit-test:" + id)
         case .talk: return LibraryBookmarks.knowledgeID("one-minute")
+        case .target: return LibraryBookmarks.knowledgeID("target-" + id)
+        case .mistakes: return "remedial-mistakes"
+        case .say, .recall, .tutor: return LibraryBookmarks.knowledgeID("day-" + kind.rawValue)
         default: return LibraryBookmarks.knowledgeID(id)
         }
     }
 }
 
-/// Chooses a day's work from everything in the app. Time goes to each skill by how weak it is, an area practised
-/// yesterday gets less, one left for a week gets more, and nothing already finished is offered again.
+/// What there is to choose from, and how much each skill needs. The day itself is made by `DayPlanner`.
 enum StudyPlanEngine {
     struct Input {
-        var minutes: Int
         var level: CEFRLevel
         var mode: StudyMode = .balanced
         var progress: UserProgressSnapshot
-        var dueWords = 0
-        /// Lessons and tests passed days ago, ready for their second check.
-        var checks: [StudyItem] = []
-        var lessons: [StudyItem] = []
-        /// In order of use inside each level.
-        var library: [StudyItem] = []
         var now = Date.now
     }
 
     static let skills: [AdvancedSkillDomain] = [.listening, .speaking, .reading, .writing, .grammar, .vocabulary]
-
-    static func plan(_ input: Input) -> [StudyItem] {
-        let goal = max(5, input.minutes)
-        var items: [StudyItem] = [], left = goal
-        func add(_ item: StudyItem) { items.append(item); left -= item.minutes }
-
-        if input.dueWords > 0 {
-            let minutes = min(max(3, Int((Double(input.dueWords) * 0.4).rounded(.up))), max(4, goal / 5))
-            let words = min(input.dueWords, Int(Double(minutes) / 0.4))
-            add(StudyItem(id: "review", kind: .review, skill: .vocabulary, level: input.level.rawValue, title: "Review \(words) words",
-                          titleAr: ArabicCount.agree("راجع \(words) كلمة"), minutes: minutes))
-        }
-        for check in input.checks.prefix(goal >= 90 ? 4 : (goal >= 30 ? 2 : 1)) where left >= check.minutes { add(check) }
-        for lesson in input.lessons.prefix(goal >= 180 ? 2 : 1) where left >= lesson.minutes || items.count < 2 { add(lesson) }
-
-        let weights = weights(input)
-        let total = weights.values.reduce(0, +)
-        let share = Double(max(0, left))
-        var given: [AdvancedSkillDomain: Double] = [:]
-        var taken = Set<String>(), kinds: [StudyItem.Kind: Int] = [:]
-        while left >= 3 {
-            // The skill furthest behind its share of the time goes next, if something of its fits.
-            let order = skills.sorted { a, b in
-                let x = share * (weights[a] ?? 0) / total - (given[a] ?? 0), y = share * (weights[b] ?? 0) / total - (given[b] ?? 0)
-                return x == y ? a.rawValue < b.rawValue : x > y
-            }
-            var picked: StudyItem?
-            for skill in order {
-                let open = input.library.filter { $0.skill == skill && $0.minutes <= left + 6 && !taken.contains($0.key) }
-                picked = best(open, input: input, kinds: kinds)
-                if picked != nil { break }
-            }
-            guard let picked else { break }
-            taken.insert(picked.key)
-            kinds[picked.kind, default: 0] += 1
-            given[picked.skill, default: 0] += Double(picked.minutes)
-            add(picked)
-        }
-        return items
-    }
 
     /// 0.35 for a strong skill, about 1 for a weak one, before the adjustments.
     static func weights(_ input: Input) -> [AdvancedSkillDomain: Double] {
@@ -113,15 +72,17 @@ enum StudyPlanEngine {
         })
     }
 
-    /// The least used kind first; inside it the learner's level, then what was started, then what brings back their own words.
-    private static func best(_ open: [StudyItem], input: Input, kinds: [StudyItem.Kind: Int]) -> StudyItem? {
+    /// A target's own content first. Then the learner's level, what wasn't done last time, the least used kind,
+    /// what was started, and what brings back their own words.
+    static func best(_ open: [StudyItem], input: Input, kinds: [StudyItem.Kind: Int], first: Set<String> = [], tired: Set<String> = [], harder: Bool = false) -> StudyItem? {
         let states = input.progress.knowledgeStates
         let day = Calendar.current.ordinality(of: .day, in: .era, for: input.now) ?? 0
         let all = StudyItem.Kind.allCases
+        let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > input.level.rawValue } ?? input.level : input.level
         func key(_ position: Int, _ item: StudyItem) -> [Int] {
             let started = DelayedMastery.stage(item.resultID, in: states, now: input.now) == .learning
-            return [distance(item.level, input.level), kinds[item.kind] ?? 0, ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count,
-                    started ? 0 : 1, -min(item.returning, 9), position]
+            return [first.contains(item.id) ? 0 : 1, distance(item.level, aim), tired.contains(item.kind.rawValue) ? 1 : 0, kinds[item.kind] ?? 0,
+                    ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count, started ? 0 : 1, -min(item.returning, 9), position]
         }
         return open.enumerated().map { (key: key($0.offset, $0.element), item: $0.element) }.min { $0.key.lexicographicallyPrecedes($1.key) }?.item
     }
@@ -137,7 +98,17 @@ enum StudyPlanEngine {
         func today(_ date: Date?) -> Bool { date.map { Calendar.current.isDate($0, inSameDayAs: now) } ?? false }
         switch item.kind {
         case .review: return dueWords == 0 || Double(reviewedToday) >= Double(item.minutes) / 0.4 - 1
-        case .lesson: return today(progress.lessons[item.id]?.completedAt)
+        case .lesson:
+            // The first half is over when the saved place is past the middle.
+            if item.part == 1, let place = LessonPlaces.place(item.id), place.index >= place.half { return true }
+            return today(progress.lessons[item.id]?.completedAt)
+        case .lessonReview: return today(progress.lessonReviews[item.id]?.lastReviewedAt)
+        case .target:
+            return TargetTopic(rawValue: item.id)?.evidence.contains { today(progress.knowledgeStates[$0]?.lastReviewedAt) } ?? false
+        case .exam:
+            // A mock test or a round of corrections is over when the learner says so.
+            guard ["listening", "reading", "writing", "speaking"].contains(item.id) else { return false }
+            return progress.practiceSessions.contains { $0.domain == item.skill && today($0.createdAt) }
         default: return today(progress.knowledgeStates[item.resultID]?.lastReviewedAt)
         }
     }
@@ -206,6 +177,12 @@ enum StudyPlanEngine {
         let store = LibraryStore.shared
         func due(_ id: String) -> Bool { DelayedMastery.stage(id, in: progress.knowledgeStates, now: now) == .due }
         var items: [StudyItem] = []
+        if let catalog {
+            for candidate in LessonReviewEngine.dueCandidates(catalog: catalog, snapshot: progress, now: now).prefix(6) {
+                items.append(StudyItem(id: candidate.id, kind: .lessonReview, skill: .vocabulary, level: candidate.lesson.levelHint.rawValue,
+                                       title: candidate.lesson.titleEn, titleAr: candidate.lesson.titleAr, minutes: 5))
+            }
+        }
         for x in await store.grammar() where due(LibraryBookmarks.knowledgeID(x.id)) {
             items.append(StudyItem(id: x.id, kind: .check, skill: .grammar, level: x.level, title: x.title, titleAr: x.titleAr, minutes: 4))
         }
@@ -224,25 +201,6 @@ enum StudyPlanEngine {
             }
         }
         return items
-    }
-}
-
-/// Today's plan stays the same all day, whatever is finished in it, until the goal, the level or the day changes.
-enum StudyPlanStore {
-    struct Saved: Codable, Equatable { let day: String; let minutes: Int; let level: String; let items: [StudyItem] }
-    private static let key = "study.plan"
-
-    static func today(minutes: Int, level: CEFRLevel, defaults: UserDefaults = .standard) -> [StudyItem]? {
-        guard let data = defaults.data(forKey: key), let saved = try? JSONDecoder().decode(Saved.self, from: data),
-              saved.day == DailySessionStore.dayKey(.now), saved.minutes == minutes, saved.level == level.rawValue, !saved.items.isEmpty else { return nil }
-        return saved.items
-    }
-
-    static func clear(defaults: UserDefaults = .standard) { defaults.removeObject(forKey: key) }
-
-    static func save(_ items: [StudyItem], minutes: Int, level: CEFRLevel, defaults: UserDefaults = .standard) {
-        let saved = Saved(day: DailySessionStore.dayKey(.now), minutes: minutes, level: level.rawValue, items: items)
-        defaults.set(try? JSONEncoder().encode(saved), forKey: key)
     }
 }
 

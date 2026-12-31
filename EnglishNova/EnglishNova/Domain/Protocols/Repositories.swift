@@ -12,6 +12,7 @@ protocol ProgressRepositoryProtocol {
     func progress(for lessonID: String) async -> LessonProgress?
     func recordLessonReview(lessonID: String, score: Double, minutes: Int, points: Int, at date: Date) async -> LessonReviewState
     func recordSkill(_ skill: LanguageSkill, correct: Bool, at date: Date) async
+    func recordStudyTime(minutes: Int, points: Int) async
     func recordStory(storyID: String, score: Double, endingID: String) async
     func savePlacementResult(_ result: PlacementResult) async
     func setTestedOutLevels(_ levels: [CEFRLevel]) async

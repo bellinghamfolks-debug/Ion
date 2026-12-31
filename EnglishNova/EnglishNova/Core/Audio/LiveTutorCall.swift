@@ -570,6 +570,7 @@ final class LiveTutorCall: ObservableObject {
 
     static func errorText(_ code: String) -> String {
         switch code {
+        case "monthly_budget": return PaidFeatures.message
         case "invalid_session": return LE("سجّل الدخول من صفحة الحساب لتتصل بالمدرّس.", "Sign in on the Account page to call your tutor.")
         case "call_in_progress": return LE("لديك مكالمة جارية بالفعل.", "You already have a call in progress.")
         case "ai_daily_limit": return LE("انتهى رصيد اليوم من مكالمات المدرّس. يتجدد غدًا.", "Today's tutor calls are used up. They renew tomorrow.")

@@ -9,9 +9,11 @@ struct EnglishNovaBackup: Codable {
     let progress: UserProgressSnapshot
     let vocabulary: [ReviewCard]
     let learningMemory: LearnerMemorySnapshot?
+    /// The day's plan and how the last weeks went. Missing in older backups.
+    let day: DayPlanStore.Shared?
 
     enum CodingKeys: String, CodingKey {
-        case schemaVersion, appVersion, exportedAt, session, settings, progress, vocabulary, learningMemory
+        case schemaVersion, appVersion, exportedAt, session, settings, progress, vocabulary, learningMemory, day
     }
 
     init(
@@ -22,7 +24,8 @@ struct EnglishNovaBackup: Codable {
         settings: SettingsSnapshot,
         progress: UserProgressSnapshot,
         vocabulary: [ReviewCard],
-        learningMemory: LearnerMemorySnapshot?
+        learningMemory: LearnerMemorySnapshot?,
+        day: DayPlanStore.Shared? = nil
     ) {
         self.schemaVersion = schemaVersion
         self.appVersion = appVersion
@@ -32,6 +35,7 @@ struct EnglishNovaBackup: Codable {
         self.progress = progress
         self.vocabulary = vocabulary
         self.learningMemory = learningMemory
+        self.day = day
     }
 
     init(from decoder: Decoder) throws {
@@ -44,5 +48,7 @@ struct EnglishNovaBackup: Codable {
         progress = try container.decode(UserProgressSnapshot.self, forKey: .progress)
         vocabulary = try container.decodeIfPresent([ReviewCard].self, forKey: .vocabulary) ?? []
         learningMemory = try container.decodeIfPresent(LearnerMemorySnapshot.self, forKey: .learningMemory)
+        // A day this version can't read must not stop the rest from being restored.
+        day = try? container.decodeIfPresent(DayPlanStore.Shared.self, forKey: .day)
     }
 }

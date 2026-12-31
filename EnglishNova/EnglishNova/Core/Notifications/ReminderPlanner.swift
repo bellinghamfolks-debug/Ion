@@ -16,6 +16,8 @@ enum ReminderPlanner {
         var nextLessonTitle: String?
         /// Eight weeks since the last level test. Said once a week, not every day.
         var measureDue = false
+        /// Weekdays the learner keeps free (1 is Sunday). Nothing is said on them.
+        var freeDays: Set<Int> = []
     }
 
     struct Reminder: Equatable {
@@ -33,6 +35,7 @@ enum ReminderPlanner {
                   let fire = calendar.date(bySettingHour: context.hour, minute: context.minute, second: 0, of: day),
                   fire > now else { continue }
             if offset == 0 && context.studiedToday { continue }
+            if context.freeDays.contains(calendar.component(.weekday, from: day)) { continue }
             let text = reminders.isEmpty ? personalized(context) : rotating(index: offset)
             reminders.append(Reminder(date: fire, title: text.title, body: text.body))
         }
@@ -65,9 +68,9 @@ enum ReminderPlanner {
     static func rotating(index: Int) -> (title: String, body: String) {
         let options: [(String, String)] = [
             (LE("موعد إنجليزيتك اليوم", "Your English time"), LE("خمس دقائق تكفي لخطوة جديدة.", "Five minutes is enough for a new step.")),
-            (LE("جلسة اليوم جاهزة", "Today's session is ready"), LE("مراجعة ودرس وتدريب قصير.", "A review, a lesson and a short practice.")),
+            (LE("يومك جاهز", "Your day is ready"), LE("زر واحد يقودك خطوة بعد خطوة.", "One button leads you step by step.")),
             (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جرّب مدرّب النطق لدقيقتين.", "Try the pronunciation coach for two minutes.")),
-            (LE("خطة اليوم تنتظرك", "Today's plan is waiting"), LE("اختيرت خطواتها من نقاط ضعفك.", "Its steps were chosen from your weak spots.")),
+            (LE("يومك ينتظرك", "Your day is waiting"), LE("اختيرت خطواته من نتائجك.", "Its steps were chosen from your results.")),
             (LE("اكتب ثلاث جمل من ذاكرتك", "Write three sentences from memory"), LE("دون خيارات جاهزة، وسترى الجواب وسببه.", "Nothing to choose from, and you see the answer and the reason.")),
             (LE("كلمة اليوم بانتظارك", "Your word of the day"), LE("تعلّم كلمة واحدة واستخدمها في جملة.", "Learn one word and use it in a sentence."))
         ]

@@ -1,6 +1,6 @@
 import Foundation
 
-struct LessonExerciseEvidence: Hashable {
+struct LessonExerciseEvidence: Codable, Hashable {
     let type: ExerciseType
     let wasCorrect: Bool
     let choiceCount: Int

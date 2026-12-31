@@ -98,47 +98,106 @@ struct UsageGuideView: View {
             steps: [
                 .init(icon: "target", title: LE("هدفك", "Your goal")),
                 .init(icon: "graduationcap.fill", title: LE("مستواك", "Your level")),
-                .init(icon: "clock.fill", title: LE("وقتك اليومي", "Daily time"))
+                .init(icon: "clock.fill", title: LE("وقتك", "Your time")),
+                .init(icon: "calendar", title: LE("أيامك", "Your days"))
             ],
             points: [
-                LE("عند أول تشغيل تختار هدفك ومستواك وكم دقيقة تريد يوميًا، ويمكنك تفعيل تذكير يومي.",
-                   "On first launch you choose your goal, level and daily minutes, and can turn on a daily reminder."),
-                LE("إذا لم تكن متأكدًا من مستواك، اختر الأقرب ثم أجرِ «اختبار تحديد المستوى» من تبويب التدريب.",
-                   "If you're unsure of your level, pick the closest one, then take the placement test from the Practice tab."),
-                LE("التطبيق خمسة تبويبات: «اليوم» لجلستك اليومية، و«المسار» لكل الدروس، و«المدرّس» للمكالمة والمدرّب والقصص، و«التدريب» للمهارات والألعاب والاختبارات، و«أنا» لمراجعتك وتقدّمك وإعداداتك.",
-                   "The app has five tabs: Today for your daily session, Path for every lesson, Tutor for calls, the coach and stories, Practice for skills, games and tests, and Me for your review, progress and settings.")
+                LE("أربعة أسئلة: هدفك، ومستواك، وكم دقيقة في اليوم، وكم يومًا في الأسبوع. ثم ترى يومك ويبدأ أول درس.",
+                   "Four questions: your goal, your level, how many minutes a day and how many days a week. Then you see your day and the first lesson starts."),
+                LE("لا تعرف مستواك؟ اختر «لا أعرف مستواي»، ويبدأ اختبار يحدده لك.",
+                   "Not sure of your level? Choose “I don't know my level” and a test finds it for you."),
+                LE("في التطبيق أربعة تبويبات: «اليوم» يقودك، و«الدروس» فيه المنهج كله، و«تدرّب» تختار منه بنفسك، و«أنا» فيه مراجعتك وتقدّمك وإعداداتك.",
+                   "There are four tabs: Today leads you, Lessons has the whole course, Practice is where you choose for yourself, and Me has your review, progress and settings."),
+                LE("في أسبوعك الأول يفتح لك «تدرّب» بابًا جديدًا كل يوم. وزر «أظهر كل شيء» يعرض الأبواب كلها متى أردت.",
+                   "In your first week Practice opens a new door every day. Show everything brings out all of them whenever you like.")
             ]
         ),
         .init(
-            title: LE("جلسة اليوم", "Today's session"),
+            title: LE("يومك", "Your day"),
             icon: "sun.max.fill",
             tint: AppTheme.warning,
             steps: [
-                .init(icon: "rectangle.stack.fill", title: LE("مراجعة", "Review")),
-                .init(icon: "play.fill", title: LE("درس", "Lesson")),
-                .init(icon: "arrow.uturn.backward", title: LE("أخطاؤك", "Mistakes")),
-                .init(icon: "scope", title: LE("تركيز اليوم", "Today's focus")),
-                .init(icon: "waveform.and.mic", title: LE("تحدّث", "Speak"))
+                .init(icon: "play.fill", title: LE("ابدأ يومي", "Start my day")),
+                .init(icon: "arrow.forward", title: LE("التالي", "Next")),
+                .init(icon: "trophy.fill", title: LE("انتهى يومك", "Your day is done"))
             ],
             points: [
-                LE("«تركيز اليوم» خطوة تتغير كل يوم: يختارها التطبيق من أضعف مهاراتك في نتائجك الأخيرة، أو من كلمات توشك أن تنساها.",
-                   "Today's focus is a step that changes daily: the app picks it from your weakest recent skill, or from words you are about to forget."),
-                LE("زر «ابدأ الجلسة» يفتح الخطوة التالية مباشرة. الخطوة المنتهية تبقى ظاهرة بعلامة صح.",
-                   "The Start session button opens the next step. Finished steps stay visible with a check mark."),
-                LE("تحت الخطوات «خطة اليوم كاملة»: تملأ وقتك اليومي كله، حتى أربع ساعات، من كل محتوى التطبيق. المهارة الأضعف تأخذ وقتًا أكثر، والنصوص التي فيها كلماتك تأتي أولًا.",
-                   "Under the steps is Today's full plan: it fills your whole daily time, up to four hours, from everything in the app. Weaker skills get more time, and texts that use your own words come first."),
-                LE("تتغير الجلسة يوميًا بحسب ما حان وقت مراجعته وما أخطأت فيه. في الأيام الخفيفة تكون أقصر.",
-                   "The session changes daily with what is due and what you missed. It is shorter on light days."),
-                LE("البحث في «المسار» أو «التدريب» يبحث في كل محتوى التطبيق: الدروس والقواعد والمقالات والمواقف والمهمات والحلقات والكلمات. اكتب بالعربية أو الإنجليزية، والهمزات والتشكيل لا تؤثر.",
-                   "Search in the Path or Practice tab looks through everything: lessons, rules, articles, conversations, missions, episodes and words. Type in Arabic or English; hamzas and vowel marks don't matter."),
-                LE("«كلمة اليوم» تعطيك كلمة من مستواك مع مثال ونطق، ويمكنك إضافتها إلى مراجعتك.",
-                   "Word of the day gives you a word from your level with an example and audio, and you can add it to your review."),
-                LE("السلسلة تزيد كل يوم تدرس فيه. كل 7 أيام تربح «حماية سلسلة» تحفظها إذا فاتك يوم، وتحتفظ بحمايتين كحد أقصى.",
-                   "Your streak grows each day you study. Every 7 days you earn a streak freeze that saves it if you miss a day; you can hold two.")
+                LE("زر «ابدأ يومي» يفتح الخطوة الأولى. حين تنتهي يظهر زر «التالي» أسفل الشاشة ويفتح ما بعدها، دون الرجوع إلى أي قائمة.",
+                   "Start my day opens the first step. When it is done, a Next button at the bottom of the screen opens the one after it, with no menus in between."),
+                LE("أعلى كل خطوة سبب اختيارها: كلمات حان وقتها، أو أضعف مهاراتك، أو خطأ تكرر معك.",
+                   "At the top of each step is why it was chosen: words that are due, your weakest skill, or a mistake that keeps coming back."),
+                LE("اخرج متى شئت: مكانك محفوظ، حتى داخل الدرس، وتكمل من السؤال نفسه.",
+                   "Leave whenever you like: your place is saved, even inside a lesson, and you go on from the same question."),
+                LE("«غيّر هذه الخطوة» يعطيك غيرها للمهارة نفسها. و«يوم صعب؟» يختصر يومك إلى عشر دقائق. و«عندي وقت أكثر» يضيف خطوة.",
+                   "Change this step gives you another for the same skill. A hard day? cuts the day to ten minutes. I have more time adds a step."),
+                LE("في آخر اليوم سؤال واحد: سهل أم مناسب أم صعب؟ جوابك يغيّر مقدار الجديد في أيامك القادمة، ويمكنك تجاهله.",
+                   "At the end there is one question: easy, just right or hard? Your answer changes how much is new in the next days, and you can ignore it."),
+                LE("في الأيام الطويلة استراحات، وفي الأيام القصيرة يُقسم الدرس الطويل على يومين.",
+                   "Long days have rests, and on short days a long lesson is split over two days."),
+                LE("إذا سجّلت الدخول وجدت اليوم نفسه على كل أجهزتك.",
+                   "If you are signed in, you find the same day on all your devices.")
             ]
         ),
         .init(
-            title: LE("المسار والدروس", "Path and lessons"),
+            title: LE("أسبوعك وسلسلتك", "Your week and your streak"),
+            icon: "calendar",
+            tint: AppTheme.success,
+            steps: [
+                .init(icon: "book.fill", title: LE("دراسة", "Study")),
+                .init(icon: "arrow.triangle.2.circlepath", title: LE("مراجعة", "Review")),
+                .init(icon: "moon.zzz.fill", title: LE("راحة", "Rest"))
+            ],
+            points: [
+                LE("اختر أيامك من «أنا ثم الإعدادات ثم يومي وأسبوعي». أيام الراحة لا تقطع سلسلتك، ولا يصلك فيها تذكير.",
+                   "Choose your days in Me › Settings › My day and week. Days off don't break your streak and bring no reminders."),
+                LE("من خمسة أيام فأكثر يكون في الأسبوع يوم مراجعة خفيف لا جديد فيه. يمكنك تغيير موعده أو إيقافه.",
+                   "From five days a week, one is a light review day with nothing new. You can move it or turn it off."),
+                LE("ما يفوتك لا يتراكم. وإذا غبت أيامًا بدأ يوم عودتك بخفة.",
+                   "What you miss doesn't pile up. If you were away for days, your first day back starts gently."),
+                LE("كل 7 أيام دراسة تربح «حماية سلسلة» تحفظها إذا فاتك يوم، وتحتفظ بحمايتين كحد أقصى.",
+                   "Every 7 study days you earn a streak freeze that saves your streak if you miss a day; you can hold two.")
+            ]
+        ),
+        .init(
+            title: LE("كيف يتابعك التطبيق", "How the app follows you"),
+            icon: "scope",
+            tint: AppTheme.streak,
+            steps: [
+                .init(icon: "exclamationmark.bubble", title: LE("ثلاث مرات", "Three times")),
+                .init(icon: "scope", title: LE("هدف", "A goal")),
+                .init(icon: "checkmark.seal.fill", title: LE("يومان", "Two days"))
+            ],
+            points: [
+                LE("خطأ يتكرر ثلاث مرات في الدروس أو الكتابة أو المكالمات أو النطق يصبح هدفًا، ويدخل في أيامك حتى تنجح فيه في يومين مختلفين. تجد أهدافك في «أنا ثم تقدّمي».",
+                   "A mistake made three times in lessons, writing, calls or pronunciation becomes a goal and joins your days until you get it right on two different ones. Your goals are in Me › My progress."),
+                LE("المهارة الأضعف تأخذ وقتًا أكثر، وما تدربت عليه أمس يأخذ أقل. وإذا تراكمت المراجعة قلّت الكلمات الجديدة.",
+                   "The weakest skill gets more time, and what you practised yesterday gets less. When reviews pile up, new words become fewer."),
+                LE("حين تنهي معظم دروس مستواك يقترح عليك اختبارًا لترتفع.",
+                   "When you have finished most of your level, it suggests a test so you can move up."),
+                LE("كل هذا يُحسب على جهازك، ويعمل دون إنترنت ودون رصيد.",
+                   "All of this is worked out on your device, offline and without using your allowance.")
+            ]
+        ),
+        .init(
+            title: LE("الأبواب الثمانية", "The eight doors"),
+            icon: "square.grid.2x2.fill",
+            tint: AppTheme.brandSecondary,
+            steps: [
+                .init(icon: "square.grid.2x2.fill", title: LE("اختر بابًا", "Choose a door")),
+                .init(icon: "star.fill", title: LE("الأنسب لك", "Best for you")),
+                .init(icon: "magnifyingglass", title: LE("أو ابحث", "Or search"))
+            ],
+            points: [
+                LE("في «تدرّب»: المدرّس، والاستماع، والقراءة، والنطق، والكتابة، والقواعد والكلمات، والاختبارات، والألعاب. أول كل باب «الأنسب لك الآن».",
+                   "In Practice: the tutor, listening, reading, pronunciation, writing, grammar and words, tests, and games. Each door begins with what is best for you now."),
+                LE("البحث في كل تبويب يصل إلى كل المحتوى: الدروس والقواعد والمقالات والمواقف والحلقات والكلمات. اكتب بالعربية أو الإنجليزية، والهمزات والتشكيل لا تؤثر.",
+                   "Search reaches everything: lessons, rules, articles, conversations, episodes and words. Type in Arabic or English; hamzas and vowel marks don't matter."),
+                LE("«كلمة اليوم» في «أنا ثم كلماتي»، وفي أداة الشاشة الرئيسية.",
+                   "The word of the day is in Me › My words, and in the Home Screen widget.")
+            ]
+        ),
+        .init(
+            title: LE("الدروس", "Lessons"),
             icon: "map.fill",
             tint: AppTheme.accentTeal,
             steps: [
@@ -148,8 +207,8 @@ struct UsageGuideView: View {
                 .init(icon: "checkmark.seal.fill", title: LE("الملخص", "Summary"))
             ],
             points: [
-                LE("في «المسار» ترى كل وحدة كطريق: مكتمل، ثم «ابدأ من هنا»، ثم ما لم يبدأ. كل الدروس مفتوحة.",
-                   "Path shows each unit as a trail: done, then Start here, then not started. Every lesson stays open."),
+                LE("في «الدروس» ترى كل وحدة كطريق: مكتمل، ثم «ابدأ من هنا»، ثم ما لم يبدأ. كل الدروس مفتوحة.",
+                   "Lessons shows each unit as a trail: done, then Start here, then not started. Every lesson stays open."),
                 LE("يظهر أعلى الدرس «السؤال 3 من 20». بعد آخر سؤال تعود الأسئلة التي أخطأت فيها في «جولة التصحيح»، وهي لا تغيّر درجتك.",
                    "The top of a lesson shows Question 3 of 20. After the last one, items you missed return in a correction round that doesn't change your score."),
                 LE("في كل درس تمارين من كلماته: التوصيل، وصح أو خطأ، واستمع واكتب، والإملاء، وفهم جملة كاملة بالسمع، والترجمة إلى الإنجليزية، وخمسة تمارين تتكلم فيها.",
@@ -169,8 +228,8 @@ struct UsageGuideView: View {
                 .init(icon: "checkmark.seal.fill", title: LE("أتقنت", "Mastered"))
             ],
             points: [
-                LE("تجدها أول تبويب «التدريب»: القواعد، والكتابة، والجمل، والمقالات، والمواقف الواقعية، ومهمات التكلم، والأصوات داخل الجمل.",
-                   "You find them at the top of Practice: grammar, writing, sentences, articles, real-life listening, speaking missions and sounds in sentences."),
+                LE("تجدها خلف أبواب «تدرّب»: القواعد، والكتابة، والجمل، والمقالات، والمواقف الواقعية، ومهمات التكلم، والأصوات داخل الجمل.",
+                   "You find them behind the doors of Practice: grammar, writing, sentences, articles, real-life listening, speaking missions and sounds in sentences."),
                 LE("تكتب الجملة بنفسك دون خيارات. لا يهم إن كتبت I am أو I'm. لك محاولتان، ثم ترى الجواب وسببه، وتعود الجملة في آخر الدرس.",
                    "You write each sentence yourself, with nothing to choose from. I am and I'm are both fine. You get two tries, then the answer and the reason, and the sentence comes back at the end of the lesson."),
                 LE("النجاح مرة لا يعني الإتقان. بعد ثلاثة أيام على الأقل يأتيك «اختبار التثبيت» بجمل أخرى على القاعدة نفسها، وعندها فقط تُحسب متقنة. وكذلك اختبار كل وحدة.",
@@ -193,8 +252,8 @@ struct UsageGuideView: View {
                 .init(icon: "calendar", title: LE("موعد جديد", "Reschedule"))
             ],
             points: [
-                LE("شاشة «المراجعة» تجمع مراجعة الدروس المجتازة وبطاقات الكلمات في مكان واحد، وتصل إليها من «اليوم» أو «أنا».",
-                   "The Review screen brings completed-lesson reviews and word cards together; open it from Today or Me."),
+                LE("شاشة «المراجعة» تجمع مراجعة الدروس المجتازة وبطاقات الكلمات في مكان واحد، وتصل إليها من «أنا ثم مراجعتي».",
+                   "The Review screen brings completed-lesson reviews and word cards together; open it from Me › My review."),
                 LE("«تدرّب على أخطائك» يعيد عليك السؤال الأصلي الذي أخطأت فيه. إذا أجبت صحيحًا يُعلَّم الخطأ كمحسوم. وأخطاء الجمل التي كتبتها تعود أيضًا، وتُقبل كل صيغة صحيحة لها.",
                    "Practise your mistakes replays the original item you missed. A right answer marks the mistake resolved. Sentences you wrote wrongly come back too, and any right wording is accepted."),
                 LE("«دفتر الأخطاء» يعرض كل الملاحظات من الدروس والكتابة والنطق والمحادثة مع البحث.",
@@ -213,10 +272,10 @@ struct UsageGuideView: View {
             points: [
                 LE("«مدرّب النطق» يختار جملًا من دروسك: استمع بسرعة عادية أو ببطء، ثم قلها مباشرة. انقر أي كلمة في النتيجة لتسمعها وحدها.",
                    "The pronunciation coach picks sentences from your lessons: listen at normal speed or slowly, then say it straight after. Tap any word in the result to hear it alone."),
-                LE("في «تدريب المحادثة بالصوت» فعّل «محادثة بدون لمس»: يستمع التطبيق بعد أن ينتهي الطرف الآخر، ويتوقف عندما تصمت، ثم يرد ويتابع.",
-                   "In voice conversation, turn on Hands-free: the app listens after your partner speaks, stops when you go quiet, then replies and continues."),
-                LE("من «الإعدادات ثم الأصوات الطبيعية» اختر صوتًا أوضح. نزّل الأصوات «المحسّنة» مجانًا من إعدادات iOS: تسهيلات الاستخدام ثم المحتوى المنطوق ثم الأصوات.",
-                   "In Settings › Natural voices, choose a clearer voice. Download Enhanced voices for free in iOS Settings › Accessibility › Spoken Content › Voices."),
+                LE("في «محادثة بالصوت» فعّل «محادثة بدون لمس»: يستمع التطبيق بعد أن ينتهي الطرف الآخر، ويتوقف عندما تصمت، ثم يرد ويتابع.",
+                   "In Speak with the coach, turn on Hands-free: the app listens after your partner speaks, stops when you go quiet, then replies and continues."),
+                LE("من «الإعدادات ثم الصوت» اختر صوتًا أوضح. نزّل الأصوات «المحسّنة» مجانًا من إعدادات iOS: تسهيلات الاستخدام ثم المحتوى المنطوق ثم الأصوات.",
+                   "In Settings › Voice, choose a clearer voice. Download Enhanced voices for free in iOS Settings › Accessibility › Spoken Content › Voices."),
                 LE("درجة «مدرّب النطق» تقريبية وتعتمد على النص الذي تعرّف إليه جهازك. للتقييم صوتًا صوتًا استخدم «أصوات يصعب نطقها».",
                    "The pronunciation coach's score is approximate and based on what your device recognised. For sound-by-sound assessment use Hard sounds.")
             ]
@@ -232,8 +291,8 @@ struct UsageGuideView: View {
                 .init(icon: "arrow.triangle.2.circlepath", title: LE("حسّن", "Improve"))
             ],
             points: [
-                LE("في «تدريب الكتابة» اختر نوعًا مثل رسالة أو رأي أو IELTS مهمة 2، فيظهر لك موضوع مقترح. تحصل على درجة وأربعة معايير: إنجاز المهمة والترابط والمفردات والقواعد.",
-                   "In the writing coach, choose a type such as email, opinion or IELTS Task 2 to get a suggested task. You get a score and four criteria: task achievement, coherence, vocabulary and grammar."),
+                LE("في «صحّح ما كتبته» اختر نوعًا مثل رسالة أو رأي أو IELTS مهمة 2، فيظهر لك موضوع مقترح. تحصل على درجة وأربعة معايير: إنجاز المهمة والترابط والمفردات والقواعد.",
+                   "In Correct what I wrote, choose a type such as email, opinion or IELTS Task 2 to get a suggested task. You get a score and four criteria: task achievement, coherence, vocabulary and grammar."),
                 LE("اضغط «اكتب نسخة محسّنة» لتعدّل نصك بنفسك؛ يقارن المدرّب النسختين ويخبرك بما تحسّن.",
                    "Tap Write an improved version to revise it yourself; the coach compares both drafts and tells you what improved."),
                 LE("«اشرح أي نص»: صوّر لافتة أو صفحة، أو اختر صورة، أو الصق نصًا. تُقرأ الصورة على جهازك، ثم تحصل على ترجمة وملخص ونسخة أبسط وكلمات وقواعد.",
@@ -251,22 +310,22 @@ struct UsageGuideView: View {
                 .init(icon: "hexagon.fill", title: LE("مهاراتي", "My skills"))
             ],
             points: [
-                LE("«اختبار تحديد المستوى» في «التدريب» يتكيّف مع إجاباتك ويحدد مستواك ومستوى كل مهارة في 10 إلى 15 دقيقة. اختر «لا أعرف» بدل التخمين لنتيجة أدق، ويمكنك إضافة قسمي التحدّث والكتابة. بعده تختار أن تبدأ من مستواك، فتُعلَّم المستويات الأقل في المسار على أنك تجاوزتها، ويكتب لك المدرّب تقريرًا وخطة لأسبوعين.",
-                   "The placement test in Practice adapts to your answers and finds your level and each skill's level in 10 to 15 minutes. Choose “I don't know” instead of guessing for a more accurate result, and add the speaking and writing parts if you like. Afterwards you can start at your level, the lower levels are marked as passed in your path, and your coach writes a report and a two-week plan."),
+                LE("«اختبار تحديد المستوى» في «تدرّب ثم الاختبارات» يتكيّف مع إجاباتك ويحدد مستواك ومستوى كل مهارة في 10 إلى 15 دقيقة. اختر «لا أعرف» بدل التخمين لنتيجة أدق، ويمكنك إضافة قسمي التحدّث والكتابة. بعده تختار أن تبدأ من مستواك، فتُعلَّم المستويات الأقل في الدروس على أنك تجاوزتها، ويكتب لك المدرّب تقريرًا وخطة لأسبوعين.",
+                   "The placement test in Practice › Tests adapts to your answers and finds your level and each skill's level in 10 to 15 minutes. Choose “I don't know” instead of guessing for a more accurate result, and add the speaking and writing parts if you like. Afterwards you can start at your level, the lower levels are marked as passed in your path, and your coach writes a report and a two-week plan."),
                 LE("كل ثمانية أسابيع يذكّرك التطبيق بإعادة الاختبار، ثم يقارن النتيجة بالسابقة: مستواك، وكل مهارة، وكم درست بينهما.",
                    "Every eight weeks the app reminds you to retake it, then compares the result with the last one: your level, each skill, and how much you studied in between."),
-                LE("«اختبار تجريبي كامل» يقدّم اختبارين كاملين لكل من IELTS Listening وReading بالشكل الحقيقي: أربعة أجزاء أو ثلاثة نصوص وأربعون سؤالًا ووقت حقيقي، بلا تصحيح حتى التسليم، مع خيار وقت إضافي 25٪. أسئلته لا تظهر في التدريب، وأول محاولة لكل اختبار هي التي تُحتسب.",
-                   "The full mock test offers two complete IELTS Listening and Reading tests in the real format: four parts or three passages, 40 questions and real timing, no marking until you submit, and an optional 25% extra time. Its questions never appear in practice, and only your first attempt at each test counts."),
+                LE("«اختبار IELTS تجريبي» يقدّم اختبارين كاملين لكل من IELTS Listening وReading بالشكل الحقيقي: أربعة أجزاء أو ثلاثة نصوص وأربعون سؤالًا ووقت حقيقي، بلا تصحيح حتى التسليم، مع خيار وقت إضافي 25٪. أسئلته لا تظهر في التدريب، وأول محاولة لكل اختبار هي التي تُحتسب.",
+                   "The IELTS mock test offers two complete IELTS Listening and Reading tests in the real format: four parts or three passages, 40 questions and real timing, no marking until you submit, and an optional 25% extra time. Its questions never appear in practice, and only your first attempt at each test counts."),
                 LE("في Listening يتكلم كل متحدث بصوت طبيعي خاص بلهجة بريطانية أو أمريكية، وتكتب إجابات الإكمال بنفسك مع الالتزام بحد الكلمات كما في الاختبار.",
                    "In Listening each speaker has their own natural British or American voice, and you type completion answers within the word limit, as in the test."),
                 LE("في Writing وSpeaking يقيّم المصحح إجابتك على المعايير الأربعة ويعطيك Band لكل معيار وتصحيحات وإجابة بمستوى أعلى. اختبار Speaking كامل بأجزائه الثلاثة: أسئلة قصيرة، ثم بطاقة بدقيقة تحضير ودقيقتين حديث، ثم نقاش.",
                    "In Writing and Speaking the examiner marks your answer on the four criteria, with a band for each, corrections and a higher-band version. The Speaking test has all three parts: short questions, a cue card with one minute to prepare and two minutes to talk, then a discussion."),
-                LE("في «أنا ثم مهاراتي ومستواي» ترى ست مهارات ومستواك التقريبي في CEFR واقتراحًا لما تركّز عليه، وكم أنهيت من كل دورة في مستواك. القواعد والجمل لا تُحسب متقنة إلا بعد اختبار التثبيت. هذه تقديرات تعليمية وليست شهادات.",
-                   "In Me › My skills and level you see six skills, your estimated CEFR level, a suggested focus, and how much of each course at your level you have done. Rules and sentences count as mastered only after their second check. These are learning estimates, not certificates."),
-                LE("في «أنا ثم الإنجازات» أوسمة للدورات لا تُنال بالنقاط، مثل إتقان القواعد الستين. والتقرير الأسبوعي يذكر كم شيئًا ثبت بعد أيام من تعلّمه.",
-                   "In Me › Achievements there are course badges that points can't buy, such as mastering all sixty rules. The weekly report says how many things stayed, days after you learned them."),
-                LE("«الدوري الأسبوعي» في «أنا» يضعك مع حتى 30 متعلّمًا في دوريك. تُحسب نقاط الأسبوع من الأحد إلى السبت بتوقيت الرياض؛ أول خمسة يصعدون، وفي المجموعات الكبيرة ينزل آخر خمسة.",
-                   "The weekly league in Me places you with up to 30 learners in your tier. Points count from Sunday to Saturday, Riyadh time; the top five move up, and in bigger groups the bottom five move down.")
+                LE("في «أنا ثم تقدّمي ثم مهاراتي ومستواي» ترى ست مهارات ومستواك التقريبي في CEFR واقتراحًا لما تركّز عليه، وكم أنهيت من كل دورة في مستواك. القواعد والجمل لا تُحسب متقنة إلا بعد اختبار التثبيت. هذه تقديرات تعليمية وليست شهادات.",
+                   "In Me › My progress › My skills and level you see six skills, your estimated CEFR level, a suggested focus, and how much of each course at your level you have done. Rules and sentences count as mastered only after their second check. These are learning estimates, not certificates."),
+                LE("في «أنا ثم تقدّمي ثم الإنجازات» أوسمة للدورات لا تُنال بالنقاط، مثل إتقان القواعد الستين. والتقرير الأسبوعي يذكر كم شيئًا ثبت بعد أيام من تعلّمه.",
+                   "In Me › My progress › Achievements there are course badges that points can't buy, such as mastering all sixty rules. The weekly report says how many things stayed, days after you learned them."),
+                LE("«الدوري الأسبوعي» في «أنا ثم الأصدقاء والدوري» يضعك مع حتى 30 متعلّمًا في دوريك. تُحسب نقاط الأسبوع من الأحد إلى السبت بتوقيت الرياض؛ أول خمسة يصعدون، وفي المجموعات الكبيرة ينزل آخر خمسة.",
+                   "The weekly league in Me › Friends and league places you with up to 30 learners in your tier. Points count from Sunday to Saturday, Riyadh time; the top five move up, and in bigger groups the bottom five move down.")
             ]
         ),
         .init(
@@ -281,8 +340,8 @@ struct UsageGuideView: View {
             points: [
                 LE("ميزات الذكاء الاصطناعي (المدرّس المباشر، المدرّب، الكتابة، الشرح، القصص، حلقة اليوم، تقييم النطق من صوتك، تحويل النصوص إلى دروس) تحتاج تسجيل الدخول والإنترنت.",
                    "AI features (live tutor, coach, writing, explanations, stories, daily episode, voice assessment, turning texts into lessons) need sign-in and an internet connection."),
-                LE("لكل متعلّم رصيد يومي يظهر أعلى تبويب «التدريب»، ويتجدد عند منتصف الليل بتوقيت الرياض. الإجابات المحفوظة مسبقًا والطلبات الفاشلة لا تُحسب.",
-                   "Each learner has a daily allowance shown at the top of Practice; it renews at midnight Riyadh time. Cached answers and failed requests don't count."),
+                LE("لكل متعلّم رصيد يومي يظهر في «تدرّب ثم تكلّم مع المدرّس»، ويتجدد عند منتصف الليل بتوقيت الرياض. الإجابات المحفوظة مسبقًا والطلبات الفاشلة لا تُحسب.",
+                   "Each learner has a daily allowance shown in Practice › Talk with the tutor; it renews at midnight Riyadh time. Cached answers and failed requests don't count."),
                 LE("الدروس والمراجعة ومدرّب النطق والاختبار التجريبي والمسارات تعمل دون إنترنت ولا تستهلك الرصيد. المكتبة تحتاج الإنترنت أول مرة لتنزيل الصوت، ولا تستهلك الرصيد.",
                    "Lessons, review, the pronunciation coach, the mock test and the tracks work offline and don't use the allowance. The library needs the internet once to fetch a voice, and doesn't use the allowance."),
                 LE("للمكالمة المباشرة رصيد يومي من الدقائق، وتنتهي المكالمة الواحدة بعد مدة محددة.",
@@ -299,8 +358,8 @@ struct UsageGuideView: View {
                 .init(icon: "doc.text.fill", title: LE("الملخّص", "Summary"))
             ],
             points: [
-                LE("من تبويب «المدرّس» اختر «اتصل بمدرّسك الآن». يسمعك ويرد بصوت طبيعي، ويعرف مستواك ودروسك والكلمات التي تتعثر فيها.",
-                   "In the Tutor tab choose Call your tutor now. The tutor hears you, answers in a natural voice and knows your level, lessons and the words you struggle with."),
+                LE("من «تدرّب ثم تكلّم مع المدرّس» اختر «اتصل بمدرّسك». يسمعك ويرد بصوت طبيعي، ويعرف مستواك ودروسك والكلمات التي تتعثر فيها.",
+                   "In Practice › Talk with the tutor, choose Call your tutor. The tutor hears you, answers in a natural voice and knows your level, lessons and the words you struggle with."),
                 LE("اختر المدرّس الذي يناسبك: لكل واحد شخصيته ولهجته: أمريكية أو بريطانية أو أسترالية.",
                    "Choose the teacher who suits you: each has a character and an accent: American, British or Australian."),
                 LE("اختر نوع المكالمة: حصة كاملة لها هدف وشرح وتدريب، أو حديث حر، أو تمثيل موقف مثل حجز فندق، أو نقاش يخالفك فيه المدرّس لتدافع عن رأيك.",
@@ -324,8 +383,8 @@ struct UsageGuideView: View {
             points: [
                 LE("بعد كل درس يكتب لك المدرّب نصيحة قصيرة مبنية على إجاباتك في هذا الدرس، ليست جملًا جاهزة.",
                    "After each lesson the coach writes a short tip based on your answers in that lesson, not canned text."),
-                LE("«تحليل مدرّبك وخطة أسبوعك» في تبويب «المدرّس» يقرأ تقدّمك كله ويخبرك بنقاط قوتك وضعفك وما تفعله هذا الأسبوع.",
-                   "Your coach's analysis and weekly plan in the Tutor tab reads all your progress and tells you your strengths, weaknesses and what to do this week.")
+                LE("«تحليل المدرّب» في «أنا ثم تقدّمي» يقرأ تقدّمك كله مرة في الأسبوع، ويخبرك بنقاط قوتك وضعفك وما تفعله. ويمكنك طلب تحليل جديد متى شئت.",
+                   "The coach's analysis in Me › My progress reads all your progress once a week and tells you your strengths, weaknesses and what to do. You can ask for a fresh one at any time.")
             ]
         ),
         .init(
@@ -340,12 +399,12 @@ struct UsageGuideView: View {
             points: [
                 LE("«القصة التفاعلية» تكتب لك قصة من مستواك، وتختار أنت ما يحدث بعد كل مشهد.",
                    "Interactive story writes a story at your level, and you choose what happens after each scene."),
-                LE("«حلقتك اليومية» حلقة صوتية قصيرة جديدة كل يوم مع أسئلة فهم.",
-                   "Your daily episode is a new short audio episode every day with comprehension questions."),
+                LE("«حلقتك اليومية» حلقة صوتية قصيرة جديدة كل يوم لمستواك، مع أسئلة فهم.",
+                   "Your daily episode is a new short audio episode for your level every day, with comprehension questions."),
                 LE("الألعاب الصوتية تختبر الاستماع والمفردات بجولات سريعة من كلمات مستواك. إذا تكررت نفس الأنشطة يقترح عليك التطبيق شيئًا مختلفًا.",
                    "Audio games test listening and vocabulary in quick rounds from your level's words. If you keep repeating the same activities, the app suggests something different."),
-                LE("يمكنك جعل التعليمات بالعربية دائمًا من «الإعدادات».",
-                   "You can switch instructions to Arabic in Settings.")
+                LE("يمكنك جعل التعليمات بالعربية دائمًا من «الإعدادات ثم إعدادات متقدمة».",
+                   "You can keep instructions in Arabic from Settings › Advanced settings.")
             ]
         ),
         .init(
@@ -358,16 +417,16 @@ struct UsageGuideView: View {
                 .init(icon: "questionmark.circle", title: LE("أسئلة", "Questions"))
             ],
             points: [
-                LE("تجدها في «اليوم» وفي «التدريب»: بودكاست لكل مستوى، وكتب مسموعة، ومسلسل صوتي من مواسم، وأخبار اليوم مكتوبة بمستواك.",
-                   "Find it in Today and in Practice: podcasts for every level, audiobooks, an audio drama in seasons, and today's news written at your level."),
+                LE("تجدها في «تدرّب ثم الاستماع»: بودكاست لكل مستوى، وكتب مسموعة، ومسلسل صوتي من مواسم، وأخبار اليوم مكتوبة بمستواك.",
+                   "Find it in Practice › Listening: podcasts for every level, audiobooks, an audio drama in seasons, and today's news written at your level."),
                 LE("أثناء الاستماع انقر أي جملة لترى كلماتها، وانقر أي كلمة لتعرف معناها وتضيفها إلى مراجعتك.",
                    "While listening, tap a sentence to see its words, and tap any word to get its meaning and add it to your review."),
                 LE("يمكنك إضافة ضجيج غرفة أو شارع أو ناس يتكلمون، لتتعوّد على فهم الإنجليزية كما تُسمع في الواقع.",
                    "You can add the noise of a room, a street or people talking, to get used to English as it is heard in real life."),
-                LE("«حوّل أي نص إلى درس»: ألصق مقالًا أو اختر ملف نص أو PDF، فيصير درسًا مسموعًا بمستواك مع كلمات وأسئلة.",
-                   "Turn any text into a lesson: paste an article or choose a text or PDF file, and it becomes a spoken lesson at your level with words and questions."),
-                LE("«الإعدادات ثم تحديث المحتوى» يجلب الدروس والنصوص الجديدة والمصحّحة دون نسخة جديدة من التطبيق، ولا يمسّ تقدّمك.",
-                   "Settings › Content update brings new and corrected lessons and texts without a new version of the app, and leaves your progress as it is.")
+                LE("«حوّل أي نص إلى درس»: ألصق مقالًا أو اختر ملفًا (PDF أو Word أو نصًا أو صورة صفحة)، فيصير درسًا مسموعًا بمستواك مع كلمات وأسئلة.",
+                   "Turn any text into a lesson: paste an article or choose a file (PDF, Word, text or a picture of a page), and it becomes a spoken lesson at your level with words and questions."),
+                LE("«الإعدادات ثم إعدادات متقدمة ثم تحديث المحتوى» يجلب الدروس والنصوص الجديدة والمصحّحة دون نسخة جديدة من التطبيق، ولا يمسّ تقدّمك.",
+                   "Settings › Advanced settings › Content update brings new and corrected lessons and texts without a new version of the app, and leaves your progress as it is.")
             ]
         ),
         .init(
@@ -380,8 +439,8 @@ struct UsageGuideView: View {
                 .init(icon: "mic.fill", title: LE("أجب", "Answer"))
             ],
             points: [
-                LE("«دروس صوتية» في «التدريب»: تسمع المعنى، ثم لك لحظة لتتذكر الكلمة قبل أن تسمعها. تستمر والهاتف مقفل.",
-                   "Audio lessons, in Practice: you hear the meaning and get a moment to recall the word before it is said. They continue with the phone locked."),
+                LE("«دروس والهاتف مقفل» في «تدرّب ثم الاستماع»: تسمع المعنى، ثم لك لحظة لتتذكر الكلمة قبل أن تسمعها. تستمر والهاتف مقفل.",
+                   "Lessons with the phone locked, in Practice › Listening: you hear the meaning and get a moment to recall the word before it is said. They continue with the phone locked."),
                 LE("زر السماعة: ضغطة توقف أو تكمل، وضغطتان للجملة التالية، وثلاث لإعادة الجملة. إعادتها مرة ثانية تقرؤها ببطء.",
                    "Earphone button: one press pauses or resumes, two go to the next sentence, three repeat it. Repeating again reads it slowly."),
                 LE("«بلا لمس»: تسمع الكلمة ثم نغمة قصيرة، فتقولها، فيخبرك إن أصبت. لا تحتاج إلى الشاشة إطلاقًا. إن لم يسمعك والهاتف مقفل فاترك قفله مفتوحًا.",
@@ -390,8 +449,8 @@ struct UsageGuideView: View {
                    "Car mode: just three large buttons. Start the lesson before you drive."),
                 LE("تجد أيضًا مجموعات من المفردات الأكثر استخدامًا في مستواك، عشر كلمات في كل درس صوتي.",
                    "You also find sets of the most-used words at your level, ten to an audio lesson."),
-                LE("«مستوى كامل دون إنترنت» في «أنا»: ينزّل أصوات الدروس والحلقات لمستوى كامل.",
-                   "A full level offline, in Me: downloads the voices of a whole level's lessons and episodes.")
+                LE("«دون إنترنت» في «الإعدادات»: ينزّل أصوات الدروس والحلقات لمستوى كامل.",
+                   "Offline, in Settings: downloads the voices of a whole level's lessons and episodes.")
             ]
         ),
         .init(
@@ -415,7 +474,7 @@ struct UsageGuideView: View {
             ]
         ),
         .init(
-            title: LE("مسارات إضافية", "More tracks"),
+            title: LE("كلمات ومهن وبرايل", "Words, jobs and braille"),
             icon: "signpost.right.and.left.fill",
             tint: AppTheme.brandSecondary,
             steps: [
@@ -424,16 +483,16 @@ struct UsageGuideView: View {
                 .init(icon: "doc.text.magnifyingglass", title: LE("STEP", "STEP"))
             ],
             points: [
-                LE("في «التدريب ثم مسارات إضافية»: القراءة من الصفر، وآلاف الكلمات الشائعة داخل عبارات جاهزة، والأفعال المركبة والتعابير، والقواعد بالمقارنة مع العربية.",
-                   "In Practice › More tracks: reading from zero, thousands of common words inside ready phrases, phrasal verbs and idioms, and grammar compared with Arabic."),
+                LE("في «تدرّب ثم القواعد والكلمات»: القراءة من الصفر، وآلاف الكلمات الشائعة داخل عبارات جاهزة، والأفعال المركبة والتعابير، والقواعد بالمقارنة مع العربية.",
+                   "In Practice › Grammar and words: reading from zero, thousands of common words inside ready phrases, phrasal verbs and idioms, and grammar compared with Arabic."),
                 LE("مسارات مهنية: الأعمال والصحة والتقنية والسفر، ومواقف متقدمة مثل التفاوض والعروض. كل درس فيه حوار وعبارات وتمثيل موقف مع المدرّس.",
                    "Career tracks: business, health care, technology, travel, and advanced situations such as negotiating and presenting. Each lesson has a dialogue, phrases and a role-play with the tutor."),
                 LE("نماذج STEP كاملة للتدريب كتبناها نحن على شكل الاختبار، وليست أسئلة من اختبارات سابقة.",
                    "Full STEP practice forms, written by us in the test's format; they are not questions from past tests."),
-                LE("«الإنجليزية ببرايل» يشرح الاختصارات في برايل الإنجليزي الموحد نقطة نقطة.",
-                   "English in braille explains Unified English Braille contractions dot by dot."),
-                LE("في «المسار»: بعد كل وحدة اختبار إتقان بأسئلة جديدة تعيده بعد مدة لتتأكد أنك لم تنسَ، وفي نهاية المستوى مشروع: مكالمة وقصة وكتابة.",
-                   "In Path: each unit ends with a mastery test with new questions, retaken later to be sure you still know it; each level ends with a project: a call, a story and writing.")
+                LE("«القراءة بنقاط برايل الإنجليزية» في «تدرّب ثم القراءة» تشرح الاختصارات في برايل الإنجليزي الموحد نقطة نقطة.",
+                   "English braille, in Practice › Reading, explains Unified English Braille contractions dot by dot."),
+                LE("في «الدروس»: بعد كل وحدة اختبار إتقان بأسئلة جديدة تعيده بعد مدة لتتأكد أنك لم تنسَ، وفي نهاية المستوى مشروع: مكالمة وقصة وكتابة.",
+                   "In Lessons: each unit ends with a mastery test with new questions, retaken later to be sure you still know it; each level ends with a project: a call, a story and writing.")
             ]
         ),
         .init(
@@ -446,8 +505,8 @@ struct UsageGuideView: View {
                 .init(icon: "applewatch", title: LE("الساعة", "Watch"))
             ],
             points: [
-                LE("قل لسيري: «ابدأ مراجعتي في EnglishNova»، أو «اتصل بمدرّسي»، أو «شغّل درسًا صوتيًا»، أو «خطة اليوم»، أو «كلمة اليوم».",
-                   "Tell Siri “Start my review in EnglishNova”, “Call my teacher”, “Play an audio lesson”, “Today's plan” or “Word of the day”."),
+                LE("قل لسيري: «ابدأ مراجعتي في EnglishNova»، أو «اتصل بمدرّسي»، أو «شغّل درسًا صوتيًا»، أو «ابدأ يومي»، أو «كلمة اليوم».",
+                   "Tell Siri “Start my review in EnglishNova”, “Call my teacher”, “Play an audio lesson”, “Start my day” or “Word of the day”."),
                 LE("أداة «كلمة اليوم» للشاشة الرئيسية وشاشة القفل تعرض كلمة جديدة كل يوم وعدد مراجعاتك المستحقة.",
                    "The Word of the day widget, for the Home and Lock Screen, shows a new word each day and how many reviews are due."),
                 LE("تطبيق الساعة مستقل ويُثبَّت وحده: كلمة اليوم، وجولة سريعة من عشر كلمات.",
@@ -464,8 +523,8 @@ struct UsageGuideView: View {
                 .init(icon: "rosette", title: LE("شهادة", "Certificate"))
             ],
             points: [
-                LE("«مجموعات الأصدقاء» في «أنا»: أنشئ مجموعة وأرسل رمزها، ولكم هدف أسبوعي مشترك تجمعون نقاطه معًا.",
-                   "Friend groups, in Me: create a group and share its code; you have one weekly goal you reach together."),
+                LE("«مجموعات الأصدقاء» في «أنا ثم الأصدقاء والدوري»: أنشئ مجموعة وأرسل رمزها، ولكم هدف أسبوعي مشترك تجمعون نقاطه معًا.",
+                   "Friend groups, in Me › Friends and league: create a group and share its code; you have one weekly goal you reach together."),
                 LE("«أين أنا بصدق؟» يعرض الكلمات التي أتقنتها حقًا، والتي توشك أن تنساها، وموعد إنهاء مستواك بسرعتك الحالية. إن لم تكفِ البيانات يقول ذلك.",
                    "Where am I, honestly? shows the words you have truly mastered, those you are about to forget, and when you will finish your level at your current pace. If there isn't enough data, it says so."),
                 LE("«شهاداتي»: شهادة إتمام لكل مستوى تنهي معظم دروسه، برمز يتحقق منه أي شخص. ليست شهادة رسمية معتمدة.",
@@ -484,8 +543,8 @@ struct UsageGuideView: View {
             points: [
                 LE("النقر المزدوج بإصبعين (Magic Tap) يعيد صوت السؤال في الدروس، ويبدأ التسجيل أو يوقفه في مدرّب النطق.",
                    "A two-finger double-tap (Magic Tap) replays the question audio in lessons and starts or stops recording in the pronunciation coach."),
-                LE("إيماءة الرجوع (حرف Z بإصبعين) تسأل قبل الخروج من الدرس أو الاختبار حتى لا تضيع إجاباتك.",
-                   "The escape gesture (two-finger Z) asks before leaving a lesson or test so your answers aren't lost."),
+                LE("إيماءة الرجوع (حرف Z بإصبعين) تسأل قبل الخروج من الدرس أو الاختبار. ومكانك في الدرس محفوظ.",
+                   "The escape gesture (two-finger Z) asks before leaving a lesson or test. Your place in a lesson is saved."),
                 LE("يقرأ VoiceOver نتيجة كل إجابة تلقائيًا، ويعلن الوقت المتبقي في الاختبار عند 10 و5 ودقيقة واحدة.",
                    "VoiceOver reads each answer's result automatically and announces time left in a test at 10, 5 and 1 minutes."),
                 LE("الدوّار: إضافة إلى العناوين، تجد فيه الأسئلة في الاختبارات القصيرة، وما يحتاج إلى تصحيح في تقييم النطق.",
@@ -514,8 +573,8 @@ struct UsageGuideView: View {
                    "Reminders are planned on your device from your progress and stop automatically after two quiet weeks. See the Privacy Policy for what is sent and what stays on your device."),
                 LE("«الإعدادات ثم الخصوصية» تتحكم فيها بذاكرة المدرّس والتخصيص وملخّصات المكالمات، وتحذف ما حُفظ عنك.",
                    "Settings › Privacy lets you control tutor memory, personalisation and call summaries, and delete what was kept."),
-                LE("إذا واجهت مشكلة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل رمز التقرير للدعم على X ‎@x_Abdulla0.",
-                   "If something goes wrong: Settings › Diagnostics and support › Send the diagnostics report, then send the report code to support on X @x_Abdulla0.")
+                LE("إذا واجهت مشكلة: «الإعدادات ثم الدليل والمساعدة ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل رمز التقرير للدعم على X ‎@x_Abdulla0.",
+                   "If something goes wrong: Settings › Guide and help › Diagnostics and support › Send the diagnostics report, then send the report code to support on X @x_Abdulla0.")
             ]
         )
     ] }

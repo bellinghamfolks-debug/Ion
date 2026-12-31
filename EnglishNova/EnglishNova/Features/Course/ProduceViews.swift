@@ -138,6 +138,7 @@ struct ProduceBlock: View {
     private func check(_ task: ProduceTask) {
         writing = false
         let verdict = AnswerChecker.check(text, for: task)
+        if !isRepeat, phase == .writing, task.kind != .say { ItemStats.add("produce|" + ItemStats.key(task.mistakePrompt), right: verdict == .right) }
         if verdict == .right {
             if !isRepeat {
                 let first = phase == .writing
@@ -283,7 +284,7 @@ struct LaterCheckView: View {
 
     /// Eight sentences from a set, different every day.
     static func sample(_ tasks: [ProduceTask], id: String, date: Date = .now) -> [ProduceTask] {
-        var generator = SeededGenerator(seed: ExerciseSynthesizer.stableSeed(id + DailySessionStore.dayKey(date)))
+        var generator = SeededGenerator(seed: ExerciseSynthesizer.stableSeed(id + DayPlanStore.dayKey(date)))
         return Array(tasks.shuffled(using: &generator).prefix(8))
     }
 }

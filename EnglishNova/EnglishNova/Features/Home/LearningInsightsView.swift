@@ -69,7 +69,7 @@ struct LearningInsightsView: View {
                         InfoCard(title: L("مهارة تستحق تدريبًا إضافيًا"), systemImage: "location.fill") {
                             Text(L(focus.skill.titleAr)).font(.title2.bold())
                             Text(L("اختر تدريبًا قصيرًا لهذه المهارة، ثم عد إلى خطتك الأساسية."))
-                            NavigationLink(L("فتح مركز التدريب")) { PracticeHubView() }
+                            NavigationLink(L("فتح مركز التدريب")) { PracticeView() }
                         }
                     }
                 }

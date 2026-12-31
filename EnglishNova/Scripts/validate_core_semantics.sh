@@ -9,6 +9,7 @@ import Foundation
 
 // The semantic harness compiles the domain without the app bundle/localizer.
 func L(_ source: String) -> String { source }
+func LE(_ arabic: String, _ english: String) -> String { arabic }
 
 @main
 struct SemanticValidation {

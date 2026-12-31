@@ -100,7 +100,7 @@ struct DoorView: View {
         }
         .diagnosticsScreen("Door-\(door.id.rawValue)")
         .navigationTitle(door.title)
-        .onAppear { Task { if first == nil { step = await store.suggestion(container, kinds: door.kinds) } } }
+        .onAppear { Task { if first == nil { step = await store.suggestion(container, kinds: door.kinds, among: Set(door.options.flatMap(\.all).map(\.id))) } } }
         .task(id: account.isAuthenticated) {
             guard door.id == .talk else { return }
             quota = account.isAuthenticated ? try? await AIStudioService().quota() : nil

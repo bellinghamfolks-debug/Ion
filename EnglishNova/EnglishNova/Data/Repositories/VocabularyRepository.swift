@@ -28,7 +28,15 @@ actor VocabularyRepository: VocabularyRepositoryProtocol {
     func grade(cardID: String, grade: ReviewGrade, now: Date = .now) async {
         var cards = await allCards()
         guard let index = cards.firstIndex(where: { $0.id == cardID }) else { return }
-        cards[index] = AdaptiveReviewEngine.reviewed(cards[index], grade: grade, now: now)
+        cards[index] = AdaptiveReviewEngine.reviewed(cards[index], grade: grade, now: now, factor: Forgetting.current())
+        await persist(cards)
+        NotificationCenter.default.post(name: .learningDidChange, object: nil)
+    }
+
+    func review(cardID: String, facet: WordFacet, grade: ReviewGrade, right: Bool, now: Date = .now) async {
+        var cards = await allCards()
+        guard let index = cards.firstIndex(where: { $0.id == cardID }) else { return }
+        cards[index] = WordCheck.reviewed(cards[index], facet: facet, grade: grade, right: right, now: now, factor: Forgetting.current())
         await persist(cards)
         NotificationCenter.default.post(name: .learningDidChange, object: nil)
     }

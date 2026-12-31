@@ -14,7 +14,7 @@ struct DayReviewView: View {
                 if let cards {
                     if cards.indices.contains(index) {
                         AccessibleProgressView(title: LfE("الكلمة %@ من %@", "Word %@ of %@", "\(index + 1)", "\(cards.count)"), value: Double(index) / Double(cards.count))
-                        WordReviewCard(card: cards[index], showingAnswer: $showingAnswer) { grade(cards[index], $0) }
+                        WordReviewCard(card: cards[index], showingAnswer: $showingAnswer) { answer(cards[index], $0) }.id(cards[index].id)
                     } else if cards.isEmpty {
                         ContentUnavailableView(L("لا توجد كلمات للمراجعة الآن"), systemImage: "checkmark.seal.fill")
                     } else {
@@ -35,10 +35,10 @@ struct DayReviewView: View {
         .task { if cards == nil { cards = await DayPlanStore.shared.reviewCards(container, minutes: minutes) } }
     }
 
-    private func grade(_ card: ReviewCard, _ grade: ReviewGrade) {
+    private func answer(_ card: ReviewCard, _ answer: WordReviewCard.Answer) {
         showingAnswer = false
         index += 1
-        Task { await container.vocabularyRepository.grade(cardID: card.id, grade: grade, now: .now) }
+        Task { await container.vocabularyRepository.review(cardID: card.id, facet: answer.facet, grade: answer.grade, right: answer.right, now: .now) }
         if let cards, index == cards.count { FeedbackSoundEngine.shared.play(.success) }
     }
 }

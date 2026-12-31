@@ -15,17 +15,17 @@ enum StudyMode: String, Codable, CaseIterable, Identifiable, Hashable {
         case .exam: return L("استعداد للاختبارات")
         case .conversation: return L("محادثة وطلاقة")
         case .career: return L("عمل ومقابلات")
-        case .calm: return L("هادئ ومختصر")
+        case .calm: return LE("هادئ", "Calm")
         }
     }
 
     var detailAr: String {
         switch self {
-        case .balanced: return L("يمزج الدروس والمراجعة والاستماع والكتابة دون تغليب مهارة واحدة.")
-        case .exam: return L("يرفع أولوية القراءة والقواعد والكتابة وأسئلة IELTS وSTEP.")
-        case .conversation: return L("يركز على الاستماع والنطق والرد السريع في المواقف اليومية.")
-        case .career: return L("يركز على البريد المهني والاجتماعات والمقابلات والقانون والحوكمة.")
-        case .calm: return L("يختار أقل عدد من الأنشطة مع الحفاظ على الاستمرارية.")
+        case .balanced: return LE("كل مهارة تأخذ من الوقت بقدر ما تحتاجه نتائجك.", "Each skill gets as much time as your results call for.")
+        case .exam: return LE("وقت أكثر للقراءة والقواعد والمفردات.", "More time for reading, grammar and vocabulary.")
+        case .conversation: return LE("وقت أكثر للكلام والاستماع.", "More time for speaking and listening.")
+        case .career: return LE("وقت أكثر للكلام والكتابة.", "More time for speaking and writing.")
+        case .calm: return LE("وقت أكثر للاستماع والقراءة. ولأيام أقصر استخدم الخيار التالي.", "More time for listening and reading. For shorter days, use the option below.")
         }
     }
 }
@@ -118,6 +118,25 @@ struct PracticeSessionRecord: Codable, Hashable, Identifiable {
     let details: [String]
 }
 
+/// One time something learned was asked again days later. Kept so that the app can say how much really stays.
+struct Recall: Codable, Hashable {
+    var at: Date
+    /// Days since the time before.
+    var days: Double
+    var right: Bool
+    /// How likely it was to be remembered, by the usual curve, when it was asked.
+    var expected: Double?
+
+    static let least = 5.0, most = 6
+
+    static func add(_ list: [Recall]?, since last: Date?, right: Bool, expected: Double? = nil, now: Date) -> [Recall]? {
+        guard let last else { return list }
+        let days = now.timeIntervalSince(last) / 86_400
+        guard days >= least else { return list }
+        return Array(((list ?? []) + [Recall(at: now, days: (days * 10).rounded() / 10, right: right, expected: expected.map { ($0 * 1_000).rounded() / 1_000 })]).suffix(most))
+    }
+}
+
 struct KnowledgeState: Codable, Hashable, Identifiable {
     var id: String { itemID }
     let itemID: String
@@ -127,6 +146,15 @@ struct KnowledgeState: Codable, Hashable, Identifiable {
     var lapses: Int
     var lastReviewedAt: Date?
     var nextReviewAt: Date
+    /// Times in a row it went right on different days, and times in a row it went wrong. Missing in what older versions saved.
+    var streak: Int?
+    var failures: Int?
+    var recalls: [Recall]?
+    /// The probability that it is known, after every result so far.
+    var belief: Double?
+
+    /// What still stands: one mistake takes it back to nothing, and it is built again.
+    var kept: Int { streak ?? (successes > 0 ? 1 : 0) }
 
     init(
         itemID: String,

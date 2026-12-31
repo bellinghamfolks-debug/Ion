@@ -558,7 +558,7 @@ final class LiveTutorCall: ObservableObject {
     static func statusText(_ key: String) -> String? {
         switch key {
         case "get_learner_progress": return LE("يراجع تقدّمك…", "Checking your progress…")
-        case "get_coach_analysis": return LE("يقرأ تحليل مدرّبك…", "Reading your coach's analysis…")
+        case "get_coach_analysis": return LE("يراجع ما يعرفه مدرّبك عنك…", "Checking what your coach knows about you…")
         case "get_tutor_memory": return LE("يتذكّر مكالماتكما السابقة…", "Remembering your earlier calls…")
         case "get_lesson_context": return LE("ينظر في درسك الحالي…", "Looking at your current lesson…")
         case "record_mistake": return LE("دوّن ملاحظة لتراجعها لاحقًا", "Noted for your review")

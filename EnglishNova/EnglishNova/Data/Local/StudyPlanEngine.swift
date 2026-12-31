@@ -4,8 +4,17 @@ import Foundation
 struct StudyItem: Codable, Hashable, Identifiable {
     enum Kind: String, Codable, CaseIterable {
         case review, check, unitTest, unitCheck, lesson
+        /// The end of a level: its project, one task at a time, and its test.
+        case project, levelTest
+        /// Written by the coach for this learner: practice on the cause of their mistakes, and a text about something they care about.
+        case made, mytext
+        /// The rest of the app: a conversation, a story, one hard sound, stress and fast speech, a text the learner brought, an interview question,
+        /// a full STEP test, and the screens in `Activity`.
+        case scenario, story, sound, rhythm, own, interview, stepForm, activity, game
         /// A finished lesson that is due again, practice on a target, open mistakes, two sentences aloud, a call, today's lesson from memory, a part of the IELTS plan.
         case lessonReview, target, mistakes, say, tutor, recall, exam
+        /// Four sentences on the rule under a repeated mistake, and a few questions on old things that come without warning.
+        case probe, surprise
         case foundation, grammar, contrast, produce, writing, article, situation, episode, part, career, mission, drill, talk, words, phrases
     }
     /// The content's own id ("g-a1-01", "pod-A1-01"…).
@@ -32,7 +41,10 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case .talk: return LibraryBookmarks.knowledgeID("one-minute")
         case .target: return LibraryBookmarks.knowledgeID("target-" + id)
         case .mistakes: return "remedial-mistakes"
+        case .activity, .game: return Activity.resultID(id)
         case .say, .recall, .tutor: return LibraryBookmarks.knowledgeID("day-" + kind.rawValue)
+        case .probe: return Diagnosis.probeID(id)
+        case .surprise: return Surprise.resultID
         default: return LibraryBookmarks.knowledgeID(id)
         }
     }
@@ -45,6 +57,10 @@ enum StudyPlanEngine {
         var mode: StudyMode = .balanced
         var progress: UserProgressSnapshot
         var now = Date.now
+        /// The coach's correction to each skill's share.
+        var push: [AdvancedSkillDomain: Double] = [:]
+        /// Skills whose practice is above or below the learner's level.
+        var levels: [AdvancedSkillDomain: CEFRLevel] = [:]
     }
 
     static let skills: [AdvancedSkillDomain] = [.listening, .speaking, .reading, .writing, .grammar, .vocabulary]
@@ -63,25 +79,27 @@ enum StudyPlanEngine {
         }
         return Dictionary(uniqueKeysWithValues: skills.map { skill in
             let sessions = recent.filter { $0.domain == skill }
-            let score = sessions.isEmpty ? 0.5 : sessions.map(\.score).reduce(0, +) / Double(sessions.count)
+            let score = Recency.average(sessions.map { ($0.score, $0.createdAt) }, now: input.now) ?? 0.5
             var weight = max(0.35, 1.35 - score)
             if sessions.contains(where: { calendar.isDate($0.createdAt, inSameDayAs: yesterday) }) { weight *= 0.8 }
             if !sessions.contains(where: { input.now.timeIntervalSince($0.createdAt) < 7 * 86_400 }) { weight *= 1.25 }
             if favoured.contains(skill) { weight *= 1.5 }
-            return (skill, weight)
+            return (skill, weight * (input.push[skill] ?? 1))
         })
     }
 
-    /// A target's own content first. Then the learner's level, what wasn't done last time, the least used kind,
+    /// What the coach asked for, in its order, then a target's own content. Then the learner's level, what wasn't done last time, the least used kind,
     /// what was started, and what brings back their own words.
-    static func best(_ open: [StudyItem], input: Input, kinds: [StudyItem.Kind: Int], first: Set<String> = [], tired: Set<String> = [], harder: Bool = false) -> StudyItem? {
+    static func best(_ open: [StudyItem], input: Input, kinds: [StudyItem.Kind: Int], first: Set<String> = [], tired: Set<String> = [], harder: Bool = false,
+                     wanted: [String: Int] = [:]) -> StudyItem? {
         let states = input.progress.knowledgeStates
         let day = Calendar.current.ordinality(of: .day, in: .era, for: input.now) ?? 0
         let all = StudyItem.Kind.allCases
-        let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > input.level.rawValue } ?? input.level : input.level
         func key(_ position: Int, _ item: StudyItem) -> [Int] {
+            let own = input.levels[item.skill] ?? input.level
+            let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > own.rawValue } ?? own : own
             let started = DelayedMastery.stage(item.resultID, in: states, now: input.now) == .learning
-            return [first.contains(item.id) ? 0 : 1, distance(item.level, aim), tired.contains(item.kind.rawValue) ? 1 : 0, kinds[item.kind] ?? 0,
+            return [wanted[item.key] ?? (first.contains(item.id) ? 20 : 99), distance(item.level, aim), tired.contains(item.kind.rawValue) ? 1 : 0, kinds[item.kind] ?? 0,
                     ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count, started ? 0 : 1, -min(item.returning, 9), position]
         }
         return open.enumerated().map { (key: key($0.offset, $0.element), item: $0.element) }.min { $0.key.lexicographicallyPrecedes($1.key) }?.item
@@ -103,6 +121,8 @@ enum StudyPlanEngine {
             if item.part == 1, let place = LessonPlaces.place(item.id), place.index >= place.half { return true }
             return today(progress.lessons[item.id]?.completedAt)
         case .lessonReview: return today(progress.lessonReviews[item.id]?.lastReviewedAt)
+        case .project: return Journey.projectParts.contains { today(progress.knowledgeStates["project:\(item.id)-\($0)"]?.lastReviewedAt) }
+        case .levelTest: return today(progress.placementHistory.last?.date)
         case .target:
             return TargetTopic(rawValue: item.id)?.evidence.contains { today(progress.knowledgeStates[$0]?.lastReviewedAt) } ?? false
         case .exam:
@@ -115,7 +135,7 @@ enum StudyPlanEngine {
 
     // MARK: - Everything there is to choose from
 
-    static func library(progress: UserProgressSnapshot, cards: [ReviewCard], level: CEFRLevel) async -> [StudyItem] {
+    static func library(progress: UserProgressSnapshot, cards: [ReviewCard], level: CEFRLevel, goal: LearningPathwayID = .foundations, now: Date = .now) async -> [StudyItem] {
         let store = LibraryStore.shared
         let states = progress.knowledgeStates
         let near = Set(CEFRLevel.allCases.map(\.rawValue).enumerated().filter { abs($0.offset - max(1, CEFRLevel.allCases.firstIndex(of: level) ?? 1)) <= 1 }.map(\.element))
@@ -169,13 +189,34 @@ enum StudyPlanEngine {
             items.append(StudyItem(id: set.id, kind: .words, skill: .vocabulary, level: set.words[0].l, title: set.words.prefix(4).map(\.w).joined(separator: ", ") + "…",
                                    titleAr: "عشر كلمات جديدة", minutes: 6))
         }
-        return items
+        // The rest of the app.
+        for x in ConversationLibrary.scenarios where open(x.id) {
+            items.append(StudyItem(id: x.id, kind: .scenario, skill: .speaking, level: x.level.rawValue, title: x.titleEn, titleAr: x.titleAr, minutes: 8))
+        }
+        for (id, level, title, titleAr) in InteractiveStoryLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) }) + ReferenceLibrary.stories.map({ ($0.recordID, $0.level, $0.titleEn, $0.titleAr) })
+        where progress.stories[id]?.completedAt == nil && open(id) {
+            items.append(StudyItem(id: id, kind: .story, skill: .reading, level: level.rawValue, title: title, titleAr: titleAr, minutes: 8))
+        }
+        for x in await store.sounds() where open(x.id) {
+            items.append(StudyItem(id: x.id, kind: .sound, skill: .speaking, level: shown, title: x.title, titleAr: x.titleAr, minutes: 6))
+        }
+        for (id, title, titleAr) in await store.stress().map({ ($0.id, $0.title, $0.titleAr) }) + store.fastSpeech().map({ ($0.id, $0.title, $0.titleAr) }) where level != .a0 && open(id) {
+            items.append(StudyItem(id: id, kind: .rhythm, skill: .speaking, level: shown, title: title, titleAr: titleAr, minutes: 6))
+        }
+        // What the learner brought is what they want to read.
+        for x in ImportedPieces.all() where open(x.id) { items.append(await piece(x, .own, .reading, extra: 6)) }
+        if [.careerEnglish, .legalGovernance].contains(goal) {
+            for x in AdvancedPracticeLibrary.interviewQuestions where open(x.id) && (goal == .legalGovernance || x.category != .legalGovernance) {
+                items.append(StudyItem(id: x.id, kind: .interview, skill: .speaking, level: x.level.rawValue, title: x.question, titleAr: x.questionAr, minutes: 6))
+            }
+        }
+        return items + Activity.open(progress: progress, level: level, goal: goal, names: await PracticeCatalog.names(), now: now)
     }
 
     /// Grammar rules, sentence sets and unit tests that were passed at least three days ago, then finished units not yet tested.
     static func checks(progress: UserProgressSnapshot, catalog: CourseCatalog?, now: Date = .now) async -> [StudyItem] {
         let store = LibraryStore.shared
-        func due(_ id: String) -> Bool { DelayedMastery.stage(id, in: progress.knowledgeStates, now: now) == .due }
+        func due(_ id: String) -> Bool { DelayedMastery.stage(id, in: progress.knowledgeStates, now: now).isAsked }
         var items: [StudyItem] = []
         if let catalog {
             for candidate in LessonReviewEngine.dueCandidates(catalog: catalog, snapshot: progress, now: now).prefix(6) {
@@ -196,12 +237,29 @@ enum StudyPlanEngine {
         }
         for level in catalog?.levels ?? [] {
             for unit in level.units where [.new, .learning].contains(DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: progress.knowledgeStates, now: now)) {
-                guard !unit.lessons.isEmpty, unit.lessons.allSatisfy({ progress.lessons[$0.id]?.completedAt != nil }) else { continue }
+                guard !unit.lessons.isEmpty, unit.lessons.allSatisfy({ Journey.isOver($0, progress) }) else { continue }
                 items.append(StudyItem(id: unit.id, kind: .unitTest, skill: .vocabulary, level: level.level.rawValue, title: unit.titleEn, titleAr: unit.titleAr, minutes: 8))
             }
         }
-        return items
+        return inTurns(items, states: progress.knowledgeStates, now: now)
     }
+
+    /// Finished lessons come back so often that, first in the line, they would leave no day for anything else. So second checks, old rules,
+    /// lesson reviews and unit tests take turns, and another of them leads every day.
+    static func inTurns(_ items: [StudyItem], states: [String: KnowledgeState], now: Date) -> [StudyItem] {
+        func isOld(_ item: StudyItem) -> Bool { DelayedMastery.stage(item.checkedID, in: states, now: now) == .recheck }
+        let checks = items.filter { [.check, .unitCheck].contains($0.kind) }
+        var lines = [checks.filter { !isOld($0) }, items.filter { $0.kind == .lessonReview }, checks.filter(isOld), items.filter { $0.kind == .unitTest }].filter { !$0.isEmpty }
+        guard !lines.isEmpty else { return [] }
+        let start = (Calendar.current.ordinality(of: .day, in: .era, for: now) ?? 0) % lines.count
+        lines = Array(lines[start...] + lines[..<start])
+        return (0..<(lines.map(\.count).max() ?? 0)).flatMap { place in lines.compactMap { $0.indices.contains(place) ? $0[place] : nil } }
+    }
+}
+
+extension StudyItem {
+    /// What a check is about: the id of the thing learned, without the mark that this is a later check.
+    var checkedID: String { kind == .unitCheck ? "unit-test:" + id : LibraryBookmarks.knowledgeID(id) }
 }
 
 /// Every eight weeks the learner is measured again, and hears what changed.

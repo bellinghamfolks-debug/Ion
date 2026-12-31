@@ -5,7 +5,7 @@ struct ConversationStudioView: View {
 
     var body: some View {
         List {
-            Section(L("المحادثة بالصوت")) {
+            Section(LE("محادثة بالصوت", "Voice conversation")) {
                 NavigationLink {
                     VoiceCoachView()
                 } label: {
@@ -44,11 +44,11 @@ struct ConversationStudioView: View {
                 }
             }
         }
-        .navigationTitle(L("تدريب المحادثة"))
+        .navigationTitle(LE("مواقف محادثة", "Conversation situations"))
     }
 }
 
-private struct ConversationSessionView: View {
+struct ConversationSessionView: View {
     @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var speechService: SpeechService
     @EnvironmentObject private var settings: AppSettings
@@ -260,6 +260,8 @@ private struct ConversationSessionView: View {
         completedScores.append(evaluation.score)
         if turnIndex + 1 >= scenario.turns.count {
             isFinished = true
+            let score = completedScores.reduce(0, +) / Double(completedScores.count)
+            Task { await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 8) }
         } else {
             turnIndex += 1
             response = ""
@@ -282,7 +284,7 @@ struct VoiceCoachView: View {
     var body: some View {
         List {
             Section {
-                Text(L("في كل جولة تسمع سؤالًا، تجيب بصوتك، ثم ترى تقييمًا تقريبيًا للكلام وملاحظات على محتوى الإجابة. وإذا كان المدرّب عبر الإنترنت متاحًا، يمكنه متابعة الحوار برد جديد."))
+                Text(LE("في كل جولة تسمع سؤالًا وتجيب بصوتك، ثم ترى تقييمًا تقريبيًا وملاحظة على إجابتك. ومع الإنترنت يتابع الطرف الآخر الحوار برد جديد.", "In each round you hear a question and answer aloud, then see an approximate result and a note on your answer. Online, the other person goes on with a new reply."))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
@@ -321,7 +323,7 @@ struct VoiceCoachView: View {
                 }
             }
         }
-        .navigationTitle(L("المحادثة بالصوت"))
+        .navigationTitle(LE("محادثة بالصوت", "Voice conversation"))
     }
 }
 
@@ -465,7 +467,7 @@ private struct VoiceCoachSessionView: View {
                 Button(L("استمع")) { speakPartnerLine() }
                     .buttonStyle(.bordered)
                 if let source = coachReply?.source {
-                    Text(source == "remote" || source == "server" ? L("رد من المدرّب عبر الإنترنت") : L("رد محلي"))
+                    Text(source == "remote" || source == "server" ? LE("رد عبر الإنترنت", "Online reply") : L("رد محلي"))
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -533,7 +535,7 @@ private struct VoiceCoachSessionView: View {
         }
 
         if let coachReply {
-            InfoCard(title: L("ملاحظة المدرّب"), systemImage: "brain.head.profile") {
+            InfoCard(title: LE("ملاحظة على ردك", "A note on your answer"), systemImage: "brain.head.profile") {
                 Text(coachReply.feedbackAr)
                 if let suggestion = coachReply.suggestedAnswer {
                     Text(L("صياغة مقترحة"))
@@ -739,6 +741,11 @@ private struct VoiceCoachSessionView: View {
     private func advance(forceSpeak: Bool = false) {
         if turnIndex + 1 >= scenario.turns.count {
             isFinished = true
+            let score = scores.isEmpty ? 0.7 : scores.reduce(0, +) / Double(scores.count)
+            Task {
+                await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 10)
+                await container.didPractise("voice")
+            }
             if forceSpeak { handsFree = false }
             if settings.autoSpeakCoachPrompts || forceSpeak { speakPartnerLine() }
             return

@@ -43,7 +43,25 @@ enum UnitMastery {
     }
 
     static func lessons(teaching words: Set<String>, in unit: CourseUnit) -> [Lesson] {
-        unit.lessons.filter { $0.vocabulary.contains { words.contains($0.english) } }
+        unit.lessons.filter { $0.vocabulary.contains { words.contains($0.english) } || $0.exercises.contains { [.translation, .arrangeWords].contains($0.type) && words.contains($0.answer) } }
+    }
+
+    /// Whole sentences to write, one from each lesson in turn. Words alone don't show that a unit's grammar is known,
+    /// so nobody skips a unit without them.
+    static func sentences(for unit: CourseUnit, attempt: Int, limit: Int = 6) -> [Exercise] {
+        var generator = SeededGenerator(seed: ExerciseSynthesizer.stableSeed("\(unit.id)-sentences-\(attempt)"))
+        var lists = unit.lessons.map { lesson in
+            // From B2 the lessons have no translation, so their sentences are built from their words.
+            let whole = lesson.exercises.filter { $0.type == .translation }
+            return (whole.isEmpty ? lesson.exercises.filter { $0.type == .arrangeWords } : whole).shuffled(using: &generator)
+        }, result: [Exercise] = [], seen = Set<String>()
+        while result.count < limit, lists.contains(where: { !$0.isEmpty }) {
+            for index in lists.indices where !lists[index].isEmpty && result.count < limit {
+                let next = lists[index].removeFirst()
+                if seen.insert(next.answer.lowercased()).inserted { result.append(next) }
+            }
+        }
+        return result
     }
 }
 
@@ -75,8 +93,7 @@ enum ProgressForecast {
     static func board(cards: [ReviewCard], course: CourseLevel?, progress: UserProgressSnapshot, now: Date = .now) -> Board {
         let mastered = cards.filter(isMastered).count
         let shaky = cards.filter { !isMastered($0) && $0.lapses >= 2 }.count
-        let ids = course?.units.flatMap(\.lessons).map(\.id) ?? []
-        let left = ids.filter { progress.lessons[$0]?.completedAt == nil }.count
+        let left = (course?.units.flatMap(\.lessons) ?? []).filter { !Journey.isOver($0, progress) }.count
         let start = now.addingTimeInterval(-28 * 86_400)
         let recent = progress.lessons.values.filter { ($0.completedAt ?? .distantPast) >= start }.count
         let pace = Double(recent) / 4

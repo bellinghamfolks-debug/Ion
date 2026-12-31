@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct RootView: View {
+    @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var showSplash = true
@@ -22,7 +23,12 @@ struct RootView: View {
             }
         }
         .toastLayer()
-        .task { await session.load() }
+        .task {
+            #if DEBUG
+            await GuideShots.fill(container)
+            #endif
+            await session.load()
+        }
         .task { await Localizer.shared.refreshFromServer() }
         .task {
             let delay: UInt64 = reduceMotion ? 120_000_000 : 700_000_000
@@ -100,8 +106,10 @@ struct MainTabView: View {
         let dueCount = (await due).count
         let loadedMemory = await memory
         let lessons = catalog?.levels.first { $0.level == session.selectedLevel }?.units.flatMap(\.lessons) ?? []
-        let next = lessons.first { loadedProgress.lessons[$0.id]?.completedAt == nil }
-        let studiedToday = session.lastStudyDate.map(Calendar.current.isDateInToday) ?? false
+        let next = lessons.first { !Journey.isOver($0, loadedProgress) }
+        let plan = DayPlanStore.shared.plan.flatMap { $0.day == DayPlanStore.dayKey(.now) ? $0 : nil }
+        let left = plan.flatMap { $0.started && !$0.isFinished && $0.minutesLeft > 0 ? $0.minutesLeft : nil }
+        let studiedToday = left == nil && (session.lastStudyDate.map(Calendar.current.isDateInToday) ?? false)
         let context = ReminderPlanner.Context(
             hour: settings.reminderHour,
             minute: settings.reminderMinute,
@@ -111,7 +119,8 @@ struct MainTabView: View {
             openMistakes: RemedialPracticeEngine.items(mistakes: loadedMemory.mistakes, catalog: catalog).count,
             nextLessonTitle: next.map { LE($0.titleAr, $0.titleEn) },
             measureDue: ProgressMeasure.isDue(loadedProgress) && (ProgressMeasure.daysSinceLast(loadedProgress) ?? 0) % 7 == 0,
-            freeDays: Set((1...7).filter { day in !settings.week.days.contains(day) && settings.week.review != day })
+            freeDays: Set((1...7).filter { day in !settings.week.days.contains(day) && settings.week.review != day }),
+            minutesLeft: left
         )
         await container.reminderService.scheduleSmart(context)
     }

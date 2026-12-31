@@ -28,14 +28,14 @@ final class TutorImprovementsTests: XCTestCase {
     // MARK: - Learner-level source of truth
 
     func testCurriculumBrowsingCannotMutateLearnerLevel() throws {
-        let source = try sourceText("Features/Curriculum/CurriculumView.swift")
-        XCTAssertTrue(source.contains("مستوى تصفح المنهج"))
+        let source = try sourceText("Features/Path/PathView.swift")
+        XCTAssertTrue(source.contains("المستوى المعروض"))
         XCTAssertFalse(source.contains("session.selectedLevel = newLevel"))
     }
 
     func testTutorMakesActiveLearnerLevelVisibleAndEditable() throws {
         let source = try sourceText("Features/Tutor/TutorView.swift")
-        XCTAssertTrue(source.contains("المستوى الذي يستخدمه المدرّب"))
+        XCTAssertTrue(source.contains("المستوى الذي يستخدمه المدرّس"))
         XCTAssertTrue(source.contains("selection: $session.selectedLevel"))
         XCTAssertTrue(source.contains("progressSyncService.push(showFeedback: false)"))
     }

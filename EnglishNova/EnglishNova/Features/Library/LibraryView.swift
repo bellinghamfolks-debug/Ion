@@ -226,7 +226,7 @@ struct ImportTextView: View {
             }
         }
         .diagnosticsScreen("Import")
-        .navigationTitle(LE("درس من نصك", "Lesson from your text"))
+        .navigationTitle(LE("حوّل نصك إلى درس", "Turn your text into a lesson"))
         .sheet(isPresented: $choosing) {
             FileChooser(types: ImportedFile.types) { url in
                 choosing = false

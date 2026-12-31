@@ -41,6 +41,26 @@ struct StudyItemScreen: View {
             for level in (try? await container.courseRepository.catalog())?.levels ?? [] {
                 if let unit = level.units.first(where: { $0.id == item.id }) { return AnyView(UnitTestView(unit: unit, level: level.level)) }
             }
+        case .scenario: if let x = ConversationLibrary.scenarios.first(where: { $0.id == item.id }) { return AnyView(ConversationSessionView(scenario: x)) }
+        case .story:
+            if let x = InteractiveStoryLibrary.stories.first(where: { $0.id == item.id }) { return AnyView(InteractiveStoryPlayerView(story: x)) }
+            if let x = ReferenceLibrary.stories.first(where: { $0.recordID == item.id }) { return AnyView(StoryReaderView(story: x)) }
+        case .sound: if let x = await store.sounds().first(where: { $0.id == item.id }) { return AnyView(SoundLessonView(lesson: x)) }
+        case .rhythm:
+            if let x = await store.stress().first(where: { $0.id == item.id }) { return AnyView(StressLessonView(lesson: x)) }
+            if let x = await store.fastSpeech().first(where: { $0.id == item.id }) { return AnyView(FastSpeechView(lesson: x)) }
+        case .own: if let x = ImportedPieces.all().first(where: { $0.id == item.id }) { return AnyView(PieceView(piece: x, domain: .reading)) }
+        case .interview: if let x = AdvancedPracticeLibrary.interviewQuestions.first(where: { $0.id == item.id }) { return AnyView(InterviewQuestionView(question: x)) }
+        case .stepForm:
+            let forms = await store.stepForms()
+            if let index = forms.firstIndex(where: { $0.id == item.id }) { return AnyView(STEPTestView(form: forms[index], number: index + 1)) }
+        case .activity, .game: if let view = PracticeCatalog.screen(item.id) { return view }
+        case .project: if let level = CEFRLevel(rawValue: item.id) { return AnyView(LevelProjectView(level: level)) }
+        case .levelTest: return AnyView(PlacementTestView(startingLevel: CEFRLevel(rawValue: item.id) ?? container.session.selectedLevel))
+        case .made: if let set = CoachGuideStore.shared.guide?.sets?.first(where: { $0.id == item.id }) { return AnyView(MadeSetView(set: set)) }
+        case .mytext: if let text = CoachGuideStore.shared.guide?.texts?.first(where: { $0.id == item.id }) { return AnyView(PieceView(piece: text.library, domain: .reading)) }
+        case .probe: if let rule = await store.grammar().first(where: { $0.id == item.id }) { return AnyView(ProbeView(rule: rule)) }
+        case .surprise: return AnyView(SurpriseView())
         case .foundation: if let x = await store.foundation().first(where: { $0.id == item.id }) { return AnyView(FoundationLessonView(lesson: x)) }
         case .grammar: if let x = await store.grammar().first(where: { $0.id == item.id }) { return AnyView(GrammarLessonView(lesson: x)) }
         case .contrast: if let x = await store.contrast().first(where: { $0.id == item.id }) { return AnyView(ContrastLessonView(lesson: x)) }
@@ -94,6 +114,21 @@ extension StudyItem.Kind {
         case .tutor: return LE("مكالمة", "A call")
         case .recall: return LE("من ذاكرتك", "From memory")
         case .exam: return "IELTS"
+        case .project: return LE("مشروع المستوى", "Level project")
+        case .levelTest: return LE("اختبار المستوى", "Level test")
+        case .made: return LE("كتبه لك مدرّبك", "Written by your coach")
+        case .mytext: return LE("نص لك أنت", "A text for you")
+        case .scenario: return LE("محادثة", "Conversation")
+        case .story: return LE("قصة", "Story")
+        case .sound: return LE("صوت صعب", "A hard sound")
+        case .rhythm: return LE("نبر ونغمة", "Stress and tune")
+        case .own: return LE("من نصوصك", "From your own texts")
+        case .interview: return LE("سؤال مقابلة", "Interview question")
+        case .stepForm: return "STEP"
+        case .activity: return LE("تدريب", "Practice")
+        case .game: return LE("لعبة", "Game")
+        case .probe: return LE("نتأكد من الأساس", "Checking the base")
+        case .surprise: return LE("على غير موعد", "Without warning")
         case .foundation: return LE("الحروف والأصوات", "Letters and sounds")
         case .grammar: return LE("قواعد", "Grammar")
         case .contrast: return LE("بين العربية والإنجليزية", "Arabic and English")
@@ -124,6 +159,21 @@ extension StudyItem.Kind {
         case .tutor: return "phone.bubble.fill"
         case .recall: return "brain.head.profile"
         case .exam: return "graduationcap.fill"
+        case .project: return "flag.checkered"
+        case .levelTest: return "ruler.fill"
+        case .made: return "person.crop.circle.badge.checkmark"
+        case .mytext: return "heart.text.square.fill"
+        case .scenario: return "person.2.wave.2.fill"
+        case .story: return "book.pages.fill"
+        case .sound: return "mouth.fill"
+        case .rhythm: return "waveform.path"
+        case .own: return "doc.text.fill"
+        case .interview: return "briefcase.fill"
+        case .stepForm: return "doc.text.magnifyingglass"
+        case .activity: return "figure.mind.and.body"
+        case .game: return "gamecontroller.fill"
+        case .probe: return "stethoscope"
+        case .surprise: return "questionmark.bubble.fill"
         case .foundation: return "textformat.abc"
         case .grammar: return "textformat"
         case .contrast: return "arrow.left.arrow.right"

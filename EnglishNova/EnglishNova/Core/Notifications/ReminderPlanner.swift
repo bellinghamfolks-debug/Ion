@@ -18,6 +18,8 @@ enum ReminderPlanner {
         var measureDue = false
         /// Weekdays the learner keeps free (1 is Sunday). Nothing is said on them.
         var freeDays: Set<Int> = []
+        /// Minutes left of a day that was begun and not finished.
+        var minutesLeft: Int?
     }
 
     struct Reminder: Equatable {
@@ -36,7 +38,10 @@ enum ReminderPlanner {
                   fire > now else { continue }
             if offset == 0 && context.studiedToday { continue }
             if context.freeDays.contains(calendar.component(.weekday, from: day)) { continue }
-            let text = reminders.isEmpty ? personalized(context) : rotating(index: offset)
+            var text = reminders.isEmpty ? personalized(context) : rotating(index: offset)
+            if offset == 0, let left = context.minutesLeft {
+                text = (LE("نكمل يومك؟", "Shall we go on with your day?"), LfE("بقي منه %@، ونبدأ من حيث توقفت.", "%@ left, from where you stopped.", LE(ArabicCount.minutes(left), "\(left) minutes")))
+            }
             reminders.append(Reminder(date: fire, title: text.title, body: text.body))
         }
         return reminders
@@ -44,8 +49,8 @@ enum ReminderPlanner {
 
     static func personalized(_ context: Context) -> (title: String, body: String) {
         if context.measureDue {
-            return (LE("قس تقدمك", "Measure your progress"),
-                    LE("مرت أسابيع على آخر اختبار لمستواك. أعده لتعرف ما الذي تغيّر.", "It has been weeks since your last level test. Take it again to see what changed."))
+            return (LE("نقيس تقدمك اليوم", "Today we measure your progress"),
+                    LE("اختبار مستواك في خطوات يومك، وستسمع ما الذي تغيّر.", "Your level test is among today's steps, and you will hear what changed."))
         }
         if context.streak >= 2 {
             return (LfE("سلسلتك %@ أيام", "Your %@-day streak", "\(context.streak)"),
@@ -69,7 +74,7 @@ enum ReminderPlanner {
         let options: [(String, String)] = [
             (LE("موعد إنجليزيتك اليوم", "Your English time"), LE("خمس دقائق تكفي لخطوة جديدة.", "Five minutes is enough for a new step.")),
             (LE("يومك جاهز", "Your day is ready"), LE("زر واحد يقودك خطوة بعد خطوة.", "One button leads you step by step.")),
-            (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جرّب مدرّب النطق لدقيقتين.", "Try the pronunciation coach for two minutes.")),
+            (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جملتان بصوتك تكفيان اليوم.", "Two sentences aloud are enough today.")),
             (LE("يومك ينتظرك", "Your day is waiting"), LE("اختيرت خطواته من نتائجك.", "Its steps were chosen from your results.")),
             (LE("اكتب ثلاث جمل من ذاكرتك", "Write three sentences from memory"), LE("دون خيارات جاهزة، وسترى الجواب وسببه.", "Nothing to choose from, and you see the answer and the reason.")),
             (LE("كلمة اليوم بانتظارك", "Your word of the day"), LE("تعلّم كلمة واحدة واستخدمها في جملة.", "Learn one word and use it in a sentence."))

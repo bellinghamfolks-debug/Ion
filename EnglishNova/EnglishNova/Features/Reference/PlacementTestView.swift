@@ -43,7 +43,7 @@ final class AdaptivePlacementViewModel: ObservableObject {
 
     init(startingLevel: CEFRLevel = .a1) {
         self.startingLevel = startingLevel
-        engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all, startingLevel: startingLevel)
+        engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all, startingLevel: startingLevel, seen: PlacementSeen.all())
     }
 
     var estimatedLevel: CEFRLevel { AdaptivePlacementEngine.level(forAbility: engine.ability) }
@@ -223,6 +223,7 @@ final class AdaptivePlacementViewModel: ObservableObject {
         guard let result, !saved else { return }
         saved = true
         await container.progressRepository.savePlacementResult(result)
+        PlacementSeen.add(result.responses.map(\.questionID))
         await PlacementService.shared.record(result)
         if container.accountService.isAuthenticated {
             _ = await container.progressSyncService.push(showFeedback: false)
@@ -264,6 +265,9 @@ struct PlacementTestView: View {
     @State private var history: [PlacementHistoryEntry] = []
     @State private var comparison: ProgressMeasure.Comparison?
     @State private var applied = false
+    /// The level the app moved the learner to after this test.
+    @State private var movedTo: CEFRLevel?
+    @State private var fromPlan = false
 
     init(startingLevel: CEFRLevel = .a1) {
         _model = StateObject(wrappedValue: AdaptivePlacementViewModel(startingLevel: startingLevel))
@@ -307,7 +311,7 @@ struct PlacementTestView: View {
                 Toggle(LE("قسم الكتابة (حتى 6 دقائق)", "Writing part (up to 6 minutes)"), isOn: $model.includeWriting)
                     .disabled(!model.canRate)
                 if !model.canRate {
-                    Text(LE("قسم الكتابة وتقرير المدرّب يحتاجان تسجيل الدخول.", "The writing part and the coach's report need you to sign in."))
+                    Text(LE("قسم الكتابة وتقرير مدرّبك يحتاجان تسجيل الدخول.", "The writing part and the coach's report need you to sign in."))
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 Text(LfE("سنبدأ قرب مستوى %@ بحسب مستواك الحالي.", "We will start around %@, based on your current level.", model.startingLevel.rawValue))
@@ -419,7 +423,7 @@ struct PlacementTestView: View {
                         .environment(\.layoutDirection, .leftToRight)
                     recordButton { transcript, _ in Task { await model.finishSpokenAnswer(transcript: transcript) } }
                 case .rating:
-                    ProgressView(LE("يقيّم الممتحن إجابتك…", "The examiner is rating your answer…"))
+                    ProgressView(LE("يقيّم المصحّح إجابتك…", "The examiner is rating your answer…"))
                 case .done:
                     if let result = model.speakingResult {
                         InfoCard(title: LfE("مستوى التحدّث: %@", "Speaking level: %@", result.level.rawValue), systemImage: "waveform") {
@@ -501,7 +505,7 @@ struct PlacementTestView: View {
                 LabeledContent(LE("عدد الكلمات", "Words"),
                                value: LfE("%@ من نحو %@", "%@ of about %@", "\(model.writingWords)", "\(model.writingTask.minimumWords)"))
                 if model.isRatingWriting {
-                    ProgressView(LE("يقيّم الممتحن كتابتك…", "The examiner is rating your writing…"))
+                    ProgressView(LE("يقيّم المصحّح كتابتك…", "The examiner is rating your writing…"))
                 }
                 PrimaryButton(title: LE("سلّم الكتابة", "Submit writing"), systemImage: "paperplane.fill",
                               isLoading: model.isRatingWriting, isDisabled: model.writingWords < 3) {
@@ -570,7 +574,15 @@ struct PlacementTestView: View {
 
                 coachReport
 
-                applyCard(result)
+                if let movedTo {
+                    InfoCard(title: LfE("انتقلت إلى %@", "You moved up to %@", movedTo.rawValue), systemImage: "flag.checkered", tint: AppTheme.success) {
+                        Text(LE("أيامك القادمة ودروسك من مستواك الجديد، ونُبقي مراجعة ما سبق.", "Your next days and lessons are at your new level, and we keep reviewing what came before."))
+                    }
+                } else if fromPlan, result.recommendedLevel.rawValue <= session.selectedLevel.rawValue {
+                    InfoCard(title: LfE("نكمل في %@", "We go on at %@", session.selectedLevel.rawValue), systemImage: "arrow.forward.circle.fill") {
+                        Text(LE("أيامك القادمة تركز على ما أظهره الاختبار، ولا تحتاج إلى اختيار شيء.", "Your next days work on what the test showed. You don't need to choose anything."))
+                    }
+                } else { applyCard(result) }
 
                 if !model.mistakes.isEmpty {
                     InfoCard(title: LfE("راجع أخطاءك (%@)", "Review your mistakes (%@)", "\(model.mistakes.count)"), systemImage: "arrow.uturn.backward") {
@@ -597,7 +609,16 @@ struct PlacementTestView: View {
             .padding(AppTheme.screenPadding)
         }
         .task {
+            let before = session.selectedLevel, first = await container.progressRepository.snapshot()
             await model.save(using: container)
+            if first.placementHistory.isEmpty, first.lessons.values.allSatisfy({ $0.completedAt == nil }) {
+                // The first test of a new learner decides where the course begins.
+                await apply(result)
+            } else {
+                await DayPlanStore.shared.refresh(container)
+                fromPlan = DayPlanStore.shared.plan?.steps.contains { $0.item.kind == .levelTest } ?? false
+                if session.selectedLevel != before { movedTo = session.selectedLevel }
+            }
             let progress = await container.progressRepository.snapshot()
             history = progress.placementHistory
             comparison = ProgressMeasure.compare(progress, cards: await container.vocabularyRepository.allCards())
@@ -618,16 +639,7 @@ struct PlacementTestView: View {
                     Text(LE("ما تعمل عليه", "What to work on")).font(.headline)
                     ForEach(report.weaknesses, id: \.self) { Label($0, systemImage: "target") }
                 }
-                if !report.plan.isEmpty {
-                    Text(LE("خطة أول أسبوعين", "Your first two weeks")).font(.headline)
-                    ForEach(report.plan) { day in
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("\(day.day): \(day.focus)").font(.subheadline.bold())
-                            Text(day.activity).font(.footnote).foregroundStyle(.secondary)
-                        }
-                        .accessibilityElement(children: .combine)
-                    }
-                }
+                Text(LE("أيامك القادمة تُبنى على هذه النتيجة، ولا تحتاج إلى خطة أخرى.", "Your next days are built on this result. You don't need another plan.")).font(.footnote)
                 if !report.skip.isEmpty { Text(report.skip).font(.footnote) }
             }
         } else if model.isLoadingReport {
@@ -639,6 +651,16 @@ struct PlacementTestView: View {
                 Text(error).font(.footnote)
             }
         }
+    }
+
+    private func apply(_ result: PlacementResult) async {
+        session.selectedLevel = result.recommendedLevel
+        await session.save()
+        await container.progressRepository.setTestedOutLevels(Array(CEFRLevel.allCases.prefix(AdaptivePlacementEngine.index(of: result.recommendedLevel))))
+        if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+        applied = true
+        AccessibilityNotification.Announcement(LfE("أصبح مستواك %@", "Your level is now %@", result.recommendedLevel.rawValue)).post()
+        await DayPlanStore.shared.refresh(container)
     }
 
     private func applyCard(_ result: PlacementResult) -> some View {
@@ -656,20 +678,13 @@ struct PlacementTestView: View {
                                          : LfE("ابدأ من مستوى %@", "Start at %@", result.recommendedLevel.rawValue),
                           systemImage: applied ? "checkmark.seal.fill" : "arrow.forward.circle.fill",
                           isDisabled: applied) {
-                Task {
-                    session.selectedLevel = result.recommendedLevel
-                    await session.save()
-                    await container.progressRepository.setTestedOutLevels(below)
-                    if container.accountService.isAuthenticated {
-                        _ = await container.progressSyncService.push(showFeedback: false)
-                    }
-                    applied = true
-                    AccessibilityNotification.Announcement(LfE("أصبح مستواك %@", "Your level is now %@", result.recommendedLevel.rawValue)).post()
-                }
+                Task { await apply(result) }
             }
             .accessibilityIdentifier("placement.apply")
-            Button(LE("ارجع دون تغيير مستواي", "Go back without changing my level")) { dismiss() }
-                .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+            if !applied {
+                Button(LE("ارجع دون تغيير مستواي", "Go back without changing my level")) { dismiss() }
+                    .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+            }
         }
     }
 
@@ -695,7 +710,7 @@ struct PlacementTestView: View {
                 Text(LfE("بين الاختبارين: %@ دقيقة دراسة، و%@ من الدروس، و%@ من الكلمات الجديدة التي ثبتت.", "Between the tests: %@ minutes of study, %@ lessons and %@ new words that stuck.",
                          "\(value.minutes)", "\(value.lessons)", "\(value.newWords)"))
                 if value.after.ability <= value.before.ability {
-                    Text(LE("لم يرتفع القياس هذه المرة. أكثر ما يرفعه الكتابة من الذاكرة والكلام؛ زد حصتهما في خطتك.", "The result didn't rise this time. Writing from memory and speaking raise it most: give them more of your plan."))
+                    Text(LE("لم يرتفع القياس هذه المرة. أكثر ما يرفعه الكتابة من الذاكرة والكلام؛ فلا تتخطَّ خطواتهما في أيامك.", "The result didn't go up this time. Writing from memory and speaking raise it most, so don't skip their steps in your days."))
                 }
             }
         }

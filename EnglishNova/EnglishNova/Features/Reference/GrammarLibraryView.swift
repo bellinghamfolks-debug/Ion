@@ -30,7 +30,7 @@ struct GrammarLibraryView: View {
                 }
             }
         }
-        .navigationTitle(L("مكتبة القواعد"))
+        .navigationTitle(LE("مرجع القواعد", "Grammar reference"))
     }
 }
 

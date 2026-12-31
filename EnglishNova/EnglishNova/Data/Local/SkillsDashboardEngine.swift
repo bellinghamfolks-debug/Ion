@@ -102,6 +102,8 @@ enum SkillsDashboardEngine {
         let levels = CEFRLevel.allCases
         var reached: CEFRLevel?
         var progressInLevel = 0.0
+        let chosen = catalog?.levels.first { $0.level == selectedLevel }?.units.flatMap(\.lessons).compactMap { progress.lessons[$0.id] }.filter { $0.completedAt != nil } ?? []
+        let worksWell = chosen.count >= 5 && chosen.map(\.bestScore).reduce(0, +) / Double(chosen.count) >= 0.7
 
         // Coursework: a level counts as reached when 80% of its lessons are
         // passed with an average best score of at least 70%.
@@ -111,6 +113,11 @@ enum SkillsDashboardEngine {
             let passed = lessons.compactMap { progress.lessons[$0.id] }.filter { $0.completedAt != nil }
             let share = Double(passed.count) / Double(lessons.count)
             let average = passed.isEmpty ? 0 : passed.map(\.bestScore).reduce(0, +) / Double(passed.count)
+            // Proved in a test, or left behind by a learner who does well in a higher level.
+            if progress.testedOutLevels.contains(course.level) || (passed.isEmpty && worksWell && order(course.level) < order(selectedLevel)) {
+                reached = course.level
+                continue
+            }
             if share >= 0.8 && average >= 0.7 {
                 reached = course.level
             } else {

@@ -1,101 +1,48 @@
 import SwiftUI
 
-@MainActor
-final class LearningPathwaysViewModel: ObservableObject {
-    @Published var snapshot = UserProgressSnapshot()
-    @Published var isLoading = true
-
-    func load(container: AppContainer) async {
-        isLoading = true
-        snapshot = await container.progressRepository.snapshot()
-        isLoading = false
-    }
-}
-
+/// Why the learner studies. It changes what the days are made of; the lessons and the level stay the same.
 struct LearningPathwaysView: View {
-    @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var settings: AppSettings
-    @StateObject private var model = LearningPathwaysViewModel()
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
-                Text(L("اختر وجهتك")).font(.largeTitle.bold())
-                Text(L("المسار لا يقفل المحتوى. إنه يغيّر الأولويات ويحوّل الجلسات المسجلة إلى مراحل قابلة للقياس."))
-                    .foregroundStyle(.secondary)
-
-                ForEach(LearningPathwayCatalog.all) { pathway in
-                    pathwayCard(pathway)
+        List {
+            Section {
+                ForEach(LearningPathwayID.allCases) { goal in
+                    let selected = settings.selectedLearningPathway == goal
+                    Button { choose(goal) } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: goal.systemImage).foregroundStyle(AppTheme.brand).frame(width: 32).accessibilityHidden(true)
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(goal.titleAr).font(.headline)
+                                Text(GoalFocus.summary(goal)).font(.subheadline).foregroundStyle(.secondary)
+                            }
+                            Spacer(minLength: 0)
+                            if selected { Image(systemName: "checkmark").foregroundStyle(AppTheme.brand).accessibilityHidden(true) }
+                        }
+                        .frame(minHeight: 60)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
+                    .accessibilityIdentifier("goal.\(goal.rawValue)")
                 }
+            } footer: {
+                Text(LE("يتغير يومك من اختيارك التالي، وما أنجزته يبقى. ودروس مستواك لا تتغير بتغير الهدف.", "Your days change from here on, and what you finished stays. The lessons of your level don't change with the goal."))
             }
-            .padding(AppTheme.screenPadding)
+            if settings.selectedLearningPathway == .academicIELTS {
+                NavigationLink(LE("الوصول إلى 6.0 في IELTS", "Reach 6.0 in IELTS")) { IELTSBandSixView() }
+            }
         }
-        .screenBackground()
-        .navigationTitle(L("مسارات التعلّم"))
-        .task { await model.load(container: container) }
-        .refreshable { await model.load(container: container) }
+        .diagnosticsScreen("Goal")
+        .navigationTitle(LE("هدفك من التعلّم", "Your reason for learning"))
     }
 
-    private func pathwayCard(_ pathway: LearningPathwayDefinition) -> some View {
-        let progress = LearningPathwayCatalog.progress(for: pathway.id, snapshot: model.snapshot)
-        let selected = settings.selectedLearningPathway == pathway.id
-        return InfoCard(title: pathway.titleAr, systemImage: pathway.id.systemImage) {
-            Text(pathway.detailAr).foregroundStyle(.secondary)
-            if pathway.id == .academicIELTS {
-                Label(L("خطة يومية لا تقل عن 180 دقيقة، موزعة مع استراحات."), systemImage: "clock.badge.checkmark")
-                    .font(.subheadline.bold())
-            }
-            HStack {
-                Label(Lf("الهدف %@", "\(pathway.targetLevel.rawValue)"), systemImage: "scope")
-                Spacer()
-                Label(Lf("نحو %@ أسبوعًا", "\(pathway.estimatedWeeks)"), systemImage: "calendar")
-            }
-            .font(.caption)
-            AccessibleProgressView(
-                title: Lf("%@ من %@ مراحل", "\(progress.completedMilestones)", "\(progress.totalMilestones)"),
-                value: progress.overallProgress
-            )
-            if let current = progress.currentMilestone {
-                VStack(alignment: .leading, spacing: 5) {
-                    Text(Lf("المرحلة الحالية: %@", "\(current.titleAr)")).font(.headline)
-                    Text(current.detailAr).font(.caption).foregroundStyle(.secondary)
-                    AccessibleProgressView(title: Lf("تقدم المرحلة %@٪", "\(Int(progress.currentMilestoneProgress * 100))"), value: progress.currentMilestoneProgress)
-                }
-            } else if progress.completedMilestones == progress.totalMilestones {
-                Label(L("اكتملت مراحل المسار المسجلة"), systemImage: "checkmark.seal.fill")
-            }
-            Button(selected ? L("المسار المحدد") : L("اختيار هذا المسار")) {
-                settings.selectLearningPathway(pathway.id)
-                if pathway.id != .academicIELTS {
-                    settings.studyMode = suggestedMode(for: pathway.id)
-                }
-            }
-            .buttonStyle(.borderedProminent)
-            .disabled(selected)
-            .accessibilityHint(selected ? L("هذا هو المسار الحالي") : L("يضبط أولويات الخطة اليومية ولا يحذف تقدمك"))
-
-            if pathway.id == .academicIELTS {
-                NavigationLink { IELTSBandSixView() } label: {
-                    Label(L("فتح مركز IELTS 6.0"), systemImage: "scope")
-                }
-                .frame(minHeight: 48)
-            }
-
-            DisclosureGroup(L("مراحل المسار")) {
-                ForEach(Array(pathway.milestones.enumerated()), id: \.element.id) { index, milestone in
-                    HStack(alignment: .top) {
-                        Image(systemName: index < progress.completedMilestones ? "checkmark.circle.fill" : "circle")
-                            .accessibilityHidden(true)
-                        VStack(alignment: .leading) {
-                            Text(L(milestone.titleAr)).font(.subheadline.bold())
-                            Text(Lf("%@ جلسة، متوسط %@٪", "\(milestone.requiredSessions)", "\(Int(milestone.requiredAverageScore * 100))"))
-                                .font(.caption).foregroundStyle(.secondary)
-                        }
-                    }
-                    .accessibilityElement(children: .combine)
-                }
-            }
-        }
+    private func choose(_ goal: LearningPathwayID) {
+        guard settings.selectedLearningPathway != goal else { return }
+        settings.selectLearningPathway(goal)
+        if goal != .academicIELTS { settings.studyMode = suggestedMode(for: goal) }
+        AccessibilityNotification.Announcement(LfE("هدفك الآن: %@", "Your goal is now: %@", goal.titleAr)).post()
     }
 
     private func suggestedMode(for pathway: LearningPathwayID) -> StudyMode {

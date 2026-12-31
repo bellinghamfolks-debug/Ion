@@ -126,10 +126,10 @@ struct CourseProgress: Identifiable, Equatable {
         let waiting = stages.filter { stage in
             switch stage {
             case .waiting, .due: return true
-            case .new, .learning, .mastered: return false
+            case .new, .learning, .mastered, .recheck: return false
             }
         }.count
-        return CourseProgress(kind: kind, total: ids.count, done: stages.filter { $0 == .mastered }.count, waiting: waiting)
+        return CourseProgress(kind: kind, total: ids.count, done: stages.filter(\.isMastered).count, waiting: waiting)
     }
 
     /// One level, or every level when it is nil. Sound drills have no level and are always counted whole.

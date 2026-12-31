@@ -52,14 +52,15 @@ struct StoryLibraryView: View {
                 }
             }
         }
-        .navigationTitle(L("القصص المتدرجة"))
+        .navigationTitle(LE("القصص", "Stories"))
     }
 }
 
-private struct StoryReaderView: View {
+struct StoryReaderView: View {
     @EnvironmentObject private var container: AppContainer
     let story: GradedStory
     @State private var selectedAnswers: [String: String] = [:]
+    @State private var recorded = false
 
     var body: some View {
         ScrollView {
@@ -84,7 +85,7 @@ private struct StoryReaderView: View {
                             Text(word.example).environment(\.layoutDirection, .leftToRight)
                         }
                     }
-                    Button(L("إضافة الكلمات إلى المراجعة")) {
+                    Button(LE("أضف الكلمات إلى مراجعتي", "Add the words to my review")) {
                         Task { await container.vocabularyRepository.add(words: story.keyWords) }
                     }
                     .buttonStyle(.borderedProminent)
@@ -95,6 +96,13 @@ private struct StoryReaderView: View {
                         ForEach(question.choices, id: \.self) { choice in
                             Button {
                                 selectedAnswers[question.id] = choice
+                                guard selectedAnswers.count == story.questions.count, !recorded else { return }
+                                recorded = true
+                                let right = story.questions.filter { selectedAnswers[$0.id] == $0.answer }.count
+                                Task {
+                                    await container.progressRepository.recordStory(storyID: story.recordID, score: Double(right) / Double(max(1, story.questions.count)), endingID: "read")
+                                    await container.finishedLibrary(story.recordID, title: story.titleAr, domain: .reading, level: story.level.rawValue, score: Double(right) / Double(max(1, story.questions.count)), minutes: 3)
+                                }
                             } label: {
                                 HStack {
                                     Text(choice).environment(\.layoutDirection, .leftToRight)
@@ -120,7 +128,7 @@ private struct StoryReaderView: View {
     }
 }
 
-private struct InteractiveStoryPlayerView: View {
+struct InteractiveStoryPlayerView: View {
     @EnvironmentObject private var container: AppContainer
     let story: InteractiveStory
 
@@ -203,7 +211,7 @@ private struct InteractiveStoryPlayerView: View {
                                 .accessibilityLabel(Lf("نطق %@", "\(word.english)"))
                         }
                     }
-                    Button(L("إضافة الكلمات إلى قاموسي")) {
+                    Button(LE("أضف الكلمات إلى مراجعتي", "Add the words to my review")) {
                         Task { await container.vocabularyRepository.add(words: story.keyWords) }
                     }
                     .buttonStyle(.borderedProminent)
@@ -232,6 +240,7 @@ private struct InteractiveStoryPlayerView: View {
                 score: min(1, Double(points) / 20),
                 endingID: ending.id
             )
+            await container.finishedLibrary(story.id, title: story.titleAr, domain: .reading, level: story.level.rawValue, score: min(1, Double(points) / 20), minutes: 3)
         }
     }
 

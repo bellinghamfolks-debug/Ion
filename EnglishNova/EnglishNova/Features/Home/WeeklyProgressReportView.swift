@@ -39,8 +39,8 @@ struct WeeklyProgressReportView: View {
 
                     InfoCard(title: L("الاستمرارية"), systemImage: "calendar.badge.checkmark") {
                         AccessibleProgressView(
-                            title: Lf("%@ من %@ أيام مستهدفة", "\(report.activeDays)", "\(settings.weeklyTargetDays)"),
-                            value: min(1, Double(report.activeDays) / Double(max(1, settings.weeklyTargetDays)))
+                            title: LfE("%@ من %@ أيام اخترتها", "%@ of the %@ days you chose", "\(report.activeDays)", "\(planned)"),
+                            value: min(1, Double(report.activeDays) / Double(max(1, planned)))
                         )
                         Text(localizedNarrative(report))
                     }
@@ -60,17 +60,8 @@ struct WeeklyProgressReportView: View {
                                 .font(.title2.bold())
                         }
                     }
-                    if let focus = report.focusDomain {
-                        InfoCard(title: L("مجال مقترح للأسبوع القادم"), systemImage: "location.fill") {
-                            Label(focus.titleAr, systemImage: focus.systemImage)
-                                .font(.title2.bold())
-                        }
-                    }
-
-                    InfoCard(title: L("خطوات الأسبوع القادم"), systemImage: "list.bullet.clipboard.fill") {
-                        ForEach(Array(localizedActions(report).enumerated()), id: \.offset) { index, action in
-                            Text(verbatim: "\(index + 1). \(action)")
-                        }
+                    InfoCard(title: LE("أسبوعك القادم", "Your next week"), systemImage: "calendar") {
+                        ForEach(nextWeek(report), id: \.self) { Text($0) }
                     }
 
                     ShareLink(item: localizedShareText(report)) {
@@ -98,46 +89,20 @@ struct WeeklyProgressReportView: View {
         return LfE("من %@ إلى %@", "From %@ to %@", start, end)
     }
 
+    private var planned: Int { settings.week.days.union(settings.week.review.map { [$0] } ?? []).count }
+
     private func localizedNarrative(_ report: WeeklyLearningReport) -> String {
-        if report.activeDays >= 5 {
-            return LE(
-                "أسبوع ثابت وقوي. الاستمرارية هنا أهم من جلسة طويلة منفردة.",
-                "A strong, consistent week. Regular practice matters more than one long session."
-            )
-        }
-        if report.activeDays >= 3 {
-            return LE(
-                "الإيقاع جيد، ويحتاج يومين قصيرين إضافيين حتى تصبح اللغة عادة أسبوعية.",
-                "Your rhythm is good. Two more short days would make practice more consistent."
-            )
-        }
-        return LE(
-            "النشاط متقطع. ثلاث جلسات من عشر دقائق ستكون أكثر فائدة من انتظار يوم مثالي.",
-            "Practice was irregular. Three ten-minute sessions would be more useful than waiting for a perfect day."
-        )
+        if report.activeDays >= planned { return LE("درست كل الأيام التي اخترتها. أحسنت.", "You studied on every day you chose. Well done.") }
+        if report.activeDays * 2 >= planned { return LE("قريب من أسبوعك الذي اخترته. ما فاتك لا يتراكم.", "Close to the week you chose. What you missed doesn't pile up.") }
+        return LE("كان أسبوعًا خفيفًا. ما فاتك لا يتراكم، ويمكنك اختيار أيام أقل من الإعدادات.", "It was a light week. What you missed doesn't pile up, and you can choose fewer days in Settings.")
     }
 
-    private func localizedActions(_ report: WeeklyLearningReport) -> [String] {
-        var actions: [String] = []
-        if let focus = report.focusDomain {
-            actions.append(LfE("نفّذ جلستين في مهارة %@.", "Complete two sessions in %@.", focus.titleAr))
-        }
-        if report.dueReviewCount > 0 {
-            actions.append(LfE(
-                "راجع %@ بطاقة مستحقة على دفعتين.",
-                "Review %@ due cards in two short sets.",
-                "\(min(report.dueReviewCount, 25))"
-            ))
-        }
-        actions.append(LE(
-            "اكتب مسودة واحدة ثم أعد كتابتها بعد قراءة التقييم.",
-            "Write one draft, review the feedback, then rewrite it."
-        ))
-        actions.append(LE(
-            "نفّذ مقطعي استماع، الأول دون نص والثاني مع كشف النص في النهاية.",
-            "Complete two listening tasks: first without a transcript, then reveal it at the end of the second."
-        ))
-        return Array(actions.prefix(4))
+    /// Only what the plan does by itself, and what the coach said. No second list of homework.
+    private func nextWeek(_ report: WeeklyLearningReport) -> [String] {
+        var lines = [LE("أيامك القادمة تُبنى على هذه النتائج، ولا تحتاج إلى خطة أخرى.", "Your next days are built on these results. You don't need another plan.")]
+        if let focus = report.focusDomain { lines.append(LfE("%@ يأخذ وقتًا أكثر، لأنه أضعف ما ظهر هذا الأسبوع.", "%@ gets more time, because it was the weakest this week.", focus.titleAr)) }
+        if let next = CoachGuideStore.shared.current?.week?.next, !next.isEmpty { lines.append(next) }
+        return lines
     }
 
     private func localizedShareText(_ report: WeeklyLearningReport) -> String {
@@ -151,8 +116,7 @@ struct WeeklyProgressReportView: View {
             LfE("ثبت بعد أيام من تعلّمه: %@", "Stayed, days after learning: %@", "\(model.kept)"),
             LfE("متوسط جلسات المهارات: %@٪", "Average practice score: %@%", "\(Int(report.averagePracticeScore * 100))"),
             localizedNarrative(report),
-            LE("خطوات الأسبوع القادم:", "Next-week actions:")
-        ] + localizedActions(report).enumerated().map { "\($0.offset + 1). \($0.element)" }
+        ] + nextWeek(report)
         return lines.joined(separator: "\n")
     }
 }

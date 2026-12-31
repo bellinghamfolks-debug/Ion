@@ -5,6 +5,7 @@ struct WordEntry: TimelineEntry {
     let date: Date
     let word: DailyWord?
     let due: Int?
+    var left: Int?
 }
 
 struct WordProvider: TimelineProvider {
@@ -21,7 +22,7 @@ struct WordProvider: TimelineProvider {
 
     private func entry(_ date: Date) -> WordEntry {
         let shared = DailyWord.shared(on: date)
-        return WordEntry(date: date, word: shared?.word ?? DailyWord.today(from: DailyWord.all(), date: date), due: shared?.due)
+        return WordEntry(date: date, word: shared?.word ?? DailyWord.today(from: DailyWord.all(), date: date), due: shared?.due, left: shared?.left)
     }
 }
 
@@ -60,7 +61,9 @@ struct WordWidgetView: View {
     }
 
     @ViewBuilder private var dueText: some View {
-        if let due = entry.due { Text(due == 0 ? "لا مراجعات اليوم" : "للمراجعة: \(due)").font(.caption) }
+        if let left = entry.left {
+            Text(left == 0 ? "انتهى يومك، أحسنت" : "بقي من يومك: \(left) د").font(.caption).accessibilityLabel(left == 0 ? "انتهى يومك، أحسنت" : "بقي من يومك \(left) دقيقة")
+        } else if let due = entry.due { Text(due == 0 ? "لا مراجعات اليوم" : "للمراجعة: \(due)").font(.caption) }
     }
 
     /// Marked as English, so VoiceOver reads it with an English voice.
@@ -76,7 +79,7 @@ struct EnglishNovaWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "EnglishNovaWord", provider: WordProvider()) { WordWidgetView(entry: $0) }
             .configurationDisplayName("كلمة اليوم")
-            .description("كلمة جديدة كل يوم، وعدد المراجعات المستحقة.")
+            .description("كلمة جديدة كل يوم، وما بقي من يومك.")
             .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryInline])
     }
 }

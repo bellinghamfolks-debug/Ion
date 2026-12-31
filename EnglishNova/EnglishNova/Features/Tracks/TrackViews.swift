@@ -14,7 +14,7 @@ struct FoundationTrackView: View {
             }
         }
         .diagnosticsScreen("Foundation")
-        .navigationTitle(LE("الحروف والأصوات", "Letters and sounds"))
+        .navigationTitle(LE("الحروف والأصوات والتهجئة", "Letters, sounds and spelling"))
         .task {
             lessons = await LibraryStore.shared.foundation()
             finished = await container.finishedLibraryIDs()
@@ -94,7 +94,7 @@ struct PhraseSetsView: View {
             }
         }
         .diagnosticsScreen("Phrases")
-        .navigationTitle(LE("تعابير وعبارات", "Expressions"))
+        .navigationTitle(LE("تعابير وعبارات جاهزة", "Expressions and ready phrases"))
         .task {
             sets = await LibraryStore.shared.phrases()
             finished = await container.finishedLibraryIDs()
@@ -166,7 +166,7 @@ struct ContrastView: View {
             }
         }
         .diagnosticsScreen("Contrast")
-        .navigationTitle(LE("بين العربية والإنجليزية", "Arabic and English"))
+        .navigationTitle(LE("قواعد بالمقارنة مع العربية", "Grammar compared with Arabic"))
         .task {
             lessons = await LibraryStore.shared.contrast()
             finished = await container.finishedLibraryIDs()
@@ -233,7 +233,7 @@ struct ExtraWordsView: View {
             }
         }
         .diagnosticsScreen("ExtraWords")
-        .navigationTitle(LE("المفردات الأكثر استخدامًا", "Most-used words"))
+        .navigationTitle(LE("الكلمات الأكثر استخدامًا", "Most-used words"))
         .task {
             if !loaded {
                 loaded = true
@@ -330,7 +330,7 @@ struct STEPFormsView: View {
             }
         }
         .diagnosticsScreen("STEP")
-        .navigationTitle(LE("نماذج STEP", "STEP tests"))
+        .navigationTitle(LE("نماذج STEP كاملة", "Full STEP tests"))
         .task {
             forms = await LibraryStore.shared.stepForms()
             history = await container.progressRepository.snapshot().practiceSessions

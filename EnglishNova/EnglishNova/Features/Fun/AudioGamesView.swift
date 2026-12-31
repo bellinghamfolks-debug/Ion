@@ -42,6 +42,14 @@ struct AudioGamesView: View {
 }
 
 enum GameKind: String, CaseIterable, Identifiable {
+    /// The daily challenge first; once it is done, another game each day.
+    static func today(_ defaults: UserDefaults = .standard) -> GameKind {
+        let day = AudioGameView.today
+        guard defaults.string(forKey: "games.dailyChallengeDay") == day else { return .daily }
+        let others = allCases.filter { $0 != .daily }
+        return others[(Calendar.current.ordinality(of: .day, in: .era, for: .now) ?? 0) % others.count]
+    }
+
     case daily, catcher, bomb, accent, pairs, memory, quizShow
     var id: String { rawValue }
 
@@ -224,6 +232,7 @@ struct AudioGameView: View {
     @State private var index = 0
     @State private var score = 0
     @State private var combo = 0
+    @State private var right = 0
     @State private var picked: [String] = []
     @State private var answered = false
     @State private var remaining: Double = 0
@@ -350,7 +359,7 @@ struct AudioGameView: View {
             ? Self.daySeed(Self.today)
             : UInt64.random(in: 1...UInt64.max)
         rounds = GameFactory.rounds(for: kind, words: words, seed: seed)
-        index = 0; score = 0; combo = 0; finished = false; lifelineUsed = false; reward = nil
+        index = 0; score = 0; right = 0; combo = 0; finished = false; lifelineUsed = false; reward = nil
         resetRound()
     }
 
@@ -403,6 +412,7 @@ struct AudioGameView: View {
         answered = true
         timer?.invalidate()
         if correct {
+            right += 1
             combo += 1
             let bonus = round.seconds > 0 ? Int(max(0, remaining) * 2) : 0
             score += 10 + bonus + (combo >= 3 ? 5 : 0)
@@ -439,7 +449,11 @@ struct AudioGameView: View {
             index += 1
         } else {
             finished = true
-            Task { await session.award(points: score / 2) }
+            let result = Double(right) / Double(max(1, rounds.count)), name = kind.title, domain: AdvancedSkillDomain = [.bomb, .quizShow].contains(kind) ? .vocabulary : .listening
+            Task {
+                await session.award(points: score / 2)
+                await container.practiced("games", title: name, domain: domain, score: result, minutes: 3)
+            }
             if kind == .daily && dailyDay != Self.today {
                 dailyDay = Self.today
                 let bonus = max(20, score)

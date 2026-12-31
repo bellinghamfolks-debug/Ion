@@ -30,7 +30,7 @@ struct ShadowingCoachView: View {
             }
         }
         .screenBackground()
-        .navigationTitle(LE("مدرّب النطق", "Pronunciation coach"))
+        .navigationTitle(LE("قلّد النطق", "Imitate the pronunciation"))
         .navigationBarTitleDisplayMode(.inline)
         .task { await load() }
         .onDisappear {
@@ -238,7 +238,7 @@ struct ShadowingCoachView: View {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
                     category: L("النطق"),
-                    source: LE("مدرّب النطق", "Pronunciation coach"),
+                    source: LE("قلّد النطق", "Imitate the pronunciation"),
                     prompt: word.expected,
                     learnerAnswer: word.recognized ?? "",
                     correction: word.expected,
@@ -265,13 +265,14 @@ struct ShadowingCoachView: View {
                     id: "shadowing-\(UUID().uuidString)",
                     domain: .speaking,
                     sourceID: "shadowing",
-                    titleAr: LE("مدرّب النطق", "Pronunciation coach"),
+                    titleAr: LE("قلّد النطق", "Imitate the pronunciation"),
                     level: session.selectedLevel,
                     score: average,
                     minutes: max(1, reports.count / 2),
                     createdAt: .now,
                     details: sentences
                 ))
+                await container.didPractise("shadowing")
             }
         }
     }
@@ -330,10 +331,11 @@ enum ShadowingSentencePicker {
         for lesson in completed + current {
             let candidates = lesson.exercises.filter { $0.type == .arrangeWords || $0.type == .speak || $0.type == .translation }
                 .map(\.answer) + lesson.vocabulary.map(\.example)
-            for sentence in candidates {
+            // The same sentence is kept in several exercises, and only some of them have its full stop.
+            for sentence in candidates.filter({ ".?!".contains($0.last ?? " ") }) + candidates.filter({ !".?!".contains($0.last ?? " ") }) {
                 let clean = sentence.trimmingCharacters(in: .whitespacesAndNewlines)
                 let count = clean.split(separator: " ").count
-                let lower = clean.lowercased()
+                let lower = clean.lowercased().trimmingCharacters(in: CharacterSet(charactersIn: ".?! "))
                 guard (3...14).contains(count),
                       !lower.contains("key word"), !lower.contains("today’s"), !lower.contains("today's"),
                       clean.range(of: #"[؀-ۿ]"#, options: .regularExpression) == nil,

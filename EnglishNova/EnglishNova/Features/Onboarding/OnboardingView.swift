@@ -163,7 +163,7 @@ struct OnboardingView: View {
             if reminderOn {
                 DatePicker(LE("وقت التذكير", "Reminder time"), selection: $reminderTime, displayedComponents: .hourAndMinute).padding(.horizontal)
             }
-            Text(L("لا تحتاج إلى حساب لاستخدام الدروس المحلية. إذا أنشأت حسابًا لاحقًا، يمكنك مزامنة تقدّمك واستخدام الميزات المتصلة بالإنترنت."))
+            Text(LE("لا تحتاج إلى حساب لتبدأ. وإذا أنشأت حسابًا لاحقًا حُفظ تقدّمك، وصار لك مدرّب يقرأ نتائجك ويوجّه أيامك.", "You don't need an account to begin. If you create one later, your progress is saved and you get a coach who reads your results and guides your days."))
                 .font(.footnote)
                 .foregroundStyle(.secondary)
         }

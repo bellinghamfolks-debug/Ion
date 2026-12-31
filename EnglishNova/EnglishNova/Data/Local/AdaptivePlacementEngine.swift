@@ -23,13 +23,16 @@ struct AdaptivePlacementEngine {
     private var rng: PlacementRandom
     private let priorMean: Double
     let startingLevel: CEFRLevel
+    /// Questions of the last tests. Asked again only when nothing else measures as well: a remembered answer is not a higher level.
+    private let seen: Set<String>
 
     static let guessing = 0.25
     static let scale = 1.7
     private static let grid: [Double] = stride(from: -1.0, through: 6.0, by: 0.05).map { $0 }
     private static let priorSD = 1.25
 
-    init(questions: [PlacementQuestion], startingLevel: CEFRLevel = .a1, seed: UInt64? = nil) {
+    init(questions: [PlacementQuestion], startingLevel: CEFRLevel = .a1, seed: UInt64? = nil, seen: Set<String> = []) {
+        self.seen = seen
         self.questions = questions
         self.startingLevel = startingLevel
         self.priorMean = Double(Self.index(of: startingLevel))
@@ -63,7 +66,10 @@ struct AdaptivePlacementEngine {
         let present = Set(available.map(\.skill))
         let lowest = LanguageSkill.allCases.filter { present.contains($0) }.map { skillCounts[$0, default: 0] }.min() ?? 0
         let balanced = available.filter { skillCounts[$0.skill, default: 0] <= lowest }
-        let pool = balanced.isEmpty ? available : balanced
+        let all = balanced.isEmpty ? available : balanced, fresh = all.filter { !seen.contains($0.id) }
+        // Near the learner's level there must still be a choice.
+        let near = fresh.filter { abs($0.difficulty - ability) < 1.2 }.count
+        let pool = near >= 4 ? fresh : all
 
         // Most informative items at the current estimate; pick one of the best few.
         let ranked = pool.map { ($0, Self.information($0, at: ability)) }.sorted { $0.1 > $1.1 }
@@ -207,5 +213,17 @@ struct PlacementRandom {
         z = (z ^ (z >> 30)) &* 0xBF58_476D_1CE4_E5B9
         z = (z ^ (z >> 27)) &* 0x94D0_49BB_1331_11EB
         return z ^ (z >> 31)
+    }
+}
+
+/// Which questions the learner has already been asked in level tests, the newest last.
+enum PlacementSeen {
+    static let key = "placement.seen", most = 120
+
+    static func all(_ defaults: UserDefaults = .standard) -> Set<String> { Set(defaults.stringArray(forKey: key) ?? []) }
+
+    static func add(_ ids: [String], _ defaults: UserDefaults = .standard) {
+        let old = (defaults.stringArray(forKey: key) ?? []).filter { !ids.contains($0) }
+        defaults.set(Array((old + ids).suffix(most)), forKey: key)
     }
 }

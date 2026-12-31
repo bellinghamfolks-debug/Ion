@@ -57,7 +57,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         step("5d Audio lesson") { audioLesson() }
         step("5e Friend group") { group() }
         paidStep("5f Today's news") { news() }
-        paidStep("6 Coach analysis") { coachAnalysis() }
+        step("6 The coach's page") { coachAnalysis() }
         paidStep("7 Live tutor call") { liveCall() }
         paidStep("8 Daily episode") { dailyEpisode() }
         paidStep("9 Interactive story") { story() }
@@ -437,13 +437,11 @@ final class EnglishNovaFeatureTests: XCTestCase {
         backToRoot()
     }
 
+    /// The coach's page, whether or not it has read anything yet.
     private func coachAnalysis() {
         open("talk", "coach")
-        let done = waitUntil(timeout: 90) {
-            self.text("أين أنت الآن").exists || self.text("تعذّر التحليل الآن").exists
-        }
-        check(done && text("أين أنت الآن").exists, "coach analysis written")
-        shot("coach-analysis")
+        check(app.descendants(matching: .any).matching(identifier: "coach.text").firstMatch.waitForExistence(timeout: 15), "a place to tell the coach something")
+        shot("coach")
         backToRoot()
     }
 

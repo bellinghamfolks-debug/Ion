@@ -101,7 +101,7 @@ struct WritingLessonView: View {
             if open.isEmpty { Text(LE("تحقق كل ما في القائمة. اقرأ نصك بصوت عالٍ مرة، ثم عدّل ما يتعثر فيه لسانك.", "Everything on the list is done. Read your text aloud once, then change whatever you stumble on.")) }
             else { Text(LE("عدّل المسودة حتى يتحقق ما بقي:", "Edit the draft until these are done too:")); ForEach(open, id: \.self) { SpokenEnglish($0) } }
             NavigationLink { WritingCoachView(startText: draft, startTask: lesson.task) } label: {
-                Label(LE("اطلب تصحيح المدرّب (اختياري)", "Ask the coach to correct it (optional)"), systemImage: "checkmark.bubble.fill").frame(maxWidth: .infinity, minHeight: 48)
+                Label(LE("اطلب تصحيح النص (اختياري)", "Ask for a correction (optional)"), systemImage: "checkmark.bubble.fill").frame(maxWidth: .infinity, minHeight: 48)
             }
             .buttonStyle(.bordered)
         }

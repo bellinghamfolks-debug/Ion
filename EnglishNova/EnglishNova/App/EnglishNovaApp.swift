@@ -5,6 +5,9 @@ struct EnglishNovaApp: App {
     @StateObject private var container = AppContainer.live()
 
     init() {
+        #if DEBUG
+        GuideShots.setUp()
+        #endif
         DiagnosticsCenter.shared.start()
     }
 
@@ -20,8 +23,18 @@ struct EnglishNovaApp: App {
                 .environmentObject(container.reminderService)
                 .environmentObject(container.accountService)
                 .environmentObject(container.progressSyncService)
-                .environment(\.layoutDirection, container.settings.interfaceLanguage == .arabic ? .rightToLeft : .leftToRight)
-                .environment(\.locale, Locale(identifier: container.settings.interfaceLanguage == .arabic ? "ar" : "en"))
+                .modifier(LanguageDirection(settings: container.settings))
         }
+    }
+}
+
+/// Watches the language itself: the container does not announce changes inside the settings.
+private struct LanguageDirection: ViewModifier {
+    @ObservedObject var settings: AppSettings
+
+    func body(content: Content) -> some View {
+        content
+            .environment(\.layoutDirection, settings.interfaceLanguage == .arabic ? .rightToLeft : .leftToRight)
+            .environment(\.locale, Locale(identifier: settings.interfaceLanguage.rawValue))
     }
 }

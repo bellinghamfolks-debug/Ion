@@ -182,16 +182,34 @@ enum WritingCheck {
 enum DelayedMastery {
     static let wait: TimeInterval = 3 * 86_400
     static let passMark = 0.7
+    /// After the second check the same thing is asked again after two weeks, six weeks, four months, then twice a year: sooner for a learner
+    /// whose own results show that they forget faster, later for one who forgets more slowly.
+    static let repeats: [Double] = [14, 45, 120, 180]
 
-    enum Stage: Equatable { case new, learning, waiting(Date), due, mastered }
+    enum Stage: Equatable {
+        case new, learning, waiting(Date), due, mastered
+        /// Mastered some time ago: time to see whether it is still there.
+        case recheck
+
+        var isMastered: Bool { self == .mastered || self == .recheck }
+        /// A result now is a check, not a first lesson.
+        var isAsked: Bool { self == .due || self == .recheck }
+    }
 
     static func laterID(_ id: String) -> String { "later:" + id }
+    /// A surprise question about it went wrong.
+    static func slipID(_ id: String) -> String { "slip:" + id }
 
-    static func stage(_ id: String, in states: [String: KnowledgeState], now: Date = .now) -> Stage {
+    static func stage(_ id: String, in states: [String: KnowledgeState], now: Date = .now, factor: Double = Forgetting.current()) -> Stage {
         let later = states[laterID(id)]
-        if (later?.successes ?? 0) > 0 { return .mastered }
+        if let later, later.kept > 0, let last = later.lastReviewedAt {
+            if let slip = states[slipID(id)]?.lastReviewedAt, slip > last { return .recheck }
+            return now.timeIntervalSince(last) >= repeats[min(later.kept, repeats.count) - 1] * factor * 86_400 ? .recheck : .mastered
+        }
         guard let first = states[id] else { return .new }
         guard first.successes > 0, let studied = first.lastReviewedAt else { return .learning }
+        // Forgotten twice in a row since it was studied: a third check would only say the same. It is taught again.
+        if let later, (later.failures ?? 0) >= 2, let last = later.lastReviewedAt, last > studied { return .learning }
         // After a failed check: another try tomorrow.
         let ready = max(studied.addingTimeInterval(wait), later?.lastReviewedAt?.addingTimeInterval(86_400) ?? .distantPast)
         return now >= ready ? .due : .waiting(ready)
@@ -206,6 +224,7 @@ enum DelayedMastery {
             return days == 1 ? LE("اختبار التثبيت غدًا", "Check again tomorrow") : LfE("اختبار التثبيت بعد %@ أيام", "Check again in %@ days", "\(days)")
         case .due: return LE("حان اختبار التثبيت", "Ready for its second check")
         case .mastered: return LE("متقَن", "Mastered")
+        case .recheck: return LE("متقَن، وحان التأكد من بقائه", "Mastered, and time to see that it stayed")
         }
     }
 }

@@ -174,7 +174,14 @@ enum ArabicInterfaceCopy {
         for (bad, good) in phraseReplacements {
             text = text.replacingOccurrences(of: bad, with: good)
         }
-        return text.trimmingCharacters(in: .whitespacesAndNewlines)
+        return anchored(text.trimmingCharacters(in: .whitespacesAndNewlines))
+    }
+
+    /// An Arabic line that begins with an English word ("STEP والمقابلات") is laid out from the left unless it says otherwise.
+    static func anchored(_ text: String) -> String {
+        guard let first = text.unicodeScalars.first(where: \.properties.isAlphabetic), first.isASCII,
+              text.unicodeScalars.contains(where: { (0x0621...0x064A).contains($0.value) }) else { return text }
+        return "\u{200F}" + text
     }
 }
 
@@ -186,12 +193,9 @@ private enum EnglishInterfaceCopy {
         "الصوت والمحادثة": "Speech and conversation", "المدرّب والذكاء الاصطناعي": "Tutor and AI",
         "التذكيرات": "Reminders", "البيانات والمزامنة": "Data and sync",
         "الخصوصية والمعلومات": "Privacy and information", "المساعدة والتواصل": "Help and contact",
-        "شروط الاستخدام": "Terms of Use", "الخصوصية": "Privacy", "البيانات التي نستخدمها": "Data we use",
-        "كيف نستخدم الذكاء الاصطناعي": "How we use AI", "بيانات تبقى على جهازك": "Data that stays on your device",
-        "حذف الحساب والبيانات": "Account and data deletion", "التعلّم وليس ضمانًا للنتيجة": "Learning, not a guaranteed result",
-        "الاستخدام المقبول": "Acceptable use", "توفر الخدمة": "Service availability", "حسابك": "Your account",
-        "المحتوى والحقوق": "Content and rights", "التغييرات": "Changes", "تواصل معنا": "Contact us",
-        "آخر تحديث: 12 أغسطس 2026": "Last updated: August 12, 2026", "اقتراح المدرب": "Tutor suggestion",
+        "الخصوصية": "Privacy", "أضعف مهارة الآن": "Weakest skill now",
+        "كل الدروس التي أنهيتها حتى الآن.": "All the lessons you have finished so far.",
+        "اقتراح المدرب": "Tutor suggestion",
         "تدريب النطق": "Pronunciation practice", "تدريب الاستماع": "Listening practice",
         "تدريب المحادثة": "Conversation practice", "بناء الجمل": "Sentence building",
         "تمارين مخصصة": "Personalized exercises", "تدريب الكتابة": "Writing practice",
@@ -199,12 +203,6 @@ private enum EnglishInterfaceCopy {
         "تدريب المهارات": "Skills practice", "الخطوة التالية": "Next step", "راجع الإجابة": "Review the answer",
         "نتيجتك": "Your result", "مراجعة ذكية قصيرة لتثبيت الذاكرة": "A short spaced-review session to strengthen retention",
         "جارٍ إعداد خطة اليوم": "Preparing today's plan", "جارٍ إعداد التقرير": "Preparing your report",
-        "أسبوع ثابت وقوي. الاستمرارية هنا أهم من جلسة طويلة منفردة.": "A strong, consistent week. Regular practice matters more than one long session.",
-        "الإيقاع جيد، ويحتاج يومين قصيرين إضافيين حتى تصبح اللغة عادة أسبوعية.": "Your rhythm is good. Two more short days would make practice more consistent.",
-        "النشاط متقطع. ثلاث جلسات من عشر دقائق ستكون أكثر فائدة من انتظار يوم مثالي.": "Practice was irregular. Three ten-minute sessions would be more useful than waiting for a perfect day.",
-        "اكتب مسودة واحدة ثم أعد كتابتها بعد قراءة التقييم.": "Write one draft, review the feedback, then rewrite it.",
-        "نفّذ مقطعي استماع، الأول دون نص والثاني مع كشف النص في النهاية.": "Complete two listening tasks: first without a transcript, then reveal it at the end of the second.",
-        "حافظ على أربع جلسات قصيرة موزعة بدل جلسة واحدة ثقيلة.": "Aim for four short sessions across the week instead of one heavy session."
     ]
 
     static func dynamic(_ source: String) -> String? {
@@ -226,8 +224,8 @@ private enum EnglishInterfaceCopy {
         if let captures = match(source, pattern: #"^(\d+) دقيقة$"#) {
             return "\(captures[0]) min"
         }
-        if let captures = match(source, pattern: #"^دقتها الحالية (\d+)٪، لذا تستحق نشاطًا إضافيًا قصيرًا\.$"#) {
-            return "Current accuracy is \(captures[0])%, so a short extra activity is recommended."
+        if let captures = match(source, pattern: #"^دقتها الحالية (\d+)٪، وأيامك تعطيها وقتًا أكثر\.$"#) {
+            return "Current accuracy is \(captures[0])%. Your days give it more time."
         }
         return nil
     }
@@ -255,7 +253,7 @@ func Lf(_ arabicTemplate: String, _ args: String...) -> String {
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
+    return Localizer.shared.isEnglish ? result : ArabicInterfaceCopy.anchored(ArabicCount.agree(result))
 }
 
 func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...) -> String {
@@ -264,7 +262,7 @@ func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...)
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
+    return Localizer.shared.isEnglish ? result : ArabicInterfaceCopy.anchored(ArabicCount.agree(result))
 }
 
 /// Arabic changes the counted noun with its number: ٣ أيام، ١١ يومًا، يوم واحد. Templates hold one form; this puts the right one.

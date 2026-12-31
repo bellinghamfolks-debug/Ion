@@ -5,6 +5,10 @@ struct StepReason: Codable, Hashable {
     enum Kind: String, Codable {
         case due, nextLesson, firstHalf, secondHalf, target, mistakes, check, lessonReview
         case weakest, rested, untried, balance, returning, words, daily, recall, tutor, light, added, chosen, exam
+        /// The way through the course, and what the learner's coach decided (`detail` is the coach's own sentence).
+        case challenge, project, levelTest, measure, coach, stepTest
+        /// Asked again long after it was mastered, a look at the rule under a mistake, that rule when it is missing, old things without warning, a lighter end of a hard day.
+        case recheck, probe, root, surprise, eased
     }
     var kind: Kind
     var count = 0
@@ -39,6 +43,20 @@ struct StepReason: Codable, Hashable {
         case .added: return LfE("إضافة طلبتها. اخترنا لها %@.", "The extra step you asked for. We chose %@.", skill)
         case .chosen: return LE("اخترناها بدل الخطوة التي غيّرتها، وللمهارة نفسها.", "Chosen in place of the step you changed, for the same skill.")
         case .exam: return LE("من خطة IELTS اليومية.", "From the daily IELTS plan.")
+        case .challenge:
+            return LfE("نتائجك ممتازة. إن أجبت عن 90 بالمئة تجاوزت دروس هذه الوحدة، وعددها %@.", "Your results are excellent. Get 90 percent right and you skip this unit's lessons: %@ of them.", number)
+        case .project:
+            return LfE("أنهيت دروس مستواك. بقي من مشروعه %@، ونكتفي بواحدة في اليوم.", "You finished your level's lessons. What is left of its project: %@. One a day is enough.",
+                       LE(ArabicCount.phrase(count, one: "مهمة", two: "مهمتان", few: "مهام", many: "مهمة"), count == 1 ? "1 task" : "\(count) tasks"))
+        case .levelTest: return LfE("أنهيت دروس %@. هذا الاختبار يقرر انتقالك إلى المستوى التالي.", "You finished the lessons of %@. This test decides whether you move up.", detail)
+        case .measure: return LfE("مرّ %@ يومًا على آخر قياس لمستواك. نقيس من جديد لتعرف ما تغيّر، ولتبقى أيامك مناسبة لك.", "It has been %@ days since your level was measured. We measure again so you hear what changed and your days still suit you.", number)
+        case .coach: return detail
+        case .recheck: return LE("أتقنت هذا قبل مدة. نتأكد أنه ما زال عندك، وإن نسيته أعدناه إلى أيامك.", "You mastered this a while ago. We make sure it is still there, and bring it back if it isn't.")
+        case .probe: return LfE("يتكرر خطؤك في %@. قبل علاجه نتأكد من القاعدة التي يقوم عليها.", "You keep slipping on %@. Before treating it, we check the rule it stands on.", TargetTopic(rawValue: detail)?.title ?? LE("قاعدة أعلى", "a higher rule"))
+        case .root: return LE("وجدنا السبب: هذه القاعدة هي الأساس، ولم تثبت عندك. نبدأ بها.", "We found the cause: this rule is the base, and it isn't firm yet. We start with it.")
+        case .surprise: return LE("أسئلة مفاجئة عن أشياء قديمة، لنعرف ما بقي منها حقًا.", "Questions without warning on old things, to see what really stayed.")
+        case .eased: return LE("خففنا ما بقي من يومك، لأن آخر نتيجتين تقولان إنك تعبت.", "We made the rest of your day lighter, because the last two results say you are tired.")
+        case .stepTest: return LE("نموذج كامل كل ثلاثة أسابيع يخبرك أين وصلت في STEP.", "A full test every three weeks tells you how far you are in STEP.")
         }
     }
 }
@@ -93,6 +111,10 @@ struct DayPlan: Codable, Equatable {
     var feedback: DayFeedback?
     /// Study on a day off, because the learner asked for it.
     var asked = false
+    /// The coach's advice it was made with.
+    var coach: String?
+    /// Made lighter in the middle, after two weak results. Once a day.
+    var eased: Bool?
     var updatedAt = Date.now
 
     var isExam: Bool { steps.contains { $0.item.kind == .exam } }
@@ -128,6 +150,7 @@ struct DayPlan: Codable, Equatable {
         result.rested = rested.union(other.rested)
         result.rejected = rejected.union(other.rejected)
         result.feedback = result.feedback ?? feedback ?? other.feedback
+        result.eased = eased == true || other.eased == true ? true : nil
         result.updatedAt = max(updatedAt, other.updatedAt)
         return result
     }
@@ -148,6 +171,60 @@ struct PlanMemory: Codable, Equatable {
 
     static let kept = 60
     private(set) var days: [Day] = []
+    /// Levels finished and left behind. The learner is moved out of each of them once.
+    private(set) var moved: [String]?
+    /// The learner's own speed: 1.2 is a fifth slower than the app expects.
+    private(set) var pace: [String: Double]?
+    /// Days on which each kind of step was skipped or changed for another.
+    private(set) var refused: [String: [String]]?
+
+    /// A step was finished after so many minutes. A screen left open for an hour says nothing about speed.
+    mutating func timed(_ kind: StudyItem.Kind, planned: Int, actual: Double) {
+        let ratio = actual / Double(max(1, planned))
+        guard ratio > 0.2, ratio < 3 else { return }
+        var values = pace ?? [:]
+        values[kind.rawValue] = min(1.7, max(0.6, (values[kind.rawValue] ?? 1) * 0.7 + ratio * 0.3))
+        pace = values
+    }
+
+    func paced(_ item: StudyItem) -> StudyItem {
+        // Tests and reviews are measured by their own clock.
+        guard ![.review, .levelTest, .stepForm, .exam, .say].contains(item.kind), let value = pace?[item.kind.rawValue], abs(value - 1) >= 0.1 else { return item }
+        var item = item
+        item.minutes = max(2, Int((Double(item.minutes) * value).rounded()))
+        return item
+    }
+
+    mutating func refuse(_ kind: StudyItem.Kind, on day: String) {
+        var values = refused ?? [:]
+        values[kind.rawValue] = Array(((values[kind.rawValue] ?? []) + [day]).suffix(6))
+        refused = values
+    }
+
+    /// Kinds put away twice in two weeks come later than others; three times, and they rest for a week.
+    func tiredOf(_ now: Date) -> (later: Set<String>, resting: Set<String>) {
+        var later = Set<String>(), resting = Set<String>()
+        for (kind, days) in refused ?? [:] {
+            let ages = days.compactMap { DayPlanStore.date(of: $0) }.map { now.timeIntervalSince($0) / 86_400 }.filter { $0 < 15 }
+            if ages.count >= 2 { later.insert(kind) }
+            if ages.count >= 3, (ages.min() ?? 99) < 7 { resting.insert(kind) }
+        }
+        return (later, resting)
+    }
+
+    /// After a week or more away, the days grow back: half, three quarters, nearly whole, whole.
+    func share(on now: Date) -> Double {
+        let today = DayPlanStore.dayKey(now), past = days.filter { $0.day < today && $0.done > 0 }
+        guard let index = past.lastIndex(where: { $0.kind == .comeback }), index > 0, let back = DayPlanStore.date(of: past[index].day),
+              let before = DayPlanStore.date(of: past[index - 1].day), back.timeIntervalSince(before) >= 7 * 86_400 else { return 1 }
+        switch past.count - index {
+        case 1: return 0.75
+        case 2: return 0.9
+        default: return 1
+        }
+    }
+
+    mutating func move(from level: String) { moved = Array(Set(moved ?? []).union([level])).sorted() }
 
     mutating func record(_ day: Day) {
         days.removeAll { $0.day == day.day }
@@ -183,6 +260,13 @@ struct PlanMemory: Codable, Equatable {
         for day in other.days {
             let mine = days.first { $0.day == day.day }
             if mine == nil || (mine?.done ?? 0) < day.done { result.record(day) }
+        }
+        for level in other.moved ?? [] { result.move(from: level) }
+        result.pace = (other.pace ?? [:]).merging(pace ?? [:]) { _, mine in mine }
+        if result.pace?.isEmpty == true { result.pace = nil }
+        for (kind, days) in other.refused ?? [:] {
+            let all = Set(result.refused?[kind] ?? []).union(days).sorted().suffix(6)
+            result.refused = (result.refused ?? [:]).merging([kind: Array(all)]) { _, new in new }
         }
         return result
     }

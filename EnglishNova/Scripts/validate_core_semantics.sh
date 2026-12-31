@@ -9,6 +9,7 @@ import Foundation
 
 // The semantic harness compiles the domain without the app bundle/localizer.
 func L(_ source: String) -> String { source }
+func LE(_ arabic: String, _ english: String) -> String { arabic }
 
 @main
 struct SemanticValidation {
@@ -212,6 +213,7 @@ swiftc -parse-as-library -o "$TMP/validate" \
   EnglishNova/Domain/Protocols/Repositories.swift \
   EnglishNova/Core/Persistence/FileStore.swift \
   EnglishNova/Core/Persistence/ContentFiles.swift \
+  EnglishNova/Data/Local/Estimation.swift \
   EnglishNova/Data/Local/MasteryEngine.swift \
   EnglishNova/Data/Local/LessonReviewEngine.swift \
   EnglishNova/Data/Local/AdvancedSkillsLibrary.swift \

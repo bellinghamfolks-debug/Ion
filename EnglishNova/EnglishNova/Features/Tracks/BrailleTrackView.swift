@@ -58,7 +58,7 @@ struct BrailleTrackView: View {
             Section(LE("كلمات برمز واحد", "Words in one cell")) { ForEach(Self.words) { row($0) } }
         }
         .diagnosticsScreen("Braille")
-        .navigationTitle(LE("برايل الإنجليزية", "English braille"))
+        .navigationTitle(LE("القراءة بنقاط برايل الإنجليزية", "English braille"))
         .onAppear { if question == nil { next() } }
     }
 

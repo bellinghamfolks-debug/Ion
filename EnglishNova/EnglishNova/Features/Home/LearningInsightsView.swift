@@ -30,9 +30,9 @@ struct LearningInsightsView: View {
                         .foregroundStyle(.secondary)
 
                     NavigationLink {
-                        CoachAnalysisView()
+                        CoachFileView()
                     } label: {
-                        Label(LE("اقرأ تحليل مدرّبك الشخصي وخطتك للأسبوع", "Read your coach's analysis and your plan for the week"),
+                        Label(LE("ماذا يقول مدرّبك عن نتائجك؟", "What does your coach say about your results?"),
                               systemImage: "sparkles")
                             .font(.headline)
                             .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight, alignment: .leading)
@@ -68,8 +68,8 @@ struct LearningInsightsView: View {
                     if let focus = insights.focusSkill {
                         InfoCard(title: L("مهارة تستحق تدريبًا إضافيًا"), systemImage: "location.fill") {
                             Text(L(focus.skill.titleAr)).font(.title2.bold())
-                            Text(L("اختر تدريبًا قصيرًا لهذه المهارة، ثم عد إلى خطتك الأساسية."))
-                            NavigationLink(L("فتح مركز التدريب")) { PracticeView() }
+                            Text(LE("أيامك تعطيها وقتًا أكثر حتى تتحسن. ويمكنك التدرب عليها الآن أيضًا.", "Your days give it more time until it improves. You can also practise it now."))
+                            NavigationLink(LE("افتح «تدرّب»", "Open Practice")) { PracticeView() }
                         }
                     }
                 }

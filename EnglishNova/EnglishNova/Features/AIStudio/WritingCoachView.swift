@@ -26,8 +26,8 @@ struct WritingCoachView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
-                InfoCard(title: L("تدريب الكتابة"), systemImage: "pencil.and.scribble") {
-                    Text(L("اكتب جملة أو فقرة بالإنجليزية. سيقترح المدرّب تصحيحات مناسبة لمستواك، ويشرح أهم ما يحتاج إلى مراجعة."))
+                InfoCard(title: LE("صحّح ما كتبته", "Correct what I wrote"), systemImage: "pencil.and.scribble") {
+                    Text(LE("اكتب جملة أو فقرة بالإنجليزية. يصححها المصحّح بما يناسب مستواك، ويشرح أهم ما يحتاج إلى مراجعة.", "Write a sentence or a paragraph in English. It is corrected for your level, with an explanation of what matters most."))
                         .font(.footnote)
                         .foregroundStyle(.secondary)
 
@@ -48,7 +48,7 @@ struct WritingCoachView: View {
                         .environment(\.layoutDirection, .leftToRight)
 
                     if previousDraft != nil {
-                        Label(LE("تكتب الآن نسخة محسّنة. سيقارن المدرّب بينها وبين المسودة السابقة.",
+                        Label(LE("تكتب الآن نسخة محسّنة. سيقارنها المصحّح بالمسودة السابقة.",
                                  "You are writing an improved version. The coach will compare it with your previous draft."),
                               systemImage: "arrow.triangle.2.circlepath")
                             .font(.footnote.weight(.semibold))
@@ -118,7 +118,7 @@ struct WritingCoachView: View {
                             .textSelection(.enabled)
                     }
 
-                    InfoCard(title: L("ملاحظات المدرّب"), systemImage: "brain.head.profile", tint: AppTheme.warning) {
+                    InfoCard(title: LE("ملاحظات المصحّح", "Notes on your writing"), systemImage: "brain.head.profile", tint: AppTheme.warning) {
                         Text(result.feedbackAr)
                         if !result.strengthsAr.isEmpty {
                             Divider()
@@ -194,7 +194,7 @@ struct WritingCoachView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle(L("تدريب الكتابة"))
+        .navigationTitle(LE("صحّح ما كتبته", "Correct what I wrote"))
         .navigationBarTitleDisplayMode(.inline)
     }
 
@@ -252,7 +252,7 @@ struct WritingCoachView: View {
             await container.learningMemoryRepository.recordMistake(.init(
                 id: UUID().uuidString,
                 category: L("الكتابة"),
-                source: L("تدريب الكتابة"),
+                source: LE("صحّح ما كتبته", "Correct what I wrote"),
                 prompt: correction.original,
                 learnerAnswer: correction.original,
                 correction: correction.replacement,
@@ -269,7 +269,7 @@ struct WritingCoachView: View {
                 id: UUID().uuidString,
                 domain: .writing,
                 sourceID: "ai-writing",
-                titleAr: L("تدريب كتابة"),
+                titleAr: LE("صحّح ما كتبته", "Correct what I wrote"),
                 level: session.selectedLevel,
                 score: Double(score) / 100,
                 minutes: min(15, max(2, wordCount / 20 + 1)),
@@ -277,6 +277,7 @@ struct WritingCoachView: View {
                 details: Array((result.strengthsAr + result.improvementsAr).prefix(6))
             )
             await container.progressRepository.recordPracticeSession(record)
+            await container.didPractise("writing")
         }
 
         if container.accountService.isAuthenticated {

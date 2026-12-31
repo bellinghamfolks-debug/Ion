@@ -48,9 +48,9 @@ final class ReviewViewModel: ObservableObject {
         isLoading = false
     }
 
-    func grade(_ grade: ReviewGrade, repository: VocabularyRepositoryProtocol) async {
+    func answer(_ answer: WordReviewCard.Answer, repository: VocabularyRepositoryProtocol) async {
         guard let current else { return }
-        await repository.grade(cardID: current.id, grade: grade, now: .now)
+        await repository.review(cardID: current.id, facet: answer.facet, grade: answer.grade, right: answer.right, now: .now)
         currentIndex += 1
         showingAnswer = false
     }

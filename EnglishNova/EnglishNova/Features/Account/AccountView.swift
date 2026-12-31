@@ -121,8 +121,8 @@ struct AccountView: View {
                 Button(L("حذف الحساب"), role: .destructive) { Task { await account.deleteAccount() } }
                 Button(L("إلغاء"), role: .cancel) {}
             } message: {
-                Text(LE("سيُحذف من خادم EnglishNova: الحساب، والتقدّم المتزامن، وذاكرة المدرّس، وتحليل المدرّب، وإعدادات الخصوصية. لا يُحذف تلقائيًا ما هو محفوظ على جهازك.",
-                        "This deletes from the EnglishNova server: your account, synced progress, tutor memory, the coach's analysis and privacy settings. What is stored on your device is not deleted automatically."))
+                Text(LE("سيُحذف من خادم EnglishNova: الحساب، والتقدّم المتزامن، وذاكرة المدرّس، وما يعرفه مدرّبك عنك، وإعدادات الخصوصية. لا يُحذف تلقائيًا ما هو محفوظ على جهازك.",
+                        "This deletes from the EnglishNova server: your account, synced progress, tutor memory, what your coach knows about you and privacy settings. What is stored on your device is not deleted automatically."))
             }
         }
     }
@@ -132,7 +132,7 @@ struct AccountView: View {
             VStack(spacing: 8) {
                 Image(systemName: "person.crop.circle.badge.checkmark").font(.system(size: 44)).foregroundStyle(AppTheme.brand)
                 Text(L("زامن تقدّمك بين أجهزتك")).font(.title3.bold())
-                Text(L("الحساب اختياري للتعلّم المحلي، ومفيد للمزامنة وميزات المدرّب عبر الإنترنت."))
+                Text(LE("التعلّم يعمل دون حساب. الحساب يحفظ تقدّمك، ويتيح المدرّس ومدرّبك وميزات الذكاء الاصطناعي.", "Learning works without an account. An account saves your progress and gives you the tutor, your coach and the AI features."))
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
 

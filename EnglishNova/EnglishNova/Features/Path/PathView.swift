@@ -68,7 +68,7 @@ struct PathView: View {
     }
 
     private var unfinished: [Lesson] {
-        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { model.progress.lessons[$0.id]?.completedAt == nil }
+        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { !Journey.isOver($0, model.progress) }
     }
 
     private var levelPicker: some View {
@@ -83,7 +83,7 @@ struct PathView: View {
 
     private func levelHeader(_ course: CourseLevel) -> some View {
         let lessons = course.units.flatMap(\.lessons)
-        let done = lessons.filter { model.progress.lessons[$0.id]?.completedAt != nil }.count
+        let done = lessons.filter { Journey.isOver($0, model.progress) }.count
         return VStack(alignment: .leading, spacing: 8) {
             Text(L(course.titleAr))
                 .font(.largeTitle.bold())
@@ -146,7 +146,7 @@ struct PathView: View {
         let stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: model.progress.knowledgeStates)
         let title = LE("اختبار إتقان الوحدة", "Unit mastery test")
         return NavigationLink { UnitTestView(unit: unit, level: course.level) } label: {
-            Label(DelayedMastery.label(stage).map { title + ": " + $0 } ?? title, systemImage: stage == .mastered ? "checkmark.seal.fill" : "seal")
+            Label(DelayedMastery.label(stage).map { title + ": " + $0 } ?? title, systemImage: stage.isMastered ? "checkmark.seal.fill" : "seal")
                 .frame(maxWidth: .infinity, minHeight: 48)
         }
         .buttonStyle(.bordered)
@@ -216,14 +216,14 @@ struct PathView: View {
         case .ahead:
             return LfE("%@، لم يبدأ بعد", "%@, not started", title)
         case .testedOut:
-            return LfE("%@، تجاوزته باختبار تحديد المستوى، ويمكنك مراجعته", "%@, passed by your placement test, open to review", title)
+            return LfE("%@، تجاوزته باختبار، ويمكنك مراجعته", "%@, passed by a test, open to review", title)
         }
     }
 
     private func state(for lesson: Lesson, in course: CourseLevel) -> LessonState {
         if model.progress.lessons[lesson.id]?.completedAt != nil { return .done }
-        if model.progress.testedOutLevels.contains(course.level) { return .testedOut }
-        let firstOpen = course.units.flatMap(\.lessons).first { model.progress.lessons[$0.id]?.completedAt == nil }
+        if model.progress.testedOutLevels.contains(course.level) || Journey.isOver(lesson, model.progress) { return .testedOut }
+        let firstOpen = course.units.flatMap(\.lessons).first { !Journey.isOver($0, model.progress) }
         return firstOpen?.id == lesson.id ? .next : .ahead
     }
 

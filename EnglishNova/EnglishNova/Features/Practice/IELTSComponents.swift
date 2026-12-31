@@ -160,7 +160,7 @@ struct IELTSExaminerReportCard: View {
     let isSpeaking: Bool
 
     var body: some View {
-        InfoCard(title: LE("تقييم المصحح", "Examiner's marking"), systemImage: "person.crop.circle.badge.checkmark") {
+        InfoCard(title: LE("تقييم المصحّح", "Examiner's marking"), systemImage: "person.crop.circle.badge.checkmark") {
             VStack(alignment: .leading, spacing: 4) {
                 Text(String(format: "Band %.1f", report.band))
                     .font(.system(size: 40, weight: .bold, design: .rounded))

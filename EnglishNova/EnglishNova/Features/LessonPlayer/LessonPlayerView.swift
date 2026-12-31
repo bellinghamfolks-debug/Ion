@@ -184,9 +184,9 @@ struct LessonPlayerView: View {
             PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") {
                 if !model.answered { model.submit() }
                 model.continueNext()
-            }.padding()
+            }.accessibilityIdentifier("lesson.next").padding()
         } else if model.answered {
-            PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") { model.continueNext() }.padding()
+            PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") { model.continueNext() }.accessibilityIdentifier("lesson.next").padding()
         } else {
             PrimaryButton(title: L("تحقق"), systemImage: "checkmark", isDisabled: !canSubmit) {
                 let exercise = model.current
@@ -229,7 +229,7 @@ struct LessonPlayerView: View {
                     Label(L("اشرح أكثر"), systemImage: "sparkles").font(.subheadline.weight(.semibold))
                 }
                 .buttonStyle(.bordered).tint(AppTheme.accentTeal)
-                .accessibilityHint(L("يفتح شرحًا إضافيًا من المدرّب"))
+                .accessibilityHint(LE("يفتح شرحًا إضافيًا من المساعد", "Opens a further explanation from the assistant"))
             }
         }
         .accessibilityLabel(feedbackAccessibilityLabel)
@@ -432,7 +432,7 @@ struct LessonPlayerView: View {
 
     private var recommendations: [String] {
         if assessment.passed {
-            return [LE("انتقل إلى الدرس التالي.", "Continue to the next lesson."),
+            return [LE("ارجع إلى خطوات يومك. الدرس التالي يأتيك في وقته.", "Go back to the steps of your day. The next lesson comes at the right time."),
                     LE("استخدم فكرتين من الدرس في كلام أو كتابة من عندك.", "Use two ideas from the lesson in your own speaking or writing.")]
         }
         var tips = [LE("راجع الأسئلة التي أخطأت فيها قبل إعادة المحاولة.", "Review the items you missed before trying again.")]

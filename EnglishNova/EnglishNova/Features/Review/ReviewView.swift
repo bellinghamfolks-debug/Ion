@@ -218,9 +218,10 @@ struct ReviewView: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
 
-                WordReviewCard(card: card, showingAnswer: $model.showingAnswer) { grade in
-                    Task { await model.grade(grade, repository: container.vocabularyRepository) }
+                WordReviewCard(card: card, showingAnswer: $model.showingAnswer) { answer in
+                    Task { await model.answer(answer, repository: container.vocabularyRepository) }
                 }
+                .id(card.id)
             } else {
                 ContentUnavailableView(
                     L("لا توجد كلمات للمراجعة الآن"),
@@ -274,37 +275,27 @@ struct ReviewView: View {
     }
 }
 
-/// One word: say it, show its meaning, and how well it was remembered.
+/// One word, asked from the side the learner has shown least: reading it, hearing it, writing it, or using it in its sentence.
 struct WordReviewCard: View {
+    struct Answer { let facet: WordFacet; let grade: ReviewGrade; let right: Bool }
+
     let card: ReviewCard
     @Binding var showingAnswer: Bool
-    let onGrade: (ReviewGrade) -> Void
+    let onAnswer: (Answer) -> Void
     @EnvironmentObject private var textToSpeech: TextToSpeechService
+    @State private var typed = ""
+    /// How a typed answer was marked.
+    @State private var mark: ReviewGrade?
+    @FocusState private var writing: Bool
+    @AccessibilityFocusState private var result: Bool
+
+    private var facet: WordFacet { WordCheck.facet(for: card) }
+    private var isTyped: Bool { facet == .written || facet == .used }
 
     var body: some View {
         VStack(spacing: 18) {
-            SpokenEnglish(card.word.english)
-                .font(.system(size: 44, weight: .bold, design: .rounded))
-                .environment(\.layoutDirection, .leftToRight)
-
-            if let phonetic = card.word.phonetic {
-                Text(phonetic).foregroundStyle(.secondary)
-            }
-
-            Button {
-                textToSpeech.speak(card.word.english)
-            } label: {
-                Label(L("سماع الكلمة"), systemImage: "speaker.wave.2.fill")
-            }
-
-            if showingAnswer {
-                Divider()
-                Text(L(card.word.arabic)).font(.title.bold())
-                SpokenEnglish(card.word.example)
-                    .environment(\.layoutDirection, .leftToRight)
-                Text(L(card.word.exampleArabic))
-                    .foregroundStyle(.secondary)
-            }
+            question
+            if showingAnswer { answer }
         }
         .frame(maxWidth: .infinity)
         .padding(24)
@@ -312,22 +303,120 @@ struct WordReviewCard: View {
         .accessibilityElement(children: .contain)
 
         if showingAnswer {
-            VStack(spacing: 10) {
-                Text(L("كيف كان تذكرك للكلمة؟"))
-                    .font(.headline)
-                Text(L("اختر التقييم الأقرب لما حدث فعلًا؛ سيستخدمه التطبيق لتحديد موعد المراجعة التالية."))
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-
-                HStack {
-                    ForEach(ReviewGrade.allCases, id: \.rawValue) { grade in
-                        Button(grade.titleAr) { onGrade(grade) }
-                            .buttonStyle(.bordered)
-                    }
-                }
-            }
+            if let mark { typedResult(mark) } else { ownResult }
+        } else if isTyped {
+            PrimaryButton(title: LE("تحقق", "Check"), systemImage: "checkmark", isDisabled: typed.trimmingCharacters(in: .whitespaces).isEmpty) { check() }
+                .accessibilityIdentifier("review.check")
+            Button(LE("لا أتذكرها", "I don't remember it")) { typed = ""; check() }.frame(minHeight: 44).accessibilityIdentifier("review.forgot")
         } else {
             PrimaryButton(title: L("إظهار المعنى"), systemImage: "eye.fill") { showingAnswer = true }
+                .accessibilityIdentifier("review.show")
         }
+    }
+
+    @ViewBuilder
+    private var question: some View {
+        switch facet {
+        case .read:
+            english
+            if let phonetic = card.word.phonetic { Text(phonetic).foregroundStyle(.secondary) }
+            listen
+        case .heard:
+            Text(LE("استمع إلى الكلمة، ثم تذكّر معناها.", "Listen to the word, then recall its meaning.")).font(.headline).multilineTextAlignment(.center)
+            listen
+            if showingAnswer { english }
+        case .written:
+            Text(LE("اكتب هذه الكلمة بالإنجليزية.", "Write this word in English.")).foregroundStyle(.secondary)
+            Text(L(card.word.arabic)).font(.title.bold()).multilineTextAlignment(.center)
+            Text(WordCheck.hint(card.word.english)).font(.subheadline)
+            field
+        case .used:
+            Text(LE("أكمل الجملة بكلمة تعلمتها.", "Complete the sentence with a word you learned.")).foregroundStyle(.secondary)
+            SpokenEnglish((WordCheck.gap(card.word) ?? card.word.example).spokenGaps).font(.title3.weight(.semibold))
+            Text(L(card.word.exampleArabic)).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            Text(WordCheck.hint(card.word.english)).font(.subheadline)
+            field
+        }
+    }
+
+    private var english: some View {
+        SpokenEnglish(card.word.english)
+            .font(.system(size: 44, weight: .bold, design: .rounded))
+            .environment(\.layoutDirection, .leftToRight)
+    }
+
+    private var listen: some View {
+        Button { textToSpeech.speak(card.word.english) } label: { Label(L("سماع الكلمة"), systemImage: "speaker.wave.2.fill").frame(minHeight: 44) }
+    }
+
+    private var field: some View {
+        TextField(LE("إجابتك بالإنجليزية", "Your answer in English"), text: $typed)
+            .textFieldStyle(.roundedBorder)
+            .environment(\.layoutDirection, .leftToRight)
+            .keyboardType(.asciiCapable)
+            .autocorrectionDisabled()
+            .textInputAutocapitalization(.never)
+            .focused($writing)
+            .submitLabel(.done)
+            .onSubmit { if !typed.trimmingCharacters(in: .whitespaces).isEmpty, !showingAnswer { check() } }
+            .disabled(showingAnswer)
+            .accessibilityIdentifier("review.answer")
+    }
+
+    @ViewBuilder
+    private var answer: some View {
+        Divider()
+        if isTyped {
+            english
+            listen
+        } else {
+            Text(L(card.word.arabic)).font(.title.bold())
+        }
+        SpokenEnglish(card.word.example)
+            .environment(\.layoutDirection, .leftToRight)
+        if facet != .used { Text(L(card.word.exampleArabic)).foregroundStyle(.secondary) }
+    }
+
+    /// A typed answer marks itself.
+    private func typedResult(_ mark: ReviewGrade) -> some View {
+        VStack(spacing: 12) {
+            SpokenEnglish(message(mark)).font(.headline).multilineTextAlignment(.center).accessibilityFocused($result)
+            PrimaryButton(title: LE("التالي", "Next"), systemImage: "arrow.forward") { onAnswer(Answer(facet: facet, grade: mark, right: mark == .good)) }
+                .accessibilityIdentifier("review.next")
+        }
+    }
+
+    private func message(_ mark: ReviewGrade) -> String {
+        switch mark {
+        case .good, .easy: return LE("صحيح", "Correct")
+        case .hard: return LfE("قريب جدًا. تُكتب: %@", "Very close. It is written: %@", card.word.english)
+        case .again: return LfE("الجواب: %@. تعود إليك غدًا.", "The answer: %@. It comes back tomorrow.", card.word.english)
+        }
+    }
+
+    private var ownResult: some View {
+        VStack(spacing: 10) {
+            Text(L("كيف كان تذكرك للكلمة؟"))
+                .font(.headline)
+            Text(L("اختر التقييم الأقرب لما حدث فعلًا؛ سيستخدمه التطبيق لتحديد موعد المراجعة التالية."))
+                .font(.caption)
+                .foregroundStyle(.secondary)
+
+            HStack {
+                ForEach(ReviewGrade.allCases, id: \.rawValue) { grade in
+                    Button(grade.titleAr) { onAnswer(Answer(facet: facet, grade: grade, right: grade != .again)) }
+                        .buttonStyle(.bordered)
+                }
+            }
+        }
+    }
+
+    private func check() {
+        writing = false
+        let value = WordCheck.mark(typed, for: card.word.english)
+        mark = value
+        showingAnswer = true
+        FeedbackSoundEngine.shared.play(value == .again ? .incorrect : .correct)
+        Task { result = true }
     }
 }

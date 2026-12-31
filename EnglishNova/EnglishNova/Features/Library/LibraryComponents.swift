@@ -90,6 +90,8 @@ extension AppContainer {
             id: UUID().uuidString, domain: domain, sourceID: LibraryBookmarks.knowledgeID(id), titleAr: title,
             level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: max(1, minutes), createdAt: .now, details: []
         ))
+        // Today's news and braille are practice of their own in the day's plan.
+        for (prefix, activity) in [("news-", "news"), ("braille-", "braille")] where id.hasPrefix(prefix) { await didPractise(activity) }
         await session.award(points: 5 + Int((score * 10).rounded()))
         FeedbackSoundEngine.shared.play(.lessonComplete)
     }
@@ -145,6 +147,7 @@ struct WordLookupView: View {
         }
         .presentationDetents([.medium, .large])
         .task {
+            AskedAbout.add(word)
             meaning = await LibraryStore.shared.meaning(of: word, catalog: try? await container.courseRepository.catalog())
             if meaning == nil, container.accountService.isAuthenticated {
                 explanation = try? await AIStudioService().explain(concept: "\(word) — \(sentence)", level: container.session.selectedLevel.rawValue).explanationAr

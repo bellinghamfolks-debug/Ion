@@ -25,6 +25,8 @@ protocol VocabularyRepositoryProtocol {
     func add(words: [VocabularyWord]) async
     func dueCards(on date: Date) async -> [ReviewCard]
     func grade(cardID: String, grade: ReviewGrade, now: Date) async
+    /// One side of a word was asked: read, heard, written or used.
+    func review(cardID: String, facet: WordFacet, grade: ReviewGrade, right: Bool, now: Date) async
     func allCards() async -> [ReviewCard]
     func updateMetadata(cardID: String, isFavorite: Bool, tags: [String], note: String) async
     func remove(cardID: String) async

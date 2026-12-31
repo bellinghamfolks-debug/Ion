@@ -19,7 +19,7 @@ struct MeView: View {
                 }
                 .accessibilityIdentifier("me.review")
                 NavigationLink { MyProgressView() } label: {
-                    PracticeRow(title: LE("تقدّمي", "My progress"), detail: LE("مهاراتك وأهدافك وشهاداتك", "Your skills, goals and certificates"), icon: "chart.xyaxis.line", tint: AppTheme.success)
+                    PracticeRow(title: LE("تقدّمي", "My progress"), detail: LE("مدرّبك، ومهاراتك وأهدافك وشهاداتك", "Your coach, skills, goals and certificates"), icon: "chart.xyaxis.line", tint: AppTheme.success)
                 }
                 .accessibilityIdentifier("me.progress")
                 NavigationLink { MyWordsView() } label: {
@@ -147,11 +147,12 @@ struct MyProgressView: View {
                 }
             }
             Section {
-                NavigationLink { SkillsDashboardView() } label: { PracticeRow(title: LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"), icon: "hexagon.fill", tint: AppTheme.brand) }
-                NavigationLink { HonestBoardView() } label: { PracticeRow(title: LE("أين أنا بصدق؟", "Where am I, honestly?"), detail: LE("كلمات متقنة، وأخرى على وشك أن تُنسى، وموعد المستوى التالي", "Words mastered, words slipping, and when the next level comes"), icon: "scope", tint: AppTheme.accentTeal) }
+                NavigationLink { SkillsDashboardView() } label: { PracticeRow(title: LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"), icon: "hexagon.fill", tint: AppTheme.brand) }.accessibilityIdentifier("progress.skills")
+                NavigationLink { HonestBoardView() } label: { PracticeRow(title: LE("أين أنا بصدق؟", "Where am I, honestly?"), detail: LE("كلمات متقنة، وأخرى على وشك أن تُنسى، وموعد المستوى التالي", "Words mastered, words slipping, and when the next level comes"), icon: "scope", tint: AppTheme.accentTeal) }.accessibilityIdentifier("progress.board")
+                NavigationLink { RoadAheadView() } label: { PracticeRow(title: LE("طريقك القادم", "The road ahead"), detail: LE("أسبوعك وشهرك والأشهر الثلاثة القادمة", "Your week, your month and the next three months"), icon: "signpost.right.fill", tint: AppTheme.brand) }.accessibilityIdentifier("progress.road")
                 NavigationLink { WeeklyProgressReportView() } label: { PracticeRow(title: L("التقرير الأسبوعي"), detail: LE("ملخص أسبوعك", "Your week at a glance"), icon: "doc.text.image.fill", tint: AppTheme.success) }
                 NavigationLink { LearningInsightsView() } label: { PracticeRow(title: L("تحليل التقدّم"), detail: LE("نقاط قوتك وما يحتاج تدريبًا", "Your strengths and what needs practice"), icon: "chart.xyaxis.line", tint: AppTheme.success) }
-                NavigationLink { CoachAnalysisView() } label: { PracticeRow(title: LE("تحليل المدرّب", "The coach's analysis"), detail: LE("مكتوب لك من تقدّمك الحقيقي", "Written for you from your real progress"), icon: "sparkles", tint: AppTheme.brand) }
+                NavigationLink { CoachFileView() } label: { PracticeRow(title: LE("مدرّبك", "Your coach"), detail: LE("سبب أخطائك وعلاجها، ومكان تخبره فيه عن هدفك", "Why your mistakes happen, the cure, and a place to say what you want"), icon: "sparkles", tint: AppTheme.brand) }
                 NavigationLink { AchievementsView() } label: { PracticeRow(title: L("الإنجازات"), detail: LE("الأوسمة التي حصلت عليها", "Badges you have earned"), icon: "trophy.fill", tint: AppTheme.warning) }
                 NavigationLink { CertificatesView() } label: { PracticeRow(title: LE("شهاداتي", "My certificates"), detail: LE("شهادة لكل مستوى برمز تحقق", "One for each level, with a verification code"), icon: "rosette", tint: AppTheme.gold) }
             }
@@ -172,7 +173,7 @@ struct MyWordsView: View {
                 PracticeRow(title: L("دفتر المفردات"), detail: LE("الكلمات التي تعلمتها، بملاحظاتك", "Words you have learned, with your notes"), icon: "character.book.closed.fill", tint: AppTheme.brand)
             }
             NavigationLink { ExtraWordsView() } label: {
-                PracticeRow(title: LE("كلمات جديدة", "New words"), detail: LE("الأكثر استخدامًا، عشر في كل مجموعة", "The most used, ten in each set"), icon: "text.book.closed.fill", tint: AppTheme.accentTeal)
+                PracticeRow(title: LE("الكلمات الأكثر استخدامًا", "Most-used words"), detail: LE("عشر كلمات في كل مجموعة", "Ten words in each set"), icon: "text.book.closed.fill", tint: AppTheme.accentTeal)
             }
             if let word {
                 Section(LE("كلمة اليوم", "Word of the day")) {

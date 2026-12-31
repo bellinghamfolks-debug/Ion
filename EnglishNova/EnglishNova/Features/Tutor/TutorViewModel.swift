@@ -56,13 +56,15 @@ final class TutorViewModel: ObservableObject {
             )
             messages.append(reply)
             FeedbackSoundEngine.shared.play(.received)
+            // Five messages of the learner's own are a conversation.
+            if messages.filter({ $0.role == .user }).count == 5 { await container.practiced("tutor", title: LE("محادثة مكتوبة", "Written chat"), domain: .writing, score: nil, minutes: 8) }
             await persist(container: container)
 
             if container.settings.autoSpeakTutorReplies {
                 speak(reply, container: container)
             }
         } catch {
-            errorMessage = (error as? LocalizedError)?.errorDescription ?? L("تعذر الحصول على رد من المدرّب.")
+            errorMessage = (error as? LocalizedError)?.errorDescription ?? LE("تعذر الحصول على رد من المدرّس.", "The tutor could not reply.")
             FeedbackSoundEngine.shared.play(.failure)
             await persist(container: container)
         }

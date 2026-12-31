@@ -52,8 +52,8 @@ final class RoutingTutorRepository: TutorRepositoryProtocol {
                     message: message,
                     level: level,
                     note: LE(
-                        "وصل رد فارغ من المدرّب الذكي، لذلك استُخدم المدرّب المحلي لهذه الرسالة.",
-                        "The smart tutor returned an empty response, so the local tutor was used for this message."
+                        "وصل رد فارغ من المدرّس عبر الإنترنت، لذلك استُخدم مدرّس الجهاز لهذه الرسالة.",
+                        "The online tutor returned an empty response, so the on-device tutor was used for this message."
                     )
                 )
             }
@@ -71,62 +71,62 @@ final class RoutingTutorRepository: TutorRepositoryProtocol {
     private func fallbackNote(for error: Error) -> String {
         if case TutorRemoteError.notSignedIn = error {
             return LE(
-                "المدرّب الذكي يحتاج إلى تسجيل الدخول. استُخدم المدرّب المحلي لهذه الرسالة.",
-                "The smart tutor requires sign-in. The local tutor was used for this message."
+                "المدرّس عبر الإنترنت يحتاج إلى تسجيل الدخول. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                "The online tutor requires sign-in. The on-device tutor was used for this message."
             )
         }
 
         if case APIError.missingBaseURL = error {
             return LE(
-                "عنوان خدمة EnglishNova غير متاح في هذا البناء. استُخدم المدرّب المحلي.",
-                "The EnglishNova service address is unavailable in this build. The local tutor was used."
+                "عنوان خدمة EnglishNova غير متاح في هذا البناء. استُخدم مدرّس الجهاز.",
+                "The EnglishNova service address is unavailable in this build. The on-device tutor was used."
             )
         }
         if case APIError.insecureBaseURL = error {
             return LE(
-                "تم رفض عنوان خدمة غير آمن. استُخدم المدرّب المحلي.",
-                "An insecure service address was rejected. The local tutor was used."
+                "تم رفض عنوان خدمة غير آمن. استُخدم مدرّس الجهاز.",
+                "An insecure service address was rejected. The on-device tutor was used."
             )
         }
         if case APIError.responseTooLarge = error {
             return LE(
-                "كانت استجابة الخادم أكبر من الحد الآمن. استُخدم المدرّب المحلي.",
-                "The server response exceeded the safe size limit. The local tutor was used."
+                "كانت استجابة الخادم أكبر من الحد الآمن. استُخدم مدرّس الجهاز.",
+                "The server response exceeded the safe size limit. The on-device tutor was used."
             )
         }
         if case APIError.invalidResponse = error {
             return LE(
-                "وصلت استجابة شبكة غير صالحة. استُخدم المدرّب المحلي.",
-                "An invalid network response was received. The local tutor was used."
+                "وصلت استجابة شبكة غير صالحة. استُخدم مدرّس الجهاز.",
+                "An invalid network response was received. The on-device tutor was used."
             )
         }
         if case APIError.decoding = error {
             return LE(
-                "تعذر قراءة استجابة المدرّب الذكي. استُخدم المدرّب المحلي لهذه الرسالة.",
-                "The smart tutor response could not be read. The local tutor was used for this message."
+                "تعذر قراءة استجابة المدرّس عبر الإنترنت. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                "The online tutor response could not be read. The on-device tutor was used for this message."
             )
         }
         if case APIError.server(let status, _) = error {
             switch status {
             case 401:
                 return LE(
-                    "انتهت جلسة تسجيل الدخول أو لم تعد صالحة. سجّل الدخول مجددًا لاستخدام المدرّب الذكي. استُخدم المدرّب المحلي الآن.",
-                    "Your sign-in session expired or is no longer valid. Sign in again to use the smart tutor. The local tutor was used for now."
+                    "انتهت جلسة تسجيل الدخول أو لم تعد صالحة. سجّل الدخول مجددًا لاستخدام المدرّس عبر الإنترنت. استُخدم مدرّس الجهاز الآن.",
+                    "Your sign-in session expired or is no longer valid. Sign in again to use the online tutor. The on-device tutor was used for now."
                 )
             case 429:
                 return LE(
-                    "وصل المدرّب الذكي إلى حد الاستخدام المؤقت. استُخدم المدرّب المحلي لهذه الرسالة.",
-                    "The smart tutor reached a temporary usage limit. The local tutor was used for this message."
+                    "وصل المدرّس عبر الإنترنت إلى حد الاستخدام المؤقت. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                    "The online tutor reached a temporary usage limit. The on-device tutor was used for this message."
                 )
             case 502, 503, 504:
                 return LE(
-                    "خدمة المدرّب الذكي غير متاحة مؤقتًا. استُخدم المدرّب المحلي لهذه الرسالة.",
-                    "The smart tutor service is temporarily unavailable. The local tutor was used for this message."
+                    "خدمة المدرّس عبر الإنترنت غير متاحة مؤقتًا. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                    "The online tutor service is temporarily unavailable. The on-device tutor was used for this message."
                 )
             default:
                 return LfE(
-                    "تعذر طلب المدرّب الذكي، رمز الاستجابة %@. استُخدم المدرّب المحلي.",
-                    "The smart tutor request failed with response code %@. The local tutor was used.",
+                    "تعذر طلب المدرّس عبر الإنترنت، رمز الاستجابة %@. استُخدم مدرّس الجهاز.",
+                    "The online tutor request failed with response code %@. The on-device tutor was used.",
                     "\(status)"
                 )
             }
@@ -136,25 +136,25 @@ final class RoutingTutorRepository: TutorRepositoryProtocol {
             switch urlError.code {
             case .notConnectedToInternet, .networkConnectionLost:
                 return LE(
-                    "انقطع الاتصال بالإنترنت. استُخدم المدرّب المحلي لهذه الرسالة.",
-                    "The internet connection was lost. The local tutor was used for this message."
+                    "انقطع الاتصال بالإنترنت. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                    "The internet connection was lost. The on-device tutor was used for this message."
                 )
             case .timedOut:
                 return LE(
-                    "استغرق المدرّب الذكي وقتًا أطول من المتوقع. استُخدم المدرّب المحلي لهذه الرسالة.",
-                    "The smart tutor took longer than expected. The local tutor was used for this message."
+                    "استغرق المدرّس عبر الإنترنت وقتًا أطول من المتوقع. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                    "The online tutor took longer than expected. The on-device tutor was used for this message."
                 )
             default:
                 return LE(
-                    "تعذر الوصول إلى المدرّب الذكي عبر الشبكة. استُخدم المدرّب المحلي لهذه الرسالة.",
-                    "The smart tutor could not be reached over the network. The local tutor was used for this message."
+                    "تعذر الوصول إلى المدرّس عبر الإنترنت عبر الشبكة. استُخدم مدرّس الجهاز لهذه الرسالة.",
+                    "The online tutor could not be reached over the network. The on-device tutor was used for this message."
                 )
             }
         }
 
         return LE(
-            "حدث خطأ غير متوقع أثناء طلب المدرّب الذكي. استُخدم المدرّب المحلي لهذه الرسالة.",
-            "An unexpected error occurred while requesting the smart tutor. The local tutor was used for this message."
+            "حدث خطأ غير متوقع أثناء طلب المدرّس عبر الإنترنت. استُخدم مدرّس الجهاز لهذه الرسالة.",
+            "An unexpected error occurred while requesting the online tutor. The on-device tutor was used for this message."
         )
     }
 

@@ -43,7 +43,7 @@ struct LiveTutorCallView: View {
         }
         .screenBackground()
         .diagnosticsScreen("Call")
-        .navigationTitle(LE("اتصل بمدرّسك", "Call your teacher"))
+        .navigationTitle(LE("اتصل بمدرّسك", "Call your tutor"))
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
             guard !chosen else { return }
@@ -67,11 +67,11 @@ struct LiveTutorCallView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(LE("حصة مباشرة مع مدرّسك", "A live class with your teacher"))
+                    Text(LE("حصة مباشرة مع مدرّسك", "A live class with your tutor"))
                         .font(.title.bold())
                         .accessibilityAddTraits(.isHeader)
                     Text(LE("تكلّم كأنك في مكالمة عادية. يسمعك المدرّس ويرد فورًا، ويمكنك مقاطعته. يتذكّر أهدافك وأخطاءك وواجبك من المكالمات السابقة.",
-                            "Talk as in any phone call. Your teacher hears you, answers at once, and you can interrupt. Your goals, mistakes and homework are remembered from earlier calls."))
+                            "Talk as in any phone call. Your tutor hears you, answers at once, and you can interrupt. Your goals, mistakes and homework are remembered from earlier calls."))
                         .foregroundStyle(.secondary)
                 }
 
@@ -107,7 +107,7 @@ struct LiveTutorCallView: View {
                     }
                 }
 
-                InfoCard(title: LE("المدرّس", "Teacher"), systemImage: "person.wave.2.fill") {
+                InfoCard(title: LE("المدرّس", "Tutor"), systemImage: "person.wave.2.fill") {
                     ForEach(CallTeacher.allCases) { option in
                         choice("\(option.name) • \(option.accent)", option.about, selected: teacher == option) { teacher = option }
                             .accessibilityAction(named: LE("اسمع صوته", "Hear the voice")) { play(option) }
@@ -149,7 +149,7 @@ struct LiveTutorCallView: View {
                 .accessibilityHint(LfE("%@. يستخدم الميكروفون، ويُفضّل لبس السماعات.", "%@. Uses the microphone; earphones work best.", mode.title))
         } else {
             InfoCard(title: LE("سجّل الدخول أولًا", "Sign in first"), systemImage: "person.crop.circle.badge.exclamationmark") {
-                Text(LE("تحتاج المكالمة إلى حساب حتى يعرف المدرّس تقدّمك ويتذكّرك.", "Calls need an account so your teacher knows your progress and remembers you."))
+                Text(LE("تحتاج المكالمة إلى حساب حتى يعرف المدرّس تقدّمك ويتذكّرك.", "Calls need an account so your tutor knows your progress and remembers you."))
                 NavigationLink(LE("فتح صفحة الحساب", "Open Account")) { AccountView() }
             }
         }
@@ -204,7 +204,7 @@ struct LiveTutorCallView: View {
             helpButtons
 
             HStack {
-                TextField(LE("اكتب رسالة للمدرّس", "Type to your teacher"), text: $typed)
+                TextField(LE("اكتب رسالة للمدرّس", "Type to your tutor"), text: $typed)
                     .textFieldStyle(.roundedBorder)
                     .submitLabel(.send)
                     .onSubmit(sendTyped)
@@ -233,7 +233,7 @@ struct LiveTutorCallView: View {
         .padding(AppTheme.screenPadding)
         .accessibilityAction(.magicTap) { call.muted.toggle() }
         .accessibilityAction(.escape) { call.hangUp() }
-        .accessibilityRotor(LE("ملاحظات المدرّس", "Teacher's notes")) {
+        .accessibilityRotor(LE("ملاحظات المدرّس", "Tutor's notes")) {
             ForEach(call.notes) { AccessibilityRotorEntry($0.text, id: $0.id) }
         }
     }
@@ -321,7 +321,7 @@ struct LiveTutorCallView: View {
                 if let report = call.summary {
                     CallReportView(report: report, saved: saved)
                 } else {
-                    ProgressView(LE("يكتب المدرّس تقريرك…", "Your teacher is writing your report…"))
+                    ProgressView(LE("يكتب المدرّس تقريرك…", "Your tutor is writing your report…"))
                 }
                 PrimaryButton(title: LE("اتصال جديد", "Call again"), systemImage: "phone.fill") { startCall() }
             }

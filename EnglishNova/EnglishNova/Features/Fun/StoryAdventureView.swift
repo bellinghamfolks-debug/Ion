@@ -155,6 +155,7 @@ struct StoryAdventureView: View {
         switch result {
         case .success(let scene):
             scenes.append(scene)
+            if scene.ended { await container.practiced("story-adventure", title: LE("قصة تفاعلية", "Interactive story"), domain: .listening, score: nil, minutes: 10) }
             await narrator.play(scene.lines.map(\.narration))
         case .failure(let error):
             problem = CoachService.message(for: error)

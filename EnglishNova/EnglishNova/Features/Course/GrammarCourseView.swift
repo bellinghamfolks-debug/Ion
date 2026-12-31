@@ -9,7 +9,7 @@ struct GrammarCourseView: View {
             if let lesson = lessons.first(where: { $0.id == id }) { GrammarLessonView(lesson: lesson) }
         }
         .diagnosticsScreen("GrammarCourse")
-        .navigationTitle(LE("القواعد خطوة خطوة", "Grammar step by step"))
+        .navigationTitle(LE("دروس القواعد", "Grammar lessons"))
         .task { lessons = await LibraryStore.shared.grammar() }
     }
 }
@@ -19,13 +19,23 @@ struct GrammarLessonView: View {
     @EnvironmentObject private var container: AppContainer
     @State private var quizScore: Double?
     @State private var stage: DelayedMastery.Stage = .new
+    @State private var grade: KnowledgeGrade = .unseen
+    @State private var belief = 0.0
+    @State private var certainty = 0.0
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 CourseHeader(title: lesson.title, titleAr: lesson.titleAr, level: lesson.level)
                 if let label = DelayedMastery.label(stage) { Text(label).font(.subheadline.weight(.semibold)).foregroundStyle(AppTheme.accentTeal) }
-                if stage == .due {
+                if grade > .unseen {
+                    Text(LfE("درجة إتقانك %@ من 6: %@.", "Your mastery is %@ of 6: %@.", "\(grade.rawValue)", grade.title) + " " + (certainty < 0.5
+                         ? LE("إجاباتك فيها قليلة، فلا نحكم بعد بثقة.", "There are few answers so far, so we can't judge with confidence yet.")
+                         : LfE("احتمال أنك تعرفها الآن %@٪، وثقتنا في هذا الحكم %@٪.", "The chance that you know it now is %@%, and we are %@% sure of that.",
+                               "\(Int((belief * 100).rounded()))", "\(Int((certainty * 100).rounded()))")))
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
+                if stage.isAsked {
                     NavigationLink { LaterCheckView(id: lesson.id, title: lesson.title, titleAr: lesson.titleAr, level: lesson.level, domain: .grammar, tasks: lesson.later) } label: {
                         Label(LE("ابدأ اختبار التثبيت قبل قراءة الشرح", "Take the second check before reading the explanation"), systemImage: "checkmark.seal")
                             .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
@@ -75,7 +85,11 @@ struct GrammarLessonView: View {
     }
 
     private func refresh() async {
-        stage = DelayedMastery.stage(LibraryBookmarks.knowledgeID(lesson.id), in: await container.progressRepository.snapshot().knowledgeStates)
+        let states = await container.progressRepository.snapshot().knowledgeStates, id = LibraryBookmarks.knowledgeID(lesson.id)
+        stage = DelayedMastery.stage(id, in: states)
+        grade = KnowledgeGrade.of(id, in: states)
+        belief = Belief.ofRule(lesson.id, in: states)
+        certainty = Certainty.of(asked: [id, DelayedMastery.laterID(id), Diagnosis.probeID(lesson.id)].compactMap { states[$0] }).share
     }
 
     /// Writing the rule counts far more than recognising it.

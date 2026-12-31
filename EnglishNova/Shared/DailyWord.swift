@@ -21,15 +21,16 @@ struct DailyWord: Codable, Hashable, Identifiable {
         return words[(Calendar(identifier: .gregorian).ordinality(of: .day, in: .era, for: date) ?? 0) % words.count]
     }
 
-    struct Shared: Codable { let day: String; let word: DailyWord?; let due: Int }
+    /// `left`: minutes left of today's plan, 0 when it is finished.
+    struct Shared: Codable { let day: String; let word: DailyWord?; let due: Int; var left: Int? }
 
     static func dayKey(_ date: Date = .now) -> String {
         let parts = Calendar(identifier: .gregorian).dateComponents([.year, .month, .day], from: date)
         return "\(parts.year ?? 0)-\(parts.month ?? 0)-\(parts.day ?? 0)"
     }
 
-    static func share(_ word: DailyWord?, due: Int) {
-        guard let defaults = UserDefaults(suiteName: group), let data = try? JSONEncoder().encode(Shared(day: dayKey(), word: word, due: due)) else { return }
+    static func share(_ word: DailyWord?, due: Int, left: Int? = nil) {
+        guard let defaults = UserDefaults(suiteName: group), let data = try? JSONEncoder().encode(Shared(day: dayKey(), word: word, due: due, left: left)) else { return }
         defaults.set(data, forKey: "today")
     }
 

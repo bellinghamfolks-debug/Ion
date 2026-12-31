@@ -58,7 +58,7 @@ struct ReadingComprehensionLabView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle(L("مختبر القراءة"))
+        .navigationTitle(LE("نصوص قصيرة بأسئلة", "Short texts with questions"))
         .navigationBarTitleDisplayMode(.inline)
     }
 
@@ -126,6 +126,7 @@ struct ReadingComprehensionLabView: View {
         )
         Task {
             await container.progressRepository.recordPracticeSession(sessionRecord)
+            await container.didPractise("skills-reading")
             for question in passage.questions where answers[question.id] != question.answer {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
@@ -221,7 +222,7 @@ struct ListeningComprehensionLabView: View {
                     .disabled(answers.count < item.questions.count)
             }
         }
-        .navigationTitle(L("فهم الاستماع"))
+        .navigationTitle(LE("مقاطع قصيرة بأسئلة", "Short passages with questions"))
         // Passages are long: prepare this level's recordings while the learner reads the questions.
         .task { textToSpeech.prefetch(items.map(\.transcript), accent: settings.accentVariant, rate: Float(settings.speechRate)) }
         .onDisappear { textToSpeech.stop() }
@@ -243,6 +244,7 @@ struct ListeningComprehensionLabView: View {
                 createdAt: .now,
                 details: [Lf("عدد مرات التشغيل: %@", "\(replayCount)")]
             ))
+            await container.didPractise("skills-listening")
             for question in item.questions where answers[question.id] != question.answer {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
@@ -314,7 +316,7 @@ struct WritingStudioView: View {
                         .foregroundStyle(wordCount >= prompt.minimumWords ? Color.secondary : Color.orange)
                 }
 
-                PrimaryButton(title: L("تحليل المسودة محليًا"), systemImage: "text.magnifyingglass") { analyze() }
+                PrimaryButton(title: LE("قيّم مسودتي", "Check my draft"), systemImage: "text.magnifyingglass") { analyze() }
                     .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
 
                 if let evaluation {
@@ -331,7 +333,7 @@ struct WritingStudioView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle(L("استوديو الكتابة"))
+        .navigationTitle(LE("رسائل وتقارير", "Letters and reports"))
         .navigationBarTitleDisplayMode(.inline)
     }
 
@@ -380,6 +382,7 @@ struct WritingStudioView: View {
                 createdAt: .now,
                 details: value.improvementsAr
             ))
+            await container.didPractise("writing-studio")
             if value.overall < 0.72 {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,

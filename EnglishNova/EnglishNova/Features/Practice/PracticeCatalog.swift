@@ -41,6 +41,24 @@ enum PracticeCatalog {
         PracticeOption(id: id, title: title, detail: detail, icon: icon, parts: parts) { AnyView(PracticeGroupView(title: title, options: parts)) }
     }
 
+    /// Every row, by its id.
+    static func names() -> [String: String] {
+        var names = Dictionary(doors(.standard).flatMap(\.options).flatMap(\.all).map { ($0.id, $0.title) }, uniquingKeysWith: { first, _ in first })
+        names["news"] = LE("أخبار اليوم بمستواك", "Today's news at your level")
+        names["step-practice"] = LE("عشرة أسئلة STEP", "Ten STEP questions")
+        return names
+    }
+
+    static func screen(_ id: String) -> AnyView? {
+        switch id {
+        case "news": return AnyView(NewsView())
+        case "step-practice": return AnyView(STEPPracticeView())
+        // The day opens today's challenge itself, not the list of games.
+        case "games": return AnyView(AudioGameView(kind: GameKind.today()))
+        default: return doors(.standard).flatMap(\.options).flatMap(\.all).first { $0.id == id }?.screen()
+        }
+    }
+
     static func door(_ id: PracticeDoor.ID) -> PracticeDoor {
         switch id {
         case .talk: return talk
@@ -64,26 +82,26 @@ enum PracticeCatalog {
     private static var talk: PracticeDoor {
         PracticeDoor(id: .talk, title: LE("تكلّم مع المدرّس", "Talk with the tutor"),
                      detail: LE("مكالمة صوتية أو محادثة مكتوبة، وتمارين مصنوعة لك", "A voice call or a written chat, and exercises made for you"),
-                     icon: "phone.bubble.fill", tint: AppTheme.brand, kinds: [.mission, .talk, .career], options: [
+                     icon: "phone.bubble.fill", tint: AppTheme.brand, kinds: [.mission, .talk, .career, .scenario, .activity], options: [
             option("live-call", LE("اتصل بمدرّسك", "Call your tutor"), LE("مكالمة مباشرة: يعرف مستواك ويتذكّرك، ويمكنك مقاطعته", "A live call: your tutor knows your level, remembers you, and you can interrupt"), "phone.bubble.fill", covers: ["me.call"]) { LiveTutorCallView() },
-            option("voice", LE("محادثة بالصوت", "Speak with the coach"), LE("جملة بعد جملة، مع ملاحظة على كل رد", "One sentence after another, with a note on each reply"), "waveform.badge.mic") { VoiceCoachView() },
+            option("voice", LE("محادثة بالصوت", "Voice conversation"), LE("جملة بعد جملة، مع ملاحظة على كل رد", "One sentence after another, with a note on each reply"), "waveform.badge.mic") { VoiceCoachView() },
             option("tutor", LE("محادثة مكتوبة", "Written chat"), LE("اكتب واسأل، والتصحيح فوري", "Write, ask, and get corrections at once"), "bubble.left.and.bubble.right.fill") { TutorView() },
             option("scenarios", L("مواقف محادثة"), LE("مطعم، مطار، عمل، وغيرها", "Restaurant, airport, work and more"), "person.2.wave.2.fill") { ConversationStudioView() },
-            option("custom", LE("تمارين من أخطائك", "Exercises from your mistakes"), LE("تُصنع الآن لمستواك وأخطائك", "Made now for your level and mistakes"), "wand.and.stars") { AIExerciseView() },
-            option("coach", LE("تحليل المدرّب", "The coach's analysis"), LE("أين أنت، وأين تتعثّر، وماذا تفعل", "Where you are, where you get stuck, and what to do"), "sparkles", covers: ["me.coach"]) { CoachAnalysisView() }
+            option("custom", LE("تمارين في موضوع تختاره", "Exercises on your own topic"), LE("اكتب الموضوع، أو خذها من أخطائك الأخيرة", "Type a topic, or take them from your latest mistakes"), "wand.and.stars") { AIExerciseView() },
+            option("coach", LE("مدرّبك", "Your coach"), LE("سبب أخطائك وعلاجها، ومكان تخبره فيه عن هدفك", "Why your mistakes happen, the cure, and a place to say what you want"), "sparkles", covers: ["me.coach"]) { CoachFileView() }
         ])
     }
 
     private static var listening: PracticeDoor {
         PracticeDoor(id: .listening, title: LE("الاستماع", "Listening"), detail: LE("حلقات وكتب ومواقف حقيقية بمستواك", "Episodes, books and real situations at your level"),
-                     icon: "headphones", tint: AppTheme.accentTeal, kinds: [.situation, .episode, .part], options: [
+                     icon: "headphones", tint: AppTheme.accentTeal, kinds: [.situation, .episode, .part, .activity], options: [
             option("library", LE("مكتبة الاستماع", "Listening library"), LE("بودكاست وكتب ومسلسل وأخبار اليوم", "Podcasts, books, a drama series and today's news"), "books.vertical.fill") { LibraryView() },
             option("situations", LE("مواقف واقعية", "Real-life listening"), LE("أربعون حوارًا تسمعها أولًا دون النص", "Forty conversations, heard first without the text"), "ear.and.waveform") { SituationsView() },
-            option("audio-lessons", LE("دروس والهاتف مقفل", "Lessons with the phone locked"), LE("في السيارة أو المشي، وبصوتك فقط إن أردت", "In the car or walking, by voice alone if you like"), "lock.fill") { AudioLessonsView() },
+            option("audio-lessons", LE("دروس والهاتف مقفل", "Audio lessons"), LE("في السيارة أو المشي، وبصوتك فقط إن أردت", "In the car or walking, by voice alone if you like"), "lock.fill") { AudioLessonsView() },
             option("daily-episode", LE("حلقتك اليومية", "Your daily episode"), LE("بودكاست قصير جديد كل يوم", "A short new podcast every day"), "headphones") { DailyEpisodeView() },
             group("hear-write", LE("اكتب ما تسمعه", "Write what you hear"), LE("إملاء وتدريبات فهم قصيرة", "Dictation and short comprehension practice"), "pencil.and.outline", [
                 option("dictation", L("إملاء"), LE("استمع إلى جمل واكتبها", "Listen to sentences and write them"), "pencil.and.outline") { DictationChallengeView() },
-                option("listening", L("تدريب الاستماع"), LE("استمع واكتب ما سمعت", "Listen and type what you hear"), "ear.fill") { ListeningLabView() },
+                option("listening", L("تدريب الاستماع"), LE("ست جمل من مستواك تسمعها وتكتبها", "Six sentences at your level to hear and write"), "ear.fill") { ListeningLabView() },
                 option("skills-listening", LE("مقاطع قصيرة بأسئلة", "Short passages with questions"), LE("تعمل دون إنترنت", "They work offline"), "headphones", covers: ["skills"]) { ListeningComprehensionLabView() }
             ])
         ])
@@ -91,9 +109,9 @@ enum PracticeCatalog {
 
     private static var reading: PracticeDoor {
         PracticeDoor(id: .reading, title: LE("القراءة", "Reading"), detail: LE("مقالات وقصص، وشرح أي نص عندك", "Articles and stories, and help with any text of yours"),
-                     icon: "book.fill", tint: AppTheme.brandSecondary, kinds: [.article, .foundation], options: [
+                     icon: "book.fill", tint: AppTheme.brandSecondary, kinds: [.article, .foundation, .story, .own, .mytext, .activity], options: [
             option("articles", LE("مقالات بمستواك", "Articles at your level"), LE("ستون مقالًا بأسئلتها", "Sixty articles with their questions"), "doc.richtext") { ArticlesView() },
-            option("stories", LE("قصص تختار نهايتها", "Stories whose ending you choose"), LE("قصص متدرجة", "Graded stories"), "book.pages.fill") { StoryLibraryView() },
+            option("stories", LE("القصص", "Stories"), LE("قصص تختار نهايتها، وأخرى تقرؤها بأسئلة", "Stories whose ending you choose, and others to read with questions"), "book.pages.fill") { StoryLibraryView() },
             option("own-text", LE("حوّل نصك إلى درس", "Turn your text into a lesson"), LE("مقال تلصقه أو ملف تختاره", "An article you paste or a file you choose"), "doc.text.fill") { ImportTextView() },
             group("explain-any", LE("اشرح نصًا أو كلمة", "Explain a text or a word"), LE("صوّر لافتة، أو الصق نصًا، أو اكتب كلمة", "Photograph a sign, paste a text or write a word"), "text.viewfinder", [
                 option("explain-text", LE("اشرح أي نص", "Explain any text"), LE("ترجمة وشرح لما تصوّره أو تلصقه", "A translation and explanation of what you photograph or paste"), "text.viewfinder") { ExplainTextView() },
@@ -106,15 +124,15 @@ enum PracticeCatalog {
 
     private static var speaking: PracticeDoor {
         PracticeDoor(id: .speaking, title: LE("النطق والتكلم", "Pronunciation and speaking"), detail: LE("أصوات ونغمة ومواقف تتكلم فيها", "Sounds, tune, and situations to speak in"),
-                     icon: "waveform.and.mic", tint: AppTheme.streak, kinds: [.drill, .mission, .talk], options: [
+                     icon: "waveform.and.mic", tint: AppTheme.streak, kinds: [.drill, .mission, .talk, .sound, .rhythm, .activity], options: [
             option("missions", LE("مهمات تكلّم", "Speaking missions"), LE("ثمانون موقفًا، كل موقف ثلاث مرات بوقت أقصر", "Eighty situations, each three times with less time"), "person.wave.2.fill") { MissionsView() },
-            group("hard-sounds", LE("أصوات يصعب نطقها", "Hard sounds"), LE("p وb، وth، وغيرها: وحدها ثم داخل الجمل", "p and b, th and more: alone, then inside sentences"), "mouth.fill", [
-                option("sounds", LE("كيف يُنطق كل صوت", "How each sound is made"), LE("الفم والأذن ثم صوتك", "Mouth, ear, then your voice"), "mouth.fill") { SoundCourseView() },
+            group("hard-sounds", LE("الأصوات الصعبة", "Difficult sounds"), LE("p وb، وth، وغيرها: وحدها ثم داخل الجمل", "p and b, th and more: alone, then inside sentences"), "mouth.fill", [
+                option("sounds", LE("أصوات يصعب نطقها", "Hard sounds"), LE("كيف يخرج الصوت، ثم تسمعه، ثم تقوله", "How it is made, then hear it, then say it"), "mouth.fill") { SoundCourseView() },
                 option("sound-drills", LE("الأصوات الصعبة داخل الجمل", "Hard sounds in sentences"), LE("عشرون تدريبًا", "Twenty drills"), "waveform.and.mic") { SoundDrillsView() }
             ]),
             option("rhythm", LE("النبر والنغمة والكلام السريع", "Stress, tune and fast speech"), LE("لتُفهم من أول مرة", "To be understood the first time"), "waveform.path") { RhythmCourseView() },
             group("repeat", LE("ردّد وقلّد", "Repeat and imitate"), LE("جمل من دروسك، مع تقييم", "Sentences from your lessons, with a result"), "person.2.wave.2.fill", [
-                option("shadowing", LE("مدرّب النطق", "Pronunciation coach"), LE("قلّد جملًا من دروسك واعرف ما يحتاج تدريبًا", "Imitate sentences from your lessons and find what needs work"), "person.wave.2.fill") { ShadowingCoachView() },
+                option("shadowing", LE("قلّد النطق", "Imitate the pronunciation"), LE("قلّد جملًا من دروسك واعرف ما يحتاج تدريبًا", "Imitate sentences from your lessons and find what needs work"), "person.wave.2.fill") { ShadowingCoachView() },
                 option("pronunciation", LE("قل جملة من عندك", "Say a sentence of your own"), LE("واعرف الكلمات التي تحتاج تدريبًا", "And see which words need work"), "text.bubble.fill") { PronunciationLabView() },
                 option("echo", LE("ترديد في اللحظة نفسها", "Speak along"), LE("تكلّم مع الصوت نفسه، بالسماعة", "Talk together with the voice, with earphones"), "earbuds") { EchoShadowingView() }
             ]),
@@ -125,18 +143,18 @@ enum PracticeCatalog {
 
     private static var writing: PracticeDoor {
         PracticeDoor(id: .writing, title: LE("الكتابة", "Writing"), detail: LE("من الجملة إلى المقال، مع تصحيح", "From a sentence to an essay, with corrections"),
-                     icon: "pencil.line", tint: AppTheme.brand, kinds: [.writing, .produce], options: [
+                     icon: "pencil.line", tint: AppTheme.brand, kinds: [.writing, .produce, .activity], options: [
             option("writing-course", LE("تعلّم الكتابة", "Learn to write"), LE("ستون درسًا: خطة ونموذج ومسودة وقائمة تحقق", "Sixty lessons: plan, model, draft and checklist"), "pencil.line") { WritingCourseView() },
             option("produce", LE("اكتب الجملة بنفسك", "Write the sentence yourself"), LE("ترجمة وتصحيح وردود، دون خيارات جاهزة", "Translate, correct and reply, with nothing to choose from"), "square.and.pencil") { ProduceSetsView() },
             option("writing", LE("صحّح ما كتبته", "Correct what I wrote"), LE("اكتب فقرة واحصل على تقييم وتصحيح", "Write a paragraph and get feedback"), "pencil.and.scribble") { WritingCoachView() },
-            option("sentences", LE("رتّب الجملة", "Build the sentence"), LE("ركّب جملة من أجزائها", "Build a sentence from its parts"), "text.word.spacing") { SentenceBuilderView() },
+            option("sentences", LE("رتّب الجملة", "Build the sentence"), LE("ترى المعنى وتختار الكلمات بترتيبها", "See the meaning and choose the words in order"), "text.word.spacing") { SentenceBuilderView() },
             option("writing-studio", LE("رسائل وتقارير", "Letters and reports"), LE("مواضيع بتقييم يعمل دون إنترنت", "Topics with feedback that works offline"), "envelope.open.fill", covers: ["skills"]) { WritingStudioView() }
         ])
     }
 
     private static var grammar: PracticeDoor {
         PracticeDoor(id: .grammar, title: LE("القواعد والكلمات", "Grammar and words"), detail: LE("قواعد خطوة خطوة، والكلمات الأكثر استخدامًا", "Rules step by step, and the most-used words"),
-                     icon: "textformat", tint: AppTheme.accentTeal, kinds: [.grammar, .contrast, .words, .phrases], options: [
+                     icon: "textformat", tint: AppTheme.accentTeal, kinds: [.grammar, .contrast, .words, .phrases, .made], options: [
             group("grammar-all", LE("القواعد خطوة خطوة", "Grammar step by step"), LE("ستون درسًا، ومقارنة مع العربية، ومرجع سريع", "Sixty lessons, a comparison with Arabic and a quick reference"), "textformat", [
                 option("grammar-course", LE("دروس القواعد", "Grammar lessons"), LE("تكتب القاعدة بنفسك، ثم تُختبر بها بعد أيام", "Write each rule yourself, then be tested on it days later"), "textformat") { GrammarCourseView() },
                 option("contrast", LE("قواعد بالمقارنة مع العربية", "Grammar compared with Arabic"), LE("لماذا نخطئ هنا، وكيف نتجنب الخطأ", "Why we slip here, and how to avoid it"), "arrow.left.arrow.right", covers: ["tracks"]) { ContrastView() },
@@ -153,12 +171,12 @@ enum PracticeCatalog {
     private static var tests: PracticeDoor {
         PracticeDoor(id: .tests, title: LE("الاختبارات", "Tests"), detail: LE("مستواك، وIELTS، وSTEP، والمقابلات", "Your level, IELTS, STEP and interviews"),
                      icon: "checkmark.seal.fill", tint: AppTheme.gold, kinds: [], options: [
-            option("placement", L("اختبار تحديد المستوى"), LE("من 10 إلى 15 دقيقة، وأعده كل ثمانية أسابيع", "10 to 15 minutes; take it again every eight weeks"), "chart.bar.doc.horizontal") { PlacementTestView(startingLevel: DayPlanStore.shared.level) },
+            option("placement", L("اختبار تحديد المستوى"), LE("يدخل في يومك في وقته، ويمكنك أخذه الآن", "It joins your day when it is time, and you can take it now"), "chart.bar.doc.horizontal") { PlacementTestView(startingLevel: DayPlanStore.shared.level) },
             option("mock", LE("اختبار IELTS تجريبي", "IELTS mock test"), LE("استماع أو قراءة بتوقيت حقيقي", "Timed listening or reading"), "stopwatch.fill") { MockExamHubView() },
             option("ielts6", LE("الوصول إلى 6.0 في IELTS", "Reach 6.0 in IELTS"), LE("منهج مكثف بخطته ومؤشر جاهزيته", "An intensive programme with its plan and readiness"), "scope") { IELTSBandSixView() },
             option("step-forms", LE("نماذج STEP كاملة", "Full STEP tests"), LE("مئة سؤال موزعة كالاختبار الحقيقي", "A hundred questions, divided like the real test"), "doc.text.fill", covers: ["tracks"]) { STEPFormsView() },
-            option("prep", LE("تدريب STEP ومقابلات العمل", "STEP practice and job interviews"), LE("أسئلة قصيرة ومحاكي محادثة IELTS", "Short questions and an IELTS speaking simulator"), "doc.text.magnifyingglass") { AdvancedPreparationHubView() },
-            option("pathways", LE("هدفك من التعلّم", "Your reason for learning"), LE("سفر، عمل، دراسة، وغيرها", "Travel, work, study and more"), "signpost.right.fill") { LearningPathwaysView() }
+            option("prep", LE("STEP والمقابلات والمحادثة", "STEP, interviews and speaking"), LE("أسئلة STEP قصيرة، ومقابلات عمل، ومحادثة IELTS", "Short STEP questions, job interviews and IELTS speaking"), "doc.text.magnifyingglass") { AdvancedPreparationHubView() },
+            option("pathways", LE("هدفك من التعلّم", "Your reason for learning"), LE("طلاقة، أو عمل، أو IELTS، أو STEP", "Fluency, work, IELTS or STEP"), "signpost.right.fill") { LearningPathwaysView() }
         ])
     }
 

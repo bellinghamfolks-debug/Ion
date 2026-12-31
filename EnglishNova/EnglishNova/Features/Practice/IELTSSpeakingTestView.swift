@@ -94,8 +94,8 @@ struct IELTSSpeakingSimulatorView: View {
 
     private var examinerStatus: String {
         IELTSExaminerService.shared.isAvailable
-            ? L("يقيّم المصحح كل جزء على المعايير الأربعة: الطلاقة والترابط، والمفردات، والقواعد، والنطق. كل جزء يستهلك وحدتين.")
-            : L("سجّل الدخول ليقيّم المصحح إجاباتك. بدون تسجيل الدخول تُحفظ إجاباتك دون تقييم.")
+            ? LE("يقيّم المصحّح كل جزء على المعايير الأربعة: الطلاقة والترابط، والمفردات، والقواعد، والنطق. كل جزء يستهلك وحدتين.", "The examiner marks each part on the four criteria: fluency and coherence, vocabulary, grammar and pronunciation. Each part uses two units.")
+            : LE("سجّل الدخول ليقيّم المصحّح إجاباتك. بدون تسجيل الدخول تُحفظ إجاباتك دون تقييم.", "Sign in for the examiner to mark your answers. Without signing in, your answers are saved without marking.")
     }
 
     // MARK: - Part 1 and 3
@@ -211,7 +211,7 @@ struct IELTSSpeakingSimulatorView: View {
                 Text(L("متوسط الأجزاء المقيّمة، تقدير تدريبي وليس نتيجة رسمية.")).font(.caption).foregroundStyle(.secondary)
             }
             if !marking.isEmpty {
-                ProgressView(LE("المصحح يستمع إلى إجاباتك…", "The examiner is reviewing your answers…"))
+                ProgressView(LE("المصحّح يستمع إلى إجاباتك…", "The examiner is reviewing your answers…"))
             }
             if let markingNote {
                 Label(markingNote, systemImage: "info.circle").font(.caption).foregroundStyle(.secondary)
@@ -379,7 +379,7 @@ struct IELTSSpeakingSimulatorView: View {
             case .failure(let error):
                 markingNote = error == .limit
                     ? L("بلغت حد التقييم اليوم. إجاباتك محفوظة في التدريب.")
-                    : L("تعذر الوصول إلى المصحح لبعض الأجزاء.")
+                    : LE("تعذر الوصول إلى المصحّح لبعض الأجزاء.", "The examiner could not be reached for some parts.")
             }
             marking.remove(part)
             if phase == .results { record() }

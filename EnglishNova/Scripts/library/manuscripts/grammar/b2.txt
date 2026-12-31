@@ -159,7 +159,7 @@ E: The road was being cleaned when we arrived. | كان الطريق يُنظَ�
 >tr|ترجم: يمكن استعمال هذه البطاقة مرة واحدة فقط.||This card can only be used once. / This card can be used only once.|إمكان: can be.
 >say|أين هاتفك؟ قل إنه قيد الإصلاح||It's being repaired. / It is being repaired. / It's being fixed. / My phone is being repaired. / My phone is being fixed.|يُصلح الآن.
 >fix|صحح الجملة|The letters will be send tomorrow.|The letters will be sent tomorrow.|التصريف الثالث sent.
-<re|حولها إلى المبني للمجهول|They will open the new library in May.|The new library will be opened in May. / The new library will open in May.|will be مع التصريف الثالث.
+<re|حولها إلى المبني للمجهول|They will open the new library in May.|The new library will be opened in May. / In May, the new library will be opened.|will be مع التصريف الثالث.
 <fix|صحح الجملة|Dinner is being serve now.|Dinner is being served now.|التصريف الثالث.
 <re|أعد كتابتها وابدأ بـ He is believed|People believe that he lives in Spain.|He is believed to live in Spain. / He is believed to be living in Spain.|رأي عام غير منسوب: is believed to.
 <fill|أكمل بالمضارع التام المبني للمجهول من tell. اكتب الكلمات الناقصة|We ____ just ____ that the flight is late.|have been told|have been مع التصريف الثالث.

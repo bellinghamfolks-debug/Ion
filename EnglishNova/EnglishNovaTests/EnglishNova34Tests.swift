@@ -488,4 +488,50 @@ final class EnglishNova34Tests: XCTestCase {
         XCTAssertEqual(plan.first?.body.contains("12"), true)
         XCTAssertNotEqual(plan.dropFirst().first?.body.contains("12"), true)
     }
+
+    /// Ten minutes a day is enough to meet more than lessons.
+    func testShortDaysMeetTheRestOfTheAppToo() {
+        var others = Set<StudyItem.Kind>(), lessons = 0
+        for number in 0..<21 {
+            var value = input(10)
+            value.now = day(Double(number))
+            value.yesterday = ["review", "lesson", "say"]
+            let steps = DayPlanner.plan(value).steps
+            XCTAssertLessThanOrEqual(steps.reduce(0) { $0 + $1.item.minutes }, 16)
+            if steps.contains(where: { $0.item.kind == .lesson }) { lessons += 1 }
+            others.formUnion(steps.map(\.item.kind).filter { ![.review, .lesson, .say].contains($0) })
+        }
+        XCTAssertEqual(lessons, 14, "two days in three")
+        XCTAssertFalse(others.isEmpty)
+        var middle = input(10)
+        middle.yesterday = ["lesson"]
+        middle.lessons[0].part = 2
+        for number in 0..<3 { middle.now = day(Double(number)); XCTAssertTrue(DayPlanner.plan(middle).steps.contains { $0.item.kind == .lesson }, "a lesson that is half done is finished first") }
+    }
+
+    func testNoUnitIsSkippedOnWordsAlone() throws {
+        for level in try BundledContentLoader().loadCatalog().levels {
+            for unit in level.units {
+                let sentences = UnitMastery.sentences(for: unit, attempt: 1)
+                XCTAssertFalse(sentences.isEmpty, unit.id)
+                XCTAssertEqual(Set(sentences.map(\.id)).count, sentences.count, unit.id)
+                XCTAssertTrue(sentences.allSatisfy { $0.isCorrect($0.answer) && !$0.isCorrect("") }, unit.id)
+                XCTAssertEqual(UnitMastery.lessons(teaching: [sentences[0].answer], in: unit).isEmpty, false, unit.id)
+            }
+        }
+    }
+
+    func testTheExamPlanFollowsTheCoachToo() throws {
+        var value = input(90)
+        let guide = try guide()
+        value.library.append(item("g-a1-02", .grammar, .grammar, 15))
+        value.library += guide.items(value.progress)
+        value.coach = guide
+        let exam = ["listening", "reading", "writing", "correction"].map { DayStep(item: item($0, .exam, .grammar, 22), reason: StepReason(kind: .exam), block: 0) }
+        let steps = DayPlanner.joined(exam, value)
+        XCTAssertTrue(steps.contains { $0.item.kind == .made })
+        XCTAssertTrue(steps.contains { $0.item.id == "g-a1-02" })
+        XCTAssertTrue(steps.contains { $0.item.id == "writing" }, "the exam's own practice stays")
+        XCTAssertEqual(Set(steps.map(\.id)).count, steps.count)
+    }
 }

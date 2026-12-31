@@ -43,7 +43,21 @@ enum UnitMastery {
     }
 
     static func lessons(teaching words: Set<String>, in unit: CourseUnit) -> [Lesson] {
-        unit.lessons.filter { $0.vocabulary.contains { words.contains($0.english) } }
+        unit.lessons.filter { $0.vocabulary.contains { words.contains($0.english) } || $0.exercises.contains { $0.type == .translation && words.contains($0.answer) } }
+    }
+
+    /// Whole sentences to write, one from each lesson in turn. Words alone don't show that a unit's grammar is known,
+    /// so nobody skips a unit without them.
+    static func sentences(for unit: CourseUnit, attempt: Int, limit: Int = 6) -> [Exercise] {
+        var generator = SeededGenerator(seed: ExerciseSynthesizer.stableSeed("\(unit.id)-sentences-\(attempt)"))
+        var lists = unit.lessons.map { $0.exercises.filter { $0.type == .translation }.shuffled(using: &generator) }, result: [Exercise] = [], seen = Set<String>()
+        while result.count < limit, lists.contains(where: { !$0.isEmpty }) {
+            for index in lists.indices where !lists[index].isEmpty && result.count < limit {
+                let next = lists[index].removeFirst()
+                if seen.insert(next.answer.lowercased()).inserted { result.append(next) }
+            }
+        }
+        return result
     }
 }
 

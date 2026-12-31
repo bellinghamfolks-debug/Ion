@@ -248,6 +248,13 @@ enum DayPlanner {
                 add(made, reason(for: made), block: slot.block)
                 return
             }
+            // Every third short day practises something else from the app, but never in the middle of a lesson.
+            if input.minutes < 30, first, input.yesterday.contains(StudyItem.Kind.lesson.rawValue), lessons.first?.part != 2,
+               (Calendar.current.ordinality(of: .day, in: .era, for: input.now) ?? 0) % 3 == 0,
+               let other = pick([.listening, .reading, .writing, .grammar, .speaking], nil, room: slot.minutes, stretch: true), other.minutes <= slot.minutes + 4 {
+                add(other, reason(for: other), block: slot.block)
+                return
+            }
             while let lesson = lessons.first, first || left >= lesson.minutes * 3 / 4 {
                 lessons.removeFirst()
                 if first, lesson.part == nil, slot.minutes < lesson.minutes * 3 / 4 {
@@ -406,11 +413,15 @@ enum DayPlanner {
             step.block = result.indices.contains(start) ? result[start].block : 0
             result.insert(step, at: min(start, result.count))
         }
-        if input.minutes >= 45, let made = input.library.first(where: { $0.kind == .made }) { add(DayStep(item: made, reason: Builder(input, goal: input.minutes).reason(for: made), block: 0)) }
+        let builder = Builder(input, goal: input.minutes)
+        if input.minutes >= 45, let made = input.library.first(where: { $0.kind == .made }) { add(DayStep(item: made, reason: builder.reason(for: made), block: 0)) }
+        // What the coach wants most, beside the exam's own practice.
+        if input.minutes >= 60, let wish = input.library.filter({ $0.kind != .made && $0.minutes <= 16 && (builder.wishes[$0.key]?.rank ?? 99) < 9 })
+            .min(by: { (builder.wishes[$0.key]?.rank ?? 99) < (builder.wishes[$1.key]?.rank ?? 99) }) { add(DayStep(item: wish, reason: builder.reason(for: wish), block: 0)) }
         if let step = input.milestone, step.item.kind == .levelTest { add(step) }
         let most = max(input.minutes * 23 / 20, input.minutes + 5)
         while result.reduce(0, { $0 + $1.item.minutes }) > most,
-              let index = result.lastIndex(where: { [.grammar, .words, .lesson].contains($0.item.kind) || $0.item.id == "correction" }) { result.remove(at: index) }
+              let index = result.lastIndex(where: { $0.reason.kind != .coach && ([.grammar, .words, .lesson].contains($0.item.kind) || $0.item.id == "correction") }) { result.remove(at: index) }
         return result
     }
 

@@ -14,8 +14,11 @@ struct UnitTestView: View {
     @State private var stage: DelayedMastery.Stage = .new
     /// The unit was not studied, and this test showed that it need not be.
     @State private var skipped = false
+    /// Some of its lessons were never studied, so the test also asks for whole sentences.
+    @State private var untaught = false
 
     private var paper: UnitMastery.Paper { UnitMastery.paper(for: unit, attempt: attempt) }
+    private var sentences: [Exercise] { untaught ? UnitMastery.sentences(for: unit, attempt: attempt) : [] }
 
     var body: some View {
         let paper = paper
@@ -28,6 +31,7 @@ struct UnitTestView: View {
                 }
                 ForEach(Array(paper.choice.enumerated()), id: \.offset) { number, item in choice(item, number: number + 1) }
                 ForEach(Array(paper.typed.enumerated()), id: \.element.id) { number, word in typing(word, number: paper.choice.count + number + 1) }
+                ForEach(Array(sentences.enumerated()), id: \.element.id) { number, item in writing(item, number: paper.choice.count + paper.typed.count + number + 1) }
                 if score == nil { PrimaryButton(title: LE("صحّح الاختبار", "Mark my test"), systemImage: "checkmark.circle.fill") { mark(paper) } }
             }
             .padding(AppTheme.screenPadding)
@@ -40,7 +44,9 @@ struct UnitTestView: View {
     }
 
     private func refresh() async {
-        stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: await container.progressRepository.snapshot().knowledgeStates)
+        let progress = await container.progressRepository.snapshot()
+        stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: progress.knowledgeStates)
+        if score == nil { untaught = unit.lessons.contains { !Journey.isOver($0, progress) } }
     }
 
     private func choice(_ item: LibraryQuiz, number: Int) -> some View {
@@ -71,6 +77,16 @@ struct UnitTestView: View {
         }
     }
 
+    private func writing(_ item: Exercise, number: Int) -> some View {
+        InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)"), systemImage: "text.cursor") {
+            Text(item.promptAr).font(.body.weight(.semibold))
+            TextField(LE("إجابتك", "Your answer"), text: Binding(get: { typed[item.id] ?? "" }, set: { typed[item.id] = $0 }), axis: .vertical)
+                .textFieldStyle(.roundedBorder).autocorrectionDisabled()
+                .environment(\.layoutDirection, .leftToRight).disabled(score != nil)
+            if score != nil, missed.contains(item.answer) { SpokenEnglish(LfE("الصحيح: %@", "Right answer: %@", item.answer)).foregroundStyle(AppTheme.streak) }
+        }
+    }
+
     private func result(_ score: Double) -> some View {
         let passed = score >= UnitMastery.passMark
         return InfoCard(title: LfE("نتيجتك %@٪", "Your score: %@%", "\(Int((score * 100).rounded()))"), systemImage: passed ? "checkmark.seal.fill" : "arrow.uturn.backward.circle.fill", tint: passed ? AppTheme.success : AppTheme.warning) {
@@ -81,16 +97,18 @@ struct UnitTestView: View {
                                               : LE("نجحت. نعيد اختبارها بأسئلة أخرى بعد ثلاثة أيام، فإن نجحت حُسبت متقنة.", "Passed. In three days we test it again with other questions; pass that and it counts as mastered."))
                         : LE("لم تُتقن بعد. راجع هذه الدروس ثم أعد الاختبار بأسئلة أخرى.", "Not yet. Go over these lessons, then take it again with other questions."))
             ForEach(UnitMastery.lessons(teaching: missed, in: unit)) { lesson in NavigationLink(LE(lesson.titleAr, lesson.titleEn)) { LessonPlayerView(lesson: lesson) } }
-            Button(LE("اختبار جديد", "New test")) { attempt += 1; answers = [:]; typed = [:]; missed = []; self.score = nil }.buttonStyle(.bordered)
+            Button(LE("اختبار جديد", "New test")) { attempt += 1; answers = [:]; typed = [:]; missed = []; self.score = nil; skipped = false; Task { await refresh() } }.buttonStyle(.bordered)
         }
     }
 
     private func mark(_ paper: UnitMastery.Paper) {
         let wrongChoice = paper.choice.filter { answers[$0.id] != $0.answer }.map(\.answer)
         let wrongTyped = paper.typed.filter { StringSimilarity.score($0.english, typed[$0.id] ?? "") < 0.88 }.map(\.english)
-        missed = Set(wrongChoice + wrongTyped)
-        let total = max(1, paper.choice.count + paper.typed.count)
-        let value = Double(total - wrongChoice.count - wrongTyped.count) / Double(total)
+        let whole = sentences, wrongWhole = whole.filter { !$0.isCorrect(typed[$0.id] ?? "") }.map(\.answer)
+        missed = Set(wrongChoice + wrongTyped + wrongWhole)
+        let total = max(1, paper.choice.count + paper.typed.count + whole.count)
+        let value = Double(total - wrongChoice.count - wrongTyped.count - wrongWhole.count) / Double(total)
+        let complete = !whole.isEmpty
         score = value
         FeedbackSoundEngine.shared.play(value >= UnitMastery.passMark ? .milestone : .info)
         AccessibilityNotification.Announcement(LfE("نتيجتك %@ بالمئة. التفاصيل في أعلى الصفحة.", "You scored %@ percent. Details are at the top.", "\(Int((value * 100).rounded()))")).post()
@@ -105,7 +123,7 @@ struct UnitTestView: View {
             await container.progressRepository.recordPracticeSession(.init(
                 id: UUID().uuidString, domain: .vocabulary, sourceID: stage == .due ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
                 level: level, score: counted, minutes: 8, createdAt: .now, details: []))
-            if value >= Journey.skipMark {
+            if value >= Journey.skipMark, complete {
                 let progress = await container.progressRepository.snapshot(), known = unit.lessons.filter { !Journey.isOver($0, progress) }
                 for lesson in known { await container.progressRepository.recordKnowledge(itemID: Journey.skipID(lesson.id), score: value, at: .now) }
                 skipped = !known.isEmpty

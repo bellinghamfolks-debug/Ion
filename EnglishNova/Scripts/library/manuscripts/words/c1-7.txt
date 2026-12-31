@@ -1,0 +1,167 @@
+abundance|noun|وفرة|in abundance|بوفرة|Figs grow here in abundance, so nobody sells them.|ينمو التين هنا بوفرة، فلا أحد يبيعه.
+accreditation|noun|اعتماد رسمي لمؤسسة|lose its accreditation|يفقد اعتماده|The college lost its accreditation after the inspection.|فقدت الكلية اعتمادها بعد التفتيش.
+acquisition|noun|اكتساب، استحواذ|language acquisition|اكتساب اللغة|Sleep plays a surprising role in language acquisition.|يؤدي النوم دورًا مدهشًا في اكتساب اللغة.
+admissible|adjective|مقبول أمام المحكمة|admissible evidence|دليل مقبول|Is a secret recording admissible as evidence?|هل التسجيل السري مقبول دليلًا؟
+adversarial|adjective|قائم على الخصومة|an adversarial relationship|علاقة خصومة|Meetings became less adversarial once we moved the table.|صارت الاجتماعات أقل خصومة حين حركنا الطاولة.
+allegiance|noun|ولاء لوطن أو قضية|swear allegiance|يقسم على الولاء|New citizens swear allegiance to the constitution.|يقسم المواطنون الجدد على الولاء للدستور.
+allocation|noun|تخصيص الموارد|a fair allocation|تخصيص عادل|Nurses had no part in the allocation of beds.|لم يكن للممرضين دور في تخصيص الأسرّة.
+amendment|noun|تعديل على قانون أو نص|propose an amendment|يقترح تعديلًا|She proposed an amendment that changed a single comma.|اقترحت تعديلًا غيّر فاصلة واحدة.
+ancestry|noun|أصل ونسب|of Syrian ancestry|من أصل سوري|He traced his ancestry back to a family of glassmakers.|تتبع نسبه إلى عائلة من صناع الزجاج.
+annotate|verb|يعلّق على النص بحواشٍ|annotate the text|يعلّق على النص|Her copy of the play was annotated in green ink.|كانت على نسختها من المسرحية تعليقات بحبر أخضر.
+antagonist|noun|الشخصية المضادة للبطل|the story's antagonist|خصم بطل القصة|In this novel, the antagonist is a perfectly polite banker.|خصم البطل في هذه الرواية مصرفي مهذب تمامًا.
+appendix|noun|ملحق في آخر الكتاب|see the appendix|انظر الملحق|Full results are given in the appendix.|ترد النتائج الكاملة في الملحق.
+arbitration|noun|تحكيم لفض النزاع|go to arbitration|يلجأ إلى التحكيم|Both sides agreed to go to arbitration instead of court.|اتفق الطرفان على اللجوء إلى التحكيم بدلًا من المحكمة.
+assertion|noun|تأكيد دون برهان كافٍ|a bold assertion|تأكيد جريء|That's a bold assertion for a man without a source.|هذا تأكيد جريء من رجل لا مصدر لديه.
+attrition|noun|استنزاف وتناقص تدريجي|a war of attrition|حرب استنزاف|Bedtime with twins is a war of attrition.|وقت النوم مع توأمين حرب استنزاف.
+auditory|adjective|سمعي|an auditory signal|إشارة سمعية|Every crossing should have an auditory signal.|ينبغي أن يكون في كل معبر إشارة سمعية.
+authenticity|noun|أصالة وصحة النسبة|doubt its authenticity|يشك في أصالته|Two experts doubted the authenticity of the signature.|شك خبيران في صحة نسبة التوقيع.
+autopsy|noun|تشريح الجثة|carry out an autopsy|يُجري تشريحًا|An autopsy showed that he had died of natural causes.|أظهر التشريح أنه توفي لأسباب طبيعية.
+bibliography|noun|قائمة المراجع|a short bibliography|قائمة مراجع قصيرة|Every essay must end with a bibliography.|يجب أن ينتهي كل مقال بقائمة المراجع.
+blueprint|noun|مخطط يُحتذى|a blueprint for reform|مخطط للإصلاح|Their small school became a blueprint for the whole country.|صارت مدرستهم الصغيرة مخططًا يُحتذى في البلاد كلها.
+camaraderie|noun|روح الزمالة|a sense of camaraderie|شعور بالزمالة|What I miss about the night shift is the camaraderie.|ما أفتقده من النوبة الليلية هو روح الزمالة.
+causality|noun|علاقة السبب بالنتيجة|prove causality|يثبت السببية|Correlation is easy to find; causality is hard to prove.|الترابط سهل الاكتشاف، أما السببية فصعبة الإثبات.
+citation|noun|إحالة إلى مصدر|a missing citation|إحالة ناقصة|One missing citation can look like theft.|قد تبدو إحالة ناقصة واحدة كأنها سرقة.
+civic|adjective|مدني يخص المواطنين|civic duty|واجب مدني|Voting is a civic duty, even when it rains.|التصويت واجب مدني حتى حين تمطر.
+cognition|noun|عمليات الإدراك والتفكير|human cognition|الإدراك البشري|How does bilingualism affect cognition in old age?|كيف تؤثر الثنائية اللغوية في الإدراك عند الشيخوخة؟
+coherence|noun|ترابط الأفكار|lack coherence|يفتقر إلى الترابط|His argument had energy but lacked coherence.|كانت في حجته حيوية لكنها افتقرت إلى الترابط.
+collateral|noun|ضمان للقرض|use the house as collateral|يجعل البيت ضمانًا|They put up the farm as collateral for the loan.|قدموا المزرعة ضمانًا للقرض.
+commentary|noun|تعليق صوتي أو كتابي على حدث|live commentary|تعليق مباشر|I follow every match through the radio commentary.|أتابع كل مباراة عبر التعليق الإذاعي.
+compile|verb|يجمع ويصنف في مرجع|compile a list|يعد قائمة مجمعة|It took her six years to compile the dictionary.|احتاجت إلى ست سنوات لتجمع القاموس.
+complicity|noun|تواطؤ|deny complicity|ينكر التواطؤ|He denied any complicity in the cover-up.|أنكر أي تواطؤ في التستر.
+confound|verb|يخالف التوقعات فيربكها|confound the critics|يخيّب ظن النقاد|She confounded her doctors by walking out unaided.|أربكت توقعات أطبائها حين خرجت ماشية دون مساعدة.
+conglomerate|noun|مجموعة شركات ضخمة|a media conglomerate|مجموعة إعلامية ضخمة|A media conglomerate owns both of the "rival" newspapers.|تملك مجموعة إعلامية ضخمة الصحيفتين «المتنافستين» كلتيهما.
+contraband|noun|بضائع مهربة|smuggle contraband|يهرّب الممنوعات|Customs officers found the contraband inside a coffin.|عثر رجال الجمارك على البضائع المهربة داخل تابوت.
+correlate|verb|يترابط إحصائيًا|correlate with income|يترابط مع الدخل|Height at age two correlates with adult height.|يترابط الطول في سن الثانية مع الطول عند البلوغ.
+counterfeit|adjective|مزوّر|counterfeit money|نقود مزورة|Our cashier can feel a counterfeit note at once.|تستطيع أمينة صندوقنا أن تميز الورقة المزورة باللمس فورًا.
+cryptic|adjective|مبهم كأنه شفرة|a cryptic message|رسالة مبهمة|He left a cryptic message: "Not the blue one."|ترك رسالة مبهمة: «ليس الأزرق».
+curator|noun|أمين متحف|the museum's curator|أمينة المتحف|The curator let blind visitors touch the statues.|سمحت أمينة المتحف للزوار المكفوفين بلمس التماثيل.
+cursory|adjective|متعجل سطحي|a cursory glance|نظرة متعجلة|After a cursory glance at my ticket, he let me in.|سمح لي بالدخول بعد نظرة متعجلة إلى تذكرتي.
+cyclical|adjective|دوري يتكرر|cyclical demand|طلب دوري|Housing markets are cyclical, whatever the salesman tells you.|أسواق العقار دورية مهما قال لك البائع.
+deadlock|noun|انسداد في المفاوضات|break the deadlock|يكسر الجمود|A joke about the coffee finally broke the deadlock.|كسرت نكتة عن القهوة الجمود أخيرًا.
+decorum|noun|لياقة ووقار|a sense of decorum|حس اللياقة|Parliament has forgotten all sense of decorum.|نسي البرلمان كل حس باللياقة.
+deduction|noun|استنتاج منطقي، خصم|a logical deduction|استنتاج منطقي|From the wet shoes, it was a simple deduction.|كان الاستنتاج بسيطًا من الحذاء المبلل.
+defamation|noun|تشهير وتشويه سمعة|sue for defamation|يقاضي بتهمة التشهير بالسمعة|The actor sued the magazine for defamation.|قاضى الممثل المجلة بتهمة التشهير.
+demographic|adjective|سكاني|demographic change|تغير سكاني|Demographic change has emptied many village schools.|أفرغ التغير السكاني كثيرًا من مدارس القرى.
+derivation|noun|أصل الكلمة واشتقاقها|the derivation of a word|اشتقاق كلمة|Do you know the derivation of the word "salary"?|هل تعرف أصل كلمة «راتب» بالإنجليزية؟
+detachment|noun|تجرد من العاطفة|professional detachment|تجرد مهني|Surgeons need a certain professional detachment.|يحتاج الجراحون إلى قدر من التجرد المهني.
+dichotomy|noun|ثنائية متضادة|a false dichotomy|ثنائية زائفة|"Talent or work" is a false dichotomy.|«الموهبة أو العمل» ثنائية زائفة عند من جرّب الاثنين.
+digression|noun|استطراد|a long digression|استطراد طويل|After a long digression about bees, he returned to taxes.|بعد استطراد طويل عن النحل عاد إلى الضرائب.
+diligence|noun|اجتهاد وعناية|reward her diligence|يكافئ اجتهادها|Her diligence was rewarded with a room of her own.|كوفئ اجتهادها بغرفة خاصة بها.
+discretion|noun|كتمان وحسن تصرف|at your discretion|حسب تقديرك|Tips are entirely at your discretion.|الإكرامية متروكة تمامًا لتقديرك وحدك.
+dissertation|noun|رسالة جامعية|write a dissertation|يكتب رسالة جامعية|He wrote his dissertation on the history of soap.|كتب رسالته الجامعية عن تاريخ الصابون.
+distortion|noun|تشويه في الصوت أو المعنى|without distortion|دون تشويه|These speakers play loud music without distortion.|تشغّل هذه السماعات الموسيقى العالية دون تشويه.
+dominance|noun|هيمنة|market dominance|هيمنة على السوق|Its market dominance lasted until the first cheap copy.|دامت هيمنته على السوق حتى ظهور أول نسخة رخيصة.
+embargo|noun|حظر تجاري|lift the embargo|يرفع الحظر|Prices fell as soon as the embargo was lifted.|انخفضت الأسعار حالما رُفع الحظر.
+enterprise|noun|منشأة ومشروع تجاري|a family enterprise|مشروع عائلي|What began as a family enterprise now employs thousands.|ما بدأ مشروعًا عائليًا يوظف الآن آلافًا.
+erosion|noun|تآكل|soil erosion|تآكل التربة|Tree roots protect the hillside from erosion.|تحمي جذور الأشجار سفح التل من التآكل.
+exile|noun|منفى|live in exile|يعيش في المنفى|She wrote her most cheerful poems in exile.|كتبت أكثر قصائدها مرحًا في المنفى.
+extradite|verb|يسلّم متهمًا لدولة أخرى|be extradited to France|يُسلَّم إلى فرنسا|A judge refused to extradite him on health grounds.|رفض قاضٍ تسليمه لأسباب صحية.
+fiscal|adjective|متعلق بمالية الدولة|the fiscal year|السنة المالية|In many countries, the fiscal year doesn't begin in January.|في بلدان كثيرة لا تبدأ السنة المالية في يناير.
+fluctuation|noun|تذبذب|price fluctuations|تذبذب الأسعار|Small farmers suffer most from price fluctuations.|صغار المزارعين هم الأكثر تضررًا من تذبذب الأسعار.
+foreclosure|noun|حجز العقار لعدم السداد|face foreclosure|يواجه حجز بيته|After missing four payments, they faced foreclosure.|بعد أربع دفعات متأخرة واجهوا حجز البيت.
+formality|noun|إجراء شكلي|a mere formality|مجرد إجراء شكلي|He was told the interview was a mere formality.|قيل له إن المقابلة مجرد إجراء شكلي.
+generalization|noun|تعميم|a sweeping generalization|تعميم جارف|"Cats are cold" is a sweeping generalization.|«القطط باردة المشاعر» تعميم جارف، وقطتي دليل على ذلك.
+heir|noun|وريث|the sole heir|الوريث الوحيد|To general surprise, the gardener was the sole heir.|لدهشة الجميع كان البستاني الوريث الوحيد.
+immerse|verb|ينغمس|immerse yourself in the language|انغمس في اللغة|She immersed herself in the language by working in a bakery.|انغمست في اللغة بالعمل في مخبز.
+impartiality|noun|حياد ونزاهة في الحكم|question his impartiality|يشكك في حياده|Fans questioned the referee's impartiality after he hugged the coach.|شكك المشجعون في حياد الحكم بعد أن عانق المدرب.
+incidence|noun|معدل حدوث المرض|a high incidence of asthma|معدل مرتفع للربو|Cleaner buses reduced the incidence of asthma.|خفضت الحافلات الأنظف معدل الإصابة بالربو.
+inference|noun|استدلال مما لم يُصرح به|draw an inference|يستدل|What inference can we draw from his silence?|ما الذي نستدل عليه من صمته؟
+inquest|noun|تحقيق رسمي في الوفاة|open an inquest|يفتح تحقيقًا في الوفاة|An inquest into the sailor's death opens on Monday.|يبدأ يوم الاثنين التحقيق في وفاة البحار.
+inscription|noun|نقش كتابي|a Latin inscription|نقش لاتيني|I traced the inscription on the ring with my fingernail.|تتبعت النقش على الخاتم بظفري.
+insurgent|noun|متمرد مسلح|armed insurgents|متمردون مسلحون|Insurgents seized the radio station before dawn.|استولى المتمردون على محطة الإذاعة قبل الفجر.
+intermediary|noun|وسيط بين طرفين|act as an intermediary|يعمل وسيطًا|A retired teacher acted as intermediary between the gangs.|عمل معلم متقاعد وسيطًا بين العصابتين.
+intuition|noun|حدس|trust your intuition|ثق بحدسك|My intuition told me to check the oven again.|قال لي حدسي أن أتفقد الفرن ثانية.
+itinerary|noun|خط سير الرحلة|plan an itinerary|يضع خط سير|Our itinerary allows forty minutes for the whole of Rome.|يخصص خط سير رحلتنا أربعين دقيقة لروما كلها.
+jurisdiction|noun|ولاية قضائية واختصاص|outside our jurisdiction|خارج اختصاصنا|Crimes at sea fall under a different jurisdiction.|تقع الجرائم في البحر ضمن ولاية قضائية مختلفة.
+lapse|noun|هفوة وسهو مؤقت|a lapse of memory|زلة ذاكرة|Forgive the lapse; I've known your name for years.|اعذر الهفوة، فأنا أعرف اسمك منذ سنوات.
+levy|verb|يفرض ضريبة|levy a tax|يفرض ضريبة|The city plans to levy a tax on empty houses.|تنوي المدينة أن تفرض ضريبة على البيوت الخالية.
+lineage|noun|سلالة|a royal lineage|سلالة ملكية|His camels have a longer recorded lineage than he does.|لإبله سلالة مسجلة أطول من سلالته.
+linguistic|adjective|لغوي|linguistic diversity|تنوع لغوي|This valley is famous for its linguistic diversity.|يشتهر هذا الوادي بتنوعه اللغوي.
+livelihood|noun|مصدر رزق|lose their livelihood|يفقدون مصدر رزقهم|When the lake dried, a whole village lost its livelihood.|حين جفت البحيرة فقدت قرية كاملة مصدر رزقها.
+lobbyist|noun|صاحب ضغط على المشرعين|a tobacco lobbyist|ممثل ضغط لشركات التبغ|A former health minister now works as a tobacco lobbyist.|يعمل وزير صحة سابق الآن ممثل ضغط لشركات التبغ.
+malfunction|noun|خلل في آلة|a technical malfunction|خلل تقني|A minor malfunction in the brakes delayed takeoff.|أخّر خلل بسيط في المكابح الإقلاع.
+malpractice|noun|إهمال مهني|medical malpractice|إهمال طبي|He was accused of malpractice for ignoring the scan.|اتُّهم بالإهمال الطبي لأنه تجاهل صورة الأشعة.
+manifesto|noun|بيان مبادئ حزب|the party's manifesto|بيان الحزب الانتخابي|Few voters read a manifesto to the last page.|قليل من الناخبين يقرأ بيان الحزب إلى آخر صفحة.
+manuscript|noun|مخطوطة|the original manuscript|المخطوطة الأصلية|Coffee stains cover the original manuscript.|تغطي بقع القهوة المخطوطة الأصلية.
+mediation|noun|وساطة|family mediation|وساطة أسرية|Mediation is cheaper than a lawyer and usually kinder.|الوساطة أرخص من المحامي وألطف عادة.
+memoir|noun|مذكرات شخصية منشورة|publish a memoir|ينشر مذكراته|Her memoir begins on the day she lost her sight.|تبدأ مذكراتها باليوم الذي فقدت فيه بصرها.
+metropolis|noun|حاضرة كبرى|a modern metropolis|حاضرة حديثة|In forty years, a fishing village became a metropolis.|صارت قرية صيد حاضرة كبرى في أربعين سنة.
+moratorium|noun|تعليق مؤقت لنشاط|a moratorium on building|تعليق مؤقت للبناء|Residents are demanding a moratorium on new hotels.|يطالب السكان بتعليق مؤقت لبناء الفنادق الجديدة.
+mortality|noun|معدل الوفيات|infant mortality|وفيات الرضع|Clean water did more to cut infant mortality than any drug.|خفض الماء النظيف وفيات الرضع أكثر من أي دواء.
+motif|noun|عنصر متكرر في عمل فني|a recurring motif|عنصر متكرر|Locked doors are a recurring motif in her novels.|الأبواب المقفلة عنصر متكرر في رواياتها.
+neurological|adjective|متعلق بالجهاز العصبي|a neurological disorder|اضطراب عصبي|Migraine is a neurological disorder, not just a headache.|الشقيقة اضطراب عصبي لا مجرد صداع.
+novelty|noun|جِدّة وطرافة|the novelty of snow|جِدّة الثلج|For children from the desert, snow was a delightful novelty.|كان الثلج لأطفال الصحراء طرافة ممتعة.
+nutrient|noun|عنصر غذائي|essential nutrients|عناصر غذائية أساسية|Boiling vegetables too long washes out their nutrients.|غلي الخضار طويلًا يذهب بعناصرها الغذائية.
+outcry|noun|احتجاج شعبي غاضب|a public outcry|احتجاج شعبي|A public outcry saved the old cinema.|أنقذ احتجاج شعبي السينما القديمة من الهدم.
+outlay|noun|نفقات أولية|the initial outlay|النفقات الأولية|Solar panels repay the initial outlay in about eight years.|تسترد الألواح الشمسية نفقاتها الأولية في نحو ثماني سنوات.
+overdue|adjective|متأخر عن موعده|an overdue library book|كتاب مكتبة متأخر|He returned a book that was sixty years overdue.|أعاد كتابًا متأخرًا عن موعده ستين سنة.
+parity|noun|تكافؤ|pay parity|تكافؤ الأجور|Players on the women's team finally won pay parity.|حصلت لاعبات فريق السيدات أخيرًا على تكافؤ الأجور.
+patent|noun|براءة اختراع|apply for a patent|يطلب براءة اختراع|She holds a patent on a folding white cane.|تملك براءة اختراع لعصا بيضاء قابلة للطي.
+patronage|noun|رعاية ودعم من ذي نفوذ|under royal patronage|برعاية ملكية|Under royal patronage, the orchestra never lacked violins.|لم تنقص الأوركسترا كمنجات قط وهي برعاية ملكية.
+persona|noun|شخصية يظهر بها للناس|his public persona|شخصيته أمام الناس|His public persona is loud; at home he whispers.|شخصيته أمام الناس صاخبة، أما في البيت فيهمس.
+petition|noun|عريضة|sign a petition|يوقّع عريضة|Nine thousand people signed the petition in a week.|وقّع تسعة آلاف شخص العريضة في أسبوع.
+precaution|noun|احتياط|as a precaution|على سبيل الاحتياط|As a precaution, I packed two pairs of glasses.|حزمت نظارتين على سبيل الاحتياط.
+prevalence|noun|مدى الانتشار|the prevalence of diabetes|مدى انتشار السكري|Surveys underestimate the prevalence of loneliness.|تقلل الاستطلاعات من مدى انتشار الوحدة.
+privatize|verb|يخصخص|privatize the railways|يخصخص السكك الحديدية|Twenty years after they privatized the railways, trains are still late.|بعد عشرين سنة من خصخصة السكك ما زالت القطارات تتأخر.
+prognosis|noun|توقع مسار المرض|a good prognosis|توقعات جيدة للشفاء|With early treatment, the prognosis is excellent.|مع العلاج المبكر تكون توقعات الشفاء ممتازة.
+prose|noun|نثر|clear prose|نثر واضح|He writes clear prose and terrible poetry.|يكتب نثرًا واضحًا وشعرًا رديئًا جدًا.
+provision|noun|توفير، بند في اتفاق|the provision of care|توفير الرعاية|A new law covers the provision of sign language interpreters.|يشمل قانون جديد توفير مترجمي لغة الإشارة.
+proxy|noun|وكيل ينوب عنه|vote by proxy|يصوّت بالوكالة|If you're away, you can vote by proxy.|إن كنت مسافرًا فيمكنك أن تصوّت بالوكالة.
+ransom|noun|فدية|demand a ransom|يطلب فدية|Hackers demanded a ransom to unlock the hospital's files.|طلب قراصنة فدية ليفتحوا ملفات المستشفى.
+rebellion|noun|تمرد|an open rebellion|تمرد صريح|Dyeing his hair was his one act of rebellion.|كان صبغ شعره فعل التمرد الوحيد في حياته.
+reconciliation|noun|مصالحة|a tearful reconciliation|مصالحة باكية|Their reconciliation took place over a plate of dates.|تمت مصالحتهما حول طبق من التمر.
+referendum|noun|استفتاء شعبي|hold a referendum|يُجري استفتاءً|Switzerland often holds a referendum on local questions.|كثيرًا ما تُجري سويسرا استفتاءً في مسائل محلية.
+refurbish|verb|يجدد أثاث مكان|refurbish the hotel|يجدد الفندق|They refurbished the hotel without closing a single floor.|جددوا الفندق دون إغلاق طابق واحد.
+rehabilitate|verb|يعيد تأهيل|rehabilitate offenders|يعيد تأهيل المخالفين|This farm rehabilitates offenders by teaching them to breed horses.|تعيد هذه المزرعة تأهيل المخالفين بتعليمهم تربية الخيل.
+remission|noun|خمود أعراض المرض|in remission|في مرحلة خمود المرض|Her cancer has been in remission for five years.|السرطان عندها خامد منذ خمس سنوات.
+replica|noun|نسخة مطابقة|an exact replica|نسخة مطابقة تمامًا|You can explore a replica of the cave by touch.|يمكنك أن تستكشف نسخة مطابقة من الكهف باللمس.
+rift|noun|صدع في علاقة|heal the rift|يرأب الصدع|A birthday card began to heal the rift between them.|بدأت بطاقة عيد ميلاد ترأب الصدع بينهما.
+safeguard|verb|يصون من الضرر|safeguard your privacy|يصون خصوصيتك|New rules safeguard the privacy of patients.|تصون قواعد جديدة خصوصية المرضى.
+saturate|verb|يُشبع بالماء أو غيره|saturate the market|يُشبع السوق|After a week of rain, the ground was saturated.|تشبعت الأرض بالماء بعد أسبوع من المطر.
+sediment|noun|رواسب|a layer of sediment|طبقة رواسب|Let the coffee stand until the sediment sinks.|اترك القهوة حتى تهبط الرواسب.
+segregation|noun|فصل بين فئات الناس|racial segregation|الفصل العنصري|Segregation on the city's buses ended after a year of protest.|انتهى الفصل العنصري في حافلات المدينة بعد سنة من الاحتجاج.
+serendipity|noun|مصادفة سعيدة|pure serendipity|محض مصادفة سعيدة|By pure serendipity, my seat was next to my old teacher.|بمحض مصادفة سعيدة كان مقعدي بجانب معلمي القديم.
+simulation|noun|محاكاة|a computer simulation|محاكاة حاسوبية|Pilots practice engine failure in a simulation.|يتدرب الطيارون على تعطل المحرك في محاكاة.
+skepticism|noun|تشكك صحي|healthy skepticism|تشكك صحي نافع|Read miracle diets with healthy skepticism.|اقرأ عن الحميات العجيبة بتشكك صحي نافع.
+smuggle|verb|يهرّب بضاعة أو شخصًا سرًا|smuggle it out|يهربه إلى الخارج|She smuggled the letters out inside a loaf of bread.|هرّبت الرسائل داخل رغيف خبز.
+speculation|noun|تكهنات|wild speculation|تكهنات جامحة|His absence led to wild speculation in the staff room.|أدى غيابه إلى تكهنات جامحة في غرفة الموظفين.
+stereotype|noun|صورة نمطية|challenge a stereotype|يتحدى صورة نمطية|A blind photographer challenges every stereotype we have.|يتحدى مصور كفيف كل صورة نمطية لدينا.
+stimulus|noun|محفز خارجي|respond to a stimulus|يستجيب لمحفز|Newborns respond to any stimulus that sounds like a voice.|يستجيب المواليد لأي محفز يشبه الصوت البشري.
+subpoena|noun|أمر قضائي بالحضور|issue a subpoena|يصدر أمرًا بالحضور|He ignored the first subpoena and regretted it.|تجاهل أول أمر قضائي بالحضور ثم ندم.
+subsistence|noun|كفاف العيش|subsistence farming|زراعة الكفاف|Most families there live by subsistence farming.|تعيش معظم الأسر هناك على زراعة الكفاف.
+succession|noun|تعاقب، خلافة في منصب|in quick succession|في تعاقب سريع|Three guests sneezed in quick succession.|عطس ثلاثة ضيوف في تعاقب سريع كأنهم اتفقوا.
+suffrage|noun|حق التصويت|women's suffrage|حق المرأة في التصويت|New Zealand granted women's suffrage in 1893.|منحت نيوزيلندا المرأة حق التصويت عام 1893.
+surcharge|noun|رسم إضافي|a fuel surcharge|رسم وقود إضافي|There's a surcharge for paying by card.|هناك رسم إضافي على الدفع بالبطاقة.
+symmetry|noun|تناظر|perfect symmetry|تناظر تام|Run your hand over the vase and feel its symmetry.|مرر يدك على المزهرية وتحسس تناظرها.
+tariff|noun|تعرفة جمركية|impose a tariff|يفرض تعرفة|A tariff on steel raised the price of tins.|رفعت تعرفة على الفولاذ سعر العلب.
+tenure|noun|مدة شغل المنصب|during her tenure|أثناء توليها المنصب|During her tenure, the library never closed on a Sunday.|أثناء توليها المنصب لم تغلق المكتبة يوم أحد قط.
+terrain|noun|طبيعة الأرض|rough terrain|أرض وعرة|My guide dog handles rough terrain better than I do.|يتعامل كلبي المرشد مع الأرض الوعرة أفضل مني.
+testament|noun|دليل حي على|a testament to her patience|دليل على صبرها|The garden is a testament to thirty years of patience.|الحديقة دليل حي على ثلاثين سنة من الصبر.
+threshold|noun|عتبة وحد أدنى|a low pain threshold|قدرة قليلة على احتمال الألم|Families below the income threshold pay nothing.|لا تدفع الأسر التي دخلها تحت الحد الأدنى شيئًا.
+treason|noun|خيانة عظمى|commit treason|يرتكب خيانة عظمى|He was tried for treason and later put on a stamp.|حوكم بتهمة الخيانة العظمى ثم وُضعت صورته على طابع.
+treatise|noun|رسالة بحثية مطولة|a treatise on bees|رسالة بحثية عن النحل|He published a three-volume treatise on knots.|نشر رسالة بحثية في ثلاثة مجلدات عن العُقد.
+truce|noun|هدنة|call a truce|يعقد هدنة|Let's call a truce until the washing-up is done.|لنعقد هدنة حتى ننتهي من غسل الصحون.
+unison|noun|صوت واحد وتزامن|in unison|بصوت واحد|"Not again!" they shouted in unison.|صاحوا بصوت واحد: «ليس مرة أخرى!»
+upheaval|noun|انقلاب وتغير عنيف|political upheaval|اضطراب سياسي عنيف|Moving schools twice was a great upheaval for the children.|كان تغيير المدرسة مرتين انقلابًا كبيرًا في حياة الأطفال.
+usher|verb|يرافقه إلى مكانه|usher us to our seats|يرافقنا إلى مقاعدنا|A boy with a torch ushered us to our seats.|رافقنا صبي يحمل مصباحًا إلى مقاعدنا.
+variable|noun|متغير|control every variable|يضبط كل متغير|Change one variable at a time, or you'll learn nothing.|غيّر متغيرًا واحدًا كل مرة وإلا فلن تتعلم شيئًا.
+viability|noun|قابلية المشروع للاستمرار|commercial viability|الجدوى التجارية|Investors doubted the commercial viability of square eggs.|شك المستثمرون في الجدوى التجارية لبيض مربع.
+vocation|noun|مهنة يشعر أنه خُلق لها|find your vocation|يجد رسالته المهنية|He found his vocation at sixty: repairing accordions.|وجد في الستين المهنة التي خُلق لها: إصلاح الأكورديون.
+whistleblower|noun|كاشف فساد مؤسسته|protect whistleblowers|يحمي كاشفي الفساد|A whistleblower sent the figures to three newspapers.|أرسل أحد كاشفي الفساد الأرقام إلى ثلاث صحف.
+windfall|noun|مال غير متوقع|an unexpected windfall|مال جاء دون توقع|She spent the windfall on a new roof and one good dinner.|أنفقت المال غير المتوقع على سقف جديد وعشاء جيد واحد.
+yardstick|noun|مقياس يُحكم به|a useful yardstick|مقياس نافع|Marks are a poor yardstick of curiosity.|الدرجات مقياس ضعيف للفضول وحب المعرفة.
+a blank check|phrase|تفويض مطلق|give him a blank check|يمنحه تفويضًا مطلقًا|I asked for advice; I didn't give you a blank check.|طلبت نصيحة ولم أمنحك تفويضًا مطلقًا.
+a catch-22|phrase|مأزق دائري لا مخرج منه|caught in a catch-22|عالق في مأزق دائري|No job without experience, no experience without a job: it's a catch-22.|لا عمل دون خبرة ولا خبرة دون عمل: مأزق دائري.|/ə ˌkætʃ twɛnti ˈtu/
+a fly in the ointment|phrase|منغّص صغير يفسد الكل|there's always a fly in the ointment|هناك دائمًا ما ينغّص|There was a fly in the ointment: the neighbor's new drum kit.|كان هناك ما ينغّص علينا: طبول الجار الجديدة.
+a leap of faith|phrase|مجازفة تقوم على الثقة|take a leap of faith|يجازف واثقًا|Marrying after three weeks was a leap of faith.|كان الزواج بعد ثلاثة أسابيع مجازفة تقوم على الثقة.
+a level playing field|phrase|تكافؤ الفرص|create a level playing field|يوفر تكافؤ الفرص|Extra exam time creates a level playing field for Braille readers.|الوقت الإضافي في الامتحان يوفر تكافؤ الفرص لقراء برايل.
+a moot point|phrase|مسألة لم تعد تهم|it's a moot point now|لم تعد المسألة تهم الآن|Whether to repaint is a moot point; the building's been sold.|لم تعد مسألة إعادة الطلاء تهم، فقد بيع المبنى.
+a recipe for disaster|phrase|وصفة مؤكدة لكارثة|sound like a recipe for disaster|يبدو وصفة لكارثة|Two chefs in one small kitchen is a recipe for disaster.|طاهيان في مطبخ صغير واحد وصفة مؤكدة لكارثة.
+a sore point|phrase|موضوع مؤلم يُتجنب ذكره|money is a sore point|المال موضوع مؤلم|Don't ask about the car; it's a sore point.|لا تسأل عن السيارة، فهو موضوع مؤلم.
+a stumbling block|phrase|عائق يوقف التقدم|prove a stumbling block|يصبح عائقًا|Price was never a stumbling block; trust was.|لم يكن السعر عائقًا قط، بل كانت الثقة هي العائق.
+at first glance|phrase|للوهلة الأولى|at first glance, it looks easy|للوهلة الأولى يبدو سهلًا|At first glance, the two contracts seem identical.|للوهلة الأولى يبدو العقدان متطابقين.
+at odds with|phrase|متعارض مع|at odds with the facts|متعارض مع الحقائق|His cheerful voice was at odds with the news.|كان صوته المرح متعارضًا مع الخبر.
+at the end of the day|phrase|في نهاية المطاف|at the end of the day, it's your choice|في النهاية القرار لك|At the end of the day, you're the one who has to live there.|في نهاية المطاف أنت من سيعيش هناك.
+at the forefront of|phrase|في طليعة|at the forefront of research|في طليعة البحث|Small countries are often at the forefront of green energy.|كثيرًا ما تكون البلدان الصغيرة في طليعة الطاقة النظيفة.
+behind closed doors|phrase|في جلسات مغلقة|talks behind closed doors|محادثات مغلقة|The decision was made behind closed doors on Sunday.|اتُّخذ القرار في جلسة مغلقة يوم الأحد.
+by the skin of your teeth|phrase|بأعجوبة وبفارق ضئيل|escape by the skin of your teeth|ينجو بأعجوبة|We caught the plane by the skin of our teeth.|لحقنا بالطائرة بأعجوبة.

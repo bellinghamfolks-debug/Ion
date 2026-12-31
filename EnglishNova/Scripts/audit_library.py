@@ -118,6 +118,7 @@ IRREGULAR = json.load(open(os.path.join(ROOT, "Scripts/library/irregular.json"),
 def used(word, text):
     text = " " + norm(text.replace("-", " ")) + " "
     for w in norm(word.replace("-", " ")).split():
+        if w in ("your", "yourself"): continue        # "find your feet": he found his feet
         forms = [w, w[:-1]] + IRREGULAR.get(w, [])
         if not any(f and re.search(r"\b" + re.escape(f), text) for f in forms): return False
     return True

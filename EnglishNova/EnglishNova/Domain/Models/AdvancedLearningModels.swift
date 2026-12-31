@@ -118,6 +118,23 @@ struct PracticeSessionRecord: Codable, Hashable, Identifiable {
     let details: [String]
 }
 
+/// One time something learned was asked again days later. Kept so that the app can say how much really stays.
+struct Recall: Codable, Hashable {
+    var at: Date
+    /// Days since the time before.
+    var days: Double
+    var right: Bool
+
+    static let least = 5.0, most = 6
+
+    static func add(_ list: [Recall]?, since last: Date?, right: Bool, now: Date) -> [Recall]? {
+        guard let last else { return list }
+        let days = now.timeIntervalSince(last) / 86_400
+        guard days >= least else { return list }
+        return Array(((list ?? []) + [Recall(at: now, days: (days * 10).rounded() / 10, right: right)]).suffix(most))
+    }
+}
+
 struct KnowledgeState: Codable, Hashable, Identifiable {
     var id: String { itemID }
     let itemID: String
@@ -127,6 +144,13 @@ struct KnowledgeState: Codable, Hashable, Identifiable {
     var lapses: Int
     var lastReviewedAt: Date?
     var nextReviewAt: Date
+    /// Times in a row it went right on different days, and times in a row it went wrong. Missing in what older versions saved.
+    var streak: Int?
+    var failures: Int?
+    var recalls: [Recall]?
+
+    /// What still stands: one mistake takes it back to nothing, and it is built again.
+    var kept: Int { streak ?? (successes > 0 ? 1 : 0) }
 
     init(
         itemID: String,

@@ -117,3 +117,15 @@
 - `Activities`: كل تدريب هو شاشة لا محتوى. لإضافة نشاط: صف في `PracticeCatalog`، وسطر في `Activity.all` أو `PlanReach`، ونداء `practiced` عند انتهائه. اختبار `testEveryRowInPracticeTakesPart` يفشل إذا نُسي ذلك.
 - `CoachGuideStore` و`CoachGuide`: ما يعرفه المدرّب، وما يطلبه من المخطط: نصيب كل مهارة، ومقدار الجديد، وما يُقدَّم وسببه، وتدريبات ونصوص خاصة. كل طلب يمكن أن يفشل ويبقى اليوم كما هو.
 - `GoalFocus` و`AskedAbout`: ما يطلبه الهدف من الأيام، وما سأل عنه المتعلّم.
+
+## إضافات الإصدار 3.5
+
+كل محرك مستقل وقابل للاختبار وحده، وكلها على الجهاز ما عدا المدرّب:
+
+- **المعرفة:** `Knowledge` (الدرجات والثقة والهشاشة وأوجه الكلمة والمستوى المثبت ومستوى كل مهارة).
+- **الذاكرة:** `AdaptiveReviewEngine` للكلمات، و`DelayedMastery` للقواعد والجمل والوحدات. `KnowledgeState.streak` عدد النجاحات المتتالية في أيام مختلفة، و`failures` عدد الإخفاقات المتتالية، و`recalls` ما سُئل عنه بعد خمسة أيام فأكثر.
+- **التشخيص:** `LearningTargets` يسمّي الخطأ ويرتبه بأثره في الفهم، و`RuleMap` و`Diagnosis` يبحثان عما تحته. النتائج بمفتاح `probe:`.
+- **العلاج والجودة:** `englishnova_guide.py`: الطرائق في `METHODS`، والسجل في `treatments` و`history`.
+- **التخطيط والحمل:** `DayPlanner` و`DayPlanStore` و`PlanMemory` (`pace` و`refused` و`share`)، و`RoadAhead` للأشهر.
+- **الانتقال:** `Journey.Place.isProven`.
+- **التقييم:** `AdaptivePlacementEngine` مع `PlacementSeen`، و`Surprise` (مفتاح `slip:` يقدّم موعد التأكد)، و`Proof`.

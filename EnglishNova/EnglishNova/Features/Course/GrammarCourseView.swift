@@ -19,13 +19,19 @@ struct GrammarLessonView: View {
     @EnvironmentObject private var container: AppContainer
     @State private var quizScore: Double?
     @State private var stage: DelayedMastery.Stage = .new
+    @State private var grade: KnowledgeGrade = .unseen
+    @State private var isUnsure = false
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 CourseHeader(title: lesson.title, titleAr: lesson.titleAr, level: lesson.level)
                 if let label = DelayedMastery.label(stage) { Text(label).font(.subheadline.weight(.semibold)).foregroundStyle(AppTheme.accentTeal) }
-                if stage == .due {
+                if grade > .unseen {
+                    Text(LfE("درجة إتقانك %@ من 6: %@.", "Your mastery is %@ of 6: %@.", "\(grade.rawValue)", grade.title) + (isUnsure ? " " + LE("ما زلنا غير متأكدين، ونحتاج إجابات أكثر.", "We are not sure yet and need more answers.") : ""))
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
+                if stage.isAsked {
                     NavigationLink { LaterCheckView(id: lesson.id, title: lesson.title, titleAr: lesson.titleAr, level: lesson.level, domain: .grammar, tasks: lesson.later) } label: {
                         Label(LE("ابدأ اختبار التثبيت قبل قراءة الشرح", "Take the second check before reading the explanation"), systemImage: "checkmark.seal")
                             .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
@@ -75,7 +81,10 @@ struct GrammarLessonView: View {
     }
 
     private func refresh() async {
-        stage = DelayedMastery.stage(LibraryBookmarks.knowledgeID(lesson.id), in: await container.progressRepository.snapshot().knowledgeStates)
+        let states = await container.progressRepository.snapshot().knowledgeStates, id = LibraryBookmarks.knowledgeID(lesson.id)
+        stage = DelayedMastery.stage(id, in: states)
+        grade = KnowledgeGrade.of(id, in: states)
+        isUnsure = Certainty.of(states[DelayedMastery.laterID(id)] ?? states[id]).isLow
     }
 
     /// Writing the rule counts far more than recognising it.

@@ -35,6 +35,16 @@ enum TargetTopic: String, CaseIterable, Codable, Hashable {
         }
     }
 
+    /// How much a mistake here gets in the way of being understood.
+    var impact: Double {
+        switch self {
+        case .wordOrder, .past, .questions, .pronouns: return 1.4
+        case .be, .future, .modals, .conditionals, .soundPB, .soundVF, .soundSH: return 1.2
+        case .continuous, .perfect, .passive, .comparison, .prepositions, .soundTH, .soundNG, .plural: return 1
+        case .gerund, .thirdPerson, .articles, .spelling: return 0.8
+        }
+    }
+
     /// Grammar lessons for it, easiest first.
     var grammar: [String] {
         switch self {
@@ -154,7 +164,23 @@ enum LearningTargets {
                 found.append((LearningTarget(topic: topic, count: count, since: now, successes: 0), .distantPast))
             }
         }
-        return found.sorted { $0.target.count != $1.target.count ? $0.target.count > $1.target.count : $0.last > $1.last }.prefix(limit).map(\.target)
+        // What stops people from understanding comes before what only sounds wrong.
+        func weight(_ target: LearningTarget) -> Double { Double(min(target.count, 9)) * target.topic.impact }
+        return found.sorted { weight($0.target) != weight($1.target) ? weight($0.target) > weight($1.target) : $0.last > $1.last }.prefix(limit).map(\.target)
+    }
+
+    /// Every topic that was ever a target, and how many of them are behind the learner.
+    static func history(mistakes: [LearningMistake], sessions: [PracticeSessionRecord]) -> (found: Int, solved: Int) {
+        var byTopic: [TargetTopic: [LearningMistake]] = [:]
+        for mistake in mistakes { if let topic = Self.topic(of: mistake) { byTopic[topic, default: []].append(mistake) } }
+        var found = 0, solved = 0
+        for (topic, list) in byTopic where list.reduce(0, { $0 + times($1) }) >= threshold {
+            let right = Dictionary(grouping: sessions.filter { topic.evidence.contains($0.sourceID) && $0.score >= topic.passMark }) { $0.createdAt.startOfDay }
+                .compactMap { $0.value.map(\.createdAt).min() }.sorted()
+            found += 1
+            if walk(topic, list.sorted { $0.createdAt < $1.createdAt }, right) == nil { solved += 1 }
+        }
+        return (found, solved)
     }
 
     private static func walk(_ topic: TargetTopic, _ mistakes: [LearningMistake], _ right: [Date]) -> LearningTarget? {

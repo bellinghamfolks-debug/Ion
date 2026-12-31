@@ -43,7 +43,7 @@ final class AdaptivePlacementViewModel: ObservableObject {
 
     init(startingLevel: CEFRLevel = .a1) {
         self.startingLevel = startingLevel
-        engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all, startingLevel: startingLevel)
+        engine = AdaptivePlacementEngine(questions: PlacementQuestionBank.all, startingLevel: startingLevel, seen: PlacementSeen.all())
     }
 
     var estimatedLevel: CEFRLevel { AdaptivePlacementEngine.level(forAbility: engine.ability) }
@@ -223,6 +223,7 @@ final class AdaptivePlacementViewModel: ObservableObject {
         guard let result, !saved else { return }
         saved = true
         await container.progressRepository.savePlacementResult(result)
+        PlacementSeen.add(result.responses.map(\.questionID))
         await PlacementService.shared.record(result)
         if container.accountService.isAuthenticated {
             _ = await container.progressSyncService.push(showFeedback: false)

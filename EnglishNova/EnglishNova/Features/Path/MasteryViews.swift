@@ -97,7 +97,7 @@ struct UnitTestView: View {
             if skipped {
                 Text(LE("تعرف هذه الوحدة، فتجاوزنا دروسها. تبقى مفتوحة لك في «الدروس»، ونتأكد منها بعد أيام.", "You know this unit, so its lessons are skipped. They stay open in Lessons, and we check again in a few days.")).font(.headline)
             }
-            Text(passed ? (stage == .mastered ? LE("أتقنت هذه الوحدة: نجحت فيها مرتين تفصل بينهما أيام.", "You have mastered this unit: you passed it twice, days apart.")
+            Text(passed ? (stage.isMastered ? LE("أتقنت هذه الوحدة: نجحت فيها مرتين تفصل بينهما أيام.", "You have mastered this unit: you passed it twice, days apart.")
                                               : LE("نجحت. نعيد اختبارها بأسئلة أخرى بعد ثلاثة أيام، فإن نجحت حُسبت متقنة.", "Passed. In three days we test it again with other questions; pass that and it counts as mastered."))
                         : LE("لم تُتقن بعد. راجع هذه الدروس ثم أعد الاختبار بأسئلة أخرى.", "Not yet. Go over these lessons, then take it again with other questions."))
             ForEach(UnitMastery.lessons(teaching: missed, in: unit)) { lesson in NavigationLink(LE(lesson.titleAr, lesson.titleEn)) { LessonPlayerView(lesson: lesson) } }
@@ -125,7 +125,7 @@ struct UnitTestView: View {
             let id = UnitMastery.knowledgeID(unit)
             let counted = value >= UnitMastery.passMark ? value : min(value, DelayedMastery.passMark - 0.01)
             await container.progressRepository.recordPracticeSession(.init(
-                id: UUID().uuidString, domain: .vocabulary, sourceID: stage == .due ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
+                id: UUID().uuidString, domain: .vocabulary, sourceID: stage.isAsked ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
                 level: level, score: counted, minutes: 8, createdAt: .now, details: []))
             if value >= Journey.skipMark, complete {
                 let progress = await container.progressRepository.snapshot(), known = unit.lessons.filter { !Journey.isOver($0, progress) }

@@ -13,6 +13,8 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case scenario, story, sound, rhythm, own, interview, stepForm, activity, game
         /// A finished lesson that is due again, practice on a target, open mistakes, two sentences aloud, a call, today's lesson from memory, a part of the IELTS plan.
         case lessonReview, target, mistakes, say, tutor, recall, exam
+        /// Four sentences on the rule under a repeated mistake, and a few questions on old things that come without warning.
+        case probe, surprise
         case foundation, grammar, contrast, produce, writing, article, situation, episode, part, career, mission, drill, talk, words, phrases
     }
     /// The content's own id ("g-a1-01", "pod-A1-01"…).
@@ -41,6 +43,8 @@ struct StudyItem: Codable, Hashable, Identifiable {
         case .mistakes: return "remedial-mistakes"
         case .activity, .game: return Activity.resultID(id)
         case .say, .recall, .tutor: return LibraryBookmarks.knowledgeID("day-" + kind.rawValue)
+        case .probe: return Diagnosis.probeID(id)
+        case .surprise: return Surprise.resultID
         default: return LibraryBookmarks.knowledgeID(id)
         }
     }
@@ -55,6 +59,8 @@ enum StudyPlanEngine {
         var now = Date.now
         /// The coach's correction to each skill's share.
         var push: [AdvancedSkillDomain: Double] = [:]
+        /// Skills whose practice is above or below the learner's level.
+        var levels: [AdvancedSkillDomain: CEFRLevel] = [:]
     }
 
     static let skills: [AdvancedSkillDomain] = [.listening, .speaking, .reading, .writing, .grammar, .vocabulary]
@@ -89,8 +95,9 @@ enum StudyPlanEngine {
         let states = input.progress.knowledgeStates
         let day = Calendar.current.ordinality(of: .day, in: .era, for: input.now) ?? 0
         let all = StudyItem.Kind.allCases
-        let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > input.level.rawValue } ?? input.level : input.level
         func key(_ position: Int, _ item: StudyItem) -> [Int] {
+            let own = input.levels[item.skill] ?? input.level
+            let aim = harder ? CEFRLevel.allCases.first { $0.rawValue > own.rawValue } ?? own : own
             let started = DelayedMastery.stage(item.resultID, in: states, now: input.now) == .learning
             return [wanted[item.key] ?? (first.contains(item.id) ? 20 : 99), distance(item.level, aim), tired.contains(item.kind.rawValue) ? 1 : 0, kinds[item.kind] ?? 0,
                     ((all.firstIndex(of: item.kind) ?? 0) + day) % all.count, started ? 0 : 1, -min(item.returning, 9), position]
@@ -209,7 +216,7 @@ enum StudyPlanEngine {
     /// Grammar rules, sentence sets and unit tests that were passed at least three days ago, then finished units not yet tested.
     static func checks(progress: UserProgressSnapshot, catalog: CourseCatalog?, now: Date = .now) async -> [StudyItem] {
         let store = LibraryStore.shared
-        func due(_ id: String) -> Bool { DelayedMastery.stage(id, in: progress.knowledgeStates, now: now) == .due }
+        func due(_ id: String) -> Bool { DelayedMastery.stage(id, in: progress.knowledgeStates, now: now).isAsked }
         var items: [StudyItem] = []
         if let catalog {
             for candidate in LessonReviewEngine.dueCandidates(catalog: catalog, snapshot: progress, now: now).prefix(6) {
@@ -234,8 +241,18 @@ enum StudyPlanEngine {
                 items.append(StudyItem(id: unit.id, kind: .unitTest, skill: .vocabulary, level: level.level.rawValue, title: unit.titleEn, titleAr: unit.titleAr, minutes: 8))
             }
         }
-        return items
+        // What waits for its second check comes before what is only asked again.
+        func isOld(_ item: StudyItem) -> Bool {
+            guard [.check, .unitCheck].contains(item.kind) else { return false }
+            return DelayedMastery.stage(item.checkedID, in: progress.knowledgeStates, now: now) == .recheck
+        }
+        return items.filter { !isOld($0) } + items.filter(isOld)
     }
+}
+
+extension StudyItem {
+    /// What a check is about: the id of the thing learned, without the mark that this is a later check.
+    var checkedID: String { kind == .unitCheck ? "unit-test:" + id : LibraryBookmarks.knowledgeID(id) }
 }
 
 /// Every eight weeks the learner is measured again, and hears what changed.

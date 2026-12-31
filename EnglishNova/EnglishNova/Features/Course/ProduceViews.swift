@@ -6,6 +6,8 @@ struct ProduceBlock: View {
     var title = LE("اكتبها بنفسك", "Write it yourself")
     /// Where the mistakes are said to come from in the mistake notebook.
     var source = ""
+    /// Each sentence as it is answered the first time round.
+    var onTask: (ProduceTask, Bool) -> Void = { _, _ in }
     var onFinish: (Double) -> Void = { _ in }
 
     @EnvironmentObject private var container: AppContainer
@@ -144,6 +146,7 @@ struct ProduceBlock: View {
                 let first = phase == .writing
                 points += first ? 1 : 0.5
                 if first { clean += 1 }
+                onTask(task, true)
             }
             FeedbackSoundEngine.shared.play(.correct)
             show(.done(right: true))
@@ -170,6 +173,7 @@ struct ProduceBlock: View {
     private func reveal(_ task: ProduceTask) {
         writing = false
         if !isRepeat {
+            onTask(task, false)
             queue.append(task)
             let mistake = LearningMistake(id: UUID().uuidString, category: LE("كتابة الجمل", "Writing sentences"), source: source, prompt: task.mistakePrompt,
                                           learnerAnswer: text, correction: full(task), explanationAr: task.why, createdAt: .now, reviewCount: 0, resolved: false)
@@ -263,7 +267,7 @@ struct LaterCheckView: View {
             VStack(alignment: .leading, spacing: 18) {
                 CourseHeader(title: title, titleAr: titleAr, level: level)
                 if let score {
-                    Text(score >= DelayedMastery.passMark ? LE("أتقنته: أصبت فيه اليوم كما أصبت أول مرة.", "Mastered: right today, as it was the first time.")
+                    Text(score >= DelayedMastery.passMark ? LE("ما زال عندك: أصبت فيه اليوم أيضًا. نسألك عنه مرة أخرى بعد مدة أطول.", "Still there: right today too. We ask again after a longer time.")
                                                           : LE("نسيت بعضه، وهذا طبيعي. راجع الدرس، ويعود الاختبار غدًا.", "You forgot some of it, which is normal. Go over the lesson; the check comes back tomorrow."))
                         .font(.headline)
                 } else {
@@ -350,7 +354,7 @@ struct CourseList<Destination: View>: View {
     private func row(_ item: CourseItem) -> some View {
         let id = LibraryBookmarks.knowledgeID(item.id)
         let stage = DelayedMastery.stage(id, in: states)
-        let done = usesChecks ? stage == .mastered : states[id] != nil
+        let done = usesChecks ? stage.isMastered : states[id] != nil
         let detail = [item.titleAr, item.detail, usesChecks ? DelayedMastery.label(stage) ?? "" : ""].filter { !$0.isEmpty }.joined(separator: " • ")
         return LibraryRow(title: item.title, detail: detail, icon: icon, done: done, started: !done && stage != .new)
     }

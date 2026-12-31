@@ -113,6 +113,15 @@ struct PlacementHistoryEntry: Codable, Hashable, Identifiable {
     }
 }
 
+/// The four ways of knowing a word, from the easiest.
+enum WordFacet: String, Codable, CaseIterable { case read, heard, written, used }
+
+struct FacetResult: Codable, Hashable {
+    var right = 0
+    var wrong = 0
+    var last: Date?
+}
+
 struct ReviewCard: Codable, Identifiable, Hashable {
     var id: String { word.id }
     var word: VocabularyWord
@@ -131,8 +140,12 @@ struct ReviewCard: Codable, Identifiable, Hashable {
     var lapses: Int = 0
     var scheduledIntervalDays: Double = 0
     var lastGradeRaw: Int?
+    /// Reading a word, hearing it, writing it and using it are four different things to know.
+    var facets: [String: FacetResult]?
+    var recalls: [Recall]?
 
     enum CodingKeys: String, CodingKey {
+        case facets, recalls
         case word, repetitions, intervalDays, easeFactor, dueDate, lastReviewedAt
         case addedAt, isFavorite, tags, note, confidence
         case difficulty, stabilityDays, lapses, scheduledIntervalDays, lastGradeRaw
@@ -192,6 +205,8 @@ struct ReviewCard: Codable, Identifiable, Hashable {
         lapses = max(0, try container.decodeIfPresent(Int.self, forKey: .lapses) ?? 0)
         scheduledIntervalDays = min(365, max(0, try container.decodeIfPresent(Double.self, forKey: .scheduledIntervalDays) ?? Double(intervalDays)))
         lastGradeRaw = try container.decodeIfPresent(Int.self, forKey: .lastGradeRaw)
+        facets = try container.decodeIfPresent([String: FacetResult].self, forKey: .facets)
+        recalls = try container.decodeIfPresent([Recall].self, forKey: .recalls)
     }
 
     func estimatedRetrievability(at date: Date = .now) -> Double {

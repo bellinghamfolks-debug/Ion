@@ -59,6 +59,8 @@ struct StudyItemScreen: View {
         case .levelTest: return AnyView(PlacementTestView(startingLevel: CEFRLevel(rawValue: item.id) ?? container.session.selectedLevel))
         case .made: if let set = CoachGuideStore.shared.guide?.sets?.first(where: { $0.id == item.id }) { return AnyView(MadeSetView(set: set)) }
         case .mytext: if let text = CoachGuideStore.shared.guide?.texts?.first(where: { $0.id == item.id }) { return AnyView(PieceView(piece: text.library, domain: .reading)) }
+        case .probe: if let rule = await store.grammar().first(where: { $0.id == item.id }) { return AnyView(ProbeView(rule: rule)) }
+        case .surprise: return AnyView(SurpriseView())
         case .foundation: if let x = await store.foundation().first(where: { $0.id == item.id }) { return AnyView(FoundationLessonView(lesson: x)) }
         case .grammar: if let x = await store.grammar().first(where: { $0.id == item.id }) { return AnyView(GrammarLessonView(lesson: x)) }
         case .contrast: if let x = await store.contrast().first(where: { $0.id == item.id }) { return AnyView(ContrastLessonView(lesson: x)) }
@@ -125,6 +127,8 @@ extension StudyItem.Kind {
         case .stepForm: return "STEP"
         case .activity: return LE("تدريب", "Practice")
         case .game: return LE("لعبة", "Game")
+        case .probe: return LE("نتأكد من الأساس", "Checking the base")
+        case .surprise: return LE("على غير موعد", "Without warning")
         case .foundation: return LE("الحروف والأصوات", "Letters and sounds")
         case .grammar: return LE("قواعد", "Grammar")
         case .contrast: return LE("بين العربية والإنجليزية", "Arabic and English")
@@ -168,6 +172,8 @@ extension StudyItem.Kind {
         case .stepForm: return "doc.text.magnifyingglass"
         case .activity: return "figure.mind.and.body"
         case .game: return "gamecontroller.fill"
+        case .probe: return "stethoscope"
+        case .surprise: return "questionmark.bubble.fill"
         case .foundation: return "textformat.abc"
         case .grammar: return "textformat"
         case .contrast: return "arrow.left.arrow.right"

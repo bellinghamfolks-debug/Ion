@@ -8,6 +8,8 @@ enum Journey {
         var step: DayStep?
         /// The level the learner has earned.
         var move: CEFRLevel?
+        /// False when the lessons go on although two tests, weeks apart, said "not yet". The level itself is not called mastered.
+        var isProven = true
         /// The whole course is behind them.
         var isComplete = false
     }
@@ -68,7 +70,8 @@ enum Journey {
         let measured = AdaptivePlacementEngine.index(of: last.level)
         if measured > here { return Place(move: last.level) }
         // The upper half of the level, or a second try after more practice: nobody is held back for ever.
-        if last.ability >= Double(here) + 0.2 || tests.count >= 2 { return Place(move: next) }
+        if last.ability >= Double(here) + 0.2 { return Place(move: next) }
+        if tests.count >= 2 { return Place(move: next, isProven: false) }
         return now.timeIntervalSince(last.date) >= Double(waitDays) * 86_400 ? Place(step: test(level, .levelTest)) : Place()
     }
 
@@ -94,4 +97,6 @@ enum Journey {
 /// What the learner hasn't been told yet: they moved to a new level, or finished the course.
 enum JourneyNews {
     static let key = "journey.news", finished = "finished"
+    /// After the level: the lessons went on, and the level behind them is still to be proved.
+    static let notYet = "?"
 }

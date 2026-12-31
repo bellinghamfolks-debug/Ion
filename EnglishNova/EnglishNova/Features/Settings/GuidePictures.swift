@@ -3,7 +3,7 @@ import UIKit
 
 /// Screens of the app, photographed by GuideScreenshots in both languages. `Scripts/guide_pictures.py` puts new ones in the assets.
 enum GuidePicture: String, CaseIterable, Identifiable {
-    case start, today, step, week, progress, practice, lessons, question, grammar, review, speaking, writing, tests, skills, talk, call, coach, games, library, audio, sounds, careers, friends, privacy
+    case start, today, step, week, progress, practice, lessons, question, grammar, review, speaking, writing, tests, skills, board, road, talk, call, coach, games, library, audio, sounds, careers, friends, privacy
 
     var id: String { rawValue }
 
@@ -26,6 +26,8 @@ enum GuidePicture: String, CaseIterable, Identifiable {
         case .writing: return LE("شاشة «رتّب الجملة»: المعنى، وتحته كلمات تختارها بترتيبها.", "The Build the sentence screen: the meaning, and words to choose in order.")
         case .tests: return LE("باب الاختبارات: تحديد المستوى، وIELTS، وSTEP، والمقابلات.", "The tests door: the placement test, IELTS, STEP and interviews.")
         case .skills: return LE("شاشة «مهاراتي ومستواي»: المهارات الست ومستوى كل واحدة.", "The My skills and level screen: the six skills and the level of each.")
+        case .board: return LE("شاشة «أين أنا بصدق؟»: ما بقي في ذاكرتك بعد أسبوع وشهر وثلاثة أشهر، ثم كلماتك المتقنة والمتعثرة.", "The Where am I, honestly? screen: what is still in your memory after a week, a month and three months, then your mastered and shaky words.")
+        case .road: return LE("شاشة «طريقك القادم»: سرعتك، ثم ما ينتظرك هذا الأسبوع وهذا الشهر وخلال ثلاثة أشهر.", "The road ahead screen: your pace, then what is waiting this week, this month and within three months.")
         case .talk: return LE("باب «تكلّم مع المدرّس»: المكالمة، والمحادثات، والمواقف.", "The Talk to the tutor door: the call, conversations and situations.")
         case .call: return LE("شاشة «اتصل بمدرّسك» قبل المكالمة: زر البدء، وتحته أنواع الحصة: حصة كاملة، ومحادثة حرة، وتمثيل موقف، ونقاش، ومقابلة.", "The Call your tutor screen before a call: the start button, and under it the kinds of class: a full class, free conversation, role-play, debate and an interview.")
         case .coach: return LE("شاشة «مدرّبك»: رسالته لك، ثم مكان تكتب له فيه، ثم سبب كل خطأ يتكرر وعلاجه.", "The Your coach screen: its message to you, a place to write to it, then the cause of each repeated mistake and its cure.")

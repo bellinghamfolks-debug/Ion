@@ -3,7 +3,7 @@ import WidgetKit
 
 /// The card that tells returning learners about a large update.
 enum WhatsNew {
-    static let key = "whatsNew.seen", version = "3.4"
+    static let key = "whatsNew.seen", version = "3.5"
     static func markSeen(_ defaults: UserDefaults = .standard) { defaults.set(version, forKey: key) }
 }
 
@@ -192,9 +192,19 @@ struct TodayView: View {
                 newsButtons
             }
         } else {
-            InfoCard(title: LfE("انتقلت إلى المستوى %@", "You moved up to level %@", news), systemImage: "flag.checkered", tint: AppTheme.gold) {
-                Text(LE("أحسنت. دروسك وأيامك صارت من مستواك الجديد، ونُبقي مراجعة ما سبق.", "Well done. Your lessons and days are at your new level, and we keep reviewing what came before."))
-                newsButtons
+            let level = news.replacingOccurrences(of: JourneyNews.notYet, with: "")
+            if news.hasSuffix(JourneyNews.notYet) {
+                InfoCard(title: LfE("نكمل إلى دروس %@", "On to the lessons of %@", level), systemImage: "arrow.forward.circle.fill", tint: AppTheme.accentTeal) {
+                    Text(LE("لم يثبت مستواك السابق في الاختبار بعد، فلا نحسبه متقنًا. تبدأ الدروس الجديدة، وأيامك تعود إلى ما نقص منه، ثم نقيسه من جديد.",
+                            "The test hasn't confirmed your last level yet, so we don't call it mastered. The new lessons begin, your days go back to what was missing, and then we measure again."))
+                    NavigationLink(LE("مهاراتي ومستواي", "My skills and level")) { SkillsDashboardView() }.frame(minHeight: 44)
+                    Button(LE("فهمت، أخفِ هذه البطاقة", "Got it, hide this card")) { news = "" }.frame(minHeight: 44)
+                }
+            } else {
+                InfoCard(title: LfE("انتقلت إلى المستوى %@", "You moved up to level %@", level), systemImage: "flag.checkered", tint: AppTheme.gold) {
+                    Text(LE("أحسنت. دروسك وأيامك صارت من مستواك الجديد، ونُبقي مراجعة ما سبق.", "Well done. Your lessons and days are at your new level, and we keep reviewing what came before."))
+                    newsButtons
+                }
             }
         }
     }
@@ -206,9 +216,10 @@ struct TodayView: View {
     }
 
     private var whatsNew: some View {
-        InfoCard(title: LE("مدرّبك صار يقود الطريق كله", "Your coach now leads the whole way"), systemImage: "sparkles", tint: AppTheme.gold) {
-            Text(LE("يقرأ نتائجك، ويعرف سبب أخطائك، ويكتب لك تدريبًا عليها، ويبني أيامك. ويختار من التطبيق كله، لا من الدروس وحدها. وحين تنهي مستوى يختبرك وينقلك إلى التالي وحده.",
-                    "It reads your results, finds out why your mistakes happen, writes practice for them, and builds your days from the whole app, not only its lessons. When you finish a level, it tests you and moves you up by itself."))
+        InfoCard(title: LE("أيامك تعرفك أكثر الآن", "Your days know you better now"), systemImage: "sparkles", tint: AppTheme.gold) {
+            Text(LE("نبحث عن السبب تحت الخطأ قبل علاجه، ونسألك عما أتقنته بعد أسابيع لنعرف ما ثبت، ونخفف يومك إذا تعبت. ومدرّبك يقرأ نتائجك، ويغيّر طريقته إذا لم تنجح، ويختار من التطبيق كله. لا تحتاج إلى متابعة شيء.",
+                    "We look for the cause under a mistake before treating it, ask about what you mastered weeks later to see what stayed, and lighten a day when you are tired. Your coach reads your results, changes its way when it doesn't work, and chooses from the whole app. There is nothing for you to manage."))
+            NavigationLink(LE("طريقك القادم", "The road ahead")) { RoadAheadView() }.frame(minHeight: 44)
             NavigationLink(LE("أخبر مدرّبك عن هدفك", "Tell your coach about your goal")) { CoachFileView() }.frame(minHeight: 44)
             NavigationLink(LE("اقرأ دليل الاستخدام", "Read the guide")) { UsageGuideView() }.frame(minHeight: 44)
             Button(LE("فهمت، أخفِ هذه البطاقة", "Got it, hide this card")) { seenVersion = WhatsNew.version }.frame(minHeight: 44)

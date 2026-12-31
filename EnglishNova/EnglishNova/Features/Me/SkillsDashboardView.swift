@@ -8,6 +8,8 @@ struct SkillsDashboardView: View {
     @State private var estimate: CEFREstimate?
     @State private var courses: [CourseProgress] = []
     @State private var isLoading = true
+    @State private var proven: ProvenLevel?
+    @State private var levels: [AdvancedSkillDomain: CEFRLevel] = [:]
     private var courseLevel: String { session.selectedLevel == .a0 ? "A1" : session.selectedLevel.rawValue }
 
     var body: some View {
@@ -18,6 +20,7 @@ struct SkillsDashboardView: View {
                         .frame(maxWidth: .infinity, minHeight: 120)
                 } else {
                     if let estimate { estimateCard(estimate) }
+                    provenCard
                     skillsCard
                     if let focus = SkillsDashboardEngine.focus(scores) { focusCard(focus) }
                     coursesCard
@@ -63,6 +66,28 @@ struct SkillsDashboardView: View {
                                 "Estimated level %@, %@. %@ percent toward the next level. %@",
                                 estimate.level.rawValue, estimate.level.titleAr,
                                 "\(Int((estimate.progressInLevel * 100).rounded()))", confidenceText(estimate.confidence)))
+    }
+
+    /// What is studied and what is proved are said apart.
+    private var provenCard: some View {
+        InfoCard(title: LE("ما تدرسه، وما أثبتّه", "What you study, and what you have proved"), systemImage: "checkmark.seal.fill", tint: AppTheme.accentTeal) {
+            Text(LfE("تدرس الآن: %@", "You study now: %@", session.selectedLevel.rawValue)).font(.headline)
+            if let proven {
+                Text(LfE("أثبتّه في اختبار %@: %@", "Proved in the test of %@: %@", proven.date.formatted(date: .abbreviated, time: .omitted), proven.level.rawValue)).font(.headline)
+                ForEach(AdvancedSkillDomain.allCases) { skill in
+                    Text(LfE("%@: %@", "%@: %@", skill.titleAr, proven.skills[skill]?.rawValue ?? LE("لم تُختبر بعد", "not tested yet")))
+                }
+                if proven.skills[.speaking] == nil || proven.skills[.writing] == nil {
+                    Text(LE("لإثبات التحدث والكتابة أضف قسميهما في اختبار المستوى القادم.", "To prove speaking and writing, add their parts to your next level test.")).font(.caption).foregroundStyle(.secondary)
+                }
+            } else {
+                Text(LE("لم تُختبر بعد. يدخل اختبار المستوى في أيامك في وقته.", "Not tested yet. The level test joins your days when it is time."))
+            }
+            ForEach(AdvancedSkillDomain.allCases.filter { levels[$0] != nil }) { skill in
+                Text(LfE("تدريبك في %@ من مستوى %@ الآن، لأن نتائجك فيها تختلف عن بقية المهارات.", "Your practice in %@ is at level %@ now, because your results there differ from your other skills.", skill.titleAr, levels[skill]?.rawValue ?? ""))
+                    .font(.footnote)
+            }
+        }
     }
 
     private var skillsCard: some View {
@@ -162,6 +187,8 @@ struct SkillsDashboardView: View {
         scores = SkillsDashboardEngine.scores(progress: progress)
         estimate = SkillsDashboardEngine.estimate(catalog: catalog, progress: progress, selectedLevel: session.selectedLevel)
         courses = await CourseProgress.all(level: courseLevel, states: progress.knowledgeStates)
+        proven = ProvenLevel.of(progress)
+        levels = SkillLevels.map(progress, level: session.selectedLevel)
         isLoading = false
     }
 }

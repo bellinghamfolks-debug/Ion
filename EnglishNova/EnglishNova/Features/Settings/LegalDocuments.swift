@@ -14,7 +14,7 @@ struct LegalSection: Identifiable {
 }
 
 enum LegalDocuments {
-    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.4.", "Effective date: 31 December 2026. Version 3.4.") }
+    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.5.", "Effective date: 31 December 2026. Version 3.5.") }
     private static let contact = "ubdallahalrashdee@gmail.com"
 
     // MARK: - Privacy
@@ -36,8 +36,8 @@ enum LegalDocuments {
         LegalSection("2. البيانات التي نعالجها", "2. Data we process", [
             ("بيانات الحساب: البريد الإلكتروني، واسم العرض، ومعرّف الحساب، وطريقة تسجيل الدخول. وتُحفظ كلمة المرور بصيغة تجزئة غير قابلة للقراءة. وعند تسجيل الدخول باستخدام Google نتلقى رمز الهوية اللازم للتحقق، ولا نتلقى كلمة مرور ذلك الحساب.",
              "Account data: email address, display name, account identifier and sign-in method. Passwords are stored as an unreadable hash. When signing in with Google, we receive the identity token needed for verification and do not receive that account's password."),
-            ("بيانات التعلّم المتزامنة: الدروس والنتائج والنقاط والمفردات والمراجعات والإعدادات، والإجابات الخاطئة وصوابها، ونتائج النطق، وخطة اليوم وما أُنجز منها.",
-             "Synchronised learning data: lessons, results, points, vocabulary, reviews and settings; wrong answers and their corrections; pronunciation results; and the day's plan and what was completed of it."),
+            ("بيانات التعلّم المتزامنة: الدروس والنتائج والنقاط والمفردات والمراجعات والإعدادات، والإجابات الخاطئة وصوابها، ونتائج النطق، وخطة اليوم وما أُنجز منها أو تُخطي ومدته التقريبية.",
+             "Synchronised learning data: lessons, results, points, vocabulary, reviews and settings; wrong answers and their corrections; pronunciation results; and the day's plan, what was completed or skipped of it and approximately how long it took."),
             ("مدخلات الخدمات المتصلة: ما يكتبه المستخدم أو يقوله أو يستورده عند طلب خدمة تعتمد على الخادم، وما يخبر به «مدرّبك».",
              "Inputs to connected services: what the user writes, says or imports when requesting a service that relies on the server, and what the user tells “Your coach”."),
             ("بيانات المجموعات والدوري والشهادات: اسم العرض ونقاط الأسبوع والمركز، والاسم المدوّن في الشهادة ومستواها وتاريخها ومعدلها.",
@@ -66,8 +66,8 @@ enum LegalDocuments {
         LegalSection("4. التخصيص و«مدرّبك»", "4. Personalisation and “Your coach”", [
             ("إذا كان خيار «التخصيص من تقدّمي» مفعّلًا، يحلل النظام بيانات التعلّم المتزامنة، وملاحظات المكالمات، وما طلب المستخدم شرحه، وما أخبر به مدرّبه، لاستخلاص أسباب الأخطاء واقتراح الأنشطة والمستوى وإعداد التدريبات.",
              "If “Personalise from my progress” is enabled, the system analyses synchronised learning data, call notes, what the user asked to have explained, and what the user told the coach, in order to identify the causes of mistakes, suggest activities and a level, and prepare practice."),
-            ("هذه نتائج آلية ذات غرض تعليمي، وقد تكون غير دقيقة. ولا يترتب عليها قرار يمس حقوق المستخدم أو أهليته.",
-             "These are automated results for an educational purpose and may be inaccurate. They do not produce any decision affecting the user's rights or eligibility."),
+            ("هذه النتائج، ومنها تقدير الإتقان والمستوى المثبت وتوقع المواعيد القادمة، آلية وذات غرض تعليمي، وقد تكون غير دقيقة. ولا يترتب عليها قرار يمس حقوق المستخدم أو أهليته.",
+             "These results, including the estimates of mastery, the proven level and forecast dates, are automated, serve an educational purpose and may be inaccurate. They do not produce any decision affecting the user's rights or eligibility."),
             ("للمستخدم أن يطّلع على هذه النتائج في صفحة «مدرّبك»، وأن يحذف ما ذكره فيها، وأن يوقف التخصيص من «الإعدادات ثم الخصوصية». ويترتب على إيقافه حذف ما استُخلص، ويستمر التطبيق في العمل بقواعد عامة.",
              "The user may view these results on the Your coach page, delete what the user stated there, and disable personalisation in Settings › Privacy. Disabling it deletes what was concluded, and the app continues to work under general rules.")
         ]),

@@ -146,7 +146,7 @@ struct PathView: View {
         let stage = DelayedMastery.stage(UnitMastery.knowledgeID(unit), in: model.progress.knowledgeStates)
         let title = LE("اختبار إتقان الوحدة", "Unit mastery test")
         return NavigationLink { UnitTestView(unit: unit, level: course.level) } label: {
-            Label(DelayedMastery.label(stage).map { title + ": " + $0 } ?? title, systemImage: stage == .mastered ? "checkmark.seal.fill" : "seal")
+            Label(DelayedMastery.label(stage).map { title + ": " + $0 } ?? title, systemImage: stage.isMastered ? "checkmark.seal.fill" : "seal")
                 .frame(maxWidth: .infinity, minHeight: 48)
         }
         .buttonStyle(.bordered)

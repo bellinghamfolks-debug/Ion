@@ -149,10 +149,12 @@ struct HonestBoardView: View {
     @State private var board: ProgressForecast.Board?
     @State private var courses: [CourseProgress] = []
     @State private var fading: [ReviewCard] = []
+    @State private var proof: Proof?
 
     var body: some View {
         List {
             if let board {
+                if let proof { ProofSection(proof: proof) }
                 Section(LE("كلماتك", "Your words")) {
                     LabeledContent(LE("متقنة: تتذكرها بعد ثلاثة أسابيع", "Mastered: remembered after three weeks"), value: "\(board.mastered)")
                     LabeledContent(LE("قيد التعلّم", "Still learning"), value: "\(board.learning)")
@@ -199,6 +201,7 @@ struct HonestBoardView: View {
         let course = (try? await container.courseRepository.catalog())?.levels.first { $0.level == session.selectedLevel }
         board = ProgressForecast.board(cards: cards, course: course, progress: progress)
         fading = ProgressForecast.fading(cards)
+        proof = Proof.make(cards: cards, progress: progress, mistakes: await container.learningMemoryRepository.snapshot().mistakes)
         courses = await CourseProgress.all(level: nil, states: progress.knowledgeStates)
     }
 }
@@ -214,4 +217,32 @@ extension AppContainer {
             return card
         })
     }
+}
+
+/// Whether English is being learned, and not only lessons finished.
+private struct ProofSection: View {
+    let proof: Proof
+    @ObservedObject private var coach = CoachGuideStore.shared
+
+    var body: some View {
+        Section {
+            ForEach(proof.kept) { share in
+                LabeledContent(LfE("ما بقي بعد %@ يومًا", "Still there after %@ days", "\(share.id)"), value: value(share))
+            }
+            LabeledContent(LE("قواعد استعملتها في جمل لم ترها من قبل", "Rules used in sentences you had never seen"), value: value(proof.fresh))
+            LabeledContent(LE("كلمات تعرفها حين تراها أو تسمعها", "Words you know when you see or hear them"), value: "\(proof.recognised)")
+            LabeledContent(LE("كلمات كتبتها أو استعملتها وحدك", "Words you wrote or used by yourself"), value: "\(proof.produced)")
+            LabeledContent(LE("أخطاء متكررة انتهت", "Repeated mistakes that ended"), value: LfE("%@ من %@", "%@ of %@", "\(proof.mistakesSolved)", "\(proof.mistakesFound)"))
+            if let record = coach.guide?.record, record.closed + record.open > 0 {
+                LabeledContent(LE("أسباب عالجها مدرّبك", "Causes your coach has dealt with"), value: LfE("%@ من %@", "%@ of %@", "\(record.closed)", "\(record.closed + record.open)"))
+            }
+            LabeledContent(LE("ساعات الدراسة", "Hours of study"), value: "\(proof.hours)")
+        } header: {
+            Text(LE("هل يثبت ما تتعلمه؟", "Does what you learn stay?"))
+        } footer: {
+            Text(LE("تُحسب من أسئلة عادت إليك بعد أيام، لا من يوم التعلّم نفسه. ولا نعرض نسبة قبل ثماني إجابات.", "Worked out from questions that came back days later, not from the day of learning. No percentage is shown before eight answers."))
+        }
+    }
+
+    private func value(_ share: Proof.Share) -> String { share.isEnough ? "\(share.percent)%" : LE("بيانات قليلة", "Not enough data") }
 }

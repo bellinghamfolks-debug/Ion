@@ -12,6 +12,7 @@ enum AdaptiveReviewEngine {
 
     static func reviewed(_ original: ReviewCard, grade: ReviewGrade, now: Date = .now) -> ReviewCard {
         var card = original
+        card.recalls = Recall.add(card.recalls, since: card.lastReviewedAt, right: grade != .again, now: now)
         let priorRetrievability = retrievability(for: card, at: now)
         let gradeAdjustment: Double
         switch grade {
@@ -67,8 +68,12 @@ enum MasteryEngine {
         now: Date = .now
     ) -> KnowledgeState {
         var state = current ?? KnowledgeState(itemID: itemID)
-        let normalized = min(1, max(0, score))
-        if normalized >= 0.70 {
+        let normalized = min(1, max(0, score)), isRight = normalized >= 0.70, last = state.lastReviewedAt, kept = state.kept
+        state.recalls = Recall.add(state.recalls, since: last, right: isRight, now: now)
+        // Twice in one evening is one time.
+        state.streak = !isRight ? 0 : (last.map { now.timeIntervalSince($0) >= 0.8 * 86_400 } ?? true ? kept + 1 : max(1, kept))
+        state.failures = isRight ? 0 : (state.failures ?? 0) + 1
+        if isRight {
             state.successes += 1
             state.difficulty = max(1, state.difficulty - (normalized - 0.65) * 0.8)
             state.stabilityDays = max(1, state.stabilityDays * (1.35 + normalized * 0.75))

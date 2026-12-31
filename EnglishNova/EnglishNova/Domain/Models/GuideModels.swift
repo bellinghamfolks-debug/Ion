@@ -52,6 +52,9 @@ struct CoachGuide: Codable, Equatable {
     var sets: [MadeSet]?
     var texts: [MadeText]?
     var said: [String]?
+    /// Causes that ended and causes still open, over all the months.
+    struct Record: Codable, Equatable { let closed: Int; let open: Int }
+    var record: Record?
 
     /// Changes whenever a day made from it would change.
     var stamp: String { ([studiedAt] + (sets ?? []).map(\.id) + (texts ?? []).map(\.id)).joined(separator: "/") }

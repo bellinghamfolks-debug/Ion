@@ -66,7 +66,13 @@ enum GuideShots {
         let words = lessons.prefix(6).flatMap(\.vocabulary).prefix(40).enumerated().map { index, word in
             ReviewCard(word: word, repetitions: 2, intervalDays: 3, dueDate: index < 9 ? ago(0) : now.addingTimeInterval(Double(index) * 86_400), lastReviewedAt: ago(4), addedAt: ago(14), confidence: 0.7, stabilityDays: 5)
         }
-        await container.vocabularyRepository.replace(with: Array(words))
+        let cards = words.enumerated().map { index, card -> ReviewCard in
+            var card = card
+            card.recalls = [Recall(at: ago(20), days: 7, right: index % 8 != 3), Recall(at: ago(4), days: 16, right: index % 6 != 1)]
+            card.facets = [WordFacet.read.rawValue: FacetResult(right: 2), WordFacet.heard.rawValue: FacetResult(right: index % 3 == 0 ? 0 : 1), WordFacet.written.rawValue: FacetResult(right: index % 4 == 0 ? 1 : 0)]
+            return card
+        }
+        await container.vocabularyRepository.replace(with: cards)
         let mistakes = [("He go to work by bus.", "He goes to work by bus.", ago(1)), ("She work in a bank.", "She works in a bank.", ago(3)), ("My father like coffee.", "My father likes coffee.", ago(6))]
         await container.learningMemoryRepository.replace(with: LearnerMemorySnapshot(mistakes: mistakes.enumerated().map { index, item in
             LearningMistake(id: "guide-\(index)", category: "grammar", source: "writing", prompt: item.1, learnerAnswer: item.0, correction: item.1,

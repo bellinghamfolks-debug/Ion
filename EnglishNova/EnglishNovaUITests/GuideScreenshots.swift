@@ -24,6 +24,8 @@ final class GuideScreenshots: XCTestCase {
         .init(name: "writing", tab: 2, path: ["door.writing", "practice.sentences"]),
         .init(name: "tests", tab: 2, path: ["door.tests"]),
         .init(name: "skills", tab: 3, path: ["me.progress", "progress.skills"]),
+        .init(name: "board", tab: 3, path: ["me.progress", "progress.board"]),
+        .init(name: "road", tab: 3, path: ["me.progress", "progress.road"]),
         .init(name: "talk", tab: 2, path: ["door.talk"]),
         .init(name: "call", tab: 2, path: ["door.talk", "practice.live-call"]),
         .init(name: "coach", tab: 0, path: ["today.coach"]),

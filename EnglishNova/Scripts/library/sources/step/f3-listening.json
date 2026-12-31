@@ -13,8 +13,8 @@
      {
       "speaker": "Visitor",
       "voice": "us-female",
-      "text": "Two, actually. My husband can't see, so we need one with two seats.",
-      "ar": "نحتاج إلى مقعدين. زوجي كفيف، لذا نريد دراجة بمقعدين."
+      "text": "One with two seats, actually. My husband is blind, and we'll be riding together.",
+      "ar": "دراجة واحدة بمقعدين في الواقع. زوجي كفيف وسنركبها معًا."
      },
      {
       "speaker": "Shop",
@@ -31,8 +31,8 @@
      {
       "speaker": "Shop",
       "voice": "young-male",
-      "text": "Twenty pounds, and I keep a card or a passport until you're back.",
-      "ar": "عشرون جنيهًا، وأحتفظ ببطاقة أو جواز سفر حتى تعودا."
+      "text": "Twenty pounds. I'll hold an ID card or a passport until you're back.",
+      "ar": "عشرون جنيهًا، وأحتفظ ببطاقة هوية أو جواز سفر حتى تعودا."
      },
      {
       "speaker": "Visitor",
@@ -79,7 +79,7 @@
        "both helmets"
       ],
       "answer": "an identity document",
-      "why": "يحتفظ البائع ببطاقة أو جواز سفر."
+      "why": "يذكر البائع بطاقة الهوية وجواز السفر، وكلاهما وثيقة تعريف."
      },
      {
       "q": "Why should they turn back at the bridge?",
@@ -305,7 +305,7 @@
       "speaker": "Secretary",
       "voice": "uk-female",
       "text": "We expect to be back by half past three.",
-      "ar": "نتوقع العودة قبل الثالثة والنصف."
+      "ar": "نتوقع العودة بحلول الثالثة والنصف."
      }
     ],
     "quiz": [
@@ -343,14 +343,14 @@
       "why": "حتى يبقى معلم قريبًا من الطفل."
      },
      {
-      "q": "When will the children return?",
+      "q": "By what time does the school expect the children to be back?",
       "choices": [
-       "before 3:30",
+       "by 3:30",
        "at 8:15",
        "around 9:00",
        "after 5:00"
       ],
-      "answer": "before 3:30",
+      "answer": "by 3:30",
       "why": "قالت by half past three."
      }
     ]

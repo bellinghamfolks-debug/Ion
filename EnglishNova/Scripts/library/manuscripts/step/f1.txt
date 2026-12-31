@@ -30,14 +30,14 @@ P: When the six months ended, the shopkeepers voted. Of forty-one owners, thirty
 ?What can be inferred from the final vote?|Some owners were still unhappy.|Every owner had changed his mind.|The council ignored the result.|The street was opened again.|صوّت ثلاثة وثلاثون من واحد وأربعين، فبقي ثمانية معارضين.
 ?What did the last speaker mean?|He had measured the wrong thing.|He had made a mistake in his sales.|He had lost many of his best customers.|He had wanted more cars.|عدّ السيارات وظنها زبائن، وكان عليه أن يعد الزبائن.
 @f1-reading3|The Button Nobody Wanted
-P: In the summer of 1941, a Swiss engineer named George de Mestral went walking in the mountains with his dog. When they came home, both his pants and the dog's coat were covered with small, round seeds. Most people would have pulled them off with annoyance and thought no more about it. De Mestral put one under a microscope.
-P: What he saw explained why the seeds held on so firmly. Each was covered with hundreds of tiny hooks, and the hooks had caught the loops in the cloth and the curls in the dog's hair. He began to wonder whether the same principle could be used to fasten clothes. If one strip of material had hooks and another had loops, the two could be joined with a touch and separated with a pull.
+P: In the summer of 1941, a Swiss engineer named George de Mestral went walking in the mountains with his dog. When they came home, both his pants and the dog's coat were covered with small, prickly seed heads called burrs. Most people would have pulled them off with annoyance and thought no more about it. De Mestral put one under a microscope.
+P: What he saw explained why the burrs held on so firmly. Each was covered with hundreds of tiny hooks, and the hooks had caught the loops in the cloth and the curls in the dog's hair. He began to wonder whether the same principle could be used to fasten clothes. If one strip of material had hooks and another had loops, the two could be joined with a touch and separated with a pull.
 P: The idea was simple, but making it was not. Many of the experts he visited did not take him seriously. A weaver in France finally produced the first strips by hand, in cotton, which soon wore out. De Mestral then turned to nylon and found that it formed strong hooks when it was sewn under heat. Developing a machine that could do this work took years more, and it was not until the 1950s that he was able to protect and sell his invention.
 P: He named it by joining parts of two French words, velours, meaning velvet, and crochet, meaning hook. At first the fashion world considered it ugly. Its reputation improved only after it was used in space travel, where astronauts needed to fasten objects that would otherwise float away. Skiers and divers followed, and then the makers of children's shoes.
 P: Today few people give it a second thought. Yet it also matters to those for whom buttons and laces are difficult: an elderly man with stiff fingers, for example, can close his own coat. An invention that began with a small annoyance ended by giving many people a little more independence.
-?What would be the best summary of the passage?|A close look at a small nuisance led to a useful invention.|A dog helped an engineer become rich very quickly.|Space travel produced many new materials for making clothes.|Natural materials are better than nylon.|بدأ الاختراع من ملاحظة بذور مزعجة علقت بالثياب.
-?How did de Mestral differ from "most people"?|He examined the seeds.|He threw the seeds away.|He was angry with his dog that day.|He avoided the mountains.|وضع البذرة تحت المجهر بدل أن يتخلص منها.
-?What held the seeds to the cloth?|tiny hooks|a kind of glue|rough hair|heat|كانت مغطاة بمئات الخطاطيف الدقيقة.
+?What would be the best summary of the passage?|A close look at a small nuisance led to a useful invention.|A dog helped an engineer become rich very quickly.|Space travel produced many new materials for making clothes.|Natural materials are better than nylon.|بدأ الاختراع من ملاحظة رؤوس شوكية علقت بالثياب وفراء الكلب.
+?How did de Mestral differ from "most people"?|He examined the burrs.|He threw the burrs away.|He was angry with his dog that day.|He avoided the mountains.|وضع أحد الرؤوس الشوكية تحت المجهر بدل أن يتخلص منها.
+?What held the burrs to the cloth?|tiny hooks|a kind of glue|rough hair|heat|كانت مغطاة بمئات الخطاطيف الدقيقة.
 ?The word "fasten" in the second paragraph is closest in meaning to|close|clean|decorate|speed up|يُستعمل الفعل هنا بمعنى إغلاق الملابس وتثبيتها.
 ?What was wrong with the first cotton strips?|They did not last.|They were too heavy.|They could not be sewn.|They were made by a machine.|ورد أن القطن تلف سريعًا.
 ?Why did he choose nylon?|It made strong hooks when heated.|It was softer than cotton.|It was made in France.|It was popular in the fashion world at the time.|وجد أنه يكوّن خطاطيف قوية حين يُخاط تحت الحرارة.
@@ -65,7 +65,7 @@ P: The method is not a way of saving teachers' time, at least not at first. Stud
 ?By the time we reached the station, the train ____.|had left|has left|leaves|was leave|حدث سبق حدثًا ماضيًا آخر، فنستعمل الماضي التام.
 ?She has lived in this building ____ 2012.|since|for|from|during|تأتي since مع نقطة بداية زمنية وfor مع المدة.
 ?If it ____ tomorrow, we will move the party indoors.|rains|will rain|rained|would rain|بعد if في الشرط الأول يأتي المضارع البسيط.
-?My brother is ____ engineer in a small company.|an|a|the|some|تبدأ engineer بصوت علة فتسبقها an.
+?My brother is training to become ____ engineer.|an|a|the|some|المطلوب أداة نكرة، وتبدأ engineer بصوت متحرك فتسبقها an.
 ?The man ____ car was stolen called the police.|whose|who|which|whom|تدل whose على الملكية: سيارته.
 ?This road is ____ than the one we took yesterday.|narrower|narrow|more narrower|narrowest|المقارنة بين اثنين تحتاج إلى صيغة التفضيل بإضافة er فقط.
 ?These carpets ____ by hand in the mountains.|are made|make|are making|made|السجاد يُصنع ولا يصنع، فالمبني للمجهول هو الصحيح.
@@ -117,7 +117,7 @@ Announcer: Free tea and coffee are available in the waiting room. We are sorry f
 ?Why is the train late?|A tree has fallen on the line.|The driver is ill.|There is snow on the platform.|The engine needs repair.|سقطت شجرة على السكة.
 ?When will the train leave?|at 2:50|at 2:15|at 2:35|at 3:15|الثانية والربع مع خمس وثلاثين دقيقة تساوي الثانية وخمسين دقيقة.
 ?Who can take the bus?|passengers going to Milton|everyone with a ticket|people going to Westport|passengers on platform two|الحافلة لمن تذكرته إلى ميلتون فقط.
-?What is free of charge?|hot drinks|sandwiches|taxis|new tickets for Westport|الشاي والقهوة مجانًا في غرفة الانتظار.
+?What can passengers get for free in the waiting room?|hot drinks|sandwiches|taxis|new tickets for Westport|الشاي والقهوة مجانًا في غرفة الانتظار.
 #The Broken Heater
 =Tenant:yf, Landlord:usm
 Tenant: Hello, Mr. Grant, it's Amy from apartment three. The heater has stopped again. | مرحبًا يا سيد غرانت، معك إيمي من الشقة الثالثة. توقفت المدفأة مرة أخرى.
@@ -150,7 +150,7 @@ Speaker: You mix flour, water, salt and yeast for five minutes in the evening, a
 Speaker: While you sleep, the yeast makes gas, and the dough slowly grows. | وبينما تنام تُنتج الخميرة غازًا فتنتفخ العجينة ببطء.
 Speaker: A cold kitchen is not a problem. In fact, a slow night gives the bread more flavor. | المطبخ البارد ليس مشكلة، بل إن الليلة البطيئة تعطي الخبز نكهة أغنى.
 Speaker: The commonest mistake is to add more flour because the dough feels sticky. Leave it sticky, and your bread will be soft. | أكثر الأخطاء شيوعًا إضافة دقيق لأن العجينة لزجة. اتركها لزجة وسيخرج خبزك طريًا.
-Speaker: How do you know it's done? Knock on the bottom. If it sounds hollow, take it out. | كيف تعرف أنه نضج؟ اطرق أسفله. إن بدا الصوت أجوف فأخرجه.
+Speaker: After you bake the loaf, tap the bottom. A hollow sound is a sign it's done. | بعد خَبز الرغيف، انقر أسفله. الصوت الأجوف علامة على نضجه.
 ?What is the speaker's main point?|Baking takes little effort.|Bread is cheaper to buy.|Baking is only for experts.|Good bread needs a warm kitchen.|الخبز يحتاج إلى وقت لا إلى جهد كبير.
 ?What happens during the night?|The dough gets bigger.|The bread bakes.|The flour becomes dry.|The salt disappears.|تنتج الخميرة غازًا فتكبر العجينة.
 ?What does the speaker say about a cold kitchen?|It can improve the taste.|It stops the bread growing.|It makes the bread hard.|It needs more yeast.|الليلة البطيئة تعطي الخبز نكهة أغنى.
@@ -164,5 +164,5 @@ Speaker: How do you know it's done? Knock on the bottom. If it sounds hollow, ta
 ?Which is the best order? 1. Then she checked the address. 2. Huda wrote the letter. 3. Finally, she posted it.|2, 1, 3|1, 2, 3|3, 1, 2|2, 3, 1|الكتابة أولًا ثم التحقق ثم الإرسال، وتدل عليه then وfinally.
 ?In which sentence should the word “may” begin with a capital letter?|Her birthday is in may.|You may sit down now.|It may rain this evening.|The train may arrive late.|اسم الشهر May يبدأ بحرف كبير، أما الفعل may فلا.
 ?Which sentence does NOT belong in a paragraph about saving water?|My uncle bought a new car last week.|Turn off the tap while you brush your teeth.|A short shower uses less than a bath.|Fix a leaking pipe as soon as possible.|شراء السيارة لا علاقة له بتوفير الماء.
-?Which sentence joins these ideas best? "It was raining. We went for a walk."|Although it was raining, we went for a walk.|Because it was raining heavily, we went for a walk.|It was raining, so we went for a walk.|It was raining unless we went for a walk.|المشي رغم المطر تضاد تعبّر عنه although.
+?Which sentence shows that the rain did not stop us from going for a walk?|Although it was raining, we went for a walk.|Because it was raining heavily, we went for a walk.|It was raining, so we went for a walk.|It was raining unless we went for a walk.|المشي رغم المطر تضاد تعبّر عنه although.
 ?Which sentence is best for a formal letter?|I would be grateful for a reply by Friday.|Write back quick, okay?|I wanna hear from you soon.|Hey, don't forget to answer me!|الصيغة المهذبة الكاملة تناسب الرسالة الرسمية.

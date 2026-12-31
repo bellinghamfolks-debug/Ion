@@ -132,13 +132,13 @@
     "why": "المصعد الأيسر ناطق، والأيمن صامت."
    },
    {
-    "q": "Why does he want to go alone?",
+    "q": "How does the visitor respond when Farida offers to walk with him?",
     "choices": [
-     "He wants to manage the way himself.",
+     "He thanks her and says he'd like to try on his own.",
      "Farida is still working.",
      "He is in a bad mood."
     ],
-    "answer": "He wants to manage the way himself.",
+    "answer": "He thanks her and says he'd like to try on his own.",
     "why": "قال I'd like to try it alone مع شكره لها على لطفها."
    }
   ],

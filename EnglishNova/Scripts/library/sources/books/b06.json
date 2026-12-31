@@ -59,14 +59,14 @@
      {
       "speaker": "Joe",
       "voice": "uk-male",
-      "text": "Eight thousand to open the doors. I've got two.",
-      "ar": "ثمانية آلاف لنفتح الأبواب. لدي ألفان."
+      "text": "Eight thousand to open the doors. I've got two, and the bank will lend us three.",
+      "ar": "نحتاج إلى ثمانية آلاف لنفتح الورشة. لديّ ألفان، وسيقرضنا البنك ثلاثة آلاف."
      },
      {
       "speaker": "Karim",
       "voice": "us-male",
       "text": "I've got three, but it's for the baby.",
-      "ar": "لدي ثلاثة، لكنها للطفل."
+      "ar": "لديّ ثلاثة آلاف، لكنني ادّخرتها للمولود."
      },
      {
       "speaker": "Joe",
@@ -366,7 +366,7 @@
       "speaker": "Mr. Voss",
       "voice": "uk-male",
       "text": "I need it running by the first of December. I'll pay fifteen thousand.",
-      "ar": "أريدها أن تعمل قبل الأول من ديسمبر. سأدفع خمسة عشر ألفًا."
+      "ar": "أريدها أن تعمل بحلول الأول من ديسمبر. سأدفع خمسة عشر ألفًا."
      },
      {
       "speaker": "Narrator",
@@ -713,8 +713,8 @@
      {
       "speaker": "Karim",
       "voice": "us-male",
-      "text": "Then they'll close us in January. But we give the check back today.",
-      "ar": "فليغلقونا في يناير إذن. لكننا سنعيد الشيك اليوم."
+      "text": "Then they'll close us in January. But we're returning the money today.",
+      "ar": "سيغلقون ورشتنا في يناير إذن. لكننا سنردّ المال اليوم."
      },
      {
       "speaker": "Narrator",
@@ -798,7 +798,7 @@
        "keep it until December"
       ],
       "answer": "return it the same day",
-      "why": "قال كريم إنهما سيعيدان الشيك اليوم."
+      "why": "قال كريم إنهما سيردّان المبلغ في اليوم نفسه."
      },
      {
       "q": "What do they offer Mr. Voss instead?",
@@ -923,8 +923,8 @@
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "That evening, they put the unpaid bills in a metal bucket in the yard and burned them, one by one.",
-      "ar": "ذلك المساء وضعا الفواتير القديمة في دلو معدني في الساحة وأحرقاها واحدة واحدة."
+      "text": "That evening, they paid the old bills, marked each one PAID and pinned the last one beside the rules.",
+      "ar": "ذلك المساء سددا الفواتير القديمة، وكتبا على كل واحدة «مدفوعة»، وعلقا الأخيرة بجانب القواعد."
      },
      {
       "speaker": "Narrator",

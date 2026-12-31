@@ -10,16 +10,16 @@ Clerk: The limit is twenty-three. You can pay, or take something out. | الحد
 Jamal: I have three kilos of dates for my aunt. | معي ثلاثة كيلوغرامات من التمر لخالتي.
 Clerk: Put them in your small bag. Your aunt will be happy. | ضعها في حقيبتك الصغيرة. ستفرح خالتك.
 Jamal: Good idea. Now it's twenty-three! | فكرة جيدة. صارت ثلاثة وعشرين!
-Clerk: Perfect. Would you like a window seat or an aisle seat? | ممتاز. هل تريد مقعدًا بجانب النافذة أم الممر؟
+Clerk: Perfect. Would you like a window seat or an aisle seat? | ممتاز. هل تفضّل مقعدًا بجانب النافذة أم بجانب الممر؟
 Jamal: Aisle, please. I walk a lot. | الممر من فضلك. أتحرك كثيرًا.
 Clerk: Here's your boarding pass. Your gate is B12. | تفضل بطاقة الصعود. بوابتك ب 12.
 Jamal: What time should I be there? | في أي ساعة يجب أن أكون هناك؟
-Clerk: By half past ten. Have a good flight! | قبل العاشرة والنصف. رحلة سعيدة!
+Clerk: By half past ten. Have a good flight! | بحلول العاشرة والنصف. رحلة سعيدة!
 *Here's my passport.|تفضل جواز سفري.
 *How many bags do you have?|كم حقيبة معك؟
 *Is that a problem?|هل هذه مشكلة؟
 *The limit is twenty-three.|الحد ثلاثة وعشرون.
-*Would you like a window seat|هل تريد مقعدًا بجانب النافذة
+*Would you like a window seat or an aisle seat?|هل تفضّل مقعدًا بجانب النافذة أم بجانب الممر؟
 *Here's your boarding pass.|تفضل بطاقة الصعود.
 *What time should I be there?|في أي ساعة يجب أن أكون هناك؟
 *Have a good flight!|رحلة سعيدة!
@@ -27,7 +27,7 @@ Clerk: By half past ten. Have a good flight! | قبل العاشرة والنص�
 ?What is wrong with Jamal's big bag?|It is too heavy.|It is too old.|It is open.|وزنها ستة وعشرون والحد ثلاثة وعشرون.
 ?How does he solve the problem?|He moves the dates.|He pays more money.|He leaves the bag there.|نقل التمر إلى حقيبته الصغيرة.
 ?Why does he want an aisle seat?|He likes to move around.|He is afraid of windows.|He wants to sleep.|قال I walk a lot.
-?When must he be at the gate?|before 10:30|at 12 o'clock|after his meal|قالت الموظفة By half past ten.
+?When must he be at the gate?|by 10:30|at 12 o'clock|after his meal|قالت الموظفة By half past ten.
 +passport|جواز سفر
 +kilos|كيلوغرامات
 +limit|حد
@@ -127,7 +127,7 @@ Desk: The same price, and a bigger bed. | السعر نفسه، والسرير �
 Mona: I'll take it! What time is breakfast? | سآخذها! متى الفطور؟
 Desk: From half past six to ten, next to the elevator. | من السادسة والنصف إلى العاشرة، بجانب المصعد.
 Mona: And the Wi-Fi password? | وكلمة مرور الإنترنت؟
-Desk: It's "goodmorning", one word, small letters. | هي «goodmorning» كلمة واحدة بحروف صغيرة.
+Desk: It's "goodmorning", one word, all lowercase. | هي «goodmorning» كلمة واحدة بحروف صغيرة.
 Mona: That's easy. How does this key card work? | سهلة. كيف تعمل بطاقة المفتاح هذه؟
 Desk: Hold it on the door, and you'll hear a click. | ضعيها على الباب وستسمعين نقرة.
 Mona: Thank you. Good night! | شكرًا. تصبح على خير!
@@ -143,7 +143,7 @@ Mona: Thank you. Good night! | شكرًا. تصبح على خير!
 ?Why doesn't Mona want the first room?|It may be noisy.|It is too expensive.|It has no bed.|تقع فوق المطعم وهي تحتاج إلى الهدوء.
 ?How is room 508 different?|It is higher and has a larger bed.|It costs more.|It is next to the restaurant.|السعر نفسه والسرير أكبر والغرفة أعلى.
 ?Where is breakfast?|near the elevator|on the fifth floor|in the room|قال next to the elevator.
-?How will she know the door is open?|by a sound|by a light|by a message|قال الموظف You'll hear a click.
+?How will she know the door has unlocked?|by a sound|by a light|by a message|قال الموظف You'll hear a click.
 +booking|حجز
 +single room|غرفة مفردة
 +floor|طابق
@@ -221,7 +221,7 @@ Lubna: Leave the third one on, then. He'll eat it. | أبقِ الثالثة إ�
 ?Why does Lubna ask the waiter to read the menu?|Hugh cannot read it.|The menu is in French.|She wants him to hurry.|هيو من دون نظارته.
 ?What does she want done with the sauce?|served separately|left out completely|made without lemon|on the side تعني في طبق جانبي.
 ?What is wrong with the bill?|It has one dessert too many.|It is for another table.|The water is not free.|حُسبت ثلاث حلويات وهما طلبا اثنتين.
-?How does the evening end?|Hugh gets a second dessert.|They refuse to pay.|The waiter gives them free water.|طلبت لبنى إبقاء الحلوى الثالثة لأن هيو سيأكلها.
+?How does the evening end?|Hugh is offered the extra dessert.|They refuse to pay.|The waiter gives them free water.|طلبت لبنى إبقاء الحلوى الثالثة لأن هيو سيأكلها.
 +specials|أطباق اليوم
 +grilled|مشوي
 +lamb|لحم ضأن
@@ -244,7 +244,7 @@ Seller: You might have a mother. | قد تكون لك أم.
 Anwar: You're good at this! All right, two. Can she exchange it if she doesn't like it? | أنتِ بارعة في هذا! حسنًا، اثنان. هل يمكنها استبداله إن لم يعجبها؟
 Seller: Within thirty days, with the receipt. Shall I wrap them? | خلال ثلاثين يومًا مع الإيصال. هل أغلفهما؟
 Anwar: Please. Before I tap my card, could you tell me the total? | من فضلك. قبل أن أمرر بطاقتي، هل تخبرينني بالمجموع؟
-Seller: Seventy-two exactly. I'll turn the machine so you can hear it beep. | اثنان وسبعون تمامًا. سأدير الجهاز كي تسمع صوته.
+Seller: Seventy-two exactly. The card reader is here, by your right hand. | اثنان وسبعون تمامًا. جهاز البطاقة هنا، بجانب يدك اليمنى.
 Anwar: Ninety minus eighteen, seventy-two. Good. | تسعون ناقص ثمانية عشر، اثنان وسبعون. جيد.
 Seller: You did that faster than my machine! | حسبتها أسرع من جهازي!
 Anwar: I can't see the screen, so I always do the math. Which one's for my mother? | لا أرى الشاشة، لذا أحسبها دائمًا. أيهما لأمي؟
@@ -296,7 +296,7 @@ Clerk: A driver will bring it. He'll recognize it by the squeak. | سيحضره�
 *pay you back|يعوضك
 *case number|رقم البلاغ
 >Your suitcase has not arrived and you have an important event tomorrow; the tutor works at the lost luggage desk.
-?Where is the suitcase now?|probably in Madrid|on the second plane|at the hotel|مُسحت في مدريد ولم تلحق بالطائرة الثانية.
+?Where is the suitcase now?|probably in Madrid|on the second plane|at the hotel|سُجّل مسح بطاقة الحقيبة في مدريد ولم تُحمّل على الطائرة الثانية.
 ?Why is there a ribbon on the handle?|Sahar uses touch to find the bag.|The handle broke on her last flight.|The airline put it there.|قالت إنه يساعدها على إيجاد الحقيبة باللمس.
 ?What should she do if she buys a suit tonight?|keep the proof of payment|bring it to the airport|ask the hotel to pay|تحتاج إلى الإيصالات حتى تعوضها الشركة.
 ?How will she get her suitcase?|It will be delivered to her.|She must collect it at six.|A friend will bring it at night.|سيحضرها سائق إلى الفندق.
@@ -362,7 +362,7 @@ Guide: A mason's mark. Each man signed his stones so that he would be paid for t
 Bruce: So it's not art, it's an invoice. | إذن هي ليست فنًا، بل فاتورة.
 Guide: That may be the best description I've heard in twenty years of doing this. | ربما كان هذا أفضل وصف سمعته خلال عشرين سنة في هذا العمل.
 Dalia: Do we know anything else about him? | هل نعرف عنه شيئًا آخر؟
-Guide: Only that he made the same mark on the bridge, so he must have stayed for years. | لا نعرف إلا أنه وضع العلامة نفسها على الجسر، فلا بد أنه بقي سنوات.
+Guide: Only that he made the same mark on the bridge, which was built ten years later, so he must have stayed for years. | لا نعرف إلا أنه وضع العلامة نفسها على الجسر الذي بُني بعد عشر سنوات، فلا بد أنه بقي سنوات.
 Bruce: Listen, there's a café by that bridge. My wife's feet have resigned. Would you care to join us? | اسمعي، هناك مقهى قرب ذلك الجسر. قدما زوجتي استقالتا. هل تودين الانضمام إلينا؟
 Dalia: I'd be glad to, on one condition: we find his mark before the cake. | يسعدني ذلك بشرط واحد: أن نجد علامته قبل الكعك.
 *if you don't mind my asking|إن لم يكن لديك مانع من السؤال
@@ -377,7 +377,7 @@ Dalia: I'd be glad to, on one condition: we find his mark before the cake. | ي�
 ?Why isn't Dalia easily amazed by old walls?|She comes from a very old city.|She has read about this one.|She prefers tall modern buildings.|قالت إنها من حلب، وهي مدينة قديمة.
 ?What was the purpose of the mark on the stone?|to make sure a worker was paid|to decorate the building|to show the date|كان البنّاء يوقّع حجارته ليأخذ أجرها.
 ?What does Bruce mean by calling it an invoice?|It was about money, not beauty.|It was written on paper.|It was much too expensive to copy.|يمزح لأن العلامة كانت لحساب الأجر لا للفن.
-?What suggests that the mason stayed a long time?|His mark is also on the bridge.|The guide has found his name in a book.|The wall took twenty years.|وجود العلامة نفسها على الجسر يدل على سنوات من العمل.
+?What suggests that the mason stayed a long time?|His mark is on a bridge built ten years later.|The guide has found his name in a book.|The wall took twenty years.|علامته نفسها على جسر بُني بعد عشر سنوات، وهذا يدل على سنوات من العمل.
 +palm|راحة اليد
 +originally|في الأصل
 +impress|يبهر

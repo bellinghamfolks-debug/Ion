@@ -2,7 +2,7 @@
  "doc": {
   "title": "Numbers, Times and Dates at Speed",
   "titleAr": "الأرقام والأوقات والتواريخ بسرعة",
-  "introAr": "الأرقام أول ما يضيع في المطار والبنك والهاتف. استمع إلى موضع التشديد، فهو أدق من آخر الكلمة في التفريق بين الأعداد المتشابهة. ولا تتردد في إعادة الرقم على المتكلم لتتأكد.",
+  "introAr": "الأرقام أول ما يضيع في المطار والبنك والهاتف. استمع إلى موضع التشديد وإلى النون في آخر teen معًا، فقد يتغير التشديد داخل الجملة. ولا تتردد في إعادة الرقم على المتكلم خانة خانة لتتأكد.",
   "items": [
    {
     "full": "The bus leaves at seven fifteen.",
@@ -12,7 +12,7 @@
    },
    {
     "full": "The ticket costs fifty pounds.",
-    "fast": "The ticket costs FIFdy pounds.",
+    "fast": "The ticket costs FIFty pounds.",
     "ar": "تكلف التذكرة خمسين جنيهًا.",
     "tipAr": "في fifty يقع التشديد على البداية، وآخرها قصير جدًا."
    },
@@ -20,7 +20,7 @@
     "full": "I need thirty copies, not thirteen.",
     "fast": "I need THIRdy copies, not thirTEEN.",
     "ar": "أحتاج إلى ثلاثين نسخة، لا ثلاث عشرة.",
-    "tipAr": "في الأمريكية تصير تاء thirty كالدال السريعة."
+    "tipAr": "في أمريكا تصير تاء thirty نقرة سريعة تشبه دالًا خفيفة."
    },
    {
     "full": "There were a hundred and twenty people.",
@@ -67,8 +67,8 @@
    {
     "full": "It costs three ninety-nine.",
     "fast": "It costs three-ninedy-nine.",
-    "ar": "سعره ثلاثة وتسعة وتسعون.",
-    "tipAr": "تُحذف كلمتا pounds وand، ويبقى الرقمان فقط."
+    "ar": "سعره ثلاثة دولارات وتسعة وتسعون سنتًا.",
+    "tipAr": "لا يُذكر اسم العملة ولا كلمة and، وتفهم العملة من البلد الذي أنت فيه."
    },
    {
     "full": "About two and a half hours.",

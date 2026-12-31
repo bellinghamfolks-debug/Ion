@@ -6,8 +6,8 @@
    {
     "speaker": "Chair",
     "voice": "us-female",
-    "text": "\"No vehicles in the park.\" Four words. Surely we can all go home.",
-    "ar": "«ممنوع دخول المركبات إلى الحديقة». أربع كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا."
+    "text": "\"No vehicles in the park.\" Five words. Surely we can all go home.",
+    "ar": "«ممنوع دخول المركبات إلى الحديقة». خمس كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا."
    },
    {
     "speaker": "Alistair",
@@ -114,8 +114,8 @@
    {
     "speaker": "Alistair",
     "voice": "uk-male",
-    "text": "No, she's right. \"Nothing on wheels.\" There. It covers the scooter, it spares the children, and it lets the ambulance through.",
-    "ar": "لا، إنها محقة. «لا شيء على عجلات». هكذا. تشمل الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف."
+    "text": "No, she's right. \"Nothing on wheels may move faster than a person walking, except to help someone.\" There. It slows the scooter, it spares the children, and it lets the ambulance through.",
+    "ar": "لا، إنها محقة. «لا يتحرك شيء على عجلات أسرع من شخص يمشي، إلا لإغاثة أحد». هكذا. تُبطئ الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف."
    },
    {
     "speaker": "June",

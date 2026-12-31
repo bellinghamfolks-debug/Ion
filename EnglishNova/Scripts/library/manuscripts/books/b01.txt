@@ -13,7 +13,7 @@ Mother: No, Maya. I think he's sad. | لا يا مايا. أظن أنه حزين
 Narrator: At night, there is one small light in his window. | في الليل ضوء صغير واحد في نافذته.
 Narrator: Maya looks at the light. She says good night to it. | تنظر مايا إلى الضوء وتقول له تصبح على خير.
 Narrator: But on Saturday morning, the blue door is open. | لكن صباح السبت الباب الأزرق مفتوح.
-?What color is the door?|blue|green|white|الباب أزرق.
+?Where does Maya live?|at number eight|at number twelve|at number ten|تسكن مايا في المنزل رقم ثمانية، أما المنزل رقم عشرة فللسيد بيل.
 ?What does Maya's mother think about Mr. Bell?|He is sad.|He is angry.|He is rich.|قالت I think he's sad.
 ?What is different on Saturday?|The door is open.|The light is on.|The house is empty.|كان الباب مغلقًا دائمًا وهو الآن مفتوح.
 +next to|بجانب
@@ -43,14 +43,14 @@ Maya: Yes, I'm Maya. I'm coming back in one minute! | نعم، أنا مايا. 
 +kitchen|مطبخ
 +floor|أرض
 +nurse|ممرضة
-@b01-3|Soup and Clocks|شوربة وساعات
+@b01-3|After School|بعد المدرسة
 =Narrator:n, Maya:yf, Mr. Bell:ukm
 Narrator: Mr. Bell's leg is not broken, but he must rest for two weeks. | ساق السيد بيل ليست مكسورة، لكن عليه أن يرتاح أسبوعين.
 Narrator: Every day after school, Maya brings him soup. | كل يوم بعد المدرسة تحضر له مايا الشوربة.
 Mr. Bell: Tomato! My favorite. Thank you, Maya. | طماطم! شوربتي المفضلة. شكرًا يا مايا.
 Maya: Why do you have so many clocks? | لماذا لديك ساعات كثيرة؟
 Mr. Bell: I make them. It's my job. | أنا أصنعها. هذا عملي.
-Maya: They all say different times! | كلها تشير إلى أوقات مختلفة!
+Maya: They all show different times! | كلها تشير إلى أوقات مختلفة!
 Mr. Bell: Yes. This one is Tokyo. That one is Cairo. | نعم. هذه طوكيو. وتلك القاهرة.
 Maya: And the little red one? It says five past three. | والحمراء الصغيرة؟ إنها تشير إلى الثالثة وخمس دقائق.
 Mr. Bell: That one doesn't work. | تلك لا تعمل.
@@ -102,7 +102,7 @@ Narrator: Two weeks go by. There is still no letter. | يمر أسبوعان. م
 Mr. Bell: You see, Maya? She doesn't want to talk to me. | أرأيتِ يا مايا؟ إنها لا تريد أن تكلمني.
 Maya: Scotland is far. Please wait one more day. | اسكتلندا بعيدة. انتظر يومًا آخر من فضلك.
 Narrator: That night, there is no light in his window. | في تلك الليلة لا ضوء في نافذته.
-?What does Mr. Bell write first?|I'm sorry.|I'm angry.|I'm hungry.|بدأ رسالته بالاعتذار كما اقترحت مايا.
+?What does Mr. Bell write after "Dear Rose"?|I'm sorry.|I'm angry.|I'm hungry.|بدأ رسالته بالاعتذار كما اقترحت مايا.
 ?How long do they wait?|two weeks|two days|two months|مر أسبوعان دون رسالة.
 ?How does Mr. Bell feel at the end?|very sad|very happy|very hungry|لا يوجد ضوء في نافذته تلك الليلة.
 +letter|رسالة

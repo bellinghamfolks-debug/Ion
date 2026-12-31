@@ -37,7 +37,7 @@ Is this halal?|هل هذا حلال؟|A1|Excuse me, is this halal?|عفوًا، 
 I didn't order this.|لم أطلب هذا.|A2|I'm sorry, but I didn't order this.|عذرًا، لكني لم أطلب هذا.|sorry هنا تلطيف لا اعتذار.
 Could we have the bill, please?|الحساب من فضلك.|A2|That was delicious. Could we have the bill, please?|كان لذيذًا. الحساب من فضلك.|في أمريكا check بدل bill.
 Keep the change.|احتفظ بالباقي.|A2|Here's twenty. Keep the change.|تفضل عشرين. احتفظ بالباقي.|للبقشيش مع النقد.
-To eat in or take away?|هنا أم سفري؟|A2|Two coffees? To eat in or take away?|قهوتان؟ هنا أم سفري؟|في أمريكا For here or to go.
+For here or to go?|هنا أم سفري؟|A2|Two coffees? For here or to go?|قهوتان؟ هنا أم سفري؟|في بريطانيا قد تسمع Eat in or take away? عند طلب الطعام.
 Do you need a bag?|هل تحتاج إلى كيس؟|A1|That's nine pounds. Do you need a bag?|الحساب تسعة جنيهات. هل تحتاج إلى كيس؟|الرد: Yes, please أو I'm fine, thanks.
 It's a bit over my budget.|يفوق ميزانيتي قليلًا.|B1|I love it, but it's a bit over my budget.|يعجبني، لكنه يفوق ميزانيتي قليلًا.|تفتح باب التفاوض بلا إحراج.
 # chunk-work|At Work|في العمل

@@ -67,7 +67,7 @@
     "speaker": "Clerk",
     "voice": "us-female",
     "text": "Perfect. Would you like a window seat or an aisle seat?",
-    "ar": "ممتاز. هل تريد مقعدًا بجانب النافذة أم الممر؟"
+    "ar": "ممتاز. هل تفضّل مقعدًا بجانب النافذة أم بجانب الممر؟"
    },
    {
     "speaker": "Jamal",
@@ -91,7 +91,7 @@
     "speaker": "Clerk",
     "voice": "us-female",
     "text": "By half past ten. Have a good flight!",
-    "ar": "قبل العاشرة والنصف. رحلة سعيدة!"
+    "ar": "بحلول العاشرة والنصف. رحلة سعيدة!"
    }
   ],
   "quiz": [
@@ -128,11 +128,11 @@
    {
     "q": "When must he be at the gate?",
     "choices": [
-     "before 10:30",
+     "by 10:30",
      "at 12 o'clock",
      "after his meal"
     ],
-    "answer": "before 10:30",
+    "answer": "by 10:30",
     "why": "قالت الموظفة By half past ten."
    }
   ],
@@ -189,8 +189,8 @@
     "ar": "الحد ثلاثة وعشرون."
    },
    {
-    "en": "Would you like a window seat",
-    "ar": "هل تريد مقعدًا بجانب النافذة"
+    "en": "Would you like a window seat or an aisle seat?",
+    "ar": "هل تفضّل مقعدًا بجانب النافذة أم بجانب الممر؟"
    },
    {
     "en": "Here's your boarding pass.",

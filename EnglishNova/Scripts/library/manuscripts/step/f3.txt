@@ -96,15 +96,15 @@ P: None of this makes a good headline, which may explain why the twenty-one days
 #Renting a Bicycle
 =Shop:ym, Visitor:usf
 Shop: Morning! Looking for a bike? | صباح الخير! تبحثين عن دراجة؟
-Visitor: Two, actually. My husband can't see, so we need one with two seats. | نحتاج إلى مقعدين. زوجي كفيف، لذا نريد دراجة بمقعدين.
+Visitor: One with two seats, actually. My husband is blind, and we'll be riding together. | دراجة واحدة بمقعدين في الواقع. زوجي كفيف وسنركبها معًا.
 Shop: A tandem! I have one, but it's booked until noon. | دراجة لشخصين! عندي واحدة، لكنها محجوزة حتى الظهر.
 Visitor: Noon is fine. How much is it for the afternoon? | الظهر مناسب. كم أجرتها لفترة ما بعد الظهر؟
-Shop: Twenty pounds, and I keep a card or a passport until you're back. | عشرون جنيهًا، وأحتفظ ببطاقة أو جواز سفر حتى تعودا.
+Shop: Twenty pounds. I'll hold an ID card or a passport until you're back. | عشرون جنيهًا، وأحتفظ ببطاقة هوية أو جواز سفر حتى تعودا.
 Visitor: And helmets? | والخوذتان؟
 Shop: They're included. The river path is flat, but turn back at the bridge. After that it's all mud. | مشمولتان. طريق النهر مستوٍ، لكن ارجعا عند الجسر، فبعده كله طين.
 ?Why do they need a special bicycle?|One rider is blind.|They have a small child.|The road is very steep.|They have a lot of luggage.|الزوج كفيف فيحتاجان إلى دراجة لشخصين.
 ?When will the bicycle be free?|at midday|in the evening|the next morning|immediately|هي محجوزة حتى الظهر.
-?What must the visitor leave at the shop?|an identity document|twenty pounds extra|her telephone|both helmets|يحتفظ البائع ببطاقة أو جواز سفر.
+?What must the visitor leave at the shop?|an identity document|twenty pounds extra|her telephone|both helmets|يذكر البائع بطاقة الهوية وجواز السفر، وكلاهما وثيقة تعريف.
 ?Why should they turn back at the bridge?|The path becomes muddy.|The bridge is closed.|The shop shuts early.|The river is too deep.|بعد الجسر يصبح الطريق طينًا.
 #A Radio Weather Report
 =Presenter:ukf
@@ -137,11 +137,11 @@ Secretary: Good morning. This is Green Lane School with a message for all parent
 Secretary: Tomorrow's trip to the farm will go ahead, but the bus will leave at eight fifteen instead of nine. | ستُقام رحلة الغد إلى المزرعة، لكن الحافلة ستغادر في الثامنة والربع بدل التاسعة.
 Secretary: Please send your child with boots, a warm coat and a packed lunch without nuts. | أرسلوا مع أطفالكم أحذية طويلة ومعطفًا دافئًا وغداءً خاليًا من المكسرات.
 Secretary: If your child is afraid of large animals, tell us today, so that a teacher can stay close by. | إن كان طفلكم يخاف الحيوانات الكبيرة فأخبرونا اليوم ليبقى معلم بقربه.
-Secretary: We expect to be back by half past three. | نتوقع العودة قبل الثالثة والنصف.
+Secretary: We expect to be back by half past three. | نتوقع العودة بحلول الثالثة والنصف.
 ?What has changed about the trip?|the time the bus leaves|the place they will visit|the day of the trip|the price of the ticket|تغادر الحافلة في الثامنة والربع بدل التاسعة.
 ?What must the lunch not contain?|nuts|meat|fruit|sweets|طُلب غداء خالٍ من المكسرات.
 ?Why should some parents contact the school?|Their child fears big animals.|Their child has no coat.|They want to join the trip.|They cannot pay today.|حتى يبقى معلم قريبًا من الطفل.
-?When will the children return?|before 3:30|at 8:15|around 9:00|after 5:00|قالت by half past three.
+?By what time does the school expect the children to be back?|by 3:30|at 8:15|around 9:00|after 5:00|قالت by half past three.
 #A Short Talk on Asking Better Questions
 =Speaker:usf
 Speaker: When I was a young reporter, I asked a farmer, "Was the winter difficult?" He said, "Yes." The interview was over. | حين كنت صحفية شابة سألت مزارعًا: «هل كان الشتاء صعبًا؟» فقال: «نعم»، وانتهت المقابلة.
@@ -159,9 +159,9 @@ Speaker: Three seconds of silence feel like an age, but the best sentences live 
 ?Which sentence contains a mistake?|I am agree with you.|I agree with you.|I am in agreement with you.|I do not agree with you.|كلمة agree فعل فلا تسبقها am.
 ?Choose the best connector: "Take an umbrella; ____, you will get wet."|otherwise|therefore|moreover|similarly|المعنى: وإلا ستبتل، فنستعمل otherwise.
 ?Which sentence is the best ending for a paragraph about walking to work?|For these reasons, walking is the best start to my day.|First, walking to work costs nothing.|Another advantage is the fresh air.|For example, I walked in the rain yesterday.|الجملة الختامية تلخص الأسباب.
-?Which sentence is clear about who was tired?|Sara was tired when she spoke to Muna.|Sara spoke to Muna when she was tired.|When she was tired, Sara and Muna spoke.|Being tired, they said she spoke to Muna.|في الاختيار الصحيح لا لبس في أن سارة هي المتعبة.
+?Which sentence makes it clear that Sara was tired?|Sara was tired when she spoke to Muna.|Sara spoke to Muna when she was tired.|When she was tired, Sara and Muna spoke.|Being tired, they said she spoke to Muna.|في الاختيار الصحيح لا لبس في أن سارة هي المتعبة.
 ?Which is the best order? 1. However, the first attempt failed. 2. The team tried again a year later. 3. In 1950, a team tried to climb the mountain.|3, 1, 2|1, 2, 3|2, 3, 1|3, 2, 1|البداية بالمحاولة الأولى ثم فشلها ثم المحاولة الثانية.
-?Which sentence uses "its" or "it's" correctly when written?|The dog hurt its leg.|The dog hurt it's leg.|Its raining again today.|Its a very long story.|تدل its على الملكية من دون فاصلة علوية، وit's اختصار it is.
+?Which sentence compares the two climates correctly?|The climate of Abha is cooler than that of Jeddah.|The climate of Abha is cooler than Jeddah.|The climate of Abha is more cooler than that of Jeddah.|The climate of Abha is cool than that of Jeddah.|نقارن مناخًا بمناخ، فتحل that of محل the climate of، ومع cooler لا نضيف more.
 ?Which sentence is parallel in form?|She likes reading, swimming and cooking.|She likes reading, to swim and cooking.|She likes to read, swimming and cook.|She likes reading, swims and to cook.|تأتي العناصر المتعاطفة بصيغة واحدة.
 ?Which sentence does NOT belong in a paragraph about a job interview?|The museum opens at ten on Sundays.|Arrive ten minutes before your appointment.|Prepare two questions to ask the manager.|Read about the company the night before.|مواعيد المتحف لا علاقة لها بالمقابلة.
 ?Which sentence says the same as "He is too young to drive"?|He is not old enough to drive.|He is young, but he can drive.|He drives like a young man.|He was young when he drove.|التركيب too young to يعني أنه لم يبلغ السن الكافية.

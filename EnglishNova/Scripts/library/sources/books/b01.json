@@ -83,14 +83,14 @@
     ],
     "quiz": [
      {
-      "q": "What color is the door?",
+      "q": "Where does Maya live?",
       "choices": [
-       "blue",
-       "green",
-       "white"
+       "at number eight",
+       "at number twelve",
+       "at number ten"
       ],
-      "answer": "blue",
-      "why": "الباب أزرق."
+      "answer": "at number eight",
+      "why": "تسكن مايا في المنزل رقم ثمانية، أما المنزل رقم عشرة فللسيد بيل."
      },
      {
       "q": "What does Maya's mother think about Mr. Bell?",
@@ -269,8 +269,8 @@
     ]
    },
    {
-    "title": "Soup and Clocks",
-    "titleAr": "شوربة وساعات",
+    "title": "After School",
+    "titleAr": "بعد المدرسة",
     "lines": [
      {
       "speaker": "Narrator",
@@ -305,7 +305,7 @@
      {
       "speaker": "Maya",
       "voice": "young-female",
-      "text": "They all say different times!",
+      "text": "They all show different times!",
       "ar": "كلها تشير إلى أوقات مختلفة!"
      },
      {
@@ -617,7 +617,7 @@
     ],
     "quiz": [
      {
-      "q": "What does Mr. Bell write first?",
+      "q": "What does Mr. Bell write after \"Dear Rose\"?",
       "choices": [
        "I'm sorry.",
        "I'm angry.",

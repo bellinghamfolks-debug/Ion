@@ -156,7 +156,7 @@ struct PrivacyView: View {
                 "تُشارك البيانات مع خدمات خارجية فقط بالقدر اللازم لتقديم الوظائف التي تستخدمها، مثل Google للتحقق من تسجيل الدخول، ومزوّد الذكاء الاصطناعي السحابي للميزات التي تختار تشغيلها، ومزوّد الاستضافة، أو خدمات Apple على جهازك للميكروفون والتعرّف على الكلام."
             ]),
             .init(title: "تواصل معنا", paragraphs: [
-                "للاستفسار عن الخصوصية أو طلب المساعدة بشأن بياناتك، تواصل عبر البريد ubdallahalrashdee@gmail.com أو حساب X: @x1_Abdulla."
+                "للاستفسار عن الخصوصية أو طلب المساعدة بشأن بياناتك، تواصل عبر البريد ubdallahalrashdee@gmail.com أو حساب X: @x_Abdulla0."
             ])
         ]
     }
@@ -258,7 +258,7 @@ struct PrivacyView: View {
                 "Data is shared with external services only as needed for features you choose to use, such as Google to verify sign-in, the cloud AI provider for AI features you choose to use, hosting infrastructure required to operate the service, or Apple services on your device for microphone and speech recognition."
             ]),
             .init(title: "Contact", paragraphs: [
-                "For privacy questions or help with your data, contact ubdallahalrashdee@gmail.com or @x1_Abdulla on X."
+                "For privacy questions or help with your data, contact ubdallahalrashdee@gmail.com or @x_Abdulla0 on X."
             ])
         ]
     }
@@ -329,7 +329,7 @@ struct TermsOfUseView: View {
                 "قد تتغير هذه الشروط عند إضافة وظائف جديدة أو تعديل طريقة تشغيل الخدمة. سيُحدّث تاريخ المراجعة عند إجراء تغيير جوهري على النص."
             ]),
             .init(title: "تواصل معنا", paragraphs: [
-                "للأسئلة المتعلقة بهذه الشروط، تواصل عبر ubdallahalrashdee@gmail.com أو @x1_Abdulla على X."
+                "للأسئلة المتعلقة بهذه الشروط، تواصل عبر ubdallahalrashdee@gmail.com أو @x_Abdulla0 على X."
             ])
         ]
     }
@@ -377,7 +377,7 @@ struct TermsOfUseView: View {
                 "These terms may be updated when features or service operation change. The revision date will be updated for material changes to this text."
             ]),
             .init(title: "Contact", paragraphs: [
-                "Questions about these terms can be sent to ubdallahalrashdee@gmail.com or @x1_Abdulla on X."
+                "Questions about these terms can be sent to ubdallahalrashdee@gmail.com or @x_Abdulla0 on X."
             ])
         ]
     }
@@ -453,8 +453,8 @@ struct AccessibilityStatementView: View {
                    "In this version, a few older reference screens have not yet been fully reviewed at the very largest text sizes.")
             ]),
             .init(title: LE("أبلغنا", "Tell us"), paragraphs: [
-                LE("إذا وجدت عنصرًا يصعب استخدامه، راسلنا على ubdallahalrashdee@gmail.com أو @x1_Abdulla على X، واذكر الشاشة وما كنت تحاول فعله والتقنية المساعدة التي تستخدمها.",
-                   "If something is hard to use, email ubdallahalrashdee@gmail.com or message @x1_Abdulla on X, telling us the screen, what you were trying to do and the assistive technology you use."),
+                LE("إذا وجدت عنصرًا يصعب استخدامه، راسلنا على ubdallahalrashdee@gmail.com أو @x_Abdulla0 على X، واذكر الشاشة وما كنت تحاول فعله والتقنية المساعدة التي تستخدمها.",
+                   "If something is hard to use, email ubdallahalrashdee@gmail.com or message @x_Abdulla0 on X, telling us the screen, what you were trying to do and the assistive technology you use."),
                 LE("أسرع طريقة: «الإعدادات ثم التشخيص والدعم» ثم «أرسل تقرير التشخيص»، وأرسل لنا رمز التقرير. يصلنا ما حدث تقنيًا دون إجاباتك أو كلامك.",
                    "Fastest: Settings › Diagnostics and support › Send the diagnostics report, then send us the report code. It tells us what happened technically, never your answers or speech.")
             ])

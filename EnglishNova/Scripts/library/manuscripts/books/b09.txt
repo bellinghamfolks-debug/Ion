@@ -60,7 +60,7 @@ Narrator: The road was still there. Forty years under water had done it less har
 Daniel: That was the baker's. He used to throw us the burned ones. | كان ذلك محل الخباز. كان يرمي إلينا الأرغفة المحترقة.
 Rosa: I thought you didn't remember anything. | ظننت أنك لا تتذكر شيئًا.
 Daniel: I said that it was mud. I never said that I didn't remember. | قلت إنها طين. لم أقل قط إنني لا أتذكر.
-Narrator: The walls of the village stood no higher than their knees, so that they looked down into the rooms like giants, or like gods with no particular power. | لم تكن جدران القرية أعلى من الركبة، فكانا ينظران إلى الغرف من علٍ كعملاقين، أو كآلهة بلا قوة تُذكر.
+Narrator: Most of the walls stood no higher than their knees, with only a doorway here and there still upright, so that they looked down into the rooms like giants. | لم تكن معظم الجدران أعلى من الركبة، ولم يبقَ قائمًا إلا باب هنا وباب هناك، فكانا ينظران إلى الغرف من علٍ كعملاقين.
 Narrator: In the third house from the bridge, the kitchen tiles were blue and white, and someone had scratched two heights into the stone beside the door. | في البيت الثالث بعد الجسر كان بلاط المطبخ أزرق وأبيض، وقد خدش أحدهم علامتي طول على الحجر بجانب الباب.
 Rosa: That's me. And that's you. You were furious because I was taller. | هذه أنا. وهذا أنت. كنت غاضبًا لأني كنت أطول.
 Daniel: You were standing on your toes. | كنتِ واقفة على أطراف أصابعك.
@@ -142,7 +142,7 @@ Narrator: After forty years under a lake, it opened with no more than a sigh. | 
 Walter: He oiled it. The night before we left, he went out in the dark and oiled it. I thought that he'd lost his mind. | لقد زيّتها. في الليلة التي سبقت رحيلنا خرج في الظلام وزيّتها. ظننت أنه فقد عقله.
 Daniel: Maybe he thought that somebody might come back. | ربما ظن أن أحدًا قد يعود.
 Narrator: They ate the cake in the kitchen with the blue and white floor. The boys measured themselves against the wall and argued about toes. | أكلوا الكعكة في المطبخ ذي الأرضية الزرقاء والبيضاء. قاس الولدان طوليهما على الجدار وتجادلا حول أطراف الأصابع.
-Narrator: Before they left, Daniel took a nail and scratched a third line, a good deal higher than the others. | قبل أن يغادروا أخذ دانيال مسمارًا وخدش خطًا ثالثًا أعلى من الآخرين بكثير.
+Narrator: Before they left, Daniel took a nail and scratched a third line, a good deal higher than the others. | قبل أن يغادروا، أخذ دانيال مسمارًا وحفر خطًا ثالثًا أعلى بكثير من الخطين السابقين.
 Rosa: Who's that supposed to be? | من يُفترض أن يكون هذا؟
 Daniel: Him. Stand up straight, Uncle Walter. | هو. قف مستقيمًا يا عم والتر.
 Narrator: The rain came on Tuesday, first as a rumor and then as a fact. | جاء المطر يوم الثلاثاء، شائعة في البداية ثم حقيقة.

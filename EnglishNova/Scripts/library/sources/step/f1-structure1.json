@@ -35,7 +35,7 @@
     "why": "بعد if في الشرط الأول يأتي المضارع البسيط."
    },
    {
-    "q": "My brother is ____ engineer in a small company.",
+    "q": "My brother is training to become ____ engineer.",
     "choices": [
      "an",
      "a",
@@ -43,7 +43,7 @@
      "some"
     ],
     "answer": "an",
-    "why": "تبدأ engineer بصوت علة فتسبقها an."
+    "why": "المطلوب أداة نكرة، وتبدأ engineer بصوت متحرك فتسبقها an."
    },
    {
     "q": "The man ____ car was stolen called the police.",

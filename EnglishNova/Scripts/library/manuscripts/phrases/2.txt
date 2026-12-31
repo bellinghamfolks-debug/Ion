@@ -51,7 +51,7 @@ fend off|يصدّ|C1|She fended off questions about her salary.|تهربت من 
 iron out|يذلل (تفاصيل أو خلافات)|C1|We still have a few problems to iron out.|ما زالت لدينا بضع مشكلات صغيرة نحتاج إلى تذليلها.|الصورة من كيّ التجاعيد؛ للمشكلات الصغيرة.
 lay off|يسرّح عمالًا|B2|The factory laid off two hundred workers.|سرّح المصنع مئتي عامل.|لأسباب اقتصادية؛ أما الخطأ فـ fire.
 live up to|يرقى إلى مستوى|B2|The hotel didn't live up to its reviews.|لم يرقَ الفندق إلى مستوى تقييماته.|مع expectations وname وpromise.
-phase out|يلغي تدريجيًا|C1|They plan to phase out plastic bags by May.|يخططون للتخلص من أكياس البلاستيك تدريجيًا قبل مايو.|عكسها phase in.
+phase out|يلغي تدريجيًا|C1|They plan to phase out plastic bags by May.|يخططون للتخلص من أكياس البلاستيك تدريجيًا بحلول مايو.|عكسها phase in.
 play down|يقلل من شأن|C1|The minister played down the danger.|قلل الوزير من شأن الخطر.|كثيرة في الأخبار؛ عكسها play up.
 set aside|يخصص، ينحّي جانبًا|B2|Set aside twenty minutes a day for listening.|خصص عشرين دقيقة يوميًا للاستماع.|للوقت والمال والخلافات.
 step down|يتنحى|B2|After eight years, the mayor stepped down.|تنحى رئيس البلدية بعد ثماني سنوات.|عن منصب مهم، وغالبًا باختياره.
@@ -70,7 +70,7 @@ time flies|يمر الوقت سريعًا|B1|Time flies when you enjoy your work
 kill time|يضيّع الوقت منتظرًا|B1|I read the menu again just to kill time.|قرأت القائمة مرة أخرى لأقتل الوقت فحسب.|أثناء الانتظار، لا بمعنى الكسل.
 against the clock|في سباق مع الزمن|B2|We're working against the clock to finish.|نحن نسابق الزمن لننتهي.|مع work أو race.
 in no time|في لمح البصر|B1|You'll learn the keys in no time.|ستتعلم المفاتيح في لمح البصر.|للتشجيع، وليست نفيًا رغم no.
-the other day|قبل أيام قليلة|B1|I met your uncle the other day.|التقيت بعمك قبل أيام.|تستعمل مع الماضي البسيط فقط.
+the other day|قبل أيام قليلة|B1|I met your uncle the other day.|التقيت بعمك قبل أيام.|تشير إلى وقت قريب مضى. مثال آخر هو I was walking home the other day when it started to rain.
 call it a day|يكتفي بهذا القدر من العمل|B2|I'm tired. Let's call it a day.|أنا متعب. لنكتفِ بهذا القدر اليوم.|لإنهاء العمل حتى لو كان الوقت ليلًا.
 cost an arm and a leg|يكلف ثروة|B2|The repair cost an arm and a leg.|كلّف الإصلاح ثروة.|مبالغة في الحديث، لا في الكتابة الرسمية.
 make ends meet|يدبّر نفقات معيشته بصعوبة|B2|She has two jobs just to make ends meet.|تعمل في وظيفتين لتدبّر نفقاتها فحسب.|عن المصروف الشهري لا عن مشروع.
@@ -94,8 +94,8 @@ on the tip of my tongue|على طرف لساني|B1|Her name is on the tip of my
 off the top of my head|دون تفكير أو مراجعة|B2|I can't tell you the price off the top of my head.|لا أستطيع أن أخبرك بالسعر من ذاكرتي مباشرة.|تحمي نفسك بها حين لا تكون متأكدًا.
 break a leg|بالتوفيق (قبل عرض)|B2|It's your first show? Break a leg!|أهو عرضك الأول؟ بالتوفيق!|للمسرح والعروض، لا لامتحان القيادة.
 keep your chin up|لا تفقد عزيمتك|B2|Keep your chin up; next year will be better.|لا تفقد عزيمتك، فالعام القادم أفضل.|لمواساة شخص بعد خيبة.
-have butterflies in my stomach|يشعر بتوتر قبل حدث|B2|I had butterflies in my stomach before the interview.|كنت متوترًا جدًا قبل المقابلة.|توتر خفيف لا مرض.
-get it off my chest|يفضفض|B2|I told her the truth just to get it off my chest.|أخبرتها بالحقيقة لأفضفض فحسب.|بعد كتمان طويل.
+have butterflies in my stomach|أشعر بتوتر قبل حدث|B2|I had butterflies in my stomach before the interview.|كنت متوترًا جدًا قبل المقابلة.|توتر خفيف لا مرض.
+get it off my chest|أبوح بما يثقل صدري|B2|I told her the truth just to get it off my chest.|أخبرتها بالحقيقة لأفضفض فحسب.|بعد كتمان طويل.
 a pain in the neck|شخص أو أمر مزعج جدًا|B2|Filling in these forms is a pain in the neck.|ملء هذه النماذج أمر مزعج جدًا.|لا تقلها أمام الشخص نفسه.
 face to face|وجهًا لوجه|B1|Some things are better said face to face.|بعض الأمور يُستحسن قولها وجهًا لوجه.|كصفة تُكتب بشرطات: a face-to-face meeting.
 word of mouth|من شخص إلى آخر|B2|Most customers find us by word of mouth.|يعرفنا معظم الزبائن من خلال كلام الناس.|دعاية مجانية بكلام الناس.
@@ -107,7 +107,7 @@ bite your tongue|يمسك لسانه|B2|I had to bite my tongue during the meeti
 under the weather|متوعك قليلًا|B1|I'm feeling a bit under the weather today.|أشعر بتوعك بسيط اليوم.|لمرض خفيف فقط.
 it's pouring|تمطر بغزارة|B1|Take a taxi; it's pouring outside.|خذ سيارة أجرة، فالمطر غزير في الخارج.|أشيع اليوم من raining cats and dogs القديمة.
 break the ice|يكسر الجليد بين الغرباء|B1|He told a joke to break the ice.|قال نكتة ليكسر الجليد.|في أول لقاء.
-a storm in a teacup|ضجة على أمر تافه|B2|The argument was just a storm in a teacup.|كان الجدال مجرد زوبعة في فنجان.|الأمريكيون يقولون a tempest in a teapot.
+a tempest in a teapot|ضجة على أمر تافه|B2|The argument was just a tempest in a teapot.|كان الجدال مجرد زوبعة في فنجان.|المقابل البريطاني الشائع هو a storm in a teacup.
 every cloud has a silver lining|في كل محنة خير|B2|I lost my job but found a better one. Every cloud has a silver lining.|خسرت وظيفتي ووجدت أفضل منها. في كل محنة خير.|كثيرًا ما يكتفون بـ silver lining.
 come rain or shine|مهما كانت الظروف|B2|She walks to work, come rain or shine.|تمشي إلى عملها مهما كانت الظروف.|في آخر الجملة أو أولها.
 the tip of the iceberg|جزء صغير من مشكلة كبيرة|B2|These complaints are only the tip of the iceberg.|هذه الشكاوى مجرد قمة جبل الجليد.|غالبًا مع only أو just.
@@ -118,14 +118,14 @@ beat around the bush|يلف ويدور|B2|Stop beating around the bush and answe
 a piece of cake|أمر سهل جدًا|B1|The first exercise was a piece of cake.|كان التمرين الأول سهلًا جدًا.|تعبير يومي، لا يُكتب في مقال.
 turn over a new leaf|يبدأ صفحة جديدة|B2|He turned over a new leaf after the accident.|بدأ صفحة جديدة بعد الحادث.|leaf هنا ورقة كتاب لا شجرة.
 the grass is always greener|يظن المرء حال غيره أفضل|B2|He wants to change jobs again. The grass is always greener.|يريد تغيير وظيفته ثانية. يظن المرء دائمًا أن حال غيره أفضل.|تُحذف بقيتها: on the other side.
-a drop in the ocean|قطرة في بحر|B2|My donation is just a drop in the ocean.|تبرعي مجرد قطرة في بحر.|الأمريكيون يقولون a drop in the bucket.
+a drop in the bucket|قطرة في بحر|B2|My donation is just a drop in the bucket.|تبرعي مجرد قطرة في بحر.|تُستعمل أيضًا a drop in the ocean، خصوصًا في بريطانيا.
 make a mountain out of a molehill|يجعل من الحبة قبة|C1|It's a small scratch. Don't make a mountain out of a molehill.|إنه خدش صغير. لا تجعل من الحبة قبة.|المقابل العربي أقرب مما تظن.
 in deep water|في ورطة|B2|If the bank finds out, we'll be in deep water.|إذا علم البنك فسنقع في ورطة.|مثلها in hot water، والثانية لغضب الآخرين.
 clear the air|يصفّي الأجواء|B2|We had a long talk to clear the air.|تحدثنا طويلًا لنصفّي الأجواء.|بعد خلاف لا قبله.
 a fair-weather friend|صديق وقت الرخاء فقط|B2|I needed help and found he was a fair-weather friend.|احتجت إلى المساعدة فاكتشفت أنه صديق وقت الرخاء فقط.|عكسها a true friend.
 snowed under|غارق في العمل|B2|Can we meet next week? I'm snowed under.|هل نلتقي الأسبوع القادم؟ أنا غارق في العمل.|بعدها with: snowed under with emails.
 # idiom-work|Work and Success|تعابير عن العمل والنجاح
-get the hang of|يتقن بعد تدريب|B2|It took me a week to get the hang of the keyboard.|احتجت إلى أسبوع لأتقن استعمال لوحة المفاتيح.|بعد of اسم أو فعل مع ing.
+get the hang of|يتعلّم طريقة استعمال شيء أو أداء عمل|B2|It took me a week to get the hang of the keyboard.|احتجت إلى أسبوع لأتعلم كيف أستعمل لوحة المفاتيح.|بعد of اسم أو فعل مع ing.
 learn the ropes|يتعلم أساسيات العمل|B2|Give the new girl time to learn the ropes.|امنح الموظفة الجديدة وقتًا لتتعلم أساسيات العمل.|لوظيفة أو مكان جديد.
 think outside the box|يفكر بطريقة مبتكرة|B2|We need people who think outside the box.|نحتاج إلى أشخاص يفكرون بطريقة مبتكرة.|استُهلكت كثيرًا في إعلانات الوظائف.
 back to square one|العودة إلى نقطة الصفر|B2|The file was deleted, so we're back to square one.|حُذف الملف فعدنا إلى نقطة الصفر.|للخيبة بعد جهد.
@@ -137,7 +137,7 @@ up in the air|غير محسوم بعد|B2|Our travel plans are still up in the a
 on the same page|على اتفاق في الفهم|B2|Let's meet to make sure we're on the same page.|لنجتمع كي نتأكد من أننا متفقون.|عن الفهم المشترك لا عن الرأي وحده.
 in the long run|على المدى البعيد|B1|Good shoes are cheaper in the long run.|الأحذية الجيدة أرخص على المدى البعيد.|عكسها in the short run.
 get the ball rolling|يبدأ العمل|B2|I'll ask the first question to get the ball rolling.|سأطرح السؤال الأول لنبدأ.|لبدء نقاش أو مشروع.
-have a lot on my plate|لديه مشاغل كثيرة|B2|I can't help this week; I have a lot on my plate.|لا أستطيع المساعدة هذا الأسبوع، لديّ مشاغل كثيرة.|اعتذار مهذب ومقبول في العمل.
+have a lot on my plate|لديّ مشاغل كثيرة|B2|I can't help this week; I have a lot on my plate.|لا أستطيع المساعدة هذا الأسبوع، لديّ مشاغل كثيرة.|اعتذار مهذب ومقبول في العمل.
 practice makes perfect|التكرار يصنع الإتقان|B1|Read it aloud again. Practice makes perfect.|اقرأها بصوت عالٍ مرة أخرى. بالتكرار تتقن.|مثل ثابت لا يتغير.
 a steep learning curve|تعلّم سريع وصعب في البداية|C1|My first month here was a steep learning curve.|كان شهري الأول هنا مليئًا بالتعلم الصعب.|تعني كثرة ما عليك تعلمه بسرعة.
 pull strings|يستخدم الواسطة|C1|Her uncle pulled strings to get her the job.|استخدم عمها الواسطة ليحصل لها على الوظيفة.|المقابل الأدق لكلمة الواسطة.

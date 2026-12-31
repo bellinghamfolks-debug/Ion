@@ -12,7 +12,7 @@ Mr. Webb: Did I? | حقًا؟
 Dana: Yes. Could you tell me who lives upstairs, please? | نعم. هل يمكنك أن تخبرني من يسكن في الأعلى من فضلك؟
 Mr. Webb: He's a very nice young man. He plays the drums. | شاب لطيف جدًا. يعزف على الطبول.
 Dana: I see. How often? | فهمت. كم مرة؟
-Mr. Webb: Only on days that end with a Y. | فقط في أيام الأسبوع كلها.
+Mr. Webb: Only on days that end with a Y. | فقط في الأيام التي تنتهي أسماؤها بالإنجليزية بحرف واي.
 Dana: Then we need to talk about the rent again. | إذن علينا أن نتحدث عن الإيجار مرة أخرى.
 ?What does Mr. Webb not want to talk about?|the noise|the kitchen|the balcony|سألته عن الضجيج فتحدث عن الخزائن والشرفة.
 ?Why does Dana ask twice?|He didn't answer.|She didn't hear.|She forgot the price.|تجنب السؤال فأعادته بأدب.
@@ -70,9 +70,9 @@ Jess: Then you're doing very well, Dad. | إذن أنت تبلي بلاء حسن
 +brake|مكبح
 +cross|يعبر
 +sidewalk|رصيف
-@A2-13|Jon Without an H|جون بلا حرف الهاء
+@A2-13|Jon Without an H|جون من دون حرف إتش
 =Agent:ukf, Jon:usm
-Agent: Your passport says Jon, J-O-N, but your ticket says John with an H. | جواز سفرك يقول Jon، لكن تذكرتك تقول John بحرف H.
+Agent: Your passport says Jon, J-O-N, but your ticket says John with an H. | اسمك في الجواز جون، جيه أو إن، وفي التذكرة جون، جيه أو إتش إن.
 Jon: My uncle bought the ticket. He's known me for thirty years. | خالي اشترى التذكرة. إنه يعرفني منذ ثلاثين سنة.
 Agent: The two names have to be the same, sir. | يجب أن يتطابق الاسمان يا سيدي.
 Jon: Does that mean I can't fly? | هل يعني هذا أنني لا أستطيع السفر؟
@@ -84,7 +84,7 @@ Agent: What does it say on the cake? | ماذا كُتب على الكعكة؟
 Jon: "Happy birthday, Stephen." With a P-H. | «عيد ميلاد سعيد يا ستيفن». بحرفي PH.
 Agent: And how does he spell his name? | وكيف يكتب هو اسمه؟
 Jon: With a V. Now we're even. | بحرف V. الآن تعادلنا.
-Agent: Your new ticket, Mr. Jon. Gate twelve, and please run. | تذكرتك الجديدة يا سيد جون. البوابة الثانية عشرة، واركض من فضلك.
+Agent: Here's your new ticket, Jon. Gate twelve. Please hurry! | هذه تذكرتك الجديدة يا جون. البوابة الثانية عشرة. أسرع من فضلك!
 Jon: Thank you! I owe you a slice! | شكرًا! أنا مدين لك بقطعة!
 ?What is wrong with the ticket?|one extra letter|a completely wrong date|the wrong city|فيه حرف H زائد.
 ?Who made the mistake?|Jon's uncle|the agent|Jon|قال جون إن خاله اشترى التذكرة.
@@ -100,7 +100,7 @@ Rafael: I was walking to my interview when it started to rain. | كنت أمشي
 Rafael: By the time I arrived, my shoes were singing. Squeak, squeak, squeak. | حين وصلت كان حذائي يغني. صرير، صرير، صرير.
 Rafael: The elevator was broken, and the office was on the ninth floor. | كان المصعد معطلًا والمكتب في الطابق التاسع.
 Rafael: On the fifth floor, an old man was sitting with two heavy boxes. | في الطابق الخامس كان رجل عجوز يجلس ومعه صندوقان ثقيلان.
-Rafael: I was already late, and I was feeling sick. | كنت متأخرًا أصلًا وأشعر بالغثيان من القلق.
+Rafael: I was already late, and I was feeling sick. | كنت متأخرًا أصلًا، وكنت أشعر بالغثيان.
 Rafael: But I took one box, and we climbed together, very slowly. | لكني أخذت صندوقًا وصعدنا معًا ببطء شديد.
 Rafael: He asked me why I wanted the job, and I told him the truth. | سألني لماذا أريد الوظيفة فقلت له الحقيقة.
 Rafael: "I need it," I said, "and I like fixing things that other people throw away." | قلت: «أحتاج إليها، وأحب إصلاح ما يرميه الآخرون».
@@ -110,9 +110,9 @@ Rafael: The next morning, the phone rang. "Can you start on Monday?" | في ال
 Rafael: "But I was so bad!" I said. | قلت: «لكني كنت سيئًا جدًا!».
 Rafael: "Yes," said the voice. "But my father says that you were very good on the stairs." | قال الصوت: «نعم. لكن أبي يقول إنك كنت جيدًا جدًا على الدرج».
 Rafael: I still have that job. And at the end of every year, I carry the boxes. | ما زلت في تلك الوظيفة. وفي نهاية كل سنة أحمل الصناديق.
-?Why was Rafael late?|He helped a man with boxes.|He went back home for his jacket.|He forgot the address.|توقف ليحمل صندوقًا مع الرجل العجوز.
+?What did Rafael do even though he was already late?|He helped a man with boxes.|He went back home for his jacket.|He stopped for a coffee.|كان رافائيل متأخرًا بالفعل، ومع ذلك حمل أحد الصندوقين وصعد مع الرجل.
 ?What went wrong in the interview?|He forgot the company's name.|He broke a chair.|He fell asleep.|نسي اسم الشركة.
-?Who was the old man?|the boss's father|a customer|the owner of the building|قال الصوت My father says.
+?Who was the old man?|the caller's father|a customer|the owner of the building|قال الصوت My father says.
 +interview|مقابلة
 +elevator|مصعد
 +stairs|درج
@@ -127,15 +127,15 @@ Rob: I take out the trash. | أنا أخرج القمامة.
 Kate: Rob, you took it out once. In April. | روب، أخرجتها مرة واحدة. في أبريل.
 Rob: It was a very heavy bag. | كان كيسًا ثقيلًا جدًا.
 Amy: Let's do this fairly. How long does each job take? | لنفعل ذلك بعدل. كم يستغرق كل عمل؟
-Kate: The bathroom takes an hour. The dishes take twenty minutes. | الحمام يستغرق ساعة. والأطباق عشرين دقيقة.
-Rob: And the trash takes two minutes. Oh. | والقمامة دقيقتين. آه.
+Kate: The bathroom takes an hour. The dishes take twenty minutes. | يستغرق تنظيف الحمام ساعة، ويستغرق غسل الأطباق عشرين دقيقة.
+Rob: And the trash takes two minutes. Oh. | وإخراج القمامة يستغرق دقيقتين. آه.
 Amy: Oh, indeed. | آه فعلًا.
 Rob: All right. What if I cook three times a week? | حسنًا. ما رأيكما أن أطبخ ثلاث مرات في الأسبوع؟
 Kate: Can you cook? | هل تجيد الطبخ؟
 Rob: Not as well as you, but better than Amy. | ليس مثلك، لكن أفضل من إيمي.
 Amy: That's true. I burned a salad once. | هذا صحيح. لقد أحرقت سلطة ذات مرة.
 Kate: Deal. But the trash is still yours. | اتفقنا. لكن القمامة تبقى عليك.
-?Who cleans the bathroom?|Kate|Rob|Amy|قالت كيت إنها تنظفه كل أسبوع.
+?Which chore does someone say she does every week?|cleaning the bathroom|washing the dishes|taking out the trash|تقول المتحدثة إنها تنظّف الحمام كل أسبوع بلا استثناء.
 ?How often has Rob taken out the trash?|once|every week|three times|قالت كيت مرة واحدة في أبريل.
 ?What does Rob offer to do?|cook three times a week|wash the dishes every day|clean the bathroom|عرض أن يطبخ ثلاث مرات في الأسبوع.
 +dishes|أطباق
@@ -180,13 +180,13 @@ Ruth: Every ten seconds. It started on Sunday. | كل عشر ثوانٍ. بدأ 
 Support: Then it's restarting by itself, all the time. It isn't you, and it isn't the line. | إذن هو يعيد تشغيل نفسه طوال الوقت. الخلل ليس منك ولا من الخط.
 Ruth: So what is it? | ما السبب إذن؟
 Support: The power cable is probably bad. Is there another one in the house? | سلك الكهرباء تالف على الأرجح. هل يوجد سلك آخر في البيت؟
-Ruth: Wait. I'll take the one from the lamp. I never use the lamp. | انتظر. سآخذ سلك المصباح. أنا لا أستعمل المصباح أبدًا.
+Ruth: Wait. There's a spare one in the drawer, still in its bag. I'll try it now. | انتظر. في الدرج سلك احتياطي ما زال في كيسه. سأجربه الآن.
 Support: And now? | والآن؟
 Ruth: Silence. No clicks. And my music has come back! | صمت. لا طقطقة. وعادت موسيقاي!
 Support: Nobody has ever helped me so well. | لم يساعدني أحد بهذا الشكل من قبل.
 ?What is Ruth tired of?|restarting the box|paying for music|waiting for a visit|هو رابع شخص يطلب منها إعادة التشغيل.
 ?What clue helps the man?|the clicking sound|the red light|the date of the bill|سمعت الجهاز يطقطق كل عشر ثوانٍ.
-?What fixed the problem?|a different cable|a new box|a phone call to a friend|أخذت سلك المصباح فتوقفت الطقطقة.
+?What fixed the problem?|a different cable|a new box|a phone call to a friend|جربت السلك الاحتياطي فتوقفت الطقطقة.
 +restart|يعيد التشغيل
 +click|يطقطق
 +by itself|من تلقاء نفسه
@@ -332,7 +332,7 @@ Karl: You know, eggs were my favorite dinner when I was a child. | أتعلمي�
 Helen: Really? Mine too. | حقًا؟ وأنا كذلك.
 Karl: Then why are we looking at that fish? | لماذا ننظر إلى تلك السمكة إذن؟
 Helen: The cat has been asking the same question. | القطة تطرح السؤال نفسه.
-?Why can't Karl eat the main dish?|It is bad for him.|It is too salty.|It is still cold.|لديه حساسية من السمك.
+?Why can't Karl eat the main dish?|He's allergic to it.|It is too salty.|It is still cold.|لديه حساسية من السمك.
 ?What does Karl ask for?|a clean pan|more bread|a glass of milk|طلب مقلاة نظيفة كي لا تلامس السمك.
 ?Who will probably eat the fish?|the cat|Karl|the neighbors|قالت إن القطة تطرح السؤال نفسه.
 +allergic to|لديه حساسية من
@@ -489,24 +489,24 @@ Iris: The red one. So maybe it did rain a little. | الأحمر. ربما أم�
 +caught|اصطاد
 +pulled me out|سحبني
 +scared|خائف
-@A2-30|The Small Letters|الحروف الصغيرة
+@A2-30|The Fine Print|الشروط بالخط الصغير
 =Coach:usm, Mina:yf
 Coach: Welcome to City Sports! It's only nineteen dollars a month. | أهلًا بك في نادي المدينة الرياضي! تسعة عشر دولارًا فقط في الشهر.
 Mina: That's cheap! Is the pool included? | هذا رخيص! هل يشمل ذلك المسبح؟
-Coach: The pool is ten dollars extra. | المسبح بعشرة دولارات إضافية.
+Coach: The pool costs ten dollars extra per month. | استخدام المسبح بعشرة دولارات إضافية شهريًا.
 Mina: Oh. And the showers? | آه. والاستحمام؟
-Coach: The showers are free. The hot water is two dollars. | الاستحمام مجاني. والماء الساخن بدولارين.
+Coach: The showers are free. Hot water costs two dollars extra per month. | الاستحمام مجاني. وهناك دولاران إضافيان شهريًا مقابل الماء الساخن.
 Mina: Can I stop whenever I want? | هل أستطيع التوقف متى شئت؟
 Coach: Of course! After twelve months. | بالطبع! بعد اثني عشر شهرًا.
 Mina: And if I'm ill, do I still have to pay? | وإن مرضت، هل عليّ أن أدفع أيضًا؟
-Coach: It's all here in the contract, in the small letters. | كل شيء هنا في العقد بالحروف الصغيرة.
-Mina: They're very small. Could you read them to me? | إنها صغيرة جدًا. هل يمكنك أن تقرأها لي؟
+Coach: It's all here in the fine print of the contract. | كل شيء هنا في العقد بالخط الصغير.
+Mina: That print is tiny. Could you read it to me? | الخط صغير جدًا. هل يمكنك أن تقرأ لي ما كُتب؟
 Coach: "Members must bring their own chairs." I've never read that before! | «على الأعضاء إحضار كراسيهم». لم أقرأ هذا من قبل!
 Mina: How much would it really cost, with everything? | كم سيكلف حقًا مع كل شيء؟
-Coach: Let me see. Forty-four dollars. And a chair. | دعيني أرَ. أربعة وأربعين دولارًا. وكرسيًا.
+Coach: Let me see. Thirty-one dollars a month. And a chair. | دعيني أحسب. واحد وثلاثون دولارًا شهريًا. وكرسي أيضًا.
 Mina: Thank you for being honest. I think I'll run in the park. | شكرًا على صراحتك. أظن أنني سأجري في الحديقة.
 Coach: Is it free? Wait for me! | هل هي مجانية؟ انتظريني!
-?What does the nineteen dollars include?|very little|the pool|hot water|كل شيء تقريبًا بسعر إضافي.
+?What can members use without paying extra?|the showers|the pool|hot water|قال الموظف إن الاستحمام مجاني، والرسوم على الماء الساخن.
 ?When can Mina stop paying?|after a year|after a month|at any time|قال After twelve months.
 ?What does Mina decide to do?|run in the park|sign the contract|buy a chair|قالت إنها ستجري في الحديقة.
 +included|مشمول

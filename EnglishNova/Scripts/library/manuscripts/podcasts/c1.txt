@@ -83,7 +83,7 @@ Constance: Almost never. One learns to be content with a door that closed quietl
 +content|راضٍ
 @C1-13|No Vehicles in the Park|ممنوع دخول المركبات
 =Chair:usf, Alistair:ukm, June:ukf
-Chair: "No vehicles in the park." Four words. Surely we can all go home. | «ممنوع دخول المركبات إلى الحديقة». أربع كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا.
+Chair: "No vehicles in the park." Five words. Surely we can all go home. | «ممنوع دخول المركبات إلى الحديقة». خمس كلمات. لا بد أننا نستطيع العودة جميعًا إلى بيوتنا.
 Alistair: Is a wheelchair a vehicle? | هل الكرسي المتحرك مركبة؟
 June: Obviously we don't mean wheelchairs. | من الواضح أننا لا نقصد الكراسي المتحركة.
 Alistair: The rule doesn't know what we mean. It only knows what we've written. | القاعدة لا تعرف ما نقصد. إنها تعرف ما كتبناه فحسب.
@@ -101,7 +101,7 @@ June: Speed, and people who don't look where they're going. | السرعة وم�
 Alistair: "Nothing in this park may move faster than a person walking, except to help someone." | «لا يتحرك شيء في هذه الحديقة أسرع من شخص يمشي، إلا لمساعدة أحد».
 June: And children running? | والأطفال الذين يركضون؟
 Chair: Oh, for heaven's sake. | آه، بحق السماء.
-Alistair: No, she's right. "Nothing on wheels." There. It covers the scooter, it spares the children, and it lets the ambulance through. | لا، إنها محقة. «لا شيء على عجلات». هكذا. تشمل الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف.
+Alistair: No, she's right. "Nothing on wheels may move faster than a person walking, except to help someone." There. It slows the scooter, it spares the children, and it lets the ambulance through. | لا، إنها محقة. «لا يتحرك شيء على عجلات أسرع من شخص يمشي، إلا لإغاثة أحد». هكذا. تُبطئ الدراجة وتستثني الأطفال وتسمح بمرور الإسعاف.
 June: Horses? | والخيول؟
 Chair: If a horse comes, June, I shall reconvene the committee. | إن جاء حصان يا جون فسأدعو اللجنة إلى الانعقاد من جديد.
 ?What principle does Alistair stress?|Rules are read by their words, not intentions.|Short rules are always the clearest.|Committees should never write rules.|قال إن القاعدة لا تعرف إلا ما كتبناه.
@@ -156,7 +156,7 @@ Harriet: "Certain" is a lovely touch. It means "we know exactly which, and we'd 
 Bram: And then: "We take this opportunity to thank you for your patience." | ثم: «ننتهز هذه الفرصة لنشكركم على صبركم».
 Harriet: Which nobody had offered. They've helped themselves to it. | صبر لم يعرضه أحد. لقد أخذوه من تلقاء أنفسهم.
 Bram: How would you have written it? | كيف كنتِ ستكتبينها؟
-Harriet: "We charged you twice. When you told us, we said that you were wrong. You weren't. The money will be back by Friday." | «خصمنا منكم مرتين. وحين أخبرتمونا قلنا إنكم مخطئون. لم تكونوا كذلك. سيعود المال قبل يوم الجمعة».
+Harriet: "We charged you twice. When you told us, we said that you were wrong. You weren't. The money will be back by Friday." | «خصمنا منكم مرتين. وحين أخبرتمونا قلنا إنكم مخطئون. لم تكونوا كذلك. سيعود المال بحلول يوم الجمعة».
 Bram: The lawyers would faint. | سيُغمى على المحامين.
 Harriet: Possibly. Though I've noticed that people seldom sue someone who has just agreed with them. | ربما. مع أنني لاحظت أن الناس نادرًا ما يقاضون من وافقهم للتو.
 Bram: Shall I send them your version? | هل أرسل إليهم نسختك؟
@@ -205,7 +205,7 @@ Father: It's a good magnet. It needed something to hold. | إنه مغناطيس
 Miriam: Dad. | أبي.
 Father: You were eighteen. You had that ridiculous yellow case. | كنتِ في الثامنة عشرة. وكانت معك تلك الحقيبة الصفراء السخيفة.
 Miriam: And you said, "If it doesn't work out, you can always come home." | وقلت: «إن لم تنجح الأمور فيمكنك العودة إلى البيت دائمًا».
-Father: No, no. You said that you'd come home. You promised. "By winter," you said. | لا، لا. أنتِ قلتِ إنك ستعودين. وعدتِ. قلتِ «قبل الشتاء».
+Father: No, no. You said that you'd come home. You promised. "By winter," you said. | لا، لا. أنتِ قلتِ إنك ستعودين. وعدتِ. قلتِ «بحلول الشتاء».
 Miriam: I'd never have said that. I was desperate to get away. | ما كنت لأقول ذلك قط. كنت متلهفة على الرحيل.
 Father: So I gathered, in time. | هكذا فهمت مع الوقت.
 Miriam: All these years, I thought that you expected me to fail. That was what I heard on that platform. | طوال هذه السنين ظننت أنك تتوقع فشلي. هذا ما سمعته على ذلك الرصيف.
@@ -263,7 +263,7 @@ Kenneth: A guillotine. With good manners. | مقصلة. بآداب حسنة.
 Odile: And yet we want him to write to us again. His idea was sound; it was simply two years early. | ومع ذلك نريد أن يكتب إلينا مرة أخرى. كانت فكرته سليمة، لكنها سبقت أوانها بسنتين.
 Kenneth: Does the letter say that? | هل تقول الرسالة ذلك؟
 Odile: Not in so many words. | ليس صراحة.
-Kenneth: Not in any words. He'll read "rejected", and he'll never get as far as "regret". | ولا بأي كلمات. سيقرأ «رُفض» ولن يصل أبدًا إلى «يؤسفنا».
+Kenneth: Not in any words. Once he reads "rejected", he won't remember the word "regret". | لم تذكر ذلك إطلاقًا. ما إن يقرأ «رُفض» حتى ينسى كلمة «يؤسفنا».
 Odile: Suppose we began with what we liked. | لنفترض أننا بدأنا بما أعجبنا.
 Kenneth: Provided that it's specific. "We read your proposal with interest" is what one says to people whose proposals one hasn't read. | بشرط أن يكون محددًا. عبارة «قرأنا مقترحك باهتمام» تقال لمن لم نقرأ مقترحاتهم.
 Odile: "Your method for reusing rainwater was the most practical we have seen." | «كانت طريقتك لإعادة استعمال مياه الأمطار أكثر ما رأيناه عملية».
@@ -298,7 +298,7 @@ Narrator: A woman had come to the town in October, ill and speaking no language 
 Narrator: She had gone from door to door. At each of them, she had been told that there was no chair to spare. | تنقلت من باب إلى باب. وقيل لها عند كل باب إنه لا يوجد كرسي زائد.
 Narrator: She was found on the Sunday. The clerk does not say in what condition; he merely records that the bells were not rung. | عُثر عليها يوم الأحد. لا يقول الكاتب في أي حال؛ بل يسجل فحسب أن الأجراس لم تُقرع.
 Narrator: The following year, someone, and he does not say who, carried an empty chair to every door that had been closed. | في السنة التالية حمل أحدهم، ولا يقول من، كرسيًا خاليًا إلى كل باب كان قد أُغلق.
-Narrator: Ida Venn sat for a long while with the page in her lap. It was the week before the festival, and children were practicing trumpets in the square. | جلست آيدا فن طويلًا والصفحة في حجرها. كان ذلك في الأسبوع السابق للمهرجان، والأطفال يتدربون على الأبواق في الساحة.
+Narrator: The next October, a week before the festival, Ida Venn sat for a long while with the page in her lap. Children were practicing on their trumpets in the square. | في أكتوبر التالي، قبل المهرجان بأسبوع، جلست آيدا فن طويلًا والصفحة في حجرها. وكان الأطفال يتدربون على العزف على الأبواق في الساحة.
 Narrator: Had she read it aloud from the church steps, there would no doubt have been speeches. There might even have been a plaque. | لو قرأتها بصوت عالٍ من درج الكنيسة لكانت هناك خطب بلا شك. وربما لوحة تذكارية أيضًا.
 Narrator: What she did was to have forty copies made, and to put one, without a word, through every door on the old clerk's list. | ما فعلته أنها طبعت أربعين نسخة ودست واحدة، دون كلمة، تحت كل باب في قائمة الكاتب القديم.
 Narrator: On the Saturday, the trumpets played as badly as ever. The chair came down the hill on four shoulders. | يوم السبت عزفت الأبواق بشكل سيئ كعادتها. ونزل الكرسي من التل على أربعة أكتاف.

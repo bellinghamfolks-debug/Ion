@@ -1,11 +1,11 @@
-# fast-01|Gonna, Wanna, Gotta|الكلمات المختصرة: gonna وwanna وgotta|في الحديث اليومي لا تسمع going to ولا want to ولا got to كاملة، بل كلمة واحدة قصيرة. هذه الصيغ للسمع والكلام مع الأصدقاء، ولا تُكتب في رسالة رسمية. وتبقى الصيغة الكاملة صحيحة دائمًا إن فضّلتها.
+# fast-01|Gonna, Wanna, Gotta|الكلمات المختصرة: gonna وwanna وgotta|في الحديث السريع كثيرًا ما تُختصر going to وwant to وgot to إلى كلمة واحدة قصيرة، وقد تسمعها كاملة أيضًا. الكتابة المختصرة هنا لتدريب أذنك، أما في الرسائل الرسمية فاكتب الصيغة الكاملة.
 I'm going to call the plumber tomorrow.|I'm gonna call the plumber tomorrow.|سأتصل بالسباك غدًا.|تصبح going to كلمة واحدة هي gonna حين يأتي بعدها فعل.
 Is it going to rain tonight?|Is it gonna rain tonight?|هل ستمطر الليلة؟|تخف نهاية gonna حتى تكاد تختفي، وتبقى النغمة صاعدة في آخر السؤال.
 I'm going to the pharmacy.|I'm goin' to the pharmacy.|أنا ذاهب إلى الصيدلية.|انتبه: لا نقول gonna هنا، لأن ما بعدها مكان لا فعل.
 I want to sit near the door.|I wanna sit near the door.|أريد أن أجلس قرب الباب.|تلتصق want بكلمة to وتسقط التاء فتُسمع wanna.
-They want to leave before the traffic.|They wanna leave before the traffic.|يريدون المغادرة قبل الازدحام.|تصلح wanna مع I وyou وwe وthey، ولا تصلح مع he أو she.
+They want to leave before traffic gets heavy.|They wanna leave before traffic gets heavy.|يريدون المغادرة قبل أن يشتد الازدحام.|تسمع wanna بدل want to مع I وyou وwe وthey، ولا نقول she wanna. لكنك قد تسمعها بعد does في Does she wanna go?
 She wants to try the soup.|She wantsta try the soup.|تريد أن تجرب الشوربة.|مع she تبقى السين مسموعة، لذلك تسمع wantsta لا wanna.
-I've got to finish this by noon.|I gotta finish this by noon.|عليّ أن أنهي هذا قبل الظهر.|تعني gotta وجوب الفعل، وكثيرًا ما تسقط have قبلها.
+I've got to finish this by noon.|I gotta finish this by noon.|عليّ أن أنهي هذا بحلول الظهر.|تعني gotta وجوب الفعل، وكثيرًا ما تسقط have قبلها.
 You've got to hear this song.|You gotta hear this song.|يجب أن تسمع هذه الأغنية.|تُستعمل gotta أيضًا للحماس، لا للواجب وحده.
 He has to work on Saturday.|He hasta work on Saturday.|عليه أن يعمل يوم السبت.|تُنطق has هنا بسين مهموسة لا بزاي، وتلتصق بكلمة to.
 We have to change trains here.|We hafta change trains here.|علينا أن نبدّل القطار هنا.|يتحول صوت v في have إلى صوت الفاء قبل to.
@@ -24,10 +24,10 @@ Tell his mother he's safe.|Tell 'is mother he's safe.|أخبر أمه أنه ب�
 Has he paid for the tickets?|Has 'e paid for the tickets?|هل دفع ثمن التذاكر؟|هاء has باقية لأنها أول الجملة، وهاء he سقطت بعدها.
 I thought he was asleep.|I thought 'e was asleep.|ظننت أنه نائم.|تلتصق تاء thought بما بقي من he.
 HE said it, not her.|HE said it, not HER.|هو من قالها، لا هي.|هنا الضميران مشددان للمقارنة، لذلك تبقى الهاء كاملة.
-# fast-09|Numbers, Times and Dates at Speed|الأرقام والأوقات والتواريخ بسرعة|الأرقام أول ما يضيع في المطار والبنك والهاتف. استمع إلى موضع التشديد، فهو أدق من آخر الكلمة في التفريق بين الأعداد المتشابهة. ولا تتردد في إعادة الرقم على المتكلم لتتأكد.
+# fast-09|Numbers, Times and Dates at Speed|الأرقام والأوقات والتواريخ بسرعة|الأرقام أول ما يضيع في المطار والبنك والهاتف. استمع إلى موضع التشديد وإلى النون في آخر teen معًا، فقد يتغير التشديد داخل الجملة. ولا تتردد في إعادة الرقم على المتكلم خانة خانة لتتأكد.
 The bus leaves at seven fifteen.|The bus leaves at seven fifTEEN.|تغادر الحافلة في السابعة والربع.|في fifteen يقع التشديد على teen ويطول صوتها.
-The ticket costs fifty pounds.|The ticket costs FIFdy pounds.|تكلف التذكرة خمسين جنيهًا.|في fifty يقع التشديد على البداية، وآخرها قصير جدًا.
-I need thirty copies, not thirteen.|I need THIRdy copies, not thirTEEN.|أحتاج إلى ثلاثين نسخة، لا ثلاث عشرة.|في الأمريكية تصير تاء thirty كالدال السريعة.
+The ticket costs fifty pounds.|The ticket costs FIFty pounds.|تكلف التذكرة خمسين جنيهًا.|في fifty يقع التشديد على البداية، وآخرها قصير جدًا.
+I need thirty copies, not thirteen.|I need THIRdy copies, not thirTEEN.|أحتاج إلى ثلاثين نسخة، لا ثلاث عشرة.|في أمريكا تصير تاء thirty نقرة سريعة تشبه دالًا خفيفة.
 There were a hundred and twenty people.|There were a hundred 'n' twenny people.|كان هناك مئة وعشرون شخصًا.|تُختصر and إلى نون، وقد تسقط تاء twenty الثانية.
 My room number is four oh six.|My room number is four-oh-six.|رقم غرفتي أربعمئة وستة.|يُقرأ الصفر oh في أرقام الغرف والهواتف.
 Let's meet at half past nine.|Let's meet at haf-pas' nine.|لنلتقِ في التاسعة والنصف.|تسقط تاء past قبل nine، ولام half لا تُنطق أصلًا.
@@ -35,7 +35,7 @@ It's a quarter to eight.|It's a quarter t'eight.|الساعة الثامنة إ�
 Her birthday is on the twenty-first of May.|Her birthday's on the twenny-first 'v May.|عيد ميلادها في الحادي والعشرين من مايو.|تصير of صوت v خفيفًا بين رقم اليوم والشهر.
 He was born in nineteen ninety-eight.|He was born 'n nineteen ninedy-eight.|وُلد عام ألف وتسعمئة وثمانية وتسعين.|تُقرأ السنة رقمين منفصلين، كل واحد من خانتين.
 The number is double five, three, one.|The number's double-five, three, one.|الرقم خمسة خمسة ثلاثة واحد.|يقول البريطانيون double للرقم المكرر، فاكتبه مرتين.
-It costs three ninety-nine.|It costs three-ninedy-nine.|سعره ثلاثة وتسعة وتسعون.|تُحذف كلمتا pounds وand، ويبقى الرقمان فقط.
+It costs three ninety-nine.|It costs three-ninedy-nine.|سعره ثلاثة دولارات وتسعة وتسعون سنتًا.|لا يُذكر اسم العملة ولا كلمة and، وتفهم العملة من البلد الذي أنت فيه.
 About two and a half hours.|About two 'n' a haf hours.|نحو ساعتين ونصف.|تلتصق two and a معًا فلا تسمع بينها وقفة.
 # fast-10|A Whole Fast Conversation|محادثة سريعة كاملة|اثنا عشر سطرًا من مكالمة واحدة بين صديقين يرتبان لقاء. فيها كل ما تدربت عليه: الاختصار والوصل وسقوط الحروف. استمع إلى المكالمة كلها أولًا ثم ارجع إليها سطرًا سطرًا.
 Hi, what are you doing tonight?|Hi, whatcha doin' tonight?|مرحبًا، ماذا ستفعل الليلة؟|تندمج what are you في whatcha، وتخف نهاية doing.

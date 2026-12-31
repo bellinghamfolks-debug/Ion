@@ -31,7 +31,7 @@
     "speaker": "Rafael",
     "voice": "us-male",
     "text": "I was already late, and I was feeling sick.",
-    "ar": "كنت متأخرًا أصلًا وأشعر بالغثيان من القلق."
+    "ar": "كنت متأخرًا أصلًا، وكنت أشعر بالغثيان."
    },
    {
     "speaker": "Rafael",
@@ -90,14 +90,14 @@
   ],
   "quiz": [
    {
-    "q": "Why was Rafael late?",
+    "q": "What did Rafael do even though he was already late?",
     "choices": [
      "He helped a man with boxes.",
      "He went back home for his jacket.",
-     "He forgot the address."
+     "He stopped for a coffee."
     ],
     "answer": "He helped a man with boxes.",
-    "why": "توقف ليحمل صندوقًا مع الرجل العجوز."
+    "why": "كان رافائيل متأخرًا بالفعل، ومع ذلك حمل أحد الصندوقين وصعد مع الرجل."
    },
    {
     "q": "What went wrong in the interview?",
@@ -112,11 +112,11 @@
    {
     "q": "Who was the old man?",
     "choices": [
-     "the boss's father",
+     "the caller's father",
      "a customer",
      "the owner of the building"
     ],
-    "answer": "the boss's father",
+    "answer": "the caller's father",
     "why": "قال الصوت My father says."
    }
   ],

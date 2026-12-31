@@ -134,11 +134,11 @@
    {
     "q": "How does the evening end?",
     "choices": [
-     "Hugh gets a second dessert.",
+     "Hugh is offered the extra dessert.",
      "They refuse to pay.",
      "The waiter gives them free water."
     ],
-    "answer": "Hugh gets a second dessert.",
+    "answer": "Hugh is offered the extra dessert.",
     "why": "طلبت لبنى إبقاء الحلوى الثالثة لأن هيو سيأكلها."
    }
   ],

@@ -19,13 +19,13 @@
     "speaker": "Raymond",
     "voice": "us-male",
     "text": "I was testing the lock! Anyway, Huda from Muscat sent us a question about this exact tool.",
-    "ar": "كنت أختبر القفل فحسب! على أية حال، أرسل لنا هدى من مسقط سؤالاً عن هذه الأداة تحديداً."
+    "ar": "كنت أختبر القفل! على أي حال، أرسلت لنا هدى من مسقط سؤالًا عن هذه الأداة تحديدًا."
    },
    {
     "speaker": "Skye",
     "voice": "young-female",
-    "text": "Why it rushes back into the case like an angry snake?",
-    "ar": "عن سبب ارتداده إلى العلبة بسرعة مذهلة؟"
+    "text": "You mean, why it rushes back into the case like an angry snake?",
+    "ar": "أتقصد لماذا يرتدّ إلى علبته كأفعى غاضبة؟"
    },
    {
     "speaker": "Raymond",
@@ -37,7 +37,7 @@
     "speaker": "Skye",
     "voice": "young-female",
     "text": "A motor? In a four-dollar piece of plastic?",
-    "ar": "محرك؟ في قطعة بلاستيكية ثمنها بضعة دولارات؟"
+    "ar": "محرّك؟ في قطعة بلاستيك ثمنها أربعة دولارات؟"
    },
    {
     "speaker": "Raymond",

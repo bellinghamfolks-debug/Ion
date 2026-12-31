@@ -84,7 +84,7 @@ Mr. Rossi: What are you talking about? | عمّ تتحدث؟
 Daniel: Every house has an oven. We can ask people to help us. | في كل بيت فرن. يمكننا أن نطلب من الناس مساعدتنا.
 Mr. Rossi: It's the middle of the night! And they would see me. | نحن في منتصف الليل! وسيرونني.
 Daniel: Yes, they would see you. | نعم، سيرونك.
-Narrator: It is very quiet. The bread is growing on the table. It can't wait. | يسود صمت شديد. العجين ينتفخ على الطاولة ولا يستطيع الانتظار.
+Narrator: It is very quiet. The dough is rising on the table. It can't wait. | يسود صمت شديد. العجين ينتفخ على الطاولة ولا يستطيع الانتظار.
 Daniel: You told me that bread is alive. If we do nothing, it will die here. | قلت لي إن الخبز حي. إن لم نفعل شيئًا فسيموت هنا.
 Mr. Rossi: You don't know what you're asking, boy. | أنت لا تدري ما تطلبه يا فتى.
 Daniel: I'm not asking you to knock. I'll knock. Just stand next to me. | لا أطلب منك أن تطرق. سأطرق أنا. فقط قف بجانبي.
@@ -125,7 +125,7 @@ Narrator: And then, at the last house, a young man opens the door and stops. | �
 +singing|يغني
 @b03-6|Morning|الصباح
 =Narrator:n, Daniel:usm, Mr. Rossi:ukm, Adam:usm, Boy:ym
-Adam: I've wanted to meet you for twenty-five years. | أريد أن ألقاك منذ خمس وعشرين سنة.
+Adam: I'm Adam. I've wanted to meet you for twenty-five years. | أنا آدم. أتمنى لقاءك منذ خمس وعشرين سنة.
 Mr. Rossi: Do I know you? | هل أعرفك؟
 Adam: You carried me. I was three years old, and I remember your coat. It smelled of bread. | أنت حملتني. كنت في الثالثة وأتذكر معطفك. كانت رائحته رائحة الخبز.
 Narrator: The old baker has to hold the wall. | يضطر الخباز العجوز إلى الاستناد إلى الجدار.
@@ -133,7 +133,7 @@ Adam: My mother looked for you. They told her that you didn't want visitors. | �
 Mr. Rossi: I thought people wanted to forget my face. | ظننت أن الناس يريدون أن ينسوا وجهي.
 Adam: I've looked for it in every crowd. | كنت أبحث عنه في كل زحام.
 Narrator: At eight o'clock, three hundred loaves stand on a long table in the square. | في الثامنة تصطف ثلاثمئة رغيف على طاولة طويلة في الساحة.
-Narrator: The sun comes up over the roofs. It is Mr. Rossi's first morning in twenty-five years. | تشرق الشمس فوق السطوح. إنه أول صباح للسيد روسي منذ خمس وعشرين سنة.
+Narrator: The sun comes up over the roofs. It is Mr. Rossi's first morning outside in twenty-five years. | تشرق الشمس فوق السطوح. إنه أول صباح يقضيه السيد روسي في الخارج منذ خمس وعشرين سنة.
 Boy: Excuse me. Are you the ghost? | عفوًا. هل أنت الشبح؟
 Mr. Rossi: Yes, I am. And you're the boy who never eats the crust. Mrs. Lane tells me everything. | نعم، أنا هو. وأنت الولد الذي لا يأكل قشرة الخبز أبدًا. السيدة لين تخبرني بكل شيء.
 Narrator: Tommy laughs, and then he takes a very big bite, crust and all. | يضحك تومي ثم يأخذ قضمة كبيرة جدًا مع القشرة.

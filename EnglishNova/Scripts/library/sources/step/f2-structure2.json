@@ -24,7 +24,7 @@
     "why": "جملة معترضة بين فاصلتين عن شيء، فنستعمل which."
    },
    {
-    "q": "I regret ____ you that your application was not successful.",
+    "q": "Dear Ms. Adams, I regret ____ you that your application was not successful.",
     "choices": [
      "to inform",
      "informing",
@@ -164,7 +164,7 @@
      "won't"
     ],
     "answer": "didn't",
-    "why": "بعد would rather مع فاعل آخر نستعمل صيغة الماضي."
+    "why": "مع فاعل مختلف يُستعمل الماضي للتفضيل الحاضر في هذا التركيب القياسي، وهنا النفي بـ didn't."
    }
   ]
  },

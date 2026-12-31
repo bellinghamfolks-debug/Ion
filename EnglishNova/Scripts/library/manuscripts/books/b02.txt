@@ -37,7 +37,7 @@ Woman: You're helping a stranger. Now a stranger is helping you. | أنت تسا
 Narrator: The bus stops at the bridge, and Sami jumps out. | تتوقف الحافلة عند الجسر فيقفز سامي منها.
 ?Where does the bus go?|to the zoo|to the theater|to the airport|قالت المرأة This bus goes to the zoo.
 ?How much money does Sami have?|one dollar|two dollars|ten dollars|في جيبه دولار واحد فقط.
-?What does the old woman give him?|some money|her ticket|a map|أعطته مالًا لأجل القطار.
+?What does the old woman offer Sami?|some money|her ticket|a map|عرضت عليه مالًا لأن ما معه لا يكفي لتذكرة القطار.
 +in a hurry|مستعجل
 +get off|انزل
 +bridge|جسر

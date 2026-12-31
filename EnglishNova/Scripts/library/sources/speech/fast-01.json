@@ -2,7 +2,7 @@
  "doc": {
   "title": "Gonna, Wanna, Gotta",
   "titleAr": "الكلمات المختصرة: gonna وwanna وgotta",
-  "introAr": "في الحديث اليومي لا تسمع going to ولا want to ولا got to كاملة، بل كلمة واحدة قصيرة. هذه الصيغ للسمع والكلام مع الأصدقاء، ولا تُكتب في رسالة رسمية. وتبقى الصيغة الكاملة صحيحة دائمًا إن فضّلتها.",
+  "introAr": "في الحديث السريع كثيرًا ما تُختصر going to وwant to وgot to إلى كلمة واحدة قصيرة، وقد تسمعها كاملة أيضًا. الكتابة المختصرة هنا لتدريب أذنك، أما في الرسائل الرسمية فاكتب الصيغة الكاملة.",
   "items": [
    {
     "full": "I'm going to call the plumber tomorrow.",
@@ -29,10 +29,10 @@
     "tipAr": "تلتصق want بكلمة to وتسقط التاء فتُسمع wanna."
    },
    {
-    "full": "They want to leave before the traffic.",
-    "fast": "They wanna leave before the traffic.",
-    "ar": "يريدون المغادرة قبل الازدحام.",
-    "tipAr": "تصلح wanna مع I وyou وwe وthey، ولا تصلح مع he أو she."
+    "full": "They want to leave before traffic gets heavy.",
+    "fast": "They wanna leave before traffic gets heavy.",
+    "ar": "يريدون المغادرة قبل أن يشتد الازدحام.",
+    "tipAr": "تسمع wanna بدل want to مع I وyou وwe وthey، ولا نقول she wanna. لكنك قد تسمعها بعد does في Does she wanna go?"
    },
    {
     "full": "She wants to try the soup.",
@@ -43,7 +43,7 @@
    {
     "full": "I've got to finish this by noon.",
     "fast": "I gotta finish this by noon.",
-    "ar": "عليّ أن أنهي هذا قبل الظهر.",
+    "ar": "عليّ أن أنهي هذا بحلول الظهر.",
     "tipAr": "تعني gotta وجوب الفعل، وكثيرًا ما تسقط have قبلها."
    },
    {

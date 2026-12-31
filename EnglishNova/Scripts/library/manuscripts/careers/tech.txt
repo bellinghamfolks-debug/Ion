@@ -51,7 +51,7 @@ Max: The plus sign! In front of the country code? | علامة الزائد! ق�
 Salma: Yes. With the plus, it fails. Without it, it's fine. | نعم. مع علامة الزائد يفشل، ومن دونها يعمل.
 Max: That's the best bug report I've had this month. | هذا أفضل بلاغ عن خطأ وصلني هذا الشهر.
 Salma: Do I win something? | هل أفوز بشيء؟
-Max: You win a working button by tonight. | تفوزين بزر يعمل قبل الليلة.
+Max: You win a working button by tonight. | تفوزين بزر يعمل بحلول هذه الليلة.
 *doesn't work|لا يعمل
 *What did you do before that?|ماذا فعلت قبل ذلك؟
 *Nothing happened.|لم يحدث شيء.
@@ -59,12 +59,12 @@ Max: You win a working button by tonight. | تفوزين بزر يعمل قبل 
 *Does it happen every time?|هل يحدث ذلك في كل مرة؟
 *I tried four times.|جربت أربع مرات.
 *It only works when|لا يعمل إلا عندما
-*by tonight|قبل الليلة
+*by tonight|بحلول هذه الليلة
 >A button in an app has stopped working and you call the developer; the tutor is the developer who needs exact steps.
 ?Which part of the app has a problem?|the Save button|the whole profile page|the phone's sound|قالت إن المشكلة في زر الحفظ وحده لا في التطبيق كله.
 ?When does saving fail?|when the number has a plus sign|when the number is too long|when she uses it late at night|مع علامة الزائد يفشل الحفظ، ومن دونها ينجح.
-?Why is Max pleased with her report?|She found the exact cause.|She fixed it herself.|She wrote it in one line.|جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط.
-?What will be ready tonight?|a button that works|a new phone number|a prize for Salma|وعدها ماكس بزر يعمل قبل الليلة.
+?Why is Max pleased with her report?|She found out exactly when it fails.|She fixed it herself.|She wrote it in one line.|جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط.
+?What will be ready tonight?|a button that works|a new phone number|a prize for Salma|وعدها ماكس بزر يعمل بحلول هذه الليلة.
 +broken|معطل
 +button|زر
 +profile|ملف شخصي
@@ -87,7 +87,7 @@ Jack: Oh! That was me. I forgot. Sorry, Noor. | آه! هذا أنا. نسيت. �
 Noor: Can you send it this morning? | هل يمكنك إرسالها هذا الصباح؟
 Jack: I'll send it right after this meeting. | سأرسلها بعد هذا الاجتماع مباشرة.
 Priya: Then Noor can finish today? | إذن يمكن لنور أن تنتهي اليوم؟
-Noor: By four o'clock, I think. | قبل الرابعة على ما أظن.
+Noor: By four o'clock, I think. | بحلول الرابعة على ما أظن.
 Priya: Lovely. I'm writing to the client today. That's all from me. | رائع. سأراسل العميل اليوم. هذا كل ما لديّ.
 Jack: Two minutes and fifty seconds. A new record! | دقيقتان وخمسون ثانية. رقم قياسي جديد!
 *Yesterday I finished|أمس أنهيت
@@ -116,7 +116,7 @@ Jack: Two minutes and fifty seconds. A new record! | دقيقتان وخمسون
 Ibrahim: Kate, I'm reading the guide, and I'm stuck on step two. | كيت، أقرأ الدليل وقد توقفت عند الخطوة الثانية.
 Kate: Read it to me. | اقرأها لي.
 Ibrahim: "Before you install the program, close all other windows." Must I close the real windows? | «قبل أن تثبّت البرنامج، أغلق كل النوافذ الأخرى». هل عليّ إغلاق النوافذ الحقيقية؟
-Kate: No! Windows on the screen. Your room can stay open. | لا! النوافذ التي على الشاشة. يمكن لغرفتك أن تبقى مفتوحة.
+Kate: No! The windows on your screen. The ones in your room can stay open. | لا! النوافذ التي على شاشتك. أما نوافذ غرفتك فيمكن أن تبقى مفتوحة.
 Ibrahim: Good, because it's hot. Next: "Select a folder." | جيد، لأن الجو حار. التالي: «اختر مجلدًا».
 Kate: Select means choose. Where do you keep your programs? | اختر، أي حدد واحدًا. أين تحفظ برامجك؟
 Ibrahim: In a folder called Work. | في مجلد اسمه عمل.
@@ -160,7 +160,7 @@ Hana: Right. It wasn't in your house, but it was yours, and you had the key. | �
 Grandpa: And the key here is my password? | والمفتاح هنا هو كلمة المرور؟
 Hana: Yes. That's why you should never give it to anyone on the phone. | نعم. ولهذا يجب ألا تعطيها أي شخص على الهاتف أبدًا.
 Grandpa: What happens if my telephone falls in the sea? | ماذا يحدث إذا سقط هاتفي في البحر؟
-Hana: You lose the telephone, not the pictures. You buy a new one, type the password, and they come back. | تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور فتعود.
+Hana: You lose the telephone, not the pictures. You buy a new one, type the password, and the pictures that were saved there come back. | تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور، فتعود الصور التي حُفظت هناك.
 Grandpa: Then why do people lose their pictures? | لماذا يفقد الناس صورهم إذن؟
 Hana: Sometimes they delete one from the phone, and it disappears from the storage room too. | أحيانًا يحذفون صورة من الهاتف فتختفي من المخزن أيضًا.
 Grandpa: Hold on. So it isn't a second copy? | مهلًا. فهي ليست نسخة ثانية؟
@@ -280,7 +280,7 @@ Waleed: Which I can't hear. A short sound or the word "sent" would do. | وهي 
 Chloe: I feel terrible. We tested it with thirty people. | أشعر بالسوء. لقد اختبرناه مع ثلاثين شخصًا.
 Waleed: How many of them were blind? | كم منهم كان كفيفًا؟
 Chloe: None. Would you test the next version, and could we pay you for it? | ولا واحد. هل تختبر النسخة القادمة، وهل لنا أن ندفع لك مقابل ذلك؟
-Waleed: Yes to both. Start by turning your screen off for five minutes. You'll find half the problems yourself. | نعم للأمرين. ابدئي بإطفاء شاشتك خمس دقائق، وستجدين نصف المشكلات بنفسك.
+Waleed: Yes to both. Start by turning on the screen reader and closing your eyes for five minutes. You'll find half the problems yourself. | نعم للأمرين. ابدئي بتشغيل قارئ الشاشة وإغماض عينيك خمس دقائق، وستجدين نصف المشكلات بنفسك.
 *Would you like to hear what I get?|هل تود أن تسمع ما يصلني؟
 *give each one a label|أعطِ كل واحد اسمًا
 *nothing tells me it was sent|لا يخبرني شيء بأنها أُرسلت
@@ -288,12 +288,12 @@ Waleed: Yes to both. Start by turning your screen off for five minutes. You'll f
 *How many of them were blind?|كم منهم كان كفيفًا؟
 *Would you test the next version|هل تختبر النسخة القادمة
 *Yes to both.|نعم للأمرين.
-*turning your screen off|إطفاء شاشتك
+*turning on the screen reader|تشغيل قارئ الشاشة
 >You use a screen reader and an app has buttons without names; explain the problem and the fix to the tutor, who is the developer.
 ?Why does Waleed hear only "button"?|The icons have no text labels.|His phone is too old.|The app is in another language.|الأيقونات بلا أسماء يقرؤها قارئ الشاشة.
 ?What does he say about the icons?|They can stay.|They should be bigger.|They must be removed.|قال Keep the icons، والمطلوب إضافة اسم فقط.
 ?What was missing from the company's test?|blind users|enough time|a good phone|اختبروه مع ثلاثين شخصًا ليس بينهم كفيف واحد.
-?What does he suggest she do first?|use the app without seeing the screen|call thirty new people|change the green color|إطفاء الشاشة يجعلها تكتشف نصف المشكلات بنفسها.
+?What does he suggest she do first?|use the app without seeing the screen|call thirty new people|change the green color|تجربة التطبيق بقارئ الشاشة دون النظر تكشف لها نصف المشكلات.
 +screen reader|قارئ شاشة
 +locked|مقفل
 +icons|أيقونات
@@ -304,7 +304,7 @@ Waleed: Yes to both. Start by turning your screen off for five minutes. You'll f
 +version|نسخة
 @tech-09|Planning a project|التخطيط لمشروع|تناقش موعدًا غير واقعي، وتقترح تقليص المطلوب بدل الوعد بما لا يمكن.
 =Mr. Stone:ukm, Aisha:usf
-Mr. Stone: The client wants everything live by the first of September. I said we'd manage. | يريد العميل إطلاق كل شيء قبل الأول من سبتمبر. قلت إننا سنتدبر الأمر.
+Mr. Stone: The client wants everything live by the first of September. I said we'd manage. | يريد العميل إطلاق كل شيء بحلول الأول من سبتمبر. قلت إننا سنتدبر الأمر.
 Aisha: Before I answer that, can I show you what "everything" adds up to? | قبل أن أرد، هل لي أن أريك مجموع كلمة «كل شيء»؟
 Mr. Stone: I have a feeling I won't enjoy this. | عندي شعور بأن هذا لن يعجبني.
 Aisha: There are fourteen features. At our current pace, that takes us to the middle of November. | هناك أربع عشرة ميزة. بوتيرتنا الحالية سننتهي في منتصف نوفمبر.
@@ -345,7 +345,7 @@ Aisha: It's yours, provided you use it this week. If we wait, I'll need a new pl
 =Samer:ym, Ms. Alvarez:usf, Guest:ukm
 Samer: I could tell you what our reader does, or I could let it do the talking. Ms. Alvarez, did you bring some paper? | يمكنني أن أخبركم بما يفعله قارئنا، أو أدعه يتحدث بنفسه. سيدة ألفاريز، هل أحضرت ورقة؟
 Ms. Alvarez: I did: a letter from my bank, still sealed. | نعم: رسالة من البنك ما زالت مغلقة.
-Samer: Even better. None of us knows what's in it. Hold the phone above the page, please. | هذا أفضل. لا أحد منا يعرف ما فيها. أمسكي الهاتف فوق الورقة من فضلك.
+Samer: Even better. None of us knows what's in it. Open it, please, and hold the phone above the page. | هذا أفضل. لا أحد منا يعرف ما فيها. افتحيها من فضلك وأمسكي الهاتف فوق الورقة.
 Ms. Alvarez: Like this? It's telling me to move left. | هكذا؟ يطلب مني أن أتحرك يسارًا.
 Samer: It guides your hand until the whole page is in view. Now wait for the click. | يوجّه يدك حتى تظهر الصفحة كاملة. والآن انتظري صوت الالتقاط.
 Guest: I don't hear anything. | لا أسمع شيئًا.
@@ -368,7 +368,7 @@ Ms. Alvarez: I trust it more now that you've told me what it can't do. | صرت 
 *it struggles with that|يجد صعوبة في ذلك
 *it never leaves the phone|لا تغادر الهاتف أبدًا
 >You are showing a new app to visitors when it suddenly stops working; stay calm and answer the tutor, who is a doubtful guest.
-?Why is Samer happy that the letter is sealed?|It proves nothing was prepared.|It is easier to photograph.|It belongs to a very famous bank.|لا أحد يعرف محتواها، فالتجربة حقيقية.
+?Why is Samer happy that the letter is sealed?|His team can't have seen the text.|It is easier to photograph.|It belongs to a very famous bank.|لا أحد يعرف محتواها، فالتجربة حقيقية.
 ?How does he deal with the failure?|He explains it and uses another mode.|He starts again from the beginning.|He blames the visitor's phone.|شرح أن الاتصال ضعيف وانتقل إلى وضع عدم الاتصال.
 ?Why does he stop the reading?|to protect her private information|because the phone is too slow|because the rest of the letter is too long|قال إن الباقي شأنها لا شأنهم.
 ?What makes Ms. Alvarez trust the product more?|Samer's honesty about its limits|the speed and clarity of the reading|the guest's opinion|قالت إنها تثق به أكثر بعد أن ذكر ما لا يستطيعه.

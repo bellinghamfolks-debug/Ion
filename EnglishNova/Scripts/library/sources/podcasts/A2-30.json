@@ -1,7 +1,7 @@
 {
  "doc": {
-  "title": "The Small Letters",
-  "titleAr": "الحروف الصغيرة",
+  "title": "The Fine Print",
+  "titleAr": "الشروط بالخط الصغير",
   "lines": [
    {
     "speaker": "Coach",
@@ -18,8 +18,8 @@
    {
     "speaker": "Coach",
     "voice": "us-male",
-    "text": "The pool is ten dollars extra.",
-    "ar": "المسبح بعشرة دولارات إضافية."
+    "text": "The pool costs ten dollars extra per month.",
+    "ar": "استخدام المسبح بعشرة دولارات إضافية شهريًا."
    },
    {
     "speaker": "Mina",
@@ -30,8 +30,8 @@
    {
     "speaker": "Coach",
     "voice": "us-male",
-    "text": "The showers are free. The hot water is two dollars.",
-    "ar": "الاستحمام مجاني. والماء الساخن بدولارين."
+    "text": "The showers are free. Hot water costs two dollars extra per month.",
+    "ar": "الاستحمام مجاني. وهناك دولاران إضافيان شهريًا مقابل الماء الساخن."
    },
    {
     "speaker": "Mina",
@@ -54,14 +54,14 @@
    {
     "speaker": "Coach",
     "voice": "us-male",
-    "text": "It's all here in the contract, in the small letters.",
-    "ar": "كل شيء هنا في العقد بالحروف الصغيرة."
+    "text": "It's all here in the fine print of the contract.",
+    "ar": "كل شيء هنا في العقد بالخط الصغير."
    },
    {
     "speaker": "Mina",
     "voice": "young-female",
-    "text": "They're very small. Could you read them to me?",
-    "ar": "إنها صغيرة جدًا. هل يمكنك أن تقرأها لي؟"
+    "text": "That print is tiny. Could you read it to me?",
+    "ar": "الخط صغير جدًا. هل يمكنك أن تقرأ لي ما كُتب؟"
    },
    {
     "speaker": "Coach",
@@ -78,8 +78,8 @@
    {
     "speaker": "Coach",
     "voice": "us-male",
-    "text": "Let me see. Forty-four dollars. And a chair.",
-    "ar": "دعيني أرَ. أربعة وأربعين دولارًا. وكرسيًا."
+    "text": "Let me see. Thirty-one dollars a month. And a chair.",
+    "ar": "دعيني أحسب. واحد وثلاثون دولارًا شهريًا. وكرسي أيضًا."
    },
    {
     "speaker": "Mina",
@@ -96,14 +96,14 @@
   ],
   "quiz": [
    {
-    "q": "What does the nineteen dollars include?",
+    "q": "What can members use without paying extra?",
     "choices": [
-     "very little",
+     "the showers",
      "the pool",
      "hot water"
     ],
-    "answer": "very little",
-    "why": "كل شيء تقريبًا بسعر إضافي."
+    "answer": "the showers",
+    "why": "قال الموظف إن الاستحمام مجاني، والرسوم على الماء الساخن."
    },
    {
     "q": "When can Mina stop paying?",

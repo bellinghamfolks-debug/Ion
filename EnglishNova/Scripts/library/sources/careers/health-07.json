@@ -54,8 +54,8 @@
    {
     "speaker": "Beth",
     "voice": "young-female",
-    "text": "Slightly up at four o'clock, thirty-seven eight. The doctor knows and wants it checked every hour.",
-    "ar": "ارتفعت قليلًا في الرابعة: سبع وثلاثون وثمانية. الطبيب يعلم ويريد قياسها كل ساعة."
+    "text": "Slightly up at four o'clock: thirty-seven point eight. The doctor knows and wants it checked every hour.",
+    "ar": "ارتفعت قليلًا في الرابعة: سبع وثلاثون درجة وثمانية أعشار. الطبيب يعلم ويريد قياسها كل ساعة."
    },
    {
     "speaker": "Tariq",
@@ -67,7 +67,7 @@
     "speaker": "Beth",
     "voice": "young-female",
     "text": "At seven, so that one's yours. If it goes over thirty-eight, call him straight away.",
-    "ar": "في السابعة، فهو عليك. وإذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا."
+    "ar": "في السابعة، وستتولى أنت القياس. وإذا تجاوزت الحرارة ثمانيًا وثلاثين درجة مئوية فاتصل به فورًا."
    },
    {
     "speaker": "Tariq",
@@ -124,11 +124,11 @@
    {
     "q": "When should he phone the doctor?",
     "choices": [
-     "if her temperature passes thirty-eight",
+     "if her temperature goes above thirty-eight",
      "if she asks for him",
      "after every check"
     ],
-    "answer": "if her temperature passes thirty-eight",
+    "answer": "if her temperature goes above thirty-eight",
     "why": "قالت بيث: إذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا."
    },
    {

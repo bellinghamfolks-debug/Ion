@@ -124,11 +124,11 @@
    {
     "q": "What compromise do they reach?",
     "choices": [
-     "phones kept in a box by the door",
+     "phones kept in a box by the door, except for reading",
      "phones allowed only at lunchtime",
      "phones left at home every day"
     ],
-    "answer": "phones kept in a box by the door",
+    "answer": "phones kept in a box by the door, except for reading",
     "why": "بعيدًا عن المتناول لا خارج المبنى، مع استثناء من يحتاجون إليه للقراءة."
    }
   ],

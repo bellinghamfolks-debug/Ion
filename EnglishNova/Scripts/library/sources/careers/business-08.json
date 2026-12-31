@@ -72,8 +72,8 @@
    {
     "speaker": "Dina",
     "voice": "young-female",
-    "text": "They doubled, from eleven to twenty-two. Most were the gray chair.",
-    "ar": "تضاعفت من أحد عشر إلى اثنين وعشرين. ومعظمها الكرسي الرمادي."
+    "text": "They doubled, from eleven to twenty-two. Most of the returns were for the gray chair.",
+    "ar": "تضاعفت من أحد عشر إلى اثنين وعشرين. وكان معظم المرتجعات من طراز الكرسي الرمادي."
    },
    {
     "speaker": "Mr. Ross",
@@ -102,14 +102,14 @@
   ],
   "quiz": [
    {
-    "q": "Why can't the ad explain the rise?",
+    "q": "Why doesn't Dina think the ad caused the rise?",
     "choices": [
      "It began at the end of the month.",
      "It was too expensive.",
      "It was for a completely different product."
     ],
     "answer": "It began at the end of the month.",
-    "why": "بدأ الإعلان في الثامن والعشرين فلا يفسر نتائج الشهر كله."
+    "why": "بدأ الإعلان في الثامن والعشرين، ومعظم الزيادة جاء من عميل واحد."
    },
    {
     "q": "What really caused the twelve percent?",

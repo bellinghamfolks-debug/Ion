@@ -4,27 +4,27 @@
   "titleAr": "الحروف الكبيرة وعلامات الترقيم",
   "level": "A2",
   "arabicWay": "في اللغة العربية، شكل الحرف لا يتغير سواء كان في بداية الجملة أو في وسطها، ولا توجد حروف كبيرة وصغيرة. كما تتصل الجمل غالبًا بحروف العطف مثل الواو بدلاً من الوقوف المتكرر، مثل: استيقظ طارق مبكرًا وتناول فطوره ثم ركب الحافلة إلى عمله.",
-  "englishWay": "في اللغة الإنجليزية، تنقسم الحروف إلى شكلين: كبير وصغير. يبدأ الحرف الأول من كل جملة بحرف كبير دائمًا. وتُكتب أسماء الأشخاص، والمدن، والبلدان، وأيام الأسبوع، والشهور، واللغات بحرف كبير أينما وردت. كما يُكتب ضمير المتكلم (I) دائمًا بحرف كبير. وتنتهي الجملة بنقطة واضحة تفصلها تمامًا عما بعدها.",
+  "englishWay": "للحرف الإنجليزي شكل كبير وشكل صغير. نبدأ بحرف كبير أول كلمة في الجملة، وأسماء الأشخاص والمدن والبلدان والأيام والشهور واللغات، ونكتب ضمير المتكلم I كبيرًا دائمًا. وتنتهي الجملة الخبرية بنقطة، والسؤال بعلامة استفهام، وقد تأتي علامة التعجب.",
   "mistakes": [
    {
     "wrong": "Yesterday, i visited my grandmother.",
     "right": "Yesterday, I visited my grandmother.",
-    "whyAr": "ضمير المتكلم (I) يُكتب دائمًا بحرف كبير في الإنجليزية أينما ورد في الجملة."
+    "whyAr": "كُتب ضمير المتكلم في الجملة الأولى بحرف صغير. اكتب I كبيرًا دائمًا، ولو جاء في وسط الجملة."
    },
    {
     "wrong": "We have an english test on monday.",
     "right": "We have an English test on Monday.",
-    "whyAr": "أسماء اللغات وأيام الأسبوع هي أسماء علم، لذلك يجب أن تبدأ بحرف كبير."
+    "whyAr": "بدأت english وmonday بحرفين صغيرين. اللغات والأيام أسماء علم، فنبدأ English بحرف E كبير وMonday بحرف M كبير."
    },
    {
     "wrong": "My uncle lives in Amman he works at a bank.",
     "right": "My uncle lives in Amman. He works at a bank.",
-    "whyAr": "لا يجوز دمج جملتين مستقلتين دون فاصل؛ يجب وضع نقطة لإنهاء الجملة الأولى، وبدء الجملة التالية بحرف كبير."
+    "whyAr": "لا علامة تفصل الجملتين. ضع نقطة بعد Amman، ثم ابدأ He بحرف H كبير."
    },
    {
     "wrong": "Our flight to cairo leaves early tomorrow.",
     "right": "Our flight to Cairo leaves early tomorrow.",
-    "whyAr": "أسماء المدن والبلدان تبدأ دائمًا بحرف كبير."
+    "whyAr": "بدأ اسم المدينة بحرف صغير. ابدأ Cairo بحرف C كبير، كسائر أسماء المدن والبلدان."
    }
   ],
   "examples": [
@@ -61,7 +61,7 @@
     "why": "ضمير المتكلم I يُكتب بحرف كبير أينما ورد، أما بقية الضمائر فتكبر في أول الجملة فقط."
    },
    {
-    "q": "In the sentence “My brother starts work on Tuesday in Jordan”, how many words begin with a capital letter?",
+    "q": "My brother starts work on Tuesday in Jordan. How many words in this sentence should start with a capital letter?",
     "choices": [
      "Three",
      "One",
@@ -81,7 +81,7 @@
     "why": "أسماء اللغات تبدأ بحرف كبير دائمًا، أما المواد الدراسية العامة والفصول فلا."
    },
    {
-    "q": "“I waited for an hour the bus was very late.” What is missing after the word hour?",
+    "q": "I waited for an hour the bus was very late. Which punctuation mark should come after the word hour?",
     "choices": [
      "A period",
      "A question mark",

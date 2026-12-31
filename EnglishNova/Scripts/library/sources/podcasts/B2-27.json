@@ -124,12 +124,12 @@
    {
     "q": "Why had Ana written inside the violin?",
     "choices": [
-     "Only its maker would ever read it there.",
+     "She wanted whoever opened it to know her part.",
      "She wanted to raise its price.",
      "She was testing a new kind of pencil on the wood."
     ],
-    "answer": "Only its maker would ever read it there.",
-    "why": "لن يفتح الكمان وينظر في داخله إلا من يصلحه."
+    "answer": "She wanted whoever opened it to know her part.",
+    "why": "كتبت أنها صنعت العنق ليعرف ذلك من يفتح الكمان، ولو سكت الجميع."
    }
   ],
   "words": [

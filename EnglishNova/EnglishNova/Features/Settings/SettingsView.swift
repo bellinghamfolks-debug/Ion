@@ -293,7 +293,7 @@ struct SettingsView: View {
 
     private var helpSection: some View {
         Section(L("المساعدة والتواصل")) {
-            Link(destination: URL(string: "https://x.com/x1_Abdulla")!) {
+            Link(destination: URL(string: "https://x.com/x_Abdulla0")!) {
                 Label(L("التواصل عبر X"), systemImage: "bubble.left.fill")
             }
             Link(destination: URL(string: "mailto:ubdallahalrashdee@gmail.com")!) {

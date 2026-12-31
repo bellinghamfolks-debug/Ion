@@ -59,8 +59,8 @@
      {
       "speaker": "Hannah",
       "voice": "us-female",
-      "text": "He said that it didn't matter, but his voice went up at the end. Voices do that when something matters a lot.",
-      "ar": "قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. هكذا تفعل الأصوات حين يكون الأمر مهمًا جدًا."
+      "text": "He said that it didn't matter, but his voice rose at the end. Voices often do that when something matters.",
+      "ar": "قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. كثيرًا ما تفعل الأصوات ذلك حين يكون الأمر مهمًا."
      },
      {
       "speaker": "Theo",
@@ -257,8 +257,8 @@
      {
       "speaker": "Hannah",
       "voice": "us-female",
-      "text": "It doesn't, unless something is standing between it and the microphone.",
-      "ar": "لا يخفت إلا إذا وقف شيء بينها وبين الميكروفون."
+      "text": "It doesn't, as a rule. Something may be standing between it and the microphone.",
+      "ar": "لا يخفت في العادة. ربما وقف شيء بينها وبين الميكروفون."
      },
      {
       "speaker": "Theo",
@@ -297,14 +297,14 @@
       "why": "قالت إن صوتها بطيء وعميق."
      },
      {
-      "q": "What made the clock sound softer?",
+      "q": "What does Hannah think made the clock sound softer?",
       "choices": [
        "Someone stood in front of it.",
        "The battery was weak.",
        "The tape was damaged."
       ],
       "answer": "Someone stood in front of it.",
-      "why": "وقف شيء بينها وبين الميكروفون."
+      "why": "رجحت أن شيئًا وقف بينها وبين الميكروفون."
      },
      {
       "q": "What does the dog's silence suggest?",
@@ -605,14 +605,14 @@
      {
       "speaker": "Hannah",
       "voice": "us-female",
-      "text": "There was no drawer. There was no key, no metal, no paper. He had come in, stood by the clock and left.",
-      "ar": "لم يكن هناك درج. لا مفتاح ولا معدن ولا ورق. دخل ووقف عند الساعة ثم غادر."
+      "text": "I heard no drawer slide open, no key turn, no paper rustle. All I could place were his steps by the clock.",
+      "ar": "لم أسمع درجًا يُفتح ولا مفتاحًا يدور ولا حفيف ورق. كل ما استطعت تحديده كان وقع خطواته قرب الساعة."
      },
      {
       "speaker": "Frank",
       "voice": "us-male",
-      "text": "The safe was already empty when I got there. I came to put money in it, not to take it out.",
-      "ar": "كانت الخزنة فارغة حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها."
+      "text": "There was no money in the safe when I got there. I came to put money in it, not to take it out.",
+      "ar": "لم يكن في الخزنة مال حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها."
      }
     ],
     "quiz": [
@@ -634,7 +634,7 @@
        "the family in the garden"
       ],
       "answer": "the safe being opened",
-      "why": "لا صوت درج ولا مفتاح ولا مال."
+      "why": "لم تسمع هانا صوت فتح الخزنة، ثم اتضح أنها كانت مفتوحة أصلًا."
      },
      {
       "q": "What does Frank say he wanted to do?",

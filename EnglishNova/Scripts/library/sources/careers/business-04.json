@@ -79,7 +79,7 @@
     "speaker": "Grace",
     "voice": "uk-female",
     "text": "Good. Sam will set it up by Friday.",
-    "ar": "جيد. سام سيجهّزه قبل الجمعة."
+    "ar": "جيد. سام سيجهّزه بحلول الجمعة."
    },
    {
     "speaker": "Ali",
@@ -204,7 +204,7 @@
    },
    {
     "en": "by Friday",
-    "ar": "قبل الجمعة"
+    "ar": "بحلول الجمعة"
    },
    {
     "en": "Any questions?",

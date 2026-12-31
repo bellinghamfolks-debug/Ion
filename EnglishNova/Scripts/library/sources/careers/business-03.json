@@ -104,12 +104,12 @@
    {
     "q": "What went wrong with the order?",
     "choices": [
-     "Someone heard the wrong number.",
+     "Only sixteen of the sixty chairs arrived.",
      "The chairs were broken.",
      "The hotel paid too late this time."
     ],
-    "answer": "Someone heard the wrong number.",
-    "why": "sixteen وsixty متقاربان في السمع، فأُرسل ستة عشر بدل ستين."
+    "answer": "Only sixteen of the sixty chairs arrived.",
+    "why": "طُلب ستون كرسيًا ووصل ستة عشر، ثم نطق كريم كل رقم على حدة لتوضيح الفرق."
    },
    {
     "q": "How does Karim make the number clear?",

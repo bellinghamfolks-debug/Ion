@@ -90,7 +90,7 @@ Dad: Now I know why mine is heavy too. | الآن أعرف لماذا حقيبت
 +choose|اختر
 +socks|جوارب
 +coat|معطف
-@A1-14|Thursday at Four|الخميس الساعة الرابعة
+@A1-14|Finding a Time|البحث عن موعد مناسب
 =Reception:usf, Omar:usm
 Reception: City Clinic, good morning. | عيادة المدينة، صباح الخير.
 Omar: Morning. I need an appointment with Dr. Hill. | صباح النور. أحتاج إلى موعد مع الدكتور هيل.
@@ -175,8 +175,8 @@ Mom: I see. Well, I'm going to read my book. | فهمت. حسنًا، سأقرأ
 Eric: Good! Read all of it. Slowly. | جيد! اقرئيه كله. ببطء.
 Mom: Boys? The candles are in the top drawer. | يا ولدان؟ الشموع في الدرج الأعلى.
 Max: She knows everything! | إنها تعرف كل شيء!
-?What is Eric going to cook?|fish|cake|rice|قال I'm going to cook the fish.
-?What does Max say about the fish?|It is thirsty.|It is for the cat.|It is old.|ارتبك فقال إنها عطشى.
+?One boy is going to make a cake. What is the other one going to cook?|fish|chicken|rice|قال I'm going to cook the fish.
+?What does one of the boys say about the fish?|It is thirsty.|It is for the cat.|It is old.|ارتبك فقال إنها عطشى.
 ?How do we know Mom understands the surprise?|She talks about candles.|She eats the cake.|She calls their father.|أخبرتهما بمكان الشموع دون أن يسألا.
 +cook|يطبخ
 +plates|أطباق
@@ -258,7 +258,7 @@ Grandma: I see it. There's a photo of your ear. | أراها. هناك صورة 
 Luke: That's my face, Grandma. Now find the microphone. | هذا وجهي يا جدتي. الآن ابحثي عن الميكروفون.
 Grandma: The little stick? | العصا الصغيرة؟
 Luke: Yes. Press it and don't let go. | نعم. اضغطي عليه ولا ترفعي إصبعك.
-Grandma: I'm pressing. What do I say? | أنا أضغط. ماذا أقول؟
+Grandma: I'm pressing. What do I say? What do I say? | أنا أضغط. ماذا أقول؟ ماذا أقول؟
 Luke: Anything! Then lift your finger. | أي شيء! ثم ارفعي إصبعك.
 Grandma: It's gone! Did I break it? | اختفت! هل أفسدته؟
 Luke: No, you sent it! I have it here. | لا، لقد أرسلتها! وصلتني.
@@ -373,7 +373,7 @@ Dan: I have a cold. | لدي زكام.
 Pharmacist: Since when? | منذ متى؟
 Dan: Since yesterday. | منذ أمس.
 Pharmacist: Do you have a headache? | هل لديك صداع؟
-Dan: Yes, a small one. | نعم، صداع خفيف.
+Dan: Yes, a mild one. | نعم، صداع خفيف.
 Pharmacist: Are you taking any other medicine? | هل تتناول أي دواء آخر؟
 Dan: No, nothing. | لا، لا شيء.
 Pharmacist: Is it for you, or for a child? | هل هو لك أم لطفل؟
@@ -385,7 +385,7 @@ Dan: Twice a day. And if I'm not better? | مرتين في اليوم. وإن ل
 Pharmacist: Then see your doctor. | إذن راجع طبيبك.
 ?When did the cold start?|yesterday|last week|this morning|قال Since yesterday.
 ?Why does the pharmacist ask questions?|to give the right medicine|to be friendly|to sell more|قالت إنها تريد أن تعطيه الشيء المناسب.
-?How often does the paper say?|two times a day|once a day|three times a day|معنى twice مرتان.
+?How often should Dan take the medicine, according to the leaflet?|two times a day|once a day|three times a day|معنى twice مرتان.
 +cold|زكام
 +since yesterday|منذ أمس
 +headache|صداع
@@ -404,7 +404,7 @@ Mr. Diaz: One o'clock, after lunch. There is rice everywhere! | الواحدة �
 Host: What do the children say to you? | ماذا يقول لك الأطفال؟
 Mr. Diaz: They say good morning. They all know my name. | يقولون صباح الخير. كلهم يعرفون اسمي.
 Host: Do you know their names? | هل تعرف أسماءهم؟
-Mr. Diaz: All three hundred. I find their hats every day! | الثلاثمئة كلهم. أجد قبعاتهم كل يوم!
+Mr. Diaz: All three hundred. I find their hats every day, and their names are inside! | أعرف أسماء الثلاثمئة كلهم. أجد قبعاتهم كل يوم، وأسماؤهم مكتوبة داخلها!
 ?When does Mr. Diaz start work?|at five|at six|at one|يبدأ في الخامسة والأطفال نائمون.
 ?Why is one o'clock a bad hour?|There is rice on the floor.|The children are sleeping.|The new neighbors have a party.|بعد الغداء يكون الأرز في كل مكان.
 ?How does he know the children's names?|from their lost hats|from the class teacher|from a song|يجد قبعاتهم كل يوم وعليها أسماؤهم.
@@ -450,7 +450,7 @@ Hana: I walked past the toy shop, and I heard my name. | مررت بمتجر ا�
 Hana: It came from the ceiling! | كان آتيًا من السقف!
 Hana: "Hana, your friend is waiting between the two elevators." | «هناء، صديقتك تنتظرك بين المصعدين».
 Hana: Everybody looked at me. Now I always carry a charger. | نظر الجميع إليّ. الآن أحمل الشاحن دائمًا.
-?Why did Hana lose her friend?|She stopped to see shoes.|She went to the bank.|She was on the phone.|توقفت لتنظر إلى الأحذية.
+?Why did Hana lose her friend?|She stopped to look at shoes.|She went to the bank.|She was on the phone.|توقفت لتنظر إلى الأحذية.
 ?What was wrong with the message?|It wasn't finished.|It was much too long.|It went to a man.|انطفأ الهاتف قبل أن تكمل المكان.
 ?Where was Dina waiting?|between the elevators|behind the toy shop|next to the coffee machine|قال الإعلان between the two elevators.
 +in front of|أمام
@@ -475,7 +475,7 @@ Paul: And when he starts at dinner... | وحين يبدأ على العشاء...
 Rita: We can say, "Grandpa, tell the machine!" | نستطيع أن نقول: «جدي، احكِ للجهاز!».
 ?Who wears last year's hat?|the dog|Grandpa|Paul|قالت The dog wears it.
 ?What does Grandpa like?|telling stories|reading the news|buying hats|يحب أن يحكي القصص الطويلة.
-?What do they buy?|a recorder|a book|a hat|وجدا مسجلًا صغيرًا بثلاثين دولارًا.
+?What gift do they decide on?|a recorder|a book|a hat|وجدا مسجلًا صغيرًا بثلاثين دولارًا.
 +nothing|لا شيء
 +how about|ما رأيك بـ
 +warm|دافئ

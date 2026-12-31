@@ -84,7 +84,7 @@
       "speaker": "Professor",
       "voice": "uk-male",
       "text": "You have a book to finish by June.",
-      "ar": "لديك كتاب يجب أن تنهيه قبل يونيو."
+      "ar": "لديك كتاب يجب أن تنهيه بحلول يونيو."
      },
      {
       "speaker": "Elena",
@@ -551,8 +551,8 @@
      {
       "speaker": "Elena",
       "voice": "us-female",
-      "text": "\"Fourteen. Two adults, a baby. Shoes needed.\" \"Fifteen. An old man. He sang.\"",
-      "ar": "«أربعة عشر. بالغان ورضيع. يحتاجون إلى أحذية». «خمسة عشر. رجل عجوز. غنّى»."
+      "text": "\"Twelve to fourteen. Two adults, a baby. Shoes needed.\" \"Fifteen. An old man. He sang.\"",
+      "ar": "«من اثني عشر إلى أربعة عشر. بالغان ورضيع. يحتاجون إلى أحذية». «خمسة عشر. رجل مسنّ. غنّى»."
      },
      {
       "speaker": "Marco",

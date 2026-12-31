@@ -132,12 +132,12 @@
    {
     "q": "What is suspicious about the reviews?",
     "choices": [
-     "They are all the same.",
+     "They use exactly the same words.",
      "They are very old.",
      "They are negative."
     ],
-    "answer": "They are all the same.",
-    "why": "تكررت الجملة نفسها في كل التقييمات."
+    "answer": "They use exactly the same words.",
+    "why": "قرأ سايمون تقييمين فوجد عباراتهما متطابقة."
    },
    {
     "q": "What does the market experience teach?",

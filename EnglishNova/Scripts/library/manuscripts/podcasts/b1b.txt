@@ -48,7 +48,7 @@ Simon: Shall we look for a shop with an address and a phone number? | هل نب�
 Mother: Good boy. And check whether I can send it back. | أحسنت يا بني. وتحقق هل يمكنني إعادته.
 Simon: I was supposed to be teaching you. | كان يُفترض أن أعلمك أنا.
 ?What makes Simon like the first coat?|its low price|its color|its famous brand|سعره تسعة عشر دولارًا فقط.
-?What is suspicious about the reviews?|They are all the same.|They are very old.|They are negative.|تكررت الجملة نفسها في كل التقييمات.
+?What is suspicious about the reviews?|They use exactly the same words.|They are very old.|They are negative.|قرأ سايمون تقييمين فوجد عباراتهما متطابقة.
 ?What does the market experience teach?|Look beyond the attractive part.|Always pay in cash.|Buy only early in the morning.|قالت You never look at the front of the box.
 +bargain|صفقة رابحة
 +odd|غريب
@@ -122,7 +122,7 @@ Narrator: He passed the exam, and he hung the umbrella on the door of the hospit
 Narrator: There it was found by a man who had just become a father. | هناك وجدها رجل صار أبًا للتو.
 Narrator: He'd walked out into the rain without noticing that it was raining. | كان قد خرج إلى المطر دون أن يلاحظ أنها تمطر.
 Narrator: In March, it was seen at the bus station. In May, it was used as a goal by four boys with a ball. | في مارس شوهدت في محطة الحافلات. وفي مايو استعملها أربعة أولاد مرمى لكرتهم.
-Narrator: One of its bones was broken, and it was mended by a tailor, who never mentioned it to anybody. | انكسر أحد أضلاعها فأصلحه خياط لم يذكر ذلك لأحد قط.
+Narrator: One of its ribs was broken, and it was mended by a tailor, who never mentioned it to anybody. | انكسر أحد أضلاعها فأصلحه خياط لم يذكر ذلك لأحد قط.
 Narrator: During the summer, it was forgotten for six weeks behind the curtain of a barbershop. | في الصيف نُسيت ستة أسابيع خلف ستارة محل حلاقة.
 Narrator: Then the autumn came, and so did the rain, and off it went again. | ثم جاء الخريف وجاء معه المطر فانطلقت من جديد.
 Narrator: By then, the card was full. People had been writing on it, in smaller and smaller letters. | كانت البطاقة قد امتلأت حينها. كان الناس يكتبون عليها بحروف أصغر فأصغر.
@@ -170,7 +170,7 @@ Peter: Ah. Mystery solved. | آه. حُل اللغز.
 =Mr. Shaw:ukm, Mrs. Novak:usf
 Mr. Shaw: Mrs. Novak, your tree is throwing apples at my greenhouse. | سيدة نوفاك، شجرتك ترمي التفاح على بيتي الزجاجي.
 Mrs. Novak: It's a tree, Mr. Shaw. It doesn't throw. It drops. | إنها شجرة يا سيد شو. هي لا ترمي، بل تُسقط.
-Mr. Shaw: It has dropped through two windows since August. | أسقطت التفاح عبر نافذتين منذ أغسطس.
+Mr. Shaw: Its apples have gone through two panes of glass since August. | اخترق تفاحها لوحين من الزجاج منذ أغسطس.
 Mrs. Novak: My grandfather planted that tree before your house was built. | زرع جدي تلك الشجرة قبل أن يُبنى بيتك.
 Mr. Shaw: I'm not asking you to cut it down. I'm asking you to cut one branch. | لا أطلب منك قطعها. أطلب منك قطع غصن واحد.
 Mrs. Novak: Which one? | أي غصن؟
@@ -187,7 +187,7 @@ Mrs. Novak: Across both. We'd have to take down a bit of the fence. | عبر ا�
 Mr. Shaw: I never liked that fence. | لم يعجبني ذلك السياج قط.
 Mrs. Novak: Nor did I. I'll pay for the glass, and you'll give me twelve jars. | ولا أنا. سأدفع ثمن الزجاج وتعطيني اثني عشر مرطبانًا.
 Mr. Shaw: Ten, and you help me with the sugar. | عشرة، وتساعدينني في السكر.
-?What is Mr. Shaw's complaint?|Falling apples break his glass.|The tree blocks his light.|The leaves cover his car every autumn.|كسر التفاح نافذتين في بيته الزجاجي.
+?What is Mr. Shaw's complaint?|Falling apples break his glass.|The tree blocks his light.|The leaves cover his car every autumn.|كسر التفاح لوحين من زجاج بيته الزجاجي.
 ?What has he been doing with the apples?|making jam|selling them|giving them to animals|كان يصنع المربى كي لا تضيع.
 ?What do they agree to do?|share a net and open the fence|cut down the whole tree|build a higher fence|شبكة عبر الجهتين وإزالة جزء من السياج.
 +planted|زرع

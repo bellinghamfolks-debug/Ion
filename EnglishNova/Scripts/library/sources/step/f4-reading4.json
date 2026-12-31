@@ -15,12 +15,12 @@
     "why": "يدور النص حول التوقيت والصمت بين المتحدثين."
    },
    {
-    "q": "What does the short gap between speakers prove?",
+    "q": "What does the author infer from the gap between turns and the time needed to plan a word?",
     "choices": [
      "Replies are planned while listening.",
-     "People do not listen to each other at all.",
+     "Listeners usually start planning only once a speaker stops.",
      "Some languages are faster than others.",
-     "The brain needs no time to plan a word."
+     "Planning even one word usually takes less time than the gap."
     ],
     "answer": "Replies are planned while listening.",
     "why": "التخطيط أطول من الفاصل، فلا بد أن يبدأ أثناء كلام الآخر."

@@ -66,8 +66,8 @@
    {
     "speaker": "Ziad",
     "voice": "young-male",
-    "text": "Yes, invisible light that our eyes cannot see.",
-    "ar": "نعم، ضوء غير مرئي لا تراه أعيننا."
+    "text": "Yes, but we can't see it.",
+    "ar": "نعم، لكننا لا نراه."
    },
    {
     "speaker": "Bridget",
@@ -142,7 +142,7 @@
     "why": "وافقت بريدجيت على قراءة الرسالة بشرط أن يشرح زياد التفسير العلمي كاملاً."
    },
    {
-    "q": "What happens when a hand moves into the elevator entrance?",
+    "q": "What happens when a hand crosses the path of the light in this elevator?",
     "choices": [
      "It breaks an invisible beam of light.",
      "It pushes a small switch hidden in the floor.",

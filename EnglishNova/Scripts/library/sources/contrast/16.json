@@ -4,22 +4,22 @@
   "titleAr": "التعبير عن الملكية: فاصلة الملكية وحرف الجر of",
   "level": "A2",
   "arabicWay": "في اللغة العربية نعبر عن الملكية بأسلوب الإضافة المباشر؛ فنذكر الشيء المملوك أولاً ثم نتبعه بالمالك دون أي فواصل أو أحرف إضافية، مثل قولنا: «مفتاحُ البيتِ» أو «دفترُ مريمَ».",
-  "englishWay": "في الإنجليزية تختلف الأداة بحسب طبيعة المالك؛ فإذا كان المالك شخصاً أو كائناً حياً، نضع اسمه أولاً ونلحق به فاصلة عليا وحرف إس ('s) ثم نذكر الشيء، مثل: «Maryam's notebook». أما مع الجمادات والأماكن، فنبدأ بالشيء المملوك متبوعاً بحرف الجر of ثم الجماد، مثل: «the roof of the house».",
+  "englishWay": "مع الأشخاص نضع اسم المالك أولًا ونلحق به فاصلة عليا وحرف s، مثل Maryam's notebook. وتصلح هذه الصيغة لكثير من الأماكن والأشياء أيضًا مثل the city's parks. أما أجزاء الشيء وموضعها فالأشيع معها of، مثل the roof of the house وthe end of the street.",
   "mistakes": [
    {
-    "wrong": "This is the phone of my father.",
+    "wrong": "This is my father phone.",
     "right": "This is my father's phone.",
-    "whyAr": "عندما يكون المالك إنساناً، نستخدم الفاصلة العليا مع حرف الإس ('s) بعد اسمه، وتعد الصياغة بكلمة of ثقيلة وغير طبيعية."
+    "whyAr": "لا يكفي في الإنجليزية وضع الاسمين متجاورين كما في الإضافة العربية، بل نلحق بالمالك فاصلة عليا وحرف s."
    },
    {
-    "wrong": "We live at the street's end.",
+    "wrong": "We live at the end the street.",
     "right": "We live at the end of the street.",
-    "whyAr": "مع الأماكن والجمادات، نستخدم التركيب مع of بدلاً من إضافة 's."
+    "whyAr": "بين الجزء وما ينتمي إليه نضع of، ولا نكتفي بتجاور الكلمتين."
    },
    {
-    "wrong": "We met the parents of Khalid at the hospital.",
+    "wrong": "We met parents Khalid at the hospital.",
     "right": "We met Khalid's parents at the hospital.",
-    "whyAr": "لا نستخدم of للإشارة إلى قرابة الأشخاص، بل نقدم اسم الشخص ونضيف إليه 's الملكية."
+    "whyAr": "ترتيب الإضافة العربية معكوس هنا؛ يأتي اسم خالد أولًا مع الفاصلة العليا وحرف s، ثم parents."
    },
    {
     "wrong": "Where is the boys's classroom?",
@@ -54,7 +54,7 @@
     "q": "I accidentally picked up ____ phone instead of mine.",
     "choices": [
      "my brother's",
-     "the phone of my brother",
+     "of my brother",
      "my brother"
     ],
     "answer": "my brother's",
@@ -68,14 +68,14 @@
      "the bottom page"
     ],
     "answer": "the bottom of the page",
-    "why": "الصفحة جماد، ومع أجزاء الجماد نستخدم of ونضع الشيء التابع أولاً."
+    "why": "للدلالة على موضع الكتابة نقول عادة at the bottom of the page. احفظ العبارة كاملة."
    },
    {
     "q": "Is that warm jacket on the chair ____?",
     "choices": [
      "your sister's",
      "of your sister",
-     "your sisters"
+     "your sister"
     ],
     "answer": "your sister's",
     "why": "نستخدم فاصلة الملكية مع اسم الشخص للدلالة على ملكيته للشيء، حتى لو لم نكرر ذكر الشيء المملوك بعدها."
@@ -88,7 +88,7 @@
      "the room of the back"
     ],
     "answer": "the back of the room",
-    "why": "الغرفة جماد، وللإشارة إلى أجزاء الأماكن والجمادات نستخدم of ونضع الجزء التابع أولاً."
+    "why": "التعبير المعتاد لمؤخرة الغرفة هو the back of the room."
    },
    {
     "q": "Our ____ coats are hanging in the hallway.",

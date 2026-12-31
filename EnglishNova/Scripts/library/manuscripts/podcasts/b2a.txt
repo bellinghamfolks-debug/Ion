@@ -18,7 +18,7 @@ Ms. Farrow: Then the rule has to say so in its first line, not in a footnote. | 
 Mr. Bakker: I still think that I'm right, you know. I'm just no longer sure which side I'm on. | ما زلت أظن أنني على حق كما تعلمين. لكني لم أعد متأكدًا في أي صف أنا.
 ?Why do they exchange positions?|Their discussion was going in circles.|They had forgotten their arguments.|The school had asked them to do it.|قالت إنهما دارا في الأمر مرتين.
 ?What does the father realize about the phone?|It mainly calms his own worry.|His daughter hardly uses it.|It is too expensive to replace.|قالت المعلمة بلسانه إن الهاتف له هو، فوافق.
-?What compromise do they reach?|phones kept in a box by the door|phones allowed only at lunchtime|phones left at home every day|بعيدًا عن المتناول لا خارج المبنى، مع استثناء من يحتاجون إليه للقراءة.
+?What compromise do they reach?|phones kept in a box by the door, except for reading|phones allowed only at lunchtime|phones left at home every day|بعيدًا عن المتناول لا خارج المبنى، مع استثناء من يحتاجون إليه للقراءة.
 +ban|يحظر
 +competing|ينافس
 +admitted|اعترف

@@ -641,11 +641,11 @@
     {
      "q": "What does Lina hear at midnight?",
      "choices": [
-      "Mrs. Reed speaking to listeners",
+      "Mrs. Reed practicing a radio greeting",
       "Ben knocking at the door",
       "the bell of the old school on the hill"
      ],
-     "answer": "Mrs. Reed speaking to listeners",
+     "answer": "Mrs. Reed practicing a radio greeting",
      "why": "كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو."
     }
    ],

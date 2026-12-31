@@ -1,8 +1,8 @@
 {
  "doc": [
   {
-   "title": "Twenty Seconds",
-   "titleAr": "عشرون ثانية",
+   "title": "What Ben Saved",
+   "titleAr": "ما أنقذه بن",
    "lines": [
     {
      "speaker": "Narrator",
@@ -655,8 +655,8 @@
     {
      "speaker": "Mrs. Reed",
      "voice": "uk-female",
-     "text": "The letters. She kept my letters?",
-     "ar": "الرسائل. هل احتفظت برسائلي؟"
+     "text": "The letters. She kept the ones I sent back?",
+     "ar": "الرسائل! هل احتفظت بالرسائل التي أعدتُها إليها؟"
     },
     {
      "speaker": "Ben",

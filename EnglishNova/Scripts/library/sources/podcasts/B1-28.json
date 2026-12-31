@@ -18,8 +18,8 @@
    {
     "speaker": "Mr. Shaw",
     "voice": "uk-male",
-    "text": "It has dropped through two windows since August.",
-    "ar": "أسقطت التفاح عبر نافذتين منذ أغسطس."
+    "text": "Its apples have gone through two panes of glass since August.",
+    "ar": "اخترق تفاحها لوحين من الزجاج منذ أغسطس."
    },
    {
     "speaker": "Mrs. Novak",
@@ -127,7 +127,7 @@
      "The leaves cover his car every autumn."
     ],
     "answer": "Falling apples break his glass.",
-    "why": "كسر التفاح نافذتين في بيته الزجاجي."
+    "why": "كسر التفاح لوحين من زجاج بيته الزجاجي."
    },
    {
     "q": "What has he been doing with the apples?",

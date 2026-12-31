@@ -5,7 +5,7 @@
   "titleAr": "كم؟ القليل والكثير",
   "explain": [
    "قبل أن تختار الكلمة اسأل: هل أستطيع أن أعد هذا الشيء؟ نعم: many وa few. لا: much وa little.",
-   "في الإثبات يفضّل المتكلمون a lot of مع الاثنين. وانتبه: a few تعني «بعض، وهذا يكفي»، أما few وحدها فتعني «قليل جدًا»."
+   "يشيع a lot of في الإثبات مع النوعين. تعني a few «بضعة» وتبرز وجود بعض الشيء، أما few فتبرز قلّته. والسياق يحدد هل يكفي."
   ],
   "forms": [
    {
@@ -90,7 +90,7 @@
     "why": "الدقائق تُعد."
    },
    {
-    "q": "\"Few people came to the show.\" The show was ____.",
+    "q": "\"Few people came to the show.\" The theater was ____.",
     "choices": [
      "nearly empty",
      "full",
@@ -167,9 +167,11 @@
      "How much is this shirt?",
      "How much is the shirt?",
      "How much does this shirt cost?",
-     "How much is it?"
+     "How much is it?",
+     "How much does the shirt cost?",
+     "What's the price of this shirt?"
     ],
-    "why": "السعر دائمًا بـ how much."
+    "why": "أشهر سؤال عن السعر: How much is…?"
    },
    {
     "kind": "re",
@@ -185,7 +187,8 @@
     "ask": "صحح الجملة",
     "given": "There isn't many space here.",
     "answers": [
-     "There isn't much space here."
+     "There isn't much space here.",
+     "There isn't a lot of space here."
     ],
     "why": "المساحة لا تُعد هنا."
    },
@@ -227,7 +230,7 @@
     "given": "",
     "answers": [
      "There are only a few days left.",
-     "There's only a few days left."
+     "There are just a few days left."
     ],
     "why": "الأيام تُعد، وleft تعني المتبقي."
    },
@@ -237,7 +240,9 @@
     "given": "You drink two liters of water a day.",
     "answers": [
      "How much water do you drink a day?",
-     "How much water do you drink?"
+     "How much water do you drink?",
+     "How much water do you drink each day?",
+     "How much water do you drink per day?"
     ],
     "why": "الماء لا يُعد."
    }

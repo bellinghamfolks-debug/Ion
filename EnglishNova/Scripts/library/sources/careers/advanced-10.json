@@ -19,7 +19,7 @@
     "speaker": "Samir",
     "voice": "uk-male",
     "text": "If you like. We deliver the two hundred chairs by the tenth, and you pay half in advance.",
-    "ar": "كما تحبين. نسلّم المئتي كرسي قبل العاشر، وتدفعون النصف مقدمًا."
+    "ar": "كما تحبين. نسلّم المئتي كرسي في موعد أقصاه العاشر، وتدفعون النصف مقدمًا."
    },
    {
     "speaker": "Elena",
@@ -73,7 +73,7 @@
     "speaker": "Elena",
     "voice": "us-female",
     "text": "In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon.",
-    "ar": "في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني قبل ظهر الغد."
+    "ar": "في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني في موعد أقصاه ظهر الغد."
    },
    {
     "speaker": "Samir",
@@ -205,7 +205,7 @@
     "ar": "في وقته المناسب."
    }
   ],
-  "roleplay": "You have just reached a verbal agreement on the phone; the tutor is the supplier, who has understood one important detail differently and will say so only if you check."
+  "roleplay": "You ordered 200 chairs and expect setup to be included. The tutor is the supplier and assumes delivery to the door only. Check scope, timing, payment and setup costs. After the call, write a five-line confirmation and ask for an explicit reply."
  },
  "log": []
 }

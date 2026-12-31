@@ -59,9 +59,9 @@
     "whyAr": "حرف h في hour صامت، فالكلمة تبدأ بصوت متحرك."
    },
    {
-    "wrong": "I want a water, please.",
-    "right": "I want water, please.",
-    "whyAr": "الماء لا يُعد هنا. وعند طلب زجاجة نقول a bottle of water."
+    "wrong": "I need a money.",
+    "right": "I need money.",
+    "whyAr": "المال لا يُعد هنا."
    }
   ],
   "quiz": [
@@ -76,7 +76,7 @@
     "why": "كلمة office تبدأ بصوت متحرك."
    },
    {
-    "q": "He wants to go to ____ university in Canada.",
+    "q": "He studies at ____ university near my house.",
     "choices": [
      "a",
      "an",

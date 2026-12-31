@@ -92,11 +92,11 @@
    {
     "q": "\"The tower is believed to be 800 years old.\" Who believes this?",
     "choices": [
-     "people in general",
-     "the speaker's friend",
-     "nobody"
+     "The sentence doesn't say who.",
+     "Only the speaker believes it.",
+     "Nobody believes it."
     ],
-    "answer": "people in general",
+    "answer": "The sentence doesn't say who.",
     "why": "لا ننسب الرأي إلى أحد."
    }
   ],
@@ -209,7 +209,7 @@
      "The new library will be opened in May.",
      "The new library will open in May."
     ],
-    "why": "will be، ومع open يجوز الأصل أيضًا."
+    "why": "will be مع التصريف الثالث."
    },
    {
     "kind": "fix",
@@ -232,7 +232,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة tell",
+    "ask": "أكمل بالمضارع التام المبني للمجهول من tell. اكتب الكلمات الناقصة",
     "given": "We ____ just ____ that the flight is late.",
     "answers": [
      "have been told"

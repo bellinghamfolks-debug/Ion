@@ -105,10 +105,11 @@
    },
    {
     "kind": "re",
-    "ask": "حولها إلى حقيقة حذرة بـ may",
+    "ask": "خفف الجزم بـ may مع الفعل disrupt",
     "given": "Too much screen time damages sleep.",
     "answers": [
-     "Too much screen time may damage sleep."
+     "Too much screen time may disrupt sleep.",
+     "Excessive screen time may disrupt sleep."
     ],
     "why": "لا تقطع بلا دليل."
    },

@@ -34,7 +34,7 @@
    },
    {
     "en": "So your costs are up by eight, and what keeps you awake is not knowing how much we'll order.",
-    "ar": "إذن ارتفعت تكاليفكم ثمانية، وما يقلقكم هو أنكم لا تعرفون كم سنطلب."
+    "ar": "إذن ارتفعت تكاليفكم ثمانية بالمئة، وما يقلقكم هو أنكم لا تعرفون كم سنطلب."
    },
    {
     "en": "That I can do something about. In return for a two-year contract with a fixed minimum, I could see my way to nine percent.",
@@ -45,12 +45,12 @@
     "ar": "ولو دفعنا في غضون عشرة أيام بدل ستين، فكم يساوي ذلك عندكم؟"
    },
    {
-    "en": "Let me read it back: seven percent, two years, payment in ten days, subject to my director's signature on Thursday.",
-    "ar": "دعني أعيده: سبعة بالمئة، سنتان، الدفع في عشرة أيام، رهنًا بتوقيع مديري يوم الخميس."
+    "en": "Let me read it back: a seven percent increase, a two-year contract with a guaranteed minimum order, and payment within ten days, all subject to my director's approval on Thursday.",
+    "ar": "دعني ألخّص الاتفاق. زيادة سبعة بالمئة، وعقد لسنتين بحد أدنى مضمون للطلبات، وسداد خلال عشرة أيام، رهنًا بموافقة مديري يوم الخميس."
    }
   ],
   "situation": "مورّد مهم يريد رفع سعره عشرين بالمئة، وأنت لا تستطيع أن تخسره ولا أن تقبل.",
-  "role": "You are a supplier. Your costs really went up by eight percent, but you ask for twenty. You value long contracts and early payment more than price. Reveal this only if asked what matters most.",
+  "role": "You are a supplier seeking a twenty percent increase. If asked, explain that costs rose eight percent and you need predictable orders. If the buyer guarantees a two-year minimum and payment within ten days, counter with seven percent. Otherwise negotiate and let the buyer summarize the actual terms.",
   "opening": {
    "en": "I'll be blunt. From January it's twenty percent more, or we part ways.",
    "ar": "سأكون صريحًا. من يناير زيادة عشرين بالمئة أو نفترق."

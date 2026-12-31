@@ -49,7 +49,7 @@
     "ar": "لنفعل ذلك حتى الحفل ثم نتكلم مجددًا. ماركوس، سمعت أن هناك تذكرة مجانية."
    }
   ],
-  "situation": "جارة تعزف التشيلو مساءً، وجار يعمل من الفجر. طلبا منك أن تحكم بينهما.",
+  "situation": "لينا تعمل طوال النهار وتعزف التشيلو في المساء استعدادًا لحفل في مايو. وماركوس يستيقظ في الرابعة والنصف فجرًا ولا ينام من الصوت. طلبا منك أن تحكم بينهما.",
   "role": "Play both neighbors in turn: Lena, who plays the cello and has a concert in May; and Marcus, who starts work at five in the morning. Each says that the other is selfish.",
   "opening": {
    "en": "Marcus: She plays until eleven at night. Tell her!",

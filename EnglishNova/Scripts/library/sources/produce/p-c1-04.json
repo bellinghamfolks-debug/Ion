@@ -6,7 +6,7 @@
   "produce": [
    {
     "kind": "re",
-    "ask": "ابدأها بـ Only then",
+    "ask": "اجعل الخبر الثاني يبدأ بـ Only then",
     "given": "He read the last line, and at that moment he understood.",
     "answers": [
      "Only then did he understand.",
@@ -35,13 +35,13 @@
    },
    {
     "kind": "re",
-    "ask": "استبدل العبارة بكلمة واحدة",
+    "ask": "استبدل ما بعد speaks بكلمة واحدة",
     "given": "He speaks in a way that is hard to understand.",
     "answers": [
      "He speaks unclearly.",
-     "He mumbles.",
-     "He is unclear.",
-     "He speaks incoherently."
+     "He speaks indistinctly.",
+     "He speaks unintelligibly.",
+     "He speaks incomprehensibly."
     ],
     "why": "كلمة بدل جملة."
    },
@@ -71,7 +71,8 @@
     "ask": "انفِ المبالغة بـ by no means",
     "given": "The problem is not solved at all.",
     "answers": [
-     "The problem is by no means solved."
+     "The problem is by no means solved.",
+     "By no means is the problem solved."
     ],
     "why": "أقوى من not في الرسمي."
    },
@@ -156,7 +157,7 @@
     "given": "Living in a city is more tiring than a village.",
     "answers": [
      "Living in a city is more tiring than living in a village.",
-     "Living in a city is more tiring than living in one village."
+     "It's more tiring to live in a city than to live in a village."
     ],
     "why": "نقارن عيشًا بعيش."
    },
@@ -165,7 +166,8 @@
     "ask": "حوّلها إلى المبني للمجهول بفعلين",
     "given": "People say he was offered a bribe.",
     "answers": [
-     "He is said to have been offered a bribe."
+     "He is said to have been offered a bribe.",
+     "It is said that he was offered a bribe."
     ],
     "why": "العرض سبق الكلام، فنستعمل to have been."
    },
@@ -176,7 +178,6 @@
     "answers": [
      "She was asked to apologize, but she refused to do so.",
      "She was asked to apologize but refused to do so.",
-     "She was asked to apologize, but she refused to.",
      "She was asked to apologize, but refused to do so."
     ],
     "why": "do so تنوب عن الفعل."
@@ -187,7 +188,8 @@
     "given": "",
     "answers": [
      "However hard he tries, he can't remember names.",
-     "However hard he tries, he cannot remember names."
+     "However hard he tries, he cannot remember names.",
+     "However hard he tries, he can't remember the names."
     ],
     "why": "مهما حاول."
    },
@@ -212,7 +214,8 @@
      "They argued for four hours, and nobody drank any water. They finally agreed.",
      "They argued for four hours. Nobody drank any water. They finally agreed.",
      "They argued for four hours. Nobody drank any water. Finally, they agreed.",
-     "They argued for four hours. Nobody drank any water. Then they agreed."
+     "They argued for four hours. Nobody drank any water. Then they agreed.",
+     "They argued for four hours without drinking any water. Finally, they agreed."
     ],
     "why": "قصر الجملة الأخيرة يعطيها ثقلًا."
    }

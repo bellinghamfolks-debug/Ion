@@ -4,7 +4,7 @@
   "title": "Have to, must, should",
   "titleAr": "يجب وينبغي",
   "explain": [
-   "have to واجب من الخارج كقانون أو عمل، وmust أقوى وتأتي في اللافتات والقواعد، وshould نصيحة لا واجب.",
+   "يفيد كل من have to وmust الإلزام. يشيع have to في المحادثة لوصف ما تفرضه الظروف، وتشيع must في القواعد والتعليمات. أما should فللنصيحة هنا.",
    "الفرق المهم في النفي: mustn't تعني ممنوع، أما don't have to فتعني لا داعي، والخيار لك."
   ],
   "forms": [
@@ -188,7 +188,9 @@
     "answers": [
      "You shouldn't drive when you're tired.",
      "You shouldn't drive when you are tired.",
-     "You should not drive when you're tired."
+     "You should not drive when you're tired.",
+     "You shouldn't drive while you're tired.",
+     "You shouldn't drive if you're tired."
     ],
     "why": "نصيحة بعدم الفعل."
    },
@@ -220,7 +222,9 @@
     "given": "",
     "answers": [
      "You don't have to wait for me.",
-     "You don't need to wait for me."
+     "You don't need to wait for me.",
+     "There's no need to wait for me.",
+     "You needn't wait for me."
     ],
     "why": "لا داعي."
    },

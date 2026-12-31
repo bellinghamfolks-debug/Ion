@@ -43,7 +43,7 @@
     "ar": "لنبدأ من جديد."
    },
    {
-    "en": "Be careful, the floor is wet.",
+    "en": "Be careful. The floor is wet.",
     "ar": "انتبه، الأرض مبللة."
    },
    {
@@ -193,7 +193,9 @@
     "given": "",
     "answers": [
      "Don't forget your phone!",
-     "Don't forget your phone."
+     "Don't forget your phone.",
+     "Don't leave your phone behind!",
+     "Remember your phone!"
     ],
     "why": "نهي للتنبيه."
    }

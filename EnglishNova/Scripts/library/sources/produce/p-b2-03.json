@@ -70,7 +70,9 @@
      "I understand that you're angry.",
      "I understand that you are angry.",
      "I understand that you're angry, and you have a reason.",
-     "I understand that you're upset."
+     "I understand that you're upset.",
+     "I understand that you have every reason to be angry.",
+     "I understand that you're angry for a reason."
     ],
     "why": "اعتراف قبل الشرح."
    },
@@ -114,7 +116,8 @@
     "ask": "ترجم: ما الذي كان يمكنني أن أفعله بشكل مختلف؟",
     "given": "",
     "answers": [
-     "What could I have done differently?"
+     "What could I have done differently?",
+     "What could I have done in a different way?"
     ],
     "why": "could have مع التصريف الثالث."
    },

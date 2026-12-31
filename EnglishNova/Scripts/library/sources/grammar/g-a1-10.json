@@ -5,7 +5,7 @@
   "titleAr": "أستطيع ولا أستطيع",
   "explain": [
    "بعد can يأتي الفعل كما هو، بلا to وبلا s، ومع كل الأشخاص: She can swim.",
-   "نستعملها للقدرة وللطلب وللإذن. عند السمع انتبه: can تُنطق خفيفة وسريعة، أما can't فتُنطق كاملة وواضحة."
+   "نستعملها للقدرة وللطلب وللإذن. غالبًا ما تضعف can قبل الفعل، وقد تُنبر للتأكيد. انتبه لنبر can't وسياق النفي، فقد لا تسمع التاء الأخيرة بوضوح."
   ],
   "forms": [
    {
@@ -118,7 +118,9 @@
      "Can you repeat that, please?",
      "Can you repeat that please?",
      "Can you please repeat that?",
-     "Can you say that again, please?"
+     "Can you say that again, please?",
+     "Could you repeat that, please?",
+     "Could you please repeat that?"
     ],
     "why": "جملة مفيدة في كل محادثة."
    },
@@ -159,7 +161,10 @@
      "Can I have a glass of water?",
      "Can I get a glass of water, please?",
      "Can I have some water, please?",
-     "Can I have water, please?"
+     "Can I have water, please?",
+     "Can I get a glass of water?",
+     "Can I have a cup of water, please?",
+     "Can I get a cup of water, please?"
     ],
     "why": "طلب مهذب."
    },
@@ -199,7 +204,9 @@
     "answers": [
      "Can I open the window?",
      "Can I open the window, please?",
-     "Can I please open the window?"
+     "Can I please open the window?",
+     "May I open the window?",
+     "Could I open the window?"
     ],
     "why": "استئذان."
    }
@@ -234,7 +241,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمتين",
+    "ask": "أكمل بكلمتين: can ثم I أو we أو you",
     "given": "Where ____ buy a ticket?",
     "answers": [
      "can I",

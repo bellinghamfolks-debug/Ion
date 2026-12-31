@@ -48,11 +48,11 @@
    {
     "q": "According to the writer, why do people open up to strangers?",
     "choices": [
-     "A stranger doesn't expect anything",
-     "Strangers usually give better advice",
-     "Friends don't listen"
+     "A stranger has no fixed idea of who you are",
+     "A stranger usually gives you better advice",
+     "Your friends don't have time to listen"
     ],
-    "answer": "A stranger doesn't expect anything",
+    "answer": "A stranger has no fixed idea of who you are",
     "why": "لا صورة قديمة نحميها.",
     "kind": "infer"
    },

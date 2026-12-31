@@ -9,13 +9,13 @@ O: راجع: حرف كبير في البداية ونقطة في النهاية
 *I work as|أعمل كـ
 G: My name is Huda. I am from Yemen, but I live in Jeddah. I work as a nurse. I like my job.
 B: my name huda, I from yemen and I live in jeddah and nurse I like
-D: كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork. في الضعيف «my name huda» بلا فعل.
+D: كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork وlike. في الضعيف «my name huda» بلا فعل.
 D: أسماء الأشخاص والبلدان والمدن تبدأ بحرف كبير: Huda, Yemen, Jeddah.
 D: النقطة تفصل بين الأفكار. النموذج الضعيف سلسلة واحدة طويلة.
 >fix|صحح الجملة|I from Egypt.|I am from Egypt. / I'm from Egypt.|لا جملة بلا فعل.
 >pt|أصلح الحروف الكبيرة|my name is omar.|My name is Omar.|أول الجملة واسم الشخص.
 >tr|ترجم: أعمل معلمًا.||I work as a teacher. / I am a teacher. / I'm a teacher.|المهنة المفردة تحتاج إلى a.
->pt|ضع النقطة والحرف الكبير|I live in Oman I am a student|I live in Oman. I am a student.|فكرتان في جملتين.
+>pt|ضع نقطة بعد كل جملة|I live in Oman I am a student|I live in Oman. I am a student.|فكرتان في جملتين.
 >re|اجمعهما بـ but|I am from Syria. I live in Germany.|I am from Syria, but I live in Germany. / I am from Syria but I live in Germany. / I'm from Syria, but I live in Germany.|but تصل بين أمرين مختلفين.
 K: words 12-40|من 12 إلى 40 كلمة
 K: sentences 3|ثلاث جمل على الأقل، كل واحدة تنتهي بنقطة
@@ -43,7 +43,7 @@ D: الجيد يقول أين الطعام، فلا يحتاج سامي إلى �
 >tr|ترجم: من فضلك أغلق النوافذ.||Please close the windows. / Close the windows, please. / Please shut the windows.|الأمر بأصل الفعل.
 >re|اجعلها ألطف بـ Please|Call Dad.|Please call Dad. / Call Dad, please.|please في الأول أو الآخر.
 >fix|صحح الجملة|I'll be back in five o'clock.|I'll be back at five o'clock. / I'll be back at five.|at مع الساعة.
->tr|ترجم: المفتاح تحت الحصيرة.||The key is under the mat.|is بين المفتاح والمكان.
+>tr|ترجم: المفتاح تحت الحصيرة.||The key is under the mat. / The key is under the doormat.|is بين المفتاح والمكان.
 K: words 12-45|من 12 إلى 45 كلمة
 K: has please|فيها كلمة please
 K: has at|ذكرت وقت العودة أو المكان بـ at
@@ -144,7 +144,7 @@ D: السؤال في الآخر يترك القرار للطرف الآخر، و
 K: words 15-50|من 15 إلى 50 كلمة
 K: has sorry|فيها اعتذار
 K: has can we / could we / how about|فيها اقتراح
-K: has tomorrow / on sunday / on monday / on tuesday / on wednesday / on thursday / on friday / on saturday / next|حددت يومًا بديلًا
+K: has tomorrow / on sunday / on monday / on tuesday / on wednesday / on thursday / on friday / on saturday / next|اقترحت موعدًا بديلًا محددًا، ولو في اليوم نفسه
 K: self|سألته إن كان الوقت يناسبه
 @w-a1-07|A1|My weekend|عطلتي الأسبوعية|تكتب عن حدث مضى بالأفعال الماضية
 T: اكتب ماذا فعلت في عطلة نهاية الأسبوع الماضية.
@@ -160,7 +160,7 @@ B: Last weekend I go to farm with cousins. We pick orange and play and eat. It i
 D: الحدث مضى، فالأفعال went وpicked وate، لا go وpick وeat.
 D: جمع oranges وفاعل محدد My aunt cooked يجعلان المشهد واضحًا.
 D: الخاتمة «nobody wanted to go home» تقول إنه كان يومًا سعيدًا دون كلمة nice.
->fill|أكمل بصيغة see|We ____ a fox near the river.|saw|saw ماضي see.
+>fill|أكمل بماضي see|We ____ a fox near the river.|saw|saw ماضي see.
 >re|انقلها إلى الماضي|I eat with my friends and we play cards.|I ate with my friends and we played cards. / I ate with my friends, and we played cards.|الفعلان معًا.
 >fix|صحح الجملة|Last Friday I go to the beach.|Last Friday I went to the beach. / Last Friday, I went to the beach.|وقت مضى.
 >tr|ترجم: كان الجو حارًا.||It was hot.|was مع الطقس.
@@ -179,16 +179,16 @@ O: شكر في الآخر
 *Do you have|هل عندكم
 *How long|كم من الوقت
 *Thank you|شكرًا
-G: Hello, I like the travel bag on your website. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer
+G: Hello, I like the travel bag on your website, item 42. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer
 B: hello i want bag black how much days please fast
-D: يعرف المتجر أي حقيبة: the travel bag on your website.
+D: يعرف المتجر أي حقيبة تقصد لأنك ذكرت رقمها، item 42.
 D: سؤالان كاملان بعلامتي استفهام أسهل في الرد من كلمات متتابعة.
 D: كلمة fast وحدها تبدو أمرًا، أما Thank you فتكفي.
 >re|رتب الكلمات سؤالًا|you / have / it / in / do / blue|Do you have it in blue?|do ثم الفاعل.
 >fix|صحح السؤال|How much days does it take?|How many days does it take?|الأيام تُعدّ.
 >tr|ترجم: هل عندكم مقاس أكبر؟||Do you have a bigger size? / Do you have a larger size? / Do you have this in a bigger size?|اسم مفرد مع a.
 >fill|أكمل بكلمة واحدة|How ____ does the shirt cost?|much|السعر.
->pt|أصلح الحروف الكبيرة والعلامات|hello do you ship to qatar|Hello, do you ship to Qatar?|اسم البلد بحرف كبير.
+>pt|أصلح الحروف الكبيرة والعلامات|hello do you ship to qatar|Hello, do you ship to Qatar? / Hello! Do you ship to Qatar? / Hello. Do you ship to Qatar?|اسم البلد بحرف كبير.
 K: words 15-50|من 15 إلى 50 كلمة
 K: has do you / does / how long / can you|فيها سؤال كامل
 K: has thank you / thanks|ختمت بالشكر
@@ -208,11 +208,11 @@ B: I like kabsa. It is good food. Kabsa is very very good. I eat kabsa. Everybod
 D: من لا يعرف الكبسة عرف من الجملة الثانية ما هي.
 D: السبب في النموذج الجيد عن الناس لا عن الطعم وحده، ولذلك لا يُنسى.
 D: النموذج الضعيف يعيد كلمة kabsa وgood ولا يضيف معلومة.
->fill|أكمل بكلمة واحدة|I don't eat fish ____ I don't like the smell.|because|سبب.
+>fill|أكمل بكلمة واحدة|I don't eat fish ____ I don't like the smell.|because / since / as|سبب.
 >pt|أضف الفواصل|I need eggs milk and bread.|I need eggs, milk, and bread. / I need eggs, milk and bread.|فاصلة بين عناصر القائمة.
 >fix|صحح الجملة|Everybody like my mother's soup.|Everybody likes my mother's soup.|everybody مفرد.
 >tr|ترجم: نأكلها في رمضان.||We eat it in Ramadan. / We eat it during Ramadan.|in مع الشهر.
->re|اجمعهما بـ because|I drink tea at night. It helps me relax.|I drink tea at night because it helps me relax.|سبب.
+>re|اجمعهما بـ because|I drink tea at night. It helps me relax.|I drink tea at night because it helps me relax. / Because it helps me relax, I drink tea at night.|سبب.
 K: words 25-75|من 25 إلى 75 كلمة
 K: has because|ذكرت سببًا بـ because
 K: none very very / good|لم تكتب good أو very very

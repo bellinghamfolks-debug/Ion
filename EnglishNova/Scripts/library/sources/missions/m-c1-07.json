@@ -37,19 +37,19 @@
     "ar": "كنت، إن أردت التخفيف، بعيدًا عن الشجاعة. غنيت. غنيت كل ما أعرفه ثم غنيت دليل السيارة."
    },
    {
-    "en": "For the report, then. At approximately ten past eleven the engine stopped without warning.",
-    "ar": "وللتقرير إذن: في نحو الحادية عشرة وعشر دقائق توقف المحرك دون إنذار."
+    "en": "For the report, then. At approximately ten past eleven the engine stopped after making an unusual noise.",
+    "ar": "وللتقرير إذن: في نحو الحادية عشرة وعشر دقائق توقف المحرك بعد أن أصدر صوتًا غير معتاد."
    },
    {
-    "en": "I was forty kilometers south of the last gas station, traveling at ninety.",
-    "ar": "كنت على بعد أربعين كيلومترًا جنوب آخر محطة وقود، وأسير بسرعة تسعين."
+    "en": "I was forty kilometers south of the last gas station, traveling at ninety kilometers an hour.",
+    "ar": "كنت على بعد أربعين كيلومترًا جنوب آخر محطة وقود، وأسير بسرعة تسعين كيلومترًا في الساعة."
    },
    {
     "en": "To the best of my knowledge, the temperature light had not come on. I waited in the vehicle until a truck arrived at two.",
     "ar": "على حد علمي لم يضئ مؤشر الحرارة. انتظرت في السيارة حتى وصلت شاحنة في الثانية."
    }
   ],
-  "situation": "تعطلت بك السيارة في الصحراء ليلًا. احكِها أولًا لصديق ثم لمحقق شركة التأمين.",
+  "situation": "كنت تقود ليلًا بسرعة 90 كيلومترًا في الساعة، على بعد 40 كيلومترًا جنوب آخر محطة. سمعت صوتًا غريبًا قبل أن يتوقف المحرك الساعة 11:10 ليلًا. لم تلاحظ ضوء تحذير، ولم تتوفر شبكة. انتظرت شاحنة حتى الثانية فجرًا. احكِ الوقائع لصديق ثم لمحقق التأمين.",
   "role": "First be a friend who wants drama and says \"No way!\" Then change into an insurance officer who wants only facts, times, and distances. Announce the change.",
   "opening": {
    "en": "You were stuck where? Tell me everything!",

@@ -5,7 +5,7 @@
   "titleAr": "المضارع التام: تجارب الحياة",
   "explain": [
    "حين تتكلم عن تجربة حدثت في وقت ما من حياتك ولا يهم متى، استعمل have أو has مع التصريف الثالث: I've visited Japan.",
-   "إذا ذكرت الوقت أو سألت عنه انتقل إلى الماضي البسيط: I visited Japan in 2018. ولذلك تبدأ المحادثة كثيرًا بـ Have you ever ثم تكمل بالماضي."
+   "إذا حددت وقتًا ماضيًا منتهيًا أو سألت متى وقعت التجربة فاستعمل الماضي البسيط: I visited Japan in 2018. ولذلك تبدأ المحادثة كثيرًا بـ Have you ever ثم تكمل بالماضي."
   ],
   "forms": [
    {
@@ -150,7 +150,9 @@
      "We've been to Istanbul three times.",
      "We have been to Istanbul three times.",
      "We've visited Istanbul three times.",
-     "We have visited Istanbul three times."
+     "We have visited Istanbul three times.",
+     "We visited Istanbul three times.",
+     "We went to Istanbul three times."
     ],
     "why": "لم نذكر متى."
    },
@@ -161,7 +163,9 @@
     "answers": [
      "It's the best coffee I've ever drunk.",
      "It's the best coffee I have ever drunk.",
-     "It's the best coffee I've ever had."
+     "It's the best coffee I've ever had.",
+     "It's the best coffee I've ever tasted.",
+     "It's the best coffee I've had."
     ],
     "why": "تفضيل مع ever."
    },

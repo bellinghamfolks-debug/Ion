@@ -5,7 +5,7 @@
   "titleAr": "الماضي المستمر",
   "explain": [
    "الماضي المستمر يرسم الخلفية: ما كان يجري. والماضي البسيط يضع الحدث فوقها: I was cooking when the lights went out.",
-   "نربط بـ when قبل الحدث القصير، وبـ while قبل النشاط الطويل. وإذا وقع حدثان واحدًا بعد الآخر فكلاهما ماضٍ بسيط."
+   "يشيع when مع الحدث القصير وwhile مع النشاط المستمر، ويمكن استعمال when أيضًا مع نشاط مستمر. ويشيع الماضي البسيط لسرد أحداث متتابعة."
   ],
   "forms": [
    {
@@ -107,7 +107,8 @@
     "given": "I was waiting for the bus. I saw an accident.",
     "answers": [
      "I was waiting for the bus when I saw an accident.",
-     "When I was waiting for the bus, I saw an accident."
+     "When I was waiting for the bus, I saw an accident.",
+     "I saw an accident when I was waiting for the bus."
     ],
     "why": "when قبل الحدث القصير أو قبل الخلفية."
    },
@@ -117,7 +118,8 @@
     "given": "She was cutting onions. She cut her finger.",
     "answers": [
      "While she was cutting onions, she cut her finger.",
-     "While she was cutting onions she cut her finger."
+     "While she was cutting onions she cut her finger.",
+     "While cutting onions, she cut her finger."
     ],
     "why": "while قبل النشاط الطويل."
    },
@@ -195,7 +197,9 @@
     "answers": [
      "It was raining, so we took a taxi.",
      "It was raining so we took a taxi.",
-     "It was raining, so we took a cab."
+     "It was raining, so we took a cab.",
+     "It was raining, so we got a taxi.",
+     "Since it was raining, we took a taxi."
     ],
     "why": "خلفية ثم حدث."
    }
@@ -213,7 +217,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة study",
+    "ask": "أكمل بالماضي المستمر من study",
     "given": "She met her husband while she ____ in Jordan.",
     "answers": [
      "was studying"
@@ -235,7 +239,9 @@
     "given": "",
     "answers": [
      "The children were playing while we were cooking.",
-     "The kids were playing while we were cooking."
+     "The kids were playing while we were cooking.",
+     "While we were cooking, the children were playing.",
+     "While we were cooking, the kids were playing."
     ],
     "why": "نشاطان متزامنان."
    }

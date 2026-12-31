@@ -162,7 +162,7 @@
    },
    {
     "kind": "re",
-    "ask": "اجمعهما بـ so … that",
+    "ask": "اجمعهما بـ so … that، ويجوز حذف that",
     "given": "The walls are thin. I can hear him sneeze.",
     "answers": [
      "The walls are so thin that I can hear him sneeze.",

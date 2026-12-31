@@ -6,8 +6,8 @@
    {
     "speaker": "P",
     "voice": "uk-female",
-    "text": "Mr. Nolan? This is for your cough, and this one is for the fever.",
-    "ar": "السيد نولان؟ هذا للسعال، وهذا للحمى."
+    "text": "Mr. Nolan? The syrup is for your cough, and the tablets are for your fever.",
+    "ar": "السيد نولان؟ هذا الشراب للسعال وهذه الأقراص للحمّى."
    },
    {
     "speaker": "C",
@@ -36,8 +36,8 @@
    {
     "speaker": "P",
     "voice": "uk-female",
-    "text": "No problem. I'll put a rubber band on the syrup, and nothing on the tablets.",
-    "ar": "لا مشكلة. سأضع رباطًا مطاطيًا على الشراب، ولا شيء على الأقراص."
+    "text": "No problem. I'll read the directions aloud and send you a text copy. I'll also put a rubber band around the syrup bottle.",
+    "ar": "لا مشكلة. سأقرأ التعليمات بصوت عالٍ وأرسل لك نسخة نصية، وسأضع أيضًا رباطًا مطاطيًا حول زجاجة الشراب."
    },
    {
     "speaker": "C",

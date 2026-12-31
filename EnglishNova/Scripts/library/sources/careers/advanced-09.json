@@ -84,14 +84,14 @@
    {
     "speaker": "Amira",
     "voice": "us-female",
-    "text": "Any branch, with identification, up to three hundred. Put that at the top. It's the only thing they can use.",
-    "ar": "أي فرع مع إثبات هوية، حتى ثلاثمئة. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم."
+    "text": "Any branch, with identification, up to three hundred dollars. Put that at the top. It's the only thing they can use.",
+    "ar": "أي فرع مع إثبات هوية، حتى ثلاثمئة دولار. ضع ذلك في الأعلى، فهو الشيء الوحيد الذي يفيدهم."
    },
    {
     "speaker": "Jonas",
     "voice": "uk-male",
     "text": "And make sure it isn't just a picture of text, or half of them won't be able to read it.",
-    "ar": "وتأكدي من أنه ليس مجرد صورة لنص، وإلا فلن يستطيع كثيرون قراءته."
+    "ar": "وتأكدي من إتاحته نصًا مقروءًا، فلو كان مجرد صورة لنص فلن يتمكن نصفهم من قراءته."
    }
   ],
   "quiz": [
@@ -205,7 +205,7 @@
     "ar": "أموالكم آمنة."
    }
   ],
-  "roleplay": "Your company's service has failed and customers are calling in anger; the tutor plays a nervous colleague who wants to hide behind vague words, and then a customer."
+  "roleplay": "Since 7 a.m., 9,000 customers have been unable to log in. Funds are confirmed safe. The cause is unknown. Branches can provide up to $300 with ID. The next update is at 10 a.m. The tutor starts as a colleague who wants to downplay the outage, then announces a switch to a customer. Give a clear spoken update and a readable text version."
  },
  "log": []
 }

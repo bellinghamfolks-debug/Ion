@@ -10,7 +10,8 @@
     "given": "After the climb we were very tired.",
     "answers": [
      "After the climb we were exhausted.",
-     "After the climb, we were exhausted."
+     "After the climb, we were exhausted.",
+     "After the climb we were drained."
     ],
     "why": "كلمة قوية بدل very."
    },
@@ -20,7 +21,9 @@
     "given": "My father was very angry.",
     "answers": [
      "My father was furious.",
-     "My father was livid."
+     "My father was livid.",
+     "My father was enraged.",
+     "My father was infuriated."
     ],
     "why": "furious شديد الغضب."
    },

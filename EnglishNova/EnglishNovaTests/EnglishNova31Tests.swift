@@ -270,4 +270,22 @@ final class EnglishNova31Tests: XCTestCase {
             XCTAssertTrue(text.contains(lesson.title), lesson.id)
         }
     }
+
+    func testGapsAreSaidAndNumbered() {
+        XCTAssertFalse("The door ____ locked.".spokenGaps.contains("____"))
+        XCTAssertFalse("The door ____ locked.".spokenGaps.contains("1"))
+        let two = "I ____ never ____ coffee.".spokenGaps
+        XCTAssertTrue(two.contains("1") && two.contains("2") && !two.contains("____"), two)
+    }
+
+    /// The learner is told what to write: a task that asks for a number of words has answers of that length.
+    func testAnswersKeepTheLengthTheTaskAsksFor() async {
+        let store = LibraryStore.shared
+        let grammar = await store.grammar(), sets = await store.produceSets()
+        for task in grammar.flatMap({ $0.produce + $0.later }) + sets.flatMap(\.produce) where task.kind == .fill {
+            for (words, count) in [("بكلمة واحدة", 1), ("الكلمتين الناقصتين", 2)] where task.ask.contains(words) {
+                for answer in task.answers { XCTAssertEqual(answer.split(separator: " ").count, count, "\(task.ask): \(answer)") }
+            }
+        }
+    }
 }

@@ -5,7 +5,7 @@
   "titleAr": "المبني للمجهول: الحاضر والماضي",
   "explain": [
    "نستعمل المبني للمجهول حين يهم ما حدث أكثر ممن فعله، أو حين لا نعرف الفاعل: My car was stolen.",
-   "الصيغة دائمًا be مع التصريف الثالث، والزمن كله في be. وإذا أردت ذكر الفاعل فضعه بعد by."
+   "الصيغة التي ندرسها هنا هي be مع التصريف الثالث، ونغيّر be بحسب الزمن. وإذا أردت ذكر الفاعل فضعه بعد by."
   ],
   "forms": [
    {
@@ -90,7 +90,7 @@
     "why": "جمع في الماضي."
    },
    {
-    "q": "Which sentence can't be passive?",
+    "q": "Which sentence cannot be rewritten in the passive?",
     "choices": [
      "He arrived late.",
      "They painted the door.",
@@ -106,7 +106,8 @@
     "ask": "حولها إلى المبني للمجهول",
     "given": "They built this bridge in 1965.",
     "answers": [
-     "This bridge was built in 1965."
+     "This bridge was built in 1965.",
+     "In 1965, this bridge was built."
     ],
     "why": "لا يهم من بناه."
    },
@@ -154,7 +155,8 @@
     "ask": "صحح الجملة",
     "given": "The rooms are clean every morning by two women.",
     "answers": [
-     "The rooms are cleaned every morning by two women."
+     "The rooms are cleaned every morning by two women.",
+     "The rooms are cleaned by two women every morning."
     ],
     "why": "التصريف الثالث cleaned، والفاعل بعد by."
    },
@@ -163,7 +165,8 @@
     "ask": "أكمل بصيغة tell",
     "given": "I ____ to wait here. Nobody has come.",
     "answers": [
-     "was told"
+     "was told",
+     "have been told"
     ],
     "why": "لا يهم من قال لي."
    },
@@ -185,7 +188,10 @@
      "The bill has been paid.",
      "It was paid.",
      "It's been paid.",
-     "The bill is paid."
+     "The bill is paid.",
+     "The bill has already been paid.",
+     "It's already been paid.",
+     "The check has been paid."
     ],
     "why": "المهم أنها دُفعت."
    },

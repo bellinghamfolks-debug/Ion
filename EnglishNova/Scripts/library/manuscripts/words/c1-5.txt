@@ -9,7 +9,7 @@ brush aside|verb|يتجاهله باستخفاف|brush aside criticism|يستخ�
 brush up on|verb|ينعش معرفته القديمة بـ|brush up on your French|ينعش فرنسيته|I need to brush up on my French before the trip.|عليّ أن أنعش فرنسيتي قبل الرحلة.
 buckle down|verb|يشمّر عن ساعديه|buckle down to work|يشمّر للعمل|With two weeks left, she finally buckled down.|شمّرت أخيرًا عن ساعديها قبل الموعد بأسبوعين.
 cash in on|verb|يستغل الفرصة ليربح|cash in on the trend|يربح من الموجة|Street sellers cashed in on the heat wave with paper fans.|ربح الباعة المتجولون من موجة الحر ببيع المراوح الورقية.
-cater to|verb|يلبي ذوق أو حاجة|cater to every guest|يلبي حاجة كل نزيل|This hotel caters to guests with guide dogs.|يلبي هذا الفندق حاجات النزلاء أصحاب كلاب الإرشاد.
+cater to|verb|يلبي احتياجات أو أذواقًا|cater to every guest|يلبي حاجة كل نزيل|This hotel caters to guests with guide dogs.|يلبي هذا الفندق حاجات النزلاء أصحاب كلاب الإرشاد.
 chip in|verb|يساهم بمبلغ صغير|everyone chipped in|ساهم الجميع|If everyone chips in five dollars, we can buy the bench.|إن ساهم كل واحد بخمسة دولارات أمكننا شراء المقعد.
 clamp down on|verb|يشدد الإجراءات ضد|clamp down on speeding|يشدد على السرعة|Police are clamping down on speeding near schools.|تشدد الشرطة إجراءاتها ضد السرعة قرب المدارس.
 come in for|verb|يتعرض لنقد|come in for criticism|يتعرض للنقد|The new timetable has come in for a lot of criticism.|تعرض الجدول الجديد لكثير من النقد.
@@ -48,9 +48,9 @@ let up|verb|يهدأ ولا يستمر بالشدة نفسها|the wind won't le
 level with|verb|يصارحه بالحقيقة|level with me|صارحني|Level with me, Doctor: how long will it take?|صارحني يا دكتور: كم سيستغرق ذلك؟
 make do with|verb|يكتفي بما هو متاح|make do with less|يكتفي بالأقل|We had no plates, so we made do with leaves.|لم تكن معنا أطباق فاكتفينا بأوراق الشجر.
 muddle through|verb|يتدبر أمره كيفما اتفق|somehow muddle through|يتدبر الأمر بطريقة ما|Neither of us could cook, but we muddled through.|لم يكن أي منا يجيد الطبخ، لكننا تدبرنا أمرنا.
-nod off|verb|يغلبه النعاس|nod off in class|يغلبه النعاس في الصف|Grandfather nods off as soon as the news begins.|يغلب النعاس جدي حالما تبدأ الأخبار.
+nod off|verb|يغفو دون قصد|nod off in class|يغفو في الصف|Grandfather nods off as soon as the news begins.|يغفو جدي ما إن تبدأ نشرة الأخبار.
 own up|verb|يعترف بفعلته|own up to it|يعترف بذلك|Nobody owned up, so we all washed the car.|لم يعترف أحد، فغسلنا السيارة جميعًا.
-pan out|verb|تؤول إليه الأمور|see how it pans out|نرى إلى أين يؤول الأمر|If the job doesn't pan out, I'll go back to teaching.|إن لم تنجح الوظيفة فسأعود إلى التدريس.
+pan out|verb|تسير الأمور على نحو ما، أو تنجح|see how it pans out|نرى إلى أين يؤول الأمر|If the job doesn't pan out, I'll go back to teaching.|إن لم تنجح الوظيفة فسأعود إلى التدريس.
 peter out|verb|يتلاشى تدريجيًا حتى ينتهي|the path peters out|يتلاشى الممر|After the bridge, the path peters out in long grass.|بعد الجسر يتلاشى الممر في العشب الطويل.
 phase in|verb|يُدخله على مراحل|phase in the changes|يُدخل التغييرات على مراحل|Electric buses will be phased in over three years.|ستدخل الحافلات الكهربائية الخدمة على مراحل خلال ثلاث سنوات.
 pin down|verb|يحمله على تحديد موقفه|pin him down to a date|يحمله على تحديد موعد|It's impossible to pin him down to a date.|من المستحيل حمله على تحديد موعد.
@@ -72,7 +72,7 @@ squeeze in|verb|يجد له مكانًا أو وقتًا ضيقًا|squeeze in a
 stand in for|verb|يحل محله مؤقتًا|stand in for a colleague|يحل محل زميل|I'm standing in for Laila while she's on leave.|أحل محل ليلى أثناء إجازتها.
 stave off|verb|يؤخر وقوع أمر سيئ|stave off hunger|يدفع الجوع مؤقتًا|A handful of nuts will stave off hunger until dinner.|تدفع حفنة مكسرات الجوع حتى العشاء.
 steer clear of|verb|يبتعد عن|steer clear of trouble|يبتعد عن المتاعب|Steer clear of politics at dinner, and we'll be fine.|ابتعد عن السياسة على العشاء وسنكون بخير.
-stick up for|verb|يدافع عن صديقه|stick up for his sister|يدافع عن أخته|He was the only one who stuck up for me.|كان الوحيد الذي دافع عني.
+stick up for|verb|يدافع عن شخص أو عن نفسه|stick up for his sister|يدافع عن أخته|He was the only one who stuck up for me.|كان الوحيد الذي دافع عني.
 strike up|verb|يبدأ حديثًا أو صداقة|strike up a conversation|يبدأ حديثًا|She can strike up a conversation with a lamppost.|تستطيع أن تبدأ حديثًا مع عمود إنارة.
 tail off|verb|يخفت شيئًا فشيئًا|his voice tailed off|خفت صوته|His voice tailed off when he saw our faces.|خفت صوته حين رأى وجوهنا.
 take stock|verb|يقيّم وضعه|take stock of the situation|يقيّم الوضع|Before we go on, let's pause and take stock.|قبل أن نواصل لنتوقف ونقيّم الوضع.
@@ -120,10 +120,10 @@ bite off more than you can chew|phrase|يتحمل فوق طاقته|don't bite o
 blow hot and cold|phrase|يتقلب في موقفه|blow hot and cold about|يتقلب في موقفه من|She keeps blowing hot and cold about the wedding.|تتقلب باستمرار في موقفها من الزفاف.
 toot your own horn|phrase|يمدح نفسه|don't be shy, toot your own horn|لا تخجل وامدح نفسك|Nobody else will do it, so toot your own horn for once.|لن يفعل ذلك غيرك، فامدح نفسك ولو مرة.
 burn your bridges|phrase|يقطع طريق العودة|don't burn your bridges|لا تقطع طريق العودة|Leave politely; there's no need to burn your bridges.|غادر بلطف، فلا داعي لأن تقطع طريق العودة.
-by a long shot|phrase|ولا بأي حال|not by a long shot|ليس بأي حال|The project isn't finished, not by a long shot.|المشروع لم ينته، ولا بأي حال.
+by a long shot|phrase|بفارق كبير|not by a long shot|بعيد كل البعد عن ذلك|The project isn't finished, not by a long shot.|المشروع لم ينتهِ، بل ما زال بعيدًا جدًا عن الاكتمال.
 by and large|phrase|على وجه العموم|by and large, I agree|أوافق على وجه العموم|By and large, people return the umbrellas they borrow.|على وجه العموم يعيد الناس المظلات التي يستعيرونها.
 by the same token|phrase|وبالمنطق نفسه|and by the same token|وبالمنطق نفسه|Children need rules; by the same token, they need reasons.|يحتاج الأطفال إلى قواعد، وبالمنطق نفسه يحتاجون إلى أسباب.
 by virtue of|phrase|بفضل وبحكم|by virtue of his age|بحكم سنه|By virtue of her position, she sees every complaint first.|بحكم منصبها ترى كل شكوى أولًا.
-by word of honor|phrase|بكلمة شرف|bound by word of honor|ملتزم بكلمة شرف|Nothing was signed; they were bound by word of honor.|لم يوقَّع شيء، كانوا ملتزمين بكلمة شرف.
+word of honor|phrase|كلمة شرف|give your word of honor|تعطي كلمة شرف|Nothing was signed. They had given each other their word of honor.|لم يوقّعوا شيئًا. أعطى كلٌّ منهم الآخر كلمة شرف.
 call the shots|phrase|يكون صاحب القرار|who calls the shots|من صاحب القرار|He has the title, but his assistant calls the shots.|له اللقب، لكن مساعدته هي صاحبة القرار.
 caught red-handed|phrase|ضُبط متلبسًا|be caught red-handed|يُضبط متلبسًا|I was caught red-handed with the last slice of cake.|ضُبطت متلبسًا بآخر قطعة من الكعكة.

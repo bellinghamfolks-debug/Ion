@@ -5,7 +5,7 @@
   "titleAr": "التقديم للتوكيد",
   "explain": [
    "إذا بدأت الجملة بعبارة فيها معنى النفي أو الندرة مثل never وrarely وnot only وunder no circumstances، انقلب ترتيبها كأنها سؤال: Never have I seen such a crowd.",
-   "هذا أسلوب خطابي ومكتوب، يعطي الجملة ثقلًا. مرة واحدة في النص تكفي. لا ينقلب الترتيب إذا جاءت العبارة في وسط الجملة."
+   "هذا أسلوب خطابي ومكتوب، يعطي الجملة ثقلًا. استعمله حين يخدم التوكيد، وتجنب تكراره بلا غرض. لا ينقلب الترتيب إذا جاءت العبارة في وسط الجملة."
   ],
   "forms": [
    {
@@ -152,7 +152,7 @@
    },
    {
     "kind": "fix",
-    "ask": "صحح الجملة",
+    "ask": "صحح الجملة وأبقِ Rarely في أولها",
     "given": "Rarely the committee agrees on anything.",
     "answers": [
      "Rarely does the committee agree on anything."
@@ -174,7 +174,8 @@
     "ask": "أعد كتابتها بأسلوب عادي وابدأ بـ I had",
     "given": "Seldom had I met anyone so patient.",
     "answers": [
-     "I had seldom met anyone so patient."
+     "I had seldom met anyone so patient.",
+     "I had rarely met anyone so patient."
     ],
     "why": "ترجع العبارة إلى وسط الجملة."
    },

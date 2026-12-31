@@ -80,7 +80,9 @@
     "ask": "ترجم: يحكي قصة طبيب في قرية نائية.",
     "given": "",
     "answers": [
-     "It tells the story of a doctor in a remote village."
+     "It tells the story of a doctor in a remote village.",
+     "It tells the story of a doctor in an isolated village.",
+     "It's about a doctor in a remote village."
     ],
     "why": "المضارع في وصف القصص."
    },

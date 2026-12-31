@@ -49,7 +49,7 @@
     "ar": "النصف الآن والنصف في أكتوبر يناسبني، إن استطعنا أن نكتب ذلك."
    }
   ],
-  "situation": "صرت تقوم بعمل زميل رحل منذ ستة أشهر، وراتبك لم يتغير.",
+  "situation": "رحل زميلك بيتر قبل ستة أشهر، وصرت تقوم بعمله مع عملك. توليت أحد عشر من عملائه، وبقي معكم عشرة منهم. راتبك لم يتغير، وتريد زيادة 12 بالمئة.",
   "role": "You are a manager with a limited budget. You value the employee. First say that this is a bad time. You can offer half now and half in six months.",
   "opening": {
    "en": "You asked for twenty minutes. What's on your mind?",

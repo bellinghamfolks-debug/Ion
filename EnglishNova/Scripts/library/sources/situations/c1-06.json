@@ -100,13 +100,13 @@
     "why": "يراها لعبة ومساومة."
    },
    {
-    "q": "Why does the woman accept less than she could get?",
+    "q": "Why does the woman accept the current offer instead of waiting?",
     "choices": [
-     "Someone else needs the seat more",
+     "She thinks another passenger may need the seat more.",
      "She misunderstood the offer",
      "She is afraid of the hotel"
     ],
-    "answer": "Someone else needs the seat more",
+    "answer": "She thinks another passenger may need the seat more.",
     "why": "رأت امرأة تبكي."
    },
    {

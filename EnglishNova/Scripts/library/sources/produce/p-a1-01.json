@@ -9,7 +9,9 @@
     "ask": "ترجم: كوب شاي من فضلك.",
     "given": "",
     "answers": [
-     "A cup of tea, please."
+     "A cup of tea, please.",
+     "One cup of tea, please.",
+     "Can I have a cup of tea, please?"
     ],
     "why": "a cup of قبل المشروب."
    },
@@ -42,7 +44,9 @@
      "Can I have some water, please?",
      "Can I have some water?",
      "Can I have water, please?",
-     "Can I have a water, please?"
+     "Can I have a water, please?",
+     "Can I have water?",
+     "Can I have a glass of water, please?"
     ],
     "why": "طلب لا أمر."
    },
@@ -56,8 +60,8 @@
     "why": "sandwiches جمع."
    },
    {
-    "kind": "tr",
-    "ask": "ترجم: هل هذا المقعد فارغ؟",
+    "kind": "say",
+    "ask": "في القطار، اسأل قبل أن تجلس هل المقعد متاح",
     "given": "",
     "answers": [
      "Is this seat free?",
@@ -113,7 +117,8 @@
     "ask": "حولها إلى سؤال",
     "given": "You have fresh juice.",
     "answers": [
-     "Do you have fresh juice?"
+     "Do you have fresh juice?",
+     "Have you got fresh juice?"
     ],
     "why": "do في أول السؤال."
    },
@@ -153,7 +158,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بجمع glass",
     "given": "Two ____ of orange juice, please.",
     "answers": [
      "glasses"

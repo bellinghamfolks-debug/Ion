@@ -56,7 +56,7 @@ struct ProduceBlock: View {
         InfoCard(title: isRepeat ? LE("مرة ثانية", "Once more") : LfE("الجملة %@ من %@", "Sentence %@ of %@", "\(position + 1)", "\(tasks.count)"), systemImage: "square.and.pencil") {
             SpokenEnglish(task.ask).fontWeight(.semibold).accessibilityFocused($heading)
             if !task.given.isEmpty {
-                SpokenEnglish(task.given.replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) "))).font(.title3)
+                SpokenEnglish(task.given.spokenGaps).font(.title3)
             }
             TextField(task.kind == .fill ? LE("اكتب ما ينقص فقط", "Write only what is missing") : LE("اكتب الجملة بالإنجليزية", "Write the sentence in English"), text: $text, axis: .vertical)
                 .textFieldStyle(.roundedBorder)

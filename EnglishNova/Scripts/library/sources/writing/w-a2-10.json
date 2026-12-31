@@ -28,14 +28,14 @@
    }
   ],
   "good": [
-   "Is it better to study at home or in a café? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed is only two steps away, and so is the fridge. In my opinion, the best place is the library, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes."
+   "Is it better to study at home or in a library? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed and the fridge are only two steps away, while in a library nothing distracts you. In my opinion, the library is better for reading, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes."
   ],
   "weak": [
-   "I think home is better than café because café is bad and home is better. Many people think home is better. So home is better."
+   "I think home is better than library because library is bad and home is better. Many people think home is better. So home is better."
   ],
   "differences": [
    "الضعيف يكرر رأيه ثلاث مرات بلا سبب.",
-   "في الجيد لكل مكان ميزة وعيب ملموسان: قراءة بصوت عالٍ، والثلاجة القريبة.",
+   "في الجيد لكل مكان حجة ملموسة: القراءة بصوت عالٍ في البيت، ومن حولك يعملون في المكتبة.",
    "On the one hand تعد القارئ بـ On the other hand. لا تكتب الأولى وحدها."
   ],
   "produce": [
@@ -111,7 +111,7 @@
     "ar": "سبب الرأي"
    }
   ],
-  "task": "هل الأفضل أن تدرس في البيت أم في مقهى أو مكتبة؟ اذكر حجة لكل طرف ثم رأيك."
+  "task": "هل الأفضل أن تدرس في البيت أم في المكتبة؟ اذكر حجة لكل طرف ثم رأيك وسببه."
  },
  "log": []
 }

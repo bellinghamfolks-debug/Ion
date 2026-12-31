@@ -9,11 +9,11 @@ O: ماذا يترتب على رأيك
 *Admittedly|صحيح أن
 *What matters is|المهم هو
 G: The case for a four-day week is usually made in the name of happiness. I would rather make it in the name of honesty: many offices already do four days of work and spread it over five.
-G: It is often assumed that fewer hours mean less output. That is true of a bakery, where every hour produces bread. It is far less true of a design office, where the last meeting on Thursday exists mainly to plan the first meeting on Sunday. When time is short, people cancel what they never needed.
+G: It is often assumed that fewer hours mean less output. That may hold for a bakery, where an hour without the oven is an hour without bread. It is far less true of a design office, where the last meeting on Thursday exists mainly to plan the first meeting on Sunday. When time is short, people cancel what they never needed.
 G: Admittedly, nurses, drivers, and shop assistants cannot squeeze their work into four days, and a reform that rewards only those with desks would deepen an existing unfairness. For them, the same principle should mean more staff, not longer shifts.
 G: What matters is not the number four. It is the question that the number forces every manager to answer: which part of this week would nobody miss?
 B: Nowadays many people talk about working four days. This has advantages and disadvantages. On the one hand people can rest. On the other hand companies can lose money. In my opinion both sides are right and it depends on the situation of each person.
-D: «both sides are right» ليست أطروحة. لا أحد يمكنه أن يخالفها، فلا يبقى ما يُناقش.
+D: «both sides are right» ليست أطروحة. لا تقول ماذا يريد الكاتب ولا بأي شرط، فلا يبقى ما يُناقش.
 D: الجيد يضيّق الرأي: يصدق على المكتب ولا يصدق على المخبز.
 D: الاعتراض يغيّر الرأي قليلًا «more staff, not longer shifts»، وهذا دليل على جديته.
 D: الخاتمة سؤال جديد نشأ من المقال، لا تلخيص له.
@@ -28,7 +28,7 @@ K: none nowadays / advantages and disadvantages / it depends on / both sides|ل�
 K: paragraphs 3|ثلاث فقرات على الأقل
 K: self|يستطيع عاقل أن يخالف جملتي الأولى
 @w-b2-02|B2|A report with recommendations|تقرير بتوصيات|تكتب تقريرًا يُقرأ من عناوينه
-T: طلب منك مدير النادي تقريرًا عن سبب تراجع عدد الأعضاء. اكتبه بأقسام: الغرض، النتائج، التوصيات.
+T: طلب منك مدير النادي تقريرًا عن تراجع عدد الأعضاء منذ يناير. سألتم 120 عضوًا سابقًا: معظمهم اشتكى الزحام بين السادسة والثامنة مساءً، وانتظارًا يصل إلى عشرين دقيقة. وقلّة توقفوا بعد إصابة ولم يتصل بهم أحد. السعر لم يكن السبب الأهم. اكتب الأقسام: الغرض، النتائج، التوصيات.
 O: الغرض ومصدر المعلومات
 O: نتائج مرتبة من الأهم
 O: توصية مقابل كل نتيجة
@@ -69,7 +69,7 @@ O: تفسير بلغة حذرة
 *This may be due to|قد يعود ذلك إلى
 G: Overall, visits to the library rose sharply in the middle of the year and then returned almost to where they had started.
 G: Between January and March the figure remained stable at around 400 a month. By May it had more than doubled, to 900, and it stayed close to that level in July. In September, however, it fell by almost half, to 450.
-G: This may be due to the air-conditioned hall that opened in April, since the busiest months were also the hottest. If that is right, many of the new visitors came for the cool air rather than the books. A short survey next summer would show whether they borrowed anything while they were there.
+G: This may be due to the air-conditioned hall that opened in April, but the figures alone cannot prove it. Comparing the same months of last year would show whether summer is always busy, and a short survey could ask new visitors why they came.
 B: In January there were 400 visitors. In March there were 420 visitors. In May there were 900 visitors. In July there were 880 visitors. In September there were 450 visitors. The library is successful because of the hall.
 D: الضعيف يقرأ الجدول رقمًا رقمًا. القارئ يستطيع أن يفعل ذلك وحده.
 D: الجيد يجمع الأرقام في ثلاث حركات: ثبات، ارتفاع، هبوط.
@@ -125,7 +125,7 @@ O: خطوة صغيرة أولى
 G: Dear Mr. Rossi,
 G: Your staff know my name and how I take my coffee, which is why I walk past two other cafés to reach yours. As a regular customer, I would like to suggest a small change that could bring you more people like me.
 G: You may not be aware that your new menu is a photograph on a wall. My phone can read text aloud, but not that picture, so every week a waiter reads it to me while the line grows behind us. He is very kind about it. It still costs you three minutes at the busiest hour of the day.
-G: A menu on a plain web page would not only save that time, but also help tourists, who could translate it, and anyone who has forgotten their glasses. A simple first step would be to put today's menu online and print the address on the receipt.
+G: A menu on a plain web page would not only save that time, but also help tourists, who could translate it, and anyone who has forgotten their glasses. A simple first step would be to put today's menu on your website and share a short link with customers before they order.
 G: I'd be glad to test it for you, preferably with a cappuccino.
 G: Kind regards,
 G: Farida N.
@@ -165,7 +165,7 @@ D: recommend everyone to read ليست صحيحة. قل I recommend it to everyo
 >fix|صحح الجملة|I recommend everyone to read this book.|I recommend this book to everyone. / I recommend that everyone read this book. / I recommend this book to everybody. / I'd recommend this book to everyone.|recommend شيئًا لشخص.
 >re|حدد الحكم: الفصل الأخير طويل|The book has some problems.|The last chapter is too long. / The final chapter is too long.|نقد يمكن مناقشته.
 >re|ابدأها بـ What sets it apart is|Its humor makes it different.|What sets it apart is its humor.|إبراز الميزة.
->tr|ترجم: يحكي قصة طبيب في قرية نائية.||It tells the story of a doctor in a remote village.|المضارع في وصف القصص.
+>tr|ترجم: يحكي قصة طبيب في قرية نائية.||It tells the story of a doctor in a remote village. / It tells the story of a doctor in an isolated village. / It's about a doctor in a remote village.|المضارع في وصف القصص.
 >fill|أكمل بحرف الجر|This novel will appeal ____ anyone who loves the sea.|to|يأتي to بعد appeal.
 K: words 110-230|من 110 إلى 230 كلمة
 K: has tells the story / is about / follows / is set in|عن ماذا الكتاب
@@ -182,7 +182,7 @@ O: ماذا ستفعل به
 *Since then|منذ ذلك الحين
 *What I lack is|ما ينقصني هو
 *I intend to|أنوي أن
-G: It was a wrong bus that made me an engineer. I was fifteen, the stop announcements had failed, and I found myself on the far side of the city with no idea where I was. That night I started reading about how buses know where they are.
+G: It was the wrong bus that made me an engineer. I was fifteen, the stop announcements had failed, and I found myself on the far side of the city with no idea where I was. That night I started reading about how buses know where they are.
 G: Since then I have built three small devices that speak the name of the next stop. The first one was wrong half the time. The third has been used on two school buses for a year, and the drivers now complain when it is taken away for repair.
 G: What I lack is formal knowledge of radio systems, and I have reached the point where guessing is slow. Your program is the only one I found that puts students in a transport company for a full term.
 G: I intend to return to my city, which is replacing its buses in 2028, with something better than a third attempt.
@@ -277,7 +277,7 @@ D: جملة الرفض واحدة وواضحة، ولا يتبعها sorry خم�
 >re|اجعلها رفضًا واضحًا ومهذبًا، وابدأ بـ I'm not able to|Maybe I can't come, I'll see, I don't know.|I'm not able to come. / I'm not able to come, but thank you for asking. / I'm not able to come, but thank you.|وضوح مع لطف.
 >re|قدم بديلًا بـ What I can do is|I can't lend you the car. I can drive you there.|What I can do is drive you there.|إبراز البديل.
 >fix|صحح الجملة|I appreciate if you could reply soon.|I'd appreciate it if you could reply soon. / I would appreciate it if you could reply soon.|appreciate تحتاج إلى it قبل if.
->tr|ترجم: أقدّر صراحتك.||I appreciate your honesty.|افتتاح صادق.
+>tr|ترجم: أقدّر صراحتك.||I appreciate your honesty. / I appreciate your candor. / I appreciate your frankness.|افتتاح صادق.
 >say|طلب منك جارك مالًا ولا تستطيع. ارفض في جملة واحدة واعرض مساعدة أخرى||I can't lend you money, but I can help you find work. / I'm not able to lend you money, but I can help you in another way. / I can't lend you money, but I can help you with something else. / I can't lend you any money, but I can bring you food. / I'm sorry, I can't lend you money, but I can help in another way.|رفض وبديل.
 K: words 90-200|من 90 إلى 200 كلمة
 K: has i'm not able to / i can't / i cannot / i won't be able to|الرفض صريح
@@ -310,14 +310,14 @@ D: رسالة الزميل قصيرة ومباشرة، ولو كانت رسمي�
 >re|حولها إلى كلام لصديق|I would be grateful if you could contact me at your earliest convenience.|Call me when you can. / Can you call me soon? / Call me when you get a chance. / Can you call me when you can? / Can you call me when you get a chance? / Give me a call when you can.|المعنى نفسه بلا رسمية.
 >re|استبدل get بفعل رسمي|You will get a reply within two days.|You will receive a reply within two days.|receive بدل get.
 >fix|صحح خلط الطبقات|Dear Sir or Madam, I wanna ask about the course.|Dear Sir or Madam, I would like to ask about the course. / Dear Sir or Madam, I am writing to ask about the course. / Dear Sir or Madam, I'd like to ask about the course.|wanna للكلام فقط.
->fill|أكمل بكلمة واحدة|____ you require further details, please contact me.|Should|شرط رسمي بلا if.
+>fill|أكمل بكلمة واحدة غير If|____ you require further details, please contact me.|Should|شرط رسمي بلا if.
 K: words 90-210|من 90 إلى 210 كلمات
 K: has dear|الرسالة الرسمية بـ Dear
 K: has regret / unfortunately / apologize|الخبر السيئ بأسلوب رسمي
 K: has can you / could you / please|في كل رسالة طلب أو عرض
 K: none lol / stuff|لا خلط بين الطبقتين
 @w-b2-12|B2|Cutting a third|احذف الثلث|تختصر نصك دون أن يفقد معنى
-T: خذ نصًا كتبته في درس سابق، واحذف ثلث كلماته. احتفظ بكل معلومة.
+T: خذ نصًا كتبته من 75 إلى 225 كلمة، واحذف نحو ثلث كلماته. احتفظ بكل معلومة.
 O: احذف المقدمات والمكرر
 O: حوّل العبارة إلى كلمة
 O: أرجع الأسماء الثقيلة أفعالًا
@@ -332,8 +332,8 @@ B: I am writing this message in order to inform all of you about the fact that o
 D: due to the fact that = because. at the present time = now. small in size = small.
 D: The decision was made by us = We decided. الفعل أقصر وأوضح.
 D: «I am writing this message in order to inform» تُحذف كلها. القارئ يرى أنك تكتب.
-D: الضعيف ينفق أربعًا وستين كلمة على خبرين فقط: الانتقال ووقت القرار. الجيد يقولهما في سطرين ثم يضيف ما يحتاجه الموظف: الموعد والمواقف والتعبئة.
->re|اختصرها إلى خمس كلمات أو أقل|Due to the fact that it was raining, we left.|Because it was raining, we left. / We left because it was raining. / It was raining, so we left. / We left because of the rain.|because بدل due to the fact that.
+D: الضعيف ينفق أربعًا وستين كلمة على خبرين فقط: الانتقال ووقت القرار. الجيد يقولهما في أول جملتين، وما بعدهما معلومات جديدة يحتاجها الموظف.
+>re|اختصرها إلى ست كلمات أو أقل|Due to the fact that it was raining, we left.|Because it was raining, we left. / We left because it was raining. / It was raining, so we left. / We left because of the rain.|because بدل due to the fact that.
 >re|استبدل العبارة بفعل واحد|We carried out an inspection of the bridge.|We inspected the bridge.|الفعل بدل الاسم.
 >re|احذف المكرر|The round table is large in size and blue in color.|The round table is large and blue. / The round table is big and blue.|الحجم واللون مفهومان من الصفتين.
 >re|احذف ما لا يضيف شيئًا|It should be noted that the pool is closed.|The pool is closed.|ابدأ بالمعلومة.

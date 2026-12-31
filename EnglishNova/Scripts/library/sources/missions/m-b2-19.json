@@ -49,7 +49,7 @@
     "ar": "أميل إلى الثاني، لكنني سأطلب أن أقضي نصف يوم مع الفريق قبل أن أوقّع."
    }
   ],
-  "situation": "وصلك عرضا عمل: واحد براتب أعلى وبعيد، والآخر أقرب وأقل راتبًا.",
+  "situation": "وصلك عرضا عمل. الأول راتبه أعلى بالثلث، لكنه يبعد تسعين دقيقة، ولم يعجبك جو المقابلة. الثاني قريب من بيتك ومن راتبك الحالي، وخرجت من مقابلته سعيدًا.",
   "role": "You are an older friend who has changed jobs five times. Don't give advice at first. Ask \"And how did you feel when you left the building?\"",
   "opening": {
    "en": "Two offers? That's a nice problem. Which way are you leaning?",

@@ -103,7 +103,7 @@
   "produce": [
    {
     "kind": "re",
-    "ask": "انقلها بفعل offered",
+    "ask": "قال لك هذا الكلام. انقله بفعل offered",
     "given": "\"I'll carry your bags,\" he said.",
     "answers": [
      "He offered to carry my bags."
@@ -117,7 +117,8 @@
     "answers": [
      "She denied copying the answers.",
      "She denied having copied the answers.",
-     "She denied that she had copied the answers."
+     "She denied that she had copied the answers.",
+     "She denied that she copied the answers."
     ],
     "why": "deny مع ing."
    },
@@ -201,7 +202,7 @@
   "later": [
    {
     "kind": "re",
-    "ask": "انقلها بفعل admitted",
+    "ask": "قال لك هذا الكلام. انقله بفعل admitted",
     "given": "\"Yes, I broke your cup,\" he said.",
     "answers": [
      "He admitted breaking my cup.",
@@ -238,7 +239,8 @@
     "ask": "أكمل بصيغة invite",
     "given": "She apologized for not ____ us.",
     "answers": [
-     "inviting"
+     "inviting",
+     "having invited"
     ],
     "why": "not قبل ing."
    }

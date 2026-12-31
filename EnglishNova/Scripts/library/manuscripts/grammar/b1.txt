@@ -1,6 +1,6 @@
 @g-b1-01|B1|Have you ever…? Life experiences|المضارع التام: تجارب الحياة
 P: حين تتكلم عن تجربة حدثت في وقت ما من حياتك ولا يهم متى، استعمل have أو has مع التصريف الثالث: I've visited Japan.
-P: إذا ذكرت الوقت أو سألت عنه انتقل إلى الماضي البسيط: I visited Japan in 2018. ولذلك تبدأ المحادثة كثيرًا بـ Have you ever ثم تكمل بالماضي.
+P: إذا حددت وقتًا ماضيًا منتهيًا أو سألت متى وقعت التجربة فاستعمل الماضي البسيط: I visited Japan in 2018. ولذلك تبدأ المحادثة كثيرًا بـ Have you ever ثم تكمل بالماضي.
 F: have / has + التصريف الثالث|I've eaten, she's eaten
 F: Have you ever…?|هل سبق أن…؟
 F: I've never…|لم يسبق لي أن…
@@ -21,8 +21,8 @@ E: It's the strangest story I've ever heard. | إنها أغرب قصة سمعت
 >re|أعد كتابتها بـ never|This is my first flight.|I've never flown before. / I have never flown before. / I've never flown. / I've never been on a plane before.|كلمة never مع have.
 >fix|صحح الجملة|I have lost my keys yesterday.|I lost my keys yesterday.|كلمة yesterday وقت محدد.
 >fill|اكتب التصريف الثالث من break|He has ____ his arm twice.|broken|broke ثم broken.
->tr|ترجم: زرنا إسطنبول ثلاث مرات.||We've been to Istanbul three times. / We have been to Istanbul three times. / We've visited Istanbul three times. / We have visited Istanbul three times.|لم نذكر متى.
->re|أكملها بمعنى الجملة الأولى وابدأ بـ It's the best|I've never drunk better coffee.|It's the best coffee I've ever drunk. / It's the best coffee I have ever drunk. / It's the best coffee I've ever had.|تفضيل مع ever.
+>tr|ترجم: زرنا إسطنبول ثلاث مرات.||We've been to Istanbul three times. / We have been to Istanbul three times. / We've visited Istanbul three times. / We have visited Istanbul three times. / We visited Istanbul three times. / We went to Istanbul three times.|لم نذكر متى.
+>re|أكملها بمعنى الجملة الأولى وابدأ بـ It's the best|I've never drunk better coffee.|It's the best coffee I've ever drunk. / It's the best coffee I have ever drunk. / It's the best coffee I've ever had. / It's the best coffee I've ever tasted. / It's the best coffee I've had.|تفضيل مع ever.
 >say|سألك صديق: Have you ever been to London? قل لا، لم أزرها قط||No, I haven't. / No, never. / No, I've never been to London. / No, I've never been there. / No, I have never been there.|الجواب القصير بـ haven't.
 >fix|صحح الجملة|She has went home.|She has gone home. / She went home.|بعد has التصريف الثالث gone.
 >fill|أكمل بكلمة واحدة|Have you ____ met a famous person?|ever|كلمة السؤال عن التجربة.
@@ -53,11 +53,11 @@ E: He's been ill since Tuesday. | هو مريض منذ الثلاثاء.
 >tr|ترجم: أعمل هنا منذ ثلاث سنوات.||I've worked here for three years. / I have worked here for three years. / I've been working here for three years. / I have been working here for three years.|المدة مع for.
 >tr|ترجم: منذ متى تدرس الإنجليزية؟||How long have you studied English? / How long have you been studying English? / How long have you been learning English?|سؤال عن مدة مستمرة.
 >re|أعد كتابتها بـ since|I've been awake for four hours. It's ten now.|I've been awake since six. / I've been awake since six o'clock. / I have been awake since six. / I've been awake since 6.|عشرة ناقص أربع ساعات.
->re|اجمع الجملتين بـ for|I bought this phone two years ago. I still have it.|I've had this phone for two years. / I have had this phone for two years.|have تصريفه الثالث had.
+>re|اجمع الجملتين بـ for|I bought this phone two years ago. I still have it.|I've had this phone for two years. / I have had this phone for two years. / I've owned this phone for two years.|have تصريفه الثالث had.
 >fix|صحح الجملة|I am waiting for you since an hour.|I've been waiting for you for an hour. / I have been waiting for you for an hour.|الساعة مدة.
 >fill|أكمل: for أو since|The road has been closed ____ last night.|since|نقطة بداية.
 >fix|صحح الجملة|They are married since 1999.|They've been married since 1999. / They have been married since 1999.|حالة مستمرة.
->say|سألك طبيب: How long have you had this pain? قل منذ أسبوع||For a week. / I've had it for a week. / For one week. / I have had it for a week.|مدة مع for.
+>say|سألك طبيب: How long have you had this pain? قل منذ أسبوع||For a week. / I've had it for a week. / For one week. / I have had it for a week. / I've had this pain for a week. / It's been a week.|مدة مع for.
 >fill|أكمل بكلمتين|She ____ sleeping since noon. Let her rest.|has been|مضارع تام مستمر.
 >tr|ترجم: لم أره منذ العيد.||I haven't seen him since Eid. / I have not seen him since Eid.|نقطة بداية.
 <re|اجمع الجملتين بـ since|He started smoking in 2005. He still smokes.|He's smoked since 2005. / He has smoked since 2005. / He's been smoking since 2005. / He has been smoking since 2005.|بداية محددة.
@@ -65,8 +65,8 @@ E: He's been ill since Tuesday. | هو مريض منذ الثلاثاء.
 <fill|أكمل: for أو since|I haven't eaten ____ breakfast.|since|نقطة بداية.
 <tr|ترجم: الأطفال يلعبون منذ ساعتين.||The children have been playing for two hours. / The kids have been playing for two hours. / The children have played for two hours.|نشاط مستمر.
 @g-b1-03|B1|Just, already, yet, still|للتو، سبق أن، بعد، ما زال
-P: هذه الكلمات الأربع تصف الحدث بالنسبة إلى الآن: just حدث قبل لحظات، وalready أسرع مما توقعت، وyet لم يحدث إلى الآن، وstill مستمر.
-P: موضعها مهم: just وalready قبل التصريف الثالث، وyet في آخر الجملة. ويقبل الأمريكيون الماضي البسيط معها أيضًا: I just ate.
+P: just تعني قبل قليل، وalready تفيد أن الأمر حصل بالفعل وقد يكون أبكر من المتوقع. ومع النفي تعني yet «حتى الآن». وفي Have you finished yet? نسأل «هل انتهيت؟» من غير جزم بالنتيجة. وتدل still على الاستمرار.
+P: غالبًا ما تأتي just وalready قبل التصريف الثالث، وقد تأتي already في النهاية. وتشيع yet في آخر السؤال والنفي. ويقبل الأمريكيون الماضي البسيط معها أيضًا: I just ate.
 F: have just + التصريف الثالث|للتو
 F: have already + التصريف الثالث|سبق وانتهى
 F: haven't … yet|ليس بعد
@@ -85,10 +85,10 @@ E: They still haven't answered. | لم يردوا حتى الآن.
 ?It's midnight and he ____ hasn't called.|still|already|yet|انتظار مستمر.
 >re|أضف already في مكانها|I've seen this episode.|I've already seen this episode. / I have already seen this episode. / I've seen this episode already.|بين have والتصريف الثالث، ويجوز في الآخر.
 >re|حولها إلى نفي بـ yet|They've opened the gate.|They haven't opened the gate yet. / They have not opened the gate yet.|yet في آخر الجملة.
->tr|ترجم: وصلنا للتو.||We've just arrived. / We have just arrived. / We just arrived.|حدث قبل لحظات.
+>tr|ترجم: وصلنا للتو.||We've just arrived. / We have just arrived. / We just arrived. / We just got here. / We've just gotten here.|حدث قبل لحظات.
 >tr|ترجم: هل أكلت بعد؟||Have you eaten yet? / Did you eat yet?|سؤال بـ yet.
 >fix|صحح الجملة|I didn't still decide.|I still haven't decided. / I haven't decided yet.|لم يحدث إلى الآن.
->say|عرض عليك زميل القهوة، لكنك شربتها. اعتذر وقل إنك شربت واحدة||No, thanks. I've already had one. / No thanks, I've already had one. / I've already had one, thanks. / Thanks, but I've already had one.|already مع have had.
+>say|عرض عليك زميل القهوة، لكنك شربتها. اعتذر وقل إنك شربت واحدة||No, thanks. I've already had one. / No thanks, I've already had one. / I've already had one, thanks. / Thanks, but I've already had one. / No, thanks. I already had one. / Thanks, but I've just had a cup.|already مع have had.
 >fill|أكمل بكلمة واحدة|Don't come in ____. I'm not dressed.|yet|ليس بعد.
 >fill|أكمل بكلمة واحدة|Are you ____ living in the same house?|still|استمرار.
 >fix|صحح الجملة|She has left just.|She has just left. / She's just left.|just قبل التصريف الثالث.
@@ -99,7 +99,7 @@ E: They still haven't answered. | لم يردوا حتى الآن.
 <tr|ترجم: لم يبدأ الاجتماع بعد.||The meeting hasn't started yet. / The meeting has not started yet. / The meeting hasn't begun yet.|yet في الآخر.
 @g-b1-04|B1|Was doing when it happened|الماضي المستمر
 P: الماضي المستمر يرسم الخلفية: ما كان يجري. والماضي البسيط يضع الحدث فوقها: I was cooking when the lights went out.
-P: نربط بـ when قبل الحدث القصير، وبـ while قبل النشاط الطويل. وإذا وقع حدثان واحدًا بعد الآخر فكلاهما ماضٍ بسيط.
+P: يشيع when مع الحدث القصير وwhile مع النشاط المستمر، ويمكن استعمال when أيضًا مع نشاط مستمر. ويشيع الماضي البسيط لسرد أحداث متتابعة.
 F: was / were + ing|كان يفعل
 F: while + طويل، قصير|While I was driving, he called.
 F: قصير when طويل|He called when I was driving.
@@ -116,8 +116,8 @@ E: He wasn't listening. | لم يكن يستمع.
 ?I ____ along the beach when I found this ring.|was walking|walked|walk|نشاط طويل قطعه حدث.
 ?When the alarm rang, everyone ____ the building.|left|was leaving already|were left|حدث وقع بعد حدث.
 ?"We ____ dinner when you called." The call came ____ dinner.|were having … during|had … before|were having … after|كان العشاء جاريًا.
->re|اجمع الجملتين بـ when|I was waiting for the bus. I saw an accident.|I was waiting for the bus when I saw an accident. / When I was waiting for the bus, I saw an accident.|when قبل الحدث القصير أو قبل الخلفية.
->re|اجمع الجملتين بـ while وابدأ بها|She was cutting onions. She cut her finger.|While she was cutting onions, she cut her finger. / While she was cutting onions she cut her finger.|while قبل النشاط الطويل.
+>re|اجمع الجملتين بـ when|I was waiting for the bus. I saw an accident.|I was waiting for the bus when I saw an accident. / When I was waiting for the bus, I saw an accident. / I saw an accident when I was waiting for the bus.|when قبل الحدث القصير أو قبل الخلفية.
+>re|اجمع الجملتين بـ while وابدأ بها|She was cutting onions. She cut her finger.|While she was cutting onions, she cut her finger. / While she was cutting onions she cut her finger. / While cutting onions, she cut her finger.|while قبل النشاط الطويل.
 >tr|ترجم: ماذا كنت تفعل حين اتصلت بك؟||What were you doing when I called you? / What were you doing when I called?|سؤال عن الخلفية.
 >fix|صحح الجملة|I was drove home when it started to rain.|I was driving home when it started to rain.|بعد was الفعل بـ ing.
 >fill|أكمل بصيغة watch|We ____ TV when the power went out.|were watching|نشاط طويل.
@@ -125,11 +125,11 @@ E: He wasn't listening. | لم يكن يستمع.
 >say|سألك محقق: What were you doing at ten? قل إنك كنت نائمًا||I was sleeping. / I was asleep. / At ten I was sleeping.|نشاط جارٍ في وقت محدد.
 >fix|صحح الجملة|While he was fall asleep, he heard a noise.|While he was falling asleep, he heard a noise.|بعد was الفعل بـ ing.
 >fill|أكمل بصيغة drop|I ____ the tray when someone pushed the door.|dropped|حدث قصير وقع بعد دفع الباب.
->tr|ترجم: كانت تمطر فأخذنا سيارة أجرة.||It was raining, so we took a taxi. / It was raining so we took a taxi. / It was raining, so we took a cab.|خلفية ثم حدث.
+>tr|ترجم: كانت تمطر فأخذنا سيارة أجرة.||It was raining, so we took a taxi. / It was raining so we took a taxi. / It was raining, so we took a cab. / It was raining, so we got a taxi. / Since it was raining, we took a taxi.|خلفية ثم حدث.
 <re|اجمع الجملتين بـ when|We were eating. The guests arrived.|We were eating when the guests arrived. / When the guests arrived, we were eating.|when قبل الحدث القصير.
-<fill|أكمل بصيغة study|She met her husband while she ____ in Jordan.|was studying|خلفية طويلة.
+<fill|أكمل بالماضي المستمر من study|She met her husband while she ____ in Jordan.|was studying|خلفية طويلة.
 <fix|صحح الجملة|I was hearing a loud bang.|I heard a loud bang.|الفعل hear لا يستعمل عادة بصيغة ing.
-<tr|ترجم: كان الأطفال يلعبون بينما كنا نطبخ.||The children were playing while we were cooking. / The kids were playing while we were cooking.|نشاطان متزامنان.
+<tr|ترجم: كان الأطفال يلعبون بينما كنا نطبخ.||The children were playing while we were cooking. / The kids were playing while we were cooking. / While we were cooking, the children were playing. / While we were cooking, the kids were playing.|نشاطان متزامنان.
 @g-b1-05|B1|Used to, would, be used to|كان من عادته، ومعتاد على
 P: used to عادة أو حالة قديمة انتهت: I used to smoke. وwould للعادات القديمة المتكررة فقط، لا للحالات.
 P: تعبير يشبهه ومعناه مختلف: be used to شيء أو فعل بـ ing يعني «متعود على»: I'm used to the noise.
@@ -155,16 +155,16 @@ E: Did you use to play here? | هل كنت تلعب هنا؟
 >fix|صحح الجملة|I'm not used to drive on the left.|I'm not used to driving on the left. / I am not used to driving on the left.|بعد be used to الفعل بـ ing.
 >tr|ترجم: ستتعود على ذلك.||You'll get used to it. / You will get used to it.|عبارة شائعة.
 >fix|صحح الجملة|Did she used to live with you?|Did she use to live with you?|بلا d بعد did.
->re|حولها إلى نفي|This street used to be noisy.|This street didn't use to be noisy. / This street did not use to be noisy.|في النفي didn't use to بلا d.
+>re|حولها إلى نفي|This street used to be noisy.|This street didn't use to be noisy. / This street did not use to be noisy. / This street never used to be noisy.|في النفي didn't use to بلا d.
 >say|انتقل صديقك إلى بلد بارد ويشتكي. طمئنه أنه سيتعود||You'll get used to it. / Don't worry, you'll get used to it. / You will get used to it. / You'll get used to the cold.|get used to للتعود.
 >fill|أكمل بكلمة واحدة|After a week, I got used to ____ alone. (live)|living|بعد used to بمعنى التعود.
 >fill|أكمل بكلمة واحدة: عادة قديمة متكررة|On Fridays my mother ____ bake bread for the whole street.|would|تكرار في الماضي.
-<re|أعد كتابتها بـ used to|He was a teacher. He is a farmer now.|He used to be a teacher.|حالة انتهت.
+<re|أعد كتابتها بـ used to|He was a teacher. He is a farmer now.|He used to be a teacher. / He used to be a teacher, but now he's a farmer. / He used to be a teacher and now he's a farmer.|حالة انتهت.
 <fix|صحح الجملة|My eyes are used to the dark now, but I am not used to work at night.|My eyes are used to the dark now, but I am not used to working at night.|الفعل بـ ing.
-<tr|ترجم: لم أكن أحب القهوة.||I didn't use to like coffee. / I did not use to like coffee.|حالة تغيرت.
+<tr|ترجم: لم أكن أحب القهوة.||I didn't use to like coffee. / I did not use to like coffee. / I didn't like coffee.|حالة تغيرت.
 <fill|أكمل بكلمة واحدة|This building ____ to be a school.|used|تعبّر used to عن حالة قديمة انتهت.
 @g-b1-06|B1|If it rains: real conditions|الشرط الممكن
-P: شرط ممكن ونتيجة في المستقبل: بعد if مضارع بسيط، وفي النتيجة will. لا نضع will بعد if.
+P: في الشرط المستقبلي العادي نستخدم غالبًا المضارع بعد if، وفي النتيجة يمكن استعمال will أو أمر مثل If you need help, call me. لا نستعمل will لمجرد الدلالة على المستقبل في جملة الشرط.
 P: وللحقائق الدائمة نستعمل المضارع في الطرفين: If you heat ice, it melts. وكلمة unless تعني «إلا إذا».
 F: If + مضارع، will + فعل|احتمال حقيقي
 F: If + مضارع، مضارع|حقيقة دائمة
@@ -181,17 +181,17 @@ E: What will you do if they say no? | ماذا ستفعل إذا رفضوا؟
 !If you need help you call me.|If you need help, call me.|التعليمات بصيغة الأمر.
 ?If the shop ____ closed, I'll go tomorrow.|is|will be|would be|مضارع بعد if.
 ?You won't pass ____ you study.|unless|if|when|إلا إذا.
-?If you ____ water to 100 degrees, it boils.|heat|will heat|heated|حقيقة دائمة.
+?If you ____ water to its boiling point, it boils.|heat|will heat|heated|حقيقة دائمة.
 >re|اجمعهما بـ if وابدأ بها|Maybe the bus will be late. Then I'll take a taxi.|If the bus is late, I'll take a taxi. / If the bus is late, I will take a taxi.|مضارع بعد if.
 >re|أعد كتابتها بـ unless|If you don't leave now, you'll miss your flight.|Unless you leave now, you'll miss your flight. / You'll miss your flight unless you leave now. / Unless you leave now, you will miss your flight.|unless بلا نفي بعدها.
->tr|ترجم: إذا احتجت إلى مساعدة فاتصل بي.||If you need help, call me. / Call me if you need help. / If you need any help, call me.|تعليمات.
+>tr|ترجم: إذا احتجت إلى مساعدة فاتصل بي.||If you need help, call me. / Call me if you need help. / If you need any help, call me. / Call me if you need any help. / If you need assistance, call me.|تعليمات.
 >fix|صحح الجملة|If she will come, I will be happy.|If she comes, I will be happy. / If she comes, I'll be happy.|لا will بعد if.
 >tr|ترجم: ماذا سيحدث إذا ضغطت هذا الزر؟||What will happen if I press this button? / What happens if I press this button? / What will happen if I push this button?|السؤال في جهة النتيجة.
 >fill|أكمل بصيغة not hurry|If you ____, the food will get cold.|don't hurry|نفي المضارع بعد if.
 >say|صديقتك مترددة في السفر وحدها. قل لها إنك ستذهب معها إذا أرادت||If you want, I'll go with you. / I'll go with you if you want. / If you want, I'll come with you. / I'll come with you if you want. / If you like, I'll go with you.|عرض مشروط.
->fix|صحح الجملة|Unless it doesn't rain, the plants will die.|Unless it rains, the plants will die.|unless تكفي للنفي.
+>fix|صحح الجملة. المقصود: إن لم تمطر فستموت النباتات|Unless it doesn't rain, the plants will die.|Unless it rains, the plants will die.|المطر هو الاستثناء، فلا نفي بعد unless هنا.
 >fill|أكمل بكلمة واحدة|If the baby ____ up, give her some milk.|wakes|مفرد غائب.
->tr|ترجم: لن أذهب إلا إذا ذهبت أنت.||I won't go unless you go. / I won't go unless you do. / I will not go unless you go.|unless فيها معنى النفي.
+>tr|ترجم: لن أذهب إلا إذا ذهبت أنت.||I won't go unless you go. / I won't go unless you do. / I will not go unless you go. / I'll only go if you go. / I'll go only if you do.|unless فيها معنى النفي.
 <re|اجمعهما بـ if وابدأ بها|Maybe I'll finish early. Then we'll go out.|If I finish early, we'll go out. / If I finish early, we will go out.|مضارع بعد if.
 <fix|صحح الجملة|What will we do if the plane will be late?|What will we do if the plane is late?|لا will بعد if.
 <re|أعد كتابتها بـ unless|I'll be there at six if there isn't any traffic.|I'll be there at six unless there's traffic. / I'll be there at six unless there is traffic. / I'll be there at six unless there's some traffic.|نحذف النفي.
@@ -217,7 +217,7 @@ E: If they paid more, more people would apply. | لو دفعوا أكثر لتق
 ?I'd help you if I ____ the answer.|knew|know|have known|صيغة الماضي بعد if.
 >re|تخيل العكس وابدأ بـ If I|I don't have a car, so I don't drive to work.|If I had a car, I'd drive to work. / If I had a car, I would drive to work.|خيال في الحاضر.
 >say|يفكر صديقك في ترك عمله قبل أن يجد غيره. انصحه أن ينتظر وابدأ بـ If I were you||If I were you, I'd wait. / If I were you, I would wait. / If I were you, I'd wait until I found another job. / If I were you, I wouldn't quit yet.|نصيحة لطيفة.
->tr|ترجم: ماذا كنت ستفعل لو كنت مكاني؟||What would you do if you were me? / What would you do in my place? / If you were me, what would you do?|were مع كل الأشخاص.
+>tr|ترجم: ماذا كنت ستفعل لو كنت مكاني؟||What would you do if you were me? / What would you do in my place? / If you were me, what would you do? / What would you do if you were in my shoes?|were مع كل الأشخاص.
 >fix|صحح الجملة|If he would study, he would pass.|If he studied, he would pass. / If he studied, he'd pass.|لا would بعد if.
 >fill|أكمل بصيغة not be|If it ____ so hot, we could walk.|weren't / wasn't|weren't أفصح، وwasn't شائعة في الكلام.
 >re|تخيل العكس وابدأ بـ If she|She lives far away, so we don't see her often.|If she lived closer, we'd see her often. / If she lived nearby, we'd see her often. / If she didn't live far away, we'd see her often. / If she lived closer, we would see her more often. / If she lived closer, we'd see her more often. / If she didn't live so far away, we'd see her more often.|نقلب الواقع.
@@ -226,12 +226,12 @@ E: If they paid more, more people would apply. | لو دفعوا أكثر لتق
 >fill|أكمل بكلمة واحدة|If you ____ choose any country, where would you live?|could|قدرة متخيلة.
 >fix|صحح الجملة|If I am you, I'd take the job.|If I were you, I'd take the job.|تعبير ثابت.
 <re|تخيل العكس وابدأ بـ If I|I'm tired, so I won't cook.|If I weren't tired, I'd cook. / If I weren't tired, I would cook. / If I wasn't tired, I'd cook. / If I were not tired, I would cook. / If I weren't so tired, I'd cook.|نقلب الواقع.
-<tr|ترجم: لو كنت مكانك لاعتذرت.||If I were you, I'd apologize. / If I were you, I would apologize. / If I were you, I'd say sorry.|نصيحة.
+<tr|ترجم: لو كنت مكانك لاعتذرت.||If I were you, I'd apologize. / If I were you, I would apologize. / If I were you, I'd say sorry. / I'd apologize if I were you.|نصيحة.
 <fix|صحح السؤال|What would you do if you will see a snake?|What would you do if you saw a snake?|صيغة الماضي بعد if.
 <fill|أكمل بصيغة speak|If I ____ Chinese, I'd apply for that job.|spoke|خيال.
 @g-b1-08|B1|It was made in Italy: the passive|المبني للمجهول: الحاضر والماضي
 P: نستعمل المبني للمجهول حين يهم ما حدث أكثر ممن فعله، أو حين لا نعرف الفاعل: My car was stolen.
-P: الصيغة دائمًا be مع التصريف الثالث، والزمن كله في be. وإذا أردت ذكر الفاعل فضعه بعد by.
+P: الصيغة التي ندرسها هنا هي be مع التصريف الثالث، ونغيّر be بحسب الزمن. وإذا أردت ذكر الفاعل فضعه بعد by.
 F: is / are + التصريف الثالث|Coffee is grown here.
 F: was / were + التصريف الثالث|It was built in 1920.
 F: … by + فاعل|by an engineer
@@ -247,23 +247,23 @@ E: Breakfast isn't included. | الإفطار غير مشمول.
 !The accident was happened at night.|The accident happened at night.|الفعل happen لا مفعول له، فلا يُبنى للمجهول.
 ?English ____ in many countries.|is spoken|is speaking|speaks|لا يهم من يتكلم.
 ?The windows ____ last week.|were cleaned|was cleaned|cleaned|جمع في الماضي.
-?Which sentence can't be passive?|He arrived late.|They painted the door.|She wrote the report.|الفعل arrive لا مفعول له.
->re|حولها إلى المبني للمجهول|They built this bridge in 1965.|This bridge was built in 1965.|لا يهم من بناه.
+?Which sentence cannot be rewritten in the passive?|He arrived late.|They painted the door.|She wrote the report.|الفعل arrive لا مفعول له.
+>re|حولها إلى المبني للمجهول|They built this bridge in 1965.|This bridge was built in 1965. / In 1965, this bridge was built.|لا يهم من بناه.
 >re|حولها إلى المبني للمجهول|People grow rice in Egypt.|Rice is grown in Egypt.|حاضر عام.
 >re|حولها إلى المبني للمجهول واذكر الفاعل|A dog bit the postman.|The postman was bitten by a dog.|الفاعل بعد by.
 >tr|ترجم: كُسرت النافذة ليلة أمس.||The window was broken last night. / Last night the window was broken.|ماضٍ.
 >tr|ترجم: أين صُنعت هذه الساعة؟||Where was this watch made? / Where was this clock made? / Where is this watch made?|سؤال بـ was.
->fix|صحح الجملة|The rooms are clean every morning by two women.|The rooms are cleaned every morning by two women.|التصريف الثالث cleaned، والفاعل بعد by.
->fill|أكمل بصيغة tell|I ____ to wait here. Nobody has come.|was told|لا يهم من قال لي.
+>fix|صحح الجملة|The rooms are clean every morning by two women.|The rooms are cleaned every morning by two women. / The rooms are cleaned by two women every morning.|التصريف الثالث cleaned، والفاعل بعد by.
+>fill|أكمل بصيغة tell|I ____ to wait here. Nobody has come.|was told / have been told|لا يهم من قال لي.
 >fix|صحح الجملة|What was happened here?|What happened here?|الفعل happen لا يُبنى للمجهول.
->say|يسألك صديقك في المطعم هل بقي شيء تدفعانه. قل إن الفاتورة دُفعت||The bill was paid. / The bill has been paid. / It was paid. / It's been paid. / The bill is paid.|المهم أنها دُفعت.
+>say|يسألك صديقك في المطعم هل بقي شيء تدفعانه. قل إن الفاتورة دُفعت||The bill was paid. / The bill has been paid. / It was paid. / It's been paid. / The bill is paid. / The bill has already been paid. / It's already been paid. / The check has been paid.|المهم أنها دُفعت.
 >re|حولها إلى سؤال|The flight was canceled.|Was the flight canceled?|يتقدم was.
 <re|حولها إلى المبني للمجهول|Somebody stole her bag at the station.|Her bag was stolen at the station.|الفاعل مجهول.
 <fix|صحح الجملة|The email sent on Tuesday.|The email was sent on Tuesday.|الرسالة لا ترسل نفسها.
 <fill|أكمل بصيغة sell|Fresh fish ____ here every morning.|is sold|حاضر عام.
 <tr|ترجم: وُلد أبي في قرية صغيرة.||My father was born in a small village. / My dad was born in a small village.|was born مبني للمجهول.
 @g-b1-09|B1|The man who called: relative clauses|الجملة الموصولة
-P: تصل الجملة الموصولة معلومتين في جملة واحدة: The man called. He is my boss → The man who called is my boss. الضمير he يختفي، بخلاف العربية.
+P: تصل الجملة الموصولة معلومتين في جملة واحدة: The man called. He is my boss → The man who called is my boss. في الإنجليزية تقوم who هنا بدور الفاعل فلا نضيف he، وفي العربية نقول «الرجل الذي اتصل هو مديري».
 P: who للأشخاص، وwhich للأشياء، وthat للاثنين. وإذا كانت الكلمة مفعولًا به جاز حذفها: the book (that) I bought.
 F: who / that|أشخاص
 F: which / that|أشياء
@@ -281,8 +281,8 @@ E: Is there anything that I can do? | هل هناك شيء أستطيع فعله
 ?That's the hotel ____ we stayed.|where|which|that|مكان وقع فيه الفعل بلا حرف جر.
 ?In which sentence can you leave out "that"?|The bus that we took was late.|The bus that goes downtown is late.|The bus that broke down is here.|هنا that مفعول به، والفاعل we.
 ?The girl ____ bag was stolen is crying.|whose|who|which|ملكية.
->re|اجمعهما بـ who|I met a man. He speaks seven languages.|I met a man who speaks seven languages. / I met a man that speaks seven languages.|يختفي he.
->re|اجمعهما بـ that أو بلا شيء|She lent me a book. I lost it.|I lost the book that she lent me. / I lost the book she lent me. / I lost the book which she lent me.|يختفي it.
+>re|اجمعهما بـ who أو that|I met a man. He speaks seven languages.|I met a man who speaks seven languages. / I met a man that speaks seven languages.|يختفي he.
+>re|اجمعهما بـ that أو which أو بلا شيء|She lent me a book. I lost it.|I lost the book that she lent me. / I lost the book she lent me. / I lost the book which she lent me.|يختفي it.
 >fix|صحح الجملة|This is the house that I grew up in it.|This is the house that I grew up in. / This is the house I grew up in. / This is the house where I grew up.|لا ضمير عائد.
 >tr|ترجم: المرأة التي ساعدتني طبيبة.||The woman who helped me is a doctor. / The woman that helped me is a doctor.|who فاعل فلا تُحذف.
 >tr|ترجم: هذا هو الهاتف الذي أريده.||This is the phone I want. / This is the phone that I want. / This is the phone which I want.|بلا it في الآخر.
@@ -291,12 +291,12 @@ E: Is there anything that I can do? | هل هناك شيء أستطيع فعله
 >fill|أكمل بكلمة واحدة|Do you know a shop ____ I can get this repaired?|where|مكان.
 >fix|صحح الجملة|The email who you sent was empty.|The email that you sent was empty. / The email which you sent was empty. / The email you sent was empty.|شيء لا شخص.
 >say|سألك زميل عن شخص في الغرفة. قل إنه الرجل الذي أصلح حاسوبي||He's the man who fixed my computer. / That's the man who fixed my computer. / He's the man that fixed my computer. / He is the man who fixed my computer.|who فاعل.
-<re|اجمعهما بـ that أو which|I bought a radio. It doesn't work.|I bought a radio that doesn't work. / I bought a radio which doesn't work. / The radio that I bought doesn't work. / The radio I bought doesn't work.|يختفي it.
-<fix|صحح الجملة|The food that we ordered it is cold.|The food that we ordered is cold. / The food we ordered is cold.|لا ضمير عائد.
+<re|اجمعهما بـ that أو which، ويجوز حذفهما حين يصح المعنى|I bought a radio. It doesn't work.|I bought a radio that doesn't work. / I bought a radio which doesn't work. / The radio that I bought doesn't work. / The radio I bought doesn't work. / The radio which I bought doesn't work.|يختفي it.
+<fix|صحح الجملة|The food that we ordered it is cold.|The food that we ordered is cold. / The food we ordered is cold. / The food which we ordered is cold.|لا ضمير عائد.
 <fill|أكمل بكلمة واحدة|I'd like to thank everyone ____ came tonight.|who / that|فاعل من الأشخاص.
 <tr|ترجم: الأغنية التي تغنيها قديمة. تخاطب صديقك||The song you're singing is old. / The song that you're singing is old. / The song you are singing is old. / The song that you are singing is old. / The song you sing is old.|بلا it.
 @g-b1-10|B1|Enjoy doing, want to do|أفعال تأخذ ing وأفعال تأخذ to
-P: الفعل الأول يحدد شكل الثاني. فكرة تساعدك: to تنظر غالبًا إلى الأمام (want, plan, decide)، وing إلى شيء حدث أو يُعاش (enjoy, finish, avoid).
+P: احفظ الفعل مع ما يليه، مثل want to leave وenjoy reading وavoid making mistakes. صيغة الفعل الثاني لا تكفي لتحديد زمنه.
 P: بعد كل حرف جر الفعل بـ ing: good at cooking. ومع stop وremember يتغير المعنى: stopped smoking ترك التدخين، وstopped to smoke توقف كي يدخن.
 F: enjoy, finish, avoid, mind, keep + ing|بعد هذه ing
 F: want, decide, hope, need, promise + to|بعد هذه to
@@ -312,7 +312,7 @@ E: I remember locking the door. | أتذكر أنني أقفلت الباب.
 !I enjoy to read.|I enjoy reading.|بعد enjoy ing.
 !Thank you for help me.|Thank you for helping me.|بعد حرف الجر ing.
 ?He promised ____ me back.|to pay|paying|pay|promise تأخذ to.
-?"I stopped to buy bread." What did the speaker do?|bought bread|gave up bread|refused to buy bread|توقف لكي يشتري.
+?"I stopped to buy bread." What did the speaker do?|stopped in order to buy bread|gave up bread|refused to buy bread|توقف لكي يشتري.
 ?She's very good at ____ people laugh.|making|to make|make|بعد at.
 >fill|أكمل بصيغة cook|Do you mind ____ tonight?|cooking|بعد mind ing.
 >fill|أكمل بصيغة see|I hope ____ you again soon.|to see|بعد hope to.
@@ -326,7 +326,7 @@ E: I remember locking the door. | أتذكر أنني أقفلت الباب.
 >fix|صحح الجملة|Don't forget calling your mother tonight.|Don't forget to call your mother tonight.|تنبيه لشيء قادم، فنستعمل to.
 <fill|أكمل بصيغة smoke|He's trying to give up ____.|smoking|بعد give up ing.
 <fix|صحح الجملة|I'm interested in learn Spanish.|I'm interested in learning Spanish. / I am interested in learning Spanish.|بعد in ing.
-<tr|ترجم: هل انتهيت من الأكل؟||Have you finished eating? / Did you finish eating?|بعد finish ing.
+<tr|ترجم: هل انتهيت من الأكل؟||Have you finished eating? / Did you finish eating? / Are you done eating? / Are you finished eating?|بعد finish ing.
 <re|قل المعنى نفسه بـ want|"Please close the door," she tells me.|She wants me to close the door.|want شخص to.
 @g-b1-11|B1|Could you tell me where…? Polite questions|السؤال المهذب غير المباشر
 P: السؤال المباشر Where is the station? قد يبدو جافًا مع الغرباء. ابدأه بعبارة لطيفة مثل Could you tell me.
@@ -353,9 +353,9 @@ E: I'd like to know when it will be ready. | أود أن أعرف متى سيك�
 >re|ابدأها بـ I wonder|Who sent this?|I wonder who sent this.|who فاعل، فلا يتغير شيء.
 >fix|صحح السؤال|Can you tell me how do I get to the station?|Can you tell me how I get to the station? / Can you tell me how to get to the station?|يختفي do.
 >fix|صحح السؤال|Do you know where does he live?|Do you know where he lives?|تعود s إلى الفعل.
->tr|ترجم: هل يمكنك أن تخبرني أين أقرب صيدلية؟||Could you tell me where the nearest pharmacy is? / Can you tell me where the nearest pharmacy is? / Could you tell me where the nearest pharmacy is, please?|is في الآخر.
+>tr|ترجم: هل يمكنك أن تخبرني أين أقرب صيدلية؟||Could you tell me where the nearest pharmacy is? / Can you tell me where the nearest pharmacy is? / Could you tell me where the nearest pharmacy is, please? / Could you tell me where the closest pharmacy is? / Can you tell me where the closest pharmacy is?|is في الآخر.
 >say|تريد أن تعرف متى يغادر القطار التالي. اسأل موظفًا بأدب وابدأ بـ Could you tell me||Could you tell me when the next train leaves? / Could you tell me what time the next train leaves? / Could you tell me when the next train leaves, please? / Could you tell me when the next train is?|بلا does.
->tr|ترجم: لا أعرف لماذا هو غاضب.||I don't know why he's angry. / I don't know why he is angry.|ترتيب الجملة بعد why.
+>tr|ترجم: لا أعرف لماذا هو غاضب.||I don't know why he's angry. / I don't know why he is angry. / I don't know why he's mad.|ترتيب الجملة بعد why.
 >fill|أكمل بكلمة واحدة|Do you know ____ they accept credit cards?|if / whether|نعم أو لا.
 <re|ابدأها بـ Do you remember|What did she say?|Do you remember what she said?|يختفي did ويعود الماضي.
 <fix|صحح السؤال|Could you tell me what is your address?|Could you tell me what your address is?|is في الآخر.
@@ -363,7 +363,7 @@ E: I'd like to know when it will be ready. | أود أن أعرف متى سيك�
 <tr|ترجم: هل تعرف متى يصل القطار؟||Do you know when the train arrives? / Do you know when the train gets in? / Do you know what time the train arrives?|بعد Do you know يأتي الفاعل ثم الفعل.
 @g-b1-12|B1|She said that…|نقل الكلام: الجمل الخبرية
 P: حين ننقل كلام شخص بعد مدة نرجع الزمن خطوة إلى الوراء: "I'm tired" → He said he was tired. وتتغير الضمائر معه.
-P: say لا تأخذ شخصًا مباشرة، وtell لا بد لها من شخص: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن.
+P: في هذا التركيب نقول say that أو tell someone that: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن.
 F: am / is → was|I'm busy → he was busy
 F: do → did|I live → she lived
 F: will → would, can → could|وعد وقدرة
@@ -381,18 +381,18 @@ E: You said you'd help me! | قلت إنك ستساعدني!
 ?My sister ____ me the news.|told|said|spoke|شخص مباشرة بعد الفعل.
 ?"I can't swim." → She said she ____ swim.|couldn't|can't not|didn't can|can تصير could.
 >re|انقلها وابدأ بـ He said|"I am tired."|He said he was tired. / He said that he was tired.|am تصير was.
->re|انقلها وابدأ بـ She told me|"I don't eat meat."|She told me she didn't eat meat. / She told me that she didn't eat meat.|don't تصير didn't.
+>re|انقلها وابدأ بـ She told me|"I don't eat meat."|She told me she didn't eat meat. / She told me that she didn't eat meat. / She told me she doesn't eat meat. / She told me that she doesn't eat meat.|don't تصير didn't.
 >re|انقلها وابدأ بـ They said|"We will come on Friday."|They said they would come on Friday. / They said that they would come on Friday. / They said they'd come on Friday.|will تصير would.
 >re|انقلها وابدأ بـ He said|"I have finished."|He said he had finished. / He said that he had finished. / He said he'd finished.|have تصير had.
 >fix|صحح الجملة|My mother said me to wait.|My mother told me to wait.|أمر منقول بـ tell شخص to.
->tr|ترجم: قال إنه لا يعرف.||He said he didn't know. / He said that he didn't know.|don't تصير didn't.
+>tr|ترجم: قال إنه لا يعرف.||He said he didn't know. / He said that he didn't know. / He said he doesn't know. / He said that he doesn't know.|don't تصير didn't.
 >tr|ترجم: أخبرتني أنها ستسافر.||She told me she would travel. / She told me that she would travel. / She told me she was going to travel. / She told me she'd travel.|will تصير would.
 >fill|أكمل: said أو told|You never ____ me that you were married!|told|بعدها شخص.
 >say|سألك المدير عن سامي، وسامي قال لك: I can't come today. انقل كلامه وابدأ بـ He said||He said he couldn't come today. / He said that he couldn't come today. / He said he can't come today. / He said that he can't come today.|يجوز إبقاء can't لأن اليوم لم ينتهِ.
 >re|أعد إليها كلام المتكلم نفسه|She said she was looking for her cat.|"I'm looking for my cat." / "I am looking for my cat."|نعكس الخطوات.
-<re|انقلها وابدأ بـ She said|"I can drive."|She said she could drive. / She said that she could drive.|can تصير could.
+<re|انقلها وابدأ بـ She said|"I can drive."|She said she could drive. / She said that she could drive. / She said she can drive. / She said that she can drive.|can تصير could.
 <fix|صحح الجملة|He told that the shop was closed.|He said that the shop was closed. / He told me that the shop was closed.|say بلا شخص، أو tell مع شخص.
-<re|انقلها وابدأ بـ He told us|"I work for a newspaper."|He told us he worked for a newspaper. / He told us that he worked for a newspaper.|رجع الزمن خطوة.
+<re|انقلها وابدأ بـ He told us|"I work for a newspaper."|He told us he worked for a newspaper. / He told us that he worked for a newspaper. / He told us he works for a newspaper. / He told us that he works for a newspaper.|رجع الزمن خطوة.
 <fill|أكمل بكلمة واحدة|The doctor said the pain ____ go away in a day or two.|would / should|توقع منقول.
 @g-b1-13|B1|He asked me if…|نقل الأسئلة والطلبات
 P: عند نقل السؤال يتحول إلى جملة عادية: لا do ولا علامة استفهام، والفاعل قبل الفعل: He asked where I lived.
@@ -413,19 +413,19 @@ E: Nobody asked me if I agreed. | لم يسألني أحد إن كنت مواف�
 ?The officer asked me what ____.|my name was|was my name|is my name was|فاعل ثم فعل.
 ?"Don't touch it!" → She told me ____ it.|not to touch|to not touching|don't touch|نهي منقول.
 ?"Are you free?" → He asked ____ free.|if I was|was I|that I was|نعم أو لا.
->re|انقلها وابدأ بـ He asked me|"Where do you work?"|He asked me where I worked.|يختفي do.
->re|انقلها وابدأ بـ She asked me|"Do you like the city?"|She asked me if I liked the city. / She asked me whether I liked the city.|نعم أو لا.
+>re|انقلها وابدأ بـ He asked me|"Where do you work?"|He asked me where I worked. / He asked me where I work.|يختفي do.
+>re|انقلها وابدأ بـ She asked me|"Do you like the city?"|She asked me if I liked the city. / She asked me whether I liked the city. / She asked me if I like the city. / She asked me whether I like the city.|نعم أو لا.
 >re|انقلها وابدأ بـ She asked me|"Please close the window."|She asked me to close the window.|طلب.
 >re|انقلها وابدأ بـ He told us|"Don't be late."|He told us not to be late.|نهي.
 >fix|صحح الجملة|They asked how old was I.|They asked how old I was.|فاعل ثم فعل.
 >tr|ترجم: سألني إن كنت أستطيع مساعدته.||He asked me if I could help him. / He asked if I could help him. / He asked me whether I could help him.|can تصير could.
 >tr|ترجم: طلبت منه أن يتكلم ببطء.||I asked him to speak slowly. / I asked him to talk slowly. / I asked him to speak more slowly.|asked شخص to.
->fix|صحح الجملة|My wife asked me what time I will come home.|My wife asked me what time I would come home.|will تصير would.
+>fix|صحح زمن الفعل في السؤال المنقول|My wife asked me what time I will come home.|My wife asked me what time I would come home.|will تصير would.
 >fill|أكمل بكلمتين|The nurse told me ____ eat anything before the test.|not to|نهي منقول.
->say|سألتك أختك ماذا أراد الموظف. قال لك: Can I see your passport? انقلها وابدأ بـ He asked||He asked to see my passport. / He asked if he could see my passport. / He asked me if he could see my passport. / He asked me to show him my passport.|طلب يُنقل بأكثر من طريقة.
+>say|سألتك أختك ماذا أراد الموظف. قال لك: Can I see your passport? انقلها وابدأ بـ He asked||He asked to see my passport. / He asked if he could see my passport. / He asked me if he could see my passport. / He asked me to show him my passport. / He asked whether he could see my passport. / He asked me whether he could see my passport.|طلب يُنقل بأكثر من طريقة.
 <re|انقلها وابدأ بـ They asked me|"Why are you leaving?"|They asked me why I was leaving.|are تصير was.
 <fix|صحح الجملة|He asked me to not to tell anyone.|He asked me not to tell anyone.|not to مرة واحدة.
-<re|انقلها وابدأ بـ I asked him|"Did you lock the door?"|I asked him if he had locked the door. / I asked him if he'd locked the door. / I asked him if he locked the door. / I asked him whether he had locked the door.|ماضٍ أقدم.
+<re|انقلها وابدأ بـ I asked him|"Did you lock the door?"|I asked him if he had locked the door. / I asked him if he'd locked the door. / I asked him if he locked the door. / I asked him whether he had locked the door. / I asked him whether he locked the door.|ماضٍ أقدم.
 <fill|أكمل بكلمة واحدة|She wanted to know ____ the hotel had an elevator.|if / whether|نعم أو لا.
 @g-b1-14|B1|So tired that… such a long day|so وsuch وtoo وenough
 P: so قبل صفة وحدها، وsuch قبل اسم معه صفة: so hot / such a hot day. ويمكن أن تأتي بعدهما that والنتيجة.
@@ -446,7 +446,7 @@ E: You have such beautiful handwriting. | خطك جميل جدًا.
 ?I was ____ nervous that I forgot my own name.|so|such|too|صفة وبعدها that.
 ?They're ____ nice people.|such|so|too|صفة مع اسم.
 ?The shelf is ____ high for me to reach.|too|enough|so|أعلى مما أستطيع.
->re|اجمعهما بـ so … that|The coffee was very hot. I couldn't drink it.|The coffee was so hot that I couldn't drink it. / The coffee was so hot I couldn't drink it.|نتيجة بعد that.
+>re|اجمعهما بـ so … that، ويجوز حذف that|The coffee was very hot. I couldn't drink it.|The coffee was so hot that I couldn't drink it. / The coffee was so hot I couldn't drink it.|نتيجة بعد that.
 >re|اجمعهما بـ too … to|He is very young. He can't drive.|He is too young to drive. / He's too young to drive.|too تحمل معنى النفي.
 >re|أعد كتابتها بـ enough|I'm too short to reach it.|I'm not tall enough to reach it. / I am not tall enough to reach it.|عكس الصفة مع النفي.
 >re|أعد كتابتها بـ such|The trip was so long!|It was such a long trip!|صفة مع اسم مفرد.
@@ -455,8 +455,8 @@ E: You have such beautiful handwriting. | خطك جميل جدًا.
 >tr|ترجم: كان متعبًا جدًا حتى إنه نام في القطار.||He was so tired that he fell asleep on the train. / He was so tired that he slept on the train. / He was so tired he fell asleep on the train.|النتيجة بعد so … that.
 >fix|صحح الجملة|This room is too much small for us.|This room is too small for us.|too مباشرة قبل الصفة.
 >fill|أكمل بكلمة واحدة|Your son is clever ____ to win.|enough|بعد الصفة.
->say|جرّبت حذاء فوجدته صغيرًا عليك. قل ذلك للبائع||They're too small for me. / These are too small for me. / They're too small. / These shoes are too small for me. / They are too small for me. / These are too small.|أصغر من اللازم.
-<re|اجمعهما بـ such … that|It was a beautiful day. We ate outside.|It was such a beautiful day that we ate outside. / It was such a beautiful day we ate outside.|صفة مع اسم.
+>say|جرّبت حذاء فوجدته صغيرًا عليك. قل ذلك للبائع||They're too small for me. / These are too small for me. / They're too small. / These shoes are too small for me. / They are too small for me. / These are too small. / It's too small for me. / This shoe is too small. / These shoes are too small.|أصغر من اللازم.
+<re|اجمعهما بـ such … that، ويجوز حذف that|It was a beautiful day. We ate outside.|It was such a beautiful day that we ate outside. / It was such a beautiful day we ate outside.|صفة مع اسم.
 <fix|صحح الجملة|Is it enough big for two people?|Is it big enough for two people?|enough بعد الصفة.
 <fill|أكمل: so أو such|I've never met ____ friendly neighbors.|such|صفة مع اسم.
 <tr|ترجم: الشارع خطر جدًا على الأطفال فلا يلعبون فيه. استعمل too||The street is too dangerous for children to play in. / The street is too dangerous for the children to play in. / The street is too dangerous for kids to play in.|نذكر الأطفال بـ for قبل to.

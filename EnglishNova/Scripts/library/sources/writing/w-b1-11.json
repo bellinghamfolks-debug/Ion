@@ -30,8 +30,8 @@
   ],
   "good": [
    "Dear organizers,",
-   "I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and ordinary PDFs, but not with pictures of pages. The sample handout on your site is a picture.",
-   "Could you send me the slides as text files two days before each session? If a slide contains a chart, one sentence that says what it shows is enough.",
+   "I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and with PDFs that contain real text, but not with pictures of pages. The sample handout on your site is a picture.",
+   "Could you send me the slides as text files two days before each session? If a slide contains a chart, please add its main point and any numbers we need for the exercises.",
    "I would also like someone to meet me at the entrance on the first morning and show me the room. After that I'll find my own way. I'm happy to test a file with you before the course begins.",
    "Best regards,",
    "Sultan Al-Harthi"
@@ -58,7 +58,7 @@
    },
    {
     "kind": "re",
-    "ask": "ابدأ الجملة الثانية بـ This means that",
+    "ask": "ابدأ الجملة الثانية بـ This means، ويجوز بعدها that",
     "given": "I use a screen reader. I can't read photos of text.",
     "answers": [
      "I use a screen reader. This means that I can't read photos of text.",

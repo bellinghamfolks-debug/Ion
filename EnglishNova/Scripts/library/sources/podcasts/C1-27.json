@@ -43,13 +43,13 @@
     "speaker": "Lecturer",
     "voice": "uk-female",
     "text": "Some omissions are less innocent. There are settlements housing many thousands of people that appear, on official plans, as an empty gray area.",
-    "ar": "وبعض الحذف أقل براءة. هناك تجمعات يسكنها آلاف كثيرة من الناس تظهر على المخططات الرسمية مساحة رمادية فارغة."
+    "ar": "وبعض ما يُحذف أقل براءة. فتجمعات يسكنها آلاف الناس تظهر على المخططات الرسمية كمساحات رمادية خالية."
    },
    {
     "speaker": "Lecturer",
     "voice": "uk-female",
-    "text": "If your street has no name on the map, the ambulance has nowhere to be sent.",
-    "ar": "إن لم يكن لشارعك اسم على الخريطة فلا مكان تُرسل إليه سيارة الإسعاف."
+    "text": "If your street is missing from the map, an ambulance crew may have trouble finding you.",
+    "ar": "إذا غاب شارعك عن الخريطة فقد يواجه فريق الإسعاف صعوبة في الوصول إليك."
    },
    {
     "speaker": "Lecturer",

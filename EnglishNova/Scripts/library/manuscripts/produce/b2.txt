@@ -13,11 +13,11 @@
 >say|سُئلت سؤالًا لا تعرف جوابه. اعترف وعد بالرد غدًا||I don't know, but I'll find out and let you know tomorrow. / I'm not sure. I'll check and let you know tomorrow. / I don't know, but I'll let you know tomorrow. / Let me check and get back to you tomorrow. / I'll check and get back to you tomorrow. / I'm not sure, but I'll get back to you tomorrow. / I don't have the answer now, but I'll get back to you tomorrow.|get back to you أعود إليك بالجواب.
 >fix|صحح الجملة|The meeting was longer than it needed to.|The meeting was longer than it needed to be.|to be في آخر الجملة.
 >fill|أكمل بكلمة واحدة|We've run out ____ time, so let's stop here.|of|نفد الوقت.
->re|انقل الاعتراض وابدأ بـ Lena pointed out that|"The figures are from last year," said Lena.|Lena pointed out that the figures were from last year.|فعل نقل دقيق.
+>re|انقل الاعتراض وابدأ بـ Lena pointed out that|"The figures are from last year," said Lena.|Lena pointed out that the figures were from last year. / Lena pointed out that the figures are from last year. / Lena pointed out that the figures were from the previous year.|فعل نقل دقيق.
 >tr|ترجم: من يؤيد هذا الاقتراح؟||Who is in favor of this proposal? / Who's in favor of this proposal? / Who supports this proposal? / Who is in favor of this suggestion? / Who supports this suggestion?|مؤيد للشيء: in favor of.
 >fix|صحح الجملة|Can everyone hear me good?|Can everyone hear me well? / Can everyone hear me clearly? / Can everyone hear me OK?|ظرف مع الفعل.
 >say|في مكالمة جماعية تتكلم ولا أحد يعرف من أنت. عرّف بنفسك قبل الكلام||This is Karim speaking. / It's Karim here. / Karim here. / Hi, it's Karim. / Hi, this is Karim. / This is Karim.|عادة مفيدة لكل من لا يرى الشاشة.
->re|اختم الجملة بمسؤول وموعد: Dina، قبل الأربعاء|The budget needs to be checked.|Dina will check the budget by Wednesday. / Dina, could you check the budget by Wednesday? / The budget needs to be checked by Dina by Wednesday. / Dina will check the budget before Wednesday. / Dina, can you check the budget by Wednesday?|مهمة بلا اسم لا ينفذها أحد.
+>re|اختم الجملة بمسؤول وموعد: Dina، بحلول الأربعاء|The budget needs to be checked.|Dina will check the budget by Wednesday. / Dina, could you check the budget by Wednesday? / The budget needs to be checked by Dina by Wednesday. / Dina will check the budget before Wednesday. / Dina, can you check the budget by Wednesday?|مهمة بلا اسم لا ينفذها أحد.
 >fill|أكمل بصيغة raise|Before we finish, I'd like to ____ one more issue.|raise|نطرح موضوعًا: raise an issue.
 @p-b2-02|B2|News and the wider world|الأخبار والعالم
 >re|حولها إلى المبني للمجهول|People expect the government to announce new taxes.|The government is expected to announce new taxes. / New taxes are expected to be announced. / New taxes are expected to be announced by the government.|توقع غير منسوب.
@@ -46,11 +46,11 @@
 >tr|ترجم: لم أقصد أن أجرحك.||I didn't mean to hurt you. / I didn't mean to hurt your feelings. / I did not mean to hurt you.|mean to أقصد.
 >fix|صحح الجملة|I wish you will tell me the truth.|I wish you would tell me the truth. / I wish you'd tell me the truth.|بعد wish would.
 >fill|أكمل بكلمة واحدة|Can we clear the ____ about what happened on Friday?|air|نزيل سوء الفهم: clear the air.
->re|ابدأها بـ I understand that you|You're angry, and you have a reason.|I understand that you're angry. / I understand that you are angry. / I understand that you're angry, and you have a reason. / I understand that you're upset.|اعتراف قبل الشرح.
+>re|ابدأها بـ I understand that you|You're angry, and you have a reason.|I understand that you're angry. / I understand that you are angry. / I understand that you're angry, and you have a reason. / I understand that you're upset. / I understand that you have every reason to be angry. / I understand that you're angry for a reason.|اعتراف قبل الشرح.
 >say|يرفع صديقك صوته. اطلب منه أن تكملا حين يهدأ كلاكما||Let's talk when we're both calm. / Let's talk about this when we're both calmer. / Let's continue when we're both calm. / Can we talk when we're both calm? / Can we talk about this when we're both calmer? / Let's talk about it later when we're both calm. / Let's talk about this when we've both calmed down. / Let's talk when we've both calmed down.|we لا you.
 >fix|صحح الجملة|You should have to told me before.|You should have told me before. / You should have told me earlier.|should have ثم التصريف الثالث.
 >fill|أكمل بصيغة blame|There's no point in ____ each other.|blaming|بعد in ing.
->tr|ترجم: ما الذي كان يمكنني أن أفعله بشكل مختلف؟||What could I have done differently?|could have مع التصريف الثالث.
+>tr|ترجم: ما الذي كان يمكنني أن أفعله بشكل مختلف؟||What could I have done differently? / What could I have done in a different way?|could have مع التصريف الثالث.
 >re|حولها من لوم إلى طلب مستقبلي بـ Next time|You didn't call me.|Next time, please call me. / Next time, could you call me? / Next time, call me. / Next time please call me. / Next time, please call me first. / Next time, can you call me?|الماضي لا يتغير، والمرة القادمة تتغير.
 >say|اعترف بأنك كنت مخطئًا وأنه كان محقًا||I was wrong, and you were right. / You were right, and I was wrong. / I was wrong and you were right. / You were right and I was wrong. / I admit I was wrong. You were right. / You were right. I was wrong. / I was wrong. You were right.|جملة قصيرة لا تحتاج إلى but.
 >fix|صحح الجملة|Let's agree in a time that suits both of us.|Let's agree on a time that suits both of us. / Let's agree on a time that suits us both.|يأتي on بعد agree مع الشيء.
@@ -71,7 +71,7 @@
 >tr|ترجم: لو كنت قد نمت أبكر لما كنت متعبًا الآن.||If I had slept earlier, I wouldn't be tired now. / If I'd slept earlier, I wouldn't be tired now. / If I had gone to bed earlier, I wouldn't be tired now. / If I'd gone to bed earlier, I wouldn't be tired now.|سبب ماضٍ ونتيجة حاضرة.
 >fix|صحح الجملة|I'm used to drink water before breakfast.|I'm used to drinking water before breakfast. / I am used to drinking water before breakfast.|معتاد على: ing.
 >fill|أكمل بصيغة walk|My doctor suggested ____ for half an hour a day.|walking|suggest ثم ing.
->re|حولها إلى حقيقة حذرة بـ may|Too much screen time damages sleep.|Too much screen time may damage sleep.|لا تقطع بلا دليل.
+>re|خفف الجزم بـ may مع الفعل disrupt|Too much screen time damages sleep.|Too much screen time may disrupt sleep. / Excessive screen time may disrupt sleep.|لا تقطع بلا دليل.
 >say|تريد أن تعرف الآثار الجانبية لدواء. اسأل الصيدلي||Are there any side effects? / What are the side effects? / Does it have any side effects? / Does this have any side effects? / Does this medicine have any side effects?|الآثار الجانبية side effects، وغالبًا بالجمع.
 >tr|ترجم: من الأسهل أن تبدأ عادة جديدة من أن تترك عادة قديمة.||It's easier to start a new habit than to break an old one. / It is easier to start a new habit than to break an old one. / It's easier to start a new habit than to give up an old one. / It's easier to start a new habit than break an old one.|نكسر العادة: break.
 >fix|صحح الجملة|She recommended me to try yoga.|She recommended that I try yoga. / She recommended trying yoga. / She recommended I try yoga. / She recommended yoga to me.|recommend بلا شخص مباشرة.
@@ -88,7 +88,7 @@
 >fix|صحح الجملة|By Friday we will finished the first part.|By Friday we will have finished the first part. / By Friday we'll have finished the first part. / By Friday, we will have finished the first part.|مع by المستقبل التام.
 >re|انقلها إلى أسلوب رسمي بـ regret|Sorry we can't make the deadline.|We regret that we cannot meet the deadline. / We regret that we are unable to meet the deadline. / We regret that we will not be able to meet the deadline. / We regret that we can't meet the deadline.|الالتزام بالموعد: meet the deadline.
 >fill|أكمل بكلمة واحدة|We're running ____ schedule: two days late.|behind|متأخرون عن الجدول.
->tr|ترجم: كلما أسرعنا في إخبارهم كان أفضل.||The sooner we tell them, the better.|تركيب the … the.
+>tr|ترجم: كلما أسرعنا في إخبارهم كان أفضل.||The sooner we tell them, the better. / The earlier we tell them, the better. / The sooner we let them know, the better.|تركيب the … the.
 >fix|صحح الجملة|I am having a hard time to concentrate.|I am having a hard time concentrating. / I'm having a hard time concentrating.|have a hard time ثم ing.
 >say|طلب منك زميل مساعدة وأنت مشغول ساعة. اعرض وقتًا آخر||I'm busy right now, but I can help you in an hour. / I'm a little busy now. Can I help you in an hour? / Can it wait an hour? / I'm busy now, but I can help you in an hour. / Can I help you in an hour? / Can it wait for an hour? / I'm in the middle of something. Can it wait an hour?|رفض مؤقت لا رفض.
 >fill|أكمل بصيغة do|It needs to be ____ again from the beginning.|done|مبني للمجهول بعد need to.
@@ -97,15 +97,15 @@
 >fix|صحح الجملة|The client insisted to see the draft.|The client insisted on seeing the draft.|insist on ثم ing.
 >say|اكتشفت خطأ كبيرًا قبل التسليم بساعة. أخبر المديرة واعرض الحل||There's a mistake in the report, but I can fix it in time. / I found a mistake, but I can fix it in time. / I've found a serious mistake, but I can fix it in time. / I found a mistake in the report, but I can fix it in time. / I've found a mistake, but I can fix it in time. / I found a serious mistake, but I can fix it in time.|الخبر السيئ ومعه الحل.
 >fill|أكمل بكلمة واحدة|Let's not cut ____ just to save an hour.|corners|نختصر على حساب الجودة: cut corners.
->re|حولها من عذر إلى خطة: قبل ظهر الغد|I was too busy to finish it.|I'll finish it by noon tomorrow. / I'll have it ready by noon tomorrow. / I will finish it by noon tomorrow. / I'll finish it by tomorrow noon. / I'll finish it before noon tomorrow.|القارئ يريد الموعد.
+>re|حولها من عذر إلى خطة: بحلول ظهر الغد|I was too busy to finish it.|I'll finish it by noon tomorrow. / I'll have it ready by noon tomorrow. / I will finish it by noon tomorrow. / I'll finish it by tomorrow noon. / I'll finish it before noon tomorrow.|القارئ يريد الموعد.
 >tr|ترجم: أُعطينا أسبوعًا إضافيًا.||We were given an extra week. / We've been given an extra week. / We have been given an extra week. / We were given another week.|مبني للمجهول مع شخصين.
 >fix|صحح الجملة|The more we wait, more expensive it gets.|The more we wait, the more expensive it gets. / The longer we wait, the more expensive it gets.|the في الطرفين.
 >fill|أكمل بصيغة choose|Had I known, I would have ____ the other supplier.|chosen|choose ثم chosen.
 >say|انتهى المشروع أخيرًا. اشكر الفريق على عمل محدد||Thank you for staying late last week. / Thank you all for staying late last week. / Thanks for staying late this week. / Thank you for working so hard this week. / Thank you all for working over the weekend. / Thank you all for working so hard this week. / Thanks, everyone, for staying late last week.|شكر على فعل، لا كلام عام.
 >re|اجمعهما بـ in case|Save a copy. The system may crash.|Save a copy in case the system crashes. / Save a copy in case the system should crash.|in case ثم المضارع.
 @p-b2-06|B2|Say it more precisely|قلها بدقة أكبر
->re|استبدل very tired بكلمة واحدة|After the climb we were very tired.|After the climb we were exhausted. / After the climb, we were exhausted.|كلمة قوية بدل very.
->re|استبدل very angry بكلمة واحدة|My father was very angry.|My father was furious. / My father was livid.|furious شديد الغضب.
+>re|استبدل very tired بكلمة واحدة|After the climb we were very tired.|After the climb we were exhausted. / After the climb, we were exhausted. / After the climb we were drained.|كلمة قوية بدل very.
+>re|استبدل very angry بكلمة واحدة|My father was very angry.|My father was furious. / My father was livid. / My father was enraged. / My father was infuriated.|furious شديد الغضب.
 >re|استبدل got بفعل أدق|She got a letter from the bank.|She received a letter from the bank.|receive يتلقى.
 >fix|صحح الجملة: الكلمة القوية لا تأخذ very|The view was very amazing.|The view was amazing. / The view was absolutely amazing.|absolutely مع الصفات القوية.
 >fill|أكمل: affect أو effect|The new light had no ____ on their sleep.|effect|اسم بعد no.

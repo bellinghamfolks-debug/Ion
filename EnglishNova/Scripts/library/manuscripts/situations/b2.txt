@@ -115,7 +115,7 @@ T: Every teacher in the country has just gone quiet, Dawn. We know. | سكت ا�
 +can't stand|لا يطيق
 @b2-06|The Handover at Seven|تسليم المناوبة في السابعة
 =N:usf, M:usm
-N: Bed four, Mrs. Adeyemi, seventy-eight, hip operation yesterday. She had a good night. | السرير الرابع، السيدة أديمي، ثمانية وسبعون عامًا، عملية ورك أمس. نامت ليلة جيدة.
+N: Bed four, Mrs. Adeyemi, seventy-eight, hip operation yesterday. She had a good night. | السرير الرابع، السيدة أديمي، ثمانية وسبعون عامًا، عملية ورك أمس. قضت ليلة مريحة.
 M: Any pain? | أي ألم؟
 N: She says no. I don't believe her. She says no and holds the side of the bed. | تقول لا، ولا أصدقها. تقول لا وتمسك بحافة السرير.
 M: Has she had anything for it? | هل أخذت شيئًا له؟
@@ -127,7 +127,7 @@ N: Mr. Haas. He's allergic to penicillin, and it's on the red band. His daughter
 M: Nerves? | توتر؟
 N: Fourteen years. That's how long since they last spoke. | أربع عشرة سنة. هذه المدة منذ آخر كلام بينهما.
 M: Right. I'll find him a comb. | حسنًا. سأبحث له عن مشط.
-N: It's in his hand already. Go gently. | إنه في يده من قبل. كن لطيفًا.
+N: It's in his hand already. Go gently. | إنه في يدِه بالفعل. ترفّق به.
 ?Why should he ask Mrs. Adeyemi for a number?|She hides how much it hurts|She has trouble hearing words|She used to teach mathematics|تقول لا وتخفي الألم.
 ?What time was her last dose?|Two o'clock|Eight o'clock|Three o'clock|في الثانية.
 ?Why has Mr. Haas been awake since three?|He is anxious about seeing his daughter|His medicine keeps him awake|The bed next to him is noisy|لم يتكلما منذ أربع عشرة سنة.

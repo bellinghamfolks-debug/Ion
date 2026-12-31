@@ -4,7 +4,7 @@
   "title": "I suggest that he be told: the subjunctive",
   "titleAr": "صيغة الطلب الرسمية بعد that",
   "explain": [
-   "بعد أفعال الطلب والتوصية مثل insist وrecommend وdemand وسواها، وبعد it is essential that، يبقى الفعل في أصله مع كل الأشخاص: We recommend that he see a doctor. لا s ولا ماضٍ.",
+   "حين يكون المعنى طلبًا أو توصية نستخدم في الصيغة الأمريكية الرسمية أصل الفعل بعد الفاعل، مثل We recommend that he see a doctor. أما insist بمعنى يؤكد خبرًا فلا يفرض هذه الصيغة.",
    "النفي بـ not قبل الفعل مباشرة: that she not travel. والمبني للمجهول بـ be: that it be delayed. وفي الكلام اليومي يضع كثيرون should: that he should see."
   ],
   "forms": [
@@ -90,13 +90,13 @@
     "why": "مبني للمجهول بـ be."
    },
    {
-    "q": "\"He insists that she lives in Rome.\" Here the speaker ____.",
+    "q": "\"He insists that she lives in Rome.\" What is he insisting on?",
     "choices": [
-     "is sure it is a fact",
-     "wants her to move to Rome",
-     "forbids her to live in Rome"
+     "He maintains that she lives in Rome.",
+     "He wants her to move to Rome.",
+     "He forbids her to live in Rome."
     ],
-    "answer": "is sure it is a fact",
+    "answer": "He maintains that she lives in Rome.",
     "why": "lives بحرف s خبر، لا طلب."
    }
   ],
@@ -106,7 +106,8 @@
     "ask": "أعد كتابتها وابدأ بـ I recommend that",
     "given": "He should wait.",
     "answers": [
-     "I recommend that he wait."
+     "I recommend that he wait.",
+     "I recommend that he should wait."
     ],
     "why": "بلا s."
    },
@@ -115,7 +116,8 @@
     "ask": "أعد كتابتها وابدأ بـ They demanded that",
     "given": "\"You must return the money,\" they told her.",
     "answers": [
-     "They demanded that she return the money."
+     "They demanded that she return the money.",
+     "They demanded that she should return the money."
     ],
     "why": "بلا s ولا ماضٍ."
    },
@@ -124,7 +126,8 @@
     "ask": "أعد كتابتها وابدأ بـ It is essential that",
     "given": "He must not be told.",
     "answers": [
-     "It is essential that he not be told."
+     "It is essential that he not be told.",
+     "It is essential that he should not be told."
     ],
     "why": "not قبل be."
    },
@@ -133,7 +136,8 @@
     "ask": "حولها إلى المبني للمجهول وابدأ بـ We propose that",
     "given": "We propose cutting the budget.",
     "answers": [
-     "We propose that the budget be cut."
+     "We propose that the budget be cut.",
+     "We propose that the budget should be cut."
     ],
     "why": "be مع التصريف الثالث."
    },
@@ -201,7 +205,8 @@
     "ask": "أعد كتابتها وابدأ بـ The teacher insisted that",
     "given": "\"Rewrite the essay,\" the teacher told him.",
     "answers": [
-     "The teacher insisted that he rewrite the essay."
+     "The teacher insisted that he rewrite the essay.",
+     "The teacher insisted that he should rewrite the essay."
     ],
     "why": "الفعل في أصله."
    },

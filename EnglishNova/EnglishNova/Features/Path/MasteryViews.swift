@@ -43,7 +43,7 @@ struct UnitTestView: View {
 
     private func choice(_ item: LibraryQuiz, number: Int) -> some View {
         InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)"), systemImage: "questionmark.circle.fill") {
-            SpokenEnglish(item.q.replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) "))).font(.body.weight(.semibold))
+            SpokenEnglish(item.q.spokenGaps).font(.body.weight(.semibold))
             ForEach(item.choices, id: \.self) { option in
                 Button { answers[item.id] = option } label: {
                     HStack {

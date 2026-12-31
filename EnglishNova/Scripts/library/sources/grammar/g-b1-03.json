@@ -4,8 +4,8 @@
   "title": "Just, already, yet, still",
   "titleAr": "للتو، سبق أن، بعد، ما زال",
   "explain": [
-   "هذه الكلمات الأربع تصف الحدث بالنسبة إلى الآن: just حدث قبل لحظات، وalready أسرع مما توقعت، وyet لم يحدث إلى الآن، وstill مستمر.",
-   "موضعها مهم: just وalready قبل التصريف الثالث، وyet في آخر الجملة. ويقبل الأمريكيون الماضي البسيط معها أيضًا: I just ate."
+   "just تعني قبل قليل، وalready تفيد أن الأمر حصل بالفعل وقد يكون أبكر من المتوقع. ومع النفي تعني yet «حتى الآن». وفي Have you finished yet? نسأل «هل انتهيت؟» من غير جزم بالنتيجة. وتدل still على الاستمرار.",
+   "غالبًا ما تأتي just وalready قبل التصريف الثالث، وقد تأتي already في النهاية. وتشيع yet في آخر السؤال والنفي. ويقبل الأمريكيون الماضي البسيط معها أيضًا: I just ate."
   ],
   "forms": [
    {
@@ -129,7 +129,9 @@
     "answers": [
      "We've just arrived.",
      "We have just arrived.",
-     "We just arrived."
+     "We just arrived.",
+     "We just got here.",
+     "We've just gotten here."
     ],
     "why": "حدث قبل لحظات."
    },
@@ -161,7 +163,9 @@
      "No, thanks. I've already had one.",
      "No thanks, I've already had one.",
      "I've already had one, thanks.",
-     "Thanks, but I've already had one."
+     "Thanks, but I've already had one.",
+     "No, thanks. I already had one.",
+     "Thanks, but I've just had a cup."
     ],
     "why": "already مع have had."
    },

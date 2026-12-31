@@ -54,7 +54,9 @@
     "ask": "حولها إلى المبني للمجهول",
     "given": "Workers cut the wool in spring.",
     "answers": [
-     "The wool is cut in spring."
+     "The wool is cut in spring.",
+     "The wool is cut by workers in spring.",
+     "In spring, the wool is cut."
     ],
     "why": "لا يهم من."
    },

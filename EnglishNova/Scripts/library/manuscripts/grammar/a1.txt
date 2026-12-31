@@ -1,5 +1,5 @@
 @g-a1-01|A1|Am, is, are|أكون: am وis وare
-P: كل جملة إنجليزية تحتاج إلى فعل، حتى الجملة التي تخلو من الفعل في العربية. «أنا متعب» تصبح I am tired.
+P: في الجملة الخبرية الكاملة نحتاج عادةً إلى فعل. «أنا متعب» تصبح I am tired.
 P: اختر الصيغة حسب الفاعل، ثم اختصرها عند الكلام: I'm وyou're وshe's.
 F: I am / I'm|مع المتكلم وحده
 F: he, she, it is / he's|مع المفرد الغائب، ومع أي اسم مفرد مثل my car
@@ -17,8 +17,8 @@ E: We're ready to go. | نحن مستعدون للذهاب.
 ?My keys ____ in the kitchen.|are|is|am|كلمة keys جمع.
 ?Which question is right?|Is your sister at home?|Your sister is at home is?|At home your sister are?|نقدم is على الفاعل.
 ?I'm cold, but Sami ____ cold.|isn't|aren't|not|سامي مفرد، ونحتاج إلى الفعل مع النفي.
->tr|ترجم: أنا في الحافلة.||I'm on the bus.|نقول on the bus لأنك تقف وتمشي داخلها.
->tr|ترجم: أمي ليست غاضبة.||My mother isn't angry. / My mom isn't angry. / My mother is not angry.|النفي يأتي بعد is مباشرة.
+>tr|ترجم: أنا في الحافلة.||I'm on the bus.|نقول on the bus سواء كنت واقفًا أو جالسًا.
+>tr|ترجم: أمي ليست غاضبة.||My mother isn't angry. / My mom isn't angry. / My mother is not angry. / My mom isn't mad. / My mother isn't mad.|النفي يأتي بعد is مباشرة.
 >fill|أكمل بكلمة واحدة|The shops ____ open now.|are|كلمة shops جمع.
 >fix|صحح الجملة|My phone it is broken.|My phone is broken.|لا نكرر الفاعل بضمير بعده.
 >re|حولها إلى سؤال|The test is easy.|Is the test easy?|ينتقل is إلى أول السؤال.
@@ -45,9 +45,9 @@ E: I drink tea in the morning. | أشرب الشاي صباحًا.
 E: They sell shoes. | يبيعون الأحذية.
 !He is teacher.|He is a teacher.|المهنة اسم مفرد يُعد، فتحتاج إلى a.
 !It takes a hour.|It takes an hour.|حرف h في hour صامت، فالكلمة تبدأ بصوت متحرك.
-!I want a water, please.|I want water, please.|الماء لا يُعد هنا. وعند طلب زجاجة نقول a bottle of water.
+!I need a money.|I need money.|المال لا يُعد هنا.
 ?She works in ____ office near the bank.|an|a|no word|كلمة office تبدأ بصوت متحرك.
-?He wants to go to ____ university in Canada.|a|an|no word|تبدأ بصوت الياء رغم حرف u.
+?He studies at ____ university near my house.|a|an|no word|تبدأ بصوت الياء رغم حرف u.
 ?We eat ____ rice every day.|no word|a|an|الأرز لا يُعد.
 >tr|ترجم: عندي سؤال.||I have a question. / I've got a question.|كلمة question مفرد يُعد.
 >tr|ترجم: أختي ممرضة.||My sister is a nurse.|المهنة تأخذ a.
@@ -64,7 +64,7 @@ E: They sell shoes. | يبيعون الأحذية.
 <tr|ترجم: هل عندك سيارة؟||Do you have a car? / Have you got a car?|اسم مفرد يُعد وغير محدد.
 <re|حولها إلى المفرد وابدأ بـ It's|They're empty bottles.|It's an empty bottle.|تبدأ empty بصوت متحرك.
 @g-a1-03|A1|One and many|المفرد والجمع
-P: أغلب الأسماء تأخذ s في الجمع: book, books. وبعد s وsh وch وx نضيف es ونسمع مقطعًا جديدًا: box, boxes.
+P: أغلب الأسماء تأخذ s في الجمع: book, books. وإذا انتهت الكلمة بصوت مثل آخر bus وdish وwatch وbox أضفنا es وسمعنا مقطعًا جديدًا: box, boxes.
 P: بعض الكلمات الشائعة شاذة، واحفظها كما هي: man, men / woman, women / child, children / foot, feet. ولا يوجد مثنى: اثنان جمع مثل غيرهما.
 F: + s|car, cars
 F: + es|bus, buses / dish, dishes
@@ -91,7 +91,7 @@ E: People are kind here. | الناس لطفاء هنا.
 >fix|صحح الجملة|The childrens are asleep.|The children are asleep.|لا نضيف s إلى جمع شاذ.
 >fill|اكتب جمع baby|Both ____ are awake now.|babies|تتحول y إلى ies.
 >tr|ترجم: أحتاج إلى ساعتين.||I need two hours.|ساعتان جمع عادي بعد two.
->say|سألك البائع: How many tickets? اطلب أربع تذاكر بأدب||Four tickets, please. / Four, please.|بعد four يأتي الجمع.
+>say|سألك البائع: How many tickets? اطلب أربع تذاكر بأدب||Four tickets, please. / Four, please. / I'd like four tickets, please. / Can I have four tickets, please?|بعد four يأتي الجمع.
 <fix|صحح الجملة|She has two watch.|She has two watches.|بعد ch نضيف es.
 <re|غيّر a إلى six وما يلزم|There is a woman in the office.|There are six women in the office.|يتغير الفعل والاسم معًا.
 <fill|اكتب جمع country|He speaks about many ____.|countries|تتحول y إلى ies.
@@ -120,7 +120,7 @@ E: That's a good idea. | هذه فكرة جيدة.
 >re|حولها إلى الجمع|This chair is broken.|These chairs are broken.|تتغير ثلاث كلمات: these وchairs وare.
 >re|حولها إلى المفرد|Those boxes are empty.|That box is empty.|مفرد those هو that.
 >fix|صحح الجملة|These is my son.|This is my son.|شخص واحد قريب.
->say|اتصلت بصديقك. عرّفه باسمك: خالد||Hi, this is Khalid. / Hello, this is Khalid. / This is Khalid. / It's Khalid. / Hi, it's Khalid.|على الهاتف this is أو it's.
+>say|اتصلت بصديقك. عرّفه باسمك: خالد||Hi, this is Khalid. / Hello, this is Khalid. / This is Khalid. / It's Khalid. / Hi, it's Khalid. / Hello, it's Khalid. / Hi, this is Khalid speaking. / Khalid speaking.|على الهاتف this is أو it's.
 >fill|أكمل: الأطباق بعيدة عنك|Can you bring me ____ plates over there?|those|جمع بعيد.
 >tr|ترجم: ما هذا الصوت؟ وهو بعيد||What is that sound? / What's that sound? / What is that noise? / What's that noise?|صوت واحد بعيد.
 >fix|صحح الجملة|That apples are green.|Those apples are green.|كلمة apples جمع.
@@ -131,7 +131,7 @@ E: That's a good idea. | هذه فكرة جيدة.
 <fill|أكمل: الأوراق أمامك|____ papers are important. Keep them.|These|جمع قريب.
 @g-a1-05|A1|Every day: the present simple|كل يوم: المضارع البسيط
 P: نستعمل المضارع البسيط للعادات والحقائق: ما تفعله كل يوم، أو ما هو صحيح دائمًا.
-P: الفعل لا يتغير إلا مع he وshe وit، فيأخذ s. هذا الحرف صغير لكن غيابه من أكثر أخطاء العرب شيوعًا.
+P: مع he وshe وit والاسم المفرد مثل My sister نضيف غالبًا s إلى الفعل في الإثبات. انتبه إلى have التي تصبح has، وإلى صيغ be.
 F: I, you, we, they work|الفعل كما هو
 F: he, she, it works|أضف s
 F: goes, watches, washes|أضف es بعد o وch وsh وss وx
@@ -139,31 +139,31 @@ F: studies, tries|بعد حرف ساكن تتحول y إلى ies
 E: I wake up at six. | أستيقظ في السادسة.
 E: My sister works in a bank. | أختي تعمل في بنك.
 E: The bus comes every ten minutes. | تأتي الحافلة كل عشر دقائق.
-E: He watches football on Fridays. | يشاهد كرة القدم أيام الجمعة.
+E: He watches soccer on Fridays. | يشاهد كرة القدم أيام الجمعة.
 E: They live near the sea. | يعيشون قرب البحر.
-E: Water boils at 100 degrees. | يغلي الماء عند مئة درجة.
+E: At sea level, pure water boils at about 100 degrees Celsius. | عند مستوى سطح البحر يغلي الماء النقي عند نحو مئة درجة مئوية.
 !He live in Doha.|He lives in Doha.|مع he يأخذ الفعل s.
 !I am go to work by bus.|I go to work by bus.|لا نضع am قبل فعل في المضارع البسيط.
 !She study English.|She studies English.|تتحول y إلى ies.
 ?My father ____ tea after lunch.|drinks|drink|is drink|الأب مفرد غائب.
 ?Ali and Huda ____ in the same office.|work|works|are work|شخصان، أي they.
 ?Which one is a habit?|She goes to the gym on Mondays.|She is at the gym.|Go to the gym!|كل يوم اثنين يعني عادة.
->tr|ترجم: أشرب القهوة كل صباح.||I drink coffee every morning.|عادة متكررة.
+>tr|ترجم: أشرب القهوة كل صباح.||I drink coffee every morning. / I have coffee every morning. / Every morning I drink coffee.|عادة متكررة.
 >tr|ترجم: أخي يعمل في مطعم.||My brother works in a restaurant. / My brother works at a restaurant.|لا ننسَ s.
 >re|غيّر I إلى She وما يلزم|I go to school by bus.|She goes to school by bus.|فعل go يصبح goes.
 >re|غيّر They إلى He وما يلزم|They have a big garden.|He has a big garden.|فعل have يصبح has.
 >fix|صحح الجملة|My mother cook very well.|My mother cooks very well.|الأم مفرد غائب.
 >fill|اكتب الفعل teach بالصيغة المناسبة|Mr. Hill ____ math at our school.|teaches|بعد ch نضيف es.
 >fix|صحح الجملة|We are live in Muscat.|We live in Muscat.|احذف are.
->tr|ترجم: القطار يغادر في التاسعة.||The train leaves at nine. / The train leaves at 9.|الجداول الثابتة بالمضارع البسيط.
+>tr|ترجم: القطار يغادر في التاسعة.||The train leaves at nine. / The train leaves at 9. / The train leaves at nine o'clock.|الجداول الثابتة بالمضارع البسيط.
 >fill|اكتب الفعل carry بالصيغة المناسبة|He ____ his bag on his back.|carries|تتحول y إلى ies.
 >say|سألك زميل: What time do you start work? قل إنك تبدأ في الثامنة||I start at eight. / I start work at eight. / At eight. / I start at 8. / I start work at 8.|نستعمل at مع الساعة.
 <re|غيّر We إلى My uncle وما يلزم|We play chess on Sundays.|My uncle plays chess on Sundays.|الفاعل مفرد غائب.
-<fix|صحح الجملة|The shop open at nine.|The shop opens at nine.|المتجر it، فيأخذ الفعل s.
+<fix|صحح الجملة|The shop open at nine.|The shop opens at nine. / The shop is open at nine.|المتجر it، فيأخذ الفعل s.
 <tr|ترجم: هي تقرأ قبل النوم.||She reads before bed. / She reads before sleep. / She reads before she sleeps. / She reads before going to bed.|لا ننسَ s.
 <fill|اكتب الفعل wash بالصيغة المناسبة|Dad ____ the car every Saturday.|washes|بعد sh نضيف es.
 @g-a1-06|A1|Do, does, don't, doesn't|السؤال والنفي بـ do وdoes
-P: في المضارع البسيط لا يكفي رفع الصوت لتسأل. نضع do أو does أول السؤال، ويعود الفعل إلى أصله.
+P: لسؤال نعم أو لا مع فعل عادي في المضارع البسيط، ضع do أو does قبل الفاعل ثم أصل الفعل. مع be قدّمه مباشرةً، مثل Are you ready?
 P: حرف s يظهر مرة واحدة فقط: إما في does وإما في الفعل. لذلك نقول Does he work? لا Does he works?
 F: Do you / we / they work?|سؤال
 F: Does he / she / it work?|سؤال مع المفرد الغائب
@@ -189,16 +189,16 @@ E: What time do they open? | متى يفتحون؟
 >tr|ترجم: لا أفهم.||I don't understand. / I do not understand.|جملة ستحتاج إليها كثيرًا.
 >fix|صحح الجملة|My car don't start.|My car doesn't start.|السيارة it.
 >fix|صحح السؤال|How much it costs?|How much does it cost?|نضيف does ونحذف s.
->say|تريد أن تعرف هل يتكلم الموظف العربية. اسأله||Do you speak Arabic?|سؤال بـ do.
+>say|تريد أن تعرف هل يتكلم الموظف العربية. اسأله||Do you speak Arabic? / Can you speak Arabic?|سؤال بـ do.
 >fill|أكمل بكلمة واحدة|When ____ the bank usually close?|does|البنك مفرد.
 <re|حولها إلى سؤال|Your sister works at night.|Does your sister work at night?|تنتقل علامة المفرد إلى does.
 <tr|ترجم: هو لا يشرب القهوة.||He doesn't drink coffee. / He does not drink coffee.|بعد doesn't الفعل بلا s.
 <fix|صحح الجملة|She doesn't likes the color.|She doesn't like the color.|s مرة واحدة فقط.
 <tr|ترجم: ماذا تعني هذه الكلمة؟||What does this word mean?|كلمة word مفرد.
 @g-a1-07|A1|There is and there are|يوجد: there is وthere are
-P: حين تخبر عن وجود شيء لأول مرة ابدأ بـ There is أو There are، لا باسم المكان.
+P: من الطرق الشائعة لذكر وجود شيء أن تقول There is أو There are. ويمكن تقديم المكان، مثل In the room, there are two beds.
 P: انظر إلى الاسم الذي يأتي بعدها: مفرد أو لا يُعد مع is، وجمع مع are.
-F: There's a…|شيء واحد أو ما لا يُعد
+F: There's a chair / There's water|شيء واحد مع a، وما لا يُعد بلا a
 F: There are two…|أكثر من واحد
 F: Is there…? / Are there…?|سؤال
 F: There isn't any… / There aren't any…|نفي
@@ -221,9 +221,9 @@ E: Are there any questions? | هل توجد أسئلة؟
 >fix|صحح الجملة|There is two windows in my room.|There are two windows in my room.|نافذتان جمع.
 >fix|صحح الجملة|Have a hospital in this town.|There is a hospital in this town. / There's a hospital in this town.|لا نستعمل have للوجود.
 >fill|أكمل بكلمتين|Excuse me, ____ any free tables?|are there|كلمة tables جمع.
->say|في الفندق، اسأل عن وجود واي فاي في الغرفة||Is there Wi-Fi in the room? / Is there WiFi in the room? / Is there any Wi-Fi in the room?|كلمة Wi-Fi لا تُعد.
->tr|ترجم: توجد ثلاث رسائل لك.||There are three messages for you.|الجمع مع are.
->fill|أكمل بكلمتين|____ a letter for you on the table.|There's / There is|رسالة واحدة.
+>say|في الفندق، اسأل عن وجود واي فاي في الغرفة||Is there Wi-Fi in the room? / Is there WiFi in the room? / Is there any Wi-Fi in the room? / Does the room have Wi-Fi? / Do you have Wi-Fi in the room?|كلمة Wi-Fi لا تُعد.
+>tr|ترجم: توجد ثلاث رسائل لك.||There are three messages for you. / There are three letters for you.|الجمع مع are.
+>fill|أكمل بكلمتين، أو بكلمة مختصرة|____ a letter for you on the table.|There's / There is|رسالة واحدة.
 <fix|صحح الجملة|There are a mistake in the bill.|There is a mistake in the bill. / There's a mistake in the bill.|خطأ واحد.
 <tr|ترجم: لا يوجد وقت.||There isn't time. / There's no time. / There is no time. / There isn't any time.|الوقت لا يُعد.
 <re|حولها إلى سؤال|There are stairs at the entrance.|Are there stairs at the entrance?|يتقدم are على there.
@@ -242,7 +242,7 @@ E: The dog is eating its dinner. | الكلب يأكل عشاءه.
 E: This is my uncle's shop. | هذا متجر عمي.
 E: That coat isn't mine. | ذلك المعطف ليس لي.
 !Sara loves his mother.|Sara loves her mother.|المالك سارة، فنقول her.
-!The car of Ali is new.|Ali's car is new.|مع الأشخاص نستعمل 's.
+!Ali car is new.|Ali's car is new.|ضع علامة الملكية بعد اسم علي.
 !It's you're bag.|It's your bag.|you're تعني you are.
 ?Tom is with ____ wife.|his|her|he's|المالك توم.
 ?We love ____ new neighbors.|our|us|we|قبل الاسم نستعمل our.
@@ -255,9 +255,9 @@ E: That coat isn't mine. | ذلك المعطف ليس لي.
 >fix|صحح الجملة|What is the name of you?|What is your name? / What's your name?|نضع your قبل الاسم.
 >fill|أكمل بكلمة ملكية|The company changed ____ logo.|its / their|المالك شيء، ولا فاصلة عليا في its. ويقول كثيرون their مع الشركات.
 >tr|ترجم: أطفالنا في المدرسة.||Our children are at school. / Our kids are at school. / Our children are in school. / Our kids are in school.|كلمة our لا تتغير.
->say|وجدت حقيبة في الصف. اسأل زميلك هل هي له||Is this bag yours? / Is this your bag? / Is it yours? / Is this yours?|yours بلا اسم، وyour قبل الاسم.
+>say|وجدت حقيبة في الصف. اسأل زميلك هل هي له||Is this bag yours? / Is this your bag? / Is it yours? / Is this yours? / Is that your bag? / Is the bag yours?|yours بلا اسم، وyour قبل الاسم.
 >fill|أكمل: الأخت لها ابن|My sister and ____ son live in London.|her|المالكة أختي.
-<fix|صحح الجملة|This is the house of my friend Omar.|This is my friend Omar's house.|نلحق 's بآخر اسم الشخص.
+<re|أعد كتابتها بصيغة الملكية القصيرة: اسم Omar وبعده 's|This is the house of my friend Omar.|This is my friend Omar's house.|نلحق 's بآخر اسم الشخص.
 <tr|ترجم: أمه طبيبة.||His mother is a doctor. / His mom is a doctor. / His mother's a doctor.|المالك رجل.
 <re|أعد كتابتها بكلمة hers|This is her umbrella.|This umbrella is hers.|بلا اسم بعد hers، ولا فاصلة عليا.
 <fill|أكمل: النظارة لك أنت|You left ____ glasses on the table.|your|قبل الاسم.
@@ -267,7 +267,7 @@ P: العربية تستعمل «أطبخ» للعادة وللآن. الإنج�
 F: I'm / she's / they're + ing|يحدث الآن
 F: isn't / aren't + ing|لا يحدث الآن
 F: Are you… ing?|سؤال
-F: make → making / sit → sitting|تُحذف e، ويتكرر الحرف الأخير بعد حركة قصيرة
+F: make → making / sit → sitting|تُحذف e الصامتة. ويتكرر الحرف الأخير بعد حركة قصيرة واحدة، إلا w وx وy
 E: I'm waiting for the bus. | أنتظر الحافلة.
 E: She's talking on the phone. | تتكلم في الهاتف.
 E: The baby is sleeping. | الطفل نائم.
@@ -276,12 +276,12 @@ E: It isn't raining now. | لا تمطر الآن.
 E: They're making dinner. | يحضّرون العشاء.
 !I cooking now.|I'm cooking now.|لا بد من am قبل cooking.
 !She is work now.|She is working now.|بعد is نحتاج إلى ing.
-!I am drinking tea every day.|I drink tea every day.|العادة بالمضارع البسيط.
+!I am drink tea every day.|I drink tea every day.|لوصف عادة مستقرة نستعمل المضارع البسيط.
 ?Shh! The baby ____.|is sleeping|sleeps|sleeping|يحدث الآن.
 ?He usually walks, but today he ____.|is driving|drives|driving|كلمة today تعني حالة مختلفة الآن.
 ?____ you listening to me?|Are|Do|Is|مع ing نستعمل are.
 >tr|ترجم: أنا أطبخ الآن.||I'm cooking now. / I'm cooking. / I'm cooking right now.|يحدث الآن.
->tr|ترجم: ماذا تفعل؟ أي الآن||What are you doing? / What are you doing now?|كلمة السؤال ثم are.
+>tr|ترجم: ماذا تفعل؟ أي الآن||What are you doing? / What are you doing now? / What are you doing right now?|كلمة السؤال ثم are.
 >re|غيّر every day إلى now وما يلزم|She reads the news every day.|She is reading the news now. / She's reading the news now. / Now she's reading the news.|من عادة إلى حدث الآن.
 >fix|صحح الجملة|They are play in the garden.|They are playing in the garden.|بعد are نحتاج إلى ing.
 >fill|اكتب الفعل sit بالصيغة المناسبة|Who is ____ in my chair?|sitting|يتكرر حرف t.
@@ -296,7 +296,7 @@ E: They're making dinner. | يحضّرون العشاء.
 <fill|اكتب الفعل run بالصيغة المناسبة|Why are you ____? The bus isn't here yet.|running|يتكرر حرف n.
 @g-a1-10|A1|Can and can't|أستطيع ولا أستطيع
 P: بعد can يأتي الفعل كما هو، بلا to وبلا s، ومع كل الأشخاص: She can swim.
-P: نستعملها للقدرة وللطلب وللإذن. عند السمع انتبه: can تُنطق خفيفة وسريعة، أما can't فتُنطق كاملة وواضحة.
+P: نستعملها للقدرة وللطلب وللإذن. غالبًا ما تضعف can قبل الفعل، وقد تُنبر للتأكيد. انتبه لنبر can't وسياق النفي، فقد لا تسمع التاء الأخيرة بوضوح.
 F: can + فعل|قدرة
 F: can't + فعل|عدم قدرة أو منع
 F: Can you…?|طلب
@@ -314,19 +314,19 @@ E: How can I help? | كيف أساعد؟
 ?You want to pay by card. What do you ask?|Can I pay by card?|Do I pay can by card?|I can pay by card you?|استئذان بـ Can I.
 ?The shop is closed. We ____ buy milk now.|can't|can|don't can|المتجر مغلق.
 >tr|ترجم: أستطيع أن أسبح.||I can swim.|بلا to.
->tr|ترجم: هل يمكنك أن تكرر ذلك من فضلك؟||Can you repeat that, please? / Can you repeat that please? / Can you please repeat that? / Can you say that again, please?|جملة مفيدة في كل محادثة.
+>tr|ترجم: هل يمكنك أن تكرر ذلك من فضلك؟||Can you repeat that, please? / Can you repeat that please? / Can you please repeat that? / Can you say that again, please? / Could you repeat that, please? / Could you please repeat that?|جملة مفيدة في كل محادثة.
 >re|حولها إلى سؤال|He can play the guitar.|Can he play the guitar?|يتقدم can.
 >re|حولها إلى نفي|I can find my glasses.|I can't find my glasses. / I cannot find my glasses.|cannot كلمة واحدة.
 >fix|صحح الجملة|Can you to call me later?|Can you call me later?|احذف to.
->say|في المقهى، اطلب كوب ماء بـ Can I||Can I have a glass of water, please? / Can I have a glass of water? / Can I get a glass of water, please? / Can I have some water, please? / Can I have water, please?|طلب مهذب.
+>say|في المقهى، اطلب كوب ماء بـ Can I||Can I have a glass of water, please? / Can I have a glass of water? / Can I get a glass of water, please? / Can I have some water, please? / Can I have water, please? / Can I get a glass of water? / Can I have a cup of water, please? / Can I get a cup of water, please?|طلب مهذب.
 >fix|صحح الجملة|My sister cans cook.|My sister can cook.|بلا s.
 >fill|أكمل بكلمة واحدة|It's too dark. I ____ see anything.|can't / cannot|عدم قدرة.
 >tr|ترجم: لا يمكنك التدخين هنا.||You can't smoke here. / You cannot smoke here.|منع.
->say|تريد فتح النافذة. استأذن||Can I open the window? / Can I open the window, please? / Can I please open the window?|استئذان.
+>say|تريد فتح النافذة. استأذن||Can I open the window? / Can I open the window, please? / Can I please open the window? / May I open the window? / Could I open the window?|استئذان.
 <tr|ترجم: هل تستطيع أن تسمعني؟||Can you hear me?|سؤال شائع في المكالمات.
 <fix|صحح الجملة|He can speaks French.|He can speak French.|الفعل بلا s بعد can.
 <re|حولها إلى سؤال|We can leave early.|Can we leave early?|يتقدم can.
-<fill|أكمل بكلمتين|Where ____ buy a ticket?|can I / can we / can you|بعد كلمة السؤال يأتي can ثم الفاعل.
+<fill|أكمل بكلمتين: can ثم I أو we أو you|Where ____ buy a ticket?|can I / can we / can you|بعد كلمة السؤال يأتي can ثم الفاعل.
 @g-a1-11|A1|Me, him, her, them|ضمائر المفعول
 P: الضمير الذي يفعل يختلف عن الضمير الذي يقع عليه الفعل: I call him, he calls me.
 P: بعد حروف الجر نستعمل ضمير المفعول أيضًا: with me, for them.
@@ -348,7 +348,7 @@ E: Tell me everything. | أخبرني بكل شيء.
 ?Wait for ____!|us|we|our|بعد حرف الجر for.
 >tr|ترجم: أحبها.||I love her.|مفعول به لامرأة.
 >tr|ترجم: ساعدني من فضلك.||Please help me. / Help me, please. / Help me please.|المفعول me.
->re|ضع ضميرًا بدل الأسماء الثلاثة|Ali sees Mona and Huda.|He sees them.|علي فاعل، ومنى وهدى مفعول به.
+>re|ضع ضميرًا مكان علي وضميرًا آخر مكان منى وهدى معًا|Ali sees Mona and Huda.|He sees them.|علي فاعل، ومنى وهدى مفعول به.
 >re|ضع ضميرين بدل الاسمين|My sister calls my father.|She calls him.|الأخت فاعل والأب مفعول به.
 >fix|صحح الجملة|My friend waits for I.|My friend waits for me.|بعد for نستعمل me.
 >fix|صحح الجملة|These are good dates. Try it.|These are good dates. Try them.|التمر هنا جمع dates.
@@ -356,7 +356,7 @@ E: Tell me everything. | أخبرني بكل شيء.
 >say|سألك صديق: Do you know Mr. Hassan? قل نعم، أعرفه||Yes, I know him. / Yes, I do. I know him. / Yes, I know him well.|مفعول به لرجل.
 >tr|ترجم: تعال معي.||Come with me.|بعد with نستعمل me.
 >fill|أكمل بضمير|We're lost. Can you help ____?|us|المتكلمون.
-<re|ضع ضميرين بدل الاسمين|The teacher likes the students.|She likes them. / He likes them.|الطلاب مفعول به وجمع.
+<re|ضع ضميرين بدل الاسمين|The teacher likes the students.|She likes them. / He likes them. / They like them.|الطلاب مفعول به وجمع.
 <fix|صحح الجملة|This gift is for she.|This gift is for her.|بعد for.
 <tr|ترجم: لا أعرفهم.||I don't know them. / I do not know them.|مفعول به جمع.
 <fill|أكمل بضمير|Your brother is outside. Call ____.|him|مفعول به لرجل.
@@ -371,7 +371,7 @@ E: Take the second street on the right. | خذ الشارع الثاني على 
 E: Don't forget your passport. | لا تنسَ جوازك.
 E: Please sit down. | تفضل بالجلوس.
 E: Let's start again. | لنبدأ من جديد.
-E: Be careful, the floor is wet. | انتبه، الأرض مبللة.
+E: Be careful. The floor is wet. | انتبه، الأرض مبللة.
 E: Don't be late. | لا تتأخر.
 !You go straight and you turn right. Please!|Go straight and turn right, please.|التعليمات تبدأ بالفعل بلا you.
 !Not open the window.|Don't open the window.|النهي بـ Don't.
@@ -388,7 +388,7 @@ E: Don't be late. | لا تتأخر.
 >fill|أكمل بكلمة واحدة|____ your hands before you eat.|Wash / Clean|تعليمات تبدأ بالفعل.
 >tr|ترجم: كن حذرًا.||Be careful.|الأمر من is هو be.
 >re|اجعلها اقتراحًا لك ولصديقك|We can walk to the hotel.|Let's walk to the hotel.|نبدأ بـ Let's.
->say|صديقك يخرج وهاتفه على الطاولة. نبهه ألا ينساه||Don't forget your phone! / Don't forget your phone.|نهي للتنبيه.
+>say|صديقك يخرج وهاتفه على الطاولة. نبهه ألا ينساه||Don't forget your phone! / Don't forget your phone. / Don't leave your phone behind! / Remember your phone!|نهي للتنبيه.
 <tr|ترجم: اتصل بي غدًا.||Call me tomorrow.|أمر بلا فاعل.
 <fix|صحح الجملة|Let's not to argue.|Let's not argue.|لا to بعد let's not.
 <re|حولها إلى نهي|Wait for me.|Don't wait for me. / Do not wait for me.|نضع Don't.

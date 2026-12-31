@@ -4,7 +4,7 @@
   "title": "One and many",
   "titleAr": "المفرد والجمع",
   "explain": [
-   "أغلب الأسماء تأخذ s في الجمع: book, books. وبعد s وsh وch وx نضيف es ونسمع مقطعًا جديدًا: box, boxes.",
+   "أغلب الأسماء تأخذ s في الجمع: book, books. وإذا انتهت الكلمة بصوت مثل آخر bus وdish وwatch وbox أضفنا es وسمعنا مقطعًا جديدًا: box, boxes.",
    "بعض الكلمات الشائعة شاذة، واحفظها كما هي: man, men / woman, women / child, children / foot, feet. ولا يوجد مثنى: اثنان جمع مثل غيرهما."
   ],
   "forms": [
@@ -190,7 +190,9 @@
     "given": "",
     "answers": [
      "Four tickets, please.",
-     "Four, please."
+     "Four, please.",
+     "I'd like four tickets, please.",
+     "Can I have four tickets, please?"
     ],
     "why": "بعد four يأتي الجمع."
    }

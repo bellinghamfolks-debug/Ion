@@ -1,5 +1,5 @@
 @m-b2-01|B2|Disagree with Your Boss|خالف مديرك في الرأي|work
-S: مديرتك تريد إطلاق المنتج يوم الخميس، وأنت تعرف أن فيه عيبًا لم يُصلح.
+S: مديرتك وعدت عميلًا مهمًا بإطلاق المنتج يوم الخميس. وأنت تعرف عيبًا لم يُصلح: عميل من كل عشرة سيفقد الطلب الذي كتبه، والإصلاح يحتاج إلى خمسة أيام.
 R: You are the boss. You promised the launch to an important customer. Push back twice. Accept a delay only if you hear the risk clearly and get an alternative.
 Q: We're launching on Thursday. I hope that's not going to be a problem. | سنطلق المنتج يوم الخميس. أرجو ألا تكون هذه مشكلة.
 N: قل المخاطرة بوضوح ومن سيتأثر بها.
@@ -31,9 +31,9 @@ M: He had signed for someone he trusted, too. | وكان هو أيضًا قد و
 M: What I can do is sit down with you on Saturday and go through the numbers, line by line. | ما أستطيعه هو أن أجلس معك يوم السبت ونراجع الأرقام سطرًا سطرًا.
 M: There may be a smaller loan that doesn't need a second name. I hope you can live with that answer. | ربما يوجد قرض أصغر لا يحتاج إلى اسم ثانٍ. أرجو أن تتقبل هذا الجواب.
 @m-b2-03|B2|Explain a Graph Without Showing It|اشرح رسمًا بيانيًا بالكلام|work
-S: تتصل بزميلة تقود سيارتها، وعليك أن تشرح لها رسم المبيعات لسنة كاملة.
+S: اشرح المبيعات لزميلة لا تستطيع فتح الرسم. ارتفعت بنحو 2 بالمئة شهريًا من يناير إلى مايو، ثم انخفضت بنحو الثلث في يونيو بسبب غرق المستودع وتعطل الشحنات. تعافت بحلول سبتمبر وسجل ديسمبر أعلى مبيعات في تاريخ الشركة.
 R: You are driving and can't look at anything. Ask what happened in the summer, and ask for one sentence to remember.
-Q: I can't open the file, I'm driving. Just talk me through it. | لا أستطيع أن أفتح الملف، أنا أقود. اشرحه لي بالكلام.
+Q: I can't open the file while I'm driving. Just talk me through it. | لا أستطيع أن أفتح الملف، أنا أقود. اشرحه لي بالكلام.
 N: ابدأ بالصورة العامة قبل التفاصيل.
 N: صف التغيرات بأفعال دقيقة وأسبابها.
 N: لخّص في جملة واحدة.
@@ -41,10 +41,10 @@ N: لخّص في جملة واحدة.
 *rose steadily|ارتفعت باطراد
 *fell sharply|هبطت بحدة
 *If you remember one thing|إن تذكرت شيئًا واحدًا
-M: Overall it's a good year with one deep hole in the middle. | إجمالًا هي سنة جيدة في وسطها حفرة عميقة.
+M: Overall it's a good year with one deep hole in the middle. | كان العام جيدًا إجمالًا، رغم هبوط حاد في منتصفه.
 M: Sales rose steadily from January to May, by about two percent a month. | ارتفعت المبيعات باطراد من يناير إلى مايو بنحو اثنين بالمئة شهريًا.
 M: In June they fell sharply, by almost a third, because the warehouse flooded and we couldn't deliver. | وفي يونيو هبطت بحدة، بنحو الثلث، لأن الماء غمر المستودع فلم نستطع التسليم.
-M: They recovered by September, and December was the best month we've ever had. | ثم تعافت قبل سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا.
+M: They recovered by September, and December was the best month we've ever had. | ثم تعافت بحلول سبتمبر، وكان ديسمبر أفضل شهر في تاريخنا.
 M: If you remember one thing: people didn't stop wanting the product. We stopped sending it. | إن تذكرت شيئًا واحدًا: لم يتوقف الناس عن طلب المنتج، بل توقفنا نحن عن إرساله.
 @m-b2-04|B2|Handle an Unfair Accusation|رد على اتهام غير عادل|work
 S: زميل يقول أمام الفريق إنك لم ترسل الملف، والملف وصله قبل يومين.
@@ -80,7 +80,7 @@ M: Tim, you don't think it'll work. What would have to change for you to support
 M: A script with the same questions. Fair point. | نص بأسئلة موحدة. ملاحظة منصفة.
 M: So we've agreed: Tim writes the questions today, Amal calls on Monday, and we meet again on Wednesday. | إذن اتفقنا: يكتب تيم الأسئلة اليوم، وتتصل أمل يوم الاثنين، ونجتمع مجددًا يوم الأربعاء.
 @m-b2-06|B2|Speculate About a Mystery|خمّن سر حدث غريب|stories
-S: وصلتك رسالة ورقية من الخارج، بلا اسم، وفيها مفتاح وصورة بيت لا تعرفه.
+S: وصلك ظرف من الخارج عليه اسمك الصحيح بلا اسم مرسل. فيه مفتاح قديم ثقيل يحمل الرقم 14 وصورة بيت مجهول. افترض تفسيرين واستند إلى تفصيل لكل منهما.
 R: You are a friend who loves mysteries. Suggest wild theories. Ask for the evidence each time the learner guesses.
 Q: A key and a photo? And no name? Open it again! What else is there? | مفتاح وصورة؟ وبلا اسم؟ افتحها مرة أخرى! ماذا فيها أيضًا؟
 N: صف ما وجدته بدقة.
@@ -144,7 +144,7 @@ M: Then my manager said, "Congratulations, nothing's going to change," and I hea
 M: Looking back, I wasn't brave. I was more afraid of that sentence than of being poor. | حين أنظر إلى الوراء لم أكن شجاعًا. كنت أخاف تلك الجملة أكثر من الفقر.
 M: If I hadn't put the pen down, I'd never have opened the workshop, and we wouldn't be talking now. | لو لم أكن وضعت القلم لما فتحت الورشة قط، ولما كنا نتكلم الآن.
 @m-b2-10|B2|Ask for a Raise|اطلب زيادة في راتبك|work
-S: صرت تقوم بعمل زميل رحل منذ ستة أشهر، وراتبك لم يتغير.
+S: رحل زميلك بيتر قبل ستة أشهر، وصرت تقوم بعمله مع عملك. توليت أحد عشر من عملائه، وبقي معكم عشرة منهم. راتبك لم يتغير، وتريد زيادة 12 بالمئة.
 R: You are a manager with a limited budget. You value the employee. First say that this is a bad time. You can offer half now and half in six months.
 Q: You asked for twenty minutes. What's on your mind? | طلبت عشرين دقيقة. ما الذي يشغلك؟
 N: اذكر ما تغير في عملك بأدلة وأرقام.
@@ -192,7 +192,7 @@ M: After that, every time I praised him, it sounded like a favor. | بعد ذل�
 M: It cost us a very good designer, who left, and in the end it cost me the friend. | كلّفنا ذلك مصممة ممتازة رحلت، وكلفني في النهاية الصديق.
 M: Ever since, I've said the awkward thing on the first day. It takes one minute. | ومنذ ذلك الحين وأنا أقول الشيء المحرج في اليوم الأول. يستغرق دقيقة واحدة.
 @m-b2-13|B2|Mediate Between Two Neighbors|أصلح بين جارين|home
-S: جارة تعزف التشيلو مساءً، وجار يعمل من الفجر. طلبا منك أن تحكم بينهما.
+S: لينا تعمل طوال النهار وتعزف التشيلو في المساء استعدادًا لحفل في مايو. وماركوس يستيقظ في الرابعة والنصف فجرًا ولا ينام من الصوت. طلبا منك أن تحكم بينهما.
 R: Play both neighbors in turn: Lena, who plays the cello and has a concert in May; and Marcus, who starts work at five in the morning. Each says that the other is selfish.
 Q: Marcus: She plays until eleven at night. Tell her! | ماركوس: إنها تعزف حتى الحادية عشرة ليلًا. قل لها!
 N: لخّص موقف كل طرف بإنصاف حتى يوافق عليه.
@@ -208,8 +208,8 @@ M: So nobody here is being selfish. What matters to you is sleep, and what matte
 M: Would it help if Lena played from seven to nine, in the room on the street side? | هل يساعد لو عزفت لينا من السابعة إلى التاسعة في الغرفة المطلة على الشارع؟
 M: Let's do that until the concert and then talk again. Marcus, I hear there's a free ticket. | لنفعل ذلك حتى الحفل ثم نتكلم مجددًا. ماركوس، سمعت أن هناك تذكرة مجانية.
 @m-b2-14|B2|Talk About a News Story|ناقش خبرًا|meeting people
-S: زميل يخبرك بخبر صادم قرأ عنوانه فقط، وأنت قرأت المقال كله.
-R: You read only a headline: "Scientists: coffee is bad for memory." You are sure it is true. Defend it, then ask what the article really said.
+S: يقول عنوان خبر تدريبي إن القهوة تدمّر الذاكرة. اختبر الباحثون ثلاثين طالبًا في فترة بعد الظهر من يوم واحد. كان الطلاب جميعًا قد ناموا نومًا سيئًا في الليلة السابقة. كان الفرق طفيفًا ودعا الباحثون إلى دراسة أكبر. اشرح لزميل قرأ العنوان وحده ما تثبته هذه المعلومات.
+R: You read only the headline "Coffee destroys your memory." Defend the headline, then ask what the article actually found.
 Q: Did you hear? Coffee destroys your memory. Scientists proved it. | هل سمعت؟ القهوة تدمر الذاكرة. أثبت العلماء ذلك.
 N: انقل ما قاله المقال بدقة وحذر.
 N: وضّح الفرق بين العنوان والمحتوى.
@@ -253,7 +253,7 @@ N: اطلب خطوة تالية ووسيلة بديلة الآن.
 M: I could, but I'm traveling alone, and I'd like to buy my ticket on my own, as I did last month. | أستطيع، لكنني مسافر وحدي، وأود أن أشتري تذكرتي وحدي كما فعلت الشهر الماضي.
 M: Since the last update, my phone can't read the payment button. What it says is just "button," three times. | منذ التحديث الأخير لا يستطيع هاتفي أن يقرأ زر الدفع. ما يقوله هو «زر» فقط، ثلاث مرات.
 M: To repeat it, turn on the screen reader, choose any train, and swipe to the bottom of the page. | لتكرار المشكلة شغّل قارئ الشاشة واختر أي قطار ومرر إلى أسفل الصفحة.
-M: The three buttons need names. For a programmer that's a few minutes of work. | تحتاج الأزرار الثلاثة إلى أسماء. وهذا عمل دقائق قليلة لمبرمج.
+M: The three buttons need names. Could you log this issue and give me a reference number? | تحتاج الأزرار الثلاثة إلى أسماء. هل تسجّلون المشكلة وتزوّدونني برقم البلاغ؟
 M: In the meantime, can you sell me the ticket by phone, without the extra fee? | وحتى ذلك الحين، هل تبيعني التذكرة بالهاتف دون الرسم الإضافي؟
 @m-b2-17|B2|Answer a Sensitive Question|أجب عن سؤال حساس|meeting people
 S: قريب بعيد يسألك في مناسبة عائلية: لماذا لم تتزوج حتى الآن؟ أو كم راتبك؟
@@ -272,7 +272,7 @@ M: Speaking of money, is it true that you sold the old car? I loved that car. | 
 M: You drove us to the sea in it, with the doors tied shut. | أخذتنا بها إلى البحر وأبوابها مربوطة بحبل.
 M: And how is your garden? My mother still talks about your figs. | وكيف حال حديقتك؟ ما زالت أمي تتحدث عن تينك.
 @m-b2-18|B2|Pitch an Idea in One Minute|اعرض فكرة في دقيقة|work
-S: صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك.
+S: صادفت مديرة الشركة في المصعد، ومعك دقيقة واحدة لتعرض فكرتك. اختر فكرة تعرفها، أو استعمل هذه: متاجركم ترمي 300 رغيف كل أسبوع وتدفع لمن يأخذها، وتقترح بيعها بنصف السعر بعد السادسة.
 R: You are the head of the company, in an elevator. You have one minute. Ask one hard question: "Why hasn't anyone done this already?"
 Q: Ninth floor? Me too. What are you working on? | الطابق التاسع؟ وأنا أيضًا. على ماذا تعمل؟
 N: ابدأ بالمشكلة لا بالحل.
@@ -288,7 +288,7 @@ M: It hasn't been done because nobody sees both numbers. The shop sees the bread
 M: All I need is one shop for four weeks. | كل ما أحتاج إليه هو متجر واحد لأربعة أسابيع.
 M: This is your floor. May I send you half a page this afternoon? | هذا طابقك. هل أرسل إليك نصف صفحة بعد ظهر اليوم؟
 @m-b2-19|B2|Compare Two Offers|قارن بين عرضين|work
-S: وصلك عرضا عمل: واحد براتب أعلى وبعيد، والآخر أقرب وأقل راتبًا.
+S: وصلك عرضا عمل. الأول راتبه أعلى بالثلث، لكنه يبعد تسعين دقيقة، ولم يعجبك جو المقابلة. الثاني قريب من بيتك ومن راتبك الحالي، وخرجت من مقابلته سعيدًا.
 R: You are an older friend who has changed jobs five times. Don't give advice at first. Ask "And how did you feel when you left the building?"
 Q: Two offers? That's a nice problem. Which way are you leaning? | عرضان؟ هذه مشكلة جميلة. إلى أيهما تميل؟
 N: قارن بينهما بمعيارين على الأقل.

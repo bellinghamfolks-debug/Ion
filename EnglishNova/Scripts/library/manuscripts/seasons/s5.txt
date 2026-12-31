@@ -34,7 +34,7 @@ Narrator: She was halfway down the stairs before she realized that, for the firs
 =Lina:yf, Vale:usm, Priya:usf
 Lina: Dear all, London is very large, and nobody in it has said good morning to me on purpose. | أعزائي جميعًا، لندن كبيرة جدًا، ولم يقل لي فيها أحد صباح الخير عمدًا.
 Lina: There are eleven of us in the class. They all seem to have been making documentaries since they were in their cradles. | نحن أحد عشر في الصف. يبدو أنهم جميعًا يصنعون الأفلام الوثائقية منذ كانوا في المهد.
-Vale: Five minutes, by the end of term. One sound that you can't explain. If you can explain it, choose another. | خمس دقائق قبل نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره.
+Vale: Five minutes, by the end of term. One sound that you can't explain. If you can explain it, choose another. | مطلوب تسجيل مدته خمس دقائق، وموعد التسليم نهاية الفصل. صوت واحد لا تستطيعون تفسيره. وإن استطعتم تفسيره فاختاروا غيره.
 Priya: What if we find the explanation halfway through? | وماذا لو وجدنا التفسير في منتصف الطريق؟
 Vale: Then you'll have a much better five minutes, and a much worse month. | عندها ستحصلين على خمس دقائق أفضل بكثير وشهر أسوأ بكثير.
 Lina: I thought of the bell at once, and I said nothing, which I've noticed is what I do here. | فكرت في الجرس فورًا ولم أقل شيئًا، وقد لاحظت أن هذا ما أفعله هنا.
@@ -50,7 +50,7 @@ Vale: May I? Play me the last two seconds again. Not the bell. The tail. | هل 
 Vale: That isn't a street, and it isn't a building. There's nothing for the sound to come back from. Whatever that is, it's standing in the open, next to water. | ليس هذا شارعًا ولا مبنى. لا شيء يرتد عنه الصوت. أيًا كان هذا فهو قائم في العراء بجانب الماء.
 Lina: But the harbor wall would send it back. We'd hear an echo. | لكن جدار الميناء كان سيرده. كنا سنسمع صدى.
 Vale: Then it's on the far side of the harbor wall, isn't it? | فهو إذن على الجانب البعيد من جدار الميناء، أليس كذلك؟
-Lina: I called Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen. | اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا.
+Lina: I called Ben from the corridor. I'm afraid I shouted, and the rest of the class came out to listen. | اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج بقية زملائي ليستمعوا.
 Lina: "It isn't in the town," I told him. "It never was. Ben, it's coming from the sea." | قلت له: «ليس في البلدة، ولم يكن فيها قط. بن، إنه يأتي من البحر».
 Lina: There was such a long pause that I thought the line had gone dead. | ساد صمت طويل حتى ظننت أن الخط انقطع.
 Lina: Then he said, very quietly, "There's nothing out there but the light." | ثم قال بصوت خافت جدًا: «لا يوجد هناك شيء سوى المنارة».
@@ -88,7 +88,7 @@ Narrator: One. Two. Three. The cracked old bell buzzed out over the roofs and wa
 Narrator: They waited. For a full minute there was nothing at all. | انتظروا. دقيقة كاملة ولا شيء على الإطلاق.
 Narrator: Then it began again from the sea, but not three this time. It went on and on, wildly, as if whoever held the rope had forgotten how to count. | ثم بدأ مجددًا من البحر، لكن ليس ثلاثًا هذه المرة. استمر واستمر بجنون، كأن من يمسك الحبل نسي كيف يعد.
 ?What pattern does Omar discover?|The bell rings only in fog.|The bell rings only on Tuesdays.|The bell rings before every storm.|لا صحو ولا ريح، بل ضباب.
-?What had the three bells meant between Ben and Ellen?|a daily message that all was well|a warning to the fishing boats|a secret about the radio station|أنا بخير، ونحن أيضًا.
+?What had the three bells meant between Ben and Ellen?|a signal that both sides were safe|a warning to the fishing boats|a secret about the radio station|أنا بخير، ونحن أيضًا.
 ?How does the unknown ringer react to Ben's answer?|with overwhelming emotion|with complete silence|with anger at being discovered|دق بجنون كأنه نسي العد.
 +insufferable|لا يطاق
 +I beg your pardon|عفوًا
@@ -215,13 +215,13 @@ Ruth: I did come. Last fall, on the bus. There was a public meeting that night, 
 Ruth: I heard a woman tell a girl with an accent to go back where she came from. | سمعت امرأة تقول لفتاة لها لكنة أن تعود من حيث أتت.
 Lina: That girl was me. | تلك الفتاة أنا.
 Ruth: I know that now. That night I just thought, not here, then. But I'd promised Ellen that I'd ring it for her once, and this September they needed somebody to look after the bird station. | أعرف ذلك الآن. في تلك الليلة قلت لنفسي: ليس هنا إذن. لكنني كنت قد وعدت إلين بأن أدقه لها مرة، وفي سبتمبر هذا احتاجوا إلى من يعتني بمحطة الطيور.
-Ruth: I meant to ring it once. And the next Tuesday, a cracked old bell on the shore rang back. | كنت أنوي أن أدقه مرة واحدة. وفي الثلاثاء التالي رد عليّ جرس قديم مشروخ من الشاطئ.
-Ben: I wasn't answering you. I was only doing what I always do. | لم أكن أرد عليك. كنت أفعل ما أفعله دائمًا فحسب.
+Ruth: I meant to ring it once. Then one evening, after weeks of foggy mornings and evenings, that cracked old bell on shore finally answered. | كنت أنوي دقّه مرة واحدة. ثم ذات مساء، بعد أسابيع من الضباب صباحًا ومساءً، أجابني أخيرًا ذلك الجرس القديم المشروخ على الشاطئ.
+Ben: I was answering the bell. I didn't know it was you. | كنت أردّ على الجرس. لم أعرف أنكِ أنتِ من يدقّه.
 Ruth: I figured that. I decided not to mind. | خمنت ذلك. وقررت ألا أهتم.
 Narrator: She wiped her hands, reached up to a shelf, and set a flat tin box in front of him. | مسحت يديها ومدتهما إلى رف ووضعت أمامه علبة صفيح مسطحة.
 Ruth: She made one more tape. It isn't an apology, and it isn't very nice. She said you'd know that it was really her. | سجلت شريطًا آخر. ليس اعتذارًا وليس لطيفًا جدًا. قالت إنك ستعرف أنها هي حقًا.
 ?Who is Ruth?|a girl Ellen raised as her own|Ellen's younger sister|a scientist who knew Ellen briefly|ماتت أمها فربتها إلين.
-?Why did the brother and sister lose touch?|Each believed the other didn't care.|They had quarreled about money.|The post office lost their letters.|ظن كل منهما أن الآخر غاضب أو ناسٍ.
+?Why did the brother and sister lose touch?|She thought he was angry, and he thought she had forgotten them.|They had quarreled about money.|The post office lost their letters.|ظن كل منهما أن الآخر غاضب أو ناسٍ.
 ?What kept Ruth from introducing herself?|the way a newcomer was treated|the bad weather that fall|a promise she had made to Crane|سمعت ما قيل للينا في الاجتماع.
 +brought me up|ربّاني
 +hardly|بالكاد

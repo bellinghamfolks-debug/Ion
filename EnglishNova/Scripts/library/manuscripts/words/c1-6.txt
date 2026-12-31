@@ -30,7 +30,7 @@ hard to swallow|phrase|يصعب تقبله|the truth was hard to swallow|كان�
 have a change of heart|phrase|يغير موقفه بعد تفكير|if you have a change of heart|إن غيرت رأيك|The owner had a change of heart and kept the shop open.|غيّر المالك موقفه وأبقى المتجر مفتوحًا.
 have a say in|phrase|له رأي في القرار|have a say in the decision|له رأي في القرار|Patients should have a say in their own treatment.|ينبغي أن يكون للمرضى رأي في علاجهم.
 have a soft spot for|phrase|يكنّ مودة خاصة لـ|have a soft spot for old dogs|يحن على الكلاب المسنة|Our strict teacher has a soft spot for students who are late with a good story.|لمعلمنا الصارم ضعف أمام من يتأخر ومعه قصة جيدة.
-have second thoughts|phrase|يتراجع بعد إعادة التفكير|have second thoughts about|يعيد التفكير في|He's having second thoughts about the tattoo.|بدأ يعيد التفكير في الوشم.
+have second thoughts|phrase|يتردد في قرار اتخذه|have second thoughts about|يعيد التفكير في|He's having second thoughts about the tattoo.|بدأ يعيد التفكير في الوشم.
 have the upper hand|phrase|له اليد العليا|always have the upper hand|له اليد العليا دائمًا|In the second half, the visitors had the upper hand.|كانت اليد العليا للضيوف في الشوط الثاني.
 hedge your bets|phrase|يوزع رهاناته احتياطًا|hedge your bets by applying to both|احتط بالتقديم للاثنين|I hedged my bets and booked both hotels.|احتطت للأمر وحجزت الفندقين كليهما.
 hit a nerve|phrase|يمس موضعًا حساسًا|his question hit a nerve|مس سؤاله موضعًا حساسًا|My joke about lawyers clearly hit a nerve.|من الواضح أن نكتتي عن المحامين مست موضعًا حساسًا.
@@ -54,7 +54,7 @@ keep a low profile|phrase|يتجنب لفت الأنظار|keep a low profile fo
 keep at bay|phrase|يبقيه بعيدًا فلا يؤذيه|keep the cold at bay|يدفع البرد عنه|A wool blanket kept the cold at bay all night.|أبقت بطانية صوفية البرد بعيدًا عنا طوال الليل.
 keep tabs on|phrase|يراقب باستمرار|keep tabs on spending|يراقب الإنفاق باستمرار|This app helps me keep tabs on my spending.|يساعدني هذا التطبيق على مراقبة إنفاقي باستمرار.
 keep your options open|phrase|يبقي خياراته مفتوحة|I'd rather keep my options open|أفضل أن أبقي خياراتي مفتوحة|Don't sign yet; keep your options open until June.|لا توقّع بعد، أبقِ خياراتك مفتوحة حتى يونيو.
-last but not least|phrase|وأخيرًا وليس آخرًا|and last but not least|وأخيرًا وليس آخرًا أيضًا|Last but not least, let's thank the people who washed the dishes.|وأخيرًا وليس آخرًا لنشكر من غسلوا الصحون.
+last but not least|phrase|وأخيرًا وليس آخرًا|and last but not least|وأخيرًا، من دون أن يقلّ أهميةً|Last but not least, let's thank the people who washed the dishes.|وأخيرًا وليس آخرًا لنشكر من غسلوا الصحون.
 leave a lot to be desired|phrase|فيه الكثير من النقص|the service leaves a lot to be desired|الخدمة فيها كثير من النقص|His spelling leaves a lot to be desired, but his ideas don't.|إملاؤه فيه كثير من النقص، أما أفكاره فلا.
 leave no stone unturned|phrase|لا يدخر وسيلة في البحث|the police left no stone unturned|لم تدخر الشرطة وسيلة|They left no stone unturned in their search for a cure.|لم يدخروا وسيلة في بحثهم عن علاج.
 let sleeping dogs lie|phrase|لا توقظ الفتنة النائمة|better to let sleeping dogs lie|من الأفضل ألا توقظ الفتنة|I didn't mention the debt; it's best to let sleeping dogs lie.|لم أذكر الدَّين، فالأفضل ألا نوقظ الفتنة النائمة.
@@ -68,7 +68,7 @@ needless to say|phrase|وغني عن القول|needless to say, we were late|و
 no strings attached|phrase|بلا شروط خفية|a loan with no strings attached|قرض بلا شروط خفية|She offered me the car, no strings attached.|عرضت عليّ السيارة بلا أي شروط.
 not to mention|phrase|ناهيك عن|not to mention the cost|ناهيك عن التكلفة|The noise is awful, not to mention the smell.|الضجيج فظيع، ناهيك عن الرائحة.
 nothing short of|phrase|لا يقل عن كونه|nothing short of a miracle|لا يقل عن معجزة|Her recovery has been nothing short of astonishing.|كان تعافيها مذهلًا بكل معنى الكلمة.
-of your own accord|phrase|من تلقاء نفسه|leave of his own accord|يرحل من تلقاء نفسه|The door opened of its own accord, or so it seemed.|انفتح الباب من تلقاء نفسه، أو هكذا بدا.
+of your own accord|phrase|من تلقاء نفسك|leave of his own accord|يرحل من تلقاء نفسه|The door opened of its own accord, or so it seemed.|انفتح الباب من تلقاء نفسه، أو هكذا بدا.
 off the beaten path|phrase|بعيد عن الأماكن المطروقة|a village off the beaten path|قرية بعيدة عن الطرق المطروقة|We prefer small inns that are off the beaten path.|نفضل النُزُل الصغيرة البعيدة عن الأماكن المطروقة.
 off the record|phrase|ليس للنشر|speak off the record|يتكلم كلامًا ليس للنشر|Off the record, the minister admits that the plan won't work.|يعترف الوزير في كلام ليس للنشر بأن الخطة لن تنجح.
 on a par with|phrase|في مستوى واحد مع|on a par with the best|في مستوى الأفضل|Her cooking is on a par with any restaurant's.|طبخها في مستوى أي مطعم.
@@ -88,7 +88,7 @@ pull out all the stops|phrase|يستنفر كل طاقته|they pulled out all t
 pull your weight|phrase|يؤدي نصيبه من العمل|everyone must pull their weight|على كل واحد أن يؤدي نصيبه|He's charming, but he doesn't pull his weight.|هو لطيف لكنه لا يؤدي نصيبه من العمل.
 put your foot down|phrase|يقف بحزم|finally put his foot down|وقف بحزم أخيرًا|When the snake arrived, my mother put her foot down.|حين وصل الثعبان وقفت أمي بحزم.
 raise eyebrows|phrase|يثير الاستغراب|his choice raised eyebrows|أثار اختياره الاستغراب|A wedding on a Tuesday raised a few eyebrows.|أثار زفاف يوم الثلاثاء بعض الاستغراب.
-red tape|phrase|روتين حكومي معقد|cut through the red tape|يتخطى الروتين|It took a year of red tape to open one small library.|احتاج فتح مكتبة صغيرة واحدة إلى سنة من الروتين الحكومي.
+red tape|phrase|إجراءات بيروقراطية معقدة|cut through the red tape|يتخطى الروتين|It took a year of red tape to open one small library.|احتاج فتح مكتبة صغيرة واحدة إلى سنة من الروتين الحكومي.
 rest assured|phrase|كن مطمئنًا|rest assured that we care|كن مطمئنًا أننا نهتم|Rest assured, your cat is eating better than you do.|كن مطمئنًا، قطتك تأكل أفضل منك.
 ring a bell|phrase|يبدو مألوفًا|does that name ring a bell|هل يبدو الاسم مألوفًا|The address rings a bell, but I can't say why.|العنوان يبدو مألوفًا لكنني لا أعرف السبب.
 rock the boat|phrase|يزعزع الوضع المستقر|don't rock the boat|لا تزعزع الوضع|It's my first week, so I don't want to rock the boat.|هذا أسبوعي الأول، فلا أريد أن أزعزع الوضع.
@@ -119,7 +119,7 @@ to say the least|phrase|وهذا أقل ما يقال|surprised, to say the leas
 touch and go|phrase|غير مضمون النتيجة|it was touch and go|كان الأمر غير مضمون|It was touch and go whether we'd catch the ferry.|لم يكن مضمونًا أن نلحق بالعبّارة.
 turn a deaf ear|phrase|يتجاهل ما يسمع عمدًا|turn a deaf ear to complaints|يتجاهل الشكاوى|The landlord turned a deaf ear to our complaints about the boiler.|تجاهل المالك شكاوانا من الغلاية.
 under duress|phrase|تحت الإكراه|sign under duress|يوقّع تحت الإكراه|A confession made under duress is worthless.|الاعتراف تحت الإكراه لا قيمة له.
-under the impression|phrase|يظن خطأً|I was under the impression that|كنت أظن أن|I was under the impression that breakfast was included.|كنت أظن أن الفطور مشمول.
+under the impression|phrase|يظن، وقد يكون مخطئًا|I was under the impression that|كنت أظن أن|I was under the impression that breakfast was included.|كنت أظن أن الفطور مشمول.
 up to scratch|phrase|في المستوى المطلوب|bring it up to scratch|يرفعه إلى المستوى المطلوب|His first essay wasn't up to scratch, but the second was superb.|لم يكن مقاله الأول في المستوى المطلوب، لكن الثاني كان رائعًا.
 wash your hands of|phrase|يتبرأ من المسؤولية عن|wash your hands of the affair|يتبرأ من القضية|After the third lie, his partner washed her hands of him.|بعد الكذبة الثالثة تبرأت شريكته منه.
 with a view to|phrase|بهدف|with a view to selling|بهدف البيع|They repainted the house with a view to selling it.|أعادا طلاء البيت بهدف بيعه.

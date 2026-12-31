@@ -82,8 +82,8 @@ exacerbate|verb|يفاقم|exacerbate the shortage|يفاقم النقص|Panic b
 exasperate|verb|يثير حنقه|be exasperated by delays|يحنق من التأخير|Exasperated by the delays, she decided to walk.|حنقت من التأخير فقررت أن تمشي.
 excerpt|noun|مقتطف|an excerpt from the diary|مقتطف من اليوميات|He read us an excerpt from his grandfather's diary.|قرأ لنا مقتطفًا من يوميات جده.
 excruciating|adjective|مبرّح لا يطاق|excruciating pain|ألم مبرّح|Kidney stones can cause excruciating pain.|قد تسبب حصى الكلى ألمًا مبرحًا.
-exemplary|adjective|قدوة يُحتذى به|exemplary conduct|سلوك يُحتذى به|He was released early for exemplary conduct.|أُطلق سراحه مبكرًا لسلوكه المثالي.
-exemplify|verb|يمثّل نموذجًا على|exemplify the problem|يمثل نموذجًا للمشكلة|This empty mall exemplifies the problem with online shopping.|هذا المركز التجاري الخالي نموذج لمشكلة التسوق عبر الإنترنت.
+exemplary|adjective|مثالي يُقتدى به|exemplary conduct|سلوك يُحتذى به|He was released early for exemplary conduct.|أُطلق سراحه مبكرًا لسلوكه المثالي.
+exemplify|verb|يجسّد ويقدّم مثالًا على|exemplify the problem|يمثل نموذجًا للمشكلة|This empty mall exemplifies the problem with online shopping.|هذا المركز التجاري الخالي نموذج لمشكلة التسوق عبر الإنترنت.
 exert|verb|يبذل أو يمارس تأثيرًا|exert pressure|يمارس ضغطًا|Parents often exert pressure without meaning to.|كثيرًا ما يمارس الآباء ضغطًا دون قصد.
 exhaustive|adjective|شامل مستقصٍ|an exhaustive search|بحث شامل|After an exhaustive search, the ring turned up in a cake.|بعد بحث شامل ظهر الخاتم في كعكة.
 exhilarating|adjective|منعش مثير للنشوة|an exhilarating ride|رحلة مثيرة|Going downhill on a tandem bike is exhilarating.|النزول من التل على دراجة لشخصين مثير للنشوة.
@@ -157,7 +157,7 @@ harrowing|adjective|مفجع مؤلم للنفس|a harrowing account|رواية 
 haughty|adjective|متعالٍ|a haughty tone|نبرة متعالية|"We don't serve tap water," he said in a haughty tone.|قال بنبرة متعالية: «لا نقدم ماء الصنبور».
 heed|verb|يصغي للنصيحة ويعمل بها|heed the warning|يعمل بالتحذير|Few drivers heeded the warning about ice.|قليل من السائقين عمل بالتحذير من الجليد.
 hefty|adjective|ضخم ثقيل|a hefty fine|غرامة ضخمة|Parking there will earn you a hefty fine.|الوقوف هناك سيكلفك غرامة ضخمة.
-heinous|adjective|شنيع نكراء|a heinous crime|جريمة نكراء|Few crimes are as heinous as the abuse of a child.|قليل من الجرائم في شناعة إيذاء طفل.
+heinous|adjective|شنيع فظيع|a heinous crime|جريمة نكراء|Few crimes are as heinous as the abuse of a child.|قليل من الجرائم في شناعة إيذاء طفل.
 herald|verb|يبشّر بـ|herald a new era|يبشّر بعهد جديد|The first screen reader heralded a new era of independence.|بشّر أول قارئ شاشة بعهد جديد من الاستقلالية.
 hereditary|adjective|وراثي|a hereditary condition|حالة وراثية|Color blindness is usually a hereditary condition.|عمى الألوان حالة وراثية عادة.
 hesitant|adjective|متردد غير واثق|a hesitant smile|ابتسامة مترددة|The new boy answered with a hesitant smile.|أجاب الولد الجديد بابتسامة مترددة.
@@ -184,7 +184,7 @@ implicit|adjective|ضمني|implicit criticism|نقد ضمني|I heard the impli
 impoverished|adjective|مُفقَر|an impoverished region|منطقة مُفقَرة|She set up a clinic in an impoverished region.|أنشأت عيادة في منطقة مُفقَرة.
 impromptu|adjective|مرتجل|an impromptu concert|حفل مرتجل|Stranded passengers gave an impromptu concert in the lounge.|أقام المسافرون العالقون حفلًا مرتجلًا في الصالة.
 impulsive|adjective|متهور مندفع|an impulsive decision|قرار متهور|Buying the parrot was an impulsive decision.|كان شراء الببغاء قرارًا متهورًا.
-inadvertent|adjective|غير مقصود سهوًا|an inadvertent error|خطأ غير مقصود|One inadvertent click deleted a year of photographs.|حذفت نقرة غير مقصودة صور سنة كاملة.
+inadvertent|adjective|غير مقصود، وقع سهوًا|an inadvertent error|خطأ غير مقصود|One inadvertent click deleted a year of photographs.|حذفت نقرة غير مقصودة صور سنة كاملة.
 inception|noun|نشأة وبداية|since its inception|منذ نشأته|Since its inception, the choir has never missed a Friday.|منذ نشأتها لم تفوّت الجوقة يوم جمعة قط.
 incessant|adjective|لا ينقطع|incessant noise|ضجيج لا ينقطع|The incessant drilling next door gave us all headaches.|أصابنا الحفر الذي لا ينقطع في الجوار بالصداع.
 incidental|adjective|عَرَضي ثانوي|incidental expenses|مصروفات ثانوية|Keep the receipts for any incidental expenses.|احتفظ بإيصالات أي مصروفات ثانوية.
@@ -215,11 +215,11 @@ insatiable|adjective|نهم لا يشبع|an insatiable curiosity|فضول لا 
 insidious|adjective|خبيث يتسلل ببطء|an insidious disease|مرض خبيث التسلل|High blood pressure is insidious because you feel nothing.|ارتفاع ضغط الدم يتسلل خفية لأنك لا تشعر بشيء.
 insinuate|verb|يلمّح بسوء|insinuate that she cheated|يلمّح إلى أنها غشت|Are you insinuating that I read your diary?|هل تلمّح إلى أنني قرأت يومياتك؟
 insolent|adjective|وقح قليل الاحترام|an insolent reply|رد وقح|His insolent reply cost him two weekends.|كلفه رده الوقح عطلتي نهاية أسبوع.
-instigate|verb|يحرّك ويبدأ بفعل|instigate an inquiry|يحرك تحقيقًا|A single letter instigated the whole inquiry.|حركت رسالة واحدة التحقيق كله.
+instigate|verb|يحرّض على أمر أو يتسبب في بدئه|instigate an inquiry|يحرك تحقيقًا|A single letter instigated the whole inquiry.|حركت رسالة واحدة التحقيق كله.
 instill|verb|يغرس في النفس|instill confidence|يغرس الثقة|A good coach instills confidence, not fear.|المدرب الجيد يغرس الثقة لا الخوف.
 insurmountable|adjective|لا يمكن تخطيه|an insurmountable obstacle|عائق لا يمكن تخطيه|Distance no longer seems an insurmountable obstacle to friendship.|لم تعد المسافة تبدو عائقًا لا يمكن تخطيه أمام الصداقة.
 intangible|adjective|غير ملموس|intangible benefits|منافع غير ملموسة|Good neighbors are an intangible benefit of the area.|الجيران الطيبون منفعة غير ملموسة في هذه المنطقة.
-intelligible|adjective|مفهوم مسموع بوضوح|barely intelligible|بالكاد يُفهم|Over the engine noise, his words were barely intelligible.|كان كلامه وسط ضجيج المحرك بالكاد يُفهم.
+intelligible|adjective|مفهوم|barely intelligible|بالكاد يُفهم|Over the engine noise, his words were barely intelligible.|كان كلامه وسط ضجيج المحرك بالكاد يُفهم.
 interim|adjective|مؤقت انتقالي|an interim manager|مدير مؤقت|Until June, we'll have an interim manager.|سيكون عندنا مدير مؤقت حتى يونيو.
 intimidate|verb|يرهب ويخيف|intimidate a witness|يرهب شاهدًا|Don't let long words intimidate you.|لا تدع الكلمات الطويلة ترهبك.
 inundate|verb|يغمر بكثرة|be inundated with calls|تنهال عليه المكالمات|After the program, we were inundated with calls.|بعد البرنامج انهالت علينا المكالمات.
@@ -229,7 +229,7 @@ invigorate|verb|ينشّط وينعش|feel invigorated|يشعر بالنشاط|I
 invoke|verb|يستشهد بقانون أو سلطة|invoke the rule|يستشهد بالقاعدة|She invoked an old rule to stop the sale.|استشهدت بقاعدة قديمة لتوقف البيع.
 irate|adjective|حانق غاضب|an irate customer|زبون غاضب جدًا|An irate customer threw his soup at the wall.|رمى زبون غاضب جدًا حساءه على الجدار.
 irrevocable|adjective|لا رجعة فيه|an irrevocable decision|قرار لا رجعة فيه|Sleep on it: the decision is irrevocable.|نم وفكر، فالقرار لا رجعة فيه.
-jeopardize|verb|يخاطر بضياعه|jeopardize the project|يعرض المشروع للخطر|One careless remark could jeopardize the whole deal.|قد يعرض تعليق طائش واحد الصفقة كلها للخطر.
+jeopardize|verb|يعرّض شيئًا مهمًا للخطر|jeopardize the project|يعرض المشروع للخطر|One careless remark could jeopardize the whole deal.|قد يعرض تعليق طائش واحد الصفقة كلها للخطر.
 jovial|adjective|مرح ودود|in a jovial mood|في مزاج مرح|Our driver was in a jovial mood and sang all the way.|كان سائقنا في مزاج مرح وغنى طوال الطريق.
 jubilant|adjective|متهلل فرحًا بالنصر|jubilant crowds|حشود متهللة|Jubilant crowds filled the square until morning.|ملأت حشود متهللة الساحة حتى الصباح.
 judicious|adjective|حصيف حسن التقدير|a judicious choice|اختيار حصيف|With a judicious use of silence, he won the argument.|باستعمال حصيف للصمت كسب الجدال.

@@ -103,13 +103,14 @@
   "produce": [
    {
     "kind": "tr",
-    "ask": "ترجم: سأتعلم الطبخ هذا الصيف.",
+    "ask": "ترجم باستعمال be going to: سأتعلم الطبخ هذا الصيف.",
     "given": "",
     "answers": [
      "I'm going to learn to cook this summer.",
      "I'm going to learn how to cook this summer.",
      "I'm going to learn cooking this summer.",
-     "This summer I'm going to learn to cook."
+     "This summer I'm going to learn to cook.",
+     "This summer I'm going to learn how to cook."
     ],
     "why": "خطة مقررة."
    },
@@ -170,7 +171,8 @@
     "ask": "ترجم: ماذا ستشتري؟",
     "given": "",
     "answers": [
-     "What are you going to buy?"
+     "What are you going to buy?",
+     "What will you buy?"
     ],
     "why": "كلمة السؤال ثم are."
    },
@@ -188,7 +190,8 @@
     "ask": "أكمل بكلمتين",
     "given": "Hurry! The train ____ to leave.",
     "answers": [
-     "is going"
+     "is going",
+     "is about"
     ],
     "why": "علامة حاضرة."
    },
@@ -198,7 +201,9 @@
     "given": "",
     "answers": [
      "I'm not going to sell my house.",
-     "I am not going to sell my house."
+     "I am not going to sell my house.",
+     "I won't sell my house.",
+     "I won't sell my home."
     ],
     "why": "قرار."
    }
@@ -219,7 +224,9 @@
     "given": "",
     "answers": [
      "My sister is going to have a baby in May.",
-     "My sister's going to have a baby in May."
+     "My sister's going to have a baby in May.",
+     "My sister is having a baby in May.",
+     "My sister will have a baby in May."
     ],
     "why": "حدث منتظر، والعبارة have a baby."
    },

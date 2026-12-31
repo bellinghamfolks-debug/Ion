@@ -105,7 +105,9 @@
     "ask": "ضيفك نباتي. اسأله هل يأكل البيض",
     "given": "",
     "answers": [
-     "Do you eat eggs?"
+     "Do you eat eggs?",
+     "Do you eat eggs at all?",
+     "Are eggs OK for you?"
     ],
     "why": "سؤال مباشر ولطيف."
    },

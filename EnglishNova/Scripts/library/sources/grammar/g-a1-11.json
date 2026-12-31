@@ -123,7 +123,7 @@
    },
    {
     "kind": "re",
-    "ask": "ضع ضميرًا بدل الأسماء الثلاثة",
+    "ask": "ضع ضميرًا مكان علي وضميرًا آخر مكان منى وهدى معًا",
     "given": "Ali sees Mona and Huda.",
     "answers": [
      "He sees them."
@@ -203,7 +203,8 @@
     "given": "The teacher likes the students.",
     "answers": [
      "She likes them.",
-     "He likes them."
+     "He likes them.",
+     "They like them."
     ],
     "why": "الطلاب مفعول به وجمع."
    },

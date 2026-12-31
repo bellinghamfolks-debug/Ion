@@ -106,7 +106,8 @@
     "ask": "انقلها وابدأ بـ He asked me",
     "given": "\"Where do you work?\"",
     "answers": [
-     "He asked me where I worked."
+     "He asked me where I worked.",
+     "He asked me where I work."
     ],
     "why": "يختفي do."
    },
@@ -116,7 +117,9 @@
     "given": "\"Do you like the city?\"",
     "answers": [
      "She asked me if I liked the city.",
-     "She asked me whether I liked the city."
+     "She asked me whether I liked the city.",
+     "She asked me if I like the city.",
+     "She asked me whether I like the city."
     ],
     "why": "نعم أو لا."
    },
@@ -171,7 +174,7 @@
    },
    {
     "kind": "fix",
-    "ask": "صحح الجملة",
+    "ask": "صحح زمن الفعل في السؤال المنقول",
     "given": "My wife asked me what time I will come home.",
     "answers": [
      "My wife asked me what time I would come home."
@@ -195,7 +198,9 @@
      "He asked to see my passport.",
      "He asked if he could see my passport.",
      "He asked me if he could see my passport.",
-     "He asked me to show him my passport."
+     "He asked me to show him my passport.",
+     "He asked whether he could see my passport.",
+     "He asked me whether he could see my passport."
     ],
     "why": "طلب يُنقل بأكثر من طريقة."
    }
@@ -227,7 +232,8 @@
      "I asked him if he had locked the door.",
      "I asked him if he'd locked the door.",
      "I asked him if he locked the door.",
-     "I asked him whether he had locked the door."
+     "I asked him whether he had locked the door.",
+     "I asked him whether he locked the door."
     ],
     "why": "ماضٍ أقدم."
    },

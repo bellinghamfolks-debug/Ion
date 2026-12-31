@@ -27,7 +27,7 @@ K: has it does not follow / nevertheless / even so / yet / but|بينت حدود
 K: none this is not true / all countries / immediately / many benefits|لا قطع بلا دليل
 K: self|يعترف خصمي بأنني عرضت حجته بأمانة
 @w-c1-02|C1|Two sources, one conversation|مصدران في حوار|تجعل المصادر تتحاور بدل أن تلخص كلًا على حدة
-T: مصدر يقول إن العمل من البيت يزيد الإنتاج، وآخر يقول إنه يضعف تدريب الموظفين الجدد. اكتب فقرتين أو ثلاثًا تجمعهما في نتيجة.
+T: دراسة «مارش»: موظفو شركة سفر أنهوا مكالمات أكثر بنسبة 13 بالمئة بعد انتقالهم إلى العمل من البيت. دراسة «أودويا»: المهندسون الجدد الذين نادرًا ما جلسوا مع زملائهم الأقدم تلقوا ملاحظات أقل بكثير على عملهم. اكتب فقرتين أو ثلاثًا تجمع المصدرين في نتيجة.
 O: ما الذي يقيسه كل مصدر؟
 O: أين يتفقان وأين يفترقان
 O: ما الذي يفسر الفرق
@@ -36,9 +36,9 @@ O: نتيجتك أنت
 *On closer inspection|عند التدقيق
 *whereas|بينما
 *Taken together|إذا أُخذا معًا
-G: At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after moving home, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.
+G: At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after switching to remote work, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.
 G: On closer inspection, they are measuring different things at different moments. Marsh counts what experienced people produce this month; Oduya asks who will be experienced in three years. A company could easily see both effects at once: a rise in output today, paid for by a shortage of judgment later, which no monthly figure would reveal.
-G: Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to fail half of it.
+G: Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to let someone down.
 B: Marsh says that working from home increases productivity by thirteen percent. Oduya says that working from home is bad for new employees. So some people agree and some people disagree. In my opinion working from home has good sides and bad sides.
 D: الضعيف وضع المصدرين جنبًا إلى جنب ولم يجعل أحدهما يفسر الآخر.
 D: السؤال الذي حل التناقض: ماذا يقيس كل منهما ومتى؟
@@ -55,18 +55,18 @@ K: has taken together / both / together / combined|جمعتهما في نتيج�
 K: has suggest / suggests / likely / may / appear / appears|لغة حذرة
 K: none good sides / some people agree|لا جمع بلا تفسير
 @w-c1-03|C1|The executive summary|الملخص التنفيذي|تكتب صفحة تغني صاحب القرار عن التقرير
-T: لديك تقرير من ثلاثين صفحة عن نقل مخزن الشركة. اكتب ملخصه لمديرة ستقرأ هذه الصفحة وحدها.
+T: لخّص تقريرًا عن نقل مخزن الشركة لمديرة ستقرأ هذه الصفحة وحدها. الحقائق: ينتهي عرض مالك المبنى الجديد في 15 أكتوبر. إيجاره السنوي 240 ألفًا، أي أعلى من الحالي بثلاثين ألفًا، لكن النقل يغني عن المخزن الثاني وإيجاره 55 ألفًا في السنة. ينخفض زمن التوصيل من يومين إلى يوم. تكلفة النقل 20 ألفًا مرة واحدة، وإبقاء المخزن القديم شهرًا للاحتياط 17500. الموعد المقترح فبراير، وخطره الإضراب أو الثلج. وإن لم يُتخذ قرار تجدد العقد الحالي خمس سنوات.
 O: القرار المطلوب أولًا
-O: السبب في ثلاثة أرقام على الأكثر
+O: السبب بالأرقام: التكلفة السنوية والوفر السنوي، ثم ما يُدفع مرة واحدة
 O: المخاطرة وكيف تُحتوى
 O: ما يحدث إذا لم يُتخذ القرار
 *We recommend|نوصي بـ
-*The decision is needed by|يلزم القرار قبل
+*The decision is needed by|يلزم اتخاذ القرار في موعد أقصاه
 *The main risk|الخطر الأساسي
 *If we do nothing|إذا لم نفعل شيئًا
 G: We recommend moving the warehouse from Dock Road to the Eastgate site in February. The decision is needed by 15 October, when the owner's offer expires.
-G: Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. The move would therefore pay for itself within the first year.
-G: The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the figures above.
+G: Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. That saves 25,000 a year against a one-time cost of 37,500, so the move would pay for itself in eighteen months.
+G: The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the one-time cost above.
 G: If we do nothing, the Dock Road lease renews automatically for five years.
 G: Full costs are in section 4, and the four sites we rejected are described in section 6.
 B: This report talks about the warehouse. First, it gives an introduction about the history of the company. Then it discusses the locations. After that it presents the costs. Finally there is a conclusion. The topic is very important and there are many factors that must be considered.
@@ -85,7 +85,7 @@ K: has risk / risks|ذكرت الخطر
 K: has if we do nothing / otherwise / without|ثمن عدم القرار
 K: none this report / introduction / many factors / very important|لا وصف للتقرير
 @w-c1-04|C1|A critical review|مراجعة نقدية|تقيّم دراسة أو حجة في منهجها لا في رأيها
-T: قرأت دراسة تقول إن من يشربون القهوة أكثر إنتاجًا، وعدد المشاركين أربعون موظفًا في شركة واحدة. اكتب نقدًا منصفًا.
+T: تقول دراسة إن القهوة تجعل الموظفين أكثر إنتاجًا. عدّ الباحثون المهام التي أنجزها أربعون موظفًا في شركة واحدة، فوجدوا أن من يشربون ثلاثة فناجين في اليوم أنجزوا أكثر ممن لا يشربونها. لم تذكر الدراسة طبيعة عملهم. اكتب نقدًا منصفًا.
 O: ماذا تدّعي وكيف توصلت إليه
 O: ما الذي أحسنته
 O: أين القفزة بين الدليل والنتيجة
@@ -97,17 +97,17 @@ O: ما الذي يقنعك
 G: The authors claim that coffee makes office workers more productive, on the grounds that those who drank three cups a day finished more tasks than those who drank none. The claim is modest, the writing is clear, and the headline that newspapers gave it is not the authors' fault.
 G: To their credit, they counted tasks rather than asking people how productive they felt. The sample, however, consists of forty employees of a single company, and we are not told what they do. A programmer who closes ten small tickets has not necessarily achieved more than one who solves a single hard problem.
 G: A more serious problem is the direction of the arrow. People with a heavy workload may drink coffee because they have a great deal to finish. The study shows that two things occur together; it does not establish a causal link, and the word "makes" in the conclusion quietly assumes one.
-G: I would be more persuaded by a simple exchange: give half of the drinkers decaffeinated coffee for a month without telling them, and count again.
+G: I would be more persuaded by a simple exchange: ask volunteers to drink either regular or decaffeinated coffee for a month without being told which, and count again.
 B: This study is not good because the sample is small. I drink coffee and I am not productive, so the result is wrong. The authors should do more research. In general the study is weak and I don't agree with it.
 D: «I drink coffee and I am not productive» حالة واحدة لا تنقض دراسة ولا تثبتها.
 D: الجيد يفرق بين مشكلتين: صغر العينة، وأخطر منها السببية.
 D: كلمة واحدة في الخاتمة «makes» كشفت القفزة. النقد الجيد قراءة قريبة.
-D: الجيد لا يكتفي بطلب more research، بل يصف التجربة التي تحسم.
+D: الجيد لا يكتفي بطلب more research، بل يصف مقارنة محددة تختبر التفسير.
 >re|انقل الادعاء دون أن تتبناه: The authors claim|Naps cure stress.|The authors claim that naps cure stress. / The authors claim naps cure stress.|مسافة بينك وبين الادعاء.
->re|حوّلها من سببية إلى تزامن بـ are associated with|Long commutes cause divorce.|Long commutes are associated with divorce.|الدليل يثبت التزامن فقط.
+>re|حوّلها من سببية إلى ارتباط بـ are associated with|Long commutes cause divorce.|Long commutes are associated with divorce.|الدليل يثبت التزامن فقط.
 >fix|صحح الجملة|The sample is consists of students.|The sample consists of students.|consist فعل بلا is.
 >fill|أكمل بكلمة واحدة|To their ____, the authors published all of their data.|credit|إنصاف قبل النقد.
->re|حدد البحث المطلوب: مقارنة مع مدن أصغر|More research is needed.|The results should be compared with those from smaller cities. / The study should be repeated in smaller cities. / The results should be compared with smaller cities. / Future research should include smaller cities. / A comparison with smaller cities is needed.|طلب محدد.
+>re|حدد البحث المطلوب: مقارنة مع مدن أصغر|More research is needed.|The results should be compared with those from smaller cities. / A comparison with smaller cities is needed. / Future studies should compare these findings with results from smaller cities.|طلب محدد.
 K: words 150-300|من 150 إلى 300 كلمة
 K: has claim / claims / argue / argues / conclude / conclusion|عرضت الادعاء
 K: has to their credit / strength / rightly / carefully|أنصفت
@@ -123,7 +123,7 @@ O: اترك للقارئ مساحة
 *Looking back|حين أنظر إلى الوراء
 *What I had taken for|ما حسبته
 *It has occurred to me|خطر لي
-G: For six years I corrected my father's English. He would say "I am agree," and I would say "I agree," and he would nod and thank me, and the next day he would be agree again. At the time I thought he was stubborn, and I thought I was being patient.
+G: For six years I corrected my father's English. He would say "I am agree," and I would say "I agree," and he would nod and thank me, and the next day he would say "I am agree" again. At the time I thought he was stubborn, and I thought I was being patient.
 G: He ran a small repair shop, and one afternoon I waited there for a ride home. A woman was shouting about a radio. My father listened until she had finished, and then he said, "You are right, and I am agree, and tomorrow it will sing." She laughed. She stayed for tea. She came back for eleven years.
 G: Looking back, I don't think he had failed to learn the verb. What I had taken for deafness was closer to a decision: the sentence worked, and he had other things to repair. It has occurred to me since that in six years I had never once told him what his English could do.
 G: I teach now. I still correct "I am agree." But I have learned to wait until the radio is singing.
@@ -154,7 +154,7 @@ O: اقرأها بصوت عالٍ وقِس الوقت
 *Please join me|شاركوني
 G: Good evening. Some of you will remember the flood of 2009. The phones were dead, the lights were off, and forty people were standing on the stairs waiting for somebody to say something.
 G: Ingrid said, "Has everybody eaten?"
-G: Not "Who is in charge?" Not "Where are the files?" Has everybody eaten. By midnight there was soup, there was a list of names, and there was a plan, in that order.
+G: Not "Who is in charge?" Not "Where are the files?" "Has everybody eaten?" By midnight there was soup, there was a list of names, and there was a plan, in that order.
 G: I have worked with clever people. I have worked with brave people. In thirty years I have worked with only one person who counts the bowls first. And yet if you ask her what she did here, she will tell you that she kept the diary.
 G: So, Ingrid, on Monday the diary will be somebody else's problem. We will manage. We will be on time, more or less. But I promise you this: when the lights go out, and they will, one of us is going to stand on those stairs and ask the right question.
 G: Please join me in thanking her.
@@ -165,7 +165,7 @@ D: سؤال «Has everybody eaten?» يفتتح القصة ويعود في ال�
 D: التكرار مقصود: I have worked with… ثلاث مرات، والثالثة تكسر النمط.
 >re|قطّعها إلى جملتين قصيرتين للأذن|When the train stopped in the middle of the desert, nobody spoke for a long time.|The train stopped in the middle of the desert. Nobody spoke for a long time.|جمل تُحفظ عند السماع.
 >re|استبدل الصفة بمشهد: بقي حتى الفجر يصلح الباب|He was very dedicated.|He stayed until dawn fixing the door. / He stayed until dawn to fix the door. / He stayed until dawn repairing the door. / He stayed until dawn to repair the door.|مشهد بدل صفة.
->re|ابنِ ثلاثية تكسر الثالثة نمطها: أضف جملة ثالثة عن الاستماع وابدأ بـ Few people|Many people talk. Some people shout.|Many people talk. Some people shout. Few people listen.|إيقاع ثلاثي.
+>re|ابنِ ثلاثية تكسر الثالثة نمطها: أضف جملة ثالثة عن الاستماع وابدأ بـ Few people|Many people talk. Some people shout.|Many people talk. Some people shout. Few people listen. / Few people listen. / Many people talk. Some people shout. Few people really listen.|إيقاع ثلاثي.
 >fix|صحح الجملة|Please join me to thank him.|Please join me in thanking him.|join me in ثم ing.
 >fill|أكمل بكلمة واحدة|She had no title. And ____, everyone asked her first.|yet|وقفة ثم مفارقة.
 K: words 130-280|من 130 إلى 280 كلمة
@@ -174,7 +174,7 @@ K: none great honor / dedication / commitment / professionalism / ladies and gen
 K: has thank / thanking / raise / join me|خاتمة تدعو الناس إلى شيء
 K: self|قرأتها بصوت عالٍ وضبطت وقتها
 @w-c1-07|C1|A policy memo|مذكرة سياسات|تعرض خيارات بإنصاف ثم توصي بأحدها
-T: بلدية صغيرة لديها ميزانية لمشروع واحد: إنارة الحديقة، أو رصيف آمن للمدرسة، أو مكتبة متنقلة. اكتب مذكرة للمجلس.
+T: لدى بلدية صغيرة 90 ألفًا لمشروع واحد. إنارة الحديقة تخدم أكبر عدد وتنتهي في يونيو، ولم تقع هناك حوادث. المكتبة المتنقلة تصل إلى أربع قرى بلا مكتبة، لكن تكلفة تشغيلها تبدأ في السنة الثانية ولا تغطيها المنحة. رصيف المدرسة يخدم 300 طفل، وقد صُدم طفلان هناك في الشتاء الماضي. اكتب مذكرة للمجلس.
 O: المشكلة التي يُراد حلها
 O: معيار الاختيار قبل الخيارات
 O: كل خيار: ما له وما عليه

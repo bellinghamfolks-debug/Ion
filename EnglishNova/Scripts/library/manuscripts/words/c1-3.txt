@@ -8,12 +8,12 @@ lax|adjective|متساهل مهمل|lax security|أمن متراخٍ|Lax securit
 lenient|adjective|رؤوف متساهل في العقاب|a lenient sentence|حكم مخفف|Because of his age, he received a lenient sentence.|نال حكمًا مخففًا بسبب سنه.
 lethargic|adjective|خامل|feel lethargic|يشعر بالخمول|I always feel lethargic after a heavy lunch.|أشعر دائمًا بالخمول بعد غداء ثقيل.
 liaise|verb|ينسّق بين جهتين|liaise with the hospital|ينسق مع المستشفى|My job is to liaise with the hospital and the family.|عملي أن أنسق بين المستشفى والأسرة.|/liˈeɪz/
-linger|verb|يتلكأ ويبقى|linger over coffee|يتلكأ مع القهوة|We lingered over coffee until the waiters put the chairs up.|تلكأنا مع القهوة حتى رفع الندل الكراسي.
+linger|verb|يطيل البقاء|linger over coffee|يطيل الجلوس لشرب القهوة|We lingered over coffee until the waiters put the chairs up.|أطلنا الجلوس نحتسي القهوة حتى بدأ النُّدُل يرفعون الكراسي.
 listless|adjective|فاتر الهمة|feel listless|يشعر بالفتور|Heat makes the animals listless in the afternoon.|يجعل الحر الحيوانات فاترة في العصر.
 litigation|noun|تقاضٍ|avoid litigation|يتجنب التقاضي|Both companies settled early to avoid litigation.|توصلت الشركتان إلى تسوية مبكرة لتجنب التقاضي.
 loathe|verb|يمقت|loathe the taste|يمقت الطعم|He loathes the taste of coffee but loves the smell.|يمقت طعم القهوة لكنه يحب رائحتها.
 lofty|adjective|سامٍ شاهق|lofty ideals|مُثُل سامية|Their lofty ideals didn't survive the first budget.|لم تصمد مُثُلهم السامية أمام أول ميزانية.
-loom|verb|يلوح مهددًا|loom ahead|يلوح في الأفق|With exams looming, the library was full by eight.|مع اقتراب الامتحانات كانت المكتبة تمتلئ قبل الثامنة.
+loom|verb|يلوح مهددًا|loom ahead|يلوح في الأفق|With exams looming, the library was full by eight.|مع اقتراب الامتحانات كانت المكتبة تمتلئ بحلول الثامنة.
 lucid|adjective|جليّ واضح التفكير|a lucid explanation|شرح جليّ|At ninety-six, she still gave a lucid explanation of the rules.|كانت في السادسة والتسعين ما زالت تشرح القواعد شرحًا جليًا.
 ludicrous|adjective|مضحك لسخافته|a ludicrous price|سعر سخيف|Fifteen dollars for a sandwich is ludicrous.|خمسة عشر دولارًا ثمنًا لشطيرة أمر سخيف.
 lull|noun|هدوء مؤقت|a lull in the conversation|فترة صمت في الحديث|During a lull in the conversation, we heard the mouse.|أثناء فترة صمت في الحديث سمعنا الفأر.
@@ -31,7 +31,7 @@ meander|verb|يتعرج|meander through the valley|يتعرج عبر الواد�
 mediocre|adjective|متواضع المستوى|a mediocre film|فيلم متواضع المستوى|Great actors can't always save a mediocre film.|لا يستطيع الممثلون العظماء دائمًا أن ينقذوا فيلمًا متواضعًا.
 melancholy|adjective|حزين شجي|a melancholy tune|لحن شجي|Every evening someone upstairs plays the same melancholy tune.|كل مساء يعزف أحدهم في الطابق العلوي اللحن الشجي نفسه.
 menace|noun|خطر داهم|a menace to swimmers|خطر على السباحين|Fast boats are a menace to swimmers in this bay.|القوارب السريعة خطر على السباحين في هذا الخليج.
-menial|adjective|وضيع لا يتطلب مهارة|menial tasks|أعمال بسيطة وضيعة|No task is menial if someone depends on it.|لا عمل وضيع ما دام هناك من يعتمد عليه.
+menial|adjective|بسيط متدنّي المكانة في نظر الناس|menial tasks|أعمال بسيطة وضيعة|No task is menial if someone depends on it.|لا عمل وضيع ما دام هناك من يعتمد عليه.
 meticulous|adjective|دقيق في التفاصيل|meticulous research|بحث دقيق|Behind this short film lie six years of meticulous research.|خلف هذا الفيلم القصير ست سنوات من البحث الدقيق.
 mimic|verb|يحاكي ويقلد|mimic an accent|يقلد لهجة|My parrot can mimic the microwave perfectly.|يستطيع ببغائي أن يقلد جهاز الميكروويف بإتقان.
 minuscule|adjective|بالغ الصغر|a minuscule amount|مقدار بالغ الصغر|Even a minuscule amount of nuts could make him ill.|حتى مقدار بالغ الصغر من المكسرات قد يمرضه.
@@ -137,7 +137,7 @@ prerequisite|noun|شرط مسبق|a prerequisite for the course|شرط مسبق 
 pretentious|adjective|متكلف مدّعٍ|a pretentious menu|قائمة طعام متكلفة|Their pretentious menu described an egg in forty words.|وصفت قائمة طعامهم المتكلفة بيضة في أربعين كلمة.
 prevail|verb|يسود وينتصر|common sense prevailed|انتصر العقل|In the end, common sense prevailed and the match was postponed.|انتصر العقل في النهاية وأُجلت المباراة.
 pristine|adjective|نقي كأنه جديد|pristine beaches|شواطئ نقية|They found the 1950s car in pristine condition.|وجدوا سيارة الخمسينيات بحالة نقية كأنها جديدة.
-procure|verb|يحصل على بجهد|procure medicine|يؤمّن الدواء|In wartime, he somehow procured medicine for the whole street.|تمكن أيام الحرب بطريقة ما من تأمين الدواء للشارع كله.
+procure|verb|يحصل على شيء بجهد|procure medicine|يؤمّن الدواء|In wartime, he somehow procured medicine for the whole street.|تمكن أيام الحرب بطريقة ما من تأمين الدواء للشارع كله.
 prodigious|adjective|هائل يثير العجب|a prodigious memory|ذاكرة هائلة|He has a prodigious memory for telephone numbers.|له ذاكرة هائلة في أرقام الهواتف.
 proficient|adjective|متقن متمكن|proficient in Braille|متقن لبرايل|Within a year, she was proficient in Braille.|صارت متقنة لبرايل خلال سنة.
 profuse|adjective|غزير مفرط|profuse apologies|اعتذارات غزيرة|He offered profuse apologies and a box of dates.|قدّم اعتذارات غزيرة وعلبة تمر.
@@ -155,14 +155,14 @@ provocative|adjective|مستفز مثير للجدل|a provocative question|سؤ
 prowess|noun|براعة وتفوق|athletic prowess|براعة رياضية|He's famous more for his cooking than his athletic prowess.|شهرته بالطبخ أكبر من شهرته ببراعته الرياضية.
 prudent|adjective|حكيم متبصر|a prudent investment|استثمار حكيم|It would be prudent to keep a copy at home.|من الحكمة أن تحتفظ بنسخة في البيت.
 punitive|adjective|عقابي|punitive measures|إجراءات عقابية|Teachers agreed that punitive measures had only made it worse.|اتفق المعلمون على أن الإجراءات العقابية لم تزد الأمر إلا سوءًا.
-quandary|noun|حيرة بين خيارين|be in a quandary|يكون في حيرة|I'm in a quandary: both offers expire tonight.|أنا في حيرة: كلا العرضين ينتهي الليلة.
+quandary|noun|حيرة في اتخاذ قرار|be in a quandary|يكون في حيرة|I'm in a quandary: both offers expire tonight.|أنا في حيرة: كلا العرضين ينتهي الليلة.
 quell|verb|يخمد|quell the riot|يخمد الشغب|A calm announcement quelled the passengers' fears.|أخمد إعلان هادئ مخاوف الركاب.
 quench|verb|يروي العطش|quench your thirst|يروي عطشك|Nothing quenches your thirst like cold water with mint.|لا شيء يروي العطش كالماء البارد بالنعناع.
 quest|noun|سعي وراء هدف|a quest for the truth|سعي وراء الحقيقة|Their quest for the truth took them to three countries.|أخذهما سعيهما وراء الحقيقة إلى ثلاثة بلدان.
 quirk|noun|غرابة طريفة|a quirk of history|طرفة من طرف التاريخ|By a quirk of history, half the shop lies in Belgium.|بطرفة من طرف التاريخ يقع نصف المتجر في بلجيكا.
 quota|noun|حصة محددة|fill the quota|يستوفي الحصة|Each boat has a strict fishing quota.|لكل قارب حصة صيد محددة بصرامة.
 radiant|adjective|متألق مشع|a radiant smile|ابتسامة متألقة|You could hear the radiant smile in her voice.|كنت تسمع الابتسامة المتألقة في صوتها.
-ramification|noun|تداعيات متشعبة|legal ramifications|تداعيات قانونية|Have you considered the legal ramifications of recording him?|هل فكرت في التداعيات القانونية لتسجيل كلامه؟
+ramification|noun|تبعة مترتبة على أمر|legal ramifications|تداعيات قانونية|Have you considered the legal ramifications of recording him?|هل فكرت في التداعيات القانونية لتسجيل كلامه؟
 rampant|adjective|متفشٍ بلا ضابط|rampant corruption|فساد متفشٍ|Rampant corruption had driven most investors away.|كان الفساد المتفشي قد أبعد معظم المستثمرين.
 ratify|verb|يصادق على معاهدة|ratify the treaty|يصادق على المعاهدة|Forty countries have ratified the treaty so far.|صادقت أربعون دولة على المعاهدة حتى الآن.
 ravage|verb|يخرّب ويجتاح|ravage the coast|يخرّب الساحل|The hurricane ravaged the coast and spared the island.|خرّب الإعصار الساحل وسلمت الجزيرة.

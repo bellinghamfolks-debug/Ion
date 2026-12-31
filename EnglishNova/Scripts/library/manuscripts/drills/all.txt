@@ -1,5 +1,5 @@
 @s-01|P at the Start of a Word|الصوت P في أول الكلمة
-I: ضع كفك أمام فمك. مع P تخرج نفخة هواء تشعر بها، ومع B لا تكاد تشعر بها. الحلق صامت مع P.
+I: ضع كفك أمام فمك وقارن بين pin وbin. تبرز نفخة الهواء مع بداية pin المنبورة، وتضعف بعد السين في spin. كرر الكلمات الثلاث ثم استعملها في جمل.
 E: Please pass the pepper. | من فضلك ناولني الفلفل.
 E: Peter paid for the parking. | دفع بيتر ثمن موقف السيارة.
 E: The post office opens at ten past eight. | يفتح مكتب البريد في الثامنة وعشر دقائق.
@@ -22,7 +22,7 @@ E: The bus stops beside the police station. | تقف الحافلة بجانب �
 I: الأسنان العليا على الشفة السفلى في الصوتين. مع V اجعل الحلق يهتز، والمس حنجرتك لتتأكد.
 E: The view from the village is very nice. | المنظر من القرية جميل جدًا.
 E: I have five fresh vegetables in the van. | معي خمسة أنواع من الخضار الطازجة في الشاحنة.
-E: Leave the van in front of my father-in-law's cave. | اترك الشاحنة أمام كهف حماي.
+E: Leave the van in front of the flower shop. | اترك الشاحنة أمام متجر الزهور.
 E: We've never visited the valley. | لم نزر الوادي قط.
 E: She drives over the river every evening. | تعبر النهر بسيارتها كل مساء.
 E: Save your voice for the interview. | وفّر صوتك للمقابلة.
@@ -42,14 +42,14 @@ E: He threw the thin book on the cloth. | رمى الكتاب الرفيع عل�
 I: طرف اللسان بين الأسنان مع اهتزاز الحلق، مثل الذال العربية. لا تقل Z ولا D.
 E: This is the weather that my mother loves. | هذا هو الطقس الذي تحبه أمي.
 E: They'd rather go there together. | يفضلون أن يذهبوا إلى هناك معًا.
-E: Put these with the others over there. | ضع هذه مع الأخرى هناك.
+E: Put these with the others over there. | ضع هذه مع البقية هناك.
 E: My father breathes slowly before he answers. | يتنفس أبي ببطء قبل أن يجيب.
 E: Is that leather, or is it something other than leather? | هل هذا جلد أم شيء آخر غير الجلد؟
 E: Then the brothers changed their clothes. | ثم غيّر الإخوة ملابسهم.
 E: I don't want either of them. | لا أريد أيًا منهما.
 E: The baby can bathe in this. | يمكن للرضيع أن يستحم في هذا.
 @s-06|Short I and Long EE|الصوتان ship و sheep
-I: مع الصوت القصير أرخِ فمك وقصّر. ومع الطويل ابتسم وشد شفتيك وأطل الصوت. الفرق في شكل الفم لا في الطول وحده.
+I: استمع إلى sit ثم seat. في sit يكون اللسان أكثر استرخاءً وأخفض قليلًا. في seat ارفع مقدمة اللسان قليلًا. قل الكلمتين ثم الجملة الأولى وسجّلها. ركّز على نوع الحركة، فالمدة وحدها لا تكفي.
 E: Please sit in this seat. | من فضلك اجلس في هذا المقعد.
 E: The ship is full of sheep. | السفينة مليئة بالخراف.
 E: Did he leave or does he live here? | هل رحل أم يسكن هنا؟
@@ -59,7 +59,7 @@ E: She slipped while the baby was asleep. | انزلقت بينما كان ال�
 E: We need six clean sheets. | نحتاج إلى ست ملاءات نظيفة.
 E: The kid had to keep still. | كان على الطفل أن يبقى ساكنًا.
 @s-07|Pen or Pin|الصوتان pen و pin
-I: مع E افتح الفك قليلًا، ومع I القصيرة يكاد الفك لا ينفتح. ضع إصبعك تحت ذقنك وراقب الفرق.
+I: قارِن بين bell وBill. افتح الفك أكثر قليلًا في bell. ضع إصبعك تحت ذقنك لتتحسس الفرق، ثم قل الجملة الثانية. استمع بعد ذلك إلى pen وpin في الجملة الأولى.
 E: Is it a pen or a pin? | هل هو قلم أم دبوس؟
 E: Bill rang the bell ten times. | قرع بيل الجرس عشر مرات.
 E: I meant ten, not tin. | قصدت عشرة لا قصديرًا.
@@ -99,8 +99,8 @@ E: I was thinking of going swimming. | كنت أفكر في الذهاب للس�
 E: Is anything missing this morning? | هل ينقص شيء هذا الصباح؟
 E: The young singer is feeling strong. | المغني الشاب يشعر بالقوة.
 @s-11|Three Consonants Together|ثلاثة سواكن متتالية
-I: لا تضف حركة بين السواكن ولا همزة قبلها. ابدأ بالسين طويلة ثم ادخل في الباقي: ssss-treet.
-E: The street is straight and strong. | الشارع مستقيم ومتين.
+I: في street مدّ السين ثم انتقل مباشرةً إلى التاء والراء. وفي آخر next وtext انطق السواكن متصلة من دون حركة إضافية. استمع ثم أعد كل جزء.
+E: The street runs straight through town. | يمتد الشارع مستقيمًا عبر البلدة.
 E: Spread the butter with a small spoon. | افرد الزبدة بملعقة صغيرة.
 E: She asked for the next text. | طلبت النص التالي.
 E: Three students stopped at the stream. | توقف ثلاثة طلاب عند الجدول.
@@ -109,7 +109,7 @@ E: My friend's desk is the smallest. | مكتب صديقي هو الأصغر.
 E: Split the price and spend less. | اقسم السعر وأنفق أقل.
 E: The strange sound starts at six. | يبدأ الصوت الغريب في السادسة.
 @s-12|Three Ways to Say -ed|ثلاث طرق لنطق ed
-I: بعد صوت صامت تُنطق T، وبعد صوت مهتز تُنطق D، وبعد T أو D تُنطق مقطعًا كاملًا. لا تضف حركة في الحالتين الأوليين.
+I: استمع لآخر صوت قبل ed. بعد صوتي التاء والدال نضيف مقطعًا كما في wanted وneeded. وبعد بقية الأصوات المهموسة نسمع تاء مثل washed، وبعد بقية الأصوات المجهورة نسمع دالًا مثل called.
 E: I washed the car and parked it. | غسلت السيارة وأوقفتها.
 E: She called me and played the message. | اتصلت بي وشغّلت الرسالة.
 E: We wanted a taxi, so we waited. | أردنا سيارة أجرة فانتظرنا.
@@ -119,7 +119,7 @@ E: I needed help, and she decided to stay. | احتجت إلى مساعدة فق
 E: The rain stopped just as we arrived. | توقف المطر لحظة وصولنا.
 E: He fixed what I had started. | أصلح ما كنت قد بدأته.
 @s-13|Final S That Buzzes|حرف S الذي ينطق زايًا
-I: بعد صوت مهتز تُنطق S في آخر الكلمة زايًا، وبعد صوت صامت تُنطق سينًا، وبعد أصوات مثل S وSH وX تُنطق مقطعًا كاملًا كما في boxes. المس حنجرتك في آخر الكلمة.
+I: في علامة الجمع والملكية والمضارع، أضف مقطعًا بعد نهايات مثل bus وrose وdish وwatch وjudge وgarage. وإلا فانطقها سينًا بعد صوت مهموس مثل books، وزايًا بعد صوت مجهور مثل dogs وkeys.
 E: My friends' dogs live near the woods. | كلاب أصدقائي تعيش قرب الغابة.
 E: He needs keys for both rooms. | يحتاج إلى مفاتيح الغرفتين.
 E: The shops sell cups and books. | تبيع المتاجر أكوابًا وكتبًا.
@@ -139,7 +139,7 @@ E: Charlie shut the church door. | أغلق تشارلي باب الكنيسة.
 E: Such fresh cheese is rare. | جبن طازج كهذا نادر.
 E: The teacher should change the show. | ينبغي أن تغير المعلمة العرض.
 @s-15|The Weak Vowel Everywhere|الحركة الضعيفة في كل مكان
-I: الكلمات الصغيرة مثل to و of و a و for تُنطق قصيرة رخوة، وكأنها همهمة. أعطِ القوة للكلمات المهمة فقط.
+I: استمع إلى to وof وa وfor حين تأتي بلا نبر. قارن for في This is for you مع FOR في What's it FOR? ثم كرّر العبارتين من التسجيل.
 E: I'd like a cup of tea for the teacher. | أريد كوب شاي للمعلمة.
 E: Come to the back of the bus. | تعال إلى آخر الحافلة.
 E: It was a lot of fun for the family. | كان ممتعًا جدًا للعائلة.
@@ -152,7 +152,7 @@ E: There are some bananas and a banana cake. | يوجد بعض الموز وكع
 I: مع W ضم الشفتين كقبلة ولا تلمس أسنانك شفتك. ومع V تلمس الأسنان الشفة ويهتز الحلق.
 E: We're very worried about the wet vest. | نحن قلقون جدًا بشأن السترة المبللة.
 E: Vera went west in a white van. | ذهبت فيرا غربًا في شاحنة بيضاء.
-E: Why is the vase on the wide window? | لماذا المزهرية على النافذة العريضة؟
+E: Why is the vase on the wide windowsill? | لماذا المزهرية على حافة النافذة العريضة؟
 E: I want the vegetable one, with water. | أريد التي بالخضار، مع الماء.
 E: Will Victor visit us on Wednesday? | هل سيزورنا فيكتور يوم الأربعاء؟
 E: The voice on the wire was very weak. | كان الصوت على الخط ضعيفًا جدًا.
@@ -179,7 +179,7 @@ E: I hope the coffee isn't too cold. | أرجو ألا تكون القهوة ب�
 E: Nobody knows what Rob wrote. | لا أحد يعرف ما كتبه روب.
 E: Both doctors spoke on the phone. | تكلم الطبيبان كلاهما في الهاتف.
 @s-19|Stress That Changes the Word|نبر يغير الكلمة
-I: كلمات مثل record و present تُنبر في أولها حين تكون اسمًا، وفي آخرها حين تكون فعلًا. أطل المقطع المنبور وارفع صوتك فيه.
+I: استمع إلى record في الجملة الأولى مرتين. الفعل أولًا ونبره على المقطع الثاني، ثم الاسم ونبره على الأول. سجّل صوتك وقارن النبر بالحركة في كل مقطع. جرّب الجملة التالية وحدد موضع النبر قبل الإعادة.
 E: The band will record a new record. | ستسجل الفرقة أسطوانة جديدة.
 E: She'll present the present after dinner. | ستقدم الهدية بعد العشاء.
 E: They object to that strange object. | يعترضون على ذلك الشيء الغريب.
@@ -189,7 +189,7 @@ E: Read the contract before the pipes contract. | اقرأ العقد قبل أ�
 E: His progress was slow, but we progress every day. | كان تقدمه بطيئًا، لكننا نتقدم كل يوم.
 E: Sign the permit, and they'll permit you to build. | وقّع التصريح وسيسمحون لك بالبناء.
 @s-20|Joining Words Together|وصل الكلمات بعضها ببعض
-I: إن انتهت كلمة بساكن وبدأت التالية بحركة فانقل الساكن إليها. لا تضع همزة بينهما. ابدأ بجزأين ثم قل الجملة كلها.
+I: صِل الساكن الأخير بالحركة التي تليه بلا وقفة في الكلام المتصل. استمع إلى pick it ثم pick it up، وأعدهما ببطء ثم بسرعة عادية.
 E: Pick it up and put it on. | التقطه والبسه.
 E: Turn off all the lights at eight. | أطفئ كل الأضواء في الثامنة.
 E: An old aunt of ours is ill. | عمة لنا كبيرة في السن مريضة.

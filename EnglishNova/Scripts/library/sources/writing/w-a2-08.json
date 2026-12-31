@@ -73,7 +73,7 @@
    },
    {
     "kind": "re",
-    "ask": "استبدل good بنتيجة وابدأ بـ The soup was so",
+    "ask": "أكمل وصف good بنتيجة وابدأ بـ The soup was so",
     "given": "The soup was good. I ordered it twice.",
     "answers": [
      "The soup was so good that I ordered it twice.",

@@ -72,7 +72,9 @@
     "ask": "اكتب جملة رئيسية للفكرتين وابدأ بـ Buses",
     "given": "Buses are cheap. Buses are safe.",
     "answers": [
-     "Buses are cheap and safe."
+     "Buses are cheap and safe.",
+     "Buses are safe and cheap.",
+     "Buses are both cheap and safe."
     ],
     "why": "جملة واحدة تعد بالفكرتين."
    },

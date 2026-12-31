@@ -22,7 +22,7 @@
    },
    {
     "form": "make → making / sit → sitting",
-    "when": "تُحذف e، ويتكرر الحرف الأخير بعد حركة قصيرة"
+    "when": "تُحذف e الصامتة. ويتكرر الحرف الأخير بعد حركة قصيرة واحدة، إلا w وx وy"
    }
   ],
   "examples": [
@@ -63,9 +63,9 @@
     "whyAr": "بعد is نحتاج إلى ing."
    },
    {
-    "wrong": "I am drinking tea every day.",
+    "wrong": "I am drink tea every day.",
     "right": "I drink tea every day.",
-    "whyAr": "العادة بالمضارع البسيط."
+    "whyAr": "لوصف عادة مستقرة نستعمل المضارع البسيط."
    }
   ],
   "quiz": [
@@ -118,7 +118,8 @@
     "given": "",
     "answers": [
      "What are you doing?",
-     "What are you doing now?"
+     "What are you doing now?",
+     "What are you doing right now?"
     ],
     "why": "كلمة السؤال ثم are."
    },

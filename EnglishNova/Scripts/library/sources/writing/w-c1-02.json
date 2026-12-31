@@ -29,9 +29,9 @@
    }
   ],
   "good": [
-   "At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after moving home, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.",
+   "At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after switching to remote work, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.",
    "On closer inspection, they are measuring different things at different moments. Marsh counts what experienced people produce this month; Oduya asks who will be experienced in three years. A company could easily see both effects at once: a rise in output today, paid for by a shortage of judgment later, which no monthly figure would reveal.",
-   "Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to fail half of it."
+   "Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to let someone down."
   ],
   "weak": [
    "Marsh says that working from home increases productivity by thirteen percent. Oduya says that working from home is bad for new employees. So some people agree and some people disagree. In my opinion working from home has good sides and bad sides."
@@ -113,7 +113,7 @@
     "ar": "لا جمع بلا تفسير"
    }
   ],
-  "task": "مصدر يقول إن العمل من البيت يزيد الإنتاج، وآخر يقول إنه يضعف تدريب الموظفين الجدد. اكتب فقرتين أو ثلاثًا تجمعهما في نتيجة."
+  "task": "دراسة «مارش»: موظفو شركة سفر أنهوا مكالمات أكثر بنسبة 13 بالمئة بعد انتقالهم إلى العمل من البيت. دراسة «أودويا»: المهندسون الجدد الذين نادرًا ما جلسوا مع زملائهم الأقدم تلقوا ملاحظات أقل بكثير على عملهم. اكتب فقرتين أو ثلاثًا تجمع المصدرين في نتيجة."
  },
  "log": []
 }

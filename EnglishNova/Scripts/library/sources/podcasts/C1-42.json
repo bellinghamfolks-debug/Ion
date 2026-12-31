@@ -78,14 +78,14 @@
    {
     "speaker": "Officer",
     "voice": "us-male",
-    "text": "I opened it. That's the job. If I take one irony on trust, I have to take them all.",
-    "ar": "فتحتها. هذا هو العمل. إن وثقت بسخرية واحدة وجب عليّ أن أثق بها كلها."
+    "text": "I opened it. That's the job. If I assume one person is joking, where do I draw the line?",
+    "ar": "فتحتها. هذا هو العمل. إذا افترضت أن شخصًا يمزح، فعند أي حد أتوقف؟"
    },
    {
     "speaker": "Dominic",
     "voice": "uk-male",
     "text": "I hadn't looked at it from that side of the desk. Where I come from, one makes a joke to show that one means no harm.",
-    "ar": "لم أنظر إلى الأمر من جهتك من المكتب. في بلدي يمزح المرء ليُظهر أنه لا ينوي شرًا."
+    "ar": "لم أفكر في الأمر من موقعك خلف هذا المكتب. في بلدي يمزح المرء ليُظهر أنه لا ينوي شرًا."
    },
    {
     "speaker": "Officer",
@@ -102,8 +102,8 @@
    {
     "speaker": "Officer",
     "voice": "us-male",
-    "text": "Thank you. That was the sixth question.",
-    "ar": "شكرًا. كان ذلك السؤال السادس."
+    "text": "Thank you. That's the last of my questions.",
+    "ar": "شكرًا، انتهت أسئلتي."
    },
    {
     "speaker": "Dominic",
@@ -127,7 +127,7 @@
      "He dislikes visitors from that country."
     ],
     "answer": "He can't check some claims and ignore others.",
-    "why": "إن وثق بسخرية واحدة وثق بها كلها."
+    "why": "لا يملك الموظف أن يقرر بانتقائية متى يحمل الكلام على المزاح."
    },
    {
     "q": "What do both men turn out to want?",
@@ -164,8 +164,8 @@
     "ar": "إرهاق"
    },
    {
-    "en": "irony",
-    "ar": "سخرية مبطنة"
+    "en": "draw the line",
+    "ar": "يضع حدًّا"
    },
    {
     "en": "unreservedly",

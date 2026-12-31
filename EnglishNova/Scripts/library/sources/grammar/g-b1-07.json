@@ -130,7 +130,8 @@
     "answers": [
      "What would you do if you were me?",
      "What would you do in my place?",
-     "If you were me, what would you do?"
+     "If you were me, what would you do?",
+     "What would you do if you were in my shoes?"
     ],
     "why": "were مع كل الأشخاص."
    },
@@ -229,7 +230,8 @@
     "answers": [
      "If I were you, I'd apologize.",
      "If I were you, I would apologize.",
-     "If I were you, I'd say sorry."
+     "If I were you, I'd say sorry.",
+     "I'd apologize if I were you."
     ],
     "why": "نصيحة."
    },

@@ -49,8 +49,8 @@
     "ar": "الباحثون أنفسهم يقولون إنه يحتاج إلى دراسة أكبر. فنجان آخر؟"
    }
   ],
-  "situation": "زميل يخبرك بخبر صادم قرأ عنوانه فقط، وأنت قرأت المقال كله.",
-  "role": "You read only a headline: \"Scientists: coffee is bad for memory.\" You are sure it is true. Defend it, then ask what the article really said.",
+  "situation": "يقول عنوان خبر تدريبي إن القهوة تدمّر الذاكرة. اختبر الباحثون ثلاثين طالبًا في فترة بعد الظهر من يوم واحد. كان الطلاب جميعًا قد ناموا نومًا سيئًا في الليلة السابقة. كان الفرق طفيفًا ودعا الباحثون إلى دراسة أكبر. اشرح لزميل قرأ العنوان وحده ما تثبته هذه المعلومات.",
+  "role": "You read only the headline \"Coffee destroys your memory.\" Defend the headline, then ask what the article actually found.",
   "opening": {
    "en": "Did you hear? Coffee destroys your memory. Scientists proved it.",
    "ar": "هل سمعت؟ القهوة تدمر الذاكرة. أثبت العلماء ذلك."

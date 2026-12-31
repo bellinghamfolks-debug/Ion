@@ -5,7 +5,7 @@
   "titleAr": "نقل الكلام: الجمل الخبرية",
   "explain": [
    "حين ننقل كلام شخص بعد مدة نرجع الزمن خطوة إلى الوراء: \"I'm tired\" → He said he was tired. وتتغير الضمائر معه.",
-   "say لا تأخذ شخصًا مباشرة، وtell لا بد لها من شخص: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن."
+   "في هذا التركيب نقول say that أو tell someone that: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن."
   ],
   "forms": [
    {
@@ -117,7 +117,9 @@
     "given": "\"I don't eat meat.\"",
     "answers": [
      "She told me she didn't eat meat.",
-     "She told me that she didn't eat meat."
+     "She told me that she didn't eat meat.",
+     "She told me she doesn't eat meat.",
+     "She told me that she doesn't eat meat."
     ],
     "why": "don't تصير didn't."
    },
@@ -158,7 +160,9 @@
     "given": "",
     "answers": [
      "He said he didn't know.",
-     "He said that he didn't know."
+     "He said that he didn't know.",
+     "He said he doesn't know.",
+     "He said that he doesn't know."
     ],
     "why": "don't تصير didn't."
    },
@@ -213,7 +217,9 @@
     "given": "\"I can drive.\"",
     "answers": [
      "She said she could drive.",
-     "She said that she could drive."
+     "She said that she could drive.",
+     "She said she can drive.",
+     "She said that she can drive."
     ],
     "why": "can تصير could."
    },
@@ -233,7 +239,9 @@
     "given": "\"I work for a newspaper.\"",
     "answers": [
      "He told us he worked for a newspaper.",
-     "He told us that he worked for a newspaper."
+     "He told us that he worked for a newspaper.",
+     "He told us he works for a newspaper.",
+     "He told us that he works for a newspaper."
     ],
     "why": "رجع الزمن خطوة."
    },

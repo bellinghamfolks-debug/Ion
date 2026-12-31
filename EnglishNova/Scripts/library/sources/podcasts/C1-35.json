@@ -12,14 +12,14 @@
    {
     "speaker": "Bridget",
     "voice": "us-female",
-    "text": "Gently. Listen to this. And now to this, one hand's width to the left.",
-    "ar": "برفق. اسمعي هذه. والآن هذه، على بعد عرض كف إلى اليسار."
+    "text": "Gently. Listen to the first tap. Now compare it with the second, a hand's width to the left.",
+    "ar": "برفق. استمعي إلى الطرقة الأولى، ثم قارنيها بالثانية على مسافة عرض كف إلى اليسار."
    },
    {
     "speaker": "Host",
     "voice": "young-female",
     "text": "The second one was duller. It sounded almost hollow.",
-    "ar": "الثانية كانت أكثر خفوتًا. بدت جوفاء تقريبًا."
+    "ar": "بدت الطرقة الثانية أقل رنينًا. بدت جوفاء تقريبًا."
    },
    {
     "speaker": "Bridget",

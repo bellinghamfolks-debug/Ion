@@ -37,7 +37,7 @@
     "speaker": "N",
     "voice": "us-female",
     "text": "My number is 555-0142. That's 555-0142.",
-    "ar": "رقمي 0142-555. أكرر: 0142-555."
+    "ar": "رقمي ⁦555-0142⁩. أكرر: ⁦555-0142⁩."
    },
    {
     "speaker": "N",
@@ -50,11 +50,11 @@
    {
     "q": "Why is Rosa calling?",
     "choices": [
-     "To change a day",
+     "To change the appointment",
      "To ask for money",
      "To give a price"
     ],
-    "answer": "To change a day",
+    "answer": "To change the appointment",
     "why": "الطبيبة مريضة فيتغير الموعد."
    },
    {

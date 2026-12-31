@@ -4,7 +4,7 @@
   "title": "The rise in prices: nominalization",
   "titleAr": "تحويل الفعل إلى اسم",
   "explain": [
-   "تعتمد اللغة الرسمية على الأسماء: Prices rose sharply, and this worried people → The sharp rise in prices worried people. جملتان صارتا واحدة، والاسم الجديد صار موضوعًا يمكن مناقشته.",
+   "تعتمد اللغة الرسمية على الأسماء: Prices rose sharply, and this worried people → The sharp rise in prices worried people. تحولت عبارتان فعليتان منسّقتان إلى جملة أبسط، والاسم الجديد صار موضوعًا يمكن مناقشته.",
    "انتبه إلى حرف الجر بعد الاسم: rise in، decision to، failure to، lack of. ولا تبالغ، فكثرة الأسماء تجعل النص ثقيلًا. الفعل أوضح في الرسائل والمحادثة."
   ],
   "forms": [
@@ -32,7 +32,7 @@
    },
    {
     "en": "Her refusal to comment made things worse.",
-    "ar": "زاد رفضها التعليق الأمور سوءًا."
+    "ar": "جعل رفضُها التعليقَ الأمورَ أسوأ."
    },
    {
     "en": "There has been a slight improvement in air quality.",

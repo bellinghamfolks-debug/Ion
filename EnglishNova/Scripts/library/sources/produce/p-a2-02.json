@@ -41,7 +41,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بكلمة واحدة: مرتين كل يوم",
     "given": "Take this medicine twice a ____.",
     "answers": [
      "day"
@@ -190,7 +190,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بكلمة واحدة: قبل الفحص",
     "given": "Don't eat anything ____ the blood test.",
     "answers": [
      "before"

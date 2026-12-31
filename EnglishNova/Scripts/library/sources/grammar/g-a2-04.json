@@ -63,9 +63,9 @@
     "whyAr": "بعد didn't الفعل في أصله."
    },
    {
-    "wrong": "Who did call me?",
+    "wrong": "Who did called me?",
     "right": "Who called me?",
-    "whyAr": "السؤال عن الفاعل لا يحتاج إلى did."
+    "whyAr": "في السؤال المحايد عن الفاعل لا نحتاج إلى did. وقد تأتي للتوكيد مع أصل الفعل."
    }
   ],
   "quiz": [
@@ -183,7 +183,8 @@
      "Did you enjoy your trip?",
      "Did you enjoy the trip?",
      "Did you have a good trip?",
-     "Did you have a nice trip?"
+     "Did you have a nice trip?",
+     "Did you have fun on your trip?"
     ],
     "why": "سؤال بـ did."
    },
@@ -194,7 +195,9 @@
     "answers": [
      "didn't buy",
      "didn't get",
-     "didn't have"
+     "didn't have",
+     "couldn't buy",
+     "couldn't get"
     ],
     "why": "نفي في الماضي ثم الفعل الأصلي."
    }
@@ -226,13 +229,15 @@
      "When did the movie start?",
      "When did the film start?",
      "What time did the movie start?",
-     "When did the movie begin?"
+     "When did the movie begin?",
+     "When did the film begin?",
+     "What time did the film start?"
     ],
     "why": "بعد did الفعل الأصلي."
    },
    {
     "kind": "re",
-    "ask": "اسأل عن الفاعل وابدأ بـ Who",
+    "ask": "قال لك صديقك هذه الجملة. اسأله من اتصل به، وابدأ بـ Who",
     "given": "Your sister called me.",
     "answers": [
      "Who called you?"

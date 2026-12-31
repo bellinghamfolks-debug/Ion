@@ -209,3 +209,12 @@ enum DelayedMastery {
         }
     }
 }
+
+extension String {
+    /// "____" is read by VoiceOver as nothing, so a gap is said. When there are several, each one has its number.
+    var spokenGaps: String {
+        let parts = components(separatedBy: "____")
+        guard parts.count > 2 else { return parts.joined(separator: LE(" (فراغ) ", " (blank) ")) }
+        return parts.enumerated().map { $0 == 0 ? $1 : LfE(" (فراغ %@) ", " (blank %@) ", "\($0)") + $1 }.joined()
+    }
+}

@@ -98,7 +98,7 @@ enum RemedialPracticeEngine {
         guard !correction.isEmpty,
               correction.range(of: #"[A-Za-z]"#, options: .regularExpression) != nil,
               correction.count <= (task == nil ? 160 : 400) else { return nil }
-        let prompt = mistake.prompt.trimmingCharacters(in: .whitespacesAndNewlines).replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) "))
+        let prompt = mistake.prompt.trimmingCharacters(in: .whitespacesAndNewlines).spokenGaps
         return Exercise(
             id: "syn-remedial-\(mistake.id)",
             type: .fillBlank,

@@ -89,7 +89,7 @@
    },
    {
     "kind": "re",
-    "ask": "اكتب سطر موضوع من كلمتين إلى أربع يبدأ بـ Question",
+    "ask": "اكتب سطر موضوع من كلمتين إلى ست يبدأ بـ Question",
     "given": "You want to ask about Monday's exam.",
     "answers": [
      "Question about Monday's exam",

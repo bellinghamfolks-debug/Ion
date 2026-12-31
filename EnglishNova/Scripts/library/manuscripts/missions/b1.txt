@@ -8,11 +8,11 @@ N: قل بالضبط ماذا تريد ومتى.
 *This is the second time|هذه المرة الثانية
 *I appreciate that, but|أقدّر ذلك، لكن
 *What I'd like is|ما أريده هو
-*by the end of the week|قبل نهاية الأسبوع
+*by the end of the week|بحلول نهاية الأسبوع
 M: Thank you, but let me explain first. I ordered a pair of shoes, and I got two left ones. | شكرًا، لكن دعني أشرح أولًا. طلبت حذاء فوصلتني فردتان لليسار.
 M: I sent them back, and yesterday two more left shoes arrived. This is the second time. | أعدتهما، ووصلتني أمس فردتان أخريان لليسار. هذه المرة الثانية.
 M: I appreciate that, but a discount doesn't help me walk. | أقدّر ذلك، لكن الخصم لا يساعدني على المشي.
-M: What I'd like is one correct pair by the end of the week, and a label so I don't pay to return these. | ما أريده هو حذاء صحيح قبل نهاية الأسبوع، وملصق شحن كي لا أدفع لإعادة هذين.
+M: What I'd like is one correct pair by the end of the week, and a label so I don't pay to return these. | ما أريده هو زوج أحذية بفردة يمنى وأخرى يسرى بحلول نهاية الأسبوع، وملصق شحن كي لا أدفع لإعادة هذين.
 M: If that isn't possible, please refund the full amount today. | وإن لم يكن ذلك ممكنًا فأعيدوا المبلغ كاملًا اليوم من فضلكم.
 @m-b1-02|B1|Tell Them What You Do|اشرح عملك لمن لا يعرفه|work
 S: عمة صديقك، وعمرها ثمانون عامًا، تسألك ماذا تعمل، ولا تعرف شيئًا عن مجالك.
@@ -61,9 +61,9 @@ M: It's lovely, and it's quieter than I expected. | إنها جميلة، وأه
 M: Does the rent include water and electricity? No? About how much are they in winter? | هل يشمل الإيجار الماء والكهرباء؟ لا؟ كم يبلغان تقريبًا في الشتاء؟
 M: Is there anything I should know about the house, like pets or rules for guests? | هل هناك ما ينبغي أن أعرفه عن البيت، كالحيوانات أو قواعد الضيوف؟
 M: A cat is fine. I usually work from home, so she'd have company. | القطة لا بأس بها. أنا عادة أعمل من البيت، فستجد من يؤنسها.
-M: I have one more room to see. I'll let you know by noon tomorrow. | عندي غرفة أخرى أراها. سأخبرك قبل ظهر الغد.
+M: I have one more room to see. I'll let you know by noon tomorrow. | عندي غرفة أخرى أراها. سأخبرك بحلول ظهر الغد.
 @m-b1-05|B1|Give Bad News Gently|انقل خبرًا سيئًا بلطف|work
-S: زميلتك عملت شهرًا على فكرة، والمدير قرر أن يوقفها. طلب منك أن تخبرها.
+S: زميلتك عملت شهرًا على فكرة، والإدارة قررت أن توقفها لأن الميزانية خُفضت، لا لعيب في عملها. فريق المبيعات يريد قائمة العملاء التي أعدّتها. طلب منك المدير أن تخبرها.
 R: You are the colleague. You worked on the idea for a month. Ask why, and then ask if any of the work can be saved.
 Q: You look serious. Is it about my project? | تبدو جادًا. هل الأمر عن مشروعي؟
 N: قل الخبر بوضوح ومبكرًا.
@@ -103,12 +103,12 @@ N: صحح الفكرة الخاطئة بلطف.
 N: ادعه ليجربها أو يسأل أكثر.
 *It's a way of|إنها طريقة لـ
 *People often think|يظن الناس غالبًا
-*In fact|في الحقيقة
+*that means|فهذا يعني
 *You're welcome to|أهلًا بك أن
 M: Good question. It's a way of saying that you're really welcome. | سؤال جيد. إنها طريقة للقول إنك مرحب بك حقًا.
 M: The first time, a guest often says no to be polite, so we ask again. | في المرة الأولى يعتذر الضيف غالبًا تأدبًا، فنسأل مرة أخرى.
 M: People often think that we're not listening. | يظن الناس غالبًا أننا لا نستمع.
-M: In fact, after the third no, we stop. If you shake your cup a little, that means "enough." | في الحقيقة، بعد الرفض الثالث نتوقف. وإن هززت فنجانك قليلًا فمعناه «يكفي».
+M: In my family, we stop after the third no. If you shake your cup a little, that means "enough." | في عائلتي نتوقف بعد الرفض الثالث. وإن هززت فنجانك قليلًا فمعناه «يكفي».
 M: You're welcome to come on Friday and practice. | أهلًا بك أن تأتي يوم الجمعة وتتدرب.
 @m-b1-08|B1|Return to the Point|أعد الحديث إلى موضوعه|work
 S: اجتماع من عشرين دقيقة، وزميلك يتكلم عن قطته منذ خمس دقائق.
@@ -175,23 +175,23 @@ M: Could you read us today's specials? The menu is only in print. | هل تقر�
 M: Adam, did you hear that? There's fish, and there's the pasta you like. | آدم، هل سمعت؟ يوجد سمك، وتوجد المعكرونة التي تحبها.
 M: Thanks for asking about the plates. Just say where you put them down. | شكرًا على سؤالك عن الأطباق. قل فقط أين تضعها.
 @m-b1-12|B1|Plan a Trip on a Budget|خطط لرحلة بميزانية محدودة|travel
-S: ثلاثة أصدقاء يريدون السفر أربعة أيام، والمال قليل، وكل واحد يريد شيئًا مختلفًا.
+S: ستسافرون أربعة أيام. صديقك يريد الشاطئ، ودانا تريد المتاحف، وأنت تحب تجربة الطعام المحلي. ميزانية كل واحد ثلاثمئة دولار.
 R: You are a friend who wants the beach. Another friend, Dana, wants museums. You have three hundred dollars each. Disagree at first.
 Q: The beach! Four days of doing nothing. Agreed? | الشاطئ! أربعة أيام بلا أي عمل. اتفقنا؟
 N: اذكر ما يريده كل واحد والميزانية.
 N: اقترح حلًا يجمع بين الرغبات.
 N: وزع المهام.
-*The thing is|المسألة هي
+*I want to try|أريد أن أجرّب
 *Why don't we|لماذا لا
 *That leaves us|يبقى لنا
 *I'll book|سأحجز
-M: I'd love that. The thing is, Dana wants museums, and we've got three hundred each. | أحب ذلك. المسألة هي أن دانا تريد متاحف، ومع كل منا ثلاثمئة.
+M: You want the beach, Dana wants museums, and I want to try the local food. We have three hundred dollars each. | أنت تريد الشاطئ، ودانا تريد المتاحف، وأنا أريد تجربة الطعام المحلي. مع كل واحد منا ثلاثمئة دولار.
 M: Why don't we choose a city by the sea? Two days each. | لماذا لا نختار مدينة على البحر؟ يومان لكل رغبة.
 M: The night bus costs forty, so that leaves us enough for a proper dinner. | حافلة الليل بأربعين، وهكذا يبقى لنا ما يكفي لعشاء محترم.
 M: I'll book the bus if you find us a place to stay near the beach. | سأحجز الحافلة إن وجدت لنا سكنًا قرب الشاطئ.
 M: And Dana can choose one museum. One! | وتستطيع دانا أن تختار متحفًا واحدًا. واحدًا!
 @m-b1-13|B1|Talk to the Bank|كلم البنك|services
-S: خُصم من حسابك مبلغ مرتين لعملية واحدة.
+S: خُصم من حسابك 62 دولارًا مرتين لتذكرة قطار واحدة، في اليوم التاسع من الشهر. تتصل بالبنك.
 R: You work in a bank. First ask security questions, but never ask for a password. One payment is still "pending" and will disappear in three days.
 Q: Good morning. Before we start, can you confirm your full name? | صباح الخير. قبل أن نبدأ، هل تؤكد لي اسمك الكامل؟
 N: اشرح العملية بالمبلغ والتاريخ.
@@ -204,7 +204,7 @@ N: تأكد مما سيحدث وماذا تفعل إن لم يحدث.
 M: It's Huda Karim. I was charged twice for the same train ticket. | هدى كريم. خُصم مني مرتين ثمن تذكرة القطار نفسها.
 M: It was sixty-two dollars, on the ninth, both at eleven in the morning. | كان المبلغ اثنين وستين دولارًا، في التاسع، وكلاهما في الحادية عشرة صباحًا.
 M: Sorry, I don't know that word. Does "pending" mean that it isn't finished yet? | عفوًا، لا أعرف هذه الكلمة. هل تعني pending أنها لم تكتمل بعد؟
-M: Just to be sure: one of them will disappear by Friday, and I don't have to do anything. | للتأكد فقط: ستختفي إحداهما قبل الجمعة، وليس عليّ أن أفعل شيئًا.
+M: Just to be sure: one of them will disappear by Friday, and I don't have to do anything. | للتأكد فقط: ستختفي إحداهما بحلول الجمعة، وليس عليّ أن أفعل شيئًا.
 M: Can I have a reference number, in case it's still there on Saturday? | هل تعطيني رقمًا مرجعيًا، تحسبًا لبقائها يوم السبت؟
 @m-b1-14|B1|Give Your Opinion on a Plan|أبدِ رأيك في خطة|home
 S: بلديتك تريد أن تحوّل موقف السيارات إلى حديقة، وتسألك مذيعة في الشارع.
@@ -265,9 +265,9 @@ N: قل ما لست متأكدًا منه.
 *I didn't see it, but I heard|لم أره، لكنني سمعت
 *I couldn't say for sure|لا أستطيع أن أجزم
 M: I was standing at the bus stop, about ten meters away. | كنت واقفًا عند موقف الحافلات، على بعد عشرة أمتار تقريبًا.
-M: Just as the bike passed, somebody opened the door of the parked car. | وفي اللحظة التي مرت فيها الدراجة فتح أحد باب السيارة الواقفة.
+M: I think someone opened a car door just as the bike went by. | أظن أن أحدًا فتح باب سيارة لحظة مرور الدراجة.
 M: I didn't see it, but I heard the bell first, twice, and then the crash. | لم أره، لكنني سمعت الجرس أولًا مرتين، ثم الاصطدام.
-M: So the cyclist did warn them. | إذن الدراج نبّههم فعلًا.
+M: The cyclist may have been trying to warn someone. I can't be sure. | ربما حاول راكب الدراجة تنبيه أحد، لكنني لا أستطيع الجزم.
 M: How fast was he going? I couldn't say for sure. Not very fast, I think. | كم كانت سرعته؟ لا أستطيع أن أجزم. لم تكن كبيرة فيما أظن.
 @m-b1-18|B1|Negotiate a Shared Chore|اتفق على قسمة العمل في البيت|home
 S: زميلك في السكن لا يغسل الصحون أبدًا، ويقول إنه يطبخ كثيرًا.
@@ -331,7 +331,7 @@ N: اسأل عما فاتك وكيف تلحق.
 M: The rent on the moon was too high. It feels good to be back. | كان الإيجار على القمر مرتفعًا جدًا. من الجميل أن أعود.
 M: I had a lot going on at home. It's better now, thank you. | كانت عندي أمور كثيرة في البيت. الوضع أفضل الآن، شكرًا.
 M: What have I missed? Please say you didn't read the long one without me. | ماذا فاتني؟ قولوا من فضلكم إنكم لم تقرؤوا الكتاب الطويل دوني.
-M: Where are you up to in this one? I can read three chapters by Tuesday. | إلى أين وصلتم في هذا؟ أستطيع أن أقرأ ثلاثة فصول قبل الثلاثاء.
+M: Where are you up to in this one? I can read three chapters by Tuesday. | إلى أين وصلتم في هذا؟ أستطيع أن أقرأ ثلاثة فصول بحلول الثلاثاء.
 @m-b1-22|B1|Explain Why You're Late with Work|اشرح تأخر عملك|work
 S: عدت بأن تسلّم الترجمة اليوم، وأنجزت نصفها فقط.
 R: You are a client who needs a translation by tonight. You are worried. Ask which half is finished, because you only need the first part tonight.
@@ -347,4 +347,4 @@ M: Not yet. I'm about halfway through, and I should have told you this morning. 
 M: It took longer than I expected, because of the legal part. | استغرق أطول مما توقعت بسبب الجزء القانوني.
 M: I can either send you the first ten pages now or everything tomorrow at noon. | أستطيع إما أن أرسل إليك الصفحات العشر الأولى الآن أو كل شيء غدًا ظهرًا.
 M: You only need the first part tonight? That's a relief. It's already checked. | تحتاج إلى الجزء الأول فقط الليلة؟ يا للراحة. لقد راجعته من قبل.
-M: You'll have it by six, and the rest tomorrow. | ستصلك قبل السادسة، والباقي غدًا.
+M: You'll have it by six, and the rest tomorrow. | ستصلك بحلول السادسة، والباقي غدًا.

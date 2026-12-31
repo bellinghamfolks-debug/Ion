@@ -1,6 +1,6 @@
 @m-c1-01|C1|Negotiate a Contract|تفاوض على عقد|work
 S: مورّد مهم يريد رفع سعره عشرين بالمئة، وأنت لا تستطيع أن تخسره ولا أن تقبل.
-R: You are a supplier. Your costs really went up by eight percent, but you ask for twenty. You value long contracts and early payment more than price. Reveal this only if asked what matters most.
+R: You are a supplier seeking a twenty percent increase. If asked, explain that costs rose eight percent and you need predictable orders. If the buyer guarantees a two-year minimum and payment within ten days, counter with seven percent. Otherwise negotiate and let the buyer summarize the actual terms.
 Q: I'll be blunt. From January it's twenty percent more, or we part ways. | سأكون صريحًا. من يناير زيادة عشرين بالمئة أو نفترق.
 N: لا ترفض ولا تقبل: اسأل عما وراء الرقم.
 N: اربط كل تنازل بمقابل.
@@ -10,12 +10,12 @@ N: لخّص الاتفاق بدقة قبل أن تنهي المكالمة.
 *I could see my way to|يمكنني أن أقبل بـ
 *Subject to|رهنًا بـ
 M: Help me understand the twenty. How much of it is your costs, and how much is the risk that we disappear next year? | ساعدني على أن أفهم العشرين. كم منها تكاليفكم، وكم منها خوفكم من أن نختفي العام القادم؟
-M: So your costs are up by eight, and what keeps you awake is not knowing how much we'll order. | إذن ارتفعت تكاليفكم ثمانية، وما يقلقكم هو أنكم لا تعرفون كم سنطلب.
+M: So your costs are up by eight, and what keeps you awake is not knowing how much we'll order. | إذن ارتفعت تكاليفكم ثمانية بالمئة، وما يقلقكم هو أنكم لا تعرفون كم سنطلب.
 M: That I can do something about. In return for a two-year contract with a fixed minimum, I could see my way to nine percent. | هذا أستطيع أن أفعل فيه شيئًا. مقابل عقد لسنتين بحد أدنى ثابت، يمكنني أن أقبل بتسعة بالمئة.
 M: And if we paid within ten days rather than sixty, what would that be worth to you? | ولو دفعنا في غضون عشرة أيام بدل ستين، فكم يساوي ذلك عندكم؟
-M: Let me read it back: seven percent, two years, payment in ten days, subject to my director's signature on Thursday. | دعني أعيده: سبعة بالمئة، سنتان، الدفع في عشرة أيام، رهنًا بتوقيع مديري يوم الخميس.
+M: Let me read it back: a seven percent increase, a two-year contract with a guaranteed minimum order, and payment within ten days, all subject to my director's approval on Thursday. | دعني ألخّص الاتفاق. زيادة سبعة بالمئة، وعقد لسنتين بحد أدنى مضمون للطلبات، وسداد خلال عشرة أيام، رهنًا بموافقة مديري يوم الخميس.
 @m-c1-02|C1|Present to a Hostile Room|قدّم أمام جمهور معترض|work
-S: تعرض على سكان حي خطة لإغلاق شارعهم أمام السيارات، وهم غاضبون.
+S: تعرض على سكان حي خطة لإغلاق شارعهم أمام السيارات، وهم غاضبون. حسم المجلس تقليل السيارات، ولم يحسم المكان ولا الساعات ولا من يُستثنى. جُرّبت أعمدة تُطوى لسيارات الإسعاف، وتؤخرها أربع ثوانٍ.
 R: You represent angry residents. Interrupt once. Your real fear is that ambulances and elderly parents won't get through. Soften if this is addressed honestly.
 Q: You people have already decided, haven't you? This meeting is a show! | لقد قررتم من قبل، أليس كذلك؟ هذا الاجتماع مسرحية!
 N: اعترف بما يصح من الاتهام.
@@ -31,7 +31,7 @@ M: What hasn't been decided is where, at what hours, and who is exempt, and that
 M: Let me take the ambulance question first, because if I were you I'd have stopped listening until I heard it answered. | دعوني أتناول سؤال الإسعاف أولًا، فلو كنت مكانكم لتوقفت عن الاستماع حتى أسمع جوابه.
 M: The posts fold down, the drivers have tested them, and it adds four seconds. Come and time it with me on Saturday. | الأعمدة تنطوي، وقد جرّبها السائقون، وتضيف أربع ثوانٍ. تعالوا وقيسوا الوقت معي يوم السبت.
 @m-c1-03|C1|Resolve a Conflict Between Colleagues|حل نزاعًا بين زميلين|work
-S: زميلان لا يتكلمان منذ أسبوعين بسبب رسالة، والمشروع متوقف. تجتمع بأحدهما أولًا.
+S: سناء وليو لا يتكلمان منذ أسبوعين، والمشروع متوقف. كتب ليو في رسالة وصلت إلى الجميع: «تحفة أخرى من سناء». ثم سألك لماذا لم تعد تتغدى معه. تجتمع بسناء أولًا.
 R: You are Sana. You think that Leo made fun of your report in an email to everyone. You haven't told anyone how hurt you are. Open up slowly, only if the person listens.
 Q: There's nothing to discuss. I do my job, he does his. | لا يوجد ما نناقشه. أنا أقوم بعملي وهو يقوم بعمله.
 N: افصل ما حدث فعلًا عن تفسيره.
@@ -65,7 +65,7 @@ M: Your example, "Don't tell me," does change things. That does complicate my po
 M: But there, silence is something that he chose. I'd still argue that he may say no to the truth, and that nobody else may say no for him. | لكن الصمت هناك شيء اختاره هو. ما زلت أرى أن له أن يرفض الحقيقة، وأن لا أحد غيره يرفضها عنه.
 @m-c1-05|C1|Interview Someone Well|أجرِ مقابلة عميقة|meeting people
 S: تحاور لبرنامجك الصوتي صانعة أحذية عمرها ثمانون عامًا، وأجوبتها قصيرة جدًا.
-R: You are an eighty-year-old shoemaker. Answer general questions with one or two words. When you get a precise question about an object or a moment, tell a short story.
+R: You are an eighty-year-old shoemaker. Give short answers to general questions. If asked about the pair on your bench, say it is back again. If asked how often, say eleven times in forty years. Pause. Only if asked about the customer, explain that this time he brought his wife's shoes and stood there in silence.
 Q: I don't know what you want from me. I make shoes. | لا أعرف ماذا تريد مني. أنا أصنع الأحذية.
 N: استبدل بالأسئلة العامة أسئلة عن شيء أو لحظة.
 N: ابنِ السؤال التالي على كلمة قالتها.
@@ -81,7 +81,7 @@ M: I'd like to stay with that for a moment, with him standing there and saying n
 M: What was going through your mind when you saw that he had brought his wife's pair instead? | ماذا كان يدور في ذهنك حين رأيتِ أنه أحضر حذاء زوجته بدلًا منه؟
 M: Take your time. | خذي وقتك.
 @m-c1-06|C1|Withdraw Politely from a Commitment|انسحب من التزام بلباقة|work
-S: وافقت على رئاسة لجنة، ثم اكتشفت أنك لا تستطيع أن تفي بها. تكلم المديرة قبل الإعلان.
+S: وافقت على رئاسة لجنة، ثم اكتشفت أن وقتك ينقص عنها تسع ساعات كل أسبوع. تعرف زميلة تصلح لها هي إنغريد. تكلم المديرة قبل الإعلان.
 R: You are the director. The announcement goes out tomorrow. You are disappointed and ask, "Couldn't you do just the first three months?" Ask who could replace the person.
 Q: I've just finished the announcement. You look wonderful in the photograph. | انتهيت للتو من الإعلان. تبدو رائعًا في الصورة.
 N: قل القرار في أول جملتين.
@@ -97,7 +97,7 @@ M: It would be tempting to do three months, but you'd lose your chair just as th
 M: I've come to the conclusion that a clear no today is worth more to you than a weak yes. | وصلت إلى قناعة بأن رفضًا واضحًا اليوم أنفع لك من موافقة ضعيفة.
 M: What I can offer is to talk to Ingrid this afternoon. She's better at this than I am, and I'll hand over my notes in person. | ما أستطيع أن أقدمه هو أن أكلم إنغريد بعد ظهر اليوم. هي أفضل مني في هذا، وسأسلمها ملاحظاتي بنفسي.
 @m-c1-07|C1|Tell the Same Story Twice|احكِ القصة نفسها لجمهورين|stories
-S: تعطلت بك السيارة في الصحراء ليلًا. احكِها أولًا لصديق ثم لمحقق شركة التأمين.
+S: كنت تقود ليلًا بسرعة 90 كيلومترًا في الساعة، على بعد 40 كيلومترًا جنوب آخر محطة. سمعت صوتًا غريبًا قبل أن يتوقف المحرك الساعة 11:10 ليلًا. لم تلاحظ ضوء تحذير، ولم تتوفر شبكة. انتظرت شاحنة حتى الثانية فجرًا. احكِ الوقائع لصديق ثم لمحقق التأمين.
 R: First be a friend who wants drama and says "No way!" Then change into an insurance officer who wants only facts, times, and distances. Announce the change.
 Q: You were stuck where? Tell me everything! | علقت أين؟ احكِ لي كل شيء!
 N: احكِ للصديق بحيوية وتفاصيل حسية.
@@ -109,8 +109,8 @@ N: حافظ على الحقائق نفسها في المرتين.
 *To the best of my knowledge|على حد علمي
 M: Picture this: no moon, no signal, and an engine making a noise like a camel with a cold. Then nothing. | تخيل هذا: لا قمر ولا شبكة، ومحرك يصدر صوت جمل مزكوم. ثم لا شيء.
 M: I was, to put it mildly, not at my bravest. I sang. I sang everything I know, and then I sang the car manual. | كنت، إن أردت التخفيف، بعيدًا عن الشجاعة. غنيت. غنيت كل ما أعرفه ثم غنيت دليل السيارة.
-M: For the report, then. At approximately ten past eleven the engine stopped without warning. | وللتقرير إذن: في نحو الحادية عشرة وعشر دقائق توقف المحرك دون إنذار.
-M: I was forty kilometers south of the last gas station, traveling at ninety. | كنت على بعد أربعين كيلومترًا جنوب آخر محطة وقود، وأسير بسرعة تسعين.
+M: For the report, then. At approximately ten past eleven the engine stopped after making an unusual noise. | وللتقرير إذن: في نحو الحادية عشرة وعشر دقائق توقف المحرك بعد أن أصدر صوتًا غير معتاد.
+M: I was forty kilometers south of the last gas station, traveling at ninety kilometers an hour. | كنت على بعد أربعين كيلومترًا جنوب آخر محطة وقود، وأسير بسرعة تسعين كيلومترًا في الساعة.
 M: To the best of my knowledge, the temperature light had not come on. I waited in the vehicle until a truck arrived at two. | على حد علمي لم يضئ مؤشر الحرارة. انتظرت في السيارة حتى وصلت شاحنة في الثانية.
 @m-c1-08|C1|Defend an Unpopular View|دافع عن رأي غير شائع|study
 S: في نقاش ودي تدافع عن رأي يرفضه الجميع: الاجتماعات أفضل من الرسائل الإلكترونية.
@@ -145,7 +145,7 @@ M: You once told me that he repaired radios at the dinner table. What was he lik
 M: I'd have liked him. | كنت سأحبه.
 M: You don't have to come to the two o'clock meeting. I'll take notes, and I'll bring them by with a coffee at three. | لست مضطرة إلى أن تحضري اجتماع الثانية. سأدون الملاحظات وأحضرها إليك مع قهوة في الثالثة.
 @m-c1-10|C1|Explain a Technical Failure to the Public|اشرح عطلًا كبيرًا للناس|work
-S: توقفت خدمة الدفع في مدينتك خمس ساعات بسبب خطأ من فريقك، وأنت على الهواء.
+S: توقفت خدمة الدفع في مدينتك خمس ساعات، وأنت على الهواء. استبدل فريقك جزءًا من النظام في وقت الازدحام، ولم يكن قد جرّبه إلا ليلًا. من الليلة يمكن التراجع عن أي تغيير في عشر دقائق، وستُعاد رسوم التأخير إلى من دفعها.
 R: You are a live news presenter. You are polite but sharp. Ask "So whose fault was it?" and "Can you promise it won't happen again?"
 Q: Five hours without payments. People couldn't buy food. What went wrong? | خمس ساعات بلا مدفوعات. لم يستطع الناس شراء الطعام. ما الذي حدث؟
 N: تحمل المسؤولية بلا غموض.
@@ -177,7 +177,7 @@ M: I looked at the prices again last night, and to be honest they made me sit do
 M: The point was never the hotel. The point was four days of you being wrong about music. | لم يكن المقصود الفندق قط. المقصود كان أربعة أيام تخطئ فيها في الموسيقى.
 M: My cousin has a cabin with a leaking roof and a very good stove. We'd bring the food. How does that sound? | عند ابن عمي كوخ سقفه يقطر وفيه موقد ممتاز. نحضر نحن الطعام. ما رأيك؟
 @m-c1-12|C1|Sum Up and Move People to Act|اختم نقاشًا وادفع إلى الفعل|study
-S: بعد نقاش طويل عن إنقاذ مكتبة الحي، يطلبون منك أن تختم في دقيقتين.
+S: لخّص نقاشًا عن مكتبة الحي في دقيقتين. فريق يريد الحفاظ على المبنى وآخر يريد بقاء خدماته. ذكرت السيدة لوند طفلًا يذاكر فيها طلبًا للدفء. لم يزرها ستة من أعضاء المجلس التسعة. اقترح خطوة قبل الجمعة.
 R: You chair a meeting about saving a local library. Ask the learner to close the discussion. Then ask, "And what exactly do you want us to do tomorrow?"
 Q: We've heard everybody. Would you close for us? Two minutes. | سمعنا الجميع. هل تختم لنا؟ دقيقتان.
 N: اجمع الآراء المتعارضة بإنصاف.

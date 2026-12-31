@@ -55,7 +55,7 @@ B: I... That may be. Could he have been wearing somebody else's shoes? | أنا.
 W: He could. But he couldn't have been wearing somebody else's knee. He comes down on the third step twice. | يمكن. لكن لا يمكن أن تكون له ركبة شخص آخر. إنه ينزل على الدرجة الثالثة مرتين.
 J: Mr. Bowen, do you wish to continue? | السيد بوين، هل ترغب في المتابعة؟
 B: One last question. How can you be certain of the time? | سؤال أخير. كيف تتأكدين من الوقت؟
-W: I can't. The news was starting. The news is certain of the time. | لا أتأكد. كانت نشرة الأخبار تبدأ. النشرة هي المتأكدة من الوقت.
+W: I can't. The news was starting. The news is certain of the time. | لا أستطيع الجزم. كانت نشرة الأخبار تبدأ، وهي تعرف الوقت يقينًا.
 B: No further questions. | لا أسئلة أخرى.
 ?What was wrong with the police statement?|It changed the word she had used|It gave the wrong address|It was written a month late|كتبوا «رأيت» وهي قالت «سمعت».
 ?How does she defend her evidence?|By showing her skill in the courtroom|By calling a second witness|By raising her voice|كشفت كعب حذاء المحامي.
@@ -102,7 +102,7 @@ K: Suppose we give you those two on the first, tested, and the reports on the fi
 P: Nobody reads the reports in the first fortnight anyway. | لا أحد يقرأ التقارير في أول أسبوعين على أي حال.
 K: I wasn't going to say so. | لم أكن لأقول ذلك.
 P: And if the first slips as well? | وإن تأخر موعد أول الشهر أيضًا؟
-K: You'll know on the twenty-fifth, from me, by phone. Not on the first, from your staff. | ستعرف في الخامس والعشرين، مني، بالهاتف، لا في أول الشهر من موظفيك.
+K: You'll know on the twenty-fifth of this month, before next month's deadline, from me, by phone. Not on the first, from your staff. | ستعرف يوم الخامس والعشرين من هذا الشهر قبل موعد الشهر المقبل، وسأخبرك بنفسي هاتفيًا، لا في أول الشهر من موظفيك.
 P: That sentence is worth more to me than the two weeks. | هذه الجملة تساوي عندي أكثر من الأسبوعين.
 ?How does Kate move the discussion forward?|She separates what is urgent from what isn't|She offers a lower price|She asks for a different manager|فصلت العاجل عما يحتمل التأخير.
 ?What does "I'll put my name to it" mean?|I'll take responsibility for its quality|I'll sign a new contract|I'll rename the product|أتحمل مسؤولية جودته.
@@ -130,7 +130,7 @@ E: Excuse me! I'll take tomorrow. No, three hundred and fifty is fine. | عفو�
 R: You'd have had five hundred if you'd waited. | كنتِ ستحصلين على خمسمئة لو انتظرتِ.
 E: I know. I heard you the first time. | أعرف. سمعتك من المرة الأولى.
 ?How does the man see the situation?|As a game to be won|As a tragedy for the passengers|As a mistake by the pilot|يراها لعبة ومساومة.
-?Why does the woman accept less than she could get?|Someone else needs the seat more|She misunderstood the offer|She is afraid of the hotel|رأت امرأة تبكي.
+?Why does the woman accept the current offer instead of waiting?|She thinks another passenger may need the seat more.|She misunderstood the offer|She is afraid of the hotel|رأت امرأة تبكي.
 ?What is ironic about "the fortunate position"?|It is bad news put cheerfully|It is said in a foreign language|It refers to the best seats|خبر سيئ بعبارة مرحة.
 ?What does her last sentence convey?|His advice wasn't what mattered|She is hard of hearing|She regrets her decision|سمعت نصيحته ولم تكن هي المهمة.
 +fortunate|محظوظ
@@ -149,7 +149,7 @@ R: Neither, I think. The first one had a bad back and two small children. The se
 H: That sounds rather gloomy. | يبدو هذا قاتمًا بعض الشيء.
 R: I find it cheering. It suggests that what you're complaining about today may be under construction. | أجده مبهجًا. فهو يوحي بأن ما تشتكي منه اليوم ربما يكون قيد الإنشاء.
 H: Can you say what makes the difference between those who do well and those who don't? | هل تستطيعين أن تقولي ما الفرق بين من تحسنت حياتهم ومن لم تتحسن؟
-R: I can say what goes together, which isn't the same as what causes what. | أستطيع أن أقول ما الذي يجتمع معًا، وهذا غير القول بما يسبب ماذا.
+R: I can say what goes together, which isn't the same as what causes what. | أستطيع أن أحدد ما يرتبط بعضه ببعض، لكن لا أستطيع أن أجزم أيّهما سبب الآخر.
 R: The ones who are doing well at seventy tend to have somebody they could call at three in the morning. | من أحوالهم جيدة في السبعين لديهم غالبًا من يستطيعون الاتصال به في الثالثة فجرًا.
 R: Whether the friends made them well, or being well made it easier to keep friends, I can't tell you. Ask me in another thirty years. | هل الأصدقاء هم من جعلوهم بخير، أم أن كونهم بخير سهّل الاحتفاظ بالأصدقاء؟ لا أستطيع أن أخبرك. اسألني بعد ثلاثين سنة أخرى.
 H: Have you got someone to call? | وهل عندك من تتصلين به؟

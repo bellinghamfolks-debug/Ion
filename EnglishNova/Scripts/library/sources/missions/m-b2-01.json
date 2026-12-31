@@ -49,7 +49,7 @@
     "ar": "سيشعرون بأنهم مميزون، وستكون عندنا خمسة أيام إضافية لإصلاح الباقي."
    }
   ],
-  "situation": "مديرتك تريد إطلاق المنتج يوم الخميس، وأنت تعرف أن فيه عيبًا لم يُصلح.",
+  "situation": "مديرتك وعدت عميلًا مهمًا بإطلاق المنتج يوم الخميس. وأنت تعرف عيبًا لم يُصلح: عميل من كل عشرة سيفقد الطلب الذي كتبه، والإصلاح يحتاج إلى خمسة أيام.",
   "role": "You are the boss. You promised the launch to an important customer. Push back twice. Accept a delay only if you hear the risk clearly and get an alternative.",
   "opening": {
    "en": "We're launching on Thursday. I hope that's not going to be a problem.",

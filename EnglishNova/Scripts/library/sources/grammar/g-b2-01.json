@@ -107,7 +107,8 @@
     "given": "I forgot my wallet. So I couldn't pay.",
     "answers": [
      "I couldn't pay because I had forgotten my wallet.",
-     "I couldn't pay because I'd forgotten my wallet."
+     "I couldn't pay because I'd forgotten my wallet.",
+     "Because I had forgotten my wallet, I couldn't pay."
     ],
     "why": "النسيان سبق."
    },
@@ -144,7 +145,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة leave",
+    "ask": "أكمل بالماضي التام من leave. اكتب الكلمتين الناقصتين",
     "given": "I called his office, but he ____ already ____.",
     "answers": [
      "had left"
@@ -159,7 +160,9 @@
      "When I arrived, he had left.",
      "When I arrived, he'd left.",
      "When I arrived, he had already left.",
-     "When I arrived, he'd already left."
+     "When I arrived, he'd already left.",
+     "He had left before I arrived.",
+     "He had already left when I arrived."
     ],
     "why": "had تعيد الحدث إلى الوراء."
    },
@@ -217,7 +220,8 @@
     "given": "I didn't sleep. So I was tired.",
     "answers": [
      "I was tired because I hadn't slept.",
-     "I was tired because I had not slept."
+     "I was tired because I had not slept.",
+     "Because I hadn't slept, I was tired."
     ],
     "why": "قلة النوم سبقت التعب."
    },
@@ -243,7 +247,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بصيغة never try",
+    "ask": "أكمل بالماضي التام من try. اكتب الكلمتين الناقصتين",
     "given": "I ____ never ____ coffee until I moved to Ethiopia.",
     "answers": [
      "had tried"

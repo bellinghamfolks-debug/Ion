@@ -4,8 +4,8 @@
   "titleAr": "ثلاثة سواكن متتالية",
   "sentences": [
    {
-    "en": "The street is straight and strong.",
-    "ar": "الشارع مستقيم ومتين."
+    "en": "The street runs straight through town.",
+    "ar": "يمتد الشارع مستقيمًا عبر البلدة."
    },
    {
     "en": "Spread the butter with a small spoon.",
@@ -36,7 +36,7 @@
     "ar": "يبدأ الصوت الغريب في السادسة."
    }
   ],
-  "adviceAr": "لا تضف حركة بين السواكن ولا همزة قبلها. ابدأ بالسين طويلة ثم ادخل في الباقي: ssss-treet."
+  "adviceAr": "في street مدّ السين ثم انتقل مباشرةً إلى التاء والراء. وفي آخر next وtext انطق السواكن متصلة من دون حركة إضافية. استمع ثم أعد كل جزء."
  },
  "log": []
 }

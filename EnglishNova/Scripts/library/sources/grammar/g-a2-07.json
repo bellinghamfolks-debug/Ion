@@ -128,7 +128,8 @@
     "answers": [
      "I didn't see anybody.",
      "I didn't see anyone.",
-     "I saw nobody."
+     "I saw nobody.",
+     "I saw no one."
     ],
     "why": "نفي واحد فقط."
    },
@@ -197,7 +198,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بـ some أو any في سؤال محايد",
     "given": "Is there ____ sugar in this tea?",
     "answers": [
      "any"
@@ -231,7 +232,8 @@
     "ask": "صحح الجملة",
     "given": "Nobody didn't help me.",
     "answers": [
-     "Nobody helped me."
+     "Nobody helped me.",
+     "No one helped me."
     ],
     "why": "كلمة nobody نفي كامل."
    },

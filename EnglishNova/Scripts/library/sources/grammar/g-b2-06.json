@@ -107,8 +107,7 @@
     "given": "A mechanic checked my brakes.",
     "answers": [
      "I had my brakes checked.",
-     "I had my brakes checked by a mechanic.",
-     "I had a mechanic check my brakes."
+     "I had my brakes checked by a mechanic."
     ],
     "why": "غيري قام بالعمل."
    },
@@ -158,7 +157,9 @@
      "I want to have my hair cut.",
      "I want to get my hair cut.",
      "I want to get a haircut.",
-     "I'd like to have my hair cut."
+     "I'd like to have my hair cut.",
+     "I'd like a haircut.",
+     "I'd like to get a haircut."
     ],
     "why": "غيرك يقصه."
    },

@@ -155,7 +155,9 @@
     "ask": "صحح السؤال",
     "given": "Who you want to speak to?",
     "answers": [
-     "Who do you want to speak to?"
+     "Who do you want to speak to?",
+     "Whom do you want to speak to?",
+     "To whom do you want to speak?"
     ],
     "why": "do ضرورية."
    },

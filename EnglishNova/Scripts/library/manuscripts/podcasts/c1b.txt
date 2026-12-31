@@ -35,7 +35,7 @@ Host: So you can't be judged on a single afternoon. | إذن لا يمكن ال�
 Delphine: That's the maddening part. The one afternoon that people remember is the only thing that proves nothing. | هذا هو الجزء المثير للجنون. العصر الوحيد الذي يتذكره الناس هو الشيء الوحيد الذي لا يثبت شيئًا.
 Host: Why not simply tell us whether to take an umbrella? | لماذا لا تقولين لنا ببساطة هل نأخذ مظلة؟
 Delphine: Because I don't know what you'd lose. A man walking to the store and a couple getting married in a garden shouldn't make the same decision about the same cloud. | لأنني لا أعرف ماذا ستخسر. الرجل الذاهب إلى المتجر والعروسان اللذان يتزوجان في حديقة لا ينبغي أن يتخذا القرار نفسه بشأن الغيمة نفسها.
-Host: You supply the odds, and we supply the stakes. | أنتِ تقدمين الاحتمال، ونحن نقدم حجم الخسارة.
+Host: You supply the odds, and we supply the stakes. | أنتِ تعطيننا الاحتمالات، ونحن نحدّد ما قد نكسبه أو نخسره.
 Delphine: I may steal that. | قد أسرق هذه العبارة.
 Host: Have you ever been tempted to exaggerate, to be on the safe side? | هل أغراك يومًا أن تبالغي احتياطًا؟
 Delphine: Once, early on. I doubled the risk of a storm that was merely possible. Everyone stayed in, and the sun shone all day. | مرة في بداياتي. ضاعفت احتمال عاصفة كانت ممكنة لا أكثر. بقي الجميع في بيوتهم وأشرقت الشمس طوال اليوم.
@@ -141,8 +141,8 @@ Lecturer: To make a map, then, is to leave things out. The interesting question 
 Lecturer: Take the plan of the underground railway on your phone. The stations are evenly spaced, and the lines run beautifully straight. | خذوا مخطط قطار الأنفاق في هواتفكم. المحطات متساوية البعد، والخطوط مستقيمة استقامة جميلة.
 Lecturer: In reality some of those stations are a short walk apart, and visitors regularly change trains twice to travel three hundred meters. | وفي الواقع بعض تلك المحطات لا يفصل بينها سوى مشي قصير، والزوار يبدلون القطار مرتين بانتظام ليقطعوا ثلاثمئة متر.
 Lecturer: The map isn't lying to them. It answers the question "Where do I change?" and stays silent on "Should I walk?" | الخريطة لا تكذب عليهم. إنها تجيب عن سؤال «أين أبدل؟» وتسكت عن سؤال «هل أمشي؟».
-Lecturer: Some omissions are less innocent. There are settlements housing many thousands of people that appear, on official plans, as an empty gray area. | وبعض الحذف أقل براءة. هناك تجمعات يسكنها آلاف كثيرة من الناس تظهر على المخططات الرسمية مساحة رمادية فارغة.
-Lecturer: If your street has no name on the map, the ambulance has nowhere to be sent. | إن لم يكن لشارعك اسم على الخريطة فلا مكان تُرسل إليه سيارة الإسعاف.
+Lecturer: Some omissions are less innocent. There are settlements housing many thousands of people that appear, on official plans, as an empty gray area. | وبعض ما يُحذف أقل براءة. فتجمعات يسكنها آلاف الناس تظهر على المخططات الرسمية كمساحات رمادية خالية.
+Lecturer: If your street is missing from the map, an ambulance crew may have trouble finding you. | إذا غاب شارعك عن الخريطة فقد يواجه فريق الإسعاف صعوبة في الوصول إليك.
 Lecturer: Occasionally, the opposite happens. Mapmakers have been known to invent a street, a small one that harms nobody. | وأحيانًا يحدث العكس. عُرف عن صانعي الخرائط أنهم يخترعون شارعًا صغيرًا لا يضر أحدًا.
 Lecturer: They did it to catch thieves. If your invented street turned up on a rival's map, you knew that he had copied yours. | فعلوا ذلك ليمسكوا باللصوص. إن ظهر شارعك المخترع على خريطة منافسك عرفت أنه نسخ خريطتك.
 Lecturer: My own favorite map was drawn for me by a student who has been blind since birth. | أما خريطتي المفضلة فرسمها لي طالب كفيف منذ ولادته.
@@ -218,7 +218,7 @@ Mr. Abel: Only to the front of the queue. Put that. | إلى أول الطابو
 @C1-30|The Understudy|الممثلة البديلة
 =Phoebe:yf
 Phoebe: Every night for two hundred and eleven nights, I put on a dead queen's dress and sat on a box of light bulbs. | كل ليلة طوال مئتين وإحدى عشرة ليلة كنت ألبس ثوب ملكة ميتة وأجلس على صندوق مصابيح.
-Phoebe: I was the understudy. I knew every line of the leading part, and my job was to hope that I'd never be asked to say them. | كنت الممثلة البديلة. حفظت كل سطر من الدور الرئيسي، وكان عملي أن أتمنى ألا يُطلب مني قوله أبدًا.
+Phoebe: I was the understudy. I knew all the lines of the leading role, and my job was to hope I'd never have to say them. | كنت الممثلة البديلة. حفظت كل سطر من الدور الرئيسي، وكان عملي أن أتمنى ألا يُطلب مني قوله أبدًا.
 Phoebe: People assume that you must secretly want the star to break a leg. | يفترض الناس أنك تتمنين سرًا أن تكسر النجمة ساقها.
 Phoebe: I didn't. Margaret brought me soup. She did have a cough in November, and I'm not proud of how carefully I listened to it. | لم أتمنّ ذلك. كانت مارغريت تحضر لي حساءً. صحيح أنها أصيبت بسعال في نوفمبر، ولست فخورة بمدى الانتباه الذي أصغيت به إليه.
 Phoebe: From the box, I came to know the play the way you know a house that you clean. | من فوق ذلك الصندوق عرفت المسرحية كما يعرف المرء بيتًا ينظفه.
@@ -327,7 +327,7 @@ Solveig: Of course. And don't talk over the last ten seconds. That's not silence
 =Farid:ym
 Farid: The meeting will come to order. Present: myself. Apologies: none, though several are owed. | لتبدأ الجلسة. الحاضرون: أنا. الاعتذارات: لا يوجد، مع أن بعضها مستحق.
 Farid: Item one. My father can no longer manage the stairs, and he has told everyone but me. | البند الأول. لم يعد أبي يستطيع صعود الدرج، وقد أخبر الجميع إلا أنا.
-Farid: The member for Duty proposes that I give up the apartment, resign, and move home by the end of the month. | يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت قبل نهاية الشهر.
+Farid: The member for Duty proposes that I give up the apartment, resign, and move home by the end of the month. | يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت بحلول نهاية الشهر.
 Farid: The member for Good Sense asks what I intend to live on. | ويسأل العضو الممثل للعقل: من أي شيء أنوي أن أعيش؟
 Farid: Duty calls this a shabby question. Good Sense replies that shabby questions are generally the ones with answers. | يصف الواجب هذا السؤال بأنه وضيع. ويرد العقل بأن الأسئلة الوضيعة هي عادة التي لها أجوبة.
 Farid: A quiet voice at the back wishes to know whether anybody has asked my father. | ويود صوت خافت في الخلف أن يعرف هل سأل أحد أبي.
@@ -353,8 +353,8 @@ Farid: The meeting closed at half past nine. Nobody thanked the chair, so he mad
 @C1-35|The Woman Who Taps Bridges|المرأة التي تنقر على الجسور
 =Host:yf, Bridget:usf
 Host: We're standing under a highway, and Bridget is about to hit it with a hammer. | نقف تحت طريق سريع، وبريدجيت على وشك أن تضربه بمطرقة.
-Bridget: Gently. Listen to this. And now to this, one hand's width to the left. | برفق. اسمعي هذه. والآن هذه، على بعد عرض كف إلى اليسار.
-Host: The second one was duller. It sounded almost hollow. | الثانية كانت أكثر خفوتًا. بدت جوفاء تقريبًا.
+Bridget: Gently. Listen to the first tap. Now compare it with the second, a hand's width to the left. | برفق. استمعي إلى الطرقة الأولى، ثم قارنيها بالثانية على مسافة عرض كف إلى اليسار.
+Host: The second one was duller. It sounded almost hollow. | بدت الطرقة الثانية أقل رنينًا. بدت جوفاء تقريبًا.
 Bridget: It is hollow. Behind that patch the surface has come away from the steel, though you'd never see it. In a couple of winters, it would be lying on somebody's car. | هي جوفاء فعلًا. خلف تلك البقعة انفصل السطح عن الفولاذ مع أنك لن تريه أبدًا. وبعد شتاءين سيكون فوق سيارة أحدهم.
 Host: Surely there's a machine that does this by now. | لا بد أن هناك آلة تفعل هذا الآن.
 Bridget: Several, and I use them. They're marvelous over large areas. But somebody has to decide where to point them. | هناك عدة آلات وأنا أستعملها. وهي رائعة في المساحات الكبيرة. لكن لا بد أن يقرر أحد إلى أين توجَّه.
@@ -532,8 +532,8 @@ Panel: They have an excellent relationship. | علاقتهما ممتازة.
 Shirin: I'm sure they do. Could you tell me about the last time that they disagreed? | لا أشك في ذلك. هل تخبرني عن آخر مرة اختلفا فيها؟
 Panel: You're rather thorough, aren't you? | أنت دقيقة جدًا، أليس كذلك؟
 Shirin: The advertisement asked for it. "Meticulous, unafraid of difficult conversations." | الإعلان طلب ذلك. «دقيقة لا تخشى المحادثات الصعبة».
-Panel: So it did. Very well. This morning, as it happens. Over whether to advertise the post at all. | هكذا كان فعلًا. حسنًا. هذا الصباح، كما حدث. بشأن الإعلان عن الوظيفة أصلًا.
-Shirin: Thank you. That's the first answer I've been able to use. | شكرًا. هذا أول جواب أستطيع أن أستفيد منه.
+Panel: So it did. Very well. This morning, as it happens. Over whether to keep the position open at all. | صحيح، هذا ما جاء في الإعلان. حسنًا، تصادف أن اختلفا صباح اليوم بشأن إبقاء الوظيفة متاحة أصلًا.
+Shirin: Thank you. So even the future of the position is up for debate. | شكرًا. إذن حتى بقاء الوظيفة نفسها محل نقاش.
 Panel: I suppose we've put you off. | أظن أننا نفّرناك.
 Shirin: On the contrary. I could do this work well, provided that one of them, and only one, decides what it is. If you can put a name in the contract, I'd be glad to talk again. | على العكس. أستطيع أن أؤدي هذا العمل جيدًا بشرط أن يقرر أحدهما، وواحد فقط، ما هو. إن استطعتم أن تضعوا اسمًا في العقد يسرني أن نتحدث مجددًا.
 Panel: And if we can't? | وإن لم نستطع؟
@@ -560,20 +560,20 @@ Officer: Sir, I ask about four hundred people a day the same six questions. I'm 
 Dominic: That must be rather a strain. | لا بد أن ذلك مرهق.
 Officer: You have no idea. On Monday a man told me that his suitcase contained the crown jewels. | لا تستطيع أن تتخيل. قال لي رجل يوم الاثنين إن حقيبته تحتوي على جواهر التاج.
 Dominic: What did you do? | ماذا فعلت؟
-Officer: I opened it. That's the job. If I take one irony on trust, I have to take them all. | فتحتها. هذا هو العمل. إن وثقت بسخرية واحدة وجب عليّ أن أثق بها كلها.
-Dominic: I hadn't looked at it from that side of the desk. Where I come from, one makes a joke to show that one means no harm. | لم أنظر إلى الأمر من جهتك من المكتب. في بلدي يمزح المرء ليُظهر أنه لا ينوي شرًا.
+Officer: I opened it. That's the job. If I assume one person is joking, where do I draw the line? | فتحتها. هذا هو العمل. إذا افترضت أن شخصًا يمزح، فعند أي حد أتوقف؟
+Dominic: I hadn't looked at it from that side of the desk. Where I come from, one makes a joke to show that one means no harm. | لم أفكر في الأمر من موقعك خلف هذا المكتب. في بلدي يمزح المرء ليُظهر أنه لا ينوي شرًا.
 Officer: And on this side, one says exactly what one means, for the same reason. Do you have any fruit? | وعلى هذه الجهة يقول المرء ما يعنيه تمامًا، للسبب نفسه. هل معك فاكهة؟
 Dominic: One apple. I declare it unreservedly. | تفاحة واحدة. أصرح بها دون تحفظ.
-Officer: Thank you. That was the sixth question. | شكرًا. كان ذلك السؤال السادس.
+Officer: Thank you. That's the last of my questions. | شكرًا، انتهت أسئلتي.
 Dominic: So you're free to laugh? | فأنت حر في أن تضحك؟
 Officer: "Not for some time." That was good. I nearly bit my tongue off. Welcome to the country, sir. | «ليس منذ مدة». كانت جيدة. كدت أعض لساني. أهلًا بك في البلاد يا سيدي.
-?Why does the officer treat jokes literally?|He can't check some claims and ignore others.|He has never been told who Oscar Wilde was.|He dislikes visitors from that country.|إن وثق بسخرية واحدة وثق بها كلها.
+?Why does the officer treat jokes literally?|He can't check some claims and ignore others.|He has never been told who Oscar Wilde was.|He dislikes visitors from that country.|لا يملك الموظف أن يقرر بانتقائية متى يحمل الكلام على المزاح.
 ?What do both men turn out to want?|to show that they are harmless|to finish before the next flight|to be treated as important people|أحدهما بالمزاح والآخر بالصراحة، للسبب نفسه.
 ?What does the ending show about the officer?|He had understood the humor all along.|He had been testing a new set of rules.|He had planned to let the apple through.|كاد يعض لسانه من الضحك.
 +declare|يصرح بـ
 +permitted|مسموح له
 +strain|إرهاق
-+irony|سخرية مبطنة
++draw the line|يضع حدًّا
 +unreservedly|دون تحفظ
 @C1-43|Flowers Before Five|أزهار قبل الخامسة
 =Marisol:usf

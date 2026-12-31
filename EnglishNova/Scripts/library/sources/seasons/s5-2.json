@@ -529,14 +529,14 @@
     {
      "speaker": "Ruth",
      "voice": "us-female",
-     "text": "I meant to ring it once. And the next Tuesday, a cracked old bell on the shore rang back.",
-     "ar": "كنت أنوي أن أدقه مرة واحدة. وفي الثلاثاء التالي رد عليّ جرس قديم مشروخ من الشاطئ."
+     "text": "I meant to ring it once. Then one evening, after weeks of foggy mornings and evenings, that cracked old bell on shore finally answered.",
+     "ar": "كنت أنوي دقّه مرة واحدة. ثم ذات مساء، بعد أسابيع من الضباب صباحًا ومساءً، أجابني أخيرًا ذلك الجرس القديم المشروخ على الشاطئ."
     },
     {
      "speaker": "Ben",
      "voice": "uk-male",
-     "text": "I wasn't answering you. I was only doing what I always do.",
-     "ar": "لم أكن أرد عليك. كنت أفعل ما أفعله دائمًا فحسب."
+     "text": "I was answering the bell. I didn't know it was you.",
+     "ar": "كنت أردّ على الجرس. لم أعرف أنكِ أنتِ من يدقّه."
     },
     {
      "speaker": "Ruth",
@@ -571,11 +571,11 @@
     {
      "q": "Why did the brother and sister lose touch?",
      "choices": [
-      "Each believed the other didn't care.",
+      "She thought he was angry, and he thought she had forgotten them.",
       "They had quarreled about money.",
       "The post office lost their letters."
      ],
-     "answer": "Each believed the other didn't care.",
+     "answer": "She thought he was angry, and he thought she had forgotten them.",
      "why": "ظن كل منهما أن الآخر غاضب أو ناسٍ."
     },
     {

@@ -449,7 +449,7 @@ struct STEPTestView: View {
         ForEach(Array(list.enumerated()), id: \.offset) { index, item in
             let key = "\(prefix)-\(index)"
             VStack(alignment: .leading, spacing: 8) {
-                SpokenEnglish("\(index + 1). \(item.q.replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) ")))").font(.body.weight(.semibold))
+                SpokenEnglish("\(index + 1). \(item.q.spokenGaps)").font(.body.weight(.semibold))
                 ForEach(item.choices, id: \.self) { choice in
                     Button { answers[key] = choice } label: {
                         HStack {

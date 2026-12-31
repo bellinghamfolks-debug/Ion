@@ -49,7 +49,7 @@
     "ar": "ما أستطيع أن أخبركم به هو أن كل تغيير يمكن من الليلة التراجع عنه في عشر دقائق، وأن كل من خُصم منه رسم تأخير اليوم سيُعاد إليه دون أن يطلب."
    }
   ],
-  "situation": "توقفت خدمة الدفع في مدينتك خمس ساعات بسبب خطأ من فريقك، وأنت على الهواء.",
+  "situation": "توقفت خدمة الدفع في مدينتك خمس ساعات، وأنت على الهواء. استبدل فريقك جزءًا من النظام في وقت الازدحام، ولم يكن قد جرّبه إلا ليلًا. من الليلة يمكن التراجع عن أي تغيير في عشر دقائق، وستُعاد رسوم التأخير إلى من دفعها.",
   "role": "You are a live news presenter. You are polite but sharp. Ask \"So whose fault was it?\" and \"Can you promise it won't happen again?\"",
   "opening": {
    "en": "Five hours without payments. People couldn't buy food. What went wrong?",

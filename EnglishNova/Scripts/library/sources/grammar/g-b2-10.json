@@ -107,7 +107,8 @@
     "given": "I'll finish the painting at five thirty.",
     "answers": [
      "I'll have finished the painting by six.",
-     "I will have finished the painting by six."
+     "I will have finished the painting by six.",
+     "By six, I'll have finished the painting."
     ],
     "why": "ننظر إلى الوراء من السادسة."
    },
@@ -130,7 +131,9 @@
      "By the end of the year I'll have saved a thousand dollars.",
      "By the end of the year, I'll have saved a thousand dollars.",
      "By the end of the year, I will have saved a thousand dollars.",
-     "I'll have saved a thousand dollars by the end of the year."
+     "I'll have saved a thousand dollars by the end of the year.",
+     "By the end of the year, I'll have saved one thousand dollars.",
+     "By the end of the year, I'll have saved $1,000."
     ],
     "why": "مع by ننظر إلى الوراء."
    },
@@ -162,7 +165,9 @@
      "Will you be using the car tonight?",
      "Will you be using your car tonight?",
      "Will you be needing the car tonight?",
-     "Will you be needing your car tonight?"
+     "Will you be needing your car tonight?",
+     "Are you going to use your car tonight?",
+     "Do you need your car tonight?"
     ],
     "why": "سؤال غير مباشر عن الخطط."
    },
@@ -217,7 +222,8 @@
     "given": "We will sell all the tickets on Saturday.",
     "answers": [
      "We'll have sold all the tickets by Sunday.",
-     "We will have sold all the tickets by Sunday."
+     "We will have sold all the tickets by Sunday.",
+     "By Sunday, we'll have sold all the tickets."
     ],
     "why": "ننظر إلى الوراء."
    },

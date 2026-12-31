@@ -32,7 +32,7 @@ struct QuizBlock: View {
 
     private func question(_ item: LibraryQuiz, number: Int) -> some View {
         InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)") + (Self.kindTitle(item.kind).map { ": " + $0 } ?? ""), systemImage: "questionmark.circle.fill") {
-            SpokenEnglish(item.q.replacingOccurrences(of: "____", with: LE(" (فراغ) ", " (blank) ")))
+            SpokenEnglish(item.q.spokenGaps)
                 .font(.body.weight(.semibold))
             ForEach(item.choices, id: \.self) { choice in
                 Button { pick(choice, for: item) } label: {

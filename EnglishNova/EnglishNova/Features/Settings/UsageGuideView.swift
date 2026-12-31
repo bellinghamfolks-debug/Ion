@@ -365,7 +365,9 @@ struct UsageGuideView: View {
                 LE("يمكنك إضافة ضجيج غرفة أو شارع أو ناس يتكلمون، لتتعوّد على فهم الإنجليزية كما تُسمع في الواقع.",
                    "You can add the noise of a room, a street or people talking, to get used to English as it is heard in real life."),
                 LE("«حوّل أي نص إلى درس»: ألصق مقالًا أو اختر ملف نص أو PDF، فيصير درسًا مسموعًا بمستواك مع كلمات وأسئلة.",
-                   "Turn any text into a lesson: paste an article or choose a text or PDF file, and it becomes a spoken lesson at your level with words and questions.")
+                   "Turn any text into a lesson: paste an article or choose a text or PDF file, and it becomes a spoken lesson at your level with words and questions."),
+                LE("«الإعدادات ثم تحديث المحتوى» يجلب الدروس والنصوص الجديدة والمصحّحة دون نسخة جديدة من التطبيق، ولا يمسّ تقدّمك.",
+                   "Settings › Content update brings new and corrected lessons and texts without a new version of the app, and leaves your progress as it is.")
             ]
         ),
         .init(

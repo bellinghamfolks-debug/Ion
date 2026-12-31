@@ -39,8 +39,10 @@ enum LessonDuration {
 
     /// Typical seconds for the lesson as the player runs it.
     static func baseSeconds(for lesson: Lesson) -> Double {
+        // A content update can change a lesson and keep its name.
+        let key = "\(ContentFiles.shared.revision) \(lesson.id)"
         lock.lock()
-        if let cached = cache[lesson.id] { lock.unlock(); return cached }
+        if let cached = cache[key] { lock.unlock(); return cached }
         lock.unlock()
         var total: Double = lesson.exercises.reduce(0.0) { $0 + seconds(for: $1) }
         var graded = Double(lesson.exercises.filter { $0.type.isGraded }.count)
@@ -57,7 +59,7 @@ enum LessonDuration {
         // A short correction round for the items a learner usually misses.
         total += graded * 0.12 * 12
         lock.lock()
-        cache[lesson.id] = total
+        cache[key] = total
         lock.unlock()
         return total
     }

@@ -273,7 +273,7 @@ struct SettingsView: View {
             NavigationLink(L("الحساب والمزامنة")) { AccountView() }
             NavigationLink(L("النسخ الاحتياطي")) { BackupCenterView() }
             NavigationLink(L("دفتر الأخطاء")) { MistakeNotebookView() }
-            NavigationLink(L("تحديث محتوى المنهج")) { ContentUpdatesView() }
+            NavigationLink(LE("تحديث المحتوى", "Content update")) { ContentUpdatesView() }
             Button(L("إعادة خطوات البداية"), role: .destructive) {
                 showResetConfirmation = true
             }

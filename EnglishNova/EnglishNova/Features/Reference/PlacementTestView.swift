@@ -718,7 +718,7 @@ struct PlacementTestView: View {
                 Text(LfE("بين الاختبارين: %@ دقيقة دراسة، و%@ من الدروس، و%@ من الكلمات الجديدة التي ثبتت.", "Between the tests: %@ minutes of study, %@ lessons and %@ new words that stuck.",
                          "\(value.minutes)", "\(value.lessons)", "\(value.newWords)"))
                 if value.after.ability <= value.before.ability {
-                    Text(LE("لم يرتفع القياس هذه المرة. أكثر ما يرفعه الكتابة من الذاكرة والكلام؛ زد حصتهما في خطتك.", "The result didn't rise this time. Writing from memory and speaking raise it most: give them more of your plan."))
+                    Text(LE("لم يرتفع القياس هذه المرة. أكثر ما يرفعه الكتابة من الذاكرة والكلام؛ فلا تتخطَّ خطواتهما في أيامك.", "The result didn't go up this time. Writing from memory and speaking raise it most, so don't skip their steps in your days."))
                 }
             }
         }

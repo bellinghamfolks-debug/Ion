@@ -171,7 +171,7 @@ enum PracticeCatalog {
     private static var tests: PracticeDoor {
         PracticeDoor(id: .tests, title: LE("الاختبارات", "Tests"), detail: LE("مستواك، وIELTS، وSTEP، والمقابلات", "Your level, IELTS, STEP and interviews"),
                      icon: "checkmark.seal.fill", tint: AppTheme.gold, kinds: [], options: [
-            option("placement", L("اختبار تحديد المستوى"), LE("من 10 إلى 15 دقيقة، وأعده كل ثمانية أسابيع", "10 to 15 minutes; take it again every eight weeks"), "chart.bar.doc.horizontal") { PlacementTestView(startingLevel: DayPlanStore.shared.level) },
+            option("placement", L("اختبار تحديد المستوى"), LE("يدخل في يومك في وقته، ويمكنك أخذه الآن", "It joins your day when it is time, and you can take it now"), "chart.bar.doc.horizontal") { PlacementTestView(startingLevel: DayPlanStore.shared.level) },
             option("mock", LE("اختبار IELTS تجريبي", "IELTS mock test"), LE("استماع أو قراءة بتوقيت حقيقي", "Timed listening or reading"), "stopwatch.fill") { MockExamHubView() },
             option("ielts6", LE("الوصول إلى 6.0 في IELTS", "Reach 6.0 in IELTS"), LE("منهج مكثف بخطته ومؤشر جاهزيته", "An intensive programme with its plan and readiness"), "scope") { IELTSBandSixView() },
             option("step-forms", LE("نماذج STEP كاملة", "Full STEP tests"), LE("مئة سؤال موزعة كالاختبار الحقيقي", "A hundred questions, divided like the real test"), "doc.text.fill", covers: ["tracks"]) { STEPFormsView() },

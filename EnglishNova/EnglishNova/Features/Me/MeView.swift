@@ -19,7 +19,7 @@ struct MeView: View {
                 }
                 .accessibilityIdentifier("me.review")
                 NavigationLink { MyProgressView() } label: {
-                    PracticeRow(title: LE("تقدّمي", "My progress"), detail: LE("مهاراتك وأهدافك وشهاداتك", "Your skills, goals and certificates"), icon: "chart.xyaxis.line", tint: AppTheme.success)
+                    PracticeRow(title: LE("تقدّمي", "My progress"), detail: LE("مدرّبك، ومهاراتك وأهدافك وشهاداتك", "Your coach, skills, goals and certificates"), icon: "chart.xyaxis.line", tint: AppTheme.success)
                 }
                 .accessibilityIdentifier("me.progress")
                 NavigationLink { MyWordsView() } label: {

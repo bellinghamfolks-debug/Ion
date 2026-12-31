@@ -40,7 +40,7 @@ struct PrivacyView: View {
     var body: some View {
         LegalDocumentView(
             title: L("سياسة الخصوصية"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.4)", "Last updated: December 31, 2026 (version 3.4)"),
             intro: privacyIntro,
             sections: privacySections
         )
@@ -274,7 +274,7 @@ struct TermsOfUseView: View {
     var body: some View {
         LegalDocumentView(
             title: L("شروط الاستخدام"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.4)", "Last updated: December 31, 2026 (version 3.4)"),
             intro: termsIntro,
             sections: termsSections
         )
@@ -393,7 +393,7 @@ struct AccessibilityStatementView: View {
     var body: some View {
         LegalDocumentView(
             title: L("بيان الوصولية"),
-            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.3)", "Last updated: December 31, 2026 (version 3.3)"),
+            updated: LE("آخر تحديث: 31 ديسمبر 2026 (الإصدار 3.4)", "Last updated: December 31, 2026 (version 3.4)"),
             intro: LE("نريد أن يتعلّم الجميع الإنجليزية في EnglishNova، ومنهم من يستخدم VoiceOver أو التحكم بالمفاتيح أو الخط الكبير. نسعى إلى مطابقة إرشادات WCAG 2.2 بمستوى AA وإرشادات Apple للوصولية، ونصلح ما يُبلَّغ عنه بأولوية.",
                       "We want everyone to learn English with EnglishNova, including people who use VoiceOver, Switch Control or large text. We aim to meet WCAG 2.2 Level AA and Apple's accessibility guidelines, and we fix reported issues as a priority."),
             sections: sections

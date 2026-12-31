@@ -207,8 +207,8 @@ struct TodayView: View {
 
     private var whatsNew: some View {
         InfoCard(title: LE("مدرّبك صار يقود الطريق كله", "Your coach now leads the whole way"), systemImage: "sparkles", tint: AppTheme.gold) {
-            Text(LE("يقرأ نتائجك، ويعرف سبب أخطائك، ويكتب لك تدريبًا عليها، ويبني أيامك. وحين تنهي مستوى يختبرك وينقلك إلى التالي وحده.",
-                    "It reads your results, finds out why your mistakes happen, writes practice for them, and builds your days. When you finish a level, it tests you and moves you up by itself."))
+            Text(LE("يقرأ نتائجك، ويعرف سبب أخطائك، ويكتب لك تدريبًا عليها، ويبني أيامك. ويختار من التطبيق كله، لا من الدروس وحدها. وحين تنهي مستوى يختبرك وينقلك إلى التالي وحده.",
+                    "It reads your results, finds out why your mistakes happen, writes practice for them, and builds your days from the whole app, not only its lessons. When you finish a level, it tests you and moves you up by itself."))
             NavigationLink(LE("أخبر مدرّبك عن هدفك", "Tell your coach about your goal")) { CoachFileView() }.frame(minHeight: 44)
             NavigationLink(LE("اقرأ دليل الاستخدام", "Read the guide")) { UsageGuideView() }.frame(minHeight: 44)
             Button(LE("فهمت، أخفِ هذه البطاقة", "Got it, hide this card")) { seenVersion = WhatsNew.version }.frame(minHeight: 44)

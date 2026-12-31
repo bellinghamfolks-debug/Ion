@@ -216,7 +216,7 @@ struct PathView: View {
         case .ahead:
             return LfE("%@، لم يبدأ بعد", "%@, not started", title)
         case .testedOut:
-            return LfE("%@، تجاوزته باختبار تحديد المستوى، ويمكنك مراجعته", "%@, passed by your placement test, open to review", title)
+            return LfE("%@، تجاوزته باختبار، ويمكنك مراجعته", "%@, passed by a test, open to review", title)
         }
     }
 

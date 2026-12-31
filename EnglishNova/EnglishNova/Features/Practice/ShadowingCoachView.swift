@@ -331,10 +331,11 @@ enum ShadowingSentencePicker {
         for lesson in completed + current {
             let candidates = lesson.exercises.filter { $0.type == .arrangeWords || $0.type == .speak || $0.type == .translation }
                 .map(\.answer) + lesson.vocabulary.map(\.example)
-            for sentence in candidates {
+            // The same sentence is kept in several exercises, and only some of them have its full stop.
+            for sentence in candidates.filter({ ".?!".contains($0.last ?? " ") }) + candidates.filter({ !".?!".contains($0.last ?? " ") }) {
                 let clean = sentence.trimmingCharacters(in: .whitespacesAndNewlines)
                 let count = clean.split(separator: " ").count
-                let lower = clean.lowercased()
+                let lower = clean.lowercased().trimmingCharacters(in: CharacterSet(charactersIn: ".?! "))
                 guard (3...14).contains(count),
                       !lower.contains("key word"), !lower.contains("today’s"), !lower.contains("today's"),
                       clean.range(of: #"[؀-ۿ]"#, options: .regularExpression) == nil,

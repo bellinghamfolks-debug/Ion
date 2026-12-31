@@ -330,7 +330,7 @@ struct UsageGuideView: View {
             pictures: [.audio],
             points: [
                 LE("«دروس والهاتف مقفل» في «تدرّب ثم الاستماع»: تسمع المعنى، ثم لك لحظة لتتذكر الكلمة قبل أن تسمعها. تستمر والهاتف مقفل.",
-                   "Lessons with the phone locked, in Practice › Listening: you hear the meaning and get a moment to recall the word before it is said. They continue with the phone locked."),
+                   "Audio lessons, in Practice › Listening: you hear the meaning and get a moment to recall the word before it is said. They continue with the phone locked."),
                 LE("زر السماعة: ضغطة توقف أو تكمل، وضغطتان للجملة التالية، وثلاث لإعادة الجملة. إعادتها مرة ثانية تقرؤها ببطء.",
                    "Earphone button: one press pauses or resumes, two go to the next sentence, three repeat it. Repeating again reads it slowly."),
                 LE("«بلا لمس»: تسمع الكلمة ثم نغمة قصيرة، فتقولها، فيخبرك إن أصبت. لا تحتاج إلى الشاشة إطلاقًا. إن لم يسمعك والهاتف مقفل فاترك قفله مفتوحًا.",

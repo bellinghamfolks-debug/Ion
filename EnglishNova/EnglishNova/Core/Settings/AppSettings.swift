@@ -132,7 +132,8 @@ final class AppSettings: ObservableObject {
         var title: String { self == .arabic ? "العربية" : "English" }
     }
 
-    @Published var interfaceLanguage: InterfaceLanguage = .arabic {
+    /// Known before the settings are read, so that the first screen already runs in the right direction.
+    @Published var interfaceLanguage: InterfaceLanguage = UserDefaults.standard.string(forKey: "ui.language").flatMap(InterfaceLanguage.init) ?? .arabic {
         didSet {
             Localizer.shared.isEnglish = interfaceLanguage == .english
             // Mirror to UserDefaults so Localizer knows the language synchronously

@@ -184,9 +184,9 @@ struct LessonPlayerView: View {
             PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") {
                 if !model.answered { model.submit() }
                 model.continueNext()
-            }.padding()
+            }.accessibilityIdentifier("lesson.next").padding()
         } else if model.answered {
-            PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") { model.continueNext() }.padding()
+            PrimaryButton(title: L("التالي"), systemImage: "arrow.forward") { model.continueNext() }.accessibilityIdentifier("lesson.next").padding()
         } else {
             PrimaryButton(title: L("تحقق"), systemImage: "checkmark", isDisabled: !canSubmit) {
                 let exercise = model.current

@@ -534,4 +534,44 @@ final class EnglishNova34Tests: XCTestCase {
         XCTAssertTrue(steps.contains { $0.item.id == "writing" }, "the exam's own practice stays")
         XCTAssertEqual(Set(steps.map(\.id)).count, steps.count)
     }
+
+    // MARK: - The guide and the legal documents
+
+    func testEveryPictureOfTheGuideExists() {
+        for picture in GuidePicture.allCases {
+            for english in [false, true] {
+                XCTAssertNotNil(UIImage(named: picture.asset(english: english)), picture.asset(english: english))
+            }
+            XCTAssertFalse(picture.summary.isEmpty)
+        }
+    }
+
+    func testLegalDocumentsAreNumberedAndNameNoHost() {
+        for document in [LegalDocuments.privacy, LegalDocuments.terms, LegalDocuments.accessibility] {
+            for (index, section) in document.enumerated() {
+                XCTAssertTrue(section.title.hasPrefix("\(index + 1). "), section.title)
+                XCTAssertFalse(section.paragraphs.isEmpty)
+                XCTAssertFalse(section.paragraphs.contains { $0.contains("هولندا") || $0.contains("Gemini") })
+            }
+        }
+    }
+
+    func testAnArabicLineThatBeginsInEnglishStillRunsFromTheRight() {
+        XCTAssertEqual(ArabicInterfaceCopy.anchored("STEP والمقابلات"), "\u{200F}STEP والمقابلات")
+        XCTAssertEqual(ArabicInterfaceCopy.anchored("6.0 في IELTS"), "6.0 في IELTS")
+        XCTAssertEqual(ArabicInterfaceCopy.anchored("Listening"), "Listening")
+    }
+
+    func testTheEstimateFollowsALearnerWhoStartedHigher() throws {
+        let catalog = try BundledContentLoader().loadCatalog()
+        let lessons = try XCTUnwrap(catalog.levels.first { $0.level == .a2 }).units.flatMap(\.lessons)
+        var progress = UserProgressSnapshot()
+        for item in lessons.prefix(4) { progress.lessons[item.id] = lesson(item.id, on: day(0)) }
+        XCTAssertEqual(SkillsDashboardEngine.estimate(catalog: catalog, progress: progress, selectedLevel: .a2).level, .a0, "four lessons are not enough")
+        progress.lessons[lessons[4].id] = lesson(lessons[4].id, on: day(1))
+        XCTAssertEqual(SkillsDashboardEngine.estimate(catalog: catalog, progress: progress, selectedLevel: .a2).level, .a2)
+        progress.lessons = [:]
+        progress.testedOutLevels = [.a0, .a1]
+        XCTAssertEqual(SkillsDashboardEngine.estimate(catalog: catalog, progress: progress, selectedLevel: .a0).level, .a2)
+    }
 }

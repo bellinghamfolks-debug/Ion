@@ -17,7 +17,7 @@ final class GuideScreenshots: XCTestCase {
         .init(name: "progress", tab: 3, path: ["me.progress"]),
         .init(name: "practice", tab: 2),
         .init(name: "lessons", tab: 1),
-        .init(name: "question", tab: 1, path: ["path.lesson.a2-x-u1-l4"]),
+        .init(name: "question", tab: 1, path: ["path.lesson.a2-x-u1-l4", "lesson.next"]),
         .init(name: "grammar", tab: 2, path: ["door.grammar", "practice.grammar-all", "practice.grammar-course"]),
         .init(name: "review", tab: 3, path: ["me.review"]),
         .init(name: "speaking", tab: 2, path: ["door.speaking", "practice.repeat", "practice.shadowing"]),

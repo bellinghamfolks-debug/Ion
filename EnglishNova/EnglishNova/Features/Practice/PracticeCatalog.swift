@@ -97,7 +97,7 @@ enum PracticeCatalog {
                      icon: "headphones", tint: AppTheme.accentTeal, kinds: [.situation, .episode, .part, .activity], options: [
             option("library", LE("مكتبة الاستماع", "Listening library"), LE("بودكاست وكتب ومسلسل وأخبار اليوم", "Podcasts, books, a drama series and today's news"), "books.vertical.fill") { LibraryView() },
             option("situations", LE("مواقف واقعية", "Real-life listening"), LE("أربعون حوارًا تسمعها أولًا دون النص", "Forty conversations, heard first without the text"), "ear.and.waveform") { SituationsView() },
-            option("audio-lessons", LE("دروس والهاتف مقفل", "Lessons with the phone locked"), LE("في السيارة أو المشي، وبصوتك فقط إن أردت", "In the car or walking, by voice alone if you like"), "lock.fill") { AudioLessonsView() },
+            option("audio-lessons", LE("دروس والهاتف مقفل", "Audio lessons"), LE("في السيارة أو المشي، وبصوتك فقط إن أردت", "In the car or walking, by voice alone if you like"), "lock.fill") { AudioLessonsView() },
             option("daily-episode", LE("حلقتك اليومية", "Your daily episode"), LE("بودكاست قصير جديد كل يوم", "A short new podcast every day"), "headphones") { DailyEpisodeView() },
             group("hear-write", LE("اكتب ما تسمعه", "Write what you hear"), LE("إملاء وتدريبات فهم قصيرة", "Dictation and short comprehension practice"), "pencil.and.outline", [
                 option("dictation", L("إملاء"), LE("استمع إلى جمل واكتبها", "Listen to sentences and write them"), "pencil.and.outline") { DictationChallengeView() },

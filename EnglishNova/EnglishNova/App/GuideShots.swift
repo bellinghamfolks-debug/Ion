@@ -22,7 +22,10 @@ enum GuideShots {
 
     static func fill(_ container: AppContainer) async {
         guard isOn, ProcessInfo.processInfo.environment["ENGLISHNOVA_GUIDE_NEW"] != "1" else {
-            if isOn { container.settings.interfaceLanguage = english ? .english : .arabic }
+            if isOn {
+                container.settings.interfaceLanguage = english ? .english : .arabic
+                await container.session.importSnapshot(SessionSnapshot(hasCompletedOnboarding: false, displayName: "", selectedLevel: .a0, points: 0, streak: 0))
+            }
             return
         }
         await container.settings.ready()
@@ -58,6 +61,7 @@ enum GuideShots {
             progress.skills[skill] = SkillProgress(skill: skill, attempts: 52, correct: correct, lastPracticedAt: ago(1))
         }
         await container.progressRepository.replace(with: progress)
+        await container.progressRepository.savePlacementResult(PlacementResult(recommendedLevel: .a2, ability: -0.4, confidence: 0.85, responses: [], skills: [], completedAt: ago(24)))
 
         let words = lessons.prefix(6).flatMap(\.vocabulary).prefix(40).enumerated().map { index, word in
             ReviewCard(word: word, repetitions: 2, intervalDays: 3, dueDate: index < 9 ? ago(0) : now.addingTimeInterval(Double(index) * 86_400), lastReviewedAt: ago(4), addedAt: ago(14), confidence: 0.7, stabilityDays: 5)

@@ -174,7 +174,14 @@ enum ArabicInterfaceCopy {
         for (bad, good) in phraseReplacements {
             text = text.replacingOccurrences(of: bad, with: good)
         }
-        return text.trimmingCharacters(in: .whitespacesAndNewlines)
+        return anchored(text.trimmingCharacters(in: .whitespacesAndNewlines))
+    }
+
+    /// An Arabic line that begins with an English word ("STEP والمقابلات") is laid out from the left unless it says otherwise.
+    static func anchored(_ text: String) -> String {
+        guard let first = text.unicodeScalars.first(where: \.properties.isAlphabetic), first.isASCII,
+              text.unicodeScalars.contains(where: { (0x0621...0x064A).contains($0.value) }) else { return text }
+        return "\u{200F}" + text
     }
 }
 
@@ -246,7 +253,7 @@ func Lf(_ arabicTemplate: String, _ args: String...) -> String {
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
+    return Localizer.shared.isEnglish ? result : ArabicInterfaceCopy.anchored(ArabicCount.agree(result))
 }
 
 func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...) -> String {
@@ -255,7 +262,7 @@ func LfE(_ arabicTemplate: String, _ englishTemplate: String, _ args: String...)
         guard let range = result.range(of: "%@") else { break }
         result.replaceSubrange(range, with: arg)
     }
-    return Localizer.shared.isEnglish ? result : ArabicCount.agree(result)
+    return Localizer.shared.isEnglish ? result : ArabicInterfaceCopy.anchored(ArabicCount.agree(result))
 }
 
 /// Arabic changes the counted noun with its number: ٣ أيام، ١١ يومًا، يوم واحد. Templates hold one form; this puts the right one.

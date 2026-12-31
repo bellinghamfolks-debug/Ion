@@ -52,9 +52,11 @@ enum DayRule: String, Codable, CaseIterable {
         case .halfLesson: return (150, 0)
         case .root: return (75, 10)
         case .lesson: return (60, 45)
-        case .target: return (58, 6)
-        case .openMistakes, .made, .secondCheck: return (48, 5)
-        case .lessonReview, .recheck, .unitTest: return (40, 5)
+        // On a ten-minute day all of these want the one main place. At this pace the lesson keeps at least every other day, and nobody waits
+        // longer than about two weeks.
+        case .target: return (54, 3)
+        case .openMistakes, .made, .secondCheck: return (48, 3)
+        case .lessonReview, .recheck, .unitTest: return (40, 3)
         case .breadth: return (36, 5)
         case .surprise: return (30, 5)
         default: return (0, 0)
@@ -106,6 +108,9 @@ struct Judge {
         placed.insert(rule)
         return claims.remove(at: index)
     }
+
+    /// What it wanted has happened through another rule.
+    mutating func satisfy(_ rule: DayRule) { if asked.contains(rule) { placed.insert(rule) } }
 
     mutating func withdraw(_ rules: Set<DayRule>) { claims.removeAll { rules.contains($0.rule) } }
 

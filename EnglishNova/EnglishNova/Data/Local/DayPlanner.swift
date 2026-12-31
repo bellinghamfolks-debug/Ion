@@ -225,7 +225,9 @@ enum DayPlanner {
                 if let step = input.surprise, input.minutes >= 15 { ask(.surprise, step, []) }
             }
             for (rule, items) in Dictionary(grouping: input.checks, by: rule(checking:)).sorted(by: { $0.key.rawValue < $1.key.rawValue }) {
-                for item in items.prefix(4) { ask(rule, DayStep(item: item, reason: reason(checking: item), block: 0), beside.union([.recheck]), whole: true) }
+                // What needs more than a corner asks for the lesson's own place, on days in which it would fit nowhere else.
+                let places = beside.union([.recheck]).union(input.minutes < 90 && (items.first?.minutes ?? 0) > 6 ? [.lesson] : [])
+                for item in items.prefix(4) { ask(rule, DayStep(item: item, reason: reason(checking: item), block: 0), places, whole: true) }
             }
             // Days without a part of their own for mistakes give them the place of a check.
             let hasOwnPart = input.minutes >= 90 || !isStudy, length = hasOwnPart ? 8 : 5
@@ -355,6 +357,8 @@ enum DayPlanner {
             }) else { takeLessons(slot, slot.minutes); return }
             if [.lesson, .halfLesson].contains(claim.rule) { takeLessons(slot, slot.minutes); return }
             add(claim.step.item, claim.step.reason, block: slot.block)
+            // Today is already something else than a lesson.
+            judge.satisfy(.breadth)
             // If the unit turns out to be known, its lessons are not needed.
             if claim.step.reason.kind == .challenge { lessons = []; judge.withdraw([.lesson, .halfLesson]) }
             let left = slot.minutes - claim.step.item.minutes

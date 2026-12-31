@@ -13,8 +13,8 @@ final class DayRuleTests: XCTestCase {
         (.episode, .listening, 9), (.situation, .listening, 7), (.article, .reading, 9), (.story, .reading, 8), (.mission, .speaking, 12), (.drill, .speaking, 8), (.career, .speaking, 10),
         (.talk, .speaking, 4), (.writing, .writing, 15), (.produce, .writing, 14), (.grammar, .grammar, 15), (.contrast, .grammar, 7), (.words, .vocabulary, 6)]
 
-    /// A learner about whom every rule has something to say, for eight weeks.
-    private func weeks(_ minutes: Int, off: Set<DayRule> = []) -> (days: [[String]], longest: [DayRule: Int], asked: Set<DayRule>) {
+    /// Eight weeks of a learner about whom every rule has something to say; or, when it is quiet, of one who has only lessons.
+    private func weeks(_ minutes: Int, quiet: Bool = false, off: Set<DayRule> = []) -> (days: [[String]], longest: [DayRule: Int], asked: Set<DayRule>) {
         var used: [String: Int] = [:], waited: [DayRule: Int] = [:], longest: [DayRule: Int] = [:], asked = Set<DayRule>(), days: [[String]] = [], yesterday = Set<String>()
         var progress = UserProgressSnapshot()
         for number in 0..<56 {
@@ -44,8 +44,13 @@ final class DayRuleTests: XCTestCase {
                 }
             }
             library += ["g-a2-02", "g-a2-03"].map { item($0, .grammar, .grammar, 15) }.filter { number - (used[$0.key] ?? -99) > 12 }
-            library.append(item("made-1", .made, .grammar, 8))
             input.library = library
+            if quiet {
+                input.targets = []
+                input.openMistakes = 0
+            } else {
+                input.library.append(item("made-1", .made, .grammar, 8))
+            }
             input.coach = CoachGuide(studiedAt: ISO8601DateFormatter().string(from: day(number)), day: "", message: "", picks: [.init(key: "story:story-A2-3", reason: "r"), .init(key: "produce:produce-A2-3", reason: "r")])
             // One of each kind of check stands in line every day.
             let done = LibraryBookmarks.knowledgeID("old")
@@ -53,8 +58,8 @@ final class DayRuleTests: XCTestCase {
             progress.knowledgeStates[DelayedMastery.laterID(done)] = KnowledgeState(itemID: done, successes: 1, lastReviewedAt: day(-60))
             for index in [1, 3] { let id = LibraryBookmarks.knowledgeID("article-A2-\(index)"); progress.knowledgeStates[id] = KnowledgeState(itemID: id, lapses: 1, lastReviewedAt: day(-9)) }
             input.progress = progress
-            input.checks = [item("review-1", .lessonReview, .vocabulary, 5), item("new", .check, .grammar, 4), item("old", .check, .grammar, 4), item("unit", .unitTest, .vocabulary, 7)]
-            if number % 9 == 4 { input.root = DayStep(item: item("g-a1-01", .probe, .grammar, 4), reason: StepReason(kind: .probe), block: 0) }
+            input.checks = quiet ? [] : [item("review-1", .lessonReview, .vocabulary, 5), item("new", .check, .grammar, 4), item("old", .check, .grammar, 4), item("unit", .unitTest, .vocabulary, 8)]
+            if number % 9 == 4, !quiet { input.root = DayStep(item: item("g-a1-01", .probe, .grammar, 4), reason: StepReason(kind: .probe), block: 0) }
             if number % 10 == 6 { input.surprise = DayStep(item: item("surprise", .surprise, .vocabulary, 4), reason: StepReason(kind: .surprise), block: 0) }
             if number % 28 == 20 { input.milestone = DayStep(item: item("A2", .project, .speaking, 10), reason: StepReason(kind: .project, count: 1), block: 0) }
             let decision = DayPlanner.decide(input)
@@ -79,16 +84,20 @@ final class DayRuleTests: XCTestCase {
     /// A rule that can be switched off without anybody noticing is only weight.
     func testEveryRuleChangesSomething() {
         let lengths = [10, 45, 60, 120, 240], usual = Dictionary(uniqueKeysWithValues: lengths.map { ($0, weeks($0).days) })
+        let calm = weeks(10, quiet: true).days
         for rule in DayRule.allCases {
-            XCTAssertTrue(lengths.contains { weeks($0, off: [rule]).days != usual[$0] }, "\(rule.rawValue) changes nothing: remove it")
+            let isAlive = lengths.contains { weeks($0, off: [rule]).days != usual[$0] } || weeks(10, quiet: true, off: [rule]).days != calm
+            XCTAssertTrue(isAlive, "\(rule.rawValue) changes nothing: remove it")
         }
     }
 
     /// The fault that nobody saw for two versions: one rule always first, and another never heard.
     func testNoRuleBlocksAnother() {
         for minutes in [10, 15, 30, 45, 60, 90, 120, 240] {
+            for quiet in [false, true] {
+                for (rule, days) in weeks(minutes, quiet: quiet).longest { XCTAssertLessThanOrEqual(days, 24, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
+            }
             let result = weeks(minutes)
-            for (rule, days) in result.longest { XCTAssertLessThanOrEqual(days, 24, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
             let lessons = result.days.filter { $0.contains { $0.hasPrefix("lesson:") } }.count
             XCTAssertGreaterThanOrEqual(lessons, 24, "\(minutes) minutes: the lessons still lead")
         }

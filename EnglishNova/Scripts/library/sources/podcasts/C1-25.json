@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "Going, Going",
+  "titleAr": "ينتهي المزاد",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "You've been an auctioneer for forty years, Bertram. How long does it take to sell a chair?",
+    "ar": "أنت دلّال مزادات منذ أربعين سنة يا بيرترام. كم يستغرق بيع كرسي؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "Fifty seconds, of which I talk for thirty. The money is made in the other twenty.",
+    "ar": "خمسين ثانية، أتكلم في ثلاثين منها. والمال يُصنع في العشرين الباقية."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "While you're saying nothing?",
+    "ar": "وأنت لا تقول شيئًا؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "While I'm looking at somebody. There's a woman in the third row who has just shaken her head. She means it with her mouth, but her hand is still on the catalog.",
+    "ar": "وأنا أنظر إلى أحدهم. هناك امرأة في الصف الثالث هزت رأسها للتو. فمها يعني ذلك، لكن يدها ما زالت على الكتيّب."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "So you wait.",
+    "ar": "فتنتظر."
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "I wait as if I had all day. Then I say, \"It's against you, madam,\" quite tenderly, the way you'd tell someone that her coat was open.",
+    "ar": "أنتظر كأن أمامي اليوم كله. ثم أقول: «المزايدة عليك يا سيدتي»، برقة، كما تنبه امرأة إلى أن معطفها مفتوح."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "That sounds rather manipulative.",
+    "ar": "يبدو ذلك تلاعبًا إلى حد ما."
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "It would be if I invented a rival. I've known men take bids from the wallpaper. I never have.",
+    "ar": "لكان كذلك لو اخترعت منافسًا. عرفت رجالًا يأخذون المزايدات من ورق الجدران. أنا لم أفعل قط."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "But you do nudge people into paying more than they'd planned.",
+    "ar": "لكنك تدفع الناس فعلًا إلى أن يدفعوا أكثر مما خططوا."
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "I do, and I tell everyone the same thing at the door. Write down your limit, and give the paper to a friend who dislikes furniture.",
+    "ar": "أفعل، وأقول للجميع الشيء نفسه عند الباب. اكتبوا حدكم الأعلى، وأعطوا الورقة لصديق لا يحب الأثاث."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "Do they take the advice?",
+    "ar": "وهل يأخذون بالنصيحة؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "The dealers do. The rest are ashamed to be seen being sensible.",
+    "ar": "التجار يأخذون بها. أما الباقون فيخجلون من أن يراهم أحد متعقلين."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "Was there ever a sale you regretted?",
+    "ar": "هل ندمت يومًا على عملية بيع؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "A box of letters. Two brothers bid against each other from opposite ends of the room, and neither had known that the other was coming.",
+    "ar": "صندوق رسائل. زايد أخوان أحدهما على الآخر من طرفي القاعة، ولم يكن أي منهما يعلم أن الآخر قادم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "What did you do?",
+    "ar": "ماذا فعلت؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "I coughed for four minutes. By the time I'd recovered, somebody had pointed them out to each other.",
+    "ar": "سعلت أربع دقائق. وحين تعافيت كان أحدهم قد نبّه كلًا منهما إلى الآخر."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "And the letters?",
+    "ar": "والرسائل؟"
+   },
+   {
+    "speaker": "Bertram",
+    "voice": "uk-male",
+    "text": "Sold to both of them, for a pound. It's the only bad price I've ever been proud of.",
+    "ar": "بيعت لهما معًا بجنيه واحد. إنه السعر السيئ الوحيد الذي افتخرت به."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Bertram pay attention to in the silence?",
+    "choices": [
+     "signs that a buyer hasn't really given up",
+     "the time shown on the clock behind him",
+     "whispered prices from the back of the room"
+    ],
+    "answer": "signs that a buyer hasn't really given up",
+    "why": "رأسها يرفض ويدها ما زالت على الكتيب."
+   },
+   {
+    "q": "Where does he draw the line?",
+    "choices": [
+     "He never pretends that a rival exists.",
+     "He never sells to people he knows.",
+     "He never lets a price rise too far."
+    ],
+    "answer": "He never pretends that a rival exists.",
+    "why": "لا يأخذ مزايدات من ورق الجدران."
+   },
+   {
+    "q": "Why did he cough for so long?",
+    "choices": [
+     "to keep two brothers from bidding against each other",
+     "to hide the fact that the letters were false",
+     "to give a richer buyer time to arrive"
+    ],
+    "answer": "to keep two brothers from bidding against each other",
+    "why": "أوقف المزايدة حتى يعرف كل منهما الآخر."
+   }
+  ],
+  "words": [
+   {
+    "en": "tenderly",
+    "ar": "برقة"
+   },
+   {
+    "en": "manipulative",
+    "ar": "متلاعب"
+   },
+   {
+    "en": "rival",
+    "ar": "منافس"
+   },
+   {
+    "en": "sensible",
+    "ar": "متعقل"
+   },
+   {
+    "en": "regretted",
+    "ar": "ندم على"
+   }
+  ]
+ },
+ "log": []
+}

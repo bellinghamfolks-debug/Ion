@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "The Pear Tree",
+  "titleAr": "شجرة الكمثرى",
+  "lines": [
+   {
+    "speaker": "Mediator",
+    "voice": "us-female",
+    "text": "Nobody has to win this afternoon. Osman, would you begin with what you can see from your kitchen?",
+    "ar": "لا يلزم أن يفوز أحد هذا العصر. عثمان، هل تبدأ بما تراه من مطبخك؟"
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "Leaves. Eight months of the year, I peel potatoes in the dark at noon.",
+    "ar": "أوراق. ثمانية أشهر في السنة أقشر البطاطس في الظلام عند الظهر."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "My father planted that tree on the day I was born.",
+    "ar": "غرس أبي تلك الشجرة يوم ولدت."
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "I've heard about the day you were born every spring for eleven years.",
+    "ar": "أسمع عن يوم ولادتك كل ربيع منذ إحدى عشرة سنة."
+   },
+   {
+    "speaker": "Mediator",
+    "voice": "us-female",
+    "text": "Gwen, if the tree weren't in question, is there anything about its position that bothers you, too?",
+    "ar": "غوين، لو لم تكن الشجرة موضع خلاف، فهل في مكانها ما يزعجك أنت أيضًا؟"
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "Well, the pears. They drop on his side. I hear them go. I haven't tasted one since the fence went up.",
+    "ar": "حسنًا، الثمار. تسقط في جهته. أسمعها تسقط. لم أذق واحدة منذ أقيم السور."
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "You could have asked.",
+    "ar": "كان بإمكانك أن تطلبي."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "I didn't care to ask a man who'd written me a letter through a lawyer.",
+    "ar": "لم أرغب في أن أطلب من رجل كتب إليّ عن طريق محامٍ."
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "I wrote through a lawyer because you'd closed the door on me.",
+    "ar": "كتبت عن طريق محامٍ لأنك أغلقت الباب في وجهي."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "I'd closed the door because my husband was dying behind it.",
+    "ar": "أغلقت الباب لأن زوجي كان يحتضر خلفه."
+   },
+   {
+    "speaker": "Mediator",
+    "voice": "us-female",
+    "text": "Let's leave that there for a moment. Take whatever time you need.",
+    "ar": "لنترك هذا هنا لحظة. خذا ما تحتاجان إليه من الوقت."
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "Nobody told me. I thought it was the tree.",
+    "ar": "لم يخبرني أحد. ظننت أن السبب هو الشجرة."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "At the time, so did I. It was easier to be angry about a tree.",
+    "ar": "وأنا أيضًا ظننت ذلك وقتها. كان الغضب من أجل شجرة أسهل."
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "A man I know can thin the top without harming it. I'd get my noon back, and it would still be your birthday.",
+    "ar": "أعرف رجلًا يستطيع أن يخفف أعلاها دون أن يضرها. أستعيد ظهيرتي وتبقى هي عيد ميلادك."
+   },
+   {
+    "speaker": "Gwen",
+    "voice": "uk-female",
+    "text": "And the pears?",
+    "ar": "والثمار؟"
+   },
+   {
+    "speaker": "Osman",
+    "voice": "us-male",
+    "text": "We could put a gate in the fence. My wife makes a sauce with them. I've been eating the evidence for years.",
+    "ar": "نستطيع أن نضع بوابة في السور. زوجتي تصنع منها صلصة. أنا آكل الدليل منذ سنوات."
+   },
+   {
+    "speaker": "Mediator",
+    "voice": "us-female",
+    "text": "Shall I write that down, or would you two rather simply go and look at it?",
+    "ar": "هل أكتب ذلك، أم تفضلان أن تذهبا ببساطة وتنظرا إليها؟"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What was the quarrel really about?",
+    "choices": [
+     "a hurt that neither of them had explained",
+     "a legal mistake about the boundary",
+     "the high cost of having the tree cut down"
+    ],
+    "answer": "a hurt that neither of them had explained",
+    "why": "كان خلف الباب المغلق زوج يحتضر."
+   },
+   {
+    "q": "How does the mediator move things forward?",
+    "choices": [
+     "by asking what each of them experiences",
+     "by explaining what the law says about trees",
+     "by deciding which of them is right"
+    ],
+    "answer": "by asking what each of them experiences",
+    "why": "سألت عما يرى كل منهما وما يزعجه."
+   },
+   {
+    "q": "What does the gate stand for?",
+    "choices": [
+     "a restored connection between neighbors",
+     "a victory for Osman's lawyer",
+     "the final loss of the pear tree"
+    ],
+    "answer": "a restored connection between neighbors",
+    "why": "بوابة في السور بعد إحدى عشرة سنة خصومة."
+   }
+  ],
+  "words": [
+   {
+    "en": "peel",
+    "ar": "يقشر"
+   },
+   {
+    "en": "in question",
+    "ar": "موضع خلاف"
+   },
+   {
+    "en": "thin",
+    "ar": "يخفف الكثافة"
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل"
+   },
+   {
+    "en": "fence",
+    "ar": "سور"
+   }
+  ]
+ },
+ "log": []
+}

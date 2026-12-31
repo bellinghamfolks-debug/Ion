@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Closing and confirming in writing",
+  "titleAr": "الختام والتأكيد كتابة",
+  "lines": [
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "Splendid. So we're agreed. I'll let you get back to your day.",
+    "ar": "رائع. إذن اتفقنا. سأدعك تعودين إلى يومك."
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "Before you go, could we each say what we think we've agreed? It's a habit of mine.",
+    "ar": "قبل أن تذهب، هل يقول كل منا ما يظن أننا اتفقنا عليه؟ هذه عادة عندي."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "If you like. We deliver the two hundred chairs by the tenth, and you pay half in advance.",
+    "ar": "كما تحبين. نسلّم المئتي كرسي قبل العاشر، وتدفعون النصف مقدمًا."
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "Deliver to the door, or deliver and set them up?",
+    "ar": "التسليم عند الباب، أم التسليم والتركيب؟"
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "To the door. Setting up would be extra.",
+    "ar": "عند الباب. التركيب بتكلفة إضافية."
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "There it is. I'd understood that it was included.",
+    "ar": "ها هو ذا. كنت قد فهمت أنه مشمول."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "Ah. I may have said \"ready to use.\" I meant that they don't need painting.",
+    "ar": "آه. ربما قلت «جاهزة للاستعمال». قصدت أنها لا تحتاج إلى طلاء."
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "I've got nobody to set up two hundred chairs, and the guests arrive on the eleventh.",
+    "ar": "ليس عندي من يركب مئتي كرسي، والضيوف يصلون في الحادي عشر."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "Two of my people could do it in a morning. Would you meet me halfway on the cost?",
+    "ar": "يستطيع اثنان من عمالي أن ينجزا ذلك في صباح واحد. هل نتقاسم التكلفة؟"
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "Gladly, as long as it's the ninth and not the tenth. I'd like a day in hand.",
+    "ar": "بكل سرور، ما دام ذلك في التاسع لا العاشر. أريد يومًا احتياطيًا."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "The ninth it is. Shall I send you a contract?",
+    "ar": "في التاسع إذن. هل أرسل إليك عقدًا؟"
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon.",
+    "ar": "في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني قبل ظهر الغد."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "And if I don't reply?",
+    "ar": "وإن لم أرد؟"
+   },
+   {
+    "speaker": "Elena",
+    "voice": "us-female",
+    "text": "Then I'll ring you. I never take silence for a yes.",
+    "ar": "سأتصل بك. لا أعد الصمت موافقة أبدًا."
+   },
+   {
+    "speaker": "Samir",
+    "voice": "uk-male",
+    "text": "I've been doing this for thirty years, and that question has just saved us both a lawsuit.",
+    "ar": "أعمل في هذا منذ ثلاثين سنة، وهذا السؤال وفّر علينا نحن الاثنين قضية في المحكمة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Elena's habit reveal?",
+    "choices": [
+     "They had understood the deal differently.",
+     "Samir had raised his price.",
+     "The chairs were the wrong color."
+    ],
+    "answer": "They had understood the deal differently.",
+    "why": "ظنت أن التركيب مشمول."
+   },
+   {
+    "q": "What caused the misunderstanding?",
+    "choices": [
+     "An expression with two meanings",
+     "A mistake in the contract",
+     "A bad telephone line"
+    ],
+    "answer": "An expression with two meanings",
+    "why": "«جاهزة للاستعمال» فُهمت بمعنيين."
+   },
+   {
+    "q": "How is the extra cost settled?",
+    "choices": [
+     "They share it.",
+     "Samir pays all of it.",
+     "Elena sets up the chairs herself."
+    ],
+    "answer": "They share it.",
+    "why": "يتقاسمان التكلفة."
+   },
+   {
+    "q": "What does Elena think about an unanswered message?",
+    "choices": [
+     "It doesn't count as agreement.",
+     "It means that all is well.",
+     "It is a sign of bad manners."
+    ],
+    "answer": "It doesn't count as agreement.",
+    "why": "لا تعد الصمت موافقة."
+   }
+  ],
+  "words": [
+   {
+    "en": "deliver",
+    "ar": "يسلّم"
+   },
+   {
+    "en": "in advance",
+    "ar": "مقدمًا"
+   },
+   {
+    "en": "included",
+    "ar": "مشمول"
+   },
+   {
+    "en": "extra",
+    "ar": "إضافي"
+   },
+   {
+    "en": "guests",
+    "ar": "ضيوف"
+   },
+   {
+    "en": "set up",
+    "ar": "يركّب ويجهز"
+   },
+   {
+    "en": "silence",
+    "ar": "صمت"
+   },
+   {
+    "en": "lawsuit",
+    "ar": "قضية في المحكمة"
+   }
+  ],
+  "goalAr": "تختم اتفاقًا شفهيًا برسالة تمنع سوء الفهم.",
+  "phrases": [
+   {
+    "en": "So we're agreed.",
+    "ar": "إذن اتفقنا."
+   },
+   {
+    "en": "It's a habit of mine.",
+    "ar": "هذه عادة عندي."
+   },
+   {
+    "en": "half in advance",
+    "ar": "النصف مقدمًا"
+   },
+   {
+    "en": "I'd understood that",
+    "ar": "كنت قد فهمت أن"
+   },
+   {
+    "en": "meet me halfway",
+    "ar": "نتقاسم الفرق"
+   },
+   {
+    "en": "as long as",
+    "ar": "ما دام"
+   },
+   {
+    "en": "a day in hand",
+    "ar": "يوم احتياطي"
+   },
+   {
+    "en": "In due course.",
+    "ar": "في وقته المناسب."
+   }
+  ],
+  "roleplay": "You have just reached a verbal agreement on the phone; the tutor is the supplier, who has understood one important detail differently and will say so only if you check."
+ },
+ "log": []
+}

@@ -1,0 +1,1066 @@
+{
+ "doc": {
+  "title": "The Acting Mayor",
+  "titleAr": "رئيس البلدية بالنيابة",
+  "blurbAr": "بسبب خطأ في ورقة يصبح بواب المدرسة رئيسًا للبلدية أربعين يومًا. ينوي ألا يلمس شيئًا، لكن الناس يبدؤون بطرح أسئلة لم يسألها أحد من قبل.",
+  "chapters": [
+   {
+    "title": "A Clerical Error",
+    "titleAr": "خطأ كتابي",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The letter informing Desmond Finch that he was now mayor of Little Ormsby arrived on a Tuesday, together with a leaflet about drains.",
+      "ar": "وصلت الرسالة التي تبلغ ديزموند فينش بأنه صار رئيس بلدية ليتل أورمسبي يوم ثلاثاء، ومعها منشور عن المجاري."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He read the leaflet first. He was the caretaker of the primary school, and drains were his department.",
+      "ar": "قرأ المنشور أولًا. كان بواب المدرسة الابتدائية، والمجاري من اختصاصه."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "There's been a mix-up. It says \"Dear Mr. Mayor,\" and then it's got my address on it.",
+      "ar": "حدث خلط. مكتوب «عزيزي رئيس البلدية»، ثم عليها عنواني."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "I'm afraid that it isn't a mix-up, Mr. Finch. I'm Philippa Stroud, the town clerk. May I come in, before anybody sees me?",
+      "ar": "يؤسفني أنه ليس خلطًا يا سيد فينش. أنا فيليبا ستراود، كاتبة البلدية. هل لي أن أدخل قبل أن يراني أحد؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She was a narrow woman with a wide briefcase, and she accepted a cup of tea as if it were evidence.",
+      "ar": "كانت امرأة نحيلة بحقيبة عريضة، وقبلت كوب الشاي كأنه دليل في قضية."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "The mayor resigned on Sunday. The deputy mayor can't stand in for him, because she's married to him, and has also left.",
+      "ar": "استقال رئيس البلدية يوم الأحد. ونائبته لا تستطيع أن تنوب عنه لأنها زوجته، وقد رحلت أيضًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Left the council?",
+      "ar": "تركت المجلس؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Left the mayor. Under the charter, the office then passes to \"the keeper of the school.\" In 1740, no doubt, that meant a scholar in a wig.",
+      "ar": "تركت الرئيس. وبموجب الميثاق ينتقل المنصب حينها إلى «القيّم على المدرسة». ولا شك أن ذلك كان يعني عام 1740 عالمًا بشعر مستعار."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "And now it means me.",
+      "ar": "والآن يعنيني أنا."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "I consulted two lawyers. One laughed. The other said that he wouldn't care to argue against it in court.",
+      "ar": "استشرت محاميين. ضحك أحدهما. وقال الآخر إنه لا يود أن يجادل ضده في المحكمة."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "What if I say no?",
+      "ar": "ماذا لو قلت لا؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Then there's no mayor until the election in forty days, nothing can be signed, and nobody in the town hall is paid. Including the lady who feeds the ducks.",
+      "ar": "حينها لا يكون هناك رئيس حتى الانتخاب بعد أربعين يومًا، ولا يمكن توقيع شيء، ولا يُدفع راتب أحد في البلدية. بمن فيهم السيدة التي تطعم البط."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Desmond was fond of the ducks. He looked round his kitchen, in which everything had a hook and hung on it.",
+      "ar": "كان ديزموند يحب البط. نظر حوله في مطبخه حيث لكل شيء علّاقة وهو معلق عليها."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Forty days. And I wouldn't have to do anything?",
+      "ar": "أربعون يومًا. ولن أضطر إلى فعل شيء؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Mr. Finch, I can't tell you how strongly I would encourage you to do nothing at all.",
+      "ar": "سيد فينش، لا أستطيع أن أصف لك كم أشجعك على ألا تفعل شيئًا على الإطلاق."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "I've got the boiler on Thursdays.",
+      "ar": "عندي الغلاية أيام الخميس."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Work around the boiler.",
+      "ar": "سنرتب الأمر حول الغلاية."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "And so, at twenty to nine the following morning, in his one good jacket and with his own set of screwdrivers, the acting mayor went to work.",
+      "ar": "وهكذا، في التاسعة إلا ثلثًا من صباح اليوم التالي، توجه رئيس البلدية بالنيابة إلى العمل بسترته الجيدة الوحيدة ومعه طقم مفكاته."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does the office pass to Desmond?",
+      "choices": [
+       "An old rule can be read as naming him.",
+       "The people of the town have elected him.",
+       "The former mayor has recommended him."
+      ],
+      "answer": "An old rule can be read as naming him.",
+      "why": "«القيّم على المدرسة» في ميثاق قديم."
+     },
+     {
+      "q": "What does Philippa want from him?",
+      "choices": [
+       "to change nothing for forty days",
+       "to repair the boiler in the town hall",
+       "to find out why the mayor resigned"
+      ],
+      "answer": "to change nothing for forty days",
+      "why": "تشجعه على ألا يفعل شيئًا."
+     },
+     {
+      "q": "What persuades Desmond to accept?",
+      "choices": [
+       "Others would suffer if he refused.",
+       "He has always wanted to be mayor.",
+       "The salary is higher than his own."
+      ],
+      "answer": "Others would suffer if he refused.",
+      "why": "لن يُدفع راتب أحد، بمن فيهم مطعمة البط."
+     }
+    ],
+    "words": [
+     {
+      "en": "leaflet",
+      "ar": "منشور"
+     },
+     {
+      "en": "caretaker",
+      "ar": "بواب وقيّم على مبنى"
+     },
+     {
+      "en": "charter",
+      "ar": "ميثاق"
+     },
+     {
+      "en": "deputy",
+      "ar": "نائب"
+     },
+     {
+      "en": "stand in for",
+      "ar": "ينوب عن"
+     }
+    ]
+   },
+   {
+    "title": "The Window That Wouldn't Open",
+    "titleAr": "النافذة التي لا تُفتح",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On his first morning in office, the acting mayor discovered that he couldn't breathe.",
+      "ar": "في صباحه الأول في المنصب اكتشف رئيس البلدية بالنيابة أنه لا يستطيع أن يتنفس."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "How long has this window been stuck?",
+      "ar": "منذ متى وهذه النافذة عالقة؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Since the mayor before last. There's a file on it. Three estimates and a consultant.",
+      "ar": "منذ الرئيس قبل السابق. لها ملف. ثلاثة عروض أسعار ومستشار."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Desmond took a knife from his pocket, ran it round the frame, and hit the wood once with the side of his fist. The spring came in.",
+      "ar": "أخرج ديزموند سكينًا من جيبه ومررها حول الإطار وضرب الخشب مرة بجانب قبضته. فدخل الربيع."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "We'd put aside nine thousand pounds for that.",
+      "ar": "كنا قد خصصنا لذلك تسعة آلاف جنيه."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "It was only paint.",
+      "ar": "كان طلاءً فحسب."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "By lunchtime, the story had reached the market. By two o'clock, there was a queue.",
+      "ar": "بحلول الغداء كانت القصة قد وصلت إلى السوق. وفي الثانية كان هناك طابور."
+     },
+     {
+      "speaker": "Mrs. Oduya",
+      "voice": "us-female",
+      "text": "Are you the one who mends things?",
+      "ar": "هل أنت من يصلح الأشياء؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "I'm the acting mayor, madam. I'm told that I don't do anything.",
+      "ar": "أنا رئيس البلدية بالنيابة يا سيدتي. قيل لي إنني لا أفعل شيئًا."
+     },
+     {
+      "speaker": "Mrs. Oduya",
+      "voice": "us-female",
+      "text": "Then you'll have time to listen. There's a crossing outside my shop, and the green man lasts for six seconds. I've timed him.",
+      "ar": "إذن عندك وقت لتستمع. أمام متجري معبر مشاة، والرجل الأخضر يدوم ست ثوانٍ. لقد قست وقته."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "How long does it take you to get across?",
+      "ar": "كم تحتاجين لتعبري؟"
+     },
+     {
+      "speaker": "Mrs. Oduya",
+      "voice": "us-female",
+      "text": "Me? Nine. And my neighbor uses a white cane, and it takes him eleven. I've been writing to this building for four years.",
+      "ar": "أنا؟ تسع. وجاري يستعمل عصا بيضاء ويحتاج إلى إحدى عشرة. أكتب إلى هذا المبنى منذ أربع سنوات."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Behind the desk, Philippa made a very small movement with her head. It meant no.",
+      "ar": "خلف المكتب حركت فيليبا رأسها حركة صغيرة جدًا. كانت تعني لا."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Crossings are a county matter, Mr. Mayor. There's a procedure, and it takes roughly eighteen months.",
+      "ar": "المعابر من شأن المقاطعة يا سيادة الرئيس. هناك إجراء يستغرق نحو ثمانية عشر شهرًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Who sets the timer?",
+      "ar": "من الذي يضبط المؤقت؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "I imagine that there's a man.",
+      "ar": "أظن أن هناك رجلًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "There's always a man. What's he called?",
+      "ar": "هناك دائمًا رجل. ما اسمه؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He was called Keith, and it emerged that he had been waiting for somebody to ring him since he was promoted.",
+      "ar": "كان اسمه كيث، وتبين أنه ينتظر أن يتصل به أحد منذ ترقيته."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "At ten past five, Desmond stood at the crossing with a stopwatch. Mrs. Oduya's neighbor went over at his own pace, stepped up onto the far curb, and stopped.",
+      "ar": "في الخامسة وعشر دقائق وقف ديزموند عند المعبر ومعه ساعة توقيت. عبر جار السيدة أودويا على مهله، وصعد على الرصيف المقابل، وتوقف."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The green man was still shining. \"Well,\" said the neighbor, to nobody in particular, \"I hardly know what to do with myself.\"",
+      "ar": "كان الرجل الأخضر ما زال مضيئًا. فقال الجار دون أن يخاطب أحدًا بعينه: «حسنًا، لا أكاد أعرف ماذا أفعل بنفسي»."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What do the window and the crossing have in common?",
+      "choices": [
+       "Simple problems had been buried in procedure.",
+       "Both of them were broken by the former mayor.",
+       "Both of them were repaired without any tools."
+      ],
+      "answer": "Simple problems had been buried in procedure.",
+      "why": "ملف ومستشار، والحل ضربة أو مكالمة."
+     },
+     {
+      "q": "What is Desmond's method?",
+      "choices": [
+       "finding the person who can actually act",
+       "writing longer and more formal letters",
+       "threatening people with the law"
+      ],
+      "answer": "finding the person who can actually act",
+      "why": "«هناك دائمًا رجل. ما اسمه؟»"
+     },
+     {
+      "q": "What does the neighbor's remark suggest?",
+      "choices": [
+       "He had never before had time to spare there.",
+       "He didn't know which way his home was.",
+       "He was annoyed that so many people were watching."
+      ],
+      "answer": "He had never before had time to spare there.",
+      "why": "ما زال الضوء أخضر بعد أن وصل."
+     }
+    ],
+    "words": [
+     {
+      "en": "stuck",
+      "ar": "عالق"
+     },
+     {
+      "en": "estimates",
+      "ar": "عروض أسعار"
+     },
+     {
+      "en": "procedure",
+      "ar": "إجراء"
+     },
+     {
+      "en": "emerged",
+      "ar": "تبيّن"
+     },
+     {
+      "en": "promoted",
+      "ar": "رُقّي"
+     }
+    ]
+   },
+   {
+    "title": "The Folder Marked \"Pending\"",
+    "titleAr": "الملف المعنون «قيد الانتظار»",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Philippa Stroud had worked in the town hall for thirty-one years under six mayors, and it was her private opinion that a mayor was a kind of weather.",
+      "ar": "عملت فيليبا ستراود في البلدية إحدى وثلاثين سنة تحت ستة رؤساء، وكان رأيها الخاص أن رئيس البلدية نوع من الطقس."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "One dressed for it, and it passed.",
+      "ar": "يلبس المرء ما يناسبه، ثم يمر."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "This one was proving difficult to dress for. He returned her memos with the answers written on them, in pencil.",
+      "ar": "لكن هذا كان من الصعب أن يُلبس له ما يناسبه. كان يعيد مذكراتها وقد كتب عليها الأجوبة بقلم رصاص."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "You can't simply write \"yes\" on a memo, Mr. Finch.",
+      "ar": "لا يمكنك أن تكتب «نعم» على مذكرة ببساطة يا سيد فينش."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "What do people usually put?",
+      "ar": "ماذا يكتب الناس عادة؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "\"Noted,\" generally.",
+      "ar": "«اطلعت» في الغالب."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "And what happens then?",
+      "ar": "وماذا يحدث بعدها؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It was a question that she hadn't been asked since 1995.",
+      "ar": "كان سؤالًا لم يُطرح عليها منذ عام 1995."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She got up, unlocked a cabinet, and put a folder on his desk. It was as thick as a loaf, and on the front, in fading ink, somebody had written \"Pending.\"",
+      "ar": "نهضت وفتحت خزانة ووضعت على مكتبه ملفًا. كان بسماكة رغيف، وعلى واجهته كتب أحدهم بحبر باهت: «قيد الانتظار»."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Every sensible thing that anyone has ever suggested in this building. Benches with backs. A bus that meets the train. A lamp behind the chapel. I put them in there when they're \"noted.\"",
+      "ar": "كل شيء معقول اقترحه أحد في هذا المبنى. مقاعد لها مساند. حافلة تلاقي القطار. مصباح خلف الكنيسة. أضعها هنا حين «يُطلع عليها»."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "You kept them all?",
+      "ar": "احتفظتِ بها كلها؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "I was twenty-six. I thought that somebody would ask for them.",
+      "ar": "كنت في السادسة والعشرين. ظننت أن أحدًا سيطلبها."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He turned the pages with great care, as one does with a thing that has been pressed flat for a long time.",
+      "ar": "قلّب الصفحات بعناية شديدة، كما يفعل المرء بشيء ظل مضغوطًا زمنًا طويلًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "A good many of these are in the same handwriting.",
+      "ar": "كثير منها بخط واحد."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Are they?",
+      "ar": "حقًا؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "\"Proposal for a reading hour at the hospital. P. Stroud.\" \"Proposal for a reading hour, second attempt. P. Stroud.\"",
+      "ar": "«اقتراح ساعة قراءة في المستشفى. ف. ستراود». «اقتراح ساعة قراءة، المحاولة الثانية. ف. ستراود»."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She had discovered something of great interest on the ceiling.",
+      "ar": "كانت قد اكتشفت شيئًا بالغ الأهمية في السقف."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "How many days have we got left?",
+      "ar": "كم يومًا بقي لنا؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Twenty-nine.",
+      "ar": "تسعة وعشرون."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Then we'd best start with the ones that only need a screwdriver. And Miss Stroud? I'd like to be shown how to spell \"approved.\"",
+      "ar": "إذن الأفضل أن نبدأ بما لا يحتاج إلا إلى مفك. وآنسة ستراود؟ أود أن تريني كيف تُكتب كلمة «موافق»."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does \"a mayor was a kind of weather\" mean?",
+      "choices": [
+       "Mayors came and went, and changed little.",
+       "Mayors were usually in a bad temper.",
+       "Mayors made decisions that were hard to predict."
+      ],
+      "answer": "Mayors came and went, and changed little.",
+      "why": "يلبس المرء ما يناسبه ثم يمر."
+     },
+     {
+      "q": "What does the folder reveal about Philippa?",
+      "choices": [
+       "She once had hopes that she gave up on.",
+       "She has been hiding money from the town.",
+       "She has never read what people send in."
+      ],
+      "answer": "She once had hopes that she gave up on.",
+      "why": "خطها على كثير من الاقتراحات."
+     },
+     {
+      "q": "Why does she look at the ceiling?",
+      "choices": [
+       "She is embarrassed at being found out.",
+       "She has noticed a leak in the roof.",
+       "She is trying to remember a date."
+      ],
+      "answer": "She is embarrassed at being found out.",
+      "why": "اكتشف أن الاقتراحات لها."
+     }
+    ],
+    "words": [
+     {
+      "en": "memos",
+      "ar": "مذكرات داخلية"
+     },
+     {
+      "en": "noted",
+      "ar": "اطلعت عليه"
+     },
+     {
+      "en": "pending",
+      "ar": "قيد الانتظار"
+     },
+     {
+      "en": "fading",
+      "ar": "باهت"
+     },
+     {
+      "en": "proposal",
+      "ar": "اقتراح"
+     }
+    ]
+   },
+   {
+    "title": "Mr. Blakeney's Lunch",
+    "titleAr": "غداء السيد بليكني",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Trouble, when it came, had beautiful shoes.",
+      "ar": "حين جاءت المشكلة كانت تنتعل حذاءً جميلًا."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "Gordon Blakeney. We haven't met, which is entirely my fault. I've booked the good table.",
+      "ar": "غوردون بليكني. لم نلتقِ من قبل، والذنب ذنبي كله. لقد حجزت الطاولة الجيدة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Blakeney owned the quarry, the bakery and, it was generally felt, the previous mayor.",
+      "ar": "كان السيد بليكني يملك المحجر والمخبز، وبحسب شعور عام، رئيس البلدية السابق."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "There's a small paper that your predecessor was about to sign when he was... overtaken by events. The playing field. A formality.",
+      "ar": "هناك ورقة صغيرة كان سلفك على وشك أن يوقعها حين... سبقته الأحداث. ملعب المدرسة. إجراء شكلي."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "The school's playing field?",
+      "ar": "ملعب المدرسة؟"
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "It's a wet corner that nobody uses. I'd put forty homes on it, and in return the town gets a car park.",
+      "ar": "إنها زاوية رطبة لا يستعملها أحد. سأبني عليها أربعين منزلًا، وفي المقابل تحصل البلدة على موقف سيارات."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "I cut that grass, Mr. Blakeney. Every Friday from March to October.",
+      "ar": "أنا أقص ذلك العشب يا سيد بليكني. كل جمعة من مارس إلى أكتوبر."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "Then you, of all people, will be glad to see the back of it.",
+      "ar": "فأنت من بين الناس جميعًا سيسعدك التخلص منه."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The soup came. It was extremely good soup, and Desmond was sorry about that.",
+      "ar": "وصل الحساء. كان حساءً ممتازًا، وأسف ديزموند لذلك."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "It's wet because it's where the water goes. When the river comes up, it stands on that field for three days, and then it leaves. If it couldn't stand there, it'd have to go somewhere else.",
+      "ar": "هو رطب لأنه حيث يذهب الماء. حين يرتفع النهر يقف على ذلك الملعب ثلاثة أيام ثم يرحل. ولو لم يستطع أن يقف هناك لذهب إلى مكان آخر."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "And where would that be, in your expert opinion?",
+      "ar": "وأين سيكون ذلك، في رأيك الخبير؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Your bakery, I should think. It's the next lowest thing.",
+      "ar": "مخبزك، على ما أظن. فهو التالي في الانخفاض."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Mr. Blakeney put down his spoon. He was not a stupid man, and nobody had ever said that sentence to him. He'd been told by a great many people that he had nothing to worry about.",
+      "ar": "وضع السيد بليكني ملعقته. لم يكن رجلًا غبيًا، ولم يقل له أحد هذه الجملة قط. قال له كثيرون إنه لا داعي للقلق."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "Who else knows this?",
+      "ar": "من يعرف هذا غيرك؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Anyone who's ever had to find a football in February.",
+      "ar": "كل من اضطر يومًا إلى أن يبحث عن كرة في فبراير."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "You realize that I could still have it signed. In eleven days there'll be a real mayor.",
+      "ar": "تدرك أنني ما زلت أستطيع أن أحصل على التوقيع. بعد أحد عشر يومًا سيكون هناك رئيس حقيقي."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "That's so. I'd show him where the water stands, if he asked me. I expect that he won't ask.",
+      "ar": "صحيح. وسأريه أين يقف الماء إن سألني. وأتوقع أنه لن يسأل."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He folded his napkin along its original lines, thanked the waiter by name, and paid for his own soup.",
+      "ar": "طوى منديله على ثنياته الأصلية، وشكر النادل باسمه، ودفع ثمن حسائه."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Well? What did you tell him?",
+      "ar": "ماذا قلت له؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "I told him about the drains.",
+      "ar": "حدثته عن المجاري."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the narrator imply about the previous mayor?",
+      "choices": [
+       "He did whatever Blakeney wanted.",
+       "He once worked in Blakeney's bakery.",
+       "He borrowed money from the school."
+      ],
+      "answer": "He did whatever Blakeney wanted.",
+      "why": "كان بليكني «يملكه» كالمحجر والمخبز."
+     },
+     {
+      "q": "Why is Desmond's argument effective?",
+      "choices": [
+       "It shows Blakeney his own interest.",
+       "It appeals to Blakeney's kindness.",
+       "It threatens Blakeney with prison."
+      ],
+      "answer": "It shows Blakeney his own interest.",
+      "why": "سيغرق مخبزك أنت."
+     },
+     {
+      "q": "Why does Desmond pay for his soup?",
+      "choices": [
+       "to owe Blakeney nothing",
+       "to impress the waiter",
+       "to end the lunch quickly"
+      ],
+      "answer": "to owe Blakeney nothing",
+      "why": "حتى لا يكون مدينًا له."
+     }
+    ],
+    "words": [
+     {
+      "en": "quarry",
+      "ar": "محجر"
+     },
+     {
+      "en": "formality",
+      "ar": "إجراء شكلي"
+     },
+     {
+      "en": "predecessor",
+      "ar": "السلف في المنصب"
+     },
+     {
+      "en": "napkin",
+      "ar": "منديل مائدة"
+     },
+     {
+      "en": "expert",
+      "ar": "خبير"
+     }
+    ]
+   },
+   {
+    "title": "High Water",
+    "titleAr": "ارتفاع الماء",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the thirty-fourth day, it rained as though somebody had left it running.",
+      "ar": "في اليوم الرابع والثلاثين هطل المطر كأن أحدًا ترك الصنبور مفتوحًا."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "The county says that there's no cause for alarm.",
+      "ar": "تقول المقاطعة إنه لا داعي للذعر."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Who at the county?",
+      "ar": "من في المقاطعة؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "A recording.",
+      "ar": "تسجيل."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "Desmond had gone out at four in the morning to look at the field, and had come back wet to the thigh and unusually talkative.",
+      "ar": "كان ديزموند قد خرج في الرابعة صباحًا لينظر إلى الملعب، وعاد مبللًا إلى فخذيه وكثير الكلام على غير عادته."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "It's never been over the goalposts. We've got about three hours before Mill Lane. I want the school open, the boiler on, and every bus that Keith can lay his hands on.",
+      "ar": "لم يتجاوز الماء قوائم المرمى قط. أمامنا نحو ثلاث ساعات قبل أن يصل إلى شارع الطاحونة. أريد المدرسة مفتوحة والغلاية مشغّلة وكل حافلة يستطيع كيث أن يضع يده عليها."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Strictly speaking, to declare an emergency you require a vote of the full council.",
+      "ar": "على وجه الدقة يلزمك لإعلان الطوارئ تصويت المجلس كاملًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Where's the full council?",
+      "ar": "وأين المجلس كاملًا؟"
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "In bed.",
+      "ar": "في الفراش."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There was a pause, in which thirty-one years went by.",
+      "ar": "سادت وقفة مرت فيها إحدى وثلاثون سنة."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "I believe that I've just noted your question, Mr. Mayor. Shall I ring the buses, or will you?",
+      "ar": "أظن أنني «اطلعت» للتو على سؤالك يا سيادة الرئيس. هل أتصل بالحافلات أم تتصل أنت؟"
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "They went door to door. Mrs. Oduya had made a list, in her four years of waiting, of who lived alone, who couldn't manage stairs, and who would say that they were perfectly all right.",
+      "ar": "طرقوا الأبواب بابًا بابًا. وكانت السيدة أودويا قد أعدت، في سنوات انتظارها الأربع، قائمة بمن يعيش وحده ومن لا يستطيع صعود الدرج ومن سيقول إنه بخير تمامًا."
+     },
+     {
+      "speaker": "Mrs. Oduya",
+      "voice": "us-female",
+      "text": "Knock twice at number nine, and shout that it's about the cat. He won't come out for himself.",
+      "ar": "اطرقوا مرتين على الرقم تسعة واصرخوا بأن الأمر يخص القطة. لن يخرج من أجل نفسه."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "By seven, there were two hundred and six people in the school hall, eating toast from the Blakeney bakery.",
+      "ar": "بحلول السابعة كان في قاعة المدرسة مئتان وستة أشخاص يأكلون خبزًا محمصًا من مخبز بليكني."
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "I had it brought over before the road went. There didn't seem much point in leaving it for the fish.",
+      "ar": "أمرت بإحضاره قبل أن ينقطع الطريق. لم أر فائدة كبيرة في تركه للأسماك."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Is it bad down there?",
+      "ar": "هل الوضع سيئ هناك؟"
+     },
+     {
+      "speaker": "Blakeney",
+      "voice": "us-male",
+      "text": "Ankle deep. It would've been over the ovens, with forty houses on that field. I did the sum on the back of the menu, after you'd gone.",
+      "ar": "إلى الكاحل. ولكان فوق الأفران لو كان على ذلك الملعب أربعون بيتًا. أجريت الحساب على ظهر قائمة الطعام بعد أن ذهبت."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On the far side of the hall, a very old man was complaining to anyone who would listen that he'd been tricked with a cat.",
+      "ar": "وفي الطرف الآخر من القاعة كان رجل عجوز جدًا يشتكي لكل من يستمع بأنه خُدع بقطة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "The water stood on the playing field for three days, exactly as it always had. And then it left.",
+      "ar": "وقف الماء على الملعب ثلاثة أيام كما كان يفعل دائمًا. ثم رحل."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does Philippa's use of \"noted\" mean here?",
+      "choices": [
+       "She has chosen to act instead of delaying.",
+       "She intends to file the question away.",
+       "She disagrees with the acting mayor."
+      ],
+      "answer": "She has chosen to act instead of delaying.",
+      "why": "استعملت الكلمة هذه المرة لتتجاوز الإجراء."
+     },
+     {
+      "q": "Why was Mrs. Oduya's list so valuable?",
+      "choices": [
+       "It showed who would need special help.",
+       "It proved that the council had ignored her.",
+       "It listed the houses which were for sale."
+      ],
+      "answer": "It showed who would need special help.",
+      "why": "من يعيش وحده ومن لا يستطيع صعود الدرج."
+     },
+     {
+      "q": "What had Blakeney realized?",
+      "choices": [
+       "His building plan would have ruined him.",
+       "His ovens were too old to be saved.",
+       "His bread was better than he'd thought."
+      ],
+      "answer": "His building plan would have ruined him.",
+      "why": "أجرى الحساب على ظهر القائمة."
+     }
+    ],
+    "words": [
+     {
+      "en": "no cause for alarm",
+      "ar": "لا داعي للذعر"
+     },
+     {
+      "en": "unusually",
+      "ar": "على غير العادة"
+     },
+     {
+      "en": "emergency",
+      "ar": "حالة طوارئ"
+     },
+     {
+      "en": "require",
+      "ar": "يستلزم"
+     },
+     {
+      "en": "tricked",
+      "ar": "خُدع"
+     }
+    ]
+   },
+   {
+    "title": "The Fortieth Day",
+    "titleAr": "اليوم الأربعون",
+    "lines": [
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "There were three names on the ballot paper, and none of them was Finch. People had written it in anyway.",
+      "ar": "كان على ورقة الاقتراع ثلاثة أسماء ليس بينها فينش. لكن الناس كتبوه على أي حال."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Eight hundred and twelve. It's more than all the others put together. It's also, I'm sorry to say, completely invalid.",
+      "ar": "ثمانمئة واثنا عشر. أكثر من الآخرين مجتمعين. وهي أيضًا، ويؤسفني أن أقول ذلك، باطلة تمامًا."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "That's a relief.",
+      "ar": "هذا يريحني."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Is it? You could ask for a second vote. There isn't a court in the country that would dare to refuse you.",
+      "ar": "حقًا؟ يمكنك أن تطلب تصويتًا ثانيًا. لا توجد محكمة في البلاد تجرؤ على أن ترفض."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He was unscrewing something. It took her a moment to see that it was the brass plate on his own door.",
+      "ar": "كان يفك شيئًا. واحتاجت إلى لحظة لترى أنه اللوحة النحاسية على بابه هو."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Do you know why it went well, Miss Stroud? Because I'd a date to be gone by. If I'd had four years, I'd have started worrying about the next four.",
+      "ar": "هل تعرفين لماذا سارت الأمور على خير يا آنسة ستراود؟ لأنه كان هناك تاريخ أرحل فيه. لو كانت أمامي أربع سنوات لبدأت أقلق على الأربع التي بعدها."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Then it's back to \"noted,\" I suppose.",
+      "ar": "إذن نعود إلى «اطلعت» على ما أظن."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "I don't see why. The new woman seems decent. She'll be on her own in there on her first morning, and she won't know which window sticks.",
+      "ar": "لا أرى لماذا. تبدو الرئيسة الجديدة طيبة. ستكون وحدها هناك في صباحها الأول، ولن تعرف أي نافذة تعلق."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "He put the folder in her hands. It was very much thinner than it had been, and on the front, under the old word, there was a new one, in pencil, correctly spelled.",
+      "ar": "وضع الملف بين يديها. كان أنحف بكثير مما كان، وعلى واجهته تحت الكلمة القديمة كلمة جديدة بقلم رصاص، مكتوبة بإملاء صحيح."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "\"Approved, or tell them why not.\"",
+      "ar": "«موافق، أو أخبروهم لماذا لا»."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "You needn't be mayor to ask what happens then. You only have to be in the room. You've been in the room for thirty-one years.",
+      "ar": "لا يلزم أن تكوني رئيسة لتسألي ماذا يحدث بعدها. يكفي أن تكوني في الغرفة. وأنت في الغرفة منذ إحدى وثلاثين سنة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "She walked with him as far as the crossing. It was lunchtime, and there was a good deal of traffic, all of it waiting.",
+      "ar": "رافقته حتى المعبر. كان وقت الغداء، وحركة السير كثيفة، وكلها تنتظر."
+     },
+     {
+      "speaker": "Mrs. Oduya",
+      "voice": "us-female",
+      "text": "Who do we come to now, when something's broken?",
+      "ar": "إلى من نأتي الآن حين يتعطل شيء؟"
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "Well, now. What is it, and who made it? There's always a man.",
+      "ar": "حسنًا. ما هو، ومن صنعه؟ هناك دائمًا رجل."
+     },
+     {
+      "speaker": "Philippa",
+      "voice": "uk-female",
+      "text": "Or a woman.",
+      "ar": "أو امرأة."
+     },
+     {
+      "speaker": "Desmond",
+      "voice": "uk-male",
+      "text": "More often than not.",
+      "ar": "في أغلب الأحيان."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "On Thursday, the boiler at the primary school was lit at half past six, as usual. The children noticed nothing, except that Mr. Finch had a new hook on his wall, with a small brass plate hanging on it.",
+      "ar": "يوم الخميس أُشعلت غلاية المدرسة الابتدائية في السادسة والنصف كالعادة. ولم يلاحظ الأطفال شيئًا، سوى أن للسيد فينش علّاقة جديدة على الجدار عليها لوحة نحاسية صغيرة."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "And at the hospital, at four o'clock, a narrow woman with a wide briefcase sat down beside a bed, took out a book, and cleared her throat.",
+      "ar": "وفي المستشفى، في الرابعة، جلست امرأة نحيلة بحقيبة عريضة بجانب سرير، وأخرجت كتابًا، وتنحنحت."
+     },
+     {
+      "speaker": "Narrator",
+      "voice": "narrator",
+      "text": "It was the third attempt. It had been approved.",
+      "ar": "كانت المحاولة الثالثة. وقد ووفق عليها."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why doesn't Desmond want to stay in office?",
+      "choices": [
+       "Knowing he would leave kept him honest.",
+       "He is angry that his votes don't count.",
+       "He has found the work far too difficult."
+      ],
+      "answer": "Knowing he would leave kept him honest.",
+      "why": "لو كانت أمامه أربع سنوات لقلق على ما بعدها."
+     },
+     {
+      "q": "What does he try to pass on to Philippa?",
+      "choices": [
+       "the confidence to ask awkward questions",
+       "the ambition to become the next mayor",
+       "the skill to repair the windows herself"
+      ],
+      "answer": "the confidence to ask awkward questions",
+      "why": "يكفي أن تكون في الغرفة لتسأل."
+     },
+     {
+      "q": "What does the last scene show?",
+      "choices": [
+       "Philippa's old proposal has come true.",
+       "Desmond has fallen seriously ill.",
+       "The town has built a new hospital."
+      ],
+      "answer": "Philippa's old proposal has come true.",
+      "why": "ساعة القراءة، المحاولة الثالثة."
+     }
+    ],
+    "words": [
+     {
+      "en": "ballot paper",
+      "ar": "ورقة اقتراع"
+     },
+     {
+      "en": "invalid",
+      "ar": "باطل"
+     },
+     {
+      "en": "dare",
+      "ar": "يجرؤ"
+     },
+     {
+      "en": "brass",
+      "ar": "نحاس أصفر"
+     },
+     {
+      "en": "decent",
+      "ar": "طيب ومحترم"
+     }
+    ]
+   }
+  ]
+ },
+ "log": []
+}

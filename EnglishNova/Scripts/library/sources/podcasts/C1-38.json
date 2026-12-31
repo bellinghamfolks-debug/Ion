@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Eulogy for a Difficult Man",
+  "titleAr": "رثاء رجل صعب",
+  "lines": [
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I've been asked to say a few words about my uncle Edgar, and I've been asked by several people to keep them kind.",
+    "ar": "طُلب مني أن أقول بضع كلمات عن عمي إدغار، وطلب مني عدة أشخاص أن تكون لطيفة."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "Edgar didn't care for kindness. He considered it a form of poor preparation.",
+    "ar": "لم يكن إدغار يحب اللطف. كان يعده نوعًا من سوء التحضير."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "He corrected the menu in every restaurant he ever ate in, in ink, and left it for the owner.",
+    "ar": "صحح قائمة الطعام في كل مطعم أكل فيه، بالحبر، وتركها لصاحبه."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "He once returned a birthday card to me with the commas marked. I was nine.",
+    "ar": "أعاد إليّ مرة بطاقة عيد ميلاد وقد علّم فواصلها. كنت في التاسعة."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I could go on in this way, and I see from your faces that you could as well.",
+    "ar": "أستطيع أن أستمر هكذا، وأرى في وجوهكم أنكم تستطيعون ذلك أيضًا."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "So let me tell you instead about a drawer.",
+    "ar": "فدعوني أحدثكم بدلًا من ذلك عن دُرج."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "When we cleared his flat, we found one that was locked. My cousin hoped for money, and I rather feared letters.",
+    "ar": "حين أفرغنا شقته وجدنا درجًا مقفلًا. كان ابن عمي يأمل أن يجد مالًا، وكنت أنا أخشى أن نجد رسائل."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "It was full of receipts. Forty years of them, in order, from the electricity company.",
+    "ar": "كان مليئًا بالإيصالات. أربعون سنة منها، مرتبة، من شركة الكهرباء."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "They weren't his. They were for a Mrs. Pym on the ground floor, whom he'd quarreled with in 1981, and to whom he had never spoken since.",
+    "ar": "لم تكن له. كانت لسيدة اسمها بيم في الطابق الأرضي، تشاجر معها عام 1981 ولم يكلمها منذ ذلك الحين."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "She had no idea. She told me this morning that she'd always thought the company had simply forgotten her.",
+    "ar": "لم تكن تعلم. أخبرتني هذا الصباح أنها ظنت دائمًا أن الشركة نسيتها ببساطة."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I don't offer this as proof that he was secretly gentle. He wasn't. He'd have been appalled to be found out.",
+    "ar": "لا أقدم هذا دليلًا على أنه كان رقيقًا في السر. لم يكن كذلك. وكان سيرتاع لو انكشف أمره."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I offer it because we do people an injustice when we tidy them up.",
+    "ar": "أقدمه لأننا نظلم الناس حين نرتّبهم."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "He was rude, exact and exhausting, and an old woman was warm for forty winters because of him. Both of those are Edgar.",
+    "ar": "كان فظًا ودقيقًا ومرهقًا، وبسببه دفئت امرأة عجوز أربعين شتاءً. وكلا الأمرين إدغار."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I had written a sentence about how much he will be missed. He'd have asked by whom, and he'd have wanted a list.",
+    "ar": "كنت قد كتبت جملة عن مدى افتقادنا له. كان سيسأل: من الذي سيفتقده؟ وكان سيريد قائمة."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "Mrs. Pym, you're at the top. I appear to be second, which has come as a surprise.",
+    "ar": "سيدة بيم، أنت في أولها. ويبدو أنني الثانية، وقد فاجأني ذلك."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "The order of service, by the way, contains two spelling mistakes. I noticed them on Tuesday, and I've left them in.",
+    "ar": "وبالمناسبة، في برنامج المراسم خطآن إملائيان. لاحظتهما يوم الثلاثاء وتركتهما."
+   },
+   {
+    "speaker": "Judith",
+    "voice": "uk-female",
+    "text": "I wanted to be sure that he was really gone.",
+    "ar": "أردت أن أتأكد من أنه رحل حقًا."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did the locked drawer reveal?",
+    "choices": [
+     "He had secretly paid a neighbor's bills.",
+     "He had never paid his own electricity.",
+     "He had written to Mrs. Pym for years."
+    ],
+    "answer": "He had secretly paid a neighbor's bills.",
+    "why": "إيصالات كهرباء جارته أربعين سنة."
+   },
+   {
+    "q": "What does Judith refuse to do?",
+    "choices": [
+     "pretend that he was a different person",
+     "admit that he had hurt people",
+     "tell the guests about his worst habits"
+    ],
+    "answer": "pretend that he was a different person",
+    "why": "نظلم الناس حين نرتبهم."
+   },
+   {
+    "q": "What is the point of the spelling mistakes?",
+    "choices": [
+     "If he were alive, he would have objected.",
+     "They were part of a private joke with Mrs. Pym.",
+     "They proved that she had been too busy."
+    ],
+    "answer": "If he were alive, he would have objected.",
+    "why": "تركتها لتتأكد من رحيله."
+   }
+  ],
+  "words": [
+   {
+    "en": "didn't care for",
+    "ar": "لم يكن يحب"
+   },
+   {
+    "en": "appalled",
+    "ar": "مرتاع"
+   },
+   {
+    "en": "injustice",
+    "ar": "ظلم"
+   },
+   {
+    "en": "exhausting",
+    "ar": "مرهق"
+   },
+   {
+    "en": "receipts",
+    "ar": "إيصالات"
+   }
+  ]
+ },
+ "log": []
+}

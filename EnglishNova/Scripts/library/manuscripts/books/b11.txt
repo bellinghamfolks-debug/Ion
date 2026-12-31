@@ -1,0 +1,173 @@
+!The Summer the Water Went|صيف انحسار الماء|في سنة الجفاف ينخفض ماء السد فتظهر القرية التي غرقت قبل خمسين عامًا. يعود ثلاثة إخوة إلى باب بيتهم، ومعهم سؤال لم يجرؤ أحد على طرحه على أبيهم.
+@b11-1|The Steeple|برج الكنيسة
+=Nell:ukf, Conrad:ukm, Iris:usf
+Nell: It was my brother who rang, which was in itself alarming, because Conrad regards the telephone as a device for reporting deaths. | كان أخي هو من اتصل، وهذا في حد ذاته مقلق، لأن كونراد يعد الهاتف جهازًا للإبلاغ عن الوفيات.
+Conrad: The steeple's out. | لقد ظهر البرج.
+Nell: I asked him to repeat it, although I had understood perfectly well. | طلبت منه أن يعيدها، مع أنني فهمت تمامًا.
+Conrad: Two meters of it. It's on the news. They're saying that we'll have the whole street by August if it doesn't rain. | متران منه. الخبر في الأخبار. يقولون إن الشارع كله سيظهر بحلول أغسطس إن لم تمطر.
+Nell: I should explain that I was born at the bottom of a lake. | ينبغي أن أوضح أنني ولدت في قاع بحيرة.
+Nell: It wasn't a lake at the time. It was a village called Harrow Down, with forty houses, a school and a bad-tempered goose. When I was seven, they closed the dam, and the river came up the high street at about the pace of a man looking for his keys. | لم تكن بحيرة حينها. كانت قرية اسمها هارو داون، فيها أربعون بيتًا ومدرسة وإوزة سيئة الطباع. حين كنت في السابعة أغلقوا السد، وصعد النهر الشارع الرئيسي بسرعة رجل يبحث عن مفاتيحه.
+Nell: We were given new houses on the hill, with electric light and proper drains. People came from the ministry to photograph us being grateful. | أُعطينا بيوتًا جديدة على التل، بضوء كهربائي ومجارٍ سليمة. وجاء أناس من الوزارة ليصورونا ونحن ممتنون.
+Nell: My mother never once looked out of the window on that side. She put a wardrobe in front of it. | لم تنظر أمي مرة واحدة من النافذة في تلك الجهة. وضعت خزانة أمامها.
+Nell: And now, after three winters without rain, the thing that we didn't talk about was coming up to have a look at us. | والآن، بعد ثلاثة شتاءات بلا مطر، كان الشيء الذي لا نتكلم عنه يصعد ليلقي علينا نظرة.
+Conrad: I've told Iris. She's flying in on Friday. | أخبرت آيريس. ستصل بالطائرة يوم الجمعة.
+Nell: Iris hasn't been home for eleven years! | لم تعد آيريس إلى البيت منذ إحدى عشرة سنة!
+Conrad: She said that she wouldn't miss it for the world. Then she said something about Father, and I told her that it was a bad line. | قالت إنها لن تفوّته مهما كان. ثم قالت شيئًا عن أبي، فقلت لها إن الخط سيئ.
+Nell: Was it a bad line? | هل كان الخط سيئًا؟
+Conrad: It was perfectly clear. | كان واضحًا تمامًا.
+Nell: I drove up that same evening. The water was the color of tea, and out in the middle stood a small black point, like a pencil that somebody has pushed up through a tablecloth. | قدت السيارة إلى هناك في المساء نفسه. كان الماء بلون الشاي، وفي وسطه نقطة سوداء صغيرة كقلم دفعه أحدهم من تحت مفرش.
+Nell: There was a man sitting on the wall, eating a sandwich, and he nodded at it as if it were an acquaintance. He told me that they were selling ice cream at the weekend. | كان رجل جالسًا على الجدار يأكل شطيرة، فأومأ إليها كأنها من معارفه. وقال لي إنهم سيبيعون المثلجات في عطلة نهاية الأسبوع.
+Nell: I found that I was counting along from the steeple, left to right. School. Forge. The Bells. And then a gap, where nothing was showing yet, and I knew to the centimeter what was underneath. | وجدتني أعد من البرج من اليسار إلى اليمين. المدرسة. ورشة الحدادة. بيت آل بيل. ثم فراغ لم يظهر فيه شيء بعد، وكنت أعرف بالسنتيمتر ما الذي تحته.
+?What has caused the village to reappear?|a drought lasting several years|the deliberate opening of the dam|repair work ordered by the ministry|ثلاثة شتاءات بلا مطر.
+?What does the wardrobe show about the mother?|She couldn't bear to see the lake.|She was afraid of burglars.|She thought the new house was ugly.|وضعته أمام النافذة المطلة على الماء.
+?What is suggested by "It was perfectly clear"?|Conrad had avoided a painful subject.|Conrad's telephone had been repaired.|Conrad hadn't recognized his sister.|تهرّب من الحديث عن الأب بحجة الخط.
++steeple|برج الكنيسة
++alarming|مقلق
++drains|مجارٍ
++wardrobe|خزانة ملابس
++acquaintance|معرفة
+@b11-2|Ice Cream at the Funeral|مثلجات في الجنازة
+=Nell:ukf, Conrad:ukm, Iris:usf, Vendor:usm
+Nell: By July, there was a car park. | بحلول يوليو صار هناك موقف سيارات.
+Nell: The roofs had gone long ago, so what rose out of the water was a village drawn in outline: walls to the height of a man's waist, doorsteps, the stone rim of the well. | كانت السقوف قد زالت منذ زمن، فما خرج من الماء كان قرية مرسومة بالخطوط: جدران بارتفاع خصر رجل، وعتبات، وحافة البئر الحجرية.
+Nell: Visitors walked up and down the high street taking pictures of each other in what had been the butcher's. | كان الزوار يمشون في الشارع الرئيسي ذهابًا وإيابًا، ويصور بعضهم بعضًا في ما كان دكان الجزار.
+Iris: It's like a funeral with an ice-cream van. | كأنها جنازة فيها عربة مثلجات.
+Nell: My sister had arrived with one small bag and a great deal of perfume. She's the eldest. She was fourteen when we left, which means that she lost a good deal more than I did. | وصلت أختي بحقيبة صغيرة واحدة وكثير من العطر. هي الكبرى. كانت في الرابعة عشرة حين رحلنا، وهذا يعني أنها فقدت أكثر مني كثيرًا.
+Vendor: Vanilla or strawberry, ladies? Are you from round here? | فانيليا أم فراولة يا سيدات؟ هل أنتما من هذه الناحية؟
+Iris: You're standing in my piano lesson. | أنت واقف في درس البيانو الخاص بي.
+Vendor: I beg your pardon? | عفوًا؟
+Iris: Miss Tarrant's front room. The piano was just where you've put the cones. | غرفة الآنسة تارانت الأمامية. كان البيانو حيث وضعت أقماع المثلجات تمامًا.
+Nell: To his credit, he moved the van. It took him twenty minutes, and he wouldn't let us pay for the strawberry. | يُحسب له أنه حرّك العربة. احتاج إلى عشرين دقيقة، ولم يدعنا ندفع ثمن مثلجات الفراولة.
+Conrad: Ours will be the week after next, if it keeps falling at this rate. | سيظهر بيتنا بعد أسبوعين إن استمر الماء في الانخفاض بهذا المعدل.
+Nell: Conrad had made a chart. He had been measuring the level every evening with a stick, as he would have measured a patient's temperature. | كان كونراد قد أعد جدولًا. وكان يقيس المستوى كل مساء بعصا كما يقيس حرارة مريض.
+Iris: And will he come down and see it? | وهل سينزل هو ليراه؟
+Conrad: He's eighty-eight, Iris. He doesn't care to be driven. | إنه في الثامنة والثمانين يا آيريس. ولا يحب أن يقود به أحد.
+Iris: He doesn't care to be asked, you mean. | تقصد أنه لا يحب أن يُسأل.
+Nell: Nobody answered her. A child had found the goose's trough, and was sailing a paper cup in it. | لم يجبها أحد. كان طفل قد وجد حوض الإوزة وراح يبحر فيه بكأس ورقية.
+Iris: Everybody on that hill had fifty years to say it, and they've all just been terribly polite. Someone in this village signed first. And after he'd signed, the others had no choice. | كان أمام كل من على ذلك التل خمسون سنة ليقولها، لكنهم جميعًا كانوا مهذبين جدًا. هناك من وقّع أولًا في هذه القرية. وبعد أن وقّع لم يبقَ للآخرين خيار.
+Nell: I remember that my ice cream had begun to run down my wrist, and that I didn't do anything about it. | أذكر أن المثلجات بدأت تسيل على معصمي وأنني لم أفعل شيئًا حيال ذلك.
+Conrad: There's no evidence for that whatsoever. | لا دليل على ذلك إطلاقًا.
+Iris: No. There's only the fact that we were given the house with the garden. | لا. ليس هناك سوى أننا أُعطينا البيت ذا الحديقة.
+?What does Iris find offensive?|People treat a place of loss as an attraction.|The ice cream costs more than it should.|The visitors have damaged the walls.|جنازة فيها عربة مثلجات.
+?How does the vendor respond to Iris?|with quiet respect|with a rude joke|with a demand for money|حرّك العربة ولم يقبل الثمن.
+?What does Iris suspect?|Their father was the first to accept the dam.|Conrad has always hidden an important letter.|Miss Tarrant was forced to leave alone.|هناك من وقّع أولًا، ونحن أُعطينا البيت ذا الحديقة.
++in outline|بالخطوط العامة
++rim|حافة
++rate|معدل
++trough|حوض
++evidence|دليل
+@b11-3|The House With the Garden|البيت ذو الحديقة
+=Nell:ukf, Father:ukm, Iris:usf
+Nell: My father was shelling peas when we came in, and he went on shelling them. | كان أبي يقشر البازلاء حين دخلنا، وواصل تقشيرها.
+Father: You'll have been down there, then. | كنتم هناك إذن.
+Iris: We have. You can see the step. | نعم. يمكنك أن ترى العتبة.
+Father: Is it cracked? | هل هي مشروخة؟
+Nell: It was such a strange thing to ask that we both looked at him. | كان سؤالًا غريبًا إلى حد أننا نظرنا إليه معًا.
+Father: Your mother dropped an iron pan on it the day that Conrad was born. I always meant to see to it. | أسقطت أمكم عليها مقلاة حديدية يوم ولد كونراد. وكنت أنوي دائمًا أن أصلحها.
+Iris: Father, who signed first? | أبي، من وقّع أولًا؟
+Nell: She said it just like that, with her coat still on. Eleven years and an ocean, and she couldn't wait until the kettle had boiled. | قالتها هكذا، ومعطفها ما زال عليها. إحدى عشرة سنة ومحيط، ولم تستطع أن تنتظر حتى تغلي الغلاية.
+Nell: A pea rolled across the table. He stopped it with one finger, and considered it. | تدحرجت حبة بازلاء على الطاولة. أوقفها بإصبع واحد وتأملها.
+Father: What have they been saying? | ماذا يقولون؟
+Iris: Nothing. That's what I've come about. | لا شيء. وهذا ما جئت من أجله.
+Father: Then it seems to me that you have your answer, and you've had it for some time. | إذن يبدو لي أن جوابك عندك، وأنه عندك منذ مدة.
+Nell: He tipped the empty pods into the bucket and carried the bowl to the sink. His back was very straight. I remember thinking that he had been holding it like that for fifty years, and that it must hurt. | أفرغ القشور في الدلو وحمل الوعاء إلى المغسلة. كان ظهره مستقيمًا جدًا. وأذكر أنني فكرت أنه يحمله هكذا منذ خمسين سنة، ولا بد أن ذلك يؤلمه.
+Iris: Is that all that you're going to say? | هل هذا كل ما ستقوله؟
+Father: Your sister will show you where the towels are. | ستريك أختك مكان المناشف.
+Nell: Iris went out by the back door, and we heard the gate. She has always been able to make a gate speak for her. | خرجت آيريس من الباب الخلفي وسمعنا البوابة. كانت دائمًا قادرة على أن تجعل البوابة تتكلم عنها.
+Nell: "You might have denied it," I told him. "I'd have believed you." | قلت له: «كان بإمكانك أن تنكر. وكنت سأصدقك».
+Father: I know that you would, Nell. That's why I never told you. You'd have had to choose between two things to believe, and you were only seven. | أعرف ذلك يا نيل. ولهذا لم أخبرك قط. كنت ستضطرين إلى الاختيار بين أمرين تصدقينهما، ولم تكوني إلا في السابعة.
+Nell: I'm fifty-seven. | أنا في السابعة والخمسين.
+Father: Are you? Good heavens. | حقًا؟ يا إلهي.
+Nell: Then he dried his hands, one finger at a time, and asked me whether the pear tree had left a stump. | ثم جفف يديه إصبعًا إصبعًا، وسألني هل بقي من شجرة الكمثرى جذع.
+?How does the father respond to the accusation?|He neither admits nor denies it.|He denies it with great anger.|He blames his neighbors for it.|«جوابك عندك منذ مدة».
+?What does Nell notice about his back?|It seems to carry an old burden.|It was injured while building the dam.|It has bent with age and hard work.|مستقيم كأنه يحمله منذ خمسين سنة.
+?Why had he never told Nell?|He didn't want to force a choice on a child.|He thought that she would repeat it in school.|He believed that she already knew.|كانت ستختار بين أمرين وهي في السابعة.
++shelling|يقشر البازلاء
++considered|تأمل
++tipped|أفرغ بالإمالة
++denied|أنكر
++stump|جذع مقطوع
+@b11-4|Minutes of the Meeting|محضر الاجتماع
+=Nell:ukf, Archivist:usm, Conrad:ukm
+Nell: Conrad has never believed in anything that wasn't written down, so he took me to the county archive. | لم يؤمن كونراد قط بشيء غير مكتوب، فأخذني إلى أرشيف المقاطعة.
+Archivist: Harrow Down. You're the fourth this week. It's in demand now that it's dry. | هارو داون. أنتما رابع من يأتي هذا الأسبوع. صار مطلوبًا الآن بعد أن جف.
+Nell: He brought us a gray box, and left us alone with it, which I thought was delicate of him. | أحضر لنا صندوقًا رماديًا وتركنا وحدنا معه، ورأيت في ذلك لباقة منه.
+Conrad: "Public meeting, the ninth of October. Present: thirty-eight householders." Here. "Mr. T. Ashby addressed the meeting." | «اجتماع عام، التاسع من أكتوبر. الحاضرون: ثمانية وثلاثون رب أسرة». هنا. «خاطب السيد ت. أشبي الاجتماع».
+Nell: That's Father. | هذا أبي.
+Conrad: "Mr. Ashby stated that he had walked to the ministry and back, and had been shown the plans. The valley would be flooded whether or not the village agreed." | «ذكر السيد أشبي أنه ذهب ماشيًا إلى الوزارة وعاد، وأنهم أروه المخططات. سيُغمر الوادي سواء وافقت القرية أم لم توافق».
+Nell: Walked? It was sixty kilometers. | ماشيًا؟ إنها ستون كيلومترًا.
+Conrad: "The offer of new houses would be withdrawn from any village that resisted. He had asked for this in writing, and had been laughed at." | «سيُسحب عرض البيوت الجديدة من أي قرية تقاوم. وقد طلب ذلك كتابة فضحكوا منه».
+Nell: I noticed that my brother was reading in the voice he uses for bad results. | لاحظت أن أخي يقرأ بالصوت الذي يستعمله للنتائج السيئة.
+Conrad: "Mr. Bell called him a coward. Mr. Ashby said that this might be so, but that Mr. Bell had five children, and it would be winter in eight weeks." | «وصفه السيد بيل بالجبان. فقال السيد أشبي إن هذا قد يكون صحيحًا، لكن للسيد بيل خمسة أطفال، والشتاء بعد ثمانية أسابيع».
+Nell: And did they vote? | وهل صوّتوا؟
+Conrad: No. They couldn't bring themselves to. Listen. "It was agreed that nobody wished to be the first to sign. Mr. Ashby then said that, in that case, somebody had better be hated, and that he would prefer it to be done quickly." | لا. لم يستطيعوا. اسمعي. «اتُّفق على أن أحدًا لا يرغب في أن يكون أول من يوقّع. فقال السيد أشبي إنه في هذه الحالة يحسن أن يُكره أحدهم، وإنه يفضل أن يتم ذلك بسرعة».
+Nell: There was a drawing of a goose in the margin. Whoever was taking the minutes had needed to look at something else for a while. | كان في الهامش رسم إوزة. لقد احتاج كاتب المحضر إلى أن ينظر إلى شيء آخر لبعض الوقت.
+Conrad: Thirty-eight people heard him say that, Nell. They knew. Every one of them knew why he'd done it. | سمعه ثمانية وثلاثون شخصًا يقول ذلك يا نيل. كانوا يعرفون. كل واحد منهم كان يعرف لماذا فعلها.
+Nell: And let us grow up without a word. | وتركونا نكبر دون كلمة.
+Conrad: What would they have said? "Your father took the blame because we asked him to, and it has been a great convenience"? | ماذا كانوا سيقولون؟ «تحمّل أبوكم اللوم لأننا طلبنا منه ذلك، وكان في هذا راحة كبيرة لنا»؟
+Nell: The archivist asked if we'd like a copy. Conrad, who photographs his own parking tickets, said that he didn't think he'd need one. | سألنا أمين الأرشيف هل نريد نسخة. فقال كونراد، الذي يصور حتى مخالفات وقوفه، إنه لا يظن أنه سيحتاج إليها.
+Nell: In the car, he sat for a long time without starting the engine. | وفي السيارة جلس طويلًا دون أن يشغل المحرك.
+?What had the ministry made clear?|The village would be flooded in any case.|The village could refuse if it wished.|The village would be moved after a vote.|سواء وافقت القرية أم لا.
+?Why did Ashby sign first?|so that others wouldn't have to bear the shame|because the ministry had promised him a bigger house|because he wanted to defeat Mr. Bell|«يحسن أن يُكره أحدهم».
+?What shocks Conrad most?|The neighbors had always known the truth.|The meeting had never been recorded.|His father had walked sixty kilometers.|ثمانية وثلاثون شخصًا سمعوه وسكتوا.
++in demand|مطلوب
++withdrawn|مسحوب
++resisted|قاوم
++coward|جبان
++convenience|راحة ومنفعة
+@b11-5|The Step|العتبة
+=Nell:ukf, Father:ukm, Iris:usf, Mrs. Bell:ukf
+Nell: Our house came out on the eleventh of August, a little before breakfast. | ظهر بيتنا في الحادي عشر من أغسطس قبل الفطور بقليل.
+Nell: There was less of it than of the others. The river had always run faster on that side. Four low walls, a hearth, and the doorstep. | بقي منه أقل مما بقي من غيره. كان النهر دائمًا أسرع في تلك الجهة. أربعة جدران منخفضة وموقد وعتبة الباب.
+Iris: It's so small. I've been homesick for a mansion. | إنه صغير جدًا. كنت أحن إلى قصر.
+Nell: And then I heard an engine, and turned round, and there was Conrad's car coming down the old road over the dried mud, at a walking pace, with Father sitting bolt upright beside him in his funeral suit. | ثم سمعت محركًا فالتفت، فإذا بسيارة كونراد نازلة على الطريق القديم فوق الطين الجاف بسرعة المشي، وأبي جالس بجانبه منتصبًا ببدلة الجنازات.
+Nell: He wouldn't take an arm. He walked up what had been the path, stopped in front of the step, and wiped his feet. | لم يقبل أن يتكئ على ذراع. مشى على ما كان الممر، ووقف أمام العتبة، ومسح قدميه.
+Father: Cracked. I told you. | مشروخة. قلت لكم.
+Iris: Conrad telephoned me last night. He read me the minutes. | اتصل بي كونراد ليلة أمس. وقرأ لي المحضر.
+Father: He'd no business to. | لم يكن ذلك من شأنه.
+Iris: Why didn't you say? I've called you things, in my head, in two countries. You let me. | لماذا لم تقل؟ لقد وصفتك في رأسي بأوصاف في بلدين. وتركتني أفعل.
+Father: It wouldn't have been any use if I'd gone about explaining it. The whole point of a person to blame is that he keeps still. | ما كان لينفع شيء لو أنني رحت أشرحه. قيمة من يُلام كلها في أن يثبت مكانه.
+Nell: People had begun to gather. Not the visitors, who had the decency to stay by the well, but the others, from the hill. The young ones had brought chairs for the old ones. | بدأ الناس يتجمعون. لا الزوار، فقد كان عندهم من الذوق ما أبقاهم عند البئر، بل الآخرون من التل. وأحضر الشباب كراسي للكبار.
+Nell: Old Mrs. Bell came right up to the wall. She must have been ninety. She looked at the place where our front door had been, and she knocked on the air. | تقدمت السيدة بيل العجوز حتى الجدار. لا بد أنها في التسعين. نظرت إلى المكان الذي كان فيه باب بيتنا وطرقت الهواء.
+Mrs. Bell: Thomas Ashby. My husband called you a coward. | توماس أشبي. لقد وصفك زوجي بالجبان.
+Father: He did, Annie. I remember the evening. | نعم يا آني. أذكر تلك الأمسية.
+Mrs. Bell: He cried when we got home, and he made me swear never to tell you. I've kept that promise for fifty years, and he's been dead for thirty of them, and I'm sick of it. | بكى حين عدنا إلى البيت، وجعلني أقسم ألا أخبرك أبدًا. حفظت ذلك الوعد خمسين سنة، وهو ميت منذ ثلاثين منها، وقد سئمته.
+Nell: My father opened his mouth, and for once there was no remark about a pan or a pear tree. | فتح أبي فمه، ولأول مرة لم تكن هناك ملاحظة عن مقلاة أو شجرة كمثرى.
+Father: You'd better come in. There's nowhere to sit. | الأفضل أن تدخلي. لا يوجد مكان للجلوس.
+Mrs. Bell: I've brought my own chair. | أحضرت كرسيي معي.
+?What does Iris mean by "homesick for a mansion"?|Memory had made the house much grander.|Her house abroad is larger than this one.|She regrets that the walls have collapsed.|البيت أصغر بكثير مما في ذاكرتها.
+?According to the father, why did he keep silent?|His silence was what made the blame useful.|He was ordered to keep silent by the ministry.|He had forgotten what was said that evening.|قيمة من يُلام أن يثبت مكانه.
+?What had Mr. Bell really felt?|shame at how he had spoken|pride in having resisted|relief at leaving the valley|بكى حين عاد إلى البيت.
++hearth|موقد
++homesick|يحن إلى الوطن
++bolt upright|منتصب تمامًا
++decency|لياقة
++swear|يقسم
+@b11-6|Rain|المطر
+=Nell:ukf, Father:ukm, Conrad:ukm, Iris:usf
+Nell: It broke on the second of September, at night. I woke up because the roof was talking. | انكسر الجفاف في الثاني من سبتمبر ليلًا. استيقظت لأن السقف كان يتكلم.
+Nell: You'd suppose that we would have been sorry. The farmers had been praying for it since spring, and there were children on the hill who had never properly jumped in a puddle. | قد تظنون أننا حزنّا. لكن المزارعين كانوا يدعون به منذ الربيع، وفي التل أطفال لم يقفزوا قط في بركة ماء كما ينبغي.
+Nell: Conrad put away his stick. He'd drawn a line under the last figure on his chart, and beside it, in his terrible handwriting, "Discharged." | خبأ كونراد عصاه. كان قد رسم خطًا تحت آخر رقم في جدوله، وكتب بجانبه بخطه الرهيب: «خرج المريض».
+Conrad: It'll be over the step by Tuesday. | سيغطي الماء العتبة بحلول الثلاثاء.
+Nell: Iris had changed her flight twice. She'd stopped wearing perfume at some point, and she'd learned to shell peas without looking. | كانت آيريس قد غيرت موعد رحلتها مرتين. وكفت في وقت ما عن وضع العطر، وتعلمت أن تقشر البازلاء دون أن تنظر.
+Iris: He wants to go down once more. He won't say why. He's got something wrapped in newspaper. | يريد أن ينزل مرة أخيرة. ولا يقول لماذا. ومعه شيء ملفوف بورق الجرائد.
+Nell: It was a trowel, and a tin of cement. | كان مسطرينًا وعلبة إسمنت.
+Nell: So there we were, three people drawing their pensions, or near enough, holding umbrellas over an old man on his knees in the mud, while he mended a doorstep that would be under water by the end of the week. | وهكذا كنا هناك، ثلاثة أشخاص في سن التقاعد أو يكادون، نمسك المظلات فوق رجل عجوز جاثٍ في الطين، وهو يصلح عتبة ستكون تحت الماء قبل نهاية الأسبوع.
+Conrad: It won't have time to set, Father. | لن يجد وقتًا ليجف يا أبي.
+Father: It sets under water. That's the beauty of it. Didn't they teach you anything? | إنه يتصلب تحت الماء. وهذا أجمل ما فيه. ألم يعلموكم شيئًا؟
+Nell: He smoothed it with his thumb. Then he looked at it for a while, with his head on one side, and scratched something into the corner with a nail. | سوّاه بإبهامه. ثم نظر إليه مدة ورأسه مائل، وخدش شيئًا في الزاوية بمسمار.
+Iris: What does it say? | ماذا كُتب؟
+Father: It says that I've seen to it. | كُتب أنني أصلحتها.
+Nell: We stood on the hill on Tuesday and watched the street go, house by house, no faster than the first time. The steeple held out until October. | وقفنا على التل يوم الثلاثاء وشاهدنا الشارع يختفي بيتًا بيتًا، ليس أسرع من المرة الأولى. وصمد البرج حتى أكتوبر.
+Nell: My father lived for two more winters. After he died, I went up to the house to see about the furniture, and I found that the wardrobe had been moved. | عاش أبي شتاءين آخرين. وبعد وفاته صعدت إلى البيت لأرتب أمر الأثاث، فوجدت أن الخزانة نُقلت من مكانها.
+Nell: He must have done it by himself, a few centimeters at a time. There were marks all along the floor. And in front of the window, where it had stood for half a century, he'd put a chair. | لا بد أنه فعل ذلك وحده، بضعة سنتيمترات في كل مرة. كانت الآثار على طول الأرضية. وأمام النافذة، حيث وقفت نصف قرن، وضع كرسيًا.
+Nell: I sat down in it. It's a fine view. There's nothing there, of course, only water, with the light going over it. | جلست عليه. المنظر جميل. لا شيء هناك طبعًا سوى الماء والضوء يمر فوقه.
+Nell: But I count along from the left, and I know exactly which part of nothing is ours. | لكنني أعد من اليسار، وأعرف بالضبط أي جزء من ذلك اللاشيء لنا.
+?Why does the father mend a step that will soon be flooded?|It settles something he had left unfinished.|He expects the water to go down again soon.|His children have asked him to repair it.|«كنت أنوي دائمًا أن أصلحها».
+?What does the moved wardrobe show?|He was finally able to face the lake.|He needed more room for his furniture.|He wanted to sell the house quickly.|وضع كرسيًا أمام النافذة المطلة على الماء.
+?What is the tone of the last line?|a quiet sense of belonging|a bitter sense of defeat|a sudden fear of the future|«أعرف أي جزء من ذلك اللاشيء لنا».
++puddle|بركة ماء صغيرة
++discharged|خرج من المستشفى
++cement|إسمنت
++smoothed|سوّى
++held out|صمد

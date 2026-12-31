@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "Anything to Declare?",
+  "titleAr": "هل من شيء تصرح به؟",
+  "lines": [
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Do you have anything to declare, sir?",
+    "ar": "هل عندك ما تصرح به يا سيدي؟"
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "Only my genius.",
+    "ar": "عبقريتي فقط."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Please step over here.",
+    "ar": "تفضل إلى هنا."
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "It was a joke. It's quite a famous one. Oscar Wilde is supposed to have said it.",
+    "ar": "كانت مزحة. وهي مشهورة جدًا. يُقال إن أوسكار وايلد قالها."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Is Mr. Wilde traveling with you?",
+    "ar": "هل السيد وايلد مسافر معك؟"
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "Not for some time.",
+    "ar": "ليس منذ مدة."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Did you pack this bag yourself?",
+    "ar": "هل حزمت هذه الحقيبة بنفسك؟"
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "No, my butler and a team of... Yes. Yes, I packed it myself.",
+    "ar": "لا، خادمي وفريق من... نعم. نعم، حزمتها بنفسي."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Sir, I ask about four hundred people a day the same six questions. I'm not permitted to find anything funny until they're all answered.",
+    "ar": "سيدي، أطرح الأسئلة الستة نفسها على نحو أربعمئة شخص يوميًا. ولا يُسمح لي أن أجد شيئًا مضحكًا قبل أن يُجاب عنها كلها."
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "That must be rather a strain.",
+    "ar": "لا بد أن ذلك مرهق."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "You have no idea. On Monday a man told me that his suitcase contained the crown jewels.",
+    "ar": "لا تستطيع أن تتخيل. قال لي رجل يوم الاثنين إن حقيبته تحتوي على جواهر التاج."
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "What did you do?",
+    "ar": "ماذا فعلت؟"
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "I opened it. That's the job. If I take one irony on trust, I have to take them all.",
+    "ar": "فتحتها. هذا هو العمل. إن وثقت بسخرية واحدة وجب عليّ أن أثق بها كلها."
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "I hadn't looked at it from that side of the desk. Where I come from, one makes a joke to show that one means no harm.",
+    "ar": "لم أنظر إلى الأمر من جهتك من المكتب. في بلدي يمزح المرء ليُظهر أنه لا ينوي شرًا."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "And on this side, one says exactly what one means, for the same reason. Do you have any fruit?",
+    "ar": "وعلى هذه الجهة يقول المرء ما يعنيه تمامًا، للسبب نفسه. هل معك فاكهة؟"
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "One apple. I declare it unreservedly.",
+    "ar": "تفاحة واحدة. أصرح بها دون تحفظ."
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "Thank you. That was the sixth question.",
+    "ar": "شكرًا. كان ذلك السؤال السادس."
+   },
+   {
+    "speaker": "Dominic",
+    "voice": "uk-male",
+    "text": "So you're free to laugh?",
+    "ar": "فأنت حر في أن تضحك؟"
+   },
+   {
+    "speaker": "Officer",
+    "voice": "us-male",
+    "text": "\"Not for some time.\" That was good. I nearly bit my tongue off. Welcome to the country, sir.",
+    "ar": "«ليس منذ مدة». كانت جيدة. كدت أعض لساني. أهلًا بك في البلاد يا سيدي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does the officer treat jokes literally?",
+    "choices": [
+     "He can't check some claims and ignore others.",
+     "He has never been told who Oscar Wilde was.",
+     "He dislikes visitors from that country."
+    ],
+    "answer": "He can't check some claims and ignore others.",
+    "why": "إن وثق بسخرية واحدة وثق بها كلها."
+   },
+   {
+    "q": "What do both men turn out to want?",
+    "choices": [
+     "to show that they are harmless",
+     "to finish before the next flight",
+     "to be treated as important people"
+    ],
+    "answer": "to show that they are harmless",
+    "why": "أحدهما بالمزاح والآخر بالصراحة، للسبب نفسه."
+   },
+   {
+    "q": "What does the ending show about the officer?",
+    "choices": [
+     "He had understood the humor all along.",
+     "He had been testing a new set of rules.",
+     "He had planned to let the apple through."
+    ],
+    "answer": "He had understood the humor all along.",
+    "why": "كاد يعض لسانه من الضحك."
+   }
+  ],
+  "words": [
+   {
+    "en": "declare",
+    "ar": "يصرح بـ"
+   },
+   {
+    "en": "permitted",
+    "ar": "مسموح له"
+   },
+   {
+    "en": "strain",
+    "ar": "إرهاق"
+   },
+   {
+    "en": "irony",
+    "ar": "سخرية مبطنة"
+   },
+   {
+    "en": "unreservedly",
+    "ar": "دون تحفظ"
+   }
+  ]
+ },
+ "log": []
+}

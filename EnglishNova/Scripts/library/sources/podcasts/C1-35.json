@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "title": "The Woman Who Taps Bridges",
+  "titleAr": "المرأة التي تنقر على الجسور",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "We're standing under a motorway, and Bridget is about to hit it with a hammer.",
+    "ar": "نقف تحت طريق سريع، وبريدجيت على وشك أن تضربه بمطرقة."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Gently. Listen to this. And now to this, one hand's width to the left.",
+    "ar": "برفق. اسمعي هذه. والآن هذه، على بعد عرض كف إلى اليسار."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "The second one was duller. It sounded almost hollow.",
+    "ar": "الثانية كانت أكثر خفوتًا. بدت جوفاء تقريبًا."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "It is hollow. Behind that patch the surface has come away from the steel, though you'd never see it. In a couple of winters, it would be lying on somebody's car.",
+    "ar": "هي جوفاء فعلًا. خلف تلك البقعة انفصل السطح عن الفولاذ مع أنك لن تريه أبدًا. وبعد شتاءين سيكون فوق سيارة أحدهم."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "Surely there's a machine that does this by now.",
+    "ar": "لا بد أن هناك آلة تفعل هذا الآن."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Several, and I use them. They're marvelous over large areas. But somebody has to decide where to point them.",
+    "ar": "هناك عدة آلات وأنا أستعملها. وهي رائعة في المساحات الكبيرة. لكن لا بد أن يقرر أحد إلى أين توجَّه."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "What tells you where to look?",
+    "ar": "ما الذي يدلك على المكان؟"
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Water. Concrete is patient about almost everything else. I look for the stain, and then I ask myself where the water was before it got there.",
+    "ar": "الماء. فالخرسانة صبورة على كل شيء آخر تقريبًا. أبحث عن البقعة، ثم أسأل نفسي أين كان الماء قبل أن يصل إليها."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "You talk about it like a detective.",
+    "ar": "تتكلمين عنه كمحققة."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Like a dentist, my husband says. I tap, I say \"hmm,\" and everybody gets nervous about the bill.",
+    "ar": "زوجي يقول كطبيبة أسنان. أنقر وأقول «همم»، فيقلق الجميع من الفاتورة."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "Does anybody ever thank you for a bridge that didn't fall down?",
+    "ar": "هل يشكرك أحد يومًا على جسر لم يسقط؟"
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Never, and quite right too. If I've done my job, nothing whatsoever has happened.",
+    "ar": "أبدًا، وهذا هو الصواب. إن أديت عملي فلم يحدث أي شيء على الإطلاق."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "That must be difficult to put in a budget.",
+    "ar": "لا بد أن إدراج ذلك في ميزانية صعب."
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "It's the hardest sentence in my profession. \"Please give us four million, and in return you will notice no difference.\"",
+    "ar": "إنها أصعب جملة في مهنتي. «نرجو أن تعطونا أربعة ملايين، وفي المقابل لن تلاحظوا أي فرق»."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "What do you say when they cut it?",
+    "ar": "ماذا تقولين حين يخفضونها؟"
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "I bring them down here and hand them the hammer. No one who has heard that sound for themselves has ever cut it since.",
+    "ar": "أحضرهم إلى هنا وأناولهم المطرقة. ولم يخفضها قط أحد سمع ذلك الصوت بنفسه."
+   },
+   {
+    "speaker": "Host",
+    "voice": "young-female",
+    "text": "May I?",
+    "ar": "هل تسمحين؟"
+   },
+   {
+    "speaker": "Bridget",
+    "voice": "us-female",
+    "text": "Be my guest. A little lower. There. You'll never drive over one of these in peace again.",
+    "ar": "تفضلي. أخفض قليلًا. هناك. لن تعبري أحد هذه الجسور مطمئنة بعد اليوم."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does a dull sound tell Bridget?",
+    "choices": [
+     "There is a hidden gap behind the surface.",
+     "The steel has been painted too often.",
+     "The concrete is thicker than it should be."
+    ],
+    "answer": "There is a hidden gap behind the surface.",
+    "why": "السطح انفصل عن الفولاذ من الداخل."
+   },
+   {
+    "q": "What is hard about defending her budget?",
+    "choices": [
+     "Success means that nothing visible happens.",
+     "Machines could do all of her work for less.",
+     "Drivers don't want to pay any more tax."
+    ],
+    "answer": "Success means that nothing visible happens.",
+    "why": "لن تلاحظوا أي فرق في المقابل."
+   },
+   {
+    "q": "Why does she hand officials the hammer?",
+    "choices": [
+     "Direct experience convinces them.",
+     "She is short of trained workers.",
+     "They refuse to read her reports."
+    ],
+    "answer": "Direct experience convinces them.",
+    "why": "من سمع الصوت بنفسه لم يخفض الميزانية."
+   }
+  ],
+  "words": [
+   {
+    "en": "hollow",
+    "ar": "أجوف"
+   },
+   {
+    "en": "stain",
+    "ar": "بقعة"
+   },
+   {
+    "en": "patient",
+    "ar": "صبور"
+   },
+   {
+    "en": "detective",
+    "ar": "محقق"
+   },
+   {
+    "en": "budget",
+    "ar": "ميزانية"
+   }
+  ]
+ },
+ "log": []
+}

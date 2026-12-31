@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "title": "Opening a negotiation",
+  "titleAr": "افتتاح التفاوض",
+  "lines": [
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "Shall we save ourselves an hour? Give me your figure, and I'll tell you whether we have a deal.",
+    "ar": "هل نوفر على أنفسنا ساعة؟ أعطيني رقمك وسأقول لك هل اتفقنا."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "I could, but it would be a guess, and you'd be right to throw it out. May I ask what's behind the tender first?",
+    "ar": "أستطيع، لكنه سيكون تخمينًا، وستكون محقًا إن رفضته. هل لي أن أسأل أولًا عما وراء المناقصة؟"
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "What's behind it is that our present caterer is expensive.",
+    "ar": "ما وراءها أن متعهد الطعام الحالي غالٍ."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Expensive compared with what you'd planned, or compared with what you get?",
+    "ar": "غالٍ مقارنة بما خططتم له، أم مقارنة بما تحصلون عليه؟"
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "Compared with what we throw away, to be frank. A third of it goes in the bin.",
+    "ar": "مقارنة بما نرميه، بصراحة. ثلثه يذهب إلى القمامة."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "That's a different problem from price. Who sees those bins, apart from you?",
+    "ar": "هذه مشكلة مختلفة عن السعر. من يرى تلك الحاويات غيرك؟"
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "The staff. They photograph them. It's becoming embarrassing.",
+    "ar": "الموظفون. إنهم يصورونها. صار الأمر محرجًا."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "So if I've understood, a lower price with the same waste wouldn't really solve anything for you.",
+    "ar": "إذن إن كنت قد فهمت، فسعر أقل مع الهدر نفسه لن يحل لك شيئًا حقًا."
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "I didn't say that. A lower price is always welcome.",
+    "ar": "لم أقل ذلك. السعر الأقل مرحب به دائمًا."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Naturally. I'm trying to work out what else is on the table besides price.",
+    "ar": "طبعًا. أحاول أن أعرف ما المطروح على الطاولة غير السعر."
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "Flexibility, I suppose. We never know until nine o'clock how many are coming in.",
+    "ar": "المرونة، على ما أظن. لا نعرف قبل التاسعة كم شخصًا سيحضر."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Suppose we charged you for the meals people actually ate, and carried the risk ourselves. What would that be worth?",
+    "ar": "لنفترض أننا حاسبناكم على الوجبات التي أُكلت فعلًا وتحملنا نحن المخاطرة. كم يساوي ذلك عندكم؟"
+   },
+   {
+    "speaker": "Viktor",
+    "voice": "uk-male",
+    "text": "I'd have to think. More than I was going to offer you when I walked in.",
+    "ar": "عليّ أن أفكر. أكثر مما كنت سأعرضه عليك حين دخلت."
+   },
+   {
+    "speaker": "Salma",
+    "voice": "us-female",
+    "text": "Then let's not spoil it with a number today. I'll bring you two versions on Thursday.",
+    "ar": "فلا نفسد ذلك برقم اليوم. سأحضر لك نسختين يوم الخميس."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Why does Salma avoid giving a figure?",
+    "choices": [
+     "She doesn't yet know the client's real need.",
+     "Her manager hasn't approved a figure for this contract.",
+     "She thinks the client can't afford her."
+    ],
+    "answer": "She doesn't yet know the client's real need.",
+    "why": "قالت إن الرقم سيكون تخمينًا، ثم سألت عما وراء المناقصة."
+   },
+   {
+    "q": "What turns out to be the real problem?",
+    "choices": [
+     "Waste that people can see",
+     "The taste of the food",
+     "A quarrel with the staff"
+    ],
+    "answer": "Waste that people can see",
+    "why": "ثلث الطعام في القمامة والموظفون يصورون."
+   },
+   {
+    "q": "What risk does Salma offer to take on?",
+    "choices": [
+     "Not knowing how many people will eat",
+     "Paying what is left of the old caterer's bill",
+     "Losing the contract after a year"
+    ],
+    "answer": "Not knowing how many people will eat",
+    "why": "يدفع العميل ثمن ما يؤكل فعلًا فقط."
+   },
+   {
+    "q": "How has Viktor's position changed by the end?",
+    "choices": [
+     "He is willing to pay more than he had planned.",
+     "He has decided to stay with his caterer.",
+     "He wants the lowest price even more."
+    ],
+    "answer": "He is willing to pay more than he had planned.",
+    "why": "أكثر مما كنت سأعرضه حين دخلت."
+   }
+  ],
+  "words": [
+   {
+    "en": "figure",
+    "ar": "رقم"
+   },
+   {
+    "en": "deal",
+    "ar": "صفقة"
+   },
+   {
+    "en": "tender",
+    "ar": "مناقصة"
+   },
+   {
+    "en": "caterer",
+    "ar": "متعهد طعام"
+   },
+   {
+    "en": "embarrassing",
+    "ar": "محرج"
+   },
+   {
+    "en": "flexibility",
+    "ar": "مرونة"
+   },
+   {
+    "en": "risk",
+    "ar": "مخاطرة"
+   },
+   {
+    "en": "guess",
+    "ar": "تخمين"
+   }
+  ],
+  "goalAr": "تفتتح تفاوضًا فتعرف ما يهم الطرف الآخر قبل أن تذكر رقمًا.",
+  "phrases": [
+   {
+    "en": "what's behind",
+    "ar": "ما وراء"
+   },
+   {
+    "en": "to be frank",
+    "ar": "بصراحة"
+   },
+   {
+    "en": "So if I've understood",
+    "ar": "إذن إن كنت قد فهمت"
+   },
+   {
+    "en": "what else is on the table",
+    "ar": "ما المطروح أيضًا"
+   },
+   {
+    "en": "Suppose we charged you for",
+    "ar": "لنفترض أننا حاسبناكم على"
+   },
+   {
+    "en": "What would that be worth?",
+    "ar": "كم يساوي ذلك؟"
+   },
+   {
+    "en": "I'd have to think.",
+    "ar": "عليّ أن أفكر."
+   },
+   {
+    "en": "two versions",
+    "ar": "نسختان"
+   }
+  ],
+  "roleplay": "You are bidding for a contract and the client demands a price in the first minute; the tutor is the impatient client, who will reveal his real problem only if you ask good questions."
+ },
+ "log": []
+}

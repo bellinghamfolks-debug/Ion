@@ -1,0 +1,177 @@
+!The Acting Mayor|رئيس البلدية بالنيابة|بسبب خطأ في ورقة يصبح بواب المدرسة رئيسًا للبلدية أربعين يومًا. ينوي ألا يلمس شيئًا، لكن الناس يبدؤون بطرح أسئلة لم يسألها أحد من قبل.
+@b12-1|A Clerical Error|خطأ كتابي
+=Narrator:n, Desmond:ukm, Philippa:ukf
+Narrator: The letter informing Desmond Finch that he was now mayor of Little Ormsby arrived on a Tuesday, together with a leaflet about drains. | وصلت الرسالة التي تبلغ ديزموند فينش بأنه صار رئيس بلدية ليتل أورمسبي يوم ثلاثاء، ومعها منشور عن المجاري.
+Narrator: He read the leaflet first. He was the caretaker of the primary school, and drains were his department. | قرأ المنشور أولًا. كان بواب المدرسة الابتدائية، والمجاري من اختصاصه.
+Desmond: There's been a mix-up. It says "Dear Mr. Mayor," and then it's got my address on it. | حدث خلط. مكتوب «عزيزي رئيس البلدية»، ثم عليها عنواني.
+Philippa: I'm afraid that it isn't a mix-up, Mr. Finch. I'm Philippa Stroud, the town clerk. May I come in, before anybody sees me? | يؤسفني أنه ليس خلطًا يا سيد فينش. أنا فيليبا ستراود، كاتبة البلدية. هل لي أن أدخل قبل أن يراني أحد؟
+Narrator: She was a narrow woman with a wide briefcase, and she accepted a cup of tea as if it were evidence. | كانت امرأة نحيلة بحقيبة عريضة، وقبلت كوب الشاي كأنه دليل في قضية.
+Philippa: The mayor resigned on Sunday. The deputy mayor can't stand in for him, because she's married to him, and has also left. | استقال رئيس البلدية يوم الأحد. ونائبته لا تستطيع أن تنوب عنه لأنها زوجته، وقد رحلت أيضًا.
+Desmond: Left the council? | تركت المجلس؟
+Philippa: Left the mayor. Under the charter, the office then passes to "the keeper of the school." In 1740, no doubt, that meant a scholar in a wig. | تركت الرئيس. وبموجب الميثاق ينتقل المنصب حينها إلى «القيّم على المدرسة». ولا شك أن ذلك كان يعني عام 1740 عالمًا بشعر مستعار.
+Desmond: And now it means me. | والآن يعنيني أنا.
+Philippa: I consulted two lawyers. One laughed. The other said that he wouldn't care to argue against it in court. | استشرت محاميين. ضحك أحدهما. وقال الآخر إنه لا يود أن يجادل ضده في المحكمة.
+Desmond: What if I say no? | ماذا لو قلت لا؟
+Philippa: Then there's no mayor until the election in forty days, nothing can be signed, and nobody in the town hall is paid. Including the lady who feeds the ducks. | حينها لا يكون هناك رئيس حتى الانتخاب بعد أربعين يومًا، ولا يمكن توقيع شيء، ولا يُدفع راتب أحد في البلدية. بمن فيهم السيدة التي تطعم البط.
+Narrator: Desmond was fond of the ducks. He looked round his kitchen, in which everything had a hook and hung on it. | كان ديزموند يحب البط. نظر حوله في مطبخه حيث لكل شيء علّاقة وهو معلق عليها.
+Desmond: Forty days. And I wouldn't have to do anything? | أربعون يومًا. ولن أضطر إلى فعل شيء؟
+Philippa: Mr. Finch, I can't tell you how strongly I would encourage you to do nothing at all. | سيد فينش، لا أستطيع أن أصف لك كم أشجعك على ألا تفعل شيئًا على الإطلاق.
+Desmond: I've got the boiler on Thursdays. | عندي الغلاية أيام الخميس.
+Philippa: Work around the boiler. | سنرتب الأمر حول الغلاية.
+Narrator: And so, at twenty to nine the following morning, in his one good jacket and with his own set of screwdrivers, the acting mayor went to work. | وهكذا، في التاسعة إلا ثلثًا من صباح اليوم التالي، توجه رئيس البلدية بالنيابة إلى العمل بسترته الجيدة الوحيدة ومعه طقم مفكاته.
+?Why does the office pass to Desmond?|An old rule can be read as naming him.|The people of the town have elected him.|The former mayor has recommended him.|«القيّم على المدرسة» في ميثاق قديم.
+?What does Philippa want from him?|to change nothing for forty days|to repair the boiler in the town hall|to find out why the mayor resigned|تشجعه على ألا يفعل شيئًا.
+?What persuades Desmond to accept?|Others would suffer if he refused.|He has always wanted to be mayor.|The salary is higher than his own.|لن يُدفع راتب أحد، بمن فيهم مطعمة البط.
++leaflet|منشور
++caretaker|بواب وقيّم على مبنى
++charter|ميثاق
++deputy|نائب
++stand in for|ينوب عن
+@b12-2|The Window That Wouldn't Open|النافذة التي لا تُفتح
+=Narrator:n, Desmond:ukm, Philippa:ukf, Mrs. Oduya:usf
+Narrator: On his first morning in office, the acting mayor discovered that he couldn't breathe. | في صباحه الأول في المنصب اكتشف رئيس البلدية بالنيابة أنه لا يستطيع أن يتنفس.
+Desmond: How long has this window been stuck? | منذ متى وهذه النافذة عالقة؟
+Philippa: Since the mayor before last. There's a file on it. Three estimates and a consultant. | منذ الرئيس قبل السابق. لها ملف. ثلاثة عروض أسعار ومستشار.
+Narrator: Desmond took a knife from his pocket, ran it round the frame, and hit the wood once with the side of his fist. The spring came in. | أخرج ديزموند سكينًا من جيبه ومررها حول الإطار وضرب الخشب مرة بجانب قبضته. فدخل الربيع.
+Philippa: We'd put aside nine thousand pounds for that. | كنا قد خصصنا لذلك تسعة آلاف جنيه.
+Desmond: It was only paint. | كان طلاءً فحسب.
+Narrator: By lunchtime, the story had reached the market. By two o'clock, there was a queue. | بحلول الغداء كانت القصة قد وصلت إلى السوق. وفي الثانية كان هناك طابور.
+Mrs. Oduya: Are you the one who mends things? | هل أنت من يصلح الأشياء؟
+Desmond: I'm the acting mayor, madam. I'm told that I don't do anything. | أنا رئيس البلدية بالنيابة يا سيدتي. قيل لي إنني لا أفعل شيئًا.
+Mrs. Oduya: Then you'll have time to listen. There's a crossing outside my shop, and the green man lasts for six seconds. I've timed him. | إذن عندك وقت لتستمع. أمام متجري معبر مشاة، والرجل الأخضر يدوم ست ثوانٍ. لقد قست وقته.
+Desmond: How long does it take you to get across? | كم تحتاجين لتعبري؟
+Mrs. Oduya: Me? Nine. And my neighbor uses a white cane, and it takes him eleven. I've been writing to this building for four years. | أنا؟ تسع. وجاري يستعمل عصا بيضاء ويحتاج إلى إحدى عشرة. أكتب إلى هذا المبنى منذ أربع سنوات.
+Narrator: Behind the desk, Philippa made a very small movement with her head. It meant no. | خلف المكتب حركت فيليبا رأسها حركة صغيرة جدًا. كانت تعني لا.
+Philippa: Crossings are a county matter, Mr. Mayor. There's a procedure, and it takes roughly eighteen months. | المعابر من شأن المقاطعة يا سيادة الرئيس. هناك إجراء يستغرق نحو ثمانية عشر شهرًا.
+Desmond: Who sets the timer? | من الذي يضبط المؤقت؟
+Philippa: I imagine that there's a man. | أظن أن هناك رجلًا.
+Desmond: There's always a man. What's he called? | هناك دائمًا رجل. ما اسمه؟
+Narrator: He was called Keith, and it emerged that he had been waiting for somebody to ring him since he was promoted. | كان اسمه كيث، وتبين أنه ينتظر أن يتصل به أحد منذ ترقيته.
+Narrator: At ten past five, Desmond stood at the crossing with a stopwatch. Mrs. Oduya's neighbor went over at his own pace, stepped up onto the far curb, and stopped. | في الخامسة وعشر دقائق وقف ديزموند عند المعبر ومعه ساعة توقيت. عبر جار السيدة أودويا على مهله، وصعد على الرصيف المقابل، وتوقف.
+Narrator: The green man was still shining. "Well," said the neighbor, to nobody in particular, "I hardly know what to do with myself." | كان الرجل الأخضر ما زال مضيئًا. فقال الجار دون أن يخاطب أحدًا بعينه: «حسنًا، لا أكاد أعرف ماذا أفعل بنفسي».
+?What do the window and the crossing have in common?|Simple problems had been buried in procedure.|Both of them were broken by the former mayor.|Both of them were repaired without any tools.|ملف ومستشار، والحل ضربة أو مكالمة.
+?What is Desmond's method?|finding the person who can actually act|writing longer and more formal letters|threatening people with the law|«هناك دائمًا رجل. ما اسمه؟»
+?What does the neighbor's remark suggest?|He had never before had time to spare there.|He didn't know which way his home was.|He was annoyed that so many people were watching.|ما زال الضوء أخضر بعد أن وصل.
++stuck|عالق
++estimates|عروض أسعار
++procedure|إجراء
++emerged|تبيّن
++promoted|رُقّي
+@b12-3|The Folder Marked "Pending"|الملف المعنون «قيد الانتظار»
+=Narrator:n, Desmond:ukm, Philippa:ukf
+Narrator: Philippa Stroud had worked in the town hall for thirty-one years under six mayors, and it was her private opinion that a mayor was a kind of weather. | عملت فيليبا ستراود في البلدية إحدى وثلاثين سنة تحت ستة رؤساء، وكان رأيها الخاص أن رئيس البلدية نوع من الطقس.
+Narrator: One dressed for it, and it passed. | يلبس المرء ما يناسبه، ثم يمر.
+Narrator: This one was proving difficult to dress for. He returned her memos with the answers written on them, in pencil. | لكن هذا كان من الصعب أن يُلبس له ما يناسبه. كان يعيد مذكراتها وقد كتب عليها الأجوبة بقلم رصاص.
+Philippa: You can't simply write "yes" on a memo, Mr. Finch. | لا يمكنك أن تكتب «نعم» على مذكرة ببساطة يا سيد فينش.
+Desmond: What do people usually put? | ماذا يكتب الناس عادة؟
+Philippa: "Noted," generally. | «اطلعت» في الغالب.
+Desmond: And what happens then? | وماذا يحدث بعدها؟
+Narrator: It was a question that she hadn't been asked since 1995. | كان سؤالًا لم يُطرح عليها منذ عام 1995.
+Narrator: She got up, unlocked a cabinet, and put a folder on his desk. It was as thick as a loaf, and on the front, in fading ink, somebody had written "Pending." | نهضت وفتحت خزانة ووضعت على مكتبه ملفًا. كان بسماكة رغيف، وعلى واجهته كتب أحدهم بحبر باهت: «قيد الانتظار».
+Philippa: Every sensible thing that anyone has ever suggested in this building. Benches with backs. A bus that meets the train. A lamp behind the chapel. I put them in there when they're "noted." | كل شيء معقول اقترحه أحد في هذا المبنى. مقاعد لها مساند. حافلة تلاقي القطار. مصباح خلف الكنيسة. أضعها هنا حين «يُطلع عليها».
+Desmond: You kept them all? | احتفظتِ بها كلها؟
+Philippa: I was twenty-six. I thought that somebody would ask for them. | كنت في السادسة والعشرين. ظننت أن أحدًا سيطلبها.
+Narrator: He turned the pages with great care, as one does with a thing that has been pressed flat for a long time. | قلّب الصفحات بعناية شديدة، كما يفعل المرء بشيء ظل مضغوطًا زمنًا طويلًا.
+Desmond: A good many of these are in the same handwriting. | كثير منها بخط واحد.
+Philippa: Are they? | حقًا؟
+Desmond: "Proposal for a reading hour at the hospital. P. Stroud." "Proposal for a reading hour, second attempt. P. Stroud." | «اقتراح ساعة قراءة في المستشفى. ف. ستراود». «اقتراح ساعة قراءة، المحاولة الثانية. ف. ستراود».
+Narrator: She had discovered something of great interest on the ceiling. | كانت قد اكتشفت شيئًا بالغ الأهمية في السقف.
+Desmond: How many days have we got left? | كم يومًا بقي لنا؟
+Philippa: Twenty-nine. | تسعة وعشرون.
+Desmond: Then we'd best start with the ones that only need a screwdriver. And Miss Stroud? I'd like to be shown how to spell "approved." | إذن الأفضل أن نبدأ بما لا يحتاج إلا إلى مفك. وآنسة ستراود؟ أود أن تريني كيف تُكتب كلمة «موافق».
+?What does "a mayor was a kind of weather" mean?|Mayors came and went, and changed little.|Mayors were usually in a bad temper.|Mayors made decisions that were hard to predict.|يلبس المرء ما يناسبه ثم يمر.
+?What does the folder reveal about Philippa?|She once had hopes that she gave up on.|She has been hiding money from the town.|She has never read what people send in.|خطها على كثير من الاقتراحات.
+?Why does she look at the ceiling?|She is embarrassed at being found out.|She has noticed a leak in the roof.|She is trying to remember a date.|اكتشف أن الاقتراحات لها.
++memos|مذكرات داخلية
++noted|اطلعت عليه
++pending|قيد الانتظار
++fading|باهت
++proposal|اقتراح
+@b12-4|Mr. Blakeney's Lunch|غداء السيد بليكني
+=Narrator:n, Blakeney:usm, Desmond:ukm, Philippa:ukf
+Narrator: Trouble, when it came, had beautiful shoes. | حين جاءت المشكلة كانت تنتعل حذاءً جميلًا.
+Blakeney: Gordon Blakeney. We haven't met, which is entirely my fault. I've booked the good table. | غوردون بليكني. لم نلتقِ من قبل، والذنب ذنبي كله. لقد حجزت الطاولة الجيدة.
+Narrator: Mr. Blakeney owned the quarry, the bakery and, it was generally felt, the previous mayor. | كان السيد بليكني يملك المحجر والمخبز، وبحسب شعور عام، رئيس البلدية السابق.
+Blakeney: There's a small paper that your predecessor was about to sign when he was... overtaken by events. The playing field. A formality. | هناك ورقة صغيرة كان سلفك على وشك أن يوقعها حين... سبقته الأحداث. ملعب المدرسة. إجراء شكلي.
+Desmond: The school's playing field? | ملعب المدرسة؟
+Blakeney: It's a wet corner that nobody uses. I'd put forty homes on it, and in return the town gets a car park. | إنها زاوية رطبة لا يستعملها أحد. سأبني عليها أربعين منزلًا، وفي المقابل تحصل البلدة على موقف سيارات.
+Desmond: I cut that grass, Mr. Blakeney. Every Friday from March to October. | أنا أقص ذلك العشب يا سيد بليكني. كل جمعة من مارس إلى أكتوبر.
+Blakeney: Then you, of all people, will be glad to see the back of it. | فأنت من بين الناس جميعًا سيسعدك التخلص منه.
+Narrator: The soup came. It was extremely good soup, and Desmond was sorry about that. | وصل الحساء. كان حساءً ممتازًا، وأسف ديزموند لذلك.
+Desmond: It's wet because it's where the water goes. When the river comes up, it stands on that field for three days, and then it leaves. If it couldn't stand there, it'd have to go somewhere else. | هو رطب لأنه حيث يذهب الماء. حين يرتفع النهر يقف على ذلك الملعب ثلاثة أيام ثم يرحل. ولو لم يستطع أن يقف هناك لذهب إلى مكان آخر.
+Blakeney: And where would that be, in your expert opinion? | وأين سيكون ذلك، في رأيك الخبير؟
+Desmond: Your bakery, I should think. It's the next lowest thing. | مخبزك، على ما أظن. فهو التالي في الانخفاض.
+Narrator: Mr. Blakeney put down his spoon. He was not a stupid man, and nobody had ever said that sentence to him. He'd been told by a great many people that he had nothing to worry about. | وضع السيد بليكني ملعقته. لم يكن رجلًا غبيًا، ولم يقل له أحد هذه الجملة قط. قال له كثيرون إنه لا داعي للقلق.
+Blakeney: Who else knows this? | من يعرف هذا غيرك؟
+Desmond: Anyone who's ever had to find a football in February. | كل من اضطر يومًا إلى أن يبحث عن كرة في فبراير.
+Blakeney: You realize that I could still have it signed. In eleven days there'll be a real mayor. | تدرك أنني ما زلت أستطيع أن أحصل على التوقيع. بعد أحد عشر يومًا سيكون هناك رئيس حقيقي.
+Desmond: That's so. I'd show him where the water stands, if he asked me. I expect that he won't ask. | صحيح. وسأريه أين يقف الماء إن سألني. وأتوقع أنه لن يسأل.
+Narrator: He folded his napkin along its original lines, thanked the waiter by name, and paid for his own soup. | طوى منديله على ثنياته الأصلية، وشكر النادل باسمه، ودفع ثمن حسائه.
+Philippa: Well? What did you tell him? | ماذا قلت له؟
+Desmond: I told him about the drains. | حدثته عن المجاري.
+?What does the narrator imply about the previous mayor?|He did whatever Blakeney wanted.|He once worked in Blakeney's bakery.|He borrowed money from the school.|كان بليكني «يملكه» كالمحجر والمخبز.
+?Why is Desmond's argument effective?|It shows Blakeney his own interest.|It appeals to Blakeney's kindness.|It threatens Blakeney with prison.|سيغرق مخبزك أنت.
+?Why does Desmond pay for his soup?|to owe Blakeney nothing|to impress the waiter|to end the lunch quickly|حتى لا يكون مدينًا له.
++quarry|محجر
++formality|إجراء شكلي
++predecessor|السلف في المنصب
++napkin|منديل مائدة
++expert|خبير
+@b12-5|High Water|ارتفاع الماء
+=Narrator:n, Desmond:ukm, Philippa:ukf, Blakeney:usm, Mrs. Oduya:usf
+Narrator: On the thirty-fourth day, it rained as though somebody had left it running. | في اليوم الرابع والثلاثين هطل المطر كأن أحدًا ترك الصنبور مفتوحًا.
+Philippa: The county says that there's no cause for alarm. | تقول المقاطعة إنه لا داعي للذعر.
+Desmond: Who at the county? | من في المقاطعة؟
+Philippa: A recording. | تسجيل.
+Narrator: Desmond had gone out at four in the morning to look at the field, and had come back wet to the thigh and unusually talkative. | كان ديزموند قد خرج في الرابعة صباحًا لينظر إلى الملعب، وعاد مبللًا إلى فخذيه وكثير الكلام على غير عادته.
+Desmond: It's never been over the goalposts. We've got about three hours before Mill Lane. I want the school open, the boiler on, and every bus that Keith can lay his hands on. | لم يتجاوز الماء قوائم المرمى قط. أمامنا نحو ثلاث ساعات قبل أن يصل إلى شارع الطاحونة. أريد المدرسة مفتوحة والغلاية مشغّلة وكل حافلة يستطيع كيث أن يضع يده عليها.
+Philippa: Strictly speaking, to declare an emergency you require a vote of the full council. | على وجه الدقة يلزمك لإعلان الطوارئ تصويت المجلس كاملًا.
+Desmond: Where's the full council? | وأين المجلس كاملًا؟
+Philippa: In bed. | في الفراش.
+Narrator: There was a pause, in which thirty-one years went by. | سادت وقفة مرت فيها إحدى وثلاثون سنة.
+Philippa: I believe that I've just noted your question, Mr. Mayor. Shall I ring the buses, or will you? | أظن أنني «اطلعت» للتو على سؤالك يا سيادة الرئيس. هل أتصل بالحافلات أم تتصل أنت؟
+Narrator: They went door to door. Mrs. Oduya had made a list, in her four years of waiting, of who lived alone, who couldn't manage stairs, and who would say that they were perfectly all right. | طرقوا الأبواب بابًا بابًا. وكانت السيدة أودويا قد أعدت، في سنوات انتظارها الأربع، قائمة بمن يعيش وحده ومن لا يستطيع صعود الدرج ومن سيقول إنه بخير تمامًا.
+Mrs. Oduya: Knock twice at number nine, and shout that it's about the cat. He won't come out for himself. | اطرقوا مرتين على الرقم تسعة واصرخوا بأن الأمر يخص القطة. لن يخرج من أجل نفسه.
+Narrator: By seven, there were two hundred and six people in the school hall, eating toast from the Blakeney bakery. | بحلول السابعة كان في قاعة المدرسة مئتان وستة أشخاص يأكلون خبزًا محمصًا من مخبز بليكني.
+Blakeney: I had it brought over before the road went. There didn't seem much point in leaving it for the fish. | أمرت بإحضاره قبل أن ينقطع الطريق. لم أر فائدة كبيرة في تركه للأسماك.
+Desmond: Is it bad down there? | هل الوضع سيئ هناك؟
+Blakeney: Ankle deep. It would've been over the ovens, with forty houses on that field. I did the sum on the back of the menu, after you'd gone. | إلى الكاحل. ولكان فوق الأفران لو كان على ذلك الملعب أربعون بيتًا. أجريت الحساب على ظهر قائمة الطعام بعد أن ذهبت.
+Narrator: On the far side of the hall, a very old man was complaining to anyone who would listen that he'd been tricked with a cat. | وفي الطرف الآخر من القاعة كان رجل عجوز جدًا يشتكي لكل من يستمع بأنه خُدع بقطة.
+Narrator: The water stood on the playing field for three days, exactly as it always had. And then it left. | وقف الماء على الملعب ثلاثة أيام كما كان يفعل دائمًا. ثم رحل.
+?What does Philippa's use of "noted" mean here?|She has chosen to act instead of delaying.|She intends to file the question away.|She disagrees with the acting mayor.|استعملت الكلمة هذه المرة لتتجاوز الإجراء.
+?Why was Mrs. Oduya's list so valuable?|It showed who would need special help.|It proved that the council had ignored her.|It listed the houses which were for sale.|من يعيش وحده ومن لا يستطيع صعود الدرج.
+?What had Blakeney realized?|His building plan would have ruined him.|His ovens were too old to be saved.|His bread was better than he'd thought.|أجرى الحساب على ظهر القائمة.
++no cause for alarm|لا داعي للذعر
++unusually|على غير العادة
++emergency|حالة طوارئ
++require|يستلزم
++tricked|خُدع
+@b12-6|The Fortieth Day|اليوم الأربعون
+=Narrator:n, Desmond:ukm, Philippa:ukf, Mrs. Oduya:usf
+Narrator: There were three names on the ballot paper, and none of them was Finch. People had written it in anyway. | كان على ورقة الاقتراع ثلاثة أسماء ليس بينها فينش. لكن الناس كتبوه على أي حال.
+Philippa: Eight hundred and twelve. It's more than all the others put together. It's also, I'm sorry to say, completely invalid. | ثمانمئة واثنا عشر. أكثر من الآخرين مجتمعين. وهي أيضًا، ويؤسفني أن أقول ذلك، باطلة تمامًا.
+Desmond: That's a relief. | هذا يريحني.
+Philippa: Is it? You could ask for a second vote. There isn't a court in the country that would dare to refuse you. | حقًا؟ يمكنك أن تطلب تصويتًا ثانيًا. لا توجد محكمة في البلاد تجرؤ على أن ترفض.
+Narrator: He was unscrewing something. It took her a moment to see that it was the brass plate on his own door. | كان يفك شيئًا. واحتاجت إلى لحظة لترى أنه اللوحة النحاسية على بابه هو.
+Desmond: Do you know why it went well, Miss Stroud? Because I'd a date to be gone by. If I'd had four years, I'd have started worrying about the next four. | هل تعرفين لماذا سارت الأمور على خير يا آنسة ستراود؟ لأنه كان هناك تاريخ أرحل فيه. لو كانت أمامي أربع سنوات لبدأت أقلق على الأربع التي بعدها.
+Philippa: Then it's back to "noted," I suppose. | إذن نعود إلى «اطلعت» على ما أظن.
+Desmond: I don't see why. The new woman seems decent. She'll be on her own in there on her first morning, and she won't know which window sticks. | لا أرى لماذا. تبدو الرئيسة الجديدة طيبة. ستكون وحدها هناك في صباحها الأول، ولن تعرف أي نافذة تعلق.
+Narrator: He put the folder in her hands. It was very much thinner than it had been, and on the front, under the old word, there was a new one, in pencil, correctly spelled. | وضع الملف بين يديها. كان أنحف بكثير مما كان، وعلى واجهته تحت الكلمة القديمة كلمة جديدة بقلم رصاص، مكتوبة بإملاء صحيح.
+Philippa: "Approved, or tell them why not." | «موافق، أو أخبروهم لماذا لا».
+Desmond: You needn't be mayor to ask what happens then. You only have to be in the room. You've been in the room for thirty-one years. | لا يلزم أن تكوني رئيسة لتسألي ماذا يحدث بعدها. يكفي أن تكوني في الغرفة. وأنت في الغرفة منذ إحدى وثلاثين سنة.
+Narrator: She walked with him as far as the crossing. It was lunchtime, and there was a good deal of traffic, all of it waiting. | رافقته حتى المعبر. كان وقت الغداء، وحركة السير كثيفة، وكلها تنتظر.
+Mrs. Oduya: Who do we come to now, when something's broken? | إلى من نأتي الآن حين يتعطل شيء؟
+Desmond: Well, now. What is it, and who made it? There's always a man. | حسنًا. ما هو، ومن صنعه؟ هناك دائمًا رجل.
+Philippa: Or a woman. | أو امرأة.
+Desmond: More often than not. | في أغلب الأحيان.
+Narrator: On Thursday, the boiler at the primary school was lit at half past six, as usual. The children noticed nothing, except that Mr. Finch had a new hook on his wall, with a small brass plate hanging on it. | يوم الخميس أُشعلت غلاية المدرسة الابتدائية في السادسة والنصف كالعادة. ولم يلاحظ الأطفال شيئًا، سوى أن للسيد فينش علّاقة جديدة على الجدار عليها لوحة نحاسية صغيرة.
+Narrator: And at the hospital, at four o'clock, a narrow woman with a wide briefcase sat down beside a bed, took out a book, and cleared her throat. | وفي المستشفى، في الرابعة، جلست امرأة نحيلة بحقيبة عريضة بجانب سرير، وأخرجت كتابًا، وتنحنحت.
+Narrator: It was the third attempt. It had been approved. | كانت المحاولة الثالثة. وقد ووفق عليها.
+?Why doesn't Desmond want to stay in office?|Knowing he would leave kept him honest.|He is angry that his votes don't count.|He has found the work far too difficult.|لو كانت أمامه أربع سنوات لقلق على ما بعدها.
+?What does he try to pass on to Philippa?|the confidence to ask awkward questions|the ambition to become the next mayor|the skill to repair the windows herself|يكفي أن تكون في الغرفة لتسأل.
+?What does the last scene show?|Philippa's old proposal has come true.|Desmond has fallen seriously ill.|The town has built a new hospital.|ساعة القراءة، المحاولة الثالثة.
++ballot paper|ورقة اقتراع
++invalid|باطل
++dare|يجرؤ
++brass|نحاس أصفر
++decent|طيب ومحترم

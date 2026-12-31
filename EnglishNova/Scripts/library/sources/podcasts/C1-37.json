@@ -1,0 +1,177 @@
+{
+ "doc": {
+  "title": "A House With Its Eyes Shut",
+  "titleAr": "بيت بعينين مغمضتين",
+  "lines": [
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "As you can see, the living room is flooded with... oh. I do beg your pardon.",
+    "ar": "كما ترى، غرفة الجلوس يغمرها... آه. أستميحك عذرًا."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "Light? I'm glad to hear it. My wife will be pleased. Would you mind if I clapped?",
+    "ar": "الضوء؟ يسرني سماع ذلك. ستسعد زوجتي. هل تمانعين أن أصفق؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "If you clapped? By all means.",
+    "ar": "أن تصفق؟ تفضل."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "There's nothing on these walls, and somebody has taken out a carpet. Recently?",
+    "ar": "لا شيء على هذه الجدران، وقد أزال أحدهم سجادة. مؤخرًا؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Last month. How could you possibly know?",
+    "ar": "الشهر الماضي. كيف عرفت؟"
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "The room's still surprised. Which way does the kitchen face?",
+    "ar": "ما زالت الغرفة متفاجئة. إلى أي جهة يطل المطبخ؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "North. It's a little dark, to be honest.",
+    "ar": "الشمال. إنه مظلم قليلًا بصراحة."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "That's between you and my wife. What concerns me is that the tap's on the left, and the cooker's directly behind whoever opens the door.",
+    "ar": "هذا بينك وبين زوجتي. ما يهمني أن الصنبور على اليسار، وأن الموقد خلف من يفتح الباب مباشرة."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "I've shown this house to thirty people, and nobody has mentioned that.",
+    "ar": "عرضت هذا البيت على ثلاثين شخصًا ولم يذكر ذلك أحد."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "They'll mention it in the first week. Could we stand here for a minute and not say anything?",
+    "ar": "سيذكرونه في الأسبوع الأول. هل نقف هنا دقيقة دون أن نقول شيئًا؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "Of course. It's a very quiet street.",
+    "ar": "طبعًا. إنه شارع هادئ جدًا."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "It's half past eleven on a Tuesday. There's a school beyond the garden, and its playground is empty at the moment.",
+    "ar": "الساعة الحادية عشرة والنصف يوم الثلاثاء. خلف الحديقة مدرسة، وساحتها خالية الآن."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "I was going to tell you about the school.",
+    "ar": "كنت سأخبرك عن المدرسة."
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "I'm sure you were. Don't look so worried, I like children. It's the hum that I'd want to ask about.",
+    "ar": "لا أشك في ذلك. لا تقلقي هكذا، أنا أحب الأطفال. ما أود أن أسأل عنه هو الطنين."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "What hum?",
+    "ar": "أي طنين؟"
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "Low, steady, from the other side of that wall. If it's a fridge, it's the neighbors'. If it isn't, somebody ought to look at your wiring before anybody sleeps here.",
+    "ar": "منخفض وثابت من الجانب الآخر من ذلك الجدار. إن كان ثلاجة فهي ثلاجة الجيران. وإلا فينبغي أن يفحص أحد الأسلاك قبل أن ينام هنا أي شخص."
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "I'll have an electrician here tomorrow. Mr. Lowe, would you consider coming with me to look at the next one?",
+    "ar": "سأحضر كهربائيًا غدًا. سيد لو، هل تفكر في أن ترافقني لننظر إلى البيت التالي؟"
+   },
+   {
+    "speaker": "Tobias",
+    "voice": "uk-male",
+    "text": "As a buyer?",
+    "ar": "بصفتي مشتريًا؟"
+   },
+   {
+    "speaker": "Agent",
+    "voice": "us-female",
+    "text": "As a second opinion. I've been selling houses for twelve years, and I'm beginning to think that I've only ever seen the photographs.",
+    "ar": "بصفتك رأيًا ثانيًا. أبيع البيوت منذ اثنتي عشرة سنة، وبدأت أظن أنني لم أر سوى الصور."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What does Tobias learn by clapping?",
+    "choices": [
+     "that the room has recently been emptied",
+     "that the walls are too thin for winter",
+     "that the neighbors are listening to them"
+    ],
+    "answer": "that the room has recently been emptied",
+    "why": "لا شيء على الجدران والسجادة أزيلت."
+   },
+   {
+    "q": "What does he mean by \"It's half past eleven on a Tuesday\"?",
+    "choices": [
+     "The street won't always be this quiet.",
+     "The agent has arrived much too late.",
+     "The house should be cheaper on weekdays."
+    ],
+    "answer": "The street won't always be this quiet.",
+    "why": "ساحة المدرسة خالية الآن فقط."
+   },
+   {
+    "q": "How has the agent changed by the end?",
+    "choices": [
+     "She doubts how well she knew her own houses.",
+     "She regrets having shown him the kitchen.",
+     "She has decided to buy the house herself."
+    ],
+    "answer": "She doubts how well she knew her own houses.",
+    "why": "تظن أنها لم تر سوى الصور."
+   }
+  ],
+  "words": [
+   {
+    "en": "flooded with",
+    "ar": "مغمور بـ"
+   },
+   {
+    "en": "by all means",
+    "ar": "تفضل بكل سرور"
+   },
+   {
+    "en": "concerns",
+    "ar": "يهم"
+   },
+   {
+    "en": "hum",
+    "ar": "طنين"
+   },
+   {
+    "en": "wiring",
+    "ar": "أسلاك الكهرباء"
+   }
+  ]
+ },
+ "log": []
+}

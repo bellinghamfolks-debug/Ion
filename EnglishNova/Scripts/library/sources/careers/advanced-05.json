@@ -1,0 +1,211 @@
+{
+ "doc": {
+  "title": "Handling hostile questions",
+  "titleAr": "الرد على الأسئلة العدائية",
+  "lines": [
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "We've time for a few questions. The gentleman in the second row.",
+    "ar": "عندنا وقت لبضعة أسئلة. السيد في الصف الثاني."
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "Isn't it true that your factory has poisoned the river, and that you've known it since last year?",
+    "ar": "أليس صحيحًا أن مصنعكم سمم النهر وأنكم تعرفون ذلك منذ العام الماضي؟"
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "There are two things in that question, so let me separate them.",
+    "ar": "في هذا السؤال شيئان، فدعني أفصل بينهما."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "Did something reach the river that shouldn't have? Yes, on the fourth of May, for about six hours.",
+    "ar": "هل وصل إلى النهر شيء ما كان ينبغي أن يصل؟ نعم، في الرابع من مايو، نحو ست ساعات."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "Did we know last year? No. We found out the same afternoon, and we reported it before five.",
+    "ar": "هل كنا نعرف العام الماضي؟ لا. عرفنا في عصر اليوم نفسه وأبلغنا عنه قبل الخامسة."
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "Reported it to whom? My neighbors read about it in the newspaper!",
+    "ar": "أبلغتم من؟ جيراني قرؤوا عنه في الصحيفة!"
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "To the water authority. We didn't tell your street, and we should have. That was a bad decision, and it was mine.",
+    "ar": "هيئة المياه. لم نخبر شارعكم، وكان ينبغي أن نخبره. كان قرارًا سيئًا، وكان قراري."
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "So you admit that you covered it up.",
+    "ar": "إذن تعترفين بأنكم تسترتم عليه."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "I wouldn't use that word, and I understand why you would. What I can offer you is every measurement we took, with the bad ones included.",
+    "ar": "لا أستعمل هذه الكلمة، وأفهم لماذا تستعملها أنت. ما أستطيع أن أقدمه لك هو كل قياس أخذناه، بما فيه السيئ."
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "Measured by your own people.",
+    "ar": "قاسه موظفوكم أنتم."
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "By ours in May. From this month by the university, and they'll publish without asking us.",
+    "ar": "موظفونا في مايو. ومن هذا الشهر الجامعة، وستنشر دون أن تستأذننا."
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "Is it safe for my grandchildren to swim there or not?",
+    "ar": "هل السباحة هناك آمنة لأحفادي أم لا؟"
+   },
+   {
+    "speaker": "Reem",
+    "voice": "us-female",
+    "text": "I'm not the right person to promise you that, and you'd be right not to believe me. Dr. Abbas from the authority is here. May I pass that one to her?",
+    "ar": "لست الشخص المناسب لأعدك بذلك، وستكون محقًا إن لم تصدقني. الدكتورة عباس من الهيئة هنا. هل لي أن أحيل السؤال إليها؟"
+   },
+   {
+    "speaker": "Host",
+    "voice": "uk-female",
+    "text": "Thank you. Dr. Abbas, would you come up?",
+    "ar": "شكرًا. دكتورة عباس، هل تتفضلين؟"
+   },
+   {
+    "speaker": "Colin",
+    "voice": "uk-male",
+    "text": "At least that's an answer.",
+    "ar": "هذا جواب على الأقل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How does Reem deal with a question that mixes claims?",
+    "choices": [
+     "She answers each part separately.",
+     "She refuses to answer it until he calms down.",
+     "She corrects the man's grammar."
+    ],
+    "answer": "She answers each part separately.",
+    "why": "فصلت بين ما حدث ومتى عرفوا."
+   },
+   {
+    "q": "What does she take personal blame for?",
+    "choices": [
+     "Not informing the residents",
+     "Causing the accident",
+     "Hiding the measurements"
+    ],
+    "answer": "Not informing the residents",
+    "why": "لم يخبروا الشارع، وكان قرارها."
+   },
+   {
+    "q": "Why should people trust the new measurements?",
+    "choices": [
+     "An independent body publishes them.",
+     "They are taken twice a day.",
+     "They are better than last year's."
+    ],
+    "answer": "An independent body publishes them.",
+    "why": "الجامعة تنشر دون استئذان."
+   },
+   {
+    "q": "Why does she pass on the last question?",
+    "choices": [
+     "An expert's answer is more trustworthy.",
+     "The host has told her to stop.",
+     "She doesn't like the way he speaks to her."
+    ],
+    "answer": "An expert's answer is more trustworthy.",
+    "why": "من حقه ألا يصدقها، والمختصة حاضرة."
+   }
+  ],
+  "words": [
+   {
+    "en": "poisoned",
+    "ar": "سمّم"
+   },
+   {
+    "en": "reported",
+    "ar": "أبلغ عن"
+   },
+   {
+    "en": "authority",
+    "ar": "هيئة"
+   },
+   {
+    "en": "measurement",
+    "ar": "قياس"
+   },
+   {
+    "en": "admit",
+    "ar": "يعترف"
+   },
+   {
+    "en": "covered it up",
+    "ar": "تستر عليه"
+   },
+   {
+    "en": "publish",
+    "ar": "ينشر"
+   },
+   {
+    "en": "decision",
+    "ar": "قرار"
+   }
+  ],
+  "goalAr": "تجيب عن سؤال حاد دون دفاع ولا تهرب.",
+  "phrases": [
+   {
+    "en": "let me separate them",
+    "ar": "دعني أفصل بينهما"
+   },
+   {
+    "en": "and we should have",
+    "ar": "وكان ينبغي أن نفعل"
+   },
+   {
+    "en": "I wouldn't use that word",
+    "ar": "لا أستعمل هذه الكلمة"
+   },
+   {
+    "en": "What I can offer you is",
+    "ar": "ما أستطيع أن أقدمه هو"
+   },
+   {
+    "en": "with the bad ones included",
+    "ar": "بما فيها السيئة"
+   },
+   {
+    "en": "I'm not the right person to",
+    "ar": "لست الشخص المناسب لـ"
+   },
+   {
+    "en": "May I pass that one to",
+    "ar": "هل لي أن أحيل ذلك إلى"
+   },
+   {
+    "en": "Isn't it true that",
+    "ar": "أليس صحيحًا أن"
+   }
+  ],
+  "roleplay": "You represent a company at a public meeting after a serious mistake; the tutor is an angry resident whose questions mix true and false claims."
+ },
+ "log": []
+}

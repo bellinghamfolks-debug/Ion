@@ -14,7 +14,7 @@ missions   @id|level|title|titleAr|area   S: situation (ar)   R: partner's role 
 drills     @id|title|titleAr   I: advice   E: en | ar
 situations, podcasts, books, seasons, careers: see scr.py
 Kinds of production: tr translate, re rewrite, fix correct, fill missing words, say answer in a conversation, pt punctuation (exact)."""
-import collections, glob, json, os, re, sys
+import collections, glob, json, os, re, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 SRC = os.path.join(os.path.dirname(HERE), "sources")
 from scr import AR, OK, UK, V, W, STOCK
@@ -199,6 +199,35 @@ def pieces(kind, level=None, limits=None, nq=4):
     return out
 
 
+def advanced():
+    """The C1 pack: 24 episodes, season 5, books 11 and 12 and ten advanced career lessons."""
+    def read(path, prefix, lo, hi, nq, nw, wmax):
+        rows = []
+        for d in scr.parse(path):
+            buffer = []; real, scr.print = getattr(scr, "print", print), lambda *a: buffer.append(a)
+            scr.check(d, lo, hi, nq, nw, wmax); scr.uk(d); scr.print = real
+            for b in buffer: fault(prefix + d["id"], b[1:])
+            rows.append(d)
+        return rows
+    strip = lambda d: {k: v for k, v in d.items() if k != "id"}
+    here = lambda *a: os.path.join(HERE, *a)
+    save("podcasts", {d["id"]: strip(d) for d in read(here("podcasts", "c1b.txt"), "", 16, 32, 3, 5, 40)})
+    careers = read(here("careers", "advanced.txt"), "", 12, 18, 4, 8, 34)
+    for d in careers:
+        if len(d["phrases"]) < 8 or "roleplay" not in d: fault(d["id"], "phrases or role-play")
+    save("careers", {d["id"]: strip(d) for d in careers})
+    episodes = [strip(d) for d in read(here("seasons", "s5.txt"), "", 20, 34, 3, 5, 40)]
+    save("seasons", {f"s5-{h + 1}": episodes[h * 4:h * 4 + 4] for h in (0, 1)})
+    books = {}
+    for b in ("b11", "b12"):
+        head, body = open(here("books", b + ".txt"), encoding="utf-8").read().split("\n", 1)
+        with tempfile.NamedTemporaryFile("w", suffix=".txt", encoding="utf-8") as f:
+            f.write(body); f.flush(); chapters = [strip(d) for d in read(f.name, "", 16, 34, 3, 5, 40)]
+        title, titleAr, blurb = (x.strip() for x in head[1:].split("|"))
+        books[b] = {"title": title, "titleAr": titleAr, "blurbAr": blurb, "chapters": chapters}
+    save("books", books)
+
+
 def save(folder, out):
     where = os.path.join(SRC, folder); os.makedirs(where, exist_ok=True); n = 0
     for i, d in out.items():
@@ -207,12 +236,13 @@ def save(folder, out):
         path = os.path.join(where, i + ".json"); text = json.dumps({"doc": d, "log": []}, ensure_ascii=False, indent=1)
         if not os.path.exists(path) or open(path, encoding="utf-8").read() != text: open(path, "w", encoding="utf-8").write(text)
         n += 1
-    print(f"{folder}: {n} of {len(out)}", dict(sorted(collections.Counter(d.get("level", "-") for d in out.values()).items())))
+    print(f"{folder}: {n} of {len(out)}", dict(sorted(collections.Counter(d.get("level", "-") for d in out.values() if isinstance(d, dict)).items())))
 
 
 ALL = {"grammar": grammar, "writing": writing, "produce": producing, "articles": articles, "missions": missions, "drills": drills,
        "situations": lambda: pieces("situations")}
 if __name__ == "__main__":
-    for k in sys.argv[1:] or ALL:
+    if not sys.argv[1:] or "advanced" in sys.argv: advanced()
+    for k in [a for a in sys.argv[1:] if a != "advanced"] if sys.argv[1:] else ALL:
         if os.path.isdir(os.path.join(HERE, k)): save(k, ALL[k]())
     sys.exit(bool(bad))

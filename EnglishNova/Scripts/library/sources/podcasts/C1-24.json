@@ -1,0 +1,165 @@
+{
+ "doc": {
+  "title": "Three Versions of a Fall",
+  "titleAr": "ثلاث روايات لسقوط",
+  "lines": [
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "What happened, dear, is that your grandfather fell off the roof showing off to the neighbors.",
+    "ar": "ما حدث يا عزيزي أن جدك سقط من السطح وهو يتباهى أمام الجيران."
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "What happened is that I was repairing the roof, and the neighbors happened to be standing there.",
+    "ar": "ما حدث أنني كنت أصلح السقف، وصادف أن الجيران كانوا واقفين هناك."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "In Dad's version there's a cat.",
+    "ar": "في رواية أبي توجد قطة."
+   },
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "Your father was four. He puts a cat in everything.",
+    "ar": "كان أبوك في الرابعة. إنه يضع قطة في كل شيء."
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "There was a cat, as a matter of fact. It just wasn't doing anything.",
+    "ar": "كانت هناك قطة في الواقع. لكنها لم تكن تفعل شيئًا."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "I'm supposed to write this down for school. I need to know which one's true.",
+    "ar": "يُفترض أن أكتب هذا للمدرسة. أحتاج إلى أن أعرف أيها صحيح."
+   },
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "Write that he sang on the way down.",
+    "ar": "اكتب أنه غنّى وهو يسقط."
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "I called for help on the way down. It was a rising note.",
+    "ar": "ناديت طلبًا للنجدة وأنا أسقط. كانت نغمة صاعدة."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "Did it hurt?",
+    "ar": "هل آلمك ذلك؟"
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "I was in bed for nine weeks. Your grandmother read to me every evening. We'd hardly exchanged a word that year.",
+    "ar": "لزمت الفراش تسعة أسابيع. وكانت جدتك تقرأ لي كل مساء. لم نكن قد تبادلنا كلمة تقريبًا في تلك السنة."
+   },
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "We don't need to go into that.",
+    "ar": "لا حاجة إلى الخوض في ذلك."
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "We were going to separate in the spring. Then I went up to see to the roof, so that she'd at least be left with a dry house.",
+    "ar": "كنا سننفصل في الربيع. ثم صعدت لأصلح السقف حتى أترك لها على الأقل بيتًا جافًا."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "Nobody has ever told me that.",
+    "ar": "لم يخبرني أحد بذلك قط."
+   },
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "Because it isn't funny. We needed a version we could tell at dinner.",
+    "ar": "لأنه ليس مضحكًا. احتجنا إلى رواية نستطيع أن نحكيها على العشاء."
+   },
+   {
+    "speaker": "Martin",
+    "voice": "us-male",
+    "text": "The one with the showing off was hers. I let it stand. It was a small price.",
+    "ar": "رواية التباهي كانت روايتها. تركتها كما هي. كان ثمنًا صغيرًا."
+   },
+   {
+    "speaker": "Theo",
+    "voice": "young-male",
+    "text": "So which one do I write?",
+    "ar": "فأيها أكتب؟"
+   },
+   {
+    "speaker": "Rosa",
+    "voice": "uk-female",
+    "text": "Write the funny one, and put the cat in. But remember the other one. That's what it's holding up.",
+    "ar": "اكتب المضحكة وضع فيها القطة. لكن تذكّر الأخرى، فهي التي تقف عليها."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What had the couple been about to do before the fall?",
+    "choices": [
+     "end their marriage",
+     "sell their house",
+     "travel abroad together"
+    ],
+    "answer": "end their marriage",
+    "why": "كنا سننفصل في الربيع."
+   },
+   {
+    "q": "Why did they prefer the comic version?",
+    "choices": [
+     "It could be told without pain.",
+     "It made Martin look brave.",
+     "It was what the neighbors believed."
+    ],
+    "answer": "It could be told without pain.",
+    "why": "احتاجوا إلى رواية تصلح للعشاء."
+   },
+   {
+    "q": "What does Rosa mean by \"That's what it's holding up\"?",
+    "choices": [
+     "The painful truth supports the family joke.",
+     "The story explains how the roof was mended.",
+     "The cat was the real cause of the fall."
+    ],
+    "answer": "The painful truth supports the family joke.",
+    "why": "القصة المضحكة واقفة على الحقيقة المؤلمة."
+   }
+  ],
+  "words": [
+   {
+    "en": "showing off",
+    "ar": "يتباهى"
+   },
+   {
+    "en": "as a matter of fact",
+    "ar": "في الواقع"
+   },
+   {
+    "en": "exchanged",
+    "ar": "تبادل"
+   },
+   {
+    "en": "separate",
+    "ar": "ينفصل"
+   },
+   {
+    "en": "version",
+    "ar": "رواية للحدث"
+   }
+  ]
+ },
+ "log": []
+}

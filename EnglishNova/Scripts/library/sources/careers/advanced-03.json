@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "title": "Saying no to an important client",
+  "titleAr": "رفض طلب عميل مهم",
+  "lines": [
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "It's a tiny change. You'd hardly notice it. Could your people add it by Monday?",
+    "ar": "إنه تغيير صغير جدًا. لن تلاحظوه تقريبًا. هل يستطيع فريقك إضافته قبل الاثنين؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "I'm glad you raised it with me first. By Monday, no. I'd be setting you up for a bad week.",
+    "ar": "يسرني أنك طرحتِه عليّ أولًا. قبل الاثنين، لا. سأكون سببًا في أسبوع سيئ لك."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "We are your largest client, Karim.",
+    "ar": "نحن أكبر عملائك يا كريم."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "You are, which is why I won't tell you what you'd like to hear.",
+    "ar": "نعم، ولهذا لن أقول لك ما تودين سماعه."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Your predecessor would have done it.",
+    "ar": "سلفك كان سيفعله."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "He did, in April. That's the weekend the payments stopped working.",
+    "ar": "لقد فعل ذلك في أبريل. وهي عطلة نهاية الأسبوع التي توقفت فيها المدفوعات."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Ah. I'd forgotten that those two things were connected.",
+    "ar": "آه. نسيت أن الأمرين مرتبطان."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "Every change has to be tested against all the others. This one touches the part that handles refunds.",
+    "ar": "كل تغيير يجب أن يُختبر مع غيره. وهذا يمس الجزء الذي يعالج استرداد الأموال."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "So what am I supposed to tell my director?",
+    "ar": "فماذا أقول لمديري؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "That it's coming on the nineteenth, tested. And that in the meantime there's a way to do it by hand, which takes about two minutes.",
+    "ar": "قولي إنه قادم في التاسع عشر بعد اختباره، وإن هناك حتى ذلك الحين طريقة يدوية تستغرق نحو دقيقتين."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "Two minutes each time? How often would we need it?",
+    "ar": "دقيقتان في كل مرة؟ كم مرة سنحتاج إليها؟"
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "Looking at last month, eleven times. I'll have someone sit with your team on Monday morning and show them.",
+    "ar": "بالنظر إلى الشهر الماضي، إحدى عشرة مرة. سأجعل أحدًا يجلس مع فريقك صباح الاثنين ليريهم."
+   },
+   {
+    "speaker": "Beatrice",
+    "voice": "us-female",
+    "text": "So I do get something on Monday.",
+    "ar": "إذن سأحصل على شيء يوم الاثنين."
+   },
+   {
+    "speaker": "Karim",
+    "voice": "young-male",
+    "text": "You get a person on Monday and a feature on the nineteenth. What you don't get is a surprise.",
+    "ar": "تحصلين على شخص يوم الاثنين وعلى ميزة في التاسع عشر. وما لن تحصلي عليه هو مفاجأة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What is Karim's main reason for refusing?",
+    "choices": [
+     "A hurried change could break things.",
+     "His team has never worked at the weekend.",
+     "The client hasn't paid for April."
+    ],
+    "answer": "A hurried change could break things.",
+    "why": "التعجل في أبريل أوقف المدفوعات."
+   },
+   {
+    "q": "How does he answer the remark about his predecessor?",
+    "choices": [
+     "With a fact that ends the argument",
+     "With an apology for the past",
+     "With a joke about his salary"
+    ],
+    "answer": "With a fact that ends the argument",
+    "why": "ذكّرها بما حدث في أبريل."
+   },
+   {
+    "q": "What does Beatrice get on Monday?",
+    "choices": [
+     "Training in a temporary method",
+     "The finished feature",
+     "A discount for the delay"
+    ],
+    "answer": "Training in a temporary method",
+    "why": "شخص يعلّم الفريق الطريقة اليدوية."
+   },
+   {
+    "q": "Why does Karim mention \"eleven times\"?",
+    "choices": [
+     "To show that the delay costs little",
+     "To complain about his team's workload",
+     "To ask for eleven more days"
+    ],
+    "answer": "To show that the delay costs little",
+    "why": "دقيقتان إحدى عشرة مرة في الشهر عبء صغير."
+   }
+  ],
+  "words": [
+   {
+    "en": "predecessor",
+    "ar": "السلف في المنصب"
+   },
+   {
+    "en": "connected",
+    "ar": "مرتبط"
+   },
+   {
+    "en": "refunds",
+    "ar": "استرداد الأموال"
+   },
+   {
+    "en": "feature",
+    "ar": "ميزة"
+   },
+   {
+    "en": "tested",
+    "ar": "مختبَر"
+   },
+   {
+    "en": "director",
+    "ar": "مدير"
+   },
+   {
+    "en": "surprise",
+    "ar": "مفاجأة"
+   },
+   {
+    "en": "handles",
+    "ar": "يعالج"
+   }
+  ],
+  "goalAr": "ترفض طلبًا خارج الاتفاق دون أن تخسر العميل.",
+  "phrases": [
+   {
+    "en": "I'm glad you raised it",
+    "ar": "يسرني أنك طرحته"
+   },
+   {
+    "en": "setting you up for",
+    "ar": "أكون سببًا لك في"
+   },
+   {
+    "en": "what you'd like to hear",
+    "ar": "ما تود سماعه"
+   },
+   {
+    "en": "what am I supposed to",
+    "ar": "ماذا يفترض أن"
+   },
+   {
+    "en": "in the meantime",
+    "ar": "حتى ذلك الحين"
+   },
+   {
+    "en": "by hand",
+    "ar": "يدويًا"
+   },
+   {
+    "en": "I'll have someone",
+    "ar": "سأجعل أحدًا"
+   },
+   {
+    "en": "Looking at last month",
+    "ar": "بالنظر إلى الشهر الماضي"
+   }
+  ],
+  "roleplay": "Your biggest client wants an extra feature by Monday, outside the agreement; the tutor is the client, who reminds you of her importance and will calm down if you offer a safe alternative."
+ },
+ "log": []
+}
